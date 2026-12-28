@@ -1,0 +1,13 @@
+{
+  "status": "author exact primary all pass; matched controls retained; independent pending",
+  "files": {
+    "README.md": "a3a23f688cac658a97edfac5ac36f57d7761c771",
+    "verify.js": "62883b2403be2230d1aafd8f37456b66d7fd0616",
+    "rows.json": "bc6463f398c18f88af99ec9433ae4d01c05c63a1",
+    "source.json": "4cda4856005ffd053abec5312c6954770a9c3e30",
+    "prereg.md": "6e5b9cdd0901391fb8306edf1c0025c51d44a92a",
+    "prior-rows.json": "031b9519f4dcb2c549e31eaaaf8492264bc31265",
+    "prior-peer.md": "7c8c23a6b0dfc9c474e8c7a7c279aca0c86e2388"
+  },
+  "priorAuthor": "4a93bef54c8d22b48d05f8f9e9dd708804d67778"
+}

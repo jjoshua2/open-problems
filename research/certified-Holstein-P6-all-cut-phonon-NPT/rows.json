@@ -1,0 +1,2544 @@
+[
+  {
+    "mask": 1,
+    "n": 1,
+    "w": [
+      16,
+      8,
+      8,
+      4
+    ],
+    "rep": 1,
+    "orbit": 12,
+    "values": [
+      {
+        "tag": "P6weak",
+        "p": [
+          "480927921116713",
+          "480929453513883"
+        ],
+        "margin": [
+          "9535273243058",
+          "9536039441644"
+        ],
+        "subtractionMargin": [
+          "9535131573396",
+          "9536181114123"
+        ],
+        "numberMargin": [
+          "-56620468887305",
+          "138888888888889"
+        ],
+        "contrastP": [
+          "465670258010083",
+          "465673016324990"
+        ],
+        "contrastProductMargin": [
+          "-93947619273607",
+          "-93946240116152"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": false,
+        "contrastStrict": false,
+        "contrastProvenFailure": true
+      },
+      {
+        "tag": "P6strong",
+        "p": [
+          "463916112732019",
+          "463918986572139"
+        ],
+        "margin": [
+          "18040506713930",
+          "18041943633991"
+        ],
+        "subtractionMargin": [
+          "18039947959877",
+          "18042502402172"
+        ],
+        "numberMargin": [
+          "-114539853700906",
+          "138888888888889"
+        ],
+        "contrastP": [
+          "435049002917634",
+          "435054175829850"
+        ],
+        "contrastProductMargin": [
+          "-78638199026037",
+          "-78635612569928"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": false,
+        "contrastStrict": false,
+        "contrastProvenFailure": true
+      }
+    ],
+    "contrastLower": "8504467272286",
+    "contrastGate": true
+  },
+  {
+    "mask": 2,
+    "n": 1,
+    "w": [
+      16,
+      8,
+      8,
+      4
+    ],
+    "rep": 1,
+    "orbit": 12,
+    "values": [
+      {
+        "tag": "P6weak",
+        "p": [
+          "480927921116713",
+          "480929453513883"
+        ],
+        "margin": [
+          "9535273243058",
+          "9536039441644"
+        ],
+        "subtractionMargin": [
+          "9535131573396",
+          "9536181114123"
+        ],
+        "numberMargin": [
+          "-56620468887305",
+          "138888888888889"
+        ],
+        "contrastP": [
+          "465670258010083",
+          "465673016324990"
+        ],
+        "contrastProductMargin": [
+          "-93947619273607",
+          "-93946240116152"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": false,
+        "contrastStrict": false,
+        "contrastProvenFailure": true
+      },
+      {
+        "tag": "P6strong",
+        "p": [
+          "463916112732019",
+          "463918986572139"
+        ],
+        "margin": [
+          "18040506713930",
+          "18041943633991"
+        ],
+        "subtractionMargin": [
+          "18039947959877",
+          "18042502402172"
+        ],
+        "numberMargin": [
+          "-114539853700906",
+          "138888888888889"
+        ],
+        "contrastP": [
+          "435049002917634",
+          "435054175829850"
+        ],
+        "contrastProductMargin": [
+          "-78638199026037",
+          "-78635612569928"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": false,
+        "contrastStrict": false,
+        "contrastProvenFailure": true
+      }
+    ],
+    "contrastLower": "8504467272286",
+    "contrastGate": true
+  },
+  {
+    "mask": 3,
+    "n": 2,
+    "w": [
+      4,
+      24,
+      8,
+      0
+    ],
+    "rep": 3,
+    "orbit": 12,
+    "values": [
+      {
+        "tag": "P6weak",
+        "p": [
+          "467007561059090",
+          "467009810193753"
+        ],
+        "margin": [
+          "16495094903123",
+          "16496219470455"
+        ],
+        "subtractionMargin": [
+          "16494833072458",
+          "16496481305642"
+        ],
+        "numberMargin": [
+          "-115642345780509",
+          "222222222222223"
+        ],
+        "contrastP": [
+          "462883506191476",
+          "462886036467972"
+        ],
+        "contrastProductMargin": [
+          "-9220796011764",
+          "-9219530873515"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": false,
+        "contrastStrict": false,
+        "contrastProvenFailure": true
+      },
+      {
+        "tag": "P6strong",
+        "p": [
+          "441498213684536",
+          "441502456509642"
+        ],
+        "margin": [
+          "29248771745179",
+          "29250893157732"
+        ],
+        "subtractionMargin": [
+          "29247801045589",
+          "29251863880039"
+        ],
+        "numberMargin": [
+          "-224905679963435",
+          "222222222222223"
+        ],
+        "contrastP": [
+          "434185490395103",
+          "434190263573347"
+        ],
+        "contrastProductMargin": [
+          "5127090435548",
+          "5129477024672"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": true,
+        "contrastStrict": true,
+        "contrastProvenFailure": false
+      }
+    ],
+    "contrastLower": "12752552274724",
+    "contrastGate": true
+  },
+  {
+    "mask": 4,
+    "n": 1,
+    "w": [
+      16,
+      8,
+      8,
+      4
+    ],
+    "rep": 1,
+    "orbit": 12,
+    "values": [
+      {
+        "tag": "P6weak",
+        "p": [
+          "480927921116713",
+          "480929453513883"
+        ],
+        "margin": [
+          "9535273243058",
+          "9536039441644"
+        ],
+        "subtractionMargin": [
+          "9535131573396",
+          "9536181114123"
+        ],
+        "numberMargin": [
+          "-56620468887305",
+          "138888888888889"
+        ],
+        "contrastP": [
+          "465670258010083",
+          "465673016324990"
+        ],
+        "contrastProductMargin": [
+          "-93947619273607",
+          "-93946240116152"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": false,
+        "contrastStrict": false,
+        "contrastProvenFailure": true
+      },
+      {
+        "tag": "P6strong",
+        "p": [
+          "463916112732019",
+          "463918986572139"
+        ],
+        "margin": [
+          "18040506713930",
+          "18041943633991"
+        ],
+        "subtractionMargin": [
+          "18039947959877",
+          "18042502402172"
+        ],
+        "numberMargin": [
+          "-114539853700906",
+          "138888888888889"
+        ],
+        "contrastP": [
+          "435049002917634",
+          "435054175829850"
+        ],
+        "contrastProductMargin": [
+          "-78638199026037",
+          "-78635612569928"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": false,
+        "contrastStrict": false,
+        "contrastProvenFailure": true
+      }
+    ],
+    "contrastLower": "8504467272286",
+    "contrastGate": true
+  },
+  {
+    "mask": 5,
+    "n": 2,
+    "w": [
+      4,
+      8,
+      8,
+      16
+    ],
+    "rep": 5,
+    "orbit": 12,
+    "values": [
+      {
+        "tag": "P6weak",
+        "p": [
+          "471299276254990",
+          "471302022026627"
+        ],
+        "margin": [
+          "14348988986686",
+          "14350361872505"
+        ],
+        "subtractionMargin": [
+          "14348771213574",
+          "14350579650117"
+        ],
+        "numberMargin": [
+          "-77081734738251",
+          "222222222222223"
+        ],
+        "contrastP": [
+          "467711685786863",
+          "467714774779955"
+        ],
+        "contrastProductMargin": [
+          "-11635165167756",
+          "-11633620671208"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": false,
+        "contrastStrict": false,
+        "contrastProvenFailure": true
+      },
+      {
+        "tag": "P6strong",
+        "p": [
+          "443584649085512",
+          "443589786588778"
+        ],
+        "margin": [
+          "28205106705611",
+          "28207675457244"
+        ],
+        "subtractionMargin": [
+          "28204212867375",
+          "28208569318020"
+        ],
+        "numberMargin": [
+          "-160388304885640",
+          "222222222222223"
+        ],
+        "contrastP": [
+          "436532730221202",
+          "436538509912375"
+        ],
+        "contrastProductMargin": [
+          "3952967266034",
+          "3955857111622"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": false,
+        "contrastStrict": true,
+        "contrastProvenFailure": false
+      }
+    ],
+    "contrastLower": "13854744833106",
+    "contrastGate": true
+  },
+  {
+    "mask": 6,
+    "n": 2,
+    "w": [
+      4,
+      24,
+      8,
+      0
+    ],
+    "rep": 3,
+    "orbit": 12,
+    "values": [
+      {
+        "tag": "P6weak",
+        "p": [
+          "467007561059090",
+          "467009810193753"
+        ],
+        "margin": [
+          "16495094903123",
+          "16496219470455"
+        ],
+        "subtractionMargin": [
+          "16494833072458",
+          "16496481305642"
+        ],
+        "numberMargin": [
+          "-115642345780509",
+          "222222222222223"
+        ],
+        "contrastP": [
+          "462883506191476",
+          "462886036467972"
+        ],
+        "contrastProductMargin": [
+          "-9220796011764",
+          "-9219530873515"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": false,
+        "contrastStrict": false,
+        "contrastProvenFailure": true
+      },
+      {
+        "tag": "P6strong",
+        "p": [
+          "441498213684536",
+          "441502456509642"
+        ],
+        "margin": [
+          "29248771745179",
+          "29250893157732"
+        ],
+        "subtractionMargin": [
+          "29247801045589",
+          "29251863880039"
+        ],
+        "numberMargin": [
+          "-224905679963435",
+          "222222222222223"
+        ],
+        "contrastP": [
+          "434185490395103",
+          "434190263573347"
+        ],
+        "contrastProductMargin": [
+          "5127090435548",
+          "5129477024672"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": true,
+        "contrastStrict": true,
+        "contrastProvenFailure": false
+      }
+    ],
+    "contrastLower": "12752552274724",
+    "contrastGate": true
+  },
+  {
+    "mask": 7,
+    "n": 3,
+    "w": [
+      0,
+      32,
+      0,
+      4
+    ],
+    "rep": 7,
+    "orbit": 6,
+    "values": [
+      {
+        "tag": "P6weak",
+        "p": [
+          "462530635023031",
+          "462533281872484"
+        ],
+        "margin": [
+          "18733359063758",
+          "18734682488485"
+        ],
+        "subtractionMargin": [
+          "18733042638303",
+          "18734998919032"
+        ],
+        "numberMargin": [
+          "-138505019637353",
+          "250000000000000"
+        ],
+        "contrastP": [
+          "462530635023031",
+          "462533281872484"
+        ],
+        "contrastProductMargin": [
+          "18733359063758",
+          "18734682488485"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": true,
+        "contrastStrict": true,
+        "contrastProvenFailure": false
+      },
+      {
+        "tag": "P6strong",
+        "p": [
+          "434832738258528",
+          "434837739891644"
+        ],
+        "margin": [
+          "32581130054178",
+          "32583630870736"
+        ],
+        "subtractionMargin": [
+          "32579971078922",
+          "32584789871584"
+        ],
+        "numberMargin": [
+          "-266580103709793",
+          "250000000000000"
+        ],
+        "contrastP": [
+          "434832738258528",
+          "434837739891644"
+        ],
+        "contrastProductMargin": [
+          "32581130054178",
+          "32583630870736"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": true,
+        "contrastStrict": true,
+        "contrastProvenFailure": false
+      }
+    ],
+    "contrastLower": "13846447565693",
+    "contrastGate": true
+  },
+  {
+    "mask": 8,
+    "n": 1,
+    "w": [
+      16,
+      8,
+      8,
+      4
+    ],
+    "rep": 1,
+    "orbit": 12,
+    "values": [
+      {
+        "tag": "P6weak",
+        "p": [
+          "480927921116713",
+          "480929453513883"
+        ],
+        "margin": [
+          "9535273243058",
+          "9536039441644"
+        ],
+        "subtractionMargin": [
+          "9535131573396",
+          "9536181114123"
+        ],
+        "numberMargin": [
+          "-56620468887305",
+          "138888888888889"
+        ],
+        "contrastP": [
+          "465670258010083",
+          "465673016324990"
+        ],
+        "contrastProductMargin": [
+          "-93947619273607",
+          "-93946240116152"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": false,
+        "contrastStrict": false,
+        "contrastProvenFailure": true
+      },
+      {
+        "tag": "P6strong",
+        "p": [
+          "463916112732019",
+          "463918986572139"
+        ],
+        "margin": [
+          "18040506713930",
+          "18041943633991"
+        ],
+        "subtractionMargin": [
+          "18039947959877",
+          "18042502402172"
+        ],
+        "numberMargin": [
+          "-114539853700906",
+          "138888888888889"
+        ],
+        "contrastP": [
+          "435049002917634",
+          "435054175829850"
+        ],
+        "contrastProductMargin": [
+          "-78638199026037",
+          "-78635612569928"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": false,
+        "contrastStrict": false,
+        "contrastProvenFailure": true
+      }
+    ],
+    "contrastLower": "8504467272286",
+    "contrastGate": true
+  },
+  {
+    "mask": 9,
+    "n": 2,
+    "w": [
+      4,
+      0,
+      32,
+      0
+    ],
+    "rep": 9,
+    "orbit": 6,
+    "values": [
+      {
+        "tag": "P6weak",
+        "p": [
+          "470809694305544",
+          "470811963670305"
+        ],
+        "margin": [
+          "14594018164847",
+          "14595152847228"
+        ],
+        "subtractionMargin": [
+          "14593844015104",
+          "14595327001466"
+        ],
+        "numberMargin": [
+          "-67515590060922",
+          "222222222222223"
+        ],
+        "contrastP": [
+          "467160906093737",
+          "467163459129093"
+        ],
+        "contrastProductMargin": [
+          "-11359507342325",
+          "-11358230824645"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": false,
+        "contrastStrict": false,
+        "contrastProvenFailure": true
+      },
+      {
+        "tag": "P6strong",
+        "p": [
+          "441163176316055",
+          "441167406380272"
+        ],
+        "margin": [
+          "29416296809864",
+          "29418411841973"
+        ],
+        "subtractionMargin": [
+          "29415555853088",
+          "29419152821253"
+        ],
+        "numberMargin": [
+          "-145730859909096",
+          "222222222222223"
+        ],
+        "contrastP": [
+          "433808573355562",
+          "433813332177806"
+        ],
+        "contrastProductMargin": [
+          "5315556133319",
+          "5317935544442"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": true,
+        "contrastStrict": true,
+        "contrastProvenFailure": false
+      }
+    ],
+    "contrastLower": "14821143962636",
+    "contrastGate": true
+  },
+  {
+    "mask": 10,
+    "n": 2,
+    "w": [
+      4,
+      8,
+      8,
+      16
+    ],
+    "rep": 5,
+    "orbit": 12,
+    "values": [
+      {
+        "tag": "P6weak",
+        "p": [
+          "471299276254990",
+          "471302022026627"
+        ],
+        "margin": [
+          "14348988986686",
+          "14350361872505"
+        ],
+        "subtractionMargin": [
+          "14348771213574",
+          "14350579650117"
+        ],
+        "numberMargin": [
+          "-77081734738251",
+          "222222222222223"
+        ],
+        "contrastP": [
+          "467711685786863",
+          "467714774779955"
+        ],
+        "contrastProductMargin": [
+          "-11635165167756",
+          "-11633620671208"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": false,
+        "contrastStrict": false,
+        "contrastProvenFailure": true
+      },
+      {
+        "tag": "P6strong",
+        "p": [
+          "443584649085512",
+          "443589786588778"
+        ],
+        "margin": [
+          "28205106705611",
+          "28207675457244"
+        ],
+        "subtractionMargin": [
+          "28204212867375",
+          "28208569318020"
+        ],
+        "numberMargin": [
+          "-160388304885640",
+          "222222222222223"
+        ],
+        "contrastP": [
+          "436532730221202",
+          "436538509912375"
+        ],
+        "contrastProductMargin": [
+          "3952967266034",
+          "3955857111622"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": false,
+        "contrastStrict": true,
+        "contrastProvenFailure": false
+      }
+    ],
+    "contrastLower": "13854744833106",
+    "contrastGate": true
+  },
+  {
+    "mask": 11,
+    "n": 3,
+    "w": [
+      0,
+      8,
+      24,
+      4
+    ],
+    "rep": 11,
+    "orbit": 12,
+    "values": [
+      {
+        "tag": "P6weak",
+        "p": [
+          "466332768269485",
+          "466335435349036"
+        ],
+        "margin": [
+          "16832282325482",
+          "16833615865258"
+        ],
+        "subtractionMargin": [
+          "16832053580948",
+          "16833844614856"
+        ],
+        "numberMargin": [
+          "-90378263917766",
+          "250000000000000"
+        ],
+        "contrastP": [
+          "466332768269485",
+          "466335435349036"
+        ],
+        "contrastProductMargin": [
+          "16832282325482",
+          "16833615865258"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": true,
+        "contrastStrict": true,
+        "contrastProvenFailure": false
+      },
+      {
+        "tag": "P6strong",
+        "p": [
+          "434497700890046",
+          "434502689762275"
+        ],
+        "margin": [
+          "32748655118862",
+          "32751149554977"
+        ],
+        "subtractionMargin": [
+          "32747725886421",
+          "32752078812798"
+        ],
+        "numberMargin": [
+          "-187405283655454",
+          "250000000000000"
+        ],
+        "contrastP": [
+          "434497700890046",
+          "434502689762275"
+        ],
+        "contrastProductMargin": [
+          "32748655118862",
+          "32751149554977"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": true,
+        "contrastStrict": true,
+        "contrastProvenFailure": false
+      }
+    ],
+    "contrastLower": "15915039253604",
+    "contrastGate": true
+  },
+  {
+    "mask": 12,
+    "n": 2,
+    "w": [
+      4,
+      24,
+      8,
+      0
+    ],
+    "rep": 3,
+    "orbit": 12,
+    "values": [
+      {
+        "tag": "P6weak",
+        "p": [
+          "467007561059090",
+          "467009810193753"
+        ],
+        "margin": [
+          "16495094903123",
+          "16496219470455"
+        ],
+        "subtractionMargin": [
+          "16494833072458",
+          "16496481305642"
+        ],
+        "numberMargin": [
+          "-115642345780509",
+          "222222222222223"
+        ],
+        "contrastP": [
+          "462883506191476",
+          "462886036467972"
+        ],
+        "contrastProductMargin": [
+          "-9220796011764",
+          "-9219530873515"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": false,
+        "contrastStrict": false,
+        "contrastProvenFailure": true
+      },
+      {
+        "tag": "P6strong",
+        "p": [
+          "441498213684536",
+          "441502456509642"
+        ],
+        "margin": [
+          "29248771745179",
+          "29250893157732"
+        ],
+        "subtractionMargin": [
+          "29247801045589",
+          "29251863880039"
+        ],
+        "numberMargin": [
+          "-224905679963435",
+          "222222222222223"
+        ],
+        "contrastP": [
+          "434185490395103",
+          "434190263573347"
+        ],
+        "contrastProductMargin": [
+          "5127090435548",
+          "5129477024672"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": true,
+        "contrastStrict": true,
+        "contrastProvenFailure": false
+      }
+    ],
+    "contrastLower": "12752552274724",
+    "contrastGate": true
+  },
+  {
+    "mask": 13,
+    "n": 3,
+    "w": [
+      0,
+      8,
+      24,
+      4
+    ],
+    "rep": 11,
+    "orbit": 12,
+    "values": [
+      {
+        "tag": "P6weak",
+        "p": [
+          "466332768269485",
+          "466335435349036"
+        ],
+        "margin": [
+          "16832282325482",
+          "16833615865258"
+        ],
+        "subtractionMargin": [
+          "16832053580948",
+          "16833844614856"
+        ],
+        "numberMargin": [
+          "-90378263917766",
+          "250000000000000"
+        ],
+        "contrastP": [
+          "466332768269485",
+          "466335435349036"
+        ],
+        "contrastProductMargin": [
+          "16832282325482",
+          "16833615865258"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": true,
+        "contrastStrict": true,
+        "contrastProvenFailure": false
+      },
+      {
+        "tag": "P6strong",
+        "p": [
+          "434497700890046",
+          "434502689762275"
+        ],
+        "margin": [
+          "32748655118862",
+          "32751149554977"
+        ],
+        "subtractionMargin": [
+          "32747725886421",
+          "32752078812798"
+        ],
+        "numberMargin": [
+          "-187405283655454",
+          "250000000000000"
+        ],
+        "contrastP": [
+          "434497700890046",
+          "434502689762275"
+        ],
+        "contrastProductMargin": [
+          "32748655118862",
+          "32751149554977"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": true,
+        "contrastStrict": true,
+        "contrastProvenFailure": false
+      }
+    ],
+    "contrastLower": "15915039253604",
+    "contrastGate": true
+  },
+  {
+    "mask": 14,
+    "n": 3,
+    "w": [
+      0,
+      32,
+      0,
+      4
+    ],
+    "rep": 7,
+    "orbit": 6,
+    "values": [
+      {
+        "tag": "P6weak",
+        "p": [
+          "462530635023031",
+          "462533281872484"
+        ],
+        "margin": [
+          "18733359063758",
+          "18734682488485"
+        ],
+        "subtractionMargin": [
+          "18733042638303",
+          "18734998919032"
+        ],
+        "numberMargin": [
+          "-138505019637353",
+          "250000000000000"
+        ],
+        "contrastP": [
+          "462530635023031",
+          "462533281872484"
+        ],
+        "contrastProductMargin": [
+          "18733359063758",
+          "18734682488485"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": true,
+        "contrastStrict": true,
+        "contrastProvenFailure": false
+      },
+      {
+        "tag": "P6strong",
+        "p": [
+          "434832738258528",
+          "434837739891644"
+        ],
+        "margin": [
+          "32581130054178",
+          "32583630870736"
+        ],
+        "subtractionMargin": [
+          "32579971078922",
+          "32584789871584"
+        ],
+        "numberMargin": [
+          "-266580103709793",
+          "250000000000000"
+        ],
+        "contrastP": [
+          "434832738258528",
+          "434837739891644"
+        ],
+        "contrastProductMargin": [
+          "32581130054178",
+          "32583630870736"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": true,
+        "contrastStrict": true,
+        "contrastProvenFailure": false
+      }
+    ],
+    "contrastLower": "13846447565693",
+    "contrastGate": true
+  },
+  {
+    "mask": 15,
+    "n": 4,
+    "w": [
+      4,
+      24,
+      8,
+      0
+    ],
+    "rep": 3,
+    "orbit": 12,
+    "values": [
+      {
+        "tag": "P6weak",
+        "p": [
+          "467007561059090",
+          "467009810193753"
+        ],
+        "margin": [
+          "16495094903123",
+          "16496219470455"
+        ],
+        "subtractionMargin": [
+          "16494833072458",
+          "16496481305642"
+        ],
+        "numberMargin": [
+          "-115642345780509",
+          "222222222222223"
+        ],
+        "contrastP": [
+          "462883506191476",
+          "462886036467972"
+        ],
+        "contrastProductMargin": [
+          "-9220796011764",
+          "-9219530873515"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": false,
+        "contrastStrict": false,
+        "contrastProvenFailure": true
+      },
+      {
+        "tag": "P6strong",
+        "p": [
+          "441498213684536",
+          "441502456509642"
+        ],
+        "margin": [
+          "29248771745179",
+          "29250893157732"
+        ],
+        "subtractionMargin": [
+          "29247801045589",
+          "29251863880039"
+        ],
+        "numberMargin": [
+          "-224905679963435",
+          "222222222222223"
+        ],
+        "contrastP": [
+          "434185490395103",
+          "434190263573347"
+        ],
+        "contrastProductMargin": [
+          "5127090435548",
+          "5129477024672"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": true,
+        "contrastStrict": true,
+        "contrastProvenFailure": false
+      }
+    ],
+    "contrastLower": "12752552274724",
+    "contrastGate": true
+  },
+  {
+    "mask": 16,
+    "n": 1,
+    "w": [
+      16,
+      8,
+      8,
+      4
+    ],
+    "rep": 1,
+    "orbit": 12,
+    "values": [
+      {
+        "tag": "P6weak",
+        "p": [
+          "480927921116713",
+          "480929453513883"
+        ],
+        "margin": [
+          "9535273243058",
+          "9536039441644"
+        ],
+        "subtractionMargin": [
+          "9535131573396",
+          "9536181114123"
+        ],
+        "numberMargin": [
+          "-56620468887305",
+          "138888888888889"
+        ],
+        "contrastP": [
+          "465670258010083",
+          "465673016324990"
+        ],
+        "contrastProductMargin": [
+          "-93947619273607",
+          "-93946240116152"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": false,
+        "contrastStrict": false,
+        "contrastProvenFailure": true
+      },
+      {
+        "tag": "P6strong",
+        "p": [
+          "463916112732019",
+          "463918986572139"
+        ],
+        "margin": [
+          "18040506713930",
+          "18041943633991"
+        ],
+        "subtractionMargin": [
+          "18039947959877",
+          "18042502402172"
+        ],
+        "numberMargin": [
+          "-114539853700906",
+          "138888888888889"
+        ],
+        "contrastP": [
+          "435049002917634",
+          "435054175829850"
+        ],
+        "contrastProductMargin": [
+          "-78638199026037",
+          "-78635612569928"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": false,
+        "contrastStrict": false,
+        "contrastProvenFailure": true
+      }
+    ],
+    "contrastLower": "8504467272286",
+    "contrastGate": true
+  },
+  {
+    "mask": 17,
+    "n": 2,
+    "w": [
+      4,
+      8,
+      8,
+      16
+    ],
+    "rep": 5,
+    "orbit": 12,
+    "values": [
+      {
+        "tag": "P6weak",
+        "p": [
+          "471299276254990",
+          "471302022026627"
+        ],
+        "margin": [
+          "14348988986686",
+          "14350361872505"
+        ],
+        "subtractionMargin": [
+          "14348771213574",
+          "14350579650117"
+        ],
+        "numberMargin": [
+          "-77081734738251",
+          "222222222222223"
+        ],
+        "contrastP": [
+          "467711685786863",
+          "467714774779955"
+        ],
+        "contrastProductMargin": [
+          "-11635165167756",
+          "-11633620671208"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": false,
+        "contrastStrict": false,
+        "contrastProvenFailure": true
+      },
+      {
+        "tag": "P6strong",
+        "p": [
+          "443584649085512",
+          "443589786588778"
+        ],
+        "margin": [
+          "28205106705611",
+          "28207675457244"
+        ],
+        "subtractionMargin": [
+          "28204212867375",
+          "28208569318020"
+        ],
+        "numberMargin": [
+          "-160388304885640",
+          "222222222222223"
+        ],
+        "contrastP": [
+          "436532730221202",
+          "436538509912375"
+        ],
+        "contrastProductMargin": [
+          "3952967266034",
+          "3955857111622"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": false,
+        "contrastStrict": true,
+        "contrastProvenFailure": false
+      }
+    ],
+    "contrastLower": "13854744833106",
+    "contrastGate": true
+  },
+  {
+    "mask": 18,
+    "n": 2,
+    "w": [
+      4,
+      0,
+      32,
+      0
+    ],
+    "rep": 9,
+    "orbit": 6,
+    "values": [
+      {
+        "tag": "P6weak",
+        "p": [
+          "470809694305544",
+          "470811963670305"
+        ],
+        "margin": [
+          "14594018164847",
+          "14595152847228"
+        ],
+        "subtractionMargin": [
+          "14593844015104",
+          "14595327001466"
+        ],
+        "numberMargin": [
+          "-67515590060922",
+          "222222222222223"
+        ],
+        "contrastP": [
+          "467160906093737",
+          "467163459129093"
+        ],
+        "contrastProductMargin": [
+          "-11359507342325",
+          "-11358230824645"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": false,
+        "contrastStrict": false,
+        "contrastProvenFailure": true
+      },
+      {
+        "tag": "P6strong",
+        "p": [
+          "441163176316055",
+          "441167406380272"
+        ],
+        "margin": [
+          "29416296809864",
+          "29418411841973"
+        ],
+        "subtractionMargin": [
+          "29415555853088",
+          "29419152821253"
+        ],
+        "numberMargin": [
+          "-145730859909096",
+          "222222222222223"
+        ],
+        "contrastP": [
+          "433808573355562",
+          "433813332177806"
+        ],
+        "contrastProductMargin": [
+          "5315556133319",
+          "5317935544442"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": true,
+        "contrastStrict": true,
+        "contrastProvenFailure": false
+      }
+    ],
+    "contrastLower": "14821143962636",
+    "contrastGate": true
+  },
+  {
+    "mask": 19,
+    "n": 3,
+    "w": [
+      0,
+      8,
+      24,
+      4
+    ],
+    "rep": 11,
+    "orbit": 12,
+    "values": [
+      {
+        "tag": "P6weak",
+        "p": [
+          "466332768269485",
+          "466335435349036"
+        ],
+        "margin": [
+          "16832282325482",
+          "16833615865258"
+        ],
+        "subtractionMargin": [
+          "16832053580948",
+          "16833844614856"
+        ],
+        "numberMargin": [
+          "-90378263917766",
+          "250000000000000"
+        ],
+        "contrastP": [
+          "466332768269485",
+          "466335435349036"
+        ],
+        "contrastProductMargin": [
+          "16832282325482",
+          "16833615865258"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": true,
+        "contrastStrict": true,
+        "contrastProvenFailure": false
+      },
+      {
+        "tag": "P6strong",
+        "p": [
+          "434497700890046",
+          "434502689762275"
+        ],
+        "margin": [
+          "32748655118862",
+          "32751149554977"
+        ],
+        "subtractionMargin": [
+          "32747725886421",
+          "32752078812798"
+        ],
+        "numberMargin": [
+          "-187405283655454",
+          "250000000000000"
+        ],
+        "contrastP": [
+          "434497700890046",
+          "434502689762275"
+        ],
+        "contrastProductMargin": [
+          "32748655118862",
+          "32751149554977"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": true,
+        "contrastStrict": true,
+        "contrastProvenFailure": false
+      }
+    ],
+    "contrastLower": "15915039253604",
+    "contrastGate": true
+  },
+  {
+    "mask": 20,
+    "n": 2,
+    "w": [
+      4,
+      8,
+      8,
+      16
+    ],
+    "rep": 5,
+    "orbit": 12,
+    "values": [
+      {
+        "tag": "P6weak",
+        "p": [
+          "471299276254990",
+          "471302022026627"
+        ],
+        "margin": [
+          "14348988986686",
+          "14350361872505"
+        ],
+        "subtractionMargin": [
+          "14348771213574",
+          "14350579650117"
+        ],
+        "numberMargin": [
+          "-77081734738251",
+          "222222222222223"
+        ],
+        "contrastP": [
+          "467711685786863",
+          "467714774779955"
+        ],
+        "contrastProductMargin": [
+          "-11635165167756",
+          "-11633620671208"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": false,
+        "contrastStrict": false,
+        "contrastProvenFailure": true
+      },
+      {
+        "tag": "P6strong",
+        "p": [
+          "443584649085512",
+          "443589786588778"
+        ],
+        "margin": [
+          "28205106705611",
+          "28207675457244"
+        ],
+        "subtractionMargin": [
+          "28204212867375",
+          "28208569318020"
+        ],
+        "numberMargin": [
+          "-160388304885640",
+          "222222222222223"
+        ],
+        "contrastP": [
+          "436532730221202",
+          "436538509912375"
+        ],
+        "contrastProductMargin": [
+          "3952967266034",
+          "3955857111622"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": false,
+        "contrastStrict": true,
+        "contrastProvenFailure": false
+      }
+    ],
+    "contrastLower": "13854744833106",
+    "contrastGate": true
+  },
+  {
+    "mask": 21,
+    "n": 3,
+    "w": [
+      0,
+      0,
+      0,
+      36
+    ],
+    "rep": 21,
+    "orbit": 2,
+    "values": [
+      {
+        "tag": "P6weak",
+        "p": [
+          "471114065414831",
+          "471117705538230"
+        ],
+        "margin": [
+          "14441147230885",
+          "14442967292585"
+        ],
+        "subtractionMargin": [
+          "14440918920535",
+          "14443195607982"
+        ],
+        "numberMargin": [
+          "-61383797552836",
+          "250000000000000"
+        ],
+        "contrastP": [
+          "471114065414831",
+          "471117705538230"
+        ],
+        "contrastProductMargin": [
+          "14441147230885",
+          "14442967292585"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": true,
+        "contrastStrict": true,
+        "contrastProvenFailure": false
+      },
+      {
+        "tag": "P6strong",
+        "p": [
+          "439005609060481",
+          "439012400049916"
+        ],
+        "margin": [
+          "30493799975042",
+          "30497195469760"
+        ],
+        "subtractionMargin": [
+          "30492794722495",
+          "30498200747546"
+        ],
+        "numberMargin": [
+          "-137545353554201",
+          "250000000000000"
+        ],
+        "contrastP": [
+          "439005609060481",
+          "439012400049916"
+        ],
+        "contrastProductMargin": [
+          "30493799975042",
+          "30497195469760"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": true,
+        "contrastStrict": true,
+        "contrastProvenFailure": false
+      }
+    ],
+    "contrastLower": "16050832682457",
+    "contrastGate": true
+  },
+  {
+    "mask": 22,
+    "n": 3,
+    "w": [
+      0,
+      8,
+      24,
+      4
+    ],
+    "rep": 11,
+    "orbit": 12,
+    "values": [
+      {
+        "tag": "P6weak",
+        "p": [
+          "466332768269485",
+          "466335435349036"
+        ],
+        "margin": [
+          "16832282325482",
+          "16833615865258"
+        ],
+        "subtractionMargin": [
+          "16832053580948",
+          "16833844614856"
+        ],
+        "numberMargin": [
+          "-90378263917766",
+          "250000000000000"
+        ],
+        "contrastP": [
+          "466332768269485",
+          "466335435349036"
+        ],
+        "contrastProductMargin": [
+          "16832282325482",
+          "16833615865258"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": true,
+        "contrastStrict": true,
+        "contrastProvenFailure": false
+      },
+      {
+        "tag": "P6strong",
+        "p": [
+          "434497700890046",
+          "434502689762275"
+        ],
+        "margin": [
+          "32748655118862",
+          "32751149554977"
+        ],
+        "subtractionMargin": [
+          "32747725886421",
+          "32752078812798"
+        ],
+        "numberMargin": [
+          "-187405283655454",
+          "250000000000000"
+        ],
+        "contrastP": [
+          "434497700890046",
+          "434502689762275"
+        ],
+        "contrastProductMargin": [
+          "32748655118862",
+          "32751149554977"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": true,
+        "contrastStrict": true,
+        "contrastProvenFailure": false
+      }
+    ],
+    "contrastLower": "15915039253604",
+    "contrastGate": true
+  },
+  {
+    "mask": 23,
+    "n": 4,
+    "w": [
+      4,
+      8,
+      8,
+      16
+    ],
+    "rep": 5,
+    "orbit": 12,
+    "values": [
+      {
+        "tag": "P6weak",
+        "p": [
+          "471299276254990",
+          "471302022026627"
+        ],
+        "margin": [
+          "14348988986686",
+          "14350361872505"
+        ],
+        "subtractionMargin": [
+          "14348771213574",
+          "14350579650117"
+        ],
+        "numberMargin": [
+          "-77081734738251",
+          "222222222222223"
+        ],
+        "contrastP": [
+          "467711685786863",
+          "467714774779955"
+        ],
+        "contrastProductMargin": [
+          "-11635165167756",
+          "-11633620671208"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": false,
+        "contrastStrict": false,
+        "contrastProvenFailure": true
+      },
+      {
+        "tag": "P6strong",
+        "p": [
+          "443584649085512",
+          "443589786588778"
+        ],
+        "margin": [
+          "28205106705611",
+          "28207675457244"
+        ],
+        "subtractionMargin": [
+          "28204212867375",
+          "28208569318020"
+        ],
+        "numberMargin": [
+          "-160388304885640",
+          "222222222222223"
+        ],
+        "contrastP": [
+          "436532730221202",
+          "436538509912375"
+        ],
+        "contrastProductMargin": [
+          "3952967266034",
+          "3955857111622"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": false,
+        "contrastStrict": true,
+        "contrastProvenFailure": false
+      }
+    ],
+    "contrastLower": "13854744833106",
+    "contrastGate": true
+  },
+  {
+    "mask": 24,
+    "n": 2,
+    "w": [
+      4,
+      24,
+      8,
+      0
+    ],
+    "rep": 3,
+    "orbit": 12,
+    "values": [
+      {
+        "tag": "P6weak",
+        "p": [
+          "467007561059090",
+          "467009810193753"
+        ],
+        "margin": [
+          "16495094903123",
+          "16496219470455"
+        ],
+        "subtractionMargin": [
+          "16494833072458",
+          "16496481305642"
+        ],
+        "numberMargin": [
+          "-115642345780509",
+          "222222222222223"
+        ],
+        "contrastP": [
+          "462883506191476",
+          "462886036467972"
+        ],
+        "contrastProductMargin": [
+          "-9220796011764",
+          "-9219530873515"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": false,
+        "contrastStrict": false,
+        "contrastProvenFailure": true
+      },
+      {
+        "tag": "P6strong",
+        "p": [
+          "441498213684536",
+          "441502456509642"
+        ],
+        "margin": [
+          "29248771745179",
+          "29250893157732"
+        ],
+        "subtractionMargin": [
+          "29247801045589",
+          "29251863880039"
+        ],
+        "numberMargin": [
+          "-224905679963435",
+          "222222222222223"
+        ],
+        "contrastP": [
+          "434185490395103",
+          "434190263573347"
+        ],
+        "contrastProductMargin": [
+          "5127090435548",
+          "5129477024672"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": true,
+        "contrastStrict": true,
+        "contrastProvenFailure": false
+      }
+    ],
+    "contrastLower": "12752552274724",
+    "contrastGate": true
+  },
+  {
+    "mask": 25,
+    "n": 3,
+    "w": [
+      0,
+      8,
+      24,
+      4
+    ],
+    "rep": 11,
+    "orbit": 12,
+    "values": [
+      {
+        "tag": "P6weak",
+        "p": [
+          "466332768269485",
+          "466335435349036"
+        ],
+        "margin": [
+          "16832282325482",
+          "16833615865258"
+        ],
+        "subtractionMargin": [
+          "16832053580948",
+          "16833844614856"
+        ],
+        "numberMargin": [
+          "-90378263917766",
+          "250000000000000"
+        ],
+        "contrastP": [
+          "466332768269485",
+          "466335435349036"
+        ],
+        "contrastProductMargin": [
+          "16832282325482",
+          "16833615865258"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": true,
+        "contrastStrict": true,
+        "contrastProvenFailure": false
+      },
+      {
+        "tag": "P6strong",
+        "p": [
+          "434497700890046",
+          "434502689762275"
+        ],
+        "margin": [
+          "32748655118862",
+          "32751149554977"
+        ],
+        "subtractionMargin": [
+          "32747725886421",
+          "32752078812798"
+        ],
+        "numberMargin": [
+          "-187405283655454",
+          "250000000000000"
+        ],
+        "contrastP": [
+          "434497700890046",
+          "434502689762275"
+        ],
+        "contrastProductMargin": [
+          "32748655118862",
+          "32751149554977"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": true,
+        "contrastStrict": true,
+        "contrastProvenFailure": false
+      }
+    ],
+    "contrastLower": "15915039253604",
+    "contrastGate": true
+  },
+  {
+    "mask": 26,
+    "n": 3,
+    "w": [
+      0,
+      8,
+      24,
+      4
+    ],
+    "rep": 11,
+    "orbit": 12,
+    "values": [
+      {
+        "tag": "P6weak",
+        "p": [
+          "466332768269485",
+          "466335435349036"
+        ],
+        "margin": [
+          "16832282325482",
+          "16833615865258"
+        ],
+        "subtractionMargin": [
+          "16832053580948",
+          "16833844614856"
+        ],
+        "numberMargin": [
+          "-90378263917766",
+          "250000000000000"
+        ],
+        "contrastP": [
+          "466332768269485",
+          "466335435349036"
+        ],
+        "contrastProductMargin": [
+          "16832282325482",
+          "16833615865258"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": true,
+        "contrastStrict": true,
+        "contrastProvenFailure": false
+      },
+      {
+        "tag": "P6strong",
+        "p": [
+          "434497700890046",
+          "434502689762275"
+        ],
+        "margin": [
+          "32748655118862",
+          "32751149554977"
+        ],
+        "subtractionMargin": [
+          "32747725886421",
+          "32752078812798"
+        ],
+        "numberMargin": [
+          "-187405283655454",
+          "250000000000000"
+        ],
+        "contrastP": [
+          "434497700890046",
+          "434502689762275"
+        ],
+        "contrastProductMargin": [
+          "32748655118862",
+          "32751149554977"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": true,
+        "contrastStrict": true,
+        "contrastProvenFailure": false
+      }
+    ],
+    "contrastLower": "15915039253604",
+    "contrastGate": true
+  },
+  {
+    "mask": 27,
+    "n": 4,
+    "w": [
+      4,
+      0,
+      32,
+      0
+    ],
+    "rep": 9,
+    "orbit": 6,
+    "values": [
+      {
+        "tag": "P6weak",
+        "p": [
+          "470809694305544",
+          "470811963670305"
+        ],
+        "margin": [
+          "14594018164847",
+          "14595152847228"
+        ],
+        "subtractionMargin": [
+          "14593844015104",
+          "14595327001466"
+        ],
+        "numberMargin": [
+          "-67515590060922",
+          "222222222222223"
+        ],
+        "contrastP": [
+          "467160906093737",
+          "467163459129093"
+        ],
+        "contrastProductMargin": [
+          "-11359507342325",
+          "-11358230824645"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": false,
+        "contrastStrict": false,
+        "contrastProvenFailure": true
+      },
+      {
+        "tag": "P6strong",
+        "p": [
+          "441163176316055",
+          "441167406380272"
+        ],
+        "margin": [
+          "29416296809864",
+          "29418411841973"
+        ],
+        "subtractionMargin": [
+          "29415555853088",
+          "29419152821253"
+        ],
+        "numberMargin": [
+          "-145730859909096",
+          "222222222222223"
+        ],
+        "contrastP": [
+          "433808573355562",
+          "433813332177806"
+        ],
+        "contrastProductMargin": [
+          "5315556133319",
+          "5317935544442"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": true,
+        "contrastStrict": true,
+        "contrastProvenFailure": false
+      }
+    ],
+    "contrastLower": "14821143962636",
+    "contrastGate": true
+  },
+  {
+    "mask": 28,
+    "n": 3,
+    "w": [
+      0,
+      32,
+      0,
+      4
+    ],
+    "rep": 7,
+    "orbit": 6,
+    "values": [
+      {
+        "tag": "P6weak",
+        "p": [
+          "462530635023031",
+          "462533281872484"
+        ],
+        "margin": [
+          "18733359063758",
+          "18734682488485"
+        ],
+        "subtractionMargin": [
+          "18733042638303",
+          "18734998919032"
+        ],
+        "numberMargin": [
+          "-138505019637353",
+          "250000000000000"
+        ],
+        "contrastP": [
+          "462530635023031",
+          "462533281872484"
+        ],
+        "contrastProductMargin": [
+          "18733359063758",
+          "18734682488485"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": true,
+        "contrastStrict": true,
+        "contrastProvenFailure": false
+      },
+      {
+        "tag": "P6strong",
+        "p": [
+          "434832738258528",
+          "434837739891644"
+        ],
+        "margin": [
+          "32581130054178",
+          "32583630870736"
+        ],
+        "subtractionMargin": [
+          "32579971078922",
+          "32584789871584"
+        ],
+        "numberMargin": [
+          "-266580103709793",
+          "250000000000000"
+        ],
+        "contrastP": [
+          "434832738258528",
+          "434837739891644"
+        ],
+        "contrastProductMargin": [
+          "32581130054178",
+          "32583630870736"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": true,
+        "contrastStrict": true,
+        "contrastProvenFailure": false
+      }
+    ],
+    "contrastLower": "13846447565693",
+    "contrastGate": true
+  },
+  {
+    "mask": 29,
+    "n": 4,
+    "w": [
+      4,
+      8,
+      8,
+      16
+    ],
+    "rep": 5,
+    "orbit": 12,
+    "values": [
+      {
+        "tag": "P6weak",
+        "p": [
+          "471299276254990",
+          "471302022026627"
+        ],
+        "margin": [
+          "14348988986686",
+          "14350361872505"
+        ],
+        "subtractionMargin": [
+          "14348771213574",
+          "14350579650117"
+        ],
+        "numberMargin": [
+          "-77081734738251",
+          "222222222222223"
+        ],
+        "contrastP": [
+          "467711685786863",
+          "467714774779955"
+        ],
+        "contrastProductMargin": [
+          "-11635165167756",
+          "-11633620671208"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": false,
+        "contrastStrict": false,
+        "contrastProvenFailure": true
+      },
+      {
+        "tag": "P6strong",
+        "p": [
+          "443584649085512",
+          "443589786588778"
+        ],
+        "margin": [
+          "28205106705611",
+          "28207675457244"
+        ],
+        "subtractionMargin": [
+          "28204212867375",
+          "28208569318020"
+        ],
+        "numberMargin": [
+          "-160388304885640",
+          "222222222222223"
+        ],
+        "contrastP": [
+          "436532730221202",
+          "436538509912375"
+        ],
+        "contrastProductMargin": [
+          "3952967266034",
+          "3955857111622"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": false,
+        "contrastStrict": true,
+        "contrastProvenFailure": false
+      }
+    ],
+    "contrastLower": "13854744833106",
+    "contrastGate": true
+  },
+  {
+    "mask": 30,
+    "n": 4,
+    "w": [
+      4,
+      24,
+      8,
+      0
+    ],
+    "rep": 3,
+    "orbit": 12,
+    "values": [
+      {
+        "tag": "P6weak",
+        "p": [
+          "467007561059090",
+          "467009810193753"
+        ],
+        "margin": [
+          "16495094903123",
+          "16496219470455"
+        ],
+        "subtractionMargin": [
+          "16494833072458",
+          "16496481305642"
+        ],
+        "numberMargin": [
+          "-115642345780509",
+          "222222222222223"
+        ],
+        "contrastP": [
+          "462883506191476",
+          "462886036467972"
+        ],
+        "contrastProductMargin": [
+          "-9220796011764",
+          "-9219530873515"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": false,
+        "contrastStrict": false,
+        "contrastProvenFailure": true
+      },
+      {
+        "tag": "P6strong",
+        "p": [
+          "441498213684536",
+          "441502456509642"
+        ],
+        "margin": [
+          "29248771745179",
+          "29250893157732"
+        ],
+        "subtractionMargin": [
+          "29247801045589",
+          "29251863880039"
+        ],
+        "numberMargin": [
+          "-224905679963435",
+          "222222222222223"
+        ],
+        "contrastP": [
+          "434185490395103",
+          "434190263573347"
+        ],
+        "contrastProductMargin": [
+          "5127090435548",
+          "5129477024672"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": true,
+        "contrastStrict": true,
+        "contrastProvenFailure": false
+      }
+    ],
+    "contrastLower": "12752552274724",
+    "contrastGate": true
+  },
+  {
+    "mask": 31,
+    "n": 5,
+    "w": [
+      16,
+      8,
+      8,
+      4
+    ],
+    "rep": 1,
+    "orbit": 12,
+    "values": [
+      {
+        "tag": "P6weak",
+        "p": [
+          "480927921116713",
+          "480929453513883"
+        ],
+        "margin": [
+          "9535273243058",
+          "9536039441644"
+        ],
+        "subtractionMargin": [
+          "9535131573396",
+          "9536181114123"
+        ],
+        "numberMargin": [
+          "-56620468887305",
+          "138888888888889"
+        ],
+        "contrastP": [
+          "465670258010083",
+          "465673016324990"
+        ],
+        "contrastProductMargin": [
+          "-93947619273607",
+          "-93946240116152"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": false,
+        "contrastStrict": false,
+        "contrastProvenFailure": true
+      },
+      {
+        "tag": "P6strong",
+        "p": [
+          "463916112732019",
+          "463918986572139"
+        ],
+        "margin": [
+          "18040506713930",
+          "18041943633991"
+        ],
+        "subtractionMargin": [
+          "18039947959877",
+          "18042502402172"
+        ],
+        "numberMargin": [
+          "-114539853700906",
+          "138888888888889"
+        ],
+        "contrastP": [
+          "435049002917634",
+          "435054175829850"
+        ],
+        "contrastProductMargin": [
+          "-78638199026037",
+          "-78635612569928"
+        ],
+        "primary": true,
+        "subtractionGate": true,
+        "numberGate": false,
+        "contrastGate": false,
+        "contrastStrict": false,
+        "contrastProvenFailure": true
+      }
+    ],
+    "contrastLower": "8504467272286",
+    "contrastGate": true
+  }
+]
