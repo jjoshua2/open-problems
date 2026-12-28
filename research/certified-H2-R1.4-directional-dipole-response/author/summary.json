@@ -1,0 +1,21 @@
+{
+  "T": {
+    "lower": "990009970",
+    "upper": "190089164897819",
+    "priorGaussianLower": "723701069"
+  },
+  "Z": {
+    "lower": "1671157016",
+    "upper": "208877846015506",
+    "priorGaussianLower": "1155436371"
+  },
+  "global": "338886290081295",
+  "projectedU": "-1172557355379/1000000000000",
+  "odd": "-134338194741/125000000000",
+  "Pi": "-213996717143/200000000000",
+  "primaryBoth": true,
+  "secondaryNonzeroBoth": true,
+  "materialTransverse": false,
+  "materialLongitudinal": true,
+  "ordering": false
+}

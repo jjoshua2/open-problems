@@ -1,0 +1,18 @@
+{
+  "scope": "author exact pending independent audit",
+  "files": {
+    "README.md": "24b29678108bf1c3b8f9fa3852b2dd17aed6f9f8",
+    "verify.js": "efbec0d17919158e3e5a696bea984935d77e6fbc",
+    "rows.json": "dc1a579d4b5f2cf5c8a24190fb88e761a6262c9c",
+    "summary.json": "21d1d7ce3974cef3266ac07c81e2e8ff73548533",
+    "preregister.md": "e90f88dc3fb2cd9306d5b24d33ba473c3dc38219",
+    "implementation-lock.md": "b54e83e6b2f5a99ee41e9c91f9435faf759a8636",
+    "postscreen-rescue.md": "b57fab395e7ddcf29bf27f6e75b81f5847105b46",
+    "prior-structured.json": "892171fbc55e46bfa6464b363157954a11d321f4",
+    "prior-structured80-rows.json": "349a19d25199607016608ff16ca054bc15c1cfeb",
+    "prior-energy-peer": "1c9e5faed902b7b6d0837f3859a510ec9e14e917",
+    "prior-rank2-peer": "5d4e17995d0034631f0522d0a1a7c02232f410e6",
+    "prior-axial-peer": "55aa378e29ba4627f889a4e732fb4d636cc6b538",
+    "source.json": "e9c58cb7f331dda7cbec8119559f5a449a1b4a91"
+  }
+}

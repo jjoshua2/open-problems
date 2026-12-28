@@ -929,3 +929,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Correct reachable channel and explicit stronger-control nonwin in ECP static transfer
 
 [Na ccECP independent PASS](research/certified-Na-ccECP-heldout-optical-static/independent/README.md): fixed optical moment method transfers, named ccECP response <other Na, generic weaker pole can paradoxically relax fixed tangent parameter and give stronger lower, preserves control rather than overclaim specific-p advantage. Upper material gain nonwin, width passes. [HeH+ structured lower independent PASS](research/certified-HeHplus-structured-directional-response-lower/independent/README.md): fixed directional derivative Hellinger and separately frozen higher-order cubic rescue raise lower endpoints after initial narrow fail, actual caps/ordering unchanged, no fitting.
+
+## Short molecule directional poles and symmetry projection tighten response but remain coarse
+
+[H2 R1.4 independent PASS](research/certified-H2-R1.4-directional-dipole-response/independent/README.md): fixed projected q and odd singlet rank-one reserve/Π pole give substantially tighter global-gap TRK caps, still far from precise physical α; transverse staged cubic lower narrowly fails .001, longitudinal passes. Auxiliary trial not a new energy; no ordering. Keep this distinct from stretched R10/R15.
