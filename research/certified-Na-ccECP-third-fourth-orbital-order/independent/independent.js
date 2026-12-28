@@ -1,0 +1,34 @@
+function barePotential(step=1,t=4){
+ const S=10n**40n,fl=(a,b)=>a>=0n?a/b:-((-a+b-1n)/b),ce=(a,b)=>-fl(-a,b),I=(n,d=1n)=>[fl(BigInt(n)*S,BigInt(d)),ce(BigInt(n)*S,BigInt(d))],plus=(a,b)=>[a[0]+b[0],a[1]+b[1]],neg=a=>[-a[1],-a[0]],sub=(a,b)=>plus(a,neg(b)),mul=(a,b)=>{let p=[a[0]*b[0],a[0]*b[1],a[1]*b[0],a[1]*b[1]].sort((a,b)=>a<b?-1:a>b?1:0);return[fl(p[0],S),ce(p[3],S)]},div=(a,b)=>{if(b[0]<=0n)throw Error("den");return mul(a,[fl(S*S,b[1]),ce(S*S,b[0])])},sc=(a,n,d=1n)=>mul(a,I(n,d)),pow=(a,k)=>{let z=I(1);for(let j=0;j<k;j++)z=mul(z,a);return z},one=I(1),zero=I(0);
+ function dec(s){let neg=s[0]==="-";if(neg)s=s.slice(1);let[a,b=""]=s.split(".");return I(BigInt(a+b)*(neg?-1n:1n),10n**BigInt(b.length))}
+ function expNeg(x){if(x[0]<0n)throw Error("negative");if(x[0]>=120n*S)return[0n,1n];let y=x.slice(),h=0;while(y[1]>S/8n){y=[fl(y[0],2n),ce(y[1],2n)];h++}let t=one,z=one;for(let k=1;k<=40;k++){t=sc(mul(t,y),1,k);z=plus(z,t)}let n=sc(mul(t,y),1,41),tail=div(n,sub(one,sc(y,1,42)));let l=fl(S*S,z[1]+tail[1]),u=ce(S*S,z[0]);while(h--){l=fl(l*l,S);u=ce(u*u,S)}return[l,u]}
+ let A=dec("4.311678"),B=dec("1.925689"),C=dec("1.549498"),c=dec("4.311678"),d=dec("-2.083137"),F=dec("1"),g=dec("0"),channels=[[["5.377666","6.234064"],["1.408414","9.075931"]],[["1.379949","3.232724"],["0.862453","2.494079"]]].map(a=>a.map(([u,v])=>[dec(u),dec(v)]));
+ // grid denominators 4000; step=1 is fine h=.00125/.0025/.01/.04. step=2 doubles.
+ let nodes=[0];while(nodes.at(-1)<160000){let x=nodes.at(-1),h=step*(x<16000?5:x<32000?10:x<64000?40:160);nodes.push(Math.min(160000,x+h))}
+ function node(i){let r=I(i,4000),sq=pow(r,2),ea=expNeg(mul(A,sq)),eb=expNeg(mul(B,sq)),ec=expNeg(mul(C,sq)),f=i?div(sub(ea,one),r):zero,ef=expNeg(mul(F,sq)),reserve=zero,V=plus(plus(plus(plus(f,mul(c,mul(r,eb))),mul(d,ec)),mul(g,ef)),reserve);let ex=channels.map(ch=>ch.map(([u,v])=>expNeg(mul(u,sq)))),values=channels.map((ch,j)=>ch.reduce((z,[u,v],k)=>plus(z,mul(v,ex[j][k])),V));return{r,ea,eb,ec,ef,V,ex,values}}
+ if(!Number.isSafeInteger(t)||t<=0||!nodes.includes(8000*t))throw Error("kink");let prev=node(nodes[0]),cells=[];for(let i=1;i<nodes.length;i++){let next=node(nodes[i]),x=prev.r,y=next.r,h=I(nodes[i]-nodes[i-1],4000);
+ // absolute upper second derivative for canceled local f=(exp(-Ar²)-1)/r from integral representation or direct expression.
+ let f1=plus(sc(mul(pow(A,2),y),3),sc(mul(pow(A,3),pow(y,3)),4,3)),f=f1;
+ if(nodes[i-1]>0){let f2=plus(mul(plus(sc(mul(pow(A,2),y),4),div(sc(A,2),x)),prev.ea),div(sc(sub(one,next.ea),2),pow(x,3)));if(f2[1]<f1[1])f=f2}
+ let br=mul(c,mul(plus(sc(mul(pow(B,2),pow(y,3)),4),sc(mul(B,y),6)),prev.eb)),gaussC=mul(neg(d),mul(plus(sc(mul(pow(C,2),pow(y,2)),4),sc(C,2)),prev.ec)),gaussF=mul(neg(g),mul(plus(sc(mul(pow(F,2),pow(y,2)),4),sc(F,2)),prev.ef)),curv=plus(plus(plus(f,br),gaussC),gaussF),errLocal=sc(mul(curv,pow(h,2)),1,8)[1],errs=channels.map((ch,j)=>sc(mul(ch.reduce((z,[u,v],k)=>plus(z,mul(v,mul(plus(sc(mul(pow(u,2),pow(y,2)),4),sc(u,2)),prev.ex[j][k]))),curv),pow(h,2)),1,8)[1]),lo=errs.map((e,j)=>[prev.values[j][0]-e,next.values[j][0]-e]),hi=errs.map((e,j)=>[prev.values[j][1]+e,next.values[j][1]+e]);cells.push({i0:nodes[i-1],i1:nodes[i],lo:lo[0],hi:hi[0],pLo:lo[1],pHi:hi[1],localLo:[prev.V[0]-errLocal,next.V[0]-errLocal],localHi:[prev.V[1]+errLocal,next.V[1]+errLocal],err:errs.map(String)});prev=next}
+ return {S:String(S),nodes,cells}}
+
+function naAudit(z,prior,q,old){
+const S=BigInt(z.S),U=4000n,fl=(a,b)=>a>=0n?a/b:-((-a+b-1n)/b),ce=(a,b)=>-fl(-a,b),min=(a,b)=>a<b?a:b,max=(a,b)=>a>b?a:b,abs=x=>x>=0n?x:-x,en=(a,b)=>[fl(a,b),ce(a,b)];function divide(a,b){if(b[0]<=0n&&b[1]>=0n)throw Error("zero");let v=[];for(let x of a)for(let y of b)v.push(...(y>0n?en(x,y):en(-x,-y)));return[v.reduce(min),v.reduce(max)]}
+let out=[];
+for(let gate of old.g)for(let E of [gate.x,gate.x+1]){let l=gate.l,sharp=gate.sharp,n=z.cells.length,diag=Array.from({length:n},()=>[0n,0n]),off=[];
+for(let [i,c]of z.cells.entries()){let h=BigInt(c.i1-c.i0),base=(l===0?c.lo:l===1?c.pLo:c.localLo).map(BigInt);if(l){let y=BigInt(c.i1),x=BigInt(c.i0),t=x+y,L=BigInt(l*(l+1));if(sharp&&c.i0>=100)base=base.map((v,j)=>v+fl(2n*L*U*U*S*(3n*t-4n*(j?y:x)),t**3n));else{let g=fl(L*U*U*S,2n*y*y);base=base.map(v=>v+g)}}let p=base[0]-BigInt(E)*S/1000000n,b=base[1]-base[0],Knum=9n*S*U*U+2n*h*h*min(p,p+b),Kden=2n*h*h*S;if(Knum<=0n)throw Error("K");let A=[p*S*Knum-p*p*Kden,b*S*Knum-2n*p*b*Kden,-b*b*Kden];function m(a,b,st){let P=[0n,0n,0n,0n,0n];for(let i=0;i<3;i++)for(let j=0;j<2;j++)for(let k=0;k<2;k++)P[i+j+k]+=A[i]*a[j]*b[k];let num=P.reduce((s,v,j)=>s+v*60n/BigInt(j+1),0n)*h,den=60n*U*S*S*Knum;return en((num*2n*h+BigInt(st)*U*den)*S,den*2n*h)}
+let L=m([1n,-1n],[1n,-1n],1),C=m([1n,-1n],[0n,1n],-1),R=m([0n,1n],[0n,1n],1);if(i){diag[i-1]=diag[i-1].map((v,j)=>v+L[j]);off.push(C)}diag[i]=diag[i].map((v,j)=>v+R[j])}
+let p=diag.at(-1),neg=0,margin=null;for(let i=n-1;i>=0;i--){if(p[0]<=0n&&p[1]>=0n)throw Error("ambiguous");if(p[1]<0n)neg++;let a=p[0]>0n?p[0]:-p[1];margin=margin===null?a:min(margin,a);if(i){let[x,y]=off[i-1],a=x<=0n&&y>=0n?0n:min(x*x,y*y),b=max(x*x,y*y),v=divide([a,b],p);p=[diag[i-1][0]-v[1],diag[i-1][1]-v[0]]}}
+let expected=E===gate.x?gate.actual.negative:gate.next.negative;if(neg!==expected)throw Error("inertia");out.push({l,E,sharp,neg,margin:String(margin)})}
+function upper(qs,l){let Q=qs.map(v=>v.map(BigInt)),mat=[],ang=BigInt(l*(l+1)/2);for(let i=0;i<Q.length;i++)for(let j=i;j<Q.length;j++){let N=0n,Hlo=0n,Hhi=0n;for(let [k,c]of z.cells.entries()){let x=BigInt(c.i0),y=BigInt(c.i1),h=y-x,a=Q[i][k],b=Q[i][k+1]-a,d=Q[j][k],e=Q[j][k+1]-d;if(k===0&&(a||d))throw Error("origin");let P=[a*d,a*e+b*d,b*e],V=(l===1?c.pHi:c.localHi).map(BigInt),v=V[0],w=V[1]-v;
+N+=h*(6n*P[0]+3n*P[1]+2n*P[2]);let add=(num,den)=>{let [l,u]=en(num,den);Hlo+=l;Hhi+=u};add(U*b*e*S,2n*h);let poly=[P[0]*v,P[0]*w+P[1]*v,P[1]*w+P[2]*v,P[2]*w];add(h*poly.reduce((s,p,i)=>s+p*12n/BigInt(i+1),0n),12n*U);
+if(k===0)add(ang*S*U*b*e,h);else{let C=[P[0]*y*y,P[1]*y*y+P[0]*(x*x-y*y),P[2]*y*y+P[1]*(x*x-y*y),P[2]*(x*x-y*y)];add(ang*S*U*h*C.reduce((s,p,i)=>s+p*12n/BigInt(i+1),0n),12n*x*x*y*y)}
+}mat.push({i,j,N,Hlo,Hhi})}
+return mat}
+let P=upper([prior.q[1],q.p2],1),D=upper([q.d1],2)[0],g=P[0].N*P[2].N-P[1].N**2n;if(g<=0n)throw Error("Gram");
+function gate(E){let t=BigInt(E)*S/1000000n,lo=v=>t*v.N-6n*U*v.Hhi,hi=v=>t*v.N-6n*U*v.Hlo,x=lo(P[0]),y=lo(P[2]),p=lo(P[1]),q=hi(P[1]),det=x*y-max(abs(p),abs(q))**2n;return {E,x,y,p,q,det,pass:x>0n&&y>0n&&det>0n}}
+let good=gate(-50726),bad=gate(-50727),u=ce(D.Hhi*6n*U*10n**12n,D.N*S);if(!good.pass||bad.pass||String(u)!==old.d.upper12||String(g)!==old.p2.gram)throw Error("upper");
+return JSON.parse(JSON.stringify({out,P,D,g,good,bad,u},(k,v)=>typeof v==="bigint"?String(v):v))}
+
+const fs=require('fs'),read=x=>JSON.parse(fs.readFileSync(x));console.log(JSON.stringify(naAudit(barePotential(1),read('prior-inputs.json'),read('q.json'),read('rows.json')),null,2));

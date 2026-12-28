@@ -1,0 +1,23 @@
+{
+  "kind": "Actual Na ccECP third D and fourth P2 opposite orbital order strict heldout author exact",
+  "prereg": "80b45c1d187eb1728420366c315f77592f36fdd3",
+  "files": {
+    "README.md": "0cbab3075a74fce81ad50e977eab8b314be14b43",
+    "verify.js": "9c7ee88d53678bd366e37439fb5d12fa952975ef",
+    "rows.json": "6fd427a795db83108bef77c8a64994e2783e672b",
+    "arithmetic.json": "ebb24cfbebb1503dce91819c7568a59ba755b7b3",
+    "q.json": "ccfac58b03233663f201bfb01d595f65ac573cbc",
+    "sourceReads.json": "b816932fbc50ae16be49fc2b0d77d3aafc5c7d6a",
+    "replay.js": "c3f07da4ba19e8be433dc9f0dd9d10beb95c86d8"
+  },
+  "prior": {
+    "author": "d42c8ba928d0744d8b8ad7a2657d40bc272fda04",
+    "peer": "441b09593f398203e1ecfaf32c423ea2496492d9",
+    "inputs": "048d9a4bcf15fd0dc04e6d8eaabe1cd483d88994",
+    "rows": "0f7a9627ff40f31f673d0db0fa304a726d89e502",
+    "donorLi": "28035e098b964ef38ee33a275b99b9ce3b0d037f",
+    "source": "0f5e5d9c1ce8fb0b79c6f262798f3dc2568a385d",
+    "table": "47de56dd165149bedb1a3bd5a1eef1a93139b889"
+  },
+  "scope": "exact angular full radial spectral order, independent pending; no optical strength or energy update, no refs"
+}

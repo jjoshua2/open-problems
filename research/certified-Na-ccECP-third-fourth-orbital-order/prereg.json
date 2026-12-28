@@ -1,0 +1,14 @@
+{
+  "target": "actual Na ccECP distinct third ^2D and fourth ^2P2 orbital-order heldout (not previously audited second S or dipole)",
+  "source": "0f5e5d9c1ce8fb0b79c6f262798f3dc2568a385d",
+  "table": "47de56dd165149bedb1a3bd5a1eef1a93139b889",
+  "priorSpectralAuthor": "d42c8ba928d0744d8b8ad7a2657d40bc272fda04",
+  "priorSpectralPeer": "441b09593f398203e1ecfaf32c423ea2496492d9",
+  "priorRows": "0f7a9627ff40f31f673d0db0fa304a726d89e502",
+  "priorInputs": "048d9a4bcf15fd0dc04e6d8eaabe1cd483d88994",
+  "donorLiThirdFourth": "28035e098b964ef38ee33a275b99b9ce3b0d037f",
+  "fixed": "Same 6201 grid R40 and literal Na ccECP p/local channels. Prior q_p1 unchanged. One p2 proposal at prior floor−.002=−.052733 and one d1 proposal shift−.057549, fixed20 iterations r^(l+1)e^(−r/3), rounded1e12; freeze before exact upper. Same common affine upper + centrifugal chord for signed p rank2 and d rank1, actual local d (no p correction). Full angle channel gates p3,d2,f1 with all higher dominated, prior s3 and p2,d1; fixed constant angular p2/d1 control. No new fits or cap expansion.",
+  "primary": "actual D below radial second P by≥.001 Ha and full third/fourth distinct identity, if all competing channels excluded; width each≤.0001 Ha. Preserve constant control; if p2 fails rank2 upper or other competitor no fourth assertion.",
+  "contrast": "named Li STU/BFD have P2 before D1; opposite order with different element AND literal ECP, not generic trend. No emitted oscillator strength, fine structure, energy change, phase/TDL or all-electron.",
+  "scope": "hosted no refs/VM"
+}

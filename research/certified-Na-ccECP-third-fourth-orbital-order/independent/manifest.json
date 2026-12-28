@@ -1,0 +1,13 @@
+{
+  "author": "1598e0af16dfd92cdb0cba19c7b7b59e1f9fe043",
+  "prior": "441b09593f398203e1ecfaf32c423ea2496492d9",
+  "source": "0f5e5d9c1ce8fb0b79c6f262798f3dc2568a385d",
+  "table": "47de56dd165149bedb1a3bd5a1eef1a93139b889",
+  "q": "ccfac58b03233663f201bfb01d595f65ac573cbc",
+  "priorQ": "048d9a4bcf15fd0dc04e6d8eaabe1cd483d88994",
+  "donor": "28035e098b964ef38ee33a275b99b9ce3b0d037f",
+  "independent.js": "cdae3da0c60f0447abd6b6d3ad4c4c20b03f6992",
+  "independent-rows.json": "7acf61ec3af1d58bdc9826c21ed2ab28804e65bc",
+  "arithmetic.json": "ebb24cfbebb1503dce91819c7568a59ba755b7b3",
+  "INDEPENDENT_AUDIT.md": "a63ea2c3e86ae42c6fa520ad5b9040f694b64223"
+}
