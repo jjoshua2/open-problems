@@ -1,0 +1,30 @@
+{
+  "kind": "actual H2 nonseparable Barta exact negative control and continuous family obstruction",
+  "status": "await independent audit; no actual lower",
+  "files": {
+    "prereg": "a880d2c60dda95080e913b0812850d8a1de324c3",
+    "postscreen": "2d850d6bcadaee7187909d5244156eeb0d11955f",
+    "checker": "dd58c4f101939748659bc55c9ddab5b44d403925",
+    "source": "315d81679e34b44f9d5ad70911c4266df8b907dc",
+    "continuous": "adea79a9fd52216a1b586022e757eec9dd67990b",
+    "gridGroups": [
+      "cae2f9f6d6162115caba19f88c00c7cd60143c2e",
+      "23e5c7bee8d02b949ff033351904c122cd41e5d8",
+      "dea7404635ddb739e6327a924e675f8c5436cad2",
+      "2a0793ebd0ae2770a1e4d4ab87971fd81c4c68f0",
+      "4da4f6c3c43d4a8e14301ec0a83039fb2294de7a",
+      "079d865ea36cf6e4d153b4519358a56d602dbc07",
+      "d9b403b35a4d264e4a944f11a610b8028c74375f",
+      "88307735b39dd5b633897fea9893f1667ce530ff",
+      "04907bd112432dc408f1bbd6127b004bced59adb",
+      "d149305284150c0975b07d8135d33d3d0da964c7"
+    ],
+    "readme": "6d855db4bfbb4ddd56844687bf35b510161b115d"
+  },
+  "prior": {
+    "input": "0254b6c07d4702f8033794771257a531b0500287",
+    "rank5": "eea7446d3e40eca685f81c2df9a7054d73fbeee4",
+    "previousBarta": "4ad92199eff8d8e8e267b357ae56b4c9205f468c",
+    "source": "e9c58cb7f331dda7cbec8119559f5a449a1b4a91"
+  }
+}
