@@ -1,0 +1,78 @@
+{
+  "schema": "qmbl-deterministic-receipt-design-v1",
+  "fixture_only": true,
+  "not_for_production": true,
+  "physical_example": {
+    "instance_id": "Fixture/2x2",
+    "H": [
+      [
+        "1",
+        "0.25"
+      ],
+      [
+        "0.25",
+        "1"
+      ]
+    ],
+    "S": [
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "1"
+      ]
+    ],
+    "basis_dimension": 2,
+    "storage_divisor": 1,
+    "analytical_lowest": "0.75"
+  },
+  "claim": {
+    "kind": "finite-variational",
+    "energy_per_site": "0.750000",
+    "decimal_places": 6,
+    "sigma_per_site": null,
+    "samples": null
+  },
+  "review_context": {
+    "origin": "synthetic fixture; no actual approval or run",
+    "code_commit": "FIXTURE-ONLY",
+    "metadata_sha256": "FIXTURE-ONLY",
+    "basis_manifest_sha256": "FIXTURE-ONLY",
+    "instance_source_sha256": "FIXTURE-ONLY",
+    "sanitized_input_sha256": "FIXTURE-ONLY",
+    "units_source": "FIXTURE-ONLY",
+    "runtime_image_digest": "FIXTURE-ONLY",
+    "maintainer_review_id": "FIXTURE-ONLY",
+    "approved_before_execution": false
+  },
+  "cases": [
+    {
+      "name": "numerical pass only",
+      "entrant": {
+        "lower": "0.7499999999999",
+        "upper": "0.7500000000001"
+      },
+      "replay": {
+        "lower": "0.74999999999999",
+        "upper": "0.75000000000001"
+      },
+      "expected_precision": "pass",
+      "expected_publication": "blocked (synthetic, no maintainer run and phase1 guard)"
+    },
+    {
+      "name": "fail even when submitted energy is HIGHER than replay",
+      "entrant": {
+        "lower": "0.7499999999999",
+        "upper": "0.7500000000001"
+      },
+      "replay": {
+        "lower": "0.73999999999999",
+        "upper": "0.74000000000001"
+      },
+      "expected_precision": "fail: outside lower rounding edge and disjoint",
+      "expected_publication": "blocked"
+    }
+  ]
+}

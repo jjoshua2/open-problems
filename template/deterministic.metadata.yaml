@@ -1,0 +1,23 @@
+# Draft deterministic finite-subspace entry (format only; not yet eligible for publication).
+# Do not submit as a measured/verified entry until the maintainer evaluation lane is enabled.
+system: "Example finite variational"
+team: "Example Lab"
+contact: "https://github.com/example"
+ai_involvement: "human"
+instance: "J1J2/square_100_P_0.5"
+energy_per_site: "-0.45" # exact quoted decimal, not a YAML numeric scalar
+sigma_method: "deterministic"
+sigma_per_site: null
+samples: null
+state:
+  framework: "deterministic"
+  code_url: "https://github.com/example/finite/tree/0123456789abcdef0123456789abcdef01234567"
+  licence: "Apache-2.0"
+  deterministic:
+    kind: "finite-variational"
+    runtime: "node"
+    script: "evaluate.mjs"
+    subspace: "Example description only: replace with the complete, physical finite basis and its symmetry restrictions."
+    dimension: 10
+    decimal_places: 2
+date: "2026-10-08"

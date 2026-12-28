@@ -25,6 +25,7 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { parseYaml } from "../scripts/validate.mjs";
+import { legacyFramework } from "../scripts/deterministic.mjs";
 
 const AGREE_SIGMAS = 2.5;
 const RECORD_SIGMAS = 2;
@@ -52,6 +53,9 @@ if (rel.length !== 3 || rel[0].startsWith("..")) {
   process.exit(2);
 }
 const meta = parseYaml(fs.readFileSync(path.join(dir, "metadata.yaml"), "utf8"));
+if (!legacyFramework(meta)) {
+  console.error("deterministic publication is not enabled; missing or unsupported state.framework; no result was written"); process.exit(2);
+}
 // "none" (2026-12-23): an entry of a submitter whose spot check passed, not measured itself. It is listed verified,
 // with no re-measurement; its target, gap and record mark come from the submitted energy against the live target of
 // the QMBL instance file, by the verifier's rule (qrec_verify/instance.py target(): the exact ground-state energy where

@@ -5,7 +5,7 @@
   "description": "One entry: one state of one system on one instance. scripts/validate.mjs checks every metadata.yaml against this file; it reads type, required, properties, additionalProperties, enum, pattern, minimum and minLength.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["system", "team", "contact", "ai_involvement", "instance", "energy_per_site", "state", "compute", "date"],
+  "required": ["system", "team", "contact", "ai_involvement", "instance", "energy_per_site", "state", "date"],
   "properties": {
     "system": {"type": "string", "minLength": 2, "description": "The method or AI system the entry evaluates. One live entry per system and instance: a new entry of the same system replaces the old one."},
     "team": {"type": "string", "minLength": 2, "description": "Who made the entry: names or group."},
@@ -14,7 +14,7 @@
     "ai_model": {"type": ["string", "null"], "minLength": 2, "description": "The AI model or models that did the work, by the name and version their maker gives. Required when ai_involvement is ai or human+ai; null or left out for human."},
     "harness": {"type": ["string", "null"], "minLength": 2, "description": "What ran the AI model: an agent harness such as Claude Code or Codex CLI, or the team's own scripts. Required when ai_involvement is ai or human+ai; null or left out for human."},
     "instance": {"type": "string", "pattern": "^[A-Za-z0-9]+/[A-Za-z0-9_.+-]+$", "description": "A QMBL instance id from targets/v1.json, e.g. J1J2/square_100_P_0.5."},
-    "energy_per_site": {"type": "number", "description": "The entrant's own measurement, per site in the convention qmbl.org prints: S.S per site for spin models, total / N for fermions."},
+    "energy_per_site": {"type": ["number", "string"], "description": "The entrant's own measurement, per site in the convention qmbl.org prints: S.S per site for spin models, total / N for fermions. Legacy sampled/MPS entries require a finite number; draft deterministic entries require a quoted exact decimal string, validated before conversion."},
     "sigma_per_site": {"type": ["number", "null"], "minimum": 0, "description": "Its error bar per site, if you have one: asked for, not required, as for every QMBL row (RULES.md section 6). Null or left out for a deterministic state (an MPS contracted exactly)."},
     "sigma_method": {"type": "string", "enum": ["blocking", "binning", "autocorrelation", "bootstrap", "chains", "deterministic"], "description": "How sigma was estimated; required when sigma_per_site is given."},
     "samples": {"type": ["integer", "null"], "minimum": 1, "description": "Number of samples behind the measurement, if known; null or left out for a deterministic state."},
@@ -23,7 +23,20 @@
       "additionalProperties": false,
       "required": ["framework", "code_url"],
       "properties": {
-        "framework": {"type": "string", "enum": ["flax", "torch", "jax", "julia", "c", "python", "mps"], "description": "How the verifier loads the state (its README, 'The state you submit'): flax (a module returning log psi), torch (an nn.Module), jax (JAX without flax: apply_fn(params, x)), julia (logpsi in a .jl file), c (a shared library exporting logpsi), python (a numpy host function), or mps (an HDF5 file in the verifier's MPS_FORMAT.md, contracted exactly)."},
+        "framework": {"type": "string", "enum": ["flax", "torch", "jax", "julia", "c", "python", "mps", "deterministic"], "description": "How the verifier loads the state (its README, 'The state you submit'): flax (a module returning log psi), torch (an nn.Module), jax (JAX without flax: apply_fn(params, x)), julia (logpsi in a .jl file), c (a shared library exporting logpsi), python (a numpy host function), or mps (an HDF5 file in the verifier's MPS_FORMAT.md, contracted exactly), or deterministic (finite variational metadata only; evaluation not yet enabled)."},
+        "deterministic": {
+          "type": "object", "additionalProperties": false,
+          "required": ["kind", "runtime", "script", "subspace", "dimension", "decimal_places"],
+          "properties": {
+            "kind": {"type": "string", "enum": ["finite-variational"]},
+            "runtime": {"type": "string", "enum": ["node", "python3"]},
+            "script": {"type": "string", "minLength": 1},
+            "subspace": {"type": "string", "minLength": 20},
+            "dimension": {"type": "integer", "minimum": 1},
+            "decimal_places": {"type": "integer", "minimum": 0}
+          },
+          "description": "Format only: proposed finite variational evaluation recipe; not executable by the current maintainer flow."
+        },
         "entry_point": {"type": ["string", "null"], "pattern": "^[A-Za-z0-9_./-]+(\\.py:[A-Za-z_][A-Za-z0-9_]*|\\.jl|\\.so)$", "description": "Inside the code: file.py:NAME for flax, torch, jax and python; file.jl for julia; the built lib.so for c. Null or left out for mps."},
         "build": {"type": ["string", "null"], "description": "Optional shell command run in the code checkout before measuring, e.g. the compile step of a c state."},
         "kernel": {"type": ["string", "null"], "pattern": "^[A-Za-z0-9_./-]+\\.py:[A-Za-z_][A-Za-z0-9_]*$", "description": "Optional file.py:factory for a bounded local-energy kernel (large fermion systems, flax only)."},

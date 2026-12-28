@@ -11,3 +11,9 @@
 - [ ] If this replaces an earlier entry of the same system on this instance, the old folder is removed in this pull request.
 
 QMBL re-measures the state with the [verifier](https://github.com/quantum-many-body-leaderboard/verifier) (two independent measurements) before merging; the result goes to `results/`.
+
+For draft finite deterministic infrastructure only: see `template/deterministic.metadata.yaml`.
+The existing checkboxes apply to the current sampled/MPS submission lane. Deterministic
+metadata is recognized for format review, but deterministic evaluation and publication are
+not enabled; do not add a result or claim verification. A separate maintainer-reviewed
+isolated evaluation lane must be enabled before actual deterministic energy entries can be accepted.

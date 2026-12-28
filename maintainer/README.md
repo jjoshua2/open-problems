@@ -68,3 +68,14 @@ How QMBL turns a pull request into a listed entry. Contributors do not need any 
 6. **Records.** An entry below the target by more than 2 sigma combined is marked as a new record
    on the page. Before saying so anywhere else, re-check the papers citing the instance for a newer
    published energy, as for any record in QMBL.
+
+## Draft finite deterministic format: execution disabled
+
+RULES.md §8.3 permits finite-subspace deterministic variational energies. The metadata schema
+now recognizes a constrained recipe for format review only. **Do not run or accept this recipe**:
+`remeasure.sh`, `publish.mjs`, and `add_second.mjs` reject it, including the `publish none`
+spot-check option, and validation rejects result files referring to these entries. All three legacy paths admit only the seven supported legacy frameworks; missing or unknown framework (including absent submission metadata) fails closed. No shell
+command or arbitrary build field is admitted by this format. A separate maintainer-approved,
+credential-free, no-network isolated evaluator with pinned inputs/runtime, resource limits,
+reference-free Hamiltonian input, exact precision checks and trusted verification receipts must
+be implemented and tested before changing these guards. Existing sampled/MPS handling is unchanged.

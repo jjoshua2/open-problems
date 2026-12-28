@@ -65,22 +65,34 @@ def scalar(s):
     return s
 root = {}; stack = [(-1, root)]
 for raw in open(sys.argv[1], encoding="utf-8").read().splitlines():
+    if "\t" in raw[:len(raw)-len(raw.lstrip())]: sys.exit("metadata.yaml: indent with spaces, not tabs")
     line = strip(raw).rstrip()
     if not line.strip(): continue
     indent = len(line) - len(line.lstrip(" "))
+    if indent % 2: sys.exit("metadata.yaml: indent by two spaces")
     m = re.match(r"([A-Za-z_][A-Za-z0-9_]*):(?:\s+(.*))?$", line[indent:])
     if not m: sys.exit(f"metadata.yaml: expected key: value in {raw!r}")
+    if m.group(1) in ("__proto__", "constructor", "prototype"): sys.exit("metadata.yaml: forbidden metadata key")
     while stack[-1][0] >= indent: stack.pop()
+    if m.group(1) in stack[-1][1]: sys.exit("metadata.yaml: duplicate metadata key")
     if (m.group(2) or "").strip() == "":
         stack[-1][1][m.group(1)] = {}; stack.append((indent, stack[-1][1][m.group(1)]))
     else: stack[-1][1][m.group(1)] = scalar(m.group(2))
 v = root
 for k in sys.argv[2].split("."): v = v.get(k) if isinstance(v, dict) else None
+if sys.argv[2] == "state.framework" and (not isinstance(v, str) or v not in ("flax", "torch", "jax", "julia", "c", "python", "mps", "deterministic")):
+    sys.exit("missing or unsupported state.framework; no code was run")
 print("" if v is None or v == {} else v)
 PY
 }
 
-framework=$(field state.framework); entry_point=$(field state.entry_point); build=$(field state.build)
+framework=$(field state.framework)
+case "$framework" in
+  flax|torch|jax|julia|c|python|mps) ;;
+  deterministic) echo "deterministic evaluation is not enabled; no code was run" >&2; exit 2 ;;
+  *) echo "missing or unsupported state.framework; no code was run" >&2; exit 2 ;;
+esac
+entry_point=$(field state.entry_point); build=$(field state.build)
 kernel=$(field state.kernel); code_url=$(field state.code_url); adapter=$(field state.adapter)
 ckpt_url=$(field state.checkpoint_url); sha=$(field state.checkpoint_sha256)
 mkdir -p "$work"

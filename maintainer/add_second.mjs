@@ -12,6 +12,8 @@
 // `flags` and the record mark still come from the two measurements publish.mjs combined.
 import fs from "node:fs";
 import path from "node:path";
+import { parseYaml } from "../scripts/validate.mjs";
+import { legacyFramework } from "../scripts/deterministic.mjs";
 
 const argv = process.argv.slice(2);
 const mi = argv.indexOf("--measured");
@@ -25,6 +27,10 @@ const rel = path.relative("submissions", path.resolve(dir)).split(path.sep);
 if (rel.length !== 3 || rel[0].startsWith("..")) {
   console.error(`${dir}: not an entry folder submissions/<model>/<instance>/<entry>`);
   process.exit(2);
+}
+const metadata = path.join(dir, "metadata.yaml");
+if (!fs.existsSync(metadata) || !legacyFramework(parseYaml(fs.readFileSync(metadata, "utf8")))) {
+  console.error("deterministic publication is not enabled; missing or unsupported state.framework; no result was written"); process.exit(2);
 }
 const out = path.join("results", rel[0], rel[1], `${rel[2]}.json`);
 if (!fs.existsSync(out)) { console.error(`no ${out}: publish the entry first (maintainer/publish.mjs)`); process.exit(2); }

@@ -15,6 +15,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { loadQmbl, isSolved } from "./targets.mjs";
 import { loadAgents, KINDS } from "./agents.mjs";
+import { deterministicMetadata } from "./deterministic.mjs";
 
 const ENTRY_DIR = /^(\d{4}-\d{2}-\d{2})_[a-z0-9]+(?:-[a-z0-9]+)*_[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const MAX_FILE_BYTES = 5 * 1024 * 1024; // checkpoints and samples live elsewhere, linked from metadata
@@ -67,6 +68,7 @@ export function parseYaml(text, file = "metadata.yaml") {
     if (body.startsWith("- ") || body === "-") throw new Error(`${where}: lists are not used in metadata.yaml`);
     const m = body.match(/^([A-Za-z_][A-Za-z0-9_]*):(?:\s+(.*))?$/);
     if (!m) throw new Error(`${where}: expected "key: value"`);
+    if (["__proto__", "constructor", "prototype"].includes(m[1])) throw new Error(`${where}: forbidden metadata key "${m[1]}"`);
     while (stack.at(-1).indent >= indent) stack.pop();
     const parent = stack.at(-1);
     if (Object.hasOwn(parent.obj, m[1])) throw new Error(`${where}: "${m[1]}" given twice`);
@@ -102,9 +104,9 @@ export function checkSchema(value, schema, where, errors) {
   }
   if (typeof value === "number" && schema.minimum != null && value < schema.minimum) errors.push(`${where}: below ${schema.minimum}`);
   if (typeOf(value) === "object") {
-    for (const k of schema.required ?? []) if (!(k in value)) errors.push(`${where}: "${k}" is missing`);
+    for (const k of schema.required ?? []) if (!Object.hasOwn(value, k)) errors.push(`${where}: "${k}" is missing`);
     for (const [k, v] of Object.entries(value)) {
-      const sub = schema.properties?.[k];
+      const sub = Object.hasOwn(schema.properties ?? {}, k) ? schema.properties[k] : null;
       if (sub) checkSchema(v, sub, `${where}.${k}`, errors);
       else if (schema.additionalProperties === false) errors.push(`${where}: unknown field "${k}"`);
     }
@@ -139,6 +141,7 @@ export function validate(root, qmbl) {
 
   const live = new Map();
   const states = new Map();
+  const deterministicEntries = new Set();
   for (const [dir, files] of entries) {
     const where = `submissions/${dir}`;
     const [model, name, entry] = dir.split("/");
@@ -150,11 +153,14 @@ export function validate(root, qmbl) {
       const readme = fs.readFileSync(at(`${where}/README.md`), "utf8").trim();
       if (readme.length < 40 || readme === template.trim()) errors.push(`${where}/README.md: describe the state and the measurement (see template/README.md)`);
     }
-    if (!files.some(LOG)) errors.push(`${where}: the measurement log (log.txt or *.log) is missing`);
-    if (!files.includes("metadata.yaml")) { errors.push(`${where}: metadata.yaml is missing`); continue; }
+    const missingLog = () => { if (!files.some(LOG)) errors.push(`${where}: the measurement log (log.txt or *.log) is missing`); };
+    if (!files.includes("metadata.yaml")) { missingLog(); errors.push(`${where}: metadata.yaml is missing`); continue; }
     let meta;
     try { meta = parseYaml(fs.readFileSync(at(`${where}/metadata.yaml`), "utf8"), `${where}/metadata.yaml`); }
-    catch (e) { errors.push(e.message); continue; }
+    catch (e) { missingLog(); errors.push(e.message); continue; }
+    const deterministic = Object.hasOwn(meta, "state") && meta.state !== null && typeof meta.state === "object" && Object.hasOwn(meta.state, "framework") && meta.state.framework === "deterministic";
+    if (deterministic) deterministicEntries.add(dir);
+    else missingLog();
     const before = errors.length;
     checkSchema(meta, schema, `${where}/metadata.yaml`, errors);
     if (errors.length > before) continue;
@@ -178,6 +184,7 @@ export function validate(root, qmbl) {
           if (!Object.hasOwn(agents?.[KINDS[k]] ?? {}, n)) errors.push(`${where}/metadata.yaml: ${k} "${n}" is not a name in agents.json; write it as named there, or add it to agents.json in this pull request`);
     // The state formats of the verifier (its README, "The state you submit"; 2026-10-15).
     const s = meta.state, fw = s.framework;
+    for (const error of deterministicMetadata(meta)) errors.push(`${where}/metadata.yaml: ${error}`);
     const form = { flax: /\.py:/, torch: /\.py:/, jax: /\.py:/, python: /\.py:/, julia: /\.jl$/, c: /\.so$/ }[fw];
     if (fw === "mps" && s.entry_point != null) errors.push(`${where}/metadata.yaml: an mps state has no entry_point; the file is checkpoint_url`);
     if (form && (s.entry_point == null || !form.test(s.entry_point)))
@@ -200,6 +207,7 @@ export function validate(root, qmbl) {
       if (!["flax", "torch", "jax", "python"].includes(fw) || !String(s.entry_point).startsWith(`${s.adapter}:`))
         errors.push(`${where}/metadata.yaml: with state.adapter, state.entry_point is ${s.adapter}:NAME and the framework one of flax, torch, jax, python`);
     }
+    if (!deterministic && !meta.compute) errors.push(`${where}/metadata.yaml: "compute" is missing`);
     if (meta.compute && meta.compute.gpu_hours == null && meta.compute.cpu_core_hours == null)
       errors.push(`${where}/metadata.yaml: give compute.gpu_hours or compute.cpu_core_hours`);
     const key = `${meta.system.trim().toLowerCase()}\u0000${meta.instance}`;
@@ -223,6 +231,7 @@ export function validate(root, qmbl) {
     try { r = JSON.parse(fs.readFileSync(file, "utf8")); } catch { errors.push(`${where}: not JSON`); continue; }
     const dir = `${rel[0]}/${rel[1]}/${rel[2].slice(0, -5)}`;
     if (!entries.has(dir)) errors.push(`${where}: no entry submissions/${dir}`);
+    if (deterministicEntries.has(dir)) errors.push(`${where}: deterministic publication is not enabled yet`);
     if (r.entry !== `submissions/${dir}`) errors.push(`${where}: "entry" should be submissions/${dir}`);
     if (r.instance_id !== `${rel[0]}/${rel[1]}`) errors.push(`${where}: instance_id should be ${rel[0]}/${rel[1]}`);
   }
