@@ -1921,4 +1921,4 @@ Fixed latest rank4 q, exact unchanged101571-mask union, retain only on-support r
 
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
-| tV square36 periodic N13 V1 | −22.074738347849 t | −22.074738347849 | Exact conventional Jacobi retained residual, material nonwin |
+| tV/square_36_P_13_1 | −22.074738347849 t | −22.074738347849 | Exact conventional Jacobi retained residual, material nonwin |

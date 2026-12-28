@@ -1,0 +1,1951 @@
+{
+  "kappa": {
+    "pi": [
+      "314159265358979323846264338327950288419716939937104",
+      "314159265358979323846264338327950288419716939937900"
+    ],
+    "scale": "100000000000000000000000000000000000000000000000000",
+    "kappa": [
+      "130773167904650",
+      "130773167904674",
+      "4000000000000"
+    ]
+  },
+  "peer": {
+    "count": 96,
+    "maxErr": "3",
+    "free": [
+      {
+        "1": 8,
+        "3": 2
+      },
+      {
+        "2": 6,
+        "4": 4
+      }
+    ],
+    "stars": [
+      [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          -1,
+          -1,
+          0
+        ],
+        [
+          -1,
+          0,
+          -1
+        ],
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          -1,
+          1,
+          0
+        ],
+        [
+          0,
+          -1,
+          -1
+        ],
+        [
+          0,
+          -1,
+          1
+        ],
+        [
+          0,
+          1,
+          -1
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ]
+    ],
+    "diagGap": "46004373074755",
+    "rows": [
+      {
+        "channel": "charge",
+        "q2": "1",
+        "weighted": false,
+        "edge": "1",
+        "gapName": "sector",
+        "arm": "star",
+        "chi": "23872841435718471049323731269436905",
+        "inverse2": "390240887679287173042574",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "32693291976162",
+          "32693291976169"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "charge",
+        "q2": "1",
+        "weighted": false,
+        "edge": "1",
+        "gapName": "sector",
+        "arm": "single",
+        "chi": "21023480502732842484997468934917108",
+        "inverse2": "343663393215502200434066",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "32693291976162",
+          "32693291976169"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "charge",
+        "q2": "1",
+        "weighted": false,
+        "edge": "1",
+        "gapName": "sector",
+        "arm": "trace",
+        "chi": "15166655287206831912448338766971368",
+        "inverse2": "247923944803230837349899",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "32693291976162",
+          "32693291976169"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "charge",
+        "q2": "1",
+        "weighted": false,
+        "edge": "1",
+        "gapName": "global",
+        "arm": "star",
+        "chi": "23872841435718471049323731269436905",
+        "inverse2": "390240887679287173042574",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "32693291976162",
+          "32693291976169"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "charge",
+        "q2": "1",
+        "weighted": false,
+        "edge": "1",
+        "gapName": "global",
+        "arm": "single",
+        "chi": "21023480502732842484997468934917108",
+        "inverse2": "343663393215502200434066",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "32693291976162",
+          "32693291976169"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "charge",
+        "q2": "1",
+        "weighted": false,
+        "edge": "1",
+        "gapName": "global",
+        "arm": "trace",
+        "chi": "15166655287206831912448338766971368",
+        "inverse2": "247923944803230837349899",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "32693291976162",
+          "32693291976169"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "charge",
+        "q2": "1",
+        "weighted": false,
+        "edge": "3",
+        "gapName": "sector",
+        "arm": "star",
+        "chi": "23872841435718471049323731269436905",
+        "inverse2": "390240887679287173042574",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "107290515125471608679587",
+        "pass": true,
+        "threshold": [
+          "98079875928487",
+          "98079875928506"
+        ],
+        "exactDirectFloor": "107290515125471608679588",
+        "roundingLoss": "1"
+      },
+      {
+        "channel": "charge",
+        "q2": "1",
+        "weighted": false,
+        "edge": "3",
+        "gapName": "sector",
+        "arm": "single",
+        "chi": "21023480502732842484997468934917108",
+        "inverse2": "343663393215502200434066",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "89387289479988672183617",
+        "pass": false,
+        "threshold": [
+          "98079875928487",
+          "98079875928506"
+        ],
+        "exactDirectFloor": "89387289479988672183617",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "charge",
+        "q2": "1",
+        "weighted": false,
+        "edge": "3",
+        "gapName": "sector",
+        "arm": "trace",
+        "chi": "15166655287206831912448338766971368",
+        "inverse2": "247923944803230837349899",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "52587436507397478867814",
+        "pass": false,
+        "threshold": [
+          "98079875928487",
+          "98079875928506"
+        ],
+        "exactDirectFloor": "52587436507397478867814",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "charge",
+        "q2": "1",
+        "weighted": false,
+        "edge": "3",
+        "gapName": "global",
+        "arm": "star",
+        "chi": "23872841435718471049323731269436905",
+        "inverse2": "390240887679287173042574",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "107290515125471608679587",
+        "pass": true,
+        "threshold": [
+          "98079875928487",
+          "98079875928506"
+        ],
+        "exactDirectFloor": "107290515125471608679588",
+        "roundingLoss": "1"
+      },
+      {
+        "channel": "charge",
+        "q2": "1",
+        "weighted": false,
+        "edge": "3",
+        "gapName": "global",
+        "arm": "single",
+        "chi": "21023480502732842484997468934917108",
+        "inverse2": "343663393215502200434066",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "89387289479988672183617",
+        "pass": false,
+        "threshold": [
+          "98079875928487",
+          "98079875928506"
+        ],
+        "exactDirectFloor": "89387289479988672183617",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "charge",
+        "q2": "1",
+        "weighted": false,
+        "edge": "3",
+        "gapName": "global",
+        "arm": "trace",
+        "chi": "15166655287206831912448338766971368",
+        "inverse2": "247923944803230837349899",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "52587436507397478867814",
+        "pass": false,
+        "threshold": [
+          "98079875928487",
+          "98079875928506"
+        ],
+        "exactDirectFloor": "52587436507397478867814",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "charge",
+        "q2": "1",
+        "weighted": true,
+        "edge": "1",
+        "gapName": "sector",
+        "arm": "star",
+        "chi": "28276115427094776237353207282917480",
+        "inverse2": "462219648804841164854538",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "32693291976162",
+          "32693291976169"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "charge",
+        "q2": "1",
+        "weighted": true,
+        "edge": "1",
+        "gapName": "sector",
+        "arm": "single",
+        "chi": "24772075618374104472182060878599452",
+        "inverse2": "404940350523540405097280",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "32693291976162",
+          "32693291976169"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "charge",
+        "q2": "1",
+        "weighted": true,
+        "edge": "1",
+        "gapName": "sector",
+        "arm": "trace",
+        "chi": "17837808448846059914918902666570147",
+        "inverse2": "291588339916491270474285",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "32693291976162",
+          "32693291976169"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "charge",
+        "q2": "1",
+        "weighted": true,
+        "edge": "1",
+        "gapName": "global",
+        "arm": "star",
+        "chi": "28276115427094776237353207282917480",
+        "inverse2": "462219648804841164854538",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "32693291976162",
+          "32693291976169"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "charge",
+        "q2": "1",
+        "weighted": true,
+        "edge": "1",
+        "gapName": "global",
+        "arm": "single",
+        "chi": "24772075618374104472182060878599452",
+        "inverse2": "404940350523540405097280",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "32693291976162",
+          "32693291976169"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "charge",
+        "q2": "1",
+        "weighted": true,
+        "edge": "1",
+        "gapName": "global",
+        "arm": "trace",
+        "chi": "17837808448846059914918902666570147",
+        "inverse2": "291588339916491270474285",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "32693291976162",
+          "32693291976169"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "charge",
+        "q2": "1",
+        "weighted": true,
+        "edge": "3",
+        "gapName": "sector",
+        "arm": "star",
+        "chi": "28276115427094776237353207282917480",
+        "inverse2": "462219648804841164854538",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "134957353304478076367777",
+        "pass": true,
+        "threshold": [
+          "98079875928487",
+          "98079875928506"
+        ],
+        "exactDirectFloor": "134957353304478076367777",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "charge",
+        "q2": "1",
+        "weighted": true,
+        "edge": "3",
+        "gapName": "sector",
+        "arm": "single",
+        "chi": "24772075618374104472182060878599452",
+        "inverse2": "404940350523540405097280",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "112940621538401930008566",
+        "pass": true,
+        "threshold": [
+          "98079875928487",
+          "98079875928506"
+        ],
+        "exactDirectFloor": "112940621538401930008566",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "charge",
+        "q2": "1",
+        "weighted": true,
+        "edge": "3",
+        "gapName": "sector",
+        "arm": "trace",
+        "chi": "17837808448846059914918902666570147",
+        "inverse2": "291588339916491270474285",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "69370939514285043783325",
+        "pass": false,
+        "threshold": [
+          "98079875928487",
+          "98079875928506"
+        ],
+        "exactDirectFloor": "69370939514285043783326",
+        "roundingLoss": "1"
+      },
+      {
+        "channel": "charge",
+        "q2": "1",
+        "weighted": true,
+        "edge": "3",
+        "gapName": "global",
+        "arm": "star",
+        "chi": "28276115427094776237353207282917480",
+        "inverse2": "462219648804841164854538",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "134957353304478076367777",
+        "pass": true,
+        "threshold": [
+          "98079875928487",
+          "98079875928506"
+        ],
+        "exactDirectFloor": "134957353304478076367777",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "charge",
+        "q2": "1",
+        "weighted": true,
+        "edge": "3",
+        "gapName": "global",
+        "arm": "single",
+        "chi": "24772075618374104472182060878599452",
+        "inverse2": "404940350523540405097280",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "112940621538401930008566",
+        "pass": true,
+        "threshold": [
+          "98079875928487",
+          "98079875928506"
+        ],
+        "exactDirectFloor": "112940621538401930008566",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "charge",
+        "q2": "1",
+        "weighted": true,
+        "edge": "3",
+        "gapName": "global",
+        "arm": "trace",
+        "chi": "17837808448846059914918902666570147",
+        "inverse2": "291588339916491270474285",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "69370939514285043783325",
+        "pass": false,
+        "threshold": [
+          "98079875928487",
+          "98079875928506"
+        ],
+        "exactDirectFloor": "69370939514285043783326",
+        "roundingLoss": "1"
+      },
+      {
+        "channel": "charge",
+        "q2": "2",
+        "weighted": false,
+        "edge": "2",
+        "gapName": "sector",
+        "arm": "star",
+        "chi": "13306446335755279974711657329793600",
+        "inverse2": "108757883804996248556608",
+        "maxInverse": "710656178773339598733343",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "65386583952325",
+          "65386583952337"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "charge",
+        "q2": "2",
+        "weighted": false,
+        "edge": "2",
+        "gapName": "sector",
+        "arm": "single",
+        "chi": "11138070797964264817967460606127223",
+        "inverse2": "91035050162253738153165",
+        "maxInverse": "710656178773339598733343",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "65386583952325",
+          "65386583952337"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "charge",
+        "q2": "2",
+        "weighted": false,
+        "edge": "2",
+        "gapName": "sector",
+        "arm": "trace",
+        "chi": "8030963379363624578862523442084887",
+        "inverse2": "65639657652850915744887",
+        "maxInverse": "710656178773339598733343",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "65386583952325",
+          "65386583952337"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "charge",
+        "q2": "2",
+        "weighted": false,
+        "edge": "2",
+        "gapName": "global",
+        "arm": "star",
+        "chi": "13306446335755279974711657329793600",
+        "inverse2": "108757883804996248556608",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "65386583952325",
+          "65386583952337"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "charge",
+        "q2": "2",
+        "weighted": false,
+        "edge": "2",
+        "gapName": "global",
+        "arm": "single",
+        "chi": "11138070797964264817967460606127223",
+        "inverse2": "91035050162253738153165",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "65386583952325",
+          "65386583952337"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "charge",
+        "q2": "2",
+        "weighted": false,
+        "edge": "2",
+        "gapName": "global",
+        "arm": "trace",
+        "chi": "8030963379363624578862523442084887",
+        "inverse2": "65639657652850915744887",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "65386583952325",
+          "65386583952337"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "charge",
+        "q2": "2",
+        "weighted": false,
+        "edge": "4",
+        "gapName": "sector",
+        "arm": "star",
+        "chi": "13306446335755279974711657329793600",
+        "inverse2": "108757883804996248556608",
+        "maxInverse": "710656178773339598733343",
+        "fraction": "104529982997986856754906",
+        "pass": true,
+        "threshold": [
+          "130773167904650",
+          "130773167904674"
+        ],
+        "exactDirectFloor": "104529982997986856754908",
+        "roundingLoss": "2"
+      },
+      {
+        "channel": "charge",
+        "q2": "2",
+        "weighted": false,
+        "edge": "4",
+        "gapName": "sector",
+        "arm": "single",
+        "chi": "11138070797964264817967460606127223",
+        "inverse2": "91035050162253738153165",
+        "maxInverse": "710656178773339598733343",
+        "fraction": "64481296223605472504750",
+        "pass": false,
+        "threshold": [
+          "130773167904650",
+          "130773167904674"
+        ],
+        "exactDirectFloor": "64481296223605472504752",
+        "roundingLoss": "2"
+      },
+      {
+        "channel": "charge",
+        "q2": "2",
+        "weighted": false,
+        "edge": "4",
+        "gapName": "sector",
+        "arm": "trace",
+        "chi": "8030963379363624578862523442084887",
+        "inverse2": "65639657652850915744887",
+        "maxInverse": "710656178773339598733343",
+        "fraction": "7094755187148409573125",
+        "pass": false,
+        "threshold": [
+          "130773167904650",
+          "130773167904674"
+        ],
+        "exactDirectFloor": "7094755187148409573126",
+        "roundingLoss": "1"
+      },
+      {
+        "channel": "charge",
+        "q2": "2",
+        "weighted": false,
+        "edge": "4",
+        "gapName": "global",
+        "arm": "star",
+        "chi": "13306446335755279974711657329793600",
+        "inverse2": "108757883804996248556608",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "17454244527300024046685",
+        "pass": false,
+        "threshold": [
+          "130773167904650",
+          "130773167904674"
+        ],
+        "exactDirectFloor": "17454244527300024046685",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "charge",
+        "q2": "2",
+        "weighted": false,
+        "edge": "4",
+        "gapName": "global",
+        "arm": "single",
+        "chi": "11138070797964264817967460606127223",
+        "inverse2": "91035050162253738153165",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "10766980721175024017852",
+        "pass": false,
+        "threshold": [
+          "130773167904650",
+          "130773167904674"
+        ],
+        "exactDirectFloor": "10766980721175024017852",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "charge",
+        "q2": "2",
+        "weighted": false,
+        "edge": "4",
+        "gapName": "global",
+        "arm": "trace",
+        "chi": "8030963379363624578862523442084887",
+        "inverse2": "65639657652850915744887",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "1184670544720202405416",
+        "pass": false,
+        "threshold": [
+          "130773167904650",
+          "130773167904674"
+        ],
+        "exactDirectFloor": "1184670544720202405416",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "charge",
+        "q2": "2",
+        "weighted": true,
+        "edge": "2",
+        "gapName": "sector",
+        "arm": "star",
+        "chi": "14787917864604061741566391392565182",
+        "inverse2": "120866429116752515701389",
+        "maxInverse": "710656178773339598733343",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "65386583952325",
+          "65386583952337"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "charge",
+        "q2": "2",
+        "weighted": true,
+        "edge": "2",
+        "gapName": "sector",
+        "arm": "single",
+        "chi": "12301502349311161835443533887419615",
+        "inverse2": "100544152012869687623426",
+        "maxInverse": "710656178773339598733343",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "65386583952325",
+          "65386583952337"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "charge",
+        "q2": "2",
+        "weighted": true,
+        "edge": "2",
+        "gapName": "sector",
+        "arm": "trace",
+        "chi": "8855005555232511630029807593447642",
+        "inverse2": "72374820516939358922776",
+        "maxInverse": "710656178773339598733343",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "65386583952325",
+          "65386583952337"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "charge",
+        "q2": "2",
+        "weighted": true,
+        "edge": "2",
+        "gapName": "global",
+        "arm": "star",
+        "chi": "14787917864604061741566391392565182",
+        "inverse2": "120866429116752515701389",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "65386583952325",
+          "65386583952337"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "charge",
+        "q2": "2",
+        "weighted": true,
+        "edge": "2",
+        "gapName": "global",
+        "arm": "single",
+        "chi": "12301502349311161835443533887419615",
+        "inverse2": "100544152012869687623426",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "65386583952325",
+          "65386583952337"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "charge",
+        "q2": "2",
+        "weighted": true,
+        "edge": "2",
+        "gapName": "global",
+        "arm": "trace",
+        "chi": "8855005555232511630029807593447642",
+        "inverse2": "72374820516939358922776",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "65386583952325",
+          "65386583952337"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "charge",
+        "q2": "2",
+        "weighted": true,
+        "edge": "4",
+        "gapName": "sector",
+        "arm": "star",
+        "chi": "14787917864604061741566391392565182",
+        "inverse2": "120866429116752515701389",
+        "maxInverse": "710656178773339598733343",
+        "fraction": "131891935847017294916826",
+        "pass": true,
+        "threshold": [
+          "130773167904650",
+          "130773167904674"
+        ],
+        "exactDirectFloor": "131891935847017294916829",
+        "roundingLoss": "3"
+      },
+      {
+        "channel": "charge",
+        "q2": "2",
+        "weighted": true,
+        "edge": "4",
+        "gapName": "sector",
+        "arm": "single",
+        "chi": "12301502349311161835443533887419615",
+        "inverse2": "100544152012869687623426",
+        "maxInverse": "710656178773339598733343",
+        "fraction": "85969228074557363758430",
+        "pass": false,
+        "threshold": [
+          "130773167904650",
+          "130773167904674"
+        ],
+        "exactDirectFloor": "85969228074557363758432",
+        "roundingLoss": "2"
+      },
+      {
+        "channel": "charge",
+        "q2": "2",
+        "weighted": true,
+        "edge": "4",
+        "gapName": "sector",
+        "arm": "trace",
+        "chi": "8855005555232511630029807593447642",
+        "inverse2": "72374820516939358922776",
+        "maxInverse": "710656178773339598733343",
+        "fraction": "22314354567001504513517",
+        "pass": false,
+        "threshold": [
+          "130773167904650",
+          "130773167904674"
+        ],
+        "exactDirectFloor": "22314354567001504513518",
+        "roundingLoss": "1"
+      },
+      {
+        "channel": "charge",
+        "q2": "2",
+        "weighted": true,
+        "edge": "4",
+        "gapName": "global",
+        "arm": "star",
+        "chi": "14787917864604061741566391392565182",
+        "inverse2": "120866429116752515701389",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "22023098382185168184122",
+        "pass": false,
+        "threshold": [
+          "130773167904650",
+          "130773167904674"
+        ],
+        "exactDirectFloor": "22023098382185168184123",
+        "roundingLoss": "1"
+      },
+      {
+        "channel": "charge",
+        "q2": "2",
+        "weighted": true,
+        "edge": "4",
+        "gapName": "global",
+        "arm": "single",
+        "chi": "12301502349311161835443533887419615",
+        "inverse2": "100544152012869687623426",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "14355000217166868971422",
+        "pass": false,
+        "threshold": [
+          "130773167904650",
+          "130773167904674"
+        ],
+        "exactDirectFloor": "14355000217166868971422",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "charge",
+        "q2": "2",
+        "weighted": true,
+        "edge": "4",
+        "gapName": "global",
+        "arm": "trace",
+        "chi": "8855005555232511630029807593447642",
+        "inverse2": "72374820516939358922776",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "3726014201005077253595",
+        "pass": false,
+        "threshold": [
+          "130773167904650",
+          "130773167904674"
+        ],
+        "exactDirectFloor": "3726014201005077253596",
+        "roundingLoss": "1"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "1",
+        "weighted": false,
+        "edge": "1",
+        "gapName": "sector",
+        "arm": "star",
+        "chi": "26006303452774012269433216939032121",
+        "inverse2": "425115836001111867290331",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "32693291976162",
+          "32693291976169"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "1",
+        "weighted": false,
+        "edge": "1",
+        "gapName": "sector",
+        "arm": "single",
+        "chi": "22902301557179241079936074923348036",
+        "inverse2": "374375815867491005797742",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "32693291976162",
+          "32693291976169"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "1",
+        "weighted": false,
+        "edge": "1",
+        "gapName": "sector",
+        "arm": "trace",
+        "chi": "16522065076534096957977755941153061",
+        "inverse2": "270080348798143426770798",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "32693291976162",
+          "32693291976169"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "1",
+        "weighted": false,
+        "edge": "1",
+        "gapName": "global",
+        "arm": "star",
+        "chi": "26006303452774012269433216939032121",
+        "inverse2": "425115836001111867290331",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "32693291976162",
+          "32693291976169"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "1",
+        "weighted": false,
+        "edge": "1",
+        "gapName": "global",
+        "arm": "single",
+        "chi": "22902301557179241079936074923348036",
+        "inverse2": "374375815867491005797742",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "32693291976162",
+          "32693291976169"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "1",
+        "weighted": false,
+        "edge": "1",
+        "gapName": "global",
+        "arm": "trace",
+        "chi": "16522065076534096957977755941153061",
+        "inverse2": "270080348798143426770798",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "32693291976162",
+          "32693291976169"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "1",
+        "weighted": false,
+        "edge": "3",
+        "gapName": "sector",
+        "arm": "star",
+        "chi": "26006303452774012269433216939032121",
+        "inverse2": "425115836001111867290331",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "120695574293384742125204",
+        "pass": true,
+        "threshold": [
+          "98079875928487",
+          "98079875928506"
+        ],
+        "exactDirectFloor": "120695574293384742125205",
+        "roundingLoss": "1"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "1",
+        "weighted": false,
+        "edge": "3",
+        "gapName": "sector",
+        "arm": "single",
+        "chi": "22902301557179241079936074923348036",
+        "inverse2": "374375815867491005797742",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "101192377735337371430302",
+        "pass": true,
+        "threshold": [
+          "98079875928487",
+          "98079875928506"
+        ],
+        "exactDirectFloor": "101192377735337371430302",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "1",
+        "weighted": false,
+        "edge": "3",
+        "gapName": "sector",
+        "arm": "trace",
+        "chi": "16522065076534096957977755941153061",
+        "inverse2": "270080348798143426770798",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "61103804868985072851710",
+        "pass": false,
+        "threshold": [
+          "98079875928487",
+          "98079875928506"
+        ],
+        "exactDirectFloor": "61103804868985072851710",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "1",
+        "weighted": false,
+        "edge": "3",
+        "gapName": "global",
+        "arm": "star",
+        "chi": "26006303452774012269433216939032121",
+        "inverse2": "425115836001111867290331",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "120695574293384742125204",
+        "pass": true,
+        "threshold": [
+          "98079875928487",
+          "98079875928506"
+        ],
+        "exactDirectFloor": "120695574293384742125205",
+        "roundingLoss": "1"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "1",
+        "weighted": false,
+        "edge": "3",
+        "gapName": "global",
+        "arm": "single",
+        "chi": "22902301557179241079936074923348036",
+        "inverse2": "374375815867491005797742",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "101192377735337371430302",
+        "pass": true,
+        "threshold": [
+          "98079875928487",
+          "98079875928506"
+        ],
+        "exactDirectFloor": "101192377735337371430302",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "1",
+        "weighted": false,
+        "edge": "3",
+        "gapName": "global",
+        "arm": "trace",
+        "chi": "16522065076534096957977755941153061",
+        "inverse2": "270080348798143426770798",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "61103804868985072851710",
+        "pass": false,
+        "threshold": [
+          "98079875928487",
+          "98079875928506"
+        ],
+        "exactDirectFloor": "61103804868985072851710",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "1",
+        "weighted": true,
+        "edge": "1",
+        "gapName": "sector",
+        "arm": "star",
+        "chi": "31340084255589571749290396981173077",
+        "inverse2": "512305262562761621455942",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "32693291976162",
+          "32693291976169"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "1",
+        "weighted": true,
+        "edge": "1",
+        "gapName": "sector",
+        "arm": "single",
+        "chi": "27456350539641555645168889555331719",
+        "inverse2": "448819242396184099026524",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "32693291976162",
+          "32693291976169"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "1",
+        "weighted": true,
+        "edge": "1",
+        "gapName": "sector",
+        "arm": "trace",
+        "chi": "19770693791489495719464830054844953",
+        "inverse2": "323184532348234642617291",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "32693291976162",
+          "32693291976169"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "1",
+        "weighted": true,
+        "edge": "1",
+        "gapName": "global",
+        "arm": "star",
+        "chi": "31340084255589571749290396981173077",
+        "inverse2": "512305262562761621455942",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "32693291976162",
+          "32693291976169"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "1",
+        "weighted": true,
+        "edge": "1",
+        "gapName": "global",
+        "arm": "single",
+        "chi": "27456350539641555645168889555331719",
+        "inverse2": "448819242396184099026524",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "32693291976162",
+          "32693291976169"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "1",
+        "weighted": true,
+        "edge": "1",
+        "gapName": "global",
+        "arm": "trace",
+        "chi": "19770693791489495719464830054844953",
+        "inverse2": "323184532348234642617291",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "32693291976162",
+          "32693291976169"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "1",
+        "weighted": true,
+        "edge": "3",
+        "gapName": "sector",
+        "arm": "star",
+        "chi": "31340084255589571749290396981173077",
+        "inverse2": "512305262562761621455942",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "154209012394851730377713",
+        "pass": true,
+        "threshold": [
+          "98079875928487",
+          "98079875928506"
+        ],
+        "exactDirectFloor": "154209012394851730377714",
+        "roundingLoss": "1"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "1",
+        "weighted": true,
+        "edge": "3",
+        "gapName": "sector",
+        "arm": "single",
+        "chi": "27456350539641555645168889555331719",
+        "inverse2": "448819242396184099026524",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "129806571742754124651062",
+        "pass": true,
+        "threshold": [
+          "98079875928487",
+          "98079875928506"
+        ],
+        "exactDirectFloor": "129806571742754124651062",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "1",
+        "weighted": true,
+        "edge": "3",
+        "gapName": "sector",
+        "arm": "trace",
+        "chi": "19770693791489495719464830054844953",
+        "inverse2": "323184532348234642617291",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "81515726801703984081760",
+        "pass": false,
+        "threshold": [
+          "98079875928487",
+          "98079875928506"
+        ],
+        "exactDirectFloor": "81515726801703984081760",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "1",
+        "weighted": true,
+        "edge": "3",
+        "gapName": "global",
+        "arm": "star",
+        "chi": "31340084255589571749290396981173077",
+        "inverse2": "512305262562761621455942",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "154209012394851730377713",
+        "pass": true,
+        "threshold": [
+          "98079875928487",
+          "98079875928506"
+        ],
+        "exactDirectFloor": "154209012394851730377714",
+        "roundingLoss": "1"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "1",
+        "weighted": true,
+        "edge": "3",
+        "gapName": "global",
+        "arm": "single",
+        "chi": "27456350539641555645168889555331719",
+        "inverse2": "448819242396184099026524",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "129806571742754124651062",
+        "pass": true,
+        "threshold": [
+          "98079875928487",
+          "98079875928506"
+        ],
+        "exactDirectFloor": "129806571742754124651062",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "1",
+        "weighted": true,
+        "edge": "3",
+        "gapName": "global",
+        "arm": "trace",
+        "chi": "19770693791489495719464830054844953",
+        "inverse2": "323184532348234642617291",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "81515726801703984081760",
+        "pass": false,
+        "threshold": [
+          "98079875928487",
+          "98079875928506"
+        ],
+        "exactDirectFloor": "81515726801703984081760",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "2",
+        "weighted": false,
+        "edge": "2",
+        "gapName": "sector",
+        "arm": "star",
+        "chi": "13603050321204543686855446760240074",
+        "inverse2": "111182123979392806612352",
+        "maxInverse": "710656178773339598733343",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "65386583952325",
+          "65386583952337"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "2",
+        "weighted": false,
+        "edge": "2",
+        "gapName": "sector",
+        "arm": "single",
+        "chi": "11386341155468753880792856076671396",
+        "inverse2": "93064243983983865051851",
+        "maxInverse": "710656178773339598733343",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "65386583952325",
+          "65386583952337"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "2",
+        "weighted": false,
+        "edge": "2",
+        "gapName": "sector",
+        "arm": "trace",
+        "chi": "8209975542732570667338664158742451",
+        "inverse2": "67102781883927279684512",
+        "maxInverse": "710656178773339598733343",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "65386583952325",
+          "65386583952337"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "2",
+        "weighted": false,
+        "edge": "2",
+        "gapName": "global",
+        "arm": "star",
+        "chi": "13603050321204543686855446760240074",
+        "inverse2": "111182123979392806612352",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "65386583952325",
+          "65386583952337"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "2",
+        "weighted": false,
+        "edge": "2",
+        "gapName": "global",
+        "arm": "single",
+        "chi": "11386341155468753880792856076671396",
+        "inverse2": "93064243983983865051851",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "65386583952325",
+          "65386583952337"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "2",
+        "weighted": false,
+        "edge": "2",
+        "gapName": "global",
+        "arm": "trace",
+        "chi": "8209975542732570667338664158742451",
+        "inverse2": "67102781883927279684512",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "65386583952325",
+          "65386583952337"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "2",
+        "weighted": false,
+        "edge": "4",
+        "gapName": "sector",
+        "arm": "star",
+        "chi": "13603050321204543686855446760240074",
+        "inverse2": "111182123979392806612352",
+        "maxInverse": "710656178773339598733343",
+        "fraction": "110008093178750009305570",
+        "pass": true,
+        "threshold": [
+          "130773167904650",
+          "130773167904674"
+        ],
+        "exactDirectFloor": "110008093178750009305571",
+        "roundingLoss": "1"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "2",
+        "weighted": false,
+        "edge": "4",
+        "gapName": "sector",
+        "arm": "single",
+        "chi": "11386341155468753880792856076671396",
+        "inverse2": "93064243983983865051851",
+        "maxInverse": "710656178773339598733343",
+        "fraction": "69066711254246374072409",
+        "pass": false,
+        "threshold": [
+          "130773167904650",
+          "130773167904674"
+        ],
+        "exactDirectFloor": "69066711254246374072411",
+        "roundingLoss": "2"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "2",
+        "weighted": false,
+        "edge": "4",
+        "gapName": "sector",
+        "arm": "trace",
+        "chi": "8209975542732570667338664158742451",
+        "inverse2": "67102781883927279684512",
+        "maxInverse": "710656178773339598733343",
+        "fraction": "10401010000772980198380",
+        "pass": false,
+        "threshold": [
+          "130773167904650",
+          "130773167904674"
+        ],
+        "exactDirectFloor": "10401010000772980198381",
+        "roundingLoss": "1"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "2",
+        "weighted": false,
+        "edge": "4",
+        "gapName": "global",
+        "arm": "star",
+        "chi": "13603050321204543686855446760240074",
+        "inverse2": "111182123979392806612352",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "18368970349501423189602",
+        "pass": false,
+        "threshold": [
+          "130773167904650",
+          "130773167904674"
+        ],
+        "exactDirectFloor": "18368970349501423189603",
+        "roundingLoss": "1"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "2",
+        "weighted": false,
+        "edge": "4",
+        "gapName": "global",
+        "arm": "single",
+        "chi": "11386341155468753880792856076671396",
+        "inverse2": "93064243983983865051851",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "11532645776391809250629",
+        "pass": false,
+        "threshold": [
+          "130773167904650",
+          "130773167904674"
+        ],
+        "exactDirectFloor": "11532645776391809250629",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "2",
+        "weighted": false,
+        "edge": "4",
+        "gapName": "global",
+        "arm": "trace",
+        "chi": "8209975542732570667338664158742451",
+        "inverse2": "67102781883927279684512",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "1736743532120166153832",
+        "pass": false,
+        "threshold": [
+          "130773167904650",
+          "130773167904674"
+        ],
+        "exactDirectFloor": "1736743532120166153832",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "2",
+        "weighted": true,
+        "edge": "2",
+        "gapName": "sector",
+        "arm": "star",
+        "chi": "15156547027289006730576409084767069",
+        "inverse2": "123879354328399318917424",
+        "maxInverse": "710656178773339598733343",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "65386583952325",
+          "65386583952337"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "2",
+        "weighted": true,
+        "edge": "2",
+        "gapName": "sector",
+        "arm": "single",
+        "chi": "12608150827637347826912817627403030",
+        "inverse2": "103050489071860671814255",
+        "maxInverse": "710656178773339598733343",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "65386583952325",
+          "65386583952337"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "2",
+        "weighted": true,
+        "edge": "2",
+        "gapName": "sector",
+        "arm": "trace",
+        "chi": "9075740706271524697426431701256987",
+        "inverse2": "74178960202519554783106",
+        "maxInverse": "710656178773339598733343",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "65386583952325",
+          "65386583952337"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "2",
+        "weighted": true,
+        "edge": "2",
+        "gapName": "global",
+        "arm": "star",
+        "chi": "15156547027289006730576409084767069",
+        "inverse2": "123879354328399318917424",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "65386583952325",
+          "65386583952337"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "2",
+        "weighted": true,
+        "edge": "2",
+        "gapName": "global",
+        "arm": "single",
+        "chi": "12608150827637347826912817627403030",
+        "inverse2": "103050489071860671814255",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "65386583952325",
+          "65386583952337"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "2",
+        "weighted": true,
+        "edge": "2",
+        "gapName": "global",
+        "arm": "trace",
+        "chi": "9075740706271524697426431701256987",
+        "inverse2": "74178960202519554783106",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "0",
+        "pass": false,
+        "threshold": [
+          "65386583952325",
+          "65386583952337"
+        ],
+        "exactDirectFloor": "0",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "2",
+        "weighted": true,
+        "edge": "4",
+        "gapName": "sector",
+        "arm": "star",
+        "chi": "15156547027289006730576409084767069",
+        "inverse2": "123879354328399318917424",
+        "maxInverse": "710656178773339598733343",
+        "fraction": "138700310879375129630623",
+        "pass": true,
+        "threshold": [
+          "130773167904650",
+          "130773167904674"
+        ],
+        "exactDirectFloor": "138700310879375129630625",
+        "roundingLoss": "2"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "2",
+        "weighted": true,
+        "edge": "4",
+        "gapName": "sector",
+        "arm": "single",
+        "chi": "12608150827637347826912817627403030",
+        "inverse2": "103050489071860671814255",
+        "maxInverse": "710656178773339598733343",
+        "fraction": "91632854436454512932915",
+        "pass": false,
+        "threshold": [
+          "130773167904650",
+          "130773167904674"
+        ],
+        "exactDirectFloor": "91632854436454512932916",
+        "roundingLoss": "1"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "2",
+        "weighted": true,
+        "edge": "4",
+        "gapName": "sector",
+        "arm": "trace",
+        "chi": "9075740706271524697426431701256987",
+        "inverse2": "74178960202519554783106",
+        "maxInverse": "710656178773339598733343",
+        "fraction": "26391209691950437980772",
+        "pass": false,
+        "threshold": [
+          "130773167904650",
+          "130773167904674"
+        ],
+        "exactDirectFloor": "26391209691950437980773",
+        "roundingLoss": "1"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "2",
+        "weighted": true,
+        "edge": "4",
+        "gapName": "global",
+        "arm": "star",
+        "chi": "15156547027289006730576409084767069",
+        "inverse2": "123879354328399318917424",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "23159949639978126067964",
+        "pass": false,
+        "threshold": [
+          "130773167904650",
+          "130773167904674"
+        ],
+        "exactDirectFloor": "23159949639978126067964",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "2",
+        "weighted": true,
+        "edge": "4",
+        "gapName": "global",
+        "arm": "single",
+        "chi": "12608150827637347826912817627403030",
+        "inverse2": "103050489071860671814255",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "15300703225974583950575",
+        "pass": false,
+        "threshold": [
+          "130773167904650",
+          "130773167904674"
+        ],
+        "exactDirectFloor": "15300703225974583950575",
+        "roundingLoss": "0"
+      },
+      {
+        "channel": "rawSpin",
+        "q2": "2",
+        "weighted": true,
+        "edge": "4",
+        "gapName": "global",
+        "arm": "trace",
+        "chi": "9075740706271524697426431701256987",
+        "inverse2": "74178960202519554783106",
+        "maxInverse": "1647038843318073954744846",
+        "fraction": "4406760760148834294432",
+        "pass": false,
+        "threshold": [
+          "130773167904650",
+          "130773167904674"
+        ],
+        "exactDirectFloor": "4406760760148834294433",
+        "roundingLoss": "1"
+      }
+    ]
+  }
+}

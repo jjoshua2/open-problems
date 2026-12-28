@@ -1,0 +1,372 @@
+{
+  "alternate": {
+    "scale": "1000000000000000000000000000000000000000000000000000000000000",
+    "kap": [
+      "34906585039886591538473815369772254268857437770834509121943828",
+      "34906585039886591538473815369772254268857437770834509121943829"
+    ],
+    "free": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "star": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "out": [
+      {
+        "channel": "charge",
+        "edge": "3",
+        "gapName": "sector",
+        "arm": "average",
+        "fraction": "0",
+        "structureOnly": "0",
+        "pass": false,
+        "threshold": [
+          "104719755119659",
+          "104719755119660"
+        ]
+      },
+      {
+        "channel": "charge",
+        "edge": "3",
+        "gapName": "sector",
+        "arm": "single",
+        "fraction": "0",
+        "structureOnly": "0",
+        "pass": false,
+        "threshold": [
+          "104719755119659",
+          "104719755119660"
+        ]
+      },
+      {
+        "channel": "charge",
+        "edge": "3",
+        "gapName": "sector",
+        "arm": "trace",
+        "fraction": "0",
+        "structureOnly": "0",
+        "pass": false,
+        "threshold": [
+          "104719755119659",
+          "104719755119660"
+        ]
+      },
+      {
+        "channel": "charge",
+        "edge": "3",
+        "gapName": "global",
+        "arm": "average",
+        "fraction": "0",
+        "structureOnly": "0",
+        "pass": false,
+        "threshold": [
+          "104719755119659",
+          "104719755119660"
+        ]
+      },
+      {
+        "channel": "charge",
+        "edge": "3",
+        "gapName": "global",
+        "arm": "single",
+        "fraction": "0",
+        "structureOnly": "0",
+        "pass": false,
+        "threshold": [
+          "104719755119659",
+          "104719755119660"
+        ]
+      },
+      {
+        "channel": "charge",
+        "edge": "3",
+        "gapName": "global",
+        "arm": "trace",
+        "fraction": "0",
+        "structureOnly": "0",
+        "pass": false,
+        "threshold": [
+          "104719755119659",
+          "104719755119660"
+        ]
+      },
+      {
+        "channel": "charge",
+        "edge": "5",
+        "gapName": "sector",
+        "arm": "average",
+        "fraction": "160702772136705578079952092345824069165705897649920234317883",
+        "structureOnly": "119910066624408076186382225629184106145943016455384447678090",
+        "pass": true,
+        "threshold": [
+          "174532925199432",
+          "174532925199433"
+        ]
+      },
+      {
+        "channel": "charge",
+        "edge": "5",
+        "gapName": "sector",
+        "arm": "single",
+        "fraction": "111359898194186109856616384123374399245765319735716840795412",
+        "structureOnly": "9016393008276780890460021386095326838423582989699193948366",
+        "pass": false,
+        "threshold": [
+          "174532925199432",
+          "174532925199433"
+        ]
+      },
+      {
+        "channel": "charge",
+        "edge": "5",
+        "gapName": "sector",
+        "arm": "trace",
+        "fraction": "0",
+        "structureOnly": "0",
+        "pass": false,
+        "threshold": [
+          "174532925199432",
+          "174532925199433"
+        ]
+      },
+      {
+        "channel": "charge",
+        "edge": "5",
+        "gapName": "global",
+        "arm": "average",
+        "fraction": "62856573079649674609025471819215416298100754175821514831863",
+        "structureOnly": "63969956131472246849458064732636817004729977948333487866035",
+        "pass": false,
+        "threshold": [
+          "174532925199432",
+          "174532925199433"
+        ]
+      },
+      {
+        "channel": "charge",
+        "edge": "5",
+        "gapName": "global",
+        "arm": "single",
+        "fraction": "43556819125875108784824718762311906673069613247275945811989",
+        "structureOnly": "4810090440615047600368359619049730859988894365031592714106",
+        "pass": false,
+        "threshold": [
+          "174532925199432",
+          "174532925199433"
+        ]
+      },
+      {
+        "channel": "charge",
+        "edge": "5",
+        "gapName": "global",
+        "arm": "trace",
+        "fraction": "0",
+        "structureOnly": "0",
+        "pass": false,
+        "threshold": [
+          "174532925199432",
+          "174532925199433"
+        ]
+      },
+      {
+        "channel": "rawSpin",
+        "edge": "3",
+        "gapName": "sector",
+        "arm": "average",
+        "fraction": "0",
+        "structureOnly": "0",
+        "pass": false,
+        "threshold": [
+          "104719755119659",
+          "104719755119660"
+        ]
+      },
+      {
+        "channel": "rawSpin",
+        "edge": "3",
+        "gapName": "sector",
+        "arm": "single",
+        "fraction": "0",
+        "structureOnly": "0",
+        "pass": false,
+        "threshold": [
+          "104719755119659",
+          "104719755119660"
+        ]
+      },
+      {
+        "channel": "rawSpin",
+        "edge": "3",
+        "gapName": "sector",
+        "arm": "trace",
+        "fraction": "0",
+        "structureOnly": "0",
+        "pass": false,
+        "threshold": [
+          "104719755119659",
+          "104719755119660"
+        ]
+      },
+      {
+        "channel": "rawSpin",
+        "edge": "3",
+        "gapName": "global",
+        "arm": "average",
+        "fraction": "0",
+        "structureOnly": "0",
+        "pass": false,
+        "threshold": [
+          "104719755119659",
+          "104719755119660"
+        ]
+      },
+      {
+        "channel": "rawSpin",
+        "edge": "3",
+        "gapName": "global",
+        "arm": "single",
+        "fraction": "0",
+        "structureOnly": "0",
+        "pass": false,
+        "threshold": [
+          "104719755119659",
+          "104719755119660"
+        ]
+      },
+      {
+        "channel": "rawSpin",
+        "edge": "3",
+        "gapName": "global",
+        "arm": "trace",
+        "fraction": "0",
+        "structureOnly": "0",
+        "pass": false,
+        "threshold": [
+          "104719755119659",
+          "104719755119660"
+        ]
+      },
+      {
+        "channel": "rawSpin",
+        "edge": "5",
+        "gapName": "sector",
+        "arm": "average",
+        "fraction": "188076383662954865102784417348032218943005744017970985244855",
+        "structureOnly": "119910066624408076186382225629184106145943016455384447678090",
+        "pass": true,
+        "threshold": [
+          "174532925199432",
+          "174532925199433"
+        ]
+      },
+      {
+        "channel": "rawSpin",
+        "edge": "5",
+        "gapName": "sector",
+        "arm": "single",
+        "fraction": "135037612027856011801701285156724889172341782498468103500090",
+        "structureOnly": "9016393008276780890460021386095326838423582989699193948366",
+        "pass": false,
+        "threshold": [
+          "174532925199432",
+          "174532925199433"
+        ]
+      },
+      {
+        "channel": "rawSpin",
+        "edge": "5",
+        "gapName": "sector",
+        "arm": "trace",
+        "fraction": "0",
+        "structureOnly": "0",
+        "pass": false,
+        "threshold": [
+          "174532925199432",
+          "174532925199433"
+        ]
+      },
+      {
+        "channel": "rawSpin",
+        "edge": "5",
+        "gapName": "global",
+        "arm": "average",
+        "fraction": "73563366686731639364738348358927368530643614948820553673945",
+        "structureOnly": "63969956131472246849458064732636817004729977948333487866035",
+        "pass": false,
+        "threshold": [
+          "174532925199432",
+          "174532925199433"
+        ]
+      },
+      {
+        "channel": "rawSpin",
+        "edge": "5",
+        "gapName": "global",
+        "arm": "single",
+        "fraction": "52818015620227098129346326327038946820511591019628445184407",
+        "structureOnly": "4810090440615047600368359619049730859988894365031592714106",
+        "pass": false,
+        "threshold": [
+          "174532925199432",
+          "174532925199433"
+        ]
+      },
+      {
+        "channel": "rawSpin",
+        "edge": "5",
+        "gapName": "global",
+        "arm": "trace",
+        "fraction": "0",
+        "structureOnly": "0",
+        "pass": false,
+        "threshold": [
+          "174532925199432",
+          "174532925199433"
+        ]
+      }
+    ]
+  },
+  "fresh": [
+    {
+      "ref": "main",
+      "sha": "60f8b8d9eff649c826490a4e141d0aed9723ab55",
+      "params": {
+        "N_up": 9,
+        "N_dn": 9,
+        "rs": 0.1,
+        "twist": "Gamma"
+      }
+    },
+    {
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "60f8b8d9eff649c826490a4e141d0aed9723ab55",
+      "params": {
+        "N_up": 9,
+        "N_dn": 9,
+        "rs": 0.1,
+        "twist": "Gamma"
+      }
+    }
+  ],
+  "authorReplay": true
+}
