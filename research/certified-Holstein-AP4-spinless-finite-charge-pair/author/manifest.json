@@ -1,0 +1,34 @@
+{
+  "status": "author frozen peer pending",
+  "prereg": "4a680e2b1f62771f80c3e1abf87c98904319846d",
+  "README": "90d8e806522515cda7975b889fbf35b1c8f630a0",
+  "checker": "e916207ce101eb5ddc16777180379136c5368907",
+  "lower": "52afba17fa75c6ff864d70050d43850ed4a73790",
+  "upper": "89a5d7e9368aa8e7a3b5c4c4c2c161159c51f456",
+  "summary": "a8f11d72bc8d9ca600e94606f6c323714a9d591d",
+  "factors": [
+    {
+      "M": 10,
+      "K": 0,
+      "sha": "e9cd894a87089c4a9209b9d19bf02e3e21994f22"
+    },
+    {
+      "M": 10,
+      "K": 1,
+      "sha": "a9c55b7ba19ed2fe40a95aee9437785794bb6cfa"
+    },
+    {
+      "M": 14,
+      "K": 0,
+      "sha": "e571e44722942455fdf52fca4c1d277975851d97"
+    },
+    {
+      "M": 14,
+      "K": 1,
+      "sha": "99aae2279d0a0eb784d168937e4d39840a74a84b"
+    }
+  ],
+  "source": "95b985c0c1ff059c6144a2badd353bba6d62b29d",
+  "priorEnergy": "16e46ce6551ad30832494cce54a651bfb872cf90",
+  "priorPeer": "da11e47ce983ee8a5273d1843523dca127b7670d"
+}

@@ -1,0 +1,12 @@
+{
+  "status": "independent full pass both author and reusable theorem",
+  "author": "b262c789545a1e3bb7bf059be59ac9673e60c8f8",
+  "root": "83c18c6c63c14e4d7562168a12cb46c5f91335f2",
+  "note": "76c8c4741b89189e1a1833ce89d48121996ad6c6",
+  "checker": "5c22831dc53af990744c4e968bb7ac6395679fed",
+  "rows": "471dad2662c35fc83d0668f7d9ab4785722a4168",
+  "cgChecker": "cbfdb2e769b2b223557f1e8b70d39fed741d0ab8",
+  "cgRows": "c618d21d640797f9c2401491789e2da32ef953c3",
+  "source": "cc6eaac0af83ed7222eb3d122786b21ec3a8d049",
+  "prior": "264561607710c873d46e3d714c313f82684a8328"
+}

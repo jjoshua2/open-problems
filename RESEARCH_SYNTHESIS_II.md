@@ -761,3 +761,11 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Matched separated length scales cross an existing spectral identity threshold
 
 [Be Stuttgart independent PASS](research/certified-Be-Stuttgart-separated-radial-ground-rescue/independent/README.md): after radial reserve ground lower and uniqueness pole were exact but insufficient, separately scaling s/p radial donors with equal 25-candidate budget beats common scaling by .011608745883 and moves U below the unchanged rank-one pole by .006246351154. Thus a qualitative unique singlet result follows from improving only the upper, with no lower retuning. Nominal accuracy remains unresolved; preserve boundary/no cap extension and endpoint difference semantics.
+
+## Reusable angular response channel decomposition: beyond rigid sublattice models
+
+[Library proof and exact implementation](library/spin_response_channels/README.md), independently audited together with [actual ECH20](research/certified-ECH20-fixed-M-dynamic-nonrigidity/independent/README.md). For one isolated integer S≥1 ground multiplet and rank-one q0 observable, fixed-M centered response obeys χ0=A+B, χS=rA+C, r=(2S+1)/(S+1)^2 and A,B,C≥0; thus C≥max(0,L_S−rU_0) and B≥max(0,L_0−U_S/r). Exact Casimir projection and independent Racah factorial check 3318 angular cases and 8640 channel triples, including both signs. ECH20 actual excited same-S contribution≥11.64% of χ2 proves a specific nonrigid dynamical channel. No global derivative/phase conclusion, zero lower does not exclude channel. Standard SU2 algebra refactored into certificate construction; not priority claim.
+
+## Heldout full oscillator charge-gap algebra retains weak pair-binding negative control
+
+[AP4 spinless independent PASS](research/certified-Holstein-AP4-spinless-finite-charge-pair/independent/README.md): same-boundary exact PH and N1 spectral proof yield positive B but <.00141, failing .05 material gate, distinct from strong spinful P4 (different model). Higher cutoff and static nonwins preserved; finite pairing indicator alone not superconductivity.
