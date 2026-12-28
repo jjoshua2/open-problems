@@ -1,0 +1,15 @@
+{
+  "README.md": "19265cf744fa4993c3705869b40e53164a1c69a8",
+  "preregister.md": "47afe65154b5aea8b2ec91fa38b6ae47982a7b7b",
+  "verify.js": "c2b68964aeea2212eea605009dcafdc190427b7d",
+  "moments.json": "a5ceba1c4a81858a18aa9c0ee7f8097a6c628c3c",
+  "cert.json": "1e622106e92640d780d58ad19af796edd19ddcc7",
+  "projectors.json": "c419deda314c00053e76006b14bba0af28f8236c",
+  "prior/full-gap-author.json": "3a6883828f64dbcffd9cf11fc38a76ff09e3e7be",
+  "prior/full-gap-peer.md": "264561607710c873d46e3d714c313f82684a8328",
+  "prior/spin-peer.md": "1899063f495b812416d9eb3d14f87cddb6da9a96",
+  "prior/donor.json": "5a0136dd531a978b8f707ef3f25d3533639d8590",
+  "prior/rows.json": "3ec60098126fbcd3770fb629dadd9e395aae2e87",
+  "prior/replay.js": "058d9d3cfca76bd227cbc1ca0f67547fe81e138f",
+  "source.json": "28392b9b6f21a16f6f405d88c76b4da23dcb4e5e"
+}

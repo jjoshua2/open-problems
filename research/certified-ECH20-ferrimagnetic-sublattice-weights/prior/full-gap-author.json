@@ -1,0 +1,30 @@
+{
+  "kind": "ECH20 unresolved full excitation gap and signed lowering transfer",
+  "preregister": "3f871589c651a99a9d90ec50a21d0cfe99900abd",
+  "source": "28392b9b6f21a16f6f405d88c76b4da23dcb4e5e",
+  "donor": "5a0136dd531a978b8f707ef3f25d3533639d8590",
+  "priorRows": "3ec60098126fbcd3770fb629dadd9e395aae2e87",
+  "sourcePins": "0d7b0a5476ede4032fbf6b0a907b7e234bef40ce",
+  "note": "ac469418cdf1cab48e74092af260343d5b8ac40f",
+  "files": {
+    "replay.js": "058d9d3cfca76bd227cbc1ca0f67547fe81e138f",
+    "transfer.json": "fc361faae772a82b3377d1bb984193d3979d97a6",
+    "q.json": "4ef6827e8409397fdd664c5719f5ba224e517355",
+    "trees.json": "5c70a072b6b25367fa098623ad5f395b08c75551",
+    "full.json": "716d7b283fd682e10bdcfc7e5212e1658b603766"
+  },
+  "endpoint": {
+    "N": "12524950252366788564450824196956",
+    "H": "-467488929383290689875236625057376",
+    "loN": "-172056935576",
+    "loD": "4609744580",
+    "hiN": "-126233001288",
+    "hiD": "3382031022",
+    "flips": 2333760,
+    "checks": 184756,
+    "excitationFloorTicks": "-37321113110372",
+    "gapRawTicks": "3500557850",
+    "gapPhysicalTicks": "875139462",
+    "scale": "1000000000000"
+  }
+}

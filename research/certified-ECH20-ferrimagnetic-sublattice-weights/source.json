@@ -1,0 +1,38 @@
+{
+  "model": "Heisenberg",
+  "lattice": "edge-centered-honeycomb-2x2",
+  "n_sites": 20,
+  "boundary": "P",
+  "params": {},
+  "cluster": "rhombic torus of 2 x 2 five-site primitive cells of the edge-centered honeycomb lattice (the honeycomb lattice with one more site on every bond: two threefold hub sites and three twofold edge sites per cell, Eq. (1)), edge vectors 2 a1 and 2 a2. Defined by arXiv:2610.21580, Sec. II: 'The primitive vectors have equal length and enclose an angle of 120 degrees. A periodic L x L cluster contains N = 5L^2 sites and Nb = 6L^2 bonds'",
+  "instance_id": "Heisenberg/edge-centered-honeycomb-2x2_20_P",
+  "rows": [
+    {
+      "energy": -37.3246,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 20,
+      "einf": 0,
+      "v_score": null,
+      "method": "ED",
+      "ansatz": null,
+      "method_detail": "",
+      "method_as_published": "Exact diagonalization (Lanczos)",
+      "family": "other",
+      "bound_type": "exact",
+      "bound_type_reason": "numerically exact reference as stated by the source (assigned during source reading)",
+      "reference": "He, Zhao, Di, Zhang, Wu & Li, Flat-band ferrimagnetism in the edge-centered honeycomb antiferromagnet: From harmonic flat magnon to broad continuum, arXiv:2610.21580 (2026)",
+      "peer_reviewed": false,
+      "source": "sweep-allresults-2026-12-15",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-12-15",
+        "method": "source text of arXiv:2610.21580 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; the qmbl-watch daily reader and the weekly review grouping (2026-12-15), then a reading of the cited passage, the Hamiltonian, boundary and cluster (or geometry, basis and charge) in the paper's text (2026-12-15)",
+        "reported_as": "−9.33115",
+        "note": "Sec. III D, p. 7: 'The ground-state energy, E0/J = -9.33115, agrees with the result of Sec. III C' (the N = 20 cluster, 'a sparse Lanczos solver at a tolerance of 10^-12'); Sec. III C prints the same energy per site, 'E0/(NJ) = -0.46656', with <S^2_tot> = 6.000 for the S0 = 2 Lieb-Mattis multiplet; sources/2610.21580.txt line 552; version read: arXiv v1 text (sources/2610.21580.txt), the only version; arXiv lists no journal reference (2026-12-15) | Sec. II, Eq. (4): H_H = J sum_<ij> S_i.S_j, J > 0, S = 1/2, 'Both sums run over the six nearest-neighbor bonds per unit cell, and J sets the energy scale. Same-sublattice exchange, anisotropy, Dzyaloshinskii-Moriya interactions, interlayer coupling, and external fields are absent' (spin operators, J = 1); Table I prints E/(NJ), the energy per site; Sec. III D prints the L = 2 total E0/J",
+        "secondary_of": null
+      },
+      "precision": 0.00004
+    }
+  ]
+}
