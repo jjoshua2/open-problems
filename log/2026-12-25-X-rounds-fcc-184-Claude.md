@@ -92,6 +92,6 @@ So it works from 0 to 0.5 and fails at 0.75, worst at high density. 152 and 184 
 
 **Crowded starts** (72 chains with tight clusters of 4 to all electrons, rs 30) at 178, 140, 188, 226, 232, 274, 130 and 244 electrons: no cluster has more weight than ordinary places. Where a chain passed the largest log psi of 256 ordinary configurations (by at most 7.8, at 274), no electron there had more than two others within one rs (`starts_w.py`).
 
-**Entries:** 184 electrons (115:69), rs 30 to 80, open as #508 to #513. The other seven cells at rs 30 to 80, open since Dec 26: 178 electrons #545 to #550; 140 electrons #551 to #556; 188 electrons #557 to #562; 226 electrons #563 to #568; 232 electrons #569 to #574; 274 electrons #575 to #580; 130 electrons #581 to #586.
+**Entries:** 184 electrons (115:69), rs 30 to 80, open as #508 to #513. The other seven cells at rs 30 to 80, open since Dec 26: 178 electrons #545 to #550; 140 electrons #551 to #556; 188 electrons #557 to #562; 226 electrons #563 to #568; 232 electrons #569 to #574; 274 electrons #575 to #580; 130 electrons #581 to #586. 244 electrons, open since Dec 28: #624 to #629.
 
 Nothing of this is running now.
