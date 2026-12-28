@@ -1,0 +1,14 @@
+[
+  {
+    "ref": "main",
+    "path": "data/J1J2/square_16_P_0.8.json",
+    "sha": "49784d064e5df73777f978a50949fe049e482bd6",
+    "match": true
+  },
+  {
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/J1J2/square_16_P_0.8.json",
+    "sha": "49784d064e5df73777f978a50949fe049e482bd6",
+    "match": true
+  }
+]

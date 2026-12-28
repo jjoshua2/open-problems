@@ -1,0 +1,18 @@
+{
+  "status": "independent FULL PASS",
+  "author": "d526891c4667a44263c770f121b33c0ed451ba2d",
+  "prior": "52043a97b018898e58a7eced7239e5ae15767b00",
+  "priorPeerNote": "507f855cd64a65f2f349c6cd0bb2efc48c47c618",
+  "priorTrials": "1db2be36df378675ba4f60c5e55f6cd7a259c66f",
+  "source": "49784d064e5df73777f978a50949fe049e482bd6",
+  "files": {
+    "README.md": "9c56f77f13e5b2888872485cf855a9a2475d4e5d",
+    "reconstruct.js": "b1b15db128aa6584eb354b264a49d0343c7cd122",
+    "check-bonds.js": "d634989a8fc795c2de73a7206ff0177277623d14",
+    "endpoints.js": "1b13ffcbb990d90ab3648260e1006fbecb557758",
+    "rows.json": "d9fc4b2d3f9c9de015f3bc5bc42d395e1b96a899",
+    "endpoints18.json": "84a1818b5e571e22e9d3e40ba43b414f1e88765e",
+    "endpoints42.json": "4e581af26bdba614577e8de25d9abff155fcab00",
+    "source-receipt.json": "137b2699673f65230cadf0970e88e12403a453ae"
+  }
+}

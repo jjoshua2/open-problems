@@ -1,0 +1,15 @@
+{
+  "status": "author all locked gates pass; independent peer required",
+  "prelock": "4d515aa36c770b8a9a13dc3c9701f4bd552af9b3",
+  "source": "49784d064e5df73777f978a50949fe049e482bd6",
+  "prior": "52043a97b018898e58a7eced7239e5ae15767b00",
+  "priorPeerNote": "507f855cd64a65f2f349c6cd0bb2efc48c47c618",
+  "priorTrials": "1db2be36df378675ba4f60c5e55f6cd7a259c66f",
+  "files": {
+    "README.md": "ee1c28b6cb49fd7fddb02aed0942bed908f76961",
+    "verify.js": "bc7033976fe60e8304951d98b5ff917a098d7801",
+    "rows.json": "6e47d788dd1e6e3687eb43e9a72b6f0ce52e1e0d",
+    "source-receipt.json": "28fbb64749757c6acde6b389ece3e8f32ad37ad5"
+  },
+  "supersedes": "037e5f15dad221f45ba90132beb0c0c1918d665a (one wording correction; no numeric changes)"
+}
