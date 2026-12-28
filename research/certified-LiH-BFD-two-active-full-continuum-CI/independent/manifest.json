@@ -1,0 +1,12 @@
+{
+  "status": "independent FULL PASS / primary NONWIN / secondary PASS",
+  "author": "285234edf4295a02660769271b4710fc937d40ef",
+  "prelock": "479f56fe6050845a92cec84db9c712a751cf994b",
+  "supplement": "0607a3ee3ac27ec1b29e89141578f34a1884670f",
+  "files": {
+    "README.md": "2fa486836037052f7505baa8a2f017a4e7683db5",
+    "audit.js": "a046995fc8298b35f30b200e11b4d8260f23330f",
+    "rows.json": "391ca746f3193ca47dcd3c9d5f8c86c0bd60e8c9",
+    "source.json": "9b55d83d8cc76a29ef8d348e34191b7b7302db17"
+  }
+}

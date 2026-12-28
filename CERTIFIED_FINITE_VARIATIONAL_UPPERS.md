@@ -2073,3 +2073,12 @@ Actual P32 V4 periodic N16 t–V physical finite upper transfer. Prior exact 288
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | tV/chain_32_P_16_4 | −7.267019094477 t | −7.267019094477 | Exact full H residual rank2 variational upper |
+
+
+## Actual LiH-BFD two-active full-continuum Gaussian CI (December 28)
+
+Actual neutral two-active scalar LiH-BFD at fixed R=3.013924196068817 bohr, H all-electron and Li BFD core2, exact full local and nonlocal angular s projector, complete 25-orbital/325 symmetric pair CI trial (not optimized exact continuum ground). No dedicated prior checked upper; broad lower retained. **U−.777322155900 Ha**, printed nominal VMC−.78819 without sigma, remaining deficit .010867844100 Ha, narrowly misses prelocked ≤.01 primary (by .000867844100). Matched same-basis product upper−.747692977848; strict certified correlation trial gain≥.029629178051 Ha (PASS). True neutral separated Li BFD L−.196326851752386 + H−.5 implies **at least .080995304147614 Ha below separated neutral reference**, binding ≥.03 gate PASS, not all ionic/charged channels, equilibrium geometry or all-electron molecule. Independent literal source and both PySCF revisions, full offcenter nonlocal angular sinh independently rederived with all325 projector elements, all52975 full-domain Coulomb ERIs, alternate π identity/Boys/exp and ordered coefficient contraction, raw intervals nested. No new ground-spin identity or accepted energy record, no post hoc fit/mesh sweep. [Independent FULL PASS, scoped primary NONWIN](research/certified-LiH-BFD-two-active-full-continuum-CI/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Molecule/HLi-R3.01392_q0_s0_none_bfd | −.777322155900 Ha | −.777322155900 | Exact full scalar nonlocal continuum CI variational upper |

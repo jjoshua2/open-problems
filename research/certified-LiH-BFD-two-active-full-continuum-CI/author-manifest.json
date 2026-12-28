@@ -1,0 +1,34 @@
+{
+  "lock": "479f56fe6050845a92cec84db9c712a751cf994b",
+  "supplement": "0607a3ee3ac27ec1b29e89141578f34a1884670f",
+  "files": {
+    "README.md": "e9b1629b3228cb457ace1d555701f1217691d4af",
+    "verify.js": "cb1520f0bbe7c75f25ebb6a843cfb660e32ec89c",
+    "rows.json": "94176ba6ad476ced364b434a9d96254f5483b6ed",
+    "source.json": "c68c64c4e1228559ba065d94cf64d75415ba4c9f"
+  },
+  "source": {
+    "official": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "path": "data/Molecule/HLi-R3.01392_q0_s0_none_bfd.json",
+    "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "blob": "c68c64c4e1228559ba065d94cf64d75415ba4c9f",
+    "pyscf": "606657eb3e5aa186e2431bdcedb6f04866d1739e"
+  },
+  "comparison": {
+    "U_CI": "-.777322155900",
+    "U_product": "-.747692977848",
+    "strictGain": ".029629178051",
+    "nominal": "-.78819",
+    "nominalDeficit": ".010867844100",
+    "bindingLower": ".080995304147614",
+    "primary": false,
+    "binding": true,
+    "correlation": true
+  },
+  "anchors": {
+    "upperLedger": "4629aff824ad53c635951211a02b7856c32bda89",
+    "lowerLedger": "c3db9533dd12db5684d9891a0ca6651eb8983de2",
+    "LiBFD": "2b4cc64ec6a2b0f45cd48d5ed3d37fafe8301a2b"
+  },
+  "scope": "Full molecular scalar nonlocal continuum exact first checked U; primary nominal accuracy NONWIN, binding and correlation gates PASS; independent audit pending; no refs"
+}
