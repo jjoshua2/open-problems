@@ -1,0 +1,34 @@
+{
+  "lock": "dabe7c9cabb5f6487cb9ed44773a3b084ecc1a5a",
+  "files": {
+    "README.md": "6ef0b2758c8dbc2cb86d20f3a932b973db3724d8",
+    "verify.js": "66cb88bddde4bbc02f019071e3ecaa4f18717b4e",
+    "rows.json": "f0fd37345c6eadc13f08e60c95f558b7f54b99bd",
+    "source.json": "dcaaaef05a2eb7020e989c728b67681fab89c0e9"
+  },
+  "source": {
+    "official": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "path": "data/Molecule/HNa-R3.56667_q0_s0_none_bfd.json",
+    "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "blob": "dcaaaef05a2eb7020e989c728b67681fab89c0e9",
+    "pyscf": "606657eb3e5aa186e2431bdcedb6f04866d1739e"
+  },
+  "comparison": {
+    "U_CI": "-.742607978979",
+    "U_product": "-.711632624049",
+    "strictGain": ".030975354929",
+    "nominal": "-.75352",
+    "nominalDeficit": ".010912021021",
+    "bindingLower": ".060462997067421",
+    "primary": false,
+    "binding": true,
+    "correlation": true
+  },
+  "anchors": {
+    "upperLedger": "194c066ab084c265c03f43f52ad871ac90185bc6",
+    "lowerLedger": "c3db9533dd12db5684d9891a0ca6651eb8983de2",
+    "NaBFD": "5082d8091f0cc7e4d4e0a1104fee108dde461d33",
+    "LiHTransfer": "285234edf4295a02660769271b4710fc937d40ef"
+  },
+  "scope": "Full actual scalar molecular s+p semilocal exact first checked U; primary nominal accuracy NONWIN, binding and correlation PASS; independent audit pending, no refs"
+}

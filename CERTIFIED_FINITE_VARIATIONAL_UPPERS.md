@@ -2091,3 +2091,12 @@ Actual AP 3×6 t–J 18 sites two holes fixed 8↑8↓, J/t=.5, open width, anti
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | tJ/ladder-3x6_18_A_h2_J0.5 | −11.732138758446 t | −11.732138758446 | Exact full-domain rounded Jacobi residual rank2 variational upper |
+
+
+## Actual NaH BFD two-active full-continuum CI heldout (December 28)
+
+Actual neutral two-active NaH BFD R=3.566669087504098 bohr, Na core10 and H all-electron, literal fixed LiH donor 25 orbitals/325 symmetric products and one same-budget solver proposal, no refit or scan. Full scalar local, nonlocal s and p projectors (not local substitute); first dedicated checked upper **−.742607978979 Ha** against printed nominal VMC−.75352 without sigma, deficit .010912021021 Ha misses ≤.01 primary by .000912021021. Matched same-basis fixed product U−.711632624049, strict gain≥.030975354929 Ha PASS. Fresh isolated Na ground L−.182144981911579 + H−.5 gives **≥.060462997067421 Ha below named separated neutral reference**, binding ≥.03 PASS; not all channels, equilibrium, true ground equality, all-electron or experimental claim. Independent exact same-source and PySCF both versions, full52975 ERIs, 60-digit alternate exponential/Boys recurrence, rotated Gaussian Legendre s,p coefficient incl99 positive6 negative220 zero p entries, alternate sym basis factor4 and all six raw intervals nested. No accepted record. [Independent FULL PASS with nominal primary NONWIN](research/certified-NaH-BFD-two-active-full-continuum-CI-heldout/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Molecule/HNa-R3.56667_q0_s0_none_bfd | −.742607978979 Ha | −.742607978979 | Exact full scalar semilocal s+p molecular continuum CI upper |
