@@ -1,0 +1,23 @@
+{
+  "scope": "independent FULL PASS actual quartet material secondary, ordering nonwin and conditional occupancy",
+  "author": "f4c64ee00867cd88b9bbc54b867fcedf8882d129",
+  "files": {
+    "cross.js": "38d60a8f4c4c599c7b3b4b03d5d89fb6482635e7",
+    "extension.js": "8985146b7d0081943100b7f9b3a985e220c6cb7b",
+    "pair-PSD.js": "dbc71fd2698afb0d65f46785fafd489b998747c2",
+    "diagonal.js": "5128fadced37f72fb4dac623033f7b8fdc688c84",
+    "rows.js": "028367a75181b18ff7721b769422a697b0097ac1",
+    "LP.js": "56ff04c0e393ca3549d6bd70c30bf3a266bba6a9",
+    "donor.js": "ad19fb43b8102eeee0b5a90f3675400768109a4e",
+    "pair-PSD.json": "18635cabe14a4f019740973e5378e13ca57bdc5c",
+    "diagonal.json": "f3e0f41fbea2e32079e7ee15a8c29142fefde1c3",
+    "rows.json": "a0ac3cbe7af669b39f79c5931846067fd2032711",
+    "LP.json": "b40814282b7d91f053c12a622904a8d8c63eee73",
+    "donor.json": "aebc1c1e3746144184158d1caeac29d872a03968",
+    "source.json": "fab2fb336caad10c30a483c1a29936024a1746a5",
+    "README.md": "72afd4c8957efc018f0b5d511f495b2d49519013"
+  },
+  "prior": "bbaa04bc0bdc03733d1d6e44a26ce91384b22771",
+  "authorCross": "dfcbc93c37b004cab10d44458f71f89fd2c13fcf",
+  "authorExtension": "f50a7b0d52e698bc59dcba77aeac0b999cc683bb"
+}

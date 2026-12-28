@@ -1,0 +1,13 @@
+{
+  "target": "Atom/B_q0_s1_none actual Z=N5 all-electron 3+2; competing quartet S≥3/2 via Mz3/2 (4+1). Prior S5/2 excluded, actual doublet not established.",
+  "prior": {
+    "U": "-24.609841852622",
+    "quartetL": "-25.8",
+    "oldSurrogateDiagonal": "-24.63749894626259",
+    "peer": "bbaa04bc0bdc03733d1d6e44a26ce91384b22771",
+    "oldAuthor": "5eb1ef9558dd7de439e46cc9c370ed74270589b3"
+  },
+  "goal": "strict quartet lower ≥current U+.005; secondary improvement .10 vs existing−25.8, and remove exact historical diagonal obstruction at held new U. Preserve no-go if comparator still fails; no actual spin without full upper-lower separation.",
+  "method": "extend existing n4 signed distance inverse A=n≤3×n≤3 and B=1s×n4 both directions with C=n4×n4 pair support only; exact D_AB,C cross multipoles, retain prior AB completion geometry, diagonal C radius majorant from fixed n4 radial moments. Pairwise weighted erase cross into positive Dhat with fixed normalized weights ratio C/AB {1/16,1/4,1,4}, then choose new inverse proposal if PSD exact; gamma_B,C min. Explicit exterior n4 vs n>=5 count enumeration (old forced all n4 no longer assumed). Exact all-sector rows or exact negative witness; matched no-C prior and diagonal-n3/n4 donor.",
+  "caps": "AB228+C256 max484 pair support, no C-cross with n4×n2/3, no extra radial basis; no cap growth. Hosted exact JS/GitHub only."
+}

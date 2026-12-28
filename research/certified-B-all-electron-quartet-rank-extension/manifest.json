@@ -1,0 +1,41 @@
+{
+  "status": "author actual B near-saturated quartet secondary material floor PASS, ordering NONWIN, conditional named occupancy; independent pending",
+  "files": {
+    "prereg": "5197b2caa217d0f2ca170facc9c04167e3c1aa93",
+    "crossCode": "30637ad7fd3c31274bd682b14eed63e00423e070",
+    "crossRows": "dfcbc93c37b004cab10d44458f71f89fd2c13fcf",
+    "extendCode": "049a70932415bb407ba2804adc4604e09fc0932e",
+    "extensionRows": "f50a7b0d52e698bc59dcba77aeac0b999cc683bb",
+    "normalizeCode": "e8a263fc2585d9067f54cba573b80511fc3153db",
+    "psdCode": "0a9ed3f7cbaa66e4861afb768b2e119cd77834aa",
+    "psdRows": "77ed7a1356b266904a41b14f6f320f979d6ce1c0",
+    "certCode": "b2c944d69e1a8538b3b7023e01bf35d83bbc1000",
+    "certRows": "40e3b98887ede88825e715d3a070b0fc01b0daa9",
+    "physical": "f3389d56cfe5547bb787a443a47a1d499d5641ca",
+    "donorCode": "837cf0c44afdc5871551684d5241bdfdcabc8019",
+    "donor3Code": "966b0792c6b2c8b166d6da92c9c47114de5df61a",
+    "donorRows": "74a7c563725e27050d774c82555ce034e566b4b2",
+    "weights": [
+      "d681739c37f9dc8ca2625f139b2547593a5fb3c5",
+      "d6d65b12eac4024766ff7734dec0069bb9c62e9b",
+      "b8f879867898055c41faeb2f0ef7f6702d141c9e",
+      "f97b2311b8fd13cc8dce2017c0e74f9804883361",
+      "4d742c07cde73355c8665cf7a603cfe4f387a175",
+      "1dd36ab1c43bde447781e85cfcfa09c5c6ce5acc",
+      "f851bc08605dd673801fa1d6127e90abf94d3f9d",
+      "1824fa6a9ec2378688873cc8d4991d67e8c1ddbb"
+    ],
+    "diagSummary": "51336dd64d0b3aadb25a8d658ff8d4828104168e",
+    "source": "ce975bc7b5975545d5cb6894037887b823da5aec",
+    "readme": "b2c5d3ebaa545d36cfc5cbece59e30e6acae51c4"
+  },
+  "prior": {
+    "BPeer": "bbaa04bc0bdc03733d1d6e44a26ce91384b22771",
+    "oldAuthor": "5eb1ef9558dd7de439e46cc9c370ed74270589b3",
+    "n4pair": "3394041f4c45023671763e9975b1c3ffc912a9b6",
+    "balance": "c88c658db8f0f7058abd1c76f238f6a14db8c147",
+    "completion": "f70ac4efa016b3487b9c78d8aa7d83a7819ab52f",
+    "source": "3f13f499f3d10f9e66395ea714a5172eaa5b1bbc",
+    "upperLedger": "03031a1ac31c7e19f8185ebb2b06b2fb9a68831c"
+  }
+}
