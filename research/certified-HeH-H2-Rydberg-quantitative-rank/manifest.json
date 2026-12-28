@@ -1,0 +1,17 @@
+{
+  "scope": "author exact finite rank and qualitative infinite spectrum, independent pending",
+  "files": {
+    "README.md": "96566aa57ce8bc7bd27e5a644b13b92dce551b0a",
+    "verify.js": "e55c6c0114a406ff0b717f85061220381bafa928",
+    "rows.json": "8f7c760c327d7ef7f72e899e2b3be399283a64ba",
+    "summary.json": "2a1c65443055f937ec28aba5e03f38226039adef",
+    "preregister.md": "87a30a8acab898b0e8e6fc3c99d49aa21ca0822c",
+    "HeH-prior-ion-rows.json": "52004648bd2a0e226f6a002fbc351ae7cc8bd0d0",
+    "H2-prior-ion-rows.json": "4ca99ca75d5c27f41483caed98bc70f8713304be",
+    "HeH-prior-peer": "55aa378e29ba4627f889a4e732fb4d636cc6b538",
+    "H2-prior-peer": "5d4e17995d0034631f0522d0a1a7c02232f410e6",
+    "HeH-source.json": "d2593f7b84f0c871428bff46ee9bc7200e605201",
+    "H2-source.json": "e9c58cb7f331dda7cbec8119559f5a449a1b4a91"
+  },
+  "supersedes": "658dc8915b4da9ed6281f10bf2d25c1b905b383a"
+}
