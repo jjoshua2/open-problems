@@ -1,0 +1,14 @@
+ordinary log psi -3331.7 +- 6.5, largest -3313.4
+squeezed to 0.6 [(20, -59), (32, -186)]
+squeezed to 0.4 [(20, -351), (32, -830)]
+squeezed to 0.25 [(20, -445), (32, -1331)]
+squeezed to 0.12 [(20, -687), (32, -1841)]
+2560 moves: 2 chains left [(20, 0.4, -264, 9), (32, 0.25, -43, 2)]
+5120 moves: 1 chains left [(20, 0.4, -236, 6)]
+7680 moves: 1 chains left [(20, 0.4, -212, 8)]
+10240 moves: 1 chains left [(20, 0.4, -216, 7)]
+12800 moves: 1 chains left [(20, 0.4, -217, 8)]
+15360 moves: 1 chains left [(20, 0.4, -210, 7)]
+17920 moves: 1 chains left [(20, 0.4, -224, 7)]
+20480 moves: 1 chains left [(20, 0.4, -217, 6)]
+after 20480 moves: 1 of 32 clusters still far below ordinary log psi; highest log psi seen -47.3 above the largest ordinary one

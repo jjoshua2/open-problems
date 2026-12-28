@@ -1,0 +1,12 @@
+ordinary log psi -7399.6 +- 6.9, largest -7382.6
+squeezed to 0.6 [(4, 6), (6, -6), (9, -15), (13, -50), (20, -105), (32, -287), (64, -895), (128, -3116), (244, -8926)]
+squeezed to 0.4 [(4, -15), (6, -38), (9, -79), (13, -170), (20, -528), (32, -1235), (64, -3454), (128, -10353), (244, -28852)]
+squeezed to 0.25 [(4, -33), (6, -47), (9, -138), (13, -328), (20, -776), (32, -2049), (64, -7597), (128, -23976), (244, -69260)]
+squeezed to 0.12 [(4, -31), (6, -110), (9, -230), (13, -463), (20, -1233), (32, -3257), (64, -12976), (128, -49138), (244, -161656)]
+all 256 own samples: largest -7382.6; most neighbours in the first 1024: 2
+40 moves: lowest log psi -159851, median -7851, highest -7394
+160 moves: lowest log psi -54993, median -7658, highest -7393
+640 moves: lowest log psi -7824, median -7486, highest -7392
+1280 moves: lowest log psi -7556, median -7441, highest -7386
+largest log psi -7374.4 at move 2280, chain 10 (size 6, 0.40), most neighbours within one rs there 1
+after 2480 moves: far below ordinary log psi 0 [] ; most neighbours within one rs 2 ; highest log psi seen 8.1 above the largest ordinary one ; energies: median -10663.8, ordinary -10661.3, lowest -10703.8, ordinary -10693.9
