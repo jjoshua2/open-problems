@@ -1,0 +1,174 @@
+{
+  "loss": "45817637",
+  "dist": "6768872610",
+  "rows": [
+    {
+      "mode": "angular",
+      "cap": "0",
+      "which": "hell",
+      "good": {
+        "lambda": 59444,
+        "pqUp": "572518052797",
+        "pgUp": "579208555165",
+        "inverseTestUp": "999995529075",
+        "pass": true
+      },
+      "bad": {
+        "lambda": 59445,
+        "pqUp": "572515815172",
+        "pgUp": "579206322185",
+        "inverseTestUp": "1000003895267",
+        "pass": false
+      },
+      "lower": "-1069522000000",
+      "gain": "52370000000"
+    },
+    {
+      "mode": "angular",
+      "cap": "0",
+      "which": "tv",
+      "good": {
+        "lambda": 59428,
+        "pqUp": "572553851082",
+        "pgUp": "579322723691",
+        "inverseTestUp": "999997098368",
+        "pass": true
+      },
+      "bad": {
+        "lambda": 59429,
+        "pqUp": "572551613895",
+        "pgUp": "579320486504",
+        "inverseTestUp": "1000005455680",
+        "pass": false
+      },
+      "lower": "-1069538000000",
+      "gain": "52354000000"
+    },
+    {
+      "mode": "angular",
+      "cap": "100000000000",
+      "which": "hell",
+      "good": {
+        "lambda": 49234,
+        "pqUp": "645018315205",
+        "pgUp": "651482794317",
+        "inverseTestUp": "999996429445",
+        "pass": true
+      },
+      "bad": {
+        "lambda": 49235,
+        "pqUp": "645016204203",
+        "pgUp": "651480692170",
+        "inverseTestUp": "1000004068338",
+        "pass": false
+      },
+      "lower": "-1079732000000",
+      "gain": "42160000000"
+    },
+    {
+      "mode": "angular",
+      "cap": "100000000000",
+      "which": "tv",
+      "good": {
+        "lambda": 49173,
+        "pqUp": "645147036975",
+        "pgUp": "651915909585",
+        "inverseTestUp": "999998444163",
+        "pass": true
+      },
+      "bad": {
+        "lambda": 49174,
+        "pqUp": "645144927564",
+        "pgUp": "651913800174",
+        "inverseTestUp": "1000006066876",
+        "pass": false
+      },
+      "lower": "-1079793000000",
+      "gain": "42099000000"
+    },
+    {
+      "mode": "radial",
+      "cap": "0",
+      "which": "hell",
+      "good": {
+        "lambda": 9030,
+        "pqUp": "932722869539",
+        "pgUp": "936074362403",
+        "inverseTestUp": "999995107518",
+        "pass": true
+      },
+      "bad": {
+        "lambda": 9031,
+        "pqUp": "932722502010",
+        "pgUp": "936074003502",
+        "inverseTestUp": "1000002286249",
+        "pass": false
+      },
+      "lower": "-1119936000000",
+      "gain": "1956000000"
+    },
+    {
+      "mode": "radial",
+      "cap": "0",
+      "which": "tv",
+      "good": {
+        "lambda": 8521,
+        "pqUp": "932909399832",
+        "pgUp": "939678272442",
+        "inverseTestUp": "999996008884",
+        "pass": true
+      },
+      "bad": {
+        "lambda": 8522,
+        "pqUp": "932909034425",
+        "pgUp": "939677907034",
+        "inverseTestUp": "1000003153172",
+        "pass": false
+      },
+      "lower": "-1120445000000",
+      "gain": "1447000000"
+    },
+    {
+      "mode": "radial",
+      "cap": "100000000000",
+      "which": "hell",
+      "good": {
+        "lambda": 8770,
+        "pqUp": "934608827112",
+        "pgUp": "937915656195",
+        "inverseTestUp": "999995991784",
+        "pass": true
+      },
+      "bad": {
+        "lambda": 8771,
+        "pqUp": "934608460696",
+        "pgUp": "937915298533",
+        "inverseTestUp": "1000003157756",
+        "pass": false
+      },
+      "lower": "-1120196000000",
+      "gain": "1696000000"
+    },
+    {
+      "mode": "radial",
+      "cap": "100000000000",
+      "which": "tv",
+      "good": {
+        "lambda": 8254,
+        "pqUp": "934797337054",
+        "pgUp": "941566209664",
+        "inverseTestUp": "999993799952",
+        "pass": true
+      },
+      "bad": {
+        "lambda": 8255,
+        "pqUp": "934796972804",
+        "pgUp": "941565845413",
+        "inverseTestUp": "1000000931111",
+        "pass": false
+      },
+      "lower": "-1120712000000",
+      "gain": "1180000000"
+    }
+  ]
+}

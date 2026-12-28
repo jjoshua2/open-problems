@@ -1,0 +1,28 @@
+{
+  "kind": "Actual scalar Be ccECP two-active direct inverse angular lower, independent pending",
+  "prereg": "6ee69fbc048224fb3345169c34d893085a419e83",
+  "files": {
+    "README.md": "21135ed0528275529af1276697d5555cacb43aaf",
+    "auxCode.js": "2cf370cdb96ceaf970676e5f2d49afb4dafb800b",
+    "auxRows.json": "83e14b074f36e7a2ccbe6a73536892b01740d84b",
+    "auxQ.json": "5e1ab40e12dbc1096f7c04fea606b5fe225282eb",
+    "massCode.js": "7ce5b2bb4022d6e1b1965d63d48a89cd9e7a907c",
+    "massRows.json": "e076e4171295d0c4af785e4f26cb6f1c12e4673a",
+    "histCode.js": "ab37b019135b9341984c7aaabfe1007836a8c480",
+    "histRows.json": "43bbe5c341162e858022eb5282263885a08abe45",
+    "postCode.js": "887115dfbe5a5e2729bcbba7ad2536128baf4be6",
+    "postRows.json": "300102aa62465d352db460732c365f32a6cf636c",
+    "source.json": "9652276b3f985bc539dc5db4ca2f5ae79fc557e8",
+    "replay.js": "6ba037a6f61f5736e57bbf25efae0a9de22c9663"
+  },
+  "prior": {
+    "lower": "456d324791200e3b6cb0d547c74ae37755c42dc8",
+    "lowerPeer": "ceefdceffaba8ca06f9c4388a258da209398a74c",
+    "upper": "9116f9509e60181d9edb61a85ac2b4f73e3a314c",
+    "upperPeer": "38ecc8523917376334fd3b542e7643686a9b429a",
+    "table": "47de56dd165149bedb1a3bd5a1eef1a93139b889",
+    "donorMg": "9657108a483b62930a8ecbb77378224e1b8998c9",
+    "donorBe": "96e96bd602b72dae3feec9f586b8b1b683403009"
+  },
+  "scope": "full form lower candidate, no new U or physical identity, no refs"
+}

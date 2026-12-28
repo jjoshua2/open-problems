@@ -8669,3 +8669,11 @@ Strict actual heldouts separate qualified Be STU/BFD direct inverse histograms a
 |---|---:|---:|---|---|
 | Atom/Be_q0_s0_none_stu | -534759/500000 Ha | -534759/500000 | ATOM-BE-NESTED-INVERSE-FIDELITY-RESERVE | ready; independently exact full scalar ECP nested inverse-fidelity lower |
 | Atom/Be_q0_s0_none_bfd | -534479/500000 Ha | -534479/500000 | ATOM-BE-NESTED-INVERSE-FIDELITY-RESERVE | ready; independently exact full scalar ECP nested inverse-fidelity lower |
+
+## Actual Be ccECP heldout direct inverse angular residue (December 27)
+
+Actual Be ccECP two-active scalar with literal s-only correction, independent full-form auxiliary t6 fixed gap/inertia (8×6200=49600 strict pivots), fixed q and own source. Frozen .001 histogram ordered409600 angular cells, all16 selected/adjacent inverse controls independently exact. λ .059444 passes .999995529075, next fails1.000003895267. L−1.069522 improves active−1.121892 by .052370 (primary .02 passes), U unchanged−.982534938166, width .086987061834 vs .139357061834 (37.58% reduction). Nominal−1.01011 deficit .059412 >.05 stretch; no σ. Matched cap .1 L−1.079732 improvement .04216, radial−1.119936 +.001956 fails material, TV−1.069538 near same. No interacting refit/new U/ground-state identity or phase. [Independent FULL PASS](research/certified-Be-ccECP-direct-inverse-angular-residue/independent/README.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Atom/Be_q0_s0_none_ccecp | -534761/500000 Ha | -534761/500000 | ATOM-BE-CCECP-ANGULAR-DIRECT-INVERSE-RESERVE | ready; independently exact full scalar ECP direct-inverse residue lower |
