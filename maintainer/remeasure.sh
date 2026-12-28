@@ -91,7 +91,9 @@ if [[ $code_url =~ ^https://github\.com/([^/]+)/([^/]+)/tree/([0-9a-f]{7,40})(/(
   repo="https://github.com/${BASH_REMATCH[1]}/${BASH_REMATCH[2]}.git"; commit=${BASH_REMATCH[3]}
   sub=${BASH_REMATCH[5]%/}
   [[ /$sub/ == */../* ]] && { echo "code_url folder must not contain ..: $code_url" >&2; exit 2; }
-  [[ -d $work/code/.git ]] || git clone --quiet "$repo" "$work/code"
+  # blobless (2026-12-28): only the files of the commit are fetched, at the checkout; a full clone of a large
+  # repository (9 GB) filled a host's disk
+  [[ -d $work/code/.git ]] || git clone --quiet --filter=blob:none --no-checkout "$repo" "$work/code"
   git -C "$work/code" checkout --quiet "$commit"
   codedir=$work/code${sub:+/$sub}
   [[ -d $codedir ]] || { echo "no folder $sub at $commit" >&2; exit 2; }
