@@ -1,0 +1,12 @@
+function moments(input){
+const words=[];for(let w=0;w<65536;w++){let s=0;for(let i=0;i<16;i++)s+=(w>>i)&1;if(s===8)words.push(w)}
+const f=(x,y)=>(x+4)%4+4*((y+4)%4),maps=[];for(let swap of [false,true])for(let sx of [1,-1])for(let sy of [1,-1])for(let dx=0;dx<4;dx++)for(let dy=0;dy<4;dy++)for(let inv of [false,true])maps.push({p:Array.from({length:16},(_,i)=>{let x=i%4,y=i>>2;if(swap)[x,y]=[y,x];return 1<<f(sx*x+dx,sy*y+dy)}),inv});
+let group=[],seen=new Set;for(let w of words){if(seen.has(w))continue;let set=new Set;for(let {p,inv}of maps){let v=0;for(let i=0;i<16;i++)if(w>>i&1)v|=p[i];if(inv)v^=65535;set.add(v);seen.add(v)}group.push([...set])}if(group.length!==107||input.length!==107)throw Error("group");
+let q=input.map(BigInt),ranks=q.map((v,i)=>[i,v*v*BigInt(group[i].length)]).sort((a,b)=>a[1]===b[1]?a[0]-b[0]:a[1]>b[1]?-1:1),sel=ranks.slice(0,32).map(x=>x[0]),A=Array(65536).fill(0n);for(let i of sel)for(let w of group[i])A[w]=q[i];
+let bonds=[];for(let i=0;i<16;i++)for(let [dx,dy,h]of [[1,0,5],[0,1,5],[1,1,4],[1,-1,4]])bonds.push([i,f(i%4+dx,(i>>2)+dy),BigInt(h)]);if(new Set(bonds.map(([i,j])=>[Math.min(i,j),Math.max(i,j)].join())).size!==64)throw Error("bonds");
+const dot=(a,b)=>words.reduce((s,w)=>s+a[w]*b[w],0n);let D=Array(65536).fill(0n);for(let w of words)for(let [i,j,h]of bonds)D[w]+= (w>>i&1)===(w>>j&1)?h:-h;
+function H(v){let out=Array(65536).fill(0n);for(let w of words){let a=v[w];if(!a)continue;out[w]+=D[w]*a;for(let [i,j,h]of bonds)if((w>>i&1)!==(w>>j&1))out[w^(1<<i)^(1<<j)]+=2n*h*a}return out}
+let HA=H(A),N=dot(A,A),E=dot(A,HA),rd=(a,b)=>{let s=a<0n?-1n:1n;return s*((2n*(a*s)+b)/(2n*b))},s=rd(E,N),R=Array(65536).fill(0n),den=Array(65536).fill(0n),max=0n,mj=0n,md=1n,abs=x=>x<0n?-x:x;for(let w of words){R[w]=HA[w]-s*A[w];den[w]=20n+abs(D[w]-s);let x=abs(R[w]);if(x>max)max=x;if(x*md>mj*den[w]){mj=x;md=den[w]}}
+let B=Array(65536).fill(0n),C=B.slice();for(let w of words){B[w]=rd(R[w]*1000000n,max);C[w]=rd(R[w]*md*1000000n,den[w]*mj)}
+function arm(v){let h=H(v),G=[N,dot(A,v),dot(v,v)],Hh=[E,dot(A,h),dot(v,h)];if(Hh[1]!==dot(HA,v))throw Error("hermitian");return{G:G.map(String),H:Hh.map(String),nz:words.filter(w=>v[w]).length}}
+return{states:words.length,orbits:group.length,sel,baseNZ:words.filter(w=>A[w]).length,priorWeight:q.reduce((a,x,i)=>a+x*x*BigInt(group[i].length),0n).toString(),N:String(N),E:String(E),center:String(s),max:String(max),maxJac:[String(mj),String(md)],raw:arm(B),jac:arm(C)}}
