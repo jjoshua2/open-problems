@@ -8,6 +8,8 @@ all 256 own samples: largest -3313.4; most neighbours in the first 1024: 3
 160 moves: lowest log psi -39673, median -3501, highest -3329
 640 moves: lowest log psi -4511, median -3384, highest -3321
 1280 moves: lowest log psi -4365, median -3351, highest -3319
-largest log psi -3316.7 at move 1520, chain 38 (size 9, 0.60), most neighbours within one rs there 1
-after 1800 moves: far below ordinary log psi 7 [(20, 0.25), (20, 0.4), (32, 0.25), (32, 0.25), (128, 0.6), (244, 0.6), (244, 0.6)] ; most neighbours within one rs 15 ; highest log psi seen -3.4 above the largest ordinary one ; energies: median -22615.3, ordinary -22621.0, lowest -77921.2, ordinary -22775.2
+2560 moves: lowest log psi -3556, median -3336, highest -3314
+5120 moves: lowest log psi -3546, median -3332, highest -3314
+largest log psi -3309.6 at move 4920, chain 21 (size 13, 0.25), most neighbours within one rs there 1
+after 5120 moves: far below ordinary log psi 1 [(20, 0.4)] ; most neighbours within one rs 6 ; highest log psi seen 3.8 above the largest ordinary one ; energies: median -22610.1, ordinary -22621.0, lowest -22775.4, ordinary -22775.2
 done
