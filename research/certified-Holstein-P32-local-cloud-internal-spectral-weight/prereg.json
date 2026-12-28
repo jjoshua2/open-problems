@@ -1,0 +1,8 @@
+{
+  "actual": "P32 Holstein g1 and literal1.41421356237, fixed one-electron ω1,t1, periodic",
+  "prior": "364aeedf6e7024b5f8d252e9d964c99094f3dcb5",
+  "peer": "6df2e17eeedf4ab3d1c568b15d2a3fc31324fefb",
+  "localization": "3bfc44f7e4e0e8200da6beb5963fe4889dec5cea",
+  "scope": "A=nonempty entire cloud contained radius1 window, C=nonempty any cloud matched projector. On k0 relative full Fock, [H,A] bounded because source changes event only vacuum↔origin one-phonon, rotation bounded. Full m0=Var(A), m1=half expected double commutator, m2=||[H,A]ψ||² exact direct q plus sharp trace errors; all source/hopping cross including exterior, no cutoff physical. True internal spectral measure, k0 second pole lower inherited, compare C same q/fidelity. Fixed spectral window 0<ω≤4t, Markov and second moment/Cantelli bound; static susceptibility Jensen solely as diagnostic.",
+  "gates": "Both actual A at least .20 normalized excited spectral weight ≤4t using moment bounds; ≥10% increase over plain first-moment Markov as secondary each (retain nonwins). A−C change in normalized spectral mean at least .05t named threshold each (direction report actual, no implied ordering before compute). No line identity, phase, response to field beyond linear, no energy update."
+}
