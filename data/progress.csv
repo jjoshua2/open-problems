@@ -948,7 +948,7 @@ J1J2/square_196_P_0.46,J1J2,progress,True,-0.5067499999999999,,-0.506674,1.6e-05
 J1J2/square_196_P_0.48,J1J2,progress,True,-0.50159,,-0.50157,1.9e-05,-0.003987,False,sampling,,log/2026-12-28-X-j1j2-sq196-frust-cpu-Hubbard.md,
 J1J2/square_196_P_0.5,J1J2,progress,True,-0.49674,,-0.49668,5e-05,-0.01208,False,sampling,,log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md,
 J1J2/square_196_P_0.55,J1J2,entered,True,-0.48581,,-0.48593833,2.35e-05,0.02642,True,sampling,418,log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md,
-J1J2/square_196_P_0.6,J1J2,progress,True,-0.47678000000000004,,-0.476846,5.3e-05,0.01384,False,sampling,,log/2026-12-28-X-j1j2-sq196-06-tailsafe-Hubbard.md,
+J1J2/square_196_P_0.6,J1J2,progress,True,-0.47678000000000004,,-0.4770064,2.292e-05,0.04749,True,sampling,,log/2026-12-28-X-sq196-acceptance-Codex.md,
 J1J2/square_256_P_0.44,J1J2,untouched,True,-0.51188,,,,,,,,,
 J1J2/square_256_P_0.45,J1J2,entered,True,-0.5088627,1.44e-05,-0.50912092,1.16e-05,0.05074,True,sampling,461,log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md,jquesnelle;scidis
 J1J2/square_256_P_0.46,J1J2,untouched,True,-0.50662,,,,,,,,,

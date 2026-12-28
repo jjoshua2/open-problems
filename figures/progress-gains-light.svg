@@ -322,7 +322,7 @@
 <circle cx="826.356" cy="744" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="827.043" cy="784" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
 <text x="16" y="848" font-size="13" fill="#191919" text-anchor="start" font-weight="400">J1-J2</text>
-<text x="176" y="848" font-size="13" fill="#666666" text-anchor="end" font-weight="400">28</text>
+<text x="176" y="848" font-size="13" fill="#666666" text-anchor="end" font-weight="400">29</text>
 <circle cx="504.762" cy="844" r="5" fill="#0e3d7e" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="555.537" cy="844" r="5" fill="#0e3d7e" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="601.531" cy="844" r="5" fill="#0e3d7e" stroke="#ffffff" stroke-width="1.5"/>
@@ -336,9 +336,10 @@
 <circle cx="632.167" cy="828" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="633.554" cy="844" r="5" fill="#0e3d7e" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="643.385" cy="844" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="647.095" cy="860" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="650.169" cy="836" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="651.998" cy="852" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="644.294" cy="860" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="647.095" cy="828" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="650.169" cy="852" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="651.998" cy="836" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="653.682" cy="868" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="656.155" cy="844" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="658.122" cy="860" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>

@@ -530,6 +530,7 @@ Improved states for cells that already have an entry are in the last column abov
 | Heisenberg/kagome-18x18_972_P | -0.4287370 ± 0.0000010 | -0.43218 ± 0.00011 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-23-Q-18-Claude.md) |  |
 | Heisenberg/shuriken_384_P | -0.43713 ± 0.00010 | -0.438990 ± 0.000030 | one verifier run by us | [log](log/2026-12-24-X-pyrochlore-shuriken-Claude.md) |  |
 | Hubbard/square_256_P_120_8 | -0.640529 ± 0.000049 | -0.64157 ± 0.00010 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-25-X-hubbard-16x16-few-holes-CLAUDE.md) |  |
+| J1J2/square_196_P_0.6 | -0.47678 | -0.477006 ± 0.000023 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-28-X-sq196-acceptance-Codex.md) |  |
 | J1J2/square_324_P_0.4 | -0.522590 ± 0.000010 | -0.522900 ± 0.000060 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md) |  |
 | J1J2/square_324_P_0.45 | -0.508740 ± 0.000010 | -0.509060 ± 0.000030 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md) |  |
 | J1J2/square_324_P_0.55 | -0.48557 | -0.485890 ± 0.000070 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md) |  |

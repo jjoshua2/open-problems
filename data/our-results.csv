@@ -470,7 +470,7 @@ J1J2/square_196_P_0.46,not submitted,-0.506674,0.000016,sampling,,log/2026-12-28
 J1J2/square_196_P_0.48,not submitted,-0.501570,0.000019,sampling,,log/2026-12-28-X-j1j2-sq196-frust-cpu-Hubbard.md
 J1J2/square_196_P_0.5,not submitted,-0.49668,5e-05,sampling,,log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md
 J1J2/square_196_P_0.55,entered,-0.48593833,0.0000235,sampling,418,log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md
-J1J2/square_196_P_0.6,not submitted,-0.476846,0.000053,sampling,,log/2026-12-28-X-j1j2-sq196-06-tailsafe-Hubbard.md
+J1J2/square_196_P_0.6,not submitted,-0.47700640,0.00002292,sampling,,log/2026-12-28-X-sq196-acceptance-Codex.md
 J1J2/square_256_P_0.45,entered,-0.50912092,0.0000116,sampling,461,log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md
 J1J2/square_256_P_0.52,entered,-0.49215574,0.0000149,sampling,413,log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md
 J1J2/square_256_P_0.55,entered,-0.48578597,0.0000609,sampling,460,log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md
