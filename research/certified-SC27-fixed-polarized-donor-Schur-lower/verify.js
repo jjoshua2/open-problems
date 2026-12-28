@@ -1,0 +1,11 @@
+function certify(){
+const S=10n**24n,fl=(n,d)=>n>=0n?n/d:-((-n+d-1n)/d),ce=(n,d)=>-fl(-n,d),root=(n,d,p)=>{let l=0n,h=1n;while(h**p*d<=n)h*=2n;while(h-l>1n){let m=(l+h)/2n;if(m**p*d<=n)l=m;else h=m}return l},min=(a,b)=>a<b?a:b;
+const piL=3141592653589793238462643n,piU=piL+1n,LL=root(36n*piL*S*S,1n,3n),LU=root(36n*piU*S*S,1n,3n)+1n,k=fl(2n*piL*piL*S,LU*LU),C=ce(S**3n,piL*LL),C2=ce(C*C,S),a=fl(k,2n),b=3403836n*10n**18n;
+let A=[];for(let x=-1;x<=1;x++)for(let y=-1;y<=1;y++)for(let z=-1;z<=1;z++)A.push([x,y,z]);let inside=p=>p.every(x=>Math.abs(x)<=1),norm=p=>p.reduce((s,x)=>s+x*x,0),sub=(p,q)=>p.map((x,i)=>x-q[i]);let hist=new Map,tailD=0,ex=0n,cnt=0,exchange={};let minK=Infinity;
+for(let i=0;i<A.length;i++)for(let j=0;j<i;j++){let p=A[i],q=A[j],tot=p.map((x,k)=>x+q[k]),d=norm(sub(p,q));tailD+=d;exchange[d]=(exchange[d]||0)+1;ex+=ce(S,BigInt(d));for(let x=-6;x<=6;x++)for(let y=-6;y<=6;y++)for(let z=-6;z<=6;z++){let u=[x,y,z],v=sub(tot,u);if(inside(u)||inside(v)||v.some(k=>Math.abs(k)>6))continue;let cmp=u[0]-v[0]||u[1]-v[1]||u[2]-v[2];if(cmp>=0)continue;let K=54+norm(u)+norm(v)-norm(p)-norm(q),n=norm(sub(u,p)),m=norm(sub(u,q));minK=Math.min(minK,K);cnt++;let key=[K,Math.min(n,m),Math.max(n,m)].join(",");hist.set(key,(hist.get(key)||0)+1)}}
+let self=ce(27n*2837297480n*S*S,2n*10n**9n*LL),HF=54n*k-ce(C*ex,S)-self,tail=ce(C2*4n*BigInt(tailD)*7n**6n*1178n*S,a*6n**6n*49n*5n*6n**5n); // 24+2/49=1178/49
+let rows=[];for(let e of [26376364,26416364,26613000,26615000]){let E=BigInt(e)*10n**18n,guard=a*55n+b-E;if(guard<=0n){rows.push({e,guard,pass:false});continue}if(a*54n+b-E+a*19n<0n)throw Error("tail D");let finite=0n,unweighted=0n;for(let [key,w]of hist){let [K,n,m]=key.split(",").map(BigInt),D=a*K+b-E;if(D<=0n)throw Error("finite D");let num=BigInt(w)*(m-n)**2n*C2,den=n*n*m*m;finite+=ce(num*S,den*D);unweighted+=ce(num*S,den*(a*56n+b-E))}rows.push({e,guard,finite,tail,margin:HF-E-finite-tail,constantDenFinite:unweighted,pass:HF-E-finite-tail>0n})}
+let rs2a=fl(3n*k,20n),rs2b=-58430025n*10n**17n,rs2guard=rs2a*55n+rs2b-1701918n*10n**18n;
+return JSON.parse(JSON.stringify({N:27,k,C,C2,LL,LU,piL,piU,a,b,HF,exchange,tailD,tail,cnt,minK,hist:[...hist].sort(),rows,rs2guard},(k,v)=>typeof v==="bigint"?String(v):v))
+}
+console.log(JSON.stringify(certify(),null,2));

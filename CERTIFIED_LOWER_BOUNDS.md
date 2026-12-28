@@ -8693,3 +8693,11 @@ Strict fourth actual test of same Mg 13-point nested inverse grid, previously in
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Atom/Be_q0_s0_none_ccecp | -267211/250000 Ha | -267211/250000 | ATOM-BE-CCECP-NESTED-INVERSE-FIDELITY-RESERVE | ready; independently exact full scalar ECP nested inverse-fidelity lower |
+
+## Actual SC27 fixed fully polarized 27+0 rs1 donor-Schur lower (December 27)
+
+Literal actual SC27 P 27+0 fixed fully polarized sector, existing Ewald anchor and donor. Analytic Q55 guard .001853868426652 and signed rank-one Schur margin1.053910486729889, independently305245 finite signed antisym doubles/2463 histogram keys, rigorous full infinite-momentum antisym tail .093351589369662 and alternate60-digit Machin/cube roots. Selected L26.613 total, gain .246636 over26.366364 (per electron .009134667), prereg .05/.01 pass, separately prelocked guard stretch after numerical screen. Constant denominator nonwin, 26.615 Q55 guard fails and rs2 donor5 nonwin. Actual VMC28.397817±.000108 nominal gap1.784817, not near MC. Fixed saturated sector only, no P0 assumption, uniqueness or unrestricted spin/phase. [Independent FULL PASS](research/certified-SC27-fixed-polarized-donor-Schur-lower/independent/README.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_27_P_27_0_1 | 2957/3000 Ha/e | 26613/1000 | HEG3D-SC27-FIXED-POLARIZED-DONOR-SCHUR | ready; independently exact full continuum fixed saturated sector lower |

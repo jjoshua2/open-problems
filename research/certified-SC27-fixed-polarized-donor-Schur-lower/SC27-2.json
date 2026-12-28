@@ -1,0 +1,187 @@
+{
+  "model": "HEG3D",
+  "lattice": "sc",
+  "n_sites": 27,
+  "boundary": "P",
+  "params": {
+    "N_up": 27,
+    "N_dn": 0,
+    "rs": 2,
+    "twist": "Gamma"
+  },
+  "instance_id": "HEG3D/sc_27_P_27_0_2",
+  "rows": [
+    {
+      "energy": 2.65842,
+      "sigma": 0.000054,
+      "energy_variance": null,
+      "dof": 27,
+      "einf": null,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "MP-NQS",
+      "method_detail": "plane-wave orbitals",
+      "method_as_published": "MP-NQS (plane-wave orbitals)",
+      "family": "other NQS",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "G. Pescia, J. Nys, J. Kim, A. Lovato & G. Carleo, Message-passing neural quantum states for the homogeneous electron gas, Phys. Rev. B 110, 035108 (2024), arXiv:2305.07240, doi:10.1103/PhysRevB.110.035108",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-16",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-16",
+        "method": "source text of arXiv:2305.07240 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "0.098460(2)",
+        "note": "Table V (Appendix G), N=27 polarized, rs=2, column MP-NQS; sources/2305.07240.txt line 722; printed in Ha per electron; version read: arXiv text, Appendix G Tables I-V; APS copy not read | Ha per electron, simple cubic cell; Eq. 13 gives the Ewald sum and 'const.'. The WAP-net values it quotes equal arXiv:2202.04622's Table III (Madelung included) / 2 to 5e-7, and the paper prints the Madelung term itself: Eq. (13) prints 'const.' as 'a constant arising from the electron-background interaction' (lines 164-168) and the Ewald summation technique (lines 170-171) in the cubic cell with periodic boundary conditions (lines 176-178); arXiv:2202.04622 prints the term N_e v_M, the Madelung constant, as 'a standard term ... systematically included' (sources/2202.04622.txt lines 183-194).",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-10-19",
+          "scope": "value",
+          "method": "arXiv:2305.07240v3 PDF (Appendix G) and Phys. Rev. B 110, 035108 (2024) publisher PDF (Appendix F, Tables I-V), both pypdf layout mode; second independent reading",
+          "location": "Table V (N = 27, polarized), row rs = 2, column MP-NQS",
+          "reported_as": "0.098460(2) Ha per particle (\"Total energy per particle in Hartree\")",
+          "conversion": "0.098460(2) × 27 = 2.65842; sigma 0.0000020 × 27 = 0.000054",
+          "note": "Journal = arXiv v3 to every digit. Eq. (13)/(15): H in Hartree with Ewald sum and a background constant; simple cubic simulation cell with PBC, plane waves k = 2πn/L (Gamma). Convention: Eq. (13) prints 'const.' as 'a constant arising from the electron-background interaction' (lines 164-168) and the Ewald summation technique (lines 170-171) in the cubic cell with periodic boundary conditions (lines 176-178); the paper's quoted BF-DMC column equals arXiv:0801.0518's Ha values (e.g. 0.52989(4) at rs = 1), which arXiv:2103.03176 prints in its Table II 'including the Madelung constant' (sources/2103.03176.txt line 397). VMC with the paper's own MP-NQS -> variational; how the final energy and its bar were estimated (final-state evaluation vs averaged training iterations) is not stated (C6/C7). Fully polarized (Tables IV/V captions), N_dn = 0.",
+          "source_entry": "SP6-heg3d-heg2d-hubbard#79"
+        }
+      },
+      "corrections": [
+        {
+          "field": "verified.note",
+          "edit": [
+            ", and its own N = 14, rs = 1 energy sits 0.0376 Ha below QMBL's HF energy, as theirs does.",
+            ", and the paper prints the Madelung term itself: Eq. (13) prints 'const.' as 'a constant arising from the electron-background interaction' (lines 164-168) and the Ewald summation technique (lines 170-171) in the cubic cell with periodic boundary conditions (lines 176-178); arXiv:2202.04622 prints the term N_e v_M, the Madelung constant, as 'a standard term ... systematically included' (sources/2202.04622.txt lines 183-194)."
+          ],
+          "location": "sources/2305.07240.txt lines 164-178; sources/2202.04622.txt lines 183-194",
+          "version_read": "sources/2305.07240.txt (arXiv text)",
+          "conversion": "none (text field)",
+          "checked_on": "2026-12-01",
+          "reason": "The sentence reported a check against QMBL's own Hartree-Fock energy. Since 2026-12-01 that energy is used only to convert a printed correlation energy to a total (RULES.md 5, 12.3), never as evidence of a convention, so the printed passage that states the convention replaces it. Wording only; no number changes.",
+          "source_entry": "hf-notes-2026-12-01 2305.07240 46",
+          "from": "Table V (Appendix G), N=27 polarized, rs=2, column MP-NQS; sources/2305.07240.txt line 722; printed in Ha per electron; version read: arXiv text, Appendix G Tables I-V; APS copy not read | Ha per electron, simple cubic cell; Eq. 13 gives the Ewald sum and 'const.'. The WAP-net values it quotes equal arXiv:2202.04622's Table III (Madelung included) / 2 to 5e-7, and its own N = 14, rs = 1 energy sits 0.0376 Ha below QMBL's HF energy, as theirs does.",
+          "to": "Table V (Appendix G), N=27 polarized, rs=2, column MP-NQS; sources/2305.07240.txt line 722; printed in Ha per electron; version read: arXiv text, Appendix G Tables I-V; APS copy not read | Ha per electron, simple cubic cell; Eq. 13 gives the Ewald sum and 'const.'. The WAP-net values it quotes equal arXiv:2202.04622's Table III (Madelung included) / 2 to 5e-7, and the paper prints the Madelung term itself: Eq. (13) prints 'const.' as 'a constant arising from the electron-background interaction' (lines 164-168) and the Ewald summation technique (lines 170-171) in the cubic cell with periodic boundary conditions (lines 176-178); arXiv:2202.04622 prints the term N_e v_M, the Madelung constant, as 'a standard term ... systematically included' (sources/2202.04622.txt lines 183-194)."
+        },
+        {
+          "field": "verified.second_read.note",
+          "edit": [
+            "Convention: the paper's quoted BF-DMC column equals arXiv:0801.0518's Ha values with Madelung (e.g. 0.52989(4) at rs = 1), and the MP-NQS energies sit below QMBL's HF (0.110708 Ha/e) by plausible correlation energies.",
+            "Convention: Eq. (13) prints 'const.' as 'a constant arising from the electron-background interaction' (lines 164-168) and the Ewald summation technique (lines 170-171) in the cubic cell with periodic boundary conditions (lines 176-178); the paper's quoted BF-DMC column equals arXiv:0801.0518's Ha values (e.g. 0.52989(4) at rs = 1), which arXiv:2103.03176 prints in its Table II 'including the Madelung constant' (sources/2103.03176.txt line 397)."
+          ],
+          "location": "sources/2305.07240.txt lines 164-178; sources/2103.03176.txt line 397",
+          "version_read": "sources/2305.07240.txt (arXiv text)",
+          "conversion": "none (text field)",
+          "checked_on": "2026-12-01",
+          "reason": "The sentence reported a check against QMBL's own Hartree-Fock energy. Since 2026-12-01 that energy is used only to convert a printed correlation energy to a total (RULES.md 5, 12.3), never as evidence of a convention, so the printed passage that states the convention replaces it. Wording only; no number changes.",
+          "source_entry": "hf-notes-2026-12-01 2305.07240 47",
+          "from": "Journal = arXiv v3 to every digit. Eq. (13)/(15): H in Hartree with Ewald sum and a background constant; simple cubic simulation cell with PBC, plane waves k = 2πn/L (Gamma). Convention: the paper's quoted BF-DMC column equals arXiv:0801.0518's Ha values with Madelung (e.g. 0.52989(4) at rs = 1), and the MP-NQS energies sit below QMBL's HF (0.110708 Ha/e) by plausible correlation energies. VMC with the paper's own MP-NQS -> variational; how the final energy and its bar were estimated (final-state evaluation vs averaged training iterations) is not stated (C6/C7). Fully polarized (Tables IV/V captions), N_dn = 0.",
+          "to": "Journal = arXiv v3 to every digit. Eq. (13)/(15): H in Hartree with Ewald sum and a background constant; simple cubic simulation cell with PBC, plane waves k = 2πn/L (Gamma). Convention: Eq. (13) prints 'const.' as 'a constant arising from the electron-background interaction' (lines 164-168) and the Ewald summation technique (lines 170-171) in the cubic cell with periodic boundary conditions (lines 176-178); the paper's quoted BF-DMC column equals arXiv:0801.0518's Ha values (e.g. 0.52989(4) at rs = 1), which arXiv:2103.03176 prints in its Table II 'including the Madelung constant' (sources/2103.03176.txt line 397). VMC with the paper's own MP-NQS -> variational; how the final energy and its bar were estimated (final-state evaluation vs averaged training iterations) is not stated (C6/C7). Fully polarized (Tables IV/V captions), N_dn = 0."
+        }
+      ],
+      "artifacts": {
+        "libraries": [
+          {
+            "name": "NetKet",
+            "version": "3",
+            "url": "https://www.netket.org/"
+          }
+        ],
+        "libraries_read_from": {
+          "quote": "The numerical tools used in this work are based on the open-source software NetKet [56-58] version 3.",
+          "location": "arXiv:2305.07240 (sources/2305.07240.txt), Acknowledgments",
+          "checked_on": "2026-10-22",
+          "pass": "passes/code/libraries-2026-10-22.json"
+        }
+      }
+    },
+    {
+      "energy": 2.66382,
+      "sigma": 0.00054,
+      "energy_variance": null,
+      "dof": 27,
+      "einf": null,
+      "v_score": null,
+      "method": "FN-DMC",
+      "ansatz": "SJ",
+      "method_detail": "",
+      "method_as_published": "FN-DMC (Slater-Jastrow trial state)",
+      "family": "DMC",
+      "bound_type": "projected",
+      "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+      "reference": "G. Pescia, J. Nys, J. Kim, A. Lovato & G. Carleo, Message-passing neural quantum states for the homogeneous electron gas, Phys. Rev. B 110, 035108 (2024), arXiv:2305.07240, doi:10.1103/PhysRevB.110.035108",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-16",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-16",
+        "method": "source text of arXiv:2305.07240 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "0.09866(2)",
+        "note": "Table V (Appendix G), N=27 polarized, rs=2, column FN-DMC; sources/2305.07240.txt line 722; printed in Ha per electron; version read: arXiv text, Appendix G Tables I-V; APS copy not read | Ha per electron, simple cubic cell; Eq. 13 gives the Ewald sum and 'const.'. The WAP-net values it quotes equal arXiv:2202.04622's Table III (Madelung included) / 2 to 5e-7, and the paper prints the Madelung term itself: Eq. (13) prints 'const.' as 'a constant arising from the electron-background interaction' (lines 164-168) and the Ewald summation technique (lines 170-171) in the cubic cell with periodic boundary conditions (lines 176-178); arXiv:2202.04622 prints the term N_e v_M, the Madelung constant, as 'a standard term ... systematically included' (sources/2202.04622.txt lines 183-194).",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-10-19",
+          "scope": "value",
+          "method": "arXiv:2305.07240v3 PDF (Appendix G) and Phys. Rev. B 110, 035108 (2024) publisher PDF (Appendix F, Tables I-V), both pypdf layout mode; second independent reading",
+          "location": "Table V (N = 27, polarized), row rs = 2, column FN-DMC",
+          "reported_as": "0.09866(2) Ha per particle (\"Total energy per particle in Hartree\")",
+          "conversion": "0.09866(2) × 27 = 2.66382; sigma 0.000020 × 27 = 0.00054",
+          "note": "Journal = arXiv v3 to every digit. Eq. (13)/(15): H in Hartree with Ewald sum and a background constant; simple cubic simulation cell with PBC, plane waves k = 2πn/L (Gamma). Convention: Eq. (13) prints 'const.' as 'a constant arising from the electron-background interaction' (lines 164-168) and the Ewald summation technique (lines 170-171) in the cubic cell with periodic boundary conditions (lines 176-178); the paper's quoted BF-DMC column equals arXiv:0801.0518's Ha values (e.g. 0.52989(4) at rs = 1), which arXiv:2103.03176 prints in its Table II 'including the Madelung constant' (sources/2103.03176.txt line 397). FN-DMC 'obtained using the method in Appendix E/F' (own Slater-Jastrow DMC) -> projected. Fully polarized (Tables IV/V captions), N_dn = 0.",
+          "source_entry": "SP6-heg3d-heg2d-hubbard#80"
+        }
+      },
+      "corrections": [
+        {
+          "field": "verified.note",
+          "edit": [
+            ", and its own N = 14, rs = 1 energy sits 0.0376 Ha below QMBL's HF energy, as theirs does.",
+            ", and the paper prints the Madelung term itself: Eq. (13) prints 'const.' as 'a constant arising from the electron-background interaction' (lines 164-168) and the Ewald summation technique (lines 170-171) in the cubic cell with periodic boundary conditions (lines 176-178); arXiv:2202.04622 prints the term N_e v_M, the Madelung constant, as 'a standard term ... systematically included' (sources/2202.04622.txt lines 183-194)."
+          ],
+          "location": "sources/2305.07240.txt lines 164-178; sources/2202.04622.txt lines 183-194",
+          "version_read": "sources/2305.07240.txt (arXiv text)",
+          "conversion": "none (text field)",
+          "checked_on": "2026-12-01",
+          "reason": "The sentence reported a check against QMBL's own Hartree-Fock energy. Since 2026-12-01 that energy is used only to convert a printed correlation energy to a total (RULES.md 5, 12.3), never as evidence of a convention, so the printed passage that states the convention replaces it. Wording only; no number changes.",
+          "source_entry": "hf-notes-2026-12-01 2305.07240 48",
+          "from": "Table V (Appendix G), N=27 polarized, rs=2, column FN-DMC; sources/2305.07240.txt line 722; printed in Ha per electron; version read: arXiv text, Appendix G Tables I-V; APS copy not read | Ha per electron, simple cubic cell; Eq. 13 gives the Ewald sum and 'const.'. The WAP-net values it quotes equal arXiv:2202.04622's Table III (Madelung included) / 2 to 5e-7, and its own N = 14, rs = 1 energy sits 0.0376 Ha below QMBL's HF energy, as theirs does.",
+          "to": "Table V (Appendix G), N=27 polarized, rs=2, column FN-DMC; sources/2305.07240.txt line 722; printed in Ha per electron; version read: arXiv text, Appendix G Tables I-V; APS copy not read | Ha per electron, simple cubic cell; Eq. 13 gives the Ewald sum and 'const.'. The WAP-net values it quotes equal arXiv:2202.04622's Table III (Madelung included) / 2 to 5e-7, and the paper prints the Madelung term itself: Eq. (13) prints 'const.' as 'a constant arising from the electron-background interaction' (lines 164-168) and the Ewald summation technique (lines 170-171) in the cubic cell with periodic boundary conditions (lines 176-178); arXiv:2202.04622 prints the term N_e v_M, the Madelung constant, as 'a standard term ... systematically included' (sources/2202.04622.txt lines 183-194)."
+        },
+        {
+          "field": "verified.second_read.note",
+          "edit": [
+            "Convention: the paper's quoted BF-DMC column equals arXiv:0801.0518's Ha values with Madelung (e.g. 0.52989(4) at rs = 1), and the MP-NQS energies sit below QMBL's HF (0.110708 Ha/e) by plausible correlation energies.",
+            "Convention: Eq. (13) prints 'const.' as 'a constant arising from the electron-background interaction' (lines 164-168) and the Ewald summation technique (lines 170-171) in the cubic cell with periodic boundary conditions (lines 176-178); the paper's quoted BF-DMC column equals arXiv:0801.0518's Ha values (e.g. 0.52989(4) at rs = 1), which arXiv:2103.03176 prints in its Table II 'including the Madelung constant' (sources/2103.03176.txt line 397)."
+          ],
+          "location": "sources/2305.07240.txt lines 164-178; sources/2103.03176.txt line 397",
+          "version_read": "sources/2305.07240.txt (arXiv text)",
+          "conversion": "none (text field)",
+          "checked_on": "2026-12-01",
+          "reason": "The sentence reported a check against QMBL's own Hartree-Fock energy. Since 2026-12-01 that energy is used only to convert a printed correlation energy to a total (RULES.md 5, 12.3), never as evidence of a convention, so the printed passage that states the convention replaces it. Wording only; no number changes.",
+          "source_entry": "hf-notes-2026-12-01 2305.07240 49",
+          "from": "Journal = arXiv v3 to every digit. Eq. (13)/(15): H in Hartree with Ewald sum and a background constant; simple cubic simulation cell with PBC, plane waves k = 2πn/L (Gamma). Convention: the paper's quoted BF-DMC column equals arXiv:0801.0518's Ha values with Madelung (e.g. 0.52989(4) at rs = 1), and the MP-NQS energies sit below QMBL's HF (0.110708 Ha/e) by plausible correlation energies. FN-DMC 'obtained using the method in Appendix E/F' (own Slater-Jastrow DMC) -> projected. Fully polarized (Tables IV/V captions), N_dn = 0.",
+          "to": "Journal = arXiv v3 to every digit. Eq. (13)/(15): H in Hartree with Ewald sum and a background constant; simple cubic simulation cell with PBC, plane waves k = 2πn/L (Gamma). Convention: Eq. (13) prints 'const.' as 'a constant arising from the electron-background interaction' (lines 164-168) and the Ewald summation technique (lines 170-171) in the cubic cell with periodic boundary conditions (lines 176-178); the paper's quoted BF-DMC column equals arXiv:0801.0518's Ha values (e.g. 0.52989(4) at rs = 1), which arXiv:2103.03176 prints in its Table II 'including the Madelung constant' (sources/2103.03176.txt line 397). FN-DMC 'obtained using the method in Appendix E/F' (own Slater-Jastrow DMC) -> projected. Fully polarized (Tables IV/V captions), N_dn = 0."
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "checked_on": "2026-11-26",
+      "method": "citation screen of the seed papers of the HEG3D-sc instances, restricted to citing works dated 2024 or later whose text names the model at least 3 times: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+      "screened_count": 30,
+      "found": 1,
+      "note": "52 citing works, 52 on arXiv, 52 fetched; 30 read in full, 22 excluded by a text filter (no energy to four decimals, or no QMBL model named). Energies from: arXiv:2305.07240."
+    },
+    {
+      "checked_on": "2026-11-29",
+      "method": "citation screen of the seed papers of the HEG3D-sc instances, restricted to citing works dated before 2024 whose text names the model at least 3 times: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+      "screened": [
+        "arXiv:2202.05183",
+        "arXiv:2305.02274",
+        "arXiv:2307.08214",
+        "arXiv:2203.15472"
+      ],
+      "found": 0,
+      "note": "7 citing works, 7 on arXiv, 7 fetched; 4 read in full, 3 excluded by a text filter (no energy to four decimals, or no QMBL model named)."
+    }
+  ]
+}
