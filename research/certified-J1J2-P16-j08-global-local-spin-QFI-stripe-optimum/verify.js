@@ -1,0 +1,19 @@
+function verify(orig,heis){
+const pop=x=>{let n=0;while(x){x&=x-1;n++}return n},B=Array.from({length:65536},(_,i)=>i).filter(i=>pop(i)===8),ix=new Map(B.map((w,i)=>[w,i])),perms=[];
+for(let dx=0;dx<4;dx++)for(let dy=0;dy<4;dy++)for(let sx of [-1,1])for(let sy of [-1,1])for(let sw of [false,true]){let p=Array.from({length:16},(_,i)=>{let x=i%4,y=i>>2;if(sw)[x,y]=[y,x];return ((sx*x+dx)&3)+4*((sy*y+dy)&3)});perms.push(p)}
+if(new Set(perms.map(p=>p.join())).size!==128)throw Error("group");const transform=(w,p)=>p.reduce((z,j,i)=>w>>i&1?z|(1<<j):z,0);
+let orbit=new Map,reps=[];for(let w of B)if(!orbit.has(w)){let k=reps.length;reps.push(w);for(let p of perms){let v=transform(w,p);orbit.set(v,k);orbit.set(v^65535,k)}}
+if(reps.length!==107||B.length!==12870||orbit.size!==B.length)throw Error("basis");let q=B.map(w=>BigInt(orig.qs[0][orbit.get(w)])),edges=[];for(let i=0;i<16;i++)for(let j=i+1;j<16;j++){let dx=(i%4-j%4)&3,dy=((i>>2)-(j>>2))&3,odd=a=>a===1||a===3;if((dx===0&&odd(dy))||(dy===0&&odd(dx)))edges.push([i,j,5n]);if(odd(dx)&&odd(dy))edges.push([i,j,4n])}
+if(edges.length!==64||edges.filter(x=>x[2]===5n).length!==32)throw Error("bonds");
+let N=0n,H=0n,K=0n,flips=0,cov=Array.from({length:16},()=>Array(16).fill(0n)),mom=Array(16).fill(0n),ph=Array.from({length:16},(_,k)=>Array.from({length:16},(_,j)=>((k%4)*(j%4)+(k>>2)*(j>>2))&3)),re=[1,0,-1,0],im=[0,1,0,-1];
+for(let [i,w]of B.entries()){let a=q[i],a2=a*a,h=0n;N+=a2;for(let [j,k,v]of edges)if(((w>>j)^(w>>k))&1){h+=v*(2n*q[ix.get(w^(1<<j)^(1<<k))]-a);flips++}else h+=v*a;H+=a*h;K+=h*h;let z=Array.from({length:16},(_,j)=>w>>j&1?1:-1);
+for(let k=0;k<16;k++){let u=0,v=0;for(let j=0;j<16;j++){u+=z[j]*re[ph[k][j]];v+=z[j]*im[ph[k][j]];cov[k][j]+=BigInt(z[k]*z[j])*a2}mom[k]+=BigInt(u*u+v*v)*a2}}
+for(let k=0;k<16;k++){let t=0n;for(let i=0;i<16;i++)for(let j=0;j<16;j++)t+=BigInt(re[(ph[k][i]-ph[k][j]+4)&3])*cov[i][j];if(t!==mom[k])throw Error("cov")}
+for(let [key,v] of Object.entries({n:N,hh:H,hh2:K,delta:N*K-H*H}))if(String(v)!==orig.refined[0][key])throw Error(key);
+const F=10n**30n,T=10n**12n,fl=(a,b)=>a>=0n?a/b:-((-a+b-1n)/b),ce=(a,b)=>-fl(-a,b),sqrt=n=>{if(!n)return 0n;let x=1n<<BigInt(Math.ceil(n.toString(2).length/2));for(;;){let y=(x+n/x)/2n;if(y>=x)return x;x=y}},dist=20n*N*(-9776000000000n)-H*T,V=N*K-H*H;if(dist<=0n||V<0n)throw Error("pole");let e=sqrt(2n*V*T*T*F*F/(dist*dist))+1n,err=512n*e;
+function star(k){let a=k%4,b=k>>2,a0=Math.min(a,4-a),b0=Math.min(b,4-b);return [Math.max(a0,b0),Math.min(a0,b0)].join(",")}
+let rows=mom.map((v,k)=>({k:[k%4,k>>2],star:star(k),raw:String(v),F:(k===0?[0n,0n]:[fl(v*F,N)-err,ce(v*F,N)+err]).map(String)})),stars=[...new Set(rows.map(x=>x.star))].map(k=>{let a=rows.filter(x=>x.star===k).map(x=>x.F.map(BigInt)),lo=a.map(x=>x[0]).reduce((x,y)=>x>y?x:y),hi=a.map(x=>x[1]).reduce((x,y)=>x<y?x:y);if(lo>hi)throw Error("star discrepancy");return{star:k,multiplicity:a.length,F:[lo,hi].map(String),eigen:[fl(lo,16n),ce(hi,16n)].map(String)}});
+const s=stars.find(x=>x.star==="2,0").F.map(BigInt),cc=stars.find(x=>x.star==="2,2").F.map(BigInt),next=stars.filter(x=>x.star!=="2,0").map(x=>BigInt(x.F[1])).reduce((x,y)=>x>y?x:y),old=heis.clusters.find(x=>x.w===4).F.map(BigInt),dimerH=edges.filter(([i,j])=>i%4%2===0&&j===i+1),dimerV=edges.filter(([i,j])=>(i>>2)%2===0&&j===i+4);if(dimerH.length!==8||dimerV.length!==8)throw Error("dimer");
+let control=[dimerH,dimerV].map(D=>ph.map(z=>D.reduce((s,[i,j])=>s+(re[z[i]]-re[z[j]])**2+(im[z[i]]-im[z[j]])**2,0)));
+return{N:String(N),H:String(H),K:String(K),states:B.length,orbits:reps.length,flips,bonds:edges.length,error:String(e),cov:cov.map(x=>x.map(String)),rows,stars,control,checkerRatio:String(fl(s[0]*F,cc[1])),nextRatio:String(fl(s[0]*F,next)),heisMinus:String(old[0]-s[1]),primary:[s[0]>next,s[0]>=2n*cc[1],2n*s[0]>=3n*next],secondary:[s[0]>=32n*F,old[0]-s[1]>=20n*F]}
+}

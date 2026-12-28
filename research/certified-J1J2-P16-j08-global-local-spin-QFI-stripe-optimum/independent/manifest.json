@@ -1,0 +1,42 @@
+{
+  "author": "cc6ac0cddf53b452ca703b540ffb42731e514748",
+  "files": {
+    "README.md": "2c1ba98b7c3d082bf99f0617657d46796fc157bc",
+    "peer.js": "906cfb4ccbf66621989eb29b7e46ba2d26e21187",
+    "peer-rows.json": "f93ab5d786b17cad2434271cac2034381ac230cd",
+    "source.json": "49784d064e5df73777f978a50949fe049e482bd6"
+  },
+  "prior": {
+    "refined": "6e47d788dd1e6e3687eb43e9a72b6f0ce52e1e0d",
+    "refinedPeer": "9c56f77f13e5b2888872485cf855a9a2475d4e5d",
+    "statePeer": "507f855cd64a65f2f349c6cd0bb2efc48c47c618",
+    "HeisPeer": "1e65c3b5ae5fa9a6e59b2157f8baa482753ca5b2"
+  },
+  "source": {
+    "main": "49784d064e5df73777f978a50949fe049e482bd6",
+    "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/J1J2/square_16_P_0.8.json"
+  },
+  "status": "FULL PASS exact equality all author fields, no scope changes",
+  "checks": {
+    "chars": 64350,
+    "edgeChecks": 256,
+    "gram": 256,
+    "scatter": 823680,
+    "orbits": 107,
+    "orbitTotal": 12870,
+    "covarianceEntries": 256,
+    "FourierDirect": 16,
+    "rootStrict": true,
+    "topStarModes": [
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        2
+      ]
+    ]
+  }
+}
