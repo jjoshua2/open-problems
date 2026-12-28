@@ -80,6 +80,7 @@ The following shorter route needs only the archived coefficients, the archived s
 
 ~~~bash
 heg_cpu bash grid/replay.sh build
+heg_cpu bash grid/replay.sh initial
 for name in angular wide; do
     heg_cpu g++ -O3 -march=native -std=c++17 -fPIC -fopenmp -shared "flex24/$name.cpp" -o "work/flex24/$name.so"
 done
@@ -88,6 +89,8 @@ run_heg flex24/innerdirect.py --size 128
 run_heg flex24/innerdirect.py --run --size 64 --rep 0
 run_heg flex24/innerdirect.py --run --size 128 --rep 0
 ~~~
+
+The initial stage builds gascap64.so and the capped scalar library for 64. A first clean replay with only the build stage stopped at the missing gascap64.so before sampling. Keep initial even with all model cards available.
 
 Change --rep to 1 for an independent second pair. Keep the order and both shifts. Each size and repetition uses eight jobs with 12 chains × 4,096 warm-up and 4,096 saved points each, one direct HMC and one gradient-guided HMC panel. The exact 32-density models use the new signed local derivatives. Pool complete pairs and keep the sampler-specific statistics in newInner*.json. Start any new submission separately. Neither these custom cells nor this sampling procedure has an official measurement.
 
