@@ -1,0 +1,27 @@
+{
+  "pre": "c7a4a9d4e6c94286f1d51a18b36be784e8c966d0",
+  "note": "558eb177ea680757f01a6511b3db2f7f04365b7b",
+  "code": "4bd607da67cd1534dd30deec8b240f4d9c5d72ba",
+  "rows": "9412bf522d507a5092bd1ed250957f7c2c86ecff",
+  "src": "90596c545711174fbefcadac24ba47984a4d22e5",
+  "prior": {
+    "column": "d0568dea483463d230fe663c7abec42b4be37c8f",
+    "columnPeerHistorical": "0053df4e5e707197e1140970363db1179259cd54",
+    "poles": [
+      {
+        "path": "research/certified-HEG3D-SC14-rs08-analytic-global-gap/independent/README.md",
+        "sha": "95bc055b1a6382222edc5fe9048332bf66d21d43"
+      },
+      {
+        "path": "research/certified-HEG3D-SC14-rs09-global-momentum-signed-Schur/independent/README.md",
+        "sha": "928fd6c1624297a07f449293c1326123698e79d3"
+      },
+      {
+        "path": "research/certified-SC14-rs1-collective-global-singlet-gap/SC14_rs1_collective_global_independent_20261227.md",
+        "sha": "7025cd827e4dc16161dd2a761032c329c3832077"
+      }
+    ],
+    "lower": "81e6c38db5196398523854724d9fe21c54e36900",
+    "upper": "d7c7e6874f362a0dd03cea91ba4a0b1459a9ee56"
+  }
+}

@@ -1,0 +1,140 @@
+[
+  {
+    "d": "0.8",
+    "ref": "main",
+    "sha": "b108c038badc5661a325b017167ead65e4dec4cf",
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 0.8,
+      "twist": "Gamma"
+    },
+    "targets": [
+      [
+        14.99271382,
+        0.0010536302,
+        "VMC",
+        "SJB"
+      ]
+    ]
+  },
+  {
+    "d": "0.8",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "b108c038badc5661a325b017167ead65e4dec4cf",
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 0.8,
+      "twist": "Gamma"
+    },
+    "targets": [
+      [
+        14.99271382,
+        0.0010536302,
+        "VMC",
+        "SJB"
+      ]
+    ]
+  },
+  {
+    "d": "0.9",
+    "ref": "main",
+    "sha": "16d15c4d2aac6cb81d762dbaebff47ea70fbb9a3",
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 0.9,
+      "twist": "Gamma"
+    },
+    "targets": [
+      [
+        10.85596092,
+        0.000791469,
+        "VMC",
+        "SJB"
+      ]
+    ]
+  },
+  {
+    "d": "0.9",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "16d15c4d2aac6cb81d762dbaebff47ea70fbb9a3",
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 0.9,
+      "twist": "Gamma"
+    },
+    "targets": [
+      [
+        10.85596092,
+        0.000791469,
+        "VMC",
+        "SJB"
+      ]
+    ]
+  },
+  {
+    "d": "1",
+    "ref": "main",
+    "sha": "f573cf8dcb51e77e695b67a794271d3669b7008b",
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 1,
+      "twist": "Gamma"
+    },
+    "targets": [
+      [
+        7.96391,
+        0.00002,
+        "VMC",
+        "FermiNet"
+      ],
+      [
+        7.96391,
+        0.0000196,
+        "VMC",
+        "FermiNet"
+      ],
+      [
+        7.958976,
+        0.0004,
+        "FCIQMC",
+        null
+      ]
+    ]
+  },
+  {
+    "d": "1",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "f573cf8dcb51e77e695b67a794271d3669b7008b",
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 1,
+      "twist": "Gamma"
+    },
+    "targets": [
+      [
+        7.96391,
+        0.00002,
+        "VMC",
+        "FermiNet"
+      ],
+      [
+        7.96391,
+        0.0000196,
+        "VMC",
+        "FermiNet"
+      ],
+      [
+        7.958976,
+        0.0004,
+        "FCIQMC",
+        null
+      ]
+    ]
+  }
+]

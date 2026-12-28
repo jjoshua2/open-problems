@@ -1,0 +1,150 @@
+[
+  {
+    "r": "0.8",
+    "ref": "main",
+    "sha": "b108c038badc5661a325b017167ead65e4dec4cf",
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 0.8,
+      "twist": "Gamma"
+    },
+    "rows": [
+      {
+        "energy": 14.99271382,
+        "sigma": 0.0010536302,
+        "method": "VMC",
+        "ansatz": "SJB",
+        "detail": "plane-wave determinant"
+      }
+    ]
+  },
+  {
+    "r": "0.8",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "b108c038badc5661a325b017167ead65e4dec4cf",
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 0.8,
+      "twist": "Gamma"
+    },
+    "rows": [
+      {
+        "energy": 14.99271382,
+        "sigma": 0.0010536302,
+        "method": "VMC",
+        "ansatz": "SJB",
+        "detail": "plane-wave determinant"
+      }
+    ]
+  },
+  {
+    "r": "0.9",
+    "ref": "main",
+    "sha": "16d15c4d2aac6cb81d762dbaebff47ea70fbb9a3",
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 0.9,
+      "twist": "Gamma"
+    },
+    "rows": [
+      {
+        "energy": 10.85596092,
+        "sigma": 0.000791469,
+        "method": "VMC",
+        "ansatz": "SJB",
+        "detail": "plane-wave determinant"
+      }
+    ]
+  },
+  {
+    "r": "0.9",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "16d15c4d2aac6cb81d762dbaebff47ea70fbb9a3",
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 0.9,
+      "twist": "Gamma"
+    },
+    "rows": [
+      {
+        "energy": 10.85596092,
+        "sigma": 0.000791469,
+        "method": "VMC",
+        "ansatz": "SJB",
+        "detail": "plane-wave determinant"
+      }
+    ]
+  },
+  {
+    "r": "1",
+    "ref": "main",
+    "sha": "f573cf8dcb51e77e695b67a794271d3669b7008b",
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 1,
+      "twist": "Gamma"
+    },
+    "rows": [
+      {
+        "energy": 7.96391,
+        "sigma": 0.00002,
+        "method": "VMC",
+        "ansatz": "FermiNet",
+        "detail": "16 determinants"
+      },
+      {
+        "energy": 7.96391,
+        "sigma": 0.0000196,
+        "method": "VMC",
+        "ansatz": "FermiNet",
+        "detail": "16 determinants, Gaussian basis transformation"
+      },
+      {
+        "energy": 7.958976,
+        "sigma": 0.0004,
+        "method": "FCIQMC",
+        "ansatz": null,
+        "detail": "initiator (n_add = 3); extrapolated: 1/M → 0 (complete basis)"
+      }
+    ]
+  },
+  {
+    "r": "1",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "f573cf8dcb51e77e695b67a794271d3669b7008b",
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 1,
+      "twist": "Gamma"
+    },
+    "rows": [
+      {
+        "energy": 7.96391,
+        "sigma": 0.00002,
+        "method": "VMC",
+        "ansatz": "FermiNet",
+        "detail": "16 determinants"
+      },
+      {
+        "energy": 7.96391,
+        "sigma": 0.0000196,
+        "method": "VMC",
+        "ansatz": "FermiNet",
+        "detail": "16 determinants, Gaussian basis transformation"
+      },
+      {
+        "energy": 7.958976,
+        "sigma": 0.0004,
+        "method": "FCIQMC",
+        "ansatz": null,
+        "detail": "initiator (n_add = 3); extrapolated: 1/M → 0 (complete basis)"
+      }
+    ]
+  }
+]

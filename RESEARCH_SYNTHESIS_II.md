@@ -813,3 +813,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Spin resolution detects change hidden by total linear entanglement entropy
 
 [J1J2 independent PASS](research/certified-J1J2-P16-j04-j06-spin-resolved-entanglement/independent/README.md): same finite checker cut and unchanged q, spin-4 probability drops ≥.3494 between .4 and .6, but entropy contrast <.001075 and fails .02. Spin-resolved multiplicity purity sharpens Schmidt lower (not exact), illustrating total entanglement alone misses specific angular redistribution. Finite, no phase.
+
+## Conditional Temple precision thresholds from independently known finite poles
+
+[SC14 heldout independent PASS](research/certified-SC14-rs08-rs09-rs1-conditional-Temple-rank2/independent/README.md): exact form-pole rank2 rescue transfers from actual Schur pole and SU2; for a qualified true energy mean and physical second moment, Temple+gap yields explicit variance target for reaching reference error bars. Bounds conditional, not using Monte Carlo SE as variance or treating nominal FCIQMC extrapolated mean as exact. Tightest FermiNet target narrow nonwin at σ=.002 Ha, preserve controls.
