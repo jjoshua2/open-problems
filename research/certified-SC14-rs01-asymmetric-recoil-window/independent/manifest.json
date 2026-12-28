@@ -1,0 +1,21 @@
+{
+  "author": "16ebd273d458f565a59fc1180c3b392acacc6e5f",
+  "status": "author pass fsum majority and material improvement; explicit ordinary/q8 nonwins",
+  "prereg": "d021ce9b161da70dfb8c72d6f44b9bc74134d918",
+  "code": "5ef7c6bf26026526a3253b580a526b56bd15b1c6",
+  "rows": "04857d96d74ae94a2a1c6afd6c06bdd20bd61a0c",
+  "sources": "32d2a449e6d5021928053b7a433dec347cc06711",
+  "note": "31406bf764e760c6e7e53dd572c77301c2db2107",
+  "trial": "27efdae4d1bbbbab5bc2790aca142515beba1bae",
+  "prior": "09f08c3fba73576697eefd8ec45cb79f762b2743",
+  "source01": "b0954f254e7a557ed473c7134f29aceeba9357fe",
+  "source1": "f573cf8dcb51e77e695b67a794271d3669b7008b",
+  "priorDonor": "4e2519432cbd57bda22c90b7be6d4262b9d3561f",
+  "priorWeak": "8003c4100923d561a18c3c94c5b922f76f26e5b7",
+  "kappa": "c834378f82a6e2e4a221e3d2ee6d2f61d0b0e22f",
+  "peer": {
+    "code": "5d4ff438a22354948ae8e30242e174c6ddb9e03b",
+    "rows": "5cc7c052c492b32facff1a6c7bc7720a6a870f5b",
+    "note": "a3604c9e013e3ddc1ca2e11ef0875b5c63985d85"
+  }
+}
