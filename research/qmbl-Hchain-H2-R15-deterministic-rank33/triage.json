@@ -1,0 +1,287 @@
+{
+  "official": [
+    {
+      "n": 2,
+      "sha": "77e250eba936ea906cee3f46def79357d632c21e",
+      "rows": [
+        {
+          "energy": -1.00000042,
+          "sigma": 1e-7,
+          "bound_type": "variational",
+          "method": "VMC"
+        }
+      ],
+      "params": {
+        "N_up": 1,
+        "N_dn": 1,
+        "R": 15,
+        "basis": "none"
+      }
+    },
+    {
+      "n": 4,
+      "sha": "c7457618e1e209a39498844c531898d4677c9acb",
+      "rows": [
+        {
+          "energy": -1.9999964,
+          "sigma": 8e-7,
+          "bound_type": "variational",
+          "method": "VMC"
+        }
+      ],
+      "params": {
+        "N_up": 2,
+        "N_dn": 2,
+        "R": 15,
+        "basis": "none"
+      }
+    },
+    {
+      "n": 6,
+      "sha": "5f6cb6338bd373830d9a1449ca655ca4bd93244e",
+      "rows": [
+        {
+          "energy": -2.99994,
+          "sigma": 0.000006,
+          "bound_type": "variational",
+          "method": "VMC"
+        }
+      ],
+      "params": {
+        "N_up": 3,
+        "N_dn": 3,
+        "R": 15,
+        "basis": "none"
+      }
+    },
+    {
+      "n": 8,
+      "sha": "99ca1301bd740009c35978b5f5a372a55c6215f6",
+      "rows": [
+        {
+          "energy": -3.999944,
+          "sigma": 0.000016,
+          "bound_type": "variational",
+          "method": "VMC"
+        }
+      ],
+      "params": {
+        "N_up": 4,
+        "N_dn": 4,
+        "R": 15,
+        "basis": "none"
+      }
+    },
+    {
+      "n": 10,
+      "sha": "5b539647056ae76104a077a0ef6a506b4a36d745",
+      "rows": [
+        {
+          "energy": -4.99989,
+          "sigma": 0.00001,
+          "bound_type": "variational",
+          "method": "VMC"
+        }
+      ],
+      "params": {
+        "N_up": 5,
+        "N_dn": 5,
+        "R": 15,
+        "basis": "none"
+      }
+    }
+  ],
+  "queued": [
+    {
+      "n": 4,
+      "prs": [
+        {
+          "p": 592,
+          "head": "992b17b5dcd899079ce440b1d0304c6b56b54e71",
+          "state": "open",
+          "meta": [
+            "+energy_per_site: -0.4999998331",
+            "+sigma_per_site: 2.455973e-07"
+          ]
+        },
+        {
+          "p": 176,
+          "head": "251925d38cdbdad9a22c309f94ea3ca23a27310a",
+          "state": "open",
+          "meta": [
+            "+energy_per_site: -0.5000005468",
+            "+sigma_per_site: 4.662192e-07"
+          ]
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "prs": [
+        {
+          "p": 591,
+          "head": "691c34ef0b9995aa7e04f43541df17827997f41b",
+          "state": "open",
+          "meta": [
+            "+energy_per_site: -0.4999999462",
+            "+sigma_per_site: 2.360064e-07"
+          ]
+        },
+        {
+          "p": 175,
+          "head": "e6554261cf84cba64179fdeb03f53dc59588b825",
+          "state": "open",
+          "meta": [
+            "+energy_per_site: -0.5000004787",
+            "+sigma_per_site: 6.139823e-07"
+          ]
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "prs": [
+        {
+          "p": 541,
+          "head": "86d79eea11750d8eef43cf3b4dfa7d45e9fb9537",
+          "state": "open",
+          "meta": [
+            "+energy_per_site: -0.5000003173",
+            "+sigma_per_site: 2.293e-07"
+          ]
+        },
+        {
+          "p": 173,
+          "head": "161f5f0dea1e51ed742d87be58ba016feb9bc543",
+          "state": "open",
+          "meta": [
+            "+energy_per_site: -0.5000000689",
+            "+sigma_per_site: 5.073031e-07"
+          ]
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "prs": [
+        {
+          "p": 540,
+          "head": "59ad0a200b592b9110d473f574075828f565b0d9",
+          "state": "open",
+          "meta": [
+            "+energy_per_site: -0.4999983578",
+            "+sigma_per_site: 9.175e-07"
+          ]
+        },
+        {
+          "p": 171,
+          "head": "4f3c49f3978e1202659d488a61016ab59042e031",
+          "state": "open",
+          "meta": [
+            "+energy_per_site: -0.5000000111",
+            "+sigma_per_site: 5.382510e-07"
+          ]
+        }
+      ]
+    }
+  ],
+  "priorUpperComparisons": [
+    {
+      "n": 2,
+      "sha": "77e250eba936ea906cee3f46def79357d632c21e",
+      "certifiedTotal": -1.000000625101506,
+      "perAtom": -0.500000312550753,
+      "officialCenter": -0.50000021,
+      "officialGainMicroPerAtom": 0.10255075300058536,
+      "prs": []
+    },
+    {
+      "n": 4,
+      "sha": "c7457618e1e209a39498844c531898d4677c9acb",
+      "certifiedTotal": -2.000001863780157,
+      "perAtom": -0.5000004659450392,
+      "officialCenter": -0.4999991,
+      "officialGainMicroPerAtom": 1.365945039244476,
+      "prs": [
+        {
+          "num": 592,
+          "head": "992b17b5dcd899079ce440b1d0304c6b56b54e71",
+          "center": -0.4999998331,
+          "centerGainMicroPerAtom": 0.6328450392056872
+        },
+        {
+          "num": 176,
+          "head": "251925d38cdbdad9a22c309f94ea3ca23a27310a",
+          "center": -0.5000005468,
+          "centerGainMicroPerAtom": -0.08085496072673948
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "sha": "5f6cb6338bd373830d9a1449ca655ca4bd93244e",
+      "certifiedTotal": -3.000003113818881,
+      "perAtom": -0.5000005189698135,
+      "officialCenter": -0.49999,
+      "officialGainMicroPerAtom": 10.518969813466672,
+      "prs": [
+        {
+          "num": 591,
+          "head": "691c34ef0b9995aa7e04f43541df17827997f41b",
+          "center": -0.4999999462,
+          "centerGainMicroPerAtom": 0.572769813467211
+        },
+        {
+          "num": 175,
+          "head": "e6554261cf84cba64179fdeb03f53dc59588b825",
+          "center": -0.5000004787,
+          "centerGainMicroPerAtom": 0.04026981348381753
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "sha": "99ca1301bd740009c35978b5f5a372a55c6215f6",
+      "certifiedTotal": -4.000004363920506,
+      "perAtom": -0.5000005454900632,
+      "officialCenter": -0.499993,
+      "officialGainMicroPerAtom": 7.545490063209925,
+      "prs": [
+        {
+          "num": 541,
+          "head": "86d79eea11750d8eef43cf3b4dfa7d45e9fb9537",
+          "center": -0.5000003173,
+          "centerGainMicroPerAtom": 0.22819006317842394
+        },
+        {
+          "num": 173,
+          "head": "161f5f0dea1e51ed742d87be58ba016feb9bc543",
+          "center": -0.5000000689,
+          "centerGainMicroPerAtom": 0.47659006319200614
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "sha": "5b539647056ae76104a077a0ef6a506b4a36d745",
+      "certifiedTotal": -5.00000561402894,
+      "perAtom": -0.5000005614028941,
+      "officialCenter": -0.49998899999999996,
+      "officialGainMicroPerAtom": 11.561402894100237,
+      "prs": [
+        {
+          "num": 540,
+          "head": "59ad0a200b592b9110d473f574075828f565b0d9",
+          "center": -0.4999983578,
+          "centerGainMicroPerAtom": 2.203602894046419
+        },
+        {
+          "num": 171,
+          "head": "4f3c49f3978e1202659d488a61016ab59042e031",
+          "center": -0.5000000111,
+          "centerGainMicroPerAtom": 0.5503028940312404
+        }
+      ]
+    }
+  ]
+}

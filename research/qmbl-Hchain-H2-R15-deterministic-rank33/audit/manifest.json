@@ -1,0 +1,12 @@
+{
+  "kind": "independent FULL PASS H2 R15 33D deterministic eigenminimum unchanged q",
+  "author": "0701c7ea257400cef5df02f2a6d7a04ebdf4ce33",
+  "source": "77e250eba936ea906cee3f46def79357d632c21e",
+  "code": "15c3ee46db2c70b1fc76c2538d459b22a47c401a",
+  "receipt": "5d915e69b8a86675dcabf9c3e9564e4bf564fbac",
+  "note": "6396b253c3adfef9be56a66fa6dc785d4c1ff237",
+  "priorPeer": "09ccc09f214c9686636e7e492832865fb55c0056",
+  "priorBasis": "934ee42d8afc7d8b2e4527a3481c370a435f04f1",
+  "priorRow": "2e73c486d742029b6fb4fccef51f466836403f7e",
+  "priorRaw": "533117a0eb1b32188587cec64a92fa2f419c4e48"
+}

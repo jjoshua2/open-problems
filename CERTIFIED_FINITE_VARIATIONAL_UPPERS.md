@@ -2244,3 +2244,8 @@ Actual Hchain/chain_10_O_R10_none, ten open protons 10 bohr apart, neutral5+5 fu
 | Actual instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Hchain/chain_10_O_R10_none | −5.000069894326339 Ha | −5.000069894326339 | Exact full 406D restricted eigenminimum |
+
+
+## Actual H2 R15 33D deterministic qualification, unchanged strong Rayleigh bound (December 28)
+
+Actual Hchain/chain_2_O_R15_none, open2 fixed protons R15, 1+1 full all-electron continuum. Distinct R15 triage identifies this strongest existing 33D trial, no matching entrant PR, other R15 chains older centers close so no broad sweep. Independent alternate exact all561 rational norm/bare/exp triples,479 q monomials and moments reproduce frozen prior; all66 positive Gram/H−λS pivots. **Finite minimum (−1.000000625101507,−1.000000625101506] Ha total**, width≤1 fHa, 12-digit report −1.000000625102, no sigma. Same prior U and global L−1.000001149022 unchanged, no new optimization/upper gain or full continuum precision. FermiNet nominal −1.00000042±1e−7, center difference .205101506 µHa total; printed lower2σ edge crossed by5.101506 nHa only, ±30 nHa display rounding means no robust comparison with unrounded band. New genuine finite eigenminimum qualification only, no accepted record. [Independent FULL PASS](research/qmbl-Hchain-H2-R15-deterministic-rank33/audit/README.md).
