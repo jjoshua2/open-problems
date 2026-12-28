@@ -805,3 +805,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Centered unbounded radial response enables actual shape-versus-breathing comparison
 
 [QDot independent PASS](research/certified-QDot2-internal-breathing-response/independent/README.md): true ground centered full form, cutoff fsum, and prior m0 coercivity extend quadrupole method to breathing without refit. Five strictly separated finite response pairs, all both exceed free4, weak precision nonwins. Relative vs total COM normalization explicit, no continuous monotonicity.
+
+## Direct Casimir projection sharpens response-channel decomposition without refit
+
+[ECH20 independent PASS](research/certified-ECH20-direct-spin-channel-response/independent/README.md): exact polynomial total-spin projection of frozen response vector gives actual S1 strict positive and narrow S2/S3 weights, complementary to prior ratio-based combined lower. Both prereg material magnitude gates nonwin; preserves total response, no fit, proves specific excited channels absent in rigid collective model, not first-level or thermodynamic phase.

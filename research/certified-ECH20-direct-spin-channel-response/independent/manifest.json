@@ -1,0 +1,9 @@
+{
+  "status": "independent full pass, both prereg magnitude nonwins",
+  "author": "168c45040d9a8475baa40af380118ce40a511411",
+  "prior": "909a83aa8071e3665e506d06b7445d0dad43dda6",
+  "checker": "113cd400351e4981eb23714bd96de96e9e7222aa",
+  "rows": "2870e26a17c16fc077ccb6a337f40174e67f9efe",
+  "post": "5014a5860f6d05991274713266dd328458a238a8",
+  "note": "9447a576f6dd838b48d876b44edb0121cb6d88fb"
+}
