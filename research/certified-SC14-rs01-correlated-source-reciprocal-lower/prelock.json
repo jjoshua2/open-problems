@@ -1,0 +1,8 @@
+{
+  "actual": "HEG3D/sc_14_P_7_7_0.1 all four fixed axial/diagonal charge/spin channels, same q and actual pole",
+  "priorResponse": "d2cdf73a27aec2a9a8d48d9a476d06a12f77f036",
+  "priorMomentUpper": "13641d5975d9e7629bb0ad215e2e70b1aee98c27",
+  "correlatedTrial": "27efdae4d1bbbbab5bc2790aca142515beba1bae exact prior 8333 determinant q, independently audited K12 CI U1496.620532959661 (do not attach stronger 8645 U to this ray), full ground L1496.53 and B1615",
+  "scope": "lower reciprocal response via valid inverse form variational inequality with unchanged prior free-resolvent test φ, use exact correlated u overlap to w=O†φ, spectral fidelity from actual Uu and actual L/B, and sharp orthogonal-component angle. Preserve old HF weighted lower, simple triangle, same u Jensen based W lower. Combine with prior kinetic-reserve upper only after true lower proven. No upper-support minorant, no continuum cutoff. Exact signed map of audited q and w, no refit or expensive Coulomb.",
+  "gate": "at least5% strict lower gain vs strongest prior same channel weighted χ on all four; if fewer pass, report individually. Secondary lower improved interval width vs prior kinetic upper ≥5%, and actual free response lower >90% of free (not actual ordering). Exact Jensen lower sharpness limitation under unbounded support proved separately, no universal bound extrapolation."
+}

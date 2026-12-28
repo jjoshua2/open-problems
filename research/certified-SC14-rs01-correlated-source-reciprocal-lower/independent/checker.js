@@ -1,0 +1,18 @@
+function audit(p,w,oldMom,a){
+const O=p.orb.length, S=10n**45n, T=10n**30n, ix=new Map(p.orb.map((v,i)=>[v.join(),i])), M=new Map(p.states.map((s,i)=>[s,BigInt(p.q[i])])), arr=p.orb.concat(p.orb), k=v=>v.reduce((s,z)=>s+z*z,0), bit=i=>1n<<BigInt(i), key=x=>x.reduce((s,i)=>s|bit(i),0n).toString(), sig=n=>n%2?-1n:1n;
+const hf=[...Array(7).keys(),...Array(7).keys()].map((i,j)=>i+(j>=7?O:0)), norm=m=>[...m.values()].reduce((s,v)=>s+v*v,0n), add=(m,k,v)=>{let a=(m.get(k)||0n)+v;if(a)m.set(k,a);else m.delete(k)}, decode=s=>{let m=BigInt(s),a=[];for(let i=0;i<2*O;i++)if(m&bit(i))a.push(i);return a}, translate=(m,q,spin,weighted=0)=>{let out=new Map;for(const [z,c] of m){let a=decode(z);for(let i=0;i<a.length;i++){let j=a[i],s=+(j>=O),v=arr[j],u=v.map((x,l)=>x+q[l]);let t=ix.get(u.join());if(t===undefined)throw Error("outside");t+=O*s;if(a.includes(t))continue;let b=a.filter((_,l)=>i!==l),h=b.filter(x=>x<t).length;let d=weighted?BigInt(weighted/(k(u)-k(v))):1n;if(weighted&&weighted%(k(u)-k(v)))throw Error("weight");add(out,key([...b,t]),c*sig(i+h)*(spin&&s?-1n:1n)*d)}}return out};
+const fromAuthor=(xs,phase)=>{let m=new Map;for(const [x,c] of xs){let a=x.map(o=>ix.get(o.v.join())+O*o.s),r=0;for(let i=0;i<a.length;i++)for(let j=0;j<i;j++)r+=+(a[j]>a[i]);add(m,key(a),BigInt(c)*sig(r)*phase)}return m}, equivalent=(m,n)=>m.size===n.size&&[...m].every(([k,v])=>n.get(k)===v), sqrt=n=>{let lo=0n,hi=1n<<BigInt(Math.ceil(n.toString(2).length/2)+1);while(hi-lo>1n){let mid=(lo+hi)>>1n;if(mid*mid<=n)lo=mid;else hi=mid}return lo}, upRoot=n=>{let s=sqrt(n);return s*s===n?s:s+1n};
+let N=norm(M),B=1615000000000000n,L=1496530000000000n,U=1496620532959661n,P=(B-U)*S/(B-L),out=[];
+if(N!==BigInt(p.N)||key(hf)!==p.states[0]||M.size!==8333||p.interval12[1]!==String(U))throw Error("q anchor");
+for(const x of w.fixed){const ref=w.rows.find(y=>y.r10===1&&y.spin===x.spin&&y.q.join()===x.q.join()), h=new Map([[key(hf),1n]]), f=translate(h,x.q,x.spin,Number(x.lcm)),z=translate(f,x.q.map(v=>-v),x.spin),hfPhase=fromAuthor(x.w,1n).get(key(hf))>0n?1n:-1n;
+if(!equivalent(f,fromAuthor(x.phi,hfPhase))||!equivalent(z,fromAuthor(x.w,hfPhase)))throw Error("literal CAR");
+let n=norm(z),nf=norm(f),X=[...z].reduce((s,[k,v])=>s+v*(M.get(k)||0n),0n),orth=n*N-X*X;if([...z.keys()].some(k=>!M.has(k))||X<=0n||orth<0n)throw Error("dot");
+let A=X*sqrt(P*S)-upRoot(orth*(S-P)*S),tri=X*S-upRoot(2n*n*N*(S-P)*S);if(A<=0n||tri<=0n)throw Error("positive");
+let [da,db]=ref.den.split("/").map(BigInt),dN=50n*da-nf*db,dD=50n*db;
+let chi=2n*A*A*dD*T/(14n*N*S*S*dN),W=A*A*T/(N*nf*S*S),J=2n*W*W/(196n*130773167904674000000000000000000n*BigInt(k(x.q))),triC=2n*tri*tri*dD*T/(14n*N*S*S*dN);
+let old=BigInt(ref.chi)*10n**12n,oldU=BigInt(ref.sectorUpper)*10n**12n,prevU=BigInt(oldMom.find(y=>y.h.q.join()===x.q.join()&&y.h.spin===x.spin).result.upper),free=BigInt(ref.free[1])*10n**12n,gate=(d)=> (chi-old)*1000000n/d,ratio=chi*T/free;
+let orig=a.out.find(y=>y.q.join()===x.q.join()&&y.spin===x.spin);for(const [k,v] of Object.entries({sum:X,nw:n,ort:orth,denN:dN,denD:dD,chi,Wlo:W,J,tri:triC}))if(v<BigInt(orig[k])||v-BigInt(orig[k])>100000n)throw Error(k+" "+v+" "+orig[k]);
+out.push({q:x.q,spin:x.spin,phi:f.size,w:z.size,X,n,nf,orth,chi,W,J,triC,gain:gate(old),widthAudited:gate(oldU-old),width:gate(prevU-old),ratio,strict5:100n*(chi-old)>=5n*old,strictWidth5:100n*(chi-old)>=5n*(oldU-old),free90:10n*chi>9n*free});}
+return JSON.parse(JSON.stringify({N,P,out},(_,v)=>typeof v==="bigint"?String(v):v))}
+
+if(typeof require!=="undefined"&&require.main===module){let fs=require("fs");console.log(JSON.stringify(audit(...process.argv.slice(2).map(f=>JSON.parse(fs.readFileSync(f,"utf8")))),null,2))}
