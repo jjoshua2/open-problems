@@ -1,0 +1,13 @@
+{
+  "scope": "author exact G2 auxiliary nonwin, no physical lower",
+  "files": {
+    "group-guard.js": "6de1929e1372bb0e7c3663f624761e5cac8d6be4",
+    "negative-exact.js": "cdebbf8ae072275404862bbbccf0efe8e8460a60",
+    "direction-manifest.json": "c4da063ad6bc1cdd0dad31b3b72a457d7a668800",
+    "rows.json": "e2dec7b605207dcb32f05573dea372c8e482350c",
+    "README.md": "ccb1d4a67f97c1c14f1e6aaa5c243b751763fe9d",
+    "prereg.md": "860011648ccc5bf218072ae51806823a6a2b57ca"
+  },
+  "prior": "0c3fc70768daeb5401d177d8b656d91f68024ddf",
+  "priorCG": "12ee21f028d3943f3a1d6cd175fb16314bd6de66"
+}

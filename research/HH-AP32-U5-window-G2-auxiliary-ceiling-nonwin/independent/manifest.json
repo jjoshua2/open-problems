@@ -1,0 +1,21 @@
+{
+  "status": "independent FULL PASS scoped nonwin",
+  "author": "0295792ed3a9015bb227dd9722dbcd1a67caf806",
+  "files": {
+    "group-guard.js": "6de1929e1372bb0e7c3663f624761e5cac8d6be4",
+    "negative-exact.js": "cdebbf8ae072275404862bbbccf0efe8e8460a60",
+    "direction-manifest.json": "c4da063ad6bc1cdd0dad31b3b72a457d7a668800",
+    "rows.json": "e2dec7b605207dcb32f05573dea372c8e482350c",
+    "README.md": "ccb1d4a67f97c1c14f1e6aaa5c243b751763fe9d",
+    "prereg.md": "860011648ccc5bf218072ae51806823a6a2b57ca",
+    "independent.md": "542e5f39906440d759f225c269a77a2729c75b06",
+    "independent.js": "48d0a11ec3f8ce22241501d65f7a84ce242a8adb",
+    "independent-rows.json": "c0dd72e9ef7498833e503471fd87b79bdab0def6",
+    "prior-independent.json": "0bfe7351be7e4da3faae4367139ff65434044aeb",
+    "b987500e241eb5010911c5861237ba275edefc03.json": "b987500e241eb5010911c5861237ba275edefc03",
+    "da15973814b2f68a31a2fc6fcb464913cfafd9e7.json": "da15973814b2f68a31a2fc6fcb464913cfafd9e7",
+    "b4935f2125f030a90e57cf7c797399527a871461.json": "b4935f2125f030a90e57cf7c797399527a871461",
+    "122b81ce5abb8015f78f7437491761eab26cd7fb.json": "122b81ce5abb8015f78f7437491761eab26cd7fb",
+    "6b8f4f5d6d804d2a942f659d3a5cb38fe0d41998.json": "6b8f4f5d6d804d2a942f659d3a5cb38fe0d41998"
+  }
+}
