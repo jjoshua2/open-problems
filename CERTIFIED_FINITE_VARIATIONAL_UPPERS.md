@@ -1898,3 +1898,11 @@ Actual fixed3↑1↓, prior correlated32 U3.790348189942261. Structured pair-ali
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | QDot2D/harmonic_4_O_3_1_w0.28 | 3.719662244152792 effective Ha | 3.719662244152792 | Exact full-continuum pair-aligned area ECG rank80 |
+
+## Actual QDot2D N4 ω=.28 projected-curvature rank104 continuation (December 28)
+
+Same independently qualified rank80 area ECG anchor; identical fixed400 accepted mixed single/two-pair pool and two nested ranks92/104, curvature score rescreens 1536 candidates vs matched raw residual. Independent BigInt alternate pool all400/406, equal200 rank1/rank2, numeric alternate gradient selection all48 choices in order, exact frozen author q and independent125-digit direct-gradient/Schwinger all5460 matrix cells per arm,24 N/H/C/E intervals and12 ticks. Exact curvature U **3.717694130885998 Ha**, gain≥.001968113266793 over rank80, raw U3.718066945551994, matched advantage≥.000372814665995 (.0001 gate PASS), .0005 material and VMC upper2σ PASS. Below printed VMC lower2σ by .001505869114002 and CCSD center by .001805869114002; projected FN-DMC upper2σ still lower by .002994130885998 (stretch NONWIN). Nominal comparisons only; valid deterministic full-continuum Rayleigh upper in stated finite Mz1 area dictionary, not actual ground-energy exactness, S/L assignment or official record. [Independent FULL PASS](research/certified-QDot2D-N4-w028-curvature-ECG-104/independent/INDEPENDENT.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| QDot2D/harmonic_4_O_3_1_w0.28 | 3.717694130885998 effective Ha | 3.717694130885998 | Exact full-continuum curvature-selected area ECG rank104 |

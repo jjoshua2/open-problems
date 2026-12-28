@@ -1,0 +1,19 @@
+{
+  "status": "AUTHOR exact spin-specific odd gap refinement secondary PASS; primary spin order NONWIN",
+  "files": {
+    "AUTHOR.md": "f729987cfde4106cf9fb44630f6c78cf3e4ec90c",
+    "checker.js": "9c8e8fb9dc453595080128dd0e6f29bfc47a8127",
+    "rows.json": "47918ebcc99bed32fd462c7ed6230f6ed8de04e5",
+    "source-receipt.json": "0e533127da557fb28fac0e44a43735a45615d6b7",
+    "ledger-extract.json": "3ab569e1c5d94624b2027042c2060802f7c3a882",
+    "prereg.json": "6b7c631aa6b9d899c0bcdbebffe7050b17387b59",
+    "pair-donor-rows.json": "beae270bc33c6a82ec6938909022f6d0e4c03d98"
+  },
+  "prior": {
+    "author": "7851d75c0f0becdab0f4c6193e74a3eaa8bcde35",
+    "peerREADME": "e47ff979986ebda48b5c4481c194f056d40df4dd",
+    "pairPeerREADME": "441b5abdffcbfd26d0d39d11e7a0df8c8ac6a82f",
+    "groundAuthor": "bd99506299ddea05ae3b6bd2d9d20a5d11023277",
+    "groundPeer": "424c0da9229ae371f5999b79fae7dabed9abe9f8"
+  }
+}

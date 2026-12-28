@@ -1,0 +1,15 @@
+{
+  "author": "b94c2f981ae0bdb5b14d8a96a523a1792bb489b9",
+  "status": "independent FULL PASS fixed rank104 primary/met material gates, DMC nonwin",
+  "files": {
+    "INDEPENDENT.md": "21c98dcc8392cf2acf90ae65a2c682b844244b69",
+    "poolcheck.js": "bc33c9efa7509ae7c1dfa002046decb9d8cff0ad",
+    "alternate-proposal.js": "ced682ba6f8c65761afdf07d2d1ecae0b89c861b",
+    "exact-rows.json": "592fdb7b9f436f5d04a1d66d26303d977894d7b1",
+    "screen-receipt.json": "9d6bd95c801dcab08838aec4a701cc0cb5a64e81",
+    "comparisons.json": "9aeb869d8b02b7e9d697370c3808dc5337c236be",
+    "sources.json": "08237663f5315c15c0ec3b68e6a6d93131bad3b4",
+    "prior-peer-exact.js": "59a0c6bd209ab3222c51ae5568bbf9ab4daad5ab"
+  },
+  "prior": "6604c1f222afdad48b1e4ff73a15dc134fe4fc5d"
+}

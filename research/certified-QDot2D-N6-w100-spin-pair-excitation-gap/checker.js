@@ -1,0 +1,8 @@
+function run(rows){const D=10n**15n,P=10n**30n,prior=1170936973456155000n,UT=1212765614266806000n,U0=1119978664725566000n,L0=1112900000000000000n,ceil=(a,b)=>-floor(-a,b);function floor(a,b){return a/b-(a<0n&&a%b?1n:0n)}
+function sqrt(n){let l=0n,h=1n<<BigInt(Math.ceil(n.toString(2).length/2)+1);while(h-l>1n){let m=(h+l)/2n;if(m*m<=n)l=m;else h=m}if(!(l*l<=n&&(l+1n)**2n>n))throw Error("root");return l}
+const f=(a,b)=>[floor(a,b),ceil(a,b)];let out=[];for(let w of ["0.01","0.1","0.28","0.5","1"]){let r=rows.find(x=>x.w===w);if(!r)throw Error("pair");let [a,b=""]=w.split("."),N=BigInt(a+b),M=10n**BigInt(b.length),g=BigInt(r.ground15[0]),t=BigInt(r.templeRelLower),s=sqrt(N*P*P/M);let e0=g*M-D*N,e1=t*N; // common denom D*N
+if(e0<0n||e1<e0)throw Error("pair order");
+let v={w,sqrtW:[String(s),String(s+1n)],e0:f(e0,N).map(String),e1:String(t),rows:[]};for(let [name,n0,n1] of [["S0",6n,9n],["S1",5n,10n],["fixedMz",9n,6n],["spinblind",15n,0n]]){let k=n0*e0+n1*e1-30n*D*N,slo=k>=0n?s:s+1n,shi=k>=0n?s+1n:s;let lo=1100n*D+floor(10n*slo*k,P*N),hi=1100n*D+ceil(10n*shi*k,P*N);v.rows.push({name,floor:String(lo),roundedExpressionUpper:String(hi),gain:String(lo-prior),miss:String(UT-lo)})}out.push(v)}
+const best={};for(let name of ["S0","S1","fixedMz","spinblind"]){let a=out.flatMap(x=>x.rows.filter(r=>r.name===name).map(r=>({...r,w:x.w}))).sort((a,b)=>BigInt(a.floor)>BigInt(b.floor)?-1:1)[0];best[name]=a}let s0=BigInt(best.S0.floor),s1=BigInt(best.S1.floor),first=s0<s1?s0:s1;
+return{out,best,primary:s0>UT,secondary:s0>=prior+D&&s1>=prior+D,firstEnergyLower:String(first>prior?first:prior),firstGapLower:String((first>prior?first:prior)-U0),tripletGapLower:String((s1>prior?s1:prior)-U0),gapUpper:String(UT-L0),free:"1100000000000000000"}}
+return run;

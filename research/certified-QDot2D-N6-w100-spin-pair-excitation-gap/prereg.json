@@ -1,0 +1,21 @@
+{
+  "target": "Actual QDot2D/harmonic_6_O_3_3_w100",
+  "source": "0fbd021258afdc873e9f9d4df87c49328f60b9d6",
+  "priorAuthor": "7851d75c0f0becdab0f4c6193e74a3eaa8bcde35",
+  "priorGround": "bd99506299ddea05ae3b6bd2d9d20a5d11023277",
+  "priorPhysicalLedger": "3fc6b8458ade59572c44b9cdf2592376a3037f3c",
+  "priorFirstPole": "1170.936973456155",
+  "priorUT": "1212.765614266806",
+  "priorU0": "1119.978664725566",
+  "priorL0": "1112.9",
+  "pairDonorPeer": "441b5abdffcbfd26d0d39d11e7a0df8c8ac6a82f",
+  "pairDonorAuthorRows": "beae270bc33c6a82ec6938909022f6d0e4c03d98",
+  "fixedFrequencies": [
+    "0.01",
+    "0.1",
+    "0.28",
+    "0.5",
+    "1"
+  ],
+  "recipe": "COM exact + (1−θ) relative free Q≥5 odd floor + θ Hall–Post all pairs with θ=.3√w for each literal prior donor w; singlet pair weighted even e0 and triplet odd e1 via SU2 Casimir. No refit, no other θ or radial q, no finite basis lower, no Coulomb H². Primary any S0 odd floor > fixed UT by strict >0; S1 floor separately. Secondary both odd floors ≥prior pole+1Ha. Matched spin-blind all e0, actual fixed-M species-only counts Nsame6 (even weight9, odd6; not spin eigenstate), θ=0 free, prior Jensen. Full first/lowest triplet gap derived only using existing exact orbital/COM restriction; no actual first spin if primary fails."
+}
