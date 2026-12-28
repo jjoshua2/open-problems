@@ -1,0 +1,20 @@
+{
+  "kind": "P30 three actual global electron-full-phonon separability energy class exclusion",
+  "lock": "17ca3e387894883e1e2cd913c85614798d589ded",
+  "files": {
+    "code": "b1aa999b8dd562cc5598a0357b9d2369a72ef998",
+    "rows": [
+      "b84861825996b35c40e6c2a15adc8d1a5eef263e",
+      "29459e5ff5e37bff634572078d22a98163528595",
+      "dbb97bbeb421cef5e9ea3cd8ee141491466ef8f0",
+      "7f78fea674dbec1d3f5503a0819c4254e846d63b",
+      "ac41f4dd03ee7c7c6699a831a4ca6afdcdbe3e8c",
+      "1bce2f2157c231fe51a4f3506d16ccdfe19cd668",
+      "81266066ed6e794ff35a489290e03ed854dc7861",
+      "7575c042ff949d2719434fcb8bd263387e7c607a",
+      "4c227dbb24df2dd55db76a8bfc38574366db980e"
+    ],
+    "note": "9d3bcf412707b9f06bdd41c97ee589a7f08a1e4d",
+    "source": "f7b73ac3b578fc24e6c7fa886478b37ca7b8de4c"
+  }
+}

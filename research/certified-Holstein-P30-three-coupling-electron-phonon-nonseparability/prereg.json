@@ -1,0 +1,25 @@
+{
+  "cases": [
+    {
+      "id": "Holstein/chain_30_P_f1_w0.5_g0.574456",
+      "g": "0.574456264654",
+      "U": "-2.229469402103",
+      "L": "-2.229469405724"
+    },
+    {
+      "id": "Holstein/chain_30_P_f1_w0.5_g0.812404",
+      "g": "0.812403840464",
+      "U": "-2.483334033753",
+      "L": "-2.483334051369"
+    },
+    {
+      "id": "Holstein/chain_30_P_f1_w0.5_g0.994987",
+      "g": "0.994987437107",
+      "U": "-2.777270256437",
+      "L": "-2.777270576150"
+    }
+  ],
+  "primary": "finite arbitrary global electron-full-phonon separable class lower minus strongest exact U >=.02t",
+  "matchedControl": "same rational ring impurity tangents, ordinary IPR<=q vs min(q,q²+(1−q)²); also crude complete product square/free kinetic; compare strongest same-class numerical comparator only as exact variational ceiling where relevant",
+  "grid": "fixed r=j/100, j=1..100; q cells [max(1/30,k/1000),(k+1)/1000], k=33..999, exact rational or outward 40 digits. For each q cell, take max over fixed r of lambda+v*l then subtract a*cap(h); minimize cells. No retune. Report matched strict gain >=.02 or negative. Actual source and prior L/U pinned. Full oscillator mixtures/closure, not Schmidt lower magnitude, no phase."
+}

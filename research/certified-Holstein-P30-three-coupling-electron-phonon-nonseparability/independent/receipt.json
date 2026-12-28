@@ -1,0 +1,125 @@
+{
+  "rows": [
+    {
+      "g": "0.574456264654",
+      "U": "-2.229469402103",
+      "eigenChecks": 3000,
+      "cells": 967,
+      "maxRoundingLoss": "2",
+      "winnerMismatch": 0,
+      "ix": [
+        311,
+        311
+      ],
+      "ticks": [
+        "-2106806276593",
+        "-2106806276593"
+      ],
+      "margin": [
+        "122663125510",
+        "122663125510"
+      ],
+      "gain": "0",
+      "rj": 72,
+      "ordinaryCeiling": "-2106094309899",
+      "ordinaryCeilingMargin": "123375092204",
+      "rawFloor": "-2660000000001"
+    },
+    {
+      "g": "0.812403840464",
+      "U": "-2.483334033753",
+      "eigenChecks": 3000,
+      "cells": 967,
+      "maxRoundingLoss": "2",
+      "winnerMismatch": 0,
+      "ix": [
+        555,
+        499
+      ],
+      "ticks": [
+        "-2397692649567",
+        "-2393213194745"
+      ],
+      "margin": [
+        "85641384186",
+        "90120839008"
+      ],
+      "gain": "4479454822",
+      "rj": 54,
+      "ordinaryCeiling": "-2396320854558",
+      "ordinaryCeilingMargin": "87013179195",
+      "rawFloor": "-3320000000002"
+    },
+    {
+      "g": "0.994987437107",
+      "U": "-2.777270256437",
+      "eigenChecks": 3000,
+      "cells": 967,
+      "maxRoundingLoss": "2",
+      "winnerMismatch": 0,
+      "ix": [
+        706,
+        499
+      ],
+      "ticks": [
+        "-2816380000015",
+        "-2723213194745"
+      ],
+      "margin": [
+        "-39109743578",
+        "54057061692"
+      ],
+      "gain": "93166805270",
+      "rj": 42,
+      "ordinaryCeiling": "-2814287657271",
+      "ordinaryCeilingMargin": "-37017400834",
+      "rawFloor": "-3980000000002"
+    }
+  ],
+  "source": {
+    "checks": [
+      {
+        "sha": "caf6361bd378f9deec1e542ddff41c82a7719987",
+        "id": "Holstein/chain_30_P_f1_w0.5_g0.574456",
+        "params": {
+          "t": 1,
+          "w": 0.5,
+          "g": 0.574456264654,
+          "spinless": true,
+          "N": 1
+        },
+        "equal": true
+      },
+      {
+        "sha": "996d5c9277cca241ca996f0cfa5672ea8a51f7f7",
+        "id": "Holstein/chain_30_P_f1_w0.5_g0.812404",
+        "params": {
+          "t": 1,
+          "w": 0.5,
+          "g": 0.812403840464,
+          "spinless": true,
+          "N": 1
+        },
+        "equal": true
+      },
+      {
+        "sha": "721e7e12b5b3b8f672b50be1acd572a0edd172cf",
+        "id": "Holstein/chain_30_P_f1_w0.5_g0.994987",
+        "params": {
+          "t": 1,
+          "w": 0.5,
+          "g": 0.994987437107,
+          "spinless": true,
+          "N": 1
+        },
+        "equal": true
+      }
+    ],
+    "lines": [
+      "| Holstein/chain_30_P_f1_w0.5_g0.994987 historical | −555454020607/200000000000 t total/electron (dof1) | −555454020607/200000000000 = −2.777270103035 total | Exact explicit 88052-state positive factorial-weighted Gen15 Rayleigh; restricted compressed interval [−2.777270103036,−2.777270103035] only, no full-space lower. Directed integer full H row checks, 15 q chunks; first dedicated exact U. | Own Grok/QMBL issue19 Gen20 2,974,902-state reevaluated numerical −2.777270263084018 (~0.160049µ lower), stronger and no quoted sigma; printed MLP−2.77663454 weaker, no new numerical record. Existing HOL-C lower double precision w/allowance unmodified, not rigorous full interval. | [Author and independent audited proof](research/certified-Holstein-P30-Gen15-accuracy-first-Rayleigh/INDEPENDENT_AUDIT.md) |",
+      "| Holstein/chain_30_P_f1_w0.5_g0.994987 | -2.777270256437 t total/electron | -2.777270256437 | Full-space exact interval [-2.777270576150,-2.777270256437] by k0-only minmax pole and full H/H² residual Temple proof plus exact physical Rayleigh; strict improved prior exact Gen15 upper. No all-k excitation gap. | Reevaluated ED −2.777270263084018 inside, stronger by .006647µ, no σ or new numerical record. | [Exact independent proof](research/certified-Holstein-P30-full-oscillator-quotient-Temple/INDEPENDENT_AUDIT.md) |",
+      "| Holstein/chain_30_P_f1_w0.5_g0.812404 | -2.483334033753 t total/electron | -2.483334033753 | Full oscillator exact interval [-2.483334051369,-2.483334033753] via vacuum-excluded M5 continued-fraction complement k0 pole and full residual, exact physical Rayleigh. First dedicated U. No all-k gap. | Known reevaluated ED −2.483334034777995 inside and stronger by ~.001025µ, no σ or numerical record. | [Independent exact full-space proof](research/certified-Holstein-P30-adjacent-coupling-CF-Temple/INDEPENDENT_AUDIT.md) |",
+      "| Holstein/chain_30_P_f1_w0.5_g0.574456 | -2.229469402103 t total/electron | -2.229469402103 | Full oscillator exact interval [-2.229469405724,-2.229469402103] via vacuum-excluded M5 continued-fraction complement k0 pole and full residual, exact physical Rayleigh. First dedicated U. No all-k gap. | Known reevaluated ED −2.229469402516784 inside and stronger by ~.000414µ, no σ/numerical record. | [Independent exact full-space proof](research/certified-Holstein-P30-weak-CF-Temple/INDEPENDENT_AUDIT.md) |"
+    ]
+  }
+}

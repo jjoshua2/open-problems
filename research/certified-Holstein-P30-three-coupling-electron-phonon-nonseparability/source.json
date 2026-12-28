@@ -1,0 +1,253 @@
+{
+  "source": [
+    {
+      "id": "Holstein/chain_30_P_f1_w0.5_g0.574456",
+      "ref": "main",
+      "sha": "caf6361bd378f9deec1e542ddff41c82a7719987",
+      "params": {
+        "t": 1,
+        "w": 0.5,
+        "g": 0.574456264654,
+        "spinless": true,
+        "N": 1
+      },
+      "rows": [
+        [
+          "VMC",
+          -2.22868578,
+          null
+        ],
+        [
+          "VMC",
+          -2.22876472566,
+          null
+        ],
+        [
+          "VMC",
+          -2.22938119,
+          null
+        ],
+        [
+          "VMC",
+          -2.22940011,
+          null
+        ],
+        [
+          "ED",
+          -2.229469402516779,
+          null
+        ]
+      ]
+    },
+    {
+      "id": "Holstein/chain_30_P_f1_w0.5_g0.574456",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "caf6361bd378f9deec1e542ddff41c82a7719987",
+      "params": {
+        "t": 1,
+        "w": 0.5,
+        "g": 0.574456264654,
+        "spinless": true,
+        "N": 1
+      },
+      "rows": [
+        [
+          "VMC",
+          -2.22868578,
+          null
+        ],
+        [
+          "VMC",
+          -2.22876472566,
+          null
+        ],
+        [
+          "VMC",
+          -2.22938119,
+          null
+        ],
+        [
+          "VMC",
+          -2.22940011,
+          null
+        ],
+        [
+          "ED",
+          -2.229469402516779,
+          null
+        ]
+      ]
+    },
+    {
+      "id": "Holstein/chain_30_P_f1_w0.5_g0.812404",
+      "ref": "main",
+      "sha": "996d5c9277cca241ca996f0cfa5672ea8a51f7f7",
+      "params": {
+        "t": 1,
+        "w": 0.5,
+        "g": 0.812403840464,
+        "spinless": true,
+        "N": 1
+      },
+      "rows": [
+        [
+          "VMC",
+          -2.47902024,
+          null
+        ],
+        [
+          "VMC",
+          -2.48040593363,
+          null
+        ],
+        [
+          "VMC",
+          -2.48299707,
+          null
+        ],
+        [
+          "VMC",
+          -2.48314011,
+          null
+        ],
+        [
+          "ED",
+          -2.4833340347779953,
+          null
+        ]
+      ]
+    },
+    {
+      "id": "Holstein/chain_30_P_f1_w0.5_g0.812404",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "996d5c9277cca241ca996f0cfa5672ea8a51f7f7",
+      "params": {
+        "t": 1,
+        "w": 0.5,
+        "g": 0.812403840464,
+        "spinless": true,
+        "N": 1
+      },
+      "rows": [
+        [
+          "VMC",
+          -2.47902024,
+          null
+        ],
+        [
+          "VMC",
+          -2.48040593363,
+          null
+        ],
+        [
+          "VMC",
+          -2.48299707,
+          null
+        ],
+        [
+          "VMC",
+          -2.48314011,
+          null
+        ],
+        [
+          "ED",
+          -2.4833340347779953,
+          null
+        ]
+      ]
+    },
+    {
+      "id": "Holstein/chain_30_P_f1_w0.5_g0.994987",
+      "ref": "main",
+      "sha": "721e7e12b5b3b8f672b50be1acd572a0edd172cf",
+      "params": {
+        "t": 1,
+        "w": 0.5,
+        "g": 0.994987437107,
+        "spinless": true,
+        "N": 1
+      },
+      "rows": [
+        [
+          "VMC",
+          -2.76116298,
+          null
+        ],
+        [
+          "VMC",
+          -2.76855402241,
+          null
+        ],
+        [
+          "VMC",
+          -2.77622714,
+          null
+        ],
+        [
+          "VMC",
+          -2.77663454,
+          null
+        ],
+        [
+          "ED",
+          -2.7772702630840174,
+          null
+        ]
+      ]
+    },
+    {
+      "id": "Holstein/chain_30_P_f1_w0.5_g0.994987",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "721e7e12b5b3b8f672b50be1acd572a0edd172cf",
+      "params": {
+        "t": 1,
+        "w": 0.5,
+        "g": 0.994987437107,
+        "spinless": true,
+        "N": 1
+      },
+      "rows": [
+        [
+          "VMC",
+          -2.76116298,
+          null
+        ],
+        [
+          "VMC",
+          -2.76855402241,
+          null
+        ],
+        [
+          "VMC",
+          -2.77622714,
+          null
+        ],
+        [
+          "VMC",
+          -2.77663454,
+          null
+        ],
+        [
+          "ED",
+          -2.7772702630840174,
+          null
+        ]
+      ]
+    }
+  ],
+  "prior": [
+    {
+      "path": "research/certified-Holstein-P30-adjacent-coupling-CF-Temple/INDEPENDENT_AUDIT.md",
+      "sha": "50fbdab52f27abaa4bc22a67a7552b78bce458d7"
+    },
+    {
+      "path": "research/certified-Holstein-P30-weak-CF-Temple/INDEPENDENT_AUDIT.md",
+      "sha": "618920a821533da1311f369e28ee85085688bcb0"
+    },
+    {
+      "path": "research/certified-Holstein-P30-full-oscillator-quotient-Temple/INDEPENDENT_AUDIT.md",
+      "sha": "774fe79dcc561b8142a438df8fd473ea22aff15e"
+    }
+  ],
+  "ledger": "df334645e19c17bdfd8b37b25556ce1b94c30df6"
+}
