@@ -1,0 +1,16 @@
+function verify(Q,prior,o4){
+const count=x=>{let n=0;while(x){x &= x-1;n++}return n},B=Array.from({length:1<<20},(_,x)=>x).filter(x=>count(x&1023)===5&&count(x>>10)===5),map=new Map(B.map((x,i)=>[x,i]));
+const rot=x=>((x&511)<<1)|(x>>9),rw=x=>rot(x&1023)|(rot(x>>10)<<10),C=new Map,rep=[];
+for(let x of B)if(!C.has(x)){let y=x;do{C.set(y,rep.length);y=rw(y)}while(y!==x);rep.push(x)}
+if(B.length!==63504||rep.length!==6352||Q.length!==rep.length)throw Error("census");let q=B.map(x=>BigInt(Q[C.get(x)])),N=0n,H=0n,HH=0n,kin=0n,Dm=0n,links=0,seam=0,P=Array(10).fill(0n),Z=Array(10).fill(0n);
+for(let [index,x]of B.entries()){let a=q[index],a2=a*a,d=count((x&1023)&(x>>10)),k=0n;N+=a2;Dm+=BigInt(d)*a2;
+for(let s of [0,10])for(let i=0;i<10;i++)if(x>>(s+i)&1)for(let j of [(i+9)%10,(i+1)%10])if(!(x>>(s+j)&1)){let l=s+i,m=s+j,y=x^(1<<l),sign=(count(x&((1<<l)-1))+count(y&((1<<m)-1)))%2?-1n:1n;let dest=map.get(y^(1<<m));if(dest===undefined)throw Error("dest");k-=sign*q[dest];links++;if(Math.abs(i-j)===9)seam++}
+let h=k+4n*BigInt(d)*a;H+=a*h;HH+=h*h;kin+=a*k;
+for(let i=0;i<10;i++){let j=(i+1)%10,u=(x>>i&1)-(x>>(i+10)&1),v=(x>>j&1)-(x>>(j+10)&1);if(u&&v)P[i]+=a2;Z[i]+=BigInt(u*v)*a2}}
+for(let [k,v]of Object.entries({N,H,HH,kin,Dm,links,seam,V:N*HH-H*H}))if(String(prior[k])!==String(v))throw Error(k);if(P.some(x=>x!==P[0])||Z.some(x=>x!==Z[0]))throw Error("translation");
+const F=10n**30n,T=10n**12n,fl=(a,b)=>a>=0n?a/b:-((-a+b-1n)/b),ce=(a,b)=>-fl(-a,b),sqrt=n=>{if(n===0n)return 0n;let a=1n<<BigInt(Math.ceil(n.toString(2).length/2));for(;;){let b=(a+n/a)/2n;if(b>=a)return a;a=b}},r=(n,d)=>[fl(n*F,d),ce(n*F,d)],plus=(a,b)=>[a[0]+b[0],a[1]+b[1]],mul=(a,b)=>{let z=a.flatMap(x=>b.map(y=>x*y)),l=z.reduce((x,y)=>x<y?x:y),h=z.reduce((x,y)=>x>y?x:y);return[fl(l,F),ce(h,F)]},div=(a,b)=>{if(a[0]<0n||b[0]<=0n)throw Error("div");return[fl(a[0]*F,b[1]),ce(a[1]*F,b[0])]},sc=(a,n,d=1n)=>mul(a,r(n,d)),interval=(n,d,e)=>[fl(n*F,d)-e,ce(n*F,d)+e],rt2=sqrt(2n*F*F),rt5=sqrt(5n*F*F),coef=[2n*rt2,2n*(rt2+1n)],D=-5831999436816n*N-H*T,V=N*HH-H*H;
+if(D<=0n||V<0n)throw Error("residual");const delta=sqrt(V*T*T*F*F/(D*D))+1n,err=2n*delta;
+let rows=[];for(let i=0;i<10;i++){let p=interval(P[i],N,err),C=interval(-Z[i],N,err),c=div(C,p);rows.push({i,j:(i+1)%10,P:String(P[i]),Z:String(Z[i]),p:p.map(String),negativeC:C.map(String),f:plus(r(1n,4n),sc(c,3n,4n)).map(String),unconditional:mul(coef,C).map(String),conditional:mul(coef,c).map(String)})}
+let g=plus(r(3n,50n),sc([rt5,rt5+1n],1n,50n)),pf=plus(r(1n,4n),sc(mul(g,g),4n)),cf=sc(g,2n),c=div(cf,pf),free={g2:g.map(String),p:pf.map(String),negativeC:cf.map(String),f:plus(r(1n,4n),sc(c,3n,4n)).map(String),unconditional:mul(coef,cf).map(String),conditional:mul(coef,c).map(String)};
+let end=o4.rows[0],center=o4.rows.find(x=>x.i===1&&x.j===2),contrast=BigInt(end.unconditional[0])-BigInt(rows[0].unconditional[1]);return{states:B.length,reps:rep.length,links,seam,N:String(N),H:String(H),HH:String(HH),delta:String(delta),rows,free,o4end:end.unconditional,o4center:center.unconditional,contrast:String(contrast),primary:[rows.every(x=>BigInt(x.unconditional[1])<2n*F),contrast>=F/2n],secondary:rows.every(x=>BigInt(x.conditional[1])<2n*F)}
+}
