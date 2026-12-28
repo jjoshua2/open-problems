@@ -1,0 +1,22 @@
+{
+  "prereg": "769d252bca7927818a3370dd5418fdf11c18c2c1",
+  "priorCore": "2f1ad9f5fd38745b8bcf0c88cef25361086668c2",
+  "priorLarge": "644647394d70cdcb156e933d0340d37a04efbdde",
+  "priorSpin": "8dcebf7faefbe52ec8e03f12c5473cf0e64333f2",
+  "activeLower": "ff7ff8bf38d61c1f438acb3c682b3b90735afb73",
+  "activeUpper": "03031a1ac31c7e19f8185ebb2b06b2fb9a68831c",
+  "SC38-0.5.json": "958e0778fb46340b4f68eed79a87c615bcf3fb39",
+  "SC38-1.json": "a6e9cecaba72dc5afa084c44b4df46f2a1e1a11e",
+  "SC38-2.json": "33e12f5e1a4764732a2f37246bb1ec2c089e02ff",
+  "SC54-0.5.json": "cb30c75bcb38f5a0353596738b0e998b9c04738a",
+  "SC54-1.json": "43bea6682384b769de8256c0a2d05d6f93fb3bda",
+  "SC54-2.json": "da39069267431ea6f9abeef229d2b5f685d7f64f",
+  "SC66-1.json": "a535f932edc7eabbcee0aa2fa051f9c70d4f16cd",
+  "SC66-2.json": "6bc5692d5ef10e509a64ae91a681121b953beaab",
+  "SC114-0.5.json": "fefc731ab5505bcd1aa9a99d0190f701ea45f564",
+  "SC114-1.json": "58f9a9ebcf95cad018f08f8714c6eb452812a334",
+  "SC114-2.json": "89d97ae82f70ac64a3549e15a856dbcd5498ffb4",
+  "verify.js": "1c8122b3df3b356f35aa59f2a0015d4469959c8d",
+  "rows.json": "9bb8779c0559fb2a3906231e560def273b286139",
+  "README.md": "48e995d80fb666136ec95620d59293817f105e2c"
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "Independent HEG nonlinear Pauli promotion event FULL PASS secondary only primary nonwin",
+  "author": "d55cf475cccdebf58c4a613d4731320f454e894f",
+  "files": {
+    "README.md": "fd593c7209fbcfaeae7e24657fe1865e1c3d7308",
+    "checker.js": "01e23015323ba37e35865f849263361aa2afcffe",
+    "rows.json": "737840e096b6b661a5e217f7d9c62e1173307aaa",
+    "source.json": "025d000d324ad4d120f2716f4da94ac71eb20a4e"
+  },
+  "replay": {
+    "command": "node checker.js authorRows.json",
+    "authorRows": "9bb8779c0559fb2a3906231e560def273b286139",
+    "priorCorePeerREADME": "a149d882ccf48eca0f2c834756efea1c4937c847",
+    "priorLargePeerREADME": "1bb96f089d18f526e0622fd52e4964d4ea5ddeb7",
+    "activeLower": "ff7ff8bf38d61c1f438acb3c682b3b90735afb73",
+    "activeUpper": "03031a1ac31c7e19f8185ebb2b06b2fb9a68831c"
+  },
+  "status": "485 profiles and1162 all exact event rows/controls,22 fresh source reads and full continuum proof, primary nonwin secondary pass"
+}

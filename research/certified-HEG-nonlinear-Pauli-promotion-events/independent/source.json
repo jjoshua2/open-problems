@@ -1,0 +1,123 @@
+[
+  {
+    "key": "SC38-0.5.json",
+    "instance": "HEG3D/sc_38_P_19_19_0.5",
+    "params": {
+      "N_up": 19,
+      "N_dn": 19,
+      "rs": 0.5,
+      "twist": "Gamma"
+    },
+    "sha": "958e0778fb46340b4f68eed79a87c615bcf3fb39"
+  },
+  {
+    "key": "SC38-1.json",
+    "instance": "HEG3D/sc_38_P_19_19_1",
+    "params": {
+      "N_up": 19,
+      "N_dn": 19,
+      "rs": 1,
+      "twist": "Gamma"
+    },
+    "sha": "a6e9cecaba72dc5afa084c44b4df46f2a1e1a11e"
+  },
+  {
+    "key": "SC38-2.json",
+    "instance": "HEG3D/sc_38_P_19_19_2",
+    "params": {
+      "N_up": 19,
+      "N_dn": 19,
+      "rs": 2,
+      "twist": "Gamma"
+    },
+    "sha": "33e12f5e1a4764732a2f37246bb1ec2c089e02ff"
+  },
+  {
+    "key": "SC54-0.5.json",
+    "instance": "HEG3D/sc_54_P_27_27_0.5",
+    "params": {
+      "N_up": 27,
+      "N_dn": 27,
+      "rs": 0.5,
+      "twist": "Gamma"
+    },
+    "sha": "cb30c75bcb38f5a0353596738b0e998b9c04738a"
+  },
+  {
+    "key": "SC54-1.json",
+    "instance": "HEG3D/sc_54_P_27_27_1",
+    "params": {
+      "N_up": 27,
+      "N_dn": 27,
+      "rs": 1,
+      "twist": "Gamma"
+    },
+    "sha": "43bea6682384b769de8256c0a2d05d6f93fb3bda"
+  },
+  {
+    "key": "SC54-2.json",
+    "instance": "HEG3D/sc_54_P_27_27_2",
+    "params": {
+      "N_up": 27,
+      "N_dn": 27,
+      "rs": 2,
+      "twist": "Gamma"
+    },
+    "sha": "da39069267431ea6f9abeef229d2b5f685d7f64f"
+  },
+  {
+    "key": "SC66-1.json",
+    "instance": "HEG3D/sc_66_P_33_33_1",
+    "params": {
+      "N_up": 33,
+      "N_dn": 33,
+      "rs": 1,
+      "twist": "Gamma"
+    },
+    "sha": "a535f932edc7eabbcee0aa2fa051f9c70d4f16cd"
+  },
+  {
+    "key": "SC66-2.json",
+    "instance": "HEG3D/sc_66_P_33_33_2",
+    "params": {
+      "N_up": 33,
+      "N_dn": 33,
+      "rs": 2,
+      "twist": "Gamma"
+    },
+    "sha": "6bc5692d5ef10e509a64ae91a681121b953beaab"
+  },
+  {
+    "key": "SC114-0.5.json",
+    "instance": "HEG3D/sc_114_P_57_57_0.5",
+    "params": {
+      "N_up": 57,
+      "N_dn": 57,
+      "rs": 0.5,
+      "twist": "Gamma"
+    },
+    "sha": "fefc731ab5505bcd1aa9a99d0190f701ea45f564"
+  },
+  {
+    "key": "SC114-1.json",
+    "instance": "HEG3D/sc_114_P_57_57_1",
+    "params": {
+      "N_up": 57,
+      "N_dn": 57,
+      "rs": 1,
+      "twist": "Gamma"
+    },
+    "sha": "58f9a9ebcf95cad018f08f8714c6eb452812a334"
+  },
+  {
+    "key": "SC114-2.json",
+    "instance": "HEG3D/sc_114_P_57_57_2",
+    "params": {
+      "N_up": 57,
+      "N_dn": 57,
+      "rs": 2,
+      "twist": "Gamma"
+    },
+    "sha": "89d97ae82f70ac64a3549e15a856dbcd5498ffb4"
+  }
+]

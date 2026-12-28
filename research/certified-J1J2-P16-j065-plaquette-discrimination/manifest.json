@@ -1,0 +1,15 @@
+{
+  "status": "author secondary channel difference pass, primary distinguishability strict nonwin; independent pending",
+  "files": {
+    "pre": "074cacb1f854f5d435140da3429ec706205a202c",
+    "source": "dc27aaf73dee69f84b819bb577a9b1a6793eb393",
+    "sourceReads": "16375295d814ba9cb66fbabd1247ce7f9df56923",
+    "priorAuthor": "3e594a173e358b6331955455159b9a95bd03c646",
+    "priorPeer": "7a7a3817a887d00deb41391a157443e2b0f03dee",
+    "trials": "383d597dc0728bb57f38764baf83c850144b72cf",
+    "code": "f327805ffded9432f808df9ef73360104a3c35df",
+    "energy": "324cdb1ac92df7779b49f604e9c4cdeb3a17c21f",
+    "rows": "aed9a391cd8037a0c418a712d38806496c79f148",
+    "note": "ffcfe1cb878a9f2dd972dba49ba9caad593e85f7"
+  }
+}
