@@ -1,0 +1,72 @@
+{
+  "receipts": [
+    {
+      "ref": "main",
+      "sha": "d2516e758a08f2b6894ea619d0bccc79d00ad937",
+      "equal": true
+    },
+    {
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "d2516e758a08f2b6894ea619d0bccc79d00ad937",
+      "equal": true
+    }
+  ],
+  "params": {
+    "N_up": 1,
+    "N_dn": 1,
+    "R": 1.402176784427276,
+    "basis": "none"
+  },
+  "rows": [
+    {
+      "E": -1.17446839809,
+      "sigma": 0.0000147574,
+      "method": "VMC"
+    },
+    {
+      "E": -1.17437291145,
+      "sigma": 0.0000266746,
+      "method": "VMC"
+    },
+    {
+      "E": -1.17447924614,
+      "sigma": 0.0000124306,
+      "method": "VMC"
+    },
+    {
+      "E": -1.17385995388,
+      "sigma": 0.0000469068,
+      "method": "VMC"
+    }
+  ],
+  "idx": [
+    {
+      "sha": "054a225f947c7b83b6dc70c707ac6344a0d75cf0",
+      "exact": 0
+    },
+    {
+      "sha": "1123b71f07cf636b6e34fa80e98b224b83b77a30",
+      "exact": 0
+    },
+    {
+      "sha": "9e629d16c1bc262f2d64bacedff3ce5b1563408d",
+      "exact": 0
+    },
+    {
+      "sha": "45be89dfe12c563b0b901fb05d688ba4bcd15ee9",
+      "exact": 0
+    }
+  ],
+  "cost": {
+    "structured": {
+      "poolPrimitives": 2519,
+      "proposalPrimitiveCalls": 214115,
+      "orbitElemCalls": 56015
+    },
+    "generic": {
+      "poolPrimitives": 2590,
+      "proposalPrimitiveCalls": 220150,
+      "orbitElemCalls": 56015
+    }
+  }
+}

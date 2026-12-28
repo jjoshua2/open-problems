@@ -1,0 +1,175 @@
+{
+  "model": "Hchain",
+  "lattice": "chain",
+  "n_sites": 2,
+  "boundary": "O",
+  "params": {
+    "N_up": 1,
+    "N_dn": 1,
+    "R": 1.402176784427276,
+    "basis": "none"
+  },
+  "instance_id": "Hchain/chain_2_O_R1.40218_none",
+  "rows": [
+    {
+      "energy": -1.17446839809,
+      "sigma": 0.0000147574,
+      "energy_variance": null,
+      "dof": 2,
+      "einf": null,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "PauliNet",
+      "method_detail": "multideterminant, Jastrow factor and backflow, 6 determinants (MD-SJBF)",
+      "method_as_published": "PauliNet [VMC, multideterminant, Jastrow factor and backflow, 6 determinants (MD-SJBF)]",
+      "family": "other NQS",
+      "bound_type": "variational",
+      "bound_type_reason": "the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)",
+      "reference": "J. Hermann, Z. Schätzle and F. Noé, Deep-neural-network solution of the electronic Schrödinger equation, Nat. Chem. 12, 891–897 (2020), arXiv:1909.08423, doi:10.1038/s41557-020-0544-y",
+      "peer_reviewed": true,
+      "source": "track3-2026-11-12",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-12",
+        "method": "source text of arXiv:1909.08423 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading",
+        "reported_as": "H2,MD-SJBF,-1.1744683980941772,1.475735872499222e-05 (total energy, Eh; err = standard error of the mean)",
+        "note": "Nat. Chem. 12, 891, Source Data Fig. 3 (41557_2020_544_MOESM1_ESM.csv) line 15 | Hartree, total energy with nuclear repulsion, all-electron, basis-free (real-space VMC). Geometry: DeepQMC 0.1.1 data/systems.toml [H2] (ångström, converted × 1/0.52917721092): [H2]; coords = [[0.0, 0.0, 0.0], [0.742, 0.0, 0.0]]; charges = [1, 1]; charge = 0; spin = 0. Spin sector as the system file sets it.",
+        "secondary_of": null,
+        "journal_read": {
+          "checked_on": "2026-12-02",
+          "scope": "value",
+          "method": "Nat. Chem. 12, 891–897 (2020), doi:10.1038/s41557-020-0544-y: publisher Source Data CSVs (static-content.springer.com, fetched 2026-12-02 from the ETH network; byte-identical to the 2026-11-11 copies) + publisher PDF (Springer, created 2020-09-29, pypdf layout mode) + Extended Data Figs. 1-2 and Figs. 3, 5, 6 images from nature.com; CSV parsed with node; version: journal (Nat. Chem. 12, 891, 2020) Source Data; arXiv:1909.08423v5 checked for comparison",
+          "location": "Source Data Fig. 3 (41557_2020_544_MOESM1_ESM.csv) line 15: \"H2,MD-SJBF,-1.1744683980941772,1.475735872499222e-05\"",
+          "reported_as": "H2,MD-SJBF,-1.1744683980941772,1.475735872499222e-05 (columns system,ansatz,energy,err; total energy in Eh; err = standard error of the mean over sampling chains)",
+          "conversion": "total energy of H2 as printed (Eh); stored rounded to 12 significant digits: -1.1744683980941772 -> -1.17446839809; sigma 1.475735872499222e-05 -> 0.0000147574 (6 significant digits)",
+          "note": "energy and sigma match the journal CSV; Hartree, total energy incl. nuclear repulsion, all-electron real-space VMC (evaluation of the trained wave function, project script *-process.py: mean over all evaluation samples, err = std of per-chain means / sqrt(n_chains)); bound_type variational agrees (paper: 'trained using variational quantum Monte Carlo'); own computation; peer_reviewed true; MD = 6 determinants per Extended Data Fig. 1 ('6 D') and Fig. 3 caption; geometry and spin sector from DeepQMC 0.1.1 data/systems.toml (journal ref. 52), the journal prints none",
+          "source_entry": "JP1-arxiv-1909-08423#39 (qmbl-verify 2026-12-02, journal versions)"
+        }
+      }
+    },
+    {
+      "energy": -1.17437291145,
+      "sigma": 0.0000266746,
+      "energy_variance": null,
+      "dof": 2,
+      "einf": null,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "PauliNet",
+      "method_detail": "multideterminant, Jastrow factor, no backflow, 6 determinants (MD-SJ)",
+      "method_as_published": "PauliNet [VMC, multideterminant, Jastrow factor, no backflow, 6 determinants (MD-SJ)]",
+      "family": "other NQS",
+      "bound_type": "variational",
+      "bound_type_reason": "the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)",
+      "reference": "J. Hermann, Z. Schätzle and F. Noé, Deep-neural-network solution of the electronic Schrödinger equation, Nat. Chem. 12, 891–897 (2020), arXiv:1909.08423, doi:10.1038/s41557-020-0544-y",
+      "peer_reviewed": true,
+      "source": "track3-2026-11-12",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-12",
+        "method": "source text of arXiv:1909.08423 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading",
+        "reported_as": "H2,MD-SJ,-1.174372911453247,2.667455633331552e-05 (total energy, Eh; err = standard error of the mean)",
+        "note": "Nat. Chem. 12, 891, Source Data Fig. 3 (41557_2020_544_MOESM1_ESM.csv) line 14 | Hartree, total energy with nuclear repulsion, all-electron, basis-free (real-space VMC). Geometry: DeepQMC 0.1.1 data/systems.toml [H2] (ångström, converted × 1/0.52917721092): [H2]; coords = [[0.0, 0.0, 0.0], [0.742, 0.0, 0.0]]; charges = [1, 1]; charge = 0; spin = 0. Spin sector as the system file sets it.",
+        "secondary_of": null,
+        "journal_read": {
+          "checked_on": "2026-12-02",
+          "scope": "value",
+          "method": "Nat. Chem. 12, 891–897 (2020), doi:10.1038/s41557-020-0544-y: publisher Source Data CSVs (static-content.springer.com, fetched 2026-12-02 from the ETH network; byte-identical to the 2026-11-11 copies) + publisher PDF (Springer, created 2020-09-29, pypdf layout mode) + Extended Data Figs. 1-2 and Figs. 3, 5, 6 images from nature.com; CSV parsed with node; version: journal (Nat. Chem. 12, 891, 2020) Source Data; arXiv:1909.08423v5 checked for comparison",
+          "location": "Source Data Fig. 3 (41557_2020_544_MOESM1_ESM.csv) line 14: \"H2,MD-SJ,-1.174372911453247,2.667455633331552e-05\"",
+          "reported_as": "H2,MD-SJ,-1.174372911453247,2.667455633331552e-05 (columns system,ansatz,energy,err; total energy in Eh; err = standard error of the mean over sampling chains)",
+          "conversion": "total energy of H2 as printed (Eh); stored rounded to 12 significant digits: -1.174372911453247 -> -1.17437291145; sigma 2.667455633331552e-05 -> 0.0000266746 (6 significant digits)",
+          "note": "energy and sigma match the journal CSV; Hartree, total energy incl. nuclear repulsion, all-electron real-space VMC (evaluation of the trained wave function, project script *-process.py: mean over all evaluation samples, err = std of per-chain means / sqrt(n_chains)); bound_type variational agrees (paper: 'trained using variational quantum Monte Carlo'); own computation; peer_reviewed true; MD = 6 determinants per Extended Data Fig. 1 ('6 D') and Fig. 3 caption; geometry and spin sector from DeepQMC 0.1.1 data/systems.toml (journal ref. 52), the journal prints none",
+          "source_entry": "JP1-arxiv-1909-08423#40 (qmbl-verify 2026-12-02, journal versions)"
+        }
+      }
+    },
+    {
+      "energy": -1.17447924614,
+      "sigma": 0.0000124306,
+      "energy_variance": null,
+      "dof": 2,
+      "einf": null,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "PauliNet",
+      "method_detail": "single determinant, Jastrow factor and backflow (SD-SJBF)",
+      "method_as_published": "PauliNet [VMC, single determinant, Jastrow factor and backflow (SD-SJBF)]",
+      "family": "other NQS",
+      "bound_type": "variational",
+      "bound_type_reason": "the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)",
+      "reference": "J. Hermann, Z. Schätzle and F. Noé, Deep-neural-network solution of the electronic Schrödinger equation, Nat. Chem. 12, 891–897 (2020), arXiv:1909.08423, doi:10.1038/s41557-020-0544-y",
+      "peer_reviewed": true,
+      "source": "track3-2026-11-12",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-12",
+        "method": "source text of arXiv:1909.08423 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading",
+        "reported_as": "H2,SD-SJBF,-1.1744792461395264,1.2430563611112589e-05 (total energy, Eh; err = standard error of the mean)",
+        "note": "Nat. Chem. 12, 891, Source Data Fig. 3 (41557_2020_544_MOESM1_ESM.csv) line 17 | Hartree, total energy with nuclear repulsion, all-electron, basis-free (real-space VMC). Geometry: DeepQMC 0.1.1 data/systems.toml [H2] (ångström, converted × 1/0.52917721092): [H2]; coords = [[0.0, 0.0, 0.0], [0.742, 0.0, 0.0]]; charges = [1, 1]; charge = 0; spin = 0. Spin sector as the system file sets it.",
+        "secondary_of": null,
+        "journal_read": {
+          "checked_on": "2026-12-02",
+          "scope": "value",
+          "method": "Nat. Chem. 12, 891–897 (2020), doi:10.1038/s41557-020-0544-y: publisher Source Data CSVs (static-content.springer.com, fetched 2026-12-02 from the ETH network; byte-identical to the 2026-11-11 copies) + publisher PDF (Springer, created 2020-09-29, pypdf layout mode) + Extended Data Figs. 1-2 and Figs. 3, 5, 6 images from nature.com; CSV parsed with node; version: journal (Nat. Chem. 12, 891, 2020) Source Data; arXiv:1909.08423v5 checked for comparison",
+          "location": "Source Data Fig. 3 (41557_2020_544_MOESM1_ESM.csv) line 17: \"H2,SD-SJBF,-1.1744792461395264,1.2430563611112589e-05\"",
+          "reported_as": "H2,SD-SJBF,-1.1744792461395264,1.2430563611112589e-05 (columns system,ansatz,energy,err; total energy in Eh; err = standard error of the mean over sampling chains)",
+          "conversion": "total energy of H2 as printed (Eh); stored rounded to 12 significant digits: -1.1744792461395264 -> -1.17447924614; sigma 1.2430563611112589e-05 -> 0.0000124306 (6 significant digits)",
+          "note": "energy and sigma match the journal CSV; Hartree, total energy incl. nuclear repulsion, all-electron real-space VMC (evaluation of the trained wave function, project script *-process.py: mean over all evaluation samples, err = std of per-chain means / sqrt(n_chains)); bound_type variational agrees (paper: 'trained using variational quantum Monte Carlo'); own computation; peer_reviewed true; single determinant; geometry and spin sector from DeepQMC 0.1.1 data/systems.toml (journal ref. 52), the journal prints none; record row: lies below the exact Born-Oppenheimer energy within its error bar; Extended Data Fig. 1 prints 100.02(3)% of the correlation energy for this ansatz, consistent with the CSV (computed 100.02% with the project's references HF -1.133519, exact -1.17447); a statistical fluctuation, not a defect",
+          "source_entry": "JP1-arxiv-1909-08423#41 (qmbl-verify 2026-12-02, journal versions)"
+        }
+      }
+    },
+    {
+      "energy": -1.17385995388,
+      "sigma": 0.0000469068,
+      "energy_variance": null,
+      "dof": 2,
+      "einf": null,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "PauliNet",
+      "method_detail": "single determinant, Jastrow factor, no backflow (SD-SJ)",
+      "method_as_published": "PauliNet [VMC, single determinant, Jastrow factor, no backflow (SD-SJ)]",
+      "family": "other NQS",
+      "bound_type": "variational",
+      "bound_type_reason": "the energy of a stated wave function (Hartree-Fock, DMRG at a stated bond dimension, MRCI, VMC, a neural-network state); an upper bound in the instance's basis (RULES.md 13.4; assigned during source reading)",
+      "reference": "J. Hermann, Z. Schätzle and F. Noé, Deep-neural-network solution of the electronic Schrödinger equation, Nat. Chem. 12, 891–897 (2020), arXiv:1909.08423, doi:10.1038/s41557-020-0544-y",
+      "peer_reviewed": true,
+      "source": "track3-2026-11-12",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-12",
+        "method": "source text of arXiv:1909.08423 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading",
+        "reported_as": "H2,SD-SJ,-1.17385995388031,4.6906845057402216e-05 (total energy, Eh; err = standard error of the mean)",
+        "note": "Nat. Chem. 12, 891, Source Data Fig. 3 (41557_2020_544_MOESM1_ESM.csv) line 16 | Hartree, total energy with nuclear repulsion, all-electron, basis-free (real-space VMC). Geometry: DeepQMC 0.1.1 data/systems.toml [H2] (ångström, converted × 1/0.52917721092): [H2]; coords = [[0.0, 0.0, 0.0], [0.742, 0.0, 0.0]]; charges = [1, 1]; charge = 0; spin = 0. Spin sector as the system file sets it.",
+        "secondary_of": null,
+        "journal_read": {
+          "checked_on": "2026-12-02",
+          "scope": "value",
+          "method": "Nat. Chem. 12, 891–897 (2020), doi:10.1038/s41557-020-0544-y: publisher Source Data CSVs (static-content.springer.com, fetched 2026-12-02 from the ETH network; byte-identical to the 2026-11-11 copies) + publisher PDF (Springer, created 2020-09-29, pypdf layout mode) + Extended Data Figs. 1-2 and Figs. 3, 5, 6 images from nature.com; CSV parsed with node; version: journal (Nat. Chem. 12, 891, 2020) Source Data; arXiv:1909.08423v5 checked for comparison",
+          "location": "Source Data Fig. 3 (41557_2020_544_MOESM1_ESM.csv) line 16: \"H2,SD-SJ,-1.17385995388031,4.6906845057402216e-05\"",
+          "reported_as": "H2,SD-SJ,-1.17385995388031,4.6906845057402216e-05 (columns system,ansatz,energy,err; total energy in Eh; err = standard error of the mean over sampling chains)",
+          "conversion": "total energy of H2 as printed (Eh); stored rounded to 12 significant digits: -1.17385995388031 -> -1.17385995388; sigma 4.6906845057402216e-05 -> 0.0000469068 (6 significant digits)",
+          "note": "energy and sigma match the journal CSV; Hartree, total energy incl. nuclear repulsion, all-electron real-space VMC (evaluation of the trained wave function, project script *-process.py: mean over all evaluation samples, err = std of per-chain means / sqrt(n_chains)); bound_type variational agrees (paper: 'trained using variational quantum Monte Carlo'); own computation; peer_reviewed true; single determinant; geometry and spin sector from DeepQMC 0.1.1 data/systems.toml (journal ref. 52), the journal prints none",
+          "source_entry": "JP1-arxiv-1909-08423#42 (qmbl-verify 2026-12-02, journal versions)"
+        }
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "checked_on": "2026-11-26",
+      "method": "citation screen of the seed papers of the Hchain-chain instances, restricted to citing works dated 2024 or later whose text names the model at least 3 times: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+      "screened_count": 48,
+      "found": 0,
+      "note": "109 citing works, 109 on arXiv, 109 fetched; 48 read in full, 61 excluded by a text filter (no energy to four decimals, or no QMBL model named)."
+    },
+    {
+      "checked_on": "2026-11-29",
+      "method": "citation screen of the seed papers of the Hchain-chain instances, restricted to citing works dated before 2024 whose text names the model at least 3 times: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+      "screened_count": 71,
+      "found": 1,
+      "note": "151 citing works, 151 on arXiv, 149 fetched; 71 read in full, 78 excluded by a text filter (no energy to four decimals, or no QMBL model named). Energies from: arXiv:1909.08423."
+    }
+  ]
+}

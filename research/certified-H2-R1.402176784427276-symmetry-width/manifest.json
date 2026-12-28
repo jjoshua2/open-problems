@@ -1,0 +1,23 @@
+{
+  "files": {
+    "proposal.js": "37009e9a1a368ff93529e9d2e60b5282458acb26",
+    "verify.js": "c2108202d5aa87d45eb711487a0afa38a44841f6",
+    "cases.json": "818fe9fa12695bb59eec994226a30bb9d582fef9",
+    "pool.json": "847d13c3e6a4c0c105825674d63f91e75e7c7a18",
+    "structured-log.json": "6ed17890bfa2eeb31a0a36dfd211fcb59fd737f3",
+    "generic-log.json": "8dba2586e80e90c007edabe37fdc8eb06b46dc33",
+    "transfer.json": "08b268ed0d5e2bebe81386502b3a3eb420f29cf3",
+    "projectedFixed.json": "e21823d4e6f847fc24c0252db06f9ac1196838d3",
+    "projectedRefit.json": "32443e4760989b1464d652dde5d2bcc1e706d162",
+    "structured83.json": "f9b507b65af2061c455ccdb8c2f0d4481af54c68",
+    "generic83.json": "65a5f81c6a653edb1b973dd7911a30ed24982e11",
+    "README.md": "783d17753b91d1a4ee76aae60bbb5811e26eb829",
+    "runner.js": "32ac8896ec4ef621095d23bd0bb7b391b5675cf6",
+    "official-source.json": "d2516e758a08f2b6894ea619d0bccc79d00ad937"
+  },
+  "prior": {
+    "donorAuthor": "2eda18daaaefb892cbf53a8faa9391fe40bc25ee",
+    "donorInput": "892171fbc55e46bfa6464b363157954a11d321f4",
+    "donorPeer": "1c9e5faed902b7b6d0837f3859a510ec9e14e917"
+  }
+}

@@ -1589,3 +1589,11 @@ Exact integer full finite trial and strongest weighted gap/Temple interval, U−
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Hubbard/chain_10_P_5_4 | −5.834322635772544 t | −5.834322635772544 | Exact signed full positive trial, Temple interval |
+
+## Actual H2 literal R1.402176784427276 exact symmetry-projected width transfer upper (December 27)
+
+Frozen donor80, canonical projected59 orbit202 primitives, refit then +24 directions; matched 600+600 accepted pools and rank83, structured296/generic298 primitives (not same exact cost). All five exact energy intervals independently verified with direct gradient alternate and 145-digit Boys. Fixed projection alone gain[.000474339031,.000474339033] misses .0005, refit59 gain[.000862430969,.000862430971] passes. Generic83 U−1.174096523626, true improvement from fixed transfer≥.001548802291; structured83 U−1.174025303656, generic better≥.000071219969, structured material .0002 nonwin. Strongest PauliNet third row−1.17447924614±.0000124306, deficit .000382722514 and +2σ miss .000357861314, stretch .001 passes, no nominal record or new lower/ground symmetry. [Independent FULL PASS](research/certified-H2-R1.402176784427276-symmetry-width/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| H2 literal R1.402176784427276 | −1.174096523626 Ha | −1.174096523626 | Exact generic symmetry-projected ECG width transfer |

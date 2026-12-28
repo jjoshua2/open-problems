@@ -1,0 +1,1 @@
+After exact all45 1/2/5 Ha pass, separate fixed 8 and10 Ha global pole stretch (δ7.9,9.9 both below dmin11.912). Same exact Aup/M and formula, no Gram replay, same weighted iteration cap. Preserve any nonwin and no inference beyond all-pass.

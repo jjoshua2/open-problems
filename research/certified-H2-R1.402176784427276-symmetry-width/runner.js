@@ -1,0 +1,1 @@
+const fs=require('fs');const f=new Function("proposal",fs.readFileSync(process.argv[2]||"verify.js","utf8")+"\nreturn exact(proposal)");const cases=JSON.parse(fs.readFileSync(process.argv[3]||"cases.json","utf8"));for(const [k,p] of Object.entries(cases)){if(process.argv[4]&&process.argv[4]!==k)continue;console.log(k,JSON.stringify(f(p)))}

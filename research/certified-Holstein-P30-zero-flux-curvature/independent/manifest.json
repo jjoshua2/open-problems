@@ -1,0 +1,17 @@
+{
+  "author": "48c7b206477b222cd83c18f845ae8323d003e5a6",
+  "files": {
+    "independent.js": "2299d0f42eea01c3269802ba3d854d693a54ab45",
+    "independent-rows.json": "a7bbcb80d8faf5f6aba5be887bfee936995e3452",
+    "INDEPENDENT.md": "3fd1f82142b782dd0dec4c657e75c4458373af3a"
+  },
+  "prior": {
+    "author": "364aeedf6e7024b5f8d252e9d964c99094f3dcb5",
+    "peer": "6df2e17eeedf4ab3d1c568b15d2a3fc31324fefb",
+    "vacuum": "b05611cd8ede8a755e01beb2e72618e8476c25ca",
+    "qIndexes": [
+      "54761275b23d13ac2873c0bdd9813ad3c949b30f",
+      "4d37d4a6be907684008749ff3b19c290647f21ec"
+    ]
+  }
+}

@@ -669,3 +669,15 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Exact ground-state Temple proof sharpens finite Hubbard physics and energies together
 
 [Independent FULL PASS](research/certified-Hubbard-P10-U4-full-ground-Temple/independent/README.md): positive periodic odd population signed graph, explicit pure spin and pseudospin trial overlap, weighted tree codim-one comparison and residual Temple reduce interval to1e−15 total while proving unique S0 η0 K0 reflection even. Same residual gives finite staggered spin/charge and occupancy measures versus free. This is a genuine new dedicated ground certificate (not improved nominal printed Bethe value) and reuses exact unsigned connectivity plus full signed CAR, not finite phase inference.
+
+## Strengthen global gaps by reusing exact full Schur upper matrices, not rebuilding the tail
+
+[Independent FULL PASS](research/certified-HEG2D-N26-rs01-global-gap-8/independent/README.md): N26 global codim-one lower moved .1→8 using shifted positive Q guard and exact Loewner inequality from original retained-space upper Gram. 10 gate conservative nonwin, same exact tail retained. New separate pure triplet variational upper reduces missing upper, but no identity of lowest spin. 
+
+## Finite flux curvature: a symmetry and vacuum-loop positivity repair
+
+[Independent FULL PASS](research/certified-Holstein-P30-zero-flux-curvature/independent/README.md): exact current response suppresses diamagnetic estimate, pole-only lower fails, vacuum-loop modulus supplies positive lower for both named P30 couplings. Keep per-bond versus total flux factor 900, not bulk mobility or transport. 
+
+## Literal stretched geometry transfer: projection improves, generic width beats structured at matched orbit rank
+
+[Independent FULL PASS](research/certified-H2-R1.402176784427276-symmetry-width/independent/README.md): fixed projection alone just misses .0005, refit succeeds; generic orbit directions beat structured marginally, strongest PauliNet band still out of reach. Equal accepted pools and orbit rank do not imply equal primitive cost. Preserve strongest third published comparator and all failed controls; useful accuracy improvement not a numerical record.
