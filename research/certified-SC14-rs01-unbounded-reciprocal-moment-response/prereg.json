@@ -1,0 +1,9 @@
+{
+  "actual": "HEG3D/sc_14_P_7_7_0.1, 14 neutral periodic SC Γ, prior full unique S0/P0",
+  "priorResponse": "d2cdf73a27aec2a9a8d48d9a476d06a12f77f036",
+  "peer": "2d86e4282c575bf46699d44915dec5be1d832875",
+  "anchor": "8980cea7f2f1bf5b4e86b5499ab4d30af921509c",
+  "donor": "same shape rs=.2 registered exact lower355.492819450931 (CSV ff7...) for kinetic cap; use actual strongest .1 U1496.620532951029, frozen pHF≥.993627990425166680, κ directed prior",
+  "scope": "q=(1,0,0),(1,1,0), charge/spin density raw ±1. Exact HF O†O and commutator C†C h finite CAR, full true m0,m2 upper via HF complement cross and kinetic donor (not finite physical cutoff). m1=N κ q² exact fsum. C=[T,O], dimensionless ΔK scatter. Full Coulomb spin/coordinate commute, H-domain multiplier and H1 finite kinetic. True cubic invariant P0 complement gives Σ(q·k)^2=q²K/3; C†C h finite. Unbounded continuum spectrum use ONLY lower-support majorant Q_d,b, never finite upper or lower quadratic endpoint. Choose exact robust b from W_upper, m1_lower, m2_upper (coefficient signs), compare fsum/d² and same-input W/d. No state refit.",
+  "gates": "each material upper gain≥10% vs strongest prior response upper, secondary≥5% vs same W/d. Axis and diagonal both channels, preserve all nonwins. Do not assert response suppression vs free unless exact upper below free (unlikely). No continuum finite support/phase/gap energy update."
+}
