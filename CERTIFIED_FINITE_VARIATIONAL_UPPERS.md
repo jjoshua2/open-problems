@@ -1938,3 +1938,11 @@ Existing exact .3 trial q frozen, same cutoff25 high-shell support as independen
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | HEG3D/sc_14_P_7_7_0.3 | 149744552114049/14000000000000 Ha/e | 149.744552114049 Ha total | Exact fixed high-shell exterior doubles continuum Rayleigh |
+
+## Actual N4 ω=.28 matched pair-coalescence exponent-axis rank128 continuation (December 28)
+
+Locked prior rank104 dictionary, fixed same-pair precision update versus metric-axis partial/full cross damping P=Gwwᵀ, Q=1−P, matched400 accepted each (425 attempts,200 like/200 unlike pool). Equal raw residual selection at ranks116/128, no cap growth or true cusp claim. Independent BigInt all425 projections/rejects,400 paired exponents,48 gradient selections and exact125-digit reverse direct gradient/Schwinger all8256 orbit cells per arm,24 intervals/12 ticks. Conditioned rank116 advantage≥.000250854017170 passes interim .0001; final reverses, ordinary U **3.717302228568332 Ha**, strict gain≥.000391902317665; conditioned U3.717325971130012, gain≥.000368159755985, ordinary advantage≥.000023742561679. Both .001 material and projected DMC1σ targets NONWIN (best misses1σ .002702228568332); final matched gate NONWIN. Both select22/24 unlike spin (dictionary tag counts only). True finite variational gain retained, no actual spin/L/cusp/ground/record. [Independent FULL PASS of material and matched nonwins](research/QDot2D-N4-w028-pair-conditioned-rank128-material-nonwin/independent/INDEPENDENT.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| QDot2D/harmonic_4_O_3_1_w0.28 | 3.717302228568332 effective Ha | 3.717302228568332 | Exact rank128 ordinary pair-conditioned comparison, material nonwin |

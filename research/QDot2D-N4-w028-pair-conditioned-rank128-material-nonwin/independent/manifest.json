@@ -1,0 +1,14 @@
+{
+  "status": "independent FULL PASS exact rank128 matched primary/material nonwins, interim advantage",
+  "author": "3b1b4a90d95980353ec0ff674112eb2b8b1ff670",
+  "files": {
+    "INDEPENDENT.md": "39961f3656c943aa17c8d225f50e0f8750da831b",
+    "reverse-exact.js": "71e00a923740677a57ff970cf63fa90315e3d3e7",
+    "poolcheck.js": "dc4b21da3692610427825a32270ae5fa0989ba4c",
+    "alternate-proposal.js": "17f4fc48c29bfe89967a704e93eea83dfda2dbd9",
+    "rows.json": "d8b9674c62e9fbcaa3f124a5449403668d5c246e",
+    "screen-receipt.json": "240f842dce16f83f12f56c23490c54969805827a",
+    "comparisons-source.json": "18e17cafc9f188d175f7e51d4d9ad5114f01472c"
+  },
+  "prior": "641ba27bdcd2f9e94d32a8add3b4deabcc7f82a3"
+}

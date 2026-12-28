@@ -1,0 +1,11 @@
+{
+  "id": "QDot2D/harmonic_2_O_1_1_w0.1",
+  "source": "bb4dbb602299340aaaabd928f282e507b51bad74",
+  "prior": "ff0c54ba6ee90debe9f29a5ca398ea6d9081a61f",
+  "inputs": "3e3fb5b75e1cb9d0626ca9d5c85a43d6799a716d",
+  "rows": "beae270bc33c6a82ec6938909022f6d0e4c03d98",
+  "fixedSpan": "20 historical actual m1 Gaussian x exp(-a x²), no change in exponents, tangent or rank",
+  "pole": "B1 prior conservative 5.052100700185842 scaled relative h1",
+  "gate": "20% width decrease vs matched new exact Ritz ray and vs existing historical interval, ≥1e-5 Ha decrease absolute secondary; if fail exact PSD impossibility where valid",
+  "method": "exact interval 70 digit matrix, direct Temple pencil root and backsub witness at fixed 1e-12 relative precision, compare matched energy Ritz and fixed-shift variance proposal 5 iterations, all rounded integer max1e16; if proposal fails precision report scoped. Common best exact Ritz upper."
+}

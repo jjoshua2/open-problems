@@ -1,0 +1,1 @@
+{"path":"data/QDot2D/harmonic_2_O_1_1_w0.1.json","sha":"bb4dbb602299340aaaabd928f282e507b51bad74","model":"QDot2D","lattice":"harmonic","n_sites":2,"boundary":"O","params":{"omega":0.1,"N_up":1,"N_dn":1},"instance_id":"QDot2D/harmonic_2_O_1_1_w0.1"}

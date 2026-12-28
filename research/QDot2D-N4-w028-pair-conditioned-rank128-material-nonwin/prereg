@@ -1,0 +1,13 @@
+{
+  "instance": "QDot2D/harmonic_4_O_3_1_w0.28",
+  "source": "d48f26710805c00d7bc0c21ed1c2e00cc5f6b262",
+  "priorAuthor": "b94c2f981ae0bdb5b14d8a96a523a1792bb489b9",
+  "priorPeer": "641ba27bdcd2f9e94d32a8add3b4deabcc7f82a3",
+  "seed": "41b7dece910aec3790f78dd3430f974677b54278 rows[1]",
+  "U": "3.717694130885998",
+  "projectedDMC": "3.7145±0.0001",
+  "primary": "U≤3.7146 (printed projected DMC upper 1σ edge, not true ground bracket)",
+  "fallback": "true trial-energy gain ≥0.001 against exact prior lower endpoint3.717694130885997",
+  "matched": "at rank128 gain≥.0001 over positive pair increment comparator, exact intervals",
+  "caps": "rank104→116→128, exactly 400 paired accepted candidates each, same parent/pair/t/seed draw, reject both if either invalid/duplicate. Alternate 200 same-up and 200 opposite-spin. LCG 20261229, ladder t=[36,72,144,288,576,1152,2304,4608,9216,18432,36864,73728]. Both raw projected residual selector, full Ritz every6, no posthoc tuning, integer coefficient scaling 1e12. New pair-conditioned axis: G=diag(1,3/4,2/3), w pair row normalized w^T G w=1, P=Gw w^T, Q=I-P. Decouple B0=Q^T B Q+P^T B P (exact PD). Arm alternates damping half and full on blocks of two accepted same-up/opposite-spin, B'=(B+B0)/2 or B0 then same positive pair increment tww^T, round nearest integer on precision lattice (ties upward), exact PD gate and orbit dedup. Ordinary B+tww^T. No exact cusp claim, just approach pair-coalescence conditioned exponent shapes. Same area S3 orbit trial, not ground L or other spin. Both arms freeze all rows, exact outward Rayleigh; no larger rank/extra pools on failure."
+}

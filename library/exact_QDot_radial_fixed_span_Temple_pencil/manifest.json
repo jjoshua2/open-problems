@@ -1,0 +1,13 @@
+{
+  "pre": "ef66249c413229cd725ed1efdac189fcfe17e638",
+  "source": "bb4dbb602299340aaaabd928f282e507b51bad74",
+  "prior": "ff0c54ba6ee90debe9f29a5ca398ea6d9081a61f",
+  "inputs": "3e3fb5b75e1cb9d0626ca9d5c85a43d6799a716d",
+  "priorRows": "beae270bc33c6a82ec6938909022f6d0e4c03d98",
+  "registry": "8375495fc75060f982d3ff804fce06d1aaaa9acb",
+  "fresh": "e71813f1d6b84e4f15c2be7ee3a27f00d53ce099",
+  "code": "9c924db06b5f3b166a534af8064aa099c1e37a12",
+  "rows": "df42d105fd31c0555d237c03933b7321c5fb573c",
+  "note": "890612d47b0ab8c810c71c29f1f3d2010f851bf0",
+  "supersedes": "be813a97f58e5cd9a817c05e5abc7892dff320f0 (note-only exponent correction for approximate minimum pivot; exact code and rows unchanged)"
+}
