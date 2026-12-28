@@ -1,0 +1,30 @@
+[
+  {
+    "ref": "main",
+    "path": "data/TFIsing/square_16_O_1.json",
+    "sha": "6f34452d3d082932d63d38ab9c5dc1aacef1f4f7",
+    "instance": "TFIsing/square_16_O_1",
+    "energyConvention": "Pauli total"
+  },
+  {
+    "ref": "main",
+    "path": "data/TFIsing/square_16_O_3.json",
+    "sha": "810aeccf057d0be40c62e1b36e582dcc0a0ba146",
+    "instance": "TFIsing/square_16_O_3",
+    "energyConvention": "Pauli total"
+  },
+  {
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/TFIsing/square_16_O_1.json",
+    "sha": "6f34452d3d082932d63d38ab9c5dc1aacef1f4f7",
+    "instance": "TFIsing/square_16_O_1",
+    "energyConvention": "Pauli total"
+  },
+  {
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/TFIsing/square_16_O_3.json",
+    "sha": "810aeccf057d0be40c62e1b36e582dcc0a0ba146",
+    "instance": "TFIsing/square_16_O_3",
+    "energyConvention": "Pauli total"
+  }
+]

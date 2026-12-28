@@ -1,0 +1,24 @@
+{
+  "status": "author exact candidate; separate independent review required",
+  "prelock": "2eab61b3682d635a73ff08e999aec210bdbc4e3e",
+  "priorAuthor": "d2b662c8b82ff17ddf35b84f170451cd556d80b0",
+  "priorFirstPeer": "69344f909b696691d26e468b6b04e2ad47c67f29",
+  "priorMagneticPeerReceipt": "b78f9c0ecf72b12ca1680ea18d27066e6f91b51a",
+  "priorMagneticPeerNote": "620782de1c33ce8df989208ea758ada54de232b2",
+  "q": [
+    "6737f850c649fb84ba973a3bea01b7291f2519ef",
+    "77129fb0dee6f7679b4a49ca25b273c062ed22d7",
+    "18610585419f61004f90dc21fc0bb465bd2abbc6",
+    "dfc2001c6127eb7e06d89794f08be79f82b3ea3d"
+  ],
+  "source": [
+    "6f34452d3d082932d63d38ab9c5dc1aacef1f4f7",
+    "810aeccf057d0be40c62e1b36e582dcc0a0ba146"
+  ],
+  "files": {
+    "README.md": "08c62618388128ac019ee54ed99585fdbfe8562a",
+    "verify.js": "fee5a8061616f411e216773cd9133285496cfed4",
+    "rows.json": "9207962ae3a9cfdc41aed5f167c00818645901ab",
+    "source-receipt.json": "3f696d0253f2201e3c70501d3fde8eed62c2e4d8"
+  }
+}

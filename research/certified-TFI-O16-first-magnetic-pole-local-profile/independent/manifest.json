@@ -1,0 +1,31 @@
+{
+  "status": "independent FULL PASS",
+  "author": "ec6b491604d6cbcc2897e2b8202ce5699486f038",
+  "prelock": "2eab61b3682d635a73ff08e999aec210bdbc4e3e",
+  "note": "1ac24fc6361f1fbfc4e8c99b039be3920763c839",
+  "code": "bd41952127ce615148410382f18e83c1d782904a",
+  "rows": "1a827ca99e2316a2371ed0c69020563b29786441",
+  "sourceReceipt": "7374f221dfcf2b14a4c0a0afdf8270615280ebca",
+  "source": [
+    "6f34452d3d082932d63d38ab9c5dc1aacef1f4f7",
+    "810aeccf057d0be40c62e1b36e582dcc0a0ba146"
+  ],
+  "priorFirstReceipt": "206224d14149f62c7abd270591a323ba09e72032",
+  "priorFirstPeer": "69344f909b696691d26e468b6b04e2ad47c67f29",
+  "priorMagneticReceipt": "b78f9c0ecf72b12ca1680ea18d27066e6f91b51a",
+  "q": [
+    "6737f850c649fb84ba973a3bea01b7291f2519ef",
+    "77129fb0dee6f7679b4a49ca25b273c062ed22d7",
+    "18610585419f61004f90dc21fc0bb465bd2abbc6",
+    "dfc2001c6127eb7e06d89794f08be79f82b3ea3d"
+  ],
+  "evenDelete": [
+    "8db649e171d94adb4b699604debec734c2c8294e",
+    "0b7b53b0a4a36f694a4ab858fcc9a1e4fc772073"
+  ],
+  "oddDelete": [
+    "81ad2e5f6ac1e9baac43723e98b59562277a67a3",
+    "e0ce35c795c73c915d41b46a897396c9edbf7d79"
+  ],
+  "authorRows": "9207962ae3a9cfdc41aed5f167c00818645901ab"
+}
