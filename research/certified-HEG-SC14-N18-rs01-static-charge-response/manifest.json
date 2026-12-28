@@ -1,0 +1,16 @@
+{
+  "files": {
+    "verify.js": "4ead3777e8022c37adb0280e2285369190149b27",
+    "rows.json": "c667c7830e50309d96cfef82b75e395fefb8de36",
+    "README.md": "218951bb4d400ada8695228df0382532d2256873",
+    "anchor-rows.json": "c834378f82a6e2e4a221e3d2ee6d2f61d0b0e22f",
+    "source-SC14.json": "b0954f254e7a557ed473c7134f29aceeba9357fe",
+    "source-N18.json": "60f8b8d9eff649c826490a4e141d0aed9723ab55"
+  },
+  "prior": {
+    "N18": "bf55794c3ec5485ba6d737960ac3bc3eb1b2abdd",
+    "scalar": "212b1670d480e9a4be3d433f7e137a22a84171a2",
+    "lower": "054a225f947c7b83b6dc70c707ac6344a0d75cf0",
+    "upper": "1123b71f07cf636b6e34fa80e98b224b83b77a30"
+  }
+}

@@ -1,0 +1,130 @@
+[
+  {
+    "d": 3,
+    "HFterms": 84,
+    "p": "993627990425166680",
+    "rows": [
+      {
+        "q": [
+          1,
+          0,
+          0
+        ],
+        "terms": 1100,
+        "cross": 10,
+        "checks": {
+          "nf": "10",
+          "nw": "192",
+          "orth": "92",
+          "chiLower": "6349681109645979",
+          "chiUpper": "18663619818678671",
+          "sectorFloor": "1601102924484405000000",
+          "sectorUpper": "18663619818678671",
+          "simpleLower": "5335739176073539",
+          "fidelityOverlapLower": "9202435798630543957",
+          "structureLower": "604891604485121266",
+          "jensenLower": "5595855159573707",
+          "freeRatio": "670681776605656823",
+          "free": [
+            "9467502071967371",
+            "9467502071969110"
+          ]
+        },
+        "strictGate": true,
+        "simpleGate": true
+      },
+      {
+        "q": [
+          1,
+          1,
+          0
+        ],
+        "terms": 1100,
+        "cross": 10,
+        "checks": {
+          "nf": "10",
+          "nw": "194",
+          "orth": "94",
+          "chiLower": "3263150394910900",
+          "chiUpper": "37327239637357341",
+          "sectorFloor": "1718798775598590000000",
+          "sectorUpper": "10596820578182561",
+          "simpleLower": "2741727681333152",
+          "fidelityOverlapLower": "9194158225763523768",
+          "structureLower": "603803896288393337",
+          "jensenLower": "2787874233029223",
+          "freeRatio": "746781900360664271",
+          "free": [
+            "4369616340908017",
+            "4369616340908820"
+          ]
+        },
+        "strictGate": true,
+        "simpleGate": true
+      }
+    ]
+  },
+  {
+    "d": 2,
+    "HFterms": 144,
+    "p": "936796121661069732",
+    "rows": [
+      {
+        "q": [
+          1,
+          0
+        ],
+        "terms": 948,
+        "cross": 6,
+        "checks": {
+          "nf": "6",
+          "nw": "72",
+          "orth": "36",
+          "chiLower": "2988831654282943",
+          "chiUpper": "30908682827127279",
+          "sectorFloor": "766896066861550377230",
+          "sectorUpper": "30908682827127279",
+          "simpleLower": "1439275963292303",
+          "fidelityOverlapLower": "4298870830836380033",
+          "structureLower": "171113800187183966",
+          "jensenLower": "1677616563238272",
+          "freeRatio": "469484578395596226",
+          "free": [
+            "6366197723675813",
+            "6366197723675814"
+          ]
+        },
+        "strictGate": true,
+        "simpleGate": false
+      },
+      {
+        "q": [
+          1,
+          1
+        ],
+        "terms": 1700,
+        "cross": 10,
+        "checks": {
+          "nf": "10",
+          "nw": "196",
+          "orth": "96",
+          "chiLower": "4263199652175188",
+          "chiUpper": "61817365654254557",
+          "sectorFloor": "738970798829641104000",
+          "sectorUpper": "61817365654254557",
+          "simpleLower": "2065504023999056",
+          "fidelityOverlapLower": "7215578603561604976",
+          "structureLower": "289247636578755785",
+          "jensenLower": "2396802642561444",
+          "freeRatio": "401797101241804039",
+          "free": [
+            "10610329539459689",
+            "10610329539459690"
+          ]
+        },
+        "strictGate": true,
+        "simpleGate": false
+      }
+    ]
+  }
+]

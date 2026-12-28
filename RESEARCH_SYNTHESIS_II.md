@@ -661,3 +661,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Translation-overlap certificates quantify true electron–phonon entanglement without finite Fock truncation
 
 [Independent FULL PASS](research/certified-Holstein-P16-P32-electron-phonon-Schmidt/independent/README.md): momentum Schmidt probabilities are Fourier transform of exact electron-relative phonon cloud translations, full oscillator prior fidelity controls all 96 bands and purity. Deficits from maximal Schmidt probability yield separable-closure trace distance lower (not equality), stronger than NN-only witness. Coupling contrast holds at two named finite sizes, not thermal/spatial entropy or phase. Reuse exact prior q chunks and residual proof rather than recompute them unnecessarily.
+
+## Oriented overlap beats simple fidelity triangle in finite continuum density response
+
+[Independent FULL PASS](research/certified-HEG-SC14-N18-rs01-static-charge-response/independent/README.md): density trial HF and exact adjoint-back action allow signed oriented overlap bound, enabling heldout N18 static charge susceptibility lower to exceed25% free where both simple trace controls fail. Full Ewald trial form and f-sum upper preserve continuum scope. Interval still straddles free response, so avoid claiming actual enhancement or suppression.
