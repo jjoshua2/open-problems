@@ -1,0 +1,28 @@
+{
+  "status": "author full L0 reflection-even physical exclusion PASS; independent review pending",
+  "prelock": "39e5ca126445b79922d456b9fa2d0057f271661f",
+  "priorL2Peer": "b66aa9720fa2f0f11fc416b9a262092cbca3fbee",
+  "priorGeometryPeer": "7c900a028b677d9eec4846d58617e068cadf8f83",
+  "files": [
+    {
+      "name": "verify.js",
+      "sha": "118187e8915f1981d320ae2aed6d9bb3272c1cce",
+      "chars": 4842
+    },
+    {
+      "name": "rows.json",
+      "sha": "c754a13fd750c19d6cd84f1ba7398366406ad32b",
+      "chars": 1627
+    },
+    {
+      "name": "official-source.json",
+      "sha": "d48f26710805c00d7bc0c21ed1c2e00cc5f6b262",
+      "chars": 25409
+    },
+    {
+      "name": "README.md",
+      "sha": "1d36227b6479f9a9b5e51ace636876b06f28cfc6",
+      "chars": 6785
+    }
+  ]
+}

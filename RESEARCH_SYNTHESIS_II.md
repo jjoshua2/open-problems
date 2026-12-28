@@ -1369,3 +1369,8 @@ Actual N3 QDot ω=.28 and literal .444445 full ground angular/spin/count proofs 
 ## Use the same uncut strongest electron-pair trial to tighten a distinct excited triplet (December 28)
 
 [Actual H2 R15](research/certified-H2-R15-uncut-triplet-first-gap-upper/independent/README.md) physical antisymmetrization ψ−Sψ of unchanged strongest 479-term q, proved IS parity and explicit S1 spin state, nine absolute prolate cross bounds including all Coulomb tails. Signed Rayleigh upper improves triplet57.029873 nHa, first gap upper139.646687→82.616814 nHa (40.84% PASS), no new ground endpoint. Absolute cross envelope still cannot prove numeric >0 gap lower: even lower endpoint of *trial mean* lies below stronger ground U. This is a distinct positive excited-state transfer, not triplet lower, no sign assumption, no extra fit or shell tuning.
+
+
+## From N3 to distinct N4: full angular rank and planar Coulomb defect reserve (December 28)
+
+[Actual N4 QDot3+1 ω=.28](research/certified-QDot2D-N4-w028-L0-even-physical-exclusion/independent/README.md), exact complete S3 sign/reflection K4 rank1 and planar defect moments, full K≥6 complement; related shape-reserve/Schur idea transferred across particle number with geometry-specific D and rigorous radial virial cubic instead of fixed Temple. Physical even-L0 floor3.742339710683811 exceeds strong U by .027851153693131; candidate succeeds where no-defect matched floor below U, fixed-Mz1 allowed support oddL0, |L|1,3. Distinct real system/sector result, no universal method or actual angular choice; unrestricted S0 domain not represented.

@@ -1,0 +1,17 @@
+{
+  "polySign": "-1",
+  "norm": true,
+  "rawDScale": true,
+  "rawD2Scale": true,
+  "mu": true,
+  "D2": true,
+  "var": true,
+  "penalty": true,
+  "delta2": true,
+  "root": true,
+  "rootSigns": true,
+  "physical": true,
+  "floor": true,
+  "margin": "27851153693131",
+  "gain": "66382942262662"
+}
