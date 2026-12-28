@@ -1,0 +1,12 @@
+{
+  "status": "heldout primary quarter NONWIN, matched .03 secondary PASS",
+  "lock": "36a71196433842387f20840bd9c73515ebb883b2",
+  "source": "db3b21fb6f2e3f2f901f12d812b65f15b2d7873a",
+  "code": "8642b23491057a995323a1b6964a4ffa71e790ef",
+  "rows": "36d85d14acad1eebc088c2a64402988d11c6509c",
+  "note": "7a83bf1b99b2292c511580e543d487ff5cb9ee80",
+  "prior": "72d561624491ca68911a007e4944efadbfce4ebc",
+  "lower": "ff7ff8bf38d61c1f438acb3c682b3b90735afb73",
+  "upper": "167b8e2665476625d3207d4f47b00d1aa808c0d6",
+  "HF": "93cbe8a8ac640f9d320ec6c7aadff4d1bcc9b4b9"
+}

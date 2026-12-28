@@ -1,0 +1,10 @@
+function polygon(){
+const D=10n**14n,S=10n**24n, fd=(n,d)=>n>=0n?n/d:-((-n+d-1n)/d),cd=(n,d)=>-fd(-n,d),R=(n,d=1n)=>d<0n?[-n,-d]:[n,d],cmp=(a,b)=>a[0]*b[1]-b[0]*a[1],sub=(a,b)=>R(a[0]*b[1]-a[1]*b[0],a[1]*b[1]),min=a=>a.reduce((x,y)=>cmp(x,y)<=0n?x:y),max=a=>a.reduce((x,y)=>cmp(x,y)>=0n?x:y),tick=(a,i)=>String((i?cd:fd)(a[0]*S,a[1])),ends=a=>[tick(min(a),0),tick(max(a),1)],th=[12n*130773167904650n,12n*130773167904674n],fh=[9n*150359892053025n,9n*150359892059070n];
+let out=[];for(let [name,U]of [["current",149744552114049n],["oldU",149756153062972n]]){let L=149455140921295n,L2=355492819450931n,L4=79089165438728n,c=[[-1n,0n,-9n*L],[1n,0n,9n*U],[-2n,-1n,-12n*L2],[-4n,1n,-48n*L4]],vs=[];
+for(let i=0;i<4;i++)for(let j=i+1;j<4;j++){let[a,b,h]=c[i],[x,y,k]=c[j],d=a*y-b*x;if(!d)continue;let F=h*y-b*k,t=a*k-h*x;if(d<0n){F=-F;t=-t;d=-d}if(c.some(([a,b,h])=>a*F+b*t>h*d))continue;if(F%d||t%d)throw Error("noninteger");vs.push([F/d,t/d])}
+let t=[],v=[],A=[],Delta=[],B=[],C=[],outV=[];for(let[F,K]of vs){t.push(R(K,D));v.push(R(10n*(F-K),3n*D));let vv=[];for(let h of th)for(let f of fh){let a=K-h,d=f-F,b=a+d;if(a<=0n||d<=0n||b<=0n)throw Error("positive: "+[a,d,b]);A.push(R(a,D));Delta.push(R(d,D));B.push(R(b,D));C.push(R(a,b));vv.push(R(a,b))}outV.push({F:String(F),t:String(K),ratio:ends(vv)})}if(vs.length!==4)throw Error("vertices");
+let al=min(A),au=max(A),dl=min(Delta),du=max(Delta),ind=[R(al[0]*du[1],al[0]*du[1]+du[0]*al[1]),R(au[0]*dl[1],au[0]*dl[1]+dl[0]*au[1])],lo=min(C),hi=max(C),gain=sub(lo,ind[0]);
+let phys=(a)=>ends(a.map(x=>R(x[0]*100n,x[1]*9n)));
+out.push({name,vertices:outV,t:ends(t),v:ends(v),A:ends(A),Delta:ends(Delta),B:ends(B),physical:{kin:phys(t),V:ends(v.map(x=>R(x[0]*10n,x[1]*3n))),A:phys(A),Delta:phys(Delta),B:phys(B)},ratio:ends(C),independent:ends(ind),gain:tick(gain,0),pass:cmp(lo,R(1n,4n))>=0n,indPass:cmp(ind[0],R(1n,4n))>=0n,gainPass:cmp(gain,R(3n,100n))>=0n})}
+return out
+}

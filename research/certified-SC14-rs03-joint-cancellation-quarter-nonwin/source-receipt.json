@@ -1,0 +1,68 @@
+[
+  {
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "r": "0.2",
+    "sha": "a1e20431c0b182167d0ab16d0c2ceeae0ed43979",
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 0.2,
+      "twist": "Gamma"
+    }
+  },
+  {
+    "ref": "main",
+    "r": "0.2",
+    "sha": "a1e20431c0b182167d0ab16d0c2ceeae0ed43979",
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 0.2,
+      "twist": "Gamma"
+    }
+  },
+  {
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "r": "0.3",
+    "sha": "3b9f96d7bfb15d0ae89cacbdab8ee874536213da",
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 0.3,
+      "twist": "Gamma"
+    }
+  },
+  {
+    "ref": "main",
+    "r": "0.3",
+    "sha": "3b9f96d7bfb15d0ae89cacbdab8ee874536213da",
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 0.3,
+      "twist": "Gamma"
+    }
+  },
+  {
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "r": "0.4",
+    "sha": "9ac604a4d7cb4289ec2d7ffe29528913beb2092d",
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 0.4,
+      "twist": "Gamma"
+    }
+  },
+  {
+    "ref": "main",
+    "r": "0.4",
+    "sha": "9ac604a4d7cb4289ec2d7ffe29528913beb2092d",
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 0.4,
+      "twist": "Gamma"
+    }
+  }
+]

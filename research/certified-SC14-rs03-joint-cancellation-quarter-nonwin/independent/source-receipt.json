@@ -1,0 +1,102 @@
+{
+  "source": [
+    {
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "a1e20431c0b182167d0ab16d0c2ceeae0ed43979",
+      "model": "HEG3D",
+      "lattice": "sc",
+      "n_sites": 14,
+      "boundary": "P",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 0.2,
+        "twist": "Gamma"
+      }
+    },
+    {
+      "ref": "main",
+      "sha": "a1e20431c0b182167d0ab16d0c2ceeae0ed43979",
+      "model": "HEG3D",
+      "lattice": "sc",
+      "n_sites": 14,
+      "boundary": "P",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 0.2,
+        "twist": "Gamma"
+      }
+    },
+    {
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "3b9f96d7bfb15d0ae89cacbdab8ee874536213da",
+      "model": "HEG3D",
+      "lattice": "sc",
+      "n_sites": 14,
+      "boundary": "P",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 0.3,
+        "twist": "Gamma"
+      }
+    },
+    {
+      "ref": "main",
+      "sha": "3b9f96d7bfb15d0ae89cacbdab8ee874536213da",
+      "model": "HEG3D",
+      "lattice": "sc",
+      "n_sites": 14,
+      "boundary": "P",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 0.3,
+        "twist": "Gamma"
+      }
+    },
+    {
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "9ac604a4d7cb4289ec2d7ffe29528913beb2092d",
+      "model": "HEG3D",
+      "lattice": "sc",
+      "n_sites": 14,
+      "boundary": "P",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 0.4,
+        "twist": "Gamma"
+      }
+    },
+    {
+      "ref": "main",
+      "sha": "9ac604a4d7cb4289ec2d7ffe29528913beb2092d",
+      "model": "HEG3D",
+      "lattice": "sc",
+      "n_sites": 14,
+      "boundary": "P",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 0.4,
+        "twist": "Gamma"
+      }
+    }
+  ],
+  "registry": {
+    "lo": [
+      "HEG3D/sc_14_P_7_7_0.2,355492819450931/14000000000000,355492819450931/1000000000000,25.392344246495,355.492819450931,14,HEG3D-SC14-DONOR-POSITIVE-RANK1-RESERVE,ready; independently exact full continuum donor reserve lower,Actual SC14 rs=.2–.7 donor-positive rank-one reserve continuum lower (December 27),8530,10,d818fded8c5053d446d98799d665a2fa7951936e,https://github.com/jjoshua2/open-problems/blob/061a0f8217d487f48f97c61b9a9c4fb8a0eb2a32/CERTIFIED_LOWER_BOUNDS.md#L8530",
+      "HEG3D/sc_14_P_7_7_0.3,29891028184259/2800000000000,29891028184259/200000000000,10.675367208663,149.455140921295,14,HEG3D-SC14-DONOR-POSITIVE-RANK1-RESERVE,ready; independently exact full continuum donor reserve lower,Actual SC14 rs=.2–.7 donor-positive rank-one reserve continuum lower (December 27),8531,8,d818fded8c5053d446d98799d665a2fa7951936e,https://github.com/jjoshua2/open-problems/blob/061a0f8217d487f48f97c61b9a9c4fb8a0eb2a32/CERTIFIED_LOWER_BOUNDS.md#L8531",
+      "HEG3D/sc_14_P_7_7_0.4,9886145679841/1750000000000,9886145679841/125000000000,5.649226102766,79.089165438728,14,HEG3D-SC14-FIXED-TWO-COLUMN-DONOR-RESERVE,ready; independently exact full continuum two-column donor reserve lower,Actual SC14 rs=.4/.9 fixed two-column donor positivity reserve (December 27),8552,9,d818fded8c5053d446d98799d665a2fa7951936e,https://github.com/jjoshua2/open-problems/blob/061a0f8217d487f48f97c61b9a9c4fb8a0eb2a32/CERTIFIED_LOWER_BOUNDS.md#L8552"
+    ],
+    "up": [
+      "| HEG3D/sc_14_P_7_7_0.3 historical | 150359892059073/14000000000000 Ha/e | 150.359892059073 Ha total | Explicit closed-shell plane-wave HF K12 direct Ewald Rayleigh, independent directed exact arithmetic | First dedicated U; nominal VMC stronger, no record | [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.3-rs0.4-density-scalar-Schur/independent/README.md) |",
+      "| HEG3D/sc_14_P_7_7_0.3 historical | 149758452353337/14000000000000 Ha/e | 149.758452353337 Ha total | Original explicit 8645 determinant continuum CID, independently re-certified tight directed Ewald | Recovered stronger historical upper #44; previous dedicated U retains history, no new state/record | [Independent](research/certified-HEG3D-SC14-historical-five-CID-reconciliation/independent/README.md) |",
+      "| HEG3D/sc_14_P_7_7_0.3 historical | 37439371882247/3500000000000 Ha/e | 149.757487528988 Ha total | Explicit 9533 determinant signed rank4 extension exact continuum Rayleigh | Strict material initial 1e−4 gate; later expanded U stronger | [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.3-rs0.4-rank4-25-orbit-extension/independent/README.md) |",
+      "| HEG3D/sc_14_P_7_7_0.3 | 37439038265743/3500000000000 Ha/e | 149.756153062972 Ha total | Explicit 17213 determinant signed continuum CI Rayleigh, independently exact 304 orbit Gram | Strict U gain but .01 Ha material gate nonwin; no official record | [Independent FULL PASS](research/certified-HEG3D-SC14-expanded-100-rank4-27-rank3-CI/independent/README.md) |",
+      "| HEG3D/sc_14_P_7_7_0.3 | 149744552114049/14000000000000 Ha/e | 149.744552114049 Ha total | Exact fixed high-shell exterior doubles continuum Rayleigh |"
+    ]
+  }
+}
