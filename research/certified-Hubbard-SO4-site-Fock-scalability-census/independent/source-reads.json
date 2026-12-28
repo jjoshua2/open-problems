@@ -1,0 +1,978 @@
+[
+  {
+    "id": "Hubbard/square_100_PA_50_2",
+    "sha": "7d205f5ec1e3804727e17606866470260267262c",
+    "live": "7d205f5ec1e3804727e17606866470260267262c",
+    "pin": "7d205f5ec1e3804727e17606866470260267262c",
+    "N": 100,
+    "p": 50,
+    "U": 2,
+    "boundary": "PA",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 50,
+      "U": 2
+    }
+  },
+  {
+    "id": "Hubbard/square_100_PA_50_4",
+    "sha": "38619e977f1fa5d5619d3940bfda5ef7b260fd01",
+    "live": "38619e977f1fa5d5619d3940bfda5ef7b260fd01",
+    "pin": "38619e977f1fa5d5619d3940bfda5ef7b260fd01",
+    "N": 100,
+    "p": 50,
+    "U": 4,
+    "boundary": "PA",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 50,
+      "U": 4
+    }
+  },
+  {
+    "id": "Hubbard/square_100_PA_50_6",
+    "sha": "be52444c2e5e94fe9187a015f0cdb254c97ec328",
+    "live": "be52444c2e5e94fe9187a015f0cdb254c97ec328",
+    "pin": "be52444c2e5e94fe9187a015f0cdb254c97ec328",
+    "N": 100,
+    "p": 50,
+    "U": 6,
+    "boundary": "PA",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 50,
+      "U": 6
+    }
+  },
+  {
+    "id": "Hubbard/square_100_PA_50_8",
+    "sha": "39f73b31899d6b143adddb1f534efc43fdce011a",
+    "live": "39f73b31899d6b143adddb1f534efc43fdce011a",
+    "pin": "39f73b31899d6b143adddb1f534efc43fdce011a",
+    "N": 100,
+    "p": 50,
+    "U": 8,
+    "boundary": "PA",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 50,
+      "U": 8
+    }
+  },
+  {
+    "id": "Hubbard/square_100_P_50_2",
+    "sha": "cd28fd28ece4d15842c5089a43e29beaeead2664",
+    "live": "cd28fd28ece4d15842c5089a43e29beaeead2664",
+    "pin": "cd28fd28ece4d15842c5089a43e29beaeead2664",
+    "N": 100,
+    "p": 50,
+    "U": 2,
+    "boundary": "P",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 50,
+      "U": 2
+    }
+  },
+  {
+    "id": "Hubbard/square_100_P_50_4",
+    "sha": "7258a3016d997491efd921646cb9b6ef76c30684",
+    "live": "7258a3016d997491efd921646cb9b6ef76c30684",
+    "pin": "7258a3016d997491efd921646cb9b6ef76c30684",
+    "N": 100,
+    "p": 50,
+    "U": 4,
+    "boundary": "P",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 50,
+      "U": 4
+    }
+  },
+  {
+    "id": "Hubbard/square_100_P_50_6",
+    "sha": "d9e5ce23b1d0379acae49acfad4c93f20772f2d6",
+    "live": "d9e5ce23b1d0379acae49acfad4c93f20772f2d6",
+    "pin": "d9e5ce23b1d0379acae49acfad4c93f20772f2d6",
+    "N": 100,
+    "p": 50,
+    "U": 6,
+    "boundary": "P",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 50,
+      "U": 6
+    }
+  },
+  {
+    "id": "Hubbard/square_100_P_50_8",
+    "sha": "29dd0f507018e8768be9d37cad9b10a8a5cf1480",
+    "live": "29dd0f507018e8768be9d37cad9b10a8a5cf1480",
+    "pin": "29dd0f507018e8768be9d37cad9b10a8a5cf1480",
+    "N": 100,
+    "p": 50,
+    "U": 8,
+    "boundary": "P",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 50,
+      "U": 8
+    }
+  },
+  {
+    "id": "Hubbard/square_144_PA_72_2",
+    "sha": "ab7cecd6736b6c51e585a6a7868f63c8e27d8493",
+    "live": "ab7cecd6736b6c51e585a6a7868f63c8e27d8493",
+    "pin": "ab7cecd6736b6c51e585a6a7868f63c8e27d8493",
+    "N": 144,
+    "p": 72,
+    "U": 2,
+    "boundary": "PA",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 72,
+      "U": 2
+    }
+  },
+  {
+    "id": "Hubbard/square_144_PA_72_4",
+    "sha": "9338c0e61d76c0948db0b6920758efaac209c640",
+    "live": "9338c0e61d76c0948db0b6920758efaac209c640",
+    "pin": "9338c0e61d76c0948db0b6920758efaac209c640",
+    "N": 144,
+    "p": 72,
+    "U": 4,
+    "boundary": "PA",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 72,
+      "U": 4
+    }
+  },
+  {
+    "id": "Hubbard/square_144_PA_72_6",
+    "sha": "c920d8e0ee1af82ceded31f320bbfa4ac252699c",
+    "live": "c920d8e0ee1af82ceded31f320bbfa4ac252699c",
+    "pin": "c920d8e0ee1af82ceded31f320bbfa4ac252699c",
+    "N": 144,
+    "p": 72,
+    "U": 6,
+    "boundary": "PA",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 72,
+      "U": 6
+    }
+  },
+  {
+    "id": "Hubbard/square_144_PA_72_8",
+    "sha": "a782911622c0d98a4aa1bad176f00d0ae10ac6ec",
+    "live": "a782911622c0d98a4aa1bad176f00d0ae10ac6ec",
+    "pin": "a782911622c0d98a4aa1bad176f00d0ae10ac6ec",
+    "N": 144,
+    "p": 72,
+    "U": 8,
+    "boundary": "PA",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 72,
+      "U": 8
+    }
+  },
+  {
+    "id": "Hubbard/square_144_P_72_2",
+    "sha": "c3da307f6bf16ad21799599e6bad4c3919129f4c",
+    "live": "c3da307f6bf16ad21799599e6bad4c3919129f4c",
+    "pin": "c3da307f6bf16ad21799599e6bad4c3919129f4c",
+    "N": 144,
+    "p": 72,
+    "U": 2,
+    "boundary": "P",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 72,
+      "U": 2
+    }
+  },
+  {
+    "id": "Hubbard/square_144_P_72_4",
+    "sha": "6e621ec3058b105b3ba7d7848d4b5fb2ad229129",
+    "live": "6e621ec3058b105b3ba7d7848d4b5fb2ad229129",
+    "pin": "6e621ec3058b105b3ba7d7848d4b5fb2ad229129",
+    "N": 144,
+    "p": 72,
+    "U": 4,
+    "boundary": "P",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 72,
+      "U": 4
+    }
+  },
+  {
+    "id": "Hubbard/square_144_P_72_6",
+    "sha": "17f59ca69c9892acb761960f6ad09996d9e4cb47",
+    "live": "17f59ca69c9892acb761960f6ad09996d9e4cb47",
+    "pin": "17f59ca69c9892acb761960f6ad09996d9e4cb47",
+    "N": 144,
+    "p": 72,
+    "U": 6,
+    "boundary": "P",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 72,
+      "U": 6
+    }
+  },
+  {
+    "id": "Hubbard/square_144_P_72_8",
+    "sha": "f54320ca2322bba162ada0303b7dea227e773e62",
+    "live": "f54320ca2322bba162ada0303b7dea227e773e62",
+    "pin": "f54320ca2322bba162ada0303b7dea227e773e62",
+    "N": 144,
+    "p": 72,
+    "U": 8,
+    "boundary": "P",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 72,
+      "U": 8
+    }
+  },
+  {
+    "id": "Hubbard/square_16_O_8_8",
+    "sha": "0b290619e6f56c836c080cc8e6656d0231730270",
+    "live": "0b290619e6f56c836c080cc8e6656d0231730270",
+    "pin": "0b290619e6f56c836c080cc8e6656d0231730270",
+    "N": 16,
+    "p": 8,
+    "U": 8,
+    "boundary": "O",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 8,
+      "U": 8
+    }
+  },
+  {
+    "id": "Hubbard/square_16_PA_8_2",
+    "sha": "918e620ef279f9c5d1e0cc28f5a4460697eb73c7",
+    "live": "918e620ef279f9c5d1e0cc28f5a4460697eb73c7",
+    "pin": "918e620ef279f9c5d1e0cc28f5a4460697eb73c7",
+    "N": 16,
+    "p": 8,
+    "U": 2,
+    "boundary": "PA",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 8,
+      "U": 2
+    }
+  },
+  {
+    "id": "Hubbard/square_16_PA_8_4",
+    "sha": "0b027f71a78ab2518f57c9f288c2ea819d4d8966",
+    "live": "0b027f71a78ab2518f57c9f288c2ea819d4d8966",
+    "pin": "0b027f71a78ab2518f57c9f288c2ea819d4d8966",
+    "N": 16,
+    "p": 8,
+    "U": 4,
+    "boundary": "PA",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 8,
+      "U": 4
+    }
+  },
+  {
+    "id": "Hubbard/square_16_PA_8_6",
+    "sha": "9c3cb1326fc70080446580905d404eafbed6637b",
+    "live": "9c3cb1326fc70080446580905d404eafbed6637b",
+    "pin": "9c3cb1326fc70080446580905d404eafbed6637b",
+    "N": 16,
+    "p": 8,
+    "U": 6,
+    "boundary": "PA",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 8,
+      "U": 6
+    }
+  },
+  {
+    "id": "Hubbard/square_16_PA_8_8",
+    "sha": "aa8df537a3dfb01dc9c90adf939a522f44329009",
+    "live": "aa8df537a3dfb01dc9c90adf939a522f44329009",
+    "pin": "aa8df537a3dfb01dc9c90adf939a522f44329009",
+    "N": 16,
+    "p": 8,
+    "U": 8,
+    "boundary": "PA",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 8,
+      "U": 8
+    }
+  },
+  {
+    "id": "Hubbard/square_16_P_8_2",
+    "sha": "ec2a26f5ccf41df4d363f149e26c3c6eb4691301",
+    "live": "ec2a26f5ccf41df4d363f149e26c3c6eb4691301",
+    "pin": "ec2a26f5ccf41df4d363f149e26c3c6eb4691301",
+    "N": 16,
+    "p": 8,
+    "U": 2,
+    "boundary": "P",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 8,
+      "U": 2
+    }
+  },
+  {
+    "id": "Hubbard/square_16_P_8_4",
+    "sha": "9d1e729b10ddaed35994cdcea60a6a521f531e04",
+    "live": "9d1e729b10ddaed35994cdcea60a6a521f531e04",
+    "pin": "9d1e729b10ddaed35994cdcea60a6a521f531e04",
+    "N": 16,
+    "p": 8,
+    "U": 4,
+    "boundary": "P",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 8,
+      "U": 4
+    }
+  },
+  {
+    "id": "Hubbard/square_16_P_8_6",
+    "sha": "372f1cb3c524e037476a6f87e48d8a1226704381",
+    "live": "372f1cb3c524e037476a6f87e48d8a1226704381",
+    "pin": "372f1cb3c524e037476a6f87e48d8a1226704381",
+    "N": 16,
+    "p": 8,
+    "U": 6,
+    "boundary": "P",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 8,
+      "U": 6
+    }
+  },
+  {
+    "id": "Hubbard/square_16_P_8_8",
+    "sha": "db8265adf6783d9e5674b2994b85371ee9f422a2",
+    "live": "db8265adf6783d9e5674b2994b85371ee9f422a2",
+    "pin": "db8265adf6783d9e5674b2994b85371ee9f422a2",
+    "N": 16,
+    "p": 8,
+    "U": 8,
+    "boundary": "P",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 8,
+      "U": 8
+    }
+  },
+  {
+    "id": "Hubbard/square_196_PA_98_2",
+    "sha": "7ed3bd6c9625bbcc5567b2269e15c2c3f89e1bd3",
+    "live": "7ed3bd6c9625bbcc5567b2269e15c2c3f89e1bd3",
+    "pin": "7ed3bd6c9625bbcc5567b2269e15c2c3f89e1bd3",
+    "N": 196,
+    "p": 98,
+    "U": 2,
+    "boundary": "PA",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 98,
+      "U": 2
+    }
+  },
+  {
+    "id": "Hubbard/square_196_PA_98_4",
+    "sha": "006f6f009048ed0dd6316b7475b87495c721ff3c",
+    "live": "006f6f009048ed0dd6316b7475b87495c721ff3c",
+    "pin": "006f6f009048ed0dd6316b7475b87495c721ff3c",
+    "N": 196,
+    "p": 98,
+    "U": 4,
+    "boundary": "PA",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 98,
+      "U": 4
+    }
+  },
+  {
+    "id": "Hubbard/square_196_PA_98_6",
+    "sha": "055a5cf3125bf5ed07fad7463768d0cc3b0b5420",
+    "live": "055a5cf3125bf5ed07fad7463768d0cc3b0b5420",
+    "pin": "055a5cf3125bf5ed07fad7463768d0cc3b0b5420",
+    "N": 196,
+    "p": 98,
+    "U": 6,
+    "boundary": "PA",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 98,
+      "U": 6
+    }
+  },
+  {
+    "id": "Hubbard/square_196_PA_98_8",
+    "sha": "6e7cc93e68f836d216fba104eb9207f79f90f79c",
+    "live": "6e7cc93e68f836d216fba104eb9207f79f90f79c",
+    "pin": "6e7cc93e68f836d216fba104eb9207f79f90f79c",
+    "N": 196,
+    "p": 98,
+    "U": 8,
+    "boundary": "PA",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 98,
+      "U": 8
+    }
+  },
+  {
+    "id": "Hubbard/square_196_P_98_2",
+    "sha": "23b690ba4c517ed83b9f1858b44584d8adce235c",
+    "live": "23b690ba4c517ed83b9f1858b44584d8adce235c",
+    "pin": "23b690ba4c517ed83b9f1858b44584d8adce235c",
+    "N": 196,
+    "p": 98,
+    "U": 2,
+    "boundary": "P",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 98,
+      "U": 2
+    }
+  },
+  {
+    "id": "Hubbard/square_196_P_98_4",
+    "sha": "23e6e912c4b05825efb6812b593f9c963e4f37b7",
+    "live": "23e6e912c4b05825efb6812b593f9c963e4f37b7",
+    "pin": "23e6e912c4b05825efb6812b593f9c963e4f37b7",
+    "N": 196,
+    "p": 98,
+    "U": 4,
+    "boundary": "P",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 98,
+      "U": 4
+    }
+  },
+  {
+    "id": "Hubbard/square_196_P_98_6",
+    "sha": "57ae8aca498d689af54efa9cf23ec84a04c8b8de",
+    "live": "57ae8aca498d689af54efa9cf23ec84a04c8b8de",
+    "pin": "57ae8aca498d689af54efa9cf23ec84a04c8b8de",
+    "N": 196,
+    "p": 98,
+    "U": 6,
+    "boundary": "P",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 98,
+      "U": 6
+    }
+  },
+  {
+    "id": "Hubbard/square_196_P_98_8",
+    "sha": "569209bf15a96d9169544dabe9c8f3772e676400",
+    "live": "569209bf15a96d9169544dabe9c8f3772e676400",
+    "pin": "569209bf15a96d9169544dabe9c8f3772e676400",
+    "N": 196,
+    "p": 98,
+    "U": 8,
+    "boundary": "P",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 98,
+      "U": 8
+    }
+  },
+  {
+    "id": "Hubbard/square_256_PA_128_2",
+    "sha": "abfb993b8e613f0c700387150b4414591326540f",
+    "live": "abfb993b8e613f0c700387150b4414591326540f",
+    "pin": "abfb993b8e613f0c700387150b4414591326540f",
+    "N": 256,
+    "p": 128,
+    "U": 2,
+    "boundary": "PA",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 128,
+      "U": 2
+    }
+  },
+  {
+    "id": "Hubbard/square_256_PA_128_4",
+    "sha": "6c0f9abee634582425deecf85101eec09d44bfbb",
+    "live": "6c0f9abee634582425deecf85101eec09d44bfbb",
+    "pin": "6c0f9abee634582425deecf85101eec09d44bfbb",
+    "N": 256,
+    "p": 128,
+    "U": 4,
+    "boundary": "PA",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 128,
+      "U": 4
+    }
+  },
+  {
+    "id": "Hubbard/square_256_PA_128_6",
+    "sha": "b353989a3a862e30268247708e54b1eeba256574",
+    "live": "b353989a3a862e30268247708e54b1eeba256574",
+    "pin": "b353989a3a862e30268247708e54b1eeba256574",
+    "N": 256,
+    "p": 128,
+    "U": 6,
+    "boundary": "PA",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 128,
+      "U": 6
+    }
+  },
+  {
+    "id": "Hubbard/square_256_PA_128_8",
+    "sha": "6211a4a3d6f6c2e0444c9a8a9d12ec7e89258d1a",
+    "live": "6211a4a3d6f6c2e0444c9a8a9d12ec7e89258d1a",
+    "pin": "6211a4a3d6f6c2e0444c9a8a9d12ec7e89258d1a",
+    "N": 256,
+    "p": 128,
+    "U": 8,
+    "boundary": "PA",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 128,
+      "U": 8
+    }
+  },
+  {
+    "id": "Hubbard/square_256_P_128_-4",
+    "sha": "e9af9eaeca7ff8260fcf761a500d15e39152edf4",
+    "live": "e9af9eaeca7ff8260fcf761a500d15e39152edf4",
+    "pin": "e9af9eaeca7ff8260fcf761a500d15e39152edf4",
+    "N": 256,
+    "p": 128,
+    "U": -4,
+    "boundary": "P",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 128,
+      "U": -4
+    }
+  },
+  {
+    "id": "Hubbard/square_256_P_128_-8",
+    "sha": "a62f36e08df9bc6c583d5732d37a416389419878",
+    "live": "a62f36e08df9bc6c583d5732d37a416389419878",
+    "pin": "a62f36e08df9bc6c583d5732d37a416389419878",
+    "N": 256,
+    "p": 128,
+    "U": -8,
+    "boundary": "P",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 128,
+      "U": -8
+    }
+  },
+  {
+    "id": "Hubbard/square_256_P_128_2",
+    "sha": "41159521326c40e432d1ff9b34bb3da758981b95",
+    "live": "41159521326c40e432d1ff9b34bb3da758981b95",
+    "pin": "41159521326c40e432d1ff9b34bb3da758981b95",
+    "N": 256,
+    "p": 128,
+    "U": 2,
+    "boundary": "P",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 128,
+      "U": 2
+    }
+  },
+  {
+    "id": "Hubbard/square_256_P_128_4",
+    "sha": "140caa4628e1a517cc0f67ac274b6aead4189665",
+    "live": "140caa4628e1a517cc0f67ac274b6aead4189665",
+    "pin": "140caa4628e1a517cc0f67ac274b6aead4189665",
+    "N": 256,
+    "p": 128,
+    "U": 4,
+    "boundary": "P",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 128,
+      "U": 4
+    }
+  },
+  {
+    "id": "Hubbard/square_256_P_128_6",
+    "sha": "a5e4702accd0961afae0ee0caf058f8d5ffcd6b2",
+    "live": "a5e4702accd0961afae0ee0caf058f8d5ffcd6b2",
+    "pin": "a5e4702accd0961afae0ee0caf058f8d5ffcd6b2",
+    "N": 256,
+    "p": 128,
+    "U": 6,
+    "boundary": "P",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 128,
+      "U": 6
+    }
+  },
+  {
+    "id": "Hubbard/square_256_P_128_8",
+    "sha": "96ad0a0a63674475a8cb98f1b5ac294d69f892e5",
+    "live": "96ad0a0a63674475a8cb98f1b5ac294d69f892e5",
+    "pin": "96ad0a0a63674475a8cb98f1b5ac294d69f892e5",
+    "N": 256,
+    "p": 128,
+    "U": 8,
+    "boundary": "P",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 128,
+      "U": 8
+    }
+  },
+  {
+    "id": "Hubbard/square_36_PA_18_2",
+    "sha": "cdfd7adb76aff984a075e09cdd4d30ee39dd4c50",
+    "live": "cdfd7adb76aff984a075e09cdd4d30ee39dd4c50",
+    "pin": "cdfd7adb76aff984a075e09cdd4d30ee39dd4c50",
+    "N": 36,
+    "p": 18,
+    "U": 2,
+    "boundary": "PA",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 18,
+      "U": 2
+    }
+  },
+  {
+    "id": "Hubbard/square_36_PA_18_4",
+    "sha": "b2342e0a579452e6fe91f7e94f273e96bac8e979",
+    "live": "b2342e0a579452e6fe91f7e94f273e96bac8e979",
+    "pin": "b2342e0a579452e6fe91f7e94f273e96bac8e979",
+    "N": 36,
+    "p": 18,
+    "U": 4,
+    "boundary": "PA",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 18,
+      "U": 4
+    }
+  },
+  {
+    "id": "Hubbard/square_36_PA_18_6",
+    "sha": "00fd42595462c6198e8f6b183781f856d6561f6b",
+    "live": "00fd42595462c6198e8f6b183781f856d6561f6b",
+    "pin": "00fd42595462c6198e8f6b183781f856d6561f6b",
+    "N": 36,
+    "p": 18,
+    "U": 6,
+    "boundary": "PA",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 18,
+      "U": 6
+    }
+  },
+  {
+    "id": "Hubbard/square_36_PA_18_8",
+    "sha": "0c22736d9dac8a9dafa4f9639647ada8642d77c1",
+    "live": "0c22736d9dac8a9dafa4f9639647ada8642d77c1",
+    "pin": "0c22736d9dac8a9dafa4f9639647ada8642d77c1",
+    "N": 36,
+    "p": 18,
+    "U": 8,
+    "boundary": "PA",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 18,
+      "U": 8
+    }
+  },
+  {
+    "id": "Hubbard/square_36_P_18_2",
+    "sha": "1c47fa790fd124792a7ecf2c6bc18647e31ad052",
+    "live": "1c47fa790fd124792a7ecf2c6bc18647e31ad052",
+    "pin": "1c47fa790fd124792a7ecf2c6bc18647e31ad052",
+    "N": 36,
+    "p": 18,
+    "U": 2,
+    "boundary": "P",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 18,
+      "U": 2
+    }
+  },
+  {
+    "id": "Hubbard/square_36_P_18_4",
+    "sha": "302888552fcf444889479aa0fd84575a694c00e4",
+    "live": "302888552fcf444889479aa0fd84575a694c00e4",
+    "pin": "302888552fcf444889479aa0fd84575a694c00e4",
+    "N": 36,
+    "p": 18,
+    "U": 4,
+    "boundary": "P",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 18,
+      "U": 4
+    }
+  },
+  {
+    "id": "Hubbard/square_36_P_18_6",
+    "sha": "6dd60d29a0ac350aea9768b8158616b486b34b63",
+    "live": "6dd60d29a0ac350aea9768b8158616b486b34b63",
+    "pin": "6dd60d29a0ac350aea9768b8158616b486b34b63",
+    "N": 36,
+    "p": 18,
+    "U": 6,
+    "boundary": "P",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 18,
+      "U": 6
+    }
+  },
+  {
+    "id": "Hubbard/square_36_P_18_8",
+    "sha": "e09e2941e9a5ec0998563abe9e0fce2ea918ce3e",
+    "live": "e09e2941e9a5ec0998563abe9e0fce2ea918ce3e",
+    "pin": "e09e2941e9a5ec0998563abe9e0fce2ea918ce3e",
+    "N": 36,
+    "p": 18,
+    "U": 8,
+    "boundary": "P",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 18,
+      "U": 8
+    }
+  },
+  {
+    "id": "Hubbard/square_64_PA_32_2",
+    "sha": "b315149a39631cdf13d134ee2b555ca75873385c",
+    "live": "b315149a39631cdf13d134ee2b555ca75873385c",
+    "pin": "b315149a39631cdf13d134ee2b555ca75873385c",
+    "N": 64,
+    "p": 32,
+    "U": 2,
+    "boundary": "PA",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 32,
+      "U": 2
+    }
+  },
+  {
+    "id": "Hubbard/square_64_PA_32_4",
+    "sha": "998ffb32fca858699459a6b960bbe556d98e3978",
+    "live": "998ffb32fca858699459a6b960bbe556d98e3978",
+    "pin": "998ffb32fca858699459a6b960bbe556d98e3978",
+    "N": 64,
+    "p": 32,
+    "U": 4,
+    "boundary": "PA",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 32,
+      "U": 4
+    }
+  },
+  {
+    "id": "Hubbard/square_64_PA_32_6",
+    "sha": "ca5d52a9fe9527b895fe8d776355dc151193e063",
+    "live": "ca5d52a9fe9527b895fe8d776355dc151193e063",
+    "pin": "ca5d52a9fe9527b895fe8d776355dc151193e063",
+    "N": 64,
+    "p": 32,
+    "U": 6,
+    "boundary": "PA",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 32,
+      "U": 6
+    }
+  },
+  {
+    "id": "Hubbard/square_64_PA_32_8",
+    "sha": "72039c6cc3dbfb1e017df18d1dcb38c61ed086c2",
+    "live": "72039c6cc3dbfb1e017df18d1dcb38c61ed086c2",
+    "pin": "72039c6cc3dbfb1e017df18d1dcb38c61ed086c2",
+    "N": 64,
+    "p": 32,
+    "U": 8,
+    "boundary": "PA",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 32,
+      "U": 8
+    }
+  },
+  {
+    "id": "Hubbard/square_64_P_32_-4",
+    "sha": "f06b920af7fd6f99087502700dbfcbd097a8046a",
+    "live": "f06b920af7fd6f99087502700dbfcbd097a8046a",
+    "pin": "f06b920af7fd6f99087502700dbfcbd097a8046a",
+    "N": 64,
+    "p": 32,
+    "U": -4,
+    "boundary": "P",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 32,
+      "U": -4
+    }
+  },
+  {
+    "id": "Hubbard/square_64_P_32_-8",
+    "sha": "6373f60247ba9d89e2102ab52d508764a6a68042",
+    "live": "6373f60247ba9d89e2102ab52d508764a6a68042",
+    "pin": "6373f60247ba9d89e2102ab52d508764a6a68042",
+    "N": 64,
+    "p": 32,
+    "U": -8,
+    "boundary": "P",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 32,
+      "U": -8
+    }
+  },
+  {
+    "id": "Hubbard/square_64_P_32_2",
+    "sha": "2ad7e12065d22726406f60c03421f5bb001bdfa7",
+    "live": "2ad7e12065d22726406f60c03421f5bb001bdfa7",
+    "pin": "2ad7e12065d22726406f60c03421f5bb001bdfa7",
+    "N": 64,
+    "p": 32,
+    "U": 2,
+    "boundary": "P",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 32,
+      "U": 2
+    }
+  },
+  {
+    "id": "Hubbard/square_64_P_32_4",
+    "sha": "ba732030c11466e4fdac93b7e656d7187cdde228",
+    "live": "ba732030c11466e4fdac93b7e656d7187cdde228",
+    "pin": "ba732030c11466e4fdac93b7e656d7187cdde228",
+    "N": 64,
+    "p": 32,
+    "U": 4,
+    "boundary": "P",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 32,
+      "U": 4
+    }
+  },
+  {
+    "id": "Hubbard/square_64_P_32_6",
+    "sha": "aeb7435c369deeaeb013d1c3b23d14f4bc40de6d",
+    "live": "aeb7435c369deeaeb013d1c3b23d14f4bc40de6d",
+    "pin": "aeb7435c369deeaeb013d1c3b23d14f4bc40de6d",
+    "N": 64,
+    "p": 32,
+    "U": 6,
+    "boundary": "P",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 32,
+      "U": 6
+    }
+  },
+  {
+    "id": "Hubbard/square_64_P_32_8",
+    "sha": "425c403f9a7c1cfe184165b65de4efe920916ccd",
+    "live": "425c403f9a7c1cfe184165b65de4efe920916ccd",
+    "pin": "425c403f9a7c1cfe184165b65de4efe920916ccd",
+    "N": 64,
+    "p": 32,
+    "U": 8,
+    "boundary": "P",
+    "model": "Hubbard",
+    "lattice": "square",
+    "params": {
+      "Nf": 32,
+      "U": 8
+    }
+  }
+]

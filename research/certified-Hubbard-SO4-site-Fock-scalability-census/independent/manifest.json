@@ -1,0 +1,15 @@
+{
+  "status": "independent FULL PASS",
+  "author": "c960052a095e37d243b5b9023482b1680fa29bba",
+  "files": {
+    "README.md": "1dadf7477aa48411d51839f298dc165d3d85ee7e",
+    "verify.js": "d7f8742576fb43c82c75ce3481de8ef2f360d69b",
+    "source-reads.json": "203295c68696d3303933c3b1c79650ae08753d87",
+    "rows.json": "c936b9d35a67df5dfa496308c754c3f56c20010a",
+    "prior-peer-rows.json": "d715d8a9a8604187b4c60de24a11cf7de312d268",
+    "spin-only-peer-rows.json": "252d6d695b536cc4ec6f96c42ba33a424c1c175f",
+    "prior-cohort-peer": "8207dc61b7ca773b7311d3fa38b36da7df733699",
+    "parity-MUB-peer": "170ecdb0cb96071aef3b27ed0a153d14452ebf18",
+    "prior-spin-only-peer": "3fbdbbf3acf7d0479f477ea649977c8693c156a8"
+  }
+}

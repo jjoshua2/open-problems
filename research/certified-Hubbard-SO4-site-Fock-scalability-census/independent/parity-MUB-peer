@@ -1,0 +1,21 @@
+{
+  "files": {
+    "author-manifest.json": "34c444fe54e69a20b9b599eeaea798353cbf35c4",
+    "prereg.txt": "43d54dbc9936dc06ec0fa0422b33e986822f7dff",
+    "rows.json": "0fd4b58eb10e75d35c133be653af45c5d8b7a46b",
+    "prior-spin-eta-author.json": "fcefd2e605a3c3897a0a4785375eaab70ca57070",
+    "prior-spin-eta-peer.json": "8207dc61b7ca773b7311d3fa38b36da7df733699",
+    "prior-spin-eta-peer-note.md": "f7431995d5a13413e0d46db61e922a3524b1058f",
+    "prior-spin-eta-sources.json": "a8f14382494d5ad073a02391821d3e135bf7b827",
+    "prior-spin-only-author.json": "707eee040e427f1cc8533eb8199dbf4398d383ac",
+    "prior-spin-only-rows.json": "9c5dca4ea727c4d705c27f953906c0b35c7d4095",
+    "source-100.json": "29dd0f507018e8768be9d37cad9b10a8a5cf1480",
+    "source-64.json": "425c403f9a7c1cfe184165b65de4efe920916ccd",
+    "source-check.json": "58b7ee97576f90763c4d692c45181b74cebca01c",
+    "peer-rows.json": "0fd4b58eb10e75d35c133be653af45c5d8b7a46b",
+    "peer.js": "d68c801aae2dd92244591b3febfc0b789cd6820a",
+    "README.md": "4f1ec646cc9b14ed48c8b3dbb7e9ca32ff865f55"
+  },
+  "author": "34c444fe54e69a20b9b599eeaea798353cbf35c4",
+  "status": "independent FULL PASS"
+}

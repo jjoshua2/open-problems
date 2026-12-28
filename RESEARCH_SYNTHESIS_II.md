@@ -897,3 +897,11 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Dual dipole residual method transfers from helium to stretched molecules
 
 [H2 independent PASS](research/certified-H2-R10-R15-dual-dipole-residual/independent/README.md): use exact commutator and actual g conceptually, inherited HL moments, positive exterior ramp and fsum to bound full response over all directions. Both material and strongest moment-only comparisons pass at R10/R15, without refitting; row nonwins preserved, no actual directional or separation ordering.
+
+## Structured exchange-even response directions resolve strict actual He ordering
+
+[Independent He PASS](research/certified-He-strict-charge-spin-response-order/independent/README.md): two prior tighter cap proofs still overlapped. Structured z− times odd exchange coordinate plus z+ even makes pure exchange-even singlet response, fixed20 basis yields charge cap below previously certified spin floor. No ground refit; larger basis not rank-matched method gain. This turns energy/residual refactor into actual static physical inequality, not optical or finite-field claim.
+
+## Source-pinned support scaling theorem across all existing simultaneous singlets
+
+[Independent census PASS](research/certified-Hubbard-SO4-site-Fock-scalability-census/independent/README.md): one parity-MUB symmetry theorem transfers to all61 previously certified half-filled square Hubbard cases under actual signed geometry; seven sizes, site-basis support floor grows exponentially, reaches2.8924e38 at256. This is representation-specific, not an obstruction to compact neural/orbital/tensor models, and not61 new energy or state results. Prior calibration lower ratios reported, not actual ratios.

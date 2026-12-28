@@ -1,0 +1,1012 @@
+{
+  "rows": [
+    {
+      "U": 2,
+      "Dmax12": "14433029265712",
+      "dmax12": "225516082277",
+      "coherenceBits12": "17566970734288",
+      "perSiteBits12": "274483917723",
+      "hbitsU12": "993070167846",
+      "localMIBitsL12": "6929832154",
+      "extensiveMIBitsL12": "0",
+      "rawExtensive12": "-45989520007817",
+      "localNumberConditionalSpinEntropyBitsL12": "548967835446",
+      "cdf": [
+        {
+          "b": 16,
+          "halfSpinDimension": "131072",
+          "matched12": {
+            "cap": "902064329107",
+            "need": "0",
+            "rankNeed": "0"
+          },
+          "markov12": {
+            "cap": "902064329107",
+            "need": "0",
+            "rankNeed": "0"
+          },
+          "globalRamp12": {
+            "cap": "902064329107",
+            "need": "0",
+            "rankNeed": "0"
+          },
+          "directSchur12": {
+            "cap": "902064329107",
+            "need": "0",
+            "rankNeed": "0"
+          },
+          "singleLocalized12": {
+            "cap": "902064329107",
+            "need": "0",
+            "rankNeed": "0"
+          },
+          "recursiveRamp12": {
+            "cap": "902064329107",
+            "need": "0",
+            "rankNeed": "0"
+          },
+          "hybrid12": {
+            "cap": "902064329107",
+            "need": "0",
+            "rankNeed": "0"
+          }
+        },
+        {
+          "b": 24,
+          "halfSpinDimension": "512",
+          "matched12": {
+            "cap": "601376219405",
+            "need": "256",
+            "rankNeed": "8"
+          },
+          "markov12": {
+            "cap": "601376219405",
+            "need": "256",
+            "rankNeed": "8"
+          },
+          "globalRamp12": {
+            "cap": "366171338729",
+            "need": "351",
+            "rankNeed": "9"
+          },
+          "directSchur12": {
+            "cap": "601376219405",
+            "need": "256",
+            "rankNeed": "8"
+          },
+          "singleLocalized12": {
+            "cap": "310880096949",
+            "need": "364",
+            "rankNeed": "9"
+          },
+          "recursiveRamp12": {
+            "cap": "310880096949",
+            "need": "364",
+            "rankNeed": "9"
+          },
+          "hybrid12": {
+            "cap": "310880096949",
+            "need": "364",
+            "rankNeed": "9"
+          }
+        },
+        {
+          "b": 28,
+          "halfSpinDimension": "32",
+          "matched12": {
+            "cap": "515465330919",
+            "need": "19",
+            "rankNeed": "5"
+          },
+          "markov12": {
+            "cap": "515465330919",
+            "need": "19",
+            "rankNeed": "5"
+          },
+          "globalRamp12": {
+            "cap": "129492596213",
+            "need": "25",
+            "rankNeed": "6"
+          },
+          "directSchur12": {
+            "cap": "515465330919",
+            "need": "19",
+            "rankNeed": "5"
+          },
+          "singleLocalized12": {
+            "cap": "85811672870",
+            "need": "25",
+            "rankNeed": "6"
+          },
+          "recursiveRamp12": {
+            "cap": "57473393595",
+            "need": "26",
+            "rankNeed": "6"
+          },
+          "hybrid12": {
+            "cap": "57473393595",
+            "need": "26",
+            "rankNeed": "6"
+          }
+        },
+        {
+          "b": 32,
+          "halfSpinDimension": "2",
+          "matched12": {
+            "cap": "20226158878",
+            "need": "2",
+            "rankNeed": "2"
+          },
+          "markov12": {
+            "cap": "451032164554",
+            "need": "2",
+            "rankNeed": "2"
+          },
+          "globalRamp12": {
+            "cap": "20226158878",
+            "need": "2",
+            "rankNeed": "2"
+          },
+          "directSchur12": {
+            "cap": "20226158878",
+            "need": "2",
+            "rankNeed": "2"
+          },
+          "singleLocalized12": {
+            "cap": "20226158878",
+            "need": "2",
+            "rankNeed": "2"
+          },
+          "recursiveRamp12": {
+            "cap": "1275566383",
+            "need": "2",
+            "rankNeed": "2"
+          },
+          "hybrid12": {
+            "cap": "897653541",
+            "need": "2",
+            "rankNeed": "2"
+          }
+        }
+      ],
+      "best": {
+        "matched12": "256",
+        "markov12": "256",
+        "globalRamp12": "351",
+        "directSchur12": "256",
+        "singleLocalized12": "364",
+        "recursiveRamp12": "364",
+        "hybrid12": "364"
+      }
+    },
+    {
+      "U": 4,
+      "Dmax12": "12252092424944",
+      "dmax12": "191438944140",
+      "coherenceBits12": "19747907575056",
+      "perSiteBits12": "308561055860",
+      "hbitsU12": "960049251392",
+      "localMIBitsL12": "39950748608",
+      "extensiveMIBitsL12": "0",
+      "rawExtensive12": "-41695244514011",
+      "localNumberConditionalSpinEntropyBitsL12": "617122111720",
+      "cdf": [
+        {
+          "b": 16,
+          "halfSpinDimension": "131072",
+          "matched12": {
+            "cap": "765755776559",
+            "need": "19162",
+            "rankNeed": "11"
+          },
+          "markov12": {
+            "cap": "765755776559",
+            "need": "19162",
+            "rankNeed": "11"
+          },
+          "globalRamp12": {
+            "cap": "765755776559",
+            "need": "19162",
+            "rankNeed": "11"
+          },
+          "directSchur12": {
+            "cap": "765755776559",
+            "need": "19162",
+            "rankNeed": "11"
+          },
+          "singleLocalized12": {
+            "cap": "765755776559",
+            "need": "19162",
+            "rankNeed": "11"
+          },
+          "recursiveRamp12": {
+            "cap": "765755776559",
+            "need": "19162",
+            "rankNeed": "11"
+          },
+          "hybrid12": {
+            "cap": "765755776559",
+            "need": "19162",
+            "rankNeed": "11"
+          }
+        },
+        {
+          "b": 24,
+          "halfSpinDimension": "512",
+          "matched12": {
+            "cap": "510503851040",
+            "need": "303",
+            "rankNeed": "8"
+          },
+          "markov12": {
+            "cap": "510503851040",
+            "need": "303",
+            "rankNeed": "8"
+          },
+          "globalRamp12": {
+            "cap": "112726220115",
+            "need": "397",
+            "rankNeed": "9"
+          },
+          "directSchur12": {
+            "cap": "510503851040",
+            "need": "303",
+            "rankNeed": "8"
+          },
+          "singleLocalized12": {
+            "cap": "86320754223",
+            "need": "400",
+            "rankNeed": "9"
+          },
+          "recursiveRamp12": {
+            "cap": "68745755500",
+            "need": "403",
+            "rankNeed": "9"
+          },
+          "hybrid12": {
+            "cap": "68745755500",
+            "need": "403",
+            "rankNeed": "9"
+          }
+        },
+        {
+          "b": 28,
+          "halfSpinDimension": "32",
+          "matched12": {
+            "cap": "437574729463",
+            "need": "21",
+            "rankNeed": "5"
+          },
+          "markov12": {
+            "cap": "437574729463",
+            "need": "21",
+            "rankNeed": "5"
+          },
+          "globalRamp12": {
+            "cap": "48654508236",
+            "need": "26",
+            "rankNeed": "6"
+          },
+          "directSchur12": {
+            "cap": "437574729463",
+            "need": "21",
+            "rankNeed": "5"
+          },
+          "singleLocalized12": {
+            "cap": "33845718365",
+            "need": "26",
+            "rankNeed": "6"
+          },
+          "recursiveRamp12": {
+            "cap": "6091279177",
+            "need": "26",
+            "rankNeed": "6"
+          },
+          "hybrid12": {
+            "cap": "6091279177",
+            "need": "26",
+            "rankNeed": "6"
+          }
+        },
+        {
+          "b": 32,
+          "halfSpinDimension": "2",
+          "matched12": {
+            "cap": "11843481465",
+            "need": "2",
+            "rankNeed": "2"
+          },
+          "markov12": {
+            "cap": "382877888280",
+            "need": "2",
+            "rankNeed": "2"
+          },
+          "globalRamp12": {
+            "cap": "11843481465",
+            "need": "2",
+            "rankNeed": "2"
+          },
+          "directSchur12": {
+            "cap": "11843481465",
+            "need": "2",
+            "rankNeed": "2"
+          },
+          "singleLocalized12": {
+            "cap": "11843481465",
+            "need": "2",
+            "rankNeed": "2"
+          },
+          "recursiveRamp12": {
+            "cap": "29854364",
+            "need": "2",
+            "rankNeed": "2"
+          },
+          "hybrid12": {
+            "cap": "11904783",
+            "need": "2",
+            "rankNeed": "2"
+          }
+        }
+      ],
+      "best": {
+        "matched12": "19162",
+        "markov12": "19162",
+        "globalRamp12": "19162",
+        "directSchur12": "19162",
+        "singleLocalized12": "19162",
+        "recursiveRamp12": "19162",
+        "hybrid12": "19162"
+      }
+    },
+    {
+      "U": 6,
+      "Dmax12": "9392163174736",
+      "dmax12": "146752549606",
+      "coherenceBits12": "22607836825264",
+      "perSiteBits12": "353247450394",
+      "hbitsU12": "873206074913",
+      "localMIBitsL12": "126793925087",
+      "extensiveMIBitsL12": "0",
+      "rawExtensive12": "-33277351969133",
+      "localNumberConditionalSpinEntropyBitsL12": "706494900788",
+      "cdf": [
+        {
+          "b": 16,
+          "halfSpinDimension": "131072",
+          "matched12": {
+            "cap": "587010198421",
+            "need": "67598",
+            "rankNeed": "14"
+          },
+          "markov12": {
+            "cap": "587010198421",
+            "need": "67598",
+            "rankNeed": "14"
+          },
+          "globalRamp12": {
+            "cap": "490828255661",
+            "need": "79588",
+            "rankNeed": "15"
+          },
+          "directSchur12": {
+            "cap": "587010198421",
+            "need": "67598",
+            "rankNeed": "14"
+          },
+          "singleLocalized12": {
+            "cap": "419085369812",
+            "need": "85946",
+            "rankNeed": "15"
+          },
+          "recursiveRamp12": {
+            "cap": "419085369812",
+            "need": "85946",
+            "rankNeed": "15"
+          },
+          "hybrid12": {
+            "cap": "419085369812",
+            "need": "85946",
+            "rankNeed": "15"
+          }
+        },
+        {
+          "b": 24,
+          "halfSpinDimension": "512",
+          "matched12": {
+            "cap": "391340132281",
+            "need": "344",
+            "rankNeed": "9"
+          },
+          "markov12": {
+            "cap": "391340132281",
+            "need": "344",
+            "rankNeed": "9"
+          },
+          "globalRamp12": {
+            "cap": "47980268166",
+            "need": "405",
+            "rankNeed": "9"
+          },
+          "directSchur12": {
+            "cap": "391340132281",
+            "need": "344",
+            "rankNeed": "9"
+          },
+          "singleLocalized12": {
+            "cap": "30279501844",
+            "need": "407",
+            "rankNeed": "9"
+          },
+          "recursiveRamp12": {
+            "cap": "9155315285",
+            "need": "409",
+            "rankNeed": "9"
+          },
+          "hybrid12": {
+            "cap": "9155315285",
+            "need": "409",
+            "rankNeed": "9"
+          }
+        },
+        {
+          "b": 28,
+          "halfSpinDimension": "32",
+          "matched12": {
+            "cap": "335434399098",
+            "need": "23",
+            "rankNeed": "6"
+          },
+          "markov12": {
+            "cap": "335434399098",
+            "need": "23",
+            "rankNeed": "6"
+          },
+          "globalRamp12": {
+            "cap": "22981987597",
+            "need": "26",
+            "rankNeed": "6"
+          },
+          "directSchur12": {
+            "cap": "320489105401",
+            "need": "23",
+            "rankNeed": "6"
+          },
+          "singleLocalized12": {
+            "cap": "13081307295",
+            "need": "26",
+            "rankNeed": "6"
+          },
+          "recursiveRamp12": {
+            "cap": "305018745",
+            "need": "26",
+            "rankNeed": "6"
+          },
+          "hybrid12": {
+            "cap": "279033934",
+            "need": "26",
+            "rankNeed": "6"
+          }
+        },
+        {
+          "b": 32,
+          "halfSpinDimension": "2",
+          "matched12": {
+            "cap": "7211093903",
+            "need": "2",
+            "rankNeed": "2"
+          },
+          "markov12": {
+            "cap": "293505099211",
+            "need": "2",
+            "rankNeed": "2"
+          },
+          "globalRamp12": {
+            "cap": "7211093903",
+            "need": "2",
+            "rankNeed": "2"
+          },
+          "directSchur12": {
+            "cap": "7211093903",
+            "need": "2",
+            "rankNeed": "2"
+          },
+          "singleLocalized12": {
+            "cap": "6150629433",
+            "need": "2",
+            "rankNeed": "2"
+          },
+          "recursiveRamp12": {
+            "cap": "404929",
+            "need": "2",
+            "rankNeed": "2"
+          },
+          "hybrid12": {
+            "cap": "66504",
+            "need": "2",
+            "rankNeed": "2"
+          }
+        }
+      ],
+      "best": {
+        "matched12": "67598",
+        "markov12": "67598",
+        "globalRamp12": "79588",
+        "directSchur12": "67598",
+        "singleLocalized12": "85946",
+        "recursiveRamp12": "85946",
+        "hybrid12": "85946"
+      }
+    },
+    {
+      "U": 8,
+      "Dmax12": "6801519051712",
+      "dmax12": "106273735183",
+      "coherenceBits12": "25198480948288",
+      "perSiteBits12": "393726264817",
+      "hbitsU12": "746324001961",
+      "localMIBitsL12": "253675998039",
+      "extensiveMIBitsL12": "0",
+      "rawExtensive12": "-22566255177215",
+      "localNumberConditionalSpinEntropyBitsL12": "787452529634",
+      "cdf": [
+        {
+          "b": 16,
+          "halfSpinDimension": "131072",
+          "matched12": {
+            "cap": "425094940732",
+            "need": "85475",
+            "rankNeed": "15"
+          },
+          "markov12": {
+            "cap": "425094940732",
+            "need": "85475",
+            "rankNeed": "15"
+          },
+          "globalRamp12": {
+            "cap": "175027709215",
+            "need": "99296",
+            "rankNeed": "16"
+          },
+          "directSchur12": {
+            "cap": "425094940732",
+            "need": "85475",
+            "rankNeed": "15"
+          },
+          "singleLocalized12": {
+            "cap": "119045429881",
+            "need": "101316",
+            "rankNeed": "16"
+          },
+          "recursiveRamp12": {
+            "cap": "119045429881",
+            "need": "101316",
+            "rankNeed": "16"
+          },
+          "hybrid12": {
+            "cap": "119045429881",
+            "need": "101316",
+            "rankNeed": "16"
+          }
+        },
+        {
+          "b": 24,
+          "halfSpinDimension": "512",
+          "matched12": {
+            "cap": "283396627155",
+            "need": "370",
+            "rankNeed": "9"
+          },
+          "markov12": {
+            "cap": "283396627155",
+            "need": "370",
+            "rankNeed": "9"
+          },
+          "globalRamp12": {
+            "cap": "26080804294",
+            "need": "407",
+            "rankNeed": "9"
+          },
+          "directSchur12": {
+            "cap": "283396627155",
+            "need": "370",
+            "rankNeed": "9"
+          },
+          "singleLocalized12": {
+            "cap": "12668527597",
+            "need": "409",
+            "rankNeed": "9"
+          },
+          "recursiveRamp12": {
+            "cap": "865671712",
+            "need": "410",
+            "rankNeed": "9"
+          },
+          "hybrid12": {
+            "cap": "859290198",
+            "need": "410",
+            "rankNeed": "9"
+          }
+        },
+        {
+          "b": 28,
+          "halfSpinDimension": "32",
+          "matched12": {
+            "cap": "242911394704",
+            "need": "24",
+            "rankNeed": "6"
+          },
+          "markov12": {
+            "cap": "242911394704",
+            "need": "24",
+            "rankNeed": "6"
+          },
+          "globalRamp12": {
+            "cap": "13390900906",
+            "need": "26",
+            "rankNeed": "6"
+          },
+          "directSchur12": {
+            "cap": "206216435455",
+            "need": "24",
+            "rankNeed": "6"
+          },
+          "singleLocalized12": {
+            "cap": "5832854617",
+            "need": "26",
+            "rankNeed": "6"
+          },
+          "recursiveRamp12": {
+            "cap": "8898691",
+            "need": "26",
+            "rankNeed": "6"
+          },
+          "hybrid12": {
+            "cap": "5715996",
+            "need": "26",
+            "rankNeed": "6"
+          }
+        },
+        {
+          "b": 32,
+          "halfSpinDimension": "2",
+          "matched12": {
+            "cap": "4678826458",
+            "need": "2",
+            "rankNeed": "2"
+          },
+          "markov12": {
+            "cap": "212547470366",
+            "need": "2",
+            "rankNeed": "2"
+          },
+          "globalRamp12": {
+            "cap": "4678826458",
+            "need": "2",
+            "rankNeed": "2"
+          },
+          "directSchur12": {
+            "cap": "4678826458",
+            "need": "2",
+            "rankNeed": "2"
+          },
+          "singleLocalized12": {
+            "cap": "3023482831",
+            "need": "2",
+            "rankNeed": "2"
+          },
+          "recursiveRamp12": {
+            "cap": "4046",
+            "need": "2",
+            "rankNeed": "2"
+          },
+          "hybrid12": {
+            "cap": "206",
+            "need": "2",
+            "rankNeed": "2"
+          }
+        }
+      ],
+      "best": {
+        "matched12": "85475",
+        "markov12": "85475",
+        "globalRamp12": "99296",
+        "directSchur12": "85475",
+        "singleLocalized12": "101316",
+        "recursiveRamp12": "101316",
+        "hybrid12": "101316"
+      }
+    }
+  ],
+  "three": [
+    {
+      "U": 2,
+      "rows": [
+        {
+          "b": 16,
+          "matched12": "0",
+          "markov12": "0",
+          "globalRamp12": "0",
+          "directSchur12": "0",
+          "singleLocalized12": "0",
+          "recursiveRamp12": "0",
+          "hybrid12": "0"
+        },
+        {
+          "b": 24,
+          "matched12": "320",
+          "markov12": "320",
+          "globalRamp12": "391",
+          "directSchur12": "320",
+          "singleLocalized12": "401",
+          "recursiveRamp12": "401",
+          "hybrid12": "401"
+        },
+        {
+          "b": 28,
+          "matched12": "23",
+          "markov12": "23",
+          "globalRamp12": "27",
+          "directSchur12": "23",
+          "singleLocalized12": "27",
+          "recursiveRamp12": "27",
+          "hybrid12": "27"
+        },
+        {
+          "b": 32,
+          "matched12": "2",
+          "markov12": "2",
+          "globalRamp12": "2",
+          "directSchur12": "2",
+          "singleLocalized12": "2",
+          "recursiveRamp12": "2",
+          "hybrid12": "2"
+        }
+      ],
+      "best": {
+        "matched12": "320",
+        "markov12": "320",
+        "globalRamp12": "391",
+        "directSchur12": "320",
+        "singleLocalized12": "401",
+        "recursiveRamp12": "401",
+        "hybrid12": "401"
+      },
+      "gain5": true
+    },
+    {
+      "U": 4,
+      "rows": [
+        {
+          "b": 16,
+          "matched12": "47140",
+          "markov12": "47140",
+          "globalRamp12": "47140",
+          "directSchur12": "47140",
+          "singleLocalized12": "47140",
+          "recursiveRamp12": "47140",
+          "hybrid12": "47140"
+        },
+        {
+          "b": 24,
+          "matched12": "356",
+          "markov12": "356",
+          "globalRamp12": "426",
+          "directSchur12": "356",
+          "singleLocalized12": "428",
+          "recursiveRamp12": "430",
+          "hybrid12": "430"
+        },
+        {
+          "b": 28,
+          "matched12": "24",
+          "markov12": "24",
+          "globalRamp12": "27",
+          "directSchur12": "24",
+          "singleLocalized12": "28",
+          "recursiveRamp12": "28",
+          "hybrid12": "28"
+        },
+        {
+          "b": 32,
+          "matched12": "2",
+          "markov12": "2",
+          "globalRamp12": "2",
+          "directSchur12": "2",
+          "singleLocalized12": "2",
+          "recursiveRamp12": "2",
+          "hybrid12": "2"
+        }
+      ],
+      "best": {
+        "matched12": "47140",
+        "markov12": "47140",
+        "globalRamp12": "47140",
+        "directSchur12": "47140",
+        "singleLocalized12": "47140",
+        "recursiveRamp12": "47140",
+        "hybrid12": "47140"
+      },
+      "gain5": true
+    },
+    {
+      "U": 6,
+      "rows": [
+        {
+          "b": 16,
+          "matched12": "83466",
+          "markov12": "83466",
+          "globalRamp12": "92459",
+          "directSchur12": "83466",
+          "singleLocalized12": "97228",
+          "recursiveRamp12": "97228",
+          "hybrid12": "97228"
+        },
+        {
+          "b": 24,
+          "matched12": "386",
+          "markov12": "386",
+          "globalRamp12": "432",
+          "directSchur12": "386",
+          "singleLocalized12": "433",
+          "recursiveRamp12": "435",
+          "hybrid12": "435"
+        },
+        {
+          "b": 28,
+          "matched12": "25",
+          "markov12": "25",
+          "globalRamp12": "28",
+          "directSchur12": "25",
+          "singleLocalized12": "28",
+          "recursiveRamp12": "28",
+          "hybrid12": "28"
+        },
+        {
+          "b": 32,
+          "matched12": "2",
+          "markov12": "2",
+          "globalRamp12": "2",
+          "directSchur12": "2",
+          "singleLocalized12": "2",
+          "recursiveRamp12": "2",
+          "hybrid12": "2"
+        }
+      ],
+      "best": {
+        "matched12": "83466",
+        "markov12": "83466",
+        "globalRamp12": "92459",
+        "directSchur12": "83466",
+        "singleLocalized12": "97228",
+        "recursiveRamp12": "97228",
+        "hybrid12": "97228"
+      },
+      "gain5": true
+    },
+    {
+      "U": 8,
+      "rows": [
+        {
+          "b": 16,
+          "matched12": "96874",
+          "markov12": "96874",
+          "globalRamp12": "107240",
+          "directSchur12": "96874",
+          "singleLocalized12": "108755",
+          "recursiveRamp12": "108755",
+          "hybrid12": "108755"
+        },
+        {
+          "b": 24,
+          "matched12": "405",
+          "markov12": "405",
+          "globalRamp12": "434",
+          "directSchur12": "405",
+          "singleLocalized12": "435",
+          "recursiveRamp12": "436",
+          "hybrid12": "436"
+        },
+        {
+          "b": 28,
+          "matched12": "26",
+          "markov12": "26",
+          "globalRamp12": "28",
+          "directSchur12": "26",
+          "singleLocalized12": "28",
+          "recursiveRamp12": "28",
+          "hybrid12": "28"
+        },
+        {
+          "b": 32,
+          "matched12": "2",
+          "markov12": "2",
+          "globalRamp12": "2",
+          "directSchur12": "2",
+          "singleLocalized12": "2",
+          "recursiveRamp12": "2",
+          "hybrid12": "2"
+        }
+      ],
+      "best": {
+        "matched12": "96874",
+        "markov12": "96874",
+        "globalRamp12": "107240",
+        "directSchur12": "96874",
+        "singleLocalized12": "108755",
+        "recursiveRamp12": "108755",
+        "hybrid12": "108755"
+      },
+      "gain5": true
+    }
+  ],
+  "controls": {
+    "wordCount": 70,
+    "rows": [
+      {
+        "axes": "ZX",
+        "nz": 454,
+        "zero": 4446
+      },
+      {
+        "axes": "ZY",
+        "nz": 454,
+        "zero": 4446
+      },
+      {
+        "axes": "XY",
+        "nz": 454,
+        "zero": 4446
+      }
+    ],
+    "singleCounts": {
+      "0": 18,
+      "2": 576,
+      "4": 768
+    },
+    "dimer": {
+      "q": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        -1,
+        0,
+        0,
+        -1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "X": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        -4,
+        0,
+        0,
+        -4,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "entropyExactBits": 2,
+      "sparseSupport": 4
+    },
+    "doubleEmptyProduct": {
+      "k": 0,
+      "entropyBits": 0,
+      "spinSpeciesMI": 0
+    }
+  }
+}

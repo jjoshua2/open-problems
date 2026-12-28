@@ -1,0 +1,370 @@
+{
+  "rows": {
+    "table": {
+      "16": {
+        "N": 16,
+        "L": 4,
+        "bits": 8,
+        "count": 9,
+        "P": 4,
+        "PA": 4,
+        "O": 1,
+        "attractive": 0,
+        "pair": "205",
+        "triple": "218"
+      },
+      "36": {
+        "N": 36,
+        "L": 6,
+        "bits": 18,
+        "count": 8,
+        "P": 4,
+        "PA": 4,
+        "O": 0,
+        "attractive": 0,
+        "pair": "209716",
+        "triple": "222823"
+      },
+      "64": {
+        "N": 64,
+        "L": 8,
+        "bits": 32,
+        "count": 10,
+        "P": 6,
+        "PA": 4,
+        "O": 0,
+        "attractive": 2,
+        "pair": "3435973837",
+        "triple": "3650722202"
+      },
+      "100": {
+        "N": 100,
+        "L": 10,
+        "bits": 50,
+        "count": 8,
+        "P": 4,
+        "PA": 4,
+        "O": 0,
+        "attractive": 0,
+        "pair": "900719925474100",
+        "triple": "957014920816231"
+      },
+      "144": {
+        "N": 144,
+        "L": 12,
+        "bits": 72,
+        "count": 8,
+        "P": 4,
+        "PA": 4,
+        "O": 0,
+        "attractive": 0,
+        "pair": "3777893186295716170957",
+        "triple": "4014011510439198431642"
+      },
+      "196": {
+        "N": 196,
+        "L": 14,
+        "bits": 98,
+        "count": 8,
+        "P": 4,
+        "PA": 4,
+        "O": 0,
+        "attractive": 0,
+        "pair": "253530120045645880299340641076",
+        "triple": "269375752548498747818049431143"
+      },
+      "256": {
+        "N": 256,
+        "L": 16,
+        "bits": 128,
+        "count": 10,
+        "P": 6,
+        "PA": 4,
+        "O": 0,
+        "attractive": 2,
+        "pair": "272225893536750770770699685945414569165",
+        "triple": "289240011882797693943868416317002979738"
+      }
+    },
+    "geometries": {
+      "10PA": {
+        "L": 10,
+        "boundary": "PA",
+        "edges": 200,
+        "negative": 10,
+        "connected": 100
+      },
+      "10P": {
+        "L": 10,
+        "boundary": "P",
+        "edges": 200,
+        "negative": 0,
+        "connected": 100
+      },
+      "12PA": {
+        "L": 12,
+        "boundary": "PA",
+        "edges": 288,
+        "negative": 12,
+        "connected": 144
+      },
+      "12P": {
+        "L": 12,
+        "boundary": "P",
+        "edges": 288,
+        "negative": 0,
+        "connected": 144
+      },
+      "4O": {
+        "L": 4,
+        "boundary": "O",
+        "edges": 24,
+        "negative": 0,
+        "connected": 16
+      },
+      "4PA": {
+        "L": 4,
+        "boundary": "PA",
+        "edges": 32,
+        "negative": 4,
+        "connected": 16
+      },
+      "4P": {
+        "L": 4,
+        "boundary": "P",
+        "edges": 32,
+        "negative": 0,
+        "connected": 16
+      },
+      "14PA": {
+        "L": 14,
+        "boundary": "PA",
+        "edges": 392,
+        "negative": 14,
+        "connected": 196
+      },
+      "14P": {
+        "L": 14,
+        "boundary": "P",
+        "edges": 392,
+        "negative": 0,
+        "connected": 196
+      },
+      "16PA": {
+        "L": 16,
+        "boundary": "PA",
+        "edges": 512,
+        "negative": 16,
+        "connected": 256
+      },
+      "16P": {
+        "L": 16,
+        "boundary": "P",
+        "edges": 512,
+        "negative": 0,
+        "connected": 256
+      },
+      "6PA": {
+        "L": 6,
+        "boundary": "PA",
+        "edges": 72,
+        "negative": 6,
+        "connected": 36
+      },
+      "6P": {
+        "L": 6,
+        "boundary": "P",
+        "edges": 72,
+        "negative": 0,
+        "connected": 36
+      },
+      "8PA": {
+        "L": 8,
+        "boundary": "PA",
+        "edges": 128,
+        "negative": 8,
+        "connected": 64
+      },
+      "8P": {
+        "L": 8,
+        "boundary": "P",
+        "edges": 128,
+        "negative": 0,
+        "connected": 64
+      }
+    },
+    "control": [
+      {
+        "U": 2,
+        "priorPair": 364,
+        "priorTriple": 401,
+        "pairGainFloor": "9439488",
+        "tripleGainFloor": "9104045"
+      },
+      {
+        "U": 4,
+        "priorPair": 19162,
+        "priorTriple": 47140,
+        "pairGainFloor": "179311",
+        "tripleGainFloor": "77444"
+      },
+      {
+        "U": 6,
+        "priorPair": 85946,
+        "priorTriple": 97228,
+        "pairGainFloor": "39978",
+        "tripleGainFloor": "37548"
+      },
+      {
+        "U": 8,
+        "priorPair": 101316,
+        "priorTriple": 108755,
+        "pairGainFloor": "33913",
+        "tripleGainFloor": "33568"
+      }
+    ],
+    "details": [
+      {
+        "key": "10PA",
+        "matching": 50,
+        "wrapX": 10,
+        "wrapY": 10,
+        "etaSignChecks": 200,
+        "degreeMin": 4,
+        "degreeMax": 4
+      },
+      {
+        "key": "10P",
+        "matching": 50,
+        "wrapX": 10,
+        "wrapY": 10,
+        "etaSignChecks": 200,
+        "degreeMin": 4,
+        "degreeMax": 4
+      },
+      {
+        "key": "12PA",
+        "matching": 72,
+        "wrapX": 12,
+        "wrapY": 12,
+        "etaSignChecks": 288,
+        "degreeMin": 4,
+        "degreeMax": 4
+      },
+      {
+        "key": "12P",
+        "matching": 72,
+        "wrapX": 12,
+        "wrapY": 12,
+        "etaSignChecks": 288,
+        "degreeMin": 4,
+        "degreeMax": 4
+      },
+      {
+        "key": "4O",
+        "matching": 8,
+        "wrapX": 0,
+        "wrapY": 0,
+        "etaSignChecks": 24,
+        "degreeMin": 2,
+        "degreeMax": 4
+      },
+      {
+        "key": "4PA",
+        "matching": 8,
+        "wrapX": 4,
+        "wrapY": 4,
+        "etaSignChecks": 32,
+        "degreeMin": 4,
+        "degreeMax": 4
+      },
+      {
+        "key": "4P",
+        "matching": 8,
+        "wrapX": 4,
+        "wrapY": 4,
+        "etaSignChecks": 32,
+        "degreeMin": 4,
+        "degreeMax": 4
+      },
+      {
+        "key": "14PA",
+        "matching": 98,
+        "wrapX": 14,
+        "wrapY": 14,
+        "etaSignChecks": 392,
+        "degreeMin": 4,
+        "degreeMax": 4
+      },
+      {
+        "key": "14P",
+        "matching": 98,
+        "wrapX": 14,
+        "wrapY": 14,
+        "etaSignChecks": 392,
+        "degreeMin": 4,
+        "degreeMax": 4
+      },
+      {
+        "key": "16PA",
+        "matching": 128,
+        "wrapX": 16,
+        "wrapY": 16,
+        "etaSignChecks": 512,
+        "degreeMin": 4,
+        "degreeMax": 4
+      },
+      {
+        "key": "16P",
+        "matching": 128,
+        "wrapX": 16,
+        "wrapY": 16,
+        "etaSignChecks": 512,
+        "degreeMin": 4,
+        "degreeMax": 4
+      },
+      {
+        "key": "6PA",
+        "matching": 18,
+        "wrapX": 6,
+        "wrapY": 6,
+        "etaSignChecks": 72,
+        "degreeMin": 4,
+        "degreeMax": 4
+      },
+      {
+        "key": "6P",
+        "matching": 18,
+        "wrapX": 6,
+        "wrapY": 6,
+        "etaSignChecks": 72,
+        "degreeMin": 4,
+        "degreeMax": 4
+      },
+      {
+        "key": "8PA",
+        "matching": 32,
+        "wrapX": 8,
+        "wrapY": 8,
+        "etaSignChecks": 128,
+        "degreeMin": 4,
+        "degreeMax": 4
+      },
+      {
+        "key": "8P",
+        "matching": 32,
+        "wrapX": 8,
+        "wrapY": 8,
+        "etaSignChecks": 128,
+        "degreeMin": 4,
+        "degreeMax": 4
+      }
+    ]
+  },
+  "toy": {
+    "V": 4,
+    "entries": 12288,
+    "cross": 184320,
+    "ladders": 4096
+  }
+}
