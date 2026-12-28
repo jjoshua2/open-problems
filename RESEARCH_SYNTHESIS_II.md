@@ -873,3 +873,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Symmetry-leakage-aware Temple inequality with polynomial sector penalty
 
 [SC14 independent PASS](research/certified-SC14-rs05-rs06-rs07-leakage-Temple/independent/README.md): use stronger P0-only second pole, penalize potentially negative spectral polynomial contribution outside momentum sector by certified leakage ℓ times (Qc−E0)^2/4, then exact bounded monotone quadratic inversion. Restores ordinary central Temple when ℓ=0; if leakage insufficient or global sharper use global bound. Actual .7 rank2 also stronger. No confusion of true physical variance with reported SE, no inference of exact nominal means; matched higher leakage/SJB nonwins retained.
+
+## Charge-conditioned spin MUB converts symmetry and doublon tail into site-basis support floor
+
+[Hubbard P64 independent PASS](research/certified-Hubbard-P64-site-Fock-support-coherence/independent/README.md): conditional spin singlet gives mutually unbiased basis entropy, two and three projection Gram controlling exact site-Fock support at target fidelity, with inherited doublon tails. Distinguish site-basis sparsity from general orbital/NN complexity; local MI does not sum to extensive species entropy. Postscreen3-axis improvement labeled separately, recursive-specific nonwin preserved.

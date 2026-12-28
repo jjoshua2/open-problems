@@ -1,0 +1,134 @@
+{
+  "sources": [
+    {
+      "U": 2,
+      "ref": "main",
+      "path": "data/Hubbard/square_64_P_32_2.json",
+      "sha": "2ad7e12065d22726406f60c03421f5bb001bdfa7",
+      "params": {
+        "Nf": 32,
+        "U": 2
+      },
+      "n_sites": 64,
+      "boundary": "P",
+      "instance_id": "Hubbard/square_64_P_32_2"
+    },
+    {
+      "U": 2,
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "path": "data/Hubbard/square_64_P_32_2.json",
+      "sha": "2ad7e12065d22726406f60c03421f5bb001bdfa7",
+      "params": {
+        "Nf": 32,
+        "U": 2
+      },
+      "n_sites": 64,
+      "boundary": "P",
+      "instance_id": "Hubbard/square_64_P_32_2"
+    },
+    {
+      "U": 4,
+      "ref": "main",
+      "path": "data/Hubbard/square_64_P_32_4.json",
+      "sha": "ba732030c11466e4fdac93b7e656d7187cdde228",
+      "params": {
+        "Nf": 32,
+        "U": 4
+      },
+      "n_sites": 64,
+      "boundary": "P",
+      "instance_id": "Hubbard/square_64_P_32_4"
+    },
+    {
+      "U": 4,
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "path": "data/Hubbard/square_64_P_32_4.json",
+      "sha": "ba732030c11466e4fdac93b7e656d7187cdde228",
+      "params": {
+        "Nf": 32,
+        "U": 4
+      },
+      "n_sites": 64,
+      "boundary": "P",
+      "instance_id": "Hubbard/square_64_P_32_4"
+    },
+    {
+      "U": 6,
+      "ref": "main",
+      "path": "data/Hubbard/square_64_P_32_6.json",
+      "sha": "aeb7435c369deeaeb013d1c3b23d14f4bc40de6d",
+      "params": {
+        "Nf": 32,
+        "U": 6
+      },
+      "n_sites": 64,
+      "boundary": "P",
+      "instance_id": "Hubbard/square_64_P_32_6"
+    },
+    {
+      "U": 6,
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "path": "data/Hubbard/square_64_P_32_6.json",
+      "sha": "aeb7435c369deeaeb013d1c3b23d14f4bc40de6d",
+      "params": {
+        "Nf": 32,
+        "U": 6
+      },
+      "n_sites": 64,
+      "boundary": "P",
+      "instance_id": "Hubbard/square_64_P_32_6"
+    },
+    {
+      "U": 8,
+      "ref": "main",
+      "path": "data/Hubbard/square_64_P_32_8.json",
+      "sha": "425c403f9a7c1cfe184165b65de4efe920916ccd",
+      "params": {
+        "Nf": 32,
+        "U": 8
+      },
+      "n_sites": 64,
+      "boundary": "P",
+      "instance_id": "Hubbard/square_64_P_32_8"
+    },
+    {
+      "U": 8,
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "path": "data/Hubbard/square_64_P_32_8.json",
+      "sha": "425c403f9a7c1cfe184165b65de4efe920916ccd",
+      "params": {
+        "Nf": 32,
+        "U": 8
+      },
+      "n_sites": 64,
+      "boundary": "P",
+      "instance_id": "Hubbard/square_64_P_32_8"
+    }
+  ],
+  "anchorMatch": [
+    {
+      "U": 2,
+      "sha": "2ad7e12065d22726406f60c03421f5bb001bdfa7",
+      "spin": true,
+      "tail": true
+    },
+    {
+      "U": 4,
+      "sha": "ba732030c11466e4fdac93b7e656d7187cdde228",
+      "spin": true,
+      "tail": true
+    },
+    {
+      "U": 6,
+      "sha": "aeb7435c369deeaeb013d1c3b23d14f4bc40de6d",
+      "spin": true,
+      "tail": true
+    },
+    {
+      "U": 8,
+      "sha": "425c403f9a7c1cfe184165b65de4efe920916ccd",
+      "spin": true,
+      "tail": true
+    }
+  ]
+}

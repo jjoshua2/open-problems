@@ -1,0 +1,67 @@
+{
+  "scope": "POSTSCREEN addendum after two-axis outcomes",
+  "preregPrimary": "25de65db61da7835a643a656c77b52ff9efa1b09",
+  "primary": [
+    {
+      "U": 2,
+      "best": {
+        "matched12": "256",
+        "markov12": "256",
+        "globalRamp12": "351",
+        "directSchur12": "256",
+        "singleLocalized12": "364",
+        "recursiveRamp12": "364",
+        "hybrid12": "364"
+      },
+      "coherenceBits12": "17566970734288",
+      "localMIBitsL12": "6929832154",
+      "extensiveMIBitsL12": "0"
+    },
+    {
+      "U": 4,
+      "best": {
+        "matched12": "19162",
+        "markov12": "19162",
+        "globalRamp12": "19162",
+        "directSchur12": "19162",
+        "singleLocalized12": "19162",
+        "recursiveRamp12": "19162",
+        "hybrid12": "19162"
+      },
+      "coherenceBits12": "19747907575056",
+      "localMIBitsL12": "39950748608",
+      "extensiveMIBitsL12": "0"
+    },
+    {
+      "U": 6,
+      "best": {
+        "matched12": "67598",
+        "markov12": "67598",
+        "globalRamp12": "79588",
+        "directSchur12": "67598",
+        "singleLocalized12": "85946",
+        "recursiveRamp12": "85946",
+        "hybrid12": "85946"
+      },
+      "coherenceBits12": "22607836825264",
+      "localMIBitsL12": "126793925087",
+      "extensiveMIBitsL12": "0"
+    },
+    {
+      "U": 8,
+      "best": {
+        "matched12": "85475",
+        "markov12": "85475",
+        "globalRamp12": "99296",
+        "directSchur12": "85475",
+        "singleLocalized12": "101316",
+        "recursiveRamp12": "101316",
+        "hybrid12": "101316"
+      },
+      "coherenceBits12": "25198480948288",
+      "localMIBitsL12": "253675998039",
+      "extensiveMIBitsL12": "0"
+    }
+  ],
+  "newVariant": "Use exactly Z,X,Y axes, mutually unbiased on each singly occupied charge pattern, three-projection block row Gram inequality, same thresholds and same 90% fidelity. Target >=5% greater integer lower support than strongest two-axis for U8, report each nonwin and strongest matched tail. No additional energy/source/optimization."
+}

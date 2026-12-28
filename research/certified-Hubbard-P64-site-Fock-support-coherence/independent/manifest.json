@@ -1,0 +1,26 @@
+{
+  "files": {
+    "author-manifest.json": "707eee040e427f1cc8533eb8199dbf4398d383ac",
+    "rows.json": "9c5dca4ea727c4d705c27f953906c0b35c7d4095",
+    "prereg-primary.txt": "25de65db61da7835a643a656c77b52ff9efa1b09",
+    "prereg-three-postscreen.json": "2b4e1d081c5d64d2115ad8f6ee2d7d8c5f37649f",
+    "prior-singlet-author.json": "fcefd2e605a3c3897a0a4785375eaab70ca57070",
+    "prior-singlet-peer.json": "8207dc61b7ca773b7311d3fa38b36da7df733699",
+    "prior-singlet-sources.json": "a8f14382494d5ad073a02391821d3e135bf7b827",
+    "prior-tail-author.json": "8b85b9af8c63637237ae41b1efca1890447d3fa5",
+    "prior-tail-peer.json": "a663a7f0bce745b637bb05e7a5453ce388e56e58",
+    "prior-tail-sources.json": "28423d29bfdd3af94ae20b011af2c03d48cc503c",
+    "prior-tail-peer-checker.js": "dbffa6e7f582e8dcfb99ddca294071f3439972df",
+    "prior-tail-peer-results.json": "dbb67eaa5cd93158923ae9350ab491c38e60e26a",
+    "source-U2.json": "2ad7e12065d22726406f60c03421f5bb001bdfa7",
+    "source-U4.json": "ba732030c11466e4fdac93b7e656d7187cdde228",
+    "source-U6.json": "aeb7435c369deeaeb013d1c3b23d14f4bc40de6d",
+    "source-U8.json": "425c403f9a7c1cfe184165b65de4efe920916ccd",
+    "source-receipts.json": "deaf912b5c6797620929206c87b41c565264e20b",
+    "peer-rows.json": "252d6d695b536cc4ec6f96c42ba33a424c1c175f",
+    "peer.js": "5e25d7c6e67317a83bb140493e5d307995d04bb8",
+    "README.md": "1d79f50d86f5bffefb7e9d756f692802629bf6f5"
+  },
+  "author": "707eee040e427f1cc8533eb8199dbf4398d383ac",
+  "status": "independent FULL PASS"
+}
