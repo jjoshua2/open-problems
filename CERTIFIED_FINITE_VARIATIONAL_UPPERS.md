@@ -2181,3 +2181,12 @@ This qualifies the existing feasible upper, not a new state or material improvem
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | QDot2D/harmonic_4_O_3_1_w0.28 | 3.714488556990680 effective Ha | 3.714488556990680 | Exact restricted minimum enclosure and feasible wavefunction upper |
+
+
+## Actual H4 rectangle inward bond polarization versus radial-only control (December 28)
+
+Actual Molecule/H4-g83eb24_q0_s0_none rectangular four proton coordinates (0,0,0),(2.188,0,0),(0,2.4,0),(2.188,2.4,0) bohr, full all-electron 2+2 continuum, fixed nuclear repulsion counted once. One prelocked rank-expansion proposal retains eight prior orbitals and adds four α=.5 primitives shifted inward by1/4 or the matched unshifted radial control, both full exact projected rank1116, identical fixed500 proposal iterations. New strict U−2.082996598751 Ha vs prior−2.072415571948, gain .010581026803 and nominal VMC deficit closure18.5943821% <25% primary NONWIN. Control U−2.074186415509, strict shifted advantage≥.008810183241 Ha>.001 PASS. Published VMC−2.12932±.00001 and projected LR-DMC−2.1307±.0001 remain stronger (nominal deficits .046323401249/.047703401249), no record. Independent45-digit exact primitive Gaussian and alternate Boys/polynomial/CAR order, 20 primitives/210 pairs/22155 pair-pair ERI and all12816 one-body/430560 two-body support transfers, positive norms and recovery of all1116 integer coefficients identically after500 iterations both arms. Exact full continuum feasible upper; old anchor verified pinned but old integral archive not independently re-run in this peer; no restricted min, full-ground L, total spin identity, phase, binding or accepted result. [Independent FULL PASS with primary NONWIN](research/certified-H4-rectangle-inward-bond-polarization-matched/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Molecule/H4-g83eb24_q0_s0_none | −2.082996598751 Ha | −2.082996598751 | Exact full-continuum fixed polarized orbital CI variational upper |

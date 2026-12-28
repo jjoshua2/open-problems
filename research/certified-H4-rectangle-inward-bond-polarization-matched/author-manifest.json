@@ -1,0 +1,33 @@
+{
+  "kind": "detached author exact candidate / independent review pending",
+  "prelock": "05a1840bf991e4e5134dd7b2c24c75ab7ed53cf2",
+  "priorWitness": "091d468159a046174770d7a87da63e7bb608d9e2",
+  "sourcePin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "files": [
+    {
+      "name": "verify.js",
+      "sha": "7bf9f5cc26090e83230cc133f0b871c5e3f69fe5",
+      "chars": 6914
+    },
+    {
+      "name": "old-witness.json",
+      "sha": "70ed87224f91c81e1111800261a0305f6fff9fb2",
+      "chars": 4819
+    },
+    {
+      "name": "rows.json",
+      "sha": "a298af64ea812d1b072c32ee9148ed49f3f9f843",
+      "chars": 76604
+    },
+    {
+      "name": "official-source.json",
+      "sha": "4637731f85cd0c8b4bcbb5369fe0d3826f809a53",
+      "chars": 10028
+    },
+    {
+      "name": "README.md",
+      "sha": "01c8eb7df8457f4b0d0c234769432bb95130cd0e",
+      "chars": 5611
+    }
+  ]
+}
