@@ -1,0 +1,23 @@
+{
+  "files": {
+    "prereg-primary.txt": "091f240f7b107689a2a36997b9790c13a4fc20b5",
+    "prereg-postscreen.json": "6a2ae29354614f7227367efd7cd8f171301e5ad2",
+    "prior-ground-author.json": "1775bd82989e90b16c70f3c26497c73d4aadea23",
+    "prior-ground-peer.md": "8ed973d508ca891f31ffc8e436860be53db471e0",
+    "prior-q.json": "f41ef04d43cc756aab2fca495b165e42af396b40",
+    "prior-H-graph.js": "ecc515755bf3bbe91f66bddbef73d9b49dd7a22a",
+    "prior-certificate.json": "c6e92712bc324eabf91a29d0c6f0843f3679d343",
+    "prior-Temple.json": "5ad073a5cb475980c32303c500597f06f33f1b55",
+    "prior-response-author.json": "9986dca923464cd8bbf0abd8cee4430eeda80911",
+    "prior-response-peer.md": "90cb732427a4195d0a92bb1f77d0d5c7bc20614f",
+    "prior-response-rows.json": "dd9b1082d08c40db5c10c945dda18cc9bea84ae6",
+    "source.json": "d43c4917b733caa9803f026733c8a85cb911d4e2",
+    "raw-gram.json": "a1e6f3b26b5b1227b546cfb4e052fd22b933fbe7",
+    "alpha.json": "c75a9e0cb7a69f92de08e60960ff519f958bcdd8",
+    "source-check.json": "5010197925193e8496c3541d2d1b30a991f53cf6",
+    "verify.js": "0f5b09d4a69c67f918aaf6fef8e030b75659145d",
+    "rows.json": "d81ba191eed0a02fa92f68d7d6cce65d14b9dacf",
+    "README.md": "cdb43b674e74ca06cb870d65752d23d322a93e92"
+  },
+  "scope": "author exact full natural pair RDM + post-screen orbital gates; primary enhancement genuine NONWIN; independent peer pending"
+}

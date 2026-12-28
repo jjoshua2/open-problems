@@ -1,0 +1,17 @@
+{
+  "README.md": "532f5bd9e8309436052fac44ec11837895e78443",
+  "preregister.md": "2cc68293dd7af00400db7d352c7970d85b0aec30",
+  "verify.js": "ecc515755bf3bbe91f66bddbef73d9b49dd7a22a",
+  "q.json": "f41ef04d43cc756aab2fca495b165e42af396b40",
+  "moments.json": "b8f6c2ea4d6c524ee9494067afb19176ef959c3d",
+  "tree.json": "cb6ab7185ab745ecb657aa665af16640cf3c0c49",
+  "certificate.json": "c6e92712bc324eabf91a29d0c6f0843f3679d343",
+  "temple.json": "5ad073a5cb475980c32303c500597f06f33f1b55",
+  "symmetry-dimer.json": "f10d3778808a95b0eeb4f300f4eaf4d52faf1cda",
+  "prior/M2-ground-spin-cap.json": "c657c9734442be060b72fc2be8498fa8dd7dba9a",
+  "prior/high-spin.json": "59d48c2bb1f5544e9a4bf42eb5113161a03e3b2a",
+  "prior/eta3.json": "c0fb01e4be2d25426e4b32acd384060eadca082f",
+  "prior/lower.csv": "054a225f947c7b83b6dc70c707ac6344a0d75cf0",
+  "prior/upper.md": "1123b71f07cf636b6e34fa80e98b224b83b77a30",
+  "source.json": "d43c4917b733caa9803f026733c8a85cb911d4e2"
+}

@@ -1,0 +1,28 @@
+{
+  "prior": "091f240f7b107689a2a36997b9790c13a4fc20b5",
+  "gram": "a1e6f3b26b5b1227b546cfb4e052fd22b933fbe7",
+  "scope": "POSTSCREEN exact gate; original enhancement≥1.1 predicted NONWIN, preserve. Test actual largest <.95, unique singlet K0 split ≥.02, onsite-only max<.20 and exact ηπ dark. Exact leading eigenvector site separation weights with fixed 1e12 rounded K0 singlet displacement vector from numeric top. Preregister onsite≤.25, nearest-neighbor (two directions) weight≥.70, no refit. Verify pair eigenvector residual with full physical Γ norm perturbation and second pole bound. No actual pairing/SC phase extrapolation.",
+  "numericTop": [
+    0.9322068166646342,
+    0.9058976945929236,
+    0.9058976945929232,
+    0.8701036843968359
+  ],
+  "numericTriplet": [
+    0.8270681635682743,
+    0.8270681635682735,
+    0.8122871563516948
+  ],
+  "numericOnsite": [
+    0.1876171366420706,
+    0.1725335465241253,
+    0.17253354652412528
+  ],
+  "t": 1.0000000000000153,
+  "spinSwap": 1.000000000000015,
+  "qSymmetry": [
+    9100,
+    0,
+    8180
+  ]
+}
