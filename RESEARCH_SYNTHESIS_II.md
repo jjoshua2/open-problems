@@ -705,3 +705,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Nonzero optical spectral measure can still have a rigorously dark interval
 
 [Independent FULL PASS](research/certified-Holstein-P6-strong-current-dark-window/independent/README.md): full oscillator reflection-odd sector gap and momentum/uniform-mode selection exclude low current spectral support while strict positivity proves Jg nonzero. Exact odd Rayleigh upper does not identify active line; preserve that distinction and original proposal-method deviation, independently reproduced with fixed prereg Lanczos. No Drude inference or bulk transport.
+
+## Tight radial enrichment rescues fixed-dictionary material nonwin
+
+[Independent FULL PASS](research/certified-Na-tight-radial-matched-repair/independent/README.md): after fixed-dictionary core-hole gain only .0012265Ha and matched advantage .0005716, transferring one tight radial from Mg at Z ratio gives .0913261 gain and beats diffuse control by .0357496 with identical determinant support. Both embedded old-model receipts identical, so the radial dictionary extension is isolated from changing original integrals or support selection. Nominal comparator still stronger; not universal optimality or actual core occupation.

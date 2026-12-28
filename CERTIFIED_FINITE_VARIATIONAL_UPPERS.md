@@ -1605,3 +1605,11 @@ Same14 spatial radial orbitals, prior3677 words, equal3044 complete single-core/
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/Na_q0_s1_none | −161.796138892896 Ha | −161.796138892896 | Exact frozen-radial single-core-hole projected CI |
+
+## Actual neutral all-electron Na matched tight-radial repair after core-only nonwin (December 27)
+
+Separate fixed donor exponent Mg3.60→Na3.30 vs diffuse Mg1.20→Na1.10, one added orthogonal s radial; identical 6899 support with old6721+178 complete groups, pure S1/2 projected, no extra core selection. Independent 75-digit alternate Gram/CAR 2×297496 visits, both old embedded receipts byte-identical to preceding independent14-dictionary core receipt. Tight U−161.887465037213, true gain [.091326144316,.091326144318] over new exact core-only, diffuse U−161.851715454389 gain [.055576561492,.055576561494], tight advantage [.035749582823,.035749582825] same support. Both primary .05 and matched .02 pass, nominal LAVA deficit .367624962787 and 2σ miss .367444962787. Preserve core-only material nonwins; no actual core occupancy/ground spin/optimal radial basis or new lower. [Independent FULL PASS](research/certified-Na-tight-radial-matched-repair/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/Na_q0_s1_none | −161.887465037213 Ha | −161.887465037213 | Exact matched tight radial core+valence projected CI |

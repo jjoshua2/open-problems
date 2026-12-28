@@ -1,0 +1,27 @@
+{
+  "files": {
+    "model.js": "e5bbe88c045a305bb5465c202d2a759cc5273a17",
+    "census.js": "d1d25de261d75a78e1646bfbe3cd3af238738040",
+    "support.json": "42121fd0f7a0f0caeba2c77095a4146c81a3da6f",
+    "embedded.json": "4eb1f7002e7f6892300364b89c5e57ee1b0e8c51",
+    "README.md": "87d21f9160facd3ac7a25624b09d6b539a9d453e",
+    "exact-CI.js": "1a7c06a8283f4db8fd286b80e04c96cb6c61a9a0",
+    "proposal.js": "97fe2606c779a0eb8aecf36d85615b9e7c7771ca",
+    "spin.js": "581dcef663c8790fa5c86ddfc736ff5415a1bc57",
+    "runner.js": "392af4784d927b4ec8b2275bda9c0344df8b5c7f",
+    "tight330.json": "f780ee56560326a194346cc59d6e85b459fe9d0c",
+    "control110.json": "94d607b1fe44f564ec7203088d201d5c288ebf4a",
+    "tight330-rows.json": "2b9a04ba70a0b9973f47848243e41760fb5d2e55",
+    "control110-rows.json": "f903ec73ac0c6857f2d4b3ab3cf9cf1afd18d526",
+    "embedded330-rows.json": "0d31e78af0769da680150c307f0b0d176bbe0083",
+    "embedded110-rows.json": "0d31e78af0769da680150c307f0b0d176bbe0083"
+  },
+  "prior": {
+    "coreAuthor": "b99227ea01e224ddabda7e1005fc9de2071b3c68",
+    "coreInput": "58729d82194beb6f1672f2badc014ffbf737438f",
+    "coreRows": "0d31e78af0769da680150c307f0b0d176bbe0083",
+    "MgDonor": "f90b8bcf710f226706ea2955247caaebd7967b8c",
+    "MgPeer": "bee8e288deb2c207d6b993206bc546b4cdb3a28a",
+    "source": "2d92aa4ab95fe5eb2d23bc9de308352e95afd932"
+  }
+}

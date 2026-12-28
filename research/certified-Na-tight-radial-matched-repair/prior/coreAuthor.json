@@ -1,0 +1,23 @@
+{
+  "files": {
+    "selection.js": "b58e67ce7ade5fe987776cda35b9f11242c39338",
+    "proposal.js": "97fe2606c779a0eb8aecf36d85615b9e7c7771ca",
+    "selection.json": "a511f64188386b2bd9731783c4a6a90f0eedf7f8",
+    "model.js": "6d3f64836f486c312b365f0eb19ed66268acf06d",
+    "spin.js": "581dcef663c8790fa5c86ddfc736ff5415a1bc57",
+    "exact-CI.js": "1a7c06a8283f4db8fd286b80e04c96cb6c61a9a0",
+    "runner.js": "9b3f0bd2883e3ab10bd034e95c9ee9c20ff2a3e5",
+    "README.md": "354b78fab2a5d831a92fdfbc09abdbc535955342",
+    "official-source.json": "2d92aa4ab95fe5eb2d23bc9de308352e95afd932",
+    "priorProjected.json": "38b1f7e28b607d311096074c7ccc5ae6dd939d5b",
+    "core-projected.json": "58729d82194beb6f1672f2badc014ffbf737438f",
+    "valence-projected.json": "4a2b93f66918c3a9e84cfc605d9d966181d28abc",
+    "anchor-rows.json": "413dc01eda428d14d39644d59c423f2281062161",
+    "core-rows.json": "0d31e78af0769da680150c307f0b0d176bbe0083",
+    "valence-rows.json": "5c78dc63c51d7f8d8aba88541e1c40f9ee9a125b"
+  },
+  "prior": {
+    "author": "feed440e59f2100988bef7939bcefe5e4e972997",
+    "model": "6d3f64836f486c312b365f0eb19ed66268acf06d"
+  }
+}
