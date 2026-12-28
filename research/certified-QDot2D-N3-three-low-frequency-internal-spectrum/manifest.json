@@ -1,0 +1,14 @@
+{
+  "kind": "Actual N3 low-frequency internal first and partial quartet identity",
+  "prereg": "153b014e3dabe1f90c3d1fad6989a95245b20bff",
+  "priorHighAuthor": "8a544ccc9db4ae7bc7aa896f9a72d3ccf70a412a",
+  "priorAngularAuthor": "2a807080a74269d9a0f77b25c1ae398ef73f2749",
+  "priorAngularPeer": "df9164573afcef20b9e548c413e4e68b91320dc5",
+  "priorU": "e6014ef3fedf58f00900b26df329612c34e260ea",
+  "priorL": "ff7ff8bf38d61c1f438acb3c682b3b90735afb73",
+  "checker.js": "b583aa32c263f1f8177b592c15a701704f60757c",
+  "inputs.json": "fb443dfe96ce5847c3c0c14d06edef992efacc00",
+  "rows.json": "e555ad104e2aaaf6fbf83f04dc70f8523e2180f3",
+  "source.json": "1da3c04c0bdf3ed31fb19975fa43366a296821fb",
+  "README.md": "11da0878babd24d37c8ce5c1aa076f01ad08edfc"
+}

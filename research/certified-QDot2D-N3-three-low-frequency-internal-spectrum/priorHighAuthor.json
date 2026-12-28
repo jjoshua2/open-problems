@@ -1,0 +1,13 @@
+{
+  "kind": "N3 three actual frequencies internal first excitation and ground multiplicity",
+  "prereg": "99d38736f5b2125f7787125f1aa2fb982a7061ce",
+  "priorAuthor": "2a807080a74269d9a0f77b25c1ae398ef73f2749",
+  "priorPeer": "df9164573afcef20b9e548c413e4e68b91320dc5",
+  "priorU": "b0b697bd20dc1ec9e1a1f1a6884e287e038828dc",
+  "priorL": "ff7ff8bf38d61c1f438acb3c682b3b90735afb73",
+  "priorIntegrals": "c5bfd6910c02576d5e31918b3af46890091e14a2",
+  "checker.js": "a0bbd89f7eb12ca1bfc456d75773d6de73e76735",
+  "rows.json": "c49786bb148df6aa64d911084bd92929ab8ccac1",
+  "source.json": "8e73cc69ed559fcb6e194544aaaa243512b876c8",
+  "README.md": "e8beffff15446d224e384d9be15ef5297e402e49"
+}
