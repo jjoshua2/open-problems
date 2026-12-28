@@ -1,0 +1,32 @@
+{
+  "scope": "author actual heldout full-domain rank4 material and finite ED proximity pass",
+  "files": {
+    "setup.js": "e009c274716bc362ee9f5ddd2302c531f0948f79",
+    "moments.js": "566aca05c814a318c23127ebae763d0a6624a417",
+    "cubic-image.js": "20482e7e3618ff8ee30d8ad7823c5292deef5c13",
+    "cubic-moments.js": "d2447c922785da131f2f1a36a2afd8fe386f919a",
+    "fit.js": "2299a0cd0f9d66f2f40c2e8147edf43c101fb07c",
+    "control.js": "734b53c39337e2c423ddf335c26ceeadb00246b3",
+    "control-fit.js": "f75bb4b9a36257ff8bf9149721055fc0e730cb68",
+    "predict.js": "0f2bd3c27f51dc350f191919d3bf2db0d15b0717",
+    "base.json": "a4bcf8184acffeecdddf9008e50d999814c501a9",
+    "moments.json": "68b21aac1b0ad0df7531ac2d60d3d15232f19bfc",
+    "moment5.json": "be821bf7b92d6cd699ae3a506948decbafbd97af",
+    "moment67.json": "3c16ec49bd5a294ab07a93f9bc7984d2c74f9a27",
+    "cross56.json": "e4719a2f01fe59d84a98b4d54b5fb0bf6011e446",
+    "identities.json": "4c1929f0758f26f3a84946b2f766d4509cfaa232",
+    "intervals.json": "da06507c1ecfb0e3acba8cdf7f7009a068cdc38e",
+    "ritz.json": "71bb73d1596ec9ba7ac758d8446c05da4c9851e6",
+    "control.json": "976288e2386ab487a54614881c2adc527c2fd2d1",
+    "control-moments.json": "64fbda5fd9516f9aad37b91233c7ac14d06a6ff0",
+    "control-ritz.json": "18ed4f87596759fa9f2bb240ab66766eddf7b6fd",
+    "predict.json": "efa952d230c4fc8db0544e22e68bcb8d2813282b",
+    "source.json": "29de6c2c51b2d3354888b952e6e3f63422f5582a",
+    "README.md": "7554dabb297d617026ec0990c21965a4112c3e21",
+    "prereg.md": "edbabdccbb186c117779413e4a56bb5337c914ad",
+    "evaluate.js": "82a3738dd107ca642735587b8b8e2cd2bd2f2880"
+  },
+  "priorRawPeer": "54177a42ca5cb61d97639e1bf1eb5148ea5ff892",
+  "priorKrylov": "7700f6efae4be09806262b112769f2be08d87c7d",
+  "activeUpper": "03031a1ac31c7e19f8185ebb2b06b2fb9a68831c"
+}

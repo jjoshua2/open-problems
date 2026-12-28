@@ -1750,3 +1750,11 @@ Actual one spinless electron periodic30, t1 ω.5 literal g1.40712472795, fixed i
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Holstein/chain_30_P_f1_w0.5_g1.40712 | −4.238159692998 t | −4.238159692998 | Full-domain rank3 Hψ/H²ψ Krylov strict heldout |
+
+## Actual P30 g1.14891 full-domain rank-four Krylov heldout (December 28)
+
+Actual one spinless electron periodic30, t=1 ω=.5 literal g1.14891252931, frozen 200-profile raw prior U−3.146940181179. Full oscillator images 200/400/606/812 and independent actual fourth image; exact M0..7, 2,993,495 alternate pairs, 4797 grouped fields, all8 moments/6 endpoints at120 digits, exact positive Gram ranks, all3096 fixed raw-pool residual candidate scores and strict top3 independently verified. Rank2 U−3.150546962397 gain≥.003606781217, finite ED deficit .00124739317 misses .001 target; rank3 U−3.151359454984 deficit .000434900581, rank4 U−3.151570636041 gain≥.004630454861, printed finite ED−3.151794355565601 deficit≤.000223719524601. Rank3/4 both material and proximity gates PASS; rank4 beats nominal MLP point −3.15082751 by .000743126041 (no quoted σ). Matched raw equal-rank4 gain only .000010369935, Krylov advantage≥.004620084925, matched material/proximity nonwins. Predictor v²/m3 .003609705531536868 vs certified rank2 gain .0036067812172069715, ≈.081% relative difference; predictor of 2D Ritz gain only, not actual ground gap. No true ground lower, printed ED beat, MC uncertainty or official record. [Independent FULL PASS](research/certified-Holstein-P30-g1.14891-full-Krylov-rank4-heldout/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Holstein/chain_30_P_f1_w0.5_g1.14891 | −3.151570636041 t | −3.151570636041 | Exact full-domain rank4 oscillator Krylov heldout |
