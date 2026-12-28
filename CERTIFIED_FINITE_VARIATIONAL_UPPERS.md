@@ -1758,3 +1758,11 @@ Actual one spinless electron periodic30, t=1 ω=.5 literal g1.14891252931, froze
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Holstein/chain_30_P_f1_w0.5_g1.14891 | −3.151570636041 t | −3.151570636041 | Exact full-domain rank4 oscillator Krylov heldout |
+
+## Actual P30 g1.62481 full-domain rank-four Krylov heldout (December 28)
+
+Periodic30 one-electron ω=.5 g1.62480768093 t1, original frozen117 q prior U−5.480847075424. Full images 117→189→261→333, independently alternate generic DR action/direct ket jets all405450 pairs,20×54 arrays, M0..7 redundant exact identities, 90-digit exponential/positive denominator checks; all521 matched raw scores and strict top3, all10 control matrix rows. Rank2/3/4 U−5.480882526958/−5.480887579476/−5.480889843574, respective gain≥35.451533/40.504051/42.768149µt all 30µ material PASS. Printed finite ED−5.480892525454985 deficits9.998497/4.945979/2.681881µt; rank2 misses5µ target, rank3/4 pass. Equal-rank raw4 U−5.480847787770 gain only .712345µt, exact rank4 advantage≥42.055803µt. No true ground lower, printed ED beat, MC σ, or official record. [Independent FULL PASS](research/certified-Holstein-P30-g1.62481-full-Krylov-rank4-heldout/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Holstein/chain_30_P_f1_w0.5_g1.62481 | −5.480889843574 t | −5.480889843574 | Full-domain rank4 oscillator Krylov strict heldout |

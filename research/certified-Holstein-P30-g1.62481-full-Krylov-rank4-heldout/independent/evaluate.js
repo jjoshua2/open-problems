@@ -1,0 +1,18 @@
+function evaluate624(P,rows,cr,cin,fit,cfit,ref,scoreRef){
+const G=162480768093n,D=32n*10n**22n,S=10n**90n,T=10n**12n,sh=D*5481n/1000n,fl=(a,b)=>a>=0n?a/b:-((-a+b-1n)/b),ce=(a,b)=>-fl(-a,b),E=new Map,min=a=>a.reduce((x,y)=>x<y?x:y),max=a=>a.reduce((x,y)=>x>y?x:y);
+function exp(d){if(E.has(d))return E.get(d);let n=G*G*BigInt(d),h=0n,k=1n;while(8n*n>D*k){h++;k*=2n}let x=[fl(n*S,D*k),ce(n*S,D*k)],t=[S,S],v=[S,S],low;for(let j=1n;j<=80n;j++){t=[fl(t[0]*x[0],S*j),ce(t[1]*x[1],S*j)];v=j%2n?[v[0]-t[1],v[1]-t[0]]:[v[0]+t[0],v[1]+t[1]];if(j===79n)low=v[0]}v=[low,v[1]];for(let j=0n;j<h;j++)v=[fl(v[0]*v[0],S),ce(v[1]*v[1],S)];E.set(d,v);return v}
+function sum(g){let l=0n,h=0n;for(let [d,c0]of g){let c=BigInt(c0),e=exp(d);l+=c*(c>=0n?e[0]:e[1]);h+=c*(c>=0n?e[1]:e[0])}return[l,h]}
+let M=[rows[0].sg,rows[1].sg,rows[2].sg,rows[4].sg,rows[5].sg,rows[5].hg,rows[9].sg,rows[9].hg].map(sum),scale=10n**10n;if(M.some((x,i)=>x[0]<BigInt(ref.moments[i][0])*scale||x[1]>BigInt(ref.moments[i][1])*scale))throw Error('moment');
+function ray(q,mat,scale){let n=q.length,N=[0n,0n],H=[0n,0n];for(let i=0;i<n;i++)for(let j=0;j<n;j++){let c=BigInt(q[i])*BigInt(q[j]),[x,y]=mat(i,j);for(let k=0;k<2;k++){N[k]+=c*x[c>=0n?k:1-k];H[k]+=c*y[c>=0n?k:1-k]}}if(N[0]<=0n||H[0]<=0n)throw Error('positive');return{N:N.map(String),R:H.map(String),L:String(fl(H[0]*T,scale*N[1])-5481000000000n),U:String(ce(H[1]*T,scale*N[0])-5481000000000n)}}
+let out=[];for(let r of fit){let n=r.q.length,B=2*n-1,x=ray(r.q,(i,j)=>{let k=i+j;return[M[k].map(v=>v*D**BigInt(B-k)),M[k+1].map(v=>v*D**BigInt(B-k-1))]},1n);if(x.L!==r.L||x.U!==r.U)throw Error('ritz');out.push({n,q:r.q,...x})}
+let cm=new Map;for(let r of cr){let [i,j]=r.index;cm.set(i+','+j,[sum(r.sg),sum(r.hg)])}let controls=[];for(let r of cfit.out){let x=ray(r.q,(i,j)=>cm.get(Math.min(i,j)+','+Math.max(i,j)),D);if(x.L!==r.L||x.U!==r.U)throw Error('control');controls.push({n:r.q.length,q:r.q,...x})}
+let checked=0;for(let [d,l,h]of [...ref.exp,...cfit.exp]){let x=exp(d);if(x[0]<BigInt(l)*scale||x[1]>BigInt(h)*scale)throw Error("exp");checked++}
+// independently direct profile-pair coherent kernels, one candidate unnormalized, exact score
+let pool=new Map,key=p=>p.join(),keys=new Set(P.p.map(key));for(let p of P.p)for(let i=0;i<30;i++)if(p[i])for(let j=-4;j<=4;j++){let k=(j+30)%30;if(i===k)continue;let v=p.slice();v[i]--;v[k]++;if(!keys.has(key(v)))pool.set(key(v),v)}
+let add=(M,d,x)=>M.set(d,(M.get(d)||0n)+x),dist=(a,b,t=0)=>a.reduce((s,x,i)=>s+(x-b[(i+t+30)%30])**2,0),dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0),prod=(a,b)=>{let z=a.flatMap(x=>b.map(y=>x*y));return[min(z),max(z)]},sub=(a,b)=>[a[0]-b[1],a[1]-b[0]],abs=a=>a[0]>=0n?a:a[1]<=0n?[-a[1],-a[0]]:[0n,max([-a[0],a[1]])],scores=[];
+for(let [k,p]of pool){let sg=new Map,hg=new Map;for(let j=0;j<P.p.length;j++){let q=P.p[j],c=BigInt(P.q[j]),d=dist(p,q),coef=G*G*BigInt(dot(p,q)-8*(p[0]+q[0]))+sh;add(sg,d,c);add(hg,d,c*coef);for(let t of [-1,1])add(hg,dist(p,q,t),-D*c)}
+let x=sum(sg),y=sum(hg),s=abs(sub(prod(M[0],y),prod(M[1],x)));scores.push({key:k,s:s.map(String)})}
+scores.sort((a,b)=>BigInt(a.s[0])>BigInt(b.s[0])?-1:BigInt(a.s[0])<BigInt(b.s[0])?1:a.key.localeCompare(b.key));let old=new Map(scoreRef.map(x=>[x.key,x.s]));for(let r of scores){let s=old.get(r.key);if(!s||BigInt(r.s[0])<BigInt(s[0])*scale**2n||BigInt(r.s[1])>BigInt(s[1])*scale**2n)throw Error('score '+r.key)}
+if(pool.size!==521||scores.slice(0,3).some((r,i)=>r.key!==cin.selected[i].key)||[0,1,2].some(i=>BigInt(scores[i].s[0])<=BigInt(scores[i+1].s[1])))throw Error('ranking');
+return{M:M.map(x=>x.map(String)),out,controls,expCount:E.size,checked,scores,strictTop:scores.slice(0,4).map(x=>x.key)}
+}
