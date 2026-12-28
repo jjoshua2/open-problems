@@ -1,0 +1,1 @@
+sq-14x14-0.6 POLY 0.85 TANHCAP none floor 0.1 seed 11 E/N -0.470857(0.001035) | stored -0.470230(0.001506) random -0.471483(0.001453) | halves -0.470220(0.001778) -0.471494(0.001123) | hill(sqrt n) 1.51 hill(1%) 2.95 | stored hill 1.33/2.64 random hill 1.04/3.35 | var/N 0.1844 spikes(|dE|>0.5) 0 min -0.6218 max -0.1214 acc 0.097 172 s
