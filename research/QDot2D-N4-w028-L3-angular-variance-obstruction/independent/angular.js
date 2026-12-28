@@ -1,0 +1,9 @@
+function alternate(){
+const gcd=(a,b)=>{a=a<0n?-a:a;while(b){let c=a%b;a=b;b=c}return a},R=(a,b=1n)=>{a=BigInt(a);b=BigInt(b);if(b<0n){a=-a;b=-b}let g=gcd(a,b);return[a/g,b/g]},ad=(a,b)=>R(a[0]*b[1]+a[1]*b[0],a[1]*b[1]),mu=(a,b)=>R(a[0]*b[0],a[1]*b[1]),bin=(n,k)=>{let v=1n;for(let i=0;i<k;i++)v=v*BigInt(n-i)/BigInt(i+1);return v},fact=[1n];for(let i=1;i<=8;i++)fact.push(fact[i-1]*BigInt(i));
+let key=x=>x.join(","),dec=x=>x.split(",").map(Number),lin=a=>new Map(a.flatMap((v,i)=>v?[[key(Array.from({length:3},(_,j)=>+(j===i))),BigInt(v)]]:[])),mul=(a,b)=>{let c=new Map;for(let[k,x]of a)for(let[l,y]of b){let u=dec(k),v=dec(l),t=key(u.map((x,i)=>x+v[i])),n=(c.get(t)||0n)+x*y;if(n)c.set(t,n);else c.delete(t)}return c},sub=(a,b)=>{let c=new Map(a);for(let[k,v]of b){let n=(c.get(k)||0n)-v;if(n)c.set(k,n);else c.delete(k)}return c};
+function weights(x,y,varr,scale){let P=mul(x,sub(mul(x,x),mul(y,y))),N=Array(4).fill(0n);for(let[k,c]of P){let a=dec(k);N[a[0]]+=c*c*a.reduce((s,v,i)=>s*fact[v]*BigInt(varr[i])**BigInt(v),1n)}let total=N.reduce((s,x)=>s+x,0n);if(total!==24n*BigInt(scale)**6n)throw Error("norm");return {poly:[...P].map(([k,c])=>[k,String(c)]),weights:N.map(x=>R(x,total)),total:String(total)}}
+let same=weights(lin([1,0,0]),lin([0,1,0]),[1,3,6],1),opp=weights(lin([3,3,1]),lin([3,-9,1]),[1,1,18],6),mom=[];
+for(let m=0;m<=3;m++){let k=4-m,s=R(0),n=R(0);for(let j=0;j<=k;j++){let x=bin(k,j)*(j%2?-1n:1n);s=ad(s,R(2n*x,BigInt(2*m+2*j+1)));n=ad(n,R(x,m+j+1))}mom.push(mu(s,R(n[1],n[0])))}
+let mean=a=>a.weights.reduce((s,x,i)=>ad(s,mu(x,mom[i])),R(0)),ff=a=>Array.from({length:4},(_,k)=>a.weights.reduce((s,x,i)=>i<k?s:ad(s,mu(x,R(fact[i]/fact[i-k]))),R(0)));
+return JSON.parse(JSON.stringify({same:{...same,mean:mean(same),factorial:ff(same)},opposite:{...opp,mean:mean(opp),factorial:ff(opp)},mom,total:mu(R(3),ad(mean(same),mean(opp)))},(_,x)=>typeof x==="bigint"?String(x):x))
+}
