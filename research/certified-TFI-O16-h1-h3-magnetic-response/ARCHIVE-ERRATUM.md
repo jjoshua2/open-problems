@@ -1,0 +1,2 @@
+# Archive clarification
+The author manifest `prior/temple-author.json` value `5f1aa7e30e40e4ff582048d5ea97f73d751f15c5` is a commit, not blob. The exact ledger at that commit is `CERTIFIED_LOWER_BOUNDS.md` blob `801428dde757cb5bd3b1853774d125cf86c27dd3`, archived as `prior/temple-author-ledger.md`. Its three TFIS-TEMPLE calibration rows match verbatim the `prior/exact-grounds.txt` blob `6ab643df4395450588118d1f19a0b5e0ccc1a033`. No mathematical or receipt change; immutable original author manifest retained.

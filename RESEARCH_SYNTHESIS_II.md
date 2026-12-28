@@ -549,3 +549,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Independent unlifted inertia validates ordered excitation multiplets
 
 [Independent FULL PASS](research/certified-tV-P16-N5-V10-second-third-excitation/independent/README.md): second and third actual V10 P16 N5 levels each precisely fourfold from D4 momentum stars. Both rank uplift positivity and alternate direct exact unlifted inertia prove all cut counts, rather than assuming proposed eigenvectors exact. Exact gaps establish narrow finite-coupling persistence. Third arm explicitly post-screen pre-verification; no blind selection or phase claims. Ground/first anchors unchanged.
+
+## From eigenspace certificates to exact finite magnetic susceptibility
+
+[Independent FULL PASS](research/certified-TFI-O16-h1-h3-magnetic-response/independent/README.md): same prior vectors, exact H² residual and same-parity next pole bound true eigenvector errors and observable transitions. Odd deletion strengthens counted E2 floor; first pole accounts for >98.85%/96.72% of equal-time weight at h1/h3. Better response upper separates first pole and remainder rather than treating all weight as first. Large finite susceptibility is not spontaneous magnetization (ground one-point exactly zero) or a phase proof.
