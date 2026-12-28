@@ -1,0 +1,13 @@
+{
+  "status": "heldout exact width gain 13.0752%, locked20% NONWIN",
+  "lock": "d36d81c704437896e7b807535a32c224a4449c00",
+  "donor": "892b0d5439f7664a5093fdc84c9542ec3201960c",
+  "prior": "0dd51ee5d1e8935502f8754fb61f909226ed87bc",
+  "pole": "445a26eb129ff4f755691f1e2fd3c995fb819a8f",
+  "source": "ab89c912d9bf12b7d8505e944b4a09d66cbfb9b0",
+  "code": "096911f23bd9f1ceb60c6d703906a1e0e2e23b4d",
+  "moments": "3b24afe179f1b88045123daec92267b684171e29",
+  "boundsCode": "aae68753ca05fa4175bd612d04ac24d2d3bad961",
+  "bounds": "bffe39fa9aa5a2c9413e931d02437f61146a2831",
+  "note": "135ffda8a684a1f5af5e24fddf264e8731f71b1c"
+}
