@@ -1,0 +1,17 @@
+{
+  "files": {
+    "README.md": "d9a63825de1bcfe40b4b69ace1dc10363cabbfd5",
+    "verify.js": "d3a70ed44d7e3d80ed89688559bc37e007980ea8",
+    "rows.json": "5f26adb057667b8e6c9d15e411d534ccf8b02636"
+  },
+  "source": "22f0a8edc55482830b9ad652c262da1202093dcc",
+  "literal": "47de56dd165149bedb1a3bd5a1eef1a93139b889",
+  "prior": "e77801abae448c00a0b3d587556a753d24f8d85c",
+  "radialPrior": "330ea388b109f215990d87f205bce529144c1954",
+  "coarseAuthor": "f46dd881e9b32493e9b164f5decbae9b2133842c",
+  "coarsePeer": "3b27661f98330f7ea7a8734fda7dd94f8cd5163c",
+  "orbitalProvisional": "3a8089c5a236b13b1082744a0b7611d70935db2e",
+  "donor": "4e3216be44c7f5f87aca0269e2cdb178496b3c87",
+  "p2": "fd52556dbc87e8379baa5391e1f4dfe6ff55ec03",
+  "supersedes": "c834964dde276c13a3843eb81835041ea3537588 (decimal display only; same exact rows)"
+}
