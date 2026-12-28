@@ -565,3 +565,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Two-electron QDot: qualitative excitation identity transfers more easily than precision
 
 [Independent FULL PASS](research/certified-QDot2D-N2-four-heldout-first-excitation/independent/README.md): four literal heldout ω preserve first m±1 triplet with even fixed donor coefficients; refitting necessary at two weakest confinements to meet width targets. Full radial moment and angular competitor proof transfers without assuming rationalized frequency or treating free Coulomb-drop as adequate. Preserve all donor precision failures, distinguish physical identity and accuracy.
+
+## Exact number projection makes pairing ansatz tractable, but does not beat strong accuracy gate
+
+[Independent FULL PASS](research/certified-HubbardHolstein-AP32-U1-AGP-coherent/independent/README.md): elementary symmetric polynomial norms and pair exchange terms evaluate full fixed-number conjugate Fourier AGP with coherent oscillator, no broken particle number or finite phonon cutoff. Small gain .0422945 over Slater, larger Δ interaction benefit overwhelmed by kinetic cost. Both matched and nominal material targets fail; retain as useful transferable negative control, not superconducting ground-state evidence.

@@ -1573,3 +1573,11 @@ Full Fock conditional coherent Slater control U−72.776064679338 stronger than 
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | HubbardHolstein/chain_32_O_e32_U1_w5_g2.23607 | −72.776064679338 t | −72.776064679338 | Exact conditional coherent free sine Slater |
+
+## Actual AP32 U1 Hubbard–Holstein number-projected pairing and coherent upper (December 27)
+
+Exactly16 conjugate Fourier pairs, AP signed hopping and full conditional coherent oscillator isometry; independent polynomial/synthetic division all192 occupation and2976 pair entries, literal CAR controls and all12 energy contractions. Best Δ=.1,a=.75 U−73.509277481701 vs strongest coherent Slater−73.466982982942, gain≥.042294498758 <.25; a1 matched gain≥.054300990882 also nonwin. Nominal DMET−77.056 stronger3.546722518299, primary .5 nonwin. No actual pairing/SC, phase or new lower. [Independent FULL PASS](research/certified-HubbardHolstein-AP32-U1-AGP-coherent/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| HubbardHolstein/chain_32_A_e32_U1_w5_g2.23607 | −73.509277481701 t | −73.509277481701 | Exact number-projected AGP conditional coherent trial |

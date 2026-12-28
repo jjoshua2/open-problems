@@ -1,0 +1,1 @@
+const R=32,g=2.2360679775,dep=[0,.1,.25,.5,1,2];let out=[];for(let d of dep){let f=Array.from({length:R},(_,j)=>{let jj=Math.min(j,R-1-j),xi=-2*Math.cos((2*jj+1)*Math.PI/R);return d===0?(xi<0?1:0):d/(Math.sqrt(xi*xi+d*d)+xi)}),mx=Math.max(...f);f=f.map(x=>Math.round(x/mx*1e6));out.push({Delta:d,f})}return out;
