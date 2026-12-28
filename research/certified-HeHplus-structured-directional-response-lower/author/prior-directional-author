@@ -1,0 +1,17 @@
+{
+  "scope": "author exact; peer pending",
+  "files": {
+    "README.md": "e02fdc741823376972209eb7861ae8baba95c848",
+    "verify.js": "36552cc388bb0bcc7141ad9ee9de12505a13e867",
+    "rows.json": "e5301fe06e592c67b5474bbb6feef4b0a1a8f39a",
+    "summary.json": "43c5b277bed8b90be6de16ce93823d7d7cad05c6",
+    "preregister.md": "62dfdbc910225ea7f1b85d0e811110830e61f873",
+    "prior-inputs.json": "b5503b72d14977eb3ab13d21f594fb99fcd91fc6",
+    "prior-cusp132-rows.json": "662b75e8daa7cd22d6d8ebfef3c592dc7e7dd3bf",
+    "prior-energy-peer.md": "2a7419a62a5b6f9d34679a83fbe0f4f2366edebe",
+    "prior-axial-peer.md": "55aa378e29ba4627f889a4e732fb4d636cc6b538",
+    "prior-full-gap-peer.md": "1491f746076ea49cc75efa9b95c1368876a6c3b4",
+    "prior-singlet-peer.md": "f3299cb9f488b13e00b3034951579966e31c3eb3",
+    "source.json": "d2593f7b84f0c871428bff46ee9bc7200e605201"
+  }
+}

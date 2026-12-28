@@ -1,0 +1,45 @@
+{
+  "transversePrior": "3134753773",
+  "transverseQuadratic": {
+    "mask": 4,
+    "mode": "equal",
+    "coeff": [
+      "0",
+      "0",
+      "1",
+      "0"
+    ],
+    "den": "75123843315200253058499802327845973447490232775499",
+    "denTV": "75280927089411937439747117308665648492538466747945",
+    "simple": "4172781416",
+    "better": "4973274883",
+    "tv": "3374514931"
+  },
+  "transverseCubic": {
+    "mask": 4,
+    "mode": "equal",
+    "cubic": "5314156755",
+    "tvCubic": "3397264900",
+    "quadratic": "4973274883"
+  },
+  "longitudinalPrior": "782764896",
+  "longitudinal": {
+    "k": 2,
+    "pq": [
+      "39043608343655842972762663634923316939364950739782",
+      "39043608343655842972762663634937627334833728073517"
+    ],
+    "h": "5391312840190651958164687180311421151618032942195",
+    "tv": "0",
+    "varLo": "53913128401",
+    "alphaLo": "5813250828",
+    "tvAlphaLo": "0"
+  },
+  "quadraticMaterial": false,
+  "quadraticRelative": true,
+  "cubicMaterial": true,
+  "longitudinalMaterial": true,
+  "transverseUpper": "2427670340146",
+  "longitudinalUpper": "4172272298083",
+  "ordering": false
+}

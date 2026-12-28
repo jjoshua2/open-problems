@@ -1,0 +1,11 @@
+function bounds(input,prior){
+const S=BigInt(input.S),T=10n**12n,fl=(n,d)=>n>=0n?n/d:-((-n+d-1n)/d),ce=(n,d)=>-fl(-n,d),min=(a,b)=>a<b?a:b,max=(a,b)=>a>b?a:b;
+function root(n){if(n<0n)throw Error("root");if(n<2n)return n;let x=1n<<BigInt(Math.ceil(n.toString(2).length/2)),y;while((y=(x+n/x)>>1n)<x)x=y;return x}
+const sqrtlo=x=>root(x*S),sqrthi=x=>{let v=root(x*S);return v*v===x*S?v:v+1n}, fac=S/10n**50n,eps2=BigInt(prior.eps2[1])*fac,eps=sqrthi(eps2),G=Object.fromEntries(Object.entries(input.G).map(([k,v])=>[k,v.map(BigInt)]));
+function fidelity(p){p=max(0n,min(S,p));let z=root(p*(S-eps2)),w=root((S-p)*eps2);if(w*w<(S-p)*eps2)w++;let h=max(0n,z-w);return fl(h*h,S)}
+function tv(p){return max(0n,p-eps)}
+const a=[1,2,4,8],P=Object.fromEntries(Object.entries(G).map(([k,v])=>[k,[fidelity(S-v[1]),tv(S-v[1])]]));let num=a.map(i=>{let q2=max(0n,S-2n*G[i][1]+G[2*i][0]),q3=G[3*i]?max(0n,S-3n*G[i][1]+3n*G[2*i][0]-G[3*i][1]):0n,[h,t]=P[i],m2=max(fidelity(q2),h*h/S),t2=max(tv(q2),t*t/S),m3=max(max(fidelity(q3),h*h*h/(S*S)),m2*sqrtlo(m2)/S),t3=max(max(tv(q3),t*t*t/(S*S)),t2*sqrtlo(t2)/S);return{h,t,m2,t2,m3,t3,simple:h/BigInt(i),quadratic:(6n*h+m2)/BigInt(6*i),tvQuad:(6n*t+t2)/BigInt(6*i),cubic:(6n*h+m2)/BigInt(6*i)+m3/BigInt(10*i),tvCubic:(6n*t+t2)/BigInt(6*i)+t3/BigInt(10*i)}});
+let rows=[];for(let mask=1;mask<16;mask++)for(const mode of ["equal","a-weighted"]){let c=a.map((v,j)=>mask&(1<<j)?BigInt(mode==="equal"?1:v):0n),den=0n,denTV=0n;for(let i=0;i<4;i++)for(let j=0;j<4;j++){den+=c[i]*c[j]*(S-P[a[i]+a[j]][0]);denTV+=c[i]*c[j]*(S-P[a[i]+a[j]][1])}const bound=(k,d)=>{const n=num.reduce((s,x,i)=>s+c[i]*x[k],0n);return String(2n*n*n*T/(d*S))};rows.push({mask,mode,simple:bound("simple",den),better:bound("quadratic",den),tv:bound("tvQuad",denTV),cubic:bound("cubic",den),tvCubic:bound("tvCubic",denTV)})}
+const long=prior.chiRows.map(x=>{const re=x.re.map(y=>BigInt(y)*fac),im=x.im.map(y=>BigInt(y)*fac),m=max(re[0]*re[0],re[1]*re[1])+max(im[0]*im[0],im[1]*im[1]);let z=root(m);if(z*z<m)z++;let p=max(0n,(S-z)/2n),v=4n*fidelity(p)/BigInt(x.k*x.k),w=4n*tv(p)/BigInt(x.k*x.k);return{k:x.k,varLo:String(v*T/S),alphaLo:String(2n*v*v*T/(S*S)),tvAlphaLo:String(2n*w*w*T/(S*S))}});
+return JSON.parse(JSON.stringify({num,rows,long},(k,v)=>typeof v==="bigint"?String(v):v))}
+return bounds;
