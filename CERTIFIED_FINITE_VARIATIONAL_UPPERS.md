@@ -1621,3 +1621,19 @@ Exact old200 coefficient vector aggregate fixed, 12 new wedge primitives and 240
 | Actual geometry | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | LiH R4.151 bohr | −7.997351943939 Ha | −7.997351943939 | Fixed old ECG aggregate plus diagonal width continuation |
+
+## Actual HeH+ R1.4632 matched cusp-scale Gaussian width transfer (December 27)
+
+Fixed108→120→132 equal600 accepted pools, exact 75924 primitive integrals; strongest cusp U−2.978211803701 Ha, strict gain≥.000588256479, matched advantage≥.000317431066 at120 and .000290140191 at132. Standard132 fallback misses .0003, both nominal .0002 gates miss. Prior lower unchanged. [Independent FULL PASS](research/certified-HeHplus-R1.4632-matched-cusp-width/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Molecule/HHe-R1.4632_q1_s0_none | −2.978211803701 Ha | −2.978211803701 | Exact cusp-scale exchange ECG |
+
+## Actual Be Stuttgart scalar ECP fixed donor two-direction trial (December 27)
+
+First dedicated U−.982144051072 Ha, nominal deficit .028805948928 passes .05; zero-mix control U−.961460712478. Pure scalar trial not ground identity. [Independent FULL PASS](research/certified-Be-Stuttgart-radial-spectral/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/Be_q0_s0_none_stu | −.982144051072 Ha | −.982144051072 | Exact two-direction radial angular trial |

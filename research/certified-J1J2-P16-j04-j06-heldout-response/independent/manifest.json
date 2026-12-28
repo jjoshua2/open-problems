@@ -1,0 +1,10 @@
+{
+  "status": "independent full pass",
+  "author": "b5688c387c4f7c76c45dbbeb16054b4a1851e7d8",
+  "note": "7ba143b63714c1d0b1b165ad70494ab04504ce48",
+  "checker": "ad2c8728278c5d7090511ee1fc51b4e332e9439c",
+  "rows": "f3205b2d83bd3e19d2ff47aa5ec7616a9f845aaa",
+  "gates": "d2a519ea467833d27ba3ec7296ee3d06e2322f5e",
+  "sources": "d9a298aa33e23c4f9844d1e6d598be4fe44f83c4",
+  "prior": "bf0e71ed4023a337e83d274d0e6ad349ad1312f3"
+}

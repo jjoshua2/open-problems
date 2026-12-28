@@ -1,0 +1,22 @@
+{
+  "author": "541a29e63108b6dccbedbf035a8de26ddb29ed9a",
+  "note": "2a7419a62a5b6f9d34679a83fbe0f4f2366edebe",
+  "code": "5d100299402ddff106b7b359c466bc7b87988898",
+  "poolCode": "c75db83cbfb432a149daeda8ad00db9d54e13582",
+  "poolReceipt": "68301250c4776662261727be350e88e1aa53c773",
+  "rows": {
+    "anchor": "5479e65693b8f7337be04aef4d63d3e6f1e058b9",
+    "cusp120": "5fd1c4116340b17b3cb176cc3ae7692a57aa4d84",
+    "cusp132": "75793e7f2a3ed9a9a40aa37e4777c37b02941b93",
+    "standard120": "0ae13d9bfea7dc1d9c81d382bff2a51fa6e30742",
+    "standard132": "8caa5c03d48c84da8fd78bcb34577e25d3f63f9f"
+  },
+  "summary": "e2e020ef469e1233469d0639602eae92d7470341",
+  "source": "d2593f7b84f0c871428bff46ee9bc7200e605201",
+  "priorManifest": "0a059edc11ae2f1519844fcd3c018478e64782bb",
+  "priorPeer": "4802f920ae106f37bcad9039845048cd9f778eaf",
+  "registry": {
+    "upper": "f856df4ed0dae1a688fcaa3091d54a3313abebcc",
+    "lower": "d7ccc1137336e36a72d1254921253038ea892868"
+  }
+}

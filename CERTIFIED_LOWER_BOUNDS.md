@@ -8456,3 +8456,11 @@ Actual Hubbard/chain_10_P_5_4, periodic10 5+5, t1 U4. Exact full M0 positive gro
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Hubbard/chain_10_P_5_4 | -1166864527154509/2000000000000000 t/site | -1166864527154509/200000000000000 | HUB-P10-UNIQUE-PF-TEMPLE | ready; independently exact full finite Temple lower |
+
+## Actual Be Stuttgart scalar ECP radial pair-reserve ground lower (December 27)
+
+Actual two-active CPP-free scalar semilocal Stuttgart, source literal s positive/p negative, all angular channels plus continuum graded radial signed inertia and pair reserve. L−1.129596 Ha, improves prior −1.2799494708365395 by ≥.150353470836; U−.982144051072. Uniqueness and first spin remain unresolved. [Independent FULL PASS](research/certified-Be-Stuttgart-radial-spectral/independent/README.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Atom/Be_q0_s0_none_stu | -282399/250000 Ha | -282399/250000 | ATOM-BE-STU-RADIAL-PAIR-RESERVE | ready; independently exact full scalar ECP lower |

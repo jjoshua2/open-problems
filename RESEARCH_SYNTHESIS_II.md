@@ -725,3 +725,15 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Matched diagonal ECG directions beat pair-correlation hypothesis on LiH
 
 [Independent FULL PASS](research/certified-LiH-R4.151-fixed-aggregate-width-comparison/independent/README.md): old200 aggregate fixed and only12 new terms, equal 240 accepted pool. Both extensions improve exact upper but diagonal beats pair by≥.00168568 Ha, contrary to prereg hypothesis; both stricter accuracy/binding gates miss. This is a bounded transfer negative control, not general pair-correlation failure or universal basis optimality. Retain strongest exact upper rather than posthoc reclassifying comparator.
+
+## Matched nuclear charge-scaled width increments win for HeH+ but miss nominal tolerance
+
+[Independent PASS](research/certified-HeHplus-R1.4632-matched-cusp-width/independent/README.md): scaling single He precision increments by Z² at fixed pool and rank gives strict matched benefit, with exact unchanged prior G/H, while standard fallback misses and both nominal accuracy gates fail. A proposal heuristic, not exact cusp enforcement or a universal optimality claim.
+
+## Scalar ECP radial pair reserve transfers even when the p correction changes sign
+
+[Independent PASS](research/certified-Be-Stuttgart-radial-spectral/independent/README.md): Be Stuttgart's negative p correction differs from Mg; explicit source/channel transfer yields lower gain≥.150353470836 and first U, but uniqueness fails. Preserve ion/odd-sector state bounds separately from ground identity.
+
+## Held-out finite magnetic/bond response reversal and finite charge gap
+
+[Independent PASS](research/certified-J1J2-P16-j04-j06-heldout-response/independent/README.md): prior independently certified states and frozen response residuals give sharp reversal near finite J1J2 .4/.6, with both opposite forbidden channels exactly dark and direct lower beating all same-q Jensen controls. [P6 charge gap](research/certified-Holstein-P6-spinless-finite-charge-gap/independent/README.md): same-H periodic auxiliary sectors and exact particle-hole transfer turn infinite oscillator Schur floors into positive finite charge gap; lower rank and full square nonwins preserved. No phase assertion.

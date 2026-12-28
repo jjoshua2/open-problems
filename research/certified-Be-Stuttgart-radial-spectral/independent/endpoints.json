@@ -1,0 +1,14 @@
+{
+  "gain": "150353470836",
+  "nominalDeficit": "28805948928",
+  "controlDelta": "20683338594",
+  "firstGapLower": "-5593948928",
+  "vertical": [
+    "315874051072",
+    "477245270376"
+  ],
+  "oddTripletMargin": "172290925954",
+  "oddSingletMargin": "62599386763",
+  "ppMargin": "-43369797706",
+  "endpoints": 38
+}
