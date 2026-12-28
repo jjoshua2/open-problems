@@ -889,3 +889,11 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Dual residual full-domain refinement tightens He response without fitting new state
 
 [Independent He PASS](research/certified-He-charge-spin-dipole-dual-residual/independent/README.md): exact H² direction residual, weighted exterior error and reduced positive inverse bound improve both charge/spin uppers >25%, same fixed eight vectors; singleton fails and strict ordering still unresolved. Zero-tail algebra output not physical. Separate precise bounds from actual response order.
+
+## Local Weyl and exact Fourier-to-site transfer make joint full oscillator spatial cuts tractable
+
+[P6 independent PASS](research/certified-Holstein-P6-full-spatial-electron-phonon-transfer/independent/README.md): product local displacement leaves spatial purity invariant, exact cyclotomic Fock transform preserves degree norms, full-state fidelity controls omitted support. Weak vs strong strict finite shape ordering; magnitude gains mostly fail, unlike AP4 N2; no universal geometry/phase.
+
+## Dual dipole residual method transfers from helium to stretched molecules
+
+[H2 independent PASS](research/certified-H2-R10-R15-dual-dipole-residual/independent/README.md): use exact commutator and actual g conceptually, inherited HL moments, positive exterior ramp and fsum to bound full response over all directions. Both material and strongest moment-only comparisons pass at R10/R15, without refitting; row nonwins preserved, no actual directional or separation ordering.

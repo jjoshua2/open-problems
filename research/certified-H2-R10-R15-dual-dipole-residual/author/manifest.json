@@ -1,0 +1,16 @@
+{
+  "scope": "author exact peer pending",
+  "files": {
+    "README.md": "560d3d7095f0be7ae3a4be9d9748029eefa9a921",
+    "verify.js": "304bed516fd3f9b39a4932c0e7f138e2d9fd6caf",
+    "rows.json": "47c86d794aa436df418fa0add011a14ee10b1093",
+    "summary.json": "208a8619c9c2aa80f31233537409f88d04e703ad",
+    "preregister.md": "3d3c8b0840e64174632900d2afa132d65b97c708",
+    "first-triplet-rows.json": "0cbc3c0cdaae177caa6f25c81ebd833a4792db54",
+    "first-triplet-peer.md": "4485e8de665858d2fffeec8970d8d07df71564a9",
+    "prior-response-peer.md": "5689669cc557d03921c3ca4e5dc5165117128398",
+    "prior-HL-peer": "5b39cdb05e4f10fb43ea9ce2aaeb7e828a515616",
+    "source-R10.json": "dafe8d464b069e7c3624cac6dd84a3ca989df737",
+    "source-R15.json": "77e250eba936ea906cee3f46def79357d632c21e"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "README.md": "c770095bb6e770d15c9b270d874ad4492a5b9ca9",
+  "preregister.md": "8c42504ff3ca1fb83655e8400f591cf072783fe0",
+  "verify.js": "75462d58003ecea9ea9df4762d607648d5d0347d",
+  "moments.json": "bdb802b086ef4022e3deba771547ab4cfe931966",
+  "certificate.json": "a3dfa024ae207fe814ba3cf4b50ff3a98a5c74de",
+  "fsum.json": "dbfefb0e815753f2779df6daacc96f284ca5ceaa",
+  "prior/weak-author.json": "11b0e0aa824db4b113d67a2307c51d34604449c6",
+  "prior/strong-author.json": "8b9567288354f59d5e9e65610f363742d22e8108",
+  "q/1-m0.json": "8a492e9b641761c972c62548845d1f59d24e8589",
+  "q/1-m1.json": "8f75c2c002b637697c2d8f6dbcaae64babedbe49",
+  "q/1.41421356237-m0.json": "615f6dce3798622773a6b207d79c8541b17c09de",
+  "q/1.41421356237-m1.json": "3447547ba375835568a6da3f98abc6a1dc4f6f75",
+  "prior/peer0.md": "fd58e54a486e600ea432e6113af8756a3e4fe2c5",
+  "prior/peer1.md": "e1a76c08389c24bdb8515b38a1a975effffa54a0",
+  "prior/peer2.md": "3a869b0c52195ec0c07bef99dcf3547303ed2c26",
+  "source/g1.json": "2203bb05eb00f530bfc6ba2f35e94958c8e067b1",
+  "source/g141421.json": "66acfa604f05e249be83d4c342102dda6b96bf38"
+}

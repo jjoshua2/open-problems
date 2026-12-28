@@ -1,0 +1,38 @@
+[
+  {
+    "r": 10,
+    "old": "54623441640869458173",
+    "bestM": {
+      "a": 7,
+      "upper": "29061159546814657167"
+    },
+    "best": {
+      "a": 7,
+      "eta": "1/2",
+      "t": "1/1",
+      "upper": "25237912732847110608"
+    },
+    "primary": true,
+    "stretch": true,
+    "primaryNonwins": 12,
+    "stretchNonwins": 47
+  },
+  {
+    "r": 15,
+    "old": "51335555892642597722",
+    "bestM": {
+      "a": 8,
+      "upper": "21427684443215338339"
+    },
+    "best": {
+      "a": 8,
+      "eta": "1/2",
+      "t": "1/1",
+      "upper": "14245655291386327101"
+    },
+    "primary": true,
+    "stretch": true,
+    "primaryNonwins": 6,
+    "stretchNonwins": 21
+  }
+]

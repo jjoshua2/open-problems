@@ -1,0 +1,24 @@
+{
+  "files": {
+    "author": "5ac0d4f8957d447f124f3bd219b048c70b5e1c0f",
+    "author-prereg.json": "6d09ab1cae2f532d235d3e1dee70daa02eba57fa",
+    "author-transform.js": "a2f329f20eb3ab5e7ca16449f6eab3e8ab6ce137",
+    "author-tail.js": "ebe2f2c1af6d9d951a8e6297a79f6fc6d93331b4",
+    "author-rows.json": "d35b568de2594ee87b0675278f31c0878e13aa83",
+    "author-tail.json": "962ec0602374eba81ef0b5011f4d90896252d670",
+    "author-post.json": "6952241526f048c693fc55236f522dd97d2f6a2c",
+    "author-source.json": "ba21f2b9a2554fb684924038b538c1b59732e044",
+    "author-note.md": "39ab89cd058c7ce1855cd3709a7328c5d54e2065",
+    "prior-density-author.json": "f95733aaa647af27d12cbcd55f20ac0abbe0f616",
+    "prior-density-peer.md": "d7371cfc58445c6a480f193a464800a5331fdf4f",
+    "prior-density-moments.json": "bdb802b086ef4022e3deba771547ab4cfe931966",
+    "prior-density-certificate.json": "a3dfa024ae207fe814ba3cf4b50ff3a98a5c74de",
+    "q-weak.json": "8a492e9b641761c972c62548845d1f59d24e8589",
+    "q-strong.json": "615f6dce3798622773a6b207d79c8541b17c09de",
+    "independent.js": "7e4fcb06000af4ddb59dca81bf801d31d4a2a6ee",
+    "independent-rows.json": "aac0cd1daf16f7d77b9a8938aa5b0bd5b7cee4a5",
+    "source-check.json": "d3951ef363a5f835215ea40809a0dce1783902a2",
+    "independent/README.md": "1611b4ac17b91c6fb6e2e251454e4270e1bf61c3"
+  },
+  "scope": "independent FULL PASS, complete alternate exact transform/tail/Gram/geometry; all nonwins"
+}
