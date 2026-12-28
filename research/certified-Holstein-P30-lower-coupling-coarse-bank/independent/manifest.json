@@ -1,0 +1,21 @@
+{
+  "status": "INDEPENDENT FULL PASS exact four coherent rays; census erratum70 vs126; one primary pass baseline also, both secondary nonwins",
+  "files": {
+    "independent.js": "f5b75f51749e1cab6c76846e6d06ce9d78790e70",
+    "rows80.json": "09715c200517cbf6e9cdf1d5409a533ef6b54d4f",
+    "comparisons.json": "2b2e1a8e701d149f7cf0fe7214a8f69b53ea46f4",
+    "proposal-replay.json": "eae7f82cefd125abc8e851d97f0ff2c2fe2c54ec",
+    "source-receipt.json": "1ad7859440b3f398a8ad6560e9351ac308d35517",
+    "ledger-extract.json": "79b2b6873f1e499529ca8e1586c597644251dc50",
+    "author-manifest.json": "e694b953debcd51ee971141c9b932983cdfda11d",
+    "author-q.json": "2abfa46f1e7205122cc3f0148c56849501513e5d",
+    "author-rows.json": "854520b84174b9277ecbe9036c4668197b42d3c6",
+    "author-prereg.md": "0a9b986feec2af2d1d1c146583d55dd16b1589db",
+    "source1.json": "5b4c2eef4e5b3ea1f0dbb55de7b5e9233acb0e36",
+    "source2.json": "7816e231157ea649fe18a39f3fac58b1f0410129",
+    "donor.json": "9fe8fc1139e647a6691f56de8105a757ada406c1",
+    "donor-bank.json": "827177ca6adae948946864aa52f28d16743e4f19",
+    "prior-heldout.json": "a32d8abcf0ba2ce1147ecf42d8ae790a18e9ac7d",
+    "INDEPENDENT.md": "a55b7370fb8af9f225bdbb875d13a977130bac05"
+  }
+}

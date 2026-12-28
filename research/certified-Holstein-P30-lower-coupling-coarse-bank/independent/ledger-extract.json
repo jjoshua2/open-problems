@@ -1,0 +1,20 @@
+{
+  "upper": "f59c528e48f93f472978600d72ebfa8c5d27d368",
+  "lower": "054a225f947c7b83b6dc70c707ac6344a0d75cf0",
+  "rows": [
+    {
+      "id": "Holstein/chain_30_P_f1_w0.5_g1.40712",
+      "U": [],
+      "L": [
+        "Holstein/chain_30_P_f1_w0.5_g1.40712,-42381788301/10000000000,-42381788301/10000000000,-4.2381788301,-4.2381788301,1,HOL-C,\"ready, double precision with allowance\",\"Tighter floors for 13 chain instances (2026-12-24, later the same day)\",351,2,801428dde757cb5bd3b1853774d125cf86c27dd3,https://github.com/jjoshua2/open-problems/blob/5f1aa7e30e40e4ff582048d5ea97f73d751f15c5/CERTIFIED_LOWER_BOUNDS.md#L351"
+      ]
+    },
+    {
+      "id": "Holstein/chain_30_P_f1_w0.5_g1.14891",
+      "U": [],
+      "L": [
+        "Holstein/chain_30_P_f1_w0.5_g1.14891,-6303604199/2000000000,-6303604199/2000000000,-3.1518020995,-3.1518020995,1,HOL-C,\"ready, double precision with allowance\",\"Tighter floors for 13 chain instances (2026-12-24, later the same day)\",349,2,801428dde757cb5bd3b1853774d125cf86c27dd3,https://github.com/jjoshua2/open-problems/blob/5f1aa7e30e40e4ff582048d5ea97f73d751f15c5/CERTIFIED_LOWER_BOUNDS.md#L349"
+      ]
+    }
+  ]
+}

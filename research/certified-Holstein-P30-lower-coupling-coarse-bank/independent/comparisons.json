@@ -1,0 +1,24 @@
+[
+  {
+    "g": 1.40712472795,
+    "trueGainTicks": [
+      "6676979",
+      "6676980"
+    ],
+    "distanceEDAt1e16": "2511582160920",
+    "distanceMLPAt1e16": "-2068602060000",
+    "primary": true,
+    "secondary": false
+  },
+  {
+    "g": 1.14891252931,
+    "trueGainTicks": [
+      "428544960",
+      "428544961"
+    ],
+    "distanceEDAt1e16": "65864703805896",
+    "distanceMLPAt1e16": "56196248150000",
+    "primary": false,
+    "secondary": false
+  }
+]

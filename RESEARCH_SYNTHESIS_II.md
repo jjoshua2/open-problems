@@ -489,3 +489,11 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## P10 η ladder: neutral spectral bijection, not a Rayleigh map on arbitrary trial
 
 [Independent FULL PASS](research/certified-Hubbard-P10-U4-neutral-eta3-spectrum/independent/INDEPENDENT.md): same Hamiltonian η ladder from auxiliary N4/N2 spectra into neutral N10 plus 3U/4U energy shift and momentum phase. Exact rank/spin count discovers η3 S1 triplet, contrary to predeclared singlet hope; preserves nonwin. Tiny higher-η admixture in a trial does not invalidate a variational bound on auxiliary ground or spectral bijection, but it means its lifted Rayleigh should not be equated with U+3U. Neutral high-η gap is not charge addition/removal. Good exact reusable symmetry reduction across sectors.
+
+## H2 structured width continuation: primary accuracy passes, matched final margin does not
+
+[Independent FULL PASS](research/certified-Hchain-H2-R14-structured-width-accuracy/independent/README.md): total .0050221568 true gain; rank64 matched .00052697 passes, rank80 matched .00043161 misses, generic late gain larger. Primary nominal distance .00192557 passes. Strongest lower ledger corrected to−1.246761728470, interval width .074211782434; a near-nominal variational trial is not a narrow rigorous physical ground interval.
+
+## P30 lower couplings: fixed coarse bank extension is not enough at weaker coupling
+
+[Independent FULL PASS](research/certified-Holstein-P30-lower-coupling-coarse-bank/independent/INDEPENDENT.md): union corrected70 coarse/35 overlap/152 total. One .001 ED-distance primary pass was already achieved by matched117; the other misses .00658647. Both incremental gains below .001. Thus strong-coupling geometry success does not automatically extrapolate, do not spend indiscriminately growing coarse profiles. Keep both feasible exact upper endpoints and negative controls.

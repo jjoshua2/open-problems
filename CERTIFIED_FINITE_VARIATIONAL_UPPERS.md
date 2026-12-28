@@ -1488,3 +1488,20 @@ Actual Atom/B_q0_s1_none, prior4120 pure S1/2 trial projected at unchanged energ
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/B_q0_s1_none | −24.609841852622 Ha | −24.609841852622 | Pure S1/2 fixed tight radial factorial |
+
+## Actual H2 R1.4 structured-width continuum accuracy continuation (December 27)
+
+Actual Hchain/chain_2_O_R1.4_none, prior rank48 U−1.167527789212 exactly embedded. Fixed nested rank64/80, both matched candidate pools of1200 accepted (1229/1532 attempts) same rank and fixed algorithm. Independent integer LCG and all11816 exact pair integrals with alternative gradient/Boys at320 digits, all five N/H/E nested and8 gain intervals. Structured64 U−1.171476054875 vs generic−1.170949089278, gain .000526965597–598 (passes .0005); structured80 U−1.172549946036 vs generic−1.172118332047, final gain .000431613989–990 (secondary nonwin). Total improvement≥.005022156823, nominal James–Coolidge distance .001925573964 (primary accuracy stretch pass; generic .002357187953 fails). Nominal still stronger, no equality/record. **Retain stronger active lower−1.246761728470**, H2-RANK4-MATRIX-INVERSE-COULOMB, corrected width .074211782434 Ha; do not use stale lower−1.289700415399. No new lower. [Independent FULL PASS](research/certified-Hchain-H2-R14-structured-width-accuracy/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Hchain/chain_2_O_R1.4_none | −1.172549946036 Ha | −1.172549946036 | Exact structured-width correlated Gaussian rank80 |
+
+## Actual P30 two lower-coupling coarse coherent bank extension (December 27)
+
+Literal g1.40712472795/1.14891252931, ω=.5, original117 donor bank plus coarse five-site profiles. Correct exhaustive even-weight census70 (not author's126), overlap35 gives union152. Independent all73586 ordered pairs/220758 explicit translation checks,54 exponential classes per trial, independent 80-digit interval crossings, all4 q replay byte-identical. Exact U−4.237921200206/−3.145207885185. At g1.40712 ED numerical distance .000251158216092, .001 primary pass but original117 refit already passes; printed MLP point beaten .000206860206 no σ. At g1.14891 ED distance .0065864703805896 primary nonwin and MLP .005619624815 stronger. True gains over117 refit [.000006676979,.000006676980]/[.000428544960,.000428544961], both .001 secondary nonwins; no further cap growth, no new lower/phase/overall record. [Independent FULL PASS](research/certified-Holstein-P30-lower-coupling-coarse-bank/independent/INDEPENDENT.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Holstein/chain_30_P_f1_w0.5_g1.40712 | −4.237921200206 t | −4.237921200206 | 152-profile exact coarse coherent bank refit |
+| Holstein/chain_30_P_f1_w0.5_g1.14891 | −3.145207885185 t | −3.145207885185 | 152-profile exact coarse coherent bank refit |

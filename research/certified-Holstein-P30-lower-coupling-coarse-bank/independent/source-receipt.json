@@ -1,0 +1,66 @@
+[
+  {
+    "id": "Holstein/chain_30_P_f1_w0.5_g1.40712",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "5b4c2eef4e5b3ea1f0dbb55de7b5e9233acb0e36",
+    "params": {
+      "t": 1,
+      "w": 0.5,
+      "g": 1.40712472795,
+      "spinless": true,
+      "N": 1
+    },
+    "ED": [
+      -4.238172358422092
+    ],
+    "MLP": -4.23771434
+  },
+  {
+    "id": "Holstein/chain_30_P_f1_w0.5_g1.40712",
+    "ref": "main",
+    "sha": "5b4c2eef4e5b3ea1f0dbb55de7b5e9233acb0e36",
+    "params": {
+      "t": 1,
+      "w": 0.5,
+      "g": 1.40712472795,
+      "spinless": true,
+      "N": 1
+    },
+    "ED": [
+      -4.238172358422092
+    ],
+    "MLP": -4.23771434
+  },
+  {
+    "id": "Holstein/chain_30_P_f1_w0.5_g1.14891",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "7816e231157ea649fe18a39f3fac58b1f0410129",
+    "params": {
+      "t": 1,
+      "w": 0.5,
+      "g": 1.14891252931,
+      "spinless": true,
+      "N": 1
+    },
+    "ED": [
+      -3.1517943555655896
+    ],
+    "MLP": -3.15082751
+  },
+  {
+    "id": "Holstein/chain_30_P_f1_w0.5_g1.14891",
+    "ref": "main",
+    "sha": "7816e231157ea649fe18a39f3fac58b1f0410129",
+    "params": {
+      "t": 1,
+      "w": 0.5,
+      "g": 1.14891252931,
+      "spinless": true,
+      "N": 1
+    },
+    "ED": [
+      -3.1517943555655896
+    ],
+    "MLP": -3.15082751
+  }
+]

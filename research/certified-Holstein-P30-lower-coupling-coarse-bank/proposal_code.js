@@ -1,0 +1,12 @@
+const L=30,g=1.72336879396,w=.5,D=8;
+function profiles(span){const m=new Map();for(let a=-2;a<=3-span;a++){if(a>0||a+span-1<0)continue;function rec(k,left,x){if(k===span-1){let p=Array(L).fill(0);x.concat(left).forEach((v,j)=>p[(a+j+L)%L]=v);m.set(p.join(),p);return;}for(let v=0;v<=left;v++)rec(k+1,left-v,x.concat(v));}rec(0,D,[]);}return [...m.values()];}
+function mats(p){const n=p.length,S=Array.from({length:n},()=>new Float64Array(n)),H=Array.from({length:n},()=>new Float64Array(n));let r=g/(w*D);
+for(let i=0;i<n;i++)for(let j=0;j<=i;j++){let a=p[i],b=p[j],d=[0,0,0],ab=0;for(let k=0;k<L;k++){ab+=a[k]*b[k];for(let h=0;h<3;h++)d[h]+=(a[k]-b[(k+h-1+L)%L])**2;}let ex=d.map(v=>Math.exp(-r*r*v/2));S[i][j]=S[j][i]=ex[1];H[i][j]=H[j][i]=(w*r*r*ab-g*r*(a[0]+b[0]))*ex[1]-ex[0]-ex[2];}
+return {S,H};}
+function solve(p){let {S,H}=mats(p),n=p.length,R=[],active=[];
+for(let i=0;i<n;i++){let v=new Float64Array(n);v[i]=1;for(let pass=0;pass<2;pass++)for(let x of R){let t=0;for(let j=0;j<n;j++)if(x[j])for(let k=0;k<n;k++)if(v[k])t+=x[j]*S[j][k]*v[k];for(let j=0;j<n;j++)v[j]-=t*x[j];}let norm=0;for(let j=0;j<n;j++)if(v[j])for(let k=0;k<n;k++)if(v[k])norm+=v[j]*S[j][k]*v[k];if(norm>1e-9){for(let j=0;j<n;j++)v[j]/=Math.sqrt(norm);R.push(v);active.push(i);}}
+let m=R.length,A=Array.from({length:m},()=>new Float64Array(m)),HR=R.map(x=>H.map(row=>row.reduce((s,v,k)=>s+v*x[k],0)));for(let i=0;i<m;i++)for(let j=0;j<=i;j++)A[i][j]=A[j][i]=R[i].reduce((s,v,k)=>s+v*HR[j][k],0);
+let shift=Math.max(...A.map((row,i)=>row[i]+row.reduce((s,x,j)=>s+(i===j?0:Math.abs(x)),0)))+1;
+let x=new Float64Array(m).fill(1/Math.sqrt(m));for(let it=0;it<4000;it++){let y=A.map((row,i)=>shift*x[i]-row.reduce((s,v,j)=>s+v*x[j],0)),nr=Math.hypot(...y);x=Float64Array.from(y,v=>v/nr);}
+let coeff=Array.from({length:n},(_,i)=>R.reduce((s,row,j)=>s+row[i]*x[j],0)),max=Math.max(...coeff.map(Math.abs)),q=coeff.map(v=>Math.round(v/max*1e12));let ss=0,hh=0;for(let i=0;i<n;i++)for(let j=0;j<n;j++){ss+=coeff[i]*coeff[j]*S[i][j];hh+=coeff[i]*coeff[j]*H[i][j];}return {n,m,shift,energy:hh/ss,p,q,active,norm:ss};}
+let base=profiles(3),m=new Map(base.map(p=>[p.join(),p]));for(let a=0;a<=4;a++)for(let b=0;b<=4-a;b++)for(let c=0;c<=4-a-b;c++)for(let d=0;d<=4-a-b-c;d++){let e=4-a-b-c-d,p=Array(L).fill(0);[a,b,c,d,e].forEach((v,j)=>p[(j-2+L)%L]=2*v);m.set(p.join(),p)}return [solve(base),solve([...m.values()])];
