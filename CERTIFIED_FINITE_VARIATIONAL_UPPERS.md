@@ -1798,3 +1798,11 @@ Actual Atom/Al_q0_s1_none Z=N13 fixed7+6, first dedicated explicit exact trial f
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/Al_q0_s1_none | −240.521447197241 Ha | −240.521447197241 | Full-Coulomb pure-doublet screened radial matched transfer |
+
+## Actual QDot2D three-electron ω=.28 structured rank-one width expansion (December 28)
+
+Literal QDot2D/harmonic_3_O_2_1_w0.28, two up one down, full continuum Jacobi Gaussian antisymmetry, exact COM ground ω and relative Coulomb. Frozen36 prior U2.236379441068158 effective Ha. Equal600 accepted SPD distinct candidate pools, nested60/84 per arm (different attempts/cost), structured pair-width rank-one physical directions versus generic exponent proposals. Independent alternate direct gradient/Woodbury, 110-digit π, all69,476 primitive visits/11,466 reverse pairs, exact base and four N/H0/C/λ interval enclosures, all1200 pool keys rebuilt by BigInt LCG, all selection fields identical, exact final fixed q. Structured60 U2.232447048467403, generic60 2.232931530575067; structured84 **2.232225524187224**, generic84 2.232570960175068. All four beat prior .0005 and nominal FN-DMC+2σ target2.2341, matched structured60/84 gains≥.000484482107663/.000345435987843, both .0002 PASS. Best rigorous upper improves prior≥.004153916880933 effective Ha, below printed projected FN-DMC center2.2339±.0001 by .001674475812776 and below its lower nominal2σ edge2.2337 by .001474475812776. Also lower than printed VMC2.2395±.0001 and projected CCSD2.23631 (no error quoted). Numerical variational improvement, not agreement within DMC interval, statistical contradiction, official record or actual ground lower/spin/orbital identity. No universal selector or cost claim. [Independent FULL PASS](research/certified-QDot2D-N3-w028-structured-Gaussian-rank84/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| QDot2D/harmonic_3_O_2_1_w0.28 | 2.232225524187224 effective Ha | 2.232225524187224 | Full-continuum antisymmetrized Jacobi Gaussian structured rank84 Rayleigh |

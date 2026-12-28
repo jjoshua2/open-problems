@@ -1,0 +1,21 @@
+{
+  "author": "f14438077332baa3d487815e78fd5dd552bd204c",
+  "note": "58330908f497d60c6d2dd9571eebee29b4cf840b",
+  "source": "028600bb6b5ab2667e7ef6d719b1b4bf51055986",
+  "compare": "ed7cd6fe33eb3cd640ba37861905514b11b81069",
+  "exactCode": "aadc38d23edbbb5cf0d62570fc8d28e149ce45df",
+  "exactRows": {
+    "base": "16259d463a31abd1a39c4e602eaf8e0b9e249806",
+    "structured60": "253cf000155d0fa3545455cbe0b2206dbdf1dc43",
+    "generic60": "6e60e3dd513be08ff2b46c4ba4052e0533effb89",
+    "structured84": "5114ab703a495a7a4a90622ac5a39cdea1eb2494",
+    "generic84": "806ba40a1c1f151e6c9002af751cee2b394e423c"
+  },
+  "poolCode": "8da0f7a37ece414fbd7e2642510be0461fda631f",
+  "poolRows": [
+    "676036d314fa2bc29159ae3db6dc0bbe1cb391e6",
+    "26c45d85538bdad2043ad9e8a6266398d615ea19"
+  ],
+  "priorPeer": "025a4fc8ae8b6884bf0596fbbeac9a08431c88ac",
+  "priorCode": "ffc3aed472ee24a594205f0a8f2ea7d3fefa8391"
+}
