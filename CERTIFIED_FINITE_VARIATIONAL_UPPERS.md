@@ -1858,3 +1858,11 @@ Natural uniform fixed finite subspace: all exchange-odd degree≤2 polynomials o
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | QDot2D/harmonic_3_O_2_1_w0.28 | 2.232169955439544 effective Ha | 2.232169955439544 | Exact angular-balanced 930-dim full-continuum finite-space Ritz |
+
+## Actual QDot N3 ω=.444445 angular-balanced 930-dimensional heldout finite minimum (December 28)
+
+Uniform exchange-odd all degree≤2 polynomials on 74 heldout-selected structured84 exponent matrices, 54×15+20×6=930, all angular sectors through |m|≤2, no selected L within finite cap. Same algorithm (not literal .28 exponents). All four blocks Gram SPD, scalar direct120-digit interval pivot151 nonwin, exact nearest-point LDL residual/inverse rescue passes (independent same120 replay and all55,932 scalar G/H entries nested under independent150digit). Alternate exact direct gradient/Wick tilt all55,650 triangle cells,198,480 primitive visits, exact prior84 embedded q, all four fixed rays. All8 Gram/shift point/residual proofs; finite minimum [3.24475910285,3.244759102854653] effective Ha, width4.653e−12, rounds nearest11dp3.24475910285, conservative physical U is upper endpoint. Material gain≥.000079624793609 versus previous exact U3.244838727648263 >.00005 and finite precision <1e−8 both prereg PASS. Nominal CCSD source frequency .444444557 vs literal .444445 noted, no reported σ. Standalone assembled from verified components, not separately executed in full at this frequency (syntax checked); actual unrestricted ground orbital/spin/true lower and accepted leaderboard eligibility not proved. [Independent FULL PASS](research/certified-QDot2D-N3-w0444445-angular-balanced-930/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| QDot2D/harmonic_3_O_2_1_w0.444445 | 3.244759102854653 effective Ha | 3.244759102854653 | Exact angular-balanced 930-dim full-continuum finite-space Ritz |
