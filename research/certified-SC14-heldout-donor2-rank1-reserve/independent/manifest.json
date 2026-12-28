@@ -1,0 +1,15 @@
+{
+  "scope": "independent FULL PASS",
+  "author": "d5868547078d02167ef072c666a22b142f102325",
+  "supplement": "7d48987de7ef1e9ba8fd26c55aeb2b2b758fddac",
+  "files": {
+    "README.md": "d275bde139a00f4593b9cf5c5c3524785efb1783",
+    "verify.js": "92901f02443730ce08768b4b19e38e7e9e2fb86a",
+    "peer-rows.json": "152d605d90a2db033d14c7c55edee9d26362347a"
+  },
+  "priorHist": "2cb6dcdf7b93ec587c192c35f1057e2b06de902e",
+  "priorHistPeer": "4cbaeaca961154d856edf39cf2af67a61ae3016a",
+  "activeLower": "3e16cf409944b33dc4e5e57988926fc2afc4de65",
+  "authorRows": "707d848a4238af9cdd09ded248c59bcf0b5338cd",
+  "rs1GlobalPeer": "7025cd827e4dc16161dd2a761032c329c3832077"
+}

@@ -8551,3 +8551,13 @@ Actual balanced 7+7 SC14 rs=.4/.9, prior actual S0/P0 even+odd closure. Fixed 16
 |---|---:|---:|---|---|
 | HEG3D/sc_14_P_7_7_0.4 | 9886145679841/1750000000000 Ha/e | 9886145679841/125000000000 | HEG3D-SC14-FIXED-TWO-COLUMN-DONOR-RESERVE | ready; independently exact full continuum two-column donor reserve lower |
 | HEG3D/sc_14_P_7_7_0.9 | 2502191927897/3500000000000 Ha/e | 2502191927897/250000000000 | HEG3D-SC14-FIXED-TWO-COLUMN-DONOR-RESERVE | ready; independently exact full continuum two-column donor reserve lower |
+
+## Actual SC14 rs=.8/.9/1 heldout unblended donor2 rank-one reserve (December 27)
+
+Actual SC14 7+7 rs=.8/.9/1 with prior true global S0/P0 identity, including rs1 all-odd closure peer7025cd827e4dc16161dd2a761032c329c3832077. Predeclared independent HF-perp spectral pole blend with donor2/3 and θ=.25/.5/.75: all18 nonwins; unblended donor3 and reserve-free controls fail. Ordinary predeclared unblended donor2 rank-one positivity reserve (not novel multi-column) improves all total lower endpoints to14.242063933305/10.055627761072/7.152965528051 Ha, gains .047550454928/.046860049484/.047279528051 over active (including latest .9 two-column). All .01 gates pass, .05 and near-MC fail. Fresh10 source reads, exact alternate3177 fields and1557 histogram entries,60 bisections independently reproduced. No U/gap/phase change. [Independent FULL PASS](research/certified-SC14-heldout-donor2-rank1-reserve/independent/README.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_14_P_7_7_0.8 | 2848412786661/2800000000000 Ha/e | 2848412786661/200000000000 | HEG3D-SC14-DONOR2-RANK1-RESERVE | ready; independently exact full continuum donor2 rank-one reserve lower |
+| HEG3D/sc_14_P_7_7_0.9 | 628476735067/875000000000 Ha/e | 628476735067/62500000000 | HEG3D-SC14-DONOR2-RANK1-RESERVE | ready; independently exact full continuum donor2 rank-one reserve lower |
+| HEG3D/sc_14_P_7_7_1 | 1021852218293/2000000000000 Ha/e | 7152965528051/1000000000000 | HEG3D-SC14-DONOR2-RANK1-RESERVE | ready; independently exact full continuum donor2 rank-one reserve lower |

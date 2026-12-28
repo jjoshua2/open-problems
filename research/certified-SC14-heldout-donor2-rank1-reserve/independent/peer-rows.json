@@ -1,0 +1,203 @@
+{
+  "count": 3177,
+  "out": [
+    {
+      "donor": 2,
+      "theta": 1,
+      "r": 8,
+      "primary": false,
+      "gate001": false,
+      "guard": "857507688455875000000000"
+    },
+    {
+      "donor": 2,
+      "theta": 1,
+      "r": 9,
+      "primary": false,
+      "gate001": false,
+      "guard": "830222561139719135802456"
+    },
+    {
+      "donor": 2,
+      "theta": 1,
+      "r": 10,
+      "primary": false,
+      "gate001": false,
+      "guard": "818439695046000000000000"
+    },
+    {
+      "donor": 2,
+      "theta": 2,
+      "r": 8,
+      "primary": false,
+      "gate001": false,
+      "guard": "888155061995750000000000"
+    },
+    {
+      "donor": 2,
+      "theta": 2,
+      "r": 9,
+      "primary": false,
+      "gate001": false,
+      "guard": "762506926460438271604926"
+    },
+    {
+      "donor": 2,
+      "theta": 2,
+      "r": 10,
+      "primary": false,
+      "gate001": false,
+      "guard": "689101047800000000000000"
+    },
+    {
+      "donor": 2,
+      "theta": 3,
+      "r": 8,
+      "primary": false,
+      "gate001": false,
+      "guard": "918802435535625000000000"
+    },
+    {
+      "donor": 2,
+      "theta": 3,
+      "r": 9,
+      "primary": false,
+      "gate001": false,
+      "guard": "694791291781157407407396"
+    },
+    {
+      "donor": 2,
+      "theta": 3,
+      "r": 10,
+      "primary": false,
+      "gate001": false,
+      "guard": "559762400554000000000000"
+    },
+    {
+      "donor": 2,
+      "theta": 4,
+      "r": 8,
+      "primary": true,
+      "newL": "14242063933305",
+      "gain": "47550454928",
+      "margin": "398267482075759795",
+      "plain": "-1057653892989535290975620"
+    },
+    {
+      "donor": 2,
+      "theta": 4,
+      "r": 9,
+      "primary": true,
+      "newL": "10055627761072",
+      "gain": "46860049484",
+      "margin": "832996338988927105",
+      "plain": "-1460986082847017797619058"
+    },
+    {
+      "donor": 2,
+      "theta": 4,
+      "r": 10,
+      "primary": true,
+      "newL": "7152965528051",
+      "gain": "47279528051",
+      "margin": "1065630392868200469",
+      "plain": "-1958934254579748290031329"
+    },
+    {
+      "donor": 3,
+      "theta": 1,
+      "r": 8,
+      "primary": false,
+      "gate001": false,
+      "guard": "823313912758791666666662"
+    },
+    {
+      "donor": 3,
+      "theta": 1,
+      "r": 9,
+      "primary": false,
+      "gate001": false,
+      "guard": "799828093853422839506172"
+    },
+    {
+      "donor": 3,
+      "theta": 1,
+      "r": 10,
+      "primary": false,
+      "gate001": false,
+      "guard": "791084674488333333333324"
+    },
+    {
+      "donor": 3,
+      "theta": 2,
+      "r": 8,
+      "primary": false,
+      "gate001": false,
+      "guard": "819767510601583333333324"
+    },
+    {
+      "donor": 3,
+      "theta": 2,
+      "r": 9,
+      "primary": false,
+      "gate001": false,
+      "guard": "701717991887845679012345"
+    },
+    {
+      "donor": 3,
+      "theta": 2,
+      "r": 10,
+      "primary": false,
+      "gate001": false,
+      "guard": "634391006684666666666662"
+    },
+    {
+      "donor": 3,
+      "theta": 3,
+      "r": 8,
+      "primary": false,
+      "gate001": false,
+      "guard": "816221108444374999999986"
+    },
+    {
+      "donor": 3,
+      "theta": 3,
+      "r": 9,
+      "primary": false,
+      "gate001": false,
+      "guard": "603607889922268518518517"
+    },
+    {
+      "donor": 3,
+      "theta": 3,
+      "r": 10,
+      "primary": false,
+      "gate001": false,
+      "guard": "477697338880999999999986"
+    },
+    {
+      "donor": 3,
+      "theta": 4,
+      "r": 8,
+      "primary": false,
+      "gate001": false,
+      "guard": "812674706287166666666662"
+    },
+    {
+      "donor": 3,
+      "theta": 4,
+      "r": 9,
+      "primary": false,
+      "gate001": false,
+      "guard": "505497787956691358024690"
+    },
+    {
+      "donor": 3,
+      "theta": 4,
+      "r": 10,
+      "primary": false,
+      "gate001": false,
+      "guard": "321003671077333333333324"
+    }
+  ]
+}
