@@ -2258,3 +2258,12 @@ Actual Holstein/chain_16_A_f8_w1_g1.5, N8, t=ω=1, g1.5, antiperiodic, full osci
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Holstein/chain_16_A_f8_w1_g1.5 | −22.303858429643 t | −22.303858429643 | Exact fixed-phonon-frame projected electronic residual upper |
+
+
+## Actual P6 spinless N3 Holstein complete rank16 finite eigenminimum (December 28)
+
+Actual Holstein/chain_6_P_f3_w1_g1.5, periodic6, N3, ω=t=1, g=1.5, exact centered-coupling conversion. Same full finite rank≤16 Fock space (1,492,260 physical states,125847 symmetry orbits), no artificial top-rank Schur potential. Old positive q start, fixed1200 unshifted power proposal; frozen new positive integer coefficients and all-row exact proof, independent all physical rows in 26 old/new SHA chunks, actual5,372,136 CAR directed incl895,356 seam,3,255,840 each oscillator up/down. Exact finite stoquastic positive congruence proves all-row Collatz lower, exact normalized Rayleigh upper; full physical trial form-domain upper, not global lower. **Finite min [−8.584287186262,−8.584287186261] total t**, common report−8.58428719, sigma null, physical U strict gain≥.000487045527, below strongest listed VMC−8.5794±.0012 by.004887186261 (prelock≥.004 PASS). Exact-stochastic GFMC−8.583±.006 separate/consistent, existing global L−8.584636 unchanged, physical width≤.000348813739 not finite precision. Instance absent from open Arena due GFMC exact-stochastic row; main QMBL §8.3 potential deterministic submission only subject to maintainers, no duplicate issue/PR, no accepted result/phase or GFMC claim. [Independent FULL PASS](research/qmbl-Holstein-P6-N3-w1-g1p5-deterministic-M16/audit/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Holstein/chain_6_P_f3_w1_g1.5 | −8.584287186261 t | −8.584287186261 | Exact full rank16 finite-space eigenminimum upper |

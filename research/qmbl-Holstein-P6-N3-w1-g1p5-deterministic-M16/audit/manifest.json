@@ -1,0 +1,13 @@
+{
+  "kind": "independent FULL PASS P6 Holstein rank16 deterministic finite minimum, NOT open Arena",
+  "author": "cd095d1a413ebf149eec10cd306e6307ffab67d0",
+  "source": "331226c334a704341beebb4e10f3acb8eef4ec42",
+  "priorPeer": "7a94ea0f38aeae349c97c394ab62b5179ee047b8",
+  "qNew": "ad43ebc98c6745c172010e61cf4edb45eb831622",
+  "qOld": "c17f5f8a78c6ffab40b51c843a931c67e3278e4f",
+  "code": "249076bf1e1c678a4eac25bf2637cbe7faa3b7a5",
+  "receipt": "840ad1f356bb8f61630abd1f90b1ce3c21567e77",
+  "note": "682a6938e81f8ebf65ff0c3c0f627f974807286a",
+  "arena": "7b2487d55f5dc49b7822afcbfe8d2ef105dafe7e",
+  "rules": "205e4f47964f390648b219da118705504f92b896"
+}
