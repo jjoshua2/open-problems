@@ -1,0 +1,268 @@
+[
+  {
+    "d": "0.5",
+    "path": "data/HEG3D/sc_14_P_7_7_0.5.json",
+    "ref": "main",
+    "sha": "149a74c455ba3b2acbc3035bfc09d1c4c64f1eec",
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 0.5,
+      "twist": "Gamma"
+    },
+    "targets": [
+      [
+        47.782276,
+        0.00001,
+        "VMC",
+        "SJB",
+        "single determinant"
+      ],
+      [
+        47.780736,
+        0.00001,
+        "FN-DMC",
+        "SJB",
+        "extrapolated: Δτ → 0"
+      ],
+      [
+        47.779566,
+        0.00006,
+        "VMC",
+        "FermiNet",
+        "1 dense determinant, 4 layers 256/32"
+      ],
+      [
+        47.777576,
+        0.00006,
+        "VMC",
+        "FermiNet",
+        "16 dense determinants, 4 layers 256/32"
+      ],
+      [
+        47.780206,
+        0.00007,
+        "VMC",
+        "FermiNet",
+        "1 block determinant, 4 layers 256/32"
+      ],
+      [
+        47.778896,
+        0.00006,
+        "VMC",
+        "FermiNet",
+        "16 block determinants, 4 layers 256/32"
+      ],
+      [
+        47.771616,
+        0.0003,
+        "FCIQMC",
+        null,
+        "initiator (n_add = 3); extrapolated: 1/M → 0 (complete basis)"
+      ],
+      [
+        47.772616,
+        0.0007,
+        "FCIQMC",
+        null,
+        "initiator (n_add = 3), run at 1850 spin orbitals; extrapolated: 1/M → 0 (complete basis)"
+      ],
+      [
+        47.775416,
+        0.0006,
+        "ph-AFQMC",
+        "RHF",
+        "single-determinant RHF trial, basis M = 2109 plane waves (4218 spin orbitals), time step 0.005 a.u., 2880 walkers; PAUXY"
+      ],
+      [
+        47.773846,
+        0.0000896,
+        "FCIQMC",
+        null,
+        "(i)FCIQMC; initiator used for M > 358 at rs=0.5 (txt line 253-255); CBS value estimated as footnote g; extrapolated: 1/M → 0 (complete basis)"
+      ],
+      [
+        47.773716,
+        0.000196,
+        "Transcorrelated FCIQMC",
+        null,
+        "i-FCIQMC (initiator 3.0, semi-stochastic, |D| = 10000) on the transcorrelated Hamiltonian with the basis-adapted correlation factor of Eq. (22); three-body operator dropped except its RPA-type two-body contraction (Eq. 25); largest basis M = 1850 spin orbitals, no fit (txt line 691-704: 'such an fit is not necessary')"
+      ]
+    ]
+  },
+  {
+    "d": "0.5",
+    "path": "data/HEG3D/sc_14_P_7_7_0.5.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "149a74c455ba3b2acbc3035bfc09d1c4c64f1eec",
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 0.5,
+      "twist": "Gamma"
+    },
+    "targets": [
+      [
+        47.782276,
+        0.00001,
+        "VMC",
+        "SJB",
+        "single determinant"
+      ],
+      [
+        47.780736,
+        0.00001,
+        "FN-DMC",
+        "SJB",
+        "extrapolated: Δτ → 0"
+      ],
+      [
+        47.779566,
+        0.00006,
+        "VMC",
+        "FermiNet",
+        "1 dense determinant, 4 layers 256/32"
+      ],
+      [
+        47.777576,
+        0.00006,
+        "VMC",
+        "FermiNet",
+        "16 dense determinants, 4 layers 256/32"
+      ],
+      [
+        47.780206,
+        0.00007,
+        "VMC",
+        "FermiNet",
+        "1 block determinant, 4 layers 256/32"
+      ],
+      [
+        47.778896,
+        0.00006,
+        "VMC",
+        "FermiNet",
+        "16 block determinants, 4 layers 256/32"
+      ],
+      [
+        47.771616,
+        0.0003,
+        "FCIQMC",
+        null,
+        "initiator (n_add = 3); extrapolated: 1/M → 0 (complete basis)"
+      ],
+      [
+        47.772616,
+        0.0007,
+        "FCIQMC",
+        null,
+        "initiator (n_add = 3), run at 1850 spin orbitals; extrapolated: 1/M → 0 (complete basis)"
+      ],
+      [
+        47.775416,
+        0.0006,
+        "ph-AFQMC",
+        "RHF",
+        "single-determinant RHF trial, basis M = 2109 plane waves (4218 spin orbitals), time step 0.005 a.u., 2880 walkers; PAUXY"
+      ],
+      [
+        47.773846,
+        0.0000896,
+        "FCIQMC",
+        null,
+        "(i)FCIQMC; initiator used for M > 358 at rs=0.5 (txt line 253-255); CBS value estimated as footnote g; extrapolated: 1/M → 0 (complete basis)"
+      ],
+      [
+        47.773716,
+        0.000196,
+        "Transcorrelated FCIQMC",
+        null,
+        "i-FCIQMC (initiator 3.0, semi-stochastic, |D| = 10000) on the transcorrelated Hamiltonian with the basis-adapted correlation factor of Eq. (22); three-body operator dropped except its RPA-type two-body contraction (Eq. 25); largest basis M = 1850 spin orbitals, no fit (txt line 691-704: 'such an fit is not necessary')"
+      ]
+    ]
+  },
+  {
+    "d": "0.6",
+    "path": "data/HEG3D/sc_14_P_7_7_0.6.json",
+    "ref": "main",
+    "sha": "08a58723325adeec67d3bf44093a9ee07e471318",
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 0.6,
+      "twist": "Gamma"
+    },
+    "targets": [
+      [
+        31.05382378,
+        0.0022619548,
+        "VMC",
+        "SJB",
+        "plane-wave determinant"
+      ]
+    ]
+  },
+  {
+    "d": "0.6",
+    "path": "data/HEG3D/sc_14_P_7_7_0.6.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "08a58723325adeec67d3bf44093a9ee07e471318",
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 0.6,
+      "twist": "Gamma"
+    },
+    "targets": [
+      [
+        31.05382378,
+        0.0022619548,
+        "VMC",
+        "SJB",
+        "plane-wave determinant"
+      ]
+    ]
+  },
+  {
+    "d": "0.7",
+    "path": "data/HEG3D/sc_14_P_7_7_0.7.json",
+    "ref": "main",
+    "sha": "57fdbe5da52df5508d9decec020197ff61e79925",
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 0.7,
+      "twist": "Gamma"
+    },
+    "targets": [
+      [
+        21.21009184,
+        0.001781283,
+        "VMC",
+        "SJB",
+        "plane-wave determinant"
+      ]
+    ]
+  },
+  {
+    "d": "0.7",
+    "path": "data/HEG3D/sc_14_P_7_7_0.7.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "57fdbe5da52df5508d9decec020197ff61e79925",
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 0.7,
+      "twist": "Gamma"
+    },
+    "targets": [
+      [
+        21.21009184,
+        0.001781283,
+        "VMC",
+        "SJB",
+        "plane-wave determinant"
+      ]
+    ]
+  }
+]

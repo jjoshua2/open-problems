@@ -1,0 +1,20 @@
+{
+  "files": {
+    "author-manifest.json": "7c738a36bb85fd31d6eac852fb4b9f829fb87ce9",
+    "author-rows.json": "a54d8cb83f90521532a8418b39eb87094882109c",
+    "prereg.json": "8bbf4fa6f1df8810d099d80084808d9892098655",
+    "sources.json": "8680de8f1c5ff1766fa5e3d0a444b80f8a9ddc26",
+    "prior-56.md": "1c3380ab177b40ca738643070a79c2292bed8bd3",
+    "prior-7.md": "bef1dc48f7e72abe3326d99c78711030d9549ec2",
+    "column.json": "334e8f53444838456d0e22e0a6c0b5cab2dc6cf5",
+    "lower.csv": "510ee3e0f4a203ac56ce7b931962b3b2430be1b9",
+    "upper.md": "1c71b86af84eb1fb77da694d4fd918787931d219",
+    "column-peer.md": "4e2519432cbd57bda22c90b7be6d4262b9d3561f",
+    "rs2-constants-peer.md": "b1a3f267a7431730f5c70f1e14618c6fce0183b4",
+    "peer-rows.json": "92a07a5a9553e4cdff334e60838ed96437bab602",
+    "peer.js": "597cb84a24c72a84c1588c31a6fa1d40f6c7c0a7",
+    "README.md": "6112f68e534b2fcfec70fde256bcc3aa5dce3aae"
+  },
+  "author": "7c738a36bb85fd31d6eac852fb4b9f829fb87ce9",
+  "status": "independent FULL PASS"
+}

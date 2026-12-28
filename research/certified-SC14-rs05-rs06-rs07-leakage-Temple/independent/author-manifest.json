@@ -1,0 +1,15 @@
+{
+  "pre": "8bbf4fa6f1df8810d099d80084808d9892098655",
+  "note": "837ad762b406b46dd812f97673448206a6ceb41d",
+  "code": "1a244623259a15a78ff0e420740934e7d866bde1",
+  "rows": "a54d8cb83f90521532a8418b39eb87094882109c",
+  "src": "8680de8f1c5ff1766fa5e3d0a444b80f8a9ddc26",
+  "prior": {
+    "0.5": ".5/.6 prior",
+    "peer56": "1c3380ab177b40ca738643070a79c2292bed8bd3",
+    "peer7": "bef1dc48f7e72abe3326d99c78711030d9549ec2",
+    "column": "334e8f53444838456d0e22e0a6c0b5cab2dc6cf5",
+    "lower": "510ee3e0f4a203ac56ce7b931962b3b2430be1b9",
+    "upper": "1c71b86af84eb1fb77da694d4fd918787931d219"
+  }
+}
