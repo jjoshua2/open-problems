@@ -1,0 +1,40 @@
+{
+  "status": "physical spin/momentum exclusion, weighted gate NONWIN",
+  "prelock": "ae31c00f67d81ccdfe15496c4c61f7ca525c59c0",
+  "code": "06e3c7c0e55b8ee49037386e92b643f141e23599",
+  "rows": "b4bc72d40929215fd7746f6e682ef6c3cdc0a11a",
+  "source": "c51c53b223751a5e19f466edb2057fd9a8734286",
+  "note": "84c94ba040fdf988168faffbbc34edb415dcedc8",
+  "stats": {
+    "0": {
+      "dim": 3312400,
+      "P": 16,
+      "free": 9,
+      "scalar": 9,
+      "weighted": 9,
+      "actions": 2800,
+      "children": 2367,
+      "links": 2520
+    },
+    "1": {
+      "dim": 2446080,
+      "P": 6,
+      "free": 11,
+      "scalar": 11,
+      "weighted": 11,
+      "actions": 972,
+      "children": 870,
+      "links": 882
+    },
+    "2": {
+      "dim": 960960,
+      "P": 0,
+      "free": 16,
+      "scalar": 16,
+      "weighted": 16,
+      "actions": 0,
+      "children": 0,
+      "links": 0
+    }
+  }
+}

@@ -1,0 +1,16 @@
+function peer(rows){
+let eps=Array.from({length:16},(_,k)=>[-2,0,2,0][k>>2]+[-2,0,2,0][k%4]),moment=a=>{let x=0,y=0;for(let k of a){x+=k>>2;y+=k%4}return (x%4)*4+y%4},sum=a=>a.reduce((s,x)=>s+eps[x],0),mask=a=>a.reduce((s,k)=>s+2**k,0),key=(a,b)=>mask(a)*65536+mask(b),all=[];
+for(let n=2;n<=6;n++){let A=[],rec=(j,b)=>{if(b.length===n){A.push({a:b,t:sum(b),k:moment(b),m:mask(b)});return}for(let i=j;i<16;i++)rec(i+1,b.concat(i))};rec(0,[]);all[n]=A}
+let add=(a,b)=>(((a>>2)+(b>>2))%4)*4+((a%4+b%4)%4),sub=(a,b)=>(((a>>2)-(b>>2)+4)%4)*4+((a%4-b%4+4)%4),gcd=(a,b)=>b?gcd(b,a%b):a<0n?-a:a,lcm=(a,b)=>a/gcd(a,b)*b,act=(a,h,p)=>{let b=a.slice(),s=h%2?-1:1;b.splice(h,1);if(b.includes(p))return null;let j=b.findIndex(x=>x>p);if(j<0)j=b.length;b.splice(j,0,p);if(j%2)s=-s;return[b,s]},ldl=A=>{let B=A.map(a=>a.slice()),p=[],d=1n;for(let k=0;k<B.length;k++){let x=B[k][k];p.push(String(x));if(x<=0n)return p;for(let i=k+1;i<B.length;i++)for(let j=k+1;j<B.length;j++){let a=B[i][j]*x-B[i][k]*B[k][j];if(a%d)throw Error('div');B[i][j]=a/d}d=x}return p};
+let out=[],actions=0;for(let M=0;M<=2;M++){let sec=Array.from({length:16},()=>({count:0,min:100,qmin:100,P:[]}));for(let a of all[4+M])for(let b of all[4-M]){let k=add(a.k,b.k),t=a.t+b.t,r=sec[k];r.count++;r.min=Math.min(r.min,t);if(t<=-19)r.P.push([a,b]);else r.qmin=Math.min(r.qmin,t)}
+for(let K=0;K<16;K++){let a=rows.find(x=>x.M===M&&x.K===K),r=sec[K];if(a.count!==r.count||a.min!==r.min||a.qmin!==r.qmin||a.n!==r.P.length)throw Error('census');let n=r.P.length;if(!n){out.push({M,K,n,free:true,count:r.count,min:r.min,qmin:r.qmin});continue}
+let byid=new Map(r.P.map(([u,d])=>[key(u.a,d.a),[u,d]])),P=a.P.map(([u,d,t])=>{let q=byid.get(u*65536+d);if(!q||q[0].t+q[1].t!==t)throw Error('P');return q}),ids=new Map(a.P.map(([u,d],i)=>[u*65536+d,i])),V=Array.from({length:n},()=>Array(n).fill(0n)),Q=new Map,acts=0;
+for(let [i,[u,d]] of P.entries())for(let h=0;h<u.a.length;h++)for(let j=0;j<d.a.length;j++)for(let delta=0;delta<16;delta++){let x=act(u.a,h,add(u.a[h],delta)),y=act(d.a,j,sub(d.a[j],delta));if(!x||!y)continue;acts++;let id=key(x[0],y[0]),v=BigInt(x[1]*y[1]),T=sum(x[0])+sum(y[0]);if(add(moment(x[0]),moment(y[0]))!==K)throw Error('mom');if(ids.has(id))V[ids.get(id)][i]+=v;else{let z=Q.get(id)||{d:BigInt(40*T+723),v:Array(n).fill(0n)};z.v[i]+=v;Q.set(id,z)}}
+let den=[...Q.values()].reduce((s,x)=>lcm(s,8n*x.d),40n),g=BigInt(40*r.qmin+723),ds=320n*(g+80n*BigInt(4-M)),A=V.map((x,i)=>x.map((v,j)=>v*g*40n+(i===j?BigInt(40*a.P[i][2]+723)*ds/40n:0n))),B=V.map((x,i)=>x.map((v,j)=>v*den/8n+(i===j?BigInt(40*a.P[i][2]+723)*den/40n:0n))),links=0;
+for(let {d,v} of Q.values()){links+=v.filter(x=>x!==0n).length;for(let i=0;i<n;i++)for(let j=0;j<n;j++)B[i][j]-=5n*v[i]*v[j]*(den/(8n*d))}
+let s=JSON.stringify(A.map(x=>x.map(String))),bv=B.map(x=>x.map(String)),vv=V.map(x=>x.map(String)),scalarPiv=ldl(A),weightedPiv=ldl(B);
+for(let [k,v]of Object.entries({acts,children:Q.size,links,den:String(den),denSc:String(ds),V:vv,B:bv,scalarPiv,weightedPiv}))if(JSON.stringify(a[k])!==JSON.stringify(v))throw Error(M+','+K+' '+k);
+actions+=acts;out.push({M,K,n,count:r.count,min:r.min,qmin:r.qmin,acts,children:Q.size,links,den:String(den),denSc:String(ds),V:vv,B:bv,scalarPiv,weightedPiv})}}
+return {out,actions,eps}}
+
+// Run peer(authorRows.rows), exact comparison with frozen chart ordering only.

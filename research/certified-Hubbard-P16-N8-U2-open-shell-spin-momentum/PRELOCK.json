@@ -1,0 +1,10 @@
+{
+  "source": "86f32a22b198eb9aba9a32c5ad9efb6ca5d6482e",
+  "index": "eca522e56b9162e0cd37b5ed3b242692e04d5749",
+  "id": "Hubbard/square_16_P_4_2",
+  "literal": "4x4 P 32 bonds N8=4+4 t=1 U=2 unshifted",
+  "donor": "nested 5+3 pure S1 K0 Slater: majority all5 closed negative shells, minority k0 and ±x, exact U=-18.125; spin lowered to M0",
+  "threshold": "E=-18.075=U+.05",
+  "gates": "fixed S≥2 floor M2≥-18 gives ≥.125 actual ground separation; primary weighted improvement over free/scalar at least2 added M0 sectors or isolate unique lowest S1 multiplet with exact U and physical inertia; no S0/S1 ordering absent proof; preserve nonwins",
+  "method": "full M0/M1/M2 momentum/kinetic census, all D CAR couplings P=T<E, weighted positive Q denominator, exact full rank2 control and Sylvester; no retune. cap128 P/block,250000 actions, prior square16 N10 different closed-shell."
+}

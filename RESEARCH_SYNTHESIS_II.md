@@ -1419,3 +1419,8 @@ Actual N3 QDot ω=.28 and literal .444445 full ground angular/spin/count proofs 
 ## tV36 second fixed residual support holdout (December 28)
 
 [Independent exact continuation](research/certified-tV36-V0.1-second-exterior-Jacobi/independent/README.md): starting from strongest audited2591-mask ray, second fixed2048 exterior Jacobi vs raw residual selection with exact full physical H action and rounded scalar 2D proposal. At a small remaining nominal ED gap5.180981175358µt, Jacobi gain1.397404875µt (26.9718% passes25%), ordinary1.265839826µt (24.4324% nonwin), strict matched difference only .131565047µt total. Both are exact feasible upper improvements, nominal gap3.783576301µt remains, no new pole/lower or general superiority. Full exact external selection, matched structural budget; no cap sweep.
+
+
+## Open-shell heldout Hubbard P16 N8 U2: state constraints, Schur transfer nonwin (December 28)
+
+[Independent full physical spin/momentum audit](research/certified-Hubbard-P16-N8-U2-open-shell-spin-momentum/independent/README.md): nested pure S1 K0 Slater upper−18.125, M2 kinetic floor−18 excludes all S≥2 by≥.125t. Fixed E−18.075 free excludes9 M0/11 M1 sectors; all twelve nonempty M0/M1 low blocks fail both scalar and weighted Schur sufficient conditions despite exact full couplings, unlike prior P16 N10 closed-shell transfer. Ground singlet/triplet ordering unresolved; identified exact allowed joint candidates, no general failure theorem. Preserve nonwin, no retuning.
