@@ -1,0 +1,10 @@
+function polygon4(){let D=10n**14n,S=10n**24n,fl=(a,b)=>a>=0n?a/b:-((-a+b-1n)/b),ce=(a,b)=>-fl(-a,b),r=(a,b=1n)=>b<0n?[-a,-b]:[a,b],cmp=(a,b)=>a[0]*b[1]-b[0]*a[1],add=(a,b)=>r(a[0]*b[1]+b[0]*a[1],a[1]*b[1]),sub=(a,b)=>add(a,[-b[0],b[1]]),mul=(a,b)=>r(a[0]*b[0],a[1]*b[1]),div=(a,b)=>r(a[0]*b[1],a[1]*b[0]),ext=a=>[a.reduce((x,y)=>cmp(x,y)<0n?x:y),a.reduce((x,y)=>cmp(x,y)>0n?x:y)],ticks=a=>ext(a).map((x,i)=>String((i?ce:fl)(x[0]*S,x[1]))),out=[];
+let ht=[12n*130773167904650n,12n*130773167904674n],hf=[16n*80076627063582n,16n*80076627068125n];
+for(let U of [79481728697708n,79492678531535n]){
+let L=79089165438728n,L3=149455140921295n,L6=30405949635579n,con=[[-1n,0n,-16n*L],[1n,0n,16n*U],[-3n,-1n,-36n*L3],[-3n,1n,-72n*L6],[0n,-1n,-ht[0]]],vs=[];
+for(let i=0;i<con.length;i++)for(let j=i+1;j<con.length;j++){let [a,b,c]=con[i],[x,y,z]=con[j],de=a*y-b*x;if(!de)continue;let F=c*y-b*z,t=a*z-c*x;if(de<0n){F=-F;t=-t;de=-de}if(con.some(([a,b,c])=>a*F+b*t>c*de))continue;vs.push({F:r(F,de*D),t:r(t,de*D),ij:[i,j]})}
+let Ts=[],Vs=[],As=[],Ds=[],Bs=[],Cs=[];
+for(let {F,t}of vs){Ts.push(t);Vs.push(mul(sub(F,t),r(5n,2n)));for(let h of ht)for(let f of hf){let A=sub(t,r(h,D));if(A[0]<0n)A=r(0n);let delta=sub(r(f,D),F),B=add(A,delta);if(delta[0]<=0n||B[0]<=0n)throw Error("positivity");As.push(A);Ds.push(delta);Bs.push(B);Cs.push(div(A,B))}}
+let [al,au]=ext(As),[dl,du]=ext(Ds),ind=[div(al,add(al,du)),div(au,add(au,dl))],gain=sub(ext(Cs)[0],ind[0]),phys=(a,k)=>ticks(a.map(x=>mul(x,k)));
+out.push({U:String(U),vs:vs.map(v=>({F:v.F.map(String),t:v.t.map(String),ij:v.ij})),t:ticks(Ts),v:ticks(Vs),A:ticks(As),delta:ticks(Ds),B:ticks(Bs),ratio:ticks(Cs),ind:ticks(ind),gain:ticks([gain]),physical:{T:phys(Ts,r(25n,4n)),V:phys(Vs,r(5n,2n)),A:phys(As,r(25n,4n)),delta:phys(Ds,r(25n,4n)),B:phys(Bs,r(25n,4n))}})}return out
+}

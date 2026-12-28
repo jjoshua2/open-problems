@@ -1,0 +1,872 @@
+{
+  "exact": [
+    {
+      "dim": 3,
+      "K": 12,
+      "hist": {
+        "1": 12,
+        "2": 24,
+        "4": 6
+      },
+      "exchange": [
+        "20892228129960000000000000",
+        "20892228130087500000000000"
+      ],
+      "directHF": [
+        "80076627063559375000000000",
+        "80076627068114000000000000"
+      ],
+      "th": [
+        "15692780148558000000000000",
+        "15692780148560880000000000"
+      ],
+      "fh": [
+        "12812260330173120000000000",
+        "12812260330900000000000000"
+      ],
+      "rows": [
+        {
+          "u": "79481728697708",
+          "v": [
+            [
+              "9886145679841/781250000000",
+              "396026283026919/25000000000000"
+            ],
+            [
+              "9886145679841/781250000000",
+              "200881445912157/12500000000000"
+            ],
+            [
+              "19870432174427/1562500000000",
+              "7846390074279/500000000000"
+            ],
+            [
+              "19870432174427/1562500000000",
+              "203236825466037/12500000000000"
+            ],
+            [
+              "63518450971847/5000000000000",
+              "7846390074279/500000000000"
+            ],
+            [
+              "63518450971847/5000000000000",
+              "405469671137283/25000000000000"
+            ]
+          ],
+          "res": {
+            "t": [
+              "15692780148558000000000000",
+              "16258946037282960000000000"
+            ],
+            "v": [
+              "-8854673614124200000000000",
+              "-7439258892311800000000000"
+            ],
+            "A": [
+              "0",
+              "566165888724960000000000"
+            ],
+            "delta": [
+              "95183738539840000000000",
+              "157993860703520000000000"
+            ],
+            "B": [
+              "95183738539840000000000",
+              "661349627991680000000000"
+            ],
+            "ratio": [
+              "0",
+              "856076521985051239740638"
+            ],
+            "ind": [
+              "0",
+              "856076521985051239740638"
+            ],
+            "gain": [
+              "0",
+              "0"
+            ],
+            "physical": {
+              "T": [
+                "98079875928487500000000000",
+                "101618412733018500000000000"
+              ],
+              "V": [
+                "-22136684035310500000000000",
+                "-18598147230779500000000000"
+              ],
+              "A": [
+                "0",
+                "3538536804531000000000000"
+              ],
+              "delta": [
+                "594898365874000000000000",
+                "987461629397000000000000"
+              ],
+              "B": [
+                "594898365874000000000000",
+                "4133435174948000000000000"
+              ]
+            }
+          }
+        },
+        {
+          "u": "79492678531535",
+          "v": [
+            [
+              "9886145679841/781250000000",
+              "396026283026919/25000000000000"
+            ],
+            [
+              "9886145679841/781250000000",
+              "200881445912157/12500000000000"
+            ],
+            [
+              "15898535706307/1250000000000",
+              "7846390074279/500000000000"
+            ],
+            [
+              "15898535706307/1250000000000",
+              "203302524468999/12500000000000"
+            ],
+            [
+              "63518450971847/5000000000000",
+              "7846390074279/500000000000"
+            ],
+            [
+              "63518450971847/5000000000000",
+              "405469671137283/25000000000000"
+            ]
+          ],
+          "res": {
+            "t": [
+              "15692780148558000000000000",
+              "16264201957519920000000000"
+            ],
+            "v": [
+              "-8863433481185800000000000",
+              "-7434878958781000000000000"
+            ],
+            "A": [
+              "0",
+              "571421808961920000000000"
+            ],
+            "delta": [
+              "93431765127520000000000",
+              "157993860703520000000000"
+            ],
+            "B": [
+              "93431765127520000000000",
+              "664853574816320000000000"
+            ],
+            "ratio": [
+              "0",
+              "859470161899210891088231"
+            ],
+            "ind": [
+              "0",
+              "859470161899210891088231"
+            ],
+            "gain": [
+              "0",
+              "0"
+            ],
+            "physical": {
+              "T": [
+                "98079875928487500000000000",
+                "101651262234499500000000000"
+              ],
+              "V": [
+                "-22158583702964500000000000",
+                "-18587197396952500000000000"
+              ],
+              "A": [
+                "0",
+                "3571386306012000000000000"
+              ],
+              "delta": [
+                "583948532047000000000000",
+                "987461629397000000000000"
+              ],
+              "B": [
+                "583948532047000000000000",
+                "4155334842602000000000000"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dim": 2,
+      "K": 24,
+      "hist": {
+        "1": 24,
+        "2": 16,
+        "4": 12,
+        "5": 16,
+        "8": 4
+      },
+      "exchange": [
+        "66335244166057402346639225",
+        "66335244166057402346650116"
+      ],
+      "directHF": [
+        "10907389314558925376125194",
+        "10907389319346232740957019"
+      ],
+      "th": [
+        "8377580409572781969232383",
+        "8377580409572781969235115"
+      ],
+      "fh": [
+        "2726847328639731344031298",
+        "2726847329836558185239255"
+      ],
+      "rows": [
+        {
+          "u": "9114238202352",
+          "v": [
+            [
+              "1291383/2000000",
+              "70877617/8000000"
+            ],
+            [
+              "1291383/2000000",
+              "9333927/1000000"
+            ],
+            [
+              "569639887647/250000000000",
+              "8451485112353/1000000000000"
+            ],
+            [
+              "569639887647/250000000000",
+              "1574957887647/125000000000"
+            ]
+          ],
+          "res": {
+            "t": [
+              "8451485112353000000000000000000",
+              "12599663101176000000000000000000"
+            ],
+            "v": [
+              "-20642207101176000000000000000000",
+              "-12345851123530000000000000000000"
+            ],
+            "A": [
+              "73904702780218030764885000000",
+              "4222082691603218030767617000000"
+            ],
+            "delta": [
+              "448287778051731344031298000000",
+              "2081155829836558185239255000000"
+            ],
+            "B": [
+              "522192480831949374796183000000",
+              "4670370470851776216006872000000"
+            ],
+            "ratio": [
+              "141527703526274434180082739134",
+              "904014514273671485446121905979"
+            ],
+            "ind": [
+              "34293562367122677709912742574",
+              "904014514273671485446121905979"
+            ],
+            "gain": [
+              "107234141159151756470169996560",
+              "107234141159151756470169996561"
+            ],
+            "physical": {
+              "T": [
+                "33805940449412000000000000000000",
+                "50398652404704000000000000000000"
+              ],
+              "V": [
+                "-41284414202352000000000000000000",
+                "-24691702247060000000000000000000"
+              ],
+              "A": [
+                "295618811120872123059540000000",
+                "16888330766412872123070468000000"
+              ],
+              "delta": [
+                "1793151112206925376125192000000",
+                "8324623319346232740957020000000"
+              ],
+              "B": [
+                "2088769923327797499184732000000",
+                "18681481883407104864027488000000"
+              ]
+            }
+          }
+        },
+        {
+          "u": "9128678535902",
+          "v": [
+            [
+              "1291383/2000000",
+              "70877617/8000000"
+            ],
+            [
+              "1291383/2000000",
+              "9333927/1000000"
+            ],
+            [
+              "4564339267951/2000000000000",
+              "67604660732049/8000000000000"
+            ],
+            [
+              "4564339267951/2000000000000",
+              "12606883267951/1000000000000"
+            ]
+          ],
+          "res": {
+            "t": [
+              "8450582591506125000000000000000",
+              "12606883267951000000000000000000"
+            ],
+            "v": [
+              "-20649427267951000000000000000000",
+              "-12336825915061250000000000000000"
+            ],
+            "A": [
+              "73002181933343030764885000000",
+              "4229302858378218030767617000000"
+            ],
+            "delta": [
+              "444677694664231344031298000000",
+              "2081155829836558185239255000000"
+            ],
+            "B": [
+              "517679876597574374796183000000",
+              "4673980554239276216006872000000"
+            ],
+            "ratio": [
+              "141018001789778200446858796227",
+              "904861030203735904537377365602"
+            ],
+            "ind": [
+              "33888963360381773157032966749",
+              "904861030203735904537377365602"
+            ],
+            "gain": [
+              "107129038429396427289825829478",
+              "107129038429396427289825829479"
+            ],
+            "physical": {
+              "T": [
+                "33802330366024500000000000000000",
+                "50427533071804000000000000000000"
+              ],
+              "V": [
+                "-41298854535902000000000000000000",
+                "-24673651830122500000000000000000"
+              ],
+              "A": [
+                "292008727733372123059540000000",
+                "16917211433512872123070468000000"
+              ],
+              "delta": [
+                "1778710778656925376125192000000",
+                "8324623319346232740957020000000"
+              ],
+              "B": [
+                "2070719506390297499184732000000",
+                "18695922216957104864027488000000"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "tighter": [
+    {
+      "dim": 3,
+      "K": 12,
+      "hist": {
+        "1": 12,
+        "2": 24,
+        "4": 6
+      },
+      "exchange": [
+        "20892228129960000000000000",
+        "20892228130087500000000000"
+      ],
+      "directHF": [
+        "80076627063559375000000000",
+        "80076627068114000000000000"
+      ],
+      "th": [
+        "15692780148558000000000000",
+        "15692780148560880000000000"
+      ],
+      "fh": [
+        "12812260330173120000000000",
+        "12812260330900000000000000"
+      ],
+      "rows": [
+        {
+          "u": "79481728697708",
+          "v": [
+            [
+              "9886145679841/781250000000",
+              "396026283026919/25000000000000"
+            ],
+            [
+              "9886145679841/781250000000",
+              "200881445912157/12500000000000"
+            ],
+            [
+              "19870432174427/1562500000000",
+              "7846390074279/500000000000"
+            ],
+            [
+              "19870432174427/1562500000000",
+              "203236825466037/12500000000000"
+            ],
+            [
+              "63518450971847/5000000000000",
+              "7846390074279/500000000000"
+            ],
+            [
+              "63518450971847/5000000000000",
+              "405469671137283/25000000000000"
+            ]
+          ],
+          "res": {
+            "t": [
+              "15692780148558000000000000",
+              "16258946037282960000000000"
+            ],
+            "v": [
+              "-8854673614124200000000000",
+              "-7439258892311800000000000"
+            ],
+            "A": [
+              "0",
+              "566165888724960000000000"
+            ],
+            "delta": [
+              "95183738539840000000000",
+              "157993860703520000000000"
+            ],
+            "B": [
+              "95183738539840000000000",
+              "661349627991680000000000"
+            ],
+            "ratio": [
+              "0",
+              "856076521985051239740638"
+            ],
+            "ind": [
+              "0",
+              "856076521985051239740638"
+            ],
+            "gain": [
+              "0",
+              "0"
+            ],
+            "physical": {
+              "T": [
+                "98079875928487500000000000",
+                "101618412733018500000000000"
+              ],
+              "V": [
+                "-22136684035310500000000000",
+                "-18598147230779500000000000"
+              ],
+              "A": [
+                "0",
+                "3538536804531000000000000"
+              ],
+              "delta": [
+                "594898365874000000000000",
+                "987461629397000000000000"
+              ],
+              "B": [
+                "594898365874000000000000",
+                "4133435174948000000000000"
+              ]
+            }
+          }
+        },
+        {
+          "u": "79492678531535",
+          "v": [
+            [
+              "9886145679841/781250000000",
+              "396026283026919/25000000000000"
+            ],
+            [
+              "9886145679841/781250000000",
+              "200881445912157/12500000000000"
+            ],
+            [
+              "15898535706307/1250000000000",
+              "7846390074279/500000000000"
+            ],
+            [
+              "15898535706307/1250000000000",
+              "203302524468999/12500000000000"
+            ],
+            [
+              "63518450971847/5000000000000",
+              "7846390074279/500000000000"
+            ],
+            [
+              "63518450971847/5000000000000",
+              "405469671137283/25000000000000"
+            ]
+          ],
+          "res": {
+            "t": [
+              "15692780148558000000000000",
+              "16264201957519920000000000"
+            ],
+            "v": [
+              "-8863433481185800000000000",
+              "-7434878958781000000000000"
+            ],
+            "A": [
+              "0",
+              "571421808961920000000000"
+            ],
+            "delta": [
+              "93431765127520000000000",
+              "157993860703520000000000"
+            ],
+            "B": [
+              "93431765127520000000000",
+              "664853574816320000000000"
+            ],
+            "ratio": [
+              "0",
+              "859470161899210891088231"
+            ],
+            "ind": [
+              "0",
+              "859470161899210891088231"
+            ],
+            "gain": [
+              "0",
+              "0"
+            ],
+            "physical": {
+              "T": [
+                "98079875928487500000000000",
+                "101651262234499500000000000"
+              ],
+              "V": [
+                "-22158583702964500000000000",
+                "-18587197396952500000000000"
+              ],
+              "A": [
+                "0",
+                "3571386306012000000000000"
+              ],
+              "delta": [
+                "583948532047000000000000",
+                "987461629397000000000000"
+              ],
+              "B": [
+                "583948532047000000000000",
+                "4155334842602000000000000"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "dim": 2,
+      "K": 24,
+      "hist": {
+        "1": 24,
+        "2": 16,
+        "4": 12,
+        "5": 16,
+        "8": 4
+      },
+      "exchange": [
+        "66335244166057402346639225",
+        "66335244166057402346650116"
+      ],
+      "directHF": [
+        "10907389314558925376125194",
+        "10907389319346232740957019"
+      ],
+      "th": [
+        "8377580409572781969232383",
+        "8377580409572781969235115"
+      ],
+      "fh": [
+        "2726847328639731344031298",
+        "2726847329836558185239255"
+      ],
+      "rows": [
+        {
+          "u": "9114238202352",
+          "v": [
+            [
+              "1291383/2000000",
+              "70877617/8000000"
+            ],
+            [
+              "1291383/2000000",
+              "9333927/1000000"
+            ],
+            [
+              "569639887647/250000000000",
+              "8451485112353/1000000000000"
+            ],
+            [
+              "569639887647/250000000000",
+              "1574957887647/125000000000"
+            ]
+          ],
+          "res": {
+            "t": [
+              "8451485112353000000000000000000",
+              "12599663101176000000000000000000"
+            ],
+            "v": [
+              "-20642207101176000000000000000000",
+              "-12345851123530000000000000000000"
+            ],
+            "A": [
+              "73904702780218030764885200000",
+              "4222082691603218030767616160000"
+            ],
+            "delta": [
+              "448287778051731344031298523084",
+              "2081155829836558185239254689424"
+            ],
+            "B": [
+              "522192480831949374796183723084",
+              "4670370470851776216006870849424"
+            ],
+            "ratio": [
+              "141527703526274434180083152104",
+              "904014514273671485446121787465"
+            ],
+            "ind": [
+              "34293562367122677709912837138",
+              "904014514273671485446121787465"
+            ],
+            "gain": [
+              "107234141159151756470170314965",
+              "107234141159151756470170314966"
+            ],
+            "physical": {
+              "T": [
+                "33805940449412000000000000000000",
+                "50398652404704000000000000000000"
+              ],
+              "V": [
+                "-41284414202352000000000000000000",
+                "-24691702247060000000000000000000"
+              ],
+              "A": [
+                "295618811120872123059540800000",
+                "16888330766412872123070464640000"
+              ],
+              "delta": [
+                "1793151112206925376125194092339",
+                "8324623319346232740957018757696"
+              ],
+              "B": [
+                "2088769923327797499184734892339",
+                "18681481883407104864027483397696"
+              ]
+            }
+          }
+        },
+        {
+          "u": "9128678535902",
+          "v": [
+            [
+              "1291383/2000000",
+              "70877617/8000000"
+            ],
+            [
+              "1291383/2000000",
+              "9333927/1000000"
+            ],
+            [
+              "4564339267951/2000000000000",
+              "67604660732049/8000000000000"
+            ],
+            [
+              "4564339267951/2000000000000",
+              "12606883267951/1000000000000"
+            ]
+          ],
+          "res": {
+            "t": [
+              "8450582591506125000000000000000",
+              "12606883267951000000000000000000"
+            ],
+            "v": [
+              "-20649427267951000000000000000000",
+              "-12336825915061250000000000000000"
+            ],
+            "A": [
+              "73002181933343030764885200000",
+              "4229302858378218030767616160000"
+            ],
+            "delta": [
+              "444677694664231344031298523084",
+              "2081155829836558185239254689424"
+            ],
+            "B": [
+              "517679876597574374796183723084",
+              "4673980554239276216006870849424"
+            ],
+            "ratio": [
+              "141018001789778200446859212687",
+              "904861030203735904537377247237"
+            ],
+            "ind": [
+              "33888963360381773157033061332",
+              "904861030203735904537377247237"
+            ],
+            "gain": [
+              "107129038429396427289826151355",
+              "107129038429396427289826151356"
+            ],
+            "physical": {
+              "T": [
+                "33802330366024500000000000000000",
+                "50427533071804000000000000000000"
+              ],
+              "V": [
+                "-41298854535902000000000000000000",
+                "-24673651830122500000000000000000"
+              ],
+              "A": [
+                "292008727733372123059540800000",
+                "16917211433512872123070464640000"
+              ],
+              "delta": [
+                "1778710778656925376125194092339",
+                "8324623319346232740957018757696"
+              ],
+              "B": [
+                "2070719506390297499184734892339",
+                "18695922216957104864027483397696"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "compared104EndpointFields": true,
+  "ledger": [
+    {
+      "path": "BEST_CERTIFIED_LOWER_BOUNDS.csv",
+      "sha": "ff7ff8bf38d61c1f438acb3c682b3b90735afb73",
+      "lines": [
+        "HEG2D/square_18_P_9_9_0.1,72169/1800,72169/100,40.093888888888,721.69,18,HEG2D-ROTATED-RANK-ONE-SCHUR,\"ready; original full continuum weighted H1 residual and rotated complement, independently exact audited\",Planar N18 rs.1 rotated rank-one weighted residual continuum lower,8075,7,d818fded8c5053d446d98799d665a2fa7951936e,https://github.com/jjoshua2/open-problems/blob/061a0f8217d487f48f97c61b9a9c4fb8a0eb2a32/CERTIFIED_LOWER_BOUNDS.md#L8075",
+        "HEG2D/square_18_P_9_9_0.5,143487/1000000,1291383/500000,0.143487,2.582766,18,HEG2D-N18-RS05-SCALAR-FULL-SCHUR,ready; original full-continuum independently audited all-momentum donor Schur,Actual planar N18 rs=.5 scalar all-momentum continuum donor Schur lower,8155,5,d818fded8c5053d446d98799d665a2fa7951936e,https://github.com/jjoshua2/open-problems/blob/061a0f8217d487f48f97c61b9a9c4fb8a0eb2a32/CERTIFIED_LOWER_BOUNDS.md#L8155",
+        "HEG2D/square_18_P_9_9_1,-55851/125000,-502659/62500,-0.446808,-8.042544,18,HEG2D-OPT-CHARGE-SQ-INITIAL,ready; exact paired norm and independent replay,\"Dec 24: 2D optimized positive charge mixtures, first square and triangular sweep\",2013,4,d818fded8c5053d446d98799d665a2fa7951936e,https://github.com/jjoshua2/open-problems/blob/061a0f8217d487f48f97c61b9a9c4fb8a0eb2a32/CERTIFIED_LOWER_BOUNDS.md#L2013",
+        "HEG3D/sc_14_P_7_7_0.3,29891028184259/2800000000000,29891028184259/200000000000,10.675367208663,149.455140921295,14,HEG3D-SC14-DONOR-POSITIVE-RANK1-RESERVE,ready; independently exact full continuum donor reserve lower,Actual SC14 rs=.2–.7 donor-positive rank-one reserve continuum lower (December 27),8531,8,d818fded8c5053d446d98799d665a2fa7951936e,https://github.com/jjoshua2/open-problems/blob/061a0f8217d487f48f97c61b9a9c4fb8a0eb2a32/CERTIFIED_LOWER_BOUNDS.md#L8531",
+        "HEG3D/sc_14_P_7_7_0.4,9886145679841/1750000000000,9886145679841/125000000000,5.649226102766,79.089165438728,14,HEG3D-SC14-FIXED-TWO-COLUMN-DONOR-RESERVE,ready; independently exact full continuum two-column donor reserve lower,Actual SC14 rs=.4/.9 fixed two-column donor positivity reserve (December 27),8552,9,d818fded8c5053d446d98799d665a2fa7951936e,https://github.com/jjoshua2/open-problems/blob/061a0f8217d487f48f97c61b9a9c4fb8a0eb2a32/CERTIFIED_LOWER_BOUNDS.md#L8552",
+        "HEG3D/sc_14_P_7_7_0.6,4343707090797/2000000000000,30405949635579/1000000000000,2.171853545398,30.405949635579,14,HEG3D-SC14-DONOR-POSITIVE-RANK1-RESERVE,ready; independently exact full continuum donor reserve lower,Actual SC14 rs=.2–.7 donor-positive rank-one reserve continuum lower (December 27),8534,7,d818fded8c5053d446d98799d665a2fa7951936e,https://github.com/jjoshua2/open-problems/blob/061a0f8217d487f48f97c61b9a9c4fb8a0eb2a32/CERTIFIED_LOWER_BOUNDS.md#L8534"
+      ],
+      "err": false
+    },
+    {
+      "path": "CERTIFIED_FINITE_VARIATIONAL_UPPERS.md",
+      "sha": "392aa9f7d02be5681fb56dace342cd69fa22c458",
+      "lines": [
+        "| HEG2D/square_18_P_9_9_0.5 historical | 507557718481/1000000000000 = .507557718481 Ha/e | 9.136038932658 Ha (×18) | Explicit integer continuum Rayleigh state, 12001 old CID +256 residual-selected triples/quads; old exact same-trial lower .507763960053, strict gain ≥.000206241572 Ha/e. Independent tighter split .507557718348 upper separately reproduced. Fixed 9+9, zero momentum. | ph-AFQMC .5007±.0002 Ha/e; FN-DMC .5012±.0002, lower nominal; no record. | [Independent full literal CAR/Ewald proof](research/certified-heg2d-cid-residual-triples-quads/INDEPENDENT_AUDIT.md) |",
+        "| HEG2D/square_18_P_9_9_0.1 historical | 40138746676133/1000000000000 = 40.138746676133 Ha/e | 722.497440170394 Ha (×18) | Same 256 residual support transferred without reselection, exact new coefficients, old same-trial lower 40.138768618832, strict gain ≥.000021942699 Ha/e. Independent tighter split 40.138746675466 upper separately reproduced. | ph-AFQMC 40.14±.02 Ha/e; FN-DMC 40.13±.01 lower nominal; no statistical superiority or record. | [Independent full literal CAR/Ewald proof](research/certified-heg2d-cid-residual-triples-quads/INDEPENDENT_AUDIT.md) |",
+        "| HEG2D/square_18_P_9_9_0.5 historical | 507550624323/1000000000000 = .507550624323 Ha/e | 9.135911237814 Ha (×18) | Explicit integer continuum Rayleigh; 12001 old CID +268 fully orbit-completed determinant support in26 signed directions, contracted dimension27 (previous257); fixed9+9, zero momentum. Old component not symmetry-restored. Strict gain ≥0.000007093891 Ha/e over prior independently certified residual same-state lower. No restricted minimum claim. | ph-AFQMC .5007±.0002 Ha/e; FN-DMC .5012±.0002, lower nominal; no record. | [Independent full orbit/CAR/Ewald audit](research/certified-heg-orbit-compressed-cid/INDEPENDENT_AUDIT.md) |",
+        "| HEG3D/sc_14_P_7_7_0.3 historical | 150359892059073/14000000000000 Ha/e | 150.359892059073 Ha total | Explicit closed-shell plane-wave HF K12 direct Ewald Rayleigh, independent directed exact arithmetic | First dedicated U; nominal VMC stronger, no record | [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.3-rs0.4-density-scalar-Schur/independent/README.md) |",
+        "| HEG3D/sc_14_P_7_7_0.4 historical | 80076627068125/14000000000000 Ha/e | 80.076627068125 Ha total | Explicit closed-shell plane-wave HF K12 direct Ewald Rayleigh, independent directed exact arithmetic | First dedicated U; nominal VMC stronger, no record | [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.3-rs0.4-density-scalar-Schur/independent/README.md) |",
+        "| HEG3D/sc_14_P_7_7_0.3 historical | 149758452353337/14000000000000 Ha/e | 149.758452353337 Ha total | Original explicit 8645 determinant continuum CID, independently re-certified tight directed Ewald | Recovered stronger historical upper #44; previous dedicated U retains history, no new state/record | [Independent](research/certified-HEG3D-SC14-historical-five-CID-reconciliation/independent/README.md) |",
+        "| HEG3D/sc_14_P_7_7_0.4 historical | 39748138600567/7000000000000 Ha/e | 79.496277201134 Ha total | Original explicit 8645 determinant continuum CID, independently re-certified tight directed Ewald | Recovered stronger historical upper #44; previous dedicated U retains history, no new state/record | [Independent](research/certified-HEG3D-SC14-historical-five-CID-reconciliation/independent/README.md) |",
+        "| HEG3D/sc_14_P_7_7_0.6 historical | 3104873512221/1400000000000 Ha/e | 31.048735122210 Ha total | Original explicit 8645 determinant continuum CID, independently re-certified tight directed Ewald | Recovered stronger historical upper #44; first dedicated recovered row, no new state/record | [Independent](research/certified-HEG3D-SC14-historical-five-CID-reconciliation/independent/README.md) |",
+        "| HEG3D/sc_14_P_7_7_0.3 historical | 37439371882247/3500000000000 Ha/e | 149.757487528988 Ha total | Explicit 9533 determinant signed rank4 extension exact continuum Rayleigh | Strict material initial 1e−4 gate; later expanded U stronger | [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.3-rs0.4-rank4-25-orbit-extension/independent/README.md) |",
+        "| HEG3D/sc_14_P_7_7_0.4 historical | 79494764883743/14000000000000 Ha/e | 79.494764883743 Ha total | Explicit 9533 determinant signed rank4 extension exact continuum Rayleigh | Strict material initial 1e−4 gate; later expanded U stronger | [Independent FULL PASS](research/certified-HEG3D-SC14-rs0.3-rs0.4-rank4-25-orbit-extension/independent/README.md) |",
+        "| HEG3D/sc_14_P_7_7_0.3 | 37439038265743/3500000000000 Ha/e | 149.756153062972 Ha total | Explicit 17213 determinant signed continuum CI Rayleigh, independently exact 304 orbit Gram | Strict U gain but .01 Ha material gate nonwin; no official record | [Independent FULL PASS](research/certified-HEG3D-SC14-expanded-100-rank4-27-rank3-CI/independent/README.md) |",
+        "| HEG3D/sc_14_P_7_7_0.4 | 15898535706307/2800000000000 Ha/e | 79.492678531535 Ha total | Explicit 17213 determinant signed continuum CI Rayleigh, independently exact 304 orbit Gram | Strict U gain but .01 Ha material gate nonwin; no official record | [Independent FULL PASS](research/certified-HEG3D-SC14-expanded-100-rank4-27-rank3-CI/independent/README.md) |",
+        "| HEG3D/sc_14_P_7_7_0.6 | 15521241823783/7000000000000 Ha/e | 31.042483647566 Ha total | Explicit 17213 determinant signed continuum CI Rayleigh, independently exact 304 orbit Gram | Strict U gain but .01 Ha material gate nonwin; no official record | [Independent FULL PASS](research/certified-HEG3D-SC14-expanded-100-rank4-27-rank3-CI/independent/README.md) |",
+        "| HEG2D/square_18_P_9_9_0.1 historical | 40.138745888907 Ha/e (outward) | 722.497426000326 Ha total (outward/e×18; raw tighter722.497426000309) | Previously archived exact signed orbit trial; raw moments reconciled | Older audited stronger archive than previous dedicated U; not a new optimization | [Prior orbit audit](research/certified-heg-orbit-compressed-cid/INDEPENDENT_AUDIT.md), [reconciled peer](research/certified-HEG2D-N18-projected-CID-rank4-orbit-transfer/independent/README.md) |",
+        "| HEG2D/square_18_P_9_9_0.5 historical | 9128678535902/18000000000000 Ha/e = .507148807551 (outward display) | 9.128678535902 Ha total | Explicit normalized 13543 determinant projected CID+old residual+100 fixed donor rank4 signed continuum Rayleigh | Strict material active U gain vs strongest prior; nominal stronger | [Independent FULL PASS](research/certified-HEG2D-N18-projected-CID-rank4-orbit-transfer/independent/README.md) |",
+        "| HEG2D/square_18_P_9_9_0.1 historical | 722496449467321/18000000000000 Ha/e = 40.138691637074 (outward display) | 722.496449467321 Ha total | Explicit same normalized fixed support with coefficient refit | Strict active exact U precision gain; material nonwin, no nominal superiority | [Independent FULL PASS](research/certified-HEG2D-N18-projected-CID-rank4-orbit-transfer/independent/README.md) |",
+        "| HEG2D/square_18_P_9_9_0.5 | 9114238202352/18000000000000 Ha/e | 9.114238202352 Ha total | Exact explicit 20139 determinant four coherent high-shell missing-double directions | Strict active U, primary gates pass; nominal stronger | [Independent FULL PASS](research/certified-HEG2D-N18-coherent-high-shell-transfer/independent/README.md) |",
+        "| HEG2D/square_18_P_9_9_0.1 | 722474310045542/18000000000000 Ha/e | 722.474310045542 Ha total | Same fixed added support heldout refit and exact Rayleigh | Strict active U, upper only within projected FN-DMC 1σ | [Independent FULL PASS](research/certified-HEG2D-N18-coherent-high-shell-transfer/independent/README.md) |",
+        "| HEG3D/sc_14_P_7_7_0.3 | 149744552114049/14000000000000 Ha/e | 149.744552114049 Ha total | Exact fixed high-shell exterior doubles continuum Rayleigh |",
+        "| HEG3D/sc_14_P_7_7_0.6 | 31032725981662/14000000000000 Ha/e | 31.032725981662 Ha total | Same-q independent tight Ewald full variational Rayleigh, material NONWIN |",
+        "| HEG3D/sc_14_P_7_7_0.4 | 79481728697708/14000000000000 Ha/e | 79.481728697708 Ha total | Exact fixed high-shell exterior doubles full variational Rayleigh |"
+      ],
+      "err": false
+    }
+  ],
+  "fresh": [
+    {
+      "path": "data/HEG3D/sc_14_P_7_7_0.3.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "3b9f96d7bfb15d0ae89cacbdab8ee874536213da"
+    },
+    {
+      "path": "data/HEG3D/sc_14_P_7_7_0.3.json",
+      "ref": "main",
+      "sha": "3b9f96d7bfb15d0ae89cacbdab8ee874536213da"
+    },
+    {
+      "path": "data/HEG3D/sc_14_P_7_7_0.4.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "9ac604a4d7cb4289ec2d7ffe29528913beb2092d"
+    },
+    {
+      "path": "data/HEG3D/sc_14_P_7_7_0.4.json",
+      "ref": "main",
+      "sha": "9ac604a4d7cb4289ec2d7ffe29528913beb2092d"
+    },
+    {
+      "path": "data/HEG3D/sc_14_P_7_7_0.6.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "08a58723325adeec67d3bf44093a9ee07e471318"
+    },
+    {
+      "path": "data/HEG3D/sc_14_P_7_7_0.6.json",
+      "ref": "main",
+      "sha": "08a58723325adeec67d3bf44093a9ee07e471318"
+    },
+    {
+      "path": "data/HEG2D/square_18_P_9_9_0.1.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "60f8b8d9eff649c826490a4e141d0aed9723ab55"
+    },
+    {
+      "path": "data/HEG2D/square_18_P_9_9_0.1.json",
+      "ref": "main",
+      "sha": "60f8b8d9eff649c826490a4e141d0aed9723ab55"
+    },
+    {
+      "path": "data/HEG2D/square_18_P_9_9_0.5.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "517bdb8498e148eefd3dd7b0024e3c4aafe271b9"
+    },
+    {
+      "path": "data/HEG2D/square_18_P_9_9_0.5.json",
+      "ref": "main",
+      "sha": "517bdb8498e148eefd3dd7b0024e3c4aafe271b9"
+    },
+    {
+      "path": "data/HEG2D/square_18_P_9_9_1.json",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "92bb706e3759c0a8ea8c43cacee12f6b75795a92"
+    },
+    {
+      "path": "data/HEG2D/square_18_P_9_9_1.json",
+      "ref": "main",
+      "sha": "92bb706e3759c0a8ea8c43cacee12f6b75795a92"
+    }
+  ]
+}
