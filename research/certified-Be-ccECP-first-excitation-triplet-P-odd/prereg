@@ -1,0 +1,8 @@
+{
+  "instance": "Atom/Be_q0_s0_none_ccecp",
+  "source": "f60072e0f22b829b4e0fa3af348e4b956a4abbb8",
+  "prior": "e263bffa0dc28e3a679ddbdb568606691b3d0661",
+  "Utrip": "-.897537231192",
+  "priorSinglet": "-.909787",
+  "fixed": "Separate rescue, unchanged t6 and same 6200 piecewise affine s/p q. p centrifugal lower exact affine right-end tangent 1/r² (pointwise convex), upper secant except first exact. Reuse literal ECP radial lower/upper envelopes and full nodal Schur count. p ground c microHa bisection within old bracket[−.423215,−.422270] using 0/1 rank; p2 remaining fixed candidates d=−.32,−.31,−.299532 (s2 cap), use strongest count1; l≥2 prior−.274605. Recompute p upper exact q, fidelity eps_s/eps_p conservative. No q refit or mesh expansion. Same 320 radial and32 cos bins, same signed masses, new exact maximum squared distance over four radial corners at each angular endpoint, convex envelope chord. Integrate affine upper for A=s/(s+W) and K=(2−A)^−1 using certified derivative lower over chord and exact weighted angular first moment, clipped branch constant safe. Fixed donor t2 (no new t grid), matched corner box and analytic integrated, new spectral old histogram bound and old prior refined result. Fixed physical test floors [−.909787,−.904787,−.900000,−.897537,−.897037] (microHa). Strict >Utrip primary, margin .0005 stretch, secondary .005 improvement. No extra grid/refit/λ sweep; actual W/method impossibility not inferred on failure; no SOC/energy endpoint."
+}

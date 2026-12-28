@@ -1,0 +1,23 @@
+{
+  "status": "AUTHOR separate Be first-spin rescue PASS actual first ^3P odd exact magnetic dimension9",
+  "files": {
+    "AUTHOR.md": "b83744c668a91dfff2e73e9c074c35c9379c31d5",
+    "spectral.js": "ddc42fd0a62d0ba7d1f61b580b66d9b4a098abc7",
+    "spectral-rows.json": "a57cd0407585b4e82e279796e68342cbc1dbb65c",
+    "anchors.json": "6313b2e8a259dfd2a95f5981f43240f871535909",
+    "integration.js": "c24d812666e1a6b2c6bce668ac09d11613c380e2",
+    "integration-rows.json": "b2c909a89cf8c9fae79e11a333a3cf6cfd7c7c89",
+    "controls.js": "8f0723af5cd68c3687ae8b4e60ad8c7aa3e36f19",
+    "control-rows.json": "2e0f702049150f67e9b6254694873b225e6e4ed7",
+    "prior-ledger.json": "790421bb521e04946e98b938662b4310e60dd55f",
+    "prereg": "40c46f2f9f64a4a1c8e6219d3d24970d86b7dd6a",
+    "p.json": "1c2d79181697222023c3140142ffa56e90618e9f",
+    "s-q.json": "5e1ab40e12dbc1096f7c04fea606b5fe225282eb"
+  },
+  "prior": {
+    "firstSpinNonwin": "e263bffa0dc28e3a679ddbdb568606691b3d0661",
+    "firstOrbital": "547ee1c5900f20c88e6b615fcc310c0085576ec6",
+    "groundPeer": "251ff623465c7103522d67c8042a2129cfba5910",
+    "source": "f60072e0f22b829b4e0fa3af348e4b956a4abbb8"
+  }
+}
