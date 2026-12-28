@@ -525,3 +525,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Weak-coupling P30 derivative expansion controlled nonwin
 
 [Independent FULL PASS](research/certified-Holstein-P30-derivative-raw-matched/independent/README.md): analytic displaced one-phonon derivatives improve small amount, raw nearby coherent shifts better at same proposed budget by .000224525 (accepted ranks198 vs194). Both .003 material and .001 accuracy gate nonwins, preserve better raw exact upper. Not general derivative impossibility; prior coarse expansion and nofit coefficient nonwins suggest missing finer delocalized correlations rather than simple cap growth.
+
+## N18 M3 conditional momentum exclusion avoids oversized central matrix
+
+[Independent FULL PASS](research/certified-HEG2D-N18-rs05-M3-conditional-momentum/independent/README.md): predeclared bounded reps, staged caps only on named added high momentum sectors; complete 33 exact and Q tail. Any S3 ground must have |P|²≤10, but S3 itself not excluded and no actual P0 claim. This is a useful partial-state refinement when full retained central block n728 exceeds resource guard; do not delete unattempted low sectors or claim global gap.
