@@ -1970,3 +1970,11 @@ Frozen previous electronic reweight conditional oscillator state exact U−10.68
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Holstein/chain_12_O_e4_w1_g1 | −10.692076801372 t | −10.692076801372 | Exact matched ordinary sparse cubic residual, material nonwin |
+
+## Actual QDot2D N3 ω=.25 angular-complete curvature-selected 426-dimensional finite minimum (December 28)
+
+Actual exchange-odd fixed2↑1↓ seed26→38 exponent matrices, full uniform degree≤2 dictionary246→426 including all rotation partners, four representatives and no chosen L. Same120 accepted generic candidates,122 attempts,1374 score evaluations per arm, both raw/curvature selection and all4 refit each step; common primitive precompute275494 cells/1,058,744 visits. Independently reconstructed exact125-digit gradient-form bivariate moments/Schwinger arcsine3-node interpolation, reverse LDL all12 exact Gram/shifts, all prior embeddings and ray ticks, original full numeric proposal byte-identical replay. Raw finite min [2.03896006,2.038960071557544], curvature finite min **[2.03890808,2.038908092529639] effective Ha** (nearest7dp2.0389081); previous qualified trial U2.042128294377288, strict gain≥.003220201847648 primary .0001 PASS; matched trial gain≥.000051979027904 and full finite-min separation≥.000051967470361 above .00005 gate, narrowly PASS. Actual ground allowed |L|≤2 independently proven, no actual orbital label or true full-space lower; new U below printed projected CCSD2.0440875 by .005179407470361 (no σ), nominal comparison only. No universal curvature superiority or accepted leaderboard eligibility. [Independent FULL PASS](research/certified-QDot2D-N3-w025-curvature-angular-balanced-426/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| QDot2D/harmonic_3_O_2_1_w0.25 | 2.038908092529639 effective Ha | 2.038908092529639 | Exact angular-complete 426-dimensional curvature-selected finite minimum |

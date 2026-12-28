@@ -1,0 +1,1 @@
+{"path":"data/QDot2D/harmonic_3_O_2_1_w0.25.json","sha":"27544f6a7001e886a08f24083e6f207b92fa376e","model":"QDot2D","lattice":"harmonic","n_sites":3,"boundary":"O","params":{"omega":0.25,"N_up":2,"N_dn":1},"instance_id":"QDot2D/harmonic_3_O_2_1_w0.25","rows":[{"energy":2.0440875,"sigma":null,"method":"CCSD","bound_type":"projected"}]}

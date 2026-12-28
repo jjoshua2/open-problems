@@ -1,0 +1,13 @@
+{
+  "instance": "QDot2D/harmonic_3_O_2_1_w0.25",
+  "source": "27544f6a7001e886a08f24083e6f207b92fa376e",
+  "priorAuthor": "21c49767f5fdf4174e87e0ee81af78710548be00",
+  "priorPeer": "cd7ab48b989f3eeee3e902c0ff843a00c1820ae1",
+  "seed": "1f62a7d4e60adb0ef0d5ca06be7b3e19b15a144e corr",
+  "priorU": "2.042128294377288",
+  "priorL": "1.96385279",
+  "nominal": "Projected CCSD2.0440875, no sigma; U already lower, not an unresolved printed deficit. Target narrowing rigorous upper.",
+  "primary": "true fixed trial Rayleigh improvement >=.0001 Ha relative prior lower tick2.042128294377287",
+  "matched": "curvature final upper advantage >=.00005 over raw residual generic on equal pool and total dimension",
+  "fixed": "26 unique seed precision matrices (16 diagonal,10 offdiag), all exchange-odd real polynomials degree<=2, complete rotation closure four real reps scalar/pseudo/m1/m2 (m1,m2 each doubled). 120 common accepted generic SPD offdiag mutation proposals from seed, LCG20261230, a,b independent scale from [.5,.75,1,1.5,2,3,5,8], c=round(sqrt(ab)*rho), rho from [.15,.3,.45,.6,.75,.85], c>0, all integer grid /100 exact SPD and dedup. Both choose exactly12 exponent orbit additions (all15 directions per orbit), final 426 dimensions; no interim stop or rank tuning. Shared complete numerical matrices for all blocks on full common pool, both compute raw and curvature scores on every remaining candidate at each step (same candidate count), numerical Gram eig threshold1e-12, projected candidate Gram threshold1e-9, select from current numerically lowest representative block after refit all four (no preassigned m); raw score ||projected residual||², curvature exact-small-matrix proposed Rayleigh gain within current Ritz + orthonormal candidate complement. Full fit every step all four, rounding final q1e12 max coefficient. Exact full continuum verification of all4 final rays each plus exact prior embedded q and seed-balanced rays, not claiming finite minimum unless independently certified all block lower poles. If conditioning prevents exact lower proof retain upper-only. No true ground L from Ritz state, no official record, no MC sigma."
+}
