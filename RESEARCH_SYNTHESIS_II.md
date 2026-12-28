@@ -689,3 +689,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Credited localized magnons yield exact finite high-field excitation and jump constraints
 
 [Independent FULL PASS](research/certified-kagome-finite-localized-magnon-high-field/independent/README.md): line-graph positive hard-core form plus exact disjoint face packs establishes saturation and first/second gap formulas on four actual periodic kagome sizes under auxiliary field. Open/interior packing repairs nondivisible-torus color nonwins without claiming maximal packing. Preserve full field and finite scope; no zero-field or thermodynamic phase inference, established localized-magnon mechanism credited.
+
+## Fixed radial dictionary limits core-hole gain in actual sodium
+
+[Independent FULL PASS](research/certified-Na-fixed-dictionary-core-hole-matched/independent/README.md): controlled core-hole and valence expansions at equal accepted support in same14 spatial orbitals both improve rigorous upper only slightly, core material gain and matched advantage fail. This isolates the fixed-dictionary limitation in this case, motivates separately preregistered tight-radial repair rather than attributing generic Mg/Ne improvement to core-hole count alone. No universal mechanism or actual occupancy claim.

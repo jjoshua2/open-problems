@@ -1597,3 +1597,11 @@ Frozen donor80, canonical projected59 orbit202 primitives, refit then +24 direct
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | H2 literal R1.402176784427276 | −1.174096523626 Ha | −1.174096523626 | Exact generic symmetry-projected ECG width transfer |
+
+## Actual neutral all-electron Na fixed-dictionary core-hole matched control (December 27)
+
+Same14 spatial radial orbitals, prior3677 words, equal3044 complete single-core/valence additions, both6721 pure S1/2 trial. Independent full exact integrals/CAR all735719 visits and selection groups1517/391881 scores and links, exact spin projection. Core U−161.796138892896, true gain [.001226498204,.001226498206] vs prior, valence U−161.795567325666, gain [.000654930974,.000654930976]; matched advantage [.000571567229,.000571567231]. Primary .02 and matched .005 material nonwins, nominal LAVA deficit .458951107104, +2σ miss .458771107104. Preserve slightly stronger exact upper, no actual core occupancy or ground spin inference. [Independent FULL PASS](research/certified-Na-fixed-dictionary-core-hole-matched/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/Na_q0_s1_none | −161.796138892896 Ha | −161.796138892896 | Exact frozen-radial single-core-hole projected CI |

@@ -1,0 +1,1 @@
+const fs=require("fs");const model=fs.readFileSync("model.js","utf8"),exact=fs.readFileSync("exact-CI.js","utf8");const f=new Function("input",model+exact+"\nreturn exactCI(NaModel(input.seed,input.exps),input)");for(const path of process.argv.slice(2)){let data=JSON.parse(fs.readFileSync(path,"utf8"));console.log(path,JSON.stringify(f(data.input||data)))}
