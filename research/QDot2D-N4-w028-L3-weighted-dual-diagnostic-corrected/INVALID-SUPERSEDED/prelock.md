@@ -1,0 +1,1 @@
+Prelocked parent-approved one K5 test lower on dual norm of |L|3 unbounded Coulomb reserve. No further truncation degree or new direction. Compare lower to necessary full-mean budget .02959669419; if insufficient no no-go, no certificate upper. Stop absent explicit finite sufficient upper.

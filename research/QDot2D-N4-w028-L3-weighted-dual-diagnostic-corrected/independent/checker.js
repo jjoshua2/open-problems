@@ -1,0 +1,9 @@
+function alternate(){
+let gcd=(a,b)=>{a=a<0n?-a:a;while(b){let c=a%b;a=b;b=c}return a},R=(a,b=1n)=>{a=BigInt(a);b=BigInt(b);if(b<0n){a=-a;b=-b}let g=gcd(a,b);return[a/g,b/g]},ad=(a,b)=>R(a[0]*b[1]+a[1]*b[0],a[1]*b[1]),ne=a=>[-a[0],a[1]],su=(a,b)=>ad(a,ne(b)),mu=(a,b)=>R(a[0]*b[0],a[1]*b[1]),di=(a,b)=>R(a[0]*b[1],a[1]*b[0]),fac=[1n],half=[R(1n)];for(let i=1;i<=8;i++){fac.push(fac[i-1]*BigInt(i));half.push(mu(half[i-1],R(2*i-1,2)))}
+let dec=s=>s.split(",").map(Number),key=a=>a.join(","),poly=(a)=>new Map(a),mul=(a,b)=>{let out=new Map;for(let[k,x]of a)for(let[l,y]of b){let r=dec(k),s=dec(l),t=key(r.map((v,i)=>v+s[i]));let n=(out.get(t)||0n)+x*y;if(n)out.set(t,n);else out.delete(t)}return out};
+let same=poly([["3,0,0",1n],["1,2,0",-1n]]),opp=poly([["2,1,0",216n],["1,1,1",144n],["0,3,0",-216n],["0,1,2",24n]]);
+function norm(P,vars,inv){return [...P].reduce((s,[k,c])=>{let a=dec(k),v=c*c*fac[a[1]]*fac[a[2]]*BigInt(vars[1])**BigInt(a[1])*BigInt(vars[2])**BigInt(a[2]);return ad(s,mu(R(v),inv?half[a[0]]:R(fac[a[0]])))},R(0))}
+let rows=[];for(let [name,V,z,vars,zscale]of [["same",same,poly([["0,0,1",1n]]),[1,3,6],1n],["opp",opp,poly([["1,0,0",6n],["0,0,1",-1n]]),[1,1,18],3n]]){let N=norm(V,vars,false),zz=norm(mul(V,z),vars,true),un=norm(V,vars,true),factor=di(R(fac[5]),half[6]),cross=mu(di(zz,mu(N,R(6n*zscale*zscale))),factor),mean=mu(di(un,N),di(R(fac[5]),half[5]));rows.push({name,N,zz,mean,cross,cov:su(cross,di(mean,R(6n)))})}
+let cov=mu(R(3n),ad(rows[0].cov,rows[1].cov)),t=R(1n,6n),t2=R(1n,21n),v=su(t2,mu(t,t)),dual=di(mu(cov,cov),mu(v,R(24n)));
+return JSON.parse(JSON.stringify({rows,cov,t,t2,v,dual},(_,x)=>typeof x==="bigint"?String(x):x))
+}

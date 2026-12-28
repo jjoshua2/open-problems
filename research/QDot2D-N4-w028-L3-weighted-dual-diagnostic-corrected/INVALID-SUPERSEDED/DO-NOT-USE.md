@@ -1,0 +1,1 @@
+The original diagnostic is invalid: it assumed correlated Gaussian coordinates were orthogonal. The corrected independent peer and author erratum in the parent folder supersede the original number. These files are preserved solely for audit provenance, not a qualified result.

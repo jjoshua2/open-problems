@@ -1,11 +1,12 @@
 {
   "author": "85b5d7856cf75d93f89170374045d778183361f9",
-  "README": "a0e4608213d5a17c7542f806d945895cbf13e37c",
+  "README": "ed1d5896f1666fb715729aaf9e45a8ad7cda5586",
   "code": "00ae12f15ac01dda02a2988966421313d1c22cbb",
   "rows": "122bfcf1fbca1ca78a2928abd730b418fa026328",
   "q": "19f21a8957e2bf66933166955a182880f9dd72ee",
   "source": "e42abdcb54ce5d181de605346083d15165b73c1d",
   "priorSpin": "0269fe37bb1ba2f949511a8517f09974ac7bbf15",
   "priorUpperProof": "eb51219ab456d7e35c8a692cd1c809f995b61400",
-  "missingAuthorThermal": "f785a5af11a2ef0c22853b2d28891ea19e91982f"
+  "missingAuthorThermal": "f785a5af11a2ef0c22853b2d28891ea19e91982f",
+  "supersedes": "aa01da521e9167f9803f3da3a20853232be7556f (scope wording only)"
 }
