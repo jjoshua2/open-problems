@@ -921,3 +921,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Direct unbounded quadratic operator certifies genuine relative phonon squeezing
 
 [Spinful P4 independent PASS](research/certified-Holstein-P4-spinful-true-relative-phonon-squeezing/independent/README.md): improved full oscillator Temple witness supports true-ground momentum variance below vacuum across all three real relative modes. Direct centered quadrature avoids independent moment interval subtraction that misses .49 material gate, number alone insufficient. Actual density-phonon sign fixed by official +g convention. No generic Gaussian/minimum-uncertainty or phase claim.
+
+## Retain a rank-one positivity reserve for exact continuum ground lower bounds
+
+[SC14 six-density independent PASS](research/certified-SC14-six-density-donor-positive-rank-one-reserve/independent/README.md): from H≥aK+b, do not discard HF offdiagonal positivity information. Schur complement on donor-positive H−aK−b produces exact rank-one correction bb†/z in complement; Sherman–Morrison replaces inverse-column B1 by B1 z/(B1+z). Six actual densities improve lower bounds, all matched reserve-free gates fail, all12 material gates pass, near-MC error-bar target still unmet. Uses existing actual P0 global identity; not arbitrary sector minimization, not MC optimizer speed, no U/phase change. Full signed infinite tails and independent exact reconstruction.

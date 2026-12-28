@@ -1,0 +1,14 @@
+{
+  "scope": "author candidate exact primary pass all6; independent peer pending",
+  "preregister": "24e20c850a3e03158dba484373f93bc24bb735e0",
+  "note": "9e380165f0ad1577aa791aee3fb3a70a123ff19d",
+  "source": "b11c10df6e28ec4a54ded73390c929da3150b1a3",
+  "code": "f3d189d8302ae8745f458127cd4b4aad807beb09",
+  "rows": "335947711a797f013d0d57da6b1c80848d7663dc",
+  "summary": "56cb6544c15125b19cf1206b91bceadf7cd840ed",
+  "hist": "2cb6dcdf7b93ec587c192c35f1057e2b06de902e",
+  "priorDirection": "b5462e3494c3435a8868161a51953fc6e0582ebe",
+  "priorHeldout": "e02d38b27f12bc66713f7c03fb6454c29b296a4a",
+  "lower": "296aadffa485e2030c3db43c623f54985be23e31",
+  "upper": "1ed214494a18b29aabdca5392a83ebe55fc9b76a"
+}

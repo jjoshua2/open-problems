@@ -1,0 +1,58 @@
+[
+  {
+    "v": "0.2",
+    "path": "data/HEG3D/sc_14_P_7_7_0.2.json",
+    "pin": "a1e20431c0b182167d0ab16d0c2ceeae0ed43979",
+    "live": "a1e20431c0b182167d0ab16d0c2ceeae0ed43979",
+    "match": true
+  },
+  {
+    "v": "0.3",
+    "path": "data/HEG3D/sc_14_P_7_7_0.3.json",
+    "pin": "3b9f96d7bfb15d0ae89cacbdab8ee874536213da",
+    "live": "3b9f96d7bfb15d0ae89cacbdab8ee874536213da",
+    "match": true
+  },
+  {
+    "v": "0.4",
+    "path": "data/HEG3D/sc_14_P_7_7_0.4.json",
+    "pin": "9ac604a4d7cb4289ec2d7ffe29528913beb2092d",
+    "live": "9ac604a4d7cb4289ec2d7ffe29528913beb2092d",
+    "match": true
+  },
+  {
+    "v": "0.5",
+    "path": "data/HEG3D/sc_14_P_7_7_0.5.json",
+    "pin": "149a74c455ba3b2acbc3035bfc09d1c4c64f1eec",
+    "live": "149a74c455ba3b2acbc3035bfc09d1c4c64f1eec",
+    "match": true
+  },
+  {
+    "v": "0.6",
+    "path": "data/HEG3D/sc_14_P_7_7_0.6.json",
+    "pin": "08a58723325adeec67d3bf44093a9ee07e471318",
+    "live": "08a58723325adeec67d3bf44093a9ee07e471318",
+    "match": true
+  },
+  {
+    "v": "0.7",
+    "path": "data/HEG3D/sc_14_P_7_7_0.7.json",
+    "pin": "57fdbe5da52df5508d9decec020197ff61e79925",
+    "live": "57fdbe5da52df5508d9decec020197ff61e79925",
+    "match": true
+  },
+  {
+    "v": "1",
+    "path": "data/HEG3D/sc_14_P_7_7_1.json",
+    "pin": "f573cf8dcb51e77e695b67a794271d3669b7008b",
+    "live": "f573cf8dcb51e77e695b67a794271d3669b7008b",
+    "match": true
+  },
+  {
+    "v": "3",
+    "path": "data/HEG3D/sc_14_P_7_7_3.json",
+    "pin": "f3ccd62ccffadd4ecc20026500d93d992afa0274",
+    "live": "f3ccd62ccffadd4ecc20026500d93d992afa0274",
+    "match": true
+  }
+]

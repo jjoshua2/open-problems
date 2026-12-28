@@ -1,0 +1,98 @@
+[
+  {
+    "R": 8,
+    "nop": 240178,
+    "ns": 205872,
+    "groups": {
+      "op": [
+        {
+          "start": 0,
+          "count": 1847,
+          "sha": "ee43030befb52aced05e12ce342206c165fef682"
+        }
+      ],
+      "same": [
+        {
+          "start": 0,
+          "count": 1445,
+          "sha": "94941af2d46eb42de0d3cb91bc83cdacac9dcb15"
+        }
+      ],
+      "univ": [
+        {
+          "start": 0,
+          "count": 115,
+          "sha": "a15f30fac84535976e9a80e6a601319e2b5a88d6"
+        }
+      ]
+    }
+  },
+  {
+    "R": 24,
+    "nop": 5764242,
+    "ns": 4940784,
+    "groups": {
+      "op": [
+        {
+          "start": 0,
+          "count": 7000,
+          "sha": "1f4c609b39ecc5f330fcc68e5331d9c9138a1127"
+        },
+        {
+          "start": 7000,
+          "count": 7000,
+          "sha": "4cb25845be9dbe7a5fb91469b8b77fe2e8268c18"
+        },
+        {
+          "start": 14000,
+          "count": 7000,
+          "sha": "27270aac381cedd5d3450addaa99c9b7ae44a748"
+        },
+        {
+          "start": 21000,
+          "count": 7000,
+          "sha": "1599c015a8d978d244c0aa6f4206d0ebd9596505"
+        },
+        {
+          "start": 28000,
+          "count": 7000,
+          "sha": "79a503b0d4fe61b77a91b6616bc63698b07dfecb"
+        },
+        {
+          "start": 35000,
+          "count": 3574,
+          "sha": "79138a5358787df1661c7ae4aa36f59b9635df8a"
+        }
+      ],
+      "same": [
+        {
+          "start": 0,
+          "count": 7000,
+          "sha": "7fb4feee65c8c6cc818bcf4569c4c3991c83e7fe"
+        },
+        {
+          "start": 7000,
+          "count": 7000,
+          "sha": "17f635352655502d36b823a60865e6a541b26a7a"
+        },
+        {
+          "start": 14000,
+          "count": 7000,
+          "sha": "f54d5bf3df07f2db2deb7ef7e322f53ab4e84e7b"
+        },
+        {
+          "start": 21000,
+          "count": 4597,
+          "sha": "b63a61cac2b4dc3f1559d0fd056a6dc6bb4bb02a"
+        }
+      ],
+      "univ": [
+        {
+          "start": 0,
+          "count": 1056,
+          "sha": "be318da80829e3f1e6c0a742086a740066916c04"
+        }
+      ]
+    }
+  }
+]

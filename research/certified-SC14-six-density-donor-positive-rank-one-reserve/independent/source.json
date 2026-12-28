@@ -1,0 +1,643 @@
+{
+  "sources": [
+    {
+      "v": "0.2",
+      "ref": "main",
+      "sha": "a1e20431c0b182167d0ab16d0c2ceeae0ed43979",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 0.2,
+        "twist": "Gamma"
+      },
+      "rows": [
+        {
+          "energy": 355.350005989,
+          "sigma": null,
+          "method": "dRPA",
+          "ansatz": null,
+          "detail": "direct RPA from a Kohn-Sham (kinetic-energy-only) reference; extrapolated: 1/M → 0 (complete basis)"
+        },
+        {
+          "energy": 355.411005989,
+          "sigma": null,
+          "method": "dRPA",
+          "ansatz": null,
+          "detail": "direct RPA from a Hartree-Fock reference; extrapolated: 1/M → 0 (complete basis)"
+        },
+        {
+          "energy": 355.600005989,
+          "sigma": null,
+          "method": "rxmCCD",
+          "ansatz": null,
+          "detail": "rings, crossed-rings and mosaics; extrapolated: 1/M → 0 (complete basis)"
+        }
+      ]
+    },
+    {
+      "v": "0.2",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "a1e20431c0b182167d0ab16d0c2ceeae0ed43979",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 0.2,
+        "twist": "Gamma"
+      },
+      "rows": [
+        {
+          "energy": 355.350005989,
+          "sigma": null,
+          "method": "dRPA",
+          "ansatz": null,
+          "detail": "direct RPA from a Kohn-Sham (kinetic-energy-only) reference; extrapolated: 1/M → 0 (complete basis)"
+        },
+        {
+          "energy": 355.411005989,
+          "sigma": null,
+          "method": "dRPA",
+          "ansatz": null,
+          "detail": "direct RPA from a Hartree-Fock reference; extrapolated: 1/M → 0 (complete basis)"
+        },
+        {
+          "energy": 355.600005989,
+          "sigma": null,
+          "method": "rxmCCD",
+          "ansatz": null,
+          "detail": "rings, crossed-rings and mosaics; extrapolated: 1/M → 0 (complete basis)"
+        }
+      ]
+    },
+    {
+      "v": "0.3",
+      "ref": "main",
+      "sha": "3b9f96d7bfb15d0ae89cacbdab8ee874536213da",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 0.3,
+        "twist": "Gamma"
+      },
+      "rows": [
+        {
+          "energy": 149.424892056,
+          "sigma": null,
+          "method": "dRPA",
+          "ansatz": null,
+          "detail": "direct RPA from a Kohn-Sham (kinetic-energy-only) reference; extrapolated: 1/M → 0 (complete basis)"
+        },
+        {
+          "energy": 149.507892057,
+          "sigma": null,
+          "method": "dRPA",
+          "ansatz": null,
+          "detail": "direct RPA from a Hartree-Fock reference; extrapolated: 1/M → 0 (complete basis)"
+        },
+        {
+          "energy": 149.631892056,
+          "sigma": null,
+          "method": "rxmCCD",
+          "ansatz": null,
+          "detail": "rings, crossed-rings and mosaics; extrapolated: 1/M → 0 (complete basis)"
+        }
+      ]
+    },
+    {
+      "v": "0.3",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "3b9f96d7bfb15d0ae89cacbdab8ee874536213da",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 0.3,
+        "twist": "Gamma"
+      },
+      "rows": [
+        {
+          "energy": 149.424892056,
+          "sigma": null,
+          "method": "dRPA",
+          "ansatz": null,
+          "detail": "direct RPA from a Kohn-Sham (kinetic-energy-only) reference; extrapolated: 1/M → 0 (complete basis)"
+        },
+        {
+          "energy": 149.507892057,
+          "sigma": null,
+          "method": "dRPA",
+          "ansatz": null,
+          "detail": "direct RPA from a Hartree-Fock reference; extrapolated: 1/M → 0 (complete basis)"
+        },
+        {
+          "energy": 149.631892056,
+          "sigma": null,
+          "method": "rxmCCD",
+          "ansatz": null,
+          "detail": "rings, crossed-rings and mosaics; extrapolated: 1/M → 0 (complete basis)"
+        }
+      ]
+    },
+    {
+      "v": "0.4",
+      "ref": "main",
+      "sha": "9ac604a4d7cb4289ec2d7ffe29528913beb2092d",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 0.4,
+        "twist": "Gamma"
+      },
+      "rows": [
+        {
+          "energy": 79.166627066,
+          "sigma": null,
+          "method": "dRPA",
+          "ansatz": null,
+          "detail": "direct RPA from a Kohn-Sham (kinetic-energy-only) reference; extrapolated: 1/M → 0 (complete basis)"
+        },
+        {
+          "energy": 79.2686270659,
+          "sigma": null,
+          "method": "dRPA",
+          "ansatz": null,
+          "detail": "direct RPA from a Hartree-Fock reference; extrapolated: 1/M → 0 (complete basis)"
+        },
+        {
+          "energy": 79.333627066,
+          "sigma": null,
+          "method": "rxmCCD",
+          "ansatz": null,
+          "detail": "rings, crossed-rings and mosaics; extrapolated: 1/M → 0 (complete basis)"
+        }
+      ]
+    },
+    {
+      "v": "0.4",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "9ac604a4d7cb4289ec2d7ffe29528913beb2092d",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 0.4,
+        "twist": "Gamma"
+      },
+      "rows": [
+        {
+          "energy": 79.166627066,
+          "sigma": null,
+          "method": "dRPA",
+          "ansatz": null,
+          "detail": "direct RPA from a Kohn-Sham (kinetic-energy-only) reference; extrapolated: 1/M → 0 (complete basis)"
+        },
+        {
+          "energy": 79.2686270659,
+          "sigma": null,
+          "method": "dRPA",
+          "ansatz": null,
+          "detail": "direct RPA from a Hartree-Fock reference; extrapolated: 1/M → 0 (complete basis)"
+        },
+        {
+          "energy": 79.333627066,
+          "sigma": null,
+          "method": "rxmCCD",
+          "ansatz": null,
+          "detail": "rings, crossed-rings and mosaics; extrapolated: 1/M → 0 (complete basis)"
+        }
+      ]
+    },
+    {
+      "v": "0.5",
+      "ref": "main",
+      "sha": "149a74c455ba3b2acbc3035bfc09d1c4c64f1eec",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 0.5,
+        "twist": "Gamma"
+      },
+      "rows": [
+        {
+          "energy": 47.482516,
+          "sigma": null,
+          "method": "dRPA",
+          "ansatz": null,
+          "detail": "direct RPA from a Kohn-Sham (kinetic-energy-only) reference; extrapolated: 1/M → 0 (complete basis)"
+        },
+        {
+          "energy": 47.599516,
+          "sigma": null,
+          "method": "dRPA",
+          "ansatz": null,
+          "detail": "direct RPA from a Hartree-Fock reference; extrapolated: 1/M → 0 (complete basis)"
+        },
+        {
+          "energy": 47.610516,
+          "sigma": null,
+          "method": "rxmCCD",
+          "ansatz": null,
+          "detail": "rings, crossed-rings and mosaics; extrapolated: 1/M → 0 (complete basis)"
+        }
+      ]
+    },
+    {
+      "v": "0.5",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "149a74c455ba3b2acbc3035bfc09d1c4c64f1eec",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 0.5,
+        "twist": "Gamma"
+      },
+      "rows": [
+        {
+          "energy": 47.482516,
+          "sigma": null,
+          "method": "dRPA",
+          "ansatz": null,
+          "detail": "direct RPA from a Kohn-Sham (kinetic-energy-only) reference; extrapolated: 1/M → 0 (complete basis)"
+        },
+        {
+          "energy": 47.599516,
+          "sigma": null,
+          "method": "dRPA",
+          "ansatz": null,
+          "detail": "direct RPA from a Hartree-Fock reference; extrapolated: 1/M → 0 (complete basis)"
+        },
+        {
+          "energy": 47.610516,
+          "sigma": null,
+          "method": "rxmCCD",
+          "ansatz": null,
+          "detail": "rings, crossed-rings and mosaics; extrapolated: 1/M → 0 (complete basis)"
+        }
+      ]
+    },
+    {
+      "v": "0.6",
+      "ref": "main",
+      "sha": "08a58723325adeec67d3bf44093a9ee07e471318",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 0.6,
+        "twist": "Gamma"
+      },
+      "rows": [
+        {
+          "energy": 30.7238900598,
+          "sigma": null,
+          "method": "dRPA",
+          "ansatz": null,
+          "detail": "direct RPA from a Kohn-Sham (kinetic-energy-only) reference; extrapolated: 1/M → 0 (complete basis)"
+        },
+        {
+          "energy": 30.8148900598,
+          "sigma": null,
+          "method": "rxmCCD",
+          "ansatz": null,
+          "detail": "rings, crossed-rings and mosaics; extrapolated: 1/M → 0 (complete basis)"
+        },
+        {
+          "energy": 30.8538900599,
+          "sigma": null,
+          "method": "dRPA",
+          "ansatz": null,
+          "detail": "direct RPA from a Hartree-Fock reference; extrapolated: 1/M → 0 (complete basis)"
+        }
+      ]
+    },
+    {
+      "v": "0.6",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "08a58723325adeec67d3bf44093a9ee07e471318",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 0.6,
+        "twist": "Gamma"
+      },
+      "rows": [
+        {
+          "energy": 30.7238900598,
+          "sigma": null,
+          "method": "dRPA",
+          "ansatz": null,
+          "detail": "direct RPA from a Kohn-Sham (kinetic-energy-only) reference; extrapolated: 1/M → 0 (complete basis)"
+        },
+        {
+          "energy": 30.8148900598,
+          "sigma": null,
+          "method": "rxmCCD",
+          "ansatz": null,
+          "detail": "rings, crossed-rings and mosaics; extrapolated: 1/M → 0 (complete basis)"
+        },
+        {
+          "energy": 30.8538900599,
+          "sigma": null,
+          "method": "dRPA",
+          "ansatz": null,
+          "detail": "direct RPA from a Hartree-Fock reference; extrapolated: 1/M → 0 (complete basis)"
+        }
+      ]
+    },
+    {
+      "v": "0.7",
+      "ref": "main",
+      "sha": "57fdbe5da52df5508d9decec020197ff61e79925",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 0.7,
+        "twist": "Gamma"
+      },
+      "rows": [
+        {
+          "energy": 20.8935111573,
+          "sigma": null,
+          "method": "dRPA",
+          "ansatz": null,
+          "detail": "direct RPA from a Kohn-Sham (kinetic-energy-only) reference; extrapolated: 1/M → 0 (complete basis)"
+        },
+        {
+          "energy": 20.9485111573,
+          "sigma": null,
+          "method": "rxmCCD",
+          "ansatz": null,
+          "detail": "rings, crossed-rings and mosaics; extrapolated: 1/M → 0 (complete basis)"
+        },
+        {
+          "energy": 21.0335111573,
+          "sigma": null,
+          "method": "dRPA",
+          "ansatz": null,
+          "detail": "direct RPA from a Hartree-Fock reference; extrapolated: 1/M → 0 (complete basis)"
+        }
+      ]
+    },
+    {
+      "v": "0.7",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "57fdbe5da52df5508d9decec020197ff61e79925",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 0.7,
+        "twist": "Gamma"
+      },
+      "rows": [
+        {
+          "energy": 20.8935111573,
+          "sigma": null,
+          "method": "dRPA",
+          "ansatz": null,
+          "detail": "direct RPA from a Kohn-Sham (kinetic-energy-only) reference; extrapolated: 1/M → 0 (complete basis)"
+        },
+        {
+          "energy": 20.9485111573,
+          "sigma": null,
+          "method": "rxmCCD",
+          "ansatz": null,
+          "detail": "rings, crossed-rings and mosaics; extrapolated: 1/M → 0 (complete basis)"
+        },
+        {
+          "energy": 21.0335111573,
+          "sigma": null,
+          "method": "dRPA",
+          "ansatz": null,
+          "detail": "direct RPA from a Hartree-Fock reference; extrapolated: 1/M → 0 (complete basis)"
+        }
+      ]
+    },
+    {
+      "v": "1",
+      "ref": "main",
+      "sha": "f573cf8dcb51e77e695b67a794271d3669b7008b",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 1,
+        "twist": "Gamma"
+      },
+      "rows": [
+        {
+          "energy": 7.650476,
+          "sigma": null,
+          "method": "rxmCCD",
+          "ansatz": null,
+          "detail": "rings, crossed-rings and mosaics; extrapolated: 1/M → 0 (complete basis)"
+        },
+        {
+          "energy": 7.697476,
+          "sigma": null,
+          "method": "dRPA",
+          "ansatz": null,
+          "detail": "direct RPA from a Kohn-Sham (kinetic-energy-only) reference; extrapolated: 1/M → 0 (complete basis)"
+        },
+        {
+          "energy": 7.862476,
+          "sigma": null,
+          "method": "dRPA",
+          "ansatz": null,
+          "detail": "direct RPA from a Hartree-Fock reference; extrapolated: 1/M → 0 (complete basis)"
+        }
+      ]
+    },
+    {
+      "v": "1",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "f573cf8dcb51e77e695b67a794271d3669b7008b",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 1,
+        "twist": "Gamma"
+      },
+      "rows": [
+        {
+          "energy": 7.650476,
+          "sigma": null,
+          "method": "rxmCCD",
+          "ansatz": null,
+          "detail": "rings, crossed-rings and mosaics; extrapolated: 1/M → 0 (complete basis)"
+        },
+        {
+          "energy": 7.697476,
+          "sigma": null,
+          "method": "dRPA",
+          "ansatz": null,
+          "detail": "direct RPA from a Kohn-Sham (kinetic-energy-only) reference; extrapolated: 1/M → 0 (complete basis)"
+        },
+        {
+          "energy": 7.862476,
+          "sigma": null,
+          "method": "dRPA",
+          "ansatz": null,
+          "detail": "direct RPA from a Hartree-Fock reference; extrapolated: 1/M → 0 (complete basis)"
+        }
+      ]
+    },
+    {
+      "v": "3",
+      "ref": "main",
+      "sha": "f3ccd62ccffadd4ecc20026500d93d992afa0274",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 3,
+        "twist": "Gamma"
+      },
+      "rows": [
+        {
+          "energy": -1.65079094295,
+          "sigma": null,
+          "method": "rxmCCD",
+          "ansatz": null,
+          "detail": "rings, crossed-rings and mosaics; extrapolated: 1/M → 0 (complete basis)"
+        },
+        {
+          "energy": -1.25279094294,
+          "sigma": null,
+          "method": "dRPA",
+          "ansatz": null,
+          "detail": "direct RPA from a Kohn-Sham (kinetic-energy-only) reference; extrapolated: 1/M → 0 (complete basis)"
+        },
+        {
+          "energy": -1.12579094295,
+          "sigma": null,
+          "method": "rmCCD",
+          "ansatz": null,
+          "detail": "rings and mosaics; extrapolated: 1/M → 0 (complete basis)"
+        }
+      ]
+    },
+    {
+      "v": "3",
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "f3ccd62ccffadd4ecc20026500d93d992afa0274",
+      "params": {
+        "N_up": 7,
+        "N_dn": 7,
+        "rs": 3,
+        "twist": "Gamma"
+      },
+      "rows": [
+        {
+          "energy": -1.65079094295,
+          "sigma": null,
+          "method": "rxmCCD",
+          "ansatz": null,
+          "detail": "rings, crossed-rings and mosaics; extrapolated: 1/M → 0 (complete basis)"
+        },
+        {
+          "energy": -1.25279094294,
+          "sigma": null,
+          "method": "dRPA",
+          "ansatz": null,
+          "detail": "direct RPA from a Kohn-Sham (kinetic-energy-only) reference; extrapolated: 1/M → 0 (complete basis)"
+        },
+        {
+          "energy": -1.12579094295,
+          "sigma": null,
+          "method": "rmCCD",
+          "ansatz": null,
+          "detail": "rings and mosaics; extrapolated: 1/M → 0 (complete basis)"
+        }
+      ]
+    }
+  ],
+  "mc": [
+    {
+      "v": "0.2",
+      "rows": [
+        {
+          "energy": 355.75437758,
+          "sigma": 0.0096814634,
+          "method": "VMC",
+          "ansatz": "SJB",
+          "detail": "plane-wave determinant"
+        }
+      ]
+    },
+    {
+      "v": "0.3",
+      "rows": [
+        {
+          "energy": 149.77403056,
+          "sigma": 0.0047520998,
+          "method": "VMC",
+          "ansatz": "SJB",
+          "detail": "plane-wave determinant"
+        }
+      ]
+    },
+    {
+      "v": "0.4",
+      "rows": [
+        {
+          "energy": 79.54833138,
+          "sigma": 0.0182502194,
+          "method": "VMC",
+          "ansatz": "SJB",
+          "detail": "plane-wave determinant"
+        }
+      ]
+    },
+    {
+      "v": "0.5",
+      "rows": [
+        {
+          "energy": 47.771616,
+          "sigma": 0.0003,
+          "method": "FCIQMC",
+          "ansatz": null,
+          "detail": "initiator (n_add = 3); extrapolated: 1/M → 0 (complete basis)"
+        },
+        {
+          "energy": 47.772016,
+          "sigma": 0.000196,
+          "method": "CCSDT",
+          "ansatz": null,
+          "detail": "initiator stochastic coupled cluster at the infinite-population limit; extrapolated: 1/M → 0 (complete basis)"
+        },
+        {
+          "energy": 47.772616,
+          "sigma": 0.0007,
+          "method": "FCIQMC",
+          "ansatz": null,
+          "detail": "initiator (n_add = 3), run at 1850 spin orbitals; extrapolated: 1/M → 0 (complete basis)"
+        },
+        {
+          "energy": 47.773716,
+          "sigma": 0.000196,
+          "method": "Transcorrelated FCIQMC",
+          "ansatz": null,
+          "detail": "i-FCIQMC (initiator 3.0, semi-stochastic, |D| = 10000) on the transcorrelated Hamiltonian with the basis-adapted correlation factor of Eq. (22); three-body operator dropped except its RPA-type two-body contraction (Eq. 25); largest basis M = 1850 spin orbitals, no fit (txt line 691-704: 'such an fit is not necessary')"
+        }
+      ]
+    },
+    {
+      "v": "0.6",
+      "rows": [
+        {
+          "energy": 31.05382378,
+          "sigma": 0.0022619548,
+          "method": "VMC",
+          "ansatz": "SJB",
+          "detail": "plane-wave determinant"
+        }
+      ]
+    },
+    {
+      "v": "0.7",
+      "rows": [
+        {
+          "energy": 21.21009184,
+          "sigma": 0.001781283,
+          "method": "VMC",
+          "ansatz": "SJB",
+          "detail": "plane-wave determinant"
+        }
+      ]
+    }
+  ]
+}

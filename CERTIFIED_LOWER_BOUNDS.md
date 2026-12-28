@@ -8520,3 +8520,16 @@ Actual Holstein/chain_4_P_e4_w4_g2, P4 fixed2+2, g2 ω4 t1 U0 unshifted density.
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Holstein/chain_4_P_e4_w4_g2 | -5145999719113/500000000000 t | -5145999719113/500000000000 | HOLSTEIN-P4-SPINFUL-M10-TEMPLE | ready; independently exact full oscillator ground lower |
+
+## Actual SC14 rs=.2–.7 donor-positive rank-one reserve continuum lower (December 27)
+
+Actual 3D SC14 7+7 Γ cells at .2/.3/.4/.5/.6/.7. Prior independently certified actual P0 S0 global identity required; within P0, H≥aK+b, retain exact HF-block Schur reserve Q(H−aK−b)Q≥bb†/z (z=HF−aK0−b). Sherman–Morrison compresses inverse-column B1 to B1*z/(B1+z), signed complete R24 histogram and infinite full tail. Independent 64,171 groups,5731 exact fields,16 source reads and all6 prior poles. Physical total floors355.492819450931/149.455140921295/79.079165438728/47.276631888924/30.405949635579/20.476099553280 Ha, all12 .01/.05 gates pass, gains .082819450931/.155140921295/.229165438728/.261631888924/.940219635579/.557445553280. Every matched reserve-free gate at chosen endpoint fails. Near-MC uncertainty target remains a nonwin; no upper/gap/phase change. Registry physical per electron, storage total exactly divide/multiply14. [Independent FULL PASS](research/certified-SC14-six-density-donor-positive-rank-one-reserve/independent/README.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| HEG3D/sc_14_P_7_7_0.2 | 355492819450931/14000000000000 Ha/e | 355492819450931/1000000000000 | HEG3D-SC14-DONOR-POSITIVE-RANK1-RESERVE | ready; independently exact full continuum donor reserve lower |
+| HEG3D/sc_14_P_7_7_0.3 | 29891028184259/2800000000000 Ha/e | 29891028184259/200000000000 | HEG3D-SC14-DONOR-POSITIVE-RANK1-RESERVE | ready; independently exact full continuum donor reserve lower |
+| HEG3D/sc_14_P_7_7_0.4 | 1412127954263/250000000000 Ha/e | 9884895679841/125000000000 | HEG3D-SC14-DONOR-POSITIVE-RANK1-RESERVE | ready; independently exact full continuum donor reserve lower |
+| HEG3D/sc_14_P_7_7_0.5 | 11819157972231/3500000000000 Ha/e | 11819157972231/250000000000 | HEG3D-SC14-DONOR-POSITIVE-RANK1-RESERVE | ready; independently exact full continuum donor reserve lower |
+| HEG3D/sc_14_P_7_7_0.6 | 4343707090797/2000000000000 Ha/e | 30405949635579/1000000000000 | HEG3D-SC14-DONOR-POSITIVE-RANK1-RESERVE | ready; independently exact full continuum donor reserve lower |
+| HEG3D/sc_14_P_7_7_0.7 | 285659871/195312500 Ha/e | 1999619097/97656250 | HEG3D-SC14-DONOR-POSITIVE-RANK1-RESERVE | ready; independently exact full continuum donor reserve lower |
