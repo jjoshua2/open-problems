@@ -1,0 +1,23 @@
+{
+  "files": {
+    "author-manifest.json": "9df64cc2f1e54c238d8ed57c87317aa2f3442875",
+    "author-rows.json": "4926845a0028de1fa5c81e659834dfe0cd2127a1",
+    "author-post.json": "e4217cb748cae0953eea3ce12d189c5b9434ac4a",
+    "prereg.json": "d1b944b39104f4129bb4d5a56c736cebd9a3d99e",
+    "prior-Heis.json": "9af237c2901c861b43b6952eff1470706c22703b",
+    "prior-J.json": "2cd20624e92d9f9f133c021e576f836cb15f9fd3",
+    "prior-transform.json": "038fb465a0b815f8b13745f11cbfcf1b519b1edf",
+    "prior-Heis-rows.json": "0d97ef08ddf4fbaf22ac0b47f8ff2c8234cde6f6",
+    "prior-J-rows.json": "f832e7a6c6cc612f22700716e2b9aeba9820c999",
+    "q-Heis.json": "fa4d98ff149fe60ac04089516d49f4611046326a",
+    "q-J04.json": "5b8d92f40c6a460076546845b99a8c767b2d6bb3",
+    "q-J06.json": "556ac3ac1ad325533a6b0b4df9045a00dc15baca",
+    "prior-Heis-spectral-peer.json": "13d2c5eee206e302dcedf3650417f78d1e4e5845",
+    "prior-J-spectral-peer.md": "bf0e71ed4023a337e83d274d0e6ad349ad1312f3",
+    "peer-rows.json": "4926845a0028de1fa5c81e659834dfe0cd2127a1",
+    "peer.js": "970d6faa6998a455d334555f321a6f7158a5abf8",
+    "README.md": "35e50041b0fc4cbdf6811c41b508c8e0d03ad585"
+  },
+  "author": "9df64cc2f1e54c238d8ed57c87317aa2f3442875",
+  "status": "independent FULL PASS"
+}

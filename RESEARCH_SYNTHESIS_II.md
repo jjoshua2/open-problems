@@ -865,3 +865,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Number histogram extends all-balanced entanglement lower beyond SU2 spin singlets
 
 [tV P16 independent PASS](research/certified-tV-P16-all-balanced-number-histogram/independent/README.md): fixed particle number gives block weights, purity≤Σp_n² and entropy≥H(p), nonzero weights imply rank. All6435 balanced cuts and three couplings exact; variance-only matched cap weaker, but heldout point prediction fails in three of nine and asymmetric count distribution invalidates naive symmetrization. No actual entropy ordering from lower bounds.
+
+## Generalized zeta plus singlet symmetry closes exact all-cut entropy minimum
+
+[Heis/J1J2 independent PASS](research/certified-Heisenberg-J1J2-P16-every-imbalanced-cut/independent/README.md): extend balanced histogram to all smaller sides; one-site maximally mixed and strict larger-cut floor prove global finite cut minimum .5, all nonproduct, exact two-site ranks4, no depth inference. Exact full Gram heldout predictor metric only narrowly passes and severe individual gaps remain. [AP4 joint sites](research/certified-Holstein-AP4-full-spatial-electron-phonon-entanglement/independent/README.md): weighted oscillator Gram with exact full-state fidelity, adjacent vs alternating much different entropy, N2 number histogram gives exactly same bound as variance, material adjacent nonwins and signless warning. Separate joint spatial site modes from electron-v-phonon partition.

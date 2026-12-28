@@ -1,0 +1,9 @@
+{
+  "heldGap05": 12,
+  "heldMaterial": 9,
+  "fullEach": 32767,
+  "allLeastHalf": true,
+  "strictMultiSite": true,
+  "allTwoRank4": true,
+  "heldWidth": true
+}
