@@ -1,0 +1,17 @@
+{
+  "status": "full and relative physical fidelity primary + matched width secondary PASS",
+  "lock": "1ad77243dca64626501ec87c8bd1756ab9d2bc55",
+  "registry": "cb21b8033c9c4dc9dccc0e52607fb24db80a7d97",
+  "prior": "0dd51ee5d1e8935502f8754fb61f909226ed87bc",
+  "priorPeer": "3c0ff8ed43cf7d1769ff1942c266b6b1c38f9dfa",
+  "poles": [
+    "445a26eb129ff4f755691f1e2fd3c995fb819a8f",
+    "f0379e45a9ee1c9d246ebeca7d56ad3d003daeb4"
+  ],
+  "source": "0ca7569c304f5c9c7c8f31e6c8ca7627e2f58950",
+  "code": "17c442ed332136437df474edcaf25bbcabf53de1",
+  "moments": "40c896aee45d30919f3a64e8988fb2c30fb56ff4",
+  "boundCode": "18aaea10ecb748fb6fdf8a89ecb5d4004db83300",
+  "bounds": "5aff856193a836a27c4c141cfa3482cf68387db8",
+  "note": "b43e341db2278cb0e73b2191b4d4ac45fc756324"
+}

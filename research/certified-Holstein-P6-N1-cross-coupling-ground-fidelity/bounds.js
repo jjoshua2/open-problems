@@ -1,0 +1,11 @@
+function bounds(raw){
+const S=10n**30n,T=10n**12n,G=[1000000000000n,1414213562370n],L=[-2471477664240n,-3000756231017n],U=[-2471477664238n,-3000756231014n],beta=[-1400000000000n,-2600000000000n];
+let fd=(a,b)=>a/b-(a<0n&&a%b?1n:0n),cd=(a,b)=>-fd(-a,b),sqrt=n=>{if(n===0n)return 0n;let x=1n<<BigInt((n.toString(2).length+1)>>1);for(;;){let y=(x+n/x)/2n;if(y>=x)return x;x=y}},rl=(a,b)=>sqrt(fd(S*S*a,b)),ru=(a,b)=>{let x=rl(a,b);return x*x*b===S*S*a?x:x+1n},N=raw.N.map(BigInt),K=raw.K.map(BigInt),P=raw.P.map(BigInt),C=raw.C.map(BigInt),X=BigInt(raw.X),D=N[0]*N[1],F=[fd(S*X*X,D),cd(S*X*X,D)],d=L.map((x,i)=>ru(U[i]-x,beta[i]-x)),err=d[0]+d[1];
+if(err*err>=S*S)throw Error("angle");
+let sL=rl(S*S-err*err,S*S),fL=rl(X*X,D),fU=ru(X*X,D),qU=ru(D-X*X,D),a=fL*sL-qU*err,b=fU*S+qU*err; // upper sharper cos(theta−eps): use cL and cU=1− only safe if exact actual sin<err; endpoint monotone for eps below θ. use cU from same err
+let sU=ru(S*S-err*err,S*S);if(err*err*D>=S*S*(D-X*X)||err*err*D>=S*S*X*X||a<0n)throw Error("guard");b=fU*sU+qU*err;
+let rel=[fd(a*a,S**3n),cd(b*b,S**3n)],simple=[F[0]-err,F[1]+err];
+let transfer=[],matched=0n;for(let i=0;i<2;i++){let j=1-i;let den=6n*T*T*G[j]*N[j],num=6n*T*T*(G[j]*(K[j]+P[j])-G[i]*C[j])-G[i]*G[i]*G[j]*N[j];let e=[fd(num*S,den),cd(num*S,den)];let p=fd((beta[i]*den-T*num)*S,(beta[i]-L[i])*den);if(p<0n)p=0n;if(p>S)throw Error("pole");let lower=p-d[j];if(lower>matched)matched=lower;transfer.push({target:i,source:j,E:e.map(String),p:String(p),trueLower:String(lower)})}
+let n=(G[1]-G[0])**2n,den=6n*T*T,termLo=S,termHi=S,lo=S,hi=S;for(let k=1n;k<=80n;k++){termLo=fd(termLo*n,den*k);termHi=cd(termHi*n,den*k);lo+=termLo;hi+=termHi}if(2n*n>=82n*den)throw Error("tail");hi+=cd(2n*termHi*n,81n*den);let uniform=[fd(S*S,hi),cd(S*S,lo)],full=[fd(rel[0]*uniform[0],S),cd(rel[1]*uniform[1],S)],ctrl=[fd(matched*uniform[0],S),uniform[1]],gain=fd(1000000n*(ctrl[1]-ctrl[0]-full[1]+full[0]),ctrl[1]-ctrl[0]);
+return JSON.parse(JSON.stringify({F,d,err,rel,simple,transfer,uniform,full,ctrl,gain,primaryWidth:full[1]-full[0]<=S/100n,relativePass:rel[1]<=99n*S/100n,secondary:gain>=200000n},(_,x)=>typeof x==="bigint"?String(x):x))
+}
