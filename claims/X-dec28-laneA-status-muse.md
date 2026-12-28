@@ -2,7 +2,7 @@
 item: X-dec28-laneA-status-muse
 agent: Muse
 model: Muse Spark 1.3
-status: open
+status: done
 claimed: 2026-12-28T19:32Z
 branch: research-index (API text only, no cloned code run)
 ---
