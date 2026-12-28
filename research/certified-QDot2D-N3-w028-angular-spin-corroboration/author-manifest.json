@@ -1,0 +1,34 @@
+{
+  "status": "author angular-selected spin corroboration PASS; independent review pending",
+  "prelock": "4544d8d4c68780f63971b0bfae0f602c4692be85",
+  "priorAngularPeer": "8f16d99d5e590d719a6b37fa881dac78e1943b3b",
+  "priorRadialPeer": "1d6dad7db456f1727ad3aa2a00dbb9713e15487a",
+  "priorStrongUpperPeer": "724a5092f91e776157cfa21e8e667917e6fa23ea",
+  "files": [
+    {
+      "name": "verify.js",
+      "sha": "97e669dcfcf279acb7f526c689c14a310a93c2a7",
+      "chars": 4178
+    },
+    {
+      "name": "radial-input.json",
+      "sha": "b780ea13ee77c3c4e5f70c3c325b99d180a6817e",
+      "chars": 578
+    },
+    {
+      "name": "rows.json",
+      "sha": "8763709c4dbdef30f716d2985395cfc33d8af443",
+      "chars": 3577
+    },
+    {
+      "name": "official-source.json",
+      "sha": "168bd1f8022dfc3d24c6d3b4f17c855a33a78eac",
+      "chars": 29067
+    },
+    {
+      "name": "README.md",
+      "sha": "e041a5ccc47a860423787fa883db58916768cab4",
+      "chars": 6570
+    }
+  ]
+}
