@@ -693,3 +693,11 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Fixed radial dictionary limits core-hole gain in actual sodium
 
 [Independent FULL PASS](research/certified-Na-fixed-dictionary-core-hole-matched/independent/README.md): controlled core-hole and valence expansions at equal accepted support in same14 spatial orbitals both improve rigorous upper only slightly, core material gain and matched advantage fail. This isolates the fixed-dictionary limitation in this case, motivates separately preregistered tight-radial repair rather than attributing generic Mg/Ne improvement to core-hole count alone. No universal mechanism or actual occupancy claim.
+
+## Matrix cone positivity and physical fermion characters transfer across half-filled square catalog
+
+[Independent FULL PASS](research/certified-Hubbard-61-half-filled-even-square-ground-symmetry/independent/README.md): known-type attractive spin-reflection-positive Hilbert-Schmidt cone (not ordinary signed occupation matrix) and staggered PH establish unique S0η0 across actual61 real bipartite square cases; spatial determinant character resolves subtle B1 for half-filled repulsive P with L≡2 mod4. This demonstrates why physical fermionic spatial labels cannot be read as d-wave pair order or broken symmetry; PA flux forbids axis exchange even after gauge choice, no bare translation claim. Exact zero-U and exchange-sign controls. No numeric gap or new energy.
+
+## Selection rules turn a full oscillator projected pole into a uniform-current dark window
+
+[Independent FULL PASS](research/certified-Holstein-P4-spinful-current-dark-window/independent/README.md): full projected K0 reflection-odd spin-scalar comparison strengthens regular current-positive-frequency exclusion, despite dark low-energy modes and unresolved actual active line. Use stronger registered E2 comparator and do not infer vanishing zero-frequency Drude response. Finite dark interval is not optical gap equality or transport.
