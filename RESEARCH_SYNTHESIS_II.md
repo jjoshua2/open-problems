@@ -713,3 +713,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Whole electron–phonon entanglement in a multi-electron finite ring
 
 [Independent FULL PASS](research/certified-Holstein-AP4-multielectron-Schmidt-spectrum/independent/README.md): site oscillator Gram exact and magnetic translation twirl avoids assuming symmetry of rounded q. Block eigenvalue bounds plus full ground fidelity prove rank6 and substantial nonproduct deficit, far stronger than Gersh or diagonal control. This extends single-electron translation-overlap technique to finite multiple electronic configurations without invoking spatial entanglement or phase.
+
+## Exact inverse completion-square response remains precise beyond small algebraic spectra
+
+[Independent FULL PASS](research/certified-Hubbard-P10-U4-neutral-staggered-response/independent/README.md): P10 ground fidelity and full signed CAR allow rigorous neutral susceptibility to 1.3e−7/4.5e−9 interval width using frozen response vectors, exact residual bounds and source error. Raw ratio72.088; even physical S_z normalization retains >18.02, compare matched Jensen and universal gap controls. Transfer from O4 spectral-projector/resolvent verification into larger graph without exact all-spectrum diagonalization, not a first-level or phase claim.
