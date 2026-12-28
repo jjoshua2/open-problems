@@ -1,0 +1,32 @@
+{
+  "status": "independent FULL PASS",
+  "author": "deda12f80b843cf795b204b88ddc3b73815217d9",
+  "prelock": "323f5fdfc8475d761d25a41b4239274875d83abd",
+  "priorPeer": "48cb8af9df4c3cef82732d33e702a9852128a827",
+  "authorRows": "ada6a72657dada8e01afc9097f9e5d66edcaaabf",
+  "fieldMatches": 602,
+  "priorStructuralMatches": 672,
+  "renewedMatrices": 17,
+  "files": [
+    {
+      "name": "independent.js",
+      "sha": "1444d2985279b2354d77b8936214f39956d302c9",
+      "chars": 5745
+    },
+    {
+      "name": "peer-rows.json",
+      "sha": "44742b8ef433e8e7a12c9664f5cf8192abb08957",
+      "chars": 37558
+    },
+    {
+      "name": "official-source.json",
+      "sha": "b4c60f876ca3d733b5fdc1a17826ea15da290100",
+      "chars": 11874
+    },
+    {
+      "name": "README.md",
+      "sha": "c4166452811613bd8390f6fa0dfd470d4f968170",
+      "chars": 3440
+    }
+  ]
+}

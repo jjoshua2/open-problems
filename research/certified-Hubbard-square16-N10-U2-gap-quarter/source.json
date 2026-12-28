@@ -1,0 +1,244 @@
+{
+  "model": "Hubbard",
+  "lattice": "square",
+  "n_sites": 16,
+  "boundary": "P",
+  "params": {
+    "Nf": 5,
+    "U": 2
+  },
+  "instance_id": "Hubbard/square_16_P_5_2",
+  "rows": [
+    {
+      "energy": -21.376950984458336,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 10,
+      "einf": 3.125,
+      "v_score": null,
+      "method": "ED",
+      "ansatz": null,
+      "method_detail": "",
+      "method_as_published": "Exact diagonalization",
+      "family": "other",
+      "bound_type": "exact",
+      "bound_type_reason": "exact diagonalization|ex",
+      "reference": "[code](https://github.com/varbench/methods/blob/main/scripts/Hubbard/square_16_P_5_2/ed_lattice_symmetries.sh)",
+      "source": "varbench@2024-10-22",
+      "provenance": "imported",
+      "baseline": true,
+      "verified": {
+        "checked_on": "2026-09-29",
+        "scope": "value",
+        "method": "QMBL ED cost run checks/cost/ed/results/Hubbard--square_16_P_5_2.json (checks/cost/ed/run_ed.py: NetKet 3.22.4 operator, sparse CSR built in blocks, SciPy eigsh/ARPACK k=1 SA; commit 5763525; host eu-g5-024-4); results file read locally, no rerun",
+        "location": "checks/cost/ed/results/Hubbard--square_16_P_5_2.json: fields energy, stored_exact, relative_difference, reproduces_stored",
+        "reported_as": "energy -21.37695098445839 (stored_exact -21.376950984458336, relative_difference 2.49e-15, reproduces_stored true)",
+        "conversion": "none: the cost run works in the stored convention (Pauli totals for spin models, totals for fermions and impurity)",
+        "note": "|reproduced - stored| = 5.33e-14 (relative 2.49e-15); within 1e-9 relative. Sector N_up = N_dn = 5, dimension 19079424, 111 Lanczos steps (the file states no residual). The stored value is the source's own ED (varbench@2024-10-22), so two codes agree; a third code, E1's node Lanczos (qmbl-runs/qmbl-verify/out/E1-exact-recompute/results/Hubbard__square_16_P_5_2.json), gives -21.376950984412098 (4.63e-11 from the cost run). Also read by VB2-varbench-code-hubbard#53 (scope value: VarBench Hubbard/square_16_P_5_2.md row 'Exact diagonalization'; checks/hubbard-u-labels/ed_results.jsonl job {lattice: square, L: 4, n: 5, U: 2}).",
+        "source_entry": "VB2-varbench-code-hubbard#53, VE-exact-recompute#24 (qmbl-verify 2026-09-29)",
+        "secondary_of": null
+      },
+      "artifacts": {
+        "code": "https://github.com/varbench/methods/blob/main/scripts/Hubbard/square_16_P_5_2/ed_lattice_symmetries.sh",
+        "script": "scripts/Hubbard/square_16_P_5_2/ed_lattice_symmetries.sh",
+        "read_from": {
+          "quote": "VarBench README.md: \"`Reference`: the literature reference and the code repository to reproduce the result.\" | Reference cell: [code](https://github.com/varbench/methods/blob/main/scripts/Hubbard/square_16_P_5_2/ed_lattice_symmetries.sh)",
+          "location": "VarBench table vendor/varbench/Hubbard/square_16_P_5_2.md, Reference column (VarBench 390a21e); README.md defines the column",
+          "checked_on": "2026-10-22",
+          "pass": "passes/code/code-links-2026-10-22.json"
+        }
+      }
+    },
+    {
+      "energy": -21.37695098375,
+      "sigma": null,
+      "energy_variance": 1.84e-8,
+      "dof": 10,
+      "einf": 3.125,
+      "v_score": 3.0649012732653996e-10,
+      "method": "DMRG",
+      "ansatz": null,
+      "method_detail": "",
+      "method_as_published": "DMRG (MaxBondDim = 7000)",
+      "family": "tensor network",
+      "bound_type": "variational",
+      "bound_type_reason": "vmc|\\brbm\\b|\\brnn\\b|jast",
+      "reference": "[code](https://github.com/varbench/methods/blob/main/programs/dmrg_itensors_hubbard/square_16_P_5_2.jl)",
+      "source": "varbench@2024-10-22",
+      "provenance": "imported",
+      "baseline": true,
+      "compute": {
+        "parameters": null,
+        "gpu_hours": null,
+        "device": null,
+        "n_devices": null,
+        "samples": null,
+        "wall_clock": null,
+        "cpu_core_hours": null,
+        "bond_dimension": 7000,
+        "iterations": 32,
+        "sweep_schedule": {
+          "code": "ITensors.jl 0.6.16",
+          "eigensolver_applications": 3,
+          "eigensolver_source": "ITensors.jl 0.6.16 dmrg(): eigsolve_krylovdim = 3, eigsolve_maxiter = 1 (defaults, not overridden)",
+          "maxdim": [
+            4,
+            4,
+            8,
+            8,
+            16,
+            16,
+            32,
+            32,
+            64,
+            64,
+            128,
+            128,
+            256,
+            256,
+            500,
+            500,
+            800,
+            800,
+            1300,
+            1300,
+            2000,
+            2000,
+            3000,
+            3000,
+            4000,
+            4000,
+            5000,
+            5000,
+            6000,
+            6000,
+            7000,
+            7000
+          ],
+          "start": "product state",
+          "cutoff": null,
+          "variance_after": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30,
+            32
+          ],
+          "lattice": {
+            "order": "snake",
+            "rows": 4,
+            "cols": 4,
+            "wrap_row": true,
+            "wrap_col": true,
+            "diagonals": [],
+            "site_dimension": 4,
+            "operators_per_bond": 4
+          }
+        },
+        "reported_as": "method string: \"DMRG (MaxBondDim = 7000)\" || programs/dmrg_itensors_hubbard/square_16_P_5_2.jl: \"dims = [4,8,16,32,64,128,256,500,800,1300,2000,3000,4000,5000,6000,7000]\" || \"for dim in dims; sweeps = Sweeps(2); setmaxdim!(sweeps,dim); E,ψ = dmrg(H,ψ,sweeps); var = inner(H,ψ,H,ψ) - E^2\" || README: \"Requires Julia 1.10.4 and ITensors 0.6.16\"",
+        "source": "run script, VarBench methods repository at ed31bb0: https://github.com/varbench/methods/blob/ed31bb0f7949cce5be9274bfa67a2d5e7d4383cc/programs/dmrg_itensors_hubbard/square_16_P_5_2.jl (compute pass 2026-09-23)",
+        "scope": "row",
+        "confidence": "medium",
+        "note": "Sweep schedule, eigensolver setting and lattice order read from the run script; 32 sweeps, maximum bond dimension 7000. No time is recorded anywhere in the repository."
+      },
+      "verified": {
+        "checked_on": "2026-09-29",
+        "scope": "config",
+        "method": "run script programs/dmrg_itensors_hubbard/square_16_P_5_2.jl (varbench/methods@ed31bb0) read in full (author copy MaxSilvester/Hubbard-and-Heisenberg-codes identical in physics); VarBench history (git clone of github.com/varbench/varbench, partial, read with git log --follow; old names normalised); energy compared with the QMBL full-space recompute",
+        "location": "let block: 'U = 2', 'nx = 4', 'ny = 4', 'yperiodic = true', 'xperiodic = true', spins alternating Up/Dn with sites 6:11 set to Emp -> 5 up + 5 down, dims [4,...,6000,7000], 2 sweeps each (32 sweeps), E and var printed after each maxdim on the optimized state",
+        "reported_as": "-21.37695098375 | | 1.84e-8 | DMRG(MaxBondDim = 7000) (VarBench upload, J. Maxwell Silvester)",
+        "conversion": "none (total). E - E0(U = 2, 5+5) = 7.1e-10 (E0 = -21.376950984458325)",
+        "note": "4x4 torus (32 bonds), t = 1, U n_up n_dn with no shift, N_up = N_dn = 5: the instance at U = 2. The energy is the reached DMRG energy at the final maxdim and lies above the exact energy at the script's U, as a variational energy must; variational correct. Temple check (E - E0 <= Var/(E1 - E), E1 = -19.703941332942986 the next level, lanczos ritz (no reorth)): E - E0 = 7.1e-10 vs bound 1.1e-8, consistent. History: uploaded 2022-09-16 (fc4075d), unchanged. No output log (scope config). The tiny V-score (M6 flag) is genuine: energy error and variance are both ~1e-8.",
+        "source_entry": "VB2-varbench-code-hubbard#40 (qmbl-verify 2026-09-29)",
+        "secondary_of": null
+      },
+      "artifacts": {
+        "code": "https://github.com/varbench/methods/blob/main/programs/dmrg_itensors_hubbard/square_16_P_5_2.jl",
+        "script": "programs/dmrg_itensors_hubbard/square_16_P_5_2.jl",
+        "read_from": {
+          "quote": "VarBench README.md: \"`Reference`: the literature reference and the code repository to reproduce the result.\" | Reference cell: [code](https://github.com/varbench/methods/blob/main/programs/dmrg_itensors_hubbard/square_16_P_5_2.jl)",
+          "location": "VarBench table vendor/varbench/Hubbard/square_16_P_5_2.md, Reference column (VarBench 390a21e); README.md defines the column",
+          "checked_on": "2026-10-22",
+          "pass": "passes/code/code-links-2026-10-22.json"
+        }
+      }
+    },
+    {
+      "energy": -21.376,
+      "sigma": 0.0032,
+      "energy_variance": null,
+      "dof": 10,
+      "einf": 3.125,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "tensor BF",
+      "method_detail": "1 Lanczos step",
+      "method_as_published": "tensor-backflow p=1 (one Lanczos step)",
+      "family": "backflow / Pfaffian",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Probing $d$-wave pairing in the $t$-$t'$-$U$ Hubbard model with tensor-backflow wave functions, arXiv, arXiv:2609.22618",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-12-02",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-12-02",
+        "method": "source text of arXiv:2609.22618 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-29), convention resolved by a second reading of the source text (2026-12-02)",
+        "reported_as": "-1.3360(2)",
+        "note": "T1 4x4 PBC N_up=N_dn=5, U=2, E(p=1) column | Eq. 8 t-t'-U Hubbard, t = 1; Table I: 4x4 PBC, N_up = N_dn = 5; t' not stated for this benchmark, which compares with exact results of Ref. 34; E(p=1) -1.3360(2) lies 6e-5 above the stored ED energy per site at t' = 0 (-1.336059), so per site and t' = 0; no conversion",
+        "secondary_of": null
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "checked_on": "2026-09-15",
+      "method": "table harvest of cached arXiv sources (match_tables.mjs --all), every matched paper read for this instance",
+      "screened": [
+        "arXiv:2502.17144",
+        "arXiv:2507.10705",
+        "arXiv:2511.07566",
+        "arXiv:2511.12551"
+      ],
+      "found": 0,
+      "note": "Only papers whose tables matched the instance by size were read; not a citation screen."
+    }
+  ],
+  "qmbl_ed_cost": {
+    "core_hours": 1.2312,
+    "wall_clock": "01:13:52",
+    "cores": 1,
+    "cpu": "AMD EPYC 7742 64-Core Processor",
+    "energy": -21.37695098445839,
+    "reproduces": {
+      "energy": -21.376950984458336,
+      "method": "Exact diagonalization",
+      "relative_difference": 2.49e-15
+    },
+    "sector": {
+      "conserved": "N_up = N_dn = 5",
+      "dimension": 19079424,
+      "nonzeros": 576724512,
+      "lattice_symmetries": "none"
+    },
+    "lanczos_steps": 111,
+    "peak_memory_gb": 202.1,
+    "code": "NetKet 3.22.4 (sparse matrix) and SciPy 1.18.1 eigsh (ARPACK Lanczos)",
+    "note": "Measured by QMBL, not reported: wall-clock from process start to the eigenvalue on 1 core (imports 9 s, Hamiltonian 0 s, sparse matrix 4217 s, Lanczos 207 s); core_hours = wall-clock x cores. Process CPU time 100 % of wall-clock x cores, core clock 3.38 GHz on average, node load 51.1 of 128 CPUs.",
+    "script": "checks/cost/ed/run_ed.py",
+    "results_file": "checks/cost/ed/results/Hubbard--square_16_P_5_2.json",
+    "commit": "5763525",
+    "measured_on": "2026-09-24"
+  }
+}

@@ -1309,3 +1309,8 @@ This controlled material gain is still below the stronger nominal reference in q
 ## H8 exact permutation-envelope permanent/marginal factorization (December 28)
 
 [H8 253D independent proof](research/qmbl-Hchain-H8-R10-deterministic-rank253/audit/README.md) transfers H4/H6 full exchanged matrices without factorial-squared loops. For spin s, W_s sums products of chosen mass-upper constants, A_s sums within-spin upper action/Coulomb ratios, M_s(c) sums weighted ratio multiplicities; total H+4S envelope numerator B W_up W_dn+A_up W_dn+A_dn W_up+Σ M_up(c)M_dn(d)min(c,d). Exact identity numerator subtraction before outward ceiling, nonnegative checked; sorted marginal cross sum with prefix/joint-survival identity. Independent permanent minors and exhaustive exact raw integer controls on H4/H6/H8 agree, all 32,131 cells per matrix nested. 7-decimal finite eigenvalue certified, 8-decimal conservative nonwin retained. Not physical exchange equality or measured hardware speed-up claim; reduction in enumerated spin descriptors and exact factorization is transferable, next H10 test pending.
+
+
+## One fixed threshold strengthening passes after held-out square Schur transfer (December 28)
+
+[Same N10 U2 square](research/certified-Hubbard-square16-N10-U2-gap-quarter/independent/README.md), U−20.875 unchanged; single prelocked E=−20.625 instead of −20.775. All17 nonempty P weighted Schur denominator/matrices renewed exactly, same P counts and all child couplings; free/scalar nonwins retained. Whole physical unique S0K0 and first gap>.25t, vs earlier>.1. One targeted stronger gap result, not adaptive threshold search, no optimization or new excitation identity.

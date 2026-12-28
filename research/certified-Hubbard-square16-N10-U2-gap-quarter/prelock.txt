@@ -1,0 +1,9 @@
+{
+  "source": "b4c60f876ca3d733b5fdc1a17826ea15da290100",
+  "priorAuthor": "da0897c48a0b78b8a01d6fb49d7a578a8c6e0e12",
+  "trial": "same closed-shell pure S0 K0 exact -20.875",
+  "priorGap": ".1t",
+  "fixedE": "-20.625=-825/40",
+  "target": "full physical first excitation gap strictly >.25t, same trial. M0 all K≠0 PD and K0 Q positive rank1, M1 every K PD; if fail localize full exact counts or sector margins only, no tuning/scan.",
+  "controls": "same free/scalar weighted lower Schur, complete domains and same caps 128 P per block,250000 actions; no new ray or energy."
+}
