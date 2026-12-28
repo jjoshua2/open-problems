@@ -1,0 +1,14 @@
+{
+  "author": "a4d38fa299e9c6c493cceaf8112b6fd773e6f444",
+  "files": {
+    "independent.js": "4d3e06b4554c83b91d19e5bc34a2de07c5c9cc8e",
+    "independent-rows.json": "83be2833fd18480aa2d7a77c2508572e7d3833a3",
+    "INDEPENDENT.md": "291e689f8ca0f24576a53b97e77d40974d82409c",
+    "official-source.json": "712430641e6a15c56936cb05b802fc0ff97984e5"
+  },
+  "prior": {
+    "strongerMean": "e4f8a10afa06830addb4de12906665dacbdce43a",
+    "upper": "35938cc5b9ec7d65e96a76df67e15b8c3a09f866",
+    "oldMean": "c7db8faee64d70cff7090665c02b5408bf231610"
+  }
+}

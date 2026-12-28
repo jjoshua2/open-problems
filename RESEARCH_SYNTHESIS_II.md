@@ -597,3 +597,11 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Exact charge response distinguishes nearest-neighbor avoidance and checkerboard occupancy
 
 [Independent FULL PASS](research/certified-tV-P16-N5-V01-V10-charge-response/independent/README.md): weak vs strong repulsion raises no-neighbor and same-sublattice probabilities by different amounts; strong independent sets still often span both sublattices. Exact f-sum/response pole and dark-momentum selection give >9.558× susceptibility contrast. This extends physical diagnostic method from spin to fermionic charge without inferring thermodynamic charge order from finite fluctuations.
+
+## Observable response from exact state fidelity and spectral gap in full continuum
+
+[Independent FULL PASS](research/certified-He-static-dipole-response/independent/README.md): true He static dipole polarizability interval combines low-dimensional response variational form with ground fidelity and TRK sum-rule upper, without treating unbounded dipole operator as norm bounded. Eight response vectors beat prefixed controls, still broad interval; no finite-field Stark stability or precision claim.
+
+## Doublon count recursion sharpens rare-event tails without improving the mean
+
+[Independent FULL PASS](research/certified-HubbardHolstein-O32-strong-doublon-ramp/independent/README.md): exact offdiagonal count-block norm and spectral floor give recursive low-count event bounds under full oscillator. Strong prior mean anchor independently restored, markedly stronger k≤3 odds than direct bound but generic recursion and absolute targets nonwins. Tail-derived means and local tilt floors weaker. Useful targeted charge distribution information, not automatic ground phase or mean improvement.

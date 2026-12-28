@@ -1,0 +1,1 @@
+[{"ref":"8f93cdc52874c5da118c520485f6ce9b5d2eda16","sha":"712430641e6a15c56936cb05b802fc0ff97984e5","params":{"t":1,"U":1,"w":5,"g":4,"spinless":false,"N_up":16,"N_dn":16},"rows":[["DMRG",-194.656,null]]},{"ref":"main","sha":"712430641e6a15c56936cb05b802fc0ff97984e5","params":{"t":1,"U":1,"w":5,"g":4,"spinless":false,"N_up":16,"N_dn":16},"rows":[["DMRG",-194.656,null]]}]
