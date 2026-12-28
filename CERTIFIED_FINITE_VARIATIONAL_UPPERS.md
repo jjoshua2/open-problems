@@ -1790,3 +1790,11 @@ Same fixed tile seed, exact H5 action and integer residual rounding, rank7 old G
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | tJ/square_18_P_h2_J0.4 | −11.577448139512 t | −11.577448139512 | Fixed exact signed rank10 rounded integer residual Rayleigh |
+
+## Actual Al all-electron screened-radial transfer (December 28)
+
+Actual Atom/Al_q0_s1_none Z=N13 fixed7+6, first dedicated explicit exact trial found in checked local archive (not literature novelty). Mg 14-orbital donor, both arms same prelocked replacement valence3p; uniform13/12 vs screened core13/12, second shell/d11/10, third-shell3/2, identical fixed 4794 determinant support. Full Coulomb pure-doublet projected integer trial U−240.521447197241 Ha, advantage≥.473876833047 vs matched uniform U−240.047570364193, ≥.618040161579 vs uniform determinant. Both .05 fallback gates PASS; 1s-frozen D vs Ne-frozen D screen gain≥.222488006599; tiny Ne-frozen d increment, not physical decomposition. Independent76-digit incomplete-gamma radial and full signed wedge, all10 intervals, exact support census3/41/116/4794 and S+ cancellation verified. Nominal LAVA and FermiNet VMC +2σ proximity misses1.825382802759/1.822972802759 Ha, both primary accuracy nonwins; saturated S13/2 bare Pauli lower −2197/9 nonwin. Pure trial doublet not actual ground spin, no new global lower, binding or record. [Independent FULL PASS](research/certified-Al-all-electron-screened-radial-transfer/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/Al_q0_s1_none | −240.521447197241 Ha | −240.521447197241 | Full-Coulomb pure-doublet screened radial matched transfer |
