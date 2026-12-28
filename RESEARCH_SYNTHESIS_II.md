@@ -573,3 +573,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Charged subsystem floors and long-range attraction prove infinite actual molecular spectra
 
 [Independent FULL PASS](research/certified-H4-R10-R15-charged-HVZ-Rydberg/independent/README.md): compact smear/Barta method transfers to nonneutral ion counts, provides global continuum thresholds without assuming lowest ionic spin. Disjoint radial trials establish both ionic spin sectors bound; spin-compatible HVZ and variational far-electron shells yield infinitely many excitations per spin sector. Triplet always compatible with global lowest ion; one of singlet/quintet also global, other series may be embedded. No inference from strong neutral ground upper alone. Retain exact geometry correction and existing stronger neutral energy.
+
+## Exact response contrast quantifies finite magnetic-to-bond channel redistribution
+
+[Independent FULL PASS](research/certified-J1J2-P16-order-channel-response/independent/README.md): transfer exact residual and observable spectral weight method from TFI to SU2 frustrated spin. Between Heisenberg and j=.5, staggered susceptibility drops >2.5× while directional bond susceptibility rises >4.8×, exact first transition selection rules reinforce static moments. This is finite-system response, not a phase boundary. Initial weak B1 vector precision fails, fixed refinement improves reliably; preserve both.
