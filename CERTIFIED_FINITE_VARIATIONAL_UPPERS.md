@@ -2064,3 +2064,12 @@ Full oscillator displacement normal-ordering and exact finite electronic sums, o
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Holstein/chain_51_O_f25_w1_g0.5 | −36.120560180430 t | −36.120560180430 | Exact fixed full-oscillator pair residual variational upper |
+
+
+## Actual t–V P32 V4 full-H residual rank2 transfer (December 28)
+
+Actual P32 V4 periodic N16 t–V physical finite upper transfer. Prior exact 28825-mask ray −7.131244523137579, strongest listed numerical ED−7.5021616707610725 (no sigma). Single full H residual direction and matched ordinary signed depth5 shell, same 134937-mask union and rank2/common 4317984 bond scans; residual adds independent 726496-action-link construction cost (not an equal wall time or efficiency test). Exact **U−7.267019094477**, strict gain≥.135774571339 t, closure≥36.605094212910% of nominal ED deficit >25% PASS. Matched ordinary U−7.247732509873, gain≥.116487986735 and closure≥31.405392681835% also passes; strict residual advantage≥.019286584603 t >.01 secondary PASS. Independent occupied-list removal/insertion CAR incl periodic seam, BFS and orbit membership, undirected doubled exact contractions, all 1997792 beyond-union links have zero bra, all106112 residual shell amplitudes nonzero. Both restricted 2D Ritz minima bracket width1e−12; no global lower, phase, timing advantage or known-record claim. [Independent FULL PASS](research/certified-tV-P32-V4-full-H-residual-rank2-transfer/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| tV/chain_32_P_16_4 | −7.267019094477 t | −7.267019094477 | Exact full H residual rank2 variational upper |

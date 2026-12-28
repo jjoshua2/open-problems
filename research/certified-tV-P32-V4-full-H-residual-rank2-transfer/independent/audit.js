@@ -1,0 +1,23 @@
+function audit(w,R){
+const n=32,bit=Array.from({length:n},(_,i)=>(1<<i)>>>0),occ=x=>{let a=[];for(let i=0;i<n;i++)if(x&bit[i])a.push(i);return a},mask=a=>a.reduce((x,i)=>(x|bit[i])>>>0,0);
+function row(s){let a=occ(s);if(a.length!==16)throw Error('fixed sector');let map=new Int8Array(32).fill(-1);a.forEach((v,i)=>map[v]=i);let C=0,H=[];for(let i=0;i<32;i++){let j=(i+1)%32;let x=map[i],y=map[j];if(x>=0&&y>=0){C++;continue;}if(x<0&&y<0)continue;let from=x>=0?i:j,to=x>=0?j:i,idx=map[from],b=a.filter((_,k)=>k!==idx),k=b.findIndex(z=>z>to);if(k<0)k=b.length;b.splice(k,0,to);let sign=(idx+k)%2?1:-1;if(sign!==(i===31?1:-1))throw Error('seam sign');let t=mask(b);H.push([t,sign]);}return{C,H}}
+const seed=mask(Array.from({length:16},(_,i)=>2*i)),depth=new Map([[seed,0]]),g=new Map([[seed,1]]),layers=[[seed]],counts=[1];
+for(let d=1;d<=5;d++){let next=[];for(let s of layers[d-1])for(let[t,z]of row(s).H){let pg=-z*g.get(s);if(depth.has(t)){if(g.get(t)!==pg)throw Error('gauge');continue}depth.set(t,d);g.set(t,pg);next.push(t)}layers.push(next);counts.push(depth.size)}
+let states=layers.flat(),prior=layers.slice(0,5).flat();if(prior.length!==28825||states.length!==134937)throw Error('census');let A=new Map;
+for(let o of w.orbits){let rep=occ(Number(o.rep)),images=new Set;for(let k=0;k<n;k+=2){images.add(mask(rep.map(x=>(x+k)%32)));images.add(mask(rep.map(x=>(32-x+k)%32)))}if(images.size!==o.count)throw Error('orbit');for(let t of images){if(A.has(t)||depth.get(t)>4||!depth.has(t))throw Error('support');A.set(t,BigInt(o.amp)*BigInt(g.get(t)));}}
+if(A.size!==prior.length)throw Error('prior census');let B=new Map,add=(m,k,d)=>m.set(k,(m.get(k)||0n)+d);let ne=0,edge=0,nn=0n,diagA=0n,offA=0n,actionScan=0;
+for(let s of prior){let a=A.get(s),r=row(s);nn+=a*a;diagA+=4n*BigInt(r.C)*a*a;add(B,s,4n*BigInt(r.C)*a);actionScan+=32;for(let[t,z]of r.H){if(!depth.has(t))throw Error('dropped full image');add(B,t,a*BigInt(z));ne++;if(A.has(t)){edge++;if(s<t)offA+=2n*a*BigInt(z)*A.get(t)}}}
+const ordinary=new Map(layers[5].map(t=>[t,BigInt(g.get(t))]));let M1=0n,M2=0n,M3=0n,S1=0n,S2=0n,SN=0n,allEdges=0,exterior=0,neg=0,unionScan=0;
+for(let s of states){let b=B.get(s)||0n,c=ordinary.get(s)||0n,a=A.get(s)||0n,r=row(s);if(depth.get(s)===5&&b===0n)throw Error('empty exterior');M1+=a*b;M2+=b*b;S1+=b*c;SN+=c*c;M3+=4n*BigInt(r.C)*b*b;S2+=4n*BigInt(r.C)*c*c;unionScan+=32;
+for(let [t,z]of r.H){allEdges++;if(!depth.has(t)){exterior++;continue}if(g.get(t)!==-z*g.get(s))throw Error('full union gauge');if(z===1)neg++;if(s<t){M3+=2n*b*BigInt(z)*(B.get(t)||0n);S2+=2n*c*BigInt(z)*(ordinary.get(t)||0n)}}}
+if(M1!==diagA+offA||nn!==BigInt(w.norm)||M1!==BigInt(w.num)||edge!==w.edges)throw Error('prior');
+for(let[k,v]of Object.entries({counts,nn,M1,M2,M3,S1,S2,SN,ne,edge,allEdges,exterior,neg})){if(Array.isArray(v)?v.join()!==R[k].join():String(v)!==String(R[k]))throw Error(k)}
+const T=10n**12n,fl=(a,b)=>a>=0n?a/b:-((-a+b-1n)/b),ce=(a,b)=>-fl(-a,b),quad=(g,q)=>g[0]*q[0]**2n+2n*g[1]*q[0]*q[1]+g[2]*q[1]**2n;
+function cert(g,h,ref){let q=ref.q.map(BigInt),den=quad(g,q),num=quad(h,q),gram=g[0]*g[2]-g[1]*g[1];if(g[0]<=0n||gram<=0n||den<=0n)throw Error('Gram');let ray=[fl(num*T,den),ce(num*T,den)],l=BigInt(ref.span[0]),u=BigInt(ref.span[1]),p=h.map((x,i)=>T*x-l*g[i]),det=p[0]*p[2]-p[1]*p[1];if(p[0]<=0n||det<=0n||ray[1]!==u)throw Error('pencil');for(let [k,v]of Object.entries({G:g,H:h,den,num,ray}))if(Array.isArray(v)?v.map(String).join()!==ref[k].join():String(v)!==ref[k])throw Error(k);return{G:g,H:h,q,den,num,ray,span:[l,u],gram,pencil:p,det}}
+let full=cert([nn,M1,M2],[M1,M2,M3],R.full),control=cert([nn,0n,SN],[M1,S1,S2],R.control);
+let oldL=fl(M1*T,nn),oldU=ce(M1*T,nn),gain=oldL-full.span[1],cgain=oldL-control.span[1],adv=control.span[0]-full.span[1];
+// exact nominal ED printed decimal -7.5021616707610725, denominator 10^16; conservative old U comparison denominator
+let ED=-75021616707610725n,deficit=oldU*10000n-ED,rem=full.span[1]*10000n-ED,crem=control.span[1]*10000n-ED,closure=fl(gain*10000n*100n*10n**12n,deficit),cclosure=fl(cgain*10000n*100n*10n**12n,deficit);
+let exactClosure=fl((M1*T-full.span[1]*nn)*10n**16n*100n*10n**12n,T*(M1*10n**16n-ED*nn)),exactControlClosure=fl((M1*T-control.span[1]*nn)*10n**16n*100n*10n**12n,T*(M1*10n**16n-ED*nn));if(4n*gain*10000n<deficit||adv<10000000000n||4n*cgain*10000n<deficit)throw Error('gates');
+return JSON.parse(JSON.stringify({counts,nn,M1,M2,M3,S1,S2,SN,ne,edge,allEdges,exterior,neg,diagA,offA,actionScan,unionScan,full,control,oldL,oldU,gain,cgain,adv,ED,deficit,rem,crem,closure,cclosure,exactClosure,exactControlClosure},(_,x)=>typeof x==='bigint'?String(x):x))
+}
