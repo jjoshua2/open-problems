@@ -1874,3 +1874,11 @@ Actual t1 ω.5 g literal .524404424085, same frozen full/local B/A and unchanged
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | HubbardHolstein/chain_32_O_e32_U0.025_w0.5_g0.524404 | −59.146556469914/32 t/site | −59.146556469914 | Exact conditional displaced quadratic phonon pair rank2 heldout |
+
+## Actual H2 literal R=1.402176784427276 center-preserving width transfer, material nonwins (December 28)
+
+Actual Hchain/chain_2_O_R1.40218_none, full two-electron total Ha incl. nuclear repulsion, not rounded R1.4. Same frozen generic83 prior U−1.174096523626; structured and generic each600 accepted distinct SPD candidates, nested101/119. Structured rational rank-one precision updates retain centers before rounding, plus axial tilts; matched generic ordinary mutation. Independent full BigInt LCG pools, 288 rational precision witnesses (312 center-only), all72 selection/q records and nested rank exact; alternate direct gradient and170-digit positive Boys/asymptotic tail, all18 N/H/E interval containment and12 ticks. Structured101/119 U−1.174162051833/−1.174194575865, generic−1.174133425442/−1.174193894194. Best valid total gain≥.000098052238 but .00015 material NONWIN, final matched advantage≥.000000681670 <.00005 NONWIN; midrank .000028626390 also nonwin. Printed PauliNet best −1.17447924614±.0000124306, +2σ edge−1.17445438494 missed .000259809075. No cap creep, pure trial singlet g+ only, no actual ground orbital/spin or generic anisotropic/polynomial impossibility. [Independent FULL PASS of material/accuracy nonwins](research/H2-R140218-center-preserving-width-material-nonwin/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Hchain/chain_2_O_R1.40218_none | −1.174194575865 Ha total | −1.174194575865 | Exact full-continuum exchange-even Gaussian rank119, material nonwin |
