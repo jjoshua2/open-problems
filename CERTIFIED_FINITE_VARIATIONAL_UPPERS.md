@@ -1726,3 +1726,11 @@ Fixed same coherent base and actual full DR³ψ (1149 profiles,1252 quad terms,2
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Holstein/chain_30_P_f1_w0.5_g1.72337 | −6.117061485325 t | −6.117061485325 | Full-domain signed cubic oscillator Krylov rank4 |
+
+## Actual P30 g1.51987 full-domain Krylov heldout (December 27)
+
+One-electron actual periodic30, t=1 ω=.5, g literal1.51986841536, frozen existing117 coherent q prior U−4.852535415645. Exact full Hψ/H²ψ (not projected powers), rank2 U−4.852609573339 gain≥74.157693µt, rank3 U−4.852618639671 gain≥83.224025µt. Both locked50µ gain and20µ proximity to finite printed ED−4.852623198645849 PASS. Rank3 remaining≤4.558974849µt (<5µ posthoc, not locked fifth gate), rank2≈13.625306849µt. Independent literal sparse monomial action through full S3,310878 overlap pairs,540 primary/260 raw group matches,120-digit exp/eigen residual exact enclosure, all521 raw candidate residual ranks/positive Gram. Equal-rank raw rank3 U−4.852537413407, Krylov advantage≥81.226263µt. No ED beat, σ or exact ground lower. [Independent FULL PASS](research/certified-Holstein-P30-g1.51987-full-Krylov-heldout/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Holstein/chain_30_P_f1_w0.5_g1.51987 | −4.852618639671 t | −4.852618639671 | Full-domain actual Hψ/H²ψ Krylov heldout |

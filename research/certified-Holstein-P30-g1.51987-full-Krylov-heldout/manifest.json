@@ -1,0 +1,23 @@
+{
+  "scope": "author locked heldout rank3 material and proximity PASS; independent pending",
+  "prereg": "30018b785821db7ec154b2632f3227b893325262",
+  "source": "0f5d842e9e92349b625e669ca546540a13f22b89",
+  "baseQ": "bfe4326b4e70e558999a3ca89dc0c5c8a8d982a3",
+  "priorPeer": "03dca0af79ffd2b9d139576850ef21b102783328",
+  "note": "066a019a0c7e4d8d43df4f43f4eafb1ecc09313f",
+  "code": "9690c386c9734c52a2cb505f060a3a7466a8ca91",
+  "rows": "4b94e59dd8b2c2f7fc4ab36d1d141458b9b64086",
+  "fit": {
+    "ev": "2835cf3e9ce97311235338479aed76bf050dd611",
+    "fit": "4e9de5cfd97d84d039d036f0f16072c7ca727d4b",
+    "mom": "ce6b31027e9f40fbb8c880dee6de580f1f6c2273",
+    "ritz": "102afceeedb6ae6f91e97b0ab44287d4adc790e4"
+  },
+  "control": {
+    "code": "b260b5343a456d611c2cf4fed90c1feee674f7fa",
+    "proposal": "b03b4cc40be59a89987a33b8cbff1a1dc09c8fb0",
+    "rows": "03ebb38fd01bf777b27b972d0637bdbd59a213ac",
+    "fit": "859002e3ad89f271e81f824d79ff01166bfe2995",
+    "ritz": "a40ca1d161dce290744cb6453e419f02f9c9ad9c"
+  }
+}
