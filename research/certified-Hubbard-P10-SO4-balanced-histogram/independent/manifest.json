@@ -1,0 +1,18 @@
+{
+  "files": {
+    "author-manifest.json": "5a3faf9dd83ede1f0be79ff1bb5901d979c33379",
+    "author-rows.json": "67986a93665afe37fdbe641889823d30ac174cb1",
+    "prereg.json": "40eda27fc431bb4ff71705877eef67e7ccd5128b",
+    "prior.json": "edabdc561b22705a06e039ee385354ccf07f1625",
+    "prior-author.json": "1775bd82989e90b16c70f3c26497c73d4aadea23",
+    "q.json": "f41ef04d43cc756aab2fca495b165e42af396b40",
+    "sources.json": "2a6b7f9b18fedc4e180003f76fdab0bd2afd0266",
+    "state-anchor.json": "d0d6dcf235893a6ed6071b3e115a0cb400a38b8e",
+    "prior-peer.md": "8ed973d508ca891f31ffc8e436860be53db471e0",
+    "peer-rows.json": "b294fa344067fd1542e4f50b051aa0646aa3e447",
+    "peer.js": "12362e57a179ef7d9b714c25aa8e8a24b33b7c23",
+    "README.md": "eaa8f1b8aab098e8b0f2adfb38a6be7b7b1b9e83"
+  },
+  "author": "5a3faf9dd83ede1f0be79ff1bb5901d979c33379",
+  "status": "independent FULL PASS"
+}

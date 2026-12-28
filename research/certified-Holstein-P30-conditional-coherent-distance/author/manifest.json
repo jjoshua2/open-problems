@@ -1,0 +1,25 @@
+{
+  "pre": "af1d9b0e8b3ec7dfbcaee3530c4dcbc5a0941f36",
+  "pre2": "806891b6ae786d5252ee5b92b3402fecf16269d4",
+  "note": "aa01e19048cdf64c7b0f90e4cf2e5051d0baee3b",
+  "cloudCode": "6d2af1c4b26038f02d5005f54f164a6662f5db50",
+  "boundsCode": "c7da287d591dddb6d1767a7b8897abcf4795e3b5",
+  "specs": "9bf299d179789a30bae43af0e162e34df9c890bd",
+  "src": "8fe639a9a8434b5646b2f9aa0d457711fe095ea8",
+  "pins": {
+    "weak": "54af135971b8801c68ee96fec400f37b098216b8",
+    "moderate": "d2a66b8f50ae5fa5cbea6405e399307f3a9fd9a1",
+    "strong": "04bb66a321fd9eebdfc176d156d157553d28ea8a"
+  },
+  "boundpins": {
+    "weak": "8026de70a9019de924d3a30945bdd134caa509d6",
+    "moderate": "8ce415928f0acfa1f56801723b5bdea3a838a5c9",
+    "strong": "4ddd9a2772478d8fe8705e52467c203c8b889787"
+  },
+  "priorPeers": [
+    "618920a821533da1311f369e28ee85085688bcb0",
+    "50fbdab52f27abaa4bc22a67a7552b78bce458d7",
+    "774fe79dcc561b8142a438df8fd473ea22aff15e",
+    "58f7c26a628a763a1327e68d6a5931196e0fba54"
+  ]
+}

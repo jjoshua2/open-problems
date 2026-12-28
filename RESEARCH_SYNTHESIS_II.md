@@ -853,3 +853,11 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Generalized continuum two-vector upper resolves a second radial excitation
 
 [Na ccECP independent PASS](research/certified-Na-ccECP-first-second-spectral/independent/README.md): signed common upper envelope and exact positive Gram/minmax, not assumed orthogonality, identifies second radial ^2S apart from competing channels. Ground material improvement nonwin with meaningful spectral gain. [He spin-dipole](research/certified-He-spin-dipole-response/independent/README.md): selection-aware ^3P sector response and full fsum transfer; charge-vs-spin ordering remains unresolved.
+
+## Bounded phonon-number invariant gives coherent fidelity exclusion; centered norm tightens residual
+
+[P30 independent PASS](research/certified-Holstein-P30-conditional-coherent-distance/independent/README.md): replace subtraction of large unbounded occupations with centered annihilator norm and rigorous form error; 2.1–4.8× narrower, strongest width still nonwin. Bounded Poisson statistic zero for coherent products leads TV/trace-distance and overlap cap even when mean-deficit alone has no fidelity quantitative consequence. Conditional pure cloud only, no lab mixed inference.
+
+## SO(4) joint spin/eta histogram sharpens spatial rank beyond marginals
+
+[Hubbard P10 independent PASS](research/certified-Hubbard-P10-SO4-balanced-histogram/independent/README.md): two-dimensional finite differences recover local irrep weights from joint spin/eta magnetization histogram, exact compressed purity bound and all balanced rank≥64. All13 classes improve marginal lower; prereg magnitude .03 only1/3 heldouts, preserve. Odd local quotient projective factor and signed fermion ordering matter; no SC/phase or generic depth.
