@@ -681,3 +681,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Literal stretched geometry transfer: projection improves, generic width beats structured at matched orbit rank
 
 [Independent FULL PASS](research/certified-H2-R1.402176784427276-symmetry-width/independent/README.md): fixed projection alone just misses .0005, refit succeeds; generic orbit directions beat structured marginally, strongest PauliNet band still out of reach. Equal accepted pools and orbit rank do not imply equal primitive cost. Preserve strongest third published comparator and all failed controls; useful accuracy improvement not a numerical record.
+
+## Exact oscillator shift relates electronic and phonon response without assuming order
+
+[Independent FULL PASS](research/certified-Holstein-AP4-staggered-charge-phonon-response/independent/README.md): AP4 finite spinless charge susceptibility lower >45% above free, while alternating configuration probability <60% proves primary shape target genuinely false. Exact Weyl displacement identity transfers charge response into phonon/mixed susceptibility with full oscillator, not a static broken-symmetry claim. Compare matched same-S kinetic bound and free control; interval remains broad, no actual first mode or phase.
