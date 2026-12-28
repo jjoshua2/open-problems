@@ -1,0 +1,18 @@
+{
+  "sha": true,
+  "maxEver": true,
+  "target": true,
+  "counts": true,
+  "hist": true,
+  "checks": true,
+  "minByRank": true,
+  "worstRow": true,
+  "tail": true,
+  "physical.M": true,
+  "physical.rows": true,
+  "physical.expanded": true,
+  "physical.N": true,
+  "physical.H": true,
+  "physical.top": true,
+  "physical.upper12": true
+}

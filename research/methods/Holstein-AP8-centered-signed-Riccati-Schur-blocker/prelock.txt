@@ -1,0 +1,8 @@
+{
+  "kind": "AP8 centered M10 signed lower proof feasibility prelock; no q or rank change",
+  "source": "050366553bf46df294ff7cc8c4b03c5c10ea1b43",
+  "priorPeer": "ed9600d68fe23dd15549e53fc458fe0486c1bfd7",
+  "qHash": "f3fb064913fc13dc066dc8b89786b7c147dd8d2c78ed834fcdf75dd158bc4423",
+  "target": "L≥−11.836211873673, 25% active width closure; old L−11.9855620344, current U−11.388161391493",
+  "proof": "One fixed M10 signed effective Hamiltonian with exact centered B†B as in positive P6/AP4 but correct signed coefficients, inherited K≤21/4, infinite rank r≥80 linear d=r−5, directed Riccati backward to d11 anchored at actual target L (no reliance on upper). Full positive exterior if valid. Inspect exact signed diagonal congruence by same frozen q. Necessary gates for this particular sufficient signed Laplacian route: all q≠0, exact signed row reserves ≥0. If pass, use negative-edge path allocations in elementary length3 electron-hop/phonon square cycles to dominate positive edges, exact weighted capacities; stop if gates fail, no fake lower (not necessary for all PSD). Prove explicit frustration cycle length4 prohibits any local sign gauge and exact global comparison-matrix floor cannot meet target. No q fit, new rank or uncentered surrogate. All 192624 orbit rows/full3063060 weights and all exact top B†B terms checked once, no external compute, no giant full matrix factorization. If signed row gate fails, freeze the specific obstruction and valid alternative e.g. symmetry-preserving sparse signed LDL or block preconditioning as future task, not claim general impossibility."
+}

@@ -1,0 +1,10 @@
+{
+  "kind": "AP8 centered signed full-domain lower feasibility NONWIN exact scoped blocker",
+  "lock": "2d78ae8ebf7c414bd9ed1bcc75cd597ea3279e45",
+  "source": "050366553bf46df294ff7cc8c4b03c5c10ea1b43",
+  "prior": "ed9600d68fe23dd15549e53fc458fe0486c1bfd7",
+  "priorLower": "1dde4b053f21aeb8960c67385c3e5465ff78f67a",
+  "code": "e4b1fd347f4e82043134567637bcc759536ef339",
+  "receipt": "0e24cf89c81d15143d505ed69de297740c379c72",
+  "note": "9493e0a99d4ea501337ba9be2efe946183f89769"
+}
