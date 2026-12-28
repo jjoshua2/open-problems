@@ -1,0 +1,17 @@
+{
+  "files": {
+    "README.md": "f2fe9c6da4d23a0da77ae90373c6d0fc9705dc9e",
+    "verify.js": "dd584f2a08eb72293dd410283d05f7c945068840",
+    "rows.json": "67aa38fea69e3bddc009bf63a2f95037131cba04"
+  },
+  "prior": {
+    "source": {
+      "bcc_64_P_32_32_125": "df9005bcfa4190f9905e96de996dfec082f84e60",
+      "sc_54_P_27_27_100": "bfcd4dd28e72a2fe29e33f0c2c7dd3d43d309464"
+    },
+    "officialPin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "diagRows": "06aff1dcd8cde1d4ed48d2f4bd33968c4ee08e60",
+    "diagPeer": "ed9fdd62d3a92661408f227192cd85898a056719",
+    "clusterPeer": "1dd27d1c13a58f5c76169226a77a9e350beec0af"
+  }
+}
