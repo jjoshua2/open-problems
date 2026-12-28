@@ -1,0 +1,11 @@
+{
+  "author": "313be0769a4f8ff7bbb8ab6d377bfd85cc3b661f",
+  "source": "a1e20431c0b182167d0ab16d0c2ceeae0ed43979",
+  "anchor": "c834378f82a6e2e4a221e3d2ee6d2f61d0b0e22f",
+  "prior": "4e2519432cbd57bda22c90b7be6d4262b9d3561f",
+  "files": {
+    "README.md": "715b90041d45165ce4cdbd165a8cd8457ddb70c0",
+    "verify.js": "a0f2568a4ffb72a79f4c78feedd669297f2b127e",
+    "rows.json": "53b3de08d59fd45bd92f71614591df4274e9f2fb"
+  }
+}

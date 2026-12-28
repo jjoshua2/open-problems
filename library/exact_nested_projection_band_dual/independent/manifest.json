@@ -1,0 +1,37 @@
+{
+  "author": "92b3f887fc32ec4d2aeeffb4cc1d46f73fc3f5ac",
+  "note": "00a7ad4d3ccdd68a311115db439caeb291a4916e",
+  "prereg": "acb68a46f223abf584c9f72a987866502ed15259",
+  "code": "763042f33132467c2d542e81c89c7b8c8cecee44",
+  "initialCode": "dc5b2122a084261118014571a1ac434583698ca3",
+  "rows": {
+    "P30": "69e53145b39ace97ef9c0b8b4be902812928dc90",
+    "tJ14": "09a7d34d1dcc6743062699fbf3fa01096a19b9e9"
+  },
+  "initialRows": [
+    "8641e61ccc4eb79b352e2b622cec68029142616e",
+    "8908a8cd4f2662d82ab48964f494fbb65b494bc8"
+  ],
+  "receipt": "cc463b5254f1d9b7ee2c14e3b96e9c0e424b74fe",
+  "source": "844dfd5c5e60a9a44d16bbebdeb1954bd2303ae5",
+  "inputs": {
+    "P30": [
+      "53cf609793b4fbc48a26479af125e54d77f33c65",
+      "e2c0b0ff432ebfc4b572b35d1a44772570300545",
+      "a17ac6f666719e078359c95d51939ef9d8292e28"
+    ],
+    "tJ14": [
+      "7967ff76f0c61d22ddab8e3935091323d25f55a5",
+      "4f6ee668e8cbce0420c157beb1305aad983c0d68",
+      "e42bdd5db80f6067deb5b0b43e9aff20eea5362f"
+    ]
+  },
+  "peer": {
+    "code": "80a0b9b43d8a6b6232308dc09d54a287275f2809",
+    "note": "6de8514ad38031c7aa71421394394efeda6eb201",
+    "rows": [
+      "b6b7fe2eb504e3b638b39236ef5882d7d33820e4",
+      "eaa5eb7b992fadbb3af24c69653eb5fab423935c"
+    ]
+  }
+}
