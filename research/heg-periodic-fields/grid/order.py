@@ -45,7 +45,7 @@ def geometry(n):
     return L, groups, edges, safe
 
 
-def frames(x, L, groups, edges):
+def frames(x, L, groups, edges, harmonics=(4, 6)):
     """One block of unweighted sufficient statistics, one row per draw."""
     t, n = x.shape[:2]
     q = np.vstack(list(groups.values()))
@@ -75,7 +75,9 @@ def frames(x, L, groups, edges):
     rows["neighbors"] = count.mean(1)
     rows["isolated"] = (count == 0).mean(1)
     bond = {}
-    for m in (4, 6):
+    for m in harmonics:
+        if m <= 0 or m % 2:
+            raise ValueError("Undirected bonds require positive even harmonics")
         p = phase2 ** (m // 2)
         # Both ends give the same phase for even m. Empty neighborhoods give 0.
         A = (local(p.real) + 1j * local(p.imag)) / count.clip(1)
@@ -98,7 +100,7 @@ def frames(x, L, groups, edges):
     return rows
 
 
-def ratios(chains, edges):
+def ratios(chains, edges, harmonics=(4, 6)):
     """Return full and delete-one-chain estimates. Each input is a chain sum."""
     def total(v):
         return np.r_[v.sum(), v.sum() - v]
@@ -117,7 +119,7 @@ def ratios(chains, edges):
         if min(norm.min(), joint.min()) <= 0:
             raise ValueError("nonpositive pair mass")
         out[prefix + "pairs"] = norm / mass
-        for m in (4, 6):
+        for m in harmonics:
             a = cross(chains[prefix + f"real{m}"]) + cross(chains[prefix + f"imag{m}"])
             raw = total(chains[prefix + f"product{m}"]) / norm
             out[prefix + f"raw{m}"] = raw
