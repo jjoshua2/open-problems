@@ -637,3 +637,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Spin selection prevents an irrelevant exponentially small triplet gap from spoiling electric response
 
 [Independent FULL PASS](research/certified-H2-R10-R15-static-dipole-response/independent/README.md): actual H2 dipole is spin scalar and odd parity, so use singlet odd pole, not the near-degenerate first triplet. Exact clipped ground-transform and convolution bounds every unit direction individually. Matched clipping controls show not all larger clips improve bound. Transfer of He response proof to molecular geometries, with explicit direction scope, not isotropy/monotonicity or finite-field stability.
+
+## Exact unbounded spin-dipole response from radial sector gap and form fidelity
+
+[Independent FULL PASS](research/certified-QDot2D-spin-dipole-response-three/independent/README.md): distinguish spin-separated dipole from electric total COM; exact form error controls unbounded relative position, first triplet and radial competitor give spectral-weight and response interval. Stronger previously audited pole resolves weak initial brightness failure without changing trial. Susceptibility enhancement above free is finite, not transport, phase or continuous trend. Use correct physical S_z factor¼ in χ.

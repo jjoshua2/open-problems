@@ -1,0 +1,12 @@
+{
+  "author": "49d71c2fb313b8fe523830d8b909a466187d5a90",
+  "status": "independent full pass",
+  "note": "41230dc877f2f6be1c8b152f810db88568bd5de7",
+  "checker": "c4fc42133bd9ea1abcf63caf4655063e07165aea",
+  "rows": "884deb03fb4d20d32874b3a170408b1a9af8e008",
+  "source": "a47908ed20d2eb14c6ef3371054c7f74ac48d601",
+  "anchors": "38d11b899143405e036cd60046cdc54bd2776e5f",
+  "first": "beae270bc33c6a82ec6938909022f6d0e4c03d98",
+  "previousPeer": "441b5abdffcbfd26d0d39d11e7a0df8c8ac6a82f",
+  "gridPeer": "319ebc7048742d734e34217f1025db4e92807f04"
+}
