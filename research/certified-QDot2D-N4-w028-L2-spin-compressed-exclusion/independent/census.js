@@ -1,0 +1,4 @@
+function census(){
+let orbit=[];for(let q=0;q<=4;q++)for(let l=-q;l<=q;l+=2)orbit.push({q,l});function counts(nup,ndn){let out=new Map;const go=(n,a,start,Q,L)=>{if(n===nup){if(ndn===0){let k=Q+","+L;out.set(k,(out.get(k)||0)+1)}else for(let o of orbit)if(Q+o.q<=4){let k=(Q+o.q)+","+(L+o.l);out.set(k,(out.get(k)||0)+1)}return}for(let i=start;i<orbit.length;i++)if(Q+orbit[i].q<=4)go(n+1,a.concat(i),i+1,Q+orbit[i].q,L+orbit[i].l)};go(0,[],0,0,0);let rel=new Map;for(let q=0;q<=4;q++)for(let l=-q;l<=q;l+=2){let n=out.get(q+","+l)||0;for(let c of orbit)if(c.q>0&&c.q<=q)n-=rel.get((q-c.q)+","+(l-c.l))||0;if(n<0)throw Error("census");rel.set(q+","+l,n)}return {full:[...out].sort(),relative:[...rel].filter(([_,v])=>v).sort()}}
+return {fixed:counts(3,1),polarized:counts(4,0)}
+}

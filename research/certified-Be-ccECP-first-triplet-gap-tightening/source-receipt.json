@@ -1,0 +1,14 @@
+{
+  "sha": "f60072e0f22b829b4e0fa3af348e4b956a4abbb8",
+  "match": true,
+  "meta": {
+    "element": "Be",
+    "Z": 4,
+    "charge": 0,
+    "N_up": 1,
+    "N_dn": 1,
+    "basis": "none",
+    "variant": "ccECP (Annaberdiyev et al.), from PySCF",
+    "core_electrons": 2
+  }
+}

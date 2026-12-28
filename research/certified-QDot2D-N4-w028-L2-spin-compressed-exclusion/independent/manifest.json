@@ -1,0 +1,14 @@
+{
+  "author": "d8fe00c79971e135bd6989ea9e033d40724bdf15",
+  "source": "d48f26710805c00d7bc0c21ed1c2e00cc5f6b262",
+  "upperLedger": "392aa9f7d02be5681fb56dace342cd69fa22c458",
+  "lowerLedger": "ff7ff8bf38d61c1f438acb3c682b3b90735afb73",
+  "priorS1": "976895be45f0ba30180d4e3b760e48dd52f8df28",
+  "priorL4": "f9fdfd70c40c82bb860bbb11d822b7b32668c3c2",
+  "upperPeer": "1ecc06b7fb228b6bbac0ed05290e38850e930efe",
+  "moments": "c833323b1830af85a63b0c3fc180eff36c572695",
+  "census": "bfc4cc8c194fa7e5dd9df78c09fcca29258d69f9",
+  "cert": "3c61de333dbd7c155b5598b8cd1d5bcd8b40103f",
+  "rows": "38ab14c076375dfee819d21e5f3371cafe103c1e",
+  "note": "b66aa9720fa2f0f11fc416b9a262092cbca3fbee"
+}
