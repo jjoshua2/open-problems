@@ -1994,3 +1994,11 @@ Same fixed high shell cutoff25 and frozen old .4 q, no refit/expansion. Independ
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | HEG3D/sc_14_P_7_7_0.4 | 79481728697708/14000000000000 Ha/e | 79.481728697708 Ha total | Exact fixed high-shell exterior doubles full variational Rayleigh |
+
+## Actual QDot2D N4 ω=.28 non-area quartic nodal polynomial near printed projected FN-DMC (December 28)
+
+Distinct S3-alternating L0 pseudoscalar polynomial P4=(3|X|²−4|Y|²)(X×Z)−8(X·Y)(Y×Z) in Jacobi coordinates, can be nonzero for collinear up-electron geometry with spectator off-axis (ordinary area-node constraint not mandatory). Matched same-degree radial × area polynomial retains base area nodal constraint, exact same64 parent exponents and12 additions each, both702 score receipts, no widths/rank sweep. Exact **rank140 U3.714488556990680 effective Ha** (Rayleigh [3.714488556990679,3.714488556990680]), prior exact U3.717302228568332, strict gain [.002813671577651,.002813671577653]. Matched radial U3.717042209210730, true gain≥.000260019357601, quartic advantage≥.002553652220049; both .0001 primary and matched, nominal DMC2σ stretch all PASS. Within printed projected FN-DMC 1σ [3.7144,3.7146], below center by .000011443009320; nominal numerical comparison only, no exact agreement/ground equality or accepted record. Independent all6 S3 transforms and collinear witness, fixed64/12 support and safe integer q, direct gradient bilinear + exact positive four-node arcsine quadrature degree4,50851 primitive visits/all11484 triangular rows,120-digit all9 N/H0/C intervals nested author110digit, exact ticks. Independent did not duplicate full numerical reranking (separate prior author receipts); exact proof independent of optimizer. Actual fixed-Mz1 physical spin/orbital constraints unaffected; full ground interval width .178232066990680, no new lower, phase or uncertainty claim. [Independent FULL PASS](research/certified-QDot2D-N4-w028-non-area-quartic-nodal-rank140/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| QDot2D/harmonic_4_O_3_1_w0.28 | 3.714488556990680 effective Ha | 3.714488556990680 | Exact full-continuum non-area quartic nodal ECG rank140 |

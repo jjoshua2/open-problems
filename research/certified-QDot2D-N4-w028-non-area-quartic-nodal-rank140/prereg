@@ -1,0 +1,11 @@
+{
+  "instance": "QDot2D/harmonic_4_O_3_1_w0.28",
+  "source": "d48f26710805c00d7bc0c21ed1c2e00cc5f6b262",
+  "priorAuthor": "3b1b4a90d95980353ec0ff674112eb2b8b1ff670",
+  "seed": "206aab5f04bce9472658eb52e83c8662914fea17 rows[1]",
+  "priorU": "3.717302228568332",
+  "priorRayLower": "3.717302228568331",
+  "nominalProjected": "FN-DMC3.7145±.0001, +2σ3.7147",
+  "primary": "true prior Rayleigh gain>=.0001 Ha, stretch U<=3.7147 (projected numerical comparator only), matched new nodal direction advantage>=.0001 vs radial degree4 control",
+  "fixed": "Prior128 complete area×S3-orbit Gaussian basis and q unchanged seed, sole augmentation with degree4 pseudoscalar antisymmetric prefactors on exactly64 exponent matrices (prior even zero-based indices0,2,...126), no new exponent mutation. New P4=(3|X|²−4|Y|²)(X×Z)−8(X·Y)(Y×Z), alternating S3 by cubic standard-representation covariant, not divisible by up area A=X×Y (can nonzero collinear up and spectator off-axis). Matched control A*(6|X|²+8|Y|²+9|Z|²) pure radial pair-coordinate degree4, preserves up area node. Both same 64 parent matrices, fixed12 selected additions total rank140, no intermediate trial endpoint or resource creep. Same raw normalized projected residual ranking, refit every4 (full numerical generalized eigen, Gram cutoff1e-12, candidate Schur norm>1e-9). Use exact Gram H polynomial Gaussian contractions and directed Coulomb Schwinger tilt degree<=4 Beta(1/2,1/2) moments, exact integer q max1e12; verify positive norm and full continuum Rayleigh all pair potentials. No finite-space minimum/actual L or spin inference; prior actual fixed-Mz1 physical proofs unchanged. If novel polynomial fails material, preserve exact nonwin; no extra rank."
+}
