@@ -2136,3 +2136,12 @@ Actual J1J2/square_16_P_0.65 periodic4×4 16 spin-half, J1=1,J2=13/20, physical 
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | J1J2/square_16_P_0.65 | -8630119585108587/16000000000000000 J/site | -8630119585108587/250000000000000 | Exact unchanged finite A1 Rayleigh upper, finer directed rounding |
+
+
+## Actual LiH BFD complementary ionic geminal: all material gates nonwin, best ordinary upper retained (December 28)
+
+Actual LiH-BFD same frozen rank326 basis including successful covalent geminal. One complementary fixed H-centered ionic ECG (shorter pair range, not an asserted orthogonal basis) vs same diagonal/linear uncoupled control, both rank327 and same fixed100-iteration solver proposal, no refit/sweep. Ionic U−.782441309391 Ha interval [−.782442638145,−.782441309391], strict gain≥.000437616622 against prior feasible trial enclosure; **ordinary control U−.782467723341**, interval [−.782469600439,−.782467723341], strict gain≥.000464030572 and rigorously better than ionic by≥.000025085196 Ha. Old nominal−.78819, best gap .005722276659 Ha. Locked 25% deficit threshold=.001547020966 from prior active U (gain conservatively computed from prior trial lower, minor wording correction), both paths miss; ≤.005 absolute stretch NONWIN; ≥.001 matched geminal advantage NONWIN. Both upper endpoints valid, register best ordinary secondary endpoint without claiming material gate or exact global optimum. Full scalar nonlocal s projector incl old-new correlated cross and self,16×4096 rigorous whole panels,2632 new primitive evaluations,5248 factorized cross+validation; independent complete author replay incl old326 exact plus alternate monotonic endpoints and signed ordered contraction, all1308 extension entries contained and exact norm/num/ticks match. Ordinary analytic integrals re-executed, not independently rewritten. No new accepted record or generic conclusion explicit correlations fail. [Independent FULL PASS on material nonwin](research/LiH-BFD-complementary-ionic-geminal-matched-nonwin/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Molecule/HLi-R3.01392_q0_s0_none_bfd | −.782467723341 Ha | −.782467723341 | Exact scalar nonlocal continuum matched ordinary rank327 upper, secondary endpoint only |

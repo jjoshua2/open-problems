@@ -1,0 +1,35 @@
+{
+  "lock": "3336079183eae6160fc0f85ad795da4fcc2248e7",
+  "files": {
+    "README.md": "bf8cbfd1f685d6f9e3dcd353b4a342ea396afcff",
+    "verify.js": "5053966a98e5c07989853bd558a0c0f830ce4144",
+    "rows.json": "e592bfed87d2e217a5bbc2ffbcb257734e256d9e",
+    "source.json": "c68c64c4e1228559ba065d94cf64d75415ba4c9f"
+  },
+  "parent": {
+    "author": "08f720ec705aa8f6255206698b40c60eb9565636",
+    "rows": "4c65dccfe7655e8fbace4eee31dc351f2fd1a66b",
+    "activeUpper": "240e5a30ea5c025153621916b03fa768a9e4f02d"
+  },
+  "source": {
+    "official": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "path": "data/Molecule/HLi-R3.01392_q0_s0_none_bfd.json",
+    "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "blob": "c68c64c4e1228559ba065d94cf64d75415ba4c9f",
+    "pyscf": "606657eb3e5aa186e2431bdcedb6f04866d1739e"
+  },
+  "comparison": {
+    "U_ionic": "-.782441309391",
+    "U_control": "-.782467723341",
+    "ionicGain": ".000437616622",
+    "controlGain": ".000464030572",
+    "controlAdvantage": ".000025085196",
+    "nominal": "-.78819",
+    "bestNominalDeficit": ".005722276659",
+    "gainGate": false,
+    "absoluteGate": false,
+    "primary": false,
+    "matched": false
+  },
+  "scope": "Full actual scalar molecular complementary ionic geminal paired material nonwin, best control small strict upper, no tune/sweep, independent audit pending"
+}

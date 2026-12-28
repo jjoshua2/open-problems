@@ -1,0 +1,11 @@
+{
+  "author": "cf40f5c35caaa47a531a15d7f40c1758129a2397",
+  "lock": "3336079183eae6160fc0f85ad795da4fcc2248e7",
+  "prior": "08f720ec705aa8f6255206698b40c60eb9565636",
+  "files": {
+    "README.md": "fa5d553ea04f41a4b4add50e668a1c07cf76ccfe",
+    "alternate.js": "14143e793f7ee01c9aedbb262c14d6b285c2cd6f",
+    "rows.json": "139383d56c209457cd6fd1b9ca70698f4b6feab7"
+  },
+  "scope": "Independent full replay plus alternate correlated panel/ordered contraction audit PASS; prelocked material NONWIN"
+}
