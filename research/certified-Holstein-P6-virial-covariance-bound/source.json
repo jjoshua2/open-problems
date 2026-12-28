@@ -1,0 +1,24 @@
+[
+  {
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "66acfa604f05e249be83d4c342102dda6b96bf38",
+    "params": {
+      "t": 1,
+      "w": 1,
+      "g": 1.41421356237,
+      "spinless": true,
+      "N": 1
+    }
+  },
+  {
+    "ref": "main",
+    "sha": "66acfa604f05e249be83d4c342102dda6b96bf38",
+    "params": {
+      "t": 1,
+      "w": 1,
+      "g": 1.41421356237,
+      "spinless": true,
+      "N": 1
+    }
+  }
+]

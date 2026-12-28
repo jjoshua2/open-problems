@@ -1,0 +1,16 @@
+{
+  "status": "initial strongest-control nonwin; single prelocked affine covariance rescue material PASS",
+  "lock": "68dc3af13b46742b322923314877b01bab13a7fe",
+  "rescueLock": "3a96e41089f9360861627e7c35296e3361397bc2",
+  "prior": "0dd51ee5d1e8935502f8754fb61f909226ed87bc",
+  "polePeer": "f0379e45a9ee1c9d246ebeca7d56ad3d003daeb4",
+  "squeeze": "4a93bef54c8d22b48d05f8f9e9dd708804d67778",
+  "source": "5f456882ac83a94b900e44df3ed6bfb28ce6562f",
+  "momentsCode": "d6eb6212d3c439f0cc8446f6c4ac5e44273480dd",
+  "moments": "49967f8f2781bd43c00eb962c73b564ec05d87c1",
+  "boundsCode": "f79c402707151b5a643c1a8f47cae172c3a394f0",
+  "bounds": "b27fc9f7867de8d4feed227ec1b7c8c97a8da867",
+  "rescueCode": "ef4cc0943409c2f8b07b6a88c6d0763d9b16c823",
+  "rescue": "c3b29c7d4949610750847df40d0bebef003e4bfa",
+  "note": "e1d4ea4f07673040e9dd1531f623143c685dc71c"
+}
