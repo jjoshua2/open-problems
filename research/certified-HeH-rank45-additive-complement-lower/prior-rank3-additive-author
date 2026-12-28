@@ -1,0 +1,13 @@
+{
+  "scope": "author exact rank3 material nonwin; peer pending",
+  "files": {
+    "README.md": "b59cf1bb5bfa5e1f09565a34de19197c7a15a3a9",
+    "verify.js": "e937f810b8b0415564cebd765667a4d673d9b6bc",
+    "rows.json": "a118ce2b67b3bda0954bc9d10cd8583cfd8a81d8",
+    "preregister.md": "24ce51972867861ea474051973d89b95b8827fee",
+    "prior-input.json": "75df4dd8b3bf068cd3229d8f84a43260dd130cfa",
+    "prior-rank3-rows.json": "36b3f5a07404d48c3cd1fbd5d3a973e439041774",
+    "prior-peer": "1568cbf34fec243bbd1279574598c2014c2999c1",
+    "source.json": "d2593f7b84f0c871428bff46ee9bc7200e605201"
+  }
+}

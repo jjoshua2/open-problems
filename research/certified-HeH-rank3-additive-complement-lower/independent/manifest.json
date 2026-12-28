@@ -1,0 +1,11 @@
+{
+  "scope": "independent FULL PASS rank3 additive material NONWIN",
+  "author": "b176dea93f8ba76c6689b0b62e1407c8923af897",
+  "moments": "ad11b007e11ce9cbf4f43a02ca8190d82615a41c",
+  "files": {
+    "README.md": "890e0524fc6426d18f0fca0673d54d55102122d4",
+    "dual.js": "b9f0d18ced3732ba93add499c10fc03b6eeff7fc",
+    "rows.json": "7fd16cc986a70f0e980844be51acc5654ccbc5f6",
+    "source.json": "b760a48a9dd13a329f138a19690f6b2caf547a1f"
+  }
+}

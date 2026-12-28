@@ -1,0 +1,14 @@
+{
+  "scope": "independent FULL PASS rank4/5 actual material lower; width stretch nonwin",
+  "author": "283a332a79030b1df5a2ef7ddd455772b7689a99",
+  "files": {
+    "README.md": "95490ece4eb6ae17cc031340d21251188e97c688",
+    "verify.js": "b9b839b071c9b0f18bf61ada42ab4b789d04b713",
+    "rows.json": "856b26fabe89460add76a33ba3e8f353ed240249"
+  },
+  "priorRank3Peer": "dd7230b73df9d0e0342830bfbd0f9d87a1acf02d",
+  "preauthorIndependentMoments": "ad11b007e11ce9cbf4f43a02ca8190d82615a41c",
+  "independentMomentsRaw": "de0fe7178dc41c5f94daf29e90a15f76d7159cdc",
+  "authorRows": "b0fad8a519e4d8d03fb65b2906b4a5f9ec4525ea",
+  "authorMoments": "d5fe843e4d10f2b5ff7a45526ff13165b816e818"
+}

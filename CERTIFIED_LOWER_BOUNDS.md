@@ -8587,3 +8587,35 @@ Both actual global P0 ground cells, frozen rs1 signed cubic96 aggregate and full
 |---|---:|---:|---|---|
 | HEG3D/sc_14_P_7_7_0.8 | 2888412786661/2800000000000 Ha/e | 2888412786661/200000000000 | HEG3D-SC14-CUBIC96-DONOR-RESERVE | ready; independently exact full continuum cubic-complete donor reserve lower |
 | HEG3D/sc_14_P_7_7_0.9 | 640976735067/875000000000 Ha/e | 640976735067/62500000000 | HEG3D-SC14-CUBIC96-DONOR-RESERVE | ready; independently exact full continuum cubic-complete donor reserve lower |
+
+## Actual Mg ccECP angular clipped pair-residue lower (December 27)
+
+Actual scalar two-active Mg ccECP heldout transfer from Be, own fixed onebody auxiliary q and gap, full positive clipped Coulomb residue, 160 radial/16 angular cells, independent ordered409600 angular cells,8 t6 gates/49600 pivots,12 inverse chord endpoints exact. L−.882476028418 gain .036135971582 vs prior−.918612, unchanged U−.808768295698 width .073707732720 (32.8976% shrink). Primary .02 pass, angular TV comparable, radial .003116971574 nonwin. Nominal VMC no sigma, gap .059016028418 misses .05 stretch. No interacting q refit, new U or phase. [Independent FULL PASS](research/certified-Mg-ccECP-angular-clipped-pair-residue/independent/README.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Atom/Mg_q0_s0_none_ccecp | -441238014209/500000000000 Ha | -441238014209/500000000000 | ATOM-MG-ANGULAR-CLIPPED-PAIR-RESERVE | ready; independently exact full scalar ECP angular clipped residue lower |
+
+## Actual HeH+ rank3 additive onebody complement lower (December 27)
+
+Actual all-electron HeH+ R1.4632 two electrons. Fixed rank3 auxiliary additive single/double excited G/2G and weighted-Cauchy dual with exact moments and sharp fixed surrogate. L−3.124220638964 gain .007924840754 vs active−3.132145479718, .02 and20% material nonwins; previous collapsed comparison reproduced. Independent74 exact Gram and dual fields, 20 raw conditional polynomial coefficients and exact adjacent ticks. No change U. This is an exact stronger floor but not a material-gate win. [Independent FULL PASS](research/certified-HeH-rank3-additive-complement-lower/independent/README.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Molecule/HHe-R1.4632_q1_s0_none | -781055159741/500000000000 Ha/e | -781055159741/250000000000 | HHE-RANK3-ADDITIVE-COMPLEMENT-LOWER | ready; independently exact lower improvement, material gate nonwin |
+
+## Actual HeH+ rank4/5 additive onebody complement lower (December 27)
+
+Fixed separately predeclared rank4/5 additive onebody complement, full Coulomb weighted Cauchy and exact moment Gram, no q refit. Rank4 L−3.111076735521 (+.021068744197 original); rank5 selected L−3.103787312117 (+.028358167601 original, +.020433326847 vs rank3), collapsed rank5−3.115017485895 .02 nonwin. Independent734 exact checks,105 raw conditional coefficients/25 Gram/all6 PSD/12 adjacent tick gates, independent moment bank locked before proposal EX0..9. U unchanged−2.978211803701, width .125575508416 (18.4223% closure <20% secondary), nominal JC−2.9787081 deficit .125079212117 no error-bar match. No new energy equality, spin or phase. [Independent FULL PASS](research/certified-HeH-rank45-additive-complement-lower/independent/README.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Molecule/HHe-R1.4632_q1_s0_none | -3103787312117/2000000000000 Ha/e | -3103787312117/1000000000000 | HHE-RANK5-ADDITIVE-COMPLEMENT-LOWER | ready; independently exact full Coulomb additive complement lower |
+
+## Actual Mg ccECP unclipped angular direct-inverse refinement (December 27)
+
+Same true auxiliary q and full positive unbounded angular pair residue W from clipped proof. Fixed .001 floor histogram, bounded inverse effect with complement fidelity; independent409600 ordered angular-cell contributions,584 angular/363 radial bins, all8 inverse-test pairs exact. λ .047730 passes test .999991942949, next .047731 fails 1.000000416152. New L−.870882, additional gain .011594028418 over prior clipped material pass, U unchanged−.808768295698 width .062113704302. Nominal VMC gap .047422 now passes .05 stretch but no σ/MC uncertainty match. Matched .1 cap inverse L−.876595 gain .005881028418 (<.01 nonwin), TV−.870928 nearly same, radial-only−.914440 nonwin. No interacting q refit, new U or phase. [Independent FULL PASS](research/certified-Mg-ccECP-direct-inverse-angular-residue/independent/README.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Atom/Mg_q0_s0_none_ccecp | -435441/500000 Ha | -435441/500000 | ATOM-MG-ANGULAR-DIRECT-INVERSE-RESERVE | ready; independently exact full scalar ECP direct-inverse residue lower |

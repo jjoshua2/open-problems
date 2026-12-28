@@ -1,0 +1,18 @@
+{
+  "scope": "author exact rank4/5 material pass, peer pending",
+  "files": {
+    "README.md": "47db4c7a472a7ac5ec0d1f69361dd8364717bea3",
+    "moments.js": "ef880fcffc419a774cc52f03a3f5ca6c8ab5609c",
+    "verify.js": "92657350610799178b9932a048d00776e62a4e30",
+    "extended-moments.json": "d5fe843e4d10f2b5ff7a45526ff13165b816e818",
+    "rows.json": "b0fad8a519e4d8d03fb65b2906b4a5f9ec4525ea",
+    "summary.json": "384c9e0f4d8965ab1089b2beb7f3f4f0436897b8",
+    "preregister.md": "873b3da75de3c812a9691584b4d0561d878a976d",
+    "prior-rank3-additive-author": "b176dea93f8ba76c6689b0b62e1407c8923af897",
+    "prior-rank3-additive-peer": "dd7230b73df9d0e0342830bfbd0f9d87a1acf02d",
+    "prior-input.json": "75df4dd8b3bf068cd3229d8f84a43260dd130cfa",
+    "prior-rank3-rows.json": "36b3f5a07404d48c3cd1fbd5d3a973e439041774",
+    "prior-peer": "1568cbf34fec243bbd1279574598c2014c2999c1",
+    "source.json": "d2593f7b84f0c871428bff46ee9bc7200e605201"
+  }
+}
