@@ -1,0 +1,20 @@
+{
+  "files": {
+    "author-manifest.json": "a3b884ccc9da89d78c10a0e5375f47836473e5f4",
+    "author-rows.json": "81eb2ba355b41841a9024af9a9207fbf0dcd1234",
+    "prereg.txt": "cfb47b5b3c0dae7293cf61e914ee1d9766cecbdb",
+    "sources.json": "b63ef13d480d34cb8bf0583a12e3980cd498d045",
+    "q0.json": "6b8711c92734400fbbb12927d627c1cd99bb1426",
+    "first-inputs.json": "3e3fb5b75e1cb9d0626ca9d5c85a43d6799a716d",
+    "second-summary.json": "1297ce736951df33ddf0711ebb7de12cce111d91",
+    "weakB0.json": "dfc8b5b66154ece82b6b16d1390fba18368d3b9a",
+    "prior-weights-author.json": "ed62cc92168e7b2f360af63574c040ff9474163d",
+    "prior-weights-peer.json": "29cd21aff1e153ca6bd5d168910b3489de633c86",
+    "prior-weights-rows.json": "e34cd15694137da68eebc3d993bb60fc64b30c32",
+    "peer-rows.json": "7f8e733676fc95e2fae7e230982d8ca60e7cda87",
+    "peer.js": "cb6cd589f56e347b3959d7be6d257843ba3408fd",
+    "README.md": "7392e05837dbdf32803b21e273185d4adb5d6d86"
+  },
+  "author": "a3b884ccc9da89d78c10a0e5375f47836473e5f4",
+  "status": "independent FULL PASS"
+}

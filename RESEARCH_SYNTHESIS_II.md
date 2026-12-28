@@ -837,3 +837,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## All-cut histogram lower theorem transfers under frustration; point predictor fails
 
 [J1J2 independent heldout PASS](research/certified-J1J2-P16-j04-j06-all-balanced-histogram-heldout/independent/README.md): change to actual colored graph symmetries and retain fixed q. Cheap spin histogram yields rigorous entropy and balanced Schmidt rank lower in all107 classes per coupling, but only4/8 heldout point bounds within .05, prior Heis precision envelope mostly fails, and one unthresholded direction incorrect. Separate certificate validity from predictive calibration. No phase or universal correlation.
+
+## Full unbounded kinetic form yields phase-space inseparability with steering nonwin
+
+[Independent QDot2 PASS](research/certified-QDot2-spin-species-phase-space-inseparability/independent/README.md): exact relative/COM factorization and form fidelity (not trace-only unbounded estimate) give strict spin-species spatial-mode separability violation all five, independent direct and virial controls. Optimized linear Reid witness fails on every case; entanglement is not automatically a steering criterion. No phase or claim of absence of all steering.
