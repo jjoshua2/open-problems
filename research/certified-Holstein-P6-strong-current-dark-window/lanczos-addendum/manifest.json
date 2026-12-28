@@ -1,0 +1,8 @@
+{
+  "status": "same-prereg Lanczos proposal exact replay addendum",
+  "author": "9fc2163b0fd74857df507b0e13c1f272cfa165ef",
+  "prereg": "12046366d87569410fd84abff94f842a7f62ac9d",
+  "checker": "ac435c2c6030904a8789d65516b8377397769128",
+  "rows": "f63e17cabdd6a1890001b6e03dfc726ea1cdc072",
+  "note": "Fixed 100-step Lanczos from same prior deterministic sin/cos seed, twice reorthogonalized, tridiagonal Jacobi and integer q scale1e9, exact physical odd Rayleigh interval. Independently matches previous deterministic power-proposal upper −1.460866067374 tick. Original proposal deviation remains documented; original prereg method now replayed with same exact result, no cap change or optical-upper inference."
+}

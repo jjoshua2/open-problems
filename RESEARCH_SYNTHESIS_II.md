@@ -701,3 +701,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Selection rules turn a full oscillator projected pole into a uniform-current dark window
 
 [Independent FULL PASS](research/certified-Holstein-P4-spinful-current-dark-window/independent/README.md): full projected K0 reflection-odd spin-scalar comparison strengthens regular current-positive-frequency exclusion, despite dark low-energy modes and unresolved actual active line. Use stronger registered E2 comparator and do not infer vanishing zero-frequency Drude response. Finite dark interval is not optical gap equality or transport.
+
+## Nonzero optical spectral measure can still have a rigorously dark interval
+
+[Independent FULL PASS](research/certified-Holstein-P6-strong-current-dark-window/independent/README.md): full oscillator reflection-odd sector gap and momentum/uniform-mode selection exclude low current spectral support while strict positivity proves Jg nonzero. Exact odd Rayleigh upper does not identify active line; preserve that distinction and original proposal-method deviation, independently reproduced with fixed prereg Lanczos. No Drude inference or bulk transport.
