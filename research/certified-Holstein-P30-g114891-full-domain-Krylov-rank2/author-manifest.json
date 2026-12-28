@@ -1,0 +1,79 @@
+{
+  "status": "author frozen material and nominal-reference closure PASS, peer required",
+  "pre": "24f444ae4c9c6e10a13146efe126fecad5dfe9f9",
+  "source": "7816e231157ea649fe18a39f3fac58b1f0410129",
+  "prior": {
+    "author": "da717fc7e2ed107015f26b8364b11c7149bee185",
+    "peer": "ba247cd855790807b5dae6eda3dc81843df837a0",
+    "build": "04f57b9102a3936e696e4557c2729a87d346912f",
+    "group": "a2d5b32dc1893746b58d2bf21887d31755ca17cf",
+    "base": "a4bcf8184acffeecdddf9008e50d999814c501a9",
+    "ritz": "71bb73d1596ec9ba7ac758d8446c05da4c9851e6",
+    "previousWeightsReceipt": "b77e9b24f319113aacaa27f9256c16cebf6744df",
+    "latestData": "2ba6184858707edcbb28ac9a30df5e63381eee76"
+  },
+  "files": {
+    "next.js": "65899af45becc2353d3979524a7a38eb261a27f7",
+    "certify.js": "2c88cd24cd6cd9f3cc5d3934b764b7a880efbe89",
+    "replay.js": "de8f61f8be31187dbb5a537c784bbace12c42492",
+    "receipt.json": "3b7623c95d902fea95002cd6ed26f1f09c0955f3",
+    "source-receipt.json": "8a274bd4e6080e9959a22d058b609fd7b51b8999",
+    "moments.json": [
+      {
+        "sha": "30781abd8bc180d702235caffdaa1536aab3dbca",
+        "length": 39000
+      },
+      {
+        "sha": "5e6976967e8b0a703abbafe743c3763a34bda4c8",
+        "length": 39000
+      },
+      {
+        "sha": "096c08859df7d45e4a41e1de79991db31783e1bd",
+        "length": 39000
+      },
+      {
+        "sha": "e11fed63fdc8c35b1801d3054f632810623eed82",
+        "length": 39000
+      },
+      {
+        "sha": "8ae77220fd619b878967c793efbbe7d90580e22d",
+        "length": 39000
+      },
+      {
+        "sha": "9b0901a6a5d7adac50383e8eb82c5740b9397e9c",
+        "length": 39000
+      },
+      {
+        "sha": "191c6e1b1a89fc2d030c8cdbea4a1045857640fd",
+        "length": 39000
+      },
+      {
+        "sha": "636a50300a0d6466145dbdcb367346fdddd968a5",
+        "length": 39000
+      },
+      {
+        "sha": "b7aecd3ce9386f567c1722bb4038c79afba9c510",
+        "length": 39000
+      },
+      {
+        "sha": "f68806829ba8123148d1448d136aa6913d5bc5ec",
+        "length": 5969
+      }
+    ],
+    "certificate.json": [
+      {
+        "sha": "e3d893d6de77fb0510e1932aae49ab91f43d4a9d",
+        "length": 39000
+      },
+      {
+        "sha": "01c8a58ab5112d6e9bf8e918a3bc0a4dce2bb291",
+        "length": 39000
+      },
+      {
+        "sha": "b8f2b86cef31b74206ad0a770b307bff6c76e68a",
+        "length": 29040
+      }
+    ],
+    "README.md": "3dec8cf287691b8a390e620abe66e016a0d892e5"
+  }
+}

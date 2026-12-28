@@ -1,0 +1,68 @@
+{
+  "canonicalOldAndImages": true,
+  "counts": [
+    [
+      812,
+      9011
+    ],
+    [
+      1018,
+      21875
+    ],
+    [
+      1224,
+      49457
+    ]
+  ],
+  "maxDegree": [
+    3,
+    4,
+    5
+  ],
+  "groups": [
+    408,
+    408
+  ],
+  "pairs": [
+    518671,
+    1246032
+  ],
+  "totalPairs": 1764703,
+  "expanded": [
+    [
+      102117,
+      102117
+    ],
+    [
+      102117,
+      306476
+    ]
+  ],
+  "E": [
+    "-3151644479075",
+    "-3151644479074"
+  ],
+  "q": [
+    "1000000000000",
+    "-158817012003"
+  ],
+  "expCount": 408,
+  "strictGain": "63565497",
+  "oldDeficit": "213441989601",
+  "newDeficit": "149876491601",
+  "closurePercentLowerTicks": "29781158392885",
+  "closurePercentUpperTicks": "29781158861397",
+  "pencilStrict": [
+    {
+      "tick": "-3151644479075",
+      "positive": true
+    },
+    {
+      "tick": "-3151644479076",
+      "positive": true
+    }
+  ],
+  "allReferenceGroupIntegersEqual": true,
+  "allReferenceExpIntervalsNested": true,
+  "allPackedMatricesNested": true
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "ref": "main",
+    "path": "data/Holstein/chain_30_P_f1_w0.5_g1.14891.json",
+    "sha": "7816e231157ea649fe18a39f3fac58b1f0410129",
+    "params": {
+      "t": 1,
+      "w": 0.5,
+      "g": 1.14891252931,
+      "spinless": true,
+      "N": 1
+    },
+    "reference": [
+      {
+        "energy": -3.151794355565601,
+        "bound_type": "variational",
+        "note": "Total energy, t = 1, one electron on the periodic 30-site chain, H = -t sum (c+c + h.c.) + w sum b+b + g sum n (b+ + b), w = 0.5, g = 1.14891252931. Basis: 2,974,902 states: one electron at k = 0 with the phonon configurations (relative to the electron) reached from the phonon vacuum by 20 applications of the off-diagonal part of H. The energy dropped by 1.8e-7 in the last enlargement of the basis (issue #19); the strong-coupling 30-site rows are converged only to about 1e-9 to 1e-5, and stay upper bounds. The ground state is at k = 0: for one electron H is stoquastic after b -> -b and connected (Perron-Frobenius)."
+      }
+    ],
+    "match": true
+  },
+  {
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "path": "data/Holstein/chain_30_P_f1_w0.5_g1.14891.json",
+    "sha": "7816e231157ea649fe18a39f3fac58b1f0410129",
+    "params": {
+      "t": 1,
+      "w": 0.5,
+      "g": 1.14891252931,
+      "spinless": true,
+      "N": 1
+    },
+    "reference": [
+      {
+        "energy": -3.151794355565601,
+        "bound_type": "variational",
+        "note": "Total energy, t = 1, one electron on the periodic 30-site chain, H = -t sum (c+c + h.c.) + w sum b+b + g sum n (b+ + b), w = 0.5, g = 1.14891252931. Basis: 2,974,902 states: one electron at k = 0 with the phonon configurations (relative to the electron) reached from the phonon vacuum by 20 applications of the off-diagonal part of H. The energy dropped by 1.8e-7 in the last enlargement of the basis (issue #19); the strong-coupling 30-site rows are converged only to about 1e-9 to 1e-5, and stay upper bounds. The ground state is at k = 0: for one electron H is stoquastic after b -> -b and connected (Perron-Frobenius)."
+      }
+    ],
+    "match": true
+  }
+]

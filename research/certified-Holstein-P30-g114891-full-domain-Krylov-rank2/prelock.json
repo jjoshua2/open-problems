@@ -1,0 +1,10 @@
+{
+  "actual": "Holstein/chain_30_P_f1_w0.5_g1.14891",
+  "source": "7816e231157ea649fe18a39f3fac58b1f0410129",
+  "previousAuthor": "da717fc7e2ed107015f26b8364b11c7149bee185",
+  "previousPeer": "ba247cd855790807b5dae6eda3dc81843df837a0",
+  "previousU": "-3.151580913576",
+  "previousRayLower": "-3.151580913577",
+  "numericalED": "-3.151794355565601",
+  "method": "exact rank2 full-domain Rayleigh on the latest frozen weighted local-quadratic ray ψ and (H+3.147)ψ, all coherent charts and oscillator terms retained. No higher Krylov powers in trial, no fit sweep. Exact moments N0,N1 inherited from prior weighted ray using recorded integer scales; independently compute N2 and N3 by full H actions of ψ and contractions. Proposal once from 2x2 Gram/H, exact outward Rayleigh. Compare fixed preceding rank2 local quadratic gain 4.812323µt and new rank2 gain; equal number added directions, not equal contraction costs or same start state. Also retain prior 2D finite optimum as no-new-direction baseline. Primary gain >= 5 µt relative previous ray lower, matched direction gain baseline 4.812323 µt (label historical nonconcurrent comparator only), stretch close >=25% of previous nominal numerical ED deficit 213.441989601 µt. Stop if total exact pair budget > 3m or untractable hosted. No global lower or record claim."
+}

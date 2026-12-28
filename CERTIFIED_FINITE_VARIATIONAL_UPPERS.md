@@ -2020,3 +2020,12 @@ Actual fixed3+3, full continuum Cartesian Hermite determinants and exact Coulomb
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | QDot2D/harmonic_6_O_3_3_w100 | 1119.893332241495 effective Ha | 1119.893332241495 | Exact rank738 fixed shell4/connected triple-pool material nonwin |
+
+
+## Actual Holstein P30 g1.14891 full-domain rank2 Krylov continuation: material accuracy PASS (December 28)
+
+Frozen latest weighted local quadratic ray U−3.151580913576, 812 charts/9011 monomials, exact full Hψ1018/21875 and H²ψ1224/49457, max polynomial degree3/4/5 and all oscillator exterior. Fixed two-dimensional span {ψ,Hψ}, no truncation or q refit; 518671+1246032=1,764,703 chart-pair contractions within prelocked3M,408 exponential groups per moment. Exact **U−3.151644479074 t** strict improvement≥63.565497µ (>5µ primary PASS); strict finite-span min (−3.151644479075,−3.151644479074], positive shifted pencil at lower tick, not global lower. Remaining printed numerical finite ED deficit149.876491601µ vs prior213.441989601µ, closure≥29.781158392885% (25% stretch PASS), not ground-energy agreement or rigorous ED lower. Historical fixed one-direction local correction4.812323µ nonwin used different starting ray/cost, not equal-time or causal comparison. Independent prior string/multiplicity action, new full H/H² canonical coefficients identical, distinct-mode binomial contraction and reverse traversal all1,764,703 groups, all exact408 per moment integers,140-digit reciprocal/square exponential enclosures nest author and all6 matrix entries; Ritz ticks and strict shifted PSD match. No new full physical lower, phase or accepted record. [Independent FULL PASS](research/certified-Holstein-P30-g114891-full-domain-Krylov-rank2/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Holstein/chain_30_P_f1_w0.5_g1.14891 | −3.151644479074 t | −3.151644479074 | Exact full-domain rank2 Krylov variational upper |

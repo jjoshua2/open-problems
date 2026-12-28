@@ -1,0 +1,94 @@
+{
+  "status": "independent FULL PASS",
+  "author": "a933dfcf0d47aa800ef147425c3c70f258ac634a",
+  "prelock": "24f444ae4c9c6e10a13146efe126fecad5dfe9f9",
+  "source": "7816e231157ea649fe18a39f3fac58b1f0410129",
+  "priorPeer": "ba247cd855790807b5dae6eda3dc81843df837a0",
+  "priorAlternate": "18dfdace88fbc5760d682891a4d9d74221c437e0",
+  "priorBase": "a4bcf8184acffeecdddf9008e50d999814c501a9",
+  "priorRitz": "71bb73d1596ec9ba7ac758d8446c05da4c9851e6",
+  "priorWeightsReceipt": "b77e9b24f319113aacaa27f9256c16cebf6744df",
+  "priorLatestData": "2ba6184858707edcbb28ac9a30df5e63381eee76",
+  "authorCertificate": [
+    {
+      "sha": "e3d893d6de77fb0510e1932aae49ab91f43d4a9d",
+      "length": 39000
+    },
+    {
+      "sha": "01c8a58ab5112d6e9bf8e918a3bc0a4dce2bb291",
+      "length": 39000
+    },
+    {
+      "sha": "b8f2b86cef31b74206ad0a770b307bff6c76e68a",
+      "length": 29040
+    }
+  ],
+  "files": {
+    "next": "604d5e7aa2751bb6e369988bf8806ccb9f41c01c",
+    "group": "c802e518c914da913365d1b672cf37b83038433f",
+    "eval": "f7e6a973076164fd6f8bb16026d79c9a426b36f9",
+    "receipt": "ae95985752d39a62b824de47dd968d43574192d9",
+    "source": "3e7f1e9ab96f6e2200c29b67f515e76b817dd9d6",
+    "note": "65958d449421a6ff77df83c6ba55c11b540b26ce",
+    "groupRows": [
+      {
+        "sha": "30781abd8bc180d702235caffdaa1536aab3dbca",
+        "length": 39000
+      },
+      {
+        "sha": "5e6976967e8b0a703abbafe743c3763a34bda4c8",
+        "length": 39000
+      },
+      {
+        "sha": "096c08859df7d45e4a41e1de79991db31783e1bd",
+        "length": 39000
+      },
+      {
+        "sha": "e11fed63fdc8c35b1801d3054f632810623eed82",
+        "length": 39000
+      },
+      {
+        "sha": "793673a2235e4d09713a3a4fadef6de05e2bc106",
+        "length": 39000
+      },
+      {
+        "sha": "c52fc61ccc85c9de88e1f3ae6a12129c61eada99",
+        "length": 39000
+      },
+      {
+        "sha": "f98bdece65ea7735d5a03a1f62057dbcbb02672b",
+        "length": 39000
+      },
+      {
+        "sha": "42758a3b4bf8f8b7a3e4f7eab1b22b65b516f1b0",
+        "length": 39000
+      },
+      {
+        "sha": "433d61faf9f1da82246f146200ed5ead4e02cdf3",
+        "length": 39000
+      },
+      {
+        "sha": "06a2cb2d3eabdd5f9068f05a7c703a497a4524b7",
+        "length": 6033
+      }
+    ],
+    "certificate": [
+      {
+        "sha": "66b6b33aba4020073c0a9eecb1117c0c30630ab5",
+        "length": 39000
+      },
+      {
+        "sha": "1e151ee696bef3beac3f2c47c0d925cd8a79e4cd",
+        "length": 39000
+      },
+      {
+        "sha": "b0a895971cb4760c61944d60a571620f74264421",
+        "length": 39000
+      },
+      {
+        "sha": "f42de7ca965ec05e23d488ea4e1a8951000fb511",
+        "length": 22974
+      }
+    ]
+  }
+}
