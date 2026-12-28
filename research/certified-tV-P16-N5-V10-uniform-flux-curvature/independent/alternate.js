@@ -1,0 +1,23 @@
+function peer(num,a){
+const pc=x=>{let n=0;for(let i=0;i<16;i++)n+=(x>>i)&1;return n},occ=x=>Array.from({length:16},(_,i)=>i).filter(i=>(x>>i)&1),mom=x=>{let X=0,Y=0;for(let i of occ(x)){X+=i%4;Y+=i>>2}return[X%4,Y%4]},words=[];for(let x=0;x<65536;x++)if(pc(x)===5&&mom(x).every(v=>v===0))words.push(x);let n=words.length,ix=new Map(words.map((x,i)=>[x,i]));if(n!==273)throw Error("n");
+const minus=(a,b)=>(((a%4-b%4+4)%4)+4*((((a>>2)-(b>>2)+4)%4))),plus=(a,b)=>((a%4+b%4)%4)+4*(((a>>2)+(b>>2))%4),phase=(x,i)=>pc(x&((1<<i)-1))%2?-1:1;
+let W=Array.from({length:n},()=>Array(n).fill(0)),K=[],J=[],Kx=[],actions=0;
+for(let [i,x]of words.entries()){let o=occ(x);Kx.push(o.reduce((s,k)=>s+[-2,0,2,0][k%4],0));J.push(o.reduce((s,k)=>s+[0,2,0,-2][k%4],0));K.push(o.reduce((s,k)=>s+[-2,0,2,0][k%4]+[-2,0,2,0][k>>2],0));
+for(let p of o)for(let q of o){if(p===q)continue;let b=x^(1<<p),sign=phase(x,p)*phase(b,q),core=b^(1<<q);for(let r=0;r<16;r++){let c=minus(q,r),d=plus(p,r);if(c===d||(core>>c&1)||(core>>d&1))continue;let z=core|(1<<c),s=sign*phase(core,c)*phase(z,d),dest=z|(1<<d),j=ix.get(dest);if(j===undefined)throw Error("transfer");W[j][i]+=s*([2,0,-2,0][r%4]+[2,0,-2,0][r>>2]);actions++}}}
+let H=W.map((r,i)=>r.map((x,j)=>{if(x%2)throw Error("ordered");return BigInt(5*x+(i===j?16*K[i]:0))}));for(let i=0;i<n;i++)for(let j=0;j<n;j++)if(H[i][j]!==H[j][i])throw Error("Hermitian");
+const dot=(x,y)=>x.reduce((s,v,i)=>s+v*y[i],0n),apply=v=>H.map(r=>dot(r,v)),q=num.rows["0"].q[0].map(BigInt),N=dot(q,q),Hq=apply(q),r=Hq.map((v,i)=>v*10n**9n+16n*4052055274n*q[i]),res=dot(r,r);if(String(N)!==a.N||String(res)!==a.res)throw Error("prior");
+const F=10n**30n,T=10n**12n,eps=33n*10n**22n; // 3.3e-7
+if(2n*res*F*F>eps*eps*N*256n*570000000n**2n)throw Error("fidelity");
+function refl(axis){return words.map(x=>{let dest=0,s=1;for(let i of occ(x)){let j=axis===0?((4-i%4)%4)+4*(i>>2):i%4+4*((4-(i>>2))%4);s*=pc(dest>>>(j+1))%2?-1:1;dest|=1<<j}return[ix.get(dest),BigInt(s)]})}
+let rx=refl(0),ry=refl(1),j=q.map((v,i)=>BigInt(J[i])*v);for(let [axis,R]of [rx,ry].entries())for(let i=0;i<n;i++){let [u,s]=R[i];if(q[u]!==-s*q[i]||j[u]!==BigInt(axis? -1:1)*s*j[i])throw Error("parity");for(let k=0;k<n;k++){let [v,t]=R[k];if(H[u][v]!==s*t*H[i][k])throw Error("commute")}}
+let V=[];for(let i=0;i<n;i++){let [k,s]=rx[i];if(i>k)continue;if(i===k){if(s===1n)V.push([[i,1n]])}else V.push([[i,1n],[k,s]])}
+if(V.length!==129)throw Error("dim");let C=V.map(v=>V.map(u=>v.reduce((s,[i,k])=>s+u.reduce((t,[j,l])=>t+k*l*H[i][j],0n),0n))),M=C.map((r,i)=>r.map((x,j)=>x+(i===j?32n*BigInt(V[i].length):0n)));
+let prev=1n,piv=[];for(let k=0;k<M.length;k++){let p=M[k][k];if(p<=0n||String(p)!==a.pivots[k])throw Error("pivot");piv.push(String(p));for(let i=k+1;i<M.length;i++)for(let j=i;j<M.length;j++){let d=p*M[i][j]-M[i][k]*M[k][j];if(d%prev)throw Error("division");M[j][i]=M[i][j]=d/prev}prev=p}
+let y=Array(n).fill(0n),yr=a.responseVector.map(BigInt);V.forEach((v,i)=>v.forEach(([k,s])=>y[k]+=s*yr[i]));if(y.some((v,i)=>y[rx[i][0]]!==rx[i][1]*v))throw Error("response parity");let Hy=apply(y),YN=dot(y,y),JY=dot(j,y),YH=dot(y,Hy),Wn=dot(j,j),Kxn=dot(q,q.map((v,i)=>v*BigInt(Kx[i])));if(String(Wn)!==a.jNorm||String(Kxn)!==a.Kx)throw Error("source norm");
+let EL=-4052055290000n,EU=-4052055274410n,d=-2000000000000n-EU,Q=16n*T;
+const form=E=>{let f=2n*JY*Q-YH*T+16n*E*YN,r=j.map((v,i)=>v*Q-T*Hy[i]+16n*E*y[i]);return{f,r2:dot(r,r),Q}},fl=(n,d)=>n>=0n?n/d:-((-n+d-1n)/d),ce=(n,d)=>-fl(-n,d);
+let l=form(EL),u=form(EU);for(let [k,a0]of [["formL",l],["formU",u]])for(let [s,v]of Object.entries(a0))if(String(v)!==a[k][s])throw Error("form");
+let qChi=[fl(2n*l.f*F,Q*N),ce(2n*u.f*F,Q*N)+ce(2n*u.r2*T*F,Q*Q*N*d)],err=ce(256n*eps*T,d),chi=[qChi[0]-err,qChi[1]+err],diam=[fl(-Kxn*F,N)-16n*eps,ce(-Kxn*F,N)+16n*eps],curv=[diam[0]-chi[1],diam[1]-chi[0]],flux=[fl(curv[0],16n),ce(curv[1],16n)],Wb=[fl(Wn*F,N)-128n*eps,ce(Wn*F,N)+128n*eps],gap=572063274410n,plain=ce(2n*Wb[1]*T,gap),selected=ce(2n*Wb[1]*T,d),ratio=fl(plain*F,selected),exactRatio=fl(d*F,gap);
+for(let [k,v]of Object.entries({qChi,chi,diam,curv,flux,W:Wb}))if(v.join(",")!==a[k].join(","))throw Error(k);for(let [k,v]of Object.entries({plain,selected,ratio}))if(String(v)!==a[k])throw Error(k);
+return {n,actions,piv,N:String(N),res:String(res),Kx:String(Kxn),jNorm:String(Wn),YN:String(YN),JY:String(JY),YH:String(YH),formL:Object.fromEntries(Object.entries(l).map(([k,v])=>[k,String(v)])),formU:Object.fromEntries(Object.entries(u).map(([k,v])=>[k,String(v)])),qChi:qChi.map(String),chi:chi.map(String),diam:diam.map(String),curv:curv.map(String),flux:flux.map(String),W:Wb.map(String),plain:String(plain),selected:String(selected),ratio:String(ratio),exactRatio:String(exactRatio)};
+}
