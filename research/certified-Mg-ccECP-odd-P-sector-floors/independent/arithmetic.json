@@ -1,0 +1,22 @@
+{
+  "remainder": "-710947000000",
+  "delta": "68336000000",
+  "ceilingMargin": "-7090869903",
+  "primaryTargetMargin": "-12090869903",
+  "tripletGapLower": "49159295698",
+  "singletGapLower": "74414295698",
+  "oddIntervalOverlap": [
+    "-734354000000",
+    "-703856130097"
+  ],
+  "tripletGain": "19674000000",
+  "singletGain": "44929000000",
+  "orbital": {
+    "Lge2": "-700613000000",
+    "margin": "3243130097",
+    "L1Even": "-636672000000",
+    "L1EvenMargin": "67184130097",
+    "L0Odd": "empty",
+    "scope": "first distinct excitation and lowest triplet only L0 even or L1 odd; no first spin"
+  }
+}

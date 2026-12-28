@@ -1,0 +1,27 @@
+{
+  "status": "author Mg ccECP odd sector floors material PASS, ordering NONWIN, separate orbital support deduction; independent pending",
+  "files": {
+    "prereg": "ff0c3b88bb8a2b11d12413ddd9914b30adf8697c",
+    "radialCode": "bcc197989831fe4b3c605a8f59c6d732daa7e0c5",
+    "radialCount": "bfb473d8426c3186e7c21a33c3fd9069046301c1",
+    "trialCode": "cd2b646488a83c9cf054438666c8a50653b1b6c8",
+    "trials": "4e3216be44c7f5f87aca0269e2cdb178496b3c87",
+    "histCode": "c26971ea2a6489e9e7a0e921d6cb49e7fd738c8a",
+    "hist": "fc0773b11ad39e4e1af46fce2b72656bf6612ce6",
+    "gates": "15174b9bed7c0922600016d8d0053958cee2684a",
+    "orbit": "61526e77305414000cffe5d164bfb5c3b40e4ea1",
+    "source": "d924090ec74b2236bb5a389c02c6c73554cf6494",
+    "readme": "0f2201869a4ecb68ddc24896cfe128e11d00180b"
+  },
+  "prior": {
+    "spectralPeer": "330ea388b109f215990d87f205bce529144c1954",
+    "radialRows": "0fab5026c287eb1e8f3a5c1459da681b87e6e675",
+    "BePeer": "251ff623465c7103522d67c8042a2129cfba5910",
+    "table": "47de56dd165149bedb1a3bd5a1eef1a93139b889",
+    "source": "22f0a8edc55482830b9ad652c262da1202093dcc",
+    "lower": "db366ff3f44ab0e6032dd3fead149ca0f337e76b",
+    "upper": "fada05af5092b768bc78a2d4b4b275a8a5dd329e",
+    "physicalI": "9e629d16c1bc262f2d64bacedff3ce5b1563408d",
+    "physicalII": "711a826398631092e2c6ef64db17b1de128a3f62"
+  }
+}

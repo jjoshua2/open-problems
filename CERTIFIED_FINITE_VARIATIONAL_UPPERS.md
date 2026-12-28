@@ -1742,3 +1742,11 @@ Literal tV/square_36_P_13_1, signed full finite CAR exterior census 4308047 nonz
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | tV/square_36_P_13_1 | −22.073603528715 t | −22.073603528715 | Fixed exact signed Jacobi response and shared rank3 Rayleigh |
+
+## Actual P30 g1.40712 full-domain rank-three Krylov second heldout (December 27)
+
+Actual one spinless electron periodic30, t1 ω.5 literal g1.40712472795, fixed independently audited 152-profile base U−4.237921200206. Full images152→274→396 (+518 for independent M5), unprojected normal ordered H powers, all54 signed moment/cross groups and all rank2/3 Rayleigh verified by independent120-digit direct Taylor. Rank2 U−4.238130440404 gain209.240197µt, printed finite ED deficit41.918018µt (100µ passes,20µ stretch misses). Rank3 U−4.238159692998 gain≥238.492791µt, printed ED deficit≤12.6654241005µt, locked 150µ gain/100µ proximity and20µ stretch PASS. All1070 raw residual scores exactly ranked and strict top-two verified, equal-rank raw U−4.237928304605 nonwin, Krylov advantage≥231.388392µt. No true E0 lower, ED beat, MC σ or phase. [Independent FULL PASS](research/certified-Holstein-P30-g1.40712-full-Krylov-heldout/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Holstein/chain_30_P_f1_w0.5_g1.40712 | −4.238159692998 t | −4.238159692998 | Full-domain rank3 Hψ/H²ψ Krylov strict heldout |

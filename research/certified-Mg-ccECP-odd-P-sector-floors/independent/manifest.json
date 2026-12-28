@@ -1,0 +1,20 @@
+{
+  "kind": "Independent Mg ccECP odd competing-sector floors and posthoc orbital support FULL PASS; ordering NONWIN",
+  "author": "e02571f67d1eb7dffbe7213c80a5b6f5241ec766",
+  "files": {
+    "README.md": "49a2e731ba2ced06a6631a5817e6dffc3951e2ad",
+    "checker.js": "1968a9a817706327853d62c477a22d7795da876a",
+    "radial.json": "ed41e5533494e7f1bd33b4ce7ac43e60a5f278e3",
+    "hist.json": "62ee7484b44341f4b4d703f60acba130ab38a6ef",
+    "gates.json": "e1677ce1a3157a1007eb8d052be0e619a787e45e",
+    "arithmetic.json": "4b9e04b93e5de0cb1dffe545f3dfb87964f55379",
+    "source.json": "d924090ec74b2236bb5a389c02c6c73554cf6494"
+  },
+  "replay": {
+    "command": "node checker.js trials.json author-hist.json author-gates.json",
+    "trials": "4e3216be44c7f5f87aca0269e2cdb178496b3c87",
+    "authorHist": "fc0773b11ad39e4e1af46fce2b72656bf6612ce6",
+    "authorGates": "15174b9bed7c0922600016d8d0053958cee2684a"
+  },
+  "status": "11 radial inertia counts, s/p uppers, signed hist and12 exact gates, orbital scope all validated"
+}

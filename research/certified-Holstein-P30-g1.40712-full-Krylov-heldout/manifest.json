@@ -1,0 +1,24 @@
+{
+  "scope": "author fixed second heldout locked material/proximity rank2/3 PASS, stretch rank3 only; independent pending",
+  "prereg": "36cbfc1d0471ba952cec3f1dc0e530f15be91f6b",
+  "source": "d2e7709e2337acb7bf247473443e0c27f0638080",
+  "priorAuthor": "e694b953debcd51ee971141c9b932983cdfda11d",
+  "priorPeer": "454ffbbe008772e7ac763d41b37c094ec832e3be",
+  "baseQ": "2abfa46f1e7205122cc3f0148c56849501513e5d",
+  "note": "bef33585362f07c22bdfd66772c70ee8191ac3ea",
+  "fit": {
+    "code": "6ebc19ee6aa41fb4863c6f25c3100a54f248b869",
+    "rows": "fddad54d48b5e4dbd0f9f7c12f0e91fc84e31130",
+    "ev": "3fc5a3f9961948c45d9a640cae73eadf21be47ce",
+    "fit": "e77f2ec0ac0589a3e8d80d3433e84031be1794c4",
+    "mom": "04a0c728a09ac890a97737459a948a5d84c7af89",
+    "ritz": "6bbb5ccf3badf27022500cc16192969d52fc1149"
+  },
+  "control": {
+    "code": "98a8cc71d931a42450eb2bc6395d1a3e86d9159c",
+    "proposal": "d5f0d8764291e592e880f050a59f5da50fc69c77",
+    "rows": "d3b6c611f3b7f0e30f76c17c5118b72fb344a694",
+    "fit": "549ead8c0e27258b863a59aa5da713a817c08e02",
+    "ritz": "65d834a1377f210f4afb8c3d91f89f81dbd97868"
+  }
+}
