@@ -513,3 +513,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## TFI finite first identity by odd positivity and even rank-one exclusion
 
 [Independent FULL PASS](research/certified-TFIsing-O16-h2-h35-full-first-parity/independent/README.md): connected exact parity-constrained PF gives simple A1 minima; remove only one even vector and certify complement beyond odd feasible U, then odd actual first. h2/h3.5 tight full gaps; combining prior stronger ground lower sharpens upper further. Difference between symmetry identification and previous calibration lower bound; no phase.
+
+## TFI parity method heldout includes near-degenerate h1 case
+
+[Independent FULL PASS](research/certified-TFIsing-O16-h1-h3-full-first-parity/independent/README.md) full even complement and unique odd PF A1 proves first identity in h1 and h3, including strict positive h1 tunneling gap ~7.75784e−5 J, not exact degeneracy. Four fields h1/2/3/3.5 now exact finite first labels; no continuous phase or TDL inference, even-only complement not global next pole. Strongest prior energy anchors retained.
