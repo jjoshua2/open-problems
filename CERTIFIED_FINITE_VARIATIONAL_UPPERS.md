@@ -1986,3 +1986,11 @@ Frozen strongest previous weighted retained-residual ψ U−3.151576101252 (812 
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Holstein/chain_30_P_f1_w0.5_g1.14891 | −3.151580913576 t | −3.151580913576 | Exact weighted local quadratic conditional correction, material nonwin |
+
+## Actual HEG3D SC14 rs=.4 fixed high-shell exterior doubles heldout (December 28)
+
+Same fixed high shell cutoff25 and frozen old .4 q, no refit/expansion. Independent all96 signed wedge maps,20328 raw/396 null/339 included, old17213, combined37145 words, all135165 direct/exchange candidates/382 cancellations/134783 links and114921 exact new-new entries; all339 r/rh/diag/positive denominators, both integer q and triangular N/K/X, six ticks. Actual upper **79.481728697708 Ha total**, strict gain [.010949833815,.010949838376] from prior79.492678531535 (.01 PASS), matched HF-only79.481858740387 gains [.010819791136,.010819795697] also PASS, residual extra [.000130038130,.000130047228] NON-MATERIAL. Existing stronger lower79.089165438728 (two-column) unchanged, interval .403513092807→.392563258980 (2.7136%). Named .2/.3/.4 both pass and .6 both material nonwins, no coupling trend/universality or residual-specific material advantage. No further cutoff expansion, actual spin, phase or accepted record. [Independent FULL PASS](research/certified-HEG3D-SC14-rs04-high-shell-heldout/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| HEG3D/sc_14_P_7_7_0.4 | 79481728697708/14000000000000 Ha/e | 79.481728697708 Ha total | Exact fixed high-shell exterior doubles full variational Rayleigh |
