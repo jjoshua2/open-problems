@@ -1,0 +1,12 @@
+function audit(){
+const D=10n**15n,U=3790348189942261n,L=3536256490000000n,prior=[11391699969600635n,12056471271209737n,12573434248204522n];
+// Independent direct Gram identity on centered integer geometries (supplement algebraic proof).
+let gramChecks=0;
+for(let t=0;t<1000;t++){let v=Array.from({length:3},(_,i)=>[BigInt(((t*17+i*23)%19)-9),BigInt(((t*31+i*13)%17)-8)]);v.push([-v.reduce((s,x)=>s+x[0],0n),-v.reduce((s,x)=>s+x[1],0n)]);let Q=v.reduce((s,[x,y])=>s+x*x+y*y,0n),four=v.reduce((s,[x,y])=>s+(x*x+y*y)**2n,0n),xx=v.reduce((s,[x,y])=>s+x*x,0n),yy=v.reduce((s,[x,y])=>s+y*y,0n),xy=v.reduce((s,[x,y])=>s+x*y,0n),d2=0n,d4=0n;for(let i=0;i<4;i++)for(let j=i+1;j<4;j++){let d=(v[i][0]-v[j][0])**2n+(v[i][1]-v[j][1])**2n;d2+=d;d4+=d*d;if(d>2n*Q)throw Error('bound');}if(d2!==4n*Q||d4!==4n*four+Q*Q+2n*(xx*xx+yy*yy+2n*xy*xy)||d4<3n*Q*Q)throw Error('identity');gramChecks++;}
+let dp=new Map([["0,0,0",1]]);for(let q=0;q<=4;q++)for(let m=-q;m<=q;m+=2){let next=new Map(dp);for(let [k,v]of dp){let [n,Q,L]=k.split(',').map(Number);if(n<4&&Q+q<=4){let s=[n+1,Q+q,L+m].join(',');next.set(s,(next.get(s)||0)+v);}}dp=next;}
+let census=[...dp].filter(([k,v])=>k.startsWith('4,')).sort((a,b)=>a[0].localeCompare(b[0]));if(census.length!==3||census.some(([k,v])=>!k.startsWith('4,4,')||v!==1))throw Error('census');
+function pol(x,a){return 3584n*x*(x-a)**2n-225n*D**3n;}
+function root(a){let x=a+D;if(pol(x,a)<=0n)throw Error('bracket');for(let step=D/10n;step>0n;step/=10n){while(pol(x,a)>0n)x-=step; x+=step;}while(pol(x,a)>0n)x--;if(pol(x+1n,a)<=0n)throw Error('floor');return {x,low:String(pol(x,a)),next:String(pol(x+1n,a))};}
+let roots=prior.map(root),refined=roots.map(x=>x.x),f=x=>7n*(D+x)/25n,base=prior.map(f),newFloor=refined.map(f),com=L+7n*D/25n,hi=newFloor[2]<com?newFloor[2]:com;
+let out={base,refined,newFloor,com,highTotal:hi,primary:newFloor[1]>U,primaryMiss:U-newFloor[1],gain:newFloor[1]-base[1],secondary:newFloor[1]-base[1]>=D/50n,conditionalS2L:[-2,0,2],forbiddenS2Floor:newFloor[2],forbiddenS2Margin:newFloor[2]-U,oldHighL:base[2],newHighLGain:hi-base[2],oldForbiddenMargin:base[2]-U,roots:roots.map(({x,...r})=>r),gramChecks,census};return JSON.parse(JSON.stringify(out,(k,v)=>typeof v==='bigint'?String(v):v));}
+console.log(JSON.stringify(audit(),null,2));

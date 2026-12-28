@@ -1,0 +1,10 @@
+{
+  "author": "51fe7c28d0e0846f5ba7ec29cfed37374d5160db",
+  "source": "d48f26710805c00d7bc0c21ed1c2e00cc5f6b262",
+  "prior": "95044bf41e1515903d627aaf0a5ee7c702de0dd8",
+  "files": {
+    "README.md": "7c900a028b677d9eec4846d58617e068cadf8f83",
+    "verify.js": "0fd1a9f840bf1740241426a664aedfc307721969",
+    "rows.json": "fe12ecb3b0231e3a0bc7bd3a2f45b18a14d68bdb"
+  }
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "id": "QDot2D/harmonic_3_O_2_1_w0.25",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "27544f6a7001e886a08f24083e6f207b92fa376e",
+    "params": {
+      "omega": 0.25,
+      "N_up": 2,
+      "N_dn": 1
+    }
+  },
+  {
+    "id": "QDot2D/harmonic_3_O_2_1_w0.25",
+    "ref": "main",
+    "sha": "27544f6a7001e886a08f24083e6f207b92fa376e",
+    "params": {
+      "omega": 0.25,
+      "N_up": 2,
+      "N_dn": 1
+    }
+  },
+  {
+    "id": "Holstein/chain_30_P_f1_w0.5_g1.72337",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "304881443701f879e250de3a3b92cbef201d135a",
+    "params": {
+      "t": 1,
+      "w": 0.5,
+      "g": 1.72336879396,
+      "spinless": true,
+      "N": 1
+    }
+  },
+  {
+    "id": "Holstein/chain_30_P_f1_w0.5_g1.72337",
+    "ref": "main",
+    "sha": "304881443701f879e250de3a3b92cbef201d135a",
+    "params": {
+      "t": 1,
+      "w": 0.5,
+      "g": 1.72336879396,
+      "spinless": true,
+      "N": 1
+    }
+  }
+]

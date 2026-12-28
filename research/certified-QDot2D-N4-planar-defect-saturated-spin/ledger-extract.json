@@ -1,0 +1,12 @@
+{
+  "upper": [
+    "Actual QDot2D/harmonic_4_O_3_1_w0.28, 3+1, fixed32 three-up antisymmetric Jacobi area correlated vs diagonal support, independent14464 primitive visits, exact N/H0 and nested110-digit Coulomb all6 endpoints. Exact U3.790348189942261 Ha, equal32 diagonal U3.823258975697900, gain [.032910785755639,.032910785755640] passes .01 fallback. Misses projected FN-DMC +2σ edge by .075648189942261 and reported VMC center .070948189942261. No S1/S2 order or unrestricted ground-spin inference from Mz1 trial; dedicated fixed-Mz1 U. [Independent FULL PASS](research/certified-QDot2D-N4-Mz1-w028-angular-bound/independent/README.md).",
+    "| QDot2D/harmonic_4_O_3_1_w0.28 | 3.790348189942261 Ha | 3.790348189942261 | Fixed Mz1 antisymmetric correlated area ECG |"
+  ],
+  "lower": [
+    "QDot2D/harmonic_4_O_3_1_w0.28,353625649/100000000,353625649/100000000,3.53625649,3.53625649,1,QD-SPIN-CLUSTER,\"ready, exact independent replay\",Spin-dependent quantum-dot cluster allocation (2026-12-25 UTC),5737,2,d818fded8c5053d446d98799d665a2fa7951936e,https://github.com/jjoshua2/open-problems/blob/061a0f8217d487f48f97c61b9a9c4fb8a0eb2a32/CERTIFIED_LOWER_BOUNDS.md#L5737"
+  ],
+  "physical": [
+    "Actual QDot2D/harmonic_4_O_3_1_w0.28, fixed Mz1. Exact full correlated U3.790348189942261. Principal S2 floor3.655811955938726 and L≠0 floor3.469675991488177 below U, both nonwin; no S1 or L0 label. Separate posthoc analytic virial dilation/Jensen argument with existing exact m6 radial floor and6D K restriction, no extra fit/cap; e7≥12.573434248204522, physical |Lz|≥5 lower3.800561589497266, COM excited prior L+.28=3.81625649 higher. Thus **all actual fixed-Mz1 ground states have |Lz|≤4**, excluded high-|L| separation≥.010213399555005 Ha; no unrestricted ground (S0 may be absent in M1), exact multiplicity, excited label or phase. Independent radial115-digit2400 pairs,18 moment intervals,615 scalar+371 tangent+205 aux comparisons; full explicit accuracy nonwins retained. [Independent FULL PASS](research/certified-QDot2D-N4-Mz1-w028-angular-bound/independent/README.md)."
+  ]
+}

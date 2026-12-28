@@ -1,0 +1,25 @@
+{
+  "files": {
+    "README.md": "62f0b08f4a0993b44d8c719fc2eea71e47fdd875",
+    "verify.js": "8f5f5d9e07ac5faa786b1d4a6dfbfa03c5053f2b",
+    "summary.json": "e0edb765a1a62f3083c21dbfa84c9eff932398bf",
+    "hist.json.parts": [
+      "40a9d71a52b7b7a5fdf9e1171062cd3a53cb46a4",
+      "9b63afef70599c2c045b02d77868b99e5f2614a3",
+      "cf8ac7a5ca35dc1d2617cbbb690772462dda3378",
+      "77dae3e0f28209ce7458b49e0fe3a0f4d67c4d35",
+      "7b383f50dabecb946b3e62cf653a3c12c0ab23a6"
+    ]
+  },
+  "prior": {
+    "source": {
+      "2": "4515097b80019c6b5c919581b0c463dadee2099c",
+      "0.1": "60f8b8d9eff649c826490a4e141d0aed9723ab55",
+      "0.5": "517bdb8498e148eefd3dd7b0024e3c4aafe271b9"
+    },
+    "fidelityPeer": "611629390e153362f069ba307bf0732c93d4a705",
+    "priorRows": "87b751d6c028f5fdaae077ae7c809085e54c4873",
+    "lower": "ff7ff8bf38d61c1f438acb3c682b3b90735afb73",
+    "upper": "b21ce6c1cb908f68bb4a8c6b5a1bea1262dd0f42"
+  }
+}

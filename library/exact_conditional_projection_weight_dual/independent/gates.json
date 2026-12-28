@@ -1,0 +1,57 @@
+{
+  "tickInterpretation": "diagnostics: both endpoints floored, not interval bounds; full rows exact",
+  "gates": [
+    {
+      "name": "QDot",
+      "allIntersections": 19,
+      "gram": true,
+      "floor": true,
+      "old": true,
+      "qQual": true,
+      "mat": true,
+      "ratio": true,
+      "sec": true,
+      "impossible": false,
+      "rawFactor482000": false,
+      "best": "27871705622712",
+      "qE": [
+        "2042128294377287",
+        "2042128294377287"
+      ],
+      "prob": [
+        "97581070743485",
+        "97581070743485"
+      ],
+      "ordinary": [
+        "940170350511",
+        "940170350511"
+      ]
+    },
+    {
+      "name": "Holstein",
+      "allIntersections": 17,
+      "gram": true,
+      "floor": true,
+      "old": true,
+      "qQual": true,
+      "mat": false,
+      "ratio": false,
+      "sec": false,
+      "impossible": true,
+      "rawFactor482000": true,
+      "best": "0",
+      "qE": [
+        "-6117032911004655",
+        "-6117032911004655"
+      ],
+      "prob": [
+        "201843051",
+        "201843051"
+      ],
+      "ordinary": [
+        "4261518043",
+        "4261518043"
+      ]
+    }
+  ]
+}

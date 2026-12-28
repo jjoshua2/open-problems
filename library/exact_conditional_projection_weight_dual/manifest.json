@@ -1,0 +1,18 @@
+{
+  "note": "db938bc312a46b3c88d1100f7613904634ef5850",
+  "prereg": "2258618c33132c3b57cc2599e4be7847fc304746",
+  "dualCode": "5088c03bc7aca4047076587bc8ac76890748ee1e",
+  "qdotMatrix": "4c7fa87d70e448bb3e47816ecc2002caa10f4723",
+  "holsteinMatrix": "28d632d0ed15b1282c30d1235a17ea921640f0b9",
+  "qdotRows": "7633529a823ac913def34d3ed404432940078f66",
+  "holsteinRows": "85fbacee29a43717c1b4395a890cd400cc73a343",
+  "oldFloorCode": "597ebe4aa5d006d3b31cac32eb7eb56c1e2a22fd",
+  "oldFloorRows": "abd0481e8e6e9ecb81556b346fbc154d7f28b04e",
+  "source": "ba737039dd1ecc6e00361be134c5adf5e57f61b4",
+  "gates": "876c249e927d47c6e4d71e7d1d7909a389df33cf",
+  "qdotInput": "1f62a7d4e60adb0ef0d5ca06be7b3e19b15a144e",
+  "qdotPeer": "cd7ab48b989f3eeee3e902c0ff843a00c1820ae1",
+  "holsteinInput": "0069c2067120dd730240606d33c07afd916e4413",
+  "holsteinPeer": "d89c0764fb65ae5e41f2b7caac45c745dcd82b35",
+  "priorConditioningAuthor": "b1ea85b92eb3d954bbd31ed561b860ca8d471c80"
+}

@@ -1,0 +1,16 @@
+{
+  "status": "AUTHOR saturated-spin floor secondary pass, primary spin nonwin, conditional S2 angular exclusion",
+  "files": {
+    "AUTHOR.md": "933a8152c2d33863675c749faee9fe3c43489ca7",
+    "verify.js": "d95e1bca1efbf72d4704276c28076c670da14d6f",
+    "rows.json": "01b7e74f79c70f8dc47564e00d90c0a54dcc1bda",
+    "source-receipt.json": "7241f4e4dee809bd3fb8af5086076757a141ddef",
+    "ledger-extract.json": "c3e7eff084f932fb2f409f9b9cd6a9008aaedfc5",
+    "prereg.json": "6482cdbfdf359a6187709c6185aff621a270dfbd"
+  },
+  "prior": {
+    "source": "d48f26710805c00d7bc0c21ed1c2e00cc5f6b262",
+    "author": "5853096333e429ca7cca67ca94b6b0a75aa11943",
+    "peerREADME": "95044bf41e1515903d627aaf0a5ee7c702de0dd8"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "author": "644073b9824e9fa8276e3467f70985cfafecf438",
+  "status": "independent FULL PASS calibration and heldout nonwins",
+  "files": {
+    "INDEPENDENT.md": "f63e3f7e8e6b0597f45ded889a868035eceb956c",
+    "check.js": "46c629ed46f980a65febafcabc32f425d814f324",
+    "qdot-alt.js": "72e81b9fb1f1c7118664637ca5b1f47e4ffeff4e",
+    "holstein-alt.js": "60c873cab76f13f3fd44b30566f29fb0da805374",
+    "source.json": "c76a634ae6445b02e35017c64e636abdd4a73cd3",
+    "gates.json": "490a621db89de7d0a0b170fd3dea0d554f5ab6c4",
+    "qdot-rows": [
+      "f997e8775da4d90b27aa20f5acd4d62f8ea9210b",
+      "5354dc159fc6ca7aa9514c9423a32b762f462ebd",
+      "fff92a449f763a8a820103b7d2eb3fcbeb25878d",
+      "1bafc31689412dd615f384ebab784c7a3389f82e"
+    ],
+    "holstein-rows": [
+      "6c768a0fbd11cb675e1401396c2a69626ae1225b",
+      "52f832963031457b80797ff69839fcbefda59345",
+      "5bd7c895fc53f7f16ebaa44c61fe6dffb5170f26",
+      "6295a067d3992aef238ddde06a483b9b9b63a2fa",
+      "0ec25565fd67d1fbdbef2601735c9d1109332657",
+      "aee2ff645c85d54a0eb746ac44d01e07fcd609e3",
+      "cf56a342d27d54312abd9cd6c4864841569109b4"
+    ]
+  }
+}

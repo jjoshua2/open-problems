@@ -1,0 +1,16 @@
+{
+  "files": {
+    "README.md": "97713ee9ba30567d475520af63392c21d1cd6fbd",
+    "verify.js": "c451567e8645e2c315aa08045be443e4170f3e70",
+    "rows.json": "a7d449318a00ffb5d556f13281f069b03b2db909"
+  },
+  "prior": {
+    "nonwin": "497accefce04af031d5160ce9be0cbc1412f5f30",
+    "source": "60f8b8d9eff649c826490a4e141d0aed9723ab55",
+    "anchor": "c834378f82a6e2e4a221e3d2ee6d2f61d0b0e22f",
+    "fidelity": "611629390e153362f069ba307bf0732c93d4a705",
+    "oddGap": "bf55794c3ec5485ba6d737960ac3bc3eb1b2abdd",
+    "chargeRows": "c667c7830e50309d96cfef82b75e395fefb8de36",
+    "chargePeer": "e6c34b809972a4991df454ffcf0c1b0cb451dee9"
+  }
+}
