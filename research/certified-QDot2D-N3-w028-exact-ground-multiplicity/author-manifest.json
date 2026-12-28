@@ -1,0 +1,30 @@
+{
+  "status": "author exact ground multiplicity PASS; independent review pending",
+  "prelock": "face4406dbb48671c594b5ca0acf384f0dae4cf0",
+  "priorAngularPeer": "8f16d99d5e590d719a6b37fa881dac78e1943b3b",
+  "priorSpinPeer": "5de1a586b93b2cbe272d3a6454eeae7a836d6750",
+  "priorRadialPeer": "1d6dad7db456f1727ad3aa2a00dbb9713e15487a",
+  "priorStrongUpperPeer": "724a5092f91e776157cfa21e8e667917e6fa23ea",
+  "files": [
+    {
+      "name": "verify.js",
+      "sha": "fcc69284384b6ed2fe8eea740c85d37962ec3690",
+      "chars": 1884
+    },
+    {
+      "name": "rows.json",
+      "sha": "59b669ae0026090ce8c89339aa6baec506d315ca",
+      "chars": 2244
+    },
+    {
+      "name": "official-source.json",
+      "sha": "168bd1f8022dfc3d24c6d3b4f17c855a33a78eac",
+      "chars": 29067
+    },
+    {
+      "name": "README.md",
+      "sha": "f919f1137e46e66a887e59b8549e82377e9f8805",
+      "chars": 6735
+    }
+  ]
+}

@@ -1334,3 +1334,8 @@ H4/H6/H8/H10 all independently qualified, frozen original strong q, finite ranks
 ## H2 projected residual: local shell Minkowski reduces overestimation but misses material gate (December 28)
 
 [Actual R15](research/certified-H2-R15-radial-shell-projected-Temple/independent/README.md), same independently verified physical symmetry-sector separation and strongest q. Exact signed radial Beta/Gamma regrouping of P0², 522 disjoint shells incl full infinite tail, apply Minkowski locally then sum instead of global Cauchy. Residual² bound7.9847753469e−9→7.1519269077e−9, physical floor gain8.441nHa, width85.990494→77.549494nHa, closure9.82% < locked25% NONWIN. Reusable technique when support of residual terms varies by radius and exact shell mass is available. No retuning, lower still valid, unchanged U and physical gap pole; finite-space one-femto width is a separate Ritz result and not physical precision.
+
+
+## Turning angular and spin selection into exact physical multiplicity (December 28)
+
+[Actual QDot N3 ω=.28](research/certified-QDot2D-N3-w028-exact-ground-multiplicity/independent/README.md) combines prior rigorous full L=±1 and S1/2 identity with a rank-one per angular sign comparator using full isotropic Jensen Coulomb reserve. A fixed m2 oscillator second pole2.333857840967529 H* plus complete K≥3 and COM-excited floors yields strict physical codimension-one lower > strongest ground U. Exactly one per sign via min–max plus reflection existence, exactly2 fixed M and exactly4 full spin ground dimensions. This is count from full-domain positivity and symmetries, not finite-space degeneracy/nominal ED; reusable where comparator rank and all omitted sectors rigorously controlled. No new ground-energy endpoint or first-excitation identity.
