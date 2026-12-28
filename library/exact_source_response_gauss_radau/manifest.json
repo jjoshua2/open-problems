@@ -1,0 +1,29 @@
+{
+  "scope": "source-only inverse response low-moment theorem; cross-family material gates PASS, three upper nonwins and broad limitations, independent pending",
+  "prereg": "29d9e9c291ec6698b612ba6c56c6e11c880d42ce",
+  "note": "ae2d3a0e06793ac331a5b01c2c48df69d399611b",
+  "source": "19d6e9616c7e5b624c058da6d2f2a3dbc55501cf",
+  "mom": {
+    "code": "0a6e628f0411262616b6e0c01e40bfe5db39c410",
+    "rows": "3290bd12d08a0f6fb7eb595b3c4dc58012b7ec65"
+  },
+  "quadrature": "0c2df857f811d5f9d799c7d871171f45ed285478",
+  "rows": "24dbecb1c5c6454c6b8c24cf87253f26b523d230",
+  "synthetic": "174a3694a5b5d390d73caf9104723a0c18483b8e",
+  "J1J2": {
+    "peer": "b4e2a2d4046389f959b17a0e01fa0f50ba586a08",
+    "q": [
+      "5b8d92f40c6a460076546845b99a8c767b2d6bb3",
+      "556ac3ac1ad325533a6b0b4df9045a00dc15baca"
+    ],
+    "response": [
+      "98fbc18f51cc6b117fb68f84009c5fd5f4f47413",
+      "5e841daf5f3fa518ac7a6062159efea12278ea6b"
+    ]
+  },
+  "Hubbard": {
+    "peer": "0f7580dc9cae6387e9533982794e7f2461d4268a",
+    "q": "f41ef04d43cc756aab2fca495b165e42af396b40",
+    "response": "97ca512c7e3fd039894a4c9dc15931bb97806517"
+  }
+}
