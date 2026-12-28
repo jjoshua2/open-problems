@@ -1,0 +1,12 @@
+{
+  "README.md": "1399f362cd3c90ff77335ef2eb0a777aec4c31c8",
+  "preregister.md": "909858b8cb584a97b91e28d982b072a30897a2b8",
+  "dispersion-preregister.md": "277dc5c3a49efa2ffbdebcfbac09822e68dff2b6",
+  "verify.js": "d5d292df55d3407033f551aa8da582f30915c8ed",
+  "magnon-rows.json": "d063431eee3c2cb1ae487e0ab1384ece7e924554",
+  "dispersion-rows.json": "d05f5716f7205f5edbe6295ade0d2fc6532d9df4",
+  "source/Heisenberg-kagome-6x6_108_P.json": "b96827b002e2b240e4c5f6b6a264b0805291d22a",
+  "source/Heisenberg-kagome-12x12_432_P.json": "88af53288f58104e75e0fefd9e2db9c46bfe332a",
+  "source/Heisenberg-kagome-8x8_192_P.json": "3dfe1d7ab8f8f337360d47460860737494e4fa4e",
+  "source/Heisenberg-kagome-10x10_300_P.json": "7d256ec16fa20c39d582208fd5dbfb841a5c4e60"
+}

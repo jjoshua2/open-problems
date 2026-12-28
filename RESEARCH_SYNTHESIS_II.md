@@ -685,3 +685,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Exact oscillator shift relates electronic and phonon response without assuming order
 
 [Independent FULL PASS](research/certified-Holstein-AP4-staggered-charge-phonon-response/independent/README.md): AP4 finite spinless charge susceptibility lower >45% above free, while alternating configuration probability <60% proves primary shape target genuinely false. Exact Weyl displacement identity transfers charge response into phonon/mixed susceptibility with full oscillator, not a static broken-symmetry claim. Compare matched same-S kinetic bound and free control; interval remains broad, no actual first mode or phase.
+
+## Credited localized magnons yield exact finite high-field excitation and jump constraints
+
+[Independent FULL PASS](research/certified-kagome-finite-localized-magnon-high-field/independent/README.md): line-graph positive hard-core form plus exact disjoint face packs establishes saturation and first/second gap formulas on four actual periodic kagome sizes under auxiliary field. Open/interior packing repairs nondivisible-torus color nonwins without claiming maximal packing. Preserve full field and finite scope; no zero-field or thermodynamic phase inference, established localized-magnon mechanism credited.

@@ -1,0 +1,196 @@
+{
+  "model": "Heisenberg",
+  "lattice": "kagome-10x10",
+  "n_sites": 300,
+  "boundary": "P",
+  "params": {},
+  "cluster": "rhombic torus of 10 x 10 three-site unit cells, edge vectors 10 a1 and 10 a2 (a1, a2 the triangular Bravais vectors, 60 degrees apart), the pattern of kagome-6x6_108_P and kagome-8x8_192_P. Defined by arXiv:2611.05174: 'the torus, and the system sizes L = 6, 8 and 10, with number of sites N = 108, 192 and 300, respectively (N = L x L x 3)' (Model section), the three sublattice sites of each unit cell forming 'three L x L feature maps indexed along the primitive vectors a1 and a2 of the underlying triangular Bravais lattice', periodic 'through cyclic shifts of the Bravais-lattice indices' (Fig. 1 caption)",
+  "instance_id": "Heisenberg/kagome-10x10_300_P",
+  "rows": [
+    {
+      "energy": -522.2868,
+      "sigma": 0.0048,
+      "energy_variance": null,
+      "dof": 300,
+      "einf": 0,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "KagomeResNet",
+      "method_detail": "c = n = 32",
+      "method_as_published": "KagomeResNet c=n=32",
+      "family": "CNN / ResNet",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Sun, Roth, Chen & Heyl, Evidence for a Dirac Spin Liquid in the Kagome Heisenberg Antiferromagnet from High-Precision Neural-Network Quantum States, arXiv:2611.05174",
+      "peer_reviewed": false,
+      "source": "sweep-allresults-2026-11-11",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-11",
+        "method": "source text of arXiv:2611.05174 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-11)",
+        "reported_as": "−0.435239(4)",
+        "note": "Table I, row L = 10, column c = n = 32, e; sources/2611.05174.txt line 137; version read: arXiv 2611.05174v1 text (sources/2611.05174.txt), checked against the arXiv PDF; no journal version (arXiv metadata, 2026-11-11) | Eq. (1): H = sum_<i,j> S_i.S_j with spin-1/2 operators; Table I prints the energy density e = E/N (S.S per site) at the Γ point with even spin inversion; L = 10 is the 300-site torus (N = 3 L^2). | variance reported as σ² = 0.00506(6) (energy-variance density, Table I), not stored: convention not verified",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-11-11",
+          "scope": "value",
+          "method": "arXiv:2611.05174v1 PDF (pypdf layout and plain) and arXiv HTML, Table I identical in both",
+          "location": "Table I, row L = 10, column c = n = 32, e",
+          "reported_as": "−0.435239(4)",
+          "conversion": "-0.435239 x 4 x 300 = -522.2868; sigma 0.000004 x 1200 = 0.0048",
+          "note": "S.S per site (checked: L = 6 entry x 108 reproduces the text's E = -47.1597(6)); 300-site L x L rhombic torus along a1, a2, PBC; Gamma, Is = +1, D6; variational. Variance density 0.00506(6) printed, not stored. No other row on the instance: no duplicate.",
+          "source_entry": "RP2-heisenberg#2 (qmbl-verify 2026-11-11, instances)"
+        }
+      }
+    },
+    {
+      "energy": -522.5664,
+      "sigma": 0.006,
+      "energy_variance": null,
+      "dof": 300,
+      "einf": 0,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "KagomeResNet",
+      "method_detail": "c = n = 40",
+      "method_as_published": "KagomeResNet c=n=40",
+      "family": "CNN / ResNet",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Sun, Roth, Chen & Heyl, Evidence for a Dirac Spin Liquid in the Kagome Heisenberg Antiferromagnet from High-Precision Neural-Network Quantum States, arXiv:2611.05174",
+      "peer_reviewed": false,
+      "source": "sweep-allresults-2026-11-11",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-11",
+        "method": "source text of arXiv:2611.05174 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading (2026-11-11)",
+        "reported_as": "−0.435472(5)",
+        "note": "Table I, row L = 10, column c = n = 40, e; sources/2611.05174.txt line 137; version read: arXiv 2611.05174v1 text (sources/2611.05174.txt), checked against the arXiv PDF; no journal version (arXiv metadata, 2026-11-11) | Eq. (1): H = sum_<i,j> S_i.S_j with spin-1/2 operators; Table I prints the energy density e = E/N (S.S per site) at the Γ point with even spin inversion; L = 10 is the 300-site torus (N = 3 L^2). | variance reported as σ² = 0.00434(4) (energy-variance density, Table I), not stored: convention not verified",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-11-11",
+          "scope": "value",
+          "method": "arXiv:2611.05174v1 PDF (pypdf layout and plain) and arXiv HTML, Table I identical in both",
+          "location": "Table I, row L = 10, column c = n = 40, e",
+          "reported_as": "−0.435472(5)",
+          "conversion": "-0.435472 x 4 x 300 = -522.5664; sigma 0.000005 x 1200 = 0.006",
+          "note": "Record row. Energy, sigma, lattice (N = 3 L^2, L = 10, rhombic torus), boundary (torus), couplings (J only), bound_type variational (Table I caption 'Variational energy density'), own computation: all agree. Variance density 0.00434(4) not stored. No duplicate on the instance.",
+          "source_entry": "RP2-heisenberg#3 (qmbl-verify 2026-11-11, instances)"
+        }
+      }
+    },
+    {
+      "energy": -523.1364,
+      "sigma": 0.0036,
+      "energy_variance": 19.2,
+      "dof": 300,
+      "einf": 0,
+      "v_score": 0.021047116480167376,
+      "method": "VMC",
+      "ansatz": "ViT",
+      "method_detail": "8 layers, h = 12, d = 72; symmetric: time reversal; projected: C6v, A1",
+      "method_as_published": "ViT (transformer) nl=8, h=12, d=72, time-reversal symmetric, C6v A1 projected",
+      "family": "transformer / ViT",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Gapless Nature of Spin Liquid in the $S=1/2$ Kagome Heisenberg Antiferromagnet with Neural-Network Quantum States, arXiv:2611.18840",
+      "peer_reviewed": false,
+      "source": "sweep-allresults-2026-11-26",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-26",
+        "method": "source text of arXiv:2611.18840 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; adversarial re-read: confirmed",
+        "reported_as": "−0.435947(3)",
+        "note": "Table 1, L=10 row | per site S.S, J=1, N=300, fully periodic torus | variance reported as 0.004, not stored: convention not verified",
+        "secondary_of": null
+      },
+      "corrections": [
+        {
+          "field": "energy_variance",
+          "to": 19.2,
+          "reported_as": "L=10: energy per site -0.435947(3), variance per site 0.00400(2), V_even 0.0211(1)",
+          "location": "End Matter, Table 1, row L=10",
+          "version_read": "arXiv:2611.18840v1 (only version, 13 Nov 2026; no journal version), arXiv HTML parsed locally with node",
+          "conversion": "Variance per site is Var(H)/N in S.S units: V = v/e^2 = 0.004/-0.435947^2 = 0.02105 reproduces the printed V-score 0.0211(1) (Var(H/N) would give N times that). Stored Pauli total: 16 x N x v = 16 x 300 x 0.004 = 19.2. Energy -0.435947 x 1200 = -523.1364 and sigma 3e-6 x 1200 = 0.0036 agree with the stored values.",
+          "checked_on": "2026-11-28",
+          "reason": "The variance is printed and its convention is fixed by the printed V-score; the row stores null (\"convention not verified\"). With it the row gets a V-score. Energy, sigma, torus (fully periodic L x L, N = 3L^2), H = J sum S.S with J = 1 (Eq. 1), sector (Gamma, Sz=0, P=+1, then C6v A1; L=16 without the point-group stage), bound_type variational all agree.",
+          "source_entry": "RP4-hubbard-heisenberg-j1j2-heg3d#12 (qmbl-verify 2026-11-28)",
+          "from": null
+        }
+      ]
+    },
+    {
+      "energy": -526.044,
+      "sigma": 0.348,
+      "energy_variance": null,
+      "dof": 300,
+      "einf": 0,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "ViT",
+      "method_detail": "4, 6 and 8 layers; extrapolated: variance → 0 (linear)",
+      "method_as_published": "ViT (transformer) nl=4,6,8 layers, linear zero-variance extrapolation",
+      "family": "transformer / ViT",
+      "bound_type": "extrapolated",
+      "bound_type_reason": "zero-variance or bond-dimension extrapolation; not an upper bound (assigned during source reading)",
+      "reference": "Gapless Nature of Spin Liquid in the $S=1/2$ Kagome Heisenberg Antiferromagnet with Neural-Network Quantum States, arXiv:2611.18840",
+      "peer_reviewed": false,
+      "source": "sweep-allresults-2026-11-26",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-26",
+        "method": "source text of arXiv:2611.18840 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "−0.43837(29)",
+        "note": "End Matter: 'The extrapolated energies for L=10 and 14 are −0.43837(29), and −0.43903(44), respectively.' | per site S.S, J=1, N=300 torus; order L=10 then 14 as in sentence",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-11-28",
+          "scope": "value",
+          "method": "arXiv:2611.18840v1 (only version, 13 Nov 2026; no journal version), arXiv HTML parsed locally with node",
+          "location": "End Matter, \"Variance Extrapolations\": \"The extrapolated energies for L=10 and 14 are -0.43837(29), and -0.43903(44), respectively.\"",
+          "reported_as": "-0.43837(29) per site",
+          "conversion": "-0.43837 x 1200 = -526.044; sigma 0.00029 x 1200 = 0.348",
+          "note": "Linear zero-variance fit of transformers with nl=4, 6, 8 before the point-group projection (End Matter, Variance Extrapolations; Fig. 7); bar = std of the intercept over Gaussian replicas (Fig. 7 caption). extrapolated, not a bound: bound_type agrees. Fully periodic torus N = 3L^2, S.S units, J = 1. Record (best extrapolated on this instance; only extrapolated row).",
+          "source_entry": "RP4-hubbard-heisenberg-j1j2-heg3d#20 (qmbl-verify 2026-11-28)"
+        }
+      }
+    },
+    {
+      "energy": -514.5036,
+      "sigma": 0.0012,
+      "energy_variance": null,
+      "dof": 300,
+      "einf": 0,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "Gutzwiller",
+      "method_detail": "Z2[0,π]β spin liquid",
+      "method_as_published": "Gutzwiller-projected Z2[0,pi]beta RVB (VMC)",
+      "family": "classic VMC",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Chun Zhang and Tao Li, Variational study of the ground state and spin dynamics of the spin-1/2 kagome antiferromagnetic heisenberg model and its implication for herbertsmithite ZnCu3(OH)6Cl2, Phys. Rev. B 102, 195106 (2020), arXiv:2008.07829, as printed in Sun, Roth, Chen & Heyl, Evidence for a Dirac Spin Liquid in the Kagome Heisenberg Antiferromagnet from High-Precision Neural-Network Quantum States, arXiv:2611.05174, Table II",
+      "peer_reviewed": false,
+      "source": "sweep-allresults-2026-11-26",
+      "provenance": "secondary",
+      "verified": {
+        "checked_on": "2026-11-26",
+        "method": "source text of arXiv:2611.05174 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; re-read 2026-11-26 and a filing check 2026-11-26",
+        "reported_as": "-0.428753(1)J",
+        "note": "Table II of arXiv:2611.05174 (Supplemental Material, 'Variational energy density of the optimized Z2* reference state reported in Ref. [6]'), row L = 10, N = 3L^2 = 300, column E_Z2*/N; the main text prints -0.428783(1) for L = 8 as the Z2 projected mean-field VMC value of the same reference; Ref. [6] there is Zhang & Li (PRB 102, 195106). The local arXiv text of 2008.07829 (Sept 2020) prints no table, only Fig. 5 (U(1) and Z2 energy against L, error bar smaller than the symbol), whose points agree with the Table II values to the figure's resolution; version read: arXiv text of 2611.05174 (sources/2611.05174.txt lines 1161-1167), arXiv text of 2008.07829 | Zhang & Li Eq. (1): H_J = J sum_<ij> S_i.S_j over nearest-neighbour kagome bonds, spin-1/2; the calculation 'is done on a L x L x 3 cluster with periodic - anti-periodic boundary condition' (Sec. III A), the spinon (mean-field) boundary condition of the Gutzwiller state, so the spin torus is the rhombic L x L x 3 one of the instance. 2611 Table II lists N = 3L^2 and E/N in units of J, S.S per site; no conversion. The number exists as a table entry only in 2611.05174; the producing paper prints it as a plotted point, which is not read (RULES.md 8). Row is secondary of Zhang & Li; the Z2 state of Table II is the optimized Z2[0,pi]beta RVB ansatz with up to third-neighbour bonds.",
+        "secondary_of": "arXiv:2611.05174"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "checked_on": "2026-11-11",
+      "method": "table harvest of cached arXiv sources (match_tables.mjs --all), every matched paper read for this instance",
+      "screened": [
+        "arXiv:2611.05174"
+      ],
+      "found": 1,
+      "note": "Only papers whose tables matched the instance by size were read; not a citation screen. Energies from: arXiv:2611.05174."
+    }
+  ]
+}
