@@ -1,0 +1,13 @@
+{
+  "files": {
+    "source.json": "0f5e5d9c1ce8fb0b79c6f262798f3dc2568a385d",
+    "ccECP.dat": "47de56dd165149bedb1a3bd5a1eef1a93139b889",
+    "Na-BFD-donor.json": "5a79e74971a80d4f5b24a310fd0c2b14995db0e8",
+    "prior.csv": "255ea7e2091e4632bb1252194a7d3fee9283211a",
+    "inputs.json": "048d9a4bcf15fd0dc04e6d8eaabe1cd483d88994",
+    "rows.json": "0f7a9627ff40f31f673d0db0fa304a726d89e502",
+    "verify.js": "bee50142880444ee8586ede34f870acc5bde906e",
+    "README.md": "2276cb36b15f90952d29a8be60ff2fe70419c66e"
+  },
+  "scope": "author, independent audit pending"
+}

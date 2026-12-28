@@ -1,0 +1,30 @@
+[
+  {
+    "repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "path": "data/Atom/Na_q0_s1_none_ccecp.json",
+    "ref": "main",
+    "sha": "0f5e5d9c1ce8fb0b79c6f262798f3dc2568a385d",
+    "match": true
+  },
+  {
+    "repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "path": "data/Atom/Na_q0_s1_none_ccecp.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "0f5e5d9c1ce8fb0b79c6f262798f3dc2568a385d",
+    "match": true
+  },
+  {
+    "repo": "pyscf/pyscf",
+    "path": "pyscf/gto/basis/ccecp-basis/ccECP/ccECP.dat",
+    "ref": "v2.3.0",
+    "sha": "47de56dd165149bedb1a3bd5a1eef1a93139b889",
+    "match": true
+  },
+  {
+    "repo": "pyscf/pyscf",
+    "path": "pyscf/gto/basis/ccecp-basis/ccECP/ccECP.dat",
+    "ref": "v2.11.0",
+    "sha": "47de56dd165149bedb1a3bd5a1eef1a93139b889",
+    "match": true
+  }
+]

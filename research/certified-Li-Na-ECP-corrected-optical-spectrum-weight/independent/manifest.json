@@ -1,0 +1,31 @@
+{
+  "author": "bf35f7da03ce4f74a40de41cfd1178400b630c8e",
+  "code": "b1cef4480beeaff4c0c6fd784eb86f263f71ae0c",
+  "rows": "6bdf259627fdc7ec879691204e0d8c02e84a8cac",
+  "source": "66d3cf75bce9a248a0f9d25190359f4c2756ad22",
+  "coeff": "5bdb073efe2c0acfacf3bbde7d6cc37593826c1e",
+  "note": "6615d8ac636ff2915c23633f7472b79f3eee57e1",
+  "prior": {
+    "LiSTU": {
+      "author": "6eac0ec950779f62eb5ead1d5de1b3f492d45791",
+      "peer": "23f003376be26921d6b652244d191d429efa9eac",
+      "q": "2240e8286acba7e9960f6f4ce73421e2e5e85010",
+      "rows": "9d8db25962433b452849d8ff6ea7923b2c68ae95",
+      "table": "fca7b61d3b5876fd7e3b7f95aee7c6765ed2a157"
+    },
+    "NaSTU": {
+      "author": "d5b7be091b7711e518670fa62c3788dd9a0a946a",
+      "peer": "33785036186ff645f7973e8ed6fdae6ba0fa7843",
+      "q": "000f2cd993ddc2848e5191690e1e6be36c7c3d0c",
+      "rows": "cfdafaaad7c8b849ea5be9c7bd862cb7ef4ed01c",
+      "table": "fca7b61d3b5876fd7e3b7f95aee7c6765ed2a157"
+    },
+    "NaBFD": {
+      "author": "5a79e74971a80d4f5b24a310fd0c2b14995db0e8",
+      "peer": "5a60f09f4ddba6ff8ad9f629dfcc186c68143096",
+      "q": "4a1e22edcfccd10c93e54e7f7931cb1c2fbd0850",
+      "rows": "885e798b7b5d484ed4f5e3d48cd79c33063487e4",
+      "table": "606657eb3e5aa186e2431bdcedb6f04866d1739e"
+    }
+  }
+}

@@ -1686,3 +1686,11 @@ U−.182126898578 Ha with fixed20 proposal refit; unretuned BFD donor U−.18210
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/Na_q0_s1_none_stu | −.182126898578 Ha | −.182126898578 | Exact scalar radial trial |
+
+## Actual Na ccECP scalar one-active exact radial upper (December 27)
+
+U−.186205915030 Ha; prior nominal rounded −.18618, no σ/official record. [Independent FULL PASS](research/certified-Na-ccECP-first-second-spectral/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/Na_q0_s1_none_ccecp | −.186205915030 Ha | −.186205915030 | Exact scalar radial trial |

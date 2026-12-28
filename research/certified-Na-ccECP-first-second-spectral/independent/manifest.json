@@ -1,0 +1,19 @@
+{
+  "files": {
+    "source.json": "0f5e5d9c1ce8fb0b79c6f262798f3dc2568a385d",
+    "ccECP.dat": "47de56dd165149bedb1a3bd5a1eef1a93139b889",
+    "Na-BFD-donor.json": "5a79e74971a80d4f5b24a310fd0c2b14995db0e8",
+    "prior.csv": "255ea7e2091e4632bb1252194a7d3fee9283211a",
+    "inputs.json": "048d9a4bcf15fd0dc04e6d8eaabe1cd483d88994",
+    "rows.json": "0f7a9627ff40f31f673d0db0fa304a726d89e502",
+    "verify.js": "bee50142880444ee8586ede34f870acc5bde906e",
+    "README.md": "2276cb36b15f90952d29a8be60ff2fe70419c66e",
+    "author-manifest.json": "d42c8ba928d0744d8b8ad7a2657d40bc272fda04",
+    "independent.js": "3f659b3df419663912ad873080fc57279e3fed7d",
+    "independent-rows.json": "3c93613fec2960f76106942e9d09065dbfb13228",
+    "source-check.json": "cc3bcb36cd5d654d4886dfe492b53b9e0182160c",
+    "prior-pin-excerpt.json": "248e5dbfff5f1a41bc41b68203799afe920343d9",
+    "independent/README.md": "3603627637e09c03cf02df1f21efab75d0d3a21c"
+  },
+  "scope": "independent FULL PASS; complete rank, continuum minmax, matched controls; no refs"
+}

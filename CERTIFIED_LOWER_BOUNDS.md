@@ -8504,3 +8504,11 @@ Actual CPP-free scalar one-active Stuttgart with attractive d correction and l�
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Atom/Na_q0_s1_none_stu | -22766/125000 Ha | -22766/125000 | ATOM-NA-STU-RADIAL-SPECTRAL | ready; independently exact full scalar ECP lower |
+
+## Actual Na ccECP one-active scalar ECP spectral lower (December 27)
+
+Exact scalar one-active ccECP full radial L−.186207 U−.186205915030, width1.084970µHa. Prior exact lower−.186206271, gain .729µHa fails prereg material10µHa; retain stronger exact endpoint accompanying new spectral identification, not count gain. [Independent FULL PASS](research/certified-Na-ccECP-first-second-spectral/independent/README.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Atom/Na_q0_s1_none_ccecp | -186207/1000000 Ha | -186207/1000000 | ATOM-NA-CCECP-RADIAL-SPECTRAL | ready; independently exact full scalar ECP lower |

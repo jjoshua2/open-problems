@@ -1,0 +1,14 @@
+{
+  "scope": "author pending independent audit",
+  "files": {
+    "README.md": "af5b3301ce2acfddc13b2c9427345de7320e7292",
+    "verify.js": "c87ba94616a96f6fea9facbe1e6ff6e82b8761ed",
+    "rows.json": "2ef5868ee7c68ffab9b3d0eca05873df585dede7",
+    "summary.json": "3ce895ffba1da6d7c2dc6bfcd92f8cc27032393d",
+    "preregister.md": "0efa111a79a6a7aef9ce5e344891aa9e5b2935bb",
+    "prior-trial.json": "8e17f0e9ba348a35d2c4e26be090d4d97d98d7cb",
+    "prior-charge-peer.md": "b4208d578ecf8f8092def4e133a92a0d3f19ad57",
+    "prior-orbital-peer.md": "d4b552f58ab23c175d8b51fef4e13b1303ac5359",
+    "source.json": "2c7361465083b2f452f5d00c21baf45e96df6a99"
+  }
+}

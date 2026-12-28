@@ -1,0 +1,21 @@
+{
+  "lower12": [
+    "1357989873033",
+    "1361102776104",
+    "1373774103562",
+    "1541692302888"
+  ],
+  "upper12": "3453928251189",
+  "genericUpper12": "3867499646056",
+  "gainLower12": "183702429854",
+  "chargeRatio12": [
+    "459033355908",
+    "2701756234479"
+  ],
+  "controls": {
+    "comparisonDisjoint": false,
+    "lowerGate": true,
+    "upperGate": true,
+    "gainGate": true
+  }
+}
