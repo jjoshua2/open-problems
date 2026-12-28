@@ -1962,3 +1962,11 @@ Exact prior mixed rank2 coherent residual physical conditional phonon vectors fr
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Holstein/chain_12_O_e4_w1_g1 | −10.689383680565 t | −10.689383680565 | Exact conditional electronic Lanczos reweight, material nonwin |
+
+## Actual spinful O12 fixed sparse cubic conditional correction material nonwins (December 28)
+
+Frozen previous electronic reweight conditional oscillator state exact U−10.689383680565. Opposite-spin cubic pair residual versus matched same-spin/local ordinary direction (same33264 distinct shifted monomials each, no rank/profile sweep or new electronic weights); full coherent operator and exact Rayleigh. Independent aggregate shifted derivative cross and direct per-mode Wick, all8,492,576 cross contractions and848760 self monomial pairs per arm, full prior weighted base replay628936 onsite/4122360 hopping,58 full q chunks plus two tails, all exact bound containment and 2×2 Loewner. Opposite U−10.691143514532 gain≥.001759833966; ordinary U **−10.692076801372 t** gain≥.002693120806, stronger by≥.000933286839. Both .01 and nominal DMRG stretch NONWIN, exact positivity excludes .01 gain within either separate fixed two-dimensional span; restricted minima bracketed within2e−12, combined span not evaluated. Small strict upper retained; no full-H lower, no generic cubic basis impossibility or actual squeezing/phase/accepted record. [Independent FULL PASS](research/Holstein-O12-fixed-cubic-matched-direction-nonwins/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Holstein/chain_12_O_e4_w1_g1 | −10.692076801372 t | −10.692076801372 | Exact matched ordinary sparse cubic residual, material nonwin |
