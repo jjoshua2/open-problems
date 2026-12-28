@@ -1,0 +1,13 @@
+{
+  "author": "05b1a3ecddb93bf1cf2f724c074472a07e7beb6f",
+  "files": {
+    "INDEPENDENT.md": "b4e7e3fec118fae1a7fa46a59f5f9e71ba2689cd",
+    "alternate.js": "de22e5aa8bb445bcd02b0ad8ec01d77340a9753b",
+    "peer-rows.json": "a4c5490287009a5dcd203f0c944158a711a41484",
+    "source.json": "4c94fae40f1d263bcb73c7cf9456bcb92b19aac3"
+  },
+  "q": "75c337f6a66645c07f813d7ca45132cf4dfcb94c",
+  "authorRows": "c3b4566364dc5a5e4de060ca09d4f95f1997b5c1",
+  "authorCode": "1d56705f41a177b2351a3e1df7ca057213444438",
+  "priorPeer": "b0bdddadd2a0654422eb5441c578c557a3742281"
+}

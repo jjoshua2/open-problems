@@ -1,0 +1,12 @@
+{
+  "actual": "Atom/Mg_q0_s0_none_stu",
+  "source": "fb2d51bd43d0813b9c10323f6a5abf28a9acf169",
+  "table": "fca7b61d3b5876fd7e3b7f95aee7c6765ed2a157",
+  "prior": "b0bdddadd2a0654422eb5441c578c557a3742281",
+  "q": "75c337f6a66645c07f813d7ca45132cf4dfcb94c",
+  "priorU": "-.800697122385",
+  "nominal": "-.82068 no sigma",
+  "primary": "gain≥.004995719404 (25% gap)",
+  "matched": "screened d radial advantage≥.0002",
+  "design": "unchanged frozen s,p radial q (same 6200 mesh; p_i=floor(r_i s_i)); add one l=2 coupled scalar P2 angular component with d_i=floor(p_i*r_i/(1+r_i/5)) regular-origin/screened radial versus d_i=p_i control. Same rank3, same 6 symmetric H matrix cells and multipoles, exactly one fixed 100-step shifted power solve each with normalized angular basis, rounded coefficients; no scan or q refit. Full exact nonlocal scalar l-specific potentials, all six radial pair kernels and Legendre products; verify matched same ray enclosure, use only outward full continuum upper. Prior q not altered."
+}

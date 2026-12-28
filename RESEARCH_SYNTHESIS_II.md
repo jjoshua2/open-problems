@@ -1439,3 +1439,8 @@ Actual N3 QDot ω=.28 and literal .444445 full ground angular/spin/count proofs 
 ## Exact ground-state fidelity transfer from polaron to TFI finite lattice (December 28)
 
 [Heldout audited TFI O16 h2 vs3.5](research/certified-TFIsing-O16-h2-h35-ground-fidelity/independent/README.md): unique even A1 ground with physical prior even poles, exact full residuals and q overlap. True squared fidelity [.684200934421358,.684200934483241], width6.1883e−11; meaningful finite-state difference, absolute gates PASS. Strongest exact rational L + global gap control already remarkably tight [ .684200934398355,.684200934506244 ], so residual alternative only1.74× tighter, predeclared2× comparative NONWIN. No rounding of comparator to manufacture improvement; unlike Holstein large width reduction, benefit depends on existing energy/gap proof quality. No finite-to-TDL trend/phase or new energy spectrum.
+
+
+## Mg STU d-angular regularity hypothesis reverses matched control (December 28)
+
+[Independent full-domain audit](research/certified-Mg-STU-ground-d-angular-matched/independent/README.md): same fixed s/p shape, one l2 even component screened rp/(1+r/5) versus borrowed p, rank3 and100 steps. Exact nonlocal d, kinetic and multipole bounds. Proposed screened U−.800907767004, simpler control−.801373625806 rigorously better≥.000257385184; strict conventional gain .000676503421, material25% gate nonwin both, nominal VMC gap .019306374194. Strong matched control matters, regular-origin motivation alone not causal benefit. No general impossibility, no sweep or phase claim.

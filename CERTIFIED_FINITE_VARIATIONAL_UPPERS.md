@@ -2294,3 +2294,12 @@ Actual tV/square_36_P_13_0.1, 6×6 periodic spinless13 unshifted density, frozen
 | Instance | Physical/site upper | Storage total upper | Method |
 |---|---:|---:|---|
 | tV/square_36_P_13_0.1 | −27340540375958535/36000000000000000 t | −27.340540375958535 t | Exact fixed 4639-mask full physical Rayleigh after second Jacobi selection |
+
+
+## Actual Mg scalar Stuttgart ECP d-angular matched upper (December 28)
+
+Actual Atom/Mg_q0_s0_none_stu, core10 2e CPP-free scalar Stuttgart (not all-electron/SOC). Frozen 6201-node s/p q, one scalar l2 P2 d component, screened regular radial d=rp/(1+r/5) vs matched borrowed p shape; equal rank3, fixed100 iterations, no q/scale refit. Exact full-domain L0 even spin-singlet Rayleigh includes actual negative nonlocal d Gaussian, singular kinetic and all k0..4 Coulomb multipoles. Independently both exact frozen proposals replayed; alternate36digit signed bounds and exact inner r^k moments all20 multipoles/12 H/enclosure nested. Candidate U−.800907767004 gain .000210644619; matched conventional U−.801373625806 gain≥.000676503421 vs prior−.800697122385, strictly beats candidate by≥.000257385184. Both <25% material gate .004995719404, proposed candidate also matched reversed NONWIN. Nominal VMC−.82068 no sigma, deficit .019306374194. Alternate narrower results not separately promoted; preserve original prelocked comparison and no general d/angular or cusp impossibility, actual ground spin or lower/record claim. [Independent FULL PASS](research/certified-Mg-STU-ground-d-angular-matched/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/Mg_q0_s0_none_stu | −.801373625806 Ha | −.801373625806 | Exact rank3 fixed s/p/d singlet scalar matched Rayleigh |

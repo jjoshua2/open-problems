@@ -1,0 +1,15 @@
+{
+  "source": "fb2d51bd43d0813b9c10323f6a5abf28a9acf169",
+  "sourceMatch": true,
+  "params": {
+    "element": "Mg",
+    "Z": 12,
+    "charge": 0,
+    "N_up": 1,
+    "N_dn": 1,
+    "basis": "none",
+    "variant": "Stuttgart ECP (semi-empirical for Li, Be, Na, Mg; ab initio otherwise), core-polarization term omitted, from PySCF",
+    "core_electrons": 10
+  },
+  "ledger": "64ff32d664414463abbeb12f907c71e81ac2fcd8"
+}
