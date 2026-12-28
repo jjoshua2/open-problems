@@ -1,0 +1,9 @@
+function screen(raw){
+let pc=x=>x.toString(2).replace(/0/g,'').length,mask=r=>Array.from({length:256},(_,i)=>i).filter(x=>pc(x)===r),basis=(u,d)=>mask(u).flatMap(x=>mask(d).map(y=>x|(y<<8))),b0=basis(4,4),b1=basis(5,3),i0=new Map(b0.map((x,i)=>[x,i])),i1=new Map(b1.map((x,i)=>[x,i])),sg=(x,j)=>pc(x&((1<<j)-1))%2?-1n:1n,q=raw.map(BigInt);if(q.length!==b0.length)throw Error();
+function ladder(v,s){let base=s?b0:b1,to=s?b1:b0,map=s?i1:i0,out=to.map(()=>0n),links=0;for(let [i,x]of base.entries())for(let j=0;j<8;j++){let a=s?j+8:j,b=s?j:j+8;if(!(x>>a&1)||(x>>b&1))continue;let y=x^(1<<a),z=y|(1<<b);out[map.get(z)]+=sg(x,a)*sg(y,b)*v[i];links++}return{out,links}}
+let first=ladder(q,true),initialNorm=first.out.reduce((a,x)=>a+x*x,0n),x=q,checks=[];for(let a of [2n,6n,12n,20n]){let up=ladder(x,true),dn=ladder(up.out,false);x=x.map((v,i)=>a*v-dn.out[i]);checks.push({a:String(a),up:up.links,down:dn.links,norm:String(x.reduce((s,y)=>s+y*y,0n))})}
+let last=ladder(x,true);if(last.out.some(v=>v!==0n))throw Error('not S0');let N=0n,K=0n,D=0n,links=0;for(let [i,m]of b0.entries()){N+=x[i]**2n;D+=BigInt(pc((m&255)&(m>>8)))*x[i]**2n;for(let spin of [0,8])for(let a=spin;a<spin+8;a++)for(let b of [a-1,a+1])if(b>=spin&&b<spin+8&&(m>>a&1)&&!(m>>b&1)){let y=m^(1<<a),z=y|(1<<b);K-=x[i]*sg(m,a)*sg(y,b)*x[i0.get(z)];links++}}
+let E6=K+6n*D-8n*N,E8=K+8n*D-8n*N,T=10n**12n,ceil=(a,b)=>a>=0n?(a+b-1n)/b:a/b,thr=-10431810487520n,test=(4n*E6+N)*T<4n*N*thr;
+return JSON.parse(JSON.stringify({b0:b0.length,b1:b1.length,initialNorm,checks,lastLinks:last.links,remainingSpinNorm:0,links,N,K,D,E6,E8,upper6:String(ceil(E6*T,N)),upper8:String(ceil(E8*T,N)),secondUpper:String(ceil((4n*E6+N)*T,4n*N)),target:String(thr),test},(_,v)=>typeof v==='bigint'?String(v):v))}
+
+// screen(q.q) from prior immutable q.

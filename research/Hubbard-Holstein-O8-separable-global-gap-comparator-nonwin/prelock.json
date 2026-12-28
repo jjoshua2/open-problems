@@ -1,0 +1,5 @@
+{
+  "actual": "HubbardHolstein/chain_8_O_e8_U8_w0.25_g0.5",
+  "threshold": "U+0.005 = -10.431810487520",
+  "scope": "One fixed exact feasibility test, no parameter sweep: linear rank-preserving split oscillator reserve Hrel ≥−8+T+(8−2/(1−η))D+ηω Nrel, all 0≤η<1, compare full S=0 rank2 target. Use old immutable balanced electronic q at U8 (spin proof donor), exact polynomial projection to S0, and exact 4900 CAR Rayleigh at Ueff6, then test Rayleigh+.25 < threshold to obstruct entire separable comparison family. Matched existing scalar tilted D0 projector comparator rank multiplicities and norm-lumping rank nontransfer. If obstruction holds stop; not physical second level or impossibility of true gap, no new response."
+}
