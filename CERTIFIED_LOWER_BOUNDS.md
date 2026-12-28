@@ -8737,3 +8737,12 @@ Actual Hchain/chain_2_O_R15_none, two fixed protons R15 bohr, 1up1down full cont
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Hchain/chain_2_O_R15_none | -1000000702651/2000000000000 Ha/e | -1000000702651/1000000000000 | H2-33D-RADIAL-SHELL-PROJECTED-TEMPLE | ready; strict independently verified physical lower, 25% material NONWIN |
+
+
+## Actual P6 Holstein g1.5 full oscillator Riccati matrix-boundary Schur refinement (December 28)
+
+Actual Holstein/chain_6_P_f3_w1_g1.5, periodic six sites N3 spinless, t=ω=1,g1.5 unshifted density. Prior active full oscillator L−8.584636, independently strong finite physical U−8.584287186261. Fixed M16. Full exterior H_rr≥(r−4)I and ||B_r||²≤27(r+1)/4, E_top=U anchor and linear r−5 for every r≥40 (exact monotone proof), all23 directed backward Riccati reserves to d17=13.072254965303. Complete infinite physical form-core completion gives exterior reserve and exact P/Q Schur matrix subtraction B16†B16/d17 rather than scalar norm; signs preserved nonpositive. Independent explicit rank17 creation523260 keys then annihilation agrees direct all406980 top expanded/34200 orbit rows, 1,860,480 offdiag directed +1,220,940 diagonal terms, actual all1,492,260 physical expanded rows and125847 orbits independently exact. Old q scalar reproduces old L, new unshifted optimum q scalar floor−18.146787186262/new matrix floor−17.493387952707 severe matched NONWIN all top rows; one fixed1200 positive proposal on corrected effective matrix only. Exact positive congruence and full infinite completion yield **new physical L−8.584533931550 t total**, strict gain .000102068450, unchanged stronger physical U−8.584287186261 gives full interval [−8.584533931550,−8.584287186261] width .000246745289, 29.2615911% closure≥25% PASS. Effective-q true physical U−8.584045493801 weaker, do not replace strong U. No finite Ritz lower or 1e−12 full physical precision; GFMC−8.583±.006 separate compatible, no accepted record/phase/gap. Independent all39 chunk hashes, reserve margins, three controls and exact effective row fields matched. [Independent FULL PASS](research/certified-Holstein-P6-N3-g1p5-full-oscillator-Riccati-BdagB/independent/README.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Holstein/chain_6_P_f3_w1_g1.5 | -171690678631/20000000000 t total | -171690678631/20000000000 | HOLSTEIN-P6-F3-RICCATI-BDAGB-FULL-OSCILLATOR | ready; independently verified full oscillator lower, 29.26% closure |

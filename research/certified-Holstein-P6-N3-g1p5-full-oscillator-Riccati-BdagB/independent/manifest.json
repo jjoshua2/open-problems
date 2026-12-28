@@ -1,0 +1,12 @@
+{
+  "kind": "independent FULL PASS P6 Holstein physical Riccati/BdagB lower 29.26% closure",
+  "author": "86b6932c80ce4f78da160ee8bf8245e0129dac24",
+  "source": "331226c334a704341beebb4e10f3acb8eef4ec42",
+  "priorFinite": "9bd4d3696a624340d754df1bcc36d56fb7ed5dee",
+  "qOld": "c17f5f8a78c6ffab40b51c843a931c67e3278e4f",
+  "qFinite": "ad43ebc98c6745c172010e61cf4edb45eb831622",
+  "qLower": "a4efa60cb3478fd657e207afcd2495f5888b6c4f",
+  "code": "5359ad66ed0fce68541a3628266c6d2f5847e000",
+  "receipt": "856b210823d3fbebe913e771730ef9e4f5e41f1d",
+  "note": "f44e2e97589a4e6e20cf45178196428d2d00683b"
+}
