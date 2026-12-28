@@ -1,0 +1,24 @@
+{
+  "prior": "b5688c387c4f7c76c45dbbeb16054b4a1851e7d8",
+  "method": "9af237c2901c861b43b6952eff1470706c22703b",
+  "pre": "5525cf3d356a35bccec83457bba7301c37e5f6f4",
+  "code": "420a26c24eda5f71c6fa81d69ece09fca035f354",
+  "rows": "f832e7a6c6cc612f22700716e2b9aeba9820c999",
+  "post": "5155bb500dbf43a8baec84a62122e81a8c8e6136",
+  "source": "5bb3da5561f908807430f32ca4dbd98770eb371e",
+  "note": "867f0e305f1f0fb694120c4c71ebb4b0bdb8dfd2",
+  "q": [
+    "5b8d92f40c6a460076546845b99a8c767b2d6bb3",
+    "556ac3ac1ad325533a6b0b4df9045a00dc15baca"
+  ],
+  "fidelity": [
+    {
+      "j": 0.4,
+      "sha": "98fbc18f51cc6b117fb68f84009c5fd5f4f47413"
+    },
+    {
+      "j": 0.6,
+      "sha": "5e841daf5f3fa518ac7a6062159efea12278ea6b"
+    }
+  ]
+}

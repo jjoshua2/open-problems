@@ -1,0 +1,32 @@
+{
+  "stats": [
+    {
+      "name": "Heis",
+      "allOrientedRatio": 62.739729036871836,
+      "unorderedRatio": 31.369864518435918,
+      "orbitTransformRatio": 3.536778929882378,
+      "wallFullRatio": 22.527696793002914,
+      "wallOrbitTransformRatio": 4.2875
+    },
+    {
+      "name": "J.4",
+      "allOrientedRatio": 62.739729036871836,
+      "unorderedRatio": 31.369864518435918,
+      "orbitTransformRatio": 1.917132504048392,
+      "wallFullRatio": 26.05448717948718,
+      "wallOrbitTransformRatio": 2.2446043165467624
+    },
+    {
+      "name": "J.6",
+      "allOrientedRatio": 62.739729036871836,
+      "unorderedRatio": 31.369864518435918,
+      "orbitTransformRatio": 1.917132504048392,
+      "wallFullRatio": 24.782608695652176,
+      "wallOrbitTransformRatio": 2.2517482517482517
+    }
+  ],
+  "nominalBreakEven": 206,
+  "allOrientedValidated": 38610,
+  "allUnorderedDirect": 19305,
+  "allPriorReps": 272
+}
