@@ -1,0 +1,9 @@
+function heisHyper(){
+const g=[0,1,3,2],ig=[0,1,3,2],to=s=>g[s%4]+4*g[s>>2],from=b=>ig[b&3]+4*ig[b>>2],pc=x=>{let n=0;for(;x;x&=x-1)n++;return n},hd=(a,b)=>pc(to(a)^to(b)),nn=(a,b)=>((a%4===b%4)&&(((a>>2)-(b>>2)+4)%4%2===1))||((a>>2)===(b>>2)&&((a%4-b%4+4)%4%2===1));
+let edges=[];for(let a=0;a<16;a++)for(let b=a+1;b<16;b++){if(nn(a,b)!==(hd(a,b)===1))throw Error("Gray graph");if(nn(a,b))edges.push([a,b])}
+function perm(a){if(a.length===0)return [[]];return a.flatMap((x,i)=>perm(a.filter((_,j)=>j!==i)).map(v=>[x,...v]))}
+let maps=[],pairOrbits=Array.from({length:5},()=>new Set()),checks=0;for(let p of perm([0,1,2,3]))for(let t=0;t<16;t++){let map=Array.from({length:16},(_,s)=>{let b=to(s),u=t;for(let i=0;i<4;i++)u^=((b>>i)&1)<<p[i];return from(u)});if(new Set(map).size!==16)throw Error("not permutation");for(let a=0;a<16;a++)for(let b=0;b<16;b++){if(hd(a,b)!==hd(map[a],map[b]))throw Error("distance");checks++}for(let d=0;d<=4;d++)pairOrbits[d].add(map[0]*16+map[from((1<<d)-1)]);maps.push(map)}
+let rows=[],phase=(k,s)=>((k%4)*(s%4)+(k>>2)*(s>>2))%4,re=[1,0,-1,0],im=[0,1,0,-1];
+for(let k=0;k<16;k++){let coeff=[],w=0;for(let a=0;a<16;a++){let x=0,y=0;for(let s=0;s<16;s++){let sign=pc(a&to(s))%2?-1:1,p=phase(k,s);x+=sign*re[p];y+=sign*im[p]}if(x||y){coeff.push({a,r:pc(a),x,y});w+=x*x+y*y}}if(w!==256||new Set(coeff.map(x=>x.r)).size!==1)throw Error("Walsh");let r=coeff[0].r,lap=0;for(let [a,b]of edges){let p=phase(k,a),q=phase(k,b);lap+=(re[p]-re[q])**2+(im[p]-im[q])**2}if(lap!==32*r)throw Error("Laplacian");rows.push({k,r,coeff,w,lapNumerator:lap})}
+let d4=[];for(let k=0;k<16;k++){let set=new Set;for(let sw of [0,1])for(let sx of [-1,1])for(let sy of [-1,1]){let x=k%4,y=k>>2;if(sw)[x,y]=[y,x];set.add((sx*x+4)%4+4*((sy*y+4)%4))}d4.push([...set].sort((a,b)=>a-b))}
+return {edges,maps,pairSizes:pairOrbits.map(x=>x.size),checks,rows,d4}}

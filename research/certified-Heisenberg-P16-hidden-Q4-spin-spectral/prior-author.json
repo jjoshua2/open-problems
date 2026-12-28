@@ -1,0 +1,12 @@
+{
+  "README.md": "5cb2ded24bb048f446509d483d5496446ee035a6",
+  "preregister.md": "38290104368007e38862549734ef32dc90ed0fc3",
+  "repair-preregister.md": "3edc472aa1b31c43dd592f4acffc62234d4217f6",
+  "verify.js": "3042f09a489dee2ce464172ccd53e9515629c6b9",
+  "original.json": "bbb50103475b20e490a575e72dadc031a9d7d450",
+  "fallback.json": "1c1335d88a7d05622b514c068dd55ad4ab47b3e5",
+  "repair.json": "1a34f3d6786602f8e4e543c75bb824e560cdee47",
+  "prior/manifest.json": "36ab3dfbae8ee8ed85d2ba6d1709ba69e5fdd44e",
+  "source.json": "52e3c122b6fdb41246c9b3ac104805b7b53b9f3c",
+  "prior/weighted-method.js": "48215814eef2d8a28954fce950d0af779f9815b6"
+}

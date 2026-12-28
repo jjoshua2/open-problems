@@ -605,3 +605,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Doublon count recursion sharpens rare-event tails without improving the mean
 
 [Independent FULL PASS](research/certified-HubbardHolstein-O32-strong-doublon-ramp/independent/README.md): exact offdiagonal count-block norm and spectral floor give recursive low-count event bounds under full oscillator. Strong prior mean anchor independently restored, markedly stronger k≤3 odds than direct bound but generic recursion and absolute targets nonwins. Tail-derived means and local tilt floors weaker. Useful targeted charge distribution information, not automatic ground phase or mean improvement.
+
+## Hidden graph symmetry transfers from fermion excitation ranks to full spin-response spectra
+
+[Independent FULL PASS](research/certified-Heisenberg-P16-hidden-Q4-spin-spectral/independent/README.md): Q4 graph gives Hamming-distance covariance of spectral spin kernels in unique singlet, so Fourier momenta belonging to same Walsh weight have identical entire spin-density measures, not just selected eigenvalue coincidence. Exact LP uses f-sum and Marshall signs to improve structure-factor bounds. Nonzero active energy implies ≥18 full eigenvectors across six momenta; dark states and entire momentum spectra not constrained. This is distinct-model analytic transfer and complements direct residual overlap proof.
