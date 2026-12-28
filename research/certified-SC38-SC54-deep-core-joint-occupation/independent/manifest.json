@@ -1,0 +1,18 @@
+{
+  "status": "independent FULL PASS; clerical count cap correction 30 not 16",
+  "author": "2f1ad9f5fd38745b8bcf0c88cef25361086668c2",
+  "files": {
+    "checker": "2d630f45bf200d4b52740ff1ba8c3305b568c591",
+    "rows": "51a3c1f4d563320635c64093b9f5ce382e42f37b",
+    "sources": "e672c2118e1a8ec15d29262b589d9394c447cffb",
+    "liveAnchors": "26a3da5b80982fce7c4ce46406d4049272da4cf8",
+    "readme": "a149d882ccf48eca0f2c834756efea1c4937c847"
+  },
+  "prior": {
+    "scalarPeer": "adb48cdbba7bd467d4351cefed551cc313373818",
+    "LWPeer": "cf99c9f501f8d1634229452c3a908639ef7de058",
+    "meanPeer": "c5eb41334bd66386f952dba40752dfe8f438fbc5",
+    "lower": "456d324791200e3b6cb0d547c74ae37755c42dc8",
+    "upper": "2173360f1015bfaca91ca17ab1c00367fd412387"
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "N": 38,
+    "d": "0.5",
+    "path": "data/HEG3D/sc_38_P_19_19_0.5.json",
+    "sha": "958e0778fb46340b4f68eed79a87c615bcf3fb39"
+  },
+  {
+    "N": 38,
+    "d": "1",
+    "path": "data/HEG3D/sc_38_P_19_19_1.json",
+    "sha": "a6e9cecaba72dc5afa084c44b4df46f2a1e1a11e"
+  },
+  {
+    "N": 38,
+    "d": "2",
+    "path": "data/HEG3D/sc_38_P_19_19_2.json",
+    "sha": "33e12f5e1a4764732a2f37246bb1ec2c089e02ff"
+  },
+  {
+    "N": 54,
+    "d": "0.5",
+    "path": "data/HEG3D/sc_54_P_27_27_0.5.json",
+    "sha": "cb30c75bcb38f5a0353596738b0e998b9c04738a"
+  },
+  {
+    "N": 54,
+    "d": "1",
+    "path": "data/HEG3D/sc_54_P_27_27_1.json",
+    "sha": "43bea6682384b769de8256c0a2d05d6f93fb3bda"
+  },
+  {
+    "N": 54,
+    "d": "2",
+    "path": "data/HEG3D/sc_54_P_27_27_2.json",
+    "sha": "da39069267431ea6f9abeef229d2b5f685d7f64f"
+  }
+]
