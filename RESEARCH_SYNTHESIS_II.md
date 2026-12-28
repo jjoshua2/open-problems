@@ -953,3 +953,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Rotational nonlocal fsum correction and kinetic tilt for two-active response lower
 
 [Mg ccECP independent PASS](research/certified-Mg-ccECP-two-active-static-dipole/independent/README.md): retain actual angular-projector commutator terms, isotropic Robertson and donor-positive tilted kinetic bounds. Both static lower gates pass with cap75% stronger than crude absolute angular sum; broad upper prevents spin/charge ordering. Full unbounded radial form, no bare TRK or refit.
+
+## Fixed two-vector continuum minmax transfers second radial-level identity across ECPs
+
+[Na Stuttgart/BFD independent heldout PASS](research/certified-Na-STU-BFD-second-radial-S-heldout/independent/README.md): fixed ccECP protocol, no cap growth, both second radial S width1–2µHa and complete channel ranks. Named second-gap ordering differs from absolute excited eigenvalue ordering; forbidden electric S→S separation not optical intensity. No new ground bounds or general all-electron spectroscopy.
