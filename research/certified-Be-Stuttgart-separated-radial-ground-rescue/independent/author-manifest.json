@@ -1,0 +1,16 @@
+{
+  "prereg": "2561d7ad8b81fc5101683716a6db3bf1dc8e418d",
+  "files": {
+    "README.md": "9e626394d16f2134f05795edacb796e79c435c2a",
+    "verify.js": "022cbda3317b1a907fa4e2bed25417f617122cf2",
+    "rows.json": "7f9a2c0be0e7d3c7312ab7a5df123f7ce6db9f2e",
+    "summary.json": "48247317de94380354eb25c6a8d3daa3c7db7787",
+    "best-profiles.json": "d2e7960b0304dbfac44b7050deec02456ae19717"
+  },
+  "priorAuthor": "e46ef78b24e5fbccd569ec556ea4368cb84e4321",
+  "priorPeer": "af90a4f11e01e8728a739dfd495f9de41696971c",
+  "priorRows": "e19f12bd47490e2f74be0a5a63420b261967f796",
+  "q": "fd052073a88a0728294ba5cc2f08f793fda1fe55",
+  "source": "a7c5b919c43dc70e67a0d977cd825f6ff11e1832",
+  "table": "fca7b61d3b5876fd7e3b7f95aee7c6765ed2a157"
+}

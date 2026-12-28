@@ -1,0 +1,18 @@
+{
+  "actual": "Atom/Be_q0_s0_none_stu",
+  "priorAuthor": "e46ef78b24e5fbccd569ec556ea4368cb84e4321",
+  "priorPeer": "af90a4f11e01e8728a739dfd495f9de41696971c",
+  "q": "fd052073a88a0728294ba5cc2f08f793fda1fe55",
+  "priorU": "-.982144051072",
+  "priorPole": "-.987738",
+  "priorL": "-1.129596",
+  "nominal": "-1.01095",
+  "primary": "U<=-.992738 ensures unique singlet and >=.005 gap using existing pole",
+  "secondary": "U endpoint gain>=.005",
+  "nominalGate": "deficit<=.012212",
+  "matched": "same 25 candidates per arm: common scaling lambda= (48..72)/60, separate s/p lambda each in {48,54,60,66,72}/60, compare best exact upper and report material >=.001 difference",
+  "scale": "q_lambda evaluated at lambda*r by exact linear interpolation of original frozen q; p_lambda similarly from original p=floor(r*q), outside support=0, endpoint at40 forced zero; use floor interpolant to integer",
+  "mix": "negative eta proposed via minimum eigenvalue of exact directed upper 2x2 surrogate, round to denominator1e6; no retune after endpoint. All exact 50 rows; original eta−.376702 and optimized lambda=1 controls",
+  "cap": "fixed 6201-node grid R40, exact existing pole; no new t, no optimizer iteration, no claim true Rayleigh gain",
+  "scope": "if fails preserve nonwin and only actual upper improvement, no ground spin inference unless strict pole separation"
+}

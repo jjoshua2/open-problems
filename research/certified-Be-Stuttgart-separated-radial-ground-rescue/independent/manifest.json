@@ -1,0 +1,18 @@
+{
+  "files": {
+    "author-manifest.json": "be6c429b8816a640f65bb5064385fc3f30db00a0",
+    "author-rows.json": "7f9a2c0be0e7d3c7312ab7a5df123f7ce6db9f2e",
+    "winner-profiles.json": "d2e7960b0304dbfac44b7050deec02456ae19717",
+    "prereg.json": "2561d7ad8b81fc5101683716a6db3bf1dc8e418d",
+    "prior-rows.json": "e19f12bd47490e2f74be0a5a63420b261967f796",
+    "prior-peer.json": "af90a4f11e01e8728a739dfd495f9de41696971c",
+    "q.json": "fd052073a88a0728294ba5cc2f08f793fda1fe55",
+    "source.json": "a7c5b919c43dc70e67a0d977cd825f6ff11e1832",
+    "stuttgart_dz.dat": "fca7b61d3b5876fd7e3b7f95aee7c6765ed2a157",
+    "peer-rows.json": "b4cb892b90d323bd006a7e911cccda413d3f5612",
+    "peer.js": "389e919c24ca1df00ceeb78a24d4c68d46f6d66c",
+    "README.md": "4f421e8296977b7dadc944f02ff2e5882ceac026"
+  },
+  "author": "be6c429b8816a640f65bb5064385fc3f30db00a0",
+  "status": "independent FULL PASS"
+}

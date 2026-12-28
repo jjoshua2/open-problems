@@ -1,0 +1,30 @@
+{
+  "author": "e46ef78b24e5fbccd569ec556ea4368cb84e4321",
+  "files": {
+    "README.md": "c85ac58b2b11b146a25f779456ff30f3d68d5f42",
+    "peer.js": "68a10987ff3fa45b1d330d4e46abadd5038f7013",
+    "radial.json": "4fcbd0cb968aa01d4b14c3a87a4336f486632fbb",
+    "upper.json": "2dcd825bff3dabb701655f3b4d3df40ff489ddb8",
+    "sources.json": "6946234dfe4beab0eb1ed57d3902e353811dba49",
+    "endpoints.json": "da43bce1e536fe949872e56aa28e921a6907d62d"
+  },
+  "anchors": {
+    "files": {
+      "verify.js": "8d767fa13b904739194cda8d6f5cb7a8c0d6e07f",
+      "rows.json": "e19f12bd47490e2f74be0a5a63420b261967f796",
+      "README.md": "fb9fa243e4ee9d1ea6c097fe2e308670df778386",
+      "q-fine.json": "fd052073a88a0728294ba5cc2f08f793fda1fe55",
+      "stuttgart_dz.dat": "fca7b61d3b5876fd7e3b7f95aee7c6765ed2a157",
+      "official-source.json": "a7c5b919c43dc70e67a0d977cd825f6ff11e1832"
+    },
+    "prior": {
+      "BeDonor": "acb6dd9a91eaf1994aec68ea7d2d9771ae740769",
+      "BePeer": "38ecc8523917376334fd3b542e7643686a9b429a",
+      "MgDonor": "890ba0b6cebf33349132b4d9c37c75a34a0d13c7",
+      "MgChecker": "71bd808e327f391053f1b71e5047a37304cc555a",
+      "lower": "d7ccc1137336e36a72d1254921253038ea892868",
+      "upper": "e5d452ea03929ea70fc00099e3884265437c73ed"
+    },
+    "supersedes": "a7a03c070a14d1d4e89493e577bc78114dbca60a"
+  }
+}

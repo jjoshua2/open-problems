@@ -757,3 +757,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Free-resolvent weighting transfers a response rescue to actual moderate-density continuum
 
 [SC14 independent PASS](research/certified-SC14-finite-heldout-free-resolvent-response/independent/README.md): fixed one-shot weighting by free kinetic denominators strengthens .3 and rescues selected .4 channels; .4 axis charge and .5/.6 controls fail. A parameter-free structure-informed trial, not replacing exact physical operator or verifier, no general superiority claim.
+
+## Matched separated length scales cross an existing spectral identity threshold
+
+[Be Stuttgart independent PASS](research/certified-Be-Stuttgart-separated-radial-ground-rescue/independent/README.md): after radial reserve ground lower and uniqueness pole were exact but insufficient, separately scaling s/p radial donors with equal 25-candidate budget beats common scaling by .011608745883 and moves U below the unchanged rank-one pole by .006246351154. Thus a qualitative unique singlet result follows from improving only the upper, with no lower retuning. Nominal accuracy remains unresolved; preserve boundary/no cap extension and endpoint difference semantics.

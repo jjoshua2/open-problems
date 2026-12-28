@@ -1662,3 +1662,11 @@ U−.196325643323 Ha; overlap optical witness and full radial source exact, no n
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/Li_q0_s1_none_bfd | −.196325643323 Ha | −.196325643323 | Exact one-active radial |
+
+## Actual Be Stuttgart matched separate radial scale upper (December 27)
+
+U−.993984351154 Ha, improves previous exact upper by .011840300082 (endpoint difference); separate vs common .011608745883. Nominal goal miss. [Independent FULL PASS](research/certified-Be-Stuttgart-separated-radial-ground-rescue/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/Be_q0_s0_none_stu | −.993984351154 Ha | −.993984351154 | Fixed donor separate radial scaling |
