@@ -1890,3 +1890,11 @@ Actual open51 f25 ω=t1 g1.5, prior exact nonlocal conditional coherent Slater U
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Holstein/chain_51_O_f25_w1_g1.5 | −69.218514028049 t | −69.218514028049 | Exact fixed local conditional displaced quadratic phonon pair |
+
+## Actual QDot2D N4 ω=.28 six-pair aligned area ECG rank80 (December 28)
+
+Actual fixed3↑1↓, prior correlated32 U3.790348189942261. Structured pair-aligned and ordinary generic pools each400 accepted, immutable nested ranks56/80. All six physical pair directions and exact S3 orbit group; same/opposite selected matrix tag counts12/36 (not occupancy). Independent alternate S3 closure36, full BigInt LCG all800 proposals and96 nested support, direct-gradient bilinear+Schwinger rank1 covariance with125-digit Machin π, all6480 unique matrix cells,24 N/H/C/E rows and12 directed endpoints. Structured80 U **3.719662244152792 Ha**, gain≥.070685945789468, generic80 U3.723988846229673, matched gain≥.004326602076880; both .02/.002 material gates PASS, rank56 also passes. Closed 93.44% previous gap to printed projected FN-DMC upper2σ; still misses DMC upper2σ by .004962244152792, VMC upper2σ by .000062244152792 and projected CCSD center by .000162244152792. Exact variational upper, primary nominal accuracy NONWIN, pure fixed Mz1 L0 pseudoscalar trial does not identify actual ground spin/angular state. No full-space lower or official accepted record. [Independent FULL PASS](research/certified-QDot2D-N4-w028-pair-aligned-area-ECG-80/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| QDot2D/harmonic_4_O_3_1_w0.28 | 3.719662244152792 effective Ha | 3.719662244152792 | Exact full-continuum pair-aligned area ECG rank80 |
