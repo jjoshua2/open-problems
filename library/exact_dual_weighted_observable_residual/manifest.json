@@ -1,0 +1,16 @@
+{
+  "scope": "dual-weighted observable error refinement; fixed coarse-q test, holdout PASS calibration absolute NONWIN, independent pending",
+  "prereg": "3c2417536950fc4a055f0355aeb0350ef7070cec",
+  "note": "55bcee9e2227038adf5f62d58a8fbcc54c9f107d",
+  "src": "ddcae9eb8a98c302cf8da8fba5ef9297eb839949",
+  "code": "94d3881315cd959610c781362bfe771a7ea936b2",
+  "rows": "723dd657af8ef519c00609f9ad0d0fde28417eea",
+  "syn": "e3af84604c8bf42d45ed4499feb16656ab95df6c",
+  "inputs": {
+    "J1J2": "383d597dc0728bb57f38764baf83c850144b72cf",
+    "J1J2peer": "9b2571330eb9ac061c4401305efb3447077ff5fa",
+    "HubbardSpectrum": "100c07fcc32650faf4c2c8c9c727f23c79794692",
+    "HubbardQ": "37ea104986c1288a0931a4e6594d1539e854e8c4",
+    "HubbardPeer": "b953f1db2f1adf7aba7f482c72efc156b96a5e3a"
+  }
+}
