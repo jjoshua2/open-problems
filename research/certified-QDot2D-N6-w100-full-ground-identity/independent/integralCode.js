@@ -1,0 +1,8 @@
+const gcd=(a,b)=>{a=a<0n?-a:a;while(b){[a,b]=[b,a%b]}return a},Q=(a,b=1n)=>{a=BigInt(a);b=BigInt(b);let g=gcd(a,b);return[a/g,b/g]},add=(a,b)=>Q(a[0]*b[1]+b[0]*a[1],a[1]*b[1]),mul=(a,b)=>Q(a[0]*b[0],a[1]*b[1]),fact=n=>{let z=1n;for(let i=2;i<=n;i++)z*=BigInt(i);return z},df=n=>{let z=1n;for(let i=n;i>0;i-=2)z*=BigInt(i);return z},bin=(n,k)=>fact(n)/(fact(k)*fact(n-k)),orb=[];
+for(let n=0;n<=3;n++)for(let x=0;x<=n;x++)orb.push({x,y:n-x,n,N:String(2n**BigInt(n)*fact(x)*fact(n-x))});
+const pairs=[];for(let i=0;i<10;i++)for(let j=i;j<10;j++)pairs.push([i,j]);let ids=Array.from({length:10},()=>Array(10));pairs.forEach(([i,j],a)=>ids[i][j]=ids[j][i]=a);
+function form(a,b){let p=[];for(let j=0;j<=Math.min(a,b);j++)p.push([a+b-2*j,2n**BigInt(j)*fact(j)*bin(a,j)*bin(b,j)]);return p}
+function prod(a,b){let p=new Map;for(let [i,v]of a)for(let [j,w]of b){let k=i+j;if(k%2)continue;let phase=((k/2+j)%2)?-1n:1n;p.set(k,(p.get(k)||0n)+phase*v*w)}return [...p]}
+function moment(a,b){let p=a/2,q=b/2;return Q(df(a+b-1)*df(a-1)*df(b-1),2n**BigInt(p+q)*fact(p+q))}
+let I=Array.from({length:55},()=>Array(55));for(let i=0;i<55;i++)for(let j=i;j<55;j++){let [a,c]=pairs[i],[b,d]=pairs[j],x=prod(form(orb[a].x,orb[c].x),form(orb[b].x,orb[d].x)),y=prod(form(orb[a].y,orb[c].y),form(orb[b].y,orb[d].y)),z=Q(0);for(let [p,v]of x)for(let [q,w]of y)z=add(z,mul(Q(v*w),moment(p,q)));if(1024n%z[1])throw Error("den");I[i][j]=I[j][i]=String(z[0]*1024n/z[1]);}
+return {orb,ids,D:"1024",integrals:I};

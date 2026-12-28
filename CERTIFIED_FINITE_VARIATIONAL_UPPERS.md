@@ -1513,3 +1513,19 @@ Actual all-electron Molecule/HHe-R1.4632_q1_s0_none. Prior exact U−2.973516968
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Molecule/HHe-R1.4632_q1_s0_none | −2.977623547221 Ha | −2.977623547221 | Exact projected structured-width correlated Gaussian rank108 |
+
+## Actual six-electron QDot2D ω100 continuum upper from closed-shell CI (December 27)
+
+Actual QDot2D/harmonic_6_O_3_3_w100. Exact harmonic singles+doubles610 states vs118 matched and simple seed, no cap growth. Independent Fourier Hermite form-factor Coulomb all1540 unique and55×55 D1024 array, complete determinants and literal CAR38614 terms, Hermitian matrix12058 lower-triangle entries exact match, alternate directed π/sqrt all three N/H0/V intervals. Exact U1119.978664725566 Ha, gains≥2.219463662695 vs simple and1.374545260650 vs matched118, both secondary pass. Printed projected CCSD1119.79 stronger .188664725566; .1 nominal target nonwin by .088664725566. No true equality or projected variational record. Full ground physical-state identity separately established. [Independent FULL PASS](research/certified-QDot2D-N6-w100-full-ground-identity/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| QDot2D/harmonic_6_O_3_3_w100 | 1119.978664725566 Ha | 1119.978664725566 | Exact closed-shell oscillator CI |
+
+## P30 g1.14891 matched derivative versus raw coherent extensions (December 27)
+
+Actual Holstein/chain_30_P_f1_w0.5_g1.14891; prior exact U−3.145207885185. Fixed top8 profiles each ×6 uniform-zero derivative directions vs matched nearby raw shifts,200 proposed directions both,198/194 accepted (not identical effective rank), no cap growth. Alternate direct oscillator action independent of product-rule derivation, all103104 pairs incl prior and309312 translated kernels,206208 symmetry checks,443 independent exp bounds. Derivative U−3.146715656647 gain≥.001507771461, raw U−3.146940181179 gain≥.001732295993, raw better≥.000224524531. Both primary .003 gain/.001 nominal ED distance and secondary derivative-over-raw .001 nonwin, raw numerical ED deficit .004854174386 (ED−3.151794355565601) and printed MLP deficit .003887328821. Small exact upper improvements retained, no basis-class optimum or nominal record. [Independent FULL PASS](research/certified-Holstein-P30-derivative-raw-matched/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Holstein/chain_30_P_f1_w0.5_g1.14891 | −3.146940181179 t | −3.146940181179 | Conditional nearby coherent shift trial |

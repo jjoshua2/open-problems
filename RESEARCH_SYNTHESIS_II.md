@@ -517,3 +517,11 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## TFI parity method heldout includes near-degenerate h1 case
 
 [Independent FULL PASS](research/certified-TFIsing-O16-h1-h3-full-first-parity/independent/README.md) full even complement and unique odd PF A1 proves first identity in h1 and h3, including strict positive h1 tunneling gap ~7.75784e−5 J, not exact degeneracy. Four fields h1/2/3/3.5 now exact finite first labels; no continuous phase or TDL inference, even-only complement not global next pole. Strongest prior energy anchors retained.
+
+## Six-electron strong confinement: rank-one full-N shell reserve resolves physical state
+
+[Independent FULL PASS](research/certified-QDot2D-N6-w100-full-ground-identity/independent/README.md): complete oscillator closed-shell unique direction and repulsive comparison give full complement pole. Actual CI U below it proves unique S0/L0/COM ground and global first gap≥50.9583 Ha. Distinguish full-N argument from only fixed-Mz sector; although precise upper misses nominal target, physical proof strongly passes.
+
+## Weak-coupling P30 derivative expansion controlled nonwin
+
+[Independent FULL PASS](research/certified-Holstein-P30-derivative-raw-matched/independent/README.md): analytic displaced one-phonon derivatives improve small amount, raw nearby coherent shifts better at same proposed budget by .000224525 (accepted ranks198 vs194). Both .003 material and .001 accuracy gate nonwins, preserve better raw exact upper. Not general derivative impossibility; prior coarse expansion and nofit coefficient nonwins suggest missing finer delocalized correlations rather than simple cap growth.

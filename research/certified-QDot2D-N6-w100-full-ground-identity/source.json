@@ -1,0 +1,48 @@
+{
+  "model": "QDot2D",
+  "lattice": "harmonic",
+  "n_sites": 6,
+  "boundary": "O",
+  "params": {
+    "omega": 100,
+    "N_up": 3,
+    "N_dn": 3
+  },
+  "instance_id": "QDot2D/harmonic_6_O_3_3_w100",
+  "rows": [
+    {
+      "energy": 1119.79,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 6,
+      "einf": null,
+      "v_score": null,
+      "method": "CCSD",
+      "ansatz": null,
+      "method_detail": "harmonic-oscillator basis, R = 5 major shells",
+      "method_as_published": "CCSD, harmonic-oscillator basis, R = 5 major shells",
+      "family": "FCIQMC / CC",
+      "bound_type": "projected",
+      "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+      "reference": "Waltersson, Wesslén & Lindroth, Performance of the coupled-cluster singles and doubles method applied to two-dimensional quantum dots, Phys. Rev. B 87, 035112 (2013), doi:10.1103/PhysRevB.87.035112, arXiv:1004.4081",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-11-29",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-29",
+        "method": "arXiv:1004.4081: the publisher PDF's text layer (Phys. Rev. B 87, 035112; not committed), line 346; single reading (2026-11-29), checked against an independent reader's list",
+        "reported_as": "11.197 9",
+        "note": "Table II, N = 6, |00>, ħω = 1185.720 meV, column CCSD; printed 11.197 9 in units of ħω, times ħω/11.857 20 meV = 100; no error bar printed; journal version read 2026-11-29 (publisher PDF); the arXiv text (an earlier version with other tables) is not used | Eqs. (20), (25): N electrons in a strictly 2D harmonic trap u_c = m* ω^2 r^2/2 with 1/r Coulomb repulsion, no field, GaAs (m* = 0.067 m_e, ε_r = 12.4, '1 a.u.* ≈ 11.857 meV'); ħω printed in meV, filed at ω = ħω/11.857 20 meV to the printed digits (at most 6; ruled 2026-11-29); Tables I and II in units of ħω (scale = 1/ω), Tables III and IV in a.u.*.",
+        "secondary_of": null
+      },
+      "normalised": {
+        "factor": 0.01,
+        "source_couplings": {
+          "omega": 100,
+          "energy_unit": "ħω"
+        },
+        "note": "the source's Hamiltonian is 0.01 times the instance's; its printed energy (reported_as) is divided by 0.01"
+      }
+    }
+  ]
+}

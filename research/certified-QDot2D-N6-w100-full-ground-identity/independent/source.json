@@ -1,0 +1,1 @@
+[{"ref":"8f93cdc52874c5da118c520485f6ce9b5d2eda16","sha":"0fbd021258afdc873e9f9d4df87c49328f60b9d6","params":{"omega":100,"N_up":3,"N_dn":3},"rows":[["CCSD",1119.79,null]]},{"ref":"main","sha":"0fbd021258afdc873e9f9d4df87c49328f60b9d6","params":{"omega":100,"N_up":3,"N_dn":3},"rows":[["CCSD",1119.79,null]]}]
