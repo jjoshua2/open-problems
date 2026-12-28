@@ -1,0 +1,19 @@
+{
+  "scope": "author exact; peer pending; finite high-axial comparison and asymptotic coefficient",
+  "files": {
+    "README.md": "d1bac670e5281ab0f5b8509520dcf8e69ab031c0",
+    "verify.js": "6588ae00dd87c51631a988ee363e0990ecf0a23e",
+    "rows.json": "5d6be9470fa47cd49ff5074828c19b9e62e2a977",
+    "summary.json": "d6529b3548a2ea9a47fc85185701c0e2989b9f15",
+    "preregister.md": "35e2e0aa5d9658b36313d9411aedf77bb8e2b4bd",
+    "screened-lock.md": "3200f1c68f465041d7dcf6b8649ffe2aa92920de",
+    "source-reads.json": "652bb663692d5b1340e9041faa627af3b80b0875",
+    "HeH-prior-ion-rows.json": "52004648bd2a0e226f6a002fbc351ae7cc8bd0d0",
+    "H2-short-prior-ion-rows.json": "4ca99ca75d5c27f41483caed98bc70f8713304be",
+    "H2-stretched-prior-ion-rows.json": "0cbc3c0cdaae177caa6f25c81ebd833a4792db54",
+    "HeH-prior-peer": "55aa378e29ba4627f889a4e732fb4d636cc6b538",
+    "H2-short-prior-peer": "5d4e17995d0034631f0522d0a1a7c02232f410e6",
+    "H2-stretched-prior-peer": "4485e8de665858d2fffeec8970d8d07df71564a9",
+    "prior-Rydberg-author": "3d6f0e79a3e6d206e50ad1278433eef73238b001"
+  }
+}
