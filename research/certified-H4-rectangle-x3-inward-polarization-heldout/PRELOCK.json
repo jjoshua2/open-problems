@@ -1,0 +1,14 @@
+{
+  "actual": "Molecule/H4-g4d1d07_q0_s0_none",
+  "geometry": "rectangle x=3,y=2.4 bohr",
+  "source": "8db9951b7c80480965467fbb7b4dec67731aafd5",
+  "pinnedIndex": "e30578a9076e7a1e76a90d451265f175d2051be4",
+  "liveUpperLedger": "0798446adb485aa31bbca2cca7fef4cf6bafb416",
+  "priorU": "-2.076436917581",
+  "nominalVMC": "-2.15327±.00001",
+  "primary": "gain≥.019208270605 (25% nominal central deficit)",
+  "stretch": "U≤−2.15325",
+  "matched": "shifted advantage≥.001",
+  "donor": "7bf9f5cc26090e83230cc133f0b871c5e3f69fe5, seed 70ed87224f91c81e1111800261a0305f6fff9fb2 from x2.188; same coefficients seed only, transfer unchanged radial design, not old x3 parity span embedding",
+  "proposal": "fixed 12 orbitals/1116 total-even parity determinants each arm, same α=.5 four inward site-to-center 1/4 shift vs fixed unshifted, same inherited .125 diffuse plus 3 primitive contracted base, exactly500 matrix power iterations and integer q; no tuning or scan; full analytic all-electron Coulomb, no ECP, physical fixed2+2 not assumed spin eigenstate; no accepted record"
+}

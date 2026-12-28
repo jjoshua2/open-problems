@@ -1,0 +1,97 @@
+{
+  "official": [
+    {
+      "sha": "8db9951b7c80480965467fbb7b4dec67731aafd5",
+      "meta": {
+        "formula": "H4",
+        "name": "rectangular H4, r_x = 3.0, r_y = 2.4 bohr",
+        "charge": 0,
+        "N_up": 2,
+        "N_dn": 2,
+        "basis": "none",
+        "geometry": [
+          {
+            "el": "H",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              0,
+              2.4,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              3,
+              2.4,
+              0
+            ]
+          }
+        ],
+        "geometry_source": "arXiv:2605.17083 Fig. 3 and Table I: rectangle of four protons, sides r_x = 3.0 and r_y = 2.4 bohr (the configurations of Genovese, Meninno and Sorella, J. Chem. Phys. 150, 084102 (2019))"
+      }
+    },
+    {
+      "sha": "8db9951b7c80480965467fbb7b4dec67731aafd5",
+      "meta": {
+        "formula": "H4",
+        "name": "rectangular H4, r_x = 3.0, r_y = 2.4 bohr",
+        "charge": 0,
+        "N_up": 2,
+        "N_dn": 2,
+        "basis": "none",
+        "geometry": [
+          {
+            "el": "H",
+            "r": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              0,
+              2.4,
+              0
+            ]
+          },
+          {
+            "el": "H",
+            "r": [
+              3,
+              2.4,
+              0
+            ]
+          }
+        ],
+        "geometry_source": "arXiv:2605.17083 Fig. 3 and Table I: rectangle of four protons, sides r_x = 3.0 and r_y = 2.4 bohr (the configurations of Genovese, Meninno and Sorella, J. Chem. Phys. 150, 084102 (2019))"
+      }
+    }
+  ],
+  "live": "0798446adb485aa31bbca2cca7fef4cf6bafb416"
+}

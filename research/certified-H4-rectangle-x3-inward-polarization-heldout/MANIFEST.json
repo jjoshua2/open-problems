@@ -1,0 +1,13 @@
+{
+  "status": "author exact heldout primary and matched PASS, stretch NONWIN; independent peer pending",
+  "pre": "5aa0f455384b8f1f53852b587cf78b9a53330358",
+  "source": "8db9951b7c80480965467fbb7b4dec67731aafd5",
+  "index": "e30578a9076e7a1e76a90d451265f175d2051be4",
+  "liveLedger": "0798446adb485aa31bbca2cca7fef4cf6bafb416",
+  "priorWitness": "5e8685218fbb5d4d8641c6fb95e5fa0a60540b91",
+  "donorCode": "7bf9f5cc26090e83230cc133f0b871c5e3f69fe5",
+  "oldWitness": "70ed87224f91c81e1111800261a0305f6fff9fb2",
+  "README": "b3d6950df2a62466e5d74781e5800f8265c663a9",
+  "code": "97b1350a645ee15cb53607c74177676ba660716e",
+  "rows": "337f2ac7199e19e6b139a7cde2f3512d648d081f"
+}

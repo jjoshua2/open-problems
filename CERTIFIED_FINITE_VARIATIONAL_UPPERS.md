@@ -2276,3 +2276,12 @@ Same actual periodic-twist AP4 spinless N2 g1.5 full oscillator M18, exact new e
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Holstein/chain_4_A_f2_w1_g1.5 | −5.825950150819 t | −5.825950150819 | Exact unshifted full physical Rayleigh of fixed M18 positive effective q |
+
+
+## Actual H4 rectangle x3×2.4 inward polarization heldout (December 28)
+
+Actual Molecule/H4-g4d1d07_q0_s0_none, four protons (0,0,0),(3,0,0),(0,2.4,0),(3,2.4,0) bohr, full all-electron fixed2+2 total Ha incl nuclear repulsion. Frozen 12-orbital/20-primitive dictionary, one prelocked quarter inward α=.5 added primitive vs matched unshifted, same 1116 even wedges/donor seed/500 proposal iterations; old span not assumed embedded. Independent 85-digit reciprocal exp/direct Boys, 210/22155 integrals each, alternate unordered signed pair substitutions, positive norms and exact q. Shifted U−2.111670603925 vs prior−2.076436917581, gain≥.035233686344 Ha (45.8574421% nominal deficit closure,25% PASS). Unshifted U−2.103728065344, gain .027291147763 (35.5200480% PASS); matched strict shifted advantage≥.007942538580 Ha≥.001 PASS. Nominal VMC−2.15327±.00001 retains .041599396075 Ha gap, +2σ stretch NONWIN. No restricted minimum, spin/phase, new L, or accepted record; equal structural, not measured time budget. [Independent FULL PASS](research/certified-H4-rectangle-x3-inward-polarization-heldout/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Molecule/H4-g4d1d07_q0_s0_none | −2.111670603925 Ha | −2.111670603925 | Exact full continuum 1116-wedge fixed-q Rayleigh |

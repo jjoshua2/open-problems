@@ -1,0 +1,14 @@
+{
+  "author": "cfd2ca5d59748ff216661637c1b81795484963ba",
+  "files": {
+    "INDEPENDENT.md": "bd2805c638ad056065293108e653294bac96a427",
+    "alternate.js": "b264f124aa47aac8300cbe90a19a18d95694dc0f",
+    "peer-rows.json": "186a08d122f1641e8a4c538fcf2b9b62c5fbed12",
+    "source.json": "147badaee7ef06b9084c19c8afb713b4710f05c0"
+  },
+  "authorRows": "337f2ac7199e19e6b139a7cde2f3512d648d081f",
+  "old": "70ed87224f91c81e1111800261a0305f6fff9fb2",
+  "source": "8db9951b7c80480965467fbb7b4dec67731aafd5",
+  "priorAudit": "8f47fe90ca557fc5a41079f90fbc118ef89361fd",
+  "ledger": "0798446adb485aa31bbca2cca7fef4cf6bafb416"
+}
