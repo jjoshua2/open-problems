@@ -2199,3 +2199,12 @@ Actual Heisenberg/pyrochlore-2x2x3_48_P periodic primitive 48 spin-half,144 edge
 | Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Heisenberg/pyrochlore-2x2x3_48_P | −.491927488521 J/site (outward) | −94.450077796149 Pauli total (outward) | Exact ordinary intergroup residual finite-span Rayleigh upper |
+
+
+## Actual AP16 spinless strong Holstein: common quadratic full vs diagonal residual projection (December 28)
+
+Actual Holstein/chain_16_A_f8_w1_g1.5, antiperiodic, fixed N8, t=ω=1, g=1.5. Prior audited U−22.228659804864. Same frozen staggered mass1 and nonlocal3 conditional coherent donor, project physical Hψ into same-Slater common degree-two phonon layer vs matched same-rank diagonal control; exact full oscillator and all AP seam signs, no fit. With standard Weyl D(z)=exp(z b†−z* b), physical coherent ket D(−α(n)); author's displacement notation uses opposite sign, independent code confirms actual −2g coupling. Independent 12870 masks,109824 CAR hops incl6864 seam, all256 strict rounding cells, directed alternate nested radical/Chebyshev/exponential, exact 1,048,576 full and4096 diagonal polynomial term contractions. Full restricted interval [−22.296907498360,−22.296907498359] t, gain≥.068247693494, closes15.97034% nominal deficit <25% locked primary NONWIN. Diagonal [−22.281088776997,−22.281088776996], gain≥.052428972131; full advantage≥.015818721362 >.01 secondary PASS. VMC −22.656±.0032 and GFMC −22.664±.016 remain stronger, remaining nominal VMC deficit .359092501641; neither fixed span reaches target, no generic impossibility, global physical lower, phase, or record. [Independent FULL PASS](research/certified-Holstein-AP16-g1p5-common-quadratic-residual/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Holstein/chain_16_A_f8_w1_g1.5 | −22.296907498359 t | −22.296907498359 | Exact full-oscillator rank2 common quadratic residual minimum |

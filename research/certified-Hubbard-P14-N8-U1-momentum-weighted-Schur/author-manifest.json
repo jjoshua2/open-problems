@@ -1,0 +1,13 @@
+{
+  "locks": [
+    "cc78f8a18504a2969eaef3b56965c5bb90b2fdc9",
+    "f6176734e6e1a657d139259b7a28d38201e5dafa"
+  ],
+  "files": {
+    "README.md": "448168f492a32f4a5d3293343a690241f99478bf",
+    "verify.js": "1bc7b16409ff63b72de8ce8e557b5add3e5f5337",
+    "rows.json": "76824666323deef55a0d92c981da238bcd80ae85",
+    "source.json": "9828fd4d3a022d3a58517b71fc11f4a990207b96"
+  },
+  "scope": "Actual P14 U1 momentum exclusion and unique restricted lowest triplet; first test material nonwin, weighted Schur pass; new ground spin not identified; independent audit pending"
+}

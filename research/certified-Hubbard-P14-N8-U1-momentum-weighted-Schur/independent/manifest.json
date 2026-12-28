@@ -1,0 +1,46 @@
+{
+  "status": "Independent FULL PASS with README typo/scope correction",
+  "author": "3945d2143516cabb99417f199ea1f05505aecfbe",
+  "prelocks": [
+    "cc78f8a18504a2969eaef3b56965c5bb90b2fdc9",
+    "f6176734e6e1a657d139259b7a28d38201e5dafa"
+  ],
+  "priorPeer": "6752b996c2404f034b366a1ea53468b64c4bc123",
+  "files": [
+    {
+      "name": "independent.js",
+      "sha": "99351c6aebeefe5c43427b7081e664c79f45fb71",
+      "chars": 6984
+    },
+    {
+      "name": "census.json",
+      "sha": "72f17e2c644218a7a0210cd539c9d065fe67ddd2",
+      "chars": 24801
+    },
+    {
+      "name": "M0.json",
+      "sha": "df563e962328f3d1165f6c8fe543afe685029fc5",
+      "chars": 436222
+    },
+    {
+      "name": "M1.json",
+      "sha": "e9ae1e990bcec34f37aa8eb7107963cdfb57130c",
+      "chars": 146692
+    },
+    {
+      "name": "counts-and-symmetry.json",
+      "sha": "d3c2205095fa426c9e336245f57e67a843602a97",
+      "chars": 16777
+    },
+    {
+      "name": "official-source.json",
+      "sha": "3cc1883659bb243696be32071abe9dfee894ca17",
+      "chars": 16195
+    },
+    {
+      "name": "README.md",
+      "sha": "c2c04aa723c045344d8b4b6c3f1451cd6d3011c5",
+      "chars": 6600
+    }
+  ]
+}

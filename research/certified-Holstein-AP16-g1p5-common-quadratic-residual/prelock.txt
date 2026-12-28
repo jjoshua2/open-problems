@@ -1,0 +1,9 @@
+{
+  "kind": "AP16 strong exact staggered conditional coherent full-H pair projection prereg",
+  "source": "54f057a69cddb4f83335aaa892a93ed674f05012",
+  "prior": "5beb8eb7ff371e8ad3930fdb93abfee028ab56be",
+  "donorQ": "a439ae8ad75a288d9e455de7d12faa7fb4d3016d",
+  "selection": "exact prior mass1 nonlocal3 strongest; no fitting. Common degree2 phonon layer of D(alpha_n)^* H psi projected back onto same electronic Slater; Q proportional sum of signed bond weights 2P*exp(-delta^2/2) delta delta^T. Round symmetric Q/maxdiag*1e6; verify all interval rounding. Compare diagonal projection of same Q, both single tangent direction, 16 signed bonds per 2D matrix; fixed same mass/cloud. Common degree1 projection zero by opposite oriented real hops and mean onsite alpha-gn=0. Full oscillator action, no cutoff, no claim complete Hresidual. Prior O51 pair transfer archived, AP16 distinct.",
+  "material": "strict actual prior ray gain at least .106835048784 (25% nominal VMC deficit .427340195136), stretch within VMC 1σ upper edge −22.6528; secondary matched advantage .01. No true full lower, sigma inference, runtime or phase. Exactly one pair/diag solve, no extra mass or fit.",
+  "cost": "2 directions; each 16 bond d2,p,u,W and one exact static functional reuse, 2 rank2 Ritz pencils. Proposal 16*256 terms. Same added rank; diagonal uses fewer nonzero Q entries; no equal wall cost claim."
+}

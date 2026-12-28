@@ -1,0 +1,58 @@
+[
+  {
+    "ref": "main",
+    "sha": "3cc1883659bb243696be32071abe9dfee894ca17",
+    "id": "Hubbard/chain_14_P_4_1",
+    "params": {
+      "Nf": 4,
+      "U": 1
+    },
+    "rows": [
+      [
+        -12.762822785869506,
+        null,
+        "ED"
+      ],
+      [
+        -12.76281,
+        null,
+        "DMRG"
+      ],
+      [
+        -12.762823,
+        0.000002,
+        "DMRG"
+      ]
+    ]
+  },
+  {
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "3cc1883659bb243696be32071abe9dfee894ca17",
+    "id": "Hubbard/chain_14_P_4_1",
+    "params": {
+      "Nf": 4,
+      "U": 1
+    },
+    "rows": [
+      [
+        -12.762822785869506,
+        null,
+        "ED"
+      ],
+      [
+        -12.76281,
+        null,
+        "DMRG"
+      ],
+      [
+        -12.762823,
+        0.000002,
+        "DMRG"
+      ]
+    ]
+  },
+  {
+    "ledger": "4c642621798810e4fc3e10ead6cb90b89db76fed",
+    "prior": "Actual Hubbard/chain_14_P_4_1 periodic14 fixed N8, t=U=1, catalog M0 4+4, no particle-hole shift. Exact cyclic Fourier eigenvalues and complete M2=6+2 free kinetic floor−12.344814282763 t; U≥0 local projection, SU2 every S≥2 multiplet represented in M2. Nested 5+3 Slater exact pure S1 and S− norm²2 into M0, U−12.630281579225, gives **all S≥2 eigenstates ≥.285467296462 t above actual ground; S≤1** (previous S≤2, ≥.1 PASS). Paired pure singlet matched U−12.558853007797 also passes .214038725034; old O7+O7 U−11.981328383718 insufficient (−.363485899045 margin). Exact upper endpoint improvement .648953195507 (not true ray gain). Separate nominal ED−12.762822785869506 stronger, corrected outward true-ray shortfall [.132541206643,.132541206645] t; no ground S0/S1 ordering, global positive gap lower, phase or leaderboard record. Peer exact cyclotomic Fourier orthogonality196/graph eigenvectors196/seam, directed primitive cubic30-place root and Chebyshev shell sums, momentum CAR S± both trials, source and old ledgers verified; [Independent FULL PASS](research/certified-Hubbard-P14-N8-U1-spin-ge2-shell-exclusion/independent/README.md)."
+  }
+]
