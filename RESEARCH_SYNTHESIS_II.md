@@ -497,3 +497,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## P30 lower couplings: fixed coarse bank extension is not enough at weaker coupling
 
 [Independent FULL PASS](research/certified-Holstein-P30-lower-coupling-coarse-bank/independent/INDEPENDENT.md): union corrected70 coarse/35 overlap/152 total. One .001 ED-distance primary pass was already achieved by matched117; the other misses .00658647. Both incremental gains below .001. Thus strong-coupling geometry success does not automatically extrapolate, do not spend indiscriminately growing coarse profiles. Keep both feasible exact upper endpoints and negative controls.
+
+## N18 shifted-pole heldout: .005→.5 Ha high-spin separation
+
+[Independent FULL PASS](research/certified-HEG2D-N18-rs05-M4-shifted-pole/peer/README.md): prior continuum archived exact Gram and new Aup, all32 matrices at .5, scalar P0 fails but full signed row reserve strict, 1 Ha conservative W nonwin. Another fixed-matrix analytic reuse test; no spin cap or global gap change, no measured speedup.
