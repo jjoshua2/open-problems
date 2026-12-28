@@ -1,0 +1,41 @@
+{
+  "kind": "AP16 actual full-oscillator fixed conditional electronic Krylov material NONWIN",
+  "lock": "038f5098d03e1b1e835842ec665cc07f2ecc879a",
+  "source": "54f057a69cddb4f83335aaa892a93ed674f05012",
+  "prior": "198e0573a1cd322eb7af6deb1244537b777b004c",
+  "priorResult": "15e578514384f02a4c3bb4b7160b183632595718",
+  "donorQ": "a439ae8ad75a288d9e455de7d12faa7fb4d3016d",
+  "code": "521ba2a59430e80eee8d06f974181984caae3567",
+  "result": "4501908a995eb0202b371cfd26720aca02495674",
+  "note": "0268b838afd7c294eb592a8a8dd0cfd4502eeab7",
+  "chunks": [
+    {
+      "start": 0,
+      "sha": "5d75458344c16c7950bb57049d83fa3d77115a72"
+    },
+    {
+      "start": 2048,
+      "sha": "9d973501fb35fbc6f9ef26469ebe8f86bdccdca4"
+    },
+    {
+      "start": 4096,
+      "sha": "9ec4c0f2fc5783ab2581c53cc59cec60876e8788"
+    },
+    {
+      "start": 6144,
+      "sha": "8da876d4638ca41078a9edba95ad59f0df315aee"
+    },
+    {
+      "start": 8192,
+      "sha": "fd13dc62326cd07be2d15f038c6f17893b8089d0"
+    },
+    {
+      "start": 10240,
+      "sha": "54946f599431a3cc9c5f8890597fd1aa3f0bb762"
+    },
+    {
+      "start": 12288,
+      "sha": "0a81c8304d58e98de96e8195984fcae8871da5d9"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "kind": "Actual AP16 full oscillator fixed conditional frame projected electron Krylov vs nearest-neighbor defect",
+  "source": "54f057a69cddb4f83335aaa892a93ed674f05012",
+  "prior": "198e0573a1cd322eb7af6deb1244537b777b004c",
+  "priorResult": "15e578514384f02a4c3bb4b7160b183632595718",
+  "priorQ": "a439ae8ad75a288d9e455de7d12faa7fb4d3016d",
+  "predeclared": "Use exact frozen mass1 Slater, nonlocal3 A and full common-quadratic Q/q0/q1. No profile fitting. Frame Ψ(f)=sum_{N=8} f(n)|n> D(α_n)χ where χ norm exact and same even polynomial; full physical H compression T=V*HV is finite exact, not whole H residual. Candidate span{f,Tf}; control span{f,D(n)f} with D count occupied adjacent pairs on AP ring (scalar conventional Jastrow tangent). No q tables tuned, no parameter fitting. Use graph representation of same P, cert P_oo invertible and exact Slater determinant minors, signs by canonical expansion. Compute all12870 masks, 54912 undirected hops including3432 seam; actual sign all bulk/seam -1 because AP and even N. Full untruncated coherent Weyl overlaps and local phonon expression; same frozen φ(n),χ exact. Common construction one T f; additional one T(Tf), one T(Df), identical added rank and one extra action each. Full physical Rayleigh exactly through same frame; strict restricted 2D minima via interval shifted Sylvester, actual rational coefficient witness. No true full lower or state/phase change.",
+  "gate": "primary actual fixed previous trial lower minus U ≥0.089773125411 t (25% prior nominal VMC deficit0.359092501641); stretch within VMC 1σ upper edge −22.6528; secondary matched advantage ≥.01. If raw candidate/strong control insufficient preserve nonwin, no further sweep.",
+  "budget": "one bounded comparison; at most full 12870 masks, 54912 undirected edges, ~12870 graph minor values, ≤3 T matvec, exact directed fixed-point ≥36digit, no VM, no external compute; stop if interval or graph inversion cannot support independent exact replay."
+}
