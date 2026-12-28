@@ -1565,3 +1565,11 @@ Literal U5 w5 g2.2360679775, no finite phonon truncation. Full conditional coher
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | HubbardHolstein/chain_32_O_e32_U5_w5_g2.23607 | −46.723171905455 t | −46.723171905455 | Exact conditional coherent O8 tile product |
+
+## O32 U1 antiadiabatic Hubbard–Holstein exact coherent upper (December 27)
+
+Full Fock conditional coherent Slater control U−72.776064679338 stronger than O8 cluster −72.035556416591, although O8 improves O4 by≥1.738704755804. Nominal DMRG −76.16 stronger by3.383935320662; accuracy nonwin. [Independent FULL PASS](research/certified-HubbardHolstein-O32-all-spin-ordering/independent/README.md).
+
+| Instance | Physical upper | Storage total upper | Method |
+|---|---:|---:|---|
+| HubbardHolstein/chain_32_O_e32_U1_w5_g2.23607 | −72.776064679338 t | −72.776064679338 | Exact conditional coherent free sine Slater |

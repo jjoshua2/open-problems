@@ -557,3 +557,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Even parity certifies partial momentum identity without overclaiming global rank
 
 [Independent FULL PASS](research/certified-HEG2D-N42-rs01-M0-even-momentum-partial/independent/README.md): all 49 primary and four fallback Schur matrices regenerated independently with alternate canonical children and intrinsic buckets, rather than relying on receipts; all even sectors strict at U+.1 with P0 HF codim-one. Four odd stars and spin-even compressed fallback nonwins remain. Thus within-even unique S0 P0 and gap≥.1, but global S0 may lie in unresolved odd sector. No global first gap or unique global momentum inference. Useful partial proof and explicit remaining targets.
+
+## Open-chain spin ordering: positivity upgrades high-spin exclusions into actual ground identity
+
+[Independent FULL PASS](research/certified-HubbardHolstein-O32-all-spin-ordering/independent/README.md): full unbounded oscillator, finite connected signed-electron graph and shifted Mehler kernels yield sector positivity independently of oscillator cutoff. A pure highest-weight occupation has positive overlap so each open fixed-M minimum is exactly S=M, strict spin ordering. AP seam sign sensitive to species parity; even M proof gives unique S0, not full odd-to-even order. General known-type proof, qualitative identity independent of weak variational accuracy; preserve exact energy controls showing Slater beats local clusters. No first-excitation label or thermodynamic phase.
