@@ -1,0 +1,46 @@
+{
+  "alternate": {
+    "F": "263130836933693530167218012160000000",
+    "E": "715263772544079320945495293616151425",
+    "sup": "1872955038434699001619889021381504679438707",
+    "m1": "1416212230763266444804419782529223262097491",
+    "deltaT": "40034938166",
+    "deltaOpt": "85497938166",
+    "sep": "500231192",
+    "alpha": "387478003406081666534195227100912351139391246",
+    "generic": "1767176844338778519284323063013904415425719914",
+    "ratio": "4560715263330072609472249561535085435717822"
+  },
+  "source": [
+    {
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "f60072e0f22b829b4e0fa3af348e4b956a4abbb8",
+      "params": {
+        "element": "Be",
+        "Z": 4,
+        "charge": 0,
+        "N_up": 1,
+        "N_dn": 1,
+        "basis": "none",
+        "variant": "ccECP (Annaberdiyev et al.), from PySCF",
+        "core_electrons": 2
+      },
+      "id": "Atom/Be_q0_s0_none_ccecp"
+    },
+    {
+      "ref": "main",
+      "sha": "f60072e0f22b829b4e0fa3af348e4b956a4abbb8",
+      "params": {
+        "element": "Be",
+        "Z": 4,
+        "charge": 0,
+        "N_up": 1,
+        "N_dn": 1,
+        "basis": "none",
+        "variant": "ccECP (Annaberdiyev et al.), from PySCF",
+        "core_electrons": 2
+      },
+      "id": "Atom/Be_q0_s0_none_ccecp"
+    }
+  ]
+}
