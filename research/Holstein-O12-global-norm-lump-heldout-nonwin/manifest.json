@@ -1,0 +1,24 @@
+{
+  "scope": "author exact inputs/full tail conditional, primary material nonwin; no new lower",
+  "files": {
+    "electron.js": "3c3c708cbdb0151aed044442e2987dda07772a10",
+    "knots.js": "15263db3ad46f6e360a5614d54311dea405c26a8",
+    "tail.js": "18737560a36700bb02dd0582007dbccd2baf4e47",
+    "CG.js": "001f81ab84553441a69e73b0f505c95ed42df56f",
+    "group-guard.js": "42bfa8078eaa9e7d52c7fd1603c56265e65161be",
+    "knot-10.json": "2ff0cf0181d94ee54e8a68000dc7bb2e6680f845",
+    "knot-8.json": "708737bf2f0aaa6a1c2aa31fc496f27a3f1ce0c0",
+    "knot-6.json": "3c24b0fd4080675e95ea05ec8d45c2f81a0071d2",
+    "knot-4.json": "d65c09e66eb55e05854142bea65c99ed9f1353f9",
+    "knot-3.json": "139e08464b2ed3f26a32ae71bf6b8d54712ae792",
+    "knot-2.json": "a4cf80b08936246098b413b418d36d5deb137174",
+    "knot-1.json": "f3556de6f4c21dbbbb162828a4484649b5b3bec8",
+    "knot0.json": "ace467c26528ca36fade9aa09fa94156ceb7d69d",
+    "rows.json": "5f356c45be260bee448e117464a96f547cc2b998",
+    "README.md": "3ab5b8ac808a5e0708b0e192bab20cc991257540",
+    "prereg.md": "7b2ce494b465e479bf7d0bb926b67578dc607801",
+    "prereg-followup.md": "51ca0e1aa6b55d9b6da252d2e7fea6e30f66d3c7"
+  },
+  "activeLower": "db366ff3f44ab0e6032dd3fead149ca0f337e76b",
+  "priorO8Peer": "f41a8decbd10f0a365ffaf051017cf0d28e7b7d7"
+}
