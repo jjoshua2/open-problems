@@ -1,0 +1,10 @@
+{
+  "id": "Holstein/chain_4_P_e4_w4_g2",
+  "source": "df64642fe15619252f1adb2942a7502f4156b4dc",
+  "oldQ": "d71d3b5fff3cef13f65fc8cad7083b385f90659e",
+  "prior": "6e4dfcac9139e9bda57d45bb8ae8cdc537aca251",
+  "pole": "K0 relative oscillator codimension-one β=-10.150",
+  "span": "fixed rank2 old M6 q, (H+10)q, includes full exterior M7; M8 full second action, no rank expansion",
+  "controls": "energy min Ritz ray vs variance min ray vs Temple width optimal optional; fixed integer coefficient scale 10^12; same best Ritz upper for both lower; compare old q and active M10 independently audited stronger interval",
+  "gate": "Temple interval width decrease >=20%, actual active physical endpoint improvement separate. Pole β applicability obligatory. No speed or new record."
+}
