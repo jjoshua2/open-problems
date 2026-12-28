@@ -1,0 +1,39 @@
+{
+  "prelock": "34ab2d3edd4db94b6ec95e3e6ba5b92a1fb6f6a9",
+  "code": "6028e1b51e3586d87482fecede1dfa7936f2faac",
+  "rows": "4ac85088158cfbc0a1e4fade5806ce9cb4900670",
+  "source": "cb8f3154492cce37d787e4a7f9f440dc124260e1",
+  "readme": "7fb283a2c2e337088df6b164c10dbbe73b28aeac",
+  "stats": {
+    "0": {
+      "dim": 19079424,
+      "P": 49,
+      "free": 7,
+      "scalar": 7,
+      "weighted": 15,
+      "actions": 11472,
+      "children": 8903,
+      "links": 10103
+    },
+    "1": {
+      "dim": 14574560,
+      "P": 24,
+      "free": 8,
+      "scalar": 8,
+      "weighted": 16,
+      "actions": 5376,
+      "children": 4448,
+      "links": 4752
+    },
+    "2": {
+      "dim": 6406400,
+      "P": 0,
+      "free": 16,
+      "scalar": 16,
+      "weighted": 16,
+      "actions": 0,
+      "children": 0,
+      "links": 0
+    }
+  }
+}

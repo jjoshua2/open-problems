@@ -1,0 +1,8 @@
+{
+  "source": "b4c60f876ca3d733b5fdc1a17826ea15da290100",
+  "id": "Hubbard/square_16_P_5_2",
+  "geometry": "4x4 P, t=1 U=2 fixed 5+5",
+  "donor": "closed shell 5+5 pure S0 K0, U=-20.875",
+  "threshold": "-20.775",
+  "method": "Full exact kinetic mask group census; free T floor, scalar Schur g/(g+UDmax), weighted full Q denominator Hq; retain all failures; exact LDL or codim positivity. No threshold retune. M0,M1,M2. primary unique S0 K0 and full gap>=.1, material secondary >=4 extra M0 joint momentum exclusions compared stronger control. cap128 per sector and250000 elementary actions. Nominal ED not premise."
+}
