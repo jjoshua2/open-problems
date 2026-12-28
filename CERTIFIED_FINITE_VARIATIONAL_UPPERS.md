@@ -2109,3 +2109,12 @@ Actual neutral LiH-BFD two-active at inherited fixed R3.013924196068817, frozen 
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Molecule/HLi-R3.01392_q0_s0_none_bfd | −.782001916138 Ha | −.782001916138 | Exact full scalar nonlocal continuum one-geminal variational upper |
+
+
+## Actual NaH BFD literal single-geminal heldout with full signed nonlocal projectors (December 28)
+
+Actual neutral NaH-BFD two-active R=3.566669087504098 bohr, literal LiH geminal exponent and diagonal/linear uncoupled control transfer with same 325 parent basis plus one direction and identical fixed proposal solve, no refit. Full scalar nonlocal s AND p projector retained incl signed 3t full positive/negative panel halves (not a local surrogate); 16×4096=65536 rigorous outward panels and analytic cross terms. **U−.745965543027 Ha**, trial enclosure [−.745985359325,−.745965543027], strict gain≥.003357564047, nominal deficit closure≥30.769405965571% to printed−.75352 without sigma, 25% primary PASS. Remaining .007554456973 >.005 stretch NONWIN by .002554456973 (feasible upper, not exact-span impossibility). Matched uncoupled U−.742616392934 gain≥.000008413954, strict geminal advantage≥.003349150092>.001 PASS. Raw full width≤19.816297293360568µHa (outward ticks19.816298, .5902% of strict gain), normalized s width≤.991268µHa, p signed≤18.825030µHa; quadrature dominates but cannot explain energy gain. Independent exact all2624 new primitive integrals/5240 analytic cross per channel/all65536 signed panels/652 G/H rows/16 separate projector intervals and parent52975 ERIs, full normalized enclosures nested author. No optimization sweep, global ground lower, exact optimum or accepted record. [Independent FULL PASS with stretch NONWIN](research/certified-NaH-BFD-single-geminal-literal-heldout/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Molecule/HNa-R3.56667_q0_s0_none_bfd | −.745965543027 Ha | −.745965543027 | Exact full scalar nonlocal s+p one-geminal variational upper |

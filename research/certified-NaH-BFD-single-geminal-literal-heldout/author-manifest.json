@@ -1,0 +1,40 @@
+{
+  "lock": "73f5ece9ab8beb45af33d745b3248100c3dbff7a",
+  "files": {
+    "README.md": "6d53897225b3474a695be89da1efcf7d1d3d45b6",
+    "verify.js": "50b2a661a384f9dd8b65d244cf936c5f56c3e2e1",
+    "rows.json": "3f5bdea52a6ced10aaf545a3c49768c670b9dfaf",
+    "panel-check.js": "2851f58c4afa082c6222d6752bcf52037ce76e4b",
+    "panels.json": "cc9374885bf00467580807cd446a314180a596e4",
+    "source.json": "dcaaaef05a2eb7020e989c728b67681fab89c0e9"
+  },
+  "parent": {
+    "NaH": "360e171ca13cc92abd07c1351b973c1b2a8be468",
+    "priorRows": "f0fd37345c6eadc13f08e60c95f558b7f54b99bd",
+    "LiHGeminal": "08f720ec705aa8f6255206698b40c60eb9565636",
+    "activeUpper": "1488d5f5d1998227aef96af9074e80295494f9ef"
+  },
+  "source": {
+    "official": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "path": "data/Molecule/HNa-R3.56667_q0_s0_none_bfd.json",
+    "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "blob": "dcaaaef05a2eb7020e989c728b67681fab89c0e9",
+    "pyscf": "606657eb3e5aa186e2431bdcedb6f04866d1739e"
+  },
+  "comparison": {
+    "U_gem": "-.745965543027",
+    "U_control": "-.742616392934",
+    "strictGain": ".003357564047",
+    "controlGain": ".000008413954",
+    "matchedAdvantage": ".003349150092",
+    "nominal": "-.75352",
+    "nominalDeficit": ".007554456973",
+    "primary": true,
+    "stretch": false,
+    "matched": true,
+    "rawWidth": ".000019816298",
+    "sNormalizedWidthUpper": ".000000991268",
+    "pNormalizedWidthUpper": ".000018825030"
+  },
+  "scope": "Full actual scalar nonlocal s+p molecular single correlation direction, literal matched heldout, primary and matched PASS .005 stretch NONWIN; no tune; independent audit pending"
+}
