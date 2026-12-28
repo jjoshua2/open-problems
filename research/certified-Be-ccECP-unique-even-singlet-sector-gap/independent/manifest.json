@@ -1,0 +1,21 @@
+{
+  "kind": "Independent Be ccECP unique even singlet and full positive separation FULL PASS",
+  "author": "19c6985f91b10fd2a50880eaf015b0025257987c",
+  "files": {
+    "README.md": "568cd7d1b68fc4621c0296678e7c3db5ce9d2385",
+    "checker.js": "0a63c38443c4c9587dc1ae6f8f1974cb743dec62",
+    "radial.json": "9ad2db9cdaa4fea944f0d2cdf11e4543e0fcc115",
+    "hist.json": "bfb0549e042e58e907c68ec0580116c7047ebf66",
+    "gates.json": "420929f41eec069a03b259e99f17feb7c88b231f",
+    "source.json": "9652276b3f985bc539dc5db4ca2f5ae79fc557e8"
+  },
+  "replay": {
+    "command": "node checker.js s-q.json p.json author-hist.json author-gates.json",
+    "sQ": "5e1ab40e12dbc1096f7c04fea606b5fe225282eb",
+    "p": "1c2d79181697222023c3140142ffa56e90618e9f",
+    "authorHist": "01aa82c0df13ab5a0da282a2f72623fcebd382f0",
+    "authorGates": "de5aec41bf8d6d82167d3b46c64bfe7aff08bcd2",
+    "latestEnergyLedger": "db366ff3f44ab0e6032dd3fead149ca0f337e76b"
+  },
+  "status": "all9 radial inertia rows, p upper, signed histogram and12 exact gates, full spin/space proof validated"
+}

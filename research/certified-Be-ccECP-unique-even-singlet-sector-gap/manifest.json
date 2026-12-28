@@ -1,0 +1,26 @@
+{
+  "status": "author full continuum Be ccECP unique singlet and triplet floor; independent pending",
+  "files": {
+    "prereg": "47059abb5aa793320495d6f8ad631e64d0046f12",
+    "radialCode": "1d8388db0a623dc6c2187fd1329c490d990fa6e5",
+    "pCode": "4ccc4bb62b44e71e71256563a8323a37d04294cc",
+    "p": "1c2d79181697222023c3140142ffa56e90618e9f",
+    "histCode": "20f60e51a19d0d98a2f1ec057bd5ba791aeba613",
+    "hist": "01aa82c0df13ab5a0da282a2f72623fcebd382f0",
+    "gates": "de5aec41bf8d6d82167d3b46c64bfe7aff08bcd2",
+    "source": "9652276b3f985bc539dc5db4ca2f5ae79fc557e8",
+    "radialCount": "81d0692d518772570c5cc34ea29edfe0c14edc55",
+    "readme": "d68592bb207d7cb738aeaf6a382429825d190b78"
+  },
+  "prior": {
+    "sQ": "5e1ab40e12dbc1096f7c04fea606b5fe225282eb",
+    "radialPeer": "4530331e35db69de448fbed80da33ec599c2afea",
+    "radialRows": "f8b09c6e1309fb6401a31690c48d27d12c81e8f5",
+    "upperPeer": "cbbfa09385ea0933af392d5326d5f2f11b17a7ca",
+    "source": "f60072e0f22b829b4e0fa3af348e4b956a4abbb8",
+    "table": "47de56dd165149bedb1a3bd5a1eef1a93139b889",
+    "activeLower": "5f78c369b0b754ec507c2ddb948f957650344ef3",
+    "activeUpper": "c7dc163348145d82f30b0f26f037416e48dfc56f",
+    "physicalLedger": "d09ec129305d29078053a55197f99f429dda3d45"
+  }
+}
