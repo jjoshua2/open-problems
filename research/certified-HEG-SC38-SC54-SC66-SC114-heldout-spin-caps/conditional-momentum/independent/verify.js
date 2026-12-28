@@ -1,0 +1,12 @@
+function independentCensus(N,M){
+let shell=new Map;for(let x=-6;x<=6;x++)for(let y=-6;y<=6;y++)for(let z=-6;z<=6;z++){let k=x*x+y*y+z*z;if(!shell.has(k))shell.set(k,[]);shell.get(k).push([x,y,z])}
+const B=128,O=64,key=(x,y,z)=>(x+O)*B*B+(y+O)*B+z+O,un=k=>[Math.floor(k/(B*B))-O,Math.floor(k/B)%B-O,k%B-O],zero=key(0,0,0),add=(a,b)=>a+b-zero,inc=(m,k,c)=>m.set(k,(m.get(k)||0n)+c);
+function subsets(set){let maps=Array.from({length:set.length+1},()=>new Map);for(let mask=0;mask<2**set.length;mask++){let p=[0,0,0],n=0;for(let i=0;i<set.length;i++)if(mask>>i&1){n++;for(let j=0;j<3;j++)p[j]+=set[i][j]}inc(maps[n],key(...p),1n)}return maps}
+function species(n){let k=0,rem=n,K=0;for(let [e,set]of [...shell].sort((a,b)=>a[0]-b[0])){if(rem<=set.length){k=e;break}rem-=set.length;K+=e*set.length}let set=shell.get(k),mid=Math.floor(set.length/2),L=subsets(set.slice(0,mid)),R=subsets(set.slice(mid)),out=new Map;K+=k*rem;
+for(let i=0;i<L.length;i++){let j=rem-i;if(j<0||j>=R.length)continue;for(let[p,a]of L[i])for(let[q,b]of R[j])inc(out,add(p,q),a*b)}
+let total=[...out.values()].reduce((a,b)=>a+b,0n),bin=1n;for(let j=1;j<=rem;j++)bin=bin*BigInt(set.length-j+1)/BigInt(j);if(total!==bin)throw Error("binomial");return{k,rem,fullSize:set.length,choose:Math.min(rem,set.length-rem),hole:rem>set.length/2,out,total,K}}
+let u=species(N/2+M),d=species(N/2-M),mom=new Map;for(let[p,a]of u.out)for(let[q,b]of d.out)inc(mom,add(p,q),a*b);let stars=new Map,maxNorm2=0,K=u.K+d.K,total=0n;
+for(let[p,c]of mom){let xyz=un(p),n=xyz.reduce((a,x)=>a+x*x,0);if((xyz.reduce((a,x)=>a+x,0)&1)!==(K&1))throw Error('parity');if(n>maxNorm2)maxNorm2=n;let shape=xyz.map(Math.abs).sort((a,b)=>b-a).join(","),s=stars.get(shape)||{shape,count:0,determinants:0n};s.count++;s.determinants+=c;stars.set(shape,s);total+=c}
+if(total!==u.total*d.total)throw Error('total');let fmt=x=>({k:x.k,rem:x.rem,fullSize:x.fullSize,choose:x.choose,hole:x.hole,out:x.out.size,total:String(x.total)});return {row:JSON.parse(JSON.stringify({N,M,u:fmt(u),d:fmt(d),total,momenta:mom.size,maxNorm2,stars:[...stars.values()].sort((a,b)=>a.shape.localeCompare(b.shape))},(_,v)=>typeof v==="bigint"?String(v):v)),K,mom:[...mom].map(([p,c])=>[un(p).join(","),String(c)])}
+}
+if(typeof require==='function'){let fs=require('fs'),a=JSON.parse(fs.readFileSync('census.json')),r=a.map(x=>independentCensus(x.N,x.M));for(let i=0;i<a.length;i++)if(JSON.stringify(r[i].row)!==JSON.stringify(a[i]))throw Error('census');console.log(JSON.stringify(r,null,2))}

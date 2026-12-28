@@ -1,0 +1,8 @@
+function census(N,M){
+let shells=new Map;for(let x=-5;x<=5;x++)for(let y=-5;y<=5;y++)for(let z=-5;z<=5;z++){let k=x*x+y*y+z*z;if(!shells.has(k))shells.set(k,[]);shells.get(k).push([x,y,z])}
+function dp(n){let k=0,rem=n;while(rem>shells.get(k)?.length||!shells.has(k)){if(shells.has(k))rem-=shells.get(k).length;k++}let set=shells.get(k),hole=rem>set.length/2,choose=hole?set.length-rem:rem;let a=Array.from({length:choose+1},()=>new Map);a[0].set("0,0,0",1n);for(let v of set)for(let i=choose;i>=1;i--)for(let [w,c]of a[i-1]){let x=w.split(",").map(Number).map((p,j)=>p+v[j]).join(",");a[i].set(x,(a[i].get(x)||0n)+c)}let out=new Map;for(let [p,c]of a[choose])out.set(hole?p.split(",").map(Number).map(x=>-x).join(","):p,c);return {k,rem,fullSize:set.length,choose,hole,out,total:[...out.values()].reduce((a,b)=>a+b,0n)}}
+let u=dp(N/2+M),d=dp(N/2-M),mom=new Map;for(let [p,a]of u.out)for(let [q,b]of d.out){let s=p.split(",").map(Number),t=q.split(",").map(Number),k=s.map((x,i)=>x+t[i]).join(",");mom.set(k,(mom.get(k)||0n)+a*b)}
+let stars=new Map,max=0;for(let[p,c]of mom){let xyz=p.split(",").map(Number),norm=xyz.reduce((a,b)=>a+b*b,0);max=Math.max(max,norm);let k=xyz.map(Math.abs).sort((a,b)=>b-a).join(","),s=stars.get(k)||{shape:k,count:0,determinants:0n};s.count++;s.determinants+=c;stars.set(k,s)}
+let total=[...mom.values()].reduce((a,b)=>a+b,0n);if(total!==u.total*d.total)throw Error("counts");return JSON.parse(JSON.stringify({N,M,u:{...u,out:u.out.size},d:{...d,out:d.out.size},total,momenta:mom.size,maxNorm2:max,stars:[...stars.values()].sort((a,b)=>a.shape.localeCompare(b.shape))},(k,v)=>typeof v==="bigint"?String(v):v))
+}
+console.log(JSON.stringify([census(54,15),census(66,23)],null,2));

@@ -1,0 +1,18 @@
+{
+  "kind": "actual H2 escape constraints and exact ion exterior channel switching diagnostic",
+  "status": "await independent audit; no actual new lower",
+  "files": {
+    "prereg": "6e197cbc1f30b759fe35385d62d55af95c63ce6f",
+    "checker": "e12a5d7066508d79345a1d554e9a5cecb0711025",
+    "rows": "9b5ebccdd0750a6590f3a630bf74d2a09c7a5e4f",
+    "source": "315d81679e34b44f9d5ad70911c4266df8b907dc",
+    "readme": "2eaf5cc23a85f3c372fb9993c4266fec7dc647c1"
+  },
+  "prior": {
+    "input": "0254b6c07d4702f8033794771257a531b0500287",
+    "rank5": "eea7446d3e40eca685f81c2df9a7054d73fbeee4",
+    "nonsepAuthor": "57ef3ecb3e6543ea1c2751cce98e5450c7ee3406",
+    "nonsepPeer": "f422ab0dedcb1b0d9b39cacf953d718ed6cbf1f8",
+    "source": "e9c58cb7f331dda7cbec8119559f5a449a1b4a91"
+  }
+}

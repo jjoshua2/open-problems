@@ -1,0 +1,67 @@
+{
+  "model": "HEG3D",
+  "lattice": "sc",
+  "n_sites": 66,
+  "boundary": "P",
+  "params": {
+    "N_up": 33,
+    "N_dn": 33,
+    "rs": 2,
+    "twist": "Gamma"
+  },
+  "instance_id": "HEG3D/sc_66_P_33_33_2",
+  "rows": [
+    {
+      "energy": -0.13728,
+      "sigma": 0.00264,
+      "energy_variance": null,
+      "dof": 66,
+      "einf": null,
+      "v_score": null,
+      "method": "FN-DMC",
+      "ansatz": null,
+      "method_detail": "Slater-Jastrow (SJ) trial function; nw = 600; intercept a of a linear fit e0 = a + b tau over tau = 0.05, 0.03, 0.005 (tau -> 0 fit, Table II)",
+      "method_as_published": "fixed-nodes DMC [Slater-Jastrow (SJ) trial function; nw = 600; intercept a of a linear fit e0 = a + b tau over tau = 0.05, 0.03, 0.005 (tau -> 0 extrapolation, Table II)] (arXiv:1304.7298)",
+      "family": "DMC",
+      "bound_type": "projected",
+      "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+      "reference": "Riccardo Fantoni, Radial distribution function in a diffusion Monte Carlo simulation of a Fermion fluid between the ideal gas and the Jellium model, Eur. Phys. J. B 86, 286, arXiv:1304.7298, doi:10.1140/epjb/e2013-40204-3",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-19",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-19",
+        "method": "source text of arXiv:1304.7298 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "-0.00416(8)",
+        "note": "Table II, row rs = 2, column a; sources/1304.7298.txt line 983; printed in Ry per electron; version read: arXiv text in sources/; journal copy not read; qmbl-verify 2026-10-19 SP8-heg3d-hubbard-heg2d-heisenberg#94: method_as_published \"fixed-nodes DMC [Slater-Jastrow (SJ) trial function, Jastrow factor not stated for this table (J1 Eq. 36 or J2 Eq. 39; conclusions, line 1543, say the pseudo] (arXiv:1304.7298)\" -> \"fixed-nodes DMC [Slater-Jastrow (SJ) trial function; nw = 600; intercept a of a linear fit e0 = a + b tau over tau = 0.05, 0.03, 0.005 (tau -> 0 extrapolation, Table II)] (arXiv:1304.7298)\" (The stored string is cut mid-word ('... say the pseudo]') and never says that the number is the tau -> 0 intercept of a 3-point linear fit at nw = 600, which is what Table II prints.) | Eq. (11) line 277: 'V = sum_{i<j} e^2 v_I(r_ij) + sum_i e^2 v_M', v_M = 1/2 lim_{r->0}[v_I(r) - v(r)] 'a Madelung constant ... interaction of a particle with its own images'; Ewald sums in Sec. III after Natoli and Ceperley (ref 34), background included (Eq. 8, 'uniform background of the same density but opposite charge'). Energies 'given in Rydbergs' (line 196-197). No Hartree-Fock energy is printed anywhere, so the convention cannot be fixed from the paper; the reader's check (see row notes) gives implied E-E_HF of -0.033 Ry (rs 10), -0.049 Ry (rs 5), -0.072 Ry (rs 2), -0.089 Ry (rs 1) per e",
+        "secondary_of": null
+      }
+    },
+    {
+      "energy": -0.133188,
+      "sigma": 0.000198,
+      "energy_variance": null,
+      "dof": 66,
+      "einf": null,
+      "v_score": null,
+      "method": "FN-DMC",
+      "ansatz": null,
+      "method_detail": "Slater-Jastrow (SJ) trial function; tau = 0.05 (not fit in tau); intercept a of a linear fit e0 = a + b/nw over 4 walker numbers (nw -> ∞ fit, Table III)",
+      "method_as_published": "fixed-nodes DMC [Slater-Jastrow (SJ) trial function; tau = 0.05 (not extrapolated in tau); intercept a of a linear fit e0 = a + b/nw over 4 walker numbers (nw -> ∞ extrapolation, Table III)] (arXiv:1304.7298)",
+      "family": "DMC",
+      "bound_type": "projected",
+      "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+      "reference": "Riccardo Fantoni, Radial distribution function in a diffusion Monte Carlo simulation of a Fermion fluid between the ideal gas and the Jellium model, Eur. Phys. J. B 86, 286, arXiv:1304.7298, doi:10.1140/epjb/e2013-40204-3",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-19",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-19",
+        "method": "source text of arXiv:1304.7298 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "-0.004036(6)",
+        "note": "Table III, row rs = 2, column a; sources/1304.7298.txt line 1000; printed in Ry per electron; version read: arXiv text in sources/; journal copy not read; qmbl-verify 2026-10-19 SP8-heg3d-hubbard-heg2d-heisenberg#95: method_as_published \"fixed-nodes DMC [SJ trial function; time step tau = 0.05 (not ed); 4 walker numbers; 'optimal nw' 56] (arXiv:1304.7298)\" -> \"fixed-nodes DMC [Slater-Jastrow (SJ) trial function; tau = 0.05 (not extrapolated in tau); intercept a of a linear fit e0 = a + b/nw over 4 walker numbers (nw -> ∞ extrapolation, Table III)] (arXiv:1304.7298)\" (The stored string reads 'time step tau = ... (not ed)': tidy() removed 'extrapolat' from 'not extrapolated', and the string does not say that the number is the nw -> ∞ intercept of Table III.) | Eq. (11) line 277: 'V = sum_{i<j} e^2 v_I(r_ij) + sum_i e^2 v_M', v_M = 1/2 lim_{r->0}[v_I(r) - v(r)] 'a Madelung constant ... interaction of a particle with its own images'; Ewald sums in Sec. III after Natoli and Ceperley (ref 34), background included (Eq. 8, 'uniform background of the same density but opposite charge'). Energies 'given in Rydbergs' (line 196-197). No Hartree-Fock energy is printed anywhere, so the convention cannot be fixed from the paper; the reader's check (see row notes) gives implied E-E_HF of -0.033 Ry (rs 10), -0.049 Ry (rs 5), -0.072 Ry (rs 2), -0.089 Ry (rs 1) per e",
+        "secondary_of": null
+      }
+    }
+  ]
+}

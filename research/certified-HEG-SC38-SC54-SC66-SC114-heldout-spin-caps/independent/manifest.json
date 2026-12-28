@@ -1,0 +1,27 @@
+{
+  "status": "independent FULL PASS",
+  "author": "8dcebf7faefbe52ec8e03f12c5473cf0e64333f2",
+  "files": {
+    "SC38-rs1.json": "a6e9cecaba72dc5afa084c44b4df46f2a1e1a11e",
+    "SC38-rs2.json": "33e12f5e1a4764732a2f37246bb1ec2c089e02ff",
+    "SC54-rs1.json": "43bea6682384b769de8256c0a2d05d6f93fb3bda",
+    "SC54-rs2.json": "da39069267431ea6f9abeef229d2b5f685d7f64f",
+    "SC66-rs1.json": "a535f932edc7eabbcee0aa2fa051f9c70d4f16cd",
+    "SC66-rs2.json": "6bc5692d5ef10e509a64ae91a681121b953beaab",
+    "SC114-rs0.5.json": "fefc731ab5505bcd1aa9a99d0190f701ea45f564",
+    "SC114-rs1.json": "58f9a9ebcf95cad018f08f8714c6eb452812a334",
+    "SC114-rs2.json": "89d97ae82f70ac64a3549e15a856dbcd5498ffb4",
+    "source.json": "e403948a1afda30e876769d806761994842572db",
+    "verify.js": "ae95b31fe95fec1a59ec6515b812d13dfd765aa5",
+    "rows.json": "af4b3f1e1906e46f9a0c64ba777c56aa38f65411",
+    "prereg.md": "00a860a6e10493e6df6afae38ac7604b2ac9fbfe",
+    "README.md": "b12ba8ae4618d91c499439b35204d41107b8197d",
+    "independent.md": "4eb9160f6790da618f9adac31d36def05a6d633b",
+    "independent.js": "301767130b1192f5f6792f14dfa47239de662391",
+    "independent-rows.json": "d583a5a5ed78bc5d5d2b1ec7444ba1a7ee728c4e",
+    "fresh-source.json": "346f2a34839850ccc927e2f9bb4bab10c0c3e6d9",
+    "lower.csv": "456d324791200e3b6cb0d547c74ae37755c42dc8",
+    "upper.md": "9116f9509e60181d9edb61a85ac2b4f73e3a314c",
+    "prior-peer.json": "3b84bab277bffb37f33cd95cf0c9bcbe52dd3a3f"
+  }
+}

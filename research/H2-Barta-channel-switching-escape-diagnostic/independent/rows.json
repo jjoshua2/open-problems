@@ -1,0 +1,262 @@
+{
+  "limits": {
+    "old": {
+      "target": "-124676172847/100000000000",
+      "equalCollectiveSlope2": "1372733209929/700000000000",
+      "equalCollectiveSlope": [
+        "1400374036732",
+        "1400374036733"
+      ],
+      "oneEscapeKappa2": "31986395449729656706105631039806179/23631360822821691543187850000000000",
+      "oneEscapeKappa": [
+        "1163424714890",
+        "1163424714891"
+      ],
+      "oracleExteriorMarginTicks": "176778142755",
+      "oldFUnequalRay": {
+        "maxKappa2": "2409132469503/2450000000000",
+        "maxKappa": [
+          "991624614109",
+          "991624614110"
+        ],
+        "minCBracket": [
+          "361330550087",
+          "361330550089"
+        ]
+      }
+    },
+    "L": {
+      "target": "-154599908819/125000000000",
+      "equalCollectiveSlope2": "1707199361733/875000000000",
+      "equalCollectiveSlope": [
+        "1396812437243",
+        "1396812437244"
+      ],
+      "oneEscapeKappa2": "39394428217805983492590575211772983/29539201028527114428984812500000000",
+      "oneEscapeKappa": [
+        "1154829923141",
+        "1154829923142"
+      ],
+      "oracleExteriorMarginTicks": "166815684837",
+      "oldFUnequalRay": {
+        "maxKappa2": "2950395532131/3062500000000",
+        "maxKappa": [
+          "981526596415",
+          "981526596416"
+        ],
+        "minCBracket": [
+          "366379558934",
+          "366379558936"
+        ]
+      }
+    },
+    "goal": {
+      "target": "-153599908819/125000000000",
+      "equalCollectiveSlope2": "1700199361733/875000000000",
+      "equalCollectiveSlope": [
+        "1393945832820",
+        "1393945832821"
+      ],
+      "oneEscapeKappa2": "38921801001349549661726818211772983/29539201028527114428984812500000000",
+      "oneEscapeKappa": [
+        "1147881592927",
+        "1147881592928"
+      ],
+      "oracleExteriorMarginTicks": "158815684837",
+      "oldFUnequalRay": {
+        "maxKappa2": "2901395532131/3062500000000",
+        "maxKappa": [
+          "973341902658",
+          "973341902659"
+        ],
+        "minCBracket": [
+          "370471905813",
+          "370471905814"
+        ]
+      }
+    },
+    "JC": {
+      "target": "-917559/781250",
+      "equalCollectiveSlope2": "10329163/5468750",
+      "equalCollectiveSlope": [
+        "1374322099904",
+        "1374322099905"
+      ],
+      "oneEscapeKappa2": "223202753906196075383185977913/184620006428294465181155078125",
+      "oneEscapeKappa": [
+        "1099538380539",
+        "1099538380540"
+      ],
+      "oracleExteriorMarginTicks": "104491934285",
+      "oldFUnequalRay": {
+        "maxKappa2": "16054141/19140625",
+        "maxKappa": [
+          "915831293616",
+          "915831293617"
+        ],
+        "minCBracket": [
+          "399227210334",
+          "399227210335"
+        ]
+      }
+    },
+    "siglo": {
+      "target": "-14681/12500",
+      "equalCollectiveSlope2": "165267/87500",
+      "equalCollectiveSlope": [
+        "1374323729797",
+        "1374323729798"
+      ],
+      "oneEscapeKappa2": "3571270529623258766425504017/2953920102852711442898481250",
+      "oneEscapeKappa": [
+        "1099542454968",
+        "1099542454969"
+      ],
+      "oracleExteriorMarginTicks": "104496414285",
+      "oldFUnequalRay": {
+        "maxKappa2": "256869/306250",
+        "maxKappa": [
+          "915836185334",
+          "915836185335"
+        ],
+        "minCBracket": [
+          "399224764475",
+          "399224764476"
+        ]
+      }
+    },
+    "U": {
+      "target": "-293137486509/250000000000",
+      "equalCollectiveSlope2": "3301962405563/1750000000000",
+      "equalCollectiveSlope": [
+        "1373621367161",
+        "1373621367162"
+      ],
+      "oneEscapeKappa2": "71197361584311168791369505404554313/59078402057054228857969625000000000",
+      "oneEscapeKappa": [
+        "1097785726975",
+        "1097785726976"
+      ],
+      "oracleExteriorMarginTicks": "102566360321",
+      "oldFUnequalRay": {
+        "maxKappa2": "5113736838941/6125000000000",
+        "maxKappa": [
+          "913726332355",
+          "913726332356"
+        ],
+        "minCBracket": [
+          "400279690964",
+          "400279690966"
+        ]
+      }
+    }
+  },
+  "oldF": [
+    {
+      "c": "1/4",
+      "unequalRayCap": "-585/392",
+      "outwardUpper": "-1492346938775",
+      "fails": {
+        "old": true,
+        "L": true,
+        "goal": true,
+        "JC": true,
+        "siglo": true,
+        "U": true
+      }
+    },
+    {
+      "c": "1/3",
+      "unequalRayCap": "-575/441",
+      "outwardUpper": "-1303854875283",
+      "fails": {
+        "old": true,
+        "L": true,
+        "goal": true,
+        "JC": true,
+        "siglo": true,
+        "U": true
+      }
+    },
+    {
+      "c": "1/2",
+      "unequalRayCap": "-99/98",
+      "outwardUpper": "-1010204081632",
+      "fails": {
+        "old": false,
+        "L": false,
+        "goal": false,
+        "JC": false,
+        "siglo": false,
+        "U": false
+      }
+    }
+  ],
+  "alphaBracket": [
+    "8/5",
+    "161/100"
+  ],
+  "bBracket": [
+    "3/5",
+    "61/100"
+  ],
+  "gAbs": "261/100",
+  "Rmax": "33/32",
+  "eyBound": "1017641/1210000",
+  "base": "-403742794068802314185148/472627216456433830863757",
+  "oracleExteriorLower": "-74898851/70000000",
+  "oracleExteriorLowerTick": "-1069983585715",
+  "rows": [
+    {
+      "delta": "1/16",
+      "exactGuardApplies": true,
+      "cap": "-4369356647821385954657070066763/857818397868427403017718955000",
+      "capUpperTick": "-5093568357450",
+      "oldFails": true,
+      "rank5Fails": true
+    },
+    {
+      "delta": "1/8",
+      "exactGuardApplies": true,
+      "cap": "-2310592492937160187414544574763/857818397868427403017718955000",
+      "capUpperTick": "-2693568357450",
+      "oldFails": true,
+      "rank5Fails": true
+    },
+    {
+      "delta": "1/6",
+      "exactGuardApplies": true,
+      "cap": "-1795901454216103745603913201763/857818397868427403017718955000",
+      "capUpperTick": "-2093568357450",
+      "oldFails": true,
+      "rank5Fails": true
+    },
+    {
+      "delta": "1/4",
+      "exactGuardApplies": true,
+      "cap": "-1281210415495047303793281828763/857818397868427403017718955000",
+      "capUpperTick": "-1493568357450",
+      "oldFails": true,
+      "rank5Fails": true
+    },
+    {
+      "delta": "1/1",
+      "exactGuardApplies": false,
+      "cap": null,
+      "capUpperTick": null,
+      "oldFails": false,
+      "rank5Fails": false
+    },
+    {
+      "delta": "2/1",
+      "exactGuardApplies": false,
+      "cap": null,
+      "capUpperTick": null,
+      "oldFails": false,
+      "rank5Fails": false
+    }
+  ],
+  "alternateExpUpper": "11903919037301/6468000000000",
+  "alternateExpGuard": "1032080962699/6468000000000",
+  "status": "all common exact rows match"
+}

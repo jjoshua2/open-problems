@@ -1,0 +1,1491 @@
+[
+  {
+    "N": 54,
+    "M": 15,
+    "u": {
+      "k": 5,
+      "rem": 9,
+      "fullSize": 24,
+      "choose": 9,
+      "hole": false,
+      "out": 4028,
+      "total": "1307504"
+    },
+    "d": {
+      "k": 2,
+      "rem": 5,
+      "fullSize": 12,
+      "choose": 5,
+      "hole": false,
+      "out": 171,
+      "total": "792"
+    },
+    "total": "1035543168",
+    "momenta": 9664,
+    "maxNorm2": 285,
+    "stars": [
+      {
+        "shape": "1,0,0",
+        "count": 6,
+        "determinants": "17109552"
+      },
+      {
+        "shape": "1,1,1",
+        "count": 8,
+        "determinants": "21144192"
+      },
+      {
+        "shape": "10,1,0",
+        "count": 24,
+        "determinants": "1045008"
+      },
+      {
+        "shape": "10,10,1",
+        "count": 24,
+        "determinants": "6240"
+      },
+      {
+        "shape": "10,10,3",
+        "count": 24,
+        "determinants": "3792"
+      },
+      {
+        "shape": "10,10,5",
+        "count": 24,
+        "determinants": "1200"
+      },
+      {
+        "shape": "10,10,7",
+        "count": 24,
+        "determinants": "192"
+      },
+      {
+        "shape": "10,2,1",
+        "count": 48,
+        "determinants": "1748880"
+      },
+      {
+        "shape": "10,3,0",
+        "count": 24,
+        "determinants": "729888"
+      },
+      {
+        "shape": "10,3,2",
+        "count": 48,
+        "determinants": "1217040"
+      },
+      {
+        "shape": "10,4,1",
+        "count": 48,
+        "determinants": "1013712"
+      },
+      {
+        "shape": "10,4,3",
+        "count": 48,
+        "determinants": "697584"
+      },
+      {
+        "shape": "10,5,0",
+        "count": 24,
+        "determinants": "348552"
+      },
+      {
+        "shape": "10,5,2",
+        "count": 48,
+        "determinants": "577200"
+      },
+      {
+        "shape": "10,5,4",
+        "count": 48,
+        "determinants": "322368"
+      },
+      {
+        "shape": "10,6,1",
+        "count": 48,
+        "determinants": "393696"
+      },
+      {
+        "shape": "10,6,3",
+        "count": 48,
+        "determinants": "265296"
+      },
+      {
+        "shape": "10,6,5",
+        "count": 48,
+        "determinants": "116448"
+      },
+      {
+        "shape": "10,7,0",
+        "count": 24,
+        "determinants": "108888"
+      },
+      {
+        "shape": "10,7,2",
+        "count": 48,
+        "determinants": "177984"
+      },
+      {
+        "shape": "10,7,4",
+        "count": 48,
+        "determinants": "95088"
+      },
+      {
+        "shape": "10,7,6",
+        "count": 48,
+        "determinants": "31776"
+      },
+      {
+        "shape": "10,8,1",
+        "count": 48,
+        "determinants": "95808"
+      },
+      {
+        "shape": "10,8,3",
+        "count": 48,
+        "determinants": "61968"
+      },
+      {
+        "shape": "10,8,5",
+        "count": 48,
+        "determinants": "25104"
+      },
+      {
+        "shape": "10,8,7",
+        "count": 48,
+        "determinants": "5760"
+      },
+      {
+        "shape": "10,9,0",
+        "count": 24,
+        "determinants": "20208"
+      },
+      {
+        "shape": "10,9,2",
+        "count": 48,
+        "determinants": "32016"
+      },
+      {
+        "shape": "10,9,4",
+        "count": 48,
+        "determinants": "15936"
+      },
+      {
+        "shape": "10,9,6",
+        "count": 48,
+        "determinants": "4320"
+      },
+      {
+        "shape": "10,9,8",
+        "count": 48,
+        "determinants": "576"
+      },
+      {
+        "shape": "11,0,0",
+        "count": 6,
+        "determinants": "99792"
+      },
+      {
+        "shape": "11,1,1",
+        "count": 24,
+        "determinants": "364224"
+      },
+      {
+        "shape": "11,10,0",
+        "count": 24,
+        "determinants": "1728"
+      },
+      {
+        "shape": "11,10,2",
+        "count": 48,
+        "determinants": "2784"
+      },
+      {
+        "shape": "11,10,4",
+        "count": 48,
+        "determinants": "1152"
+      },
+      {
+        "shape": "11,10,6",
+        "count": 48,
+        "determinants": "192"
+      },
+      {
+        "shape": "11,11,1",
+        "count": 24,
+        "determinants": "336"
+      },
+      {
+        "shape": "11,11,3",
+        "count": 24,
+        "determinants": "192"
+      },
+      {
+        "shape": "11,11,5",
+        "count": 24,
+        "determinants": "48"
+      },
+      {
+        "shape": "11,2,0",
+        "count": 24,
+        "determinants": "332040"
+      },
+      {
+        "shape": "11,2,2",
+        "count": 24,
+        "determinants": "275520"
+      },
+      {
+        "shape": "11,3,1",
+        "count": 48,
+        "determinants": "500064"
+      },
+      {
+        "shape": "11,3,3",
+        "count": 24,
+        "determinants": "169968"
+      },
+      {
+        "shape": "11,4,0",
+        "count": 24,
+        "determinants": "187344"
+      },
+      {
+        "shape": "11,4,2",
+        "count": 48,
+        "determinants": "309072"
+      },
+      {
+        "shape": "11,4,4",
+        "count": 24,
+        "determinants": "84576"
+      },
+      {
+        "shape": "11,5,1",
+        "count": 48,
+        "determinants": "230448"
+      },
+      {
+        "shape": "11,5,3",
+        "count": 48,
+        "determinants": "154032"
+      },
+      {
+        "shape": "11,5,5",
+        "count": 24,
+        "determinants": "33168"
+      },
+      {
+        "shape": "11,6,0",
+        "count": 24,
+        "determinants": "69600"
+      },
+      {
+        "shape": "11,6,2",
+        "count": 48,
+        "determinants": "113952"
+      },
+      {
+        "shape": "11,6,4",
+        "count": 48,
+        "determinants": "59520"
+      },
+      {
+        "shape": "11,6,6",
+        "count": 24,
+        "determinants": "9696"
+      },
+      {
+        "shape": "11,7,1",
+        "count": 48,
+        "determinants": "67104"
+      },
+      {
+        "shape": "11,7,3",
+        "count": 48,
+        "determinants": "43200"
+      },
+      {
+        "shape": "11,7,5",
+        "count": 48,
+        "determinants": "17328"
+      },
+      {
+        "shape": "11,7,7",
+        "count": 24,
+        "determinants": "1920"
+      },
+      {
+        "shape": "11,8,0",
+        "count": 24,
+        "determinants": "15600"
+      },
+      {
+        "shape": "11,8,2",
+        "count": 48,
+        "determinants": "25056"
+      },
+      {
+        "shape": "11,8,4",
+        "count": 48,
+        "determinants": "12048"
+      },
+      {
+        "shape": "11,8,6",
+        "count": 48,
+        "determinants": "3456"
+      },
+      {
+        "shape": "11,8,8",
+        "count": 24,
+        "determinants": "192"
+      },
+      {
+        "shape": "11,9,1",
+        "count": 48,
+        "determinants": "10944"
+      },
+      {
+        "shape": "11,9,3",
+        "count": 48,
+        "determinants": "6672"
+      },
+      {
+        "shape": "11,9,5",
+        "count": 48,
+        "determinants": "2304"
+      },
+      {
+        "shape": "11,9,7",
+        "count": 48,
+        "determinants": "336"
+      },
+      {
+        "shape": "12,1,0",
+        "count": 24,
+        "determinants": "117792"
+      },
+      {
+        "shape": "12,10,1",
+        "count": 48,
+        "determinants": "624"
+      },
+      {
+        "shape": "12,10,3",
+        "count": 48,
+        "determinants": "336"
+      },
+      {
+        "shape": "12,10,5",
+        "count": 48,
+        "determinants": "96"
+      },
+      {
+        "shape": "12,11,0",
+        "count": 24,
+        "determinants": "24"
+      },
+      {
+        "shape": "12,11,2",
+        "count": 48,
+        "determinants": "96"
+      },
+      {
+        "shape": "12,2,1",
+        "count": 48,
+        "determinants": "193296"
+      },
+      {
+        "shape": "12,3,0",
+        "count": 24,
+        "determinants": "79416"
+      },
+      {
+        "shape": "12,3,2",
+        "count": 48,
+        "determinants": "129216"
+      },
+      {
+        "shape": "12,4,1",
+        "count": 48,
+        "determinants": "105456"
+      },
+      {
+        "shape": "12,4,3",
+        "count": 48,
+        "determinants": "69264"
+      },
+      {
+        "shape": "12,5,0",
+        "count": 24,
+        "determinants": "34920"
+      },
+      {
+        "shape": "12,5,2",
+        "count": 48,
+        "determinants": "56400"
+      },
+      {
+        "shape": "12,5,4",
+        "count": 48,
+        "determinants": "29136"
+      },
+      {
+        "shape": "12,6,1",
+        "count": 48,
+        "determinants": "36576"
+      },
+      {
+        "shape": "12,6,3",
+        "count": 48,
+        "determinants": "23424"
+      },
+      {
+        "shape": "12,6,5",
+        "count": 48,
+        "determinants": "8928"
+      },
+      {
+        "shape": "12,7,0",
+        "count": 24,
+        "determinants": "9336"
+      },
+      {
+        "shape": "12,7,2",
+        "count": 48,
+        "determinants": "14880"
+      },
+      {
+        "shape": "12,7,4",
+        "count": 48,
+        "determinants": "7008"
+      },
+      {
+        "shape": "12,7,6",
+        "count": 48,
+        "determinants": "1920"
+      },
+      {
+        "shape": "12,8,1",
+        "count": 48,
+        "determinants": "7344"
+      },
+      {
+        "shape": "12,8,3",
+        "count": 48,
+        "determinants": "4320"
+      },
+      {
+        "shape": "12,8,5",
+        "count": 48,
+        "determinants": "1536"
+      },
+      {
+        "shape": "12,8,7",
+        "count": 48,
+        "determinants": "192"
+      },
+      {
+        "shape": "12,9,0",
+        "count": 24,
+        "determinants": "1344"
+      },
+      {
+        "shape": "12,9,2",
+        "count": 48,
+        "determinants": "1968"
+      },
+      {
+        "shape": "12,9,4",
+        "count": 48,
+        "determinants": "864"
+      },
+      {
+        "shape": "12,9,6",
+        "count": 48,
+        "determinants": "192"
+      },
+      {
+        "shape": "13,0,0",
+        "count": 6,
+        "determinants": "7776"
+      },
+      {
+        "shape": "13,1,1",
+        "count": 24,
+        "determinants": "28080"
+      },
+      {
+        "shape": "13,10,0",
+        "count": 24,
+        "determinants": "48"
+      },
+      {
+        "shape": "13,10,4",
+        "count": 48,
+        "determinants": "48"
+      },
+      {
+        "shape": "13,2,0",
+        "count": 24,
+        "determinants": "25128"
+      },
+      {
+        "shape": "13,2,2",
+        "count": 24,
+        "determinants": "20016"
+      },
+      {
+        "shape": "13,3,1",
+        "count": 48,
+        "determinants": "36576"
+      },
+      {
+        "shape": "13,3,3",
+        "count": 24,
+        "determinants": "11568"
+      },
+      {
+        "shape": "13,4,0",
+        "count": 24,
+        "determinants": "13440"
+      },
+      {
+        "shape": "13,4,2",
+        "count": 48,
+        "determinants": "20976"
+      },
+      {
+        "shape": "13,4,4",
+        "count": 24,
+        "determinants": "5472"
+      },
+      {
+        "shape": "13,5,1",
+        "count": 48,
+        "determinants": "14736"
+      },
+      {
+        "shape": "13,5,3",
+        "count": 48,
+        "determinants": "9120"
+      },
+      {
+        "shape": "13,5,5",
+        "count": 24,
+        "determinants": "1584"
+      },
+      {
+        "shape": "13,6,0",
+        "count": 24,
+        "determinants": "4224"
+      },
+      {
+        "shape": "13,6,2",
+        "count": 48,
+        "determinants": "6384"
+      },
+      {
+        "shape": "13,6,4",
+        "count": 48,
+        "determinants": "3168"
+      },
+      {
+        "shape": "13,6,6",
+        "count": 24,
+        "determinants": "336"
+      },
+      {
+        "shape": "13,7,1",
+        "count": 48,
+        "determinants": "3648"
+      },
+      {
+        "shape": "13,7,3",
+        "count": 48,
+        "determinants": "2112"
+      },
+      {
+        "shape": "13,7,5",
+        "count": 48,
+        "determinants": "624"
+      },
+      {
+        "shape": "13,7,7",
+        "count": 24,
+        "determinants": "48"
+      },
+      {
+        "shape": "13,8,0",
+        "count": 24,
+        "determinants": "744"
+      },
+      {
+        "shape": "13,8,2",
+        "count": 48,
+        "determinants": "960"
+      },
+      {
+        "shape": "13,8,4",
+        "count": 48,
+        "determinants": "480"
+      },
+      {
+        "shape": "13,8,6",
+        "count": 48,
+        "determinants": "96"
+      },
+      {
+        "shape": "13,9,1",
+        "count": 48,
+        "determinants": "384"
+      },
+      {
+        "shape": "13,9,3",
+        "count": 48,
+        "determinants": "192"
+      },
+      {
+        "shape": "13,9,5",
+        "count": 48,
+        "determinants": "48"
+      },
+      {
+        "shape": "14,1,0",
+        "count": 24,
+        "determinants": "5592"
+      },
+      {
+        "shape": "14,2,1",
+        "count": 48,
+        "determinants": "8880"
+      },
+      {
+        "shape": "14,3,0",
+        "count": 24,
+        "determinants": "3672"
+      },
+      {
+        "shape": "14,3,2",
+        "count": 48,
+        "determinants": "5568"
+      },
+      {
+        "shape": "14,4,1",
+        "count": 48,
+        "determinants": "4080"
+      },
+      {
+        "shape": "14,4,3",
+        "count": 48,
+        "determinants": "2448"
+      },
+      {
+        "shape": "14,5,0",
+        "count": 24,
+        "determinants": "1392"
+      },
+      {
+        "shape": "14,5,2",
+        "count": 48,
+        "determinants": "2064"
+      },
+      {
+        "shape": "14,5,4",
+        "count": 48,
+        "determinants": "912"
+      },
+      {
+        "shape": "14,6,1",
+        "count": 48,
+        "determinants": "1104"
+      },
+      {
+        "shape": "14,6,3",
+        "count": 48,
+        "determinants": "672"
+      },
+      {
+        "shape": "14,6,5",
+        "count": 48,
+        "determinants": "192"
+      },
+      {
+        "shape": "14,7,0",
+        "count": 24,
+        "determinants": "264"
+      },
+      {
+        "shape": "14,7,2",
+        "count": 48,
+        "determinants": "336"
+      },
+      {
+        "shape": "14,7,4",
+        "count": 48,
+        "determinants": "96"
+      },
+      {
+        "shape": "14,8,1",
+        "count": 48,
+        "determinants": "192"
+      },
+      {
+        "shape": "14,8,3",
+        "count": 48,
+        "determinants": "96"
+      },
+      {
+        "shape": "14,8,5",
+        "count": 48,
+        "determinants": "48"
+      },
+      {
+        "shape": "14,9,0",
+        "count": 24,
+        "determinants": "24"
+      },
+      {
+        "shape": "15,0,0",
+        "count": 6,
+        "determinants": "144"
+      },
+      {
+        "shape": "15,1,1",
+        "count": 24,
+        "determinants": "720"
+      },
+      {
+        "shape": "15,2,0",
+        "count": 24,
+        "determinants": "576"
+      },
+      {
+        "shape": "15,2,2",
+        "count": 24,
+        "determinants": "528"
+      },
+      {
+        "shape": "15,3,1",
+        "count": 48,
+        "determinants": "768"
+      },
+      {
+        "shape": "15,3,3",
+        "count": 24,
+        "determinants": "144"
+      },
+      {
+        "shape": "15,4,0",
+        "count": 24,
+        "determinants": "240"
+      },
+      {
+        "shape": "15,4,2",
+        "count": 48,
+        "determinants": "432"
+      },
+      {
+        "shape": "15,4,4",
+        "count": 24,
+        "determinants": "96"
+      },
+      {
+        "shape": "15,5,1",
+        "count": 48,
+        "determinants": "192"
+      },
+      {
+        "shape": "15,5,3",
+        "count": 48,
+        "determinants": "48"
+      },
+      {
+        "shape": "15,6,0",
+        "count": 24,
+        "determinants": "48"
+      },
+      {
+        "shape": "15,6,2",
+        "count": 48,
+        "determinants": "96"
+      },
+      {
+        "shape": "15,6,4",
+        "count": 48,
+        "determinants": "48"
+      },
+      {
+        "shape": "15,7,1",
+        "count": 48,
+        "determinants": "48"
+      },
+      {
+        "shape": "16,1,0",
+        "count": 24,
+        "determinants": "48"
+      },
+      {
+        "shape": "16,2,1",
+        "count": 48,
+        "determinants": "48"
+      },
+      {
+        "shape": "16,3,0",
+        "count": 24,
+        "determinants": "48"
+      },
+      {
+        "shape": "16,3,2",
+        "count": 48,
+        "determinants": "48"
+      },
+      {
+        "shape": "2,1,0",
+        "count": 24,
+        "determinants": "58779552"
+      },
+      {
+        "shape": "2,2,1",
+        "count": 24,
+        "determinants": "50441520"
+      },
+      {
+        "shape": "3,0,0",
+        "count": 6,
+        "determinants": "12605880"
+      },
+      {
+        "shape": "3,1,1",
+        "count": 24,
+        "determinants": "46698576"
+      },
+      {
+        "shape": "3,2,0",
+        "count": 24,
+        "determinants": "43235880"
+      },
+      {
+        "shape": "3,2,2",
+        "count": 24,
+        "determinants": "37040496"
+      },
+      {
+        "shape": "3,3,1",
+        "count": 24,
+        "determinants": "34263168"
+      },
+      {
+        "shape": "3,3,3",
+        "count": 8,
+        "determinants": "8349744"
+      },
+      {
+        "shape": "4,1,0",
+        "count": 24,
+        "determinants": "37001544"
+      },
+      {
+        "shape": "4,2,1",
+        "count": 48,
+        "determinants": "63345696"
+      },
+      {
+        "shape": "4,3,0",
+        "count": 24,
+        "determinants": "27079488"
+      },
+      {
+        "shape": "4,3,2",
+        "count": 48,
+        "determinants": "46273632"
+      },
+      {
+        "shape": "4,4,1",
+        "count": 24,
+        "determinants": "19731312"
+      },
+      {
+        "shape": "4,4,3",
+        "count": 24,
+        "determinants": "14331120"
+      },
+      {
+        "shape": "5,0,0",
+        "count": 6,
+        "determinants": "6753960"
+      },
+      {
+        "shape": "5,1,1",
+        "count": 24,
+        "determinants": "24978000"
+      },
+      {
+        "shape": "5,2,0",
+        "count": 24,
+        "determinants": "23086176"
+      },
+      {
+        "shape": "5,2,2",
+        "count": 24,
+        "determinants": "19707648"
+      },
+      {
+        "shape": "5,3,1",
+        "count": 48,
+        "determinants": "36397632"
+      },
+      {
+        "shape": "5,3,3",
+        "count": 24,
+        "determinants": "13205424"
+      },
+      {
+        "shape": "5,4,0",
+        "count": 24,
+        "determinants": "14305080"
+      },
+      {
+        "shape": "5,4,2",
+        "count": 48,
+        "determinants": "24349536"
+      },
+      {
+        "shape": "5,4,4",
+        "count": 24,
+        "determinants": "7449792"
+      },
+      {
+        "shape": "5,5,1",
+        "count": 24,
+        "determinants": "9520848"
+      },
+      {
+        "shape": "5,5,3",
+        "count": 24,
+        "determinants": "6850464"
+      },
+      {
+        "shape": "5,5,5",
+        "count": 8,
+        "determinants": "1162560"
+      },
+      {
+        "shape": "6,1,0",
+        "count": 24,
+        "determinants": "16725000"
+      },
+      {
+        "shape": "6,2,1",
+        "count": 48,
+        "determinants": "28503792"
+      },
+      {
+        "shape": "6,3,0",
+        "count": 24,
+        "determinants": "12129672"
+      },
+      {
+        "shape": "6,3,2",
+        "count": 48,
+        "determinants": "20626560"
+      },
+      {
+        "shape": "6,4,1",
+        "count": 48,
+        "determinants": "17506896"
+      },
+      {
+        "shape": "6,4,3",
+        "count": 48,
+        "determinants": "12583968"
+      },
+      {
+        "shape": "6,5,0",
+        "count": 24,
+        "determinants": "6283584"
+      },
+      {
+        "shape": "6,5,2",
+        "count": 48,
+        "determinants": "10637280"
+      },
+      {
+        "shape": "6,5,4",
+        "count": 48,
+        "determinants": "6396960"
+      },
+      {
+        "shape": "6,6,1",
+        "count": 24,
+        "determinants": "3784656"
+      },
+      {
+        "shape": "6,6,3",
+        "count": 24,
+        "determinants": "2687712"
+      },
+      {
+        "shape": "6,6,5",
+        "count": 24,
+        "determinants": "1329984"
+      },
+      {
+        "shape": "7,0,0",
+        "count": 6,
+        "determinants": "2556168"
+      },
+      {
+        "shape": "7,1,1",
+        "count": 24,
+        "determinants": "9426816"
+      },
+      {
+        "shape": "7,2,0",
+        "count": 24,
+        "determinants": "8688048"
+      },
+      {
+        "shape": "7,2,2",
+        "count": 24,
+        "determinants": "7373328"
+      },
+      {
+        "shape": "7,3,1",
+        "count": 48,
+        "determinants": "13575792"
+      },
+      {
+        "shape": "7,3,3",
+        "count": 24,
+        "determinants": "4863264"
+      },
+      {
+        "shape": "7,4,0",
+        "count": 24,
+        "determinants": "5287536"
+      },
+      {
+        "shape": "7,4,2",
+        "count": 48,
+        "determinants": "8941680"
+      },
+      {
+        "shape": "7,4,4",
+        "count": 24,
+        "determinants": "2679504"
+      },
+      {
+        "shape": "7,5,1",
+        "count": 48,
+        "determinants": "6929568"
+      },
+      {
+        "shape": "7,5,3",
+        "count": 48,
+        "determinants": "4914240"
+      },
+      {
+        "shape": "7,5,5",
+        "count": 24,
+        "determinants": "1213584"
+      },
+      {
+        "shape": "7,6,0",
+        "count": 24,
+        "determinants": "2248968"
+      },
+      {
+        "shape": "7,6,2",
+        "count": 48,
+        "determinants": "3778320"
+      },
+      {
+        "shape": "7,6,4",
+        "count": 48,
+        "determinants": "2216736"
+      },
+      {
+        "shape": "7,6,6",
+        "count": 24,
+        "determinants": "440736"
+      },
+      {
+        "shape": "7,7,1",
+        "count": 24,
+        "determinants": "1208496"
+      },
+      {
+        "shape": "7,7,3",
+        "count": 24,
+        "determinants": "841632"
+      },
+      {
+        "shape": "7,7,5",
+        "count": 24,
+        "determinants": "400320"
+      },
+      {
+        "shape": "7,7,7",
+        "count": 8,
+        "determinants": "40992"
+      },
+      {
+        "shape": "8,1,0",
+        "count": 24,
+        "determinants": "5216808"
+      },
+      {
+        "shape": "8,2,1",
+        "count": 48,
+        "determinants": "8826480"
+      },
+      {
+        "shape": "8,3,0",
+        "count": 24,
+        "determinants": "3727896"
+      },
+      {
+        "shape": "8,3,2",
+        "count": 48,
+        "determinants": "6290208"
+      },
+      {
+        "shape": "8,4,1",
+        "count": 48,
+        "determinants": "5300880"
+      },
+      {
+        "shape": "8,4,3",
+        "count": 48,
+        "determinants": "3745680"
+      },
+      {
+        "shape": "8,5,0",
+        "count": 24,
+        "determinants": "1872624"
+      },
+      {
+        "shape": "8,5,2",
+        "count": 48,
+        "determinants": "3141600"
+      },
+      {
+        "shape": "8,5,4",
+        "count": 48,
+        "determinants": "1837488"
+      },
+      {
+        "shape": "8,6,1",
+        "count": 48,
+        "determinants": "2199600"
+      },
+      {
+        "shape": "8,6,3",
+        "count": 48,
+        "determinants": "1530288"
+      },
+      {
+        "shape": "8,6,5",
+        "count": 48,
+        "determinants": "725520"
+      },
+      {
+        "shape": "8,7,0",
+        "count": 24,
+        "determinants": "635832"
+      },
+      {
+        "shape": "8,7,2",
+        "count": 48,
+        "determinants": "1056336"
+      },
+      {
+        "shape": "8,7,4",
+        "count": 48,
+        "determinants": "598320"
+      },
+      {
+        "shape": "8,7,6",
+        "count": 48,
+        "determinants": "222768"
+      },
+      {
+        "shape": "8,8,1",
+        "count": 24,
+        "determinants": "298656"
+      },
+      {
+        "shape": "8,8,3",
+        "count": 24,
+        "determinants": "202080"
+      },
+      {
+        "shape": "8,8,5",
+        "count": 24,
+        "determinants": "90624"
+      },
+      {
+        "shape": "8,8,7",
+        "count": 24,
+        "determinants": "24864"
+      },
+      {
+        "shape": "9,0,0",
+        "count": 6,
+        "determinants": "648456"
+      },
+      {
+        "shape": "9,1,1",
+        "count": 24,
+        "determinants": "2378208"
+      },
+      {
+        "shape": "9,2,0",
+        "count": 24,
+        "determinants": "2183208"
+      },
+      {
+        "shape": "9,2,2",
+        "count": 24,
+        "determinants": "1834560"
+      },
+      {
+        "shape": "9,3,1",
+        "count": 48,
+        "determinants": "3363888"
+      },
+      {
+        "shape": "9,3,3",
+        "count": 24,
+        "determinants": "1182096"
+      },
+      {
+        "shape": "9,4,0",
+        "count": 24,
+        "determinants": "1292448"
+      },
+      {
+        "shape": "9,4,2",
+        "count": 48,
+        "determinants": "2161584"
+      },
+      {
+        "shape": "9,4,4",
+        "count": 24,
+        "determinants": "627168"
+      },
+      {
+        "shape": "9,5,1",
+        "count": 48,
+        "determinants": "1649952"
+      },
+      {
+        "shape": "9,5,3",
+        "count": 48,
+        "determinants": "1144368"
+      },
+      {
+        "shape": "9,5,5",
+        "count": 24,
+        "determinants": "268368"
+      },
+      {
+        "shape": "9,6,0",
+        "count": 24,
+        "determinants": "522072"
+      },
+      {
+        "shape": "9,6,2",
+        "count": 48,
+        "determinants": "865056"
+      },
+      {
+        "shape": "9,6,4",
+        "count": 48,
+        "determinants": "487920"
+      },
+      {
+        "shape": "9,6,6",
+        "count": 24,
+        "determinants": "89904"
+      },
+      {
+        "shape": "9,7,1",
+        "count": 48,
+        "determinants": "538704"
+      },
+      {
+        "shape": "9,7,3",
+        "count": 48,
+        "determinants": "364752"
+      },
+      {
+        "shape": "9,7,5",
+        "count": 48,
+        "determinants": "162816"
+      },
+      {
+        "shape": "9,7,7",
+        "count": 24,
+        "determinants": "22368"
+      },
+      {
+        "shape": "9,8,0",
+        "count": 24,
+        "determinants": "136032"
+      },
+      {
+        "shape": "9,8,2",
+        "count": 48,
+        "determinants": "221616"
+      },
+      {
+        "shape": "9,8,4",
+        "count": 48,
+        "determinants": "119424"
+      },
+      {
+        "shape": "9,8,6",
+        "count": 48,
+        "determinants": "40032"
+      },
+      {
+        "shape": "9,8,8",
+        "count": 24,
+        "determinants": "3744"
+      },
+      {
+        "shape": "9,9,1",
+        "count": 24,
+        "determinants": "53424"
+      },
+      {
+        "shape": "9,9,3",
+        "count": 24,
+        "determinants": "34848"
+      },
+      {
+        "shape": "9,9,5",
+        "count": 24,
+        "determinants": "14016"
+      },
+      {
+        "shape": "9,9,7",
+        "count": 24,
+        "determinants": "3216"
+      },
+      {
+        "shape": "9,9,9",
+        "count": 8,
+        "determinants": "96"
+      }
+    ]
+  },
+  {
+    "N": 66,
+    "M": 23,
+    "u": {
+      "k": 5,
+      "rem": 23,
+      "fullSize": 24,
+      "choose": 1,
+      "hole": true,
+      "out": 24,
+      "total": "24"
+    },
+    "d": {
+      "k": 2,
+      "rem": 3,
+      "fullSize": 12,
+      "choose": 3,
+      "hole": false,
+      "out": 87,
+      "total": "220"
+    },
+    "total": "5280",
+    "momenta": 362,
+    "maxNorm2": 29,
+    "stars": [
+      {
+        "shape": "1,0,0",
+        "count": 6,
+        "determinants": "432"
+      },
+      {
+        "shape": "1,1,1",
+        "count": 8,
+        "determinants": "480"
+      },
+      {
+        "shape": "2,1,0",
+        "count": 24,
+        "determinants": "1176"
+      },
+      {
+        "shape": "2,2,1",
+        "count": 24,
+        "determinants": "768"
+      },
+      {
+        "shape": "3,0,0",
+        "count": 6,
+        "determinants": "216"
+      },
+      {
+        "shape": "3,1,1",
+        "count": 24,
+        "determinants": "576"
+      },
+      {
+        "shape": "3,2,0",
+        "count": 24,
+        "determinants": "480"
+      },
+      {
+        "shape": "3,2,2",
+        "count": 24,
+        "determinants": "240"
+      },
+      {
+        "shape": "3,3,1",
+        "count": 24,
+        "determinants": "144"
+      },
+      {
+        "shape": "4,1,0",
+        "count": 24,
+        "determinants": "264"
+      },
+      {
+        "shape": "4,2,1",
+        "count": 48,
+        "determinants": "288"
+      },
+      {
+        "shape": "4,3,0",
+        "count": 24,
+        "determinants": "72"
+      },
+      {
+        "shape": "4,3,2",
+        "count": 48,
+        "determinants": "48"
+      },
+      {
+        "shape": "5,0,0",
+        "count": 6,
+        "determinants": "24"
+      },
+      {
+        "shape": "5,1,1",
+        "count": 24,
+        "determinants": "48"
+      },
+      {
+        "shape": "5,2,0",
+        "count": 24,
+        "determinants": "24"
+      }
+    ]
+  }
+]

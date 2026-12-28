@@ -1,0 +1,18 @@
+{
+  "kind": "Independent H2 escape constraints and exact-ion oracle FULL PASS only scoped diagnostics; no energy update",
+  "author": "fa1d44dd7523d15647849f7b8ef1716d531e5735",
+  "priorPeer": "f422ab0dedcb1b0d9b39cacf953d718ed6cbf1f8",
+  "files": {
+    "README.md": "a33790444db5e959bea625cbe1af936bd47ff106",
+    "checker.js": "41014985408283d4709745e71c254c67894bac04",
+    "rows.json": "062d8a42cce78e0eec6031f9ba5fa6e4632b2e0f",
+    "source.json": "315d81679e34b44f9d5ad70911c4266df8b907dc"
+  },
+  "replay": {
+    "command": "node checker.js priorInput.json authorRows.json",
+    "priorInput": "0254b6c07d4702f8033794771257a531b0500287",
+    "authorRows": "9b5ebccdd0750a6590f3a630bf74d2a09c7a5e4f",
+    "priorIonLower": "d2b1ddce6d936d34057a9faa0e394054e5e70c2e"
+  },
+  "status": "all common exact values, prior pins and proof scope validated"
+}

@@ -1,0 +1,14 @@
+{
+  "status": "independent FULL PASS",
+  "author": "2aabf854961a2396bb6744620edc7bf0fb47ba6e",
+  "files": {
+    "scalar": "8dcebf7faefbe52ec8e03f12c5473cf0e64333f2",
+    "census.js": "906ad4add2524d6dacfa13877cd05184e167b0d0",
+    "census.json": "89a61bb26b6df1196bc62c37906d3929945fac5c",
+    "README.md": "022fb78e95d8927b970acf4b50e8ec916f8eee27",
+    "independent.md": "97482e33b56fbb4090cd43e7d7d8075084ef1711",
+    "independent.js": "207c62e4f1f100ea2ca2076912e4e2761127c6da",
+    "independent-census.json": "76303c2398c7d8212e5ffa3ceaeb5ce8f2ed15e3",
+    "scalar-independent.json": "adb48cdbba7bd467d4351cefed551cc313373818"
+  }
+}
