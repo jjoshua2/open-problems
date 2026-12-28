@@ -1,0 +1,11 @@
+{
+  "title": "P6 weak direct Fourier sector exact first excitation and k0 uniform ladder",
+  "files": {
+    "input.json": "d9c35a3a5778d8fada04f2c9a82965d77ce0e5f4",
+    "verify.js": "0140739cf8f8809af27c5706414f137b3b694e62",
+    "rows.json": "d0e335a6141878266a90796ebbbc598dbea850e3",
+    "source.json": "728a3cfa4b761728f3d33865ebbd27cea3dc7be6",
+    "proposal.js": "7130928699753af3410563df19c8fba9dc52a692",
+    "README.md": "f504510e2a660d8967dfb40cf7fa284f4e4042eb"
+  }
+}

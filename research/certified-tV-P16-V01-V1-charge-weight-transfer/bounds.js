@@ -1,0 +1,13 @@
+function tvWeakBounds(data,graph,varn){
+const T=10n**12n,F=(a,b)=>a/b-(a<0n&&a%b!==0n?1n:0n),U=(a,b)=>-F(-a,b),N0=BigInt(data.N0),N1=BigInt(data.N1);
+const params=varn===1?{resn:6n,resd:100000000n,e0n:5n,e0d:100000000n,e1n:17n,e1d:1000000n,g0n:177n,g0d:100n,g1n:5n,g1d:1000n,gl:1775941492312n,gu:1775943127013n,otherGap:1780944492312n}:{resn:5n,resd:100000000000n,e0n:4n,e0d:100000000000n,e1n:15n,e1d:1000000000n,g0n:197n,g0d:100n,g1n:5n,g1d:1000n,gl:1975119098111n,gu:1975120715865n,otherGap:1980122098111n};
+let {resn,resd,e0n,e0d,e1n,e1d,g0n,g0d,g1n,g1d,gl,gu,otherGap}=params,checks=[];
+for(let r of data.res){let a=BigInt(r.R)*resd**2n,b=resn**2n*BigInt(r.N)*BigInt(r.D)**2n;if(a>=b)throw Error("resid");checks.push([String(a),String(b)])}
+for(let [en,ed,gn,gd]of [[e0n,e0d,g0n,g0d],[e1n,e1d,g1n,g1d]])if(en**2n*resd**2n*gn**2n<=2n*resn**2n*gd**2n*ed**2n)throw Error("angle");
+let rows=[],pc=x=>{let n=0;for(;x;x&=x-1)n++;return n},re=[1,0,-1,0],im=[0,1,0,-1],masks=0;for(let k=0;k<16;k++){let mx=0;for(let b=0;b<65536;b++)if(pc(b)===5){let x=0,y=0;for(let s=0;s<16;s++)if(b>>s&1){let p=((k%4)*(s%4)+(k>>2)*(s>>2))%4;x+=re[p];y+=im[p]}mx=Math.max(mx,x*x+y*y);masks++}let num=BigInt(data.rows[k].norm),den=16n*N0,err=2n*BigInt(mx)*e0n,ed=16n*e0d;rows.push({k,r:graph.rows[k].r,mx,L:String(F((num*ed-err*den)*T,den*ed)),U:String(U((num*ed+err*den)*T,den*ed))})}
+let w=[];for(let r=1;r<=4;r++){let a=rows.filter(x=>x.r===r),L=a.map(x=>BigInt(x.L)).reduce((x,y)=>x>y?x:y),H=a.map(x=>BigInt(x.U)).reduce((x,y)=>x<y?x:y);if(L>H)throw Error("weight");w.push({r,L:String(L),U:String(H),width:String(H-L)})}
+let dot=BigInt(data.rows[6].dot),tn=dot*dot,td=16n*N0*N1,err=17n*(e0n*e1d+e1n*e0d),ed=8n*e0d*e1d;let TL=F((tn*ed-err*td)*T,td*ed),TU=U((tn*ed+err*td)*T,td*ed),staticU=BigInt(w[2].U),staticL=BigInt(w[2].L),fracL=F(TL*T,staticU),fracU=U(TU*T,staticL);
+const Ekin=BigInt(data.K),Kerr=24n*e0n,KL=F((Ekin*e0d-Kerr*N0)*T,N0*e0d),KU=U((Ekin*e0d+Kerr*N0)*T,N0*e0d);let fsum=w.map(x=>({r:x.r,L:String(F(-KU*BigInt(x.r),32n)),U:String(U(-KL*BigInt(x.r),32n))})),fl=BigInt(fsum[2].L),fu=BigInt(fsum[2].U),R0L=staticL-TU,R0U=staticU-TL,F1L=F(TL*gl,T),F1U=U(TU*gu,T),R1L=fl-F1U,R1U=fu-F1L;
+let rem={R0:[String(R0L),String(R0U)],F1:[String(F1L),String(F1U)],R1:[String(R1L),String(R1U)],R1Fraction:[String(F(R1L*T,fu)),String(U(R1U*T,fl))],remainderMean:[String(F(R1L*T,R0U)),String(U(R1U*T,R0L))]};
+let matched=fsum.map(x=>({r:x.r,U:String(U(BigInt(x.U)*T,x.r===3?gl:otherGap))}));
+return{params:Object.fromEntries(Object.entries(params).map(([k,v])=>[k,String(v)])),checks,masks,rows,w,transition:{L:String(TL),U:String(TU),fracL:String(fracL),fracU:String(fracU)},K:{L:String(KL),U:String(KU)},fsum,rem,matched}}

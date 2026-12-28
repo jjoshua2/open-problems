@@ -1,0 +1,14 @@
+{
+  "author": "f95733aaa647af27d12cbcd55f20ac0abbe0f616",
+  "files": {
+    "independent.js": "9c2b608c0b6770f7b4ad0674dfaa8b3a486fab1d",
+    "independent-rows.json": "8b645be800a6c7b8d1e4cb421b23e44f67e7e815",
+    "INDEPENDENT.md": "d7371cfc58445c6a480f193a464800a5331fdf4f"
+  },
+  "prior": {
+    "weakStronger": "6cb5af705acc586a39e163e3355ea473067a835d",
+    "weakFirst": "fd58e54a486e600ea432e6113af8756a3e4fe2c5",
+    "strongFirst": "e1a76c08389c24bdb8515b38a1a975effffa54a0",
+    "strongK0": "3a869b0c52195ec0c07bef99dcf3547303ed2c26"
+  }
+}
