@@ -1,0 +1,3 @@
+=== Cross-checking C++ libpair.so vs JAX state.py vs verifier-rs26 spin_lattice ===
+sq-12x12-0.44: verifier_bonds=576, JAX_finite=True, max|E_L_host(C++) - E_L_host(rs26)| = 9.66e-13, sample_Psi_E_L/N = -0.511718
+sq-12x12-0.46: verifier_bonds=576, JAX_finite=True, max|E_L_host(C++) - E_L_host(rs26)| = 1.99e-12, sample_Psi_E_L/N = -0.506329
