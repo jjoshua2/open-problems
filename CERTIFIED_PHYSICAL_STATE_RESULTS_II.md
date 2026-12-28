@@ -435,3 +435,7 @@ Na ground ^2S unique fixed spin/full2, first distinct ^2P [−.109493,−.109468
 ## Actual Li Stuttgart scalar spectroscopy (December 27)
 
 Ground ^2S unique orbital/full spin2; first distinct ^2P orbital3/full6; gap [.067345536383,.067421114555] Ha, next separation≥.054874885445; removal [.196036536383,.196037]. All40 radial comparisons and4 exact uppers, p floating intermediate excludes centrifugal, exact upper12 correct. No all-electron/CPP/SOC or phase. [Independent PASS](research/certified-Li-Stuttgart-one-active-singular-spectral/independent/README.md).
+
+## Actual Li BFD first p excitation and full-tail optical oscillator strength (December 27)
+
+Ground ^2S first ^2P, 3 orbital/6 including spin; gap [.067676643323,.067679199609] Ha, next separation≥.054855800391. Exact clipped overlap and positive full-tail ODE comparison using radial node-free s,p eigenstates and gap-derived fidelity: radial dipole M[3.963255451838,4.299021073300] bohr, length-gauge z-polarized oscillator strength f=(2/3)ΔM² **[.708682457431,.833879126692]**. Width/lower17.67% passes 25%; clip24/32 nonwins. Raw origin tangent l1 negative pivot/l2 K≤0, posthoc bounded hybrid reduces same-q p width from76.199609 to1.199609µHa (>63×). No TRK assertion for nonlocal ECP, not all-electron/SOC, static response or experiment. [Independent FULL PASS](research/certified-Li-BFD-radial-optical-line/independent/README.md).

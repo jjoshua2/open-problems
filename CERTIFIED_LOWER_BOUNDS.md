@@ -8488,3 +8488,11 @@ Full one-active scalar singular-origin Stuttgart ECP, all angular channels, 40 s
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Atom/Li_q0_s1_none_stu | -196037/1000000 Ha | -196037/1000000 | ATOM-LI-STU-RADIAL-SPECTRAL | ready; independently exact full scalar ECP lower |
+
+## Actual Li BFD scalar ECP radial spectral lower (December 27)
+
+Full one-active scalar BFD, all angular channels, exact hybrid centrifugal lower, local first-cell constant and outer midpoint tangent. L−.196327 U−.196325643323, width1.356677µHa, lower gain572µHa. Raw pure tangent nonwin, no new cap. [Independent FULL PASS](research/certified-Li-BFD-radial-optical-line/independent/README.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Atom/Li_q0_s1_none_bfd | -196327/1000000 Ha | -196327/1000000 | ATOM-LI-BFD-HYBRID-SPECTRAL | ready; independently exact full scalar ECP lower |

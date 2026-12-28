@@ -745,3 +745,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Singular origin exact affine Coulomb vs Hardy first cell
 
 [Li Stuttgart independent PASS](research/certified-Li-Stuttgart-one-active-singular-spectral/independent/README.md): same 40-bohr two meshes, all 20 selected thresholds identical, so sharper exact origin is a matched nonwin at chosen precision even though physics endpoints close to <.5µHa. No posthoc precision promotion.
+
+## Optical line from certified radial fidelity plus real unbounded tails
+
+[Li BFD independent PASS](research/certified-Li-BFD-radial-optical-line/independent/README.md): exact lower-only angular refinement narrows p energy interval >63×, enabling tight positive excitation oscillator strength via unchanged q, clipped exact dipole Cauchy and radial ODE exponential comparison for unbounded tails. Pure tangent fails at origin; bounded hybrid explicitly posthoc; wider cutoff controls lose. No TRK assumption, transfer to new atoms requires new tail check.

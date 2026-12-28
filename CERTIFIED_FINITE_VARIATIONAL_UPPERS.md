@@ -1654,3 +1654,11 @@ Exact U−.196036536383 Ha, printed nominal−.19602 is higher by 16.536383µHa,
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/Li_q0_s1_none_stu | −.196036536383 Ha | −.196036536383 | Exact full scalar radial hat trial |
+
+## Actual Li BFD scalar one-active variational radial upper (December 27)
+
+U−.196325643323 Ha; overlap optical witness and full radial source exact, no nominal uncertainty/record. [Independent PASS](research/certified-Li-BFD-radial-optical-line/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/Li_q0_s1_none_bfd | −.196325643323 Ha | −.196325643323 | Exact one-active radial |
