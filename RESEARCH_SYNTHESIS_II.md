@@ -833,3 +833,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Cheap single-axis histogram gives full balanced-cut entanglement certificates
 
 [Q4 independent PASS](research/certified-Heisenberg-P16-Q4-all-balanced-histogram-entropy/independent/README.md): SU2 local spin probabilities from magnetic histogram without Gram, exact purity upper and universal balanced rank≥25 for this finite ground. 6435 cuts in58 classes, four independent Gram heldouts precision <.033; one moment-gain material failure. Bound order not actual order. [O4/P10 independent PASS](research/certified-Hubbard-O4-P10-spin-charge-mode-entropy/independent/README.md) complementary signed mode Gram and analytic free covariance: parity cuts show charge suppression/spin enhancement while O4 strip spin nonwin. Geometry matters, no universal phase inference.
+
+## All-cut histogram lower theorem transfers under frustration; point predictor fails
+
+[J1J2 independent heldout PASS](research/certified-J1J2-P16-j04-j06-all-balanced-histogram-heldout/independent/README.md): change to actual colored graph symmetries and retain fixed q. Cheap spin histogram yields rigorous entropy and balanced Schmidt rank lower in all107 classes per coupling, but only4/8 heldout point bounds within .05, prior Heis precision envelope mostly fails, and one unthresholded direction incorrect. Separate certificate validity from predictive calibration. No phase or universal correlation.

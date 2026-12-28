@@ -1,0 +1,46 @@
+[
+  {
+    "ref": "main",
+    "j": "0.4",
+    "sha": "7f6d69d26221c12676462d864f4a884d783a9930",
+    "params": {
+      "J2": 0.4
+    },
+    "n_sites": 16,
+    "boundary": "P",
+    "ed": -35.2734575
+  },
+  {
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "j": "0.4",
+    "sha": "7f6d69d26221c12676462d864f4a884d783a9930",
+    "params": {
+      "J2": 0.4
+    },
+    "n_sites": 16,
+    "boundary": "P",
+    "ed": -35.2734575
+  },
+  {
+    "ref": "main",
+    "j": "0.6",
+    "sha": "4fe5827d2e6a74d86dbe681bd7d6deb271faffe9",
+    "params": {
+      "J2": 0.6
+    },
+    "n_sites": 16,
+    "boundary": "P",
+    "ed": -33.6573326
+  },
+  {
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "j": "0.6",
+    "sha": "4fe5827d2e6a74d86dbe681bd7d6deb271faffe9",
+    "params": {
+      "J2": 0.6
+    },
+    "n_sites": 16,
+    "boundary": "P",
+    "ed": -33.6573326
+  }
+]
