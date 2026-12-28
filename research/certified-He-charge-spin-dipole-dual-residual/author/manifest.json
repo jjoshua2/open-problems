@@ -1,0 +1,21 @@
+{
+  "scope": "author exact; peer pending",
+  "files": {
+    "README.md": "db892746534dc0b52d3f774937e7c851f27d4db8",
+    "verify.js": "64ee32a8901306e7eef787c77b2532a701aff30d",
+    "control.js": "bf702b61eb3158ffff478466384e706a7a7e971d",
+    "rows.json": "dd81d972acca2891cb41999ecb9054ad90b7d1d6",
+    "control-rows.json": "b11fa5fbdee5eb41618093b027001f1ce8a4734e",
+    "summary.json": "c3ab0eacd2313b84709bba56f51d1bfab38c28cc",
+    "preregister.md": "95d1cd840e301af1059402e94b21d5b2181e8302",
+    "implementation-lock.md": "27c11b761520f6f9b1d27c8eb16314ec16fa7d72",
+    "prior-trial.json": "8e17f0e9ba348a35d2c4e26be090d4d97d98d7cb",
+    "prior-charge-rows.json": "1212807f0744788f166711263d3359722d9443a4",
+    "prior-spin-rows.json": "2ef5868ee7c68ffab9b3d0eca05873df585dede7",
+    "prior-charge-peer.md": "b4208d578ecf8f8092def4e133a92a0d3f19ad57",
+    "prior-spin-peer.json": "318ce96a023f88d1248603b1a4ab460e2d08536f",
+    "prior-spin-archive": "4c52aa8cc7aedc77981b18569d6f69d0558ca32e",
+    "prior-orbital-peer.md": "d4b552f58ab23c175d8b51fef4e13b1303ac5359",
+    "source.json": "2c7361465083b2f452f5d00c21baf45e96df6a99"
+  }
+}

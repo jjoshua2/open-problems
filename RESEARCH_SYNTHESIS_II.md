@@ -885,3 +885,7 @@ The AP/O Holstein lattice-tracking residual is distinct from static charge squar
 ## Kinetic-donor metric collective correlation direction verified from exact ground form
 
 [SC14 independent PASS](research/certified-SC14-high-density-weighted-collective-column/independent/README.md): with χ=ψ−cΦ and b=QHΦ in weak form, ⟨χ,(H−E)χ⟩=pδ, ⟨b,χ⟩=−cδ, A≥D>0 gives weighted angle²≥δ/⟨b,D^-1b⟩ and calibrated D-norm residual bound. Exact signed finite+infinite tails and inverse moments. Three actual high-density cases give 40–67% squared D alignment and ~3× stronger matched scalar certificates, but ordinary alignment .3/.4 nonwins, raw ordinary b lower stronger. This suggests testing a physically motivated preconditioner, not substituting an approximate verifier or claiming optimizer gain without practical controlled experiments.
+
+## Dual residual full-domain refinement tightens He response without fitting new state
+
+[Independent He PASS](research/certified-He-charge-spin-dipole-dual-residual/independent/README.md): exact H² direction residual, weighted exterior error and reduced positive inverse bound improve both charge/spin uppers >25%, same fixed eight vectors; singleton fails and strict ordering still unresolved. Zero-tail algebra output not physical. Separate precise bounds from actual response order.
