@@ -1,0 +1,14 @@
+function auditN6Roots(m,ref){const gcd=(a,b)=>{if(a<0n)a=-a;while(b)[a,b]=[b,a%b];return a},R=(a,b=1n)=>{a=BigInt(a);b=BigInt(b);if(b<0n){a=-a;b=-b}let g=gcd(a,b);return[a/g,b/g]},A=(a,b)=>R(a[0]*b[1]+b[0]*a[1],a[1]*b[1]),S=(a,b)=>A(a,[-b[0],b[1]]),M=(a,b)=>R(a[0]*b[0],a[1]*b[1]),D=(a,b)=>R(a[0]*b[1],a[1]*b[0]),sq=a=>M(a,a),str=a=>a.map(String),eq=(a,b)=>a[0]*b[1]===a[1]*b[0],sg=a=>a[0]<0n?-1:a[0]>0n?1:0,scale=10n**30n,T=10n**15n;
+for(let k of Object.keys(m.out))if(!eq(m.out[k].map(BigInt),ref.rows[k].map(BigInt)))throw Error("moment "+k);
+function rad(k){let z=2n**BigInt(k);for(let j=0;j<k;j++)z*=BigInt(26+2*j);return R(z)}
+let raw=k=>m.out[k].map(BigInt),s=D(M(R(15),raw("0:2,0")),rad(2)),t=D(M(R(15),raw("0:3,0")),rad(3));function mix(a,b){let z=A(M(R(15),raw("0:"+a+","+b)),M(R(120),raw("1:"+a+","+b)));z=A(z,M(R(90),raw("2:"+a+","+b)));return D(z,rad(a+b))}let ss=mix(2,2),st=mix(2,3),tt=mix(3,3);
+let c=R(-663,100),a=R(53,5),b=R(-4),mu=A(A(M(a,s),M(b,t)),c),g2=A(A(M(sq(a),ss),M(sq(b),tt)),sq(c));g2=A(g2,M(R(2),A(A(M(M(a,b),st),M(M(a,c),s)),M(M(b,c),t))));let B=D(g2,mu),variance=S(g2,sq(mu));
+let rootFloor=x=>{let n=x[0]*scale*scale/x[1],l=0n,h=1n;while(h*h<=n)h*=2n;while(h-l>1n){let v=(h+l)/2n;if(v*v<=n)l=v;else h=v;}if(l*l*x[1]>x[0]*scale*scale||(l+1n)**2n*x[1]<=x[0]*scale*scale)throw Error('root');return R(l,scale)};
+let c0=M(R(15),rootFloor(R(5))),c1=A(c0,R(3,4));
+function tangent(m,c,a){let b=S(R(1,4),D(c,M(R(2),M(sq(a),a))));if(sg(b)<=0)throw Error("confine");return{b,omega:rootFloor(b),bound:A(R(1),A(M(R(2*(m+1)),rootFloor(b)),D(M(R(3,2),c),a)))}}
+let oldMatched=tangent(12,c0,R(5717,1000)),defect=tangent(12,c1,R(5717,1000)),other=tangent(13,c1,R(5869,1000)),base=defect.bound;
+function good(e){let x=R(e,T),d=S(x,base),rho2=M(R(2),S(x,R(1))),a=S(M(R(52),mu),M(M(B,rho2),d)),p=S(sq(a),M(M(R(52**2),sq(d)),rho2));return {ok:sg(d)>=0&&sg(a)>=0&&sg(p)>=0,a:str(a),p:str(p)}}
+let lo=20n*T,hi=21n*T;while(hi-lo>1n){let m=(hi+lo)/2n;if(good(m).ok)lo=m;else if(sg(S(R(m,T),base))<0)lo=m;else hi=m}
+if(!good(lo).ok||good(hi).ok)throw Error("root");
+let floor=x=>String(x[0]*T/x[1]),out={s:str(s),t:str(t),ss:str(ss),st:str(st),tt:str(tt),mu:str(mu),g2:str(g2),beta:str(B),var:str(variance),c0:str(c0),c1:str(c1),oldMatched:floor(oldMatched.bound),defectOnly:floor(defect.bound),otherK:floor(other.bound),root:String(lo),next:String(hi),rootPass:true,nextPass:false,gain:String(lo-20015168114431000n),margin:String(lo-20505417453253000n)};for(let k of Object.keys(out))if(JSON.stringify(out[k])!==JSON.stringify(ref.cert[k]))throw Error("endpoint "+k+" "+JSON.stringify(out[k]));return{...out,lowerRoot:good(lo),nextRoot:good(hi),tangent:[oldMatched,defect,other].map(x=>Object.fromEntries(Object.entries(x).map(([k,v])=>[k,str(v)])))}
+}
