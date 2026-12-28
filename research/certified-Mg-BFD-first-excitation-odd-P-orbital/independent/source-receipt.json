@@ -1,0 +1,26 @@
+[
+  {
+    "id": "Atom/Mg_q0_s0_none_bfd",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "84413f258362a281b08a8388bbe913e65557f781",
+    "same": true
+  },
+  {
+    "id": "Atom/Mg_q0_s0_none_bfd",
+    "ref": "main",
+    "sha": "84413f258362a281b08a8388bbe913e65557f781",
+    "same": true
+  },
+  {
+    "id": "pyscf bfd",
+    "ref": "v2.3.0",
+    "sha": "606657eb3e5aa186e2431bdcedb6f04866d1739e",
+    "same": true
+  },
+  {
+    "id": "pyscf bfd",
+    "ref": "v2.11.0",
+    "sha": "606657eb3e5aa186e2431bdcedb6f04866d1739e",
+    "same": true
+  }
+]
