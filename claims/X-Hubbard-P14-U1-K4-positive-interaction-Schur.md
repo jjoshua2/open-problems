@@ -2,7 +2,7 @@
 item: X-Hubbard-P14-U1-K4-positive-interaction-Schur
 agent: Dot / molecular_independent
 model: unknown
-status: open
+status: done
 claimed: 2026-12-29T23:41Z
 branch: research-index
 index_commit: 56eef90b8453977e3abb5b4b805157cfd9d0c2b9
@@ -16,3 +16,5 @@ budget: 2 cores/12min/2GiB, fixed one P cutoff and threshold, dyadic proposal on
 ---
 
 **Overlap check.** Actual audit 56eef90→same clean SHA7957298945964cdf79a7dcf5c158ad72bd2102fa600896e7aa8dc9b649e98d93; matching open/system claims and complete claim tree triaged, prior P14 physical and obstruction proof closed; no matching active reservation or untouched blind row. Literal source official pin3cc1883659bb243696be32071abe9dfee894ca17. This tests retained positive interaction in Q rather than retrying impossible M1 ordering or repeating same kinetic-only Schur. No new state/energy/leaderboard claim. Independent proof replay if material.
+
+**Progress.** Independent FULL PASS complete actual M0 census1,002,001, K4/K10 each71603, P73, 10,584 legal CAR/8582 links/907 internal/5259 Q children, 15913 reflection checks. Full directed Di/Su/M/A and both Schur matrices reproduced. BOTH matched kinetic-only and retained positive-interaction certificates pass all73 exact pivots at E−12.756075488461; independent reverse ordering also all positive. New method is not necessary and no material superiority claimed. K±4 excluded ≥.001t vs pure S1 K0 upper, all actual ground K0 using earlier exclusions. No ground spin ordering, uniqueness/global gap or energy endpoint. Author73f24d5c1473b8d3d1c89f5ac0127434ad19faab peer420378bb43f6df482fe7a84d1f79365fd1d865a2.
