@@ -21,7 +21,7 @@ evaluator: accelerated: samplers, statistics and gates of QMBL v1.14.3 with our 
 artifacts: https://github.com/jjoshua2/open-problems/tree/e5755e7ccb2be557e22cc8a32b2051c6a26052d4/research/heg2d-ladder/claude-iterated-polarized/square_113_P_113_0_30
 branch: claude-heg2d-refits-20261223
 commit: e5755e7ccb2be557e22cc8a32b2051c6a26052d4
-pr: none yet (branch submit-heg2d-113-P-113-0-30-iterated-backflow-20261229, waits for the daily batch)
+pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/651
 ---
 
 **Question and conditions.** The same form as at rs 20, now at rs 30, where we had no open entry. Start: the trained 69-electron state at rs 30 (#444), carried by scaling rules, then 15 stochastic reconfiguration steps (2,048 walkers) and 24 curvature-scaled steps (4,096 walkers), weights averaged over the last 12. Frozen before the runs. Two dimensions, zero twist, double precision, 4 CPU cores. Energies in uHa per electron.

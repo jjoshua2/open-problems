@@ -21,7 +21,7 @@ evaluator: patched copy of QMBL v1.14.3 (burn-in fix of verifier pull request #4
 artifacts: research/hubbard-response/entry/6x32-three-positions/ on the work branch (state, code, scorecards, logs, starts)
 branch: claude-n04-spin-order-sum-20261223
 commit: f0536c95edafec22be9e03c214246b5d7d558673
-pr: none yet, a new entry is ready
+pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/652
 ---
 
 # The sum over three stripe positions on 6x32, a patched pair

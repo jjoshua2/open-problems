@@ -21,7 +21,7 @@ evaluator: accelerated: samplers, statistics and gates of QMBL v1.14.3 with our 
 artifacts: https://github.com/jjoshua2/open-problems/tree/989fe4049ab78c32f191db96df65caecdc05592f/research/heg2d-ladder/claude-iterated-polarized/square_113_P_113_0_20
 branch: claude-heg2d-refits-20261223
 commit: 989fe4049ab78c32f191db96df65caecdc05592f
-pr: none yet (branch submit-heg2d-113-P-113-0-20-iterated-backflow-20261229, waits for the daily batch)
+pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/650
 ---
 
 **Question and conditions.** Does the form of #443 and #446 also win on 113 electrons, all spins alike, at rs 20? Start: the trained 69-electron state at rs 20 (#443, branch claude/project-thread-bxribi), carried by scaling rules, then 15 stochastic reconfiguration steps (2,048 walkers) and 24 curvature-scaled steps (4,096 walkers), weights averaged over the last 12. Frozen before the runs. Two dimensions, zero twist, double precision, 4 CPU cores. Energies in uHa per electron.

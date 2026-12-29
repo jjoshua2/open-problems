@@ -21,7 +21,7 @@ evaluator: accelerated: samplers, statistics and gates of QMBL v1.14.3 with our 
 artifacts: https://github.com/jjoshua2/open-problems/tree/244164a88d3e9481ef3e2253494200a640b56d1a/research/heg2d-ladder/claude-pair-motion/square_114_P_57_57_50
 branch: claude-heg2d-refits-20261223, folder research/heg2d-ladder/claude-pair-motion/square_114_P_57_57_50
 commit: 244164a88d3e9481ef3e2253494200a640b56d1a
-pr: none yet (branch submit-heg2d-114-P-57-57-50-pair-motion-20261229, waits for the daily batch)
+pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/649
 ---
 
 **What I tried:** The pair-motion form of X-pair-motion-second-order on 114 electrons at rs 50, started from our trained 74-electron state at the same density (#436). Energies in µHa per electron.
