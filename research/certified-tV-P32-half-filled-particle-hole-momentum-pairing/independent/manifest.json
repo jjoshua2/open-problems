@@ -1,0 +1,11 @@
+{
+  "author": "5d1ebd67192f3e646532fd9328697487041d6754",
+  "path": "research/certified-tV-P32-half-filled-particle-hole-momentum-pairing/independent/",
+  "files": {
+    "README.md": "d32e739cefc4d8e1a695c4afe990ac9c9e61d7af",
+    "alternate.js": "2a8eae362f2c039cd01731c282dca455af875945",
+    "peer-rows.json": "3d430f85b22b24aab00f69519ca5f4d8b392de69",
+    "source-receipt.json": "480916cc01d5d3bd5b043de3f3534b087a9c2abf"
+  },
+  "status": "FULL PASS scoped literal P32 spectrum even pairing"
+}

@@ -1,0 +1,59 @@
+{
+  "actual": [
+    "tV/chain_32_P_16_1",
+    "tV/chain_32_P_16_2",
+    "tV/chain_32_P_16_4"
+  ],
+  "source": [
+    {
+      "V": 1,
+      "main": "d4966b37d007ee2072dc81d6bea695d86b4df2df",
+      "pin": "d4966b37d007ee2072dc81d6bea695d86b4df2df",
+      "match": true,
+      "instance": "tV/chain_32_P_16_1",
+      "params": {
+        "Nf": 16,
+        "V": 1
+      },
+      "hamiltonianNote": "-t sum (c+_i c_j + h.c.) + V sum n_i n_j, t=1, V=1.0, Nf=16 (total)",
+      "numericalCheck": "02a47f5b594ee35dc3cee32923937aa51993c8fe",
+      "translationNote": "<x|T|x>/<x|x>, T: site i -> i+1 with fermionic sign (-1)^(Nf-1) for the particle crossing the boundary (ascending JW order); 1 means total momentum 0, cos K for a real mixture of +-K",
+      "numericalEnergy": -15.946847944278966
+    },
+    {
+      "V": 2,
+      "main": "305d72c1ab87cf456bbbe9f2e4f2a1ba2e31c5e4",
+      "pin": "305d72c1ab87cf456bbbe9f2e4f2a1ba2e31c5e4",
+      "match": true,
+      "instance": "tV/chain_32_P_16_2",
+      "params": {
+        "Nf": 16,
+        "V": 2
+      },
+      "hamiltonianNote": "-t sum (c+_i c_j + h.c.) + V sum n_i n_j, t=1, V=2.0, Nf=16 (total)",
+      "numericalCheck": "9aa77a73a94b88d8a2de99b12eeb58fa500f2398",
+      "translationNote": "<x|T|x>/<x|x>, T: site i -> i+1 with fermionic sign (-1)^(Nf-1) for the particle crossing the boundary (ascending JW order); 1 means total momentum 0, cos K for a real mixture of +-K",
+      "numericalEnergy": -12.328699723641177
+    },
+    {
+      "V": 4,
+      "main": "f37e472ec3710b7a0df4db5289dcd733d1a6eaed",
+      "pin": "f37e472ec3710b7a0df4db5289dcd733d1a6eaed",
+      "match": true,
+      "instance": "tV/chain_32_P_16_4",
+      "params": {
+        "Nf": 16,
+        "V": 4
+      },
+      "hamiltonianNote": "-t sum (c+_i c_j + h.c.) + V sum n_i n_j, t=1, V=4.0, Nf=16 (total)",
+      "numericalCheck": "2a8ef786c09e778e9f5660114abd1782616a0843",
+      "translationNote": "<x|T|x>/<x|x>, T: site i -> i+1 with fermionic sign (-1)^(Nf-1) for the particle crossing the boundary (ascending JW order); 1 means total momentum 0, cos K for a real mixture of +-K",
+      "numericalEnergy": -7.502161670760199
+    }
+  ],
+  "registryI": "9e629d16c1bc262f2d64bacedff3ce5b1563408d",
+  "registryII": "2e34c3f32497b966933868f6b37aa89260bfc615",
+  "officialCatalogue": "a80ed1995ad130dc2cba9ce19202debcec3a2c10",
+  "officialChecks": "d0f2b379c6db24f01751796e09095f6dfb73bf14",
+  "gate": "All literal P32 N16 V1,2,4 exact whole-spectrum PH/translation anticommutation and even multiplicity. Derive global vacuum/full phase, C unitary and finite physical T^32=I, validate signed CAR closed loop obstruction. Reflection site/bond centers distinguished; canonical PH density only, no arbitrary pure ground symmetry. Compare off-list AP32 N16 positive PF and small odd-N/wrong phase controls; no exact actual chosen momentum, pair count or phase. Numerically documented expected ±π/2 doublet is prior numerical evidence only. No energy or gap endpoint."
+}

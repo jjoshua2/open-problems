@@ -1,0 +1,11 @@
+{
+  "status": "author exact whole-spectrum symmetry pairing, PF actual nonapplicability",
+  "path": "research/certified-tV-P32-half-filled-particle-hole-momentum-pairing/",
+  "files": {
+    "prelock.json": "1b0a90976418dc75082c816ecdbd05aed4dbbf47",
+    "README.md": "b7c86443d5ba187ea0cd96aa38890ffd0c30efb7",
+    "verify.js": "f54fbd24448140c7c99b9a89c739d2ed76dd1481",
+    "rows.json": "5bb55edea6bf630c58c40943794f3f9258541497",
+    "source-receipt.json": "1b0a90976418dc75082c816ecdbd05aed4dbbf47"
+  }
+}
