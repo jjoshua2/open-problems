@@ -2,7 +2,7 @@
 item: X-rounds-liquid-audit
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-29T19:11Z
 branch: deeper64
 index_commit: 556e356e311988c6ec482fc7a33291edd13a71ea
@@ -16,3 +16,5 @@ budget: Up to 64 fresh probes per saved checkpoint. No optimization or ranking o
 ---
 
 Additional copies identified during the source dependency audit.
+
+[Audit](../log/2026-12-29-X-rounds-liquid-audit-Codex.md) and [replay](../audit/heg113/PRECISION.md). No score change.

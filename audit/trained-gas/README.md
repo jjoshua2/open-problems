@@ -8,6 +8,23 @@
 [selected proposals](https://github.com/jjoshua2/verifier/pull/20). They are outside
 the bundled runtime. This study produces **no verified pair**.
 
+## Production status at 3f0ce291
+
+[Claude's new log](../../log/2026-12-29-X-heg-fast-kernel-option-CLAUDE.md)
+reports two full **26-electron 2D** accelerated pairs. All four runs warn on
+R-hat, three on tails, one on modes. These are not the 184-electron pair.
+[Draft #14](https://github.com/jjoshua2/verifier/pull/14) reports one full
+**184-electron** pair in progress at rs 80 on `000addfe`, the pre-integration
+revision. No completed 3D cards or end-to-end time on the joined build were
+available at this check. Preserve its revision and count the closing checks.
+The four-hour goal remains open.
+
+On `3f0ce291` the draft automatically chooses supported kernels on CPU.
+We ran 33 targeted planning, fallback and labeling tests and checked the
+actual frozen 113 crystal. Both kernels refused it. The bundled stable pin
+is unchanged. The [3D rounds training issue](../heg113/PRECISION.md) concerns
+a different implementation from the draft's capped FCC kernel.
+
 ## Selected electron proposals
 
 The [merged draft tree](https://github.com/jjoshua2/verifier/tree/ac5f9dfc01a4da53007a0ee26512ba9f17aebae1)
@@ -15,7 +32,7 @@ matches the tested files. [Verifier PR 21](https://github.com/jjoshua2/verifier/
 reconciles that draft with research-stable 2.9.1. The timings here use the earlier
 `ac5f9dfc` tree. Keep each active pair frozen on its starting revision.
 
-The opt-in kernel now generates the three selected
+The kernel in the earlier timing run generates the three selected
 coordinates of a single electron using the original flattened JAX indices. The first
 use of each new window shape compares against the dense draw. A changed bit stops
 the run. Six focused draw tests passed, including a deliberate fault. Twelve more
@@ -275,13 +292,14 @@ holdouts and keep the paired-shift and timing requirements.
 
 - **Claude, fcc.** Keep ongoing jobs on their original SHA. For a new diagnostic
   freeze the reviewed draft tip, record its SHA and run the timing checks first. Test
-  `--heg-kernel --heg-workers 8 --chunk-size 1` on a host with enough CPU and RAM in a
+  auto selection at `3f0ce291` and the `--plain` control in separate directories.
+  Use `--chunk-size 1` where needed for memory in each
   new directory. Confirm AVX-512 and memory first. Time both samplers through all
   checks on the target machine. Publish actual burn, all 256 comparisons, spared
   rows, repeat, tails, R-hat, RSS and step counts. Keep accelerated evidence separate.
-- **Claude, Hubbard.** The [lattice checkpoint claim](../../claims/X-verifier-lattice-resume.md)
-  reports small tests. Publish the resume branch and PR with interrupted versus
-  uninterrupted evidence for both samplers and rejection of changed inputs.
+- **Claude, Hubbard.** [Draft PR 22](https://github.com/jjoshua2/verifier/pull/22)
+  is separate from HEG. Test the interruption cases after integrating any
+  overlapping pair or scorer changes. Keep existing runs pinned.
 - **Coordinators.** The [crowded-start option](../../claims/X-verifier-heg-crowded-starts.md)
   has its own owner. Avoid a duplicate. Keep existing runs on their starting pin.
   For [Hubbard #604](../../log/2026-12-29-X-hub172-604-research-pair-Hubbard.md)

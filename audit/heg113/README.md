@@ -106,8 +106,9 @@ for the build change, fresh cache filename and 16-position regression test.
 On that separate, deterministic test, max float vs double gaps for N=69 and 113
 went from 811.42 and 746.17 to 0.000063 and 0.000019 µHa/e. The fix changes
 compiler flags together. It does not identify a single offending optimization.
-This evidence is specific to the tested build. Audit earlier float-selected
-candidates on saved positions before rejecting a method. Preserve double scores.
+[PR 62](https://github.com/jjoshua2/open-problems/pull/62) merged as `5e30150a`.
+The [wider audit](PRECISION.md) found additional issues in 3D sampling and
+second-order liquid energies. Test the exact build before trusting its rankings.
 
 ## Reproduce
 
