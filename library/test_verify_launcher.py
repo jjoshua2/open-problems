@@ -46,6 +46,24 @@ class Launcher(unittest.TestCase):
         f.write_text('{"model":"Impurity"}')
         self.assertTrue(verify.needs_fixture(["pair", "--instance-file=" + str(f)]))
 
+    def test_impurity_preview_is_explicit_and_uses_its_own_pair_driver(self):
+        f = self.root / "instance.json"
+        f.write_text('{"model":"Impurity"}')
+        args = ["--instance-file=" + str(f), "--mps", "a.h5", "--no-mps-variance", "--dir", "fresh"]
+        with patch.object(verify, "checkout", return_value=self.root) as fetch, \
+             patch.object(verify.os, "execv") as run:
+            verify.main(["--impurity-preview", "pair", *args])
+            fetch.assert_called_once_with("jjoshua2/verifier", verify.IMPURITY_PREVIEW)
+            run.assert_called_once_with(sys.executable,
+                                       [sys.executable, "-u", str(self.root / "run_pair.py"), *args])
+            fetch.reset_mock()
+            f.write_text('{"model":"Hubbard"}')
+            for command in ("pair", "score", "--upstream"):
+                with self.assertRaises(SystemExit):
+                    verify.main(["--impurity-preview", command, *args])
+            fetch.assert_not_called()
+            self.assertNotEqual(verify.IMPURITY_PREVIEW, verify.bundle_revision())
+
     def test_cache_uses_exact_commit_and_rejects_dirty_checkout(self):
         src = self.root / "repo"
         src.mkdir()
