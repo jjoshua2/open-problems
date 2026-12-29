@@ -35,6 +35,14 @@ def estimate(variant, adaptive, check):
         result[mode] = dict(burn=burn, warm_ms=1000*start, move_ms=1000*move, energy_ms=1000*energy,
                             sampling_h=core, closing_h=end, subtotal_h=core+end)
     result["sequential_subtotal_h"] = sum(a["subtotal_h"] for a in result.values())
+    fixed = sum(result[name]["closing_h"]+65536*result[name]["energy_ms"]/3.6e6
+                for name in ("all", "one"))
+    # Optimistic bound with today's energy and packaged replay costs held fixed.
+    result["fixed_h"] = fixed
+    for reserve in [0., .5]:
+        free = 4-fixed-reserve
+        result[f"move_speedup_needed_with_{reserve:g}h_reserved"] = (
+            (result["sequential_subtotal_h"]-fixed)/free if free > 0 else None)
     return result
 
 

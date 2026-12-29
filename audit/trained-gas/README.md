@@ -31,6 +31,14 @@ two start and eight first-block energy checks, repeat checks, continuity, compre
 other gates, persistence, or extra burn. The remaining two minutes in the last single-electron
 scenario are inadequate for planning. The first windows have not reached equilibrium.
 
+**Next performance target.** With four replay workers the local energies and closing
+kinetic calculations together cost an estimated 1.93 hours. Even if the local
+energies were free, the moves alone project to 4.17–4.49 hours. At today's energy
+and replay costs, the moves must become another 2.02–2.17× faster for a sequential
+four-hour pair. If other checks and setup need 30 minutes the target becomes
+2.66–2.87×. That half hour is a planning scenario. Time it on the target CPU.
+Run a paired comparison before extending to a long job.
+
 Run `python audit/trained-gas/estimate.py` from the index. It uses the archived step
 sizes 1.28879 and 20.29101 bohr, hence 13,350 and 677,150 burn moves rounded up to
 50, followed by 94,208 moves each. A different final step changes the burn.
@@ -71,6 +79,33 @@ concurrently. Both exclude a separate cold call per method. Times project to 3.2
 [The gate implementation](gate61.json) at [a86d4322](https://github.com/jjoshua2/verifier/tree/a86d432280148dfcfc275c5615c3446d531ab5b0/experiments/heg_replay)
 reproduced both ordered vectors exactly on the first four rows. The cold call took
 118 seconds. No production gate outcome can be inferred from four rows.
+
+### Small integration test
+
+[fixture.py](fixture.py) runs the synthetic 7+5 electron fcc state from the draft tests.
+Use a separate trusted verifier checkout for each revision. From this directory set
+`PYTHONPATH="$repo:$repo/tests"`, `OMP_NUM_THREADS=4`, `OPENBLAS_NUM_THREADS=1`,
+`MKL_NUM_THREADS=1`, `JAX_ENABLE_X64=true`, `JAX_PLATFORMS=cpu` and `OMP_WAIT_POLICY=passive`.
+Run `python fixture.py 1` on the draft at 000addfe and `python fixture.py 4` on the
+local merge of b543c206 and a86d4322. Its Git tree is
+`c236326799d54bdec3cf83002e216494b96a8f0c`. The candidate revision field refers to the
+local integration commit. Each run uses the same two fixed seeds, 128 chains,
+32 draws per chain, chunk 16 and the full 256 closing rows. Both use the direct
+in-process test function. Keep this separate from the real trained-state timings.
+
+The [first candidate run](tiny61.json) retained the overall failure status and
+two numerical checks. The [same-seed diagnostic replay](combined-tiny61.json)
+and [draft control](base-tiny61.json) retain the other gates as well. The replay
+adds no independent evidence. These are shortened integration tests on an artificial
+state. All four numerical checks on 256 positions passed in both builds, with zero spared
+rows. Both builds still failed overall. R-hat was 1.1958 and 1.2089 on the two
+samplers, above 1.05. Both reported effective sample size and mode warnings.
+The mean energy differed between builds by at most 3.18e−11 Ha/e. Replaying
+the candidate gave identical means and SEs. The failed runs have no standing as scores.
+
+The combined checkout passed 29 focused tests. A broader single-core kernel test
+selection was interrupted after 13 tests while the shared machine was under memory
+pressure. No complete verifier suite or full-budget 184-electron pair is claimed.
 
 ### Independent energy at every retained position
 
@@ -171,7 +206,8 @@ apply before a new study. Refresh, check reservations and compare the latest log
    crowded and near-contact amplitudes, then require agreement across independent
    starts. Check kernel support for that exact form before any long pair.
 2. **74-electron square, rs 50.** The [F-161 transfer](../../log/2026-12-24-X-refit-74b50-muse.md)
-   omitted about 2,559 of the apparent 2,599 µHa/e gap in self energy.
+   [omitted the self energy](../../log/2026-12-24-X-refit-74b20-rounds-muse.md),
+   accounting for about 2,559 of the apparent 2,599 µHa/e gap.
    Start from [E-417](../../log/2026-12-25-X-pair-motion-second-runs-CLAUDE.md),
    which reports −19817.2 ± 0.1 µHa/e in two accelerated runs. Compare matched
    displacement-on and displacement-off variants with the same Ewald convention
