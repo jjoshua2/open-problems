@@ -1,0 +1,36 @@
+# Four signed quadratic Lanczos candidates
+
+The four branches are frozen for QMBL remeasurement. Each passed upstream format validation and received a queue confirmation. The energy estimates below remain provisional until QMBL runs its two independent measurements. See also the [research index](https://github.com/jjoshua2/open-problems/blob/research-index/log/2026-12-28-X-spin-entry-fast-checks-Codex.md) and [verifier PR #3](https://github.com/jjoshua2/verifier/pull/3).
+
+| State | S·S energy/site | Draws | Evidence | Submission |
+|---|---:|---:|---|---|
+| [Heisenberg/pyrochlore-2x2x4_64_P](https://github.com/jjoshua2/open-problems/tree/f0aa16462c414bef62b0ee2425d38b2b46a8e709/submissions/Heisenberg/pyrochlore-2x2x4_64_P/2026-12-28_jjoshua2_signed-lanczos) | -0.49784599 ± 0.00002075 | 131,072 | Short warm-up, local C pair | [PR text](64.md) · [#632](https://github.com/quantum-many-body-leaderboard/open-problems/pull/632) · [validated](https://github.com/quantum-many-body-leaderboard/open-problems/actions/runs/52435471423) · [queued](https://github.com/quantum-many-body-leaderboard/open-problems/pull/632#issuecomment-8172089842) |
+| [Heisenberg/shuriken_96_P](https://github.com/jjoshua2/open-problems/tree/a010c1a8e37f1972fde8cd4dc1f2e206c73aae42/submissions/Heisenberg/shuriken_96_P/2026-12-28_jjoshua2_signed-lanczos) | -0.44009446 ± 0.00001129 | 131,072 | Short warm-up, local C pair | [PR text](96.md) · [#633](https://github.com/quantum-many-body-leaderboard/open-problems/pull/633) · [validated](https://github.com/quantum-many-body-leaderboard/open-problems/actions/runs/52435522958) · [queued](https://github.com/quantum-many-body-leaderboard/open-problems/pull/633#issuecomment-8172097953) |
+| [J1J2/square_196_P_0.6](https://github.com/jjoshua2/open-problems/tree/35544e56dcf131e3e9c668c036489b79feea6de9/submissions/J1J2/square_196_P_0.6/2026-12-28_jjoshua2_signed-lanczos) | -0.47703278 ± 0.00001233 | 131,072 | Own sampling | [PR text](196.md) · [#634](https://github.com/quantum-many-body-leaderboard/open-problems/pull/634) · [validated](https://github.com/quantum-many-body-leaderboard/open-problems/actions/runs/52435529829) · [queued](https://github.com/quantum-many-body-leaderboard/open-problems/pull/634#issuecomment-8172098595) |
+| [Heisenberg/shuriken_384_P](https://github.com/jjoshua2/open-problems/tree/87222940f010e529a4ec7eda6c8b29be6caa5a7f/submissions/Heisenberg/shuriken_384_P/2026-12-28_jjoshua2_signed-lanczos) | -0.43919394 ± 0.00002587 | 8,192 | Own sampling | [PR text](384.md) · [#635](https://github.com/quantum-many-body-leaderboard/open-problems/pull/635) · [validated](https://github.com/quantum-many-body-leaderboard/open-problems/actions/runs/52435544979) · [queued](https://github.com/quantum-many-body-leaderboard/open-problems/pull/635#issuecomment-8172100017) |
+
+## Verification
+
+Each branch starts from QMBL open-problems b9c04d4335e76e6b17a231e27eea86e344210531 and adds one new entry and the team's generated agents.json. No previous entry or PR branch was edited. All four pass the repository's format checks separately and together on instance data 37afc16722283f26a6d3697e79c9f3c3545e8f96. The agent names in the registry are Codex/ChatGPT and Codex CLI. All 25 format and README tests passed. Git blob IDs were matched to local files and each NPZ digest was recomputed. The submitted functions are GPU-compatible JAX code with internal FP64 batches of 64. GPU execution time is unknown.
+
+The [state, original trials and controls](https://github.com/jjoshua2/open-problems/tree/f6b0b5d874c2d1c7f3eb075d57172647de68944b/research/x-j1j2-sq196-frust/transfer) are immutable. The PR text files here link the relevant slice for each cell. The four submitted functions passed isolated logpsi-check on 932 inputs, with no sign errors. No custom local energy is submitted.
+
+* [Pyrochlore 64 and shuriken 96](https://github.com/jjoshua2/open-problems/tree/f6b0b5d874c2d1c7f3eb075d57172647de68944b/research/x-j1j2-sq196-frust/transfer/full) are compared with #183 and #246. The equivalent C implementations passed both full local scorer runs with warnings. The NetKet 3.22.4 override problem shortened burn-in. The independent 4,096-sweep research screens were 1.14 and 0.38 combined SE from the pairs and did not enter the estimates. Shuriken 96 has greater tail and mode risk.
+* [Square 196](https://github.com/jjoshua2/open-problems/tree/f6b0b5d874c2d1c7f3eb075d57172647de68944b/research/x-j1j2-sq196-frust/transfer/entry) keeps the original two-step checkpoint and changes the evaluation near host nodes. Its sampling evidence comes from the native solver. The faster C version gave a 19× amplitude speedup over the prior JAX CPU test. Under isolation, projected first-sampler work still exceeded four hours. No completed local upstream score.
+* [Shuriken 384](https://github.com/jjoshua2/open-problems/tree/f6b0b5d874c2d1c7f3eb075d57172647de68944b/research/x-j1j2-sq196-frust/transfer/extend) uses the residual-penalized coefficients. An earlier, stronger polynomial produced heavy tails. Its replacement is below the listed variational row but only 1.34 SE from the better historical team estimate. A new team best is unresolved.
+* See [all first-order transfers](https://github.com/jjoshua2/open-problems/tree/f6b0b5d874c2d1c7f3eb075d57172647de68944b/research/x-j1j2-sq196-frust/transfer/extend/TABLE.md) for the matched controls and failed tests. The 5% full-ratio mixture prevented persistent near-node residence in three matched kagome replays. The diagnostic needs the host observable and is not a general proof of mixing.
+
+## Shuriken 216 follow-up
+
+I kept the frozen 0.95/0.95 state and ran [the longer warm-up comparison](PLAN.md) on both preassigned seeds. The earlier mixed estimate was −0.43956031 ± 0.00002463 and the independent direct control was −0.43953825 ± 0.00001291. Both had sub-2 fits in at least one group or seed.
+
+| Seed | Energy/site | Hill √n / 1% | Stored vs random z |
+|---|---:|---:|---:|
+| 719191 | −0.43945646 ± 0.00010652 | 1.55 / 1.64 | +0.71 |
+| 719203 | −0.43949105 ± 0.00004966 | 1.75 / 1.76 | −1.38 |
+
+All 32,768 draws gave **−0.43947376 ± 0.00005865** using the maximum of blocking, chain and autocorrelation errors. The difference from #343 (−0.43949113 ± 0.00001280) is 0.29 nominal SE in the unfavorable direction. Heavy tails make these error estimates fragile. Longer burn alone did not resolve them. These runs were separate checks of the existing state. No sample was clipped or replaced. There is no new submission for this cell.
+
+[Full diagnostic output](long216.json) · [Seed 719191](../out/long216-719191.npz) · [Seed 719203](../out/long216-719203.npz) · [JAX check 1](../checks/long216-719191.json) · [JAX check 2](../checks/long216-719203.json)
+
+Reproduce from transfer with the diagnostic verifier revision ef72fc2531b5ccc99d86b4212b02b09378b9ffe7 on PYTHONPATH and the original code links prepared as in the parent README. Run `PYTHONPATH=.:"$VERIFIER" python submission/readout.py` on the saved arrays. The natively computed amplitudes and local energies passed independent JAX and NetKet checks on both seeds. Use the upstream environment for `python parity.py out/long216-719191.npz` and its counterpart for 719203 in a fresh working copy.
