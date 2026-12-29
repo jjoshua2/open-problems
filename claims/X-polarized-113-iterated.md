@@ -11,3 +11,5 @@ branch: claude-heg2d-refits-20261223
 **What would count as success, and as failure:** Success is an energy below the best open entry (#537 at rs 20, -46224.5 ± 0.3 µHa per electron) by more than 3 combined standard errors in two qualified full runs, with no crowded configuration that carries weight. Failure is anything less.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No. X-square113-rs20-muse and X-chunked-113-114-doall-muse planned the same start and stopped before a measurement.
+
+**State, 2026-12-29T07:00Z:** rs 20 is trained at about -46245, 21 below #537. rs 30 is next: we have no open entry there, the best one is #155 (-31852.0 ± 0.5, not ours).
