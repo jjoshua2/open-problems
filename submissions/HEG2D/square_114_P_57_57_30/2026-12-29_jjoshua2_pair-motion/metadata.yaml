@@ -14,8 +14,8 @@ state:
   entry_point: "state.py:build"
   build: null
   kernel: null
-  code_url: "https://github.com/jjoshua2/open-problems/tree/cf5c8657db6f02f18d7f8a3baef98dd497477248/research/heg2d-ladder/claude-pair-motion/square_114_P_57_57_30"
-  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/cf5c8657db6f02f18d7f8a3baef98dd497477248/research/heg2d-ladder/claude-pair-motion/square_114_P_57_57_30/params.npz"
+  code_url: "https://github.com/jjoshua2/open-problems/tree/5aef84627d11da2e50ba2d58fe15a060e13ce378/research/heg2d-ladder/claude-pair-motion/square_114_P_57_57_30"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/5aef84627d11da2e50ba2d58fe15a060e13ce378/research/heg2d-ladder/claude-pair-motion/square_114_P_57_57_30/params.npz"
   checkpoint_sha256: "79a58f890c8f8bf092bfe17b2cd6ab25719d7010b3c304906a1b7cb92f9d0cc5"
   licence: "Apache-2.0"
 compute:

@@ -21,7 +21,7 @@ x is an operator acting on the two determinants, divided by them; d_ia is the de
 
 ## Measurement
 
--0.03195984 +- 0.00000012 Ha per electron, from two runs of the verifier's electron-gas code (v1.14.3) at the full budget:
+-0.03195984 +- 0.00000012 Ha per electron, from two accelerated runs at the full budget, one with each of the verifier's two samplers. They use the sampler, statistics and gate code of the verifier (v1.14.3) with our own compiled energy code, on our own machine:
 
 | Run | Sampler | Seed | Samples | Energy per electron | Status |
 |---|---|---|---|---|---|
@@ -30,7 +30,7 @@ x is an operator acting on the two determinants, divided by them; d_ia is the de
 
 They agree within 0.1 standard errors, and the verifier's combination reports no problems. The group in the warnings is 7 of 128 chains in run 1 and 14 in run 2, whose median log|psi| is about 1.2 above that of the others. It is slow mixing and not a separate state: the chain medians of the first and the second half of a run correlate by only 0.18 and -0.03, and the energy of these chains agrees with that of the rest. In run 1 the mean log|psi| still rises by about 2 during the first quarter of the samples, because the warm-up of that sampler is short for this density. The energy shows no such drift, and run 2, which moves one electron at a time and settles faster, gives the same energy.
 
-**Two changes to the verifier's code**, to make this possible on a CPU. The local energy came from our own exact Laplacian. It equals the verifier's to 1e-13 Ha on 8 samples of each run. The samplers' log|psi| came from a compiled copy of the state, which equals state.py to 1e-11 on 64 random configurations. The samplers, burn-in, gates and statistics are the verifier's own. **We did not run the unmodified `op_verify.py score`.** Its `logpsi-check` loads the published files and passes on 16 configurations.
+**Two changes to the verifier's code**, to make this possible on a CPU. The local energy came from our own exact Laplacian. It equals the verifier's to 1e-13 Ha on 8 samples of each run. The samplers' log|psi| came from a compiled copy of the state, which equals state.py to 1e-11 on 64 random configurations. The samplers, burn-in, gates and statistics are the verifier's own. The research verifier of our fork (research-stable 2.7.1, `compare-evaluators`) compared that compiled code with the published state on 20 configurations, 16 of them samples of the two runs: log|psi| agrees to 6e-12, the sign everywhere and the kinetic energy to 1e-11 Ha. The compiled code is `engine.cpp` at [c43c0cf5](https://github.com/jjoshua2/open-problems/blob/c43c0cf500b5a6953587616e3f836947b48a5a0b/research/heg2d-ladder/claude-pair-motion/train/engine.cpp). **These are not runs of the unmodified `op_verify.py score`.** Its `logpsi-check` loads the published files and passes on 16 configurations.
 
 This is 313 microhartree per electron below the best listed variational value, -0.03164650 +- 0.00000400 (B. Tanatar & D. M. Ceperley, 1989).
 
@@ -40,4 +40,4 @@ This is 313 microhartree per electron below the best listed variational value, -
 
 An AI system designed, trained and measured the state, and wrote this text. A person set the goal and approved the entry.
 
-Code, weights and both score files: https://github.com/jjoshua2/open-problems/tree/cf5c8657db6f02f18d7f8a3baef98dd497477248/research/heg2d-ladder/claude-pair-motion/square_114_P_57_57_30
+Code, weights and both score files: https://github.com/jjoshua2/open-problems/tree/5aef84627d11da2e50ba2d58fe15a060e13ce378/research/heg2d-ladder/claude-pair-motion/square_114_P_57_57_30
