@@ -67,6 +67,6 @@ gain: 0.16
 
 **118+118 is done too: -0.672428(19)** from two full runs of the patched verifier, both with the first sampler, -0.672457(25) and -0.672385(30), 1.8 combined standard errors apart, the second with a heavy-tail warning. 0.00028 below the listed value, 5 combined standard errors. Entry branch: `submit-hubbard-16x16-118-u8-two-body-response-20261229`.
 
-**116+116: no margin.** The first patched run, stopped at 40,960 samples, has -0.701377(52), level with the listed -0.701353(32). Our own 8,192 samples had said -0.701551(99): a margin of two error bars is too little to start a full run on. It is being trained further.
+**116+116: no margin.** The first patched run, stopped at 40,960 samples, has -0.701377(52), level with the listed -0.701353(32). Our own 8,192 samples had said -0.701551(99): a margin of two error bars is too little to start a full run on. Trained 18 longer steps on Dec 29: -0.701620(86) in our own sampling from fresh starts, 0.00027 or about 3 error bars below. No full run was started, since the last own-sampling margin of this size vanished in the verifier.
 
 **Label, 2026-12-29:** both results are `patched first twice`: one sampler with two seeds and modified code. They agree with each other, which says nothing about a flaw that both share. The second sampler has not been run on any of these states.
