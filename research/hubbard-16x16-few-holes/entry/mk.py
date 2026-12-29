@@ -3,18 +3,23 @@ import json, sys, hashlib, subprocess, os
 n, commit, out = int(sys.argv[1]), sys.argv[2], sys.argv[3]; D = f"/home/claude/pk/pkg/{n}"; S = [json.load(open(f"/home/claude/pk/r/sc_{n}_{s}.json")) for s in (1, 2) if os.path.exists(f"/home/claude/pk/r/sc_{n}_{s}.json")]
 C = json.load(open(f"/home/claude/pk/r/comb_{n}.json")) if len(S) == 2 else None
 inst = f"Hubbard/square_256_P_{n}_8"; sha = hashlib.sha256(open(D + "/state.npz", "rb").read()).hexdigest()
-X = {120: dict(listed="-0.640529 ± 0.000049", own="-0.641571 ± 0.000102", small="-0.64113", carried="-0.64131 ± 0.00027", holes="1/16")}[n]
+ref_ = "[#221](https://github.com/quantum-many-body-leaderboard/open-problems/pull/221)"
+SM = lambda c, h, e, u: f"The state was trained on 6x16 with 44+44 electrons (the start of {ref_}), then for 40 steps on 8x16 with {c} electrons, which has the same share of holes as this cell ({h}), to about {e} per site. All local numbers were then carried to 16x16 as they are, with the orbitals rebuilt on the 16x16 mean-field stripe and c0 fitted again. That state, with no training on 16x16, has {u} in our own sampling. Then stochastic reconfiguration of all numbers on 16x16, 14 steps of 6,144 samples. The checkpoint is the average over the last steps."
+X = {120: dict(listed="-0.640529 ± 0.000049", lv=-0.640529, ls=0.000049, own="-0.641571 ± 0.000102", on="8,192", rh="1.003", lp="7e-14 for the C++, 2e-13 for the JAX version", train=SM("60+60", "1/16", "-0.6411", "-0.64131 ± 0.00027")),
+ 118: dict(listed="-0.672148 ± 0.000052", lv=-0.672148, ls=0.000052, own="-0.672381 ± 0.000079", on="12,288", rh="1.001", lp="7e-14", train=f"The state was trained on 6x16 with 44+44 electrons (the start of {ref_}, 1/12 holes) and carried to 16x16 with all local numbers as they are; without training there it has -0.67205 ± 0.00029 in our own sampling. Two runs of stochastic reconfiguration on 16x16 followed, 16 steps of 4,096 samples from this state, and 14 steps of 6,144 samples from a blend with the state of our 120+120 cell (a quarter of its changes). Both ended at the same energy. Their numbers were averaged and trained for 10 more steps of 12,288 samples. The checkpoint is the average over the last steps."),
+ 116: dict(listed="-0.701353 ± 0.000032", lv=-0.701353, ls=0.000032, own="-0.701551 ± 0.000099", on="8,192", rh="1.001", lp="9e-14", train=SM("58+58", "3/32", "-0.7029", "-0.70131 ± 0.00018"))}[n]
 E, sg = (C["energy_per_site"], C["sigma_per_site"]) if C else (S[0]["energy_per_site"], S[0]["sigma_per_site"])
 f = lambda e, s: f"{e:.6f} ± {s:.6f}"
 rows = "\n".join(f"| `score`, seed {s['seed']} | {s['n_samples']:,} | {f(s['energy_per_site'], s['sigma_per_site'])} | {'qualified' if s['qualified'] else 'NOT QUALIFIED'}, {'all tests pass' if s['status'] == 'pass' else s['status'] + ': ' + ', '.join(g['name'] for g in s['gates'] if g['status'] != 'pass')} |" for s in S)
 z = abs(S[0]["energy_per_site"] - S[1]["energy_per_site"]) / (S[0]["sigma_per_site"] ** 2 + S[1]["sigma_per_site"] ** 2) ** .5 if C else 0
 two = f"two runs of the official verifier's `score`, run by us with its burn-in sweeps switched on (see Measurement). They agree within {z:.1f} combined standard errors, and the energy is their inverse-variance average" if C else "one run of the official verifier's `score`, run by us with its burn-in sweeps switched on (see Measurement)"
+M = X["lv"] - E; MARGIN = f"This state is {M:.5f} lower, {M / (sg ** 2 + X['ls'] ** 2) ** .5:.1f} combined standard errors."
 md = f"""# Propagator backflow with a two-body response on {inst}
 
 Prepared by an AI system (Claude in Claude Code), not checked by a person.
 
 Energy **{f(E, sg)}** per site, from {two}. QMBL has not measured this state yet.
-The listed variational value is {X['listed']} (variational auxiliary-field Monte Carlo, VarBench dataset). We know of no other entry on this cell.
+The listed variational value is {X['listed']} (variational auxiliary-field Monte Carlo, VarBench dataset). {MARGIN} We know of no other entry on this cell.
 
 **State.** {n} up and {n} down electrons on the periodic 16x16 cell, U = 8: psi(x) = psi0(x) [c0 + sum_k c_k f_k(x)]. It is the form of our 6x48 entries [#221](https://github.com/quantum-many-body-leaderboard/open-problems/pull/221) and [#222](https://github.com/quantum-many-body-leaderboard/open-problems/pull/222).
 
@@ -23,7 +28,7 @@ The listed variational value is {X['listed']} (variational auxiliary-field Monte
 
 The second factor follows entry [#118](https://github.com/quantum-many-body-leaderboard/open-problems/pull/118) (scidis, MIT licence), whose state has a linear two-body response of this kind. No parameter of #118 is used, and no published parameters for psi0 either: its orbitals start from a mean-field stripe with two hand-set constants, and its tables from a plain hopping kernel and a constant field.
 
-**Training.** Mostly on smaller cells, on a CPU. The state was trained on 6x16 with 44+44 electrons (the start of #221), then for 40 steps on 8x16 with 60+60 electrons, which has the same share of holes as this cell ({X['holes']}), to about {X['small']} per site. All local numbers were then carried to 16x16 as they are, with the orbitals rebuilt on the 16x16 mean-field stripe and c0 fitted again. That state, with no training on 16x16, has {X['carried']} in our own sampling. Then stochastic reconfiguration of all numbers on 16x16, 14 steps of 6,144 samples. The checkpoint is the average over the last steps.
+**Training.** On a CPU, mostly on smaller cells. {X['train']}
 
 **Code.** `research/hubbard-16x16-few-holes/entry/16x16_{n}/` at the commit in `metadata.yaml`: `host_state.py` is the log psi for the verifier. On a machine with a GPU it runs `jax_host.py`, otherwise `fast_host.cpp` (compiled on first use, needs g++ and NumPy), both in double precision. The training code is two folders up. Code and checkpoint are Apache-2.0.
 
@@ -32,7 +37,7 @@ The second factor follows entry [#118](https://github.com/quantum-many-body-lead
 | run | samples | energy per site | status |
 |---|---|---|---|
 {rows}
-| own sampler, 128 chains from random configurations | 8,192 | {X['own']} | split R-hat 1.003 |
+| own sampler, 128 chains from random configurations | {X['on']} | {X['own']} | split R-hat {X['rh']} |
 
 The verifier was v1.14.3 with three changes of ours, none of which touches how energies or error bars are computed:
 
@@ -44,7 +49,7 @@ The runs above used the C++ on a CPU.
 
 ## Checks
 
-- `op_verify.py logpsi-check` passes on 48 configurations (largest difference 7e-14 for the C++, 2e-13 for the JAX version, output in `log.txt`).
+- `op_verify.py logpsi-check` passes on 48 configurations (largest difference {X['lp']}, output in `log.txt`).
 - The JAX version gives the same log psi as the C++ on 1,202 connected configurations (largest difference 2.1e-12) and along chains (3.7e-11). Inside the verifier, with 8 chains and the same seed, both give the same chains and the same local energies to 1e-13 relative. **We had no GPU, so all of this ran on a CPU.**
 - The verifier's two local-energy evaluations agree on this state to 7e-12.
 - Crowded starts: 16 chains each from all pairs in one block, all holes together, up and down spins apart, and all pairs on one sublattice, every one after 40 random hops, because the exact arrangements make the determinant singular. All begin at far lower weight. After 140 sweeps the last three had the energy and log psi of the random starts; the chains from one block of pairs were still climbing. No region with more weight was found.
@@ -87,6 +92,6 @@ compute:
   cpu_core_hours: @@CORE@@
   notes: "Rough estimate of training on the three cells and our own measurements. Discarded runs are not counted."
 paper: null
-date: "2026-12-25"
+date: "2026-12-29"
 """
 os.makedirs(out, exist_ok=True); open(out + "/README.md", "w").write(md); open(out + "/metadata.yaml", "w").write(meta); print(sum(s["wall_s"] for s in S) / 3600, "h", [k for k in ("@@HOURS@@", "@@CORE@@") if k in md + meta])
