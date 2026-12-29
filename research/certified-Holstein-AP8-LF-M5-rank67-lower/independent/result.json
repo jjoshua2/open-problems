@@ -1,0 +1,28 @@
+{
+  "verdict": "FULL PASS",
+  "Q": "524288",
+  "factor_sha256": "6c0babbee91c5a8417a4b3319444bdd67991e06038de39552ae6109172269386",
+  "max_factor": "62426773",
+  "max_norm": "3897626864374013",
+  "maxcell": "258918.0",
+  "maxres_ticks": "249159924",
+  "worst_ratio_index": "5570",
+  "worst_ratio_ticks": "112497494",
+  "worst_ratio_G": "8",
+  "minmargin": "5750050120",
+  "seconds": "178.51411894398916",
+  "rss_kib": "1282332",
+  "rows": "5763",
+  "rank6rows": "7620",
+  "rank7rows": "15120",
+  "physical": {
+    "L": "-11.75",
+    "U": "-11.388161391493",
+    "gain": "0.15",
+    "classGap": [
+      "0.696554910225",
+      "1.058393518733"
+    ],
+    "width": "0.361838608508"
+  }
+}

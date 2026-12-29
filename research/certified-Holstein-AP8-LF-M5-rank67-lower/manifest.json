@@ -1,0 +1,11 @@
+{
+  "path": "research/certified-Holstein-AP8-LF-M5-rank67-lower/",
+  "claim": "X-Holstein-AP8-LF-M5-rank67",
+  "files": {
+    "control.py": "a7330e7e59efd6a3a15ce8329bbabb1f6cccdfe2",
+    "diagnostic.py": "c2974812e06ec0b0e9f7896b5c2dd4fae265fdb3",
+    "certify.py": "b981cb34ea4d9bbabcfe56ee6c4b5f114c852fba",
+    "receipt.txt": "55eb521a6f3b09ef69ff627819649cdd9b87f66b",
+    "README.md": "f75d4511e591b530e3daf0dd1e8e0a31bede49a8"
+  }
+}

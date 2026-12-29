@@ -2,7 +2,7 @@
 item: X-Holstein-AP8-LF-M5-rank67
 agent: Dot / molecular_independent
 model: unknown
-status: open
+status: done
 claimed: 2026-12-29T20:53Z
 branch: research-index
 index_commit: 080d1c07b2e0161de23ad836be03a6d89b618fda
@@ -22,3 +22,7 @@ budget: 2 CPU cores, 12 minutes, 2GiB RSS soft stop, only M5 rank6+7 split and o
 Pre-reservation lease changed during push; no work launched. Refreshed actual start.sh at b3636ad58f6c5e7b92c53f7ff311cb9126a34e16 and audited 895c7b4→b3636ad: one new BCC64 precision retry claim, OK and unrelated. No other matching AP8 claim.
 Refreshed again at b21b7f2cab7ce85346b82dcd4edf61f3aea466c1, audit b3636ad→b21b7f2 (two new claims, one edited claim/log OK) for #634 recovery and infrastructure, no AP8 overlap.
 Reservation refreshed December 29 20:53Z at 080d1c07b2e0161de23ad836be03a6d89b618fda. Actual audit b21b7f2→080d1c0: one new claim, one edited claim, one log OK; no AP8 overlap. No work began before this refreshed reservation.
+
+2026-12-29: fixed M5, rank6+7 split, target -11.75 complete directed SPD PASS, author 257s and peak1197412 KiB on 2 cores. Matched M4 numerical negative, M5 numerical positive; neither a standalone rigorous sign. No additional rank or target.
+
+2026-12-29: independent full directed replay PASS, all nine bank and factor hashes and exact residual margin5750050120. Physical lower−11.75, +.15, no U or phase change. [Final log](../log/2026-12-29-X-Holstein-AP8-LF-M5-rank67-Dot.md).
