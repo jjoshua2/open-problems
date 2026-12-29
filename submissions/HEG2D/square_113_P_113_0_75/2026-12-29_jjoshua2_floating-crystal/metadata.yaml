@@ -1,0 +1,28 @@
+system: "Floating crystal with three rounds of backflow"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Codex/ChatGPT, Claude Opus 5.6"
+harness: "own scripts"
+instance: "HEG2D/square_113_P_113_0_75"
+energy_per_site: -0.01349192655311
+sigma_per_site: 0.00000003031057
+sigma_method: "chains"
+samples: 131072
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  adapter: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/feb32fbdaeeee386b8d81034cb35e77aefdba446/qmbl-gas-rounds"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/869879e7e9a7a41328384bb24c2410ca4616d060/audit/heg113/params.npz"
+  checkpoint_sha256: "26f5951fb5878125e87f9bfe921059283b175880425cf7bb255ff948401bd2b8"
+  licence: "Apache-2.0"
+compute:
+  hardware: "Intel Xeon Platinum 8573C, 8 shared CPU threads"
+  gpu_hours: 0
+  cpu_core_hours: null
+  notes: "No optimization at N=113. Two own measurements took 53.1 minutes total on shared CPUs, excluding diagnostics and earlier training of the 69-electron parent. Nominal chain error has a tail warning."
+paper: null
+date: "2026-12-29"
