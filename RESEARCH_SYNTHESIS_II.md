@@ -1499,3 +1499,8 @@ Actual planar N26 rs=.1: prior 39069-det coherent high-shell q, preserve frozen 
 ## Literal high-shell denominator weighting survives a different planar HEG size (December 28)
 
 N26 high-shell weighting success transferred to actual N18 rs.1 with the same fixed cutoff64→128, two spin-split signed directions, frozen old state and same support/rank bare-weight control. N18 exact U722.416629132848 vs prior722.474310045542; 42.95% of remaining published projected center gap closed, strict matched advantage≥.003143239427. Both prespecified gates pass; N26 matched advantage≥.007748090609, prior gap to provisional #300 closure44.75%. This is now a genuinely heldout cross-size transfer (different systems, not an extra N26 fit); no universal size law, runtime equality, ground-state confidence interval or competitive result versus the stronger nominal centers. [Independent N18 replay](research/certified-HEG2D-N18-high-shell-two-direction-heldout/independent/README.md).
+
+
+## Full oscillator spectral block bounds diagnose departures from a rigid cosine band (December 28)
+
+Actual P4 one-electron Holstein two literal couplings: independent full-domain K-sector intervals imply spacing ratio (Eπ−Eπ/2)/(Eπ/2−E0) weak[.07662,.15982] and strong[.10837,.26203], both strictly <.5 where nearest-neighbor cosine gives1. Shared Eπ/2 monotonic dependence preserves tight interval; generic phase-shift norm comparator cannot establish the same property. This is a reusable finite block-bottom noncosine diagnostic; ratio inter-coupling contrast overlaps zero, so prelocked ordering NONWIN. No claim actual single polaron band, mass, transport or TDL transition. [Independent replay](research/certified-Holstein-P4-finite-momentum-spacing-contrast/independent/README.md).

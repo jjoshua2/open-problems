@@ -1,0 +1,13 @@
+{
+  "status": "both noncosine finite spacing ratio <.5 PASS; ratio contrast NONWIN",
+  "lock": "23e6da22570ffa9b837994606229a902975cd8a2",
+  "priorAuthor": "468cb8c555c48ec1091c52b0078ea5f5e16c0872",
+  "priorPeer": "be3c721d85974681c123e437284fb3007204242b",
+  "priorRows": "a4009999acdc20ee9722e5e7558b4600c84343a6",
+  "lower": "961d004ee719cce297603f2a8621100c84ae9045",
+  "upper": "72bb741cdc4dd9b2ca632a46562644053c528456",
+  "source": "8383c164bfb0f16a24dcb20b2eac88a68e188ef8",
+  "code": "44f790d552c926db9e516126db19629066f6b440",
+  "rows": "12c4c583142a78bd0f269b78c2c9fe5c6ae45d94",
+  "note": "c669fdddbf4b5d1eae3f2472ed1ef59f5de145bf"
+}

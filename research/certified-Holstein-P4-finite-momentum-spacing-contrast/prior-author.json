@@ -1,0 +1,14 @@
+{
+  "title": "Three actual P4 direct Fourier spectral identities",
+  "files": {
+    "inputs.json": "9b5fdda071a3deb8ecb2c581f25a22cdcb31c7a1",
+    "verify.js": "05b610e8b1508558150abe040922d62e0c286e91",
+    "rows.json": "a4009999acdc20ee9722e5e7558b4600c84343a6",
+    "source.json": "090b277256700c50a1fa041919089c462801a616",
+    "proposal.js": "783d19d6d410e6616d30ddb6077e0df65d88dc44",
+    "proposal-screen.json": "2bcd6120671165dabb9c8c28a3ec533f8c009972",
+    "coarse-control.js": "ab38f4678e33290daeaff3ffd4f7b0c33c10b599",
+    "coarse-control.json": "207679b2a48246928244fcc24dbd529f1b2f6e88",
+    "README.md": "abfca9d716a0d7afa9db699d762d45c7e681ecac"
+  }
+}
