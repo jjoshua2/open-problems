@@ -1,0 +1,51 @@
+{
+  "ordered": {
+    "sign_mismatches": 0,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "n": 16
+  },
+  "uniform": {
+    "sign_mismatches": 0,
+    "median": 1021.7522758473681,
+    "min": 484.4663330070198,
+    "max": 1512.8567761242048,
+    "n": 16
+  },
+  "0.2": {
+    "sign_mismatches": 0,
+    "median": 118.49319720693848,
+    "min": 101.49119871297262,
+    "max": 171.1723924528219,
+    "n": 16
+  },
+  "0.5": {
+    "sign_mismatches": 0,
+    "median": 0.9954390280188363,
+    "min": 0.0,
+    "max": 45.256417675053854,
+    "n": 16
+  },
+  "0.8": {
+    "sign_mismatches": 0,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "n": 16
+  },
+  "1.0": {
+    "sign_mismatches": 0,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "n": 16
+  },
+  "1.5": {
+    "sign_mismatches": 0,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "n": 16
+  }
+}

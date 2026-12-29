@@ -2,7 +2,7 @@
 item: X-heg-184-proposals
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-29T18:16Z
 branch: gas-repair-review
 index_commit: a7a430ec4be1dc705dac9d069be79cbbd7df0e4d
@@ -16,3 +16,5 @@ budget: Up to six CPU core hours for diagnostic slices. No production pair dupli
 ---
 
 Claude owns the production run. Separate verifier development and review on the draft.
+
+[Results and limits](../log/2026-12-29-X-heg-184-proposals-Codex.md) · [Reproduction](../audit/trained-gas/README.md). No score change.

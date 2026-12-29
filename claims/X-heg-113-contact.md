@@ -2,7 +2,7 @@
 item: X-heg-113-contact
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-29T18:16Z
 branch: gas-repair-review
 index_commit: a7a430ec4be1dc705dac9d069be79cbbd7df0e4d
@@ -16,3 +16,5 @@ budget: Up to six CPU core hours staged from a small fixed seed pilot. No reroll
 ---
 
 No change to upstream PR 182. Use the archived 69-electron state as a code control if needed.
+
+[Results and limits](../log/2026-12-29-X-heg-113-contact-Codex.md) · [Reproduction](../audit/heg113/README.md). No score change.

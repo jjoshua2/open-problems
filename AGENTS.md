@@ -150,6 +150,11 @@ Record actual step and block timings, closing-check cost and peak RSS separately
 Before a large HEG pair, [check the two sampler budgets separately](audit/heg-reference/README.md#can-both-scores-fit)
 using measured move and energy times. See the [signed displacement pilot](audit/heg-reference/PILOT.md)
 for cancellation and cost limits and the [184-electron timing correction](audit/swarm/verifier-followup.md).
+For [floating crystals](audit/heg113/README.md), compare float and double local energies
+on identical positions before trusting a training rank. Signs and gradients alone missed
+a compiler-dependent Laplacian error. Preserve both uniform and ordered starts, log
+the two kinetic estimates and check their drift alongside lattice order. The capped
+gas kernel does not cover the rounds crystal.
 Read the [trained-gas budget and handoffs](audit/trained-gas/README.md) before a large replay.
 Distinguish hours per sampler from total pair time. Log the actual burn, the number of
 independent kinetic evaluations and any spared rows. A shared forward Laplacian with
