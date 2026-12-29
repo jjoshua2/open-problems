@@ -1,0 +1,71 @@
+{
+  "path": "research/certified-Na-tight-projected-p-shell-heldout/independent/",
+  "author": "9b9280f9752d565116e740ea7abffabfa7436c55",
+  "prelock": "900fcfd1b6ef828c91fe15bbf28deda034bbb823",
+  "authorFiles": {
+    "prelock.json": "900fcfd1b6ef828c91fe15bbf28deda034bbb823",
+    "tight330.json": "f780ee56560326a194346cc59d6e85b459fe9d0c",
+    "README.md": "50b0b9699c0a63963031b6165b3b146de2dd3fdd",
+    "verify.js": "50c54abc4a5816a63f3cab00c516edc578c04903",
+    "source-receipt.json": "bb7c8beb1495d55c6a0d68d1a78b846ab4a857c7",
+    "prior-audit.md": "fb0b0334055332a8114c69d121e88a209591ae5f",
+    "census.json": [
+      {
+        "sha": "a8f8df97792c71b5a911042772a9e11dfe73a115",
+        "length": 80339
+      }
+    ],
+    "rows-tight.json": [
+      {
+        "sha": "122d96d92451c8b985ed9135dbfe2eff6d4f3d7d",
+        "length": 180000
+      },
+      {
+        "sha": "d9fb69646ee4e324575365d0adf7023e5050536f",
+        "length": 180000
+      },
+      {
+        "sha": "332cd5e1587e20529eda142ce2b45e1fec7df916",
+        "length": 180000
+      },
+      {
+        "sha": "ccf87f91cbc0eb7b160fbd36e4d81c825e741a31",
+        "length": 180000
+      },
+      {
+        "sha": "77fc99b77de18e0c76f8ca0031127601d2ca058b",
+        "length": 92384
+      }
+    ],
+    "rows-diffuse.json": [
+      {
+        "sha": "918b466a2b0df2516dbfad5c0730374cc191b562",
+        "length": 180000
+      },
+      {
+        "sha": "eb320b4081e733c0ec29a7b5e6c0378b4ee8e385",
+        "length": 180000
+      },
+      {
+        "sha": "2e0bc13c4ad9f3bcf829d7beb5e927ded303d01e",
+        "length": 180000
+      },
+      {
+        "sha": "57fd2eb8d28441d2bcfc2b94fe4515cd54f6a08b",
+        "length": 180000
+      },
+      {
+        "sha": "b162d9cca358b0ad5aadade20b9f08f2efef3539",
+        "length": 92264
+      }
+    ]
+  },
+  "priorIndependentRow": "54ba63b44da181d4d068f07830c3163ea755dfe1",
+  "files": {
+    "README.md": "7b8d291e6786159089f73f9407e79a82afa925c3",
+    "alternate.js": "a59a2387f156d06067b5980d8d895c8416bd21af",
+    "rows.json": "ff138bbdf4b5a74476acb4fa54851beb7f39ad64",
+    "source.json": "d440906e4289088d7bfef0a3db04c26c6d30c473"
+  },
+  "status": "independent exact PASS; tight primary/matched PASS diffuse primary and nominal NONWIN"
+}

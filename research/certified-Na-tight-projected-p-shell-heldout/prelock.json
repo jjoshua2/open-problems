@@ -1,0 +1,14 @@
+{
+  "actual": "Atom/Na_q0_s1_none",
+  "source": "2d92aa4ab95fe5eb2d23bc9de308352e95afd932",
+  "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "ledger": "ad466a3fc7b794ce7b0f898558a1a735cfc52f83",
+  "prior": "ab79751a1ee45d3be5a78f788a4511138893d79d",
+  "priorPeer": "fb0b0334055332a8114c69d121e88a209591ae5f",
+  "priorQ": "f780ee56560326a194346cc59d6e85b459fe9d0c",
+  "priorUpper": "-161.887465037213",
+  "nominal": "LAVA−162.25509±.00009; FermiNet−162.2543±.00009",
+  "method": "same radial and support archived6899, append complete real p shell with projected tight exponent77/12 vs diffuse11/10, orth against h,pv; exact exponent grid 1/1200 (multiply all old e by12). New groups: even parity, f≥1, new p occupancy≥1, spatial distance≤2 from old reference. Full complete spin assignments 6+5. Structural census first, same groups both arms, no retune. Fixed two proposal sparse Krylov cycles cap22 per cycle and same prior tolerance, round1e12 then exact S=1/2 polynomial projector + ladders. Full 65-digit directed radial/angular full Coulomb exact old ray and new q for both, exact CAR 36 modes, integral/component bank retained.",
+  "caps": "≤12000 determinant support; ≤1500000 all candidate upper-triangle pairs differing ≤4 bits, per arm, structural precheck; no cap growth or scores if fails. Old q exact replay.",
+  "gates": "material≥.036762496279 Ha, matched tight advantage≥.01, nominal +2σ LAVA U≤−162.25491. No ground spin equality, MC match or record."
+}
