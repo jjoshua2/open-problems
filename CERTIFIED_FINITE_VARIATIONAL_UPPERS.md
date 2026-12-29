@@ -2,6 +2,21 @@
 
 Independently verified **upper** bounds and deterministic restricted-subspace eigenvalue intervals on actual finite QMBL instances. These are not full Hilbert-space exact ground states, lower bounds, thermodynamic entries, or accepted QMBL records. This initial dedicated finite-upper index collects the newly verified deterministic restricted CI result; other existing finite proofs remain in their own research archives / physical-state register pending systematic migration, so this page is not yet exhaustive. See [lower-bound registry](CERTIFIED_LOWER_BOUNDS.md), [TDL registry](CERTIFIED_THERMODYNAMIC_BOUNDS.md) and [physical-state registry](CERTIFIED_PHYSICAL_STATE_RESULTS.md) separately.
 
+## December 29 baseline reconciliation — read before choosing quantum-dot accuracy work
+
+A cross-agent publication audit found independently audited historical explicit-state continuum Rayleigh uppers in the **main QMBL catalogue repository** [issue #59](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/59) and [issue #60](https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/issues/60), missing from the more recent finite-upper ledger rows. Exact original Hamiltonian IDs/units and immutable proof packages matched; existing historical independent replay/audit artifacts were inspected, but no fresh complete replay in this Dec 29 reconciliation. Treat these as stronger **historically independently audited variational uppers** and require fresh pinned replay before a new official submission/record claim. They are not exact physical ground energies or accepted leaderboard entries; both issues are open.
+
+| Actual instance | Stronger historical certified total upper (effective Ha) | Immutable historical proof with independent audit |
+|---|---:|---|
+| QDot2D/harmonic_3_O_2_1_w1 | 6.361621015783 | [fixed six N3 states](https://github.com/jjoshua2/open-problems/tree/4a1637f829172933093fcf8f53253445fa6817c1/research/certified-qdot3-continuum) |
+| QDot2D/harmonic_3_O_2_1_w1.77778 | 10.385866566373 | same N3 proof/audit |
+| QDot2D/harmonic_3_O_2_1_w4 | 21.126086997300 | same N3 proof/audit |
+| QDot2D/harmonic_6_O_3_3_w4 | 62.2131822383 | [fixed N6 states, 14,256 determinants, S0 Lz0 trial](https://github.com/jjoshua2/open-problems/tree/b091fee36e8609864e734b5b17a9fb93f1485ea8/research/certified-qdot6-continuum) |
+| QDot2D/harmonic_6_O_3_3_w100 | 1119.7440272966 | same N6 proof/audit |
+
+N3 .25/.28/.444445 and N4 .28 historical results were also recorded in those issues; later independently audited angular-balanced/rank140 trials supersede them, not duplicate them. Recent N6 rank738/866/1122 support expansion and ω100 experiments remain valid matched tests against their frozen local parents; **they do not improve the older stronger 14,256-determinant trial**, and the projected CCSD shortfall of those smaller trials is not the best-known variational deficit. Future accuracy work should use the strongest exact historical state or explicitly justify a distinct controlled smaller-span question. Historical audit SHA256 for N3: 9dfadf367d9bd2fcddfbe09eebad8a357088a75a5e17eaff1298ca4f3f562c95; N6: e023afa5d5417a16f658c302b5a01f9f4f8f7164efc6830101343f97704f4fde. Issue and branch paths above are canonical cross-venue disclosure records; no new public issue or duplicate entry.
+
+
 | Actual instance | Independent rigorous physical/site upper | QMBL raw storage upper (total) | Method / reporting scope | Reported deterministic comparator (not independently remeasured) | Proof |
 |---|---:|---:|---|---:|---|
 | tV/square_64_P_32_1 | −46031047701/100000000000 | −46031047701/1562500000 = −29.45987052864 | 7745 explicit determinant restricted CI minimum certified total [−29.459870546113,−29.45987052864]; seven-decimal reported −29.4598705 total. Not exact full Hilbert min. | DMRG −29.38006427648373; stochastic exact CT-QMC −29.48192676807227±.0230126 (lower center). | [Author + independent proof](research/certified-spinless-tv-v1-ci-minimum/INDEPENDENT_AUDIT.md) |
