@@ -16,3 +16,15 @@ budget: One idle-policy CPU, two tests in series with four score calls at most. 
 ---
 
 **Overlap check.** The merged release has a completed integration log with shorter diagnostic controls. This follow-up covers only the original synthetic RBM workloads with longer deadlines. No change to scoring budgets or the verifier.
+
+**Started 2026-12-29 at 21:54 UTC.** [Recheck script](../audit/fast-resume/recheck_cpu.py),
+[original test results](../audit/fast-resume/checks.json), [integration report](../log/2026-12-29-X-verifier-fast-resume-integration-Codex.md).
+Verified all runtime file hashes against the published manifest. The script checks the original
+Git blob IDs before copying either fixture. Only `--max-hours` and subprocess deadlines in the
+temporary test copies are different. The CLI still has two first samplers and must not produce a verified pair.
+The Linux process reported SCHED_IDLE on a single logical CPU. The separate full #634 pair has priority.
+
+Private workspace `/workspace/scratch/7af209fb67cb/r6/slow`, session 78459. Inspect `output.log`,
+`exit.status` and `tmp` before any further test. From `ver` the harness runs as
+`chrt --idle 0 taskset -c 7 python -u ../recheck_cpu.py .`, using its own TMPDIR,
+JAX x64 and one thread each for OpenMP and BLAS. No outcome yet.
