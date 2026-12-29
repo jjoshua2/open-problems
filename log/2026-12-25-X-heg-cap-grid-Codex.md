@@ -13,6 +13,15 @@ evidence: own sampling
 branch: codex/heg-cap-grid
 commit: a0cb8d2359e0fad99db1b85a2ed30625f4b6118a
 pr: none
+index_commit: d7d899d8efe03dad1f831658f3e9f6bd81068d83
+method: Capped polarized fluid and crystal local fits at four densities
+prior: Q-06, F-018, V-001
+baseline: Q-06 bbf548e0a2c8a48ac538d9097109744593ce30ce cap128 at 30, −31909.474 ± .248 µHa/e
+control: Fresh HMC and Langevin cap128 −31909.722, within one combined error
+comparison: Fluid minus crystal at rs31 +1.300 ± .159 at 64 and −.306 ± .083 µHa/e at 128. Rare kinetic events limit interpretation
+retry: Use a gradient guide on the frozen 128/31 states as in X-heg-guide31
+evaluator: Native float64 HEG research routines at a0cb8d2359e0fad99db1b85a2ed30625f4b6118a
+artifacts: https://github.com/jjoshua2/open-problems/blob/a0cb8d2359e0fad99db1b85a2ed30625f4b6118a/research/heg-periodic-fields/grid/handoff.md
 ---
 
 [Results and derivations](https://github.com/jjoshua2/open-problems/blob/a0cb8d2359e0fad99db1b85a2ed30625f4b6118a/research/heg-periodic-fields/grid/README.md) · [Machine-readable digest](https://github.com/jjoshua2/open-problems/blob/a0cb8d2359e0fad99db1b85a2ed30625f4b6118a/research/heg-periodic-fields/grid/data/digest.json) · [Protocol](https://github.com/jjoshua2/open-problems/blob/a0cb8d2359e0fad99db1b85a2ed30625f4b6118a/research/heg-periodic-fields/grid/plan.md) · [Rerun and costs](https://github.com/jjoshua2/open-problems/blob/a0cb8d2359e0fad99db1b85a2ed30625f4b6118a/research/heg-periodic-fields/grid/handoff.md) · [Portable chain audit](https://github.com/jjoshua2/open-problems/blob/a0cb8d2359e0fad99db1b85a2ed30625f4b6118a/research/heg-periodic-fields/grid/chaincheck.py)
@@ -47,3 +56,5 @@ These pooled chain errors include longer independent confirmations on the three 
 Research only. No entry or leaderboard row changed. Approximate CPU budget over 24 hours, six threads initially then four at reduced priority. No GPU.
 
 The [final point checks](https://github.com/jjoshua2/open-problems/blob/8802d3624878922c76f9a2683d6a86c9e8aa87ed/research/heg-periodic-fields/grid/oracle.md#final-fluid-fits-at-30) also passed at 30 on both twists for D at 64 and 128 and Smooth at 128. A clean build reproduced the original eight cap128 fixtures. The [compact signed sums](https://github.com/jjoshua2/open-problems/blob/8802d3624878922c76f9a2683d6a86c9e8aa87ed/research/heg-periodic-fields/grid/data/chains.json) reproduce 152 jobs and 1,824 chains using only standard Python. These checks add no new samples.
+
+**Metadata review, 2026-12-29.** This work predates start.sh. The index_commit is the Git parent of the first published reservation. There was no startup receipt. The original notes and decision stand. Historical budgets summarize the documented scope and actual costs, with missing limits left unknown.

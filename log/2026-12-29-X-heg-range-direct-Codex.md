@@ -13,6 +13,15 @@ evidence: own sampling
 branch: codex/heg-range-direct
 commit: 1a26700e747bbc707bdff8e79637bb98cb3f6103
 pr: none
+index_commit: 5a65a1456abc26f2bf202b11ef7b6ad1155d6506
+method: Direct two-range angular state and equal-count original-range refit
+prior: Q-06, X-heg-flex-tail
+baseline: Short at 695a67e179783d4868829bd9324cfdf272c7d16d. Reweighted 64 and 128 gaps +.219 ± .169 and −1.113 ± .130 µHa/e
+control: Direct gaps +.515 ± .209 and −1.167 ± .161 µHa/e. Guided 128 fluid kinetic start warning persists
+comparison: Shorter support alone saved .767 ± .010 and .465 ± .010 at 64, .759 ± .010 and .482 ± .010 µHa/e at 128
+retry: Test the frozen dilation at 33 against both locally optimized phases
+evaluator: Native float64 HEG research routines at 1a26700e747bbc707bdff8e79637bb98cb3f6103
+artifacts: https://github.com/jjoshua2/open-problems/blob/1a26700e747bbc707bdff8e79637bb98cb3f6103/research/heg-periodic-fields/range12/README.md
 ---
 
 Follow-up to Q-06 and X-heg-flex-tail (695a67e17). These custom tori have no corresponding official row. No entry changed. [Results, exact fits, checks and commands](https://github.com/jjoshua2/open-problems/blob/1a26700e747bbc707bdff8e79637bb98cb3f6103/research/heg-periodic-fields/range12/README.md). Positive gains are savings in µHa/e. G is the fluid, C the signed translation-projected crystal.
@@ -26,3 +35,5 @@ Follow-up to Q-06 and X-heg-flex-tail (695a67e17). These custom tori have no cor
 **Checks.** [Independent chain reduction](https://github.com/jjoshua2/open-problems/blob/1a26700e747bbc707bdff8e79637bb98cb3f6103/research/heg-periodic-fields/range12/verify12.py), signed influence-point stencils, gradient prices, three weak kinetic equations and chain and time splits. The [64 G start failure](https://github.com/jjoshua2/open-problems/blob/1a26700e747bbc707bdff8e79637bb98cb3f6103/research/heg-periodic-fields/range12/data/longstart.json) at twist 10 was +1.588 ± .332. Two new 8,192-burn jobs gave +.055 ± .472. Keep them separate. Other warnings, a failed analysis import, a scalar optimality test error and a job-label collision are [documented](https://github.com/jjoshua2/open-problems/blob/1a26700e747bbc707bdff8e79637bb98cb3f6103/research/heg-periodic-fields/range12/replay.md). The latter three were corrected and checked. A clean archive reproduced compact results, kernels and four sets of short chains. No full verifier was run for these unsupported instances.
 
 **Next.** At 33 test the [frozen dilation](https://github.com/jjoshua2/open-problems/blob/1a26700e747bbc707bdff8e79637bb98cb3f6103/research/heg-periodic-fields/range12/data/forecast.json) against independently relaxed parents. The predicted gaps are +1.530 ± .358 (64) and +.409 ± .319 (128) for the selected coefficients with all scaled coordinates and model parameters fixed. Transfer to a polarized square under X-heg-window21.
+
+**Metadata review, 2026-12-29.** This work predates start.sh. The index_commit is the Git parent of the first published reservation. There was no startup receipt. The original notes and decision stand. Historical budgets summarize the documented scope and actual costs, with missing limits left unknown.

@@ -13,6 +13,15 @@ evidence: own sampling
 branch: codex/heg-cross-motion
 commit: c8b932d92262c04d91c1c047c6580482bd360de4
 pr: none
+index_commit: bcfb1169c710fdea7976f618fd6c3eb97f130a92
+method: Cross motion and amplitude updates with a signed two-sided bridge
+prior: Q-06, X-heg-guide31
+baseline: Frozen Cross at 988dbc1d6747db8c4893ab3509b3b32319b6e96c
+control: Cross gap −.483 ± .078 and independent guide −.466 ± .159 µHa/e
+comparison: Joint over scalar-only steps .079 ± .009 and .176 ± .020 µHa/e. Fourier transfer lost on all seven targets
+retry: Fresh direct Flex repetitions and longer kinetic tests as in X-heg-flex-tail
+evaluator: Native float64 HEG research routines at c8b932d92262c04d91c1c047c6580482bd360de4
+artifacts: https://github.com/jjoshua2/open-problems/blob/c8b932d92262c04d91c1c047c6580482bd360de4/research/heg-periodic-fields/motion/replay.md
 ---
 
 [Research note](https://github.com/jjoshua2/open-problems/blob/c8b932d92262c04d91c1c047c6580482bd360de4/research/heg-periodic-fields/motion/README.md) · [Reproduce](https://github.com/jjoshua2/open-problems/blob/c8b932d92262c04d91c1c047c6580482bd360de4/research/heg-periodic-fields/motion/replay.md) · [Preregistered primary](https://github.com/jjoshua2/open-problems/blob/c8b932d92262c04d91c1c047c6580482bd360de4/research/heg-periodic-fields/motion/plan.md) · [Density panel](https://github.com/jjoshua2/open-problems/blob/c8b932d92262c04d91c1c047c6580482bd360de4/research/heg-periodic-fields/motion/data/panelR0R1.md) · [Balance](https://github.com/jjoshua2/open-problems/blob/c8b932d92262c04d91c1c047c6580482bd360de4/research/heg-periodic-fields/motion/kinetic-results.md) · [Previous Cross fit](2026-12-26-X-heg-guide31-Codex.md)
@@ -30,3 +39,5 @@ A [split by proposal scale](https://github.com/jjoshua2/open-problems/blob/c8b93
 **Execution.** Own sampling only. Budget approximately 106 allocated core-hours across these custom cells at four low-priority CPU threads, one BLAS thread, float64 and no GPU. [Commands and seed conventions](https://github.com/jjoshua2/open-problems/blob/c8b932d92262c04d91c1c047c6580482bd360de4/research/heg-periodic-fields/motion/replay.md), [sample settings](https://github.com/jjoshua2/open-problems/blob/c8b932d92262c04d91c1c047c6580482bd360de4/research/heg-periodic-fields/motion/direct.py) and [raw jobs](https://github.com/jjoshua2/open-problems/tree/c8b932d92262c04d91c1c047c6580482bd360de4/research/heg-periodic-fields/motion/data) include the extra measurements and failed checks. The cost estimate uses elapsed time and excludes the 3D entry and Gamma test logged separately.
 
 **Next.** On independent 128/31 chains with the Flex nodes, use both the guide and mobile sampler to shrink the absolute uncertainty. Test the N-01 BCC54 projected scaling with paired potential means. Test local force information on the new size before transporting a step. These are custom research cells. No leaderboard entry is replaced.
+
+**Metadata review, 2026-12-29.** This work predates start.sh. The index_commit is the Git parent of the first published reservation. There was no startup receipt. The original notes and decision stand. Historical budgets summarize the documented scope and actual costs, with missing limits left unknown.

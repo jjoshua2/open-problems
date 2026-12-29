@@ -13,6 +13,15 @@ evidence: own sampling
 branch: codex/heg-flex-tail
 commit: 695a67e179783d4868829bd9324cfdf272c7d16d
 pr: none
+index_commit: ab15b1cc12b361d30b56b368e855599703bddb4a
+method: Flex kinetic tail test and bounded local angular fields
+prior: Q-06, X-heg-cross-motion
+baseline: Flex and Refit at c8b932d92262c04d91c1c047c6580482bd360de4
+control: Fresh Flex 128/31 gap −.026 ± .075, opposite twist signs
+comparison: Wide savings on new 128/31 paths 6.354 ± .079 and 3.968 ± .078 µHa/e versus Flex
+retry: Measure two ranges at 32 and isolate support at matched count, X-heg-range-direct
+evaluator: Native float64 HEG research routines at 695a67e179783d4868829bd9324cfdf272c7d16d
+artifacts: https://github.com/jjoshua2/open-problems/blob/695a67e179783d4868829bd9324cfdf272c7d16d/research/heg-periodic-fields/flex24/replay.md
 ---
 
 # Local angular correlations move the finite trial crossing
@@ -37,3 +46,5 @@ At each density use two triplets of distinct direct HMC, guided HMC and MALA run
 **Next.** Sample the combined wavefunction at both sizes at 32 with [the direct evaluator](https://github.com/jjoshua2/open-problems/blob/695a67e179783d4868829bd9324cfdf272c7d16d/research/heg-periodic-fields/flex24/innerdirect.py), fresh guide and direct streams, then repeat with new seeds. Test further nodal freedom separately. The [new sampler](../library/code/direct-two-range-sampler.md) passed eight short tests. Its long production energy is unmeasured. Also test a second 597-parameter solve at the original range with the same data split. Matched budgets distinguish a change in range from one more round of fitting. The work ran on four physical CPU cores with nice 19, no GPU, including split 3+1 reductions. Timed jobs used about 76.5 core hours. The largest individual peak was 586,452 KiB, with simultaneous peaks below 1 GiB by the process reports.
 
 **Replay check.** A clean export reproduced all 20 compact reductions. An initial attempt at the direct short route exposed a missing capped library for 64 before it could sample. Adding the grid initialization stage fixed the route. The eight short path and derivative tests reproduced exactly apart from time and peak memory, with the native libraries rebuilt from source. The full day of sampling was run once. There are nine inherited library validation warnings and no additional ones.
+
+**Metadata review, 2026-12-29.** This work predates start.sh. The index_commit is the Git parent of the first published reservation. There was no startup receipt. The original notes and decision stand. Historical budgets summarize the documented scope and actual costs, with missing limits left unknown.

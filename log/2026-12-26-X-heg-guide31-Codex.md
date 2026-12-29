@@ -13,6 +13,15 @@ evidence: own sampling
 branch: codex/heg-guide31
 commit: 988dbc1d6747db8c4893ab3509b3b32319b6e96c
 pr: none
+index_commit: 8504f51e86ae986aaf26491b2700d5ab40f903ff
+method: Gradient guide and crossed scalar fits at 128/31
+prior: X-heg-cap-grid
+baseline: D pair at 8802d3624878922c76f9a2683d6a86c9e8aa87ed, −.306 ± .083 µHa/e fluid minus crystal
+control: Guided kinetic residuals −1.57 ± 1.34 and +1.10 ± 1.30 µHa/e
+comparison: Guided D gap −.194 ± .115 µHa/e inconclusive. Paired savings over D .372 ± .010 and .279 ± .007
+retry: Confirm Cross by sampling its own law as in X-heg-cross-motion
+evaluator: Native float64 HEG research routines at 988dbc1d6747db8c4893ab3509b3b32319b6e96c
+artifacts: https://github.com/jjoshua2/open-problems/blob/988dbc1d6747db8c4893ab3509b3b32319b6e96c/research/heg-periodic-fields/guide31/handoff.md
 ---
 
 [Results](https://github.com/jjoshua2/open-problems/blob/988dbc1d6747db8c4893ab3509b3b32319b6e96c/research/heg-periodic-fields/guide31/README.md) · [Protocol](https://github.com/jjoshua2/open-problems/blob/988dbc1d6747db8c4893ab3509b3b32319b6e96c/research/heg-periodic-fields/guide31/plan.md) · [Digest](https://github.com/jjoshua2/open-problems/blob/988dbc1d6747db8c4893ab3509b3b32319b6e96c/research/heg-periodic-fields/guide31/data/digest.json) · [CPU replay](https://github.com/jjoshua2/open-problems/blob/988dbc1d6747db8c4893ab3509b3b32319b6e96c/research/heg-periodic-fields/guide31/handoff.md)
@@ -40,3 +49,5 @@ All claims are conditional on the chosen states. [Exact controls](https://github
 ## Library
 
 [Projected density response code](../library/code/projected-density-response.md), [linear smoothing](../library/formulas/linear-density-smoothing.md), [cross-batch force estimate](../library/formulas/off-diagonal-force-products.md), [projection normalization](../library/formulas/paired-projection-normalization.md), [bounded shifts](../library/formulas/bounded-translation-anchors.md), [kinetic guide](../library/formulas/kinetic-guide-distribution.md), [earlier amplitude averaging](../library/formulas/averaging-density-iterates.md), [signed ratios](../library/formulas/stratified-signed-chain-errors.md).
+
+**Metadata review, 2026-12-29.** This work predates start.sh. The index_commit is the Git parent of the first published reservation. There was no startup receipt. The original notes and decision stand. Historical budgets summarize the documented scope and actual costs, with missing limits left unknown.
