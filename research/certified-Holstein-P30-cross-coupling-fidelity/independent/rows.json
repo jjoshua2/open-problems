@@ -1,0 +1,150 @@
+[
+  {
+    "pair": [
+      0,
+      1
+    ],
+    "trialDTicks12": [
+      "272972446711",
+      "272972446712"
+    ],
+    "trueDTicks12": [
+      "272572086316",
+      "273372807107"
+    ],
+    "trueF2Ticks12": [
+      "925267308334",
+      "925704457762"
+    ],
+    "HelstromTicks12": [
+      "636286043158",
+      "636686403554"
+    ],
+    "vacuumReadoutTicks12": [
+      "612102000000",
+      "612503000000"
+    ],
+    "vacuumGainTicks12": [
+      "112102000000",
+      "112503000000"
+    ],
+    "retainedFractionTicks12": [
+      "820140095032",
+      "825491718691"
+    ],
+    "distanceGate": true,
+    "vacuumGate": null,
+    "positionReadout": "1/2"
+  },
+  {
+    "pair": [
+      1,
+      2
+    ],
+    "trialDTicks12": [
+      "301260905490",
+      "301260905491"
+    ],
+    "trueDTicks12": [
+      "299560353517",
+      "302961457464"
+    ],
+    "trueF2Ticks12": [
+      "908214355291",
+      "910263594601"
+    ],
+    "HelstromTicks12": [
+      "649780176758",
+      "651480728732"
+    ],
+    "vacuumReadoutTicks12": [
+      "607396500000",
+      "609098000000"
+    ],
+    "vacuumGainTicks12": [
+      "107396500000",
+      "109098000000"
+    ],
+    "retainedFractionTicks12": [
+      "708977972967",
+      "728387443259"
+    ],
+    "distanceGate": true,
+    "vacuumGate": null,
+    "positionReadout": "1/2"
+  },
+  {
+    "pair": [
+      2,
+      3
+    ],
+    "trialDTicks12": [
+      "431310076284",
+      "431310076285"
+    ],
+    "trueDTicks12": [
+      "416135484909",
+      "446484667660"
+    ],
+    "trueF2Ticks12": [
+      "800651441544",
+      "826831258200"
+    ],
+    "HelstromTicks12": [
+      "708067742454",
+      "723242333830"
+    ],
+    "vacuumReadoutTicks12": [
+      "593408500000",
+      "608584500000"
+    ],
+    "vacuumGainTicks12": [
+      "93408500000",
+      "108584500000"
+    ],
+    "retainedFractionTicks12": [
+      "418417503514",
+      "521870899925"
+    ],
+    "distanceGate": true,
+    "vacuumGate": null,
+    "positionReadout": "1/2"
+  },
+  {
+    "pair": [
+      0,
+      3
+    ],
+    "trialDTicks12": [
+      "802395581831",
+      "802395581832"
+    ],
+    "trueDTicks12": [
+      "788521182034",
+      "816269981629"
+    ],
+    "trueF2Ticks12": [
+      "333703317091",
+      "378234345484"
+    ],
+    "HelstromTicks12": [
+      "894260591017",
+      "908134990815"
+    ],
+    "vacuumReadoutTicks12": [
+      "814608500000",
+      "828484000000"
+    ],
+    "vacuumGainTicks12": [
+      "314608500000",
+      "328484000000"
+    ],
+    "retainedFractionTicks12": [
+      "770844223309",
+      "833164682153"
+    ],
+    "distanceGate": true,
+    "vacuumGate": true,
+    "positionReadout": "1/2"
+  }
+]

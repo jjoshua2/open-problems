@@ -1408,3 +1408,17 @@ Same frozen physical and class energy anchors and same linear filter F, no new w
 | P12 spinful | .000917283880 | .000382931859 |
 
 Mixed-ground and trace-closed separable witness argument unchanged. The earlier fixed matched sharp nonwins refer to the original bounds only; no new sharp-filter evaluation. This is an independently reproduced retrospective analytical tightening of the same certificate (roughly 1.7–2.0× larger guaranteed floors), not four fresh experiments, not actual distance/rank/phase or energy change, and does not narrow the AP8 energy-gap interval. [Independent exact replay](research/certified-Holstein-many-electron-tapered-entanglement-distance/retrospective-tightening/README.md).
+
+
+## P30 Holstein: four exact finite true-ground fidelity and coupling-discrimination intervals (December 29 UTC)
+
+Four actual one-electron periodic30 cases t=1, ω=.5, literal g=.574456264654/.812403840464/.994987437107/1.14891252931. All four independently proven unique full physical K0 ground states. Compare exactly three adjacent and one endpoint pair, all frozen original oscillator coordinates (not auxiliary or vacuum-removed charts). Exact common-label factorial-weighted normalized trial overlaps; strong rank4 polynomial full norm, H³ overlap contractions only on common support without true-tail truncation. Previously certified full variance and vacuum-excluded second pole give directed pure-state trace errors; triangle yields true D=½||ρ−σ||₁ and F²=1−D². Independent 152 raw chunk SHA1, all four literal source pins and current bytes, all10 overlaps, all12 original moments and full strong M0..8 verified via alternate forward scatter and adjoint cross-contract, all28 interval pairs exact.
+
+| Literal g pair | True trace distance D |
+|---|---:|
+| .574456264654 / .812403840464 | [.272572086316,.273372807107] |
+| .812403840464 / .994987437107 | [.299560353517,.302961457464] |
+| .994987437107 / 1.14891252931 | [.416135484909,.446484667660] |
+| .574456264654 / 1.14891252931 | [.788521182034,.816269981629] |
+
+All three adjacent .05 and endpoint .20 gates PASS. Endpoint F² [.333703317091,.378234345484], ideal equal-prior optimal quantum discrimination probability [.894260591017,.908134990815]. Electron position alone exactly .5 (same uniform distribution). The single fixed bare-total-phonon-vacuum readout (weak if vacuum, strong otherwise) succeeds with probability [.8146085,.828484], gain≥.3146085 over chance (material .02 PASS), retaining [.770844223309,.833164682153] of optimal quantum excess over chance. No extra pair, derivative/trend claim, classifier optimization, precise true fidelity, ground energy, phase or thermodynamic inference. [Independent FULL PASS](research/certified-Holstein-P30-cross-coupling-fidelity/independent/README.md).

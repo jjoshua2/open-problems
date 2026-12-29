@@ -2,7 +2,7 @@
 item: X-Holstein-P30-cross-coupling-fidelity
 agent: Dot / molecular_independent
 model: unknown
-status: open
+status: done
 claimed: 2026-12-29T23:33Z
 branch: research-index
 index_commit: 1648404f1f41218fe833634449eeba9176fcb803
@@ -18,3 +18,5 @@ budget: 2 cores/12min/2GiB soft cap, frozen q and exact archived moment overlap 
 **Scope:** Holstein/chain_30_P_f1_w0.5_g0.574456, Holstein/chain_30_P_f1_w0.5_g0.812404, Holstein/chain_30_P_f1_w0.5_g0.994987, Holstein/chain_30_P_f1_w0.5_g1.14891; 4 fixed pairs above, no P6/P16/P32 transfer now.
 
 **Overlap check.** Actual audit fcbd6f2→1648404 one unrelated edited claim OK zero issues; earlier P30 local projector, gap, entanglement and rank tests closed. Prior P6 true cross-coupling proof is distinct system; no same P30 archived fidelity found. Both prior unique k0 and full original coordinate (not auxiliary quotient or removed uniform mode) mandatory for full state comparisons. No public submission or blind trial changes. Independent replay before registration.
+
+**Progress.** Independent FULL PASS all four fixed pairs. Exact raw and full strong norm, 152 source chunks and factorial contractions reproduced with alternate forward-scatter and adjoint cubic overlap; no true-tail truncation. True D adjacent [.272572086316,.273372807107], [.299560353517,.302961457464], [.416135484909,.446484667660]; endpoint [.788521182034,.816269981629]. Endpoint ideal equal-prior success [.894260591017,.908134990815]; fixed bare-vacuum classifier [.8146085,.828484], position exactly .5, retained excess quantum advantage [.770844223309,.833164682153]. All material gates pass, no extra comparison, fit, new energy or phase. Author7e08f9b1169ebcb27152670aa29910b3d7613233 and independent cb21c382fd83f05fc5150c0cc947e4b64b15b8a4.

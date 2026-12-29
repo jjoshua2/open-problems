@@ -1,0 +1,20 @@
+{
+  "path": "research/certified-Holstein-P30-cross-coupling-fidelity/",
+  "claim": "afe4e651cd81168398cef301082608214fb4257a",
+  "sixPeer": "6df2e17eeedf4ab3d1c568b15d2a3fc31324fefb",
+  "sixRows": "b05611cd8ede8a755e01beb2e72618e8476c25ca",
+  "donorPeer": "230d0c312f36b3bde97d276c63899deaffc9844a",
+  "donorRows": "e72ad142e247a5935e2a3caced763a9c479972b0",
+  "strongPeer": "65fbffcaa2adb4274bf75717b33367b745a84c7e",
+  "strongRows": "8633fb92ce501ac277519eb3e0634e14bae9e4b4",
+  "rank4Bank": "5bef2724206179288949d4d0f6f49d2cc710bafb",
+  "rank4Rows": "1e2dfb90b306f4d79fa11b4887fad12076351e49",
+  "files": {
+    "verify.js": "fb5545eb2443b3c92e8064950c10317f45ca6e3e",
+    "inputs.json": "17b1e39aea0521d0bb7ba28c9d13f98f8ffbe01f",
+    "overlap-bank.json": "dd5b7c7df8a7eba0ad4974bf64118a724114f940",
+    "rows.json": "7d23e1675e0755d0a0983cd711011208e682c532",
+    "README.md": "a5baefa6db60900c60a5e370cb69818704dea982"
+  },
+  "decision": "4 fixed pairs distance gates PASS; endpoint vacuum gain PASS; no new energy/phase/trend"
+}

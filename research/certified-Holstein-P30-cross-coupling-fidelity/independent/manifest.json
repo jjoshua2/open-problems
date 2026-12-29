@@ -1,0 +1,22 @@
+{
+  "path": "research/certified-Holstein-P30-cross-coupling-fidelity/independent/",
+  "author": "7e08f9b1169ebcb27152670aa29910b3d7613233",
+  "claim": "afe4e651cd81168398cef301082608214fb4257a",
+  "inputs": "17b1e39aea0521d0bb7ba28c9d13f98f8ffbe01f",
+  "authorRows": "7d23e1675e0755d0a0983cd711011208e682c532",
+  "authorBank": "dd5b7c7df8a7eba0ad4974bf64118a724114f940",
+  "rank4Rows": "1e2dfb90b306f4d79fa11b4887fad12076351e49",
+  "rank4Bank": "5bef2724206179288949d4d0f6f49d2cc710bafb",
+  "rank4PeerBank": "a74b193eede98a1a0ed6569a45e7d102ec34474c",
+  "sixPeerRows": "95d5dc5e1bc1df3c9fc0c392987b62ed7a5ab574",
+  "donorPeerRows": "e72ad142e247a5935e2a3caced763a9c479972b0",
+  "strongPeerRows": "edb6f0c0573616e89a72fc5ddfaf60ce4536e590",
+  "files": {
+    "README.md": "be2f8dd8fad65d0ee59904720e3b69c506cab82f",
+    "alternate.js": "46ea4d6454914ed2402fe1e5741a7bc528204a62",
+    "bank.json": "a3485c9d9fdc41f5c7ea54be7e19a4ad54bde54d",
+    "rows.json": "55fd46be9f908dc230ca61501f3805db3b97080d",
+    "source-read.json": "7a2d0b9b7c5b48217c6881bd2c9552eab163c51a"
+  },
+  "decision": "FULL PASS 4 frozen pairs all exact covariant moments, distance gates and endpoint vacuum control; no new energy or phase"
+}
