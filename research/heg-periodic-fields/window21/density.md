@@ -43,3 +43,20 @@ The [signed two-sided comparison](angle.md) at equal weights for direct and guid
 ## Confirmation plan
 
 Freeze star (`d2c85b4d4c0d672e631fdacb5a6729e2397dafe4d1b7d86ed141d14c913eba92`) and regular (`b1cad8b212d44291bac724fddfb83aeaf2f6eb7f5cceee78325111fadb251970`). Compare to the parent and to refit. Use only new draws 2 and 3 for this check, 64 chains of 2,048 after 2,048 per run. Report the ordinary and guided effects and the equal average, with no change to the signed control. Check training variability in new star, refit, restrained and regular trajectories with the same procedure and distinct seeds. Compare added radial resolution against the matched restrained control directly. Prefer the simpler model if the new gain fails the three-error condition or close-pair behavior undermines it. Do not choose by noisy absolute estimates. The same checkpoint must pass separate fresh verification before any entry.
+
+## New draws with the frozen parameters
+
+The two laws use different starts, chains and seeds. The primary estimate is the equal mean of the signed ordinary and guided results. Values below are savings in µHa/e, with delete-chain errors. In each law the largest block error comes from blocks up to 1,024. The last column maximizes after pooling by block length.
+
+| Step | Ordinary | Guided | Mean | Block SE |
+|---|---:|---:|---:|---:|
+| Rounds to star | .2568 ± .0193 | .2607 ± .0088 | .2587 ± .0106 | .0109 |
+| Refit to star | .0546 ± .0058 | .0630 ± .0040 | .0588 ± .0035 | .0035 |
+| Star to regular | .2066 ± .0289 | .1703 ± .0099 | .1885 ± .0153 | .0159 |
+| Rounds to regular | .4367 ± .0304 | .4281 ± .0102 | .4324 ± .0160 | .0167 |
+
+These changes are correlated. [Independent reduction](reduce21.py) of the stored chain sums first multiplies each total by the other law's matching mass. The chain counts cancel. It deletes the same chain everywhere its bank enters the sum, then adds the jackknife variances of **distinct** banks. The energy difference going through star minus the direct rounds to regular difference was .01478 ± .01427. For the two steps starting at refit the sum is .24726 ± .01545. The [original screen](data/audit-screen.json) had a closure difference .00576 ± .01645 around refit and star.
+
+The [raw gain](data/audit-confirm.json) of regular over rounds was .264 ± .076, with a signed cross term −.168 ± .081 whose expectation vanishes. For regular over star the analogous figures were .026 ± .069 and −.163 ± .074. The two residuals share the regular sample. This is a caution. A single point accounts for .823 of the ordinary two-law squared influence for the latter signed gain, versus .026 in the guided sample. Removing any whole chain changes that averaged gain by at most .0126. Both gains stay resolved on the guide alone. The largest lag error for the combined gain was .01684. Bridge weight ESS fractions were at least .966. No trimming. The [direct regular](data/regulardraw2.json) and [guided regular](data/regulardraw3.json) samples gave absolute energies −32062.724 ± .139 and −32062.773 ± .098. Kinetic residuals were −24.64 ± 17.50 and −9.53 ± 6.43 respectively. The direct kinetic variance at a simple node need not be finite. Check the verifier independently of these paired gains.
+
+Sampling and cross evaluation took 65.7 minutes, peak RSS 341,240 KiB. The 1,048,576 draws are counted once. New training runs test seed sensitivity conditional on the fixed initial walkers. Fresh research and upstream seeds are respectively 9122911/12 and 9122921/22. No rerolls for statistical failures.

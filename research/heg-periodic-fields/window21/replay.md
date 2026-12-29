@@ -159,3 +159,9 @@ for r in 0 1; do
     run_heg window21/angle21.py star2 regular2 "star2draw$r" "regular2draw$r" "repReg$r"
 done
 ```
+
+Recompute the signed differences, tail fractions and closure tests from compact cards only. The reducer checks any existing digest in place.
+
+```bash
+python3 -B window21/reduce21.py screen confirm
+```
