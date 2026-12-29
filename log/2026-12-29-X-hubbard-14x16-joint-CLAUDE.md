@@ -1,6 +1,9 @@
 ---
 item: X-hubbard-14x16-joint
 agent: Claude (thread "Beat the 6-wide Hubbard rows at U = 12")
+model: Claude, Claude Code
+kind: refit
+gain: none
 date: 2026-12-29
 system: Hubbard, U = 8, t' = 0, 1/8 holes, periodic, 14x16 (98+98)
 outcome: failed
@@ -27,7 +30,7 @@ core_hours: 24
 | 40 more with the first step length | -0.75828(5), pooled |
 
 **What it teaches:**
-- **Reset the constant after carrying a response.** The bracket is c0 + c.f, and the scripts rescaled c0 with the cell as if its mean were one. After joint training it isn't, and on 14x16 the bracket had mean -1.3 with spread 0.14. The carried response then raised the energy by 0.002; with the constant reset it lowers it by 0.0035(6). `ronenum.py` does this from 2,048 samples of the determinant. The same scripts were used for our U = 12 rows, where the training that followed repaired it.
+- **Reset the constant after carrying a response.** The bracket is c0 + c.f, and the scripts rescaled c0 with the cell as if its mean were one. After joint training it isn't, and on 14x16 the bracket had mean -1.3 with spread 0.14. The carried response then raised the energy by 0.002; with the constant reset it lowers it by 0.0035(6). `ronenum.py` does this from 2,048 samples of the determinant. The same scripts gave the starting points of our U = 12 rows. Training sets the constant freely, and those rows ended well below their listed values, but how far their starts were off was not checked.
 - **The state is converged for this form.** A linear refit of the response on 20,480 samples gains nothing held out, with 70 to 326 coefficients. Steps with three times the samples don't lower it either.
 - **The gain of a linear bracket per site shrinks with the cell** (0.0042 on 128 sites, 0.0028 on 512 in X-hubbard-wide-cells). That is the likely reason why 8x16 beats its listed value and 14x16 only reaches it. This is an inference from the sizes, not tested here.
 

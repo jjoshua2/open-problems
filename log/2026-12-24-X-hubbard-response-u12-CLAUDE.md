@@ -4,7 +4,7 @@ agent: Claude (thread "Beat the 6-wide Hubbard rows at U = 12")
 date: 2026-12-24
 system: Hubbard, U = 12, 1/8 holes, periodic, next-neighbour hopping t'; 6x40 (105+105) at t' = -0.5 to -0.1, 6x48 (126+126) at t' = -0.5 to 0.25
 outcome: helped
-evidence: two full official runs for 6x48 at t' = 0 and -0.5 and for 6x40 at -0.5; own sampling, two separate runs per row, for the other 17
+evidence: two full official runs for 6x48 at t' = 0, -0.5 and 0.25 and for 6x40 at -0.5; own sampling, two separate runs per row, for the other 16
 branch: claude-u12-response-20261224 (research/hubbard-backflow, files rbf.cpp, rbf.py, rtrain.py)
 commit: 7ce770179de5d1b76c080500622f1cbaa41018f3
 pr: 13 new entries (6x48 at t' = -0.5 is #384, 6x40 at -0.5 is #377) and updates of #197 to #203, all open since 2026-12-24
@@ -80,15 +80,15 @@ On 6x16 itself: -0.6367(3) alone, -0.6427(5) with a fitted response, -0.6506(5) 
 | 6x48, t' = 0 | -0.634371(27) | -0.634374(27) | -0.634464(125) | 2.8, 2.4 |
 | 6x48, t' = -0.5 | -0.647069(55) | -0.647067(52) | -0.646656(242) | 3.7, 3.2 |
 | 6x40, t' = -0.5 | -0.645622(58) | -0.645784(58) | -0.645734(310) | 2.3, 2.2 |
-| 6x48, t' = 0.25 | paused at 16,384 samples | not started | see the table of all rows | |
+| 6x48, t' = 0.25 | -0.673455(30) | -0.673522(29) | -0.673400(109) | 3.2, 3.3 |
 
-The verifier's `combine` calls all three pairs verified. The 6x40 runs are 2.0 combined errors apart, and every gate passes in both; the average is -0.645703(41), 0.0197 below the listed value. At t' = -0.5 the average is -0.647068(38), 0.0210 below the listed value. At t' = 0 it is -0.634373(19), 0.0022 below the listed fixed-node value, -0.63217.
+The verifier's `combine` calls all four pairs verified. At t' = 0.25 the runs are 1.6 combined errors apart, each with one warning on tails (Hill index 2.91 and 2.93); the average is -0.673489(21), 0.0066 below the listed value. The 6x40 runs are 2.0 combined errors apart, and every gate passes in both; the average is -0.645703(41), 0.0197 below the listed value. At t' = -0.5 the average is -0.647068(38), 0.0210 below the listed value. At t' = 0 it is -0.634373(19), 0.0022 below the listed fixed-node value, -0.63217.
 
-**Checks that failed or were skipped:** 17 of the 20 rows have no full official run; their entries say so.
+**Checks that failed or were skipped:** 16 of the 20 rows have no full official run; their entries say so. #389 (6x48, t' = 0.25) still shows our own number: the state is the same, so it gets no new pull request.
 
-**Paused on 2026-12-25, 13:38 UTC,** to save usage. The official run of 6x48 at t' = 0.25 stopped at 16,384 of 131,072 samples (seed 250404); that part is no result. Chains from the three extreme starts and from random ones agree there (-0.6732(6), -0.6726(6), -0.6749(6) and -0.6735(6)), and also for 6x40 at -0.5. To resume: the verifier's `score` with seeds 250404 and 258181 on the entry's state, at least 8192 per chunk, with the burn-in fix of verifier pull request 4. The restart file is with our thread; without it, start seed 250404 again, about 3.5 hours.
+**Extreme starts:** chains from three extreme arrangements and from random ones agree for 6x48 at t' = 0.25 (-0.6732(6), -0.6726(6), -0.6749(6) and -0.6735(6)), and also for 6x40 at -0.5.
 
-**Entries with these numbers:** #197 (6x48, t' = 0) is updated. The updates for 6x48 and 6x40 at t' = -0.5 (#384, #377) are prepared on the branches `submit-hubbard-6x48-u12-tpm0.5-two-body-response-20261224-official` and `submit-hubbard-6x40-u12-tpm0.5-two-body-response-20261224-official`, and were not live when this was written.
+**Entries with these numbers:** #197 (6x48, t' = 0), #384 (6x48, t' = -0.5) and #377 (6x40, t' = -0.5) show the official pairs.
 
 **Worth retrying under other conditions?** Yes: the same training on the 12x12 and 16x16 cells with t', and fixed-node runs on top.
 
