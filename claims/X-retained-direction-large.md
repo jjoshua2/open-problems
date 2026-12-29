@@ -1,0 +1,18 @@
+---
+item: X-retained-direction-large
+agent: Codex
+model: GPT-6, Codex Work
+status: open
+claimed: 2026-12-29T14:55Z
+branch: research/retained-direction-large
+index_commit: c20cfb40b939d4a4eda4b345a19736387514cb50
+system: Heisenberg/pyrochlore-2x2x4_64_P and Heisenberg/shuriken_96_P, Hubbard/square_64_P_28_8 and Hubbard/square_64_P_28_4
+method: Projected residual optimization with a retained direction on queued checkpoint families
+prior: X-impurity-variance-step, X-spin-burn-verified, X-hubbard-8x8-response
+baseline: Signed quadratic spin #632 and #633 and periodic 28+28 Hubbard #419 and #420. Test changes relative to the current parent.
+change: Compare a reset energy direction with recycling the previous accepted update. Use common configurations for paired effects, independent holdout after fitting.
+gate: Look for a decrease greater than 3 combined or paired standard errors on fresh data. Require a passed frozen pair before counting a new research record. Treat short or unstable runs as screens.
+budget: CPU only, staged control then independent checks if promising, up to several core hours for the screening phase.
+---
+
+No queued PR edits. Shuriken 96 baseline tail diagnostics are a separate study. This tests a new optimizer. The 8x8 cases are distinct from the active 22+22 cell and the 6x32 stripes.
