@@ -29,10 +29,10 @@ def check(x,y,tol=1.e-7):
         assert isclose(x,y,abs_tol=tol,rel_tol=1.e-12),(x,y)
 
 
-def reduce(j):
+def reduce(j,count=4096):
     # Direct summation over surviving chains (no subtraction from totals).
     m=j['chains']
-    assert m==len(j['sums'])==12 and j['count']==4096
+    assert m==len(j['sums'])==12 and j['count']==count
     out={}
     def deleted(indices):
         r={}
