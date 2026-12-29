@@ -1,0 +1,12 @@
+{
+  "path": "research/certified-He-first-triplet-radial-spin-selection/",
+  "files": {
+    "prelock.json": "1f7e833f606635eb0527f66bced3d2a6d57888ba",
+    "prior-input.json": "fbbe73e84c86a12f3d9280f483df87fd4de0a8aa",
+    "README.md": "348886b39241c4cf57069647a8f8900918a63134",
+    "verify.js": "6b2caf39e937f0f7dff926f67ec8407baae0101f",
+    "rows.json": "482860fc1d5bc4d73327aa035dfa0bd7732969cc",
+    "source.json": "4be32749bdd7be32bcbfbaf11316dc4fd8a5da5f"
+  },
+  "status": "analytic selection PASS, quantitative fixed Gaussian amplitude NONWIN; no magnitude or optical SOC claim"
+}

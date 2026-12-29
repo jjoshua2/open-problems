@@ -1,0 +1,28 @@
+[
+  {
+    "ref": "main",
+    "sha": "2c7361465083b2f452f5d00c21baf45e96df6a99",
+    "params": {
+      "element": "He",
+      "Z": 2,
+      "charge": 0,
+      "N_up": 1,
+      "N_dn": 1,
+      "basis": "none"
+    },
+    "id": "Atom/He_q0_s0_none"
+  },
+  {
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "2c7361465083b2f452f5d00c21baf45e96df6a99",
+    "params": {
+      "element": "He",
+      "Z": 2,
+      "charge": 0,
+      "N_up": 1,
+      "N_dn": 1,
+      "basis": "none"
+    },
+    "id": "Atom/He_q0_s0_none"
+  }
+]

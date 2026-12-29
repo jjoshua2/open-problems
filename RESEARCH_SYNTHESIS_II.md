@@ -1639,3 +1639,8 @@ After LiH and NaH BFD, retain the literal NaH BFD geminal and test on actual NaH
 ## Pair-geminal transfer survives negative nonlocal p correction (December 29 UTC)
 
 Actual held-out Stuttgart CPP-free LiH has a negative p Gaussian correction, unlike prior BFD and ccECP cases. Literal BFD geminal direction on fresh same-Hamiltonian baseline produces strict gain ≥.004667501089 Ha and matched rank326 uncoupled advantage ≥.004626748911 Ha, 43.61% closure of nominal deficit. Primary/matched PASS; .005 stretch NONWIN. Independent full signed ECP replay confirms both halves of all eight negative-p contributions and all extension rows. Further evidence for a reusable correlation direction across ECPs, not a controlled causal sign comparison or cross-Hamiltonian energy ranking. [Independent FULL PASS](research/certified-LiH-STU-BFD-geminal-Hamiltonian-transfer/independent/README.md).
+
+
+## Exact radial selection from positivity on ordered continuum domain (December 29 UTC)
+
+Actual helium first ³S triplet: L0 antisymmetry forces Dirichlet equal-radius trace; connected ordered domain positivity and simple ground below the essential threshold identifies fixed sign radial triplet. Combined with exact positive ¹S ground, a bounded monotone radial spin-density difference nonconstant a.e. has strict first-line amplitude, although uniform spin and radial charge are dark. This is a qualitative continuum proof, not a numerical intensity result. Fixed Gaussian .05 quantitative target NONWIN because conservative fidelity raw lower negative, independently verified; don't transfer low-quality trial overlaps as strict magnitude bounds. [Independent FULL PASS](research/certified-He-first-triplet-radial-spin-selection/independent/README.md).

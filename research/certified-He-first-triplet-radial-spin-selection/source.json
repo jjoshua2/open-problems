@@ -1,0 +1,14 @@
+{
+  "official": {
+    "sha": "2c7361465083b2f452f5d00c21baf45e96df6a99",
+    "params": {
+      "element": "He",
+      "Z": 2,
+      "charge": 0,
+      "N_up": 1,
+      "N_dn": 1,
+      "basis": "none"
+    }
+  },
+  "priorPeer": "2c0e72edacfaef6bc3a30fb9bc1077f6f5235380"
+}

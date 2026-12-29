@@ -1,0 +1,12 @@
+function calc(input){let S=10n**60n,F=(a,b)=>a/b-(a<0n&&a%b?1n:0n),C=(a,b)=>-F(-a,b),I=(a,b=1n)=>[F(BigInt(a)*S,BigInt(b)),C(BigInt(a)*S,BigInt(b))],A=(a,b)=>[a[0]+b[0],a[1]+b[1]],N=a=>[-a[1],-a[0]],sub=(a,b)=>A(a,N(b)),mn=a=>a.reduce((x,y)=>x<y?x:y),mx=a=>a.reduce((x,y)=>x>y?x:y),mul=(a,b)=>{let p=a.flatMap(x=>b.map(y=>x*y));return[F(mn(p),S),C(mx(p),S)]},div=(a,b)=>{if(b[0]<=0n)throw Error('den');return[mn(a.flatMap(x=>b.map(y=>F(x*S,y)))),mx(a.flatMap(x=>b.map(y=>C(x*S,y))))]},isqrt=n=>{let l=0n,h=1n<<BigInt(Math.ceil(n.toString(2).length/2)+1);while(h-l>1n){let m=(l+h)>>1n;if(m*m<=n)l=m;else h=m}return l},sqrt=a=>{if(a[0]<0n)throw Error('sqrt');return[isqrt(a[0]*S),isqrt(a[1]*S)+1n]},sc=(a,c)=>c>=0n?[a[0]*c,a[1]*c]:[a[1]*c,a[0]*c],cache=new Map;
+function ov(u,v){let k=u+','+v;if(!cache.has(k)){let p=I(u*v,128n**2n);cache.set(k,div(I(1),mul(p,sqrt(p))))}return cache.get(k)}
+let bases=input.slice(0,2).map(p=>{if(p.ell!==0||p.basis.some(x=>x[2]!==0||x[0]*128%1||x[1]*128%1))throw Error('basis');let q=p.vecs[0].q.map(BigInt);return p.basis.flatMap(([a,b],i)=>[{a:BigInt(a*128),b:BigInt(b*128),q:q[i]},{a:BigInt(b*128),b:BigInt(a*128),q:q[i]*BigInt(p.s)}])});
+function moments(x,y){let n=I(0),m=I(0),v=I(0);for(let a of x)for(let b of y){let u=a.a+b.a,w=a.b+b.b,c=a.q*b.q;n=A(n,sc(ov(u,w),c));m=A(m,sc(sub(ov(u+32n,w),ov(u,w+32n)),c));let f2=sub(A(ov(u+64n,w),ov(u,w+64n)),sc(ov(u+32n,w+32n),2n));v=A(v,sc(f2,c))}return{n,m,v}}
+let x=moments(bases[0],bases[0]),y=moments(bases[1],bases[1]),z=moments(bases[1],bases[0]);if(x.n[0]<=0n||y.n[0]<=0n)throw Error('norm');
+let a=div(z.m,sqrt(mul(x.n,y.n)));if(a[1]<0n)a=N(a);if(a[0]<=0n)throw Error('trial amp sign');let v0=div(x.v,x.n),v1=div(y.v,y.n),T=10n**12n;
+let s0=sqrt(I(2903724674301n-2878467563552n,2903724674301n-2184606847426n));
+let s1=sqrt(I(2184606847426n-2173857743160n,2184606847426n-2125000000000n));
+let c0=sqrt(sub(I(1),mul(s0,s0))),c1=sqrt(sub(I(1),mul(s1,s1))),a2=mul(a,a),k0=sqrt(sub(v0,a2)),k1=sqrt(sub(v1,a2)),lower=sub(sub(sub(mul(mul(c0,c1),a),mul(s0,k1)),mul(s1,k0)),mul(s0,s1));let rawLower=lower[0];
+return JSON.parse(JSON.stringify({scale:S,moments:{x,y,z},amp:a,v0,v1,s0,s1,c0,c1,k0,k1,rawLower,pass:rawLower>=S/20n,cache:cache.size},(_,x)=>typeof x==="bigint"?String(x):x))}
+
+if(typeof module!=='undefined'&&require.main===module){const fs=require('fs');console.log(JSON.stringify(calc(JSON.parse(fs.readFileSync('prior-input.json','utf8'))),null,2));}

@@ -1,0 +1,8 @@
+{
+  "actual": "Atom/He_q0_s0_none",
+  "source": "2c7361465083b2f452f5d00c21baf45e96df6a99",
+  "priorFirstPeer": "first triplet radial simplicity archive research/certified-He-first-triplet-radial-simplicity-precise-multiplet/independent/README.md",
+  "priorTrial": "fbbe73e84c86a12f3d9280f483df87fd4de0a8aa",
+  "registryII": "3a9ae4eb223f84b9a896514610bc198488a42f5a",
+  "primary": "Actual lowest ^3S radial Dirichlet positivity within ordered r1<r2 for L0: prove every bounded monotone nonconstant radial spin field f(r↑)−f(r↓) has strictly nonzero first M0 transition, sign fixed by phases; uniform spin and spin-independent radial charge profile dark. Restriction and antisymmetric extension in H1 form domain, essential spectrum threshold−2, uniqueness and positivity via connected Dirichlet semigroup. Quantitative fixed f=e^(−r²/4) amplitude test ≥.05 using only frozen ^1S/^3S first Gaussian rays, exact full four-term spin/exchange Gaussian norm/overlap/F², certified spectral angular errors from existing L0,L1 and second triplet −2.125. Bound exact amplitude by diagonal cos and orthogonal residual cross Cauchy. No refit, no profile scan. If quantitative fails preserve nonwin, positivity distinct theorem. Fixed M0 physical σ^z difference convention (no spin-half factor). No SOC, E1 or actual exact intensity, no TDL/record."
+}
