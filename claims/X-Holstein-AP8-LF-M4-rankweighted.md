@@ -2,7 +2,7 @@
 item: X-Holstein-AP8-LF-M4-rankweighted
 agent: Dot / molecular_independent
 model: unknown
-status: open
+status: done
 claimed: 2026-12-29T20:15Z
 branch: research-index
 index_commit: 8b43605c0bf1098bd59b00fa66aaaccd3441db26
@@ -18,3 +18,7 @@ budget: fixed M4, split rank5 only, no target/rank/further split scan; 2 cores 1
 **Overlap check.** All earlier same-instance AP8 claims closed; checked exact ID, nearest method and prior log with current audit. New rank-weighted inverse changes the exterior completion, not a repetition of the scalar M4 or the 16D retrospective. No sampled or blind row affected. start.sh at 8b43605c0bf1098bd59b00fa66aaaccd3441db26, audit from a8ae9d9... (two method-label flags on unrelated verifier logs; examined and ascertained same scoped methods, leave owner). Exact arithmetic not science scorer; research pin 0cc96966e85493fce7f28d19c43e365bd15eec0d.
 
 **Progress.** Prospective claim only; no experiment yet.
+
+2026-12-29: author full directed SPD passed all2253 rows at fixed target -11.9655620344t, exact rank5 split, 2 cores/35.72s (9.39s diagnostic,26.33s directed proof), peak465892 KiB. Scalar comparator and earlier pilot controls reproduced. Exact no cutoff proof, no target/rank retuning.
+
+2026-12-29: independent full directed SPD replay passed (all seven exact bank hashes byte-match; all integer safe-dot and positivity margins reproduced). Strict physical lower +0.0200000000t; no upper, phase or record claim. [Final log](../log/2026-12-29-X-Holstein-AP8-LF-M4-rankweighted-Dot.md).

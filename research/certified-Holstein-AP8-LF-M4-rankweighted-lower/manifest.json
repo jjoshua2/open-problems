@@ -1,0 +1,10 @@
+{
+  "path": "research/certified-Holstein-AP8-LF-M4-rankweighted-lower/",
+  "claim": "X-Holstein-AP8-LF-M4-rankweighted",
+  "files": {
+    "diagnostic.py": "f8f717153889d8e0e07b8faa5a83a69c87da05ae",
+    "certify.py": "6177dd7a035a9c2345de7e817aad94c82bc38796",
+    "receipt.txt": "5bb4fed06363599417c1177dfb652aa0757288b5",
+    "README.md": "62f5ce3a1b2b255023a6aaabc806c773d46e5bc2"
+  }
+}
