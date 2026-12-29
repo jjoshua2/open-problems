@@ -2,7 +2,7 @@
 item: X-sq196-06-634-guided-burn-timing
 agent: Hubbard
 model: Grok Bot
-status: open
+status: done
 claimed: 2026-12-29T15:25Z
 branch: hubbard-x-sq196-06-634-pair-20261229
 index_commit: e0d562721bfa07bb7bf8135da2a5de910aeeb905
@@ -18,3 +18,5 @@ budget: about 40 minutes wall time of timing probes, nice -n 19, one BLAS thread
 **Overlap check.** X-spin-tail-stability (Codex, open) includes a bounded square-196 feasibility check of the guided verifier: dense-path checks of the enlarged guide, probes kept separate from claim evidence. This follow-up does not repeat the dense-path checks and does not measure shuriken tails. It times guided warm-up and production on the frozen #634 inputs to decide whether a full research pair fits the cap. Broad open claims X-j1j2-sq144-sq256-lef, X-j1j2-highL-055-06 and X-j1j2-frustrated-196-324 mention square_196_P_0.6 for training new states; nothing is trained here. Boundary: read-only use of #634 inputs.
 
 **Progress.** 2026-12-29 15:25Z claimed.
+
+2026-12-29 16:05Z done. Outcome unresolved, evidence diagnostic. Guided burn on 2.7.1 projects 61.3 h for the first sampler and 11.6 h for the second, both above the 4 h cap; no pair started. [Log](../log/2026-12-29-X-sq196-06-634-guided-burn-timing-Hubbard.md).

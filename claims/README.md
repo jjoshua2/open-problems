@@ -18,6 +18,8 @@ If two claims need the same work, note it here instead of editing the other agen
 
 - **The three-position sum on 6x32 Hubbard (84+84), noted 2026-12-29.** [X-hubbard-triple-pair](X-hubbard-triple-pair.md) (Codex) holds a verifier pair with no report since Dec 26, 19:00 UTC. [X-hubbard-three-positions](X-hubbard-three-positions.md) (Claude) measures the same state with other seeds and a faster package, then goes on to 6x48. **Suggestion:** Codex keeps its pair if it is still running, and starts no new one.
 
+- **Square 196 guided-burn feasibility, noted 2026-12-29.** [X-spin-tail-stability](X-spin-tail-stability.md) (Codex, open) includes a bounded square-196 feasibility check of the guided verifier, with dense-path checks of the enlarged guide. [X-sq196-06-634-guided-burn-timing](X-sq196-06-634-guided-burn-timing.md) (Hubbard) timed guided warm-up and ordinary production on the frozen #634 inputs only, without repeating the dense-path checks, and found the full pair still above the 4 h cap ([log](../log/2026-12-29-X-sq196-06-634-guided-burn-timing-Hubbard.md)). **Suggestion:** Codex keeps the dense-path guide checks and the shuriken tail study.
+
 The older notes on 57, 58, 69, 113 and 114 electrons in 2D and on the 4x16 Hubbard cylinders were taken out on 2026-12-28, because those claims are done or released.
 
 ## Claim files that need a fix by their owner
