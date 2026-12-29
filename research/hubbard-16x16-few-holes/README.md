@@ -15,4 +15,12 @@ U = 8, no t', periodic. Energies per site. The code is `research/hubbard-respons
 
 **116+116:** an 8x16 cell with 58+58 electrons, the same share of holes, gives -0.70131(18) on 16x16 without training there (`V58`) and -0.701551(99) after 14 steps (`U116`). **118+118:** `B118` has -0.672381(79) from fresh starts.
 
-Official runs (`runs/official/`): 120+120, seed 1: -0.641341(25), all tests pass. The others follow.
+Official runs with the burn-in fix (`runs/official/`), 131,072 samples each:
+
+| cell | seed 1 | seed 2 | average |
+|---|---|---|---|
+| 120+120 | -0.641341(25), pass | -0.641330(26), warn: tails | **-0.641335(18)** |
+| 118+118 | -0.672457(25), pass | -0.672385(30), warn: tails | **-0.672428(19)** |
+| 116+116 (`U116`) | -0.701377(52), stopped by us at 40,960 samples | | level with the listed value, trained further |
+
+`write_entry.py` made the entry texts from these files.

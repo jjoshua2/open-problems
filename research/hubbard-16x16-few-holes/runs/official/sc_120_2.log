@@ -1,0 +1,25 @@
+[burn-in fix applied to MCState.sample]
+state backend: C++
+[score] Hubbard/square_256_P_120_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 8.0 h; seed 2
+/home/claude/vver/lib/python3.13/site-packages/netket/vqs/mc/mc_state/state.py:322: UserWarning: For performance reasons, we suggest to use a power-of-two chunk size.
+  self.chunk_size = chunk_size
+[score] burn-in 256/256 sweeps per chain, 9.8 min
+[score] local-energy check (block 0): max |dE| 6.22e-12, pass True
+[score] 8192 samples, 21.0 min, E_total -164.172936, sigma_total 0.0248
+[score] 16384 samples, 31.2 min, E_total -164.186430, sigma_total 0.017
+[score] 24576 samples, 40.1 min, E_total -164.185473, sigma_total 0.0169
+[score] 32768 samples, 50.0 min, E_total -164.180193, sigma_total 0.0132
+[score] 40960 samples, 58.8 min, E_total -164.182325, sigma_total 0.0131
+[score] 49152 samples, 69.4 min, E_total -164.184209, sigma_total 0.0131
+[score] 57344 samples, 79.5 min, E_total -164.184080, sigma_total 0.013
+[score] 65536 samples, 89.8 min, E_total -164.179817, sigma_total 0.00925
+[score] 73728 samples, 98.9 min, E_total -164.178975, sigma_total 0.00932
+[score] 81920 samples, 107.2 min, E_total -164.177877, sigma_total 0.00924
+[score] 90112 samples, 115.4 min, E_total -164.178624, sigma_total 0.00913
+[score] 98304 samples, 123.9 min, E_total -164.180301, sigma_total 0.00917
+[score] 106496 samples, 132.2 min, E_total -164.179767, sigma_total 0.00908
+[score] 114688 samples, 140.9 min, E_total -164.180194, sigma_total 0.00932
+[score] 122880 samples, 149.7 min, E_total -164.178989, sigma_total 0.00955
+[score] 131072 samples, 158.3 min, E_total -164.180362, sigma_total 0.0067
+[score] E/site -0.64132954 +- 2.6e-05, status warn, qualified True, 131072 samples, 2.64 h
+exit 0
