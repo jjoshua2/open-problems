@@ -1,0 +1,119 @@
+{
+  "actual": "Holstein/chain_12_P_e4_w1_g1",
+  "path": "research/certified-Holstein-P12-spinful-electron-phonon-nonseparability/",
+  "status": "exact fine class exclusion material/matched PASS; coarse nonwin; peer pending",
+  "files": {
+    "prelock.json": "9d7e56aeb53a2e62cd8b906dea7b6d8e1632fe30",
+    "README.md": "eeeee30f7325ca0a332e3acfbf740bc42c684d63",
+    "verify.js": "37a89cb6eb4598eb2bb4cf17dc270a4505541d82",
+    "initial-free-guard-fail.js": "68ce0ac47d05941aa826da497190ad1448814ca3",
+    "source-receipt.json": "0b34ee57da1e362b8ca1075154882fa610085859",
+    "prior-audit.md": "c54d2296471ffd2fc00bb0aaecd3925ace6ed54e",
+    "rows.json": [
+      {
+        "sha": "e7af7e31f0778dc51534aef231297663dc89ede5",
+        "length": 120000
+      },
+      {
+        "sha": "cf7cc23ce61aa7113aeb4bf1a8b9ddd8fd0ea429",
+        "length": 120000
+      },
+      {
+        "sha": "a22956ed5e55a1d37b6269894b3fa0ea37f50f02",
+        "length": 120000
+      },
+      {
+        "sha": "6b1d25f3ace5d7b209c39f83248258ad1e281928",
+        "length": 120000
+      },
+      {
+        "sha": "aa308ce966cbf2ee88a19fcc5ca68cdf93e7f172",
+        "length": 120000
+      },
+      {
+        "sha": "8c1fd40bc6b262e910f9fcbda5e5554a5c6144d9",
+        "length": 120000
+      },
+      {
+        "sha": "420775bda89b12de3f0fb3987e6c94034415018c",
+        "length": 120000
+      },
+      {
+        "sha": "62347ed0cf3e2310d53a923f38215119024b8dee",
+        "length": 120000
+      },
+      {
+        "sha": "fadb4181180597f099ca05a5b1b70e8023b751f0",
+        "length": 120000
+      },
+      {
+        "sha": "ecb6cb21c766f95655601f1f353f81dcccc45ea9",
+        "length": 120000
+      },
+      {
+        "sha": "f63c22a5193c01a2885ad3056512afed9a27437d",
+        "length": 120000
+      },
+      {
+        "sha": "d7d6c61d86b3dd6a04ebbfe7290a26690f12bfc7",
+        "length": 120000
+      },
+      {
+        "sha": "86bd5ffcd3e00b6a2e967bdd507247abb48833be",
+        "length": 120000
+      },
+      {
+        "sha": "4c8c288a3ccfd19d3abf9967b72019bd88e5a41c",
+        "length": 120000
+      },
+      {
+        "sha": "8c56a800d61cf495430ba0d94c60fe993b38b715",
+        "length": 120000
+      },
+      {
+        "sha": "207268025e0f83d3be3f1825c78fb576a9006732",
+        "length": 120000
+      },
+      {
+        "sha": "0be784001706fdb412f9e8a3c80db23ad5fa2b8b",
+        "length": 120000
+      },
+      {
+        "sha": "5c81a21988bd753d4f381703bd2936b56732937b",
+        "length": 120000
+      },
+      {
+        "sha": "3ed959176f96fc8ec81954746e2c521cd57107a2",
+        "length": 120000
+      },
+      {
+        "sha": "a2fac6ca58a6379a011cba9c919fd4f28aa96b23",
+        "length": 120000
+      },
+      {
+        "sha": "4934c1ea9447e03bb783fea6dcd25d5387d9ad64",
+        "length": 120000
+      },
+      {
+        "sha": "769c872cebd0e9585e85aaf610afcf313455eafd",
+        "length": 120000
+      },
+      {
+        "sha": "60e3dfa0e77024d5d80e1eec416a53ac642c9067",
+        "length": 120000
+      },
+      {
+        "sha": "e0a03f2a18db92397fae36bb74be73adbd0a0416",
+        "length": 120000
+      },
+      {
+        "sha": "b48914b1564ee2208627c2665c0887d25d70b5a2",
+        "length": 120000
+      },
+      {
+        "sha": "ea1b665a55ac9be9db756dd616aca85813f1b9d0",
+        "length": 28134
+      }
+    ]
+  }
+}

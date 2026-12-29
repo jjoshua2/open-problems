@@ -1765,3 +1765,8 @@ N6 ω4 ranked one remaining pool by raw residual, shared full exact signed actio
 ## Full oscillator separability exclusion transfers AP8→P6 (December 29 UTC)
 
 Actual spinless3 periodic Holstein preserves same full class-density argument as AP8, now literal periodic seam and D6 gauge. Quarter-bin class floor−8.228515625 > prior physical U−8.584287186261 by .355771561261; half-bin−8.6806640625 again cannot exclude. Matched .4521484375 PASS; all exact coverage/oscillator closure independently reproduced. Evidence that finer density-cell bounds can identify electron/all-phonon nonseparability on another finite size/boundary, not a phase or thermodynamic trend. [Independent audit](research/certified-Holstein-P6-spinless-electron-phonon-nonseparability/independent/README.md).
+
+
+## Spinful periodic Holstein: density-cell nonseparability transfer beyond spinless (December 29 UTC)
+
+Actual P12 fixed2+2 unshifted, full oscillator square and Cauchy spin split permit arbitrary correlated electronic density, not a Slater ansatz. Periodic onebody hopping differs in sign from manybody signed wrap; exact CAR/wedge ensures consistency. Fine class L−10.591796875 > audited U−10.788619603198 by .196822728198; coarse−11.46484375 fails, matched .873046875 PASS. 18,701 exact representative cells and 466441 inertia tests, all 26 bank fragments independently replayed. Same class-exclusion approach transfers from spinless AP8/P6; not a quantitative entanglement measure or thermodynamic phase. Preserve pre-score free-guard clerical error separately. [Independent audit](research/certified-Holstein-P12-spinful-electron-phonon-nonseparability/independent/README.md).

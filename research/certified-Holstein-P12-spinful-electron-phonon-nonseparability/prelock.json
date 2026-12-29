@@ -1,0 +1,16 @@
+{
+  "actual": "Holstein/chain_12_P_e4_w1_g1",
+  "source": "2348c933659dca22ddc45a0504273705883df334",
+  "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "registers": [
+    "9e629d16c1bc262f2d64bacedff3ce5b1563408d",
+    "5151ae3571210d3e2359c3a07a494e7ed1c4e98e"
+  ],
+  "priorUpper": "-10.788619603198",
+  "priorAudit": "c54d2296471ffd2fc00bb0aaecd3925ace6ed54e",
+  "priorO12Donor": "cbc15751bb5571601c0a73c82c789a229297a676",
+  "model": "periodic12 spinful 2+2, t=ω=g=1, U=0, unshifted occupancy n and no zero point. Onebody T negative all edges, manybody wrap sign positive for each Nσ=2 due CAR.",
+  "method": "Full product square E≥Σspin Tr(Tγσ)−(p↑+p↓)^2, split −2∑spin pσ², arbitrary correlated electronic state 0≤γσ≤I trace2. Fixed density cells low collapse[0,d/16] plus [k/16,(k+1)/16] k=d..15, d6 (fine) and d8 (coarse), exact feasibility Σlo≤32≤Σhi, D12 canonical, all count coverage. Exact cyclic leading principal determinants with positive infinitesimal polynomial on zero, scale1024, fixed bracket±6, sum of lowest2 and exact secant constants times2. Crude Pauli−16. Full trace-closure form convergence as AP8/O12/P6.",
+  "caps": "each arm≤400000 compatible cells; summed reps≤40000; summed inertia≤1300000; cap exceed UNSCORED, no rerun",
+  "gates": "fine class floor≥−10.70, strict margin≥.088619603198 vs audited U; matched fine−coarse≥.05; report any coarse exclusion separately. No class minimum equality, magnitude/phase/spatial cut or energy endpoint."
+}
