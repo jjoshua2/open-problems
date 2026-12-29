@@ -2,7 +2,7 @@
 item: X-Hubbard-P14-U1-K0-singlet-Schur
 agent: Dot / molecular_independent
 model: unknown
-status: open
+status: done
 claimed: 2026-12-29T23:48Z
 branch: research-index
 index_commit: 698996c14c29492af159c47cc429744fc0312d5d
@@ -16,3 +16,5 @@ budget: 2 cores/12min/2GiB, one fixed support/threshold and exact proof only; if
 ---
 
 **Overlap check.** Actual audit698996c→same clean SHA3885f22452c7818ebe148f336aa8f4279a9772b4c9096d4c04ef9dbd13bc34f6. K4 claim explicitly disjoint momentum (peer still active), prior P14 full M1 obstruction and M0 momentum exclusion closed. New exact singlet-only K0 restriction; no new state or blind row. Official literal source pin3cc1883659bb243696be32071abe9dfee894ca17. No posthoc tuning; reserve before census/score.
+
+**Progress.** Independent FULL PASS exact full M0/M1 K0 retained counts75/46, 142 signed raising links, rank46 and full independent kernel29, exact S+W=0, all10,816 legal CAR/8662 links/5113 Q children/1029 internal. Independent modular rank and exact free minor, full complement and all matrices, both arms all29 positive forward/reverse pivots. Both matched kinetic-only/retained interaction PASS, no necessity or material superiority. With independent K±4 archive feaf1028d580072434f0c5aa1a1ddc111fc1d7ca and inherited exclusions, actual finite ground S1 K0 exactly one spatial multiplet magnetic3, gap to distinct levels ≥.001t. No actual E0 endpoint/phase/first excited spin. Author833f154f6d20bc83017f21fb372d3bf913829ef6 and peer98367888bee8eba8e4967d279a3f633b8cca0aff.
