@@ -51,3 +51,17 @@ gain: 0.16
 **Worth retrying under other conditions?** 116+116 from an 8x16 cell with 58+58 electrons, the same share of holes and a closed shell. 117 and 115 are open shells with stripes 8 apart.
 
 **Does it replace anything?** No.
+
+## Update, 2026-12-29
+
+**120+120 is done: -0.641335(18)** from two full official runs with the burn-in fix, -0.641341(25) and -0.641330(26), 0.3 combined standard errors apart. The first passes every test, the second has a heavy-tail warning. That is 0.00081 below the listed value, 15 combined standard errors. Entry branch: `submit-hubbard-16x16-120-u8-two-body-response-20261229` on the fork, not yet opened upstream.
+
+| cell | listed | carried, no training on 16x16 | trained, fresh starts |
+|---|---|---|---|
+| 118+118, third state | -0.672148(52) | | -0.672381(79) |
+| 116+116, from 8x16 with 58+58 electrons | -0.701353(32) | -0.70131(18) | -0.701551(99) |
+
+- Both are packaged and in official runs. The margins are about 0.0002.
+- **The easy win was the listed value, not our state.** The listed energies change smoothly from 113 to 118 pairs and are too high by about 0.001 at 120 (our reading of their differences). That is where our margin is large.
+- Free, a run takes 2.6 hours on 4 cores. Next to other jobs it took 6.6.
+
