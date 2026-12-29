@@ -1,0 +1,11 @@
+{
+  "path": "research/certified-Kitaev-O50-real-coherent-first-line-drive/",
+  "files": {
+    "prelock.json": "94e21e3b3e664f5e6c2cf09d113d55c399c89e19",
+    "prior-rows.json": "3b729213e7c67fe722372eb241d7a13c43da85e0",
+    "README.md": "53a3e33d25b75781d77b47d80d9c4e4a7630880f",
+    "verify.js": "d20b9ba87f761966dc6444ee2be884cf08f642ee",
+    "rows.json": "74c12997ea5d80a520ff21d35a213f6e4e7e46ca"
+  },
+  "scope": "exact state-assisted and robust optimum, explicit phase correction, real coefficients only; no all-frequency"
+}

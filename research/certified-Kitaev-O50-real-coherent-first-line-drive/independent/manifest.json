@@ -1,0 +1,11 @@
+{
+  "author": "144e0d1a813c612f3fd35dbe3d06f97085641f8f",
+  "path": "research/certified-Kitaev-O50-real-coherent-first-line-drive/independent/",
+  "files": {
+    "README.md": "2f81efbe0157ba1ff25bd47258b45b5063b3897c",
+    "alternate.js": "7e37370f509e43e0d4f42caf29451be0eeda42fb",
+    "peer-rows.json": "67ee1ba7d5feca7c693954e986661e74442ec535",
+    "source-receipt.json": "45d76c34a0b77a9d24dd28f2133ab35158c98a8f"
+  },
+  "status": "independent FULL PASS corrected real coherent phase, exact optimization"
+}

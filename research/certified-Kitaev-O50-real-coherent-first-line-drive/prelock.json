@@ -1,0 +1,9 @@
+{
+  "actual": "Kitaev/honeycomb-5x5_50_O_K-1",
+  "registry": "7263bf803d60110cc59c15026320d91abc38bf47",
+  "priorSelectionPeer": "4f468634a53065f6d61a0553ad03c4921ec6b2a6",
+  "priorWeightPeer": "379409feaf7a338414761881df082a48ba1bcab3",
+  "priorWeightAuthor": "700116ecc107aaabd3e4db89dd613cbaae0e4c90",
+  "primary": "For real h over all150 local physical S components with sum h²=1, derive exact attainable ground-state min/max first positive pole weights (sqrt(pA)±sqrt(pB))². Same-sublattice cancellation; cross-sublattice real term due relative i Majorana creation phase, not imaginary cancellation. Find exact coefficient maximizing families for joint state+drive and robust maximin, prove symmetry tie and strict ordering through prior fixed six-step q residual intervals. Quantify uniform all150 and uniform active20 control (state range, mixed diagonal control), exact comparison with incoherent sum; no complex-drive or all-frequency claim.",
+  "gate": "strict separation of four corner local weights from every other active weight, exact max vs robust contrast factor2 if A/B tied; no posthoc refit. Preserve pre-score correction: cross phase invalidates initially suggested all-sublattice cancellation."
+}
