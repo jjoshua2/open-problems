@@ -1,0 +1,12 @@
+{
+  "actual": "Molecule/HLi-R3.01392_q0_s0_none_stu",
+  "files": {
+    "prelock.json": "c8b98854f15d606e590c8c7007aa2f0a810febe6",
+    "baseline.json": "b3c4ec66a851ebfe7916f789f53c30b4c3e7765c",
+    "rows.json": "e1de4f4901750a38400601eff991c89dc8587ec3",
+    "prior-BFD-rows.json": "94176ba6ad476ced364b434a9d96254f5483b6ed",
+    "README.md": "78d7667a4dd245f9fde1225b30b5fb998cbb13a2",
+    "verify.js": "50cbbbcb38e8fcbaa526f6e60671cb121ce817ad",
+    "source-receipt.json": "81853b240ae467e23e15029fbd3dae8f6cfb4cc3"
+  }
+}

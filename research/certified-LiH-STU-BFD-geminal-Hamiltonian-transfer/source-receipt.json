@@ -1,0 +1,65 @@
+{
+  "official": {
+    "sha": "7466893fc003c69b2f3be97b1ad8c76c17b7d2cd",
+    "main": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Molecule/HLi-R3.01392_q0_s0_none_stu.json",
+    "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "instance": "Molecule/HLi-R3.01392_q0_s0_none_stu",
+    "params": {
+      "formula": "HLi",
+      "name": "LiH",
+      "charge": 0,
+      "N_up": 1,
+      "N_dn": 1,
+      "basis": "none",
+      "variant": "Stuttgart ECP (semi-empirical for Li, Be, Na, Mg; ab initio otherwise), core-polarization term omitted, from PySCF; on Li only, H all-electron",
+      "core_electrons": 2,
+      "geometry": [
+        {
+          "el": "Li",
+          "r": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "el": "H",
+          "r": [
+            0,
+            0,
+            3.013924196068817
+          ]
+        }
+      ],
+      "geometry_source": "CCCBDB Release 22 experimental geometry for LiH (Lithium Hydride) (cccbdb.nist.gov/expgeom2x.asp, formula LiH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Li (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.5949)"
+    },
+    "nominal": [
+      {
+        "energy": -0.78756,
+        "sigma": null,
+        "method": "VMC",
+        "verified": {
+          "checked_on": "2026-11-12",
+          "method": "source text of arXiv:2403.08287 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading",
+          "reported_as": "−0.787 56 (Table XI, LiH, column STU)",
+          "note": "J. Chem. Phys. 160, 204109 Table XI (Appendix F), journal text line 1156; same digits in the arXiv text | Hartree, total energy with STU on Li (2 core electrons, 2 electrons treated); geometry from CCCBDB as cited (ruling of 2026-11-12); closed-shell singlet; no error bar printed",
+          "secondary_of": null
+        }
+      }
+    ]
+  },
+  "table": [
+    {
+      "ref": "v2.3.0",
+      "sha": "fca7b61d3b5876fd7e3b7f95aee7c6765ed2a157",
+      "match": true
+    },
+    {
+      "ref": "v2.11.0",
+      "sha": "fca7b61d3b5876fd7e3b7f95aee7c6765ed2a157",
+      "match": true
+    }
+  ],
+  "LiBlock": "Li nelec 2\nLi ul\n2      1.000000000            0.000000000      \nLi S\n2      1.276000000            5.786000000      \nLi P\n2      1.607000000           -1.065000000      \n",
+  "ledger": "230ec8eff98dea931e1ae8625cefe05b9ae654c8"
+}

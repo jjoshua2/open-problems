@@ -1,0 +1,32 @@
+{
+  "path": "research/certified-LiH-STU-BFD-geminal-Hamiltonian-transfer/independent/",
+  "author": "4fe345f0bc140c06af58f0d56641d17185b6817f",
+  "files": {
+    "README.md": "f1cf6dd00725861b0ed38457ff4659464f4ec3e2",
+    "audit.js": "da274c682359d05426669a83d5ea30b511c834b1",
+    "source.json": "12a09a9230539e975977e6ac5d45e3c2d9126af9",
+    "rows.json": [
+      {
+        "sha": "4af8d6af18514a08e17d01e302ed77a26e466906",
+        "length": 39000
+      },
+      {
+        "sha": "d8801c976e6cd986b0d67483306e002b3c48501f",
+        "length": 39000
+      },
+      {
+        "sha": "7f574a8c4c12dfcaa74cacf8872f9521b056bf84",
+        "length": 39000
+      },
+      {
+        "sha": "5f3f19dc31254a273301b17dfe4554b45304736f",
+        "length": 39000
+      },
+      {
+        "sha": "687e9938f1004a9611254ac044677ca257bf8168",
+        "length": 30169
+      }
+    ]
+  },
+  "status": "FULL PASS primary and matched; stretch NONWIN; actual CPP-free variational upper only"
+}

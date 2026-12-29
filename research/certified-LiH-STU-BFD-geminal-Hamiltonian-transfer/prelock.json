@@ -1,0 +1,11 @@
+{
+  "actual": "Molecule/HLi-R3.01392_q0_s0_none_stu",
+  "source": "7466893fc003c69b2f3be97b1ad8c76c17b7d2cd",
+  "geometry": "Li origin, H z=3.013924196068817; Li core2, 1+1 active, scalar Stuttgart CPP omitted, total +1/R nuclear",
+  "table": "fca7b61d3b5876fd7e3b7f95aee7c6765ed2a157",
+  "ledger": "230ec8eff98dea931e1ae8625cefe05b9ae654c8",
+  "nominal": "−.78756 no sigma",
+  "donor": "94176ba6ad476ced364b434a9d96254f5483b6ed",
+  "method": "Same literal LiH BFD 25 orbital/rank325 dictionary; evaluate donor q under STU; fixed100 shifted inverse iteration +1.2G and first-rounded extra100 controls, freeze exact strongest baseline before rank326. Literal prior covalent geminal (a .205,b .485,c .125,u=0,v=.36R,k=.36R²) vs c=0 same linear/diagonal, both 100 iterations from first baseline q. Full local −1/r, s positive5.786/1.276, p negative−1.065/1.607; signed interval projection, 4096 whole panels per correlated term, all tails analytic. 45 digit outward fixed, no retune.",
+  "gates": "25% remaining nominal deficit using strongest same-Hamiltonian rank325 baseline endpoint, gain from conservative baseline trial lower; ≥.001 Ha matched advantage; ≤.005 stretch. No cross-Hamiltonian comparison or ground identity/record."
+}

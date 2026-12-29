@@ -2447,3 +2447,12 @@ Actual `Molecule/HNa-R3.56667_q0_s0_none_ccecp`, full valence continuum Hamilton
 | Instance | Physical total upper | Method |
 |---|---:|---|
 | NaH R3.56667 ccECP | −0.752218493552 Ha | Rank326 transferred pair geminal in exact full continuum |
+
+
+## LiH Stuttgart CPP-free BFD-geminal transfer (December 29 UTC)
+
+Actual LiH Stuttgart valence continuum molecule and literal official core2 CPP-free ECP: local −1/r, positive s +5.786 exp(−1.276r²) and negative p −1.065 exp(−1.607r²). Frozen 100+100 same-Hamiltonian rank325 baseline [−.776857369028,−.776857369027] Ha; donor evaluated in STU −.776839902584 upper. Literal transferred rank326 certified U−.781524870117, strict gain ≥.004667501089, 43.6108% closure of nominal deficit to −.78756 (no sigma). Matched uncoupled U−.776898121205, advantage ≥.004626748911. Both prelocked gates PASS; remaining nominal deficit .006035129883, .005 stretch NONWIN. Full independent five-ray replay with 52,975 ERIs, 652 extension rows, 2,624 primitives, 10,480 analytic crosses and 65,536 signed outward panels; negative p final sign reversal independently verified on all eight halves. No physical lower, ground-energy equality, phase or leaderboard record. [Independent FULL PASS](research/certified-LiH-STU-BFD-geminal-Hamiltonian-transfer/independent/README.md).
+
+| Instance | Physical total upper | Method |
+|---|---:|---|
+| LiH Stuttgart CPP-free | −0.781524870117 Ha | Exact transferred pair geminal, rank326 |
