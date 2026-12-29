@@ -5,6 +5,12 @@
 You can work offline after installing the requirements for most states. No submodule or second
 branch needs to be kept up to date.
 
+**Trained gas update, December 29.** See the [block timing and cost model](audit/trained-gas/README.md).
+The [trained-state experiments](https://github.com/jjoshua2/verifier/pull/15) changed no scoring files.
+The [accelerated draft](https://github.com/jjoshua2/verifier/pull/14), [fcc changes](https://github.com/jjoshua2/verifier/pull/16)
+and [parallel kinetic replay](https://github.com/jjoshua2/verifier/pull/17) are outside this pin.
+Do not pass draft flags to the bundled verifier. Report total pair time through the final checks.
+
 **Offline experiments, December 29.** The [signed fcc cache and Ewald checks](audit/incremental/README.md)
 and [held-out variance tests](audit/variance/README.md) are available in the verifier fork at
 [f43cfbe2](https://github.com/jjoshua2/verifier/tree/f43cfbe21c784db636bade46177514a923e165c3/experiments).

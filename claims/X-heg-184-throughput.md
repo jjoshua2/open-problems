@@ -2,7 +2,7 @@
 item: X-heg-184-throughput
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-29T17:20Z
 branch: research-heg-transfer and heg-transfer-review
 index_commit: 44763c379f8b2d27dff5fba1f0822e3feb054c1b
@@ -16,3 +16,5 @@ budget: Up to six CPU core hours of benchmarks. No entry changes or verifier int
 ---
 
 Separate diagnostic requested by the owner. Claude owns integration. Keep production scoring unchanged.
+
+[Results and limits](../log/2026-12-29-X-heg-184-throughput-Codex.md) · [Reproduction](../audit/trained-gas/README.md). No score change.

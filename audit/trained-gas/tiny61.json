@@ -1,0 +1,142 @@
+[
+  {
+    "variant": "first",
+    "state_hash": "849b186978d90eae",
+    "status": "fail",
+    "n_samples": 4096,
+    "seed": 3171,
+    "n_burn": 250,
+    "evidence": "accelerated",
+    "heg_workers": 4,
+    "heg_kernel": {
+      "name": "capped3d",
+      "form": "Slater-Jastrow-backflow with a capped three-electron term, fcc cell",
+      "origin": "jjoshua2/open-problems 034411e89a73d0ed528ffcc14993ece79ec0237e research/heg3d-fcc/claude-q15/sjb.cpp",
+      "sources_sha256": "59524b08b321274e66676b2c24bac885bc24294c809ee6d3befe59c6f1ded90c",
+      "flags": "-O3 -march=native -mprefer-vector-width=512 -ffast-math -fno-finite-math-only -fopenmp -shared -fPIC -std=c++17 -DREAL=double",
+      "verifier_commit": "7f560e5f8197b31039cba14962f2b832328b86d3",
+      "kinetic_path_workers": 4,
+      "check": {
+        "worst": {
+          "log_abs": 4.154898647357186e-12,
+          "phase": 0.0,
+          "energy": 5.133671265866724e-13,
+          "t_lap": 4.547473508864641e-13,
+          "t_grad": 6.764366844436154e-11,
+          "recorded_t_lap": 3.552713678800501e-15
+        },
+        "rows": {
+          "log_abs": 136,
+          "phase": 136,
+          "energy": 10,
+          "t_lap": 10,
+          "t_grad": 10,
+          "recorded_t_lap": 256
+        },
+        "spared": {},
+        "tolerances": {
+          "logpsi": 1e-07,
+          "atol": 1e-07,
+          "rtol": 1e-07
+        },
+        "loose": 0.001,
+        "start_rtol": 1e-06,
+        "problem": null,
+        "pass": true
+      }
+    },
+    "failed_stage": null,
+    "stop": "budget",
+    "energy_per_site": -0.02495433236785515,
+    "sigma_per_site": 0.0006489466039054636,
+    "physics": [
+      {
+        "name": "kinetic_paths",
+        "value": 1.6096839539070373e-07,
+        "pass": true,
+        "mean_gap": 1.1008355227382083e-08,
+        "mean_limit": 0.0007797359246865564,
+        "detail": "reverse-over-reverse Hessian trace vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 1.61e-07); mean 0.39356791 vs 0.39356789, gap 1.10e-08 (limit 7.80e-04: 0.1 of the error bar 7.79e-03); recorded vs independent path: largest 1.61e-07, mean gap 1.10e-08",
+        "recorded_max_diff": 1.6096839539070373e-07,
+        "recorded_mean_gap": 1.1008355227382083e-08
+      },
+      {
+        "name": "heg_kernel",
+        "value": 6.764366844436154e-11,
+        "pass": true,
+        "detail": "capped3d equals the packaged state on log_abs of 136 samples (largest difference 4.2e-12), phase of 136 samples (largest difference 0.0e+00), energy of 10 samples (largest difference 5.1e-13), t_lap of 10 samples (largest difference 4.5e-13), t_grad of 10 samples (largest difference 6.8e-11), recorded_t_lap of 256 samples (largest difference 3.6e-15)"
+      }
+    ],
+    "elapsed_s": 288.4479224780007
+  },
+  {
+    "variant": "second",
+    "state_hash": "849b186978d90eae",
+    "status": "fail",
+    "n_samples": 4096,
+    "seed": 3172,
+    "n_burn": 2900,
+    "evidence": "accelerated",
+    "heg_workers": 4,
+    "heg_kernel": {
+      "name": "capped3d",
+      "form": "Slater-Jastrow-backflow with a capped three-electron term, fcc cell",
+      "origin": "jjoshua2/open-problems 034411e89a73d0ed528ffcc14993ece79ec0237e research/heg3d-fcc/claude-q15/sjb.cpp",
+      "sources_sha256": "59524b08b321274e66676b2c24bac885bc24294c809ee6d3befe59c6f1ded90c",
+      "flags": "-O3 -march=native -mprefer-vector-width=512 -ffast-math -fno-finite-math-only -fopenmp -shared -fPIC -std=c++17 -DREAL=double",
+      "verifier_commit": "7f560e5f8197b31039cba14962f2b832328b86d3",
+      "kinetic_path_workers": 4,
+      "check": {
+        "worst": {
+          "log_abs": 2.0126122990404838e-12,
+          "phase": 0.0,
+          "energy": 6.361577931102147e-14,
+          "t_lap": 7.771561172376096e-16,
+          "t_grad": 2.6645352591003757e-15,
+          "recorded_t_lap": 1.0547118733938987e-15
+        },
+        "rows": {
+          "log_abs": 136,
+          "phase": 136,
+          "energy": 10,
+          "t_lap": 10,
+          "t_grad": 10,
+          "recorded_t_lap": 256
+        },
+        "spared": {},
+        "tolerances": {
+          "logpsi": 1e-07,
+          "atol": 1e-07,
+          "rtol": 1e-07
+        },
+        "loose": 0.001,
+        "start_rtol": 1e-06,
+        "problem": null,
+        "pass": true
+      }
+    },
+    "failed_stage": null,
+    "stop": "budget",
+    "energy_per_site": -0.025695620166539992,
+    "sigma_per_site": 0.0008766283088775584,
+    "physics": [
+      {
+        "name": "kinetic_paths",
+        "value": 2.4329738279593727e-07,
+        "pass": true,
+        "mean_gap": 1.173858776848391e-08,
+        "mean_limit": 0.00105295397065307,
+        "detail": "finite differences of psi vs forward Laplacian on 256 samples: each within rtol 0.001 (largest 2.43e-07); mean 0.40088001 vs 0.40088002, gap 1.17e-08 (limit 1.05e-03: 0.1 of the error bar 1.05e-02); recorded vs independent path: largest 1.05e-15, mean gap 0.00e+00",
+        "recorded_max_diff": 1.0547118733938987e-15,
+        "recorded_mean_gap": 0.0
+      },
+      {
+        "name": "heg_kernel",
+        "value": 2.0126122990404838e-12,
+        "pass": true,
+        "detail": "capped3d equals the packaged state on log_abs of 136 samples (largest difference 2.0e-12), phase of 136 samples (largest difference 0.0e+00), energy of 10 samples (largest difference 6.4e-14), t_lap of 10 samples (largest difference 7.8e-16), t_grad of 10 samples (largest difference 2.7e-15), recorded_t_lap of 256 samples (largest difference 1.1e-15)"
+      }
+    ],
+    "elapsed_s": 88.2613529249993
+  }
+]

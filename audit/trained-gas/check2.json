@@ -1,0 +1,11 @@
+{
+  "dim": 2,
+  "positions": 16,
+  "errors": {
+    "directional": 2.8273367050357656e-09,
+    "grad_wrap": 1.6237011735142914e-15,
+    "log_wrap": 4.547473508864641e-13,
+    "field_wrap": 2.3803181647963356e-13,
+    "energy_wrap_uha_per_e": 1.0913936421275139e-11
+  }
+}
