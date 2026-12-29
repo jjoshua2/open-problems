@@ -4,18 +4,32 @@ Prepared by an AI system (Claude) for jjoshua2, not checked by a person. Energie
 
 ## Check the compiled Laplacian before training
 
-In a fresh copy run `python train/test_crystal_precision.py`. Pass a 113-electron
-polarized square crystal at rs 75 as a second test by appending the path to
-its `params.npz`. The first test uses the archived 69-electron state. Both
-compare log amplitudes, signs, squared gradients and local energies on identical
-ordered positions with float and double Laplacian matrices.
+Run `python train/test_crystal_precision.py` before training. This compares
+both builds on the archived 69-electron square and checks **both** BCC kernels
+against the packaged JAX wavefunction and its derivatives on two saved test
+inputs. Append the path to a 113-electron polarized square crystal at rs 75
+to check it too.
 
-On a Xeon 8573C with GCC 14, the old float build could agree on amplitudes,
-signs and gradients yet understate local energies by hundreds of microhartree
-per electron. The float build now avoids fast math and strict aliasing and
-uses a distinct library filename. Restart older workers before using this change.
-Recheck old float-based rankings in double precision on saved configurations
-before drawing a physics conclusion. The double build and the state are unchanged.
+On a Xeon 8573C with GCC 14 the old 2D float build could match signs, log
+amplitudes and gradients yet give a bad Laplacian. On the 64-electron BCC
+state even the old **double** build got the log amplitude wrong by different
+amounts on different rows and missed the kinetic energy by over 1,600 µHa/e.
+Both builds now avoid fast math and strict aliasing, with distinct cache names.
+Restart workers and pin the commit and compiler. Separate copies of the
+trainer need their own checks. The packaged JAX state and weights are unchanged.
+
+Compare amplitudes, signs and local energies at identical coordinates before
+trusting older decisions. If relative amplitudes differ, start fresh chains.
+If only local energies differ, rescore saved positions in validated double
+precision and repeat affected fits. A historical build with unknown flags
+needs an independent check. Passing these probes does not certify near-node
+accuracy on a new state.
+
+`compare.py` uses double throughout. Its earlier outlier check could miss a
+bias across the whole batch. Training and diagnostic calls to `Engine` default
+to double for nonempty `P2` states. Even with the new float flags we found a
+37-electron liquid configuration with a 1,085 µHa/e kinetic error against JAX.
+Explicit `Engine(inst, p, 'float')` remains available for precision tests.
 
 ## The state
 
