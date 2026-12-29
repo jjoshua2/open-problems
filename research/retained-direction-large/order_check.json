@@ -1,0 +1,20 @@
+[
+  {
+    "n": 64,
+    "configs": 5542,
+    "permuted_repeats": 13877,
+    "unique_consecutive": 5542,
+    "max_abs_change": 0.0,
+    "max_relative_to_jax": 3.1509017622245735e-10,
+    "state_sha256": "5a5984a582c656d5c9a8dc30c45fbf6483cc84a85dbf0c6496f66595319ceddc"
+  },
+  {
+    "n": 96,
+    "configs": 5914,
+    "permuted_repeats": 14743,
+    "unique_consecutive": 5914,
+    "max_abs_change": 0.0,
+    "max_relative_to_jax": 1.5806875795773475e-09,
+    "state_sha256": "d2e159b33e9873a62d353b71461e9c1b6f3df5d5a31dc433cb92890ea14d3007"
+  }
+]
