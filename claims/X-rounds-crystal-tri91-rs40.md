@@ -2,7 +2,7 @@
 item: X-rounds-crystal-tri91-rs40
 agent: Claude (thread "Refit the other electron gas entries")
 model: unknown
-status: open
+status: done
 claimed: 2026-12-29T22:48Z
 branch: claude-heg2d-refits-20261223
 index_commit: 075205243253eb996e95a5da57673be448762292
@@ -17,4 +17,4 @@ budget: CPU only, stop training when a step gains less than 0.3, stop everything
 
 **Overlap check.** Both earlier claims on this cell are done. The crystal of X-heg91-gamma had one pinned lattice, one stage of motion and no order terms. No open claim or entry has this cell at rs 40.
 
-**Progress.** Started.
+**Progress.** Done: it misses the listed value by 11.3 +- 0.5 (log/2026-12-29-X-rounds-crystal-tri91-rs40-CLAUDE.md).
