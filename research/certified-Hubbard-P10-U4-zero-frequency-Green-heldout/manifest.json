@@ -1,0 +1,89 @@
+{
+  "path": "research/certified-Hubbard-P10-U4-zero-frequency-Green-heldout/",
+  "files": {
+    "prelock.json": "51698fa859ec3be4d55b1a2b120a3cea33418731",
+    "prior-q.json": "f41ef04d43cc756aab2fca495b165e42af396b40",
+    "README.md": "7e9e504d86202392d0a66ed488e8d415fc6b1dc8",
+    "verify.js": "9b4b309a98af2cbe32d9c405e7f3342b4f07b79c",
+    "rows.json": "deee2f237a1ff49874fc56dc2c138e7e3dee7d56",
+    "frozen-x.json": [
+      {
+        "sha": "e2579ff04c3c90e718dccd2b4fc82e8d89d30a28",
+        "length": 39000
+      },
+      {
+        "sha": "96efca2a5513b8b6ea4f413407436e2605c40f2f",
+        "length": 39000
+      },
+      {
+        "sha": "7ffd0192986d86931229880ea925b86bcf5a3520",
+        "length": 39000
+      },
+      {
+        "sha": "d000acef451e0514d5e3a7e80f3b26d3b5eb04e3",
+        "length": 39000
+      },
+      {
+        "sha": "faf4cb20a7f6e3daed855d07c3fe90b0c9b523f5",
+        "length": 39000
+      },
+      {
+        "sha": "5cc601c4d8a8bb81b44f85d862cf15b549b47eb3",
+        "length": 39000
+      },
+      {
+        "sha": "8dc265096a95a7386f2504dc8ae9ef10c2d37d84",
+        "length": 39000
+      },
+      {
+        "sha": "716a98826a902034a77635a3c897fcf75cd5f27e",
+        "length": 39000
+      },
+      {
+        "sha": "169936ff4cf73f21bf9b2da18d5ac9ac2e52a775",
+        "length": 39000
+      },
+      {
+        "sha": "4a5f1e42d0775b219aad696fc8ad9cf5a2ebc484",
+        "length": 39000
+      },
+      {
+        "sha": "d133fcd38ada71b29fa4d7506715fbd374c6f9f9",
+        "length": 39000
+      },
+      {
+        "sha": "c17a4a27b0dca8f24c31ac365c8b11412962045c",
+        "length": 39000
+      },
+      {
+        "sha": "a25c65c8e8f8170937c9cad0c111ee7dc2bcbf25",
+        "length": 39000
+      },
+      {
+        "sha": "c034f5cad4e91c429825d2af3c0cc83dbf3d85d8",
+        "length": 39000
+      },
+      {
+        "sha": "07d9b750285b7a5c65cf03a1542a207fd06ff8dd",
+        "length": 39000
+      },
+      {
+        "sha": "401aae4f1d8d48f988fc61830f4ac463f869c3f8",
+        "length": 39000
+      },
+      {
+        "sha": "41e43d80fa55115a0a562f97a6425121a8b1afe8",
+        "length": 39000
+      },
+      {
+        "sha": "f46fe80af8711573a5d0ce0173aeaa1e190545c8",
+        "length": 39000
+      },
+      {
+        "sha": "324fd14d04cd21c67f07d1260a67301c272a5b81",
+        "length": 3890
+      }
+    ]
+  },
+  "status": "all three gates PASS, same-sublattice zeros plus full Fourier nonsingularity, finite suppression"
+}

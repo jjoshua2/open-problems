@@ -1,0 +1,24 @@
+[
+  {
+    "ref": "main",
+    "sha": "d43c4917b733caa9803f026733c8a85cb911d4e2",
+    "id": "Hubbard/chain_10_P_5_4",
+    "params": {
+      "Nf": 5,
+      "U": 4
+    },
+    "boundary": "P",
+    "n_sites": 10
+  },
+  {
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "d43c4917b733caa9803f026733c8a85cb911d4e2",
+    "id": "Hubbard/chain_10_P_5_4",
+    "params": {
+      "Nf": 5,
+      "U": 4
+    },
+    "boundary": "P",
+    "n_sites": 10
+  }
+]

@@ -1654,3 +1654,8 @@ Actual AP18 one-hole t–J J=.5 held-out calibration: exact archived q, full sig
 ## Distinguish symmetry-forced local Green zeros from whole-matrix singularity (December 29 UTC)
 
 Actual O4 U4 half-filled, finite charge-gap μ=2: particle-hole exact same-sublattice zeros coexist with a nonsingular intersublattice block (det ≥.1959854115973). Central link strictly .08633647694 or larger against matched free exact0, and end-to-end magnitude suppressed by ≥.778213456997 against free1. All three prelocked gates pass; independent full-CAR rational charged resolvent with q error reproduces every entry. A local zero is not sufficient to infer a zero eigenvalue or topology; finite statement only. [Independent FULL PASS](research/certified-Hubbard-O4-U4-zero-frequency-Green/independent/README.md).
+
+
+## Green-matrix selection proof scales from O4 to actual periodic P10 (December 29 UTC)
+
+Transfer O4 exact local-zero/full-nonsingularity distinction using fixed one-site removal RHS and exact integer residual bound on frozen rounded inverse action, rather than dense exact inversion. Actual P10 U4 retains exact same-sublattice zeros, all finite momentum magnitudes ≥.3612108314973081, distance5 magnitude ≤.150108401190111242 vs matched free .5; all prelocked gates PASS, widths<2×10⁻⁸. Complete signed charged graph and neutral reference reconstructed independently; reusable storage of frozen x allows checking inverse action without rerunning numerical proposal. Geometry lacks k=±π/2, so no claim at missing points or TDL singularity/transport/topology. [Independent FULL PASS](research/certified-Hubbard-P10-U4-zero-frequency-Green-heldout/independent/README.md).

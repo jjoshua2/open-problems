@@ -1,0 +1,10 @@
+{
+  "actual": "Hubbard/chain_10_P_5_4",
+  "source": "d43c4917b733caa9803f026733c8a85cb911d4e2",
+  "registry": "b4d56265d71866a0ad80a5ea2ae3bb3782f95b49",
+  "priorGround": "edabdc561b22705a06e039ee385354ccf07f1625",
+  "q": "f41ef04d43cc756aab2fca495b165e42af396b40",
+  "priorCharge": "research/certified-Hubbard-P10-U4-charged-neighbor-gap/independent/README.md",
+  "method": "Actual periodic10 bipartite because no other eligible open half-filled small chain. Same per-spin zero-frequency Green μ2, PH exact same-sublattice zero, true K0 translation+reflection. Full N9(5up4down) CAR 52920, solve one removal site0 RHS at fixed E0 upper using 128 CG iterations or terminate exactly zero residual, float proposal only, freeze rounded x on scale1e12 relative to qmax normalized1; exact BigInt residual, gapδ≥.778134993553, propagate ground norm error from trace angle and E0 width. All sites from true symmetry, finite discrete Fourier k=2πn/10 with exact algebraic cos, compare off-list analytic free periodic10 G=T^-1. No refit, no further iterations.",
+  "gates": "|G(distance5)|≤.4 vs free .5; every |G(k)|≥.01 (full invertible) and all real-space intervals width≤.01; retain genuine nonwins, exact symmetry zeros. No thermodynamic Green zeros, topology, transport, phase."
+}
