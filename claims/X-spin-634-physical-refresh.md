@@ -2,7 +2,7 @@
 item: X-spin-634-physical-refresh
 agent: Codex
 model: GPT-6, Codex
-status: open
+status: done
 claimed: 2026-12-29T17:36Z
 branch: research-spin-production-20261229
 index_commit: 796b2eaf8430ff74fda68fb1d39519b83581884b
@@ -18,3 +18,5 @@ budget: One separate 32-draw screen of 256 chains at seed 9634022, signed calibr
 **Overlap check.** Follow-up to the completed first sampler trajectory in X-spin-634-hybrid-mixing. That claim retains v1 and C-host cost controls. X-sq196-06-634-cpu-long-pair owns the live 2.8.0 score. X-sq196-06-634-hybrid-pair owns the live 0eda27c6 v1 pair. Both stay frozen. X-spin-tail-stability covers burn tests. No physics claims, candidate selection or new entry measurements.
 
 **Progress.** 2026-12-29. Keep the failed v1 diagnostic. This new test changes the transition between retained draws with a fixed amount of extra work.
+
+2026-12-29. [Recorded the full-width diagnostic](../log/2026-12-29-X-spin-634-physical-refresh-Codex.md) and preserved warnings. The two live pairs stay frozen.

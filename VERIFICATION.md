@@ -71,6 +71,36 @@ consistency before investing in longer runs. Preserve the reduced-budget label. 
 single local estimate, outside the two-full-run evidence column. A patched scorer, including
 one assembled from several pull requests, belongs under research even if the base is QMBL.
 
+## What changed in 2.9
+
+For a **new research pair** on a costly balanced Heisenberg or J1–J2 determinant
+state, [verifier PR 11](https://github.com/jjoshua2/verifier/pull/11) adds
+`--spin-hybrid` alongside the required `--spin-guide FILE`. The guide alone
+still changes only warm-up. With both flags the first sampler uses corrected
+parallel tempering, four extra corrected physical paths and a full ordinary
+physical exchange sweep. The second production sampler and both estimators
+stay independent. The optional `--spin-compact` affects the second estimator.
+The default sampler and upstream pin are unchanged.
+
+```sh
+python "$INDEX/verify.py" pair --instance-file "$INSTANCE" --state "$STATE" --params "$PARAMS" \
+  --configs "$REF" --spin-guide "$GUIDE" --spin-hybrid --spin-compact --spin-trace \
+  --max-hours "$HOURS_PER_SCORE" --dir "$NEW_PAIR"
+```
+
+Supported guide sizes are 8, 16, 64, 96 and 196 spins. Check the [protocol
+and numerical safeguards](https://github.com/jjoshua2/verifier/tree/54d4004743bd7a31a3a110ea9705d7ebd08de46b/experiments/spin_production).
+Inspect `production_protocol`, `guided_production.physical_refresh`, physical
+movement and swaps, both ESS and R-hat, mode and tail warnings, and agreement
+between the two scores. Keep all failed and partial runs. The [256-chain
+screen](log/2026-12-29-X-spin-634-physical-refresh-Codex.md) used archived starts and only 32 draws per chain.
+It measures mixing and cost, with no full score. Budget separately for
+warm-up, production moves, energies and checks. A shorter sampler alone
+does not guarantee a four-hour score.
+
+Keep all active pairs frozen, including 2.8.0 and preview `pt-full-physical-v1`.
+The new protocol is `pt-full-physical-v2`. Never splice cards across revisions.
+
 ## What changed in 2.8
 
 Research 2.8.0 adds open harmonic `QDot2D` states. [All 80 indexed inputs](audit/qdot/coverage.csv)
@@ -466,7 +496,7 @@ it automatically for Impurity data, `ed-gate`, `lower-bind` and `lower-check`. U
 The first fetch of each pin requires GitHub access. Clean detached checkouts are cached under
 `~/.cache/qmbl-verifier` or `QMBL_VERIFIER_CACHE`. Keep results elsewhere.
 
-This snapshot pairs [research-stable 2.8.0](https://github.com/jjoshua2/verifier/commit/fef3811131f4ddabf4a3f1c53da6460f3c5e1811)
+This snapshot pairs [research-stable 2.9.0](https://github.com/jjoshua2/verifier/commit/fff2a6823660c4bae229644a558cdf5fd2e8df6d)
 with [QMBL v1.14.3](https://github.com/quantum-many-body-leaderboard/verifier/commit/83528b6fd8fe40032b6ff8f5d33c30b8a3db42be).
 For maintainers, test changes in [the fork](https://github.com/jjoshua2/verifier/tree/research-stable),
 then from the index worktree run the commands below. Review the diff and commit the entire
