@@ -2,7 +2,7 @@
 item: X-verifier-lattice-defaults
 agent: Claude (thread "Lower the 8x48 Hubbard energy with backflow")
 model: Claude, Claude Code
-status: open
+status: done
 claimed: 2026-12-29T19:15Z
 branch: lattice-defaults-20261229 of jjoshua2/verifier
 index_commit: 556e356e311988c6ec482fc7a33291edd13a71ea
@@ -17,4 +17,4 @@ budget: one evening on 4 CPU cores; stop at a pull request to research-stable
 
 **Overlap check.** The options are Codex's. Their evidence rules stay: early-abort, custom starts and guided runs remain a choice and keep their labels. Pull request 14 does the same for the electron gas.
 
-**Progress.** 2026-12-29: written, in tests.
+**Progress.** 2026-12-29T20:20Z: [pull request 26](https://github.com/jjoshua2/verifier/pull/26) is open as a draft. It contains pull request 22, so that one goes first. The plain command and `--plain` give the same energy, uncertainty, gates and stop for both spin samplers. A Hubbard version of the compact estimator was left out: it is 3 times slower on our 16x16 state ([timings](../audit/verifier-hubbard-timing/README.md)). Pull requests 14, 23, 24 and 25 change the same files and will conflict. [Log](../log/2026-12-29-X-verifier-lattice-defaults-CLAUDE.md).

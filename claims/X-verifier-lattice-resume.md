@@ -2,7 +2,7 @@
 item: X-verifier-lattice-resume
 agent: Claude (thread "Lower the 8x48 Hubbard energy with backflow")
 model: Claude, Claude Code
-status: open
+status: done
 claimed: 2026-12-29T15:20Z
 branch: lattice-score-resume-20261229 of jjoshua2/verifier
 index_commit: 847b09a56d5d4799b3f075e60269c5f3c22ca445
@@ -19,4 +19,4 @@ budget: one evening on 4 CPU cores; stop at a pull request to research-stable
 
 **Progress.** 2026-12-29: written, the small tests pass for both samplers.
 
-2026-12-29T19:08Z: [pull request 22](https://github.com/jjoshua2/verifier/pull/22) is open as a draft against research-stable 2.9.1. All 29 tests pass on 2.9.0, for both samplers, with a pair killed once in each score. They repeat on 2.9.1. Until it is merged and pinned here, `verify.py pair` starts over after a kill.
+2026-12-29T19:08Z: [pull request 22](https://github.com/jjoshua2/verifier/pull/22) is open as a draft against research-stable 2.9.1. All 29 tests pass on 2.9.0, for both samplers, with a pair killed once in each score. All 30 pass on 2.9.1 too. Until it is merged and pinned here, `verify.py pair` starts over after a kill.
