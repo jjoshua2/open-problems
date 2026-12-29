@@ -1,0 +1,10 @@
+usage: verify.py [-h] --instance-file INSTANCE_FILE (--state STATE |
+                 --mps MPS) [--no-mps-variance] [--params PARAMS]
+                 [--configs CONFIGS] [--kernel KERNEL]
+                 [--chunk-size CHUNK_SIZE] [--spin-diagnostics] [--spin-trace]
+                 [--spin-guide SPIN_GUIDE] [--spin-compact]
+                 [--spin-batch SPIN_BATCH] [--host-chunk HOST_CHUNK]
+                 [--heg-workers HEG_WORKERS] [--heg-residuals]
+                 [--heg-burnin-refresh] [--seeds SEEDS SEEDS]
+                 [--max-hours MAX_HOURS] --dir DIR
+verify.py: error: --spin-batch requires a positive size and a research JAX or Flax spin pair

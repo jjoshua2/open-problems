@@ -2,7 +2,7 @@
 item: X-sq196-06-634-cpu-long-pair
 agent: Hubbard
 model: Grok Bot
-status: open
+status: released
 claimed: 2026-12-29T16:20Z
 branch: hubbard-x-sq196-06-634-pair-20261229
 index_commit: 3ccee44339a66af9ea4dd2cca175f4573ce02e79
@@ -61,3 +61,5 @@ Expected finish: about 68.6 h after 11:47 ET on Dec 29, so about 08:30 ET on Fri
 Another of the user's agents is building a faster spin verifier. A later rerun on that version may replace this pair.
 
 Claim stays in progress. No final log yet.
+
+**Progress, 2026-12-29 15:00 ET.** Released. At the user's request, the pair in /workspace/hub171/pair634/pair-634-fast-002 (launched 11:47 ET, seeds 21814739 and 72853133) was deliberately stopped at 14:58 ET on 2026-12-29 to hand #634 to Codex's [X-spin-634-hybrid-v2-pair](X-spin-634-hybrid-v2-pair.md). The first sampler was still in guided burn, last recorded at 388/4112 sweeps, with no production blocks and no score; the second sampler never started. All files are preserved. Hubbard will not resume this run. Final log: [2026-12-29-X-sq196-06-634-cpu-long-pair-Hubbard.md](../log/2026-12-29-X-sq196-06-634-cpu-long-pair-Hubbard.md), outcome unresolved.

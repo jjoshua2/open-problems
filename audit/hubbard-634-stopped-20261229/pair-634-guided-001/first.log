@@ -1,0 +1,2 @@
+[score] J1J2/square_196_P_0.6: PT exchange on the J1 and J2 graph (distance <= 2), 256 chains x 16 replicas; budget 65536 samples; cap 90.0 h; seed 21814739
+[guide] 4096 corrected sweeps plus 16 ordinary sweeps

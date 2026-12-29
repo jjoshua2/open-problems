@@ -1,0 +1,26 @@
+[score] J1J2/square_196_P_0.6: PT exchange on the J1 and J2 graph (distance <= 2), 256 chains x 16 replicas; budget 65536 samples; cap 90.0 h; seed 39184721
+[guide] 4096 corrected sweeps plus 16 ordinary sweeps
+[guide] outer 0.516, direct 0.692, dense replays 240, max checked error 9.97e-09
+[score] burn-in 4/4112 sweeps per chain, 0.8 min
+[guide] outer 0.612, direct 0.625, dense replays 3876, max checked error 1.00e-08
+[score] burn-in 68/4112 sweeps per chain, 12.9 min
+[guide] outer 0.621, direct 0.620, dense replays 7496, max checked error 1.00e-08
+[score] burn-in 132/4112 sweeps per chain, 24.9 min
+[guide] outer 0.625, direct 0.618, dense replays 11031, max checked error 1.00e-08
+[score] burn-in 196/4112 sweeps per chain, 36.8 min
+[guide] outer 0.627, direct 0.617, dense replays 14672, max checked error 1.00e-08
+[score] burn-in 260/4112 sweeps per chain, 48.8 min
+[guide] outer 0.628, direct 0.616, dense replays 18321, max checked error 1.00e-08
+[score] burn-in 324/4112 sweeps per chain, 62.3 min
+[guide] outer 0.628, direct 0.616, dense replays 21881, max checked error 1.00e-08
+[score] burn-in 388/4112 sweeps per chain, 75.8 min
+[guide] outer 0.629, direct 0.615, dense replays 25540, max checked error 1.00e-08
+[score] burn-in 452/4112 sweeps per chain, 87.9 min
+[guide] outer 0.629, direct 0.615, dense replays 29136, max checked error 1.00e-08
+[score] burn-in 516/4112 sweeps per chain, 100.0 min
+[guide] outer 0.630, direct 0.615, dense replays 32772, max checked error 1.00e-08
+[score] burn-in 580/4112 sweeps per chain, 112.2 min
+[guide] outer 0.630, direct 0.615, dense replays 36287, max checked error 1.00e-08
+[score] burn-in 644/4112 sweeps per chain, 124.4 min
+[guide] outer 0.630, direct 0.615, dense replays 39855, max checked error 1.00e-08
+[score] burn-in 708/4112 sweeps per chain, 139.6 min

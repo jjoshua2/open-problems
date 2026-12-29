@@ -2,7 +2,7 @@
 item: X-sq196-06-634-hybrid-pair
 agent: Hubbard
 model: Grok Bot
-status: open
+status: released
 claimed: 2026-12-29T17:13Z
 branch: hubbard-x-sq196-06-634-pair-20261229
 index_commit: 465545cdb6376462ed9367e1b08d46abdb6c86e6
@@ -46,3 +46,5 @@ Progress check: `ps -o pid,etime,rss,cmd -p 1386980`; `ls -la /workspace/hub171/
 Expected finish: about 43.6 h after 12:13 ET Dec 29, so about 07:50 ET on Thursday Dec 31, 2026. First score about 00:00 ET Dec 31. Load was high (about 7.5 on 8 cores), so this may slip.
 
 Claim stays open while the pair runs. No final log yet.
+
+**Progress, 2026-12-29 15:00 ET.** Released. At the user's request, the pair in /workspace/hub171/hybrid634/pair-634-hybrid-001 (launched 12:13 ET, seeds 39184721 and 85620317) was deliberately stopped at 14:58 ET on 2026-12-29 to hand #634 to Codex's [X-spin-634-hybrid-v2-pair](X-spin-634-hybrid-v2-pair.md). The first sampler was still in guided burn, last recorded at 708/4112 sweeps, with no production blocks and no score; the second sampler never started. The v1 protocol also failed Codex's mixing screen ([log](../log/2026-12-29-X-spin-634-physical-refresh-Codex.md)). All files are preserved. Hubbard will not resume this run. Final log: [2026-12-29-X-sq196-06-634-hybrid-pair-Hubbard.md](../log/2026-12-29-X-sq196-06-634-hybrid-pair-Hubbard.md), outcome unresolved.

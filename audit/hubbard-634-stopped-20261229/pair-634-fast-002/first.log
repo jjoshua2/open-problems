@@ -1,0 +1,16 @@
+[score] J1J2/square_196_P_0.6: PT exchange on the J1 and J2 graph (distance <= 2), 256 chains x 16 replicas; budget 65536 samples; cap 90.0 h; seed 21814739
+[guide] 4096 corrected sweeps plus 16 ordinary sweeps
+[guide] outer 0.518, direct 0.697, dense replays 228, max checked error 9.99e-09
+[score] burn-in 4/4112 sweeps per chain, 1.6 min
+[guide] outer 0.615, direct 0.624, dense replays 3856, max checked error 1.00e-08
+[score] burn-in 68/4112 sweeps per chain, 26.9 min
+[guide] outer 0.624, direct 0.619, dense replays 7338, max checked error 1.00e-08
+[score] burn-in 132/4112 sweeps per chain, 50.3 min
+[guide] outer 0.626, direct 0.617, dense replays 10840, max checked error 1.00e-08
+[score] burn-in 196/4112 sweeps per chain, 75.3 min
+[guide] outer 0.628, direct 0.616, dense replays 14435, max checked error 1.00e-08
+[score] burn-in 260/4112 sweeps per chain, 100.5 min
+[guide] outer 0.629, direct 0.616, dense replays 17929, max checked error 1.00e-08
+[score] burn-in 324/4112 sweeps per chain, 124.1 min
+[guide] outer 0.630, direct 0.616, dense replays 21531, max checked error 1.00e-08
+[score] burn-in 388/4112 sweeps per chain, 152.6 min
