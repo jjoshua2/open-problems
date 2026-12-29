@@ -525,7 +525,7 @@ Improved states for cells that already have an entry are in the last column abov
 |---|---:|---:|---|---|---|
 | HEG3D/sc_7_P_7_0_1 | 1120357.5 ± 3.5 | 1120349.1 ± 1.9 | our own sampling, or full-budget runs with our own fast code | [claim](claims/X-ring-shares-dense-3d.md) |  |
 | HEG3D/sc_7_P_7_0_2 | 110850.0 ± 1.0 | 110834.1 ± 2.6 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-29-X-sc7-rs2-rs5-pair-amplitude-Hubbard.md) |  |
-| HEG3D/sc_7_P_7_0_5 | -66422.5 ± 0.5 | -66430.0 ± 0.6 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-29-X-sc7-rs2-rs5-pair-amplitude-Hubbard.md) |  |
+| HEG3D/sc_7_P_7_0_5 | -66422.5 ± 0.5 | -66429.5 ± 1.7 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-29-X-sc7-rs5-pair-amplitude-Hubbard.md) |  |
 | HEG3D/sc_14_P_7_7_20 | -32455.3 ± 0.2 | -32490.7 ± 11.4 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-sc14-rs20-100-muse-MUSE.md) |  |
 | HEG3D/sc_27_P_27_0_2 | 98460.0 ± 2.0 | 98424.7 ± 4.6 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-sc27-polarized-pair-motion-Hubbard.md) |  |
 | HEG3D/fcc_169_P_169_0_70 | -10615.8 ± 0.3 | -10655.3 ± 0.1 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |

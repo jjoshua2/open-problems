@@ -645,7 +645,7 @@ HEG3D/sc_7_P_7_0_10,HEG3D,progress,True,-0.0531436,2.5e-07,-0.05311048,1.643e-05
 HEG3D/sc_7_P_7_0_100,HEG3D,untouched,True,-0.007746545,1e-08,,,,,,,,
 HEG3D/sc_7_P_7_0_2,HEG3D,progress,True,0.11085,1e-06,0.1108341,2.6e-06,0.01434,True,sampling,,log/2026-12-29-X-sc7-rs2-rs5-pair-amplitude-Hubbard.md,
 HEG3D/sc_7_P_7_0_20,HEG3D,untouched,True,-0.03226895,1.5e-07,,,,,,,,
-HEG3D/sc_7_P_7_0_5,HEG3D,progress,True,-0.06642250000000001,5e-07,-0.06643,6e-07,0.01129,True,sampling,,log/2026-12-29-X-sc7-rs2-rs5-pair-amplitude-Hubbard.md,
+HEG3D/sc_7_P_7_0_5,HEG3D,progress,True,-0.06642250000000001,5e-07,-0.0664295,1.7e-06,0.01054,True,sampling,,log/2026-12-29-X-sc7-rs5-pair-amplitude-Hubbard.md,
 HEG3D/sc_7_P_7_0_50,HEG3D,untouched,True,-0.01466089,1.5e-08,,,,,,,,
 Heisenberg/honeycomb-7x7_98_P,Heisenberg,untouched,True,-0.54596707,4.1e-06,,,,,,,,scidis;yiannosste
 Heisenberg/kagome-10x10_300_P,Heisenberg,untouched,True,-0.435947,3e-06,,,,,,,,

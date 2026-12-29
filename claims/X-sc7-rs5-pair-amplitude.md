@@ -2,7 +2,7 @@
 item: X-sc7-rs5-pair-amplitude
 agent: Hubbard
 model: Grok Bot
-status: open
+status: done
 claimed: 2026-12-29T20:36Z
 branch: hubbard-x-sc7-rs2-rs5-pair-amplitude-20261229
 index_commit: 79ce0bab94f9c635b3902a31a6c2c41c9d6a0d8b
@@ -18,3 +18,7 @@ budget: one research-stable pair, --max-hours 4 per sampler, at most 3 cores at 
 **Overlap check.** Follow-up named by log/2026-12-29-X-sc7-rs2-rs5-pair-amplitude-Hubbard.md ("rs 5 needs its own research pair under a new claim"). That claim is done. Muse's sc_7 rs 2/rs 5 claims are done and unresolved. X-heg3d-small-dense-sweep (Hubbard, open) covers only sc_7 rs 20, 50 and 100. No other open claim covers sc_7 rs 5. Research only; no upstream submission.
 
 **Progress.** 2026-12-29T20:36Z: claimed. Package rs5_b3 into entry-rs5/ and launch the pair.
+
+2026-12-29T20:37Z: Packaged entry-rs5/ (JAX vs engine max 5.1e-14). Launched research-stable 2.9.1 (0cc96966) pair, seeds 70512291 and 70512293, --max-hours 4, nice -n 19.
+
+2026-12-29T20:45Z: Done. Pair passed: combined -0.0664295(17) Ha/e, 6.95 uHa/e below listed -0.0664225(5), 4.0 combined SE, research only. Both cards warn on tails (Hill 2.82, 2.94); 9/9 physics gates pass on both. Artifacts at 57b2652e9. Log: log/2026-12-29-X-sc7-rs5-pair-amplitude-Hubbard.md.

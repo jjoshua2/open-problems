@@ -293,7 +293,7 @@ HEG3D/sc_66_P_33_33_5,entered,-0.07727749,0.00000365,sampling,99,log/2026-12-24-
 HEG3D/sc_7_P_7_0_1,not submitted,1.1203491,1.9e-06,sampling,,claims/X-ring-shares-dense-3d.md
 HEG3D/sc_7_P_7_0_10,not submitted,-0.05311048,1.643e-05,sampling,,log/2026-12-24-X-sc7-3d-records-Hubbard.md
 HEG3D/sc_7_P_7_0_2,not submitted,0.1108341,2.6e-06,sampling,,log/2026-12-29-X-sc7-rs2-rs5-pair-amplitude-Hubbard.md
-HEG3D/sc_7_P_7_0_5,not submitted,-0.0664300,6.0e-07,sampling,,log/2026-12-29-X-sc7-rs2-rs5-pair-amplitude-Hubbard.md
+HEG3D/sc_7_P_7_0_5,not submitted,-0.0664295,1.7e-06,sampling,,log/2026-12-29-X-sc7-rs5-pair-amplitude-Hubbard.md
 Hchain/chain_102_O_R1.4_sto6g,entered,-0.510884027,8.34e-07,patched two seeds,396,log/2026-12-24-X-hchain-mps-long-Claude.md
 Hchain/chain_102_O_R1.8_sto6g,entered,-0.540618359,7.29e-07,patched two seeds,397,log/2026-12-24-X-hchain-mps-long-Claude.md
 Hchain/chain_102_O_R1_sto6g,entered,-0.34090601,2.02e-06,patched two seeds,395,log/2026-12-24-X-hchain-mps-long-Claude.md
