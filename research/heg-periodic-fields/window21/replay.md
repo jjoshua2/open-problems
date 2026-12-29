@@ -61,3 +61,10 @@ run_heg window21/checkmix21.py
 ```
 
 The initial filename `confirm.py` shadowed the unrelated Langevin provider used by the legacy importer. That first invocation failed before sampling. The fix uses a unique name.
+
+For the spectral diagnostic, in the native subshell with the same INDEX run
+
+```bash
+run_heg window21/triples.py fit "$INDEX"
+run_heg window21/triples.py test
+```

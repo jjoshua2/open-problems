@@ -33,6 +33,8 @@ case "$cmd" in
         --min-samples "${COUNT:-4096}" "${worker[@]}" --progress "$run.progress" --max-hours "${HOURS:-2}" "${@:4}") ;;
     pair) action=("$INDEX/verify.py" pair "${arg[@]}" --seeds "$seed" "$4" --configs "$here/${key}ref.npz"
         --dir "$run" --max-hours "${HOURS:-8}" "${worker[@]}") ;;
+    upstream) action=("$INDEX/verify.py" --upstream pair "${arg[@]}" --seeds "$seed" "$4"
+        --configs "$here/${key}ref.npz" --dir "$run" --max-hours "${HOURS:-5}" --chunk-size "${CHUNK:-2}") ;;
     *) exit 2 ;;
 esac
 exec nice -n 19 taskset -c "$cores" python3 window21/guard.py "$run.resources" "$VPY" -u "${action[@]}"

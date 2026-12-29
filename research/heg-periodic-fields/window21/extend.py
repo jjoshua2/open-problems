@@ -1,6 +1,7 @@
 # SPDX-License-Identifier: Apache-2.0
 """Frozen equal-step controls and expanded density trials, with local parity tests."""
 import argparse
+import os
 import subprocess
 import sys
 import time
@@ -14,6 +15,14 @@ HERE=TMP/'density'
 LABELS=['refit','star','fine','together','deeper','star2','refit2','together2','fine2']
 SEED=21032000
 FLAGS=['--iters','60','--nw','2048','--burn','100','--clip','.2','--fast','.15']
+
+
+def command(*args):
+    # libgomp may bind the caller to the first place. A nested worker would
+    # inherit a one-CPU mask even with four OMP places in its environment.
+    ids=os.environ['HEG_CORES']
+    assert len(set(map(int,ids.split(','))))==4
+    return ['taskset','-c',ids,sys.executable,'-u',*args]
 
 
 def starts():
@@ -82,7 +91,7 @@ def training(key):
         mod='grow.py' if architecture=='deeper' else 'finer.py'
         a,b=[HERE/(key+f'{h}.npz') for h in ('init','grown')]
         np.savez(a,**d)
-        args=[sys.executable,str(TR/mod),str(a),str(b)]+(['--round'] if mod=='grow.py' else [])
+        args=command(str(TR/mod),str(a),str(b))+(['--round'] if mod=='grow.py' else [])
         subprocess.run(args,check=True)
         with np.load(b,allow_pickle=False) as raw:
             d=dict(raw)
@@ -91,7 +100,7 @@ def training(key):
     np.savez(src,**d)
     ctrl=verify_start(parent,d)
     seed=SEED+i
-    args=[sys.executable,'-u',str(TR/'train.py'),str(src),str(path),*FLAGS,'--seed',str(seed)]
+    args=command(str(TR/'train.py'),str(src),str(path),*FLAGS,'--seed',str(seed))
     tick=time.monotonic()
     with (HERE/(key+'.log')).open('x') as log:
         subprocess.run(args,stdout=log,check=True)
@@ -102,7 +111,7 @@ def training(key):
         assert log.shape==(60,2)
     print(key,'training seconds',sec,'last train only',log[-1],flush=True)
     s=Parent(key)
-    compact(OUT/(key+'train.json'),dict(ctrl=ctrl,start=sha(src),seconds=sec,args=args[2:],
+    compact(OUT/(key+'train.json'),dict(ctrl=ctrl,start=sha(src),seconds=sec,args=args[5:],
              ids=s.ids,warmSource=read(OUT/'parent0.json')['bank'],log=log,
              tools={k:sha(TR/k) for k in ('finer.py','grow.py','engine.py','train.py')}))
     check(s,points('pilot1'),s.evaluate,key)
