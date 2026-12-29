@@ -79,6 +79,23 @@ consistency before investing in longer runs. Preserve the reduced-budget label. 
 single local estimate, outside the two-full-run evidence column. A patched scorer, including
 one assembled from several pull requests, belongs under research even if the base is QMBL.
 
+## Preview of lattice checkpoint recovery
+
+[Verifier PR 27](https://github.com/jjoshua2/verifier/pull/27) builds on
+[PR 26](https://github.com/jjoshua2/verifier/pull/26) and [PR 22](https://github.com/jjoshua2/verifier/pull/22).
+It adds guided spin and hybrid production checkpoints, including the auxiliary physical
+sampler, passive diagnostics and trace witnesses. See the [interruption tests and limits](log/2026-12-29-X-verifier-guided-spin-resume-Codex.md).
+
+**The pinned 2.9.1 has no such checkpoints.** The [square-196 v2 attempt](log/2026-12-29-X-spin-634-hybrid-v2-pair-Codex.md)
+last reported sweep 4. The original process status is unknown. Check for a later result
+before any new dispatch. A report, warm start or energy trace cannot restore a scorer.
+
+For an interrupted job that started on the preview and saved progress, keep its exact
+checkout, machine, input files, seeds, flags and directory and repeat its command.
+A pass or failure is final. Record the restart list and check the final trace when enabled.
+Keep custom starts and early abort as screens. Use the pinned launcher for new research
+pairs until this preview is reviewed and pinned.
+
 ## What changed in 2.9.1
 
 Add `--spin-host-dedup` to a **new** spin pair with `--state c:...`
