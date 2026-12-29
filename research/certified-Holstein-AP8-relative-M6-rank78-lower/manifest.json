@@ -1,0 +1,10 @@
+{
+  "path": "research/certified-Holstein-AP8-relative-M6-rank78-lower/",
+  "claim": "X-Holstein-AP8-relative-M6-rank78",
+  "files": {
+    "diagnostic.py": "a0a3b1f4ca283059f104c6c03dd45b091ab3f904",
+    "certify.py": "a26512015ee3524105608169c6579d129436fa7d",
+    "receipt.txt": "781bf05e517c5deee34420a06726ac6a130cbb9c",
+    "README.md": "0757a81a711b0178b2ce67e8cad28f945cc75dc9"
+  }
+}

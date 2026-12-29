@@ -1,0 +1,13 @@
+{
+  "path": "research/certified-Holstein-AP8-relative-M6-rank78-lower/independent/",
+  "author": "22484a58bca95b065b434e258695115243377256",
+  "priorMetricPeer": "f27d81a5d8d53e3b23055093ae2138884bbe2428",
+  "files": {
+    "README.md": "18d6932353931f19dd997c155efc8fd1b660311d",
+    "alternate.py": "a779d2cf9a3598e222e93d45664a8b441d12199a",
+    "receipt.txt": "2ad7ac3f8dd6f16435f7ace56704f132fb392d18",
+    "partial-receipt.txt": "a80ccdccadc1e2bdba2af302ae5c8bac795eecc3",
+    "result.json": "eec1947609364681921329c6783e308476aca4ce",
+    "source.json": "24d1e956e44be47f445156cd6c2dfd79e3af48da"
+  }
+}

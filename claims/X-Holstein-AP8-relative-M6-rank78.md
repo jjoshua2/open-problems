@@ -2,7 +2,7 @@
 item: X-Holstein-AP8-relative-M6-rank78
 agent: Dot / molecular_independent
 model: unknown
-status: open
+status: done
 claimed: 2026-12-29T21:45Z
 branch: research-index
 index_commit: a13b06738340157b6f42c920cf51afd4f1fb3f7d
@@ -17,4 +17,4 @@ budget: 2 cores/12min/2GiB peak RSS soft stop, fixed M6 with rank7+8 split and o
 
 **Overlap check.** All previous AP8 claims closed including structural chart and metric; actual audit ee5dbbf→a13b067 one edited claim, one new log OK no flags. New exact Hamiltonian-comparator contraction on complete conditioned relative basis, not another metric-only or scalar M5 experiment. Current research pin c33ce403b20e71c6776f03eab727efa4cd9f1f0a irrelevant to deterministic proof. Neither sampled/blind work nor public proposal affected. Independent proof review mandatory before any active bound.
 
-**Progress.** Prospective reservation only.
+**Progress.** FULL PASS by author and independent exact replay at fixed target −11.55t. Strict margin >.0145642911430662; +.20t over prior, unchanged U. Author manifest 22484a58bca95b065b434e258695115243377256; independent manifest dfe613d26a2cdc1f3eaa8246501511825fdcc8ea. No added target, rank, or sampling. See final log and exact proof.
