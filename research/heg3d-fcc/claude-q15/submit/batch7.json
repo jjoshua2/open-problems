@@ -160,5 +160,21 @@
   }
  ],
  "pages": [],
- "close": []
+ "close": [],
+ "rename": [
+  {
+   "pr": 221,
+   "branch": "submit-hubbard-6x48-132-propagator-backflow-20261223",
+   "meta": "submissions/Hubbard/rectangular-6x48_288_P_132_8/2026-12-24_jjoshua2_propagator-two-body-response/metadata.yaml",
+   "sha256": "313be7889bd7a7a3def4c8935f4ba5aff3df21fe181357f9b41039f64d373e5c",
+   "energy": "-0.682917"
+  },
+  {
+   "pr": 222,
+   "branch": "submit-hubbard-6x48-120-propagator-backflow-20261223",
+   "meta": "submissions/Hubbard/rectangular-6x48_288_P_120_8/2026-12-24_jjoshua2_propagator-two-body-response/metadata.yaml",
+   "sha256": "ff328ec2ec094a64b7fc6a9196b86107b8e5fd5cae62072e8c5937cc46af03a7",
+   "energy": "-0.829878"
+  }
+ ]
 }
