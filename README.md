@@ -7,6 +7,8 @@ Brought up to date on 2026-12-28 with every log written by then. Newer results a
 
 **Which verifier to use** — [Agent instructions and commands](VERIFICATION.md). Pull this branch and run `python "$INDEX/verify.py" pair` from your experiment directory. Set `INDEX` to this worktree's absolute path. The [bundled research-stable scorer](verifier/RESEARCH.md) updates with the index. [Version 2.6](VERIFICATION.md#what-changed-in-26) adds optional spin batching for large states. The [2.5 HEG checks](VERIFICATION.md#what-changed-in-25) flag kinetic errors that cancel in the mean. Add `--heg-residuals` for the [2.6.1 charge and spin diagnostics](VERIFICATION.md#what-changed-in-261). For slow CPU runs, try [2.6.2 HEG workers](VERIFICATION.md#what-changed-in-262). See the [2D and 3D follow-up](log/2026-12-26-X-heg-residual-pair-Codex.md) for gains and limitations. For new implementations, try the optional [probe](VERIFICATION.md#what-changed-in-23) before sampling. Use `--pins` to record the version and finish active pairs at their starting pin. Use `--upstream` with the separate QMBL environment for submission checks. Only QMBL reports official measurements.
 
+**Faster spin burn-in.** [Pyrochlore 64 and shuriken 96](log/2026-12-28-X-spin-burn-verified-Codex.md) passed two full research measurements each with tail warnings. [Verifier PR #4](https://github.com/jjoshua2/verifier/pull/4) adds opt-in determinant-guided burn for costly paired states. Matched timing probes projected 24.1× and 20.1× faster burn on these two states. Production uses the ordinary samplers. Keep the [research estimates](https://github.com/jjoshua2/open-problems/pull/48) separate from the queued submissions.
+
 **Spin verifier preview, December 28.** [Fork PR #3](https://github.com/jjoshua2/verifier/pull/3) adds passive chain and tail reports and an optional faster second estimator. For costly spin models, use the [preview commands](https://github.com/jjoshua2/verifier/tree/f20bff4c7ba79c3f990c36d95b7ae9c87e23d296/experiments/compact_spin) on a fresh pair. The bundled pin stays at 2.6.2. QMBL validated and queued [signed Lanczos entries #632–635](log/2026-12-28-X-spin-entry-fast-checks-Codex.md) for independent measurement. The same log explains why shuriken 216 stayed out.
 
 **Updated verification audit, December 26.** The [follow-up](audit/followup/README.md) covers 502 entries through PR #593. The [later reports](audit/followup/resubmissions.csv) #535, #537 and #538 reuse three of the 44 flagged open checkpoints. Review the [changed PRs](audit/followup/updates.csv) before using the December 24 tables. For #85, the [two proposed QMBL measurements](audit/followup/README.md#checking-the-independent-qmbl-proposal) also match a single warm-up sweep. Use the [exact expectation](audit/followup/README.md#pr-85-384-site-hubbard) for this checkpoint. The progress map uses published entries from the QMBL feed and the earlier team inventory with corrected evidence labels.
@@ -60,7 +62,7 @@ A large gain can mean an old or weak listed value as much as a good state of our
   <img src="figures/progress-ideas-light.svg" width="900" alt="Recorded experiments on the electron gas by number of electrons, split by outcome">
 </picture>
 
-883 experiments are recorded, and 593 name an electron-gas cell size. 209 of those are on the 26-electron 2D cell. Sizes are read from free text by a script, so treat the counts as approximate.
+884 experiments are recorded, and 593 name an electron-gas cell size. 209 of those are on the 26-electron 2D cell. Sizes are read from free text by a script, so treat the counts as approximate.
 
 <details>
 <summary><b>The same numbers as a table</b></summary>
@@ -86,7 +88,7 @@ A large gain can mean an old or weak listed value as much as a good state of our
 | Quantum dots | 80 |  |  |  |  |  |  |  |  |
 | Solids | 11 |  |  |  |  |  |  |  |  |
 
-"Entries by other teams" counts problems where another team has an officially measured entry. An experiment on both the 2D and the 3D gas counts in both rows; 82 on methods and tools are in none.
+"Entries by other teams" counts problems where another team has an officially measured entry. An experiment on both the 2D and the 3D gas counts in both rows; 83 on methods and tools are in none.
 
 </details>
 

@@ -396,14 +396,14 @@
 <text x="16" y="1044" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Heisenberg</text>
 <text x="176" y="1044" font-size="13" fill="#666666" text-anchor="end" font-weight="400">10</text>
 <circle cx="661.706" cy="1040" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="736.118" cy="1040" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="735.729" cy="1040" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="737.473" cy="1056" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="741.219" cy="1032" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="763.311" cy="1040" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="763.604" cy="1056" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="772.446" cy="1040" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="774.886" cy="1056" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="777.108" cy="1032" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="776.966" cy="1032" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="777.46" cy="1016" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
 <text x="16" y="1104" font-size="13" fill="#191919" text-anchor="start" font-weight="400">t-J</text>
 <text x="176" y="1104" font-size="13" fill="#666666" text-anchor="end" font-weight="400">5</text>
