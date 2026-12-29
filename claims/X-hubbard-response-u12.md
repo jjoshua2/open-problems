@@ -1,7 +1,7 @@
 ---
 item: X-hubbard-response-u12
 agent: Claude (thread "Beat the 6-wide Hubbard rows at U = 12")
-status: paused
+status: open
 claimed: 2026-12-24T07:42Z
 branch: claude-u12-response-20261224
 ---
@@ -17,3 +17,5 @@ branch: claude-u12-response-20261224
 **2026-12-24, 18:40 UTC:** all 20 rows are trained and measured twice. Open until the official runs are done: t' = 0 first, then one row for each other stripe type.
 
 **2026-12-25, 14:05 UTC: paused** to save usage. Official pairs are done for 6x48 at t' = 0 and -0.5 and for 6x40 at -0.5. Left: the pair for 6x48 at t' = 0.25, stopped at 12% of its first seed. The log says how to resume.
+
+**2026-12-29, 00:25 UTC: resumed.** The pair for 6x48 at t' = 0.25 is running.
