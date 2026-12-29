@@ -18,26 +18,26 @@ The Slater-Jastrow-backflow form follows patunz/qmbl-heg2d (`state3d.py`, Apache
 
 ## Measurement
 
-The verifier's `evaluate()` (v1.14.3) with its own statistics and gates. **Its inner loops ran in our C++ code**: the same Metropolis moves, and the local energy, because the JAX path is too slow on our CPU. The state gates used the JAX state in this entry. The `kinetic_paths` gate compared 32 samples, where the verifier takes 256.
+Two **accelerated** runs on our own machine, one with each of the verifier's two samplers. They use the verifier's `evaluate()` (v1.14.3) with its warm-up length, statistics and gates. Its inner loops, the Metropolis moves and the local energy (Ewald sum and forward Laplacian), ran in our C++ code in both runs, because the JAX path is too slow on our CPU. The code is [`sjb.cpp`](https://github.com/jjoshua2/open-problems/blob/034411e89a73d0ed528ffcc14993ece79ec0237e/research/heg3d-fcc/claude-q15/sjb.cpp), called by [`vscore.py`](https://github.com/jjoshua2/open-problems/blob/034411e89a73d0ed528ffcc14993ece79ec0237e/research/heg3d-fcc/claude-q15/vscore.py). The state gates used the JAX state in this entry. The `kinetic_paths` gate compared 32 samples, where the verifier takes 256. **QMBL has not measured this state, and the unmodified `op_verify.py score` was not run.**
 
-The seeds were fixed beforehand, and these are the only two complete runs of this state.
+The seeds were fixed beforehand, and these are the only two complete runs of this state. They share the energy code, so they check the sampling and not the energy code. The comparison with the packaged state below does that.
 
-| run | moves | samples | energy per electron | status | warnings |
-|---|---|---:|---|---|---|
-| seed 1 | all electrons | 65,536 | -0.00942581 ± 0.00000014 | qualified | rhat, modes |
-| seed 2 | one electron | 65,536 | -0.00942593 ± 0.00000014 | qualified | rhat, modes |
+| run | sampler | warm-up moves | samples | energy per electron | status | warnings |
+|---|---|---:|---:|---|---|---|
+| seed 1 | first, all electrons move | 3,040 | 65,536 | -0.00942581 ± 0.00000014 | qualified | rhat, modes |
+| seed 2 | second, one electron moves | 462,080 | 65,536 | -0.00942593 ± 0.00000014 | qualified | rhat, modes |
 
 Combined by inverse variance. The runs differ by 0.6 combined standard errors.
 
 ## Checks
 
 - `op_verify.py logpsi-check` passes on 16 configurations (largest difference 5e-13).
-- Our local energy agrees with the verifier's to 0.02 microhartree per electron on test configurations of this code, by the forward Laplacian, the Hessian and finite differences.
+- Our C++ code against the packaged JAX state, by `compare-evaluators` of our fork's research verifier (research-stable 2.7.1): on 20 configurations, 8 samples of each run and 4 with a dense clump, log|psi| agrees to 9e-13 and the kinetic energy to 2e-13 hartree. The C++ code computes no sign, which neither the moves nor the energy need.
+- In each run, log|psi| of 1,024 samples was asked again from the packaged state: largest relative difference 1e-14.
 - Crowded starts: 128 chains begun with all electrons squeezed to 35%, 55% or 75% of the cell, or half of them in a clump, all relax to -0.00942630 ± 0.00000025.
 - Separate fresh samples with gradient-guided moves: -0.00942582 ± 0.00000016 (20,480 samples).
 - The two kinetic energies differ by 1.1 ± 1.4 and -0.5 ± 5.1 microhartree per electron. The gradient form has a long tail next to the nodes, which finite runs undercount. With that tail summed from its power law the differences are -0.3 ± 1.4 and 3.7 ± 1.4. The energy uses the other form.
 - Largest split R-hat: 1.0172 and 1.0176 (the verifier warns above 1.01).
-- Not run: the unmodified `op_verify.py score`.
 
 ## AI involvement
 
