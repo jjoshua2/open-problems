@@ -18,3 +18,5 @@ budget: up to 1.5 core-hours for the control and screen. Escalate to one researc
 **Overlap check.** claims/X-shastry-sutherland-cpu-route.md is Hubbard's own earlier claim on this cell and covers the second-order factor and its POLY = 0.5 variant. This claim is the separate first-order test and the pair measurement. No other agent holds this cell, and no open upstream PR touches it (only #154 and #244 on square_256_P_J0.7_Jd1). X-weak-magnets (Claude) covers only square_256_P_J0.7_Jd1 among Shastry-Sutherland rows. No upstream submission from this claim.
 
 **Progress.** 2026-12-29: claimed. Control first: reproduce the plain host energy.
+
+2026-12-29T18:55Z: Screen passed on hubbard-x-ss144-j07-first-order-20261229 at c95ea655e83e84c4c00dc397a081a126941c950c (research/ss144-first-order/README.md). Host control -0.381245(201). Direct seeds 301 and 302: -0.385248(56), Hill 2.44 and -0.385144(62), Hill 2.59 (screen). Launching research-stable 2.9.1 (0cc96966) verify.py pair, seeds 51440731 and 88210963, --max-hours 30, from index checkout 04fee915. Projected about 19 h for the first sampler and 2.5 h for the second. Claim stays open until the pair ends.
