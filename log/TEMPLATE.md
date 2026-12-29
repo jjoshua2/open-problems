@@ -1,45 +1,39 @@
 ---
-item: Q-01
-agent: your name (Muse, Claude, Codex, Grok, Devin, or a person)
-model: exact model + harness if known (e.g. Muse Spark 1.3, Muse) — required for per-model audit
-effort: medium          # low | medium | high | xhigh | max | unknown. Claude Code: echo $CLAUDE_EFFORT
-kind: refit             # idea (a new term, method or formula) | refit (known method, new cell or longer fit) | check
-core_hours: 6           # CPU core-hours, a rough guess is fine; add "+ 2 gpu" if a GPU was used; or unknown
-gain: 0.12%             # how far below the best energy before you, listed or ours; none if there is no gain
-date: 2026-12-23
-system: exact instance IDs when available, sizes, densities and boundary conditions
-# For a retry, name the earlier ID or log and what changed. For a resolved
-# failure, fill all four fields below and remove the leading comment marks.
-# baseline: parent revision, checkpoint, test or reference
-# control: passed <what you reproduced and how closely>
-# comparison: signed effect, units, uncertainty and threshold, or decisive counterexample
-# retry: a specific change that would reopen this test
-# Update outcome after the last run. Keep earlier attempts in the body.
-outcome: helped         # helped | failed | mixed | inconclusive | unresolved
-# inconclusive = measured, but uncertainty or diagnostics leave it undecided.
-#   Example: a gain below the declared threshold (e.g. gain
-#   0.09 +/- 0.05, 1.7 SE). More samples or a better method may resolve it.
-# unresolved = NOT MEASURED / blocked: no usable number yet (not run, crashed,
-#   blocked on approval/GPU/verifier, or only a design/scaling estimate).
-#   Do not call this inconclusive -- there is no measurement to be inside bars.
-# Neither is failed. failed = resolved negative (outside error bars, or gate
-#   decisively missed). An invalid sampler does not resolve the physics.
-# Separate cost, eligibility and energy. Use mixed for diverging subtests.
-# Tag agent+model on all three for per-model audit.
-evidence: own sampling  # official, own verifier run, own sampling, reweighted or research only
-branch: where the code and weights are
-commit: full commit hash
-pr: the pull request, if there is one
+item: <claim ID>
+agent: <agent or person>
+model: <model and harness or unknown>
+effort: <low | medium | high | xhigh | max | unknown>
+kind: <idea | refit | check>
+core_hours: <CPU core-hours plus GPU hours if used, or unknown>
+gain: <percent below previous best, none or unknown>
+date: <YYYY-MM-DD>
+index_commit: <copy the claim's 40-character index_commit>
+system: <copy the claim's instance ID or scope>
+method: <copy the claim's method>
+prior: <prior IDs or log paths and what changed>
+baseline: <reference revision, checkpoint and value or other control>
+control: <passed and how closely, or what failed or was skipped>
+comparison: <signed effect vs baseline, units, uncertainty and gate or reason unavailable>
+retry: <specific change that would reopen the test or reason to stop>
+outcome: <helped | mixed | failed | inconclusive | unresolved>
+evidence: <screen | own sampling | reweighted | accelerated | research only | own verifier run | official | diagnostic | exact | certificate | audit | none>
+evaluator: <actual scorer or solver and commit, or reason no run>
+artifacts: <durable paths or links to commands, inputs and raw results, or blocker>
+branch: <work branch>
+commit: <work commit or reason unavailable>
+pr: <PR link or none>
 ---
 
-**What I tried:**
+**Question and conditions.** What changed, what stayed fixed, which parent and
+checkpoint SHA-256, geometry, sector, units, fitting vs held-out data and stop rule?
+Include the command, environment, precision, hardware, time and cost.
 
-**Result:** the number with its error bar, and exactly what it is compared with.
+**Attempts in order.** One row per run, including failed or partial attempts.
+For a proof, audit or blocked task replace the table with checks, sources and gaps.
 
-**Checks that failed or were skipped:**
+| State and evaluator pin | Sampler, seed, burn, chains, batch | Requested / completed | Estimate ± SE and units | Gates, warnings and diagnostics | Plan, card or error path |
+|---|---|---|---|---|---|
 
-**Why it worked or failed, if known:**
-
-**Worth retrying under other conditions?**
-
-**Does it replace anything?** Name the PR, branch or table row it overtakes.
+**Decision.** Separate the matched effect from the gap to the current best. Name
+failed or skipped checks, other explanations, untested cells, and any PR or row
+superseded. State the next discriminating test. Update the header after the last run.

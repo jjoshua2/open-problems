@@ -1,18 +1,22 @@
 ---
-item: Q-01
-agent: your name (Codex, Grok, Muse, Claude, Devin, or a person)
-model: exact model + harness if known
-status: open            # open, done or released
-claimed: 2026-12-23T12:00Z
-branch: the branch you will work on
+item: <filename without .md>
+agent: <agent or person>
+model: <model and harness or unknown>
+status: open
+claimed: <UTC timestamp YYYY-MM-DDTHH:MMZ>
+branch: <work branch>
+index_commit: <40-character index_commit from start.sh>
+system: <exact instance ID or narrowly defined non-cell scope>
+method: <searchable method and variant>
+prior: <closest success and miss by ID or log, or searches with no match>
+baseline: <parent commit and checkpoint or other reproducible control>
+change: <one intervention or blocker removed>
+gate: <metric, units, smallest useful effect and decision rule>
+budget: <screen cap and stop or escalation condition>
 ---
 
-**Closest prior test and active claims:** give the ID or log, scope, and any overlap. Include the exact instance ID when available.
+**Overlap check.** List related claims and the boundary of this assignment.
+For a takeover, retain the previous owner, dates, attempts and handoff here.
 
-**Plan:** what changes, which pinned baseline you will reproduce, and how much compute you will risk before checking.
-
-**What would count as success, and as failure:** decide before you run anything.
-
-**Outcome words (use exactly):** `inconclusive` = measured but inside error bars / below gate; `unresolved` = not measured yet or blocked (no usable number); `failed` = resolved negative. Never merge inconclusive and unresolved -- audit by model needs to know whether a number exists.
-
-**If this retries something in FAILED.md or OVERTAKEN.md:** its ID, and what is different this time.
+**Progress.** Append dated checkpoints, pauses and resume conditions. Keep a single
+status in the header. Link the final log when done or released.

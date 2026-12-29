@@ -1,53 +1,111 @@
-# Working on research-index
+# Physics research instructions
 
-Read [README.md](README.md) for current claims, logging and entry rules. Keep this branch in
-its own worktree. Never merge the index or its verifier into an entry branch.
+This file on [research-index](https://github.com/jjoshua2/open-problems/blob/research-index/AGENTS.md)
+is the shared policy for every coordinator and worker, even when the code lives on another branch.
+Use the [same launch prompt](README.md#start-every-swarm) across harnesses. Dated reports describe past runs.
 
-Before claiming work run `python3 library/triage.py MODEL CELL` here, then search
-the method or ID separately. Open the matching claim and the last update in each
-key log. Compare the exact parent, boundary conditions and checks. A failed
-submission, a failed sampler and a measured loss mean different things. Use the
-[decision guide](TRIAGE.md) before ruling out an idea. Record the closest prior
-test and what changes in your claim. Check the final header with
-`python3 library/triage.py --check log/YOUR-FILE.md` when you finish.
+## Start or resume
 
-For expensive CPU electron-gas runs, consider [parallel local-energy evaluation](VERIFICATION.md#what-changed-in-262).
-Check available memory first. Keep worker count and chunk size fixed through both runs.
-For electron-gas trials, check `heg_diagnostics.kinetic` on each scorecard. Add
-`--heg-residuals` for an optional held-out analysis of the local energy. On square
-and simple cubic cells, compare `heg_diagnostics.bands` across move families.
-Keep all advisories separate from the gates. Freeze any resulting fit and run
-a fresh pair before changing the evidence for a state.
+- Set `INDEX` to your own [dedicated checkout](README.md#working-on-something) of `jjoshua2/open-problems:research-index`.
+  Run `sh "$INDEX/start.sh"` at launch, after a handoff and before each new item. Read the output.
+  Copy the pre-claim `index_commit` into the claim and final log. If refresh fails, resolve it before reserving work.
+- **Coordinator** — assign a distinct instance, method and budget per worker. Pass the launch prompt
+  along with the scope. Check each worker's reported revision, claim path and first stop condition
+  before expensive work. If only the coordinator has index access, it owns the claim and log,
+  sends the full briefing and pinned inputs to the worker, and checks for changes before redispatch.
+- **Active runs** — finish or resume an existing pair in its frozen checkout. Refresh in a different
+  checkout if needed. Never update a shared scorer underneath another worker.
+  Keep the index and verifier out of entry branches. [Branch and submission rules](README.md#rules) apply.
 
-For new measurements, read [VERIFICATION.md](VERIFICATION.md). From your experiment directory,
-use `python "$INDEX/verify.py" pair` with INDEX set to this worktree's absolute path.
-Pull research-index before starting a run, then keep its revision fixed through both measurements.
-Check `--pins`, use the current instance and checkpoint, and keep each run directory.
-The bundled verifier is a tested snapshot. Make scorer changes in jjoshua2/verifier first.
-For a large JAX or Flax spin state, see the [spin batching instructions](VERIFICATION.md#what-changed-in-26)
-before reducing the chain count. Record the batch size and inspect the probability checks.
+## Choose one question
 
-Before reusing a reported energy, check [the verifier audit](VERIFIER_AUDIT.md) by PR and
-checkpoint SHA-256. The [status table](audit/status.csv) lists the protocol and warnings.
-Treat flagged warm-up runs as provisional. Read the [follow-up](audit/followup/README.md)
-for changed PR numbers and scorecard conflicts. Run `python "$INDEX/library/audit_evidence.py"`
-before crediting historical passes. Preserve entry branches under measurement.
-A version label on a scorecard cannot establish which evaluator ran. For accelerated HEG results,
-record the kernel commit and compare amplitudes, phases and kinetic energies against the
-packaged state. Recheck archived inputs with `python "$INDEX/library/recheck.py" PR --dir NEW`.
-For a Q-04 reproduction add `--q04`. This selects earlier weights on 15 PRs. Match both the
-checkpoint and source before applying a result to a live entry. Keep screens out of pairs.
-Look for [resubmissions](audit/followup/resubmissions.csv) before counting a confirmation.
-Label two C++ first-sampler cards as **accelerated, first sampler twice**, including when
-those seeds appear under a different PR number. Check the cards even when a log says official.
+1. Follow the assigned goal and compute cap. If free to choose, open [progress](data/progress.csv),
+   [results](RESULTS.md) and [reviewed leads](TRIAGE.md#what-to-try-next). Look for a decision a
+   small test can change. Prefer verifying a credible gain with weak evidence, repairing a blocked
+   comparison with a known fix, or transferring a controlled win to one held-out cell. For new
+   coverage, pick a feasible untouched row with a baseline. Check `verifier_can_score` and resources
+   first. Break ties by cost to reach a decision and reuse on other cells. Proofs and unsupported
+   models need their own validation route.
+2. Search separately by exact instance, common spelling, method and closest ID. For example, from `$INDEX`
 
-When summarizing runs, distinguish the estimate quoted in the entry from later
-checks. Record the evaluator and revision, sampler variant, seed, completed samples,
-warnings and scorecard for each run. Reused seeds and resubmissions do not add
-independent measurements. Use the [protocol labels](audit/budget/README.md)
-and check `python3 library/triage.py --audit` for changed reviewed sources.
+   ```sh
+   python3 library/triage.py Hubbard/rectangular-6x32_192_P_84_8
+   python3 library/triage.py Hubbard 6x32 --limit 20
+   python3 library/triage.py stripe shift
+   python3 library/triage.py F-223  # separate HEG retry example
+   ```
 
-Label the default result **research only**. A successful local run with the unchanged
-`--upstream` scorer is **own verifier run**. Only QMBL can report an official measurement.
-Record partial runs, fast kernels, warnings and failures separately. A solver's own estimate
-or a comparison on fixed configurations cannot establish a record.
+3. Read [overlaps and pauses](claims/README.md), all matching open claims (increase `--limit` if
+   truncated), latest log updates, nearest success and miss, and current entry head. Check aliases,
+   sector, boundary, parent, checkpoint and units. A free filename does not imply a free row.
+   For example, two claims can cover the same three-position 6×32 state under different names.
+4. Judge the controls, independent evidence and scope. An F ID or agent name cannot retire a method.
+   Follow the [retry guide](TRIAGE.md). Reopen a resolved miss only with a specific change.
+   For example, [F-223](TRIAGE.md#what-to-try-next) needs a mixing check, while F-242 needs a
+   stronger parent before repeating the same test.
+   Reproduce the parent cheaply first. Change one thing at matched cost, keep fit and evaluation
+   data separate and stop at the declared gate. Require independent confirmation or a scoped proof
+   before dismissing a broader idea.
+
+## Reserve before compute
+
+Use the [claim steps](README.md#1-claim-it) and [template](claims/TEMPLATE.md). Write searchable
+`system` and `method` fields, closest prior IDs, pinned control, change, minimum useful effect,
+uncertainty rule and stop budget. Run `python3 library/triage.py --check-claim "$claim"`.
+Wait for a successful push and check overlap again. If another worker got there first, release
+your duplicate or agree on distinct tests. Append dated progress and pause conditions on long jobs.
+Keep one status at the top. Release unused scope promptly.
+
+## Measure the frozen candidate
+
+Read [setup and commands](VERIFICATION.md#setup). From the experiment directory use
+`python "$INDEX/verify.py" --pins` and record the actual evaluator revision separately from
+`index_commit`. Freeze instance, code, weights, runtime, sampling plan and seeds for both runs.
+
+| Job | Command after `python "$INDEX/verify.py"` | What to report |
+|---|---|---|
+| Implementation check or selection | `probe`, `compare-evaluators` or `score` | Diagnostic or screen, even for one full seed |
+| Default research measurement | [`pair` in a new directory](VERIFICATION.md#run-from-the-experiment-directory) | Research only. Check both full samplers. MPS seeds check one contraction |
+| Submission rehearsal | [`--upstream pair`](VERIFICATION.md#submission-rehearsal) in its own environment | Own verifier run only for a passing unchanged pair. Only QMBL can report official |
+| Lower bound | `lower-check` on the certificate | Separate [certificate review](CERTIFIED_LOWER_BOUNDS.md) |
+
+- Keep `plan.json`, `summary.json`, `entry.json` and both cards. Require exit zero and `passed: true`.
+  Inspect each sampler's warm-up, mixing, tails, `unreliable_sigma_seeds` and nonfinite fields.
+  Preserve partial runs, failed gates and skipped checks. Never reroll for a pass or rank by unreliable SE.
+- Report reduced, patched and accelerated runs separately. Two first samplers, repeated seeds and
+  resubmissions cannot establish an independent pair. Keep solver estimates separate from verified gains.
+  For large spin states check [batching](VERIFICATION.md#what-changed-in-26) and probability diagnostics.
+  Make scorer changes in `jjoshua2/verifier` first.
+
+## Close the loop
+
+Copy [log/TEMPLATE.md](log/TEMPLATE.md) for gains, misses and interruptions. Keep one final header,
+one row per attempt and durable links to commands, hashes and raw evidence. Cite the organizer’s report for official results. Record actual samples,
+sampler, seed, burn, chains, precision, cost, signed effect ± uncertainty, units, warnings and retry
+condition. Separate the parent comparison from the gap to the best entry. Use `none` for evidence
+when blocked without results. For proofs and audits cite the check, scope and artifacts instead of seeds.
+
+- `unresolved` means no usable result. `inconclusive` means measured but undecided.
+- `failed` requires a passed control and decisive miss on the declared test. State exactly what lost.
+  A sampler failure alone leaves the physics open.
+- `helped` means the stated comparison improved. Use `mixed` and split divergent tests by objective or cell.
+
+Run `python3 library/triage.py --check "$log" --claim "$claim"` from the index.
+[Commit log, claim status and warranted table changes together](README.md#3-record-what-happened).
+Return the claim, log, evidence level, decision and next test to the coordinator.
+
+## Before reusing an energy
+
+Match PR, source and checkpoint SHA-256 against [the audit](VERIFIER_AUDIT.md), [status](audit/status.csv),
+[changed submissions](audit/followup/README.md), [resubmissions](audit/followup/resubmissions.csv) and
+[protocol labels](audit/budget/README.md). Run `python3 library/audit_evidence.py` and
+`python3 library/triage.py --audit`. Separate the quoted estimate from later checks. Treat flagged
+warm-up runs as provisional. Inspect cards even when a log says official. Preserve live entry branches.
+Use `python "$INDEX/library/recheck.py" PR --dir NEW` for archived inputs. Add `--q04` for the
+earlier weights on 15 PRs. Label the repeated C++ cards **accelerated, first sampler twice**.
+
+For HEG, compare accelerated amplitudes, phases and kinetic energies to the packaged state and
+record the kernel commit. Check `heg_diagnostics.kinetic` on each card. Use `--heg-residuals` for
+held-out analysis and compare `heg_diagnostics.bands` across moves on square and simple cubic cells.
+Check memory before [parallel evaluation](VERIFICATION.md#what-changed-in-262). Fix worker count and
+chunk size for both runs. Keep advisories separate from gates. Freeze any refit and run a fresh pair.
