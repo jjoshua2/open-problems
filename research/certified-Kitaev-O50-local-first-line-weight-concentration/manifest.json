@@ -1,0 +1,11 @@
+{
+  "path": "research/certified-Kitaev-O50-local-first-line-weight-concentration/",
+  "files": {
+    "prelock.json": "1649e791c0720910007a1e2523a191ee4db357f8",
+    "README.md": "99160e388ae472b14e1d4976968d370b7edb5ead",
+    "verify.js": "c6f75124c854aff90f9e3e1ff3683ff4177cc2c8",
+    "rows.json": "3b729213e7c67fe722372eb241d7a13c43da85e0"
+  },
+  "priorPeer": "4f468634a53065f6d61a0553ad03c4921ec6b2a6",
+  "status": "primary width PASS, exact finite local line concentration; no bulk or all-frequency"
+}

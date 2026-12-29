@@ -1,0 +1,9 @@
+{
+  "actual": "Kitaev/honeycomb-5x5_50_O_K-1",
+  "activeRegistry": "44a04beabed812fb030b3e042d48f391b494b87f",
+  "priorArchive": "40b9352bbc556ecd2a3e7a28fd6edce22fd41a39",
+  "priorSelectionAuthor": "cb66fa6f27e2c915a93607a3dbbd31a0e4668cb4",
+  "priorEigenPeer": "2e82505e44cfe92c73e0d5abb4654d4e670685b2",
+  "method": "fixed six integer power steps from all-ones on each positive inverse Gram of signed B; exact N/H/H² residual and inherited λ2 lower bound for second inverse eigenvalue. Convert trace-distance error to diagonal weights for all 20 dangling, corner (degree1) four and edge16. Exact S=σ/2; sum all-site single-component singular mode benchmark norm .5, uniform equal amplitudes baseline .2 total/.04 corner/.16 edge. Ratios directed only. No retuning.",
+  "gate": "width≤.001 for sum of all 20 weights, report corner/edge ratio and comparison with uniform geometry control. No bulk or all-frequency, no coherent superposition intensity or actual experimental detection claim."
+}

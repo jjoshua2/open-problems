@@ -1,0 +1,11 @@
+{
+  "author": "700116ecc107aaabd3e4db89dd613cbaae0e4c90",
+  "path": "research/certified-Kitaev-O50-local-first-line-weight-concentration/independent/",
+  "files": {
+    "README.md": "379409feaf7a338414761881df082a48ba1bcab3",
+    "alternate.js": "c07a76739d00483367700a20fcbb58be13285d6b",
+    "peer-rows.json": "e81a3cf80f588abe3da78aed92af7da1bdf07b52",
+    "source-receipt.json": "3facd5dffc429a5659f388dce7b881b8dc124728"
+  },
+  "status": "independent FULL PASS finite first-line weights"
+}
