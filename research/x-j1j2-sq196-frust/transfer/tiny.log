@@ -1,0 +1,4 @@
+out/tiny-0.05.npz E,SE (np.float64(-0.22702041345576174), np.float64(0.0005562582936620777)) varN 0.24482824556495816 alpha [np.float64(3.05), np.float64(3.083)] accepted 0.09639835357666016 cpu 6.05
+out/tiny-1.npz E,SE (np.float64(-0.22700861740035239), np.float64(0.00047505557725929294)) varN 0.2426396614852805 alpha [np.float64(3.21), np.float64(3.08)] accepted 0.15468740463256836 cpu 7.59
+direct fraction 0.05 residual in chain SE -1.0412419192684668
+direct fraction 1 residual in chain SE -1.1943937195007952

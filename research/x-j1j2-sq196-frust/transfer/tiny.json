@@ -1,0 +1,11 @@
+{
+  "configurations": 12870,
+  "exact_energy_per_site": -0.22644121400246003,
+  "native_energy_per_site": -0.22644121400246206,
+  "max_normalized_amp_error": 9.193356915949364e-13,
+  "max_normalized_Hpsi_error": 2.3712671697059227e-11,
+  "sign_disagreements": 0,
+  "max_absolute_local_error": 9.711311577120796e-08,
+  "stressed_config_error": 2.3268539872667304e-13,
+  "shifts": 1220
+}
