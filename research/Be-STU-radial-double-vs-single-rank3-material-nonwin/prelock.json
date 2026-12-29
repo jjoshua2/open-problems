@@ -1,0 +1,22 @@
+{
+  "actual": "Atom/Be_q0_s0_none_stu",
+  "source": "a7c5b919c43dc70e67a0d977cd825f6ff11e1832",
+  "table": "fca7b61d3b5876fd7e3b7f95aee7c6765ed2a157",
+  "ledger": "473f8c5d7df9084172ad5de72228d5e629309897",
+  "priorU": "-.993984351154",
+  "priorAuthor": "be6c429b8816a640f65bb5064385fc3f30db00a0",
+  "priorProfiles": "d2e7960b0304dbfac44b7050deec02456ae19717",
+  "nominalVMC": "-1.01095 no sigma",
+  "material": "0.004241412212 Ha (25% prior endpoint deficit, upward)",
+  "matched": "0.001 Ha candidate double vs matched single",
+  "stretch": "U<=-1.01095 nominal point, no uncertainty",
+  "method": "Frozen separate s,p 6201-node profiles actual CPP-free Stuttgart local -2/r, l0 +13.325e^-2.653r², l1 -1.574e^-3.12r². Fixed t_i=floor(r_i s_i) on same original nodes, zero endpoints, no radial refit. Basis A=s1s2, B=p1p2 P1(cosγ), D=t1t2 vs C=s1t2+t1s2 respectively same rank3. Real symmetric scalar singlet; all radial reduced profiles /1e12 exact uniform scaling. Exact 35-digit full mixed kernels with cumulative polynomial primitive of r^l, convex reciprocal chord upper/tangent lower, analytic first-cell triangle 2 h F1 G1/(5(l+3)), positive densities; exact first-cell nuclear and centrifugal cross, signed kinetic. Both complete G,H interval matrices, normalized Cholesky midpoint (lower triangular), fixed 100 shifted power steps from whitened A with max-row-sum shift+1; coefficients round at 1e12, full interval Rayleigh. Compare full true enclosures both arms and prior endpoint (not true old state difference); no posthoc exact eigenpencil or sweep.",
+  "caps": {
+    "nodes": 6201,
+    "mixedKernels": 12,
+    "onebodyForms": 4,
+    "proposalSteps": 100,
+    "rank": 3
+  },
+  "stop": "If exact interval or resource fails, unscored or scoped nonwin, no cap refit. No new lower/state/record."
+}

@@ -1,0 +1,15 @@
+{
+  "actual": "Atom/Be_q0_s0_none_stu",
+  "path": "research/Be-STU-radial-double-vs-single-rank3-material-nonwin/",
+  "status": "strict endpoint gain, material/matched/stretch NONWIN peer pending",
+  "files": {
+    "prelock.json": "28412e1f4836a2959afab29d337465ff7bfcb26e",
+    "prior-profiles.json": "d2e7960b0304dbfac44b7050deec02456ae19717",
+    "README.md": "cc80490e11bd24b550baa0d74176e349d8dcf403",
+    "verify.js": "8c92c13ee8682dd4f2ae059742f3e4e95dfc9750",
+    "rows.json": "d6777bb75268956ba7c63ea39551a780855b4a6d",
+    "result.json": "15426554c98522f8c94161854c383bffafa51453",
+    "source.json": "4ccd7fd664b2205f62dbb599122f68aa80110a8f",
+    "prior-map.json": "be6c429b8816a640f65bb5064385fc3f30db00a0"
+  }
+}

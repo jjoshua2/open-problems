@@ -1,0 +1,13 @@
+{
+  "author": "b23e6997fa665eb7495d3ed82497fc2f543d7508",
+  "path": "research/Be-STU-radial-double-vs-single-rank3-material-nonwin/independent/",
+  "status": "FULL PASS scientific replay; storage erratum repaired; all gates NONWIN",
+  "files": {
+    "README.md": "32c569721d10f7f996270c1e2acbb0987d7a32cf",
+    "alternate.js": "0a6c2f768474bed5d55513d92ceac65978f60f8b",
+    "reconstruct.js": "fa37c0c64a8774c98431a66c99df761c9f5c9b0a",
+    "peer-rows.json": "05beec7bb10c6a11d13325c443f544e256f47b43",
+    "reconstructed-author-H.json": "35afb37645bf73cfd60c5b9f2af2026dbcf5700f",
+    "source.json": "a7c687778282166ce66af08007d2dc4dd45c0841"
+  }
+}

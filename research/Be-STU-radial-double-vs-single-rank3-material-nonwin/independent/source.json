@@ -1,0 +1,55 @@
+{
+  "src": [
+    {
+      "ref": "main",
+      "sha": "a7c5b919c43dc70e67a0d977cd825f6ff11e1832",
+      "actual": "Atom/Be_q0_s0_none_stu",
+      "params": {
+        "element": "Be",
+        "Z": 4,
+        "charge": 0,
+        "N_up": 1,
+        "N_dn": 1,
+        "basis": "none",
+        "variant": "Stuttgart ECP (semi-empirical for Li, Be, Na, Mg; ab initio otherwise), core-polarization term omitted, from PySCF",
+        "core_electrons": 2
+      },
+      "rows": [
+        [
+          "VMC",
+          -1.01095,
+          null,
+          "variational"
+        ]
+      ]
+    },
+    {
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "a7c5b919c43dc70e67a0d977cd825f6ff11e1832",
+      "actual": "Atom/Be_q0_s0_none_stu",
+      "params": {
+        "element": "Be",
+        "Z": 4,
+        "charge": 0,
+        "N_up": 1,
+        "N_dn": 1,
+        "basis": "none",
+        "variant": "Stuttgart ECP (semi-empirical for Li, Be, Na, Mg; ab initio otherwise), core-polarization term omitted, from PySCF",
+        "core_electrons": 2
+      },
+      "rows": [
+        [
+          "VMC",
+          -1.01095,
+          null,
+          "variational"
+        ]
+      ]
+    }
+  ],
+  "table": {
+    "repo": "pyscf/pyscf",
+    "sha": "fca7b61d3b5876fd7e3b7f95aee7c6765ed2a157",
+    "text": "Be nelec 2\nBe ul\n2      1.000000000            0.000000000      \nBe S\n2      2.653000000           13.325000000      \nBe P\n2      3.120000000           -1.574000000      \nB nelec 2"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "actual": "Atom/Be_q0_s0_none_bfd",
+  "source": "299a70949f871934eeba39807163141a1d59bf76",
+  "table": "606657eb3e5aa186e2431bdcedb6f04866d1739e",
+  "physicalLedgers": [
+    "9e629d16c1bc262f2d64bacedff3ce5b1563408d",
+    "812335ec82584cf7bb50e659162aaa73900b2e84"
+  ],
+  "priorAuthor": "a94adc28ca902d21377427526a72ed981ec9232e",
+  "priorGroundU": "-.992441008115",
+  "priorGroundPole": "-.986795",
+  "priorTripletU": "-.837300983318",
+  "priorIonFloor": "-.665890",
+  "donorAuthor": "eee21e755fc98979c77a3248e478a42573493a61",
+  "donorS": "5e1ab40e12dbc1096f7c04fea606b5fe225282eb",
+  "donorP": "1c2d79181697222023c3140142ffa56e90618e9f",
+  "oldQ": "fd052073a88a0728294ba5cc2f08f793fda1fe55",
+  "method": "Literal BFD bare potential and k=h+f6 full-domain radial form, exact mesh6200 cells R40. Donor q_s,q_p unchanged, positive compact hats endpoints zero, normalized orthogonal l0/l1, physical sym/antisym sp ± and one up/one down spin singlet/triplet. Same old q plus trunc(r q) control, no fitting. Bare onebody mixed exact analytic first-cell and positive cubic cumulative radial J0(s²,p²), K1(sp,sp)/3 with secant/tangent reciprocal, full BFD local plus s projector, no altered Hamiltonian. Fixed auxiliary counts (l0,0,-564422), (l0,1,-299496), (l1,0,-422373), (l1,1,-320000), (l2,0,-274605) all microHa, both old constant centrifugal and new right-tangent affine, one run each no scan. Higher l by angular monotone. If counts pass, all outside exact ss and sp allocation floors min(a+min(s2,p2,d),2c); ss codim1 L0 even, sp only odd L1. If p2 count fails, only use L>=2 min(a+d,2c) and L1even2c separately (L0odd empty); union scoped. No chosen first spin or exact multiplicity unless separately proved, no new odd singlet lower test.",
+  "gates": {
+    "newTripletGain": ".005 Ha vs prior U",
+    "strictOrbital": "U_T <= competitor floor−.0001 Ha",
+    "boundTriplet": ".03 Ha below ion lower",
+    "boundSinglet": ".03 Ha below ion lower (strict discrete separate)",
+    "matched": "constant vs affine counts, old q donor control; no standalone numerical gate besides transfer gain",
+    "firstSpin": "not claimed"
+  },
+  "caps": {
+    "cells": 6200,
+    "thresholds": 10,
+    "profiles": 4,
+    "oneBody": 4,
+    "radialKernels": 4
+  },
+  "stop": "No threshold/cap adaptation. If fixed p2 fails retain union/source-only floors, if trial higher than floor no actual orbit. No actual first-spin, phase or new ground energy."
+}

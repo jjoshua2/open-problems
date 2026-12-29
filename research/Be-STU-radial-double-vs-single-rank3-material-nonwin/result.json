@@ -1,0 +1,28 @@
+{
+  "old": [
+    "-994042518692",
+    "-994039623317"
+  ],
+  "double": [
+    "-994156277399",
+    "-994153196687"
+  ],
+  "single": [
+    "-994082884464",
+    "-994080048281"
+  ],
+  "registeredUpper": "-993984351154",
+  "endpointGainDouble": "168845533",
+  "endpointGainSingle": "95697127",
+  "trueImprovementDoubleLower": "110677995",
+  "trueImprovementSingleLower": "37529589",
+  "matched": [
+    "70312223",
+    "76229118"
+  ],
+  "material": "NONWIN both",
+  "matchedGate": "NONWIN",
+  "stretch": "NONWIN",
+  "nominalRemaining": "16796803313",
+  "scale": "1000000000000"
+}

@@ -1,0 +1,18 @@
+{
+  "actual": "Atom/Be_q0_s0_none_bfd",
+  "path": "research/certified-Be-BFD-first-excitation-odd-P-orbital/",
+  "status": "candidate first/lowest triplet odd P PASS, first spin unresolved, peer pending",
+  "files": {
+    "prelock.json": "581d2d35bcf3e46552ce97cf98f9d86db522e20f",
+    "donor-s.json": "5e1ab40e12dbc1096f7c04fea606b5fe225282eb",
+    "donor-p.json": "1c2d79181697222023c3140142ffa56e90618e9f",
+    "old-q.json": "fd052073a88a0728294ba5cc2f08f793fda1fe55",
+    "bfd_pp.dat": "606657eb3e5aa186e2431bdcedb6f04866d1739e",
+    "README.md": "d6d7da7a018f8a3b93871f44bfbd4e0161279307",
+    "verify.js": "c7573921b0ae108c30b65e4f9ef1dea012731c32",
+    "rows.json": "464d458b520fb7d694c6110303df4cdaf9fe0134",
+    "source.json": "7c6d983767bb0fdf49cbb13c9ff8822106fcfce1",
+    "prior-bfd-manifest.json": "a94adc28ca902d21377427526a72ed981ec9232e",
+    "prior-donor-manifest.json": "eee21e755fc98979c77a3248e478a42573493a61"
+  }
+}

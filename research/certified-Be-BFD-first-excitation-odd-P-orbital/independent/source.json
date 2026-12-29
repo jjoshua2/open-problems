@@ -1,0 +1,53 @@
+{
+  "src": [
+    {
+      "ref": "main",
+      "sha": "299a70949f871934eeba39807163141a1d59bf76",
+      "actual": "Atom/Be_q0_s0_none_bfd",
+      "params": {
+        "element": "Be",
+        "Z": 4,
+        "charge": 0,
+        "N_up": 1,
+        "N_dn": 1,
+        "basis": "none",
+        "variant": "BFD ECP (Burkatzki, Filippi and Dolg), from PySCF",
+        "core_electrons": 2
+      },
+      "rows": [
+        [
+          "VMC",
+          -1.00969,
+          null,
+          "variational"
+        ]
+      ]
+    },
+    {
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "299a70949f871934eeba39807163141a1d59bf76",
+      "actual": "Atom/Be_q0_s0_none_bfd",
+      "params": {
+        "element": "Be",
+        "Z": 4,
+        "charge": 0,
+        "N_up": 1,
+        "N_dn": 1,
+        "basis": "none",
+        "variant": "BFD ECP (Burkatzki, Filippi and Dolg), from PySCF",
+        "core_electrons": 2
+      },
+      "rows": [
+        [
+          "VMC",
+          -1.00969,
+          null,
+          "variational"
+        ]
+      ]
+    }
+  ],
+  "table": "Be nelec 2\nBe ul\n1        4.586860010      2.000000000\n2        2.104019640     -8.125991460\n3        2.293717780      9.173720030\nBe s\n2        2.717239880     14.904998100\nB  nelec 2\nB  ul\n1        5.404239640      3.000000000\n2        4.489744550    -11.866406330\n3        5.716784580     16.212718920\nB  s\n2        3.437816340     15.497376200\nC  nelec 2\nC  ul\n1        8.359738210      4.0000000",
+  "tableSha": "606657eb3e5aa186e2431bdcedb6f04866d1739e",
+  "byteMatch": true
+}

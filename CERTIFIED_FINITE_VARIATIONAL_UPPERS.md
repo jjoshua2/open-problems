@@ -2519,3 +2519,8 @@ Actual `Molecule/H4-gb0bf6c_q0_s0_none`, previous audited rank36 U−2.096289247
 | Instance | Physical total upper | Method |
 |---|---:|---|
 | H4 rectangle x1.8 × 2.4 | −2.139559340519 Ha | Inward-polarized rank1116 continuum |
+
+
+## Be Stuttgart radial double correlation versus matched relaxation (December 29 UTC)
+
+Actual `Atom/Be_q0_s0_none_stu`, old registered U−.993984351154 Ha; same old trial recomputed with tighter quadrature U−.994039623317. Fixed radial product t_i=floor(r_i s_i), equal rank3, 6201-node hats, ten mixed kernels and four one-body forms, 100 fixed steps. Double U−.994153196687, single U−.994080048281; true double trial gain≥.000110677995 Ha relative to independently enclosed old lower trial endpoint, registered endpoint gain .000168845533; matched advantage≥.000070312223. Both .004241412212 material and .001 matched gates NONWIN; nominal−1.01095 no σ, miss .016796803313. All signed contractions and six proposal ticks independently reproduced. Author scalar H numerator overwrote its matrix; original unchanged, separately reconstructed original Hmatrix and alternate full matrices with explicit Hnum verified, no scientific failure. [Independent FULL PASS, all gates NONWIN](research/Be-STU-radial-double-vs-single-rank3-material-nonwin/independent/README.md).

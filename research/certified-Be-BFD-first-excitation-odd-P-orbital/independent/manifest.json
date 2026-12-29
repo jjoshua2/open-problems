@@ -1,0 +1,13 @@
+{
+  "author": "b6f2df7737ca5a1f949f8311be2fe5b51862068c",
+  "path": "research/certified-Be-BFD-first-excitation-odd-P-orbital/independent/",
+  "status": "FULL PASS; first spin unresolved",
+  "files": {
+    "README.md": "315664839c97ba6e3d1ff53b13f6c60c41104016",
+    "alternate.js": "9f03fe5ffa5b9474d11a36bc901e4e6c86ddeedb",
+    "rows.json": "69c5ef226d283634639d0a2358be1582a3b8b82b",
+    "matrices.js": "91f7a00a8c86983d2c7d7411e1ef648c0d397976",
+    "matrices.json": "eec8e871dc5111ed564858796c8a1248660b4182",
+    "source.json": "6abeafa72e1ed3baeaeb86c9e8772c4970a09d66"
+  }
+}
