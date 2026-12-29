@@ -1394,3 +1394,17 @@ Actual P4 spinful fixed2+2 w4,g2; P6 spinless N3 and AP8 spinless N4 w1,g3/2, P1
 | Holstein/chain_12_P_e4_w1_g1 | .000534352021 |
 
 All four fixed material >=.0001 and matched sharp improvement gates PASS; historical P4 floor gain≥.000606220958. Quantitative lower bounds on distance of every true fixed-particle ground density from the full closed separable class, not actual distances or comparison of true entanglement, negativity/entropy, spatial ordering, thermodynamic phase or physical energy endpoints. [Independent FULL PASS](research/certified-Holstein-many-electron-tapered-entanglement-distance/independent/README.md).
+
+
+### Retrospective algebra-only tightening of the same four M64 witnesses (December 29 UTC)
+
+Same frozen physical and class energy anchors and same linear filter F, no new wavefunction or optimization. Independent exact proof checks the tighter fixed-sector hopping norm K=4 (P4 spinful/P6 spinless), upper bounds 5.226252 (AP8) and 7.464102 (P12). The exact positive-root guard `ωC−K−U>2g√(DC)` with `ω²C>g²D` yields outward full ground mean-number caps C=4.276/16.563/21.947/24.908. For the unchanged filter, n f(n)²≤64 on every shell, so the bounded W spectral range is at most K+64ω+2g√(64D)−L, not the prior support-only 128 bound. Independent exact rational arithmetic and directed square roots certify the following stronger floors:
+
+| Case (same order and partition as above) | Revised distance lower | Gain over prior displayed floor |
+|---|---:|---:|
+| P4 spinful | .001365374686 | .000650056802 |
+| P6 spinless | .003502790308 | .001678609499 |
+| AP8 spinless | .003538553727 | .001794067802 |
+| P12 spinful | .000917283880 | .000382931859 |
+
+Mixed-ground and trace-closed separable witness argument unchanged. The earlier fixed matched sharp nonwins refer to the original bounds only; no new sharp-filter evaluation. This is an independently reproduced retrospective analytical tightening of the same certificate (roughly 1.7–2.0× larger guaranteed floors), not four fresh experiments, not actual distance/rank/phase or energy change, and does not narrow the AP8 energy-gap interval. [Independent exact replay](research/certified-Holstein-many-electron-tapered-entanglement-distance/retrospective-tightening/README.md).

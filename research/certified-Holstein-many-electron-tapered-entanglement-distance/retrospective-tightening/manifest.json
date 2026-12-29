@@ -1,0 +1,13 @@
+{
+  "path": "research/certified-Holstein-many-electron-tapered-entanglement-distance/retrospective-tightening/",
+  "author": "2b565b02a8e9bcbeceeb51e378c24163e19f2081",
+  "priorPeer": "576bfb629158ba493ddef41f6c547db7a19e1f1a",
+  "inputRows": "b1e99e72620a84f93abdf540d3312a20db2a9085",
+  "source": "030e0bd363678bddf2f5fca0b2821f5ed13ea1f6",
+  "files": {
+    "README.md": "d81ffbff839f9413d480689bfb75f41827e74c94",
+    "alternate.js": "79defa27e181e5e7e953bab414c5cf6605d42ce9",
+    "rows.json": "c43eb0344fb3e5fdab5a2193a9bcc3bb30955b31"
+  },
+  "decision": "Retrospective exact PASS same fixed four M64 witness stronger norm/number guards; no new experiment or state/energy."
+}
