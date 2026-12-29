@@ -1,0 +1,4 @@
+"""Best single multiple of a carried response, on samples of the determinant (rfeats.py): ronenum.py state features out. psi = psi0 (1 + s (c.f - mean)); solves the 2x2 problem, says the held-out gain and resets c0"""
+import sys, numpy as np, cbf, rfit
+st, d = cbf.load(sys.argv[1]); F, B, e, ch = rfit.load(sys.argv[2]); L = st.geo.L; c = np.array(d["coef"]); g, h = (F.astype(float) @ c)[:, None], (B.astype(float) @ c)[:, None]; a = float(d["c0"]) + g[:, 0]; print("carried factor: mean, spread, least", a.mean(), a.std(), a.min()); E, s, w = rfit.cv(g, h, e, ch, [0.0]); mu, (k,) = rfit.solve(g, h, e, [0.0]); print(f"n {len(e)} E0 {e.mean() / L:.5f} multiple {k[0]:.3f} gain {E[0] / L:.5f} +- {s[0] / L:.5f} ess {w[0]:.2f}; carried constant over its own scale {float(d['c0']):.3f}, now {(1 - k[0] * mu[0]) / k[0]:.3f}")
+st.save(sys.argv[3], coef=k[0] * c, c0=1 - k[0] * mu[0], tau=d["tau"], diag=d["diag"], x=np.load(sys.argv[2] + "_chain.npz")["x"])

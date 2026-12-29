@@ -33,3 +33,9 @@ States in `states/` (energies per site at U = 8, 1/8 holes, our own sampling, ra
 | `w16x32.npz` | 16x32, orbitals fitted roughly, untrained | -0.749601 ± 0.000475 (320 samples; listed -0.7507) |
 
 `h_par.pkl` holds the fitted one-body parameters behind `w16x32.npz`.
+
+## Response on wider cells at U = 8 (X-hubbard-14x16-joint)
+
+- `rwiden.py wide0 small0 small1 out`: gives a wider cell (`widen.py`) what training with the response did on a narrow one.
+- `ronenum.py state features out`: fits one multiple of a carried response and **resets its constant**. Always run it after `rwiden.py`, `rgrow.py` or `rcarry.py`: they assume that the bracket has mean one, which is no longer true after joint training.
+- `states/u8_6x16_response.npz` (6x16, -0.75950 ± 0.00017) and `states/u8_14x16.npz` (14x16, -0.75835 ± 0.00006, level with the listed -0.758299 ± 0.000043).
