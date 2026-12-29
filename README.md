@@ -22,6 +22,8 @@ Use [AGENTS.md](AGENTS.md) as the shared instructions. Put this **one prompt** i
 
 **December 29 update.** [Research-stable 2.8.0](VERIFICATION.md#what-changed-in-28) adds [harmonic quantum dots](audit/qdot/README.md). Check the 80 research inputs and prior bounds before dispatch. Use `verify.py pair` for new jobs. Keep active pairs pinned.
 
+[113-electron floating crystal at rs 75](audit/heg113/README.md) · Frozen weights, a strong screen and a failed early kinetic check. [Training PR 62](https://github.com/jjoshua2/open-problems/pull/62) fixes a float Laplacian error on the tested build. [184-electron timings](audit/trained-gas/README.md#selected-electron-proposals) include the draft changes through verifier PR 20.
+
 [Trained 114 and 184 gas trials, timing calculator and worker prompts](audit/trained-gas/README.md) · The periodic controls cost more than they saved. A four-hour pair remains unproven.
 
 [184-electron cache, timings and accuracy](audit/incremental/README.md) · [Where variance reduction paid off](audit/variance/README.md) · [Current worker prompts and 113-electron audit](audit/swarm/continuum-followup.md)

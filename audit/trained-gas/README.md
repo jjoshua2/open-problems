@@ -2,17 +2,120 @@
 
 **December 29, 2026.** Use the [pinned verifier](../../VERIFICATION.md) for scores. The
 [experiments](https://github.com/jjoshua2/verifier/pull/15) are merged in the verifier fork.
-[Claude's CPU kernels](https://github.com/jjoshua2/verifier/pull/14) and the changes
-for [faster proposals and tighter checks](https://github.com/jjoshua2/verifier/pull/16)
-and [parallel packaged checks](https://github.com/jjoshua2/verifier/pull/17) are review
-work. They are outside the bundled runtime. This study produces **no verified pair**.
+[Claude's CPU kernels](https://github.com/jjoshua2/verifier/pull/14) now include
+[faster proposals and tighter checks](https://github.com/jjoshua2/verifier/pull/16),
+[parallel packaged checks](https://github.com/jjoshua2/verifier/pull/17) and
+[selected proposals](https://github.com/jjoshua2/verifier/pull/20). They are outside
+the bundled runtime. This study produces **no verified pair**.
+
+## Selected electron proposals
+
+The [merged draft tree](https://github.com/jjoshua2/verifier/tree/ac5f9dfc01a4da53007a0ee26512ba9f17aebae1)
+matches the tested files. [Verifier PR 21](https://github.com/jjoshua2/verifier/pull/21)
+reconciles that draft with research-stable 2.9.1. The timings here use the earlier
+`ac5f9dfc` tree. Keep each active pair frozen on its starting revision.
+
+The opt-in kernel now generates the three selected
+coordinates of a single electron using the original flattened JAX indices. The first
+use of each new window shape compares against the dense draw. A changed bit stops
+the run. Six focused draw tests passed, including a deliberate fault. Twelve more
+kernel safety and labeling tests passed on the combined #16 and #17 tree.
+
+On the [trained 184-electron benchmark](proposals.json), **89,856** single-electron
+proposals agreed byte for byte. Final positions, acceptance counts, signs and log
+amplitudes matched, as did the energy components after the long windows. Median
+draw time fell from 54.85 to 9.56 ms per 50 steps and 226.14 to 30.44 ms per 184.
+At the earlier burn length this saves about **12 minutes of draw time** per pair.
+The all-electron sampler still draws every displacement.
+
+With prior four-worker replay timings, this run projected 5.17 h for dense and
+5.32 h for selected draws, including the same 1.71 h closing allowance. Kernel
+time varied enough to swamp the draw improvement. This comparison does not
+establish an end-to-end gain. Do not subtract these estimates from older runs
+on a differently loaded host to claim a speedup.
+
+[Eight-worker timings](workers62.json) on 16 archived positions reduced projected
+replay from 0.854 to 0.416 hours per score. The worst absolute differences
+against stored kinetic terms were 2.34e−15 Ha for reverse AD and 7.15e−7 Ha for
+finite differences. Peak process RSS was 837,208 KiB. The earlier four-worker
+trial used eight rows on the same machine under different load, so these
+estimates are planning inputs. No gate was scored.
+
+| Projected hours with eight replay workers | All electrons | Single electron | Sequential total |
+|---|---:|---:|---:|
+| Dense draws, archived starts | 1.41 | 2.89 | 4.30 |
+| Selected draws, archived starts | 1.41 | 3.03 | 4.44 |
+| Selected, first 16 uniform windows for warm-up | 1.38 | 2.12 | 3.50 |
+
+The [uniform run](adaptive62.json) reproduced the original seed 301004 steps
+and acceptance fractions in every tuning window in both samplers. It took
+7.27 ms per single-electron move on average after the first window. Substituting
+this short timing into a long budget is a sensitivity test. Machine load changed
+during these probes. The window estimates are not confidence limits.
+
+### Longer timing check
+
+[Longer run](sustained.json), same seed, same 128 chains. All first 16 step
+sizes and acceptance fractions were reproduced for both samplers. We timed
+128 tuning windows for individual moves and 32 for all electrons, then eight
+184-step windows per sampler with all 128 local energies each. These timings
+cover only a fraction of the required warm-up. No energies from these short
+chains are used as score evidence.
+
+| Sampler | Later warm-up ms/move | 184 moves plus energies, s | Hours using earlier burn counts |
+|---|---:|---:|---:|
+| All electrons | 19.05 | 4.08 | 1.08 |
+| One electron | 7.33 | 1.79 | 2.06 |
+
+The sequential subtotal is **3.14 h** with earlier counts. Substituting
+the last observed step in each burn formula gives 13,050 and
+677,150 moves and **3.14 h**. The calculation counts the observed
+windows once. For the rest it uses mean tuning cost after window 16 and mean
+sampling cost after the first 184-step window. It includes the eight-worker
+packaged replays with one cold singleton per method per score. It still omits
+kernel build, initial log amplitude and energy comparisons, other gates, extra
+burn and persistence. The longer and shorter probes ran under different CPU
+load. A full timed pair on this host is the remaining test.
+
+
+At the selected, archived-start costs the individual burn moves, measured across 128
+chains, need to average less than **9.74 ms**, or **7.08 ms** leaving 30 minutes
+for remaining work. The direct measurement was 12.10 ms. Time this first on
+the target host. Report the complete pair before saying it fits.
+
+For the [closing probe](closing_probe.py), set `V` to the tested draft checkout,
+`A` to this directory and `d` to the extracted archive described in the
+[verifier benchmark instructions](https://github.com/jjoshua2/verifier/blob/321b7824b84cfdfebc151a70cb23f193d0a0f9c5/experiments/heg_replay/README.md).
+
+```sh
+export PYTHONPATH="$V:$V/experiments/heg_replay" OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+export JAX_ENABLE_X64=true JAX_PLATFORMS=cpu OMP_WAIT_POLICY=passive
+OMP_NUM_THREADS=1 python "$A/closing_probe.py" "$d" 8 > workers62.json
+OMP_NUM_THREADS=8 python "$V/experiments/heg_replay/proposal_bench.py" "$d" > proposals.json
+OMP_NUM_THREADS=8 python "$V/experiments/heg_replay/adaptive_bench.py" "$d" > adaptive62.json
+OMP_NUM_THREADS=8 python "$A/sustained.py" "$d" > sustained.json
+```
+
+Run `python audit/trained-gas/proposal_budget.py` from the index. For new inputs,
+use the [probe](https://github.com/jjoshua2/verifier/blob/321b7824b84cfdfebc151a70cb23f193d0a0f9c5/experiments/heg_replay/proposal_bench.py)
+on the same archive as the earlier trials. Eight OpenMP threads, one BLAS thread,
+JAX 0.8.3 x64 CPU, three alternating repetitions, seeds 4101–4103. The short estimate
+sums median measured windows, the same 13,350 and 677,150 burn counts and 512
+production windows per sampler, 128 chains, 184 steps each, 65,536 energies and
+both packaged checks on 256 rows per score. It omits compilation, initial comparisons,
+other gates, logging and any additional burn. CPU hours divided by 3.5 give a
+necessary average CPU throughput at those costs with 30 minutes reserved. It is
+an ideal scaling calculation. Use measured wall time for a launch decision.
 
 ## Can 184 electrons fit?
 
+### Earlier timing baseline
+
 For `HEG3D/fcc_184_P_161_23_80` the answer depends on which calculation needs to fit.
 The launcher cap is per score. Budget for the entire pair and for checks after sampling.
-**A four-hour pair has not been demonstrated.** Even the best combined projection here
-needs about six hours sequentially before startup and other gates.
+**A four-hour pair has not been demonstrated.** The earlier estimates below
+used up to four replay workers. See [the new probes](#selected-electron-proposals)
+for eight workers and variability across starts.
 
 | Conditional cost in hours | All-electron moves | Single-electron moves | Sequential sum |
 |---|---:|---:|---:|
@@ -31,7 +134,7 @@ two start and eight first-block energy checks, repeat checks, continuity, compre
 other gates, persistence, or extra burn. The remaining two minutes in the last single-electron
 scenario are inadequate for planning. The first windows have not reached equilibrium.
 
-**Next performance target.** With four replay workers the local energies and closing
+**Previous performance target.** With four replay workers the local energies and closing
 kinetic calculations together cost an estimated 1.93 hours. Even if the local
 energies were free, the moves alone project to 4.17–4.49 hours. At today's energy
 and replay costs, the moves must become another 2.02–2.17× faster for a sequential
@@ -170,9 +273,9 @@ holdouts and keep the paired-shift and timing requirements.
 
 ## Handoff to active workers
 
-- **Claude, fcc.** Review [#16](https://github.com/jjoshua2/verifier/pull/16) and
-  [#17](https://github.com/jjoshua2/verifier/pull/17) against your draft. Test
-  `--heg-kernel --heg-workers 4 --chunk-size 1` only on the combined candidate in a
+- **Claude, fcc.** Keep ongoing jobs on their original SHA. For a new diagnostic
+  freeze the reviewed draft tip, record its SHA and run the timing checks first. Test
+  `--heg-kernel --heg-workers 8 --chunk-size 1` on a host with enough CPU and RAM in a
   new directory. Confirm AVX-512 and memory first. Time both samplers through all
   checks on the target machine. Publish actual burn, all 256 comparisons, spared
   rows, repeat, tails, R-hat, RSS and step counts. Keep accelerated evidence separate.
@@ -196,15 +299,10 @@ All 98 source log blobs behind the [32 budget summaries](../budget/README.md)
 still match the latest recorded review. The [agent instructions](../../AGENTS.md)
 apply before a new study. Refresh, check reservations and compare the latest logs first.
 
-1. **113 polarized electrons, rs 75.** Follow the [E-428 floating crystal](../../log/2026-12-25-X-floating-crystal-2d-Claude.md)
-   before spending more on the [F-169 scaled fluid](../../log/2026-12-24-X-refit-113p75-muse.md).
-   The crystal's own sampler reported −13492.50 ± 0.11 µHa/e, 48.50 below the
-   [quoted #182 estimate](../../log/2026-12-26-X-refit-113p75-verifier-muse.md).
-   Those estimates lack a matched verification. The last pair function grew too large
-   at contact and random starts mixed poorly. Test the owner's proposed extrapolation
-   `u2[0] = 2*u2[1] - u2[2]` on a **new copy**, save both hashes, compare ordinary,
-   crowded and near-contact amplitudes, then require agreement across independent
-   starts. Check kernel support for that exact form before any long pair.
+1. **113 polarized electrons, rs 75.** The [new transfer](../heg113/README.md) repairs
+   the last contact on a frozen 69→113 transfer. Prioritize kinetic consistency
+   and the full independent pair over further tuning of the scaled fluid. Keep
+   [E-428](../../log/2026-12-25-X-floating-crystal-2d-Claude.md) separate.
 2. **74-electron square, rs 50.** The [F-161 transfer](../../log/2026-12-24-X-refit-74b50-muse.md)
    [omitted the self energy](../../log/2026-12-24-X-refit-74b20-rounds-muse.md),
    accounting for about 2,559 of the apparent 2,599 µHa/e gap.

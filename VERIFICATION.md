@@ -7,8 +7,13 @@ branch needs to be kept up to date.
 
 **Trained gas update, December 29.** See the [block timing and cost model](audit/trained-gas/README.md).
 The [trained-state experiments](https://github.com/jjoshua2/verifier/pull/15) changed no scoring files.
-The [accelerated draft](https://github.com/jjoshua2/verifier/pull/14), [fcc changes](https://github.com/jjoshua2/verifier/pull/16)
-and [parallel kinetic replay](https://github.com/jjoshua2/verifier/pull/17) are outside this pin.
+The [accelerated draft](https://github.com/jjoshua2/verifier/pull/14) incorporates
+[fcc moves](https://github.com/jjoshua2/verifier/pull/16),
+[parallel kinetic checks](https://github.com/jjoshua2/verifier/pull/17) and
+[selected proposals](https://github.com/jjoshua2/verifier/pull/20) on its own branch.
+The [2.9.1 conflict resolution](https://github.com/jjoshua2/verifier/pull/21) also targets
+the draft. These changes remain outside the pin. The [113-electron rounds crystal](audit/heg113/README.md)
+requires its own evaluator. Use double energy checks before trusting float training.
 Do not pass draft flags to the bundled verifier. Report total pair time through the final checks.
 
 **Offline experiments, December 29.** The [signed fcc cache and Ewald checks](audit/incremental/README.md)
