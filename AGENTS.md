@@ -127,3 +127,12 @@ record the kernel commit. Check `heg_diagnostics.kinetic` on each card. Use `--h
 held-out analysis and compare `heg_diagnostics.bands` across moves on square and simple cubic cells.
 Check memory before [parallel evaluation](VERIFICATION.md#what-changed-in-262). Fix worker count and
 chunk size for both runs. Keep advisories separate from gates. Freeze any refit and run a fresh pair.
+
+For new accelerated HEG work read the [114-electron replay](audit/heg-reference/README.md).
+Use identical rows for reference and candidate, including crowded inputs, relative phase,
+`kinetic`, and when available `t_grad` and `eloc`. Check signed bias and worst differences.
+[`--heg-fd-screen`](VERIFICATION.md#compare-fp32-or-accelerated-outputs) is a separate diagnostic.
+Never promote a failed screen to a physics loss or replace the ordinary replay with a screen.
+Record actual step and block timings, closing-check cost and peak RSS separately from projections.
+If a score stops early, log `failed_stage`, `n_samples` and `partial_energy_rows`. Preserve the
+original pair. A partial window contributes no energy estimate.

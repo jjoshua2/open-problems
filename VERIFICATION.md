@@ -72,6 +72,10 @@ original revision. Compare the evaluator in each card with the intended pin.
   full-state correction. Pin the guide and report this separately. Keep `score --early-abort
   --abort-report pilot.json` and custom starts as screens, even if they finish. See the
   [spin modes and limits](verifier/SPIN_DIAGNOSTICS.md).
+- 2.7.2 checks the HEG sampling clock between batches. Under the default budget, compression
+  now keeps 32 positions per chain directly. Timeout and nonfinite stops report no estimate.
+  Preserve `failed_stage` and `partial_energy_rows`. A running batch can exceed the cap.
+  Budget separately for compilation and closing gates. See [the timed replay](audit/heg-reference/README.md).
 - Hubbard and HEG use the same stable pin. Spin flags do not add block resume or HEG speedups.
   Existing [HEG worker settings](#what-changed-in-262) still apply. Use separate experimental
   branches for new protocols until tested and pinned. QDot2D and molecular lower-bound
@@ -370,6 +374,21 @@ JAX_PLATFORMS=cpu python "$INDEX/verify.py" compare-evaluators \
   --configs candidate.npz --out replay.json
 ```
 
+For HEG include `kinetic` and, where available, `eloc` (including Ewald) and `t_grad`
+(half the squared norm of the complex log gradient). Use hartree for the full cell. Inspect
+signed mean errors (candidate minus reference), RMS, worst rows and phases. Keep the default
+reverse-mode check. For a second, derivative-independent diagnostic use the following command.
+
+```bash
+JAX_PLATFORMS=cpu python "$INDEX/verify.py" compare-evaluators \
+  --instance-file "$INSTANCE" --state jax:state.py:build --params params.npz \
+  --configs candidate.npz --chunk-size 4 --heg-fd-screen --out finite-differences.json
+```
+
+The screen uses a fourth-order difference of the wavefunction and can disagree even for
+a correct implementation. Check the same rows without `--heg-fd-screen`. Keep both reports
+and the original tolerances. The additional comparison has no role in the production score.
+
 Inspect the reported dtypes, errors and tolerances. A pass only covers the configurations
 and observables supplied. For the [fast HEG kernels](library/code/heg-fast-verifier-kernels.md),
 use [the fixed revision and replay procedure](VERIFIER_AUDIT.md). Check fresh configurations
@@ -417,7 +436,7 @@ it automatically for Impurity data, `ed-gate`, `lower-bind` and `lower-check`. U
 The first fetch of each pin requires GitHub access. Clean detached checkouts are cached under
 `~/.cache/qmbl-verifier` or `QMBL_VERIFIER_CACHE`. Keep results elsewhere.
 
-This snapshot pairs [research-stable 2.7.1](https://github.com/jjoshua2/verifier/commit/26ecd95d430f5f2b24f21cb1c4c84410a74cd510)
+This snapshot pairs [research-stable 2.7.2](https://github.com/jjoshua2/verifier/commit/ada6888ea87cd5bcda24b7ca9c01c42775845916)
 with [QMBL v1.14.3](https://github.com/quantum-many-body-leaderboard/verifier/commit/83528b6fd8fe40032b6ff8f5d33c30b8a3db42be).
 For maintainers, test changes in [the fork](https://github.com/jjoshua2/verifier/tree/research-stable),
 then from the index worktree run the commands below. Review the diff and commit the entire
