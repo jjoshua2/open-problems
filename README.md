@@ -24,7 +24,7 @@ Use [AGENTS.md](AGENTS.md) as the shared instructions. Put this **one prompt** i
 
 **December 29 update.** [Research-stable 2.8.0](VERIFICATION.md#what-changed-in-28) adds [harmonic quantum dots](audit/qdot/README.md). Check the 80 research inputs and prior bounds before dispatch. Use `verify.py pair` for new jobs. Keep active pairs pinned.
 
-[Which gas ideas need a new test?](audit/heg113/PRECISION.md) · The 3D rounds bug can change acceptance even in double. Check the sampler against JAX before reusing measurements. Prioritize E-436 and E-437. The audit traces all 178 gas failures and replays 18 checkpoints.
+[Which gas ideas need a new test?](audit/heg113/PRECISION.md) · The 3D rounds bug can change acceptance even in double. Check the sampler against JAX before reusing measurements. For E-436, a [fourth BCC 64 round](audit/bcc64/README.md) beat #431 by 0.1135 ± 0.0294 µHa/e on fresh chains. Reweighted evidence only. The absolute energy has tail warnings. Next in the queue is the 136-electron FCC test in E-437. The audit traces all 178 gas failures and replays 18 checkpoints.
 
 [113-electron floating crystal at rs 75](audit/heg113/README.md) · [Two own measurements](audit/heg113/MEASUREMENT.md) average −13,491.927 µHa/e. Both pass kinetic consistency and warn on tails and modes. [QMBL #656](https://github.com/quantum-many-body-leaderboard/open-problems/pull/656) passed validation and is queued for two independent measurements. [Training PR 62](https://github.com/jjoshua2/open-problems/pull/62) fixes a float Laplacian error on the tested build. [184-electron timings](audit/trained-gas/README.md#selected-electron-proposals) include the draft changes through verifier PR 20.
 

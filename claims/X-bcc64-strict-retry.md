@@ -2,7 +2,7 @@
 item: X-bcc64-strict-retry
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-29T20:44Z
 branch: bcc64-strict-retry
 index_commit: 895c7b4f912fc3949f4db0e4b8ae5c89a46623d6
@@ -27,3 +27,8 @@ Confirm on seed 8064202 with 32 ordered and 32 uniform chains, same warm-up,
 Require the original gate on the fresh raw comparison alone. Show each
 start, the kinetic check, tails and modes. A sign or normalization issue,
 failed diagnostic or disagreement leaves this a screen. No retraining.
+
+[Completed comparison](../log/2026-12-29-X-bcc64-strict-retry-Codex.md)
+and [frozen weights and replay](../audit/bcc64/README.md). The fourth
+round cleared the paired research gate. Keep the linear order step parked
+and the entry branches unchanged. A full absolute check is still open.

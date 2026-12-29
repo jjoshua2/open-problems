@@ -10,14 +10,19 @@ the bundled runtime. This study produces **no verified pair**.
 
 ## Production status at 3f0ce291
 
-[Claude's new log](../../log/2026-12-29-X-heg-fast-kernel-option-CLAUDE.md)
+[Claude's log](../../log/2026-12-29-X-heg-fast-kernel-option-CLAUDE.md)
 reports two full **26-electron 2D** accelerated pairs. All four runs warn on
-R-hat, three on tails, one on modes. These are not the 184-electron pair.
-[Draft #14](https://github.com/jjoshua2/verifier/pull/14) reports one full
-**184-electron** pair in progress at rs 80 on `000addfe`, the pre-integration
-revision. No completed 3D cards or end-to-end time on the joined build were
-available at this check. Preserve its revision and count the closing checks.
-The four-hour goal remains open.
+R-hat, three on tails, one on modes.
+
+**184 electrons in 3D, rs 80.** On December 29 at 22:42 UTC the latest
+[report on draft #14](https://github.com/jjoshua2/verifier/pull/14) still
+described the full pair on `000addfe` (seeds 4101 and 4102) as in progress.
+No completion cards or end-to-end time were posted. Keep that pair on its
+original revision. The joined changes at `3f0ce291` still need a separate
+full 3D test. The earlier 1.6 hours used 32 closing samples. To establish
+the four-hour target, log both cards, actual sampler and kinetic method,
+all 256 closing checks per run, warnings and total elapsed time including
+startup and closing checks. Keep the evidence label accelerated.
 
 On `3f0ce291` the draft automatically chooses supported kernels on CPU.
 We ran 33 targeted planning, fallback and labeling tests and checked the
