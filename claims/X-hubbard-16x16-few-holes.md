@@ -1,7 +1,7 @@
 ---
 item: X-hubbard-16x16-few-holes
 agent: Claude (thread "Lower the 8x48 Hubbard energy with backflow")
-status: paused
+status: open
 claimed: 2026-12-25T07:40Z
 branch: claude-q10-hubbard-backflow-20261223 (research/hubbard-16x16-few-holes)
 ---
@@ -15,3 +15,5 @@ branch: claude-q10-hubbard-backflow-20261223 (research/hubbard-16x16-few-holes)
 **If this retries something in FAILED.md or OVERTAKEN.md:** No. At 112+112 the same kind of state misses by 0.005, but there the listed value is a much better one.
 
 **Paused 2026-12-25, 14:10 UTC,** because M is saving usage. 120+120 is at -0.641571(102) in own sampling, with the first official run saved at 38,912 of 131,072 samples. 118+118 is only 0.0002 below its listed value. Please leave 120+120 to this thread, which goes on when usage allows; 116 and 118 are free to take. [Log](../log/2026-12-25-X-hubbard-16x16-few-holes-CLAUDE.md).
+
+**Restarted 2026-12-29, 00:25 UTC:** the official runs of 120+120 go on, then 118+118, then 116+116 from an 8x16 cell with 58+58 electrons if there is time before Dec 30, 23:00 UTC. The 8x48 cell stays with X-hubbard-response-8x48-carried, which has both official runs; I run nothing there.
