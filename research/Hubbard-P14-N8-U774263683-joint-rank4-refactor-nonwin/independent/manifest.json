@@ -1,0 +1,11 @@
+{
+  "path": "research/Hubbard-P14-N8-U774263683-joint-rank4-refactor-nonwin/independent/",
+  "author": "7c0ee26c672d140529e11a26775fdfef328dd64c",
+  "files": {
+    "README.md": "0230e6fb2afdee07bb5e4999643e9398a905f28b",
+    "alternate.js": "4975611d02a8f8eeb8029d96747c153028ff31d5",
+    "peer-rows.json": "4a66d9d2208735ca1c0c27c5ea5524fc37d47ba4",
+    "source.json": "2425d7269178b6b1a63c5b5ca7342a21cf4b6470"
+  },
+  "status": "FULL PASS storage/replay, joint primary and matched NONWIN, ordinary material PASS"
+}

@@ -1,0 +1,10 @@
+{
+  "actual": "Hubbard/chain_14_P_4_7.74263683",
+  "source": "9e28c4ebfcc36cd36adf0bf6561d73b2823588b1",
+  "priorAuthor": "461ce1a1484228904513a1377b00479530d90e08",
+  "priorRows": "dbf21f84febb4cd4f0f7f04b2f31d2b085d898a4",
+  "priorBestRaw": "-9.950193446239",
+  "nominal": "-10.226603905235324 ED no sigma",
+  "method": "Literal selected A, B=HsA, C=Hs²A, D=60/(1+d)*(B+p A) unchanged from previous frozen baseline and controls. Joint rank4 [A,B,C,D], raw rank4 [A,B,C,E=Hs³ A]. Hs=1e8 H at exact U numerator774263683. Verify archived G,K raw and pre rank3 exact; missing G(C,D),K(C,D) reconstructed from complete full support actions, store all Gram/H rank4 cells. One additional action after raw rank3 per arm (joint HD was already computed in earlier matched preconditioner, vector not retained; replay, raw HsE fresh). Full exact CAR, previous cap1,002,001 states/20M source links/action, no tuning or posthoc direction. Exact adjacent 1e−12 finite eigenmin brackets. Same rank/action count but source link and support counts separate; no wall claim.",
+  "gates": "Primary joint gain≥.01 over prior raw rank3 lower endpoint as conservative finite minimum comparison. Matched joint advantage≥.001 over same rank raw; if loses preserve nonwin. Both compare nominal descriptively, previous .02 stretch retained as contextual only. No new physical lower, spin/phase or record."
+}

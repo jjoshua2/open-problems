@@ -2483,3 +2483,12 @@ Actual `Hubbard/chain_14_P_4_7.74263683` with literal U=7.74263683, Hs=10⁸H. F
 | Instance | Physical total upper | Method |
 |---|---:|---|
 | P14 Hubbard N8 U7.74263683 | −9.950193446239 | Exact raw rank3 full H residual |
+
+
+## Near-U8 P14 joint rank4 component storage refactor and nonwin (December 29 UTC)
+
+Actual P14 N8 U7.74263683 with frozen A and fixed preconditioned D, compare joint rank4 [A,HA,H²A,D] vs ordinary [A,HA,H²A,H³A]. Exact prior raw rank3 U−9.950193446239. Joint U−9.953913537054 improves only .003720090814<.01 (primary NONWIN). Ordinary U−10.025287258404, gain .075093812164 (material PASS), ordinary better by ≥.071373721349 (joint matched NONWIN). Remaining nominal ED deficit .201316646831324. Two named omitted cross cells G_CD,K_CD, G_CD=prior K_BD already recoverable; K_CD independently missing. Both reconstructed and full component-resolved G/K matrices retained; exact independent full signed CAR and every prior matrix, seven actions and permutation minors byte-identical. Equal extra H-action accounting after shared raw rank3, HD replay previously done separately versus fresh H⁴A, source links 2.05M vs 6.56M, no runtime claim. No tuning, physical lower, spin/phase or record. [Independent FULL PASS](research/Hubbard-P14-N8-U774263683-joint-rank4-refactor-nonwin/independent/README.md).
+
+| Instance | Physical total upper | Method |
+|---|---:|---|
+| P14 Hubbard N8 U7.74263683 | −10.025287258404 | Exact ordinary rank4 Krylov, joint method nonwin |
