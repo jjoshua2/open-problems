@@ -2420,3 +2420,12 @@ Actual Hubbard/chain_14_P_4_1 P14 fixed4+4 t=U=1 unshifted. Prior strongest pure
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Hubbard/chain_14_P_4_1 | −12.757075488461 t | −12.757075488461 | Exact pure S1 full Fourier quadratic Krylov rank3 upper |
+
+
+## Held-out N18 HEG component-resolved joint rank133 refit (December 29 UTC)
+
+Actual planar N18 rs=.1, same shell128 support 43251 masks, 1648 new orbits, one existing old/new action traversal 590479 candidates/588260 nonzero links (233409 old destinations, 354851 new); reused audited old-old CAR. Saved all 133 component-resolved matrices (131 old C64 plus two high-shell MP2 directions), independent exact replay. Frozen prior control [722.416629108910,722.416629132848] Ha; joint certified ray [722.416628897775,722.416628921712] Ha, true gain ≥.187198 µHa total, endpoint improvement .211136 µHa total. **Material .001 Ha NONWIN**, but the tightened endpoint is mathematically valid. Reverse-order independent 72-digit interval LDL positive at 722.416628132848, proving this entire fixed subspace cannot improve the old U by even 1µHa. Not a physical lower or exclusion of all individual determinant reweightings; no leaderboard claim. [Independent FULL PASS](research/certified-HEG2D-N18-shell128-component-resolved-joint-rank133/independent/README.md).
+
+| Instance | Physical total upper | Method |
+|---|---:|---|
+| HEG2D N18 square rs=.1, equal spin | 722.416628921712 Ha | Exact same-support component-resolved joint rank133 ray, material nonwin |

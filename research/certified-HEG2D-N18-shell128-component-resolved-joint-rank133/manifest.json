@@ -1,0 +1,12 @@
+{
+  "path": "research/certified-HEG2D-N18-shell128-component-resolved-joint-rank133/",
+  "files": {
+    "prelock.json": "857afb3e3b815a52b2da091e842dd8f5e799d93a",
+    "README.md": "e433d9be3c8f943c850ec11d7b47dc371b590077",
+    "verify.js": "396085d6e1bb07247e36e32accbb7543fc004513",
+    "psd.js": "6b7b104c0a6217a558ebe10e32b2298832bd01c4",
+    "matrix-rays.json": "fc859d93b43cb85c8a0d0e7b3c67fa1553b88e17",
+    "source-receipt.json": "45d3c112a49df9dd1621fbb661b02898882dbb68"
+  },
+  "status": "author workflow PASS and tiny true improvement, primary material NONWIN, exact same-span gain <1µHa"
+}

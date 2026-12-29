@@ -1,0 +1,205 @@
+{
+  "priorC64": {
+    "title": "N18 fixed coherent high-shell transfer",
+    "prior": "ab070cdb124283a4cb53b0143aae75084807e354",
+    "methodDonor": "14aae5ebef6920b872d946316f50e412b6e03f15",
+    "files": {
+      "README.md": "df91f8677a8d64912d2524f2e5ccf72b146e1345",
+      "missing.js": "c8dde78126a18a60a49869cfbd1bf9b0e3f86e18",
+      "missing.json": "14078b913f65b46d9087d955e60a55e4bc20e10a",
+      "weights.js": "d3b2feded43491de207eee15afc409480d843c18",
+      "weights.json": "cdf141fb1a835fa72fdaf2f0e8d0f64b2388cc75",
+      "rows.js": "3e0323a4c608e1e4a0ba9aff3bf8f0bbc155d5bc",
+      "compress.js": "cb48b6ad3b902f3bf52864d1fe8ce8719a30bcf6",
+      "compressed.json": "7fde56f627abe47a27747449adcfeee7cb183077",
+      "proposal.js": "ab867bf935fc9d7ba97760a816f6daf01bea1b37",
+      "q.json": "3d416f48d201fc3dd69b8acaaa8691395b141da9",
+      "controls.js": "3cef26f145e6c527cec721d99c7e3f5a6252722e",
+      "controls.json": "51747c213d94bbe00911f61c050661d55f0cbdf5",
+      "source.json": "2375814d80cb1f412032a8fed0641f95a0f3df02",
+      "full-0.json": "2bb98c21127f32d7469e0fc7503c9119aca5e665",
+      "full-200.json": "c6ddcfb67f7e35bd227c84ec7960bb4d58dfd37e",
+      "full-400.json": "b7a4bdc2d5d19034af782173f723a9cd4c3de083",
+      "full-600.json": "28e2814baa16f831db2e1548203ec601c431556e",
+      "full-800.json": "0db4b61711f6995330b0179f4f78b6be3d9fb946",
+      "full-1000.json": "9613018eb7cf670ab45224ba8b751321cde7a091",
+      "full-1200.json": "4ec5c263edcf3435d76b8393e4553106bac17ed6",
+      "full-1400.json": "8074c9f107d50d76333603c1534c3d260fc629b9"
+    }
+  },
+  "priorBase": {
+    "title": "Planar N18 exact fixed rank4 projected CID transfer",
+    "files": {
+      "basis.txt": "07fc6d8b1f01941489207fd06d627d81fb97c62b",
+      "coeff05.txt": "299d3234aabed9960074a58ebff915e3d090bc62",
+      "coeff01.txt": "e3ee62b80c7bc043ff95712edd9f9108ded924ca",
+      "archive-decode.js": "cbcc2494b0402fc7953beaded1253f200e4b425e",
+      "archive-receipt.json": "477c0482c996805d877cb21f599dd1cf28537792",
+      "oldDirs.json": "5e46cbd30240e6213b69e86a634a443906b51d12",
+      "oldExact.json": "374ef6bba41f02f917270f824d535a822f013ba2",
+      "project.js": "96ba14d3dda15e59a044cafc7cdc3cee8190a6bc",
+      "projected.json": "8e4bb600ddb5c0082f80e4450e953242d9eb404c",
+      "product.js": "e2887c71af0a16fe0a1fb65d8c0d82215c1a5d35",
+      "product.json": "a58de94ca7832859b1115a4b74e12ece1ac383a7",
+      "fullRows.js": "e6d86ba6e487f6119e6b2aa190149bad9ad1faf0",
+      "full-meta.json": "9479e859acf96d34492be03c6b8466c58e96a8d5",
+      "full-0.json": "b44f731e28ae6fe0d321541b1f34f075eee0de60",
+      "full-250.json": "2a5fe0dba4efe15989d53d4ebc7c4b2609c998cf",
+      "full-500.json": "4d035a4ef69dff31b0ebc723fd46888eacde1594",
+      "full-750.json": "4c09c54d785a58a6d6aa8627582072d329a38cd7",
+      "full-1000.json": "228b7aa15f2688711dbf1897814a8fdc5c23b337",
+      "compressed.js": "bdc13841ddb95a94835b053e8c9fa91bcca6a3de",
+      "compressed.json": "4390510544a025edbc0c68ba2e5db79d8cb0419a",
+      "proposal.js": "73449c3b3645e2855424e2b0abe09d976145566c",
+      "q.json": "516fff18b2cdb6fdaca6cf7db6b4ffe6c208252a",
+      "controls.js": "02a87b0d030c4a656f3a184034141729bb3bfd0a",
+      "rows.json": "c762903e1463f4019fd1de34363a2177a89abd44",
+      "source.json": "7b26d212dc2a44a9bf1f5cc58266cb1d72f1e5ea",
+      "replay.js": "c0433279debc3ec8878c42dc298d484e2a572340",
+      "README.md": "1cd194f33153600f74174c29d3d0485354d318c4"
+    },
+    "priorArchiveParts": [
+      "9c8f58b7baee69431be6998e23d5679e3851513a",
+      "35849dc54e1a88cef2c72fd99bac6d6b222cefb9",
+      "49203cc3f00d04962ccfe2794d3df5e1179e4c61",
+      "8d5a4835a1520a2c47aef48624de2db8cbebd156"
+    ],
+    "supersedes": "382b1f98766844ada8420bceb096b138c0771a9a",
+    "correction": "Display typo only .40.138745888907 -> 40.138745888907, all arithmetic unchanged"
+  },
+  "prior128": {
+    "lock": "8eb75fdc0c6a1d5383b443adfe45971afb668c92",
+    "checker": "af5b02573a93ed4fdd4efc73f59c565171d7ef5a",
+    "source": "4b39da53270ce715f261b8d1a44277358f962dd5",
+    "note": "bab2e6ffd4712bab90a81442ed81760ec9984b99",
+    "parts": [
+      {
+        "k": "support",
+        "start": 0,
+        "sha": "811f4e2c43dec94463cc61133c425ee1f214b3cf"
+      },
+      {
+        "k": "support",
+        "start": 35000,
+        "sha": "3cf2c90d004f2e4d94d71d0903d412588424d280"
+      },
+      {
+        "k": "support",
+        "start": 70000,
+        "sha": "69c99b02a769f53e213df5bdc2974b9094c0a7e6"
+      },
+      {
+        "k": "support",
+        "start": 105000,
+        "sha": "8e47c8c5325992f3f401735982689209d9b4c5ae"
+      },
+      {
+        "k": "support",
+        "start": 140000,
+        "sha": "b0dced7128c4625a12ad108b7846942493410f4a"
+      },
+      {
+        "k": "support",
+        "start": 175000,
+        "sha": "c658e3634ac90e02953e08d4a8e943ca7b6ae460"
+      },
+      {
+        "k": "support",
+        "start": 210000,
+        "sha": "5aa882160c626d0ff4d11a739f5b06d7c4b46588"
+      },
+      {
+        "k": "support",
+        "start": 245000,
+        "sha": "a1fd2b83e9e87a0ae5a1d5fc77490bcb9fbca4a2"
+      },
+      {
+        "k": "support",
+        "start": 280000,
+        "sha": "09dcd3eef15e457de07b1778df0aac5337f31b1d"
+      },
+      {
+        "k": "support",
+        "start": 315000,
+        "sha": "63639eab4609e0eec9088afa3afae75b2b7b7b01"
+      },
+      {
+        "k": "support",
+        "start": 350000,
+        "sha": "439da9c5662919a5d30c57f09518b219a54f18b5"
+      },
+      {
+        "k": "support",
+        "start": 385000,
+        "sha": "f502fd8a60b9650c6e0dc0a9c60a50d3fba15e54"
+      },
+      {
+        "k": "support",
+        "start": 420000,
+        "sha": "223f3c6181b132748b2a58a5625c334565000005"
+      },
+      {
+        "k": "support",
+        "start": 455000,
+        "sha": "cb5b6163d530cf29179487f9f2d025b1b0e3a272"
+      },
+      {
+        "k": "support",
+        "start": 490000,
+        "sha": "131e851483df9dca8ba607cb965251e5ea1178fa"
+      },
+      {
+        "k": "support",
+        "start": 525000,
+        "sha": "cc558200da357e2462f0e9d64904dc074cea93e9"
+      },
+      {
+        "k": "matrices",
+        "start": 0,
+        "sha": "c439bc3ef1c6a9e08f7da1a8fe6196f051c0698f"
+      },
+      {
+        "k": "matrices",
+        "start": 35000,
+        "sha": "db3f7f94cf02dfbb4a41afdd71828551ea94f33a"
+      },
+      {
+        "k": "matrices",
+        "start": 70000,
+        "sha": "f1108908dc6c7de164161580a5d42a3a2545089a"
+      },
+      {
+        "k": "matrices",
+        "start": 105000,
+        "sha": "353b104ac69f1a8fa6bc8afb0d35816f0503b166"
+      },
+      {
+        "k": "rays",
+        "start": 0,
+        "sha": "6619f169a1f6c6ab600cfe3db4e22a8cd3ef2c91"
+      },
+      {
+        "k": "rays",
+        "start": 35000,
+        "sha": "ab79beb73ead8c327bf34e20a5c9d21bdc843c33"
+      }
+    ],
+    "prior": "48679a71190ae0a490c49bcc699d9d71eada9dfb",
+    "donor": "e8d75619ff614c75935bac54f0b85d60057dff55"
+  },
+  "prior128Peer": {
+    "content": "# Independent full PASS actual planar N18 rs=.1 fixed high-shell extension, heldout transfer\nAuthor36b2ba82805730c99668cb2c2a05a345d872aaae, checkeraf5b02573a93ed4fdd4efc73f59c565171d7ef5a, prelock8eb75fdc0c6a1d5383b443adfe45971afb668c92. Fresh official same instance data/HEG2D/square_18_P_9_9_0.1.json main14da376388d98ba8bceaa7e626abf7ac3f53271b, pin60f8b8d9eff649c826490a4e141d0aed9723ab55: neutral square periodic Gamma 9+9, literal rs.1, total Ha. Official projected ph-AFQMC722.52±.36, FN-DMC722.34±.18; added live HF nominal not stronger. Active upper ledger9d96ce57fc7b60897f05b4764265de5117a51976, correct prior strongest722.474310045542. Prior author48679a71190ae0a490c49bcc699d9d71eada9dfb and its prior ab070cdb124283a4cb53b0143aae75084807e354, already independently qualified as actual exact C64. Read old projected/product/weights/q and all8 frozen row chunks. Independent recontraction of all1502 old orbit rows (same earlier qualified old–old matrix, no new old–old CAR replay), exactly N/K/V94 and same old interval. Old groups887 projected+26 previous+100 product+489 weighted, original q[1] fixed all coefficients by literal group mapping. Independently verified all20139 old det populations9+9, zero momentum, ranks0/2/3/4, relative orbit sign by sequential bit insertion parity and exact orbit membership, sorted remap preserves signs. Genuinely heldout fixed N26 donor shell64→128, same 405 spatial modes, exact complete new compatible HF doubles with max virtual norm²65..128 and all pair/spin conservation. All 1648 accepted orbits/23112 dets, 14 null stabilizers, no exact exchange-zero orbits, same opposite1147/same501. Total43251 dets. Two matched signed species directions same supports and weights except ΔK denominator removed in bare rule, no refit old q. Weight integer truncation only proposal; exact trial energy evaluated.\nSame independent donor method alternate18 literal sequential ascending annihilation and descending insertion in sorted array, bitmask index of tagged HF hole/outside features instead of comma-key tuples. For source rank2 and target rank r, removal count r+2−|F∩F'|; valid nonzero offdiag exactly2, rank1 impossible by conserved momentum/species, all rank r subsets queried and dedup, HF explicitly included. Exact 590479 candidate checks,588260 nonzero signed CAR actions 233409 old/354851 new,571 cancellation,1648 diagonal. Whole new–old/new–new support contracted; full directed new/new reciprocity and weighted Hermiticity; old/new transposed, reflexive diagonal same spin exchange. All matrices/counts/support/weights byte identical. Exact Rayleigh in stated finite support, no need omitted complement estimate; no full spectrum claim. Ewald physical T coefficient2π/(18rs²), L=rs√(18π), 1/L Coulomb, 9ξ/L inherited exact ξ bracket[-3.900264921,-3.900264919]. Independent45-digit atan1/2+atan1/3 and Newton integer root, full exact moments and final/anchor interval byte match, proposals numerical only, no lowest Ritz or rate proof.\nMP2 q[100000000,-574271195139583,-585786180589881], exact interval[722.416629108910,722.416629132848], U40.134257174048/e. Old interval[722.474310021604,722.474310045542], strict gain .057680888756 total >.013431004554 gate. Bare q[100000000,-3505925355791,-3627452251496] exact[722.419772372275,722.419772396212], improvement vs matched bare≥.003143239427 total >.001. Both pass and literal weighting advantage transfers from N26; no law universal. Published projected FN-DMC central722.34 remains stronger, both old/new within printed 1σ upper722.52, central deficit closure42.95%, no true-ground MC confidence claim. Parent-verified pending #296 head3f8987f636dae165246e8258967900986b15701d central40.13027±.00035 with entrant tail warnings2.68/2.75, no independent PR verification here; nominal deficit closure44.56% (rounded author44.54% approximate) and remaining .003987174048/e (~11.39 quoted SE), not proof of statistical superiority or accepted record. No new actual lower, spin/momentum/spectrum, phase/TDL. Hosted only detached immutable proof, no registry/ref writes.",
+    "encoding": "utf-8",
+    "sha": "15c525d193dcb35943ece3a5b2223d0b5cd6b127",
+    "display_url": "https://github.com/jjoshua2/open-problems/blob/research-index/research/certified-HEG2D-N18-high-shell-two-direction-heldout/independent/README.md",
+    "display_title": "README.md"
+  },
+  "exactFrozenMatch": {
+    "norm": true,
+    "ray": [
+      "722416629108910",
+      "722416629132848"
+    ],
+    "keys": 178
+  }
+}

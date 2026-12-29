@@ -1,0 +1,9 @@
+{
+  "actual": "HEG2D/square_18_P_9_9_0.1",
+  "source": "14da376388d98ba8bceaa7e626abf7ac3f53271b",
+  "currentArchive": "25c890c6434ec55a6fc952b189a748d515fcc442",
+  "currentU": "722.416629132848",
+  "old": "48679a71190ae0a490c49bcc699d9d71eada9dfb",
+  "oldComponents": 131,
+  "method": "reuse exact 131D old compressed matrix at rs=.1, preserve each raw component identity/amp, replay existing shell128 candidates once, add two MP2 directions separately against all131 old components; no new support/old-old CAR. Full joint133D same support 43251 dets, cap1M candidate checks. Frozen hierarchical comparator expand old q[1] by shell128 outer q0, same new q1,q2; exact reproduce. One joint numerical proposal, integer frozen q and exact directed Rayleigh. Material strict endpoint gain≥.001 Ha, no posthoc component selection; optional finite-span lower if feasible. No actual E0, record, runtime inference. Store complete component blocks and metadata, all exact rowwise contractions."
+}

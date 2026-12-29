@@ -1,0 +1,11 @@
+{
+  "path": "research/certified-HEG2D-N18-shell128-component-resolved-joint-rank133/independent/",
+  "author": "330ad254a86e63582479c3968495f34b5de2050e",
+  "files": {
+    "README.md": "ad0663bdd3c674edb4cba289e8c8759e2e4171db",
+    "alternate.js": "b2391da3b6356ca8a98e0bc98aad91375417a1be",
+    "peer-rows.json": "e3f19df17586f78aaf4707390fbb910f0ed0a943",
+    "source-receipt.json": "6947927a844207209c7dc9b782cbf0fe4e8e0c2e"
+  },
+  "status": "FULL PASS exact workflow, material nonwin, finite span strict 1µHa limit"
+}
