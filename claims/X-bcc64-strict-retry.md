@@ -17,3 +17,13 @@ budget: Up to 16384 fit rows on a common bank, 32768 held-out positions for scre
 
 The previous audit covered binaries. This retry measures the trial states with fresh chains.
 The #159 refit used another state. Leave #431 and its balanced counterpart frozen.
+
+**December 29, 21:36 UTC.** The isolated fourth round reduced the raw held-out
+energy by 0.1125 ± 0.0420 µHa/e, below three chain SE. The signed diagnostic
+gave 0.0957 ± 0.0193. Freeze fourth.npz SHA-256
+`f4d7134bcd7d4e448fd8356d7ba6a77ec58dce7d50e103230312ab6bc58ad56d`.
+Confirm on seed 8064202 with 32 ordered and 32 uniform chains, same warm-up,
+256 measurements each. Draw from the trial and reweight back to #431.
+Require the original gate on the fresh raw comparison alone. Show each
+start, the kinetic check, tails and modes. A sign or normalization issue,
+failed diagnostic or disagreement leaves this a screen. No retraining.
