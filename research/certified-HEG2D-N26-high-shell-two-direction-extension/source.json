@@ -1,0 +1,51 @@
+[
+  {
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "a96639d4cd21c68ee96a2edd4ec7f08a4c542a26",
+    "params": {
+      "N_up": 13,
+      "N_dn": 13,
+      "rs": 0.1,
+      "twist": "Gamma"
+    },
+    "rows": [
+      {
+        "energy": 1191.32,
+        "sigma": 0.26,
+        "method": "ph-AFQMC"
+      },
+      {
+        "energy": 1191.06,
+        "sigma": 0.26,
+        "method": "FN-DMC"
+      }
+    ]
+  },
+  {
+    "ref": "main",
+    "sha": "c72a2385c8119694bef133e648b9c45ca1e43258",
+    "params": {
+      "N_up": 13,
+      "N_dn": 13,
+      "rs": 0.1,
+      "twist": "Gamma"
+    },
+    "rows": [
+      {
+        "energy": 1191.32,
+        "sigma": 0.26,
+        "method": "ph-AFQMC"
+      },
+      {
+        "energy": 1191.06,
+        "sigma": 0.26,
+        "method": "FN-DMC"
+      },
+      {
+        "energy": 1195.57800253,
+        "sigma": 0.308144405905,
+        "method": "HF"
+      }
+    ]
+  }
+]

@@ -2321,3 +2321,12 @@ Actual Molecule/HLi-R3.01392_q0_s0_none_ccecp, 1+1 active, Li two-core ccECP/H a
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Molecule/HLi-R3.01392_q0_s0_none_ccecp | −.782199269294 Ha | −.782199269294 | Exact fixed rank326 ccECP transferred correlated geminal |
+
+
+## Actual 2D N26 rs=.1 fixed high-shell MP2 two-direction extension (December 28)
+
+Actual HEG2D/square_26_P_13_13_0.1, 26 neutral balanced Γ square 2D full continuum, literal source live adds official HF row but same Hamiltonian/geometry and prior published projected comparators. Frozen prior active 39069-det q U1191.349434813977 Ha (45.82113210822989/e), add all missing max-virtual |k|²=65..128 double excitations in 3308 signed same/opposite-spin orbits, 48044 new determinants, total87113. Exactly two MP2 weighted directions and matched bare signed directions, same support and added rank, no old refit, fixed rank3 Rayleigh. Independently reconstructed support/signs and contracted prior independently certified 2771 old rows (not fresh CAR old block), all 1,214,983 new candidate connections and 1,210,402 nonzero CAR links, exact matrices and 45-digit directed interval. **New fixed MP2 trial interval [1191.222353446501,1191.222353475270] Ha**, U/e45.816244364434; strict old trial improvement≥.127081309938 Ha total, matched bare U1191.230101594648, strict advantage≥.007748090609 Ha. Both prelocked material gates PASS. Closes 44.7509% of gap to provisional unmerged entrant #300 reported45.81021±.00037/e, still .006034364434/e higher (~16.3 quoted SE), entrant measured with compiled components not independent upstream. Published separate projected FN-DMC1191.06±.26 Ha: certified trial U now falls within nominal1σ range (prior only2σ), no true ground-state confidence interval or projected record. No global lower, phase, official new result. [Independent FULL PASS](research/certified-HEG2D-N26-high-shell-two-direction-extension/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| HEG2D/square_26_P_13_13_0.1 | 1191222353475270/26000000000000 Ha/e | 1191.222353475270 Ha total | Exact frozen 87113-det high-shell signed MP2 two-direction extension |
