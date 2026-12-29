@@ -84,8 +84,11 @@ with the hybrid guide and `--spin-compact`. It is off by default.
 Check the flag on both cards and `spin_host_work` on the first card.
 [The v2 test](log/2026-12-29-X-spin-634-host-v2-Codex.md) saved 42.95% of the C energy inputs.
 Actual savings depend on padding and batch size. The [separate full
-pair](claims/X-spin-634-hybrid-v2-pair.md) has its own fixed plan. Keep
-each active run on its original revision, including its burn-in code.
+pair](claims/X-spin-634-hybrid-v2-pair.md) uses the [pinned plan](audit/spin-634-v2/plan.json).
+The [guide timing experiment](log/2026-12-29-X-spin-634-burn-kernel-Codex.md)
+in [verifier PR 19](https://github.com/jjoshua2/verifier/pull/19) is outside
+this release. Keep each active run on its original revision, including
+its burn-in code.
 
 ## What changed in 2.9
 

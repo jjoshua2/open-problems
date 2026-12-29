@@ -1,0 +1,54 @@
+{
+  "seeds": [
+    96341831,
+    96341857
+  ],
+  "instance_id": "J1J2/square_196_P_0.6",
+  "inputs": [
+    "--state",
+    "c:square.so",
+    "--params",
+    "square.dat",
+    "--chunk-size",
+    "4096",
+    "--host-chunk",
+    "8192"
+  ],
+  "provenance": {
+    "instance_sha256": "32283863fe87d3313c7599b726b70629c634104d42240d7bf6fbacc93c887c55",
+    "verifier_sha256": "1a078a023c7b63fb2491413f6f4f1091259dca7d20864dfa3ec9ca67aa7f9544",
+    "verifier_commit": "0cc96966e85493fce7f28d19c43e365bd15eec0d",
+    "dependencies": {
+      "python": "3.12.16",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "netket": "3.23.0",
+      "jax": "0.8.3",
+      "jaxlib": "0.8.3",
+      "flax": "0.12.6",
+      "h5py": "3.16.0"
+    },
+    "spin_guide_sha256": "53b5386d6b189083ffbf030ed37c4ecc4cfb3cd1b9888929bb3fab9c82a8fdfb",
+    "spin_hybrid": "pt-full-physical-v2",
+    "spin_compact": true,
+    "spin_host_dedup": true,
+    "framework": "c",
+    "entry_point": null,
+    "state_file_sha256": "2c32f0f1a0755370852f3d2abf235d23b0c452cf353a6b180fca483c2cec635e",
+    "checkpoint_sha256": "039394b162d6515b12487bc8bcfcd92bc95d54c2b9f26a741a13e30dc61f34a0",
+    "kernel_sha256": null,
+    "refresh": false,
+    "spin_burn": null,
+    "spin_chains": null
+  },
+  "instance_file": "instance.json",
+  "reference_file": "ref-57013.npz",
+  "reference_sha256": "dc14660ff4e5a9d51298de352593d40097ee2dc56e418f56d7270dd1be63c57e",
+  "mode": "research",
+  "max_hours": 90.0,
+  "spin_guide": "state.npz",
+  "spin_hybrid": true,
+  "spin_host_dedup": true,
+  "spin_diagnostics": true,
+  "spin_trace": true
+}

@@ -1,0 +1,38 @@
+{
+  "phase": "first sampler, guided burn",
+  "seed": 96341831,
+  "plan_sha256": "7bf712b56d1e2795c9220b02c52a596be42e09a4aedaaf91733fbb589f0aed97",
+  "guided_burn": {
+    "sweeps": 4,
+    "physical_accepted": 91,
+    "physical_changed": 91,
+    "inner_attempts": 3211264,
+    "inner_accepted": 2055085,
+    "direct_attempts": 16384,
+    "direct_accepted": 11473,
+    "outer_accepted": 8402,
+    "swaps": 8192,
+    "swapped": 4682,
+    "replays": 250,
+    "max_drift": 1.5935061128402594e-06,
+    "max_final_error": 9.990515081881313e-09,
+    "reference_paths": 4,
+    "repeat_max": 0.0,
+    "replicas": 16,
+    "sites": 196,
+    "ordinary_extra": 0,
+    "guide_sha256": "53b5386d6b189083ffbf030ed37c4ecc4cfb3cd1b9888929bb3fab9c82a8fdfb",
+    "min_physical_changes": 0,
+    "min_moves": 0
+  },
+  "burn": [
+    {
+      "sweeps": 4,
+      "seconds": 199.31531902400093,
+      "elapsed_s": 215.25543924199883,
+      "infeasible": false,
+      "phase": "guide",
+      "cold_guide_finish_s": 220421.5697838068
+    }
+  ]
+}
