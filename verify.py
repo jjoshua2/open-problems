@@ -1,6 +1,7 @@
 """Use the bundled research scorer, or a pinned full checkout (including upstream)."""
 from __future__ import annotations
 
+import argparse
 import hashlib
 from importlib import metadata
 import json
@@ -14,6 +15,7 @@ import tempfile
 HERE = Path(__file__).resolve().parent
 BUNDLE = HERE / "verifier"
 UPSTREAM = "83528b6fd8fe40032b6ff8f5d33c30b8a3db42be"
+IMPURITY_PREVIEW = "4ec3ca28b0dee8b2ebb2116ff8f13e00b0ca1bba"
 
 
 def git(d, *args):
@@ -89,23 +91,47 @@ def check_upstream_environment(root):
             raise SystemExit(f"Upstream scoring needs {spec} (found {installed}). See VERIFICATION.md.")
 
 
+def impurity_preview(args):
+    """Keep the pair planner, scorer, evidence checks and fixtures at one pin."""
+    if args != ["--path"]:
+        if args[0] != "pair":
+            raise SystemExit("--impurity-preview supports only --path and pair")
+        if not any(x in ("-h", "--help") for x in args[1:]):
+            p = argparse.ArgumentParser(add_help=False, allow_abbrev=False)
+            p.add_argument("--instance-file", type=Path, required=True)
+            p.add_argument("--mps", required=True)
+            a, _ = p.parse_known_args(args[1:])
+            if json.loads(a.instance_file.read_text()).get("model") != "Impurity":
+                raise SystemExit("--impurity-preview requires an Impurity MPS")
+    root = checkout("jjoshua2/verifier", IMPURITY_PREVIEW)
+    if args == ["--path"]:
+        print(root)
+        return 0
+    # The bundled run_pair imports the stable audit code, which lacks these checks.
+    print(f"Impurity MPS research preview {IMPURITY_PREVIEW}", file=sys.stderr)
+    os.execv(sys.executable, [sys.executable, "-u", str(root / "run_pair.py"), *args[1:]])
+
+
 def main(argv):
     args = list(argv)
-    mode = args.pop(0) if args and args[0] in ("--upstream", "--full") else None
+    mode = args.pop(0) if args and args[0] in ("--upstream", "--full", "--impurity-preview") else None
     revision = bundle_revision()
     if args == ["--pins"]:
-        print(f"research-stable {revision}\nupstream {UPSTREAM}")
+        print(f"research-stable {revision}\nupstream {UPSTREAM}\nimpurity-preview {IMPURITY_PREVIEW}")
         return 0
     if not args or args[0] in ("--help", "-h"):
-        print("python verify.py [--upstream | --full] COMMAND [arguments]\n"
+        print("python verify.py [--upstream | --full | --impurity-preview] COMMAND [arguments]\n"
               "  probe            research only, fixed-input checks before sampling\n"
               "  pair             two seeds, separate samplers and combine (pair -h for use)\n"
               "  --path           print selected verifier directory for installation\n"
-              "  --pins           show both commit IDs without a fetch\n"
+              "  --pins           show all commit IDs without a fetch\n"
               "  other commands   passed unchanged to op_verify.py\n"
               "Default uses the bundled research code. --full also gets the test data.\n"
+              "--impurity-preview selects a research Impurity MPS pair or --path.\n"
               "--upstream uses the untouched QMBL scorer. See VERIFICATION.md.")
         return 0
+    if mode == "--impurity-preview":
+        return impurity_preview(args)
     upstream = mode == "--upstream"
     if upstream:
         root = checkout("quantum-many-body-leaderboard/verifier", UPSTREAM)

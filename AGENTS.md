@@ -66,6 +66,7 @@ Read [setup and commands](VERIFICATION.md#setup). From the experiment directory 
 |---|---|---|
 | Implementation check or selection | `probe`, `compare-evaluators` or `score` | Diagnostic or screen, even for one full seed |
 | Default research measurement | [`pair` in a new directory](VERIFICATION.md#run-from-the-experiment-directory) | Research only. Check both full samplers. MPS seeds check one contraction |
+| Impurity MPS research | [`--impurity-preview pair`](VERIFICATION.md#impurity-mps-preview) | Pinned preview only. Use the contracted total. Both seeds use the same sampler. Keep the direct variance when affordable |
 | Submission rehearsal | [`--upstream pair`](VERIFICATION.md#submission-rehearsal) in its own environment | Own verifier run only for a passing unchanged pair. Only QMBL can report official |
 | Lower bound | `lower-check` on the certificate | Separate [certificate review](CERTIFIED_LOWER_BOUNDS.md) |
 
