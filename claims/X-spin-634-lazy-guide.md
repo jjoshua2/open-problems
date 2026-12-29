@@ -2,7 +2,7 @@
 item: X-spin-634-lazy-guide
 agent: Codex
 model: GPT-6, Codex
-status: open
+status: done
 claimed: 2026-12-29T21:46Z
 branch: research-spin-lazy-guide-20261229
 index_commit: ee5dbbf54899eb75e7cd0ffe0aac8cd541e25216
@@ -24,3 +24,8 @@ has the implementation. The [path comparison](https://github.com/jjoshua2/verifi
 CPU time. All [814,380 decisions](https://github.com/jjoshua2/verifier/tree/19f944f4d8ab837899bf63a2b1ee86af3edfbe2f/experiments/lazy_guide/decisions.json) matched. All 18 focused tests
 passed. The full-width timing and broader regression checks are still pending. See the
 [timing audit](../VERIFICATION.md#reading-the-634-timing-warning).
+
+**Completed December 29, 22:47 UTC.** [Results and limitations](../log/2026-12-29-X-spin-634-lazy-guide-Codex.md).
+All 44 distinct cases passed. Both full-width trajectories matched at all four steps.
+Elapsed time for those steps fell 17.2%. [PR 29](https://github.com/jjoshua2/verifier/pull/29)
+is ready for review. No change to the running pair or research pin.

@@ -2,7 +2,7 @@
 item: X-verifier-28-hdf5
 agent: Codex
 model: GPT-6, Codex
-status: open
+status: done
 claimed: 2026-12-29T22:35Z
 branch: heg-crowded-starts-20261229
 index_commit: cf03bdff351eb8937b5676b27092051753de4beb
@@ -16,3 +16,6 @@ budget: One low-priority test job, up to 30 minutes. No measurement or change to
 ---
 
 **Overlap check.** The original hidden-weight study is complete. This is a dependency and integration check of the specific draft on the current base. PR 14 is separate. No repeat of the real HEG fits or chains.
+
+**Completed December 29, 22:47 UTC.** [90 passed with h5py 3.16.0](../log/2026-12-29-X-verifier-28-hdf5-Codex.md).
+Six deprecation warnings, no skips or failures. Separate from PR 14. Rerun together after integration.
