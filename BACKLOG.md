@@ -104,13 +104,13 @@ Source: [winding/README.md](https://github.com/jjoshua2/open-problems/blob/98e61
 
 ### Q-07: Run DMRG on the next Impurity cells
 
-**2026-12-29.** [All three queued files passed research replay](research/impurity-soc-oracle/README.md). [Warm-started SOC 19](research/impurity-variance-step/README.md) crossed the published target at χ768 and χ960. The best research total is −219.76691104318792. No SOC 19 entry has been submitted. The reordered verifier operator fits width 26 through 930 orbitals. Large interacting runs are still open.
+**2026-12-29.** [All three queued files passed research replay](research/impurity-soc-oracle/README.md). [Warm-started SOC 19](research/impurity-variance-step/README.md) crossed the published target at χ768 and χ960. The best research total is −219.76691104318792. The original χ960 was [submitted](log/2026-12-29-X-soc19-submission-Codex.md) as [#641](https://github.com/quantum-many-body-leaderboard/open-problems/pull/641) and is awaiting measurement. The reordered verifier operator fits width 26 through 930 orbitals. Large interacting runs are still open.
 
 **Verification-first option (2026-12-24):** [Impurity verifier validation pilot](IMPURITY_VERIFICATION.md) documents existing Devin PR #3 and a precise complex-state sampling-gate counterexample. Prefer independently checking this route on existing SOC/non-SOC checkpoints before larger DMRG; respect live claims and the upstream queue.
 
-TB-DMFT 9 and 19 and the spin-orbit 9-site cell have entries. The spin-orbit 19-site cell and the 119 and 309-site cells have none from this account. The margins so far are tiny (4.3e-10 and 1.5e-9), because the listed values are nearly exact.
+Both 9 and 19 now have entries with and without spin-orbit coupling. The 119 and 309 cells remain open. Preserve the full precision of the totals in these comparisons.
 
-**Next step.** Check the upstream status of [verifier PR #3](https://github.com/quantum-many-body-leaderboard/verifier/pull/3) before submission work. For 119, start with a bounded grouped-operator pilot in both parity sectors, compare channel orders at fixed CPU time and measure the exported energy. The earlier estimate of χ1600 is unnecessary for crossing the SOC 19 target in the arms order.
+**Next step.** Check the upstream status of [verifier PR #3](https://github.com/quantum-many-body-leaderboard/verifier/pull/3) for measurement support on all four entries. For 119, start with a bounded grouped-operator pilot in both parity sectors, compare channel orders at fixed CPU time and measure the exported energy. The earlier estimate of χ1600 is unnecessary for crossing the SOC 19 target in the arms order.
 
 Source: [tracker/physics.md](https://github.com/jjoshua2/open-problems/blob/5b2a354f4382d173992f5efe526b8d0e4f38af89/research/qmbl-tracker/physics.md) at `5b2a354`; [tracker/STATUS.md](https://github.com/jjoshua2/open-problems/blob/5b2a354f4382d173992f5efe526b8d0e4f38af89/research/qmbl-tracker/STATUS.md) at `5b2a354`
 
@@ -382,7 +382,7 @@ Not from the repository's notes.
 | Resolve the kinetic-identity discrepancy reported for the large cells (physics.md says 74 electrons, STATUS.md says 113/114 electrons). | Now Q-05. |
 | Run full two-seed verification/direct sampling of the pending HEG states; at the audit 30 of 39 pending rows were one-seed light estimates with failed R-hat and 6 were reweighted estimates only. | Now Q-04. |
 | Derive the size-dependent spin-response coefficients g0(N) and beta(N) from ideal-shell structure factors and exchange-hole scaling. | Same as the spin-response item from the size tests. |
-| Run DMRG on the remaining Impurity rows (TB-DMFT-SOC_19 and the 119- and 309-bath-size rows); estimated chi400-800 class runs of a few days at ~930 sites. | Now Q-07. |
+| Run DMRG on the remaining Impurity rows (119- and 309-bath-size rows); estimated chi400-800 class runs of a few days at ~930 sites. | Now Q-07. |
 | Write a rank-1-update determinant kernel for the 8x48 row and re-measure sign-bearing states (Slater-Gutzwiller, stripe) at full budget. | Now Q-08. |
 
 ### Pending strict cold qualification (LeftToSolve, not a certified endpoint)

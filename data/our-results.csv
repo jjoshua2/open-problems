@@ -431,7 +431,7 @@ Hubbard/square_64_P_25_8,entered,-0.916452,0.000077,short run,421,log/2026-12-24
 Hubbard/square_64_P_28_4,entered,-1.015872,0.000050,short run,420,log/2026-12-24-X-hubbard-8x8-response-CLAUDE.md
 Hubbard/square_64_P_28_8,entered,-0.755992,0.000082,short run,419,log/2026-12-24-X-hubbard-8x8-response-CLAUDE.md
 Hubbard/square_64_P_28_8_t12_-0.2,not submitted,-0.7477,0.0004,sampling,,log/2026-12-24-X-hubbard-lattice-averaging-2-CLAUDE.md
-Impurity/TB-DMFT-SOC_19,not submitted,-219.76691104318792,,deterministic,,log/2026-12-29-X-impurity-variance-step-Codex.md
+Impurity/TB-DMFT-SOC_19,entered,-219.76691104318792,,deterministic,641,log/2026-12-29-X-soc19-submission-Codex.md
 Impurity/TB-DMFT-SOC_9,entered,-112.87177033766945,,deterministic,84,entry text of #84
 Impurity/TB-DMFT_19,entered,-224.33607130630054,,deterministic,119,entry text of #119
 Impurity/TB-DMFT_9,entered,-112.90428524413696,,deterministic,82,entry text of #82

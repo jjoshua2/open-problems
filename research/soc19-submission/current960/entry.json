@@ -1,0 +1,73 @@
+{
+ "instance_id": "Impurity/TB-DMFT-SOC_19",
+ "verifier": "research-stable 2.7.1 (based on QMBL v1.14.3)",
+ "measurements": [
+  {
+   "seed": 7861,
+   "energy_per_site": -219.76691104318792,
+   "sigma_per_site": 0.0,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 512,
+   "wall_s": 124.81670332199974,
+   "state_hash": "1fa6cd79f870eda19f66af4c3535f619f52b7b397dfb20dd7f7c2602ab8481f5",
+   "variant": null,
+   "verifier": "research-stable 2.7.1 (based on QMBL v1.14.3)"
+  },
+  {
+   "seed": 7862,
+   "energy_per_site": -219.76691104318792,
+   "sigma_per_site": 0.0,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 512,
+   "wall_s": 113.94057307499952,
+   "state_hash": "1fa6cd79f870eda19f66af4c3535f619f52b7b397dfb20dd7f7c2602ab8481f5",
+   "variant": null,
+   "verifier": "research-stable 2.7.1 (based on QMBL v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "first"
+ ],
+ "second_sampler": false,
+ "evidence": "research only",
+ "research": {
+  "instance_sha256": "1e312f102957233df03b5dedafaafa6aebc8fd0054298ae8aa1568c2494fb1f6",
+  "verifier_sha256": "e6680c16050e097738f1121f4908113bd103770598fee4cccc7a11643a25a8f2",
+  "verifier_commit": "26ecd95d430f5f2b24f21cb1c4c84410a74cd510",
+  "dependencies": {
+   "python": "3.12.16",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "netket": "3.23.0",
+   "jax": "0.8.3",
+   "jaxlib": "0.8.3",
+   "flax": "0.12.6",
+   "h5py": "3.16.0"
+  },
+  "hamiltonian_sha256": "f9e763d98176173224eef95879f7e9ac1f78b413505a175c1f67da7387b68500",
+  "impurity_mps": "endpoint-v1",
+  "variance": "no",
+  "checkpoint_sha256": "1fa6cd79f870eda19f66af4c3535f619f52b7b397dfb20dd7f7c2602ab8481f5"
+ },
+ "problems": [],
+ "verified": true,
+ "claim_ready": true,
+ "new_record": true,
+ "unreliable_sigma_seeds": [],
+ "agreement_sigmas": 0.0,
+ "energy_per_site": -219.76691104318792,
+ "sigma_per_site": 0.0,
+ "energy_total": -219.76691104318792,
+ "sigma_total": 0.0,
+ "target": {
+  "energy_per_site": -219.76691098485568,
+  "sigma_per_site": null,
+  "method": "DMRG",
+  "reference": "[code](https://github.com/varbench/methods/blob/main/scripts/Impurity/TB-DMFT-SOC_19.py)"
+ },
+ "gap": -2.6542773434132034e-10,
+ "below_estimates": []
+}

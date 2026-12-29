@@ -1,6 +1,6 @@
 # Best result per system
 
-Brought up to date on 2026-12-28 from the logs and from the files of every open pull request, up to #629, with [#632–635](log/2026-12-28-X-spin-entry-fast-checks-Codex.md) added after validation. The listed values are from the leaderboard repository of the same day.
+Brought up to date on 2026-12-28 from the logs and from the files of every open pull request, up to #629, with [#632–635](log/2026-12-28-X-spin-entry-fast-checks-Codex.md) added after validation. The listed values are from the leaderboard repository of the same day. Added [#641](https://github.com/quantum-many-body-leaderboard/open-problems/pull/641) separately on December 29 after [queue confirmation and research checks](log/2026-12-29-X-soc19-submission-Codex.md). Its total is a contracted trial energy. Independent scoring is pending.
 
 Four kinds of number are kept apart here. Don't mix them in a comparison.
 
@@ -54,13 +54,13 @@ The leaderboard's own runs verified 13 of our results. "Beat" is the listed valu
 | HEG3D/sc_14_P_7_7_90 | [#65](https://github.com/quantum-many-body-leaderboard/open-problems/pull/65) | -8521.9 ± 0.3 | -8246.7 ± 0.4 | yes | 2026-12-26 |  |
 | TFIsing/chain_8_P_0.5 | [#68](https://github.com/quantum-many-body-leaderboard/open-problems/pull/68) | -1.0636352794 | -1.0636352794 | no | 2026-12-26 |  |
 
-## Evidence behind the 481 open entries
+## Evidence behind the 482 open entries
 
-One pull request can hold several cells: 478 pull requests cover 381 cells.
+One pull request can hold several cells: 479 pull requests cover 382 cells.
 
 | Evidence | Entries |
 |---|---:|
-| tensor network or exact, no sampling error | 35 |
+| tensor network or exact, no sampling error | 36 |
 | own verifier runs, full first and second samplers reported | 7 |
 | both samplers with the burn-in fix | 5 |
 | two full runs with modified verifier, see separate cross-checks | 13 |
@@ -483,6 +483,7 @@ HEG energies are in µHa per electron, with rs the last number in the name. Othe
 | TB-DMFT_9 | see note | -112.90428524414 | [#82](https://github.com/quantum-many-body-leaderboard/open-problems/pull/82) | see note | tensor network or exact, no sampling error | [log](log/2026-12-29-X-impurity-optimizer-Codex.md); total to beat -112.90428524371; ours is lower by less than 2e-9. Preview 4ec3ca2 replayed both seeds on one sampler. Optional variance disabled. |
 | TB-DMFT-SOC_9 | see note | -112.87177033767 | [#84](https://github.com/quantum-many-body-leaderboard/open-problems/pull/84) | see note | tensor network or exact, no sampling error | [log](log/2026-12-29-X-impurity-optimizer-Codex.md); total to beat -112.87177033737; ours is lower by less than 2e-9. Preview 4ec3ca2 replayed both seeds on one sampler. Optional variance disabled. |
 | TB-DMFT_19 | see note | -224.3360713063 | [#119](https://github.com/quantum-many-body-leaderboard/open-problems/pull/119) | see note | tensor network or exact, no sampling error | [log](log/2026-12-29-X-impurity-optimizer-Codex.md); total to beat -224.3360713048; ours is lower by less than 2e-9. Preview 4ec3ca2 replayed both seeds on one sampler. Optional variance disabled. |
+| TB-DMFT-SOC_19 | see note | -219.76691104319 | [#641](https://github.com/quantum-many-body-leaderboard/open-problems/pull/641) | see note | tensor network or exact, no sampling error | [log](log/2026-12-29-X-soc19-submission-Codex.md); Total to beat -219.76691098485568. Original χ960 passed research 2.7.1 using the same contraction and sampler for two seeds. Queued for independent scoring. |
 
 ### Hchain
 

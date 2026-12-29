@@ -10,7 +10,7 @@ Dec 24, 2026. Before investing days in bigger impurity DMRG, finish the independ
 
 **Merged on research-stable.** [Fork PR #5](https://github.com/jjoshua2/verifier/pull/5) uses the existing stable test of the imaginary mean. The Hermitian counterexample passes this test. The earlier pointwise rule remains a separate upstream question. See [the pinned research runner](https://github.com/jjoshua2/verifier/blob/4ec3ca28b0dee8b2ebb2116ff8f13e00b0ca1bba/RESEARCH.md#impurity-mps-research-preview) and see [replays, optimizer comparisons and variance checks](research/impurity-optimizer/README.md). On the same three files, all six fresh research measurements passed. No upstream outcome is implied.
 
-[SOC 19](research/impurity-variance-step/README.md) now has two unsubmitted states below the published target on the pinned research runner. Use the deterministic total and the full-precision target. The optional centered variance remains a separate experiment.
+[SOC 19](research/impurity-variance-step/README.md) passed locally at χ768 and χ960. Only χ960 was submitted, in [#641](https://github.com/quantum-many-body-leaderboard/open-problems/pull/641). [The unchanged file passed research replay on 2.7.1](log/2026-12-29-X-soc19-submission-Codex.md). Upstream Impurity scoring remains pending. Use the deterministic total and the full-precision target. The optional centered variance remains a separate experiment.
 
 ## A concrete verifier regression to reproduce
 
