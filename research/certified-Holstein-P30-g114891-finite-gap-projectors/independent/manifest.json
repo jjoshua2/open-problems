@@ -1,0 +1,16 @@
+{
+  "path": "research/certified-Holstein-P30-g114891-finite-gap-projectors/independent/",
+  "author": "dc227eecba65a1c6b0f0f1e061a1c1957a9bd300",
+  "rank4Peer": "19bcca128015bf6008eaee22356366a98dffaaa0",
+  "polePeer": "16135ef97945a83b178dd4c4bf320db98fdbe4c9",
+  "rank4Bank": "5bef2724206179288949d4d0f6f49d2cc710bafb",
+  "rank4Rows": "1e2dfb90b306f4d79fa11b4887fad12076351e49",
+  "firstQ": "bedb1c02bb6396a0e46348af3fb35dc4f205538c",
+  "authorRows": "8633fb92ce501ac277519eb3e0634e14bae9e4b4",
+  "files": {
+    "README.md": "0050dbaece947005ec27e5e520c889733326aa63",
+    "alternate.js": "55653d85806af4a9d10e575c9312113b387b344a",
+    "rows.json": "edb6f0c0573616e89a72fc5ddfaf60ce4536e590",
+    "source.json": "7816e231157ea649fe18a39f3fac58b1f0410129"
+  }
+}

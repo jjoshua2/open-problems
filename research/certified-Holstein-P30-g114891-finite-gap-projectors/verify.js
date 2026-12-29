@@ -1,0 +1,29 @@
+// Node standard library. Usage: node verify.js rank4-bank.json rank4-rows.json first-q-chunk.json source.json
+const fs=require('fs'),crypto=require('crypto');
+function run(bank,rows,original,source){
+const abs=a=>a<0n?-a:a,gcd=(a,b)=>{a=abs(a);b=abs(b);while(b)[a,b]=[b,a%b];return a},F=(n,d=1n)=>{if(!d)throw Error('den');if(d<0n){n=-n;d=-d}let g=gcd(n,d);return[n/g,d/g]},add=(a,b)=>F(a[0]*b[1]+b[0]*a[1],a[1]*b[1]),neg=a=>[-a[0],a[1]],sub=(a,b)=>add(a,neg(b)),mul=(a,b)=>F(a[0]*b[0],a[1]*b[1]),div=(a,b)=>F(a[0]*b[1],a[1]*b[0]),sq=a=>mul(a,a),pow=(a,k)=>F(a[0]**BigInt(k),a[1]**BigInt(k)),fmt=a=>a.map(String),from=a=>a.map(BigInt),eq=(a,b)=>a[0]===b[0]&&a[1]===b[1],floor=(a,s)=>{let n=a[0]*s,d=a[1];return n>=0n?n/d:-((-n+d-1n)/d)},ceil=(a,s)=>-floor(neg(a),s),cmp=(a,b)=>{let c=a[0]*b[1]-b[0]*a[1];return c>0n?1:c<0n?-1:0},max=(a,b)=>cmp(a,b)>=0?a:b,min=(a,b)=>cmp(a,b)<=0?a:b;
+const B=BigInt(bank.B),D=B/2n,G=1148912529310n,N=30,M=bank.moments.map(BigInt),m=M.map((v,k)=>F(v,M[0]*B**BigInt(k))),beta=F(-309n,100n),U=F(-3151794180920n,10n**12n);if(source.instance_id!=='Holstein/chain_30_P_f1_w0.5_g1.14891'||source.n_sites!==30||source.boundary!=='P'||source.params.t!==1||source.params.w!==.5||source.params.g!==1.14891252931||source.params.N!==1||!source.params.spinless)throw Error('source');
+for(let k=0;k<m.length;k++)if(!eq(m[k],from(rows.moments[k])))throw Error('moment');
+let poly=Array.from({length:4},()=>F(0n));for(let i=0;i<4;i++)for(let j=0;j<4;j++)poly[j]=add(poly[j],mul(from(rows.coefficient[i]),from(rows.pol[i][j])));
+const form=k=>{let s=F(0n);for(let i=0;i<4;i++)for(let j=0;j<4;j++)s=add(s,mul(mul(poly[i],poly[j]),m[i+j+k]));return s};
+let norm=form(0),mean=div(form(1),norm),variance=sub(div(form(2),norm),sq(mean));if(!eq(norm,from(rows.score.norm))||!eq(mean,from(rows.score.mean))||!eq(variance,from(rows.score.variance))||cmp(mean,U)>0||cmp(U,beta)>=0||variance[0]<0n)throw Error('score');
+const z='\x00'.repeat(N),e=s=>z.slice(0,s)+'\x01'+z.slice(s+1),arr=[z],ix=new Map([[z,0]]);let prev=0,levels=[1];function ops(s){let n=s.charCodeAt(0);return[s.slice(1)+s[0],s.at(-1)+s.slice(0,-1),String.fromCharCode(n+1)+s.slice(1),...(n?[String.fromCharCode(n-1)+s.slice(1)]:[])]}
+for(let g=1;g<=5;g++){let end=arr.length;for(let i=prev;i<end;i++)for(let t of ops(arr[i]))if(!ix.has(t)){ix.set(t,arr.length);arr.push(t)}prev=end;levels.push(arr.length);if(levels[g]!==bank.levels[g])throw Error('local order')}
+const q=original.slice(0,arr.length).map(BigInt),cache=Array.from({length:4},()=>new Map());
+function hk(s,k){let hit=cache[k].get(s);if(hit!==undefined)return hit;let v;if(k===0){let j=ix.get(s);if(j===undefined)throw Error('need more local q');v=q[j]}else{let n=0;for(let c of s)n+=c.charCodeAt(0);let a=BigInt(s.charCodeAt(0)),y=ops(s);v=D*BigInt(n)*hk(s,k-1)-B*(hk(y[0],k-1)+hk(y[1],k-1))-2n*G*(hk(y[2],k-1)+a*(a?hk(y[3],k-1):0n))}cache[k].set(s,v);return v}
+let fact=1n;for(let i=1n;i<=21n;i++)fact*=i;
+const targets=[z,e(0),e(29),e(1)],names=['vacuum','origin','adjacent-1','adjacent+1'];
+let normFull=mul(F(M[0]),norm),events=targets.map((t,i)=>{let h=Array.from({length:4},(_,k)=>hk(t,k)),a=F(0n);for(let k=0;k<4;k++)a=add(a,mul(poly[k],F(h[k],B**BigInt(k))));let p=div(mul(F(fact),sq(a)),normFull);return {name:names[i],index:ix.get(t),h:h.map(String),amplitude:fmt(a),p:fmt(p)}});
+let p=events.map(x=>from(x.p)),trial=[p[0],p[1],add(p[2],p[3]),p.reduce(add,F(0n))];if(trial.some(v=>cmp(v,F(0n))<0||cmp(v,F(1n))>0))throw Error('probability');
+function isqrt(n){if(n<0n)throw Error('sqrt');if(n<2n)return n;let x=1n<<BigInt(Math.ceil(n.toString(2).length/2));for(;;){let y=(x+n/x)>>1n;if(y>=x)return x;x=y}}
+let S=10n**9n,e2=div(variance,sq(sub(beta,mean))),e2U=div(variance,sq(sub(beta,U))),dt=isqrt(e2[0]*S*S/e2[1]);if(dt*dt*e2[1]<e2[0]*S*S)dt++;let dist=F(dt,S);let dtU=isqrt(e2U[0]*S*S/e2U[1]);if(dtU*dtU*e2U[1]<e2U[0]*S*S)dtU++;if(dtU<dt)throw Error('conservative control');if(cmp(sq(dist),e2)<0||dt>0n&&cmp(sq(F(dt-1n,S)),e2)>=0)throw Error('dist');
+let prob=trial.map(v=>[String(floor(max(F(0n),sub(v,dist)),10n**6n)),String(ceil(min(F(1n),add(v,dist)),10n**6n))]);
+let pv=F(floor(sub(trial[0],dist),S),S);if(cmp(pv,F(0n))<=0||cmp(add(trial[0],dist),F(1n))>=0)throw Error('vacuum');
+const atan=(b,k)=>{let s=F(0n);for(let i=0;i<k;i++)s=add(s,F(i%2?-1n:1n,BigInt(2*i+1)*BigInt(b)**BigInt(2*i+1)));return s};
+let piLo=sub(mul(F(16n),atan(5,10)),mul(F(4n),atan(239,11)));if(cmp(piLo,F(314159n,100000n))<=0)throw Error('Machin pi');let x=F(2n*314159n,30n*100000n),c=F(floor(sub(sq(x),div(pow(x,4),F(12n))),S),S),delta=sub(beta,U);
+function test(k){let s=F(k,S),tr=sub(add(delta,c),mul(F(2n),s)),det=add(sub(mul(mul(delta,c),pv),mul(s,add(delta,c))),sq(s));return {yes:tr[0]>0n&&det[0]>0n&&cmp(s,delta)<=0,trace:fmt(tr),det:fmt(det)}}
+let l=0n,h=floor(delta,S)+1n;while(h-l>1n){let k=(l+h)>>1n;if(test(k).yes)l=k;else h=k}let positive=test(l),next=test(l+1n);if(!positive.yes||next.yes||l<100000n)throw Error('gap gate');
+return {source:source.instance_id,levels,cache:cache.map(m=>m.size),poly:poly.map(fmt),norm:fmt(norm),normFull:fmt(normFull),mean:fmt(mean),variance:fmt(variance),beta:fmt(beta),U:fmt(U),events,trial:trial.map(fmt),traceError2:fmt(e2),traceErrorTicks9:String(dt),traceErrorUTicks9:String(dtU),projectorTicks6:prob,vacuumForGap:fmt(pv),piLo:fmt(piLo),c:fmt(c),delta:fmt(delta),gapTicks9:String(l),positive,next}
+}
+function read(p,sha){const b=fs.readFileSync(p),h=crypto.createHash('sha1').update('blob '+b.length+'\x00').update(b).digest('hex');if(h!==sha)throw Error('Git blob identity');return JSON.parse(b)}
+const args=process.argv.slice(2);let v=run(read(args[0],'5bef2724206179288949d4d0f6f49d2cc710bafb'),read(args[1],'1e2dfb90b306f4d79fa11b4887fad12076351e49'),read(args[2],'bedb1c02bb6396a0e46348af3fb35dc4f205538c'),read(args[3],'7816e231157ea649fe18a39f3fac58b1f0410129'));console.log(JSON.stringify(v,null,2));

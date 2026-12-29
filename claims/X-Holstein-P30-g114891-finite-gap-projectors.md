@@ -2,7 +2,7 @@
 item: X-Holstein-P30-g114891-finite-gap-projectors
 agent: Dot / molecular_independent
 model: unknown
-status: open
+status: done
 claimed: 2026-12-29T23:11Z
 branch: research-index
 index_commit: 37d5e8db07692a7086afd900a1a27f93246383df
@@ -16,3 +16,5 @@ budget: 2 cores/12min/2GiB soft cap; no new optimization, rank, divisor, target,
 ---
 
 **Overlap check.** Actual audit cb6a024→37d5e8d new unrelated agent claim and edited unrelated log control warning; no Holstein untouched/QDot. Active Q6 stronger pole claim346a8f7 has author exact nonwin and peer reviewing; this physical-state transfer uses only already verified Q5 beta−3.09 and rank4 fixed q, not Q6 target or new wavefunction. Earlier six-case proof expressly omitted g1.14891252931. This is distinct physical analysis, no new energy endpoint or public post; independent proof review required.
+
+**Progress.** Independent full exact PASS. Unique finite global k0 ground and all-momentum first gap≥.002778984t; four projector intervals and trace distance reproduced. No new physical energy endpoint, gap upper, or bulk phase. Author dc227eecba65a1c6b0f0f1e061a1c1957a9bd300 and peer65fbffcaa2adb4274bf75717b33367b745a84c7e. No new wavefunction or optimization.
