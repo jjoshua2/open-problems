@@ -29,4 +29,4 @@ budget: CPU only, stop before 2026-12-30T23:00Z
 
 **Progress, 2026-12-29T17:10Z:** rs 30 is done: -31929.68 ± 0.09, 78 below #155 (log/2026-12-29-X-polarized-113-iterated-rs30-CLAUDE.md). rs 40: first run -24431.69 ± 0.08, 17 below #336, second in its warm-up.
 
-**Done, 2026-12-29T22:40Z:** rs 40: -24431.55 ± 0.06 from two accelerated runs that are 2.4 standard errors apart, 17 below #336 (log/2026-12-29-X-polarized-113-iterated-rs40-CLAUDE.md). Nothing is running on this claim.
+**Done, 2026-12-29T22:20Z:** rs 40: -24431.55 ± 0.06 from two accelerated runs that are 2.4 standard errors apart, 17 below #336 (log/2026-12-29-X-polarized-113-iterated-rs40-CLAUDE.md). Nothing is running on this claim.
