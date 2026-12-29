@@ -1,0 +1,279 @@
+JAX entry check, local QMBL v1.14.3 (83528b6fd8fe40032b6ff8f5d33c30b8a3db42be)
+QMBL instance revision 37afc16722283f26a6d3697e79c9f3c3545e8f96
+Run from research/x-j1j2-sq196-frust/transfer at f6b0b5d874c2d1c7f3eb075d57172647de68944b with the matching upstream environment.
+python "$INDEX/verify.py" --upstream logpsi-check --instance-file "$QMBL/data/Heisenberg/shuriken_384_P.json" --state jax:transferred.py:build --params checks/resid-shuriken_384-902071-weights.npz --configs checks/resid-shuriken_384-902071.npz
+{
+ "n": 267,
+ "max_abs_dlog_abs": 7.247535904753022e-12,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+
+
+Native estimator output and diagnostics, untrimmed draws
+{
+  "runs": [
+    {
+      "info": {
+        "state": "extend/shuriken_384.npz",
+        "out": "out/resid-shuriken_384-902071.npz",
+        "seed": 902071,
+        "mix": 0.05,
+        "steps": 256,
+        "chains": 16,
+        "burn": 128,
+        "thin": 2,
+        "scale": 0.6753842616015382,
+        "quadratic": 0.42630332107125224,
+        "trap": null,
+        "reference": false,
+        "sha256": "8bf39da28546fce47a640f9416e7d0efc335c282f3db2f5e6e54f29bc3aecb64",
+        "cpu": 924.3701382620002,
+        "wall": 336.60740620899924,
+        "host": 8.65904317400009
+      },
+      "model": "Heisenberg/shuriken_384_P",
+      "n": 384,
+      "all": {
+        "mean": -0.43914688028161597,
+        "variance_per_site": 0.0012432799353908107,
+        "chain": 3.341247311834908e-05,
+        "sigma": 3.8197165047056006e-05,
+        "block": 3.8197165047056006e-05,
+        "iat": 3.6623894290313086e-05,
+        "hill": [
+          2.4288956548824494,
+          2.544998038360401
+        ]
+      },
+      "stored": {
+        "mean": -0.4391049247533562,
+        "variance_per_site": 0.0010972646771117399,
+        "chain": 4.853294340013054e-05,
+        "sigma": 4.853294340013054e-05,
+        "block": 4.160069345684029e-05,
+        "iat": 4.4689989022498974e-05,
+        "hill": [
+          2.785357267688904,
+          2.706305511545169
+        ]
+      },
+      "random": {
+        "mean": -0.4391888358098757,
+        "variance_per_site": 0.001387943309111888,
+        "chain": 4.3888075060906225e-05,
+        "sigma": 6.258410812545989e-05,
+        "block": 6.258410812545989e-05,
+        "iat": 6.153219314744015e-05,
+        "hill": [
+          2.510122273919548,
+          2.2452777369465595
+        ]
+      },
+      "start_z": 1.2823767930872196,
+      "halves_z": 0.003729676676075313,
+      "rhat": 1.002324894338879,
+      "longest": 1,
+      "min_moves": 0.1521453857421875,
+      "mean_moves": 0.15518665313720703,
+      "stop": null,
+      "extrema": [
+        -0.4765226324397766,
+        -0.4215165711624333
+      ],
+      "max_variance_share": 0.10533731254094553,
+      "shifts": 9109,
+      "max_R": 16314384.223932564,
+      "z_listed": 18.85132017859068
+    },
+    {
+      "info": {
+        "state": "extend/shuriken_384.npz",
+        "out": "out/resid-shuriken_384-902137.npz",
+        "seed": 902137,
+        "mix": 0.05,
+        "steps": 256,
+        "chains": 16,
+        "burn": 128,
+        "thin": 2,
+        "scale": 0.6753842616015382,
+        "quadratic": 0.42630332107125224,
+        "trap": null,
+        "reference": false,
+        "sha256": "8bf39da28546fce47a640f9416e7d0efc335c282f3db2f5e6e54f29bc3aecb64",
+        "cpu": 1013.6130890699997,
+        "wall": 369.7343407970002,
+        "host": 7.657065207999949
+      },
+      "model": "Heisenberg/shuriken_384_P",
+      "n": 384,
+      "all": {
+        "mean": -0.43924099031606645,
+        "variance_per_site": 0.0013862689349922507,
+        "chain": 3.5899898724638895e-05,
+        "sigma": 3.5899898724638895e-05,
+        "block": 3.379470303151016e-05,
+        "iat": 3.559738810412925e-05,
+        "hill": [
+          2.7048409409245466,
+          2.8033528096522713
+        ]
+      },
+      "stored": {
+        "mean": -0.43925882900162294,
+        "variance_per_site": 0.0009941144259425234,
+        "chain": 4.4096637494335735e-05,
+        "sigma": 4.4096637494335735e-05,
+        "block": 4.167889168965415e-05,
+        "iat": 4.3265044061164724e-05,
+        "hill": [
+          3.6905998060937795,
+          4.184095888596258
+        ]
+      },
+      "random": {
+        "mean": -0.43922315163051,
+        "variance_per_site": 0.001778179052078549,
+        "chain": 5.9059353172729666e-05,
+        "sigma": 5.9059353172729666e-05,
+        "block": 5.3197319083462756e-05,
+        "iat": 5.670100724316091e-05,
+        "hill": [
+          2.5056990720715904,
+          2.318046746767785
+        ]
+      },
+      "start_z": -0.4840521501155531,
+      "halves_z": 0.4698704549150648,
+      "rhat": 1.0052438277018634,
+      "longest": 1,
+      "min_moves": 0.1532440185546875,
+      "mean_moves": 0.15505218505859375,
+      "stop": null,
+      "extrema": [
+        -0.4913739296985286,
+        -0.415124922206197
+      ],
+      "max_variance_share": 0.1838011437606622,
+      "shifts": 12576,
+      "max_R": 313608300.69797534,
+      "z_listed": 19.87866698324969
+    }
+  ],
+  "all": {
+    "mean": -0.4391939352988412,
+    "variance_per_site": 0.0013156246782556206,
+    "chain": 2.5560267369805992e-05,
+    "sigma": 2.5873267593185912e-05,
+    "block": 2.5873267593185912e-05,
+    "iat": 2.5187475508269737e-05,
+    "hill": [
+      2.745978658744056,
+      2.690335869527371
+    ]
+  },
+  "seed_z": 1.918936872654429,
+  "listed": -0.43712890624999995,
+  "listed_sigma": 9.999999999999999e-05,
+  "prior": -0.43899,
+  "prior_sigma": 3e-05,
+  "prior_z": 5.147803791449461,
+  "issues": [],
+  "clean": true,
+  "min_group_hill": 2.2452777369465595,
+  "pilot_projection": [
+    0.4,
+    0.6753842616015382,
+    0.42630332107125224,
+    -0.43920787502698383,
+    7.084413476053055e-05,
+    0.0016050753554971596,
+    0.9752859482811405
+  ],
+  "clean_vs_index": true,
+  "archive_native": [
+    -0.43913,
+    4e-05
+  ],
+  "z_vs_archive": 1.3420932395081706
+}
+
+Independent local-energy cross-check, resid-shuriken_384-902071.json
+{
+  "instance": "Heisenberg/shuriken_384_P",
+  "logs": 267,
+  "max_log_error": 7.247535904753022e-12,
+  "energies": 12,
+  "max_energy_error": 9.675594542899963e-14,
+  "ids": [
+    0,
+    55,
+    512,
+    1024,
+    1404,
+    1536,
+    2048,
+    2560,
+    3072,
+    3584,
+    3722,
+    3730
+  ],
+  "errors": [
+    1.1879453616653281e-14,
+    5.9398226734453735e-15,
+    1.615379630389277e-14,
+    1.0380670664145841e-14,
+    1.953997095205361e-14,
+    2.4591471675148196e-14,
+    9.82557576887356e-15,
+    2.257202998114263e-16,
+    2.4982912816796596e-15,
+    1.3100690297701402e-14,
+    6.272949878027421e-15,
+    9.675594542899963e-14
+  ],
+  "passed": true
+}
+
+
+Independent local-energy cross-check, resid-shuriken_384-902137.json
+{
+  "instance": "Heisenberg/shuriken_384_P",
+  "logs": 267,
+  "max_log_error": 4.803268893738277e-12,
+  "energies": 12,
+  "max_energy_error": 2.288724803800975e-13,
+  "ids": [
+    0,
+    512,
+    1024,
+    1305,
+    1536,
+    2048,
+    2447,
+    2560,
+    3072,
+    3076,
+    3584,
+    3656
+  ],
+  "errors": [
+    3.941487493429161e-15,
+    1.5547749000757805e-15,
+    1.5265618747677943e-14,
+    2.375880633712737e-14,
+    4.496597925879419e-15,
+    1.5547694359029676e-15,
+    1.2734259476471678e-13,
+    5.565770947672794e-16,
+    1.4599481954334525e-14,
+    2.4758002657531578e-14,
+    4.6630895174933565e-15,
+    2.288724803800975e-13
+  ],
+  "passed": true
+}
+

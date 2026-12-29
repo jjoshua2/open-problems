@@ -1,0 +1,24 @@
+system: "Projected singlet pair state with a signed quadratic Lanczos polynomial"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Codex/ChatGPT"
+harness: "Codex CLI"
+instance: "Heisenberg/shuriken_384_P"
+energy_per_site: -0.439193935298841
+sigma_per_site: 0.000025873267593
+sigma_method: "blocking"
+samples: 8192
+state:
+  framework: "jax"
+  entry_point: "transferred.py:build"
+  code_url: "https://github.com/jjoshua2/open-problems/tree/f6b0b5d874c2d1c7f3eb075d57172647de68944b/research/x-j1j2-sq196-frust/transfer"
+  checkpoint_url: "https://raw.githubusercontent.com/jjoshua2/open-problems/f6b0b5d874c2d1c7f3eb075d57172647de68944b/research/x-j1j2-sq196-frust/transfer/checks/resid-shuriken_384-902071-weights.npz"
+  checkpoint_sha256: "2763725673134e54b864dff72d3744b6fff3652d82c169c037ad9bdf1e0ff573"
+  licence: "Apache-2.0"
+compute:
+  hardware: "AMD EPYC CPU, up to nine visible threads"
+  gpu_hours: 0
+  cpu_core_hours: 0.5383
+  notes: "Measured CPU core-hours for the two reported native runs only. Excludes prior training, search, compilation and independent checks."
+date: "2026-12-28"
