@@ -99,13 +99,14 @@ count = lambda g: sum(e["group"] == g for e in M["new"])
 if __name__ == "__main__":
     args = sys.argv[1:]; dry = "--dry" in args; skip = args[args.index("--skip") + 1:] if "--skip" in args else []; args = [a for a in (args[:args.index("--skip")] if "--skip" in args else args) if a != "--dry"]; skip = [s for s in skip if s != "--dry"]; memo = {}; texts = []
     if len(args) != 1 or args[0].startswith("-") or args[0].strip() in ("", "AI MODEL NAME", "FILL IN"): sys.exit('Usage: python3 publish_batch7.py "AI MODEL NAME" [--dry] [--skip STEP ...]   with the name of the model between the quotes. Nothing was changed.')
-    name = args[0].strip(); bad = []
+    name = {n.lower(): n for n in NAMES["models"]}.get(args[0].strip().lower(), args[0].strip()); bad = []      # capitals as in the shared list
     if name not in NAMES["models"]: sys.exit(f'Nothing was changed. "{name}" is not one of the names in the shared agents.json. Give one name, exactly as in the list: ' + "; ".join(NAMES["models"]))
     if not sys.platform.startswith("linux"): bad.append("run it on Linux or WSL")
     if sys.version_info < (3, 11): bad.append("it needs Python 3.11 or later")
     if not (shutil.which("git") and shutil.which("gh")): bad.append("git and gh must be installed")
     elif subprocess.run(["gh", "api", "user", "--jq", ".login"], text=True, capture_output=True).stdout.strip() != "jjoshua2" and not dry: bad.append("gh must be signed in as jjoshua2 (gh auth login)")
     if bad: sys.exit("Nothing was changed. Before it can start: " + "; ".join(bad) + ".")
+    print(f'The AI name on the entries: "{name}"')
     M = json.loads(file(SRC, DIR + "/batch7.json"))
     STEPS = [("agents", "One shared agents.json on all entry branches", agents), ("fcc", f"{count('fcc')} electron gas entries, fcc cell", lambda: entries("fcc")), ("rounds", f"{count('rounds')} electron gas entries, fcc cell, of the stronger kind", lambda: entries("rounds")), ("others", f"{count('others')} other new entries", lambda: entries("others")), ("rename", "The AI name on " + " and ".join(f"#{e['pr']}" for e in M["rename"]) + ", which are open already", rename)]
     unknown = [s for s in skip if s not in [x[0] for x in STEPS]]
