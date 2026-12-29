@@ -1,0 +1,6 @@
+function build(P){
+let K=800000000000n,G=140712472795n,D=2n*K*K,shift=D*4239n/1000n,L=30,dec=k=>{let a=[];while(k){a.unshift(k%32-1);k=Math.floor(k/32)}return a},enc=a=>a.reduce((s,x)=>32*s+x+1,0),key=p=>p.join(","),sorted=a=>enc(a.sort((a,b)=>a-b));
+function add(A,p,m,c){if(!c)return;let k=key(p),z=A.get(k);if(!z){z={p,m:new Map};A.set(k,z)}let v=(z.m.get(m)||0n)+c;if(v)z.m.set(m,v);else z.m.delete(m)}
+function apply(A){let C=new Map;for(let {p,m}of A.values()){let h=p.map((x,i)=>G*BigInt(x-16*(i===0))),E=shift-256n*G*G+h.reduce((s,x)=>s+x*x,0n);for(let [k,c]of m){let a=dec(k);add(C,p,k,c*(E+K*K*BigInt(a.length)));for(let i=0;i<L;i++)if(h[i])add(C,p,sorted([...a,i]),c*h[i]);for(let i=0;i<a.length;){let j=i+1;while(j<a.length&&a[j]===a[i])j++;add(C,p,enc(a.filter((_,r)=>r!==i)),c*K*K*h[a[i]]*BigInt(j-i));i=j}for(let d of [1,-1]){let q=Array(L);for(let i=0;i<L;i++)q[(i+d+L)%L]=p[i];add(C,q,sorted(a.map(i=>(i+d+L)%L)),-D*c)}}}return C}
+let A=new Map;for(let [i,p]of P.p.entries())add(A,p.map(x=>2*x),0,BigInt(P.q[i]));let S=[A];for(let i=1;i<=4;i++)S.push(apply(S[i-1]));let pack=A=>[...A.values()].filter(a=>a.m.size).map(a=>({p:a.p,m:[...a.m].map(([k,c])=>[k,String(c)])}));return S.map(pack)
+}

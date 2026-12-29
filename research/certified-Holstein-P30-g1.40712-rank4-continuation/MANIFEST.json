@@ -1,0 +1,16 @@
+{
+  "status": "author material PASS, independent review pending",
+  "lock": "c921855ec9da4894687ff436c13c918979a30c81",
+  "prior": "a2a31f8bee0abc0f65220083a5aae9568670f3c0",
+  "source": "5b4c2eef4e5b3ea1f0dbb55de7b5e9233acb0e36",
+  "note": "eed299688236b619b849c18d247d79165f94374f",
+  "code": "d1d9f16f8b9fd65c2f60f1c6af30d14dbf30e1e0",
+  "r5": "cd0557a733a31e9f382c2f68963aa60af2977e43",
+  "r67": "b49d397663ce994789c90dd4e249c3c379318595",
+  "redundant": "052ac6b3a61bc91c30e718d7197c0048c4bcf2a8",
+  "M": "6b15381a0dfbcb10c83a5c275970d4a8cfe86f0c",
+  "ritz": "5deee585339a20bc6681ebf2325ac34bea494042",
+  "controlRows": "be19faa27c1e0b8935c441dc7b19b5d6c6be0617",
+  "matrix": "1e0e6b1e2a6e219305ad8e43e67314da8d11ca6f",
+  "control": "686dfb91bb00b5f8836abbf6aedf6657cdab103c"
+}

@@ -2303,3 +2303,12 @@ Actual Atom/Mg_q0_s0_none_stu, core10 2e CPP-free scalar Stuttgart (not all-elec
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/Mg_q0_s0_none_stu | −.801373625806 Ha | −.801373625806 | Exact rank3 fixed s/p/d singlet scalar matched Rayleigh |
+
+
+## Actual Holstein P30 g=1.40712472795 rank-four full-domain Krylov continuation (December 28)
+
+Actual one spinless electron periodic30 t=1, ω=.5, literal g1.40712472795. Strongest prior rank3 U−4.238159692998, exact fixed 152 coherent base, unprojected H powers with same R=H+4.239; one additional cubic direction, no refit. Independently replayed 924509 alternate monomial full-domain contractions (152→274→396→518→640 charts), all 54 groups and redundant moment identities, 120-digit exponential and matrix intervals, explicit integer ray. **True fixed rank4 ray [−4.238166707529,−4.238166707528]**, U gain7.014530µt (strict fixed ray vs previous true ray ≥7.014529µt), 55.3833% of remaining nominal finite ED deficit closed (25% and5µ gates PASS). Remaining printed finite ED−4.2381723584221005 deficit5.6508941005µt, no ED beat and no rigorous ground-error claim. Matched same prior rank3 plus the fixed first row of prior audited top-two raw coherent profile set, U−4.238159831338, gain.138340µt NONWIN, rank4 Krylov advantage≥6.876189µt. Same added rank, raw cheaper, not equal compute; no strict internal top-one claim, new lower, phase or official record. [Independent FULL PASS](research/certified-Holstein-P30-g1.40712-rank4-continuation/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Holstein/chain_30_P_f1_w0.5_g1.40712 | −4.238166707528 t | −4.238166707528 | Full-domain fixed rank4 cubic Krylov continuation |
