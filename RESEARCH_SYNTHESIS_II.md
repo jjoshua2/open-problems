@@ -1609,3 +1609,8 @@ Actual O50 open honeycomb rhombus, prior exactly512 ground/512 first-positive st
 ## Kitaev O50 first positive line is corner concentrated, with normalization resolved (December 29 UTC)
 
 Exact all-ground local line weight sum over 20 dangling components .74621662981635452 (width5e−18); 76.8362% of this sum from four active corner components; deduplicated 18 active sites contain 91.9069% of normalized single-matter-mode norm. Two doubled corner colors mean local-component sum divided by .5 is a ratio not a probability. Uniform geometry controls .2 overall and .04 corner; about3.73× /14.33× enhancement, finite geometry only. This upgrades the binary selection rule to quantitative concentration, no all-frequency/coherent source or TDL phase statement. [Independent FULL PASS](research/certified-Kitaev-O50-local-first-line-weight-concentration/independent/README.md).
+
+
+## Open Kitaev first-line transfer eligibility: UNSCORED, not a failed hypothesis (December 29 UTC)
+
+The only other fully open rhombi in the actual catalogue are O98/O242; present full physical certificates bound ground vortex counts ≤9/36 and ≤18/100, not zero, and no full first positive gap/sector certificate is available. O72 is a different cylindrical geometry. Nominal exact energies and single-link flips do not exclude multivortex sectors. Thus no eligible heldout test of O50 corner concentration was attempted under the modest budget; it is **unscored because required physical-sector evidence is missing**, not evidence against transfer. [Source-only eligibility receipt](research/Kitaev-open-first-line-heldout-eligibility-unscored/eligibility.json). No off-list stand-in, no new proof or claim.

@@ -1,0 +1,120 @@
+{
+  "task": "Actual heldout open Kiteav O50 first-line transfer eligibility only; UNSCORED no eligible independently certified full first excitation",
+  "official": {
+    "honeycomb-7x7_98_O_K-1": {
+      "sha": "84a182eba2a5b41a3ffc7296255b5086b1fe6fd1",
+      "params": {
+        "K": -1,
+        "J": 0,
+        "Gamma": 0
+      },
+      "boundary": "O",
+      "cluster": "7 x 7 two-site unit cells (N = Lx x Ly x 2, arXiv:2112.08394 Table III footnote) on the 60-degree rhombus (A(m,n) bonded to B(m,n), B(m-1,n) and B(m,n-1), 0 <= m,n < 7), open boundaries: neither is printed in the source; the flux-free free-Majorana energy of this open patch reproduces the source's Exact column to all 8 printed digits, and the 120-degree rhombus does not (SWEEP.md, 2026-10-20; checks/exact-recompute-2026-10-families/, 2026-10-24)",
+      "n_sites": 98,
+      "rows": [
+        [
+          -71.94840226,
+          "Exact solution",
+          "exact"
+        ],
+        [
+          -71.14167704,
+          "DMRG",
+          "variational"
+        ],
+        [
+          -71.57919314,
+          "DMRG",
+          "variational"
+        ],
+        [
+          -71.24270426,
+          "DMRG²",
+          "projected"
+        ],
+        [
+          -71.52760986,
+          "DMRG²",
+          "projected"
+        ]
+      ]
+    },
+    "honeycomb-11x11_242_O_K-1": {
+      "sha": "811cf3c8f5c97e48fbc826e4b3f7e913d102b5f8",
+      "params": {
+        "K": -1,
+        "J": 0,
+        "Gamma": 0
+      },
+      "boundary": "O",
+      "cluster": "11 x 11 two-site unit cells (N = Lx x Ly x 2, arXiv:2112.08394 Table III footnote) on the 60-degree rhombus (A(m,n) bonded to B(m,n), B(m-1,n) and B(m,n-1), 0 <= m,n < 11), open boundaries: neither is printed in the source; the flux-free free-Majorana energy of this open patch reproduces the source's Exact column to all 8 printed digits, and the 120-degree rhombus does not (SWEEP.md, 2026-10-20; checks/exact-recompute-2026-10-families/, 2026-10-24)",
+      "n_sites": 242,
+      "rows": [
+        [
+          -182.23409732,
+          "Exact solution",
+          "exact"
+        ],
+        [
+          -175.22142616,
+          "DMRG",
+          "variational"
+        ],
+        [
+          -176.19664502,
+          "DMRG",
+          "variational"
+        ],
+        [
+          -180.16531918,
+          "DMRG²",
+          "projected"
+        ],
+        [
+          -180.73124102,
+          "DMRG²",
+          "projected"
+        ]
+      ]
+    },
+    "honeycomb-6x6_72_PO_K1": {
+      "sha": "3e13a1ec6a97a23eac19ef4b858819ee77c9d41a",
+      "params": {
+        "K": 1,
+        "J": 0,
+        "Gamma": 0
+      },
+      "boundary": "PO",
+      "cluster": "6 x 6 two-site unit cells on a cylinder, open along x and periodic along y (arXiv:2009.04129, Fig. 2(a))",
+      "n_sites": 72,
+      "rows": [
+        [
+          -54.4698474903,
+          "Exact solution",
+          "exact"
+        ]
+      ]
+    }
+  },
+  "registryI": "9e629d16c1bc262f2d64bacedff3ce5b1563408d",
+  "registryII": "7263bf803d60110cc59c15026320d91abc38bf47",
+  "lowerLedger": "961d004ee719cce297603f2a8621100c84ae9045",
+  "priorO50": "700116ecc107aaabd3e4db89dd613cbaae0e4c90",
+  "eligible": [],
+  "blockers": {
+    "O98": {
+      "cycles": 36,
+      "maxCertifiedGroundVortices": 9,
+      "rawLower": "-72.455202873867765",
+      "rawFluxFreeTrialUpper": "-71.948402524"
+    },
+    "O242": {
+      "cycles": 100,
+      "maxCertifiedGroundVortices": 18,
+      "rawLower": "-183.327866014388939",
+      "rawFluxFreeTrialUpper": "-182.234098080"
+    },
+    "O72": "cylinder K+1, different boundary and no certified flux-free ground"
+  },
+  "scope": "Larger catalog Exact labels are numerical energy calibrations, not complete physical-sector proofs in ledger. Single-edge flips alone do not exclude multivortex sectors. Existing site-Hermite XOR excludes only larger vortex counts. No feasible modest complete all-gauge replay (2^36 or 2^100) or certified gap; no conditional/off-list quantitative transfer attempted, no claim method failure."
+}
