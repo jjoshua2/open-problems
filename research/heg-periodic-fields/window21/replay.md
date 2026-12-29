@@ -68,3 +68,23 @@ For the spectral diagnostic, in the native subshell with the same INDEX run
 run_heg window21/triples.py fit "$INDEX"
 run_heg window21/triples.py test
 ```
+
+### Refit and stability series
+
+Use the outer shell with INDEX and VPY set and HEG_CORES exported. The launcher uses native subshells and starts JAX separately for each check.
+
+```bash
+nice -n 19 taskset -c "$HEG_CORES" bash window21/refits.sh refit star fine together
+(
+ source flex24/env.sh
+ export PYTHONPATH=range12:$PYTHONPATH
+ for k in star fine together; do
+   for r in 0 1; do
+     run_heg window21/bridge21.py refit "$k" "refitdraw$r" "${k}draw$r" "refit${k}br$r"
+   done
+ done
+ run_heg window21/tail21.py near rounds refit star fine together
+)
+```
+
+The first refit was launched with extend.py as of c565c1f64. Its nested OpenMP child initially inherited the main thread's first CPU. Affinity was restored during burn-in and the checked-in launcher explicitly supplies the four CPU IDs to each nested run. Only timing is comparable across machine builds. See the [refit note](density.md) for the failed numerical thresholds and recovery. The step counts, initial walkers and seeds are in each training receipt.

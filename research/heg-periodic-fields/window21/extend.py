@@ -12,7 +12,8 @@ from control import points,check
 
 TR=SRC/'train'
 HERE=TMP/'density'
-LABELS=['refit','star','fine','together','deeper','star2','refit2','together2','fine2']
+LABELS=['refit','star','fine','together','deeper','star2','refit2','together2','fine2',
+        'annular','annular2','restrained','restrained2','regular','regular2']
 SEED=21032000
 FLAGS=['--iters','60','--nw','2048','--burn','100','--clip','.2','--fast','.15']
 
@@ -87,7 +88,7 @@ def training(key):
     parent,d=starts()
     architecture=key.rstrip('2')
     src=HERE/(key+'start.npz')
-    if architecture in ('fine','together','deeper'):
+    if architecture in ('fine','together','deeper','annular','regular'):
         mod='grow.py' if architecture=='deeper' else 'finer.py'
         a,b=[HERE/(key+f'{h}.npz') for h in ('init','grown')]
         np.savez(a,**d)
@@ -95,12 +96,26 @@ def training(key):
         subprocess.run(args,check=True)
         with np.load(b,allow_pickle=False) as raw:
             d=dict(raw)
-    if architecture in ('star','together'):
+    if architecture in ('star','together','annular','regular','restrained'):
         d=star(d,parent.model.cell)
     np.savez(src,**d)
     ctrl=verify_start(parent,d)
     seed=SEED+i
-    args=command(str(TR/'train.py'),str(src),str(path),*FLAGS,'--seed',str(seed))
+    runner=TR/'train.py'
+    options=list(FLAGS)
+    if architecture in ('annular','restrained','regular'):
+        options+=['--wall','.3','--guide','.5']
+    if architecture=='annular':
+        from tied import check as test_tie,patch
+        import shutil
+        p={k[2:]:v for k,v in d.items() if k.startswith('p_')}
+        ctrl['tie']=test_tie(engine.Engine(parent.model.instance,p),p,d['x'])
+        print('radial constraints',ctrl['tie'],flush=True)
+        runner=TR/(key+'train.py')
+        shutil.copyfile('window21/tied.py',TR/'tied.py')
+        patch(TR/'train.py',runner)
+    ctrl['trainer']=sha(runner)
+    args=command(str(runner),str(src),str(path),*options,'--seed',str(seed))
     tick=time.monotonic()
     with (HERE/(key+'.log')).open('x') as log:
         subprocess.run(args,stdout=log,check=True)

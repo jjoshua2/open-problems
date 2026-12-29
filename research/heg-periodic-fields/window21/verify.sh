@@ -14,7 +14,7 @@ here=$PWD/window21/data
 dir=$PWD/work/window21
 key=$1
 case "$key" in
-    rounds|refit*|star*|fine*|together*|deeper) source=$dir/rounds/state.py ;;
+    rounds|refit*|star*|fine*|together*|deeper|annular*|regular*|restrained*) source=$dir/rounds/state.py ;;
     *) source=$PWD/window21/"$key".py ;;
 esac
 cmd=$2
@@ -28,6 +28,7 @@ arg=(--instance-file "$here/instance30.json" --state "jax:$source:build" --param
 worker=(--heg-workers "${JOBS:-2}" --chunk-size "${CHUNK:-2}" --heg-residuals)
 case "$cmd" in
     point) action=(window21/point.py "$source" "$key") ;;
+    signed) action=(window21/signed21.py "$source" "$key") ;;
     probe) action=("$INDEX/verify.py" probe "${arg[@]}" --seed "$seed" --out "$run.json") ;;
     screen) action=("$INDEX/verify.py" score "${arg[@]}" --seed "$seed" --out "$run.json"
         --min-samples "${COUNT:-4096}" "${worker[@]}" --progress "$run.progress" --max-hours "${HOURS:-2}" "${@:4}") ;;

@@ -55,26 +55,26 @@ def estimate(A,B):
                      m[...,7]/np.sqrt(x*y),kin,a-b-kin],axis=-1)
 
 
-def jack(U,V):
+def jack(U,V,est=estimate):
     a,b=U.mean((0,1)),V.mean((0,1))
     one=lambda u:(u.sum(0)-u)/(len(u)-1)
-    ra=estimate(one(U.mean(1)),b)
-    rb=estimate(a,one(V.mean(1)))
-    return estimate(a,b),ra,rb
+    ra=est(one(U.mean(1)),b)
+    rb=est(a,one(V.mean(1)))
+    return est(a,b),ra,rb
 
 
 def errors(ra,rb):
     return np.sqrt(sum((len(x)-1)*x.var(0) for x in (ra,rb)))
 
 
-def describe(U,V):
-    z,ra,rb=jack(U,V)
+def describe(U,V,est=estimate,names=NAMES):
+    z,ra,rb=jack(U,V,est)
     chain=errors(ra,rb)
     splits=[]
     for i in (0,1):
         def subset(x,k):
             return x[k::2] if i==0 else np.split(x,2,axis=1)[k]
-        a,b=[jack(subset(U,k),subset(V,k)) for k in (0,1)]
+        a,b=[jack(subset(U,k),subset(V,k),est) for k in (0,1)]
         err=(np.hypot(errors(*a[1:]),errors(*b[1:])) if i==0 else
              errors(a[1]-b[1],a[2]-b[2]))
         splits.append(np.stack([a[0]-b[0],err],1))
@@ -87,7 +87,7 @@ def describe(U,V):
         J=[]
         for d in np.eye(len(A)):
             h=1.e-16
-            v=estimate(A+1j*h*d*(i==0),B+1j*h*d*(i==1))
+            v=est(A+1j*h*d*(i==0),B+1j*h*d*(i==1))
             J.append(v.imag/h)
         J=np.stack(J)
         influence=(M-M.mean((0,1)))@J
@@ -100,7 +100,7 @@ def describe(U,V):
         parts.append(dict(ac=ac,influenceVariance=influence.var((0,1)),
                           absolute=np.quantile(abs(influence),[.99,.999,1],axis=(0,1))))
     out={}
-    for i,k in enumerate(NAMES):
+    for i,k in enumerate(names):
         errs={b:np.sqrt(v[i]) for b,v in blocks.items() if 2*b<=min(U.shape[1],V.shape[1])}
         out[k]=dict(value=[z[i],chain[i]],blocks=errs,maxBlockSE=max(errs.values()),
                     lagSE=np.sqrt(sum(lag)[i]),start=splits[0][i],time=splits[1][i])
