@@ -1,0 +1,4 @@
+function receipt(){let P=10n**15n,L=-182144981911579n,LU=-182143930639084n,H=-500000000000000n,hm=-625000000000000n,U=-745965543027000n,N=L+H,NU=LU+H,C=2077647890n,A=1605076730n,Gs=10696402340n,As=1323893670n,Gp=10112388530n,Ap=1140520200n;
+let n=360n*A*As*Ap+32n*C*As*Ap+32n*Gs*A*Ap+32n*Gp*A*As,d=A*As*Ap,K=(n+d-1n)/d;let alloc=[['L','L',2n*L],['L','H',N],['L','E',L],['H','L',N],['H','H',hm],['H','E',H],['E','L',L],['E','H',H],['E','E',0n]].map(([x,y,e])=>({x,y,e:String(e),gap:String(e-U)}));if(alloc.filter(x=>x.x+x.y!=='LH'&&x.x+x.y!=='HL').some(x=>BigInt(x.e)<=NU))throw Error('neutral');
+let D=1000n,error=15n*P/D+K*P/(D*D),finite=N-error,margin=finite-U;if(N-U<60000000000000n||margin<45000000000000n)throw Error('gate');return Object.fromEntries(Object.entries({L,LU,H,hm,U,N,NU,n,d,K,error,finite,margin,asymptoticMargin:N-U,alloc}).map(([k,v])=>[k,typeof v==='bigint'?String(v):v]))}
+console.log(JSON.stringify(receipt(),null,2));

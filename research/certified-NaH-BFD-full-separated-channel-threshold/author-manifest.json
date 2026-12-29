@@ -1,0 +1,19 @@
+{
+  "files": {
+    "README.md": "39b68fe03eeb4596e4480b244d35d1b0d076a1ff",
+    "verify.js": "31a1586d34a3735d1587824355816384bd1bc1b5",
+    "rows.json": "3fdbbfc4bf7bcf5bd1986636051753655a06de66",
+    "source-receipt.json": "d4afe73c0e6e8d67dd93d728af3c36b7bc6c25d5"
+  },
+  "atomicPeer": "e3a60d815490d121a65ae1696aeab9e2bb3a0719",
+  "moleculePeer": "d1e9f84e89110b3a5665823f51a42a7d4ed68aaa",
+  "hydridePeer": "cbdbb75352baf798cd5e7a2bf7f422d35031f5d8",
+  "methodPeer": "146d2c7ad9702b69242f28d28cb48ba13c3a2457",
+  "methodArchive": "d3bb135dadad6fa234e18956485635e54a83665c",
+  "source": "dcaaaef05a2eb7020e989c728b67681fab89c0e9",
+  "atomic": "7d228a359b9da4c47ce4ee1db4dd05092d81f21b",
+  "table": "606657eb3e5aa186e2431bdcedb6f04866d1739e",
+  "upper": "72bb741cdc4dd9b2ca632a46562644053c528456",
+  "lower": "961d004ee719cce297603f2a8621100c84ae9045",
+  "physical": "bcc4c381480582c5886adc83cedb99e6df867394"
+}

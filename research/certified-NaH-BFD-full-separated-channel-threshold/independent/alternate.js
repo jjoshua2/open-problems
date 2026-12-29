@@ -1,0 +1,6 @@
+function alternate(){
+const T=10n**15n,R=(n,d=1n)=>[n,d],gcd=(a,b)=>{while(b)[a,b]=[b,a%b];return a},red=x=>{let g=gcd(x[0]<0n?-x[0]:x[0],x[1]);return[x[0]/g,x[1]/g]},add=(a,b)=>red([a[0]*b[1]+a[1]*b[0],a[1]*b[1]]),cmp=(a,b)=>a[0]*b[1]-b[0]*a[1];let mom=red(add(add(R(6n,32n),R(48n,64n)),R(480n,384n)));if(cmp(mom,R(35n,16n))||cmp(R(mom[1],mom[0]),R(3n,8n))<=0n)throw Error("H-");
+let lib=-182144981911579n,liu=-182143930639084n,H=-T/2n,hm=-5n*T/8n,U=-745965543027000n,floors={L:lib,H,E:0n},N=lib+H,NU=liu+H,alloc=[];for(let x of ["L","H","E"])for(let y of ["L","H","E"]){let e=x===y&&x==="H"?hm:floors[x]+floors[y];if(x+y!=="LH"&&x+y!=="HL"&&e<=NU)throw Error("unique neutral");alloc.push({x,y,e:String(e),gap:String(e-U)})}
+let coef=[[2077647890n,1605076730n],[10696402340n,1323893670n],[10112388530n,1140520200n]].reduce((s,[g,k])=>add(s,R(32n*g,k)),R(360n));let K=(coef[0]+coef[1]-1n)/coef[1],error=15n*T/1000n+K*T/1000000n,finite=N-error;if(K!==944n||N-U<6n*T/100n||finite-U<45n*T/1000n)throw Error("gates");return JSON.parse(JSON.stringify({moment:mom,coef,K,alloc,N,NU,error,finite,margin:finite-U,asymptoticMargin:N-U},(_,v)=>typeof v==="bigint"?String(v):v))}
+
+if(typeof require==='function'&&require.main===module)console.log(JSON.stringify(alternate(),null,2));
