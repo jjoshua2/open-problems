@@ -1,0 +1,49 @@
+{
+  "seeds": [
+    181215301,
+    181215302
+  ],
+  "instance_id": "Heisenberg/pyrochlore-2x2x4_64_P",
+  "inputs": [
+    "--state",
+    "c:host.so",
+    "--params",
+    "state.dat",
+    "--chunk-size",
+    "4096",
+    "--host-chunk",
+    "8192"
+  ],
+  "provenance": {
+    "instance_sha256": "1d57afc2a3195a1d5a15c54e1fd38e4197a7f6cf92385de7092f4b07a3076bcb",
+    "verifier_sha256": "e6680c16050e097738f1121f4908113bd103770598fee4cccc7a11643a25a8f2",
+    "verifier_commit": "26ecd95d430f5f2b24f21cb1c4c84410a74cd510",
+    "dependencies": {
+      "python": "3.12.16",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "netket": "3.23.0",
+      "jax": "0.8.3",
+      "jaxlib": "0.8.3",
+      "flax": "0.12.6",
+      "h5py": "3.16.0"
+    },
+    "spin_guide_sha256": "e76d12f52d0cf78a56becb7985c3d1df9a73c6493f31e7c5d0457578d6ee121c",
+    "spin_compact": true,
+    "framework": "c",
+    "entry_point": null,
+    "state_file_sha256": "3f888b3575f4d22e3ce68ab4815a75aa4108958178b7b5cec7a6338b2fcc9750",
+    "checkpoint_sha256": "5a5984a582c656d5c9a8dc30c45fbf6483cc84a85dbf0c6496f66595319ceddc",
+    "kernel_sha256": null,
+    "refresh": false,
+    "spin_burn": null,
+    "spin_chains": null
+  },
+  "instance_file": "/workspace/scratch/884ce9528569/runner4/instances/Heisenberg/pyrochlore-2x2x4_64_P.json",
+  "reference_file": "configs.npz",
+  "reference_sha256": "f2a9d0b8c9b2508132eea61be92d3cc4ed26754da0cb0f0c6111bf9b71880a56",
+  "mode": "research",
+  "max_hours": 4.0,
+  "spin_guide": "../sp/64.npz",
+  "spin_diagnostics": true
+}
