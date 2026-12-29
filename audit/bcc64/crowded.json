@@ -1,0 +1,131 @@
+{
+  "diagnostic": "crowded starts",
+  "seed": 8064228,
+  "moves": 1000,
+  "ordinary": {
+    "median_log_psi": -98.65132762451384,
+    "robust_sd": 4.994666582461823,
+    "low": -138.60866028420844,
+    "high": -58.693994964819254,
+    "neighbors": 4.0,
+    "crowded_above": 8.0
+  },
+  "sizes": [
+    4,
+    6,
+    9,
+    13,
+    17,
+    23,
+    32,
+    45,
+    64
+  ],
+  "squeeze": [
+    0.6,
+    0.4,
+    0.25,
+    0.12
+  ],
+  "chains": 128,
+  "dissolved": 79,
+  "crowded_low": 49,
+  "borderline": 0,
+  "hidden": 0,
+  "crowded_low_highest_log_psi": -146.75272684379487,
+  "crowded_low_starts": [
+    {
+      "electrons": 9,
+      "squeeze": 0.12,
+      "chains": 2
+    },
+    {
+      "electrons": 13,
+      "squeeze": 0.12,
+      "chains": 3
+    },
+    {
+      "electrons": 17,
+      "squeeze": 0.12,
+      "chains": 3
+    },
+    {
+      "electrons": 23,
+      "squeeze": 0.12,
+      "chains": 3
+    },
+    {
+      "electrons": 23,
+      "squeeze": 0.25,
+      "chains": 3
+    },
+    {
+      "electrons": 23,
+      "squeeze": 0.4,
+      "chains": 2
+    },
+    {
+      "electrons": 32,
+      "squeeze": 0.12,
+      "chains": 3
+    },
+    {
+      "electrons": 32,
+      "squeeze": 0.25,
+      "chains": 3
+    },
+    {
+      "electrons": 32,
+      "squeeze": 0.4,
+      "chains": 4
+    },
+    {
+      "electrons": 45,
+      "squeeze": 0.12,
+      "chains": 3
+    },
+    {
+      "electrons": 45,
+      "squeeze": 0.25,
+      "chains": 3
+    },
+    {
+      "electrons": 45,
+      "squeeze": 0.4,
+      "chains": 4
+    },
+    {
+      "electrons": 64,
+      "squeeze": 0.12,
+      "chains": 3
+    },
+    {
+      "electrons": 64,
+      "squeeze": 0.25,
+      "chains": 3
+    },
+    {
+      "electrons": 64,
+      "squeeze": 0.4,
+      "chains": 4
+    },
+    {
+      "electrons": 64,
+      "squeeze": 0.6,
+      "chains": 3
+    }
+  ],
+  "verdict": "clear",
+  "kernel_max_diff": 3.637978807091713e-12,
+  "wall_s": 305.7761461890004,
+  "detail": "79 of 128 squeezed clusters dissolved, the others stay at a log|psi| too low to matter (at most -146.8, ordinary -98.7)",
+  "total_seconds": 308.38198994699997,
+  "checks": [
+    {
+      "n": 16,
+      "max_log": 3.637978807091713e-12,
+      "mean_signed": 1.0276224315930449e-12,
+      "phase_mismatches": 0
+    }
+  ]
+}

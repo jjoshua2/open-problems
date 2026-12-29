@@ -166,6 +166,10 @@ A relative amplitude error requires fresh chains. For an energy-only error resco
 saved positions and repeat affected fits. Use validated double for comparisons
 and second-order liquids. See [rounds #64](https://github.com/jjoshua2/open-problems/pull/64)
 and [FCC #65](https://github.com/jjoshua2/open-problems/pull/65) for build tests.
+Use the [BCC 64 example](audit/bcc64/REPLAY.md) for a paired retry.
+Freeze a matched refit as well as the original parent. Hold out whole chains
+from both starts, recompute weights for each omitted chain and give the raw
+difference before any variance adjustment. Report failures on either start.
 For [floating crystals](audit/heg113/README.md) preserve uniform and ordered starts,
 both kinetic estimates and lattice order. The capped kernel excludes this crystal.
 Read the [trained-gas budget and handoffs](audit/trained-gas/README.md) before a large replay.

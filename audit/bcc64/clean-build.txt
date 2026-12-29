@@ -1,0 +1,8 @@
+N=69, max |float - double| = 6.26822e-05 microHa/e
+BCC double, max kinetic gap vs JAX = 6.69615e-11 microHa/e
+BCC float, max kinetic gap vs JAX = 3.86644e-05 microHa/e
+N=113, max |float - double| = 1.87095e-05 microHa/e
+136 double, max log gap 9.771e-11, max gradient gap 2.9e-11
+136 float, max log gap 9.783e-11, max gradient gap 2.901e-11
+181 double, max log gap 3.865e-11, max gradient gap 3.647e-11
+181 float, max log gap 3.865e-11, max gradient gap 3.644e-11
