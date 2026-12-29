@@ -1,0 +1,12 @@
+__pycache__/
+screen
+direct
+runs/*.bin
+runs/*.ckpt
+src/research/gas-pair-amplitude/engine/energy
+src/research/gas-pair-amplitude/engine/train
+src/research/gas-pair-amplitude/engine/crowd
+src/research/gas-pair-amplitude/engine/value
+src/research/gas-pair-amplitude/engine/dump
+src/research/gas-pair-amplitude/engine/pairdiff
+src/research/gas-pair-amplitude/engine/matrices

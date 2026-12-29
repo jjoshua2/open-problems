@@ -1,0 +1,3 @@
+{'u': (2, 33), 'y': (2, 33), 's': (2, 12), 't': (2, 12), 'v': (12, 12), 'a': (12, 12), 'z': (12, 12), 'r': (12, 12), 'd': (12, 12), 'm': (5,)}
+JAX vs engine ln|psi|: median 3.1e-15, max 7.4e-14; sign relation [1.]
+kept 64 of 256 rows within 1e-8
