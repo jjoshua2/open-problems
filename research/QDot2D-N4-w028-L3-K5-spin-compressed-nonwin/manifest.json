@@ -1,0 +1,28 @@
+{
+  "status": "AUTHOR strict and strongest material NONWIN",
+  "files": {
+    "prelock.txt": "489458807ccad1017a9b38cfe99537e3ebfef442",
+    "README.md": "72dedf51f5fb17fa819bff0a2f2b75f499234079",
+    "verify.js": "0308a4d5af65c09d1f756965db85b91e31f74abb",
+    "rows.json": "640ab545347fd2e13fccad45356b0bb9f11aee0d",
+    "source-receipt.json": "934b6d82be8f467eb3bc583d1a04a465d2c00f4e"
+  },
+  "source": {
+    "repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "path": "data/QDot2D/harmonic_4_O_3_1_w0.28.json",
+    "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "main": "d48f26710805c00d7bc0c21ed1c2e00cc5f6b262",
+    "pinned": "d48f26710805c00d7bc0c21ed1c2e00cc5f6b262",
+    "sourceEqual": true,
+    "physicalI": "9e629d16c1bc262f2d64bacedff3ce5b1563408d",
+    "physicalII": "eea8c388875c96c8aea6de81674ee218f574d5c3",
+    "uppers": "b2eb36ce960f663426006cfc7a6f24c4767d1c4c",
+    "priorU": "1ecc06b7fb228b6bbac0ed05290e38850e930efe",
+    "priorS1": "976895be45f0ba30180d4e3b760e48dd52f8df28",
+    "priorL2": "b66aa9720fa2f0f11fc416b9a262092cbca3fbee",
+    "priorL0even": "1d36227b6479f9a9b5e51ace636876b06f28cfc6",
+    "oldGeom": "7c900a028b677d9eec4846d58617e068cadf8f83",
+    "oldL3Taylor": "d2bd9fd1aa03b22ce814e8103859f2493c2224c8"
+  },
+  "supersedesClericalOnly": "c8267e2bd26c3b42cd39af7d0874fe560a03147d"
+}
