@@ -1,0 +1,98 @@
+== op_verify.py score, seed 1 (seed 1, first sampler) ==
+[score] Hubbard/square_64_P_25_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 4.0 h; seed 1
+[score] burn-in 256/256 sweeps per chain, 0.1 min
+[score] local-energy check (block 0): max |dE| 1.42e-14, pass True
+[score] 8192 samples, 1.1 min, E_total -58.637388, sigma_total 0.0137
+[score] 16384 samples, 2.0 min, E_total -58.628837, sigma_total 0.00952
+[score] 24576 samples, 2.8 min, E_total -58.623926, sigma_total 0.00942
+[score] 32768 samples, 3.7 min, E_total -58.620835, sigma_total 0.00727
+[score] 40960 samples, 4.6 min, E_total -58.619087, sigma_total 0.00726
+[score] 49152 samples, 5.5 min, E_total -58.619879, sigma_total 0.00716
+[score] 57344 samples, 6.3 min, E_total -58.616693, sigma_total 0.00732
+[score] 65536 samples, 7.2 min, E_total -58.617631, sigma_total 0.0051
+[score] 73728 samples, 8.1 min, E_total -58.619829, sigma_total 0.00496
+[score] 81920 samples, 9.0 min, E_total -58.618266, sigma_total 0.00491
+[score] 90112 samples, 9.9 min, E_total -58.617429, sigma_total 0.00516
+[score] 98304 samples, 10.7 min, E_total -58.618477, sigma_total 0.00516
+[score] 106496 samples, 11.6 min, E_total -58.622894, sigma_total 0.00598
+[score] 114688 samples, 12.4 min, E_total -58.623214, sigma_total 0.00555
+[score] 122880 samples, 13.3 min, E_total -58.622718, sigma_total 0.00521
+[score] 131072 samples, 14.2 min, E_total -58.622347, sigma_total 0.00501
+[score] E/site -0.91597417 +- 7.8e-05, status warn, qualified True, 131072 samples, 0.24 h
+seed 1: status warn, qualified True, state_hash dbb4544a710c4b4a, wall 0.24 h
+  chains           pass  M = 64
+  rhat             pass  max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0014
+  ess              pass  ESS bulk 126076, tail 116965, IAT 1.01
+  sigma_agreement  pass  sigma max/min over (IAT, blocking, chain means) = 1.01
+  thermalisation   pass  Geweke z +0.24, halves z +1.00, MSER cut 0.0% (z +0.00)
+  tails            warn  Hill tail index 2.44 (sqrt-n 2.44, 0.1% 2.45)
+  acceptance       pass  mean 0.9995, chain min 0.9990, last/first 1.00, frozen chains 0
+  modes            pass  high-log|psi| chains 0.000 at +0.00, weight 0
+
+== op_verify.py score --second, seed 3 (seed 3, `--second`) ==
+[score] Hubbard/square_64_P_25_8: second sampler: hop (graph distance <= 2) 0.50 + site exchange 0.50, 128 chains; budget 131072 samples; cap 4.0 h; seed 3
+[score] burn-in 256/256 sweeps per chain, 0.1 min
+[score] local-energy check (block 0): max |dE| 0.00e+00, pass True
+[score] 16384 samples, 1.6 min, E_total -58.600837, sigma_total 0.00974
+[score] 32768 samples, 2.9 min, E_total -58.607438, sigma_total 0.00688
+[score] 49152 samples, 4.2 min, E_total -58.613207, sigma_total 0.00694
+[score] 65536 samples, 5.5 min, E_total -58.613850, sigma_total 0.00538
+[score] 81920 samples, 6.9 min, E_total -58.613866, sigma_total 0.00502
+[score] 98304 samples, 8.2 min, E_total -58.614299, sigma_total 0.00506
+[score] 114688 samples, 9.5 min, E_total -58.614511, sigma_total 0.00514
+[score] 131072 samples, 10.9 min, E_total -58.615476, sigma_total 0.0036
+[score] E/site -0.91586681 +- 5.6e-05, status warn, qualified True, 131072 samples, 0.18 h
+seed 3: status warn, qualified True, state_hash dbb4544a710c4b4a, wall 0.18 h
+  chains           pass  M = 128
+  rhat             pass  max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0040
+  ess              pass  ESS bulk 127625, tail 122998, IAT 1.02
+  sigma_agreement  pass  sigma max/min over (IAT, blocking, chain means) = 1.01
+  thermalisation   pass  Geweke z +1.18, halves z +0.46, MSER cut 0.5% (z -1.55)
+  tails            warn  Hill tail index 2.50 (sqrt-n 2.53, 0.1% 2.50)
+  acceptance       pass  mean 0.9990, chain min 0.9990, last/first 1.00, frozen chains 0
+  modes            pass  high-log|psi| chains 0.000 at +0.00, weight 0
+
+== op_verify.py combine ==
+{
+ "instance_id": "Hubbard/square_64_P_25_8",
+ "verifier": "op-verify 1 (qrec_verify v1.13)",
+ "variants": [
+  "first",
+  "second"
+ ],
+ "second_sampler": true,
+ "agreement_sigmas": 1.113935748175288,
+ "energy_per_site": -0.9159033608065791,
+ "sigma_per_site": 4.5669194464384746e-05,
+ "energy_total": -58.61781509162106,
+ "sigma_total": 0.0029228284457206237,
+ "target": {
+  "energy_per_site": -0.914828125,
+  "sigma_per_site": 1.6109375e-05,
+  "method": "VMC",
+  "reference": "[code](https://github.com/varbench/methods/blob/main/scripts/Hubbard/square_64_P_25_8/mVMC/mVMC.sh)"
+ },
+ "gap": -0.0011753418781031563,
+ "new_record": true,
+ "below_estimates": [
+  {
+   "energy_per_site": -0.913753125,
+   "bound_type": "projected",
+   "method": "FN-GFMC"
+  }
+ ],
+ "problems": [],
+ "verified": true,
+ "claim_ready": true
+}
+
+== op_verify.py logpsi-check (d512739, macOS CPU, Python 3.12; separate from the GPU scores) ==
+16 random fixed-filling configurations (NumPy default_rng(17)); reference pf_state.make_logpsi with conv_impl=conv and loop Pfaffian, vs. the host wrapper with PF_CHUNK=PF_MIN_CHUNK=16.
+{
+ "n": 16,
+ "max_abs_dlog_abs": 1.2301271112846734e-13,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "python",
+ "isolation": "child process without namespaces (QMBL_CHILD_SANDBOX=0)"
+}

@@ -1,0 +1,85 @@
+{
+ "entry": "submissions/Hubbard/square_64_P_25_4/2026-12-16_alkaplan-devin_pfaffian-ls",
+ "instance_id": "Hubbard/square_64_P_25_4",
+ "system": "NeuralHubbard Pfaffian backflow + one Lanczos step (Devin)",
+ "team": "Alex Kaplan / Devin",
+ "ai_involvement": "ai",
+ "ai_model": "Devin (Cognition AI)",
+ "harness": "Devin",
+ "energy_per_site": -1.1307372,
+ "sigma_per_site": 0.0000158,
+ "remeasured": {
+  "energy_per_site": -1.1307268358489937,
+  "sigma_per_site": 0.000015947253439784345,
+  "agreement_sigmas": 0.462
+ },
+ "measured": "2026-12-28",
+ "verifier": "op-verify 1 (qrec_verify v1.14.1)",
+ "target_at_measurement": {
+  "energy_per_site": -1.13048,
+  "sigma_per_site": 0.00008,
+  "method": "VAFQMC",
+  "reference": "Levy, Morales & Zhang, Automatic Order Detection and Restoration Through Systematically Improvable Variational Wave Functions, Phys. Rev. Research 6, 013237 (2024), arXiv:2308.08594"
+ },
+ "gap_at_measurement": -0.00022751397636408297,
+ "new_record_at_measurement": true,
+ "verified": true,
+ "flags": [],
+ "measurements": [
+  {
+   "seed": 2086141047,
+   "energy_per_site": -1.1307340069393454,
+   "sigma_per_site": 0.00002183152769147826,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 12671.065065253992,
+   "state_hash": "2befe0c159cdf938",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.1)"
+  },
+  {
+   "seed": 648147463,
+   "energy_per_site": -1.1307186320286915,
+   "sigma_per_site": 0.000023350683609761597,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 12663.340543748986,
+   "state_hash": "2befe0c159cdf938",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.1)"
+  }
+ ],
+ "compute": {
+  "hardware": "1x NVIDIA H100 80GB (SR training, evaluations and verifier measurements, Modal)",
+  "gpu_hours": 14,
+  "cpu_core_hours": null,
+  "notes": "about 1.3 H100-hours of SR training, 6.7 of LS evaluations, symmetry tests and verifier-path timing (mostly on 16- and 8-block variants), 5.6 of the two verifier measurements (2.82 h and 2.76 h); warm start from NeuralHubbard's released 16x16 state"
+ },
+ "licence": "Apache-2.0 AND MIT",
+ "links": {
+  "code": "https://github.com/alkaplan/qmbl-hubbard-8x8/tree/4440c4b9d9349f334367bc055375c724a43eb431",
+  "checkpoint": "https://github.com/alkaplan/qmbl-hubbard-8x8/raw/4440c4b9d9349f334367bc055375c724a43eb431/u4-nf50/state.npz",
+  "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/Hubbard_square_64_P_25_4_2026-12-16_alkaplan-devin_pfaffian-ls.npz",
+  "paper": null,
+  "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/33"
+ },
+ "second_measurement": {
+  "seed": 843466104,
+  "energy_per_site": -1.1307467642191904,
+  "sigma_per_site": 0.000023651914335018086,
+  "status": "warn",
+  "qualified": true,
+  "n_samples": 131072,
+  "wall_s": 12668.289261572994,
+  "state_hash": "2befe0c159cdf938",
+  "variant": "second",
+  "verifier": "op-verify 1 (qrec_verify v1.14.1)",
+  "measured": "2026-12-28",
+  "paired_with_seed": 2086141047,
+  "agreement_sigmas": 0.396,
+  "claim_ready": true,
+  "problems": []
+ }
+}

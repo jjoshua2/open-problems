@@ -1,0 +1,28 @@
+system: "B1-projected backflow with spin exchange"
+team: "scidis"
+contact: "https://github.com/OleSpjeldnas"
+ai_involvement: "human+ai"
+ai_model: "Gemini 4 Neon, GPT-6.3 Astra"
+harness: "Codex CLI"
+instance: "Hubbard/square_64_P_22_4"
+energy_per_site: -1.1858080656276633
+sigma_per_site: 7.4408378379090314e-06
+sigma_method: "chains"
+samples: 262144
+state:
+  framework: "flax"
+  entry_point: "qmbl/code/wave5_hubbard_insight/hub22_u4/model.py:build"
+  build: null
+  kernel: null
+  adapter: null
+  code_url: "https://github.com/OleSpjeldnas/scidis-discoveries/tree/0d5a5884a8385e6699b47e127bedb723a60a3ddc"
+  checkpoint_url: "https://github.com/OleSpjeldnas/scidis-discoveries/releases/download/qmbl-wave4a-wave5-2026-12-20/hubbard64_22_4.msgpack"
+  checkpoint_sha256: "d812afe1a6011bec07b4b0beca27ab9dbd23d9285db4dcb1beadefd1b37780fa"
+  licence: "MIT"
+compute:
+  hardware: "1 NVIDIA A100-SXM4-40GB on Google Colab"
+  gpu_hours: 0.516073715
+  cpu_core_hours: null
+  notes: "Sum of both verifier score wall times on cuda:0. Excludes training, development and CPU work."
+paper: null
+date: "2026-12-20"

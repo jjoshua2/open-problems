@@ -1,0 +1,68 @@
+{
+ "entry": "submissions/TFIsing/chain_8_P_0.5/2026-12-18_jjoshua2_exact-ed",
+ "instance_id": "TFIsing/chain_8_P_0.5",
+ "system": "Exact diagonalization ground-state table (Grok Bot)",
+ "team": "jjoshua2",
+ "ai_involvement": "ai",
+ "ai_model": "Grok Bot",
+ "harness": "Grok Bot",
+ "energy_per_site": -1.0636352793925345,
+ "sigma_per_site": null,
+ "remeasured": {
+  "energy_per_site": -1.0636352793925345,
+  "sigma_per_site": 0,
+  "agreement_sigmas": 0
+ },
+ "measured": "2026-12-26",
+ "verifier": "op-verify 1 (qrec_verify v1.14.1)",
+ "target_at_measurement": {
+  "energy_per_site": -1.0636352793925357,
+  "sigma_per_site": null,
+  "method": "ED",
+  "reference": "jjoshua2, https://github.com/jjoshua2/quantum-many-body-leaderboard @ bc8530a3 (exact diagonalization, folder exact-chain-2026-12-17; unpublished, QMBL pull request #30)"
+ },
+ "gap_at_measurement": 1.0438004888849006e-15,
+ "new_record_at_measurement": false,
+ "verified": true,
+ "flags": [],
+ "measurements": [
+  {
+   "seed": 2523438981,
+   "energy_per_site": -1.0636352793925345,
+   "sigma_per_site": 0,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 4.467537057999834,
+   "state_hash": "0916e561c1077b72",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.1)"
+  },
+  {
+   "seed": 342792854,
+   "energy_per_site": -1.0636352793925345,
+   "sigma_per_site": 0,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 3.9194509639996795,
+   "state_hash": "0916e561c1077b72",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.1)"
+  }
+ ],
+ "compute": {
+  "hardware": "CPU virtual machine (1 CPU core), no GPU",
+  "gpu_hours": 0,
+  "cpu_core_hours": 0.02,
+  "notes": "Dense diagonalization of the 256-dimensional Hamiltonian plus two official op_verify.py v1.11 scores (seeds 171217 and 171218)."
+ },
+ "licence": "Apache-2.0",
+ "links": {
+  "code": "https://github.com/jjoshua2/open-problems/tree/509e2ba6f8de729100dad58f12b4cf7055c1ef42",
+  "checkpoint": "https://github.com/jjoshua2/open-problems/raw/509e2ba6f8de729100dad58f12b4cf7055c1ef42/qmbl-other-families/states/TFIsing_chain_8_P_0.5/state.msgpack",
+  "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/TFIsing_chain_8_P_0.5_2026-12-18_jjoshua2_exact-ed.msgpack",
+  "paper": null,
+  "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/68"
+ }
+}

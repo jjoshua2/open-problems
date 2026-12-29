@@ -121,7 +121,10 @@ const flags = v.verified ? [] : [...(v.problems ?? ["did not verify"])];
 if (!unmeasured && E < v.energy_per_site && !(agreement <= AGREE_SIGMAS))
   flags.push(`the submitted energy ${E} lies ${agreement.toFixed(2)} combined error bars below QMBL's re-measurement ${v.energy_per_site} (at most ${AGREE_SIGMAS})`);
 const gap = t ? (E - t.energy_per_site) / Math.abs(t.energy_per_site) : null;
-const record = !flags.length && (t ? t.energy_per_site - E > RECORD_SIGMAS * Math.hypot(S ?? 0, t.sigma_per_site ?? 0) : v.new_record ?? null);
+// The rounding allowance of the agreement test also here (2026-12-29): an energy equal to an exact target sat 2e-15
+// below it by rounding (#67) and is no record.
+const record = !flags.length && (t ? t.energy_per_site - E > RECORD_SIGMAS * Math.hypot(S ?? 0, t.sigma_per_site ?? 0)
+  + DETERMINISTIC_RTOL * Math.abs(t.energy_per_site) : v.new_record ?? null);
 const result = {
   entry: `submissions/${rel.join("/")}`,
   instance_id: id,

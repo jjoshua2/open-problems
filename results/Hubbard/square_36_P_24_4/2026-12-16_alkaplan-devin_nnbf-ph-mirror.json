@@ -1,0 +1,80 @@
+{
+ "entry": "submissions/Hubbard/square_36_P_24_4/2026-12-16_alkaplan-devin_nnbf-ph-mirror",
+ "instance_id": "Hubbard/square_36_P_24_4",
+ "system": "NNBF B1 projected, particle-hole mirror (Devin)",
+ "team": "Alex Kaplan / Devin",
+ "ai_involvement": "ai",
+ "ai_model": "Devin (Cognition AI)",
+ "harness": "Devin",
+ "energy_per_site": 0.14858133,
+ "sigma_per_site": 0.0000207,
+ "remeasured": {
+  "energy_per_site": 0.14858080053616826,
+  "sigma_per_site": 0.00002005695683293369,
+  "agreement_sigmas": 0.018
+ },
+ "measured": "2026-12-29",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "target_at_measurement": null,
+ "gap_at_measurement": null,
+ "new_record_at_measurement": null,
+ "verified": true,
+ "flags": [],
+ "measurements": [
+  {
+   "seed": 1000493486,
+   "energy_per_site": 0.14859806546976756,
+   "sigma_per_site": 0.000028553564228068055,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 4510.972451083013,
+   "state_hash": "9437013a343bdf40",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  },
+  {
+   "seed": 1366357782,
+   "energy_per_site": 0.1485639846730123,
+   "sigma_per_site": 0.00002817977059343806,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 8335.902452460956,
+   "state_hash": "9437013a343bdf40",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  }
+ ],
+ "compute": {
+  "hardware": "1x NVIDIA H100 80GB (SR training, evaluations and verifier measurements, Modal)",
+  "gpu_hours": 8,
+  "cpu_core_hours": null,
+  "notes": "no training for this instance: the state is the particle-hole mirror of the verified square_36_P_12_4 state (its training is in the same repository). About 5.8 H100-hours for two first-sampler measurements (2.84 h, 2.95 h; seed 22 not in the claim), 1.6 for a cancelled --second run at --chunk-size 64, 0.8 for the --second measurement at --chunk-size 1024"
+ },
+ "licence": "Apache-2.0",
+ "links": {
+  "code": "https://github.com/alkaplan/qmbl-hubbard-6x6/tree/518bb45c860c41193e6c230aa1db1daf732a3b91",
+  "checkpoint": "https://github.com/alkaplan/qmbl-hubbard-6x6/raw/518bb45c860c41193e6c230aa1db1daf732a3b91/ph-nf48/state_ph.msgpack",
+  "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/Hubbard_square_36_P_24_4_2026-12-16_alkaplan-devin_nnbf-ph-mirror.msgpack",
+  "paper": null,
+  "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/37"
+ },
+ "second_measurement": {
+  "seed": 2835286630,
+  "energy_per_site": 0.14852878566308117,
+  "sigma_per_site": 0.000029190143399783167,
+  "status": "warn",
+  "qualified": true,
+  "n_samples": 131072,
+  "wall_s": 2873.206678358023,
+  "state_hash": "9437013a343bdf40",
+  "variant": "second",
+  "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+  "measured": "2026-12-29",
+  "paired_with_seed": 1000493486,
+  "agreement_sigmas": 1.697,
+  "claim_ready": true,
+  "problems": []
+ }
+}
