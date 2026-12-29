@@ -1,0 +1,25 @@
+{
+  "actual": "Holstein/chain_8_A_f4_w1_g1.5",
+  "source": "050366553bf46df294ff7cc8c4b03c5c10ea1b43",
+  "ledger": "963b8226eb6d732570ce8e9f962392aff436b621",
+  "priorU": "-11.388161391493",
+  "priorUpperProof": "research/certified-Holstein-AP8-centered-rank-variational-upper/independent/README.md",
+  "physicalLedgers": [
+    "9e629d16c1bc262f2d64bacedff3ce5b1563408d",
+    "1cc4d135251fa5a4ae1dd12785b6454aed8f8"
+  ],
+  "method": "Physical unshifted Holstein AP8 spinless fixed4, t=omega=1,g=3/2; actual onebody T has -1 bulk and +1 AP seam, many-body CAR signs all -1 fixed even N but use physical onebody gauge. Electron-all-phonon separable product class with arbitrary electronic mixed/correlated and phonon mixed/entangled internal allowed: complete square over mean ρ_i gives E>=Tr(Tγ)-(9/4)sumρ², 0<=γ<=I trace4. Uniform quarter bins i=0..3, l=i/4,u=(i+1)/4, closed cells sum lower<=4<=sum upper exact; matched half bins i=0..1. Concave negative square lower chord −(9/4)(l+u)ρ+(9/4)lu. Full onebody spectral KyFan sum4 lowest. Exact matrix scaled256: diagonal −(576/q)(2i+1), bulk−256,seam+256, q=4 or2. D8 permutations with sign gauge restoration, all compatible bins enumerated canonical lex/min baseq and multiplicity. Exact determinant recurrence open path leading minors, full cycle determinant with seam transposition minor and two cycle permutations; sign at infinitesimal λ−ε for zero principal pivots via exact integer polynomial most significant leading sign, sign variations give #eig strictly below λ. Fixed integer λ bracket[-2048,2048], bisection largest integerλ with count<=k (k=0..3), next count>k, lower tickλ/256; reuse count cache, no adaptive precision. Bound per cell add constant9 sum i(i+1)/(4q²). Min all cells, exact rational common denominator. Full local number filter trace closure and finite energy convergence required for separable mixtures, no physical oscillator cutoff.",
+  "gates": {
+    "primary": "separable class floor >= -11.20 t",
+    "matched": "quarter minus half floor >= .05 t",
+    "stretch": "floor >= -11.0 t",
+    "simple": "ordinary full completed square floor -14.25 from AP kinetic >-5.25 and -9"
+  },
+  "caps": {
+    "cellsPerArm": 65536,
+    "representativesPerArm": 5000,
+    "eigenTestsPerArm": 260000,
+    "tickDen": 256
+  },
+  "stop": "No grid/cap/precision expansion. If count cap exceeded stop unscored. Only infer every actual ground density nonseparable across whole electronic/all phonons if floor>same-H U, no magnitude/spatial/phase/TDL."
+}

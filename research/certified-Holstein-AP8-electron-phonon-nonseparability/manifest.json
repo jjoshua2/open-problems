@@ -1,0 +1,95 @@
+{
+  "actual": "Holstein/chain_8_A_f4_w1_g1.5",
+  "path": "research/certified-Holstein-AP8-electron-phonon-nonseparability/",
+  "status": "candidate full nonseparable class PASS peer pending",
+  "quarterParts": [
+    {
+      "path": "quarter-rows/0.json",
+      "start": 0,
+      "count": 300
+    },
+    {
+      "path": "quarter-rows/300.json",
+      "start": 300,
+      "count": 300
+    },
+    {
+      "path": "quarter-rows/600.json",
+      "start": 600,
+      "count": 300
+    },
+    {
+      "path": "quarter-rows/900.json",
+      "start": 900,
+      "count": 300
+    },
+    {
+      "path": "quarter-rows/1200.json",
+      "start": 1200,
+      "count": 300
+    },
+    {
+      "path": "quarter-rows/1500.json",
+      "start": 1500,
+      "count": 300
+    },
+    {
+      "path": "quarter-rows/1800.json",
+      "start": 1800,
+      "count": 300
+    },
+    {
+      "path": "quarter-rows/2100.json",
+      "start": 2100,
+      "count": 300
+    },
+    {
+      "path": "quarter-rows/2400.json",
+      "start": 2400,
+      "count": 300
+    },
+    {
+      "path": "quarter-rows/2700.json",
+      "start": 2700,
+      "count": 300
+    },
+    {
+      "path": "quarter-rows/3000.json",
+      "start": 3000,
+      "count": 300
+    },
+    {
+      "path": "quarter-rows/3300.json",
+      "start": 3300,
+      "count": 300
+    },
+    {
+      "path": "quarter-rows/3600.json",
+      "start": 3600,
+      "count": 97
+    }
+  ],
+  "priorPeerREADME": "ed9600d68fe23dd15549e53fc458fe0486c1bfd7",
+  "files": {
+    "prelock.json": "db9bbd337dbaac81b6408243ddf733f13f0b2334",
+    "README.md": "a6df8b6e6fa37240caadff448162ab01e805fe38",
+    "verify.js": "752c4ff37306ae5f301cbd1b8c2d490b09f01e95",
+    "summary.json": "76191a9879c461d66c682a0f9c54a5df1d1ca7af",
+    "zero-cases.json": "cb7ef621ff30d28e05c80910ca5361bf2a39baed",
+    "half-rows.json": "4a4e36f06510893e9686fb6bf892303785fb778e",
+    "source.json": "b3b1bc38014e3da54810ed4d8c703ecb2de31405",
+    "quarter-rows/0.json": "50315ed00bf563270a2492529208f796ed075da6",
+    "quarter-rows/300.json": "a14490eda5f5ea027e48be2a15a8354be9789070",
+    "quarter-rows/600.json": "046713123b2d597a1de37a4560f4048226ecc30d",
+    "quarter-rows/900.json": "c3428c4e6e5ca03913d46ae914d58afaf29182b8",
+    "quarter-rows/1200.json": "4ca5a2d55ba6d89225e5c81a2b434c331ccf11f7",
+    "quarter-rows/1500.json": "98c1666d00da963757ad42094c609eda09aa0513",
+    "quarter-rows/1800.json": "a892feb480f685332b390e268f84df7441e00c38",
+    "quarter-rows/2100.json": "006c6bfaa808b1abbec3f5e96383a76df79c7348",
+    "quarter-rows/2400.json": "aab68468d954da866623ce8030e385d11faa6bf0",
+    "quarter-rows/2700.json": "a6c94f6e3bf8370ca04debd9cec3942fac2e32e2",
+    "quarter-rows/3000.json": "4ee8064d4c174b2e588dde69818f72cf5d0f1033",
+    "quarter-rows/3300.json": "a4026947934b75a7a80297c48232e9886026c02f",
+    "quarter-rows/3600.json": "4978c8f6d0ab01d766a196a0659657ed64c73eed"
+  }
+}

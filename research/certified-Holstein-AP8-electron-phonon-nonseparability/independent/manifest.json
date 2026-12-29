@@ -1,0 +1,84 @@
+{
+  "author": "35eccc055626621cca648023bb9425aaa2b3938e",
+  "path": "research/certified-Holstein-AP8-electron-phonon-nonseparability/independent/",
+  "status": "FULL PASS every ground density nonseparable",
+  "verifiedBanks": {
+    "half": "4a4e36f06510893e9686fb6bf892303785fb778e",
+    "zero": "cb7ef621ff30d28e05c80910ca5361bf2a39baed",
+    "quarter": [
+      {
+        "start": 0,
+        "count": 300,
+        "sha": "50315ed00bf563270a2492529208f796ed075da6"
+      },
+      {
+        "start": 300,
+        "count": 300,
+        "sha": "a14490eda5f5ea027e48be2a15a8354be9789070"
+      },
+      {
+        "start": 600,
+        "count": 300,
+        "sha": "046713123b2d597a1de37a4560f4048226ecc30d"
+      },
+      {
+        "start": 900,
+        "count": 300,
+        "sha": "c3428c4e6e5ca03913d46ae914d58afaf29182b8"
+      },
+      {
+        "start": 1200,
+        "count": 300,
+        "sha": "4ca5a2d55ba6d89225e5c81a2b434c331ccf11f7"
+      },
+      {
+        "start": 1500,
+        "count": 300,
+        "sha": "98c1666d00da963757ad42094c609eda09aa0513"
+      },
+      {
+        "start": 1800,
+        "count": 300,
+        "sha": "a892feb480f685332b390e268f84df7441e00c38"
+      },
+      {
+        "start": 2100,
+        "count": 300,
+        "sha": "006c6bfaa808b1abbec3f5e96383a76df79c7348"
+      },
+      {
+        "start": 2400,
+        "count": 300,
+        "sha": "aab68468d954da866623ce8030e385d11faa6bf0"
+      },
+      {
+        "start": 2700,
+        "count": 300,
+        "sha": "a6c94f6e3bf8370ca04debd9cec3942fac2e32e2"
+      },
+      {
+        "start": 3000,
+        "count": 300,
+        "sha": "4ee8064d4c174b2e588dde69818f72cf5d0f1033"
+      },
+      {
+        "start": 3300,
+        "count": 300,
+        "sha": "a4026947934b75a7a80297c48232e9886026c02f"
+      },
+      {
+        "start": 3600,
+        "count": 97,
+        "sha": "4978c8f6d0ab01d766a196a0659657ed64c73eed"
+      }
+    ]
+  },
+  "files": {
+    "README.md": "229479ea8407ae5d1c2c58b17873435d4941099c",
+    "alternate.js": "6eec188cd78e915530e7733b85a8d60ffc2305a7",
+    "summary.json": "76191a9879c461d66c682a0f9c54a5df1d1ca7af",
+    "controls.js": "8a527366a3c44fdeb6cd78ef35d8105b55f6c0f0",
+    "controls.json": "ccb00e91ee386713e57a1ddc721e1e522c48021e",
+    "source.json": "529329e96a813641217801cc88a22ab31e8aa8b4"
+  }
+}

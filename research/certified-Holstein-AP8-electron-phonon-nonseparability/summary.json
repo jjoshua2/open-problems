@@ -1,0 +1,49 @@
+{
+  "gaugeChecks": 128,
+  "detChecks": 18,
+  "half": {
+    "q": 2,
+    "cells": 256,
+    "valid": 256,
+    "reps": 30,
+    "tests": 1067,
+    "zeroTests": 3,
+    "best": -2958,
+    "bestMask": 85,
+    "bestBins": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ]
+  },
+  "quarter": {
+    "q": 4,
+    "cells": 65536,
+    "valid": 55306,
+    "reps": 3697,
+    "tests": 141742,
+    "zeroTests": 68,
+    "best": -2808,
+    "bestMask": 13107,
+    "bestBins": [
+      0,
+      3,
+      0,
+      3,
+      0,
+      3,
+      0,
+      3
+    ]
+  },
+  "matchedTicks": 150,
+  "strictGapFloor12": "419411391493",
+  "primary": true,
+  "stretch": true,
+  "matched": true
+}

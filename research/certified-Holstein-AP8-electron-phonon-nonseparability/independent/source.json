@@ -1,0 +1,97 @@
+{
+  "src": [
+    {
+      "ref": "main",
+      "sha": "050366553bf46df294ff7cc8c4b03c5c10ea1b43",
+      "actual": "Holstein/chain_8_A_f4_w1_g1.5",
+      "params": {
+        "t": 1,
+        "w": 1,
+        "g": 1.5,
+        "spinless": true,
+        "N": 4
+      },
+      "boundary": "A",
+      "rows": [
+        [
+          "VMC",
+          -11.3848,
+          0.0008,
+          "variational"
+        ],
+        [
+          "GFMC",
+          -11.388,
+          0.016,
+          "exact"
+        ],
+        [
+          "VMC",
+          -10.6912,
+          0.0016,
+          "variational"
+        ],
+        [
+          "VMC",
+          -11.2872,
+          0.0024,
+          "variational"
+        ],
+        [
+          "VMC",
+          -11.21072,
+          0.00024,
+          "variational"
+        ]
+      ]
+    },
+    {
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "050366553bf46df294ff7cc8c4b03c5c10ea1b43",
+      "actual": "Holstein/chain_8_A_f4_w1_g1.5",
+      "params": {
+        "t": 1,
+        "w": 1,
+        "g": 1.5,
+        "spinless": true,
+        "N": 4
+      },
+      "boundary": "A",
+      "rows": [
+        [
+          "VMC",
+          -11.3848,
+          0.0008,
+          "variational"
+        ],
+        [
+          "GFMC",
+          -11.388,
+          0.016,
+          "exact"
+        ],
+        [
+          "VMC",
+          -10.6912,
+          0.0016,
+          "variational"
+        ],
+        [
+          "VMC",
+          -11.2872,
+          0.0024,
+          "variational"
+        ],
+        [
+          "VMC",
+          -11.21072,
+          0.00024,
+          "variational"
+        ]
+      ]
+    }
+  ],
+  "priorN": "986039225380062289405360240",
+  "prior4H": "-44916695347883793825573159200",
+  "U": "-11388161391493"
+}

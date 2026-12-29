@@ -1,0 +1,90 @@
+[
+  {
+    "sha": "050366553bf46df294ff7cc8c4b03c5c10ea1b43",
+    "url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Holstein/chain_8_A_f4_w1_g1.5.json",
+    "id": "Holstein/chain_8_A_f4_w1_g1.5",
+    "params": {
+      "t": 1,
+      "w": 1,
+      "g": 1.5,
+      "spinless": true,
+      "N": 4
+    },
+    "rows": [
+      [
+        "VMC",
+        -11.3848,
+        0.0008,
+        "variational"
+      ],
+      [
+        "GFMC",
+        -11.388,
+        0.016,
+        "exact"
+      ],
+      [
+        "VMC",
+        -10.6912,
+        0.0016,
+        "variational"
+      ],
+      [
+        "VMC",
+        -11.2872,
+        0.0024,
+        "variational"
+      ],
+      [
+        "VMC",
+        -11.21072,
+        0.00024,
+        "variational"
+      ]
+    ]
+  },
+  {
+    "sha": "050366553bf46df294ff7cc8c4b03c5c10ea1b43",
+    "url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/8f93cdc52874c5da118c520485f6ce9b5d2eda16/data/Holstein/chain_8_A_f4_w1_g1.5.json",
+    "id": "Holstein/chain_8_A_f4_w1_g1.5",
+    "params": {
+      "t": 1,
+      "w": 1,
+      "g": 1.5,
+      "spinless": true,
+      "N": 4
+    },
+    "rows": [
+      [
+        "VMC",
+        -11.3848,
+        0.0008,
+        "variational"
+      ],
+      [
+        "GFMC",
+        -11.388,
+        0.016,
+        "exact"
+      ],
+      [
+        "VMC",
+        -10.6912,
+        0.0016,
+        "variational"
+      ],
+      [
+        "VMC",
+        -11.2872,
+        0.0024,
+        "variational"
+      ],
+      [
+        "VMC",
+        -11.21072,
+        0.00024,
+        "variational"
+      ]
+    ]
+  }
+]
