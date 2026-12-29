@@ -40,3 +40,5 @@ pr: https://github.com/jjoshua2/verifier/pull/9
 | Regression checks | Collector, comparator, pair, HEG and research tests | 150 passed with an opt-in full Hubbard case skipped. Nine focused comparisons passed after the reporting change, including overflow and incorrect-row guards. |
 
 **Decision.** Ship earlier timeout and nonfinite exits, reduced gate storage and opt-in diagnostics. No change to production derivatives, tolerances or sampler independence. Check the accelerated backend separately on fresh real transitions and include the cost of final checks. No sampled variance result or large 3D speed measurement here.
+
+**Planning addendum.** The [per-score calculation](../audit/heg-reference/README.md#can-both-scores-fit) uses the same archived timings and the actual 50-move burn increments. With a compiled first path and the original second derivative calculation the second score alone projects to 18.05 hours. At minimum burn its local energy cost must drop from 0.895 to below 0.1232 s/sample to fit the default clock, even before other overhead. This is arithmetic on the same evidence, with no new experiment or score.

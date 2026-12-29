@@ -15,6 +15,31 @@ The estimate uses 65536 times each energy cost plus 378936 batches of log-amplit
 
 **Next test for the fcc owner.** Keep the fast engine optional. Time a complete transition, a full block of each sampler, the independent replays and peak RSS on actual 2D and 3D inputs. Use the same core budget for each comparison. Log-amplitude calls account for about 88% of the fast projection. Making local energies free could save at most another 18 minutes in this model. Measure one-electron moves first. Any cache must invalidate all dependencies of the changed electron, including backflow. Replay fresh accepted and rejected proposals. Check amplitudes, relative phase, kinetic, gradient norm and Ewald total separately with the packaged state. Keep failed, interrupted and accelerated evidence visible. Do not disable the closing checks.
 
+## Can both scores fit?
+
+**The four-hour sampling cap applies separately to each score.** Using the compiled amplitude time for both moves and the compiled energy only for the first score projects 0.48 hours for the first and **18.05 hours** for the second with the original finite differences. That is 18.53 hours combined, excluding closing gates. This is a scenario using the four-core timings above. No pair was run.
+
+[budget.py](budget.py) follows [the sampling loop](../../verifier/qrec_verify/continuum.py) at 2.7.2 defaults. The archived timing model above used the unrounded warm-up counts. The scorer rounds warm-up up to multiples of 50, yielding 60,668 and 318,318 minimum transitions. The maximum affordable time per energy is the remaining seconds after movement divided by 65,536. Real overhead reduces that allowance.
+
+| Second burn relative to minimum | Moves including sampling | Seconds available per energy under four hours |
+|---|---:|---:|
+| 1× | 318,318 | 0.12319 |
+| 2× | 578,218 | 0.04437 |
+| 3× | 838,168 | Moves alone exceed the budget |
+
+**Trial for the accelerated backend.** Preserve two distinct energy paths. Test the existing second Laplacian using signed or complex compiled wavefunction values on displaced points. For 114 electrons in 2D this takes 457 evaluations per sample including the center. At the tiled amplitude rate that component alone projects to 0.071 s/sample. This excludes gradients, Ewald, displacements, transfers, repeat checks and other overhead. Measure these costs before extrapolating. The existing second path also needs the gradient norm. Keep independent packaged-state replays on fresh positions because both fast paths would share the same amplitude implementation. Check near nodes, crossings and contacts. A numerical disagreement or missing component calls for diagnosis before promotion.
+
+Run these from the audit directory. Use seconds per complete transition of 128 chains and seconds per full energy per sample. Measure the two samplers separately on the intended hardware. Replace the minimum burn with the actual multiplier from each pilot. For a different cell, supply all four timings.
+
+```sh
+python3 budget.py
+python3 budget.py --burn2 2
+python3 budget.py --electrons "$N" --move1 "$ALL" --move2 "$ONE" \
+  --energy1 "$FIRST" --energy2 "$SECOND" --burn1 "$B1" --burn2 "$B2"
+```
+
+**Compare accuracy per hour.** Freeze the same state, use independent seeds and run each move family separately. Record time, peak RSS, burn, retained samples, mixing, tails and reliable blocked standard errors. For consistent estimates compare wall seconds × SE² in matching units and check the scatter across repeats. Report time through final gates too. Exclude unreliable errors from ranking and preserve failures. This comparison measures sampling efficiency. It cannot test for a shared bias.
+
 ## Accuracy experiment
 
 Used the [frozen checkpoint and fixture](https://github.com/jjoshua2/open-problems/tree/6d7eb07f0cf95efee78fc71d1397a9fcdfdde990/research/heg2d-ladder/claude-pair-motion/square_114_P_57_57_30) and 64-bit JAX. The [archived reverse-mode check](https://github.com/jjoshua2/open-problems/blob/6d7eb07f0cf95efee78fc71d1397a9fcdfdde990/research/heg2d-ladder/claude-pair-motion/square_114_P_57_57_30/checks/compare-evaluators.json) agrees with the supplied kinetic reference within 1.17e−11 Ha over all 20 rows. I evaluated the submitted wavefunction at displaced positions, in chunks of four. No trajectories were fitted or selected.
