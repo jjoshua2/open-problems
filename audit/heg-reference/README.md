@@ -1,5 +1,7 @@
 # Electron gas verification · December 29
 
+[Actual transitions, signed displacements and a tested C++ summation patch](PILOT.md) now supplement these estimates. Start there for worker timings.
+
 ## What the accelerated benchmark tells us
 
 The [timing log](../../log/2026-12-29-X-heg-kernel-timing-CLAUDE.md) compares implementations on 16 recorded configurations at `HEG2D/square_114_P_57_57_30`. I checked the [raw arrays and timing loops](https://github.com/jjoshua2/open-problems/tree/6d7eb07f0cf95efee78fc71d1397a9fcdfdde990/research/heg2d-ladder/claude-pair-motion/timing). The largest absolute difference between the compiled and reverse-mode energies is 9.95e−14 Ha total. Against the finite differences it is 3.207e−6 Ha total, or 0.0281 µHa/e. The signed mean of finite differences minus compiled is −3.026e−7 Ha total.
