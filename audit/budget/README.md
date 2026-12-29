@@ -6,6 +6,8 @@ Two inventories answer different questions. The **32 experiment summaries** grou
 
 ## The 32 flags
 
+**Follow-up at [465545cd](https://github.com/jjoshua2/open-problems/tree/465545cdb6376462ed9367e1b08d46abdb6c86e6).** Reviewed five edited sources across four summaries. No protocol category or reported energy changed. E-398 used two patched samplers per cell, including block saves. E-450 still has only the first patched sampler. E-419 confirms eight comparison samples per accelerated run at rs 5 and 10. In E-420 the rs 30 comparison now also reports 16 ordinary and four compressed inputs. The other densities retain their own coverage. See [all five reviews](reviews.csv).
+
 The [source inventory](sources.csv) records 98 distinct logs across 99 citations. E-290 and E-291 share one. I compared each pinned Git blob with the review snapshot. Seven changed. I read the final updates, separated budget from evaluator and sampler coverage, and retained the earlier source pins. The audit describes the available reports. I did not rerun any simulations.
 
 | Evidence at review | Summaries | IDs |
@@ -67,6 +69,6 @@ python3 library/audit_evidence.py
 python3 -m unittest discover -s library -p 'test_*triage*.py'
 ```
 
-Each `budget_audit` in [experiments.jsonl](../../data/experiments.jsonl) has a date, revision and scope. Source links in the export include pinned versions and changed follow-ups. The audit checks for further changes to reviewed local logs. For each future review, preserve the original revision and update the reviewed blob and note together. Use `git rev-parse REVISION:log/FILENAME.md` to get the blob ID. Check the current entry, code and checkpoint separately.
+Each `budget_audit` in [experiments.jsonl](../../data/experiments.jsonl) has a date, revision and scope. Source links in the export include pinned versions and changed follow-ups. For later reviews, keep the original snapshot intact. Read the diff and append a row to [reviews.csv](reviews.csv) with the previous reviewed blob, new commit, new blob and decision. Use `git rev-parse REVISION:log/FILENAME.md` to get the blob ID. Triage checks the review sequence and flags subsequent edits or missing logs. Check the current entry, code and checkpoint separately.
 
 For new entries record sampler variants, evaluator revision, samples completed, seeds, warnings and scorecards. Reserve `passed` in [our-results.csv](../../data/our-results.csv) for full unchanged local pairs. Keep `deterministic` for exact contractions. The [map](../../README.md) classifies one value per cell. The [entry table](../../RESULTS.md) can include several PRs per cell. A label change alone never changes an energy or the official measurement status.

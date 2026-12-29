@@ -66,30 +66,54 @@ def load(root=ROOT):
     return rows, logs
 
 
+def reviewed_sources(manifest):
+    """Replay dated reviews without erasing the original audit or silently skipping edits."""
+    with manifest.open(encoding="utf-8", newline="") as file:
+        items = {item["path"]: item for item in csv.DictReader(file)}
+    updates = manifest.with_name("reviews.csv")
+    if updates.exists():
+        with updates.open(encoding="utf-8", newline="") as file:
+            for update in csv.DictReader(file):
+                path = update["path"]
+                item = items.get(path)
+                if not item or item["reviewed_blob"] != update["previous_blob"]:
+                    raise ValueError(f"{path}: review does not extend the previous snapshot")
+                if (not all(re.fullmatch("[0-9a-f]{40}", update[key] or "")
+                            for key in ("revision", "reviewed_blob"))
+                        or update["reviewed_blob"] == update["previous_blob"]
+                        or not (update["note"] or "").strip()):
+                    raise ValueError(f"{path}: check the review revision, blob and note")
+                item.update(reviewed_blob=update["reviewed_blob"], revision=update["revision"],
+                            review_note=update["note"])
+    return items.values()
+
+
 def annotate_sources(root, rows, logs):
     """Compare reviewed local text with the dated evidence snapshot, offline."""
     manifest = root / "audit/budget/sources.csv"
     if not manifest.exists():
         return
-    with manifest.open(encoding="utf-8", newline="") as file:
-        for item in csv.DictReader(file):
-            path = item["path"]
-            raw = logs.get(path, "").encode("utf-8")
-            # Git blob IDs here are change detectors, never an authenticity check.
-            blob = hashlib.sha1(b"blob %d\0" % len(raw) + raw, usedforsecurity=False).hexdigest()
-            for key in item["ids"].split():
-                row = rows[key]
-                src = next((x for x in row["sources"] if x["path"] == path
-                            and x["commit"] == item["source_commit"]), None)
-                if not src or not row.get("budget_audit"):
-                    raise ValueError(f"{key}: check source pin in {manifest}")
-                if item["source_blob"] != item["reviewed_blob"]:
-                    src["followup"] = row["budget_audit"]["revision"]
-                if path not in logs or blob != item["reviewed_blob"]:
-                    src["needs_review"] = True
-                for field in ("report_kind", "archive", "match"):
-                    if item[field]:
-                        src[field] = item[field]
+    for item in reviewed_sources(manifest):
+        path = item["path"]
+        raw = logs.get(path, "").encode("utf-8")
+        # Git blob IDs here are change detectors, never an authenticity check.
+        blob = hashlib.sha1(b"blob %d\0" % len(raw) + raw, usedforsecurity=False).hexdigest()
+        for key in item["ids"].split():
+            row = rows[key]
+            src = next((x for x in row["sources"] if x["path"] == path
+                        and x["commit"] == item["source_commit"]), None)
+            if not src or not row.get("budget_audit"):
+                raise ValueError(f"{key}: check source pin in {manifest}")
+            src.pop("needs_review", None)
+            if item["source_blob"] != item["reviewed_blob"] or item.get("revision"):
+                src["followup"] = item.get("revision") or row["budget_audit"]["revision"]
+            if item.get("review_note"):
+                src["review_note"] = item["review_note"]
+            if path not in logs or blob != item["reviewed_blob"]:
+                src["needs_review"] = True
+            for field in ("report_kind", "archive", "match"):
+                if item[field]:
+                    src[field] = item[field]
 
 
 def sources(row):
@@ -380,6 +404,8 @@ def search(words, rows, logs, root=ROOT, limit=3):
             if src.get("report_kind"):
                 label += " · " + src["report_kind"] + " " + src.get("archive", "")
             desc.append(f"{path} @ {src['commit'][:10]}{label}")
+            if src.get("review_note"):
+                desc.append("Review · " + src["review_note"])
         group = {"E": "Experiments", "F": "Failure archive", "V": "Overtaken"}[key[0]]
         add(group if key in selected else "Linked experiments", selected.get(key, 1) + int(bool(r)), key,
             "\n    ".join(desc))

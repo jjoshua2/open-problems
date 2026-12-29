@@ -18,7 +18,9 @@ Use [AGENTS.md](AGENTS.md) as the shared instructions. Put this **one prompt** i
 
 **December 29 update.** [Research-stable 2.8.0](VERIFICATION.md#what-changed-in-28) adds [harmonic quantum dots](audit/qdot/README.md). Check the 80 research inputs and prior bounds before dispatch. Use `verify.py pair` for new jobs. Keep active pairs pinned.
 
-[114-electron kernel pilot](audit/heg-reference/PILOT.md) · [3D timing correction and worker prompts](audit/swarm/verifier-followup.md) · [Previous swarm and failure reviews](audit/swarm/README.md)
+[184-electron cache, timings and accuracy](audit/incremental/README.md) · [Where variance reduction paid off](audit/variance/README.md) · [Current worker prompts and 113-electron audit](audit/swarm/continuum-followup.md)
+
+[114-electron kernel pilot](audit/heg-reference/PILOT.md) · [3D timing correction](audit/swarm/verifier-followup.md) · [Previous swarm and failure reviews](audit/swarm/README.md)
 
 [Search prior work](TRIAGE.md) by cell, method or ID. Export a searchable snapshot with `python3 library/triage_report.py ../review.html`.
 

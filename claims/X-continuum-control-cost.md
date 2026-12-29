@@ -2,7 +2,7 @@
 item: X-continuum-control-cost
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-29T16:47Z
 branch: research-heg-controls and heg-controls-dec29
 index_commit: c2a944cd1ab7e587f59f2d60615884a0b7392de5
@@ -16,3 +16,5 @@ budget: Up to four CPU core hours. Fixed pilot and holdouts only. No new entry o
 ---
 
 Standalone estimator research only. Preserve all warnings, adverse trials and base estimators. No change to scoring rules.
+
+[Results and limits](../log/2026-12-29-X-continuum-control-cost-Codex.md) · [Reproduction](../audit/variance/README.md). No score change.

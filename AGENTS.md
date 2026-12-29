@@ -66,6 +66,8 @@ Use the [launch and handoff prompts](SWARM.md) across harnesses. Dated reports d
 Use the [claim steps](README.md#1-claim-it) and [template](claims/TEMPLATE.md). Write searchable
 `system` and `method` fields, closest prior IDs, pinned control, change, minimum useful effect,
 uncertainty rule and stop budget. Run `python3 library/triage.py --check-claim "$claim"`.
+For multiple cells list the scope up front and copy that exact `system` header into each log.
+Put the measured ID on each attempt. Reserve added cells separately before expanding a live job.
 Wait for a successful push and check overlap again. If another worker got there first, release
 your duplicate or agree on distinct tests. Append dated progress and pause conditions on long jobs.
 Keep one status in the opening `---` header. Release unused scope promptly. If the same environment
@@ -95,6 +97,9 @@ Read [setup and commands](VERIFICATION.md#setup). From the experiment directory 
   Preserve partial runs, failed gates and skipped checks. Never reroll for a pass or rank by unreliable SE.
 - Report reduced, patched and accelerated runs separately. Two first samplers, repeated seeds and
   resubmissions cannot establish an independent pair. Keep solver estimates separate from verified gains.
+  For [variance tests](audit/variance/README.md) fit on a separate pilot. Log raw and adjusted
+  estimates, paired shift, chain errors and cost including the pilot. Keep raw scores, sample
+  counts, failures and warnings intact. An adjusted estimate is diagnostic only.
   For large spin states check [batching](VERIFICATION.md#what-changed-in-26) and probability diagnostics.
   Make scorer changes in `jjoshua2/verifier` first.
 
@@ -142,6 +147,10 @@ Record actual step and block timings, closing-check cost and peak RSS separately
 Before a large HEG pair, [check the two sampler budgets separately](audit/heg-reference/README.md#can-both-scores-fit)
 using measured move and energy times. See the [signed displacement pilot](audit/heg-reference/PILOT.md)
 for cancellation and cost limits and the [184-electron timing correction](audit/swarm/verifier-followup.md).
-Keep the independent second derivative method.
+For cached moves use the [184-electron replay](audit/incremental/README.md). Match accepted and
+rejected proposals, spin sectors, wrapping, refreshes and sign crossings against fresh rebuilds.
+Record the actual backend and kinetic method per sampler even if a wrapper prints an inherited
+label. Compare potential and kinetic terms separately. Keep the second derivative calculation
+independent. Use the two-step check only as a diagnostic. Check the [current handoff](audit/swarm/continuum-followup.md).
 If a score stops early, log `failed_stage`, `n_samples` and `partial_energy_rows`. Preserve the
 original pair. A partial window contributes no energy estimate.

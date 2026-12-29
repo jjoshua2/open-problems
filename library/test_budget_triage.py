@@ -3,6 +3,8 @@ from collections import Counter
 import csv
 import json
 import unittest
+from pathlib import Path
+from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 import audit_evidence as evidence
@@ -10,6 +12,24 @@ import triage as t
 
 
 class BudgetTriage(unittest.TestCase):
+    def test_followup_review_must_extend_snapshot(self):
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            manifest = root / "sources.csv"
+            manifest.write_text("path,reviewed_blob\na.md,"+"1"*40+"\n")
+            updates = root / "reviews.csv"
+            fields = "path,previous_blob,revision,reviewed_blob,note\n"
+            first = f"a.md,{'1'*40},{'a'*40},{'2'*40},First review\n"
+            second = f"a.md,{'2'*40},{'b'*40},{'3'*40},Second review\n"
+            updates.write_text(fields+first+second)
+            row, = t.reviewed_sources(manifest)
+            self.assertEqual(row["reviewed_blob"], "3"*40)
+            self.assertEqual(row["review_note"], "Second review")
+            for invalid in (second, first+first, first.replace("First review", "")):
+                updates.write_text(fields+invalid)
+                with self.assertRaises(ValueError):
+                    t.reviewed_sources(manifest)
+
     def test_review_coverage_and_followups(self):
         rows, logs = t.load()
         summary = t.audit(rows, logs)
