@@ -1,0 +1,31 @@
+{
+  "actual": "tV/square_36_P_13_10",
+  "path": "research/certified-tV-P36-N13-V10-second-residual-top16384/",
+  "status": "matched PASS; material/stretch NONWIN; peer pending",
+  "originalUnscored": "ddf4a1007d2dbfc0e4d4390e656f07ef13d15508",
+  "selectedChunks": [
+    "selected/0.txt",
+    "selected/39000.txt",
+    "selected/78000.txt",
+    "selected/117000.txt",
+    "selected/156000.txt",
+    "selected/195000.txt"
+  ],
+  "selectedBytes": 221788,
+  "files": {
+    "prelock.json": "111ba75ecfc674d05c79c222c297e9c2386b2928",
+    "README.md": "07ba4aeff40864c815fb10452951a597e1ba1c0d",
+    "verify.js": "a79f16db5d9f5301015df450280848e04a1e8d8f",
+    "solve.js": "011a508f400850272269fa18c4648b67f324d814",
+    "rows.json": "a81492c207f45c44aab9bd405932b0ffbf202993",
+    "result.json": "c435073be3ce5b42ce999eabeff0f683872cc64b",
+    "source.json": "53d95f53cfba9bd84d7501ef6b2bc950c5c6d611",
+    "prior-map.json": "a929855c85582fd57163b01d1ebd2e5803562407",
+    "selected/0.txt": "39956e4edd48ec14523de7bdecaff21bf1a56196",
+    "selected/39000.txt": "d48f89e64a7579b4e2f93a2919aad1da31d13f6b",
+    "selected/78000.txt": "25f39b3204d42e77f50a895decd0d6dc04ff65ee",
+    "selected/117000.txt": "d3c90e34fa05f8c32edc601608cf621d5f6ab61f",
+    "selected/156000.txt": "c4a21163f7f39ce8df951f9cdcbc49f7366d9022",
+    "selected/195000.txt": "4b1338ab6b9dd803b269ea592b54c854425491a3"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "author": "3abb84ca82767bc8cdf756816a15a1084a20a8fe",
+  "path": "research/certified-tV-P36-N13-V10-second-residual-top16384/independent/",
+  "status": "FULL PASS replay; matched PASS; material/stretch NONWIN",
+  "files": {
+    "README.md": "aa6a347dc7f4a10e884f35202a6d0a4e939241e4",
+    "alternate.js": "07e515572a7c4d85da40c0376390281a65d4d9e2",
+    "rows.json": "afdcba9e845997a3d266e8cc2585503d909ed7b7",
+    "source.json": "ef6a2d0f898a182ee5f3b84eaa560e00e897d2f8"
+  }
+}

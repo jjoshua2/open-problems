@@ -1,0 +1,100 @@
+[
+  {
+    "ref": "main",
+    "sha": "a61c40adac5dc49c6039f785b8e5b1d619ed6b95",
+    "id": "tV/square_36_P_13_10",
+    "params": {
+      "Nf": 13,
+      "V": 10
+    },
+    "boundary": "P",
+    "n": 36,
+    "rows": [
+      [
+        "ED",
+        -7.928026240978371,
+        null,
+        "exact"
+      ],
+      [
+        "VMC",
+        -6.168047091994237,
+        0.08708582883788366,
+        "variational"
+      ],
+      [
+        "VMC",
+        -7.566606087928786,
+        0.007289486653868896,
+        "variational"
+      ],
+      [
+        "DMRG",
+        -7.924461196776301,
+        null,
+        "variational"
+      ],
+      [
+        "HF",
+        -6.90861492,
+        null,
+        "variational"
+      ],
+      [
+        "VMC",
+        -7.22999988,
+        0.03,
+        "variational"
+      ]
+    ]
+  },
+  {
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "a61c40adac5dc49c6039f785b8e5b1d619ed6b95",
+    "id": "tV/square_36_P_13_10",
+    "params": {
+      "Nf": 13,
+      "V": 10
+    },
+    "boundary": "P",
+    "n": 36,
+    "rows": [
+      [
+        "ED",
+        -7.928026240978371,
+        null,
+        "exact"
+      ],
+      [
+        "VMC",
+        -6.168047091994237,
+        0.08708582883788366,
+        "variational"
+      ],
+      [
+        "VMC",
+        -7.566606087928786,
+        0.007289486653868896,
+        "variational"
+      ],
+      [
+        "DMRG",
+        -7.924461196776301,
+        null,
+        "variational"
+      ],
+      [
+        "HF",
+        -6.90861492,
+        null,
+        "variational"
+      ],
+      [
+        "VMC",
+        -7.22999988,
+        0.03,
+        "variational"
+      ]
+    ]
+  }
+]

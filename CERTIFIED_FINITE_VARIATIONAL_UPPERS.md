@@ -2501,3 +2501,12 @@ Actual six-electron dot ω1, fixed α=.75, prior exact rank610 U20.505417453253 
 | Instance | Physical total upper | Method |
 |---|---:|---|
 | QDot2D N6 ω1 | 20.445209452352 Ha | Adapted correlated rank738 exact continuum wedge |
+
+
+## t–V P36 N13 V10 second residual with separately locked smaller support (December 29 UTC)
+
+Actual `tV/square_36_P_13_10`, old exact U−7.726152938081, printed ED−7.928026240978371. Original top32768 attempt exceeded 8M hard resource cap at 8,000,018 hops before any energy score; [structural PASS, energy UNSCORED](research/tV-P36-N13-V10-second-residual-resource-unscored/independent/README.md), no cap expansion. Separate prospective top16384 common support test with identical q, raw/Jacobi methods, goals and caps completed full signed H contractions: Hq1,948,233 keys/6,588,088 hops; union166188, 7,306,904 hops. Raw rank2 U−7.736118718728, gain≥.009965780646; Jacobi U−7.740381821595, gain≥.014228883513 (about 7.05% nominal deficit), both material .020187330290 NONWIN. Matched Jacobi advantage≥.004263102866 passes .001. Nominal accuracy stretch NONWIN (gap .187644419383371). Exact full 3x3 G/K cross blocks and selected mask fragments retained. Independent undirected 688,224 internal edge contraction reproduces all components, exact witnesses/Sylvester. No full-domain lower, phase, joint-span score or record. [Independent FULL PASS](research/certified-tV-P36-N13-V10-second-residual-top16384/independent/README.md).
+
+| Instance | Physical total upper | Method |
+|---|---:|---|
+| tV P36 N13 V10 | −7.740381821595 t | Exact selected Jacobi residual; primary nonwin |

@@ -1,0 +1,13 @@
+{
+  "actual": "tV/square_36_P_13_10",
+  "path": "research/tV-P36-N13-V10-second-residual-resource-unscored/",
+  "status": "resource UNSCORED, peer pending",
+  "files": {
+    "prelock.json": "69de8eec3a3deb8f002c3c6a196ba74e1eca2df4",
+    "README.md": "d7670faa9023684da42fe6dbf83e15139d7f0966",
+    "verify.js": "a9a80aede01a9faff43ecf4cc927aad580107af8",
+    "rows.json": "f2e21b44555b88b94b9d9fa9be610be412aae8a7",
+    "source.json": "53d95f53cfba9bd84d7501ef6b2bc950c5c6d611",
+    "prior-map.json": "a929855c85582fd57163b01d1ebd2e5803562407"
+  }
+}

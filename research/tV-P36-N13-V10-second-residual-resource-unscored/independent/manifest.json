@@ -1,0 +1,11 @@
+{
+  "author": "ddf4a1007d2dbfc0e4d4390e656f07ef13d15508",
+  "path": "research/tV-P36-N13-V10-second-residual-resource-unscored/independent/",
+  "status": "PASS structural UNSCORED only",
+  "files": {
+    "README.md": "13242fe910221df29cbe2e675d4d07920e3658e5",
+    "alternate.js": "fa819eb1dec974d1c9f6b433774cf436ccf8a0d9",
+    "rows.json": "d84eb2452b2a871528b8d75fb338859383bea9ca",
+    "source.json": "ef6a2d0f898a182ee5f3b84eaa560e00e897d2f8"
+  }
+}

@@ -1693,3 +1693,8 @@ Actual frozen 9578 orbit q, first full HA quotient scatter independently reprodu
 ## Angular Fourier coefficients imply infinite species-spatial Schmidt rank (December 29 UTC)
 
 Actual analytic two-electron dot ω1 ground E3: all angular blocks p_±m strictly positive, implies infinite mathematical Schmidt rank via orthogonality (not neural/basis complexity). Leading fixed m1/m2 probability bounds and grouped Shannon entropy give full species-spatial entropy ≥.231201583682924 bits, vs prior lower .077170126762903 and same trap free product0. Prelock >.15 PASS, independent exact normalizations and transcendental ticks; do not add the two lower bounds or claim entropy equality. [Independent FULL PASS](research/certified-QDot2D-w1-angular-Schmidt-rank-entropy/independent/README.md).
+
+
+## Resource-guarded tV residual selection: smaller support fits, matched advantage survives
+
+Actual P36 N13 V10 larger top32768 run was stopped at directed hop8,000,018 (hard cap8M), energy UNSCORED, independently same stop. [Structural receipt](research/tV-P36-N13-V10-second-residual-resource-unscored/independent/README.md). New prospectively locked top16384 test, same q and gates, completes 7,306,904 hops, Jacobi gain≥.014228883513 vs raw≥.009965780646, matched .004263102866 PASS, both material and nominal stretch NONWIN. Preserve the resource failure separately from the scientific nonwins; no retuning, cap expansion, truncated physical H or joint score. Full component matrices and exact selected fragments retained. [Independent FULL PASS](research/certified-tV-P36-N13-V10-second-residual-top16384/independent/README.md).

@@ -1,0 +1,24 @@
+{
+  "actual": "tV/square_36_P_13_10",
+  "source": "a61c40adac5dc49c6039f785b8e5b1d619ed6b95",
+  "ledger": "e31452043838e3e40a8051b4a1c61b82dcf1745c",
+  "priorAuthor": "a929855c85582fd57163b01d1ebd2e5803562407",
+  "priorResult": "b7476200abe34aac763c3d765de856a48013b9c0",
+  "priorU": "-7.726152938081",
+  "nominalED": "-7.928026240978371 (no sigma)",
+  "material": ".020187330290 t gain vs prior outward",
+  "matched": ".001 t Jacobi advantage vs raw",
+  "stretch": "nominal ED gap <= .01 t",
+  "method": "Exact old Schur-vector q (reconstruct A and prior Jacobi C, no rounding/refit). Divide common positive integer gcd only if desired. Full Hq, all exterior keys and strict signed CAR. Common new top16384 nonzero outside masks by |Hq| descending, lower numeric mask on ties. Both directions on old support plus same new masks, raw R=Hq+8q and Jacobi R/(10C+8), maxabs nearest 1e9 ties away from zero. Exact rank2 span with q and each direction, preserve entire 3x3 common component Gram and H including cross of raw/Jacobi, matched same rank2 and same support, no posthoc joint rank3 scoring, explicit integer witnesses. Physical Rayleigh includes all diagonal and support links; projected residual direction only, not projected Hamiltonian.",
+  "caps": {
+    "HqKeys": 2000000,
+    "HqDirectedHops": 8000000,
+    "priorReconstructionKeys": 2000000,
+    "priorReconstructionHops": 8000000,
+    "union": 166188,
+    "contractionDirectedHops": 8000000
+  },
+  "stop": "Unscored if any cap exceeded, no additional cap or sweep. No full ground lower, spin/phase/record, equal action not equal wall.",
+  "originalUnscored": "ddf4a1007d2dbfc0e4d4390e656f07ef13d15508",
+  "clarification": "Only new exterior candidate support cap changes from32768 to16384; exact same old q, old32768 selection, shift, rank2, methods, total H action and contraction caps, and material/matched/stretch gates. Original arm unscored, no energies known."
+}
