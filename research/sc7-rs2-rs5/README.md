@@ -19,3 +19,6 @@ Direct |psi|^2 check (direct.cpp, 65,568 samples): rs 2 0.1108330(31), Hill 2.94
 Crowded starts at 0.3 and 0.15 L dissolve at both densities.
 
 entry/ holds the frozen rs 2 state. launch_pair.sh runs the research-stable 2.9.1 pair.
+
+Pair result (entry/pair-sc7rs2-001, research only): passed. Combined 0.1108341(26) Ha/e, 15.9 uHa/e below listed 0.110850(1), 5.8 combined SE.
+First sampler 0.1108375(36), second 0.1108308(36) with a tails warning (Hill 2.96). All 9 physics gates pass on both.

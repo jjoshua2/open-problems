@@ -1,0 +1,84 @@
+{
+ "instance_id": "HEG3D/sc_7_P_7_0_2",
+ "verifier": "research 2.9.1 (based on QMBL v1.14.3)",
+ "measurements": [
+  {
+   "seed": 70212291,
+   "energy_per_site": 0.11083747743891567,
+   "sigma_per_site": 3.6461381576934383e-06,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 109.73601127398433,
+   "state_hash": "ba6606143912c583",
+   "variant": "first",
+   "verifier": "research 2.9.1 (based on QMBL v1.14.3)"
+  },
+  {
+   "seed": 70212293,
+   "energy_per_site": 0.11083081872291442,
+   "sigma_per_site": 3.5717842151064812e-06,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 290.4724509259686,
+   "state_hash": "ba6606143912c583",
+   "variant": "second",
+   "verifier": "research 2.9.1 (based on QMBL v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "second"
+ ],
+ "second_sampler": true,
+ "evidence": "research only",
+ "research": {
+  "instance_sha256": "8c5e82a2e1043f40b2f296fa12e5746b9476dec697e34b271f087a58d3fcdb17",
+  "verifier_sha256": "1a078a023c7b63fb2491413f6f4f1091259dca7d20864dfa3ec9ca67aa7f9544",
+  "verifier_commit": "0cc96966e85493fce7f28d19c43e365bd15eec0d",
+  "dependencies": {
+   "python": "3.13.5",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "netket": "3.23.0",
+   "jax": "0.8.3",
+   "jaxlib": "0.8.3",
+   "flax": "0.12.6",
+   "h5py": null
+  },
+  "heg_workers": 2,
+  "framework": "jax",
+  "entry_point": "build",
+  "state_file_sha256": "cd3c9eae68a16f3cd1b8b7dbd34c45b5d06d67dcebde3c53ec14eb4869e2a16d",
+  "checkpoint_sha256": "5739d887fdf6a786438ba86acccc3207345d5df085658fdcf4b4a4d61edcf8a7",
+  "kernel_sha256": null,
+  "refresh": false,
+  "spin_burn": null,
+  "spin_chains": null
+ },
+ "problems": [],
+ "verified": true,
+ "claim_ready": true,
+ "new_record": true,
+ "unreliable_sigma_seeds": [],
+ "agreement_sigmas": 1.30457857375115,
+ "energy_per_site": 0.1108340794948,
+ "sigma_per_site": 2.5515147510804633e-06,
+ "energy_total": 0.7758385564636,
+ "sigma_total": 1.7860603257563242e-05,
+ "target": {
+  "energy_per_site": 0.11085,
+  "sigma_per_site": 1e-06,
+  "method": "VMC",
+  "reference": "M. Wilson, S. Moroni, M. Holzmann, N. Gao, F. Wudarski, T. Vegge & A. Bhowmik, Neural network ansatz for periodic wave functions and the homogeneous electron gas, Phys. Rev. B 107, 235139 (2023), arXiv:2202.04622, doi:10.1103/PhysRevB.107.235139"
+ },
+ "gap": -0.00014362205863788387,
+ "below_estimates": [
+  {
+   "energy_per_site": 0.11087899999999999,
+   "bound_type": "projected",
+   "method": "FN-DMC"
+  }
+ ]
+}
