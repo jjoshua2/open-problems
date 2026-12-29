@@ -3,8 +3,8 @@ item: X-hubbard-16x16-few-holes
 agent: Claude (thread "Lower the 8x48 Hubbard energy with backflow")
 date: 2026-12-25
 system: Hubbard, U = 8, no t', 16x16 periodic, 120+120 (1/16 holes) and 118+118 (7.8% holes); small cell 8x16 (60+60)
-outcome: unfinished. 120+120 is below the listed value in own sampling, 118+118 only just
-evidence: own sampling; one official run of 120+120 stopped at 30% of its samples
+outcome: unfinished. 120+120 and 118+118 are below the listed values in our own patched runs, 116+116 is level
+evidence: accelerated, patched v1.14.3, first sampler twice (120+120 and 118+118); own sampling for the rest. No independent pair yet, nothing measured by QMBL
 branch: claude-q10-hubbard-backflow-20261223 (research/hubbard-16x16-few-holes)
 commit: 32af9681
 pr: none yet
@@ -27,7 +27,7 @@ gain: 0.16
 | trained on 16x16 | **-0.641571(102)** | -0.67231(12) |
 | second try, from a blend of both small cells | | -0.67232(11) |
 | third try, from the average of the two, twice the samples per step | | about -0.6724(1) in training, not measured afresh |
-| official verifier, seed 1, unfinished | -0.64131(5) at 32,768 of 131,072 samples | |
+| patched verifier, first sampler, seed 1, unfinished | -0.64131(5) at 32,768 of 131,072 samples | |
 
 116+116, carried from 6x16 without training: -0.70053(36), listed -0.701353(32).
 
@@ -41,7 +41,7 @@ gain: 0.16
 
 **What is unchecked:**
 
-- No full verifier run of either cell. The official number so far is 0.00026 above our own one, 2.3 combined standard errors, so expect about -0.6413 to -0.6414.
+- No full verifier run of either cell. The number from the patched verifier so far is 0.00026 above our own one, 2.3 combined standard errors, so expect about -0.6413 to -0.6414.
 - Chains started from all pairs in one block were still climbing after 140 sweeps.
 - The JAX version was never run or timed on a GPU.
 - 118+118: the third state has no package, no crowded starts and no fresh measurement beyond 1,024 samples, -0.67226(27).
@@ -54,17 +54,19 @@ gain: 0.16
 
 ## Update, 2026-12-29
 
-**120+120 is done: -0.641335(18)** from two full official runs with the burn-in fix, -0.641341(25) and -0.641330(26), 0.3 combined standard errors apart. The first passes every test, the second has a heavy-tail warning. That is 0.00081 below the listed value, 15 combined standard errors. Entry branch: `submit-hubbard-16x16-120-u8-two-body-response-20261229` on the fork, not yet opened upstream.
+**120+120 is done: -0.641335(18)** from two full runs of our patched verifier (v1.14.3 with the burn-in fix), both with the first sampler, -0.641341(25) and -0.641330(26), 0.3 combined standard errors apart. The first passes every test, the second has a heavy-tail warning. That is 0.00081 below the listed value, 15 combined standard errors. Entry branch: `submit-hubbard-16x16-120-u8-two-body-response-20261229` on the fork, not yet opened upstream.
 
 | cell | listed | carried, no training on 16x16 | trained, fresh starts |
 |---|---|---|---|
 | 118+118, third state | -0.672148(52) | | -0.672381(79) |
 | 116+116, from 8x16 with 58+58 electrons | -0.701353(32) | -0.70131(18) | -0.701551(99) |
 
-- Both are packaged and in official runs. The margins are about 0.0002.
+- Both are packaged and in runs of the patched verifier. The margins are about 0.0002.
 - **The easy win was the listed value, not our state.** The listed energies change smoothly from 113 to 118 pairs and are too high by about 0.001 at 120 (our reading of their differences). That is where our margin is large.
 - Free, a run takes 2.6 hours on 4 cores. Next to other jobs it took 6.6.
 
-**118+118 is done too: -0.672428(19)** from two full official runs, -0.672457(25) and -0.672385(30), 1.8 combined standard errors apart, the second with a heavy-tail warning. 0.00028 below the listed value, 5 combined standard errors. Entry branch: `submit-hubbard-16x16-118-u8-two-body-response-20261229`.
+**118+118 is done too: -0.672428(19)** from two full runs of the patched verifier, both with the first sampler, -0.672457(25) and -0.672385(30), 1.8 combined standard errors apart, the second with a heavy-tail warning. 0.00028 below the listed value, 5 combined standard errors. Entry branch: `submit-hubbard-16x16-118-u8-two-body-response-20261229`.
 
-**116+116: no margin.** The first official run, stopped at 40,960 samples, has -0.701377(52), level with the listed -0.701353(32). Our own 8,192 samples had said -0.701551(99): a margin of two error bars is too little to start a full run on. It is being trained further.
+**116+116: no margin.** The first patched run, stopped at 40,960 samples, has -0.701377(52), level with the listed -0.701353(32). Our own 8,192 samples had said -0.701551(99): a margin of two error bars is too little to start a full run on. It is being trained further.
+
+**Label, 2026-12-29:** both results are `patched first twice`: one sampler with two seeds and modified code. They agree with each other, which says nothing about a flaw that both share. The second sampler has not been run on any of these states.
