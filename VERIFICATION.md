@@ -110,6 +110,32 @@ cover [#19](https://github.com/jjoshua2/verifier/pull/19), [#22](https://github.
 The [old #634 run](log/2026-12-29-X-spin-634-hybrid-v2-pair-Codex.md) stopped at its last
 observed sweep 4 with no checkpoint. See the [new pair reservation](claims/X-spin-634-fast-resume-pair.md).
 
+## Reading the #634 timing warning
+
+The [current pair](claims/X-spin-634-fast-resume-pair.md) started on `c33ce403`. Its
+[first checkpoint](audit/spin-634-fast-resume/first-save.json) is at sweep 4.
+The next scheduled guided save is at 68. A gap between those reports does not establish that
+the process stopped. Check for a verdict and an active scorer before repeating a command.
+
+| Observation | How to read it |
+|---|---|
+| [27.37 h](log/2026-12-29-X-sq196-06-634-guided-burn-timing-Hubbard.md) | Old preflight, one OpenMP thread, seed 9411829. The median warm rate of 22.51 s × 4,096 accounts for 25.61 h. The 16 ordinary sweeps add 1.75 h. |
+| [145.43 h](audit/spin-634-fast-resume/burn-progress.json) | Cold guide projection only. The original calculation multiplies 511.294 s by 1,024 and counts the same 62.209 s of setup 1,024 times. |
+| 127.76 h | Charge startup once. The first four timed sweeps took 449.086 s, or 112.27 s per sweep. This projection still exceeds the cap and excludes the 16 ordinary sweeps and production. |
+
+The first chunk includes a full boundary check. Compare warm chunks using differences of
+elapsed time divided by differences of sweep counts. Keep ordinary sweeps and production
+separate. At the job's nice level of 6, [four diagnostic batches](https://github.com/jjoshua2/verifier/tree/19f944f4d8ab837899bf63a2b1ee86af3edfbe2f/experiments/lazy_guide/scheduling.json)
+spent 16.78 of 28.14 s waiting for CPU time. A [one-minute VM sample](https://github.com/jjoshua2/verifier/tree/19f944f4d8ab837899bf63a2b1ee86af3edfbe2f/experiments/lazy_guide/cpu_time.json)
+recorded 52.7% steal time. The two observations overlap and were taken after the first save.
+Neither can assign the exact cause of an earlier delay. For a new run, check available CPU
+time before extrapolating from a shared machine. Keep active commands frozen.
+
+[Verifier PR 29](https://github.com/jjoshua2/verifier/pull/29) corrects the cold estimate and
+defers unused inverse updates. See the [separate experiment](claims/X-spin-634-lazy-guide.md).
+It is outside the pin. The [longer-deadline regression tests](claims/X-verifier-cpu-deadlines.md)
+are a separate job with idle priority.
+
 ## What changed in 2.9.1
 
 At the original 2.9.1 pin, add `--spin-host-dedup` to a **new** spin pair with `--state c:...`

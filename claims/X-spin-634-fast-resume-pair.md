@@ -65,3 +65,8 @@ Reassess using the interval from sweep 4 to 68 and later warm intervals. Even wi
 cost the remaining guided sweeps need to average below 79.1 s per sweep. Keep the limit fixed.
 There were zero production blocks at this snapshot. The second sampler is pending. There is no
 energy, mixing conclusion, record or measured full-pair speedup.
+
+**Follow-up, 2026-12-29 at 22:24 UTC.** The original runner and scorer still held their logs
+open. No verdict, new process or restart. See the [timing breakdown](../VERIFICATION.md#reading-the-634-timing-warning)
+for the cold calculation and host contention. A corrected estimate still exceeds 90 h.
+Continue the same frozen run. Do not adopt the separate draft mid-run.

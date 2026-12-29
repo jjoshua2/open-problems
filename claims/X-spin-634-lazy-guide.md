@@ -18,3 +18,9 @@ budget: Separate CPU probes limited to one worker at a time for routine timing, 
 **Overlap check.** This is a separate performance experiment on archived inputs. X-spin-634-fast-resume-pair owns the full pair, X-spin-tail-stability owns the earlier feasibility study. No change to any scorecard, sampler count, verifier pin or submitted entry.
 
 **Progress.** Reserved on December 29 before compute.
+
+**Progress, 2026-12-29 at 22:24 UTC.** [PR 29](https://github.com/jjoshua2/verifier/pull/29)
+has the implementation. The [path comparison](https://github.com/jjoshua2/verifier/tree/19f944f4d8ab837899bf63a2b1ee86af3edfbe2f/experiments/lazy_guide/compare.json) saved 17.3% of median
+CPU time. All [814,380 decisions](https://github.com/jjoshua2/verifier/tree/19f944f4d8ab837899bf63a2b1ee86af3edfbe2f/experiments/lazy_guide/decisions.json) matched. All 18 focused tests
+passed. The full-width timing and broader regression checks are still pending. See the
+[timing audit](../VERIFICATION.md#reading-the-634-timing-warning).
