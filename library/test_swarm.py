@@ -64,6 +64,27 @@ class TestLaunch(unittest.TestCase):
         self.assertIn("Changed guidance", text)
         self.assertIn(new["index_commit"], text)
 
+    def test_poll_reports_changes_without_touching_active_work(self):
+        old = git(self.worker, "rev-parse", "HEAD")
+        local = self.worker / "AGENTS.md"
+        local.write_text("in progress")
+        (self.origin / "AGENTS.md").write_text("updated policy")
+        (self.origin / "verifier/REVISION").write_text("a" * 40)
+        self.commit(self.origin)
+        out = run("sh", self.worker / "start.sh", "--check", cwd=self.base).stdout
+        for value in (old, git(self.origin, "rev-parse", "HEAD"), "AGENTS.md", "verifier/REVISION"):
+            self.assertIn(value, out)
+        self.assertEqual(old, git(self.worker, "rev-parse", "HEAD"))
+        self.assertEqual(local.read_text(), "in progress")
+        self.assertNotEqual(self.launch(self.worker, False).returncode, 0)
+
+    def test_poll_distinguishes_routine_claim_from_policy(self):
+        (self.origin / "claims/task.md").write_text("assignment")
+        self.commit(self.origin)
+        out = run("sh", self.worker / "start.sh", "--check", cwd=self.base).stdout
+        self.assertIn("No tracked policy", out)
+        self.assertFalse((self.worker / "claims/task.md").exists())
+
     def test_never_mutate_work_branch_or_local_edits(self):
         git(self.worker, "checkout", "-b", "experiment")
         self.assertNotEqual(self.launch(self.worker, False).returncode, 0)

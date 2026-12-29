@@ -1,0 +1,121 @@
+{
+  "base": "fc5ec2b598dc80755c7f6e153d03c57aa6f36b4d",
+  "head": "15d8694bce5d6335d659b7745d8c46ba5e381de6",
+  "counts": {
+    "edited claim OK": 17,
+    "new claim to review": 4,
+    "new claim OK": 5,
+    "edited log OK": 15,
+    "new log to review": 5,
+    "new log OK": 4
+  },
+  "issues": {
+    "claims/X-audit-631-636-dec29-muse.md": [
+      "missing prior",
+      "missing baseline",
+      "missing branch",
+      "missing claimed",
+      "missing change",
+      "missing gate",
+      "missing budget",
+      "use a UTC claim time like 2026-12-29T12:00Z"
+    ],
+    "claims/X-sc7-packed-agents-dec29-muse.md": [
+      "missing delimited header"
+    ],
+    "claims/X-sc7-pair-dec29-approved-muse.md": [
+      "missing delimited header"
+    ],
+    "claims/X-square113-rs20-chunked-dec29-muse.md": [
+      "missing branch",
+      "missing claimed",
+      "missing change",
+      "missing gate",
+      "missing budget",
+      "use a UTC claim time like 2026-12-29T12:00Z"
+    ],
+    "log/2026-12-29-X-Holstein-P6-AP8-separable-scalar-Dot.md": [
+      "no linked claim"
+    ],
+    "log/2026-12-29-X-audit-631-636-dec29-MUSE.md": [
+      "missing prior",
+      "missing baseline",
+      "missing branch",
+      "missing effort",
+      "missing kind",
+      "missing core_hours",
+      "missing gain",
+      "missing control",
+      "missing comparison",
+      "missing retry",
+      "missing evaluator",
+      "missing artifacts",
+      "missing commit",
+      "missing pr",
+      "method differs from claim",
+      "use a single effort from the template",
+      "use a single kind from the template",
+      "use a single evidence from the template"
+    ],
+    "log/2026-12-29-X-holstein-13797-bulk-separability-Dot.md": [
+      "no linked claim"
+    ],
+    "log/2026-12-29-X-sc7-packed-agents-dec29-MUSE.md": [
+      "missing delimited header"
+    ],
+    "log/2026-12-29-X-sc7-pair-dec29-approved-MUSE.md": [
+      "missing delimited header"
+    ]
+  },
+  "untouched_mentions": {
+    "claims/X-effort-trial.md": [
+      "HEG3D/bcc_27_P_27_0_2",
+      "HEG3D/rect-3x3x2_36_P_18_18_5",
+      "Heisenberg/kagome-6x6_108_P",
+      "Hubbard/rectangular-6x16_96_O_42_8",
+      "Hubbard/square_36_P_12_4",
+      "Hubbard/square_64_O_28_8",
+      "J1J2/square_64_P_0.6",
+      "J1J2/triangular_64_P_0.125",
+      "ShastrySutherland/square_64_P_J0.8_Jd1",
+      "tJ/square_64_P_h14_J0.2"
+    ],
+    "claims/X-heg3d-small-dense-sweep.md": [
+      "HEG3D/sc_7_P_7_0_20"
+    ],
+    "claims/X-hubbard-4x16-open-dmrg.md": [
+      "Hubbard/rectangular-4x16_64_O_28_8"
+    ],
+    "claims/X-hubbard-cpu-untouched.md": [
+      "Hubbard/rectangular-12x16_192_O_84_8",
+      "Hubbard/rectangular-8x32_256_P_112_8_t12_-0.2",
+      "Hubbard/square_256_O_112_8_t12_-0.2"
+    ],
+    "claims/X-hubbard-open-peps-vmc.md": [
+      "Hubbard/rectangular-10x16_160_O_70_8",
+      "Hubbard/rectangular-6x16_96_O_42_8",
+      "Hubbard/rectangular-8x16_128_O_56_8",
+      "Hubbard/rectangular-8x16_128_O_60_8"
+    ],
+    "claims/X-j1j2-honeycomb98-cpu.md": [
+      "J1J2/honeycomb-7x7_98_P_0.2"
+    ],
+    "claims/X-j1j2-open144-p400.md": [
+      "J1J2/square_144_O_0.3",
+      "J1J2/square_400_P_0.5"
+    ],
+    "claims/X-j1j2-striped100-cpu.md": [
+      "J1J2/square_100_P_0.7",
+      "J1J2/square_64_P_0.6"
+    ],
+    "claims/X-kagome-cpu.md": [
+      "Heisenberg/kagome-20x20_1200_P"
+    ],
+    "claims/X-pyrochlore-1024-cpu.md": [
+      "Heisenberg/pyrochlore-4x4x4_1024_P"
+    ],
+    "claims/X-tv-tj-open-cpu.md": [
+      "tJ/square_144_O_h18_J0.4"
+    ]
+  }
+}

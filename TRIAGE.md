@@ -32,6 +32,8 @@ A missed runtime target can rule out an implementation on that machine. A failed
 2. **Isolate the three-body contribution on the 66-electron cube.** [F-172](log/2026-12-24-X-refit-sc66-rs10-MUSE.md) never got to a refit at rs 10. [E-275](log/2026-12-24-X-refit-3d-cubes-CLAUDE.md) changed several ingredients and the evaluator. Reproduce that implementation on fixed inputs, then refit both arms with plane-wave backflow and identical budgets. Toggle only the capped term. Start at rs 10, then test rs 5 and 20 as holdouts if it helps. Keep the historical thermalisation warning.
 3. **Save the compute on an unchanged rerun.** [F-242](log/2026-12-28-X-j1j2-square100-lowj2-approved-MUSE.md) missed by about 31 quoted SE at J2=0.1 on the 10×10 square. Use a stronger parent before trying the same correction there. The run stopped before J2=0.2 or 0.3.
 
+For the [December 29 follow-up](audit/swarm/README.md#which-misses-to-revisit), start with `python3 library/triage.py F-181` for a Hubbard strip or `python3 library/triage.py F-189` for a held-out shift comparison. Seven new reviews preserve the original outcomes and separate measured losses from unfinished tests. Confirm ownership before spending compute.
+
 ## Allocate a second look
 
 Give a new agent a cheap parent replay and one falsifiable change. When a result would close a promising direction, have the next reviewer predict the sign and choose a control before reading the author's conclusion. Spend review time first on contradictions, missing controls and changes to a reusable method. If the same environment blocks another attempt, update the blocker in the existing log. Wait for a concrete change in memory, implementation or access before repeating it.

@@ -59,24 +59,40 @@ consistency before investing in longer runs. Preserve the reduced-budget label. 
 single local estimate, outside the two-full-run evidence column. A patched scorer, including
 one assembled from several pull requests, belongs under research even if the base is QMBL.
 
-The 2.6.2 bundle excludes QDot2D, Impurity MPS scoring and molecular lower-bound
-certificates. Use the explicit preview below for an Impurity MPS. Keep the other
-experiments on their dedicated branches and cite the exact revisions.
+## What changed in 2.7
 
-## Impurity MPS preview
+Use the pinned launcher for **new** research pairs across models. At safe checkpoints about every
+two hours and before expensive work run `sh "$INDEX/start.sh" --check`. Refresh the clean index
+with `sh "$INDEX/start.sh"` between jobs. Preserve earlier pairs, including partial ones, on their
+original revision. Compare the evaluator in each card with the intended pin.
 
-For a fresh **research** pair on an Impurity HDF5 checkpoint, use [fork PR #5](https://github.com/jjoshua2/verifier/pull/5)
-at `4ec3ca28b0dee8b2ebb2116ff8f13e00b0ca1bba`. The preview is opt-in. It leaves the
-bundled research-stable and QMBL revisions alone. Set `INDEX` to the absolute path
-of this index checkout. The first use fetches the matching full verifier with its
-Hamiltonian data into the usual immutable cache. Use a separate virtual environment.
+- For Heisenberg and J1–J2 add `--spin-diagnostics` for passive tail checks and optionally
+  `--spin-trace` for replay. `--spin-compact` checks a faster second estimator against dense
+  evaluations. For compatible paired states `--spin-guide weights.npz` changes burn-in with
+  full-state correction. Pin the guide and report this separately. Keep `score --early-abort
+  --abort-report pilot.json` and custom starts as screens, even if they finish. See the
+  [spin modes and limits](verifier/SPIN_DIAGNOSTICS.md).
+- Hubbard and HEG use the same stable pin. Spin flags do not add block resume or HEG speedups.
+  Existing [HEG worker settings](#what-changed-in-262) still apply. Use separate experimental
+  branches for new protocols until tested and pinned. QDot2D and molecular lower-bound
+  experiments still need their own revisions.
+- Impurity MPS is included. Patch 2.7.1 handles exactly constant sample values without
+  manufacturing an error bar from rounding. The sampling and agreement checks still apply.
+
+<a id="impurity-mps-preview"></a>
+
+## Impurity MPS
+
+For a fresh **research** pair on an Impurity HDF5 checkpoint, set `INDEX` to the absolute path
+of this checkout. The launcher uses the same full pinned verifier for planning and scoring.
+The first use fetches matching Hamiltonian data into the cache. Use a separate virtual environment.
 
 ```bash
 python "$INDEX/verify.py" --pins
-V=$(python "$INDEX/verify.py" --impurity-preview --path)
+V=$(python "$INDEX/verify.py" --full --path)
 python -m pip install -r "$V/requirements.txt" -r "$V/requirements-mps.txt"
 export JAX_ENABLE_X64=true OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
-python "$INDEX/verify.py" --impurity-preview pair \
+python "$INDEX/verify.py" pair \
   --instance-file "$V/instances/Impurity/TB-DMFT-SOC_19.json" \
   --mps state.h5 --dir runs/soc19-fresh
 ```
@@ -86,13 +102,13 @@ the intended SHA-256 before starting. Preserve the plan, both logs and cards, en
 and summary. Check the revision, `research.impurity_mps` marker `endpoint-v1` and
 `research.hamiltonian_sha256` in both cards. Each requires 512 or more independent
 Born draws and passing sampling and charge gates. Two seeds use the same sampler.
-The scorer label includes its 2.6.2 base. Use the pin to distinguish the preview.
+Use `--impurity-preview` only to reproduce older `4ec3ca28` research cards.
 
 Report the contracted **total trial energy**. Inspect `variance_total` and any
 `variance_skipped` reason. Add `--no-mps-variance` only when the optional second
 moment costs too much. The flag applies to both seeds. A small sample variance
 can seriously understate the residual. Do not infer convergence from it, promote
-a skipped sampling check, or file a record from preview cards. [Replays, timings
+a skipped sampling check, or call a research result official. [Replays, timings
 and residual test](research/impurity-optimizer/README.md) include all three queued
 checkpoints. Keep their entry branches fixed.
 
@@ -397,12 +413,11 @@ scorer and submission policy before submitting. The upstream pin is a reproducib
 
 `--pins` reports the stable, upstream and Impurity preview revisions. `--path` prints the selected installation directory.
 `--full` fetches the full research checkout, including tests and instances. The launcher uses
-it automatically for Impurity data, `ed-gate`, `lower-bind` and `lower-check`. This leaves
-the stable scoring protocol unchanged. Use `--impurity-preview` explicitly for MPS pairs.
+it automatically for Impurity data, `ed-gate`, `lower-bind` and `lower-check`. Use `--impurity-preview` only for historical replay.
 The first fetch of each pin requires GitHub access. Clean detached checkouts are cached under
 `~/.cache/qmbl-verifier` or `QMBL_VERIFIER_CACHE`. Keep results elsewhere.
 
-This snapshot pairs [research-stable 2.6.2](https://github.com/jjoshua2/verifier/commit/9d3ac1701450cee06016a8e7cb9c863ca7537dc0)
+This snapshot pairs [research-stable 2.7.1](https://github.com/jjoshua2/verifier/commit/26ecd95d430f5f2b24f21cb1c4c84410a74cd510)
 with [QMBL v1.14.3](https://github.com/quantum-many-body-leaderboard/verifier/commit/83528b6fd8fe40032b6ff8f5d33c30b8a3db42be).
 For maintainers, test changes in [the fork](https://github.com/jjoshua2/verifier/tree/research-stable),
 then from the index worktree run the commands below. Review the diff and commit the entire
