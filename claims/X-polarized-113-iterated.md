@@ -26,3 +26,5 @@ budget: CPU only, stop before 2026-12-30T23:00Z
 **Scope:** the same method also at HEG2D/square_113_P_113_0_30 and HEG2D/square_113_P_113_0_40. (The header fields above were added on December 29 at 15:30Z, after AGENTS.md; index_commit is the index just before this claim.)
 
 **Progress, 2026-12-29T15:30Z:** rs 20 is done: -46244.79 ± 0.14, 20 below #537, two accelerated runs (log/2026-12-29-X-polarized-113-iterated-rs20-CLAUDE.md). rs 30: first run -31929.63 ± 0.12, second in its warm-up. rs 40: first run started, with the samplers, warm-up rule and gates of research-stable 2.7.1 and our kernel.
+
+**Progress, 2026-12-29T17:10Z:** rs 30 is done: -31929.68 ± 0.09, 78 below #155 (log/2026-12-29-X-polarized-113-iterated-rs30-CLAUDE.md). rs 40: first run -24431.69 ± 0.08, 17 below #336, second in its warm-up.
