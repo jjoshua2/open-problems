@@ -1,4 +1,4 @@
-== op_verify.py score --seed 3907712, run through score_resume.py (verifier v1.14.3 with the burn-in fix of verifier pull request #4)
+== op_verify.py score --seed 3907712, run through score_resume.py (patched copy of verifier v1.14.3: burn-in fix of verifier pull request #4), first sampler
 [burn-in fix applied to MCState.sample]
 [score] Hubbard/rectangular-6x32_192_P_84_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 24.0 h; seed 3907712
 [score] burn-in 256/256 sweeps per chain, 14.4 min
@@ -21,7 +21,7 @@
 [score] 131072 samples, 190.4 min, E_total -145.716946, sigma_total 0.00564
 [score] E/site -0.75894243 +- 2.9e-05, status warn, qualified True, 131072 samples, 3.17 h
 
-== op_verify.py score --second --seed 8215064, run through score_resume.py (verifier v1.14.3 with the burn-in fix of verifier pull request #4)
+== op_verify.py score --second --seed 8215064, run through score_resume.py (patched copy of verifier v1.14.3: burn-in fix of verifier pull request #4), second sampler
 [burn-in fix applied to MCState.sample]
 [score] Hubbard/rectangular-6x32_192_P_84_8: second sampler: hop (graph distance <= 2) 0.50 + site exchange 0.50, 128 chains; budget 131072 samples; cap 24.0 h; seed 8215064
 [score] burn-in 256/256 sweeps per chain, 22.8 min
