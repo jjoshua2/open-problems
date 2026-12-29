@@ -1,0 +1,179 @@
+# DMRG state: fresh snake-order SU(2) DMRG (block2), 400 multiplets x4 sweeps, then 700, 1000, 1100;
+# export sweeps; block2 exact -0.5054886596134619/site. Checkpoint sha256 912d8e87a7c31ee718ccd76fc0783e4d8b33c85e47c785bf4412ecea1fd182aa
+
+# Equivalence: verifier PR #14 tests/test_mps_blocks.py J1J2 (block vs dense, <H> and <H^2>)
+J1J2 4x3 P complex one sector                        charges ['Sz']               deviation 7.1e-15  operations / 27.8
+J1J2 4x3 P complex permuted, dead states             charges ['Sz']               deviation 5.5e-16  operations / 38.1
+J1J2 4x3 P complex charge broken at one site         charges []                   deviation 5.5e-16  operations / 0.8
+J1J2 4x3 P complex no charge                         charges []                   deviation 5.9e-16  operations / 1.2
+all equal
+
+# Scoring: op_verify.py mps-score --instance-file instance.json --mps J1J2-square_64_O_0.8-D1100.h5 --seed 1 --variance no --n-samples 0
+# verifier PR #14 @62837b4a128783a7957ed23fe23dc9c6ff2315d3 (base v1.14.3 83528b6) + memory-only diff below
+[mps] J1J2/square_64_O_0.8: J1J2/square_64_O_0.8: 210 pair terms, 0 on-site terms, max D 29; chi_max 4804; <H> needs 29.5 Tflop, 5.23 GB; file 14.2 GB; blocks of Sz (dense: 1.88e+03 Tflop)
+[mps] block contraction layers=1: site 8/64, 0.5 s
+[mps] block contraction layers=1: site 16/64, 234.2 s
+[mps] block contraction layers=1: site 24/64, 673.9 s
+[mps] block contraction layers=1: site 32/64, 982.9 s
+[mps] block contraction layers=1: site 40/64, 1429.0 s
+[mps] block contraction layers=1: site 48/64, 1867.6 s
+[mps] block contraction layers=1: site 56/64, 2089.8 s
+[mps] block contraction layers=1: site 64/64, 2090.1 s
+[mps-score] E/site -0.505488659613 (exact contraction), status warn, qualified True; format pass; size pass; real pass; sector pass; stated energy pass; sampling warn
+
+# scorecard (bond_dims/site_order omitted)
+{
+ "instance_id": "J1J2/square_64_O_0.8",
+ "kind": "mps",
+ "deterministic": true,
+ "seed": 1,
+ "state": "J1J2-square_64_O_0.8-D1100.h5",
+ "state_hash": "912d8e87a7c31ee718ccd76fc0783e4d8b33c85e47c785bf4412ecea1fd182aa",
+ "chi_max": 4804,
+ "dtype": "float64",
+ "local_basis": "spin-half",
+ "producer": "block2 (SU(2) DMRG), expanded with Clebsch-Gordan coefficients",
+ "cost": {
+  "tflop_energy": 29.461608011548,
+  "tflop_variance": 54160.47453739586,
+  "gb_energy": 5.231158144,
+  "gb_variance": 299.521423488,
+  "gb_mps": 14.231077184,
+  "chi_max": 4804,
+  "mpo_D_max": 29,
+  "scaling": "flop ~ 4 N chi^3 d D (<H>), 4 N chi^3 d D^2 (<H^2>); memory ~ 2 chi^2 D (<H>), 2 chi^2 D^2 (<H^2>)",
+  "tflop_dense": 1883.40286791376,
+  "gb_dense": 14.528807552,
+  "charges": [
+   "Sz"
+  ]
+ },
+ "mpo": "J1J2/square_64_O_0.8: 210 pair terms, 0 on-site terms, max D 29",
+ "contraction_wall_s": 2090.120175697,
+ "log_norm": -2.930988785010413e-14,
+ "sector_deviation": 2.0411201962889426e-15,
+ "stated_energy_total": -129.40509686104625,
+ "variance_total": null,
+ "variance_skipped": "<H^2> needs 300 GB, 5.42e+04 Tflop (limit 24.0 GB)",
+ "gates": [
+  {
+   "name": "format",
+   "status": "pass",
+   "detail": "64 sites, spin-half, chi_max 4804, float64"
+  },
+  {
+   "name": "size",
+   "status": "pass",
+   "detail": "5.23 GB, 29.5 Tflop"
+  },
+  {
+   "name": "real",
+   "status": "pass",
+   "detail": "Im <H>/<psi|psi> = 0.00e+00"
+  },
+  {
+   "name": "sector",
+   "status": "pass",
+   "detail": "<(S^z_total)^2> = 2.04e-15 (limit 1e-08; the instance's sector is {'Sz': 0.0})"
+  },
+  {
+   "name": "stated energy",
+   "status": "pass",
+   "detail": "verifier -129.405096861046, file -129.405096861046, relative difference 1.54e-15 (limit 1e-08); "
+  },
+  {
+   "name": "sampling",
+   "status": "warn",
+   "detail": "skipped (n_samples = 0)"
+  }
+ ],
+ "status": "warn",
+ "qualified": true,
+ "energy_total": -129.40509686104645,
+ "sigma_total": 0.0,
+ "energy_per_site": -0.5054886596134627,
+ "sigma_per_site": 0.0,
+ "method": "exact MPS contraction",
+ "wall_s": 2921.813476827,
+ "n_samples": null,
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "__METRIC__": -0.5054886596134627
+}
+
+# memory-only diff vs verifier PR #14 head (free site blocks after sweep step; free H plan before sector plan)
+diff --git a/qrec_verify/mps.py b/qrec_verify/mps.py
+index 67f4016..dde47b4 100644
+--- a/qrec_verify/mps.py
++++ b/qrec_verify/mps.py
+@@ -642,7 +642,7 @@ def evaluate(inst: dict, path: str, *, seed: int = 0, n_samples: int = 512, limi
+         return _finish(card, gates, None, div, t0, inst)
+     gate("size", "pass", f"{cost['gb_energy']:.3g} GB, {cost['tflop_energy']:.3g} Tflop")
+ 
+-    r = B.contract(plan, log=log) if plan.names else contract(mps, mpo, log=log)
++    r = B.contract(plan, log=log, free_blocks=(n_samples <= 0)) if plan.names else contract(mps, mpo, log=log)
+     E = r["value"]
+     card["contraction_wall_s"] = r["wall_s"]
+     card["log_norm"] = r["log_norm"]
+@@ -652,12 +652,18 @@ def evaluate(inst: dict, path: str, *, seed: int = 0, n_samples: int = 512, limi
+         gate("finite", "fail", "the energy is not finite")
+         return _finish(card, gates, None, div, t0, inst)
+ 
++    if n_samples <= 0:
++        del plan  # Muse memory chunking: free H-plan blocks before building sector plan (identical math)
++        import gc, ctypes; gc.collect()
++        try: ctypes.CDLL("libc.so.6").malloc_trim(0)
++        except Exception: pass
++        plan = None
+     if not sector_targets(inst):
+         card["sector_deviation"] = None
+         gate("sector", "pass", "the Hamiltonian conserves no charge the instance fixes (transverse-field Ising)")
+     else:
+         charge = charge_mpo(mps.basis, mps.n_sites, sector_targets(inst))
+-        q = B.contract(B.Plan(mps.tensor, mps.n_sites, charge.W, mps.basis)) if plan.names else contract(mps, charge)
++        q = B.contract(B.Plan(mps.tensor, mps.n_sites, charge.W, mps.basis), free_blocks=True) if "charges" in cost else contract(mps, charge)
+         card["sector_deviation"] = q["value"]
+         what = "<(N_up - n_up)^2> + <(N_dn - n_dn)^2>" if mps.basis == "electron" else "<(S^z_total)^2>"
+         if "nn" in sector_targets(inst):
+@@ -679,7 +685,7 @@ def evaluate(inst: dict, path: str, *, seed: int = 0, n_samples: int = 512, limi
+                 "different Hamiltonian, gives this"))
+ 
+     # sampling cross-check with NetKet's Hamiltonian
+-    blocks = bool(plan.names) and not plan.rotated
++    blocks = bool(plan is not None and plan.names) and not plan.rotated
+     gb_s = (2 * plan.stored_gb() if blocks else 2 * cost["gb_mps"]) + 1e-9 * 16 * n_samples * mps.chi_max * 64
+     if n_samples <= 0:
+         gate("sampling", "warn", "skipped (n_samples = 0)")
+@@ -696,7 +702,7 @@ def evaluate(inst: dict, path: str, *, seed: int = 0, n_samples: int = 512, limi
+         except ImportError as exc:
+             gate("sampling", "warn", f"skipped: {exc}")
+ 
+-    del plan
++    if plan is not None: del plan
+     want = variance == "yes" or (variance == "auto" and cost["gb_variance"] <= lim["max_gb_variance"]
+                                  and cost["tflop_variance"] <= lim["max_tflop"])
+     if want:
+diff --git a/qrec_verify/mps_blocks.py b/qrec_verify/mps_blocks.py
+index 3aff35f..e587f55 100644
+--- a/qrec_verify/mps_blocks.py
++++ b/qrec_verify/mps_blocks.py
+@@ -238,13 +238,19 @@ def _step(plan: Plan, k: int, env: dict) -> dict:
+     return out
+ 
+ 
+-def contract(plan: Plan, log=None) -> dict:
++def contract(plan: Plan, log=None, free_blocks: bool = False) -> dict:
+     """<psi|O|psi> and <psi|psi>, or <psi|O O|psi> for a plan with layers = 2."""
+     t0, logscale = time.perf_counter(), 0.0
+     zero = next(iter(plan.sectors[0]))
+     env = {(zero, c): np.ones((1, len(ws), 1)) for c, ws in plan.channels[0].items()}
+     for k in range(plan.n):
+         env = _step(plan, k, env)
++        if free_blocks:
++            plan.blocks[k] = {}  # Muse chunking: left-to-right sweep never revisits site k
++            if k % 8 == 7:
++                import gc, ctypes; gc.collect()
++                try: ctypes.CDLL("libc.so.6").malloc_trim(0)
++                except Exception: pass
+         s = max((float(np.max(np.abs(x))) for x in env.values()), default=0.0)
+         if s == 0 or not math.isfinite(s):
+             raise FloatingPointError(f"environment is {s} at site {k}: the state is zero or not finite")
