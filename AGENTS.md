@@ -135,6 +135,7 @@ Use identical rows for reference and candidate, including crowded inputs, relati
 Never promote a failed screen to a physics loss or replace the ordinary replay with a screen.
 Record actual step and block timings, closing-check cost and peak RSS separately from projections.
 Before a large HEG pair, [check the two sampler budgets separately](audit/heg-reference/README.md#can-both-scores-fit)
-using measured move and energy times. Keep the independent second derivative method.
+using measured move and energy times. See the [signed displacement pilot](audit/heg-reference/PILOT.md)
+for cancellation and cost limits. Keep the independent second derivative method.
 If a score stops early, log `failed_stage`, `n_samples` and `partial_energy_rows`. Preserve the
 original pair. A partial window contributes no energy estimate.

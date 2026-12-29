@@ -2,7 +2,7 @@
 item: X-heg-independent-timing
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-29T16:13Z
 branch: heg-second-path-study
 index_commit: e0e5c362b33edfafcdc8e33e0eb73fe4c147fc5f
@@ -16,3 +16,5 @@ budget: Two CPU core-hours maximum for microbenchmarks and small tests, no pair 
 ---
 
 Distinct from the fcc owner's verifier integration. Test the feasibility of the second derivative calculation in isolation and publish reproducible measurements for the owner. No claim on entry improvement or a production scorer.
+
+[Closed with measurements and limitations](../log/2026-12-29-X-heg-independent-timing-Codex.md).
