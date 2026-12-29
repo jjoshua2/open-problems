@@ -1,0 +1,11 @@
+{
+  "author": "ad24a58b67dea2149221f65388773cdb9110269a",
+  "path": "research/tV-P32-V4-checker-complement-defect-weight-nonwin/independent/",
+  "files": {
+    "README.md": "0702d91f4b112856b902d042f82707fb2bec9807",
+    "alternate.js": "7c5b68a0382d76974ffaa1c09c43876fa935ae0d",
+    "peer-rows.json": "93f9bc71e06e98b670d9620faba70418eb2c4922",
+    "source-receipt.json": "dd993b72ac2c3cb72600a930205584309f819c3a"
+  },
+  "status": "independent FULL PASS scoped method NONWIN"
+}

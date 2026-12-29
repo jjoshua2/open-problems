@@ -1,0 +1,11 @@
+{
+  "actual": "tV/chain_32_P_16_4",
+  "source": "f37e472ec3710b7a0df4db5289dcd733d1a6eaed",
+  "U": "-7.361910427989",
+  "primary": "-7.360910427989",
+  "priorQL": "-7.650176",
+  "secondary": "-7.600176",
+  "hist": "fd88fbe9011fb6a0ea57a52cb506b767c57691a6",
+  "method": "fixed full Q=C>=1 defect-weight |H| row comparison across complete 461 run classes; exact rational tridiagonal block norm comparator using maxima of up/down and intra-C, and row-weight necessary obstruction from selected exact existing classes; no physical count if no strict floor. No new cutoff/sweep. Prior actual wrong-parity CAR retained for physical symmetry; absolute comparison only.",
+  "control": "prior global lower Q>=-7.650176, unweighted class and max-degree, exact physical checker span T²=-I conditional only"
+}

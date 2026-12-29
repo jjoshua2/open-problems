@@ -1,0 +1,28 @@
+{
+  "source": [
+    {
+      "sha": "f37e472ec3710b7a0df4db5289dcd733d1a6eaed",
+      "params": {
+        "Nf": 16,
+        "V": 4
+      }
+    },
+    {
+      "sha": "f37e472ec3710b7a0df4db5289dcd733d1a6eaed",
+      "params": {
+        "Nf": 16,
+        "V": 4
+      }
+    }
+  ],
+  "lowerLedger": "961d004ee719cce297603f2a8621100c84ae9045",
+  "lowerRows": [
+    "tV/chain_32_P_16_4,-59767/250000,-119534/15625,-0.239068,-7.650176,32,TV-SMOOTH-CHAIN14-16-CAR,ready; strict independently verified finite ED calibration lower,Exact finite periodic spinless tV enlarged smooth weighted CAR lower,7328,3,d818fded8c5053d446d98799d665a2fa7951936e,https://github.com/jjoshua2/open-problems/blob/061a0f8217d487f48f97c61b9a9c4fb8a0eb2a32/CERTIFIED_LOWER_BOUNDS.md#L7328"
+  ],
+  "upperLedger": "549a9db8844fab7e217d33eeba7b8b60d8ae5887",
+  "physical": "febd7b80091f12c9a365beb40b93d3d25fe5f279",
+  "hist": "fd88fbe9011fb6a0ea57a52cb506b767c57691a6",
+  "histPeer": "ef41e974498a68a18d13527d800fa19edbf53e57",
+  "symmetryPeer": "d32e739cefc4d8e1a695c4afe990ac9c9e61d7af",
+  "UPeer": "947e469cdee6ae81f7d707662e5f304949dd1cdf"
+}

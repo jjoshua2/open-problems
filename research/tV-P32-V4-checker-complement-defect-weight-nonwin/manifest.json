@@ -1,0 +1,11 @@
+{
+  "status": "author full class nonwin, exact obstruction for absolute C-only positive row family",
+  "path": "research/tV-P32-V4-checker-complement-defect-weight-nonwin/",
+  "files": {
+    "prelock.json": "7d858e93764ff996bdb92d7175b7a6511a8f6300",
+    "README.md": "4cec5f8f24f1c557d5d2969f6a547af6745c4202",
+    "verify.js": "d7055cb461e44988704b7b8969b0d67a2eb4bd23",
+    "rows.json": "95ab8ef0b77d7a23837f164e67271c0f7642442e",
+    "source-receipt.json": "93ea38a2fec15548af6772bc3099f917805af665"
+  }
+}
