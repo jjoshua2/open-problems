@@ -2,6 +2,12 @@
 
 Continues [RESEARCH_SYNTHESIS.md](RESEARCH_SYNTHESIS.md), preserving all earlier proofs and negative controls. New verified methods here; [finite bounds](CERTIFIED_LOWER_BOUNDS.md), [upper bounds](CERTIFIED_FINITE_VARIATIONAL_UPPERS.md), and [physical results](CERTIFIED_PHYSICAL_STATE_RESULTS.md) remain separate.
 
+## Prelocked AP8 M4 necessary pilot and P4 thermal two-state refinement (December 29; retrospective checks)
+
+[AP8 M4 16D](research/Holstein-AP8-conditional-LF-M4-16D-necessary-pilot/RESULT.md): fixed invariant electronic-orbit×relative vacuum/one quantum basis, 7680 exact Weyl kernels including all infinite exterior through B†B. Independent alternate reconstructed all256 H/B/M intervals, all16 directed LDL pivots min>3.03332739 (reverse>2.87116), fixed rounded witness positive Rayleigh. **Necessary pilot only** (16/1493 full rank4 dim), whole comparator unresolved, no physical lower. M2/M3 comparator negative retained. Next experiment would require actual full structured action census, fresh reservation and prelock, not inferred PSD from a pilot.
+
+[P4 two-state thermal refinement](research/certified-Holstein-P4-spinful-two-state-thermal-separability-refinement/RESULT.md) reuses same canonical orthogonal K0/Kπ actual upper eigenenergies to bound the Gibbs relative partition with two distinct states. Fixed-grid exact +.008t (7.78%) sufficient finite canonical global electron/phonon exclusion through .1108 vs .1028, next .1109 fails certificate. No physical energy changes or actual phase/transition. Both independent audits checked already frozen prelocked author work, not new experiments; no duplicate evidence or blind-trial contamination. No new dispatch without full policy audit when safely available.
+
 ## Finite canonical thermal transfer; AP8 conditional LF rank-two/three comparator nonwins (December 29)
 
 [Four actual finite Gibbs states](research/certified-Holstein-finite-canonical-thermal-global-separability/RESULT.md) now rigorously globally electron–phonon nonseparable for all 0<T/t≤.1028/.0698/.0633/.0397 (P4 spinful, P6/AP8/AP16 spinless). Relative uniform removal phonon-only; conditional displacement entropy reference does not map the separable cone. Exact new static class bounds with older physical E0 upper combine via Gibbs variational principle; matched old class gives .0106/.0455/.0391/.0324, no physical reoptimization. Fixed eight reference grid and next-grid nonwins retained; these are sufficient finite temperature bounds not actual transitions, not thermodynamic phase.

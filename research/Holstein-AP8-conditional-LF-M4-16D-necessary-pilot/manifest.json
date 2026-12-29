@@ -1,0 +1,9 @@
+{
+  "path": "research/Holstein-AP8-conditional-LF-M4-16D-necessary-pilot/",
+  "files": {
+    "prelock": "ff650a194aa9ef59960249924c9d779fb4e1f84e",
+    "verify.js": "6ea42c8900a2f2031e7f5b0b9e4c5baed3a491f9",
+    "rows.json": "32c3f198c6d14cc60f96f37bed83c710e6d2c1fd",
+    "README.md": "5a18abc77122b58c4745971ae8aa328003ab833f"
+  }
+}

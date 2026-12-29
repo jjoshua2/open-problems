@@ -1,0 +1,10 @@
+{
+  "instance": "Holstein/chain_8_A_f4_w1_g1.5",
+  "source": "050366553bf46df294ff7cc8c4b03c5c10ea1b43",
+  "prior": "10ed0c6d4ec788bc2358c0f9229c256f2afb7dad",
+  "rank": 4,
+  "E": "-11.9655620344",
+  "span": "8 D8 electronic mask orbits × vacuum and one quantum a†(u_m)vac, u_m=n_m−1/2, norm²2; orbit sums unnormalized exact metric. Full relative cutoff M4 exterior scalar d4 and exact B†B. No other test span.",
+  "budget": "<=250000 ordered elementary pair kernels; census before energies. All common one-hop intermediate masks, all 4 types, exact P4 finite dot Taylor, no missing exterior paths. Approx proposal fixed 1000 power iterations on generalized normalized span and round q ×1e9, exact Rayleigh if negative; if not, directed LDL sufficient pilot-positive test. No larger rank or full 1493D PSD. Exact directed 40-digit intervals.",
+  "controls": "prior M2/M3 necessary failures, alternating vacuum and one quantum diagonals, invariant 16D necessary not sufficiency for full matrix"
+}

@@ -1,0 +1,11 @@
+{
+  "path": "research/certified-Holstein-P4-spinful-two-state-thermal-separability-refinement/",
+  "files": {
+    "prior-rows.json": "284911b6880f0a151b7de1b9be7426c843374e10",
+    "README.md": "688834a1ddd4f51e8d509448d8dad742e0565483",
+    "verify.js": "4193dd5a58f93f1ca3b1096e1577d735e21592ca",
+    "rows.json": "eb2233626cd4d50eff6b49ddbe2f7469824af407",
+    "source.json": "b1a2afa4b8e6083ef8ea317e99bfaec539ecc8f3",
+    "prelock.md": "289976b3a258d4c7fe9dab1629a70347d8d1854c"
+  }
+}
