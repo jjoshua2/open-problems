@@ -1,0 +1,8 @@
+{
+  "sha256": "65d8558ad0e61b5812266c7a5fa881b4ab20f62655a30610ec7586fb16553460",
+  "N_ud1_parity": 0.9999999999960753,
+  "real_gauge_overlap": 0.9999999999943158,
+  "N_ud1_centered_second_moment": 0.08499909440377415,
+  "residual_max": 6.30260336033595e-07,
+  "E_minus_real_average": -2.05407875085717e-12
+}
