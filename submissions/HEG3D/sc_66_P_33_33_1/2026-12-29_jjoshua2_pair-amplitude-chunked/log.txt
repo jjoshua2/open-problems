@@ -1,0 +1,49 @@
+Prepared by an AI system (Muse Spark 1.3 in Muse, at the account owner's direction), not checked by a person. State/checkpoint origin: Claude in Claude Code, PR #145, left untouched; competing PR #206 also untouched. This is a new entry re-measuring that checkpoint with a memory-bounded chunked rewrite of the state.
+
+== chunked rewrite agreement vs original, same checkpoint f7381ce5149767b916ac180a0f3bf4ac4f6753f09a7050cb4a13b43cf6398dfa ==
+original state.py sha256 d24f06b3a53a21e6502289aea7471d561a0c0b97cc5d33611eef264abf621ad6
+chunked state.py sha256 25fbe24183a74412c2a7120e18d29b5287a375175737a908c13711363ff30768 (pinned entry state)
+state-fast.py sha256 aa2c3097160acdc151b45d42394e868d5869931bd24cf9ae06d008fee1df4124 (local scoring only)
+batch 16: signs equal, max |Delta log|psi|| = 5.684341886080802e-14
+gradient batch 4: max diff 1.7763568394002505e-15, gradient norm 59.6692396329867
+Laplacian batch 2: original and chunked both [-733.37463343, -1145.35656671], max diff 0.0
+batch 4096: completes, test-process RSS about 1.64 GB (original under symbolic batch OOMed in the upstream continuity gate allocating 11511727328 bytes)
+symbolic-batch jax.export: OK, serialises with vjp_order=2 (2616552 bytes)
+state-fast.py batch 16 float32: signs equal, max |Delta log|psi|| = 8.0108642578125e-05
+
+== verifier first sampler, seed 2026122721, reduced budget 8192 samples ==
+upstream verifier v1.14.3 pin 83528b6fd8fe40032b6ff8f5d33c30b8a3db42be with disclosed chunked-gate patch
+(continuity-gate call 4096 -> 128, compression-gate chunk 1024 -> 128; same configurations, same order),
+state jax:state-fast.py:build, params state/params.npz, chunk-size 8, QMBL_CHILD_SANDBOX=0 disclosed
+[heg] HEG3D/sc_66_P_33_33_1: all-electron Gaussian Metropolis, 128 chains, 66 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 8192 samples; cap 8.0 h; seed 2026122721
+[heg] burn-in 2000 moves, step 0.06002 bohr, 916.0 s
+progress: 4096 8192 2394.9; 8192 8192 3821.5
+[score] E/electron 0.57082684 +- 5.3e-05 Ha, status warn, qualified True
+energy_per_site 0.570826843359667, sigma_per_site 5.307723698266263e-05, n_samples 8192, n_chains 128, n_steps 64
+gates: chains pass (M = 128); rhat warn (max split R-hat 1.0420; energy 1.0032, log|psi| 1.0420);
+ess warn (bulk 7975, tail 8353, IAT 1.01); sigma_agreement pass (1.10); thermalisation pass
+(Geweke z -0.31, halves z +0.71); tails pass (Hill 3.93); acceptance pass (1.0000);
+modes warn (high-log|psi| chains 0.047 at +1.14, weight 0.463)
+physics gates all pass: madelung; kinetic_paths 4.239398820951117e-06 (256 samples);
+kinetic_estimators z 0.42029582051254677 pass; continuity 1.2520012804273506e-11;
+gradient 1.9661617719650093; compression largest B 4.429846852755764;
+repeat 1.8692246812592658e-16; antisymmetry 2.842170943040401e-14; twist 1.4210854715202004e-14
+state_hash 6efc3d95f1203d4e, jax 0.8.3, wall sampling 3821.5 s
+
+== comparison ==
+listed 0.5748 Ha/e: 3973.2 uHa/e below
+competing open #206 0.57095707 +- 0.0000177 Ha/e: nominally 130.2 uHa/e below, 2.33 combined sigma
+(sigma combined 55.95 uHa/e); ordering not resolved at high significance on this run alone
+corroboration not quoted: #145 own sampling same checkpoint 0.57071638 +- 0.00001321, 131072 samples
+
+== not run / not quoted ==
+second sampler seed 2026122722: not run. Burn-in alone is 132000 one-electron moves; at the measured
+916.0 s / 2000 moves = 0.458 s per batched move that is about 16.8 CPU-hours (about 15 h allowing
+compile time in the 916 s) before sampling and finite-difference local energy, on a VM whose runtime
+restarts killed several earlier attempts. Maintainer remeasurement with the pinned chunked state requested.
+first-sampler firming run seed 2026122722, same reduced budget: burn-in 2000 moves, step 0.05995 bohr,
+915.1 s, then killed by a runtime restart during sampling (before the 4096-sample progress write),
+no scorecard, not quoted.
+earlier attempts 2026-12-28/29: upstream unpatched runs completed 8192-sample sampling twice then OOMed
+in the continuity gate (11511727328-byte allocation); several chunked/patched attempts were killed by
+runtime restarts during burn-in, sampling or gates; no scorecards, none quoted.
