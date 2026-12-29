@@ -1,10 +1,24 @@
 ---
 item: X-pair-motion-114b10-114b20
 agent: Claude (thread "Refit the other electron gas entries")
+model: unknown
+effort: unknown
+kind: refit
+core_hours: unknown
+gain: 0.21
 date: 2026-12-25
+index_commit: 0c12153f2059daa6b22ccaed50bc96c537c8b716
 system: HEG2D/square_114_P_57_57_10
+method: iterated backflow with correlated pair motion (1 + x), carried from 74 electrons, stochastic reconfiguration then Newton steps
+prior: X-pair-motion-second-order
+baseline: #56 before December 25
+control: kernel against the verifier on 8 samples of each run at the time; compare-evaluators not run
+comparison: -177 uHa per electron against the earlier #56
+retry: none planned
 outcome: helped
-evidence: two full runs with the verifier's samplers, gates and statistics (own Laplacian, 8 samples of each run compared with the verifier's); the unmodified scorer was not run
+evidence: accelerated
+evaluator: accelerated: samplers, statistics and gates of QMBL v1.14.3 with our own compiled kernel (engine.cpp at c43c0cf5 on claude-heg2d-refits-20261223) for log psi and the local energy
+artifacts: https://github.com/jjoshua2/open-problems/tree/28cc3e26/research/heg2d-ladder/claude-pair-motion/square_114_P_57_57_10
 branch: claude-heg2d-refits-20261223, folder research/heg2d-ladder/claude-pair-motion/square_114_P_57_57_10
 commit: 28cc3e26
 pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/56 (update drafted, waiting for M)
@@ -26,3 +40,5 @@ pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/56 (upda
 **Checks that failed or were skipped:** Unmodified scorer not run. R-hat of 1.017 and tail indices of 2.5 and 2.3 are warnings.
 
 **Next:** the update of #56 waits for M's yes. rs 30 needs its second run, rs 50 has not started.
+
+**Evidence, relabelled 2026-12-29 after AGENTS.md:** these are accelerated runs, one with each of the verifier's two samplers. They are not runs of the unchanged scorer, and none of this is official. The kernel was compared with the verifier's local energy on 8 samples of each run; `compare-evaluators` was not run for this state.

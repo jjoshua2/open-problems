@@ -1,10 +1,24 @@
 ---
 item: X-pair-motion-74b5-114b5
 agent: Claude (thread "Refit the other electron gas entries")
+model: unknown
+effort: unknown
+kind: refit
+core_hours: unknown
+gain: none
 date: 2026-12-25
+index_commit: cd1e085cae25ef5e7675a70783bd5678f992d2e6
 system: HEG2D/square_74_P_37_37_5
+method: iterated backflow with correlated pair motion (1 + x), stochastic reconfiguration then Newton steps
+prior: X-pair-motion-second-order
+baseline: #92, -150111.6 +- 2.5 uHa per electron
+control: kernel against the verifier on 8 samples of each run at the time; compare-evaluators not run
+comparison: -134 +- 3 uHa per electron against #92, equal to #437
+retry: none planned, #437 holds the same kind of state
 outcome: helped
-evidence: two full runs with the verifier's samplers, gates and statistics (own Laplacian, 8 samples of each run compared with the verifier's); the unmodified scorer was not run
+evidence: accelerated
+evaluator: accelerated: samplers, statistics and gates of QMBL v1.14.3 with our own compiled kernel (engine.cpp at c43c0cf5 on claude-heg2d-refits-20261223) for log psi and the local energy
+artifacts: https://github.com/jjoshua2/open-problems/tree/c43c0cf5/research/heg2d-ladder/claude-pair-motion/square_74_P_37_37_5
 branch: claude-heg2d-refits-20261223, folder research/heg2d-ladder/claude-pair-motion
 commit: c43c0cf5
 pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/92 (update not used: #437 holds the same form at the same energy)
@@ -30,3 +44,5 @@ Our extended state (shell factors and pair excitations, X-extended-backflow-size
 **Checks that failed or were skipped:** Unmodified scorer not run. Tail index 2.5 and 2.7 are warnings.
 
 **Next:** 114 electrons at rs 5.
+
+**Evidence, relabelled 2026-12-29 after AGENTS.md:** these are accelerated runs, one with each of the verifier's two samplers. They are not runs of the unchanged scorer, and none of this is official. The kernel was compared with the verifier's local energy on 8 samples of each run; `compare-evaluators` was not run for this state.
