@@ -2510,3 +2510,12 @@ Actual `tV/square_36_P_13_10`, old exact U−7.726152938081, printed ED−7.9280
 | Instance | Physical total upper | Method |
 |---|---:|---|
 | tV P36 N13 V10 | −7.740381821595 t | Exact selected Jacobi residual; primary nonwin |
+
+
+## H4 rectangle x1.8 × 2.4 bohr: literal inward-polarization transfer (December 29 UTC)
+
+Actual `Molecule/H4-gb0bf6c_q0_s0_none`, previous audited rank36 U−2.096289247086 Ha, nominal VMC−2.1957, +2σ edge−2.1949. Fixed donor 12-orbital dictionaries, same rank1116 full continuum CAR and 500 proposal steps. Inward U−2.139559340519, gain≥.043270093433 (43.53% nominal deficit); ordinary U−2.131669670534, gain≥.035380423448 (35.59%); matched inward advantage≥.007889669984. Both material .024852688229 and matched .001 gates PASS; nominal +2σ accuracy misses by .055340659481 Ha. Independent alternate 85-digit Boys/direct-minus-exchange replay reproduces all complete component banks and all 2,232 proposal ticks. No nesting into prior rank36, exact ground, spin, phase or leaderboard claim. [Independent FULL PASS](research/certified-H4-rectangle-x18-inward-polarization-heldout/independent/README.md).
+
+| Instance | Physical total upper | Method |
+|---|---:|---|
+| H4 rectangle x1.8 × 2.4 | −2.139559340519 Ha | Inward-polarized rank1116 continuum |

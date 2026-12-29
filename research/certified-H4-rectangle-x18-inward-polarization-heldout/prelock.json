@@ -1,0 +1,24 @@
+{
+  "actual": "Molecule/H4-gb0bf6c_q0_s0_none",
+  "source": "de2e32e1895372b87ce543c16e5b51de562ce6a7",
+  "ledger": "a11e00af6d2e59524e5fe56746a131e70ada9d69",
+  "priorU": "-2.096289247086",
+  "priorWitness": "5e8685218fbb5d4d8641c6fb95e5fa0a60540b91",
+  "nominalVMC": "-2.1957 ±.0004",
+  "material": "0.024852688229 Ha (25% gap upward)",
+  "matched": "0.001 Ha inward advantage",
+  "stretch": "U<=-2.1949 nominal +2 sigma",
+  "donorCode": "7bf9f5cc26090e83230cc133f0b871c5e3f69fe5",
+  "donorSeed": "70ed87224f91c81e1111800261a0305f6fff9fb2",
+  "method": "Literal x2.188/x3 inward polarization donor design at actual x1.8,y2.4; replace only geometry x2.188→1.8 and midpoint1.094→.9. Both 12 spatial orbitals, 20 primitives, parent radial weights fixed. Extra α=.5 shifted one quarter toward center vs matched unshifted; same donor seed and 500 shifted power steps with same row sum shift rule. Full fixed 2+2 even total rectangle parity 1116 wedges, exact CAR continuous Coulomb, no claim old36 embedding because old includes odd parity. Full exact 60-digit Boys160 and directed arithmetic; freeze orbital norm and symmetry-reduced one/two body integral banks plus q/energy, no basis/iterations/refit changes.",
+  "caps": {
+    "spatialOrbitals": 12,
+    "primitivePairs": 210,
+    "primitivePairPairs": 22155,
+    "wedges": 1116,
+    "powerIterations": 500,
+    "successfulOneBody": 12816,
+    "successfulTwoBody": 430560
+  },
+  "stop": "one matched heldout; no cap growth or new proposal. If exact arithmetic fails preserve unscored. No full ground lower or spin/geometry inference."
+}

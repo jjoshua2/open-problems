@@ -1,0 +1,138 @@
+[
+  {
+    "sha": "de2e32e1895372b87ce543c16e5b51de562ce6a7",
+    "url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Molecule/H4-gb0bf6c_q0_s0_none.json",
+    "id": "Molecule/H4-gb0bf6c_q0_s0_none",
+    "params": {
+      "formula": "H4",
+      "name": "rectangular H4, r_x = 1.8, r_y = 2.4 bohr",
+      "charge": 0,
+      "N_up": 2,
+      "N_dn": 2,
+      "basis": "none",
+      "geometry": [
+        {
+          "el": "H",
+          "r": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "el": "H",
+          "r": [
+            1.8,
+            0,
+            0
+          ]
+        },
+        {
+          "el": "H",
+          "r": [
+            0,
+            2.4,
+            0
+          ]
+        },
+        {
+          "el": "H",
+          "r": [
+            1.8,
+            2.4,
+            0
+          ]
+        }
+      ],
+      "geometry_source": "arXiv:1905.06971 Fig. 1 and text: rectangle of four protons, r_y = 2.4 a.u. fixed and r_x varied (r_x = 1.8 in Table I); same instance as the rows of arXiv:2605.17083"
+    },
+    "rows": [
+      [
+        "VMC",
+        -2.1957,
+        0.0004,
+        "variational"
+      ],
+      [
+        "VMC",
+        -2.1953,
+        0.0003,
+        "variational"
+      ],
+      [
+        "VMC",
+        -2.1909,
+        0.0003,
+        "variational"
+      ]
+    ]
+  },
+  {
+    "sha": "de2e32e1895372b87ce543c16e5b51de562ce6a7",
+    "url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/8f93cdc52874c5da118c520485f6ce9b5d2eda16/data/Molecule/H4-gb0bf6c_q0_s0_none.json",
+    "id": "Molecule/H4-gb0bf6c_q0_s0_none",
+    "params": {
+      "formula": "H4",
+      "name": "rectangular H4, r_x = 1.8, r_y = 2.4 bohr",
+      "charge": 0,
+      "N_up": 2,
+      "N_dn": 2,
+      "basis": "none",
+      "geometry": [
+        {
+          "el": "H",
+          "r": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "el": "H",
+          "r": [
+            1.8,
+            0,
+            0
+          ]
+        },
+        {
+          "el": "H",
+          "r": [
+            0,
+            2.4,
+            0
+          ]
+        },
+        {
+          "el": "H",
+          "r": [
+            1.8,
+            2.4,
+            0
+          ]
+        }
+      ],
+      "geometry_source": "arXiv:1905.06971 Fig. 1 and text: rectangle of four protons, r_y = 2.4 a.u. fixed and r_x varied (r_x = 1.8 in Table I); same instance as the rows of arXiv:2605.17083"
+    },
+    "rows": [
+      [
+        "VMC",
+        -2.1957,
+        0.0004,
+        "variational"
+      ],
+      [
+        "VMC",
+        -2.1953,
+        0.0003,
+        "variational"
+      ],
+      [
+        "VMC",
+        -2.1909,
+        0.0003,
+        "variational"
+      ]
+    ]
+  }
+]

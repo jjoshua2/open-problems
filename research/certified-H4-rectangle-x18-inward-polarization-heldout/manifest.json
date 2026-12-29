@@ -1,0 +1,39 @@
+{
+  "actual": "Molecule/H4-gb0bf6c_q0_s0_none",
+  "path": "research/certified-H4-rectangle-x18-inward-polarization-heldout/",
+  "status": "primary and matched PASS; stretch NONWIN; peer pending",
+  "banks": {
+    "inward": {
+      "bytes": 115861,
+      "parts": [
+        "bank/inward/0.txt",
+        "bank/inward/39000.txt",
+        "bank/inward/78000.txt"
+      ]
+    },
+    "ordinary": {
+      "bytes": 115949,
+      "parts": [
+        "bank/ordinary/0.txt",
+        "bank/ordinary/39000.txt",
+        "bank/ordinary/78000.txt"
+      ]
+    }
+  },
+  "files": {
+    "prelock.json": "21c89b94f1731883277b794a60b2484d5c597c17",
+    "donor-seed.json": "70ed87224f91c81e1111800261a0305f6fff9fb2",
+    "prior-witness.json": "5e8685218fbb5d4d8641c6fb95e5fa0a60540b91",
+    "README.md": "6e47906048012bd85e512a5675e23eb2d62796ab",
+    "verify.js": "aef4adad6bb7452be4159840645f82d65de1264c",
+    "rows.json": "b3449463740ac366a77a6a9fab9ccac62f896d07",
+    "result.json": "d2c0d61bacfa3402cc147845d064f2e6efd2bd99",
+    "source.json": "aa1c15f10a73c4dc53f90f3eeb7c217d295752b4",
+    "bank/inward/0.txt": "046b7826b7ed730657202a3d3528a6f7e620413b",
+    "bank/inward/39000.txt": "ee898ac5c997a7e4cdcd0efabc21f48209df09b8",
+    "bank/inward/78000.txt": "c686032dc63597d6bd82443340f9bb5056891072",
+    "bank/ordinary/0.txt": "2201d59ed824d20d1c800afc810646bc4d61ab54",
+    "bank/ordinary/39000.txt": "7c80c334c57a77769ef9ee4f29b7b761047323f7",
+    "bank/ordinary/78000.txt": "2b96f3f811c57e6b5ae9f6787957671e1c82d59a"
+  }
+}

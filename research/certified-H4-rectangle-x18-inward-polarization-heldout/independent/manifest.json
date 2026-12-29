@@ -1,0 +1,11 @@
+{
+  "author": "6ec9479a9f0d4866fb23730d5534cfed9c066576",
+  "path": "research/certified-H4-rectangle-x18-inward-polarization-heldout/independent/",
+  "status": "FULL PASS; stretch NONWIN",
+  "files": {
+    "README.md": "7c38f0463951d4c7b491987aec799e019826a7dc",
+    "alternate.js": "b9d238ad43a3956ac3aec525b504b99182837c57",
+    "rows.json": "1e0bedbec74eba0c3a163ee05949c5dba09316df",
+    "source.json": "0895bd0e27f021fc93712c7f11e70ee97b8f9236"
+  }
+}

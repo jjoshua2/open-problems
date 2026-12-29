@@ -1703,3 +1703,8 @@ Actual P36 N13 V10 larger top32768 run was stopped at directed hop8,000,018 (har
 ## Localized magnetic gradients concentrate first triplet spectral weight (December 29 UTC)
 
 Actual stretched H2 R10/R15: fixed clipped regional spin field O=Σ clip(z/a)S_z, a=2,3 bohr. Opposite-ball localization reduces gradient f-sum upper and certifies first-triplet weight ≥.702211/.969286, static χ lower≥29593.44/23464625.12 Ha⁻¹. All prelocked gates pass; same-observable global upper misses first-weight gates but passes χ controls, uniform total S_z exactly dark. Transfer of localization plus higher-pole sum rule yields meaningful first-line weight rather than simply gap-based response. Independent full weak form and exact ticks verified. No actual ratio, exact response, finite field or phase. [Independent FULL PASS](research/certified-H2-R10-R15-localized-staggered-spin-first-response/independent/README.md).
+
+
+## Inward molecular polarization transfers to held-out H4 rectangle (December 29 UTC)
+
+Literal donor radial and inward quarter-center prescription from x2.188/x3 tested at actual x1.8 × 2.4, fixed rank1116 and 500 steps. Inward closes 43.53% of nominal old rank36 deficit versus ordinary 35.59%, matched gain≥.007889669984 Ha; all material and matched gates pass, +2σ stretch nonwin. Exact full-domain continuum upper only; independently replayed every bank and proposal coefficient. Same-H comparison supports localized inward polarization, not universal gain or cross-H energy comparison. [Independent FULL PASS](research/certified-H4-rectangle-x18-inward-polarization-heldout/independent/README.md).
