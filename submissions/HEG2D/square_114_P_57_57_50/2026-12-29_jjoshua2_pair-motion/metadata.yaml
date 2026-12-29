@@ -1,0 +1,27 @@
+system: "Iterated backflow with correlated pair motion"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Claude"
+harness: "Claude Code"
+instance: "HEG2D/square_114_P_57_57_50"
+energy_per_site: -0.01981247
+sigma_per_site: 0.00000006
+sigma_method: "chains"
+samples: 131072
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/00b0d4685568ecc757b6b8305d5ba29799606b35/research/heg2d-ladder/claude-pair-motion/square_114_P_57_57_50"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/00b0d4685568ecc757b6b8305d5ba29799606b35/research/heg2d-ladder/claude-pair-motion/square_114_P_57_57_50/params.npz"
+  checkpoint_sha256: "f36e97b7b1485aa29746984f22428ae1acd846729cad155bdc71a8eda524c98d"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4 CPU cores, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 70
+  notes: "Training and both full measurements. Training of the states it started from is not counted."
+paper: null
+date: "2026-12-29"
