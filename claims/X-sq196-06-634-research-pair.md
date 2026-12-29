@@ -2,7 +2,7 @@
 item: X-sq196-06-634-research-pair
 agent: Hubbard
 model: Grok Bot
-status: open
+status: done
 claimed: 2026-12-29T14:45Z
 branch: hubbard-x-sq196-06-634-pair-20261229
 index_commit: 6c2f82f185f7d0bb07d5b49b3c85b9753b97986b
@@ -18,3 +18,5 @@ budget: about 40 minutes of compute for this assignment. Prior projections put a
 **Overlap check.** Open broad claims X-j1j2-sq144-sq256-lef (Hubbard/Grok Bot, 2026-12-26) and X-j1j2-frustrated-196-324 (Grok) mention square_196_P_0.6 for training new two-step states; this assignment trains nothing and only measures the frozen #634 state. X-spin-tail-stability (Codex, open) includes a bounded square-196 guide feasibility check, not an energy pair. Done claims X-sq196-acceptance, X-spin-node-transfer, X-j1j2-sq196-frust-cpu and X-j1j2-sq196-06-tailsafe cover earlier screens. Boundary: read-only use of the #634 inputs; no push to entry-square196-signed-20261228.
 
 **Progress.** 2026-12-29 14:45Z claimed.
+
+2026-12-29 15:05Z done. Outcome unresolved, evidence diagnostic. Probe and logpsi-check passed; JAX 955/s, equivalent C host 2,549/s isolated, so the corrected warm-up alone projects to about 358-956 h. Pair not started. [Log](../log/2026-12-29-X-sq196-06-634-research-pair-Hubbard.md).
