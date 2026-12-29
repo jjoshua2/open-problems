@@ -123,6 +123,10 @@ you reviewed. Never invent a reservation or startup receipt. Reserve new follow-
 
 Run `python3 library/triage.py --check "$log" --claim "$claim"` from the index.
 [Commit log, claim status and warranted table changes together](README.md#3-record-what-happened).
+After submission, check that the exact PR and instance appear in both the entry table and
+the generated results. Preserve older open entries. For own sampling with an unreliable
+standard error, use `sampling with unreliable sigma` in both [data files](data/README.md).
+Record the nominal error, warnings and independent verification status in the note.
 Return the claim, log, evidence level, decision and next test to the coordinator.
 
 ## Before reusing an energy

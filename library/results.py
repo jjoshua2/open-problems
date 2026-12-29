@@ -36,6 +36,7 @@ CHECKS = {   # code in data/entries.csv: words in the table, strongest first
     "full x2, failed": "two full verifier runs by us, a gate fails",
     "short run": "one short verifier run by us, or our sampling pooled with one",
     "own sampling": "our own sampling, no verifier run",
+    "sampling with unreliable sigma": "own sampling, **unreliable uncertainty**",
     "": "not recorded",
 }
 FAMILIES = ["HEG2D", "HEG3D", "Hubbard", "tJ", "Heisenberg", "J1J2", "ShastrySutherland", "TFIsing", "Impurity", "Hchain"]
@@ -144,6 +145,9 @@ def main():
                 beat = show(i, le, ls)
                 width = math.hypot(qs or 0, ls or 0)
                 margin = f"{(le - q) / width:.1f}" if width else ("below" if q < le else "above")
+            if best["checks"] == "sampling with unreliable sigma":
+                margin = "unreliable"
+                s = None  # The note gives the nominal error and why it is unreliable.
             ev = CHECKS[best["checks"]] + (f": **{show(i, q, qs)}**" if best["full_energy"] else "")
             if best["checks"].startswith("fast x2"):
                 ev += " · [scorecards](audit/followup/accelerated.csv)"

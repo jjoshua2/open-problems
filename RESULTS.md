@@ -54,9 +54,9 @@ The leaderboard's own runs verified 13 of our results. "Beat" is the listed valu
 | HEG3D/sc_14_P_7_7_90 | [#65](https://github.com/quantum-many-body-leaderboard/open-problems/pull/65) | -8521.9 ± 0.3 | -8246.7 ± 0.4 | yes | 2026-12-26 |  |
 | TFIsing/chain_8_P_0.5 | [#68](https://github.com/quantum-many-body-leaderboard/open-problems/pull/68) | -1.0636352794 | -1.0636352794 | no | 2026-12-26 |  |
 
-## Evidence behind the 482 open entries
+## Evidence behind the 483 open entries
 
-One pull request can hold several cells: 479 pull requests cover 382 cells.
+One pull request can hold several cells: 480 pull requests cover 382 cells.
 
 | Evidence | Entries |
 |---|---:|
@@ -78,6 +78,7 @@ One pull request can hold several cells: 479 pull requests cover 382 cells.
 | two full verifier runs by us that disagree | 1 |
 | one short verifier run by us, or our sampling pooled with one | 52 |
 | our own sampling, no verifier run | 108 |
+| own sampling, **unreliable uncertainty** | 1 |
 
 ([#88](https://github.com/quantum-many-body-leaderboard/open-problems/pull/88) is a schema change, not an entry.)
 
@@ -149,7 +150,7 @@ HEG energies are in µHa per electron, with rs the last number in the name. Othe
 | square_113_P_113_0_10 | -83965.0 ± 20.0 | -84611.5 ± 0.6 | [#446](https://github.com/quantum-many-body-leaderboard/open-problems/pull/446) | 32.3 | one full-budget run with our own fast code for the state | [log](log/2026-12-24-X-polarized-large-2d-CLAUDE.md); [#63](https://github.com/quantum-many-body-leaderboard/open-problems/pull/63) also open, at -84579.3 ± 1.8 |
 | square_113_P_113_0_20 | -46030.0 ± 5.0 | -46225.4 ± 0.8 | [#114](https://github.com/quantum-many-body-leaderboard/open-problems/pull/114) | 38.5 | our own sampling, no verifier run · [check kernel and weights](VERIFIER_AUDIT.md) | [log](log/2026-12-24-X-refit-113p20-MUSE.md); [#537](https://github.com/quantum-many-body-leaderboard/open-problems/pull/537) also open, at -46224.5 ± 0.3 |
 | square_113_P_113_0_40 | -24355.5 ± 2.0 | -24414.2 ± 0.8 | [#336](https://github.com/quantum-many-body-leaderboard/open-problems/pull/336) | 27.1 | our own sampling, no verifier run · [check kernel and weights](VERIFIER_AUDIT.md) | [log](log/2026-12-24-X-refit-113p40-MUSE.md) |
-| square_113_P_113_0_75 | -13424.5 ± 0.5 | -13444.0 ± 0.7 | [#182](https://github.com/quantum-many-body-leaderboard/open-problems/pull/182) | 22.2 | our own sampling, no verifier run | [log](log/2026-12-24-X-refit-113p75-muse.md) |
+| square_113_P_113_0_75 | -13424.5 ± 0.5 | -13491.9 | [#656](https://github.com/quantum-many-body-leaderboard/open-problems/pull/656) | unreliable | own sampling, **unreliable uncertainty** | [log](log/2026-12-29-X-heg-113-verification-Codex.md); Floating crystal. Both starts warned on tails and modes. Nominal SE 0.0303 µHa/e. QMBL measurements pending; [#182](https://github.com/quantum-many-body-leaderboard/open-problems/pull/182) also open, at -13444.0 ± 0.7 |
 | square_114_P_57_57_1 | -198350.0 ± 200.0 | -209653.7 ± 14.3 | [#435](https://github.com/quantum-many-body-leaderboard/open-problems/pull/435) | 56.4 | two full-budget runs, both passed, with our own fast code for the state | [log](log/2026-12-24-X-dense-2d-gas-pair-motion-CLAUDE.md); three seeds were run: 101 and 303 are combined here, 202 failed one check; [#248](https://github.com/quantum-many-body-leaderboard/open-problems/pull/248) also open, at -204833.5 ± 364.9 |
 | square_114_P_57_57_5 | -146850.0 ± 50.0 | -149912.1 ± 1.4 | [#97](https://github.com/quantum-many-body-leaderboard/open-problems/pull/97) | 61.2 | two full-budget runs, both passed, with our own fast code for the state | [log](log/2026-12-24-X-refit-114b5-MUSE.md) |
 | square_114_P_57_57_10 | -84230.0 ± 15.0 | -85534.9 ± 0.5 | [#56](https://github.com/quantum-many-body-leaderboard/open-problems/pull/56) | 86.9 | two full-budget runs, both passed, with our own fast code for the state | [log](log/2026-12-23-X-refit-114b10-CLAUDE.md) |

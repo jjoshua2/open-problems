@@ -90,7 +90,7 @@ The leaderboard has 1,474 open problems, and its verifier can score 781 of them.
   <img src="figures/progress-gains-light.svg" width="900" alt="How far our energies lie below the listed value, by family, on a logarithmic percent scale">
 </picture>
 
-A large gain can mean an old or weak listed value as much as a good state of ours. Not drawn: first states with no value to beat, energies less than 2 standard errors below the listed value, and impurity models, which require full-precision total energies for these comparisons.
+A large gain can mean an old or weak listed value as much as a good state of ours. The graph omits entries with unreliable uncertainties, entries without a target, gains of at most two standard errors, and impurity models, which require full-precision total energies for these comparisons.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="figures/progress-ideas-dark.svg">
@@ -104,7 +104,7 @@ A large gain can mean an old or weak listed value as much as a good state of our
 
 | Family | Open | Verifier can score | Started | Entered | of these, passed our runs | Officially measured | Entries by other teams | Median gain | Experiments |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 2D gas | 73 | 73 | 3 | 70 |  | 9 | 18 | 0.56% | 497 |
+| 2D gas | 73 | 73 | 3 | 70 |  | 9 | 18 | 0.6% | 497 |
 | 3D gas | 249 | 249 | 57 | 165 |  | 6 | 27 | 0.52% | 189 |
 | Hubbard | 119 | 118 | 20 | 58 |  |  | 16 | 0.76% | 91 |
 | J1-J2 | 97 | 91 | 34 | 26 | 14 |  | 18 | 0.052% | 34 |
