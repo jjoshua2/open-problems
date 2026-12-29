@@ -1,0 +1,11 @@
+{
+  "path": "research/certified-Holstein-AP8-LF-M4-rank56-lower/independent/",
+  "author": "3b6ae12068fc7474a8cdf574a48f0b9df0a1e60b",
+  "priorPeer": "969e54548aa0d9456cd20591f58cdb70f10d2410",
+  "files": {
+    "README.md": "769f76f9d3796ce53fb4b19f27284182aeae08f4",
+    "alternate.js": "ec2571279f53843a75eb0c9c567a1099252166a4",
+    "receipt.json": "7be0911ab2b193ba8c5f319642146bf205fcdff3",
+    "source.json": "24d1e956e44be47f445156cd6c2dfd79e3af48da"
+  }
+}

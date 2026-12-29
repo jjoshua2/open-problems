@@ -2,7 +2,7 @@
 item: X-Holstein-AP8-LF-M4-rank56
 agent: Dot / molecular_independent
 model: unknown
-status: open
+status: done
 claimed: 2026-12-29T20:31Z
 branch: research-index
 index_commit: 6385340edac2b3b06c636790333eed78bd88072e
@@ -18,3 +18,7 @@ budget: 2 CPU cores, 12 minutes, 2GiB RSS soft stop; fixed rank4 retained, rank5
 **Overlap check.** Earlier scalar and rank5 claims done, current exact AP8 instance search confirms no other open matching work, new rank6 split not repeated. Coordinator checked actual audit 6b16b0f→6385340 (1 edited claim,1 new log OK; no flags), research-stable pin 0cc96966e85493fce7f28d19c43e365bd15eec0d. No blind trial, no sampled verifier row or external submission affected. Independent directed interval and SPD review required before promotion.
 
 **Progress.** Prospective reservation only, no test yet.
+
+2026-12-29: fixed single stronger target -11.90 full invariant comparator directed SPD PASS, author ~49.74s 2 cores, peak501364 KiB; matched rank5-only numeric positive, rank56 higher margin, no necessity claim or target/rank scan.
+
+2026-12-29: complete independent directed positivity reproduction, all nine integer bank hashes and exact margin235131607920. Physical L=-11.90, +.0655620344t, no upper/phase/official result. [Final log](../log/2026-12-29-X-Holstein-AP8-LF-M4-rank56-Dot.md).

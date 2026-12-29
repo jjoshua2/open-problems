@@ -8763,3 +8763,11 @@ Actual Holstein/chain_8_A_f4_w1_g1.5, spinless fixed4 antiperiodic eight-site ri
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Holstein/chain_8_A_f4_w1_g1.5 | -11.9655620344 t total | -11.9655620344 | HOLSTEIN-AP8-LF-M4-RANKWEIGHTED-FULL-OSCILLATOR | ready; independently verified full oscillator lower, fixed rank5 split, +0.02 t |
+
+## Actual AP8 Holstein held-out stronger target rank5+6 weighted exterior inverse (December 29)
+
+Same actual Holstein/chain_8_A_f4_w1_g1.5 signed AP spinless fixed4, t=ω=1, g=3/2, full unshifted oscillator, source 050366553bf46df294ff7cc8c4b03c5c10ea1b43. Prior registered L−11.9655620344, U−11.388161391493. Prospectively fixed M4, single material target E−11.90, exact rank5 and rank6 splits only. Q(H'−E)Q≥Nph−9−K−E; all-rank Gram G=P T_W²P−C², exact G5/G6, G−G5−G6≥0 by rank orthogonality, hence correction ≤G/d7+(1/d5−1/d7)G5+(1/d6−1/d7)G6. Prior rank5 original target numeric +.12902735 reproduced; matched new-target rank5-only numerical min +.04294645, rank56 +.10617892 (gain .06323247), rank6 not proven necessary. Full invariant 2253 rank4 rows, 3510 rank5, 7620 rank6; exact 720 factorial metric and Weyl integer L24576, all nine CSR bank hashes independently matched; exact dyadic factor dot guards maxnorm5103644278293343<2^53 and directed strict residual margin235131607920 (scale20e9). Independent 50-digit signed intervals, full directed SPD and all Gram guards replayed; unique original ground symmetry and full oscillator inverse as prior, no phonon cutoff lower premise. New **L−11.90 t**, strict gain .0655620344, unchanged U. Full physical width .511838608507t. Reused separable minimum yields class gap [.696554910225,1.208393518733] width .511838608508t; .01 challenge still unresolved. No new phase, spectral gap, exact energy, or leaderboard record. [Full proof and independent replay](research/certified-Holstein-AP8-LF-M4-rank56-lower/independent/README.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Holstein/chain_8_A_f4_w1_g1.5 | -11.90 t total | -11.90 | HOLSTEIN-AP8-LF-M4-RANK56-FULL-OSCILLATOR | ready; independently verified full oscillator lower, fixed rank5+6 split, +0.0655620344 t |
