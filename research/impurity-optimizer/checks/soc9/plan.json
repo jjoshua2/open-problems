@@ -1,0 +1,35 @@
+{
+  "seeds": [
+    7601,
+    7602
+  ],
+  "instance_id": "Impurity/TB-DMFT-SOC_9",
+  "inputs": [
+    "--mps",
+    "../weights/9-192-12-arms.h5"
+  ],
+  "provenance": {
+    "instance_sha256": "fc586c331a94844a8286d5798e57bbef60458991a39ab8d93cf4d41d1c0145f2",
+    "verifier_sha256": "32ea0d68771d7bf4fc20a55cd2e5f28fedf9c8b85e1b6055578c05c439aec315",
+    "verifier_commit": "4ec3ca28b0dee8b2ebb2116ff8f13e00b0ca1bba",
+    "dependencies": {
+      "python": "3.12.16",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "netket": "3.23.0",
+      "jax": "0.8.3",
+      "jaxlib": "0.8.3",
+      "flax": "0.12.6",
+      "h5py": "3.16.0"
+    },
+    "hamiltonian_sha256": "85f5a253c73eb43d02bdf985a0c349acea758344f9fc931fb99650efa94d5278",
+    "impurity_mps": "endpoint-v1",
+    "variance": "auto",
+    "checkpoint_sha256": "4dc6be2167aa12eca99eab6c6bc5604e337414fe6ea712dc6994964fd8a80416"
+  },
+  "instance_file": "instances/Impurity/TB-DMFT-SOC_9.json",
+  "reference_file": null,
+  "reference_sha256": null,
+  "mode": "research",
+  "max_hours": 4
+}

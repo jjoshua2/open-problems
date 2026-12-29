@@ -1,0 +1,8 @@
+TB-DMFT-SOC_19 False rows 32 columns 481 max error 5.684341894787266e-14
+TB-DMFT-SOC_19 True rows 32 columns 9361 max error 5.684341886695226e-14
+TB-DMFT-SOC_9 False rows 32 columns 241 max error 2.842170960453329e-14
+TB-DMFT-SOC_9 True rows 32 columns 2305 max error 2.1316282304975382e-14
+TB-DMFT_19 False rows 32 columns 241 max error 8.526512829121202e-14
+TB-DMFT_19 True rows 32 columns 4525 max error 8.526512829121202e-14
+TB-DMFT_9 False rows 32 columns 121 max error 2.842170943040401e-14
+TB-DMFT_9 True rows 32 columns 1065 max error 2.1316282072803006e-14

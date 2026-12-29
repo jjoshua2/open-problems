@@ -480,9 +480,9 @@ HEG energies are in µHa per electron, with rs the last number in the name. Othe
 
 | System | To beat | Live entry | PR | Margin | Evidence | Log, better states, rivals, warnings |
 |---|---:|---:|---|---:|---|---|
-| TB-DMFT_9 | see note | -112.90428524414 | [#82](https://github.com/quantum-many-body-leaderboard/open-problems/pull/82) | see note | tensor network or exact, no sampling error | [log](log/2026-12-29-X-impurity-soc-oracle-Codex.md); total to beat -112.90428524371; ours is lower by less than 2e-9. Two research seeds passed on the same sampler. |
-| TB-DMFT-SOC_9 | see note | -112.87177033767 | [#84](https://github.com/quantum-many-body-leaderboard/open-problems/pull/84) | see note | tensor network or exact, no sampling error | [log](log/2026-12-29-X-impurity-soc-oracle-Codex.md); total to beat -112.87177033737; ours is lower by less than 2e-9. Two research seeds passed on the same sampler. |
-| TB-DMFT_19 | see note | -224.3360713063 | [#119](https://github.com/quantum-many-body-leaderboard/open-problems/pull/119) | see note | tensor network or exact, no sampling error | [log](log/2026-12-29-X-impurity-soc-oracle-Codex.md); total to beat -224.3360713048; ours is lower by less than 2e-9. Two research seeds passed on the same sampler. |
+| TB-DMFT_9 | see note | -112.90428524414 | [#82](https://github.com/quantum-many-body-leaderboard/open-problems/pull/82) | see note | tensor network or exact, no sampling error | [log](log/2026-12-29-X-impurity-optimizer-Codex.md); total to beat -112.90428524371; ours is lower by less than 2e-9. Preview 4ec3ca2 replayed both seeds on one sampler. Optional variance disabled. |
+| TB-DMFT-SOC_9 | see note | -112.87177033767 | [#84](https://github.com/quantum-many-body-leaderboard/open-problems/pull/84) | see note | tensor network or exact, no sampling error | [log](log/2026-12-29-X-impurity-optimizer-Codex.md); total to beat -112.87177033737; ours is lower by less than 2e-9. Preview 4ec3ca2 replayed both seeds on one sampler. Optional variance disabled. |
+| TB-DMFT_19 | see note | -224.3360713063 | [#119](https://github.com/quantum-many-body-leaderboard/open-problems/pull/119) | see note | tensor network or exact, no sampling error | [log](log/2026-12-29-X-impurity-optimizer-Codex.md); total to beat -224.3360713048; ours is lower by less than 2e-9. Preview 4ec3ca2 replayed both seeds on one sampler. Optional variance disabled. |
 
 ### Hchain
 

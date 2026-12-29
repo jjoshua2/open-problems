@@ -20,7 +20,7 @@ Use [AGENTS.md](AGENTS.md) as the shared instructions. Put this **one prompt** i
 
 **Which verifier to use** — [Decision table](AGENTS.md#measure-the-frozen-candidate) · [Setup and commands](VERIFICATION.md) · [Bundled runtime](verifier/RESEARCH.md) · [HEG diagnostic examples](log/2026-12-26-X-heg-residual-pair-Codex.md).
 
-**Impurity models, December 29.** [The three queued checkpoints passed research replay](research/impurity-soc-oracle/README.md). Grouping bath orbitals by channel improved the 9- and 19-bath spin-orbit trials. The research verifier now keeps operator width at most 26 even with bath sites on both sides. The new SOC 19 trial remains above its published total.
+**Impurity models, December 29.** [Three queued checkpoints passed fresh research pairs](research/impurity-optimizer/README.md) on [verifier PR #5](https://github.com/jjoshua2/verifier/pull/5). Following the [orbital ordering study](research/impurity-soc-oracle/README.md), grouping the hopping terms inside TeNPy saved 52% to 77% of solver CPU time on matched trials. The new SOC 19 gap is 5.434e−6 above the published total. Use direct contraction for variance.
 
 **Faster spin burn-in.** [Pyrochlore 64 and shuriken 96](log/2026-12-28-X-spin-burn-verified-Codex.md) passed two full research measurements each with tail warnings. [Verifier PR #4](https://github.com/jjoshua2/verifier/pull/4) adds opt-in determinant-guided burn for costly paired states. Matched timing probes projected 24.1× and 20.1× faster burn on these two states. Production uses the ordinary samplers. Keep the [research estimates](https://github.com/jjoshua2/open-problems/pull/48) separate from the queued submissions.
 
@@ -95,7 +95,7 @@ A large gain can mean an old or weak listed value as much as a good state of our
 | t-J | 10 | 10 | 4 | 4 | 3 |  | 4 | 0.074% | 18 |
 | Shastry-Sutherland | 9 | 9 |  | 1 |  |  | 1 | 2.6% |  |
 | Bose-Hubbard | 8 |  |  |  |  |  |  |  |  |
-| Impurity | 8 | 8 | 1 | 3 | 3 |  |  |  | 7 |
+| Impurity | 8 | 8 | 1 | 3 | 3 |  |  |  | 8 |
 | Molecules | 348 |  |  |  |  |  |  |  |  |
 | Hydrogen chains | 204 | 152 | 17 | 27 | 5 |  | 1 | 0.044% | 17 |
 | Hydrogen sheets | 3 | 3 | 3 |  |  |  |  |  |  |

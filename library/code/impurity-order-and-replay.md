@@ -18,4 +18,8 @@ Run `python experiments/impurity/compare.py 9 64 8 wings` at the verifier root w
 
 Group Jordan–Wigner strings at the impurity endpoint of each hop. A common closing operator allows different bath sites to contribute their weighted opening to a single channel. A common opening operator allows different weighted closings. Keep those channels distinct. At a cut there are at most four odd channels per impurity, six even channels per left impurity with a right partner, and two boundary channels. Three orbitals give $4\times3+6\times2+2=26$. Bath-bath hopping would require revisiting this count.
 
-The bound concerns the [verifier MPO](https://github.com/jjoshua2/verifier/blob/dc29fa01fd5a7baf1dd06d52b6b258d9a7cb58d2/qrec_verify/mps.py). The separate TeNPy optimizer can still be expensive. Neither sampling protocol nor production scoring has been changed upstream.
+## December 29 update
+
+The [TeNPy optimizer](https://github.com/jjoshua2/verifier/tree/fd266616530f7526df44bcbd9a08809781626288/experiments/impurity) now shares the same endpoints. From that checkout run `python experiments/impurity/bench.py 19 160 8 arms grouped runs/soc19`. Use a fresh path, x64 and one BLAS thread. On SOC 19 the width was 26 instead of 174. An even-parity real search is a useful first pass on these two cells. For a new system, test both parities and the full complex control.
+
+For new scorecards use [the pinned research runner](https://github.com/jjoshua2/verifier/blob/4ec3ca28b0dee8b2ebb2116ff8f13e00b0ca1bba/RESEARCH.md#impurity-mps-research-preview). Keep the old replay script for reproducing the earlier protocol. [Timings and residuals](../../research/impurity-optimizer/README.md) show why an accurate energy check can still give an unreliable sample variance. Use the exact second moment for convergence comparisons when affordable.
