@@ -1,0 +1,24 @@
+[
+  {
+    "sha": "dc27aaf73dee69f84b819bb577a9b1a6793eb393",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "instance": "J1J2/square_16_P_0.65",
+    "params": {
+      "J2": 0.65
+    },
+    "n_sites": 16,
+    "boundary": "P",
+    "note": "|reproduced - stored| = 4.04e-8 (relative 1.17e-9); relative 1.17e-9 exceeds 1e-9 only because the stored value has 7 decimals: the difference is within half a unit of its last digit (5.00e-8). Sector total Sz = 0, dimension 12870, 121 Lanczos steps (the file states no residual). The stored value is the source's own ED (varbench@2024-10-22), so two codes agree; a third code, E1's node Lanczos (qmbl-runs/qmbl-verify/out/E1-exact-recompute/results/J1J2__square_16_P_0.65.json), gives -34.52047834043399 (3.06e-13 from the cost run). Also read by VB1-varbench-code-j1j2#69 (scope config: scripts/J1J2/square_16_P_0.65/ed_netket.sh line 4; ed.py L7-10; vmc.py L65-66, L70, L92-98; ham.py L5-25)."
+  },
+  {
+    "sha": "dc27aaf73dee69f84b819bb577a9b1a6793eb393",
+    "ref": "main",
+    "instance": "J1J2/square_16_P_0.65",
+    "params": {
+      "J2": 0.65
+    },
+    "n_sites": 16,
+    "boundary": "P",
+    "note": "|reproduced - stored| = 4.04e-8 (relative 1.17e-9); relative 1.17e-9 exceeds 1e-9 only because the stored value has 7 decimals: the difference is within half a unit of its last digit (5.00e-8). Sector total Sz = 0, dimension 12870, 121 Lanczos steps (the file states no residual). The stored value is the source's own ED (varbench@2024-10-22), so two codes agree; a third code, E1's node Lanczos (qmbl-runs/qmbl-verify/out/E1-exact-recompute/results/J1J2__square_16_P_0.65.json), gives -34.52047834043399 (3.06e-13 from the cost run). Also read by VB1-varbench-code-j1j2#69 (scope config: scripts/J1J2/square_16_P_0.65/ed_netket.sh line 4; ed.py L7-10; vmc.py L65-66, L70, L92-98; ham.py L5-25)."
+  }
+]

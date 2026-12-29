@@ -1,0 +1,9 @@
+{
+  "actual": "J1J2/square_16_P_0.65",
+  "source": "dc27aaf73dee69f84b819bb577a9b1a6793eb393",
+  "prior": "3c3f8893f5307e19ddae99fa804828d223a6bdaa",
+  "q": "383d597dc0728bb57f38764baf83c850144b72cf",
+  "registryII": "199e0b461822eabb7a745a0f6a1e4f23b6680d86",
+  "method": "Physical spin-half, H=ΣNN S·S+.65ΣNNN S·S, F_A=Σ32 NNN S·S frustration derivative and F_B=Σ16 horizontal NN S·S−Σ16 vertical NN S·S axial dimer derivative, equal squared coefficient count32, total not per site. Fidelity susceptibility Σ|〈n|F|g〉|²/Δ² (squared-overlap loss coefficient, not static/QFI). Exact frozen A1/B1 q, full M0 H80/observables, spin preservation. B lower from actual first transition norm corrected by certified q residual/poles, first-gap upper. A variance upper from q fidelity; single fixed complete central A1 even spin-inversion symmetry block rank-one lifted H−(-8.3)I PSD candidate with fixed positive rank1 along frozen ground q (coefficient 1 physical), directed interval LDL. If fails use prior full E2 lower−8.545, no retune. Compare generic global-gap same-variance control.",
+  "gates": "B lower >10× A upper; A1 count at −8.3 and resulting same-variance tightening≥2×. Both nonwins retained independently; no new q, posthoc threshold search, TDL, phase, true exact ratio."
+}

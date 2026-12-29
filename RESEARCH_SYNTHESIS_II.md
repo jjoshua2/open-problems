@@ -1624,3 +1624,8 @@ For normalized real local fields, cross-sublattice Majorana phase permits interf
 ## Symmetry-aware quantum metric tightens actual finite TFI directional response (December 29 UTC)
 
 Actual O16 h2 and3.5, using inverse-square fidelity susceptibility with parity-resolved gap, Jensen longitudinal lower m0³/m1² and even transverse variance/gap bound. Longitudinal sensitivity is rigorously ≥55.36× transverse at h2 and ≥54.86× at h3.5, no exact ratio claim. Symmetry improves same-variance upper11.78× and4.57× over generic full gap, respectively. Both prelocked gates PASS, independently all65536 masks, q error propagation and six earlier poles replayed. [Independent FULL PASS](research/certified-TFIsing-O16-h2-h35-directional-fidelity-susceptibility/independent/README.md). Observable distinction finite system, not static susceptibility/QFI/TDL phase statement.
+
+
+## Symmetry-resolved fidelity metric transfers to frustrated exchange (December 29 UTC)
+
+Actual J1J2 P16 j=.65 with equal per-bond coefficient norm, axial B1 anisotropy fidelity response ≥15636.70 vs A1 frustration derivative ≤244.37 (≥63.99× guaranteed). New verified complete107D A1 rank-one spectral threshold−8.3 provides >19.40× same-var upper tightening; old global E2 fallback only1.29× (scoped nonwin). Exact full M0 domain, independent 11449 matrix entries/all107 positive pivots and moments. This validates symmetry-aware response beyond TFI, not exact actual ratio or dimer phase claim. [Independent FULL PASS](research/certified-J1J2-P16-j065-directional-fidelity-metric/independent/README.md).

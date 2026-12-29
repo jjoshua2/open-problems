@@ -1,0 +1,11 @@
+{
+  "path": "research/certified-J1J2-P16-j065-directional-fidelity-metric/",
+  "files": {
+    "prelock.json": "3f969f28e6c219d1ac26c4bf8721cc918697c0b7",
+    "prior-q.json": "383d597dc0728bb57f38764baf83c850144b72cf",
+    "README.md": "24acd2e8b11fc30f1a365e116d5fe71cf84b0f1e",
+    "verify.js": "bec78dcceb4b5efc4fa793698fe7ba3c897dba78",
+    "rows.json": "93bc0215b82ed44bc4e9c1eeb6e171e828da97d9"
+  },
+  "status": "A1-only pole and both contrast/denominator gates PASS; prior E2 control NONWIN; finite ground metric only"
+}
