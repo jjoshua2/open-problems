@@ -30,3 +30,4 @@ python diagnostic.py
 bash candidate.sh 64
 bash candidate.sh 96
 python summarize.py
+(cd hu; python check_filter.py 8; python check_filter.py 4)

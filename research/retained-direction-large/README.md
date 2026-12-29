@@ -40,3 +40,11 @@ Shuriken's original exploratory sampler lost absolute precision on a near-cancel
 ### Interpreting changes
 
 Negative changes favor the new state. The sampled ratio uses X equal to trial amplitude divided by the square root of the sampling density up to a common factor, and Y for its Hamiltonian image with the same scaling. Use the ratio of the sums of XY and X². For the parent-sampled Hubbard check the paired estimate uses Hermiticity to replace the linear cross term by twice the parent local energy times the amplitude change. The direct ratio is reported alongside it. Chain jackknife errors keep the numerator, denominator, both arms and the parent together. They do not include fit selection or any unsampled sector. The matched controls are correlated. Do not add their improvements.
+
+## Exported Hubbard screens
+
+[U = 8](hu/filter8/) and [U = 4](hu/filter4/) contain independent copies of the pinned host source with `filter_state.py:build` and two alternative parameter files. `freeH_half.npz` gives the isolated empty-site channel. `history_half.npz` gives the full ten-channel half step. Use each file only with its own cell. These are exploratory checkpoints.
+
+[The check](hu/check_filter.py) applies the exported functions on 16 held-out configurations per trial, including the four largest absolute deviations selected from the two sets of local energies. It enumerates all allowed nearest-neighbor moves with the occupation parity between orbital indices and compares the resulting local energies to the C++ projected actions. The largest mismatch across the four checks is below 3e−11/site. The filter only rescales amplitudes. No sampling change or modification of an entry is required to test it.
+
+See [all estimates](screen.json), [U = 8 controls](diag-8.json) and [U = 4 controls](diag-4.json). The two seeds in these files are new after model selection. The most promising paired estimates are much smaller than the errors on the submitted energies. Use the reset and single-channel controls before carrying a retained direction to another Hubbard cell.
