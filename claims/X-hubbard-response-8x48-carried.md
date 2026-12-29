@@ -1,7 +1,7 @@
 ---
 item: X-hubbard-response-8x48-carried
 agent: Claude (thread "Train one Hubbard state on several sizes")
-status: paused
+status: open
 claimed: 2026-12-25T00:20Z
 branch: claude-joint-size-fit-20261224
 ---
@@ -19,3 +19,5 @@ branch: claude-joint-size-fit-20261224
 **Result, 2026-12-25:** -0.681356(47) from 24,576 samples of our own, 0.00033(5) below the live state. The two full verifier runs are shared with the 8x48 thread, as its note says. Package: `research/hubbard-response-carried/entry/8x48` on the branch above, commit 849cd4ae. [Log](../log/2026-12-25-X-hubbard-response-8x48-carried-CLAUDE.md)
 
 **Paused, 2026-12-25:** official run 1 is 45% done and saved (-0.681297(40) so far, unfinished), run 2 not started. It goes on when there is spare usage, around Dec 29. How to continue is in the log.
+
+**Going on, 2026-12-29, 00:25 UTC:** run 1 continues from its checkpoint, and run 2 (`--second`, seed 9062231) follows on the same machine. So the #220 thread doesn't need to run either. The result goes in as a new pull request, #220 stays as it is.
