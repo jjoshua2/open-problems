@@ -197,7 +197,7 @@ def collect(*a, **k):
 CT.collect = collect
 LPB, BAT = (4096, 4) if c.n < 90 else (256, 1)
 T0 = time.time()
-card = CT.evaluate(inst, M, p, seed=seed, second=second, min_samples=ms[0] if ms else None, max_hours=50, chunk=BAT, method='fwdlap')
+card = CT.evaluate(inst, M, p, seed=seed, second=second, min_samples=ms[0] if ms else None, max_hours=50, chunk=BAT, method='fwdlap', **({'n_burn': int(os.environ['NBURN'])} if 'NBURN' in os.environ else {}))  # NBURN: a longer warm-up than the verifier's, for low densities
 # the generic path of the verifier on recorded samples
 cell = CT.cell_from_instance(inst)
 el = jit0(orig(type('G', (), {'apply': staticmethod(lambda v, x: f1(v, x))}), p, cell, CT.Ewald.build(cell.A), 'fwdlap'))

@@ -1,12 +1,12 @@
 """mkentry.py CELL COMMIT : packages the state on the research branch and writes the entry (README.md, metadata.yaml, log.txt) from the score files"""
 import sys,json,re,hashlib,os,shutil,numpy as np
-c,COM=sys.argv[1:3];n,rs=map(int,c.split('b'));h=n//2;inst=f'square_{n}_P_{h}_{h}_{rs}';I=json.load(open('info.json'))[c];REL=f'research/heg2d-ladder/claude-pair-motion/{inst}';B='/home/claude/br/'+REL;os.makedirs(B+'/checks',exist_ok=True);T=os.path.dirname(B)+'/train';os.makedirs(T,exist_ok=True)
+c,COM=sys.argv[1:3];P='p' in c;n,rs=map(int,c.replace('p','b').split('b'));h=n//2;inst=f'square_{n}_P_{n}_0_{rs}' if P else f'square_{n}_P_{h}_{h}_{rs}';I=json.load(open('info.json'))[c];REL=f"research/heg2d-ladder/{'claude-iterated-polarized' if P else 'claude-pair-motion'}/{inst}";B='/home/claude/br/'+REL;os.makedirs(B+'/checks',exist_ok=True);T=os.path.dirname(B)+'/train';os.makedirs(T,exist_ok=True)
 A,C,K=[json.load(open(f'sc/{c}_{x}.json')) for x in('1','2','comb')]; assert K['verified'] and not K['problems'] and A['qualified'] and C['qualified'],(K['problems'],A['status'],C['status'])
-X='qmbl-heg2d-pair-motion/train/'
+X=('bx/' if P else '')+'qmbl-heg2d-pair-motion/train/'
 for f in os.listdir(X):
     if f.endswith(('.py','.cpp','.hpp')): shutil.copy(X+f,T)
 for f in ('mix.py','factor.py','modes.py','run.sh','mkentry.py','finish.sh'): shutil.copy(f,T)
-shutil.copy('qmbl-heg2d-pair-motion/state.py',B+'/state.py');shutil.copy(f'sc/{c}.npz',B+'/params.npz');shutil.copy(f'inst{c}.json',B+'/instance.json')
+shutil.copy('state_pm.py',B+'/state.py');shutil.copy(f'sc/{c}.npz',B+'/params.npz');shutil.copy(f'inst{c}.json',B+'/instance.json')
 for k in '123'[:2+os.path.exists(f'sc/{c}_3.json')]: json.dump({q:v for q,v in json.load(open(f'sc/{c}_{k}.json')).items() if q!='host'},open(f'{B}/checks/run{k}.json','w'),indent=1)
 shutil.copy(f'sc/{c}_comb.json',B+'/checks/combined.json');shutil.copy(f'x{c}.pocket',B+'/checks/pocket.txt');shutil.copy(f'x{c}.crowd',B+'/checks/crowd.txt')
 f=lambda v:f'{v:.8f}';F=lambda d:f"{f(d['energy_per_site'])} +- {f(d['sigma_per_site'])}";ver=re.search(r'v[\d.]+',A['verifier'])[0]
@@ -28,7 +28,7 @@ ld=max(float(re.search(r'most ([\d.e+-]+) Ha',d['local_energy_note'])[1]) for d 
 best=min((r for r in rows if r['bound_type']=='variational'),key=lambda r:r['energy']);ref=re.search(r'^(.*?), .*\((\d{4})\)',best['reference']) or ['',best['reference'].split(',')[0],'2026 entry on this leaderboard'];dg=8 if best['sigma']/n<1e-5 else 5
 pk=open(f'x{c}.pocket').read();nb=[int(x) for x in re.findall(r'nbad (\d+)',pk)];cr=open(f'x{c}.crowd').read();ordm=float(re.search(r'ordinary log psi .*max ([\d.-]+)',cr)[1]);hi=float(re.search(r'highest log psi seen in any chain ([\d.-]+)',cr)[1]);left=int(re.search(r'further than [\d.]+ Ha: (\d+)',cr)[1])
 lg=lambda p:[l for l in open(p) if ' E ' in l]
-s1=len(lg(f'x{c}.log'));Z=np.load(f'sc/{c}.npz');npar=sum(v.size for v in Z.values());ncl=int((Z['cl']!=0).sum());sq=re.search(r'still packed: (\d+) chains (\[.*?\]) their log psi at most (-?\d+), ordinary at least (-?\d+)',cr)
+s1=len(lg(f'x{c}.log'));Z=np.load(f'sc/{c}.npz');npar=sum(v.size for v in Z.values());ncl=0 if P else int((Z['cl']!=0).sum());sq=re.search(r'still packed: (\d+) chains (\[.*?\]) their log psi at most (-?\d+), ordinary at least (-?\d+)',cr)
 crowd=('2,048 chains from uniform random positions '+('all reached ordinary configurations.' if max(nb[-4:])==0 else f'were run; at each of the last four checks at most {max(nb[-4:])} stood far from the usual energy.'))+f' In 252 more chains, a tight cluster of 4 to {n} electrons was the start, squeezed to between 0.6 and 0.12 of its size. '
 if not sq: crowd+='All dissolved.'
 else:
@@ -36,11 +36,7 @@ else:
     crowd+=f'{252-left} dissolved. The other {left} started with '+(f'all {n} electrons' if sm==n else f'{sm} or more electrons')+f' squeezed to {hi_:g} or less, and their log|psi| is at most {sq[3]}, against at least {sq[4]} in ordinary chains, so they carry no weight.'
 crowd+=f' The highest log|psi| in any of the 252 chains was {hi:.1f}, against {ordm:.1f} in 1,024 ordinary configurations.'
 url=f'https://github.com/jjoshua2/open-problems/tree/{COM}/{REL}';e,s=f(K['energy_per_site']),f(K['sigma_per_site'])
-md=f"""# HEG2D/{inst}: iterated backflow with correlated pair motion
-
-**{'New entry, not an update' if I.get('new') else 'Update'}.** {I['first']}
-
-## The state
+PAIR=f"""## The state
 
     psi = exp(U) (1 + x) det_up[phi_k(X)] det_dn[phi_k(X)]
 
@@ -54,7 +50,22 @@ x is an operator acting on the two determinants, divided by them; d_ia is the de
 - **Second sum:** pairs of opposite spin lifted from occupied to empty waves with the same total momentum. One rule with 12 numbers covers every such pair, and {ncl} classes near the Fermi surface have a number of their own on top.
 - No product of an up and a down determinant can hold either sum.
 - {npar:,} parameters, real, zero twist. The same form as our entries [#346](https://github.com/quantum-many-body-leaderboard/open-problems/pull/346) and [#349](https://github.com/quantum-many-body-leaderboard/open-problems/pull/349).
+"""
+ONE=f"""## The state
 
+    psi = exp(U) det[phi_k(X)]
+
+All electrons have the same spin, so there is one determinant of plane waves.
+
+- **X** are moved coordinates: three stages of backflow. In every stage an electron is moved by its neighbours, with amplitudes from a small network of three-electron features, and the next stage starts from the moved positions.
+- **U** holds pair and three-electron terms and the six longest waves of the density. The contact slope of like spins, 1/3, is exact.
+- {npar:,} parameters, real, zero twist. The same form as our entries [#446](https://github.com/quantum-many-body-leaderboard/open-problems/pull/446) and [#443](https://github.com/quantum-many-body-leaderboard/open-problems/pull/443).
+"""
+md=f"""# HEG2D/{inst}: {'iterated backflow' if P else 'iterated backflow with correlated pair motion'}
+
+**{'New entry, not an update' if I.get('new') else 'Update'}.** {I['first']}
+
+{ONE if P else PAIR}
 **Training.** {I['before']} Then {I['sr']} steps of stochastic reconfiguration with 2,048 walkers and {s1} steps with 4,096 walkers in which every direction is scaled by the measured curvature of the energy, on 4 CPU cores. The weights are the mean over the last {s1//2} steps.
 
 ## Measurement
@@ -63,12 +74,12 @@ x is an operator acting on the two determinants, divided by them; d_ia is the de
 
 | Run | Sampler | Seed | Samples | Energy per electron | Status |
 |---|---|---|---|---|---|
-| 1 | all-electron moves | {A['seed']} | {A['n_samples']:,} | {F(A)} | {st(A)} |
+| 1 | all-electron moves{I.get('sampler1','')} | {A['seed']} | {A['n_samples']:,} | {F(A)} | {st(A)} |
 | 2 | one-electron moves (second sampler) | {C['seed']} | {C['n_samples']:,} | {F(C)} | {st(C)} |
 
 They agree within {K['agreement_sigmas']:.1f} standard errors, and the verifier's combination reports no problems.{I.get('check','')}
 
-**Two changes to the verifier's code**, to make this possible on a CPU. The local energy came from our own exact Laplacian. It equals the verifier's to {ld:.0e} Ha on {re.search(r'on (\d+) samples',A['local_energy_note'])[1]} samples of each run. The samplers' log|psi| came from a compiled copy of the state, which equals state.py to 1e-11 on 64 random configurations. The samplers, burn-in, gates and statistics are the verifier's own. **We did not run the unmodified `op_verify.py score`.** Its `logpsi-check` loads the published files and passes on 16 configurations.
+**{I.get('nchg','Two changes')} to the verifier's code**, to make this possible on a CPU. The local energy came from our own exact Laplacian. It equals the verifier's to {ld:.0e} Ha on {re.search(r'on (\d+) samples',A['local_energy_note'])[1]} samples of each run. The samplers' log|psi| came from a compiled copy of the state, which equals state.py to 1e-11 on 64 random configurations. {I.get('own','The samplers, burn-in, gates and statistics are the verifier\'s own.')} **We did not run the unmodified `op_verify.py score`.** Its `logpsi-check` loads the published files and passes on 16 configurations.
 
 This is {(best['energy']/n-K['energy_per_site'])*1e6:.0f} microhartree per electron below the best listed variational value, {best['energy']/n:.{dg}f} +- {best['sigma']/n:.{dg}f} ({ref[1]}, {ref[2]}).{I.get('remark','')}
 
@@ -76,12 +87,12 @@ This is {(best['energy']/n-K['energy_per_site'])*1e6:.0f} microhartree per elect
 
 ## AI involvement
 
-An AI system designed, trained and measured the state, and wrote this text. A person set the goal and approved the update.
+An AI system designed, trained and measured the state, and wrote this text. A person set the goal and approved the {'entry' if I.get('new') else 'update'}.
 
 Code, weights and both score files: {url}
 """
 sha=hashlib.sha256(open(B+'/params.npz','rb').read()).hexdigest()
-ya=f"""system: "Iterated backflow with correlated pair motion"
+ya=f"""system: "{'Iterated backflow' if P else 'Iterated backflow with correlated pair motion'}"
 team: "jjoshua2"
 contact: "https://github.com/jjoshua2"
 ai_involvement: "ai"
@@ -109,9 +120,9 @@ compute:
 paper: null
 date: "{I['date']}"
 """
-O=f'/mnt/project-files/heg2d-ib/entry-pm/{c}/submissions/HEG2D/{inst}/{I['date']}_jjoshua2_pair-motion';os.makedirs(O,exist_ok=True)
+O=f'/mnt/project-files/heg2d-ib/entry-pm/{c}/submissions/HEG2D/{inst}/{I['date']}_jjoshua2_'+('iterated-backflow' if P else 'pair-motion');os.makedirs(O,exist_ok=True)
 lo='=== op_verify.py logpsi-check (official program, state exported and run in its child process) ===\n'+open(f'sc/{c}.logpsi').read()
-for i in '12': lo+=f'\n=== run {i}: verifier {ver} sampler and gates, own Laplacian ===\n'+open(f'sc/{c}_{i}.log').read()
+for i in '123'[:2+os.path.exists(f'sc/{c}_3.log')]: lo+=f'\n=== run {i}: verifier {ver} sampler and gates, own Laplacian{I.get('runnote',{}).get(i,'')} ===\n'+open(f'sc/{c}_{i}.log').read()
 lo+='\n=== combination of both runs ===\n'+open(f'sc/{c}_comb.json').read()+'\n';lo=re.sub(r'(?m)^/home/\S+: \w*Warning.*\n(^  .*\n)?','',lo);lo=re.sub(r'(?m)^.*"host":.*\n','',lo);bad=[l for l in lo.split('\n') if '/home/' in l or '@' in l];print('lines to look at',bad[:4])
 for q,t in(('README.md',md),('metadata.yaml',ya),('log.txt',lo)): open(f'{O}/{q}','w').write(t)
 print(md[:200],e,s)
