@@ -1,0 +1,28 @@
+system: "Four-shell polarized liquid with three rounds of backflow (Codex)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Codex/ChatGPT"
+harness: "Codex CLI"
+instance: "HEG2D/square_21_P_21_0_30"
+energy_per_site: -0.03206269099158659
+sigma_per_site: 1.4002801832080476e-7
+sigma_method: "chains"
+samples: 131072
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  adapter: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/feb32fbdaeeee386b8d81034cb35e77aefdba446/qmbl-gas-rounds"
+  checkpoint_url: "https://raw.githubusercontent.com/jjoshua2/open-problems/28edde6e3b61b57904979e1b23bb906fbecb6524/research/heg-periodic-fields/window21/data/star.npz"
+  checkpoint_sha256: "d2c85b4d4c0d672e631fdacb5a6729e2397dafe4d1b7d86ed141d14c913eba92"
+  licence: "Apache-2.0"
+compute:
+  hardware: "AMD Ryzen 9 5950X, four pinned cores"
+  gpu_hours: 0
+  cpu_core_hours: 0.8
+  notes: "Estimated marginal training and walker preparation. Excludes inherited weights, method search and the additional 5.01 CPU core hours for local upstream verification."
+paper: null
+date: "2026-12-29"
