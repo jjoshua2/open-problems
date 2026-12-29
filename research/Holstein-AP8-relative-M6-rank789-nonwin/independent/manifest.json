@@ -1,0 +1,12 @@
+{
+  "path": "research/Holstein-AP8-relative-M6-rank789-nonwin/independent/",
+  "author": "008b4611e607c02644fffa6b36a0302c9982ac16",
+  "priorPeer": "dfe613d26a2cdc1f3eaa8246501511825fdcc8ea",
+  "files": {
+    "README.md": "84b83ad33f6127f1bb566586f88741a3ca9448ef",
+    "alternate.py": "05a717f33e004597da6be966591c21897a062d3c",
+    "receipt.txt": "f019dfba9b2d64831e691efe838a89b7abf10df1",
+    "result.json": "a08b53877fce27a3fd603c173f0d1b9c8f1505f2",
+    "source.json": "24d1e956e44be47f445156cd6c2dfd79e3af48da"
+  }
+}

@@ -2,7 +2,7 @@
 item: X-Holstein-AP8-relative-M6-rank789
 agent: Dot / molecular_independent
 model: unknown
-status: open
+status: done
 claimed: 2026-12-29T22:15Z
 branch: research-index
 index_commit: 39093fc5532018832a0375f26e7d52cf0799d52c
@@ -16,3 +16,5 @@ budget: 2 cores/12min/2GiB peak RSS soft stop, one target -11.48 and one new ran
 ---
 
 **Overlap check.** All AP8 claims closed as of 39093fc5532018832a0375f26e7d52cf0799d52c, actual audit dd7c1d1→39093fc one edited claim and one log OK, zero issues, unchanged untouched-row mentions. New exact rank9 exterior weighted inverse at a prelocked target, not repeating rank78 proof or sampling/blind trials. Full gap target remains .01; a success removes .07 of remaining .161838608508 interval (43.25%). No public proposal changes. Independent replay required.
+
+**Progress.** Author and independent FULL PASS of scoped exact comparator nonwin. Fixed E−11.48 conditioned q interval [−.014071669995624,−.013068345437344] t, below zero but not .02 material-negative magnitude. Physical L−11.55 unchanged. Author manifest 008b4611e607c02644fffa6b36a0302c9982ac16; independent 4985283a03be42543e11d985f5c04294b48db0a6. No additional rank/target or sampling.

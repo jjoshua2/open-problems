@@ -1,0 +1,17 @@
+{
+  "path": "research/Holstein-AP8-relative-M6-rank789-nonwin/",
+  "claim": "b85f5ec85903c2f2464d5ce06b94bc9c25a472d5",
+  "prior": "f4b00711a5afd567aed3d9b4b681e532dc3f8906",
+  "source": "050366553bf46df294ff7cc8c4b03c5c10ea1b43",
+  "files": {
+    "verify.py": "1d7f9f8b761c77aea2deb79e644edf9e9bf0b262",
+    "receipt.txt": "9d7ff5542d42edcd74522fba50020cc7c0e1f7b1",
+    "q.json": "51eaaeb975ee2ba7d75b1826142763c2c027fc75",
+    "README.md": "8edec2c95f2e16e3cbad1f7d2f2f5e2966c5306e"
+  },
+  "decision": "strict comparator nonwin; no physical lower change",
+  "interval": [
+    "-0.014071669995624",
+    "-0.013068345437344"
+  ]
+}
