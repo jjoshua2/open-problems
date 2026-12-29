@@ -1,0 +1,30 @@
+{
+  "actual": "Atom/Be_q0_s0_none_bfd",
+  "source": "299a70949f871934eeba39807163141a1d59bf76",
+  "table": "606657eb3e5aa186e2431bdcedb6f04866d1739e",
+  "orbitalAuthor": "b6f2df7737ca5a1f949f8311be2fe5b51862068c",
+  "auditedTripletU": "-.895562167510",
+  "groundU": "-.992441008115",
+  "priorGroundL": "-1.128844",
+  "priorOddSingletLower": "-.986795 bare a+c (source-only prior)",
+  "donorS": "5e1ab40e12dbc1096f7c04fea606b5fe225282eb",
+  "donorP": "1c2d79181697222023c3140142ffa56e90618e9f",
+  "ccProof": "eee21e755fc98979c77a3248e478a42573493a61",
+  "method": "Auxiliary k=h+f6 only (not actual interacting fit), frozen mesh6200 affine cells R40. a=-.564422, s2=-.299496 inherited; p l1 affine inertia bisection fixed micro bracket[-424000,-422000], last zero-negative threshold strict next count; p2 fixed thresholds [-320000,-310000,-300000,-299496] choose strongest passing by count<=1 only, d=min(s2,p2,l2floor-.274605). Constant control inherited from preceding proof. New actual s/p q by 8 tridiagonal generalized inverse iterations from same literal donor q at fixed shifts -0.565 and -0.424 respectively; nodal FE kinetic, affine midpoint of rigorous potential lo/hi, centrifugal first-cell analytic and midpoint of chord/right-tangent elsewhere, Dirichlet endpoints R40. Numeric LDL proposal only with positive pivots, normalize maxabs to1e12 and round nearest, reject any negative profile. Exact independent signed onebody bare affine form plus exact f6 hat moment gives auxiliary U; actual eigenpair existence via U against complement, true fidelity eps bounds. Both frozen literal donor and adapted q same spectral floors. Original 320 radial bins width1/8, 32 angular cos bins, exact mass by rational split, 1,643,520 computed cells per arm; same four-corner box & analytic angular integration (no grid growth), binary/TV/nested t=2 fixed controls. Exact rank3 odd singlet W inverse reserve g(s). Targets [-900000,-895562,-895062] microHa in that order only; strongest pass per arm. Strict actual first spin only if lower exceeds audited triplet U, strongest target margin .000500167510; matched q benefit from certificate endpoints, not state energy.",
+  "gates": {
+    "fallback": "-0.900000 odd-singlet bound",
+    "strict": "-0.895562 odd-singlet lower > -0.895562167510",
+    "stretch": "-0.895062 floor, >.0005 gap",
+    "matched": ".001 Ha strongest successful floor over fixed donor using same method/targets (nonwin if both same)"
+  },
+  "caps": {
+    "radialCells": 6200,
+    "pBisectionTests": 14,
+    "p2Tests": 4,
+    "oldAndNewQ": 4,
+    "inverseIterationsEach": 8,
+    "angularCellsPerArm": 1643520,
+    "targets": 3
+  },
+  "stop": "No thresholds/grid/gates/iterations expanded, no new target after output. If donor fidelity insufficient skip its integration only if mathematically no test possible, retain exact reason; no new ground or triplet upper."
+}

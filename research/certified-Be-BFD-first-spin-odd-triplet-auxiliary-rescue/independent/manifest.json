@@ -1,0 +1,15 @@
+{
+  "author": "db8cbb7093a47528d8623f7c47f8808b5426010b",
+  "originalUnscored": "41964b807101360c688d1a1f5bd109e4bcb8552d",
+  "path": "research/certified-Be-BFD-first-spin-odd-triplet-auxiliary-rescue/independent/",
+  "status": "FULL PASS actual first odd ^3P, ninefold",
+  "files": {
+    "README.md": "1416b378cd713ab7d70d9e5b0062bfe290497f03",
+    "prepare-alternate.js": "e98d739d4523f88ff1d004927e6b02768d67c2ae",
+    "score-alternate.js": "db357d4567d410be3bb7fa8c19f7c6580f23ba2e",
+    "prepare-rows.json": "8069f049bfd067769e71152e7545c29ba544c2ce",
+    "score-rows.json": "83048be1e9149bb1da3b0996fbc3ac5b11b0d8ea",
+    "source.json": "6abeafa72e1ed3baeaeb86c9e8772c4970a09d66"
+  },
+  "supersedesPeerTypographic": "465760f0be6e2ee18f7f1c06f014e4f4f42f8950"
+}

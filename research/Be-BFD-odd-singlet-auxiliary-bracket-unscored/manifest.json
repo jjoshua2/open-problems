@@ -1,0 +1,13 @@
+{
+  "actual": "Atom/Be_q0_s0_none_bfd",
+  "path": "research/Be-BFD-odd-singlet-auxiliary-bracket-unscored/",
+  "status": "source-only UNSCORED; no interacting energy",
+  "files": {
+    "prelock.json": "195a406fb5307dc58075b37fbea99b20fa475dec",
+    "README.md": "32945c201843367cdec1287e3f652e6fa9bc913a",
+    "verify.js": "8e027f61ef7200051ab50e6887730b9ef7e88925",
+    "receipt.js": "53ae6ffb93b6373751902b95fbc1243545a35cc1",
+    "rows.json": "7887ca5cb3198eaf3617e26a73ab22901005ee4e",
+    "source.json": "7c6d983767bb0fdf49cbb13c9ff8822106fcfce1"
+  }
+}

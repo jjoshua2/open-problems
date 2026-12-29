@@ -1,0 +1,23 @@
+{
+  "actual": "Atom/Be_q0_s0_none_bfd",
+  "path": "research/certified-Be-BFD-first-spin-odd-triplet-auxiliary-rescue/",
+  "status": "candidate actual first ^3P, exact9 magnetic, peer pending",
+  "originalUnscored": "41964b807101360c688d1a1f5bd109e4bcb8552d",
+  "priorOrbital": "b6f2df7737ca5a1f949f8311be2fe5b51862068c",
+  "priorOrbitalPeerREADME": "315664839c97ba6e3d1ff53b13f6c60c41104016",
+  "files": {
+    "prelock.json": "d380e5d21903d057c6958b5a4a62ce5377243a90",
+    "donor-s.json": "5e1ab40e12dbc1096f7c04fea606b5fe225282eb",
+    "donor-p.json": "1c2d79181697222023c3140142ffa56e90618e9f",
+    "bfd_pp.dat": "606657eb3e5aa186e2431bdcedb6f04866d1739e",
+    "README.md": "4890e36d616ff8dec6b77dcf46dc244bee7967b9",
+    "prepare.js": "da097c3471f391081e8bab8d58827fc91bf11e21",
+    "score.js": "55538d33d21337c964eef6f3fe64715caf1023e6",
+    "prep.json": "ee6a39ebdf13895e3011a5583c18e7d870484580",
+    "old-histogram.json": "c598edfe07a4811aabb524b5951592d5856b7b39",
+    "new-histogram.json": "1579ef648fd9b3ac71482490358adb9370b0a1df",
+    "old-gates.json": "a78e9b8771d7d24ea4294101bd9253067b50a86e",
+    "new-gates.json": "b395b7cb30060c137c66e162e23e4f53211ee96d",
+    "source.json": "7c6d983767bb0fdf49cbb13c9ff8822106fcfce1"
+  }
+}

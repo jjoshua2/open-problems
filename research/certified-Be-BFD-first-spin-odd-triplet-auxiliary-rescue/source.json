@@ -1,0 +1,48 @@
+[
+  {
+    "sha": "299a70949f871934eeba39807163141a1d59bf76",
+    "url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Atom/Be_q0_s0_none_bfd.json",
+    "id": "Atom/Be_q0_s0_none_bfd",
+    "params": {
+      "element": "Be",
+      "Z": 4,
+      "charge": 0,
+      "N_up": 1,
+      "N_dn": 1,
+      "basis": "none",
+      "variant": "BFD ECP (Burkatzki, Filippi and Dolg), from PySCF",
+      "core_electrons": 2
+    },
+    "rows": [
+      [
+        "VMC",
+        -1.00969,
+        null,
+        "variational"
+      ]
+    ]
+  },
+  {
+    "sha": "299a70949f871934eeba39807163141a1d59bf76",
+    "url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/8f93cdc52874c5da118c520485f6ce9b5d2eda16/data/Atom/Be_q0_s0_none_bfd.json",
+    "id": "Atom/Be_q0_s0_none_bfd",
+    "params": {
+      "element": "Be",
+      "Z": 4,
+      "charge": 0,
+      "N_up": 1,
+      "N_dn": 1,
+      "basis": "none",
+      "variant": "BFD ECP (Burkatzki, Filippi and Dolg), from PySCF",
+      "core_electrons": 2
+    },
+    "rows": [
+      [
+        "VMC",
+        -1.00969,
+        null,
+        "variational"
+      ]
+    ]
+  }
+]
