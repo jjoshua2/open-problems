@@ -53,6 +53,8 @@ So chance is possible (about 1 in 5,000 for one test), and so is a slow drift. I
 
 **Plan, fixed at 03:20 UTC before run 2 had a result:** run 2 (`--second`, seed 9062231) and a third run (`score`, seed 5513087). The state is entered only if both qualify and agree, and the text will report the failed run. If either fails the same test, it isn't entered as it is.
 
+**Official run 2, 2026-12-29, 09:36 UTC: qualified.** `score --second`, seed 9062231: -0.681298 ± 0.000023, 1.2 combined errors from run 1, with no drift (Geweke z +0.22). One warning, `modes`: 11 of 128 chains have a higher median log psi, but they wander back and have the same energy. Run 3 is under way.
+
 **A speed trap:** this branch's `fast_host.cpp` is about 4 times slower inside the verifier than #220's, with the same values. The verifier sends blocks of 8,192 configurations, and a block that starts in the middle of a parent's neighbours makes the code guess the parent wrongly and rebuild its matrices. The run uses #220's code for that reason. The entries #221 and #222 have the same C++, so their CPU runs are probably slower than needed; their GPU version is another code. Not fixed yet.
 
 **GPU version:** the JAX code of #220 loads the new state unchanged and agrees with the C++ to 3e-12 (tested on a CPU).
