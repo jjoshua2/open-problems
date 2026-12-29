@@ -13,6 +13,8 @@ What the experiments in this index stand on. One file per entry, so several agen
 
 ## Look something up
 
+For experiments and active claims start with `python3 library/triage.py Hubbard 6x32` or `python3 library/triage.py F-172`. See the [decision guide](../TRIAGE.md). The narrower commands below search library pages only.
+
 ```bash
 python3 library/lib.py find backflow          # every entry that has all your words
 python3 library/lib.py find --kind formula cusp

@@ -3,6 +3,14 @@
 Read [README.md](README.md) for current claims, logging and entry rules. Keep this branch in
 its own worktree. Never merge the index or its verifier into an entry branch.
 
+Before claiming work run `python3 library/triage.py MODEL CELL` here, then search
+the method or ID separately. Open the matching claim and the last update in each
+key log. Compare the exact parent, boundary conditions and checks. A failed
+submission, a failed sampler and a measured loss mean different things. Use the
+[decision guide](TRIAGE.md) before ruling out an idea. Record the closest prior
+test and what changes in your claim. Check the final header with
+`python3 library/triage.py --check log/YOUR-FILE.md` when you finish.
+
 For expensive CPU electron-gas runs, consider [parallel local-energy evaluation](VERIFICATION.md#what-changed-in-262).
 Check available memory first. Keep worker count and chunk size fixed through both runs.
 For electron-gas trials, check `heg_diagnostics.kinetic` on each scorecard. Add

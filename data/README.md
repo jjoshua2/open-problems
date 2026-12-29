@@ -1,6 +1,6 @@
 # Data
 
-- `experiments.jsonl`: every experiment, one per line, with its outcome, evidence and source commits. IDs match the tables (F for failed, V for overtaken, E for the rest).
+- `experiments.jsonl`: every experiment, one per line, with its outcome, evidence and source commits. IDs reference the original tables (F for the failure archive, V for overtaken, E for others). Read `outcome` separately. An optional [review](../TRIAGE.md) adds a dated recommendation, supporting evidence, related IDs or log paths and exact instance IDs. A full-budget label alone does not establish a pair.
 - `backlog.jsonl`: every backlog item. Where it is not free, `status`, `result`, `still_open` and `logs` say what came of it. `status_date` is the day the status was last checked. The `claims/` folder decides who holds what.
 - `untried.csv`: the 684 scorable leaderboard rows that had no entry from this account on the morning of 2026-12-23. `to_beat` is the best variational value, official entries included, and `official_entry_by` names the team if an official entry holds it. `rival_prs` and `best_open_rival` are other teams' open pull requests on 2026-12-24. `our_stage` is `entered`, `state, not entered`, `claimed` or empty, with our energy and pull request. `lane` and `group` are from UNTRIED.md.
 - `branches.csv`: every branch, with its status and whether it was or could be deleted.

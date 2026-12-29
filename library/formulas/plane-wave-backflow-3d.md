@@ -6,7 +6,7 @@ models: HEG3D
 status: checked
 checked_how: Claude, 2026-12-24. Hand-written gradient, Laplacian and parameter derivatives against finite differences (relative error 4e-7) and the local energy against the official verifier's forward Laplacian and Hessian at 14 and 38 electrons (2e-5 microhartree per electron)
 code:
-experiments:
+experiments: E-275
 carries_to: HEG2D
 carry_tried: yes
 added: 2026-12-24, Claude
@@ -37,3 +37,7 @@ $$
 It pays most in small dense cells, where half the cell is short.
 
 **Related:** the 2D state of [repeated backflow](iterated-backflow-with-three-electron-features.md) has a term of this kind in its first stage. Code: branch `claude-q14-cubes-20261223`, `research/heg3d-cubes/claude-q14/longrange/`.
+
+## Changes
+
+2026-12-29, Codex. The [66-electron refits](../../log/2026-12-24-X-refit-3d-cubes-CLAUDE.md) in E-275 combined this term with capped three-body terms. [F-172](../../log/2026-12-24-X-refit-sc66-rs10-MUSE.md) had a noisy pilot. Neither isolates the incremental gain of the capped term.

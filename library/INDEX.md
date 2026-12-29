@@ -112,7 +112,7 @@ How to add an entry: [README.md](README.md).
 | [Excluding extra ground-state crossings by affine thresholds](formulas/hubbard-sector-exclusion.md) | standard | derived | Hubbard | E-131 |
 | [Exchange-resolved Hubbard shells and two-hop paths](formulas/hubbard-shell-sectors.md) | standard | derived | Hubbard | E-131 |
 | [A tied-shell error fit checked against a variational competitor](formulas/hubbard-spin-error-floor.md) | ours | derived | Hubbard | E-131 |
-| [Paired stripe energy changes with exact orbit weights and selected actions](formulas/hubbard-stripe-subset.md) | ours | derived | Hubbard | N-04, N-05 |
+| [Paired stripe energy changes with exact orbit weights and selected actions](formulas/hubbard-stripe-subset.md) | ours | derived | Hubbard | N-04, N-05, E-451, E-460, E-461 |
 | [Hydrogen chain in a Gaussian basis, in Loewdin orbitals](formulas/hydrogen-chain-gaussian-basis.md) | standard | checked | Hchain | E-145, F-136 |
 | [Structure factor S0(k) of filled shells in a finite 2D cell](formulas/ideal-shell-structure-factor.md) | standard | checked | HEG2D | E-063, E-069 |
 | [Ideal-gas spin response shape: g(zeta) grows, beta <= 0](formulas/ideal-spin-response-shape.md) | ours | derived | HEG2D | E-088, F-094, F-076, F-077, O-28 |
@@ -169,7 +169,7 @@ How to add an entry: [README.md](README.md).
 | [Smooth periodic distance, its gradient, and the Gaussian field built on them](formulas/periodic-distance-and-gaussian-field.md) | ours | derived | HEG2D, HEG3D | V-101, V-100, V-019, V-084, V-085, E-029 … |
 | [Periodic all-dimensional kth-neighbor distance moment bound](formulas/periodic-kth-neighbor-moment-bound.md) | ours | derived | HEG2D, HEG3D |  |
 | [Joint endpoint forecasts of a fluid–crystal gap and its zero](formulas/phase-gap-endpoint-forecast.md) | ours | derived | HEG2D |  |
-| [Backflow beyond half the cell, from plane waves](formulas/plane-wave-backflow-3d.md) | ours | checked | HEG3D |  |
+| [Backflow beyond half the cell, from plane waves](formulas/plane-wave-backflow-3d.md) | ours | checked | HEG3D | E-275 |
 | [Closed-form energy of the plane-wave determinant](formulas/plane-wave-hartree-fock-energy.md) | standard | checked | HEG2D, HEG3D | E-128 |
 | [Plane-wave Jastrow: one term, four normalizations in our codes](formulas/plane-wave-jastrow-conventions.md) | ours | checked | HEG2D, HEG3D | V-023, V-020, E-111, E-025, F-030, V-058 |
 | [Best single multiplier for a long-wave correction, and its shift with normalization](formulas/profile-scalar-projection.md) | ours | derived | HEG2D | V-060, F-073, E-067 |
@@ -278,12 +278,12 @@ How to add an entry: [README.md](README.md).
 | [Add a Gaussian-hole term to the long waves of the outer amplitude](ideas/gaussian-long-wave-correction.md) | works | HEG2D | V-059, V-060, E-064, E-067, E-071, E-086 … |
 | [One Gaussian field for both the motion and a many-electron amplitude](ideas/gaussian-path-backflow.md) | overtaken | HEG2D | V-039, V-042, V-043, E-039, E-040, E-041 … |
 | [Sample a compromise density and reweight to several states](ideas/guided-sampling-for-overlap.md) | works | HEG2D | E-167, E-168 |
-| [Screen a bounded local-energy step with one random neighbor](ideas/hubbard-bounded-step.md) | mixed | Hubbard | N-04, N-05, O-39 |
+| [Screen a bounded local-energy step with one random neighbor](ideas/hubbard-bounded-step.md) | mixed | Hubbard | N-04, N-05, O-39, F-154, E-460, F-232 |
 | [Keep the tied Hubbard orbitals through the first correction](ideas/hubbard-shell-sectors.md) | mixed | Hubbard | E-131, E-345, O-39 |
 | [Stripe determinant with a full Jastrow for the 8x48 Hubbard cell](ideas/hubbard-stripe-slater-jastrow.md) | open | Hubbard | E-130, V-102, E-132 |
 | [The interaction of motion and amplitude follows one density law](ideas/interaction-power-law.md) | mixed | HEG2D | V-106, E-061, E-068, E-084, F-072, F-079 … |
 | [Test every sign of an intermediate phase against a dull explanation](ideas/is-there-a-phase-between-fluid-and-crystal.md) | failed | HEG2D | V-003, V-005, V-006, V-008, V-009, V-010 … |
-| [Lanczos steps to repair what the trial state misses](ideas/lanczos-steps-on-lattice-states.md) | mixed | Hubbard, tJ | E-131, E-133, E-134 |
+| [Lanczos steps to repair what the trial state misses](ideas/lanczos-steps-on-lattice-states.md) | mixed | Hubbard, tJ | E-131, E-133, E-134, E-346, F-242, E-496 … |
 | [Very light damping in stochastic reconfiguration, solved in double precision](ideas/light-damping-in-double-precision.md) | mixed | TFIsing, J1J2, HEG2D | Q-19 |
 | [Smooth local dipole and quadrupole terms in the amplitude](ideas/local-bond-angle-correlations.md) | mixed | HEG2D | V-062, F-078, F-080, F-081, F-092 |
 | [Quadrupole and sixfold terms around each electron](ideas/local-shape-of-the-neighborhood.md) | mixed | HEG2D, HEG3D | E-118, V-018, F-027, V-084, V-085, E-026 … |
@@ -428,7 +428,7 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Start crystal states from the harmonic lattice and its cubic response](ideas/crystal-energy-from-lattice-dynamics.md) (mixed on HEG2D, HEG3D)
 - [Refit charge and spin wave powers, and couple three waves](ideas/density-waves-in-the-amplitude.md) (mixed on HEG2D, HEG3D)
 - [Screen a bounded local-energy step with one random neighbor](ideas/hubbard-bounded-step.md) (mixed on Hubbard)
-- [Lanczos steps to repair what the trial state misses](ideas/lanczos-steps-on-lattice-states.md) (mixed on Hubbard, tJ)
+- [Lanczos steps to repair what the trial state misses](ideas/lanczos-steps-on-lattice-states.md) (mixed on Hubbard, tJ; carried over: partly)
 - [Very light damping in stochastic reconfiguration, solved in double precision](ideas/light-damping-in-double-precision.md) (mixed on TFIsing, J1J2, HEG2D; carried over: partly)
 - [Smooth local dipole and quadrupole terms in the amplitude](ideas/local-bond-angle-correlations.md) (mixed on HEG2D)
 - [Start neural training from subtracted RPA charge shells](ideas/physics-first-neural-start.md) (mixed on HEG2D)
@@ -476,7 +476,7 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Start crystal states from the harmonic lattice and its cubic response](ideas/crystal-energy-from-lattice-dynamics.md) (mixed on HEG2D, HEG3D)
 - [Exact-MPS verification cost ceiling makes large lattice rows a catch-22; cost ~ N chi^3 d D_mpo](ideas/exact-mps-verification-ceiling.md) (mixed on tJ; carried over: partly)
 - [Screen a bounded local-energy step with one random neighbor](ideas/hubbard-bounded-step.md) (mixed on Hubbard)
-- [Lanczos steps to repair what the trial state misses](ideas/lanczos-steps-on-lattice-states.md) (mixed on Hubbard, tJ)
+- [Lanczos steps to repair what the trial state misses](ideas/lanczos-steps-on-lattice-states.md) (mixed on Hubbard, tJ; carried over: partly)
 - [Compressing a converged matrix product state cost as much as converging at the smaller size (t-J 6x8)](ideas/exact-mps-compression-not-free.md) (failed on tJ)
 
 **To Hchain:**
@@ -497,7 +497,7 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Get the signs right before tuning correlation factors](ideas/signs-before-correlation-on-lattices.md) (works on Hubbard, tJ; carried over: partly)
 - [Separate weights for hopping and exchange instead of plain Lanczos steps](ideas/split-hopping-and-exchange-steps.md) (works on tJ)
 - [Keep the tied Hubbard orbitals through the first correction](ideas/hubbard-shell-sectors.md) (mixed on Hubbard)
-- [Lanczos steps to repair what the trial state misses](ideas/lanczos-steps-on-lattice-states.md) (mixed on Hubbard, tJ)
+- [Lanczos steps to repair what the trial state misses](ideas/lanczos-steps-on-lattice-states.md) (mixed on Hubbard, tJ; carried over: partly)
 - [Stripe determinant with a full Jastrow for the 8x48 Hubbard cell](ideas/hubbard-stripe-slater-jastrow.md) (open on Hubbard; carried over: partly)
 
 **To Impurity:**

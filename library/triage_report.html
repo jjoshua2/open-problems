@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Physics research review</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#182e35;--muted:#51676d;--teal:#00685f;--edge:#d2dcd8;--paper:#fafbf7;--gold:#94451d}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.48 system-ui,sans-serif}
+main{max-width:1060px;margin:auto;padding:32px 5% 54px}
+header{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;font-weight:650;color:var(--teal);border-top:4px solid;padding-top:16px}
+header,#meta,.tag,small{font:600 12px/1.5 ui-monospace,monospace;letter-spacing:.04em}
+h1,h2{font-family:Georgia,serif;line-height:1.14;margin:14px 0 10px;font-weight:normal}
+h1{font-size:clamp(36px,5vw,62px);letter-spacing:-.045em}
+h2{font-size:clamp(22px,3vw,28px);letter-spacing:-.02em}
+p{margin:7px 0} .intro{max-width:760px;font-size:17px}
+nav,.filters,.labels,.line{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+nav{margin:27px 0 16px;gap:0;border-bottom:1px solid var(--edge)}
+button,select,input{font:inherit;color:inherit;border:1px solid var(--edge);background:white;border-radius:6px;padding:10px 14px;min-width:0}
+button,select,summary{cursor:pointer}
+button:hover,summary:hover{color:var(--teal);background:#edf4f1}
+nav button{padding:12px;border:none;border-radius:0;background:none;border-bottom:3px solid transparent;font-size:15px}
+nav button[aria-pressed=true]{border-color:var(--teal);color:var(--teal);font-weight:700}
+input{flex:1;min-width:180px}select{max-width:100%}
+.line{justify-content:space-between;margin:14px 0}
+#count,small,.sub,footer,#hint{color:var(--muted);font-size:14px}
+article{background:#fff;border:1px solid var(--edge);border-radius:9px;padding:23px 26px;margin:14px 0;overflow-wrap:anywhere}
+article.review{border-left:4px solid var(--teal)}
+.tag{background:#e4f1eb;color:var(--teal);padding:3px 8px;border-radius:4px;text-transform:uppercase}
+.park,.failed{background:#fff0e4;color:var(--gold)}
+.sub{margin-bottom:14px}
+.next{background:#f1f5f1;padding:12px 14px;border-radius:4px;margin:14px 0}
+details{border-top:1px solid #e2e9e5;margin-top:15px;padding-top:11px}
+summary,a,.jump{color:var(--teal);font-size:14px;font-weight:600}
+.jump{border:none;padding:3px 6px;text-decoration:underline}
+a{display:inline-block;margin:4px 0}
+details p{white-space:pre-wrap}
+#more{display:block;margin:20px auto} [hidden]{display:none!important}
+footer{border-top:1px solid var(--edge);margin-top:24px;padding-top:14px}
+@media(max-width:620px){main{padding:16px 4% 32px}nav{margin-top:18px}nav button{font-size:13px;padding:9px 5px;width:50%}
+article{padding:16px}.filters{gap:6px}input{flex-basis:100%}select,button{font-size:14px;padding:10px 8px}.intro{font-size:15px}select{flex:1}}
+</style>
+</head>
+<body><main>
+<header><span>OPEN PROBLEMS &nbsp; / &nbsp; RESEARCH INDEX</span><span id="meta"></span></header>
+<h1>What deserves another run?</h1>
+<p class="intro">Read the evidence for a specific setup, follow the closest comparison and see what would make a retry worthwhile. The proposed reviews preserve the original experiment IDs.</p>
+<nav id="tabs" aria-label="Collection"></nav>
+<div class="filters">
+<input type="search" id="q" aria-label="Find a cell, method or ID" placeholder="Search by cell, method or ID">
+<select id="family" aria-label="Family"></select>
+<select id="kind" aria-label="Action or outcome"></select>
+<button id="clear">Reset</button>
+</div>
+<div class="line"><span id="count" role="status"></span><span id="hint"></span></div>
+<div id="cards"></div>
+<button id="more">Show more</button>
+<footer>Offline snapshot from jjoshua2/open-problems. Source links open GitHub. An F number records where an experiment was filed. A review applies only to the stated comparison. Check the latest claims, hashes and scorecards before starting work or citing an energy.</footer>
+</main>
+<script type="application/json" id="data">__INDEX_JSON__</script>
+<script>
+const $ = id => document.getElementById(id);
+const data = JSON.parse($('data').textContent);
+$('data').remove();
+$('meta').textContent = data.date+'  /  '+data.head.slice(0,7);
+const reviews=data.rows.filter(r=>r.review);
+const first=['F-223','F-172','F-242','E-461','F-173','E-496'];
+const rank=r=>first.includes(r.id)?first.indexOf(r.id):first.length;
+reviews.sort((a,b)=>rank(a)-rank(b));
+const groups = [
+ ['Reviewed',reviews,'Recommendations for the tested setup'],
+ ['Experiments',data.rows,'Includes reviewed rows'],
+ ['Unindexed logs',data.logs,'Logs outside the experiment summaries'],
+ ['Open claims',data.claims,'Check the current status before claiming']
+];
+const normalize=s=>s.toLowerCase().replaceAll('×','x').replaceAll('j1-j2','j1j2').replace(/(\d)\s*x\s*(?=\d)/g,'$1x').replace(/\br_?s\s*=?\s*(?=\d)/g,'rs');
+const esc=s=>s.replace(/[.*+?^$\x7b\x7d()|[\]\\]/g,'\\$&');
+const corpus=new Map([...data.rows,...data.claims,...data.logs].map(r=>[r,normalize([r.id,r.area,r.system,r.idea,r.result,r.caveats,r.why,r.retry,r.evidence,JSON.stringify(r.review),r.sources.map(s=>s.path).join(' ')].join(' '))]));
+let tab=0,max=12;
+function el(parent,tag,text,cls=''){
+ const n=document.createElement(tag); n.textContent=text;n.className=cls;parent.append(n);return n;
+}
+function source(parent,s){
+ const link=el(parent,'a',s.path+(s.header?' · header '+s.header:''));
+ link.href='https://github.com/jjoshua2/open-problems/blob/'+encodeURIComponent(s.commit)+'/'+s.path.split('/').map(encodeURIComponent).join('/');
+ link.target='_blank';link.rel='noopener noreferrer';parent.append(document.createElement('br'));
+}
+function card(r){
+ const review=r.review;
+ const article=el($('cards'),'article','',review?'review':'');
+ const labels=el(article,'div','','labels');
+ el(labels,'small',r.id);if(review)el(labels,'span',review.action,'tag '+review.action);
+ el(labels,'small',r.outcome,'tag '+r.outcome);
+ el(article,'h2',r.idea||r.id);
+ el(article,'p',[r.area,r.system].filter(Boolean).join(' · '),'sub');
+ if(review)el(article,'p',review.basis);
+ else if(tab<2)el(article,'p',r.result);
+ if(r.warning)el(article,'p','Check the measurement history before counting a pair. The source mentions “'+r.warning+'”.','sub');
+ if(r.retry)el(article,'p','Next test — '+r.retry,'next');
+ for(const ref of review?.related||[]){
+   if(ref.startsWith('log/'))source(article,{commit:data.head,path:ref});
+   else{
+    const btn=el(article,'button','See '+ref,'jump');
+    btn.onclick=()=>{select(1,ref);$('tabs').scrollIntoView()};
+   }
+ }
+ const detail=el(article,'details','');
+ el(detail,'summary',tab<2?'Evidence and sources ('+r.sources.length+')':'Read note and open source');
+ if(review||tab>=2)el(detail,'p',r.result);
+ if(r.caveats)el(detail,'p',r.caveats);
+ if(r.why)el(detail,'p',r.why);
+ if(review?.instances?.length)el(detail,'p',review.instances.join(' · '),'sub');
+ if(r.evidence)el(detail,'p','Recorded evidence · '+r.evidence,'sub');
+ if(review)el(detail,'p','Review dated '+review.date,'sub');
+ detail.ontoggle=()=>{if(detail.open && !detail.querySelector('a'))r.sources.forEach(s=>source(detail,s))};
+}
+function render(){
+ const words=normalize($('q').value.trim()).split(/\s+/).filter(Boolean);
+ const patterns=words.map(w=>new RegExp((/^\d/.test(w)?'(?<!\\d)':'')+esc(w)+(/\d$/.test(w)?'(?!\\d|\\.\\d)':'')));
+ const [name,rows,hint]=groups[tab];
+ const found=rows.filter(r=>(!$('family').value||r.area===$('family').value)&&(!$('kind').value||(tab===0?r.review.action:r.outcome)===$('kind').value)&&patterns.every(p=>p.test(corpus.get(r))));
+ found.sort((a,b)=>Number(b.id.toLowerCase()===words[0])-Number(a.id.toLowerCase()===words[0]));
+ $('count').textContent=found.length+' of '+rows.length+' · '+name;
+ $('hint').textContent=hint;$('cards').replaceChildren();
+ found.slice(0,max).forEach(card);$('more').hidden=max>=found.length;
+ if(!found.length)el($('cards'),'p','No matches in this collection. Try fewer words or switch collections.');
+}
+function options(id,label,values){
+ const select=$(id);select.replaceChildren(new Option(label,''));
+ [...new Set(values)].sort().forEach(x=>select.add(new Option(x,x)));
+}
+function select(i,q=''){
+ tab=i; max=12;$('q').value=q;
+ [...$('tabs').children].forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
+ const rows=groups[i][1];
+ options('family','All families',rows.map(r=>r.area));$('family').hidden=tab>=2;
+ options('kind',i===0?'All actions':'All outcomes',rows.map(r=>i===0?r.review.action:r.outcome));$('kind').hidden=tab===3;
+ render();
+}
+groups.forEach(([name,rows],i)=>{const b=el($('tabs'),'button',name+' · '+rows.length);b.onclick=()=>select(i,$('q').value)});
+$('clear').onclick=()=>select(tab);$('more').onclick=()=>{max+=12;render()};
+for(const k of ['q','family','kind'])$(k).oninput=()=>{max=12;render()};
+select(0);
+</script></body></html>

@@ -43,11 +43,11 @@ STAGES = [
 LIGHT = dict(bg="#ffffff", ink="#191919", ink2="#666666", grid="#e7e7e7", axis="#c2c2c2",
              official="#0aac23", passed="#0e3d7e", entered="#338ced", progress="#84b9f3",
              untouched="#c2c2c2", unscorable="#ebebeb",
-             helped="#257de0", unclear="#c2c2c2", failed="#f47230")
+             helped="#257de0", unclear="#c2c2c2", unresolved="#8157b6", failed="#f47230")
 DARK = dict(bg="#191919", ink="#efefef", ink2="#9c9c9c", grid="#303030", axis="#474747",
             official="#0aac23", passed="#cce3fd", entered="#519ced", progress="#1757ac",
             untouched="#5c5c5c", unscorable="#2e2e2e",
-            helped="#338ced", unclear="#5c5c5c", failed="#e76624")
+            helped="#338ced", unclear="#5c5c5c", unresolved="#c39af4", failed="#e76624")
 
 
 # ---------------------------------------------------------------- data
@@ -301,7 +301,7 @@ def draw_ideas(tried, c, path, top=14):
                 n[cell][outcome] += 1
     cells = sorted(n, key=lambda k: -sum(n[k].values()))[:top]
     parts = [("helped", "Helped", ("helped",)), ("unclear", "Mixed or unclear", ("mixed", "inconclusive")),
-             ("failed", "Failed", ("failed",))]
+             ("unresolved", "No usable result", ("unresolved",)), ("failed", "Failed", ("failed",))]
     most = sum(n[cells[0]].values())
     tick = next(t for t in (5, 10, 20, 25, 50, 100, 200) if most / t <= 6)
     left, right = 190, 850

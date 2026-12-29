@@ -7,7 +7,9 @@ claimed: 2026-12-23T12:00Z
 branch: the branch you will work on
 ---
 
-**Plan:** one or two sentences.
+**Closest prior test and active claims:** give the ID or log, scope, and any overlap. Include the exact instance ID when available.
+
+**Plan:** what changes, which pinned baseline you will reproduce, and how much compute you will risk before checking.
 
 **What would count as success, and as failure:** decide before you run anything.
 
