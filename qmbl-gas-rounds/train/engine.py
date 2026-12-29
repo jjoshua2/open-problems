@@ -20,9 +20,15 @@ i4 = lambda a: np.ascontiguousarray(a, np.int32)
 
 
 def library(dim, real='float'):
-    src, lib = os.path.join(HERE, 'engine.cpp'), os.path.join(HERE, f'libgas{dim}{real[0]}.so')
+    # Avoid reusing an old fast-math float binary when only this file changed.
+    suffix = 'f-strict' if real == 'float' else real[0]
+    src, lib = os.path.join(HERE, 'engine.cpp'), os.path.join(HERE, f'libgas{dim}{suffix}.so')
     if not os.path.exists(lib) or os.path.getmtime(lib) < os.path.getmtime(src):
-        flags = '-O3 -march=native -ffast-math -fopenmp -shared -fPIC -fno-gnu-unique'.split()  # the last one: else the 2D and the 3D library share static variables of different size in one process
+        # On GCC 14 the fast-math float Laplacian can be wrong by hundreds of
+        # microhartree/e despite matching signs, gradients and amplitudes.
+        math_flags = ['-fno-math-errno', '-fno-strict-aliasing'] if real == 'float' else ['-ffast-math']
+        # Keep dimension-specific static variables separate between shared libraries.
+        flags = ['-O3', '-march=native', *math_flags, '-fopenmp', '-shared', '-fPIC', '-fno-gnu-unique']
         subprocess.run(['g++', *flags, f'-DDIM={dim}', f'-DREAL={real}', src, '-o', lib + f'.{os.getpid()}'], check=True)
         os.replace(lib + f'.{os.getpid()}', lib)
     l = C.CDLL(lib)
