@@ -1,0 +1,23 @@
+[score] Heisenberg/pyrochlore-2x2x4_64_P: PT exchange J1+J2 bonds, 256 chains x 16 replicas; budget 65536 samples; cap 4.0 h; seed 10942251
+[score] burn-in 256/4096 sweeps per chain, 0.1 min
+[score] burn-in 512/4096 sweeps per chain, 0.1 min
+[score] burn-in 768/4096 sweeps per chain, 0.2 min
+[score] burn-in 1024/4096 sweeps per chain, 0.2 min
+[score] burn-in 1280/4096 sweeps per chain, 0.3 min
+[score] burn-in 1536/4096 sweeps per chain, 0.3 min
+[score] burn-in 1792/4096 sweeps per chain, 0.4 min
+[score] burn-in 2048/4096 sweeps per chain, 0.5 min
+[score] burn-in 2304/4096 sweeps per chain, 0.5 min
+[score] burn-in 2560/4096 sweeps per chain, 0.6 min
+[score] burn-in 2816/4096 sweeps per chain, 0.6 min
+[score] burn-in 3072/4096 sweeps per chain, 0.7 min
+[score] burn-in 3328/4096 sweeps per chain, 0.7 min
+[score] burn-in 3584/4096 sweeps per chain, 0.8 min
+[score] burn-in 3840/4096 sweeps per chain, 0.8 min
+[score] burn-in 4096/4096 sweeps per chain, 0.9 min
+[score] local-energy check (block 0): max |dE| 5.68e-14, pass True
+[score] 16384 samples, 6.1 min, E_total -127.461177, sigma_total 0.0164
+[score] 32768 samples, 12.2 min, E_total -127.445701, sigma_total 0.0107
+[score] 49152 samples, 18.6 min, E_total -127.455064, sigma_total 0.0107
+[score] 65536 samples, 24.8 min, E_total -127.456154, sigma_total 0.00808
+[score] E/site -0.49787560 +- 3.2e-05, status warn, qualified True, 65536 samples, 0.41 h

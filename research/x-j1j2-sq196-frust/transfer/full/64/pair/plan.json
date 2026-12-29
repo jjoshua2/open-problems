@@ -1,0 +1,45 @@
+{
+  "seeds": [
+    10942251,
+    7040831
+  ],
+  "instance_id": "Heisenberg/pyrochlore-2x2x4_64_P",
+  "inputs": [
+    "--state",
+    "c:host.so",
+    "--params",
+    "64/state.dat",
+    "--chunk-size",
+    "4096",
+    "--host-chunk",
+    "8192"
+  ],
+  "provenance": {
+    "instance_sha256": "18d78a1dfc509a7a5a656a9382fbcaaff54c84ea461eb379a178fdaef46cd0e2",
+    "verifier_commit": "83528b6fd8fe40032b6ff8f5d33c30b8a3db42be",
+    "dependencies": {
+      "python": "3.13.5",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "netket": "3.22.4",
+      "jax": "0.8.3",
+      "jaxlib": "0.8.3",
+      "flax": "0.12.6",
+      "h5py": null
+    },
+    "framework": "c",
+    "entry_point": null,
+    "state_file_sha256": "7e88c1251ca5f19871edc3bb350d158405781a19234a80dd7e35da6db4c3e610",
+    "checkpoint_sha256": "498109d81f607458d5d8c76e886ec423979703d33b8f6bf968da4893b0c9b06e",
+    "kernel_sha256": null,
+    "refresh": false,
+    "spin_burn": null,
+    "spin_chains": null
+  },
+  "instance_file": "../instances/Heisenberg/pyrochlore-2x2x4_64_P.json",
+  "reference_file": "../checks/c-pyrochlore-2x2x4_64-70219.npz",
+  "reference_sha256": "47ab1949a78ae74c4e26e01cc45895e65d387eb73e4beab9c964cf8925fd1673",
+  "mode": "local upstream",
+  "max_hours": 4,
+  "sampling_warning": "The pinned upstream sampler can skip lattice burn-in with NetKet 3.22.4. A pass here only reproduces upstream. Check the same state with research-stable."
+}

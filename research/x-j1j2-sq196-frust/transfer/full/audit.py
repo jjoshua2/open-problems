@@ -19,7 +19,8 @@ def assess(n):
     assert meta['framework']=='c' and meta['state_file_sha256']==parity['library_sha256']
     assert not meta['kernel_sha256'] and parity['source_sha256']==digest('host.cpp')
     assert meta['checkpoint_sha256']==digest(root/'state.dat')
-    assert meta['instance_sha256']==digest(p['instance_file'])
+    canonical=json.dumps(read(p['instance_file']),sort_keys=True,separators=(',',':'),allow_nan=False)
+    assert meta['instance_sha256']==hashlib.sha256(canonical.encode()).hexdigest()
     assert p['reference_sha256']==digest(p['reference_file'])
     assert len(set(p['seeds']))==2
     assert read(d/'logpsi.log')['pass']

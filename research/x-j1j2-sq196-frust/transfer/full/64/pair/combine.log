@@ -1,0 +1,52 @@
+{
+ "instance_id": "Heisenberg/pyrochlore-2x2x4_64_P",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "measurements": [
+  {
+   "seed": 10942251,
+   "energy_per_site": -0.497875599819506,
+   "sigma_per_site": 3.156455550658933e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 1488.5647007330008,
+   "state_hash": "28b61ea79913e9f8",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  },
+  {
+   "seed": 7040831,
+   "energy_per_site": -0.4978234630001874,
+   "sigma_per_site": 2.753110621104377e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 216.9506440469995,
+   "state_hash": "28b61ea79913e9f8",
+   "variant": "second",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "second"
+ ],
+ "second_sampler": true,
+ "agreement_sigmas": 1.2447860388093135,
+ "energy_per_site": -0.4978459894218042,
+ "sigma_per_site": 2.0747869881247895e-05,
+ "energy_total": -127.44857329198187,
+ "sigma_total": 0.005311454689599461,
+ "target": {
+  "energy_per_site": -0.4924,
+  "sigma_per_site": 0.0002,
+  "method": "VMC",
+  "reference": "N. Astrakhantsev, T. Westerhout, A. Tiwari, K. Choo, A. Chen, M. H. Fischer, G. Carleo & T. Neupert, Broken-Symmetry Ground States of the Heisenberg Model on the Pyrochlore Lattice, Phys. Rev. X 11, 041021 (2021), arXiv:2101.08787, doi:10.1103/PhysRevX.11.041021"
+ },
+ "gap": -0.011060092245743678,
+ "new_record": true,
+ "below_estimates": [],
+ "problems": [],
+ "verified": true,
+ "claim_ready": true
+}
