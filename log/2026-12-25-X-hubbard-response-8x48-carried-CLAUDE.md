@@ -7,7 +7,7 @@ system: Hubbard, U = 8, periodic, 8x48 with 176+176 electrons (1/12 holes); fit 
 outcome: helped
 evidence: own sampling
 branch: claude-joint-size-fit-20261224 (research/hubbard-response-carried, entry/8x48)
-commit: 5be6f1c4d81d37b904cdb3ef6cd2cec15212eec9
+commit: ef9febc0063638daa90371f124dfe7030209373e
 pr: none; the state goes to the thread that keeps #220
 ---
 
@@ -41,9 +41,17 @@ A Hartree-Fock energy of these orbitals ranks the closed levels in the right ord
 
 **Checks that passed:** `op_verify.py logpsi-check` for the C++ (8.5e-14) and the JAX version (2.6e-12); the two agree on 1,202 connected configurations to 9e-12; split R-hat 1.0001.
 
-**Checks that failed or were skipped:** No finished official run (see below). The crowded-start test finds no hidden weight: chains started with the holes together reach the usual energy, and the starts with all pairs in a block or the spins apart had not reached it when the test ended, but their log|psi| (-1980 and -820, usual -166) puts them far below the typical weight. Values above the usual one, early in such chains, are rounding errors of the running update; computed afresh they are below -196 (`hi.py`).
+**Checks that failed or were skipped:** The one finished official run doesn't qualify (see below). The crowded-start test finds no hidden weight: chains started with the holes together reach the usual energy, and the starts with all pairs in a block or the spins apart had not reached it when the test ended, but their log|psi| (-1980 and -820, usual -166) puts them far below the typical weight. Values above the usual one, early in such chains, are rounding errors of the running update; computed afresh they are below -196 (`hi.py`).
 
-**Unfinished: official run 1, paused on 2026-12-25.** `score`, seed 4417093, stands at 59,392 of 131,072 samples. The last printed value is -0.681297 ± 0.000040 at 57,344 samples. It isn't a result, and #220 is unchanged. About 3.5 hours are left on 4 CPU cores. Run 2 (`--second`, seed 9062231) hasn't started. Checkpoint, log and how to go on: `entry/8x48/score-run1-unfinished/` on the branch. A draft of the new #220 text exists.
+**Official run 1, finished 2026-12-29, 03:05 UTC: not qualified.** `score`, seed 4417093, 131,072 samples: -0.681335 ± 0.000021, 0.00031(3) below the live state. Seven of eight tests pass, but **the thermalisation test fails** (Geweke z +3.70: the first tenth of the run has -0.68117(6), the last half -0.68138(3)). What we know about it:
+- The energy falls slowly over the whole run, by 0.00021(7), and most of that is in the last fifth. Chains that settle from a random start would fall at the beginning and level off.
+- log psi doesn't drift (z 0.4), and no chain keeps a memory from one sixteenth of the run to the next (correlation -0.01).
+- Clipping the largest local energies leaves z at 3.70, so single samples don't cause it.
+- The four runs of the same kind of state on 6x48 have z from -2.7 to +1.1.
+
+So chance is possible (about 1 in 5,000 for one test), and so is a slow drift. If it is a drift, the energy above is too high, not too low.
+
+**Plan, fixed at 03:20 UTC before run 2 had a result:** run 2 (`--second`, seed 9062231) and a third run (`score`, seed 5513087). The state is entered only if both qualify and agree, and the text will report the failed run. If either fails the same test, it isn't entered as it is.
 
 **A speed trap:** this branch's `fast_host.cpp` is about 4 times slower inside the verifier than #220's, with the same values. The verifier sends blocks of 8,192 configurations, and a block that starts in the middle of a parent's neighbours makes the code guess the parent wrongly and rebuild its matrices. The run uses #220's code for that reason. The entries #221 and #222 have the same C++, so their CPU runs are probably slower than needed; their GPU version is another code. Not fixed yet.
 

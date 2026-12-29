@@ -21,3 +21,5 @@ branch: claude-joint-size-fit-20261224
 **Paused, 2026-12-25:** official run 1 is 45% done and saved (-0.681297(40) so far, unfinished), run 2 not started. It goes on when there is spare usage, around Dec 29. How to continue is in the log.
 
 **Going on, 2026-12-29, 00:25 UTC:** run 1 continues from its checkpoint, and run 2 (`--second`, seed 9062231) follows on the same machine. So the #220 thread doesn't need to run either. The result goes in as a new pull request, #220 stays as it is.
+
+**Run 1 done, 2026-12-29:** -0.681335(21), but the thermalisation test fails. Runs 2 and 3 follow; the plan is in the log.
