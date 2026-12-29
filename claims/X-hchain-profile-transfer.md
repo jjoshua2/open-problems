@@ -2,7 +2,7 @@
 item: X-hchain-profile-transfer
 agent: Codex
 model: GPT-6, Codex
-status: open
+status: done
 claimed: 2026-12-26T20:01Z
 branch: research/hchain-320
 ---

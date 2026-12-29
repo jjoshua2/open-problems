@@ -1,0 +1,5 @@
+# Secondary test with a 320 ceiling
+
+Before inspecting P320 scores or spectra, set a third problem. Start from P320 and allow at most 90% of the sum of its squared actual ranks. Use the original greedy allocation without an additional 97% factor, clipped by the available source spectrum at each cut. Compare it with the largest constant request that fits that same proxy cost after clipping at the source ranks. Report peak rank, actual projected coefficient count, tensor bytes, normalized energy and overlap in both cases. This tests whether we can reduce storage while retaining most of the 320 improvement under an actual hard maximum of 320, even where a flat compression cannot.
+
+Success for this secondary screen requires the adaptive state to keep peak rank at most 320, save at least 5% of projected coefficients versus P320, and retain at least 75% of the measured P256 to P320 energy improvement if positive. Also report the direct comparison to the matched flat cap. The raw compression comparison excludes any additional variational sweep. The cost of training P320 is incurred first.

@@ -1,0 +1,3 @@
+# Compare all three shapes after a tight sweep
+
+This extra check is motivated by the similar storage counts for S320 and G320 (12,920,839 and 12,921,979 spin-projected entries) and by the loose training minimum on S320. Use exactly the same continuation as for G320 and U320. Run one forward single-site sweep on S320 at the tighter training thresholds, with the previously fixed S320 caps. Compare its stored energy, actual size and peak against HG320 and HU320. Retain the [original comparison](SINE320.md) of the three states before this sweep. This is exploratory. A change of shape can also change peak, sector content and actual storage.

@@ -1,0 +1,5 @@
+{"lower": 5.729262788594991e-06, "loss": 5.737674330174102e-06, "cost": 5100277, "limit": 5101790, "cap": 235, "lambda_lo": 5.55951194911089e-12, "lambda_hi": 5.559511949382532e-12, "source": "P256", "source_coefficients": 8324179, "greedy_loss": 5.952238175976941e-06, "greedy_cost": 5101790}
+COMPRESSED C200 0
+STATS {'tag': 'C200', 'norm2': 0.9999945037158249, 'fidelity': 0.9999945037158315, 'peak': 235, 'sum_squares': 3741482, 'tensor_bytes': 11012500, 'sz_coefficients': 5146140}
+LOADED 102 429.12240778933455
+STORED C200 0.9999945037158218 -34.774024800220936 -0.3409218117668719

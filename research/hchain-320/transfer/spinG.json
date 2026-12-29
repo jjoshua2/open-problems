@@ -1,0 +1,12 @@
+{
+  "tag": "G320",
+  "su2_dim": 375,
+  "norm_squared": 1.0000000000000122,
+  "spin_squared": 1.9715163049485237e-15,
+  "max_sz_dim": 904,
+  "max_block": 111,
+  "max_charge_offset": 4,
+  "max_twosz": 5,
+  "pack_covers_all": true,
+  "balanced_path_fraction": 0.030150542497851804
+}

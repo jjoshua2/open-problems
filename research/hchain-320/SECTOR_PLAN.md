@@ -1,0 +1,5 @@
+# Exploratory neighboring-bond cost model
+
+The initial 200-pair storage observations prompted a new test. For each cut of the original state sort complete Schmidt multiplets by weight, as for the greedy policy. Keep a prefix of each list. The projected coefficient count at a site is a function of its two adjacent prefixes. Solve the chain dynamic program for a Lagrange penalty on that count, and compare its summed single-cut omitted weight with greedy at the greedy plan's predicted count. Report the gap to the resulting lower bound **for this planning objective only**.
+
+For a direct experiment use the same predicted cost as the greedy schedule at budgets 200 and 256, with the same cap on peak requested rank. Measure actual post-truncation coefficients, overlap and energy, including overruns. This is exploratory. A ranked prefix of an original spectrum is only a model for the sequentially truncated state, and the sum of cut losses is only a proxy for infidelity. It is possible to win on the planning objective and lose on energy.

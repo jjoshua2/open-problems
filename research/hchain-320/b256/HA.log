@@ -1,0 +1,10 @@
+LOADED 102 429.12240778933455
+
+Sweep =    0 | Direction =  forward | Bond dimension =  302 | Noise =  0.00e+00 | Dav threshold =  1.00e-11
+Time elapsed =    235.594 | E =     -34.7740677569 | DW = 1.60279e-09
+
+SWEEP_MINIMUM -34.77406775693174
+SAVED HA256 313.2
+STATS {'tag': 'HA256', 'norm2': 1.0000000000000107, 'fidelity': 0.9999978242281455, 'peak': 302, 'sum_squares': 5949645, 'tensor_bytes': 17164752, 'sz_coefficients': 8140402}
+LOADED 102 429.12240778933455
+STORED HA256 1.0000000000000058 -34.77406775692893 -0.34092223291106794
