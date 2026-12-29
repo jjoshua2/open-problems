@@ -1,0 +1,27 @@
+system: "Floating crystal with three rounds of backflow"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Claude"
+harness: "Claude Code"
+instance: "HEG2D/square_57_P_57_0_75"
+energy_per_site: -0.013490647
+sigma_per_site: 0.000000057
+sigma_method: "chains"
+samples: 131072
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/0383551771a399b7b2c84608837307b304582a44/research/heg2d-ladder/claude-crystal/square_57_P_57_0_75"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/0383551771a399b7b2c84608837307b304582a44/research/heg2d-ladder/claude-crystal/square_57_P_57_0_75/params.npz"
+  checkpoint_sha256: "f8a0fd9395cd074b35fa49774f3b9a787b3705935dd9a476c69ca0d9eeecb4f8"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4 CPU cores, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 12
+  notes: "Training, our own sampling and both full measurements. Training of the 69-electron state it started from is not counted."
+paper: null
+date: "2026-12-29"
