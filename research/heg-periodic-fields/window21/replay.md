@@ -88,3 +88,14 @@ nice -n 19 taskset -c "$HEG_CORES" bash window21/refits.sh refit star fine toget
 ```
 
 The first refit was launched with extend.py as of c565c1f64. Its nested OpenMP child initially inherited the main thread's first CPU. Affinity was restored during burn-in and the checked-in launcher explicitly supplies the four CPU IDs to each nested run. Only timing is comparable across machine builds. See the [refit note](density.md) for the failed numerical thresholds and recovery. The step counts, initial walkers and seeds are in each training receipt.
+
+### Matched comparison with the open submission
+
+Reproduce the current #38 checkpoint with [pair38.sh](pair38.sh) using the same research scorer, worker count, chunk, diagnostics, budgets and two proposal types. This uses the seeds of the historical upstream allocation failure, as recommended for memory retries. Each checkpoint has distinct seeds. The script extracts the two #38 files by commit and verifies all three SHA-256 hashes against the archived index row, including the instance. It writes only into local scratch.
+
+```bash
+nice -n 19 taskset -c "$HEG_CORES" bash window21/pair38.sh pair
+python3 window21/receipt.py pr38
+```
+
+[The control](data/pair38/summary.json) qualified at −32047.635 ± .553 µHa/e. Sampler one gave −32047.476 ± .765 with R-hat and thermalization warnings. Sampler two gave −32047.809 ± .801, with an R-hat warning. Both had no HEG advisories. This resolves the earlier lack of a matched research pair for that checkpoint. The upstream allocation failure remains open. Resource log [here](data/pair38/audit.json). The combined difference in favor of the new 21/30 rounds parent is **14.661 ± .572 µHa/e**, with independent variances added. The prior V-135 native comparison and the baseline quoted on #38 are different evidence.

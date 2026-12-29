@@ -1,0 +1,57 @@
+{
+ "logs": {
+  "first.log": "[heg] HEG2D/square_21_P_21_0_30: all-electron Gaussian Metropolis, 128 chains, 21 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 5.0 h; seed 2026122701\n[heg] burn-in 2000 moves, step 2.246 bohr, 19.2 s\n[score] E/electron -0.03204748 +- 7.6e-07 Ha, status warn, qualified True\n",
+  "second.log": "[heg] HEG2D/square_21_P_21_0_30: one-electron Gaussian Metropolis, 128 chains, 21 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 5.0 h; seed 2026122702\n[heg] burn-in 42000 moves, step 12.43 bohr, 449.3 s\n[score] E/electron -0.03204781 +- 8e-07 Ha, status warn, qualified True\n"
+ },
+ "resourceStart": {
+  "seconds": 0.0,
+  "cpus": [
+   16,
+   18,
+   20,
+   26
+  ],
+  "nice": 19,
+  "limitB": 8300000000,
+  "argv": [
+   "/tmp/heg-window21-pinned/bin/python",
+   "-u",
+   "/tmp/heg-cap-index/verify.py",
+   "pair",
+   "--state",
+   "jax:/tmp/heg-window21/research/heg-periodic-fields/work/window21/pr38/state.py:build",
+   "--params",
+   "/tmp/heg-window21/research/heg-periodic-fields/work/window21/pr38/params.npz",
+   "--instance-file",
+   "/tmp/heg-window21/research/heg-periodic-fields/work/window21/pr38/instance.json",
+   "--seeds",
+   "2026122701",
+   "2026122702",
+   "--heg-workers",
+   "3",
+   "--chunk-size",
+   "2",
+   "--heg-residuals",
+   "--max-hours",
+   "5",
+   "--dir",
+   "/tmp/heg-window21/research/heg-periodic-fields/work/window21/pr38/pair"
+  ]
+ },
+ "resourceEnd": {
+  "seconds": 8995.85,
+  "peakB": 3812564992,
+  "RSSlimitStop": false,
+  "code": 0,
+  "user": 29967.38782,
+  "system": 142.41032,
+  "maxChildKiB": 3610864
+ },
+ "hashes": {
+  "summary.json": "7dc4e68878858ab2f64450ac68ee68738e3a413dff0ce7794074b601c8adb95d",
+  "entry.json": "a574d70412dc1dcc3bc64a2b25ad62fb55a71b6a3a43b2f6884e62d415336766",
+  "plan.json": "4dad616199471741717ead013bd3d636d47e1374e6acbdc44646485c8ab9b9be",
+  "first.json": "2b4da5a02ab5f2b790b8aa5141017c130d9a8c727cfb4ade563186505a07ec95",
+  "second.json": "543b43de8c79f5fe1edd9841a506220fc62e0756801a6856b15ef076a7ad8b02"
+ }
+}

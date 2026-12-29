@@ -1,0 +1,78 @@
+{
+ "instance_id": "HEG2D/square_21_P_21_0_30",
+ "verifier": "research-stable 2.6.2 (based on QMBL v1.14.3)",
+ "measurements": [
+  {
+   "seed": 2026122701,
+   "energy_per_site": -0.032047475702469096,
+   "sigma_per_site": 7.646573814097336e-07,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 7605.063355269027,
+   "state_hash": "7053fb6bc126d0d8",
+   "variant": "first",
+   "verifier": "research-stable 2.6.2 (based on QMBL v1.14.3)"
+  },
+  {
+   "seed": 2026122702,
+   "energy_per_site": -0.03204780928876266,
+   "sigma_per_site": 8.010501101912956e-07,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 1100.1753430709941,
+   "state_hash": "7053fb6bc126d0d8",
+   "variant": "second",
+   "verifier": "research-stable 2.6.2 (based on QMBL v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "second"
+ ],
+ "second_sampler": true,
+ "evidence": "research only",
+ "research": {
+  "instance_sha256": "caa63cf043a27f90d245abffed87b11b14c221514ebbf93e44ca7322d4cbcbff",
+  "verifier_sha256": "788dfa1a25e77868ee690a127df7287891d3b83e8b9776e90597176b61c39fac",
+  "verifier_commit": "9d3ac1701450cee06016a8e7cb9c863ca7537dc0",
+  "dependencies": {
+   "python": "3.13.15",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "netket": "3.23.0",
+   "jax": "0.8.3",
+   "jaxlib": "0.8.3",
+   "flax": "0.12.6",
+   "h5py": null
+  },
+  "heg_workers": 3,
+  "framework": "jax",
+  "entry_point": "build",
+  "state_file_sha256": "53a5f086c406b0bd32dddf56378bb3418fea70375cc744c60e9c55b19fbd202e",
+  "checkpoint_sha256": "197f11496c7b29db6b1ce499db988120b8cc73a3ad6916aca1d8c516d0380d9c",
+  "kernel_sha256": null,
+  "refresh": false,
+  "spin_burn": null,
+  "spin_chains": null
+ },
+ "problems": [],
+ "verified": true,
+ "claim_ready": true,
+ "new_record": true,
+ "unreliable_sigma_seeds": [],
+ "agreement_sigmas": 0.3012279599310379,
+ "energy_per_site": -0.032047634746045654,
+ "sigma_per_site": 5.53112727860173e-07,
+ "energy_total": -0.6730003296669588,
+ "sigma_total": 1.1615367285063633e-05,
+ "target": {
+  "energy_per_site": -0.032017130000000005,
+  "sigma_per_site": 2.7159999999999997e-07,
+  "method": "VMC",
+  "reference": "patunz, https://github.com/patunz/qmbl-heg2d @ 7ea9812, QMBL: Open Problems entry 2026-12-09_patunz_sjb (unpublished, https://github.com/quantum-many-body-leaderboard/open-problems/pull/7)"
+ },
+ "gap": -0.0009527632878290311,
+ "below_estimates": []
+}
