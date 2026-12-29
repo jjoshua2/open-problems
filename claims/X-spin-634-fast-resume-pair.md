@@ -18,3 +18,50 @@ budget: One CPU pair, 90 hours per sampler. Continue only interrupted progress u
 **Overlap check.** The earlier ordinary and v1 runs were stopped and released. Both logs that must remain open throughout the v2 run had no open handles. The original session is gone. X-spin-tail-stability covers a separate feasibility test. No changes to entry files or submissions.
 
 **Progress.** 2026-12-29. Reserved. Launch contingent on the integrated release checks.
+
+**Launch, 2026-12-29 at 21:30 UTC.** The old v2 logs again had no open handles and no later
+result before dispatch. Started a separate sequential CPU pair from [index eff31931](https://github.com/jjoshua2/open-problems/commit/eff319314c09dfd26933f85784a6196519f7d7bf)
+using [verifier c33ce403](https://github.com/jjoshua2/verifier/commit/c33ce403b20e71c6776f03eab727efa4cd9f1f0a).
+The [integration report](../log/2026-12-29-X-verifier-fast-resume-integration-Codex.md) records the fixed-path,
+recovery and timing checks. All 76 files in the frozen launcher and bundle matched the index.
+The [input hashes](../audit/spin-634-fast-resume/entry.sha256) include the signed state, C host, guide, reference rows
+and instance. See the [plan](../audit/spin-634-fast-resume/plan.json) and [command](../audit/spin-634-fast-resume/run.sh).
+The run uses fresh seeds and no sampler data from prior attempts.
+
+| Stage | Seed | Chains | Burn per chain | Retained target |
+|---|---:|---|---:|---:|
+| Hybrid PT v2 | 3324911349 | 256 × 16 replicas | 4,096 guided + 16 ordinary | 65,536 |
+| Independent exchange | 3577431295 | 1,024 | 4,096 guided + 16 ordinary | 65,536 |
+
+**Recovery on the original host.** The private job directory is
+`/workspace/scratch/7af209fb67cb/round5/pair`, initial command session `70693`.
+Inspect the original process and directory first. A stale session label alone is insufficient.
+Preserve the plan, progress, diagnostics, traces, logs, files and the frozen `index` directory.
+An existing terminal verdict, including a failed card, ends the attempt. If interrupted without a
+verdict and the original processes have stopped, use the identical command in the original directory.
+
+```sh
+bash run.sh >>runner.log 2>&1
+```
+
+The [snapshot reader](../audit/spin-634-fast-resume/read_progress.py) checks a copy without locking, modifying
+or restoring the live state. Keep private arrays on this host. The archived metadata cannot restore
+the run if the workspace disappears. Record any `resumed_at` values, the timing, both gates and
+the complete trace checks before interpreting a result.
+
+**First checkpoint, 2026-12-29 at 21:41 UTC.** The [132 reference configurations](../audit/spin-634-fast-resume/logpsi.json)
+passed with maximum absolute log-magnitude difference 4.89e−8 and zero phase difference. The
+[first checkpoint](../audit/spin-634-fast-resume/first-save.json) at 4/4,112 sweeps had 978,582 bytes. The private
+archive passed a checksum readback on a copy. Its provenance, seed, cap, thread settings, report
+path and trace flag matched the frozen plan. The guide engine hash matches the [full-width replay](../audit/fast-resume/replay.json).
+The [reported counts](../audit/spin-634-fast-resume/burn-progress.json) matched the saved guide counters,
+including 216 dense replays, zero target repeat error and maximum checked error 9.91e−9.
+
+**Timing risk.** The first four guided sweeps took 449.1 s on a busy shared host, or 511.3 s
+including startup in the scorer clock. The [cold-start warning](../audit/spin-634-fast-resume/first.log)
+projects 145.4 h of guided burn if that rate persists. This exceeds the 90 h first-sampler limit
+before production. The first interval includes startup and the machine was under load.
+Reassess using the interval from sweep 4 to 68 and later warm intervals. Even with no production
+cost the remaining guided sweeps need to average below 79.1 s per sweep. Keep the limit fixed.
+There were zero production blocks at this snapshot. The second sampler is pending. There is no
+energy, mixing conclusion, record or measured full-pair speedup.
