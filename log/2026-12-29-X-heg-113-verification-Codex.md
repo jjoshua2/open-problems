@@ -24,7 +24,7 @@ evaluator: Rounds feb32fbd double CPU with upstream diagnostics and logpsi-check
 artifacts: audit/heg113/MEASUREMENT.md and both retained energy arrays
 branch: crystal113-results
 commit: fe9b978eec525ac1bdf26e2117ac5ea51baa11de
-pr: none
+pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/656
 ---
 
 [Reproduction and raw measurements](../audit/heg113/MEASUREMENT.md) · [Frozen entry](https://github.com/jjoshua2/open-problems/tree/02fff1443b0f382e54d014a6898138e63099ade9/submissions/HEG2D/square_113_P_113_0_75/2026-12-29_jjoshua2_floating-crystal).
