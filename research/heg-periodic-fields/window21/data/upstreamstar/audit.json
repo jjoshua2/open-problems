@@ -1,0 +1,58 @@
+{
+ "logs": {
+  "first.log": "[heg] HEG2D/square_21_P_21_0_30: all-electron Gaussian Metropolis, 128 chains, 21 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 5.0 h; seed 9122941\n[heg] burn-in 2000 moves, step 2.19 bohr, 50.9 s\n[score] E/electron -0.03206251 +- 2e-07 Ha, status warn, qualified True\n",
+  "second.log": "[heg] HEG2D/square_21_P_21_0_30: one-electron Gaussian Metropolis, 128 chains, 21 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 5.0 h; seed 9122942\n[heg] burn-in 42000 moves, step 12.3 bohr, 1107.0 s\n[score] E/electron -0.03206289 +- 2e-07 Ha, status warn, qualified True\n",
+  "logpsi.log": "{\n \"n\": 19,\n \"max_abs_dlog_abs\": 1.046853270736392e-09,\n \"max_abs_dphase\": 0.0,\n \"pass\": true,\n \"framework\": \"jax\",\n \"isolation\": \"child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it\"\n}\n"
+ },
+ "resourceStart": {
+  "seconds": 0.0,
+  "cpus": [
+   16,
+   18,
+   20,
+   26
+  ],
+  "nice": 19,
+  "limitB": 8300000000,
+  "argv": [
+   "/tmp/heg-window21-upstream/bin/python",
+   "-u",
+   "/tmp/heg-assignment.hJyQ9dad/verify.py",
+   "--upstream",
+   "pair",
+   "--instance-file",
+   "/tmp/heg-window21/research/heg-periodic-fields/window21/data/instance30.json",
+   "--state",
+   "jax:/tmp/heg-window21/research/heg-periodic-fields/work/window21/rounds/state.py:build",
+   "--params",
+   "/tmp/heg-window21/research/heg-periodic-fields/window21/data/star.npz",
+   "--seeds",
+   "9122941",
+   "9122942",
+   "--configs",
+   "/tmp/heg-window21/research/heg-periodic-fields/window21/data/starref.npz",
+   "--dir",
+   "/tmp/heg-window21/research/heg-periodic-fields/work/window21/starupstream9122941",
+   "--max-hours",
+   "5",
+   "--chunk-size",
+   "2"
+  ]
+ },
+ "resourceEnd": {
+  "seconds": 10347.721,
+  "peakB": 1876324352,
+  "RSSlimitStop": false,
+  "code": 0,
+  "user": 16280.825484,
+  "system": 1759.107528,
+  "maxChildKiB": 1793520
+ },
+ "hashes": {
+  "summary.json": "7947bdea61914a93ecd32e129f22130a341ce53a3f3f452b1d0836c08994c907",
+  "entry.json": "5bc98ffe26559df923e76080bc6af2721898139bbd72e492235cf9c394c57bc3",
+  "plan.json": "50fcb7761e2b4dd8e929d26c7593251b39e802239ae3f61ee8806a6f434fc665",
+  "first.json": "69c36ee2f369a693dae80fad40d42d3eb0be36d44a4130dde76cf4583ff5d00e",
+  "second.json": "b8b402fe86cc25b16be080204bbe9f3f353514f843da30e78d73d6d665bcf876"
+ }
+}

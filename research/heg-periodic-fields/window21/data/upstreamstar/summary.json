@@ -1,0 +1,24 @@
+{
+  "mode": "local upstream",
+  "passed": true,
+  "problems": [],
+  "energy_per_site": -0.03206269099158659,
+  "sigma_per_site": 1.4002801832080476e-07,
+  "agreement_sigmas": 1.3629739083020393,
+  "warnings": [
+    [
+      "tails"
+    ],
+    [
+      "rhat",
+      "tails"
+    ]
+  ],
+  "unreliable_sigma_seeds": [],
+  "burn_cap_seeds": [],
+  "skipped_kernel_check_seeds": [],
+  "nonfinite_fields_by_sampler": [
+    {},
+    {}
+  ]
+}

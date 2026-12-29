@@ -193,10 +193,10 @@ python3 -B window21/receipt.py star 9122931 9122932
 
 The [research pair](data/pairstar/summary.json) passed at −32062.568 ± .132 µHa/e. Both samplers flagged tails, Hill 2.84 and 2.71. The second log-amplitude R-hat was 1.01213. No unreliable error flag, nonfinite field, capped burn or HEG advisory. The kinetic consistency statistics were 1.60 and 1.78. Each measurement evaluated 65,536 local energies with the packaged JAX state and checked 256 independently. Wall times for sampling including warm-up were 2,523 and 2,241 s. Total time through closing checks and launcher was 5,002 s, with 3.88 CPU core hours and 2.02 GB peak. For the upstream pair, removing three-worker parallelism could raise the first time to about 2.1 hours and the second to about 1.2 hours including 1,237 s of second burn. Allow 5 hours per measurement. Those times are projections.
 
-Before the submission rehearsal, the live index 998336d6c36823d5fca850a39671bd90a0f77fbc upgraded its launcher to 2.7.2 and retained the same upstream pin. Use the CPU-only upstream venv with dependencies pinned by upstream requirements. Refresh only in your dedicated checkout and pass a private export into the job. Use the new launcher in a separate shell, outside the native ulimit. For a score-only replay with no training, use the initialization through bootstrap prepare above and copy the two files star.npz and starref.npz from the archive to window21/data/. Skip this copy if you already generated them.
+Before the submission rehearsal, the live index 998336d6c36823d5fca850a39671bd90a0f77fbc upgraded its launcher to 2.9.1 and retained the same upstream pin. Use the CPU-only upstream venv with dependencies pinned by upstream requirements. Refresh only in your dedicated checkout and pass a private export into the job. Use the new launcher in a separate shell, outside the native ulimit. For a score-only replay with no training, use the initialization through bootstrap prepare above and copy the two files star.npz and starref.npz from the archive to window21/data/. Skip this copy if you already generated them.
 
 ```bash
-unset HEG_REPLAY_REV
+export HEG_REPLAY_REV=0cc96966e85493fce7f28d19c43e365bd15eec0d
 HOURS=5 CHUNK=2 bash window21/verify.sh star upstream 9122941 9122942
 python3 -B window21/receipt.py --upstream star 9122941 9122942
 ```
