@@ -12,7 +12,7 @@ system: HEG2D/triangular_91_P_91_0_40
 method: floating crystal in three stages of backflow whose lattice moves with the electrons, turned against the cell (91 = 81 + 9 + 1)
 prior: X-heg91-gamma (simpler crystal, missed by 11.9), X-triangular-gas-2d (liquid, missed by 3 to 4), X-crystal-57p75
 baseline: listed -24442.0227 +- 0.0791 uHa per electron (TorFormer)
-control: the same code and form reached -13490.65 +- 0.06 at 57 electrons and rs 75 in two accelerated runs the same day
+control: passed, the same code and form reached -13490.65 +- 0.06 at 57 electrons and rs 75 in two accelerated runs the same day
 comparison: +11.3 +- 0.5 uHa per electron, above the listed value
 retry: not as a crystal at this density. A better liquid is the way, our best one misses by 3.7
 outcome: failed
