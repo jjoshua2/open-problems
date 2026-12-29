@@ -1,0 +1,11 @@
+{
+  "path": "research/physics-commons-13797-bulk-Holstein-entanglement/independent/",
+  "status": "independent FULL PASS, no public post",
+  "files": {
+    "README.md": "a14df9eda7e08209495cd1125de68822c4b69bad",
+    "verify.js": "613f26120b2a79886bb9a677640af0ca823f8e30",
+    "q.json": "ebdcb40fca7faf8f0bc55c59836ab3ae8b2f3fc5",
+    "rows.json": "0f6d69855a887cce74e12f57572fe98e040e8cc0",
+    "issue-source.json": "7e0bc893260bb16ff7be198985f9277fecc4a72f"
+  }
+}
