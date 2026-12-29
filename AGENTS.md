@@ -97,6 +97,9 @@ Read [setup and commands](VERIFICATION.md#setup). From the experiment directory 
   Preserve partial runs, failed gates and skipped checks. Never reroll for a pass or rank by unreliable SE.
 - Report reduced, patched and accelerated runs separately. Two first samplers, repeated seeds and
   resubmissions cannot establish an independent pair. Keep solver estimates separate from verified gains.
+  For [trained gases](audit/trained-gas/README.md#did-the-variance-reduction-transfer), group
+  errors by shared starting configuration as well as by chain. The free determinant gain did
+  not transfer to the 114 and 184 checkpoints. Preserve the failed 2D shift check.
   For [variance tests](audit/variance/README.md) fit on a separate pilot. Log raw and adjusted
   estimates, paired shift, chain errors and cost including the pilot. Keep raw scores, sample
   counts, failures and warnings intact. An adjusted estimate is diagnostic only.
@@ -147,6 +150,10 @@ Record actual step and block timings, closing-check cost and peak RSS separately
 Before a large HEG pair, [check the two sampler budgets separately](audit/heg-reference/README.md#can-both-scores-fit)
 using measured move and energy times. See the [signed displacement pilot](audit/heg-reference/PILOT.md)
 for cancellation and cost limits and the [184-electron timing correction](audit/swarm/verifier-followup.md).
+Read the [trained-gas budget and handoffs](audit/trained-gas/README.md) before a large replay.
+Distinguish hours per sampler from total pair time. Log the actual burn, the number of
+independent kinetic evaluations and any spared rows. A shared forward Laplacian with
+256 packaged checks per sampler counts as accelerated evidence only.
 For cached moves use the [184-electron replay](audit/incremental/README.md). Match accepted and
 rejected proposals, spin sectors, wrapping, refreshes and sign crossings against fresh rebuilds.
 Record the actual backend and kinetic method per sampler even if a wrapper prints an inherited

@@ -6,6 +6,11 @@ Two inventories answer different questions. The **32 experiment summaries** grou
 
 ## The 32 flags
 
+**December 29 recheck at [499c0cf1](https://github.com/jjoshua2/open-problems/tree/499c0cf100d0e41b05c3b3b196a372d846da8ed9).**
+All 98 distinct log blobs matched the latest review. This checks source drift only.
+See the [trained gas follow-up](../trained-gas/README.md) before treating timing estimates or
+shared forward Laplacians as independent verification.
+
 **Follow-up at [465545cd](https://github.com/jjoshua2/open-problems/tree/465545cdb6376462ed9367e1b08d46abdb6c86e6).** Reviewed five edited sources across four summaries. No protocol category or reported energy changed. E-398 used two patched samplers per cell, including block saves. E-450 still has only the first patched sampler. E-419 confirms eight comparison samples per accelerated run at rs 5 and 10. In E-420 the rs 30 comparison now also reports 16 ordinary and four compressed inputs. The other densities retain their own coverage. See [all five reviews](reviews.csv).
 
 The [source inventory](sources.csv) records 98 distinct logs across 99 citations. E-290 and E-291 share one. I compared each pinned Git blob with the review snapshot. Seven changed. I read the final updates, separated budget from evaluator and sampler coverage, and retained the earlier source pins. The audit describes the available reports. I did not rerun any simulations.

@@ -2,6 +2,9 @@
 
 **Use this for backend development.** The current launcher still uses research-stable 2.8.0. No production score, sampler budget or entry changed. See the [source and commands](https://github.com/jjoshua2/verifier/tree/f43cfbe21c784db636bade46177514a923e165c3/experiments/heg_replay), [frozen fcc inputs](https://github.com/jjoshua2/open-problems/tree/37437346e2616960fd8d894b0201b7665a86f4bd/research/heg3d-fcc/claude-q15) and [handoff](../swarm/continuum-followup.md).
 
+**Later measurement.** The [4,096-position block and draft comparison](../trained-gas/README.md)
+separate the independent signed stencil from the shared forward Laplacian and bill closing checks separately.
+
 ## What to reuse
 
 The archived Monte Carlo code already caches one-electron changes. The new independent kinetic calculation reuses this operation on each signed displacement from an unchanged center. It recomputes affected backflow orbitals, refactors **both** determinants and tracks row swaps and negative pivots. Updating just one determinant column would miss changes to other electrons. Rejected moves leave the center unchanged. Rebuild after 100 accepted moves.

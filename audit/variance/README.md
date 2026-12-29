@@ -2,6 +2,9 @@
 
 Use the original verifier for every score. The [experiment and reproduction commands](https://github.com/jjoshua2/verifier/tree/aa9747b1af3a441fe7fc2c73a6547f5c18ecfc88/experiments/controls) live outside the scoring code. No sampler, gate, card or sample budget changed.
 
+**Transfer update.** The [trained square and fcc trials](../trained-gas/README.md#did-the-variance-reduction-transfer)
+missed the twofold target on both checkpoints. The small free-gas result below remains a calibration.
+
 ## Decision
 
 Retry the [older negative result](../../log/2026-12-25-X-zero-variance-controls-Devin.md) **only for a new state with a separate, timed pilot**. The simple periodic determinant passed. Neither six-electron trial met the twofold target after charging the pilot. Treat the controls as a way to check sampling and compare small changes. Never use an adjusted estimate to dismiss bad mixing, shrink an entry error bar or promote a record.
