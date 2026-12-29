@@ -1,0 +1,11 @@
+{
+  "path": "research/certified-Kitaev-O50-local-first-line-selection/",
+  "files": {
+    "prelock.json": "6c370a5eb43edd1e7696651c93926c6413255308",
+    "README.md": "557cebf806d7b8560eaaeeb3734c1658000fdc8a",
+    "graph.js": "8878121fceb488dd45ad9d6f1261415407210a75",
+    "rows.json": "1a121d4629371804a3dcc96c7b3a1a7c3d93dcb6"
+  },
+  "priorPeer": "2e82505e44cfe92c73e0d5abb4654d4e670685b2",
+  "scope": "locked dangling/cyclic pass, posthoc bridge dark, every ground state; no TDL"
+}

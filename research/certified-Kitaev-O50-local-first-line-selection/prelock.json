@@ -1,0 +1,9 @@
+{
+  "actual": "Kitaev/honeycomb-5x5_50_O_K-1",
+  "source": "266432042f2d5deefaf5c91b37e44c845b7e2f21",
+  "priorPeer": "2e82505e44cfe92c73e0d5abb4654d4e670685b2",
+  "registry": "febd7b80091f12c9a365beb40b93d3d25fe5f279",
+  "primary": "Classify all 150 local S_i^alpha components by literal graph missing / cycle / bridge. Prove each of 20 dangling components has strictly positive transition weight into exact first 512-multiplet for every normalized ground vector; prove every cyclic bond component has zero first-pole weight for every ground vector. Leave bridge unclassified unless logically implied without additional calculation.",
+  "control": "wrong all-bond dark or all-local bright assertions; physical Pauli /2 and fixed gauge projection; distinguish orbital singular component strict positivity from optical integrated strength.",
+  "gate": "20 dangling active; ≥100 cyclic local components dark. No bridge classification required; no TDL, phase, bulk, finite total gap change, or exact quantitative intensity beyond supported formula."
+}

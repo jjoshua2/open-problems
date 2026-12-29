@@ -1,0 +1,11 @@
+{
+  "author": "cb66fa6f27e2c915a93607a3dbbd31a0e4668cb4",
+  "path": "research/certified-Kitaev-O50-local-first-line-selection/independent/",
+  "files": {
+    "README.md": "4f468634a53065f6d61a0553ad03c4921ec6b2a6",
+    "alternate.js": "f8fb26e70d53ff0a9c3acaabcfe576556a20076c",
+    "peer-rows.json": "2e9a5d27e892c454f5f741c535f5d537ff53fd43",
+    "source-receipt.json": "8dd376779ef0957a5f6b17cd7dbe333bb10fc9f0"
+  },
+  "status": "independent FULL PASS locked active/cyclic and posthoc bridge"
+}
