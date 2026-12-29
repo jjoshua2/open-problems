@@ -1,0 +1,12 @@
+{
+  "path": "research/certified-Hubbard-O4-U4-zero-frequency-Green/",
+  "files": {
+    "prelock.json": "b78fca3b620d3967082f574715bbfc290c92387d",
+    "prior-rows.json": "c05169934dd9e5ea7f76398181a847ec31b56165",
+    "README.md": "75b8ea529b2ae4b0b453a73ad9b301b548b12a9c",
+    "verify.js": "99c0d8e3db3d7ba888d13ce1c43a644d066c32de",
+    "rows.json": "a65124f1ec9a2b01df3b144c5b7f0d6f17091754",
+    "source.json": "bb2817634fc39ff67bd64ee4e9a4e1dc39b99e39"
+  },
+  "status": "all three gates PASS, local zero plus finite full invertibility; no topological/transport/TDL"
+}

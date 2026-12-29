@@ -1649,3 +1649,8 @@ Actual helium first ³S triplet: L0 antisymmetry forces Dirichlet equal-radius t
 ## Equal-action raw quadratic nearly closes printed ED deficit (December 29 UTC)
 
 Actual AP18 one-hole t–J J=.5 held-out calibration: exact archived q, full signed CAR, four equal fresh actions and shared rank2, ordinary quadratic closes 97.74456% of nominal deficit and is within 84.984114 µt of printed ED; Jacobi comparator also material and proximity PASS. Raw advantage 12.427560 µt is below prelocked 50 µt threshold, **matched NONWIN**. Precision evidence for full-H span, not proof of a universal superiority over preconditioning. Explicitly preserve recurrence state and full component matrices so inexpensive subsequent refits can be verified without losing provenance. [Independent FULL PASS](research/certified-tJ-AP18-h1-J05-full-quadratic-Jacobi-heldout/independent/README.md).
+
+
+## Distinguish symmetry-forced local Green zeros from whole-matrix singularity (December 29 UTC)
+
+Actual O4 U4 half-filled, finite charge-gap μ=2: particle-hole exact same-sublattice zeros coexist with a nonsingular intersublattice block (det ≥.1959854115973). Central link strictly .08633647694 or larger against matched free exact0, and end-to-end magnitude suppressed by ≥.778213456997 against free1. All three prelocked gates pass; independent full-CAR rational charged resolvent with q error reproduces every entry. A local zero is not sufficient to infer a zero eigenvalue or topology; finite statement only. [Independent FULL PASS](research/certified-Hubbard-O4-U4-zero-frequency-Green/independent/README.md).

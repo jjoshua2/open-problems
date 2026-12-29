@@ -1,0 +1,10 @@
+{
+  "official": {
+    "sha": "0d713d3b25f9aafa592043e042b0e6a2fa8b64b5",
+    "params": {
+      "Nf": 2,
+      "U": 4
+    }
+  },
+  "peer": "943646e5636b772a9404cee15a19bb65806a81a2"
+}

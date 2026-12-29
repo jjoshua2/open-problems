@@ -1,0 +1,10 @@
+{
+  "actual": "Hubbard/chain_4_O_2_4",
+  "source": "0d713d3b25f9aafa592043e042b0e6a2fa8b64b5",
+  "registryI": "9e629d16c1bc262f2d64bacedff3ce5b1563408d",
+  "registryII": "a26b106733c131d77298fec822482cd85c280d8a",
+  "prior": "ae7c24be13cded94d6300c5d87f05c27d44f2d25",
+  "priorRows": "c05169934dd9e5ea7f76398181a847ec31b56165",
+  "method": "Zero-frequency zero-T physical single-spin resolvent Green G_ij(0), H−μN μ=U/2=2, no poles at zero from audited charged plateau. Exact PH staggered map forces G=(1−η_iη_j)R where R_ij=〈g|c_j†[H3+μ−E4]^-1 c_i|g〉 real symmetric (literal spin-major CAR); compute frozen q rational full N3 real symmetric inverse at E4 upper−1.953145308684; prior charged gap and q norm error bound true values via resolvent identity/operator norm. Compare analytic free off-list same open4 μ=0 G=T^-1. No new q.",
+  "gates": "material correlation-generated central bond |G23|≥.01 vs free exact0, intersublattice determinant magnitude≥.01 ensures full Green nonzero eigenvalues despite exact local/site same-sublattice zeros; compare end-to-end suppression ≥.1 relative abs free1 as secondary. Report all values, strict primary/secondary nonwins if needed. No topological Hamiltonian invariant, transport, real-frequency spectrum, TDL, phase."
+}
