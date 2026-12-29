@@ -1,0 +1,126 @@
+{
+  "sha256": {
+    "state.npz": "53b5386d6b189083ffbf030ed37c4ecc4cfb3cd1b9888929bb3fab9c82a8fdfb",
+    "square.dat": "039394b162d6515b12487bc8bcfcd92bc95d54c2b9f26a741a13e30dc61f34a0",
+    "square.so": "5afb00a86c62a6454afc743d1b49b7a675129e0ec47ad93e824eb53ceb7f3297",
+    "nodes.npz": "36e7ba98245ff53600dd7e52aabb81a3a815e648010bf7998a848f0ab37b607a",
+    "ref-57013.npz": "dc14660ff4e5a9d51298de352593d40097ee2dc56e418f56d7270dd1be63c57e"
+  },
+  "seed": 394201,
+  "results": {
+    "nodes": {
+      "configs": 3,
+      "max_condition": 25430528821.601845,
+      "runs": [
+        {
+          "graph_edges": 2352,
+          "beta": 1.0,
+          "paths": 48,
+          "dense_replays": 2,
+          "max_raw_drift": 1.3676100252268952e-08,
+          "max_final_error": 8.107008397928439e-09
+        },
+        {
+          "graph_edges": 2352,
+          "beta": 0.03,
+          "paths": 48,
+          "dense_replays": 5,
+          "max_raw_drift": 3.3548533906468947e-07,
+          "max_final_error": 8.726516398382955e-09
+        },
+        {
+          "graph_edges": 784,
+          "beta": 1.0,
+          "paths": 48,
+          "dense_replays": 0,
+          "max_raw_drift": 0.0,
+          "max_final_error": 3.4997924558410887e-09
+        },
+        {
+          "graph_edges": 784,
+          "beta": 0.03,
+          "paths": 48,
+          "dense_replays": 4,
+          "max_raw_drift": 2.605537474664743e-08,
+          "max_final_error": 7.863860673751333e-09
+        }
+      ]
+    },
+    "controls": {
+      "configs": 132,
+      "max_condition": 117533638.3671906,
+      "runs": [
+        {
+          "graph_edges": 2352,
+          "beta": 1.0,
+          "paths": 132,
+          "dense_replays": 0,
+          "max_raw_drift": 0.0,
+          "max_final_error": 2.9908164833614137e-10
+        },
+        {
+          "graph_edges": 2352,
+          "beta": 0.03,
+          "paths": 132,
+          "dense_replays": 5,
+          "max_raw_drift": 1.0837663921847707e-07,
+          "max_final_error": 9.896552910504397e-09
+        },
+        {
+          "graph_edges": 784,
+          "beta": 1.0,
+          "paths": 132,
+          "dense_replays": 0,
+          "max_raw_drift": 0.0,
+          "max_final_error": 6.31246166449273e-10
+        },
+        {
+          "graph_edges": 784,
+          "beta": 0.03,
+          "paths": 132,
+          "dense_replays": 4,
+          "max_raw_drift": 3.186352159900707e-08,
+          "max_final_error": 9.608953632778139e-09
+        }
+      ]
+    },
+    "random": {
+      "configs": 64,
+      "max_condition": 42623575.719959095,
+      "runs": [
+        {
+          "graph_edges": 2352,
+          "beta": 1.0,
+          "paths": 64,
+          "dense_replays": 0,
+          "max_raw_drift": 0.0,
+          "max_final_error": 2.6375914785603527e-09
+        },
+        {
+          "graph_edges": 2352,
+          "beta": 0.03,
+          "paths": 64,
+          "dense_replays": 1,
+          "max_raw_drift": 5.538527148019057e-08,
+          "max_final_error": 8.426837894148775e-09
+        },
+        {
+          "graph_edges": 784,
+          "beta": 1.0,
+          "paths": 64,
+          "dense_replays": 1,
+          "max_raw_drift": 1.4582411722585675e-08,
+          "max_final_error": 4.829985300602857e-10
+        },
+        {
+          "graph_edges": 784,
+          "beta": 0.03,
+          "paths": 64,
+          "dense_replays": 9,
+          "max_raw_drift": 2.678379189546831e-07,
+          "max_final_error": 6.0021818626410095e-09
+        }
+      ]
+    }
+  }
+}
