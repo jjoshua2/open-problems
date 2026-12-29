@@ -47,6 +47,19 @@ Two fresh [preassigned seeds](https://github.com/jjoshua2/open-problems/blob/78a
 
 ## Verifier preview
 
-For expensive spin states try [2.7.0rc2](https://github.com/jjoshua2/verifier/tree/4f196182516a0a5ae00fb03dc3b0c3c6aefbf568/experiments/compact_spin) on a fresh research pair. Use its own `run_pair.py --spin-compact --spin-diagnostics` with the normal inputs. The index runtime stays at 2.6.2. The preview keeps every sample. In the second estimator it skips only zero matrix elements paired with an exact copy of the input. Each production block cross-checks energy and the Hermitian control on random positions against the dense expression. The first estimator, both samplers and all burn and production budgets stay unchanged. Early stopping and custom starts remain screen-only.
+For expensive spin states try [2.7.0rc2](https://github.com/jjoshua2/verifier/tree/f20bff4c7ba79c3f990c36d95b7ae9c87e23d296/experiments/compact_spin) on a fresh research pair. Use its own `run_pair.py --spin-compact --spin-diagnostics` with the normal inputs. The index runtime stays at 2.6.2. The preview keeps every sample. In the second estimator it skips only zero matrix elements paired with an exact copy of the input. Each production block cross-checks energy and the Hermitian control on random positions against the dense expression. The first estimator, both samplers and all burn and production budgets stay unchanged. Early stopping and custom starts remain screen-only.
 
 Across two CPU timing passes on five frozen inputs including each seed's energy extremes, the compact calculation processed 40–60% fewer model rows and ran 1.55–2.78× faster. All tested local energies and control values matched the dense results exactly. The largest absolute per-site difference from the native code was below 3.045 × 10⁻¹². These are local-energy timings. A full run still has to pay for burn, proposals, dense checks and compilation. The square-16 CLI parity run kept all warnings and matched the energies, SEs, gates, repeat checks, counts and diagnostics. See PR #3 for the two overlapping test suites and skipped checks.
+
+### Full control pair and C host comparison
+
+The [complete replay and host screens](https://github.com/jjoshua2/verifier/tree/f20bff4c7ba79c3f990c36d95b7ae9c87e23d296/experiments/compact_spin#full-budget-pair-and-matched-c-host-screens) ran on verifier `4f196182516a0a5ae00fb03dc3b0c3c6aefbf568`. The full TFIsing 10 pair at seeds 134 and 135 used 4,096 sweeps and 65,536 samples per side. Both energies, SEs, advisories and the entire combined summary matched the archived fixture. TFIsing 10 had no padding to remove.
+
+With the frozen C implementations, compare identical seeds, 16 chains, 64 actual burn sweeps and 1,024 samples per mode. The order was reversed for the second cell. The counts include sampling and dense checks.
+
+| Cell | Seed | Dense → compact host rows | Dense → compact score time | First block Hill √n |
+|---|---:|---:|---:|---:|
+| Pyrochlore 64 | 3012064 | 404,952 → 298,456 | 14.91 → 12.14 s | 1.46 |
+| Shuriken 96 | 3012096 | 470,488 → 363,992 | 32.21 → 27.42 s | 1.81 |
+
+Both paths gave identical statistics, gates, block histories and final chain diagnostics, including spike and tail warnings. The internal score times exclude process startup and reflect a single short run per mode on a shared CPU. These technical screens do not enter an energy estimate, establish asymptotic tail behavior or predict the speed of a full pair.
