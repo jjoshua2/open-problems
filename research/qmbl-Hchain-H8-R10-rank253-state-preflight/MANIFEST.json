@@ -1,0 +1,15 @@
+{
+  "status": "detached genuine standard-state source and independent arithmetic preflight; actual JAX and verifier testing unrun",
+  "n": 8,
+  "rank": 253,
+  "source": "7ffaede6bbfa1d8156358d31de863141ff68b5db",
+  "proof": "8e5bc6e679084eae8ee682b6e064d997abc23a0c",
+  "peer": "a25d39678d53234cff497734f8feabadd5dcd27b",
+  "state": "f3bd54daed642b3165ce7d46c6c65557c5457098",
+  "prepare": "fab47ffb5828f59e9cdd8bc48519d1d2d04ff060",
+  "reference": "73ceb4806ca5795c62d596d7e99d92c24f420552",
+  "test": "f5fdf06b19770593f99872218d1356221cab0f9a",
+  "note": "253496ba06c61d1b23979554b99c300c454af6b0",
+  "existingPR": 542,
+  "priorMetadata": "10e7451381dd99385cfc3706c56211bcea5c51c9"
+}
