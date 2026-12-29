@@ -16,7 +16,14 @@ UP = "https://github.com/quantum-many-body-leaderboard/open-problems/pull/"
 US = "jjoshua2"
 CHECKS = {   # code in data/entries.csv: words in the table, strongest first
     "exact": "tensor network or exact, no sampling error",
-    "full x2": "two full verifier runs by us, both passed",
+    "upstream pair": "own verifier runs, full first and second samplers reported",
+    "patched pair": "both samplers with the burn-in fix",
+    "patched two seeds": "two full runs with modified verifier, see separate cross-checks",
+    "patched first twice": "first sampler twice with modified verifier",
+    "first twice": "first sampler twice",
+    "two seeds unknown": "two full runs, sampler variants undocumented",
+    "short failed": "failed short run, see later check",
+    "full x2": "two reported full runs, protocol needs review",
     "fast x2": "two accelerated runs with the first sampler",
     "fast x2, second needed": "two accelerated runs with the first sampler, second sampler required by the archived checks",
     "fast x2, failed": "two accelerated runs, failed checks",
@@ -164,8 +171,8 @@ def main():
     out += ["### States of ours that beat a listed value and are not entered", "",
             "Improved states for cells that already have an entry are in the last column above.", "",
             "| System | To beat | Ours | Evidence | Where | Best open rival |", "|---|---:|---:|---|---|---|"]
-    words = {"accelerated": "accelerated evaluation", "warm-up review": "warm-up review",
-             "passed": CHECKS["full x2"], "deterministic": "tensor network or exact", "short run": "one verifier run by us",
+    words = {**CHECKS, "accelerated": "accelerated evaluation", "warm-up review": "warm-up review",
+             "passed": CHECKS["upstream pair"], "deterministic": "tensor network or exact", "short run": "one verifier run by us",
              "sampling": "our own sampling, or full-budget runs with our own fast code"}
     free = 0
     for r in sorted(read("our-results.csv"), key=lambda r: (r["instance_id"].split("/")[0], order(r["instance_id"]))):

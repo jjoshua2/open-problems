@@ -40,18 +40,18 @@ details p{white-space:pre-wrap}
 #more{display:block;margin:20px auto} [hidden]{display:none!important}
 footer{border-top:1px solid var(--edge);margin-top:24px;padding-top:14px}
 @media(max-width:620px){main{padding:16px 4% 32px}nav{margin-top:18px}nav button{font-size:13px;padding:9px 5px;width:50%}
-article{padding:16px}.filters{gap:6px}input{flex-basis:100%}select,button{font-size:14px;padding:10px 8px}.intro{font-size:15px}select{flex:1}}
+article{padding:16px}.filters{gap:6px}input{flex-basis:100%}select,button{font-size:14px;padding:10px 8px}.intro{font-size:15px}select{flex:1;min-width:0;max-width:100%}nav button:last-child{width:100%}}
 </style>
 </head>
 <body><main>
 <header><span>OPEN PROBLEMS &nbsp; / &nbsp; RESEARCH INDEX</span><span id="meta"></span></header>
 <h1>What deserves another run?</h1>
-<p class="intro">Read the evidence for a specific setup, follow the closest comparison and see what would make a retry worthwhile. The proposed reviews preserve the original experiment IDs.</p>
+<p class="intro">Read the evidence for a specific setup, follow the closest comparison and see what would make a retry worthwhile. The reviews preserve the original experiment IDs.</p>
 <nav id="tabs" aria-label="Collection"></nav>
 <div class="filters">
 <input type="search" id="q" aria-label="Find a cell, method or ID" placeholder="Search by cell, method or ID">
 <select id="family" aria-label="Family"></select>
-<select id="kind" aria-label="Action or outcome"></select>
+<select id="kind" aria-label="Action, outcome or protocol"></select>
 <button id="clear">Reset</button>
 </div>
 <div class="line"><span id="count" role="status"></span><span id="hint"></span></div>
@@ -66,29 +66,30 @@ const data = JSON.parse($('data').textContent);
 $('data').remove();
 $('meta').textContent = data.date+'  /  '+data.head.slice(0,7);
 const reviews=data.rows.filter(r=>r.review);
-const first=['F-223','F-172','F-242','E-461','F-173','E-496'];
+const first=['F-223','F-172','F-242','E-461','F-173','E-496','F-205','F-234','F-153','F-227'];
 const rank=r=>first.includes(r.id)?first.indexOf(r.id):first.length;
 reviews.sort((a,b)=>rank(a)-rank(b));
 const groups = [
  ['Reviewed',reviews,'Recommendations for the tested setup'],
  ['Experiments',data.rows,'Includes reviewed rows'],
  ['Unindexed logs',data.logs,'Logs outside the experiment summaries'],
- ['Open claims',data.claims,'Check the current status before claiming']
+ ['Open claims',data.claims,'Check the current status before claiming'],
+ ['Budget audit',data.rows.filter(r=>r.budget_audit),'Grouped summaries · check individual protocols before reuse']
 ];
 const normalize=s=>s.toLowerCase().replaceAll('×','x').replaceAll('j1-j2','j1j2').replace(/(\d)\s*x\s*(?=\d)/g,'$1x').replace(/\br_?s\s*=?\s*(?=\d)/g,'rs');
 const esc=s=>s.replace(/[.*+?^$\x7b\x7d()|[\]\\]/g,'\\$&');
-const corpus=new Map([...data.rows,...data.claims,...data.logs].map(r=>[r,normalize([r.id,r.area,r.system,r.idea,r.result,r.caveats,r.why,r.retry,r.evidence,JSON.stringify(r.review),r.sources.map(s=>s.path).join(' ')].join(' '))]));
+const corpus=new Map([...data.rows,...data.claims,...data.logs].map(r=>[r,normalize([r.id,r.area,r.system,r.idea,r.result,r.caveats,r.why,r.retry,r.evidence,JSON.stringify(r.review),r.budget_audit?.detail,r.sources.map(s=>[s.path,s.report_kind,s.archive].join(' ')).join(' ')].join(' '))]));
 let tab=0,max=12;
 function el(parent,tag,text,cls=''){
  const n=document.createElement(tag); n.textContent=text;n.className=cls;parent.append(n);return n;
 }
 function source(parent,s){
- const link=el(parent,'a',s.path+(s.header?' · header '+s.header:''));
+ const link=el(parent,'a',s.path+(s.header?' · snapshot header '+s.header:'')+(s.report_kind?' · '+s.report_kind:''));
  link.href='https://github.com/jjoshua2/open-problems/blob/'+encodeURIComponent(s.commit)+'/'+s.path.split('/').map(encodeURIComponent).join('/');
  link.target='_blank';link.rel='noopener noreferrer';parent.append(document.createElement('br'));
 }
 function card(r){
- const review=r.review;
+ const review=r.review, budget=r.budget_audit, note=tab===2||tab===3;
  const article=el($('cards'),'article','',review?'review':'');
  const labels=el(article,'div','','labels');
  el(labels,'small',r.id);if(review)el(labels,'span',review.action,'tag '+review.action);
@@ -96,7 +97,13 @@ function card(r){
  el(article,'h2',r.idea||r.id);
  el(article,'p',[r.area,r.system].filter(Boolean).join(' · '),'sub');
  if(review)el(article,'p',review.basis);
- else if(tab<2)el(article,'p',r.result);
+ else if(!note&&!budget)el(article,'p',r.result);
+ if(budget){
+  el(article,'small',r.evidence.replaceAll('-',' '),'tag');
+  el(article,'p',budget.detail);
+  el(article,'p','Comparison · '+r.result,'sub');
+  if(r.sources.some(s=>s.needs_review))el(article,'strong','Source changed or missing since review. Recheck before reuse.');
+ }
  if(r.warning)el(article,'p','Check the measurement history before counting a pair. The source mentions “'+r.warning+'”.','sub');
  if(r.retry)el(article,'p','Next test — '+r.retry,'next');
  for(const ref of review?.related||[]){
@@ -107,20 +114,24 @@ function card(r){
    }
  }
  const detail=el(article,'details','');
- el(detail,'summary',tab<2?'Evidence and sources ('+r.sources.length+')':'Read note and open source');
- if(review||tab>=2)el(detail,'p',r.result);
+ el(detail,'summary',!note?'Evidence and sources ('+r.sources.length+')':'Read note and open source');
+ if(review||note)el(detail,'p',r.result);
  if(r.caveats)el(detail,'p',r.caveats);
  if(r.why)el(detail,'p',r.why);
  if(review?.instances?.length)el(detail,'p',review.instances.join(' · '),'sub');
  if(r.evidence)el(detail,'p','Recorded evidence · '+r.evidence,'sub');
  if(review)el(detail,'p','Review dated '+review.date,'sub');
- detail.ontoggle=()=>{if(detail.open && !detail.querySelector('a'))r.sources.forEach(s=>source(detail,s))};
+ detail.ontoggle=()=>{if(detail.open && !detail.querySelector('a'))r.sources.forEach(s=>{
+   source(detail,s);
+   if(s.followup)source(detail,{path:s.path,commit:s.followup,header:'follow-up '+s.followup.slice(0,8)});
+   if(s.archive)source(detail,{path:'data/'+s.archive+'/entry.json',commit:budget.revision});
+  })};
 }
 function render(){
  const words=normalize($('q').value.trim()).split(/\s+/).filter(Boolean);
  const patterns=words.map(w=>new RegExp((/^\d/.test(w)?'(?<!\\d)':'')+esc(w)+(/\d$/.test(w)?'(?!\\d|\\.\\d)':'')));
  const [name,rows,hint]=groups[tab];
- const found=rows.filter(r=>(!$('family').value||r.area===$('family').value)&&(!$('kind').value||(tab===0?r.review.action:r.outcome)===$('kind').value)&&patterns.every(p=>p.test(corpus.get(r))));
+ const found=rows.filter(r=>(!$('family').value||r.area===$('family').value)&&(!$('kind').value||(tab===0?r.review.action:tab===4?r.evidence:r.outcome)===$('kind').value)&&patterns.every(p=>p.test(corpus.get(r))));
  found.sort((a,b)=>Number(b.id.toLowerCase()===words[0])-Number(a.id.toLowerCase()===words[0]));
  $('count').textContent=found.length+' of '+rows.length+' · '+name;
  $('hint').textContent=hint;$('cards').replaceChildren();
@@ -135,8 +146,8 @@ function select(i,q=''){
  tab=i; max=12;$('q').value=q;
  [...$('tabs').children].forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
  const rows=groups[i][1];
- options('family','All families',rows.map(r=>r.area));$('family').hidden=tab>=2;
- options('kind',i===0?'All actions':'All outcomes',rows.map(r=>i===0?r.review.action:r.outcome));$('kind').hidden=tab===3;
+ options('family','All families',rows.map(r=>r.area));$('family').hidden=tab===2||tab===3;
+ options('kind',i===0?'All actions':i===4?'All protocols':'All outcomes',rows.map(r=>i===0?r.review.action:i===4?r.evidence:r.outcome));$('kind').hidden=tab===3;
  render();
 }
 groups.forEach(([name,rows],i)=>{const b=el($('tabs'),'button',name+' · '+rows.length);b.onclick=()=>select(i,$('q').value)});

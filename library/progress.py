@@ -74,7 +74,8 @@ def ours():
     for r in rows:
         if r["status"] not in ("entered", "not submitted", "started"):
             sys.exit(f"{r['instance_id']}: unknown status {r['status']!r}")
-        if r["evidence"] not in ("", "sampling", "short run", "passed", "deterministic", "accelerated", "warm-up review"):
+        if r["evidence"] not in ("", "sampling", "short run", "passed", "deterministic", "accelerated", "warm-up review",
+                                   "first twice", "patched first twice", "patched two seeds", "patched pair"):
             sys.exit(f"{r['instance_id']}: unknown evidence {r['evidence']!r}")
     return {r["instance_id"]: r for r in rows}
 
@@ -367,8 +368,9 @@ def section(rows, tried, cells, date):
          picture("map", f"One square per open problem. {entered} have an entry from us, {c['progress']} are started."), "",
          f"- **{gas} of the {entered} entries are electron-gas cells.** Molecules, atoms and quantum dots are mostly "
          "outside what the verifier can score today.",
-         "- **\"Passed our verifier runs\"** means two full-budget runs of the official scoring code by us, or a "
-         "tensor-network energy that has no sampling error. Accelerated evaluations, provisional warm-ups and short runs stay separate.",
+         "- **\"Passed our verifier runs\"** counts local full-budget pairs with the unchanged scorer and deterministic results. "
+         "The [protocol audit](audit/budget/README.md) separates repeated samplers, modified code and partial runs. "
+         "The map classifies the quoted estimate, even when a separate cross-check exists.",
          "- **\"Started\"** means an open claim, or a state of ours that isn't entered.", "",
          picture("gains", "How far our energies lie below the listed value, by family, on a logarithmic percent scale"), "",
          "A large gain can mean an old or weak listed value as much as a good state of ours. "

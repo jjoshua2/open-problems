@@ -41,6 +41,12 @@ Look for [resubmissions](audit/followup/resubmissions.csv) before counting a con
 Label two C++ first-sampler cards as **accelerated, first sampler twice**, including when
 those seeds appear under a different PR number. Check the cards even when a log says official.
 
+When summarizing runs, distinguish the estimate quoted in the entry from later
+checks. Record the evaluator and revision, sampler variant, seed, completed samples,
+warnings and scorecard for each run. Reused seeds and resubmissions do not add
+independent measurements. Use the [protocol labels](audit/budget/README.md)
+and check `python3 library/triage.py --audit` for changed reviewed sources.
+
 Label the default result **research only**. A successful local run with the unchanged
 `--upstream` scorer is **own verifier run**. Only QMBL can report an official measurement.
 Record partial runs, fast kernels, warnings and failures separately. A solver's own estimate
