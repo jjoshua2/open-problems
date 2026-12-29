@@ -1,0 +1,60 @@
+{
+  "ledger": "e0936a515889f4d4f5e128f8adfebcfade95d09f",
+  "rows": [
+    "| HEG2D/square_26_P_13_13_0.1 | 1191349434813977/26000000000000 Ha/e | 1191.349434813977 Ha total | Exact normalized 39069 determinant signed five coherent high-shell directions | Strict active U, primary target passes; upper only within reported projected FN-DMC 2σ | [Independent FULL PASS](research/certified-HEG2D-N26-coherent-high-shell-missing-double-directions/independent/README.md) |",
+    "| HEG2D/square_26_P_13_13_0.1 | 1191222353475270/26000000000000 Ha/e | 1191.222353475270 Ha total | Exact frozen 87113-det high-shell signed MP2 two-direction extension |",
+    "| HEG2D/square_26_P_13_13_0.1 | 1191187635880013/26000000000000 Ha/e | 1191.187635880013 Ha total | Exact frozen 131417-det fixed high-shell 129..192 two MP2 direction extension |"
+  ],
+  "source": [
+    {
+      "sha": "c72a2385c8119694bef133e648b9c45ca1e43258",
+      "params": {
+        "N_up": 13,
+        "N_dn": 13,
+        "rs": 0.1,
+        "twist": "Gamma"
+      }
+    },
+    {
+      "sha": "a96639d4cd21c68ee96a2edd4ec7f08a4c542a26",
+      "params": {
+        "N_up": 13,
+        "N_dn": 13,
+        "rs": 0.1,
+        "twist": "Gamma"
+      }
+    }
+  ],
+  "priorRawMatrixParts": [
+    {
+      "k": "matrices",
+      "start": 0,
+      "sha": "4bcfd042e03406c568070da262fdba82caf23fc4"
+    },
+    {
+      "k": "matrices",
+      "start": 35000,
+      "sha": "18eecad2b864c5ab56051fbd57fe79a995f3da74"
+    },
+    {
+      "k": "matrices",
+      "start": 70000,
+      "sha": "adc356e198fa9fd73c3798c771339ebd63c7d584"
+    },
+    {
+      "k": "matrices",
+      "start": 105000,
+      "sha": "b6e9e3a6fe4761475bc796b5fe781532e343d4c0"
+    },
+    {
+      "k": "matrices",
+      "start": 140000,
+      "sha": "301012682dacae7dcb41d4ee7218e092bc0bbe57"
+    }
+  ],
+  "priorRayParts": [
+    "def99bca88dda9754deb0aba4098061a9d1f32cd",
+    "c882e2b0bedb82cbfe555f80ac33856d7fa2482b"
+  ],
+  "currentPeer": "b265f595bfcfcb4898a461c675d133c9e3c4a6f5"
+}

@@ -1,0 +1,39 @@
+{
+  "priorAuthor": "e8d75619ff614c75935bac54f0b85d60057dff55",
+  "priorMatrixParts": [
+    {
+      "k": "matrices",
+      "start": 0,
+      "sha": "4bcfd042e03406c568070da262fdba82caf23fc4"
+    },
+    {
+      "k": "matrices",
+      "start": 35000,
+      "sha": "18eecad2b864c5ab56051fbd57fe79a995f3da74"
+    },
+    {
+      "k": "matrices",
+      "start": 70000,
+      "sha": "adc356e198fa9fd73c3798c771339ebd63c7d584"
+    },
+    {
+      "k": "matrices",
+      "start": 105000,
+      "sha": "b6e9e3a6fe4761475bc796b5fe781532e343d4c0"
+    },
+    {
+      "k": "matrices",
+      "start": 140000,
+      "sha": "301012682dacae7dcb41d4ee7218e092bc0bbe57"
+    }
+  ],
+  "currentAuthor": "b61b47a97afde58b8be3d8df032d3a8ef6a5b7b5",
+  "currentPeer": {
+    "content": "# Independent FULL PASS: actual N26 next high-shell fixed MP2 extension\nAuthor b61b47a97afde58b8be3d8df032d3a8ef6a5b7b5, prelock a5f0980dcfc54b6ecb54a5ae2a2e443dec916455; literal N26=13+13 square periodic Gamma rs=.1 neutral planar Coulomb total Ha. Official source live c72a2385c8119694bef133e648b9c45ca1e43258 and pin a96639d4cd21c68ee96a2edd4ec7f08a4c542a26 independently fetched: same params, live sampled HF not exact comparator. Live ledger994fa568d4333889fd37268aeec4a9b66ca6351a strongest U1191.222353475270. Prior author e8d75619ff614c75935bac54f0b85d60057dff55 independently verified0bafbd4b1230d6dd7965210d02540622f346b2ae, original frozen inputs14aae5ebef6920b872d946316f50e412b6e03f15. Published projected FN-DMC1191.06±.26, ph-AFQMC1191.32±.26. Fresh official upstream PR #300 confirms open/unmerged at a8285cd993387375dda441b79e69b8b578b3fbca, provisional 45.81021±.00037/e (1191.06546±.00962 total), not independently validated MC or accepted bound. Source receipt freezes metadata; no external communication.\n## Prior ray and support, independent remapping\n593 spatial modes norm²≤192; HF occupancy13 lowest modes per species. Independently construct all base groups from original projected, product100, residual100, seven weighted banks and original q. Remap spin-major masks via actual coordinate ID; every 39069 base determinant checked 26 particles, 13 per species, zero momentum, relative excitation rank0/2/3/4, disjoint support and every signed D4×species orbit verified using sorted insertion parity. Recompute base N/K from exact q and all original coefficients. No refit.\nIndependently regenerate previous high shell65..128, all 48248 raw doubles, partition covered, 24 null stabilizer orbits and3 equal-shell zero orbits; 3308 kept/48044 det. For old combined 87113 state use frozen prior MP2 q=(100000000,-683600395587030,-696370797068088), same exact rational weight and original base multiplied q0, previous high-shell multiplied respective q1/q2. All old N/K exactly match prior ray (see rows), no overlaps. Independently recompose prior full N/K/V from inherited previous full qualified 3×3 shell matrices and q; prior energy all integer moments and directed ticks exactly match. This is not new old–old CAR traversal; previously independently validated old–old block retained.\n## New complete high shell and signed contractions\nLiteral all HF doubles with maximum virtual norm² in129..192 (no larger cutoff), independent shell-first ordering and all pair orientations dedup raw 44436. Momentum conservation, same species, Pauli; exact D4 rotations/reflection × species swap relative HF determinant sign by sorted insertion. Partition all raw, 13 null stabilizer orbits and3 exact equal-shell cancellations, 3028 nonzero orbits/44304 dets. All author representative min mask, orbit size, species, ΔK, transfer squares, sign and both fixed integer amplitudes agree exactly. Matched MP2 denominator ΔK vs bare none, both integer inverse roots scale1e18 and amplitudes scale1e12, no per-orbit refits. Total131417 New+old, same old vector and two disjoint opposite/same-spin directions gives rank3 in both arms.\nRelative excitation tags occupied-hole + outside-particle: target rank r has2r tags, source double4; removal distance r+2−intersection. Nonzero H requires removal distance2 (single changes momentum or species unless identical). Exact index uses radix numeric keys of all rank-r subsets, 6 or4 or1 matching tag subsets in source (r2,3,4); HF included separately. Enumerates and dedups all1563229 checks, all1559008 nonzero connections including911242 old and647766 new,1193 exact cancellations,3028 diagonal; per-representative counts match. Independently compute removed and added tags by set differences, literal all four ordered annihilator/creator orientations checked sorted CAR, spin and momentum, nonzero transfer. Sum equals exactly twice direct-minus-exchange grouped shell sign; cancellations covered. Diagonal unordered same-spin negative exchange only. H commutes D4 and swap, relative HF character identical so source orbit-size weighting exact. Full 3276 nonzero integer radical shell entries in both contracted matrices, exact norms/K, weighted Hermiticity and all counts equal author. No new old–old computation required for variational extension.\nPhysical Fourier of planar periodic 1/r is 2π/|q|, neutral background removes zero mode, normalization L=rs√(πN), kinetic2π/(Nrs²) K, transfer 1/(L√m), correction13ξ/L where independently audited Ewald ξ∈[−3.900264921,−3.900264919] peer65130eb4df234ff436ee130f9de4fcf60a24be66. Full continuum smooth finite plane-wave Slater forms; Coulomb singularity locally integrable in two relative dimensions and no finite-basis lower asserted. No exterior tail needed for exact variational expectation. Neither total-spin nor ground-state identity inferred.\n## Exact output and scope\nIndependent60-digit Machin55/24, Newton square root, sign-aware interval with Ewald summed before physical length division; all old/final N/K/V and total/perE ticks exact match. Frozen MP2 q=(1e8,-68142258633086349606912,-69709784202593121075200), bare q=(1e8,-242321036902240911360,-245604465522825199616). Exact old [1191.222353446501,1191.222353475270]; MP2 [1191.187635851244,1191.187635880013] total, per-electron [45.814909071201,45.814909072309], strict actual old lower minus upper gain≥.034717566488, endpoint gain.034717595257. Bare [1191.188309092284,1191.188309121053], strict gain≥.034044325448; matched advantage≥.000673212271 below .001 (NONWIN). Primary .015689347527, 10% prior deficit to provisional center PASS; 22.1281% conservative central deficit closure. Provisional 1σ upper1191.07508, new upper misses by .112555880013 Ha, even new lower exceeds edge; NONWIN. Published projected FN-DMC+1σ upper1191.32 contains prior and new U, not true spectral interval or statistical agreement. No accepted record, actual ground spin/momentum/phase, restricted-span minimum or physical lower. Numerical proposal not optimized/replayed, frozen q exact verification sufficient. No VM/ref.\nReplay node alternate.js with original base projected/product/residual/q/rows and seven weighted files (base manifest exact pins), prior-rays.json and prior-matrices.json concatenated in ascending start without separators from older author e8d756... parts, and current matrix-rays.json, summary.json and all seven support slices (current author manifest). Outputs independent peer-rows.json; all source and frozen receipt exact readback.",
+    "encoding": "utf-8",
+    "sha": "4477ffde90f8c31609cf865dc6c9399cd0b3dc10",
+    "display_url": "https://github.com/jjoshua2/open-problems/blob/research-index/research/certified-HEG2D-N26-next-high-shell-192-extension/independent/README.md",
+    "display_title": "README.md"
+  },
+  "source": "c72a2385c8119694bef133e648b9c45ca1e43258"
+}

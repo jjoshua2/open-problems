@@ -1,0 +1,13 @@
+{
+  "path": "research/HEG2D-N26-shell192-hierarchy-joint-cross-block-storage-blocker/",
+  "files": {
+    "prelock.json": "1f74017cb3083db7e4f0c01b1af20fc837149c0e",
+    "shell192-matrix-rays.json": "f045ea7f5654625ab9dc5919f0506ddcd00e03be",
+    "README.md": "e63ed30d486b3b632d26b5ef2e88f919a0622b68",
+    "verify.js": "cf5ef6ffc7aa90eddb85d3070050624402632d34",
+    "rows.json": "c84ed84daf881403fad72b1736177cd090a030b3",
+    "shell128-matrices.json": "899e2c6ff1538cc54213f07abf5c95cf913c95fe",
+    "source-receipt.json": "99304d95a4579d5b5615e057ea759a60cee11baf"
+  },
+  "status": "author saved-span material NONWIN, joint cross-block missing/unscored"
+}

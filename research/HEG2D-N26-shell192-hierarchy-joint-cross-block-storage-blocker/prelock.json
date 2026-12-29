@@ -1,0 +1,9 @@
+{
+  "actual": "HEG2D/square_26_P_13_13_0.1",
+  "archive": "35a9613152d49993ad3a683e641c383b1b7cb1ac",
+  "oldArchive": "c72c755e491f9f5ec59a256cd324eb6af9d81af9",
+  "currentU": "1191.187635880013",
+  "primary": ".001 Ha total",
+  "matched": "same exact hierarchy/support, no new shell",
+  "method": "inspect retained prior shell128 and shell192 exact compressed matrix blocks, derive whether rank5 joint cross blocks identifiable. No fresh CAR. Independently test finite-span lower U−.001 and tighter U−.000001 (two fixed gates) via directed interval Sylvester on stored 3x3 and exact preserved frozen ray. If missing cross blocks, quantify algebraic missing rank and archived links; no fabricated reoptimization or expensive fresh reassembly. No claim actual ground lower."
+}
