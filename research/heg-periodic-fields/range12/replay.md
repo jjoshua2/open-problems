@@ -52,3 +52,5 @@ run_heg range12/targetcheck.py
 ### Errors found and retained
 
 A local file named fresh.py initially hid the historical parent-model module. Pooling stopped after the 31 jobs. Renaming the new file to confirm12.py restored imports, and pooling used those same jobs. The first log-scale optimizer check included derivatives in the three frozen directions of a one-parameter fit. It stopped before saving parameters. The corrected optimality test checks the feasible subspace. An order summary initially assigned the last observable name to every job key. This could hide flags, so the keys are now checked and all order jobs were recomputed from the unchanged banks. These were analysis failures. The statistical warnings on the underlying trajectories are retained in the reported results.
+
+For the frozen dilation forecasts run `run_heg range12/predict.py` on the archive, or add `--save` after a full regeneration. The follow-up on the 64 G twist-10 start contrast uses `run_heg range12/longstart.py` after removing its three summary cards from a disposable export with the compiled fields. It uses two separate 12-chain jobs and does not alter the primary totals.
