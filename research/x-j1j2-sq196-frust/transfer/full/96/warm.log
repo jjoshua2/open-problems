@@ -1,0 +1,36 @@
+One research score. 'qualified' applies to the requested budget. Save the card with --out and report actual n_samples. Use pair for a full check.
+[score] Heisenberg/shuriken_96_P: second sampler: Metropolis exchange on the J1 and J2 bonds, 16 chains, no tempering; budget 16384 samples; cap 4.0 h; seed 184114709
+[score] burn-in 256/4096 sweeps per chain, 1.1 min
+[score] burn-in 512/4096 sweeps per chain, 2.1 min
+[score] burn-in 768/4096 sweeps per chain, 3.1 min
+[score] burn-in 1024/4096 sweeps per chain, 4.1 min
+[score] burn-in 1280/4096 sweeps per chain, 5.0 min
+[score] burn-in 1536/4096 sweeps per chain, 6.2 min
+[score] burn-in 1792/4096 sweeps per chain, 7.3 min
+[score] burn-in 2048/4096 sweeps per chain, 8.3 min
+[score] burn-in 2304/4096 sweeps per chain, 9.3 min
+[score] burn-in 2560/4096 sweeps per chain, 10.3 min
+[score] burn-in 2816/4096 sweeps per chain, 11.3 min
+[score] burn-in 3072/4096 sweeps per chain, 12.3 min
+[score] burn-in 3328/4096 sweeps per chain, 13.3 min
+[score] burn-in 3584/4096 sweeps per chain, 14.4 min
+[score] burn-in 3840/4096 sweeps per chain, 15.4 min
+[score] burn-in 4096/4096 sweeps per chain, 16.4 min
+[score] local-energy check (block 0): max |dE| 0.00e+00, pass True
+[score] 1024 samples, 17.1 min, E_total -169.090247, sigma_total 0.0373
+[score] 2048 samples, 17.9 min, E_total -169.086100, sigma_total 0.0276
+[score] 3072 samples, 18.6 min, E_total -169.056597, sigma_total 0.0279
+[score] 4096 samples, 19.3 min, E_total -169.013241, sigma_total 0.0229
+[score] 5120 samples, 19.9 min, E_total -168.992791, sigma_total 0.0236
+[score] 6144 samples, 20.6 min, E_total -168.986774, sigma_total 0.0233
+[score] 7168 samples, 21.2 min, E_total -168.987838, sigma_total 0.0235
+[score] 8192 samples, 21.9 min, E_total -168.991034, sigma_total 0.0155
+[score] 9216 samples, 22.6 min, E_total -168.996818, sigma_total 0.0152
+[score] 10240 samples, 23.2 min, E_total -168.995433, sigma_total 0.016
+[score] 11264 samples, 24.0 min, E_total -169.003019, sigma_total 0.0162
+[score] 12288 samples, 24.6 min, E_total -168.996583, sigma_total 0.0162
+[score] 13312 samples, 25.3 min, E_total -169.001658, sigma_total 0.0164
+[score] 14336 samples, 25.9 min, E_total -169.001862, sigma_total 0.0163
+[score] 15360 samples, 26.6 min, E_total -168.998431, sigma_total 0.0161
+[score] 16384 samples, 27.3 min, E_total -169.001108, sigma_total 0.0119
+[score] screen E/site -0.44010705 +- 3.1e-05, status warn, qualified True, 16384 samples, 0.45 h
