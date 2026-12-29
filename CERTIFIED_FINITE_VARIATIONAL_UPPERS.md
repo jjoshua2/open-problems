@@ -2330,3 +2330,12 @@ Actual HEG2D/square_26_P_13_13_0.1, 26 neutral balanced Γ square 2D full contin
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | HEG2D/square_26_P_13_13_0.1 | 1191222353475270/26000000000000 Ha/e | 1191.222353475270 Ha total | Exact frozen 87113-det high-shell signed MP2 two-direction extension |
+
+
+## Actual planar N18 rs=.1 heldout high-shell two-direction MP2 transfer (December 28)
+
+Actual HEG2D/square_18_P_9_9_0.1, neutral balanced Γ periodic full 2D continuum. Strongest previous frozen 20139-det q U722.474310045542 total. Literal N26 principled virtual cutoff doubling64→128; add all 1648 signed missing double orbits (23112 determinants, total43251), two same/opposite spin signed MP2-weighted directions vs exactly same support and rank bare signed weights, frozen old q, no refit. Independently reconstructed both models, old1502 independently certified rows recontracted N/K/V94 (not new rerun CAR of old block), 590479 independent new candidate checks/588260 signed links, all 45-digit ray endpoints match. **MP2 fixed Rayleigh [722.416629108910,722.416629132848] Ha, U/e40.134257174048**; strict old gain≥.057680888756 Ha, 42.95% remaining gap to published projected FN-DMC center722.34±.18 (10% material gate PASS). Matched bare U722.419772396212, strict advantage≥.003143239427 >.001 PASS. Published projected center stronger; both old and new trial U within projected reported1σ, no statistical superiority. Pending #296 reported40.13027±.00035/e, both entrant tail warnings/compiled protocol and no acceptance; still .003987174048/e stronger (~11.39 quoted SE), descriptive closure≈44.56% of prior provisional gap only. No ground energy lower/phase/record. [Independent FULL PASS](research/certified-HEG2D-N18-high-shell-two-direction-heldout/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| HEG2D/square_18_P_9_9_0.1 | 722416629132848/18000000000000 Ha/e | 722.416629132848 Ha total | Exact fixed heldout 43251-det high-shell two spin-split MP2 directions |

@@ -1,0 +1,120 @@
+{
+  "lock": "8eb75fdc0c6a1d5383b443adfe45971afb668c92",
+  "checker": "af5b02573a93ed4fdd4efc73f59c565171d7ef5a",
+  "source": "4b39da53270ce715f261b8d1a44277358f962dd5",
+  "note": "bab2e6ffd4712bab90a81442ed81760ec9984b99",
+  "parts": [
+    {
+      "k": "support",
+      "start": 0,
+      "sha": "811f4e2c43dec94463cc61133c425ee1f214b3cf"
+    },
+    {
+      "k": "support",
+      "start": 35000,
+      "sha": "3cf2c90d004f2e4d94d71d0903d412588424d280"
+    },
+    {
+      "k": "support",
+      "start": 70000,
+      "sha": "69c99b02a769f53e213df5bdc2974b9094c0a7e6"
+    },
+    {
+      "k": "support",
+      "start": 105000,
+      "sha": "8e47c8c5325992f3f401735982689209d9b4c5ae"
+    },
+    {
+      "k": "support",
+      "start": 140000,
+      "sha": "b0dced7128c4625a12ad108b7846942493410f4a"
+    },
+    {
+      "k": "support",
+      "start": 175000,
+      "sha": "c658e3634ac90e02953e08d4a8e943ca7b6ae460"
+    },
+    {
+      "k": "support",
+      "start": 210000,
+      "sha": "5aa882160c626d0ff4d11a739f5b06d7c4b46588"
+    },
+    {
+      "k": "support",
+      "start": 245000,
+      "sha": "a1fd2b83e9e87a0ae5a1d5fc77490bcb9fbca4a2"
+    },
+    {
+      "k": "support",
+      "start": 280000,
+      "sha": "09dcd3eef15e457de07b1778df0aac5337f31b1d"
+    },
+    {
+      "k": "support",
+      "start": 315000,
+      "sha": "63639eab4609e0eec9088afa3afae75b2b7b7b01"
+    },
+    {
+      "k": "support",
+      "start": 350000,
+      "sha": "439da9c5662919a5d30c57f09518b219a54f18b5"
+    },
+    {
+      "k": "support",
+      "start": 385000,
+      "sha": "f502fd8a60b9650c6e0dc0a9c60a50d3fba15e54"
+    },
+    {
+      "k": "support",
+      "start": 420000,
+      "sha": "223f3c6181b132748b2a58a5625c334565000005"
+    },
+    {
+      "k": "support",
+      "start": 455000,
+      "sha": "cb5b6163d530cf29179487f9f2d025b1b0e3a272"
+    },
+    {
+      "k": "support",
+      "start": 490000,
+      "sha": "131e851483df9dca8ba607cb965251e5ea1178fa"
+    },
+    {
+      "k": "support",
+      "start": 525000,
+      "sha": "cc558200da357e2462f0e9d64904dc074cea93e9"
+    },
+    {
+      "k": "matrices",
+      "start": 0,
+      "sha": "c439bc3ef1c6a9e08f7da1a8fe6196f051c0698f"
+    },
+    {
+      "k": "matrices",
+      "start": 35000,
+      "sha": "db3f7f94cf02dfbb4a41afdd71828551ea94f33a"
+    },
+    {
+      "k": "matrices",
+      "start": 70000,
+      "sha": "f1108908dc6c7de164161580a5d42a3a2545089a"
+    },
+    {
+      "k": "matrices",
+      "start": 105000,
+      "sha": "353b104ac69f1a8fa6bc8afb0d35816f0503b166"
+    },
+    {
+      "k": "rays",
+      "start": 0,
+      "sha": "6619f169a1f6c6ab600cfe3db4e22a8cd3ef2c91"
+    },
+    {
+      "k": "rays",
+      "start": 35000,
+      "sha": "ab79beb73ead8c327bf34e20a5c9d21bdc843c33"
+    }
+  ],
+  "prior": "48679a71190ae0a490c49bcc699d9d71eada9dfb",
+  "donor": "e8d75619ff614c75935bac54f0b85d60057dff55"
+}
