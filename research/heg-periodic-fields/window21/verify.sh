@@ -14,7 +14,7 @@ here=$PWD/window21/data
 dir=$PWD/work/window21
 key=$1
 case "$key" in
-    rounds) source=$dir/rounds/state.py ;;
+    rounds|refit*|star*|fine*|together*|deeper) source=$dir/rounds/state.py ;;
     *) source=$PWD/window21/"$key".py ;;
 esac
 cmd=$2
