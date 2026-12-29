@@ -1,0 +1,76 @@
+Lines of the verifier runs by us; warnings of NetKet and the traceback of our own stop ("exit 143") are left out.
+
+[burn-in fix applied to MCState.sample]
+[score] Hubbard/square_256_P_120_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 8.0 h; seed 1
+[score] burn-in 256/256 sweeps per chain, 19.1 min
+[score] local-energy check (block 0): max |dE| 6.79e-12, pass True
+[score] 8192 samples, 51.4 min, E_total -164.176337, sigma_total 0.0256
+[score] 16384 samples, 82.5 min, E_total -164.168944, sigma_total 0.0182
+[score] 24576 samples, 113.2 min, E_total -164.172227, sigma_total 0.0176
+[score] 32768 samples, 143.9 min, E_total -164.175059, sigma_total 0.013
+exit 143
+[burn-in fix applied to MCState.sample]
+[score] Hubbard/square_256_P_120_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 8.0 h; seed 1
+[continued at block 19, 166.6 min so far]
+[score] 40960 samples, 172.0 min, E_total -164.172295, sigma_total 0.0127
+[score] 49152 samples, 195.6 min, E_total -164.177878, sigma_total 0.0127
+[score] 57344 samples, 220.7 min, E_total -164.181732, sigma_total 0.0124
+[score] 65536 samples, 245.3 min, E_total -164.185987, sigma_total 0.00974
+[score] 73728 samples, 269.2 min, E_total -164.186062, sigma_total 0.00943
+[score] 81920 samples, 298.6 min, E_total -164.185134, sigma_total 0.00909
+[score] 90112 samples, 326.0 min, E_total -164.185299, sigma_total 0.00908
+[score] 98304 samples, 343.8 min, E_total -164.184640, sigma_total 0.00905
+[score] 106496 samples, 362.1 min, E_total -164.186391, sigma_total 0.00905
+[score] 114688 samples, 376.3 min, E_total -164.187470, sigma_total 0.00903
+[score] 122880 samples, 385.6 min, E_total -164.185684, sigma_total 0.00895
+[score] 131072 samples, 395.6 min, E_total -164.183299, sigma_total 0.00652
+[score] E/site -0.64134101 +- 2.5e-05, status pass, qualified True, 131072 samples, 6.59 h
+exit 0
+
+[burn-in fix applied to MCState.sample]
+[score] Hubbard/square_256_P_120_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 8.0 h; seed 2
+[score] burn-in 256/256 sweeps per chain, 9.8 min
+[score] local-energy check (block 0): max |dE| 6.22e-12, pass True
+[score] 8192 samples, 21.0 min, E_total -164.172936, sigma_total 0.0248
+[score] 16384 samples, 31.2 min, E_total -164.186430, sigma_total 0.017
+[score] 24576 samples, 40.1 min, E_total -164.185473, sigma_total 0.0169
+[score] 32768 samples, 50.0 min, E_total -164.180193, sigma_total 0.0132
+[score] 40960 samples, 58.8 min, E_total -164.182325, sigma_total 0.0131
+[score] 49152 samples, 69.4 min, E_total -164.184209, sigma_total 0.0131
+[score] 57344 samples, 79.5 min, E_total -164.184080, sigma_total 0.013
+[score] 65536 samples, 89.8 min, E_total -164.179817, sigma_total 0.00925
+[score] 73728 samples, 98.9 min, E_total -164.178975, sigma_total 0.00932
+[score] 81920 samples, 107.2 min, E_total -164.177877, sigma_total 0.00924
+[score] 90112 samples, 115.4 min, E_total -164.178624, sigma_total 0.00913
+[score] 98304 samples, 123.9 min, E_total -164.180301, sigma_total 0.00917
+[score] 106496 samples, 132.2 min, E_total -164.179767, sigma_total 0.00908
+[score] 114688 samples, 140.9 min, E_total -164.180194, sigma_total 0.00932
+[score] 122880 samples, 149.7 min, E_total -164.178989, sigma_total 0.00955
+[score] 131072 samples, 158.3 min, E_total -164.180362, sigma_total 0.0067
+[score] E/site -0.64132954 +- 2.6e-05, status warn, qualified True, 131072 samples, 2.64 h
+exit 0
+
+op_verify.py combine
+{"energy_per_site": -0.6413354287577714, "sigma_per_site": 1.8246988255358797e-05, "verified": true, "claim_ready": true, "new_record": null}
+
+op_verify.py logpsi-check, C++
+state backend: C++
+{
+ "n": 48,
+ "max_abs_dlog_abs": 7.105427357601002e-14,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "python",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+
+op_verify.py logpsi-check, JAX on a CPU
+state backend: JAX
+{
+ "n": 48,
+ "max_abs_dlog_abs": 1.9895196601282805e-13,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "python",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
