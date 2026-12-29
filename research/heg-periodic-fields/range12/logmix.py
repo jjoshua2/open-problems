@@ -56,7 +56,8 @@ def fit_axis(trials,k):
         c=np.pad(opt.x,(4-k,0))
         val,g=objective(trials,c)
         # Maximum possible first-order decrease in the entire feasible set.
-        gap=g@c+2*abs(g).max()
+        # The scalar problem permits variation of the last component only.
+        gap=g@c+2*abs(g[-k:]).max()
         assert gap<2.e-5,(c,val,g,gap)
         rows.append(dict(c=c,gain=-val,gap=gap,iterations=opt.nit))
     eq(rows[0]['gain'],rows[1]['gain'],1.e-8)
