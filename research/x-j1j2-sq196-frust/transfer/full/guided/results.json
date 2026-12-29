@@ -1,0 +1,99 @@
+[
+  {
+    "sites": 64,
+    "observations": [
+      {
+        "sampler": "first",
+        "burn_s": 658.6221435280022,
+        "total_s": 1702.8105315089997,
+        "physical_change": 0.7460241317749023,
+        "replays": 2957,
+        "max_checked_error": 9.998743166761415e-09,
+        "advisories": [
+          "pct1_below_3",
+          "spikes",
+          "sqrt_below_3"
+        ]
+      },
+      {
+        "sampler": "second",
+        "burn_s": 112.53079797900136,
+        "total_s": 196.6892424100006,
+        "physical_change": 0.7392120361328125,
+        "replays": 0,
+        "max_checked_error": 4.263299047124747e-09,
+        "advisories": [
+          "pct1_below_3",
+          "spikes",
+          "sqrt_below_3"
+        ]
+      }
+    ],
+    "energy": -0.4978276943502114,
+    "sigma": 2.1595498588831103e-05,
+    "agreement": 1.6168086195010078,
+    "warnings": [
+      [
+        "rhat",
+        "tails"
+      ],
+      [
+        "rhat",
+        "tails"
+      ]
+    ],
+    "vs_submitted": 0.6109092622367741,
+    "vs_ordinary_screen": 1.4069679955147736,
+    "vs_previous": -30.472659776498105,
+    "proposal_reduction": 28.444444444444443
+  },
+  {
+    "sites": 96,
+    "observations": [
+      {
+        "sampler": "first",
+        "burn_s": 1383.8476830709988,
+        "total_s": 3251.9563046699986,
+        "physical_change": 0.6993312835693359,
+        "replays": 41457,
+        "max_checked_error": 9.999581607189612e-09,
+        "advisories": [
+          "pct1_below_2",
+          "pct1_below_3",
+          "spikes",
+          "sqrt_below_2",
+          "sqrt_below_3"
+        ]
+      },
+      {
+        "sampler": "second",
+        "burn_s": 289.5482386140029,
+        "total_s": 503.56243426999936,
+        "physical_change": 0.694267749786377,
+        "replays": 3,
+        "max_checked_error": 9.508582365924667e-09,
+        "advisories": [
+          "pct1_below_3",
+          "spikes",
+          "sqrt_below_3"
+        ]
+      }
+    ],
+    "energy": -0.44007762896036223,
+    "sigma": 1.1509823187099028e-05,
+    "agreement": 0.671000171820185,
+    "warnings": [
+      [
+        "tails"
+      ],
+      [
+        "rhat",
+        "tails"
+      ]
+    ],
+    "vs_submitted": 1.0443742353022134,
+    "vs_ordinary_screen": 0.8911911602505915,
+    "vs_previous": -4.819674818109529,
+    "proposal_reduction": 40.421052631578945
+  }
+]
