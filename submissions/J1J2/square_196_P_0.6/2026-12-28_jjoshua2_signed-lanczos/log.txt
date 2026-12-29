@@ -1,0 +1,265 @@
+JAX entry check, local QMBL v1.14.3 (83528b6fd8fe40032b6ff8f5d33c30b8a3db42be)
+QMBL instance revision 37afc16722283f26a6d3697e79c9f3c3545e8f96
+Run from research/x-j1j2-sq196-frust/transfer at f6b0b5d874c2d1c7f3eb075d57172647de68944b with the matching upstream environment.
+python "$INDEX/verify.py" --upstream logpsi-check --instance-file "$QMBL/data/J1J2/square_196_P_0.6.json" --state jax:entry/state.py:build --params entry/state.npz --configs entry/ref-57013.npz
+{
+ "n": 132,
+ "max_abs_dlog_abs": 4.8860130164030124e-08,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+
+
+Native estimator output and diagnostics, untrimmed draws
+{
+  "runs": [
+    {
+      "info": {
+        "state": "inputs/196-two_0.6_bc11.npz",
+        "out": "out/valid-395041.npz",
+        "seed": 395041,
+        "mix": 0.05,
+        "chains": 64,
+        "steps": 1024,
+        "burn": 128,
+        "thin": 2,
+        "scale": 0.8,
+        "quadratic": 0.64,
+        "reference": false,
+        "trap": null,
+        "sha256": "bbd4348f96d2108b06b42c7f7692820d3bde21db2c5fb0ccd0696ee186b2d81c",
+        "cpu": 3365.566762125,
+        "wall": 784.6120518170001,
+        "host": 4.302569373
+      },
+      "model": "J1J2/square_196_P_0.6",
+      "n": 196,
+      "all": {
+        "mean": -0.47706203990245943,
+        "variance_per_site": 0.002575560687375772,
+        "chain": 1.9504604412139453e-05,
+        "sigma": 1.9504604412139453e-05,
+        "block": 1.5859456072108846e-05,
+        "iat": 1.5763764840157e-05,
+        "hill": [
+          2.6004360687963657,
+          2.459275759065394
+        ]
+      },
+      "stored": {
+        "mean": -0.4770650070844622,
+        "variance_per_site": 0.0024626428886910896,
+        "chain": 2.4506548301217745e-05,
+        "sigma": 2.4506548301217745e-05,
+        "block": 2.1388566271933894e-05,
+        "iat": 2.1635341794343247e-05,
+        "hill": [
+          2.744683806236297,
+          2.4825955114422036
+        ]
+      },
+      "random": {
+        "mean": -0.47705907272045667,
+        "variance_per_site": 0.002688475034826192,
+        "chain": 3.074285766284562e-05,
+        "sigma": 3.074285766284562e-05,
+        "block": 2.3209930540112434e-05,
+        "iat": 2.2901180834131445e-05,
+        "hill": [
+          2.560411315051642,
+          2.4858719077402562
+        ]
+      },
+      "start_z": -0.15094279661605967,
+      "halves_z": -0.5365833539502318,
+      "rhat": 1.000820893882362,
+      "longest": 1,
+      "min_moves": 0.09670958227040816,
+      "mean_moves": 0.0984462426633251,
+      "stop": null,
+      "extrema": [
+        -0.589866657030761,
+        -0.36166620935495647
+      ],
+      "max_variance_share": 0.015462673574290303,
+      "shifts": 62817,
+      "max_R": 593063857.8856078,
+      "z_listed": 14.46017035258906
+    },
+    {
+      "info": {
+        "state": "inputs/196-two_0.6_bc11.npz",
+        "out": "out/valid-681037.npz",
+        "seed": 681037,
+        "mix": 0.05,
+        "chains": 64,
+        "steps": 1024,
+        "burn": 128,
+        "thin": 2,
+        "scale": 0.8,
+        "quadratic": 0.64,
+        "reference": false,
+        "trap": null,
+        "sha256": "bbd4348f96d2108b06b42c7f7692820d3bde21db2c5fb0ccd0696ee186b2d81c",
+        "cpu": 3278.568421438,
+        "wall": 427.7834052549997,
+        "host": 4.320170522
+      },
+      "model": "J1J2/square_196_P_0.6",
+      "n": 196,
+      "all": {
+        "mean": -0.47700351933866747,
+        "variance_per_site": 0.00278916140900904,
+        "chain": 1.4334156794108874e-05,
+        "sigma": 1.6710916402124507e-05,
+        "block": 1.6474217558692028e-05,
+        "iat": 1.6710916402124507e-05,
+        "hill": [
+          2.3219283805062325,
+          2.3438276757285936
+        ]
+      },
+      "stored": {
+        "mean": -0.47700881617687196,
+        "variance_per_site": 0.0026829408157423708,
+        "chain": 2.2383174649825156e-05,
+        "sigma": 2.407400047591495e-05,
+        "block": 2.3494261104048046e-05,
+        "iat": 2.407400047591495e-05,
+        "hill": [
+          2.258946642868557,
+          2.256791753603827
+        ]
+      },
+      "random": {
+        "mean": -0.476998222500463,
+        "variance_per_site": 0.0028953710041296826,
+        "chain": 1.8229415882816237e-05,
+        "sigma": 2.3186127588495014e-05,
+        "block": 2.3060934991649377e-05,
+        "iat": 2.3186127588495014e-05,
+        "hill": [
+          2.3115707544603525,
+          2.4402371232801676
+        ]
+      },
+      "start_z": -0.36697906740484326,
+      "halves_z": 0.4668722079771167,
+      "rhat": 1.00045295341436,
+      "longest": 2,
+      "min_moves": 0.09689891581632654,
+      "mean_moves": 0.09835418389768016,
+      "stop": null,
+      "extrema": [
+        -0.5463600839889696,
+        -0.27785812943685934
+      ],
+      "max_variance_share": 0.04252487125814822,
+      "shifts": 63816,
+      "max_R": 676252308.0257908,
+      "z_listed": 13.375648186416402
+    }
+  ],
+  "all": {
+    "mean": -0.47703277962056345,
+    "variance_per_site": 0.002682528856355346,
+    "chain": 1.2331363218573443e-05,
+    "sigma": 1.2331363218573443e-05,
+    "block": 1.1436255955474892e-05,
+    "iat": 1.1489051833709047e-05,
+    "hill": [
+      2.5125001153250777,
+      2.4069800263242374
+    ]
+  },
+  "seed_z": -2.417673362758,
+  "listed": -0.47678000000000004,
+  "listed_sigma": 0.0,
+  "prior": -0.4770064,
+  "prior_sigma": 2.292e-05,
+  "prior_z": 1.0135600879917306,
+  "issues": [],
+  "clean": true,
+  "record": false,
+  "min_group_hill": 2.256791753603827
+}
+
+Independent local-energy cross-check, valid-395041.json
+{
+  "instance": "J1J2/square_196_P_0.6",
+  "logs": 267,
+  "max_log_error": 1.2565237739181612e-10,
+  "energies": 12,
+  "max_energy_error": 3.0444535843916654e-12,
+  "ids": [
+    0,
+    8192,
+    16384,
+    24576,
+    28615,
+    32768,
+    35071,
+    37555,
+    40960,
+    49152,
+    57344,
+    64696
+  ],
+  "errors": [
+    1.68199570248422e-14,
+    3.624881545854774e-14,
+    4.9627001812246285e-14,
+    9.770104838596156e-15,
+    2.997047100104974e-13,
+    1.576524507092059e-14,
+    3.0444535843916654e-12,
+    1.0774720718464374e-13,
+    3.775089330586435e-15,
+    3.4583486698740526e-14,
+    3.104183630124449e-13,
+    7.344128061479616e-14
+  ],
+  "passed": true
+}
+
+
+Independent local-energy cross-check, valid-681037.json
+{
+  "instance": "J1J2/square_196_P_0.6",
+  "logs": 267,
+  "max_log_error": 4.661160346586257e-11,
+  "energies": 12,
+  "max_energy_error": 1.416311515654134e-12,
+  "ids": [
+    0,
+    8192,
+    13993,
+    16384,
+    24576,
+    32768,
+    39690,
+    40960,
+    42121,
+    49152,
+    57344,
+    65128
+  ],
+  "errors": [
+    1.798569080983431e-14,
+    3.852477472250273e-14,
+    4.676814526381145e-13,
+    3.563818855181471e-14,
+    1.859629052137089e-14,
+    2.5535184425091722e-14,
+    1.3605785370348586e-13,
+    3.169690286867957e-14,
+    4.329314902229116e-13,
+    2.2759624103063258e-14,
+    3.824722629349495e-14,
+    1.416311515654134e-12
+  ],
+  "passed": true
+}
+
