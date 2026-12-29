@@ -1,0 +1,49 @@
+{
+  "seeds": [
+    181215303,
+    181215304
+  ],
+  "instance_id": "Heisenberg/shuriken_96_P",
+  "inputs": [
+    "--state",
+    "c:host.so",
+    "--params",
+    "state.dat",
+    "--chunk-size",
+    "4096",
+    "--host-chunk",
+    "8192"
+  ],
+  "provenance": {
+    "instance_sha256": "149500bc91e724da38fe455deebbdc3a49230855135572e54fe9d107680ae40a",
+    "verifier_sha256": "e6680c16050e097738f1121f4908113bd103770598fee4cccc7a11643a25a8f2",
+    "verifier_commit": "26ecd95d430f5f2b24f21cb1c4c84410a74cd510",
+    "dependencies": {
+      "python": "3.12.16",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "netket": "3.23.0",
+      "jax": "0.8.3",
+      "jaxlib": "0.8.3",
+      "flax": "0.12.6",
+      "h5py": "3.16.0"
+    },
+    "spin_guide_sha256": "e780a489a151b2eebbf0c60ef2fe619ad6ad015b5ad5cd6e95e593e6fd42a582",
+    "spin_compact": true,
+    "framework": "c",
+    "entry_point": null,
+    "state_file_sha256": "95d4f268a9b5ed54e10318759488f6b3f7ce9c1621c878f22fd89306f83024b5",
+    "checkpoint_sha256": "d2e159b33e9873a62d353b71461e9c1b6f3df5d5a31dc433cb92890ea14d3007",
+    "kernel_sha256": null,
+    "refresh": false,
+    "spin_burn": null,
+    "spin_chains": null
+  },
+  "instance_file": "/workspace/scratch/884ce9528569/runner4/instances/Heisenberg/shuriken_96_P.json",
+  "reference_file": "configs.npz",
+  "reference_sha256": "a47359bac3d9403891a1994145d2fe3a6a8f16bb729392e9eafbc4f82c619247",
+  "mode": "research",
+  "max_hours": 4.0,
+  "spin_guide": "../sp/96.npz",
+  "spin_diagnostics": true
+}

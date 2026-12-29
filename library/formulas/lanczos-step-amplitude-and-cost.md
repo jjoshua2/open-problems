@@ -28,3 +28,9 @@ $$
 **In the code:** branch `o39-lanczos-agp-hubbard-muse` at `efb69c613f995d2f6f4864e8a3852361609941ac`, `research/o39-lanczos-agp/agp_lanczos.py` (exact clusters) and `cost.py` (cost scaling).
 
 **Other problems** (our inference, not tested): same identity on t-J (split version already works there) and J1-J2; in the continuum $H\Psi_0$ diverges at contacts/nodes, so a bounded step is needed instead.
+
+## Retaining an update in the projected space
+
+With the parent, current residual and previous vector in a whitened basis, project out the current state and residual from the old vector, drop a dependent direction and solve the resulting small Ritz problem. Keep the reset control on the same draws. Normalize before interpolating signed amplitudes. Compare with a global polynomial refit to separate the benefit of new basis functions from that of the solver.
+
+[Two frustrated magnets and two Hubbard cells](../../research/retained-direction-large/README.md) show why this matters. On pyrochlore 64, retention added 44 ± 3 millionths/site at step two and 3.0 ± 0.3 at step six in paired half-step sampling. A global quadratic refit alone recovered 221 ± 8 of the 277 ± 9 millionths/site gain. Estimated total energy variance increased from 0.201 to 0.258 while energy improved. The production pair passed with the first error bar flagged. Preserve that warning. Both shuriken attempts timed out. Neither Hubbard state showed a decisive advantage from retention itself.

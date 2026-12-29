@@ -1,0 +1,18 @@
+{
+  "mode": "research",
+  "passed": false,
+  "failed_stage": "first",
+  "returncode": 3,
+  "problems": [
+    "incomplete or unqualified score",
+    "first: unqualified score",
+    "first: full budget not established"
+  ],
+  "log": "first.log",
+  "second_skipped": true,
+  "score": "first.json",
+  "failed_checks": [],
+  "stop": "time_cap",
+  "n_samples": 36864,
+  "last_progress": "36864 65536 14477.0"
+}

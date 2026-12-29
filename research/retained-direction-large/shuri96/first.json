@@ -1,0 +1,283 @@
+{
+ "instance_id": "Heisenberg/shuriken_96_P",
+ "state": "state.dat",
+ "sampler": "PT exchange on the J1 and J2 graph (distance <= 2), 256 chains x 16 replicas (determinant-guided burn, ordinary production)",
+ "energy_total": -168.99782656637436,
+ "sigma_total": 0.009052474763415502,
+ "energy_per_site": -0.44009850668326655,
+ "sigma_per_site": 2.357415302972787e-05,
+ "variance_total": 2.6891314219202824,
+ "v_score": 0.009039013224559881,
+ "einf": 0.0,
+ "dof": 96,
+ "status": "warn",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 256"
+  },
+  {
+   "name": "rhat",
+   "status": "pass",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0075"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 35026, tail 33562, IAT 0.99"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.07"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z -1.54, halves z -0.56, MSER cut 0.0% (z +0.00)"
+  },
+  {
+   "name": "tails",
+   "status": "warn",
+   "detail": "Hill tail index 1.99 (sqrt-n 1.99, 0.1% nan), possible heavy tails, sigma unreliable"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 0.9931, chain min 0.9931, last/first 1.03, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "pass",
+   "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+  }
+ ],
+ "values": {
+  "e_rhat": 1.0013696473000082,
+  "e_rhat_bulk": 1.000912355300288,
+  "e_rhat_folded": 1.0013696473000082,
+  "logabs_rhat": 1.007545415748769,
+  "logabs_rhat_bulk": 1.007545415748769,
+  "logabs_rhat_folded": 1.0008425082094483,
+  "ess_bulk": 35026.3973827645,
+  "ess_tail": 33562.122684040674,
+  "ess_raw": 37412.11151950455,
+  "iat": 0.9853493562046398,
+  "tau_netket": -0.007325321897680093,
+  "sigma": 0.009052474763415502,
+  "sigma_iat": 0.008478126720334943,
+  "sigma_blocking": 0.009052474763415502,
+  "sigma_chain_means": 0.008591793790982911,
+  "sigma_ratio_max_min": 1.0677446872435834,
+  "blocking_out_of_levels": false,
+  "geweke_z": -1.5401054987289928,
+  "halves_z": -0.5644880159513395,
+  "mser_cut_fraction": 0.0,
+  "mser_cut_steps": 0,
+  "mser_cut_z": 0.0,
+  "largest_draw_chain": 6,
+  "largest_draw_step": 33,
+  "largest_draw_total": -107.78777953834438,
+  "largest_draw_variance_share": 0.037795728680673116,
+  "alpha": 1.9911552506921022,
+  "alpha_sqrt_n": 1.9911552506921022,
+  "alpha_0p1pct": null,
+  "trim_1e-4_shift_iid_sigma": 0.713895934168593,
+  "acceptance_mean": 0.9930555555555556,
+  "acceptance_chain_min": 0.9930555555555556,
+  "acceptance_last_over_first": 1.032258064516129,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.0,
+  "high_chain_delta_logabs": 0.0,
+  "mode_weight": 0.0,
+  "logabs_chain_median_spread": 1.5670377887679265
+ },
+ "n_chains": 256,
+ "n_steps": 144,
+ "n_samples": 36864,
+ "imag_max": 7.30130169322687e-14,
+ "wall_s": 15202.480952269,
+ "device": "TFRT_CPU_0",
+ "netket": "3.23.0",
+ "jax": "0.8.3",
+ "host": "135fc72b828f",
+ "seed": 181215303,
+ "n_burn": 4112,
+ "record": {
+  "energy_total": -168.2918,
+  "sigma_total": 0.0048,
+  "energy_per_site": -0.4382598958333333,
+  "method": "VMC",
+  "bound_type": "variational",
+  "reference": "[paper](https://doi.org/10.1126/science.adg9774) (Wu et al., Science 386, 296 (2024), arXiv:2302.04919: VarBench dataset, number uploaded by Nikita Astrakhantsev on 2021-09-15, commit 9d01a77; method: Astrakhantsev et al., Phys. Rev. B 104, L220408 (2021), arXiv:2110.08198, which shows this energy only as a plotted point (Fig. 4))"
+ },
+ "margin_per_site": 0.0018386108499332348,
+ "z_vs_record": 68.90530523503841,
+ "beats_qmbl_bar": true,
+ "beats_project_bar": true,
+ "state_hash": "57e71001e4cb9ba9",
+ "stop": "time_cap",
+ "kernel_checks": [
+  {
+   "n": 32,
+   "max_abs_diff": 5.684341886080802e-14,
+   "max_rel": 3.378948717666164e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 0"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 5.684341886080802e-14,
+   "max_rel": 3.364270584777858e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 1"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 2.842170943040401e-14,
+   "max_rel": 1.6876772203250786e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 2"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 2.842170943040401e-14,
+   "max_rel": 1.667802988387111e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 3"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 2.842170943040401e-14,
+   "max_rel": 1.6830767897416184e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 4"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 2.842170943040401e-14,
+   "max_rel": 1.7130695634717805e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 5"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 5.684341886080802e-14,
+   "max_rel": 3.3540936634843093e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 6"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 5.684341886080802e-14,
+   "max_rel": 3.3536451183823155e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 7"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 5.684341886080802e-14,
+   "max_rel": 3.3766046796830344e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 8"
+  }
+ ],
+ "repeat_check": {
+  "n": 288,
+  "max_diff": 0.0,
+  "tol": 1e-08,
+  "pass": true
+ },
+ "local_energy": "netket generic, cross-checked",
+ "guided_burn": {
+  "sweeps": 4096,
+  "physical_accepted": 725895,
+  "physical_changed": 725895,
+  "inner_attempts": 1610612736,
+  "inner_accepted": 1000014038,
+  "direct_attempts": 16777216,
+  "direct_accepted": 10631845,
+  "outer_accepted": 10748257,
+  "swaps": 8388608,
+  "swapped": 2429628,
+  "replays": 41674,
+  "max_drift": 0.01038965988959717,
+  "max_final_error": 9.999631345181115e-09,
+  "reference_paths": 4096,
+  "repeat_max": 0.0,
+  "replicas": 16,
+  "sites": 96,
+  "ordinary_extra": 16,
+  "guide_sha256": "e780a489a151b2eebbf0c60ef2fe619ad6ad015b5ad5cd6e95e593e6fd42a582",
+  "min_physical_changes": 2670,
+  "min_moves": 3370
+ },
+ "variant": "first",
+ "budget_samples": 65536,
+ "sigma_target_per_site": null,
+ "qualified": false,
+ "__METRIC__": -0.44009850668326655,
+ "scorer": "qrec_verify.score v1.12",
+ "spin_screen": false,
+ "aborted": false,
+ "abort_report": "/workspace/scratch/884ce9528569/checks/shuri96/first.diagnostics.json",
+ "spin_advisories": [
+  "pct1_below_2",
+  "pct1_below_3",
+  "spikes",
+  "sqrt_below_2",
+  "sqrt_below_3",
+  "sqrt_split_below_2"
+ ],
+ "verifier": "research-stable 2.7.1 (based on QMBL v1.14.3)",
+ "research": {
+  "instance_sha256": "149500bc91e724da38fe455deebbdc3a49230855135572e54fe9d107680ae40a",
+  "verifier_sha256": "e6680c16050e097738f1121f4908113bd103770598fee4cccc7a11643a25a8f2",
+  "verifier_commit": "26ecd95d430f5f2b24f21cb1c4c84410a74cd510",
+  "dependencies": {
+   "python": "3.12.16",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "netket": "3.23.0",
+   "jax": "0.8.3",
+   "jaxlib": "0.8.3",
+   "flax": "0.12.6",
+   "h5py": "3.16.0"
+  },
+  "spin_guide_sha256": "e780a489a151b2eebbf0c60ef2fe619ad6ad015b5ad5cd6e95e593e6fd42a582",
+  "spin_compact": true,
+  "framework": "c",
+  "entry_point": null,
+  "state_file_sha256": "95d4f268a9b5ed54e10318759488f6b3f7ce9c1621c878f22fd89306f83024b5",
+  "checkpoint_sha256": "d2e159b33e9873a62d353b71461e9c1b6f3df5d5a31dc433cb92890ea14d3007",
+  "kernel_sha256": null,
+  "refresh": false,
+  "spin_burn": null,
+  "spin_chains": null
+ },
+ "full_budget": false,
+ "evidence": "screen",
+ "state_spec": "c:host.so",
+ "state_framework": "c",
+ "isolation": {
+  "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it",
+  "transport": "log psi over a pipe"
+ },
+ "host_calls": {
+  "calls": 27375,
+  "configurations": 103981472
+ },
+ "nonfinite_fields": {
+  "/values/alpha_0p1pct": "nan"
+ }
+}
