@@ -1755,3 +1755,8 @@ Actual N6 ω4 QDot: fixed 128 appended candidates from same full 3,871 pool, ran
 ## Further nested QDot selection: additional support beats selector tweak (December 29 UTC)
 
 Actual N6 ω4 rank738→866: same remaining pool, 119/128 overlap; both raw and shell-denominator residual selection yield material ~.020 Ha true improvements (~19.4% of remaining nominal deficit), denominator advantage .000147460292 misses .001 matched gate. Thus expanding nested support is supported here, while extra weighting has little measured value; no universal selector claim or nominal CCSD match. Prior and new full exact components preserved with independent full signed CAR replay. [Independent audit](research/certified-QDot2D-N6-w4-rank866-nested-residual/independent/README.md).
+
+
+## Shared support-size ladder distinguishes a narrow budget nonwin from real improvement (December 29 UTC)
+
+N6 ω4 ranked one remaining pool by raw residual, shared full exact signed action. Rank994 gains .008022589975, just below .008299836635 prelock; rank1122 reaches .012075467221 and incremental .004052877245, both relevant gates pass. Thus larger support still helps but returns diminish; nominal CCSD gap .070922899123 remains. Unequal ranks and work, no equal-budget selector or wall claim. Keep smaller scoped nonwin and complete matrices; do not relabel as general method failure. [Independent replay](research/certified-QDot2D-N6-w4-nested-size-rank994-1122/independent/README.md).

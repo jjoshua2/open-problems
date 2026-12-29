@@ -1,0 +1,10 @@
+{
+  "actual": "QDot2D/harmonic_6_O_3_3_w4",
+  "source": "28cd04c4f0c7f2c582601d2b94654c3904981dec",
+  "prior": "3c9e29f238b7f299ce81dcdddb01dbb21675e128",
+  "priorRay": "[62.332611491244,62.332611491245]",
+  "nominal": "projected CCSD62.2496131249 no sigma",
+  "method": "fixed α=ω4 exact prior rank866 correlated denominator q, raw residual²/norm shared one ranking of remaining3615, exact lower-mask tie. Top128 and256 nested, same q start and fixed1200 shifted-power steps each, round1e12 and exact full continuum Rayleigh. Reuse top128 matrix entries in full256, no further rank or orbital sweep. All old21539 entries verified against prior banks, all new component matrices retained.",
+  "caps": "3615×416=1503840 shared candidate-reference visits hard1510000; max new row-pair attempts 254592 (first119104 shared), rank994/1122; 1200 proposal steps each",
+  "gates": "strict material≥.008299836635 Ha, incremental rank1122 over994≥.001, nominal proximity U≤62.2596131249. Unequal rank and costs; no wall claim, physical lower/spin/record or CC sigma."
+}
