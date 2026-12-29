@@ -45,6 +45,7 @@ The first interactive `python -c` angular check kept an empty path entry and imp
 Use a fresh shell outside the native virtual memory limit. Set `INDEX` to an absolute checkout of research-index at cd470449463f3850dd8a440c70eca9af83d353f5. Set `VPY` to an absolute CPU-only Python 3.13 in a venv with its `verifier/requirements.txt`. The wrapper requires Linux, pins the job with nice 19 and polls total session RSS every 75 ms. Its 8.3 GB trip point leaves headroom but cannot enforce a kernel memory limit. Run jobs sequentially. The point check reads the original JAX source directly. The other commands use the unmodified bundled research scorer with process isolation. A probe is never an energy measurement.
 
 ```bash
+export HEG_REPLAY_REV=9d3ac1701450cee06016a8e7cb9c863ca7537dc0
 bash window21/verify.sh rounds point 1
 bash window21/verify.sh rounds probe 9122901
 bash window21/verify.sh rounds screen 9122902
@@ -57,6 +58,7 @@ The probe passed. [The short score](data/roundsscreen.json) **failed** split R-h
 The full [research pair](data/pairrounds/summary.json) qualified at **−32062.296 ± .146 µHa/e**. Its [first measurement](data/pairrounds/first.json) was −32062.282 ± .191 and [second](data/pairrounds/second.json) −32062.315 ± .225. Both flagged tails. The second also flagged R-hat at 1.01035. The sampler agreement statistic was .114. Each sampler used 128 chains with 512 retained draws per chain. The kinetic estimators differed by .303 and 1.331 standard errors. Neither burn reached the adaptive cap. All nine physics gates passed on each. The log-amplitude discrepancy from native reference inputs was below 6.3e−11 with matching phases. See the [resource and log record](data/pairrounds/audit.json). The pair took 69.4 minutes, 3.37 core-hours, peak session RSS 1.94 GB, including a brief overlap at startup with an identical-state bridge control inside the same four-CPU affinity mask. Only QMBL can report official measurements.
 
 ```bash
+export HEG_REPLAY_REV=9d3ac1701450cee06016a8e7cb9c863ca7537dc0
 JOBS=3 HOURS=5 bash window21/verify.sh rounds pair 9122903 9122904
 python3 window21/receipt.py rounds 9122903 9122904
 ```
@@ -176,6 +178,7 @@ python3 -B window21/guard.py work/window21/anchorStar2.resources "$VPY" -B -u wi
 for k in regular regular2 star; do
   python3 -B window21/guard.py "work/window21/anchor_$k.resources" "$VPY" -B -u window21/pole21.py work/window21/rounds/state.py "$k"
 done
+export HEG_REPLAY_REV=9d3ac1701450cee06016a8e7cb9c863ca7537dc0
 JOBS=3 HOURS=5 bash window21/verify.sh regular pair 9122911 9122912
 python3 -B window21/receipt.py regular 9122911 9122912
 python3 -B window21/direct_tails.py

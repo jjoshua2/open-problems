@@ -89,7 +89,22 @@ def features(path,inst):
     return module.build(inst)
 
 
-def run(file,key):
+def reference(key,build):
+    if build:
+        path=Path('work/window21')/(key+'-probe.npz')
+        r=json.loads((DATA/(key+'build.json')).read_bytes())
+        assert hashlib.sha256(path.read_bytes()).hexdigest()==r['probe_sha256']
+        assert r['checkpoint']==hashlib.sha256((DATA/(key+'.npz')).read_bytes()).hexdigest()
+        with np.load(path,allow_pickle=False) as z:
+            y=z['main']
+            return path,dict(x=z['x'],logpsi=y[:,1]+1j*np.pi*(y[:,3]<0),
+                             grad=y[:,7:],T=y[:,4]),r
+    path=DATA/(key+'ref.npz')
+    with np.load(path,allow_pickle=False) as z:
+        return path,dict(z),None
+
+def run(file,key,mode='pilot'):
+    assert mode in ('build','pilot')
     r=toy()
     inst=json.loads((DATA/'instance30.json').read_text())
     f=features(file,inst)
@@ -113,7 +128,8 @@ def run(file,key):
         a,b,d=terms(M,D,W,u,v)
         return amp(x),g,-5.e5/21*t.sum(),a,d
     tests=[]
-    with np.load(DATA/(key+'ref.npz'),allow_pickle=False) as z:
+    path,z,build=reference(key,mode=='build')
+    def measure():
         for i,(x,y,g,t) in enumerate(zip(z['x'],z['logpsi'],z['grad'],z['T'])):
             a,s,b=np.linalg.svd(np.asarray(matrix(x)))
             shifts=[]
@@ -124,15 +140,32 @@ def run(file,key):
                     numeratorError=float(num-t),kineticError=float(num/mass-t),
                     correction=float(c),anchorRatio=float(d)))
             tests.append(dict(index=i,condition=float(s[0]/s[-1]),reference=float(t),shifts=shifts))
+    measure()
     group=[j['shifts'] for j in tests]
     summary=dict(shiftSpread=max(abs(p['kineticError']-q['kineticError']) for p,q in group),
              maxAmplitudeError=max(abs(s['amplitude']-1) for h in group for s in h),
              **{n:max(abs(s[n]) for h in group for s in h) for n in ('dgrad','numeratorError','kineticError')})
     print(key,summary,flush=True)
     doc=dict(toy=r,checks=tests,summary=summary,source=SOURCE,jax=jax.__version__,
-             reference=hashlib.sha256((DATA/(key+'ref.npz')).read_bytes()).hexdigest())
-    with (DATA/(key+'pole.json')).open('x') as f:
+             reference=hashlib.sha256(path.read_bytes()).hexdigest())
+    if build:
+        # compare both shifts with the Hessian of the packaged log-amplitude
+        diff=np.asarray(build['main']['perRow']['kinetic'])
+        err=np.asarray([[s['kineticError'] for s in h] for h in group])
+        spread=abs(err[:,0]-err[:,1])
+        doc['packagedError']=-err-diff[:,None]
+        doc['packagedError']=doc['packagedError'].tolist()
+        doc['rankTwoCondition']=[]
+        for x in z['x']:
+            sigma=np.linalg.svd(np.asarray(matrix(x)),compute_uv=False)
+            doc['rankTwoCondition'].append(float(sigma[0]/sigma[-2]))
+        print('max errors on full set, direct, worst index, shift spread',
+              abs(err+diff[:,None]).max(),abs((err+diff[:,None])[48:]).max(),
+              int(np.argmax(abs(err+diff[:,None]).max(1))),spread.max())
+    with (DATA/(key+('build' if build else '')+'pole.json')).open('x') as f:
         f.write(json.dumps(doc,allow_nan=False)+'\n')
+    if build:
+        return
     assert summary['shiftSpread']<.0001 and summary['maxAmplitudeError']<1.e-7
     assert summary['dgrad']<1.e-6 and summary['kineticError']<.0001
 

@@ -46,3 +46,26 @@ bash window21/precision.sh rounds refit star restrained regular regular2
   run_heg window21/crowd21.py star rounds
 )
 ```
+
+### Why the clustered kinetic check is difficult
+
+The [rank-one continuation](pole.md) was also run on all 64 probes per state. It reuses the original upstream feature map. The determinant contraction and the differentiation strategy are different. The table gives errors in µHa/e. Each row is chosen by the largest packaged versus shifted difference, over the 64 rows and both shifts. The condition numbers refer to the original matrix and to the ratio of largest to second-smallest singular values.
+
+| State | Row | Condition | Second ratio | Packaged minus shifted, first and second shift | Max discrepancy on 16 direct inputs |
+|---|---:|---:|---:|---|---:|
+| [star](data/starbuildpole.json) | 15 | 153390 | 159 | −.055520797, −.055520752 | 4.51e−11 |
+| [regular](data/regularbuildpole.json) | 40 | 4702 | 798 | .0342730, .0340890 | 7.87e−11 |
+| [regular2](data/regular2buildpole.json) | 40 | 189181 | 608 | 1.753757, 1.753758 | 4.28e−11 |
+
+On star row 15 the original native error relative to the shifted contraction is about +.1007. Native and packaged evaluations both appear sensitive. The largest disagreement between shifts elsewhere in the 64 points was .00153 for star, .00831 for regular and .00742 for regular2. The two shifts share the same feature rounding. They are no substitute for an arbitrary-precision reference. This check neither validates every clustered input nor supplies a number to subtract from a measured energy.
+
+Repeat after the build probe using the pinned CPU environment and four-core mask above.
+
+```bash
+export JAX_ENABLE_X64=1 OMP_NUM_THREADS=1 OMP_THREAD_LIMIT=1
+export XLA_FLAGS='--xla_cpu_multi_thread_eigen=false intra_op_parallelism_threads=1'
+unset OMP_PLACES OMP_PROC_BIND PYTHONPATH
+for k in star regular regular2; do
+  python3 -B window21/guard.py "work/window21/${k}buildpole.resources" "$VPY" -B -u window21/pole21.py work/window21/rounds/state.py "$k" build
+done
+```
