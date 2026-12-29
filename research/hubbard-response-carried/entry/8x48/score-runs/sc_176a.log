@@ -39,3 +39,20 @@ Traceback (most recent call last):
 BrokenPipeError: [Errno 32] Broken pipe
 Exception ignored in: <_io.BufferedWriter name=6>
 BrokenPipeError: [Errno 32] Broken pipe
+[burn-in fix applied to MCState.sample]
+state backend: C++
+[score] Hubbard/rectangular-8x48_384_P_176_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 8.0 h; seed 4417093
+/home/claude/vver/lib/python3.13/site-packages/netket/vqs/mc/mc_state/state.py:322: UserWarning: For performance reasons, we suggest to use a power-of-two chunk size.
+  self.chunk_size = chunk_size
+[continued at block 29, 175.0 min so far]
+[score] 65536 samples, 189.4 min, E_total -261.620012, sigma_total 0.0117
+[score] 73728 samples, 208.2 min, E_total -261.620498, sigma_total 0.0111
+[score] 81920 samples, 227.3 min, E_total -261.619498, sigma_total 0.011
+[score] 90112 samples, 247.2 min, E_total -261.618810, sigma_total 0.011
+[score] 98304 samples, 266.5 min, E_total -261.622337, sigma_total 0.0109
+[score] 106496 samples, 286.0 min, E_total -261.621323, sigma_total 0.011
+[score] 114688 samples, 305.4 min, E_total -261.624674, sigma_total 0.011
+[score] 122880 samples, 324.3 min, E_total -261.628315, sigma_total 0.011
+[score] 131072 samples, 343.3 min, E_total -261.632651, sigma_total 0.00794
+[score] E/site -0.68133503 +- 2.1e-05, status fail, qualified False, 131072 samples, 5.72 h
+exit 3
