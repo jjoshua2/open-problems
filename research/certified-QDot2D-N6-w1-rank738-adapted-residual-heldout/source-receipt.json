@@ -1,0 +1,710 @@
+[
+  {
+    "ref": "main",
+    "sha": "b000b60c5d8beaeac587e07835ce9e03eaffc7b2",
+    "id": "QDot2D/harmonic_6_O_3_3_w1",
+    "params": {
+      "omega": 1,
+      "N_up": 3,
+      "N_dn": 3
+    },
+    "rows": [
+      {
+        "energy": 20.5635,
+        "sigma": 0.0006,
+        "method": "VMC",
+        "bound_type": "variational"
+      },
+      {
+        "energy": 20.1773,
+        "sigma": 0.0001,
+        "method": "VMC",
+        "bound_type": "variational"
+      },
+      {
+        "energy": 20.1918,
+        "sigma": 0.0002,
+        "method": "VMC",
+        "bound_type": "variational"
+      },
+      {
+        "energy": 20.697,
+        "sigma": 0.001,
+        "method": "VMC",
+        "bound_type": "variational"
+      },
+      {
+        "energy": 20.1548,
+        "sigma": 0.0001,
+        "method": "VMC",
+        "bound_type": "variational"
+      },
+      {
+        "energy": 22.219813,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "projected"
+      },
+      {
+        "energy": 21.419889,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "projected"
+      },
+      {
+        "energy": 20.421325,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "projected"
+      },
+      {
+        "energy": 20.260893,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "projected"
+      },
+      {
+        "energy": 20.22175,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "projected"
+      },
+      {
+        "energy": 20.216128,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "projected"
+      },
+      {
+        "energy": 20.206257,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "projected"
+      },
+      {
+        "energy": 20.199986,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "projected"
+      },
+      {
+        "energy": 20.195658,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "projected"
+      },
+      {
+        "energy": 20.192497,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "projected"
+      },
+      {
+        "energy": 20.1899,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "projected"
+      },
+      {
+        "energy": 20.6295,
+        "sigma": null,
+        "method": "HF",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.1766,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.1623,
+        "sigma": null,
+        "method": "CCSD(T)",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.1633,
+        "sigma": null,
+        "method": "Λ-CCSD(T)",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.6461,
+        "sigma": null,
+        "method": "HF",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.1753,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.1602,
+        "sigma": null,
+        "method": "CCSD(T)",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.1612,
+        "sigma": null,
+        "method": "Λ-CCSD(T)",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.6576,
+        "sigma": null,
+        "method": "HF",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.1746,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.1589,
+        "sigma": null,
+        "method": "CCSD(T)",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.16,
+        "sigma": null,
+        "method": "Λ-CCSD(T)",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.6659,
+        "sigma": null,
+        "method": "HF",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.1742,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.158,
+        "sigma": null,
+        "method": "CCSD(T)",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.1592,
+        "sigma": null,
+        "method": "Λ-CCSD(T)",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.6723,
+        "sigma": null,
+        "method": "HF",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.1739,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.1574,
+        "sigma": null,
+        "method": "CCSD(T)",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.1586,
+        "sigma": null,
+        "method": "Λ-CCSD(T)",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.6773,
+        "sigma": null,
+        "method": "HF",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.1737,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.157,
+        "sigma": null,
+        "method": "CCSD(T)",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.1582,
+        "sigma": null,
+        "method": "Λ-CCSD(T)",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.1597,
+        "sigma": 0.0002,
+        "method": "FN-DMC",
+        "bound_type": "projected"
+      },
+      {
+        "energy": 20.7192,
+        "sigma": null,
+        "method": "HF",
+        "bound_type": "variational"
+      },
+      {
+        "energy": 20.1939,
+        "sigma": null,
+        "method": "MP2",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.1681,
+        "sigma": null,
+        "method": "IM-SRG(2)",
+        "bound_type": "projected"
+      },
+      {
+        "energy": 20.2,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "projected"
+      },
+      {
+        "energy": 20.12998,
+        "sigma": 0.00005,
+        "method": "MP2",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.1481,
+        "sigma": 0.0003,
+        "method": "IM-SRG(2)",
+        "bound_type": "extrapolated"
+      },
+      {
+        "energy": 20.1791,
+        "sigma": 0.0003,
+        "method": "CCSD",
+        "bound_type": "extrapolated"
+      },
+      {
+        "energy": 20.202,
+        "sigma": null,
+        "method": "IM-SRG(2)",
+        "bound_type": "projected"
+      },
+      {
+        "energy": 20.2338,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "projected"
+      },
+      {
+        "energy": 20.1063,
+        "sigma": 0.0008,
+        "method": "PIMC",
+        "bound_type": "extrapolated"
+      },
+      {
+        "energy": 20.2609,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "projected"
+      },
+      {
+        "energy": 20.26045,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "projected"
+      },
+      {
+        "energy": 20.20397,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "projected"
+      },
+      {
+        "energy": 20.18818,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "projected"
+      },
+      {
+        "energy": 20.1902,
+        "sigma": 0.0004,
+        "method": "VMC",
+        "bound_type": "variational"
+      },
+      {
+        "energy": 20.15932,
+        "sigma": 0.00008,
+        "method": "FN-DMC",
+        "bound_type": "projected"
+      }
+    ]
+  },
+  {
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "b000b60c5d8beaeac587e07835ce9e03eaffc7b2",
+    "id": "QDot2D/harmonic_6_O_3_3_w1",
+    "params": {
+      "omega": 1,
+      "N_up": 3,
+      "N_dn": 3
+    },
+    "rows": [
+      {
+        "energy": 20.5635,
+        "sigma": 0.0006,
+        "method": "VMC",
+        "bound_type": "variational"
+      },
+      {
+        "energy": 20.1773,
+        "sigma": 0.0001,
+        "method": "VMC",
+        "bound_type": "variational"
+      },
+      {
+        "energy": 20.1918,
+        "sigma": 0.0002,
+        "method": "VMC",
+        "bound_type": "variational"
+      },
+      {
+        "energy": 20.697,
+        "sigma": 0.001,
+        "method": "VMC",
+        "bound_type": "variational"
+      },
+      {
+        "energy": 20.1548,
+        "sigma": 0.0001,
+        "method": "VMC",
+        "bound_type": "variational"
+      },
+      {
+        "energy": 22.219813,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "projected"
+      },
+      {
+        "energy": 21.419889,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "projected"
+      },
+      {
+        "energy": 20.421325,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "projected"
+      },
+      {
+        "energy": 20.260893,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "projected"
+      },
+      {
+        "energy": 20.22175,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "projected"
+      },
+      {
+        "energy": 20.216128,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "projected"
+      },
+      {
+        "energy": 20.206257,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "projected"
+      },
+      {
+        "energy": 20.199986,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "projected"
+      },
+      {
+        "energy": 20.195658,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "projected"
+      },
+      {
+        "energy": 20.192497,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "projected"
+      },
+      {
+        "energy": 20.1899,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "projected"
+      },
+      {
+        "energy": 20.6295,
+        "sigma": null,
+        "method": "HF",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.1766,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.1623,
+        "sigma": null,
+        "method": "CCSD(T)",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.1633,
+        "sigma": null,
+        "method": "Λ-CCSD(T)",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.6461,
+        "sigma": null,
+        "method": "HF",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.1753,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.1602,
+        "sigma": null,
+        "method": "CCSD(T)",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.1612,
+        "sigma": null,
+        "method": "Λ-CCSD(T)",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.6576,
+        "sigma": null,
+        "method": "HF",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.1746,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.1589,
+        "sigma": null,
+        "method": "CCSD(T)",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.16,
+        "sigma": null,
+        "method": "Λ-CCSD(T)",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.6659,
+        "sigma": null,
+        "method": "HF",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.1742,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.158,
+        "sigma": null,
+        "method": "CCSD(T)",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.1592,
+        "sigma": null,
+        "method": "Λ-CCSD(T)",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.6723,
+        "sigma": null,
+        "method": "HF",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.1739,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.1574,
+        "sigma": null,
+        "method": "CCSD(T)",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.1586,
+        "sigma": null,
+        "method": "Λ-CCSD(T)",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.6773,
+        "sigma": null,
+        "method": "HF",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.1737,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.157,
+        "sigma": null,
+        "method": "CCSD(T)",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.1582,
+        "sigma": null,
+        "method": "Λ-CCSD(T)",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.1597,
+        "sigma": 0.0002,
+        "method": "FN-DMC",
+        "bound_type": "projected"
+      },
+      {
+        "energy": 20.7192,
+        "sigma": null,
+        "method": "HF",
+        "bound_type": "variational"
+      },
+      {
+        "energy": 20.1939,
+        "sigma": null,
+        "method": "MP2",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.1681,
+        "sigma": null,
+        "method": "IM-SRG(2)",
+        "bound_type": "projected"
+      },
+      {
+        "energy": 20.2,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "projected"
+      },
+      {
+        "energy": 20.12998,
+        "sigma": 0.00005,
+        "method": "MP2",
+        "bound_type": "approximate"
+      },
+      {
+        "energy": 20.1481,
+        "sigma": 0.0003,
+        "method": "IM-SRG(2)",
+        "bound_type": "extrapolated"
+      },
+      {
+        "energy": 20.1791,
+        "sigma": 0.0003,
+        "method": "CCSD",
+        "bound_type": "extrapolated"
+      },
+      {
+        "energy": 20.202,
+        "sigma": null,
+        "method": "IM-SRG(2)",
+        "bound_type": "projected"
+      },
+      {
+        "energy": 20.2338,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "projected"
+      },
+      {
+        "energy": 20.1063,
+        "sigma": 0.0008,
+        "method": "PIMC",
+        "bound_type": "extrapolated"
+      },
+      {
+        "energy": 20.2609,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "projected"
+      },
+      {
+        "energy": 20.26045,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "projected"
+      },
+      {
+        "energy": 20.20397,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "projected"
+      },
+      {
+        "energy": 20.18818,
+        "sigma": null,
+        "method": "CCSD",
+        "bound_type": "projected"
+      },
+      {
+        "energy": 20.1902,
+        "sigma": 0.0004,
+        "method": "VMC",
+        "bound_type": "variational"
+      },
+      {
+        "energy": 20.15932,
+        "sigma": 0.00008,
+        "method": "FN-DMC",
+        "bound_type": "projected"
+      }
+    ]
+  }
+]

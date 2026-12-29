@@ -1,0 +1,13 @@
+{
+  "actual": "QDot2D/harmonic_6_O_3_3_w1",
+  "source": "b000b60c5d8beaeac587e07835ce9e03eaffc7b2",
+  "ledger": "570c329880d529e201beeb870ab221ba24ce0144",
+  "prior": "4e889d14c9768600012e09c3f83f7acd38898fbd",
+  "priorQ": "75c744f79868831decd7485e3fdcf3138cee0cc9 index13",
+  "priorMatrix": "e5018b946cb7908254e5a798ed4e5fc2d8061816",
+  "priorUpper": "20.505417453253",
+  "nominalVMC": "20.1548 ±.0001, +2σ=20.1550",
+  "nominalPIMC": "20.1063 ±.0008 extrapolated descriptive",
+  "method": "Actual ω1 fixed prior α=.75 Cartesian Hermite 610 determinant q, no refit. Transfer ω100 rank738 candidate method (prior2de75b... material NONWIN): exact 1155 shell4 singles/doubles and2716 within-old-shell triple candidates, same top128 for each score, same fixed 1200 sparse shifted power steps from original q and same integer rounding1e12. Literal ω100 H0−Eold denominator is negative for some low confinement candidates, hence prelocked adapted positive bare excitation H0_c−H0_HF=(25/24)(shellsum_c−10)>0 for every candidate, used both arms. Correlated residual and single bare HF residual include exact offdiag one-body 7/96 and Coulomb sqrt(3π/8), exact score ordering via directed root intervals and algebraic equal-score tie lower mask. Entire full continuum Hamiltonian matrix, no orbital cutoff as physical lower. Fixed q and α, no rank/denominator sweep.",
+  "gates": "Material correlated gain ≥.035061745325 Ha (10% nominal deficit), matched correlated advantage≥.01 Ha, stretch +2σ VMC U≤20.1550. Both arms scores and candidate ordering, old exact matrix q contraction, all lower/upper endpoints and nonwins frozen. No actual spin/ground equality, projected PIMC agreement or record."
+}

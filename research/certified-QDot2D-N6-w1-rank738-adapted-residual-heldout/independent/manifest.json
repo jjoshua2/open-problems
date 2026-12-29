@@ -1,0 +1,11 @@
+{
+  "author": "9a65e2c67c57c348185af7bb3d8030f4760ebe4d",
+  "path": "research/certified-QDot2D-N6-w1-rank738-adapted-residual-heldout/independent/",
+  "status": "FULL PASS; nominal stretch NONWIN",
+  "files": {
+    "README.md": "b177c660e4a8a79014405500f67ce93088ea0324",
+    "alternate.js": "68f52de4af2d0292e9148b004376b7701663d2f1",
+    "rows.json": "34f9034e70ec7b61968a9b72046203439996c3c3",
+    "source.json": "34505adaa8a4315a9f54f8d9ec2e45d7017b505a"
+  }
+}

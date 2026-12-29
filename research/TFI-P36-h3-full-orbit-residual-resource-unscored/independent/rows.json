@@ -1,0 +1,24 @@
+{
+  "status": "UNSCORED second union cap",
+  "candidates": 689616,
+  "A": 9578,
+  "B": 128645,
+  "union": 128645,
+  "predictedSecond": 9262440,
+  "capExcess": 28645,
+  "secondExcess": 2062440,
+  "repaired": 1944,
+  "zeros": 0,
+  "rankCounts": {
+    "0": 1,
+    "2": 9,
+    "4": 282,
+    "6": 7278,
+    "8": 105250,
+    "10": 15825
+  },
+  "canonicalUnique": 493689,
+  "oldNorm": "2335540837620135960481819",
+  "newEnergyScored": false,
+  "secondScanPerformed": false
+}

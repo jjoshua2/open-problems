@@ -1,0 +1,25 @@
+{
+  "actual": "TFIsing/square_36_P_3",
+  "priorPeer": "b67f2c1397560c4f8ff5c0b1a7c305835bbee0bf",
+  "status": "UNSCORED prelocked second union cap exceeded",
+  "files": {
+    "prelock.json": "773db34e3b2b30877ab783bc9a508609fbbe6fcd",
+    "rows.json": "589631921d2525bbadd379052fdc5b66e4c55a9b",
+    "chart.json": [
+      "37347ae9559c6baaa5c52d98e83acabb999648d6",
+      "7f3c1eb44e9aacdaff81f22ded265d750ff2a184",
+      "ca405bc5cc385ebca4916e963ee0f65962f3079e",
+      "9f95b3cbc152258b27488b4eb5fb8619f51bd927"
+    ],
+    "prior-result.json": [
+      "5b81781fbaa4882d3dc3bdd896625222fe612071",
+      "7cb52a257504bbaae24696c71a80b89394a10717",
+      "0fb6643c6d04c01e6628b9a726961262ce82bae4",
+      "b7e938ea600a0e3a58acd00c3a7843e118f4fb4b",
+      "67be58598ea104c7ff9a3bae2a176d59eb471fd1"
+    ],
+    "README.md": "fbed0104bb0c8ea0eb5339a2db22da05bc425e04",
+    "verify.js": "46803e65126730aabab3cfb8cc559cbcbcaeb18a",
+    "source-receipt.json": "e1c37244f94aff0fcccb09d20ee1ccaad3df0196"
+  }
+}

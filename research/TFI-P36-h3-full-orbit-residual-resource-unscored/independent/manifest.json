@@ -1,0 +1,11 @@
+{
+  "author": "89eec10383a46d3283e204d9766f2fd17b798485",
+  "path": "research/TFI-P36-h3-full-orbit-residual-resource-unscored/independent/",
+  "status": "PASS structural UNSCORED only",
+  "files": {
+    "README.md": "a92ebb81e591044e8b1eeb0fbc7866962accff26",
+    "alternate.js": "451e6fa7e296a081b26de229401a9066ab50a17d",
+    "rows.json": "d7e5b98196317d5e20dc73c4116858095278515d",
+    "source.json": "a5cfb6ed0d82cdb2733932491919fc789744ac2b"
+  }
+}

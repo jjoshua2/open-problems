@@ -2492,3 +2492,12 @@ Actual P14 N8 U7.74263683 with frozen A and fixed preconditioned D, compare join
 | Instance | Physical total upper | Method |
 |---|---:|---|
 | P14 Hubbard N8 U7.74263683 | −10.025287258404 | Exact ordinary rank4 Krylov, joint method nonwin |
+
+
+## N6 QDot2D ω1 adapted residual selection rank738 (December 29 UTC)
+
+Actual six-electron dot ω1, fixed α=.75, prior exact rank610 U20.505417453253 Ha. Adapted prelocked positive bare-excitation denominator H0_c−H0_HF (candidate shell offsets3..8), because literal high-ω denominator can be nonpositive. Exact one-body off-diagonal 7/96 and complete Coulomb wedge. Matched same-pool/rank top128 choices, correlated residual selects42 connected triples+86 shell4 versus HF-only128 shell4, selected overlap81; prior ω100 both zero triples. Correlated rank738 U20.445209452352, strict gain≥.060208000900 Ha (17.17199% nominal deficit), HF-only U20.460318720273, gain≥.045098732979, matched advantage≥.015109267920. Both primary and matched gates PASS; VMC20.1548±.0001, plus2σ20.1550 remains .290209452352 below new U: stretch NONWIN. Independent exact 7260 integrals, 12058 old and4532/5313 extension cells, 3871×160 candidate components and all1476 frozen rounded coefficients reproduced. No causal confinement-only, true ground lower/spin or record. [Independent FULL PASS](research/certified-QDot2D-N6-w1-rank738-adapted-residual-heldout/independent/README.md).
+
+| Instance | Physical total upper | Method |
+|---|---:|---|
+| QDot2D N6 ω1 | 20.445209452352 Ha | Adapted correlated rank738 exact continuum wedge |

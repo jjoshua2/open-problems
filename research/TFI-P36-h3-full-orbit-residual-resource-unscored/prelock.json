@@ -1,0 +1,12 @@
+{
+  "actual": "TFIsing/square_36_P_3",
+  "source": "1bfdcf3b4ac868aef796ad7515c941226dca4a6b",
+  "ledger": "570c329880d529e201beeb870ab221ba24ce0144",
+  "prior": "a9418f70a71275731916aaabf29a99eff1b9ff0b",
+  "priorUpper": "-114.937385982135",
+  "priorRayLower": "-114.937385982136",
+  "nominalED": "-115.23270730371848 no sigma",
+  "nominalVMC": "-115.23165 ±.00028",
+  "method": "Use fixed9578 orbit q from rank≤6/matching rank8, direct complete D4×translation288 group transforms. H=−3(36−2n) diagonal and −1 pair flip each of72 bond edges. Compute full B=HA by weighted source orbit scatter to EVERY canonical destination, coefficient division by destination orbit size exact; exterior not cut. Raw [A,B] vs structured [A,D], D∝(B+115A)/(diag+115), exact integer LCM of denominators7+6n for n=0,2,4,6,8,10. Same full first action, one common scan all72 physical links per support-union rep for exact G,K of A,B,D including cross and both rank2 minima; outside support factor zero in bilinear (no full H² residue norm claim). No cap/rank tuning. Resource first≤700k neighbor canonicalizations, second union≤100k reps/≤7.2M neighbors; if exceeded unscored, no physical cutoff.",
+  "gates": "Structured primary strict gain ≥.029532132159 total (10% nominal ED deficit), matched structured advantage≥.001 vs raw, nominal ED stretch within .05; compare VMC central and +2σ separately, no equality/record/physical lower. Both raw/control and complete component moments retained."
+}

@@ -1,0 +1,81 @@
+{
+  "actual": "QDot2D/harmonic_6_O_3_3_w1",
+  "files": {
+    "prelock.json": "e30c3625729d62a21c5a26eddef64167f03a4bbb",
+    "rows.json": [
+      {
+        "sha": "be295d03e0b3fbdc19a54bfe87b130993e092762",
+        "length": 39000
+      },
+      {
+        "sha": "fb716e801371d854489d347f0777fe46b0b6ce47",
+        "length": 39000
+      },
+      {
+        "sha": "2a6e916627f6c4861c0f036cd66ca5b169aa06d4",
+        "length": 39000
+      },
+      {
+        "sha": "c920a5a11a68d53ec0904eb5f4ae122887429067",
+        "length": 39000
+      },
+      {
+        "sha": "36f72bffd8e562e81541a1c92f83ec8ffa4819a9",
+        "length": 39000
+      },
+      {
+        "sha": "8e1a5bc257b2935efbc3061a7071e398e373bf27",
+        "length": 39000
+      },
+      {
+        "sha": "5df69e1782be25ce885f491a5c2f76d358869528",
+        "length": 39000
+      },
+      {
+        "sha": "a6a677e0795bf747b7239a041dd4ca635d5138b5",
+        "length": 39000
+      },
+      {
+        "sha": "dbaff71e23bbfe19ffc3c0e07243e27c68dbc14f",
+        "length": 39000
+      },
+      {
+        "sha": "c09b95b195c20f82773556577a4bd43ea7f73252",
+        "length": 39000
+      },
+      {
+        "sha": "f749190c490a412ce237d282ff0148f787c532e3",
+        "length": 39000
+      },
+      {
+        "sha": "4a7636ba1595ec6c64a9a24a5777a05df6200936",
+        "length": 39000
+      },
+      {
+        "sha": "40615ca77f791ef3a1f83dc0b5155fe17c5741f5",
+        "length": 39000
+      },
+      {
+        "sha": "81f4d97821cacac7a833d23d79b78ae74b63a9a2",
+        "length": 39000
+      },
+      {
+        "sha": "aaa5e312167b463013ee4c9e2c49d34317776cdb",
+        "length": 39000
+      },
+      {
+        "sha": "659b687dedcde7b6ff468d0ce1820aa4255a6e0f",
+        "length": 39000
+      },
+      {
+        "sha": "152570f391ef8fd746b084b79f1e5531dc0d7d80",
+        "length": 19895
+      }
+    ],
+    "prior-matrix.json": "e5018b946cb7908254e5a798ed4e5fc2d8061816",
+    "prior-q.json": "75c744f79868831decd7485e3fdcf3138cee0cc9",
+    "README.md": "ed4b6602452575b7e02ef0a63e542a9ba465ff57",
+    "verify.js": "472e6a44e6c35217d70b3d8aa41523571e331d46",
+    "source-receipt.json": "d2bf811cfbc5735414b3bfad741b0c467d61b75f"
+  }
+}
