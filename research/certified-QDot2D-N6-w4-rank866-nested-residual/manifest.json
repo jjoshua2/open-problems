@@ -1,0 +1,154 @@
+{
+  "actual": "QDot2D/harmonic_6_O_3_3_w4",
+  "path": "research/certified-QDot2D-N6-w4-rank866-nested-residual/",
+  "status": "author exact material PASS; matched/nominal NONWIN; peer pending",
+  "prior": "77a45d57f287043ad729639ec7bcd097ba0e33f4",
+  "files": {
+    "prelock.json": "a0e93584b43ff43df8c3dc1d499ec0ff5a07344c",
+    "prior-matrix.json": "e5018b946cb7908254e5a798ed4e5fc2d8061816",
+    "prior-q.json": "75c744f79868831decd7485e3fdcf3138cee0cc9",
+    "prior-rows.json": [
+      {
+        "sha": "91677fc3c6780cede235daa8f21bcb81267e299f",
+        "length": 39000
+      },
+      {
+        "sha": "d12312388e1af0593f667df096e6a9b92d7645ee",
+        "length": 39000
+      },
+      {
+        "sha": "81068f55506eaa9d8f5acee3ce3fd634721ea195",
+        "length": 39000
+      },
+      {
+        "sha": "0cbd9099e779557d7ec077cfcff63ccb78ab8b3e",
+        "length": 39000
+      },
+      {
+        "sha": "2624c78f4acebe13e8e41f03b164a6b2607f0225",
+        "length": 39000
+      },
+      {
+        "sha": "bc04b6b306d3b802ce764f22570d9e7918feda14",
+        "length": 39000
+      },
+      {
+        "sha": "86ba029175c481202afbb305274e23c1112c73bb",
+        "length": 39000
+      },
+      {
+        "sha": "5e0e533719afc6d97d722ce021caebdc2554b9a4",
+        "length": 39000
+      },
+      {
+        "sha": "0beb5850c4b5bf13176fb6e7e65db783a94a7d5c",
+        "length": 39000
+      },
+      {
+        "sha": "965ab3edbe299cc146cf6b9a41e3efddd8f2f3af",
+        "length": 39000
+      },
+      {
+        "sha": "a9f65d2fe8f744d596db6c847372bac3a1c6e81b",
+        "length": 39000
+      },
+      {
+        "sha": "8dbf27bb6d60a9b2fb6a1623c3345d3f4015147f",
+        "length": 39000
+      },
+      {
+        "sha": "6566e8356106723f5b8f23719558d9a8954a58fe",
+        "length": 39000
+      },
+      {
+        "sha": "744979b219e63be104e0a70aa00e4820eca1da79",
+        "length": 39000
+      },
+      {
+        "sha": "ba544cf77bf84fc4fc87434259a226d2a8c01793",
+        "length": 39000
+      },
+      {
+        "sha": "c5f6ea0f8816f4d1f9f31d0b14ec14d72957b79a",
+        "length": 39000
+      },
+      {
+        "sha": "6863801433e64c52d346fbba90d5e00e3a4e9659",
+        "length": 2111
+      }
+    ],
+    "source-receipt.json": "1879f37fc87204829a91375cd9e50666d6a6a180",
+    "README.md": "bf0d82ffef8d56ce175b5c4449401c981a67898d",
+    "verify.js": "30d7f9ec8bf24448660faf0434beb7f0feaab025",
+    "rows.json": [
+      {
+        "sha": "49f42a7616e6625b70822cb0717a60ba343b0683",
+        "length": 39000
+      },
+      {
+        "sha": "70be09bae60a2162ee3c13cb4d0e1eb8d481d073",
+        "length": 39000
+      },
+      {
+        "sha": "3dae80627ee517db0967d885adca1463b9250204",
+        "length": 39000
+      },
+      {
+        "sha": "577015fdb2a420228652820c9674758f80aed8e0",
+        "length": 39000
+      },
+      {
+        "sha": "625dc8470b170c31a13988c5cbb9af80e2d32266",
+        "length": 39000
+      },
+      {
+        "sha": "9fd55aaec4560ef1218ca7133534cf14eefa015a",
+        "length": 39000
+      },
+      {
+        "sha": "f06e723fe07fa066ed5ed886530bcbb271875216",
+        "length": 39000
+      },
+      {
+        "sha": "80d449480eb46bf88a4c062e1a6d1374885e84ed",
+        "length": 39000
+      },
+      {
+        "sha": "d7f313392fef019be621829612c1ed4a2f4c9df1",
+        "length": 39000
+      },
+      {
+        "sha": "0976c9a38299c9cafd7d5d6744741eb59de36e35",
+        "length": 39000
+      },
+      {
+        "sha": "13a0fb61ef1d487d4a2f8f46a62148354a17c761",
+        "length": 39000
+      },
+      {
+        "sha": "671ba76b03b03195abda0c834006744fd01c4f58",
+        "length": 39000
+      },
+      {
+        "sha": "391c0683996b94e8a9876460f302a4dd71c4ea3b",
+        "length": 39000
+      },
+      {
+        "sha": "41f62f526e69db296f66626ad531a7a4737ae623",
+        "length": 39000
+      },
+      {
+        "sha": "f9e3c4d8d2e6ff903b2c2bdf3b898ea13260a78c",
+        "length": 39000
+      },
+      {
+        "sha": "d928352134dd250beadb26109a22756adee97787",
+        "length": 39000
+      },
+      {
+        "sha": "07197a4157c2e9b5cb996669720b10210c53f142",
+        "length": 16906
+      }
+    ]
+  }
+}

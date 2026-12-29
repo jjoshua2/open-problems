@@ -1750,3 +1750,8 @@ PO4×8 central-tile environment: reuse exact full35 G/K after raw/metric rank2 m
 ## Correlation-aware candidate selection transfers to intermediate confinement (December 29 UTC)
 
 Actual N6 ω4 QDot: fixed 128 appended candidates from same full 3,871 pool, rank738 correlated residual vs HF-only. Correlated 48 triples vs HF0, 63 overlap, strict matched advantage .031584975827 Ha and true gain .077599953339 (42.97% nominal projected CCSD deficit), material and matched PASS, remaining .103010064528 nominal gap/0.01 stretch NONWIN. Full old and extension components independently verified (no projected physical-space lower or σ for CCSD). Shows a material heldout transfer from ω1/100; not proof all contractions benefit, no timing advantage claim. [Independent replay](research/certified-QDot2D-N6-w4-rank738-residual-heldout/independent/README.md).
+
+
+## Further nested QDot selection: additional support beats selector tweak (December 29 UTC)
+
+Actual N6 ω4 rank738→866: same remaining pool, 119/128 overlap; both raw and shell-denominator residual selection yield material ~.020 Ha true improvements (~19.4% of remaining nominal deficit), denominator advantage .000147460292 misses .001 matched gate. Thus expanding nested support is supported here, while extra weighting has little measured value; no universal selector claim or nominal CCSD match. Prior and new full exact components preserved with independent full signed CAR replay. [Independent audit](research/certified-QDot2D-N6-w4-rank866-nested-residual/independent/README.md).

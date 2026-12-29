@@ -1,0 +1,11 @@
+{
+  "actual": "QDot2D/harmonic_6_O_3_3_w4",
+  "source": "28cd04c4f0c7f2c582601d2b94654c3904981dec",
+  "prior": "77a45d57f287043ad729639ec7bcd097ba0e33f4",
+  "priorUpper": "62.352623189428",
+  "priorRay": "[62.352623189427,62.352623189428]",
+  "nominal": "projected CCSD62.2496131249; no sigma; descriptive only",
+  "method": "fixed α=ω4, audited correlated rank738 state and exact q, no retune. Remaining3743 candidates of old3871 minus retained128. Choose top128 each by exact correlated residual²/norm divided by positive oscillator excitation shellsum−10 (denominator) or unweighted raw residual²/norm (raw), exact ties lower mask, same scores computed shared once. Both full rank866, same1200 shifted-power steps from common q, round1e12. Exact full continuum Rayleigh and full old and new component G/H banks, prior old q replay. No new external orbital or sweep.",
+  "cap": "3743×288=1077984 visits shared, hard1080000; retained prior matrix610+128, each +128, 1200 steps each",
+  "gates": "strict material≥.010301006453 Ha (10% of remaining nominal deficit), denominator over raw matched≥.001, nominal U≤62.2596131249. No physical ground lower or spin, no record."
+}
