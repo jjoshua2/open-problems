@@ -45,3 +45,19 @@ bash window21/verify.sh rounds screen 9122902
 The first point check used a shared JAX venv, with devices hidden and the CPU backend asserted. An installed CUDA plugin reported a failed discovery attempt. Subsequent JAX jobs use a separate CPU venv excluding that plugin. `window21/data/roundsref.npz` contains independent signs, log amplitudes and gradients at 19 points. Positions and derivatives use bohr conventions. Kinetic energies are in µHa per electron. The square structure checks in `physical.py` use reciprocal vectors of this box. The generic `motion` counters only check movement.
 
 The probe passed. [The short score](data/roundsscreen.json) **failed** split R-hat at 4,096 samples, with 32 draws per chain. All nine physics gates passed. The JAX export used a symbolic batch and an isolated child. This screen used the existing environment's NetKet 3.22.4 and Numba 0.68.1. HEG proposals run in the continuum code. For full research measurements use the pinned environment (including NetKet 3.23.0 and Numba 0.67.0). The file SHA-256 of the instance and the scorer's canonical sorted-JSON fingerprint are different conventions.
+
+The full [research pair](data/pairrounds/summary.json) qualified at **−32062.296 ± .146 µHa/e**. Its [first measurement](data/pairrounds/first.json) was −32062.282 ± .191 and [second](data/pairrounds/second.json) −32062.315 ± .225. Both flagged tails. The second also flagged R-hat at 1.01035. The sampler agreement statistic was .114. Each sampler used 128 chains with 512 retained draws per chain. The kinetic estimators differed by .303 and 1.331 standard errors. Neither burn reached the adaptive cap. All nine physics gates passed on each. The log-amplitude discrepancy from native reference inputs was below 6.3e−11 with matching phases. See the [resource and log record](data/pairrounds/audit.json). The pair took 69.4 minutes, 3.37 core-hours, peak session RSS 1.94 GB, including a brief overlap at startup with an identical-state bridge control inside the same four-CPU affinity mask. Only QMBL can report official measurements.
+
+```bash
+JOBS=3 HOURS=5 bash window21/verify.sh rounds pair 9122903 9122904
+python3 window21/receipt.py rounds 9122903 9122904
+```
+
+To confirm the selected angular change, in the native subshell above run
+
+```bash
+run_heg window21/base21.py extra
+run_heg window21/checkmix21.py
+```
+
+The initial filename `confirm.py` shadowed the unrelated Langevin provider used by the legacy importer. That first invocation failed before sampling. The fix uses a unique name.

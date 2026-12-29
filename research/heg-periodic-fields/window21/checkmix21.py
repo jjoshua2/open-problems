@@ -70,7 +70,7 @@ def reduce(y,seconds):
 def direct(s,i):
     key=f'mixNew{i}'
     cfg=settings(s,21033000+i,i,1024,1024,64)
-    cfg['code']['window21/confirm.py']=sha(Path(__file__))
+    cfg['code']['window21/checkmix21.py']=sha(Path(__file__))
     if (OUT/(key+'.json')).exists():
         _,_,d=bank(key,False)
         assert d['cfg']==cfg
