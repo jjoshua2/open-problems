@@ -196,7 +196,7 @@
 <circle cx="725.907" cy="296" r="5" fill="#519ced" stroke="#191919" stroke-width="1.5"/>
 <circle cx="759.674" cy="328" r="5" fill="#519ced" stroke="#191919" stroke-width="1.5"/>
 <text x="16" y="648" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">2D gas</text>
-<text x="176" y="648" font-size="13" fill="#9c9c9c" text-anchor="end" font-weight="400">68</text>
+<text x="176" y="648" font-size="13" fill="#9c9c9c" text-anchor="end" font-weight="400">69</text>
 <circle cx="546.787" cy="644" r="5" fill="#519ced" stroke="#191919" stroke-width="1.5"/>
 <circle cx="575.144" cy="644" r="5" fill="#519ced" stroke="#191919" stroke-width="1.5"/>
 <circle cx="581.297" cy="652" r="5" fill="#519ced" stroke="#191919" stroke-width="1.5"/>
@@ -215,20 +215,21 @@
 <circle cx="658.684" cy="676" r="5" fill="#519ced" stroke="#191919" stroke-width="1.5"/>
 <circle cx="658.831" cy="612" r="5" fill="#519ced" stroke="#191919" stroke-width="1.5"/>
 <circle cx="659.961" cy="692" r="5" fill="#519ced" stroke="#191919" stroke-width="1.5"/>
-<circle cx="660.69" cy="596" r="5" fill="#0aac23" stroke="#191919" stroke-width="1.5"/>
+<circle cx="660.171" cy="596" r="5" fill="#519ced" stroke="#191919" stroke-width="1.5"/>
+<circle cx="660.69" cy="708" r="5" fill="#0aac23" stroke="#191919" stroke-width="1.5"/>
 <circle cx="664.031" cy="652" r="5" fill="#0aac23" stroke="#191919" stroke-width="1.5"/>
 <circle cx="664.563" cy="636" r="5" fill="#519ced" stroke="#191919" stroke-width="1.5"/>
 <circle cx="665.986" cy="668" r="5" fill="#519ced" stroke="#191919" stroke-width="1.5"/>
-<circle cx="668.363" cy="620" r="5" fill="#519ced" stroke="#191919" stroke-width="1.5"/>
-<circle cx="668.533" cy="684" r="5" fill="#519ced" stroke="#191919" stroke-width="1.5"/>
+<circle cx="668.533" cy="620" r="5" fill="#519ced" stroke="#191919" stroke-width="1.5"/>
 <circle cx="668.886" cy="644" r="5" fill="#519ced" stroke="#191919" stroke-width="1.5"/>
 <circle cx="670.591" cy="660" r="5" fill="#519ced" stroke="#191919" stroke-width="1.5"/>
-<circle cx="670.634" cy="604" r="5" fill="#519ced" stroke="#191919" stroke-width="1.5"/>
-<circle cx="671.801" cy="700" r="5" fill="#519ced" stroke="#191919" stroke-width="1.5"/>
+<circle cx="670.634" cy="676" r="5" fill="#519ced" stroke="#191919" stroke-width="1.5"/>
+<circle cx="671.801" cy="604" r="5" fill="#519ced" stroke="#191919" stroke-width="1.5"/>
+<circle cx="671.863" cy="692" r="5" fill="#519ced" stroke="#191919" stroke-width="1.5"/>
 <circle cx="672.036" cy="588" r="5" fill="#519ced" stroke="#191919" stroke-width="1.5"/>
 <circle cx="672.679" cy="628" r="5" fill="#519ced" stroke="#191919" stroke-width="1.5"/>
-<circle cx="672.887" cy="676" r="5" fill="#519ced" stroke="#191919" stroke-width="1.5"/>
-<circle cx="673.502" cy="716" r="5" fill="#519ced" stroke="#191919" stroke-width="1.5"/>
+<circle cx="672.887" cy="708" r="5" fill="#519ced" stroke="#191919" stroke-width="1.5"/>
+<circle cx="673.502" cy="572" r="5" fill="#519ced" stroke="#191919" stroke-width="1.5"/>
 <circle cx="675.751" cy="652" r="5" fill="#519ced" stroke="#191919" stroke-width="1.5"/>
 <circle cx="678.756" cy="636" r="5" fill="#519ced" stroke="#191919" stroke-width="1.5"/>
 <circle cx="683.116" cy="644" r="5" fill="#519ced" stroke="#191919" stroke-width="1.5"/>

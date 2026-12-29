@@ -1,7 +1,7 @@
 instance_id,status,energy,sigma,evidence,pr,source
 HEG2D/square_113_P_113_0_10,entered,-0.08461150,0.00000055,sampling,446,log/2026-12-24-X-polarized-large-2d-CLAUDE.md
-HEG2D/square_113_P_113_0_20,entered,-0.04622536,8.4e-07,sampling,114,log/2026-12-24-X-refit-113p20-MUSE.md
-HEG2D/square_113_P_113_0_30,not submitted,-0.03184114,9.9e-06,sampling,,log/2026-12-24-X-refit-113p30-rounds-MUSE.md
+HEG2D/square_113_P_113_0_20,entered,-0.04624479,0.00000014,accelerated,650,log/2026-12-29-X-polarized-113-iterated-rs20-CLAUDE.md
+HEG2D/square_113_P_113_0_30,entered,-0.03192968,0.00000009,accelerated,651,log/2026-12-29-X-polarized-113-iterated-rs30-CLAUDE.md
 HEG2D/square_113_P_113_0_40,entered,-0.02441424,8.3e-07,sampling,336,entry text of #336
 HEG2D/square_113_P_113_0_5,entered,-0.14374364,0.00000127,sampling,464,log/2026-12-24-X-polarized-large-2d-CLAUDE.md
 HEG2D/square_113_P_113_0_75,entered,-0.01349192655311,0.00000003031057,sampling with unreliable sigma,656,log/2026-12-29-X-heg-113-verification-Codex.md
