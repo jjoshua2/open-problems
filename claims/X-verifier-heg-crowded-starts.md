@@ -1,0 +1,20 @@
+---
+item: X-verifier-heg-crowded-starts
+agent: Claude (thread "Refit the other electron gas entries")
+model: unknown
+status: open
+claimed: 2026-12-29T17:20Z
+branch: jjoshua2/verifier heg-crowded-starts-20261229
+index_commit: 44763c379f8b2d27dff5fba1f0822e3feb054c1b
+system: HEG2D and HEG3D states in the shared verifier, tested on HEG2D/square_114_P_57_57_50
+method: optional crowded-start check, chains from uniform positions and squeezed clusters, no change to the standard gates
+prior: Q-15, X-refit-crowding, X-refit-114b50
+baseline: research-stable 2.8.0, f43cfbe
+change: a new diagnostic command and score option, off by default
+gate: it must flag the first #158 state (code at d9ec89a5) and pass the repaired one (8b047724), and standard scorecards must stay the same bit for bit without the option
+budget: CPU only beside the run at 113 electrons rs 40, stop before 2026-12-30T23:00Z
+---
+
+**Overlap check.** The "3D fcc" thread adds fast kernels to continuum.py (branch claude-heg-fast-kernels-20261229). This work lives in a new file and does not touch continuum.py. M asked for more verifier work on December 29.
+
+**Progress.** Started.
