@@ -1,0 +1,64 @@
+{
+  "library_sha256": "7e88c1251ca5f19871edc3bb350d158405781a19234a80dd7e35da6db4c3e610",
+  "source_sha256": "ececc7a56c04422d9da2cd75e73140de7efba5c27573d9c0c287fa82ecca355e",
+  "results": [
+    {
+      "cell": "pyrochlore-2x2x4_64",
+      "checkpoint": "e76d12f52d0cf78a56becb7985c3d1df9a73c6493f31e7c5d0457578d6ee121c",
+      "packed": "498109d81f607458d5d8c76e886ec423979703d33b8f6bf968da4893b0c9b06e",
+      "min_singular": 2.6613360708766476e-07,
+      "groups": {
+        "production_controls": {
+          "n": 534,
+          "max_log_delta": 5.364597654988756e-12,
+          "phase_mismatches": 0,
+          "max_relative_log": 1.6158786995546234e-13,
+          "batch_order_exact": true
+        },
+        "random": {
+          "n": 512,
+          "max_log_delta": 4.04298816647497e-11,
+          "phase_mismatches": 0,
+          "max_relative_log": 7.654301019037892e-13,
+          "batch_order_exact": true
+        },
+        "smallest_singular": {
+          "n": 64,
+          "max_log_delta": 1.4593837249776698e-10,
+          "phase_mismatches": 0,
+          "max_relative_log": 2.720083981403316e-12,
+          "batch_order_exact": true
+        }
+      }
+    },
+    {
+      "cell": "shuriken_96",
+      "checkpoint": "e780a489a151b2eebbf0c60ef2fe619ad6ad015b5ad5cd6e95e593e6fd42a582",
+      "packed": "160ac17fb0549c31c419b9e53a6f30ebf32f5f2b9797a6c87a2e558ebc96ae7b",
+      "min_singular": 2.0591446040315145e-07,
+      "groups": {
+        "production_controls": {
+          "n": 533,
+          "max_log_delta": 3.6783731616196746e-10,
+          "phase_mismatches": 0,
+          "max_relative_log": 1.2530391274226893e-11,
+          "batch_order_exact": true
+        },
+        "random": {
+          "n": 512,
+          "max_log_delta": 3.011592752955039e-09,
+          "phase_mismatches": 0,
+          "max_relative_log": 4.2062626025137416e-11,
+          "batch_order_exact": true
+        },
+        "smallest_singular": {
+          "n": 64,
+          "max_log_delta": 3.4503955248510465e-11,
+          "phase_mismatches": 0,
+          "max_relative_log": 5.044895970204189e-13,
+          "batch_order_exact": true
+        }
+      }
+    }
+  ]
+}

@@ -11,7 +11,8 @@ def measure(p,steps,seed):
     out=Path('out')/('linear-'+p.stem+'-'+str(seed)+'.npz')
     start=time.process_time()
     z=np.load(p)
-    n,_,b,j=cell(str(z['name']))
+    n,m,b,j=cell(str(z['name']))
+    n*=m
     c=pair.Cell(n,b,j,z['f'])
     x=np.concatenate([z['x'][:8],c.start(8,seed)])
     assert np.all(x.sum(1)==0)
@@ -38,6 +39,7 @@ if __name__=='__main__':
         print(json.dumps(d,allow_nan=False,indent=2,default=lambda x:x.item()))
     else:
         for p in sorted(Path('extend').glob('*.npz')):
+            if not p.name.startswith(('pyrochlore','shuriken')): continue
             z=np.load(p)
             if 'oldtw' not in z: continue
             n=len(z['f'])

@@ -28,9 +28,10 @@ def matrix(name):
 
 
 def instance(name):
-    if name.startswith('sq-'):
-        _,ext,q=name.split('-')
-        return f"J1J2/square_{np.prod(list(map(int,ext.split('x'))))}_P_{q}"
+    if name.startswith(('sq-', 'tri-')):
+        kind,ext,q=name.split('-')
+        lattice='square' if kind=='sq' else 'triangular'
+        return f"J1J2/{lattice}_{np.prod(list(map(int,ext.split('x'))))}_P_{q}"
     return "Heisenberg/"+name+"_P"
 
 
@@ -42,7 +43,8 @@ def check():
         name=path.stem[:-2]
         if inst['model']=='J1J2':
             side=int(np.sqrt(inst['n_sites']))
-            name=f"sq-{side}x{side}-{inst['params']['J2']}"
+            prefix={'square':'sq','triangular':'tri'}[inst['lattice']]
+            name=f"{prefix}-{side}x{side}-{inst['params']['J2']}"
         assert instance(name)==inst['instance_id']
         l=H.spin_lattice(inst)
         k=np.zeros((l['n'],l['n']))
