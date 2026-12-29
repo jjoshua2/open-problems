@@ -830,7 +830,7 @@ Hubbard/square_288_P_120_6,Hubbard,entered,True,-0.91859,6e-05,-0.92889,0.0001,1
 Hubbard/square_36_O_16_8,Hubbard,progress,True,-0.6573063,,-0.63778,0.00027,-2.971,False,sampling,,log/2026-12-28-X-hubbard-square36o-16-8-approved-MUSE.md,
 Hubbard/square_36_O_17_8,Hubbard,untouched,True,-0.5599001,,,,,,,,,
 Hubbard/square_36_P_12_4,Hubbard,untouched,True,-1.18477752,1.95e-05,,,,,,,,Alex Kaplan / Devin;scidis
-Hubbard/square_36_P_24_4,Hubbard,entered,True,0.14925612484305556,3.084126464638889e-05,0.14856975704641698,8.048109748564678e-05,0.4599,True,short run,604,log/2026-12-27-X-hubbard-square36-24-4-approved-MUSE.md,scidis
+Hubbard/square_36_P_24_4,Hubbard,entered,True,0.14858132999999998,2.0700000000000002e-05,0.14856975704641698,8.048109748564678e-05,0.007789,False,short run,604,log/2026-12-27-X-hubbard-square36-24-4-approved-MUSE.md,Alex Kaplan / Devin;scidis
 Hubbard/square_400_P_175_8_t12_-0.2,Hubbard,untouched,True,-0.74382,1e-05,,,,,,,,
 Hubbard/square_50_P_21_8,Hubbard,progress,True,-0.823276,3.2e-05,-0.820469,0.001028,-0.341,False,sampling,,log/2026-12-28-X-hubbard-square50-21-8-approved-MUSE.md,
 Hubbard/square_576_P_252_8_t12_-0.2,Hubbard,untouched,True,-0.74585,1e-05,,,,,,,,

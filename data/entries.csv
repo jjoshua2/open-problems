@@ -495,7 +495,7 @@ pr,team,instance_id,energy,sigma,checks,full_energy,full_sigma,log,note
 601,jjoshua2,Heisenberg/pyrochlore-4x4x4_256_P,-0.49039275,0.00002106,"full x1, own code",,,log/2026-12-27-X-pyrochlore256-record-muse.md,only the second sampler finished; the first stopped at half its samples. A CPU version of the state was scored
 602,jjoshua2,HEG3D/sc_14_P_7_7_2,-0.00856184750809388,1.373129575868486e-05,full x1,,,log/2026-12-27-X-sc14rs2-record-muse.md,
 603,jjoshua2,tJ/square_64_O_h8_J0.4,-0.6125058783,,exact,,,,"1,000 multiplets in Hilbert order. No log is on this branch"
-604,jjoshua2,Hubbard/square_36_P_24_4,0.14856975704641698,8.048109748564678e-05,short run,,,log/2026-12-27-X-hubbard-square36-24-4-approved-MUSE.md,
+604,jjoshua2,Hubbard/square_36_P_24_4,0.14856975704641698,8.048109748564678e-05,short run,0.14850841065973,2.1879992070329615e-05,log/2026-12-27-X-hubbard-square36-24-4-approved-MUSE.md,"Research-only verify.py pair on research-stable 2.7.1 (26ecd95d), both full samplers 131,072 samples, passed; bold estimate is that pair. Both samplers warn on tails (Hill 2.95, 2.98). 19.8 combined SE below the earlier listed 0.149256 (#72); 2.4 combined SE below rival #37, ordering unresolved. See [log](log/2026-12-29-X-hub172-604-research-pair-Hubbard.md)."
 605,jjoshua2,HEG3D/fcc_152_P_133_19_30,-0.02257397,0.00000024,"full x2, own code",,,log/2026-12-27-fcc-same-cell-comparison.md,
 606,jjoshua2,HEG3D/fcc_152_P_133_19_50,-0.01443656,0.00000015,"full x2, own code",,,log/2026-12-27-fcc-same-cell-comparison.md,
 607,jjoshua2,HEG3D/fcc_152_P_133_19_70,-0.01065157,0.00000011,"full x2, own code",,,log/2026-12-27-fcc-same-cell-comparison.md,
