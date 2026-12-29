@@ -669,7 +669,7 @@ Heisenberg/pyrochlore-3x3x3_432_P,Heisenberg,progress,True,-0.48851,2.9999999999
 Heisenberg/pyrochlore-4x4x4_1024_P,Heisenberg,untouched,True,-0.488002197265625,1.171875e-05,,,,,,,,
 Heisenberg/pyrochlore-4x4x4_256_P,Heisenberg,entered,True,-0.4855840456884766,2.8891796875e-06,-0.49039275,2.106e-05,0.9903,True,sampling,601,log/2026-12-27-X-pyrochlore256-record-muse.md,
 Heisenberg/shuriken_216_P,Heisenberg,entered,True,-0.4375995370370371,9.953703703703703e-05,-0.43949113,1.28e-05,0.4323,True,warm-up review,343,entry text of #343,
-Heisenberg/shuriken_384_P,Heisenberg,progress,True,-0.43712890624999995,9.999999999999999e-05,-0.43899,3e-05,0.4258,True,short run,,log/2026-12-24-X-pyrochlore-shuriken-Claude.md,
+Heisenberg/shuriken_384_P,Heisenberg,progress,True,-0.43712890624999995,9.999999999999999e-05,-0.43919394,2.587e-05,0.4724,True,sampling,,log/2026-12-28-X-spin-quadratic-verification-Codex.md,
 Heisenberg/shuriken_96_P,Heisenberg,entered,True,-0.4382598958333333,1.2499999999999999e-05,-0.43998185,1.62e-05,0.3929,True,warm-up review,246,entry text of #246,
 Heisenberg/square_1296_O,Heisenberg,untouched,True,-0.657523,4e-06,,,,,,,,
 Heisenberg/square_1600_O,Heisenberg,untouched,True,-0.658657,4e-06,,,,,,,,
