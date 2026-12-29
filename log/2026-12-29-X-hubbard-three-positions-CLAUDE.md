@@ -5,8 +5,14 @@ date: 2026-12-29
 effort: high
 kind: check
 core_hours: 26
-gain: 0.000328(28) per site on 6x32
-status: 6x32 done, 6x48 running
+gain: 0.000328(28) per site
+model: Hubbard
+system: Hubbard, U = 8, 1/8 holes, periodic, 6x32 (84+84)
+outcome: helped
+evidence: own verifier run
+branch: claude-n04-spin-order-sum-20261223 (research/hubbard-response/entry/6x32-three-positions)
+commit: f0536c95edafec22be9e03c214246b5d7d558673
+pr: none yet, a new entry is ready
 ---
 
 # The sum over three stripe positions on 6x32, two full verifier runs

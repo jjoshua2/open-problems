@@ -16,4 +16,4 @@ branch: claude-n04-spin-order-sum-20261223
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
 
-**29 December, 07:20 UTC:** 6x32 is done, -0.758963(20) from two full runs ([log](../log/2026-12-29-X-hubbard-three-positions-CLAUDE.md)). The first 6x48 run is going.
+**29 December, 06:45 UTC:** 6x32 is done, -0.758963(20) from two full runs ([log](../log/2026-12-29-X-hubbard-three-positions-CLAUDE.md)). The first 6x48 run is going.
