@@ -1,0 +1,15 @@
+{
+  "previous": "52e508f4f88e1a44691b402bb3ef2a5b959bda55",
+  "originalCapNonwin": "exact symbolic 7189>6000, 889000<1M; unscored rank3; no q selected",
+  "actual": "same literal P14 U1 K0 plus open-shell paired core",
+  "seedExactMoment": [
+    "34",
+    "-112",
+    "-56"
+  ],
+  "seedNorm": 2,
+  "cap": 8000,
+  "formCap": 1000000,
+  "gatesUnchanged": true,
+  "scope": "one fixed authorized resource rescue after exact census and trivial seed moment, before any rank3 Rayleigh proposal or selection. No further growth or sweep."
+}

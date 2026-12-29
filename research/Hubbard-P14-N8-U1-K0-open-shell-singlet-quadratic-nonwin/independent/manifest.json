@@ -1,0 +1,11 @@
+{
+  "author": "021955d02dc27a06879cd2f06c13c1a0c6c34b04",
+  "path": "research/Hubbard-P14-N8-U1-K0-open-shell-singlet-quadratic-nonwin/independent/",
+  "files": {
+    "README.md": "5a6f208b8fc1ed46843e0653e0b7f510bf8726b6",
+    "alternate.js": "2619482cfb56c553a1a55cfec3b31576e77f490c",
+    "peer-rows.json": "697db5fa7c1a2ea806e68cc6f189007b44a531ec",
+    "source-receipt.json": "61a613cf290c178f429b5b4a100a0520b0f97e44"
+  },
+  "status": "independent FULL PASS resource/material/global NONWIN matched PASS"
+}

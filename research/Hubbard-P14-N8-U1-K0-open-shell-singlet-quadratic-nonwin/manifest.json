@@ -1,0 +1,14 @@
+{
+  "status": "author original resource NONWIN, rescue material/global NONWIN, matched PASS",
+  "path": "research/Hubbard-P14-N8-U1-K0-open-shell-singlet-quadratic-nonwin/",
+  "files": {
+    "prelock.json": "52e508f4f88e1a44691b402bb3ef2a5b959bda55",
+    "prelock-resource-rescue.json": "970bd665dcdf068a2a7879e46f68ec3c5f370db6",
+    "README.md": "fd4eba69c0a0bfb942d819737906bbf1dbdaa537",
+    "census.js": "b01c12f945098326d56bc4956d630da0b302f2d3",
+    "census-rows.json": "3bf960fddb91839330dbd3ed3155289849566a17",
+    "verify.js": "829cbca639531075f6667d1aacd37d322993b9a4",
+    "rows.json": "83a388c98aad1be41c312aa03abe86ca91cb9c70",
+    "source-receipt.json": "88303234f3871bcfecbdb95427e82b0f549f1499"
+  }
+}

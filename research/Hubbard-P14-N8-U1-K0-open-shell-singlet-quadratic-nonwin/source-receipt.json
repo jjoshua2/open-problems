@@ -1,0 +1,12 @@
+{
+  "ledger": "e0936a515889f4d4f5e128f8adfebcfade95d09f",
+  "rows": [
+    "| Hubbard/chain_14_P_4_1 | −12.630281579225 t | −12.630281579225 | Exact Fourier Slater spin-triplet M0-lowered variational upper |",
+    "| Hubbard/chain_14_P_4_1 | −12.702918462904 t | −12.702918462904 | Exact pure S0 full Fourier quadratic Krylov rank3 upper |",
+    "| Hubbard/chain_14_P_4_1 | −12.757075488461 t | −12.757075488461 | Exact pure S1 full Fourier quadratic Krylov rank3 upper |"
+  ],
+  "physical": "febd7b80091f12c9a365beb40b93d3d25fe5f279",
+  "source": "3cc1883659bb243696be32071abe9dfee894ca17",
+  "priorSinglet": "a607d8b157e0f23cf4dc7f9c411871b7202b4cef",
+  "priorTriplet": "42db05539aee9693c116376ce849af7babb467ad"
+}

@@ -1,0 +1,15 @@
+{
+  "actual": "Hubbard/chain_14_P_4_1",
+  "source": "3cc1883659bb243696be32071abe9dfee894ca17",
+  "globalU": "-12.757075488461",
+  "singletU": "-12.702918462904",
+  "nominalED": "-12.762822785869506",
+  "priorArchive": "42db05539aee9693c116376ce849af7babb467ad",
+  "gates": {
+    "singletGain": ".005",
+    "matched": ".001",
+    "globalStrict": "U < -12.757075488461",
+    "nominalStretch": "deficit <= 1e-6"
+  },
+  "method": "K0 common paired core 0,1,13; unpaired up+2/down−2 and up−2/down+2; exact S+ determines coefficient ratio sign, use unnormalized integer A. Fixed rank3 A,14HA,(14H)^2 A vs same rank A,14HA,(14V)^2 A, lift full physical interaction, exact cubic field, same prior 6000 state/1M form links caps if feasible (prelock no growth). Pure S0 via S+ exact, fixed Mz0 K0; no actual spin order from upper. No third-degree, no parameter sweep."
+}
