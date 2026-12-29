@@ -1,0 +1,13 @@
+{
+  "actual": "Holstein/chain_6_P_f3_w1_g1.5",
+  "path": "research/certified-Holstein-P6-spinless-electron-phonon-nonseparability/",
+  "status": "exact class exclusion material and matched PASS; independent peer pending",
+  "files": {
+    "prelock.json": "48eaa5ebe00ee2e7b18c0e5e437bd4abfa989b46",
+    "README.md": "6e05b184e6a86725264c1b6291a3ed08cb7394e2",
+    "verify.js": "df0cef637bb112d4c7f6e36cc271162aefde8256",
+    "source-receipt.json": "17a91e6ef9db7677020ffecfa1b18a2d6c8221e9",
+    "prior-audit.md": "682a6938e81f8ebf65ff0c3c0f627f974807286a",
+    "rows.json": "fac8ad30a6b6e3c66696a9c8642dadf4773da7e6"
+  }
+}

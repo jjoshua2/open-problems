@@ -1760,3 +1760,8 @@ Actual N6 ω4 rank738→866: same remaining pool, 119/128 overlap; both raw and 
 ## Shared support-size ladder distinguishes a narrow budget nonwin from real improvement (December 29 UTC)
 
 N6 ω4 ranked one remaining pool by raw residual, shared full exact signed action. Rank994 gains .008022589975, just below .008299836635 prelock; rank1122 reaches .012075467221 and incremental .004052877245, both relevant gates pass. Thus larger support still helps but returns diminish; nominal CCSD gap .070922899123 remains. Unequal ranks and work, no equal-budget selector or wall claim. Keep smaller scoped nonwin and complete matrices; do not relabel as general method failure. [Independent replay](research/certified-QDot2D-N6-w4-nested-size-rank994-1122/independent/README.md).
+
+
+## Full oscillator separability exclusion transfers AP8→P6 (December 29 UTC)
+
+Actual spinless3 periodic Holstein preserves same full class-density argument as AP8, now literal periodic seam and D6 gauge. Quarter-bin class floor−8.228515625 > prior physical U−8.584287186261 by .355771561261; half-bin−8.6806640625 again cannot exclude. Matched .4521484375 PASS; all exact coverage/oscillator closure independently reproduced. Evidence that finer density-cell bounds can identify electron/all-phonon nonseparability on another finite size/boundary, not a phase or thermodynamic trend. [Independent audit](research/certified-Holstein-P6-spinless-electron-phonon-nonseparability/independent/README.md).

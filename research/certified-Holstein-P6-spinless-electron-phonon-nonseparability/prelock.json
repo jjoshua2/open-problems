@@ -1,0 +1,16 @@
+{
+  "actual": "Holstein/chain_6_P_f3_w1_g1.5",
+  "source": "331226c334a704341beebb4e10f3acb8eef4ec42",
+  "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "registers": [
+    "9e629d16c1bc262f2d64bacedff3ce5b1563408d",
+    "5151ae3571210d3e2359c3a07a494e7ed1c4e98e"
+  ],
+  "priorUpper": "-8.584287186261",
+  "priorAudit": "682a6938e81f8ebf65ff0c3c0f627f974807286a",
+  "priorDonor": "35eccc055626621cca648023bb9425aaa2b3938e",
+  "model": "t=w=1,g=3/2,spinless fixed3 on periodic6; all CAR seam signs + for N3; Hamiltonian unshifted occupancy and no zero-point",
+  "method": "arbitrary electronic γ 0≤γ≤I,trace3, and arbitrary all-phonon product density; exact square and each density secant q=2/4 fixed. Exhaustive bin coverage with D6 permutation of all negative periodic onebody edges, exact lowest3 eigenvalue floors via leading-principal signs and positive infinitesimal polynomial at zero. Scale2048, bracket±6 physical ticks, no adaptive bins. Compare half/quarter and crude−10.75. Full finite-mixture and trace-closure via local number filters and form norm convergence; no magnitude/phase.",
+  "caps": "q2 64 raw cells, q4 4096; total reps≤400, inertia tests≤50000 total, no cap expansion, fixed 1/2048 tick",
+  "gates": "quarter class L≥−8.5 (strict gap≥.084287186261), matched quarter−half≥.05, report whether half also separates; no ground energy endpoint change."
+}

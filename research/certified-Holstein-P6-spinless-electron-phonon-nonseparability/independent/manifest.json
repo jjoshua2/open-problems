@@ -1,0 +1,46 @@
+{
+  "path": "research/certified-Holstein-P6-spinless-electron-phonon-nonseparability/independent/",
+  "author": "adfcb0a062538066e973127eaf3f741eff851fcb",
+  "prelock": "48eaa5ebe00ee2e7b18c0e5e437bd4abfa989b46",
+  "authorFiles": {
+    "prelock.json": "48eaa5ebe00ee2e7b18c0e5e437bd4abfa989b46",
+    "README.md": "6e05b184e6a86725264c1b6291a3ed08cb7394e2",
+    "verify.js": "df0cef637bb112d4c7f6e36cc271162aefde8256",
+    "source-receipt.json": "17a91e6ef9db7677020ffecfa1b18a2d6c8221e9",
+    "prior-audit.md": "682a6938e81f8ebf65ff0c3c0f627f974807286a",
+    "rows.json": "fac8ad30a6b6e3c66696a9c8642dadf4773da7e6"
+  },
+  "rows": [
+    {
+      "path": "rows-0.json",
+      "length": 39000
+    },
+    {
+      "path": "rows-39000.json",
+      "length": 39000
+    },
+    {
+      "path": "rows-78000.json",
+      "length": 39000
+    },
+    {
+      "path": "rows-117000.json",
+      "length": 39000
+    },
+    {
+      "path": "rows-156000.json",
+      "length": 643
+    }
+  ],
+  "files": {
+    "README.md": "1362b45b4ec9eebf362693f6570f57bf2cc7839f",
+    "alternate.js": "32a446a28d7b08bd7efc1b53295cfcc92e77f022",
+    "source.json": "1d48135e932d61ca6680a537e31133ae6f2b59ac",
+    "rows-0.json": "647092f6355f7b23105f60a72938e589ac1ffc89",
+    "rows-39000.json": "0aac463bd8c405842c6f3bb208536663609b3a2d",
+    "rows-78000.json": "180166c36fa0ad5b8a34e1727c710fee664dd867",
+    "rows-117000.json": "66c48ec36a9334d965f774705e319315505c9960",
+    "rows-156000.json": "f222c4b830e49409489a0d2d8397f4fbd2ccb1f2"
+  },
+  "status": "independent full PASS; half separation NONWIN, quarter material/matched PASS"
+}
