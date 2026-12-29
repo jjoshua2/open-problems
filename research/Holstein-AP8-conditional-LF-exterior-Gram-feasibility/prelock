@@ -1,0 +1,16 @@
+{
+  "instance": "Holstein/chain_8_A_f4_w1_g1.5",
+  "source": "050366553bf46df294ff7cc8c4b03c5c10ea1b43",
+  "materialTarget": "-11.9655620344",
+  "oldL": "-11.9855620344",
+  "oldU": "-11.388161391493",
+  "method": "conditional LF full displaced hopping, exact scalar exterior lower, complete infinite-tail BdagB identity, smallest positive complement M3 only diagonal necessary test; no larger-rank energies",
+  "cap": "250000 invariant structural states, no dense matrix; 64 exp terms plus geometric tail, exact integer/rational comparisons",
+  "controls": "old unshifted rank14 obstruction fb2f411258e48e9becd03e9ae015c5553d3d8cfb; relative centered signed previous; rank3 scalar norm subtraction necessarily no stronger; M4+ feasibility census only",
+  "sourceSearch": [
+    "9e629d16c1bc262f2d64bacedff3ce5b1563408d",
+    "b35043ecc6e5483e6fd985a0fcbb5172a9339afe",
+    "c8ce5f11efeab30bb9d9a76b06d48d1890ec7395",
+    "2560be8a521f76294ee7a232522d0a39a6b782ab"
+  ]
+}

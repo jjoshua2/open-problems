@@ -1,0 +1,202 @@
+{
+  "masks": 70,
+  "hops": 320,
+  "seam": 40,
+  "Klo": "5226250000000",
+  "Khi": "5226252000000",
+  "E": "-11965562034400",
+  "R": "10000000000000000000000000000000000000000",
+  "expLower": "900171313005218135501154567455743608479248",
+  "pilots": [
+    {
+      "M": 2,
+      "tailLower": "8264219290899639609977635267667105035696",
+      "diag": "2965562034400",
+      "dhi": "739312034400",
+      "dlo": "739310034400",
+      "deficit": "44188997319280449046221082141336840285568000000000000000000000000",
+      "negativeMarginFloor": "5977042880837"
+    },
+    {
+      "M": 3,
+      "tailLower": "6577040441654089310875896747839531130394",
+      "diag": "2965562034400",
+      "dhi": "1739312034400",
+      "dlo": "1739310034400",
+      "deficit": "1035946181316046653407173982716249043152000000000000000000000000",
+      "negativeMarginFloor": "59560686111"
+    }
+  ],
+  "rows": [
+    {
+      "M": 0,
+      "localExpanded": "70",
+      "localInv": "8",
+      "relativeExpanded": "70",
+      "relativeInv": "8",
+      "relativeDenseLower": "36",
+      "dlo": "-1260689965600",
+      "dhi": "-1260687965600"
+    },
+    {
+      "M": 1,
+      "localExpanded": "630",
+      "localInv": "46",
+      "relativeExpanded": "560",
+      "relativeInv": "38",
+      "relativeDenseLower": "741",
+      "dlo": "-260689965600",
+      "dhi": "-260687965600"
+    },
+    {
+      "M": 2,
+      "localExpanded": "3150",
+      "localInv": "220",
+      "relativeExpanded": "2520",
+      "relativeInv": "174",
+      "relativeDenseLower": "15225",
+      "dlo": "739310034400",
+      "dhi": "739312034400"
+    },
+    {
+      "M": 3,
+      "localExpanded": "11550",
+      "localInv": "760",
+      "relativeExpanded": "8400",
+      "relativeInv": "540",
+      "relativeDenseLower": "146070",
+      "dlo": "1739310034400",
+      "dhi": "1739312034400"
+    },
+    {
+      "M": 4,
+      "localExpanded": "34650",
+      "localInv": "2253",
+      "relativeExpanded": "23100",
+      "relativeInv": "1493",
+      "relativeDenseLower": "1115271",
+      "dlo": "2739310034400",
+      "dhi": "2739312034400"
+    },
+    {
+      "M": 5,
+      "localExpanded": "90090",
+      "localInv": "5763",
+      "relativeExpanded": "55440",
+      "relativeInv": "3510",
+      "relativeDenseLower": "6161805",
+      "dlo": "3739310034400",
+      "dhi": "3739312034400"
+    },
+    {
+      "M": 6,
+      "localExpanded": "210210",
+      "localInv": "13383",
+      "relativeExpanded": "120120",
+      "relativeInv": "7620",
+      "relativeDenseLower": "29036010",
+      "dlo": "4739310034400",
+      "dhi": "4739312034400"
+    },
+    {
+      "M": 7,
+      "localExpanded": "450450",
+      "localInv": "28503",
+      "relativeExpanded": "240240",
+      "relativeInv": "15120",
+      "relativeDenseLower": "114314760",
+      "dlo": "5739310034400",
+      "dhi": "5739312034400"
+    },
+    {
+      "M": 8,
+      "localExpanded": "900900",
+      "localInv": "56880",
+      "relativeExpanded": "450450",
+      "relativeInv": "28377",
+      "relativeDenseLower": "402641253",
+      "dlo": "6739310034400",
+      "dhi": "6739312034400"
+    },
+    {
+      "M": 9,
+      "localExpanded": "1701700",
+      "localInv": "107140",
+      "relativeExpanded": "800800",
+      "relativeInv": "50260",
+      "relativeDenseLower": "1263058930",
+      "dlo": "7739310034400",
+      "dhi": "7739312034400"
+    },
+    {
+      "M": 10,
+      "localExpanded": "3063060",
+      "localInv": "192624",
+      "relativeExpanded": "1361360",
+      "relativeInv": "85484",
+      "relativeDenseLower": "3653799870",
+      "dlo": "8739310034400",
+      "dhi": "8739312034400"
+    },
+    {
+      "M": 11,
+      "localExpanded": "5290740",
+      "localInv": "332232",
+      "relativeExpanded": "2227680",
+      "relativeInv": "139608",
+      "relativeDenseLower": "9745266636",
+      "dlo": "9739310034400",
+      "dhi": "9739312034400"
+    },
+    {
+      "M": 12,
+      "localExpanded": "8817900",
+      "localInv": "553342",
+      "relativeExpanded": "3527160",
+      "relativeInv": "221110",
+      "relativeDenseLower": "24444926605",
+      "dlo": "10739310034400",
+      "dhi": "10739312034400"
+    },
+    {
+      "M": 13,
+      "localExpanded": "14244300",
+      "localInv": "893122",
+      "relativeExpanded": "5426400",
+      "relativeInv": "339780",
+      "relativeDenseLower": "57725394090",
+      "dlo": "11739310034400",
+      "dhi": "11739312034400"
+    },
+    {
+      "M": 14,
+      "localExpanded": "22383900",
+      "localInv": "1402882",
+      "relativeExpanded": "8139600",
+      "relativeInv": "509760",
+      "relativeDenseLower": "129927883680",
+      "dlo": "12739310034400",
+      "dhi": "12739312034400"
+    },
+    {
+      "M": 15,
+      "localExpanded": "34321980",
+      "localInv": "2150002",
+      "relativeExpanded": "11938080",
+      "relativeInv": "747120",
+      "relativeDenseLower": "279094520760",
+      "dlo": "13739310034400",
+      "dhi": "13739312034400"
+    },
+    {
+      "M": 16,
+      "localExpanded": "51482970",
+      "localInv": "3224112",
+      "relativeExpanded": "17160990",
+      "relativeInv": "1074110",
+      "relativeDenseLower": "576856683105",
+      "dlo": "14739310034400",
+      "dhi": "14739312034400"
+    }
+  ]
+}

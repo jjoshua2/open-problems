@@ -2,6 +2,12 @@
 
 Continues [RESEARCH_SYNTHESIS.md](RESEARCH_SYNTHESIS.md), preserving all earlier proofs and negative controls. New verified methods here; [finite bounds](CERTIFIED_LOWER_BOUNDS.md), [upper bounds](CERTIFIED_FINITE_VARIATIONAL_UPPERS.md), and [physical results](CERTIFIED_PHYSICAL_STATE_RESULTS.md) remain separate.
 
+## Finite canonical thermal transfer; AP8 conditional LF rank-two/three comparator nonwins (December 29)
+
+[Four actual finite Gibbs states](research/certified-Holstein-finite-canonical-thermal-global-separability/RESULT.md) now rigorously globally electron–phonon nonseparable for all 0<T/t≤.1028/.0698/.0633/.0397 (P4 spinful, P6/AP8/AP16 spinless). Relative uniform removal phonon-only; conditional displacement entropy reference does not map the separable cone. Exact new static class bounds with older physical E0 upper combine via Gibbs variational principle; matched old class gives .0106/.0455/.0391/.0324, no physical reoptimization. Fixed eight reference grid and next-grid nonwins retained; these are sufficient finite temperature bounds not actual transitions, not thermodynamic phase.
+
+[AP8 conditional LF exterior Gram](research/Holstein-AP8-conditional-LF-exterior-Gram-feasibility/RESULT.md): exact transformed bounded hopping and uniform relative elimination, B†B=P T_W²P−(P T_WP)² including full exterior; prescore guard corrected first positive tail d2. Named sufficient scalar inverse Schur comparator fails M2/M3 via alternating vacuum invariant witness ≥5.977065373187/.059563920286 negative margins. M4 census 1493 invariant/23,100 expanded, dense triangular count1,115,271, feasibility only. No M4 PSD run, unresolved physical lower and no assertion true inverse or other reserve impossible. AP8 .597400642908 gap width remains; exact directed peer audited Weyl, CAR and all orbit rows. Prospective M4 block-sparse two-hop Gram or stronger exterior reserve needs new prelock and actual cost. Preserve negative scope, not a new energy.
+
 ## Finite spinful exact scalar transfer; AP8 lower-bottleneck scoped nonwin (December 29)
 
 [Actual P4 balanced spinful Holstein exact class minimum](research/certified-Holstein-P4-spinful-exact-separable-scalar/RESULT.md) extends spinless scalar finite result via matched-identical Slater saturation, with prior class floor improved .476702171445t. Reusing existing full-domain E0 yields class gap width .000010811362t, no new ground endpoint/phase/first positivity.

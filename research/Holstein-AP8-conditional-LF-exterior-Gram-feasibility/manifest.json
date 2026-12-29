@@ -1,0 +1,10 @@
+{
+  "path": "research/Holstein-AP8-conditional-LF-exterior-Gram-feasibility/",
+  "files": {
+    "prelock": "1f257118efa5bbbac1f3b9c452474ebd0ed54e06",
+    "pre-score-correction.json": "056903936deb123e13ed9d78f1c980cc5fe19713",
+    "verify.js": "10c9c6b007ba172b02bb484a4340b85a022b3e4a",
+    "rows.json": "1c7728f65890d2427d684106e92a4c785c380922",
+    "README.md": "a858367c2e0daf33022bdd71b6f002d9d3f5631e"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "prior": "1f257118efa5bbbac1f3b9c452474ebd0ed54e06",
+  "status": "pre-score arithmetic guard failed d2hi>=0, no scored sign reached",
+  "correction": "minimum M2; verify M2 and original M3 alternating diagonal only; M4+ structural counts only, unchanged target, resource caps and method"
+}

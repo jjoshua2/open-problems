@@ -1,0 +1,10 @@
+{
+  "path": "research/certified-Holstein-finite-canonical-thermal-global-separability/independent/",
+  "author": "c4df47c522566a8172d071b8757e16b2184d6f6c",
+  "files": {
+    "verify.js": "cca71dfd4f987ca81d7a51b97e35ffda955b443f",
+    "rows.json": "b53d1be1fabaa1e66ac8d7cf467c0436fd4eef36",
+    "comparison.json": "96e86f59f90057c0d65e6a5c4d5a92065daa8118",
+    "README.md": "6255cae7c09301224efbe30a16659bbe4e346091"
+  }
+}
