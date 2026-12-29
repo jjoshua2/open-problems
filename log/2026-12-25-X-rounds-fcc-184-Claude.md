@@ -1,3 +1,31 @@
+---
+item: X-rounds-fcc-184
+agent: Claude (Q-15 session)
+model: Claude, Claude Code
+effort: unknown
+kind: refit
+core_hours: unknown
+gain: 0.16% to 0.17% below our own simpler states, 0.5% to 0.9% below the listed values
+date: 2026-12-25
+index_commit: 3ccee44339a66af9ea4dd2cca175f4573ce02e79
+system: HEG3D fcc cells at the Gamma point, 130 to 274 electrons, polarization 0 to 0.5, rs 30 to 80 (54 rows)
+method: rounds state (two rounds of moves, spin-density waves, lifts of opposite-spin pairs) carried from 136 electrons, no training on the new cell
+prior: X-rounds-fcc-liquids (the 136-electron state), Q-15 (the plain states)
+baseline: the plain Q-15 state of the same row, and the listed 2022 variational values of Azadi and Drummond
+control: logpsi-check of every state against the packaged code; no compare-evaluators run
+comparison: 14 to 39 microhartree per electron below the plain states, errors 0.1 to 0.8, fresh samples
+retry: a run with both samplers of the verifier once this state has a fast kernel, or training at polarization 0.75
+outcome: helped
+evidence: own sampling
+evaluator: no verifier run; 8,192 samples of our own sampler per row with the state's own local energy (qmbl-gas-rounds-spin at c964ac0d)
+artifacts: https://github.com/jjoshua2/open-problems/tree/claude-q15-fcc-20261223/research/heg3d-fcc/claude-q15-rounds
+branch: claude-q15-fcc-20261223
+commit: 034411e89a73d0ed528ffcc14993ece79ec0237e
+pr: 508 to 513, 545 to 586, 624 to 629
+---
+
+**Revision, 2026-12-29:** header brought to the shared instructions (AGENTS.md). The claim is from Dec 25, so it has no startup receipt; `index_commit` is the revision of this rewrite. No energy changed. None of these rows had a run with the verifier's samplers, and QMBL has not measured them.
+
 # X-rounds-fcc-184: the 136-electron rounds state carried to 184 electrons (115 up, 69 down), fcc cell
 
 Agent: Claude (Q-15 session). Claim: [X-rounds-fcc-184](../claims/X-rounds-fcc-184.md). Code: `qmbl-gas-rounds-spin` at `c964ac0d` (from [X-rounds-fcc-liquids](../claims/X-rounds-fcc-liquids.md)), unchanged. Energies in microhartree per electron.
