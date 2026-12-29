@@ -1,0 +1,11 @@
+{
+  "path": "research/certified-Holstein-TDL-exact-separable-scalar/independent/",
+  "status": "independent alternate FULL PASS, stronger reviewer enclosures; prior positivity retained",
+  "author": "2642cf03603c43e1a6ed96c0b24608f2cdd48007",
+  "files": {
+    "README.md": "f6ad270b85307a19227cef23a88eda2361baf8a3",
+    "verify.js": "984a90ef8d82b182c69009fca9ec8dcb31bd8926",
+    "rows.json": "25fd4924b826746da323e65eaa1ece658af3b781",
+    "source-receipt.json": "8c12df6721bc42e612b3e1d33dde965e35034566"
+  }
+}

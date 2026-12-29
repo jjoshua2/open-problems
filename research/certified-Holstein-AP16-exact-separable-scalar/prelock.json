@@ -1,0 +1,16 @@
+{
+  "actual": "Holstein/chain_16_A_f8_w1_g1.5",
+  "source": "54f057a69cddb4f83335aaa892a93ed674f05012",
+  "registers": [
+    "9e629d16c1bc262f2d64bacedff3ce5b1563408d",
+    "09e602b43eb7229471adab977c1b6fc29795d5d4"
+  ],
+  "synthesis": "2560be8a521f76294ee7a232522d0a39a6b782ab",
+  "priorClass": "−97/72 per site, old total−194/9; prior strict class exclusion already established by bulk row-Cauchy audit fb4cb9adbc1f3ca734efc5236ecd29551c3d82d9",
+  "priorL": "-23.9799300976",
+  "priorU": "-22.303858429643",
+  "lowerLedger": "961d004ee719cce297603f2a8621100c84ae9045",
+  "upperLedger": "5762831d0d69a2918202d461521f26479540bc0d",
+  "method": "literal AP16 one-body negative hopping bulk and positive seam, spinless fixed8, t=w=1,g3/2. Full product trace-closed class; scalar min over y from exact bipartite staggered attainment. AP eigenvalues -2cos((2k+1)π/16), squares 2±sqrt(2±sqrt2), multiplicity4 each. Fixed directed 36-digit root/energy intervals, bracket y∈[0,8], max128 bisections, no retuning. Compare exact prior uniform floor and strongest physical E0 bracket; no new identity claim if prior already separates.",
+  "gates": "class minimum width≤1e-10 total, material class lower gain≥.1 t total over −194/9, strict class gap≥.75 total vs active U; report full gap width (no .01 target for AP16). No amount/phase/TDL or global E0 endpoint."
+}

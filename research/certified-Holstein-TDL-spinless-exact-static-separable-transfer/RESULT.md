@@ -1,0 +1,13 @@
+# Verified stronger thermodynamic separable energy intervals in three spinless Holstein chains
+
+These are **quantitative improvements to already proven class separation**, not new first separability exclusions, new unrestricted ground-energy bounds, or a phase proof. Actual canonical spinless half-filled chain, t=ω=1, g=.5,1.5,2, unshifted density, full oscillator Hilbert space. Prior historical weak-Fermi-sea and strong-row-Cauchy proofs and same independently audited physical upper values retained. The general static staggered-field theorem has established antecedents (Kennedy–Lieb, Lebowitz–Macris); we apply the exact spinless half-filled scalar reduction to the actual quantum separable class and explicitly bound its limiting value.
+
+| g | Best reviewed E_sep/site enclosure | Certified gap/site lower vs prior U | Improvement over earlier class floor (lower) |
+|---|---|---|---|
+| .5 | [−.699219772368,−.699119772367] | .018217837532 | .012171846302 |
+| 1.5 | [−1.336327045060,−1.336327045059] | .053716046940 | .010895177162 |
+| 2 | [−2.123048302726,−2.123048302725] | .017926825274 | .001951697274 |
+
+All three prelocked .001/site improvement gates pass. The sharper lower above is from the independent alternate calculation, contained in the independently consistent original author intervals. The weakest has wider bracket due to its tiny minimizing field; both strong-coupling roots are bounded at 1e−12 density. Exact limiting formula and signed/canonical n→1/2 and trace-class/full-oscillator convergence verified. Signed seams change kinetic by O(1) total. The author uses a prelocked 4096-point directed midpoint quadrature, rigorously bounded derivative/tangent and explicit Riemann error; independent alternate uses an analytic small-y split for g=.5 and 256-term directed binomial/geometric tails at 45 digits for g=1.5,2. No fitting or Monte Carlo error bars.
+
+[Author proof](README.md) preserved at original pre-review state, [peer exact proof and alternate verifier](independent/README.md), [prior reconciliation](prior-reconciliation.json), prelock, source receipts, two exact row banks/manifests. The independent manifest's originally suggested path is collocated here to avoid duplicate discovery counts. This is not an official score, priority claim or new result of mere positive liminf. The historical identical g1.5 asymptotic positivity in [prior row-Cauchy proof](../certified-holstein-tdl-strong-electron-phonon-separability) was already credited in the [Physics Commons correction](https://github.com/OpenRSI-Foundation/physics-commons/issues/13797#issuecomment-8189455426); today strengthens its explicit constant only.

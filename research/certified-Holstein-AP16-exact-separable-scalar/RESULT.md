@@ -1,0 +1,7 @@
+# Verified AP16 exact separable-class minimum (held-out transfer)
+
+Actual antiperiodic fixed-N=8 spinless chain L=16, t=ω=1,g=3/2, unshifted density, full oscillator Hilbert space. The prior analytical bulk row-Cauchy proof already gave a uniform finite class lower −194/9; it already excludes separability when compared with the same audited quantum upper, and we retain that attribution.
+
+**New finite quantitative refinement.** Exact signed one-body AP spectrum, staggered-field trace-square-root concavity and coherent-product attainment, and two independent exact scalar root calculations enclose E_sep in **[−21.381233652688,−21.381233652687] t**. Gain≥0.174321902867t over the inherited uniform floor, above prelocked 0.1 target. Existing full-domain E0 interval [−23.9799300976,−22.303858429643] t, unchanged, gives Δ=E_sep−E0 in **[0.922624776955,2.598696444913] t**, width 1.676071667958 (not 0.01). No new ground-energy record, no first separation or phase claim.
+
+[Author proof](README.md) retained in its pre-review state; [independent alternate direct quartic/signed-spectrum exact replay](independent/README.md) confirms all endpoints, source pins and closure. See both manifests, original prelock, rows, and source receipts. The independent approach uses a literal T² quartic identity, trace moments and 45-digit root bisection rather than trusting the author's nested radicals. Historical proof and external static Peierls antecedents credited. Distinct AP16 finite result extends P6/AP8 exact scalar validation. No official or external review claim.

@@ -1,0 +1,17 @@
+{
+  "actual": "Holstein/chain_16_A_f8_w1_g1.5",
+  "path": "research/certified-Holstein-AP16-exact-separable-scalar/",
+  "status": "exact finite class minimum sharpened, prior strict exclusion already known; author peer pending",
+  "files": {
+    "prelock.json": "1bb86e42528ad0dbd7f7289318ad2e1408d3141f",
+    "README.md": "1fa9fe2b773dc17200ed3ce2822f5b485d68b32b",
+    "verify.js": "9fc003c5f8ae834fad807fd57847fbe650c48d03",
+    "rows.json": "c6297233170dc123157d57d48fa8513ddc7e84c3",
+    "source-receipt.json": "819cc46701eff70dd0489237a3852711e29a7e53"
+  },
+  "priorPhysical": {
+    "L": "91ff47aef4d0052c23683e5b7ca0ae3489f813a4",
+    "U": "09c3f8514d788ad5ab9636bc99cd060b97221df0"
+  },
+  "priorClass": "fb4cb9adbc1f3ca734efc5236ecd29551c3d82d9"
+}

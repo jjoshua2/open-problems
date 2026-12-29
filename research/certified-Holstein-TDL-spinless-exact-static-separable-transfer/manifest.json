@@ -1,0 +1,11 @@
+{
+  "path": "research/certified-Holstein-TDL-spinless-exact-static-separable-transfer/",
+  "files": {
+    "README.md": "fa72b9aa6146f41444e793c84f5c402941e9ddd5",
+    "verify.js": "47d6390392e9183b7605a39c55f784f977b35887",
+    "rows.json": "5241471bc8b1db907881ba9aaf48b9c23730c626",
+    "source.json": "18f3f04f870a3fd23e1a468d77b66d8b04e845ac",
+    "prelock.md": "8dc8c7772c8f70f9201c088205ea69d7ce8117bf",
+    "prior-reconciliation.json": "18a28753b99e42a86fe2cda8386f2cbe59883a03"
+  }
+}
