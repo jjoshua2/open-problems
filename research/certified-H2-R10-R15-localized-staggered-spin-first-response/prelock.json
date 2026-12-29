@@ -1,0 +1,14 @@
+{
+  "actual": [
+    "Hchain/chain_2_O_R10_none",
+    "Hchain/chain_2_O_R15_none"
+  ],
+  "source": [
+    "dafe8d464b069e7c3624cac6dd84a3ca989df737",
+    "77e250eba936ea906cee3f46def79357d632c21e"
+  ],
+  "priorOccupancy": "5e379c31661ea897aecdde291737b5a8a91f8d18 peer1dbf5544b55dd728da4be48ca3b91c2915adfc4f",
+  "priorPoles": "4485e8de665858d2fffeec8970d8d07df71564a9; R15 strengthened6dcc88a1ddf47a46f7f1eec534c565e5503e28e4",
+  "profiles": "Nuclear axis z relative midpoint; O=sum_i clip(z_i/a,-1,1)*S_i^z (S_z=σ_z/2) bounded norm1, fixed R10 ball radius3/a2; R15 radius4.5/a3. Localized gradient form fsum≤(1-p)/(4a²), m0≥p; first weight≥p−fsum/higher pole, χ≥2w_first/Δ_upper. Same operator generic global gradient bound 1/(4a²) and uniform ΣS_z dark, no other scan.",
+  "gate": "R10 first absolute weight≥.65 and static≥1e4 Ha^-1; R15 first weight≥.95 and static≥1e7 Ha^-1. Report matched global-gradient improvement, no additional ratio threshold, no fixed numerical Δ lower or finite-field claim."
+}

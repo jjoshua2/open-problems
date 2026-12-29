@@ -1698,3 +1698,8 @@ Actual analytic two-electron dot ω1 ground E3: all angular blocks p_±m strictl
 ## Resource-guarded tV residual selection: smaller support fits, matched advantage survives
 
 Actual P36 N13 V10 larger top32768 run was stopped at directed hop8,000,018 (hard cap8M), energy UNSCORED, independently same stop. [Structural receipt](research/tV-P36-N13-V10-second-residual-resource-unscored/independent/README.md). New prospectively locked top16384 test, same q and gates, completes 7,306,904 hops, Jacobi gain≥.014228883513 vs raw≥.009965780646, matched .004263102866 PASS, both material and nominal stretch NONWIN. Preserve the resource failure separately from the scientific nonwins; no retuning, cap expansion, truncated physical H or joint score. Full component matrices and exact selected fragments retained. [Independent FULL PASS](research/certified-tV-P36-N13-V10-second-residual-top16384/independent/README.md).
+
+
+## Localized magnetic gradients concentrate first triplet spectral weight (December 29 UTC)
+
+Actual stretched H2 R10/R15: fixed clipped regional spin field O=Σ clip(z/a)S_z, a=2,3 bohr. Opposite-ball localization reduces gradient f-sum upper and certifies first-triplet weight ≥.702211/.969286, static χ lower≥29593.44/23464625.12 Ha⁻¹. All prelocked gates pass; same-observable global upper misses first-weight gates but passes χ controls, uniform total S_z exactly dark. Transfer of localization plus higher-pole sum rule yields meaningful first-line weight rather than simply gap-based response. Independent full weak form and exact ticks verified. No actual ratio, exact response, finite field or phase. [Independent FULL PASS](research/certified-H2-R10-R15-localized-staggered-spin-first-response/independent/README.md).

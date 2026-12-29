@@ -1,0 +1,11 @@
+{
+  "author": "238756de13b09e30f234bff422e1fd2a5adac4bd",
+  "path": "research/certified-H2-R10-R15-localized-staggered-spin-first-response/",
+  "verdict": "independent FULL PASS",
+  "files": {
+    "independent/README.md": "de63bb635bf75867ffcceae3f0a029f2504c73b4",
+    "independent/alternate.js": "9a316e0b1a5bd7dcc9cabb21431dd871adbd7a2f",
+    "independent/rows.json": "5aedf50d3f77d1088493b3937f4e8b14ecaa7363",
+    "independent/source.json": "b08ddc35bc64939a50480c8c27b933d783ccda1a"
+  }
+}

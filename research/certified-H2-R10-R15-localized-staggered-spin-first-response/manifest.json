@@ -1,0 +1,15 @@
+{
+  "actual": [
+    "Hchain/chain_2_O_R10_none",
+    "Hchain/chain_2_O_R15_none"
+  ],
+  "path": "research/certified-H2-R10-R15-localized-staggered-spin-first-response/",
+  "status": "candidate PASS pending independent",
+  "files": {
+    "prelock.json": "328d7adefc0b017be94f5711263309db22df0fad",
+    "README.md": "8bd3f92d50636294c8885b47829378e1b653884a",
+    "verify.js": "c04ee86bd1cbe789cc52be46c2f4e05ad533e515",
+    "rows.json": "5aedf50d3f77d1088493b3937f4e8b14ecaa7363",
+    "source.json": "b08ddc35bc64939a50480c8c27b933d783ccda1a"
+  }
+}

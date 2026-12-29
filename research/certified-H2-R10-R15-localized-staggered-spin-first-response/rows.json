@@ -1,0 +1,43 @@
+{
+  "scale": "1000000000000000",
+  "rows": [
+    {
+      "R": 10,
+      "a": "2",
+      "p": "775532376000000",
+      "pole": "191339013640000",
+      "gap": "47457208000",
+      "localFsumUpper": "14029226500000",
+      "globalFsumUpper": "62500000000000",
+      "firstWeightLower": "702211069314497",
+      "globalControlFirstWeightLower": "448887021187037",
+      "firstWeightGain": "253324048127460",
+      "chiLower": "29593442130624161455",
+      "globalControlChiLower": "18917548676147867780",
+      "chiGain": "10675893454476293675",
+      "weightPass": true,
+      "chiPass": true,
+      "uniformWeight": "0",
+      "uniformChi": "0"
+    },
+    {
+      "R": 15,
+      "a": "3",
+      "p": "973075434000000",
+      "pole": "197380610247000",
+      "gap": "82616814",
+      "localFsumUpper": "747904611112",
+      "globalFsumUpper": "27777777777778",
+      "firstWeightLower": "969286284649538",
+      "globalControlFirstWeightLower": "832343384671461",
+      "firstWeightGain": "136942899978077",
+      "chiLower": "23464625122182465181966",
+      "globalControlChiLower": "20149491232413319642173",
+      "chiGain": "3315133889769145539793",
+      "weightPass": true,
+      "chiPass": true,
+      "uniformWeight": "0",
+      "uniformChi": "0"
+    }
+  ]
+}
