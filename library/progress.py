@@ -74,7 +74,7 @@ def ours():
     for r in rows:
         if r["status"] not in ("entered", "not submitted", "started"):
             sys.exit(f"{r['instance_id']}: unknown status {r['status']!r}")
-        if r["evidence"] not in ("", "sampling", "short run", "passed", "deterministic", "accelerated", "warm-up review",
+        if r["evidence"] not in ("", "sampling", "sampling with unreliable sigma", "short run", "passed", "deterministic", "accelerated", "warm-up review",
                                    "first twice", "patched first twice", "patched two seeds", "patched pair"):
             sys.exit(f"{r['instance_id']}: unknown evidence {r['evidence']!r}")
     return {r["instance_id"]: r for r in rows}
@@ -94,10 +94,12 @@ def table(api):
         listed, lsig = bv.get("energy_per_site"), bv.get("sigma_per_site")
         official = [e for e in verified[i] if e["team"] == US]
         e, s = (num(r["energy"]), num(r["sigma"])) if r else (None, None)
+        unreliable = r is not None and r["evidence"] == "sampling with unreliable sigma"
         if official:
             stage = "official"
             best = min(official, key=lambda x: x["energy_per_site"])
             if e is None or best["energy_per_site"] <= e or r["pr"] == "" or r["status"] != "entered":
+                unreliable = False  # independent organizer measurement replaces the estimate
                 e, s = best["energy_per_site"], best["sigma_per_site"]
         elif r and r["status"] == "entered":
             stage = "passed" if r["evidence"] in ("passed", "deterministic") else "entered"
@@ -112,7 +114,8 @@ def table(api):
             ref, rsig = before.get("energy_per_site"), before.get("sigma_per_site")
         if e is not None and ref is not None and t["model"] != "Impurity":
             gain = 100 * (ref - e) / abs(ref)
-            below = ref - e > 2 * math.hypot(s or 0, rsig or 0)
+            if not unreliable:
+                below = ref - e > 2 * math.hypot(s or 0, rsig or 0)
         out.append(dict(
             instance_id=i, family=t["model"], stage=stage,
             verifier_can_score=t["verifier"]["supported"],
@@ -374,7 +377,7 @@ def section(rows, tried, cells, date):
          "- **\"Started\"** means an open claim, or a state of ours that isn't entered.", "",
          picture("gains", "How far our energies lie below the listed value, by family, on a logarithmic percent scale"), "",
          "A large gain can mean an old or weak listed value as much as a good state of ours. "
-         "Not drawn: first states with no value to beat, energies less than 2 standard errors below the listed value, "
+         "The graph omits entries with unreliable uncertainties, entries without a target, gains of at most two standard errors, "
          "and impurity models, which require full-precision total energies for these comparisons.", "",
          picture("ideas", "Recorded experiments on the electron gas by number of electrons, split by outcome"), "",
          f"{len(tried)} experiments are recorded, and {named} name an electron-gas cell size. "

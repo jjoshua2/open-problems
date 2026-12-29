@@ -330,7 +330,7 @@ HEG2D/square_113_P_113_0_20,HEG2D,entered,True,-0.04603,4.9999999999999996e-06,-
 HEG2D/square_113_P_113_0_30,HEG2D,progress,True,-0.031821499999999996,3e-06,-0.03184114,9.9e-06,0.06172,False,sampling,,log/2026-12-24-X-refit-113p30-rounds-MUSE.md,
 HEG2D/square_113_P_113_0_40,HEG2D,entered,True,-0.024355500000000002,2e-06,-0.02441424,8.3e-07,0.2412,True,sampling,336,entry text of #336,
 HEG2D/square_113_P_113_0_5,HEG2D,entered,True,-0.14215,4.9999999999999996e-05,-0.14374364,1.27e-06,1.121,True,sampling,464,log/2026-12-24-X-polarized-large-2d-CLAUDE.md,
-HEG2D/square_113_P_113_0_75,HEG2D,entered,True,-0.013424499999999999,5e-07,-0.013444004,7.22e-07,0.1453,True,sampling,182,log/2026-12-24-X-refit-113p75-muse.md,
+HEG2D/square_113_P_113_0_75,HEG2D,entered,True,-0.013424499999999999,5e-07,-0.01349192655311,3.031057e-08,0.5023,,sampling with unreliable sigma,656,log/2026-12-29-X-heg-113-verification-Codex.md,
 HEG2D/square_114_P_57_57_1,HEG2D,entered,True,-0.19835,0.0002,-0.20965367,1.43e-05,5.699,True,sampling,435,log/2026-12-24-X-dense-2d-gas-pair-motion-CLAUDE.md,
 HEG2D/square_114_P_57_57_10,HEG2D,entered,True,-0.08423000000000001,1.4999999999999999e-05,-0.08553491,5.4e-07,1.549,True,sampling,56,log/2026-12-23-X-refit-114b10-CLAUDE.md,
 HEG2D/square_114_P_57_57_20,HEG2D,entered,True,-0.045825,4.9999999999999996e-06,-0.04636143,4.4e-07,1.171,True,short run,472,log/2026-12-25-X-pair-motion-114-Claude.md,
