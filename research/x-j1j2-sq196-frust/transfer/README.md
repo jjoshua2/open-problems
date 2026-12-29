@@ -2,7 +2,9 @@
 
 [Square verification package](entry/README.md) · [Selection plan](PLAN.md) · [All results](TABLES.md) · [Fresh transfer runs](confirmation.json) · [Square 196](square196.json)
 
-These are research estimates. No existing entry, verifier or submission was changed. The upstream attempt did not yield a scorecard.
+**Follow-up.** [Full local verifier checks for pyrochlore 64 and shuriken 96](full/README.md) · [Six more first-order comparisons and four exploratory tests](extend/README.md) · [Square 196 CPU preflight](entry/README.md#square-196-cpu-preflight)
+
+The original study below reports our own sampling results. No existing entry, verifier or submission was changed. The original square 196 attempt did not yield a scorecard.
 
 ## Two records against the research index
 

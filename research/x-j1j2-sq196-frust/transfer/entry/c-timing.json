@@ -1,0 +1,58 @@
+{
+  "sha256": {
+    "state.npz": "53b5386d6b189083ffbf030ed37c4ecc4cfb3cd1b9888929bb3fab9c82a8fdfb",
+    "square.cpp": "a6afc080ef46e499b7d53d0e0102b152f449f8c42d1b3a4b88a84e181e559aaa",
+    "square.dat": "039394b162d6515b12487bc8bcfcd92bc95d54c2b9f26a741a13e30dc61f34a0",
+    "square.so": "5afb00a86c62a6454afc743d1b49b7a675129e0ec47ad93e824eb53ceb7f3297"
+  },
+  "threads": "9",
+  "ref-57013": {
+    "n": 132,
+    "max_log_error": 4.885839643975487e-08,
+    "max_phase_error": 0.0,
+    "order_exact": true
+  },
+  "nodes": {
+    "n": 3,
+    "max_log_error": 2.842170943040401e-14,
+    "max_phase_error": 0.0,
+    "order_exact": true
+  },
+  "seconds_4096": [
+    0.22261936500035517,
+    0.19012497600124334,
+    0.25978222800040385,
+    0.214571127000454,
+    0.17884445800154936
+  ],
+  "median_rows_s": 19089.241209938435,
+  "proposal_hours": 2.990644685659661,
+  "isolated": {
+    "info": {
+      "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it",
+      "transport": "log psi over a pipe"
+    },
+    "seconds_4096": [
+      0.22812940599942522,
+      0.2268771580002067,
+      0.20787640700109478,
+      0.20839863299988792,
+      0.22860006200062344,
+      0.20123056800002814,
+      0.2277524839992111,
+      0.23399066199999652,
+      0.22808729000098538,
+      0.21622992099946714,
+      0.25382686799821386,
+      0.2864151829999173
+    ],
+    "rows_s": 17890.27373175689,
+    "max_conn_size": 785,
+    "rows_short_burn": 12845056,
+    "rows_production": 205520896,
+    "rows_padded_energy": 51445760,
+    "projected_hours": 4.189298548559304,
+    "min_rate_4h": 18736.924444444445,
+    "corrected_burn_alone_hours": 51.057139658127674
+  }
+}

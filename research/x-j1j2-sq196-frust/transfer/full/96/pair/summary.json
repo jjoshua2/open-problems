@@ -1,0 +1,27 @@
+{
+  "mode": "local upstream",
+  "passed": true,
+  "problems": [],
+  "energy_per_site": -0.4400944635974767,
+  "sigma_per_site": 1.1285278730211857e-05,
+  "agreement_sigmas": 1.3513408290722344,
+  "warnings": [
+    [
+      "tails"
+    ],
+    [
+      "rhat",
+      "thermalisation",
+      "tails",
+      "modes"
+    ]
+  ],
+  "unreliable_sigma_seeds": [],
+  "burn_cap_seeds": [],
+  "skipped_kernel_check_seeds": [],
+  "nonfinite_fields_by_sampler": [
+    {},
+    {}
+  ],
+  "sampling_warning": "The pinned upstream sampler can skip lattice burn-in with NetKet 3.22.4. A pass here only reproduces upstream. Check the same state with research-stable."
+}

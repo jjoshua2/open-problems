@@ -1,0 +1,52 @@
+{
+ "instance_id": "Heisenberg/shuriken_96_P",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "measurements": [
+  {
+   "seed": 300429371,
+   "energy_per_site": -0.4401087867578046,
+   "sigma_per_site": 1.548228037144166e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 2976.030183957,
+   "state_hash": "852f74152e423cf7",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  },
+  {
+   "seed": 79627241,
+   "energy_per_site": -0.44007822623357323,
+   "sigma_per_site": 1.648440451554115e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 320.6846229720013,
+   "state_hash": "852f74152e423cf7",
+   "variant": "second",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "second"
+ ],
+ "second_sampler": true,
+ "agreement_sigmas": 1.3513408290722344,
+ "energy_per_site": -0.4400944635974767,
+ "sigma_per_site": 1.1285278730211857e-05,
+ "energy_total": -168.99627402143108,
+ "sigma_total": 0.004333547032401353,
+ "target": {
+  "energy_per_site": -0.4382598958333333,
+  "sigma_per_site": 1.2499999999999999e-05,
+  "method": "VMC",
+  "reference": "[paper](https://doi.org/10.1126/science.adg9774) (Wu et al., Science 386, 296 (2024), arXiv:2302.04919: VarBench dataset, number uploaded by Nikita Astrakhantsev on 2021-09-15, commit 9d01a77; method: Astrakhantsev et al., Phys. Rev. B 104, L220408 (2021), arXiv:2110.08198, which shows this energy only as a plotted point (Fig. 4))"
+ },
+ "gap": -0.004186027016355372,
+ "new_record": true,
+ "below_estimates": [],
+ "problems": [],
+ "verified": true,
+ "claim_ready": true
+}

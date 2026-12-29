@@ -1,0 +1,45 @@
+{
+  "seeds": [
+    300429371,
+    79627241
+  ],
+  "instance_id": "Heisenberg/shuriken_96_P",
+  "inputs": [
+    "--state",
+    "c:host.so",
+    "--params",
+    "96/state.dat",
+    "--chunk-size",
+    "4096",
+    "--host-chunk",
+    "8192"
+  ],
+  "provenance": {
+    "instance_sha256": "1aa8f7db732887139aace25604b8c2e07843ef2f95ae5a8ce0075a14fcd3bc7d",
+    "verifier_commit": "83528b6fd8fe40032b6ff8f5d33c30b8a3db42be",
+    "dependencies": {
+      "python": "3.13.5",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "netket": "3.22.4",
+      "jax": "0.8.3",
+      "jaxlib": "0.8.3",
+      "flax": "0.12.6",
+      "h5py": null
+    },
+    "framework": "c",
+    "entry_point": null,
+    "state_file_sha256": "7e88c1251ca5f19871edc3bb350d158405781a19234a80dd7e35da6db4c3e610",
+    "checkpoint_sha256": "160ac17fb0549c31c419b9e53a6f30ebf32f5f2b9797a6c87a2e558ebc96ae7b",
+    "kernel_sha256": null,
+    "refresh": false,
+    "spin_burn": null,
+    "spin_chains": null
+  },
+  "instance_file": "../instances/Heisenberg/shuriken_96_P.json",
+  "reference_file": "../checks/c-shuriken_96-70219.npz",
+  "reference_sha256": "219bfd49aa48f40f608148123b7215e35ceb115de556e1b720bde48c995f2f4f",
+  "mode": "local upstream",
+  "max_hours": 4,
+  "sampling_warning": "The pinned upstream sampler can skip lattice burn-in with NetKet 3.22.4. A pass here only reproduces upstream. Check the same state with research-stable."
+}

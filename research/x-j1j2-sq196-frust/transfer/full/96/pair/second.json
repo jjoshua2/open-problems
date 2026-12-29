@@ -1,0 +1,175 @@
+{
+ "instance_id": "Heisenberg/shuriken_96_P",
+ "state": "96/state.dat",
+ "sampler": "second sampler: Metropolis exchange on the J1 and J2 bonds, 1024 chains, no tempering",
+ "energy_total": -168.99003887369213,
+ "sigma_total": 0.006330011333967801,
+ "energy_per_site": -0.44007822623357323,
+ "sigma_per_site": 1.648440451554115e-05,
+ "variance_total": 2.417931585501469,
+ "v_score": 0.008128174707942757,
+ "einf": 0.0,
+ "dof": 96,
+ "status": "warn",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 1024"
+  },
+  {
+   "name": "rhat",
+   "status": "warn",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0192"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 63716, tail 60902, IAT 0.99"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.05"
+  },
+  {
+   "name": "thermalisation",
+   "status": "warn",
+   "detail": "Geweke z +1.23, halves z +0.31, MSER cut 16.7% (z -0.03)"
+  },
+  {
+   "name": "tails",
+   "status": "warn",
+   "detail": "Hill tail index 2.15 (sqrt-n 2.15, 0.1% 2.34)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 0.9844, chain min 0.9844, last/first 1.07, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "warn",
+   "detail": "high-log|psi| chains 0.011 at +1.09, weight 0.0954"
+  }
+ ],
+ "values": {
+  "e_rhat": 1.0065152747044728,
+  "e_rhat_bulk": 1.0011176185628956,
+  "e_rhat_folded": 1.0065152747044728,
+  "logabs_rhat": 1.0191972203989297,
+  "logabs_rhat_bulk": 1.0191972203989297,
+  "logabs_rhat_folded": 1.0052893769274593,
+  "ess_bulk": 63715.95499980549,
+  "ess_tail": 60902.44522241155,
+  "ess_raw": 66426.6477542767,
+  "iat": 0.9865920111222328,
+  "tau_netket": -0.006703994438883587,
+  "sigma": 0.006330011333967801,
+  "sigma_iat": 0.006033243256806301,
+  "sigma_blocking": 0.006225921763814738,
+  "sigma_chain_means": 0.006330011333967801,
+  "sigma_ratio_max_min": 1.0491888134672354,
+  "blocking_out_of_levels": false,
+  "geweke_z": 1.228235432533445,
+  "halves_z": 0.3110914379830223,
+  "mser_cut_fraction": 0.16666666666666666,
+  "mser_cut_steps": 10,
+  "mser_cut_z": -0.030700254956565663,
+  "alpha": 2.151606246944607,
+  "alpha_sqrt_n": 2.151606246944607,
+  "alpha_0p1pct": 2.3434696146181624,
+  "trim_1e-4_shift_iid_sigma": 0.45281407760526937,
+  "acceptance_mean": 0.984375,
+  "acceptance_chain_min": 0.984375,
+  "acceptance_last_over_first": 1.0666666666666667,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.0107421875,
+  "high_chain_delta_logabs": 1.0922108714372385,
+  "mode_weight": 0.09544980326665906,
+  "logabs_chain_median_spread": 2.967219631760962
+ },
+ "n_chains": 1024,
+ "n_steps": 64,
+ "n_samples": 65536,
+ "imag_max": 1.2905911561604407e-13,
+ "wall_s": 320.6846229720013,
+ "device": "TFRT_CPU_0",
+ "netket": "3.22.4",
+ "jax": "0.8.3",
+ "host": "e451413198bd",
+ "seed": 79627241,
+ "n_burn": 4096,
+ "record": {
+  "energy_total": -168.2918,
+  "sigma_total": 0.0048,
+  "energy_per_site": -0.4382598958333333,
+  "method": "VMC",
+  "bound_type": "variational",
+  "reference": "[paper](https://doi.org/10.1126/science.adg9774) (Wu et al., Science 386, 296 (2024), arXiv:2302.04919: VarBench dataset, number uploaded by Nikita Astrakhantsev on 2021-09-15, commit 9d01a77; method: Astrakhantsev et al., Phys. Rev. B 104, L220408 (2021), arXiv:2110.08198, which shows this energy only as a plotted point (Fig. 4))"
+ },
+ "margin_per_site": 0.0018183304002399314,
+ "z_vs_record": 87.89379674994912,
+ "beats_qmbl_bar": true,
+ "beats_project_bar": true,
+ "state_hash": "852f74152e423cf7",
+ "stop": "budget",
+ "kernel_checks": [
+  {
+   "n": 32,
+   "max_abs_diff": 0.0,
+   "max_rel": 0.0,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 0"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 0.0,
+   "max_rel": 0.0,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 1"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 0.0,
+   "max_rel": 0.0,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 2"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 0.0,
+   "max_rel": 0.0,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 3"
+  }
+ ],
+ "repeat_check": {
+  "n": 48,
+  "max_diff": 0.0,
+  "tol": 1e-08,
+  "pass": true
+ },
+ "local_energy": "verifier's own estimator over the connected elements (compiled), cross-checked against the unchunked one",
+ "variant": "second",
+ "budget_samples": 65536,
+ "sigma_target_per_site": null,
+ "qualified": true,
+ "__METRIC__": -0.44007822623357323,
+ "scorer": "qrec_verify.score v1.12",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "state_spec": "c:host.so",
+ "state_framework": "c",
+ "isolation": {
+  "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it",
+  "transport": "log psi over a pipe"
+ },
+ "host_calls": {
+  "calls": 11759,
+  "configurations": 23966088
+ }
+}
