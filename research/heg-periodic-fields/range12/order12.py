@@ -87,13 +87,14 @@ def job(idx):
                 ratios[arm+name]=ratio_rows(u,mass)
     forms={k:{k:1} for k in ratios}
     for a,b in DIRECTIONS:
-        for k in [s[len(a):] for s in ratios if s.startswith(a)]:
-            forms[a+'-'+b+k]={a+k:1,b+k:-1}
+        for field in [s[len(a):] for s in ratios if s.startswith(a)]:
+            forms[a+'-'+b+field]={a+field:1,b+field:-1}
     d=enrich(ratios,forms,time.monotonic()-tick)
     for f in ARMS+[a+'-'+b for a,b in DIRECTIONS]:
         values=lambda l:d['stats'][f+l]['value'][0]
         eq(values('Bragg'),sum(values(l) for l in SHELLS)+(1/n if f in ARMS else 0.),3.e-12)
     out=dict(**d,stamp=stamp,key=k,seconds=time.monotonic()-tick,peakKiB=resource.getrusage(0).ru_maxrss)
+    assert out['key']==c['key']
     compact(target,out)
     print(k,out['seconds'],out['stats']['Mixed-Widefar']['value'],flush=True)
     return out
@@ -103,6 +104,7 @@ def study(reps):
     out={}
     for n in (64,128):
         jobs={idx[1:]:job(idx) for idx in grid(reps,[n])}
+        assert len({d['key'] for d in jobs.values()})==len(jobs)
         v=panels(jobs)
         # Keep all by-job statistics. The pooled report singles out changes across
         # the direct, guided and twist averages to keep the serialized size small.
