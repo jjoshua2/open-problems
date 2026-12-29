@@ -1,0 +1,79 @@
+{
+ "instance_id": "Heisenberg/shuriken_96_P",
+ "verifier": "research-stable 2.7.0rc3 (based on QMBL v1.14.3)",
+ "measurements": [
+  {
+   "seed": 181109672,
+   "energy_per_site": -0.4400692357730715,
+   "sigma_per_site": 1.699817394867431e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 3251.9563046699986,
+   "state_hash": "852f74152e423cf7",
+   "variant": "first",
+   "verifier": "research-stable 2.7.0rc3 (based on QMBL v1.14.3)"
+  },
+  {
+   "seed": 181109683,
+   "energy_per_site": -0.4400847354585986,
+   "sigma_per_site": 1.5641076435161685e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 503.56243426999936,
+   "state_hash": "852f74152e423cf7",
+   "variant": "second",
+   "verifier": "research-stable 2.7.0rc3 (based on QMBL v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "second"
+ ],
+ "second_sampler": true,
+ "evidence": "research only",
+ "research": {
+  "instance_sha256": "1aa8f7db732887139aace25604b8c2e07843ef2f95ae5a8ce0075a14fcd3bc7d",
+  "verifier_sha256": "fe2e7d858df3174e80ff64f99dc7ef10aa39aa40848073b6717fb0b1f5e6b448",
+  "verifier_commit": "ffc393fd7aad81eb2eac5acd3d85ed73bbc514d7",
+  "dependencies": {
+   "python": "3.13.5",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "netket": "3.23.0",
+   "jax": "0.8.3",
+   "jaxlib": "0.8.3",
+   "flax": "0.12.6",
+   "h5py": "3.16.0"
+  },
+  "spin_guide_sha256": "e780a489a151b2eebbf0c60ef2fe619ad6ad015b5ad5cd6e95e593e6fd42a582",
+  "spin_compact": true,
+  "framework": "c",
+  "entry_point": null,
+  "state_file_sha256": "7e88c1251ca5f19871edc3bb350d158405781a19234a80dd7e35da6db4c3e610",
+  "checkpoint_sha256": "160ac17fb0549c31c419b9e53a6f30ebf32f5f2b9797a6c87a2e558ebc96ae7b",
+  "kernel_sha256": null,
+  "refresh": false,
+  "spin_burn": null,
+  "spin_chains": null
+ },
+ "problems": [],
+ "verified": true,
+ "claim_ready": true,
+ "new_record": true,
+ "unreliable_sigma_seeds": [],
+ "agreement_sigmas": 0.671000171820185,
+ "energy_per_site": -0.44007762896036223,
+ "sigma_per_site": 1.1509823187099028e-05,
+ "energy_total": -168.9898095207791,
+ "sigma_total": 0.004419772103846027,
+ "target": {
+  "energy_per_site": -0.4382598958333333,
+  "sigma_per_site": 1.2499999999999999e-05,
+  "method": "VMC",
+  "reference": "[paper](https://doi.org/10.1126/science.adg9774) (Wu et al., Science 386, 296 (2024), arXiv:2302.04919: VarBench dataset, number uploaded by Nikita Astrakhantsev on 2021-09-15, commit 9d01a77; method: Astrakhantsev et al., Phys. Rev. B 104, L220408 (2021), arXiv:2110.08198, which shows this energy only as a plotted point (Fig. 4))"
+ },
+ "gap": -0.004147614564578367,
+ "below_estimates": []
+}

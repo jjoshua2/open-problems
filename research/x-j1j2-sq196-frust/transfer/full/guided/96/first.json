@@ -1,0 +1,335 @@
+{
+ "instance_id": "Heisenberg/shuriken_96_P",
+ "state": "96/state.dat",
+ "sampler": "PT exchange on the J1 and J2 graph (distance <= 2), 256 chains x 16 replicas (determinant-guided burn, ordinary production)",
+ "energy_total": -168.98658653685945,
+ "sigma_total": 0.006527298796290936,
+ "energy_per_site": -0.4400692357730715,
+ "sigma_per_site": 1.699817394867431e-05,
+ "variance_total": 2.689962655699431,
+ "v_score": 0.009043010121219563,
+ "einf": 0.0,
+ "dof": 96,
+ "status": "warn",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 256"
+  },
+  {
+   "name": "rhat",
+   "status": "pass",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0039"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 60360, tail 59684, IAT 1.01"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.05"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z +0.42, halves z +0.61, MSER cut 0.0% (z +0.00)"
+  },
+  {
+   "name": "tails",
+   "status": "warn",
+   "detail": "Hill tail index 2.01 (sqrt-n 2.01, 0.1% 2.26)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 0.9961, chain min 0.9961, last/first 1.02, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "pass",
+   "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+  }
+ ],
+ "values": {
+  "e_rhat": 1.0009613789730643,
+  "e_rhat_bulk": 1.0008394316553384,
+  "e_rhat_folded": 1.0009613789730643,
+  "logabs_rhat": 1.003865029970476,
+  "logabs_rhat_bulk": 1.003865029970476,
+  "logabs_rhat_folded": 1.00082262178526,
+  "ess_bulk": 60359.605772304036,
+  "ess_tail": 59683.505921907956,
+  "ess_raw": 64612.655036323835,
+  "iat": 1.0142904662121852,
+  "tau_netket": 0.007145233106092608,
+  "sigma": 0.006527298796290936,
+  "sigma_iat": 0.006452296732160873,
+  "sigma_blocking": 0.006527298796290936,
+  "sigma_chain_means": 0.0062460592347113215,
+  "sigma_ratio_max_min": 1.0450267202105092,
+  "blocking_out_of_levels": false,
+  "geweke_z": 0.4237486267993508,
+  "halves_z": 0.6054331557233434,
+  "mser_cut_fraction": 0.0,
+  "mser_cut_steps": 0,
+  "mser_cut_z": 0.0,
+  "largest_draw_chain": 189,
+  "largest_draw_step": 55,
+  "largest_draw_total": -46.04592217947945,
+  "largest_draw_variance_share": 0.08573764626700915,
+  "alpha": 2.009053886489248,
+  "alpha_sqrt_n": 2.009053886489248,
+  "alpha_0p1pct": 2.2613749641534358,
+  "trim_1e-4_shift_iid_sigma": 0.687998740162142,
+  "acceptance_mean": 0.99609375,
+  "acceptance_chain_min": 0.99609375,
+  "acceptance_last_over_first": 1.0158730158730158,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.0,
+  "high_chain_delta_logabs": 0.0,
+  "mode_weight": 0.0,
+  "logabs_chain_median_spread": 1.2635443134872553
+ },
+ "n_chains": 256,
+ "n_steps": 256,
+ "n_samples": 65536,
+ "imag_max": 8.01972112128161e-14,
+ "wall_s": 3251.9563046699986,
+ "device": "TFRT_CPU_0",
+ "netket": "3.23.0",
+ "jax": "0.8.3",
+ "host": "e451413198bd",
+ "seed": 181109672,
+ "n_burn": 4112,
+ "record": {
+  "energy_total": -168.2918,
+  "sigma_total": 0.0048,
+  "energy_per_site": -0.4382598958333333,
+  "method": "VMC",
+  "bound_type": "variational",
+  "reference": "[paper](https://doi.org/10.1126/science.adg9774) (Wu et al., Science 386, 296 (2024), arXiv:2302.04919: VarBench dataset, number uploaded by Nikita Astrakhantsev on 2021-09-15, commit 9d01a77; method: Astrakhantsev et al., Phys. Rev. B 104, L220408 (2021), arXiv:2110.08198, which shows this energy only as a plotted point (Fig. 4))"
+ },
+ "margin_per_site": 0.00180933993973816,
+ "z_vs_record": 85.7528347406164,
+ "beats_qmbl_bar": true,
+ "beats_project_bar": true,
+ "state_hash": "852f74152e423cf7",
+ "stop": "budget",
+ "kernel_checks": [
+  {
+   "n": 32,
+   "max_abs_diff": 5.684341886080802e-14,
+   "max_rel": 3.361138228065934e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 0"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 5.684341886080802e-14,
+   "max_rel": 3.365945459580332e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 1"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 2.842170943040401e-14,
+   "max_rel": 1.6926685838228377e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 2"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 2.842170943040401e-14,
+   "max_rel": 1.6876057659880027e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 3"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 2.842170943040401e-14,
+   "max_rel": 1.675879277171272e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 4"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 2.842170943040401e-14,
+   "max_rel": 1.684175572123921e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 5"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 5.684341886080802e-14,
+   "max_rel": 3.369817227864315e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 6"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 2.842170943040401e-14,
+   "max_rel": 1.6822377221520266e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 7"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 5.684341886080802e-14,
+   "max_rel": 3.3717418096907495e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 8"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 5.684341886080802e-14,
+   "max_rel": 3.362262958873505e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 9"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 5.684341886080802e-14,
+   "max_rel": 3.341018421865636e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 10"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 3.1554436208840472e-30,
+   "max_rel": 1.8679715296305554e-32,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 11"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 5.684341886080802e-14,
+   "max_rel": 3.3631354597244855e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 12"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 5.684341886080802e-14,
+   "max_rel": 3.3568182294287877e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 13"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 5.684341886080802e-14,
+   "max_rel": 3.352943400889644e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 14"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 2.842170943040401e-14,
+   "max_rel": 1.685727111143478e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 15"
+  }
+ ],
+ "repeat_check": {
+  "n": 736,
+  "max_diff": 0.0,
+  "tol": 1e-08,
+  "pass": true
+ },
+ "local_energy": "netket generic, cross-checked",
+ "guided_burn": {
+  "sweeps": 4096,
+  "physical_accepted": 733302,
+  "physical_changed": 733302,
+  "inner_attempts": 1610612736,
+  "inner_accepted": 999563116,
+  "direct_attempts": 16777216,
+  "direct_accepted": 10617037,
+  "outer_accepted": 10785656,
+  "swaps": 8388608,
+  "swapped": 2436056,
+  "replays": 41457,
+  "max_drift": 0.03777424284997721,
+  "max_final_error": 9.999581607189612e-09,
+  "reference_paths": 4096,
+  "repeat_max": 0.0,
+  "replicas": 16,
+  "sites": 96,
+  "ordinary_extra": 16,
+  "guide_sha256": "e780a489a151b2eebbf0c60ef2fe619ad6ad015b5ad5cd6e95e593e6fd42a582",
+  "min_physical_changes": 2630,
+  "min_moves": 3480
+ },
+ "variant": "first",
+ "budget_samples": 65536,
+ "sigma_target_per_site": null,
+ "qualified": true,
+ "__METRIC__": -0.4400692357730715,
+ "scorer": "qrec_verify.score v1.12",
+ "spin_screen": false,
+ "aborted": false,
+ "abort_report": "guided/96/first.diagnostics.json",
+ "spin_advisories": [
+  "pct1_below_2",
+  "pct1_below_3",
+  "spikes",
+  "sqrt_below_2",
+  "sqrt_below_3"
+ ],
+ "verifier": "research-stable 2.7.0rc3 (based on QMBL v1.14.3)",
+ "research": {
+  "instance_sha256": "1aa8f7db732887139aace25604b8c2e07843ef2f95ae5a8ce0075a14fcd3bc7d",
+  "verifier_sha256": "fe2e7d858df3174e80ff64f99dc7ef10aa39aa40848073b6717fb0b1f5e6b448",
+  "verifier_commit": "ffc393fd7aad81eb2eac5acd3d85ed73bbc514d7",
+  "dependencies": {
+   "python": "3.13.5",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "netket": "3.23.0",
+   "jax": "0.8.3",
+   "jaxlib": "0.8.3",
+   "flax": "0.12.6",
+   "h5py": "3.16.0"
+  },
+  "spin_guide_sha256": "e780a489a151b2eebbf0c60ef2fe619ad6ad015b5ad5cd6e95e593e6fd42a582",
+  "spin_compact": true,
+  "framework": "c",
+  "entry_point": null,
+  "state_file_sha256": "7e88c1251ca5f19871edc3bb350d158405781a19234a80dd7e35da6db4c3e610",
+  "checkpoint_sha256": "160ac17fb0549c31c419b9e53a6f30ebf32f5f2b9797a6c87a2e558ebc96ae7b",
+  "kernel_sha256": null,
+  "refresh": false,
+  "spin_burn": null,
+  "spin_chains": null
+ },
+ "full_budget": true,
+ "evidence": "research",
+ "state_spec": "c:host.so",
+ "state_framework": "c",
+ "isolation": {
+  "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it",
+  "transport": "log psi over a pipe"
+ },
+ "host_calls": {
+  "calls": 40983,
+  "configurations": 153647256
+ }
+}

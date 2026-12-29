@@ -1,0 +1,79 @@
+{
+ "instance_id": "Heisenberg/pyrochlore-2x2x4_64_P",
+ "verifier": "research-stable 2.7.0rc3 (based on QMBL v1.14.3)",
+ "measurements": [
+  {
+   "seed": 181106452,
+   "energy_per_site": -0.4977910081462686,
+   "sigma_per_site": 3.132450435409231e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 1702.8105315089997,
+   "state_hash": "28b61ea79913e9f8",
+   "variant": "first",
+   "verifier": "research-stable 2.7.0rc3 (based on QMBL v1.14.3)"
+  },
+  {
+   "seed": 181106457,
+   "energy_per_site": -0.4978609251601305,
+   "sigma_per_site": 2.9812835449238356e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 196.6892424100006,
+   "state_hash": "28b61ea79913e9f8",
+   "variant": "second",
+   "verifier": "research-stable 2.7.0rc3 (based on QMBL v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "second"
+ ],
+ "second_sampler": true,
+ "evidence": "research only",
+ "research": {
+  "instance_sha256": "18d78a1dfc509a7a5a656a9382fbcaaff54c84ea461eb379a178fdaef46cd0e2",
+  "verifier_sha256": "fe2e7d858df3174e80ff64f99dc7ef10aa39aa40848073b6717fb0b1f5e6b448",
+  "verifier_commit": "ffc393fd7aad81eb2eac5acd3d85ed73bbc514d7",
+  "dependencies": {
+   "python": "3.13.5",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "netket": "3.23.0",
+   "jax": "0.8.3",
+   "jaxlib": "0.8.3",
+   "flax": "0.12.6",
+   "h5py": "3.16.0"
+  },
+  "spin_guide_sha256": "e76d12f52d0cf78a56becb7985c3d1df9a73c6493f31e7c5d0457578d6ee121c",
+  "spin_compact": true,
+  "framework": "c",
+  "entry_point": null,
+  "state_file_sha256": "7e88c1251ca5f19871edc3bb350d158405781a19234a80dd7e35da6db4c3e610",
+  "checkpoint_sha256": "498109d81f607458d5d8c76e886ec423979703d33b8f6bf968da4893b0c9b06e",
+  "kernel_sha256": null,
+  "refresh": false,
+  "spin_burn": null,
+  "spin_chains": null
+ },
+ "problems": [],
+ "verified": true,
+ "claim_ready": true,
+ "new_record": true,
+ "unreliable_sigma_seeds": [],
+ "agreement_sigmas": 1.6168086195010078,
+ "energy_per_site": -0.4978276943502114,
+ "sigma_per_site": 2.1595498588831103e-05,
+ "energy_total": -127.44388975365412,
+ "sigma_total": 0.005528447638740762,
+ "target": {
+  "energy_per_site": -0.4924,
+  "sigma_per_site": 0.0002,
+  "method": "VMC",
+  "reference": "N. Astrakhantsev, T. Westerhout, A. Tiwari, K. Choo, A. Chen, M. H. Fischer, G. Carleo & T. Neupert, Broken-Symmetry Ground States of the Heisenberg Model on the Pyrochlore Lattice, Phys. Rev. X 11, 041021 (2021), arXiv:2101.08787, doi:10.1103/PhysRevX.11.041021"
+ },
+ "gap": -0.011022937348114131,
+ "below_estimates": []
+}

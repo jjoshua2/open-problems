@@ -1,0 +1,103 @@
+{
+  "first": {
+    "seed": 134,
+    "energy": -1.1795521168724132,
+    "sigma": 0.0006415821826806318,
+    "samples": 65536,
+    "verified_trace": "f2006f53306a7e2ded468e15441226c0be08bb6e4a607de6b89339f0b6751451",
+    "tail_stability": {
+      "samples": 65536,
+      "chains": 256,
+      "steps": 256,
+      "concentration": {
+        "draw_share": 0.00018039091770168488,
+        "chain_share": 0.004604235743303526,
+        "chain": 7,
+        "draw": 19,
+        "max_variance_chain": 16
+      },
+      "warnings": [],
+      "seed": 204711,
+      "partitions": 16,
+      "pools": 32,
+      "half_sizes": [
+        32768,
+        32768
+      ],
+      "hill": {
+        "sqrt": {
+          "valid": 32,
+          "unresolved": 0,
+          "below_two": 0,
+          "p10": 304.01634552408757,
+          "median": 443.35717055596103,
+          "p90": 760.0408638102189
+        }
+      }
+    }
+  },
+  "second": {
+    "seed": 135,
+    "energy": -1.1802913840155775,
+    "sigma": 0.0006935689417226427,
+    "samples": 65536,
+    "verified_trace": "655befce4c6c98deb442c30108393c535d9f61acd94cdfc78e573571ca4556f4",
+    "tail_stability": {
+      "samples": 65536,
+      "chains": 1024,
+      "steps": 64,
+      "concentration": {
+        "draw_share": 0.00018239526028121145,
+        "chain_share": 0.0016139089022162456,
+        "chain": 23,
+        "draw": 26,
+        "max_variance_chain": 292
+      },
+      "warnings": [],
+      "seed": 204711,
+      "partitions": 16,
+      "pools": 32,
+      "half_sizes": [
+        32768,
+        32768
+      ],
+      "hill": {
+        "sqrt": {
+          "valid": 32,
+          "unresolved": 0,
+          "below_two": 0,
+          "p10": 190.0102159525574,
+          "median": 235.25074356030916,
+          "p90": 304.01634552409183
+        }
+      }
+    }
+  },
+  "summary": {
+    "mode": "research",
+    "passed": true,
+    "problems": [],
+    "energy_per_site": -1.1798930091847768,
+    "sigma_per_site": 0.0004709746570283888,
+    "agreement_sigmas": 0.7824507499699467,
+    "warnings": [
+      [],
+      []
+    ],
+    "unreliable_sigma_seeds": [],
+    "burn_cap_seeds": [],
+    "skipped_kernel_check_seeds": [],
+    "nonfinite_fields_by_sampler": [
+      {},
+      {}
+    ],
+    "exact_check": {
+      "reference_total": -12.784906442999322,
+      "difference_total": 0.9859763511515531,
+      "allowance_total": 0.014129239710851666,
+      "rule": "3 sigma",
+      "below": false
+    }
+  },
+  "revision": "03ba50d9b13388db53bcb1357279c8b19f5c429c"
+}

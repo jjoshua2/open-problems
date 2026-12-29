@@ -1,0 +1,87 @@
+[score] Heisenberg/shuriken_96_P: second sampler: Metropolis exchange on the J1 and J2 bonds, 64 chains, no tempering; budget 262144 samples; cap 4.0 h; seed 319628073
+[score] burn-in 256/4096 sweeps per chain, 0.7 min
+[score] burn-in 512/4096 sweeps per chain, 1.4 min
+[score] burn-in 768/4096 sweeps per chain, 2.1 min
+[score] burn-in 1024/4096 sweeps per chain, 2.8 min
+[score] burn-in 1280/4096 sweeps per chain, 3.5 min
+[score] burn-in 1536/4096 sweeps per chain, 4.1 min
+[score] burn-in 1792/4096 sweeps per chain, 5.0 min
+[score] burn-in 2048/4096 sweeps per chain, 5.7 min
+[score] burn-in 2304/4096 sweeps per chain, 6.3 min
+[score] burn-in 2560/4096 sweeps per chain, 6.9 min
+[score] burn-in 2816/4096 sweeps per chain, 7.7 min
+[score] burn-in 3072/4096 sweeps per chain, 8.3 min
+[score] burn-in 3328/4096 sweeps per chain, 9.1 min
+[score] burn-in 3584/4096 sweeps per chain, 9.9 min
+[score] burn-in 3840/4096 sweeps per chain, 10.5 min
+[score] burn-in 4096/4096 sweeps per chain, 11.2 min
+[score] local-energy check (block 0): max |dE| 0.00e+00, pass True
+[spin] block 1: sqrt_below_2 (see tail/ordinary/report.json)
+[spin] block 1: spikes (see tail/ordinary/report.json)
+[spin] block 2: sqrt_below_3 (see tail/ordinary/report.json)
+[spin] block 2: pct1_below_3 (see tail/ordinary/report.json)
+[score] 4096 samples, 11.7 min, E_total -169.006765, sigma_total 0.0271
+[score] 8192 samples, 12.0 min, E_total -169.015358, sigma_total 0.017
+[score] 12288 samples, 12.4 min, E_total -169.016148, sigma_total 0.0177
+[score] 16384 samples, 12.8 min, E_total -169.017608, sigma_total 0.0122
+[score] 20480 samples, 13.2 min, E_total -169.011699, sigma_total 0.012
+[score] 24576 samples, 13.6 min, E_total -169.007639, sigma_total 0.0125
+[score] 28672 samples, 13.8 min, E_total -169.001998, sigma_total 0.0124
+[score] 32768 samples, 14.1 min, E_total -169.004925, sigma_total 0.0084
+[score] 36864 samples, 14.4 min, E_total -169.001293, sigma_total 0.00838
+[score] 40960 samples, 14.7 min, E_total -169.002482, sigma_total 0.00841
+[score] 45056 samples, 15.0 min, E_total -169.003531, sigma_total 0.00857
+[score] 49152 samples, 15.3 min, E_total -169.001775, sigma_total 0.00873
+[score] 53248 samples, 15.6 min, E_total -168.998919, sigma_total 0.00861
+[score] 57344 samples, 15.9 min, E_total -168.996876, sigma_total 0.00864
+[score] 61440 samples, 16.1 min, E_total -168.995822, sigma_total 0.00863
+[score] 65536 samples, 16.4 min, E_total -168.996745, sigma_total 0.00587
+[score] 69632 samples, 16.6 min, E_total -168.996291, sigma_total 0.00602
+[score] 73728 samples, 16.9 min, E_total -168.995424, sigma_total 0.00599
+[score] 77824 samples, 17.2 min, E_total -168.997423, sigma_total 0.00606
+[score] 81920 samples, 17.5 min, E_total -168.996166, sigma_total 0.00615
+[score] 86016 samples, 17.7 min, E_total -168.997926, sigma_total 0.00619
+[score] 90112 samples, 18.0 min, E_total -168.997217, sigma_total 0.00625
+[score] 94208 samples, 18.3 min, E_total -168.998067, sigma_total 0.00612
+[score] 98304 samples, 18.6 min, E_total -168.997109, sigma_total 0.00615
+[score] 102400 samples, 18.8 min, E_total -168.996028, sigma_total 0.00645
+[score] 106496 samples, 19.1 min, E_total -168.995910, sigma_total 0.00642
+[score] 110592 samples, 19.4 min, E_total -168.995979, sigma_total 0.00614
+[score] 114688 samples, 19.7 min, E_total -168.995847, sigma_total 0.00611
+[score] 118784 samples, 20.0 min, E_total -168.995247, sigma_total 0.00603
+[score] 122880 samples, 20.2 min, E_total -168.995266, sigma_total 0.00609
+[score] 126976 samples, 20.5 min, E_total -168.995114, sigma_total 0.00609
+[score] 131072 samples, 20.8 min, E_total -168.994963, sigma_total 0.0043
+[score] 135168 samples, 21.1 min, E_total -168.994984, sigma_total 0.00428
+[score] 139264 samples, 21.4 min, E_total -168.994827, sigma_total 0.00428
+[score] 143360 samples, 21.6 min, E_total -168.994530, sigma_total 0.0043
+[score] 147456 samples, 21.9 min, E_total -168.995057, sigma_total 0.00423
+[score] 151552 samples, 22.2 min, E_total -168.994261, sigma_total 0.00422
+[score] 155648 samples, 22.5 min, E_total -168.995270, sigma_total 0.00419
+[score] 159744 samples, 22.8 min, E_total -168.996339, sigma_total 0.00448
+[score] 163840 samples, 23.1 min, E_total -168.994874, sigma_total 0.00442
+[score] 167936 samples, 23.4 min, E_total -168.994771, sigma_total 0.00438
+[score] 172032 samples, 23.8 min, E_total -168.995251, sigma_total 0.0043
+[score] 176128 samples, 24.1 min, E_total -168.995847, sigma_total 0.00431
+[score] 180224 samples, 24.4 min, E_total -168.996094, sigma_total 0.00432
+[score] 184320 samples, 24.9 min, E_total -168.995736, sigma_total 0.00441
+[score] 188416 samples, 25.2 min, E_total -168.995826, sigma_total 0.00441
+[score] 192512 samples, 25.7 min, E_total -168.994873, sigma_total 0.00426
+[score] 196608 samples, 26.5 min, E_total -168.994308, sigma_total 0.00416
+[score] 200704 samples, 27.3 min, E_total -168.994821, sigma_total 0.00426
+[score] 204800 samples, 28.5 min, E_total -168.995332, sigma_total 0.00419
+[score] 208896 samples, 29.9 min, E_total -168.995754, sigma_total 0.00458
+[score] 212992 samples, 31.3 min, E_total -168.995989, sigma_total 0.00447
+[score] 217088 samples, 32.5 min, E_total -168.995973, sigma_total 0.00459
+[score] 221184 samples, 33.1 min, E_total -168.995910, sigma_total 0.00449
+[score] 225280 samples, 33.5 min, E_total -168.995866, sigma_total 0.00457
+[score] 229376 samples, 33.9 min, E_total -168.997229, sigma_total 0.00449
+[score] 233472 samples, 34.2 min, E_total -168.996930, sigma_total 0.00459
+[score] 237568 samples, 34.6 min, E_total -168.997107, sigma_total 0.00462
+[score] 241664 samples, 35.0 min, E_total -168.996236, sigma_total 0.00462
+[score] 245760 samples, 35.5 min, E_total -168.996037, sigma_total 0.0045
+[score] 249856 samples, 35.9 min, E_total -168.996387, sigma_total 0.00468
+[score] 253952 samples, 36.4 min, E_total -168.996084, sigma_total 0.00465
+[score] 258048 samples, 36.8 min, E_total -168.996165, sigma_total 0.00458
+[score] 262144 samples, 37.4 min, E_total -168.996221, sigma_total 0.00326
+[score] screen E/site -0.44009432 +- 8.5e-06, status warn, qualified True, 262144 samples, 0.62 h
