@@ -2375,3 +2375,12 @@ Actual tV/chain_32_P_16_4 literal periodic N16 t1 V4. Strongest frozen prior ran
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | tV/chain_32_P_16_4 | −7.361910427989 t | −7.361910427989 | Exact full H²A quadratic Krylov rank3 finite-span upper |
+
+
+## Actual tV P32 V2 full-H factorized Krylov heldout transfer (December 29 UTC)
+
+Actual tV/chain_32_P_16_2 literal periodic spinless N16 t1 V2. Strongest qualified paired-seam state retained exactly U−12.147578060381, A=10^6 q⊗q−83494(K1+K2)(q⊗q), full Hc=4H−64. Add B=HcA vs matched same-rank conventional C=H0A omitting seams in direction only; both scored in full H. Exact uncompressed factorized tensor A7/B56/C14/HcB448/HcC112 terms, 639 local words,7265 dots,85,703,046 exact local product visits,7739 compatible tensor pairs, all local charge sectors and literal graded CAR both seams independently replayed, no full-Hilbert materialization/truncation. Exact Gram/shifted Sylvester full finite span (−12.238576693213,−12.238576693212] t; **physical U−12.238576693212**. Strict old gain≥.090998632830 (50.2417% nominal ED deficit closure), material .018112166327 PASS; control span (−12.153166142963,−12.153166142962], strict gain≥.005588082580 primary NONWIN, matched advantage≥.085410550249>.001 PASS. Same base/rank but unequal support and application cost, no runtime comparison. Nominal ED−12.32869972364372 still .09012303043172 lower, 1e−6 stretch NONWIN; CT-QMC and DMRG stronger. No physical lower, exact ground identity, spin/momentum/phase or accepted record. [Independent FULL PASS](research/certified-tV-P32-V2-paired-seam-full-H-Krylov/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| tV/chain_32_P_16_2 | −12.238576693212 t | −12.238576693212 | Exact full-H factorized tensor Krylov rank2 upper |

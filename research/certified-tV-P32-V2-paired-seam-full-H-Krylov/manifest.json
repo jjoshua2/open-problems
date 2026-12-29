@@ -1,0 +1,13 @@
+{
+  "path": "research/certified-tV-P32-V2-paired-seam-full-H-Krylov/",
+  "files": {
+    "prelock.json": "2cda8bea36721755dafd302f0a6350a68c3d06cf",
+    "tile-q.json": "d76ebf584401e43fcd56a10b96ed3e494458b8aa",
+    "README.md": "481278b53fcf009073df68331157c8c625ba3ea8",
+    "replay.js": "39766f1da012ba2acdd2d9ff5bf6f1055de4a7c3",
+    "result.json": "1085411d5e105a498a74dc34dcd8f3977af1c24e",
+    "source-receipt.json": "8890fe15cc0a5b453e2ba41df97f8a7c9129ac86"
+  },
+  "prior": "1e182b11b1f5f1e2ace60521c6d57182e0b8f047",
+  "status": "author material/matched PASS, nominal stretch NONWIN"
+}

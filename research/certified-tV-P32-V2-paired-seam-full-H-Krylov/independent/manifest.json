@@ -1,0 +1,13 @@
+{
+  "status": "independent FULL PASS primary/matched, conventional and nominal nonwins",
+  "path": "research/certified-tV-P32-V2-paired-seam-full-H-Krylov/independent/",
+  "author": "6ae9ee52bf176be66a79a0e87de8859c034c6618",
+  "files": {
+    "README.md": "8ca37c10b24ac937367483edd3747ce944bf6952",
+    "alternate.js": "b5b75075a21f82affed96967b825757dcbca4102",
+    "peer-rows.json": "44c4d39278b82144be6982de405b07e9d308a8eb",
+    "source-receipt.json": "716fb72aa9f8be0919fe810d5140ac91d6de2efd"
+  },
+  "priorSelected": "c160943def4782b6be7fda329c028e9dceb57dd0",
+  "seed": "d76ebf584401e43fcd56a10b96ed3e494458b8aa"
+}

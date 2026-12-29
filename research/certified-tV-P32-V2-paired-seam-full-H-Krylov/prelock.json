@@ -1,0 +1,13 @@
+{
+  "actual": "tV/chain_32_P_16_2 periodic 32 fixed16 V2 t1",
+  "source": "305d72c1ab87cf456bbbe9f2e4f2a1ba2e31c5e4",
+  "ledger": "4f4a711a7ee04443ab8ae7818d263fd95def30c5",
+  "prior": "1e182b11b1f5f1e2ace60521c6d57182e0b8f047",
+  "priorPeer": "ec923391430c550c7cc8827c7aa550d90dc26bca",
+  "seed": "d76ebf584401e43fcd56a10b96ed3e494458b8aa",
+  "priorU": "-12.147578060381",
+  "nominal": "-12.32869972364372 no sigma",
+  "primary": ".018112166327",
+  "matched": ".001",
+  "experiment": "frozen A=1e6 q⊗q−83494(K1+K2)q⊗q (raw centered Hc). One extra full Hc A direction versus conventional local block H0 A direction (same A, rank2, fixed no refit). H0=sum two open centered Hamiltonians, missing seam directions in comparator by definition, no equal support/time claim. Contract each complete finite tensor operator sum exactly, including all local particle sectors. Hard caps 800 distinct local words, 10000 nonzero charge-compatible dot keys, 200M local products; no truncation/sweep. Symbolic census upper 7/56/14/448/112 product terms, 9382 charge-compatible local dot keys, 727 needed local words, 7739 charge-compatible product-pair contractions. Actual H=(Hc+64)/4. Exact Gram and 2×2 interval; true variational upper not full lower. Nominal stretch ≤1e-6 t."
+}

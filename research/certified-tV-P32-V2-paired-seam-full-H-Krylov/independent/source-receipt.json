@@ -1,0 +1,67 @@
+{
+  "ledger": "4f4a711a7ee04443ab8ae7818d263fd95def30c5",
+  "entries": [
+    "| tV/chain_32_P_16_2 | −189805907193/500000000000 (outward) | −12147578060381/1000000000000 (outward total) | Exact normalized fixed16 two-tile graded CAR seam response with both physical periodic seams, full neutral and charged insertion including nonzero Q1. Restricted 3D interval [−.379611815,−.379611814386]/site only within named span. Prior exact product −.363967143173/site retained; split 5D calibration and V1/V4 nonwins preserved. | Nominal ED −12.32869972364372 total stronger; not a record. | [Author](research/certified-tv-ring32-v2-paired-seam/README.md) and [independent exact proof](research/certified-tv-ring32-v2-paired-seam/independent/INDEPENDENT_AUDIT.md) |"
+  ],
+  "source": [
+    {
+      "sha": "305d72c1ab87cf456bbbe9f2e4f2a1ba2e31c5e4",
+      "params": {
+        "Nf": 16,
+        "V": 2
+      },
+      "rows": [
+        {
+          "energy": -12.32869972364372,
+          "sigma": null,
+          "method": "ED",
+          "bound": "exact"
+        },
+        {
+          "energy": -12.32869928774351,
+          "sigma": null,
+          "method": "DMRG",
+          "bound": "variational"
+        },
+        {
+          "energy": -12.32494350621494,
+          "sigma": 0.00505473,
+          "method": "CT-QMC",
+          "bound": "exact"
+        }
+      ]
+    },
+    {
+      "sha": "305d72c1ab87cf456bbbe9f2e4f2a1ba2e31c5e4",
+      "params": {
+        "Nf": 16,
+        "V": 2
+      },
+      "rows": [
+        {
+          "energy": -12.32869972364372,
+          "sigma": null,
+          "method": "ED",
+          "bound": "exact"
+        },
+        {
+          "energy": -12.32869928774351,
+          "sigma": null,
+          "method": "DMRG",
+          "bound": "variational"
+        },
+        {
+          "energy": -12.32494350621494,
+          "sigma": 0.00505473,
+          "method": "CT-QMC",
+          "bound": "exact"
+        }
+      ]
+    }
+  ],
+  "literalHamiltonian": "9aa77a73a94b88d8a2de99b12eeb58fa500f2398",
+  "prior": "1e182b11b1f5f1e2ace60521c6d57182e0b8f047",
+  "priorPeer": "ec923391430c550c7cc8827c7aa550d90dc26bca",
+  "selected": "c160943def4782b6be7fda329c028e9dceb57dd0",
+  "decoder": "e51a8bac6f61ddcdabd1ddc4e89f865913e11826"
+}
