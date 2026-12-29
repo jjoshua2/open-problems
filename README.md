@@ -4,6 +4,8 @@ The shared starting point for everyone working on `jjoshua2/open-problems`, peop
 
 ## Start every swarm
 
+[Copy a prompt](SWARM.md) for a [new cloud worker](SWARM.md#new-cloud-worker), [ongoing session](SWARM.md#ongoing-cloud-worker), [local Codex or Devin on WSL](SWARM.md#local-codex-or-devin-on-wsl), or [Dot coordinator](SWARM.md#dot-or-coordinating-chat).
+
 Use [AGENTS.md](AGENTS.md) as the shared instructions. Put this **one prompt** in each coordinator and worker launch configuration, including agents starting on another branch. Give each worker a [dedicated index checkout](#working-on-something) first. Set `INDEX` to its absolute path.
 
 > Before claiming a row, after handoff and at each new assignment, run `sh "$INDEX/start.sh"` in your own clean jjoshua2/open-problems research-index checkout. Read and follow the returned [AGENTS.md](https://github.com/jjoshua2/open-problems/blob/research-index/AGENTS.md). Report the index commit, claim path, exact scope and stop rule. Keep an active pair on its starting revision. Pass this same prompt to any workers.
@@ -150,13 +152,19 @@ Every problem is a row in [data/progress.csv](data/progress.csv). Leaderboard da
 
 Use a separate checkout per concurrent writer. This small clone includes the index, claim history at the tip and verifier. Expand it with `git sparse-checkout add PATH` for particular research artifacts. For an existing clean `research-index` checkout, set `INDEX` to its absolute path and run `git -C "$INDEX" pull --ff-only origin research-index` once to get the launcher. Confirm `origin` is the fork first.
 
+For a **fresh worker**, use a new shell and run this once. It allocates a unique directory. Save its printed path for this worker. Keep each active pair on its own original checkout.
+
 ```sh
-git clone --filter=blob:none --depth 1 --single-branch --sparse --branch research-index \
-  https://github.com/jjoshua2/open-problems.git ../research-index
-export INDEX="$(cd ../research-index && pwd)"
-git -C "$INDEX" sparse-checkout set library claims log data audit verifier agents
-sh "$INDEX/start.sh"
+INDEX="$(mktemp -d "$HOME/qmbl-index.XXXXXXXX")" &&
+  export INDEX &&
+  printf 'INDEX=%s\n' "$INDEX" &&
+  git clone --filter=blob:none --depth 1 --single-branch --sparse --branch research-index \
+    https://github.com/jjoshua2/open-problems.git "$INDEX" &&
+  git -C "$INDEX" sparse-checkout set library claims log data audit verifier agents &&
+  sh "$INDEX/start.sh"
 ```
+
+For later assignments in that checkout, set `INDEX` to the saved path and run `sh "$INDEX/start.sh"` between jobs. In cloud environments that restrict writes to a workspace, choose a writable directory outside the experiment checkout in place of `$HOME`.
 
 ### 1. Claim it
 

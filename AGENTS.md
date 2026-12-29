@@ -2,7 +2,7 @@
 
 This file on [research-index](https://github.com/jjoshua2/open-problems/blob/research-index/AGENTS.md)
 is the shared policy for every coordinator and worker, even when the code lives on another branch.
-Use the [same launch prompt](README.md#start-every-swarm) across harnesses. Dated reports describe past runs.
+Use the [launch and handoff prompts](SWARM.md) across harnesses. Dated reports describe past runs.
 
 ## Start or resume
 
