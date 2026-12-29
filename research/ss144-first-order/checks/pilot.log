@@ -1,0 +1,28 @@
+One research score. 'qualified' applies to the requested budget. Save the card with --out and report actual n_samples. Use pair for a full check.
+[score] ShastrySutherland/square_144_P_J0.7_Jd1: PT exchange on the J1 and J2 graph (distance <= 2), 256 chains x 16 replicas; budget 4096 samples; cap 0.5 h; seed 401
+Traceback (most recent call last):
+  File "/tmp/ri-next-idx-20261229/verifier/qrec_verify/hostproc.py", line 91, in main
+    write_frame(out, r.tobytes())
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/tmp/ri-next-idx-20261229/verifier/qrec_verify/isolate.py", line 127, in write_frame
+    f.write(struct.pack("<q", -len(b) if err else len(b)) + b)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/tmp/ri-next-idx-20261229/verifier/qrec_verify/hostproc.py", line 97, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/tmp/ri-next-idx-20261229/verifier/qrec_verify/hostproc.py", line 93, in main
+    write_frame(out, traceback.format_exc().encode(), err=True)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ri-next-idx-20261229/verifier/qrec_verify/isolate.py", line 128, in write_frame
+    f.flush()
+    ~~~~~~~^^
+BrokenPipeError: [Errno 32] Broken pipe
+Exception ignored in: <_io.BufferedWriter name=6>
+BrokenPipeError: [Errno 32] Broken pipe

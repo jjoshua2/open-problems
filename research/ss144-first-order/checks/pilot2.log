@@ -1,0 +1,6 @@
+One research score. 'qualified' applies to the requested budget. Save the card with --out and report actual n_samples. Use pair for a full check.
+[score] ShastrySutherland/square_144_P_J0.7_Jd1: second sampler: Metropolis exchange on the J1 and J2 bonds, 64 chains, no tempering; budget 4096 samples; cap 0.4 h; seed 402
+[score] burn-in 256/256 sweeps per chain, 0.6 min
+[score] local-energy check (block 0): max |dE| 4.22e-09, pass True
+[score] 4096 samples, 0.9 min, E_total -221.832545, sigma_total 0.0539
+[score] screen E/site -0.38512595 +- 9.4e-05, status warn, qualified True, 4096 samples, 0.02 h

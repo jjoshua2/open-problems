@@ -1,0 +1,215 @@
+{
+ "instance_id": "ShastrySutherland/square_144_P_J0.7_Jd1",
+ "state": "state.bin",
+ "sampler": "second sampler: Metropolis exchange on the J1 and J2 bonds, 64 chains, no tempering",
+ "energy_total": -221.83254482179757,
+ "sigma_total": 0.0538650414306737,
+ "energy_per_site": -0.3851259458711763,
+ "sigma_per_site": 9.351569692825296e-05,
+ "variance_total": 10.957662965804754,
+ "v_score": 0.03206490131741905,
+ "einf": 0.0,
+ "dof": 144,
+ "status": "warn",
+ "gates": [
+  {
+   "name": "zero_mean",
+   "status": "pass",
+   "detail": "Hermitian sampler control -9.19e-04 per site, z -0.78"
+  },
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 64"
+  },
+  {
+   "name": "rhat",
+   "status": "warn",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0195"
+  },
+  {
+   "name": "ess",
+   "status": "warn",
+   "detail": "ESS bulk 3851, tail 4174, IAT 1.02"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.03"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z +0.69, halves z +1.17, MSER cut 0.0% (z +0.00)"
+  },
+  {
+   "name": "tails",
+   "status": "warn",
+   "detail": "Hill tail index 2.71 (sqrt-n 2.71, 0.1% nan)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 0.9844, chain min 0.9844, last/first 1.07, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "warn",
+   "detail": "high-log|psi| chains 0.078 at +1.12, weight 0.73"
+  }
+ ],
+ "values": {
+  "zero_mean_z": -0.7833771525622826,
+  "zero_mean_mean": -0.5294958391249098,
+  "zero_mean_se": 0.6759143247834409,
+  "e_rhat": 1.0095512787194523,
+  "e_rhat_bulk": 1.001535250997597,
+  "e_rhat_folded": 1.0095512787194523,
+  "logabs_rhat": 1.0195383236953741,
+  "logabs_rhat_bulk": 1.0195383236953741,
+  "logabs_rhat_folded": 1.0012555158371454,
+  "ess_bulk": 3851.2419146023885,
+  "ess_tail": 4173.52324171529,
+  "ess_raw": 4030.0314010430247,
+  "iat": 1.0163692518474923,
+  "tau_netket": 0.008184625923746136,
+  "sigma": 0.0538650414306737,
+  "sigma_iat": 0.05214404934850162,
+  "sigma_blocking": 0.052896481889246214,
+  "sigma_chain_means": 0.0538650414306737,
+  "sigma_ratio_max_min": 1.0330045729795538,
+  "blocking_out_of_levels": false,
+  "geweke_z": 0.6925105051865043,
+  "halves_z": 1.1697614991674048,
+  "mser_cut_fraction": 0.0,
+  "mser_cut_steps": 0,
+  "mser_cut_z": 0.0,
+  "largest_draw_chain": 35,
+  "largest_draw_step": 1,
+  "largest_draw_total": -258.65186953862275,
+  "largest_draw_variance_share": 0.030212022101420634,
+  "alpha": 2.71342399165683,
+  "alpha_sqrt_n": 2.71342399165683,
+  "alpha_0p1pct": null,
+  "trim_1e-4_shift_iid_sigma": -0.17383727990411368,
+  "acceptance_mean": 0.984375,
+  "acceptance_chain_min": 0.984375,
+  "acceptance_last_over_first": 1.0666666666666667,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.078125,
+  "high_chain_delta_logabs": 1.1170564108651888,
+  "mode_weight": 0.7295463698243427,
+  "logabs_chain_median_spread": 3.621414617465291
+ },
+ "n_chains": 64,
+ "n_steps": 64,
+ "n_samples": 4096,
+ "imag_max": 4.6896330726517605e-14,
+ "wall_s": 56.54537785600405,
+ "device": "TFRT_CPU_0",
+ "netket": "3.23.0",
+ "jax": "0.8.3",
+ "host": "grok-bot-vm-421486664",
+ "seed": 402,
+ "n_burn": 256,
+ "record": {
+  "energy_total": -220.94987904,
+  "sigma_total": 0.0104832,
+  "energy_per_site": -0.38359354,
+  "method": "VMC",
+  "bound_type": "variational",
+  "reference": "yiannosste, https://github.com/Yiannosste/qmbl-agent @ f25de08, QMBL: Open Problems entry 2026-12-14_yiannosste_gcnn (unpublished, https://github.com/quantum-many-body-leaderboard/open-problems/pull/13)"
+ },
+ "margin_per_site": 0.0015324058711763122,
+ "z_vs_record": 16.084826543186225,
+ "beats_qmbl_bar": true,
+ "beats_project_bar": true,
+ "state_hash": "5a1964f2400af7c3",
+ "stop": "budget",
+ "kernel_checks": [
+  {
+   "n": 32,
+   "max_abs_diff": 4.2219880924676545e-09,
+   "max_rel": 1.9085244666742845e-11,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 0"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 2.1515234038815834e-11,
+   "max_rel": 9.701068406416766e-14,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 1"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 9.947598300641403e-13,
+   "max_rel": 4.488717755326296e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 2"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 6.252776074688882e-13,
+   "max_rel": 2.7738561119970925e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 3"
+  }
+ ],
+ "repeat_check": {
+  "n": 48,
+  "max_diff": 0.0,
+  "tol": 1e-08,
+  "pass": true
+ },
+ "local_energy": "verifier's own estimator over the connected elements (compiled), cross-checked against the unchunked one",
+ "variant": "second",
+ "budget_samples": 4096,
+ "sigma_target_per_site": null,
+ "qualified": true,
+ "__METRIC__": -0.3851259458711763,
+ "scorer": "qrec_verify.score v1.12",
+ "verifier": "research 2.9.1 (based on QMBL v1.14.3)",
+ "research": {
+  "instance_sha256": "033521fa1c2aca17b20d4b3188da1691585bc5a3b477db934dcf85fb2c0d461d",
+  "verifier_sha256": "1a078a023c7b63fb2491413f6f4f1091259dca7d20864dfa3ec9ca67aa7f9544",
+  "verifier_commit": "0cc96966e85493fce7f28d19c43e365bd15eec0d",
+  "dependencies": {
+   "python": "3.13.5",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "netket": "3.23.0",
+   "jax": "0.8.3",
+   "jaxlib": "0.8.3",
+   "flax": "0.12.6",
+   "h5py": null
+  },
+  "framework": "c",
+  "entry_point": null,
+  "state_file_sha256": "98dc4df4ef3bdacc662b0dc03b0862e8dc44a6e203a4079c1552720b2e61e5c8",
+  "checkpoint_sha256": "136bd89dfb1e2900ca6335457cfc0ca4a154ab61da0382010bdd77680bb9bcf7",
+  "kernel_sha256": null,
+  "refresh": false,
+  "spin_burn": 256,
+  "spin_chains": 64
+ },
+ "full_budget": false,
+ "evidence": "screen",
+ "state_spec": "c:libfast.so",
+ "state_framework": "c",
+ "isolation": {
+  "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it",
+  "transport": "log psi over a pipe"
+ },
+ "host_calls": {
+  "calls": 46799,
+  "configurations": 4837288
+ },
+ "nonfinite_fields": {
+  "/values/alpha_0p1pct": "nan"
+ }
+}

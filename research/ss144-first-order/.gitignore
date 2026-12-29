@@ -1,0 +1,4 @@
+__pycache__/
+*.so
+runs/pilot.npz
+entry/pair-ss144-001/
