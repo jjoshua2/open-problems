@@ -13,3 +13,10 @@ Entry head of #634: 35544e56dcf131e3e9c668c036489b79feea6de9 (read only).
 - `cnative/`: equivalent C host built from the same commit, parity and throughput (diagnostic).
 
 No pair was started: see the research-index log.
+
+## Guided-burn follow-up (X-sq196-06-634-guided-burn-timing)
+
+`guided/` holds the timing diagnostics on research-stable 2.7.1 (26ecd95d) with the equivalent C host
+(`c:square.so`, `square.dat`) and guide `state.npz` (sha256 53b5386d..., the checkpoint itself, which holds `f`).
+`preflight196.py` is Codex's square-196 preflight from spin-burn-verification-20261228 (first sampler).
+`timing_guided_hub171.py` times the second sampler. No pair was started.

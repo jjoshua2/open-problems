@@ -1,0 +1,10 @@
+10:53:18 second c MCState built replicas 1024 s 0.5 rss_mb 435
+10:53:22 GuidedBurn init s 3.4 rss_mb 438
+10:53:25 guided sweep 0 s 3.09 rss_mb 438
+10:53:28 guided sweep 1 s 3.05 rss_mb 438
+10:53:31 guided sweep 2 s 3.0 rss_mb 438
+10:53:31 host batch rows 1024 s 0.44 rows/s 2337.5 rss_mb 438
+10:55:02 ordinary sweep 0 s 90.7 rss_mb 487
+10:56:31 ordinary sweep 1 s 88.79 rss_mb 487
+10:58:00 ordinary sweep 2 s 89.37 rss_mb 487
+10:58:00 done rss_mb 487

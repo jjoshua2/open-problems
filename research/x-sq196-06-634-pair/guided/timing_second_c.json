@@ -1,0 +1,42 @@
+{
+ "which": "second",
+ "host": "c",
+ "replicas": 1024,
+ "revision": "e6680c16050e097738f1121f4908113bd103770598fee4cccc7a11643a25a8f2",
+ "guided_seconds_per_sweep": [
+  3.0947059390018694,
+  3.0486108689801767,
+  3.00229664798826
+ ],
+ "host_rows": 1024,
+ "host_rows_per_s": 2337.5183036651106,
+ "ordinary_seconds_per_sweep": [
+  90.6954456740059,
+  88.78947758302093,
+  89.36534220899921
+ ],
+ "guided_report": {
+  "sweeps": 3,
+  "physical_accepted": 191,
+  "physical_changed": 191,
+  "inner_attempts": 602112,
+  "inner_accepted": 234033,
+  "direct_attempts": 3072,
+  "direct_accepted": 1608,
+  "outer_accepted": 191,
+  "swaps": 0,
+  "swapped": 0,
+  "replays": 5,
+  "max_drift": 2.3438701646227855e-08,
+  "max_final_error": 9.266784672945505e-09,
+  "reference_paths": 3,
+  "repeat_max": 0.0,
+  "replicas": 1,
+  "sites": 196,
+  "ordinary_extra": 0,
+  "guide_sha256": "53b5386d6b189083ffbf030ed37c4ecc4cfb3cd1b9888929bb3fab9c82a8fdfb",
+  "min_physical_changes": 0,
+  "min_moves": 0
+ },
+ "maxrss_mb": 487
+}
