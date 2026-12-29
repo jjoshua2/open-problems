@@ -1,0 +1,26 @@
+{
+  "task": "actual PH self-conjugate momentum Green zero eligibility",
+  "registryI": "9e629d16c1bc262f2d64bacedff3ce5b1563408d",
+  "registryII": "4cb7ef55dd591b0a825f34d6d0a01138e1d4ce6b",
+  "catalogChainSearch": [
+    "chain_4_O_2_4",
+    "chain_10_P_5_4",
+    "chain_14_P_4_{various U}",
+    "chain_24_O_10_8"
+  ],
+  "actualEligible": [],
+  "priorCharged": [
+    {
+      "actual": "Hubbard/chain_4_O_2_4",
+      "source": "0d713d3b25f9aafa592043e042b0e6a2fa8b64b5",
+      "scope": "open, no momentum"
+    },
+    {
+      "actual": "Hubbard/chain_10_P_5_4",
+      "source": "d43c4917b733caa9803f026733c8a85cb911d4e2",
+      "scope": "momentum P10 no ±π/2"
+    }
+  ],
+  "largerSquares": "actual half-filled bipartite square cells have spin/eta ground symmetry but no qualified adjacent charge positive gap in live physical register, no certified zero-frequency inverse premise",
+  "classification": "UNSCORED, no eligible actual finite model with required charge/translation/self-PH momentum premises. PH+inversion implication alone conditional, not a new physical result; no off-list experiment."
+}

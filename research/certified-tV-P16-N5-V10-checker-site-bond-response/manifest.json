@@ -1,0 +1,12 @@
+{
+  "path": "research/certified-tV-P16-N5-V10-checker-site-bond-response/",
+  "files": {
+    "prelock.json": "779759967993ccf5ef361a5bb4b346e923fe7f20",
+    "prior-q.json": "a6dca0207e7b09bb890876b320700689f8f9b1c0",
+    "README.md": "19d8b56754286531247aaeb874f3e9e8fda7bfaa",
+    "verify.js": "abfe446fa62c460c6b4dfd558d66923732c89c47",
+    "rows.json": "5c17689d7770706b5364a9d754890e4aa28ea7f7",
+    "source.json": "e3de2606d957fa3d0441f6a8beb44e8cc73defd2"
+  },
+  "status": "both gates PASS; exact first9 dark bond, finite site/bond static response contrast"
+}

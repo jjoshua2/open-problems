@@ -1,0 +1,18 @@
+function audit(prior,row){
+const S=10n**24n,T=10n**12n,assert=(x,m)=>{if(!x)throw Error(m)},F=(a,b)=>a/b-(a<0n&&a%b?1n:0n),C=(a,b)=>-F(-a,b),pc=x=>{let n=0;while(x){x&=x-1;n++}return n},words=[];
+for(let i=0;i<65536;i++)if(pc(i)===5)words.push(i);
+let ids=new Int32Array(65536).fill(-1);words.forEach((w,i)=>ids[w]=i);let q=prior.q0.map(r=>r.map(BigInt)),h=q.map(()=>[0n,0n]),edges=[],horiz=[];
+for(let i=0;i<16;i++)for(let j=i+1;j<16;j++){let dx=(i%4-j%4)&3,dy=((i>>2)-(j>>2))&3;if((dx===0&&(dy===1||dy===3))||(dy===0&&(dx===1||dx===3)))edges.push([i,j])}
+for(let i=0;i<16;i++)horiz.push([i,((i%4+1)&3)+4*(i>>2),((i%4+(i>>2))%2)?-1:1]);assert(edges.length===32&&new Set(horiz.map(([i,j])=>[Math.min(i,j),Math.max(i,j)].join(','))).size===16,'bonds');
+function op(w,i,cr){let a=Array.from({length:16},(_,j)=>j).filter(j=>w&(1<<j)),k=a.indexOf(i);if((cr&&k>=0)||(!cr&&k<0))return null;if(cr)k=a.filter(j=>j<i).length;return [w^(1<<i),k%2?-1n:1n]}
+let permutations=[i=>((i%4+1)&3)+4*(i>>2),i=>i%4+4*(((i>>2)+1)&3),i=>(-(i%4)&3)+4*(i>>2),i=>i%4+4*(-(i>>2)&3)],maps=permutations.map(p=>words.map(w=>{let a=[];for(let i=0;i<16;i++)if(w&(1<<i))a.push(p(i));let z=a.reduce((s,j)=>s|(1<<j),0),n=0;for(let i=0;i<a.length;i++)for(let j=i+1;j<a.length;j++)n+=Number(a[i]>a[j]);return [ids[z],n%2?-1n:1n]})),D=[],B=[],W=[],adj=[];
+for(let i=0;i<words.length;i++){let w=words[i],z=q[i],occ=j=>(w>>j)&1,b=0,d=0,v=0;for(let [a,c]of edges)if(occ(a)&&occ(c))v++;for(let [a,c,s]of horiz)if(occ(a)&&occ(c))b+=s;for(let j=0;j<16;j++)if(occ(j))d+=((j%4+(j>>2))%2?-1:1);D[i]=d;B[i]=b;W[i]=v;h[i][0]+=1600n*BigInt(v)*z[0];h[i][1]+=1600n*BigInt(v)*z[1];let a=[];
+for(let [x,y]of edges)for(let [p,t]of [[x,y],[y,x]]){let u=op(w,p,false);if(!u)continue;let v=op(u[0],t,true);if(!v)continue;let j=ids[v[0]],sg=-160n*u[1]*v[1];a.push([j,sg]);h[j][0]+=sg*z[0];h[j][1]+=sg*z[1]}adj.push(a)}
+let transChecks=0;for(let k=0;k<4;k++)for(let i=0;i<words.length;i++){let [j,s]=maps[k][i],dsg=k<2?-1:1,bsg=k<3?-1:1;assert(D[j]===dsg*D[i]&&B[j]===bsg*B[i]&&W[j]===W[i],'operator symmetry');for(let [l,v]of adj[i]){let [m,t]=maps[k][l];assert(adj[j].some(([n,x])=>n===m&&x===v*s*t),'signed covariance');transChecks++}}
+let N=0n,H=0n,H2=0n,B2=0n,Bmean=0n,D2=0n;for(let i=0;i<words.length;i++){let [a,b]=q[i],z=a*a+b*b;N+=z;H+=a*h[i][0]+b*h[i][1];H2+=h[i][0]**2n+h[i][1]**2n;B2+=BigInt(B[i]*B[i])*z;Bmean+=BigInt(B[i])*z;D2+=BigInt(D[i]*D[i])*z}
+let links=adj.reduce((s,a)=>s+a.length,0),maxB=Math.max(...B.map(Math.abs)),maxD=Math.max(...D.map(Math.abs));for(let [k,v]of Object.entries({N,H,H2,B2,Bmean,D2,links,maxB,maxD}))assert(String(v)===String(row[k]),k);
+let eps=BigInt(row.eps),d=160n*(-3479992000000n)*N-T*H,V=N*H2-H*H;assert(V>=0n&&d>0n&&eps*eps*d*d>=V*T*T*S*S,'angle');
+let [lo,hi]=row.mass.map(BigInt),wl=14058251727344n,db=835805274410n,dg=572063274410n,dd=572064616082n,dl=BigInt(row.dLower),bu=BigInt(row.bUpper),gu=BigInt(row.genUpper),rat=BigInt(row.ratio),tight=BigInt(row.matchedTightening);
+assert(lo*N<=B2*S-4n*eps*N&&hi*N>=B2*S+4n*eps*N&&lo>=S/20n,'mass');assert(dl*dd<=2n*wl*S&&bu*db>=2n*hi*T&&gu*dg>=2n*hi*T,'static bounds');assert(rat*bu<=dl*S&&rat>=10n*S&&tight*dg<=db*S,'contrast');
+return JSON.parse(JSON.stringify({N,H,H2,B2,Bmean,D2,links,maxB,maxD,transChecks,angleSlack:eps*eps*d*d-V*T*T*S*S,massSlack:[B2*S-4n*eps*N-lo*N,hi*N-B2*S-4n*eps*N],dLower:dl,bUpper:bu,genUpper:gu,ratio:rat,matchedTightening:tight,all:'PASS'},(_,x)=>typeof x==='bigint'?String(x):x))}
+if(typeof module!=='undefined'&&require.main===module){let fs=require('fs'),read=f=>JSON.parse(fs.readFileSync(f));console.log(JSON.stringify(audit(read('prior-q.json'),read('rows.json')),null,2))}

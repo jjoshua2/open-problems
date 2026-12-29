@@ -1,0 +1,10 @@
+{
+  "actual": "tV/square_16_P_5_10 (official actual fixed N5 V10)",
+  "source": "d5ff2ebe8f4a3e9a245d8536eb05fc0325fc3f7c",
+  "registry": "4cb7ef55dd591b0a825f34d6d0a01138e1d4ce6b",
+  "priorQ": "a6dca0207e7b09bb890876b320700689f8f9b1c0",
+  "priorFirst": "5ad0a192d98301ba1b22c116041fa756301b3097",
+  "priorSecondThird": "research/certified-tV-P16-N5-V10-second-third-excitation/independent/README.md",
+  "method": "Site D=Σ all16 (−1)^(x+y)n_r and oriented +x nearest-bond occupancy B=Σ all16 (−1)^(x+y)n_r n_{r+ex}, equal coefficient count/norm16, raw total operators. Both checker momentum ππ, D reflection-even x/y, B x-odd y-even by reindex orientation. Prior D first nonzero and actual unique kππ first implies same ground/first reflection, hence B exactly dark at first and all other known k stars below E10. Exact frozen full q0 site coefficients, literal CAR H160 and H², spectral angle from prior gap; B² diagonal moments and exact range census. Static χ_F=2Σ_{n>0}|〈n|F|g〉|²/(E_n−E0), D lower from prior first line weight of D/4 times16 and gap upper; B upper from total norm and E10 lower, nontrivial total mass bound. Matched generic full-gap B upper same numerator; no optimization.",
+  "gates": "B mass≥.05 raw and D static lower≥10× B static upper; exact dark despite same momentum. Compare same-variance generic gap, no new endpoint/phase/transport/TDL. If B total mass or contrast misses retain nonwin."
+}
