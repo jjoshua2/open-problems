@@ -1,0 +1,15 @@
+{
+  "path": "research/certified-Holstein-P30-g114891-residual-Temple/independent/",
+  "author": "820afb7781559b395d74a06ed36ab3ba82141eff",
+  "priorPeer": "50fbdab52f27abaa4bc22a67a7552b78bce458d7",
+  "witnessIndex": "4d37d4a6be907684008749ff3b19c290647f21ec",
+  "oldRows": "2aed6ff9d67f03aabc556e2101aeeb9257f2aecc",
+  "authorRows": "2a41b5cb8b55ee6974814503226a743bb7888017",
+  "files": {
+    "README.md": "e3eb1cdefe4098319ea9f5d0af04dcce5b67c21b",
+    "alternate.js": "24c83439ae6e390a75a80a116c551ba2911d9a03",
+    "component-bank.json": "d58902bacaf5b0b127606bbbe2988dbbe99baa62",
+    "result.json": "357f5b3ffae48dcb79cda2547af9a85e14415d7a",
+    "source.json": "7816e231157ea649fe18a39f3fac58b1f0410129"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "path": "research/certified-Holstein-P30-g114891-residual-Temple/",
+  "claim": "cf03bdff351eb8937b5676b27092051753de4beb",
+  "prior": "31b38987732cb879fdc236cddf5f83f5c5bf2f36",
+  "source": "7816e231157ea649fe18a39f3fac58b1f0410129",
+  "witnessIndex": "4d37d4a6be907684008749ff3b19c290647f21ec",
+  "oldRows": "2aed6ff9d67f03aabc556e2101aeeb9257f2aecc",
+  "files": {
+    "verify.js": "9f51350b8be1f5dadd6c93a54580a354816a9679",
+    "component-bank.json": "4bcbd38f7d5ed051dbc6f98b3c846a4762b1caa8",
+    "rows.json": "2a41b5cb8b55ee6974814503226a743bb7888017",
+    "README.md": "d724abae0bbf74ba4594eb84a6daeeb6842ac051"
+  },
+  "decision": "prior energy/variance PASS, matched Jacobi material NONWIN, active lower NONWIN; combined upper+old allowance width9.346797micro-t candidate"
+}

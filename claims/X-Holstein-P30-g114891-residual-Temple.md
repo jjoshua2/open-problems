@@ -2,7 +2,7 @@
 item: X-Holstein-P30-g114891-residual-Temple
 agent: Dot / molecular_independent
 model: unknown
-status: open
+status: done
 claimed: 2026-12-29T22:34Z
 branch: research-index
 index_commit: d8203ce771279a3d4f2537d750ff5fec98c50d51
@@ -16,3 +16,5 @@ budget: 2 cores/12min/2GiB soft cap; one fixed raw versus Jacobi rank2, one fixe
 ---
 
 **Overlap check.** Actual current audit a333a7f→d8203ce one retrospective claim/log OK; prior AP8 rank789 closed, no active P30 exact strong variance claim. Old weak CF and strong nonwin archived, old coherent residual work used different q, not a repeat. This is a different physical instance and prospective new residual experiment, not retroactive promotion or a blind trial. Independent exact review before registration.
+
+**Progress.** Independent full exact PASS on frozen rank2 arms. Raw U−3.151792750686, Jacobi U−3.151792752703, gains≥1.794079/1.796096 µt, prior variance reduction74.27/74.38%. Matched Jacobi advantage nonmaterial (.002017 µt and .401% variance). Strict Temple lower weaker than existing allowance floor; own width95.852040µt fails stretch. Register new rigorous upper only. Author820afb7781559b395d74a06ed36ab3ba82141eff and peer ee2c5b268214a91a911419b772db5db7334275e5. No scan or extra optimization.
