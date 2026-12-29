@@ -2429,3 +2429,12 @@ Actual planar N18 rs=.1, same shell128 support 43251 masks, 1648 new orbits, one
 | Instance | Physical total upper | Method |
 |---|---:|---|
 | HEG2D N18 square rs=.1, equal spin | 722.416628921712 Ha | Exact same-support component-resolved joint rank133 ray, material nonwin |
+
+
+## N26 HEG shell192 rank-five storage repair and near-optimality (December 29 UTC)
+
+Actual planar N26 rs=.1, same 131417 masks, complete exact cross-block recomputation in 1,563,229 candidate checks / 1,559,008 nonzero CAR links (911242 old destinations,647766 new), no old-old rebuild or new determinants. Six cross key counts [157,157;214,31;31,214]; exact recombination of all1638 prior rank3 radical cells and frozen N/K/V. Prior ray [1191.187635851244,1191.187635880013] Ha, joint [1191.187635349981,1191.187635378750] Ha, true gain≥.472494µHa total, endpoint gain .501263µHa. **0.001 Ha material gate NONWIN**, exact endpoint nonetheless slightly tighter. Independent 72-digit reverse LDL all5 positive at old U−1µHa, 1191.187634880013: full fixed rank5 span gain <1µHa. This closes the earlier rank5 unscored storage issue, does not rule out refits of every older component or new directions. No physical lower, record, phase, or wall-time claim. [Independent FULL PASS](research/certified-HEG2D-N26-shell192-component-resolved-joint-rank5/independent/README.md).
+
+| Instance | Physical total upper | Method |
+|---|---:|---|
+| HEG2D N26 square rs=.1 equal spin | 1191.187635378750 Ha | Exact same-support joint rank5, material nonwin |

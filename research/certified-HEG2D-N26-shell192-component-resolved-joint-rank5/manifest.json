@@ -1,0 +1,14 @@
+{
+  "path": "research/certified-HEG2D-N26-shell192-component-resolved-joint-rank5/",
+  "files": {
+    "prelock.json": "9e75d14991628b17d4b8dd86d0c0348d6b01e8a1",
+    "shell128-matrices.json": "899e2c6ff1538cc54213f07abf5c95cf913c95fe",
+    "shell192-matrix-rays.json": "f045ea7f5654625ab9dc5919f0506ddcd00e03be",
+    "README.md": "3c318a84ede0b4346bfecdce78d3f15343bccee7",
+    "verify.js": "b432dd821902ed1f3c3b60b00ebfadcfe7a36471",
+    "psd.js": "02e171af8a9fca3814f44962bc365525b4f49472",
+    "matrix-rays.json": "a046ada764f995da29d33461d99104793ef227b7",
+    "source-receipt.json": "d5ff84152b24773818442556e9be88205cd162d1"
+  },
+  "status": "author storage repair PASS, primary material NONWIN, exact same-span gain<1µHa"
+}

@@ -1,0 +1,8 @@
+{
+  "actual": "HEG2D/square_26_P_13_13_0.1",
+  "priorU": "1191.187635880013",
+  "currentAuthor": "b61b47a97afde58b8be3d8df032d3a8ef6a5b7b5",
+  "prior128": "e8d75619ff614c75935bac54f0b85d60057dff55",
+  "diagnostic": "2309137e10fa4a4da2020de17dcfce3dc1a6ee7b",
+  "method": "Resolve only three retained old directions X0, X1, X2 versus Z1,Z2. Rebuild existing shell192 support and raw three labels, exact old W/K and old 3D matrices from retained 128, no old-old rebuild/new external support. Single existing cross/new pass, cap1600000 candidates, 131417 fixed determinant support, full5D exact M, frozen original q control exact. One joint numerical Ritz proposal exact outward Rayleigh, primary .001 Ha true gain, optional strict finite span lower U−1µHa. No refit old 131-style individual orbit directions, no new support. No physical lower/ground spin/record or wall speed."
+}

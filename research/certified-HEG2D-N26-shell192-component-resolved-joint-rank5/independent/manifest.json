@@ -1,0 +1,11 @@
+{
+  "path": "research/certified-HEG2D-N26-shell192-component-resolved-joint-rank5/independent/",
+  "author": "0d2708c3ec2b8a2f720d245a2fe44cd03daf114b",
+  "files": {
+    "README.md": "14a51d40f56265e1271abb4d0c6f2c00b0addedf",
+    "alternate.js": "1651c38197a4afb7b4876ff55c898fdd4dd45b93",
+    "peer-rows.json": "ebd9ea7a621b6ba2e92d075f49fabd9dd4073325",
+    "source-receipt.json": "27c39517d3d0746717e4d67af8815ef58b85de2d"
+  },
+  "status": "FULL PASS exact storage repair, material nonwin, finite rank5 strict 1µHa limit"
+}
