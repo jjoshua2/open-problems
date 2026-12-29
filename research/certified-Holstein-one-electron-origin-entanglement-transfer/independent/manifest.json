@@ -1,0 +1,22 @@
+{
+  "path": "research/certified-Holstein-one-electron-origin-entanglement-transfer/independent/",
+  "author": "78a84b046070c976f8cd51a13ee4d76b1530335b",
+  "prelock": "347a44145578788d5076cbaca4092b3a3d78184f",
+  "sixPeer": "6df2e17eeedf4ab3d1c568b15d2a3fc31324fefb",
+  "sixPeerRows": "95d5dc5e1bc1df3c9fc0c392987b62ed7a5ab574",
+  "sixAuthorRows": "b05611cd8ede8a755e01beb2e72618e8476c25ca",
+  "donorPeer": "230d0c312f36b3bde97d276c63899deaffc9844a",
+  "donorRows": "e72ad142e247a5935e2a3caced763a9c479972b0",
+  "strongPeer": "65fbffcaa2adb4274bf75717b33367b745a84c7e",
+  "strongRows": "edb6f0c0573616e89a72fc5ddfaf60ce4536e590",
+  "authorRows": "3321dd33046cc1cfe5ca86b886c0f789a879fd30",
+  "priorTaper": "4f94175a9c1ccb25ec9a0958f6ee47e1f1cac4c7",
+  "files": {
+    "README.md": "bdff760e35e1d4273bdedd4cd1053c98d525f4be",
+    "alternate.js": "508a9e4b2806ea5010f0342d2e4944d10e4d3d33",
+    "rows.json": "3459e9ed6c438da83378fdd5dfc045e9fadbca08",
+    "source-read.json": "489e2253808ffada8de4041665a552c8cfa4719a",
+    "source-receipt.json": "ae1f01c50f27d3088b6181be841fe18d780728a2"
+  },
+  "decision": "FULL PASS exact eight physical antecedent transfers and all four material gates; same finite electron/full Fock partition. No new energy or phase."
+}

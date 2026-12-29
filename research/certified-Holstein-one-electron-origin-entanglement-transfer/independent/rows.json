@@ -1,0 +1,114 @@
+[
+  {
+    "instance": "Holstein/chain_16_P_f1_w1_g1",
+    "source": "11fd82cf955f61914c65ccc7a851215e6e2353bf",
+    "p6": "162891",
+    "pUpper6": "162912",
+    "gap": [
+      "60603791",
+      "1000000000"
+    ],
+    "trace12": "100391000000",
+    "negativity12": "803128000000",
+    "rank": "3",
+    "gain12": null
+  },
+  {
+    "instance": "Holstein/chain_32_P_f1_w1_g1",
+    "source": "bb72ccec29c94cce9107571d2d9d605d0137133f",
+    "p6": "162870",
+    "pUpper6": "162933",
+    "gap": [
+      "26046489",
+      "1000000000"
+    ],
+    "trace12": "131620000000",
+    "negativity12": "2105920000000",
+    "rank": "6",
+    "gain12": null
+  },
+  {
+    "instance": "Holstein/chain_16_P_f1_w1_g1.41421",
+    "source": "ba61f7c81b89a5332b0a6ad41ded476cc966e032",
+    "p6": "243789",
+    "pUpper6": "244352",
+    "gap": [
+      "60524607",
+      "1000000000"
+    ],
+    "trace12": "181289000000",
+    "negativity12": "1450312000000",
+    "rank": "4",
+    "gain12": null
+  },
+  {
+    "instance": "Holstein/chain_32_P_f1_w1_g1.41421",
+    "source": "8bbdf9fedc1efae9c53a6d88d768ab4a0f677a2f",
+    "p6": "243789",
+    "pUpper6": "244352",
+    "gap": [
+      "17870912",
+      "1000000000"
+    ],
+    "trace12": "212539000000",
+    "negativity12": "3400624000000",
+    "rank": "8",
+    "gain12": null
+  },
+  {
+    "instance": "Holstein/chain_30_P_f1_w0.5_g0.574456",
+    "source": "caf6361bd378f9deec1e542ddff41c82a7719987",
+    "p6": "121548",
+    "pUpper6": "121800",
+    "gap": [
+      "31659021",
+      "1000000000"
+    ],
+    "trace12": "88214666666",
+    "negativity12": "1323220000000",
+    "rank": "4",
+    "gain12": "84968192484"
+  },
+  {
+    "instance": "Holstein/chain_30_P_f1_w0.5_g0.812404",
+    "source": "996d5c9277cca241ca996f0cfa5672ea8a51f7f7",
+    "p6": "190130",
+    "pUpper6": "190681",
+    "gap": [
+      "21452290",
+      "1000000000"
+    ],
+    "trace12": "156796666666",
+    "negativity12": "2351950000000",
+    "rank": "6",
+    "gain12": "155490814752"
+  },
+  {
+    "instance": "Holstein/chain_30_P_f1_w0.5_g0.994987",
+    "source": "721e7e12b5b3b8f672b50be1acd572a0edd172cf",
+    "p6": "194732",
+    "pUpper6": "197585",
+    "gap": [
+      "1161",
+      "100000"
+    ],
+    "trace12": "161398666666",
+    "negativity12": "2420980000000",
+    "rank": "6",
+    "gain12": "160822464456"
+  },
+  {
+    "instance": "Holstein/chain_30_P_f1_w0.5_g1.14891",
+    "source": "7816e231157ea649fe18a39f3fac58b1f0410129",
+    "p6": "106297",
+    "pUpper6": "133795",
+    "gap": [
+      "2778984",
+      "1000000000"
+    ],
+    "trace12": "72963666666",
+    "negativity12": "1094455000000",
+    "rank": "4",
+    "gain12": null
+  }
+]

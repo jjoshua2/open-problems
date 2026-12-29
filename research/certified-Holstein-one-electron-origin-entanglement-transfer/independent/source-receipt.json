@@ -1,0 +1,128 @@
+{
+  "upstream": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+  "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "sources": [
+    {
+      "id": "chain_16_P_f1_w1_g1",
+      "path": "data/Holstein/chain_16_P_f1_w1_g1.json",
+      "sha": "11fd82cf955f61914c65ccc7a851215e6e2353bf",
+      "params": {
+        "t": 1,
+        "w": 1,
+        "g": 1,
+        "spinless": true,
+        "N": 1
+      },
+      "n_sites": 16,
+      "boundary": "P"
+    },
+    {
+      "id": "chain_32_P_f1_w1_g1",
+      "path": "data/Holstein/chain_32_P_f1_w1_g1.json",
+      "sha": "bb72ccec29c94cce9107571d2d9d605d0137133f",
+      "params": {
+        "t": 1,
+        "w": 1,
+        "g": 1,
+        "spinless": true,
+        "N": 1
+      },
+      "n_sites": 32,
+      "boundary": "P"
+    },
+    {
+      "id": "chain_16_P_f1_w1_g1.41421",
+      "path": "data/Holstein/chain_16_P_f1_w1_g1.41421.json",
+      "sha": "ba61f7c81b89a5332b0a6ad41ded476cc966e032",
+      "params": {
+        "t": 1,
+        "w": 1,
+        "g": 1.41421356237,
+        "spinless": true,
+        "N": 1
+      },
+      "n_sites": 16,
+      "boundary": "P"
+    },
+    {
+      "id": "chain_32_P_f1_w1_g1.41421",
+      "path": "data/Holstein/chain_32_P_f1_w1_g1.41421.json",
+      "sha": "8bbdf9fedc1efae9c53a6d88d768ab4a0f677a2f",
+      "params": {
+        "t": 1,
+        "w": 1,
+        "g": 1.41421356237,
+        "spinless": true,
+        "N": 1
+      },
+      "n_sites": 32,
+      "boundary": "P"
+    },
+    {
+      "id": "chain_30_P_f1_w0.5_g0.574456",
+      "path": "data/Holstein/chain_30_P_f1_w0.5_g0.574456.json",
+      "sha": "caf6361bd378f9deec1e542ddff41c82a7719987",
+      "params": {
+        "t": 1,
+        "w": 0.5,
+        "g": 0.574456264654,
+        "spinless": true,
+        "N": 1
+      },
+      "n_sites": 30,
+      "boundary": "P"
+    },
+    {
+      "id": "chain_30_P_f1_w0.5_g0.812404",
+      "path": "data/Holstein/chain_30_P_f1_w0.5_g0.812404.json",
+      "sha": "996d5c9277cca241ca996f0cfa5672ea8a51f7f7",
+      "params": {
+        "t": 1,
+        "w": 0.5,
+        "g": 0.812403840464,
+        "spinless": true,
+        "N": 1
+      },
+      "n_sites": 30,
+      "boundary": "P"
+    },
+    {
+      "id": "chain_30_P_f1_w0.5_g0.994987",
+      "path": "data/Holstein/chain_30_P_f1_w0.5_g0.994987.json",
+      "sha": "721e7e12b5b3b8f672b50be1acd572a0edd172cf",
+      "params": {
+        "t": 1,
+        "w": 0.5,
+        "g": 0.994987437107,
+        "spinless": true,
+        "N": 1
+      },
+      "n_sites": 30,
+      "boundary": "P"
+    },
+    {
+      "id": "chain_30_P_f1_w0.5_g1.14891",
+      "path": "data/Holstein/chain_30_P_f1_w0.5_g1.14891.json",
+      "sha": "7816e231157ea649fe18a39f3fac58b1f0410129",
+      "params": {
+        "t": 1,
+        "w": 0.5,
+        "g": 1.14891252931,
+        "spinless": true,
+        "N": 1
+      },
+      "n_sites": 30,
+      "boundary": "P"
+    }
+  ],
+  "mainByteAndShaMatch": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}

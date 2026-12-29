@@ -1,0 +1,380 @@
+[
+  {
+    "tag": "P16weak",
+    "instance": "Holstein/chain_16_P_f1_w1_g1",
+    "N": 16,
+    "g": 1,
+    "gap": [
+      "60603791",
+      "1000000000"
+    ],
+    "p": [
+      "162891",
+      "1000000"
+    ],
+    "productCap": [
+      "1",
+      "16"
+    ],
+    "Np": [
+      "162891",
+      "62500"
+    ],
+    "traceLower": [
+      "100391",
+      "1000000"
+    ],
+    "traceLowerTicks12": "100391000000",
+    "negativityLower": [
+      "100391",
+      "125000"
+    ],
+    "negativityTicks12": "803128000000",
+    "SchmidtRankLower": "3",
+    "oldTaper": null,
+    "improvement": null,
+    "improvementTicks12": null,
+    "materialGate": null,
+    "localizedProduct": {
+      "originEvent": "1",
+      "rankOneProjector": [
+        "1",
+        "16"
+      ],
+      "separableTraceToSelf": "0"
+    }
+  },
+  {
+    "tag": "P32weak",
+    "instance": "Holstein/chain_32_P_f1_w1_g1",
+    "N": 32,
+    "g": 1,
+    "gap": [
+      "26046489",
+      "1000000000"
+    ],
+    "p": [
+      "16287",
+      "100000"
+    ],
+    "productCap": [
+      "1",
+      "32"
+    ],
+    "Np": [
+      "16287",
+      "3125"
+    ],
+    "traceLower": [
+      "6581",
+      "50000"
+    ],
+    "traceLowerTicks12": "131620000000",
+    "negativityLower": [
+      "6581",
+      "3125"
+    ],
+    "negativityTicks12": "2105920000000",
+    "SchmidtRankLower": "6",
+    "oldTaper": null,
+    "improvement": null,
+    "improvementTicks12": null,
+    "materialGate": null,
+    "localizedProduct": {
+      "originEvent": "1",
+      "rankOneProjector": [
+        "1",
+        "32"
+      ],
+      "separableTraceToSelf": "0"
+    }
+  },
+  {
+    "tag": "P16strong",
+    "instance": "Holstein/chain_16_P_f1_w1_g1.41421",
+    "N": 16,
+    "g": 1.41421356237,
+    "gap": [
+      "60524607",
+      "1000000000"
+    ],
+    "p": [
+      "243789",
+      "1000000"
+    ],
+    "productCap": [
+      "1",
+      "16"
+    ],
+    "Np": [
+      "243789",
+      "62500"
+    ],
+    "traceLower": [
+      "181289",
+      "1000000"
+    ],
+    "traceLowerTicks12": "181289000000",
+    "negativityLower": [
+      "181289",
+      "125000"
+    ],
+    "negativityTicks12": "1450312000000",
+    "SchmidtRankLower": "4",
+    "oldTaper": null,
+    "improvement": null,
+    "improvementTicks12": null,
+    "materialGate": null,
+    "localizedProduct": {
+      "originEvent": "1",
+      "rankOneProjector": [
+        "1",
+        "16"
+      ],
+      "separableTraceToSelf": "0"
+    }
+  },
+  {
+    "tag": "P32strong",
+    "instance": "Holstein/chain_32_P_f1_w1_g1.41421",
+    "N": 32,
+    "g": 1.41421356237,
+    "gap": [
+      "279233",
+      "15625000"
+    ],
+    "p": [
+      "243789",
+      "1000000"
+    ],
+    "productCap": [
+      "1",
+      "32"
+    ],
+    "Np": [
+      "243789",
+      "31250"
+    ],
+    "traceLower": [
+      "212539",
+      "1000000"
+    ],
+    "traceLowerTicks12": "212539000000",
+    "negativityLower": [
+      "212539",
+      "62500"
+    ],
+    "negativityTicks12": "3400624000000",
+    "SchmidtRankLower": "8",
+    "oldTaper": null,
+    "improvement": null,
+    "improvementTicks12": null,
+    "materialGate": null,
+    "localizedProduct": {
+      "originEvent": "1",
+      "rankOneProjector": [
+        "1",
+        "32"
+      ],
+      "separableTraceToSelf": "0"
+    }
+  },
+  {
+    "tag": "P30weak",
+    "instance": "Holstein/chain_30_P_f1_w0.5_g0.574456",
+    "N": 30,
+    "g": 0.574456264654,
+    "gap": [
+      "31659021",
+      "1000000000"
+    ],
+    "p": [
+      "30387",
+      "250000"
+    ],
+    "productCap": [
+      "1",
+      "30"
+    ],
+    "Np": [
+      "91161",
+      "25000"
+    ],
+    "traceLower": [
+      "66161",
+      "750000"
+    ],
+    "traceLowerTicks12": "88214666666",
+    "negativityLower": [
+      "66161",
+      "50000"
+    ],
+    "negativityTicks12": "1323220000000",
+    "SchmidtRankLower": "4",
+    "oldTaper": [
+      "1623237091",
+      "500000000000"
+    ],
+    "improvement": [
+      "127452288727",
+      "1500000000000"
+    ],
+    "improvementTicks12": "84968192484",
+    "materialGate": true,
+    "localizedProduct": {
+      "originEvent": "1",
+      "rankOneProjector": [
+        "1",
+        "30"
+      ],
+      "separableTraceToSelf": "0"
+    }
+  },
+  {
+    "tag": "P30moderate",
+    "instance": "Holstein/chain_30_P_f1_w0.5_g0.812404",
+    "N": 30,
+    "g": 0.812403840464,
+    "gap": [
+      "2145229",
+      "100000000"
+    ],
+    "p": [
+      "19013",
+      "100000"
+    ],
+    "productCap": [
+      "1",
+      "30"
+    ],
+    "Np": [
+      "57039",
+      "10000"
+    ],
+    "traceLower": [
+      "47039",
+      "300000"
+    ],
+    "traceLowerTicks12": "156796666666",
+    "negativityLower": [
+      "47039",
+      "20000"
+    ],
+    "negativityTicks12": "2351950000000",
+    "SchmidtRankLower": "6",
+    "oldTaper": [
+      "652925957",
+      "500000000000"
+    ],
+    "improvement": [
+      "233236222129",
+      "1500000000000"
+    ],
+    "improvementTicks12": "155490814752",
+    "materialGate": true,
+    "localizedProduct": {
+      "originEvent": "1",
+      "rankOneProjector": [
+        "1",
+        "30"
+      ],
+      "separableTraceToSelf": "0"
+    }
+  },
+  {
+    "tag": "P30donor",
+    "instance": "Holstein/chain_30_P_f1_w0.5_g0.994987",
+    "N": 30,
+    "g": 0.994987437107,
+    "gap": [
+      "1161",
+      "100000"
+    ],
+    "p": [
+      "48683",
+      "250000"
+    ],
+    "productCap": [
+      "1",
+      "30"
+    ],
+    "Np": [
+      "146049",
+      "25000"
+    ],
+    "traceLower": [
+      "121049",
+      "750000"
+    ],
+    "traceLowerTicks12": "161398666666",
+    "negativityLower": [
+      "121049",
+      "50000"
+    ],
+    "negativityTicks12": "2420980000000",
+    "SchmidtRankLower": "6",
+    "oldTaper": [
+      "57620221",
+      "100000000000"
+    ],
+    "improvement": [
+      "48246739337",
+      "300000000000"
+    ],
+    "improvementTicks12": "160822464456",
+    "materialGate": true,
+    "localizedProduct": {
+      "originEvent": "1",
+      "rankOneProjector": [
+        "1",
+        "30"
+      ],
+      "separableTraceToSelf": "0"
+    }
+  },
+  {
+    "tag": "P30strong",
+    "instance": "Holstein/chain_30_P_f1_w0.5_g1.14891",
+    "N": 30,
+    "g": 1.14891252931,
+    "gap": [
+      "347373",
+      "125000000"
+    ],
+    "p": [
+      "106297",
+      "1000000"
+    ],
+    "productCap": [
+      "1",
+      "30"
+    ],
+    "Np": [
+      "318891",
+      "100000"
+    ],
+    "traceLower": [
+      "218891",
+      "3000000"
+    ],
+    "traceLowerTicks12": "72963666666",
+    "negativityLower": [
+      "218891",
+      "200000"
+    ],
+    "negativityTicks12": "1094455000000",
+    "SchmidtRankLower": "4",
+    "oldTaper": null,
+    "improvement": null,
+    "improvementTicks12": null,
+    "materialGate": true,
+    "localizedProduct": {
+      "originEvent": "1",
+      "rankOneProjector": [
+        "1",
+        "30"
+      ],
+      "separableTraceToSelf": "0"
+    }
+  }
+]

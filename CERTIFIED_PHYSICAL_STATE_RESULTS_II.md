@@ -1364,3 +1364,20 @@ Actual fixed2+2 periodic t=ω=g=1, unshifted density; strongest independently au
 ## Strong-coupling P30 Holstein: finite unique ground and all-momentum gap with bare phonon probabilities (December 29 UTC)
 
 Actual Holstein/chain_30_P_f1_w0.5_g1.14891, spinless single electron periodic30, t=1, ω=.5, literal g=1.14891252931, source7816e231157ea649fe18a39f3fac58b1f0410129. Previously excluded from six-case transfer after strong-coupling precision miss; new fixed independently exact original-coordinate rank4 witness U−3.151794180920, variance7.21812971159908996e−7, inherited valid vacuum-excluded second k0 pole−3.09. No new wavefunction fit. First gen5 59 BFS states, exact local16 amplitudes H^0..H³ from actual original q, full frozen norm/mean/variance from M0..8, independently alternate forward scatter. Exact trace distance outward .013748799 (one error per union): true ground bare phonon vacuum probability [.105697,.133196]; exactly one phonon at electron origin [.106297,.133795]; exactly one at either adjacent site [.026441,.053939]; union of these four literal states [.265933,.293432]. Nonlinear modulus in each full original oscillator k-sector leaves vacuum loop cost c≥.043704490 for nonzero momentum, p_vac lower .105697837, k0 complement margin δ=.061794180920. Exact rank-two positive determinant at s=.002778984t and next grid negative (scalar sufficient bound only), independently reproduced. Thus full finite actual fixed-one-electron ground unique, k=0, **first excitation gap≥.002778984t** across all momenta. Material 1e−4 gate PASS. No actual gap upper, effective mass, phonon mean, bulk/thermodynamic phase, temperature, or energy endpoint change. [Independent FULL PASS](research/certified-Holstein-P30-g114891-finite-gap-projectors/independent/README.md).
+
+## Eight finite Holstein one-electron origin-projector entanglement lower bounds (December 29 UTC)
+
+Eight fixed actual periodic one-electron Holstein chains, literal source/g/N and unique k0 ground/projector evidence individually inherited from the previously exact six-case and donor P30 transfers plus new strong P30. No new wavefunction. On actual k0 subspace, the bare exactly-one-phonon-at-electron-origin event is the rank-one projector onto Φ=N^−1/2 Σ_x |x>e⊗|1_x>ph; N equal Schmidt coefficients. Product overlap squared ≤1/N extends by convexity and trace closure to all separable electron/full-phonon states. For certified origin p, D=inf_sep ½||ρ−σ||₁≥p−1/N; N times partial transpose of Φ projector is the finite-dimensional swap extended by zero, norm1, hence negativity≥(Np−1)/2 (finite electronic dimension ensures trace-class PT); pure Schmidt rank≥ceil(Np). Independent alternate Schmidt singular-value proof corroborates negativity. Localized product raw event probability1 but rank-one overlap1/N control demonstrates necessity of literal k0 restriction. All eight fresh official source pin/default bytes and exact prior ground/projector bounds checked independently; exact directed rational arithmetic and all four material gates PASS.
+
+| Actual finite instance (literal g in source) | Trace-distance lower | Negativity lower | Pure Schmidt rank lower |
+|---|---:|---:|---:|
+| P16 g1 | .100391 | .803128 | 3 |
+| P32 g1 | .131620 | 2.105920 | 6 |
+| P16 g1.41421 | .181289 | 1.450312 | 4 |
+| P32 g1.41421 | .212539 | 3.400624 | 8 |
+| P30 g.574456 | .088214666666 | 1.323220 | 4 |
+| P30 g.812404 | .156796666666 | 2.351950 | 6 |
+| P30 g.994987 | .161398666666 | 2.420980 | 6 |
+| P30 g1.14891 | .072963666666 | 1.094455 | 4 |
+
+For the previous three P30 taper cases, exact lower-bound gains ≥.084968192484/.155490814752/.160822464456, all .01 PASS; new strong trace floor .072963666666 also clears .01. This compares certificates, not actual distances/ordering. Actual ground-state electronic/all-phonon partition, not spatial-site entanglement. No exact negativity/rank, entropy, phase, thermodynamic entanglement, or energy update. [Independent FULL PASS](research/certified-Holstein-one-electron-origin-entanglement-transfer/independent/README.md).

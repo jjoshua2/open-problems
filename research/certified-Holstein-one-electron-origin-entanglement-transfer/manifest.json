@@ -1,0 +1,19 @@
+{
+  "path": "research/certified-Holstein-one-electron-origin-entanglement-transfer/",
+  "claim": "347a44145578788d5076cbaca4092b3a3d78184f",
+  "sixPeer": "6df2e17eeedf4ab3d1c568b15d2a3fc31324fefb",
+  "sixRows": "b05611cd8ede8a755e01beb2e72618e8476c25ca",
+  "sixPeerRows": "95d5dc5e1bc1df3c9fc0c392987b62ed7a5ab574",
+  "donorPeer": "230d0c312f36b3bde97d276c63899deaffc9844a",
+  "donorRows": "e72ad142e247a5935e2a3caced763a9c479972b0",
+  "strongPeer": "65fbffcaa2adb4274bf75717b33367b745a84c7e",
+  "strongPeerRows": "edb6f0c0573616e89a72fc5ddfaf60ce4536e590",
+  "priorTaper": "4f94175a9c1ccb25ec9a0958f6ee47e1f1cac4c7",
+  "files": {
+    "verify.js": "e0b6184ecc1c99d123a0017e436c84ec011312fc",
+    "rows.json": "3321dd33046cc1cfe5ca86b886c0f789a879fd30",
+    "source-receipt.json": "1d9709395b6f2a4d7574cd5d650f4df67894ae0b",
+    "README.md": "57cbf9dfec7508112b5a3da4be0031655c2cabce"
+  },
+  "decision": "all 8 finite unique k0 ground entanglement distance, negativity, Schmidt rank lower; all four material gates PASS; no energy/phase/exact amount"
+}
