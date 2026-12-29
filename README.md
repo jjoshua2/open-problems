@@ -72,7 +72,7 @@ Use [AGENTS.md](AGENTS.md) as the shared instructions. Put this **one prompt** i
 
 ## How far along is every open problem
 
-The leaderboard has 1,474 open problems, and its verifier can score 781 of them. We have entries on **384**, of which **12** are officially measured, and have started **145** more.
+The leaderboard has 1,474 open problems, and its verifier can score 781 of them. We have entries on **384**, of which **15** are officially measured, and have started **145** more.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="figures/progress-map-dark.svg">
@@ -95,17 +95,17 @@ A large gain can mean an old or weak listed value as much as a good state of our
   <img src="figures/progress-ideas-light.svg" width="900" alt="Recorded experiments on the electron gas by number of electrons, split by outcome">
 </picture>
 
-886 experiments are recorded, and 593 name an electron-gas cell size. 209 of those are on the 26-electron 2D cell. Sizes are read from free text by a script, so treat the counts as approximate.
+947 experiments are recorded, and 612 name an electron-gas cell size. 210 of those are on the 26-electron 2D cell. Sizes are read from free text by a script, so treat the counts as approximate.
 
 <details>
 <summary><b>The same numbers as a table</b></summary>
 
 | Family | Open | Verifier can score | Started | Entered | of these, passed our runs | Officially measured | Entries by other teams | Median gain | Experiments |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 2D gas | 73 | 73 | 3 | 70 |  | 9 | 18 | 0.5% | 485 |
-| 3D gas | 249 | 249 | 57 | 165 |  | 3 | 27 | 0.52% | 174 |
-| Hubbard | 119 | 118 | 20 | 58 |  |  | 16 | 0.64% | 85 |
-| J1-J2 | 97 | 91 | 34 | 26 | 14 |  | 18 | 0.053% | 34 |
+| 2D gas | 73 | 73 | 3 | 70 |  | 9 | 18 | 0.56% | 497 |
+| 3D gas | 249 | 249 | 57 | 165 |  | 6 | 27 | 0.52% | 188 |
+| Hubbard | 119 | 118 | 20 | 58 |  |  | 16 | 0.76% | 91 |
+| J1-J2 | 97 | 91 | 34 | 26 | 14 |  | 18 | 0.052% | 34 |
 | Heisenberg | 45 | 44 | 3 | 9 |  |  | 3 | 0.8% | 22 |
 | Hubbard-Holstein | 43 |  |  |  |  |  |  |  |  |
 | Holstein | 29 |  |  |  |  |  |  |  | 4 |
@@ -121,11 +121,11 @@ A large gain can mean an old or weak listed value as much as a good state of our
 | Quantum dots | 80 |  |  |  |  |  |  |  |  |
 | Solids | 11 |  |  |  |  |  |  |  |  |
 
-"Entries by other teams" counts problems where another team has an officially measured entry. An experiment on both the 2D and the 3D gas counts in both rows; 84 on methods and tools are in none.
+"Entries by other teams" counts problems where another team has an officially measured entry. An experiment on both the 2D and the 3D gas counts in both rows; 111 on methods and tools are in none.
 
 </details>
 
-Every problem is a row in [data/progress.csv](data/progress.csv). Leaderboard data of 2026-12-28. To update: edit your row in [data/our-results.csv](data/our-results.csv), then run `python3 library/progress.py`.
+Every problem is a row in [data/progress.csv](data/progress.csv). Leaderboard data of 2026-12-29. To update: edit your row in [data/our-results.csv](data/our-results.csv), then run `python3 library/progress.py`.
 
 <!-- END PROGRESS -->
 
