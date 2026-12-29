@@ -1,0 +1,10 @@
+{
+  "path": "research/Holstein-AP8-relative-vacuum-chart-M6/",
+  "claim": "X-Holstein-AP8-relative-vacuum-chart-M6",
+  "files": {
+    "chart.py": "21ef0194fe794f49f563dbf4cf8f668be3dbbca9",
+    "data-b64.txt": "e4158f964576ef3b5716a60d810a69a4f7c813ba",
+    "receipt.txt": "9bfb3fd97cb20124132820d592e109b538095468",
+    "README.md": "ba2eee303e4c13b59bc99f0358148761309aa1b2"
+  }
+}

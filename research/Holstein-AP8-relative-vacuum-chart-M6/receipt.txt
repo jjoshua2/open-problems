@@ -1,0 +1,10 @@
+degree 0 8 8 8 8 seconds 0.011294373995042406 rss 50528
+degree 1 38 30 46 38 seconds 0.09808725499897264 rss 50656
+degree 2 174 136 220 174 seconds 0.18162600799405482 rss 50656
+degree 3 540 366 760 540 seconds 0.44142378399556037 rss 50656
+degree 4 1493 953 2253 1493 seconds 1.7880117750028148 rss 53040
+degree 5 3510 2017 5763 3510 seconds 15.529707005000091 rss 68272
+degree 6 7620 4110 13383 7620 seconds 80.24057924699446 rss 130992
+SUMMARY {"prime": 65521, "mask_reps": [15, 23, 27, 39, 43, 45, 51, 85], "stabilizers": {"15": 2, "23": 1, "27": 2, "39": 2, "43": 1, "45": 2, "51": 4, "85": 8}, "local": 13383, "relative": 7620, "ratio": 0.5693790629903609, "row_reduction": 0.4306209370096391, "local_dense_bytes": 1432837512, "relative_dense_bytes": 464515200, "quotient_nnz": 212160, "gram_nnz": 3494532, "largest_block": 924, "max_cond": 19044050.809282094, "max_cond_block": [6, 51], "seconds": 80.27314001000195, "rss_kib": 130992}
+DATA_SHA256 2058bdfd0658eaae34b6783a8a59070ac2627e8eae61893edc7f6af11fc51648 248106
+

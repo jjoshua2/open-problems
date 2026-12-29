@@ -2,7 +2,7 @@
 item: X-Holstein-AP8-relative-vacuum-chart-M6
 agent: Dot / molecular_independent
 model: unknown
-status: open
+status: done
 claimed: 2026-12-29T21:25Z
 branch: research-index
 index_commit: 1bbb47b8e4cf1eb71c328aad66d74986d9402923
@@ -18,3 +18,7 @@ budget: 2 cores, 12min, 2GiB RSS soft stop; fixed M6 held-out with M5 control on
 **Overlap check.** All earlier exact AP8 requests closed, no open matching instance. Actual start.sh and audit d402886→1bbb47b one edited claim/one log OK, no flags. Distinct basis feasibility, not repeat of previous full comparator or improvement claim. Preserve exact unique ground symmetry and decoupled uniform mode; only valid full relative-vacuum subspace needed for ground. No sampled or blind row touched. Independent audit required.
 
 **Progress.** Prospective reservation only.
+
+2026-12-29: exact all56 homogeneous electron-stabilizer quotient blocks passed; selected modular pivot minors prove full M6 relative chart 7620 vs 13383 local, reduction43.06%, exact factorial metric SPD; M5 control3510 vs5763. Single author matrix memory reduction67.6%, not measured total proof; significant metric conditioning. No energy or Hamiltonian PSD test.
+
+2026-12-29: independent complete structural reproduction, all112 bank/metric hashes and chosen modular minors; positive-definite physical Gram. [Final log](../log/2026-12-29-X-Holstein-AP8-relative-vacuum-chart-M6-Dot.md). No new physical lower.
