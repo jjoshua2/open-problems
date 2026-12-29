@@ -1,0 +1,13 @@
+{
+  "status": "author M1 exclusion NONWIN; exact pure S1 feasible obstruction and stronger U",
+  "path": "research/certified-Hubbard-P14-N8-U1-triplet-quadratic-obstruction/",
+  "files": {
+    "prelock.json": "22c95ae98983f08ec2b9d1f880847634882f2ad1",
+    "README.md": "eaa419e6b48927b5f69322495889ee61ecf7c260",
+    "schur.js": "f39f2bf805b331ab347b096450f2640c9bfda8b0",
+    "schur-rows.json": "1c2cb8ae76ba30326fc44400be0f3df803eefb9c",
+    "triplet.js": "0e80c4127baed68d6d9e173febbf1396071e1cb0",
+    "triplet-rows.json": "f3c8e20def3fdbea3bf62af717af5ed93dfc51af",
+    "source-receipt.json": "773c6782ce9fb0979182cfcd87972815d35ae9c1"
+  }
+}

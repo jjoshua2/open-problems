@@ -2411,3 +2411,12 @@ Actual Hubbard/chain_14_P_4_1 P14 fixed4+4 t=U=1 unshifted. Prior strongest pure
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Hubbard/chain_14_P_4_1 | −12.702918462904 t | −12.702918462904 | Exact pure S0 full Fourier quadratic Krylov rank3 upper |
+
+
+## Actual periodic Hubbard P14 N8 U1: exact triplet quadratic upper and singlet-exclusion obstruction (December 29 UTC)
+
+[Certificate and replay](research/certified-Hubbard-P14-N8-U1-triplet-quadratic-obstruction/README.md), [independent FULL PASS with auxiliary-control labeling correction](research/certified-Hubbard-P14-N8-U1-triplet-quadratic-obstruction/independent/README.md). The fixed M1=5+3 full Fourier H, nested pure S1 K0 determinant A, 14HA and (14H)^2A yield exact finite minimum (−12.757075488462,−12.757075488461] t; **physical upper −12.757075488461**. All 3290 masks and exact S+ cancellation replayed, complete M1 census 728728. Relative to the audited singlet endpoint −12.702918462904, registered improvement ≥.054157025557 (90.41% of the nominal ED deficit); against its actual fixed ray ≥.054157025556. Nominal ED −12.762822785869506 remains .005747297408506 lower. Full M1 Schur minimal P1 and expanded P46 failed (exact negative pivot 27; T_Q≥−10.317667207395, Q children 3132). More decisively the pure triplet upper falls .055157025557 below the prelocked M1 floor target −12.701918462904, so that target is mathematically impossible. The auxiliary author interaction-only diagonal used +1 shift, but corrected and shifted rank-three control spans are exactly identical, independently certified minimum (−12.745848630755,−12.745848630754], posthoc full advantage ≥.011226857706 (not a prelocked control gate). **No determination of true S0/S1 ordering or actual ground momentum**, rigorous global upper only, no leaderboard claim. Prior S≥2 floor −12.344814282763 now ≥.412261205698 above ground by arithmetic only.
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Hubbard/chain_14_P_4_1 | −12.757075488461 t | −12.757075488461 | Exact pure S1 full Fourier quadratic Krylov rank3 upper |

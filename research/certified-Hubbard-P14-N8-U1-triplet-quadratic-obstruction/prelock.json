@@ -1,0 +1,10 @@
+{
+  "actual": "Hubbard/chain_14_P_4_1",
+  "U": "-12.702918462904",
+  "target": "-12.701918462904",
+  "prior": "M1 all k except0 >= -12.580281579225, M1 K0 lowest S1 only isolated, no ground identity",
+  "oldPeer": "c2c04aa723c045344d8b4b6c3f1451cd6d3011c5",
+  "oldUArchive": "a607d8b157e0f23cf4dc7f9c411871b7202b4cef",
+  "source": "3cc1883659bb243696be32071abe9dfee894ca17",
+  "method": "one fixed expanded P for actual M1 K0, complete T<-10.5 (census 46 float only), full Q T>=-10.5. Exact interval signed child Gram with T_Q-E denominator; use integer scale1e12 row radius and fraction-free positivity. Matched minimal P={T<E}, free floor and old k≠0. No cap change. If negative, retain nonwin, no actual sector assertion. Optional fixed triplet seed A (nested up0±1±2 down0±1), rank3 A,14HA,(14H)^2A as physical feasible comparator: if below target, rigorous obstruction to target (not actual ground spin). Same method as audited singlet, no q optimization beyond fixed rank."
+}

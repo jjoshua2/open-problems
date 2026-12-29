@@ -1,0 +1,11 @@
+{
+  "author": "df2f7060b9eb1d53d9e6aec343f036c72dca77dc",
+  "path": "research/certified-Hubbard-P14-N8-U1-triplet-quadratic-obstruction/independent/",
+  "files": {
+    "README.md": "df5b9ce695fca776094c239157aac1360b7fcb2f",
+    "alternate.js": "1f92afaabfc7c871ddb83e960ce3ac11032f6ca7",
+    "peer-rows.json": "b055eac4e15d6870a888ddf5c2998bacfeea5d7a",
+    "source-receipt.json": "6fe5f0d83480a7ec28899243ed7b8baf67c9f109"
+  },
+  "status": "independent FULL PASS main; auxiliary control label erratum, same span"
+}

@@ -1,0 +1,64 @@
+{
+  "ledger": "549a9db8844fab7e217d33eeba7b8b60d8ae5887",
+  "rows": [
+    "| Hubbard/chain_14_P_4_1 | −12.630281579225 t | −12.630281579225 | Exact Fourier Slater spin-triplet M0-lowered variational upper |"
+  ],
+  "source": [
+    {
+      "sha": "3cc1883659bb243696be32071abe9dfee894ca17",
+      "params": {
+        "Nf": 4,
+        "U": 1
+      },
+      "rows": [
+        {
+          "method": "ED",
+          "energy": -12.762822785869506,
+          "sigma": null
+        },
+        {
+          "method": "DMRG",
+          "energy": -12.76281,
+          "sigma": null
+        },
+        {
+          "method": "DMRG",
+          "energy": -12.762823,
+          "sigma": 0.000002
+        }
+      ]
+    },
+    {
+      "sha": "3cc1883659bb243696be32071abe9dfee894ca17",
+      "params": {
+        "Nf": 4,
+        "U": 1
+      },
+      "rows": [
+        {
+          "method": "ED",
+          "energy": -12.762822785869506,
+          "sigma": null
+        },
+        {
+          "method": "DMRG",
+          "energy": -12.76281,
+          "sigma": null
+        },
+        {
+          "method": "DMRG",
+          "energy": -12.762823,
+          "sigma": 0.000002
+        }
+      ]
+    }
+  ],
+  "priorPeer": "6752b996c2404f034b366a1ea53468b64c4bc123",
+  "newLedger": "90769c93d995b781ecb5dab9a880fb7c3bbf8e76",
+  "physicalRegistry": "febd7b80091f12c9a365beb40b93d3d25fe5f279",
+  "priorSchurAuthor": "3945d2143516cabb99417f199ea1f05505aecfbe",
+  "priorSchurPeer": "c2c04aa723c045344d8b4b6c3f1451cd6d3011c5",
+  "priorSchurReadme": "448168f492a32f4a5d3293343a690241f99478bf",
+  "newSingletArchive": "a607d8b157e0f23cf4dc7f9c411871b7202b4cef",
+  "newSingletPeer": "38907875fc499854cbd9fcc61051549cb5158c53"
+}
