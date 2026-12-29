@@ -1,0 +1,30 @@
+{
+  "lock": "241dac60746118abbc961835052874d81102b167",
+  "checker": "e6014ea82bc567e47d9dfa9fdfdc7409675bd79b",
+  "source": "b76af00d7c9d4f3a251b7af0d1cc6ce71e9bb5c9",
+  "note": "ab6fa3458b719c8a1c13e19ba18cea056afd519b",
+  "parts": [
+    {
+      "k": "rows",
+      "start": 0,
+      "sha": "a50135eb19c3f0e4ed5c39f99357782068929773"
+    },
+    {
+      "k": "rows",
+      "start": 35000,
+      "sha": "7f8b1915deaa932deda1d91dbbe070a2619002f4"
+    },
+    {
+      "k": "transport",
+      "start": 0,
+      "sha": "3708be84d1dab64d7f11ff5c782d4a8600d1f437"
+    },
+    {
+      "k": "transport",
+      "start": 35000,
+      "sha": "b4683aabc44116af87959f52dad0caf13247b7b7"
+    }
+  ],
+  "priorOdd": "e30578a9076e7a1e76a90d451265f175d2051be4",
+  "priorSchur": "66cfc3e839b934bcd064c69673326dc0f8d7db8b"
+}

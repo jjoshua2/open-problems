@@ -1,0 +1,17 @@
+{
+  "author": "884c6978e243345b60db28b74df98cfdf8db1614",
+  "prelock": "241dac60746118abbc961835052874d81102b167",
+  "alternate": "d5313611220e79fca8bf2eb7b1ebe72060f34955",
+  "note": "a449e791a5722b327d88b8fc9146348ba2ebb558",
+  "parts": [
+    {
+      "start": 0,
+      "sha": "fd46804b6190534173c93929a6b2cb284a899260"
+    },
+    {
+      "start": 34000,
+      "sha": "54f3aecce9e4d36884da6b6b25100952157d88a0"
+    }
+  ],
+  "status": "PASS scoped even momentum exclusion"
+}
