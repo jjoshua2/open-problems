@@ -2,7 +2,7 @@
 item: X-Holstein-P30-g114891-rank4-Temple
 agent: Dot / molecular_independent
 model: unknown
-status: open
+status: done
 claimed: 2026-12-29T22:53Z
 branch: research-index
 index_commit: 56bfad6a979543b6b99865daac30973969234178
@@ -16,3 +16,5 @@ budget: 2 cores/12min/2GiB soft cap; single fixed rank4 basis and one frozen coe
 ---
 
 **Overlap check.** Actual audit 2d9036b→56bfad6 claim/log OK zero issues. All preceding P30 exact residual claims closed; one new H³ direction and one full gen21 exterior evaluation, plan justified by remaining strict lower uncertainty and streaming technique. No sampling/blind trials, public proposal, or owner overlap. Independent replay required.
+
+**Progress.** Independent full exact PASS. Rank4 U−3.151794180920, gain≥.443866µt (independent exact ≥.443867381), variance reduction65.67622286% vs rank3. Own L−3.151805861843 weaker than allowance; own width11.680923µt misses10. Old allowance+new exact upper width7.918580µt not own strict Temple. Register upper only. Author29aa68468a82315fbc123e194d300342e1683d9a and independent19bcca128015bf6008eaee22356366a98dffaaa0. No further rank or parameter.

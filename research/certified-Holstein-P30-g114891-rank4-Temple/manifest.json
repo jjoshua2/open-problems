@@ -1,0 +1,17 @@
+{
+  "path": "research/certified-Holstein-P30-g114891-rank4-Temple/",
+  "claim": "6f284e1adee0dd9b2497a59ea7c1f9951977a3e3",
+  "prior": "276a1177efd50b818ce486203cafc1f3b918e5f9",
+  "source": "7816e231157ea649fe18a39f3fac58b1f0410129",
+  "witnessIndex": "4d37d4a6be907684008749ff3b19c290647f21ec",
+  "oldRows": "2aed6ff9d67f03aabc556e2101aeeb9257f2aecc",
+  "priorBank": "0dabccd4ed73eea29b16a40bc77fda4b2090435f",
+  "priorRows": "0f540eff9935c7b7bfff3adc2d32286a30181fb0",
+  "files": {
+    "verify.js": "73bab8c7cf7d967c4aaf89f12964c6968734bf99",
+    "bank.json": "5bef2724206179288949d4d0f6f49d2cc710bafb",
+    "rows.json": "1e2dfb90b306f4d79fa11b4887fad12076351e49",
+    "README.md": "9b78cca578cc55975da3a406373d7c99db2b6ee2"
+  },
+  "decision": "U and variance PASS; active lower and own Temple width NONWIN; combined existing allowance+new U width7.918580 micro-t candidate"
+}
