@@ -2,6 +2,20 @@
 
 [Results table](TABLE.md) · [Chain diagnostics](results.json) · [Transfer plan](../full/PLAN.md) · [Full verifier checks](../full/README.md)
 
+## Findings
+
+All six matched archived comparisons and all four exploratory screens gave lower point estimates with the quadratic state. Nine differences exceeded three nominal combined SE, with important exceptions to the reliability of those errors. Only pyrochlore 96 and 192 passed every primary diagnostic including the subgroup tail check. Neither resolved an improvement over the existing second-order result. Pyrochlore 108 had inconsistent starts, the original 256 host and shuriken 384 had heavy tails, and shuriken 216 had a subgroup tail warning. The mixed first-order controls also had a tail fit below 2 on 256 and 384. Do not treat this as ten new records.
+
+**Best follow-up — shuriken 384.** The pilot residual penalty reduced both coefficients. The two new results were −0.43914688 ± 0.00003820 and −0.43924099 ± 0.00003590. Pooled **−0.43919394 ± 0.00002587** per site from 8,192 unweighted draws. The seed difference was 1.92 combined chain SE. The minimum pooled Hill fit rose from 1.12 to 2.43, with all subgroup fits above 2.24. Variance/site was 0.00132, but the largest draw still contributed 18.4% of the second seed's squared deviations. The two-seed error estimate is conditional on adequate mixing.
+
+That is 5.15 nominal combined SE below the indexed −0.43899(3), a short verifier measurement that failed thermalisation. A stronger historical native estimate, [−0.43913(4)](https://github.com/jjoshua2/open-problems/blob/research-index/log/2026-12-24-X-pyrochlore-shuriken-Claude.md), is just 1.34 SE away. The new estimate is suitable for the research index, with no claim of a resolved gain over that earlier state. For a separate verification use [transferred.py](../transferred.py), [the frozen parameters](../checks/resid-shuriken_384-902071-weights.npz), [controls](../checks/resid-shuriken_384-902071.npz) and [instance](../instances/Heisenberg/shuriken_384_P.json). The parameters on both seeds are identical. The signed polynomial has t = 0.3599798114, s = 0.0252371566, m = −167.7295 and w = 1.6558. Full verification was not attempted for 384.
+
+**The same penalty failed on pyrochlore 256.** On the stronger host the fitted step moved in the opposite direction. The result −0.49043810 ± 0.00009152 was only 0.48 combined SE below the indexed value. Both tail and variance tests failed, with Hill fits as low as 1.26. The training residual alone was a poor guard against rare events. See [residual.json](residual.json) for all four follow-up runs.
+
+**Shuriken 216 remains inconclusive.** The independent [98,304-draw direct control](direct.json) gave −0.43953825 ± 0.00001291. The gain over the indexed value was 2.59 combined SE, and one seed's Hill fit was 1.92. The associated short-run native comparison was also unresolved. The diagnostic warnings in the original mixed samples stand.
+
+Across all 28 quadratic holdouts, screens and follow-ups, 7,461 amplitude and 331 local-energy controls passed. Maxima were 1.20 × 10⁻¹⁰ in signed log amplitude and 2.34 × 10⁻¹¹ in local energy/site. The [119 switched first-order energy controls](control_checks.json) agreed within 6 × 10⁻⁹/site. The [post hoc node check](nodes.json) saw six alarms in 90 archived streams, all on the three affected stages and their same-seed replays. These do not constitute 90 independent trials.
+
 ## Comparisons
 
 The primary experiment covers the **six remaining first-order spin pair entries** in the [archived lattice family](https://github.com/jjoshua2/open-problems/tree/60ea2a5484b5bca83538671f8f8b84acee0207a2/research/lattice-energy-factor/entry). Pyrochlore 64 and shuriken 96 had already been studied. In each comparison the pair matrix is fixed. A first-order state here is the archived switched exponential with a linear Lanczos factor near host nodes. The new state uses the signed polynomial described in the [parent study](../README.md). The 5% proposal coin affects sampling. Changing the polynomial changes the wavefunction.

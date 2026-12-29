@@ -66,6 +66,8 @@ def table(rows):
         issues=d['issues'].copy()
         if d['screen']: issues.append('exploratory')
         if d['start_tail_advisory']: issues.append('subgroup tail')
+        if b and min(b['all']['hill'])<2: issues.append('mixed first-order tail')
+        if a and min(a['all']['hill'])<2: issues.append('staged first-order tail')
         if a and abs(a['start_z'])>=3: issues.append('staged control starts')
         lines.append(f"| {k} | {value(a)} | {value(b)} | {value(d)} | {z} | {d['prior_z']:.2f} | {hill:.3f} | {d['min_group_hill']:.3f} | {', '.join(issues) or '—'} |")
     return '\n'.join(lines)+'\n'
