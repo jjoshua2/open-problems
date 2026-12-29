@@ -1,0 +1,14 @@
+{
+  "author": "ec4bd46289777015317923c345bec3a0ecfb21fe",
+  "path": "research/certified-Mg-STU-first-excitation-odd-P-orbital/independent/",
+  "status": "FULL PASS actual first/lowest triplet odd L1; spin unresolved",
+  "files": {
+    "README.md": "ee373a3f26c0536a4785b48d2564e76f5c10aa9b",
+    "prepare-alternate.js": "6586919131da6cb13d02cdc8f8942e81902e2c0d",
+    "score-alternate.js": "b7af74d06caa53975a1c3f62233883312f881672",
+    "prepare-rows.json": "d6c8a35de0115ff9d28ca22a4bea00825f1e26f6",
+    "score-rows.json": "ce38cdea1d3ead6fc5c35a319c31ad3e47a371dd",
+    "source.json": "219069748cb8c8732499095147f9b83b1d3480b2"
+  },
+  "supersedesPeerTypographic": "e861b6763ae07e65c879c4f928c4a68591546efc"
+}

@@ -1,0 +1,72 @@
+{
+  "actual": "Atom/Mg_q0_s0_none_stu",
+  "source": "fb2d51bd43d0813b9c10323f6a5abf28a9acf169",
+  "table": "fca7b61d3b5876fd7e3b7f95aee7c6765ed2a157",
+  "priorOrbital": "0401638a25a3894c5b1ca9d5755e237354d9129b",
+  "priorGroundU": "-.801373625806",
+  "priorGroundL": "-.915104",
+  "priorGroundPole": "-.776398",
+  "tripletU": "-.700103705541",
+  "sourceFloors": {
+    "a": "-.458969",
+    "b": "-.257978",
+    "p": "-.317429",
+    "L2": "-.699969",
+    "L1even": "-.634858"
+  },
+  "donorAuthor": "bb9388e2a71a47ef005a82b24e84a10660fd98c3",
+  "donorQ0": "4e3216be44c7f5f87aca0269e2cdb178496b3c87",
+  "donorQ1Parts": [
+    {
+      "start": 0,
+      "count": 900,
+      "sha": "249afcb4008cc48898f602938f220df705acc867"
+    },
+    {
+      "start": 900,
+      "count": 900,
+      "sha": "ea27f16500d93646c9bdd9838a5432b5eefe625d"
+    },
+    {
+      "start": 1800,
+      "count": 900,
+      "sha": "f44281da72257275693099f384df3e1261e18f0d"
+    },
+    {
+      "start": 2700,
+      "count": 900,
+      "sha": "3e2453c59caf9c7cb5fecb154012fc792dcfe870"
+    },
+    {
+      "start": 3600,
+      "count": 900,
+      "sha": "609b3ef200431f2a45c19647238ca89d07eb418a"
+    },
+    {
+      "start": 4500,
+      "count": 900,
+      "sha": "581ff968ebba1825002181738cbea03bf1e709b5"
+    },
+    {
+      "start": 5400,
+      "count": 801,
+      "sha": "21952969702eb7b0f02a0d5e5371421a54b78ab7"
+    }
+  ],
+  "method": "Actual STU Mg scalar local -2/r, s +14.676 exp(-1.732r²), p +5.1757 exp(-1.115r²), d -1.816 exp(-1.203r²), l>=3 local, CPP excluded. Auxiliary k=h+f7 exact prior a,b,p floor; b s radial count<=1. Fixed four s3 tests [-250000,-245000,-240000,-235000] microHa strongest passing count<=2, no adaptive search. New actual STU s0 8 mass inverse iterations shift-.460 from literal Mg ccECP donor q0 (as BFD donor), s2 40 mass-orthogonal inverse iterations shift-.257978 from fixed r²(r-5)e^(-.4r), orthogonalize each iteration against adapted s0. Fixed FE tridiagonal kinetic/consistent mass, affine midpoint actual lower/upper potential k, exact singular first-cell -u1² (Dirichlet origin and R40), numerical LDL nonzero pivots, normalize maxabs1e12 and round integer; q1 sign q1[1000]>=0. Literal BFD q0/q1 unchanged control, same exact auxiliary onebody signed form/fidelity (extra fitting cost explicit). True s0/s2 existence from s0 upper and q1 leakage contradiction, same prior BFD exchange fidelity proof, complete overlaps and interval upper. L0 even return full k allocation base a+b, remainder min(a+c3,2b,2p); symmetric remove true ss0 rank1 (codim1), antisymmetric no ss0, both true s0s2± rank1. Full W inverse positive completion, signed radial histogram plus/minus 320×32 cells and radial-only/box/analytic integrated controls, fixed t2; both ± must pass. Targets [-.710000,-.700103,-.699603] only, no posthoc thresholds. No physical interacting q fit or new upper.",
+  "gates": {
+    "material": ".005 above old bare L0 remainder-.716947",
+    "strict": "both L0 lower >=-.700103 above triplet U by .000000705541",
+    "stretch": "both L0 lower >=-.699603 margin .000500705541",
+    "matched": ".001 lower certificate gain vs literal donor same target/method"
+  },
+  "caps": {
+    "radialCells": 6200,
+    "sourceCounts": 4,
+    "iterationsS0": 8,
+    "iterationsS2": 40,
+    "angularCellsPerArm": 1643520,
+    "targets": 3
+  },
+  "stop": "No new counts, fitting, shifts, grid/caps/targets. If q existence/fidelity or fixed targets fail, retain source/material nonwins. Actual first spin unresolved regardless orbital exclusion; no exact magnetic multiplicity/energy/phase."
+}

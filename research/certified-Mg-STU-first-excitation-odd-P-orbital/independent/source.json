@@ -1,0 +1,52 @@
+{
+  "src": [
+    {
+      "ref": "main",
+      "sha": "fb2d51bd43d0813b9c10323f6a5abf28a9acf169",
+      "actual": "Atom/Mg_q0_s0_none_stu",
+      "params": {
+        "element": "Mg",
+        "Z": 12,
+        "charge": 0,
+        "N_up": 1,
+        "N_dn": 1,
+        "basis": "none",
+        "variant": "Stuttgart ECP (semi-empirical for Li, Be, Na, Mg; ab initio otherwise), core-polarization term omitted, from PySCF",
+        "core_electrons": 10
+      },
+      "rows": [
+        [
+          "VMC",
+          -0.82068,
+          null,
+          "variational"
+        ]
+      ]
+    },
+    {
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "fb2d51bd43d0813b9c10323f6a5abf28a9acf169",
+      "actual": "Atom/Mg_q0_s0_none_stu",
+      "params": {
+        "element": "Mg",
+        "Z": 12,
+        "charge": 0,
+        "N_up": 1,
+        "N_dn": 1,
+        "basis": "none",
+        "variant": "Stuttgart ECP (semi-empirical for Li, Be, Na, Mg; ab initio otherwise), core-polarization term omitted, from PySCF",
+        "core_electrons": 10
+      },
+      "rows": [
+        [
+          "VMC",
+          -0.82068,
+          null,
+          "variational"
+        ]
+      ]
+    }
+  ],
+  "table": "Mg nelec 10\nMg ul\n2      1.000000000            0.000000000      \nMg S\n2      1.732000000           14.676000000      \nMg P\n2      1.115000000            5.175700000      \nMg D\n2      1.203000000           -1.816000000      \nAl nelec 10\nAl ul\n2      1.000000000            0.000000000      \nAl S\n2   ",
+  "tableSha": "fca7b61d3b5876fd7e3b7f95aee7c6765ed2a157"
+}

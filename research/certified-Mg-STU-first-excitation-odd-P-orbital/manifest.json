@@ -1,0 +1,21 @@
+{
+  "actual": "Atom/Mg_q0_s0_none_stu",
+  "path": "research/certified-Mg-STU-first-excitation-odd-P-orbital/",
+  "status": "actual first/lowest triplet odd P candidate PASS peer pending",
+  "files": {
+    "prelock.json": "b4dea5433ab031a6586289826e5661ea4d608a81",
+    "literal-donor.json": "4e3216be44c7f5f87aca0269e2cdb178496b3c87",
+    "stuttgart_dz.dat": "fca7b61d3b5876fd7e3b7f95aee7c6765ed2a157",
+    "README.md": "2551bb6ed4af5023fab38934417e2c25ce9ee777",
+    "prepare.js": "11defef60a7bc0844f7229b9a0c826be2c0e0df0",
+    "score.js": "7990a6017d025d380f2128f89a67bef13023ffd0",
+    "prep.json": "d7a2b8133ad38c4c6a176d3063c01c6dbfa0cb5b",
+    "literal-s2.json": "8d3f98e214776f55a071af620981f97fb61accbe",
+    "old-histogram.json": "a43a8590a6423a5e19a9a7a1cd65b2bd6f608b40",
+    "new-histogram.json": "3fa0c6f6b9897345a3bd64fa73e7711b0efe96f0",
+    "old-gates.json": "bc621aa5b05dfcd739bb8e3200983fd49bad3a02",
+    "new-gates.json": "42eab4c9213f9a108645adf5b2e9f0a6c0da69e6",
+    "source.json": "833b62192b4aad5b8c0aa7fecb31e24d5d266269",
+    "prior-donor-manifest.json": "bb9388e2a71a47ef005a82b24e84a10660fd98c3"
+  }
+}

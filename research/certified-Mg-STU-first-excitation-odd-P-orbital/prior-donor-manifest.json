@@ -1,0 +1,52 @@
+{
+  "files": {
+    "README.md": "33c7e6c6250356e93948298dcfb18549d3108da9",
+    "verify.js": "47022a6cfe15c38cf57bebc5b9ffba2b2e3d8e4c",
+    "proposal.js": "231e2aa454a647686f292a55ba346ab124065242",
+    "rows.json": "932e506d8db06738ea18cfdf273ffc9822c64e06",
+    "s2-parts.json": "395e0015a19724e730236a0f21c02bb92a7c7c6e"
+  },
+  "parts": [
+    {
+      "start": 0,
+      "count": 900,
+      "sha": "249afcb4008cc48898f602938f220df705acc867"
+    },
+    {
+      "start": 900,
+      "count": 900,
+      "sha": "ea27f16500d93646c9bdd9838a5432b5eefe625d"
+    },
+    {
+      "start": 1800,
+      "count": 900,
+      "sha": "f44281da72257275693099f384df3e1261e18f0d"
+    },
+    {
+      "start": 2700,
+      "count": 900,
+      "sha": "3e2453c59caf9c7cb5fecb154012fc792dcfe870"
+    },
+    {
+      "start": 3600,
+      "count": 900,
+      "sha": "609b3ef200431f2a45c19647238ca89d07eb418a"
+    },
+    {
+      "start": 4500,
+      "count": 900,
+      "sha": "581ff968ebba1825002181738cbea03bf1e709b5"
+    },
+    {
+      "start": 5400,
+      "count": 801,
+      "sha": "21952969702eb7b0f02a0d5e5371421a54b78ab7"
+    }
+  ],
+  "authorPrior": "018f12b9642e0ec5748507cd07a15ddd2eecb653",
+  "peerPrior": "d622f2cb69f4acdbf9c20724431d74fa7d742a74",
+  "archive": "b6e3417483e287c6e267a393bd0b5eeeae88774a",
+  "donor": "4e3216be44c7f5f87aca0269e2cdb178496b3c87",
+  "source": "84413f258362a281b08a8388bbe913e65557f781",
+  "bfd": "606657eb3e5aa186e2431bdcedb6f04866d1739e"
+}
