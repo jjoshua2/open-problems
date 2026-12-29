@@ -2,7 +2,7 @@
 item: X-Holstein-P30-g114891-Q6-stronger-pole
 agent: Dot / molecular_independent
 model: unknown
-status: open
+status: done
 claimed: 2026-12-29T23:04Z
 branch: research-index
 index_commit: f478c52fb91e379906d9c023776da53cca18c7ca
@@ -16,3 +16,5 @@ budget: 2 cores/12min/2GiB soft cap, fixed Q6 M18 and fixed beta -3.04, fixed ce
 ---
 
 **Overlap check.** Latest actual audit6f284e1→f478c52 one edited claim and one new log OK, zero issues. All prior P30 rank2/3/4 claims closed; no rank5. This changes the spectral-pole certificate, not wavefunction/rank, distinct from prior Q5 and prior numerical target failure. Goal addresses strict lower bottleneck using existing fixed Rayleigh moments. No blind/MC or public-post changes. Independent alternate replay mandatory.
+
+**Progress.** Independent FULL PASS of scoped strict nonwin. Exact normalized directed Q6 comparator ray [−.002959764499,−.002959764498]t at fixed −3.04, full census and old Q5−3.09 control match. No new physical pole/lower, no inference about actual auxiliary spectrum. Author2fad01b7f66f439ae72257dc97f31a38b9031508 and peer c8bdd9d66aada0901719914a1d045e07c107065f. No target/divisor/rank scan.

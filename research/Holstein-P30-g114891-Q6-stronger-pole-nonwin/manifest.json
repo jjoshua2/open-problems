@@ -1,0 +1,137 @@
+{
+  "path": "research/Holstein-P30-g114891-Q6-stronger-pole-nonwin/",
+  "claim": "346a8f7090d6ddfeb421255356466b1f2f3534f8",
+  "prior": "31b38987732cb879fdc236cddf5f83f5c5bf2f36",
+  "rank4": "29aa68468a82315fbc123e194d300342e1683d9a",
+  "source": "7816e231157ea649fe18a39f3fac58b1f0410129",
+  "historicalIndex": "4d37d4a6be907684008749ff3b19c290647f21ec",
+  "files": {
+    "verify.js": "0b84e7f29cffca01722166c58ac1abfc2f1211e9",
+    "proposal.js": "8d4ee1a48fafbe8f506bbaa51fefe1abc0e49a59",
+    "rows.json": "0a1832581bc8f71352c74a8565f5dc87532e3868",
+    "witness-index.json": "0b0e3a63f1822475f9599f1c79fdc27c1d1ca1c9",
+    "README.md": "80ee1785e156f53f8687ce2dec706215bf9bb1c2"
+  },
+  "chunks": [
+    {
+      "start": 0,
+      "count": 6000,
+      "sha": "35612a36aea5aa2e615eeb59613c400a96049249"
+    },
+    {
+      "start": 6000,
+      "count": 6000,
+      "sha": "885d4bd70352dd6b3a313606d8e175f691c7b8cd"
+    },
+    {
+      "start": 12000,
+      "count": 6000,
+      "sha": "c0db61ae004ac21a12a52d42c86765708b6f7838"
+    },
+    {
+      "start": 18000,
+      "count": 6000,
+      "sha": "e98cb9021347ca7adbf86b5a7ea063fc73152429"
+    },
+    {
+      "start": 24000,
+      "count": 6000,
+      "sha": "85fd3f4a4baad2163cbe19bbf191941defecb2ac"
+    },
+    {
+      "start": 30000,
+      "count": 6000,
+      "sha": "8fcea7f3bf221c60ef6d18df56cff10ceff1f5f3"
+    },
+    {
+      "start": 36000,
+      "count": 6000,
+      "sha": "b62f777ac97d531ee8689e7d4fbf0c750c7fa8fc"
+    },
+    {
+      "start": 42000,
+      "count": 6000,
+      "sha": "e7766efdd238de2c2849d597990438bbab8fe409"
+    },
+    {
+      "start": 48000,
+      "count": 6000,
+      "sha": "1de28b82922aa65648b40d97fda560944c4ae603"
+    },
+    {
+      "start": 54000,
+      "count": 6000,
+      "sha": "bf6c34401d1272ba548c02811f2f3be76d9e2ef2"
+    },
+    {
+      "start": 60000,
+      "count": 6000,
+      "sha": "2014576d2256eb2674564ff4e92403d30f2508a3"
+    },
+    {
+      "start": 66000,
+      "count": 6000,
+      "sha": "b9e2e64765a9fc9420be4a364d2d9c406cfca7ea"
+    },
+    {
+      "start": 72000,
+      "count": 6000,
+      "sha": "9980e5d3b6bbf2951c1d50dfb4a2bd5d5ed74099"
+    },
+    {
+      "start": 78000,
+      "count": 6000,
+      "sha": "ed7bb6b95bc5a674f1130d8a1d11d63ce58e02e6"
+    },
+    {
+      "start": 84000,
+      "count": 6000,
+      "sha": "206315cb0802dd2f49d866acfbff9863ded5bba6"
+    },
+    {
+      "start": 90000,
+      "count": 6000,
+      "sha": "1fa4ceee8d808ccfb8d85cf61ade719bf055d614"
+    },
+    {
+      "start": 96000,
+      "count": 6000,
+      "sha": "84524c2859203ca45ef2aef074a5dfeec3942a3c"
+    },
+    {
+      "start": 102000,
+      "count": 6000,
+      "sha": "b00453ff192c6cb51447010aab238387b00b21f5"
+    },
+    {
+      "start": 108000,
+      "count": 6000,
+      "sha": "02e9f531acf4eb25aa58e04e4fd5828cc61b2581"
+    },
+    {
+      "start": 114000,
+      "count": 6000,
+      "sha": "bd1354c021893ab8f3bcf845594adf5659ad8f40"
+    },
+    {
+      "start": 120000,
+      "count": 6000,
+      "sha": "2b1a5b56445510f09c69cb8f1ad07ddbd84a264d"
+    },
+    {
+      "start": 126000,
+      "count": 6000,
+      "sha": "6f38bad3204fcfc0128192da0b360d0c1b603d8d"
+    },
+    {
+      "start": 132000,
+      "count": 2595,
+      "sha": "d2be96bfd38bd18f1dc36b3238f0fb31353163f1"
+    }
+  ],
+  "decision": "strict directed Q6 comparator nonwin−3.04; no pole/lower update",
+  "interval": [
+    "-0.002959764499",
+    "-0.002959764498"
+  ]
+}
