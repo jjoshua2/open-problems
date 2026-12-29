@@ -1,0 +1,22 @@
+{
+  "path": "research/certified-HEG2D-N26-next-high-shell-192-extension/",
+  "files": {
+    "prelock.json": "a5f0980dcfc54b6ecb54a5ae2a2e443dec916455",
+    "README.md": "fd38b6b45b3404010953e9b5d223cb62d367dbe6",
+    "verify.js": "a667e638167b61f57e4d32434c30ff51b6c5f719",
+    "source-receipt.json": "7a9f8f72d030eb770a0309290c00e92201cbe70a",
+    "summary.json": "7e876ce3b26858a4de34057a05f03fb84fecc686",
+    "matrix-rays.json": "f045ea7f5654625ab9dc5919f0506ddcd00e03be",
+    "support-0.json": "1b4a091b6e0961deab8bf43815f85ab87747845a",
+    "support-500.json": "2b888bb3919cf1b09200135086117dc61fffa100",
+    "support-1000.json": "4792c38ce9f03a6b7ba02ef967b970038852bd79",
+    "support-1500.json": "48a354dbfb8c3f13ce62b71026a9d37ea8b57c2a",
+    "support-2000.json": "2e6f5c61b87b37804fae3f25e4b54edf1635bf0e",
+    "support-2500.json": "312db5acf0d425578c79dfed04035199592708f1",
+    "support-3000.json": "15111f05c9512a4f7916791763db324b6d204374"
+  },
+  "source": "c72a2385c8119694bef133e648b9c45ca1e43258",
+  "prior": "e8d75619ff614c75935bac54f0b85d60057dff55",
+  "priorPeer": "0bafbd4b1230d6dd7965210d02540622f346b2ae",
+  "scope": "author independent review pending"
+}

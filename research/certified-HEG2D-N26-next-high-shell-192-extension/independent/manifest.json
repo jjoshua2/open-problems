@@ -1,0 +1,14 @@
+{
+  "status": "independent FULL PASS primary/material, matched and provisional nonwins",
+  "author": "b61b47a97afde58b8be3d8df032d3a8ef6a5b7b5",
+  "path": "research/certified-HEG2D-N26-next-high-shell-192-extension/independent/",
+  "files": {
+    "README.md": "4477ffde90f8c31609cf865dc6c9399cd0b3dc10",
+    "alternate.js": "2f63d4103559258060ab0f7584584e31e6bc4bca",
+    "peer-rows.json": "d7c0926f3b560a83d95d3a60822a1bbbd80d42d0",
+    "source-receipt.json": "f8da828914a86c3b8c17fee0b0fa2513cce9ae45"
+  },
+  "prior": "e8d75619ff614c75935bac54f0b85d60057dff55",
+  "priorPeer": "0bafbd4b1230d6dd7965210d02540622f346b2ae",
+  "base": "14aae5ebef6920b872d946316f50e412b6e03f15"
+}

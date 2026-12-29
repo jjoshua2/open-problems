@@ -2357,3 +2357,12 @@ Actual HEG2D/square_42_P_21_21_0.1, balanced periodic Γ neutral square planar C
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | HEG2D/square_42_P_21_21_0.1 | 1772514792541819/42000000000000 Ha/e | 1772.514792541819 Ha total | Exact fixed rank3 opposite/same spin MP2 two-direction continuum trial |
+
+
+## Actual planar N26 rs=.1 next high-shell fixed MP2 extension to192 (December 29 UTC)
+
+Actual HEG2D/square_26_P_13_13_0.1, neutral balanced Γ periodic full planar continuum. Strongest prior frozen 87113-det q U1191.222353475270. Prelocked virtual norm²129..192 after resource census only, 3028 new nonzero signed double orbits/44304 determinants, total131417. Same rank3 and exact old ray in both arms; fixed signed MP2 opposite/same-spin directions vs bare weights. Independently recomposed old audited matrix (not fresh old-old CAR), all new1563229 candidate checks/1559008 exact nonzero links, all3276 nonzero integer shell entries, full norms/K/V and weighted Hermiticity. **MP2 fixed trial [1191.187635851244,1191.187635880013] Ha total, U/e45.814909072309.** True gain≥.034717566488 Ha; 22.1281% prior gap to unmerged provisional Claude #300 (45.81021±.00037/e at a8285cd993387375dda441b79e69b8b578b3fbca) closed; .015689347527 primary PASS. Bare U1191.188309121053 gains≥.034044325448, matched advantage≥.000673212271 <.001 NONWIN. Nominal quoted entrant upper edge remains .112555880013 Ha below U (even lower endpoint exceeds edge), stretch NONWIN. Published projected FN-DMC1191.06±.26 includes both prior/new U; no statistical agreement, accepted record, exact finite minimum, physical lower, spin or phase. [Independent FULL PASS](research/certified-HEG2D-N26-next-high-shell-192-extension/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| HEG2D/square_26_P_13_13_0.1 | 1191187635880013/26000000000000 Ha/e | 1191.187635880013 Ha total | Exact frozen 131417-det fixed high-shell 129..192 two MP2 direction extension |

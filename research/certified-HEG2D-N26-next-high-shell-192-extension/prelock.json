@@ -1,0 +1,23 @@
+{
+  "actual": "N26 Γ square periodic 13+13 rs=.1",
+  "ledger": "994fa568d4333889fd37268aeec4a9b66ca6351a",
+  "prior": "e8d75619ff614c75935bac54f0b85d60057dff55",
+  "priorU": "1191222353475270",
+  "provisionalCenter": "1191065460000000",
+  "provisionalSigma": "9620000000",
+  "provisionalUpper": "1191075080000000",
+  "gate10pct": "15689347527",
+  "matched": "1000000000",
+  "fixed": "all new HF doubles max virtual norm² 129..192; existing 87113 exact MP2 state frozen; D4×species relative HF, same spin & opposite spin two MP2 vs bare directions, rank3; no refit; q0=1e8 and same solver; hard cap160k determinants/4M candidate visits.",
+  "census": {
+    "states": 131417,
+    "visits": 1563229,
+    "orbits": 3028,
+    "new": 44304,
+    "nulls": 13,
+    "zeros": 3,
+    "N": "256076744252852450176314529227861027937426167651745048480",
+    "K": "14381187018002395686127670477273206786379484540152413150336"
+  },
+  "scope": "only true Rayleigh interval, unaccepted entrant provisional comparative target, no ground/record; stop after fixed arm pair"
+}
