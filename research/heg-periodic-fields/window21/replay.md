@@ -150,18 +150,33 @@ done
 ```
 
 ```bash
-bash window21/refits.sh star2 refit2 regular2 restrained2
+# Keep star2's failed independent kinetic test. It stopped before sampling.
+bash window21/refits.sh star2 || test -s window21/data/star2signed.json
+bash window21/refits.sh refit2 regular2 restrained2
 source flex24/env.sh
 export HEG_CORES PYTHONPATH=range12:$PYTHONPATH
 for r in 0 1; do
-    run_heg window21/angle21.py refit2 star2 "refit2draw$r" "star2draw$r" "repControl$r"
     run_heg window21/angle21.py restrained2 regular2 "restrained2draw$r" "regular2draw$r" "repShort$r"
-    run_heg window21/angle21.py star2 regular2 "star2draw$r" "regular2draw$r" "repReg$r"
 done
 ```
 
 Recompute the signed differences, tail fractions and closure tests from compact cards only. The reducer checks any existing digest in place.
 
 ```bash
-python3 -B window21/reduce21.py screen confirm
+python3 -B window21/reduce21.py screen confirm repeat
+```
+
+Use a fresh shell for the rank-one checks, with the original four-CPU mask, nice 19 and pinned CPU VPY as above. The first command for star2 fails on the original local kinetic tolerance. Preserve the result.
+
+```bash
+export JAX_ENABLE_X64=1 OMP_NUM_THREADS=1 OMP_THREAD_LIMIT=1
+export XLA_FLAGS='--xla_cpu_multi_thread_eigen=false intra_op_parallelism_threads=1'
+unset OMP_PLACES OMP_PROC_BIND PYTHONPATH
+python3 -B window21/guard.py work/window21/anchorStar2.resources "$VPY" -B -u window21/pole21.py work/window21/rounds/state.py star2 || test -s window21/data/star2pole.json
+for k in regular regular2 star; do
+  python3 -B window21/guard.py "work/window21/anchor_$k.resources" "$VPY" -B -u window21/pole21.py work/window21/rounds/state.py "$k"
+done
+JOBS=3 HOURS=5 bash window21/verify.sh regular pair 9122911 9122912
+python3 -B window21/receipt.py regular 9122911 9122912
+python3 -B window21/direct_tails.py
 ```

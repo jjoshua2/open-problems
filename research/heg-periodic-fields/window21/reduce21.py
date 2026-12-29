@@ -124,12 +124,12 @@ def main(mode):
     labels={'screen':['roundsrefitbr','roundsstarbr','refitstarbr','refitfinebr','refittogetherbr',
                       'starrestrainedbr','starannularbr','starregularbr'],
             'confirm':['longStar','longControl','longRegular','longAll'],
-            'repeat':['repControl','repShort','repReg']}
+            'repeat':['repShort']} # star2 failed the fixed kinetic threshold
     contrasts={'screen':{'closure':{'roundsrefitbr':1,'refitstarbr':1,'roundsstarbr':-1},
                         'shortSameWall':{'starregularbr':1,'starrestrainedbr':-1}},
                'confirm':{'closure':{'longStar':1,'longRegular':1,'longAll':-1},
                           'refitToRegular':{'longControl':1,'longRegular':1}},
-               'repeat':{'starToRestrained':{'repReg':1,'repShort':-1}}}
+               'repeat':{}}
     result={}; runs={}
     for tag in labels[mode]:
         result[tag],runs[tag]=report(tag,[2,3] if mode=='confirm' else [0,1])

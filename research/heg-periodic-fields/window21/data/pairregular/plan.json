@@ -1,0 +1,45 @@
+{
+  "seeds": [
+    9122911,
+    9122912
+  ],
+  "instance_id": "HEG2D/square_21_P_21_0_30",
+  "inputs": [
+    "--state",
+    "jax:/tmp/heg-window21/research/heg-periodic-fields/work/window21/rounds/state.py:build",
+    "--params",
+    "/tmp/heg-window21/research/heg-periodic-fields/window21/data/regular.npz",
+    "--chunk-size",
+    "2"
+  ],
+  "provenance": {
+    "instance_sha256": "caa63cf043a27f90d245abffed87b11b14c221514ebbf93e44ca7322d4cbcbff",
+    "verifier_sha256": "788dfa1a25e77868ee690a127df7287891d3b83e8b9776e90597176b61c39fac",
+    "verifier_commit": "9d3ac1701450cee06016a8e7cb9c863ca7537dc0",
+    "dependencies": {
+      "python": "3.13.15",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "netket": "3.23.0",
+      "jax": "0.8.3",
+      "jaxlib": "0.8.3",
+      "flax": "0.12.6",
+      "h5py": null
+    },
+    "heg_workers": 3,
+    "framework": "jax",
+    "entry_point": "build",
+    "state_file_sha256": "8d602d4816f8b2308fe59c22498ffa5387d4fdf74c936110ad66d91e07df4c3c",
+    "checkpoint_sha256": "b1cad8b212d44291bac724fddfb83aeaf2f6eb7f5cceee78325111fadb251970",
+    "kernel_sha256": null,
+    "refresh": false,
+    "spin_burn": null,
+    "spin_chains": null
+  },
+  "instance_file": "/tmp/heg-window21/research/heg-periodic-fields/window21/data/instance30.json",
+  "reference_file": "/tmp/heg-window21/research/heg-periodic-fields/window21/data/regularref.npz",
+  "reference_sha256": "49bb56a6848947eac48ce1b187a34e8742f5ae94869b542fdfefc4380b18d3e0",
+  "mode": "research",
+  "max_hours": 5.0,
+  "heg_residuals": true
+}
