@@ -1,0 +1,8 @@
+random                       start log|psi| -170.5, then (mean, max) [(-128.3, -98.5), (-97.8, -76.2), (-91.2, -76.2)], E -0.75900(0.00040) worst chain -0.7532 log|psi| -90.72
+doublon_block                start log|psi| -858.8, then (mean, max) [(-811.7, -710.5), (-656.6, -496.7), (-216.2, -80.0)], E -0.75830(0.00036) worst chain -0.7548 log|psi| -91.61
+holes_together               start log|psi| -110.0, then (mean, max) [(-115.9, -103.7), (-111.4, -92.9), (-93.2, -76.7)], E -0.75826(0.00036) worst chain -0.7509 log|psi| -90.92
+spins_apart                  start log|psi| -434.8, then (mean, max) [(-407.3, -375.7), (-322.2, -243.8), (-147.1, -84.7)], E -0.75356(0.00119) worst chain -0.7347 log|psi| -93.54
+doublons_on_one_sublattice   start log|psi| -170.0, then (mean, max) [(-113.6, -90.1), (-92.6, -77.0), (-91.4, -75.6)], E -0.75890(0.00031) worst chain -0.7551 log|psi| -91.45
+
+spins apart again, 450 sweeps instead of 100
+spins_apart                  start log|psi| -435.0, then (mean, max) [(-195.7, -89.2), (-92.4, -72.5), (-91.0, -73.9)], E -0.75937(0.00037) worst chain -0.7542 log|psi| -90.76

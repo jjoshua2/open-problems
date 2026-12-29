@@ -5,6 +5,9 @@ def shifts(g):
     x,y=g.lat.x,g.lat.y; return np.ascontiguousarray([x*g.ly+(y+b)%g.ly for b in range(g.lam)],np.int32)
 class Resp(fast.Resp):
     """fast.Resp with the sum over shifts; run also gives the weights of the shifts"""
-    def __init__(s,st,*a,**k): super().__init__(st,*a,**k); s.map=shifts(st.geo)
+    def __init__(s,st,*a,weights=None,**k):
+        super().__init__(st,*a,**k); s.map=shifts(st.geo); w=np.ones(16)
+        if weights is not None: s.map=s.map[:len(weights)].copy(); w[:len(weights)]=weights
+        lib.sweights(C(16),P(w))
     def srun(s,coef,c0,conf,rng,burn=0,ns=1,thin=1,pex=0.3,eloc=True,every=150):
         nc,L=conf.shape; nb=len(s.map); oc=np.empty((ns,nc,L),np.int8); oe=np.zeros((ns,nc)) if eloc else None; ol=np.empty((ns,nc)); ow=np.empty((ns,nc,nb)); info=np.zeros(2); coef=np.ascontiguousarray(coef,np.float64); lib.srun(ctypes.byref(s.p),P(coef),D(c0),C(nb),P(s.map),C(nc),P(conf),P(rng),C(burn),C(ns),C(thin),D(pex),C(every),P(oc),P(oe),P(ol),P(ow),P(info)); return oc,oe,ol,ow,info
