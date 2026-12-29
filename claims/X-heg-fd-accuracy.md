@@ -2,7 +2,7 @@
 item: X-heg-fd-accuracy
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-29T15:28Z
 branch: research-heg-validation and heg-accuracy-index
 index_commit: 7f29a5f36444b250d97473107c9f37c1a36f413b
@@ -18,3 +18,5 @@ budget: CPU only, archived small batches and analytic fixtures, up to two core h
 The fcc owner keeps the optional fast evaluator. This scope only tests the independent reference path and crossover costs. No entry or solver edits.
 
 15:31 UTC. Timing review found the 4096-row energy block alone projects above the four-hour cap. Also check elapsed time between bounded HEG batches, stop over-budget work without reporting a partial estimate and reject nonfinite energy components. Same seeds and gates for complete scores. Separate from accelerated evaluator and lattice resume.
+
+Closed with [the reference replay and cost audit](../log/2026-12-29-X-heg-fd-accuracy-Codex.md). Production estimators unchanged. Accelerated integration remains with the fcc owner.
