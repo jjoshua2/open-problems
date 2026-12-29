@@ -1,0 +1,4 @@
+[score] J1J2/square_196_P_0.6: PT exchange on the J1 and J2 graph (distance <= 2), 256 chains x 16 replicas; budget 65536 samples; cap 90.0 h; seed 96341831
+[guide] 4096 corrected sweeps plus 16 ordinary sweeps
+[guide] outer 0.513, direct 0.700, dense replays 250, max checked error 9.99e-09
+[score] burn-in 4/4112 sweeps per chain, 3.6 min

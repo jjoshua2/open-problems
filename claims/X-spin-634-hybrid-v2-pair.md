@@ -23,7 +23,9 @@ budget: One fresh sequential pair with 90 hours per sampler CPU wall cap. No rer
 
 The first score reached [guided sweep 4](../audit/spin-634-v2/burn-progress.json) of 4,096 plus 16 ordinary sweeps after 215.3 s on a shared Xeon. 250 dense replays, max final error 9.99e-09. Compilation and concurrent tests affected these times. The cold forecast of 61.2 h for guided burn is provisional. Check the next warm chunk at sweep 68 before using it. Both samplers require 65,536 retained samples. No score or gain yet. Retain the attempt on termination or timeout. Do not splice, restart, resume from a diagnostic or promote the short mixing screen.
 
-**Recorded command.** Already running. Do not dispatch another copy. Six OpenMP threads, nice +8, passive waiting, single-threaded BLAS, JAX x64, FP64 isolated host. From the frozen entry directory with a fresh output directory and pinned index:
+**December 29 follow-up.** [Session unavailable, result unresolved](../log/2026-12-29-X-spin-634-hybrid-v2-pair-Codex.md). Last visible report at guided sweep 4. No exit status or score. Confirm the original process and results before any new dispatch. There is no restorable sampler state in the 2.9.1 diagnostics.
+
+**Recorded command.** Historical launch only. Do not dispatch another copy. Six OpenMP threads, nice +8, passive waiting, single-threaded BLAS, JAX x64, FP64 isolated host. From the frozen entry directory with a fresh output directory and pinned index:
 
 ```sh
 python "$INDEX/verify.py" pair --instance-file instance.json --state c:square.so --params square.dat \
