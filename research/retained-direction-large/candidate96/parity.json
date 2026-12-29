@@ -1,0 +1,33 @@
+{
+  "checks": [
+    {
+      "data": "half96-15303.npz",
+      "n": 24,
+      "rows": 2940,
+      "max_relative_amplitude": 1.3409575663094502e-09,
+      "max_abs_energy_per_site": 1.1215099968028022e-09,
+      "archived_screen_pass": true,
+      "max_fresh_abs_energy_per_site": 1.1693070215793948e-09,
+      "worst_row": 38312,
+      "worst_weight": 3.2884335017923094e-08
+    },
+    {
+      "data": "half96-15304.npz",
+      "n": 24,
+      "rows": 2974,
+      "max_relative_amplitude": 1.5806875795773475e-09,
+      "max_abs_energy_per_site": 5.468668315226454e-07,
+      "archived_screen_pass": false,
+      "max_fresh_abs_energy_per_site": 1.348882960883202e-08,
+      "worst_row": 23821,
+      "worst_weight": 4.971100574775252e-08
+    }
+  ],
+  "sha256": {
+    "weights.npz": "da7db47a5c9ffb09eb5bc48b62be8ad1a135dc9fbbd7f24a7f0b05a7e906af04",
+    "model.py": "464cb815052745a39cd1bc233e99a83464b1794bc150d95e05718b8d2e0ea05e",
+    "host.cpp": "bb26b02b66224805729dcde6c2c674ea278b22d2b787cb802ae68bd269147ab5",
+    "state.dat": "d2e159b33e9873a62d353b71461e9c1b6f3df5d5a31dc433cb92890ea14d3007",
+    "configs.npz": "a47359bac3d9403891a1994145d2fe3a6a8f16bb729392e9eafbc4f82c619247"
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "sp/mix.cpp": {
+    "ref": "f6b0b5d874c2d1c7f3eb075d57172647de68944b",
+    "path": "research/x-j1j2-sq196-frust/transfer/mix.cpp",
+    "sha": "c77336712cba5a576b2d29817a2a75f462595db8"
+  },
+  "sp/run.py": {
+    "ref": "f6b0b5d874c2d1c7f3eb075d57172647de68944b",
+    "path": "research/x-j1j2-sq196-frust/transfer/run.py",
+    "sha": "5ad24dc74ed80e06a8e147a6ff35ced1aeb294c9"
+  },
+  "sp/geometry.py": {
+    "ref": "f6b0b5d874c2d1c7f3eb075d57172647de68944b",
+    "path": "research/x-j1j2-sq196-frust/transfer/geometry.py",
+    "sha": "c4435544c4a69498cbddc71c7ecda15a9cb21df8"
+  },
+  "sp/fused.hpp": {
+    "ref": "f6b0b5d874c2d1c7f3eb075d57172647de68944b",
+    "path": "research/x-j1j2-sq196-frust/transfer/fused.hpp",
+    "sha": "e93dc4847edd144589d8f43e5a161bc02674d394"
+  },
+  "sp/node.hpp": {
+    "ref": "f6b0b5d874c2d1c7f3eb075d57172647de68944b",
+    "path": "research/x-j1j2-sq196-frust/transfer/node.hpp",
+    "sha": "b4a79c185c8890e37cd499dfbed25018d0fe87b6"
+  },
+  "sp/transferred.py": {
+    "ref": "f6b0b5d874c2d1c7f3eb075d57172647de68944b",
+    "path": "research/x-j1j2-sq196-frust/transfer/transferred.py",
+    "sha": "3279cdef9a6bc032f33689bf9399159a28ec531e"
+  },
+  "sp/pair.cpp": {
+    "ref": "f6b0b5d874c2d1c7f3eb075d57172647de68944b",
+    "path": "research/x-j1j2-sq196-frust/code/pair.cpp",
+    "sha": "97f9fb8367e6ce68842206b00185c3d137d0bd00"
+  },
+  "sp/pair.py": {
+    "ref": "f6b0b5d874c2d1c7f3eb075d57172647de68944b",
+    "path": "research/x-j1j2-sq196-frust/code/pair.py",
+    "sha": "dd81e79cf677e79a08558770c20c3b8fe53a4fea"
+  },
+  "sp/cells.py": {
+    "ref": "f6b0b5d874c2d1c7f3eb075d57172647de68944b",
+    "path": "research/x-j1j2-sq196-frust/code/cells.py",
+    "sha": "6017193a0f6a892afd0e606e21d237867a1cbdf0"
+  },
+  "sp/opt.py": {
+    "ref": "f6b0b5d874c2d1c7f3eb075d57172647de68944b",
+    "path": "research/x-j1j2-sq196-frust/code/opt.py",
+    "sha": "98c79c15ec14ec082afc607c1852cc73c5e412d5"
+  },
+  "sp/fit.py": {
+    "ref": "f6b0b5d874c2d1c7f3eb075d57172647de68944b",
+    "path": "research/x-j1j2-sq196-frust/code/fit.py",
+    "sha": "a88a0b8c004dd8b53810f9985c7d1bd657a8ca51"
+  },
+  "sp/second.py": {
+    "ref": "f6b0b5d874c2d1c7f3eb075d57172647de68944b",
+    "path": "research/x-j1j2-sq196-frust/code/second.py",
+    "sha": "dbf8176253d4674e7de996ebd793518e177e3250"
+  },
+  "sp/two.py": {
+    "ref": "f6b0b5d874c2d1c7f3eb075d57172647de68944b",
+    "path": "research/x-j1j2-sq196-frust/code/two.py",
+    "sha": "f7b1e610ef03ac70e1dbff51722a0cd96a2ec0b2"
+  },
+  "sp/pyrochlore-2x2x4_64.npz": {
+    "ref": "f6b0b5d874c2d1c7f3eb075d57172647de68944b",
+    "path": "research/x-j1j2-sq196-frust/transfer/inputs/pyrochlore-2x2x4_64.npz",
+    "sha": "689a5dc1723c2031316499c41769afa2ad60b3cd"
+  },
+  "sp/shuriken_96.npz": {
+    "ref": "f6b0b5d874c2d1c7f3eb075d57172647de68944b",
+    "path": "research/x-j1j2-sq196-frust/transfer/inputs/shuriken_96.npz",
+    "sha": "d724f623ccae9a124924c6af7da1e44575f59df2"
+  },
+  "sp/64.npz": {
+    "ref": "f6b0b5d874c2d1c7f3eb075d57172647de68944b",
+    "path": "research/x-j1j2-sq196-frust/transfer/checks/c-pyrochlore-2x2x4_64-70219-weights.npz",
+    "sha": "a96b7fe3ec1547d83859322b8b4ba3ada2fcaa76"
+  },
+  "sp/96.npz": {
+    "ref": "f6b0b5d874c2d1c7f3eb075d57172647de68944b",
+    "path": "research/x-j1j2-sq196-frust/transfer/checks/c-shuriken_96-70219-weights.npz",
+    "sha": "a87c33f3bec3111b7ee4f0ac4c751f78b982e978"
+  },
+  "full/host.cpp": {
+    "ref": "dba767dd849403eff254944de0789e2ed7d86bf6",
+    "path": "research/x-j1j2-sq196-frust/transfer/full/host.cpp",
+    "sha": "b4149887f59dbaab49e7a20ef14a05ba3a28d77c"
+  },
+  "hu/4/cbf.cpp": {
+    "ref": "b1a2cbcf0e3bed0dce5da3c3b0446062feb09468",
+    "path": "research/hubbard-paired-response/8x8_28_4/cbf.cpp",
+    "sha": "1693cac584e795ab525f78393c582760b3898091"
+  },
+  "hu/4/configs.npz": {
+    "ref": "b1a2cbcf0e3bed0dce5da3c3b0446062feb09468",
+    "path": "research/hubbard-paired-response/8x8_28_4/configs.npz",
+    "sha": "71a84db6889261c6f6854e00db1ee854d7ab63f8"
+  },
+  "hu/4/host.cpp": {
+    "ref": "b1a2cbcf0e3bed0dce5da3c3b0446062feb09468",
+    "path": "research/hubbard-paired-response/8x8_28_4/host.cpp",
+    "sha": "b7141e398011ab179d69a74b4d276970b879dda4"
+  },
+  "hu/4/host_state.py": {
+    "ref": "b1a2cbcf0e3bed0dce5da3c3b0446062feb09468",
+    "path": "research/hubbard-paired-response/8x8_28_4/host_state.py",
+    "sha": "89f213ca4e5ec955f00d70737307ba8a132ba331"
+  },
+  "hu/4/prf.cpp": {
+    "ref": "b1a2cbcf0e3bed0dce5da3c3b0446062feb09468",
+    "path": "research/hubbard-paired-response/8x8_28_4/prf.cpp",
+    "sha": "c9fb81762f3818db2fddbb2c90996cea49c08fa2"
+  },
+  "hu/4/state.npz": {
+    "ref": "b1a2cbcf0e3bed0dce5da3c3b0446062feb09468",
+    "path": "research/hubbard-paired-response/8x8_28_4/state.npz",
+    "sha": "552ba8b36c8088d02a0ba25c213f13d965a67390"
+  },
+  "hu/8/cbf.cpp": {
+    "ref": "ec1a6142cda2aa02a5404cb7fa3674de612f836c",
+    "path": "research/hubbard-paired-response/8x8_28_8/cbf.cpp",
+    "sha": "1693cac584e795ab525f78393c582760b3898091"
+  },
+  "hu/8/configs.npz": {
+    "ref": "ec1a6142cda2aa02a5404cb7fa3674de612f836c",
+    "path": "research/hubbard-paired-response/8x8_28_8/configs.npz",
+    "sha": "ce00dfc925ce998a76ee1190c1b1c19298ed2f5e"
+  },
+  "hu/8/host.cpp": {
+    "ref": "ec1a6142cda2aa02a5404cb7fa3674de612f836c",
+    "path": "research/hubbard-paired-response/8x8_28_8/host.cpp",
+    "sha": "b7141e398011ab179d69a74b4d276970b879dda4"
+  },
+  "hu/8/host_state.py": {
+    "ref": "ec1a6142cda2aa02a5404cb7fa3674de612f836c",
+    "path": "research/hubbard-paired-response/8x8_28_8/host_state.py",
+    "sha": "89f213ca4e5ec955f00d70737307ba8a132ba331"
+  },
+  "hu/8/prf.cpp": {
+    "ref": "ec1a6142cda2aa02a5404cb7fa3674de612f836c",
+    "path": "research/hubbard-paired-response/8x8_28_8/prf.cpp",
+    "sha": "c9fb81762f3818db2fddbb2c90996cea49c08fa2"
+  },
+  "hu/8/state.npz": {
+    "ref": "ec1a6142cda2aa02a5404cb7fa3674de612f836c",
+    "path": "research/hubbard-paired-response/8x8_28_8/state.npz",
+    "sha": "1661e6bd417292efa34eaf72795a695fa00e7c14"
+  }
+}

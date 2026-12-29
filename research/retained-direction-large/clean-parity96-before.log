@@ -1,0 +1,11 @@
+extreme 40387 JAX (-13.070932781097023-1.4998440592982852e-13j) dense C (-13.070932775397825-1.4998440585779919e-13j) pivot -13.070932778349613 original [-3.89874596e+01  1.03234636e+03  1.79562743e+00  5.01540180e-04
+ -1.25480955e+03  9.88549912e+00] weight 1.2057235470200771e-08 fresh error 5.699196966209759e-09
+{'data': 'half96-15303.npz', 'n': 24, 'rows': 2940, 'max_relative_amplitude': 3.892424168342888e-09, 'max_abs_energy_per_site': 2.747410599417561e-09}
+extreme 23821 JAX (-18.357874831576623-2.8420283216209785e-14j) dense C (-18.357874633374614-2.8420282903041302e-14j) pivot -18.35787536656105 original [-2.07723298e+01  1.10942750e+05 -2.52039965e+02 -1.06750471e-02
+ -1.76235604e+03  1.91712288e+02] weight 4.971100574775252e-08 fresh error 1.9820200947151534e-07
+{'data': 'half96-15304.npz', 'n': 24, 'rows': 2974, 'max_relative_amplitude': 1.100245589582315e-08, 'max_abs_energy_per_site': 5.34984427721005e-07}
+Traceback (most recent call last):
+  File "parity.py", line 61, in <module>
+    assert err<1.e-6 and delta<1.e-7
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,25 @@
+{
+  "checks": [
+    {
+      "data": "half64-15301.npz",
+      "n": 24,
+      "rows": 2786,
+      "max_relative_amplitude": 3.1509017622245735e-10,
+      "max_abs_energy_per_site": 8.959773367751915e-09
+    },
+    {
+      "data": "half64-15302.npz",
+      "n": 24,
+      "rows": 2756,
+      "max_relative_amplitude": 2.7288393763143363e-10,
+      "max_abs_energy_per_site": 3.3836045151807234e-09
+    }
+  ],
+  "sha256": {
+    "weights.npz": "1e865ced98344434e64a6d36e85f2ca7e793d7ae744f5b10b8f1292516912cc6",
+    "model.py": "6e9d5dccc81490a6aabac4d11e18d4e37577e36621cffd4535331e4a8cd86b09",
+    "host.cpp": "fcfbb1dee575c38636e6bf5711ba5650b975cc1f24b39b9c0670e059a04ec532",
+    "state.dat": "5a5984a582c656d5c9a8dc30c45fbf6483cc84a85dbf0c6496f66595319ceddc",
+    "configs.npz": "f2a9d0b8c9b2508132eea61be92d3cc4ed26754da0cb0f0c6111bf9b71880a56"
+  }
+}
