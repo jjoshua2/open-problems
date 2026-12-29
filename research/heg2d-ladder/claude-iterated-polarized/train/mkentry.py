@@ -122,7 +122,7 @@ date: "{I['date']}"
 """
 O=f'/mnt/project-files/heg2d-ib/entry-pm/{c}/submissions/HEG2D/{inst}/{I['date']}_jjoshua2_'+('iterated-backflow' if P else 'pair-motion');os.makedirs(O,exist_ok=True)
 lo='=== op_verify.py logpsi-check (official program, state exported and run in its child process) ===\n'+open(f'sc/{c}.logpsi').read()
-for i in '123'[:2+os.path.exists(f'sc/{c}_3.log')]: lo+=f'\n=== run {i}: verifier {ver} sampler and gates, own Laplacian{I.get('runnote',{}).get(i,'')} ===\n'+open(f'sc/{c}_{i}.log').read()
+for i in '123'[:2+os.path.exists(f'sc/{c}_3.log')]: lo+=f'\n=== run {i}: {A['verifier'] if I.get('verifier') else 'verifier '+ver}, sampler and gates, own Laplacian{I.get('runnote',{}).get(i,'')} ===\n'+open(f'sc/{c}_{i}.log').read()
 lo+='\n=== combination of both runs ===\n'+open(f'sc/{c}_comb.json').read()+'\n';lo=re.sub(r'(?m)^/home/\S+: \w*Warning.*\n(^  .*\n)?','',lo);lo=re.sub(r'(?m)^.*"host":.*\n','',lo);bad=[l for l in lo.split('\n') if '/home/' in l or '@' in l];print('lines to look at',bad[:4])
 for q,t in(('README.md',md),('metadata.yaml',ya),('log.txt',lo)): open(f'{O}/{q}','w').write(t)
 print(md[:200],e,s)
