@@ -1,0 +1,11 @@
+{
+  "path": "research/Holstein-AP8-conditional-LF-M4-full-invariant-nonwin/",
+  "files": {
+    "diagnostic.py": "3482ca917cf39cd015265abf717e163e0665caa4",
+    "exact.py": "09776b1ea2b8aa59b9e291d7055d018291355a9a",
+    "rounded-q.json": "9c4c0320a192d72737f3180672c3a19621fbebe8",
+    "projected-q.json": "58d2b548fd0bb69f1057172ea1c56f7fa8fa9bfa",
+    "receipt.json": "c8e6830f1956c62c0c0128f96cd21bf999a80bcd",
+    "README.md": "383a3e7b7032eda62a5991972505a2967f42aae4"
+  }
+}
