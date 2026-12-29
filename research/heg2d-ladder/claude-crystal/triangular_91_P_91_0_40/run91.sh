@@ -1,0 +1,2 @@
+export TURN=1; cd /home/claude/cr57/train; export JAX_PLATFORMS=cpu JAX_ENABLE_X64=true OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 VERIFIER=/home/claude/ver291 VERIFIER_PYTHON=/home/claude/vver/bin/python
+exec nice -n 5 /home/claude/vver/bin/python -u cell.py ${SRC:-/home/claude/cr57/src.npz} /home/claude/qmbl/data/HEG2D/triangular_91_P_91_0_40.json /home/claude/cr57/w91 --iters ${IT:-25} --nw 2048 --seeds 7591,7592 --own 65536 --train '--wall 2 --quiet 2 --hold 1e-3' --until ${1:-carry}

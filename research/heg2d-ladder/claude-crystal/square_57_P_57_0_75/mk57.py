@@ -41,7 +41,7 @@ The triangular lattice that fits this square cell best has 56 sites. 56 electron
 
 ## Measurement
 
-**{u(K)}**, from two accelerated runs at the full budget, one with each of the verifier's two samplers. They use the sampler, warm-up, statistics and gate code of our fork's research verifier ({A['verifier']}) with our own compiled code for the state:
+**{u(K)}**, from two accelerated runs at the full budget, one with each of the verifier's two samplers. They use the sampler, warm-up, statistics and gate code of our fork's research verifier ({A['verifier'].replace(' (',', ').rstrip(')')}) with our own compiled code for the state:
 
 | Run | Sampler | Seed | Samples | Energy | Status |
 |---|---|---:|---:|---:|---|

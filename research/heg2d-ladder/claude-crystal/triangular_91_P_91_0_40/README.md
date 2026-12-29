@@ -1,0 +1,1 @@
+Floating crystal for 91 electrons, all spins alike, triangular cell, rs 40. It misses the listed value by 11 (-24430.7 ± 0.5 against -24442.02 ± 0.08 µHa per electron, own sampling), so there is no entry. Code as in ../square_57_P_57_0_75/train with the `start.py` here, which adds triangular lattices turned against the cell. `run91.sh carry` and `train` made it.

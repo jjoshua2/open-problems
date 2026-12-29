@@ -19,7 +19,7 @@ The triangular lattice that fits this square cell best has 56 sites. 56 electron
 
 ## Measurement
 
-**-13490.65 ± 0.06**, from two accelerated runs at the full budget, one with each of the verifier's two samplers. They use the sampler, warm-up, statistics and gate code of our fork's research verifier (research 2.9.1 (based on QMBL v1.14.3)) with our own compiled code for the state:
+**-13490.65 ± 0.06**, from two accelerated runs at the full budget, one with each of the verifier's two samplers. They use the sampler, warm-up, statistics and gate code of our fork's research verifier (research 2.9.1, based on QMBL v1.14.3) with our own compiled code for the state:
 
 | Run | Sampler | Seed | Samples | Energy | Status |
 |---|---|---:|---:|---:|---|
@@ -40,4 +40,4 @@ This is 63 below the listed variational value, -13427.5 ± 0.5 (B. Tanatar & D. 
 
 An AI system designed, trained and measured the state, and wrote this text. A person set the goal and approved the entry.
 
-Code, weights and both score files: https://github.com/jjoshua2/open-problems/tree/COMMIT/research/heg2d-ladder/claude-crystal/square_57_P_57_0_75
+Code, weights and both score files: https://github.com/jjoshua2/open-problems/tree/0383551771a399b7b2c84608837307b304582a44/research/heg2d-ladder/claude-crystal/square_57_P_57_0_75
