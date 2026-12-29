@@ -1,0 +1,15 @@
+{
+  "actual": "QDot2D/harmonic_6_O_3_3_w4",
+  "source": "28cd04c4f0c7f2c582601d2b94654c3904981dec",
+  "sourcePin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "ledger": "6477a3e056a34568db353fb6dfab592483192848",
+  "priorAuthor": "4e889d14c9768600012e09c3f83f7acd38898fbd",
+  "priorReadme": "d4db61ee9bf8feeb68721c4e9731666fbbfa9893",
+  "priorMatrix": "e5018b946cb7908254e5a798ed4e5fc2d8061816",
+  "priorQ": "75c744f79868831decd7485e3fdcf3138cee0cc9 index7",
+  "priorUpper": "62.430223142768",
+  "nominal": "projected CCSD62.2496131249, no sigma, descriptive only",
+  "method": "Same actual α=ω=4, old 610, fixed shell4/triples pool 3871, 1155 shell4 and 2716 triples, top128 each with old correlated residual and bare HF; numerator exact Coulomb v² because onebody diagonal, denominator norm*(shellsum−10)>0 (common factor4). Exact ties lower mask. Both arms same fixed1200 sparse shifted power steps from frozen q and 1e12 integerization. Full exact old and extension cells incl all direct/exchange CAR; offdiag onebody zero exactly, still store old b for provenance. No tuning, no rank sweep, no energy scores yet.",
+  "caps": "15 orbitals, 7260 pair cells, 619360 candidate-old visits, 610 old and128 addition rows each, 1200 steps each, no expansion",
+  "gates": "strict gain≥.018061001787, matched correlated advantage≥.001, nominal proximity U≤62.2596131249. Compare exact true Rayleigh endpoints; no actual ground lower/spin, accepted record, CC sigma."
+}

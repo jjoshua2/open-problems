@@ -1745,3 +1745,8 @@ PO4×8 Heisenberg: freeze other 3 tiles/all seam gates, independently construct 
 ## Prove a fixed optimization span is exhausted before spending more (December 29 UTC)
 
 PO4×8 central-tile environment: reuse exact full35 G/K after raw/metric rank2 material nonwins. Full fixed-span minimum bracket (−20.948469843002,−20.948469843000] J; strict SPD at all material, matched and stretch targets proves these unattainable in that environment, not merely a poor optimizer. Rank35 gains over raw rank2 only .000074878314 J, so terminate fixed-tile optimization and investigate different directions/Hilbert subspaces rather than tune step sizes. Independently all175 pivots and determinant checks. No physical ground-spectrum lower or general expressivity claim. [Independent pass](research/Heisenberg-PO4x8-central-tile-full-span-ceiling/independent/README.md).
+
+
+## Correlation-aware candidate selection transfers to intermediate confinement (December 29 UTC)
+
+Actual N6 ω4 QDot: fixed 128 appended candidates from same full 3,871 pool, rank738 correlated residual vs HF-only. Correlated 48 triples vs HF0, 63 overlap, strict matched advantage .031584975827 Ha and true gain .077599953339 (42.97% nominal projected CCSD deficit), material and matched PASS, remaining .103010064528 nominal gap/0.01 stretch NONWIN. Full old and extension components independently verified (no projected physical-space lower or σ for CCSD). Shows a material heldout transfer from ω1/100; not proof all contractions benefit, no timing advantage claim. [Independent replay](research/certified-QDot2D-N6-w4-rank738-residual-heldout/independent/README.md).
