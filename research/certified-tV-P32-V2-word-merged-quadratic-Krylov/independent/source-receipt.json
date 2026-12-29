@@ -1,0 +1,60 @@
+{
+  "ledger": "ec8ac95563c9a944759ced0338fc05237aa76fb3",
+  "rows": [
+    "| tV/chain_32_P_16_2 | −189805907193/500000000000 (outward) | −12147578060381/1000000000000 (outward total) | Exact normalized fixed16 two-tile graded CAR seam response with both physical periodic seams, full neutral and charged insertion including nonzero Q1. Restricted 3D interval [−.379611815,−.379611814386]/site only within named span. Prior exact product −.363967143173/site retained; split 5D calibration and V1/V4 nonwins preserved. | Nominal ED −12.32869972364372 total stronger; not a record. | [Author](research/certified-tv-ring32-v2-paired-seam/README.md) and [independent exact proof](research/certified-tv-ring32-v2-paired-seam/independent/INDEPENDENT_AUDIT.md) |",
+    "| tV/chain_32_P_16_2 | −12.238576693212 t | −12.238576693212 | Exact full-H factorized tensor Krylov rank2 upper |"
+  ],
+  "source": [
+    {
+      "sha": "305d72c1ab87cf456bbbe9f2e4f2a1ba2e31c5e4",
+      "params": {
+        "Nf": 16,
+        "V": 2
+      },
+      "rows": [
+        {
+          "method": "ED",
+          "energy": -12.32869972364372,
+          "sigma": null
+        },
+        {
+          "method": "DMRG",
+          "energy": -12.32869928774351,
+          "sigma": null
+        },
+        {
+          "method": "CT-QMC",
+          "energy": -12.32494350621494,
+          "sigma": 0.00505473
+        }
+      ]
+    },
+    {
+      "sha": "305d72c1ab87cf456bbbe9f2e4f2a1ba2e31c5e4",
+      "params": {
+        "Nf": 16,
+        "V": 2
+      },
+      "rows": [
+        {
+          "method": "ED",
+          "energy": -12.32869972364372,
+          "sigma": null
+        },
+        {
+          "method": "DMRG",
+          "energy": -12.32869928774351,
+          "sigma": null
+        },
+        {
+          "method": "CT-QMC",
+          "energy": -12.32494350621494,
+          "sigma": 0.00505473
+        }
+      ]
+    }
+  ],
+  "priorPeer": "1f6a5929c23ab847366fc9bd56a5b512f8f9aa85",
+  "priorResult": "1085411d5e105a498a74dc34dcd8f3977af1c24e",
+  "seed": "d76ebf584401e43fcd56a10b96ed3e494458b8aa"
+}

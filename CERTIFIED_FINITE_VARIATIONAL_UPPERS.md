@@ -2384,3 +2384,12 @@ Actual tV/chain_32_P_16_2 literal periodic spinless N16 t1 V2. Strongest qualifi
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | tV/chain_32_P_16_2 | −12.238576693212 t | −12.238576693212 | Exact full-H factorized tensor Krylov rank2 upper |
+
+
+## Actual P32 V2 exact signed word-merged quadratic Krylov rank3 extension (December 29 UTC)
+
+Actual tV/chain_32_P_16_2 periodic N16 t1 V2, same best rank2 paired-seam seed U−12.238576693212. Full A,HcA,Hc²A vs control A,HcA,H0²A; physical Hc=4H−64, both graded seams retained. Exact signed boundary-state maps at definite charge compose/merge identical local words with sign, never commute H0 across endpoint operators; no approximation. Raw A/B/D/HcD/C/HcC terms7/56/448/3584/28/224→7/34/169/808/21/146, unfiltered candidate pairs1827700→174445 (10.48×), 51561 charge-compatible pairs,350 prefixes,8701 dots,106148614 exact local product visits. Independent full M4/M5/control crosses, prior M0..3, strict Gram and shifted PSD. **Full finite span (−12.292940301109,−12.292940301108] t; physical U−12.292940301108.** True gain≥.054363607895 t, 60.3215% remaining printed ED deficit closure, primary .009012303044 PASS. Control (−12.248003692596,−12.248003692595] gains≥.009426999382 also PASS; full advantage≥.044936608512 matched PASS. Nominal ED−12.32869972364372 still .03575942253572 lower, stretch NONWIN. Exact unfiltered work-count reduction not runtime speedup or equal cost; finite-span lower not physical lower, no ground identity, phase, or accepted record. [Independent FULL PASS](research/certified-tV-P32-V2-word-merged-quadratic-Krylov/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| tV/chain_32_P_16_2 | −12.292940301108 t | −12.292940301108 | Exact signed word-merged full quadratic tensor Krylov rank3 upper |

@@ -1,0 +1,11 @@
+{
+  "actual": "tV P32 V2 periodic fixed16",
+  "prior": "6ae9ee52bf176be66a79a0e87de8859c034c6618",
+  "ledger": "ec8ac95563c9a944759ced0338fc05237aa76fb3",
+  "priorU": "-12.238576693212",
+  "source": "305d72c1ab87cf456bbbe9f2e4f2a1ba2e31c5e4",
+  "primary": ".009012303044",
+  "matched": ".001",
+  "stretch": "nominal ED deficit <=1e-6",
+  "target": "fixed rank3 A,B=HcA,D=Hc²A vs A,B,C=H0²A, same full H score, unequal support/cost. Reuse independently audited M0..M3; new exact M4=<D,D>, M5=<D,HcD>, matched cross. Canonical local endpoint signed partial map on 4 boundary occupation states at definite local rank, compose contiguous endpoints, normalize global sign and merge duplicate tensor words. No approximation. Symbolic census before energy raw A7 B56 D448 HD3584 C28 HC224; merged A7 B34 D169 HD808 C21 HC146; 51561 compatible tensor pairs,351 active words,8701 dot keys,106148614 local products. Caps600 vector prefixes,10000 dot keys,150M local products, no rank/cap growth. H=(Hc+64)/4."
+}

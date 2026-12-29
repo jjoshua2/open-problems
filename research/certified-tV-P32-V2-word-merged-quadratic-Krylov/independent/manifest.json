@@ -1,0 +1,11 @@
+{
+  "author": "35b8b4284e3f6d348c1eb3ca11e6dfb4f6f9c8b3",
+  "status": "independent FULL PASS material/matched, stretch NONWIN",
+  "files": {
+    "README.md": "24c285c3779149ef34f9ae9725e280c117aeabb5",
+    "alternate.js": "d810e129ad5e015ae0a43bc6c29bbcf24574849b",
+    "peer-rows.json": "84df8b4e7c6c3c1bd8f934b9804c3d512396eb6e",
+    "source-receipt.json": "74eda6e4669de21d0da45d02ad1442da4a27911b"
+  },
+  "path": "research/certified-tV-P32-V2-word-merged-quadratic-Krylov/independent/"
+}

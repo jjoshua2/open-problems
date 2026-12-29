@@ -1,0 +1,14 @@
+{
+  "path": "research/certified-tV-P32-V2-word-merged-quadratic-Krylov/",
+  "files": {
+    "prelock.json": "742e8ef6e77d13c4b730a4e3d6a72218eb740510",
+    "tile-q.json": "d76ebf584401e43fcd56a10b96ed3e494458b8aa",
+    "prior-rank2.json": "1085411d5e105a498a74dc34dcd8f3977af1c24e",
+    "source-receipt.json": "8890fe15cc0a5b453e2ba41df97f8a7c9129ac86",
+    "README.md": "5fd818480875180d914eccb927576a180494b335",
+    "replay.js": "e2311e9edaf8417442a3570add266544c9c49fb1",
+    "result.json": "b5c8fb92c79fb912661cc02a4924e7a31cd0a4d7"
+  },
+  "prior": "6ae9ee52bf176be66a79a0e87de8859c034c6618",
+  "status": "author material/matched PASS, stretch NONWIN"
+}
