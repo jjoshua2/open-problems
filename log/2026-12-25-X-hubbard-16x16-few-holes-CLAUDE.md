@@ -65,3 +65,6 @@ gain: 0.16
 - **The easy win was the listed value, not our state.** The listed energies change smoothly from 113 to 118 pairs and are too high by about 0.001 at 120 (our reading of their differences). That is where our margin is large.
 - Free, a run takes 2.6 hours on 4 cores. Next to other jobs it took 6.6.
 
+**118+118 is done too: -0.672428(19)** from two full official runs, -0.672457(25) and -0.672385(30), 1.8 combined standard errors apart, the second with a heavy-tail warning. 0.00028 below the listed value, 5 combined standard errors. Entry branch: `submit-hubbard-16x16-118-u8-two-body-response-20261229`.
+
+**116+116: no margin.** The first official run, stopped at 40,960 samples, has -0.701377(52), level with the listed -0.701353(32). Our own 8,192 samples had said -0.701551(99): a margin of two error bars is too little to start a full run on. It is being trained further.
