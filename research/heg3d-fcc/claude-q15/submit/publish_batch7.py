@@ -3,10 +3,11 @@ Usage: python3 publish_batch7.py "AI MODEL NAME" [--dry] [--skip STEP ...]      
 --dry changes nothing online. It prints every write the real run would make, and saves the public texts to publish-batch7/texts.md.
 It asks nothing on the way. A step that fails is reported and the next one starts. It can be run again: finished steps are skipped, and nothing is opened twice.
 All texts come from one file, batch7.json, fetched at a fixed commit. An entry opens only if its branch holds the state and the energy that its text gives.
+The name goes on every new entry as its AI model, and in the last step (--skip rename leaves it out) on #221 and #222, where nothing else changes.
 Needs git, gh and Python 3.11 or later. It uploads no large file."""
 import base64, hashlib, json, os, re, shutil, subprocess, sys, time, urllib.error, urllib.request
 R = "jjoshua2/open-problems"; UP = "quantum-many-body-leaderboard/open-problems"; A = "jjoshua2/qmbl-artifacts"; W = os.path.abspath("publish-batch7")
-SRC = "1d5b8d8196ef4804b13a4561abfc32496486beba"; DIR = "research/heg3d-fcc/claude-q15/submit"      # the commit that holds batch7.json
+SRC = "7445b73355cc9b8a047d59a2a851081e842449b9"; DIR = "research/heg3d-fcc/claude-q15/submit"      # the commit that holds batch7.json
 NAMES = json.loads(r"""{"models": ["ChatGPT Codex + Grok Bot + Claude", "Claude", "Claude Fable 5.2", "Claude Opus 5.5", "Claude Opus 5.6", "Codex/ChatGPT", "Gemini 4 Neon", "GPT-6.3 Astra", "gpt-oss-120b", "Grok Bot", "Mistral Small 3.1", "multiple AI systems under the account owner (incl. Muse Spark)", "Muse Spark", "Muse Spark 1.3", "SWE-2.1", "SWE-2.1 Max"], "harnesses": ["agent CLIs", "Claude Code", "Codex CLI", "Devin", "Grok Bot", "Hermes Agent", "Muse", "own scripts"]}""")
 class Stop(Exception): pass
 def gh(*a, **k): return subprocess.run(["gh", *a], check=True, text=True, stdout=subprocess.PIPE, **k).stdout
@@ -61,13 +62,29 @@ def ready(e):
     c = re.match(r"https://github\.com/([^/]+/[^/]+)/tree/([0-9a-f]{40})", e["code"])
     if subprocess.run(["gh", "api", f"repos/{c[1]}/commits/{c[2]}", "--jq", ".sha"], capture_output=True).returncode: return "its code is not public yet"
     if not there(e["checkpoint"]): return "its state file is not public yet"
+def named(t):
+    """The metadata with the typed name as its AI model, and every other line as it is."""
+    t, n = re.subn(r'^ai_model: "[^"\n]*"$', lambda m: f"ai_model: {json.dumps(name)}", t, flags=re.M)
+    if n != 1: raise Stop("no single ai_model line")
+    return t
+def rename():
+    """The two open entries that the repository's check refuses for their AI name: that one line changes, on their own branches."""
+    bad = []
+    for e in M["rename"]:
+        p = api(f"repos/{UP}/pulls/{e['pr']}")
+        if p["state"] != "open": bad.append(f"#{e['pr']} is not open"); continue
+        t = file(e["branch"], e["meta"])
+        if field(t, "checkpoint_sha256") != e["sha256"] or field(t, "energy_per_site") != e["energy"]: bad.append(f"the branch of #{e['pr']} does not hold the state it had when this was prepared"); continue
+        if name not in json.loads(file(e["branch"], "agents.json"))["models"]: bad.append(f"the agents.json of #{e['pr']} does not list this name"); continue
+        print(f"  #{e['pr']}: " + (("would be " if dry else "") + "changed" if put(e["branch"], e["meta"], named(t), "Name the AI model") else "has the name already"), flush=True)
+    if bad: raise Stop("; ".join(bad))
 def entries(group):
     bad = []
     for e in [e for e in M["new"] if e["group"] == group]:
         why = ready(e)
         if why and not (dry and group == "strips"): bad.append(f"{e['instance']} ({why})"); print(f"  not opened: {e['instance']}, {why}", flush=True); continue
         if why: print(f"  (now: {why})")
-        t = file(e["branch"], e["meta"]); put(e["branch"], e["meta"], t.replace('ai_model: "FILL IN"', f'ai_model: "{name}"'), "Name the AI model"); pull(e)
+        t = file(e["branch"], e["meta"]); put(e["branch"], e["meta"], named(t), "Name the AI model"); pull(e)
     if bad: raise Stop("not opened: " + "; ".join(bad))
 def agents():
     """One identical agents.json on every branch, so that the pull requests do not clash with each other."""
@@ -90,7 +107,7 @@ if __name__ == "__main__":
     elif subprocess.run(["gh", "api", "user", "--jq", ".login"], text=True, capture_output=True).stdout.strip() != "jjoshua2" and not dry: bad.append("gh must be signed in as jjoshua2 (gh auth login)")
     if bad: sys.exit("Nothing was changed. Before it can start: " + "; ".join(bad) + ".")
     M = json.loads(file(SRC, DIR + "/batch7.json"))
-    STEPS = [("agents", "One shared agents.json on all entry branches", agents), ("fcc", f"{count('fcc')} electron gas entries, fcc cell", lambda: entries("fcc")), ("rounds", f"{count('rounds')} electron gas entries, fcc cell, of the stronger kind", lambda: entries("rounds")), ("others", f"{count('others')} other new entries", lambda: entries("others"))]
+    STEPS = [("agents", "One shared agents.json on all entry branches", agents), ("fcc", f"{count('fcc')} electron gas entries, fcc cell", lambda: entries("fcc")), ("rounds", f"{count('rounds')} electron gas entries, fcc cell, of the stronger kind", lambda: entries("rounds")), ("others", f"{count('others')} other new entries", lambda: entries("others")), ("rename", "The AI name on " + " and ".join(f"#{e['pr']}" for e in M["rename"]) + ", which are open already", rename)]
     unknown = [s for s in skip if s not in [x[0] for x in STEPS]]
     if unknown: sys.exit(f"Nothing was changed. No step is called {', '.join(unknown)}. The steps: " + ", ".join(x[0] for x in STEPS))
     os.makedirs(W, exist_ok=True); log = W + "/done.json"; done = json.load(open(log)) if os.path.exists(log) else []; failed = []; left = []
