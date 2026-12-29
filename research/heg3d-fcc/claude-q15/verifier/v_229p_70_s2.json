@@ -1,0 +1,185 @@
+{
+ "instance_id": "HEG3D/fcc_229_P_229_0_70",
+ "state": "6bc3d6476b232d67",
+ "sampler": "one-electron Gaussian Metropolis, 128 chains, 229 moves per sample, step tuned to acceptance 0.5 in burn-in",
+ "energy_total": -2.4359990776562617,
+ "sigma_total": 2.6774912155681667e-05,
+ "energy_per_site": -0.010637550557450925,
+ "sigma_per_site": 1.169210137802693e-07,
+ "variance_total": 1.4489473018160127e-05,
+ "v_score": null,
+ "einf": null,
+ "dof": 229,
+ "status": "warn",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 128"
+  },
+  {
+   "name": "rhat",
+   "status": "warn",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0146"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 19744, tail 39082, IAT 3.24"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.02"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z -1.02, halves z -1.32, MSER cut 1.0% (z -2.19)"
+  },
+  {
+   "name": "tails",
+   "status": "pass",
+   "detail": "Hill tail index 4.76 (sqrt-n 5.37, 0.1% 4.76)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "warn",
+   "detail": "high-log|psi| chains 0.148 at +1.29, weight 1.97"
+  }
+ ],
+ "values": {
+  "e_rhat": 1.0046347230599637,
+  "e_rhat_bulk": 1.0046347230599637,
+  "e_rhat_folded": 1.0006892777896608,
+  "logabs_rhat": 1.0145749719629806,
+  "logabs_rhat_bulk": 1.0145749719629806,
+  "logabs_rhat_folded": 1.0050756346065022,
+  "ess_bulk": 19743.689782588703,
+  "ess_tail": 39081.70667024055,
+  "ess_raw": 20211.40390793557,
+  "iat": 3.2425258679961715,
+  "tau_netket": 1.1212629339980857,
+  "sigma": 2.6774912155681667e-05,
+  "sigma_iat": 2.6774912155681667e-05,
+  "sigma_blocking": 2.6359542069509003e-05,
+  "sigma_chain_means": 2.620196786285012e-05,
+  "sigma_ratio_max_min": 1.0218664604059715,
+  "blocking_out_of_levels": false,
+  "geweke_z": -1.0189995178938056,
+  "halves_z": -1.323111191218314,
+  "mser_cut_fraction": 0.00980392156862745,
+  "mser_cut_steps": 5,
+  "mser_cut_z": -2.18859538443066,
+  "alpha": 4.755824358476849,
+  "alpha_sqrt_n": 5.368615094898298,
+  "alpha_0p1pct": 4.755824358476849,
+  "trim_1e-4_shift_iid_sigma": -0.16475019241554797,
+  "acceptance_mean": 1.0,
+  "acceptance_chain_min": 1.0,
+  "acceptance_last_over_first": 1.0,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.1484375,
+  "high_chain_delta_logabs": 1.293298948878146,
+  "mode_weight": 1.9719178813641605,
+  "logabs_chain_median_spread": 4.627492169232937
+ },
+ "n_chains": 128,
+ "n_steps": 512,
+ "n_samples": 65536,
+ "imag_max": 0.0,
+ "wall_s": 16110.98837184906,
+ "device": "cpu, own C++ kernels",
+ "netket": null,
+ "jax": "0.8.3",
+ "host": "vm",
+ "seed": 2,
+ "n_burn": 1048820,
+ "record": {
+  "energy_total": -2.4262779,
+  "sigma_total": 6.87e-05,
+  "energy_per_site": -0.0105951,
+  "method": "VMC",
+  "bound_type": "variational",
+  "reference": "Azadi, Drummond 2022"
+ },
+ "margin_per_site": 4.245055745092389e-05,
+ "z_vs_record": 131.842597882648,
+ "beats_qmbl_bar": true,
+ "beats_project_bar": true,
+ "state_hash": "6bc3d6476b232d67",
+ "physics_gates": [
+  {
+   "name": "madelung",
+   "value": 2.6020852139652106e-18,
+   "pass": true,
+   "detail": "xi -0.00418376106884422 (kappa 0.0063221) vs hf.mjs formula -0.00418376106884421"
+  },
+  {
+   "name": "kinetic_paths",
+   "value": 6.5061773961150315e-06,
+   "pass": true,
+   "mean_gap": 1.0128504057682619e-07,
+   "mean_limit": 3.6774912155681668e-06,
+   "detail": "finite differences of psi vs reverse-over-reverse Hessian trace on 32 samples: each within rtol 0.001 (largest 6.51e-06); mean 0.22007557 vs 0.22007567, gap 1.01e-07 (limit 3.68e-06: 0.1 of the error bar 2.68e-05)"
+  },
+  {
+   "name": "kinetic_estimators",
+   "value": 1.465911927540578,
+   "pass": true,
+   "status": "pass",
+   "detail": "mean -1/2 (lap + grad^2) log psi 0.21820351 vs mean 1/2 |grad log psi|^2 0.21758405 (difference +6.19e-04 +- 4.23e-04)"
+  },
+  {
+   "name": "continuity",
+   "value": 8.61643655730715e-11,
+   "pass": true,
+   "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)"
+  },
+  {
+   "name": "gradient",
+   "value": 5.62270095346667,
+   "pass": true,
+   "detail": "largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 112.8 bohr, times 112.8 bohr (max 1000)"
+  },
+  {
+   "name": "compression",
+   "value": 7.868959140408668,
+   "pass": true,
+   "detail": "B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 128 chains; largest B 7.87 (electron 5 to 103 x 0.5)"
+  },
+  {
+   "name": "repeat",
+   "value": 1.4392133381025345e-15,
+   "pass": true,
+   "detail": "log|psi| of 1024 samples asked again = the sampler's value (tol 1e-08)"
+  },
+  {
+   "name": "antisymmetry",
+   "value": 1.8189894035458565e-12,
+   "pass": true,
+   "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (232 pairs)"
+  },
+  {
+   "name": "twist",
+   "value": 9.094947017729282e-13,
+   "pass": true,
+   "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"
+  }
+ ],
+ "stop": "budget",
+ "step_bohr": 17.85478741720218,
+ "local_energy": "verifier Ewald (kappa 0.0063221) + kinetic by fdpsi (finite differences of psi)",
+ "variant": "second",
+ "moves": "one",
+ "budget_samples": 65536,
+ "qualified": true,
+ "__METRIC__": -0.010637550557450925,
+ "scorer": "qrec_verify.continuum v1.14.3",
+ "note": "verifier's evaluate() with sampler and local energy in our C++ kernels"
+}

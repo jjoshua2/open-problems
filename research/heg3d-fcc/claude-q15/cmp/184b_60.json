@@ -1,0 +1,36 @@
+{
+ "n": 20,
+ "atol": 1e-07,
+ "rtol": 1e-07,
+ "phase_offset": 0.0,
+ "checks": {
+  "log_abs": {
+   "max_abs": 3.296918293926865e-12,
+   "index": 15,
+   "pass": true
+  },
+  "phase": {
+   "max_abs": 0.0,
+   "index": 0,
+   "pass": true
+  },
+  "kinetic": {
+   "max_abs": 7.673861546209082e-13,
+   "index": 19,
+   "pass": true
+  }
+ },
+ "pass": true,
+ "instance_id": "HEG3D/fcc_184_P_161_23_60",
+ "diagnostic_only": true,
+ "candidate_dtypes": {
+  "logpsi": "complex128",
+  "kinetic": "float64"
+ },
+ "reference_dtypes": {
+  "logpsi": "complex128",
+  "kinetic": "complex128"
+ },
+ "verifier": "research-stable 2.7.1 (based on QMBL v1.14.3)",
+ "configs_sha256": "8a39f2319936f1cfdd9ad23c7c91cf247d13a487d967ae1c047bfc3de36e1dd5"
+}

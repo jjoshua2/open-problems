@@ -3,7 +3,7 @@ cd /home/claude/index; git fetch -q origin research-index; git merge -q --ff-onl
 python3 - "$1" "$2" "$H" <<'P'
 import sys,re
 F='/home/claude/index/log/2026-12-24-Q-15-CLAUDE.md'; s=open(F).read()
-s=re.sub(r'system: .*',f'system: fcc cells at the Gamma point. {sys.argv[1]} electrons done, the rest running',s,count=1); s=re.sub(r'\ncommit: .*','\ncommit: '+sys.argv[3],s,count=1); s=re.sub(r'Yes, running: .*',f'Yes, running: {sys.argv[2]}.',s,count=1); open(F,'w').write(s)
+s=re.sub(r'\ncommit: .*','\ncommit: '+sys.argv[3],s,count=1); s=re.sub(r'Yes, running: .*',f'Yes, running: {sys.argv[2]}.',s,count=1); open(F,'w').write(s)
 P
 cd /home/claude/index; n=$(grep -c "^| [0-9]" log/2026-12-24-Q-15-CLAUDE.md); git add log claims; git commit -qm "Q-15: $n fcc rows below the 2022 values
 

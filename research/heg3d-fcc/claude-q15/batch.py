@@ -16,7 +16,7 @@ for d in ds.split():
 **AI involvement:** ai
 **AI model and harness:** as named in `metadata.yaml`, Claude Code
 
-The state gives {e:.8f} ± {s:.8f} hartree per electron. The listed value is {bar[1]}, {bar[2]} of Azadi and Drummond (2022), so this is {low} microhartree per electron lower. It is the combination of two runs of the verifier's `evaluate()` with different seeds and moves, 65,536 samples each, with its inner loops (the Metropolis moves and the local energy) in our own C++ code. The unmodified `score` was not run.
+The state gives {e:.8f} ± {s:.8f} hartree per electron. The listed value is {bar[1]}, {bar[2]} of Azadi and Drummond (2022), so this is {low} microhartree per electron lower. It is the combination of two accelerated runs on our own machine, one with each of the verifier's two samplers (all electrons move, one electron moves), 65,536 samples each. They use the verifier's `evaluate()` with the Metropolis moves and the local energy in our own C++ code, which was compared with the packaged state. The unmodified `score` was not run, and QMBL has not measured this state.
 
 One determinant of plane waves per spin at backflow coordinates, times pair terms, density waves and a three-electron term whose exponent is capped for each electron, so that crowded configurations gain no weight.
 
