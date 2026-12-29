@@ -1,0 +1,20 @@
+{
+  "files": {
+    "README.md": "0df3fed02d7ec8fc1cf050007e3f845318a0fe3e",
+    "verify.js": "56e3516ed8224abb0f356debcab4de8f29f99e16",
+    "rows.json": "3ef53bc3cbe7a2b9ab4fb97631839dbed1754211",
+    "source-receipt.json": "f827ae80eb6a0738c4a2ac76772188529a75b2f0"
+  },
+  "moleculePeer": "732752e0a269e8d7024618400513aab955d36b15",
+  "atomicPeer": "f8fa95f21a73a12f5a6591d90a48dbbceee7c1e9",
+  "hydridePeer": "cbdbb75352baf798cd5e7a2bf7f422d35031f5d8",
+  "molecularSource": "13e7c16cb8a06d8a55f9213dcb2ee522bed61300",
+  "atomicSource": "c93ffd76a1e568fad24e16663a9b10374efadeb4",
+  "table": "47de56dd165149bedb1a3bd5a1eef1a93139b889",
+  "upper": "c6aa0c0d7cc3fb0beb4a5453f4b75361e2b09ced",
+  "lower": "961d004ee719cce297603f2a8621100c84ae9045",
+  "physical": [
+    "9e629d16c1bc262f2d64bacedff3ce5b1563408d",
+    "a1e7acf228cb632ecca9dce56b6d2e491916c82e"
+  ]
+}

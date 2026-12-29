@@ -1,0 +1,7 @@
+function alternate(){
+const T=10n**12n,R=(n,d=1n)=>[n,d],a=(x,y)=>[x[0]*y[1]+y[0]*x[1],x[1]*y[1]],m=(x,y)=>[x[0]*y[0],x[1]*y[1]],div=(x,y)=>[x[0]*y[1],x[1]*y[0]],cmp=(x,y)=>x[0]*y[1]-x[1]*y[0],gcd=(x,y)=>{while(y)[x,y]=[y,x%y];return x},red=x=>{let d=gcd(x[0]<0n?-x[0]:x[0],x[1]);return[x[0]/d,x[1]/d]};
+let moment=m(R(1n,2n),a(a(R(6n,16n),R(48n,32n)),R(480n,192n)));if(cmp(moment,R(35n,16n))!==0n||cmp(div(R(1n),moment),R(3n,8n))<=0n)throw Error("H-");
+let atomic={L:-196853000000n,H:-500000000000n,E:0n},liU=-196852638265n,U=-782199269294n,neutral=atomic.L+atomic.H,neutralU=liU+atomic.H,alloc=[];for(let x of ["L","H","E"])for(let y of ["L","H","E"]){let e=x==="H"&&y==="H"?-T*5n/8n:atomic[x]+atomic[y];if(x+y!=="LH"&&x+y!=="HL"&&e<=neutralU)throw Error("channel");alloc.push({x,y,e:String(e),gap:String(e-U)})}
+let C=R(124272969818004n,10n**14n),A=R(180605426846072n,10n**14n),G=R(675286789026804n,10n**14n),B=R(133024777689591n,10n**14n),coef=red(a(a(R(360n),m(R(32n),div(C,A))),m(R(32n),div(G,B))));if(cmp(coef,R(545n))>=0n)throw Error("cap");let err=15n*T/1000n+545n*T/(1000n**2n),L=neutral-err,margin=L-U;if(neutral-U<8n*T/100n||margin<65n*T/1000n)throw Error("target");return JSON.parse(JSON.stringify({moment:red(moment),reserve:red(div(R(1n),moment)),coef,alloc,neutral,neutralU,err,L,margin,asymptotic:neutral-U},(_,v)=>typeof v==="bigint"?String(v):v))}
+
+if(typeof require==='function'&&require.main===module)console.log(JSON.stringify(alternate(),null,2));

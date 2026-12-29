@@ -1,0 +1,108 @@
+[
+  {
+    "path": "data/Molecule/HLi-R3.01392_q0_s0_none_ccecp.json",
+    "ref": "main",
+    "sha": "13e7c16cb8a06d8a55f9213dcb2ee522bed61300",
+    "params": {
+      "formula": "HLi",
+      "name": "LiH",
+      "charge": 0,
+      "N_up": 1,
+      "N_dn": 1,
+      "basis": "none",
+      "variant": "ccECP (Annaberdiyev et al.), from PySCF; on Li only, H all-electron",
+      "core_electrons": 2,
+      "geometry": [
+        {
+          "el": "Li",
+          "r": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "el": "H",
+          "r": [
+            0,
+            0,
+            3.013924196068817
+          ]
+        }
+      ],
+      "geometry_source": "CCCBDB Release 22 experimental geometry for LiH (Lithium Hydride) (cccbdb.nist.gov/expgeom2x.asp, formula LiH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Li (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.5949)"
+    }
+  },
+  {
+    "path": "data/Molecule/HLi-R3.01392_q0_s0_none_ccecp.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "13e7c16cb8a06d8a55f9213dcb2ee522bed61300",
+    "params": {
+      "formula": "HLi",
+      "name": "LiH",
+      "charge": 0,
+      "N_up": 1,
+      "N_dn": 1,
+      "basis": "none",
+      "variant": "ccECP (Annaberdiyev et al.), from PySCF; on Li only, H all-electron",
+      "core_electrons": 2,
+      "geometry": [
+        {
+          "el": "Li",
+          "r": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "el": "H",
+          "r": [
+            0,
+            0,
+            3.013924196068817
+          ]
+        }
+      ],
+      "geometry_source": "CCCBDB Release 22 experimental geometry for LiH (Lithium Hydride) (cccbdb.nist.gov/expgeom2x.asp, formula LiH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Li (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.5949)"
+    }
+  },
+  {
+    "path": "data/Atom/Li_q0_s1_none_ccecp.json",
+    "ref": "main",
+    "sha": "c93ffd76a1e568fad24e16663a9b10374efadeb4",
+    "params": {
+      "element": "Li",
+      "Z": 3,
+      "charge": 0,
+      "N_up": 1,
+      "N_dn": 0,
+      "basis": "none",
+      "variant": "ccECP (Annaberdiyev et al.), from PySCF",
+      "core_electrons": 2
+    }
+  },
+  {
+    "path": "data/Atom/Li_q0_s1_none_ccecp.json",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "c93ffd76a1e568fad24e16663a9b10374efadeb4",
+    "params": {
+      "element": "Li",
+      "Z": 3,
+      "charge": 0,
+      "N_up": 1,
+      "N_dn": 0,
+      "basis": "none",
+      "variant": "ccECP (Annaberdiyev et al.), from PySCF",
+      "core_electrons": 2
+    }
+  },
+  {
+    "ref": "v2.3.0",
+    "sha": "47de56dd165149bedb1a3bd5a1eef1a93139b889"
+  },
+  {
+    "ref": "v2.11.0",
+    "sha": "47de56dd165149bedb1a3bd5a1eef1a93139b889"
+  }
+]
