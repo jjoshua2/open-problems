@@ -8,7 +8,12 @@ from opt import cluster
 def cell(name):
     if name.startswith(('sq-','tri-','ss-')):
         return square(name)
-    kind,ext=('shuriken',(4,4)) if name=='shuriken_96' else ('pyrochlore',tuple(map(int,name.split('_')[0].split('-')[1].split('x'))))
+    if name.startswith('shuriken_'):
+        side=int(np.sqrt(int(name.split('_')[1])//6))
+        kind,ext='shuriken',(side,side)
+    else:
+        kind,dims=name.split('_')[0].split('-')
+        ext=tuple(map(int,dims.split('x')))
     n,b,*_=cluster(kind,ext)
     return n,1,b,np.ones(len(b))
 
