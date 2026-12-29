@@ -1,0 +1,6 @@
+/home/claude/cr57/w/ramped.npz at rest E -13489.4, order 0.38, 2% below 0.23
+   250: 0.977 not ordered, 256 far below, E -252.7, step 0.0771 rs, t 19
+   500: 0.562 not ordered, 64 far below, E -9.4, step 0.0359 rs, t 31
+   1000: 0.125 not ordered, 0 far below, E -3.2, step 0.0337 rs, t 55
+   1500: 0.066 not ordered, 0 far below, E -0.6, step 0.0340 rs, t 79
+   2000: 0.035 not ordered, 0 far below, E +0.6, step 0.0340 rs, t 103

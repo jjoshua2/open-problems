@@ -1,0 +1,2 @@
+cd /home/claude/cr57/train; export JAX_PLATFORMS=cpu JAX_ENABLE_X64=true OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 VERIFIER=/home/claude/ver291 VERIFIER_PYTHON=/home/claude/vver/bin/python
+exec nice -n 10 /home/claude/vver/bin/python -u cell.py /home/claude/cr57/src.npz /home/claude/qmbl/data/HEG2D/square_57_P_57_0_75.json /home/claude/cr57/w --iters 25 --seeds 7571,7572 --own 65536 --nw 2048 --train '--wall 2 --quiet 2 --hold 1e-3' --until ${1:-starts}

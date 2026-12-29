@@ -77,7 +77,7 @@ md=f"""# HEG2D/{inst}: {'iterated backflow' if P else 'iterated backflow with co
 | 1 | all-electron moves{I.get('sampler1','')} | {A['seed']} | {A['n_samples']:,} | {F(A)} | {st(A)} |
 | 2 | one-electron moves (second sampler) | {C['seed']} | {C['n_samples']:,} | {F(C)} | {st(C)} |
 
-They agree within {K['agreement_sigmas']:.1f} standard errors, and the verifier's combination reports no problems.{I.get('check','')}
+They agree within {K['agreement_sigmas']:.1f} standard errors, and {'the combination rule of verifier v1.14.3' if I.get('verifier') else "the verifier's combination"} reports no problems.{I.get('check','')}
 
 **{I.get('nchg','Two changes')} to the verifier's code**, {I.get('why','to make this possible on a CPU')}. The local energy came from our own exact Laplacian. It equals the verifier's to {ld:.0e} Ha on {re.search(r'on (\d+) samples',A['local_energy_note'])[1]} samples of each run. The samplers' log|psi| came from a compiled copy of the state, which equals state.py to 1e-11 on 64 random configurations. {I.get('own','The samplers, burn-in, gates and statistics are the verifier\'s own.')} The research verifier of our fork ({Q['verifier'].split(' (')[0]}, `compare-evaluators`) compared that compiled code with the published state on {Q['n']} configurations, 16 of them samples of the two runs: log|psi| agrees to {Q['checks']['log_abs']['max_abs']:.0e}, the sign everywhere and the kinetic energy to {Q['checks']['kinetic']['max_abs']:.0e} Ha. The compiled code is `engine.cpp` at [{KC[:8]}](https://github.com/jjoshua2/open-problems/blob/{KC}/research/heg2d-ladder/claude-pair-motion/train/engine.cpp). **These are not runs of the unmodified `op_verify.py score`.** Its `logpsi-check` loads the published files and passes on 16 configurations.
 

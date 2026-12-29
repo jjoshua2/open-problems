@@ -1,0 +1,349 @@
+{
+ "instance_id": "HEG2D/square_57_P_57_0_75",
+ "state": "3eb89b3035028ab8",
+ "sampler": "one-electron Gaussian Metropolis, 128 chains, 57 moves per sample, step tuned to acceptance 0.5 in burn-in",
+ "energy_total": -0.7689726330874378,
+ "sigma_total": 6.0952681995079575e-06,
+ "energy_per_site": -0.013490747948902418,
+ "sigma_per_site": 1.0693452981592907e-07,
+ "variance_total": 1.0363285533156613e-06,
+ "v_score": null,
+ "einf": null,
+ "dof": 57,
+ "status": "warn",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 128"
+  },
+  {
+   "name": "rhat",
+   "status": "warn",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0205"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 23210, tail 28206, IAT 2.34"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.04"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z -1.85, halves z -2.89, MSER cut 4.9% (z -0.77)"
+  },
+  {
+   "name": "tails",
+   "status": "warn",
+   "detail": "Hill tail index 1.39 (sqrt-n 1.39, 0.1% 1.70), possible heavy tails, sigma unreliable"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "warn",
+   "detail": "high-log|psi| chains 0.023 at +1.11, weight 0.216"
+  }
+ ],
+ "values": {
+  "e_rhat": 1.0036429017008466,
+  "e_rhat_bulk": 1.0036429017008466,
+  "e_rhat_folded": 1.0033789991488626,
+  "logabs_rhat": 1.0204877461752666,
+  "logabs_rhat_bulk": 1.0204877461752666,
+  "logabs_rhat_folded": 1.0071335020792878,
+  "ess_bulk": 23209.86996175194,
+  "ess_tail": 28206.076192508688,
+  "ess_raw": 27966.734695922885,
+  "iat": 2.34335544397874,
+  "tau_netket": 0.6716777219893699,
+  "sigma": 6.0952681995079575e-06,
+  "sigma_iat": 6.087344085342096e-06,
+  "sigma_blocking": 6.0952681995079575e-06,
+  "sigma_chain_means": 5.88890636082499e-06,
+  "sigma_ratio_max_min": 1.0350424724114748,
+  "blocking_out_of_levels": false,
+  "geweke_z": -1.848226669004826,
+  "halves_z": -2.893000058922587,
+  "mser_cut_fraction": 0.049019607843137254,
+  "mser_cut_steps": 25,
+  "mser_cut_z": -0.7694220014973856,
+  "largest_draw_chain": 20,
+  "largest_draw_step": 235,
+  "largest_draw_total": -0.844884239009011,
+  "largest_draw_variance_share": 0.08484877766752812,
+  "alpha": 1.389359071558784,
+  "alpha_sqrt_n": 1.389359071558784,
+  "alpha_0p1pct": 1.695211072235909,
+  "trim_1e-4_shift_iid_sigma": -1.63340660086289,
+  "acceptance_mean": 1.0,
+  "acceptance_chain_min": 1.0,
+  "acceptance_last_over_first": 1.0,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.0234375,
+  "high_chain_delta_logabs": 1.1110029907374894,
+  "mode_weight": 0.2162301360562412,
+  "logabs_chain_median_spread": 2.846109232901597
+ },
+ "n_chains": 128,
+ "n_steps": 512,
+ "n_samples": 65536,
+ "imag_max": 0.0,
+ "wall_s": 4360.700548887253,
+ "device": "TFRT_CPU_0",
+ "netket": null,
+ "jax": "0.8.3",
+ "seed": 7572,
+ "n_burn": 114000,
+ "record": {
+  "energy_total": -0.7653675,
+  "sigma_total": 2.85e-05,
+  "energy_per_site": -0.0134275,
+  "method": "VMC",
+  "bound_type": "variational",
+  "reference": "B. Tanatar & D. M. Ceperley, Ground state of the two-dimensional electron gas, Phys. Rev. B 39, 5005 (1989), doi:10.1103/PhysRevB.39.5005"
+ },
+ "margin_per_site": 6.324794890241785e-05,
+ "z_vs_record": 123.69854375593536,
+ "beats_qmbl_bar": true,
+ "beats_project_bar": true,
+ "qmbl_record": {
+  "energy_per_site": -0.0134735,
+  "bound_type": "projected",
+  "method": "FN-GFMC"
+ },
+ "below_references": [
+  {
+   "energy_per_site": -0.0134735,
+   "bound_type": "projected",
+   "method": "FN-GFMC"
+  }
+ ],
+ "plausibility": "below a non-variational reference: second measurement with another sampler and local-energy implementation required",
+ "state_hash": "3eb89b3035028ab8",
+ "physics_gates": [
+  {
+   "name": "madelung",
+   "value": 8.673617379884035e-19,
+   "pass": true,
+   "detail": "xi -0.00388615822825067 (kappa 0.00398553) vs hf.mjs formula -0.00388615822825067"
+  },
+  {
+   "name": "kinetic_paths",
+   "value": 9.910986678574041e-08,
+   "pass": true,
+   "mean_gap": 5.781686372718919e-09,
+   "mean_limit": 1.6095268199507957e-06,
+   "detail": "forward Laplacian vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 9.91e-08); mean 0.03629823 vs 0.03629822, gap 5.78e-09 (limit 1.61e-06: 0.1 of the error bar 6.10e-06); recorded vs independent path: largest 9.91e-08, mean gap 5.78e-09",
+   "recorded_max_diff": 9.910986834699154e-08,
+   "recorded_mean_gap": 5.7816860812853754e-09
+  },
+  {
+   "name": "kinetic_estimators",
+   "value": 0.25973234907934706,
+   "pass": true,
+   "status": "pass",
+   "detail": "mean -1/2 (lap + grad^2) log psi 0.03573466 vs mean 1/2 |grad log psi|^2 0.03570491 (difference +2.97e-05 +- 1.15e-04)"
+  },
+  {
+   "name": "continuity",
+   "value": 3.0381586135774796e-11,
+   "pass": true,
+   "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)"
+  },
+  {
+   "name": "gradient",
+   "value": 3.118993053262412,
+   "pass": true,
+   "detail": "largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 132.9 bohr, times 132.9 bohr (max 1000)"
+  },
+  {
+   "name": "compression",
+   "value": 6.385627398372666,
+   "pass": true,
+   "detail": "B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 128 chains; largest B 6.39 (electron 56 to 12 x 0.5)"
+  },
+  {
+   "name": "repeat",
+   "value": 2.056700274850075e-14,
+   "pass": true,
+   "detail": "log|psi| of 864 samples asked again = the sampler's value (tol 1e-08)"
+  },
+  {
+   "name": "antisymmetry",
+   "value": 1.9895196601282805e-13,
+   "pass": true,
+   "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (60 pairs)"
+  },
+  {
+   "name": "twist",
+   "value": 4.547473508864641e-13,
+   "pass": true,
+   "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"
+  }
+ ],
+ "stop": "budget",
+ "step_bohr": 23.288520109813845,
+ "minimum_burn": 114000,
+ "burn_cap_reached": false,
+ "local_energy": "verifier Ewald (kappa 0.00398553) + kinetic by fwdlap (forward Laplacian)",
+ "variant": "second",
+ "moves": "one",
+ "budget_samples": 65536,
+ "qualified": true,
+ "__METRIC__": -0.013490747948902418,
+ "scorer": "qrec_verify.continuum v1.14.3",
+ "heg_diagnostics": {
+  "diagnostic_only": true,
+  "methods": [
+   "fwdlap",
+   "fdpsi"
+  ],
+  "kinetic": {
+   "units": "microhartree/electron",
+   "comparisons": {
+    "fresh_vs_independent": {
+     "n": 256,
+     "rms": 0.0006746669753187447,
+     "mean_real": 0.00010143309428628275,
+     "max_abs": 0.0017387695927322878,
+     "p95": 0.0013185245130582608
+    },
+    "recorded_vs_independent": {
+     "n": 256,
+     "rms": 0.0006746669767339622,
+     "mean_real": 0.00010143308915058824,
+     "max_abs": 0.0017387696201226583,
+     "p95": 0.0013185245133017307
+    },
+    "recorded_vs_fresh": {
+     "n": 256,
+     "rms": 3.5744482313808523e-11,
+     "mean_real": -5.1356945012471255e-12,
+     "max_abs": 1.3098683930884522e-10,
+     "p95": 6.932807154868712e-11
+    }
+   },
+   "strata": {
+    "closest_pair_bohr": {
+     "median": 78.637076489622,
+     "low": {
+      "fresh_vs_independent": {
+       "n": 128,
+       "rms": 0.0006547979810879315,
+       "mean_real": 9.200134470216079e-05,
+       "max_abs": 0.0017387695927322878,
+       "p95": 0.001307505879824119
+      },
+      "recorded_vs_independent": {
+       "n": 128,
+       "rms": 0.000654797982592648,
+       "mean_real": 9.200134016658173e-05,
+       "max_abs": 0.0017387696201226583,
+       "p95": 0.001307505901903801
+      },
+      "recorded_vs_fresh": {
+       "n": 128,
+       "rms": 3.621711181713724e-11,
+       "mean_real": -4.535579088231027e-12,
+       "max_abs": 1.0956148269327201e-10,
+       "p95": 6.890504249051031e-11
+      }
+     },
+     "high": {
+      "fresh_vs_independent": {
+       "n": 128,
+       "rms": 0.0006939673329016692,
+       "mean_real": 0.00011086484387040471,
+       "max_abs": 0.001700468954973485,
+       "p95": 0.0013289209243942492
+      },
+      "recorded_vs_independent": {
+       "n": 128,
+       "rms": 0.000693967334233599,
+       "mean_real": 0.00011086483813459478,
+       "max_abs": 0.0017004689309916938,
+       "p95": 0.0013289209284358507
+      },
+      "recorded_vs_fresh": {
+       "n": 128,
+       "rms": 3.526551918502432e-11,
+       "mean_real": -5.735809914263225e-12,
+       "max_abs": 1.3098683930884522e-10,
+       "p95": 7.047238036792794e-11
+      }
+     }
+    },
+    "logabs": {
+     "median": -141.56599221719983,
+     "low": {
+      "fresh_vs_independent": {
+       "n": 128,
+       "rms": 0.0006812676187286692,
+       "mean_real": 8.73737855165744e-05,
+       "max_abs": 0.0017387695927322878,
+       "p95": 0.0013259655764913242
+      },
+      "recorded_vs_independent": {
+       "n": 128,
+       "rms": 0.0006812676232187811,
+       "mean_real": 8.737377734986909e-05,
+       "max_abs": 0.0017387696201226583,
+       "p95": 0.001325965545375863
+      },
+      "recorded_vs_fresh": {
+       "n": 128,
+       "rms": 3.941548790359584e-11,
+       "mean_real": -8.166705311520198e-12,
+       "max_abs": 1.3098683930884522e-10,
+       "p95": 7.186015914870941e-11
+      }
+     },
+     "high": {
+      "fresh_vs_independent": {
+       "n": 128,
+       "rms": 0.0006680011129057017,
+       "mean_real": 0.0001154924030559911,
+       "max_abs": 0.0017030254588368654,
+       "p95": 0.0012880342277647454
+      },
+      "recorded_vs_independent": {
+       "n": 128,
+       "rms": 0.0006680011111850956,
+       "mean_real": 0.00011549240095130742,
+       "max_abs": 0.0017030254769753775,
+       "p95": 0.0012880342544003593
+      },
+      "recorded_vs_fresh": {
+       "n": 128,
+       "rms": 3.1650518875459704e-11,
+       "mean_real": -2.104683690974054e-12,
+       "max_abs": 1.0956148269327201e-10,
+       "p95": 6.041098420726248e-11
+      }
+     }
+    }
+   },
+   "rms_alert": {
+    "fresh_vs_independent": 0.25,
+    "recorded_vs_independent": 0.25,
+    "recorded_vs_fresh": 0.05
+   },
+   "peak_multiplier": 4,
+   "alerts": [],
+   "followup": {
+    "n": 0
+   }
+  }
+ },
+ "verifier": "research 2.9.1 (based on QMBL v1.14.3)",
+ "local_energy_note": "hand-written forward Laplacian; differs from the verifier by at most 4.46e-14 Ha on 12 samples"
+}
