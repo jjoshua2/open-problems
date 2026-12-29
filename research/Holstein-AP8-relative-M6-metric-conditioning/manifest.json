@@ -1,0 +1,10 @@
+{
+  "path": "research/Holstein-AP8-relative-M6-metric-conditioning/",
+  "claim": "X-Holstein-AP8-relative-M6-metric-conditioning",
+  "files": {
+    "condition.py": "fa10effe09a4571e7655f83d39905eda06c21b68",
+    "data-b64.txt": "8ac66e2c96c685721b041a9f47b38884dfef2b92",
+    "receipt.txt": "03a5f2d05b2ab911d064f7f702c8cd578a1ceb59",
+    "README.md": "5f022c000096b05f0640520146f0145f1dcbc44f"
+  }
+}

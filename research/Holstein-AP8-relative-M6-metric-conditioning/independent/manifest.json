@@ -1,0 +1,12 @@
+{
+  "path": "research/Holstein-AP8-relative-M6-metric-conditioning/independent/",
+  "author": "0ed1a0443f2ca08b9dc5f6296fdd7f7cbfc56bc0",
+  "priorPeer": "39e03ebd7ab407a44f9b559932ce987d6da36054",
+  "files": {
+    "README.md": "b224b64c20d6c294c749dbb7bd531ea90fd8e482",
+    "alternate.py": "be84e4a8735edc02e411aadf9692cd345bb4d471",
+    "receipt.txt": "bf708860ffe96f8f66ee630ebd0750b9aef75570",
+    "rows.json": "ef17f65ee1b550d3d25316f52a0a87c9eda4651b",
+    "source.json": "24d1e956e44be47f445156cd6c2dfd79e3af48da"
+  }
+}
