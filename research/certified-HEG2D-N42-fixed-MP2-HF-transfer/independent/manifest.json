@@ -1,0 +1,17 @@
+{
+  "author": "2db49c74bfcf91af06c7c9d10edfeb65352485e4",
+  "status": "independent FULL PASS material and matched, nominal NONWIN",
+  "path": "research/certified-HEG2D-N42-fixed-MP2-HF-transfer/independent/",
+  "files": {
+    "README.md": "c19dd235102b934e94cf3afd5ac115bb0ac64fe3",
+    "alternate.js": "2327a4dcc251b95949f9bbcc0b4b86743d919cf0",
+    "peer-rows.json": "dddb412bef44c260af865f59c769a82360360dcb",
+    "source-receipt.json": "bed2f73d66fb6509dd7bcce01864722039c8eb58"
+  },
+  "sources": {
+    "authorRows": "20d502fe417fad32b74e6ddf826212316e21f95f",
+    "xiPeer": "65130eb4df234ff436ee130f9de4fcf60a24be66",
+    "prior": "a33eceedb901a736e7072a4ca28812d5bb4d6878",
+    "donor": "af5b02573a93ed4fdd4efc73f59c565171d7ef5a"
+  }
+}

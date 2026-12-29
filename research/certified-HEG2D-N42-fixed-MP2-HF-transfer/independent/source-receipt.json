@@ -1,0 +1,62 @@
+{
+  "repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+  "path": "data/HEG2D/square_42_P_21_21_0.1.json",
+  "source": [
+    {
+      "sha": "2a97e3283d41ef093669466da5a0c2cf596f37de",
+      "params": {
+        "N_up": 21,
+        "N_dn": 21,
+        "rs": 0.1,
+        "twist": "Gamma"
+      },
+      "rows": [
+        {
+          "energy": 1771.56,
+          "sigma": 0.42,
+          "method": "ph-AFQMC",
+          "bound_type": "projected"
+        },
+        {
+          "energy": 1771.14,
+          "sigma": 0.42,
+          "method": "FN-DMC",
+          "bound_type": "projected"
+        },
+        {
+          "energy": 1776.66979229,
+          "sigma": 0.361754079223,
+          "method": "HF",
+          "bound_type": "variational"
+        }
+      ]
+    },
+    {
+      "sha": "b6c7e08cbbee52124dca78e393c2152e0f5cc7b4",
+      "params": {
+        "N_up": 21,
+        "N_dn": 21,
+        "rs": 0.1,
+        "twist": "Gamma"
+      },
+      "rows": [
+        {
+          "energy": 1771.56,
+          "sigma": 0.42,
+          "method": "ph-AFQMC",
+          "bound_type": "projected"
+        },
+        {
+          "energy": 1771.14,
+          "sigma": 0.42,
+          "method": "FN-DMC",
+          "bound_type": "projected"
+        }
+      ]
+    }
+  ],
+  "ledger": "b2eb36ce960f663426006cfc7a6f24c4767d1c4c",
+  "entry": [
+    "| HEG2D/square_42_P_21_21_0.1 | 1777051892005316/42000000000000 Ha/e | 1777.051892005316 Ha total | Directed exact bare plane-wave HF | First dedicated U; nominal stronger | [Independent proof](research/certified-heg2d-n42-density-transferred-scalar-schur/independent/README.md) |"
+  ]
+}

@@ -2348,3 +2348,12 @@ Actual Atom/Be_q0_s0_none Z4 all-electron fixed 2+2, strongest qualified convent
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Atom/Be_q0_s0_none | −14.664327656998 Ha | −14.664327656998 | Exact fixed trace-matched single core–valence ECG rank490 |
+
+
+## Actual planar N42 rs=.1 fixed MP2 two-channel HF transfer (December 29 UTC)
+
+Actual HEG2D/square_42_P_21_21_0.1, balanced periodic Γ neutral square planar Coulomb. Prior strongest exact HF U1777.051892005316 total. Prespecified virtual |k|²≤32, 101 spatial modes, 28888 raw momentum/spin-conserving doubles, 21 null/6 equal-shell orbit omissions, final 2005 signed orbits/28668 new dets +HF. Same rank3 and full support in both arms: fixed negative signed HF coupling divided by ΔK for MP2 vs bare coupling, separate opposite/same spin, freeze q. Independent ordered orientation CAR all266497 candidates/261606 links, all564 grouped shell coefficients, exact weighted Hermiticity, norm/K/V, outward 60-digit Ewald and kinetic. **New physical trial interval [1772.514792505254,1772.514792541819] Ha total, U/e42.202733155758.** True same-HF gain≥4.537099426461 Ha, registered prior endpoint gain4.537099463497; 76.7453% of published projected FN-DMC central deficit1771.14±.42 total closed, material ≥.591189200532 PASS. Bare U1773.426204443609, advantage≥.911411865225, matched .001 PASS. Still 1.374792541819 Ha above nominal center (~3.27 quoted SE), lower endpoint exceeds 1σ edge1771.56, no numerical agreement or record. No finite-subspace minimum, ground-energy equality, new global lower, spin/phase. [Independent FULL PASS](research/certified-HEG2D-N42-fixed-MP2-HF-transfer/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| HEG2D/square_42_P_21_21_0.1 | 1772514792541819/42000000000000 Ha/e | 1772.514792541819 Ha total | Exact fixed rank3 opposite/same spin MP2 two-direction continuum trial |

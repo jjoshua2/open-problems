@@ -1,0 +1,13 @@
+{
+  "path": "research/certified-HEG2D-N42-fixed-MP2-HF-transfer/",
+  "files": {
+    "prelock.json": "15f891235441480d690e123e927bb9f235db2a91",
+    "README.md": "6996f0962b93f3e6416cd1260831c7657ea3f320",
+    "verify.js": "559dafa7a5494d4b180d63c42194417a05bc44ed",
+    "rows.json": "20d502fe417fad32b74e6ddf826212316e21f95f",
+    "source-receipt.json": "0f78294163b942e4eee9deeea405168f369900b5"
+  },
+  "source": "2a97e3283d41ef093669466da5a0c2cf596f37de",
+  "prior": "a33eceedb901a736e7072a4ca28812d5bb4d6878",
+  "scope": "author, independent review pending"
+}

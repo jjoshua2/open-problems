@@ -1,0 +1,11 @@
+{
+  "target": "actual 42 electrons, square Γ rs=.1, 21+21; seed bare HF",
+  "ledger": "b2eb36ce960f663426006cfc7a6f24c4767d1c4c",
+  "source": "2a97e3283d41ef093669466da5a0c2cf596f37de",
+  "priorU": "1777.051892005316",
+  "nominalFN": "1771.14 ± .42 total; projected, not bound",
+  "material": "0.591189200532 total (10% central deficit), matched .001; nominal 1sigma edge 1771.56",
+  "support": "complete virtual norm²<=32, all HF double excitations preserving momentum/spin; signed D4×species swap relative HF; opposite/same contractions MP2 vs bare. No larger cutoff after results. 100k states/4M representative candidates hard caps. Fixed integer 1e12 amplitudes and 3-direction q; same basis and proposal solver.",
+  "donor": "af5b02573a93ed4fdd4efc73f59c565171d7ef5a",
+  "scope": "full continuum variational Rayleigh upper only; no finite min or ground/record claim"
+}
