@@ -1,0 +1,58 @@
+[
+  {
+    "h": "2",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "60b40c9f58619446d48152b51bc38084f00dd2e7",
+    "display_url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/8f93cdc52874c5da118c520485f6ce9b5d2eda16/data/TFIsing/square_16_O_2.json",
+    "instance": "TFIsing/square_16_O_2",
+    "params": {
+      "h": 2
+    },
+    "n_sites": 16,
+    "boundary": "O",
+    "cluster": "4 x 4 square lattice, open boundaries in both directions (arXiv:2510.20063: 'a two-dimensional square lattice of side length Lx = Ly (L = Lx^2 total sites) with open boundary conditions', Table 2: 'the 4×4 TFI model')",
+    "note": "Total energy, H = - sum_<ij> Z_i Z_j - h sum_i X_i (Pauli) on the open 4x4 lattice (24 bonds), h = 2; scipy eigsh over the full space of 65,536 states. E/N = -2.244203601."
+  },
+  {
+    "h": "2",
+    "ref": "main",
+    "sha": "60b40c9f58619446d48152b51bc38084f00dd2e7",
+    "display_url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/TFIsing/square_16_O_2.json",
+    "instance": "TFIsing/square_16_O_2",
+    "params": {
+      "h": 2
+    },
+    "n_sites": 16,
+    "boundary": "O",
+    "cluster": "4 x 4 square lattice, open boundaries in both directions (arXiv:2510.20063: 'a two-dimensional square lattice of side length Lx = Ly (L = Lx^2 total sites) with open boundary conditions', Table 2: 'the 4×4 TFI model')",
+    "note": "Total energy, H = - sum_<ij> Z_i Z_j - h sum_i X_i (Pauli) on the open 4x4 lattice (24 bonds), h = 2; scipy eigsh over the full space of 65,536 states. E/N = -2.244203601."
+  },
+  {
+    "h": "3.5",
+    "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "5a0f1defe06af42cd70c2ec5cd0ec597f0e4dfb0",
+    "display_url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/8f93cdc52874c5da118c520485f6ce9b5d2eda16/data/TFIsing/square_16_O_3.5.json",
+    "instance": "TFIsing/square_16_O_3.5",
+    "params": {
+      "h": 3.5
+    },
+    "n_sites": 16,
+    "boundary": "O",
+    "cluster": "4 x 4 square lattice, open boundaries in both directions (arXiv:2510.20063: 'a two-dimensional square lattice of side length Lx = Ly (L = Lx^2 total sites) with open boundary conditions', Table 2: 'the 4×4 TFI model')",
+    "note": "Total energy, H = - sum_<ij> Z_i Z_j - h sum_i X_i (Pauli) on the open 4x4 lattice (24 bonds), h = 3.5; scipy eigsh over the full space of 65,536 states. E/N = -3.614023111."
+  },
+  {
+    "h": "3.5",
+    "ref": "main",
+    "sha": "5a0f1defe06af42cd70c2ec5cd0ec597f0e4dfb0",
+    "display_url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/TFIsing/square_16_O_3.5.json",
+    "instance": "TFIsing/square_16_O_3.5",
+    "params": {
+      "h": 3.5
+    },
+    "n_sites": 16,
+    "boundary": "O",
+    "cluster": "4 x 4 square lattice, open boundaries in both directions (arXiv:2510.20063: 'a two-dimensional square lattice of side length Lx = Ly (L = Lx^2 total sites) with open boundary conditions', Table 2: 'the 4×4 TFI model')",
+    "note": "Total energy, H = - sum_<ij> Z_i Z_j - h sum_i X_i (Pauli) on the open 4x4 lattice (24 bonds), h = 3.5; scipy eigsh over the full space of 65,536 states. E/N = -3.614023111."
+  }
+]

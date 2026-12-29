@@ -1,0 +1,12 @@
+{
+  "path": "research/certified-TFIsing-O16-h2-h35-directional-fidelity-susceptibility/",
+  "files": {
+    "prelock.json": "66160c00e4f5ee1282588f5ee627b8e7a922eaf8",
+    "h2.json": "38268c5c8789dcc1485ee3fb1b6f0b933a64e246",
+    "h35.json": "68ebdcc2b787341ed35ca5092308a42a532da5b6",
+    "README.md": "3d82de0332e994c30a7368c7fb9ff0682576aa0f",
+    "verify.js": "5def6508af62430666902e7a8c14b17598586dc9",
+    "rows.json": "e02a7f6699a5c426e5431800e3e5355c8bfb68d3"
+  },
+  "status": "both locked direction and matched-gap gains PASS at both fields; finite metric only"
+}

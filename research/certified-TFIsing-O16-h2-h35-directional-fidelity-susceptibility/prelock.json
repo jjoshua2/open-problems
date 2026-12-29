@@ -1,0 +1,12 @@
+{
+  "actual": [
+    "TFIsing/square_16_O_2",
+    "TFIsing/square_16_O_3.5"
+  ],
+  "registryI": "9e629d16c1bc262f2d64bacedff3ce5b1563408d",
+  "registryII": "e5529abaca341da49663d195416b68736a7c54da",
+  "prior": "c2e0d0fb380fb8821e29c2e34844b44e85459be3",
+  "author": "4a3c383e3d564aec0674d993244f8d3d125e7c8f",
+  "method": "H(h,z)=-sum ZZ-h sum X-z sum Z in Pauli J=1 units; metric χ_F=Σ_{n>0}|<n|F|0>|²/(E_n-E0)² (coefficient of 1-fidelity squared overlap), F=ΣX or ΣZ, no factor4. Frozen even q only. Exact X-basis full moments and commutator, normalized trial error via prior certified next-even pole. Longitudinal m0=⟨(ΣZ)^2⟩, m1=2h⟨ΣX⟩, lower m0^3/m1² by Jensen if m1>0. Transverse reduced variance upper divided by next-even gap lower²; same variance and global gap lower as matched control. No optimization, no odd trial required. Full parity selection, all65536 masks.",
+  "gates": "at both h, longitudinal lower >10x transverse upper, next-even upper bound improves ≥2x over same-variance generic global gap. Report exact disjoint bounds and primary/secondary nonwins if any. No claim true exact ratio, static susceptibility, phase, TDL, finite T."
+}
