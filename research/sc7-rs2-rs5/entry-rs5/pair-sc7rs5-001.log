@@ -1,0 +1,31 @@
+[logpsi] pair-sc7rs5-001/logpsi.log
+[first] pair-sc7rs5-001/first.log
+[second] pair-sc7rs5-001/second.log
+[combine] pair-sc7rs5-001/combine.log
+{
+  "mode": "research",
+  "passed": true,
+  "problems": [],
+  "energy_per_site": -0.06642945179676404,
+  "sigma_per_site": 1.65855248128228e-06,
+  "agreement_sigmas": 1.1154812086100188,
+  "warnings": [
+    [
+      "tails"
+    ],
+    [
+      "tails"
+    ]
+  ],
+  "heg_advisories": [
+    [],
+    []
+  ],
+  "unreliable_sigma_seeds": [],
+  "burn_cap_seeds": [],
+  "skipped_kernel_check_seeds": [],
+  "nonfinite_fields_by_sampler": [
+    {},
+    {}
+  ]
+}

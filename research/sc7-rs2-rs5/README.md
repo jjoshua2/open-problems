@@ -22,3 +22,13 @@ entry/ holds the frozen rs 2 state. launch_pair.sh runs the research-stable 2.9.
 
 Pair result (entry/pair-sc7rs2-001, research only): passed. Combined 0.1108341(26) Ha/e, 15.9 uHa/e below listed 0.110850(1), 5.8 combined SE.
 First sampler 0.1108375(36), second 0.1108308(36) with a tails warning (Hill 2.96). All 9 physics gates pass on both.
+
+## rs 5 research pair (X-sc7-rs5-pair-amplitude, 2026-12-29)
+
+entry-rs5/ holds the frozen rs 5 state (states/rs5_b3.txt, sha256 e40e9070...), packaged with package.py 5 the same way as entry/.
+params.npz sha256 9acd8124..., configs.npz sha256 3229e8f9..., instance.json sha256 729e3a1a... (the official sc_7_P_7_0_5 instance).
+JAX vs engine ln|psi| on 256 rows: median 3.6e-15, max 5.1e-14. logpsi-check passed, max |d log|psi|| 5.4e-14.
+launch_pair.sh runs the research-stable 2.9.1 (0cc96966) pair with fresh seeds 70512291 and 70512293.
+
+Pair result (entry-rs5/pair-sc7rs5-001, research only): passed. Combined -0.0664295(17) Ha/e, 6.95 uHa/e below listed -0.0664225(5), 4.0 combined SE.
+First sampler -0.0664279(22), second -0.0664317(26). Both warn on tails (Hill 2.82 and 2.94). All 9 physics gates pass on both.
