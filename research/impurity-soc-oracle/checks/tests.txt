@@ -1,0 +1,19 @@
+PASS test_combine_deterministic (1 s)
+PASS test_cost_estimate (0 s)
+PASS test_exact_floor (0 s)
+PASS test_format_and_validation (0 s)
+PASS test_sector_gate_numpy (0 s)
+PASS CLI combine
+all equal
+expected rejection of Hermitian two-site control {'n_samples': 512, 'seed': 101, 'mean_total': 0.0, 'stderr_total': 0.0, 'sample_variance_total': 0.0, 'z': 0.0, 'imag_max': 1.3333333333333335, 'wall_s': 11.82549926199863}
+full Fock False [0, 1, 2, 3, 4, 5] max error 1.0658141036401503e-14
+full Fock False [4, 1, 5, 2, 0, 3] max error 1.7763568394002505e-14
+full Fock False [3, 4, 5, 0, 1, 2] max error 1.4210854715202004e-14
+full Fock True [0, 1, 2, 3, 4, 5] max error 1.0658141036401503e-14
+full Fock True [4, 1, 5, 2, 0, 3] max error 1.0658141036401503e-14
+full Fock True [3, 4, 5, 0, 1, 2] max error 7.105427357601002e-15
+expected rejection of Hermitian two-site control {'n_samples': 512, 'seed': 101, 'mean_total': 0.0, 'stderr_total': 0.0, 'sample_variance_total': 0.0, 'z': 0.0, 'imag_max': 1.3333333333333333, 'imag_mean': -0.02311197916666658, 'imag_stderr': 0.04452286345670049, 'wall_s': 2.3214269890013384}
+  sampling check, random state: 6.110244 +- 0.1009 vs 6.091757 (z +0.18)
+  without the ordering sign: 5.851986 +- 0.0342 (z -7.0)
+PASS random NetKet
+PASS TeNPy snake
