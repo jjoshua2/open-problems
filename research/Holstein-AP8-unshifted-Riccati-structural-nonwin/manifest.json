@@ -1,0 +1,9 @@
+{
+  "path": "research/Holstein-AP8-unshifted-Riccati-structural-nonwin/",
+  "files": {
+    "prelock": "a8783c65f5a42ed6ac1e65aee93510548bec46a0",
+    "verify.js": "d9474a227ced127cd8ca812afea0313ac82113b8",
+    "rows.json": "bacf81bf4a6205e9341fcd1965767febc37cdfd2",
+    "README.md": "7290e54034a04f66e556a514d7f98e3ee9788290"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "path": "research/certified-Holstein-P4-spinful-exact-separable-scalar/",
+  "files": {
+    "README.md": "274251077039241abbd691507b12acf925292412",
+    "verify.js": "4edf9706e70b1840f7bf894db72a0ead2207ddb1",
+    "rows.json": "b95591c14018cc35c038403bf1da33ed6075d67e",
+    "source.json": "c71bfce3531569229712a1d6c9fe330fff38cc90",
+    "prelock.md": "448c2ae3c272b83618ed7490a8e5cd520a588d65"
+  }
+}

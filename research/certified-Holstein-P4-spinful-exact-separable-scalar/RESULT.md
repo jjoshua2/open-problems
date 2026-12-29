@@ -1,0 +1,7 @@
+# P4 spinful exact separable-class minimum and narrow physical gap
+
+Actual periodic spinful Holstein/chain_4_P_e4_w4_g2, balanced fixed N↑=N↓=2, t=1, ω=4, g=2, unshifted density, all oscillator modes. Independent review FULL PASS. Prior class lower −10.24 already established strict nonseparability; the new quantitative result does not re-claim that identity, update any physical ground-energy bound, or imply CDW/spin order.
+
+Exact separable minimum **[−9.763297828555,−9.763297828554] t**, improvement ≥.476702171445 t over prior floor. Previously independently certified full physical E0 [−10.291999438226,−10.291988626865] gives class-energy gap **[.528690798310,.528701609672] t**, width **.000010811362**. This is a total-energy gap between classes, not an excitation spectral gap, and not determination of a phase or exact physical ground-energy equality.
+
+Author [proof](README.md) and actual sources retained unchanged, [independent proof/alternate polynomial derivative sign checker](independent/README.md) with 101 bisections at 30 digits and separate exact 50-digit integer roots; literal periodic one-body free ±2,0 twice, all CAR signs confirmed. Exact balanced fixed-spin reduction follows component-wise density Cauchy and identical-spin Slater/coherent attainment; local phonon filters and form convergence extend the lower to full trace-closed separable mixed states. Static Peierls and prior class proof explicitly credited. No official score or external acceptance.

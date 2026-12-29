@@ -2,6 +2,10 @@
 
 Continues the [first register](CERTIFIED_PHYSICAL_STATE_RESULTS.md). Independently verified physical-state constraints only, with exact scope and separate energy ledger; neither actual phase nor nominal record inferred from incomplete sector comparisons.
 
+## P4 spinful exact minimum transfer gives narrow quantitative class gap (December 29)
+
+Actual periodic Holstein/chain_4_P_e4_w4_g2, fixed balanced N↑=N↓=2,t1,ω4,g2 unshifted full oscillators, spin Cauchy equality and identical-spin Slater/coherent attainment. Two independently exact scalar calculations (direct directed roots and alternate polynomial sign + integer sqrt) give E_sep [−9.763297828555,−9.763297828554] total, material gain≥.476702171445 vs prior class floor−10.24, which already excluded separability. Earlier audited full E0 [−10.291999438226,−10.291988626865] gives **class gap [.528690798310,.528701609672] t**, width .000010811362. Physical E0 unchanged, full trace closure, no excitation gap, CDW/spin phase or first exclusion. [Author and exact independent proof](research/certified-Holstein-P4-spinful-exact-separable-scalar/RESULT.md); credited static Peierls antecedent.
+
 ## Exact scalar transfer: AP16 finite and three thermodynamic spinless Holstein class gaps strengthened (December 29)
 
 Actual AP16 spinless N8,t=ω=1,g=3/2, signed AP and full oscillators. Two independently verified exact scalar root methods (nested radicals vs literal T² quartic with 45 digit directed bisection); E_sep [−21.381233652688,−21.381233652687] t, strict increase ≥.174321902867 vs inherited uniform −194/9. Existing physical L−23.9799300976,U−22.303858429643 yields gap [.922624776955,2.598696444913] t width 1.676071667958. Prior bulk bound already established finite strict nonseparability; no new physical E0 or first exclusion. [Exact proof and independent audit](research/certified-Holstein-AP16-exact-separable-scalar/RESULT.md).
