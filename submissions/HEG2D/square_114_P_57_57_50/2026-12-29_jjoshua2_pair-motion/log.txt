@@ -512,7 +512,7 @@ local energy, ours against the verifier on 8 samples: largest difference 5.15143
  "local_energy_note": "hand-written forward Laplacian; differs from the verifier by at most 5.15e-14 Ha on 8 samples"
 }
 
-=== run 3: verifier v1.14.3 sampler and gates, own Laplacian, the official warm-up of 2,280 moves, same seed as run 1: FAILS the thermalisation gate ===
+=== run 3: verifier v1.14.3 sampler and gates, own Laplacian, the verifier's own warm-up of 2,280 moves, same seed as run 1: FAILS the thermalisation gate ===
 compiled log psi against state.py on 64 random configurations: largest difference 2.091837814077735e-11 True
 [heg] HEG2D/square_114_P_57_57_50: all-electron Gaussian Metropolis, 128 chains, 114 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 50 h; seed 7491
 burn 46/46 t 96
