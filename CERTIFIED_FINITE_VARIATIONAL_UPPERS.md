@@ -2312,3 +2312,12 @@ Actual one spinless electron periodic30 t=1, ω=.5, literal g1.40712472795. Stro
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | Holstein/chain_30_P_f1_w0.5_g1.40712 | −4.238166707528 t | −4.238166707528 | Full-domain fixed rank4 cubic Krylov continuation |
+
+
+## Actual LiH ccECP exact BFD-geminal Hamiltonian transfer (December 28)
+
+Actual Molecule/HLi-R3.01392_q0_s0_none_ccecp, 1+1 active, Li two-core ccECP/H all electron, R3.013924196068817 bohr, both literal PySCF versions and full local cancellation/s-only nonlocal projector. No dedicated prior exact U; same 25 orbital/325 symmetric product donor BFD q evaluated unchanged under ccECP then fixed100-step refit and continued100 yield same outward U−.777531927619, baseline frozen before extension. Same literal BFD correlated geminal vs matched uncoupled rank326, both fixed100-step from first100 q, no retune, correlated more expensive. Independent 52975 ERIs, 32768 outward angular panels and5240 projector crosses, all five norm/numerator/ray enclosures nested, exact proposal replay. **Correlated ray [−.782200992480,−.782199269294] Ha, U−.782199269294**, true improvement≥.004667341674 Ha vs same-Hamiltonian baseline, ~43.79% closure of nominal ccECP Wang Table XI VMC−.78819 (no σ), 25% PASS. Matched uncoupled U−.777570321996, true matched advantage≥.004628947297, .001 gate PASS; remaining .005990730706 above nominal, .005 stretch NONWIN. No BFD energy comparison, literature record, ground spin/phase or new lower. [Independent FULL PASS](research/certified-LiH-ccECP-BFD-geminal-Hamiltonian-transfer/independent/INDEPENDENT.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Molecule/HLi-R3.01392_q0_s0_none_ccecp | −.782199269294 Ha | −.782199269294 | Exact fixed rank326 ccECP transferred correlated geminal |

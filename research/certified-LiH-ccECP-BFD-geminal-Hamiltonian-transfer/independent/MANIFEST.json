@@ -1,0 +1,23 @@
+{
+  "author": "eb3146c95acf187e7ca974b57d12619f426aa71f",
+  "files": {
+    "INDEPENDENT.md": "5c6050946b1f3a1616dce2ebee58f3ba8e206cc6",
+    "alternate.js": "57cfc54773fd4bbb4ea20a4ebb8ccde527f761f6",
+    "source.json": "10c6b060a004f35dff41005e806575e18751e3a9",
+    "proposal-replay.json": "2f38db81fba10f5791654491acb9641df9676c89",
+    "peer-rows-index.json": "39643e9b82abe75223943f51b7e86e74d0b3453e"
+  },
+  "rows": [
+    "bc5b30ba48b18a022b0ca4b0b8f619ece4d259ae",
+    "a146c13d6c934b00508b772e09b32778a3e39c96",
+    "3efc0739a663a60c17c622c097fcc334f5b3b19e",
+    "0e4ac435619df85e47d4b0bc8462319f5656788d",
+    "3a2638a71dbaceb31d79d9651070dd7bdc2a3a6a",
+    "36ea435a5aad0db6d9d985fdf0d7be6a1816fdc9"
+  ],
+  "baseline": "ee2f47bc5035e4a48cda6c2074c1a17d32b39495",
+  "authorRows": "8994dedfb94a168b5a2eb8f61412c3cb49d43423",
+  "prior": "94176ba6ad476ced364b434a9d96254f5483b6ed",
+  "source": "13e7c16cb8a06d8a55f9213dcb2ee522bed61300",
+  "table": "47de56dd165149bedb1a3bd5a1eef1a93139b889"
+}

@@ -1,0 +1,47 @@
+{
+  "source": {
+    "sha": "13e7c16cb8a06d8a55f9213dcb2ee522bed61300",
+    "match": true,
+    "params": {
+      "formula": "HLi",
+      "name": "LiH",
+      "charge": 0,
+      "N_up": 1,
+      "N_dn": 1,
+      "basis": "none",
+      "variant": "ccECP (Annaberdiyev et al.), from PySCF; on Li only, H all-electron",
+      "core_electrons": 2,
+      "geometry": [
+        {
+          "el": "Li",
+          "r": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "el": "H",
+          "r": [
+            0,
+            0,
+            3.013924196068817
+          ]
+        }
+      ],
+      "geometry_source": "CCCBDB Release 22 experimental geometry for LiH (Lithium Hydride) (cccbdb.nist.gov/expgeom2x.asp, formula LiH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Li (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.5949)"
+    },
+    "ledger": "841ca73bd587aa924653d568cd7212cb28f98b75",
+    "matches": []
+  },
+  "table": [
+    {
+      "ref": "v2.3.0",
+      "sha": "47de56dd165149bedb1a3bd5a1eef1a93139b889"
+    },
+    {
+      "ref": "v2.11.0",
+      "sha": "47de56dd165149bedb1a3bd5a1eef1a93139b889"
+    }
+  ]
+}

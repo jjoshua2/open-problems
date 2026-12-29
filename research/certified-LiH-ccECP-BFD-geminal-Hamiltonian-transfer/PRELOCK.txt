@@ -1,0 +1,9 @@
+{
+  "actual": "Molecule/HLi-R3.01392_q0_s0_none_ccecp",
+  "source": "13e7c16cb8a06d8a55f9213dcb2ee522bed61300",
+  "table": "47de56dd165149bedb1a3bd5a1eef1a93139b889",
+  "registry": "841ca73bd587aa924653d568cd7212cb28f98b75",
+  "nominal": "-.78819 no sigma",
+  "prior": "no checked dedicated U in current upper index; no BFD energy comparator",
+  "design": "literal frozen BFD 25 isotropic orbitals/325 exchange symmetric products; BFD q initial and same ccECP 100-step shift1.2 inverse proposal, freeze exact same-model refit baseline before adding. One literal covalent BFD geminal .08/.36/.125 and same uncoupled diagonal control, rank326, same100 steps from same exact baseline coefficients, old analytic basis matrices unchanged. Also same-model rank325 continuing100 steps from baseline as strong same optimization control; no parameter retune. Primary≥25% of nominal deficit relative to strongest rank325 fixed comparator (post100 continuation if stronger), matched≥.001 vs uncoupled; stretch U≤-.78319. No prior U gain claim, no sigma. Full ccECP local and s nonlocal corrections, exact fixed4096 uniform panels, no sweep."
+}

@@ -1,0 +1,7 @@
+{
+  "baselineMatch": true,
+  "finalMatch": true,
+  "baselineQ": true,
+  "qGem": true,
+  "qControl": true
+}
