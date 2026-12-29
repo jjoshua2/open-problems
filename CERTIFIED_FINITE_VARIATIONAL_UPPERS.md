@@ -2456,3 +2456,12 @@ Actual LiH Stuttgart valence continuum molecule and literal official core2 CPP-f
 | Instance | Physical total upper | Method |
 |---|---:|---|
 | LiH Stuttgart CPP-free | −0.781524870117 Ha | Exact transferred pair geminal, rank326 |
+
+
+## AP18 one-hole t–J full quadratic precision calibration (December 29 UTC)
+
+Actual `tJ/ladder-3x6_18_A_h1_J0.5`, total physical t units, full 437,580 Mz=.5 states and 7,636,200 signed links. Replayed exact archived 200-step q and all 50/100/200 moments. Strongest audited previous U−10.403802036570, printed ED−10.40757 (no uncertainty supplied). Equal four fresh H8 actions, shared A,H8A; ordinary rank3 [A,H8A,H8²A] minimum (−10.407485015887,−10.407485015886], strict gain ≥.003682979315 and 97.74456% closure of nominal deficit; residual to printed ED 84.984114 µt. Prelocked primary and .0001 t nominal proximity PASS. Matched Jacobi direction minimum (−10.407472588326,−10.407472588325] also passes both, raw advantage ≥12.427560 µt <50 µt material matched gate **NONWIN**. Independent complete literal signed full-mask CAR, reverse-edge checks, exact recurrence, and permutation determinant reproduce author rows byte-for-byte. No physical lower, exact ground energy, spin/phase or record claim; printed ED remains stronger. [Independent FULL PASS](research/certified-tJ-AP18-h1-J05-full-quadratic-Jacobi-heldout/independent/README.md).
+
+| Instance | Physical total upper | Method |
+|---|---:|---|
+| t–J AP3×6, one hole J=.5 | −10.407485015886 t | Exact ordinary rank3 full Hamiltonian residual |

@@ -1644,3 +1644,8 @@ Actual held-out Stuttgart CPP-free LiH has a negative p Gaussian correction, unl
 ## Exact radial selection from positivity on ordered continuum domain (December 29 UTC)
 
 Actual helium first ³S triplet: L0 antisymmetry forces Dirichlet equal-radius trace; connected ordered domain positivity and simple ground below the essential threshold identifies fixed sign radial triplet. Combined with exact positive ¹S ground, a bounded monotone radial spin-density difference nonconstant a.e. has strict first-line amplitude, although uniform spin and radial charge are dark. This is a qualitative continuum proof, not a numerical intensity result. Fixed Gaussian .05 quantitative target NONWIN because conservative fidelity raw lower negative, independently verified; don't transfer low-quality trial overlaps as strict magnitude bounds. [Independent FULL PASS](research/certified-He-first-triplet-radial-spin-selection/independent/README.md).
+
+
+## Equal-action raw quadratic nearly closes printed ED deficit (December 29 UTC)
+
+Actual AP18 one-hole t–J J=.5 held-out calibration: exact archived q, full signed CAR, four equal fresh actions and shared rank2, ordinary quadratic closes 97.74456% of nominal deficit and is within 84.984114 µt of printed ED; Jacobi comparator also material and proximity PASS. Raw advantage 12.427560 µt is below prelocked 50 µt threshold, **matched NONWIN**. Precision evidence for full-H span, not proof of a universal superiority over preconditioning. Explicitly preserve recurrence state and full component matrices so inexpensive subsequent refits can be verified without losing provenance. [Independent FULL PASS](research/certified-tJ-AP18-h1-J05-full-quadratic-Jacobi-heldout/independent/README.md).

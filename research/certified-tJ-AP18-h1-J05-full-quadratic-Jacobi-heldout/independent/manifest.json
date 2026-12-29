@@ -1,0 +1,11 @@
+{
+  "path": "research/certified-tJ-AP18-h1-J05-full-quadratic-Jacobi-heldout/independent/",
+  "author": "0bc7cc9919d2bd1aec1429ebdca62c5ade2141c2",
+  "files": {
+    "README.md": "d26fe62b7562e1719c93548efbdf12b43ba6caa4",
+    "alternate.js": "a07292adb3d1143325080f013aaf60a757110f5b",
+    "peer-rows.json": "37f0e60c7d88b9d9c6b1391d700adc1e7526ef2f",
+    "source.json": "57dcebb997065de0150073614eea0a118af5a23c"
+  },
+  "status": "FULL PASS primary and stretch; matched material NONWIN; finite span only"
+}

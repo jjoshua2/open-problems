@@ -1,0 +1,13 @@
+{
+  "actual": "tJ/ladder-3x6_18_A_h1_J0.5",
+  "source": "3ba5db7c2c9522f2d20d05a3d3863027cc6de098",
+  "ledger": "4752a05fa1b9615339c08bf27219a1cc3669171c",
+  "priorPeer": "67b3a24e3abf66afdf5a00e3016f8ef770df6286",
+  "priorSeed": "55e8a8c3611364aa7e1c7ee1955bdbd787819a29",
+  "priorReplay": "ed785240c01eae668311612b902ca2819323327c",
+  "priorOutput": "f8b7989279bd2e11ba8ecd7bef5aac28ab994881",
+  "nominal": "−10.40757 no sigma; published decimal (source also numeric recompute−10.4075745288)",
+  "prior": "−4119390065109067/395950446829820 (U outward−10.403802036570)",
+  "method": "Recover exactly old 200-step ray A from h0 Marshall orbit q and literal signed recurrence; no further optimization. H8=8H. Shared B=H8 A, primary rank3 C=H8 B vs equal-rank Jacobi control D_i=nearest integer 1e6*((B_i+83 A_i)/(diag H8_i+83))/max absolute ratio, exact rational independent denominator and deterministic rounding ties away. Raw [A,B,C] and control [A,B,D] use same shared H8A,H8B then one full action per arm H8C/H8D; same rank and full domain, no projected powers. Exact signed CAR all437580 masks, all 7636200 offdiags. All integer Gram/H forms, finite minimum bracket directed 1e-12 via exact Sylvester/inertia, no rank sweep or numerical opt premise.",
+  "gates": "Primary raw true improvement>=.000376796343 (10% nominal deficit); matched raw advantage over Jacobi>=.00005 (strict direction predeclared); stretch upper≤−10.40747 (within .0001 printed ED, not rigorous lower). Equal rank/action not measured speed. Preserve any nonwins; no actual spin/phase/binding/record."
+}

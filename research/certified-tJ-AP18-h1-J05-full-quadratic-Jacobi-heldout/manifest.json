@@ -1,0 +1,12 @@
+{
+  "actual": "tJ/ladder-3x6_18_A_h1_J0.5",
+  "files": {
+    "prelock.json": "e9837d677a02c23e2535090216ab186923f95a40",
+    "rows.json": "37f0e60c7d88b9d9c6b1391d700adc1e7526ef2f",
+    "h0-compressed.json": "55e8a8c3611364aa7e1c7ee1955bdbd787819a29",
+    "h1-output.json": "f8b7989279bd2e11ba8ecd7bef5aac28ab994881",
+    "README.md": "a8538e17e06091bcb65491317b9a0090ea8c0682",
+    "verify.js": "e958c8f4a4743778265dee8dba99b48c33b47c0e",
+    "source-receipt.json": "fee764192322635c7e927f4bf1078f2f66d05337"
+  }
+}
