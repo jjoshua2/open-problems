@@ -2,7 +2,7 @@ pr,team,instance_id,energy,sigma,checks,full_energy,full_sigma,log,note
 15,jjoshua2,HEG2D/square_26_P_13_13_50,-0.019824779336670692,2.6662254706417436e-07,fast x2,,,log/2026-12-24-X-pair-motion-26b50-Claude.md,
 17,jjoshua2,HEG2D/square_37_P_37_0_40,-0.02445297,2.9e-07,fast x2,,,log/2026-12-23-Q-04-37p40-Claude.md,
 19,jjoshua2,HEG2D/square_58_P_29_29_50,-0.019776314004546297,3.370403373697517e-07,fast x2,,,log/2026-12-24-X-refit-58b50-CLAUDE.md,
-20,jjoshua2,HEG2D/square_42_P_21_21_50,-0.019785299432134244,1.8789032183680188e-06,full x2,,,log/2026-12-23-Q-04-42b50-Claude.md,
+20,jjoshua2,HEG2D/square_42_P_21_21_50,-0.019785299432134244,1.8789032183680188e-06,short failed,,,log/2026-12-23-Q-04-42b50-Claude.md,"The quoted 4,096-sample run failed. The later two-seed estimate on the same state is quoted by #539. Count it once."
 21,jjoshua2,HEG2D/square_74_P_37_37_50,-0.01975649674662076,3.7509637913361893e-07,fast x2,,,log/2026-12-23-Q-04-full-checks-Claude.md,
 22,jjoshua2,HEG2D/square_37_P_37_0_75,-0.01348035717822998,3.05006684207261e-07,short run,,,log/2026-12-24-X-refit-37p75-muse-MUSE.md,
 37,Alex,Hubbard/square_36_P_24_4,0.14858133,0.0000207,,,,,
@@ -12,13 +12,13 @@ pr,team,instance_id,energy,sigma,checks,full_energy,full_sigma,log,note
 41,jjoshua2,HEG2D/square_26_P_13_13_20,-0.04634098,1.4e-06,fast x2,,,log/2026-12-23-Q-04-full-checks-Claude.md,
 42,jjoshua2,HEG2D/square_26_P_13_13_30,-0.03196216484510905,7.335945382716559e-07,fast x2,,,log/2026-12-23-Q-04-full-checks-Claude.md,
 43,jjoshua2,HEG2D/square_42_P_21_21_30,-0.03192233540277257,7.23913450559255e-07,fast x2,,,log/2026-12-23-Q-04-full-checks-Claude.md,
-44,jjoshua2,HEG3D/sc_14_P_7_7_80,-0.00950232654897309,3.5296529379265416e-07,full x2,,,log/2026-12-23-Q-01-Hubbard.md,
+44,jjoshua2,HEG3D/sc_14_P_7_7_80,-0.00950232654897309,3.5296529379265416e-07,first twice,,,log/2026-12-24-X-submit-3d14-moved-nodes-Claude.md,
 45,jjoshua2,HEG2D/square_26_P_13_13_10,-0.08550550356850818,3.3907584458905765e-06,fast x2,,,log/2026-12-24-X-refit-26b10-MUSE.md,
 46,jjoshua2,HEG2D/square_21_P_21_0_20,-0.04649113568356448,7.181696549123337e-07,fast x2,,,log/2026-12-24-X-iterated-backflow-polarized-Claude.md,
 47,jjoshua2,HEG2D/square_37_P_37_0_20,-0.04635088,0.00000027,"full x2, own code",,,log/2026-12-25-X-rounds-liquid-37-CLAUDE.md,"seeds: the first two full runs differ by 3.7 standard errors, the limit is 2.5. The value is the mean of six seeds"
 48,jjoshua2,HEG2D/square_42_P_21_21_20,-0.04633187505681858,1.0881386146585307e-06,fast x2,,,log/2026-12-24-X-refit-42b20-MUSE.md,
-49,jjoshua2,HEG3D/sc_14_P_7_7_70,-0.010748650477615586,4.137758089224715e-07,full x2,,,log/2026-12-24-X-submit-3d14-moved-nodes-Claude.md,
-51,jjoshua2,HEG3D/sc_14_P_7_7_40,-0.017830631861896915,9.752483108388819e-07,full x2,,,log/2026-12-23-Q-04-3d14-rs40-Claude.md,run the verifier's second sampler before a public claim
+49,jjoshua2,HEG3D/sc_14_P_7_7_70,-0.010748650477615586,4.137758089224715e-07,first twice,,,log/2026-12-24-X-submit-3d14-moved-nodes-Claude.md,
+51,jjoshua2,HEG3D/sc_14_P_7_7_40,-0.017830631861896915,9.752483108388819e-07,first twice,,,log/2026-12-23-Q-04-3d14-rs40-Claude.md,[The separate two-sampler pair](data/Q-04-3d14-rs40/entry-second.json) gives −17830.31 ± 1.03 µHa/e. It reuses one seed from the quoted combination.
 53,jjoshua2,HEG2D/square_37_P_37_0_10,-0.08492732,0.00000068,"full x2, own code",,,log/2026-12-24-X-refit-37p10-muse-MUSE.md,
 54,jjoshua2,HEG2D/square_57_P_57_0_10,-0.08459854,0.00000206,own sampling,,,log/2026-12-23-X-refit-57p10-CLAUDE.md,
 55,jjoshua2,HEG2D/square_74_P_37_37_10,-0.08556670,0.00000097,"full x2, own code",,,log/2026-12-24-X-iterated-backflow-74b10-CLAUDE.md,
@@ -33,11 +33,11 @@ pr,team,instance_id,energy,sigma,checks,full_energy,full_sigma,log,note
 79,jjoshua2,HEG2D/square_74_P_37_37_5,-0.14886320507687165,5.2119557620447376e-05,fast x2,-0.14889649,9.89e-06,,
 82,jjoshua2,Impurity/TB-DMFT_9,-112.90428524413696,,exact,,,log/2026-12-29-X-impurity-soc-oracle-Codex.md,total to beat -112.90428524371; ours is lower by less than 2e-9. Two research seeds passed on the same sampler.
 84,jjoshua2,Impurity/TB-DMFT-SOC_9,-112.87177033766945,,exact,,,log/2026-12-29-X-impurity-soc-oracle-Codex.md,total to beat -112.87177033737; ours is lower by less than 2e-9. Two research seeds passed on the same sampler.
-89,jjoshua2,Hchain/chain_22_O_R1.4_sto6g,-0.514456978693,0.000000009974,full x2,,,log/2026-12-24-O-43-CLAUDE.md,the two full-budget runs used the NetKet warm-up fix
-89,jjoshua2,Hchain/chain_22_O_R1.8_sto6g,-0.541207146196,0.000000005325,full x2,,,log/2026-12-24-O-43-CLAUDE.md,the two full-budget runs used the NetKet warm-up fix
-89,jjoshua2,Hchain/chain_22_O_R1_sto6g,-0.357508016871,0.000000028746,full x2,,,log/2026-12-24-O-43-CLAUDE.md,the two full-budget runs used the NetKet warm-up fix
-89,jjoshua2,Hchain/chain_22_O_R2.8_sto6g,-0.505325074387,0.000000001445,full x2,,,log/2026-12-24-O-43-CLAUDE.md,the two full-budget runs used the NetKet warm-up fix
-90,jjoshua2,HEG3D/fcc_54_P_27_27_2,0.040913367271855745,0.0002121326324655549,full x2,,,log/2026-12-24-X-ring-shares-dense-3d-CLAUDE.md,
+89,jjoshua2,Hchain/chain_22_O_R1.4_sto6g,-0.514456978693,0.000000009974,patched two seeds,,,log/2026-12-24-O-43-CLAUDE.md,Additional runs on a C++ copy include the second sampler.
+89,jjoshua2,Hchain/chain_22_O_R1.8_sto6g,-0.541207146196,0.000000005325,patched two seeds,,,log/2026-12-24-O-43-CLAUDE.md,Additional runs on a C++ copy include the second sampler.
+89,jjoshua2,Hchain/chain_22_O_R1_sto6g,-0.357508016871,0.000000028746,patched two seeds,,,log/2026-12-24-O-43-CLAUDE.md,Additional runs on a C++ copy include the second sampler.
+89,jjoshua2,Hchain/chain_22_O_R2.8_sto6g,-0.505325074387,0.000000001445,patched two seeds,,,log/2026-12-24-O-43-CLAUDE.md,Additional runs on a C++ copy include the second sampler.
+90,jjoshua2,HEG3D/fcc_54_P_27_27_2,0.040913367271855745,0.0002121326324655549,two seeds unknown,,,[HF submission](https://github.com/jjoshua2/open-problems/blob/dd1543b109f51644db6d3d117ca4c85d2e228302/submissions/HEG3D/fcc_54_P_27_27_2/2026-12-19_jjoshua2_planewave-hf/README.md),
 92,jjoshua2,HEG2D/square_74_P_37_37_5,-0.15011164,0.00000252,"full x2, own code",,,log/2026-12-24-X-iterated-backflow-74b5-CLAUDE.md,
 93,jjoshua2,HEG2D/square_42_P_21_21_10,-0.08576363,0.00000110,"full x2, own code",,,log/2026-12-24-X-refit-42b10-limit-CLAUDE.md,
 94,jjoshua2,HEG2D/square_114_P_57_57_20,-0.04624734,0.00000467,own sampling,,,log/2026-12-23-X-refit-114b20-MUSE.md,
@@ -123,7 +123,7 @@ pr,team,instance_id,energy,sigma,checks,full_energy,full_sigma,log,note
 194,scidis,Hchain/chain_10_O_R3.2_none,-0.5249958408546833,1.7089925639372048e-06,,,,,
 195,scidis,Hchain/chain_10_O_R3.6_none,-0.5155745505939002,1.877277539152424e-06,,,,,
 196,scidis,Hchain/chain_16_O_R1.51178_sto3g,-0.525455821914549,1.3271386060073281e-06,,,,,
-197,jjoshua2,Hubbard/rectangular-6x48_288_P_126_12,-0.634373,0.000019,full x2,,,log/2026-12-24-X-hubbard-response-u12-CLAUDE.md,
+197,jjoshua2,Hubbard/rectangular-6x48_288_P_126_12,-0.634373,0.000019,patched first twice,,,log/2026-12-24-X-hubbard-response-u12-CLAUDE.md,
 198,jjoshua2,Hubbard/rectangular-6x48_288_P_126_12_t12_0.05,-0.639967,0.000128,own sampling,,,log/2026-12-24-X-hubbard-response-u12-CLAUDE.md,
 199,jjoshua2,Hubbard/rectangular-6x48_288_P_126_12_t12_0.1,-0.646221,0.000119,own sampling,,,log/2026-12-24-X-hubbard-response-u12-CLAUDE.md,
 200,jjoshua2,Hubbard/rectangular-6x48_288_P_126_12_t12_0.15,-0.652986,0.000120,own sampling,,,log/2026-12-24-X-hubbard-response-u12-CLAUDE.md,
@@ -146,11 +146,11 @@ pr,team,instance_id,energy,sigma,checks,full_energy,full_sigma,log,note
 217,scidis,HEG2D/square_42_P_21_21_0.1,42.194401992518216,0.002179236151104155,,,,,
 218,scidis,HEG2D/square_42_P_21_21_0.5,0.5996607031818206,0.00028832544869053864,,,,,
 219,scidis,HEG3D/sc_66_P_33_33_2,0.0027390403691878455,5.554319740269448e-05,,,,,
-220,jjoshua2,Hubbard/rectangular-8x48_384_P_176_8,-0.681030,0.000015,full x2,,,log/2026-12-24-X-hubbard-response-8x48-CLAUDE.md,"two full runs of the GPU version. **A lower state exists, -0.681356(47)** in our own sampling, 0.00033(5) below, not entered ([log](log/2026-12-25-X-hubbard-response-8x48-carried-CLAUDE.md))"
-221,jjoshua2,Hubbard/rectangular-6x48_288_P_132_8,-0.682917,0.000017,full x2,,,log/2026-12-24-X-hubbard-response-6x48-dilute-CLAUDE.md,
-222,jjoshua2,Hubbard/rectangular-6x48_288_P_120_8,-0.829878,0.000018,full x2,,,log/2026-12-24-X-hubbard-response-6x48-dilute-CLAUDE.md,
+220,jjoshua2,Hubbard/rectangular-8x48_384_P_176_8,-0.681030,0.000015,patched first twice,,,log/2026-12-24-X-hubbard-response-8x48-CLAUDE.md,"**A lower state exists, -0.681356(47)** in our own sampling, 0.00033(5) below, not entered ([log](log/2026-12-25-X-hubbard-response-8x48-carried-CLAUDE.md))"
+221,jjoshua2,Hubbard/rectangular-6x48_288_P_132_8,-0.682917,0.000017,patched pair,,,log/2026-12-24-X-hubbard-response-6x48-dilute-CLAUDE.md,
+222,jjoshua2,Hubbard/rectangular-6x48_288_P_120_8,-0.829878,0.000018,patched pair,,,log/2026-12-24-X-hubbard-response-6x48-dilute-CLAUDE.md,
 224,jjoshua2,TFIsing/square_121_O_3.2,-3.3578531688272863,,exact,,,,
-225,jjoshua2,Hubbard/rectangular-6x16_96_P_42_8,-0.760047,0.000024,full x2,,,log/2026-12-25-X-hubbard-stripe-shift-sum-CLAUDE.md,eight stripe positions. Run separation 0.98 SE. Both used the warm-up fix and warned about heavy tails (Hill 2.9). Previous single stripe -0.759349(26)
+225,jjoshua2,Hubbard/rectangular-6x16_96_P_42_8,-0.760047,0.000024,patched pair,,,log/2026-12-25-X-hubbard-stripe-shift-sum-CLAUDE.md,eight stripe positions. Run separation 0.98 SE. Both used the warm-up fix and warned about heavy tails (Hill 2.9). Previous single stripe -0.759349(26)
 226,jjoshua2,J1J2/square_64_O_0.5,-0.4838372814,,exact,,,log/2026-12-23-Q-19-J1J2-8x8-Claude.md,
 227,jjoshua2,TFIsing/square_121_O_4,-4.120710521099494,,exact,,,,
 228,jjoshua2,J1J2/square_64_O_0.8,-0.5054614099,,exact,,,log/2026-12-23-Q-19-J1J2-8x8-Claude.md,
@@ -199,12 +199,12 @@ pr,team,instance_id,energy,sigma,checks,full_energy,full_sigma,log,note
 279,jjoshua2,TFIsing/square_441_O_2.5,-2.773464624,2.83e-07,own sampling,,,log/2026-12-24-Q-19-ising-21x21-Claude.md,
 280,jjoshua2,TFIsing/square_441_O_2.8,-3.007376501,5.89e-07,own sampling,,,log/2026-12-24-Q-19-ising-21x21-Claude.md,
 281,jjoshua2,TFIsing/square_441_O_2.9,-3.092937066,7.81e-07,own sampling,,,log/2026-12-24-Q-19-ising-21x21-Claude.md,
-282,jjoshua2,TFIsing/square_441_O_3,-3.182494151,4.41e-07,full x2,-3.1824931,7e-07,log/2026-12-24-Q-19-ising-21x21-Claude.md,the stated number is our own sampling; the bold one is from two full verifier runs
+282,jjoshua2,TFIsing/square_441_O_3,-3.182494151,4.41e-07,patched first twice,-3.1824931,7e-07,log/2026-12-24-Q-19-ising-21x21-Claude.md,The submitted value uses own sampling. The bold estimate is the separate patched check.
 283,jjoshua2,TFIsing/square_441_O_3.1,-3.274079021,2.55e-07,own sampling,,,log/2026-12-24-Q-19-ising-21x21-Claude.md,
 284,jjoshua2,TFIsing/square_441_O_3.2,-3.366728873,1.79e-07,own sampling,,,log/2026-12-24-Q-19-ising-21x21-Claude.md,
 285,jjoshua2,TFIsing/square_441_O_3.5,-3.648733241,1.24e-07,own sampling,,,log/2026-12-24-Q-19-ising-21x21-Claude.md,
-286,jjoshua2,TFIsing/square_256_P_3.05,-3.239612922,4.35e-07,full x2,,,log/2026-12-24-Q-19-ising-21x21-Claude.md,
-287,jjoshua2,Hubbard/rectangular-6x32_192_P_84_8,-0.758635,0.000020,full x2,,,log/2026-12-24-X-hubbard-response-6x32-CLAUDE.md,the runs used the warm-up fix
+286,jjoshua2,TFIsing/square_256_P_3.05,-3.239612922,4.35e-07,patched first twice,,,log/2026-12-24-Q-19-ising-21x21-Claude.md,
+287,jjoshua2,Hubbard/rectangular-6x32_192_P_84_8,-0.758635,0.000020,patched pair,,,log/2026-12-24-X-hubbard-response-6x32-CLAUDE.md,the runs used the warm-up fix
 288,jjoshua2,J1J2/square_100_O_0.6,-0.4679519003,,exact,,,log/2026-12-23-Q-19-J1J2-10x10-Claude.md,
 289,jjoshua2,J1J2/square_100_O_0.7,-0.4750915666,,exact,,,log/2026-12-23-Q-19-J1J2-10x10-Claude.md,
 290,jjoshua2,J1J2/square_100_O_0.8,-0.5179382415,,exact,,,log/2026-12-23-Q-19-J1J2-10x10-Claude.md,
@@ -284,29 +284,29 @@ pr,team,instance_id,energy,sigma,checks,full_energy,full_sigma,log,note
 374,jjoshua2,HEG3D/fcc_140_P_105_35_70,-0.01064759,0.00000012,"full x2, own code",,,log/2026-12-24-X-q15-checks-140-CLAUDE.md,
 375,jjoshua2,HEG3D/fcc_140_P_105_35_80,-0.00942224,0.00000011,"full x2, own code",,,log/2026-12-24-X-q15-checks-140-CLAUDE.md,
 376,jjoshua2,HEG3D/fcc_140_P_105_35_100,-0.00766795,0.00000009,"full x2, own code",,,log/2026-12-24-X-q15-checks-140-CLAUDE.md,
-377,jjoshua2,Hubbard/rectangular-6x40_240_P_105_12_t12_-0.5,-0.645703,0.000041,full x2,,,log/2026-12-24-X-hubbard-response-u12-CLAUDE.md,
+377,jjoshua2,Hubbard/rectangular-6x40_240_P_105_12_t12_-0.5,-0.645703,0.000041,patched first twice,,,log/2026-12-24-X-hubbard-response-u12-CLAUDE.md,
 378,jjoshua2,Hubbard/rectangular-6x40_240_P_105_12_t12_-0.45,-0.641912,0.000218,own sampling,,,log/2026-12-24-X-hubbard-response-u12-CLAUDE.md,
 379,jjoshua2,Hubbard/rectangular-6x40_240_P_105_12_t12_-0.4,-0.638865,0.000260,own sampling,,,log/2026-12-24-X-hubbard-response-u12-CLAUDE.md,
 380,jjoshua2,Hubbard/rectangular-6x40_240_P_105_12_t12_-0.35,-0.635717,0.000246,own sampling,,,log/2026-12-24-X-hubbard-response-u12-CLAUDE.md,
 381,jjoshua2,Hubbard/rectangular-6x40_240_P_105_12_t12_-0.3,-0.633551,0.000206,own sampling,,,log/2026-12-24-X-hubbard-response-u12-CLAUDE.md,
 382,jjoshua2,Hubbard/rectangular-6x40_240_P_105_12_t12_-0.2,-0.630562,0.000194,own sampling,,,log/2026-12-24-X-hubbard-response-u12-CLAUDE.md,
 383,jjoshua2,Hubbard/rectangular-6x40_240_P_105_12_t12_-0.1,-0.630167,0.000163,own sampling,,,log/2026-12-24-X-hubbard-response-u12-CLAUDE.md,
-384,jjoshua2,Hubbard/rectangular-6x48_288_P_126_12_t12_-0.5,-0.647068,0.000038,full x2,,,log/2026-12-24-X-hubbard-response-u12-CLAUDE.md,
+384,jjoshua2,Hubbard/rectangular-6x48_288_P_126_12_t12_-0.5,-0.647068,0.000038,patched first twice,,,log/2026-12-24-X-hubbard-response-u12-CLAUDE.md,
 385,jjoshua2,Hubbard/rectangular-6x48_288_P_126_12_t12_-0.45,-0.642604,0.000254,own sampling,,,log/2026-12-24-X-hubbard-response-u12-CLAUDE.md,
 386,jjoshua2,Hubbard/rectangular-6x48_288_P_126_12_t12_-0.4,-0.638100,0.000232,own sampling,,,log/2026-12-24-X-hubbard-response-u12-CLAUDE.md,
 387,jjoshua2,Hubbard/rectangular-6x48_288_P_126_12_t12_-0.35,-0.634579,0.000205,own sampling,,,log/2026-12-24-X-hubbard-response-u12-CLAUDE.md,
 388,jjoshua2,Hubbard/rectangular-6x48_288_P_126_12_t12_-0.3,-0.630879,0.000202,own sampling,,,log/2026-12-24-X-hubbard-response-u12-CLAUDE.md,
 389,jjoshua2,Hubbard/rectangular-6x48_288_P_126_12_t12_0.25,-0.673400,0.000109,own sampling,,,log/2026-12-24-X-hubbard-response-u12-CLAUDE.md,
-390,jjoshua2,Hchain/chain_16_O_R1.51178_sto3g,-0.525459209,2.83e-08,full x2,,,log/2026-12-24-X-hchain-mps-long-Claude.md,equal to the exact value in the basis. Another team entered this cell first
-391,jjoshua2,Hchain/chain_70_O_R1_sto6g,-0.343004710,1.62e-06,full x2,,,log/2026-12-24-X-hchain-mps-long-Claude.md,
-392,jjoshua2,Hchain/chain_70_O_R1.4_sto6g,-0.511317336,6.73e-07,full x2,,,log/2026-12-24-X-hchain-mps-long-Claude.md,
-393,jjoshua2,Hchain/chain_70_O_R1.8_sto6g,-0.540685277,5.59e-07,full x2,,,log/2026-12-24-X-hchain-mps-long-Claude.md,
-394,jjoshua2,Hchain/chain_70_O_R2.8_sto6g,-0.505537020,1.78e-07,full x2,,,log/2026-12-24-X-hchain-mps-long-Claude.md,
-395,jjoshua2,Hchain/chain_102_O_R1_sto6g,-0.340906010,2.02e-06,full x2,,,log/2026-12-24-X-hchain-mps-long-Claude.md,
-396,jjoshua2,Hchain/chain_102_O_R1.4_sto6g,-0.510884027,8.34e-07,full x2,,,log/2026-12-24-X-hchain-mps-long-Claude.md,
-397,jjoshua2,Hchain/chain_102_O_R1.8_sto6g,-0.540618359,7.29e-07,full x2,,,log/2026-12-24-X-hchain-mps-long-Claude.md,
-398,jjoshua2,Hchain/chain_102_O_R2.8_sto6g,-0.505570445,2.21e-07,full x2,,,log/2026-12-24-X-hchain-mps-long-Claude.md,
-399,jjoshua2,Hubbard/rectangular-6x48_288_P_126_8,-0.758245,0.000018,full x2,,,log/2026-12-24-X-hubbard-response-6x48-CLAUDE.md,the runs used the warm-up fix
+390,jjoshua2,Hchain/chain_16_O_R1.51178_sto3g,-0.525459209,2.83e-08,patched two seeds,,,log/2026-12-24-X-hchain-mps-long-Claude.md,equal to the exact value in the basis. Another team entered this cell first
+391,jjoshua2,Hchain/chain_70_O_R1_sto6g,-0.343004710,1.62e-06,patched two seeds,,,log/2026-12-24-X-hchain-mps-long-Claude.md,
+392,jjoshua2,Hchain/chain_70_O_R1.4_sto6g,-0.511317336,6.73e-07,patched two seeds,,,log/2026-12-24-X-hchain-mps-long-Claude.md, A separate second-sampler cross-check qualified.
+393,jjoshua2,Hchain/chain_70_O_R1.8_sto6g,-0.540685277,5.59e-07,patched two seeds,,,log/2026-12-24-X-hchain-mps-long-Claude.md,
+394,jjoshua2,Hchain/chain_70_O_R2.8_sto6g,-0.505537020,1.78e-07,patched two seeds,,,log/2026-12-24-X-hchain-mps-long-Claude.md,
+395,jjoshua2,Hchain/chain_102_O_R1_sto6g,-0.340906010,2.02e-06,patched two seeds,,,log/2026-12-24-X-hchain-mps-long-Claude.md, A separate second-sampler cross-check qualified.
+396,jjoshua2,Hchain/chain_102_O_R1.4_sto6g,-0.510884027,8.34e-07,patched two seeds,,,log/2026-12-24-X-hchain-mps-long-Claude.md,
+397,jjoshua2,Hchain/chain_102_O_R1.8_sto6g,-0.540618359,7.29e-07,patched two seeds,,,log/2026-12-24-X-hchain-mps-long-Claude.md,
+398,jjoshua2,Hchain/chain_102_O_R2.8_sto6g,-0.505570445,2.21e-07,patched two seeds,,,log/2026-12-24-X-hchain-mps-long-Claude.md,
+399,jjoshua2,Hubbard/rectangular-6x48_288_P_126_8,-0.758245,0.000018,patched pair,,,log/2026-12-24-X-hubbard-response-6x48-CLAUDE.md,the runs used the warm-up fix
 408,jjoshua2,HEG2D/square_57_P_57_0_20,-0.04626832,0.00000036,"full x2, own code",,,log/2026-12-24-X-polarized-large-2d-CLAUDE.md,
 409,jjoshua2,HEG2D/square_57_P_57_0_30,-0.03194686,0.00000012,"full x2, own code",,,log/2026-12-24-X-polarized-large-2d-CLAUDE.md,
 410,jjoshua2,HEG2D/square_57_P_57_0_10,-0.08463611,0.00000063,"full x2, own code",,,log/2026-12-24-X-polarized-large-2d-CLAUDE.md,
@@ -428,13 +428,13 @@ pr,team,instance_id,energy,sigma,checks,full_energy,full_sigma,log,note
 533,jjoshua2,HEG3D/sc_54_P_27_27_2,-0.0140932201744,4.86507669097e-05,short run,,,log/2026-12-24-X-sc54-dense-records-Hubbard.md,
 534,jjoshua2,HEG3D/sc_27_P_27_0_1,1.05172490008,3.2508233887e-05,short run,,,log/2026-12-24-X-sc27-polarized-pair-motion-Hubbard.md,
 535,jjoshua2,HEG2D/square_69_P_69_0_40,-0.024432326586042444,2.1851427629711633e-07,fast x2,,,log/2026-12-26-X-refit-69p40-verifier-muse.md,
-536,jjoshua2,Hchain/chain_4_O_R10_none,-0.5000021201320602,7.302951087038188e-07,full x2,,,log/2026-12-26-X-refit-hchain4-r10-verifier2-muse.md,
+536,jjoshua2,Hchain/chain_4_O_R10_none,-0.5000021201320602,7.302951087038188e-07,upstream pair,,,log/2026-12-26-X-refit-hchain4-r10-verifier2-muse.md,
 537,jjoshua2,HEG2D/square_113_P_113_0_20,-0.04622454362907976,3.2407313788974116e-07,fast x2,,,log/2026-12-26-X-refit-113p20-verifier-muse.md,
-538,jjoshua2,HEG2D/square_114_P_57_57_30,-0.03189484445672353,4.0512546857070147e-07,fast x2,,,log/2026-12-26-X-refit-114b30-verifier-muse.md,"**a lower state exists, -31959.83 ± 0.17** in one full run with our own fast code, not entered ([log](log/2026-12-25-X-pair-motion-114-Claude.md))"
-539,jjoshua2,HEG2D/square_42_P_21_21_50,-0.019786628506784892,3.702249511027602e-07,full x2,,,log/2026-12-26-X-refit-42b50-verifier-muse.md,
+538,jjoshua2,HEG2D/square_114_P_57_57_30,-0.03189484445672353,4.0512546857070147e-07,fast x2,,,log/2026-12-26-X-refit-114b30-verifier-muse.md,"**A separate state scored −31959.84 ± 0.12** in two accelerated runs with mixing warnings ([log](log/2026-12-25-X-pair-motion-114b30-CLAUDE.md))"
+539,jjoshua2,HEG2D/square_42_P_21_21_50,-0.019786628506784892,3.702249511027602e-07,first twice,,,log/2026-12-26-X-refit-42b50-verifier-muse.md,[The Q-04 combination](data/Q-04-42b50/entry.json) also checked the state of #20. Count it once.
 540,jjoshua2,Hchain/chain_10_O_R15_none,-0.4999983578,9.175e-07,short run,,,log/2026-12-26-X-refit-hchain10-r15-verifier-muse.md,
-541,jjoshua2,Hchain/chain_8_O_R15_none,-0.5000003173,2.293e-07,full x2,,,log/2026-12-26-X-hchain8-r15-pair22-muse.md,
-542,jjoshua2,Hchain/chain_8_O_R10_none,-0.5000005618,8.568e-07,full x2,,,log/2026-12-26-X-hchain8-r10-pair22-muse.md,
+541,jjoshua2,Hchain/chain_8_O_R15_none,-0.5000003173,2.293e-07,upstream pair,,,log/2026-12-26-X-hchain8-r15-pair22-muse.md,
+542,jjoshua2,Hchain/chain_8_O_R10_none,-0.5000005618,8.568e-07,upstream pair,,,log/2026-12-26-X-hchain8-r10-pair22-muse.md,
 543,jjoshua2,HEG3D/fcc_169_P_169_0_50,-0.01443504,0.00000037,"full x2, own code",,,log/2026-12-25-X-q15-checks-169-CLAUDE.md,
 544,jjoshua2,HEG3D/fcc_274_P_137_137_30,-0.02262237,0.00000022,"full x2, own code",,,log/2026-12-24-X-q15-checks-232-274-CLAUDE.md,
 545,jjoshua2,HEG3D/fcc_178_P_89_89_30,-0.02264911,0.00000061,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
@@ -480,10 +480,10 @@ pr,team,instance_id,energy,sigma,checks,full_energy,full_sigma,log,note
 585,jjoshua2,HEG3D/fcc_130_P_65_65_70,-0.01067545,0.00000016,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
 586,jjoshua2,HEG3D/fcc_130_P_65_65_80,-0.00944484,0.00000015,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
 587,jjoshua2,J1J2/square_100_O_0.2,-0.5653784881,,exact,,,log/2026-12-25-X-j1j2-squares-bond-sizes-Claude.md,
-589,jjoshua2,Hchain/chain_10_O_R10_none,-0.4999998904,8.557e-07,full x2,,,log/2026-12-26-X-hchain10-r10-pair24-approved-muse.md,
-590,jjoshua2,Hchain/chain_6_O_R10_none,-0.4999997639,8.868588e-07,full x2,,,log/2026-12-26-X-pair24-52-174-175-176-muse.md,
-591,jjoshua2,Hchain/chain_6_O_R15_none,-0.4999999462,2.360064e-07,full x2,,,log/2026-12-26-X-pair24-52-174-175-176-muse.md,
-592,jjoshua2,Hchain/chain_4_O_R15_none,-0.4999998331,2.455973e-07,full x2,,,log/2026-12-26-X-pair24-52-174-175-176-muse.md,
+589,jjoshua2,Hchain/chain_10_O_R10_none,-0.4999998904,8.557e-07,upstream pair,,,log/2026-12-26-X-hchain10-r10-pair24-approved-muse.md,
+590,jjoshua2,Hchain/chain_6_O_R10_none,-0.4999997639,8.868588e-07,upstream pair,,,log/2026-12-26-X-pair24-52-174-175-176-muse.md,
+591,jjoshua2,Hchain/chain_6_O_R15_none,-0.4999999462,2.360064e-07,upstream pair,,,log/2026-12-26-X-pair24-52-174-175-176-muse.md,
+592,jjoshua2,Hchain/chain_4_O_R15_none,-0.4999998331,2.455973e-07,upstream pair,,,log/2026-12-26-X-pair24-52-174-175-176-muse.md,
 593,jjoshua2,HEG3D/sc_14_P_7_7_30,-0.02297792151170248,2.959670837519727e-06,short run,,,log/2026-12-27-X-heg14-star-pair-Codex.md,One reduced upstream alternate run qualified with a log-amplitude R-hat warning. The 8192-draw first screen failed R-hat. Paired research gain over #52 is 3.81 ± .21 µHa/e.
 594,jjoshua2,HEG2D/square_21_P_21_0_10,-0.08541670691724462,3.699753434028085e-06,short run,,,log/2026-12-27-X-pair24-249-approved-muse.md,
 595,jjoshua2,HEG3D/sc_14_P_7_7_0.1,106.90030090396,0.00096434241991,full x1,,,log/2026-12-27-X-sc14-dense-records-muse.md,

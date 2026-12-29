@@ -86,6 +86,10 @@ def scan(root=ROOT):
     errors = []
     for ref in refs.values():
         ref.update(matches_full_columns=False, matches_map_input=False)
+    # A legacy "full x2" covers many incompatible protocols. Match exact
+    # quoted values only. Later independent checks should be recorded separately.
+    receipt = root / "audit/budget/entries.csv"
+    reviewed = {(r["pr"], r["instance_id"]): r for r in read(receipt)} if receipt.exists() else {}
     for table, col_e, col_s, label in (
         ("entries.csv", "full_energy", "full_sigma", "matches_full_columns"),
         ("our-results.csv", "energy", "sigma", "matches_map_input"),
@@ -94,7 +98,15 @@ def scan(root=ROOT):
             if row.get("team", "jjoshua2") != "jjoshua2":
                 continue
             k = row["pr"], row["instance_id"]
-            unmodified = row.get("checks") in ("full x1", "full x2") or row.get("evidence") == "passed"
+            unmodified = row.get("checks") in ("full x1", "full x2", "upstream pair") or row.get("evidence") == "passed"
+            prior = reviewed.get(k)
+            quote = (row[col_e], row[col_s])
+            if not any(quote):
+                quote = (row["energy"], row["sigma"])
+            if (prior and prior["checks"] != "upstream pair" and unmodified and all(quote)
+                    and tuple(map(float, quote)) == (float(prior["energy"]), float(prior["sigma"]))):
+                errors.append(f"{table} #{k[0]} {k[1]} repeats the {prior['checks']} estimate "
+                              "as unmodified. Check audit/budget/entries.csv and any fresh cards.")
             for ref in matching_cards(row, refs.values(), col_e, col_s):
                 if ref["pr"] == k[0] and row[col_e] and row[col_s]:
                     ref[label] = True
@@ -118,7 +130,8 @@ def main():
             w.writerows(rows)
     for error in errors:
         print(error, file=sys.stderr)
-    print(f"Checked {len(rows)} accelerated combinations. Found {len(errors)} conflicting labels.")
+    print(f"Checked {len(rows)} accelerated combinations and any reviewed entry matches. "
+          f"Found {len(errors)} conflicting labels.")
     return int(bool(errors))
 
 

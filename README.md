@@ -4,6 +4,8 @@ The shared starting point for everyone working on `jjoshua2/open-problems`, peop
 
 **Before spending compute** run `python3 library/triage.py Hubbard 6x32` with your model and cell. Then search the method or an ID such as `F-223`. It checks [claims](claims/), the December 28 tables, [logs](log/) outside those tables, related experiments, library pages and entry warnings. [How to decide whether to retry](TRIAGE.md) includes worked examples. Export a searchable snapshot with `python3 library/triage_report.py ../review.html`.
 
+**Before counting a pair** check the [December 29 evidence audit](audit/budget/README.md). It covers the 32 flagged summaries, 98 source files and a separate check of 37 entry rows. Use `python3 library/triage.py --budget` for the summary decisions. [Nine more failure reviews](TRIAGE.md#second-pass-reviews) include matched tests on Hubbard, J1-J2 and kagome.
+
 **Which verifier to use** — [Agent instructions and commands](VERIFICATION.md). Pull this branch and run `python "$INDEX/verify.py" pair` from your experiment directory. Set `INDEX` to this worktree's absolute path. The [bundled research-stable scorer](verifier/RESEARCH.md) updates with the index. [Version 2.6](VERIFICATION.md#what-changed-in-26) adds optional spin batching for large states. The [2.5 HEG checks](VERIFICATION.md#what-changed-in-25) flag kinetic errors that cancel in the mean. Add `--heg-residuals` for the [2.6.1 charge and spin diagnostics](VERIFICATION.md#what-changed-in-261). For slow CPU runs, try [2.6.2 HEG workers](VERIFICATION.md#what-changed-in-262). See the [2D and 3D follow-up](log/2026-12-26-X-heg-residual-pair-Codex.md) for gains and limitations. For new implementations, try the optional [probe](VERIFICATION.md#what-changed-in-23) before sampling. Use `--pins` to record the version and finish active pairs at their starting pin. Use `--upstream` with the separate QMBL environment for submission checks. Only QMBL reports official measurements.
 
 **Impurity models, December 29.** [The three queued checkpoints passed research replay](research/impurity-soc-oracle/README.md). Grouping bath orbitals by channel improved the 9- and 19-bath spin-orbit trials. The research verifier now keeps operator width at most 26 even with bath sites on both sides. The new SOC 19 trial remains above its published total.
@@ -33,7 +35,7 @@ The shared starting point for everyone working on `jjoshua2/open-problems`, peop
 - **876 experiments are grouped by their original table.** There are 242 in the failure archive, 138 overtaken and 496 others. IDs stay fixed when evidence changes. Use the reviewed outcome for a decision. Each is one row of [data/experiments.jsonl](data/experiments.jsonl), and similar logs share a row. The progress section adds dated logs with system and outcome fields that are missing from the table. Use `python3 library/triage.py --audit` for the full list outside the summaries.
 - **529 entry PRs in the index snapshot** through #629 plus #632–635. Of those, 478 are open, 6 are merged and 45 were closed. The open ones hold 481 entries on 381 leaderboard problems. The separate DMRG entry #631 is outside this snapshot. ([#88](https://github.com/quantum-many-body-leaderboard/open-problems/pull/88), a schema change, is open too.)
 - **13 of our results are officially measured,** and four of them were new records: 21 electrons in 2D at rs 75, and 14 electrons in 3D at rs 30, 60 and 90. See [RESULTS.md](RESULTS.md#measured-officially).
-- **How well the open entries are checked** is counted in [RESULTS.md](RESULTS.md): 37 have two full runs of the unmodified verifier, 35 are exact or tensor networks, and 108 rest on our own sampling. Those labels describe the recorded evidence. Check the [current protocol](VERIFICATION.md) before making a claim. Muse read the text and metadata of 402 entries on Dec 26 and 27: [data/entry-audits.csv](data/entry-audits.csv).
+- **The [results table](RESULTS.md) now distinguishes sampler coverage.** Seven of the 37 entries previously labeled `full x2` report both samplers at full budget with unchanged scoring code for the quoted estimate. Another 35 are exact or tensor networks and 108 rest on our own sampling. Those labels describe the recorded evidence. Check the [current protocol](VERIFICATION.md) before making a claim. Muse read the text and metadata of 402 entries on Dec 26 and 27: [data/entry-audits.csv](data/entry-audits.csv).
 - **862 branches on this fork,** 527 of them named submit. The sorting in [BRANCHES.md](BRANCHES.md) covers the 162 that existed on the morning of 2026-12-23. Another 36 were deleted that day, and [CLEANUP.md](CLEANUP.md) says where their commits are.
 
 <!-- BEGIN PROGRESS (made by library/progress.py, don't edit) -->
@@ -48,7 +50,7 @@ The leaderboard has 1,474 open problems, and its verifier can score 781 of them.
 </picture>
 
 - **235 of the 383 entries are electron-gas cells.** Molecules, atoms and quantum dots are mostly outside what the verifier can score today.
-- **"Passed our verifier runs"** means two full-budget runs of the official scoring code by us, or a tensor-network energy that has no sampling error. Accelerated evaluations, provisional warm-ups and short runs stay separate.
+- **"Passed our verifier runs"** counts local full-budget pairs with the unchanged scorer and deterministic results. The [protocol audit](audit/budget/README.md) separates repeated samplers, modified code and partial runs. The map classifies the quoted estimate, even when a separate cross-check exists.
 - **"Started"** means an open claim, or a state of ours that isn't entered.
 
 <picture>
@@ -63,7 +65,7 @@ A large gain can mean an old or weak listed value as much as a good state of our
   <img src="figures/progress-ideas-light.svg" width="900" alt="Recorded experiments on the electron gas by number of electrons, split by outcome">
 </picture>
 
-885 experiments are recorded, and 593 name an electron-gas cell size. 209 of those are on the 26-electron 2D cell. Sizes are read from free text by a script, so treat the counts as approximate.
+886 experiments are recorded, and 593 name an electron-gas cell size. 209 of those are on the 26-electron 2D cell. Sizes are read from free text by a script, so treat the counts as approximate.
 
 <details>
 <summary><b>The same numbers as a table</b></summary>
@@ -71,25 +73,25 @@ A large gain can mean an old or weak listed value as much as a good state of our
 | Family | Open | Verifier can score | Started | Entered | of these, passed our runs | Officially measured | Entries by other teams | Median gain | Experiments |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2D gas | 73 | 73 | 3 | 70 |  | 9 | 18 | 0.5% | 485 |
-| 3D gas | 249 | 249 | 57 | 165 | 3 | 3 | 27 | 0.52% | 174 |
-| Hubbard | 119 | 118 | 20 | 58 | 7 |  | 16 | 0.64% | 85 |
+| 3D gas | 249 | 249 | 57 | 165 |  | 3 | 27 | 0.52% | 174 |
+| Hubbard | 119 | 118 | 20 | 58 |  |  | 16 | 0.64% | 85 |
 | J1-J2 | 97 | 91 | 34 | 26 | 14 |  | 18 | 0.053% | 34 |
 | Heisenberg | 45 | 44 | 3 | 9 |  |  | 3 | 0.8% | 22 |
 | Hubbard-Holstein | 43 |  |  |  |  |  |  |  |  |
 | Holstein | 29 |  |  |  |  |  |  |  | 4 |
-| Transverse-field Ising | 24 | 24 | 4 | 20 | 13 |  |  | 0.00025% | 10 |
+| Transverse-field Ising | 24 | 24 | 4 | 20 | 11 |  |  | 0.00025% | 10 |
 | t-J | 10 | 10 | 4 | 4 | 3 |  | 4 | 0.074% | 18 |
 | Shastry-Sutherland | 9 | 9 |  | 1 |  |  | 1 | 2.6% |  |
 | Bose-Hubbard | 8 |  |  |  |  |  |  |  |  |
 | Impurity | 8 | 8 | 1 | 3 | 3 |  |  |  | 7 |
 | Molecules | 348 |  |  |  |  |  |  |  |  |
-| Hydrogen chains | 204 | 152 | 17 | 27 | 18 |  | 1 | 0.044% | 17 |
+| Hydrogen chains | 204 | 152 | 17 | 27 | 5 |  | 1 | 0.044% | 17 |
 | Hydrogen sheets | 3 | 3 | 3 |  |  |  |  |  |  |
 | Atoms | 114 |  |  |  |  |  |  |  |  |
 | Quantum dots | 80 |  |  |  |  |  |  |  |  |
 | Solids | 11 |  |  |  |  |  |  |  |  |
 
-"Entries by other teams" counts problems where another team has an officially measured entry. An experiment on both the 2D and the 3D gas counts in both rows; 83 on methods and tools are in none.
+"Entries by other teams" counts problems where another team has an officially measured entry. An experiment on both the 2D and the 3D gas counts in both rows; 84 on methods and tools are in none.
 
 </details>
 

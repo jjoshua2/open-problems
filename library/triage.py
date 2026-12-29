@@ -10,6 +10,7 @@ import argparse
 from collections import Counter, defaultdict
 from datetime import date
 import csv
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -46,7 +47,34 @@ def load(root=ROOT):
             raise ValueError(f"Duplicate experiment {row['id']}")
         rows[row["id"]] = row
     logs = dict(documents(root, "log"))
+    annotate_sources(root, rows, logs)
     return rows, logs
+
+
+def annotate_sources(root, rows, logs):
+    """Compare reviewed local text with the dated evidence snapshot, offline."""
+    manifest = root / "audit/budget/sources.csv"
+    if not manifest.exists():
+        return
+    with manifest.open(encoding="utf-8", newline="") as file:
+        for item in csv.DictReader(file):
+            path = item["path"]
+            raw = logs.get(path, "").encode("utf-8")
+            # Git blob IDs here are change detectors, never an authenticity check.
+            blob = hashlib.sha1(b"blob %d\0" % len(raw) + raw, usedforsecurity=False).hexdigest()
+            for key in item["ids"].split():
+                row = rows[key]
+                src = next((x for x in row["sources"] if x["path"] == path
+                            and x["commit"] == item["source_commit"]), None)
+                if not src or not row.get("budget_audit"):
+                    raise ValueError(f"{key}: check source pin in {manifest}")
+                if item["source_blob"] != item["reviewed_blob"]:
+                    src["followup"] = row["budget_audit"]["revision"]
+                if path not in logs or blob != item["reviewed_blob"]:
+                    src["needs_review"] = True
+                for field in ("report_kind", "archive", "match"):
+                    if item[field]:
+                        src[field] = item[field]
 
 
 def sources(row):
@@ -66,7 +94,12 @@ def pair_warning(row):
                r"unmodified (?:verifier|score|scorer|full score) was not run|"
                r"our own (?:fast |CPU )?kernels|one full (?:verifier )?run|"
                r"first sampler (?:twice|only)|one run with the first sampler|"
-               r"second sampler was not run|short second run")
+               r"second sampler was not run|short second run|no energy\b|"
+               r"one (?:verifier )?seed|one run each|only the second sampler|"
+               r"only [^.]{1,80} had a verifier run|one reduced run|two full runs only|"
+               r"(?:warm-up|burn-in) fix|only rs \d+ has a verifier run|"
+               r"(?:our )?own (?:exact )?(?:laplacian|compiled|faster local energy)|"
+               r"compiled copies|C\+\+ copy|first of two runs failed")
     match = re.search(pattern, text, re.I)
     return match[0] if match else ""
 
@@ -88,6 +121,7 @@ def audit(rows, logs):
                 weak.append(key)
         if row["evidence"].startswith("official-verifier") and outcomes == {"unresolved"}:
             no_score.append(key)
+    checked = {k: r for k, r in rows.items() if r.get("budget_audit")}
     return {
         "experiments": len(rows), "logs": len(logs),
         "logs outside summaries": sorted(logs.keys() - linked),
@@ -97,6 +131,12 @@ def audit(rows, logs):
         "F rows with only inconclusive or unresolved headers": weak,
         "of those without a review": [k for k in weak if not rows[k].get("review")],
         "verifier labels with only unresolved headers": no_score,
+        "reviewed budget summaries": len(checked),
+        "reviewed summaries by protocol": dict(Counter(r["evidence"] for r in checked.values())),
+        "reviewed sources changed since audit": sorted({s["path"] for r in checked.values()
+                                                         for s in r["sources"] if s.get("needs_review")}),
+        "remaining legacy full-budget labels": sum(r["evidence"] == "official-verifier-fullbudget"
+                                                    for r in rows.values()),
         "full-budget caveats to check before counting pairs": [k for k, r in rows.items() if pair_warning(r)],
         "F rows without retry text": sum(k.startswith("F-") and not r.get("retry") for k, r in rows.items()),
         "review actions": dict(Counter(r["review"]["action"] for r in rows.values() if r.get("review"))),
@@ -123,6 +163,12 @@ def check_log(text):
 
 def validate(rows, logs):
     for key, row in rows.items():
+        if "budget_audit" in row:
+            b = row["budget_audit"]
+            if (not b.get("detail") or not re.fullmatch("[0-9a-f]{40}", b.get("revision", ""))
+                    or row["evidence"].startswith("official-verifier")):
+                raise ValueError(f"{key}: check reviewed protocol, detail and revision")
+            date.fromisoformat(b["date"])
         r = row.get("review")
         if not r:
             continue
@@ -193,7 +239,7 @@ def search(words, rows, logs, root=ROOT, limit=3):
     for key, row in rows.items():
         r = row.get("review", {})
         title = " ".join([key, row["area"], row["system"], row["idea"], *r.get("instances", [])])
-        body = " ".join(str(row.get(f) or "") for f in ("result", "why", "retry", "caveats", "review"))
+        body = " ".join(str(row.get(f) or "") for f in ("result", "why", "retry", "caveats", "review", "evidence", "budget_audit"))
         rank = max(score(title, body) * 3, max((matches.get(p, 0) for p in sources(row)), default=0))
         if target in rows:
             rank = 10 if key == target else 0
@@ -215,10 +261,17 @@ def search(words, rows, logs, root=ROOT, limit=3):
         r = row.get("review", {})
         paths = sources(row)
         desc = [f"{row['outcome']} · {row['area']} · {row['system']}", row["idea"]]
+        budget = row.get("budget_audit")
+        if budget:
+            desc.append(f"{row['evidence']} · {budget['detail']} (as of {budget['revision'][:10]})")
+            for src in row["sources"]:
+                if src.get("needs_review"):
+                    desc.append(f"Changed since audit or missing · {src['path']} · recheck before reuse")
         if r:
             desc.append(f"{r['action'].upper()} ({r['date']}) · {r['basis']}")
         else:
-            desc.append("Unreviewed · " + shorten(row["result"], 190))
+            prefix = "Source result · " if budget else "Unreviewed · "
+            desc.append(prefix + (row["result"] if target == key and budget else shorten(row["result"], 190)))
         warning = pair_warning(row)
         if warning:
             desc.append("Check pair evidence · " + warning)
@@ -236,6 +289,10 @@ def search(words, rows, logs, root=ROOT, limit=3):
         for path in visible:
             src = next(s for s in row["sources"] if s["path"] == path)
             label = " · local header " + labels[path] if path in labels else ""
+            if src.get("followup"):
+                label += f" · follow-up @ {src['followup'][:10]}"
+            if src.get("report_kind"):
+                label += " · " + src["report_kind"] + " " + src.get("archive", "")
             desc.append(f"{path} @ {src['commit'][:10]}{label}")
         group = {"E": "Experiments", "F": "Failure archive", "V": "Overtaken"}[key[0]]
         add(group if key in selected else "Linked experiments", selected.get(key, 1) + int(bool(r)), key,
@@ -294,6 +351,7 @@ def main():
     parser.add_argument("--json", action="store_true")
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--audit", action="store_true")
+    mode.add_argument("--budget", action="store_true", help="all reviewed budget summaries, with sources in --json")
     mode.add_argument("--check", type=Path, help="check one new log before committing")
     args = parser.parse_args()
     if args.check:
@@ -301,10 +359,23 @@ def main():
         for e in errors:
             print(e)
         return int(bool(errors))
-    if not args.audit and (not " ".join(args.terms).strip() or args.limit < 1):
+    if not args.audit and not args.budget and (not " ".join(args.terms).strip() or args.limit < 1):
         parser.error("give search words or an experiment ID and use a positive limit")
     rows, logs = load()
     validate(rows, logs)
+    if args.budget:
+        reviewed = [r for r in rows.values() if r.get("budget_audit")]
+        if args.terms:
+            parser.error("use a plain ID search for one summary, or --budget alone for all")
+        if args.json:
+            print(json.dumps(reviewed, ensure_ascii=False, indent=2))
+        else:
+            for r in reviewed:
+                print(r["id"], r["evidence"], "·", r["budget_audit"]["detail"])
+                for src in r["sources"]:
+                    if src.get("needs_review"):
+                        print("  Recheck changed or missing source", src["path"])
+        return 0
     result = audit(rows, logs) if args.audit else search(args.terms, rows, logs, limit=args.limit)
     if args.json:
         if not args.audit:
