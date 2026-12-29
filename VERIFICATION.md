@@ -114,7 +114,8 @@ observed sweep 4 with no checkpoint. See the [new pair reservation](claims/X-spi
 
 The [current pair](claims/X-spin-634-fast-resume-pair.md) started on `c33ce403`. Its
 [first checkpoint](audit/spin-634-fast-resume/first-save.json) is at sweep 4.
-The next scheduled guided save is at 68. A gap between those reports does not establish that
+The [first warm save](audit/spin-634-fast-resume/warm-68.json) at sweep 68 passed readback.
+The next scheduled guided save is at 132. A gap between reports does not establish that
 the process stopped. Check for a verdict and an active scorer before repeating a command.
 
 | Observation | How to read it |
@@ -122,6 +123,7 @@ the process stopped. Check for a verdict and an active scorer before repeating a
 | [27.37 h](log/2026-12-29-X-sq196-06-634-guided-burn-timing-Hubbard.md) | Old preflight, one OpenMP thread, seed 9411829. The median warm rate of 22.51 s × 4,096 accounts for 25.61 h. The 16 ordinary sweeps add 1.75 h. |
 | [145.43 h](audit/spin-634-fast-resume/burn-progress.json) | Cold guide projection only. The original calculation multiplies 511.294 s by 1,024 and counts the same 62.209 s of setup 1,024 times. |
 | 127.76 h | Charge startup once. The first four timed sweeps took 449.086 s, or 112.27 s per sweep. This projection still exceeds the cap and excludes the 16 ordinary sweeps and production. |
+| [62.75 h](audit/spin-634-fast-resume/warm-68.json) | First warm projection on the unchanged live scorer. Sweeps 5–68 took 3,524.92 s, averaging 55.08 s each. At that rate, 27.25 h would remain for the 16 ordinary sweeps, production and all other first-sampler work. This is only one warm interval. |
 
 The first chunk includes a full boundary check. Compare warm chunks using differences of
 elapsed time divided by differences of sweep counts. Keep ordinary sweeps and production

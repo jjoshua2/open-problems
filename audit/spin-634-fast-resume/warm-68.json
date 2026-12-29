@@ -1,0 +1,81 @@
+{
+  "checkpoint": {
+    "label": "first",
+    "verifier": "c33ce403b20e71c6776f03eab727efa4cd9f1f0a",
+    "seed": 3324911349,
+    "bytes": 979654,
+    "sha256": "518b1af87ed3e2d0e279869857f5f477a77df2b094f2a83b195c1e7d567d82d6",
+    "format": 2,
+    "checksum_ok": true,
+    "matches_plan": true,
+    "trace_enabled": true,
+    "sampler_leaves": 11,
+    "burn": 68,
+    "blocks": 0,
+    "resumed_at": [],
+    "wall_s": 4036.379301066001,
+    "engine": "fc1fda39b63b30fc79b314d855a8bb0de04ba9d2c559b06c7b2d3a35077ec573",
+    "guided_burn": {
+      "sweeps": 68,
+      "physical_accepted": 7461,
+      "physical_changed": 7461,
+      "inner_attempts": 54591488,
+      "inner_accepted": 33172406,
+      "direct_attempts": 278528,
+      "direct_accepted": 173836,
+      "outer_accepted": 170874,
+      "swaps": 139264,
+      "swapped": 47847,
+      "replays": 3804,
+      "max_drift": 1.1048599048990582e-05,
+      "max_final_error": 9.994948868552456e-09,
+      "reference_paths": 68,
+      "repeat_max": 0.0,
+      "replicas": 16,
+      "sites": 196,
+      "ordinary_extra": 0,
+      "guide_sha256": "53b5386d6b189083ffbf030ed37c4ecc4cfb3cd1b9888929bb3fab9c82a8fdfb",
+      "min_physical_changes": 0,
+      "min_moves": 23
+    }
+  },
+  "per_replica_moves": {
+    "count": 4096,
+    "zero": 0,
+    "total": 344710,
+    "minimum": 23,
+    "median": 87.0,
+    "maximum": 133
+  },
+  "per_ladder_guide_changes_at_beta_one": {
+    "count": 256,
+    "zero": 3,
+    "total": 7461,
+    "minimum": 0,
+    "median": 30.0,
+    "maximum": 49
+  },
+  "intervals": [
+    {
+      "sweeps": 4,
+      "seconds": 449.0855130270029,
+      "elapsed_s": 511.2940481270016,
+      "infeasible": false,
+      "phase": "guide",
+      "cold_guide_finish_s": 523565.1052820496
+    },
+    {
+      "sweeps": 68,
+      "seconds": 3524.916086858997,
+      "elapsed_s": 4036.270074946002,
+      "seconds_per_sweep": 55.07681385717183,
+      "infeasible": false,
+      "phase": "guide",
+      "guide_finish_s": 225885.67629163412
+    }
+  ],
+  "last_interval_s_per_sweep": 55.07681385717183,
+  "elapsed_delta_s_per_sweep": 55.07775041904688,
+  "projected_guide_hours_at_last_rate": 62.74602119212059,
+  "hours_left_for_ordinary_and_production_at_last_rate": 27.25397880787941
+}

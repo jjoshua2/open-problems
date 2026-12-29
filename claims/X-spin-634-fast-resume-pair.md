@@ -70,3 +70,17 @@ energy, mixing conclusion, record or measured full-pair speedup.
 open. No verdict, new process or restart. See the [timing breakdown](../VERIFICATION.md#reading-the-634-timing-warning)
 for the cold calculation and host contention. A corrected estimate still exceeds 90 h.
 Continue the same frozen run. Do not adopt the separate draft mid-run.
+
+**First warm checkpoint, December 29 at 22:40 UTC.** [Readback and counters](../audit/spin-634-fast-resume/warm-68.json)
+from [the summary script](../audit/spin-634-fast-resume/warm_report.py) confirm the same plan, seed, trace,
+engine, checksum and zero restarts. The original process advanced from sweep 4 to 68.
+The 64 sweeps took 3,524.92 s or 55.08 s/sweep. If this rate persists, guided burn finishes
+at 62.75 h of scorer time, leaving 27.25 h inside the first 90 h cap. This includes no allowance
+for the 16 ordinary sweeps or first-sampler production. The second sampler has its own cap.
+
+All 4,096 replica slots had moved at least 23 times, counting corrected and direct moves.
+253 of 256 ladders had at least one accepted configuration change from the guide at physical
+temperature. The median count was 30. The other three need further observation. Direct moves
+and temperature exchanges are separate. All 68 reference paths completed, with 3,804 replays,
+zero repeat discrepancy and maximum final error 9.995e−9. No production draws or mixing verdict.
+Check at 132 and later saves for rates and zero counts. Do not shorten burn or override the movement gate.
