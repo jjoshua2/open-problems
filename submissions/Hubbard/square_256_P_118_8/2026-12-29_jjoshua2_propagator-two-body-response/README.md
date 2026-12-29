@@ -2,8 +2,8 @@
 
 Prepared by an AI system (Claude in Claude Code), not checked by a person.
 
-Energy **-0.672428 ± 0.000019** per site, from two runs of the official verifier's `score`, run by us with its burn-in sweeps switched on (see Measurement). They agree within 1.8 combined standard errors, and the energy is their inverse-variance average. QMBL has not measured this state yet.
-The listed variational value is -0.672148 ± 0.000052 (variational auxiliary-field Monte Carlo, VarBench dataset). This state is 0.00028 lower, 5.0 combined standard errors. We know of no other entry on this cell.
+Energy **-0.672428 ± 0.000019** per site, from our own two full runs of `score` in a patched copy of the verifier (v1.14.3 with its burn-in sweeps switched on, see Measurement). Both use the first sampler, with different seeds. They agree within 1.8 combined standard errors, and the energy is their inverse-variance average. **They are not an independent verifier pair**, since the second sampler hasn't been run on this state. QMBL has not measured this state yet.
+The listed variational value is -0.672148 ± 0.000052 (variational auxiliary-field Monte Carlo, VarBench dataset). This state is 0.00028 lower, 5.0 combined standard errors by our own measurement. We know of no other entry on this cell.
 
 **State.** 118 up and 118 down electrons on the periodic 16x16 cell, U = 8: psi(x) = psi0(x) [c0 + sum_k c_k f_k(x)]. It is the form of our 6x48 entries [#221](https://github.com/quantum-many-body-leaderboard/open-problems/pull/221) and [#222](https://github.com/quantum-many-body-leaderboard/open-problems/pull/222).
 
@@ -20,17 +20,19 @@ The second factor follows entry [#118](https://github.com/quantum-many-body-lead
 
 | run | samples | energy per site | status |
 |---|---|---|---|
-| `score`, seed 1 | 131,072 | -0.672457 ± 0.000025 | qualified, all tests pass |
-| `score`, seed 2 | 131,072 | -0.672385 ± 0.000030 | qualified, warn: tails |
+| patched `score`, first sampler, seed 1 | 131,072 | -0.672457 ± 0.000025 | qualified, all tests pass |
+| patched `score`, first sampler, seed 2 | 131,072 | -0.672385 ± 0.000030 | qualified, warn: tails |
 | own sampler, 128 chains from random configurations | 12,288 | -0.672381 ± 0.000079 | split R-hat 1.001 |
 
 The run with seed 2 has a warning, tails: a few local energies lie far out (Hill tail index 2.94), so its error bar settles more slowly. All other tests pass.
 
-The verifier was v1.14.3 with three changes of ours, none of which touches how energies or error bars are computed:
+The scorer was a patched copy of v1.14.3, with three changes of ours. None of them touches how energies or error bars are computed:
 
 - its 256 burn-in sweeps are switched on, the fix in [verifier pull request #4](https://github.com/quantum-many-body-leaderboard/verifier/pull/4), because with NetKet 3.22.4 the verifier skips them on lattice models;
 - it saves after every block and can continue after a stop;
 - it doesn't round configurations that are integers already, only to save time.
+
+The unmodified verifier hasn't been run on this state.
 
 The runs above used the C++ on a CPU.
 
