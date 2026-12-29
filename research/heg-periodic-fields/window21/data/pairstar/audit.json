@@ -1,0 +1,60 @@
+{
+ "logs": {
+  "first.log": "[heg] HEG2D/square_21_P_21_0_30: all-electron Gaussian Metropolis, 128 chains, 21 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 5.0 h; seed 9122931\n[heg] burn-in 2000 moves, step 2.189 bohr, 60.3 s\n[score] E/electron -0.03206264 +- 1.7e-07 Ha, status warn, qualified True\n",
+  "second.log": "[heg] HEG2D/square_21_P_21_0_30: one-electron Gaussian Metropolis, 128 chains, 21 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 5.0 h; seed 9122932\n[heg] burn-in 42000 moves, step 12.18 bohr, 1237.0 s\n[score] E/electron -0.03206247 +- 2e-07 Ha, status warn, qualified True\n",
+  "logpsi.log": "{\n \"n\": 19,\n \"max_abs_dlog_abs\": 1.046853270736392e-09,\n \"max_abs_dphase\": 0.0,\n \"pass\": true,\n \"framework\": \"jax\",\n \"isolation\": \"child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it\"\n}\n"
+ },
+ "resourceStart": {
+  "seconds": 0.0,
+  "cpus": [
+   16,
+   18,
+   20,
+   26
+  ],
+  "nice": 19,
+  "limitB": 8300000000,
+  "argv": [
+   "/tmp/heg-window21-pinned/bin/python",
+   "-u",
+   "/tmp/heg-assignment.SInxIr1x/verify.py",
+   "pair",
+   "--instance-file",
+   "/tmp/heg-window21/research/heg-periodic-fields/window21/data/instance30.json",
+   "--state",
+   "jax:/tmp/heg-window21/research/heg-periodic-fields/work/window21/rounds/state.py:build",
+   "--params",
+   "/tmp/heg-window21/research/heg-periodic-fields/window21/data/star.npz",
+   "--seeds",
+   "9122931",
+   "9122932",
+   "--configs",
+   "/tmp/heg-window21/research/heg-periodic-fields/window21/data/starref.npz",
+   "--dir",
+   "/tmp/heg-window21/research/heg-periodic-fields/work/window21/starpair9122931",
+   "--max-hours",
+   "5",
+   "--heg-workers",
+   "3",
+   "--chunk-size",
+   "2",
+   "--heg-residuals"
+  ]
+ },
+ "resourceEnd": {
+  "seconds": 5002.088,
+  "peakB": 2019430400,
+  "RSSlimitStop": false,
+  "code": 0,
+  "user": 13648.802319,
+  "system": 323.031388,
+  "maxChildKiB": 1935348
+ },
+ "hashes": {
+  "summary.json": "ed852eb964ae876f990819ccbc9e5c73129baa66dc62f43215f85a642c090a96",
+  "entry.json": "76e0e56412d490bfc8de68c360695a2595539ac481df34503471a6e5ed7556fd",
+  "plan.json": "733c5cccd9f8b7d2de7db2d6a740d731def7761b6681cded572f68aa3b33fd19",
+  "first.json": "82d4eaa8be9393250bcaf73b1d9ce62d94abba2c2c007fbc1c98b88329b90ed7",
+  "second.json": "3f52c7891e8ccaa3b70df7fc019df1db40310e74406230a624c0e6a974d6778a"
+ }
+}

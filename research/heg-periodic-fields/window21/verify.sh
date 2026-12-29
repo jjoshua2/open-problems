@@ -22,8 +22,12 @@ seed=$3
 run=$dir/"$key"${cmd}$seed
 test -f "$source" && test -f "$here/$key.npz" || exit 1
 test -x "$VPY" && test -f "$INDEX/verify.py" || exit 1
-pin=9d3ac1701450cee06016a8e7cb9c863ca7537dc0
+# For a historical replay set HEG_REPLAY_REV and use the matching frozen INDEX.
+pin=${HEG_REPLAY_REV:-0cc96966e85493fce7f28d19c43e365bd15eec0d}
 nice -n 19 taskset -c "$cores" "$VPY" "$INDEX/verify.py" --pins | grep -Fx "research-stable $pin"
+if [[ "$cmd" == upstream ]]; then
+    "$VPY" "$INDEX/verify.py" --pins | grep -Fx 'upstream 83528b6fd8fe40032b6ff8f5d33c30b8a3db42be'
+fi
 arg=(--instance-file "$here/instance30.json" --state "jax:$source:build" --params "$here/$key.npz")
 worker=(--heg-workers "${JOBS:-2}" --chunk-size "${CHUNK:-2}" --heg-residuals)
 case "$cmd" in
