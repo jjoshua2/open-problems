@@ -5,6 +5,8 @@
 You can work offline after installing the requirements for most states. No submodule or second
 branch needs to be kept up to date.
 
+**Lattice update, December 29.** See [automatic checkpoints, defaults and recovery](#lattice-checkpoints) before launching or continuing a pair.
+
 **Trained gas update, December 29.** See the [block timing and cost model](audit/trained-gas/README.md).
 The [trained-state experiments](https://github.com/jjoshua2/verifier/pull/15) changed no scoring files.
 The [accelerated draft](https://github.com/jjoshua2/verifier/pull/14) incorporates
@@ -79,41 +81,49 @@ consistency before investing in longer runs. Preserve the reduced-budget label. 
 single local estimate, outside the two-full-run evidence column. A patched scorer, including
 one assembled from several pull requests, belongs under research even if the base is QMBL.
 
-## Preview of lattice checkpoint recovery
+## Lattice checkpoints
 
-[Verifier PR 27](https://github.com/jjoshua2/verifier/pull/27) builds on
-[PR 26](https://github.com/jjoshua2/verifier/pull/26) and [PR 22](https://github.com/jjoshua2/verifier/pull/22).
-It adds guided spin and hybrid production checkpoints, including the auxiliary physical
-sampler, passive diagnostics and trace witnesses. See the [interruption tests and limits](log/2026-12-29-X-verifier-guided-spin-resume-Codex.md).
+Use the [integrated pin c33ce403](https://github.com/jjoshua2/verifier/commit/c33ce403b20e71c6776f03eab727efa4cd9f1f0a) for new work.
+The version label still reads 2.9.1. Record the full revision from `verify.py --pins`.
+[Integration results](log/2026-12-29-X-verifier-fast-resume-integration-Codex.md) and [recovery details](verifier/RESEARCH.md#continue-a-stopped-lattice-run)
+cover [#19](https://github.com/jjoshua2/verifier/pull/19), [#22](https://github.com/jjoshua2/verifier/pull/22),
+[#26](https://github.com/jjoshua2/verifier/pull/26) and [#27](https://github.com/jjoshua2/verifier/pull/27).
 
-**The pinned 2.9.1 has no such checkpoints.** The [square-196 v2 attempt](log/2026-12-29-X-spin-634-hybrid-v2-pair-Codex.md)
-last reported sweep 4. The original process status is unknown. Check for a later result
-before any new dispatch. A report, warm start or energy trace cannot restore a scorer.
+* Start each new research pair in a fresh directory. Eligible Hubbard, t-J and spin runs using
+  `pair` or `score --out FILE` save progress automatically during burn and after each continuing
+  block. Guided burn saves at sweep 4, then at intervals of up to 64 sweeps and after the 16
+  ordinary sweeps. Check the log and the private `*.progress.npz` file. A failed write can
+  leave a measurement running only in memory.
+* For an interrupted job confirm the old process has stopped and no verdict exists. Keep the
+  exact directory, seeds, files, scorer, machine, compiler, thread settings and time limit.
+  **Repeat the same command.** Preserve the plan, reports and traces. Inspect `resumed_at` on
+  each card. Elapsed time through the last save counts. A refusal calls for investigating the
+  mismatch. Never splice cards, extend a time limit or reopen a passed or failed measurement.
+* Spin diagnostics, compact second energies and eligible C host reuse now turn on automatically.
+  Check `compact_fallback` and `spin_host_fallback`. A pace estimate can end a run that cannot
+  fit its budget. Keep `cannot_finish_in_time` as an incomplete attempt. Use `--plain` to disable
+  the automatic features, including progress saves. Explicit options still apply.
+* Guide, hybrid production, trace and batching are choices. Passive reports alone cannot recover
+  a job. Custom starts and early abort remain screens. HEG, dots, hydrogen, impurity, MPS and
+  upstream runs have no lattice recovery. Older pins cannot supply these checkpoints.
 
-For an interrupted job that started on the preview and saved progress, keep its exact
-checkout, machine, input files, seeds, flags and directory and repeat its command.
-A pass or failure is final. Record the restart list and check the final trace when enabled.
-Keep custom starts and early abort as screens. Use the pinned launcher for new research
-pairs until this preview is reviewed and pinned.
+The [old #634 run](log/2026-12-29-X-spin-634-hybrid-v2-pair-Codex.md) stopped at its last
+observed sweep 4 with no checkpoint. See the [new pair reservation](claims/X-spin-634-fast-resume-pair.md).
 
 ## What changed in 2.9.1
 
-Add `--spin-host-dedup` to a **new** spin pair with `--state c:...`
+At the original 2.9.1 pin, add `--spin-host-dedup` to a **new** spin pair with `--state c:...`
 only if each amplitude is independent of row position and batch size.
 [Verifier PR 18](https://github.com/jjoshua2/verifier/pull/18) evaluates
 consecutive identical C inputs once per NetKet energy callback and restores
 all occurrences before summation. Proposals, repeats, dense checks and the
 independent second estimator keep their original paths. This option works
-with the hybrid guide and `--spin-compact`. It is off by default.
+with the hybrid guide and `--spin-compact`. It was opt-in at `0cc96966`. See [current defaults](#lattice-checkpoints).
 
 Check the flag on both cards and `spin_host_work` on the first card.
 [The v2 test](log/2026-12-29-X-spin-634-host-v2-Codex.md) saved 42.95% of the C energy inputs.
-Actual savings depend on padding and batch size. The [separate full
-pair](claims/X-spin-634-hybrid-v2-pair.md) uses the [pinned plan](audit/spin-634-v2/plan.json).
-The [guide timing experiment](log/2026-12-29-X-spin-634-burn-kernel-Codex.md)
-in [verifier PR 19](https://github.com/jjoshua2/verifier/pull/19) is outside
-this release. Keep each active run on its original revision, including
-its burn-in code.
+Actual savings depend on padding and batch size. The [guide timing experiment](log/2026-12-29-X-spin-634-burn-kernel-Codex.md)
+was separate from the original 2.9.1 release and is included in the new pin.
 
 ## What changed in 2.9
 
@@ -123,7 +133,7 @@ state, [verifier PR 11](https://github.com/jjoshua2/verifier/pull/11) adds
 still changes only warm-up. With both flags the first sampler uses corrected
 parallel tempering, four extra corrected physical paths and a full ordinary
 physical exchange sweep. The second production sampler and both estimators
-stay independent. The optional `--spin-compact` affects the second estimator.
+stay independent. The checked `--spin-compact` affects the second estimator.
 The default sampler and upstream pin are unchanged.
 
 ```sh
@@ -170,7 +180,7 @@ two hours and before expensive work run `sh "$INDEX/start.sh" --check`. Refresh 
 with `sh "$INDEX/start.sh"` between jobs. Preserve earlier pairs, including partial ones, on their
 original revision. Compare the evaluator in each card with the intended pin.
 
-- For Heisenberg and J1–J2 add `--spin-diagnostics` for passive tail checks and optionally
+- For Heisenberg and J1–J2 keep the passive diagnostics and optionally add
   `--spin-trace` for replay. `--spin-compact` checks a faster second estimator against dense
   evaluations. For compatible paired states `--spin-guide weights.npz` changes burn-in with
   full-state correction. Pin the guide and report this separately. Keep `score --early-abort
@@ -180,7 +190,7 @@ original revision. Compare the evaluator in each card with the intended pin.
   now keeps 32 positions per chain directly. Timeout and nonfinite stops report no estimate.
   Preserve `failed_stage` and `partial_energy_rows`. A running batch can exceed the cap.
   Budget separately for compilation and closing gates. See [the timed replay](audit/heg-reference/README.md).
-- Hubbard and HEG use the same stable pin. Spin flags do not add block resume or HEG speedups.
+- Hubbard and HEG use the same stable pin. Only supported lattices have [block recovery](#lattice-checkpoints).
   Existing [HEG worker settings](#what-changed-in-262) still apply. Use separate experimental
   branches for new protocols until tested and pinned. Molecular lower-bound experiments
   still need their own revision.
@@ -397,8 +407,8 @@ accelerated implementation against the reference.
   `--chunk-size` already limits wavefunction calls. The [archived runner](library/recheck.py)
   also accepts `--chunk-size` and uses 4,096 by default for #85.
 - If a scoring process exits unexpectedly, inspect `summary.json` for the stage, return code
-  and last reported progress. If the whole job stops, keep the plan and logs. Reuse the
-  original seeds and a fresh output directory for a technical retry.
+  and last reported progress. If the whole job stops, keep the plan and logs. Use [lattice recovery](#lattice-checkpoints) where eligible. For an authorized technical
+  retry on a pin without checkpoints, keep original seeds and use a new directory.
 - Complete a running pair at its original pin. The [earlier audit runs](audit/followup/README.md)
   use 2.1. Reproduce them at [the old index revision](https://github.com/jjoshua2/open-problems/tree/08836dd27ce1baea26a7fb7423fb62af8a6fa1ab).
   Never combine cards from two releases.
@@ -540,7 +550,7 @@ it automatically for Impurity data, `ed-gate`, `lower-bind` and `lower-check`. U
 The first fetch of each pin requires GitHub access. Clean detached checkouts are cached under
 `~/.cache/qmbl-verifier` or `QMBL_VERIFIER_CACHE`. Keep results elsewhere.
 
-This snapshot pairs [research-stable 2.9.1](https://github.com/jjoshua2/verifier/commit/0cc96966e85493fce7f28d19c43e365bd15eec0d)
+This snapshot pairs [research-stable c33ce403](https://github.com/jjoshua2/verifier/commit/c33ce403b20e71c6776f03eab727efa4cd9f1f0a)
 with [QMBL v1.14.3](https://github.com/quantum-many-body-leaderboard/verifier/commit/83528b6fd8fe40032b6ff8f5d33c30b8a3db42be).
 For maintainers, test changes in [the fork](https://github.com/jjoshua2/verifier/tree/research-stable),
 then from the index worktree run the commands below. Review the diff and commit the entire

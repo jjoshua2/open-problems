@@ -1,0 +1,35 @@
+{
+  "control": {
+    "n_samples": 64,
+    "n_burn": 24,
+    "n_chains": 4,
+    "n_steps": 16,
+    "stop": "budget",
+    "resumed_at": null,
+    "seed": 7,
+    "status": "fail",
+    "qualified": false,
+    "full_budget": false,
+    "evidence": "screen",
+    "trace_sha256": "1c5d4642dc61856c246960ac53f41f8b13e394c2db79f05ad8d556e4fd63f65a"
+  },
+  "interrupted": {
+    "n_samples": 64,
+    "n_burn": 24,
+    "n_chains": 4,
+    "n_steps": 16,
+    "stop": "budget",
+    "resumed_at": [
+      {
+        "burn": 24,
+        "blocks": 1
+      }
+    ],
+    "seed": 7,
+    "status": "fail",
+    "qualified": false,
+    "full_budget": false,
+    "evidence": "screen",
+    "trace_sha256": "1c5d4642dc61856c246960ac53f41f8b13e394c2db79f05ad8d556e4fd63f65a"
+  }
+}

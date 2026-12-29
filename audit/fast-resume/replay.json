@@ -1,0 +1,116 @@
+{
+  "identity": {
+    "seed": 96341863,
+    "hashes": {
+      "instance.json": "cb1915ba246871eb1dd0984fae9aec2c2626a2a52749d6593a0046547f269975",
+      "square.so": "2c32f0f1a0755370852f3d2abf235d23b0c452cf353a6b180fca483c2cec635e",
+      "square.dat": "039394b162d6515b12487bc8bcfcd92bc95d54c2b9f26a741a13e30dc61f34a0",
+      "state.npz": "53b5386d6b189083ffbf030ed37c4ecc4cfb3cd1b9888929bb3fab9c82a8fdfb"
+    },
+    "runtime": {
+      "machine": "x86_64",
+      "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+      "cores": 4,
+      "env": {
+        "NUMEXPR_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "4",
+        "JAX_ENABLE_X64": "true",
+        "MKL_NUM_THREADS": "1"
+      },
+      "devices": [
+        "cpu cpu"
+      ]
+    },
+    "verifier": "b2906ed8e43792f1f3e1ef8e8f836334e42e81e0227652d7a1fc2282dfc86de7"
+  },
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "netket": "3.23.0",
+    "jax": "0.8.3",
+    "jaxlib": "0.8.3",
+    "flax": "0.12.6",
+    "h5py": "3.16.0"
+  },
+  "host": {
+    "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it",
+    "transport": "log psi over a pipe"
+  },
+  "chains": 256,
+  "replicas": 16,
+  "threads": "4",
+  "saved_bytes": 955306,
+  "save_s": 0.07455957899946952,
+  "reload_s": 46.229181407001306,
+  "resumed_at": [
+    {
+      "burn": 4,
+      "blocks": 0
+    }
+  ],
+  "guide_engine": "fc1fda39b63b30fc79b314d855a8bb0de04ba9d2c559b06c7b2d3a35077ec573",
+  "sweep_4": {
+    "sweeps": 4,
+    "physical_accepted": 94,
+    "physical_changed": 94,
+    "inner_attempts": 3211264,
+    "inner_accepted": 2055822,
+    "direct_attempts": 16384,
+    "direct_accepted": 11360,
+    "outer_accepted": 8477,
+    "swaps": 8192,
+    "swapped": 4648,
+    "replays": 231,
+    "max_drift": 4.197069898737027e-06,
+    "max_final_error": 9.867733297141967e-09,
+    "reference_paths": 4,
+    "repeat_max": 0.0,
+    "replicas": 16,
+    "sites": 196,
+    "ordinary_extra": 0,
+    "guide_sha256": "53b5386d6b189083ffbf030ed37c4ecc4cfb3cd1b9888929bb3fab9c82a8fdfb",
+    "min_physical_changes": 0,
+    "min_moves": 0
+  },
+  "sweep_5": {
+    "sweeps": 5,
+    "physical_accepted": 139,
+    "physical_changed": 139,
+    "inner_attempts": 4014080,
+    "inner_accepted": 2560316,
+    "direct_attempts": 20480,
+    "direct_accepted": 14068,
+    "outer_accepted": 10720,
+    "swaps": 10240,
+    "swapped": 5532,
+    "replays": 287,
+    "max_drift": 4.197069898737027e-06,
+    "max_final_error": 9.867733297141967e-09,
+    "reference_paths": 5,
+    "repeat_max": 0.0,
+    "replicas": 16,
+    "sites": 196,
+    "ordinary_extra": 0,
+    "guide_sha256": "53b5386d6b189083ffbf030ed37c4ecc4cfb3cd1b9888929bb3fab9c82a8fdfb",
+    "min_physical_changes": 0,
+    "min_moves": 0
+  },
+  "hashes_4": {
+    "x": "d6c54d3242e672bcd54899d6ea4b5fe31f1754944f51d0857fc26071784cc421",
+    "lp": "6fed17136b88a556d328d430aaab27a068693228811218accdaa193716d77b67",
+    "beta": "e6df79ee275f40033a8547e6114fffd44b5161bede65f835b04abd3cfe1aaed1",
+    "moved": "a375478fefa42ecd4d9361cb1ebc31544f514eb4cd59677c5d35d75a4b2a5292",
+    "changes": "6c7400aace08d355dc5f00f23ebfb0cfc1887f66387779791b304dabdf875b99"
+  },
+  "hashes_5": {
+    "x": "c5d8437e3b60364b8e5a20f4d559c7474f473e7893ffba02859e1971d3ce059a",
+    "lp": "4ea9e591e52cc4f4d0a993656d17a4bb46a9c6a0538fb5eeddcc6c87edd4e39d",
+    "beta": "99b07fd313ea0b72fd8856d5d730af2dcb767d4d4aa931f093258e427d6f6c4d",
+    "moved": "b47592d92c12754ef45bab2d684a1276abd0433ea6925b704afb8e79cbb34c78",
+    "changes": "ed7036db523142128902a1439f829d3d19e8f241d249af4c4e31f7b25b3dcfb2"
+  },
+  "sampler_leaves_and_random_streams_identical": true,
+  "production_draws": 0
+}

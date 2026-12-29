@@ -89,9 +89,13 @@ Read [setup and commands](VERIFICATION.md#setup). From the experiment directory 
 | Lower bound | `lower-check` on the certificate | Separate [certificate review](CERTIFIED_LOWER_BOUNDS.md) |
 
 - For new work use the [current research pin](VERIFICATION.md#pins-and-maintenance) across models.
-  [Spin diagnostics](verifier/SPIN_DIAGNOSTICS.md) are opt-in. Record guided burn, compact mode
-  and trace settings. Early abort and custom starts remain screens. Spin options add no restart
-  support to Hubbard and no speedup to HEG. Never combine cards from different pins.
+  **[Lattice recovery](VERIFICATION.md#lattice-checkpoints)** is automatic for eligible Hubbard,
+  t-J and spin pairs. After interruption check the original process and verdict first. Repeat the
+  identical command on the same machine and pin with the same directory, inputs, flags and seeds.
+  Keep progress files private. Record `resumed_at`. Never reopen a verdict or combine different pins.
+  [Spin reports](verifier/SPIN_DIAGNOSTICS.md), compact second energies and eligible C host reuse
+  are on by default. Inspect fallback fields. Record guide, hybrid and trace choices. Early abort
+  and custom starts remain screens. HEG and MPS have no lattice checkpoints.
 - Keep `plan.json`, `summary.json`, `entry.json` and both cards. Require exit zero and `passed: true`.
   Inspect each sampler's warm-up, mixing, tails, `unreliable_sigma_seeds` and nonfinite fields.
   Preserve partial runs, failed gates and skipped checks. Never reroll for a pass or rank by unreliable SE.
