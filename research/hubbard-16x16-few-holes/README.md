@@ -15,7 +15,7 @@ U = 8, no t', periodic. Energies per site. The code is `research/hubbard-respons
 
 **116+116:** an 8x16 cell with 58+58 electrons, the same share of holes, gives -0.70131(18) on 16x16 without training there (`V58`) and -0.701551(99) after 14 steps (`U116`). **118+118:** `B118` has -0.672381(79) from fresh starts.
 
-Official runs with the burn-in fix (`runs/official/`), 131,072 samples each:
+Our own full runs with a patched copy of the verifier (v1.14.3 with the burn-in fix, resumable), 131,072 samples each, **both with the first sampler**, so not independent pairs. QMBL has measured none of these states. The folder is called `runs/official/` for historical reasons:
 
 | cell | seed 1 | seed 2 | average |
 |---|---|---|---|
