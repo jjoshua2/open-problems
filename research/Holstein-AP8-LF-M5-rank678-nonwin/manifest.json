@@ -1,0 +1,13 @@
+{
+  "path": "research/Holstein-AP8-LF-M5-rank678-nonwin/",
+  "claim": "X-Holstein-AP8-LF-M5-rank678",
+  "files": {
+    "diagnostic.py": "881cb901df13a6ff979817d43f6c4ce9c0775588",
+    "extract.py": "2ec3fa27f2dfb63f08f2b66e5ec9bb8adfa8e2f9",
+    "witness.py": "fc3644ff92cdc4d55dd5ce2e3d5ccbc263ba9077",
+    "rounded-q.json": "600d5584e8ca7c6170240b212101a5df6342ea87",
+    "projected-q.json": "669e635f693ec5aac9e1ae56d7edf78a51c8ef5e",
+    "receipt.txt": "30e6c5749d07fe31b3b92f4ef2f500b8e5751579",
+    "README.md": "59f58c6eefa33e3c3d3e897eee4c544e49f978d9"
+  }
+}

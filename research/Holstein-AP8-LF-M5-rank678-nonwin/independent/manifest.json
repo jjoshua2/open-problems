@@ -1,0 +1,12 @@
+{
+  "path": "research/Holstein-AP8-LF-M5-rank678-nonwin/independent/",
+  "author": "d61d6c0be6539b71e8930f3e92825b385b0b9939",
+  "priorPeer": "8abaa2da5f0a23accabe7017000ce5ecf9720ab2",
+  "files": {
+    "README.md": "a7ee1588d7fc01036aefca3a151d87c9cd3d5e08",
+    "alternate.py": "a7ef1ed97c1ff0da2ec4e4a6d4871be1f46563a6",
+    "receipt.txt": "08de85f323b5608cd6b8eee267d5570be3751ef5",
+    "result.json": "85f3c4b1996a4e921f7b08844ea2a1dd398136c1",
+    "source.json": "24d1e956e44be47f445156cd6c2dfd79e3af48da"
+  }
+}
