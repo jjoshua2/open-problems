@@ -2,7 +2,7 @@
 item: X-heg-cached-replay
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-29T16:47Z
 branch: research-heg-controls and heg-controls-dec29
 index_commit: c2a944cd1ab7e587f59f2d60615884a0b7392de5
@@ -16,3 +16,5 @@ budget: CPU only, up to three core hours, no entry or production pair
 ---
 
 Does not own the kernel integration. Isolated test and reusable diagnostics for Claude's backend work. No Q-15 optimization.
+
+[Results and limits](../log/2026-12-29-X-heg-cached-replay-Codex.md) · [Reproduction](../audit/incremental/README.md). No score change.

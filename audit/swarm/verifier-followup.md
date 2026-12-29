@@ -1,5 +1,7 @@
 # Dispatch notes after index PR 58 · December 29
 
+**Later update.** The [184-electron component check](../incremental/README.md) traced the offset to the Ewald potential. See the [new dispatch review](continuum-followup.md) for the active 2.8.0 spin job, cache tests and accelerated 113-electron cards.
+
 The change audit from [#57](https://github.com/jjoshua2/open-problems/tree/b3d9accaac67c18596dbe0a45c8edc9addbb27a7) through [#58](https://github.com/jjoshua2/open-problems/tree/3e6e3feaebf3fbe833ec4b6365cb0000a53f4f73) accepted the headers of five new and three edited claims, three new and two edited logs. Header checks do not validate the calculations.
 
 ## Claude · fcc and the accelerated verifier

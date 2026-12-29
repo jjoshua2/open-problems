@@ -5,6 +5,12 @@
 You can work offline after installing the requirements for most states. No submodule or second
 branch needs to be kept up to date.
 
+**Offline experiments, December 29.** The [signed fcc cache and Ewald checks](audit/incremental/README.md)
+and [held-out variance tests](audit/variance/README.md) are available in the verifier fork at
+[f43cfbe2](https://github.com/jjoshua2/verifier/tree/f43cfbe21c784db636bade46177514a923e165c3/experiments).
+They add no scoring flags or runtime changes. Keep the existing pin for measurements. Do not
+estimate a pair from first-energy time alone or use an adjusted error bar to reduce the budget.
+
 For an old result, check [the audit and recheck commands](VERIFIER_AUDIT.md) first.
 The [follow-up](audit/followup/README.md) distinguishes code and weight changes from
 new measurements. Inspect `evaluator`, `kernel_check`, `compression_kernel` and both sampler
