@@ -1,0 +1,11 @@
+{
+  "path": "research/certified-Holstein-P6-AP8-exact-separable-scalar/independent/",
+  "authorPrelock": "0241d2dea9bd259be2164ab88cc5cbea9e1e5303",
+  "status": "independent FULL PASS P6 .01 target; AP8 wider, no new energy",
+  "files": {
+    "README.md": "a5e0b53a76d1e903dea8929084f810c72d5fda3c",
+    "verify.js": "3dac6e797e81f6b52c6c94d333ab3b72b3a4814c",
+    "rows.json": "da2de40b794884b45caffc59854977f6a9b15a88",
+    "gap.json": "943a2f9fadbd347f46f8304bda55e39ae0c1383d"
+  }
+}

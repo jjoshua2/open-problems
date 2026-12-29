@@ -1,0 +1,10 @@
+{
+  "path": "research/certified-Holstein-P6-AP8-exact-separable-scalar-minimum/",
+  "files": {
+    "README.md": "6ff60f616b2118a924a001cc8e1fdfbe8c6dfbe1",
+    "verify.js": "3f5f9e5631acac94bb25f8d9bbebf5e619d6c367",
+    "rows.json": "06e0e2842932f8ca140115afe165e276aebfb5b9",
+    "source.json": "f5fbce3adbd5cde8001d836391bbbd78e64ce8b1",
+    "prelock.md": "0241d2dea9bd259be2164ab88cc5cbea9e1e5303"
+  }
+}
