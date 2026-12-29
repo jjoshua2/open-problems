@@ -1,0 +1,14 @@
+{
+  "status": "author locked downward exclusion NONWIN, posthoc full-spectrum dimension ceiling",
+  "path": "research/certified-HEG2D-N42-rs01-downward-pole-inertia-count/",
+  "files": {
+    "prelock.json": "83a95d2151067696343360b4e5812d169b4e9a5b",
+    "README.md": "f5d8c43b603e37e6b62adda05719b27938cd314c",
+    "verify.js": "1f3d96a72a8d267efdaddce141b16155ca08d149",
+    "rows.json": "4009a1c83891780ea231068de4d5ce226d914d44",
+    "source-receipt.json": "c427c65a688625ce3b065326eba59467297e8d16"
+  },
+  "prior": "7e4a184f0c67cb5b1715ae4cfdeefad6386c984a",
+  "priorPeer": "c0586ed00ad1f8826524d57659245e26e50e6ba9",
+  "newUPeer": "2719ec10a8a0465e8108fab2e6b7edc9885ac07d"
+}

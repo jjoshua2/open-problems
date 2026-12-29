@@ -1,0 +1,77 @@
+{
+  "repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+  "path": "data/HEG2D/square_42_P_21_21_0.1.json",
+  "source": [
+    {
+      "sha": "2a97e3283d41ef093669466da5a0c2cf596f37de",
+      "params": {
+        "N_up": 21,
+        "N_dn": 21,
+        "rs": 0.1,
+        "twist": "Gamma"
+      },
+      "rows": [
+        {
+          "energy": 1771.56,
+          "sigma": 0.42,
+          "method": "ph-AFQMC",
+          "bound": "projected"
+        },
+        {
+          "energy": 1771.14,
+          "sigma": 0.42,
+          "method": "FN-DMC",
+          "bound": "projected"
+        },
+        {
+          "energy": 1776.66979229,
+          "sigma": 0.361754079223,
+          "method": "HF",
+          "bound": "variational"
+        }
+      ]
+    },
+    {
+      "sha": "b6c7e08cbbee52124dca78e393c2152e0f5cc7b4",
+      "params": {
+        "N_up": 21,
+        "N_dn": 21,
+        "rs": 0.1,
+        "twist": "Gamma"
+      },
+      "rows": [
+        {
+          "energy": 1771.56,
+          "sigma": 0.42,
+          "method": "ph-AFQMC",
+          "bound": "projected"
+        },
+        {
+          "energy": 1771.14,
+          "sigma": 0.42,
+          "method": "FN-DMC",
+          "bound": "projected"
+        }
+      ]
+    }
+  ],
+  "oldMatrixAuthor": "7e4a184f0c67cb5b1715ae4cfdeefad6386c984a",
+  "oldMatrixPeer": "c0586ed00ad1f8826524d57659245e26e50e6ba9",
+  "priorSpinPeer": "068fe558fd27971afe9b5c5116b3cf82e5b50f7c",
+  "newUPeer": "2719ec10a8a0465e8108fab2e6b7edc9885ac07d",
+  "physicalRegistry": "eea8c388875c96c8aea6de81674ee218f574d5c3",
+  "upperLedger": "47df685dc4131bd45504190d0b6c79acf33feefc",
+  "inputs": {
+    "census.json": "b88c2f013009d2ce4d333bcc5fd1b82f8aacfbb5",
+    "summary.json": "7b8b380520999ec879a1af7d8410e4ccbaafbd8b",
+    "spinEvenRescue.json": "9f4d6f8a903d9d06133d48c5f62a414033aa0d62",
+    "4,3.json": "a4e17026326868064ac4054ca53d73d183ac5156",
+    "3,0.json": "e451748e623eda28ea98c3f29488caafe6c836bf",
+    "4,1.json": "9718fc05cddb0eab7c1555f7408954dc89baad11",
+    "1,0.json": "006bacde99830bb80febeedb41f7e932a03d7584",
+    "fallback 4,3.json": "8a2913f174feff6f79412b31099f2d4383996180",
+    "fallback 3,0.json": "b7b1a352e4f38b52be78a594c9e0ee9f3a2250ae",
+    "fallback 4,1.json": "1a85b14055b101d03e993d4785d0779f9cc9497f",
+    "fallback 1,0.json": "d8433e9c2fc9254b5bbaae85bb8b4500c2ef40a5"
+  }
+}

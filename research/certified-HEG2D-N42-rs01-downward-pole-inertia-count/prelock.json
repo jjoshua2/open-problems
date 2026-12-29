@@ -1,0 +1,13 @@
+{
+  "actual": "HEG2D/square_42_P_21_21_0.1, M0 fixed21+21, S0 prior, P0 even bottom",
+  "newU": "1772.514792541819",
+  "priorU": "1777.051892005316",
+  "primary": "1772.614792541819",
+  "fallback": "1772.519792541819",
+  "priorAuthor": "7e4a184f0c67cb5b1715ae4cfdeefad6386c984a",
+  "priorPeer": "c0586ed00ad1f8826524d57659245e26e50e6ba9",
+  "newUPeer": "2719ec10a8a0465e8108fab2e6b7edc9885ac07d",
+  "registry": "eea8c388875c96c8aea6de81674ee218f574d5c3",
+  "ledger": "47df685dc4131bd45504190d0b6c79acf33feefc",
+  "test": "reuse full audited lower Schur M(E) plus (E-E')I; both archived E=oldU+.1 and oldU+.005; exact all four unresolved stars ordinary and prior spin-interchange-even congruence with its Gram. Test all sector gates +.1 and +.005 and inherited other sectors; no new CAR, no arbitrary eigenvalue shift tuning, no new physical claims if fails. Report exact negative witnesses not physical counterexamples."
+}

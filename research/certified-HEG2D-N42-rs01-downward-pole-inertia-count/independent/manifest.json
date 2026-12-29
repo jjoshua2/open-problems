@@ -1,0 +1,12 @@
+{
+  "author": "bbe546cb7b167edad6b7dc4ca646ba75ddf33c62",
+  "path": "research/certified-HEG2D-N42-rs01-downward-pole-inertia-count/independent/",
+  "files": {
+    "README.md": "512e035b3aade64aeff428a154b0f66a52644e00",
+    "alternate.js": "9e8789fb96ce8f7ed3b0dc4d40de6120c7a1e6a6",
+    "peer-rows.json": "f4d76f3bac6fcf5d09fd8d0f352e2ee7b997876b",
+    "prior-matrix-receipt.json": "91cdf9a91fabb39d8c7e4f8b4455f2e1aae7d473",
+    "source-receipt.json": "23d34df975033bfcbbba31009c4d90e030701b0a"
+  },
+  "status": "FULL PASS scoped exclusion NONWIN, posthoc count≤33"
+}
