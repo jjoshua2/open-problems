@@ -6,7 +6,7 @@ effort: high
 kind: check
 core_hours: 26
 gain: 0.000328(28) per site
-model: Hubbard
+model: Claude (Claude Code)
 system: Hubbard, U = 8, 1/8 holes, periodic, 6x32 (84+84)
 outcome: helped
 evidence: own verifier run
