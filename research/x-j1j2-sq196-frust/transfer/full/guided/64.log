@@ -1,0 +1,29 @@
+[logpsi] guided/64/logpsi.log
+[first] guided/64/first.log
+[second] guided/64/second.log
+[combine] guided/64/combine.log
+{
+  "mode": "research",
+  "passed": true,
+  "problems": [],
+  "energy_per_site": -0.4978276943502114,
+  "sigma_per_site": 2.1595498588831103e-05,
+  "agreement_sigmas": 1.6168086195010078,
+  "warnings": [
+    [
+      "rhat",
+      "tails"
+    ],
+    [
+      "rhat",
+      "tails"
+    ]
+  ],
+  "unreliable_sigma_seeds": [],
+  "burn_cap_seeds": [],
+  "skipped_kernel_check_seeds": [],
+  "nonfinite_fields_by_sampler": [
+    {},
+    {}
+  ]
+}
