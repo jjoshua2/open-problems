@@ -16,3 +16,5 @@ budget: CPU only, archived small batches and analytic fixtures, up to two core h
 ---
 
 The fcc owner keeps the optional fast evaluator. This scope only tests the independent reference path and crossover costs. No entry or solver edits.
+
+15:31 UTC. Timing review found the 4096-row energy block alone projects above the four-hour cap. Also check elapsed time between bounded HEG batches, stop over-budget work without reporting a partial estimate and reject nonfinite energy components. Same seeds and gates for complete scores. Separate from accelerated evaluator and lattice resume.
