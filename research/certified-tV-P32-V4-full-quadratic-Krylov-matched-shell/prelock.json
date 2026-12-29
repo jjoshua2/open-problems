@@ -1,0 +1,27 @@
+{
+  "actual": "tV/chain_32_P_16_4 32 periodic fixed16 spinless t=1 V=4",
+  "source": "f37e472ec3710b7a0df4db5289dcd733d1a6eaed",
+  "ledger": "47df685dc4131bd45504190d0b6c79acf33feefc",
+  "prior": "5c994cb17004a64462bfbb4ba6f58bf071b4556b",
+  "seed": "9d69995ca730b3c98d0105c272ff3cd2e528a726",
+  "U": "-7.267019094477",
+  "nominalED": "-7.5021616707610725 (no sigma; numeric)",
+  "material": ".023514257629 strict gain vs prior trial lower tick",
+  "matched": ".001 Ha/t strict advantage over exact finite control lower if feasible",
+  "stretch": "absolute nominal deficit≤1e-6 t",
+  "experiment": "rank3 original A, full B=HA, add full D=HB, vs identical A,B and predeclared gauge-signed uniform depth6 shell C6 (literal continuation of previous depth5 control, no learned amplitude). Both use all 493129 common masks and identical contraction scans, full D construction extra cost. One proposal per arm, no new rank/cap. 600000 masks, 20M contraction scans; action scans A/B unrestricted on entire exact image. If cap fails stop.",
+  "census": {
+    "counts": [
+      1,
+      33,
+      497,
+      4561,
+      28825,
+      134937,
+      493129
+    ],
+    "n": 493129,
+    "scans": 15780128
+  },
+  "scope": "full physical Rayleigh U; finite span bracket if exact PSD; no global lower/phase/spin/record or wall time claim"
+}

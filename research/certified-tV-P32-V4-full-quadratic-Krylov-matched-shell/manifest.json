@@ -1,0 +1,13 @@
+{
+  "path": "research/certified-tV-P32-V4-full-quadratic-Krylov-matched-shell/",
+  "files": {
+    "prelock.json": "1c8116ceede9221f6d0700f30098ed29486ac81e",
+    "prior-q.json": "9d69995ca730b3c98d0105c272ff3cd2e528a726",
+    "README.md": "89cc50445c04eba06f4f6dab1e80cee4685ff801",
+    "replay.js": "b21c5df393609a5b0d0c3544958764d127915d8f",
+    "result.json": "94e2fa87c3bd85b01ab081c132150bbb9dced893",
+    "source-receipt.json": "8c3c37682c1e039dfff241fa0313e90ee45936af"
+  },
+  "prior": "5c994cb17004a64462bfbb4ba6f58bf071b4556b",
+  "status": "author material/matched PASS, nominal stretch NONWIN"
+}

@@ -2366,3 +2366,12 @@ Actual HEG2D/square_26_P_13_13_0.1, neutral balanced Γ periodic full planar con
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | HEG2D/square_26_P_13_13_0.1 | 1191187635880013/26000000000000 Ha/e | 1191.187635880013 Ha total | Exact frozen 131417-det fixed high-shell 129..192 two MP2 direction extension |
+
+
+## Actual tV P32 V4 full quadratic Krylov exact rank3 extension (December 29 UTC)
+
+Actual tV/chain_32_P_16_4 literal periodic N16 t1 V4. Strongest frozen prior rank2 U−7.267019094477, checker-response seed A; add actual full H²A to retained A,HA vs same-rank fixed signed uniform depth6 control. Complete 493129 masks and exact signed CAR seam, independent full HA/H²A action 726496/3233952 source links and 11302496 physical form edges, 6070752 beyond union zero bra, exact M0..M5 and Gram/shifted Sylvester. **Full exact finite span lowest interval (−7.361910427990,−7.361910427989] t; only upper globally.** Strict gain≥.094891333511 t, 40.3548% printed ED deficit closure, primary .023514257629 PASS. Matched span (−7.294009078532,−7.294009078531] gains≥.026989984053, full advantage≥.067901349457 PASS. Same union and common form scans, extra full-H action cost not matched wall time. Nominal ED−7.5021616707610725 still .1402512427720725 lower; 1e−6 stretch NONWIN. No physical lower, selected momentum/ground identity, phase or accepted record. [Independent FULL PASS](research/certified-tV-P32-V4-full-quadratic-Krylov-matched-shell/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| tV/chain_32_P_16_4 | −7.361910427989 t | −7.361910427989 | Exact full H²A quadratic Krylov rank3 finite-span upper |

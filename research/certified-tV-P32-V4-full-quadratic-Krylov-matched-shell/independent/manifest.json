@@ -1,0 +1,14 @@
+{
+  "status": "independent FULL PASS material/matched, nominal stretch NONWIN",
+  "author": "645c4f26ed00e8ecaad5d1fb38a3cfbb3669fe7f",
+  "path": "research/certified-tV-P32-V4-full-quadratic-Krylov-matched-shell/independent/",
+  "files": {
+    "README.md": "2ea06e35f03120dcfdff7b43bcc19f18f17ecd3e",
+    "alternate.js": "a6123d0e33209118ba6521c43e00cbab9095380c",
+    "peer-rows.json": "7cc6e991cedf406cab3ad1c5b066ed7181deaee6",
+    "source-receipt.json": "0b1c8a5137a117b62ddbf9cd6875fe2cf926ee5f"
+  },
+  "seed": "9d69995ca730b3c98d0105c272ff3cd2e528a726",
+  "priorResult": "dfda51281771fc8d455297abd57b137130428141",
+  "authorResult": "94e2fa87c3bd85b01ab081c132150bbb9dced893"
+}
