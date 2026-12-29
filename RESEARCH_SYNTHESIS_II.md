@@ -2,6 +2,10 @@
 
 Continues [RESEARCH_SYNTHESIS.md](RESEARCH_SYNTHESIS.md), preserving all earlier proofs and negative controls. New verified methods here; [finite bounds](CERTIFIED_LOWER_BOUNDS.md), [upper bounds](CERTIFIED_FINITE_VARIATIONAL_UPPERS.md), and [physical results](CERTIFIED_PHYSICAL_STATE_RESULTS.md) remain separate.
 
+## Uniform finite thermal consequence via reusable entropy/heat-trace certificate (December 29; retrospective)
+
+[Cutoff-free reconciliation](research/Holstein-finite-even-size-thermal-heat-trace-reconciliation/RESULT.md): prior mixed O4/O6 tile and finite class bound combine with exact signed closed-shell K/L=2/[Lsin(π/L)]<.654, compact-resolvent heat trace and simple rational Taylor constants to give global electron–phonon class exclusion at 0<T/t≤.0104 **for every even L≥8** g1.5. Prior old entropy proof is equivalent to heat-trace secant, not new method; substituting improved exact class minima strengthens sufficiently-large compatible rings to .0150/.0340/.0107, no explicit size cutoff there. Prior g2 .00960 dominates original candidate .00909; preserved as negative novelty/reuse control. No actual critical temperature or phase, no new energy, no benchmark. Retrospective source and exact arithmetic review only; no experimental dispatch.
+
 ## Prelocked AP8 M4 necessary pilot and P4 thermal two-state refinement (December 29; retrospective checks)
 
 [AP8 M4 16D](research/Holstein-AP8-conditional-LF-M4-16D-necessary-pilot/RESULT.md): fixed invariant electronic-orbit×relative vacuum/one quantum basis, 7680 exact Weyl kernels including all infinite exterior through B†B. Independent alternate reconstructed all256 H/B/M intervals, all16 directed LDL pivots min>3.03332739 (reverse>2.87116), fixed rounded witness positive Rayleigh. **Necessary pilot only** (16/1493 full rank4 dim), whole comparator unresolved, no physical lower. M2/M3 comparator negative retained. Next experiment would require actual full structured action census, fresh reservation and prelock, not inferred PSD from a pilot.
