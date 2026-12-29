@@ -1,6 +1,14 @@
 # The 113-electron floating crystal at rs 75
 
-**Candidate for a full pair. No record claim.** The [frozen parameters](params.npz) are
+**[Two new own measurements](MEASUREMENT.md)** give −13,491.927 µHa/e.
+Both kinetic checks passed. Both runs had tail and mode warnings.
+[Entry files](https://github.com/jjoshua2/open-problems/tree/02fff1443b0f382e54d014a6898138e63099ade9/submissions/HEG2D/square_113_P_113_0_75/2026-12-29_jjoshua2_floating-crystal) are frozen for independent QMBL measurement.
+Do not update the pending capped fluid #182 or duplicate the entry. There is no
+official score for this crystal at the time of this report.
+
+## Original screen
+
+The [frozen parameters](params.npz) are
 for `HEG2D/square_113_P_113_0_75`, fully polarized. Use the [rounds state](https://github.com/jjoshua2/open-problems/blob/feb32fbdaeeee386b8d81034cb35e77aefdba446/qmbl-gas-rounds/state.py).
 The parameters belong to a new transfer from 69 electrons. The commit in
 [E-428](../../log/2026-12-25-X-floating-crystal-2d-Claude.md) and the later
@@ -146,12 +154,9 @@ validates the stored results and the exact NPZ file. Its SHA-256 is
 `26f5951fb5878125e87f9bfe921059283b175880425cf7bb255ff948401bd2b8`.
 The other digest in each diagnostic covers sorted numeric fields and shapes.
 
-## Next worker
+## Handoff
 
-Reserve this exact row and freeze these weights, the rounds state and both seeds.
-Use the current [pair policy](../../VERIFICATION.md). Inspect both kinetic estimates,
-tails, lattice order and sensitivity to start. The existing compiled kernels in
-verifier PR 14 do not cover this crystal. Do not route it through the capped gas
-kernel, drop a chain, shorten the second sampler or replace the open submission
-with a screen. If ordinary warm-up fails, test longer burn separately and retain
-the failed result.
+Check [the submission status](../../claims/X-heg-113-verification.md)
+before starting work. Inspect QMBL's two independent cards when both exist.
+If ordinary warm-up fails, preserve the failure and diagnose it in a separate
+run. Do not shorten the second sampler or use the capped gas kernel for this crystal.

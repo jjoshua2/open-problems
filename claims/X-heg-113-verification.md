@@ -2,7 +2,7 @@
 item: X-heg-113-verification
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-29T19:07Z
 branch: gas64
 index_commit: 869879e7e9a7a41328384bb24c2410ca4616d060
@@ -16,3 +16,10 @@ budget: Two independent own measurements of 128 x 512, separate verifier cost ch
 ---
 
 Keep the queued fluid untouched. Raw measurement evidence is distinct from a verifier pair.
+
+[Results and caveats](../log/2026-12-29-X-heg-113-verification-Codex.md).
+[The submission files](https://github.com/jjoshua2/open-problems/tree/02fff1443b0f382e54d014a6898138e63099ade9/submissions/HEG2D/square_113_P_113_0_75/2026-12-29_jjoshua2_floating-crystal) passed the format check on
+`submit-heg2d-113-p75-crystal-20261229` at `02fff144`.
+Check [upstream for this branch](https://github.com/quantum-many-body-leaderboard/open-problems/pulls?q=is%3Apr+head%3Ajjoshua2%3Asubmit-heg2d-113-p75-crystal-20261229)
+before taking any action. The separate fluid PR stays untouched. No official
+measurement is available here. Do not start another copy of this test.
