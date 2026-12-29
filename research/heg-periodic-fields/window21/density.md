@@ -25,3 +25,21 @@ $$D(t)= B(t-1)+B(t+1)-\tfrac12 B(t).$$
 Because $B(0)=2/3$ and $B(1)=1/6$, both value and slope of $D$ vanish at contact. The extension can still change the linear part of the relative backflow through other neighbours. The cusp test is essential. Expand the constrained coefficient into the full basis in every axis of the vector and matrix moves and in every scalar quadratic. An off-diagonal entry in a packed symmetric quadratic gets the factor of two from expanding a square. Map force rows back by the transpose. [tied.py](tied.py) applies the constraint only during training. Store ordinary expanded arrays and use the identical evaluator. Check the pullback and finite derivatives before training.
 
 Measure all three under the same protocol, inspect compression and compare to the ordinary trained star state. Select a simple safe state if the gain is unresolved. Use the [two controls](angle.md) on the held-out paths. Require fresh independent comparisons of an actual candidate. No tests on different spins or sizes count here.
+
+## Results from the first constrained fits
+
+After the penalty and guide, [compression](data/nearTied.json) found zero sign changes on 64 lines down to .0001953125 for all three arms. The median extrapolated slope after dividing out the Pauli zero was within .00006 of $r_s/3=10$. This alone does not ensure a useful trial. In the annular model, the variance of the energy influence in the guided run was 2,522 (µHa/e)², versus 1,045 for star. The largest absolute extrapolated slope error was .154 for regular. In regular the median local energy on compressed paths at .1 was about −33,000 with a very wide range. These are extrapolations conditional on the paths, with kinetic cancellation at the smallest separations. The compression paths start on the parent. They can miss other sign pockets.
+
+The [signed two-sided comparison](angle.md) at equal weights for direct and guided independent paths gave the following selection results against star. Units are µHa/e. Rows share the two star banks.
+
+| Addition to star | Signed gain | Chain SE | Largest block SE | Raw gain | Raw SE |
+|---|---:|---:|---:|---:|---:|
+| Compressed-pair penalty and guide, restrained | .00153 | .00338 | .00356 | .00102 | .02225 |
+| Same and one tied function, annular | .01414 | .03146 | .03078 | −.09857 | .14141 |
+| Same and both short splines, regular | .19175 | .02063 | .02163 | .21988 | .10557 |
+
+[Regular ordinary](data/starregularbr0angle.json) saved .20912 ± .03926 and [regular guided](data/starregularbr1angle.json) .17438 ± .01268. Both are eligible for a longer test of these exact parameters. The screened model has 1,076 stored trainable slots including inactive and fixed directions. [Independent gradient and kinetic checks](data/regularsigned.json) passed. The training change combines guide and penalty. This design cannot attribute their effects separately.
+
+## Confirmation plan
+
+Freeze star (`d2c85b4d4c0d672e631fdacb5a6729e2397dafe4d1b7d86ed141d14c913eba92`) and regular (`b1cad8b212d44291bac724fddfb83aeaf2f6eb7f5cceee78325111fadb251970`). Compare to the parent and to refit. Use only new draws 2 and 3 for this check, 64 chains of 2,048 after 2,048 per run. Report the ordinary and guided effects and the equal average, with no change to the signed control. Check training variability in new star, refit, restrained and regular trajectories with the same procedure and distinct seeds. Compare added radial resolution against the matched restrained control directly. Prefer the simpler model if the new gain fails the three-error condition or close-pair behavior undermines it. Do not choose by noisy absolute estimates. The same checkpoint must pass separate fresh verification before any entry.

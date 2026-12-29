@@ -123,3 +123,39 @@ for k in star fine together; do
     done
 done
 ```
+
+For the constrained study, in a new shell with INDEX and VPY exported and the same four-core affinity, use
+
+```bash
+bash window21/refits.sh restrained annular regular
+source flex24/env.sh
+export HEG_CORES PYTHONPATH=range12:$PYTHONPATH
+run_heg window21/tail21.py nearTied star restrained annular regular
+for k in restrained annular regular; do
+  for r in 0 1; do run_heg window21/angle21.py star "$k" "stardraw$r" "${k}draw$r" "star${k}br$r"; done
+done
+```
+
+For the frozen confirmation use the native subshell for the first block, then the outer shell for the second.
+
+```bash
+export HEG_CORES
+run_heg window21/extend.py test rounds refit star regular --reps 2 3
+for r in 2 3; do
+    run_heg window21/angle21.py rounds star "roundsdraw$r" "stardraw$r" "longStar$r"
+    run_heg window21/angle21.py refit star "refitdraw$r" "stardraw$r" "longControl$r"
+    run_heg window21/angle21.py star regular "stardraw$r" "regulardraw$r" "longRegular$r"
+    run_heg window21/angle21.py rounds regular "roundsdraw$r" "regulardraw$r" "longAll$r"
+done
+```
+
+```bash
+bash window21/refits.sh star2 refit2 regular2 restrained2
+source flex24/env.sh
+export HEG_CORES PYTHONPATH=range12:$PYTHONPATH
+for r in 0 1; do
+    run_heg window21/angle21.py refit2 star2 "refit2draw$r" "star2draw$r" "repControl$r"
+    run_heg window21/angle21.py restrained2 regular2 "restrained2draw$r" "regular2draw$r" "repShort$r"
+    run_heg window21/angle21.py star2 regular2 "star2draw$r" "regular2draw$r" "repReg$r"
+done
+```
