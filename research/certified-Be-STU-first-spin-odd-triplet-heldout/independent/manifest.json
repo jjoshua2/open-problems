@@ -1,0 +1,16 @@
+{
+  "author": "2fe0b19987380fc0354e8336ac1f3961c723f7ae",
+  "path": "research/certified-Be-STU-first-spin-odd-triplet-heldout/independent/",
+  "status": "FULL PASS first odd 3P exact9",
+  "files": {
+    "README.md": "569d92062cfac3381927be0272b4db03630c8a23",
+    "prepare-alternate.js": "de7c73e9e2632f9b8e4dc78e34c4e923c6eba480",
+    "score-alternate.js": "db357d4567d410be3bb7fa8c19f7c6580f23ba2e",
+    "prepare-rows.json": "928933b34de1b6e9fbfda934471a0d9634fbde14",
+    "score-rows.json": "d26202d87bb26eb4113755eb46023eab9639c326",
+    "matrices.js": "91f7a00a8c86983d2c7d7411e1ef648c0d397976",
+    "matrices.json": "df22f183a031b130ab29ec224874174273931315",
+    "gates.json": "5e0f112a8ffbb60556cac125ff8c85faf041c18a",
+    "source.json": "480536fa7170ef016765d2ce42977e039c0fe661"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "actual": "Atom/Be_q0_s0_none_stu",
+  "source": "a7c5b919c43dc70e67a0d977cd825f6ff11e1832",
+  "table": "fca7b61d3b5876fd7e3b7f95aee7c6765ed2a157",
+  "liveLedgers": [
+    "963b8226eb6d732570ce8e9f962392aff436b621",
+    "4efc6ac6a81510e546495b4edf7f061518c8acfb"
+  ],
+  "priorSpectral": "e46ef78b24e5fbccd569ec556ea4368cb84e4321",
+  "priorUnique": "be6c429b8816a640f65bb5064385fc3f30db00a0",
+  "groundU": "-.994153196687",
+  "groundL": "-1.129596",
+  "groundPole": "-.987738",
+  "priorTripletU": "-.838560925954",
+  "ionL": "-.666270",
+  "donorS": "5e1ab40e12dbc1096f7c04fea606b5fe225282eb",
+  "donorP": "1c2d79181697222023c3140142ffa56e90618e9f",
+  "oldQ": "fd052073a88a0728294ba5cc2f08f793fda1fe55",
+  "bfdProof": "db8cbb7093a47528d8623f7c47f8808b5426010b",
+  "method": "Actual STU scalar local -2/r, s-positive/p-negative projectors, no higher corrections. No physical interacting fit. Stage1 unchanged literal ccECP q_s,q_p and old STU q+trunc(rq) control, analytic exact signed bare h_s+h_p+J±K, cumulative radial kernels with convex reciprocal and analytic first nuclear/centrifugal cells. Exact t6 auxiliary full-domain a=-.564798,s2=-.299501,l2=-.274605 inherited. New p ground fixed affine tests [-422940,-422700,-422500] microHa strongest count0; p2 [-320000,-310000,-300000,-299501] strongest count<=1, source-only rule, no bracket or search. d=min(s2,p2,l2), all allocations outside ss/sp floor min(a+d,2c), exact L>=2 etc. Stage2 fixed 8+8 auxiliary nodal tridiagonal generalized inverse iterations at shifts -0.566/-0.424 from literal donor (Dirichlet endpoints, midpoint cell potential, analytic first-cell nuclear -u1² and p centrifugal u1²/h, later midpoint of chord/right tangent), exact nonnegative rounded q maxabs1e12. Exact actual aux q ray/fidelity with full signed h and f6; same literal donor control with same spectral floors. Same full inverse rank3 W, 320 radial×32 angular histogram and four-corner box/integration binary/TV/nested fixed t2, three fixed targets [-900000,-895562,-895062] microHa, no adapting to score. Strongest passing target; strict relative to actual newly certified unchanged-donor triplet U, not BFD U. No new q evaluated as interacting trial.",
+  "gates": {
+    "tripletGain": ".005 vs prior upper",
+    "orbitalMargin": ".0001 above donor triplet upper",
+    "ionTriplet": ".03 below ion lower",
+    "ionSinglet": ".03 below ion lower",
+    "strictSpin": "best full odd singlet lower > new donor triplet U",
+    "stretch": "margin≥.0005",
+    "matched": ".001 strongest successful lower floor advantage vs literal donor (nonwin if same)"
+  },
+  "caps": {
+    "radialCells": 6200,
+    "sourceTests": 7,
+    "inverseIterationsEach": 8,
+    "physicalProfiles": 4,
+    "physicalKernels": 4,
+    "angularCellsPerArm": 1643520,
+    "targets": 3
+  },
+  "stop": "No threshold/grid/fit/cap expansion. If p tests fail retain prior floors only, no hidden inference; if orbit proof fails do not infer first spin. If strict spin fails retain scoped orbital and nonwin. No new ground/phase/record."
+}

@@ -1,0 +1,48 @@
+[
+  {
+    "sha": "a7c5b919c43dc70e67a0d977cd825f6ff11e1832",
+    "url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Atom/Be_q0_s0_none_stu.json",
+    "id": "Atom/Be_q0_s0_none_stu",
+    "params": {
+      "element": "Be",
+      "Z": 4,
+      "charge": 0,
+      "N_up": 1,
+      "N_dn": 1,
+      "basis": "none",
+      "variant": "Stuttgart ECP (semi-empirical for Li, Be, Na, Mg; ab initio otherwise), core-polarization term omitted, from PySCF",
+      "core_electrons": 2
+    },
+    "rows": [
+      [
+        "VMC",
+        -1.01095,
+        null,
+        "variational"
+      ]
+    ]
+  },
+  {
+    "sha": "a7c5b919c43dc70e67a0d977cd825f6ff11e1832",
+    "url": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/8f93cdc52874c5da118c520485f6ce9b5d2eda16/data/Atom/Be_q0_s0_none_stu.json",
+    "id": "Atom/Be_q0_s0_none_stu",
+    "params": {
+      "element": "Be",
+      "Z": 4,
+      "charge": 0,
+      "N_up": 1,
+      "N_dn": 1,
+      "basis": "none",
+      "variant": "Stuttgart ECP (semi-empirical for Li, Be, Na, Mg; ab initio otherwise), core-polarization term omitted, from PySCF",
+      "core_electrons": 2
+    },
+    "rows": [
+      [
+        "VMC",
+        -1.01095,
+        null,
+        "variational"
+      ]
+    ]
+  }
+]

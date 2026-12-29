@@ -1,0 +1,22 @@
+{
+  "actual": "Atom/Be_q0_s0_none_stu",
+  "path": "research/certified-Be-STU-first-spin-odd-triplet-heldout/",
+  "status": "actual first odd 3P and exact9 candidate PASS peer pending",
+  "files": {
+    "prelock.json": "ad91821280813cb1857a0073caff02421529c7bf",
+    "donor-s.json": "5e1ab40e12dbc1096f7c04fea606b5fe225282eb",
+    "donor-p.json": "1c2d79181697222023c3140142ffa56e90618e9f",
+    "old-q.json": "fd052073a88a0728294ba5cc2f08f793fda1fe55",
+    "stuttgart_dz.dat": "fca7b61d3b5876fd7e3b7f95aee7c6765ed2a157",
+    "README.md": "205fb7894515b9ef9599276b3a216f7a07d76581",
+    "prepare.js": "e42b3410a73625c454d8439adc4841d2272e02dc",
+    "score.js": "55538d33d21337c964eef6f3fe64715caf1023e6",
+    "prep.json": "91dae53324565871b7fdcd39f616c2aa3835eda6",
+    "old-histogram.json": "c598edfe07a4811aabb524b5951592d5856b7b39",
+    "new-histogram.json": "d0a57ee48800fde6acd2cbb91e3701e81b13c0fb",
+    "old-gates.json": "1a9cec83202470b70d56babae2e4befe25be53b4",
+    "new-gates.json": "be26d5aef9635e0bb4002cf0d678fbdf91a98532",
+    "source.json": "4ccd7fd664b2205f62dbb599122f68aa80110a8f",
+    "prior-stu-manifest.json": "e46ef78b24e5fbccd569ec556ea4368cb84e4321"
+  }
+}
