@@ -20,3 +20,19 @@ $$z=\frac{\langle h_b/D\rangle_{h_a}}{\langle h_a/D\rangle_{h_b}}.$$
 For any integrand $F$ use $\langle F/D\rangle_{h_a}+z\langle F/D\rangle_{h_b}$, proportional to its integral. Apply this to both energy numerators, the signed control and the two physical normalizations. Recompute $z$ and all ratios after deleting each chain within each source. For autocorrelations and blocks differentiate the entire reduction, including $z$. The raw difference, signed control and symmetric estimates use the same draws. Never count them as three replications. The independent spinless 1D torus check has displaced nodes and uses direct Dirichlet integration for truth.
 
 The previous local-energy-only bridge in [bridge21.py](bridge21.py) gave a nearly unresolved star gain despite overlaps around .99992. Compare its output, the Hermitian control and the symmetric reduction on the same saved banks. Treat improvements seen on those sets as selection results and repeat with fresh independent drawings.
+
+## Result on the first five contrasts
+
+All nine [1D calculations](data/toyAngle.json) passed, including unequal guides and amplitude offsets. The symmetric expression performed badly as a variance control for these HEG nodal shifts. It replaces local energy noise with a large contribution from gradients of the ratio near displaced nodes. The signed control performs better in both types of sample. Keep it for fresh confirmation. These comparisons are not independent across rows since controls are shared.
+
+Each contrast below averages one comparison using ordinary paths and one using guided paths with equal weight. Gains in µHa/e are baseline minus candidate. Columns give signed-control gain, chain SE, maximum block SE and the symmetric SE. The state-selection samples have 64 chains of 1,024 draws per law after 1,024 transitions.
+
+| Baseline → change | Gain | SE | Block SE | Symmetric SE |
+|---|---:|---:|---:|---:|
+| Rounds → equal-range refit | .17628 | .01432 | .01439 | .31816 |
+| Rounds → star | .25071 | .01556 | .01613 | .44324 |
+| Refit → star | .08018 | .01302 | .01269 | .26301 |
+| Refit → finer | −.22660 | .14208 | .14432 | .20340 |
+| Refit → finer and star | −.35294 | .10700 | .11141 | .26549 |
+
+For instance, see [direct refit to star](data/refitstarbr0angle.json) and [guided](data/refitstarbr1angle.json). The direct and guided signed gains are .09539 ± .02543 and .06497 ± .00564. Sampling the derivative guide improves precision of this control. The symmetric error still exceeds .28 on the guided law. Keep the signed control's fixed coefficient of one. Confirm before promoting. The last row has [severe tails](density.md). Its nominal significance is unreliable.

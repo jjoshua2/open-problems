@@ -99,3 +99,19 @@ python3 window21/receipt.py pr38
 ```
 
 [The control](data/pair38/summary.json) qualified at −32047.635 ± .553 µHa/e. Sampler one gave −32047.476 ± .765 with R-hat and thermalization warnings. Sampler two gave −32047.809 ± .801, with an R-hat warning. Both had no HEG advisories. This resolves the earlier lack of a matched research pair for that checkpoint. The upstream allocation failure remains open. Resource log [here](data/pair38/audit.json). The combined difference in favor of the new 21/30 rounds parent is **14.661 ± .572 µHa/e**, with independent variances added. The prior V-135 native comparison and the baseline quoted on #38 are different evidence.
+
+For the symmetric and signed comparison, in a fresh native subshell with PYTHONPATH and HEG_CORES as above
+
+```bash
+run_heg window21/angle21.py
+for k in refit star; do
+    for r in 0 1; do
+        run_heg window21/angle21.py rounds "$k" "parent$((6-r))" "${k}draw$r" "rounds${k}br$r"
+    done
+done
+for k in star fine together; do
+    for r in 0 1; do
+        run_heg window21/angle21.py refit "$k" "refitdraw$r" "${k}draw$r" "refit${k}br$r"
+    done
+done
+```
