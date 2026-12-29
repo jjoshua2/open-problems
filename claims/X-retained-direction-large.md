@@ -16,3 +16,5 @@ budget: CPU only, staged control then independent checks if promising, up to sev
 ---
 
 No queued PR edits. Shuriken 96 baseline tail diagnostics are a separate study. This tests a new optimizer. The 8x8 cases are distinct from the active 22+22 cell and the 6x32 stripes.
+
+2026-12-29 15:31 UTC. [Frozen states, C/JAX tests and controls](https://github.com/jjoshua2/open-problems/tree/f83d19f93d2dbd6d0cb1dfdf9282a3f0c9685f05/research/retained-direction-large) are archived. Paired half-step screens lowered energy by 277 ± 9 and 28 ± 2 millionths/site on pyrochlore and shuriken. A rare shuriken cancellation failed the original local check. Fresh guarded implementations passed on those rows. Independent full pairs started on 2.7.1 at 26ecd95, seeds 181215301/2 and 181215303/4, 4 h cap per score. Do not count these as records or duplicate either run. The Hubbard channel fit missed on holdout. A local charge and spin response with a fixed single-channel control is being tested on fresh 15911/15912. No entry branches changed.
