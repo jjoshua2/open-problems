@@ -13,6 +13,21 @@ class TestAdoption(unittest.TestCase):
         self.assertEqual(audit.reservations(claims, {"Hubbard/id_2", "J1J2/square_64_P_0.6"}),
                          {"open": ["J1J2/square_64_P_0.6"]})
 
+    def test_research_dots_do_not_overwrite_leaderboard_stage(self):
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            test_swarm.git(root, "init")
+            for d in ("data", "claims", "log", "audit/qdot"):
+                (root / d).mkdir(parents=True)
+            dot = "QDot2D/harmonic_6_O_3_3_w0.1"
+            (root / "data/progress.csv").write_text(f"instance_id,stage\n{dot},unscorable\n")
+            (root / "audit/qdot/coverage.csv").write_text(f"instance_id\n{dot}\n")
+            (root / "claims/X-dot.md").write_text(f"---\nstatus: open\n---\n{dot}")
+            test_swarm.TestLaunch().commit(root)
+            result = audit.audit("HEAD", root)
+            self.assertEqual(result["untouched_mentions"], {})
+            self.assertEqual(list(result["qdot_mentions"].values()), [[dot]])
+
     def test_snapshot_ignores_work_outside_scope_and_rejects_untracked_claim(self):
         with TemporaryDirectory() as temp:
             root = Path(temp)

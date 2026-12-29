@@ -57,4 +57,6 @@ python3 library/audit_swarm.py "$PREVIOUS_INDEX_COMMIT"
 python3 library/audit_swarm.py "$PREVIOUS_INDEX_COMMIT" --json
 ```
 
+Check `qdot_mentions` separately against [quantum-dot coverage](audit/qdot/coverage.csv). These research rows retain their upstream stage. Check upper and lower tables too.
+
 Read the flagged files. An edit may be a retrospective correction. The audit checks headers, claim links and literal mentions of untouched IDs in potentially open claims. Some mentions exclude a row. Check aliases, scope, current activity and raw evidence by hand. Only the owner should change a claim. Do not dispatch a blind test or disclose other results to a blinded worker.

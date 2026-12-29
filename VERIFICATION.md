@@ -59,6 +59,24 @@ consistency before investing in longer runs. Preserve the reduced-budget label. 
 single local estimate, outside the two-full-run evidence column. A patched scorer, including
 one assembled from several pull requests, belongs under research even if the base is QMBL.
 
+## What changed in 2.8
+
+Research 2.8.0 adds open harmonic `QDot2D` states. [All 80 indexed inputs](audit/qdot/coverage.csv)
+passed setup. Use ordinary `verify.py` with a JAX or Flax wavefunction. The upstream pin lacks
+this scorer. Check [the calibration and prior upper bounds](audit/qdot/README.md) before choosing a row.
+
+```sh
+python "$INDEX/verify.py" info --instance-file "$INSTANCE"
+python "$INDEX/verify.py" probe --instance-file "$INSTANCE" --state jax:state.py:build --params params.npz --seed 4101
+python "$INDEX/verify.py" pair --instance-file "$INSTANCE" --state jax:state.py:build --params params.npz --dir fresh-dot-pair
+```
+
+Use **total effective hartree** for both energy and uncertainty. Read omega from the JSON.
+Check the [sample, burn and thinning requirements](verifier/RESEARCH.md#harmonic-quantum-dots),
+the two derivative methods and all nine physics gates. Inspect `thermalisation` and
+`kinetic_estimators` warnings. A passing pair is research evidence. The radial plausibility
+check supplies no certificate. Preserve the exact lower and upper registries separately.
+
 ## What changed in 2.7
 
 Use the pinned launcher for **new** research pairs across models. At safe checkpoints about every
@@ -78,8 +96,8 @@ original revision. Compare the evaluator in each card with the intended pin.
   Budget separately for compilation and closing gates. See [the timed replay](audit/heg-reference/README.md).
 - Hubbard and HEG use the same stable pin. Spin flags do not add block resume or HEG speedups.
   Existing [HEG worker settings](#what-changed-in-262) still apply. Use separate experimental
-  branches for new protocols until tested and pinned. QDot2D and molecular lower-bound
-  experiments still need their own revisions.
+  branches for new protocols until tested and pinned. Molecular lower-bound experiments
+  still need their own revision.
 - Impurity MPS is included. Patch 2.7.1 handles exactly constant sample values without
   manufacturing an error bar from rounding. The sampling and agreement checks still apply.
 
@@ -436,7 +454,7 @@ it automatically for Impurity data, `ed-gate`, `lower-bind` and `lower-check`. U
 The first fetch of each pin requires GitHub access. Clean detached checkouts are cached under
 `~/.cache/qmbl-verifier` or `QMBL_VERIFIER_CACHE`. Keep results elsewhere.
 
-This snapshot pairs [research-stable 2.7.2](https://github.com/jjoshua2/verifier/commit/ada6888ea87cd5bcda24b7ca9c01c42775845916)
+This snapshot pairs [research-stable 2.8.0](https://github.com/jjoshua2/verifier/commit/fef3811131f4ddabf4a3f1c53da6460f3c5e1811)
 with [QMBL v1.14.3](https://github.com/quantum-many-body-leaderboard/verifier/commit/83528b6fd8fe40032b6ff8f5d33c30b8a3db42be).
 For maintainers, test changes in [the fork](https://github.com/jjoshua2/verifier/tree/research-stable),
 then from the index worktree run the commands below. Review the diff and commit the entire

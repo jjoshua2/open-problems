@@ -1,0 +1,43 @@
+{
+  "seeds": [
+    280001,
+    280002
+  ],
+  "instance_id": "QDot2D/harmonic_2_O_1_1_w1",
+  "inputs": [
+    "--state",
+    "jax:index/audit/qdot/control.py:build",
+    "--params",
+    "qdot94.npz",
+    "--chunk-size",
+    "512"
+  ],
+  "provenance": {
+    "instance_sha256": "c65fc473ad67b3064b827663d7eb50bec17fbe150335d157c46da18ecd943fb0",
+    "verifier_sha256": "89a6827b458a32ec9acf2612db46b98d1603c5fbe18ad355ebdbcc4a7394b199",
+    "verifier_commit": null,
+    "dependencies": {
+      "python": "3.12.16",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "netket": "3.23.0",
+      "jax": "0.8.3",
+      "jaxlib": "0.8.3",
+      "flax": "0.12.6",
+      "h5py": "3.16.0"
+    },
+    "framework": "jax",
+    "entry_point": "build",
+    "state_file_sha256": "cfaa26d785e91e97ebad420f18a3e079d5872103905ee8b807212d1d041f2419",
+    "checkpoint_sha256": "29bd8e363ddac9efdbf48a849b0e3b0e3fb78eadfc017e3bb0264b016ef28549",
+    "kernel_sha256": null,
+    "refresh": false,
+    "spin_burn": null,
+    "spin_chains": null
+  },
+  "instance_file": "v/instances/QDot2D/harmonic_2_O_1_1_w1.json",
+  "reference_file": null,
+  "reference_sha256": null,
+  "mode": "research",
+  "max_hours": 4
+}

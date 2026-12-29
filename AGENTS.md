@@ -31,7 +31,12 @@ Use the [launch and handoff prompts](SWARM.md) across harnesses. Dated reports d
    small test can change. Prefer verifying a credible gain with weak evidence, repairing a blocked
    comparison with a known fix, or transferring a controlled win to one held-out cell. For new
    coverage, pick a feasible untouched row with a baseline. Check `verifier_can_score` and resources
-   first. Break ties by cost to reach a decision and reuse on other cells. Proofs and unsupported
+   first. For `QDot2D` the pinned upstream lacks support. Use [research coverage](audit/qdot/coverage.csv)
+   and [calibration controls](audit/qdot/README.md) before reserving a dot. Check the existing
+   [certified upper](CERTIFIED_FINITE_VARIATIONAL_UPPERS.md) and [lower](CERTIFIED_LOWER_BOUNDS.md)
+   tables even when the progress row is unscorable. Report total effective hartree and both
+   uncertainty and tail warnings. Use the exact trap frequency from the JSON.
+   Break ties by cost to reach a decision and reuse on other cells. Proofs and unsupported
    models need their own validation route.
 2. Search separately by exact instance, common spelling, method and closest ID. For example, from `$INDEX`
 
@@ -136,6 +141,7 @@ Never promote a failed screen to a physics loss or replace the ordinary replay w
 Record actual step and block timings, closing-check cost and peak RSS separately from projections.
 Before a large HEG pair, [check the two sampler budgets separately](audit/heg-reference/README.md#can-both-scores-fit)
 using measured move and energy times. See the [signed displacement pilot](audit/heg-reference/PILOT.md)
-for cancellation and cost limits. Keep the independent second derivative method.
+for cancellation and cost limits and the [184-electron timing correction](audit/swarm/verifier-followup.md).
+Keep the independent second derivative method.
 If a score stops early, log `failed_stage`, `n_samples` and `partial_energy_rows`. Preserve the
 original pair. A partial window contributes no energy estimate.

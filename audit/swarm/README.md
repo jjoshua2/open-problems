@@ -1,5 +1,7 @@
 # Swarm review · December 29
 
+[New HEG and spin dispatch notes](verifier-followup.md) · [Quantum-dot controls](../qdot/README.md)
+
 [Snapshot](2026-12-29.json) from the merge of [#51](https://github.com/jjoshua2/open-problems/pull/51) through [15d8694](https://github.com/jjoshua2/open-problems/tree/15d8694bce5d6335d659b7745d8c46ba5e381de6). [How to rerun](../../SWARM.md#check-adoption) · [Release checks](../../log/2026-12-29-X-verifier-270-rollout-Codex.md) · [Current policy](../../AGENTS.md).
 
 | Files | New, passed | New, review | Edited, passed | Edited, review |

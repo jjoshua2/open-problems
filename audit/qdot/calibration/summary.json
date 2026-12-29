@@ -1,0 +1,26 @@
+{
+  "mode": "research",
+  "passed": true,
+  "problems": [],
+  "energy_per_site": 3.004867915516398,
+  "sigma_per_site": 6.75933726651444e-05,
+  "agreement_sigmas": 0.20757516288119207,
+  "warnings": [
+    [],
+    []
+  ],
+  "unreliable_sigma_seeds": [],
+  "burn_cap_seeds": [],
+  "skipped_kernel_check_seeds": [],
+  "nonfinite_fields_by_sampler": [
+    {},
+    {}
+  ],
+  "exact_check": {
+    "reference_total": 3.0,
+    "difference_total": 0.004867915516398202,
+    "allowance_total": 0.0002027801179954332,
+    "rule": "3 sigma",
+    "below": false
+  }
+}
