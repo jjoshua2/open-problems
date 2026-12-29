@@ -1,0 +1,107 @@
+== op_verify.py score --seed 3907712, run through score_resume.py (verifier v1.14.3 with the burn-in fix of verifier pull request #4)
+[burn-in fix applied to MCState.sample]
+[score] Hubbard/rectangular-6x32_192_P_84_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 24.0 h; seed 3907712
+[score] burn-in 256/256 sweeps per chain, 14.4 min
+[score] local-energy check (block 0): max |dE| 3.70e-10, pass True
+[score] 8192 samples, 27.8 min, E_total -145.715945, sigma_total 0.0224
+[score] 16384 samples, 40.1 min, E_total -145.719125, sigma_total 0.015
+[score] 24576 samples, 50.4 min, E_total -145.715179, sigma_total 0.0141
+[score] 32768 samples, 61.2 min, E_total -145.715520, sigma_total 0.0104
+[score] 40960 samples, 71.1 min, E_total -145.712335, sigma_total 0.0105
+[score] 49152 samples, 82.0 min, E_total -145.716845, sigma_total 0.0103
+[score] 57344 samples, 94.2 min, E_total -145.717206, sigma_total 0.0103
+[score] 65536 samples, 106.6 min, E_total -145.715685, sigma_total 0.0074
+[score] 73728 samples, 117.4 min, E_total -145.717322, sigma_total 0.00739
+[score] 81920 samples, 127.7 min, E_total -145.719073, sigma_total 0.0074
+[score] 90112 samples, 137.0 min, E_total -145.718170, sigma_total 0.00744
+[score] 98304 samples, 147.2 min, E_total -145.719448, sigma_total 0.00737
+[score] 106496 samples, 156.9 min, E_total -145.721271, sigma_total 0.00735
+[score] 114688 samples, 168.6 min, E_total -145.719507, sigma_total 0.00747
+[score] 122880 samples, 179.5 min, E_total -145.717657, sigma_total 0.0075
+[score] 131072 samples, 190.4 min, E_total -145.716946, sigma_total 0.00564
+[score] E/site -0.75894243 +- 2.9e-05, status warn, qualified True, 131072 samples, 3.17 h
+
+== op_verify.py score --second --seed 8215064, run through score_resume.py (verifier v1.14.3 with the burn-in fix of verifier pull request #4)
+[burn-in fix applied to MCState.sample]
+[score] Hubbard/rectangular-6x32_192_P_84_8: second sampler: hop (graph distance <= 2) 0.50 + site exchange 0.50, 128 chains; budget 131072 samples; cap 24.0 h; seed 8215064
+[score] burn-in 256/256 sweeps per chain, 22.8 min
+[score] local-energy check (block 0): max |dE| 4.75e-12, pass True
+[score] 16384 samples, 44.6 min, E_total -145.728584, sigma_total 0.0139
+[score] 32768 samples, 63.4 min, E_total -145.721657, sigma_total 0.0101
+[score] 49152 samples, 81.2 min, E_total -145.723679, sigma_total 0.01
+[score] 65536 samples, 100.9 min, E_total -145.728354, sigma_total 0.0073
+[score] 81920 samples, 120.3 min, E_total -145.725202, sigma_total 0.00726
+[score] 98304 samples, 140.8 min, E_total -145.722340, sigma_total 0.00729
+[score] 114688 samples, 160.1 min, E_total -145.725392, sigma_total 0.00724
+[score] 131072 samples, 178.6 min, E_total -145.724283, sigma_total 0.0052
+[score] E/site -0.75898064 +- 2.7e-05, status warn, qualified True, 131072 samples, 2.98 h
+
+== op_verify.py combine
+{
+ "instance_id": "Hubbard/rectangular-6x32_192_P_84_8",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "measurements": [
+  {
+   "seed": 3907712,
+   "energy_per_site": -0.7589424288697352,
+   "sigma_per_site": 2.9355886895326175e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 11422.79196416,
+   "state_hash": "9370c81521325ffa",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  },
+  {
+   "seed": 8215064,
+   "energy_per_site": -0.7589806385406755,
+   "sigma_per_site": 2.71015181807672e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 10718.016392747,
+   "state_hash": "9370c81521325ffa",
+   "variant": "second",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "second"
+ ],
+ "second_sampler": true,
+ "agreement_sigmas": 0.9563600586426731,
+ "energy_per_site": -0.7589630570051578,
+ "sigma_per_site": 1.9913012122509587e-05,
+ "energy_total": -145.7209069449903,
+ "sigma_total": 0.0038232983275218405,
+ "target": null,
+ "gap": null,
+ "new_record": null,
+ "first_state_candidate": true,
+ "below_estimates": [],
+ "problems": [],
+ "verified": true,
+ "claim_ready": true
+}
+
+== op_verify.py logpsi-check
+{
+ "n": 48,
+ "max_abs_dlog_abs": 0.0,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "python",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+
+== chains from extreme starts
+random                       start log|psi| -170.5, then (mean, max) [(-128.3, -98.5), (-97.8, -76.2), (-91.2, -76.2)], E -0.75900(0.00040) worst chain -0.7532 log|psi| -90.72
+doublon_block                start log|psi| -858.8, then (mean, max) [(-811.7, -710.5), (-656.6, -496.7), (-216.2, -80.0)], E -0.75830(0.00036) worst chain -0.7548 log|psi| -91.61
+holes_together               start log|psi| -110.0, then (mean, max) [(-115.9, -103.7), (-111.4, -92.9), (-93.2, -76.7)], E -0.75826(0.00036) worst chain -0.7509 log|psi| -90.92
+spins_apart                  start log|psi| -434.8, then (mean, max) [(-407.3, -375.7), (-322.2, -243.8), (-147.1, -84.7)], E -0.75356(0.00119) worst chain -0.7347 log|psi| -93.54
+doublons_on_one_sublattice   start log|psi| -170.0, then (mean, max) [(-113.6, -90.1), (-92.6, -77.0), (-91.4, -75.6)], E -0.75890(0.00031) worst chain -0.7551 log|psi| -91.45
+
+spins apart again, 450 sweeps instead of 100
+spins_apart                  start log|psi| -435.0, then (mean, max) [(-195.7, -89.2), (-92.4, -72.5), (-91.0, -73.9)], E -0.75937(0.00037) worst chain -0.7542 log|psi| -90.76
