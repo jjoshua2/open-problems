@@ -1,0 +1,26 @@
+{
+ "instance_id": "Hubbard/square_36_P_24_4",
+ "instance_sha256": "6c15124a2064313e24d431b7657c905b958c32bcb1657122c1a1034d9063c97f",
+ "verifier": "research-stable 2.6.2 (based on QMBL v1.14.3)",
+ "diagnostic_only": true,
+ "qualified": false,
+ "seed": 0,
+ "checks": [
+  {
+   "name": "repeat",
+   "pass": true
+  },
+  {
+   "name": "generic_local_energy_finite",
+   "n": 8,
+   "pass": true
+  }
+ ],
+ "n_inputs": 8,
+ "n_finite": 8,
+ "state_hash": "be4350583eff2cd3",
+ "route": "Hubbard",
+ "scope": "fixed inputs, repeatability and the checks listed below",
+ "pass": true,
+ "wall_s": 17.679521067999303
+}

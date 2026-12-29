@@ -1,0 +1,5 @@
+[score] Hubbard/square_36_P_24_4: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 4.0 h; seed 604172101
+[score] burn-in 256/256 sweeps per chain, 3.6 min
+[score] local-energy check (block 0): max |dE| 1.75e-13, pass True
+[score] 8192 samples, 6.9 min, E_total 5.346091, sigma_total 0.00476
+[score] 16384 samples, 10.0 min, E_total 5.344108, sigma_total 0.00332
