@@ -9,7 +9,7 @@
 }
 
 
-== verifier evaluate(), seed 1, inner loops in our C++ kernels
+== accelerated run: verifier evaluate(), seed 1, inner loops in our C++ kernels
 [heg] HEG3D/fcc_184_P_161_23_60: all-electron Gaussian Metropolis, 128 chains, 184 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 12.0 h; seed 1
 burn-in 3680 moves, step 1.053, 44s
 4096 E -12252.2 +- 0.6 147s
@@ -52,7 +52,7 @@ repeat True 2.415380167027134e-15 log|psi| of 1024 samples asked again = the sam
 antisymmetry True 1.1368683772161603e-12 log psi after swapping two electrons of the same spin = log psi + i pi (190 pairs)
 twist True 4.547473508864641e-13 log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k
 
-== verifier evaluate(), seed 2, inner loops in our C++ kernels
+== accelerated run: verifier evaluate(), seed 2, inner loops in our C++ kernels
 [heg] HEG3D/fcc_184_P_161_23_60: one-electron Gaussian Metropolis, 128 chains, 184 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 12.0 h; seed 2
 burn-in 677120 moves, step 16.49, 4147s
 4096 E -12252.3 +- 0.6 4188s
@@ -94,6 +94,44 @@ compression True 5.2941436770163985 B = 2 log|psi(T x)/psi(x)| + log J over 20 m
 repeat True 2.760956710614513e-15 log|psi| of 1024 samples asked again = the sampler's value (tol 1e-08)
 antisymmetry True 9.094947017729282e-13 log psi after swapping two electrons of the same spin = log psi + i pi (190 pairs)
 twist True 4.547473508864641e-13 log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k
+
+== compare-evaluators, our C++ kernels against the packaged state (the phase is copied from the state and is no check)
+{
+ "n": 20,
+ "atol": 1e-07,
+ "rtol": 1e-07,
+ "phase_offset": 0.0,
+ "checks": {
+  "log_abs": {
+   "max_abs": 3.296918293926865e-12,
+   "index": 15,
+   "pass": true
+  },
+  "phase": {
+   "max_abs": 0.0,
+   "index": 0,
+   "pass": true
+  },
+  "kinetic": {
+   "max_abs": 7.673861546209082e-13,
+   "index": 19,
+   "pass": true
+  }
+ },
+ "pass": true,
+ "instance_id": "HEG3D/fcc_184_P_161_23_60",
+ "diagnostic_only": true,
+ "candidate_dtypes": {
+  "logpsi": "complex128",
+  "kinetic": "float64"
+ },
+ "reference_dtypes": {
+  "logpsi": "complex128",
+  "kinetic": "complex128"
+ },
+ "verifier": "research-stable 2.7.1 (based on QMBL v1.14.3)",
+ "configs_sha256": "8a39f2319936f1cfdd9ad23c7c91cf247d13a487d967ae1c047bfc3de36e1dd5"
+}
 
 == fresh samples, energies in microhartree per electron
 287s 20480 samples E -12252.11 +- 0.22 (naive 0.17) sd 24 | halves -0.1 +- 0.4 | Klap-Kgrad 5.8 +- 2.9 | T 1169.9 V -13422.0 | rhat-like 1.0049
