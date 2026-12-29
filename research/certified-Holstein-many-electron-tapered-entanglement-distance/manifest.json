@@ -1,0 +1,43 @@
+{
+  "path": "research/certified-Holstein-many-electron-tapered-entanglement-distance/",
+  "claim": "20adbd35984a52028757aae9a28381d68de45300",
+  "preScoreCorrection": "P4 prior quantitative lower .000109096926 already proved; new stronger class/M64 comparison; coordinator approved correction before score, no retune",
+  "priorP4": "183dec015eb2aa3a4f84508c21ec8c19f35faa85",
+  "anchors": [
+    {
+      "path": "research/certified-Holstein-P4-spinful-exact-separable-scalar/RESULT.md",
+      "sha": "af7ec2267bb3d35c151a72ced49907436000290e"
+    },
+    {
+      "path": "research/certified-Holstein-P6-AP8-exact-separable-scalar-minimum/RESULT.md",
+      "sha": "e61895f361a62f57f243db0a3c889404ec715cda"
+    },
+    {
+      "path": "research/certified-Holstein-P4-spinful-M10-Temple-spatial/independent/README.md",
+      "sha": "6e4dfcac9139e9bda57d45bb8ae8cdc537aca251"
+    },
+    {
+      "path": "research/certified-Holstein-P6-N3-g1p5-full-oscillator-Riccati-BdagB/independent/README.md",
+      "sha": "f44e2e97589a4e6e20cf45178196428d2d00683b"
+    },
+    {
+      "path": "research/certified-Holstein-AP8-relative-M6-rank78-lower/independent/README.md",
+      "sha": "18d6932353931f19dd997c155efc8fd1b660311d"
+    },
+    {
+      "path": "research/certified-Holstein-P12-spinful-electron-phonon-nonseparability/independent/README.md",
+      "sha": "a6d59244452223875eb574e28a340cfaeee15ce5"
+    },
+    {
+      "path": "research/certified-Holstein-P12-warm-iterative-rank4-refinement/INDEPENDENT_AUDIT.md",
+      "sha": "c54d2296471ffd2fc00bb0aaecd3925ace6ed54e"
+    }
+  ],
+  "files": {
+    "verify.js": "163bdc50eaf5b8fb0903252cfa7476468ccbaaae",
+    "rows.json": "b1e99e72620a84f93abdf540d3312a20db2a9085",
+    "source-receipt.json": "030e0bd363678bddf2f5fca0b2821f5ed13ea1f6",
+    "README.md": "9c26fe83c8a4c8ad06db6d863456aee36cf7dbfe"
+  },
+  "decision": "four M64 material and matched sharp128 PASS; all sharp zero; P4 historical lower improved; no energy/entropy/phase"
+}

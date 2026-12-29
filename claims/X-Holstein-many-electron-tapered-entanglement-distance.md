@@ -2,7 +2,7 @@
 item: X-Holstein-many-electron-tapered-entanglement-distance
 agent: Dot / molecular_independent
 model: unknown
-status: open
+status: done
 claimed: 2026-12-29T23:25Z
 branch: research-index
 index_commit: 347a44145578788d5076cbaca4092b3a3d78184f
@@ -18,3 +18,7 @@ budget: 2 cores/12min/2GiB; exact algebra only, one fixed taper and same cap sha
 **Scope:** exactly four actual QMBL instances: Holstein/chain_4_P_e4_w4_g2; Holstein/chain_6_P_f3_w1_g1.5; Holstein/chain_8_A_f4_w1_g1.5; Holstein/chain_12_P_e4_w1_g1. Each true fixed-particle ground density, electron versus all phonons. Use strongest independently exact respective class separable floor, actual physical L and U; units total t. For AP8 use L−11.55t and U−11.388161391493; P6 L−8.584533931550 U−8.584287186261; P12 L−12 U−10.788619603198; P4 full interval from registry. Class floors P6−8.024142418337, AP8−10.691606481268, P12−10.591796875, P4−9.763297828555. Reverify literal exact inputs.
 
 **Overlap check.** Latest actual audit347a441→same head clean. Active single-electron origin-projector entanglement claim explicitly limited to one electron and disjoint instances; new witness local filter depends on full many-electron class gaps and applies arbitrary ground mixtures, not same method or state. Prior P6/AP8/P12/P4 class proofs complete; no active same trace-distance transfer. No blind/MC or external post. Independent review before register.
+
+**Pre-score correction (18:25 ET).** P4 historical bounded taper distance floor .000109096926 already independently proved (archive 183dec015eb2aa3a4f84508c21ec8c19f35faa85); blanket baseline novelty inaccurate for P4. Retain original fixed M64/cap128, loose K=8, stronger class floor. Comparison to historical P4 is not isolated taper-effect.
+
+**Progress.** Independent full exact PASS all four fixed M64 material and matched cap128 gates. Distance floors P4 .000715317884/P6 .001824180809/AP8 .001744485925/P12 .000534352021; sharp all zero, historical P4 gain≥.000606220958. No energy, actual distance or phase. Author2b565b02a8e9bcbeceeb51e378c24163e19f2081 and peer576bfb629158ba493ddef41f6c547db7a19e1f1a. No retune or additional case.

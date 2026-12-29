@@ -1381,3 +1381,16 @@ Eight fixed actual periodic one-electron Holstein chains, literal source/g/N and
 | P30 g1.14891 | .072963666666 | 1.094455 | 4 |
 
 For the previous three P30 taper cases, exact lower-bound gains ≥.084968192484/.155490814752/.160822464456, all .01 PASS; new strong trace floor .072963666666 also clears .01. This compares certificates, not actual distances/ordering. Actual ground-state electronic/all-phonon partition, not spatial-site entanglement. No exact negativity/rank, entropy, phase, thermodynamic entanglement, or energy update. [Independent FULL PASS](research/certified-Holstein-one-electron-origin-entanglement-transfer/independent/README.md).
+
+## Four finite many-electron Holstein ground classes: bounded tapered electron–phonon trace-distance guarantees (December 29 UTC)
+
+Actual P4 spinful fixed2+2 w4,g2; P6 spinless N3 and AP8 spinless N4 w1,g3/2, P12 spinful fixed2+2 w=g=1, t=1, literal boundary/source and full unshifted oscillator. Pre-score historical correction: prior P4/O12 certificate already gave P4 distance≥.000109096926 at M32, cap64, K4 and old class−10.24; new fixed M64 cap128 K8 and stronger exact class floor are a comparison, not first P4 quantity or isolated taper-only effect. For controlled full occupation B=Σ n_i b_i, B†B≤D Nph (D=N spinless, 2N spinful), kinetic ±2Nt and complete square bound mean bare number. Local finite number taper F equals1 through M64, linearly to zero at128; W=F(H−Lsep)F positive for every electron/all-phonon separable state including trace closure and infinite-energy arbitrary products (bounded local filter). True ground mixtures obey exact double commutator, shell CS and directed error g√D C/M^(5/2), spectral oscillation range and trace-norm dual. No physical oscillator cutoff or pure/unique-ground premise. All four matched sharp cap128 bounds zero, only scoped comparator nonwins. All four literal source pin/main bytes and seven inherited energy/class anchors independently verified, alternate occupation-vector proof and binary50-digit roots, all eight rational groups exact.
+
+| Actual finite case | Certified ground distance inf_sep ½||ρ−σ||₁ lower |
+|---|---:|
+| Holstein/chain_4_P_e4_w4_g2 | .000715317884 |
+| Holstein/chain_6_P_f3_w1_g1.5 | .001824180809 |
+| Holstein/chain_8_A_f4_w1_g1.5 | .001744485925 |
+| Holstein/chain_12_P_e4_w1_g1 | .000534352021 |
+
+All four fixed material >=.0001 and matched sharp improvement gates PASS; historical P4 floor gain≥.000606220958. Quantitative lower bounds on distance of every true fixed-particle ground density from the full closed separable class, not actual distances or comparison of true entanglement, negativity/entropy, spatial ordering, thermodynamic phase or physical energy endpoints. [Independent FULL PASS](research/certified-Holstein-many-electron-tapered-entanglement-distance/independent/README.md).

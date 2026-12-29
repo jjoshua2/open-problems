@@ -1,0 +1,46 @@
+{
+  "path": "research/certified-Holstein-many-electron-tapered-entanglement-distance/independent/",
+  "author": "2b565b02a8e9bcbeceeb51e378c24163e19f2081",
+  "prelock": "20adbd35984a52028757aae9a28381d68de45300",
+  "authorRows": "b1e99e72620a84f93abdf540d3312a20db2a9085",
+  "authorSource": "030e0bd363678bddf2f5fca0b2821f5ed13ea1f6",
+  "priorP4": "183dec015eb2aa3a4f84508c21ec8c19f35faa85",
+  "anchors": [
+    {
+      "path": "research/certified-Holstein-P4-spinful-exact-separable-scalar/RESULT.md",
+      "sha": "af7ec2267bb3d35c151a72ced49907436000290e"
+    },
+    {
+      "path": "research/certified-Holstein-P6-AP8-exact-separable-scalar-minimum/RESULT.md",
+      "sha": "e61895f361a62f57f243db0a3c889404ec715cda"
+    },
+    {
+      "path": "research/certified-Holstein-P4-spinful-M10-Temple-spatial/independent/README.md",
+      "sha": "6e4dfcac9139e9bda57d45bb8ae8cdc537aca251"
+    },
+    {
+      "path": "research/certified-Holstein-P6-N3-g1p5-full-oscillator-Riccati-BdagB/independent/README.md",
+      "sha": "f44e2e97589a4e6e20cf45178196428d2d00683b"
+    },
+    {
+      "path": "research/certified-Holstein-AP8-relative-M6-rank78-lower/independent/README.md",
+      "sha": "18d6932353931f19dd997c155efc8fd1b660311d"
+    },
+    {
+      "path": "research/certified-Holstein-P12-spinful-electron-phonon-nonseparability/independent/README.md",
+      "sha": "a6d59244452223875eb574e28a340cfaeee15ce5"
+    },
+    {
+      "path": "research/certified-Holstein-P12-warm-iterative-rank4-refinement/INDEPENDENT_AUDIT.md",
+      "sha": "c54d2296471ffd2fc00bb0aaecd3925ace6ed54e"
+    }
+  ],
+  "files": {
+    "README.md": "dc26d3a492b8fe814e969633fc1bc5052dba7392",
+    "alternate.js": "afe7e72d8957d96f9dab38c02ce5754ac987ecd5",
+    "rows.json": "429a1d8c124b9c1cf4cbdbc9e99464845c7cbe75",
+    "source-read.json": "2898057eb651dfab162ec565d7a185a071bedd1d",
+    "source-receipt.json": "ea2d111b1fd999a1b29e26cd81f2b1ac3a2dff30"
+  },
+  "decision": "FULL PASS fixed four taper material/matched gates, sharp all scoped NONWIN; historical P4 gain verified; no new energy/phase/actual amount."
+}
