@@ -21,7 +21,7 @@ double next_first(const State& s, State& trial, const Obs& o, int i, int j,
 }
 }
 extern "C" void first(int n,int nb,int *bi,int *bj,double *J,double *f,double *p,
-                      int chains,long seed,int burn,int steps,int *x,double *out,int *xs,double *accept){
+                      int chains,long seed,int burn,int steps,int *x,double *out,int *xs,double *accept, double mix){
     Lat l{n,n/2,nb,bi,bj,J,f};
     Par P{p[0],p[1],p[2],p[3]};
     #pragma omp parallel for schedule(dynamic,1)
@@ -41,7 +41,7 @@ extern "C" void first(int n,int nb,int *bi,int *bj,double *J,double *f,double *p
                 else { int b=int(rng()*nb); i=bi[b]; j=bj[b]; }
                 if(s.spin[i]==s.spin[j]) continue;
                 if(s.spin[i]<0) std::swap(i,j);
-                bool direct=coin()<.05, fresh;
+                bool direct=coin()<mix, fresh;
                 double r=s.ratio(i,j);
                 Obs z{};
                 // Rebuild both endpoints if either would be delicate before
