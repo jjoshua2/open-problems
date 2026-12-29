@@ -2,6 +2,7 @@
 
 **[Two new own measurements](MEASUREMENT.md)** give −13,491.927 µHa/e.
 Both kinetic checks passed. Both runs had tail and mode warnings.
+[QMBL #656](https://github.com/quantum-many-body-leaderboard/open-problems/pull/656) passed validation and entered the queue on December 29.
 [Entry files](https://github.com/jjoshua2/open-problems/tree/02fff1443b0f382e54d014a6898138e63099ade9/submissions/HEG2D/square_113_P_113_0_75/2026-12-29_jjoshua2_floating-crystal) are frozen for independent QMBL measurement.
 Do not update the pending capped fluid #182 or duplicate the entry. There is no
 official score for this crystal at the time of this report.

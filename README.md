@@ -24,7 +24,7 @@ Use [AGENTS.md](AGENTS.md) as the shared instructions. Put this **one prompt** i
 
 [Which gas ideas need a new test?](audit/heg113/PRECISION.md) · The 3D rounds bug can change acceptance even in double. Check the sampler against JAX before reusing measurements. Prioritize E-436 and E-437. The audit traces all 178 gas failures and replays 18 checkpoints.
 
-[113-electron floating crystal at rs 75](audit/heg113/README.md) · [Two own measurements](audit/heg113/MEASUREMENT.md) average −13,491.927 µHa/e. Both pass kinetic consistency and warn on tails and modes. Await official checks. [Training PR 62](https://github.com/jjoshua2/open-problems/pull/62) fixes a float Laplacian error on the tested build. [184-electron timings](audit/trained-gas/README.md#selected-electron-proposals) include the draft changes through verifier PR 20.
+[113-electron floating crystal at rs 75](audit/heg113/README.md) · [Two own measurements](audit/heg113/MEASUREMENT.md) average −13,491.927 µHa/e. Both pass kinetic consistency and warn on tails and modes. [QMBL #656](https://github.com/quantum-many-body-leaderboard/open-problems/pull/656) passed validation and is queued for two independent measurements. [Training PR 62](https://github.com/jjoshua2/open-problems/pull/62) fixes a float Laplacian error on the tested build. [184-electron timings](audit/trained-gas/README.md#selected-electron-proposals) include the draft changes through verifier PR 20.
 
 [Trained 114 and 184 gas trials, timing calculator and worker prompts](audit/trained-gas/README.md) · The periodic controls cost more than they saved. A four-hour pair remains unproven.
 

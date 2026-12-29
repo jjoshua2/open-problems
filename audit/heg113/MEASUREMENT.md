@@ -5,6 +5,10 @@ on `HEG2D/square_113_P_113_0_75`. It is a new candidate for the same row as
 [#182](https://github.com/quantum-many-body-leaderboard/open-problems/pull/182).
 It uses a different wavefunction. The original entry stays unchanged.
 
+**Submitted December 29 in [QMBL #656](https://github.com/quantum-many-body-leaderboard/open-problems/pull/656).** Validation and dispatch passed.
+The [queue confirmation](https://github.com/quantum-many-body-leaderboard/open-problems/pull/656#issuecomment-8198376530) requests no further pushes while the two independent
+measurements are pending. Keep these entrant estimates separate from those results.
+
 The two-start mean is **-13,491.9266 µHa/e**. That is 67.43
 below the listed −13,424.5 ± 0.5 and 47.92 below #182's
 −13,444.004 ± 0.722. The nominal chain error is 0.0303 µHa/e.
