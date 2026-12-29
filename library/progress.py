@@ -168,7 +168,8 @@ def ideas():
             unread.append(f.name)
             continue
         s = system[1]
-        area = ("HEG2D+3D" if re.search(r"\b2D", s) and re.search(r"\b3D", s) else
+        area = ("Impurity" if s.startswith("Impurity") else
+                "HEG2D+3D" if re.search(r"\b2D", s) and re.search(r"\b3D", s) else
                 "HEG3D" if re.search(r"HEG3D|\b3D|BCC", s) else
                 "HEG2D" if re.search(r"HEG|\b2D|electrons|balanced|\d+P\b|\d+ ?pol", s) and "Hubbard" not in s else
                 "Hubbard" if "Hubbard" in s else "J1J2" if "J1-J2" in s else

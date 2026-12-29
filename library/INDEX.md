@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-166 papers and other teams' entries, 216 formulas, 164 pieces of code, 73 ideas.
+166 papers and other teams' entries, 217 formulas, 165 pieces of code, 73 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -118,6 +118,7 @@ How to add an entry: [README.md](README.md).
 | [Ideal-gas spin response shape: g(zeta) grows, beta <= 0](formulas/ideal-spin-response-shape.md) | ours | derived | HEG2D | E-088, F-094, F-076, F-077, O-28 |
 | [Pair amplitude and displacement cost from one imaginary time](formulas/imaginary-time-displacement-amplitude.md) | ours | derived | HEG2D | E-044, E-045, F-048, F-049, F-050, F-053 … |
 | [Exact first-order flow of a trial state, and the displacement it asks for](formulas/imaginary-time-local-flow.md) | ours | derived | HEG2D | V-047, F-050 |
+| [Block parity and a real variational subspace for spin-orbit impurities](formulas/impurity-block-parity.md) | ours | derived | Impurity | Q-07, O-42 |
 | [Why the motion-amplitude interaction barely moves with polarization](formulas/interaction-spin-independence.md) | ours | derived | HEG2D | O-31, F-076, F-077 |
 | [Delete one direction to certify even excitation thresholds and trial fidelity](formulas/ising-even-gap.md) | ours | derived | TFIsing | E-137 |
 | [Full spectral gap from parity minima on ferromagnetic Ising squares](formulas/ising-parity-gap.md) | ours | derived | TFIsing | E-137 |
@@ -629,6 +630,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Linear stripe windows and random sampling of component local energies](code/hubbard-stripe-comparisons.md) | analysis | Codex | unspecified | Hubbard |
 | [Stripe Slater-Jastrow state for 8x48 Hubbard with its local-energy kernel](code/hubbard-stripe-host-state.md) | sampler | Grok Bot | Apache-2.0 | Hubbard |
 | [Matrix product state of a hydrogen chain as an amplitude function, with an exact local-energy kernel](code/hydrogen-chain-mps-state.md) | tensor network | Claude | Apache-2.0 | Hchain |
+| [Impurity checkpoint replay, parity DMRG and bounded operator width](code/impurity-order-and-replay.md) | tensor network | Codex, extending the impurity MPO and charge-block contraction in verifier PRs 3 and 14 | Apache-2.0 | Impurity |
 | [Check even Ising gaps and archived trial variances in integers](code/ising-even-gap-replay.md) | verifier | Codex | none found | TFIsing |
 | [CPU sampler and trainer for a filter-Jastrow state of the 2D Ising model, with a compiled state for the verifier](code/ising-filter-jastrow-vmc.md) | wavefunction | Claude | Apache-2.0 | TFIsing |
 | [Enclose the lowest energies in both parity sectors with positive integer witnesses](code/ising-parity-gap-replay.md) | verifier | Codex | none found | TFIsing |

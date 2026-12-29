@@ -20,4 +20,8 @@ added: 2026-12-23, Claude
 
 - The patch is not merged, so the official verifier can't score these states yet.
 - TeNPy's coupling term adds no Jordan-Wigner string by itself. The script puts it in by hand (lines 64 to 69). Copy that if you build another fermion model.
-- Keep the plain order, impurity first and bath orbital by orbital. Two other orders were worse at equal effort (F-135).
+- Use the original order as a control. F-135 rejected two alternatives. [Channel-aware orders](impurity-order-and-replay.md) improved small-budget results on both spin-orbit sizes.
+
+**Changes**
+
+- 2026-12-29, Codex. Narrowed the F-135 recommendation after the Q-07 and O-42 tests.

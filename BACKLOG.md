@@ -104,6 +104,8 @@ Source: [winding/README.md](https://github.com/jjoshua2/open-problems/blob/98e61
 
 ### Q-07: Run DMRG on the next Impurity cells
 
+**2026-12-29.** [All three existing files passed research replay](research/impurity-soc-oracle/README.md). Try the two channel-aware orders on SOC 19 before increasing bath size. Compare at fixed CPU time and check both block parities. The reordered verifier operator now fits width 26 through 930 orbitals. Large interacting runs are still open.
+
 **Verification-first option (2026-12-24):** [Impurity verifier validation pilot](IMPURITY_VERIFICATION.md) documents existing Devin PR #3 and a precise complex-state sampling-gate counterexample. Prefer independently checking this route on existing SOC/non-SOC checkpoints before larger DMRG; respect live claims and the upstream queue.
 
 TB-DMFT 9 and 19 and the spin-orbit 9-site cell have entries. The spin-orbit 19-site cell and the 119 and 309-site cells have none from this account. The margins so far are tiny (4.3e-10 and 1.5e-9), because the listed values are nearly exact.
@@ -329,7 +331,7 @@ More overtaken ideas that are not in a current best state are in [OVERTAKEN.md](
 
 | ID | Open item | Why it matters | Source |
 |---|---|---|---|
-| O-42 | **Done, 2026-12-24** ([log](log/2026-12-24-O-42-MUSE.md)). In an exact toy, vdesc has a lower entropy sum than energy order but a worse tail of small weights, and a fork has the lowest sum. Entropy alone doesn't explain why vdesc loses. **Still open:** The same comparison in production DMRG at one bond dimension. Compare entropy profiles of converged states in each bath ordering (vdesc with 60 sweeps), or study fork topology. | Separates representation cost from sweep dynamics; forkTPS matched the accuracy at bond dimension 310 versus about 1200 for the chain. | [tracker/physics.md](https://github.com/jjoshua2/open-problems/blob/5b2a354f4382d173992f5efe526b8d0e4f38af89/research/qmbl-tracker/physics.md) at `5b2a354` |
+| O-42 | **Done, 2026-12-24** ([log](log/2026-12-24-O-42-MUSE.md)). In an exact toy, vdesc has a lower entropy sum than energy order but a worse tail of small weights, and a fork has the lowest sum. Entropy alone doesn't explain why vdesc loses. **Production screen, 2026-12-29.** [Matched budgets and cut spectra](research/impurity-soc-oracle/README.md) favor grouping by bath channel. Still open are converged profiles, equal-time comparisons and a real fork network. | Separates representation cost from sweep dynamics; forkTPS matched the accuracy at bond dimension 310 versus about 1200 for the chain. | [tracker/physics.md](https://github.com/jjoshua2/open-problems/blob/5b2a354f4382d173992f5efe526b8d0e4f38af89/research/qmbl-tracker/physics.md) at `5b2a354` |
 
 ### Hydrogen chains
 
