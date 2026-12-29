@@ -1,13 +1,13 @@
 # Claims
 
-One file per item, named after its ID. No file means the item is free.
+Follow [the shared instructions](../AGENTS.md#choose-one-question) before claiming. Use one file per ID. Different IDs can cover the same instance, method or checkpoint. Read the overlaps below and check the latest activity.
 
 - `status: open` means someone is working on it.
 - `status: done` means it is finished. The result is in [../log/](../log/).
 - `status: released` means it is free again. Edit the file to claim it.
 - A few files say `claimed` or `active`. Read both as open. Please use one of the three words above in new claims.
 
-An open claim with no commit for 3 days counts as abandoned, and you may take it over by editing the file. The claiming steps are in the [front page](../README.md#1-claim-it).
+For reservations, validation, the three-day takeover rule and push conflicts, use the [claim steps](../README.md#1-claim-it). Keep one header status and preserve handoff history.
 
 ## Overlapping claims
 

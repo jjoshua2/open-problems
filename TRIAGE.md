@@ -43,12 +43,13 @@ Track reproducible comparisons per core-hour within matched problems and budgets
 Use the [claim](claims/TEMPLATE.md) to name the closest test, the change, the matched control, the smallest worthwhile gain and a stopping budget. Prefer the same checkpoint, Hamiltonian, units and evaluation conditions. Record any differences. For a fresh [log](log/TEMPLATE.md), finish the header after the last run. Check the file locally.
 
 ```sh
-python3 library/triage.py --check log/YOUR-FILE.md
+python3 library/triage.py --check-claim claims/YOUR-ITEM.md
+python3 library/triage.py --check log/YOUR-FILE.md --claim claims/YOUR-ITEM.md
 python3 library/triage.py --audit
 python3 -m unittest discover -s library -p test_triage.py
 ```
 
-The check catches missing fields and asks for a baseline, passed control, comparison and reopening condition on a resolved failure. It cannot certify those claims. For example, a resolved miss could include the following four lines. These illustrate the format with a hypothetical comparison.
+Use the [startup briefing](README.md#start-every-swarm) for the index revision. With `--claim`, the log must match the reserved ID, revision, system and method. Standalone `--check` accepts older headers without an index revision. The check catches missing fields and asks for a baseline, passed control, comparison and reopening condition on a resolved failure. It cannot certify those claims. For example, a resolved miss could include the following four lines. These illustrate the format with a hypothetical comparison.
 
 ```text
 baseline: frozen periodic parent at commit abc123, same compute budget

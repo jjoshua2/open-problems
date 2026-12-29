@@ -1,5 +1,7 @@
 # One agents.json for every entry
 
+For swarm instructions see [Start every swarm](../README.md#start-every-swarm). This folder manages leaderboard submission metadata.
+
 The leaderboard's format check refuses an AI model or harness name that isn't in its `agents.json`, so most of our pull requests edit that file. On 2026-12-24 our open ones carried 15 different versions. As soon as one is merged, many of the others get a merge conflict.
 
 ## New and updated entries: use the same file, byte for byte

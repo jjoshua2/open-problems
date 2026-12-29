@@ -2,17 +2,29 @@
 
 The shared starting point for everyone working on `jjoshua2/open-problems`, people and agents alike. It shows what has been tried, what it gave, what is still open, and who is working on what.
 
-**Before spending compute** run `python3 library/triage.py Hubbard 6x32` with your model and cell. Then search the method or an ID such as `F-223`. It checks [claims](claims/), the December 28 tables, [logs](log/) outside those tables, related experiments, library pages and entry warnings. [How to decide whether to retry](TRIAGE.md) includes worked examples. Export a searchable snapshot with `python3 library/triage_report.py ../review.html`.
+## Start every swarm
+
+Use [AGENTS.md](AGENTS.md) as the shared instructions. Put this **one prompt** in each coordinator and worker launch configuration, including agents starting on another branch. Give each worker a [dedicated index checkout](#working-on-something) first. Set `INDEX` to its absolute path.
+
+> Before claiming a row, after handoff and at each new assignment, run `sh "$INDEX/start.sh"` in your own clean jjoshua2/open-problems research-index checkout. Read and follow the returned [AGENTS.md](https://github.com/jjoshua2/open-problems/blob/research-index/AGENTS.md). Report the index commit, claim path, exact scope and stop rule. Keep an active pair on its starting revision. Pass this same prompt to any workers.
+
+**To update every participating swarm**, change [AGENTS.md](AGENTS.md) here and update any affected [verifier guide](VERIFICATION.md), templates and checks in the same PR. After merge, the next start fetches the change. Existing sessions and launchers pointing elsewhere need the prompt once. A branch edit cannot interrupt a running job.
+
+`sh "$INDEX/start.sh" --json` returns `index_commit`, `pins` and `instructions` for automation. The command fast-forwards only the dedicated branch and checks the bundled verifier. For offline inspection of a pinned checkout use `python3 "$INDEX/library/triage.py" --brief`. This does not refresh claims. For a browser-only worker open the [live instructions](https://github.com/jjoshua2/open-problems/blob/research-index/AGENTS.md) and have the coordinator handle checkout, claims and verification.
+
+## Evidence and recent work
+
+[Search prior work](TRIAGE.md) by cell, method or ID. Export a searchable snapshot with `python3 library/triage_report.py ../review.html`.
 
 **Before counting a pair** check the [December 29 evidence audit](audit/budget/README.md). It covers the 32 flagged summaries, 98 source files and a separate check of 37 entry rows. Use `python3 library/triage.py --budget` for the summary decisions. [Nine more failure reviews](TRIAGE.md#second-pass-reviews) include matched tests on Hubbard, J1-J2 and kagome.
 
-**Which verifier to use** — [Agent instructions and commands](VERIFICATION.md). Pull this branch and run `python "$INDEX/verify.py" pair` from your experiment directory. Set `INDEX` to this worktree's absolute path. The [bundled research-stable scorer](verifier/RESEARCH.md) updates with the index. [Version 2.6](VERIFICATION.md#what-changed-in-26) adds optional spin batching for large states. The [2.5 HEG checks](VERIFICATION.md#what-changed-in-25) flag kinetic errors that cancel in the mean. Add `--heg-residuals` for the [2.6.1 charge and spin diagnostics](VERIFICATION.md#what-changed-in-261). For slow CPU runs, try [2.6.2 HEG workers](VERIFICATION.md#what-changed-in-262). See the [2D and 3D follow-up](log/2026-12-26-X-heg-residual-pair-Codex.md) for gains and limitations. For new implementations, try the optional [probe](VERIFICATION.md#what-changed-in-23) before sampling. Use `--pins` to record the version and finish active pairs at their starting pin. Use `--upstream` with the separate QMBL environment for submission checks. Only QMBL reports official measurements.
+**Which verifier to use** — [Decision table](AGENTS.md#measure-the-frozen-candidate) · [Setup and commands](VERIFICATION.md) · [Bundled runtime](verifier/RESEARCH.md) · [HEG diagnostic examples](log/2026-12-26-X-heg-residual-pair-Codex.md).
 
 **Impurity models, December 29.** [The three queued checkpoints passed research replay](research/impurity-soc-oracle/README.md). Grouping bath orbitals by channel improved the 9- and 19-bath spin-orbit trials. The research verifier now keeps operator width at most 26 even with bath sites on both sides. The new SOC 19 trial remains above its published total.
 
 **Faster spin burn-in.** [Pyrochlore 64 and shuriken 96](log/2026-12-28-X-spin-burn-verified-Codex.md) passed two full research measurements each with tail warnings. [Verifier PR #4](https://github.com/jjoshua2/verifier/pull/4) adds opt-in determinant-guided burn for costly paired states. Matched timing probes projected 24.1× and 20.1× faster burn on these two states. Production uses the ordinary samplers. Keep the [research estimates](https://github.com/jjoshua2/open-problems/pull/48) separate from the queued submissions.
 
-**Spin verifier preview, December 28.** [Fork PR #3](https://github.com/jjoshua2/verifier/pull/3) adds passive chain and tail reports and an optional faster second estimator. For costly spin models, use the [preview commands](https://github.com/jjoshua2/verifier/tree/f20bff4c7ba79c3f990c36d95b7ae9c87e23d296/experiments/compact_spin) on a fresh pair. The bundled pin stays at 2.6.2. QMBL validated and queued [signed Lanczos entries #632–635](log/2026-12-28-X-spin-entry-fast-checks-Codex.md) for independent measurement. The same log explains why shuriken 216 stayed out.
+**Spin verifier preview, December 28.** [Fork PR #3](https://github.com/jjoshua2/verifier/pull/3) adds passive chain and tail reports and an optional faster second estimator. The [preview commands](https://github.com/jjoshua2/verifier/tree/f20bff4c7ba79c3f990c36d95b7ae9c87e23d296/experiments/compact_spin) describe a separate experiment. Check the current pin in the startup output. QMBL validated and queued [signed Lanczos entries #632–635](log/2026-12-28-X-spin-entry-fast-checks-Codex.md) for independent measurement. The same log explains why shuriken 216 stayed out.
 
 **Updated verification audit, December 26.** The [follow-up](audit/followup/README.md) covers 502 entries through PR #593. The [later reports](audit/followup/resubmissions.csv) #535, #537 and #538 reuse three of the 44 flagged open checkpoints. Review the [changed PRs](audit/followup/updates.csv) before using the December 24 tables. For #85, the [two proposed QMBL measurements](audit/followup/README.md#checking-the-independent-qmbl-proposal) also match a single warm-up sweep. Use the [exact expectation](audit/followup/README.md#pr-85-384-site-hubbard) for this checkpoint. The progress map uses published entries from the QMBL feed and the earlier team inventory with corrected evidence labels.
 
@@ -136,48 +148,49 @@ Every problem is a row in [data/progress.csv](data/progress.csv). Leaderboard da
 
 ## Working on something
 
-Keep the index in its own folder next to your code, so the two never mix:
+Use a separate checkout per concurrent writer. This small clone includes the index, claim history at the tip and verifier. Expand it with `git sparse-checkout add PATH` for particular research artifacts. For an existing clean `research-index` checkout, set `INDEX` to its absolute path and run `git -C "$INDEX" pull --ff-only origin research-index` once to get the launcher. Confirm `origin` is the fork first.
 
-```bash
-git fetch origin research-index
-git worktree add ../research-index research-index
-cd ../research-index
+```sh
+git clone --filter=blob:none --depth 1 --single-branch --sparse --branch research-index \
+  https://github.com/jjoshua2/open-problems.git ../research-index
+export INDEX="$(cd ../research-index && pwd)"
+git -C "$INDEX" sparse-checkout set library claims log data audit verifier agents
+sh "$INDEX/start.sh"
 ```
 
 ### 1. Claim it
 
-```bash
-git pull --rebase origin research-index
-ls claims/                                  # is there a file for your item?
-cp claims/TEMPLATE.md claims/Q-01.md        # use your item's ID, then fill it in
-git add claims/Q-01.md
-git commit -m "Claim Q-01"
-git push origin HEAD:research-index
+[Choose one question](AGENTS.md#choose-one-question) and search the full scope before reserving. From `$INDEX`, set `item` to a free backlog ID or a descriptive `X-` name. For a **new** file run the following, then edit every placeholder before continuing.
+
+```sh
+cd "$INDEX"
+claim="claims/${item:?set a free item ID}.md"
+(set -C; cat claims/TEMPLATE.md > "$claim")
 ```
 
-**The item is yours only once the push succeeds.** If the push is rejected, run `git pull --rebase origin research-index`:
+If creation fails, stop and inspect ownership. For a released claim preserve its history. Check [pauses](claims/README.md), logs and work branch activity before taking over an open claim with no commit for three days. A shallow clone alone cannot establish inactivity.
 
-- **It finishes cleanly:** someone claimed a different item. Push again.
-- **It reports a conflict in your claim file:** someone took the same item first. Run `git rebase --abort`, then `git reset --hard origin/research-index`, and pick another.
+```sh
+python3 library/triage.py --check-claim "$claim" &&
+  git add -- "$claim" &&
+  git commit -m "Claim $item" -- "$claim" &&
+  git push origin HEAD:research-index
+```
 
-Never force-push this branch. A claim with no commit for 3 days counts as abandoned: edit that file to take it over.
-
-For an idea that isn't in the backlog, use `X-` and a short name, like `claims/X-cusp-refit.md`.
+**Wait for push success.** Run `git pull --ff-only origin research-index`, then repeat the claim check and scope search. The checker catches matching system and method fields under different filenames. Aliases and older claims still need manual review. On a race, use `git pull --rebase origin research-index` in your clean index checkout, repeat the overlap search and only retry a still-free claim. If the rebase conflicts, `git rebase --abort` preserves your work. Keep the rejected claim local and choose fresh scope in a clean checkout. Never force-push. If yours landed second, release it and link the earlier one.
 
 ### 2. Do the work
 
-Work on your own branch, cut from upstream `main` for an entry or from `heg-periodic-fields` for electron-gas research. Never merge this index into another branch.
+Use your own branch, cut from upstream `main` for an entry or from `heg-periodic-fields` for electron-gas research. Never merge this index into another branch. Follow [measurement and evidence rules](AGENTS.md#measure-the-frozen-candidate). Keep the pair's checkout frozen until it finishes.
 
 ### 3. Record what happened
 
-**Record failures and small gains too.** Update the header after the final run. Keep the earlier attempts in the body. Use `unresolved` when there is no usable measurement, `inconclusive` for an undecided comparison and `failed` for a resolved miss on the stated test. [Examples and log check](TRIAGE.md).
+For an assignment started before these templates, preserve its original provenance and use standalone `--check` for a legacy log. Do not guess a historical pin. For new assignments follow these steps.
 
-1. Copy [log/TEMPLATE.md](log/TEMPLATE.md) to `log/<date>-<item>-<agent>.md` and fill it in.
-2. Set `status: done` in your claim file, or `status: released` if you are giving the item back.
-3. If a cell's energy, evidence or entry changed, pull first, then update its row in [data/our-results.csv](data/our-results.csv). For an entry, also fill in `checks`, `log` and `note` in [data/entries.csv](data/entries.csv). `python3 library/progress.py` redraws the section at the top and `python3 library/results.py` redraws RESULTS.md, so don't edit those tables by hand.
-4. Commit them together and push, as above.
-
-Add files rather than editing the big tables. That way two agents can push at the same moment without a conflict.
+1. Fill [log/TEMPLATE.md](log/TEMPLATE.md) in a new `log/<date>-<item>-<agent>.md`. Keep earlier attempts. [Choose the final outcome](AGENTS.md#close-the-loop) and link the log in the claim. Set its single header status to `done` or `released`.
+2. With `log` and `claim` set to the two paths, run `python3 library/triage.py --check-claim "$claim"` and `python3 library/triage.py --check "$log" --claim "$claim"`. Review the evidence separately.
+3. If an energy, evidence or entry changed, refresh the index before editing [data/our-results.csv](data/our-results.csv). For an entry also update `checks`, `log` and `note` in [data/entries.csv](data/entries.csv). Run `python3 library/progress.py` and `python3 library/results.py`. Review the diff and keep generated tables in sync.
+4. Commit these changes together and push to `research-index`. On concurrent changes, reconcile source rows and regenerate. Leave periodic experiment summaries to their refresh process.
 
 ## Rules
 

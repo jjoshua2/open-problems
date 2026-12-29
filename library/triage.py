@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Find prior work before claiming a task. Read-only, offline, standard library.
 
+    python3 library/triage.py --brief
+    python3 library/triage.py --check-claim claims/MY-ITEM.md
     python3 library/triage.py F-223
     python3 library/triage.py Hubbard 6x32
     python3 library/triage.py --audit
@@ -8,18 +10,31 @@
 """
 import argparse
 from collections import Counter, defaultdict
-from datetime import date
+from datetime import date, datetime
 import csv
 import hashlib
 import json
 from pathlib import Path
 import re
+import subprocess
+import sys
 from textwrap import shorten
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTCOMES = {"helped", "mixed", "failed", "inconclusive", "unresolved"}
 ACTIONS = {"repair", "retest", "redirect", "split", "park"}
 UNCERTAIN = {"inconclusive", "unresolved"}
+
+
+def brief(root=ROOT):
+    """Report this checkout. start.sh handles the network refresh separately."""
+    revision = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=root, text=True).strip()
+    subprocess.run(["git", "diff", "--quiet", revision, "--", "AGENTS.md", "verify.py",
+                    "verifier", "claims/TEMPLATE.md", "log/TEMPLATE.md", "library/triage.py"],
+                   cwd=root, check=True)
+    pins = subprocess.check_output([sys.executable, "-B", "verify.py", "--pins"], cwd=root, text=True)
+    return {"index_commit": revision, "pins": dict(line.split() for line in pins.splitlines()),
+            "instructions": (root / "AGENTS.md").read_text(encoding="utf-8")}
 
 
 def header(text):
@@ -143,12 +158,82 @@ def audit(rows, logs):
     }
 
 
-def check_log(text):
+COMMON = "item agent model index_commit system method prior baseline branch"
+CLAIM_FIELDS = COMMON + " status claimed change gate budget"
+LOG_FIELDS = COMMON + " effort kind core_hours gain date control comparison retry outcome evidence evaluator artifacts commit pr"
+EVIDENCE = {"screen", "own sampling", "reweighted", "accelerated", "research only", "own verifier run",
+            "official", "diagnostic", "exact", "certificate", "audit", "none"}
+
+
+def check_fields(text, h, fields):
+    problems = ["missing " + key for key in fields.split() if not h.get(key)]
+    for key, value in h.items():
+        if re.search(r"<[a-zA-Z][^>]*>", value):
+            problems.append("replace placeholder in " + key)
+    if h:
+        block = re.split(r"^---[ \t]*$", text, flags=re.M)[1]
+        keys = Counter(k.lower() for k in re.findall(r"^(\w+):", block, re.M))
+        problems.extend("duplicate " + k for k, n in keys.items() if n > 1)
+    if "index_commit" in fields and not re.fullmatch("[0-9a-f]{40}", h.get("index_commit", "")):
+        problems.append("copy the full index_commit from the briefing")
+    return problems
+
+
+def check_claim(text, item):
     h = header(text)
+    problems = check_fields(text, h, CLAIM_FIELDS)
+    if h.get("item") != item:
+        problems.append("item must match the claim filename")
+    if h.get("status") not in {"open", "done", "released"}:
+        problems.append("use open, done or released")
+    try:
+        datetime.strptime(h.get("claimed", ""), "%Y-%m-%dT%H:%MZ")
+    except ValueError:
+        problems.append("use a UTC claim time like 2026-12-29T12:00Z")
+    return problems
+
+
+def check_overlap(path, text):
+    """Catch identical open scopes. Older claims and aliases still need human review."""
+    h = header(text)
+    if h.get("status") != "open" or not h.get("system") or not h.get("method"):
+        return []
+
+    def scope(fields):
+        return tuple(norm(fields.get(k, "")).strip() for k in ("system", "method"))
+
     problems = []
-    for field in ("item", "agent", "model", "system", "outcome", "evidence"):
-        if not h.get(field):
-            problems.append("missing " + field)
+    for other in sorted(path.parent.glob("*.md")):
+        if other == path or other.name in {"TEMPLATE.md", "README.md"}:
+            continue
+        prior = header(other.read_text(encoding="utf-8"))
+        if first(prior.get("status", "")) not in {"done", "released"} and scope(prior) == scope(h):
+            problems.append(f"same system and method already reserved in {other.name}")
+    return problems
+
+
+def check_log(text, claim=None):
+    h = header(text)
+    # Keep historical headers readable. Passing a claim always checks the full format.
+    current = claim is not None or "index_commit" in h
+    fields = LOG_FIELDS if current else "item agent model system outcome evidence"
+    problems = check_fields(text, h, fields)
+    if claim is not None:
+        source = header(claim)
+        for field in ("item", "index_commit", "system", "method"):
+            if h.get(field) != source.get(field):
+                problems.append(field + " differs from claim")
+    if current:
+        for key, options in (("effort", {"low", "medium", "high", "xhigh", "max", "unknown"}),
+                             ("kind", {"idea", "refit", "check"}), ("evidence", EVIDENCE)):
+            if h.get(key) not in options:
+                problems.append("use a single " + key + " from the template")
+        try:
+            date.fromisoformat(h.get("date", ""))
+        except ValueError:
+            problems.append("use a calendar date like 2026-12-29")
+        if h.get("evidence") == "none" and h.get("outcome") != "unresolved":
+            problems.append("no evidence requires unresolved")
     if h.get("outcome") not in OUTCOMES:
         problems.append("use a single outcome from the template")
     if h.get("outcome") == "failed":
@@ -222,7 +307,8 @@ def search(words, rows, logs, root=ROOT, limit=3):
             if Path(path).stem in direct_claims or Path(path).stem in (selected_row.get("retry") or ""):
                 rank = 10
             add("Check claims", rank * 2 + int(state in {"active", "claimed", "open"}) if rank else 0, path,
-                f"{state} · {h.get('claimed', '?')} · {h.get('agent', '?')}")
+                " · ".join([state, h.get("claimed", "?"), h.get("agent", "?"),
+                            *(h[k] for k in ("system", "method") if h.get(k))]))
 
     linked = {p for row in rows.values() for p in sources(row)}
     matches = {}
@@ -350,12 +436,36 @@ def main():
     parser.add_argument("--limit", type=int, default=3, help="matches per section")
     parser.add_argument("--json", action="store_true")
     mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--brief", action="store_true", help="print local instructions, index revision and checked verifier pins")
+    mode.add_argument("--check-claim", type=Path, help="check a claim against the current template")
+    parser.add_argument("--claim", type=Path, help="with --check, require current fields and match the claim")
     mode.add_argument("--audit", action="store_true")
     mode.add_argument("--budget", action="store_true", help="all reviewed budget summaries, with sources in --json")
     mode.add_argument("--check", type=Path, help="check one new log before committing")
     args = parser.parse_args()
-    if args.check:
-        errors = check_log(args.check.read_text(encoding="utf-8"))
+    if args.claim and not args.check:
+        parser.error("--claim requires --check")
+    if args.brief:
+        try:
+            info = brief()
+        except (OSError, subprocess.CalledProcessError) as exc:
+            parser.error(f"check the clean index checkout and verifier bundle: {exc}")
+        if args.json:
+            print(json.dumps(info, ensure_ascii=False))
+        else:
+            print("index_commit:", info["index_commit"])
+            for name, revision in info["pins"].items():
+                print(name, revision)
+            print("\n" + info["instructions"])
+        return 0
+    if args.check_claim or args.check:
+        path = args.check_claim or args.check
+        body = path.read_text(encoding="utf-8")
+        if args.check_claim:
+            errors = check_claim(body, path.stem) + check_overlap(path, body)
+        else:
+            claim = args.claim.read_text(encoding="utf-8") if args.claim else None
+            errors = check_log(body, claim)
         for e in errors:
             print(e)
         return int(bool(errors))
