@@ -2585,3 +2585,11 @@ Actual Holstein/chain_30_P_f1_w0.5_g1.14891, single spinless electron periodic30
 | Instance | Physical certified upper | Storage total upper | Witness |
 |---|---:|---:|---|
 | Holstein/chain_30_P_f1_w0.5_g1.14891 | −3.151792752703 t total/electron | −3.151792752703 | Independently exact full-residual rank2 Jacobi Temple-optimized Rayleigh; matched advantage nonmaterial |
+
+## P30 g1.14891 fixed nested raw rank3 full-coordinate Temple quotient (December 29)
+
+Actual Holstein/chain_30_P_f1_w0.5_g1.14891 (periodic30 single spinless electron, t=1, ω=.5, literal g=1.14891252931, source7816e231157ea649fe18a39f3fac58b1f0410129). Prospective fixed span q,Hq,H²q from original gen17 q and previous rigorous k0 pole−3.09. Full exact H^0..H^3 inner products through gen20; author streams 1,499,331 unique exterior rows via canonical reverse frontier parent (1,729,915 visits,230,584 duplicated paths), 2,974,902 total, no gen20 map. Exact old and matched raw rank2 score fractions and all Hankel identities reproduce. Single fixed stationary two-coefficient rational proposal, independent forward scatter and lexicographic-minimum reverse parent alternate full coverage, all16 Gram/7 moments and exact coefficients match. **New U−3.151793737053 t**, strict gain≥.984349µt over current Jacobi upper (independent exact ≥.984349907µt); variance2.102953204438274021e−6, reduction64.63725435% versus raw rank2, both primary gates PASS. New strict L−3.151827768872 weaker than earlier allowance−3.1518020995 by25.6693712µt; own strict width34.031819µt NONWIN. Combined historical allowance lower+new exact upper width8.362447µt (not own strict Temple interval). Numerical ED−3.151794355565601 stronger by .618512601µt. Author31.927s and independent24.8s exact arithmetic hosted, conservative memory preflight only, no RSS measurement or speedup claim. No extra rank/target, no phase or exact ground equality or official record. [Full independent proof](research/certified-Holstein-P30-g114891-rank3-Temple/independent/README.md).
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Holstein/chain_30_P_f1_w0.5_g1.14891 | −3.151793737053 t total/electron | −3.151793737053 | Exact full gen20 residual nested rank3, independently verified |

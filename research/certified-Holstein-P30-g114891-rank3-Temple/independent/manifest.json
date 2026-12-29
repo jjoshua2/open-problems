@@ -1,0 +1,16 @@
+{
+  "path": "research/certified-Holstein-P30-g114891-rank3-Temple/independent/",
+  "author": "276a1177efd50b818ce486203cafc1f3b918e5f9",
+  "priorPeer": "ee2c5b268214a91a911419b772db5db7334275e5",
+  "witnessIndex": "4d37d4a6be907684008749ff3b19c290647f21ec",
+  "oldRows": "2aed6ff9d67f03aabc556e2101aeeb9257f2aecc",
+  "priorRows": "2a41b5cb8b55ee6974814503226a743bb7888017",
+  "authorRows": "0f540eff9935c7b7bfff3adc2d32286a30181fb0",
+  "files": {
+    "README.md": "51a544270dec484f3cfd95ea299f24e7479bc43f",
+    "alternate.js": "9831a6bf8f14f2cf545c8a957f9c28338cb8064a",
+    "bank.json": "08bc1d1a14b5807fac4426bd8ee97ffd3944743f",
+    "result.json": "8559c3404b7b3fa6ed419dab9cc25687fbd44a21",
+    "source.json": "7816e231157ea649fe18a39f3fac58b1f0410129"
+  }
+}

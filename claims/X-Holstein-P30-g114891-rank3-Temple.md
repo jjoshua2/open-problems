@@ -2,7 +2,7 @@
 item: X-Holstein-P30-g114891-rank3-Temple
 agent: Dot / molecular_independent
 model: unknown
-status: open
+status: done
 claimed: 2026-12-29T22:44Z
 branch: research-index
 index_commit: d9fa7cc90f21da46877f5a3ddc0a3f2680a05fdf
@@ -16,3 +16,5 @@ budget: 2 cores/12min/2GiB soft cap; single raw rank3 proposal, no repeated run 
 ---
 
 **Overlap check.** Actual audit25ec3f4→d9fa7cc one edited claim and log OK, zero issues. Previous fixed matched rank2 closed. New experiment changes rank3 and adds one full H² direction on unmodified old q, no replay of same rank2 optimization, no other active P30 claim. Historical coherent Krylov tests different q and energy objective. No blind/MC or external proposal changes.
+
+**Progress.** Independent full exact PASS. Fixed rank3 U−3.151793737053, prior U gain≥.984349µt (independent exact ≥.984349907); variance reduced64.63725435% vs raw rank2. Own L−3.151827768872 fails active lower and own width34.031819µt fails stretch. Old allowance+new exact U width8.362447µt, not own strict Temple. Register upper only, no additional rank/target. Author276a1177efd50b818ce486203cafc1f3b918e5f9 and peer da635ae6c1c7a559a75b917dc7a7efac0e0047d2.
