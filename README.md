@@ -7,7 +7,7 @@ Brought up to date on 2026-12-28 with every log written by then. Newer results a
 
 **Which verifier to use** — [Agent instructions and commands](VERIFICATION.md). Pull this branch and run `python "$INDEX/verify.py" pair` from your experiment directory. Set `INDEX` to this worktree's absolute path. The [bundled research-stable scorer](verifier/RESEARCH.md) updates with the index. [Version 2.6](VERIFICATION.md#what-changed-in-26) adds optional spin batching for large states. The [2.5 HEG checks](VERIFICATION.md#what-changed-in-25) flag kinetic errors that cancel in the mean. Add `--heg-residuals` for the [2.6.1 charge and spin diagnostics](VERIFICATION.md#what-changed-in-261). For slow CPU runs, try [2.6.2 HEG workers](VERIFICATION.md#what-changed-in-262). See the [2D and 3D follow-up](log/2026-12-26-X-heg-residual-pair-Codex.md) for gains and limitations. For new implementations, try the optional [probe](VERIFICATION.md#what-changed-in-23) before sampling. Use `--pins` to record the version and finish active pairs at their starting pin. Use `--upstream` with the separate QMBL environment for submission checks. Only QMBL reports official measurements.
 
-**Spin verifier preview, December 28.** [Fork PR #3](https://github.com/jjoshua2/verifier/pull/3) adds passive chain and tail reports and an optional faster second estimator. For costly spin models, use the [preview commands](https://github.com/jjoshua2/verifier/tree/4f196182516a0a5ae00fb03dc3b0c3c6aefbf568/experiments/compact_spin) on a fresh pair. The bundled pin stays at 2.6.2. See [four signed Lanczos candidates and the shuriken 216 stress test](log/2026-12-28-X-spin-entry-fast-checks-Codex.md) for the evidence and limitations.
+**Spin verifier preview, December 28.** [Fork PR #3](https://github.com/jjoshua2/verifier/pull/3) adds passive chain and tail reports and an optional faster second estimator. For costly spin models, use the [preview commands](https://github.com/jjoshua2/verifier/tree/4f196182516a0a5ae00fb03dc3b0c3c6aefbf568/experiments/compact_spin) on a fresh pair. The bundled pin stays at 2.6.2. QMBL validated and queued [signed Lanczos entries #632–635](log/2026-12-28-X-spin-entry-fast-checks-Codex.md) for independent measurement. The same log explains why shuriken 216 stayed out.
 
 **Updated verification audit, December 26.** The [follow-up](audit/followup/README.md) covers 502 entries through PR #593. The [later reports](audit/followup/resubmissions.csv) #535, #537 and #538 reuse three of the 44 flagged open checkpoints. Review the [changed PRs](audit/followup/updates.csv) before using the December 24 tables. For #85, the [two proposed QMBL measurements](audit/followup/README.md#checking-the-independent-qmbl-proposal) also match a single warm-up sweep. Use the [exact expectation](audit/followup/README.md#pr-85-384-site-hubbard) for this checkpoint. The progress map uses published entries from the QMBL feed and the earlier team inventory with corrected evidence labels.
 
@@ -28,23 +28,23 @@ Brought up to date on 2026-12-28 with every log written by then. Newer results a
 ## December 28 inventory
 
 - **876 experiments are recorded:** 242 failed, 138 helped but have been overtaken or built into something better, and 496 others. Each is one row of [data/experiments.jsonl](data/experiments.jsonl), and similar logs share a row. The progress section below counts the same rows, plus any log that has none yet. (It once showed 915, because it counted 153 logs one by one.)
-- **525 pull requests with entries went upstream:** 474 are open, 6 are merged and 45 were closed. The open ones hold 477 entries on 379 leaderboard problems. ([#88](https://github.com/quantum-many-body-leaderboard/open-problems/pull/88), a schema change, is open too.)
+- **529 entry PRs in the index snapshot** through #629 plus #632–635. Of those, 478 are open, 6 are merged and 45 were closed. The open ones hold 481 entries on 381 leaderboard problems. The separate DMRG entry #631 is outside this snapshot. ([#88](https://github.com/quantum-many-body-leaderboard/open-problems/pull/88), a schema change, is open too.)
 - **13 of our results are officially measured,** and four of them were new records: 21 electrons in 2D at rs 75, and 14 electrons in 3D at rs 30, 60 and 90. See [RESULTS.md](RESULTS.md#measured-officially).
-- **How well the open entries are checked** is counted in [RESULTS.md](RESULTS.md): 37 have two full runs of the unmodified verifier, 35 are exact or tensor networks, and 106 rest on our own sampling. Those labels describe the recorded evidence. Check the [current protocol](VERIFICATION.md) before making a claim. Muse read the text and metadata of 402 entries on Dec 26 and 27: [data/entry-audits.csv](data/entry-audits.csv).
+- **How well the open entries are checked** is counted in [RESULTS.md](RESULTS.md): 37 have two full runs of the unmodified verifier, 35 are exact or tensor networks, and 108 rest on our own sampling. Those labels describe the recorded evidence. Check the [current protocol](VERIFICATION.md) before making a claim. Muse read the text and metadata of 402 entries on Dec 26 and 27: [data/entry-audits.csv](data/entry-audits.csv).
 - **862 branches on this fork,** 527 of them named submit. The sorting in [BRANCHES.md](BRANCHES.md) covers the 162 that existed on the morning of 2026-12-23. Another 36 were deleted that day, and [CLEANUP.md](CLEANUP.md) says where their commits are.
 
 <!-- BEGIN PROGRESS (made by library/progress.py, don't edit) -->
 
 ## How far along is every open problem
 
-The leaderboard has 1,474 open problems, and its verifier can score 781 of them. We have entries on **381**, of which **12** are officially measured, and have started **147** more.
+The leaderboard has 1,474 open problems, and its verifier can score 781 of them. We have entries on **383**, of which **12** are officially measured, and have started **145** more.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="figures/progress-map-dark.svg">
-  <img src="figures/progress-map-light.svg" width="900" alt="One square per open problem. 381 have an entry from us, 147 are started.">
+  <img src="figures/progress-map-light.svg" width="900" alt="One square per open problem. 383 have an entry from us, 145 are started.">
 </picture>
 
-- **235 of the 381 entries are electron-gas cells.** Molecules, atoms and quantum dots are mostly outside what the verifier can score today.
+- **235 of the 383 entries are electron-gas cells.** Molecules, atoms and quantum dots are mostly outside what the verifier can score today.
 - **"Passed our verifier runs"** means two full-budget runs of the official scoring code by us, or a tensor-network energy that has no sampling error. Accelerated evaluations, provisional warm-ups and short runs stay separate.
 - **"Started"** means an open claim, or a state of ours that isn't entered.
 
@@ -70,8 +70,8 @@ A large gain can mean an old or weak listed value as much as a good state of our
 | 2D gas | 73 | 73 | 3 | 70 |  | 9 | 18 | 0.5% | 485 |
 | 3D gas | 249 | 249 | 57 | 165 | 3 | 3 | 27 | 0.52% | 174 |
 | Hubbard | 119 | 118 | 20 | 58 | 7 |  | 16 | 0.64% | 85 |
-| J1-J2 | 97 | 91 | 35 | 25 | 14 |  | 18 | 0.053% | 34 |
-| Heisenberg | 45 | 44 | 4 | 8 |  |  | 3 | 0.8% | 22 |
+| J1-J2 | 97 | 91 | 34 | 26 | 14 |  | 18 | 0.053% | 34 |
+| Heisenberg | 45 | 44 | 3 | 9 |  |  | 3 | 0.8% | 22 |
 | Hubbard-Holstein | 43 |  |  |  |  |  |  |  |  |
 | Holstein | 29 |  |  |  |  |  |  |  | 4 |
 | Transverse-field Ising | 24 | 24 | 4 | 20 | 13 |  |  | 0.00025% | 10 |

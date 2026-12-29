@@ -341,15 +341,15 @@ Hchain/chain_8_O_R15_none,entered,-0.5000003173,2.293e-07,passed,541,log/2026-12
 Heisenberg/kagome-18x18_972_P,not submitted,-0.43218,0.00011,sampling,,log/2026-12-23-Q-18-Claude.md
 Heisenberg/pyrochlore-2x2x2_128_P,entered,-0.4926432,2.45e-05,warm-up review,344,entry text of #344
 Heisenberg/pyrochlore-2x2x3_48_P,not submitted,-0.4945,,sampling,,log/2026-12-24-X-pyrochlore-shuriken-Claude.md
-Heisenberg/pyrochlore-2x2x4_64_P,entered,-0.49652747,3.68e-05,warm-up review,183,pull request 183 at 4a26366c
+Heisenberg/pyrochlore-2x2x4_64_P,entered,-0.497845989421804,0.000020747869881,warm-up review,632,log/2026-12-28-X-spin-entry-fast-checks-Codex.md
 Heisenberg/pyrochlore-2x2x6_96_P,entered,-0.49718378,2.82e-05,warm-up review,245,entry text of #245
 Heisenberg/pyrochlore-2x4x6_192_P,entered,-0.49665709,0.0000237,sampling,429,log/2026-12-24-X-pyrochlore-shuriken-Claude.md
 Heisenberg/pyrochlore-3x3x3_108_P,entered,-0.49098467,3.03e-05,warm-up review,325,entry text of #325
 Heisenberg/pyrochlore-3x3x3_432_P,not submitted,-0.48877,0.00018,sampling,,log/2026-12-24-X-pyrochlore-128-sum-Claude.md
 Heisenberg/pyrochlore-4x4x4_256_P,entered,-0.49039275,0.00002106,sampling,601,log/2026-12-27-X-pyrochlore256-record-muse.md
 Heisenberg/shuriken_216_P,entered,-0.43949113,1.28e-05,warm-up review,343,entry text of #343
-Heisenberg/shuriken_384_P,not submitted,-0.43919394,0.00002587,sampling,,log/2026-12-28-X-spin-quadratic-verification-Codex.md
-Heisenberg/shuriken_96_P,entered,-0.43998185,1.62e-05,warm-up review,246,entry text of #246
+Heisenberg/shuriken_384_P,entered,-0.439193935298841,0.000025873267593,sampling,635,log/2026-12-28-X-spin-entry-fast-checks-Codex.md
+Heisenberg/shuriken_96_P,entered,-0.440094463597477,0.000011285278730,warm-up review,633,log/2026-12-28-X-spin-entry-fast-checks-Codex.md
 Hsheet/square_4_O_R1_none,started,,,,,claims/X-hchain-free-space.md
 Hsheet/square_4_O_R2.4_none,started,,,,,claims/X-hchain-free-space.md
 Hsheet/square_4_O_R4_none,started,,,,,claims/X-hchain-free-space.md
@@ -471,7 +471,7 @@ J1J2/square_196_P_0.46,not submitted,-0.506674,0.000016,sampling,,log/2026-12-28
 J1J2/square_196_P_0.48,not submitted,-0.501570,0.000019,sampling,,log/2026-12-28-X-j1j2-sq196-frust-cpu-Hubbard.md
 J1J2/square_196_P_0.5,not submitted,-0.49668,5e-05,sampling,,log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md
 J1J2/square_196_P_0.55,entered,-0.48593833,0.0000235,sampling,418,log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md
-J1J2/square_196_P_0.6,not submitted,-0.47703278,0.00001233,sampling,,log/2026-12-28-X-spin-node-transfer-Codex.md
+J1J2/square_196_P_0.6,entered,-0.477032779620563,0.000012331363219,sampling,634,log/2026-12-28-X-spin-entry-fast-checks-Codex.md
 J1J2/square_256_P_0.45,entered,-0.50912092,0.0000116,sampling,461,log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md
 J1J2/square_256_P_0.52,entered,-0.49215574,0.0000149,sampling,413,log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md
 J1J2/square_256_P_0.55,entered,-0.48578597,0.0000609,sampling,460,log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md

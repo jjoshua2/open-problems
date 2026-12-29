@@ -109,7 +109,7 @@ pr,team,instance_id,energy,sigma,checks,full_energy,full_sigma,log,note
 179,jjoshua2,Hubbard/rectangular-6x48_288_P_126_8,-0.754349,0.000087,own sampling,,,log/2026-12-23-Q-12-CLAUDE.md,
 180,jjoshua2,Hubbard/rectangular-6x64_384_P_168_8,-0.754192,0.000073,own sampling,,,log/2026-12-23-Q-12-CLAUDE.md,
 182,jjoshua2,HEG2D/square_113_P_113_0_75,-0.013444004,7.22e-07,own sampling,,,log/2026-12-24-X-refit-113p75-muse.md,
-183,jjoshua2,Heisenberg/pyrochlore-2x2x4_64_P,-0.49652747,0.0000368,short warm-up,,,log/2026-12-24-X-pyrochlore-shuriken-Claude.md,the runs scored a CPU version of the same function; the JAX version has not been scored. Separate unsubmitted quadratic state at -0.49784599 ± 0.00002075 per site. Both local v1.14.3 runs passed with short warm-up and warnings. [Pair and corrected screen](log/2026-12-28-X-spin-quadratic-verification-Codex.md).
+183,jjoshua2,Heisenberg/pyrochlore-2x2x4_64_P,-0.49652747,0.0000368,short warm-up,,,log/2026-12-24-X-pyrochlore-shuriken-Claude.md,the runs scored a CPU version of the same function; the JAX version has not been scored. Separate quadratic state [#632](https://github.com/quantum-many-body-leaderboard/open-problems/pull/632) at -0.49784599 ± 0.00002075 per site. Both local v1.14.3 runs passed with short warm-up and warnings. [Pair and corrected screen](log/2026-12-28-X-spin-quadratic-verification-Codex.md).
 184,scidis,Hsheet/square_4_O_R2.4_none,-0.5282104209958576,7.415557270746034e-06,,,,,
 185,scidis,Hsheet/square_4_O_R1_none,-0.35970727444003375,1.4974422394160413e-06,,,,,
 186,scidis,Hchain/chain_10_O_R1_none,-0.44207243010806646,1.6017590008891833e-05,,,,,
@@ -164,7 +164,7 @@ pr,team,instance_id,energy,sigma,checks,full_energy,full_sigma,log,note
 236,jjoshua2,HEG2D/square_26_P_13_13_30,-0.03198232,0.00000065,"full x1, own code",,,log/2026-12-24-X-own-energy-cells-Claude.md,
 244,jjoshua2,ShastrySutherland/square_256_P_J0.7_Jd1,-0.38607988,0.0000355,short warm-up,,,log/2026-12-24-X-weak-magnets-ss16-CLAUDE.md,
 245,jjoshua2,Heisenberg/pyrochlore-2x2x6_96_P,-0.49718378,0.0000282,short warm-up,,,log/2026-12-24-X-pyrochlore-shuriken-Claude.md,the JAX version has not been scored
-246,jjoshua2,Heisenberg/shuriken_96_P,-0.43998185,0.0000162,short warm-up,,,log/2026-12-24-X-pyrochlore-shuriken-Claude.md,the JAX version has not been scored. Separate unsubmitted quadratic state at -0.44009446 ± 0.00001129 per site. Both local v1.14.3 runs passed with short warm-up and warnings. Earlier sampling had a sub-2 random-start tail fit on one seed. [Pair and corrected screen](log/2026-12-28-X-spin-quadratic-verification-Codex.md).
+246,jjoshua2,Heisenberg/shuriken_96_P,-0.43998185,0.0000162,short warm-up,,,log/2026-12-24-X-pyrochlore-shuriken-Claude.md,the JAX version has not been scored. Separate quadratic state [#633](https://github.com/quantum-many-body-leaderboard/open-problems/pull/633) at -0.44009446 ± 0.00001129 per site. Both local v1.14.3 runs passed with short warm-up and warnings. Earlier sampling had a sub-2 random-start tail fit on one seed. [Pair and corrected screen](log/2026-12-28-X-spin-quadratic-verification-Codex.md).
 247,JouleBeat,Heisenberg/shuriken_96_P,-0.439222,0.000043,,,,,
 248,jjoshua2,HEG2D/square_114_P_57_57_1,-0.20483349,0.00036491,own sampling,,,log/2026-12-24-X-114b1-MUSE.md,
 249,jjoshua2,HEG2D/square_21_P_21_0_10,-0.08541306236944057,4.950878853603432e-06,short run,,,log/2026-12-24-X-refit-21p10-muse.md,
@@ -258,7 +258,7 @@ pr,team,instance_id,energy,sigma,checks,full_energy,full_sigma,log,note
 339,jjoshua2,HEG3D/sc_14_P_7_7_0.9,0.77361910,0.00001100,full x1,,,log/2026-12-24-X-dense-3d-14-38-Hubbard.md,
 340,jjoshua2,HEG3D/sc_14_P_7_7_1,0.56864850,0.00000790,full x1,,,log/2026-12-24-X-dense-3d-14-38-Hubbard.md,
 341,jjoshua2,HEG3D/sc_14_P_7_7_2,-0.00854260,0.00000510,full x1,,,log/2026-12-24-X-dense-3d-14-38-Hubbard.md,
-343,jjoshua2,Heisenberg/shuriken_216_P,-0.43949113,0.0000128,short warm-up,,,log/2026-12-24-X-pyrochlore-shuriken-Claude.md,"the JAX version has not been scored. Separate signed quadratic state at -0.43956031 ± 0.00002463 by own sampling, with a tail warning. [Inconclusive vs this entry](log/2026-12-28-X-spin-quadratic-verification-Codex.md)."
+343,jjoshua2,Heisenberg/shuriken_216_P,-0.43949113,0.0000128,short warm-up,,,log/2026-12-24-X-pyrochlore-shuriken-Claude.md,"the JAX version has not been scored. Separate signed quadratic state at -0.43956031 ± 0.00002463 by own sampling, with a tail warning. [Inconclusive vs this entry](log/2026-12-28-X-spin-quadratic-verification-Codex.md). [Longer warm-up](log/2026-12-28-X-spin-entry-fast-checks-Codex.md) gave −0.43947376 ± 0.00005865 with sub-2 tails on both seeds. No new entry."
 344,jjoshua2,Heisenberg/pyrochlore-2x2x2_128_P,-0.4926432,0.0000245,short warm-up,,,log/2026-12-24-X-pyrochlore-128-sum-Claude.md,"heavy tails, so the error bar is uncertain"
 345,jjoshua2,HEG2D/square_21_P_21_0_20,-0.04650769,0.00000026,"full x2, own code",,,log/2026-12-24-X-iterated-backflow-polarized-Claude.md,
 346,jjoshua2,HEG2D/square_42_P_21_21_10,-0.08578257,0.00000087,"full x2, own code",,,log/2026-12-24-X-joint-pair-motion-CLAUDE.md,
@@ -518,3 +518,7 @@ pr,team,instance_id,energy,sigma,checks,full_energy,full_sigma,log,note
 627,jjoshua2,HEG3D/fcc_244_P_183_61_60,-0.01226633,0.00000022,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
 628,jjoshua2,HEG3D/fcc_244_P_183_61_70,-0.01066230,0.00000020,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
 629,jjoshua2,HEG3D/fcc_244_P_183_61_80,-0.00943594,0.00000015,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
+632,jjoshua2,Heisenberg/pyrochlore-2x2x4_64_P,-0.497845989421804,0.000020747869881,short warm-up,,,log/2026-12-28-X-spin-entry-fast-checks-Codex.md,Two full budgets on the equivalent C state with short warm-up. Tail and R-hat warnings. Separate corrected screen within 1.14 SE. Submitted JAX state passed logpsi-check.
+633,jjoshua2,Heisenberg/shuriken_96_P,-0.440094463597477,0.000011285278730,short warm-up,,,log/2026-12-28-X-spin-entry-fast-checks-Codex.md,"Two full budgets on the equivalent C state with short warm-up. Tail, thermalization, R-hat and possible mode warnings. Corrected screen within 0.38 SE. One native random-start group had a sub-2 Hill fit."
+634,jjoshua2,J1J2/square_196_P_0.6,-0.477032779620563,0.000012331363219,own sampling,,,log/2026-12-28-X-spin-entry-fast-checks-Codex.md,"Signed quadratic with symmetric shifts near nodes. Native 131,072 draws, seed gap 2.42 SE. JAX logpsi-check only. No completed verifier pair."
+635,jjoshua2,Heisenberg/shuriken_384_P,-0.439193935298841,0.000025873267593,own sampling,,,log/2026-12-28-X-spin-entry-fast-checks-Codex.md,"Residual-penalty refit, 8,192 native draws. One draw supplied 18.4% of one seed's squared deviations. Only 1.34 SE from the stronger historical team estimate. No completed verifier pair."

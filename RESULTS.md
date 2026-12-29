@@ -1,6 +1,6 @@
 # Best result per system
 
-Brought up to date on 2026-12-28 from the logs and from the files of every open pull request, up to #629. The listed values are from the leaderboard repository of the same day.
+Brought up to date on 2026-12-28 from the logs and from the files of every open pull request, up to #629, with [#632–635](log/2026-12-28-X-spin-entry-fast-checks-Codex.md) added after validation. The listed values are from the leaderboard repository of the same day.
 
 Four kinds of number are kept apart here. Don't mix them in a comparison.
 
@@ -52,9 +52,9 @@ The leaderboard's own runs verified 13 of our results. "Beat" is the listed valu
 | HEG3D/sc_14_P_7_7_90 | [#65](https://github.com/quantum-many-body-leaderboard/open-problems/pull/65) | -8521.9 ± 0.3 | -8246.7 ± 0.4 | yes | 2026-12-26 |  |
 | TFIsing/chain_8_P_0.5 | [#68](https://github.com/quantum-many-body-leaderboard/open-problems/pull/68) | -1.0636352794 | -1.0636352794 | no | 2026-12-26 |  |
 
-## Evidence behind the 477 open entries
+## Evidence behind the 481 open entries
 
-One pull request can hold several cells: 474 pull requests cover 379 cells.
+One pull request can hold several cells: 478 pull requests cover 381 cells.
 
 | Evidence | Entries |
 |---|---:|
@@ -62,14 +62,14 @@ One pull request can hold several cells: 474 pull requests cover 379 cells.
 | two full verifier runs by us, both passed | 37 |
 | two accelerated runs with the first sampler | 31 |
 | two accelerated runs, failed checks | 1 |
-| reported short warm-up, provisional | 8 |
+| reported short warm-up, provisional | 10 |
 | reduced run, warm-up unconfirmed | 3 |
 | two full-budget runs, both passed, with our own fast code for the state | 141 |
 | one full verifier run by us | 32 |
 | one full-budget run with our own fast code for the state | 30 |
 | two full verifier runs by us that disagree | 1 |
 | one short verifier run by us, or our sampling pooled with one | 52 |
-| our own sampling, no verifier run | 106 |
+| our own sampling, no verifier run | 108 |
 
 ([#88](https://github.com/quantum-many-body-leaderboard/open-problems/pull/88) is a schema change, not an entry.)
 
@@ -396,13 +396,14 @@ HEG energies are in µHa per electron, with rs the last number in the name. Othe
 | System | To beat | Live entry | PR | Margin | Evidence | Log, better states, rivals, warnings |
 |---|---:|---:|---|---:|---|---|
 | pyrochlore-2x2x2_128_P | -0.492290 ± 0.000070 | -0.492643 ± 0.000024 | [#344](https://github.com/quantum-many-body-leaderboard/open-problems/pull/344) | 4.8 | **[Review warm-up](VERIFIER_AUDIT.md)** · reported short warm-up, provisional | [log](log/2026-12-24-X-pyrochlore-128-sum-Claude.md); heavy tails, so the error bar is uncertain |
-| pyrochlore-2x2x4_64_P | -0.49240 ± 0.00020 | -0.496527 ± 0.000037 | [#183](https://github.com/quantum-many-body-leaderboard/open-problems/pull/183) | 20.3 | **[Review warm-up](VERIFIER_AUDIT.md)** · reported short warm-up, provisional | [log](log/2026-12-24-X-pyrochlore-shuriken-Claude.md); the runs scored a CPU version of the same function; the JAX version has not been scored. Separate unsubmitted quadratic state at -0.49784599 ± 0.00002075 per site. Both local v1.14.3 runs passed with short warm-up and warnings. [Pair and corrected screen](log/2026-12-28-X-spin-quadratic-verification-Codex.md). |
+| pyrochlore-2x2x4_64_P | -0.49240 ± 0.00020 | -0.497846 ± 0.000021 | [#632](https://github.com/quantum-many-body-leaderboard/open-problems/pull/632) | 27.1 | reported short warm-up, provisional | [log](log/2026-12-28-X-spin-entry-fast-checks-Codex.md); Two full budgets on the equivalent C state with short warm-up. Tail and R-hat warnings. Separate corrected screen within 1.14 SE. Submitted JAX state passed logpsi-check.; [#183](https://github.com/quantum-many-body-leaderboard/open-problems/pull/183) also open, at -0.496527 ± 0.000037 |
 | pyrochlore-2x2x6_96_P | -0.49170 ± 0.00040 | -0.497184 ± 0.000028 | [#245](https://github.com/quantum-many-body-leaderboard/open-problems/pull/245) | 13.7 | **[Review warm-up](VERIFIER_AUDIT.md)** · reported short warm-up, provisional | [log](log/2026-12-24-X-pyrochlore-shuriken-Claude.md); the JAX version has not been scored |
 | pyrochlore-2x4x6_192_P | -0.49150 ± 0.00020 | -0.496657 ± 0.000024 | [#429](https://github.com/quantum-many-body-leaderboard/open-problems/pull/429) | 25.6 | **[Review warm-up](VERIFIER_AUDIT.md)** · two full-budget runs, both passed, with our own fast code for the state | [log](log/2026-12-24-X-pyrochlore-shuriken-Claude.md) |
 | pyrochlore-3x3x3_108_P | -0.48710 ± 0.00010 | -0.490985 ± 0.000030 | [#325](https://github.com/quantum-many-body-leaderboard/open-problems/pull/325) | 37.2 | **[Review warm-up](VERIFIER_AUDIT.md)** · reported short warm-up, provisional | [log](log/2026-12-24-X-pyrochlore-shuriken-Claude.md); the JAX version has not been scored |
 | pyrochlore-4x4x4_256_P | -0.4855840 ± 0.0000029 | -0.490393 ± 0.000021 | [#601](https://github.com/quantum-many-body-leaderboard/open-problems/pull/601) | 226.2 | one full-budget run with our own fast code for the state | [log](log/2026-12-27-X-pyrochlore256-record-muse.md); only the second sampler finished; the first stopped at half its samples. A CPU version of the state was scored |
-| shuriken_96_P | -0.438260 ± 0.000012 | -0.439982 ± 0.000016 | [#246](https://github.com/quantum-many-body-leaderboard/open-problems/pull/246) | 84.2 | **[Review warm-up](VERIFIER_AUDIT.md)** · reported short warm-up, provisional | [log](log/2026-12-24-X-pyrochlore-shuriken-Claude.md); the JAX version has not been scored. Separate unsubmitted quadratic state at -0.44009446 ± 0.00001129 per site. Both local v1.14.3 runs passed with short warm-up and warnings. Earlier sampling had a sub-2 random-start tail fit on one seed. [Pair and corrected screen](log/2026-12-28-X-spin-quadratic-verification-Codex.md).; rival [#247](https://github.com/quantum-many-body-leaderboard/open-problems/pull/247) (JouleBeat) states -0.439222 ± 0.000043, higher |
-| shuriken_216_P | -0.437600 ± 0.000100 | -0.439491 ± 0.000013 | [#343](https://github.com/quantum-many-body-leaderboard/open-problems/pull/343) | 18.8 | **[Review warm-up](VERIFIER_AUDIT.md)** · reported short warm-up, provisional | [log](log/2026-12-24-X-pyrochlore-shuriken-Claude.md); the JAX version has not been scored. Separate signed quadratic state at -0.43956031 ± 0.00002463 by own sampling, with a tail warning. [Inconclusive vs this entry](log/2026-12-28-X-spin-quadratic-verification-Codex.md). |
+| shuriken_96_P | -0.438260 ± 0.000012 | -0.440094 ± 0.000011 | [#633](https://github.com/quantum-many-body-leaderboard/open-problems/pull/633) | 108.9 | reported short warm-up, provisional | [log](log/2026-12-28-X-spin-entry-fast-checks-Codex.md); Two full budgets on the equivalent C state with short warm-up. Tail, thermalization, R-hat and possible mode warnings. Corrected screen within 0.38 SE. One native random-start group had a sub-2 Hill fit.; [#246](https://github.com/quantum-many-body-leaderboard/open-problems/pull/246) also open, at -0.439982 ± 0.000016; rival [#247](https://github.com/quantum-many-body-leaderboard/open-problems/pull/247) (JouleBeat) states -0.439222 ± 0.000043, higher |
+| shuriken_216_P | -0.437600 ± 0.000100 | -0.439491 ± 0.000013 | [#343](https://github.com/quantum-many-body-leaderboard/open-problems/pull/343) | 18.8 | **[Review warm-up](VERIFIER_AUDIT.md)** · reported short warm-up, provisional | [log](log/2026-12-24-X-pyrochlore-shuriken-Claude.md); the JAX version has not been scored. Separate signed quadratic state at -0.43956031 ± 0.00002463 by own sampling, with a tail warning. [Inconclusive vs this entry](log/2026-12-28-X-spin-quadratic-verification-Codex.md). [Longer warm-up](log/2026-12-28-X-spin-entry-fast-checks-Codex.md) gave −0.43947376 ± 0.00005865 with sub-2 tails on both seeds. No new entry. |
+| shuriken_384_P | -0.43713 ± 0.00010 | -0.439194 ± 0.000026 | [#635](https://github.com/quantum-many-body-leaderboard/open-problems/pull/635) | 20.0 | our own sampling, no verifier run | [log](log/2026-12-28-X-spin-entry-fast-checks-Codex.md); Residual-penalty refit, 8,192 native draws. One draw supplied 18.4% of one seed's squared deviations. Only 1.34 SE from the stronger historical team estimate. No completed verifier pair. |
 
 ### J1J2
 
@@ -428,6 +429,7 @@ HEG energies are in µHa per electron, with rs the last number in the name. Othe
 | square_196_P_0.4 | -0.522870 ± 0.000010 | -0.523168 ± 0.000014 | [#417](https://github.com/quantum-many-body-leaderboard/open-problems/pull/417) | 17.1 | **[Review warm-up](VERIFIER_AUDIT.md)** · one full-budget run with our own fast code for the state | [log](log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md) |
 | square_196_P_0.45 | -0.508990 ± 0.000010 | -0.509268 ± 0.000016 | [#416](https://github.com/quantum-many-body-leaderboard/open-problems/pull/416) | 15.1 | **[Review warm-up](VERIFIER_AUDIT.md)** · one full-budget run with our own fast code for the state | [log](log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md) |
 | square_196_P_0.55 | -0.48581 | -0.485938 ± 0.000023 | [#418](https://github.com/quantum-many-body-leaderboard/open-problems/pull/418) | 5.5 | **[Review warm-up](VERIFIER_AUDIT.md)** · one full-budget run with our own fast code for the state | [log](log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md) |
+| square_196_P_0.6 | -0.47678 | -0.477033 ± 0.000012 | [#634](https://github.com/quantum-many-body-leaderboard/open-problems/pull/634) | 20.5 | our own sampling, no verifier run | [log](log/2026-12-28-X-spin-entry-fast-checks-Codex.md); Signed quadratic with symmetric shifts near nodes. Native 131,072 draws, seed gap 2.42 SE. JAX logpsi-check only. No completed verifier pair. |
 | square_256_P_0.45 | -0.508863 ± 0.000014 | -0.509121 ± 0.000012 | [#461](https://github.com/quantum-many-body-leaderboard/open-problems/pull/461) | 14.0 | **[Review warm-up](VERIFIER_AUDIT.md)** · one full-budget run with our own fast code for the state | [log](log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md) |
 | square_256_P_0.52 | -0.485817 ± 0.000027 | -0.492156 ± 0.000015 | [#413](https://github.com/quantum-many-body-leaderboard/open-problems/pull/413) | 202.8 | **[Review warm-up](VERIFIER_AUDIT.md)** · one full-budget run with our own fast code for the state | [log](log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md) |
 | square_256_P_0.55 | -0.48565 | -0.485786 ± 0.000061 | [#460](https://github.com/quantum-many-body-leaderboard/open-problems/pull/460) | 2.2 | **[Review warm-up](VERIFIER_AUDIT.md)** · one full-budget run with our own fast code for the state | [log](log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md) |
@@ -528,9 +530,7 @@ Improved states for cells that already have an entry are in the last column abov
 | Hchain/chain_10_O_R1_augccpvtz | -0.41495 | -0.438899 | tensor network or exact | [log](log/2026-12-24-X-verifier-large-basis-Claude.md) |  |
 | Hchain/chain_30_O_R2_ccpvtz | -0.5384493 | -0.555513 | tensor network or exact | [log](log/2026-12-24-X-verifier-large-basis-Claude.md) |  |
 | Heisenberg/kagome-18x18_972_P | -0.4287370 ± 0.0000010 | -0.43218 ± 0.00011 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-23-Q-18-Claude.md) |  |
-| Heisenberg/shuriken_384_P | -0.43713 ± 0.00010 | -0.439194 ± 0.000026 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-28-X-spin-quadratic-verification-Codex.md) |  |
 | Hubbard/square_256_P_120_8 | -0.640529 ± 0.000049 | -0.64157 ± 0.00010 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-25-X-hubbard-16x16-few-holes-CLAUDE.md) |  |
-| J1J2/square_196_P_0.6 | -0.47678 | -0.477033 ± 0.000012 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-28-X-spin-node-transfer-Codex.md) |  |
 | J1J2/square_324_P_0.4 | -0.522590 ± 0.000010 | -0.522900 ± 0.000060 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md) |  |
 | J1J2/square_324_P_0.45 | -0.508740 ± 0.000010 | -0.509060 ± 0.000030 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md) |  |
 | J1J2/square_324_P_0.55 | -0.48557 | -0.485890 ± 0.000070 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md) |  |

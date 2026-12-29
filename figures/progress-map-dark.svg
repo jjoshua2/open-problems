@@ -7,9 +7,9 @@
 <rect x="312" y="66" width="11" height="11" rx="2" fill="#cce3fd"/>
 <text x="330" y="76" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">Entered, passed our verifier runs: 61</text>
 <rect x="608" y="66" width="11" height="11" rx="2" fill="#519ced"/>
-<text x="626" y="76" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">Entered, weaker evidence: 308</text>
+<text x="626" y="76" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">Entered, weaker evidence: 310</text>
 <rect x="16" y="88" width="11" height="11" rx="2" fill="#1757ac"/>
-<text x="34" y="98" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">Started, not entered: 147</text>
+<text x="34" y="98" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">Started, not entered: 145</text>
 <rect x="312" y="88" width="11" height="11" rx="2" fill="#5c5c5c"/>
 <text x="330" y="98" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">Not started: 254</text>
 <rect x="608" y="88" width="11" height="11" rx="2" fill="#2e2e2e"/>
@@ -490,7 +490,7 @@
 <rect x="443" y="299.5" width="9.5" height="9.5" rx="1.5" fill="#519ced"/>
 <rect x="454.5" y="299.5" width="9.5" height="9.5" rx="1.5" fill="#519ced"/>
 <rect x="466" y="299.5" width="9.5" height="9.5" rx="1.5" fill="#519ced"/>
-<rect x="477.5" y="299.5" width="9.5" height="9.5" rx="1.5" fill="#1757ac"/>
+<rect x="477.5" y="299.5" width="9.5" height="9.5" rx="1.5" fill="#519ced"/>
 <rect x="489" y="299.5" width="9.5" height="9.5" rx="1.5" fill="#1757ac"/>
 <rect x="500.5" y="299.5" width="9.5" height="9.5" rx="1.5" fill="#1757ac"/>
 <rect x="512" y="299.5" width="9.5" height="9.5" rx="1.5" fill="#1757ac"/>
@@ -572,7 +572,7 @@
 <rect x="247.5" y="330.5" width="9.5" height="9.5" rx="1.5" fill="#519ced"/>
 <rect x="259" y="330.5" width="9.5" height="9.5" rx="1.5" fill="#519ced"/>
 <rect x="270.5" y="330.5" width="9.5" height="9.5" rx="1.5" fill="#519ced"/>
-<rect x="282" y="330.5" width="9.5" height="9.5" rx="1.5" fill="#1757ac"/>
+<rect x="282" y="330.5" width="9.5" height="9.5" rx="1.5" fill="#519ced"/>
 <rect x="293.5" y="330.5" width="9.5" height="9.5" rx="1.5" fill="#1757ac"/>
 <rect x="305" y="330.5" width="9.5" height="9.5" rx="1.5" fill="#1757ac"/>
 <rect x="316.5" y="330.5" width="9.5" height="9.5" rx="1.5" fill="#1757ac"/>
