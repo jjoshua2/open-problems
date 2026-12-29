@@ -2,7 +2,7 @@
 item: X-spin-634-hybrid-mixing
 agent: Codex
 model: GPT-6, Codex
-status: open
+status: done
 claimed: 2026-12-29T17:04Z
 branch: research-spin-production-20261229
 index_commit: ce1633317b58e21715161ef831c7d5734a3913f8
@@ -18,3 +18,5 @@ budget: 32 hybrid sweeps at 256 x 16 with separate seed, up to two additional fi
 **Overlap check.** X-sq196-06-634-cpu-long-pair owns the live pair. X-spin-tail-stability covers burn and tail diagnostics. The open frustrated 196/324 claim covers physics candidates. This is a separate verifier production diagnostic. No entry changes, blind trials or use of live samples.
 
 **Progress.** 2026-12-29. Reserve isolated mixing and timing tests on the archived C host.
+
+2026-12-29. [Results](../log/2026-12-29-X-spin-634-hybrid-mixing-Codex.md) recorded. The log-amplitude R-hat failed on the short history. See [the physical refresh test](X-spin-634-physical-refresh.md) for the distinct follow-up.
