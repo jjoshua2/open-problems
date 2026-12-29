@@ -1,0 +1,335 @@
+#!/usr/bin/env python3
+"""Find prior work before claiming a task. Read-only, offline, standard library.
+
+    python3 library/triage.py F-223
+    python3 library/triage.py Hubbard 6x32
+    python3 library/triage.py --audit
+    python3 library/triage.py --check log/MY-LOG.md
+"""
+import argparse
+from collections import Counter, defaultdict
+from datetime import date
+import csv
+import json
+from pathlib import Path
+import re
+from textwrap import shorten
+
+ROOT = Path(__file__).resolve().parents[1]
+OUTCOMES = {"helped", "mixed", "failed", "inconclusive", "unresolved"}
+ACTIONS = {"repair", "retest", "redirect", "split", "park"}
+UNCERTAIN = {"inconclusive", "unresolved"}
+
+
+def header(text):
+    """Read the flat fields used by the templates. Never infer a verdict from prose."""
+    block = re.match(r"\A---[ \t]*\n(.*?)^---[ \t]*$", text, re.M | re.S)
+    return {k.lower(): re.split(r"\s+#\s", v, maxsplit=1)[0].strip()
+            for k, v in re.findall(r"^(\w+):([^\n]*)", block[1], re.M)} if block else {}
+
+
+def first(value):
+    return re.split(r"[\s,:;]", value.lower())[0] or "unknown"
+
+
+def documents(root, folder):
+    for p in sorted((root / folder).glob("*.md")):
+        if p.name not in ("README.md", "TEMPLATE.md", "_TEMPLATE.md"):
+            yield p.relative_to(root).as_posix(), p.read_text(encoding="utf-8")
+
+
+def load(root=ROOT):
+    rows = {}
+    for line in (root / "data/experiments.jsonl").read_text(encoding="utf-8").splitlines():
+        row = json.loads(line)
+        if row["id"] in rows:
+            raise ValueError(f"Duplicate experiment {row['id']}")
+        rows[row["id"]] = row
+    logs = dict(documents(root, "log"))
+    return rows, logs
+
+
+def sources(row):
+    return [s["path"] for s in row["sources"]]
+
+
+def log_labels(logs):
+    return {p: first(header(body).get("outcome", "")) for p, body in logs.items()}
+
+
+def pair_warning(row):
+    """Text leads only. A full-budget run by itself never proves a standard pair."""
+    if row["evidence"] != "official-verifier-fullbudget":
+        return ""
+    text = " ".join(row.get(k) or "" for k in ("result", "caveats", "idea"))
+    pattern = (r"no energy was measured|without running|without a scorecard|"
+               r"unmodified (?:verifier|score|scorer|full score) was not run|"
+               r"our own (?:fast |CPU )?kernels|one full (?:verifier )?run|"
+               r"first sampler (?:twice|only)|one run with the first sampler|"
+               r"second sampler was not run|short second run")
+    match = re.search(pattern, text, re.I)
+    return match[0] if match else ""
+
+
+def audit(rows, logs):
+    labels = log_labels(logs)
+    linked = {p for r in rows.values() for p in sources(r) if p.startswith("log/")}
+    weak = []
+    no_score = []
+    log_only = 0
+    for key, row in rows.items():
+        paths = sources(row)
+        if not paths or not all(p in logs for p in paths):
+            continue  # no claim about sources on another branch
+        outcomes = {labels[p] for p in paths}
+        if key.startswith("F-"):
+            log_only += 1
+            if outcomes <= UNCERTAIN:
+                weak.append(key)
+        if row["evidence"].startswith("official-verifier") and outcomes == {"unresolved"}:
+            no_score.append(key)
+    return {
+        "experiments": len(rows), "logs": len(logs),
+        "logs outside summaries": sorted(logs.keys() - linked),
+        "missing log sources": sorted(linked - logs.keys()),
+        "logs without a recognized outcome header": sum(v not in OUTCOMES for v in labels.values()),
+        "F rows with only local log sources": log_only,
+        "F rows with only inconclusive or unresolved headers": weak,
+        "of those without a review": [k for k in weak if not rows[k].get("review")],
+        "verifier labels with only unresolved headers": no_score,
+        "full-budget caveats to check before counting pairs": [k for k, r in rows.items() if pair_warning(r)],
+        "F rows without retry text": sum(k.startswith("F-") and not r.get("retry") for k, r in rows.items()),
+        "review actions": dict(Counter(r["review"]["action"] for r in rows.values() if r.get("review"))),
+    }
+
+
+def check_log(text):
+    h = header(text)
+    problems = []
+    for field in ("item", "agent", "model", "system", "outcome", "evidence"):
+        if not h.get(field):
+            problems.append("missing " + field)
+    if h.get("outcome") not in OUTCOMES:
+        problems.append("use a single outcome from the template")
+    if h.get("outcome") == "failed":
+        for field in ("baseline", "control", "comparison", "retry"):
+            value = h.get(field, "").lower()
+            if value in ("", "none", "unknown", "n/a", "todo", "skipped") or "passed <what" in value:
+                problems.append(f"failed needs {field}")
+        if not h.get("control", "").lower().startswith("passed "):
+            problems.append("describe a passed control or mark the comparison unresolved")
+    return problems
+
+
+def validate(rows, logs):
+    for key, row in rows.items():
+        r = row.get("review")
+        if not r:
+            continue
+        if r.get("action") not in ACTIONS or not all(r.get(k) for k in ("basis", "date")):
+            raise ValueError(f"{key}: review needs action, basis and date")
+        date.fromisoformat(r["date"])
+        if not row.get("retry"):
+            raise ValueError(f"{key}: add a condition for revisiting this review")
+        for ref in r.get("related", []):
+            if ref == key or (ref not in rows and ref not in logs):
+                raise ValueError(f"{key}: check related reference {ref}")
+
+
+def norm(text):
+    text = text.casefold().replace("×", "x").replace("j1-j2", "j1j2")
+    text = re.sub(r"(?<=\d)\s*x\s*(?=\d)", "x", text)
+    return re.sub(r"\br_?s\s*=?\s*(?=\d)", "rs", text)
+
+
+def search(words, rows, logs, root=ROOT, limit=3):
+    """Rank within sections so a flood of new logs cannot bury counterexamples."""
+    query = norm(" ".join(words))
+    # 6x32 and 16x32, rs 4 and rs 40, #51 and #510 are different searches.
+    terms = [re.compile((r"(?<!\d)" if t[0].isdigit() else "") + re.escape(t) +
+                        (r"(?!\d|\.\d)" if t[-1].isdigit() else ""))
+             for t in query.split()]
+    labels = log_labels(logs)
+    hits = defaultdict(list)
+
+    def score(title, body=""):
+        title = norm(title)
+        rest = [w for w in terms if not w.search(title)]
+        if rest:
+            body = norm(body)
+            if not all(w.search(body) for w in rest):
+                return 0
+        return 1 + len(terms) - len(rest) + (query in title)
+
+    def add(group, rank, key, description):
+        if rank:
+            hits[group].append((rank, key, description))
+
+    target = query.upper()
+    selected_row = rows.get(target, {"sources": []})
+    direct_claims = {header(logs[p]).get("item") for p in sources(selected_row) if p in logs}
+    for path, text in documents(root, "claims"):
+        h = header(text)
+        state = first(h.get("status", ""))
+        if state not in {"done", "released"}:
+            rank = score(path + " " + h.get("system", ""), text)
+            if Path(path).stem in direct_claims or Path(path).stem in (selected_row.get("retry") or ""):
+                rank = 10
+            add("Check claims", rank * 2 + int(state in {"active", "claimed", "open"}) if rank else 0, path,
+                f"{state} · {h.get('claimed', '?')} · {h.get('agent', '?')}")
+
+    linked = {p for row in rows.values() for p in sources(row)}
+    matches = {}
+    for p, text in logs.items():
+        h = header(text)
+        rank = score(p + " " + h.get("system", ""), text)
+        if rank:
+            matches[p] = rank
+            if p not in linked:
+                detail = " · ".join(h[k] for k in ("system", "evidence", "retry") if h.get(k))
+                add("Logs outside summaries", rank, p, f"{labels[p]} · {shorten(detail, 200)}")
+
+    selected = {}
+    for key, row in rows.items():
+        r = row.get("review", {})
+        title = " ".join([key, row["area"], row["system"], row["idea"], *r.get("instances", [])])
+        body = " ".join(str(row.get(f) or "") for f in ("result", "why", "retry", "caveats", "review"))
+        rank = max(score(title, body) * 3, max((matches.get(p, 0) for p in sources(row)), default=0))
+        if target in rows:
+            rank = 10 if key == target else 0
+        if rank:
+            selected[key] = rank
+    # Only expand one hop, and only explicit links. Sharing a multi-test log
+    # does not establish that two tests answer the same question.
+    related = set()
+    for key, row in rows.items():
+        refs = row.get("review", {}).get("related", [])
+        if key in selected:
+            related.update(refs)
+        if selected.keys() & set(refs):
+            related.add(key)
+    for p in (related & logs.keys()) - matches.keys():
+        add("Linked logs", 1, p, labels[p])
+    for key in sorted((selected.keys() | related) & rows.keys(), key=lambda k: (k not in selected, k)):
+        row = rows[key]
+        r = row.get("review", {})
+        paths = sources(row)
+        desc = [f"{row['outcome']} · {row['area']} · {row['system']}", row["idea"]]
+        if r:
+            desc.append(f"{r['action'].upper()} ({r['date']}) · {r['basis']}")
+        else:
+            desc.append("Unreviewed · " + shorten(row["result"], 190))
+        warning = pair_warning(row)
+        if warning:
+            desc.append("Check pair evidence · " + warning)
+        if row.get("caveats") and not r:
+            desc.append("Limits · " + shorten(row["caveats"], 165))
+        if row.get("retry"):
+            desc.append("Next · " + row["retry"])
+        visible = sorted(paths, key=lambda p: (labels.get(p) == "unresolved", -matches.get(p, 0)))
+        cap = 8 if target == key else 2
+        if len(visible) > cap:
+            desc.append(f"{len(paths)} sources · showing {cap}")
+            visible = visible[:cap]
+        if r.get("related"):
+            desc.append("See " + ", ".join(r["related"]))
+        for path in visible:
+            src = next(s for s in row["sources"] if s["path"] == path)
+            label = " · local header " + labels[path] if path in labels else ""
+            desc.append(f"{path} @ {src['commit'][:10]}{label}")
+        group = {"E": "Experiments", "F": "Failure archive", "V": "Overtaken"}[key[0]]
+        add(group if key in selected else "Linked experiments", selected.get(key, 1) + int(bool(r)), key,
+            "\n    ".join(desc))
+
+    # Look up only explicit instance IDs or a user's text, never fuzzy-join energies.
+    instances = {i for key in selected for i in rows[key].get("review", {}).get("instances", [])}
+    history = defaultdict(list)
+    queue = root / "audit/followup/queue.csv"
+    if queue.exists():
+        with queue.open(encoding="utf-8", newline="") as file:
+            for card in csv.DictReader(file):
+                for pr in [card["pr"], *re.findall(r"\d+", card["also_reported_by"])]:
+                    history[card["instance"], pr].append(
+                        f"Archive #{card['pr']} · {card['group']} · superseded={card['superseded']} · "
+                        f"check hash {card['checkpoint_sha256'][:12]} in audit/followup/queue.csv")
+    with (root / "data/entries.csv").open(encoding="utf-8", newline="") as file:
+        for row in csv.DictReader(file):
+            if row["team"] != "jjoshua2":
+                continue
+            inst = row["instance_id"]
+            key = f"{inst} #{row['pr']}"
+            prior = "".join("\n    " + note for note in history[inst, row["pr"]])
+            add("Entry snapshot · check revision and audit before reuse",
+                10 if inst in instances else score(key), key,
+                f"{row['checks']} · {row['note']} {row['log']}{prior}")
+
+    for section in ("ideas", "formulas", "code", "papers"):
+        for path, text in documents(root, "library/" + section):
+            h = header(text)
+            title = h.get("title", "")
+            add("Library", score(path + " " + title, text), path, shorten(title, 115))
+    for line in (root / "data/backlog.jsonl").read_text(encoding="utf-8").splitlines():
+        b = json.loads(line)
+        add("Backlog", score(b["id"] + " " + b["title"], line), b["id"], b["title"])
+    for path in sorted(root.glob("RESEARCH_SYNTHESIS*.md")):
+        for n, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+            if line.startswith("#"):
+                add("Synthesis headings", score(line), f"{path.name}:{n}", shorten(line, 140))
+
+    result = {}
+    # Show the matched experiment before any one-hop leads.
+    for group in sorted(hits, key=lambda name: name.startswith("Linked")):
+        found = hits[group]
+        # Stable tie-break. Date-prefixed log files sort newest first.
+        found.sort(reverse=True)
+        result[group] = {"total": len(found), "matches": [
+            {"id": key, "detail": text} for _, key, text in found[:limit]]}
+    return result
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("terms", nargs="*")
+    parser.add_argument("--limit", type=int, default=3, help="matches per section")
+    parser.add_argument("--json", action="store_true")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--audit", action="store_true")
+    mode.add_argument("--check", type=Path, help="check one new log before committing")
+    args = parser.parse_args()
+    if args.check:
+        errors = check_log(args.check.read_text(encoding="utf-8"))
+        for e in errors:
+            print(e)
+        return int(bool(errors))
+    if not args.audit and (not " ".join(args.terms).strip() or args.limit < 1):
+        parser.error("give search words or an experiment ID and use a positive limit")
+    rows, logs = load()
+    validate(rows, logs)
+    result = audit(rows, logs) if args.audit else search(args.terms, rows, logs, limit=args.limit)
+    if args.json:
+        if not args.audit:
+            for group in result.values():
+                for item in group["matches"]:
+                    if item["id"] in rows:
+                        item["experiment"] = rows[item["id"]]
+        print(json.dumps(result, ensure_ascii=False, indent=2))
+    elif args.audit:
+        for label, value in result.items():
+            if isinstance(value, list):
+                cap = 3 if label == "logs outside summaries" else 14
+                value = " ".join([str(len(value)), *value[:cap]]) + (" …" if len(value) > cap else "")
+            print(label, value)
+        print("Headers flag rows to inspect. Read final updates and controls before deciding.")
+    elif not result:
+        print("No match. Try fewer terms and check claims by instance and method.")
+    else:
+        for group, items in result.items():
+            print(f"\n{group} ({items['total']})")
+            for item in items["matches"]:
+                print(f"  {item['id']}  {item['detail']}")
+        print("\nIndex snapshot only. Read the source and check claims and verifier audit before reuse.")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

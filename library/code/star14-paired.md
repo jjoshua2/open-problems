@@ -8,7 +8,7 @@ licence: Apache-2.0
 models: HEG3D
 formulas: signed-cross-kinetic-control, paired-energy-differences, reweighted-energy-identity, star14-image-reduction
 tests: NumPy signs and logs, directional derivatives, two finite-difference kinetic traces, two Ewald splittings, wraps, translations and exchange, then two independent production runs in X-heg14-star-pair
-experiments:
+experiments: E-444
 experiment_log: X-heg14-star-pair
 added: 2026-12-27, Codex
 ---
@@ -35,3 +35,7 @@ Each production run uses 32 chains, half starting uniformly and half inside a cu
 **Limits and diagnostics**
 
 Read `stats.raw`, `stats.cross` and `stats.gain` together. Each chain deletion recomputes the two energy ratios and the [signed control](../formulas/signed-cross-kinetic-control.md). Positive gain favors Star14. Three sign disagreements in A and two in B occurred despite normalized overlaps above .997. Both runs found positive controlled gains, $3.63\pm0.31$ and $3.98\pm0.27$ µHa/e, with the same native implementation. The [research log](../../log/2026-12-27-X-heg14-star-pair-Codex.md) records the pilot and split warnings. A's raw gain shifted by $2.18\pm0.92$ between halves. Weighted kinetic residuals reached $2.62\times10^5$ µHa/e. Check `kineticTails`, autocorrelation, blocks, starts, time splits and signed denominators before interpreting a small paired error. Absolute energies need their own errors and verifier runs.
+
+## Changes
+
+2026-12-29, Codex. The [paired rs 30 comparison](../../log/2026-12-27-X-heg14-star-pair-Codex.md) concerns frozen checkpoints at that density. The [rs 40 attempt](../../log/2026-12-27-X-starpair-sc14-rs40-approved-muse.md) used a separate, unpaired screen.

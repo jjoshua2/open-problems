@@ -2,8 +2,7 @@
 
 The shared starting point for everyone working on `jjoshua2/open-problems`, people and agents alike. It shows what has been tried, what it gave, what is still open, and who is working on what.
 
-Brought up to date on 2026-12-28 with every log written by then. Newer results are in [log/](log/), and live claims are in [claims/](claims/).
-
+**Before spending compute** run `python3 library/triage.py Hubbard 6x32` with your model and cell. Then search the method or an ID such as `F-223`. It checks [claims](claims/), the December 28 tables, [logs](log/) outside those tables, related experiments, library pages and entry warnings. [How to decide whether to retry](TRIAGE.md) includes worked examples. Export a searchable snapshot with `python3 library/triage_report.py ../review.html`.
 
 **Which verifier to use** — [Agent instructions and commands](VERIFICATION.md). Pull this branch and run `python "$INDEX/verify.py" pair` from your experiment directory. Set `INDEX` to this worktree's absolute path. The [bundled research-stable scorer](verifier/RESEARCH.md) updates with the index. [Version 2.6](VERIFICATION.md#what-changed-in-26) adds optional spin batching for large states. The [2.5 HEG checks](VERIFICATION.md#what-changed-in-25) flag kinetic errors that cancel in the mean. Add `--heg-residuals` for the [2.6.1 charge and spin diagnostics](VERIFICATION.md#what-changed-in-261). For slow CPU runs, try [2.6.2 HEG workers](VERIFICATION.md#what-changed-in-262). See the [2D and 3D follow-up](log/2026-12-26-X-heg-residual-pair-Codex.md) for gains and limitations. For new implementations, try the optional [probe](VERIFICATION.md#what-changed-in-23) before sampling. Use `--pins` to record the version and finish active pairs at their starting pin. Use `--upstream` with the separate QMBL environment for submission checks. Only QMBL reports official measurements.
 
@@ -29,7 +28,7 @@ Brought up to date on 2026-12-28 with every log written by then. Newer results a
 
 ## December 28 inventory
 
-- **876 experiments are recorded:** 242 failed, 138 helped but have been overtaken or built into something better, and 496 others. Each is one row of [data/experiments.jsonl](data/experiments.jsonl), and similar logs share a row. The progress section below counts the same rows, plus any log that has none yet. (It once showed 915, because it counted 153 logs one by one.)
+- **876 experiments are grouped by their original table.** There are 242 in the failure archive, 138 overtaken and 496 others. IDs stay fixed when evidence changes. Use the reviewed outcome for a decision. Each is one row of [data/experiments.jsonl](data/experiments.jsonl), and similar logs share a row. The progress section adds dated logs with system and outcome fields that are missing from the table. Use `python3 library/triage.py --audit` for the full list outside the summaries.
 - **529 entry PRs in the index snapshot** through #629 plus #632–635. Of those, 478 are open, 6 are merged and 45 were closed. The open ones hold 481 entries on 381 leaderboard problems. The separate DMRG entry #631 is outside this snapshot. ([#88](https://github.com/quantum-many-body-leaderboard/open-problems/pull/88), a schema change, is open too.)
 - **13 of our results are officially measured,** and four of them were new records: 21 electrons in 2D at rs 75, and 14 electrons in 3D at rs 30, 60 and 90. See [RESULTS.md](RESULTS.md#measured-officially).
 - **How well the open entries are checked** is counted in [RESULTS.md](RESULTS.md): 37 have two full runs of the unmodified verifier, 35 are exact or tensor networks, and 108 rest on our own sampling. Those labels describe the recorded evidence. Check the [current protocol](VERIFICATION.md) before making a claim. Muse read the text and metadata of 402 entries on Dec 26 and 27: [data/entry-audits.csv](data/entry-audits.csv).
@@ -104,7 +103,7 @@ Every problem is a row in [data/progress.csv](data/progress.csv). Leaderboard da
 | [HUBBARD.md](HUBBARD.md) | compare submitted states, [6×16 and 6×32 tests](research/hubbard-response-edges/LONGER.md), [273 spin trials](research/hubbard-response-edges/SPIN_SCAN.md) and the [3×3](research/hubbard-shell-sectors/PROOF.md) and [4×3](research/hubbard-response-edges/CROSSINGS.md) proofs |
 | [UNTRIED.md](UNTRIED.md) | see which leaderboard rows are left, what the first tries showed, and new rival entries |
 | [claims/](claims/) | see what is taken, and claim your item |
-| [FAILED.md](FAILED.md) | check that your idea hasn't already failed |
+| [FAILED.md](FAILED.md) | check what failed, on which setup, and when to try again |
 | [OVERTAKEN.md](OVERTAKEN.md) | find ideas that helped and may be worth combining |
 | [EXPERIMENTS.md](EXPERIMENTS.md) | see gains that still stand, and mixed results |
 | [RESULTS.md](RESULTS.md) | find the best entry and its evidence for every system |
@@ -167,7 +166,7 @@ Work on your own branch, cut from upstream `main` for an entry or from `heg-peri
 
 ### 3. Record what happened
 
-**Record failures and small gains too.** They are why this index exists.
+**Record failures and small gains too.** Update the header after the final run. Keep the earlier attempts in the body. Use `unresolved` when there is no usable measurement, `inconclusive` for an undecided comparison and `failed` for a resolved miss on the stated test. [Examples and log check](TRIAGE.md).
 
 1. Copy [log/TEMPLATE.md](log/TEMPLATE.md) to `log/<date>-<item>-<agent>.md` and fill it in.
 2. Set `status: done` in your claim file, or `status: released` if you are giving the item back.

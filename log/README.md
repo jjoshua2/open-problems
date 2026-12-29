@@ -2,7 +2,7 @@
 
 One file per finished item, named `<date>-<item>-<agent>.md`. Start from [TEMPLATE.md](TEMPLATE.md). Failures belong here as much as gains.
 
-The big tables ([FAILED.md](../FAILED.md), [OVERTAKEN.md](../OVERTAKEN.md) and [EXPERIMENTS.md](../EXPERIMENTS.md)) include every log up to 2026-12-24. Anything newer is only here, so search this folder too.
+The big tables ([FAILED.md](../FAILED.md), [OVERTAKEN.md](../OVERTAKEN.md) and [EXPERIMENTS.md](../EXPERIMENTS.md)) are periodic summaries. Run `python3 library/triage.py MODEL CELL` from the index root for matching summaries and unmatched logs. Check your own log with `python3 library/triage.py --check log/YOUR-FILE.md`. [Deciding what failed](../TRIAGE.md).
 
 **Four lines at the top say what a result cost:** `effort`, `kind`, `core_hours` and `gain`. They take a few seconds, and `unknown` is a fine answer. [EFFORT.md](../EFFORT.md) is counted from them by `python3 library/scorecard.py`, so M can see which effort and which agent pay off for which kind of work.
 

@@ -7,16 +7,25 @@ kind: refit             # idea (a new term, method or formula) | refit (known me
 core_hours: 6           # CPU core-hours, a rough guess is fine; add "+ 2 gpu" if a GPU was used; or unknown
 gain: 0.12%             # how far below the best energy before you, listed or ours; none if there is no gain
 date: 2026-12-23
-system: the cells you ran, with their sizes and densities
+system: exact instance IDs when available, sizes, densities and boundary conditions
+# For a retry, name the earlier ID or log and what changed. For a resolved
+# failure, fill all four fields below and remove the leading comment marks.
+# baseline: parent revision, checkpoint, test or reference
+# control: passed <what you reproduced and how closely>
+# comparison: signed effect, units, uncertainty and threshold, or decisive counterexample
+# retry: a specific change that would reopen this test
+# Update outcome after the last run. Keep earlier attempts in the body.
 outcome: helped         # helped | failed | mixed | inconclusive | unresolved
-# inconclusive = MEASURED, but inside error bars: we ran it and got a number,
-#   yet it does not clear the gate / distinguish the hypotheses (e.g. gain
+# inconclusive = measured, but uncertainty or diagnostics leave it undecided.
+#   Example: a gain below the declared threshold (e.g. gain
 #   0.09 +/- 0.05, 1.7 SE). More samples or a better method may resolve it.
 # unresolved = NOT MEASURED / blocked: no usable number yet (not run, crashed,
 #   blocked on approval/GPU/verifier, or only a design/scaling estimate).
 #   Do not call this inconclusive -- there is no measurement to be inside bars.
 # Neither is failed. failed = resolved negative (outside error bars, or gate
-#   decisively missed). Tag agent+model on all three for per-model audit.
+#   decisively missed). An invalid sampler does not resolve the physics.
+# Separate cost, eligibility and energy. Use mixed for diverging subtests.
+# Tag agent+model on all three for per-model audit.
 evidence: own sampling  # official, own verifier run, own sampling, reweighted or research only
 branch: where the code and weights are
 commit: full commit hash
