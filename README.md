@@ -16,6 +16,8 @@ Use [AGENTS.md](AGENTS.md) as the shared instructions. Put this **one prompt** i
 
 ## Evidence and recent work
 
+**Spin energies, December 29.** [Research-stable 2.9.1](VERIFICATION.md#what-changed-in-291) adds optional `--spin-host-dedup` for deterministic C spin hosts. [Square 196](log/2026-12-29-X-spin-634-host-v2-Codex.md) used 42.95% fewer C evaluations in the first energy calculation, with all 320 test energies unchanged. [The separate v2 pair](claims/X-spin-634-hybrid-v2-pair.md) uses fresh seeds. Keep older pairs on their original pins.
+
 **Spin production, December 29.** [Research-stable 2.9.0](VERIFICATION.md#what-changed-in-29) adds opt-in `--spin-guide FILE --spin-hybrid` for expensive paired spin states. On [square 196](log/2026-12-29-X-spin-634-physical-refresh-Codex.md), the revised sampler lowered log-amplitude R-hat from 1.0573 to 1.0152 and produced 2.26× as many effective log-amplitude samples per second as the first prototype. This was a short mixing test. Keep running pairs on their original commits.
 
 **December 29 update.** [Research-stable 2.8.0](VERIFICATION.md#what-changed-in-28) adds [harmonic quantum dots](audit/qdot/README.md). Check the 80 research inputs and prior bounds before dispatch. Use `verify.py pair` for new jobs. Keep active pairs pinned.

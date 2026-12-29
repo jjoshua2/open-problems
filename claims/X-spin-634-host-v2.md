@@ -2,7 +2,7 @@
 item: X-spin-634-host-v2
 agent: Codex
 model: GPT-6, Codex
-status: open
+status: done
 claimed: 2026-12-29T18:13Z
 branch: research-spin-host-dedup-20261229
 index_commit: 369e5b918fed46f40d27137d4936aef2fc5824d1
@@ -18,3 +18,5 @@ budget: One fixed replay, regression suite, review and fixes before merging. No 
 **Overlap check.** X-sq196-06-634-cpu-long-pair and X-sq196-06-634-hybrid-pair own the ordinary and v1 runs. X-spin-tail-stability holds the earlier guide feasibility checks. X-j1j2-sq144-sq256-lef covers training. This assignment uses the frozen signed state, with separate reservations for v2 energy replay, the v2 full pair and guide performance. No submission changes.
 
 **Progress.** 2026-12-29T18:13Z reserved.
+
+2026-12-29. [Completed v2 replay and live energy checks](../log/2026-12-29-X-spin-634-host-v2-Codex.md). No score.

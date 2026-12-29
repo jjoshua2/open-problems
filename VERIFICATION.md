@@ -71,6 +71,22 @@ consistency before investing in longer runs. Preserve the reduced-budget label. 
 single local estimate, outside the two-full-run evidence column. A patched scorer, including
 one assembled from several pull requests, belongs under research even if the base is QMBL.
 
+## What changed in 2.9.1
+
+Add `--spin-host-dedup` to a **new** spin pair with `--state c:...`
+only if each amplitude is independent of row position and batch size.
+[Verifier PR 18](https://github.com/jjoshua2/verifier/pull/18) evaluates
+consecutive identical C inputs once per NetKet energy callback and restores
+all occurrences before summation. Proposals, repeats, dense checks and the
+independent second estimator keep their original paths. This option works
+with the hybrid guide and `--spin-compact`. It is off by default.
+
+Check the flag on both cards and `spin_host_work` on the first card.
+[The v2 test](log/2026-12-29-X-spin-634-host-v2-Codex.md) saved 42.95% of the C energy inputs.
+Actual savings depend on padding and batch size. The [separate full
+pair](claims/X-spin-634-hybrid-v2-pair.md) has its own fixed plan. Keep
+each active run on its original revision, including its burn-in code.
+
 ## What changed in 2.9
 
 For a **new research pair** on a costly balanced Heisenberg or J1–J2 determinant
@@ -496,7 +512,7 @@ it automatically for Impurity data, `ed-gate`, `lower-bind` and `lower-check`. U
 The first fetch of each pin requires GitHub access. Clean detached checkouts are cached under
 `~/.cache/qmbl-verifier` or `QMBL_VERIFIER_CACHE`. Keep results elsewhere.
 
-This snapshot pairs [research-stable 2.9.0](https://github.com/jjoshua2/verifier/commit/fff2a6823660c4bae229644a558cdf5fd2e8df6d)
+This snapshot pairs [research-stable 2.9.1](https://github.com/jjoshua2/verifier/commit/0cc96966e85493fce7f28d19c43e365bd15eec0d)
 with [QMBL v1.14.3](https://github.com/quantum-many-body-leaderboard/verifier/commit/83528b6fd8fe40032b6ff8f5d33c30b8a3db42be).
 For maintainers, test changes in [the fork](https://github.com/jjoshua2/verifier/tree/research-stable),
 then from the index worktree run the commands below. Review the diff and commit the entire
