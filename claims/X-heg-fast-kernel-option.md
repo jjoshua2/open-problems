@@ -17,4 +17,4 @@ budget: one pull request, tests in minutes on 4 cores
 
 **Overlap check.** Asked for by the account owner on Dec 29. X-verifier-lattice-resume (save and resume of lattice runs) is another agent's and touches other files. No open pull request on jjoshua2/verifier does this.
 
-**Progress.** 2026-12-29: started.
+**Progress.** 2026-12-29: started. 19:30Z: on by default since the owner asked for it (`--plain` turns it off), joined with #16, #17 and #20, two full 2D pairs passed ([log](../log/2026-12-29-X-heg-fast-kernel-option-CLAUDE.md)). Still open: a full 3D pair.
