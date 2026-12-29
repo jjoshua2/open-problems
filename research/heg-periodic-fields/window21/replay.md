@@ -1,5 +1,13 @@
 # Replaying the square calculation
 
+For each new assignment or handoff, set `INDEX` to your private persistent research-index checkout. Use [the index instructions](https://github.com/jjoshua2/open-problems/blob/research-index/README.md#working-on-something). With Git 2.34 use `git sparse-checkout init --cone` before setting the directories so the root policy files are included. At the research root run
+
+```bash
+nice -n 19 taskset -c 16 bash physics-start.sh
+```
+
+The launcher runs the current `start.sh`, prints AGENTS.md, checks the pins and prints a new `HEG_FROZEN_INDEX` path. Read the briefing and check ownership before spending compute. Give workers the current SWARM.md prompt and their own checkout. Keep the displayed index commit in the claim and log. In each verifier subshell use `export INDEX="$HEG_FROZEN_INDEX"` with that path, retaining the private checkout for claims and logs. Never refresh any checkout serving an active pair. Keep the original snapshot, settings and calls for resumes. If the live pin has changed, distinguish historical replays from fresh work. The scripts below run individual stages inside an assignment. They never pull.
+
 Start in `research/heg-periodic-fields` in a **disposable worktree** on codex/heg-window21. Fetch [the rounds source](https://github.com/jjoshua2/open-problems/tree/feb32fbdaeeee386b8d81034cb35e77aefdba446/qmbl-gas-rounds) if its objects are absent. Initialization is from the [21/5 liquid entry](https://github.com/quantum-many-body-leaderboard/open-problems/pull/447). The code, including Claude's original rounds model, and our newly trained parameters are distributed under the repository's Apache 2.0 license. The frozen instances come from QMBL. No large banks or recursive replay are required.
 
 Stored bank cards require matching scratch files, so put the reference results aside. Keep the two frozen checkpoints for direct replication. Retraining on a different platform may follow a different stochastic trajectory.
