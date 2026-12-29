@@ -13,7 +13,10 @@ The [accelerated draft](https://github.com/jjoshua2/verifier/pull/14) incorporat
 [selected proposals](https://github.com/jjoshua2/verifier/pull/20) on its own branch.
 The [2.9.1 conflict resolution](https://github.com/jjoshua2/verifier/pull/21) also targets
 the draft. These changes remain outside the pin. The [113-electron rounds crystal](audit/heg113/README.md)
-requires its own evaluator. Use double energy checks before trusting float training.
+requires its own evaluator. The [compiler audit](audit/heg113/PRECISION.md) found
+a wrong sampling distribution even in an old double build. Use packaged JAX
+as an independent reference for both sampling and local energies. At `3f0ce291`
+the gas draft automatically selects a supported kernel. `--plain` disables it.
 Do not pass draft flags to the bundled verifier. Report total pair time through the final checks.
 
 **Offline experiments, December 29.** The [signed fcc cache and Ewald checks](audit/incremental/README.md)

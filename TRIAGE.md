@@ -1,5 +1,11 @@
 # Should we run this again?
 
+**Gas rounds.** Check [the compiler audit and retry queue](audit/heg113/PRECISION.md)
+before reusing a failure. The highest priorities are the BCC order-dependent
+moves in E-436 and the FCC lift-law comparison in E-437. Search the text of
+successful experiments for abandoned variants. The similarly named capped
+and pair-motion F entries have different implementations.
+
 Search the cell, then the method. Look for the closest success as well as the closest failure. Start from the research-index worktree after pulling.
 
 ```sh

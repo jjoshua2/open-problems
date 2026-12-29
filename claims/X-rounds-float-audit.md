@@ -2,7 +2,7 @@
 item: X-rounds-float-audit
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-29T19:07Z
 branch: gas64
 index_commit: 869879e7e9a7a41328384bb24c2410ca4616d060
@@ -16,3 +16,5 @@ budget: Up to 64 independent probes per checkpoint on seven frozen states, no ne
 ---
 
 Screen the dependency, preserve historical evidence grades and distinguish rescore from retrain.
+
+[Audit](../log/2026-12-29-X-rounds-float-audit-Codex.md) and [replay](../audit/heg113/PRECISION.md). No score change.

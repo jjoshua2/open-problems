@@ -1,0 +1,73 @@
+{
+  "version": "0.8.3",
+  "rows": [
+    {
+      "instance": "HEG3D/fcc_136_P_85_51_30",
+      "positions": "0546e753a92396704c2c163c3bbdcafd6c9e565adc9cc5040180c15e3f80209c",
+      "double": {
+        "log": {
+          "mean": 391.9971399174045,
+          "sd": 16.522174340687034,
+          "max_abs": 424.4575634246005,
+          "over_one": 16
+        },
+        "relative_max": 54.06902342918232,
+        "sign_errors": 0
+      },
+      "old": {
+        "log": {
+          "mean": 391.9971399174045,
+          "sd": 16.522174340687034,
+          "max_abs": 424.4575634246005,
+          "over_one": 16
+        },
+        "relative_max": 54.06902342918232,
+        "sign_errors": 0
+      },
+      "strict": {
+        "log": {
+          "mean": -4.9965365178650245e-11,
+          "sd": 2.3234577901945291e-10,
+          "max_abs": 9.038672033057082e-10,
+          "over_one": 0
+        },
+        "relative_max": 1.032447016768856e-09,
+        "sign_errors": 0
+      }
+    },
+    {
+      "instance": "HEG3D/fcc_181_P_181_0_50",
+      "positions": "9799aec48221f69bc2b56fda1269dfabb70f22351e70d9a33ca3608f66b93f07",
+      "double": {
+        "log": {
+          "mean": 2222.8347105994217,
+          "sd": 53.95526516747739,
+          "max_abs": 2314.8380458251117,
+          "over_one": 16
+        },
+        "relative_max": 203.38534785789852,
+        "sign_errors": 0
+      },
+      "old": {
+        "log": {
+          "mean": 2222.8347105994217,
+          "sd": 53.95526516747739,
+          "max_abs": 2314.8380458251117,
+          "over_one": 16
+        },
+        "relative_max": 203.38534785789852,
+        "sign_errors": 0
+      },
+      "strict": {
+        "log": {
+          "mean": -2.0179413695586845e-12,
+          "sd": 2.1836377961093303e-11,
+          "max_abs": 5.275069270282984e-11,
+          "over_one": 0
+        },
+        "relative_max": 1.0231815394945443e-10,
+        "sign_errors": 0
+      }
+    }
+  ]
+}
