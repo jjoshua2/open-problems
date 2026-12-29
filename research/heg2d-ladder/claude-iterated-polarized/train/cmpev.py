@@ -3,7 +3,7 @@
 and 4 random configurations with a cluster of 9 electrons squeezed to 0.6 of its size (kernel only)."""
 import sys, os, glob, json, numpy as np
 H = '/home/claude/pm/'; cell, b1, b2, out = sys.argv[1:5]
-sys.path[:0] = [H + 'bx/qmbl-heg2d-pair-motion/train', H + 'bx/qmbl-heg2d-pair-motion'] if cell.startswith('113') else [os.environ['PMCODE'] + '/train', os.environ['PMCODE']]
+sys.path[:0] = [H + 'bx/qmbl-heg2d-pair-motion/train', H + 'bx/qmbl-heg2d-pair-motion'] if 'p' in cell else [os.environ['PMCODE'] + '/train', os.environ['PMCODE']]
 from model import make_cfg
 from engine import Engine
 inst = json.load(open(f'{H}inst{cell}.json')); p = {k: np.asarray(v) for k, v in np.load(f'{H}r/{cell}/params.npz').items()}
