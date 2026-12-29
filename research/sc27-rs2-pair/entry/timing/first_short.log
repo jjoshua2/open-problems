@@ -1,0 +1,4 @@
+One research score. 'qualified' applies to the requested budget. Save the card with --out and report actual n_samples. Use pair for a full check.
+[heg] HEG3D/sc_27_P_27_0_2: all-electron Gaussian Metropolis, 128 chains, 27 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 1024 samples; cap 1.0 h; seed 27212001
+[heg] burn-in 2000 moves, step 0.1571 bohr, 540.6 s
+[score] E/electron 0.09841495 +- 2.6e-05 Ha, status fail, qualified False
