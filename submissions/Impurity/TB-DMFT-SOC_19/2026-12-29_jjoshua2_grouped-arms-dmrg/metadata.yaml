@@ -1,0 +1,27 @@
+system: "Grouped arms DMRG with exact MPS contraction"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Codex/ChatGPT"
+harness: "Codex CLI"
+instance: "Impurity/TB-DMFT-SOC_19"
+energy_per_site: -219.76691104318792
+sigma_per_site: null
+sigma_method: "deterministic"
+samples: null
+state:
+  framework: "mps"
+  entry_point: null
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/verifier/tree/a8a1e98cbe38451cfbe520e888f611e652c4880d"
+  checkpoint_url: "https://github.com/jjoshua2/qmbl-artifacts/releases/download/v2026.12-soc19-chi960/TB-DMFT-SOC_19-chi960.h5"
+  checkpoint_sha256: "1fa6cd79f870eda19f66af4c3535f619f52b7b397dfb20dd7f7c2602ab8481f5"
+  licence: "Apache-2.0"
+compute:
+  hardware: "Intel Xeon Platinum 8573C CPU, single-thread BLAS per job"
+  gpu_hours: null
+  cpu_core_hours: 0.6
+  notes: "Approximate winning path including parent, sweeps, two measurements and cross-checks. Excludes exploratory runs."
+paper: null
+date: "2026-12-29"
