@@ -121,6 +121,19 @@
   },
   {
    "group": "others",
+   "branch": "submit-heg2d-113-P-113-0-30-iterated-backflow-20261229",
+   "meta": "submissions/HEG2D/square_113_P_113_0_30/2026-12-29_jjoshua2_iterated-backflow/metadata.yaml",
+   "title": "HEG2D/square_113_P_113_0_30: iterated backflow",
+   "body": "**Instance:** HEG2D/square_113_P_113_0_30\n**System:** Iterated backflow\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -31929.68 ± 0.09 microhartree per electron. The best listed variational value is -31821.5 ± 3.0 (Tanatar and Ceperley 1989), so this is 108 lower. The best open entry of this cell, #155 by another team, states -31851.96 ± 0.53. We have no other open entry for it.\n\nOne determinant of plane waves, all spins alike, at coordinates moved in three stages of backflow, times pair and three-electron terms and the six longest density waves.\n\nThe energy combines two accelerated runs on our own machine, one with each of the verifier's two samplers (all electrons move, one electron moves), 65,536 samples each. They use the samplers, gates and statistics of the verifier (v1.14.3) with our own compiled energy code, which was compared with the packaged state. The unmodified `score` was not run, and QMBL has not measured this state. Both runs qualify, with warnings about slow mixing, and run 2 also about its tails.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n",
+   "instance": "HEG2D/square_113_P_113_0_30",
+   "system": "Iterated backflow",
+   "energy": "-0.03192968",
+   "sha256": "a8bb31f38aac49a0068607ac6ff80b806f8c3a6a123b4e74a1cf755eaa4575f8",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/e5755e7ccb2be557e22cc8a32b2051c6a26052d4/research/heg2d-ladder/claude-iterated-polarized/square_113_P_113_0_30/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/e5755e7ccb2be557e22cc8a32b2051c6a26052d4/research/heg2d-ladder/claude-iterated-polarized/square_113_P_113_0_30"
+  },
+  {
+   "group": "others",
    "branch": "submit-hubbard-6x32-three-positions-20261229",
    "meta": "submissions/Hubbard/rectangular-6x32_192_P_84_8/2026-12-29_jjoshua2_propagator-two-body-response-three-positions/metadata.yaml",
    "title": "Hubbard/rectangular-6x32_192_P_84_8: propagator backflow with two-body response, three stripe positions",
