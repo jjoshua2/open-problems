@@ -1,0 +1,12 @@
+{
+  "actual": "Hubbard/chain_14_P_4_7.74263683",
+  "source": "9e28c4ebfcc36cd36adf0bf6561d73b2823588b1",
+  "ledger": "5925e6a06160bf430f4d6612c17111ff7aa28131",
+  "priorPhysical": "0dd468eaf46c3baedca2a368e6f6076d1a3500e8 audited analytic 4 isolated dimers 2(U−sqrt(U²+16)); no dedicated exact same-H q",
+  "donor": "545f52eb4fbd50aa27bf1a0e2201d1000dd9a9b0",
+  "donorAuthor": "ad4cd055052884b3ddad478b6a6bda9c0af8eba3",
+  "nominal": "ED−10.226603905235324 no sigma; DMRG−10.226603848 no sigma",
+  "baseline": "Before any residual score, evaluate fixed literal U10 donor A10=10A0−r and generalized U7.74263683 A=pA0−q r (p=774263683,q=100000000) on exact Hs=qH=pD−q hopping CAR. r=P_D1 H_hop A0 same old charge masks. Freeze stronger exact normalized Rayleigh by exact rational cross comparison, both controls and actual dimer prior. If dimer stronger stop rather than weak comparator. No retuning.",
+  "method": "Fixed selected A,B=HsA,C=HsB, D_i=60/(1+d_i)*(B_i+pA_i) (literal U10 denominator generalized, overall scale irrelevant). Primary structured [A,B,D] vs raw [A,B,C]. Same shared two Hs actions, one additional action each, full sparse periodic spin-major CAR, cap1,002,001 physical states and20M source links per action, exact integer Gram/H, adjacent 1e−12 finite eigenminimum bracket Hs/q. No support truncation or parameter scan.",
+  "gates": "Primary ≥10% remaining nominal ED gap from frozen same-H strongest baseline endpoint; strict gain measured from conservative old ray lower. Matched structured advantage ≥.001 over raw, stretch deficit≤.02 (not statistical). Report raw/shared rank2 and all nonwins, no cross-H energy, actual phase/spin or record."
+}

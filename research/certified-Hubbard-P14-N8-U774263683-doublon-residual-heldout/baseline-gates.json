@@ -1,0 +1,13 @@
+{
+  "prelock": "b20cb7618f5ba0ecb1ef4f1de808b4fa8002649e",
+  "baseline": "e221b6047de8291f3fcdf180df28ed99d81d9c3e",
+  "selected": "literal U10 donor A10 unchanged",
+  "sameHU": "-9.754670152718",
+  "sameHL": "-9.754670152719",
+  "generalizedU": "-9.659244862230",
+  "analyticDimerU": "-1.944405061224",
+  "nominal": "-10.226603905235324",
+  "targetGainTick": "47193375252",
+  "matchedTick": "1000000000",
+  "stretchTick": "-10206603905236"
+}

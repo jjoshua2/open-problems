@@ -1,0 +1,11 @@
+{
+  "path": "research/certified-Hubbard-P14-N8-U774263683-doublon-residual-heldout/independent/",
+  "author": "461ce1a1484228904513a1377b00479530d90e08",
+  "files": {
+    "README.md": "ba1ab7156914e7489d5d18007d5cb2f0bd4c39e6",
+    "alternate.js": "1a5c55f26d286ce005ced06ac207abfb9e596ab5",
+    "peer-rows.json": "dbf21f84febb4cd4f0f7f04b2f31d2b085d898a4",
+    "source.json": "1359a2213530a0ecca6795cf6f45d4fd8e469956"
+  },
+  "status": "FULL PASS exact both primary; structured matched reversal and both stretch NONWIN"
+}

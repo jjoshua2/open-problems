@@ -1664,3 +1664,8 @@ Transfer O4 exact local-zero/full-nonsingularity distinction using fixed one-sit
 ## Strong-coupling Hubbard benefits from exact doublon preconditioning (December 29 UTC)
 
 Actual P14 N8 U10: with same frozen q and shared Hq, fixed integer doublon-energy denominator D_i=600(HA_i+10A_i)/(10+10d_i) beats ordinary H²A at matched rank3 and equal H-action count by ≥.012677069990. Closes 40.91% of old nominal deficit, raw closes 37.75%; both .02 stretch NONWIN. HD has 2.05M vs raw H³A 4.16M exact source links, not measured time. This is a held-out positive structured-residual result, distinguish earlier one-hole tJ raw-vs-Jacobi matched nonwin. Independent signed full CAR and exact determinant replay. [Independent FULL PASS](research/certified-Hubbard-P14-N8-U10-doublon-preconditioned-residual/independent/README.md).
+
+
+## Strong-coupling preconditioner reversal on held-out near-U8 Hamiltonian (December 29 UTC)
+
+Actual P14 N8 U7.74263683: compare both U10 literal donor and generalized rescue under this same Hamiltonian before residual scoring; unchanged donor stronger by .09542529. Fixed translated preconditioner D=60(HsA+pA)/(1+d) passes primary material but ordinary matched raw quadratic is better by ≥.086628266046. Raw closes41.43% nominal deficit vs pre23.07%; both stretch NONWIN. In contrast preconditioner won U10 by .012677069990. Preserve negative transfer evidence, no causal claim about coupling alone because same-H starting subspace/seed quality can differ; choose direction using prospectively bounded same-H comparison rather than assuming transfer. [Independent FULL PASS](research/certified-Hubbard-P14-N8-U774263683-doublon-residual-heldout/independent/README.md).

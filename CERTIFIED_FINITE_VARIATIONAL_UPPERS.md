@@ -2474,3 +2474,12 @@ Actual `Hubbard/chain_14_P_4_10` periodic N↑=N↓=4; prior frozen 44,814-word 
 | Instance | Physical total upper | Method |
 |---|---:|---|
 | P14 Hubbard N8 U10 | −9.708164016516 | Full exact rank3 doublon-energy preconditioner |
+
+
+## Held-out P14 N8 Hubbard near-U8 residual reversal (December 29 UTC)
+
+Actual `Hubbard/chain_14_P_4_7.74263683` with literal U=7.74263683, Hs=10⁸H. Frozen same-H baseline comparison before residual scoring selected unchanged U10 donor A10, U−9.754670152718 versus generalized U-dependent rescue −9.659244862230 (baseline NONWIN), prior four-dimer−1.944405061224. Printed ED−10.226603905235324, imported DMRG−10.226603848 (no σ). Preconditioned rank3 U−9.863565180192, strict gain≥.108895027473 (23.0742% nominal closure), primary PASS. Raw matched rank3 U−9.950193446239, strict gain≥.195523293520 (41.4302% closure), raw advantage≥.086628266046: structured matched **NONWIN**, reversal of U10 result. Both .02 nominal stretch NONWIN; strongest raw deficit .276410458996324. Shared rank2 U−9.857091609298. Full signed CAR, exact scale/denominator, all six action/link rows and Gram/Sylvester independently reproduced byte-identically. Equal H-action count, raw H³A 4.16M vs pre HD 2.05M links, no wall measurement. No cross-Hamiltonian energy comparison, causal coupling-only conclusion, spin/phase, physical lower or record. [Independent FULL PASS](research/certified-Hubbard-P14-N8-U774263683-doublon-residual-heldout/independent/README.md).
+
+| Instance | Physical total upper | Method |
+|---|---:|---|
+| P14 Hubbard N8 U7.74263683 | −9.950193446239 | Exact raw rank3 full H residual |
