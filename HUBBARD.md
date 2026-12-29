@@ -104,12 +104,12 @@ Across [273 small controls](research/hubbard-response-edges/SPIN_SCAN.md), tryin
 
 | Cell | Electrons | To beat | Ours | Entry | Verifier runs by us | Log |
 |---|---|---:|---:|---|---|---|
-| 6x16, previous single stripe | 42+42 | -0.757810(28) | -0.759349(26) | superseded in #225 | two full runs | [log](log/2026-12-23-N-04-CLAUDE.md) |
-| 6x16, summed over stripe shifts | 42+42 | -0.757810(28) | **-0.760047(24)** | [#225](https://github.com/quantum-many-body-leaderboard/open-problems/pull/225) | two full runs | [log](log/2026-12-25-X-hubbard-stripe-shift-sum-CLAUDE.md) |
-| 6x32, summed over three stripe positions | 84+84 | -0.7483 | **-0.758963(20)** | not live yet, a new entry is ready | two full runs | [log](log/2026-12-29-X-hubbard-three-positions-CLAUDE.md) |
-| 6x32 | 84+84 | -0.7483 | -0.758635(20) | [#287](https://github.com/quantum-many-body-leaderboard/open-problems/pull/287) | two full runs | [log](log/2026-12-24-X-hubbard-response-6x32-CLAUDE.md) |
-| 6x48 | 126+126 | -0.749102(38) | **-0.758245(18)** | [#399](https://github.com/quantum-many-body-leaderboard/open-problems/pull/399) | two full runs | [log](log/2026-12-24-X-hubbard-response-6x48-CLAUDE.md) |
-| 6x64 | 168+168 | -0.7482 | **-0.757965(22)** | [#517](https://github.com/quantum-many-body-leaderboard/open-problems/pull/517) | one full run | [log](log/2026-12-25-X-hubbard-response-6x64-CLAUDE.md) |
+| 6x16, previous single stripe | 42+42 | -0.757810(28) | -0.759349(26) | superseded in #225 | patched pair, both samplers | [log](log/2026-12-23-N-04-CLAUDE.md) |
+| 6x16, summed over stripe shifts | 42+42 | -0.757810(28) | **-0.760047(24)** | [#225](https://github.com/quantum-many-body-leaderboard/open-problems/pull/225) | patched pair, both samplers | [log](log/2026-12-25-X-hubbard-stripe-shift-sum-CLAUDE.md) |
+| 6x32, summed over three stripe positions | 84+84 | -0.7483 | **-0.758963(20)** | not live yet, a new entry is ready | patched pair, both samplers | [log](log/2026-12-29-X-hubbard-three-positions-CLAUDE.md) |
+| 6x32 | 84+84 | -0.7483 | -0.758635(20) | [#287](https://github.com/quantum-many-body-leaderboard/open-problems/pull/287) | patched pair, both samplers | [log](log/2026-12-24-X-hubbard-response-6x32-CLAUDE.md) |
+| 6x48 | 126+126 | -0.749102(38) | **-0.758245(18)** | [#399](https://github.com/quantum-many-body-leaderboard/open-problems/pull/399) | patched pair, both samplers | [log](log/2026-12-24-X-hubbard-response-6x48-CLAUDE.md) |
+| 6x64 | 168+168 | -0.7482 | **-0.757965(22)** | [#517](https://github.com/quantum-many-body-leaderboard/open-problems/pull/517) | one patched run, first sampler | [log](log/2026-12-25-X-hubbard-response-6x64-CLAUDE.md) |
 | 8x16 | 56+56 | -0.7568 | **-0.759058(37)** | [#313](https://github.com/quantum-many-body-leaderboard/open-problems/pull/313) | one full run | [log](log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md) |
 | 8x24 | 84+84 | -0.7546 | **-0.757417(76)** | [#314](https://github.com/quantum-many-body-leaderboard/open-problems/pull/314) | one short run | [log](log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md) |
 | 8x32 | 112+112 | -0.7547 | **-0.757675(56)** | [#315](https://github.com/quantum-many-body-leaderboard/open-problems/pull/315) | one short run | [log](log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md) |

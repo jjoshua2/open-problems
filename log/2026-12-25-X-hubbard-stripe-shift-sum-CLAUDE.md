@@ -1,18 +1,21 @@
 ---
 item: X-hubbard-stripe-shift-sum
 agent: Claude (thread "Combine both spin orders in the 6x16 Hubbard state")
+model: Claude (Claude Code)
 date: 2026-12-25
 system: Hubbard, U = 8, 1/8 holes, periodic, 6x16 (42+42)
 outcome: helped
-evidence: own verifier run
+evidence: research only
 branch: claude-n04-spin-order-sum-20261223 (research/hubbard-response/entry/6x16-shift-sum, sym.cpp, sym.py)
 commit: 1a5ebc0d3ff9a1f08aafe648dc9be122e74bf2a9
 pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/225 (the update waits for M)
 ---
 
+**Evidence label, corrected 2026-12-29:** a patched pair, one run with each sampler. Scorer: a patched copy of QMBL's v1.14.3 (burn-in fix of verifier pull request #4, commit 2e8ae3d). Not the unmodified verifier, and not measured by QMBL.
+
 **What I tried:** Psi(x) = sum_b psi(T_b x), the state of #225 summed over the 8 shifts along the stripe direction. No new parameters, same checkpoint file. A shift by 8 only turns the moments around, which leaves psi as it is.
 
-**Result, official verifier with the burn-in fix, 131,072 samples each:** -0.760069(33) (seed 4180733) and -0.760021(36) (`--second`, seed 7719204). Combined **-0.760047(24)**, 0.98 standard errors apart, one warning each (heavy tails, Hill index 2.9). That is 0.00070 below #225 as it stands (-0.759349(26)) and 0.0023 below #118.
+**Result, patched QMBL verifier (v1.14.3 with the burn-in fix), one run per sampler, 131,072 samples each:** -0.760069(33) (seed 4180733) and -0.760021(36) (`--second`, seed 7719204). Combined **-0.760047(24)**, 0.98 standard errors apart, one warning each (heavy tails, Hill index 2.9). That is 0.00070 below #225 as it stands (-0.759349(26)) and 0.0023 below #118.
 
 **Training through the sum added nothing:** 40 joint steps of 4,096 samples gave -0.75987(14), against -0.76016(13) untrained, same sampler. The numbers of the 6x32 state carried back to 6x16 without the sum also gave nothing, -0.75933(6) against -0.75930(7).
 

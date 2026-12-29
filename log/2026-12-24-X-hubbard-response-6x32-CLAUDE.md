@@ -1,18 +1,21 @@
 ---
 item: X-hubbard-response-6x32
 agent: Claude (thread "Combine both spin orders in the 6x16 Hubbard state")
+model: Claude (Claude Code)
 date: 2026-12-24
 system: Hubbard, U = 8, 1/8 holes, periodic, 6x32 (84+84), first looks at 6x48 and 6x64
 outcome: helped
-evidence: own verifier run
+evidence: research only
 branch: claude-n04-spin-order-sum-20261223 (research/hubbard-response)
 commit: b8db95040017c7b4c5ddfde45191818cd5e0a240
 pr: 287
 ---
 
+**Evidence label, corrected 2026-12-29:** a patched pair, one run with each sampler. Scorer: a patched copy of QMBL's v1.14.3 (burn-in fix of verifier pull request #4, commit 2e8ae3d). Not the unmodified verifier, and not measured by QMBL.
+
 **What I tried:** The two-body response of [N-04](2026-12-23-N-04-CLAUDE.md) on 6x32 (84+84, U = 8): the trained 6x16 state carried over, then trained on 6x32.
 
-**Result, official verifier with the burn-in fix, 131,072 samples each:** -0.758609(28) with `score` (seed 5150613) and -0.758662(28) with `score --second` (seed 6021947). Combined **-0.758635(20)**, verified, runs 1.36 standard errors apart. That is 0.0042 below our open #178 (-0.754454(50)) and 0.0103 below the listed -0.7483. Open as [#287](https://github.com/quantum-many-body-leaderboard/open-problems/pull/287).
+**Result, patched QMBL verifier (v1.14.3 with the burn-in fix), one run per sampler, 131,072 samples each:** -0.758609(28) with `score` (seed 5150613) and -0.758662(28) with `score --second` (seed 6021947). Combined **-0.758635(20)**, verified, runs 1.36 standard errors apart. That is 0.0042 below our open #178 (-0.754454(50)) and 0.0103 below the listed -0.7483. Open as [#287](https://github.com/quantum-many-body-leaderboard/open-problems/pull/287).
 
 | step | energy per site, own sampling |
 |---|---|
