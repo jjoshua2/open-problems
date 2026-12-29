@@ -375,7 +375,7 @@ def section(rows, tried, cells, date):
          picture("gains", "How far our energies lie below the listed value, by family, on a logarithmic percent scale"), "",
          "A large gain can mean an old or weak listed value as much as a good state of ours. "
          "Not drawn: first states with no value to beat, energies less than 2 standard errors below the listed value, "
-         "and the impurity models, where the gain is below a billionth of a percent.", "",
+         "and impurity models, which require full-precision total energies for these comparisons.", "",
          picture("ideas", "Recorded experiments on the electron gas by number of electrons, split by outcome"), "",
          f"{len(tried)} experiments are recorded, and {named} name an electron-gas cell size. "
          f"{sum(cells[top].values())} of those are on the {top[1]}-electron {top[0]} cell. "

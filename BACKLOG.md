@@ -104,13 +104,13 @@ Source: [winding/README.md](https://github.com/jjoshua2/open-problems/blob/98e61
 
 ### Q-07: Run DMRG on the next Impurity cells
 
-**2026-12-29.** [All three existing files passed research replay](research/impurity-soc-oracle/README.md). Try the two channel-aware orders on SOC 19 before increasing bath size. Compare at fixed CPU time and check both block parities. The reordered verifier operator now fits width 26 through 930 orbitals. Large interacting runs are still open.
+**2026-12-29.** [All three queued files passed research replay](research/impurity-soc-oracle/README.md). [Warm-started SOC 19](research/impurity-variance-step/README.md) crossed the published target at χ768 and χ960. The best research total is −219.76691104318792. No SOC 19 entry has been submitted. The reordered verifier operator fits width 26 through 930 orbitals. Large interacting runs are still open.
 
 **Verification-first option (2026-12-24):** [Impurity verifier validation pilot](IMPURITY_VERIFICATION.md) documents existing Devin PR #3 and a precise complex-state sampling-gate counterexample. Prefer independently checking this route on existing SOC/non-SOC checkpoints before larger DMRG; respect live claims and the upstream queue.
 
 TB-DMFT 9 and 19 and the spin-orbit 9-site cell have entries. The spin-orbit 19-site cell and the 119 and 309-site cells have none from this account. The margins so far are tiny (4.3e-10 and 1.5e-9), because the listed values are nearly exact.
 
-**Next step:** Size 19 needed bond dimension 1600, not the 600 to 800 first forecast. Entries also wait on an upstream verifier change (verifier PR #3).
+**Next step.** Check the upstream status of [verifier PR #3](https://github.com/quantum-many-body-leaderboard/verifier/pull/3) before submission work. For 119, start with a bounded grouped-operator pilot in both parity sectors, compare channel orders at fixed CPU time and measure the exported energy. The earlier estimate of χ1600 is unnecessary for crossing the SOC 19 target in the arms order.
 
 Source: [tracker/physics.md](https://github.com/jjoshua2/open-problems/blob/5b2a354f4382d173992f5efe526b8d0e4f38af89/research/qmbl-tracker/physics.md) at `5b2a354`; [tracker/STATUS.md](https://github.com/jjoshua2/open-problems/blob/5b2a354f4382d173992f5efe526b8d0e4f38af89/research/qmbl-tracker/STATUS.md) at `5b2a354`
 

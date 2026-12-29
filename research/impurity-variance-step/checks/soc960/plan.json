@@ -1,0 +1,37 @@
+{
+  "seeds": [
+    7843,
+    7844
+  ],
+  "instance_id": "Impurity/TB-DMFT-SOC_19",
+  "inputs": [
+    "--mps",
+    "../work/high/step1-chi960.h5",
+    "--variance",
+    "no"
+  ],
+  "provenance": {
+    "instance_sha256": "1e312f102957233df03b5dedafaafa6aebc8fd0054298ae8aa1568c2494fb1f6",
+    "verifier_sha256": "32ea0d68771d7bf4fc20a55cd2e5f28fedf9c8b85e1b6055578c05c439aec315",
+    "verifier_commit": "4ec3ca28b0dee8b2ebb2116ff8f13e00b0ca1bba",
+    "dependencies": {
+      "python": "3.12.16",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "netket": "3.23.0",
+      "jax": "0.8.3",
+      "jaxlib": "0.8.3",
+      "flax": "0.12.6",
+      "h5py": "3.16.0"
+    },
+    "hamiltonian_sha256": "f9e763d98176173224eef95879f7e9ac1f78b413505a175c1f67da7387b68500",
+    "impurity_mps": "endpoint-v1",
+    "variance": "no",
+    "checkpoint_sha256": "1fa6cd79f870eda19f66af4c3535f619f52b7b397dfb20dd7f7c2602ab8481f5"
+  },
+  "instance_file": "instances/Impurity/TB-DMFT-SOC_19.json",
+  "reference_file": null,
+  "reference_sha256": null,
+  "mode": "research",
+  "max_hours": 4
+}

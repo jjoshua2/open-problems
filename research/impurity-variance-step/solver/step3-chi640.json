@@ -1,0 +1,14 @@
+{
+  "parent": "af28a97d8906885f5a20a275e1f3c6352019ea4a413af1a4ed5105d168f75afc",
+  "step": 3,
+  "cap": 640,
+  "actual": 640,
+  "max_lanczos": 7,
+  "start": -219.76690555083042,
+  "energy": -219.7669109132416,
+  "gap": 7.161409598666069e-08,
+  "solver_cpu": 113.83309516,
+  "max_truncation": 6.320951091365823e-09,
+  "best": true,
+  "sha256": "13c23979515bb7638b455326fd954f8f28da7233d848b17d54ef92edd96f2d29"
+}

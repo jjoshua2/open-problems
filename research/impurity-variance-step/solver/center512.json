@@ -1,0 +1,11 @@
+{
+  "state_hash": "8466147cb6c96aa416e5ee3d927133c2fea94b98b95b88beba6bb13372aee767",
+  "instance_id": "Impurity/TB-DMFT-SOC_19",
+  "chi_max": 512,
+  "energy_total": -219.76691067600535,
+  "variance_total": 2.218314641948012e-06,
+  "gap": 3.088503319759184e-07,
+  "seconds": 91.732008345,
+  "diagnostic": true,
+  "peak_gb": 1.128267376
+}

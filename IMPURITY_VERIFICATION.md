@@ -6,7 +6,9 @@ Dec 24, 2026. Before investing days in bigger impurity DMRG, finish the independ
 
 [Research replay, controls and code](research/impurity-soc-oracle/README.md) cover #82, #84 and #119. Two independent seeds per file passed the existing gates on a separate research branch. The counterexample below still fails. Keep the upstream criterion open for review. The production verifier, entry PRs and earlier pins are unchanged.
 
-**Research-stable candidate.** [Fork PR #5](https://github.com/jjoshua2/verifier/pull/5) uses the existing stable test of the imaginary mean. The Hermitian counterexample passes this test. The earlier pointwise rule remains a separate upstream question. See [the pinned research runner](https://github.com/jjoshua2/verifier/blob/4ec3ca28b0dee8b2ebb2116ff8f13e00b0ca1bba/RESEARCH.md#impurity-mps-research-preview) and see [replays, optimizer comparisons and variance checks](research/impurity-optimizer/README.md). On the same three files, all six fresh research measurements passed. No upstream outcome is implied.
+**Merged on research-stable.** [Fork PR #5](https://github.com/jjoshua2/verifier/pull/5) uses the existing stable test of the imaginary mean. The Hermitian counterexample passes this test. The earlier pointwise rule remains a separate upstream question. See [the pinned research runner](https://github.com/jjoshua2/verifier/blob/4ec3ca28b0dee8b2ebb2116ff8f13e00b0ca1bba/RESEARCH.md#impurity-mps-research-preview) and see [replays, optimizer comparisons and variance checks](research/impurity-optimizer/README.md). On the same three files, all six fresh research measurements passed. No upstream outcome is implied.
+
+[SOC 19](research/impurity-variance-step/README.md) now has two unsubmitted states below the published target on the pinned research runner. Use the deterministic total and the full-precision target. The optional centered variance remains a separate experiment.
 
 ## A concrete verifier regression to reproduce
 

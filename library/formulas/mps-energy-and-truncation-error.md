@@ -34,3 +34,9 @@ A straight-line extrapolation in $w$ is therefore only a guide. Take it as extra
 **Verifier limits:** sector deviation 1e-8, stated energy 1e-8 relative, 512 perfect samples within 4 standard errors, 48 GB and 2000 Tflop unless raised.
 
 **In the code:** [contraction](https://github.com/quantum-many-body-leaderboard/verifier/blob/514417e5565deaa93fc34f7a2aaab73da1eeb9c8/qrec_verify/mps.py#L363-L432), [Hamiltonian](https://github.com/quantum-many-body-leaderboard/verifier/blob/514417e5565deaa93fc34f7a2aaab73da1eeb9c8/qrec_verify/mps.py#L271-L324).
+
+## Using the exact variance during optimization
+
+For normalized $\psi$, set $r=(H-E)\psi$ and $V=\|r\|^2$. If $V>0$, the off-diagonal energy element between $\psi$ and $r/\sqrt V$ is $\sqrt V$. Measure the remaining diagonal and minimize the projected energy. For a fitted direction, use its actual overlap and coupling. Measure how much residual it captures using [the normalized projection](../../research/impurity-variance-step/README.md#what-exact-variance-buys). Every eigenstate has zero variance, so a variance decrease alone can move energy upward.
+
+[Small exact tests](../../research/impurity-variance-step/README.md#what-transfers-to-other-systems) favor retaining the previous direction and its Hamiltonian image. Compression can erase the gain. Recompute energy after truncation and keep the parent if the trial loses. Compare with a direct sweep at the same final cap.

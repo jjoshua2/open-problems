@@ -2,7 +2,7 @@
 item: X-impurity-variance-step
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-29T14:22Z
 branch: research/impurity-variance-step
 index_commit: dad5d98fefe4681a87f6a358ae9978570c8730ec
@@ -16,3 +16,5 @@ budget: CPU only, start at chi256, escalate to 512-1024 if resources permit, sto
 ---
 
 Separate from the completed graph comparison and the open large Hubbard and t-J production jobs. No entry edits. The initial scope includes comparing a residual-informed step to the same unmodified parent and testing whether reducing variance alone suffices.
+
+**2026-12-29.** [Run log](../log/2026-12-29-X-impurity-variance-step-Codex.md) and [all checks and comparisons](../research/impurity-variance-step/README.md). Both χ768 and χ960 crossed the target and passed the research pair. Same-cap DMRG beat both explicit residual corrections. The small controls show a benefit from retaining one direction, with exceptions after compression. Released scope. Q-07 remains open on larger baths.
