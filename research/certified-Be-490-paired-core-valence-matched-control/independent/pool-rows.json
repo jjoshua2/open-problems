@@ -1,0 +1,74 @@
+{
+  "cmp": true,
+  "tagMatch": true,
+  "poolMatch": true,
+  "accepted": [
+    255,
+    255
+  ],
+  "rejected": [
+    {
+      "i": 342,
+      "z": "100000",
+      "reason": [
+        "duplicate1"
+      ]
+    }
+  ],
+  "selections": [
+    {
+      "k": "paired",
+      "matches": true,
+      "sel": [
+        560,
+        682,
+        558,
+        642,
+        523,
+        695,
+        638,
+        678,
+        674,
+        671,
+        538,
+        698,
+        654,
+        620,
+        590,
+        633
+      ],
+      "qRound": true,
+      "N": 729,
+      "evals": 357939,
+      "expected": 357939,
+      "qLen": 490
+    },
+    {
+      "k": "single",
+      "matches": true,
+      "sel": [
+        727,
+        701,
+        552,
+        696,
+        638,
+        626,
+        651,
+        726,
+        616,
+        672,
+        642,
+        682,
+        667,
+        522,
+        546,
+        728
+      ],
+      "qRound": true,
+      "N": 729,
+      "evals": 357939,
+      "expected": 357939,
+      "qLen": 490
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "actual": "Atom/Be_q0_s0_none",
+  "source": "4bdab68a8d3378cd5ef9a2879a1d1b88a42c529b",
+  "priorInput": "41f1264dd46ec84e6853479b7166262fa8d40863",
+  "priorLabel": "conv474",
+  "priorU": "-14.664267495756",
+  "nominal": "-14.66736±.00007",
+  "primary": "gain≥.000309250425 (10% central deficit)",
+  "stretch": "U≤−14.66729",
+  "matched": "paired structured advantage≥.00005",
+  "design": "unchanged rank474 prior, top64 normalized |q|√Gii parents; assign tight/loose representative within up and down from larger/smaller diagonal (tie lower index). For each fixed z=.025,.1,.4,1.6, paired opposite-spin core-valence rank-two increment z(v_upcore−v_downval)(...)^T+z(v_downcore−v_upval)(...)^T vs single trace-matched increment 2z(v_upcore−v_downval)(...)^T. Both positive rank increments, round 1e−6, validate exact SPD at selected. Paired candidate accepted only if distinct canonical/SPD/norm>1e−24 in both arms; no replacement or retune. Both same candidate count, residual score convention, cap+16 (rank490), full prior unchanged and same ordinary Ritz update each rank; record actual wedge work. Full exact inherited4e ECG math and outward final q. No actual spin/occupation/cusp claim."
+}

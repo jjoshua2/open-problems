@@ -1,0 +1,17 @@
+{
+  "author": "4365202b9e8e08a20c5c4dc0f15a326dcb5cd799",
+  "files": {
+    "INDEPENDENT_AUDIT.md": "2762ba356dc7158391d5a7a8eff778c313cf163f",
+    "alternate.js": "2adad046dc51f2b61b8ae60b624aa812ccda2a6f",
+    "pool.js": "9fbbef4d71ff35c2ae5c2d78248b8890730fa111",
+    "peer-rows.json": "164a809af105e5c596ab68754177a3130e5d3343",
+    "pool-rows.json": "433edb853e7ad4f3f333addd8486a1cbb6a5229b",
+    "source-receipt.json": "ad291736ad95c1746ff228129eccac00c5cf2efa"
+  },
+  "inputs": "8f64445aa450a74ea3ad66a678e64a4373b0c827",
+  "priorInput": "41f1264dd46ec84e6853479b7166262fa8d40863",
+  "authorRows": "53d312da71b5da64b0c2d04c8e2aa3d30bd04c72",
+  "proposalReceipt": "7a3f3aff41bc217835283573aa15d3d94cb37aad",
+  "priorPeer": "7326da633490a2e3ae4d03e7257a3f31bb80e157",
+  "source": "4bdab68a8d3378cd5ef9a2879a1d1b88a42c529b"
+}

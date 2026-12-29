@@ -1,0 +1,13 @@
+{
+  "status": "author exact scoped nonwin, independent review pending",
+  "pre": "2939af55108b60fbbd2753bc45ebfd801764b386",
+  "source": "4bdab68a8d3378cd5ef9a2879a1d1b88a42c529b",
+  "priorInput": "41f1264dd46ec84e6853479b7166262fa8d40863",
+  "priorLedger": "72bb741cdc4dd9b2ca632a46562644053c528456",
+  "README": "a40b1fb68736c707d92119db9c24c88d2b949bdb",
+  "verify": "bba550d16190a2f9db0f9a6589b6b99326da0a20",
+  "rows": "53d312da71b5da64b0c2d04c8e2aa3d30bd04c72",
+  "inputs": "8f64445aa450a74ea3ad66a678e64a4373b0c827",
+  "proposal": "b126fe166c9a949a0aca700610007271966f3caa",
+  "receipt": "7a3f3aff41bc217835283573aa15d3d94cb37aad"
+}

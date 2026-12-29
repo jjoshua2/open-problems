@@ -1,0 +1,13 @@
+{
+  "sha": "4bdab68a8d3378cd5ef9a2879a1d1b88a42c529b",
+  "match": true,
+  "params": {
+    "element": "Be",
+    "Z": 4,
+    "charge": 0,
+    "N_up": 2,
+    "N_dn": 2,
+    "basis": "none"
+  },
+  "ledger": "72bb741cdc4dd9b2ca632a46562644053c528456"
+}

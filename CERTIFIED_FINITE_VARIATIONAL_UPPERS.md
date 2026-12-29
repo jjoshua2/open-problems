@@ -2339,3 +2339,12 @@ Actual HEG2D/square_18_P_9_9_0.1, neutral balanced Γ periodic full 2D continuum
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | HEG2D/square_18_P_9_9_0.1 | 722416629132848/18000000000000 Ha/e | 722.416629132848 Ha total | Exact fixed heldout 43251-det high-shell two spin-split MP2 directions |
+
+
+## Actual all-electron Be rank490 paired core–valence precision family vs trace-matched single direction (December 29 UTC)
+
+Actual Atom/Be_q0_s0_none Z4 all-electron fixed 2+2, strongest qualified conventional ECG rank474 U−14.664267495756 retained exactly; 64 norm-weighted parents × four fixed z increments, equal trace, canonical SPD and wedge acceptance jointly, 255 accepted paired and single each, same +16 rank and 357939 logged wedge evaluations, no retuning. Independent full antisymmetric Coulomb replay all 512060 primitive visits and exact original rank474, proposal pools/selected IDs/rounded q confirmed. Paired U−14.664312635994 (gain [.000045140238,.000045140239] Ha), **matched single U−14.664327656998** (gain [.000060161242,.000060161243]), paired higher [.000015021003,.000015021004]. Both 10% nominal deficit primary (.000309250425), 1σ selected VMC stretch, and paired advantage NONWIN. Best valid ordinary control closes ~1.945% remaining selected nominal gap, still .003032343002 Ha above −14.66736±.00007 and .002962343002 above upper 1σ edge; stronger nominal references remain. Small improved variational upper, not material gain or record, no further optimization, exact ground spin or global lower. [Independent FULL PASS scoped nonwin](research/certified-Be-490-paired-core-valence-matched-control/independent/INDEPENDENT_AUDIT.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Atom/Be_q0_s0_none | −14.664327656998 Ha | −14.664327656998 | Exact fixed trace-matched single core–valence ECG rank490 |
