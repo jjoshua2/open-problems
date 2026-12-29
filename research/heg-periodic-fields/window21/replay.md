@@ -1,0 +1,45 @@
+# Replaying the square calculation
+
+Start in `research/heg-periodic-fields` in a **disposable worktree** on codex/heg-window21. Fetch [the rounds source](https://github.com/jjoshua2/open-problems/tree/feb32fbdaeeee386b8d81034cb35e77aefdba446/qmbl-gas-rounds) if its objects are absent. Initialization is from the [21/5 liquid entry](https://github.com/quantum-many-body-leaderboard/open-problems/pull/447). The code, including Claude's original rounds model, and our newly trained parameters are distributed under the repository's Apache 2.0 license. The frozen instances come from QMBL. No large banks or recursive replay are required.
+
+Stored bank cards require matching scratch files, so put the reference results aside. Keep the two frozen checkpoints for direct replication. Retraining on a different platform may follow a different stochastic trajectory.
+
+```bash
+export HEG_CORES=16,18,20,26  # adapt to four allocated physical cores
+mkdir -p work/window21/archive
+mv window21/data work/window21/archive/
+mkdir window21/data
+cp work/window21/archive/data/{instance*.json,carry.npz,rounds.npz} window21/data/
+nice -n 19 taskset -c "$HEG_CORES" bash window21/bootstrap.sh prepare
+cmp work/window21/source.sha256 work/window21/archive/data/source.sha256
+# Optional training, about five minutes. Omit the .npz copies above if refitting.
+# nice -n 19 taskset -c "$HEG_CORES" bash window21/bootstrap.sh train
+(
+    source flex24/env.sh
+    export PYTHONPATH=range12:$PYTHONPATH
+    if test -f work/window21/P/train.npz; then run_heg window21/base21.py freeze; fi
+    mkdir -p work/range12
+    heg_cpu g++ -O3 -march=native -fopenmp -std=c++17 -fPIC -shared range12/two.cpp -o work/range12/two.so
+    run_heg window21/base21.py pilot
+    run_heg window21/control.py
+    run_heg window21/base21.py fit
+    run_heg window21/base21.py carry
+    run_heg window21/fit21.py
+    run_heg window21/base21.py test
+    run_heg window21/angscore.py
+)
+```
+
+The first interactive `python -c` angular check kept an empty path entry and imported a different `bridge.py`, failing to find its unrelated `gas.so`. File-based commands load `motion/bridge.py`. Do not add the research root ahead of the listed modules. The square control passed with the script directory first.
+
+## Independent checks
+
+Use a fresh shell outside the native virtual memory limit. Set `INDEX` to an absolute checkout of research-index at cd470449463f3850dd8a440c70eca9af83d353f5. Set `VPY` to an absolute CPU-only Python 3.13 in a venv with its `verifier/requirements.txt`. The wrapper requires Linux, pins the job with nice 19 and polls total session RSS every 75 ms. Its 8.3 GB trip point leaves headroom but cannot enforce a kernel memory limit. Run jobs sequentially. The point check reads the original JAX source directly. The other commands use the unmodified bundled research scorer with process isolation. A probe is never an energy measurement.
+
+```bash
+bash window21/verify.sh rounds point 1
+bash window21/verify.sh rounds probe 9122901
+bash window21/verify.sh rounds screen 9122902
+```
+
+The first point check used a shared JAX venv, with devices hidden and the CPU backend asserted. An installed CUDA plugin reported a failed discovery attempt. Subsequent JAX jobs use a separate CPU venv excluding that plugin. `window21/data/roundsref.npz` contains independent signs, log amplitudes and gradients at 19 points. Positions and derivatives use bohr conventions. Kinetic energies are in µHa per electron. The square structure checks in `physical.py` use reciprocal vectors of this box. The generic `motion` counters only check movement.
