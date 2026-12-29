@@ -2402,3 +2402,12 @@ Actual tV/chain_32_P_16_1 P32 N16 t1 V1, strongest prior qualified Slater U−15
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | tV/chain_32_P_16_1 | −15.925550030522 t | −15.925550030522 | Exact native V1 seed plus frozen V2 seam coefficient full quadratic tensor Krylov rank3 |
+
+
+## Actual Hubbard P14 N8 U1 pure-singlet full quadratic Fourier Krylov (December 29 UTC)
+
+Actual Hubbard/chain_14_P_4_1 P14 fixed4+4 t=U=1 unshifted. Prior strongest pure S1 lowered Slater U−12.630281579225, prior paired S0 U−12.558853007797. Exact seed both species k={0,1,2,13}, x=2cosπ/7 cubic quotient, K=14H and full Fourier momentum conserving CAR. A,KA,K²A vs same-rank A,KA,K_int²A; exact 4225 masks,523004 directed full form links, all polynomial moments and Gram/shifted PSD independently reproduced. All four trial vectors annihilated by full spin raising, exact S0 and momentum index4 throughout span, no actual ground label. **Full finite minimum (−12.702918462905,−12.702918462904] t; physical U−12.702918462904.** Registered prior endpoint gain≥.072636883679 (not actual prior ray or sector difference), 54.8032% nominal ED deficit closure, primary .013254120664 PASS. True paired seed gain≥.144065455106. Control finite minimum(−12.689281796111,−12.689281796110], matched advantage≥.013636666793 PASS. Nominal ED−12.762822785869506 still .059904322965506 lower, 1e−6 stretch NONWIN; DMRG stronger. Inherited S≥2 floor−12.344814282763 now ≥.358104180141 above ground via new upper, not new sector proof. No physical lower, S0/S1 ground ordering, global gap, phase/TDL/record. [Independent FULL PASS](research/certified-Hubbard-P14-N8-U1-pure-singlet-quadratic-Krylov/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| Hubbard/chain_14_P_4_1 | −12.702918462904 t | −12.702918462904 | Exact pure S0 full Fourier quadratic Krylov rank3 upper |

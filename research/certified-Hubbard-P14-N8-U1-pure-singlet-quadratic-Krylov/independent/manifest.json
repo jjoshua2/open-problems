@@ -1,0 +1,11 @@
+{
+  "author": "6e6a5ebdc71527d4f2acfd24ed96146436e7c471",
+  "status": "independent FULL PASS material/matched, nominal stretch NONWIN",
+  "path": "research/certified-Hubbard-P14-N8-U1-pure-singlet-quadratic-Krylov/independent/",
+  "files": {
+    "README.md": "f8b1083f33183a8b13f9009726cbcb75e36e7c1f",
+    "alternate.js": "1e43225e743ed582d15aca8d98ff2596a3643f99",
+    "peer-rows.json": "73cf0ff3e257be52fd22797c576e38bbda167e31",
+    "source-receipt.json": "48d32fc408d51068f4e669f0de33cd8635510321"
+  }
+}

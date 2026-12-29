@@ -1,0 +1,57 @@
+{
+  "ledger": "549a9db8844fab7e217d33eeba7b8b60d8ae5887",
+  "rows": [
+    "| Hubbard/chain_14_P_4_1 | −12.630281579225 t | −12.630281579225 | Exact Fourier Slater spin-triplet M0-lowered variational upper |"
+  ],
+  "source": [
+    {
+      "sha": "3cc1883659bb243696be32071abe9dfee894ca17",
+      "params": {
+        "Nf": 4,
+        "U": 1
+      },
+      "rows": [
+        {
+          "method": "ED",
+          "energy": -12.762822785869506,
+          "sigma": null
+        },
+        {
+          "method": "DMRG",
+          "energy": -12.76281,
+          "sigma": null
+        },
+        {
+          "method": "DMRG",
+          "energy": -12.762823,
+          "sigma": 0.000002
+        }
+      ]
+    },
+    {
+      "sha": "3cc1883659bb243696be32071abe9dfee894ca17",
+      "params": {
+        "Nf": 4,
+        "U": 1
+      },
+      "rows": [
+        {
+          "method": "ED",
+          "energy": -12.762822785869506,
+          "sigma": null
+        },
+        {
+          "method": "DMRG",
+          "energy": -12.76281,
+          "sigma": null
+        },
+        {
+          "method": "DMRG",
+          "energy": -12.762823,
+          "sigma": 0.000002
+        }
+      ]
+    }
+  ],
+  "priorPeer": "6752b996c2404f034b366a1ea53468b64c4bc123"
+}

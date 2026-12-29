@@ -1,0 +1,11 @@
+{
+  "path": "research/certified-Hubbard-P14-N8-U1-pure-singlet-quadratic-Krylov/",
+  "files": {
+    "prelock.json": "eeada2a4519db9c02555150f46b18d53549a6c24",
+    "README.md": "78ce4165afc344ef0c126641ac5664c678c496cc",
+    "verify.js": "d441e4f1099396ac89beb68945c2343bb84d0474",
+    "rows.json": "eb7321a5fdef1ff7ce3b8206fb411bf39a994728",
+    "source-receipt.json": "ebcf4b8f414833408be04664106933761b54b005"
+  },
+  "status": "author material/matched PASS, nominal stretch NONWIN"
+}

@@ -1,0 +1,12 @@
+{
+  "actual": "Hubbard/chain_14_P_4_1 periodic14 fixed4+4 U1 t1",
+  "source": "3cc1883659bb243696be32071abe9dfee894ca17",
+  "ledger": "549a9db8844fab7e217d33eeba7b8b60d8ae5887",
+  "priorU": "-12.630281579225 pure S1",
+  "singletSeed": "paired up/down {0,±1,+2}, pure S0 prior U−12.558853007797",
+  "nominalED": "-12.762822785869506 no sigma",
+  "primary": ".013254120664 certified U endpoint gain relative strongest prior S1 U",
+  "matched": ".001 exact finite span comparison",
+  "stretch": "nominal deficit ≤1e-6",
+  "method": "fixed rank3 A=paired singlet, B=14H A, D=(14H)^2 A vs A,B,C=(14V)^2 A interaction-only second direction; same rank/base, full H score, no matched runtime claim. Actual Fourier circular momentum exact CAR, 14V all coefficients ±1, diagonal 16, kinetic 14 times polynomial cubic root. Complete symbolic path action, no cutoff or spin mixing. Census B141, D5155, 17844 B links,637208 D form links; cap6000 states/1M directed links. Root30-digit interval, exact integer polynomial contractions, integer frozen proposal, outward ray and finite min bracket if exact PSD; no ground spin from lower S0 upper. No sweep."
+}
