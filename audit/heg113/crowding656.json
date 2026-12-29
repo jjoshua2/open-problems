@@ -1,0 +1,201 @@
+{
+  "diagnostic": "crowded starts",
+  "seed": 7511328,
+  "moves": 1000,
+  "ordinary": {
+    "median_log_psi": -2051.9680597638962,
+    "robust_sd": 5.348696188717832,
+    "low": -2094.757629273639,
+    "high": -2009.1784902541535,
+    "neighbors": 2.0,
+    "crowded_above": 6.0
+  },
+  "sizes": [
+    4,
+    6,
+    9,
+    13,
+    17,
+    23,
+    32,
+    45,
+    64,
+    91,
+    113
+  ],
+  "squeeze": [
+    0.6,
+    0.4,
+    0.25,
+    0.12
+  ],
+  "chains": 128,
+  "dissolved": 52,
+  "crowded_low": 76,
+  "borderline": 0,
+  "hidden": 0,
+  "crowded_low_highest_log_psi": -2094.9002796795726,
+  "crowded_low_starts": [
+    {
+      "electrons": 9,
+      "squeeze": 0.12,
+      "chains": 3
+    },
+    {
+      "electrons": 13,
+      "squeeze": 0.12,
+      "chains": 3
+    },
+    {
+      "electrons": 17,
+      "squeeze": 0.12,
+      "chains": 3
+    },
+    {
+      "electrons": 17,
+      "squeeze": 0.25,
+      "chains": 3
+    },
+    {
+      "electrons": 23,
+      "squeeze": 0.12,
+      "chains": 3
+    },
+    {
+      "electrons": 23,
+      "squeeze": 0.25,
+      "chains": 3
+    },
+    {
+      "electrons": 23,
+      "squeeze": 0.4,
+      "chains": 3
+    },
+    {
+      "electrons": 32,
+      "squeeze": 0.12,
+      "chains": 3
+    },
+    {
+      "electrons": 32,
+      "squeeze": 0.25,
+      "chains": 3
+    },
+    {
+      "electrons": 32,
+      "squeeze": 0.4,
+      "chains": 3
+    },
+    {
+      "electrons": 32,
+      "squeeze": 0.6,
+      "chains": 2
+    },
+    {
+      "electrons": 45,
+      "squeeze": 0.12,
+      "chains": 2
+    },
+    {
+      "electrons": 45,
+      "squeeze": 0.25,
+      "chains": 3
+    },
+    {
+      "electrons": 45,
+      "squeeze": 0.4,
+      "chains": 3
+    },
+    {
+      "electrons": 45,
+      "squeeze": 0.6,
+      "chains": 3
+    },
+    {
+      "electrons": 64,
+      "squeeze": 0.12,
+      "chains": 2
+    },
+    {
+      "electrons": 64,
+      "squeeze": 0.25,
+      "chains": 3
+    },
+    {
+      "electrons": 64,
+      "squeeze": 0.4,
+      "chains": 3
+    },
+    {
+      "electrons": 64,
+      "squeeze": 0.6,
+      "chains": 3
+    },
+    {
+      "electrons": 91,
+      "squeeze": 0.12,
+      "chains": 2
+    },
+    {
+      "electrons": 91,
+      "squeeze": 0.25,
+      "chains": 3
+    },
+    {
+      "electrons": 91,
+      "squeeze": 0.4,
+      "chains": 3
+    },
+    {
+      "electrons": 91,
+      "squeeze": 0.6,
+      "chains": 3
+    },
+    {
+      "electrons": 113,
+      "squeeze": 0.12,
+      "chains": 2
+    },
+    {
+      "electrons": 113,
+      "squeeze": 0.25,
+      "chains": 3
+    },
+    {
+      "electrons": 113,
+      "squeeze": 0.4,
+      "chains": 3
+    },
+    {
+      "electrons": 113,
+      "squeeze": 0.6,
+      "chains": 3
+    }
+  ],
+  "verdict": "clear",
+  "kernel_max_diff": 7.293056114576757e-08,
+  "wall_s": 825.2774869469977,
+  "detail": "52 of 128 squeezed clusters dissolved, the others stay at a log|psi| too low to matter (at most -2094.9, ordinary -2052.0)",
+  "audit": {
+    "logs_sha": "5f32678ce63fffa94526ddc111c7962e489ec5e31851b88ff7f36e63a938e68f",
+    "hosts_sha": "a93ecd34651640670e6ac119ae9fad7a7c86294a4a9cd833a67a665a5d96a19b",
+    "ordered": 68,
+    "calls": 1002,
+    "checks": [
+      {
+        "rows": 16,
+        "max_abs_log_error": 7.594280759803951e-11,
+        "mean_signed_log_error": -3.169020601490047e-12,
+        "sign_mismatches": 0
+      },
+      {
+        "rows": 16,
+        "max_abs_log_error": 7.293056114576757e-08,
+        "mean_signed_log_error": 5.042210204919684e-09,
+        "sign_mismatches": 0
+      }
+    ],
+    "max_abs_recorded_gap": 7.73070496506989e-12
+  },
+  "total_seconds": 840.4890774280029
+}
