@@ -1,0 +1,11 @@
+{
+  "author": "3705adfabfc3f396be3e04e3f553abf610fda5ff",
+  "verdict": "independent full PASS",
+  "path": "research/certified-QDot2D-w1-angular-Schmidt-rank-entropy/",
+  "files": {
+    "independent/README.md": "359e7d0d9a208d816f7a675e7fe499db2374ac67",
+    "independent/alternate.js": "d11ad3becf0f9f6253067e4efa0684f215d033eb",
+    "independent/rows.json": "78173ab60e128158a1bd86d94828c38c2c63d335",
+    "independent/source.json": "f7521f56375d51967da15018fb8fd1330c72118b"
+  }
+}

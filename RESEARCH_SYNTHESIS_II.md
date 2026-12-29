@@ -1688,3 +1688,8 @@ Actual QDot N6 ω1: literal ω100 H0_c−Eold can become nonpositive, so prelock
 ## TFI P36 h3 full orbit residual resource guard (December 29 UTC)
 
 Actual frozen 9578 orbit q, first full HA quotient scatter independently reproduces 689,616 candidates (within700k), exact weighted divisibility and 128,645 canonical union (cap100k), projected second 9,262,440 checks (cap7.2M). Stopped before second scan and any Rayleigh score. **Energy UNSCORED**, not a physics/method nonwin or latent score; no physical cutoff, q changed only to canonical representative with same coefficients/orbit sizes. Alternate lookup replay verified resource counts and 1944 non-minimal labels. [Independent structural PASS](research/TFI-P36-h3-full-orbit-residual-resource-unscored/independent/README.md). Use explicit structural resource check before enlarging orbit spans; don't widen preregistered cap post hoc.
+
+
+## Angular Fourier coefficients imply infinite species-spatial Schmidt rank (December 29 UTC)
+
+Actual analytic two-electron dot ω1 ground E3: all angular blocks p_±m strictly positive, implies infinite mathematical Schmidt rank via orthogonality (not neural/basis complexity). Leading fixed m1/m2 probability bounds and grouped Shannon entropy give full species-spatial entropy ≥.231201583682924 bits, vs prior lower .077170126762903 and same trap free product0. Prelock >.15 PASS, independent exact normalizations and transcendental ticks; do not add the two lower bounds or claim entropy equality. [Independent FULL PASS](research/certified-QDot2D-w1-angular-Schmidt-rank-entropy/independent/README.md).

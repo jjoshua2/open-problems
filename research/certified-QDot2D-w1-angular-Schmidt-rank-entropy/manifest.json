@@ -1,0 +1,12 @@
+{
+  "actual": "QDot2D/harmonic_2_O_1_1_w1",
+  "path": "research/certified-QDot2D-w1-angular-Schmidt-rank-entropy/",
+  "status": "candidate PASS pending independent",
+  "files": {
+    "prelock.json": "022c4f9dbfd1c6cd8c6f940a7b3addb3b0af5d83",
+    "README.md": "535a5ab5f13d41e408ff6ca2ee1024f4608e34d9",
+    "verify.js": "f69027f66f7b1fc802aaae867fb47c83c24be6c6",
+    "rows.json": "083e530f83d7562b57c5f61eb2450d2ca398d6cc",
+    "source.json": "0b634d6ddf441c6fce98541c97b724be96dc486a"
+  }
+}

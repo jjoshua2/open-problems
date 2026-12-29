@@ -1,0 +1,8 @@
+{
+  "actual": "QDot2D/harmonic_2_O_1_1_w1",
+  "official": "6ad033ddf2847e528e806f8d5d89f62dff9de09f",
+  "priorEntropy": "02e64450d9a6a3cf62481fb9f2f196d9ad3a78ca / 3acfefb548a25ce9e7518f10f0853146c2e1e334 active lower .077170126762903 bits",
+  "priorGround": "13e0e4bd5494daa8fccfbf68eadc9d8166209ef0 / 3f1f30c3c7ef6c5341aa6c059b91369f21678aa2",
+  "method": "Exact omega1 analytic fixed 1+1 unique ground e^{-(a²+b²)/2}(1+distance), ground by radial positivity. Angular Fourier decomposition, all m>=1 strict coefficient sign from sqrt binomial expansion (including convergence), p±m>0 hence infinite species spatial Schmidt rank. Quantitative fixed leading n=m term for m=1,2 only. Use uniform beta radial partition and exact norm, lower bound p±1,p±2; group three masses (pair1,pair2,rest), Shannon concavity min over vertices with equal ± weights. No tuning or adding older entropy. Free product same trap/no repulsion has p0=1 and entropy0.",
+  "gate": "Strict total entanglement lower >.15 bits and > prior .077170126762903 bits; strict all ±m positive. No total entropy equality, practical ansatz complexity, TDL or phase."
+}
