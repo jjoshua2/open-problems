@@ -1,0 +1,457 @@
+{
+  "hubbard": {
+    "instance": "Hubbard/square_9_P_1_4",
+    "seeds": [
+      1213,
+      2213
+    ],
+    "provenance": {
+      "instance_sha256": "37b8e67848ceb1af74a82d2a00cf943af7cd7d883377fb5ee94e2ed482084a8b",
+      "verifier_sha256": "4e7922096e7985a3745122387a69bdff4bdb3521de34c963e8220812ccfb0539",
+      "verifier_commit": "6aec13c4da60f074cecde2efadb983ae6b50ca39",
+      "dependencies": {
+        "python": "3.12.16",
+        "numpy": "2.5.3",
+        "scipy": "1.18.1",
+        "netket": "3.23.0",
+        "jax": "0.8.3",
+        "jaxlib": "0.8.3",
+        "flax": "0.12.6",
+        "h5py": "3.16.0"
+      },
+      "framework": "jax",
+      "entry_point": "build",
+      "state_file_sha256": "bf7547edbc90cb9f99da5984e52ed0a9ad7c198582df7e6c4c8f78445070440f",
+      "checkpoint_sha256": "9d1f2de8c08e13bd10a830c2523c969fee98a1dec59e8cf03ad75cfd7227bd58",
+      "kernel_sha256": null,
+      "refresh": false,
+      "spin_burn": null,
+      "spin_chains": null
+    },
+    "summary": {
+      "mode": "research",
+      "passed": true,
+      "problems": [],
+      "energy_per_site": -0.851353293347719,
+      "sigma_per_site": 0.0001216003021837929,
+      "agreement_sigmas": 2.0629803633760138,
+      "warnings": [
+        [],
+        []
+      ],
+      "unreliable_sigma_seeds": [],
+      "burn_cap_seeds": [],
+      "skipped_kernel_check_seeds": [],
+      "nonfinite_fields_by_sampler": [
+        {
+          "/values/alpha": "inf",
+          "/values/alpha_sqrt_n": "inf",
+          "/values/alpha_0p1pct": "inf"
+        },
+        {
+          "/values/alpha": "inf",
+          "/values/alpha_sqrt_n": "inf",
+          "/values/alpha_0p1pct": "inf"
+        }
+      ]
+    },
+    "cards": [
+      {
+        "seed": 1213,
+        "n_samples": 131072,
+        "n_burn": 256,
+        "sampler": "hop 0.75 + site exchange 0.25, 64 chains",
+        "wall_s": 13.91868959500016,
+        "energy_total": -7.660002925712133,
+        "energy_per_site": -0.851111436190237,
+        "sigma_per_site": 0.0001689114977859286,
+        "variance_total": 0.3033336183437257,
+        "status": "pass",
+        "qualified": true,
+        "gates": [
+          {
+            "name": "chains",
+            "status": "pass",
+            "detail": "M = 64"
+          },
+          {
+            "name": "rhat",
+            "status": "pass",
+            "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0000"
+          },
+          {
+            "name": "ess",
+            "status": "pass",
+            "detail": "ESS bulk 130589, tail 130303, IAT 1.00"
+          },
+          {
+            "name": "sigma_agreement",
+            "status": "pass",
+            "detail": "sigma max/min over (IAT, blocking, chain means) = 1.11"
+          },
+          {
+            "name": "thermalisation",
+            "status": "pass",
+            "detail": "Geweke z +1.35, halves z -0.59, MSER cut 4.2% (z +1.71)"
+          },
+          {
+            "name": "tails",
+            "status": "pass",
+            "detail": "Hill tail index inf (sqrt-n inf, 0.1% inf)"
+          },
+          {
+            "name": "acceptance",
+            "status": "pass",
+            "detail": "mean 0.9846, chain min 0.9790, last/first 1.00, frozen chains 0"
+          },
+          {
+            "name": "modes",
+            "status": "pass",
+            "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+          }
+        ]
+      },
+      {
+        "seed": 2213,
+        "n_samples": 131072,
+        "n_burn": 256,
+        "sampler": "second sampler: hop (graph distance <= 2) 0.50 + site exchange 0.50, 128 chains",
+        "wall_s": 11.491257562999635,
+        "energy_total": -7.66452140378663,
+        "energy_per_site": -0.8516134893096255,
+        "sigma_per_site": 0.00017519835209787549,
+        "variance_total": 0.29621698767644017,
+        "status": "pass",
+        "qualified": true,
+        "gates": [
+          {
+            "name": "zero_mean",
+            "status": "pass",
+            "detail": "Hermitian sampler control +6.29e-05 per site, z +0.33"
+          },
+          {
+            "name": "chains",
+            "status": "pass",
+            "detail": "M = 128"
+          },
+          {
+            "name": "rhat",
+            "status": "pass",
+            "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0001"
+          },
+          {
+            "name": "ess",
+            "status": "pass",
+            "detail": "ESS bulk 130745, tail 130391, IAT 1.00"
+          },
+          {
+            "name": "sigma_agreement",
+            "status": "pass",
+            "detail": "sigma max/min over (IAT, blocking, chain means) = 1.05"
+          },
+          {
+            "name": "thermalisation",
+            "status": "pass",
+            "detail": "Geweke z +0.75, halves z +1.17, MSER cut 0.0% (z +0.00)"
+          },
+          {
+            "name": "tails",
+            "status": "pass",
+            "detail": "Hill tail index inf (sqrt-n inf, 0.1% inf)"
+          },
+          {
+            "name": "acceptance",
+            "status": "pass",
+            "detail": "mean 0.9842, chain min 0.9746, last/first 1.00, frozen chains 0"
+          },
+          {
+            "name": "modes",
+            "status": "pass",
+            "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+          }
+        ]
+      }
+    ]
+  },
+  "soc9-before": {
+    "instance": "Impurity/TB-DMFT-SOC_9",
+    "seeds": [
+      731,
+      1463
+    ],
+    "provenance": {
+      "instance_sha256": "fc586c331a94844a8286d5798e57bbef60458991a39ab8d93cf4d41d1c0145f2",
+      "verifier_sha256": "4e7922096e7985a3745122387a69bdff4bdb3521de34c963e8220812ccfb0539",
+      "verifier_commit": "8b25c4adb0d834855197236cb6197d6fb8a52202",
+      "dependencies": {
+        "python": "3.12.16",
+        "numpy": "2.5.3",
+        "scipy": "1.18.1",
+        "netket": "3.23.0",
+        "jax": "0.8.3",
+        "jaxlib": "0.8.3",
+        "flax": "0.12.6",
+        "h5py": "3.16.0"
+      },
+      "hamiltonian_sha256": "85f5a253c73eb43d02bdf985a0c349acea758344f9fc931fb99650efa94d5278",
+      "impurity_mps": "endpoint-v1",
+      "variance": "auto",
+      "checkpoint_sha256": "ebf75b824abe3ad656106f352e806f5449c9c551f36390a22fc8fd9c41919256"
+    },
+    "summary": {
+      "mode": "research",
+      "passed": false,
+      "failed_stage": "first",
+      "returncode": 3,
+      "problems": [
+        "incomplete or unqualified score",
+        "first: unqualified score",
+        "first: full budget not established",
+        "first: missing or invalid impurity sampling cross-check",
+        "first: missing, malformed or failed checks in gates",
+        "first: failed check in gates"
+      ],
+      "log": "first.log",
+      "second_skipped": true,
+      "score": "first.json",
+      "failed_checks": [
+        "sampling"
+      ],
+      "stop": null,
+      "n_samples": 512
+    },
+    "cards": [
+      {
+        "seed": 731,
+        "n_samples": 512,
+        "wall_s": 15.325559491999684,
+        "energy_total": -63.62972443004869,
+        "energy_per_site": -63.62972443004869,
+        "sigma_per_site": 0.0,
+        "variance_total": 0.46271483601640284,
+        "sampling": {
+          "n_samples": 512,
+          "seed": 731,
+          "mean_total": -63.6297244300487,
+          "stderr_total": 6.286512007190606e-16,
+          "imag_mean": -1.573062598982652e-18,
+          "imag_stderr": 1.703962493888066e-35,
+          "sample_variance_total": 2.023435940687445e-28,
+          "z": -11.302654555457316,
+          "imag_max": 1.5730625989826516e-18,
+          "wall_s": 14.119789629000024
+        },
+        "status": "fail",
+        "qualified": false,
+        "gates": [
+          {
+            "name": "format",
+            "status": "pass",
+            "detail": "30 sites, electron, chi_max 1, float64"
+          },
+          {
+            "name": "size",
+            "status": "pass",
+            "detail": "3.31e-06 GB, 1.14e-09 Tflop"
+          },
+          {
+            "name": "real",
+            "status": "pass",
+            "detail": "Im <H>/<psi|psi> = -1.57e-18"
+          },
+          {
+            "name": "sector",
+            "status": "pass",
+            "detail": "<(N - n_total)^2> = 8.89e-14 (limit 1e-08; the instance's sector is {'n_total': 36})"
+          },
+          {
+            "name": "stated energy",
+            "status": "pass",
+            "detail": "verifier -63.629724430049, file -63.629724430049, relative difference 0.00e+00 (limit 1e-08); "
+          },
+          {
+            "name": "sampling",
+            "status": "fail",
+            "detail": "512 perfect samples, NetKet local energies: -63.62972443 +- 6.3e-16 vs exact -63.62972443, z -11.30 (limit 4.0), imaginary mean -1.6e-18 (limit 6.4e-09)"
+          },
+          {
+            "name": "variance",
+            "status": "pass",
+            "detail": "<H^2> - <H>^2 = 4.627148e-01"
+          }
+        ]
+      }
+    ]
+  },
+  "soc9-after": {
+    "instance": "Impurity/TB-DMFT-SOC_9",
+    "seeds": [
+      731,
+      1463
+    ],
+    "provenance": {
+      "instance_sha256": "fc586c331a94844a8286d5798e57bbef60458991a39ab8d93cf4d41d1c0145f2",
+      "verifier_sha256": "e6680c16050e097738f1121f4908113bd103770598fee4cccc7a11643a25a8f2",
+      "verifier_commit": "26ecd95d430f5f2b24f21cb1c4c84410a74cd510",
+      "dependencies": {
+        "python": "3.12.16",
+        "numpy": "2.5.3",
+        "scipy": "1.18.1",
+        "netket": "3.23.0",
+        "jax": "0.8.3",
+        "jaxlib": "0.8.3",
+        "flax": "0.12.6",
+        "h5py": "3.16.0"
+      },
+      "hamiltonian_sha256": "85f5a253c73eb43d02bdf985a0c349acea758344f9fc931fb99650efa94d5278",
+      "impurity_mps": "endpoint-v1",
+      "variance": "auto",
+      "checkpoint_sha256": "ebf75b824abe3ad656106f352e806f5449c9c551f36390a22fc8fd9c41919256"
+    },
+    "summary": {
+      "mode": "research",
+      "passed": true,
+      "problems": [],
+      "energy_per_site": -63.62972443004869,
+      "sigma_per_site": 0.0,
+      "agreement_sigmas": 0.0,
+      "warnings": [
+        [],
+        []
+      ],
+      "unreliable_sigma_seeds": [],
+      "burn_cap_seeds": [],
+      "skipped_kernel_check_seeds": [],
+      "sampling_cross_check_draws": [
+        512,
+        512
+      ],
+      "nonfinite_fields_by_sampler": [
+        {},
+        {}
+      ]
+    },
+    "cards": [
+      {
+        "seed": 731,
+        "n_samples": 512,
+        "wall_s": 11.643330389999846,
+        "energy_total": -63.62972443004869,
+        "energy_per_site": -63.62972443004869,
+        "sigma_per_site": 0.0,
+        "variance_total": 0.46271483601640284,
+        "sampling": {
+          "n_samples": 512,
+          "seed": 731,
+          "mean_total": -63.62972443004871,
+          "stderr_total": 0.0,
+          "imag_mean": -1.5730625989826516e-18,
+          "imag_stderr": 0.0,
+          "sample_variance_total": 0.0,
+          "z": 0.0,
+          "imag_max": 1.5730625989826516e-18,
+          "wall_s": 10.866732336000041
+        },
+        "status": "pass",
+        "qualified": true,
+        "gates": [
+          {
+            "name": "format",
+            "status": "pass",
+            "detail": "30 sites, electron, chi_max 1, float64"
+          },
+          {
+            "name": "size",
+            "status": "pass",
+            "detail": "3.31e-06 GB, 1.14e-09 Tflop"
+          },
+          {
+            "name": "real",
+            "status": "pass",
+            "detail": "Im <H>/<psi|psi> = -1.57e-18"
+          },
+          {
+            "name": "sector",
+            "status": "pass",
+            "detail": "<(N - n_total)^2> = 8.89e-14 (limit 1e-08; the instance's sector is {'n_total': 36})"
+          },
+          {
+            "name": "stated energy",
+            "status": "pass",
+            "detail": "verifier -63.629724430049, file -63.629724430049, relative difference 0.00e+00 (limit 1e-08); "
+          },
+          {
+            "name": "sampling",
+            "status": "pass",
+            "detail": "512 perfect samples, NetKet local energies: -63.62972443 +- 0 vs exact -63.62972443, z +0.00 (limit 4.0), imaginary mean -1.6e-18 (limit 6.4e-09)"
+          },
+          {
+            "name": "variance",
+            "status": "pass",
+            "detail": "<H^2> - <H>^2 = 4.627148e-01"
+          }
+        ]
+      },
+      {
+        "seed": 1463,
+        "n_samples": 512,
+        "wall_s": 10.703668596999705,
+        "energy_total": -63.62972443004869,
+        "energy_per_site": -63.62972443004869,
+        "sigma_per_site": 0.0,
+        "variance_total": 0.46271483601640284,
+        "sampling": {
+          "n_samples": 512,
+          "seed": 1463,
+          "mean_total": -63.62972443004871,
+          "stderr_total": 0.0,
+          "imag_mean": -1.5730625989826516e-18,
+          "imag_stderr": 0.0,
+          "sample_variance_total": 0.0,
+          "z": 0.0,
+          "imag_max": 1.5730625989826516e-18,
+          "wall_s": 10.032109312000102
+        },
+        "status": "pass",
+        "qualified": true,
+        "gates": [
+          {
+            "name": "format",
+            "status": "pass",
+            "detail": "30 sites, electron, chi_max 1, float64"
+          },
+          {
+            "name": "size",
+            "status": "pass",
+            "detail": "3.31e-06 GB, 1.14e-09 Tflop"
+          },
+          {
+            "name": "real",
+            "status": "pass",
+            "detail": "Im <H>/<psi|psi> = -1.57e-18"
+          },
+          {
+            "name": "sector",
+            "status": "pass",
+            "detail": "<(N - n_total)^2> = 8.89e-14 (limit 1e-08; the instance's sector is {'n_total': 36})"
+          },
+          {
+            "name": "stated energy",
+            "status": "pass",
+            "detail": "verifier -63.629724430049, file -63.629724430049, relative difference 0.00e+00 (limit 1e-08); "
+          },
+          {
+            "name": "sampling",
+            "status": "pass",
+            "detail": "512 perfect samples, NetKet local energies: -63.62972443 +- 0 vs exact -63.62972443, z +0.00 (limit 4.0), imaginary mean -1.6e-18 (limit 6.4e-09)"
+          },
+          {
+            "name": "variance",
+            "status": "pass",
+            "detail": "<H^2> - <H>^2 = 4.627148e-01"
+          }
+        ]
+      }
+    ]
+  }
+}

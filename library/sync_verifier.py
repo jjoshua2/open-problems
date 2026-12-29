@@ -18,7 +18,7 @@ def export(repo, rev):
     files = {"REVISION": (sha + "\n").encode()}
     for name in names:
         if (name in ("op_verify.py", "run_pair.py", "LICENSE", "RESEARCH.md", "DESIGN.md",
-                     "MPS_FORMAT.md", "LOWER_BOUNDS.md", ".gitignore")
+                     "MPS_FORMAT.md", "LOWER_BOUNDS.md", "SPIN_DIAGNOSTICS.md", ".gitignore")
                 or name.startswith(("qrec_verify/", "adapters/"))
                 or (name.startswith("requirements") and name.endswith(".txt"))):
             files[name] = git(repo, "show", f"{sha}:{name}")

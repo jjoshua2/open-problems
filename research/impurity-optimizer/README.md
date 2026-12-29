@@ -44,7 +44,7 @@ Keep the direct second moment for convergence tests when affordable. If skipped,
 
 ## Replay and controls
 
-Use the [pinned preview instructions](https://github.com/jjoshua2/verifier/blob/4ec3ca28b0dee8b2ebb2116ff8f13e00b0ca1bba/RESEARCH.md#impurity-mps-research-preview) with the full checkout at `4ec3ca28b0dee8b2ebb2116ff8f13e00b0ca1bba`. The base label 2.6.2 alone is insufficient. Keep the solver in a separate environment. Run from the scorer root with the appropriate instance and state, for example
+For new pairs see [the stable launcher](../../VERIFICATION.md#impurity-mps). For historical replay use the [pinned preview instructions](https://github.com/jjoshua2/verifier/blob/4ec3ca28b0dee8b2ebb2116ff8f13e00b0ca1bba/RESEARCH.md#impurity-mps-research-preview) with the full checkout at `4ec3ca28b0dee8b2ebb2116ff8f13e00b0ca1bba`. The base label 2.6.2 alone is insufficient. Keep the solver in a separate environment. Run from the scorer root with the appropriate instance and state, for example
 
 ```bash
 export JAX_ENABLE_X64=true OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1

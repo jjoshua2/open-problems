@@ -107,7 +107,7 @@ def impurity_preview(args):
     if args == ["--path"]:
         print(root)
         return 0
-    # The bundled run_pair imports the stable audit code, which lacks these checks.
+    # Keep the old runner and its original evidence checks together for historical replays.
     print(f"Impurity MPS research preview {IMPURITY_PREVIEW}", file=sys.stderr)
     os.execv(sys.executable, [sys.executable, "-u", str(root / "run_pair.py"), *args[1:]])
 
@@ -127,7 +127,7 @@ def main(argv):
               "  --pins           show all commit IDs without a fetch\n"
               "  other commands   passed unchanged to op_verify.py\n"
               "Default uses the bundled research code. --full also gets the test data.\n"
-              "--impurity-preview selects a research Impurity MPS pair or --path.\n"
+              "--impurity-preview replays the old preview. Use plain pair for new Impurity MPS work.\n"
               "--upstream uses the untouched QMBL scorer. See VERIFICATION.md.")
         return 0
     if mode == "--impurity-preview":
@@ -146,6 +146,11 @@ def main(argv):
         if "-h" not in args and "--help" not in args:
             check_upstream_environment(root)
     if args[0] == "pair":
+        if not upstream and root != BUNDLE:
+            # The planner hashes the Impurity Hamiltonian and audits both cards.
+            # It needs the same fixture directory as the scorer.
+            os.execv(sys.executable, [sys.executable, "-u", str(root / "run_pair.py"), *args[1:]])
+            return 0
         sys.path.insert(0, str(BUNDLE))
         import run_pair
         return run_pair.main(args[1:], scorer=root, upstream=upstream)

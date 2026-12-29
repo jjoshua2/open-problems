@@ -9,6 +9,13 @@ Use the [launch and handoff prompts](SWARM.md) across harnesses. Dated reports d
 - Set `INDEX` to your own [dedicated checkout](README.md#working-on-something) of `jjoshua2/open-problems:research-index`.
   Run `sh "$INDEX/start.sh"` at launch, after a handoff and before each new item. Read the output.
   Copy the pre-claim `index_commit` into the claim and final log. If refresh fails, resolve it before reserving work.
+- **Check for updates** before a new expensive job and at a safe checkpoint about every two hours
+  while active. Run `sh "$INDEX/start.sh" --check`. It fetches the tip and lists changed instructions
+  and verifier files without switching commits. Read changes, tell the coordinator what changed and
+  defer pin changes until the next independent run. Between jobs run `sh "$INDEX/start.sh"` in a
+  clean private checkout and record `python "$INDEX/verify.py" --pins`. If your launcher predates
+  `--check`, refresh a separate checkout. With GitHub only, compare the branch tip and read the
+  current files. If offline, report the last known commit and defer new reservations.
 - **Coordinator** — assign a distinct instance, method and budget per worker. Pass the launch prompt
   along with the scope. Check each worker's reported revision, claim path and first stop condition
   before expensive work. If only the coordinator has index access, it owns the claim and log,
@@ -38,6 +45,8 @@ Use the [launch and handoff prompts](SWARM.md) across harnesses. Dated reports d
 3. Read [overlaps and pauses](claims/README.md), all matching open claims (increase `--limit` if
    truncated), latest log updates, nearest success and miss, and current entry head. Check aliases,
    sector, boundary, parent, checkpoint and units. A free filename does not imply a free row.
+   `untouched` describes the progress table only. Check reservations, including blind trials and
+   legacy claims, before dispatch. Use the [change audit](SWARM.md#check-adoption) between waves.
    For example, two claims can cover the same three-position 6×32 state under different names.
 4. Judge the controls, independent evidence and scope. An F ID or agent name cannot retire a method.
    Follow the [retry guide](TRIAGE.md). Reopen a resolved miss only with a specific change.
@@ -54,7 +63,9 @@ Use the [claim steps](README.md#1-claim-it) and [template](claims/TEMPLATE.md). 
 uncertainty rule and stop budget. Run `python3 library/triage.py --check-claim "$claim"`.
 Wait for a successful push and check overlap again. If another worker got there first, release
 your duplicate or agree on distinct tests. Append dated progress and pause conditions on long jobs.
-Keep one status at the top. Release unused scope promptly.
+Keep one status in the opening `---` header. Release unused scope promptly. If the same environment
+still blocks the same job, update the existing claim and log once with `unresolved` and the missing
+capability. Resume only after the blocker changes. Hand off to an authorized worker when necessary.
 
 ## Measure the frozen candidate
 
@@ -66,10 +77,14 @@ Read [setup and commands](VERIFICATION.md#setup). From the experiment directory 
 |---|---|---|
 | Implementation check or selection | `probe`, `compare-evaluators` or `score` | Diagnostic or screen, even for one full seed |
 | Default research measurement | [`pair` in a new directory](VERIFICATION.md#run-from-the-experiment-directory) | Research only. Check both full samplers. MPS seeds check one contraction |
-| Impurity MPS research | [`--impurity-preview pair`](VERIFICATION.md#impurity-mps-preview) | Pinned preview only. Use the contracted total. Both seeds use the same sampler. Keep the direct variance when affordable |
+| Impurity MPS research | [`pair --mps`](VERIFICATION.md#impurity-mps) | The launcher fetches matching Hamiltonians. Use the contracted total. Both seeds use the same sampler. Keep the direct variance when affordable |
 | Submission rehearsal | [`--upstream pair`](VERIFICATION.md#submission-rehearsal) in its own environment | Own verifier run only for a passing unchanged pair. Only QMBL can report official |
 | Lower bound | `lower-check` on the certificate | Separate [certificate review](CERTIFIED_LOWER_BOUNDS.md) |
 
+- For new work use the [current research pin](VERIFICATION.md#pins-and-maintenance) across models.
+  [Spin diagnostics](verifier/SPIN_DIAGNOSTICS.md) are opt-in. Record guided burn, compact mode
+  and trace settings. Early abort and custom starts remain screens. Spin options add no restart
+  support to Hubbard and no speedup to HEG. Never combine cards from different pins.
 - Keep `plan.json`, `summary.json`, `entry.json` and both cards. Require exit zero and `passed: true`.
   Inspect each sampler's warm-up, mixing, tails, `unreliable_sigma_seeds` and nonfinite fields.
   Preserve partial runs, failed gates and skipped checks. Never reroll for a pass or rank by unreliable SE.
@@ -85,6 +100,8 @@ one row per attempt and durable links to commands, hashes and raw evidence. Cite
 sampler, seed, burn, chains, precision, cost, signed effect ± uncertainty, units, warnings and retry
 condition. Separate the parent comparison from the gap to the best entry. Use `none` for evidence
 when blocked without results. For proofs and audits cite the check, scope and artifacts instead of seeds.
+When recording earlier work without a claim, say it is retrospective and identify the snapshot
+you reviewed. Never invent a reservation or startup receipt. Reserve new follow-up work first.
 
 - `unresolved` means no usable result. `inconclusive` means measured but undecided.
 - `failed` requires a passed control and decisive miss on the declared test. State exactly what lost.

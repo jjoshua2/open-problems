@@ -46,6 +46,17 @@ class Launcher(unittest.TestCase):
         f.write_text('{"model":"Impurity"}')
         self.assertTrue(verify.needs_fixture(["pair", "--instance-file=" + str(f)]))
 
+    def test_default_impurity_pair_uses_released_driver_and_hamiltonian(self):
+        inst = self.root / "instance.json"
+        inst.write_text('{"model":"Impurity"}')
+        args = ["--instance-file", str(inst), "--mps", "state.h5", "--dir", "new"]
+        with patch.object(verify, "checkout", return_value=self.root) as fetch, \
+             patch.object(verify.os, "execv") as run:
+            verify.main(["pair", *args])
+            fetch.assert_called_once_with("jjoshua2/verifier", verify.bundle_revision())
+            run.assert_called_once_with(sys.executable,
+                                        [sys.executable, "-u", str(self.root / "run_pair.py"), *args])
+
     def test_impurity_preview_is_explicit_and_uses_its_own_pair_driver(self):
         f = self.root / "instance.json"
         f.write_text('{"model":"Impurity"}')

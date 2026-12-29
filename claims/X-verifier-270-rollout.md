@@ -2,7 +2,7 @@
 item: X-verifier-270-rollout
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-29T14:36Z
 branch: integrate-spin-impurity and verifier-270-index
 index_commit: 50b3924e366ea8c0dea347377b3c9779fb2d1013
@@ -16,3 +16,5 @@ budget: CPU regression suites and small controls. Stop promotion on unexplained 
 ---
 
 Release coordination only. X-spin-tail-stability owns its original spin measurements. X-impurity-variance-step owns SOC 19 optimization. No Hubbard or HEG optimization, no changes to queued submissions.
+
+Completed on December 29. [Release evidence](../log/2026-12-29-X-verifier-270-rollout-Codex.md) and [worker review](../audit/swarm/README.md). Follow-up PRs for Hubbard resume and HEG timing remain separate work.
