@@ -1,0 +1,90 @@
+{
+  "instance_id": "QDot2D/harmonic_2_O_1_1_w1",
+  "verifier": "research-stable 2.8.0 (based on QMBL v1.14.3)",
+  "measurements": [
+    {
+      "seed": 280001,
+      "energy_per_site": 3.004881911243549,
+      "sigma_per_site": 9.547238516622614e-05,
+      "status": "pass",
+      "qualified": true,
+      "n_samples": 1048576,
+      "wall_s": 57.872349736000615,
+      "state_hash": "bcc787c8483afbde",
+      "variant": "first",
+      "verifier": "research-stable 2.8.0 (based on QMBL v1.14.3)"
+    },
+    {
+      "seed": 280002,
+      "energy_per_site": 3.0048538497454502,
+      "sigma_per_site": 9.571099021654119e-05,
+      "status": "pass",
+      "qualified": true,
+      "n_samples": 1048576,
+      "wall_s": 58.29187326800093,
+      "state_hash": "bcc787c8483afbde",
+      "variant": "second",
+      "verifier": "research-stable 2.8.0 (based on QMBL v1.14.3)"
+    }
+  ],
+  "variants": [
+    "first",
+    "second"
+  ],
+  "second_sampler": true,
+  "evidence": "research only",
+  "research": {
+    "instance_sha256": "c65fc473ad67b3064b827663d7eb50bec17fbe150335d157c46da18ecd943fb0",
+    "verifier_sha256": "89a6827b458a32ec9acf2612db46b98d1603c5fbe18ad355ebdbcc4a7394b199",
+    "verifier_commit": null,
+    "dependencies": {
+      "python": "3.12.16",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "netket": "3.23.0",
+      "jax": "0.8.3",
+      "jaxlib": "0.8.3",
+      "flax": "0.12.6",
+      "h5py": "3.16.0"
+    },
+    "framework": "jax",
+    "entry_point": "build",
+    "state_file_sha256": "cfaa26d785e91e97ebad420f18a3e079d5872103905ee8b807212d1d041f2419",
+    "checkpoint_sha256": "29bd8e363ddac9efdbf48a849b0e3b0e3fb78eadfc017e3bb0264b016ef28549",
+    "kernel_sha256": null,
+    "refresh": false,
+    "spin_burn": null,
+    "spin_chains": null
+  },
+  "problems": [],
+  "verified": true,
+  "claim_ready": true,
+  "new_record": false,
+  "unreliable_sigma_seeds": [],
+  "agreement_sigmas": 0.20757516288119207,
+  "energy_per_site": 3.004867915516398,
+  "sigma_per_site": 6.75933726651444e-05,
+  "energy_total": 3.004867915516398,
+  "sigma_total": 6.75933726651444e-05,
+  "target": {
+    "energy_per_site": 3.0,
+    "sigma_per_site": null,
+    "method": "Exact solution",
+    "reference": "Lohne, Hagen, Hjorth-Jensen, Kvaal & Pederiva, Ab initio computation of the energies of circular quantum dots, Phys. Rev. B 84, 115302 (2011), doi:10.1103/PhysRevB.84.115302, arXiv:1009.4833"
+  },
+  "gap": 0.0016226385054660675,
+  "below_estimates": [
+    {
+      "energy_per_site": 3.0068,
+      "bound_type": "projected",
+      "method": "IM-SRG(2)"
+    }
+  ],
+  "exact_check": {
+    "reference_total": 3.0,
+    "difference_total": 0.004867915516398202,
+    "allowance_total": 0.0002027801179954332,
+    "rule": "3 sigma",
+    "below": false
+  }
+}

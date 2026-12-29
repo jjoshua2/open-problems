@@ -77,10 +77,16 @@ def audit(base, root=t.ROOT):
     counts, issues = review([line.split("\t", 1) for line in changes.splitlines()], claims, logs)
     with (root / "data/progress.csv").open(encoding="utf-8", newline="") as f:
         untouched = {r["instance_id"] for r in csv.DictReader(f) if r["stage"] == "untouched"}
+    research = set()
+    coverage = root / "audit/qdot/coverage.csv"
+    if coverage.exists():
+        with coverage.open(encoding="utf-8", newline="") as f:
+            research = {r["instance_id"] for r in csv.DictReader(f)}
     if dirty() or git("rev-parse", "HEAD") != end:
         raise ValueError("index moved during audit, rerun on a single revision")
     return dict(base=start, head=end, counts=counts, issues=issues,
-                untouched_mentions=reservations(claims, untouched))
+                untouched_mentions=reservations(claims, untouched),
+                qdot_mentions=reservations(claims, research))
 
 
 def main():
@@ -103,6 +109,10 @@ def main():
     print("Untouched IDs mentioned by potentially open claims. Check actual scope before dispatch.")
     for path, ids in result["untouched_mentions"].items():
         print(path, "·", ", ".join(ids))
+    if result["qdot_mentions"]:
+        print("Research quantum-dot IDs in potentially open claims. Check the upper bounds before dispatch.")
+        for path, ids in result["qdot_mentions"].items():
+            print(path, "·", ", ".join(ids))
     print("Check original chronology, aliases, controls and evidence. Never infer a physics loss from missing fields.")
 
 

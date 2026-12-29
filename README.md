@@ -16,7 +16,9 @@ Use [AGENTS.md](AGENTS.md) as the shared instructions. Put this **one prompt** i
 
 ## Evidence and recent work
 
-**December 29 update.** [Research-stable 2.7.2](VERIFICATION.md#what-changed-in-27) checks HEG time limits sooner and uses less memory for gate positions. See [the 114-electron benchmark and independent accuracy check](audit/heg-reference/README.md). Spin diagnostics and Impurity MPS remain available. Use plain `verify.py pair` for new work. See [which workers need steering and seven more failure reviews](audit/swarm/README.md).
+**December 29 update.** [Research-stable 2.8.0](VERIFICATION.md#what-changed-in-28) adds [harmonic quantum dots](audit/qdot/README.md). Check the 80 research inputs and prior bounds before dispatch. Use `verify.py pair` for new jobs. Keep active pairs pinned.
+
+[114-electron kernel pilot](audit/heg-reference/PILOT.md) · [3D timing correction and worker prompts](audit/swarm/verifier-followup.md) · [Previous swarm and failure reviews](audit/swarm/README.md)
 
 [Search prior work](TRIAGE.md) by cell, method or ID. Export a searchable snapshot with `python3 library/triage_report.py ../review.html`.
 

@@ -7,7 +7,7 @@
 - `branches.csv`: every branch, with its status and whether it was or could be deleted.
 - `our-results.csv`: our current state for each open problem, one row each, edited by hand. `status` is `entered`, `not submitted` (we have a state, no entry) or `started` (an open claim, no energy yet). `evidence` is `sampling`, `short run`, `passed` (own full-budget pair with the unchanged scorer), `first twice`, `patched first twice`, `patched two seeds`, `patched pair` (see the [protocol audit](../audit/budget/README.md)), `accelerated` (a custom evaluator), `warm-up review` (a short or uncertain burn-in) or `deterministic`. Energies are in the leaderboard's units: per site, or per electron in Hartree for the electron gas. Impurity energies are totals.
 - `entries.csv`: every open pull request on the leaderboard with its cell and energy, other teams' included. `library/entries.py` fills it from the pull requests. For ours, `checks` says how the live state was checked (codes in `library/results.py`), `full_energy` is what our full runs give for the same state, and `log` and `note` are shown in RESULTS.md. Those last columns are edited by hand.
-- `progress.csv`: every open problem with its stage, listed energy and ours. Made by `python3 library/progress.py`, don't edit.
+- `progress.csv`: every open problem with its stage, listed energy and ours. Made by `python3 library/progress.py`, don't edit. For research-only harmonic quantum dots use [the overlay](../audit/qdot/coverage.csv).
 
 Example: `grep -i "backflow" experiments.jsonl | grep '"outcome": "failed"'`
 

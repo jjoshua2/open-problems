@@ -2,7 +2,7 @@
 item: X-qdot-verifier
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-29T16:18Z
 branch: research-qdot-checks and heg-independent-cost
 index_commit: d531c1df68a286441030449f7f3775f19ab4cf5a
@@ -16,3 +16,5 @@ budget: CPU only up to three core hours for tests and small controls. Stop befor
 ---
 
 Scorer integration only. No reservation of any solver row. No new certificate. Preserve the separate reference branch.
+
+[Closed with measurements and limitations](../log/2026-12-29-X-qdot-verifier-Codex.md).
