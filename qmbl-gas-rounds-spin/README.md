@@ -2,6 +2,21 @@
 
 Prepared by an AI system (Claude) for jjoshua2, not checked by a person. Energies in microhartree per electron, lengths in units of rs. Work in progress.
 
+## Check FCC sampling before training
+
+Run `python train/test_fcc_precision.py` from this directory with JAX x64.
+The test compares both compiled builds against packaged JAX on 136 and 181
+electrons. It checks signs, log amplitudes for plain and drift moves, the log
+returned with local energy, and the drift gradients. Validate the Laplacian
+separately before ranking states.
+
+On a Xeon 8573C with GCC 14.2, the original float and double binaries produced
+the same log amplitudes while disagreeing with the packaged function. Across
+16 test inputs the discrepancy changed by 54 log units at 136 electrons and
+203 at 181. Such differences can change sampling probabilities. Restart
+workers on the new build and use fresh chains if the old sampler disagrees.
+The packaged state and parameters have not changed.
+
 This folder is a copy of `qmbl-gas-rounds` (branch `claude/project-thread-g5l0gb`, 5f95ad60) for partly polarized 3D liquids of 130 to 274 electrons. New here:
 
 - **Waves of the spin density** (`cs`, `bs`): per shell of waves a weight for charge times spin and one for spin times spin, next to the charge times charge weights `c` and `b`, both in U and in the first move. Empty by default, so older states load as before.

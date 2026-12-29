@@ -20,9 +20,17 @@ i4 = lambda a: np.ascontiguousarray(a, np.int32)
 
 
 def library(dim, real='float'):
-    src, lib = os.path.join(HERE, 'engine.cpp'), os.path.join(HERE, f'libgas{dim}{real[0]}.so')
+    if real not in ('float', 'double'):
+        raise ValueError(f'unknown precision {real!r}')
+    # Never reuse either fast-math binary when only the Python flags changed.
+    suffix = 'f-strict' if real == 'float' else 'd-strict'
+    src, lib = os.path.join(HERE, 'engine.cpp'), os.path.join(HERE, f'libgas{dim}{suffix}.so')
     if not os.path.exists(lib) or os.path.getmtime(lib) < os.path.getmtime(src):
-        flags = '-O3 -march=native -ffast-math -fopenmp -shared -fPIC'.split()
+        # Fast math broke FCC log amplitudes in both precisions on GCC 14.
+        # Keep dimension-specific static data local to each library.
+        opt = '-O3' if real == 'float' else '-O2'
+        flags = [opt, '-march=native', '-fno-math-errno', '-fno-strict-aliasing',
+                 '-fopenmp', '-shared', '-fPIC', '-fno-gnu-unique']
         subprocess.run(['g++', *flags, f'-DDIM={dim}', f'-DREAL={real}', src, '-o', lib + f'.{os.getpid()}'], check=True)
         os.replace(lib + f'.{os.getpid()}', lib)
     l = C.CDLL(lib)
