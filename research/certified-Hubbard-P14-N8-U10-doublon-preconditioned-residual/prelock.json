@@ -1,0 +1,12 @@
+{
+  "actual": "Hubbard/chain_14_P_4_10",
+  "source": "96bded2281dd3ec6348ffb822007aebc56591a4c",
+  "ledger": "161574934604fb56e1a104727baf153b90039b70",
+  "prior": "10e678e0a9836c0aba68ee904af43f60f28df3b1",
+  "priorPeer": "research/certified-Hubbard-P14-N8-high-spin-four-U/independent/README.md",
+  "priorQ": "545f52eb4fbd50aa27bf1a0e2201d1000dd9a9b0",
+  "priorU": "−9.544138872615",
+  "nominal": "−9.945093959690887 no sigma (ED)",
+  "method": "Literal prior no-doublon A0 from charge q, opposite alternating spin order coefficients as frozen; A=10A0−P_D1 H A0, verify all prior moments. Actual full periodic14 4+4 t1 U10, signed spin-major CAR; A,B=HA shared, C=HB; D_i=600/(10+10d_i)*(B_i+10A_i) exact integer d_i=number of doublons 0..4. Primary preconditioned [A,B,D], matched raw [A,B,C]. Equal rank and H actions: HA,HB shared, HC/HD one per arm. Complete sparse exact supports, cap 1,002,001 states /20M nonzero source hop links per action, no heuristic cutoff. Exact integer Gram,H form, adjacent 1e−12 finite-subspace minima via strict Sylvester; no new q optimizer.",
+  "gates": "Primary preconditioned gain ≥.040095508708 (10% of nominal gap rounding up); matched preconditioned advantage vs raw≥.001; stretch preconditioned≤−9.925093959691 (within .02 of nominal). Report raw/control independently, shared rank2 baseline, preserve nonwins. No actual spin/phase/record."
+}

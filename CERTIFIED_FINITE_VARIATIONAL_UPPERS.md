@@ -2465,3 +2465,12 @@ Actual `tJ/ladder-3x6_18_A_h1_J0.5`, total physical t units, full 437,580 Mz=.5 
 | Instance | Physical total upper | Method |
 |---|---:|---|
 | t–J AP3×6, one hole J=.5 | −10.407485015886 t | Exact ordinary rank3 full Hamiltonian residual |
+
+
+## Hubbard P14 N8 U10 exact doublon-preconditioned residual (December 29 UTC)
+
+Actual `Hubbard/chain_14_P_4_10` periodic N↑=N↓=4; prior frozen 44,814-word q1 U−9.544138872615, nominal ED−9.945093959690887. Prelocked rank3 [A,HA,D], D_i=600(HA_i+10A_i)/(10+10d_i) (integer factor, d_i doublons), exact min (−9.708164016517,−9.708164016516], strict gain≥.164025143900 and 40.908608% nominal deficit closure. Equal-rank raw [A,HA,H²A] U−9.695486946525 (37.746890% closure); matched preconditioner gain ≥.012677069990, primary/matched PASS, shared rank2 U−9.652152500408. Both .02 nominal proximity stretch NONWIN, remaining best .236929943174887. Independent full signed CAR and all exact determinants reproduce rows byte-identically. Raw H³A 4.16M source links versus HD 2.05M, equal H-action count, no measured runtime claim. No physical lower, spin/phase or record. [Independent FULL PASS](research/certified-Hubbard-P14-N8-U10-doublon-preconditioned-residual/independent/README.md).
+
+| Instance | Physical total upper | Method |
+|---|---:|---|
+| P14 Hubbard N8 U10 | −9.708164016516 | Full exact rank3 doublon-energy preconditioner |

@@ -1659,3 +1659,8 @@ Actual O4 U4 half-filled, finite charge-gap μ=2: particle-hole exact same-subla
 ## Green-matrix selection proof scales from O4 to actual periodic P10 (December 29 UTC)
 
 Transfer O4 exact local-zero/full-nonsingularity distinction using fixed one-site removal RHS and exact integer residual bound on frozen rounded inverse action, rather than dense exact inversion. Actual P10 U4 retains exact same-sublattice zeros, all finite momentum magnitudes ≥.3612108314973081, distance5 magnitude ≤.150108401190111242 vs matched free .5; all prelocked gates PASS, widths<2×10⁻⁸. Complete signed charged graph and neutral reference reconstructed independently; reusable storage of frozen x allows checking inverse action without rerunning numerical proposal. Geometry lacks k=±π/2, so no claim at missing points or TDL singularity/transport/topology. [Independent FULL PASS](research/certified-Hubbard-P10-U4-zero-frequency-Green-heldout/independent/README.md).
+
+
+## Strong-coupling Hubbard benefits from exact doublon preconditioning (December 29 UTC)
+
+Actual P14 N8 U10: with same frozen q and shared Hq, fixed integer doublon-energy denominator D_i=600(HA_i+10A_i)/(10+10d_i) beats ordinary H²A at matched rank3 and equal H-action count by ≥.012677069990. Closes 40.91% of old nominal deficit, raw closes 37.75%; both .02 stretch NONWIN. HD has 2.05M vs raw H³A 4.16M exact source links, not measured time. This is a held-out positive structured-residual result, distinguish earlier one-hole tJ raw-vs-Jacobi matched nonwin. Independent signed full CAR and exact determinant replay. [Independent FULL PASS](research/certified-Hubbard-P14-N8-U10-doublon-preconditioned-residual/independent/README.md).

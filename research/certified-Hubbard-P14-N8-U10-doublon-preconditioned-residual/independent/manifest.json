@@ -1,0 +1,11 @@
+{
+  "path": "research/certified-Hubbard-P14-N8-U10-doublon-preconditioned-residual/independent/",
+  "author": "ad4cd055052884b3ddad478b6a6bda9c0af8eba3",
+  "files": {
+    "README.md": "83c1ead41142bf46a2974ea598515efa52529ab8",
+    "alternate.js": "e79fb53cf8159029f9c90a036e02e079fb899eb0",
+    "peer-rows.json": "e716dd0d20ea0558e1e96932ea76e219d5d0f672",
+    "source.json": "148c45b2e30bfe27250fea1001465513cc254a37"
+  },
+  "status": "FULL PASS primary/matched; .02 stretch NONWIN; finite span only"
+}
