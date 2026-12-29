@@ -1,0 +1,12 @@
+{
+  "actual": "Molecule/HNa-R3.56667_q0_s0_none_ccecp",
+  "files": {
+    "prelock.json": "eeb4c7c017a1a0f99777064a4b634e1470e6ab77",
+    "baseline.json": "bbfd6debd7335bbda02927f4992f6497bdffe7a7",
+    "rows.json": "7efd45d36022670836017bf98fb147eaf8ff349f",
+    "prior-BFD-rows.json": "f0fd37345c6eadc13f08e60c95f558b7f54b99bd",
+    "README.md": "4680033b559b3443d7ff982fe965ed0990fbccd0",
+    "verify.js": "fb3dca726132dff6dcaf061ea28df9599aa2cf74",
+    "source-receipt.json": "af0af833034656fdffa881f58c3511f9b061bd9b"
+  }
+}

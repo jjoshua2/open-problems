@@ -1,0 +1,12 @@
+{
+  "actual": "Molecule/HNa-R3.56667_q0_s0_none_ccecp",
+  "source": "cc993ab36da68cd22014072135764ee8a05e445f",
+  "live": "cc993ab36da68cd22014072135764ee8a05e445f",
+  "geometry": "Na origin H z=3.566669087504098; 10-core Na, 1+1 active, scalar, nuclear +1/R",
+  "table": "47de56dd165149bedb1a3bd5a1eef1a93139b889",
+  "ledger": "87eff5da6b3bdca2a9a33cbce08aa7bd5b24f107",
+  "nominal": "−.75855 no sigma",
+  "donor": "f0fd37345c6eadc13f08e60c95f558b7f54b99bd",
+  "method": "Freeze exact rank325 donor basis same geometry; evaluate q and first100 fixed shifted inverse iteration +1.2G, one 100-step continuation after rounding controls equal extra optimizer opportunity. Freeze before extensions. Append literal same geminal rank326 vs c=0 preserving diagonals,linears, same 100 steps from first100 rounded q. Full ccECP local and two s/two p coefficient rows separate, all projected channels, fixed 4096 whole t panels for each correlated term, 45 digits exact outward. No retuning.",
+  "gates": "25% of nominal deficit from strongest of first100 and continuation100 (conservative lower ray for gain); ≥.001 Ha matched advantage; ≤.005 nominal stretch. No energy comparison to BFD, no cross-Hamiltonian record, no actual full ground equality."
+}

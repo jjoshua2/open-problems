@@ -1629,3 +1629,8 @@ Actual O16 h2 and3.5, using inverse-square fidelity susceptibility with parity-r
 ## Symmetry-resolved fidelity metric transfers to frustrated exchange (December 29 UTC)
 
 Actual J1J2 P16 j=.65 with equal per-bond coefficient norm, axial B1 anisotropy fidelity response ≥15636.70 vs A1 frustration derivative ≤244.37 (≥63.99× guaranteed). New verified complete107D A1 rank-one spectral threshold−8.3 provides >19.40× same-var upper tightening; old global E2 fallback only1.29× (scoped nonwin). Exact full M0 domain, independent 11449 matrix entries/all107 positive pivots and moments. This validates symmetry-aware response beyond TFI, not exact actual ratio or dimer phase claim. [Independent FULL PASS](research/certified-J1J2-P16-j065-directional-fidelity-metric/independent/README.md).
+
+
+## Pair geminal transfers across pseudopotential Hamiltonians (December 29 UTC)
+
+After LiH and NaH BFD, retain the literal NaH BFD geminal and test on actual NaH ccECP with a separately frozen same-Hamiltonian optimized rank325 baseline. Correlated rank326 yields strict gain ≥.003507330014 Ha and ≥.003501538652 Ha advantage over matched uncoupled rank326; 35.65% closure of nominal deficit, both prelocked gates PASS. .005 nominal stretch NONWIN (gap .006331506448 Ha, no comparator sigma). Independent exact outward replay includes all four nonlocal projector channels and full signed panels. This is stronger evidence of a reusable pair-correlation direction across Hamiltonians, not an assertion that absolute energies from different pseudopotentials are comparable, a ground-state equality, or a leaderboard record. [Independent FULL PASS](research/certified-NaH-ccECP-BFD-geminal-Hamiltonian-transfer/independent/README.md).

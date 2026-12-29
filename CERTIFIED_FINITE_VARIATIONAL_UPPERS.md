@@ -2438,3 +2438,12 @@ Actual planar N26 rs=.1, same 131417 masks, complete exact cross-block recomputa
 | Instance | Physical total upper | Method |
 |---|---:|---|
 | HEG2D N26 square rs=.1 equal spin | 1191.187635378750 Ha | Exact same-support joint rank5, material nonwin |
+
+
+## NaH ccECP BFD-geminal Hamiltonian transfer (December 29 UTC)
+
+Actual `Molecule/HNa-R3.56667_q0_s0_none_ccecp`, full valence continuum Hamiltonian with literal Na 10-core ccECP local terms and four nonlocal Gaussian channels (two s, two p). Same-model rank325 baseline frozen before new-direction evaluation [−.748711163538,−.748711163537] Ha after fixed 100+100 updates. BFD donor evaluated in ccECP, not a cross-Hamiltonian energy comparison. Rank326 literal geminal ray [−.752231284067,−.752218493552] Ha; strict gain ≥.003507330014 Ha; 35.6478% of prior nominal deficit to −.75855 (no uncertainty supplied). Matched uncoupled rank326 [−.748716954900,−.748716954899], advantage ≥.003501538652 Ha. Both prelocked primary and matched gates PASS; remaining nominal deficit .006331506448, so .005 stretch NONWIN. Independent full replay of all 52,975 old ERIs, 652 extension rows, 2,624 new primitives and 131,072 signed outward panels. No physical lower, ground-energy equality, phase or leaderboard record. [Independent FULL PASS](research/certified-NaH-ccECP-BFD-geminal-Hamiltonian-transfer/independent/README.md).
+
+| Instance | Physical total upper | Method |
+|---|---:|---|
+| NaH R3.56667 ccECP | −0.752218493552 Ha | Rank326 transferred pair geminal in exact full continuum |

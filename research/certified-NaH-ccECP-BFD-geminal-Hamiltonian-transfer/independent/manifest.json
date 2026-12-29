@@ -1,0 +1,32 @@
+{
+  "path": "research/certified-NaH-ccECP-BFD-geminal-Hamiltonian-transfer/independent/",
+  "author": "1d3d1ed249d8def165878a6492f1e25369327e0a",
+  "files": {
+    "README.md": "f3bd82027058afa26852c17dad6461c373a15067",
+    "audit.js": "8615d20f5c923c27af263716b39a378eaf680972",
+    "source.json": "79be536918e162c6542feffffa4a9ee968baa8d8",
+    "rows.json": [
+      {
+        "sha": "a5dfe216c05184b673ca1323a3fd5fbb34b6152b",
+        "length": 39000
+      },
+      {
+        "sha": "827706286b9667da47066a5040f7768dd441b144",
+        "length": 39000
+      },
+      {
+        "sha": "10586ab8bc429266bac42d1b956c374abfb63b8b",
+        "length": 39000
+      },
+      {
+        "sha": "84ed200e39051eeca8fc36e6374a20cd40a735ca",
+        "length": 39000
+      },
+      {
+        "sha": "d2a0200470481547ef1ff77308d46615087650d3",
+        "length": 36774
+      }
+    ]
+  },
+  "status": "FULL PASS primary/matched; stretch NONWIN; exact continuum feasible upper only"
+}
