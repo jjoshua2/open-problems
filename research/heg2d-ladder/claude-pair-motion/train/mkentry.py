@@ -2,13 +2,13 @@
 import sys,json,re,hashlib,os,shutil,numpy as np
 c,COM=sys.argv[1:3];P='p' in c;n,rs=map(int,c.replace('p','b').split('b'));h=n//2;inst=f'square_{n}_P_{n}_0_{rs}' if P else f'square_{n}_P_{h}_{h}_{rs}';I=json.load(open('info.json'))[c];REL=f"research/heg2d-ladder/{'claude-iterated-polarized' if P else 'claude-pair-motion'}/{inst}";B='/home/claude/br/'+REL;os.makedirs(B+'/checks',exist_ok=True);T=os.path.dirname(B)+'/train';os.makedirs(T,exist_ok=True)
 A,C,K=[json.load(open(f'sc/{c}_{x}.json')) for x in('1','2','comb')]; assert K['verified'] and not K['problems'] and A['qualified'] and C['qualified'],(K['problems'],A['status'],C['status'])
-X=('bx/' if P else '')+'qmbl-heg2d-pair-motion/train/'
+Q=json.load(open(f'cmp/{c}.json'));assert Q['pass'];KC='c43c0cf500b5a6953587616e3f836947b48a5a0b';X=('bx/' if P else '')+'qmbl-heg2d-pair-motion/train/'
 for f in os.listdir(X):
     if f.endswith(('.py','.cpp','.hpp')): shutil.copy(X+f,T)
-for f in ('mix.py','factor.py','modes.py','run.sh','mkentry.py','finish.sh'): shutil.copy(f,T)
+for f in ('cmpev.py','cmp.sh','mix.py','factor.py','modes.py','run.sh','mkentry.py','finish.sh'): shutil.copy(f,T)
 shutil.copy('state_pm.py',B+'/state.py');shutil.copy(f'sc/{c}.npz',B+'/params.npz');shutil.copy(f'inst{c}.json',B+'/instance.json')
 for k in '123'[:2+os.path.exists(f'sc/{c}_3.json')]: json.dump({q:v for q,v in json.load(open(f'sc/{c}_{k}.json')).items() if q!='host'},open(f'{B}/checks/run{k}.json','w'),indent=1)
-shutil.copy(f'sc/{c}_comb.json',B+'/checks/combined.json');shutil.copy(f'x{c}.pocket',B+'/checks/pocket.txt');shutil.copy(f'x{c}.crowd',B+'/checks/crowd.txt')
+shutil.copy(f'sc/{c}_comb.json',B+'/checks/combined.json');shutil.copy(f'cmp/{c}.json',B+'/checks/compare-evaluators.json');shutil.copy(f'cmp/{c}.npz',B+'/checks/compare-evaluators.npz');shutil.copy(f'x{c}.pocket',B+'/checks/pocket.txt');shutil.copy(f'x{c}.crowd',B+'/checks/crowd.txt')
 f=lambda v:f'{v:.8f}';F=lambda d:f"{f(d['energy_per_site'])} +- {f(d['sigma_per_site'])}";ver=re.search(r'v[\d.]+',A['verifier'])[0]
 def st(d):
     w=[g for g in d['gates'] if g['status']=='warn'];assert not [g for g in d['gates'] if g['status'] not in('pass','warn')]
@@ -70,7 +70,7 @@ md=f"""# HEG2D/{inst}: {'iterated backflow' if P else 'iterated backflow with co
 
 ## Measurement
 
-{e} +- {s} Ha per electron, from two runs of the verifier's electron-gas code ({ver}) at the full budget:
+{e} +- {s} Ha per electron, from two accelerated runs at the full budget, one with each of the verifier's two samplers. They use the sampler, statistics and gate code of {I.get('verifier',f'the verifier ({ver})')} with our own compiled energy code, on our own machine:
 
 | Run | Sampler | Seed | Samples | Energy per electron | Status |
 |---|---|---|---|---|---|
@@ -79,7 +79,7 @@ md=f"""# HEG2D/{inst}: {'iterated backflow' if P else 'iterated backflow with co
 
 They agree within {K['agreement_sigmas']:.1f} standard errors, and the verifier's combination reports no problems.{I.get('check','')}
 
-**{I.get('nchg','Two changes')} to the verifier's code**, to make this possible on a CPU. The local energy came from our own exact Laplacian. It equals the verifier's to {ld:.0e} Ha on {re.search(r'on (\d+) samples',A['local_energy_note'])[1]} samples of each run. The samplers' log|psi| came from a compiled copy of the state, which equals state.py to 1e-11 on 64 random configurations. {I.get('own','The samplers, burn-in, gates and statistics are the verifier\'s own.')} **We did not run the unmodified `op_verify.py score`.** Its `logpsi-check` loads the published files and passes on 16 configurations.
+**{I.get('nchg','Two changes')} to the verifier's code**, {I.get('why','to make this possible on a CPU')}. The local energy came from our own exact Laplacian. It equals the verifier's to {ld:.0e} Ha on {re.search(r'on (\d+) samples',A['local_energy_note'])[1]} samples of each run. The samplers' log|psi| came from a compiled copy of the state, which equals state.py to 1e-11 on 64 random configurations. {I.get('own','The samplers, burn-in, gates and statistics are the verifier\'s own.')} The research verifier of our fork ({Q['verifier'].split(' (')[0]}, `compare-evaluators`) compared that compiled code with the published state on {Q['n']} configurations, 16 of them samples of the two runs: log|psi| agrees to {Q['checks']['log_abs']['max_abs']:.0e}, the sign everywhere and the kinetic energy to {Q['checks']['kinetic']['max_abs']:.0e} Ha. The compiled code is `engine.cpp` at [{KC[:8]}](https://github.com/jjoshua2/open-problems/blob/{KC}/research/heg2d-ladder/claude-pair-motion/train/engine.cpp). **These are not runs of the unmodified `op_verify.py score`.** Its `logpsi-check` loads the published files and passes on 16 configurations.
 
 This is {(best['energy']/n-K['energy_per_site'])*1e6:.0f} microhartree per electron below the best listed variational value, {best['energy']/n:.{dg}f} +- {best['sigma']/n:.{dg}f} ({ref[1]}, {ref[2]}).{I.get('remark','')}
 
