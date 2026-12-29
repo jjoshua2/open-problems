@@ -2,6 +2,21 @@
 
 Prepared by an AI system (Claude) for jjoshua2, not checked by a person. Energies in microhartree per electron, lengths in units of rs. Work in progress.
 
+## Check the compiled Laplacian before training
+
+In a fresh copy run `python train/test_crystal_precision.py`. Pass a 113-electron
+polarized square crystal at rs 75 as a second test by appending the path to
+its `params.npz`. The first test uses the archived 69-electron state. Both
+compare log amplitudes, signs, squared gradients and local energies on identical
+ordered positions with float and double Laplacian matrices.
+
+On a Xeon 8573C with GCC 14, the old float build could agree on amplitudes,
+signs and gradients yet understate local energies by hundreds of microhartree
+per electron. The float build now avoids fast math and strict aliasing and
+uses a distinct library filename. Restart older workers before using this change.
+Recheck old float-based rankings in double precision on saved configurations
+before drawing a physics conclusion. The double build and the state are unchanged.
+
 ## The state
 
     psi = exp(U) det[phi_j(X_i)]        one determinant for each spin
