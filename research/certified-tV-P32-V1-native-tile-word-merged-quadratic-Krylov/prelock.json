@@ -1,0 +1,11 @@
+{
+  "actual": "tV/chain_32_P_16_1 periodic N16 t1 V1",
+  "source": "d4966b37d007ee2072dc81d6bea695d86b4df2df",
+  "ledger": "058e3abe66d7333b288d62a05c6ac0ba157794ea",
+  "strongestQualified": "prior free Slater U/site -97244096431/200000000000, total -15.559055428960 source 90014b562afc68369457309c11a14dd45142b7e2; no stronger dedicated ledger row",
+  "nominalED": "-15.946847944277561 no sigma",
+  "primary": "strict U endpoint improvement >=.038779251532",
+  "matched": ".001",
+  "stretch": "nominal ED deficit <=1e-6",
+  "experiment": "same-Hamiltonian V1 fixed8 tile q 4b0373787d6b0480cdd5ae9231695ad575b7cb71 historical product nonwin; A=1e6 q⊗q-83494(K1(V1)+K2(V1))q⊗q literal frozen V2 coefficient transfer to native V1 tile, no retuning. Full rank3 A,HcA,Hc²A vs A,HcA,H0²A (same rank/base, unequal direction support/cost). Full Hc=4H−32. Exact canonical signed endpoint maps, no discarded paths, recompute M0..M5 and control. Same fixed caps600 vector prefixes/10000 dot keys/150M local products; census before energy {\"sizes\":[7,34,169,808,21,146],\"checked\":53866,\"words\":351,\"pairs\":8701,\"products\":106148614}. No rank sweep. Earlier V1 V2-q seam-heldout lost Slater, compare strongest Slater not weaker tile."
+}

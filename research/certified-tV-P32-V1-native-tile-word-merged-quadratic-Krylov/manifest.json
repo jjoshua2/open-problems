@@ -1,0 +1,12 @@
+{
+  "path": "research/certified-tV-P32-V1-native-tile-word-merged-quadratic-Krylov/",
+  "files": {
+    "prelock.json": "e30d7fd494985dfb3befa8a709d01ad08ec1a863",
+    "tile-q.json": "4b0373787d6b0480cdd5ae9231695ad575b7cb71",
+    "README.md": "3bc05efa49fdb9c73ed42c8c8d81cbf59ffdd05d",
+    "replay.js": "aaf25017513fffd91cf0254723691249e6b5450b",
+    "result.json": "8a594b72c039f863c8fd9554031ec3fcd2b72647",
+    "source-receipt.json": "10d1eb09e04225548d07ab7909d5a60f9225bbb6"
+  },
+  "status": "author material/matched PASS, stretch NONWIN"
+}

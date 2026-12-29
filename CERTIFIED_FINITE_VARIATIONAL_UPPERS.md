@@ -2393,3 +2393,12 @@ Actual tV/chain_32_P_16_2 periodic N16 t1 V2, same best rank2 paired-seam seed U
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
 | tV/chain_32_P_16_2 | −12.292940301108 t | −12.292940301108 | Exact signed word-merged full quadratic tensor Krylov rank3 upper |
+
+
+## Actual P32 V1 native-tile seam-coefficient and word-merged quadratic heldout (December 29 UTC)
+
+Actual tV/chain_32_P_16_1 P32 N16 t1 V1, strongest prior qualified Slater U−15.559055428960 (prior matching payload; historical native V1 pure tile and V2 tile heldout nonwins). Native V1 fixed8 tile q retained, transfer only literal V2 seam coefficient83494 to actual V1 graded seam operator, A upper−15.781347095377. Full A,HcA,Hc²A vs same-rank A,HcA,H0²A, Hc=4H−32. All moments freshly exact V1, signed endpoint-map merging7/34/169/808/21/146 terms,53866 compatible tensor pairs,350 prefixes,8701 dots,106148614 local product visits, full two seam CAR and all charge paths; independent exact Gram/shifted Sylvester. **Full finite minimum (−15.925550030523,−15.925550030522] t, physical U−15.925550030522.** Certified endpoint improvement≥.366494601562 t vs registered Slater (not strict prior ray difference without its lower endpoint), 94.5079% of nominal ED deficit, primary .038779251532 PASS. Control minimum(−15.885916223183,−15.885916223182], gain vs registered Slater≥.326860794222 PASS; matched advantage≥.039633807339 PASS. Nominal ED−15.946847944277561 still .021297913755561 stronger and CT-QMC center also stronger; stretch NONWIN. No runtime or equal support/compute claim, global physical lower, spin/momentum/phase or record. [Independent FULL PASS](research/certified-tV-P32-V1-native-tile-word-merged-quadratic-Krylov/independent/README.md).
+
+| Instance | Physical total upper | Storage total upper | Method |
+|---|---:|---:|---|
+| tV/chain_32_P_16_1 | −15.925550030522 t | −15.925550030522 | Exact native V1 seed plus frozen V2 seam coefficient full quadratic tensor Krylov rank3 |

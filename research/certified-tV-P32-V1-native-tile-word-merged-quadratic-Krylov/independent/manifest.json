@@ -1,0 +1,11 @@
+{
+  "author": "a33c25435d61276a425ac7f39d7e286883237e7b",
+  "status": "independent FULL PASS material/matched, stretch NONWIN",
+  "path": "research/certified-tV-P32-V1-native-tile-word-merged-quadratic-Krylov/independent/",
+  "files": {
+    "README.md": "9242b0fa0cddf1ecae081a5cce83580d6ca6709d",
+    "alternate.js": "9e5b6ce9a9800bea5457697ee59c6bdd90adfc4a",
+    "peer-rows.json": "9b9bc1d50f122f1d8b9399bc13c559a0bee9a7ce",
+    "source-receipt.json": "3df93f6425b6b2bdd3810e95fc75936b1e1bd16d"
+  }
+}

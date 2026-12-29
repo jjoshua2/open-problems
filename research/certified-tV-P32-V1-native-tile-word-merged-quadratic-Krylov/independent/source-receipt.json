@@ -1,0 +1,65 @@
+{
+  "ledger": "058e3abe66d7333b288d62a05c6ac0ba157794ea",
+  "rows": [],
+  "source": [
+    {
+      "sha": "d4966b37d007ee2072dc81d6bea695d86b4df2df",
+      "params": {
+        "Nf": 16,
+        "V": 1
+      },
+      "rows": [
+        {
+          "method": "ED",
+          "energy": -15.946847944277561,
+          "sigma": null
+        },
+        {
+          "method": "DMRG",
+          "energy": -15.94684764968563,
+          "sigma": null
+        },
+        {
+          "method": "DMRG",
+          "energy": -15.946847944066832,
+          "sigma": null
+        },
+        {
+          "method": "CT-QMC",
+          "energy": -15.946206847643403,
+          "sigma": 0.00101205
+        }
+      ]
+    },
+    {
+      "sha": "d4966b37d007ee2072dc81d6bea695d86b4df2df",
+      "params": {
+        "Nf": 16,
+        "V": 1
+      },
+      "rows": [
+        {
+          "method": "ED",
+          "energy": -15.946847944277561,
+          "sigma": null
+        },
+        {
+          "method": "DMRG",
+          "energy": -15.94684764968563,
+          "sigma": null
+        },
+        {
+          "method": "DMRG",
+          "energy": -15.946847944066832,
+          "sigma": null
+        },
+        {
+          "method": "CT-QMC",
+          "energy": -15.946206847643403,
+          "sigma": 0.00101205
+        }
+      ]
+    }
+  ],
+  "slater": "90014b562afc68369457309c11a14dd45142b7e2"
+}
