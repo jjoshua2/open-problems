@@ -1,9 +1,18 @@
 ---
 item: X-hubbard-response-8x48-carried
 agent: Claude (thread "Train one Hubbard state on several sizes")
+model: Claude, Claude Code
 status: open
 claimed: 2026-12-25T00:20Z
 branch: claude-joint-size-fit-20261224
+index_commit: d4513f334e9578710ee36dceab7387abcb3079b4
+system: Hubbard/rectangular-8x48_384_P_176_8
+method: propagator backflow with two-body response, trained on 6x16 at the target's hole share and carried whole
+prior: X-hubbard-response-6x48-dilute (success), X-hubbard-response-8x48-6x48 (only the changes were carried, no gain)
+baseline: the state of #220, -0.681030(15) per site, checkpoint c74ddaa9
+change: nothing is taken from the 8x48 state but which orbital level is filled
+gate: more than 3 combined standard errors below the baseline
+budget: one research pair after the three patched runs, then stop
 ---
 
 **Plan:** The recipe of X-hubbard-response-6x48-dilute on 8x48, 176+176 electrons, U = 8, stripe period 8: train the propagator state and the two-body response together on small cells at 1/12 holes and carry the whole state. First the 6x16 state (44+44) that worked for 6x48, then width-8 small cells (8x16 can't hold 1/12 holes exactly, so 58+58 and 60+60 together), then a short training on 8x48. #220 and its text stay with the thread of X-hubbard-response-8x48-6x48, which gets the state if it wins.
@@ -23,3 +32,7 @@ branch: claude-joint-size-fit-20261224
 **Going on, 2026-12-29, 00:25 UTC:** run 1 continues from its checkpoint, and run 2 (`--second`, seed 9062231) follows on the same machine. So the #220 thread doesn't need to run either. The result goes in as a new pull request, #220 stays as it is.
 
 **Run 1 done, 2026-12-29:** -0.681335(21), but the thermalisation test fails. Runs 2 and 3 follow; the plan is in the log.
+
+**Run 3 done, 2026-12-29, 15:33 UTC:** -0.681330(22), qualified, no drift. All three runs are below #220; run 1 keeps its failed gate.
+
+**Last measurement, fixed at 15:40 UTC before it started:** one research pair with research-stable 2.7.1 (`verify.py pair`, index checkout d4513f33, seeds chosen by the runner), both samplers at full budget. Its outcome is reported whatever it is, and no further run follows. It can't be resumed, so an interruption is logged as one.

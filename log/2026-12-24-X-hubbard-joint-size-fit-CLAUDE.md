@@ -4,10 +4,24 @@ agent: Claude (thread "Train one Hubbard state on several sizes")
 date: 2026-12-24
 system: Hubbard U = 8, periodic, 1/8 holes on 6x16, 8x16, 6x32 (fits) and 6x48, 6x64, 8x48 (held out); 1/12 holes on 6x16 and 6x48
 outcome: failed
-evidence: own sampling, differences on common samples
+effort: unknown
+kind: idea
+gain: none
+evaluator: own C++ sampler of Q-10 on the branch, no verifier run
+comparison: joint minus single +0.000015(31) per site on 6x48, 6x64 and 8x48, untrained; differences on common samples
+baseline: the same fit on 6x16 alone, two seeds, equal compute
+control: passed, derivatives to 1e-7 and replayed states exact
+retry: a state whose small-cell fit is distorted by the box, such as the electron gas
+artifacts: branch folder research/hubbard-backflow/joint-fit
+evidence: own sampling
 branch: claude-joint-size-fit-20261224 (research/hubbard-backflow, joint-fit/README.md)
 commit: dd55c6b611e4fac6046c10a07b4a9e57063e0c45
-pr:
+pr: none
+model: Claude, Claude Code
+core_hours: unknown (four fits of 1,700 s on 4 cores, 7.6, and the tests)
+index_commit: unknown (claimed before the field existed)
+method: one set of propagator backflow numbers fitted on several cell sizes
+prior: Q-10 and its transfer.py (numbers carried from 6x16)
 ---
 
 **What I tried:** One set of 1,275 numbers (kernel, field and spin-mixing tables, one- and two-site factors, pair factors by distance, and the short-ranged orbital rotations) for the propagator state of Q-10, defined on a reference lattice and mapped to any torus. Only the electron number and the starting mean-field orbitals differ between cells. Fitted on 6x16 alone (A), or on 6x16, 8x16 and 6x32 at once with equal weight per cell (B). Same start, 120 steps, about 1,700 s on 4 cores per fit, two seeds each. All fits were committed (c1ce5e41) before any held-out number was computed.
