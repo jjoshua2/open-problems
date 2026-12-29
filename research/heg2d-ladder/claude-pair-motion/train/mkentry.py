@@ -38,7 +38,7 @@ crowd+=f' The highest log|psi| in any of the 252 chains was {hi:.1f}, against {o
 url=f'https://github.com/jjoshua2/open-problems/tree/{COM}/{REL}';e,s=f(K['energy_per_site']),f(K['sigma_per_site'])
 md=f"""# HEG2D/{inst}: iterated backflow with correlated pair motion
 
-**Update.** {I['first']}
+**{'New entry, not an update' if I.get('new') else 'Update'}.** {I['first']}
 
 ## The state
 
