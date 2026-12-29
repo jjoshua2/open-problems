@@ -2,7 +2,7 @@
 item: X-spin-634-hybrid-v2-pair
 agent: Codex
 model: GPT-6, Codex
-status: open
+status: done
 claimed: 2026-12-29T18:13Z
 branch: research-stable
 index_commit: 369e5b918fed46f40d27137d4936aef2fc5824d1
@@ -34,3 +34,5 @@ python "$INDEX/verify.py" pair --instance-file instance.json --state c:square.so
 ```
 
 For follow-up in this workspace inspect `spin3/pair634/runner.log`, `exit.status` and the files inside `results/` including first and second logs, progress, diagnostics, both scorecards, entry and summary. Inspect failures, nonfinite fields, unreliable sigma, tails, chain concentration, movement, acceptance and agreement before closing this claim and writing the final log.
+
+**2026-12-29 20:43 UTC.** Confirmed the attempt ended without a score. Session unavailable, neither runner.log nor results/first.log held open. A separate writer on the same filesystem was detected by the same exclusive lease probe. The runner keeps the stage log open for the whole child process. The [replacement](X-spin-634-fast-resume-pair.md) uses independent seeds and a fresh directory. Preserve the original files.

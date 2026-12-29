@@ -46,3 +46,5 @@ The [ordinary run](2026-12-29-X-sq196-06-634-cpu-long-pair-Hubbard.md) and
 [earlier hybrid](2026-12-29-X-sq196-06-634-hybrid-pair-Hubbard.md) were stopped separately.
 No pair result, energy gain, mixing conclusion or submission follows from these attempts.
 The diagnostics on 2.9.1 lack sampler state. Keep the original directory and seeds frozen.
+
+**Follow-up on December 29 at 20:43 UTC.** The original session was unavailable. The [lease probe](../audit/fast-resume/check_runner.py) found no process holding either runner.log or results/first.log, while it detected a concurrent control writer. The [runner](https://github.com/jjoshua2/verifier/blob/0cc96966e85493fce7f28d19c43e365bd15eec0d/run_pair.py) keeps the stage log open while the child runs. No later files or exit status appeared. This establishes that the attempt ended, with no known cause and no usable result. See the [new reservation](../claims/X-spin-634-fast-resume-pair.md).
