@@ -1,0 +1,15 @@
+{
+  "prior": "722d173adbdbe283cde5a7cfd441b1b35b5ec0d9",
+  "rank": 35,
+  "physical": "K/(4G)",
+  "scale": "1000000000000",
+  "proposal": "Cholesky G diagonal equilibration, Jacobi cyclic symmetric eigen solve (max200 sweeps, tolerance1e-14), transform back, normalize max abs then nearest integer at scale1e12 ties away",
+  "proof": "Exact symmetry, Bareiss positive G leading minors; exact rational Rayleigh upper; exact Bareiss strict positive K*1e12−4τG at floor(Utick)−1 through −12 inclusive, fallback floor(Utick)−1000. Direct material PSD at −20965214260445 and optional matching",
+  "baseline": "-20939773844938",
+  "raw": "-20948394964685",
+  "materialGain": "25440415507",
+  "matchedGain": "1000000000",
+  "stretch": "-21194154000000",
+  "noNewActions": true,
+  "scope": "finite span only; if material nonwin stop, no alternate tile"
+}

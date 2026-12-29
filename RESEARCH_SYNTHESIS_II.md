@@ -1740,3 +1740,8 @@ AP8 spinless4 full domain: separate electronic/phonon product square leaves nonl
 ## Exact local tensor environment residual: modest gain, matched metric loses (December 29 UTC)
 
 PO4×8 Heisenberg: freeze other 3 tiles/all seam gates, independently construct complete 35×35 G/K from exact Pauli transfer (41 terms, 2,924 word coefficients). Raw residual rank2 improves strict≥.008621119746 J; diagonal metric variant .008567090084; raw better≥.000054029661. All material, matched and nominal stretch gates NONWIN. Even environment-aware direction does not justify a claim of material gain, metric preconditioning or wall-time advantage. Reusable exact component banks and original immutable q retained. [Independent replay](research/Heisenberg-PO4x8-central-tile-environment-residual-nonwin/independent/README.md).
+
+
+## Prove a fixed optimization span is exhausted before spending more (December 29 UTC)
+
+PO4×8 central-tile environment: reuse exact full35 G/K after raw/metric rank2 material nonwins. Full fixed-span minimum bracket (−20.948469843002,−20.948469843000] J; strict SPD at all material, matched and stretch targets proves these unattainable in that environment, not merely a poor optimizer. Rank35 gains over raw rank2 only .000074878314 J, so terminate fixed-tile optimization and investigate different directions/Hilbert subspaces rather than tune step sizes. Independently all175 pivots and determinant checks. No physical ground-spectrum lower or general expressivity claim. [Independent pass](research/Heisenberg-PO4x8-central-tile-full-span-ceiling/independent/README.md).

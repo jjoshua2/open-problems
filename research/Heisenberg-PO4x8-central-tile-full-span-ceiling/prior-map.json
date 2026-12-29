@@ -1,0 +1,99 @@
+{
+  "manifest": "722d173adbdbe283cde5a7cfd441b1b35b5ec0d9",
+  "path": "research/Heisenberg-PO4x8-central-tile-environment-residual-nonwin/",
+  "files": {
+    "seeds.json": "bc378562124a508d726cb380e2c18595d407e09f",
+    "summary.json": "a0c850ce02c77024adf4b027801e2b89865fa1ff",
+    "source.json": "5aacc4b05ea3d25c4f21237ecd8e4c25c7098cde",
+    "bank/G/0.json": "f03d7c0609a57fdcd77ec8ca3818b61fe8d339a5",
+    "bank/G/5.json": "d291ba0d86effacdef10b828a54a9b7bf95e8096",
+    "bank/G/10.json": "8274823d8fd4362d354ad3a4f6dd0e8c101c83cc",
+    "bank/G/15.json": "6ca44f54272f47f2f394736a079ba6f2db142474",
+    "bank/G/20.json": "3c1952fe9c0cc3c323a20629d4f921552f3c271b",
+    "bank/G/25.json": "61fa59f28683fec3a5cf0e1154705cb22624c11a",
+    "bank/G/30.json": "c6b51d7da174c08142c2f82ae6d8fbbac008198f",
+    "bank/K/0.json": "c62779d7991f6967a2ef695e8d9797e57026ea20",
+    "bank/K/5.json": "8302f4848768bd5f8a9c844156a44aeba7144665",
+    "bank/K/10.json": "9f26c27ee8211904811f1ef2d376bf71295eda5c",
+    "bank/K/15.json": "ebae794ec78f567fa4c2b9727fb5a9f370d0b572",
+    "bank/K/20.json": "25edbaa6f65732773aa3d4148b37909d1657f91a",
+    "bank/K/25.json": "e3c6311e3903368b8bf5bbed63408a49957cb86c",
+    "bank/K/30.json": "e5422838f3b37beb54b302ea429ea3a8a00a9395"
+  },
+  "chunks": {
+    "G": [
+      {
+        "path": "bank/G/0.json",
+        "start": 0,
+        "count": 5
+      },
+      {
+        "path": "bank/G/5.json",
+        "start": 5,
+        "count": 5
+      },
+      {
+        "path": "bank/G/10.json",
+        "start": 10,
+        "count": 5
+      },
+      {
+        "path": "bank/G/15.json",
+        "start": 15,
+        "count": 5
+      },
+      {
+        "path": "bank/G/20.json",
+        "start": 20,
+        "count": 5
+      },
+      {
+        "path": "bank/G/25.json",
+        "start": 25,
+        "count": 5
+      },
+      {
+        "path": "bank/G/30.json",
+        "start": 30,
+        "count": 5
+      }
+    ],
+    "K": [
+      {
+        "path": "bank/K/0.json",
+        "start": 0,
+        "count": 5
+      },
+      {
+        "path": "bank/K/5.json",
+        "start": 5,
+        "count": 5
+      },
+      {
+        "path": "bank/K/10.json",
+        "start": 10,
+        "count": 5
+      },
+      {
+        "path": "bank/K/15.json",
+        "start": 15,
+        "count": 5
+      },
+      {
+        "path": "bank/K/20.json",
+        "start": 20,
+        "count": 5
+      },
+      {
+        "path": "bank/K/25.json",
+        "start": 25,
+        "count": 5
+      },
+      {
+        "path": "bank/K/30.json",
+        "start": 30,
+        "count": 5
+      }
+    ]
+  }
+}

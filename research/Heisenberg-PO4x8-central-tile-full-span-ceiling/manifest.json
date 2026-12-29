@@ -1,0 +1,13 @@
+{
+  "path": "research/Heisenberg-PO4x8-central-tile-full-span-ceiling/",
+  "actual": "Heisenberg/rectangular-4x8_32_PO",
+  "status": "exact finite-span bracket, all gates nonwin; independent peer pending",
+  "prior": "722d173adbdbe283cde5a7cfd441b1b35b5ec0d9",
+  "files": {
+    "prelock.json": "bfcfc570bd739371a81cad22f3ff711edd1f20a5",
+    "README.md": "f24e5c6075630bef4c30036f354713187fd0097f",
+    "verify.js": "f375ba264c6f5cf7cdabf534a2e8e6a4fb5e2467",
+    "rows.json": "1a673870ae8b98f3a5d4790c0d636991e0ac1a0e",
+    "prior-map.json": "c95700accbcfc89a11666ea1cba90034fa09bb73"
+  }
+}

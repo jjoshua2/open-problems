@@ -1,0 +1,71 @@
+{
+  "path": "research/Heisenberg-PO4x8-central-tile-full-span-ceiling/independent/",
+  "author": "d7f094814695e0d21493d42f83460fd410158920",
+  "priorPeer": "cef16bb5d644544dbb90269eb26395e31b3f6966",
+  "source": "9121f4e8c480aa590aab9a65404be2328bdfc4d3",
+  "authorFiles": {
+    "prelock.json": "bfcfc570bd739371a81cad22f3ff711edd1f20a5",
+    "README.md": "f24e5c6075630bef4c30036f354713187fd0097f",
+    "verify.js": "f375ba264c6f5cf7cdabf534a2e8e6a4fb5e2467",
+    "rows.json": "1a673870ae8b98f3a5d4790c0d636991e0ac1a0e",
+    "prior-map.json": "c95700accbcfc89a11666ea1cba90034fa09bb73"
+  },
+  "status": "independent exact PASS; all fixed-span gates NONWIN",
+  "chunks": {
+    "gram": [
+      "pivots/gram-0.json",
+      "pivots/gram-10.json",
+      "pivots/gram-20.json",
+      "pivots/gram-30.json"
+    ],
+    "bracket": [
+      "pivots/bracket-0.json",
+      "pivots/bracket-10.json",
+      "pivots/bracket-20.json",
+      "pivots/bracket-30.json"
+    ],
+    "material": [
+      "pivots/material-0.json",
+      "pivots/material-10.json",
+      "pivots/material-20.json",
+      "pivots/material-30.json"
+    ],
+    "matched": [
+      "pivots/matched-0.json",
+      "pivots/matched-10.json",
+      "pivots/matched-20.json",
+      "pivots/matched-30.json"
+    ],
+    "stretch": [
+      "pivots/stretch-0.json",
+      "pivots/stretch-10.json",
+      "pivots/stretch-20.json",
+      "pivots/stretch-30.json"
+    ]
+  },
+  "files": {
+    "README.md": "b3fb50d59bc0d67750cfd44a026891801600f010",
+    "alternate.js": "b5eb3c92c59eb3020221b6815d5050da0e272b1e",
+    "pivots/gram-0.json": "cb46c5793d77fb1972f352584909b29043d0293c",
+    "pivots/gram-10.json": "ffa974e342c450a38a87226d5f90fa7940270468",
+    "pivots/gram-20.json": "bfbe7bee9aaf13f563b35f5756aa576f634474ce",
+    "pivots/gram-30.json": "3922db3df5a2b8d2465f539476327f2002a28308",
+    "pivots/bracket-0.json": "7b805d3b4d0cfd26de7b80b07a66129fe6c8dac5",
+    "pivots/bracket-10.json": "5d0b145e99fcbc2718636199842d8b633f5e7630",
+    "pivots/bracket-20.json": "f48d012b12cd823c0016b46bbd4357e0b9db6018",
+    "pivots/bracket-30.json": "e39a9686d07c0a2039ec32e2134fe4442fae50e4",
+    "pivots/material-0.json": "6fb8b2b380d1efc7689a62414a6cc95093513fd4",
+    "pivots/material-10.json": "79d582bb33748e3b88b2cf7b9a563fef8da30af4",
+    "pivots/material-20.json": "b40ca41544ceeaef762f2779a6ffa32887c31ac0",
+    "pivots/material-30.json": "320e9a4b32eb6fb2fabf037f96ea27a1d336d567",
+    "pivots/matched-0.json": "f77c0aa475128ba485a9eee8924ffe6ee58653ae",
+    "pivots/matched-10.json": "9ea737df50302b8787815c00920ee352f0d1f72d",
+    "pivots/matched-20.json": "3de79123b33028c281c4eb65413ec3a411925b54",
+    "pivots/matched-30.json": "3ad6434cd346a45495fde8ff231d444372dda468",
+    "pivots/stretch-0.json": "d778fd497e6e146a830adfef35e87723d36d7533",
+    "pivots/stretch-10.json": "84a8e7459d82401517e6ad36240381f5e4c201f7",
+    "pivots/stretch-20.json": "8a74bb919fda48e9854f77419bf2a6e17a2307e4",
+    "pivots/stretch-30.json": "c01a538734e47f2f793e1e60569bd4ef016e2dd7",
+    "rows.json": "17f7b2fa30267765fbac8e9f8c823c20f7e5ec69"
+  }
+}
