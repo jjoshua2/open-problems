@@ -1735,3 +1735,8 @@ Mg Stuttgart L0 even second singlet and triplet were the missing competing spect
 ## Finite Holstein entanglement from full oscillator separable energy exclusion (December 29 UTC)
 
 AP8 spinless4 full domain: separate electronic/phonon product square leaves nonlinear density functional Tr(Tγ)−(9/4)Σρ²; rank-free electronic density admissibility and trace closure allow arbitrary mixed separable states. Uniform quarter-density secant cells certify −10.96875t, .419411391493 above independently certified physical upper, while half-bin −11.5546875 fails. Matched refinement .5859375, independent full cell and signed gauge audit. This demonstrates a class exclusion, not only a lower ground energy: every ground density is electron/all-phonon nonseparable, no phase or entanglement magnitude. Exact quarter vs half negative control preserves the resolution requirement. [Independent FULL PASS](research/certified-Holstein-AP8-electron-phonon-nonseparability/independent/README.md).
+
+
+## Exact local tensor environment residual: modest gain, matched metric loses (December 29 UTC)
+
+PO4×8 Heisenberg: freeze other 3 tiles/all seam gates, independently construct complete 35×35 G/K from exact Pauli transfer (41 terms, 2,924 word coefficients). Raw residual rank2 improves strict≥.008621119746 J; diagonal metric variant .008567090084; raw better≥.000054029661. All material, matched and nominal stretch gates NONWIN. Even environment-aware direction does not justify a claim of material gain, metric preconditioning or wall-time advantage. Reusable exact component banks and original immutable q retained. [Independent replay](research/Heisenberg-PO4x8-central-tile-environment-residual-nonwin/independent/README.md).

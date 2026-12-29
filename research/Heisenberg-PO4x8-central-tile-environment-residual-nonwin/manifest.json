@@ -1,0 +1,186 @@
+{
+  "actual": "Heisenberg/rectangular-4x8_32_PO",
+  "path": "research/Heisenberg-PO4x8-central-tile-environment-residual-nonwin/",
+  "status": "strict upper gain, material/matched/stretch NONWIN peer pending",
+  "chunks": {
+    "Gwords": [
+      {
+        "path": "bank/Gwords/0.json",
+        "start": 0,
+        "count": 250
+      },
+      {
+        "path": "bank/Gwords/250.json",
+        "start": 250,
+        "count": 111
+      }
+    ],
+    "Kwords": [
+      {
+        "path": "bank/Kwords/0.json",
+        "start": 0,
+        "count": 250
+      },
+      {
+        "path": "bank/Kwords/250.json",
+        "start": 250,
+        "count": 250
+      },
+      {
+        "path": "bank/Kwords/500.json",
+        "start": 500,
+        "count": 250
+      },
+      {
+        "path": "bank/Kwords/750.json",
+        "start": 750,
+        "count": 250
+      },
+      {
+        "path": "bank/Kwords/1000.json",
+        "start": 1000,
+        "count": 250
+      },
+      {
+        "path": "bank/Kwords/1250.json",
+        "start": 1250,
+        "count": 250
+      },
+      {
+        "path": "bank/Kwords/1500.json",
+        "start": 1500,
+        "count": 250
+      },
+      {
+        "path": "bank/Kwords/1750.json",
+        "start": 1750,
+        "count": 250
+      },
+      {
+        "path": "bank/Kwords/2000.json",
+        "start": 2000,
+        "count": 250
+      },
+      {
+        "path": "bank/Kwords/2250.json",
+        "start": 2250,
+        "count": 250
+      },
+      {
+        "path": "bank/Kwords/2500.json",
+        "start": 2500,
+        "count": 63
+      }
+    ],
+    "G": [
+      {
+        "path": "bank/G/0.json",
+        "start": 0,
+        "count": 5
+      },
+      {
+        "path": "bank/G/5.json",
+        "start": 5,
+        "count": 5
+      },
+      {
+        "path": "bank/G/10.json",
+        "start": 10,
+        "count": 5
+      },
+      {
+        "path": "bank/G/15.json",
+        "start": 15,
+        "count": 5
+      },
+      {
+        "path": "bank/G/20.json",
+        "start": 20,
+        "count": 5
+      },
+      {
+        "path": "bank/G/25.json",
+        "start": 25,
+        "count": 5
+      },
+      {
+        "path": "bank/G/30.json",
+        "start": 30,
+        "count": 5
+      }
+    ],
+    "K": [
+      {
+        "path": "bank/K/0.json",
+        "start": 0,
+        "count": 5
+      },
+      {
+        "path": "bank/K/5.json",
+        "start": 5,
+        "count": 5
+      },
+      {
+        "path": "bank/K/10.json",
+        "start": 10,
+        "count": 5
+      },
+      {
+        "path": "bank/K/15.json",
+        "start": 15,
+        "count": 5
+      },
+      {
+        "path": "bank/K/20.json",
+        "start": 20,
+        "count": 5
+      },
+      {
+        "path": "bank/K/25.json",
+        "start": 25,
+        "count": 5
+      },
+      {
+        "path": "bank/K/30.json",
+        "start": 30,
+        "count": 5
+      }
+    ]
+  },
+  "files": {
+    "prelock.json": "a465ea39864bab7bdc69c9e455dcd3c6dab343c5",
+    "seeds.json": "bc378562124a508d726cb380e2c18595d407e09f",
+    "README.md": "cb1ef84db75d78a36f6725b2b2c87a4e87b0c876",
+    "verify.js": "dbb0063c93fd2760a0be0e493bae4a72e6c2ac02",
+    "summary.json": "a0c850ce02c77024adf4b027801e2b89865fa1ff",
+    "source.json": "5aacc4b05ea3d25c4f21237ecd8e4c25c7098cde",
+    "prior-map.json": "a1a1daf3e77d4422fc5ab38560ccf6b66134a674",
+    "bank/Gwords/0.json": "c22d21597f4618486d71c90121e8d16eb6833b33",
+    "bank/Gwords/250.json": "093abebea8465d076694fdda229e77088e93d446",
+    "bank/Kwords/0.json": "46c1a95b371d8e375c43f58e29317ce24308772a",
+    "bank/Kwords/250.json": "6b166db8badacae3fc413ededd82db27763cb0d1",
+    "bank/Kwords/500.json": "a4aa155dd9d62ac42ca1de7c554889ad6c5f11dc",
+    "bank/Kwords/750.json": "f77f2401b363d8a323d5afe4d742d179b237c8f8",
+    "bank/Kwords/1000.json": "ce1694f351c3625759f256d370752a52c3a1aab7",
+    "bank/Kwords/1250.json": "bc96e6679150caaa499f417a692ec3e37bed5646",
+    "bank/Kwords/1500.json": "be216909af176aa4d38c8ba99841f9c49f1f301a",
+    "bank/Kwords/1750.json": "e023182628918506820be2e88bfc78bc6f2f13c3",
+    "bank/Kwords/2000.json": "2356f5b47801c8b058d7a0e552b7cc542502c3f3",
+    "bank/Kwords/2250.json": "35b4393293b9dabbd45efb75fa92922ebd5855e5",
+    "bank/Kwords/2500.json": "f566b757b04882a5a654634da9a57fd891d75829",
+    "bank/G/0.json": "f03d7c0609a57fdcd77ec8ca3818b61fe8d339a5",
+    "bank/G/5.json": "d291ba0d86effacdef10b828a54a9b7bf95e8096",
+    "bank/G/10.json": "8274823d8fd4362d354ad3a4f6dd0e8c101c83cc",
+    "bank/G/15.json": "6ca44f54272f47f2f394736a079ba6f2db142474",
+    "bank/G/20.json": "3c1952fe9c0cc3c323a20629d4f921552f3c271b",
+    "bank/G/25.json": "61fa59f28683fec3a5cf0e1154705cb22624c11a",
+    "bank/G/30.json": "c6b51d7da174c08142c2f82ae6d8fbbac008198f",
+    "bank/K/0.json": "c62779d7991f6967a2ef695e8d9797e57026ea20",
+    "bank/K/5.json": "8302f4848768bd5f8a9c844156a44aeba7144665",
+    "bank/K/10.json": "9f26c27ee8211904811f1ef2d376bf71295eda5c",
+    "bank/K/15.json": "ebae794ec78f567fa4c2b9727fb5a9f370d0b572",
+    "bank/K/20.json": "25edbaa6f65732773aa3d4148b37909d1657f91a",
+    "bank/K/25.json": "e3c6311e3903368b8bf5bbed63408a49957cb86c",
+    "bank/K/30.json": "e5422838f3b37beb54b302ea429ea3a8a00a9395"
+  }
+}

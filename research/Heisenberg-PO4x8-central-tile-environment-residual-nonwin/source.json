@@ -1,0 +1,30 @@
+[
+  {
+    "ref": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/main/data/Heisenberg/rectangular-4x8_32_PO.json",
+    "sha": "9121f4e8c480aa590aab9a65404be2328bdfc4d3",
+    "id": "Heisenberg/rectangular-4x8_32_PO",
+    "params": {},
+    "rows": [
+      [
+        "SSE QMC",
+        -84.776712,
+        0.000048,
+        "exact"
+      ]
+    ]
+  },
+  {
+    "ref": "https://github.com/quantum-many-body-leaderboard/quantum-many-body-leaderboard/blob/8f93cdc52874c5da118c520485f6ce9b5d2eda16/data/Heisenberg/rectangular-4x8_32_PO.json",
+    "sha": "9121f4e8c480aa590aab9a65404be2328bdfc4d3",
+    "id": "Heisenberg/rectangular-4x8_32_PO",
+    "params": {},
+    "rows": [
+      [
+        "SSE QMC",
+        -84.776712,
+        0.000048,
+        "exact"
+      ]
+    ]
+  }
+]

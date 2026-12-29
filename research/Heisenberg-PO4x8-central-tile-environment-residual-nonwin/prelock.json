@@ -1,0 +1,29 @@
+{
+  "actual": "Heisenberg/rectangular-4x8_32_PO",
+  "source": "9121f4e8c480aa590aab9a65404be2328bdfc4d3",
+  "ledger": "963b8226eb6d732570ce8e9f962392aff436b621",
+  "priorAuthor": "a1a1daf3e77d4422fc5ab38560ccf6b66134a674",
+  "priorStrong": "research/certified-all-seam-retrospective-pair-root-refactor/independent/INDEPENDENT_AUDIT.md",
+  "priorUraw": "-83.759095379752",
+  "priorUphysical": "-20.939773844938",
+  "nominalSSE": "raw -84.776712 +/- .000048; physical -21.194178 +/- .000012",
+  "seed": "bc378562124a508d726cb380e2c18595d407e09f",
+  "method": "Literal 4x8 cylinder 4 periodic short, open long, four 4x2 tiles 8 spins. Frozen exact seed q and all three disjoint gates (9I-K_seam), K=4H Pauli. Change ONLY tile index1 (zero-based, second of four), local real fixed Mz0 and spin-flip-even full 35 pair coefficients (70 masks), all other tensors and gates unchanged. Exact original transfer replay, derive effective Gram and K matrix from norm and all40 global internal/seam-Pauli insertions by contracting other fixed tiles left/right, target Pauli word weights, apply to full 35 paired basis. Word conjugation/phase signs and all60 actual interactions incl seam exact; drop local skew operators only as symmetric real quadratic forms, verify exact G/H symmetric and old q full norm/H exactly original. Complete 35x35 G/K banks and word coeffs. Raw exact gradient r=N K_eff q - E G_eff q (E raw numerator); metric-diagonal r/G_ii (all positive) same support, normalize both maxabs1e9 round nearest ties away from zero. Exact rank2 pencils [q,r] each, full physical K/(4N), directed shift ticks1e12 physical, explicit Schur vector Rayleigh witness. Common G/K construction and same rank/action accounting, extra diagonal rational cost disclosed, no wall claim. No simultaneous update of other tile or d tuning.",
+  "gates": {
+    "material": ".025440415507 physical J (10% nominal deficit upward)",
+    "matched": ".001 physical J metric advantage",
+    "stretch": "U<=-21.194154 physical nominal +2 sigma, not rigorous lower"
+  },
+  "caps": {
+    "tiles": 4,
+    "targetDimension": 35,
+    "globalInsertionTerms": 40,
+    "normTerms": 1,
+    "transferPairDimension": 169,
+    "HCellVisits": 1142440,
+    "normCellVisits": 28561,
+    "localPauliMasks": 65536,
+    "rank": 2
+  },
+  "stop": "No adaptive expansion/tile choice/d tuning or new direction. If prior replay/coverage/symmetry or cap fails stop unscored. Full physical upper only, no ground spin/phase/record."
+}
