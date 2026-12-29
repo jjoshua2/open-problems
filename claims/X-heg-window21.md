@@ -5,6 +5,14 @@ model: GPT-6, Codex
 status: open
 claimed: 2026-12-29T05:30Z
 branch: codex/heg-window21
+index_commit: e28588317f3f1f7376c3d757ea7cd17dcf879a8d
+system: HEG2D/square_21_P_21_0_30
+method: Polarized three-round liquid, angular transfer and nonlinear density stars with signed two-sided controls
+prior: N-09, X-heg-range-direct, V-135, F-163, X-refit-21p30-rounds-verifier-muse
+baseline: 21/5 liquid at feb32fbdaeeee386b8d81034cb35e77aefdba446 carried to 30, then equal-step refit. Compare separately to unchanged PR 38 at 04ac32204.
+change: Transfer angular windows, then measure four full shells with the same plane waves and matched training
+gate: Positive saving in µHa/e exceeding three chain and largest block errors with independent confirmation and satisfactory diagnostics
+budget: Four pinned low-priority CPU threads, 10 GB total, no GPU. Screen 60 steps on 2048 walkers per refit, retain stable candidates only. Stop by 2026-12-30T02:03Z or earlier for failed gates.
 ---
 
 **Plan**
@@ -18,3 +26,7 @@ Keep #38, the strongest credible same-cell study including V-135 and the matched
 **Earlier attempts**
 
 F-163's reduced refit and the 49-term extension did not improve #38. The earlier rounds retry did not train and an upstream pair on #38 ran out of memory. Here the short fields and data split are new. Use pinned CPU and a memory ceiling.
+
+**2026-12-29 14:31 UTC.** The claim predates start.sh. The index_commit above is the verified parent of claim cdfdf93d3, not a retroactive startup receipt. Read the new policy on a separate checkout, start.sh at 55d6acbe56 and [frozen briefing](https://github.com/jjoshua2/open-problems/blob/9216bc0e93ee7da7cfcac6349ef3b89fa84c3ba2/AGENTS.md) at 9216bc0e93ee7da7cfcac6349ef3b89fa84c3ba2. Research pin 9d3ac1701450cee06016a8e7cb9c863ca7537dc0 unchanged. No other active test on this exact instance and method. X-verifier-heg21 covers other PRs, X-polarized-113-iterated covers 113. No changes to their work.
+
+The [parent and PR 38](https://github.com/jjoshua2/open-problems/blob/2111c2bcad7f65ecf14234a5bd456894d5068190/research/heg-periodic-fields/window21/replay.md) passed separate full research pairs. Angular transfer as-is loses, refitting helps. Unrestricted short-range terms produce extreme tails. Finish the constrained screen and confirm the stable selection with independent chains and fresh full measurements. Do not pool the failed 4096 screen. Freeze the entry only after checking source, checkpoint and live competition.
