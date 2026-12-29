@@ -3,3 +3,18 @@
 [score] local-energy check (block 0): max |dE| 1.75e-13, pass True
 [score] 8192 samples, 6.9 min, E_total 5.346091, sigma_total 0.00476
 [score] 16384 samples, 10.0 min, E_total 5.344108, sigma_total 0.00332
+[score] 24576 samples, 13.2 min, E_total 5.346034, sigma_total 0.00283
+[score] 32768 samples, 16.6 min, E_total 5.345025, sigma_total 0.00237
+[score] 40960 samples, 19.8 min, E_total 5.343960, sigma_total 0.002
+[score] 49152 samples, 23.0 min, E_total 5.344162, sigma_total 0.00205
+[score] 57344 samples, 26.3 min, E_total 5.344614, sigma_total 0.00203
+[score] 65536 samples, 29.5 min, E_total 5.345342, sigma_total 0.00156
+[score] 73728 samples, 32.7 min, E_total 5.345736, sigma_total 0.00151
+[score] 81920 samples, 36.1 min, E_total 5.345412, sigma_total 0.00143
+[score] 90112 samples, 39.5 min, E_total 5.345376, sigma_total 0.00144
+[score] 98304 samples, 43.0 min, E_total 5.345091, sigma_total 0.00144
+[score] 106496 samples, 46.2 min, E_total 5.344737, sigma_total 0.00144
+[score] 114688 samples, 49.5 min, E_total 5.345185, sigma_total 0.00143
+[score] 122880 samples, 52.9 min, E_total 5.345310, sigma_total 0.00144
+[score] 131072 samples, 58.5 min, E_total 5.345245, sigma_total 0.0012
+[score] research E/site 0.14847904 +- 3.3e-05, status warn, qualified True, 131072 samples, 0.97 h

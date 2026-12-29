@@ -1,0 +1,83 @@
+{
+ "instance_id": "Hubbard/square_36_P_24_4",
+ "verifier": "research-stable 2.7.1 (based on QMBL v1.14.3)",
+ "measurements": [
+  {
+   "seed": 604172101,
+   "energy_per_site": 0.1484790411720932,
+   "sigma_per_site": 3.3273064551012455e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 3509.608964896004,
+   "state_hash": "be4350583eff2cd3",
+   "variant": "first",
+   "verifier": "research-stable 2.7.1 (based on QMBL v1.14.3)"
+  },
+  {
+   "seed": 604172102,
+   "energy_per_site": 0.14853078654589943,
+   "sigma_per_site": 2.9042549584692623e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 3437.9524729659897,
+   "state_hash": "be4350583eff2cd3",
+   "variant": "second",
+   "verifier": "research-stable 2.7.1 (based on QMBL v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "second"
+ ],
+ "second_sampler": true,
+ "evidence": "research only",
+ "research": {
+  "instance_sha256": "6c15124a2064313e24d431b7657c905b958c32bcb1657122c1a1034d9063c97f",
+  "verifier_sha256": "e6680c16050e097738f1121f4908113bd103770598fee4cccc7a11643a25a8f2",
+  "verifier_commit": "26ecd95d430f5f2b24f21cb1c4c84410a74cd510",
+  "dependencies": {
+   "python": "3.13.5",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "netket": "3.23.0",
+   "jax": "0.8.3",
+   "jaxlib": "0.8.3",
+   "flax": "0.12.6",
+   "h5py": null
+  },
+  "framework": "python",
+  "entry_point": "build",
+  "state_file_sha256": "75d9a1534527128585b836ccac295150c22889fa32df338beb8788047cead329",
+  "checkpoint_sha256": "45da3233d9eee2dddc9ca70ef07bbd4f8ec9971b8f2eb474cd12d9b06b3f244f",
+  "kernel_sha256": null,
+  "refresh": false,
+  "spin_burn": null,
+  "spin_chains": null
+ },
+ "problems": [],
+ "verified": true,
+ "claim_ready": true,
+ "new_record": true,
+ "unreliable_sigma_seeds": [],
+ "agreement_sigmas": 1.1716317897083794,
+ "energy_per_site": 0.14850841065973,
+ "sigma_per_site": 2.1879992070329615e-05,
+ "energy_total": 5.34630278375028,
+ "sigma_total": 0.0007876797145318662,
+ "target": {
+  "energy_per_site": 0.14925612484305556,
+  "sigma_per_site": 3.084126464638889e-05,
+  "method": "VMC",
+  "reference": "scidis, https://github.com/OleSpjeldnas/scidis-discoveries @ 4830542, QMBL: Open Problems entry 2026-12-18_scidis_slater-jastrow-2ls-ph (unpublished, https://github.com/quantum-many-body-leaderboard/open-problems/pull/72)"
+ },
+ "gap": -0.00500960469201374,
+ "below_estimates": [
+  {
+   "energy_per_site": 0.14889,
+   "bound_type": "projected",
+   "method": "CP-AFQMC"
+  }
+ ]
+}
