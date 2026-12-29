@@ -2,7 +2,7 @@
 item: X-heg-656-crowding
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-29T21:32Z
 branch: bcc64-fresh-chains
 index_commit: eff319314c09dfd26933f85784a6196519f7d7bf
@@ -16,3 +16,7 @@ budget: One combined diagnostic of 128 chains for 1000 moves, up to 4000 only if
 ---
 
 The other 113-electron rounds work is at rs 20 to 40. The 57-electron transfer has separate inputs.
+
+[Diagnostic and decision](../log/2026-12-29-X-heg-656-crowding-Codex.md).
+Clear on seed 7511328, close to the low-amplitude warning threshold.
+No change to #656 or the recorded uncertainty.

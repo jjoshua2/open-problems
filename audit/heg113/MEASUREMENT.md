@@ -21,6 +21,10 @@ independent measurements can settle the leaderboard result.
 | [ordered](ordered.npz) | 7511301 | -13,491.9662 | 0.0441 | 1.0019 | 0.39 | tails, modes |
 | [uniform](uniform.npz) | 7511302 | -13,491.8869 | 0.0416 | 1.0013 | 1.04 | tails, modes |
 
+[A separate crowded-start test](CROWDING.md) classified 128 squeezed
+clusters as clear on one seed. The closest low-amplitude endpoint was
+0.143 log units below the warning cutoff. Retain the tail and mode warnings.
+
 ## How robust is the lead?
 
 - Each run retained 128 chains × 512 measurements. The means differ by

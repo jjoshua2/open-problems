@@ -7,6 +7,10 @@ Both kinetic checks passed. Both runs had tail and mode warnings.
 Do not update the pending capped fluid #182 or duplicate the entry. There is no
 official score for this crystal at the time of this report.
 
+[Crowded starts](CROWDING.md) found no high-density trap in 128 walks
+on the exact submitted weights. One endpoint came close to the warning
+threshold. The result is a diagnostic on one seed.
+
 ## Original screen
 
 The [frozen parameters](params.npz) are
