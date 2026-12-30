@@ -10,7 +10,7 @@ A positive state after the sublattice sign: pair Jastrow factor, 7x7 filters of 
 | 16 filters, one more layer | -0.62785(2) (training) | 0.0008 |
 | 64 filters in 8 rotated copies, one more layer (1,151 numbers) | -0.628147(21) | 0.0005 |
 | the same with two more layers (1,455 numbers) | -0.628319(17) | 0.00034(2) |
-| exact (published Monte Carlo, -0.628656; ours agrees within 0.00011) | -0.628656 | |
+| exact (`sse.cpp`, four runs; the published value we recall is -0.628656) | -0.62866(1) | |
 
 At 20x20 the last state reaches -0.648223(10) in training, exact -0.64860(3). At 32x32 training became unstable (samples no more than free numbers), at about -0.6559, exact -0.65632(2).
 
