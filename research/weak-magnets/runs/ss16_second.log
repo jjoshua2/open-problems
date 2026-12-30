@@ -1,0 +1,20 @@
+[score] ShastrySutherland/square_256_P_J0.7_Jd1: second sampler: Metropolis exchange on the J1 and J2 bonds, 1024 chains, no tempering; budget 65536 samples; cap 30.0 h; seed 2
+[score] burn-in 256/4096 sweeps per chain, 0.0 min
+[score] burn-in 512/4096 sweeps per chain, 0.0 min
+[score] burn-in 768/4096 sweeps per chain, 0.0 min
+[score] burn-in 1024/4096 sweeps per chain, 0.0 min
+[score] burn-in 1280/4096 sweeps per chain, 0.0 min
+[score] burn-in 1536/4096 sweeps per chain, 0.0 min
+[score] burn-in 1792/4096 sweeps per chain, 0.0 min
+[score] burn-in 2048/4096 sweeps per chain, 0.0 min
+[score] burn-in 2304/4096 sweeps per chain, 0.0 min
+[score] burn-in 2560/4096 sweeps per chain, 0.0 min
+[score] burn-in 2816/4096 sweeps per chain, 0.0 min
+[score] burn-in 3072/4096 sweeps per chain, 0.0 min
+[score] burn-in 3328/4096 sweeps per chain, 0.0 min
+[score] burn-in 3584/4096 sweeps per chain, 0.0 min
+[score] burn-in 3840/4096 sweeps per chain, 0.0 min
+[score] burn-in 4096/4096 sweeps per chain, 0.0 min
+[score] local-energy check (block 0): max |dE| 9.50e-08, pass True
+[score] 65536 samples, 66.9 min, E_total -395.345801, sigma_total 0.0364
+[score] E/site -0.38607988 +- 3.6e-05, status warn, qualified True, 65536 samples, 1.11 h
