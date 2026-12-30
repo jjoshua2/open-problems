@@ -35,6 +35,7 @@ Combined by inverse variance. The runs differ by 0.2 combined standard errors.
 - The compiled code against the packaged JAX state, in both runs: log|psi| agrees to a relative 3e-10 on 1,984 samples, and the local energy to 7e-14 hartree on 20. The kinetic energies of 256 samples of each run agree with two other methods, finite differences and a Hessian trace of the packaged state (`kinetic_paths`: largest relative difference 3e-06).
 - Asked twice, the packaged state gives the same log|psi|: largest relative difference 1e-15.
 - Crowded starts: 128 chains begun with all electrons squeezed to 35%, 55% or 75% of the cell, or half of them in a clump, all relax to -0.00766797 ± 0.00000019.
+- Spin order: with exact exchanges of an up and a down electron mixed into one-electron moves, 64 chains from old positions and 64 from random ones give -0.00766771 ± 0.00000019 on 8,192 samples. The excess of opposite over same spin pairs within 2 rs settles at the same value from both starts, and at the value of the older run.
 - Separate fresh samples with gradient-guided moves: -0.00766767 ± 0.00000012 (20,480 samples).
 - The two forms of the kinetic energy differ by 0.4 ± 1.0 and 0.0 ± 1.4 microhartree per electron.
 - Largest split R-hat: 1.0176 and 1.0239 (the verifier warns above 1.01).
