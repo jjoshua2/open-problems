@@ -12,7 +12,7 @@ system: HEG2D/square_37_P_37_0_5, HEG2D/square_37_P_37_0_10, HEG2D/square_37_P_3
 method: qmbl-gas-rounds liquid, more training of the finished states with strict double energies
 prior: X-rounds-liquid-37 (E-427), audit/heg113/PRECISION.md priority 2
 baseline: the weights of 6be4486a, trained with the old float build
-control: passed, on common samples the parents read -84929.0 +- 0.6 and -144714.2 +- 2.7, their published pairs -84927.3 +- 0.7 and -144714.0 +- 1.6
+control: passed within 1.9 standard errors, on common samples the parents read -84929.0 +- 0.6 and -144714.2 +- 2.7, their published pairs -84927.3 +- 0.7 and -144714.0 +- 1.6
 comparison: retrained minus parent, uHa per electron, rs 10 -0.17 +- 0.29, rs 5 +0.77 +- 0.54. The gate was -1 and 3 standard errors
 retry: a new kind of term, or a trainer with a different objective. Not more steps of the same
 outcome: failed

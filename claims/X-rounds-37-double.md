@@ -19,4 +19,4 @@ budget: 4 CPU cores, 2 core-hours of training, stop by 2026-12-30T22:00Z. Skip t
 
 **Progress.** Started 2026-12-30T00:23Z.
 
-**2026-12-30T01:35Z, done.** No gain at rs 10 or rs 5, rs 20 and 30 skipped by the stop rule. [Log](../log/2026-12-30-X-rounds-37-double-Claude.md).
+**2026-12-30T01:30Z, done.** No gain at rs 10 or rs 5, rs 20 and 30 skipped by the stop rule. [Log](../log/2026-12-30-X-rounds-37-double-Claude.md).
