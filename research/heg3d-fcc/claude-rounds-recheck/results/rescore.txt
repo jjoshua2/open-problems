@@ -1,0 +1,2 @@
+rs 60 strict minus old on 128 equilibrium positions: mean -2.0e-13 largest 9.1e-11 uHa/e, t 477
+rs 30 strict minus old on 128 equilibrium positions: mean 6.5e-12 largest 8.1e-10 uHa/e, t 502

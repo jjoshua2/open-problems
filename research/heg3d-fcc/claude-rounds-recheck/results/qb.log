@@ -1,0 +1,77 @@
+rs 30 relax 5 rounds: 0 random starts left, lowest log|psi| -37 acc 0.58 t 169
+rs 30 not relaxed, left out: []
+rs 30 warm-up 200: stored -22663.1 random -22636.4 median -22649.2 log|psi| -3670.8 -3674.0 acc 0.62 0.20 t 653
+rs 30 warm-up 400: stored -22656.7 random -22652.5 median -22653.5 log|psi| -3673.7 -3674.2 acc 0.60 0.19 t 1216
+rs 30 warm-up 600: stored -22643.3 random -22644.5 median -22648.1 log|psi| -3672.6 -3675.7 acc 0.58 0.20 t 1890
+rs 30 warm-up 800: stored -22653.8 random -22654.3 median -22653.8 log|psi| -3674.0 -3673.6 acc 0.58 0.21 t 2486
+rs 30 128 samples -22654.31 +- 4.13 | stored -22656.12 +- 6.44 random -22652.50 +- 5.20 | median -22649.7 spread 46.5 range -22807 -22517 acc 0.58 0.20 t 2619
+rs 30 256 samples -22655.62 +- 3.21 | stored -22657.67 +- 4.75 random -22653.57 +- 4.36 | median -22654.6 spread 48.6 range -22811 -22515 acc 0.61 0.19 t 2761
+rs 30 384 samples -22652.41 +- 2.75 | stored -22653.47 +- 3.99 random -22651.35 +- 3.83 | median -22651.4 spread 47.1 range -22811 -22515 acc 0.60 0.18 t 2888
+rs 30 512 samples -22652.35 +- 2.49 | stored -22653.99 +- 3.49 random -22650.71 +- 3.57 | median -22651.1 spread 47.5 range -22811 -22473 acc 0.59 0.20 t 3001
+rs 30 640 samples -22652.50 +- 2.18 | stored -22653.78 +- 2.91 random -22651.22 +- 3.26 | median -22651.7 spread 47.3 range -22811 -22473 acc 0.62 0.18 t 3102
+rs 30 768 samples -22653.02 +- 1.94 | stored -22654.10 +- 2.65 random -22651.93 +- 2.85 | median -22652.8 spread 46.3 range -22811 -22473 acc 0.62 0.22 t 3200
+rs 30 896 samples -22652.76 +- 1.84 | stored -22652.98 +- 2.41 random -22652.54 +- 2.81 | median -22651.0 spread 46.4 range -22811 -22473 acc 0.60 0.17 t 3292
+rs 30 1024 samples -22652.86 +- 1.71 | stored -22652.96 +- 2.23 random -22652.75 +- 2.61 | median -22651.0 spread 46.2 range -22811 -22473 acc 0.59 0.19 t 3388
+rs 30 1152 samples -22652.48 +- 1.70 | stored -22652.55 +- 2.30 random -22652.42 +- 2.51 | median -22652.0 spread 51.2 range -22811 -22127 acc 0.58 0.22 t 3496
+rs 30 1280 samples -22653.11 +- 1.55 | stored -22653.64 +- 2.16 random -22652.59 +- 2.24 | median -22653.2 spread 51.4 range -22894 -22127 acc 0.56 0.17 t 3599
+rs 30 1408 samples -22652.75 +- 1.52 | stored -22653.60 +- 2.13 random -22651.90 +- 2.18 | median -22653.7 spread 51.7 range -22894 -22127 acc 0.62 0.22 t 3711
+rs 30 1536 samples -22652.87 +- 1.43 | stored -22653.77 +- 1.95 random -22651.98 +- 2.10 | median -22653.7 spread 51.4 range -22894 -22127 acc 0.61 0.20 t 3819
+rs 30 1664 samples -22653.10 +- 1.32 | stored -22653.69 +- 1.78 random -22652.52 +- 1.97 | median -22653.8 spread 51.2 range -22894 -22127 acc 0.62 0.19 t 3919
+rs 30 1792 samples -22653.10 +- 1.23 | stored -22653.46 +- 1.63 random -22652.74 +- 1.85 | median -22653.4 spread 50.5 range -22894 -22127 acc 0.62 0.20 t 4031
+rs 30 1920 samples -22653.06 +- 1.15 | stored -22653.56 +- 1.56 random -22652.56 +- 1.69 | median -22653.6 spread 50.3 range -22894 -22127 acc 0.61 0.21 t 4127
+rs 30 2048 samples -22652.59 +- 1.13 | stored -22653.48 +- 1.51 random -22651.70 +- 1.69 | median -22652.7 spread 49.9 range -22894 -22127 acc 0.61 0.20 t 4239
+rs 30 2176 samples -22652.59 +- 1.07 | stored -22653.39 +- 1.44 random -22651.79 +- 1.59 | median -22652.9 spread 50.0 range -22957 -22127 acc 0.60 0.19 t 4338
+rs 30 2304 samples -22652.83 +- 1.06 | stored -22653.43 +- 1.41 random -22652.23 +- 1.59 | median -22653.5 spread 49.7 range -22957 -22127 acc 0.58 0.20 t 4438
+rs 30 2432 samples -22653.00 +- 1.03 | stored -22653.02 +- 1.36 random -22652.99 +- 1.55 | median -22653.4 spread 49.4 range -22957 -22127 acc 0.60 0.19 t 4542
+rs 30 2560 samples -22653.04 +- 1.01 | stored -22653.14 +- 1.31 random -22652.93 +- 1.55 | median -22653.5 spread 49.5 range -22957 -22127 acc 0.60 0.20 t 4627
+rs 30 2688 samples -22653.03 +- 0.96 | stored -22653.29 +- 1.27 random -22652.76 +- 1.46 | median -22653.5 spread 49.5 range -22957 -22127 acc 0.62 0.23 t 4739
+rs 30 2816 samples -22653.01 +- 0.94 | stored -22653.33 +- 1.27 random -22652.68 +- 1.39 | median -22653.0 spread 49.4 range -22957 -22127 acc 0.59 0.18 t 4841
+rs 30 2944 samples -22652.91 +- 0.92 | stored -22653.49 +- 1.26 random -22652.32 +- 1.36 | median -22652.9 spread 49.1 range -22957 -22127 acc 0.59 0.18 t 4948
+rs 30 3072 samples -22652.96 +- 0.93 | stored -22653.51 +- 1.24 random -22652.40 +- 1.39 | median -22652.9 spread 49.0 range -22957 -22127 acc 0.61 0.18 t 5041
+rs 30 3200 samples -22653.13 +- 0.90 | stored -22653.83 +- 1.20 random -22652.42 +- 1.35 | median -22653.0 spread 48.8 range -22957 -22127 acc 0.62 0.20 t 5129
+rs 30 3328 samples -22653.04 +- 0.90 | stored -22653.80 +- 1.24 random -22652.27 +- 1.31 | median -22653.0 spread 48.7 range -22957 -22127 acc 0.63 0.19 t 5217
+rs 30 3456 samples -22653.19 +- 0.87 | stored -22653.81 +- 1.19 random -22652.57 +- 1.27 | median -22653.1 spread 48.4 range -22957 -22127 acc 0.64 0.18 t 5311
+rs 30 3584 samples -22653.00 +- 0.88 | stored -22653.68 +- 1.19 random -22652.32 +- 1.30 | median -22653.1 spread 48.4 range -22957 -22127 acc 0.58 0.16 t 5434
+rs 30 3712 samples -22652.74 +- 0.88 | stored -22653.37 +- 1.21 random -22652.12 +- 1.28 | median -22652.5 spread 48.3 range -22957 -22127 acc 0.58 0.20 t 5525
+rs 30 3840 samples -22652.70 +- 0.88 | stored -22653.20 +- 1.20 random -22652.21 +- 1.29 | median -22652.6 spread 48.2 range -22957 -22127 acc 0.61 0.19 t 5621
+rs 30 3968 samples -22652.57 +- 0.86 | stored -22653.14 +- 1.17 random -22652.01 +- 1.26 | median -22652.4 spread 48.0 range -22957 -22127 acc 0.58 0.20 t 5716
+rs 30 4096 samples -22652.52 +- 0.85 | stored -22653.00 +- 1.15 random -22652.04 +- 1.25 | median -22652.3 spread 47.8 range -22957 -22127 acc 0.61 0.20 t 5811
+rs 40 relax 5 rounds: 1 random starts left, lowest log|psi| -120 acc 0.48 t 147
+rs 40 relax 6 rounds: 0 random starts left, lowest log|psi| -25 acc 0.53 t 149
+rs 40 not relaxed, left out: []
+rs 40 warm-up 200: stored -17627.9 random -17616.3 median -17623.3 log|psi| -5307.5 -5309.7 acc 0.61 0.16 t 688
+rs 40 warm-up 400: stored -17629.9 random -17617.3 median -17623.3 log|psi| -5305.5 -5306.5 acc 0.58 0.17 t 1382
+rs 40 warm-up 600: stored -17636.4 random -17623.3 median -17625.4 log|psi| -5306.4 -5306.4 acc 0.59 0.17 t 1969
+rs 40 warm-up 800: stored -17628.2 random -17625.8 median -17627.0 log|psi| -5307.6 -5305.5 acc 0.59 0.15 t 2466
+rs 40 128 samples -17625.89 +- 3.19 | stored -17632.79 +- 3.81 random -17618.99 +- 5.01 | median -17625.8 spread 36.0 range -17740 -17405 acc 0.60 0.17 t 2563
+rs 40 256 samples -17627.30 +- 2.21 | stored -17630.97 +- 2.84 random -17623.63 +- 3.36 | median -17626.1 spread 33.0 range -17740 -17405 acc 0.60 0.16 t 2662
+rs 40 384 samples -17625.27 +- 2.24 | stored -17628.00 +- 3.43 random -17622.55 +- 2.88 | median -17626.1 spread 40.9 range -17740 -17163 acc 0.61 0.17 t 2753
+rs 40 512 samples -17627.33 +- 2.11 | stored -17630.04 +- 2.91 random -17624.62 +- 3.03 | median -17626.6 spread 41.9 range -17926 -17163 acc 0.59 0.18 t 2854
+rs 40 640 samples -17626.02 +- 1.97 | stored -17628.61 +- 2.80 random -17623.44 +- 2.75 | median -17626.5 spread 42.9 range -17926 -17163 acc 0.58 0.16 t 2976
+rs 40 768 samples -17625.92 +- 1.81 | stored -17628.51 +- 2.53 random -17623.34 +- 2.56 | median -17626.9 spread 41.7 range -17926 -17163 acc 0.62 0.17 t 3109
+rs 40 896 samples -17625.59 +- 1.68 | stored -17628.04 +- 2.30 random -17623.15 +- 2.43 | median -17626.0 spread 40.5 range -17926 -17163 acc 0.63 0.15 t 3206
+rs 40 1024 samples -17625.76 +- 1.56 | stored -17628.13 +- 2.15 random -17623.39 +- 2.25 | median -17626.0 spread 39.5 range -17926 -17163 acc 0.60 0.16 t 3310
+rs 40 1152 samples -17626.18 +- 1.45 | stored -17628.63 +- 2.03 random -17623.73 +- 2.06 | median -17626.1 spread 39.0 range -17926 -17163 acc 0.62 0.15 t 3415
+rs 40 1280 samples -17626.09 +- 1.40 | stored -17628.62 +- 1.85 random -17623.57 +- 2.08 | median -17626.3 spread 38.4 range -17926 -17163 acc 0.63 0.16 t 3519
+rs 40 1408 samples -17626.16 +- 1.39 | stored -17628.63 +- 1.90 random -17623.70 +- 2.00 | median -17626.7 spread 38.6 range -17926 -17163 acc 0.60 0.16 t 3624
+rs 40 1536 samples -17626.24 +- 1.28 | stored -17628.47 +- 1.79 random -17624.01 +- 1.80 | median -17626.7 spread 38.1 range -17926 -17163 acc 0.62 0.16 t 3722
+rs 40 1664 samples -17626.21 +- 1.23 | stored -17628.07 +- 1.71 random -17624.34 +- 1.75 | median -17626.8 spread 37.6 range -17926 -17163 acc 0.62 0.14 t 3824
+rs 40 1792 samples -17626.14 +- 1.19 | stored -17628.14 +- 1.67 random -17624.14 +- 1.69 | median -17626.5 spread 37.2 range -17926 -17163 acc 0.61 0.17 t 3932
+rs 40 1920 samples -17626.19 +- 1.17 | stored -17628.33 +- 1.61 random -17624.05 +- 1.66 | median -17626.5 spread 37.0 range -17926 -17163 acc 0.59 0.17 t 4041
+rs 40 2048 samples -17625.87 +- 1.16 | stored -17627.98 +- 1.58 random -17623.76 +- 1.67 | median -17626.1 spread 36.8 range -17926 -17163 acc 0.61 0.16 t 4165
+rs 40 2176 samples -17625.96 +- 1.14 | stored -17628.39 +- 1.55 random -17623.53 +- 1.64 | median -17626.2 spread 36.5 range -17926 -17163 acc 0.58 0.15 t 4276
+rs 40 2304 samples -17626.06 +- 1.13 | stored -17628.94 +- 1.53 random -17623.18 +- 1.61 | median -17626.3 spread 36.6 range -17926 -17163 acc 0.59 0.17 t 4389
+rs 40 2432 samples -17626.00 +- 1.09 | stored -17629.00 +- 1.48 random -17623.00 +- 1.53 | median -17626.0 spread 36.2 range -17926 -17163 acc 0.61 0.17 t 4491
+rs 40 2560 samples -17626.16 +- 1.06 | stored -17629.24 +- 1.42 random -17623.09 +- 1.51 | median -17626.0 spread 36.0 range -17926 -17163 acc 0.62 0.16 t 4603
+rs 40 2688 samples -17626.22 +- 1.03 | stored -17629.15 +- 1.35 random -17623.29 +- 1.49 | median -17626.1 spread 36.1 range -17946 -17163 acc 0.61 0.16 t 4716
+rs 40 2816 samples -17625.96 +- 1.01 | stored -17628.69 +- 1.31 random -17623.24 +- 1.46 | median -17625.9 spread 36.0 range -17946 -17163 acc 0.63 0.14 t 4806
+rs 40 2944 samples -17626.08 +- 1.01 | stored -17628.52 +- 1.31 random -17623.63 +- 1.48 | median -17625.9 spread 35.9 range -17946 -17163 acc 0.60 0.14 t 4892
+rs 40 3072 samples -17625.79 +- 1.00 | stored -17627.91 +- 1.28 random -17623.67 +- 1.51 | median -17625.7 spread 35.9 range -17946 -17163 acc 0.60 0.14 t 4983
+rs 40 3200 samples -17625.52 +- 1.00 | stored -17627.52 +- 1.28 random -17623.53 +- 1.49 | median -17625.6 spread 35.9 range -17946 -17163 acc 0.62 0.15 t 5077
+rs 40 3328 samples -17625.55 +- 0.97 | stored -17627.47 +- 1.23 random -17623.63 +- 1.47 | median -17625.6 spread 35.8 range -17946 -17163 acc 0.62 0.16 t 5167
+rs 40 3456 samples -17625.46 +- 0.96 | stored -17627.49 +- 1.22 random -17623.43 +- 1.46 | median -17625.5 spread 36.0 range -17946 -17163 acc 0.58 0.16 t 5254
+rs 40 3584 samples -17625.50 +- 0.97 | stored -17627.50 +- 1.21 random -17623.50 +- 1.48 | median -17625.6 spread 36.2 range -17946 -17163 acc 0.59 0.16 t 5373
+rs 40 3712 samples -17625.49 +- 0.97 | stored -17627.52 +- 1.19 random -17623.47 +- 1.49 | median -17625.6 spread 36.0 range -17946 -17163 acc 0.61 0.16 t 5490
+rs 40 3840 samples -17625.56 +- 0.96 | stored -17627.64 +- 1.15 random -17623.48 +- 1.50 | median -17625.5 spread 36.2 range -17946 -17163 acc 0.58 0.16 t 5581
+rs 40 3968 samples -17625.43 +- 0.95 | stored -17627.59 +- 1.15 random -17623.27 +- 1.47 | median -17625.5 spread 36.1 range -17946 -17163 acc 0.60 0.16 t 5676
+rs 40 4096 samples -17625.37 +- 0.94 | stored -17627.52 +- 1.14 random -17623.22 +- 1.45 | median -17625.5 spread 36.0 range -17946 -17163 acc 0.60 0.16 t 5780
