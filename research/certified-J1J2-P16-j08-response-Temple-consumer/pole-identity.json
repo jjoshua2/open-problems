@@ -1,0 +1,829 @@
+{
+  "count": 39,
+  "bank": [
+    {
+      "path": "rows/A-C2.json",
+      "actual": "5154a0a79804f4196620a51d0ae28f4020530475",
+      "expected": "5154a0a79804f4196620a51d0ae28f4020530475",
+      "same": true
+    },
+    {
+      "path": "rows/A-L0.json",
+      "actual": "f8ff72de4fa0dce8679432d0c992bc3f59638fd6",
+      "expected": "f8ff72de4fa0dce8679432d0c992bc3f59638fd6",
+      "same": true
+    },
+    {
+      "path": "rows/B-C2.json",
+      "actual": "63649eb032cdb65040e5ed118e2f45f976e44f45",
+      "expected": "63649eb032cdb65040e5ed118e2f45f976e44f45",
+      "same": true
+    },
+    {
+      "path": "rows/B-L1.json",
+      "actual": "53f7faeffa6b303a9dac096119bad2f8e1538550",
+      "expected": "53f7faeffa6b303a9dac096119bad2f8e1538550",
+      "same": true
+    },
+    {
+      "path": "rows/C2-1.json",
+      "actual": "5fc13759c351a777247913eba01aceb03a81248a",
+      "expected": "5fc13759c351a777247913eba01aceb03a81248a",
+      "same": true
+    },
+    {
+      "path": "rows/C2-10.json",
+      "actual": "3bd64510b5fb53f63e32f869009734167594dd48",
+      "expected": "3bd64510b5fb53f63e32f869009734167594dd48",
+      "same": true
+    },
+    {
+      "path": "rows/C2-11.json",
+      "actual": "05ac1c09d27538e8ae207f54fa614a7608e07592",
+      "expected": "05ac1c09d27538e8ae207f54fa614a7608e07592",
+      "same": true
+    },
+    {
+      "path": "rows/C2-12.json",
+      "actual": "9980a0ad913eb11d1093f421904b4c0fbc5ef974",
+      "expected": "9980a0ad913eb11d1093f421904b4c0fbc5ef974",
+      "same": true
+    },
+    {
+      "path": "rows/C2-13.json",
+      "actual": "a015192c64960cf95082b543a54e7cb8ca6c76d3",
+      "expected": "a015192c64960cf95082b543a54e7cb8ca6c76d3",
+      "same": true
+    },
+    {
+      "path": "rows/C2-14.json",
+      "actual": "c0a5745fbb5bee0f04392ce4eda5823b67b82fe6",
+      "expected": "c0a5745fbb5bee0f04392ce4eda5823b67b82fe6",
+      "same": true
+    },
+    {
+      "path": "rows/C2-15.json",
+      "actual": "fd8085ea79c077ae8f42fd465b5e88733b962b82",
+      "expected": "fd8085ea79c077ae8f42fd465b5e88733b962b82",
+      "same": true
+    },
+    {
+      "path": "rows/C2-16.json",
+      "actual": "914b56ef5d2d0352bb08c80ae55f29d8607b8133",
+      "expected": "914b56ef5d2d0352bb08c80ae55f29d8607b8133",
+      "same": true
+    },
+    {
+      "path": "rows/C2-17.json",
+      "actual": "719fd3ced57b700196fe173f58a27ad287fd01c4",
+      "expected": "719fd3ced57b700196fe173f58a27ad287fd01c4",
+      "same": true
+    },
+    {
+      "path": "rows/C2-18.json",
+      "actual": "7dc2b7a7624e03a3fd13bbc29136299c021ba0af",
+      "expected": "7dc2b7a7624e03a3fd13bbc29136299c021ba0af",
+      "same": true
+    },
+    {
+      "path": "rows/C2-19.json",
+      "actual": "bff3edc90d9e689ee0fcd96959988496e1dd879f",
+      "expected": "bff3edc90d9e689ee0fcd96959988496e1dd879f",
+      "same": true
+    },
+    {
+      "path": "rows/C2-2.json",
+      "actual": "140556782958d18d3eb8670f35255fb47f14902a",
+      "expected": "140556782958d18d3eb8670f35255fb47f14902a",
+      "same": true
+    },
+    {
+      "path": "rows/C2-20.json",
+      "actual": "aa3f7fe233a008e59d3953156d9fea62f072c3b5",
+      "expected": "aa3f7fe233a008e59d3953156d9fea62f072c3b5",
+      "same": true
+    },
+    {
+      "path": "rows/C2-21.json",
+      "actual": "579b91f5490d09d8005e66db75996860ee9e796f",
+      "expected": "579b91f5490d09d8005e66db75996860ee9e796f",
+      "same": true
+    },
+    {
+      "path": "rows/C2-22.json",
+      "actual": "779b9bf47ac631810b512298446a56adfbff2d4f",
+      "expected": "779b9bf47ac631810b512298446a56adfbff2d4f",
+      "same": true
+    },
+    {
+      "path": "rows/C2-23.json",
+      "actual": "4ee2480708191892e953adb1c4adc92616ec6259",
+      "expected": "4ee2480708191892e953adb1c4adc92616ec6259",
+      "same": true
+    },
+    {
+      "path": "rows/C2-24.json",
+      "actual": "35514c61db1cf7635010d3ba2de24c2533cb9ee8",
+      "expected": "35514c61db1cf7635010d3ba2de24c2533cb9ee8",
+      "same": true
+    },
+    {
+      "path": "rows/C2-25.json",
+      "actual": "c0965fe5b601878fa34f90b5f6e6e38f4ac30d6f",
+      "expected": "c0965fe5b601878fa34f90b5f6e6e38f4ac30d6f",
+      "same": true
+    },
+    {
+      "path": "rows/C2-26.json",
+      "actual": "44c6fa03bc2ece363223098d908512a4eccc658b",
+      "expected": "44c6fa03bc2ece363223098d908512a4eccc658b",
+      "same": true
+    },
+    {
+      "path": "rows/C2-27.json",
+      "actual": "426e7745d730e8cb8f6901f6f67c62674e9cf2d4",
+      "expected": "426e7745d730e8cb8f6901f6f67c62674e9cf2d4",
+      "same": true
+    },
+    {
+      "path": "rows/C2-28.json",
+      "actual": "25bbd3e03de8ed20a13e46bf2edecc37e759eb76",
+      "expected": "25bbd3e03de8ed20a13e46bf2edecc37e759eb76",
+      "same": true
+    },
+    {
+      "path": "rows/C2-29.json",
+      "actual": "86ee7364fe1d1f0a3748707c6b79b4b4066465bd",
+      "expected": "86ee7364fe1d1f0a3748707c6b79b4b4066465bd",
+      "same": true
+    },
+    {
+      "path": "rows/C2-3.json",
+      "actual": "c59e4772fa4d10375b838d7a53a18fe03d822241",
+      "expected": "c59e4772fa4d10375b838d7a53a18fe03d822241",
+      "same": true
+    },
+    {
+      "path": "rows/C2-30.json",
+      "actual": "66b2f239293bbc91f915c4395c2058ccc6dc5949",
+      "expected": "66b2f239293bbc91f915c4395c2058ccc6dc5949",
+      "same": true
+    },
+    {
+      "path": "rows/C2-31.json",
+      "actual": "f2aafec99f9f57a187be3fc323cba7fdd0a914d5",
+      "expected": "f2aafec99f9f57a187be3fc323cba7fdd0a914d5",
+      "same": true
+    },
+    {
+      "path": "rows/C2-32.json",
+      "actual": "7b6e0d819b7755cd5f3db215e64f5bdf8d7fc2a8",
+      "expected": "7b6e0d819b7755cd5f3db215e64f5bdf8d7fc2a8",
+      "same": true
+    },
+    {
+      "path": "rows/C2-33.json",
+      "actual": "d2cfda77786f3caa2373ae7b54d0e2a51a388bf5",
+      "expected": "d2cfda77786f3caa2373ae7b54d0e2a51a388bf5",
+      "same": true
+    },
+    {
+      "path": "rows/C2-34.json",
+      "actual": "2a8f7044d44fc46bc1025920febb56a1aaf0650c",
+      "expected": "2a8f7044d44fc46bc1025920febb56a1aaf0650c",
+      "same": true
+    },
+    {
+      "path": "rows/C2-35.json",
+      "actual": "b473eae956fc19ccbb8c2d0e4f51e3153f9c1fdf",
+      "expected": "b473eae956fc19ccbb8c2d0e4f51e3153f9c1fdf",
+      "same": true
+    },
+    {
+      "path": "rows/C2-4.json",
+      "actual": "e87970d8f7818c04a73caa9f9bf6a4910b2226a2",
+      "expected": "e87970d8f7818c04a73caa9f9bf6a4910b2226a2",
+      "same": true
+    },
+    {
+      "path": "rows/C2-5.json",
+      "actual": "19f58a435f5b7f9afef0f9dc8bee5be4c0c3cbac",
+      "expected": "19f58a435f5b7f9afef0f9dc8bee5be4c0c3cbac",
+      "same": true
+    },
+    {
+      "path": "rows/C2-6.json",
+      "actual": "d84ddd377539a9905afd63e7ddf45b99d2adc5e3",
+      "expected": "d84ddd377539a9905afd63e7ddf45b99d2adc5e3",
+      "same": true
+    },
+    {
+      "path": "rows/C2-7.json",
+      "actual": "32cb6a358e43596f085d3434ac84d4c3ad3d3ddf",
+      "expected": "32cb6a358e43596f085d3434ac84d4c3ad3d3ddf",
+      "same": true
+    },
+    {
+      "path": "rows/C2-8.json",
+      "actual": "06e7ade9b85ebcc0fdb31a15b0b468ab61562595",
+      "expected": "06e7ade9b85ebcc0fdb31a15b0b468ab61562595",
+      "same": true
+    },
+    {
+      "path": "rows/C2-9.json",
+      "actual": "eab2576320663d85fac7f1f275dd10766d2dac95",
+      "expected": "eab2576320663d85fac7f1f275dd10766d2dac95",
+      "same": true
+    }
+  ],
+  "peer": [
+    {
+      "id": "A-L0",
+      "cut": -10046,
+      "m": 107,
+      "n": 107,
+      "group": 256,
+      "F": 64,
+      "max": 312202,
+      "entries": 5778,
+      "min": "-958052",
+      "weighted": "238790",
+      "rank": 0,
+      "pass": true
+    },
+    {
+      "id": "A-C2",
+      "cut": -9776,
+      "m": 107,
+      "n": 107,
+      "group": 256,
+      "F": 64,
+      "max": 308483,
+      "entries": 5778,
+      "min": "-4616954",
+      "weighted": "4059",
+      "rank": 1,
+      "pass": true
+    },
+    {
+      "id": "B-C2",
+      "cut": -9776,
+      "m": 92,
+      "n": 92,
+      "group": 256,
+      "F": 64,
+      "max": 286946,
+      "entries": 4278,
+      "min": "-2957553",
+      "weighted": "491261",
+      "rank": 1,
+      "pass": true
+    },
+    {
+      "id": "B-L1",
+      "cut": -9797,
+      "m": 92,
+      "n": 92,
+      "group": 256,
+      "F": 64,
+      "max": 287196,
+      "entries": 4278,
+      "min": "-269524",
+      "weighted": "53047",
+      "rank": 0,
+      "pass": true
+    },
+    {
+      "id": "C2-1",
+      "cut": -9776,
+      "m": 75,
+      "n": 75,
+      "group": 128,
+      "F": 64,
+      "max": 214523,
+      "entries": 2850,
+      "min": "1314858",
+      "weighted": null,
+      "rank": 0,
+      "pass": true
+    },
+    {
+      "id": "C2-2",
+      "cut": -9776,
+      "m": 75,
+      "n": 75,
+      "group": 128,
+      "F": 64,
+      "max": 213982,
+      "entries": 2850,
+      "min": "1864096",
+      "weighted": null,
+      "rank": 0,
+      "pass": true
+    },
+    {
+      "id": "C2-3",
+      "cut": -9776,
+      "m": 92,
+      "n": 92,
+      "group": 128,
+      "F": 64,
+      "max": 214179,
+      "entries": 4278,
+      "min": "-1463219",
+      "weighted": "106540",
+      "rank": 0,
+      "pass": true
+    },
+    {
+      "id": "C2-4",
+      "cut": -9776,
+      "m": 84,
+      "n": 84,
+      "group": 128,
+      "F": 64,
+      "max": 214523,
+      "entries": 3570,
+      "min": "1349556",
+      "weighted": null,
+      "rank": 0,
+      "pass": true
+    },
+    {
+      "id": "C2-5",
+      "cut": -9776,
+      "m": 108,
+      "n": 108,
+      "group": 128,
+      "F": 64,
+      "max": 214179,
+      "entries": 5886,
+      "min": "-1394495",
+      "weighted": "77133",
+      "rank": 0,
+      "pass": true
+    },
+    {
+      "id": "C2-6",
+      "cut": -9776,
+      "m": 108,
+      "n": 108,
+      "group": 128,
+      "F": 64,
+      "max": 213523,
+      "entries": 5886,
+      "min": "-1050024",
+      "weighted": "1633359",
+      "rank": 0,
+      "pass": true
+    },
+    {
+      "id": "C2-7",
+      "cut": -9776,
+      "m": 81,
+      "n": 81,
+      "group": 128,
+      "F": 64,
+      "max": 214523,
+      "entries": 3321,
+      "min": "984351",
+      "weighted": null,
+      "rank": 0,
+      "pass": true
+    },
+    {
+      "id": "C2-8",
+      "cut": -9776,
+      "m": 412,
+      "n": 206,
+      "group": 64,
+      "F": 256,
+      "max": 625427,
+      "entries": 85078,
+      "min": "-27918819",
+      "weighted": "6151863",
+      "rank": 0,
+      "pass": true
+    },
+    {
+      "id": "C2-9",
+      "cut": -9776,
+      "m": 372,
+      "n": 186,
+      "group": 64,
+      "F": 256,
+      "max": 627764,
+      "entries": 69378,
+      "min": "-7656373",
+      "weighted": "13145734",
+      "rank": 0,
+      "pass": true
+    },
+    {
+      "id": "C2-10",
+      "cut": -9776,
+      "m": 460,
+      "n": 230,
+      "group": 64,
+      "F": 256,
+      "max": 625480,
+      "entries": 106030,
+      "min": "-27536692",
+      "weighted": "857901",
+      "rank": 0,
+      "pass": true
+    },
+    {
+      "id": "C2-11",
+      "cut": -9776,
+      "m": 356,
+      "n": 178,
+      "group": 64,
+      "F": 256,
+      "max": 627696,
+      "entries": 63546,
+      "min": "-5308749",
+      "weighted": "1542226",
+      "rank": 0,
+      "pass": true
+    },
+    {
+      "id": "C2-12",
+      "cut": -9776,
+      "m": 131,
+      "n": 131,
+      "group": 128,
+      "F": 64,
+      "max": 213638,
+      "entries": 8646,
+      "min": "-2306668",
+      "weighted": "72969",
+      "rank": 0,
+      "pass": true
+    },
+    {
+      "id": "C2-13",
+      "cut": -9776,
+      "m": 132,
+      "n": 132,
+      "group": 128,
+      "F": 64,
+      "max": 213898,
+      "entries": 8778,
+      "min": "-2319642",
+      "weighted": "88655",
+      "rank": 0,
+      "pass": true
+    },
+    {
+      "id": "C2-14",
+      "cut": -9776,
+      "m": 94,
+      "n": 94,
+      "group": 128,
+      "F": 64,
+      "max": 213985,
+      "entries": 4465,
+      "min": "158078",
+      "weighted": null,
+      "rank": 0,
+      "pass": true
+    },
+    {
+      "id": "C2-15",
+      "cut": -9776,
+      "m": 73,
+      "n": 73,
+      "group": 128,
+      "F": 64,
+      "max": 214172,
+      "entries": 2701,
+      "min": "5184125",
+      "weighted": null,
+      "rank": 0,
+      "pass": true
+    },
+    {
+      "id": "C2-16",
+      "cut": -9776,
+      "m": 122,
+      "n": 122,
+      "group": 128,
+      "F": 64,
+      "max": 214523,
+      "entries": 7503,
+      "min": "-1406153",
+      "weighted": "138534",
+      "rank": 0,
+      "pass": true
+    },
+    {
+      "id": "C2-17",
+      "cut": -9776,
+      "m": 75,
+      "n": 75,
+      "group": 128,
+      "F": 64,
+      "max": 214172,
+      "entries": 2850,
+      "min": "4876207",
+      "weighted": null,
+      "rank": 0,
+      "pass": true
+    },
+    {
+      "id": "C2-18",
+      "cut": -9776,
+      "m": 97,
+      "n": 97,
+      "group": 128,
+      "F": 64,
+      "max": 214180,
+      "entries": 4753,
+      "min": "-416311",
+      "weighted": "2056864",
+      "rank": 0,
+      "pass": true
+    },
+    {
+      "id": "C2-19",
+      "cut": -9776,
+      "m": 92,
+      "n": 92,
+      "group": 128,
+      "F": 64,
+      "max": 213898,
+      "entries": 4278,
+      "min": "-1004078",
+      "weighted": "503256",
+      "rank": 0,
+      "pass": true
+    },
+    {
+      "id": "C2-20",
+      "cut": -9776,
+      "m": 408,
+      "n": 204,
+      "group": 64,
+      "F": 256,
+      "max": 627884,
+      "entries": 83436,
+      "min": "14311633",
+      "weighted": null,
+      "rank": 0,
+      "pass": true
+    },
+    {
+      "id": "C2-21",
+      "cut": -9776,
+      "m": 376,
+      "n": 188,
+      "group": 64,
+      "F": 256,
+      "max": 627884,
+      "entries": 70876,
+      "min": "-9225918",
+      "weighted": "7811876",
+      "rank": 0,
+      "pass": true
+    },
+    {
+      "id": "C2-22",
+      "cut": -9776,
+      "m": 428,
+      "n": 214,
+      "group": 64,
+      "F": 256,
+      "max": 627884,
+      "entries": 91806,
+      "min": "-33958477",
+      "weighted": "56894",
+      "rank": 0,
+      "pass": true
+    },
+    {
+      "id": "C2-23",
+      "cut": -9776,
+      "m": 388,
+      "n": 194,
+      "group": 64,
+      "F": 256,
+      "max": 627884,
+      "entries": 75466,
+      "min": "16082653",
+      "weighted": null,
+      "rank": 0,
+      "pass": true
+    },
+    {
+      "id": "C2-24",
+      "cut": -9776,
+      "m": 412,
+      "n": 206,
+      "group": 64,
+      "F": 256,
+      "max": 627180,
+      "entries": 85078,
+      "min": "-7398657",
+      "weighted": "26882700",
+      "rank": 0,
+      "pass": true
+    },
+    {
+      "id": "C2-25",
+      "cut": -9776,
+      "m": 372,
+      "n": 186,
+      "group": 64,
+      "F": 256,
+      "max": 624745,
+      "entries": 69378,
+      "min": "-7293644",
+      "weighted": "6783424",
+      "rank": 0,
+      "pass": true
+    },
+    {
+      "id": "C2-26",
+      "cut": -9776,
+      "m": 460,
+      "n": 230,
+      "group": 64,
+      "F": 256,
+      "max": 627170,
+      "entries": 106030,
+      "min": "-19296017",
+      "weighted": "170454",
+      "rank": 0,
+      "pass": true
+    },
+    {
+      "id": "C2-27",
+      "cut": -9776,
+      "m": 356,
+      "n": 178,
+      "group": 64,
+      "F": 256,
+      "max": 624676,
+      "entries": 63546,
+      "min": "19552187",
+      "weighted": null,
+      "rank": 0,
+      "pass": true
+    },
+    {
+      "id": "C2-28",
+      "cut": -9776,
+      "m": 112,
+      "n": 112,
+      "group": 128,
+      "F": 64,
+      "max": 213985,
+      "entries": 6328,
+      "min": "-1458673",
+      "weighted": "674025",
+      "rank": 0,
+      "pass": true
+    },
+    {
+      "id": "C2-29",
+      "cut": -9776,
+      "m": 113,
+      "n": 113,
+      "group": 128,
+      "F": 64,
+      "max": 214172,
+      "entries": 6441,
+      "min": "-1518147",
+      "weighted": "67190",
+      "rank": 0,
+      "pass": true
+    },
+    {
+      "id": "C2-30",
+      "cut": -9776,
+      "m": 113,
+      "n": 113,
+      "group": 128,
+      "F": 64,
+      "max": 213638,
+      "entries": 6441,
+      "min": "-1510550",
+      "weighted": "49650",
+      "rank": 0,
+      "pass": true
+    },
+    {
+      "id": "C2-31",
+      "cut": -9776,
+      "m": 92,
+      "n": 92,
+      "group": 128,
+      "F": 64,
+      "max": 213898,
+      "entries": 4278,
+      "min": "-816655",
+      "weighted": "528226",
+      "rank": 0,
+      "pass": true
+    },
+    {
+      "id": "C2-32",
+      "cut": -9776,
+      "m": 133,
+      "n": 133,
+      "group": 128,
+      "F": 64,
+      "max": 214180,
+      "entries": 8911,
+      "min": "-2671273",
+      "weighted": "51864",
+      "rank": 0,
+      "pass": true
+    },
+    {
+      "id": "C2-33",
+      "cut": -9776,
+      "m": 86,
+      "n": 86,
+      "group": 128,
+      "F": 64,
+      "max": 213898,
+      "entries": 3741,
+      "min": "-618525",
+      "weighted": "1037448",
+      "rank": 0,
+      "pass": true
+    },
+    {
+      "id": "C2-34",
+      "cut": -9776,
+      "m": 86,
+      "n": 86,
+      "group": 128,
+      "F": 64,
+      "max": 214523,
+      "entries": 3741,
+      "min": "1107178",
+      "weighted": null,
+      "rank": 0,
+      "pass": true
+    },
+    {
+      "id": "C2-35",
+      "cut": -9776,
+      "m": 81,
+      "n": 81,
+      "group": 128,
+      "F": 64,
+      "max": 214172,
+      "entries": 3321,
+      "min": "917843",
+      "weighted": null,
+      "rank": 0,
+      "pass": true
+    }
+  ],
+  "census": {
+    "dims": {
+      "0": 822,
+      "1": 800,
+      "2": 816,
+      "5": 800,
+      "6": 800,
+      "10": 816
+    },
+    "stars": {
+      "0": 1,
+      "1": 4,
+      "2": 2,
+      "5": 4,
+      "6": 4,
+      "10": 1
+    },
+    "n": 12870,
+    "unique": 37,
+    "entries": 1105577,
+    "weighted": 27,
+    "direct": 12
+  },
+  "phys": {
+    "L0": "-10046000000000",
+    "U0": "-10035580926978",
+    "L1": "-9797000000000",
+    "U1": "-9786837997387",
+    "C2": "-9776000000000",
+    "gap": [
+      "238580926978",
+      "259162002613"
+    ],
+    "next": "10837997387",
+    "width0": "10419073022",
+    "width1": "10162002613",
+    "rawU": "-40142323707912",
+    "rawL": "-40184000000000",
+    "siteL": "-5023/8000",
+    "nominalED": "-40.1494467",
+    "nominalMiss": "7122992088"
+  }
+}

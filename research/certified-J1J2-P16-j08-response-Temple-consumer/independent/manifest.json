@@ -1,0 +1,10 @@
+{
+  "author": "6c28e353bbc49768570bfa41c9a1907b53b60cab",
+  "path": "research/certified-J1J2-P16-j08-response-Temple-consumer/independent/",
+  "status": "Independent exact PASS",
+  "files": {
+    "research/certified-J1J2-P16-j08-response-Temple-consumer/independent/README.md": "85e42038b4438d6c22280acb237d85da90259557",
+    "research/certified-J1J2-P16-j08-response-Temple-consumer/independent/alternate.js": "f85d4191ae538f90675a7c0902bdedb42f24a1f9",
+    "research/certified-J1J2-P16-j08-response-Temple-consumer/independent/receipt.json": "c55304710b4cfd7c9dcb6bee757e3d9955d9a665"
+  }
+}

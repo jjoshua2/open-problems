@@ -1,0 +1,16 @@
+{
+  "actual": "J1J2/square_16_P_0.8",
+  "path": "research/certified-J1J2-P16-j08-response-Temple-consumer/",
+  "status": "author all gates PASS fixed certificate consumer; historical refined q no optimizer, peer pending",
+  "files": {
+    "verify.js": "4a37413648a8d305db594f29ad26868fe4e6f575",
+    "rows.json": "51b1600933673036e6d7b899fa7fc4a7419df375",
+    "response-rows.json": "6e47d788dd1e6e3687eb43e9a72b6f0ce52e1e0d",
+    "prior-trials.json": "1db2be36df378675ba4f60c5e55f6cd7a259c66f",
+    "prelock.md": "c8c0d738d99b8b6ff1e1c25b9b591a04db7d1047",
+    "source-receipt.json": "b558437eaf84ccf0abb9d728f2a2965f368c7530",
+    "pole-identity.json": "6048b7cb7a9305aa29bbdd1f6a738e101274a5bc",
+    "README.md": "89de173ee28a69b881f1cdf0d9a8088afe8495e0",
+    "official-source.json": "49784d064e5df73777f978a50949fe049e482bd6"
+  }
+}

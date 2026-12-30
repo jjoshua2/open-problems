@@ -1,0 +1,1045 @@
+{
+  "author": "6c28e353bbc49768570bfa41c9a1907b53b60cab",
+  "source": {
+    "actual": "J1J2/square_16_P_0.8",
+    "repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "path": "data/J1J2/square_16_P_0.8.json",
+    "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "49784d064e5df73777f978a50949fe049e482bd6",
+    "pinMainByteEqual": true,
+    "priorGroundAuthor": "52043a97b018898e58a7eced7239e5ae15767b00",
+    "priorGroundPeer": "4a5cf7cbf734462efc05bab81ce71b00034350dd",
+    "priorGroundPeerRows": "273b5304f1c283a5b581f2299d5e169ba6f68a87",
+    "priorMixedTemplePeer": "5baea95348e48b2295b6b890e9a23c79f820a052",
+    "priorResponsePeer": "9c56f77f13e5b2888872485cf855a9a2475d4e5d",
+    "priorResponseRows": "6e47d788dd1e6e3687eb43e9a72b6f0ce52e1e0d",
+    "priorQFIPeer": "2c1ba98b7c3d082bf99f0617657d46796fc157bc",
+    "priorTrials": "1db2be36df378675ba4f60c5e55f6cd7a259c66f",
+    "preclaim": "726dc3bdde6fec57ff2a279256d85f299f1b589e",
+    "reservation": "b42f2317fa00593a24ddf1d14dd0b09c1b9ac9f5",
+    "audit": "e672466aca807db92ed1a4bb8c17359c14c7f9742e7804c6ff28f1edd47f0b6f"
+  },
+  "proof": {
+    "checks": [
+      [
+        "verify.js",
+        "4a37413648a8d305db594f29ad26868fe4e6f575"
+      ],
+      [
+        "rows.json",
+        "51b1600933673036e6d7b899fa7fc4a7419df375"
+      ],
+      [
+        "response-rows.json",
+        "6e47d788dd1e6e3687eb43e9a72b6f0ce52e1e0d"
+      ],
+      [
+        "prior-trials.json",
+        "1db2be36df378675ba4f60c5e55f6cd7a259c66f"
+      ],
+      [
+        "prelock.md",
+        "c8c0d738d99b8b6ff1e1c25b9b591a04db7d1047"
+      ],
+      [
+        "source-receipt.json",
+        "b558437eaf84ccf0abb9d728f2a2965f368c7530"
+      ],
+      [
+        "pole-identity.json",
+        "6048b7cb7a9305aa29bbdd1f6a738e101274a5bc"
+      ],
+      [
+        "README.md",
+        "89de173ee28a69b881f1cdf0d9a8088afe8495e0"
+      ],
+      [
+        "official-source.json",
+        "49784d064e5df73777f978a50949fe049e482bd6"
+      ]
+    ],
+    "score": {
+      "rankAtC2": 2,
+      "entries": 1105577,
+      "oldWidth": "10419075983277",
+      "width": "2",
+      "groundLowerGain": "8638336123533",
+      "matchedWidthGain": "10419075983275",
+      "closurePass": true,
+      "lowerPass": true,
+      "matchedPass": true
+    },
+    "all39": [
+      [
+        "rows/A-C2.json",
+        "5154a0a79804f4196620a51d0ae28f4020530475",
+        4322,
+        true
+      ],
+      [
+        "rows/A-L0.json",
+        "f8ff72de4fa0dce8679432d0c992bc3f59638fd6",
+        4037,
+        true
+      ],
+      [
+        "rows/B-C2.json",
+        "63649eb032cdb65040e5ed118e2f45f976e44f45",
+        3851,
+        true
+      ],
+      [
+        "rows/B-L1.json",
+        "53f7faeffa6b303a9dac096119bad2f8e1538550",
+        3532,
+        true
+      ],
+      [
+        "rows/C2-1.json",
+        "5fc13759c351a777247913eba01aceb03a81248a",
+        916,
+        true
+      ],
+      [
+        "rows/C2-10.json",
+        "3bd64510b5fb53f63e32f869009734167594dd48",
+        14490,
+        true
+      ],
+      [
+        "rows/C2-11.json",
+        "05ac1c09d27538e8ae207f54fa614a7608e07592",
+        11401,
+        true
+      ],
+      [
+        "rows/C2-12.json",
+        "9980a0ad913eb11d1093f421904b4c0fbc5ef974",
+        4797,
+        true
+      ],
+      [
+        "rows/C2-13.json",
+        "a015192c64960cf95082b543a54e7cb8ca6c76d3",
+        4840,
+        true
+      ],
+      [
+        "rows/C2-14.json",
+        "c0a5745fbb5bee0f04392ce4eda5823b67b82fe6",
+        1063,
+        true
+      ],
+      [
+        "rows/C2-15.json",
+        "fd8085ea79c077ae8f42fd465b5e88733b962b82",
+        900,
+        true
+      ],
+      [
+        "rows/C2-16.json",
+        "914b56ef5d2d0352bb08c80ae55f29d8607b8133",
+        4555,
+        true
+      ],
+      [
+        "rows/C2-17.json",
+        "719fd3ced57b700196fe173f58a27ad287fd01c4",
+        914,
+        true
+      ],
+      [
+        "rows/C2-18.json",
+        "7dc2b7a7624e03a3fd13bbc29136299c021ba0af",
+        3741,
+        true
+      ],
+      [
+        "rows/C2-19.json",
+        "bff3edc90d9e689ee0fcd96959988496e1dd879f",
+        3570,
+        true
+      ],
+      [
+        "rows/C2-2.json",
+        "140556782958d18d3eb8670f35255fb47f14902a",
+        912,
+        true
+      ],
+      [
+        "rows/C2-20.json",
+        "aa3f7fe233a008e59d3953156d9fea62f072c3b5",
+        1872,
+        true
+      ],
+      [
+        "rows/C2-21.json",
+        "579b91f5490d09d8005e66db75996860ee9e796f",
+        11984,
+        true
+      ],
+      [
+        "rows/C2-22.json",
+        "779b9bf47ac631810b512298446a56adfbff2d4f",
+        13563,
+        true
+      ],
+      [
+        "rows/C2-23.json",
+        "4ee2480708191892e953adb1c4adc92616ec6259",
+        1793,
+        true
+      ],
+      [
+        "rows/C2-24.json",
+        "35514c61db1cf7635010d3ba2de24c2533cb9ee8",
+        13137,
+        true
+      ],
+      [
+        "rows/C2-25.json",
+        "c0965fe5b601878fa34f90b5f6e6e38f4ac30d6f",
+        11929,
+        true
+      ],
+      [
+        "rows/C2-26.json",
+        "44c6fa03bc2ece363223098d908512a4eccc658b",
+        14500,
+        true
+      ],
+      [
+        "rows/C2-27.json",
+        "426e7745d730e8cb8f6901f6f67c62674e9cf2d4",
+        1683,
+        true
+      ],
+      [
+        "rows/C2-28.json",
+        "25bbd3e03de8ed20a13e46bf2edecc37e759eb76",
+        4238,
+        true
+      ],
+      [
+        "rows/C2-29.json",
+        "86ee7364fe1d1f0a3748707c6b79b4b4066465bd",
+        4249,
+        true
+      ],
+      [
+        "rows/C2-3.json",
+        "c59e4772fa4d10375b838d7a53a18fe03d822241",
+        3566,
+        true
+      ],
+      [
+        "rows/C2-30.json",
+        "66b2f239293bbc91f915c4395c2058ccc6dc5949",
+        4235,
+        true
+      ],
+      [
+        "rows/C2-31.json",
+        "f2aafec99f9f57a187be3fc323cba7fdd0a914d5",
+        3568,
+        true
+      ],
+      [
+        "rows/C2-32.json",
+        "7b6e0d819b7755cd5f3db215e64f5bdf8d7fc2a8",
+        4891,
+        true
+      ],
+      [
+        "rows/C2-33.json",
+        "d2cfda77786f3caa2373ae7b54d0e2a51a388bf5",
+        3368,
+        true
+      ],
+      [
+        "rows/C2-34.json",
+        "2a8f7044d44fc46bc1025920febb56a1aaf0650c",
+        1005,
+        true
+      ],
+      [
+        "rows/C2-35.json",
+        "b473eae956fc19ccbb8c2d0e4f51e3153f9c1fdf",
+        963,
+        true
+      ],
+      [
+        "rows/C2-4.json",
+        "e87970d8f7818c04a73caa9f9bf6a4910b2226a2",
+        987,
+        true
+      ],
+      [
+        "rows/C2-5.json",
+        "19f58a435f5b7f9afef0f9dc8bee5be4c0c3cbac",
+        4107,
+        true
+      ],
+      [
+        "rows/C2-6.json",
+        "d84ddd377539a9905afd63e7ddf45b99d2adc5e3",
+        4111,
+        true
+      ],
+      [
+        "rows/C2-7.json",
+        "32cb6a358e43596f085d3434ac84d4c3ad3d3ddf",
+        964,
+        true
+      ],
+      [
+        "rows/C2-8.json",
+        "06e7ade9b85ebcc0fdb31a15b0b468ab61562595",
+        13124,
+        true
+      ],
+      [
+        "rows/C2-9.json",
+        "eab2576320663d85fac7f1f275dd10766d2dac95",
+        11899,
+        true
+      ]
+    ],
+    "census": {
+      "dims": {
+        "0": 822,
+        "1": 800,
+        "2": 816,
+        "5": 800,
+        "6": 800,
+        "10": 816
+      },
+      "stars": {
+        "0": 1,
+        "1": 4,
+        "2": 2,
+        "5": 4,
+        "6": 4,
+        "10": 1
+      },
+      "n": 12870,
+      "unique": 37,
+      "entries": 1105577,
+      "weighted": 27,
+      "direct": 12
+    },
+    "peer": [
+      {
+        "id": "A-L0",
+        "cut": -10046,
+        "m": 107,
+        "n": 107,
+        "group": 256,
+        "F": 64,
+        "max": 312202,
+        "entries": 5778,
+        "min": "-958052",
+        "weighted": "238790",
+        "rank": 0,
+        "pass": true
+      },
+      {
+        "id": "A-C2",
+        "cut": -9776,
+        "m": 107,
+        "n": 107,
+        "group": 256,
+        "F": 64,
+        "max": 308483,
+        "entries": 5778,
+        "min": "-4616954",
+        "weighted": "4059",
+        "rank": 1,
+        "pass": true
+      },
+      {
+        "id": "B-C2",
+        "cut": -9776,
+        "m": 92,
+        "n": 92,
+        "group": 256,
+        "F": 64,
+        "max": 286946,
+        "entries": 4278,
+        "min": "-2957553",
+        "weighted": "491261",
+        "rank": 1,
+        "pass": true
+      },
+      {
+        "id": "B-L1",
+        "cut": -9797,
+        "m": 92,
+        "n": 92,
+        "group": 256,
+        "F": 64,
+        "max": 287196,
+        "entries": 4278,
+        "min": "-269524",
+        "weighted": "53047",
+        "rank": 0,
+        "pass": true
+      },
+      {
+        "id": "C2-1",
+        "cut": -9776,
+        "m": 75,
+        "n": 75,
+        "group": 128,
+        "F": 64,
+        "max": 214523,
+        "entries": 2850,
+        "min": "1314858",
+        "weighted": null,
+        "rank": 0,
+        "pass": true
+      },
+      {
+        "id": "C2-2",
+        "cut": -9776,
+        "m": 75,
+        "n": 75,
+        "group": 128,
+        "F": 64,
+        "max": 213982,
+        "entries": 2850,
+        "min": "1864096",
+        "weighted": null,
+        "rank": 0,
+        "pass": true
+      },
+      {
+        "id": "C2-3",
+        "cut": -9776,
+        "m": 92,
+        "n": 92,
+        "group": 128,
+        "F": 64,
+        "max": 214179,
+        "entries": 4278,
+        "min": "-1463219",
+        "weighted": "106540",
+        "rank": 0,
+        "pass": true
+      },
+      {
+        "id": "C2-4",
+        "cut": -9776,
+        "m": 84,
+        "n": 84,
+        "group": 128,
+        "F": 64,
+        "max": 214523,
+        "entries": 3570,
+        "min": "1349556",
+        "weighted": null,
+        "rank": 0,
+        "pass": true
+      },
+      {
+        "id": "C2-5",
+        "cut": -9776,
+        "m": 108,
+        "n": 108,
+        "group": 128,
+        "F": 64,
+        "max": 214179,
+        "entries": 5886,
+        "min": "-1394495",
+        "weighted": "77133",
+        "rank": 0,
+        "pass": true
+      },
+      {
+        "id": "C2-6",
+        "cut": -9776,
+        "m": 108,
+        "n": 108,
+        "group": 128,
+        "F": 64,
+        "max": 213523,
+        "entries": 5886,
+        "min": "-1050024",
+        "weighted": "1633359",
+        "rank": 0,
+        "pass": true
+      },
+      {
+        "id": "C2-7",
+        "cut": -9776,
+        "m": 81,
+        "n": 81,
+        "group": 128,
+        "F": 64,
+        "max": 214523,
+        "entries": 3321,
+        "min": "984351",
+        "weighted": null,
+        "rank": 0,
+        "pass": true
+      },
+      {
+        "id": "C2-8",
+        "cut": -9776,
+        "m": 412,
+        "n": 206,
+        "group": 64,
+        "F": 256,
+        "max": 625427,
+        "entries": 85078,
+        "min": "-27918819",
+        "weighted": "6151863",
+        "rank": 0,
+        "pass": true
+      },
+      {
+        "id": "C2-9",
+        "cut": -9776,
+        "m": 372,
+        "n": 186,
+        "group": 64,
+        "F": 256,
+        "max": 627764,
+        "entries": 69378,
+        "min": "-7656373",
+        "weighted": "13145734",
+        "rank": 0,
+        "pass": true
+      },
+      {
+        "id": "C2-10",
+        "cut": -9776,
+        "m": 460,
+        "n": 230,
+        "group": 64,
+        "F": 256,
+        "max": 625480,
+        "entries": 106030,
+        "min": "-27536692",
+        "weighted": "857901",
+        "rank": 0,
+        "pass": true
+      },
+      {
+        "id": "C2-11",
+        "cut": -9776,
+        "m": 356,
+        "n": 178,
+        "group": 64,
+        "F": 256,
+        "max": 627696,
+        "entries": 63546,
+        "min": "-5308749",
+        "weighted": "1542226",
+        "rank": 0,
+        "pass": true
+      },
+      {
+        "id": "C2-12",
+        "cut": -9776,
+        "m": 131,
+        "n": 131,
+        "group": 128,
+        "F": 64,
+        "max": 213638,
+        "entries": 8646,
+        "min": "-2306668",
+        "weighted": "72969",
+        "rank": 0,
+        "pass": true
+      },
+      {
+        "id": "C2-13",
+        "cut": -9776,
+        "m": 132,
+        "n": 132,
+        "group": 128,
+        "F": 64,
+        "max": 213898,
+        "entries": 8778,
+        "min": "-2319642",
+        "weighted": "88655",
+        "rank": 0,
+        "pass": true
+      },
+      {
+        "id": "C2-14",
+        "cut": -9776,
+        "m": 94,
+        "n": 94,
+        "group": 128,
+        "F": 64,
+        "max": 213985,
+        "entries": 4465,
+        "min": "158078",
+        "weighted": null,
+        "rank": 0,
+        "pass": true
+      },
+      {
+        "id": "C2-15",
+        "cut": -9776,
+        "m": 73,
+        "n": 73,
+        "group": 128,
+        "F": 64,
+        "max": 214172,
+        "entries": 2701,
+        "min": "5184125",
+        "weighted": null,
+        "rank": 0,
+        "pass": true
+      },
+      {
+        "id": "C2-16",
+        "cut": -9776,
+        "m": 122,
+        "n": 122,
+        "group": 128,
+        "F": 64,
+        "max": 214523,
+        "entries": 7503,
+        "min": "-1406153",
+        "weighted": "138534",
+        "rank": 0,
+        "pass": true
+      },
+      {
+        "id": "C2-17",
+        "cut": -9776,
+        "m": 75,
+        "n": 75,
+        "group": 128,
+        "F": 64,
+        "max": 214172,
+        "entries": 2850,
+        "min": "4876207",
+        "weighted": null,
+        "rank": 0,
+        "pass": true
+      },
+      {
+        "id": "C2-18",
+        "cut": -9776,
+        "m": 97,
+        "n": 97,
+        "group": 128,
+        "F": 64,
+        "max": 214180,
+        "entries": 4753,
+        "min": "-416311",
+        "weighted": "2056864",
+        "rank": 0,
+        "pass": true
+      },
+      {
+        "id": "C2-19",
+        "cut": -9776,
+        "m": 92,
+        "n": 92,
+        "group": 128,
+        "F": 64,
+        "max": 213898,
+        "entries": 4278,
+        "min": "-1004078",
+        "weighted": "503256",
+        "rank": 0,
+        "pass": true
+      },
+      {
+        "id": "C2-20",
+        "cut": -9776,
+        "m": 408,
+        "n": 204,
+        "group": 64,
+        "F": 256,
+        "max": 627884,
+        "entries": 83436,
+        "min": "14311633",
+        "weighted": null,
+        "rank": 0,
+        "pass": true
+      },
+      {
+        "id": "C2-21",
+        "cut": -9776,
+        "m": 376,
+        "n": 188,
+        "group": 64,
+        "F": 256,
+        "max": 627884,
+        "entries": 70876,
+        "min": "-9225918",
+        "weighted": "7811876",
+        "rank": 0,
+        "pass": true
+      },
+      {
+        "id": "C2-22",
+        "cut": -9776,
+        "m": 428,
+        "n": 214,
+        "group": 64,
+        "F": 256,
+        "max": 627884,
+        "entries": 91806,
+        "min": "-33958477",
+        "weighted": "56894",
+        "rank": 0,
+        "pass": true
+      },
+      {
+        "id": "C2-23",
+        "cut": -9776,
+        "m": 388,
+        "n": 194,
+        "group": 64,
+        "F": 256,
+        "max": 627884,
+        "entries": 75466,
+        "min": "16082653",
+        "weighted": null,
+        "rank": 0,
+        "pass": true
+      },
+      {
+        "id": "C2-24",
+        "cut": -9776,
+        "m": 412,
+        "n": 206,
+        "group": 64,
+        "F": 256,
+        "max": 627180,
+        "entries": 85078,
+        "min": "-7398657",
+        "weighted": "26882700",
+        "rank": 0,
+        "pass": true
+      },
+      {
+        "id": "C2-25",
+        "cut": -9776,
+        "m": 372,
+        "n": 186,
+        "group": 64,
+        "F": 256,
+        "max": 624745,
+        "entries": 69378,
+        "min": "-7293644",
+        "weighted": "6783424",
+        "rank": 0,
+        "pass": true
+      },
+      {
+        "id": "C2-26",
+        "cut": -9776,
+        "m": 460,
+        "n": 230,
+        "group": 64,
+        "F": 256,
+        "max": 627170,
+        "entries": 106030,
+        "min": "-19296017",
+        "weighted": "170454",
+        "rank": 0,
+        "pass": true
+      },
+      {
+        "id": "C2-27",
+        "cut": -9776,
+        "m": 356,
+        "n": 178,
+        "group": 64,
+        "F": 256,
+        "max": 624676,
+        "entries": 63546,
+        "min": "19552187",
+        "weighted": null,
+        "rank": 0,
+        "pass": true
+      },
+      {
+        "id": "C2-28",
+        "cut": -9776,
+        "m": 112,
+        "n": 112,
+        "group": 128,
+        "F": 64,
+        "max": 213985,
+        "entries": 6328,
+        "min": "-1458673",
+        "weighted": "674025",
+        "rank": 0,
+        "pass": true
+      },
+      {
+        "id": "C2-29",
+        "cut": -9776,
+        "m": 113,
+        "n": 113,
+        "group": 128,
+        "F": 64,
+        "max": 214172,
+        "entries": 6441,
+        "min": "-1518147",
+        "weighted": "67190",
+        "rank": 0,
+        "pass": true
+      },
+      {
+        "id": "C2-30",
+        "cut": -9776,
+        "m": 113,
+        "n": 113,
+        "group": 128,
+        "F": 64,
+        "max": 213638,
+        "entries": 6441,
+        "min": "-1510550",
+        "weighted": "49650",
+        "rank": 0,
+        "pass": true
+      },
+      {
+        "id": "C2-31",
+        "cut": -9776,
+        "m": 92,
+        "n": 92,
+        "group": 128,
+        "F": 64,
+        "max": 213898,
+        "entries": 4278,
+        "min": "-816655",
+        "weighted": "528226",
+        "rank": 0,
+        "pass": true
+      },
+      {
+        "id": "C2-32",
+        "cut": -9776,
+        "m": 133,
+        "n": 133,
+        "group": 128,
+        "F": 64,
+        "max": 214180,
+        "entries": 8911,
+        "min": "-2671273",
+        "weighted": "51864",
+        "rank": 0,
+        "pass": true
+      },
+      {
+        "id": "C2-33",
+        "cut": -9776,
+        "m": 86,
+        "n": 86,
+        "group": 128,
+        "F": 64,
+        "max": 213898,
+        "entries": 3741,
+        "min": "-618525",
+        "weighted": "1037448",
+        "rank": 0,
+        "pass": true
+      },
+      {
+        "id": "C2-34",
+        "cut": -9776,
+        "m": 86,
+        "n": 86,
+        "group": 128,
+        "F": 64,
+        "max": 214523,
+        "entries": 3741,
+        "min": "1107178",
+        "weighted": null,
+        "rank": 0,
+        "pass": true
+      },
+      {
+        "id": "C2-35",
+        "cut": -9776,
+        "m": 81,
+        "n": 81,
+        "group": 128,
+        "F": 64,
+        "max": 214172,
+        "entries": 3321,
+        "min": "917843",
+        "weighted": null,
+        "rank": 0,
+        "pass": true
+      }
+    ]
+  },
+  "exact": {
+    "char": 308880,
+    "words": 12870,
+    "bonds": 64,
+    "dimensions": [
+      107,
+      92
+    ],
+    "conflicts": [
+      0,
+      994
+    ],
+    "results": {
+      "initial": [
+        {
+          "n": "5138084187031359201691927481231081472000",
+          "hh": "-1031273193371618219243352843479874011136000",
+          "hh2": "207014601628534687759512453582460268052480000",
+          "delta": "134051745275275593543472357582670594246448748868245118986268466207799640064000000",
+          "plusNorm": "0",
+          "minusNorm": "0",
+          "af": "439296"
+        },
+        {
+          "n": "5218808497221802188927233075284279296000",
+          "hh": "-1021512666034001040621439886986580066304000",
+          "hh2": "199947579495154144600000235035713035304960000",
+          "delta": "349687660856244314723381465309439526035259050668030170112137887744000000",
+          "plusNorm": "0",
+          "minusNorm": "0",
+          "af": "439296"
+        }
+      ],
+      "refined": [
+        {
+          "n": "240616908446640160255208973560",
+          "hh": "-48303178650455591216729553372544",
+          "hh2": "9696729472589183237188318252278016",
+          "delta": "8564527401300489460238647270660225024",
+          "plusNorm": "8768",
+          "minusNorm": "8768",
+          "af": "439296"
+        },
+        {
+          "n": "243783455702703954989925246464",
+          "hh": "-47717383748136878193409249099264",
+          "hh2": "9340046088048387615999294967635456",
+          "delta": "8554003790149624669554635288779685888",
+          "plusNorm": "7424",
+          "minusNorm": "7424",
+          "af": "439296"
+        }
+      ]
+    },
+    "arms": {
+      "raw": {
+        "raw": [
+          [
+            "-10084484126110028",
+            "-10035580926978338"
+          ],
+          [
+            "-9786838000349299",
+            "-9786837997387684"
+          ]
+        ],
+        "selected": [
+          [
+            "-10046000000000000",
+            "-10035580926978338"
+          ],
+          [
+            "-9786838000349299",
+            "-9786837997387684"
+          ]
+        ],
+        "gap": [
+          "248742926629039",
+          "259162002612316"
+        ],
+        "width": "10419075983277"
+      },
+      "fresh": {
+        "raw": [
+          [
+            "-10037361663876467",
+            "-10037361663876466"
+          ],
+          [
+            "-9786837997392375",
+            "-9786837997392374"
+          ]
+        ],
+        "selected": [
+          [
+            "-10037361663876467",
+            "-10037361663876466"
+          ],
+          [
+            "-9786837997392375",
+            "-9786837997392374"
+          ]
+        ],
+        "gap": [
+          "250523666484091",
+          "250523666484093"
+        ],
+        "width": "2"
+      },
+      "oldGlobal": {
+        "raw": [
+          [
+            "-10088788607590473",
+            "-10035580926978338"
+          ],
+          [
+            "-9786838000349299",
+            "-9786837997387684"
+          ]
+        ],
+        "selected": [
+          [
+            "-10046000000000000",
+            "-10035580926978338"
+          ],
+          [
+            "-9786838000349299",
+            "-9786837997387684"
+          ]
+        ],
+        "gap": [
+          "248742926629039",
+          "259162002612316"
+        ],
+        "width": "10419075983277"
+      },
+      "newGlobal": {
+        "raw": [
+          [
+            "-10037361663876467",
+            "-10037361663876466"
+          ],
+          [
+            "-9786837997392375",
+            "-9786837997392374"
+          ]
+        ],
+        "selected": [
+          [
+            "-10037361663876467",
+            "-10037361663876466"
+          ],
+          [
+            "-9786837997392375",
+            "-9786837997392374"
+          ]
+        ],
+        "gap": [
+          "250523666484091",
+          "250523666484093"
+        ],
+        "width": "2"
+      }
+    }
+  }
+}

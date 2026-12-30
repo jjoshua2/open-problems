@@ -2628,3 +2628,12 @@ Actual `Hubbard/square_16_P_4_2`, periodic4×4 N8 fixed4+4 U2,t1 source86f32a22b
 | Instance | Physical certified upper | Storage total upper | Witness |
 |---|---:|---:|---|
 | Hubbard/square_16_P_4_2 | −18.440085425596/16 t/site | −18440085425596/1000000000000 = −18.440085425596t | Weighted rank4 full signed pure trial |
+
+
+## Actual J1J2 P16 j=.8 retrospective refined response-q upper and exact Temple enclosure (December 30 UTC)
+
+Same literal `J1J2/square_16_P_0.8`, physical J1 and Pauli total×4. Prior independently audited response q already supplied stronger physical full N/H/H² moments but was not registered as an upper. Fixed independently verified exact Temple consumer, no new q/refinement. Retrospective stronger ground ray U−10.037361663876466 J1 total (previous U−10.035580926978338; gain .001780736898128 J1 from registered rounded upper). New strict full Temple interval [−10.037361663876467,−10.037361663876466], full gap [.250523666484091,.250523666484093] from new consumer. Nonzero tiny refined ladder norms acknowledged; no trial spin-purity assertion; exact spatial irreps and full spectral poles. No fresh optimizer, numerical ED equality, phase or leaderboard record. [Independent FULL PASS](research/certified-J1J2-P16-j08-response-Temple-consumer/independent/README.md).
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| J1J2/square_16_P_0.8 | -5018680831938233/8000000000000000 J/site | -5018680831938233/125000000000000 | Historical independently audited response q; stronger registered full Rayleigh |

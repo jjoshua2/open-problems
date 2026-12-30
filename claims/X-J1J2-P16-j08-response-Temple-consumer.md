@@ -2,7 +2,7 @@
 item: X-J1J2-P16-j08-response-Temple-consumer
 agent: Dot / molecular_independent
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T00:52Z
 branch: research-index
 index_commit: 726dc3bdde6fec57ff2a279256d85f299f1b589e
@@ -16,3 +16,5 @@ budget: 2 cores/12min/2GiB, at most 4×12870 full words/4×823680 labeled bond a
 ---
 
 **Overlap check.** Actual postclose audit e90744b→726dc3bdde6fec57ff2a279256d85f299f1b589e SHA86544564fd1d52bacf0fc9b0e586bfe751a7d44286d87d60805593872b242072 edited claim/new log clean. Full literal prior energy, response, QFI/synthesis and claim trees checked; no active j=.8 P16 claim, J1J2 sampled owners larger or different fixed coupling controls. Normalized cubics small spin panel not this true ground spectral proof; no blind trial exposure. Official pin/default SHA49784d064e5df73777f978a50949fe049e482bd6. Cross-proof reuse exact earlier q and moments, not new optimization, no public post.
+
+**Progress.** Independent FULL PASS exact archived moments, all39 raw PSD blobs and prior independently qualified pole proofs verified by identity (no fresh independent factorization). Alternate full H20/256 group/308880 character checks, refined q small nonzero S± norms8768/7424; exact full reducing A1/B1 and global C2 valid Temple, no trial spin purity assertion. Ground[−10.037361663876467,−10.037361663876466], first[−9.786837997392375,−9.786837997392374], full gap[.250523666484091,.250523666484093] J1 width2e−15. Ground lower gain .008638336123533, matched width gain .010419075983275, all material gates PASS. Old q matched controls retain prior active interval; global ground−9.797 refined yields same ticks. Archived ray upper is retrospective stronger evidence; newly computed strict lower/gap is prospective fixed certificate consumer. No new q/optimization, phase, ED equality or record. Author6c28e353bbc49768570bfa41c9a1907b53b60cab peer16c7a3c7cb0ff882d1993ba37cd4d76b03e8478e.

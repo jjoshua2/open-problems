@@ -8787,3 +8787,12 @@ Actual Holstein/chain_8_A_f4_w1_g1.5, signed AP fixed4 spinless, t=ω=1, g=3/2, 
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Holstein/chain_8_A_f4_w1_g1.5 | -11.55 t total | -11.55 | HOLSTEIN-AP8-REL-M6-RANK78-FULL-OSCILLATOR | ready; independently verified full oscillator lower, fixed rank7+8 split, +0.20 t |
+
+
+## Actual J1J2 P16 j=.8 archived-response Temple ground and gap precision (December 30 UTC)
+
+Actual `J1J2/square_16_P_0.8`, periodic4×4 spin-half j=.8, physical total J1, raw Pauli total×4, literal source49784d064e5df73777f978a50949fe049e482bd6. Previous independently audited unique physical A1 ground, B1 first and third pole C2−9.776; active L−10.046. Earlier independently refined response-q exact moments, fixed prospective Temple consumer (no q optimization); full reducing A1/B1 even though refined q have small nonzero spin raising norms, full-sector global third pole valid. Independent exact literal graph/moments across all four full12870 words, all39 prior exact pole blobs and independent proof receipts preserved. New strict full ground lower **−10.037361663876467 J1 total**, U−10.037361663876466, first [−9.786837997392375,−9.786837997392374], full gap [.250523666484091,.250523666484093] J1. Ground gain .008638336123533, matched old controls retain earlier interval, material PASS. No new q, no exact ED equality, actual phase or leaderboard record. [Independent FULL PASS](research/certified-J1J2-P16-j08-response-Temple-consumer/independent/README.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| J1J2/square_16_P_0.8 | -10037361663876467/16000000000000000 J/site | -10037361663876467/250000000000000 | J1J2-P16-J08-RESPONSE-TEMPLE-FULL-DOMAIN | ready; independently verified strict full finite ground lower, reused prior reducing-sector witness and exact pole |

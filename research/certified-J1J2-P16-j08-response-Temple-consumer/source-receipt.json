@@ -1,0 +1,19 @@
+{
+  "actual": "J1J2/square_16_P_0.8",
+  "repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+  "path": "data/J1J2/square_16_P_0.8.json",
+  "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "sha": "49784d064e5df73777f978a50949fe049e482bd6",
+  "pinMainByteEqual": true,
+  "priorGroundAuthor": "52043a97b018898e58a7eced7239e5ae15767b00",
+  "priorGroundPeer": "4a5cf7cbf734462efc05bab81ce71b00034350dd",
+  "priorGroundPeerRows": "273b5304f1c283a5b581f2299d5e169ba6f68a87",
+  "priorMixedTemplePeer": "5baea95348e48b2295b6b890e9a23c79f820a052",
+  "priorResponsePeer": "9c56f77f13e5b2888872485cf855a9a2475d4e5d",
+  "priorResponseRows": "6e47d788dd1e6e3687eb43e9a72b6f0ce52e1e0d",
+  "priorQFIPeer": "2c1ba98b7c3d082bf99f0617657d46796fc157bc",
+  "priorTrials": "1db2be36df378675ba4f60c5e55f6cd7a259c66f",
+  "preclaim": "726dc3bdde6fec57ff2a279256d85f299f1b589e",
+  "reservation": "b42f2317fa00593a24ddf1d14dd0b09c1b9ac9f5",
+  "audit": "e672466aca807db92ed1a4bb8c17359c14c7f9742e7804c6ff28f1edd47f0b6f"
+}
