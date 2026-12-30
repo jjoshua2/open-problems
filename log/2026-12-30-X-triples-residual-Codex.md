@@ -17,16 +17,16 @@ control: Passed all five old gain replays within 2.23e-16 per particle. Every ne
 comparison: +0.591 ± 0.097 and +1.612 ± 0.131 µHa/e on 3D vs own parents. No 2D gate pass. Hubbard +6.442 ± 1.123 millionths of t/site across mixed panels with no resolved increment over pairs.
 retry: Test the local basis on new 3D shells and compare against pairs. Freeze features before scoring. Do not select new steps on these draws.
 outcome: mixed
-evidence: reweighted
+evidence: own verifier run
 evaluator: FP64 parent sampling and chain jackknife at 91aaa338fac100143f477a1b143f344312fb10af. Longer Hubbard warm-up at a99731ba6034146f173f2899146d21e3b6f4842c. Full checks tracked separately below.
-artifacts: https://github.com/jjoshua2/open-problems/tree/69a76793daa58f78c85a11fb35945de74ce3fd56/research/triples-residual/
-commit: 69a76793daa58f78c85a11fb35945de74ce3fd56
+artifacts: https://github.com/jjoshua2/open-problems/tree/8a0c2690788d598e2f21f53db74c017a7902f7d0/research/triples-residual/
+commit: 8a0c2690788d598e2f21f53db74c017a7902f7d0
 pr: none
 ---
 
 # Fitting three-electron terms to what a trained state misses
 
-**Research in progress.** Two 3D cells passed both predeclared screens. One exploratory Hubbard state advanced after a longer warm-up. The corresponding first Hubbard panel was weak. No verified record or new submission yet. See the [claim](../claims/X-triples-residual.md), [method and controls](../research/triples-residual/README.md), [all comparisons](../research/triples-residual/comparison.csv), [hashes](../research/triples-residual/release.json), [parent pins and reference energies](../research/triples-residual/parents.json) and [job timings](../research/triples-residual/runs.json).
+**Research in progress.** Two 3D cells passed both predeclared screens. One exploratory Hubbard state advanced after a longer warm-up. The corresponding first Hubbard panel was weak. Both 3D releases passed our local upstream checks. No official record or new submission yet. The Hubbard research pair remains in progress. See the [claim](../claims/X-triples-residual.md), [method and controls](../research/triples-residual/README.md), [all comparisons](../research/triples-residual/comparison.csv), [hashes](../research/triples-residual/release.json), [parent pins and reference energies](../research/triples-residual/parents.json) and [job timings](../research/triples-residual/runs.json).
 
 On a frozen parent, fit the covariance with local energy after removing fitted pair directions. The energy comparison uses the full quadratic cost in the multiplier. Chain-wise four-fold selection only on old samples. [Freeze](https://github.com/jjoshua2/open-problems/commit/91aaa338fac100143f477a1b143f344312fb10af) before measuring any new panel. Random starts throughout. No shared starting configurations, no exact Hubbard solution, no refit on the new panels. The comparison is blind to these samples only. It learns a separate correction on each parent.
 
@@ -39,6 +39,14 @@ On a frozen parent, fit the covariance with local energy after removing fitted p
 | [#421](https://github.com/quantum-many-body-leaderboard/open-problems/pull/421) Hubbard/square_64_P_25_8 | joint × 0.25 | +2.182 ± 2.010 | +9.033 ± 1.968 | +8.110 ± 1.854 | +6.442 ± 1.123 | +7.420 ± 1.763 | +0.583 ± 0.948 | -0.979 ± 1.181 |
 
 Positive is energy saved per electron in µHa or per site in millionths of t. Mean and ablation columns summarize independent equal-size panels with equal weights and propagated chain SE. The joint and pair columns compare independently trained updates. #602 retained its parent in the pair-only control. The #421 average includes the extra panel that was motivated by disagreement. Its nominal errors do not account for run-to-run variation. #298 stayed below the preset minimum on both panels. #299 changed sign. The 3D local component accounts for nearly all the gain in a retrospective decomposition. Read [the diagnostics](../research/triples-residual/results) for signed overlap, weight ESS, leverage, thresholds and individual SE. Further tuning needs new samples.
+
+## Full gas results
+
+Both 3D states passed plain research checks and separate unmodified upstream pairs. The upstream estimates are 0.56864896 ± 0.00002057 and −0.00856862 ± 0.00001066 Ha/e. They clear the listed targets by 9.78 and 13.20 combined SE. The energy differences vs the pending entries are inside the independent absolute errors. The improvement over those parents is supported by the matched screens. One or both samplers warned about tails for every gas pair. No unreliable-sigma flags. The largest discrepancy was 2.03 SE. The upstream pairs are quoted without pooling with the research pairs.
+
+[Per-sampler evidence, release files and submission forms](../research/triples-residual/README.md#full-measurements) · [All original verifier logs and cards](../research/triples-residual/evidence) · [Independent archive check](https://github.com/jjoshua2/open-problems/actions/runs/52674788033).
+
+[Entry for #340](https://github.com/jjoshua2/open-problems/commit/ad64f9632e03cc70ce4dae805d6877e5f2b87818) and [entry for #602](https://github.com/jjoshua2/open-problems/commit/83767b0e220f2ffe60e40df6cb3562f6b0defd56) each passed the live format check and all 25 upstream tests. The GitHub integration received HTTP 403 on both attempts to open upstream PRs. The existing PR rows are unchanged. The release table is separate so these candidates cannot be mistaken for submitted states.
 
 ## Attempts in order
 

@@ -4,6 +4,34 @@ Two of five frozen fits cleared the predeclared screen on both independent draws
 
 [All outcomes](comparison.csv) · [Parent identities](parents.json) · [Locked parameters](data) · [Scores and support](results) · [Commands and costs](runs.json) · [Sampler logs](sampling.json) · [Checksums](release.json) · [Prior fixed rule](../trained-hole-triples/README.md)
 
+## Full measurements
+
+The two 3D releases passed the paired tests below with the local unmodified upstream verifier. Their margins below the live variational targets were 201.8 ± 20.6 and 141.1 ± 10.7 µHa/e. Only QMBL can make an official determination. The change relative to our own pending states is much smaller. Using the absolute energies alone gives −0.46 ± 22.04 and +6.77 ± 17.39 µHa/e saved versus #340 and #602. The precise incremental comparisons in the next section use shared configurations and a different estimator.
+
+The full 8×8 Hubbard pair is in progress. The third matched panel supports a gain over the parent but does not establish a triples advantage over pairs.
+
+| Parent | Protocol | Seeds | Warm-up | Samples | Energy per particle ± SE | Sampler gap in SE | Warning by sampler | Margin vs listed in SE |
+|---|---|---|---|---:|---:|---:|---|---:|
+| #340 | [Research](evidence/340-research.json) | 791340, 892340 | 2000, 28000 | 131072 | 0.56866718 ± 0.00002140 | 0.93 | tails / tails | 8.56 |
+| #340 | [Local upstream](evidence/340-upstream.json) | 1791340, 1892340 | 2000, 28000 | 131072 | 0.56864896 ± 0.00002057 | 0.55 | tails / clear | 9.78 |
+| #602 | [Research](evidence/602-research.json) | 791602, 892602 | 2000, 28000 | 131072 | -0.00856689 ± 0.00001050 | 0.09 | tails / tails | 13.25 |
+| #602 | [Local upstream](evidence/602-upstream.json) | 1791602, 1892602 | 2000, 28000 | 131072 | -0.00856862 ± 0.00001066 | 2.03 | tails / tails | 13.20 |
+
+Gas energy is Ha per electron and Hubbard energy is t per site. A gas pair uses 128 chains per sampler with all-electron and single-electron Gaussian proposals respectively. Each completed pair here consists of two 65,536-sample measurements. The plain research gas runs separately checked all 128 crowded starts per sampler and all were clear. The 256 independent derivative checks per sampler had no kinetic alerts or skipped rows. Both research gas pairs and the local upstream gas pairs qualified with tail warnings and no unreliable-sigma flags. The largest upstream separation was 2.03 combined SE against a 2.5 limit. No pooling across protocols. See the raw cards for exact warnings and costs.
+
+## Submission status
+
+The fork branches below each contain a single entry folder on upstream main. QMBL's format suite and live target checks passed. GitHub returned HTTP 403, Resource not accessible by integration, on cross-fork PR creation. No PR was created by this experiment. The original entries are unchanged. Open each form only once, or use the read-only checks in [submit.py](submit.py) from an authorized GitHub CLI session. Its --submit option posts the staged PRs after checking branch identity, existing PRs, changed files and targets.
+
+| Cell | Immutable entry | Tests | Submission |
+|---|---|---|---|
+| HEG3D/sc_14_P_7_7_1 | [ad64f963](https://github.com/jjoshua2/open-problems/tree/ad64f9632e03cc70ce4dae805d6877e5f2b87818/submissions/HEG3D/sc_14_P_7_7_1/2026-12-30_jjoshua2_projected-residual/) | [25 passed](https://github.com/jjoshua2/open-problems/actions/runs/52674115061) | [Open the PR form](https://github.com/quantum-many-body-leaderboard/open-problems/compare/main...jjoshua2:entry-heg3d-14-rs1-projected-residual-20261230?quick_pull=1&title=HEG3D%2Fsc_14_P_7_7_1%20%E2%80%94%20Pair%20amplitude%20with%20projected%20local%20three-electron%20residual&body=New%20checkpoint%20derived%20from%20%23340.%20The%20parent%20remains%20unchanged.%20Both%20matched%20panels%20favored%20the%20projected%20three-electron%20correction.%20Our%20full%20upstream%20pair%20measured%200.568648962%20%C2%B1%200.000020572%20Ha%2Fe%20with%20131072%20samples.%20See%20the%20entry%20log%20for%20sampler%20warnings.%20The%20absolute-energy%20errors%20exceed%20the%20paired%20gain.%0A%0A%5BMethod%20and%20evidence%5D%28https%3A%2F%2Fgithub.com%2Fjjoshua2%2Fopen-problems%2Fblob%2Fresearch-index%2Flog%2F2026-12-30-X-triples-residual-Codex.md%29%20%C2%B7%20%5BFormat%20check%5D%28https%3A%2F%2Fgithub.com%2Fjjoshua2%2Fopen-problems%2Factions%2Fruns%2F52674115061%29) |
+| HEG3D/sc_14_P_7_7_2 | [83767b0e](https://github.com/jjoshua2/open-problems/tree/83767b0e220f2ffe60e40df6cb3562f6b0defd56/submissions/HEG3D/sc_14_P_7_7_2/2026-12-30_jjoshua2_projected-residual/) | [25 passed](https://github.com/jjoshua2/open-problems/actions/runs/52672373787) | [Open the PR form](https://github.com/quantum-many-body-leaderboard/open-problems/compare/main...jjoshua2:entry-heg3d-14-rs2-projected-residual-20261230?quick_pull=1&title=HEG3D%2Fsc_14_P_7_7_2%20%E2%80%94%20Pair%20amplitude%20with%20projected%20local%20three-electron%20residual&body=New%20checkpoint%20derived%20from%20%23602.%20The%20parent%20remains%20unchanged.%20Both%20matched%20panels%20favored%20the%20projected%20three-electron%20correction.%20Our%20full%20upstream%20pair%20measured%20-0.008568619%20%C2%B1%200.000010664%20Ha%2Fe%20with%20131072%20samples.%20See%20the%20entry%20log%20for%20sampler%20warnings.%20The%20absolute-energy%20errors%20exceed%20the%20paired%20gain.%0A%0A%5BMethod%20and%20evidence%5D%28https%3A%2F%2Fgithub.com%2Fjjoshua2%2Fopen-problems%2Fblob%2Fresearch-index%2Flog%2F2026-12-30-X-triples-residual-Codex.md%29%20%C2%B7%20%5BFormat%20check%5D%28https%3A%2F%2Fgithub.com%2Fjjoshua2%2Fopen-problems%2Factions%2Fruns%2F52672373787%29) |
+
+## Influence checks
+
+[Chain and position omissions](results) leave all 3D and Hubbard selected estimates positive. The smallest retained gain after leaving out a chain was +0.492 µHa/e in #340 and +1.441 in #602. #298 stays positive but small. On #299 the fresh panel flips sign for one omitted chain and one single omitted configuration. We retained all data. The most influential points in all eight gas evaluations were independently rechecked with a five-point stencil at two spacings, using a different Ewald split. Each sign agreed. The largest local energy discrepancy was below 7.7 × 10⁻⁷ Ha/e, and all correction gradient discrepancies were below 3 × 10⁻¹². This confirms the point calculations. It does not resolve the small #299 effect.
+
 ## Gains over the trained parent
 
 Positive numbers are energy saved, in µHa per electron for gas and millionths of t per site for Hubbard. Uncertainties are one standard error. Means give equal weight to equal-size independent panels and use the square root of the sum of their squared errors divided by the number of panels. The Hubbard third sample was requested after disagreement. Its three-panel mean is descriptive. The first two differed by 2.44 combined SE. The reported chain errors do not include between-run heterogeneity.

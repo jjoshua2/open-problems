@@ -52,3 +52,45 @@ assert count==len(rows)==264
 for f,h in read("release.json")["sha256"].items():
     assert digest(f)==h,f
 print("Checked",count,"comparisons and every release digest")
+
+# These files contain the original plan, logs, raw cards and summary as strings.
+for path in sorted(Path("evidence").glob("*.json")):
+    archive=read(path)
+    plan=json.loads(archive["plan.json"])
+    q=json.loads(archive["summary.json"])
+    if not q["passed"]:
+        print("Retained failed attempt",path,q)
+        continue
+    r=json.loads(archive["entry.json"])
+    a,b=[json.loads(archive[k+".json"]) for k in ("first","second")]
+    assert r["verified"] and r["claim_ready"] and r["new_record"]
+    assert a["state_hash"]==b["state_hash"] and a["variant"]!=b["variant"]
+    assert json.loads(archive["logpsi.log"])["pass"]
+    assert [a["seed"],b["seed"]]==plan["seeds"]
+    assert a["seed"]!=b["seed"] and q["agreement_sigmas"]<=2.5
+    assert not q.get("unreliable_sigma_seeds") and not q.get("burn_cap_seeds")
+    pr=path.name.split("-")[0];m=parents[pr]
+    assert q["mode"]!="accelerated" and r["instance_id"]==m["id"]
+    assert r["energy_per_site"]==q["energy_per_site"] and r["sigma_per_site"]==q["sigma_per_site"]
+    assert r["target"]["energy_per_site"]-r["energy_per_site"]>2*math.hypot(r["target"]["sigma_per_site"],r["sigma_per_site"])
+    if pr=="421":root="entry"
+    elif "upstream" in path.name:root="release/"+pr
+    else:root="entries/"+pr
+    params=digest(root+"/params.npz") if not root.startswith("entries/") else m["sha"]
+    assert " ".join(["ENTRY",pr,digest(root+"/state.py"),params,locked[pr]]) in archive["package.log"]
+    for c in (a,b):
+        assert c["qualified"] and c["n_samples"]>=65536 and c["n_burn"]>0
+        assert c["instance_id"]==m["id"] and c["status"] in ["pass","warn"]
+        assert all(g["status"] in ["pass","warn"] for g in c["gates"])
+        assert all(g.get("pass") or g.get("status") in ["pass","warn"] for g in c["physics_gates"])
+    print(path, q["mode"], q["energy_per_site"], q["warnings"])
+for pr in parents:
+    for phase,o in read(f"results/{pr}-omissions.json").items():
+        v=read(f"results/{pr}-{phase}.json")
+        assert abs(o["gain"]-v["arms"]["selected"]["gain"])<1e-12
+        assert o["chain_flips"]==o["point_flips"]==int(pr=="299" and phase=="fresh")
+        if pr!="421":
+            worst=read(f"results/{pr}-position.json")[phase]
+            assert worst["ix"]==o["point_index"]
+            assert all(x["sign"] and x["grad_err"]<1e-7 and abs(x["energy"]-worst["energy"])<1e-5 for x in worst["checks"])
+print("Deletion checks agree")
