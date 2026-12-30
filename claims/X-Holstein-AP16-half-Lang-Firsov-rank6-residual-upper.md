@@ -2,7 +2,7 @@
 item: X-Holstein-AP16-half-Lang-Firsov-rank6-residual-upper
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T22:12Z
 branch: research-index
 index_commit: caa5f8ff416a7866b406185c1cb78b5fee4a2f02
@@ -16,3 +16,5 @@ budget: 2CPU15min1.5GiB each author/peer including preflight, initial≥2.5GiB a
 ---
 
 Fresh start/audit ffb2fa9da68060e5a8e5482d5f3d1f4b2beb5dc0bddeeca59170a668e19803ad current caa5f8ff no conflicts, all matching prior claims done, not blind. No numerical candidate or enumeration before prospective reservation. [Frozen design](../research/certified-Holstein-AP16-half-Lang-Firsov-rank6-residual-upper/DESIGN.md) and independent review. External submission held.
+
+Independent exact full physical replay PASS, certified upper −22.657569777641t, directed gain .016946034912t. [Evidence](../research/certified-Holstein-AP16-half-Lang-Firsov-rank6-residual-upper/RESULT.md). Stop fixed rank6 trial.

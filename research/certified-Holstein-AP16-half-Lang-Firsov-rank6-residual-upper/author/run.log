@@ -1,0 +1,5 @@
+Exact Weyl P reverse/factorial checks PASS L 1342177280 maxPL 7067727360 signed128 row bound 895153639032442847232000000000000000
+Census 30018404 rep rows 928361688 raw links 1136973248 memory 76.2396s
+Forecast 428.802 remaining 815.904
+Frozen B6 21830340 rows, cross exact
+All exact split cross/reverse/self moments verified

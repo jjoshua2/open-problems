@@ -1,0 +1,5 @@
+pre-action exact census total raw 928361688 rank6 21830340 physical 698377680
+preflight fixed B sample 0.0971354 conservative forecast 378.85
+B6 done 21830340 zero 46 max 13356025744 seconds 33.9566
+reverse split cross exact match seconds 46.5863
+complete independent B6 split cross/self moments and total raw 928361688 seconds 63.3136

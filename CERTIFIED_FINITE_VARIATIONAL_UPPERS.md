@@ -3016,3 +3016,11 @@ Independent exact full physical Rayleigh, uniform coherent and full relative fac
 | Instance | Physical certified upper | Storage total upper | Witness |
 |---|---:|---:|---|
 | Holstein/chain_4_P_e4_w4_g2 | -10.291988663597 t total | -10.291988663597 | [Independent exact full infinite Rayleigh](research/certified-Holstein-spinful-P4-M18-spectroscopy/RESULT.md) |
+
+## AP16 half Lang–Firsov full rank6 residual exact full oscillator upper (December 30 UTC)
+
+**Certified full infinite physical Rayleigh upper −22.657569777641t**, guaranteed improvement .0169460349112954t, directed .016946034912t, vs prior independent rank5 upper−22.640623742729t. Both material .01 and strict secondary PASS. Combined with distinct independent lower−23.335842t, rigorous width **0.678272222359t**. Nominal stochastic VMC−22.656±.0032 central value higher by .001569777641t, within uncertainty; no statistical/official record; GFMC−22.664±.016 central still lower. No new variance, lower, pole, phase, FP32 or exact ground equality. Exact moments and directed Taylor bounds in immutable receipts.
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Holstein/chain_16_A_f8_w1_g1.5 | -22.657569777641 t total | -22.657569777641 t | [Independent exact directed infinite oscillator Rayleigh](research/certified-Holstein-AP16-half-Lang-Firsov-rank6-residual-upper/RESULT.md) |

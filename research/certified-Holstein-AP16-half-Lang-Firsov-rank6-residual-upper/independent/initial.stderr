@@ -1,0 +1,1 @@
+audit: audit.cpp:40: int main(): Assertion `pin>>L' failed.
