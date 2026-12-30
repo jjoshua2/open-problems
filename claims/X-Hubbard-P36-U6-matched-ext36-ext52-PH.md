@@ -2,7 +2,7 @@
 item: X-Hubbard-P36-U6-matched-ext36-ext52-PH
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T22:39Z
 branch: research-index
 index_commit: ca02c78ad375dda3dd20aece57ced5dde9b75577
@@ -16,3 +16,5 @@ budget: 2CPU15min1.5GiB process group total author both sequential arms, aggrega
 ---
 
 Fresh audit77a9b72a15ef78635a42f74685fb1a7881df6779f50013af07493ddca990af38 at actualca02c78a unrelated magnet claim wording deficiencies but no target overlap; exact row only closed prior HFDS. Matched experiment explicitly reserves both controls before any numeric candidate/census. [Frozen design](../research/certified-Hubbard-P36-U6-matched-ext36-ext52-PH/DESIGN.md) and independent review. No external submission.
+
+Independent exact proof replay PASS both candidates; all scientific gates NONWIN, no incumbent change. [Evidence](../research/certified-Hubbard-P36-U6-matched-ext36-ext52-PH/RESULT.md). Both authored arms retained, do not rerun this fixed comparison.
