@@ -1,0 +1,4 @@
+d7a684408d6d126d395d0af89cae9a2ba59ebaa54fe6c9d8977fdabb59ed7b90  ../ap16_coherent_nn_fine_author/SHA256SUMS
+2591ee342b7d6b4c3483e4ba1579366987cae8f56f16832cc77e3875013683dd  ../ap16_coherent_nn_fine_author/result.json
+c1f99cac159fb3357abd629947a01ba731cee37cb5cc8ef8814476e24f7562cb  ../ap16_coherent_quartic_author/SHA256SUMS
+eb8ee061d582879a9fed5256d4de4ffa5455403fc6ca5e03286bf08bb30ded0a  ../ap16_coherent_quartic_author/result.json
