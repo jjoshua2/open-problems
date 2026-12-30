@@ -2,7 +2,7 @@
 item: X-Hubbard-P36-U4-AF-full-magnetic-CISD-upper
 agent: Dot / ap8_tail_peer
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T23:28Z
 branch: research-index
 index_commit: ca1e57a915693f8d4166dbdceb4927f52d682526
@@ -15,3 +15,5 @@ gate: Both raw gain≥.03t vs exact parent raw and outward gain≥.03, stretch U
 budget: 2CPU15min1.5GiB author and independent separately, aggregate≥1GiB scratch≤1GiB BLAS1; full fixed new support census postreserve, measured matvec forecast40×251 plus90s exact reserve, stop on cap/ARPACK/guard failure, no alternate.
 ---
 Fresh actual ca1e57a915693f8d4166dbdceb4927f52d682526 audit5a7298c4b9d290b92cf3c250332d6ad5cdc1ae40ac5c808b96f5b2cf2a6a3e2a clean, actual literal prior claims closed, no blind/untouched/active overlap. [Frozen design](../research/certified-Hubbard-P36-U4-AF-full-magnetic-CISD-upper/DESIGN.md), independent review clarification included. No candidate/census before reservation. External hold.
+
+Independent exact full PASS, strict secondary improved upper, material/stretch NONWIN. [Proof](../research/certified-Hubbard-P36-U4-AF-full-magnetic-CISD-upper/RESULT.md). Register valid strict gain and stop this fixed support family.

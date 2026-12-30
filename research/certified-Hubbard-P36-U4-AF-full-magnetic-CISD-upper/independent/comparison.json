@@ -1,0 +1,42 @@
+{
+  "matches": [
+    "N",
+    "Nold",
+    "W",
+    "Wold",
+    "Wcross",
+    "Wnewdiag",
+    "raw_total",
+    "outward_total",
+    "raw_gain",
+    "outward_gain",
+    "strict",
+    "material",
+    "stretch"
+  ],
+  "byte_identical": [
+    "full-support.tsv",
+    "new-support.tsv",
+    "cross.tsv",
+    "diagonal.tsv"
+  ],
+  "census": {
+    "old": 5869,
+    "new": 2610,
+    "same_spin": 1305,
+    "total": 8479,
+    "forbidden_neighbors": 83520,
+    "cross_allowed": 188532,
+    "cross_nonzero": 140784,
+    "gmax": "34175792574734561318320347298712833833643272357706444319152665725155515612490248800367393390985216",
+    "h_min": 0,
+    "h_max": 162
+  },
+  "warm_exact": true,
+  "raw": -30.061954325443267,
+  "outward": -30.0619543254,
+  "gain": 0.0006659544912682669,
+  "material": false,
+  "strict": true,
+  "stretch": false
+}
