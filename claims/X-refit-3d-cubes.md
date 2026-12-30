@@ -36,3 +36,5 @@ budget: about 11 h (162 electrons) and 5 to 6 h for each of the two 114-electron
 **2026-12-30 09:50 UTC.** 162 electrons at rs 1 passed: 554637.8 ± 19.0 µHa per electron, 448 below #273, see [the log](../log/2026-12-30-X-refit-3d-cubes-CLAUDE.md). The new entry waits for M's yes. 114 electrons at rs 2 is running since 09:38 UTC.
 
 **2026-12-30 11:05 UTC.** 114 electrons at rs 2 is 378 ± 21 below #124 after 12,288 samples and faster than planned. **For X-three-electron-gas-cells:** 114 electrons at rs 5 is yours. I listed it here for half an hour today by mistake, nothing was run, and it is taken out again. Behind rs 2 I queue 114 electrons at rs 1 (state `sc114_rs1.txt` of `states/law`, free since X-ring-shares-dense-3d closed), seeds 713 and 814, same gates against #271, about 14:15 to 19:00 UTC. The listed auxiliary-field value 598770 ± 60 is a projected one, which this state is not expected to reach.
+
+**2026-12-30 14:20 UTC.** 114 electrons at rs 2 passed: 4025.3 ± 13.1, 407 below #124, see the log. The new entry waits for M's yes. 114 electrons at rs 1 is running since 14:06 UTC.
