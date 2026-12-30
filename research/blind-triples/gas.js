@@ -230,10 +230,78 @@ function build(dim,N,R,cut,symmetry=true){
     return {rs,hf,parent:energy(0),unit:energy(1),opposite:energy(-1),
             gain:energy(0)-energy(1),norm2:u,steps:l,residual:res,referenceWeight:x[0]**2};
   }
-  return {dim,N,R,cut,M,nd,size,nnz,doubles:sector[2].size,triples:sector[3].size,kin,pot,evaluate};
+// Inserted into gas.js to share its determinant conventions and action.
+// The disconnected product and the connected correction are never fitted.
+  function screened(rs){
+    const {x,l,res}=parent(rs);
+    const amplitudes=new Map(), means=new Map(), shifts=new Map();
+    const spin0=i=>i-i%2;
+    // Direct matrix element from an up-down pair. Index i maps to a and
+    // j to b in the replacement determinant. Two sort signs undo label order.
+    for(let i=0;i<N;i+=2) for(let j=1;j<N;j+=2) for(let a=N;a<M;a+=2){
+      const b=which.get(key[i]+key[j]-key[a]);
+      if(!(b>=N))continue;
+      const h=[i,j],p=[a,b],s=sortSign(h)*sortSign(p);
+      const id=sector[2].get(label(h,p));
+      const u=id? s*Math.sign(id)*x[Math.abs(id)-1]/(x[0]*Math.sqrt(states[Math.abs(id)-1].size)):0;
+      amplitudes.set((i*N+j)*M+a,u);
+      const d=key[a]-key[i],pair=means.get(d)||[0,0];
+      pair[0]+=u;pair[1]++;means.set(d,pair);
+    }
+    // Shift in rs^2 Ha, e = q^2/(2 S0). 2D plasma frequency squared
+    // is 2 rs |q| in scaled coordinates. 3D is 3 rs.
+    function shift(i,a){
+      let d=key[i]-key[a];
+      if(shifts.has(d))return shifts.get(d);
+      let s=0;
+      for(let j=0;j<N;j+=2)if(!(which.get(key[j]+d)<N))s+=2/N;
+      const q=2*pi/L*Math.hypot(...sites[i>>1].slice(0,3).map((v,k)=>v-sites[a>>1][k]));
+      let e=q*q/(2*s),v=Math.sqrt(e*e+(dim===3?3:2*q)*rs)-e;
+      shifts.set(d,v);
+      return v;
+    }
+    // The spin-independent direct coefficient is antisymmetrized below.
+    // For a blocked or missing intermediate use the transfer mean.
+    function F(i,j,b){
+      i=spin0(i);j=spin0(j)+1;b=spin0(b)+1;
+      const d=key[j]-key[b],a=which.get(key[i]+d);
+      if(a>=N)return amplitudes.get((i*N+j)*M+a);
+      const pair=means.get(d);
+      return pair?pair[0]/pair[1]:0;
+    }
+    const base=vec(size),conn=vec(size);
+    base.set(x);
+    const orders=[[0,1,2,1],[1,0,2,-1],[0,2,1,-1],[2,1,0,-1],[1,2,0,1],[2,0,1,1]];
+    for(let r=nd;r<size;r++){
+      const {p,h,gap,size:weight}=states[r];
+      for(let order of orders){
+        const f=order.slice(0,3).map(t=>p[t]);
+        if(f.some((a,i)=>a%2!==h[i]%2))continue;
+        let E3=ek*gap;
+        for(let i=0;i<3;i++)E3+=shift(h[i],f[i]);
+        for(let i=0;i<3;i++){
+          let j=(i+1)%3,k=(i+2)%3;
+          const prod=order[3]*Math.sqrt(weight)*x[0]*F(h[i],h[j],f[j])*F(h[i],h[k],f[k]);
+          let gh=0;
+          for(let t=0;t<dim;t++)gh+=(sites[h[j]>>1][t]-sites[f[j]>>1][t])*(sites[h[k]>>1][t]-sites[f[k]>>1][t]);
+          base[r]+=prod;
+          conn[r]-=prod*(2*ek*gh)/E3;
+        }
+      }
+    }
+    const hf=(kin+pot*rs)/(rs*rs*N);
+    const energy=v=>hf+dot(v,action(v,rs))/(dot(v,v)*rs*rs*N);
+    const doubles=energy(x),product=energy(base);
+    const trial=s=>energy(base.map((u,i)=>u+s*conn[i]));
+    const unit=trial(1),opposite=trial(-1);
+    check(Number.isFinite(unit+product+opposite)&&dot(conn,conn)>0,"connected correction");
+    return {rs,hf,doubles,product,unit,opposite,increment:product-unit,gain:doubles-unit,
+            connNorm2:dot(conn,conn),steps:l,residual:res};
+  }
+  return {screened,dim,N,R,cut,M,nd,size,nnz,doubles:sector[2].size,triples:sector[3].size,kin,pot,evaluate};
 }
 function scan(c){
-  const {evaluate,...spec}=build(...c.slice(0,4));
+  const {evaluate,screened,...spec}=build(...c.slice(0,4));
   return {...spec,rows:c[4].map(evaluate)};
 }
 function test(){
