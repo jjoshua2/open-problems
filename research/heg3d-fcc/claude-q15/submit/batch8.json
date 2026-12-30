@@ -1,0 +1,112 @@
+{
+ "known": 659,
+ "agents_also": [],
+ "new": [
+  {
+   "group": "others",
+   "branch": "submit-heg2d-113-P-113-0-40-iterated-backflow-20261229",
+   "meta": "submissions/HEG2D/square_113_P_113_0_40/2026-12-29_jjoshua2_iterated-backflow/metadata.yaml",
+   "title": "HEG2D/square_113_P_113_0_40: iterated backflow",
+   "body": "**Instance:** HEG2D/square_113_P_113_0_40\n**System:** Iterated backflow\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -24431.55 ± 0.06 microhartree per electron. The best listed variational value is -24355.5 ± 2.0 (Tanatar and Ceperley 1989), so this is 76 lower. It improves on our open entry #336, a state of another form at -24414.24 ± 0.83. #336 stays open and is not changed.\n\nOne determinant of plane waves, all spins alike, at coordinates moved in three stages of backflow, times pair and three-electron terms and the six longest density waves.\n\nThe energy combines two accelerated runs on our own machine, one with each of the verifier's two samplers (all electrons move, one electron moves), 65,536 samples each. They use the samplers, gates and statistics of our fork's research verifier (research-stable, based on QMBL v1.14.3) with our own compiled energy code, which was compared with the packaged state. The unmodified `score` was not run, and QMBL has not measured this state. Both runs qualify, with warnings about slow mixing and tails. They differ by 2.4 combined standard errors, just inside the limit of 2.5.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It improves on #336 with a state of another form, and #336 is left as it is.\n",
+   "instance": "HEG2D/square_113_P_113_0_40",
+   "system": "Iterated backflow",
+   "energy": "-0.02443155",
+   "sha256": "8456cae2380fb341427b83ed50a5be0362a66777dcfea8a03fa00c2c86f2ef8d",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/25567a2baf8cf4b3261d5a727dfe2138d16f5ffe/research/heg2d-ladder/claude-iterated-polarized/square_113_P_113_0_40/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/25567a2baf8cf4b3261d5a727dfe2138d16f5ffe/research/heg2d-ladder/claude-iterated-polarized/square_113_P_113_0_40"
+  },
+  {
+   "group": "others",
+   "branch": "submit-heg2d-69-P-69-0-40-iterated-backflow-20261229",
+   "meta": "submissions/HEG2D/square_69_P_69_0_40/2026-12-29_jjoshua2_iterated-backflow/metadata.yaml",
+   "title": "HEG2D/square_69_P_69_0_40: iterated backflow",
+   "body": "**Instance:** HEG2D/square_69_P_69_0_40\n**System:** Iterated backflow\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -24446.93 ± 0.06 microhartree per electron. The best listed variational value is -24375.5 ± 2.0 (Tanatar and Ceperley 1989), so this is 71 lower. It improves on our entries #151 and #535, states of another form at -24432.48 ± 0.18 and -24432.33 ± 0.22. They are not changed.\n\nOne determinant of plane waves, all spins alike, at coordinates moved in three stages of backflow, times pair and three-electron terms and the six longest density waves.\n\nThe energy combines two accelerated runs on our own machine, one with each of the verifier's two samplers (all electrons move, one electron moves), 65,536 samples each. They use the samplers, gates and statistics of our fork's research verifier (research-stable, based on QMBL v1.14.3) with our own compiled energy code, which was compared with the packaged state. The unmodified `score` was not run, and QMBL has not measured this state. Both runs qualify, with warnings about slow mixing and tails.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It improves on #151 and #535 with a state of another form, and they are left as they are.\n",
+   "instance": "HEG2D/square_69_P_69_0_40",
+   "system": "Iterated backflow",
+   "energy": "-0.02444693",
+   "sha256": "b86af2122ab9627484b342f843b3dde6a48f15f564415e486e1c58754d303b7d",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/7bc1cb285d9d9d1f868be860be8c2e7b3fcbb0e5/research/heg2d-ladder/claude-iterated-polarized/square_69_P_69_0_40/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/7bc1cb285d9d9d1f868be860be8c2e7b3fcbb0e5/research/heg2d-ladder/claude-iterated-polarized/square_69_P_69_0_40"
+  },
+  {
+   "group": "others",
+   "branch": "submit-heg2d-57-P-57-0-40-iterated-backflow-20261229",
+   "meta": "submissions/HEG2D/square_57_P_57_0_40/2026-12-29_jjoshua2_iterated-backflow/metadata.yaml",
+   "title": "HEG2D/square_57_P_57_0_40: iterated backflow",
+   "body": "**Instance:** HEG2D/square_57_P_57_0_40\n**System:** Iterated backflow\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -24444.53 ± 0.08 microhartree per electron. The best listed variational value is -24360.0 ± 5.0 (Tanatar and Ceperley 1989), so this is 85 lower. It improves on our open entry #115, a state of another form at -24425.49 ± 0.29. #115 stays open and is not changed.\n\nOne determinant of plane waves, all spins alike, at coordinates moved in three stages of backflow, times pair and three-electron terms and the six longest density waves.\n\nThe energy combines two accelerated runs on our own machine, one with each of the verifier's two samplers (all electrons move, one electron moves), 65,536 samples each. They use the samplers, gates and statistics of our fork's research verifier (research-stable, based on QMBL v1.14.3) with our own compiled energy code, which was compared with the packaged state. The unmodified `score` was not run, and QMBL has not measured this state. Both runs qualify, with warnings about slow mixing and tails.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It improves on #115 with a state of another form, and #115 is left as it is.\n",
+   "instance": "HEG2D/square_57_P_57_0_40",
+   "system": "Iterated backflow",
+   "energy": "-0.02444453",
+   "sha256": "ac6fea6c5606752705fbb92e6e1878d9ac03752a4d48871a45296ce46749d7af",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/3f783846f017964ecf0b6295ecbb57fe8362cf69/research/heg2d-ladder/claude-iterated-polarized/square_57_P_57_0_40/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/3f783846f017964ecf0b6295ecbb57fe8362cf69/research/heg2d-ladder/claude-iterated-polarized/square_57_P_57_0_40"
+  },
+  {
+   "group": "others",
+   "branch": "submit-heg2d-57-P-57-0-75-floating-crystal-20261229",
+   "meta": "submissions/HEG2D/square_57_P_57_0_75/2026-12-29_jjoshua2_floating-crystal/metadata.yaml",
+   "title": "HEG2D/square_57_P_57_0_75: floating crystal with one extra electron",
+   "body": "**Instance:** HEG2D/square_57_P_57_0_75\n**System:** Floating crystal with three rounds of backflow\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -13490.65 ± 0.06 microhartree per electron. The best listed variational value is -13427.5 ± 0.5 (Tanatar and Ceperley 1989), so this is 63 lower. It improves on our open entry #177, a liquid state at -13471.52 ± 0.15. #177 stays open and is not changed.\n\nA triangular lattice of 56 sites fits this square cell best. 56 electrons form that crystal and the 57th runs through it. One determinant, 56 orbitals of plane waves that differ by reciprocal vectors of the lattice and one single plane wave, at coordinates moved in three rounds of backflow, times pair and many-electron terms. The place of the lattice is read off the electrons, so it moves with them.\n\nThe energy combines two accelerated runs on our own machine, one with each of the verifier's two samplers (all electrons move, one electron moves), 65,536 samples each. They use the samplers, gates and statistics of our fork's research verifier (research-stable, based on QMBL v1.14.3) with our own compiled energy code, which was compared with the packaged state. The unmodified `score` was not run, and QMBL has not measured this state. Both runs qualify, with warnings about slow mixing and tails. The tail index is 1.5 and 1.4: rare configurations have extreme local energies, so the stated error can be too small.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It improves on #177 with a state of another form, and #177 is left as it is.\n",
+   "instance": "HEG2D/square_57_P_57_0_75",
+   "system": "Floating crystal with three rounds of backflow",
+   "energy": "-0.013490647",
+   "sha256": "f8a0fd9395cd074b35fa49774f3b9a787b3705935dd9a476c69ca0d9eeecb4f8",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/0383551771a399b7b2c84608837307b304582a44/research/heg2d-ladder/claude-crystal/square_57_P_57_0_75/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/0383551771a399b7b2c84608837307b304582a44/research/heg2d-ladder/claude-crystal/square_57_P_57_0_75"
+  },
+  {
+   "group": "others",
+   "branch": "submit-heg2d-37-P-37-0-40-iterated-backflow-20261229",
+   "meta": "submissions/HEG2D/square_37_P_37_0_40/2026-12-29_jjoshua2_iterated-backflow/metadata.yaml",
+   "title": "HEG2D/square_37_P_37_0_40: iterated backflow",
+   "body": "**Instance:** HEG2D/square_37_P_37_0_40\n**System:** Iterated backflow\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -24465.98 ± 0.08 microhartree per electron. The best listed variational value is -24378.5 ± 4.0 (Tanatar and Ceperley 1989), so this is 87 lower. It improves on our open entry #17, a state of another form at -24452.97 ± 0.29. #17 stays open and is not changed.\n\nOne determinant of plane waves, all spins alike, at coordinates moved in three stages of backflow, times pair and three-electron terms and the six longest density waves.\n\nThe energy combines two accelerated runs on our own machine, one with each of the verifier's two samplers (all electrons move, one electron moves), 65,536 samples each. They use the samplers, gates and statistics of our fork's research verifier (research-stable, based on QMBL v1.14.3) with our own compiled energy code, which was compared with the packaged state. The unmodified `score` was not run, and QMBL has not measured this state. Both runs qualify, with warnings about slow mixing and tails.\n\n**Run 2 used a longer warm-up than the verifier's,** 222,000 one-electron moves in place of 74,000. With the verifier's own warm-up the same seed gives an energy 0.3 microhartree lower, but it misses the thermalisation gate (Geweke z 4.0, limit 3). So the official second run may fail this gate for this entry too, at the right energy.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It improves on #17 with a state of another form, and #17 is left as it is.\n",
+   "instance": "HEG2D/square_37_P_37_0_40",
+   "system": "Iterated backflow",
+   "energy": "-0.02446598",
+   "sha256": "2333112e7642cea2c5216fd6ed853f24cc29e9112173bb785658c52ad77d8759",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/20fea5fd5f79b6fb4b5a7ae5325a6d1123219ab3/research/heg2d-ladder/claude-iterated-polarized/square_37_P_37_0_40/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/20fea5fd5f79b6fb4b5a7ae5325a6d1123219ab3/research/heg2d-ladder/claude-iterated-polarized/square_37_P_37_0_40"
+  },
+  {
+   "group": "others",
+   "branch": "submit-heg2d-37-P-37-0-75-iterated-backflow-20261230",
+   "meta": "submissions/HEG2D/square_37_P_37_0_75/2026-12-30_jjoshua2_iterated-backflow/metadata.yaml",
+   "title": "HEG2D/square_37_P_37_0_75: iterated backflow",
+   "body": "**Instance:** HEG2D/square_37_P_37_0_75\n**System:** Iterated backflow\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -13490.01 ± 0.03 microhartree per electron. The best listed variational value is -13438.0 ± 0.5 (Tanatar and Ceperley 1989), so this is 52 lower. It improves on our open entry #22, a state of another form at -13480.36 ± 0.31. #22 stays open and is not changed.\n\nOne determinant of plane waves, all spins alike, at coordinates moved in three stages of backflow, times pair and three-electron terms and the six longest density waves.\n\nThe energy combines two accelerated runs on our own machine, one with each of the verifier's two samplers (all electrons move, one electron moves), 65,536 samples each. They use the samplers, gates and statistics of our fork's research verifier (research-stable, based on QMBL v1.14.3) with our own compiled energy code, which was compared with the packaged state. The unmodified `score` was not run, and QMBL has not measured this state. Both runs qualify, with warnings about slow mixing and tails.\n\n**Both runs used a longer warm-up than the verifier's:** 6,000 moves in place of at least 2,000, and 222,000 one-electron moves in place of 74,000. Two short runs of the first sampler with its own warm-up show no unsettled start; the second sampler was not tried with its own.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It improves on #22 with a state of another form, and #22 is left as it is.\n",
+   "instance": "HEG2D/square_37_P_37_0_75",
+   "system": "Iterated backflow",
+   "energy": "-0.01349001",
+   "sha256": "a7d5ded16dbbe87ec7574ed847a9d9a1077bf775809df10992c27f8c1680fbbe",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/b910a873f8f715090b16dd2fab43bc5af91b4b7e/research/heg2d-ladder/claude-iterated-polarized/square_37_P_37_0_75/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/b910a873f8f715090b16dd2fab43bc5af91b4b7e/research/heg2d-ladder/claude-iterated-polarized/square_37_P_37_0_75"
+  },
+  {
+   "group": "strips",
+   "branch": "submit-tj-6x16-dmrg-sampled-20261230",
+   "meta": "submissions/tJ/rectangular-6x16_96_PO_h8_J0.35/2026-12-30_jjoshua2_dmrg-mps-sampled/metadata.yaml",
+   "title": "Add tJ/rectangular-6x16_96_PO_h8_J0.35 (DMRG matrix product state, sampled)",
+   "body": "**Instance:** tJ/rectangular-6x16_96_PO_h8_J0.35\n**System:** DMRG matrix product state, sampled (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nEnergy -0.547475 ± 0.000010 per site from two full-budget runs of our own, one with each of the verifier's samplers, 40 standard errors below the listed DMRG value of -0.5470833. The state has 1,800 spin multiplets per bond, is sampled like a neural state, and comes with its own local-energy kernel. The runs used a patched verifier (burn-in fix) and a C++ version of the same state for speed. The README says how the two were compared.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n",
+   "instance": "tJ/rectangular-6x16_96_PO_h8_J0.35",
+   "system": "DMRG matrix product state, sampled (Claude Code)",
+   "energy": "-0.5474753576",
+   "sha256": "bd27a54b79eaa4ff48b931d23efb24536a682bfea552ed7765b571f19c07d53b",
+   "checkpoint": "https://github.com/jjoshua2/qmbl-artifacts/releases/download/v2026.12-tj-cylinder-mps/tj616_D1800.msgpack",
+   "code": "https://github.com/jjoshua2/qmbl-artifacts/tree/c75753cfbc997b89b3b19f4e79b3bf8b753c29fa/tj-cylinder-mps",
+   "asset": "tj616_D1800.msgpack"
+  }
+ ],
+ "pages": [],
+ "close": [],
+ "states": {
+  "tag": "v2026.12-tj-cylinder-mps",
+  "commit": "d9bcee6a58eb10df18a87bce65efa68331149124",
+  "dir": "tj-cylinder-states",
+  "files": [
+   {
+    "asset": "tj616_D1800.msgpack",
+    "size": 268750840,
+    "sha256": "bd27a54b79eaa4ff48b931d23efb24536a682bfea552ed7765b571f19c07d53b"
+   }
+  ]
+ }
+}
