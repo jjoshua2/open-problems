@@ -2,7 +2,7 @@
 item: X-Holstein-AP16-coupled-five-residual-energy-variance
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T21:02Z
 branch: research-index
 index_commit: 24ff718c0f55b421a8bb13530315948071dc5f70
@@ -16,3 +16,5 @@ budget: 2CPU15min1.5GiB each author and peer; aggregate≥1GiB. Conditional pref
 ---
 
 Actual fresh start and audit SHA37c8cfda1ce402b6ffd22edf08aec2b108a3ef44ac3e51ae4ca912f0f2195128 clean; target not blind/untouched QDot. User authorized continued combined research and held submission. Independent math PASS, conditional resource PASS; exact parent/edge/Gram assembly and full exterior reviewed. [Frozen design](../research/certified-Holstein-AP16-coupled-five-residual-energy-variance/DESIGN.md). No new numerical trial/census before claim.
+
+Independent exact physical replay PASS; material upper energy PASS −22.579435442878t, gain .022189523181; variance gates NONWIN (+80.185%). Complete physical H², inherited rank8 exact. [Evidence](../research/certified-Holstein-AP16-coupled-five-residual-energy-variance/RESULT.md). Stop this fixed objective.

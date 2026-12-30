@@ -1,0 +1,12 @@
+PREFLIGHT total bank slots 140631480 conservative bytes 1480272247
+qprime canonical PASS max 65376501982192768
+B5 canonical/old moments PASS
+C3 canonical/old raw/round/G/T controls PASS
+C4 canonical/old raw/round/G/T controls PASS
+A delta7 sparse rank6/7 exact reach/norm PASS 67936 739526
+B7 canonical/raw/round/old moments PASS 7993501796299320
+B6 canonical/raw/round/old moments and AB7 rank6 controls PASS
+Complete low-rank physical H/H² cross contractions PASS
+Released low-rank tables before rank7 stream
+Full rank7 H² overlap and T67 reverse PASS; no new rank8 evaluation
+All fixed cross-moment receipts frozen

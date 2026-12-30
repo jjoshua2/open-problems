@@ -1,0 +1,20 @@
+rank 0 reps 440 expanded 12870
+rank 1 reps 6470 expanded 205920
+rank 2 reps 55030 expanded 1750320
+rank 3 reps 328500 expanded 10501920
+rank 4 reps 1560534 expanded 49884120
+rank 5 reps 6237090 expanded 199536480
+rank 6 reps 21830340 expanded 698377680
+rank 7 reps 68596440 expanded 2194901280
+explicit signed hops 109824
+q5 compressed count 8188064 peak 1000000000000
+independently gathered Aq5 and qprime rows 30018404 aq peak 89853132580288 qprime peak 65376501982192768 SHA 92f317eeeaaad3a98efccf0e3a017c9401b91cf1e35ac525c25b22d10deb845e
+B5 complete ccd112413f37578c7b9cbe5d9e04a1f86a88ffc56798d9edac5b93853cb0d7ce
+C3 complete af7ccf00de7255c4513463e12c84b137f381a3ec6d247caf5f30701cc173c70a
+C4 complete e167b5f90a78947e4a25383e4f97071e09eaf080cfe2b11b67fc0cb83a51b4c0
+sparse scatter exact 67936 739526
+B7 complete 08bf9035e6d66d07b11e3c35a122b4870e36a7508364e0cae52c523a80a3d739
+B6 complete 14aeabbeb600cc51eb9d0011b245dbd817ffec01e9f36e98cd1b0d2475f8fc36
+low rank full crosses done
+complete rank7 overlaps and T reverse done
+frozen exact cross receipts
