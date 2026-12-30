@@ -20,7 +20,7 @@ evidence: own sampling
 evaluator: qmbl-gas-rounds-spin/train at c964ac0d, double, GCC 13.3, checked against its state.py in JAX x64
 artifacts: https://github.com/jjoshua2/open-problems/tree/claude-rounds-fcc-strict-20261230/research/heg3d-fcc/claude-rounds-recheck
 branch: claude-rounds-fcc-strict-20261230
-commit: 52dfefb86c87ecd9e42cfc7b25d0b572849fdaee
+commit: 134cc19e031f2dfefc694c5e84b7fb8eef37ae77
 pr: none
 ---
 
@@ -59,6 +59,7 @@ pr: none
 | 178 (89:89) | 30 | #545 | -22649.11 ± 0.61 | -22649.09 ± 1.82 | +0.0 ± 1.9 | 39 | 38, 35 ± 2 | 40 | 109 | +39 | sound |
 | 178 (89:89) | 40 | #546 | -17630.37 ± 0.44 | -17632.37 ± 1.31 | -2.0 ± 1.4 | 33 | 28, 29 ± 2 | 40 | 88 | +32 | sound |
 | 178 (89:89) | 50 | #547 | -14461.38 ± 0.27 | -14462.00 ± 0.42 | -0.6 ± 0.5 | 25 | 13, 15 ± 2 | 40 | 130 | +28 | sound |
+| 178 (89:89) | 60 | #548 | -12271.61 ± 0.20 | -12270.85 ± 0.55 | +0.8 ± 0.6 | 34 | 29, 31 ± 2 | 40 | 65 | +23 | sound |
 | 178 (89:89) | 80 | #550 | -9437.54 ± 0.15 | -9435.01 ± 0.36 | +2.5 ± 0.4 | 2 | -47, -51 ± 5 | 40 | 53 | +16 | **fails** |
 | 184 (115:69) | 40 | #509 | -17638.13 ± 0.45 | -17638.08 ± 0.80 | +0.0 ± 0.9 | 4 | 0, 1 ± 1 | 40 | 156 | +29 | sound |
 | 226 (113:113) | 30 | #563 | -22657.34 ± 0.65 | -22654.43 ± 1.08 | +2.9 ± 1.3 | 53 | 48, 48 ± 2 | 40 | 101 | +27 | sound |
