@@ -2,7 +2,7 @@
 item: X-Hubbard-PA16-half-U2-rigorous-precision-feasibility
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T11:11Z
 branch: research-index
 index_commit: c4d3cfadb8f452088e3eb7ad3886bba54ce8ff4f
@@ -18,3 +18,5 @@ budget: 1CPU / 12min / 1GiB; source and small structural checks only, no full 16
 Actual audit1046f9acf0bec402c68dca98e06c7fad02bd76451ed31782186b86b455d56081 clean. Triage no matching open exact half-filled PA16 U2; P16 N8 other particle number, HUB-RANGE new owner rows preserved. User wants additional low-precision solved catalogue entries and transfer to open problems.
 
 Lease race refreshed AP16/PA16 nonoverlap: actual index c4d3cfad, audit060b5f963b5f5ae8230a2971ec0bd6afaea5d6bce9a4a953f11747b40e54e7e7 clean (one unrelated FCC log).
+
+**Done:** independent structural feasibility PASS, new cone-resolvent protocol viable conditional on actual PSD checks. No numerical energy or lower; separate ground upper trial then fixed target.

@@ -1,0 +1,59 @@
+{
+  "2": {
+    "path": "data/Hubbard/square_16_PA_8_2.json",
+    "sha": "918e620ef279f9c5d1e0cc28f5a4460697eb73c7",
+    "params": {
+      "Nf": 8,
+      "U": 2
+    },
+    "boundary": "PA",
+    "n_sites": 16,
+    "nominal": -20.114,
+    "method": "AFQMC"
+  },
+  "4": {
+    "path": "data/Hubbard/square_16_PA_8_4.json",
+    "sha": "0b027f71a78ab2518f57c9f288c2ea819d4d8966",
+    "params": {
+      "Nf": 8,
+      "U": 4
+    },
+    "boundary": "PA",
+    "n_sites": 16,
+    "nominal": -14.594,
+    "method": "AFQMC"
+  },
+  "6": {
+    "path": "data/Hubbard/square_16_PA_8_6.json",
+    "sha": "9c3cb1326fc70080446580905d404eafbed6637b",
+    "params": {
+      "Nf": 8,
+      "U": 6
+    },
+    "boundary": "PA",
+    "n_sites": 16,
+    "nominal": -10.902,
+    "method": "AFQMC"
+  },
+  "8": {
+    "path": "data/Hubbard/square_16_PA_8_8.json",
+    "sha": "aa8df537a3dfb01dc9c90adf939a522f44329009",
+    "params": {
+      "Nf": 8,
+      "U": 8
+    },
+    "boundary": "PA",
+    "n_sites": 16,
+    "nominal": -8.646,
+    "method": "AFQMC"
+  },
+  "prior": {
+    "sha": "f22bbcbfc00790b4a56e2a2fc04da6086442e372",
+    "rows": [
+      "Hubbard/square_16_PA_8_2,-286147/200000,-286147/12500,-1.430735,-22.89176,16,FSOS `box4_U8_n1` + `free`,ready,\"FSOS — sums of squares of fermion operators for 131 Hubbard cells (added 2026-12-25 by Claude, thread \"\"Prove lower bounds for our records\"\")\",2347,2,0fef470b2554d475104fb8e1a9349e56f9e198e3,https://github.com/jjoshua2/open-problems/blob/cb6d36b8771e0b74c3e26dd52ff3865b00cc2d0e/CERTIFIED_LOWER_BOUNDS.md#L2347",
+      "Hubbard/square_16_PA_8_4,-1154363/1000000,-1154363/62500,-1.154363,-18.469808,16,FSOS `box4_U8_n1` + `free`,ready,\"FSOS — sums of squares of fermion operators for 131 Hubbard cells (added 2026-12-25 by Claude, thread \"\"Prove lower bounds for our records\"\")\",2348,2,0fef470b2554d475104fb8e1a9349e56f9e198e3,https://github.com/jjoshua2/open-problems/blob/cb6d36b8771e0b74c3e26dd52ff3865b00cc2d0e/CERTIFIED_LOWER_BOUNDS.md#L2348",
+      "Hubbard/square_16_PA_8_6,-109749/125000,-219498/15625,-0.877992,-14.047872,16,FSOS `box4_U8_n1` + `free`,ready,\"FSOS — sums of squares of fermion operators for 131 Hubbard cells (added 2026-12-25 by Claude, thread \"\"Prove lower bounds for our records\"\")\",2349,2,0fef470b2554d475104fb8e1a9349e56f9e198e3,https://github.com/jjoshua2/open-problems/blob/cb6d36b8771e0b74c3e26dd52ff3865b00cc2d0e/CERTIFIED_LOWER_BOUNDS.md#L2349",
+      "Hubbard/square_16_PA_8_8,-30081/50000,-30081/3125,-0.60162,-9.62592,16,FSOS `box4_U8_n1`,ready,\"FSOS — sums of squares of fermion operators for 131 Hubbard cells (added 2026-12-25 by Claude, thread \"\"Prove lower bounds for our records\"\")\",2350,3,0fef470b2554d475104fb8e1a9349e56f9e198e3,https://github.com/jjoshua2/open-problems/blob/cb6d36b8771e0b74c3e26dd52ff3865b00cc2d0e/CERTIFIED_LOWER_BOUNDS.md#L2350"
+    ]
+  }
+}

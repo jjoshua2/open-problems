@@ -1,0 +1,4 @@
+# AP16 fixed centered M4 scale — independent PASS
+Actual antiperiodic 16-site fixed8 spinless Holstein, t=omega=1,g=3/2, source54f057a69cddb4f83335aaa892a93ed674f05012. Fixed D16 M4 160-step Lanczos, exact full M5 moments independently replayed all261,891,630 physical states incl199,536,480 exterior. **U−22.320289007334t**, strict improvement≥.016430577691t over archived −22.303858429643, material upper gate PASS. Full variance1.1910789134813868t², almost entirely M5 exterior. No new full ground lower/pole, phase or official result.
+
+Author [recipe](author/README.md), [manifest](author/SHA256SUMS). Reconstruct exact frozen q4.json SHA77a4de0d4d6dbf9cfc107b920e661870df0a6b8de1fec9215f2fe97be8f48660 in author/ via `sha256sum -c Q_PARTS.sha256 && cat ap16-q4.gz.part-* | gzip -d > q4.json`. Independent [audit](independent/AUDIT.md), [manifest](independent/SHA256SUMS). No numerical rerun required for proof.

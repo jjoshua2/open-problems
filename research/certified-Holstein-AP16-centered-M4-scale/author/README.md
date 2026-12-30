@@ -1,0 +1,19 @@
+# Actual spinless Holstein AP16 centered M4 exact scale test
+Prospective claim abb382166bb8fea82d9179b530154889973ae987, actual postclaim clean audit 70b2577bf2590ceb3666410cbd388c81ec2f266476fb8a9d136c91f264099557. Actual Holstein/chain_16_A_f8_w1_g1.5, fixed8 spinless, antiperiodic, t=ω=1, g=1.5. Official source previously pinned 54f057a69cddb4f83335aaa892a93ed674f05012; prior exact source and independent sign audit research/certified-Holstein-AP16-g1p5-fixed-phonon-electronic-residual/independent/README.md. Strongest inherited exact U−22.303858429643t; inherited L−23.9799300976t unchanged. Gate improve U by at least .01t.
+
+## Exact preflight
+D16 simultaneous spatial permutations; 12,870 masks, all 32 group permutations. Signed periodic bonds CAR+ and AP seam bare+1 times CAR−1, so every physical hopping matrix element −1 (prior independent full electronic CAR census 109,824 directed edges, 54,912 undirected). Each 16 oscillator occupancy fits 3 bits (rank≤5), lower 48 bits, upper 16 mask, no collision. Preflight by complete D16 enumeration without matrix/lookup allocation: M4 1,950,974 orbits /62,355,150 physical expansions and 29,138,530 sparse links; M5 8,188,064 orbits /261,891,630 physical expansions. Conservative estimated allocation 1,897,898,224 bytes <3.5GiB, exact census and uint32 row/link limits passed before proposal. See preflight.json. No new rank.
+
+## Fixed proposal
+Sole M4, uniform electronic state with centered phonon vacuum (equal physical amplitudes; orthonormal orbit vector sqrt(weight)); 160 fixed Lanczos steps, deterministic two-part dot, no reorth or adaptive selection; lowest Ritz vector of fixed tridiagonal then two-pass recurrence reconstruction. Transform to factorial q coordinate, scale maximum absolute value to 1e12 and round once nearest/ties away. q4.json sole exact trial; no numerical eigensolver precision assumption in proof.
+
+## Full exact score
+Centered half-displacement A=4H:
+Aq=(4r−36)q−4Σ electronic neighbor q'−3Σ_i(2n_i−1)(ν_i q_down+q_up).
+Complete M5 orbit evaluation including all rank5 exterior; input q=0 outside M4. Exact GMP weight w=orbit_size*5!/prod ν_i!, norm N=Σwq², M=Σwq(Aq), S=Σw(Aq)²; q ≤10^12, Aq checked <2^52, row absolute sum elementary bound (4r+36+4*16+3r+3*16)≤183 confirms no signed overflow. Rank5 contains 6,237,090 orbits /199,536,480 physical tuples with nonzero squared residual. Per-rank counts match preflight. Exact μ=M/(4N), variance (NS−M²)/(16N²); directed upper ceil at 1e−12. No spectral lower inferred from variance; no applicable rigorous second pole. All exact moment receipts retained.
+
+## Result
+Sole q SHA 77a4de0d4d6dbf9cfc107b920e661870df0a6b8de1fec9215f2fe97be8f48660. Exact μ=−22.32028900733411651464845246536511968299t, certified U−22.320289007334t, strictly improves inherited U by ≥.016430577691t (.01 gate PASS). Full exact variance 1.191078913481386769276398952657617501257t². Rank5 exterior H² component equals full variance to displayed double precision; rank4 norm fraction ≈3.02065%. Indicates the present energy bottleneck is oscillator tail, not within-chart Ritz optimization (interpretation, not rigorous lower or convergence proof). Published stochastic estimate still stronger; no ground-energy exact value, new phase or official record claim. Wall 24.2151s, peak RSS 572,800 KiB, affinity CPU 0/1. Author only pending independent review.
+
+## Replay
+Linux g++ with GMP/OpenMP, Python numpy/scipy. Build g++ -O3 -fopenmp -std=c++17 -o trial trial.cpp -lgmpxx -lgmp. First ./trial preflight, then python launch.py, then python score.py. Independent frozen exact score via ./trial preflight and ./trial exact and python score.py. Manifest hashes complete q, source, fixed tridiagonal/coeff, preflight and exact per-rank receipts, logs, resources. No public edits/submission.

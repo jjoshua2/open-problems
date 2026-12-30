@@ -2768,3 +2768,11 @@ Frozen exact signed integer q20 SHA21fdfa32e5ea6dd04f40184c9e6b84cece1e49ba3a51c
 | Instance | Physical certified upper | Storage total upper | Witness |
 |---|---:|---:|---|
 | Holstein/chain_6_P_f3_w1_g1.5 | −8.584423625423 t total | −8.584423625423 | Exact M20 physical Rayleigh, [independent proof](research/certified-Holstein-P6-FP32-centered-M20/independent/AUDIT.md) |
+
+## AP16 fixed centered M4 full-domain Rayleigh and variance scale transfer (December 30 UTC)
+
+Actual signed antiperiodic AP16 fixed8 spinless g1.5 source54f057a69cddb4f83335aaa892a93ed674f05012. Fixed160-step M4 trial q SHA77a4de0d4d6dbf9cfc107b920e661870df0a6b8de1fec9215f2fe97be8f48660, independent full literal M5 261,891,630 physical configs incl199,536,480 exterior. U−22.320289007334t, strict gain≥.016430577691t, .01 gate PASS; exact variance1.1910789134813868t² almost all exterior. Full lower unchanged, no new pole or phase. [Proof](research/certified-Holstein-AP16-centered-M4-scale/RESULT.md).
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Holstein/chain_16_A_f8_w1_g1.5 | −22.320289007334 t total | −22.320289007334 | Exact fixed M4 physical Rayleigh, [independent audit](research/certified-Holstein-AP16-centered-M4-scale/independent/AUDIT.md) |

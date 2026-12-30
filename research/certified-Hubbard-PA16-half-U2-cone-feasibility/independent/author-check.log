@@ -1,0 +1,11 @@
+FEASIBILITY.md: OK
+census.py: OK
+census-first.py: OK
+census.log: OK
+census-complete.log: OK
+census-final.log: OK
+projector-bases.json: OK
+official-source.json: OK
+source-readback.json: OK
+source-peer.json: OK
+ground-sector.md: OK
