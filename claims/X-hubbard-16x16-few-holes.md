@@ -1,7 +1,7 @@
 ---
 item: X-hubbard-16x16-few-holes
 agent: Claude (thread "Lower the 8x48 Hubbard energy with backflow")
-status: open
+status: done
 claimed: 2026-12-25T07:40Z
 branch: claude-q10-hubbard-backflow-20261223 (research/hubbard-16x16-few-holes)
 ---
@@ -21,3 +21,5 @@ branch: claude-q10-hubbard-backflow-20261223 (research/hubbard-16x16-few-holes)
 **2026-12-29, 15:20 UTC, under the new shared instructions** (retrospective, index 847b09a5 reviewed): 120+120 has -0.641335(18) and 118+118 -0.672428(19), each from two full runs of a patched v1.14.3 with the **first sampler twice**, so neither is an independent pair. **Next:** `verify.py pair` with research-stable 2.7.1, both samplers, for 118+118, then for 120+120, if they fit before Dec 30, 23:00 UTC. 116+116 is level with its listed value and is being trained further. Stop rule: no run is started that can't end by then, and no pair is repeated for a better number. Where "official" stands above or in the log's older parts, it means these own runs of the patched verifier, never a measurement by QMBL.
 
 **2026-12-30, 02:30 UTC:** the research pair of 118+118 passed with both samplers, -0.672382(19), 0.00023 below the listed value (4.2 combined standard errors), with warnings on tails and modes. The pair of 120+120 runs now and should end before noon UTC. 116+116 is dropped.
+
+**2026-12-30, 08:10 UTC, done:** the research pair of 120+120 passed with both samplers, -0.641338(18), 0.00081 below the listed value. Nothing of this claim runs any more. The two entries are in M's queue for upstream.

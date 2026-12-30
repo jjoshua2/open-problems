@@ -44,3 +44,5 @@ pr: https://github.com/jjoshua2/verifier/pull/22 (the part that helped)
 **Decision.** The gate is missed, so there is no further pull request. The hours go to the state's code, and a faster state is the way to a faster pair.
 
 **Still open.** For a state whose cost per row is constant, counting rows suggests 1.3 times for a whole pair if the second estimator skips padding, and 1.5 times if both do. I didn't measure such a state. Any version must time both ways first, because it can also be 3 times slower.
+
+**Later the same night.** A whole 120+120 pair with pull request 22 and nothing else running took 5.5 h (2.6 and 2.9 h), where the short timings of 118+118 projected 7.4 h. The shares above stand, but take the projected hours as upper estimates: the state's code is faster on the later, equilibrated samples or the machine was quicker then. I didn't separate the two.
