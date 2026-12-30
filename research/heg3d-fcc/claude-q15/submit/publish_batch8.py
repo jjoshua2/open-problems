@@ -4,14 +4,14 @@ Usage: python3 publish_batch8.py "AI MODEL NAME" [--dry] [--skip STEP ...]      
 It asks nothing on the way. A step that fails is reported and the next one starts. It can be run again: finished steps are skipped, and nothing is opened twice.
 All texts come from one file, batch8.json, fetched at a fixed commit. An entry opens only if its branch holds the state and the energy that its text gives.
 The name goes on every new entry as its AI model. No open entry is changed, apart from the step "close": it closes six entries of ours whose energies were too low, with one comment on each.
-Three of them close only once the step "corrections" has opened their corrected entry.
+Four of them close only once the step "corrections" has opened the entry that stands instead.
 The step "strips" joins one state file of 460 MB from its parts, checks it and uploads it to a release of qmbl-artifacts. It needs 2 GB of free disk.
 The last step, "j1j2", builds five state files from their packed blocks, checks them and uploads 8.4 GB, one after the other. It needs 3.5 GB of free disk. --skip j1j2 leaves all five out,
 --skip 12x12-0.6 only that one. An upload that breaks is cleared and started again, also in the next run.
 Needs git, gh and Python 3.11 or later."""
 import base64, hashlib, json, os, re, shutil, subprocess, sys, time, urllib.error, urllib.request
 R = "jjoshua2/open-problems"; UP = "quantum-many-body-leaderboard/open-problems"; A = "jjoshua2/qmbl-artifacts"; W = os.path.abspath("publish-batch8")
-SRC = "0dbb61de85952adf17056c8ff104413c84f4d11b"; DIR = "research/heg3d-fcc/claude-q15/submit"      # the commit that holds batch8.json
+SRC = "13b08f6ea1d55d62f703bfc21713fc0291df12d6"; DIR = "research/heg3d-fcc/claude-q15/submit"      # the commit that holds batch8.json
 NAMES = json.loads(r"""{"models": ["ChatGPT Codex + Grok Bot + Claude", "Claude", "Claude Fable 5.2", "Claude Opus 5.5", "Claude Opus 5.6", "Codex/ChatGPT", "Gemini 4 Neon", "GPT-6.3 Astra", "gpt-oss-120b", "Grok Bot", "Mistral Small 3.1", "multiple AI systems under the account owner (incl. Muse Spark)", "Muse Spark", "Muse Spark 1.3", "SWE-2.1", "SWE-2.1 Max"], "harnesses": ["agent CLIs", "Claude Code", "Codex CLI", "Devin", "Grok Bot", "Hermes Agent", "Muse", "own scripts"]}""")
 class Stop(Exception): pass
 def gh(*a, **k): return subprocess.run(["gh", *a], check=True, text=True, stdout=subprocess.PIPE, **k).stdout
@@ -136,7 +136,7 @@ def close():
     bad = []
     for c in M["close"]:
         n = c["pr"]
-        if dry: print(f"  would close #{n}, with one comment"); texts.append((f"Comment on #{n}, which closes", c["comment"].replace("{keep}", str(c["keep"] or "(the number of the corrected entry)")))); continue
+        if dry: print(f"  would close #{n}, with one comment"); texts.append((f"Comment on #{n}, which closes", c["comment"].replace("{keep}", str(c["keep"] or "(the number of the new entry)")))); continue
         try:
             p = api(f"repos/{UP}/pulls/{n}")
             if p["state"] != "open": print(f"  #{n} is closed already", flush=True); continue
@@ -146,7 +146,7 @@ def close():
             keep = c["keep"]
             if c["keep_branch"]:
                 q = api(f"repos/{UP}/pulls?state=open&head=jjoshua2:{c['keep_branch']}")
-                if not q: raise Stop("its corrected entry is not open")
+                if not q: raise Stop("the entry that should stand instead is not open")
                 keep = q[0]["number"]
             elif keep and api(f"repos/{UP}/pulls/{keep}")["state"] != "open": raise Stop(f"#{keep}, which should stand instead, is not open")
             say = c["comment"].replace("{keep}", str(keep))
@@ -208,7 +208,7 @@ if __name__ == "__main__":
     if bad: sys.exit("Nothing was changed. Before it can start: " + "; ".join(bad) + ".")
     print(f'The AI name on the entries: "{name}"')
     M = json.loads(file(SRC, DIR + "/batch8.json"))
-    STEPS = [("agents", "One shared agents.json on all entry branches", agents), ("fcc", f"{count('fcc')} electron gas entries, fcc cell", lambda: entries("fcc")), ("rounds", f"{count('rounds')} electron gas entries, fcc cell, of the stronger kind", lambda: entries("rounds")), ("others", f"{count('others')} other new entries", lambda: entries("others")), ("corrections", f"{count('corrections')} corrected entries, fcc cell", lambda: entries("corrections")), ("close", f"Close {len(M['close'])} entries whose energies were too low", close),
+    STEPS = [("agents", "One shared agents.json on all entry branches", agents), ("fcc", f"{count('fcc')} electron gas entries, fcc cell", lambda: entries("fcc")), ("rounds", f"{count('rounds')} electron gas entries, fcc cell, of the stronger kind", lambda: entries("rounds")), ("others", f"{count('others')} other new entries", lambda: entries("others")), ("corrections", f"{count('corrections')} entries that correct older ones, fcc cell", lambda: entries("corrections")), ("close", f"Close {len(M['close'])} entries whose energies were too low", close),
              ("strips", f"{count('strips')} t-J entry, 6x16 cylinder (uploads its 460 MB state file first)", strips),
              ("j1j2", f"J1-J2: {M['j1j2']['what']} (builds and uploads their state files, 8.4 GB)", j1j2)]
     unknown = [s for s in skip if s not in [x[0] for x in STEPS] + M["j1j2"]["entries"]]
