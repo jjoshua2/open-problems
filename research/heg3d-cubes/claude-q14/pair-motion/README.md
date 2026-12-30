@@ -18,6 +18,10 @@ Paths in the scripts are those of the machine they ran on.
 
 `entries/sc_114_P_57_57_2/`: theory and law only (`states/law/sc114_rs2.txt` of `research/gas-pair-amplitude`, engine ranges `97 97 40 40 12 14`). 4025.3 ± 13.1 µHa per electron from two accelerated runs of 16,384 samples, one with each sampler (seeds 511 and 612), 407 below our open entry #124. 0 of 96 crowded starts stayed trapped.
 
+## 114 electrons at rs 1, no step in the cell
+
+`entries/sc_114_P_57_57_1/`: theory and law only (`states/law/sc114_rs1.txt`, engine ranges `97 97 40 40 12 14`). 598620.8 ± 23.7 µHa per electron from two accelerated runs of 16,384 samples, one with each sampler (seeds 713 and 814), 770 below our open entry #271. 0 of 96 crowded starts stayed trapped.
+
 ## Not finished
 
 - `unfinished/sc_66_rs10_rs20/`: 66 electrons at rs 10 and 20 with their short energy runs (`.e*`). They don't beat the state with plane-wave backflow by more than the error.
