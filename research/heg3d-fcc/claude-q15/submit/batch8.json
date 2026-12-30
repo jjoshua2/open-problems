@@ -166,17 +166,17 @@
   },
   {
    "group": "strips",
-   "branch": "submit-tj-6x16-dmrg-sampled-20261230",
-   "meta": "submissions/tJ/rectangular-6x16_96_PO_h8_J0.35/2026-12-30_jjoshua2_dmrg-mps-sampled/metadata.yaml",
+   "branch": "submit-tj-6x16-dmrg-sampled-2400-20261230",
+   "meta": "submissions/tJ/rectangular-6x16_96_PO_h8_J0.35/2026-12-30_jjoshua2_dmrg-mps-sampled-2400/metadata.yaml",
    "title": "Add tJ/rectangular-6x16_96_PO_h8_J0.35 (DMRG matrix product state, sampled)",
-   "body": "**Instance:** tJ/rectangular-6x16_96_PO_h8_J0.35\n**System:** DMRG matrix product state, sampled (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nEnergy -0.547475 ± 0.000010 per site from two full-budget runs of our own, one with each of the verifier's samplers, 40 standard errors below the listed DMRG value of -0.5470833. The state has 1,800 spin multiplets per bond, is sampled like a neural state, and comes with its own local-energy kernel. The runs used a patched verifier (burn-in fix) and a C++ version of the same state for speed. The README says how the two were compared.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n",
+   "body": "**Instance:** tJ/rectangular-6x16_96_PO_h8_J0.35\n**System:** DMRG matrix product state, sampled (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nEnergy -0.547707 ± 0.000008 per site from two full-budget runs of our own, one with each of the verifier's samplers, 77 standard errors below the listed DMRG value of -0.5470833. The state has 2,400 spin multiplets per bond, is sampled like a neural state, and comes with its own local-energy kernel. The runs used our research version of the verifier (with a burn-in fix) and a C++ version of the same state for speed. The README says how the two were compared.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n",
    "instance": "tJ/rectangular-6x16_96_PO_h8_J0.35",
    "system": "DMRG matrix product state, sampled (Claude Code)",
-   "energy": "-0.5474753576",
-   "sha256": "bd27a54b79eaa4ff48b931d23efb24536a682bfea552ed7765b571f19c07d53b",
-   "checkpoint": "https://github.com/jjoshua2/qmbl-artifacts/releases/download/v2026.12-tj-cylinder-mps/tj616_D1800.msgpack",
-   "code": "https://github.com/jjoshua2/qmbl-artifacts/tree/c75753cfbc997b89b3b19f4e79b3bf8b753c29fa/tj-cylinder-mps",
-   "asset": "tj616_D1800.msgpack"
+   "energy": "-0.5477071487",
+   "sha256": "b8ac7de2df6584e8975db6e02e5f729f97c608a3c78dbf4465764e9a5b6475d8",
+   "checkpoint": "https://github.com/jjoshua2/qmbl-artifacts/releases/download/v2026.12-tj-cylinder-mps-2400/tj616_D2400.msgpack",
+   "code": "https://github.com/jjoshua2/qmbl-artifacts/tree/5840adf78d6edda19c9c82dc22d2a247dddcdfed/tj-cylinder-mps",
+   "asset": "tj616_D2400.msgpack"
   },
   {
    "group": "others",
@@ -325,14 +325,14 @@
  "pages": [],
  "close": [],
  "states": {
-  "tag": "v2026.12-tj-cylinder-mps",
-  "commit": "d9bcee6a58eb10df18a87bce65efa68331149124",
+  "tag": "v2026.12-tj-cylinder-mps-2400",
+  "commit": "3004512b2705373a8c907a0c8ddafc5f5aad8ff5",
   "dir": "tj-cylinder-states",
   "files": [
    {
-    "asset": "tj616_D1800.msgpack",
-    "size": 268750840,
-    "sha256": "bd27a54b79eaa4ff48b931d23efb24536a682bfea552ed7765b571f19c07d53b"
+    "asset": "tj616_D2400.msgpack",
+    "size": 460008343,
+    "sha256": "b8ac7de2df6584e8975db6e02e5f729f97c608a3c78dbf4465764e9a5b6475d8"
    }
   ]
  },
