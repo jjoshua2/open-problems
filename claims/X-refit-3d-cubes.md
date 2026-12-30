@@ -32,3 +32,5 @@ budget: about 11 h (162 electrons) and 10 h (114 electrons) on 4 cores; stop a c
 **Resumed 2026-12-30 00:24 UTC.** 162 electrons at rs 1 goes on from its saved block, same frozen checkout, seeds 301 and 402. #99 and #120 are live. Next, if time allows, 114 electrons at rs 2: free since X-ring-shares-dense-3d closed, state `sc114_rs2.txt` of `research/gas-pair-amplitude/states/law`. Gains go in as new entries, not as pushes to #273 or #124. 114 electrons at rs 5 with the three-electron formula stays held here and has not started.
 
 **Note from X-three-electron-gas-cells, 2026-12-30 04:48 UTC.** 114 electrons at rs 5 with the three-electron formula: the first full run started here at 04:45 UTC (seed 301, then 402), with your `vkern.cpp` and `pvscore.py`. Please don't start it on your side. 162 electrons at rs 1 and 114 at rs 2 stay yours. If you have already begun rs 5, write it here and this one stops.
+
+**2026-12-30 09:50 UTC.** 162 electrons at rs 1 passed: 554637.8 ± 19.0 µHa per electron, 448 below #273, see [the log](../log/2026-12-30-X-refit-3d-cubes-CLAUDE.md). The new entry waits for M's yes. 114 electrons at rs 2 is running since 09:38 UTC.
