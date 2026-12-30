@@ -1,0 +1,54 @@
+{
+  "seeds": [
+    2369864140,
+    2886072081
+  ],
+  "instance_id": "Hubbard/square_256_P_118_8",
+  "inputs": [
+    "--state",
+    "python:/home/claude/pk/pkg/118s/host_state.py:build",
+    "--params",
+    "/home/claude/pk/pkg/118s/state.npz",
+    "--chunk-size",
+    "49152"
+  ],
+  "provenance": {
+    "instance_sha256": "75ee6552b9104db8e637d00551c282c85332e20ca882313af1777f12ae7347fa",
+    "verifier_sha256": "d3a21e3d01924777e91e7246929fe9402d44d5b5d4bb520b823f8431dafc3147",
+    "verifier_commit": "986670bb285847f33a3fe917b9f64bea7a374723",
+    "dependencies": {
+      "python": "3.13.18",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "netket": "3.23.0",
+      "jax": "0.8.3",
+      "jaxlib": "0.8.3",
+      "flax": "0.12.6",
+      "h5py": null
+    },
+    "plain": false,
+    "framework": "python",
+    "entry_point": "build",
+    "state_file_sha256": "efe47c21ad88320d2a9d3b1ec95c2cb8d946015b05aff23f3f1c3db0bdf8227e",
+    "checkpoint_sha256": "a5f1bb19dbfa771f08d982772ccc6c02e8f577fc3b19e5829b800a60d6731b02",
+    "kernel_sha256": null,
+    "refresh": false,
+    "spin_burn": null,
+    "spin_chains": null
+  },
+  "instance_file": "/home/claude/pk/pkg/118s/instance.json",
+  "reference_file": "/home/claude/pk/pkg/118s/configs.npz",
+  "reference_sha256": "fa3d99510420a75ca720016fd1ef3f9725770f6aae703c62fceaf110517ff98d",
+  "mode": "research",
+  "max_hours": 24.0,
+  "continues": true,
+  "runtime": {
+    "machine": "x86_64",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "cores": 4,
+    "env": {
+      "JAX_PLATFORMS": "cpu",
+      "JAX_ENABLE_X64": "true"
+    }
+  }
+}
