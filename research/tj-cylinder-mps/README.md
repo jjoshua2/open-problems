@@ -33,3 +33,4 @@ The paths in the scripts are those of the machine they ran on.
 - `pair_any.sh` is `pair.sh` for the states of `tj_any.py`. `instances/` holds the 4x4 test cell, whose exact energy (-6.653209247) the code reproduces.
 - Logs in `logs/8x8_h1/`.
 - Memory: the verifier exports a kernel that uses `lax.map(batch_size=...)` with a fixed batch of 512, and `KBATCH` samples are contracted at once. At 32 the 8x8 state needs more than 14 GB and the run was killed twice, before it had any samples. `tj_any.py` now takes 8 (6 GB). One exported call costs 20 minutes on 4 CPU cores, because it is always filled up to 512; the accelerated runs make one per start of the first sampler.
+- State `tj88h1_G.msgpack` (256 MB, sha256 77295128a9b92bc317375fe6d4aa13ef4c306a715d1b78f45e210dabb987e8b0): exact -0.38011487 per site, pair -0.3801103(29), both runs qualified with a warning about heavy tails.
