@@ -2,7 +2,7 @@
 item: X-Hubbard-PA16-half-U6-fixed-ground-trial
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T11:51Z
 branch: research-index
 index_commit: a6833c5358e7a0849db3c952579ec9f139a06a51
@@ -16,3 +16,5 @@ budget: 2CPU/30min/3GiB; preflight memory/census and signs, combined concurrent 
 ---
 
 Actual post AP16 reservation audit 996ffea8de73711f10128bb32950fcbe47c69e9afce3ff24e39ae55270c6b14b clean. U4 independent cone passed, archive pending; distinct held-out coupling not used to tune method.
+
+**Done:** independent full physical signed U6 moments PASS, U−10.912368081034, V≤2.90353546e−16, residual≤1.7040e−8. No ground lower.

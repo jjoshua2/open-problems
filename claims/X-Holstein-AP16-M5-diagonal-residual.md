@@ -2,7 +2,7 @@
 item: X-Holstein-AP16-M5-diagonal-residual
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T11:49Z
 branch: research-index
 index_commit: ca93c8aae181f10a26e41924b49c43a8eea75db0
@@ -16,3 +16,5 @@ budget: 2CPU/30min/3.5GiB; preflight combined memory, no WSL/GPU, no target scan
 ---
 
 Actual post-U4 reservation audit e541a9bd883b17ac1c227334ca2a876125c77a2ebc873ea5a0cee5bda62b4794 clean. Unweighted matched control is frozen independently verified result, not new experiment. No conflicting claim.
+
+**Done:** independent full exact moments match: tiny U improvement .000062883506t (<.005), variance +.283129%, both material gates NONWIN. Exact upper−22.517597625191t recorded without method win.

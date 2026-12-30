@@ -1,0 +1,10 @@
+census D 12870 G 64 rows 2591844 full signed cover 164825636 forbidden cover 811264 unsigned 2617648 hop checks 14057472 orbit checks 165878016 raw visits 88473600 elapsed 3.26112 rss 40064
+second 20 elapsed 9.54223 rss 181888
+second 40 elapsed 15.4964 rss 181888
+second 60 elapsed 21.6805 rss 181888
+second 80 elapsed 27.4518 rss 181888
+second 100 elapsed 33.2624 rss 181888
+second 120 elapsed 38.7707 rss 181888
+second 140 elapsed 44.75 rss 181888
+Ritz reconstruction norm 0.99904468172924987 physical max 0.12656058647057175 q length 2591844 elapsed 50.269321292000001 rss 202112
+DONE second elapsed 50.273003711999998 rss 202112

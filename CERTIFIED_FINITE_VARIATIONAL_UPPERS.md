@@ -2816,3 +2816,19 @@ Exact sole M5 residual and prelocked grid, k=−1086. Independently reproduced c
 | Instance | Physical certified upper | Storage total upper | Witness |
 |---|---:|---:|---|
 | Holstein/chain_16_A_f8_w1_g1.5 | −22.517534741685 t total | −22.517534741685 | Exact residual Rayleigh, [independent receipts](research/certified-Holstein-AP16-M5-single-residual/independent/SHA256SUMS) |
+
+## AP16 M5 diagonal Jacobi residual — both material gates nonwin (December 30 UTC)
+
+Same sole q5, fixed phonon-rank factors and exact grid; independent full M7 bilinears all match. U−22.517597625191t improves prior by just .000062883506t, below .005 target; V .412128070965563 is .283129% higher. Both prospective material gates NONWIN, tiny exact upper preserved; no new pole/lower/phase/official score. [Proof](research/certified-Holstein-AP16-M5-diagonal-residual/RESULT.md).
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Holstein/chain_16_A_f8_w1_g1.5 | −22.517597625191 t total | −22.517597625191 | Exact Jacobi residual Rayleigh (material gates nonwin), [independent audit](research/certified-Holstein-AP16-M5-diagonal-residual/independent/AUDIT.md) |
+
+## Hubbard PA16 half U6 fixed ground trial (December 30 UTC)
+
+Actual signed PA4×4 fixed8+8 unshifted U6, exact full physical Rayleigh independently audited all165,636,900 states and88,473,600 visits. Variance≤2.90353546e−16 and full residual≤1.7040e−8t, stochastic VMC and AFQMC central values above exact upper but no official score or true ground lower. [Proof](research/certified-Hubbard-PA16-half-U6-fixed-ground-trial/RESULT.md).
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Hubbard/square_16_PA_8_6 | −0.682023005064625 t/site | −10.912368081034 | Exact full repulsive Rayleigh, [independent audit](research/certified-Hubbard-PA16-half-U6-fixed-ground-trial/independent/AUDIT.md) |
