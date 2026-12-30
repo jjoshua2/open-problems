@@ -30,9 +30,9 @@ Microhartree per electron. "Settled" is our own sampling of the same state with 
 | entry | cell | published | settled | too low by | listed value | our other entry on the cell | what we propose |
 |---|---|---:|---:|---:|---:|---|---|
 | #564 | 226 (113:113), rs 40 | -17630.86 ± 0.53 | **-17592.63 ± 1.45** | 38.2 | -17554.8 | **#496**, plain state, -17608.51 ± 0.19, lower by 15.9 | close #564 |
-| #576 | 274 (137:137), rs 40 | -17630.07 ± 0.46 | **-17602.50 ± 1.09** | 27.6 | -17482.4 | **none is open** | corrected entry, then close #576 |
+| #576 | 274 (137:137), rs 40 | -17630.07 ± 0.46 | **-17602.50 ± 1.09** | 27.6 | -17482.4 | new plain entry prepared, -17605.58 ± 0.17, two accelerated runs, lower by 3.1 | open the plain entry, then close #576; the corrected entry of #576 is not needed then |
 | #577 | 274 (137:137), rs 50 | -14457.01 ± 0.33 | **-14444.50 ± 0.63** | 12.5 | -14334.8 | none is open | corrected entry, then close #577 |
 | #565 | 226 (113:113), rs 50 | -14461.02 ± 0.32 | **-14455.44 ± 0.71** | 5.6 | -14340.3 | #494, plain state, -14438.01 ± 0.14, higher by 17.4, stays open | corrected entry, then close #565 |
 | #550 | 178 (89:89), rs 80 | -9437.54 ± 0.15 | **-9435.01 ± 0.36** | 2.5 | -9382.2 | #362, plain state, -9419.48 ± 0.10, higher by 15.5, stays open | corrected entry, then close #550 |
 
-At 274 electrons and rs 40 our plain state has -17605.66 ± 0.25 in one accelerated run. It has never been entered. Its second run is going, and a new entry follows if that one qualifies.
+The plain state at 274 electrons, rs 40: branch `submit-heg3d-fcc-274-137-137-rs40-capped-sjb-20261230`, page text in `new-entry-274-rs40.json`.

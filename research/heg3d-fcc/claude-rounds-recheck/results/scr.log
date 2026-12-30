@@ -116,3 +116,22 @@ fcc_226_P_113_113_70 warm-up ends after 40 blocks, D differs by 0.9 +- 2.6; sett
 RESULT {'cell': 'fcc_226_P_113_113_70', 'energy': -10666.44, 'error': 0.47, 'high': -10666.49, 'high_se': 0.69, 'low': -10666.39, 'low_se': 0.65, 'D_high': 51.32, 'D_low': 53.34, 'D_se': 2.0, 'warm': 40, 'samples': 1024, 'seconds': 1993.49, 'seed': 35463165846257, 'D_published': 53.19, 'D_published_se': 1.71, 'published': -10666.03, 'published_se': 0.17, 'shift': -0.41, 'shift_se': 0.5}
 fcc_226_P_113_113_80 relaxed in 6+5 rounds, left 0; D when set 281 -527, after relaxing 258 -516 t 207
 fcc_226_P_113_113_80 warm-up 10: D 90.4 -92.8 +- 3.4 acc 0.61 0.09 swap 0.21 t 475
+fcc_226_P_113_113_80 warm-up 20: D 57.6 -11.8 +- 3.5 acc 0.61 0.09 swap 0.21 t 716
+fcc_226_P_113_113_80 warm-up 30: D 39.6 27.3 +- 3.4 acc 0.60 0.09 swap 0.19 t 963
+fcc_226_P_113_113_80 warm-up 40: D 33.7 27.3 +- 3.6 acc 0.57 0.11 swap 0.22 t 1203
+fcc_226_P_113_113_80 warm-up ends after 40 blocks, D differs by 6.4 +- 4.6; settled 30.5 +- 2.3, end of the published run 37.2 +- 1.8
+RESULT {'cell': 'fcc_226_P_113_113_80', 'energy': -9437.53, 'error': 0.41, 'high': -9437.94, 'high_se': 0.54, 'low': -9437.12, 'low_se': 0.62, 'D_high': 29.58, 'D_low': 31.53, 'D_se': 2.79, 'warm': 40, 'samples': 1024, 'seconds': 1849.51, 'seed': 95999356853101, 'D_published': 37.21, 'D_published_se': 1.8, 'published': -9438.04, 'published_se': 0.15, 'shift': 0.51, 'shift_se': 0.44}
+fcc_178_P_89_89_70 relaxed in 6+3 rounds, left 0; D when set 223 -390, after relaxing 202 -375 t 115
+fcc_178_P_89_89_70 warm-up 10: D 58.9 -39.4 +- 2.9 acc 0.60 0.15 swap 0.18 t 263
+fcc_178_P_89_89_70 warm-up 20: D 35.6 11.2 +- 2.0 acc 0.62 0.14 swap 0.19 t 417
+fcc_178_P_89_89_70 warm-up 30: D 26.2 25.5 +- 1.5 acc 0.59 0.16 swap 0.19 t 570
+fcc_178_P_89_89_70 warm-up 40: D 27.5 23.5 +- 1.6 acc 0.61 0.12 swap 0.19 t 728
+fcc_178_P_89_89_70 warm-up ends after 40 blocks, D differs by 4.0 +- 2.1; settled 25.5 +- 1.1, end of the published run 27.8 +- 1.5
+RESULT {'cell': 'fcc_178_P_89_89_70', 'energy': -10667.12, 'error': 0.42, 'high': -10667.26, 'high_se': 0.6, 'low': -10666.97, 'low_se': 0.6, 'D_high': 30.77, 'D_low': 27.63, 'D_se': 1.95, 'warm': 40, 'samples': 1024, 'seconds': 1177.65, 'seed': 113052092690682, 'D_published': 27.77, 'D_published_se': 1.47, 'published': -10666.63, 'published_se': 0.16, 'shift': -0.48, 'shift_se': 0.45}
+fcc_232_P_145_87_80 relaxed in 6+4 rounds, left 0; D when set 216 -536, after relaxing 195 -527 t 200
+fcc_232_P_145_87_80 warm-up 10: D 26.9 -137.4 +- 4.3 acc 0.60 0.09 swap 0.20 t 496
+fcc_232_P_145_87_80 warm-up 20: D -7.1 -67.8 +- 4.2 acc 0.59 0.09 swap 0.20 t 811
+fcc_232_P_145_87_80 warm-up 30: D -27.4 -33.0 +- 3.7 acc 0.60 0.09 swap 0.18 t 1089
+fcc_232_P_145_87_80 warm-up 40: D -30.3 -27.5 +- 2.6 acc 0.61 0.09 swap 0.18 t 1345
+fcc_232_P_145_87_80 warm-up ends after 40 blocks, D differs by -2.9 +- 3.5; settled -28.9 +- 1.8, end of the published run -18.6 +- 1.7
+RESULT {'cell': 'fcc_232_P_145_87_80', 'energy': -9437.04, 'error': 0.28, 'high': -9436.87, 'high_se': 0.31, 'low': -9437.21, 'low_se': 0.47, 'D_high': -29.58, 'D_low': -30.79, 'D_se': 1.74, 'warm': 40, 'samples': 2048, 'seconds': 2887.14, 'seed': 145783325273922, 'D_published': -18.56, 'D_published_se': 1.7, 'published': -9437.44, 'published_se': 0.13, 'shift': 0.41, 'shift_se': 0.31}
