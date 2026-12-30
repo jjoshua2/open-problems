@@ -75,7 +75,7 @@ md=f"""# HEG2D/{inst}: {'iterated backflow' if P else 'iterated backflow with co
 | Run | Sampler | Seed | Samples | Energy per electron | Status |
 |---|---|---|---|---|---|
 | 1 | all-electron moves{I.get('sampler1','')} | {A['seed']} | {A['n_samples']:,} | {F(A)} | {st(A)} |
-| 2 | one-electron moves (second sampler) | {C['seed']} | {C['n_samples']:,} | {F(C)} | {st(C)} |
+| 2 | one-electron moves (second sampler){I.get('sampler2','')} | {C['seed']} | {C['n_samples']:,} | {F(C)} | {st(C)} |
 
 They agree within {K['agreement_sigmas']:.1f} standard errors, and {'the combination rule of verifier v1.14.3' if I.get('verifier') else "the verifier's combination"} reports no problems.{I.get('check','')}
 
