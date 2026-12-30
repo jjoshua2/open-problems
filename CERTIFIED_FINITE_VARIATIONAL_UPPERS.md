@@ -2896,3 +2896,11 @@ Actual periodic U8 independently verified exact full physical signed Rayleigh al
 | Instance | Physical certified upper | Storage total upper | Witness |
 |---|---:|---:|---|
 | Hubbard/square_16_P_8_8 | −0.52930468838725 t/site | −8.468875014196 | Exact full literal periodic Rayleigh, [independent proof](research/certified-Hubbard-P16-half-U8-fixed-ground-trial/independent/AUDIT.md) |
+
+## AP16 full rank6 projected residual — independently verified all gates PASS (December 30 UTC)
+
+All21,830,340 rank6 B6 entries and complete AB6 ranks5–7, exact full inherited rank8 and all 21 overlap moments independently verified. U−22.554910313674t, strict gain .013048996922t, exact V .20561193940522524 down25.0837356% including stretch. L−23.456 unchanged; no new support or phase/official score. [Proof](research/certified-Holstein-AP16-M7-full-rank6-residual/RESULT.md).
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Holstein/chain_16_A_f8_w1_g1.5 | −22.554910313674 t total | −22.554910313674 | Exact full rank6 projection, [independent audit](research/certified-Holstein-AP16-M7-full-rank6-residual/independent/AUDIT.md) |

@@ -1,0 +1,12 @@
+basis 6 rows 30018404 expanded 960269310
+arith guard B7 bound 1383628906506279941 AB7 bound 282260296927281107964 Q/AQ bound 9733342050510235530712596
+B5 hash reproduced ccd112413f37578c7b9cbe5d9e04a1f86a88ffc56798d9edac5b93853cb0d7ce
+AB5 hash reproduced 0383b9c46fc1b57a3708cf80be52802c19392797b8d2aa064834866ef9640535
+Aδ7 sparse norms/census reproduced, rank8 active 382333
+B7 hash reproduced 68596440 nonzero 68596440 SHA 08bf9035e6d66d07b11e3c35a122b4870e36a7508364e0cae52c523a80a3d739 raw rank7 matched
+B6 signed128 prelock bound 23533555578724290540 AB6 4800845338059755270160
+B6 frozen 21830340 nonzero 21830340 SHA 14aeabbeb600cc51eb9d0011b245dbd817ffec01e9f36e98cd1b0d2475f8fc36 raw rank6/AB7 controls matched
+rank 5 exact AB6 complete 6237090
+rank 6 exact AB6 complete 21830340
+rank 7 exact AB6 complete 68596440
+full AB6 complete, all parent AB7 controls matched

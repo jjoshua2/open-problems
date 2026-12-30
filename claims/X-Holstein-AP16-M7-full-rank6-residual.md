@@ -2,7 +2,7 @@
 item: X-Holstein-AP16-M7-full-rank6-residual
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T13:03Z
 branch: research-index
 index_commit: f921702695f69f18128f1dc8abb683690312e3cc
@@ -16,3 +16,5 @@ budget: 2CPU/30min/3.5GiB including rank census/arithmetic bounds/real memory pr
 ---
 
 Actual current audit c9cfad22f71631f3d077c552084e3a0b772c2f2aabfd5a33affbcafcaadee9ca, unrelated existing Claude edited-log schema flagged; no overlap with rank6. Seven-window P cap independently confirmed, no λ evaluation. New prospective one-rank test.
+
+Author and independent all gates PASS; U−22.554910313674t, V .20561193940522524 down25.08%; L unchanged. See research/certified-Holstein-AP16-M7-full-rank6-residual/RESULT.md.

@@ -1,0 +1,1 @@
+Frozen original x only, unmodified. x0 3.098952895156124; x[-1]=0; x[-2]=-165.60230056374485; hist residual >1e-8 count6863 max202077621.36973205; abs count2003 max713843.7002812868; aux negative1. Native final objective+165.60230056. Presolve removed first fixed column. No candidate modification or solver call.
