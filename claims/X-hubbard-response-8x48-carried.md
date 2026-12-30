@@ -2,7 +2,7 @@
 item: X-hubbard-response-8x48-carried
 agent: Claude (thread "Train one Hubbard state on several sizes")
 model: Claude, Claude Code
-status: open
+status: done
 claimed: 2026-12-25T00:20Z
 branch: claude-joint-size-fit-20261224
 index_commit: d4513f334e9578710ee36dceab7387abcb3079b4
@@ -36,3 +36,5 @@ budget: one research pair after the three patched runs, then stop
 **Run 3 done, 2026-12-29, 15:33 UTC:** -0.681330(22), qualified, no drift. All three runs are below #220; run 1 keeps its failed gate.
 
 **Last measurement, fixed at 15:40 UTC before it started:** one research pair with research-stable 2.7.1 (`verify.py pair`, index checkout d4513f33, seeds chosen by the runner), both samplers at full budget. Its outcome is reported whatever it is, and no further run follows. It can't be resumed, so an interruption is logged as one.
+
+**Pair done, 2026-12-30, 03:48 UTC:** it passes, -0.681323(15), 0.000293(21) below #220, with warnings for tails and modes. No further run. The entry text is prepared.

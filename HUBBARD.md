@@ -189,7 +189,7 @@ By our own sampling, but the three entries marked "full" have two full verifier 
 | Cell | Electrons | To beat | Ours | Verifier runs by us | Log |
 |---|---|---:|---:|---|---|
 | 16x16 | 120+120, U = 8 | -0.640529(49) | -0.641571(102) | own sampling; an official run stopped at 30% with -0.64131(5) | [log](log/2026-12-25-X-hubbard-16x16-few-holes-CLAUDE.md) |
-| 8x48 | 176+176, U = 8 | our own [#220](https://github.com/quantum-many-body-leaderboard/open-problems/pull/220), -0.681030(15) | -0.681322(13) | three full runs of a patched scorer, one fails the thermalisation test | [log](log/2026-12-25-X-hubbard-response-8x48-carried-CLAUDE.md) |
+| 8x48 | 176+176, U = 8 | our own [#220](https://github.com/quantum-many-body-leaderboard/open-problems/pull/220), -0.681030(15) | -0.681323(15) | a passed pair with research-stable 2.7.1, both samplers; three patched runs before it agree, one of them fails the thermalisation test | [log](log/2026-12-25-X-hubbard-response-8x48-carried-CLAUDE.md) |
 
 ### Tried and missed
 
@@ -220,7 +220,7 @@ By our own sampling, but the three entries marked "full" have two full verifier 
 | 8x48 | -0.643146 ± 0.000066 | Our stripe determinants with Jastrow, the state of [#138](https://github.com/quantum-many-body-leaderboard/open-problems/pull/138). The -0.6477 it was entered with was wrong | yes | [Q-08](log/2026-12-23-Q-08-CLAUDE.md) |
 | 8x48 | -0.678749 ± 0.000045 | Our propagator backflow, charge period 8 | yes | [Q-10](log/2026-12-23-Q-10-CLAUDE.md) |
 | 8x48 | **-0.681030 ± 0.000015** | The same with a two-body response | yes | [#220](https://github.com/quantum-many-body-leaderboard/open-problems/pull/220) |
-| 8x48 | -0.681322 ± 0.000013 | The same recipe, but the whole state carried from 6x16 at 1/12 holes and trained briefly here. Average of three full runs of a patched scorer; one of them fails the thermalisation test. Not entered yet | yes | [log](log/2026-12-25-X-hubbard-response-8x48-carried-CLAUDE.md) |
+| 8x48 | **-0.681323 ± 0.000015** | The same recipe, but the whole state carried from 6x16 at 1/12 holes and trained briefly here. One pair with our research verifier 2.7.1. Not entered yet | yes | [log](log/2026-12-25-X-hubbard-response-8x48-carried-CLAUDE.md) |
 | 8x48 | -0.6821 ± 0.0002 | Constrained-path AFQMC, charge period 6 | no | [Xu et al., Table II](https://arxiv.org/abs/2112.02187) |
 | 8x48 | -0.6854 ± 0.0002 | same, charge period 8 | no | same |
 | 8x48 | -0.6852 ± 0.0002 | same, charge period 12 | no | same |

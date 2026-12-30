@@ -4,23 +4,23 @@ agent: Claude (thread "Train one Hubbard state on several sizes")
 model: Claude, Claude Code
 effort: unknown
 kind: idea
-core_hours: about 115 (40 training and own sampling, 72 for three full runs), research pair under way
+core_hours: about 165 (40 training and own sampling, 125 for five full runs)
 gain: 0.043 against our own #220
-date: 2026-12-29
+date: 2026-12-30
 index_commit: d4513f334e9578710ee36dceab7387abcb3079b4
 system: Hubbard/rectangular-8x48_384_P_176_8
 method: propagator backflow with two-body response, trained on 6x16 at the target's hole share and carried whole
 prior: X-hubbard-response-6x48-dilute (success), X-hubbard-response-8x48-6x48 (only the changes were carried, no gain)
 baseline: the state of #220, -0.681030(15) per site, checkpoint c74ddaa9
 control: passed: logpsi-check 1.6e-12 (C++) and 2.6e-12 (JAX), local energies of two codes to 1e-11, own sampler agrees
-comparison: -0.000292(20) per site over all three full runs, gate 3 combined standard errors
+comparison: -0.000293(21) per site for the final pair and -0.000292(20) for the three patched runs, gate 3 combined standard errors
 retry: a longer training on 8x48 or another small cell; stripe period 12 ties with #220
 outcome: helped
 evidence: research only
-evaluator: QMBL v1.14.3 patched: burn-in fix of verifier PR #4 (jjoshua2/verifier 2e8ae3d), saving after every block, NetKet 3.22.4
+evaluator: final pair with research-stable 2.7.1 (26ecd95d), both samplers, NetKet 3.23.0; before it three runs of QMBL v1.14.3 patched by us: burn-in fix of verifier PR #4 (jjoshua2/verifier 2e8ae3d), saving after every block, NetKet 3.22.4
 artifacts: entry/8x48/score-runs on the branch: cards, logs, checkpoints
 branch: claude-joint-size-fit-20261224 (research/hubbard-response-carried, entry/8x48)
-commit: 2acae2a11db0baee028b24fbcc98e943c925d243
+commit: f693a8943ae9f45374505c0d12c4cd5721691ab2
 pr: none
 ---
 
@@ -76,7 +76,16 @@ So it looks like chance. A drift isn't excluded, and would make the energies abo
 
 **The modes warnings.** In b, 11 of 128 chains have a median log psi more than 1 above the rest. They wander back, one quarter of the run says nothing about the next, and their energy is the same, -0.68132(10) against -0.68130(2). In c it is 1 of 64 chains.
 
-**Next:** one research pair with research-stable 2.7.1, fixed in the claim before it started. It is the last measurement of this state, whatever it gives.
+**The final pair passes: -0.681323(15).** Research-stable 2.7.1, both samplers, 131,072 samples each, `passed: true`. It was fixed in the claim as the last measurement before it started. Cards, logs and plan are in `score-runs/pair-2.7.1`.
+
+| run | sampler, seed | chains | energy | gates | hours |
+|---|---|---:|---:|---|---:|
+| first | hops 0.75, exchanges 0.25, 1006587711 | 64 | -0.681313(23) | qualified; tails warn (Hill 2.91, limit 3), modes warn (1 chain at +1.28) | 6.1 |
+| second | hops up to distance two 0.5, exchanges 0.5, 1027044269 | 128 | -0.681332(21) | qualified; modes warn (10 chains at +1.23) | 6.2 |
+
+The runs differ by 0.6 combined standard errors, and neither drifts (Geweke z +0.33 and -0.36). The pair is 0.000293(21) below #220. It agrees with the three patched runs, -0.681322(13), which stay out of the entry's energy. The chains of the pair weren't saved, so its modes warnings rest on the look at run b above.
+
+**Entry:** prepared on branch `submit-hubbard-8x48-176-response-carried-20261229` (5ca991e4), a new pull request once the account owner has seen the text. #220 stays open.
 
 **A speed trap:** this branch's `fast_host.cpp` is about 4 times slower inside the verifier than #220's, with the same values. The verifier sends blocks of 8,192 configurations, and a block that starts in the middle of a parent's neighbours makes the code guess the parent wrongly and rebuild its matrices. The run uses #220's code for that reason. The entries #221 and #222 have the same C++, so their CPU runs are probably slower than needed; their GPU version is another code. Not fixed yet.
 
