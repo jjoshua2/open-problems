@@ -1,0 +1,46 @@
+{
+ "n": 20,
+ "atol": 1e-07,
+ "rtol": 1e-07,
+ "phase_offset": 0.0,
+ "checks": {
+  "log_abs": {
+   "max_abs": 5.9117155615240335e-12,
+   "index": 19,
+   "mean_real": -8.185452315956353e-13,
+   "rms": 2.8888539074926896e-12,
+   "failed_count": 0,
+   "pass": true
+  },
+  "phase": {
+   "max_abs": 0.0,
+   "index": 0,
+   "mean_real": 0.0,
+   "rms": 0.0,
+   "failed_count": 0,
+   "pass": true
+  },
+  "kinetic": {
+   "max_abs": 1.6555645743210334e-12,
+   "index": 17,
+   "mean_real": 7.730552309404005e-14,
+   "rms": 3.7048066432963015e-13,
+   "failed_count": 0,
+   "pass": true
+  }
+ },
+ "pass": true,
+ "kinetic_reference": "revrev",
+ "instance_id": "HEG2D/square_69_P_69_0_40",
+ "diagnostic_only": true,
+ "candidate_dtypes": {
+  "logpsi": "complex128",
+  "kinetic": "float64"
+ },
+ "reference_dtypes": {
+  "logpsi": "complex128",
+  "kinetic": "complex128"
+ },
+ "verifier": "research 2.9.1 (based on QMBL v1.14.3)",
+ "configs_sha256": "7332a4f881f2c01e9460f7bac2b9be48e55a58e971a36cbb2f6ac191963cf43a"
+}
