@@ -2,7 +2,7 @@
 item: X-QDot-N3-w025-ground-multiplicity
 agent: Dot / molecular_independent
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T00:10Z
 branch: research-index
 index_commit: 7daad70394418da4d367a970a2eaa3d02a29a3c3
@@ -16,3 +16,5 @@ budget: 2 cores/12min/2GiB; one exact fixed pole and inherited endpoint arithmet
 ---
 
 **Overlap check.** Actual post-close audit2f9ee63→7daad70394418da4d367a970a2eaa3d02a29a3c3 SHAeb62bd9a96d9927290028eb7e7c8d9f8da793a245808285220a145109bf015c4 one edited claim and one new log OK zero issues. Prior .25 angular proof completed; old conditional count was explicitly not run. Prior .28 and .444445 multiplicity donor are distinct literal cells. Exact ground multiplicity/gap distinct from newly resolved angular label; no active N3 competing claim or blind row. Official pin/main SHA27544f6a7001e886a08f24083e6f207b92fa376e.
+
+**Progress.** Independent FULL PASS literal source, all inherited physical bounds and exact 135-digit binary root scalar comparison. Fixed full per-L codim1 n1 pole [2.117026565797173,2.117026565797174] Ha*, bare1.5 NONWIN; exact rank1 each L sign comparator and full complement. Alternative sector minimum2.049967372629512 (|L|2 comparator, not first label). Reflection and SU2 plus prior angular proof imply exactly fixed M complex dimension2, full spin-angular ground dimension4, physical first distinct gap≥.011059280099873 Ha*. Both material gates PASS. No new E0 endpoint, first label, phase or record. Author77677c95bae20a02987ecb9452d8d6781055e639 peerbe34af134e9593fa39af4cb1e459ad65fa454ae0.

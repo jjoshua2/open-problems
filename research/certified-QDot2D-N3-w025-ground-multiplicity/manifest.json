@@ -1,0 +1,13 @@
+{
+  "actual": "QDot2D/harmonic_3_O_2_1_w0.25",
+  "path": "research/certified-QDot2D-N3-w025-ground-multiplicity/",
+  "status": "author PASS, bare control NONWIN, independent review pending",
+  "files": {
+    "rows.json": "c319727b39f798a1c4a9d86dc21aefe44faf41e5",
+    "README.md": "ad9c2fd48078fab237df0ef05585d752a31bf4b8",
+    "source-receipt.json": "284116c12149c1d432ee2cfe02dce0e724924fb4",
+    "official-source.json": "27544f6a7001e886a08f24083e6f207b92fa376e",
+    "verify.js": "a5dbac78b99f37d0fbe64420ea50fcc3683fd3ae",
+    "prelock.md": "0491e336c6e9bf99e581ec18e48a1d66e316733a"
+  }
+}

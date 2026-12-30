@@ -1,0 +1,37 @@
+{
+  "path": "research/certified-QDot2D-N3-w025-ground-multiplicity/independent/",
+  "author": "77677c95bae20a02987ecb9452d8d6781055e639",
+  "claim": "2b46c57c6d2d17fa5dfab34b1c13565f96ac6765",
+  "priorPins": {
+    "repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "path": "data/QDot2D/harmonic_3_O_2_1_w0.25.json",
+    "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sha": "27544f6a7001e886a08f24083e6f207b92fa376e",
+    "mainPinByteMatch": true,
+    "preclaim": "7daad70394418da4d367a970a2eaa3d02a29a3c3",
+    "reservation": "2b46c57c6d2d17fa5dfab34b1c13565f96ac6765",
+    "audit": "a172664f088be0b7e003ee47da95126d6a2c789039d748466e1ce9585bb24e04",
+    "upperLedger": "30264a8ee8e3ca0ff4cfa5cc09f92c145fa843c4",
+    "upperPeer": "2cece24aebe3faf0ad8377e58e74629896409a00",
+    "upperPeerNote": "feb2807daa77e3e8e860b812f717628ed937dd8c",
+    "nonlinearAngularPeerNote": "3ba07a5bcdcc993cb1de0a4675884da0efa795f3",
+    "priorThreeFrequencyNote": "1d6dad7db456f1727ad3aa2a00dbb9713e15487a",
+    "oldPartialPeer": "b4502912448e15b3ec7eba54152107244be30346",
+    "donorMultiplicityPeerNote": "600a179b87f005fefc9199ffbec52be03940a6fb"
+  },
+  "nonlinearPeer": "f6d95773fa7d208b4f1151b83bf2035c3ca09811",
+  "files": {
+    "README.md": "32fece9928174ef673f4699c1c187be3b60357cb",
+    "alternate.js": "7a84efe0644bee9221f504b0c7f7de3a71deb5ec",
+    "rows.json": "53b6c4c0f360fb3ee0fa2b042f100bfea81eaf15"
+  },
+  "authorFiles": {
+    "rows.json": "c319727b39f798a1c4a9d86dc21aefe44faf41e5",
+    "README.md": "ad9c2fd48078fab237df0ef05585d752a31bf4b8",
+    "source-receipt.json": "284116c12149c1d432ee2cfe02dce0e724924fb4",
+    "official-source.json": "27544f6a7001e886a08f24083e6f207b92fa376e",
+    "verify.js": "a5dbac78b99f37d0fbe64420ea50fcc3683fd3ae",
+    "prelock.md": "0491e336c6e9bf99e581ec18e48a1d66e316733a"
+  },
+  "decision": "FULL PASS actual fixedM ground dim2, full dim4 and distinct gap>=.011059280099873; bare control NONWIN."
+}

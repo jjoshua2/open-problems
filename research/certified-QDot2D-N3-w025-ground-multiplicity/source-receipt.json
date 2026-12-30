@@ -1,0 +1,17 @@
+{
+  "repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+  "path": "data/QDot2D/harmonic_3_O_2_1_w0.25.json",
+  "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "sha": "27544f6a7001e886a08f24083e6f207b92fa376e",
+  "mainPinByteMatch": true,
+  "preclaim": "7daad70394418da4d367a970a2eaa3d02a29a3c3",
+  "reservation": "2b46c57c6d2d17fa5dfab34b1c13565f96ac6765",
+  "audit": "a172664f088be0b7e003ee47da95126d6a2c789039d748466e1ce9585bb24e04",
+  "upperLedger": "30264a8ee8e3ca0ff4cfa5cc09f92c145fa843c4",
+  "upperPeer": "2cece24aebe3faf0ad8377e58e74629896409a00",
+  "upperPeerNote": "feb2807daa77e3e8e860b812f717628ed937dd8c",
+  "nonlinearAngularPeerNote": "3ba07a5bcdcc993cb1de0a4675884da0efa795f3",
+  "priorThreeFrequencyNote": "1d6dad7db456f1727ad3aa2a00dbb9713e15487a",
+  "oldPartialPeer": "b4502912448e15b3ec7eba54152107244be30346",
+  "donorMultiplicityPeerNote": "600a179b87f005fefc9199ffbec52be03940a6fb"
+}
