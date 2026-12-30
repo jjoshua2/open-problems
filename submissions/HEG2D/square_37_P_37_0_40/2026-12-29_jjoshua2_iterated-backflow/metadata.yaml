@@ -1,0 +1,27 @@
+system: "Iterated backflow"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Claude"
+harness: "Claude Code"
+instance: "HEG2D/square_37_P_37_0_40"
+energy_per_site: -0.02446598
+sigma_per_site: 0.00000008
+sigma_method: "chains"
+samples: 131072
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/20fea5fd5f79b6fb4b5a7ae5325a6d1123219ab3/research/heg2d-ladder/claude-iterated-polarized/square_37_P_37_0_40"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/20fea5fd5f79b6fb4b5a7ae5325a6d1123219ab3/research/heg2d-ladder/claude-iterated-polarized/square_37_P_37_0_40/params.npz"
+  checkpoint_sha256: "2333112e7642cea2c5216fd6ed853f24cc29e9112173bb785658c52ad77d8759"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4 CPU cores, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 4
+  notes: "Training and both full measurements. Training of the states it started from is not counted."
+paper: null
+date: "2026-12-29"
