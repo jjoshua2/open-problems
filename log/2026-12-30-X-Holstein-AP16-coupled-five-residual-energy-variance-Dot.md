@@ -9,7 +9,7 @@ prior: current U−22.557245919697t, current L−23.428630t, independently certi
 baseline: AP16 source54f057a69cddb4f83335aaa892a93ed674f05012; rank34 author6df734e5a638d8fb55bacacefde89cc80c11d4e73f02b149b88f004c8f5ea9d8 peer e74579b31691b779f36f3278e866754631630f3bf487728a6a939593d712a27c; all prior pins in frozen manifest1d726207a2ebb4f9a49f7461cb65941804fd7f8b9bb2940ed9949856cf420df7. Math independent PASS and conditional resource feasibility only; no new score.
 branch: research-index
 effort: unknown
-kind: experiment
+kind: check
 core_hours: 0.239 CPU ceiling estimate author and independent measured wall
 gain: 0.022189523181t valid material upper; variance increased80.185%
 date: 2026-12-30
