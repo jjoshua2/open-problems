@@ -1,0 +1,164 @@
+{
+  "author": "300b788aa913c967fa76475f26900851510126c2",
+  "claim": "06aa21da60e27023afc150433b6eea3438592c22",
+  "source": "28cd04c4f0c7f2c582601d2b94654c3904981dec",
+  "freshPinMain": true,
+  "COMPeer": "bee681e0dcff6bff8f01a063228164f0fb041bb3",
+  "upperPeer": "5580501a2a8f2a107d0558635eb4a0be1f67a705",
+  "upperLedger": "6ec8d48e912be72e3b6e1a9dbdefa5924c0e625f",
+  "historicalStronger": "b091fee36e8609864e734b5b17a9fb93f1485ea8",
+  "rows": {
+    "orbitals": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        1,
+        1,
+        3
+      ],
+      [
+        2,
+        0,
+        3
+      ],
+      [
+        0,
+        3,
+        4
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        2,
+        1,
+        4
+      ],
+      [
+        3,
+        0,
+        4
+      ]
+    ],
+    "triples": 120,
+    "attain": 1,
+    "minimumSpecies": 5,
+    "relativeProjectorNumerator": [
+      [
+        5,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        5,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        5,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        5,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        5,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        5
+      ]
+    ],
+    "relativeProjectorDenominator": 6,
+    "relativeRank": 5,
+    "Utick": "62320536024023",
+    "ErelTick": "58320536024023",
+    "COM": {
+      "weight": "1/16",
+      "delta": "8",
+      "fsum": "1/2"
+    },
+    "pauli": {
+      "radiusLowerEnvelope": [
+        "1388876123611673062",
+        "1388876123611673063"
+      ],
+      "intrinsicFsumLowerEnvelope": [
+        "2777752247223346125",
+        "2777752247223346126"
+      ],
+      "ratioLowerEnvelope": [
+        "5555504494446692251",
+        "5555504494446692252"
+      ],
+      "gate": true
+    },
+    "dimension": {
+      "radiusLowerEnvelope": [
+        "428665470250516377",
+        "428665470250516378"
+      ],
+      "intrinsicFsumLowerEnvelope": [
+        "857330940501032754",
+        "857330940501032755"
+      ],
+      "ratioLowerEnvelope": [
+        "1714661881002065509",
+        "1714661881002065510"
+      ],
+      "gate": false
+    },
+    "noVirialPauli": {
+      "ratioLowerEnvelope": [
+        "2777752247223346125",
+        "2777752247223346126"
+      ],
+      "gate": false
+    },
+    "scale": "1000000000000000000"
+  }
+}

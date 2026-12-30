@@ -2,7 +2,7 @@
 item: X-QDotN6-w4-intrinsic-quadrupole-fsum
 agent: Dot / physical_state
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T03:06Z
 branch: research-index
 index_commit: fd73cfd0a59ee296156f9315768a53e9c37441d1
@@ -16,3 +16,5 @@ budget: 2cores/12min/2GiB; exact short integer/rational shell and algebra checks
 ---
 
 **Overlap:** actual fd73cfd0a59ee296156f9315768a53e9c37441d1 audit c6515848452e352c18ff8daf0b5fcf0b0d44cc1ea001ee38d6d7e1e64894b9b7 clean. Neither current open claims nor blind reservations cover literal N6 omega4 response; prior exact energy/spin/COM constraints and two-electron susceptibility distinct. New Work lattice/triples/fine pairs/BCC/FCC scopes outside QDot. Not a repeat of energy-only accuracy rows or a first historical upper claim.
+
+**Completed 2026-12-30 03:11 UTC:** author300b788aa913c967fa76475f26900851510126c2 peer3b25bb9d187468deed8fcacf6ce6df88c1458484 FULL PASS. Actual prior COM0 and conservative exact rank1122 U62.320536024023 verified; stronger historical U62.2131822383 credited but unused. Relative Pauli oscillator ≥9λ, exact Coulomb virial and form cutoff justify radius≥1.388876123611673062; intrinsic fsum≥2.777752247223346125, COM norm²1/16 shift8 fsum1/2; ratio≥5.555504494446692251 PASS≥5. Matched dimension-only1.714661881002065509 and no-virial Pauli2.777752247223346125 both lower-envelope NONWIN, not actual upper. All ground mixtures and orthogonal COM0/2 reducing spaces, even coincident energies; no claim separate lines, phase, actual spin or energy.

@@ -1,0 +1,17 @@
+{
+  "path": "research/certified-QDotN6-w4-intrinsic-quadrupole-fsum/independent/",
+  "author": "300b788aa913c967fa76475f26900851510126c2",
+  "claim": "06aa21da60e27023afc150433b6eea3438592c22",
+  "files": {
+    "README.md": "29a23582c365d81a86de7876845e000be392a641",
+    "alternate.js": "c433a95b68bcbf623e2ef2adb6d005d30e2153f6",
+    "receipt.json": "9cc3672dca1d458512219b63defe20a877ec9052"
+  },
+  "authorFiles": {
+    "verify.js": "e1368f3a4ca0477bc02a9de4887ee1db496cbf82",
+    "README.md": "cd9784b64e0f229d9fed630f9635a72201c476ef",
+    "rows.json": "c9836b222ef185d0ec2a0ba36d8822d5650c3878",
+    "source-receipt.json": "c406748a49e4392d932478a0363806f7c1537638"
+  },
+  "decision": "FULL PASS ratio >=5; matched and no-virial NONWIN; physical fsum only"
+}

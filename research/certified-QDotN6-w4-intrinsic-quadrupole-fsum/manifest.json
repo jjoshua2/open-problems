@@ -1,0 +1,11 @@
+{
+  "path": "research/certified-QDotN6-w4-intrinsic-quadrupole-fsum/",
+  "claim": "06aa21da60e27023afc150433b6eea3438592c22",
+  "files": {
+    "verify.js": "e1368f3a4ca0477bc02a9de4887ee1db496cbf82",
+    "README.md": "cd9784b64e0f229d9fed630f9635a72201c476ef",
+    "rows.json": "c9836b222ef185d0ec2a0ba36d8822d5650c3878",
+    "source-receipt.json": "c406748a49e4392d932478a0363806f7c1537638"
+  },
+  "status": "author PASS intrinsic/COM fsum≥5; matched control NONWIN; peer pending"
+}

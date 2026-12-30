@@ -1,0 +1,63 @@
+{
+  "N": 6,
+  "omega": "4",
+  "shell": [
+    1,
+    2,
+    2,
+    3,
+    3,
+    3
+  ],
+  "fill": [
+    1,
+    2,
+    2
+  ],
+  "eTotalLambda": "10",
+  "COMLambda": "1",
+  "pauliRelativeLambda": "9",
+  "dimensionRelativeLambda": "5",
+  "U_tick": "62320536024023",
+  "Urel_tick": "58320536024023",
+  "COMWeight": "1/16",
+  "COMEnergy": "8",
+  "COMFsum": "1/2",
+  "pauli": {
+    "radiusLowerEnvelope": [
+      "1388876123611673062",
+      "1388876123611673063"
+    ],
+    "intrinsicFsumLowerEnvelope": [
+      "2777752247223346125",
+      "2777752247223346126"
+    ],
+    "ratioLowerEnvelope": [
+      "5555504494446692251",
+      "5555504494446692252"
+    ],
+    "gate": true
+  },
+  "dimension": {
+    "radiusLowerEnvelope": [
+      "428665470250516377",
+      "428665470250516378"
+    ],
+    "intrinsicFsumLowerEnvelope": [
+      "857330940501032754",
+      "857330940501032755"
+    ],
+    "ratioLowerEnvelope": [
+      "1714661881002065509",
+      "1714661881002065510"
+    ],
+    "gate": false
+  },
+  "noVirialPauli": {
+    "ratioLowerEnvelope": [
+      "2777752247223346125",
+      "2777752247223346126"
+    ],
+    "gate": false
+  }
+}
