@@ -1,0 +1,80 @@
+name: Frozen pyrochlore refits
+on:
+  push:
+    branches: [research/pyrochlore-size-refit]
+    paths: ['research/pyrochlore-size-refit/measure-20261230.json']
+permissions:
+  contents: read
+jobs:
+  pair:
+    name: Pyrochlore ${{ matrix.n }} pair
+    runs-on: ubuntu-22.04
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - n: 96
+            verifier: 248067cfa4da20afa2d92c50c1670c1254aa2b9b
+          - n: 108
+            verifier: 8cd69713244b5232d5efcbae429c99291da54b96
+    env:
+      N: ${{ matrix.n }}
+    steps:
+      - name: Check verifier isolation
+        run: unshare -rmnpf true
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: research/pyrochlore-size-refit
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: jjoshua2/verifier
+          ref: ${{ matrix.verifier }}
+          persist-credentials: false
+          path: scorer
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install frozen scorer requirements
+        run: python -m pip install -q -r scorer/requirements.txt
+      - name: Confirm hashes, amplitude test and guided start
+        timeout-minutes: 20
+        run: |
+          cd research/pyrochlore-size-refit
+          nohup bash -c 'timeout -k 45s 335m bash pair.sh ../../scorer "$N"; echo "$?" > finished' > pair.log 2>&1 < /dev/null &
+          until grep -qs 'burn-in .*sweeps per chain' "pair$N/first.log"; do
+            if test -s finished; then cat pair.log; exit 1; fi
+            sleep 5
+          done
+          tail -8 "pair$N/first.log"
+      - name: Measure with parallel tempering
+        run: |
+          cd research/pyrochlore-size-refit
+          while ! test -f "pair$N/second.log" && ! test -s finished; do
+            tail -2 "pair$N/first.log"
+            sleep 60
+          done
+          tail -12 "pair$N/first.log"
+      - name: Second sampler and pair decision
+        run: |
+          cd research/pyrochlore-size-refit
+          while ! test -s finished; do
+            tail -2 "pair$N/second.log" || true
+            sleep 60
+          done
+          tail -30 pair.log
+          exit "$(cat finished)"
+      - name: Collect public evidence without sampler checkpoints
+        if: always()
+        run: |
+          cd research/pyrochlore-size-refit
+          if test -f pair.log; then tail -50 pair.log; fi
+          python collect.py "$N"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: public-pyrochlore-${{ matrix.n }}
+          path: research/pyrochlore-size-refit/evidence/
+          retention-days: 30
+          if-no-files-found: warn
