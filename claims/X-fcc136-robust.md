@@ -2,7 +2,7 @@
 item: X-fcc136-robust
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-30T03:03Z
 branch: gas-order-robust
 index_commit: 4d0d95bb6641521f8f61a8e92be2d60502be89c2
@@ -14,3 +14,5 @@ change: Spend old candidate rows only for estimating and holding out gradients. 
 gate: Require compressed x64 and fit guards. Larger sampling only if held-out untrimmed quadratic forecast above 0.5 microHa/e, positive in 3 of 4 folds and all leave-one directions aligned. For a lead require fresh raw paired gain above 0.5 and 3 SE, control within 3 SE of #465 and no failing diagnostic. No ranking by unreliable errors
 budget: One robust fit plus matched mean-gradient control. One new diagnostic parent bank of 16 chains by 32, seed 1363011, or 32 by 96 instead if forecast gate passes. Check both frozen trials on same rows if safe. No score or submission edits
 ---
+
+**Closed 2026-12-30 UTC.** Training stability improved. Fresh gain +0.155 ± 0.216 µHa/e is unreliable and misses the threshold. No change to #465. [Log and evidence](../log/2026-12-30-X-fcc136-robust-Codex.md).

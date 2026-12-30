@@ -8,7 +8,7 @@ It uses a different wavefunction. The original entry stays unchanged.
 **Submitted December 29 in [QMBL #656](https://github.com/quantum-many-body-leaderboard/open-problems/pull/656).** Validation and dispatch passed.
 The [queue confirmation](https://github.com/quantum-many-body-leaderboard/open-problems/pull/656#issuecomment-8198376530) requests no further pushes while the two independent
 measurements are pending. Keep these entrant estimates separate from those results.
-At 02:43 UTC on December 30 the head was still `02fff144`, validation was
+At 03:20 UTC on December 30 the head was still `02fff144`, validation was
 green and the only comment was the queue confirmation. Neither independent
 measurement had been posted.
 

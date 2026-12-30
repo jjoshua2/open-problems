@@ -16,7 +16,7 @@ This study produces **no verified pair**.
 reports two full **26-electron 2D** accelerated pairs. All four runs warn on
 R-hat, three on tails, one on modes.
 
-At 02:43 UTC on December 30 the [merged #14 report](https://github.com/jjoshua2/verifier/pull/14)
+At 03:20 UTC on December 30 the [merged #14 report](https://github.com/jjoshua2/verifier/pull/14)
 at `ae488c3e` gave one passing sampler per 3D state, each with 65,536
 observations. These runs started on different revisions before the merge.
 
