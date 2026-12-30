@@ -1,0 +1,12 @@
+........................                                                 [100%]
+=============================== warnings summary ===============================
+../.env/lib/python3.12/site-packages/equinox/internal/_primitive.py:351
+  ./.env/lib/python3.12/site-packages/equinox/internal/_primitive.py:351: DeprecationWarning: jax.core.mapped_aval is deprecated.
+    _mapped_aval = jax.core.mapped_aval  # pyright: ignore[reportAttributeAccessIssue]
+
+../.env/lib/python3.12/site-packages/equinox/internal/_primitive.py:355
+  ./.env/lib/python3.12/site-packages/equinox/internal/_primitive.py:355: DeprecationWarning: jax.core.unmapped_aval is deprecated.
+    _unmapped_aval = jax.core.unmapped_aval  # pyright: ignore[reportAttributeAccessIssue,reportAssignmentType]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+24 passed, 2 warnings in 58.20s

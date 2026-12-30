@@ -1,0 +1,30 @@
+PLAN.md: OK
+sample.py: OK
+action.cpp: OK
+fit.py: OK
+fit108.json: OK
+fit96.json: OK
+fused.hpp: OK
+node.hpp: OK
+pair.cpp: OK
+96.npz: OK
+108.npz: OK
+test.sh: OK
+ablation108.npz: OK
+ablation96.npz: OK
+confirm1-96 {'n': 96, 'seed': 396096, 'chains': 64, 'steps': 384, 'sha256': 'c64aa34c89e91156937f3ee63843727e15149aadad0f718a6c213dc97207bded', 'cpu': 137.036977654, 'wall': 36.37867565600027, 'host_burn': 160, 'burn': 96, 'thin': 2, 'host_seed': 396796, 'bridge_seed': 396996, 'errors': [np.float64(1.0588419030455043e-11), np.float64(6.301140165199115e-13), np.float64(3.0001127103440606e-10)], 'interpolations': 37834, 'accepted': np.float64(0.09110705057779948)}
+confirm1-108 {'n': 108, 'seed': 396108, 'chains': 64, 'steps': 384, 'sha256': '3274734c3349e0acf21e2dc63ed0250038063a28726787fbcb943ac7c62c70d0', 'cpu': 204.940550308, 'wall': 45.192785387000185, 'host_burn': 160, 'burn': 96, 'thin': 2, 'host_seed': 396808, 'bridge_seed': 397008, 'errors': [np.float64(8.50144954434029e-12), np.float64(4.756195437494171e-13), np.float64(2.183693557575306e-09)], 'interpolations': 56358, 'accepted': np.float64(0.08575627833236883)}
+confirm2-96 {'n': 96, 'seed': 397096, 'chains': 64, 'steps': 384, 'sha256': 'c64aa34c89e91156937f3ee63843727e15149aadad0f718a6c213dc97207bded', 'cpu': 131.20877750399998, 'wall': 30.13412178999988, 'host_burn': 160, 'burn': 96, 'thin': 2, 'host_seed': 397796, 'bridge_seed': 397996, 'errors': [np.float64(4.602318526281124e-12), np.float64(5.175929129741519e-13), np.float64(3.619711193107722e-10)], 'interpolations': 38363, 'accepted': np.float64(0.09122191535101996)}
+confirm2-108 {'n': 108, 'seed': 397108, 'chains': 64, 'steps': 384, 'sha256': '3274734c3349e0acf21e2dc63ed0250038063a28726787fbcb943ac7c62c70d0', 'cpu': 216.70772077700002, 'wall': 71.16930939000031, 'host_burn': 160, 'burn': 96, 'thin': 2, 'host_seed': 397808, 'bridge_seed': 398008, 'errors': [np.float64(1.2759571177411999e-11), np.float64(7.518846656395795e-13), np.float64(2.277127444938465e-09)], 'interpolations': 56323, 'accepted': np.float64(0.08650395899643133)}
+96 [{'hill': [np.float64(2.8476965151665903), np.float64(2.6578697242924214)], 'max_sq': np.float64(0.015055887748676295), 'z_half': np.float64(1.202755832054045), 'z_start': np.float64(1.169062183640681)}, {'hill': [np.float64(2.4399193149521663), np.float64(2.560207439987416)], 'max_sq': np.float64(0.01384353111970424), 'z_half': np.float64(0.8326586086713414), 'z_start': np.float64(1.3500945357482301)}]
+96 combined_retain minus combined_reset -13.437 4.891 74
+96 combined_retain minus bond_retain -148.735 20.9 98
+96 combined_retain minus diag_retain -49.341 6.699 92
+96 bond_retain minus bond_reset -0.366 0.889 70
+96 diag_retain minus diag_reset -1.172 2.701 65
+108 [{'hill': [np.float64(3.1217483851891936), np.float64(2.8994057333347354)], 'max_sq': np.float64(0.1514395418007542), 'z_half': np.float64(-0.22784945361780537), 'z_start': np.float64(1.1101099504346597)}, {'hill': [np.float64(3.3367986762604), np.float64(3.0838032855839144)], 'max_sq': np.float64(0.02322991257629033), 'z_half': np.float64(0.1590495382090632), 'z_start': np.float64(1.2088134301186473)}]
+108 combined_retain minus combined_reset -15.362 5.079 73
+108 combined_retain minus bond_retain -193.072 17.253 109
+108 combined_retain minus diag_retain -15.386 13.836 67
+108 bond_retain minus bond_reset -0.086 0.824 69
+108 diag_retain minus diag_reset -5.602 3.519 80
