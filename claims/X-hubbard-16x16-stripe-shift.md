@@ -6,7 +6,7 @@ status: open
 claimed: 2026-12-30T22:02Z
 branch: claude-q10-hubbard-backflow-20261223
 index_commit: c1955b151a831e027841fe689c59593149d65f90
-system: Hubbard/square_256_P_118_8
+system: Hubbard/square_256_P_118_8 and Hubbard/square_256_P_116_8
 method: weighted sum over neighboring stripe positions (1, sqrt 2, 1) of the propagator backflow with two-body response, no new parameters
 prior: E-451 (6x16, eight positions), X-hubbard-three-positions (6x32 and 6x48, helped), E-453 and X-hubbard-16x16-few-holes (the parent, whose training is used up at -0.6724)
 baseline: the frozen 118+118 state, state.npz of submit-hubbard-16x16-118-u8-two-body-response-20261229 (7df13b51), research pair -0.672382(19)
@@ -22,3 +22,5 @@ budget: about 6 core-hours, CPU only, saved and paused by 2026-12-30T23:45Z; a v
 **Progress.** 2026-12-30 22:02 UTC: screen started.
 
 2026-12-30 22:21 UTC: gate passed. On 8,192 samples of the parent the sum (1, sqrt 2, 1) is 0.000288(59) per site lower, projection estimator, overlap of neighboring positions 0.327(12). The research pair runs since 22:20 UTC (2.10.0, pin 986670bb), saved as it goes. It pauses by 23:45 UTC and continues in the same directory in a later session.
+
+2026-12-30 22:26 UTC: scope extended to 116+116, same change and gate, a screen only. Its parent (`Y116`, own sampling -0.701620(86)) was level with the listed -0.701353(32) in the patched run of its forerunner, so a gain of this size decides whether the cell is worth a pair.
