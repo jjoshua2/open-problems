@@ -6,10 +6,10 @@ status: open
 claimed: 2026-12-23T20:37Z
 branch: claude-q14-cubes-20261223
 index_commit: f61be98d536ed7eb2cd5256b6671a10598287ce3
-system: HEG3D/sc_162_P_81_81_1, then HEG3D/sc_114_P_57_57_2, then HEG3D/sc_114_P_57_57_1
+system: HEG3D/sc_162_P_81_81_1, then HEG3D/sc_114_P_57_57_2, then HEG3D/sc_114_P_57_57_1, then HEG3D/sc_114_P_57_57_0.5
 method: pair-amplitude state from theory, corrected law and three-electron cap  (C++ kernels inside the verifier's evaluate(), accelerated)
 prior: success at 66 electrons rs 1, 2, 5 (#145, #120, #99, log 2026-12-24-X-refit-3d-cubes-CLAUDE); miss at 66 electrons rs 20, 72 uHa per electron higher
-baseline: our open entries #273 (555085.4 +- 14.0) #124 (4432.0 +- 7.2) and #271 (599390.7 +- 16.3), uHa per electron
+baseline: our open entries #273 (555085.4 +- 14.0) #124 (4432.0 +- 7.2) #271 (599390.7 +- 16.3) and #125 (3484933.0 +- 26.2), uHa per electron
 change: plane-wave backflow state replaced by the pair-amplitude state, no step in the cell
 gate: uHa per electron, two runs of 16,384 samples with fresh seeds; both qualify and agree within 2.5 combined SE, mean lower than the baseline by 5 combined SE and at least 50, 0 of 96 crowded starts trapped, energies match the packaged state on the same rows
 budget: about 11 h (162 electrons) and 5 to 6 h for each of the two 114-electron cells on 4 cores; stop a cell if its first 4,096 samples are not 50 below the baseline or a gate fails; all saved and paused by 2026-12-30 23:00 UTC
@@ -38,3 +38,5 @@ budget: about 11 h (162 electrons) and 5 to 6 h for each of the two 114-electron
 **2026-12-30 11:05 UTC.** 114 electrons at rs 2 is 378 ± 21 below #124 after 12,288 samples and faster than planned. **For X-three-electron-gas-cells:** 114 electrons at rs 5 is yours. I listed it here for half an hour today by mistake, nothing was run, and it is taken out again. Behind rs 2 I queue 114 electrons at rs 1 (state `sc114_rs1.txt` of `states/law`, free since X-ring-shares-dense-3d closed), seeds 713 and 814, same gates against #271, about 14:15 to 19:00 UTC. The listed auxiliary-field value 598770 ± 60 is a projected one, which this state is not expected to reach.
 
 **2026-12-30 14:20 UTC.** 114 electrons at rs 2 passed: 4025.3 ± 13.1, 407 below #124, see the log. The new entry waits for M's yes. 114 electrons at rs 1 is running since 14:06 UTC.
+
+**2026-12-30 18:55 UTC.** 114 electrons at rs 1 passed: 598620.8 ± 23.7, 770 below #271, see the log. The new entry waits for M's yes. 114 electrons at rs 0.5 (state `sc114_rs0.5.txt` of `states/law`, seeds 915 and 1016) started at 18:42 UTC. It can't finish before the pause at 23:00 UTC and resumes from its saved blocks.

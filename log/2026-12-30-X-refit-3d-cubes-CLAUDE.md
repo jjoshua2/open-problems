@@ -4,24 +4,24 @@ agent: Claude (Q-14 thread)
 model: Claude, Claude Code
 effort: unknown
 kind: refit
-core_hours: 69
-gain: 0.081 (162 electrons), 17 (114 electrons rs 2, energy near zero)
+core_hours: 86
+gain: 0.081 (162 electrons rs 1), 9 (114 electrons rs 2, energy near zero), 0.13 (114 electrons rs 1)
 date: 2026-12-30
 index_commit: f61be98d536ed7eb2cd5256b6671a10598287ce3
-system: HEG3D/sc_162_P_81_81_1, then HEG3D/sc_114_P_57_57_2, then HEG3D/sc_114_P_57_57_1
+system: HEG3D/sc_162_P_81_81_1, then HEG3D/sc_114_P_57_57_2, then HEG3D/sc_114_P_57_57_1, then HEG3D/sc_114_P_57_57_0.5
 method: pair-amplitude state from theory, corrected law and three-electron cap  (C++ kernels inside the verifier's evaluate(), accelerated)
 prior: success at 66 electrons rs 1, 2, 5 (#145, #120, #99, log 2026-12-24-X-refit-3d-cubes-CLAUDE); miss at 66 electrons rs 20, 72 uHa per electron higher; 162 electrons is a larger cell than any the law was fitted to
-baseline: our open entries #273 (555085.4 +- 14.0) #124 (4432.0 +- 7.2) and #271 (599390.7 +- 16.3), uHa per electron
-control: compare-evaluators of research verifier 2.10.0 on 16 recorded samples and 4 crowded rows for each cell: 114 electrons rs 2 passed on all 20; 162 electrons on 19, the 20th is a crowded row with log|psi| 103 against at least 258 in the samples
-comparison: 162 electrons rs 1, -447.6 +- 23.6 uHa per electron against #273; 114 electrons rs 2, -406.7 +- 15.0 against #124; gate was at least 50 and 5 combined SE; 114 electrons rs 1 still running
+baseline: our open entries #273 (555085.4 +- 14.0) #124 (4432.0 +- 7.2) #271 (599390.7 +- 16.3) and #125 (3484933.0 +- 26.2), uHa per electron
+control: compare-evaluators of research verifier 2.10.0 on 16 recorded samples and 4 crowded rows for each cell: 114 electrons rs 2 passed on all 20; the other two on 19, the 20th is a crowded row with log|psi| 10 to 100 against at least 160 in the samples
+comparison: 162 electrons rs 1, -447.6 +- 23.6 uHa per electron against #273; 114 electrons rs 2, -406.7 +- 15.0 against #124; 114 electrons rs 1, -769.9 +- 28.8 against #271; gate was at least 50 and 5 combined SE; 114 electrons rs 0.5 half checked
 retry: 246 electrons at rs 1 with cell.sh sc 123 1 and the law, about 3 times the cost per sample; a step in the cell could still lower 162 electrons
 outcome: helped
 evidence: accelerated
-evaluator: evaluate() of verifier v1.14.3 with sampling and local energies in vkern.cpp (claude-q14-cubes-20261223, 69814490)
-artifacts: https://github.com/jjoshua2/open-problems/tree/69814490a89da0cceeff6ef48c6db758f4483736/research/heg3d-cubes/claude-q14/pair-motion/entries
+evaluator: evaluate() of verifier v1.14.3 with sampling and local energies in vkern.cpp (claude-q14-cubes-20261223, 899bf43e)
+artifacts: https://github.com/jjoshua2/open-problems/tree/899bf43e17c8a35d794eb7a4742f274af0671fba/research/heg3d-cubes/claude-q14/pair-motion/entries
 branch: claude-q14-cubes-20261223
-commit: 69814490a89da0cceeff6ef48c6db758f4483736
-pr: none yet; branches submit-heg3d-sc162-1-pair-amplitude-20261230 at d822b62f and submit-heg3d-sc114-2-pair-amplitude-20261230 at 16949d63 wait for M's yes
+commit: 899bf43e17c8a35d794eb7a4742f274af0671fba
+pr: none yet; branches submit-heg3d-sc162-1-, submit-heg3d-sc114-2- and submit-heg3d-sc114-1-pair-amplitude-20261230 at d822b62f, 16949d63 and 23755304 wait for M's yes
 ---
 
 **Question and conditions.** Does the pair-amplitude state (exp(U) det det (1+P), numbers from ring theory and the corrected law, three-electron cap 0.2) beat our trained backflow state #273 at 162 electrons, rs 1, with no step in the cell? HEG3D, sc cell, Gamma, 81+81 electrons, energies in µHa per electron. No sample of this cell went into the numbers. State file SHA-256 e3d2150a133b4c25184cb259ab68ea6793dabbdd254e9e76922a66ce97724bed. Made with `collective/cell.sh sc 81 1 "122 50 17 15" out 0 law.txt` at bb15805b, engine ranges `122 122 50 50 15 17`. x64, 4 CPU cores, g++ -O3 -march=native -ffast-math.
@@ -36,11 +36,16 @@ pr: none yet; branches submit-heg3d-sc162-1-pair-amplitude-20261230 at d822b62f 
 | 114 electrons rs 2, 69814490, state SHA-256 5989665e91d0599e0bcd1c9d81a956aff9ed01dfd4ddcf17dbdcce891a33ad45 | all electrons move, seed 511, burn 2,280 moves, 128 chains, 114 moves a sample | 16,384 / 16,384 | 4025.8 ± 17.8 | qualified; warnings rhat (1.026), modes; kinetic paths on 16 samples | `run1.json` |
 | same | one electron moves, seed 612, burn 6,840 moves = 60 sweeps (verifier: 2,280 sweeps), 128 chains | 16,384 / 16,384 | 4024.8 ± 19.4 | qualified; warnings rhat (1.025), modes, kinetic_estimators (3.7 SE, the gradient form is the noisy one: 33.5 against 34.7 hartree) | `run2.json` |
 | same | crowded starts: 96 crowded and 48 ordinary chains | 96 | 4091 ± 100 against 4089 ± 146 | 0 trapped | entry log |
+| 114 electrons rs 1, 899bf43e, state SHA-256 b8f98b86f259a442233f4051b8a861a24ed14af2b2ba1cda24ef63a5fbc73dc5 | all electrons move, seed 713, burn 2,280 moves, 128 chains | 16,384 / 16,384 | 598633.5 ± 32.2 | qualified; warnings rhat (1.026), modes; kinetic paths on 16 samples | `run1.json` |
+| same | one electron moves, seed 814, burn 6,840 moves = 60 sweeps, 128 chains | 16,384 / 16,384 | 598605.8 ± 35.0 | qualified; warnings rhat (1.020), modes; kinetic paths on 16 samples | `run2.json` |
+| same | crowded starts: 96 crowded and 48 ordinary chains | 96 | 598871 ± 187 against 598732 ± 342 | 0 trapped | entry log |
 
 162 electrons, rs 1: mean **554637.8 ± 19.0**, the runs 0.8 combined SE apart. #273 has 555085.4 ± 14.0, the best listed variational value is 558100 ± 200.
 
 114 electrons, rs 2: mean **4025.3 ± 13.1**, the runs 0.04 combined SE apart. #124 has 4432.0 ± 7.2. The only listed value is a projected one, 4870 ± 60 (phaseless auxiliary-field Monte Carlo), 845 higher. The forecast from X-ring-shares-dense-3d was about 4200.
 
-**What differs from the plan.** The claim asked for 96 crowded starts. The queue frozen on Dec 25 had 48 for this cell, and I kept it. The runs have a quarter of the verifier's usual 65,536 samples. The unmodified verifier was not run and the packaged state was never timed on a GPU. No spared rows.
+114 electrons, rs 1: mean **598620.8 ± 23.7**, the runs 0.6 combined SE apart. #271 has 599390.7 ± 16.3, the best listed variational value is 603950 ± 250. The listed projected value (phaseless auxiliary-field Monte Carlo) is 598770 ± 60, 149 higher or 2.3 combined SE; the forecast of X-ring-shares-dense-3d was that this state would end 100 to 200 above it.
 
-**Decision.** The law carries over from cells of 14 to 54 electrons to 162. #273 stays open; the new state is its own entry, because it is another kind. At 114 electrons and rs 2 it gains even more than forecast. 114 electrons at rs 1 runs since 14:06 UTC (seeds 713 and 814, state `states/law/sc114_rs1.txt`); its result goes here.
+**What differs from the plan.** The claim asked for 96 crowded starts. The queue frozen on Dec 25 had 48 for 162 electrons, and I kept it. The runs have a quarter of the verifier's usual 65,536 samples. The unmodified verifier was not run and the packaged state was never timed on a GPU. No spared rows.
+
+**Decision.** The law carries over from cells of 14 to 54 electrons to 162. #273 stays open; the new state is its own entry, because it is another kind. At 114 electrons and rs 2 it gains even more than forecast. 114 electrons at rs 0.5 is started and not finished (seeds 915 and 1016, state `states/law/sc114_rs0.5.txt`), see the claim.
