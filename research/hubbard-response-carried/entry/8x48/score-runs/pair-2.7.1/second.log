@@ -1,0 +1,15 @@
+state backend: C++
+[score] Hubbard/rectangular-8x48_384_P_176_8: second sampler: hop (graph distance <= 2) 0.50 + site exchange 0.50, 128 chains; budget 131072 samples; cap 10.0 h; seed 1027044269
+/home/claude/vres/lib/python3.13/site-packages/netket/vqs/mc/mc_state/state.py:322: UserWarning: For performance reasons, we suggest to use a power-of-two chunk size.
+  self.chunk_size = chunk_size
+[score] burn-in 256/256 sweeps per chain, 54.0 min
+[score] local-energy check (block 0): max |dE| 1.50e-11, pass True
+[score] 16384 samples, 93.1 min, E_total -261.639511, sigma_total 0.0225
+[score] 32768 samples, 131.3 min, E_total -261.643394, sigma_total 0.0162
+[score] 49152 samples, 168.9 min, E_total -261.631093, sigma_total 0.0158
+[score] 65536 samples, 207.8 min, E_total -261.633035, sigma_total 0.011
+[score] 81920 samples, 249.3 min, E_total -261.635813, sigma_total 0.0108
+[score] 98304 samples, 291.9 min, E_total -261.633392, sigma_total 0.0109
+[score] 114688 samples, 331.2 min, E_total -261.633264, sigma_total 0.011
+[score] 131072 samples, 369.5 min, E_total -261.631317, sigma_total 0.00797
+[score] research E/site -0.68133155 +- 2.1e-05, status warn, qualified True, 131072 samples, 6.16 h
