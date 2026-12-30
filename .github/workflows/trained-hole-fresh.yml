@@ -1,0 +1,71 @@
+name: Independent connected correction
+on:
+  push:
+    branches: [research/trained-hole-triples]
+    paths: ['research/trained-hole-triples/fresh.json']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  parent:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {cell: '299', pin: '70882605b72a728f454cab336043b096f0e08290', folder: 'research/dense-2d-gas/pair-motion'}
+    env:
+      CELL: ${{ matrix.cell }}
+      SOURCE: ${{ github.workspace }}/source
+      OMP_NUM_THREADS: "3"
+      OPENBLAS_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            research/trained-hole-triples
+            library
+            claims
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          ref: ${{ matrix.pin }}
+          path: source
+          sparse-checkout: ${{ matrix.folder }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python library/triage.py --check-claim claims/X-trained-hole-triples.md
+          python -m pip install -q numpy==2.2.6 scipy==1.15.3 jax==0.6.2
+      - name: Frozen parent and split holdout configurations
+        working-directory: research/trained-hole-triples
+        run: |
+          set -o pipefail
+          python -u fresh.py 2>&1 | tee sampling.log
+          sha256sum sample.npz
+      - uses: actions/download-artifact@v4
+        with:
+          name: trained-score-299
+          path: research/trained-hole-triples/fixed
+          run-id: 52659379520
+          github-token: ${{ github.token }}
+      - name: Repeat the frozen connected correction on independent chains
+        working-directory: research/trained-hole-triples
+        run: |
+          set -o pipefail
+          sha256sum fixed/direction.npz
+          python -u recheck.py 2>&1 | tee recheck.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fresh-${{ matrix.cell }}
+          path: |
+            research/trained-hole-triples/sample.npz
+            research/trained-hole-triples/sampling.log
+            research/trained-hole-triples/result.json
+            research/trained-hole-triples/recheck.log
+          retention-days: 14
