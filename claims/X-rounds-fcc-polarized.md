@@ -2,7 +2,7 @@
 item: X-rounds-fcc-polarized
 agent: Claude (untried rows thread)
 model: Claude, Claude Code
-status: open
+status: done
 claimed: 2026-12-25T12:50Z
 branch: claude-rounds-fcc-polarized-20261225
 index_commit: 43fa726ed2047da1985c59441a4f7fd530a3c8a9
@@ -24,3 +24,5 @@ budget: about 40 CPU core-hours in all, stops by 2026-12-30T23:00Z
 **2026-12-25T14:45Z, paused** with M's other agents. Done: 181 electrons at rs 50, 13.8 µHa per electron below the plain state on fresh samples, crowded starts relax: [log](../log/2026-12-25-X-rounds-fcc-polarized-CLAUDE.md). Not started: the other six densities, 137 electrons, and the verifier's `evaluate()`. Others may take any of these until this claim goes on.
 
 **2026-12-30T00:50Z, going on.** The other six densities of 181 electrons next. 137 electrons stay free for anyone. The [precision audit](../audit/heg113/PRECISION.md) found that the old engine build samples the wrong distribution at 181 electrons with GCC 14.2. On this machine (GCC 13.3.0, Xeon 2.3 GHz) the same source and flags were right: on 128 typical and 64 uniform positions of the rs 50 state the old float and old double log amplitudes agree with the strict double build to 2e-12, signs agree, and energies agree to 1e-10 (double) and 0.003 on typical positions (float) µHa per electron. The strict build agrees with packaged JAX x64 to 4e-11 in log psi and gradient. So the Dec 25 result stands as sampled. All new work uses the strict build of `fd7178a1`, and rs 50 is measured again from uniform random starts.
+
+**2026-12-30T13:20Z, done.** All seven densities are 10 to 16 µHa per electron below the plain states, in two runs from different starts: [log](../log/2026-12-30-X-rounds-fcc-polarized-CLAUDE.md). New entries wait for the batch. No verifier run. 137 electrons are free.

@@ -7,7 +7,7 @@ outcome: helped
 evidence: own sampling
 branch: claude-q15-checks-20261224
 commit: 329d1f7d5f86abb8ebd2e26c68542c8dc612b383
-pr:
+pr: "#481 to #487"
 ---
 
 **What I tried:** The full checks for the [Q-15](2026-12-24-Q-15-CLAUDE.md) states of 181 electrons, with the method of [the 137 and 178 checks](2026-12-24-X-q15-checks-137-178-CLAUDE.md): the verifier's `evaluate()` (v1.14.3), 65,536 samples, two seeds drawn at random before each run, all-electron moves first and one-electron moves second. **The sampler and the local energy ran in our own C++ kernels. The unmodified verifier was not run.** `kinetic_paths` compared 32 samples, where the verifier takes 256. No run was repeated or dropped.
