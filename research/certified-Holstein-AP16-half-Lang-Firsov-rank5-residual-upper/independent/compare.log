@@ -1,0 +1,5 @@
+B all rows exact, normalized canonical author hash 36cf19854dd730c7c39f124c44d427a0731532a1a9490a361e65f40969a89758 independent tab hash e3d979de996cf1a483e9cbe6c417745fa341d0605de542fab647611594b7c638
+all Gram moments, physical/representative directed counts, exact root signs, midpoint/tie match
+author score keys ['N', 'M0', 'M1', 'L', 'expLower', 'expUpper', 'exactLower', 'exactUpper', 'upperTicks', 'upperDisplay', 'trueGainLower', 'trueGainDisplay', 'directedGainTicks', 'material', 'strictSecondary', 'incumbentLower', 'incumbentUpperTicks']
+{'upperTicks': '-22640623742729', 'directedGainTicks': '33053896497', 'incumbentUpperTicks': '-22607569846232'}
+Full arbitrary rational physical interval and raw/directed material/secondary gates byte/value agree

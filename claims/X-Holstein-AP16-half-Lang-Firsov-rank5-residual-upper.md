@@ -2,7 +2,7 @@
 item: X-Holstein-AP16-half-Lang-Firsov-rank5-residual-upper
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T22:00Z
 branch: research-index
 index_commit: cab5ed1e472fcbf438694a6a87a209a6e54f599a
@@ -16,3 +16,5 @@ budget: 2CPU15min1.5GiB each author/peer, initial host≥2.5GiB and aggregate≥
 ---
 
 Fresh preclaim start/audit f224688702ce0a982b9f6fcc25bd6d0bfa8d19f7b7a90ef59a4fc5977547af98 two unrelated Muse updates OK, no blind row overlap, no numeric census/candidate yet. Independent mathematical and conditional resource review PASS. [Frozen design](../research/certified-Holstein-AP16-half-Lang-Firsov-rank5-residual-upper/DESIGN.md). Ongoing user authorization; external submission held.
+
+Independent exact full physical replay PASS; certified upper −22.640623742729t, gain .033053896497t. [Evidence](../research/certified-Holstein-AP16-half-Lang-Firsov-rank5-residual-upper/RESULT.md). Stop this fixed run.

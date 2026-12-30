@@ -1,0 +1,78 @@
+#include <bits/stdc++.h>
+#include <gmpxx.h>
+using namespace std;using I=int64_t;using U=uint64_t;using X=__int128;using W=__uint128_t;using T=array<int,16>;
+constexpr int C=440;
+vector<T> ns;vector<int> ranks;vector<I> metric0;unordered_map<U,int> lookup;U powers[16];I fac[6];
+U key(T const&t){U u=0;for(int i=0;i<16;i++)u+=powers[i]*t[i];return u;}
+void tuples(T&t,int i,int left,int r){if(i==15){t[i]=left;assert(lookup.emplace(key(t),ns.size()).second);ns.push_back(t);ranks.push_back(r);I w=120;for(int n:t){assert(w%fac[n]==0);w/=fac[n];}metric0.push_back(w);return;}for(int x=0;x<=left;x++){t[i]=x;tuples(t,i+1,left-x,r);}}
+mpz_class mp(X x){bool neg=x<0;W a=neg?-W(x):W(x);uint64_t v[2]={uint64_t(a),uint64_t(a>>64)};mpz_class m;mpz_import(m.get_mpz_t(),2,-1,8,0,0,v);return neg?-m:m;}
+struct Hop{int a,i,j;};
+int main(){
+ fac[0]=1;for(int i=1;i<=5;i++)fac[i]=i*fac[i-1];for(int i=0;i<16;i++)powers[i]=i?6*powers[i-1]:1;
+ T t{};array<int,7>off{};for(int r=0;r<=5;r++){off[r]=ns.size();tuples(t,0,r,r);}off[6]=ns.size();int n=ns.size();assert(off[5]==4845&&n==20349);
+ vector<int> masks,canon;array<int,65536> mi;mi.fill(-1);for(int m=0;m<65536;m++)if(popcount((unsigned)m)==8){mi[m]=masks.size();masks.push_back(m);}assert(masks.size()==12870);
+ vector<T> perms;for(int s:{-1,1})for(int r=0;r<16;r++){T q;for(int i=0;i<16;i++)q[i]=(r+s*i+16)%16;perms.push_back(q);}
+ vector<array<int,32>> pm(masks.size());for(int a=0;a<(int)masks.size();a++){for(int g=0;g<32;g++){int m=0;for(int i=0;i<16;i++)m|=((masks[a]>>i)&1)<<perms[g][i];assert(mi[m]>=0);pm[a][g]=mi[m];}if(*min_element(pm[a].begin(),pm[a].end())==a)canon.push_back(a);}assert(canon.size()==C);
+ vector<int> cind(masks.size(),-1),repindex(masks.size());vector<vector<int>>stabs,torep(masks.size());
+ for(int ii=0;ii<C;ii++){int a=canon[ii];cind[a]=ii;vector<int>s;for(int g=0;g<32;g++)if(pm[a][g]==a)s.push_back(g);stabs.push_back(s);}
+ for(int a=0;a<(int)masks.size();a++){int b=*min_element(pm[a].begin(),pm[a].end());repindex[a]=cind[b];assert(repindex[a]>=0);for(int g=0;g<32;g++)if(pm[a][g]==b)torep[a].push_back(g);}
+ vector<U>tk(n);for(int j=0;j<n;j++)tk[j]=key(ns[j]);
+ vector<array<int,32>>tr(n);for(int j=0;j<n;j++)for(int g=0;g<32;g++){U v=0;for(int i=0;i<16;i++)v+=powers[perms[g][i]]*ns[j][i];tr[j][g]=lookup.at(v);}
+ auto slot=[&](int a,int j)->size_t{assert(j>=0&&j<n);int best=-1;for(int g:torep[a]){int d=tr[j][g];if(best<0||tk[d]<tk[best])best=d;}assert(best>=0);return size_t(best)*C+repindex[a];};
+ auto orbit=[&](int j,int ii)->int{int eq=0;for(int g:stabs[ii]){U v=tk[tr[j][g]];if(v<tk[j])return 0;eq+=v==tk[j];}assert(eq&&32%eq==0);return 32/eq;};
+ vector<vector<Hop>>hops(masks.size());uint64_t nh=0;
+ for(int a=0;a<(int)masks.size();a++){int m=masks[a];for(int i=0;i<16;i++)if(m>>i&1)for(int d:{-1,1}){int j=(i+d+16)%16;if(!(m>>j&1)){int seam=abs(i-j)==15,tmp=m^(1<<i);int p=popcount((unsigned)(m&((1<<i)-1)))+popcount((unsigned)(tmp&((1<<j)-1)))+seam,q=seam;for(int k=min(i,j)+1;k<max(i,j);k++)q+=(m>>k)&1;assert(!(p&1)&&((p&1)==(q&1)));int a2=mi[tmp|(1<<j)];assert(a2>=0);hops[a].push_back({a2,i,j});nh++;}}}
+ assert(nh==109824);for(int a=0;a<(int)masks.size();a++)for(auto h:hops[a])assert(any_of(hops[h.a].begin(),hops[h.a].end(),[&](Hop b){return b.a==a&&b.i==h.j&&b.j==h.i;}));
+ // q key list parsed independently, canonical chart physical rows.
+ vector<I> q((size_t)n*C,LLONG_MIN);ifstream f("../ap16_partial_displacement_m4/q.tsv");U packed;I val,maxq=0;uint64_t nread=0;
+ for(int j=0;j<off[5];j++)for(int ii=0;ii<C;ii++)if(orbit(j,ii)){
+  assert(f>>packed>>val);assert(packed>>48==(U)masks[canon[ii]]&&abs(val)<=1000000000000LL);
+  T tu{};for(int k=0;k<16;k++)tu[k]=(packed>>(3*k))&7;assert(tu==ns[j]);
+  q[(size_t)j*C+ii]=val;nread++;maxq=max(maxq,abs(val));}
+ string extra;assert(!(f>>extra)&&nread==1950974&&maxq==1000000000000LL);
+ auto get=[&](size_t k){assert(k<q.size()&&q[k]!=LLONG_MIN);return q[k];};
+ I L,pl[2][6][6];ifstream pin("overlap-int.txt");assert(pin>>L);for(auto&x:pl)for(auto&y:x)for(auto&z:y)assert(pin>>z);assert(!(pin>>extra));I mx=0;for(auto&x:pl)for(auto&y:x)for(auto z:y)mx=max(mx,abs(z));
+ X bound=X(4)*16*21*mx*mx*1000000000000000LL;assert(bound>0&&bound<(X(1)<<125));
+ I zn;ifstream zf("zhat.txt");assert(zf>>zn&&zn>0&&zn<(1LL<<48));
+ mpz_class znum=zn,den=mpz_class(1)<<48;den*=mpz_class(L)*L;mpz_class d64=den*64,halfden=den/2;
+ auto roundB=[&](X v0,X v1){mpz_class a=mp(v0)*halfden+mp(v1)*znum;bool neg=a<0;if(neg)a=-a;mpz_class q,r;mpz_fdiv_qr(q.get_mpz_t(),r.get_mpz_t(),a.get_mpz_t(),d64.get_mpz_t());if(2*r>=d64)q++;assert(q.fits_slong_p()&&q<=1000000000000000L);return I(neg?-q.get_si():q.get_si());};
+ struct Counts{U hop=0,phon=0,phop=0,pphon=0,self=0,dups=0,zero=0,rows=0,expanded=0;};
+ auto actions=[&](int j,int ii,int o,int low,int high,Counts&c){
+  int a=canon[ii],m=masks[a],r=ranks[j];size_t s=(size_t)j*C+ii;X v0=0,v1=0;
+  array<size_t,400>targets{};size_t nt=0;
+  auto count=[&](size_t k,bool ish,bool zero){assert(nt<targets.size());targets[nt++]=k;if(k==s)c.self++;if(zero)c.zero++;if(ish){c.hop++;c.phop+=o;}else{c.phon++;c.pphon+=o;}};
+  if(low<=r&&r<=high)v0=X(2)*(4*r-63)*get(s);
+  for(int h=0;h<16;h++){int sg=(m>>h&1)?-3:3;
+   if(ns[j][h]&&low<=r-1&&r-1<=high){int d=lookup.at(tk[j]-powers[h]);size_t k=slot(a,d);v0+=X(sg)*ns[j][h]*get(k);count(k,false,false);}
+   if(r<5&&low<=r+1&&r+1<=high){int d=lookup.at(tk[j]+powers[h]);size_t k=slot(a,d);v0+=X(sg)*get(k);count(k,false,false);}}
+  for(auto h:hops[a]){int ri=ns[j][h.i],rj=ns[j][h.j],spect=r-ri-rj;U base=tk[j]-powers[h.i]*ri-powers[h.j]*rj;assert(spect>=0);
+   for(int x=0;x<=high-spect;x++)for(int y=max(0,low-spect-x);y<=high-spect-x;y++){int d=lookup.at(base+powers[h.i]*x+powers[h.j]*y);size_t k=slot(h.a,d);I v=pl[0][ri][x],w=pl[1][rj][y];v1-=X(4)*v*w*get(k);count(k,true,v==0||w==0);}}
+  sort(targets.begin(),targets.begin()+nt);for(size_t j=1;j<nt;j++)if(targets[j]==targets[j-1])c.dups++;
+  assert(v1>=-bound&&v1<=bound&&v0>-(X(1)<<63)&&v0<(X(1)<<63));c.rows++;c.expanded+=o;
+  return pair<X,X>(v0,v1);
+ };
+ mpz_class N1=0,C50=0,C51=0,C05=0,C051=0,T50=0,T51=0;
+ Counts cb,cr,cs;I bmax=0;U bzeros=0;
+ auto start=chrono::steady_clock::now();auto elapsed=[&](){return chrono::duration<double>(chrono::steady_clock::now()-start).count();};
+ ofstream bf("B.tsv");
+ for(int j=off[5];j<n;j++)for(int ii=0;ii<C;ii++){int o=orbit(j,ii);if(!o)continue;size_t s=(size_t)j*C+ii;assert(q[s]==LLONG_MIN);
+  auto [v0,v1]=actions(j,ii,o,0,4,cb);I u=roundB(v0,v1);q[s]=u;bmax=max(bmax,abs(u));bzeros+=(u==0);
+  U packed=U(masks[canon[ii]])<<48;for(int h=0;h<16;h++)packed|=U(ns[j][h])<<(3*h);bf<<packed<<'\t'<<u<<'\n';
+  mpz_class w=o*metric0[j];N1+=w*u*u;C50+=w*u*mp(v0);C51+=w*u*mp(v1);
+  if(cb.rows==65536){double sec=elapsed();double est=2*sec*6237090/65536+120;cout<<"preflight B sample "<<sec<<" predicted B plus reserve "<<est<<endl;assert(est<700);}
+ }
+ bf.close();assert(bf&&cb.rows==6237090&&cb.expanded==12870ULL*15504&&N1>0&&bmax<=1000000000000000LL);
+ cout<<"B done "<<cb.rows<<" zero "<<bzeros<<" max "<<bmax<<" seconds "<<elapsed()<<endl;
+ for(int j=0;j<off[5];j++)for(int ii=0;ii<C;ii++){int o=orbit(j,ii);if(!o)continue;I u=get(size_t(j)*C+ii);auto [v0,v1]=actions(j,ii,o,5,5,cr);mpz_class w=o*metric0[j];C05+=w*u*mp(v0);C051+=w*u*mp(v1);}
+ assert(cr.rows==1950974&&cr.expanded==62355150&&C05==C50&&C051==C51);
+ cout<<"reverse cross exact match seconds "<<elapsed()<<endl;
+ for(int j=off[5];j<n;j++)for(int ii=0;ii<C;ii++){int o=orbit(j,ii);if(!o)continue;I u=get(size_t(j)*C+ii);auto[v0,v1]=actions(j,ii,o,5,5,cs);mpz_class w=o*metric0[j];T50+=w*u*mp(v0);T51+=w*u*mp(v1);}
+ assert(cs.rows==6237090&&cs.expanded==cb.expanded);
+ assert(cb.phop==1439792640ULL&&cr.phop==cb.phop&&cs.phop==2766905856ULL&&cb.pphon==16ULL*12870*3876&&cr.pphon==cb.pphon&&cs.pphon==0);
+ U total=cb.hop+cb.phon+cr.hop+cr.phon+cs.hop+cs.phon;assert(total<=250000000);
+ ofstream of("moments.json");of<<"{\"L\":"<<L<<",\"N1\":\""<<N1<<"\",\"cross0\":\""<<C50<<"\",\"cross1\":\""<<C51<<"\",\"reverse0\":\""<<C05<<"\",\"reverse1\":\""<<C051<<"\",\"self0\":\""<<T50<<"\",\"self1\":\""<<T51<<"\",\"Bmax\":"<<bmax<<",\"Bzeros\":"<<bzeros<<"}\n";
+ ofstream cf("census.json");cf<<"{\"totalLinks\":"<<total;
+ auto cwrite=[&](string n,Counts c){cf<<",\""<<n<<"\":{\"rows\":"<<c.rows<<",\"expanded\":"<<c.expanded<<",\"hop\":"<<c.hop<<",\"phonon\":"<<c.phon<<",\"physicalHop\":"<<c.phop<<",\"physicalPhonon\":"<<c.pphon<<",\"selfLinks\":"<<c.self<<",\"duplicate\":"<<c.dups<<",\"zero\":"<<c.zero<<"}";};
+ cwrite("B_to_parent",cb);cwrite("parent_to_B",cr);cwrite("B_to_B",cs);cf<<"}\n";
+ cout<<"complete independent B and both cross/self moments, all literal links "<<total<<" seconds "<<elapsed()<<endl;
+}

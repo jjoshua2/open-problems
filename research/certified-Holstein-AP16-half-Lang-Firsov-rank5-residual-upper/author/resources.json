@@ -1,0 +1,54 @@
+{
+  "initialAvailable": 4819804160,
+  "minAvailable": 4523450368,
+  "monitoredPeakGroupRSS": 242638848,
+  "childPeakRSSKiB": 235776,
+  "wallSeconds": 38.77245174899872,
+  "cpus": [
+    2,
+    3
+  ],
+  "phases": [
+    {
+      "command": [
+        "python3",
+        "score.py",
+        "prepare"
+      ],
+      "exit": 0,
+      "wall": 0.6007431330071995
+    },
+    {
+      "command": [
+        "g++",
+        "-O3",
+        "-fopenmp",
+        "-std=c++17",
+        "trial.cpp",
+        "-o",
+        "trial",
+        "-lgmpxx",
+        "-lgmp"
+      ],
+      "exit": 0,
+      "wall": 2.707258684997214
+    },
+    {
+      "command": [
+        "./trial"
+      ],
+      "exit": 0,
+      "wall": 35.1574002240086
+    },
+    {
+      "command": [
+        "python3",
+        "score.py",
+        "score"
+      ],
+      "exit": 0,
+      "wall": 0.30033825999998953
+    }
+  ],
+  "stop": null
+}

@@ -3000,3 +3000,11 @@ Fixed complete first-residual support of 5869 configurations (5519 nonzero), not
 | Instance | Physical certified upper | Storage total upper | Witness |
 |---|---:|---:|---|
 | Holstein/chain_16_A_f8_w1_g1.5 | -22.607569846232 t total | -22.607569846232 t | [Exact independent directed full-oscillator proof](research/certified-Holstein-AP16-half-Lang-Firsov-M4-upper/RESULT.md) |
+
+## AP16 half Lang–Firsov full rank5 residual exact physical upper (December 30 UTC)
+
+**Certified full-infinite physical Rayleigh upper −22.640623742729t**, guaranteed improvement .03305389649761651t (directed .033053896497t), relative to previously independently validated −22.607569846232t. Both material .01 and strict secondary gates PASS. Combined with independently validated lower −23.335842t, rigorous interval [−23.335842,−22.640623742729]t, width **.695218257271t**. Nominal stochastic VMC−22.656±.0032 and GFMC−22.664±.016 still lower; not rigorous endpoints. No new H² variance, lower, pole, phase, FP32 or official catalogue claim. Exact moments and directed Taylor bounds in immutable receipts.
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Holstein/chain_16_A_f8_w1_g1.5 | -22.640623742729 t total | -22.640623742729 t | [Independent exact directed infinite oscillator Rayleigh](research/certified-Holstein-AP16-half-Lang-Firsov-rank5-residual-upper/RESULT.md) |
