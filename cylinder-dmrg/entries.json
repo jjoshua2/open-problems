@@ -16,5 +16,32 @@
   "metadata": "submissions/J1J2/square_64_O_0.5/2026-12-30_jjoshua2_su2-dmrg-sized/metadata.yaml",
   "title": "J1J2/square_64_O_0.5: spin-symmetric DMRG, up to 1,378 multiplets",
   "body": "**Instance:** J1J2/square_64_O_0.5\n**System:** Spin-symmetric DMRG (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nA matrix product state that keeps up to 1,378 spin multiplets per bond gives -0.4838500587 per site (S.S), 1.28e-5 below the best open entry, #226, and 1.04e-4 below the best listed value (-0.4837460579, DMRG, yiannosste). Our research build of the verifier contracted the file twice to the stated energy, and both runs qualify. We haven't run the unmodified verifier on it; the file is inside its default limits (1,966 of 2,000 Tflop, 16 of 48 GB).\n\nIt is a separate entry. #226 can stay open.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] MPS file, so `logpsi-check` is not needed.\n"
+ },
+ "12x12-0.8": {
+  "packed": "s12_0.8",
+  "asset": "J1J2-square_144_O_0.8-sized-20261230.h5",
+  "sha256": "a05f79598a92424235a79b5108dcff4cbab855bcf828e4dfaa2ed0f690c2415e",
+  "branch": "submit-j1j2-144-O-0.8-su2-dmrg-sized-20261230",
+  "metadata": "submissions/J1J2/square_144_O_0.8/2026-12-30_jjoshua2_su2-dmrg-sized/metadata.yaml",
+  "title": "J1J2/square_144_O_0.8: spin-symmetric DMRG, up to 794 multiplets",
+  "body": "**Instance:** J1J2/square_144_O_0.8\n**System:** Spin-symmetric DMRG (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nA matrix product state that keeps up to 794 spin multiplets per bond gives -0.5239893048 per site (S.S), 2.57e-4 below the best open entry, #293, and 3.47e-4 below the best listed value (-0.5236425000, VMC, Chen et al. 2023). Our research build of the verifier contracted the file twice to the stated energy, and both runs qualify. We haven't run the unmodified verifier on it; the file is inside its default limits (1,976 of 2,000 Tflop, 10 of 48 GB).\n\nIt is a separate entry. #293 can stay open.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] MPS file, so `logpsi-check` is not needed.\n"
+ },
+ "12x12-0.7": {
+  "packed": "s12_0.7",
+  "asset": "J1J2-square_144_O_0.7-sized-20261230.h5",
+  "sha256": "6ce933beea590916260a9d1ff445398189127a6067be2a01ff95a96746253d6a",
+  "branch": "submit-j1j2-144-O-0.7-su2-dmrg-sized-20261230",
+  "metadata": "submissions/J1J2/square_144_O_0.7/2026-12-30_jjoshua2_su2-dmrg-sized/metadata.yaml",
+  "title": "J1J2/square_144_O_0.7: spin-symmetric DMRG, up to 847 multiplets",
+  "body": "**Instance:** J1J2/square_144_O_0.7\n**System:** Spin-symmetric DMRG (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nA matrix product state that keeps up to 847 spin multiplets per bond gives -0.4800985573 per site (S.S), 2.06e-4 below the best open entry, #292, and 8.55e-4 below the best listed value (-0.4792436971, DMRG, yiannosste). Our research build of the verifier contracted the file twice to the stated energy, and both runs qualify. We haven't run the unmodified verifier on it; the file is inside its default limits (1,983 of 2,000 Tflop, 11 of 48 GB).\n\nIt is a separate entry. #292 can stay open.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] MPS file, so `logpsi-check` is not needed.\n"
+ },
+ "12x12-0.6": {
+  "packed": "s12_0.6",
+  "asset": "J1J2-square_144_O_0.6-sized-20261230.h5",
+  "sha256": "562efd92d393afc867eba40e3078cf15e88438e10e70e0700e6ea3731942624b",
+  "branch": "submit-j1j2-144-O-0.6-su2-dmrg-sized-20261230",
+  "metadata": "submissions/J1J2/square_144_O_0.6/2026-12-30_jjoshua2_su2-dmrg-sized/metadata.yaml",
+  "title": "J1J2/square_144_O_0.6: spin-symmetric DMRG, up to 843 multiplets",
+  "body": "**Instance:** J1J2/square_144_O_0.6\n**System:** Spin-symmetric DMRG (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nA matrix product state that keeps up to 843 spin multiplets per bond gives -0.4682698081 per site (S.S), 3.12e-4 below the best open entry, #291, and 6.46e-4 below the best listed value (-0.4676241656, DMRG, Marvin He). Our research build of the verifier contracted the file twice to the stated energy, and both runs qualify. We haven't run the unmodified verifier on it; the file is inside its default limits (1,987 of 2,000 Tflop, 10 of 48 GB).\n\nIt is a separate entry. #291 can stay open.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] MPS file, so `logpsi-check` is not needed.\n"
  }
 }
