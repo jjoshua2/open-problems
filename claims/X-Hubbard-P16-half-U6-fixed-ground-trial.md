@@ -2,7 +2,7 @@
 item: X-Hubbard-P16-half-U6-fixed-ground-trial
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T12:35Z
 branch: research-index
 index_commit: b38f1e102ca7d92dbf4606a753477ff544a806be
@@ -16,3 +16,5 @@ budget: 2CPU/30min/3GiB, actual signed/source/memory preflight, no alternative c
 ---
 
 Actual auditc55267efb2a6062bf1999483d17aff4a462404bc486b7a8e9216e44e97d49232 clean. Literal P U4 cone independently passed, archive separate. Distinct heldout U6, earlier original literal gate failures preserved.
+
+**Done:** independent full exact P U6 proof PASS, U−10.552217991567 gate≤−10.55220, variance≤4.62202029e−16 residual≤2.1499e−8. Printed ED central above valid U, no lower or official verdict.

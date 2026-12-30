@@ -2872,3 +2872,11 @@ Exact periodic U4 full independent physical moments all165,636,900 states and88,
 | Instance | Physical certified upper | Storage total upper | Witness |
 |---|---:|---:|---|
 | Hubbard/square_16_P_8_4 | −0.851365926322625 t/site | −13.621854821162 | Exact full periodic repulsive Rayleigh, [independent audit](research/certified-Hubbard-P16-half-U4-fixed-ground-trial/independent/AUDIT.md) |
+
+## Literal periodic Hubbard P16 half U6 fixed ground trial (December 30 UTC)
+
+Actual periodic U6 exact full signed Rayleigh independently verified all165,636,900 coordinates and88,517,824 visits. U−10.552217991567t, V≤4.62202029e−16, residual≤2.1499e−8. Gate PASS; printed ED−10.552208 lies9.991567µt above valid trial U. No lower/eigenvalue identity, cause or official record. [Proof](research/certified-Hubbard-P16-half-U6-fixed-ground-trial/RESULT.md).
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Hubbard/square_16_P_8_6 | −0.6595136244729375 t/site | −10.552217991567 | Exact full periodic repulsive Rayleigh, [independent audit](research/certified-Hubbard-P16-half-U6-fixed-ground-trial/independent/AUDIT.md) |
