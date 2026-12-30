@@ -61,5 +61,5 @@ for tri in triangles((0,1),range(H)):
                 keep=[i for i,s in enumerate(w) if s in live]; T.append((acts(G,keep),[live[w[i]] for i in keep]+[(s,stage) for s in w])); live.update({s:(s,stage) for s in w})
         assert set(live)==K
         for k in sorted({owner(s) for s in K}): p=sorted(s for s in K if owner(s)==k); T.append((pairs(dens(k,p)),[live[s] for s in p]))
-        v=contract(T); tot+=v; sizes[len(K)]=sizes.get(len(K),0)+1
+        v=contract(T); tot+=v; say(b,'%.12f'%v,len(K),'spins; in the densities',[len(k) for k in memo][-2:]); sizes[len(K)]=sizes.get(len(K),0)+1
 assert len(degree)==n and set(degree.values())=={4}; say('own code: energy per site %.14f'%(tot/n),'; spins in the cones:',dict(sorted(sizes.items()))); assert abs(tot/n-e)<1e-10; print("they agree")          # the program shifts some densities by a period, which the resets change by about 1e-11

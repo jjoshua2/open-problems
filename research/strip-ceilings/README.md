@@ -5,7 +5,7 @@ the Hubbard model with t = 1.
 
 | lattice | bound | status |
 |---|---|---|
-| kagome | **e_0 <= -0.43472** | proved by `kagome-ten-spin/run.py` in about 6 minutes on one core (0.75 GB). The earlier -0.43394 is in `kagome/` |
+| kagome | **e_0 <= -0.4352** | proved by `kagome-twelve-spin/run.py` in about 6 minutes on one core (1.16 GB). Earlier: -0.43472 in `kagome-ten-spin/`, -0.43394 in `kagome/` |
 | Hubbard 8x8, periodic, U = 8, 28 + 28 electrons | **e_0 <= -0.7131** | proved by `hubbard-8x8/run.py` in about 4.5 minutes on one core (1.2 GB) |
 | square | **e_0 <= -0.66848** | proved by `square-long-range/proof/run.py` in about 4.5 minutes on one core (0.95 GB) |
 | Shastry-Sutherland, end of the dimer phase | **g_d <= 0.6793** | proved by `shastry-sutherland/proof/run.py` in about 6.5 minutes on one core (1.5 GB) |
@@ -19,6 +19,7 @@ and electrons. It shares only the numbers (tensors of a small random strip, coup
 |---|---|---|
 | kagome | `search/whole.py` | 11 digits (five strips) |
 | kagome, ten-spin gates | `kagome-ten-spin/tests/whole.py` | 12 digits (six strips) |
+| kagome, twelve-spin gates | `kagome-twelve-spin/tests/whole.py` | 12 digits (four strips) |
 | Hubbard 8x8 | `hubbard-search/tests/whole.py` | 14 digits (two strips, all 96 terms of a strip and a seam, explicit electron signs) |
 | square | `square-long-range/proof/test_whole.py` | 13 digits (two strips) |
 | Shastry-Sutherland | `shastry-sutherland/tests/separate/` | 14 digits (three strips), seams and densities separately to 1e-15 |
@@ -34,7 +35,8 @@ The program gave -0.713186 (-0.713182 with OpenBLAS's Haswell kernels), error al
 
 ## Files
 
-* `kagome-ten-spin/`: the newer kagome submission, its parts, fits and tests.
+* `kagome-twelve-spin/`: the newest kagome submission, its parts, fits and tests (it uses `kg.py` of `kagome-ten-spin/fit/`).
+* `kagome-ten-spin/`: the same with ten-spin gates.
 * `kagome/`: the first kagome submission. `README.md` there holds the proof.
 * `search/`: how its 45 couplings and 64 gate numbers were found. `su2.py` strip engine with full spin symmetry, `net.py` light cones
   of any gate circuit and the fit of the edge couplings, `loop3.py` the self-consistent loop, `cert.py` the proof code, `build.py`
@@ -61,6 +63,16 @@ One layer of ten-spin gates, each on two neighbouring bow ties of a seam, with t
 | strip and gates in turn: 160 / 400 / 480 / 560 multiplets | -0.43452 / -0.43472 / -0.434725 / -0.434727 |
 | the same with half-integer spin on the closing bond, 160 multiplets | -0.4337 |
 | strips of five rows, 160 multiplets, whole / half-integer spin | -0.4326 / -0.4331 |
+
+**Twelve spins:** the gate also acts on C(2X+1,h-1) and C(2X,h+1), which close one more triangle in either strip.
+
+| what | energy per site |
+|---|---|
+| strip of the ten-spin gates with 160 multiplets, ten / twelve spins | -0.43446 / -0.43491 |
+| proof program with 60 / 300 / 360 / 400 multiplets | -0.43420 / -0.435224 / -0.435244 / -0.435247 |
+| stored gate of 77 / 99 / 110 kB instead of the exact one | 0.00007 / 0.00002 / 0.00001 higher |
+
+A gate on fourteen spins would need 16 times the time for the densities and does not fit into ten minutes this way.
 
 More multiplets give almost nothing now: what is left sits at the seams or in the width of the strips.
 
