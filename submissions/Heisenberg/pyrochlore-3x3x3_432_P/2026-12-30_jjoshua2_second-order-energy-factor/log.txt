@@ -1,0 +1,41 @@
+Own sampling, https://github.com/jjoshua2/open-problems/actions/runs/52681946623
+Last line of each run, before the cut. The run with seed 16 includes one chain that started stuck at a near zero.
+
+pyrochlore-3x3x3_432 (32, 3520) E/N -0.489057(0.000033) | stored -0.489048(0.000040) random -0.489067(0.000054) | var/N 0.0231 110 s
+pyrochlore-3x3x3_432 (32, 3620) E/N -0.489135(0.000028) | stored -0.489115(0.000042) random -0.489156(0.000039) | var/N 0.0167 106 s
+pyrochlore-3x3x3_432 (32, 2900) E/N -0.489114(0.000035) | stored -0.489154(0.000039) random -0.489073(0.000059) | var/N 0.0159 132 s
+pyrochlore-3x3x3_432 (32, 3640) E/N -0.489031(0.000047) | stored -0.489042(0.000060) random -0.489019(0.000075) | var/N 0.0214 104 s
+pyrochlore-3x3x3_432 (32, 2720) E/N -0.489057(0.000040) | stored -0.489079(0.000060) random -0.489035(0.000053) | var/N 0.0177 133 s
+pyrochlore-3x3x3_432 (32, 2860) E/N -0.473837(0.015235) | stored -0.489116(0.000039) random -0.458559(0.030466) | var/N 13.9117 136 s
+pyrochlore-3x3x3_432 (32, 2800) E/N -0.489077(0.000048) | stored -0.489067(0.000080) random -0.489086(0.000055) | var/N 0.0246 136 s
+
+$ python combine.py      after the cut; 'block n': error in 1e-6 from blocks of n samples
+pyrochlore-3x3x3_432
+11 (32, 3520) -0.489057(33) after cut -0.489061 stored -0.489038 random -0.489083(62)
+12 (32, 3620) -0.489135(28) after cut -0.489126 stored -0.489151 random -0.489101(52)
+13 (32, 2900) -0.489114(35) after cut -0.489144 stored -0.489163 random -0.489126(54)
+14 (32, 3640) -0.489031(47) after cut -0.488999 stored -0.488989 random -0.489008(80)
+15 (32, 2720) -0.489057(40) after cut -0.489013 stored -0.489025 random -0.489001(65)
+16 (32, 2860) -0.473837(15235) after cut -0.489049 stored -0.489129 random -0.488970(86)
+17 (32, 2800) -0.489077(48) after cut -0.489084 stored -0.489087 random -0.489081(72)
+  block 1 10.4  block 10 17.1  block 30 19.3  block 100 20.6  block 300 22.4
+  time eighths -0.489074 -0.488986 -0.489034 -0.489068 -0.489079 -0.489099 -0.489058 -0.489089
+  ALL -0.489068(17.5) stored -0.489083(23.9) random -0.489053(25.6) samples 529440 varN 0.0207 hill 0.1% 2.93 1% 1.66 max share 0.0293
+
+$ python check_energy.py pyrochlore-3x3x3_432 pyrochlore-3x3x3_432_11.npz 6
+0 sampler -0.48801257  JAX -0.48801257 or, with the other sign rule, 0.13153109
+6 sampler -0.48837276  JAX -0.48837276 or, with the other sign rule, 0.15966906
+12 sampler -0.49046427  JAX -0.49046427 or, with the other sign rule, 0.15250130
+18 sampler -0.48866913  JAX -0.48866913 or, with the other sign rule, 0.20163209
+24 sampler -0.48954313  JAX -0.48954313 or, with the other sign rule, 0.14232091
+31 sampler -0.48734120  JAX -0.48734120 or, with the other sign rule, 0.14011898
+
+$ op_verify.py logpsi-check --state jax:state.py:build --params state.npz
+{
+ "n": 16,
+ "max_abs_dlog_abs": 0.0,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
