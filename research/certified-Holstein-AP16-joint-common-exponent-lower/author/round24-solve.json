@@ -1,0 +1,16 @@
+{
+  "round": 24,
+  "master_sha": "60f3a156f93d12afcd7a16d69b17a91c41941cb971756e49166314cdd3d5e005",
+  "cuts": 1381,
+  "float_matrix_sha": "141d4dc6dc8b02272a1649b94d6badecc1790248d5d38a603db4fb59620ef03c",
+  "status": 0,
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "success": true,
+  "nit": 5,
+  "native": [
+    0.0924882917542682,
+    0.0,
+    0.03597270050923055,
+    14.385847673913737
+  ]
+}

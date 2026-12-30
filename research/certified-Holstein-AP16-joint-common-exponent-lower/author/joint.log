@@ -1,0 +1,71 @@
+joint.py: OK
+run.sh: OK
+monitor.py: OK
+DESIGN-SHA256SUMS: OK
+q.tsv: OK
+graph.tsv: OK
+round 1 cuts 1270 novel 242 elapsed 4.19
+round 2 cuts 1381 novel 111 elapsed 8.424
+round 3 cuts 1381 novel 0 elapsed 12.515
+round 4 cuts 1381 novel 0 elapsed 16.563
+round 5 cuts 1381 novel 0 elapsed 20.62
+round 6 cuts 1381 novel 0 elapsed 24.856
+round 7 cuts 1381 novel 0 elapsed 29.13
+round 8 cuts 1381 novel 0 elapsed 33.227
+round 9 cuts 1381 novel 0 elapsed 37.487
+round 10 cuts 1381 novel 0 elapsed 41.538
+round 11 cuts 1381 novel 0 elapsed 45.575
+round 12 cuts 1381 novel 0 elapsed 49.669
+round 13 cuts 1381 novel 0 elapsed 53.698
+round 14 cuts 1381 novel 0 elapsed 57.782
+round 15 cuts 1381 novel 0 elapsed 62.014
+round 16 cuts 1381 novel 0 elapsed 66.211
+round 17 cuts 1381 novel 0 elapsed 70.375
+round 18 cuts 1381 novel 0 elapsed 74.542
+round 19 cuts 1381 novel 0 elapsed 78.686
+round 20 cuts 1381 novel 0 elapsed 82.881
+round 21 cuts 1381 novel 0 elapsed 86.994
+round 22 cuts 1381 novel 0 elapsed 91.082
+round 23 cuts 1381 novel 0 elapsed 95.16
+SOLE FINAL CANDIDATE FROZEN b7522e89c31ed7ee630676352e3b3e97480b35bb599fea2a71669c9d7e582ea8
+round 24 cuts 1381 novel 0 elapsed 99.2
+{
+  "round": 24,
+  "cut_count_after": 1381,
+  "novel": 0,
+  "rows_sha": "11bde48c78f67b2858b4b917b85ca1472e0b59348b0391eb3816c0ac7391527a",
+  "factors_sha": "84fef718eb1ff767745a90a2136f363fa52eb36f181b9b4ec32f8ada1ab1567b",
+  "rho": "12143000893019562514681191442539295370516961720693273223474579488271303723/844093526229699408441105984992096497090054771118010677986845045817344000",
+  "rho_display": 14.38584767645184,
+  "global_s": 3855,
+  "global_k": [
+    -8,
+    8,
+    8,
+    -8,
+    -8,
+    8,
+    8,
+    -8,
+    -8,
+    8,
+    8,
+    -8,
+    -8,
+    8,
+    8,
+    -8
+  ],
+  "elapsed": 99.20040813199012,
+  "candidate_sha": "b7522e89c31ed7ee630676352e3b3e97480b35bb599fea2a71669c9d7e582ea8",
+  "q_sha": "a79e2521af6dad2eeb4972eeb789804cb150026d4bc4e69459daf04d9551b7c7",
+  "exact_lower": "-19739842629086857190651145307468163844327454660755369325356184900627399723/844093526229699408441105984992096497090054771118010677986845045817344000",
+  "outward_lower": "-2923231/125000",
+  "outward_display": -23.385848,
+  "primary": false,
+  "secondary": true,
+  "prior_lower": "-23.396809",
+  "no_spectral_pole": true,
+  "full_infinite": true,
+  "lp_optimality_claim": false
+}

@@ -1,0 +1,1 @@
+Verify PARTS.sha256, concatenate evidence.tar.gz.part-* in order into evidence.tar.gz, verify DATA.sha256, then unpack and verify SHA256SUMS.

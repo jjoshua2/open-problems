@@ -1,0 +1,37 @@
+{
+  "method": "highs-ds",
+  "options": {
+    "presolve": true,
+    "maxiter": 10000,
+    "primal_feasibility_tolerance": 1e-09,
+    "dual_feasibility_tolerance": 1e-09,
+    "threads": 1
+  },
+  "bounds": [
+    [
+      0,
+      0.25
+    ],
+    [
+      0,
+      0.125
+    ],
+    [
+      0,
+      0.125
+    ],
+    [
+      null,
+      null
+    ]
+  ],
+  "rounds": 24,
+  "scipy_version": "1.17.0",
+  "initial_cut_count": 1028,
+  "q_sha": "a79e2521af6dad2eeb4972eeb789804cb150026d4bc4e69459daf04d9551b7c7",
+  "threads": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  }
+}

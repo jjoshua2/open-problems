@@ -1,0 +1,25 @@
+round 1 protocol exact receipt checks PASS; cuts 1270 novel 242
+round 2 protocol exact receipt checks PASS; cuts 1381 novel 111
+round 3 protocol exact receipt checks PASS; cuts 1381 novel 0
+round 4 protocol exact receipt checks PASS; cuts 1381 novel 0
+round 5 protocol exact receipt checks PASS; cuts 1381 novel 0
+round 6 protocol exact receipt checks PASS; cuts 1381 novel 0
+round 7 protocol exact receipt checks PASS; cuts 1381 novel 0
+round 8 protocol exact receipt checks PASS; cuts 1381 novel 0
+round 9 protocol exact receipt checks PASS; cuts 1381 novel 0
+round 10 protocol exact receipt checks PASS; cuts 1381 novel 0
+round 11 protocol exact receipt checks PASS; cuts 1381 novel 0
+round 12 protocol exact receipt checks PASS; cuts 1381 novel 0
+round 13 protocol exact receipt checks PASS; cuts 1381 novel 0
+round 14 protocol exact receipt checks PASS; cuts 1381 novel 0
+round 15 protocol exact receipt checks PASS; cuts 1381 novel 0
+round 16 protocol exact receipt checks PASS; cuts 1381 novel 0
+round 17 protocol exact receipt checks PASS; cuts 1381 novel 0
+round 18 protocol exact receipt checks PASS; cuts 1381 novel 0
+round 19 protocol exact receipt checks PASS; cuts 1381 novel 0
+round 20 protocol exact receipt checks PASS; cuts 1381 novel 0
+round 21 protocol exact receipt checks PASS; cuts 1381 novel 0
+round 22 protocol exact receipt checks PASS; cuts 1381 novel 0
+round 23 protocol exact receipt checks PASS; cuts 1381 novel 0
+round 24 protocol exact receipt checks PASS; cuts 1381 novel 0
+All24 solver status/native/dyadic/master hashes and all6168 recorded witness evaluations match; no LP or first23 DP rerun

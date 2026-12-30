@@ -2,7 +2,7 @@
 item: X-Holstein-AP16-joint-common-exponent-lower
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T21:29Z
 branch: research-index
 index_commit: 2c02238a117417244efd8e60ce8499bf345bf369
@@ -16,3 +16,5 @@ budget: 2CPU15min1.5GiB each role aggregate≥1GiB; estimated 24×20.2M exact DP
 ---
 
 Fresh start/audit7f53d577d08ebdd0145439bd521025eb58c4701288a2b427f9ef77b4f9e42b2a clean no blind row overlap. Independent mathematical review PASS: common factors cancel hopping, affine signed parameter terms, exact local correction homogeneous, fixed LP proposal, exact final proof unaffected by solver precision. [Frozen design](../research/certified-Holstein-AP16-joint-common-exponent-lower/DESIGN.md). User ongoing authorization and public submission hold. No numerical optimizer/candidate or score before this reservation.
+
+Independent exact replay PASS; secondary PASS, material NONWIN. Full model directed L−23.385848t, improvement0.010961t over −23.396809. Stop fixed shape optimization. [Evidence](../research/certified-Holstein-AP16-joint-common-exponent-lower/RESULT.md). Stop this fixed family.
