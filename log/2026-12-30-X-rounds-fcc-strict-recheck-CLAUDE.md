@@ -20,7 +20,7 @@ evidence: own sampling
 evaluator: qmbl-gas-rounds-spin/train at c964ac0d, double, GCC 13.3, checked against its state.py in JAX x64
 artifacts: https://github.com/jjoshua2/open-problems/tree/claude-rounds-fcc-strict-20261230/research/heg3d-fcc/claude-rounds-recheck
 branch: claude-rounds-fcc-strict-20261230
-commit: a086cf78ca2288a86bc52ed94c21800339f0549d
+commit: 52dfefb86c87ecd9e42cfc7b25d0b572849fdaee
 pr: none
 ---
 
@@ -55,6 +55,8 @@ pr: none
 | electrons | rs | entry | published | settled, fresh | shift | D, end of published run | D settled, two starts | warm-up blocks | below the listed value | below our plain state | verdict |
 |---|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---|
 | 130 (65:65) | 40 | #582 | -17657.62 ± 0.48 | -17658.46 ± 1.43 | -0.8 ± 1.5 | 39 | 41, 42 ± 1 | 40 | 82 | +28 | sound |
+| 130 (65:65) | 50 | #583 | -14478.17 ± 0.30 | -14477.45 ± 0.76 | +0.7 ± 0.8 | 37 | 37, 37 ± 2 | 40 | 120 | +25 | sound |
+| 178 (89:89) | 30 | #545 | -22649.11 ± 0.61 | -22649.09 ± 1.82 | +0.0 ± 1.9 | 39 | 38, 35 ± 2 | 40 | 109 | +39 | sound |
 | 178 (89:89) | 40 | #546 | -17630.37 ± 0.44 | -17632.37 ± 1.31 | -2.0 ± 1.4 | 33 | 28, 29 ± 2 | 40 | 88 | +32 | sound |
 | 178 (89:89) | 50 | #547 | -14461.38 ± 0.27 | -14462.00 ± 0.42 | -0.6 ± 0.5 | 25 | 13, 15 ± 2 | 40 | 130 | +28 | sound |
 | 178 (89:89) | 80 | #550 | -9437.54 ± 0.15 | -9435.01 ± 0.36 | +2.5 ± 0.4 | 2 | -47, -51 ± 5 | 40 | 53 | +16 | **fails** |
@@ -63,7 +65,9 @@ pr: none
 | 226 (113:113) | 40 | #564 | -17630.86 ± 0.53 | -17592.63 ± 1.45 | +38.2 ± 1.5 | 36 | -97, -98 ± 6 | 89 | 38 | -16 | **fails** |
 | 226 (113:113) | 50 | #565 | -14461.02 ± 0.32 | -14455.44 ± 0.71 | +5.6 ± 0.8 | 37 | 7, 15 ± 3 | 40 | 115 | +17 | **fails** |
 | 226 (113:113) | 60 | #566 | -12272.44 ± 0.19 | -12271.97 ± 0.61 | +0.5 ± 0.6 | 58 | 61, 57 ± 2 | 41 | 66 | +22 | sound |
+| 232 (145:87) | 40 | #570 | -17625.84 ± 0.47 | -17625.57 ± 1.07 | +0.3 ± 1.2 | -0 | -11, -13 ± 2 | 40 | 178 | +24 | sound |
 | 232 (145:87) | 50 | #571 | -14458.50 ± 0.28 | -14457.67 ± 0.87 | +0.8 ± 0.9 | -13 | -15, -19 ± 3 | 40 | 119 | +23 | sound |
+| 232 (145:87) | 60 | #572 | -12269.60 ± 0.19 | -12269.03 ± 0.53 | +0.6 ± 0.6 | 1 | 4, 3 ± 2 | 40 | 112 | +21 | sound |
 <!-- verdicts end -->
 
 **Decision.** #576 and #577 need corrected values or a warning. The other 48 rounds rows were judged with the same short warm-up and **have not been tested for this**. Before anyone enters or measures another rounds state of a fluid: compare D and the energy from two kinds of start, or add swaps. Not done: a run with the verifier's samplers on any of these states.
