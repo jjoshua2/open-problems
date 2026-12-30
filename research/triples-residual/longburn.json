@@ -1,0 +1,8 @@
+{
+  "pr": 421,
+  "burn": 192,
+  "draws": 7680,
+  "seed": 790421,
+  "reason": "Reconcile inconsistent gains in two panels. Same selected arm. No retuning. Compare to pairs.",
+  "gate": "Require an independent gain above 3 paired SE plus consistency with existing panels to escalate."
+}

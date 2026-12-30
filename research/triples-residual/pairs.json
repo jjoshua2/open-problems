@@ -1,0 +1,21 @@
+{
+  "selected": [
+    "340",
+    "602"
+  ],
+  "seeds": [
+    [
+      791340,
+      892340
+    ],
+    [
+      791602,
+      892602
+    ]
+  ],
+  "instances": "f98923b811e2e8b76bb8ffd1bcebd13217828984",
+  "locked": "91aaa338fac100143f477a1b143f344312fb10af",
+  "confirmation": 52667035957,
+  "verifier": "248067cfa4da20afa2d92c50c1670c1254aa2b9b",
+  "mode": "plain"
+}

@@ -1,0 +1,17 @@
+{
+  "input": "91aaa338fac100143f477a1b143f344312fb10af",
+  "verifier": "83528b6fd8fe40032b6ff8f5d33c30b8a3db42be",
+  "reason": "Combine parent and newly learned weights in the actual NPZ for QMBL. Compare against the research package, use separate upstream full pairs. No pooling, no selecting between verifier estimates.",
+  "seeds": [
+    [
+      1791340,
+      1892340
+    ],
+    [
+      1791602,
+      1892602
+    ]
+  ],
+  "reference": "4382c43698c49cc8484127123e9275d269088c23"
+}
+
