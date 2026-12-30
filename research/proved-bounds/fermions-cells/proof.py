@@ -57,7 +57,7 @@ class Certificate:
         size = sum(abs(A).T @ abs(x) for A, x in zip(P.A, weight)) + abs(P.B).T @ abs(lam) + abs(P.c)
         self.value = r[0] - 1.001 * (abs(r[1:]).sum() + 2 * EPS * (terms * size).sum()) - 1e-12
         # cost of adding one to the diagonal of every Z(k): at most this much per site
-        self.cost = [1.001 * sum((s * norm(p) + abs(m))**2 for s, p, m in zip(b.scale, b.polys, b.middle)) + b.one for b in P.blocks]
+        self.cost = [1.001 * sum((abs(s) * norm(p) + abs(m))**2 for s, p, m in zip(b.scale, b.polys, b.middle)) + b.one for b in P.blocks]
         self.full = [b.lattice(x[:b.kept]) for b, x in zip(P.blocks, z)]
         self.known = {}
 
@@ -67,7 +67,8 @@ class Certificate:
             b, full, z = self.P.blocks[a], self.full[a], self.z[a]
             phase = np.exp(2j * np.pi * ((b.shifts @ np.array(k)) % 1.0))
             M = full @ phase
-            error = 1e-13 * np.linalg.norm(abs(full).sum(axis=2))   # 81 terms, phases good to 1e-14
+            assert len(phase) <= 600
+            error = 1e-13 * np.linalg.norm(abs(full).sum(axis=2))   # up to 600 terms, phases good to 1e-14
             if b.one and k == (0.0, 0.0):
                 row = z[b.kept + 1:]
                 M = np.block([[np.array([[z[b.kept] * b.star[0]]]), row[None]], [row[:, None], M]])

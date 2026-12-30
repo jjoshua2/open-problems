@@ -17,8 +17,17 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 def load(path):
     d = np.load(path, allow_pickle=False)
     q = json.loads(str(d["q"]))
-    P = relax.build(q, log=lambda *a, **k: None, rows=d["rows"])
-    P.rescale(scales=np.split(d["scale"], np.cumsum([b.n for b in P.blocks])[:-1]))
+    rows, scale = d["rows"], d["scale"]
+    assert rows.ndim == 1 and rows.dtype.kind in "iu" and rows[0] >= 0 and (np.diff(rows) > 0).all()
+    assert np.isfinite(scale).all() and (scale > 0).all()
+    if q.get("side"):
+        a, b = [q["side"]] * 2 if isinstance(q["side"], int) else q["side"]
+        assert min(a, b) >= 3 and abs(q["density"] * a * b - round(q["density"] * a * b)) < 1e-9
+        q["density"] = round(q["density"] * a * b) / (a * b)
+    else:
+        assert not q.get("numbers")
+    P = relax.build(q, log=lambda *a, **k: None, rows=rows)
+    P.rescale(scales=np.split(scale, np.cumsum([b.n for b in P.blocks])[:-1]))
     return q, P, np.split(d["z"].astype(float), np.cumsum([len(b.count) for b in P.blocks])[:-1]), d["lam"].astype(float)
 
 

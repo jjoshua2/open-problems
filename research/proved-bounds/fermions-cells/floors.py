@@ -1,7 +1,6 @@
 """Proves what certificates give on the cells of all shapes in cells.csv and writes floors/NAME.json: floor at density n = value + mu (n - density) - lost[shape].
 
     python3 floors.py NAME ...            certificates/NAME.npz
-    python3 floors.py --old               all certificates of ../fermions-wide and ../fermions
 
 A certificate of one cell holds for this cell and number of electrons only."""
 import csv
@@ -27,12 +26,14 @@ def shapes():
 
 def write(name, C):
     q = C.q
-    out = dict(U=q["U"], tp=q["tp"], density=q["density"], value=C.value, mu=float(C.lam[0]))
+    out = dict(U=q["U"], tp=q["tp"], density=q["density"], value=C.value, mu=0.0)             # a certificate of one cell has no slope
     if q.get("side"):
         a, b = q["side"] if isinstance(q["side"], list) else [q["side"]] * 2
         lost = sum(c * max(C.lift(i, tuple(k)) for k in x.k) for i, (x, c) in enumerate(zip(C.P.blocks, C.cost)))
         out.update(cell=[a, b], lost={f"{a}x{b}": 1.001 * lost})
     else:
+        assert C.P.rows[0] == 0                    # the first equality is the density, so its multiplier is the slope
+        out["mu"] = float(C.lam[0])
         out["box"] = max(max(b.boxes) for b in C.P.blocks)
         out["lost"] = {f"{c[0]}x{c[1]}{'A' if c[2] else ''}": 1.001 * C.floor(c, q["density"])[1] for c in shapes() if min(c[:2]) >= out["box"]}
     json.dump(out, open(os.path.join(HERE, "floors", name + ".json"), "w"), indent=0)
@@ -40,10 +41,5 @@ def write(name, C):
 
 
 if __name__ == "__main__":
-    if sys.argv[1:] == ["--old"]:
-        import replay
-        for name, C in replay.collection().items():
-            write(name.replace("/", "_"), C)
-    else:
-        for name in sys.argv[1:]:
-            write(name, proof.Certificate(*cellproof.load(os.path.join(HERE, "certificates", name + ".npz"))))
+    for name in sys.argv[1:]:
+        write(name, proof.Certificate(*cellproof.load(os.path.join(HERE, "certificates", name + ".npz"))))

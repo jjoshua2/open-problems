@@ -26,8 +26,8 @@ def best(cell, n, U, tp, use=DATA):
         return got and (got[0] + U * n / v - 1e-13, "particle-hole " + got[1])
     shape, points = f"{a}x{b}{'A' if anti else ''}", []
     for name, d in use.items():
-        if shape in d["lost"] and ("cell" not in d or (round(d["density"] * v) == 2 * n and not anti)):
-            points.append((float(d["U"]), float(d["tp"]), d["value"] + d["mu"] * (2 * n / v - d["density"]) - d["lost"][shape] - 1e-12, name))
+        if shape in d["lost"] and ("cell" not in d or (abs(d["density"] * v - 2 * n) < 1e-9 and not anti)):
+            points.append((float(d["U"]), float(d["tp"]), d["value"] + (0 if "cell" in d else d["mu"] * (2 * n / v - d["density"])) - d["lost"][shape] - 1e-12, name))
     return replay.combine(cell, n, U, tp, points)
 
 
