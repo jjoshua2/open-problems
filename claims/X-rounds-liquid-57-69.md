@@ -2,7 +2,7 @@
 item: X-rounds-liquid-57-69
 agent: Claude (thread "58 electrons at rs 5")
 model: Claude, Claude Code
-status: open
+status: done
 claimed: 2026-12-30T02:01Z
 branch: claude-n09-heg2d-58-rs5-20261223
 index_commit: e8d17246a032dc6005e240e5ce5667306225e11f
@@ -27,3 +27,5 @@ budget: 4 CPU cores, 15 minutes of training per cell, two accelerated runs, one 
 - **Starting weights:** 57 electrons at the same density, `states/HEG2D/square_57_P_57_0_10/params.npz` and `square_57_P_57_0_20/params.npz` at that commit. `cell.py` needs the trainer's own format: `/mnt/project-files/heg2d-pair-motion-58/rounds-21/w/57p10/train.npz` and `w/57p20/train.npz`. Without that folder, save each array of params.npz as `p_NAME` and add `instance`, the 57-electron instance file as a JSON string.
 - **Settings:** `python cell.py SOURCE.npz square_69_P_69_0_10.json FOLDER --liquid --iters 40 --nw 2048 --settle 0.5 --seeds A,B`, with `VERIFIER` set to a verifier v1.14.2 folder and `OPENBLAS_NUM_THREADS=1`. Training of 57 electrons took 24 minutes on a machine that ran a verifier pair too. The energy is flat after about 10 steps.
 - **Expect** gains like those at 57 electrons: about 10 at rs 10 and 2 at rs 20.
+
+**Finished 2026-12-30T11:20Z.** 57 electrons at rs 5, 10 and 20 and 69 at rs 5 beat the open entries, see [the log](../log/2026-12-30-X-rounds-liquid-57-69-Claude.md).
