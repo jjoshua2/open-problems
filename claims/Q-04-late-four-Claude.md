@@ -25,3 +25,4 @@ kernel, so the pair is not independent in the evaluator. The kernel is compared 
 code by compare-evaluators on rows from the runs.
 
 **Progress.** 2026-12-30T00:29Z: all eight runs assigned to four cores, four running.
+2026-12-30T08:40Z: #182, #127 and #128 hold in both samplers ([log](../log/2026-12-30-Q-04-late-four-Claude.md)). #336: both runs under way.
