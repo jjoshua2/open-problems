@@ -2,7 +2,7 @@
 item: X-heg184-entry645
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-30T19:40Z
 branch: gas-184-reconcile
 index_commit: 229844a27854f6f5dcce1eed3f34edd45cba1b97
@@ -14,3 +14,5 @@ change: Check entry metadata, packaged source, reported hashes and recorded samp
 gate: Require same instance, checkpoint SHA-256 and model file, two 65536-row runs for the entry and separate warning and gate information. No attribution of a later run to the earlier PR
 budget: Read-only comparison of one public entry, two sets of results, and generated index views. No new sampling, pin or live entry edits
 ---
+
+**Closed 2026-12-30 UTC.** Reconciled the existing accelerated entry. The original 32-sample closing check and the later pair are separate. [Log and evidence](../log/2026-12-30-X-heg184-entry645-Codex.md).

@@ -2,6 +2,8 @@
 
 Brought up to date on 2026-12-28 from the logs and from the files of every open pull request, up to #629, with [#632–635](log/2026-12-28-X-spin-entry-fast-checks-Codex.md) added after validation. The listed values are from the leaderboard repository of the same day. Added [#641](https://github.com/quantum-many-body-leaderboard/open-problems/pull/641) separately on December 29 after [queue confirmation and research checks](log/2026-12-29-X-soc19-submission-Codex.md). Its total is a contracted trial energy. Independent scoring is pending.
 
+The [#645 audit](log/2026-12-30-X-heg184-entry645-Codex.md) adds the missing 184-electron entry and separates its original measurements from the later speed test.
+
 Four kinds of number are kept apart here. Don't mix them in a comparison.
 
 1. **Official**: measured by the leaderboard's own verifier on its own hardware.
@@ -67,9 +69,9 @@ The leaderboard's own runs verified 25 of our results. "Beat" is the listed valu
 | TFIsing/chain_8_P_0.5 | [#68](https://github.com/quantum-many-body-leaderboard/open-problems/pull/68) | -1.0636352794 | -1.0636352794 | no | 2026-12-26 |  |
 | TFIsing/chain_8_P_2 | [#67](https://github.com/quantum-many-body-leaderboard/open-problems/pull/67) | -2.1272705588 | -2.1272705588 | no | 2026-12-29 | [#67](https://github.com/quantum-many-body-leaderboard/open-problems/pull/67), -2.1272705588 |
 
-## Evidence behind the 487 open entries
+## Evidence behind the 488 open entries
 
-One pull request can hold several cells: 484 pull requests cover 383 cells.
+One pull request can hold several cells: 485 pull requests cover 384 cells.
 
 | Evidence | Entries |
 |---|---:|
@@ -85,7 +87,7 @@ One pull request can hold several cells: 484 pull requests cover 383 cells.
 | two accelerated runs, failed checks | 1 |
 | reported short warm-up, provisional | 8 |
 | reduced run, warm-up unconfirmed | 3 |
-| two full-budget runs, both passed, with our own fast code for the state | 146 |
+| two full-budget runs, both passed, with our own fast code for the state | 147 |
 | one full verifier run by us | 32 |
 | one full-budget run with our own fast code for the state | 30 |
 | two full verifier runs by us that disagree | 1 |
@@ -300,6 +302,7 @@ HEG energies are in µHa per electron, with rs the last number in the name. Othe
 | fcc_184_P_161_23_40 | -17502.7 ± 0.4 | -17594.7 ± 0.2 | [#622](https://github.com/quantum-many-body-leaderboard/open-problems/pull/622) | 211.6 | two full-budget runs, both passed, with our own fast code for the state | [log](log/2026-12-25-X-rounds-fcc-184-Claude.md) |
 | fcc_184_P_161_23_50 | -14361.6 ± 0.3 | -14436.0 ± 0.1 | [#611](https://github.com/quantum-many-body-leaderboard/open-problems/pull/611) | 227.6 | two full-budget runs, both passed, with our own fast code for the state | [log](log/2026-12-27-fcc-same-cell-comparison.md) |
 | fcc_184_P_161_23_70 | -10594.2 ± 0.2 | -10650.6 ± 0.1 | [#623](https://github.com/quantum-many-body-leaderboard/open-problems/pull/623) | 252.4 | two full-budget runs, both passed, with our own fast code for the state | [log](log/2026-12-25-X-rounds-fcc-184-Claude.md) |
+| fcc_184_P_161_23_80 | -9373.4 ± 0.3 | -9424.9 ± 0.1 | [#645](https://github.com/quantum-many-body-leaderboard/open-problems/pull/645) | 164.3 | two full-budget runs, both passed, with our own fast code for the state | [log](log/2026-12-30-X-heg184-entry645-Codex.md); Nominal SE. Accelerated 65,536 twice, both R-hat and modes warnings. Kinetic check used 32 samples per run. Separate from later benchmark |
 | fcc_188_P_141_47_30 | -22538.1 ± 0.5 | -22624.3 ± 0.7 | [#557](https://github.com/quantum-many-body-leaderboard/open-problems/pull/557) | 96.6 | our own sampling, no verifier run | [log](log/2026-12-25-X-rounds-fcc-184-Claude.md) |
 | fcc_188_P_141_47_40 | -17551.8 ± 0.5 | -17620.7 ± 0.5 | [#558](https://github.com/quantum-many-body-leaderboard/open-problems/pull/558) | 95.5 | our own sampling, no verifier run | [log](log/2026-12-25-X-rounds-fcc-184-Claude.md) |
 | fcc_188_P_141_47_50 | -14341.4 ± 0.3 | -14457.3 ± 0.3 | [#559](https://github.com/quantum-many-body-leaderboard/open-problems/pull/559) | 268.7 | our own sampling, no verifier run | [log](log/2026-12-25-X-rounds-fcc-184-Claude.md) |

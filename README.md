@@ -96,14 +96,14 @@ Use [AGENTS.md](AGENTS.md) as the shared instructions. Put this **one prompt** i
 
 ## How far along is every open problem
 
-The leaderboard has 1,474 open problems, and its verifier can score 781 of them. We have entries on **385**, of which **23** are officially measured, and have started **166** more.
+The leaderboard has 1,474 open problems, and its verifier can score 781 of them. We have entries on **386**, of which **23** are officially measured, and have started **165** more.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="figures/progress-map-dark.svg">
-  <img src="figures/progress-map-light.svg" width="900" alt="One square per open problem. 385 have an entry from us, 166 are started.">
+  <img src="figures/progress-map-light.svg" width="900" alt="One square per open problem. 386 have an entry from us, 165 are started.">
 </picture>
 
-- **236 of the 385 entries are electron-gas cells.** Molecules, atoms and quantum dots are mostly outside what the verifier can score today.
+- **237 of the 386 entries are electron-gas cells.** Molecules, atoms and quantum dots are mostly outside what the verifier can score today.
 - **"Passed our verifier runs"** counts local full-budget pairs with the unchanged scorer and deterministic results. The [protocol audit](audit/budget/README.md) separates repeated samplers, modified code and partial runs. The map classifies the quoted estimate, even when a separate cross-check exists.
 - **"Started"** means an open claim, or a state of ours that isn't entered.
 
@@ -127,7 +127,7 @@ A large gain can mean an old or weak listed value as much as a good state of our
 | Family | Open | Verifier can score | Started | Entered | of these, passed our runs | Officially measured | Entries by other teams | Median gain | Experiments |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2D gas | 73 | 73 | 2 | 71 | 1 | 9 | 18 | 0.56% | 510 |
-| 3D gas | 249 | 249 | 57 | 165 |  | 14 | 27 | 0.5% | 203 |
+| 3D gas | 249 | 249 | 56 | 166 |  | 14 | 27 | 0.5% | 203 |
 | Hubbard | 119 | 118 | 20 | 58 |  |  | 16 | 0.76% | 105 |
 | J1-J2 | 97 | 91 | 36 | 26 | 14 |  | 18 | 0.049% | 34 |
 | Heisenberg | 45 | 44 | 3 | 9 |  |  | 3 | 0.8% | 22 |

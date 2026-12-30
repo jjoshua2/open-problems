@@ -29,7 +29,7 @@
 <path d="M870 96L870 1168" stroke="#e7e7e7" stroke-width="1"/>
 <text x="870" y="1186" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">100%</text>
 <text x="16" y="308" font-size="13" fill="#191919" text-anchor="start" font-weight="400">3D gas</text>
-<text x="176" y="308" font-size="13" fill="#666666" text-anchor="end" font-weight="400">153</text>
+<text x="176" y="308" font-size="13" fill="#666666" text-anchor="end" font-weight="400">154</text>
 <circle cx="434.368" cy="304" r="5" fill="#84b9f3" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="517.841" cy="304" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="527.639" cy="304" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
@@ -127,9 +127,10 @@
 <circle cx="677.264" cy="344" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="677.605" cy="480" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="677.771" cy="264" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="678.085" cy="128" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="677.856" cy="128" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="678.085" cy="496" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="678.414" cy="360" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="678.899" cy="496" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="678.899" cy="112" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="679.399" cy="248" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="680.046" cy="376" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="681.02" cy="304" r="5" fill="#338ced" stroke="#ffffff" stroke-width="1.5"/>

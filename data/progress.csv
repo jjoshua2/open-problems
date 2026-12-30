@@ -499,7 +499,7 @@ HEG3D/fcc_184_P_161_23_40,HEG3D,entered,True,-0.0175027,4e-07,-0.01759466,1.7e-0
 HEG3D/fcc_184_P_161_23_50,HEG3D,entered,True,-0.0143616,3e-07,-0.014436,1.3e-07,0.518,True,sampling,611,log/2026-12-27-fcc-same-cell-comparison.md,
 HEG3D/fcc_184_P_161_23_60,HEG3D,progress,True,-0.0121877,3e-07,,,,,,,claims/Q-15.md,
 HEG3D/fcc_184_P_161_23_70,HEG3D,entered,True,-0.0105942,2e-07,-0.01065064,1e-07,0.5327,True,sampling,623,log/2026-12-25-X-rounds-fcc-184-Claude.md,
-HEG3D/fcc_184_P_161_23_80,HEG3D,progress,True,-0.0093734,3e-07,,,,,,,claims/Q-15.md,
+HEG3D/fcc_184_P_161_23_80,HEG3D,entered,True,-0.0093734,3e-07,-0.00942485,9e-08,0.5489,True,accelerated,645,log/2026-12-30-X-heg184-entry645-Codex.md,
 HEG3D/fcc_188_P_141_47_100,HEG3D,progress,True,-0.007640999999999999,1e-07,-0.0076677,1e-07,0.3494,True,sampling,,log/2026-12-24-Q-15-CLAUDE.md,
 HEG3D/fcc_188_P_141_47_30,HEG3D,entered,True,-0.022538100000000002,5e-07,-0.02262433,7.4e-07,0.3826,True,sampling,557,log/2026-12-25-X-rounds-fcc-184-Claude.md,
 HEG3D/fcc_188_P_141_47_40,HEG3D,entered,True,-0.0175518,5e-07,-0.01762072,5.2e-07,0.3927,True,sampling,558,log/2026-12-25-X-rounds-fcc-184-Claude.md,
