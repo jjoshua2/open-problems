@@ -1,0 +1,9 @@
+all 691 local enhanced/control ticks, exact max baseline, and lex argmins identical
+chain_12_O_e4_w1_g1 both exact global gains and witnesses identical
+chain_12_P_e4_w1_g1 both exact global gains and witnesses identical
+chain_16_O_e4_w1_g1 both exact global gains and witnesses identical
+chain_16_P_e4_w1_g1 both exact global gains and witnesses identical
+chain_24_O_e4_w1_g1 both exact global gains and witnesses identical
+chain_24_P_e4_w1_g1 both exact global gains and witnesses identical
+chain_60_O_e4_w1_g1 both exact global gains and witnesses identical
+all raw and directed gains, complete coverage and scoped gates match

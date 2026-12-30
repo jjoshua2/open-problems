@@ -2,7 +2,7 @@
 item: X-Holstein-spinful-six-shared-edge
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T23:36Z
 branch: research-index
 index_commit: fbdbfc8730ab62262a3187332f312fd1e9009813
@@ -15,3 +15,5 @@ gate: Both exact and outward gain ≥.03t on at least one existing seven; strict
 budget: 2CPU15min1.5GiB cumulative each, initial≥2.5GiB aggregate>=1GiB disk>=512MiB,2,348,176 e/shared tuples and ≤526m comparisons. Required prelocked original light lex full6(1,1) e plus heavy full6(2,2) up sites1,3/dn2,4 zero-based all4096 tuples each, max full row time×2 remaining/4096 +120s guard. Count both outputs once, no candidate/score/timing selection beyond guard, stop on fail. Exact int128 guard, parent q min≥1e11.
 ---
 Fresh actual fbdbfc8730ab62262a3187332f312fd1e9009813 audit a05fe9447851873fe8960b5d19b3c1a1b30f1d75de69e6e96b5cc5490ab6e1b1 clean; literal previous claims closed, no active or untouched/blind overlap. [Amended frozen design](../research/certified-Holstein-spinful-six-shared-edge/DESIGN.md) and independent math review. No new score/census before actual reserve; external hold.
+
+Independent full exact PASS, strict gain all seven, .03 material NONWIN. [Evidence](../research/certified-Holstein-spinful-six-shared-edge/RESULT.md). Register strict smaller gain and stop fixed family.

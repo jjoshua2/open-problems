@@ -1,0 +1,50 @@
+{
+  "initialAvailable": 4768497664,
+  "minAvailable": 4510760960,
+  "monitoredPeakGroupRSS": 268378112,
+  "childPeakRSSKiB": 264508,
+  "wallSeconds": 5.41551073899609,
+  "cpus": [
+    2,
+    3
+  ],
+  "phases": [
+    {
+      "command": [
+        "python3",
+        "prepare.py",
+        "pins"
+      ],
+      "exit": 0,
+      "wall": 0.30051707600068767
+    },
+    {
+      "command": [
+        "g++",
+        "-O3",
+        "-std=c++17",
+        "contraction.cpp",
+        "-o",
+        "contraction"
+      ],
+      "exit": 0,
+      "wall": 3.004099469995708
+    },
+    {
+      "command": [
+        "./contraction"
+      ],
+      "exit": 0,
+      "wall": 1.503564330007066
+    },
+    {
+      "command": [
+        "python3",
+        "final.py"
+      ],
+      "exit": 0,
+      "wall": 0.6007123370072804
+    }
+  ],
+  "stop": null
+}
