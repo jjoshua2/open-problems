@@ -1,0 +1,36 @@
+{
+  "status": "AUTHOR exact fixed global plateau PASS, independent review required",
+  "claim": "c5693ed725e252d747bf58f8ff43f4c8d1399b85",
+  "files": {
+    "research/certified-tV-P16-N5-V1-grand-canonical-plateau/README.md": "64f58c8b80ff5dc4e8fc0f6fe5caa22a41394ab1",
+    "research/certified-tV-P16-N5-V1-grand-canonical-plateau/verify.js": "ab20411f6223536a0cf5c87b5ad7ce8151d2c992",
+    "research/certified-tV-P16-N5-V1-grand-canonical-plateau/rows.json": "45852eea25f4a057691095d8b1045c5168a71ade",
+    "research/certified-tV-P16-N5-V1-grand-canonical-plateau/source-receipt.json": "fb0e83543bebe19804247df294e5c97226847cb1"
+  },
+  "source": {
+    "claim": "c5693ed725e252d747bf58f8ff43f4c8d1399b85",
+    "claimBlob": "213d892069a1dc94055856223b73d3cbd45db625",
+    "preclaim": "294a641784b2af5067fbc62164135009d766d4ea",
+    "sourceRepository": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "sourceCommit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sourcePath": "data/tV/square_16_P_5_1.json",
+    "pin": "04e27fa90f45681a6c855fc8d03786eca392955c",
+    "default": "04e27fa90f45681a6c855fc8d03786eca392955c",
+    "bytesEqual": true,
+    "upperLedger": "7f557519e412521c1c0fcc16d86d812ca43c513c",
+    "neutralAuthor": "16abd0fdfc6a9a2829f5c2827de4d020b26918f5",
+    "neutralPeer": "d79a8f343e08966cc721a3daaad74d7d89c2e75e",
+    "adjacentAuthor": "d2736cd9bc23e73be939701cc34c26e6d9972386",
+    "adjacentPeer": "e92c42e579e2cac9da6ddd13c057310a05e9de51",
+    "replayInputs": [
+      "e92c42e579e2cac9da6ddd13c057310a05e9de51",
+      "d79a8f343e08966cc721a3daaad74d7d89c2e75e",
+      "c7b72c783e446a374514ac200255b055ad253dca",
+      "e09c754badf55c9263442569af82bf398dea12a7",
+      "04e27fa90f45681a6c855fc8d03786eca392955c",
+      "f5c2493f93c6223b8a3d8f82b21b547956de70b3",
+      "c779c30c5b12c477ee15d9386982abcc4aeebc03"
+    ]
+  },
+  "readback": true
+}

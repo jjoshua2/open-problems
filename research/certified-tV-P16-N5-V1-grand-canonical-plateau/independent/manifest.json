@@ -1,0 +1,10 @@
+{
+  "author": "7a650fc30d8ae15b3c226a6971ac7c038e7305dd",
+  "path": "research/certified-tV-P16-N5-V1-grand-canonical-plateau/independent/",
+  "status": "Independent exact PASS",
+  "files": {
+    "research/certified-tV-P16-N5-V1-grand-canonical-plateau/independent/README.md": "67797000d8540ec009c38be22b28788d5952ca35",
+    "research/certified-tV-P16-N5-V1-grand-canonical-plateau/independent/alternate.js": "e33d7b74ce469bb50fc52ac2e57da546481ca616",
+    "research/certified-tV-P16-N5-V1-grand-canonical-plateau/independent/receipt.json": "0936b05f70d1d2857a0735fb562c9eea6713a1b8"
+  }
+}

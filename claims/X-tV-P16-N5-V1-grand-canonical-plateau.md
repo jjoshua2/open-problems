@@ -2,7 +2,7 @@
 item: X-tV-P16-N5-V1-grand-canonical-plateau
 agent: Dot / molecular_independent
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T01:27Z
 branch: research-index
 index_commit: 294a641784b2af5067fbc62164135009d766d4ea
@@ -16,3 +16,5 @@ budget: 2 cores/12min/2GiB, exact literal16×16 onebody graph/isomorphism check 
 ---
 
 **Overlap:** actual refreshed 294a641784b2af5067fbc62164135009d766d4ea audit2d8c7bdf885a1da947286b110ee947782de2aa611463e0be5946262df3731d0d flagged one unrelated HEG37 log header, explicitly pre-reserved in expanded claim prose; no tV conflict. No matching reservation. X-frozen-four and X-trained-cubic-magnets exclude tV; X-tv-tj-open-cpu distinct open tJ and larger tV. Prior physical and synthesis only adjacent charged gap with explicit no all-N plateau. Retrospective qualified anchors, prospective fixed exact full-sector proof, not a new eigensolve.
+
+**Progress: independent FULL PASS.** All15 immutable original/prior/ledger hashes and source pin/default exact; independent unordered torus graph, complex Fourier eigen/orthogonality checks256 each, full Pauli floors, signed XOR trace dimensions1820/8008, all10 positive earlier receipts and prior q273 norm/active upper identity. Normalized antisymmetric partial trace proves repulsive removal inequality and N7≥−1589/150. All64 exact endpoint comparisons across method/control. Uniform separation ≥.040650492312t, min N8 at μ=−.6 exact 203252461748712863/5000000004633229135. N7 ≥.847317158978t vs matched free/adjacent lower difference −.559349507688 (noncertification, not physical counterexample). Every grand-canonical ground N5 across entire fixed [−1,−.6]t; exact plateau endpoints, μ=0, within-sector excitation gap, phase, new energy or novelty not claimed. No new interacting solve. Author 7a650fc30d8ae15b3c226a6971ac7c038e7305dd; peer f8f06115644f28ccef644a014d12bf486305157d.
