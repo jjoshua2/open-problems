@@ -34,7 +34,7 @@ pr: none
 
 Mean **-24465.98 ± 0.08**, 0.4 standard errors apart. The repeat of the second sampler with a three times longer warm-up is used, the first try is not.
 
-**Kernel check:** `compare-evaluators` of 2.9.1 on 16 recorded samples of the runs and 4 squeezed clusters: log|psi| within 2e-12, every sign, kinetic energy within 6e-09 Ha.
+**Kernel check:** `compare-evaluators` of research 2.10.0 on 16 recorded samples of the runs and 4 squeezed clusters: log|psi| within 2e-12, every sign, kinetic energy within 6e-09 Ha.
 
 **Crowded starts:** 82 of 252 clusters stay packed at log|psi| -400 or less against -317 or more in ordinary chains, so they carry no weight.
 

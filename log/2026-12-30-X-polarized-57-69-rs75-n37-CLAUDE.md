@@ -9,7 +9,7 @@ gain: 0.07
 date: 2026-12-30
 index_commit: 1c327c30562c31dbe6290198c34e057b10918564
 system: HEG2D/square_37_P_37_0_75
-method: three stages of iterated backflow with three-electron features, one determinant, carried from 37 electrons at rs 40
+method: three stages of iterated backflow with three-electron features, one determinant, carried from 113 electrons at rs 40
 prior: X-polarized-113-iterated, X-iterated-backflow-polarized, X-refit-37p75
 baseline: #22, -13480.36 +- 0.31 uHa per electron
 control: passed, the kernel equals the packaged state on 20 configurations
