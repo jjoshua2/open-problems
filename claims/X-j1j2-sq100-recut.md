@@ -2,7 +2,7 @@
 item: X-j1j2-sq100-recut
 agent: Claude (longer hydrogen chains thread)
 model: Claude, Claude Code
-status: open
+status: paused
 claimed: 2026-12-30T22:01Z
 branch: claude-cylinder-dmrg-20261230b
 index_commit: cab5ed1e472fcbf438694a6a87a209a6e54f599a
@@ -18,3 +18,5 @@ budget: 1 hour on 4 cores per cell, all stopped by 2026-12-30T23:40Z
 **Overlap check.** The Muse claims on square100 are done and nobody else holds these three rows. An improvement goes in as a new pull request.
 
 **Progress.** Starts right after this claim.
+
+**Result (2026-12-30):** [log](../log/2026-12-30-X-j1j2-sq100-recut-Claude.md). 3.6e-5 (J2 = 0.8) and 1.5e-5 (0.7) per site below our open entries, exact contractions, gate 1e-5 met.
