@@ -12,7 +12,7 @@ system: verifier infrastructure, exact variance of lattice MPS
 method: compress the squared Hamiltonian operator before the block contraction
 prior: E-243, library/ideas/mps-h2-mpo-compression.md (exact on Hubbard 3x4, cost benefit open)
 baseline: jjoshua2/verifier research-stable, 4692eea2241da8120f7171bac042825879b43d9d
-control: passed: <H^2> against the dense contraction to 1.4e-14, and the merged operator against the full one
+control: passed: the expectation of H^2 against the dense contraction to 1.4e-14, and the merged operator against the full one
 comparison: same variance (all printed digits), half the processor time, 0.36 against 0.95 GB on t-J 4x6 at bond dimension 598
 retry: the dense route for states without charges, or an SVD where the blocks are dense anyway
 outcome: helped
