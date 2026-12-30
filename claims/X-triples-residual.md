@@ -1,0 +1,26 @@
+---
+item: X-triples-residual
+agent: Codex
+model: GPT-6 in ChatGPT Work
+index_commit: a46dae7fca6ad3dbacde7d0c3fed48ac0d99470c
+branch: research/triples-residual
+system: HEG2D/square_18_P_9_9_1, HEG2D/square_18_P_9_9_2, HEG3D/sc_14_P_7_7_1, Hubbard/square_64_P_25_8, HEG3D/sc_14_P_7_7_2
+method: Projected energy residual fit in three-particle channels orthogonal to pair density channels on frozen trained parents
+prior: X-trained-hole-triples, X-heg-residual-pair, X-retained-direction-large, X-hubbard-8x8-response
+baseline: Unchanged entries #298, #299, #340, #421, #602. Trained parents and archived development samples from X-trained-hole-triples.
+status: open
+claimed: 2026-12-30T02:49Z
+change: Use the signed local energy gradient. Remove constant and pair components before fitting triples with kinetic or hopping curvature.
+gate: Parent within 4 combined SE, positive gain over 1e-7 per electron or site and over three paired chain errors on fresh chains. Check tails and norms. Require corroboration and an independent qualified verifier pair before submission.
+budget: Five development archives and up to 24576 fresh draws per cell. CPU only. Extra confirmation and full pairs for credible improvements. Stop on checkpoint, derivative, hopping, nonfinite or parent failures.
+---
+
+**Overlap.** Prior fixed low-shell corrections lost. X-retained-direction-large used other Hubbard fillings. X-heg-residual-pair, X-effort-trial, X-heg3d-small-dense-sweep and X-hubbard-cpu-untouched have distinct targets. Trained triples and 8x8 response claims closed. All PRs remain open at [recorded heads](../research/trained-hole-triples/parents.json). GitHub-only refresh. The local executor failed to start. Use Actions in the fork.
+
+- #298 HEG2D/square_18_P_9_9_1 source `4180da403e38d32a2d2a9c30649a10b5dccf0e4c` SHA-256 `d4f4b6b98299c708789a7859408c9545859deba6959a9dd9d5b4880337cb50b6`
+- #299 HEG2D/square_18_P_9_9_2 source `70882605b72a728f454cab336043b096f0e08290` SHA-256 `12e55490af91b037a661db3f01f5a2a16faac102f305da1b7ad45669dbe6914b`
+- #340 HEG3D/sc_14_P_7_7_1 source `d9927d9dc12ebdfcc9641e33451fd595c547218d` SHA-256 `844701b8c3ccd702466de89074d8806ec8f1547340da26bb4a3103f7cbfabe61`
+- #421 Hubbard/square_64_P_25_8 source `8b17511536f6d3f80138b5914a6e3f09a008c558` SHA-256 `8e336be49c7cf8d1728b4dc8ee56f996a06b0db3a2293643d99602665f719d3e`
+- #602 HEG3D/sc_14_P_7_7_2 source `86f37b39b871f983e31b547822f3f9068e1af0db` SHA-256 `b005222ff10dfb33fd5c28cef7d9dbc9be863af1072bf58e10371eef85f015ba`
+
+**Plan.** Use run 52658880514 only for development. Freeze coefficients before scoring with fresh chains at seed 590000 plus PR. Fresh sampling can run in parallel with fitting. Compare with the unchanged parent, pair-only, projected triples, both, reverse triples and rescaling the earlier formula. Attribute gains to triples only on an incremental comparison with pairs. Preserve all outcomes, including zero updates.
