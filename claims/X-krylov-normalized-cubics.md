@@ -2,7 +2,7 @@
 item: X-krylov-normalized-cubics
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-30T00:23Z
 branch: research/krylov-normalized-cubics
 index_commit: 43fa726ed2047da1985c59441a4f7fd530a3c8a9
@@ -22,3 +22,5 @@ budget: One deterministic panel of 14 cases, ablations and bounded finite-draw c
 **Primary rule.** Use normalized orthogonal Krylov coordinates weighted by (1, 1/4, 1/4). Include all divided cubics and the two first-order divided cubic directions with their H images. Compare with K2 plus one switched direction tuned jointly in the span. Take absolute per-site tolerance 1e-8. Also test finite-sample fitting against full summation.
 
 **Progress.** GitHub-only briefing. Shell provisioning failed, so use the pinned files and header checks in JavaScript. No Python startup or verifier receipt.
+
+2026-12-30 UTC. Finished the 14 small controls. The primary gate passed. The diagonal and deeper-polynomial comparisons were mixed. [Final log](../log/2026-12-30-X-krylov-normalized-cubics-Codex.md) and [code and data](https://github.com/jjoshua2/open-problems/tree/82e6e4805b71620017cb285928592673acae9265/research/krylov-normalized-cubics). No entry or active run.
