@@ -11,10 +11,12 @@ method: fresh chains of the frozen rounds states with exact exchanges of an up a
 prior: X-rounds-fcc-strict-recheck (the exchange method; entries 576 and 577 do not hold), X-rounds-fcc-184 (the states and the published energies)
 baseline: open entries 551 to 556 (140 e), 508 and 510 to 513 (184 e), 557 to 562 (188 e), 624 to 629 (244 e), 8,192 samples each after 100 warm-up moves, weights in research/heg3d-fcc/claude-q15-rounds/states on claude-q15-fcc-20261223
 change: spin exchanges added to the sampler and a second start with the opposite spin order; states unchanged
-gate: settled if the two starts agree in spin order D and in energy within 3 combined SE and D shows no trend over 3 SE between the halves; the published energy stands if it agrees within 3 combined SE, otherwise the row needs a corrected value
-budget: 4,096 samples per row after 800 exchange tries per walker, warm-up doubled at most twice if the starts disagree; about 40 CPU core-hours, stop by 2026-12-30T23:00Z
+gate: the README rules of screen.py at 18f9031467c1967909a2bbeb923a37e6ed81ea54, unchanged. Settled if D of the two starts agrees within 2 combined errors over 20 blocks; sound if the starts agree in energy and the published energy agrees within 3 combined errors; fails if settled and more than 3 errors off; unresolved after 240 blocks without that
+budget: 64 walkers, warm-up of 40 to 240 blocks of 40 exchange tries, then 1,024 or 2,048 samples per row; about 40 CPU core-hours, stop by 2026-12-30T23:00Z
 ---
 
 **Overlap check.** Split of the 48 untested rounds rows with [X-rounds-fcc-strict-recheck](X-rounds-fcc-strict-recheck.md): that session keeps 130, 178, 226 and 232 electrons, this one takes these 23 rows. #509 (184 electrons, rs 40) was found sound there. The states belong to [X-rounds-fcc-184](X-rounds-fcc-184.md) (done). No training, no new state, no change to an open entry.
 
 **Control first.** Repeat 274 electrons at rs 50 (that session: -14444.50 +- 0.63 against the published -14457.01) before any of these rows.
+
+**2026-12-30 08:35 UTC.** The other session's two-start test `screen.py` (branch claude-rounds-fcc-strict-20261230, commit 18f90314) replaces the plan above for all cells, unchanged. No energy had been measured before that. This machine (GCC 13.3, Xeon) passes the fixed 136-electron probe with the old and the strict build, and on all 25 states used here the old build matches packaged JAX x64 (log amplitudes within 2e-9 on 8 positions) and the strict build (energies). Control running: 274 electrons, rs 50.
