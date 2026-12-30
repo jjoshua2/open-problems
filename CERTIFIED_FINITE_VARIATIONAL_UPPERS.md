@@ -2832,3 +2832,11 @@ Actual signed PA4×4 fixed8+8 unshifted U6, exact full physical Rayleigh indepen
 | Instance | Physical certified upper | Storage total upper | Witness |
 |---|---:|---:|---|
 | Hubbard/square_16_PA_8_6 | −0.682023005064625 t/site | −10.912368081034 | Exact full repulsive Rayleigh, [independent audit](research/certified-Hubbard-PA16-half-U6-fixed-ground-trial/independent/AUDIT.md) |
+
+## Hubbard PA16 half U8 fixed ground trial — energy gate nonwin (December 30 UTC)
+
+Actual signed PA4×4 fixed8+8 U8. Full exact signed Rayleigh independently checked all165,636,900 coordinates and88,473,600 direct visits. U−8.638711054401, V≤7.69579880e−16, residual≤2.7742e−8. Misses locked U≤−8.64 by .001288945599t, no energy gate win, valid exact upper retained. No lower/eigenvalue identity, phase or official record. [Proof](research/certified-Hubbard-PA16-half-U8-fixed-ground-trial/RESULT.md).
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Hubbard/square_16_PA_8_8 | −0.5399194409000625 t/site | −8.638711054401 | Exact full repulsive Rayleigh, [independent audit](research/certified-Hubbard-PA16-half-U8-fixed-ground-trial/independent/AUDIT.md) |

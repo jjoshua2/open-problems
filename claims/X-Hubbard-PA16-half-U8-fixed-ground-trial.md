@@ -2,7 +2,7 @@
 item: X-Hubbard-PA16-half-U8-fixed-ground-trial
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T12:00Z
 branch: research-index
 index_commit: ce64836ac415a11e7014dbb739d309fc5eb01b9e
@@ -16,3 +16,5 @@ budget: 2CPU/30min/3GiB, preflight memory with concurrent AP16 and signs/census.
 ---
 
 Actual fresh audit35d86794ed3873067be5d42535f7695f52c0c450240492f406841b1e465b215f clean; distinct held-out coupling, no matching open U8 claim. U6 cone author pass is not yet independent as of reservation.
+
+**Done:** exact independent U−8.638711054401, V≤7.69579880e−16, residual≤2.7742e−8; locked upper gate missed .001288945599t. Exact evidence PASS, material energy NONWIN; no lower.
