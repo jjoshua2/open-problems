@@ -71,3 +71,7 @@ fcc_178_P_89_89_40 warm-up 20: D 40.4 5.4 +- 2.2 acc 0.61 0.20 swap 0.18 t 559
 fcc_178_P_89_89_40 warm-up 30: D 28.8 27.5 +- 1.9 acc 0.63 0.24 swap 0.18 t 788
 fcc_178_P_89_89_40 warm-up 40: D 27.7 28.8 +- 1.8 acc 0.62 0.18 swap 0.18 t 1031
 fcc_178_P_89_89_40 warm-up ends after 40 blocks, D differs by -1.1 +- 2.4; settled 28.3 +- 1.2, end of the published run 32.5 +- 1.4
+RESULT {'cell': 'fcc_178_P_89_89_40', 'energy': -17632.37, 'error': 1.31, 'high': -17631.39, 'high_se': 1.79, 'low': -17633.34, 'low_se': 1.91, 'D_high': 28.24, 'D_low': 28.58, 'D_se': 2.02, 'warm': 40, 'samples': 1024, 'seconds': 1674.66, 'seed': 219653755884772, 'D_published': 32.53, 'D_published_se': 1.36, 'published': -17630.37, 'published_se': 0.44, 'shift': -2.0, 'shift_se': 1.38}
+fcc_232_P_145_87_40 relaxed in 6+3 rounds, left 0; D when set 211 -526, after relaxing 192 -521 t 254
+fcc_232_P_145_87_40 warm-up 10: D 39.1 -141.5 +- 4.1 acc 0.62 0.18 swap 0.19 t 639
+fcc_232_P_145_87_40 warm-up 20: D 7.0 -61.6 +- 3.5 acc 0.62 0.17 swap 0.18 t 974
