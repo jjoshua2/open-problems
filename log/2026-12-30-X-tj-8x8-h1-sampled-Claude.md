@@ -53,7 +53,7 @@ With 8 holes the Hilbert curve and the tiles won. With one hole the plain snake 
 
 **What to reuse.**
 
-- `ghost.py`: for any state with nonzero total spin. An extra far spin that couples to nothing makes the whole chain a singlet. Then one-site sweeps and the export drop nothing at a bond. Without it, moving the center to the end cost 0.0005 in total energy, about a third of this row's margin.
+- `ghost.py`: for any state with nonzero total spin. An extra far spin that couples to nothing makes the whole chain a singlet. Then one-site sweeps and the export drop nothing at a bond. Without it, moving the center to the end cost 0.0005 in total energy, about half of this row's margin.
 - A kernel that uses `lax.map(batch_size=...)` is exported by the verifier with a fixed batch of 512. Its memory is set by its own batch size (here 8, 6 GB; at 32 it needed more than 14 GB). One call always costs 512 local energies.
 
 **Decision.** Entry for the Dec 31 batch. The code is on the research branch; the public copy waits for the yes.
