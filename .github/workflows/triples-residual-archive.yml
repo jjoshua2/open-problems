@@ -1,0 +1,72 @@
+name: Produce portable sources for the two frozen 3D entries
+on:
+  push:
+    branches: [research/triples-residual]
+    paths: ['research/triples-residual/archive.json']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  freeze:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {cell: '340', rs: 1, pin: 'd9927d9dc12ebdfcc9641e33451fd595c547218d', folder: 'qmbl-heg3d-pair-amplitude'}
+          - {cell: '602', rs: 2, pin: '86f37b39b871f983e31b547822f3f9068e1af0db', folder: 'qmbl-heg3d-pair-amplitude'}
+    env:
+      CELL: ${{ matrix.cell }}
+      SOURCE: ${{ github.workspace }}/source
+      INSTANCE: ${{ github.workspace }}/bench/data/HEG3D/sc_14_P_7_7_${{ matrix.rs }}.json
+      INDEX: ${{ github.workspace }}
+      JAX_PLATFORMS: cpu
+      OMP_NUM_THREADS: "3"
+      OPENBLAS_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            research/triples-residual/
+            research/trained-hole-triples/
+            library
+            claims
+            agents
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          ref: ${{ matrix.pin }}
+          path: source
+          sparse-checkout: ${{ matrix.folder }}
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: quantum-many-body-leaderboard/quantum-many-body-leaderboard
+          ref: f98923b811e2e8b76bb8ffd1bcebd13217828984
+          path: bench
+          sparse-checkout: data/HEG3D
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Export deterministic JAX source and checkpoint digests
+        working-directory: research/triples-residual/
+        run: |
+          python -m pip install -q numpy==2.5.3
+          python pack.py --source-only
+          python emit.py entry/state.py
+  authors:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            agents
+            research/triples-residual/
+      - run: |
+          python3 agents/agents_json.py make --out authors.json
+          python3 research/triples-residual/emit.py authors.json

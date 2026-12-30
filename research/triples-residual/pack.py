@@ -1,5 +1,5 @@
 """Make a standalone JAX entry using the immutable parent checkpoint."""
-import os,json,hashlib,importlib.util,shutil
+import os,sys,json,hashlib,importlib.util,shutil
 from pathlib import Path
 import numpy as np
 from features import Basis
@@ -33,6 +33,7 @@ file.write_text(original.replace("def build(","def _parent_build(")+
     "\n# Constants from the selected frozen arm, parent "+m["pin"]+"\n"+
     "".join("_"+k+" = "+repr(v)+"\n" for k,v in const.items())+Path("correction.py").read_text())
 print("ENTRY",pr,digest(file),digest(out/"params.npz"),digest(fit))
+if sys.argv[1:]==['--source-only']:sys.exit(0)
 import jax
 jax.config.update("jax_enable_x64",True)
 import jax.numpy as j
