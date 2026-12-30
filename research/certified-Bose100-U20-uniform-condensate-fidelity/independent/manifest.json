@@ -1,0 +1,17 @@
+{
+  "path": "research/certified-Bose100-U20-uniform-condensate-fidelity/independent/",
+  "author": "25af4b071f387141c5ac7a94134d4d6b43a67641",
+  "claim": "e3dcdd3c2b0f2cc3c5af38f0bf7da1232df1257b",
+  "files": {
+    "README.md": "edc87ec6e5503992bc40c77a16b7db3bbd1eebbc",
+    "alternate.js": "d2f8283a6f4549e718694d1296532966b8dcf60d",
+    "receipt.json": "c80ae7ef926315f49eec1d51c79cf18f6ffd7529"
+  },
+  "authorFiles": {
+    "verify.js": "7f8e3b770fa9067e652bf696ec1063df181381ef",
+    "README.md": "65c7cbf8f23d2fbbe31ab1f7289afde4e8d0482e",
+    "rows.json": "51ed2399d1afabb3b7264acf74c1977c4d6dfdda",
+    "source-receipt.json": "5dec9e39a1e60b23d8c84b1e33f51d793f49ab0a"
+  },
+  "decision": "FULL PASS primary exact fidelity upper; matched NONWIN; no condensate fraction or phase"
+}

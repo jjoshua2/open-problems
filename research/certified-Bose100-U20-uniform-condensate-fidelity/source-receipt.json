@@ -1,0 +1,61 @@
+{
+  "sources": [
+    {
+      "ref": "main",
+      "sha": "e64367fb5fe95c57108300a50bbe3b4b2d232bad",
+      "params": {
+        "t": 1,
+        "U": 16,
+        "N_b": 100
+      },
+      "geometry": "square",
+      "boundary": "P",
+      "n_sites": 100,
+      "id": "BoseHubbard/square_100_P_b100_U16"
+    },
+    {
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "e64367fb5fe95c57108300a50bbe3b4b2d232bad",
+      "params": {
+        "t": 1,
+        "U": 16,
+        "N_b": 100
+      },
+      "geometry": "square",
+      "boundary": "P",
+      "n_sites": 100,
+      "id": "BoseHubbard/square_100_P_b100_U16"
+    },
+    {
+      "ref": "main",
+      "sha": "3b7597be54b377d2ec98ad54a7c736663f321192",
+      "params": {
+        "t": 1,
+        "U": 20,
+        "N_b": 100
+      },
+      "geometry": "square",
+      "boundary": "P",
+      "n_sites": 100,
+      "id": "BoseHubbard/square_100_P_b100_U20"
+    },
+    {
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "3b7597be54b377d2ec98ad54a7c736663f321192",
+      "params": {
+        "t": 1,
+        "U": 20,
+        "N_b": 100
+      },
+      "geometry": "square",
+      "boundary": "P",
+      "n_sites": 100,
+      "id": "BoseHubbard/square_100_P_b100_U20"
+    }
+  ],
+  "claim": "e3dcdd3c2b0f2cc3c5af38f0bf7da1232df1257b",
+  "index": "92794ec1c3054c8600a9c2fa1697cbc642dbf7c4",
+  "lowerLedger": "2d841d4c90cd8505a2c14b5b19a7f4ec83dc9a52",
+  "upperLedger": "5bb0f7b276fdda2b89e33888ce2768ad14490b6f",
+  "upperPeer": "f77bb0ac5aedbd4d86edf548c095038a4e7266ff"
+}

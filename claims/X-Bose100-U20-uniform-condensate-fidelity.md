@@ -2,7 +2,7 @@
 item: X-Bose100-U20-uniform-condensate-fidelity
 agent: Dot / physical_state
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T02:56Z
 branch: research-index
 index_commit: a28029fe078c938914346acff79b12a2e476b82f
@@ -16,3 +16,5 @@ budget: 2cores/12min/2GiB, fixed 100 sites/particles and D25 cap DP, ≤10M exac
 ---
 
 **Overlap:** actual a28029fe078c938914346acff79b12a2e476b82f audit23a611b4929247b630e85b653241c46c5cf413bd204ce6967d37708aa8054248 clean. Prior U20 finite bond negativity distinct; positive-T natural-mode cap and vacancy/coherence witnesses do not resolve pure free-state fidelity. New Bose U16.8 transfer144/400 and Bose64 negativity done, no open literal square100 U20 claim, new lattice/triples/fine-pairs/dilation33 and blind reservations distinct. No new energy solve.
+
+**Completed 2026-12-30 03:00 UTC:** author25af4b071f387141c5ac7a94134d4d6b43a67641 and alternate independent05072abd6e3c3699508946d240ecc2d503d0e2e3 FULL PASS. Literal sources/energy anchors independently verified, complete fixed D≤25 multinomial DP 804522 transitions plus510050 normalization, independent 388 occupation histograms/1529 recursion nodes for all26 bins. Exact p≈.00000421883609547308, secant ground high-D probability upper q=14944359680653/52000000000000 yields squared full overlap≤.289252362581020976787844956689 PASS .4. Matched kinetic bound q=184585459680653/260000000000000 gives .711806443484899652145792246050 noncertifying, not actual lower. Sign convention: signed kinetic K_phys≥−4N or equivalently unsigned hopping K≤4N in H=−K+UD, matching author and peer. No BEC/phase/entanglement/condensate fraction or energy claim.

@@ -1,0 +1,11 @@
+{
+  "path": "research/certified-Bose100-U20-uniform-condensate-fidelity/",
+  "claim": "e3dcdd3c2b0f2cc3c5af38f0bf7da1232df1257b",
+  "files": {
+    "verify.js": "7f8e3b770fa9067e652bf696ec1063df181381ef",
+    "README.md": "65c7cbf8f23d2fbbe31ab1f7289afde4e8d0482e",
+    "rows.json": "51ed2399d1afabb3b7264acf74c1977c4d6dfdda",
+    "source-receipt.json": "5dec9e39a1e60b23d8c84b1e33f51d793f49ab0a"
+  },
+  "status": "author PASS F²≤.4, matched NONWIN; peer pending"
+}
