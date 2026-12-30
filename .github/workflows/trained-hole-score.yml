@@ -1,0 +1,59 @@
+name: Held out particle and hole tests
+on:
+  push:
+    branches: [research/trained-hole-triples]
+    paths: ['research/trained-hole-triples/score.json']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  score:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        cell: [298, 299, 340, 602, 421]
+    env:
+      CELL: ${{ matrix.cell }}
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: research/trained-hole-triples
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -q numpy==2.2.6
+      - name: Wait for the pinned parent if necessary
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in {1..60}; do
+            if gh api repos/jjoshua2/open-problems/actions/runs/52658880514/artifacts --jq '.artifacts[].name' | grep -Fx "trained-parent-$CELL"; then exit 0; fi
+            sleep 15
+          done
+          exit 1
+      - uses: actions/download-artifact@v4
+        with:
+          name: trained-parent-${{ matrix.cell }}
+          path: research/trained-hole-triples
+          run-id: 52658880514
+          github-token: ${{ github.token }}
+      - name: Test signed low shell correction on different chains
+        working-directory: research/trained-hole-triples
+        run: |
+          set -o pipefail
+          sha256sum sample.npz
+          python -u project.py 2>&1 | tee project.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: trained-score-${{ matrix.cell }}
+          path: |
+            research/trained-hole-triples/result.json
+            research/trained-hole-triples/direction.npz
+            research/trained-hole-triples/project.log
+          retention-days: 30
