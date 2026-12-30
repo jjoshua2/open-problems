@@ -1556,3 +1556,7 @@ Full AP8 exact E0 [−11.388397462296,−11.388397321937]t; class **[.6967908406
 ## PC-91501 AP8 FP32-scale certified class-gap solved (December 30 UTC)
 
 Full signed AP8 fixed4, E0 [−11.388397354191,−11.388397323461]t, unchanged exact class scalar yields **[.696790842193,.696790872924]t**, width **3.0731e-8t**. Independent exact literal full 217,567,350 states incl complete rank20 exterior, all126 per-rank aggregates, fixed dyadic residual and sector pole. The user's 1e-7t target passed, original PC-91501 .01t target significantly exceeded; external submission/acceptance pending. Ground uniquely rounded binary32; class-gap width target only. [Independent exact proof](research/certified-Holstein-AP8-FP32-residual/RESULT.md). No phase or global physical excitation claim.
+
+## P6 FP32-scale full oscillator class-gap transfer (December 30 UTC)
+
+Actual periodic fixed3 spinless six-site Holstein, independently verified fixed M20 exact variance full M21, all 5,920,200 physical configs, inherited D6 second pole −8.40. E0 [−8.584423625567,−8.584423625423]t, independent exact scalar Esep [−8.024142418337,−8.024142418336] gives **[.560281207086,.560281207231]t**, width **1.45e−10t**, far beyond FP32-scale. [Independent proof](research/certified-Holstein-P6-FP32-centered-M20/RESULT.md). No phase or cross-sector excitation claim, no external acceptance.

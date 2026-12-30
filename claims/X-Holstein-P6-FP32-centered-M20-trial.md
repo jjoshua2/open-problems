@@ -2,7 +2,7 @@
 item: X-Holstein-P6-FP32-centered-M20-trial
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T10:55Z
 branch: research-index
 index_commit: 7777f6ba862ec5433ec7ada72c2e1eee7d59888f
@@ -16,3 +16,5 @@ budget: 2CPU/30min/3GiB peak; preflight signed H convention, 21! GMP and occupan
 ---
 
 Previous AP4 and AP8 precision goals achieved; P6 pole independently archived 7777f6ba. Actual after-three audit a50d841f084174a4b0a0307dcf91aaa50ed54eb6898b2756d11110ba6213585a clean. Current fixed M20 single candidate only.
+
+**Done:** independently verified exactly full M21 5,920,200 physical states; ground width1.44e-10 and class1.45e-10. FP32 gate PASS.

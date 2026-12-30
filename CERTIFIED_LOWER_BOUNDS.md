@@ -8990,3 +8990,11 @@ Same actual full signed fixed4 AP8. Sole previously archived q18 and one fixed r
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Holstein/chain_8_A_f4_w1_g1.5 | -11.388397354191 t total | -11.388397354191 | HOLSTEIN-AP8-INV-TEMPLE-M18-RESIDUAL-FP32 | ready; independent exact full moments and fixed pole |
+
+## P6 fixed centered M20 exact full oscillator FP32 transfer (December 30 UTC)
+
+Actual periodic fixed3 signed Holstein g1.5. Fixed160-step centered M20 integer q, exact full M21 physical moments incl all1,315,600 exterior and 5,920,200 physical states independent, all66 aggregates match. Inherited independent beta−8.40; **E0 [−8.584423625567,−8.584423625423]t**, width1.44e−10; class gap [.560281207086,.560281207231]t width1.45e−10. FP32-scale gate PASS, unique ground binary32 rounding. [Proof](research/certified-Holstein-P6-FP32-centered-M20/RESULT.md). No external acceptance.
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Holstein/chain_6_P_f3_w1_g1.5 | -8.584423625567 t total | -8.584423625567 | HOLSTEIN-P6-FP32-M20-TEMPLE | ready; independently verified full invariant sector pole and complete exterior variance |

@@ -1,0 +1,1 @@
+trial: trial.cpp:47: Basis::Basis(int): Assertion `expanded==expected' failed.

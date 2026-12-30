@@ -1,0 +1,16 @@
+# P6 spinless Holstein exact FP32-scale ground enclosure
+Prospective claim 766d671eda66672b7706b09578e5d4d9157ce95f, actual clean startup audit 3ee3ad42030faa5197b30640ab797e0b85ab28a714cb3cecf5012294e26683d9. Physics P6 periodic fixed3 spinless, t=ω=1, g=1.5. Fixed independently certified D6 invariant sector second pole β=−8.40t from 7777f6ba. No rank/threshold/parameter scans.
+
+## Prelocked numerical proposal
+Sole M20; uniform electronic vacuum (all electronic configuration amplitudes equal, zero phonon occupation only), 160 fixed Lanczos steps, two-pass recurrence, same orthonormal orbit construction and no adaptive early stopping or reorthogonalization. Lowest Ritz eigenvector of fixed tridiagonal, exact q only from one 10^12 normalized-factorial-coordinate rounding (nearest, ties away from zero). Complete 386,872 D6 orbit rows /4,604,600 physical expanded configurations, 4,966,038 sparse links. One preflight census assertion aborted prior to matrix build or numerical trial because the transferred formula mistakenly retained eight oscillator dimensions; corrected to six dimensions before executing sole prelocked trial. Abort log retained. No score was inspected or candidate selected in the abort.
+
+## Exact score
+All 20 fixed-3 electronic masks, six oscillator occupancies (5 bits per occupancy, max 21 fits), all 12 simultaneous D6 permutations. Electronic hopping signed CAR including periodic seam (odd particle count makes CAR sign + on all permissible hops). Centered factorial coordinates under half-displacement:
+Aq=(8r−27)q−8Σ electronic hopping q'−6Σ_i(2n_i−1)(ν_i q_down+q_up), A=8H.
+D6 orbit weights from exact stabilizers. Evaluate Aq on complete M21 orbit list, q=0 for r>20. Rank21 exterior is 110,208 rows /1,315,600 expanded physical configurations; total M21 5,920,200 expanded. Full factorial weight w=orbit_size*21!/prod ν_i!, all GMP exact (21! exceeds uint64); q max 1e12, |Aq| checked <2^52, and elementary row absolute sum ≤14r+111≤405 guarantees no signed intermediate overflow. N=Σwq², M=Σwq(Aq), S=Σw(Aq)² preserved by rank; rank21 norm and mean zero but squared residual strictly positive. Exact μ=M/(8N), variance (NS−M²)/(64N²); use fixed second pole β in trial invariant sector, Temple μ−V/(β−μ) and Rayleigh μ. Score Python Fraction exact and directed rounding 1e−12. No projected-square approximation or omitted exterior.
+
+## Result
+q SHA 21fdfa32e5ea6dd04f40184c9e6b84cece1e49ba3a51cfc4e5565c32275e8326. μ=−8.584423625423259855527075042851853928996t, V=2.642315705360408223791037546902191288341e−11 t². E0 interval [−8.584423625567,−8.584423625423]t, width 1.44e−10t (<1e−7 by factor 694.4). Ground FP32-scale width gate PASS. This is a finite-system ground-energy proof, no phase inference or public record claim. Independent review required. Original wall 2.19023s, peak RSS 168916KiB, CPU 0/1.
+
+## Reproduce
+Linux g++ with GMP/OpenMP, Python numpy/scipy. Build g++ -O3 -fopenmp -std=c++17 -o trial trial.cpp -lgmpxx -lgmp. Run python launch.py then python score.py. Independently check frozen q directly via ./trial exact and python score.py. SHA256SUMS hashes full q, source, tridiagonal and coeff, exact receipts, logs including preflight abort and resources. No external submission.

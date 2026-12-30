@@ -2760,3 +2760,11 @@ Exact integer residual combination q'=65536q18−504(4H+46)q18, complete full Ra
 | Instance | Physical certified upper | Storage total upper | Witness |
 |---|---:|---:|---|
 | Holstein/chain_8_A_f4_w1_g1.5 | −11.388397323461 t total | −11.388397323461 | Exact deterministic residual polynomial, [independent audit](research/certified-Holstein-AP8-FP32-residual/independent/AUDIT.md) |
+
+## P6 centered M20 exact full oscillator physical upper (December 30 UTC)
+
+Frozen exact signed integer q20 SHA21fdfa32e5ea6dd04f40184c9e6b84cece1e49ba3a51cfc4e5565c32275e8326, independent full physical Rayleigh yields upper −8.584423625423t, gain ≥.000136439162t. [Proof](research/certified-Holstein-P6-FP32-centered-M20/RESULT.md). No external score.
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Holstein/chain_6_P_f3_w1_g1.5 | −8.584423625423 t total | −8.584423625423 | Exact M20 physical Rayleigh, [independent proof](research/certified-Holstein-P6-FP32-centered-M20/independent/AUDIT.md) |
