@@ -5,7 +5,7 @@ source flex24/env.sh
 export PYTHONPATH=dilation33:range12:$PYTHONPATH
 export JAX_PLATFORMS=cpu PYTHONDONTWRITEBYTECODE=1
 mkdir -p work/range12 work/dilation33 dilation33/data
-cmd=${1:?use build, sample, fit, holdout, report, dilate or structure}
+cmd=${1:?use build, sample, fit, holdout, report, dilate, tails or structure}
 shift
 case "$cmd" in
     build)
@@ -22,7 +22,7 @@ for n in (64,128):
         done
         sha256sum work/{p64,p128,day/{density,polar64,polar128,gascap64,gascap128},flex24/{angular,wide},range12/two}.so > work/dilation33/build.sha256
         ;;
-    sample|fit|holdout|dilate|structure)
+    sample|fit|holdout|dilate|tails|structure)
         sha256sum --quiet -c work/dilation33/build.sha256
         run_heg "dilation33/$cmd.py" "$@" ;;
     report) run_heg dilation33/ledger33.py "$@" ;;
