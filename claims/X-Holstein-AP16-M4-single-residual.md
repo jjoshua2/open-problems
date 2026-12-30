@@ -2,7 +2,7 @@
 item: X-Holstein-AP16-M4-single-residual
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T11:20Z
 branch: research-index
 index_commit: 3586b8e5d15b87e29d8ca77cd9194ae13f55165d
@@ -16,3 +16,5 @@ budget: 2CPU/30min/3.5GiB RSS, exact safe indexing and full exterior streamed to
 ---
 
 Actual audit 93bc3e5990061582408ff3eff370aa6c898d6c82a425d5cfc55b8445a15ec6b0 clean; Q4 proof archived 3586b8e5, no duplicate.
+
+**Done:** independent full moments and exact grid pass. U−22.407105745654t, gain .086816738320; variance .619261931747133 down48.0083%. Both gates PASS. No lower/pole.

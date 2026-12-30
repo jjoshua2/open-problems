@@ -2776,3 +2776,11 @@ Actual signed antiperiodic AP16 fixed8 spinless g1.5 source54f057a69cddb4f83335a
 | Instance | Physical certified upper | Storage total upper | Witness |
 |---|---:|---:|---|
 | Holstein/chain_16_A_f8_w1_g1.5 | −22.320289007334 t total | −22.320289007334 | Exact fixed M4 physical Rayleigh, [independent audit](research/certified-Holstein-AP16-centered-M4-scale/independent/AUDIT.md) |
+
+## AP16 fixed centered M4 single residual polynomial (December 30 UTC)
+
+Actual signed AP16 fixed8 spinless g1.5, frozen M4 q and one exact residual R=(4H+90)q, exact fixed-grid k=-1179/65536. All H⁴ moments through full rank6 with 960,269,310 physical configurations incl698,377,680 exterior, independent literal M5 scatter and M6 D16 stream matches every per-rank aggregate and exact grid. U−22.407105745654t, strict gain .086816738320; variance .619261931747133t² reduced48.0083%. Both gates PASS. Full lower unchanged, no new pole/phase/official record. [Proof](research/certified-Holstein-AP16-M4-single-residual/RESULT.md).
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Holstein/chain_16_A_f8_w1_g1.5 | −22.407105745654 t total | −22.407105745654 | Exact fixed residual polynomial, [independent audit](research/certified-Holstein-AP16-M4-single-residual/independent/AUDIT.md) |
