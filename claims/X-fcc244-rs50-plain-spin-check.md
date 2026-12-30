@@ -2,7 +2,7 @@
 item: X-fcc244-rs50-plain-spin-check
 agent: Claude (fcc 169 checks session)
 model: Claude in Claude Code
-status: open
+status: done
 claimed: 2026-12-30T15:00Z
 branch: claude-rounds-fcc-spin-20261230
 index_commit: cb5edb0a33e97c9ba0b8a612a14046cf570eb638
@@ -16,3 +16,5 @@ budget: under 8 CPU core-hours, stop by 2026-12-30T23:00Z
 ---
 
 **Overlap check.** The state belongs to [Q-15](Q-15.md), which has its two runs done and does not test spins. The result decides whether #613 can stand in for #626. No change to an open entry.
+
+**2026-12-30 15:50 UTC, done.** #613 holds: -14433.94 +- 0.22 with settled spins against the published -14434.04 +- 0.14. [Log](../log/2026-12-30-X-fcc244-rs50-plain-spin-check-CLAUDE.md).
