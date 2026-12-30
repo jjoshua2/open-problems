@@ -1,0 +1,32 @@
+{
+  "path": "research/certified-tJ-P22-factorized-charge-spin-seam-response/independent/",
+  "author": "99a47ed21e321630ca0b7d82af5b8fcecef16eaf",
+  "source": "fcbabf4db9ee0eba0a847a0e34b9f28533c6ef4b",
+  "claim": "afe55193a12b21b6afaefb5ef1dcfa4ddce532c4",
+  "files": {
+    "README.md": "22941d064d1da4edce57ab17149fca135efff1da",
+    "alternate.js": "a29938aed7d4cb0e0101df3b184b604e8a386835",
+    "supplemental.js": "735b1222e4e4a420e17e0a7ae6424475e68dbc34",
+    "receipt.json": "cadefff712b363e9afcca47bfca541b6d9ed29df"
+  },
+  "authorFiles": {
+    "prescore.js": "a5605583720f9ea278350d818da116a94df57543",
+    "census-raw.json.part-00": "d3cd5cf10511f17c48fa5a65d0d4d022ee6c17fc",
+    "census-raw.json.part-01": "dba330130632d6525b8e407e2e19875c4079d6f5",
+    "census-merged.json.part-00": "2a5dadf44cba0a9faa90335264b6e2fa30894917",
+    "census-merged.json.part-01": "db29380ad91dc61a6ac41e9d516373d6f0af540d",
+    "census-merged.json.part-02": "db0cf00ecca4a02ba7e8007694b85c1233ffe567",
+    "census-merged.json.part-03": "f083f050bffbe6f9252f509ddbaf5ab125d15b33",
+    "prescore-receipt.json": "5bcf81ce9e0cbce260cac81853ae443204b06083",
+    "source.json": "fcbabf4db9ee0eba0a847a0e34b9f28533c6ef4b",
+    "trial.json": "e69d9c72d241b14c10e0ba616b72c03b1287c073",
+    "verify.js": "a932c3490b636984e7f23febb3a09ba4984f71fb",
+    "seam-truth.js": "db84c4ad1061a81b658a52b5357cdd6dee71fd87",
+    "result.json": "eb6206a413c2aeadd2746931da75256487f5cd98",
+    "README.md": "dbca70adf62d88ed1748da301c046064fabb28ce",
+    "rows.json.part-00": "318025cda34653fd3dad03aaa05d27c08bd249ec",
+    "rows.json.part-01": "c1a6f2327c6bb610d1fad3a6f2d7d3c3484d8ed3",
+    "rows.json.part-02": "a6b105cbff8f279ded96649e46682dd3fb82f04f"
+  },
+  "decision": "FULL PASS exact prescore, full signed matrix bank and fixed rational rays; solved calibration, primary/matched PASS and nominal deficit remains"
+}

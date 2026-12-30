@@ -2662,3 +2662,14 @@ Actual `Atom/Al_q0_s1_none`, Z=N13 fixed7+6, no ECP, literal official source SHA
 | Atom/Al_q0_s1_none | −241.597395044183/13 Ha/e | −241597395044183/1000000000000 = −241.597395044183 Ha | Fixed tight joint s+p exact full trial, [independent proof](research/certified-Al-neutral-joint-tight-sp-response/independent/README.md) |
 
 Strict unrounded parent improvement ≥1.075947846942 Ha (~58.94% nominal LAVA deficit closed), matched diffuse U−241.200939857203 Ha and advantage ≥.396455186980 Ha; primary and matched gates PASS. +2 quoted SE stretch still misses .749434955817 Ha NONWIN. Pure trial S=1/2, not ground-spin, ground-energy confidence, phase or leaderboard record.
+
+
+## Actual periodic 2×11 t–J ladder: matched factorized charge/spin seam response (December 30 UTC)
+
+Literal `tJ/ladder-2x11_22_P_h2_J0.5`, fixed10+10 projected electrons, 33 bonds t=1 J=1/2 including density subtraction and odd periodic signed seam. Official source SHA fcbabf4db9ee0eba0a847a0e34b9f28533c6ef4b; old independently certified lengths5/6 exact graded tile product A with U−12.215204563316t frozen, no refit. Fixed B=4H_local A, C=4T_seam A and D=4J_seam A, all four actual cuts; compare rank3 [A,C,D] vs matched rank3 [A,B,C+D], plus ordinary full residual rank2 [A,B+C+D], same full exact Gram/Hamiltonian component bank. Charge C is exactly orthogonal to A,B,D because tile charge changes. Exact word canonicalization before scoring reduces 9296 directed cells+1736 groups to 1244 unique cells+718 groups, with 2208 zero cells, 34 first vectors per tile and max16632 states/sector; 3,235,454 actual scalar terms. Independent alternate ternary CAR maps, global wedge parity, all raw/merged cells, full32 G/H entries, old N/H and frozen coefficients, positive minors and directed quotient all PASS.
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| tJ/ladder-2x11_22_P_h2_J0.5 | −12.482233053196t total | −12482233053196/1000000000000 | Exact structured rank3 frozen charge/spin seam response; [independent proof](research/certified-tJ-P22-factorized-charge-spin-seam-response/independent/README.md) |
+
+Strict improvement ≥.267028489879t (~34.03% of nominal ED deficit), matched local/seam U−12.433680143064t, strict structured advantage≥.048552910131t, ordinary U−12.433677066562t. Both fixed material gates PASS. The solved printed ED−12.99978 remains stronger by .517546946804t; calibration only, no leaderboard eligibility, global ground lower/equality, exact span optimum or state/phase claim. Separate charge-changing hopping and exchange channels prove a useful finite-trial improvement in this fixed factorized setting; transfer to new cells still requires a fresh matched test.
