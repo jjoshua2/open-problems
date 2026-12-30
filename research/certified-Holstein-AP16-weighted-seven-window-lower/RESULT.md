@@ -1,0 +1,3 @@
+# Fixed seven-window AP16 lower preflight — independent capacity NONWIN
+
+No target proof attempted. Exact P n1=41944, n2=1331013, n3≥1500001 by saturating exact DP; cap1.5m exceeded. Independent meet-in-middle exact independent count agrees every visited mask and guards. All high-tail guards pass, Q census not run. This is capacity, not evidence λ−.334 false. L−23.456, U−22.541861316752 unchanged. Fixed convolution weights and thresholds preserved, no retune. Author .402s peak29232KiB, independent .092s peak11648KiB. [Author](author/README.md), [independent](independent/AUDIT.md), frozen manifests 10a7dd57ca637bf1dfc868e6972ae3fcd2bfff56cca6c29b226f7aa72d330851 and 15e85fc1628dfc41370a109e2912ddb95348f893b36558600994d8a19104a8a9.

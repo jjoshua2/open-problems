@@ -2,7 +2,7 @@
 item: X-Holstein-AP16-weighted-seven-window-lower
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T13:00Z
 branch: research-index
 index_commit: e07a481b59d3d988f9fcf797cc80b53fc7ac8393
@@ -16,3 +16,5 @@ budget: 2CPU/30min/3.5GiB per author including preflight, independent capped rep
 ---
 
 Actual audit from 40465249 to e07a481b59d3d988f9fcf797cc80b53fc7ac8393 SHA7308729c61957dc2731dc384b25f018db9a38027fd7fb1129ac1cfb05b167e59. No matching seven-window claim/log. Existing AP16 weighted six PASS independent. New prospective test, independent check mandatory.
+
+Independent capacity NONWIN; n3 P≥1500001 exceeds 1.5m cap. No λ attempt, old lower unchanged. See research/certified-Holstein-AP16-weighted-seven-window-lower/RESULT.md.

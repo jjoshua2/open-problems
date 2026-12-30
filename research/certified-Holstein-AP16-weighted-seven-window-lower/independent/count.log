@@ -1,0 +1,4 @@
+n 1 P exact 41944 tail guards 49 electron masks counted 7
+n 2 P exact 1331013 tail guards 147 electron masks counted 21
+n 3 P proven lower bound 1500001 tail guards 245 electron masks counted 21
+capacity NONWIN; no Q count, no lambda test; wall 0.09205761900375364 maxrss KiB 11648
