@@ -1,0 +1,86 @@
+{
+ "n": 10,
+ "atol": 1e-07,
+ "rtol": 1e-07,
+ "phase_offset": 0.0,
+ "checks": {
+  "log_abs": {
+   "max_abs": 1.0913936421275139e-11,
+   "index": 9,
+   "mean_real": 1.193711796076967e-13,
+   "rms": 4.717695568170087e-12,
+   "failed_count": 0,
+   "pass": true
+  },
+  "phase": {
+   "max_abs": 0.0,
+   "index": 0,
+   "mean_real": 0.0,
+   "rms": 0.0,
+   "failed_count": 0,
+   "pass": true
+  },
+  "eloc": {
+   "max_abs": 3.4803272068728575e-06,
+   "index": 9,
+   "mean_real": -2.84611340939378e-07,
+   "rms": 1.111496017665083e-06,
+   "failed_count": 1,
+   "pass": false,
+   "failed_indices": [
+    9
+   ],
+   "worst_failure": {
+    "index": 9,
+    "abs_error": 3.4803272068728575e-06,
+    "limit": 6.264594229138763e-07
+   }
+  },
+  "kinetic": {
+   "max_abs": 3.4803272068728575e-06,
+   "index": 9,
+   "mean_real": -2.8461134130852714e-07,
+   "rms": 1.111496017587372e-06,
+   "failed_count": 1,
+   "pass": false,
+   "failed_indices": [
+    9
+   ],
+   "worst_failure": {
+    "index": 9,
+    "abs_error": 3.4803272068728575e-06,
+    "limit": 1.2726674779775635e-06
+   }
+  },
+  "t_grad": {
+   "max_abs": 5.513338763307729e-08,
+   "index": 9,
+   "mean_real": 8.922530791988236e-09,
+   "rms": 2.0497234028048583e-08,
+   "failed_count": 0,
+   "pass": true
+  }
+ },
+ "pass": false,
+ "kinetic_reference": "fd4_screen",
+ "step_bohr": 0.02835926161448826,
+ "autodiff_checked": false,
+ "qualified": false,
+ "note": "Finite differences can fail near contacts or nodes. Check the same rows without --heg-fd-screen before drawing a conclusion.",
+ "instance_id": "HEG2D/square_113_P_113_0_40",
+ "diagnostic_only": true,
+ "candidate_dtypes": {
+  "logpsi": "complex128",
+  "kinetic": "float64",
+  "t_grad": "float64",
+  "eloc": "float64"
+ },
+ "reference_dtypes": {
+  "logpsi": "complex128",
+  "kinetic": "complex128",
+  "t_grad": "float64",
+  "eloc": "complex128"
+ },
+ "verifier": "research 2.10.0 (based on QMBL v1.14.3)",
+ "configs_sha256": "205dbd79d222d3e69cdc93362bfd7a438456df857c012ea2f56614b7a98b4aef"
+}

@@ -6,7 +6,7 @@ physics gates (one sixteenth of the compression gate, the kernel for the rest), 
 import os, sys, json
 PR = sys.argv.pop(1)
 os.environ['QMBL_ISOLATE'] = '0'
-from resume import *; from resume import _save, _load
+from resume import *; from resume import _save, _load, _bsave, _bload
 sys.path.insert(0, '/home/claude/q04/k')
 import numpy as np, jax, jax.numpy as jnp
 jax.config.update('jax_enable_x64', True)
@@ -31,6 +31,7 @@ class Mid:
     def block(s): s.new = {}
 MID = Mid()
 def _save_block(*a): _save(*a); MID.block()
+def _bsave_(*a): _bsave(*a); MID.block()      # nothing of the burn-in is kept in the block's memory
 def _runner(cell, n_chains, moves):
     """The same moves as collect()'s run(): the verifier's own random numbers, the kernel's log|psi|."""
     from functools import partial
@@ -46,7 +47,10 @@ def _runner(cell, n_chains, moves):
         MID.put(h, tuple(np.asarray(z) for z in r)); x, la, a = r
         return x, la, jnp.asarray(a).mean(0)
     return run
+# The second measurement records the kernel's forward Laplacian too, as the shared verifier's pull request 14 does (finite differences of psi
+# need 2N times more work); QFD=1 takes finite differences for every sample, as the verifier's own code.
 SECOND = '--second' in sys.argv     # the verifier's second measurement: one-electron moves, kinetic energy from finite differences of psi
+FDK = SECOND and os.environ.get('QFD') == '1'
 def _fd(x, h):
     s0, l0 = K.logpsi(x); s = np.zeros(len(x))
     for j in range(x.shape[1]):
@@ -58,14 +62,14 @@ def _host(cell, ewald):
     def f(x):
         x = np.asarray(x); h = MID.key(x); r = MID.get(h)
         if r is None: r = K.lap(x)
-        MID.put(h, r); la, lap, g2 = r; t = _fd(x, CT.fd_step(cell)) if SECOND else -.5 * (lap + g2)
+        MID.put(h, r); la, lap, g2 = r; t = _fd(x, CT.fd_step(cell)) if FDK else -.5 * (lap + g2)
         if len(KEPT) < 4000: KEPT.append((x[0], t[0]))
         return (t + np.asarray(pe(x))).astype(complex), t.astype(complex), .5 * g2
     return f
 src = ins(src, "    eloc = jax.jit(local_energy_parts_fn(model, variables, cell, ewald, method))\n",
           "    eloc = _host(cell, ewald)\n")
 src = ins(src, "    run = jax.jit(run, static_argnums=4)\n", "    run = _runner(cell, n_chains, moves)\n")
-CT.__dict__.update(_save=_save_block, _load=_load, EVERY=EVERY, _runner=_runner, _host=_host)
+CT.__dict__.update(_bsave=_bsave_, _bload=_bload, _save=_save_block, _load=_load, EVERY=EVERY, _runner=_runner, _host=_host)
 exec(compile(src, 'collect+resume+kernel', 'exec'), CT.__dict__)
 if os.environ.get('QBURN'): CT.HEG['n_burn'] = int(os.environ['QBURN'])       # diagnostic only
 _col = CT.collect
@@ -154,6 +158,7 @@ def evaluate(inst, model, variables, **k):
     c = k.get('chunk', 64)
     card = ev(inst, model, variables, **k)
     card['compression_kernel'] = CG
+    card['kinetic_recorded'] = 'finite differences of psi, from the kernel' if FDK else "the kernel's forward Laplacian"
     if KEPT and KG:
         x, t = KEPT[-1]; nc = len(x); h = 1.5e-3 * inst['params']['rs']; f = jax.jit(CT.logpsi_fn(model, variables)); B = 8
         X = np.concatenate([x[None]] + [x[None] + s * h * np.eye(nc) for s in (-2, -1, 1, 2)]); X = np.concatenate([X, np.repeat(X[:1], -len(X) % B, 0)])

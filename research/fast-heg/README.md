@@ -26,6 +26,7 @@ Every run also checks itself: the verifier's repeat gate compares the kernel's l
 | `kernels/flow26.cpp` | #15: 26 electrons at rs 50 with five nested inverse flows, triads and small networks |
 | `kernels/pair26.cpp` | #42: 26 electrons at rs 30 with an explicit flow, node and edge networks, five pairing determinants and two pairs of Pfaffians |
 | `kernels/modes3d.cpp` | #52: 3D cube with 14 electrons, one pairing determinant with orbital modes |
+| `kernels/capped3d.cpp`, `cap3.py` | fcc states without a three-electron term (#127, #128): the shared verifier's compiled code (jjoshua2/verifier pull request 14, commit ae488c3). `capcheck.py` compares whole chains with `sjb3d.cpp`; one-electron moves are 3 to 7 times faster |
 | `kernels/sjb3d.cpp` | 3D sc, fcc and bcc cells: plane-wave or Gaussian-site determinants, solid-harmonic three-body terms |
 
 `kernels/hv.hpp` holds the forward-Laplacian building blocks. `par*.py` fill a kernel's parameters from the entry's own weights.
@@ -40,6 +41,10 @@ python report.py                    # combine() of the finished pairs, and a tab
 ```
 
 The paths at the top of the scripts are those of the machine they were written on. It needs AVX-512 and glibc 2.35 or newer.
+
+## Both samplers
+
+`./runk.sh PR SEED CORE --second` runs the second sampler, one-electron moves. Its warm-up is N times longer (a million moves at 226 electrons), so it is saved every four minutes in `.ck.burn`. It records the kernel's forward Laplacian, as the shared verifier does with a compiled kernel; `QFD=1` takes finite differences for every sample. `NT=3` shares the chains among three threads and leaves the numbers as they are. `ce.sh PR SAVEFILE` compares the kernel with the entry's own code by the shared verifier's `compare-evaluators`, on configurations of a running measurement. Cards of December 30 are in `runs-20261230/`.
 
 ## Crowded starts
 

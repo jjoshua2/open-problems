@@ -50,6 +50,14 @@ class Kern:
         x=np.ascontiguousarray(x,float);a=np.empty(len(x));b=np.empty(len(x));s.l.logpsi(x,len(x),a,b);return a,b
     def run(s,x,la,step,disp,logu,A):
         k,nc=logu.shape;x=np.array(x,float,order='C');la=np.array(la,float);acc=np.empty((k,nc),bool);c=lambda a:np.ascontiguousarray(a,float)
+        NT=int(os.environ.get('NT','1'))
+        if NT>1:
+            from concurrent.futures import ThreadPoolExecutor as TP
+            x=x.reshape(nc,-1);disp=np.asarray(disp).reshape(k,nc,-1);logu=np.asarray(logu);Ai=c(np.linalg.inv(A));A_=c(A);cut=np.array_split(np.arange(nc),min(nc,4*NT))
+            def one(q):
+                X=x[q].copy();l=la[q].copy();b=np.empty((k,len(q)),bool);s.l.mrun(X,l,step,c(disp[:,q]),c(logu[:,q]),k,len(q),A_,Ai,b.ctypes.data);x[q]=X;la[q]=l;acc[:,q]=b
+            with TP(NT) as e: list(e.map(one,cut))
+            return x,la,acc
         s.l.mrun(x,la,step,c(disp),c(logu),k,nc,c(A),c(np.linalg.inv(A)),acc.ctypes.data);return x,la,acc
     def lap(s,x):
         x=np.ascontiguousarray(x,float);o=[np.empty(len(x)) for _ in range(3)];s.l.lapl(x,len(x),*o,None);return o
@@ -118,6 +126,8 @@ def kernel(P_): # P_ = PR number
         from par26 import flow26;P,lib=flow26(info,inst,p)
     elif 'crowd' in p:
         from parcrowd import crowd;P,lib=crowd(info,inst,p)
+    elif inst['model']=='HEG3D' and inst['lattice']=='fcc' and set(p)=={'u_par','u_anti','eta_par','eta_anti','p','theta36'} and not os.environ.get('NOCAP3'):
+        from cap3 import Cap3;from cell import cell;k=Cap3(info,inst,p,cell(inst));k.P=None;return info,inst,p,k
     elif inst['model']=='HEG3D':
         from par3d import sj3;from cell import cell;P,lib=sj3(info,inst,p,cell(inst))
     else: P=Par();lib=sjb(P,inst,p)
