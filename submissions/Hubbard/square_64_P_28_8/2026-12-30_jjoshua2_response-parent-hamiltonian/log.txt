@@ -1,0 +1,32 @@
+Prepared by an AI system (Claude Opus 5.6 in Claude Code), not checked by a person.
+
+== op_verify.py score --chunk-size 32768 --host-chunk 65536, seed 11 (research copy of the verifier, 248067cf) ==
+[score] Hubbard/square_64_P_28_8: hop 0.75 + site exchange 0.25, 64 chains; budget 32768 samples; cap 8.0 h; seed 11
+[score] burn-in 256/256 sweeps per chain, 64.0 min
+[score] local-energy check (block 0): max |dE| 1.42e-14, pass True, 512 rows per call (too few rows for a larger batch)
+[score] 8192 samples, 195.7 min, E_total -48.443501, sigma_total 0.0115
+[score] 16384 samples, 335.4 min, E_total -48.422341, sigma_total 0.0231
+[score] WARNING: sampling would miss the time limit even at twice the best speed so far. Other work keeps this machine busy (load 2.6 per core), so the run goes on
+[score] 24576 samples, 514.7 min, E_total -48.430880, sigma_total 0.023
+[score] screen E/site -0.75673250 +- 0.00036, status warn, qualified False, 24576 samples, 8.58 h
+[["chains", "pass", "M = 64"], ["rhat", "pass", "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0098"], ["ess", "pass", "ESS bulk 22399, tail 21514, IAT 0.98"], ["sigma_agreement", "warn", "sigma max/min over (IAT, blocking, chain means) = 1.53"], ["thermalisation", "pass", "Geweke z -0.38, halves z -0.66, MSER cut 0.0% (z +0.00)"], ["tails", "warn", "Hill tail index 2.49 (sqrt-n 2.49, 0.1% nan)"], ["acceptance", "pass", "mean 0.9973, chain min 0.9948, last/first 1.01, frozen chains 0"], ["modes", "warn", "high-log|psi| chains 0.016 at +1.01, weight 0.118"]]
+
+== op_verify.py score --chunk-size 32768 --host-chunk 65536, seed 12 (research copy of the verifier, 248067cf) ==
+[score] Hubbard/square_64_P_28_8: hop 0.75 + site exchange 0.25, 64 chains; budget 24576 samples; cap 14.0 h; seed 12
+[score] burn-in 256/256 sweeps per chain, 87.2 min
+[score] local-energy check (block 0): max |dE| 1.42e-14, pass True, 512 rows per call (too few rows for a larger batch)
+[score] 8192 samples, 227.3 min, E_total -48.441462, sigma_total 0.0118
+[score] 16384 samples, 379.7 min, E_total -48.431683, sigma_total 0.00876
+[score] 24576 samples, 463.5 min, E_total -48.441003, sigma_total 0.00875
+[score] screen E/site -0.75689067 +- 0.00014, status warn, qualified True, 24576 samples, 7.73 h
+[["chains", "pass", "M = 64"], ["rhat", "warn", "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0122"], ["ess", "pass", "ESS bulk 23042, tail 22258, IAT 1.02"], ["sigma_agreement", "pass", "sigma max/min over (IAT, blocking, chain means) = 1.29"], ["thermalisation", "pass", "Geweke z +0.68, halves z +1.00, MSER cut 0.0% (z +0.00)"], ["tails", "warn", "Hill tail index 2.42 (sqrt-n 2.42, 0.1% nan)"], ["acceptance", "pass", "mean 0.9974, chain min 0.9974, last/first 1.01, frozen chains 0"], ["modes", "pass", "high-log|psi| chains 0.000 at +0.00, weight 0"]]
+
+== op_verify.py logpsi-check ==
+{
+ "n": 48,
+ "max_abs_dlog_abs": 4.838085487790522e-11,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "python",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
