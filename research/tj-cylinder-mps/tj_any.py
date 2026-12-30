@@ -30,7 +30,7 @@ import jax
 import jax.numpy as jnp
 import numpy as np
 
-KBATCH = 32                                                       # samples whose local energies are contracted at once
+KBATCH = 8                                                        # samples whose local energies are contracted at once
 DN, DM = np.array([0, 1, 1], np.int32), np.array([0, 1, -1], np.int32)                # site states: 0 empty, 1 up, 2 down
 
 

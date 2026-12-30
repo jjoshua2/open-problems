@@ -53,7 +53,7 @@ def install():
 
     def generic_local_energy(system, model, variables, x, chunk=None, *, control=False, fast=True, batch=None):
         state = ref["state"]; out, ctl, first = [], [], ref["calls"] == 0; ref["calls"] += 1; n = ref["calls"]
-        f = lambda y: np.concatenate([np.asarray(state.apply(variables, jnp.asarray(y[k:k + 64]))) for k in range(0, len(y), 64)])
+        f = lambda y: np.concatenate([np.asarray(ref["apply"](variables, jnp.asarray(y[k:k + 64]))) for k in range(0, len(y), 64)])
         for i, row in enumerate(np.asarray(x)):
             xp, m = (np.asarray(a)[0] for a in system.hamiltonian.get_conn_padded(row[None]))
             k = np.flatnonzero((m != 0) | (xp != row).any(-1)); xp, m = xp[k], m[k]; l0 = f(row[None])[0]
@@ -78,7 +78,7 @@ def install():
     evaluate = SC.evaluate
 
     def with_cpp(inst, model, variables, *, kernel, **kw):
-        ref["state"] = model; seen = []
+        ref["state"] = model; ref["apply"] = jax.jit(model.apply); seen = []
 
         class CppState(nn.Module):
             def __call__(self, x):
