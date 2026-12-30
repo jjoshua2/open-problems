@@ -11,7 +11,7 @@ function recoveryTests(){
 }
 function motion(c){
   const {evaluate,screened,...spec}=build(...c.slice(0,4));
-  return {...spec,rows:c[4].map(screened)};
+  return {...spec,rows:c[4].map(rs=>screened(rs))};
 }
 function verify(){
   let err=0;
