@@ -1,0 +1,9 @@
+One research score. 'qualified' applies to the requested budget. Save the card with --out and report actual n_samples. Use pair for a full check.
+[score] Hubbard/rectangular-6x16_96_P_42_8: hop 0.75 + site exchange 0.25, 64 chains; budget 8192 samples, then until sigma/site <= 1; cap 1.0 h; seed 777
+[score] continued after 256 burn-in sweeps and 0 blocks, 4.0 min so far
+[score] local-energy check (block 0): max |dE| 3.15e-11, pass True, 512 rows per call (too few rows for a larger batch)
+One research score. 'qualified' applies to the requested budget. Save the card with --out and report actual n_samples. Use pair for a full check.
+[score] Hubbard/rectangular-6x16_96_P_42_8: hop 0.75 + site exchange 0.25, 64 chains; budget 8192 samples, then until sigma/site <= 1; cap 1.0 h; seed 777
+[score] continued after 256 burn-in sweeps and 1 blocks, 4.8 min so far
+[score] 8192 samples, 7.1 min, E_total -72.920293, sigma_total 0.013 (target 96)
+[score] screen E/site -0.75958638 +- 0.00014, status warn, qualified True, 8192 samples, 0.12 h
