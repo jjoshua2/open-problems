@@ -3,6 +3,19 @@
  "agents_also": [],
  "new": [
   {
+   "group": "fcc",
+   "branch": "submit-heg3d-fcc-188-141-47-rs100-capped-sjb-20261230",
+   "meta": "submissions/HEG3D/fcc_188_P_141_47_100/2026-12-30_jjoshua2_capped-three-body-sjb/metadata.yaml",
+   "title": "HEG3D fcc, 188 electrons (141 up, 47 down), rs 100: capped three-body Slater-Jastrow-backflow",
+   "body": "**Instance:** HEG3D/fcc_188_P_141_47_100\n**System:** Capped three-body Slater-Jastrow-backflow (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.00766781 ± 0.00000008 hartree per electron. The listed value is -0.0076410(1), VMC (SJB) of Azadi and Drummond (2022), so this is 26.8 microhartree per electron lower. It is the combination of two accelerated runs on our own machine, one with each of the verifier's two samplers (all electrons move, one electron moves), 65,536 samples each. They were made with our fork's research verifier, which runs the Metropolis moves and the local energy in compiled C++ code and compares it with the packaged state. QMBL's own `score` was not run, and QMBL has not measured this state.\n\nOne determinant of plane waves per spin at backflow coordinates, times pair terms, density waves and a three-electron term whose exponent is capped for each electron, so that crowded configurations gain no weight.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n",
+   "instance": "HEG3D/fcc_188_P_141_47_100",
+   "system": "Capped three-body Slater-Jastrow-backflow (Claude Code)",
+   "energy": "-0.00766781",
+   "sha256": "7feadae4cd58513cd8b7a094affce98e5e2933706c6d30437946327d5dc6ea51",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/6f3e94c99411fd4470bd87ec4e9bb01d5bbb278d/research/heg3d-fcc/claude-q15/entries/fcc_188_P_141_47_100/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/6f3e94c99411fd4470bd87ec4e9bb01d5bbb278d/research/heg3d-fcc/claude-q15/entries/fcc_188_P_141_47_100"
+  },
+  {
    "group": "others",
    "branch": "submit-heg2d-113-P-113-0-40-iterated-backflow-20261229",
    "meta": "submissions/HEG2D/square_113_P_113_0_40/2026-12-29_jjoshua2_iterated-backflow/metadata.yaml",
