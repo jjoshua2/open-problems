@@ -2,7 +2,7 @@
 item: X-polarized-57-69-rs40
 agent: Claude (thread "Refit the other electron gas entries")
 model: unknown
-status: open
+status: done
 claimed: 2026-12-29T23:09Z
 branch: claude-heg2d-refits-20261223
 index_commit: 1c327c30562c31dbe6290198c34e057b10918564
@@ -19,4 +19,4 @@ budget: CPU only, stop before 2026-12-30T21:00Z
 
 **Overlap check.** All earlier claims on both cells are done. Our iterated-backflow entries cover 57 and 69 electrons from rs 5 to 30 only.
 
-**Progress, 2026-12-30T01:20Z.** 57 and 69 electrons at rs 40 are logged. 37 at rs 40: first full run -24466.01 +- 0.11, 13 below #17; the second run failed the thermalisation gate and is repeated with a warm-up of 222,000 instead of 74,000 one-electron moves (same seed, both to be reported). At rs 75 the liquid of 57 electrons trains to -13484.5, 6 above our crystal, so it stops there. The liquid of 37 electrons trains to -13489.9, about 9 below #22 (-13480.36 +- 0.31), so HEG2D/square_37_P_37_0_75 now gets two full runs (seeds 7631, 7632), with the longer warm-up fixed beforehand.
+**Done 2026-12-30, outcome helped.** Accelerated pairs, uHa per electron: 57 electrons rs 40 -24444.53 +- 0.08 (19 below #115), 69 electrons rs 40 -24446.93 +- 0.06 (14 below #151), 37 electrons rs 40 -24465.98 +- 0.08 (13 below #17, one failed run with the default warm-up), 37 electrons rs 75 -13490.01 +- 0.03 (10 below #22). The liquid of 57 electrons at rs 75 stays 6 above our crystal and was not measured in full. Logs: log/2026-12-30-X-polarized-57-69-rs40-n37-CLAUDE.md, the n57 and n69 logs beside it, and log/2026-12-30-X-polarized-57-69-rs75-n37-CLAUDE.md.
