@@ -207,11 +207,12 @@ if __name__=='__main__':
     ap.add_argument('--bridge',action='store_true')
     ap.add_argument('--order',type=int,nargs='+')
     ap.add_argument('--write',action='store_true')
+    ap.add_argument('--output',type=Path,default=OUT/'study.json')
     args=ap.parse_args()
     used=set()
     a={str(n):run(n,used,args) for n in (64,128)}
     a.update(ids=len(used),local=args.local,order=args.order)
-    file=OUT/'study.json'
+    file=args.output
     if args.write:
         with file.open('x') as f:
             json.dump(a,f,allow_nan=False,separators=(',',':'))

@@ -1,0 +1,367 @@
+[
+ {
+  "stage": "compile33",
+  "index": "76590dc3b4fcc95333a89e57de829b73efb2c4b7",
+  "base": "ba44d2c63e360b2a712d3abe686579567f323288",
+  "start": "Wed Dec 30 09:33:43 UTC 2026",
+  "end": "Wed Dec 30 09:34:03 UTC 2026",
+  "exit": 1,
+  "commands": [
+   "bash dilation33/run.sh build",
+   "bash dilation33/run.sh sample carry 0 64 128"
+  ],
+  "time": [
+   {
+    "wall_s": 0.63,
+    "peak_KiB": 67668,
+    "user_s": 0.34,
+    "system_s": 0.15
+   }
+  ]
+ },
+ {
+  "stage": "smoke33",
+  "index": "76590dc3b4fcc95333a89e57de829b73efb2c4b7",
+  "base": "ba44d2c63e360b2a712d3abe686579567f323288",
+  "start": "Wed Dec 30 09:34:12 UTC 2026",
+  "end": "Wed Dec 30 09:38:53 UTC 2026",
+  "exit": 0,
+  "commands": [
+   "bash dilation33/run.sh sample carry 0 64 128",
+   "bash dilation33/run.sh sample carry 2 64 128"
+  ],
+  "time": [
+   {
+    "wall_s": 143.15,
+    "peak_KiB": 130580,
+    "user_s": 446.22,
+    "system_s": 10.21
+   },
+   {
+    "wall_s": 138.26,
+    "peak_KiB": 131164,
+    "user_s": 436.58,
+    "system_s": 9.79
+   }
+  ]
+ },
+ {
+  "stage": "carry0",
+  "index": "34adbcd9d35c5f7b04a17bc282ea1e813b743fab",
+  "base": "88cdcae3791173f27e14286fbdac001cea62ba79",
+  "start": "Wed Dec 30 09:39:14 UTC 2026",
+  "end": "Wed Dec 30 10:56:02 UTC 2026",
+  "exit": 0,
+  "commands": [
+   "bash dilation33/run.sh sample carry 0 64 128 --production"
+  ],
+  "time": [
+   {
+    "wall_s": 4608.22,
+    "peak_KiB": 317876,
+    "user_s": 15580.9,
+    "system_s": 236.09
+   }
+  ]
+ },
+ {
+  "stage": "carry1",
+  "index": "766d671eda66672b7706b09578e5d4d9157ce95f",
+  "base": "88cdcae3791173f27e14286fbdac001cea62ba79",
+  "start": "Wed Dec 30 10:56:25 UTC 2026",
+  "end": "Wed Dec 30 12:19:53 UTC 2026",
+  "exit": 0,
+  "commands": [
+   "bash dilation33/run.sh sample carry 1 64 128 --production"
+  ],
+  "time": [
+   {
+    "wall_s": 5007.47,
+    "peak_KiB": 302288,
+    "user_s": 16734.42,
+    "system_s": 251.77
+   }
+  ]
+ },
+ {
+  "stage": "train33",
+  "index": "824148b78113b049ced897f534b14f3b0db11fa4",
+  "base": "bb5b2a76657d6bdbdc60eba5cbdcaaf7d14e20d2",
+  "start": "Wed Dec 30 12:20:50 UTC 2026",
+  "end": "Wed Dec 30 12:27:18 UTC 2026",
+  "exit": 0,
+  "commands": [
+   "bash dilation33/run.sh tails carry 0 1",
+   "bash dilation33/run.sh fit 64 128"
+  ],
+  "time": [
+   {
+    "wall_s": 11.5,
+    "peak_KiB": 222616,
+    "user_s": 16.9,
+    "system_s": 5.2
+   },
+   {
+    "wall_s": 375.93,
+    "peak_KiB": 571764,
+    "user_s": 500.48,
+    "system_s": 156.08
+   }
+  ]
+ },
+ {
+  "stage": "carry2",
+  "index": "e829ff64c859a9f21b7a78e55ed7b654622f77e3",
+  "base": "5f522603e0a9ae04d8608505231cb0bd489c65c2",
+  "start": "Wed Dec 30 12:29:41 UTC 2026",
+  "end": "Wed Dec 30 14:05:17 UTC 2026",
+  "exit": 0,
+  "commands": [
+   "bash dilation33/run.sh sample carry 2 64 128 --production",
+   "bash dilation33/run.sh tails carry 2",
+   "bash dilation33/run.sh holdout 2 64 128",
+   "bash dilation33/run.sh sample local 0 64 128",
+   "bash dilation33/run.sh sample local 2 64 128"
+  ],
+  "time": [
+   {
+    "wall_s": 5001.04,
+    "peak_KiB": 336972,
+    "user_s": 16532.23,
+    "system_s": 263.19
+   },
+   {
+    "wall_s": 18.05,
+    "peak_KiB": 236932,
+    "user_s": 27.37,
+    "system_s": 8.2
+   },
+   {
+    "wall_s": 389.41,
+    "peak_KiB": 242332,
+    "user_s": 1257.79,
+    "system_s": 46.09
+   },
+   {
+    "wall_s": 162.52,
+    "peak_KiB": 130668,
+    "user_s": 503.0,
+    "system_s": 11.68
+   },
+   {
+    "wall_s": 165.53,
+    "peak_KiB": 131256,
+    "user_s": 506.48,
+    "system_s": 12.88
+   }
+  ]
+ },
+ {
+  "stage": "disc33",
+  "index": "e829ff64c859a9f21b7a78e55ed7b654622f77e3",
+  "base": "5f522603e0a9ae04d8608505231cb0bd489c65c2",
+  "start": "Wed Dec 30 14:05:34 UTC 2026",
+  "end": "Wed Dec 30 14:05:34 UTC 2026",
+  "exit": 0,
+  "commands": [
+   "run_heg dilation33/discrete.py --save"
+  ],
+  "time": [
+   {
+    "wall_s": 0.36,
+    "peak_KiB": 66808,
+    "user_s": 0.3,
+    "system_s": 0.05
+   }
+  ]
+ },
+ {
+  "stage": "local0",
+  "index": "a3012859760d13dcc2c8d6bbc1585205139f278f",
+  "base": "1c9e712ab9fdb18da233ab70b16d706085b1d9d8",
+  "start": "Wed Dec 30 14:06:05 UTC 2026",
+  "end": "Wed Dec 30 15:31:42 UTC 2026",
+  "exit": 0,
+  "commands": [
+   "bash dilation33/run.sh sample local 0 64 128 --production",
+   "bash dilation33/run.sh tails local 0",
+   "bash dilation33/run.sh structure 0"
+  ],
+  "time": [
+   {
+    "wall_s": 5086.95,
+    "peak_KiB": 334196,
+    "user_s": 16896.21,
+    "system_s": 263.36
+   },
+   {
+    "wall_s": 4.48,
+    "peak_KiB": 153444,
+    "user_s": 7.86,
+    "system_s": 1.11
+   },
+   {
+    "wall_s": 44.86,
+    "peak_KiB": 225324,
+    "user_s": 24.76,
+    "system_s": 19.82
+   }
+  ]
+ },
+ {
+  "stage": "local2",
+  "index": "ba8cf3f0c7f32dabd4feac4267b3197b087361dc",
+  "base": "1c9e712ab9fdb18da233ab70b16d706085b1d9d8",
+  "start": "Wed Dec 30 15:31:58 UTC 2026",
+  "end": "Wed Dec 30 16:59:41 UTC 2026",
+  "exit": 0,
+  "commands": [
+   "bash dilation33/run.sh sample local 2 64 128 --production",
+   "bash dilation33/run.sh tails local 2",
+   "bash dilation33/run.sh structure 2"
+  ],
+  "time": [
+   {
+    "wall_s": 5178.62,
+    "peak_KiB": 334136,
+    "user_s": 17046.32,
+    "system_s": 294.19
+   },
+   {
+    "wall_s": 21.44,
+    "peak_KiB": 237456,
+    "user_s": 25.39,
+    "system_s": 11.47
+   },
+   {
+    "wall_s": 62.84,
+    "peak_KiB": 226076,
+    "user_s": 24.4,
+    "system_s": 38.0
+   }
+  ]
+ },
+ {
+  "stage": "bridge33",
+  "index": "dde99bde2e2dcac396cd5c679cdae50c083461e8",
+  "base": "1c9e712ab9fdb18da233ab70b16d706085b1d9d8",
+  "start": "Wed Dec 30 17:00:31 UTC 2026",
+  "end": "Wed Dec 30 18:58:12 UTC 2026",
+  "exit": 0,
+  "commands": [
+   "bash dilation33/run.sh dilate DONOR 64 128"
+  ],
+  "time": [
+   {
+    "wall_s": 7061.56,
+    "peak_KiB": 382408,
+    "user_s": 26099.94,
+    "system_s": 69.82
+   }
+  ]
+ },
+ {
+  "stage": "refine0",
+  "index": "dde99bde2e2dcac396cd5c679cdae50c083461e8",
+  "base": "1c9e712ab9fdb18da233ab70b16d706085b1d9d8",
+  "start": "Wed Dec 30 18:58:19 UTC 2026",
+  "end": "Wed Dec 30 18:58:27 UTC 2026",
+  "exit": 0,
+  "commands": [
+   "run_heg dilation33/refine.py"
+  ],
+  "time": [
+   {
+    "wall_s": 7.14,
+    "peak_KiB": 142744,
+    "user_s": 14.5,
+    "system_s": 1.16
+   }
+  ]
+ },
+ {
+  "stage": "local1",
+  "index": "7f9d2d9180ac85af8a97af537831ddc3b35e08af",
+  "base": "f404d6a3240848d80ee6d34efa6cfdc369782df9",
+  "start": "Wed Dec 30 19:00:44 UTC 2026",
+  "end": "Wed Dec 30 20:32:45 UTC 2026",
+  "exit": 0,
+  "commands": [
+   "bash dilation33/run.sh sample local 1 64 128 --production",
+   "bash dilation33/run.sh tails local 1",
+   "bash dilation33/run.sh structure 1"
+  ],
+  "time": [
+   {
+    "wall_s": 5448.62,
+    "peak_KiB": 333320,
+    "user_s": 17885.82,
+    "system_s": 270.77
+   },
+   {
+    "wall_s": 2.14,
+    "peak_KiB": 143548,
+    "user_s": 3.73,
+    "system_s": 0.33
+   },
+   {
+    "wall_s": 69.46,
+    "peak_KiB": 225096,
+    "user_s": 21.8,
+    "system_s": 7.64
+   }
+  ]
+ },
+ {
+  "stage": "balance",
+  "index": "ecc569328f9ffa935d5f52ba82627fbb2dda5857",
+  "base": "f404d6a3240848d80ee6d34efa6cfdc369782df9",
+  "start": "Wed Dec 30 20:33:45 UTC 2026",
+  "end": "Wed Dec 30 20:34:20 UTC 2026",
+  "exit": 1,
+  "commands": [
+   "run_heg dilation33/refine.py",
+   "run_heg dilation33/balance33.py"
+  ],
+  "time": [
+   {
+    "wall_s": 0.27,
+    "peak_KiB": 63276,
+    "user_s": 0.2,
+    "system_s": 0.06
+   },
+   {
+    "wall_s": 34.86,
+    "peak_KiB": 157576,
+    "user_s": 82.21,
+    "system_s": 6.53
+   }
+  ]
+ },
+ {
+  "stage": "balance2",
+  "index": "ecc569328f9ffa935d5f52ba82627fbb2dda5857",
+  "base": "2ccc307ea7682455a576f0b92a6e56e7eaad1852",
+  "start": "Wed Dec 30 20:34:49 UTC 2026",
+  "end": "Wed Dec 30 20:45:23 UTC 2026",
+  "exit": 0,
+  "commands": [
+   "run_heg dilation33/refine.py",
+   "run_heg dilation33/balance33.py"
+  ],
+  "time": [
+   {
+    "wall_s": 0.35,
+    "peak_KiB": 63460,
+    "user_s": 0.29,
+    "system_s": 0.05
+   },
+   {
+    "wall_s": 632.88,
+    "peak_KiB": 246328,
+    "user_s": 1845.93,
+    "system_s": 110.92
+   }
+  ]
+ }
+]

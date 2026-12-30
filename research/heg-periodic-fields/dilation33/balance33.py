@@ -35,7 +35,9 @@ def node(x,s):
     limit=-3*s.n*s.K
     # Check closeness to a simple node, including the small difference
     # between the normal at the observation and at the node.
-    assert max(abs((B/F)[7:9]/limit-1))<.001
+    nearest=np.argsort(abs(delta))[:2]
+    assert set(nearest)=={0,len(delta)-1}
+    assert max(abs((B/F)[nearest]/limit-1))<.001
     return dict(root=root,estimate=length,delta=delta,amplitude=ratio,K=s.K,T=T,B=B,F=F,
                 scaledT=delta*T,scaledB=B*delta**2,normalizedB=B/F,limit=limit)
 
