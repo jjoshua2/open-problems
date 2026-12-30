@@ -6,3 +6,4 @@ MEMORY=${MEMORY:-12} python3 whole.py $1_a "$2" '[[1.0,80],[1.0,120,1],[1.0,250,
 python3 refine.py $1_a 48 20
 mv certificates/$1_a_g48.npz certificates/$1.npz
 python3 floors.py $1
+[ -x /tmp/hub/rb/fermions-cells/breaker/check.sh ] && /tmp/hub/rb/fermions-cells/breaker/check.sh $1
