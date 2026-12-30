@@ -1,0 +1,1158 @@
+QMBL verifier d3af78f6beb71468b3fe7e0d35bf298802f002fc, separate fixed-input amplitude check
+
+python op_verify.py logpsi-check --instance-file pyrochlore-3x3x3_108_P.json --state c:host.so --params state108.dat --configs ref108.npz
+
+{
+ "n": 254,
+ "max_abs_dlog_abs": 3.1953284462815645e-10,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "c",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+
+
+Research measurements, S.S per site. The organizer remeasures independently.
+
+{
+  "instance_id": "Heisenberg/pyrochlore-3x3x3_108_P",
+  "verifier": "research 2.10.0 (based on QMBL v1.14.3)",
+  "measurements": [
+    {
+      "seed": 8810801,
+      "energy_per_site": -0.49143702007489837,
+      "sigma_per_site": 3.256736395062535e-05,
+      "status": "warn",
+      "qualified": true,
+      "n_samples": 65536,
+      "wall_s": 4199.3696047739995,
+      "state_hash": "a34d5a207586ed24",
+      "variant": "first",
+      "verifier": "research 2.10.0 (based on QMBL v1.14.3)"
+    },
+    {
+      "seed": 8810802,
+      "energy_per_site": -0.49143099153333786,
+      "sigma_per_site": 2.8350040383888953e-05,
+      "status": "warn",
+      "qualified": true,
+      "n_samples": 65536,
+      "wall_s": 1072.084907732,
+      "state_hash": "a34d5a207586ed24",
+      "variant": "second",
+      "verifier": "research 2.10.0 (based on QMBL v1.14.3)"
+    }
+  ],
+  "variants": [
+    "first",
+    "second"
+  ],
+  "second_sampler": true,
+  "evidence": "research only",
+  "research": {
+    "instance_sha256": "6bce9af0e7b9ee3658af31f26f411c84f1edeffe0815e36edbd1ab94e403acc0",
+    "verifier_sha256": "0a2cd46a83f3196b019bd92091d64a8975fe0f5c8d1e9066ad603a857ca18cbc",
+    "verifier_commit": "8cd69713244b5232d5efcbae429c99291da54b96",
+    "dependencies": {
+      "python": "3.13.18",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "netket": "3.23.0",
+      "jax": "0.8.3",
+      "jaxlib": "0.8.3",
+      "flax": "0.12.6",
+      "h5py": null
+    },
+    "plain": false,
+    "spin_guide_sha256": "3274734c3349e0acf21e2dc63ed0250038063a28726787fbcb943ac7c62c70d0",
+    "spin_hybrid": "pt-full-physical-v2",
+    "spin_compact": true,
+    "spin_host_dedup": true,
+    "framework": "c",
+    "entry_point": null,
+    "state_file_sha256": "92f5c37c086e23cadb093fdb89a7e8f21c034e9c03dc44667f835baa7c1c612e",
+    "checkpoint_sha256": "c17ed0821bb3d579c587817223556921095900e02a5bebd6a84113fde87e7189",
+    "kernel_sha256": null,
+    "refresh": false,
+    "spin_burn": null,
+    "spin_chains": null
+  },
+  "problems": [],
+  "verified": true,
+  "claim_ready": true,
+  "new_record": true,
+  "unreliable_sigma_seeds": [],
+  "agreement_sigmas": 0.13961999102506795,
+  "energy_per_site": -0.4914335904378072,
+  "sigma_per_site": 2.138314770755881e-05,
+  "energy_total": -212.29931106913273,
+  "sigma_total": 0.009237519809665405,
+  "target": {
+    "energy_per_site": -0.4871,
+    "sigma_per_site": 0.0001,
+    "method": "VMC",
+    "reference": "[paper](https://journals.aps.org/prx/abstract/10.1103/PhysRevX.11.041021)"
+  },
+  "gap": -0.008896716152344967,
+  "below_estimates": []
+}
+
+logpsi.log
+
+{
+ "n": 254,
+ "max_abs_dlog_abs": 3.2080649248200643e-10,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "c",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+
+
+first.log
+
+[score] Heisenberg/pyrochlore-3x3x3_108_P: PT exchange on the J1 and J2 graph (distance <= 2), 256 chains x 16 replicas; budget 65536 samples; cap 4.0 h; seed 8810801
+[guide] 4096 corrected sweeps plus 16 ordinary sweeps
+[guide] outer 0.484, direct 0.695, dense replays 6, max checked error 6.55e-09
+[score] burn-in 4/4112 sweeps per chain, 0.1 min
+[guide] outer 0.599, direct 0.610, dense replays 257, max checked error 9.99e-09
+[score] burn-in 68/4112 sweeps per chain, 0.9 min
+[guide] outer 0.606, direct 0.605, dense replays 495, max checked error 9.99e-09
+[score] burn-in 132/4112 sweeps per chain, 1.7 min
+[guide] outer 0.609, direct 0.603, dense replays 691, max checked error 9.99e-09
+[score] burn-in 196/4112 sweeps per chain, 2.6 min
+[guide] outer 0.611, direct 0.603, dense replays 897, max checked error 9.99e-09
+[score] burn-in 260/4112 sweeps per chain, 3.4 min
+[guide] outer 0.612, direct 0.602, dense replays 1118, max checked error 9.99e-09
+[score] burn-in 324/4112 sweeps per chain, 4.2 min
+[guide] outer 0.612, direct 0.602, dense replays 1344, max checked error 9.99e-09
+[score] burn-in 388/4112 sweeps per chain, 5.0 min
+[guide] outer 0.613, direct 0.602, dense replays 1569, max checked error 9.99e-09
+[score] burn-in 452/4112 sweeps per chain, 5.9 min
+[guide] outer 0.613, direct 0.601, dense replays 1784, max checked error 1.00e-08
+[score] burn-in 516/4112 sweeps per chain, 6.7 min
+[guide] outer 0.613, direct 0.601, dense replays 2015, max checked error 1.00e-08
+[score] burn-in 580/4112 sweeps per chain, 7.5 min
+[guide] outer 0.613, direct 0.601, dense replays 2221, max checked error 1.00e-08
+[score] burn-in 644/4112 sweeps per chain, 8.4 min
+[guide] outer 0.613, direct 0.601, dense replays 2456, max checked error 1.00e-08
+[score] burn-in 708/4112 sweeps per chain, 9.2 min
+[guide] outer 0.613, direct 0.601, dense replays 2640, max checked error 1.00e-08
+[score] burn-in 772/4112 sweeps per chain, 10.0 min
+[guide] outer 0.614, direct 0.601, dense replays 2856, max checked error 1.00e-08
+[score] burn-in 836/4112 sweeps per chain, 10.8 min
+[guide] outer 0.614, direct 0.600, dense replays 3090, max checked error 1.00e-08
+[score] burn-in 900/4112 sweeps per chain, 11.7 min
+[guide] outer 0.614, direct 0.600, dense replays 3300, max checked error 1.00e-08
+[score] burn-in 964/4112 sweeps per chain, 12.5 min
+[guide] outer 0.614, direct 0.600, dense replays 3537, max checked error 1.00e-08
+[score] burn-in 1028/4112 sweeps per chain, 13.3 min
+[guide] outer 0.614, direct 0.600, dense replays 3773, max checked error 1.00e-08
+[score] burn-in 1092/4112 sweeps per chain, 14.1 min
+[guide] outer 0.614, direct 0.600, dense replays 3997, max checked error 1.00e-08
+[score] burn-in 1156/4112 sweeps per chain, 14.9 min
+[guide] outer 0.614, direct 0.600, dense replays 4216, max checked error 1.00e-08
+[score] burn-in 1220/4112 sweeps per chain, 15.7 min
+[guide] outer 0.614, direct 0.600, dense replays 4452, max checked error 1.00e-08
+[score] burn-in 1284/4112 sweeps per chain, 16.5 min
+[guide] outer 0.614, direct 0.600, dense replays 4676, max checked error 1.00e-08
+[score] burn-in 1348/4112 sweeps per chain, 17.3 min
+[guide] outer 0.614, direct 0.600, dense replays 4901, max checked error 1.00e-08
+[score] burn-in 1412/4112 sweeps per chain, 18.2 min
+[guide] outer 0.614, direct 0.600, dense replays 5117, max checked error 1.00e-08
+[score] burn-in 1476/4112 sweeps per chain, 19.0 min
+[guide] outer 0.614, direct 0.600, dense replays 5364, max checked error 1.00e-08
+[score] burn-in 1540/4112 sweeps per chain, 19.8 min
+[guide] outer 0.614, direct 0.600, dense replays 5609, max checked error 1.00e-08
+[score] burn-in 1604/4112 sweeps per chain, 20.6 min
+[guide] outer 0.614, direct 0.600, dense replays 5820, max checked error 1.00e-08
+[score] burn-in 1668/4112 sweeps per chain, 21.4 min
+[guide] outer 0.614, direct 0.600, dense replays 6022, max checked error 1.00e-08
+[score] burn-in 1732/4112 sweeps per chain, 22.2 min
+[guide] outer 0.614, direct 0.600, dense replays 6237, max checked error 1.00e-08
+[score] burn-in 1796/4112 sweeps per chain, 23.1 min
+[guide] outer 0.614, direct 0.600, dense replays 6460, max checked error 1.00e-08
+[score] burn-in 1860/4112 sweeps per chain, 23.9 min
+[guide] outer 0.614, direct 0.600, dense replays 6693, max checked error 1.00e-08
+[score] burn-in 1924/4112 sweeps per chain, 24.7 min
+[guide] outer 0.614, direct 0.600, dense replays 6912, max checked error 1.00e-08
+[score] burn-in 1988/4112 sweeps per chain, 25.5 min
+[guide] outer 0.614, direct 0.600, dense replays 7142, max checked error 1.00e-08
+[score] burn-in 2052/4112 sweeps per chain, 26.3 min
+[guide] outer 0.614, direct 0.600, dense replays 7359, max checked error 1.00e-08
+[score] burn-in 2116/4112 sweeps per chain, 27.1 min
+[guide] outer 0.614, direct 0.600, dense replays 7571, max checked error 1.00e-08
+[score] burn-in 2180/4112 sweeps per chain, 27.9 min
+[guide] outer 0.614, direct 0.600, dense replays 7799, max checked error 1.00e-08
+[score] burn-in 2244/4112 sweeps per chain, 28.8 min
+[guide] outer 0.614, direct 0.600, dense replays 7999, max checked error 1.00e-08
+[score] burn-in 2308/4112 sweeps per chain, 29.6 min
+[guide] outer 0.614, direct 0.600, dense replays 8220, max checked error 1.00e-08
+[score] burn-in 2372/4112 sweeps per chain, 30.5 min
+[guide] outer 0.614, direct 0.600, dense replays 8432, max checked error 1.00e-08
+[score] burn-in 2436/4112 sweeps per chain, 31.3 min
+[guide] outer 0.614, direct 0.600, dense replays 8658, max checked error 1.00e-08
+[score] burn-in 2500/4112 sweeps per chain, 32.1 min
+[guide] outer 0.614, direct 0.600, dense replays 8892, max checked error 1.00e-08
+[score] burn-in 2564/4112 sweeps per chain, 32.9 min
+[guide] outer 0.614, direct 0.600, dense replays 9102, max checked error 1.00e-08
+[score] burn-in 2628/4112 sweeps per chain, 33.7 min
+[guide] outer 0.614, direct 0.600, dense replays 9313, max checked error 1.00e-08
+[score] burn-in 2692/4112 sweeps per chain, 34.6 min
+[guide] outer 0.614, direct 0.600, dense replays 9534, max checked error 1.00e-08
+[score] burn-in 2756/4112 sweeps per chain, 35.4 min
+[guide] outer 0.614, direct 0.600, dense replays 9746, max checked error 1.00e-08
+[score] burn-in 2820/4112 sweeps per chain, 36.2 min
+[guide] outer 0.614, direct 0.600, dense replays 9948, max checked error 1.00e-08
+[score] burn-in 2884/4112 sweeps per chain, 37.0 min
+[guide] outer 0.614, direct 0.600, dense replays 10176, max checked error 1.00e-08
+[score] burn-in 2948/4112 sweeps per chain, 37.8 min
+[guide] outer 0.615, direct 0.600, dense replays 10388, max checked error 1.00e-08
+[score] burn-in 3012/4112 sweeps per chain, 38.7 min
+[guide] outer 0.615, direct 0.600, dense replays 10633, max checked error 1.00e-08
+[score] burn-in 3076/4112 sweeps per chain, 39.5 min
+[guide] outer 0.615, direct 0.600, dense replays 10882, max checked error 1.00e-08
+[score] burn-in 3140/4112 sweeps per chain, 40.3 min
+[guide] outer 0.615, direct 0.600, dense replays 11131, max checked error 1.00e-08
+[score] burn-in 3204/4112 sweeps per chain, 41.1 min
+[guide] outer 0.615, direct 0.600, dense replays 11356, max checked error 1.00e-08
+[score] burn-in 3268/4112 sweeps per chain, 41.9 min
+[guide] outer 0.615, direct 0.600, dense replays 11558, max checked error 1.00e-08
+[score] burn-in 3332/4112 sweeps per chain, 42.7 min
+[guide] outer 0.615, direct 0.600, dense replays 11786, max checked error 1.00e-08
+[score] burn-in 3396/4112 sweeps per chain, 43.6 min
+[guide] outer 0.614, direct 0.600, dense replays 11995, max checked error 1.00e-08
+[score] burn-in 3460/4112 sweeps per chain, 44.4 min
+[guide] outer 0.614, direct 0.600, dense replays 12224, max checked error 1.00e-08
+[score] burn-in 3524/4112 sweeps per chain, 45.2 min
+[guide] outer 0.614, direct 0.600, dense replays 12431, max checked error 1.00e-08
+[score] burn-in 3588/4112 sweeps per chain, 46.1 min
+[guide] outer 0.614, direct 0.600, dense replays 12656, max checked error 1.00e-08
+[score] burn-in 3652/4112 sweeps per chain, 46.9 min
+[guide] outer 0.614, direct 0.600, dense replays 12879, max checked error 1.00e-08
+[score] burn-in 3716/4112 sweeps per chain, 47.7 min
+[guide] outer 0.614, direct 0.600, dense replays 13106, max checked error 1.00e-08
+[score] burn-in 3780/4112 sweeps per chain, 48.5 min
+[guide] outer 0.614, direct 0.600, dense replays 13335, max checked error 1.00e-08
+[score] burn-in 3844/4112 sweeps per chain, 49.4 min
+[guide] outer 0.614, direct 0.600, dense replays 13542, max checked error 1.00e-08
+[score] burn-in 3908/4112 sweeps per chain, 50.2 min
+[guide] outer 0.614, direct 0.600, dense replays 13776, max checked error 1.00e-08
+[score] burn-in 3972/4112 sweeps per chain, 51.0 min
+[guide] outer 0.614, direct 0.600, dense replays 14011, max checked error 1.00e-08
+[score] burn-in 4036/4112 sweeps per chain, 51.9 min
+[guide] outer 0.614, direct 0.600, dense replays 14203, max checked error 1.00e-08
+[score] burn-in 4096/4112 sweeps per chain, 52.6 min
+[score] burn-in 4112/4112 sweeps per chain, 57.5 min
+[guide] production uses corrected PT, four physical guide refreshes and a full exchange sweep per draw
+[guide] block 0 sampling 31.72 s, physical exchanges accepted 44693/442368 cumulative
+[score] local-energy check (block 0): max |dE| 5.68e-14, pass True, 512 rows per call (too few rows for a larger batch)
+[spin] block 1: sqrt_below_3 (see pair108/first.diagnostics.json)
+[spin] block 1: pct1_below_2 (see pair108/first.diagnostics.json)
+[spin] block 1: spikes (see pair108/first.diagnostics.json)
+[guide] block 1 sampling 29.72 s, physical exchanges accepted 88915/884736 cumulative
+[spin] block 2: sqrt_below_2 (see pair108/first.diagnostics.json)
+[guide] block 2 sampling 29.75 s, physical exchanges accepted 133769/1327104 cumulative
+[guide] block 3 sampling 29.50 s, physical exchanges accepted 178539/1769472 cumulative
+[score] 16384 samples, 60.7 min, E_total -212.290987, sigma_total 0.0269
+[guide] block 4 sampling 29.42 s, physical exchanges accepted 223029/2211840 cumulative
+[guide] block 5 sampling 29.40 s, physical exchanges accepted 267508/2654208 cumulative
+[guide] block 6 sampling 29.30 s, physical exchanges accepted 312118/3096576 cumulative
+[guide] block 7 sampling 30.04 s, physical exchanges accepted 356510/3538944 cumulative
+[spin] block 8: pct1_below_3 (see pair108/first.diagnostics.json)
+[score] 32768 samples, 63.8 min, E_total -212.307810, sigma_total 0.0181
+[guide] block 8 sampling 31.59 s, physical exchanges accepted 401133/3981312 cumulative
+[guide] block 9 sampling 32.10 s, physical exchanges accepted 445864/4423680 cumulative
+[guide] block 10 sampling 28.99 s, physical exchanges accepted 489842/4866048 cumulative
+[guide] block 11 sampling 28.64 s, physical exchanges accepted 534326/5308416 cumulative
+[score] 49152 samples, 66.9 min, E_total -212.287670, sigma_total 0.0186
+[guide] block 12 sampling 28.69 s, physical exchanges accepted 578703/5750784 cumulative
+[guide] block 13 sampling 28.71 s, physical exchanges accepted 623025/6193152 cumulative
+[guide] block 14 sampling 29.68 s, physical exchanges accepted 667249/6635520 cumulative
+[guide] block 15 sampling 28.71 s, physical exchanges accepted 711854/7077888 cumulative
+[score] 65536 samples, 70.0 min, E_total -212.300793, sigma_total 0.0141
+[spin] final diagnostic: sqrt_split_below_2 (see pair108/first.diagnostics.json)
+[score] research E/site -0.49143702 +- 3.3e-05, status warn, qualified True, 65536 samples, 1.17 h
+
+
+first.json
+
+{
+ "instance_id": "Heisenberg/pyrochlore-3x3x3_108_P",
+ "state": "state108.dat",
+ "sampler": "PT exchange on the J1 and J2 graph (distance <= 2), 256 chains x 16 replicas (determinant-guided burn, hybrid PT with four physical guide refreshes and full exchange sweeps)",
+ "energy_total": -212.3007926723561,
+ "sigma_total": 0.01406910122667015,
+ "energy_per_site": -0.49143702007489837,
+ "sigma_per_site": 3.256736395062535e-05,
+ "variance_total": 10.456051500094839,
+ "v_score": 0.025054644084647956,
+ "einf": 0.0,
+ "dof": 108,
+ "status": "warn",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 256"
+  },
+  {
+   "name": "rhat",
+   "status": "pass",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0029"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 63920, tail 61724, IAT 1.01"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.11"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z +0.81, halves z -0.53, MSER cut 0.0% (z +0.00)"
+  },
+  {
+   "name": "tails",
+   "status": "warn",
+   "detail": "Hill tail index 2.06 (sqrt-n 2.06, 0.1% 2.38)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 0.9961, chain min 0.9961, last/first 1.02, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "pass",
+   "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+  }
+ ],
+ "values": {
+  "e_rhat": 1.0003931990799708,
+  "e_rhat_bulk": 1.0003931990799708,
+  "e_rhat_folded": 1.0002056818630956,
+  "logabs_rhat": 1.0029242034422945,
+  "logabs_rhat_bulk": 1.0029242034422945,
+  "logabs_rhat_folded": 1.0008223967928862,
+  "ess_bulk": 63919.899032869966,
+  "ess_tail": 61724.30979354532,
+  "ess_raw": 64692.08144585759,
+  "iat": 1.0130451600146566,
+  "tau_netket": 0.006522580007328305,
+  "sigma": 0.01406910122667015,
+  "sigma_iat": 0.01271329997650686,
+  "sigma_blocking": 0.012768606934373221,
+  "sigma_chain_means": 0.01406910122667015,
+  "sigma_ratio_max_min": 1.1066443215112283,
+  "blocking_out_of_levels": false,
+  "geweke_z": 0.805395394548588,
+  "halves_z": -0.5266091406225274,
+  "mser_cut_fraction": 0.0,
+  "mser_cut_steps": 0,
+  "mser_cut_z": 0.0,
+  "largest_draw_chain": 132,
+  "largest_draw_step": 166,
+  "largest_draw_total": -77.35969175830341,
+  "largest_draw_variance_share": 0.0265734217682933,
+  "alpha": 2.0601191548654714,
+  "alpha_sqrt_n": 2.0601191548654714,
+  "alpha_0p1pct": 2.3783067247299243,
+  "trim_1e-4_shift_iid_sigma": 0.9584731998423991,
+  "acceptance_mean": 0.99609375,
+  "acceptance_chain_min": 0.99609375,
+  "acceptance_last_over_first": 1.0158730158730158,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.0,
+  "high_chain_delta_logabs": 0.0,
+  "mode_weight": 0.0,
+  "logabs_chain_median_spread": 1.579823323361783
+ },
+ "n_chains": 256,
+ "n_steps": 256,
+ "n_samples": 65536,
+ "imag_max": 2.1162979775239378e-13,
+ "wall_s": 4199.3696047739995,
+ "device": "TFRT_CPU_0",
+ "netket": "3.23.0",
+ "jax": "0.8.3",
+ "host": "runnervmqxpcs",
+ "seed": 8810801,
+ "n_burn": 4112,
+ "record": {
+  "energy_total": -210.4272,
+  "sigma_total": 0.0432,
+  "energy_per_site": -0.4871,
+  "method": "VMC",
+  "bound_type": "variational",
+  "reference": "[paper](https://journals.aps.org/prx/abstract/10.1103/PhysRevX.11.041021)"
+ },
+ "margin_per_site": 0.004337020074898372,
+ "z_vs_record": 41.238364918837156,
+ "beats_qmbl_bar": true,
+ "beats_project_bar": true,
+ "state_hash": "a34d5a207586ed24",
+ "stop": "budget",
+ "kernel_checks": [
+  {
+   "n": 32,
+   "max_abs_diff": 5.684341886080802e-14,
+   "max_rel": 2.6907882903293555e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 0"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 5.684341886080802e-14,
+   "max_rel": 2.679485705267546e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 1"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 2.842170943040401e-14,
+   "max_rel": 1.3424710689283937e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 2"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 2.842170943040401e-14,
+   "max_rel": 1.3678285502547025e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 3"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 5.684341886080802e-14,
+   "max_rel": 2.6706659257293496e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 4"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 2.842170943040401e-14,
+   "max_rel": 1.3391695801733986e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 5"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 3.1554436208840472e-30,
+   "max_rel": 1.492373051851925e-32,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 6"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 5.684341886080802e-14,
+   "max_rel": 2.71966458976105e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 7"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 5.684341886080802e-14,
+   "max_rel": 2.6438289545097767e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 8"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 2.842170943040401e-14,
+   "max_rel": 1.3464557686039393e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 9"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 2.842170943040401e-14,
+   "max_rel": 1.3359804160821035e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 10"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 2.842170943040401e-14,
+   "max_rel": 1.3770537867270489e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 11"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 2.842170943040401e-14,
+   "max_rel": 1.3341508448503594e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 12"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 2.842170943040401e-14,
+   "max_rel": 1.342715374759608e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 13"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 5.684341886080802e-14,
+   "max_rel": 2.6870404642502986e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 14"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 2.842170943040401e-14,
+   "max_rel": 1.3453548838824526e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 15"
+  }
+ ],
+ "repeat_check": {
+  "n": 736,
+  "max_diff": 0.0,
+  "tol": 1e-08,
+  "pass": true
+ },
+ "speedups": {
+  "energy_check": {
+   "used": true,
+   "rows_per_call": 512,
+   "stopped_growing": "too few rows for a larger batch"
+  }
+ },
+ "local_energy": "netket generic, cross-checked (consecutive identical C host inputs evaluated once per callback)",
+ "guided_burn": {
+  "sweeps": 4096,
+  "physical_accepted": 614729,
+  "physical_changed": 614544,
+  "inner_attempts": 1811939328,
+  "inner_accepted": 1048858197,
+  "direct_attempts": 16777216,
+  "direct_accepted": 10062719,
+  "outer_accepted": 10308941,
+  "swaps": 8388608,
+  "swapped": 2670921,
+  "replays": 14203,
+  "max_drift": 0.005974087052603494,
+  "max_final_error": 9.99771998522192e-09,
+  "reference_paths": 4096,
+  "repeat_max": 0.0,
+  "replicas": 16,
+  "sites": 108,
+  "ordinary_extra": 16,
+  "guide_sha256": "3274734c3349e0acf21e2dc63ed0250038063a28726787fbcb943ac7c62c70d0",
+  "min_physical_changes": 2089,
+  "min_moves": 2590
+ },
+ "production_protocol": "pt-full-physical-v2",
+ "guided_production": {
+  "sweeps": 256,
+  "physical_accepted": 38304,
+  "physical_changed": 38288,
+  "inner_attempts": 113246208,
+  "inner_accepted": 65533698,
+  "direct_attempts": 1048576,
+  "direct_accepted": 628523,
+  "outer_accepted": 645186,
+  "swaps": 524288,
+  "swapped": 160602,
+  "replays": 862,
+  "max_drift": 4.322171400872321e-05,
+  "max_final_error": 9.999244099390125e-09,
+  "reference_paths": 256,
+  "repeat_max": 0.0,
+  "replicas": 16,
+  "sites": 108,
+  "ordinary_extra": 0,
+  "physical_refresh": {
+   "sweeps": 1024,
+   "physical_accepted": 153769,
+   "physical_changed": 153716,
+   "inner_attempts": 28311552,
+   "inner_accepted": 2778647,
+   "direct_attempts": 262144,
+   "direct_accepted": 26437,
+   "outer_accepted": 153769,
+   "swaps": 0,
+   "swapped": 0,
+   "replays": 2,
+   "max_drift": 1.510892211342707e-08,
+   "max_final_error": 2.903278950583399e-09,
+   "reference_paths": 1024,
+   "repeat_max": 0.0,
+   "replicas": 1,
+   "sites": 108,
+   "ordinary_extra": 0,
+   "guide_sha256": "3274734c3349e0acf21e2dc63ed0250038063a28726787fbcb943ac7c62c70d0",
+   "min_moves": 629,
+   "min_physical_changes": 530
+  },
+  "guide_sha256": "3274734c3349e0acf21e2dc63ed0250038063a28726787fbcb943ac7c62c70d0",
+  "checked_draws": 65536,
+  "max_draw_error": 0.0,
+  "physical_attempts": 7077888,
+  "physical_exchanges": 711854,
+  "physical_swaps": 2193,
+  "min_physical_exchanges": 2608,
+  "min_physical_changes": 128,
+  "min_moves": 102
+ },
+ "spin_host_work": {
+  "calls": 10944,
+  "requested": 21364736,
+  "evaluated": 13143124
+ },
+ "variant": "first",
+ "budget_samples": 65536,
+ "sigma_target_per_site": null,
+ "qualified": true,
+ "__METRIC__": -0.49143702007489837,
+ "scorer": "qrec_verify.score v1.12",
+ "spin_screen": false,
+ "aborted": false,
+ "abort_report": "pair108/first.diagnostics.json",
+ "spin_advisories": [
+  "pct1_below_2",
+  "pct1_below_3",
+  "spikes",
+  "sqrt_below_2",
+  "sqrt_below_3",
+  "sqrt_split_below_2"
+ ],
+ "verifier": "research 2.10.0 (based on QMBL v1.14.3)",
+ "research": {
+  "instance_sha256": "6bce9af0e7b9ee3658af31f26f411c84f1edeffe0815e36edbd1ab94e403acc0",
+  "verifier_sha256": "0a2cd46a83f3196b019bd92091d64a8975fe0f5c8d1e9066ad603a857ca18cbc",
+  "verifier_commit": "8cd69713244b5232d5efcbae429c99291da54b96",
+  "dependencies": {
+   "python": "3.13.18",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "netket": "3.23.0",
+   "jax": "0.8.3",
+   "jaxlib": "0.8.3",
+   "flax": "0.12.6",
+   "h5py": null
+  },
+  "plain": false,
+  "spin_guide_sha256": "3274734c3349e0acf21e2dc63ed0250038063a28726787fbcb943ac7c62c70d0",
+  "spin_hybrid": "pt-full-physical-v2",
+  "spin_compact": true,
+  "spin_host_dedup": true,
+  "framework": "c",
+  "entry_point": null,
+  "state_file_sha256": "92f5c37c086e23cadb093fdb89a7e8f21c034e9c03dc44667f835baa7c1c612e",
+  "checkpoint_sha256": "c17ed0821bb3d579c587817223556921095900e02a5bebd6a84113fde87e7189",
+  "kernel_sha256": null,
+  "refresh": false,
+  "spin_burn": null,
+  "spin_chains": null
+ },
+ "full_budget": true,
+ "evidence": "research",
+ "state_spec": "c:host.so",
+ "state_framework": "c",
+ "isolation": {
+  "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it",
+  "transport": "log psi over a pipe"
+ },
+ "resumed_at": [],
+ "host_calls": {
+  "calls": 51495,
+  "configurations": 63977612
+ }
+}
+
+second.log
+
+[score] Heisenberg/pyrochlore-3x3x3_108_P: second sampler: Metropolis exchange on the J1 and J2 bonds, 1024 chains, no tempering; budget 65536 samples; cap 4.0 h; seed 8810802
+[guide] 4096 corrected sweeps plus 16 ordinary sweeps
+[guide] outer 0.110, direct 0.503, dense replays 0, max checked error 1.12e-09
+[score] burn-in 4/4112 sweeps per chain, 0.0 min
+[guide] outer 0.383, direct 0.290, dense replays 1, max checked error 6.12e-09
+[score] burn-in 68/4112 sweeps per chain, 0.2 min
+[guide] outer 0.466, direct 0.256, dense replays 1, max checked error 6.12e-09
+[score] burn-in 132/4112 sweeps per chain, 0.3 min
+[guide] outer 0.503, direct 0.244, dense replays 1, max checked error 6.12e-09
+[score] burn-in 196/4112 sweeps per chain, 0.5 min
+[guide] outer 0.519, direct 0.236, dense replays 1, max checked error 6.12e-09
+[score] burn-in 260/4112 sweeps per chain, 0.6 min
+[guide] outer 0.529, direct 0.232, dense replays 1, max checked error 6.12e-09
+[score] burn-in 324/4112 sweeps per chain, 0.7 min
+[guide] outer 0.536, direct 0.229, dense replays 1, max checked error 6.12e-09
+[score] burn-in 388/4112 sweeps per chain, 0.9 min
+[guide] outer 0.541, direct 0.227, dense replays 1, max checked error 6.12e-09
+[score] burn-in 452/4112 sweeps per chain, 1.0 min
+[guide] outer 0.545, direct 0.225, dense replays 1, max checked error 6.12e-09
+[score] burn-in 516/4112 sweeps per chain, 1.2 min
+[guide] outer 0.548, direct 0.225, dense replays 1, max checked error 6.12e-09
+[score] burn-in 580/4112 sweeps per chain, 1.3 min
+[guide] outer 0.550, direct 0.224, dense replays 2, max checked error 6.12e-09
+[score] burn-in 644/4112 sweeps per chain, 1.4 min
+[guide] outer 0.552, direct 0.223, dense replays 2, max checked error 6.12e-09
+[score] burn-in 708/4112 sweeps per chain, 1.6 min
+[guide] outer 0.553, direct 0.222, dense replays 2, max checked error 6.12e-09
+[score] burn-in 772/4112 sweeps per chain, 1.7 min
+[guide] outer 0.554, direct 0.222, dense replays 2, max checked error 6.12e-09
+[score] burn-in 836/4112 sweeps per chain, 1.9 min
+[guide] outer 0.556, direct 0.221, dense replays 2, max checked error 6.12e-09
+[score] burn-in 900/4112 sweeps per chain, 2.0 min
+[guide] outer 0.557, direct 0.221, dense replays 2, max checked error 6.12e-09
+[score] burn-in 964/4112 sweeps per chain, 2.2 min
+[guide] outer 0.558, direct 0.221, dense replays 2, max checked error 6.12e-09
+[score] burn-in 1028/4112 sweeps per chain, 2.3 min
+[guide] outer 0.558, direct 0.220, dense replays 3, max checked error 6.12e-09
+[score] burn-in 1092/4112 sweeps per chain, 2.4 min
+[guide] outer 0.559, direct 0.220, dense replays 4, max checked error 6.12e-09
+[score] burn-in 1156/4112 sweeps per chain, 2.6 min
+[guide] outer 0.560, direct 0.220, dense replays 4, max checked error 6.12e-09
+[score] burn-in 1220/4112 sweeps per chain, 2.7 min
+[guide] outer 0.560, direct 0.220, dense replays 4, max checked error 6.12e-09
+[score] burn-in 1284/4112 sweeps per chain, 2.8 min
+[guide] outer 0.560, direct 0.220, dense replays 5, max checked error 6.12e-09
+[score] burn-in 1348/4112 sweeps per chain, 3.0 min
+[guide] outer 0.561, direct 0.219, dense replays 6, max checked error 6.12e-09
+[score] burn-in 1412/4112 sweeps per chain, 3.1 min
+[guide] outer 0.561, direct 0.219, dense replays 6, max checked error 6.12e-09
+[score] burn-in 1476/4112 sweeps per chain, 3.3 min
+[guide] outer 0.562, direct 0.219, dense replays 6, max checked error 6.12e-09
+[score] burn-in 1540/4112 sweeps per chain, 3.4 min
+[guide] outer 0.562, direct 0.219, dense replays 6, max checked error 6.12e-09
+[score] burn-in 1604/4112 sweeps per chain, 3.5 min
+[guide] outer 0.562, direct 0.219, dense replays 6, max checked error 6.12e-09
+[score] burn-in 1668/4112 sweeps per chain, 3.7 min
+[guide] outer 0.563, direct 0.219, dense replays 6, max checked error 6.12e-09
+[score] burn-in 1732/4112 sweeps per chain, 3.8 min
+[guide] outer 0.563, direct 0.219, dense replays 6, max checked error 6.12e-09
+[score] burn-in 1796/4112 sweeps per chain, 4.0 min
+[guide] outer 0.563, direct 0.219, dense replays 6, max checked error 6.12e-09
+[score] burn-in 1860/4112 sweeps per chain, 4.1 min
+[guide] outer 0.563, direct 0.218, dense replays 8, max checked error 6.12e-09
+[score] burn-in 1924/4112 sweeps per chain, 4.3 min
+[guide] outer 0.563, direct 0.218, dense replays 9, max checked error 6.12e-09
+[score] burn-in 1988/4112 sweeps per chain, 4.4 min
+[guide] outer 0.563, direct 0.218, dense replays 9, max checked error 6.12e-09
+[score] burn-in 2052/4112 sweeps per chain, 4.5 min
+[guide] outer 0.563, direct 0.218, dense replays 10, max checked error 7.81e-09
+[score] burn-in 2116/4112 sweeps per chain, 4.7 min
+[guide] outer 0.563, direct 0.218, dense replays 11, max checked error 7.81e-09
+[score] burn-in 2180/4112 sweeps per chain, 4.8 min
+[guide] outer 0.564, direct 0.218, dense replays 11, max checked error 7.81e-09
+[score] burn-in 2244/4112 sweeps per chain, 5.0 min
+[guide] outer 0.564, direct 0.218, dense replays 11, max checked error 7.81e-09
+[score] burn-in 2308/4112 sweeps per chain, 5.1 min
+[guide] outer 0.564, direct 0.218, dense replays 11, max checked error 7.81e-09
+[score] burn-in 2372/4112 sweeps per chain, 5.2 min
+[guide] outer 0.564, direct 0.218, dense replays 11, max checked error 7.81e-09
+[score] burn-in 2436/4112 sweeps per chain, 5.4 min
+[guide] outer 0.564, direct 0.218, dense replays 11, max checked error 7.81e-09
+[score] burn-in 2500/4112 sweeps per chain, 5.5 min
+[guide] outer 0.564, direct 0.217, dense replays 11, max checked error 7.81e-09
+[score] burn-in 2564/4112 sweeps per chain, 5.7 min
+[guide] outer 0.564, direct 0.217, dense replays 11, max checked error 7.81e-09
+[score] burn-in 2628/4112 sweeps per chain, 5.8 min
+[guide] outer 0.565, direct 0.217, dense replays 11, max checked error 7.81e-09
+[score] burn-in 2692/4112 sweeps per chain, 6.0 min
+[guide] outer 0.565, direct 0.217, dense replays 11, max checked error 7.81e-09
+[score] burn-in 2756/4112 sweeps per chain, 6.1 min
+[guide] outer 0.565, direct 0.217, dense replays 11, max checked error 7.81e-09
+[score] burn-in 2820/4112 sweeps per chain, 6.2 min
+[guide] outer 0.565, direct 0.217, dense replays 11, max checked error 7.81e-09
+[score] burn-in 2884/4112 sweeps per chain, 6.4 min
+[guide] outer 0.565, direct 0.217, dense replays 11, max checked error 7.81e-09
+[score] burn-in 2948/4112 sweeps per chain, 6.5 min
+[guide] outer 0.565, direct 0.217, dense replays 11, max checked error 7.81e-09
+[score] burn-in 3012/4112 sweeps per chain, 6.7 min
+[guide] outer 0.565, direct 0.217, dense replays 11, max checked error 7.81e-09
+[score] burn-in 3076/4112 sweeps per chain, 6.8 min
+[guide] outer 0.565, direct 0.217, dense replays 11, max checked error 7.81e-09
+[score] burn-in 3140/4112 sweeps per chain, 6.9 min
+[guide] outer 0.565, direct 0.217, dense replays 11, max checked error 7.81e-09
+[score] burn-in 3204/4112 sweeps per chain, 7.1 min
+[guide] outer 0.565, direct 0.217, dense replays 11, max checked error 7.81e-09
+[score] burn-in 3268/4112 sweeps per chain, 7.2 min
+[guide] outer 0.565, direct 0.217, dense replays 12, max checked error 7.81e-09
+[score] burn-in 3332/4112 sweeps per chain, 7.4 min
+[guide] outer 0.565, direct 0.217, dense replays 12, max checked error 7.81e-09
+[score] burn-in 3396/4112 sweeps per chain, 7.5 min
+[guide] outer 0.566, direct 0.217, dense replays 13, max checked error 7.81e-09
+[score] burn-in 3460/4112 sweeps per chain, 7.6 min
+[guide] outer 0.565, direct 0.217, dense replays 13, max checked error 7.81e-09
+[score] burn-in 3524/4112 sweeps per chain, 7.8 min
+[guide] outer 0.565, direct 0.217, dense replays 13, max checked error 7.81e-09
+[score] burn-in 3588/4112 sweeps per chain, 7.9 min
+[guide] outer 0.566, direct 0.217, dense replays 13, max checked error 7.81e-09
+[score] burn-in 3652/4112 sweeps per chain, 8.1 min
+[guide] outer 0.566, direct 0.217, dense replays 14, max checked error 7.81e-09
+[score] burn-in 3716/4112 sweeps per chain, 8.2 min
+[guide] outer 0.566, direct 0.217, dense replays 14, max checked error 7.81e-09
+[score] burn-in 3780/4112 sweeps per chain, 8.3 min
+[guide] outer 0.566, direct 0.217, dense replays 14, max checked error 7.81e-09
+[score] burn-in 3844/4112 sweeps per chain, 8.5 min
+[guide] outer 0.566, direct 0.217, dense replays 14, max checked error 7.81e-09
+[score] burn-in 3908/4112 sweeps per chain, 8.6 min
+[guide] outer 0.566, direct 0.217, dense replays 14, max checked error 7.81e-09
+[score] burn-in 3972/4112 sweeps per chain, 8.8 min
+[guide] outer 0.566, direct 0.217, dense replays 14, max checked error 7.81e-09
+[score] burn-in 4036/4112 sweeps per chain, 8.9 min
+[guide] outer 0.566, direct 0.217, dense replays 14, max checked error 7.81e-09
+[score] burn-in 4096/4112 sweeps per chain, 9.0 min
+[score] burn-in 4112/4112 sweeps per chain, 9.7 min
+[score] local-energy check (block 0): max |dE| 0.00e+00, pass True, 512 rows per call (too few rows for a larger batch)
+[spin] block 1: sqrt_below_3 (see pair108/second.diagnostics.json)
+[spin] block 1: pct1_below_3 (see pair108/second.diagnostics.json)
+[spin] block 1: spikes (see pair108/second.diagnostics.json)
+[score] 65536 samples, 17.9 min, E_total -212.298188, sigma_total 0.0122
+[score] research E/site -0.49143099 +- 2.8e-05, status warn, qualified True, 65536 samples, 0.30 h
+
+
+second.json
+
+{
+ "instance_id": "Heisenberg/pyrochlore-3x3x3_108_P",
+ "state": "state108.dat",
+ "sampler": "second sampler: Metropolis exchange on the J1 and J2 bonds, 1024 chains, no tempering (determinant-guided burn, ordinary production)",
+ "energy_total": -212.29818834240194,
+ "sigma_total": 0.012247217445840028,
+ "energy_per_site": -0.49143099153333786,
+ "sigma_per_site": 2.8350040383888953e-05,
+ "variance_total": 9.219006499025951,
+ "v_score": 0.022090996172402025,
+ "einf": 0.0,
+ "dof": 108,
+ "status": "warn",
+ "gates": [
+  {
+   "name": "zero_mean",
+   "status": "pass",
+   "detail": "Hermitian sampler control +2.82e-04 per site, z +0.54"
+  },
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 1024"
+  },
+  {
+   "name": "rhat",
+   "status": "warn",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0284"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 61525, tail 62533, IAT 0.96"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.05"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z +0.79, halves z +0.33, MSER cut 0.0% (z +0.00)"
+  },
+  {
+   "name": "tails",
+   "status": "warn",
+   "detail": "Hill tail index 2.11 (sqrt-n 2.11, 0.1% 2.77)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 0.9844, chain min 0.9844, last/first 1.07, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "warn",
+   "detail": "high-log|psi| chains 0.065 at +1.19, weight 0.708"
+  }
+ ],
+ "values": {
+  "zero_mean_z": 0.5439093154072684,
+  "zero_mean_mean": 0.12177544799923049,
+  "zero_mean_se": 0.22388924872163196,
+  "e_rhat": 1.0051674431787192,
+  "e_rhat_bulk": 1.0037046330737842,
+  "e_rhat_folded": 1.0051674431787192,
+  "logabs_rhat": 1.0283821402336184,
+  "logabs_rhat_bulk": 1.0283821402336184,
+  "logabs_rhat_folded": 1.006030037134169,
+  "ess_bulk": 61524.81522084865,
+  "ess_tail": 62533.307026069015,
+  "ess_raw": 68105.03137778974,
+  "iat": 0.962278390805829,
+  "tau_netket": -0.0188608045970855,
+  "sigma": 0.012247217445840028,
+  "sigma_iat": 0.011634626927518607,
+  "sigma_blocking": 0.01204558765099786,
+  "sigma_chain_means": 0.012247217445840028,
+  "sigma_ratio_max_min": 1.0526523559489906,
+  "blocking_out_of_levels": false,
+  "geweke_z": 0.7923818505810479,
+  "halves_z": 0.32522767216213244,
+  "mser_cut_fraction": 0.0,
+  "mser_cut_steps": 0,
+  "mser_cut_z": 0.0,
+  "largest_draw_chain": 70,
+  "largest_draw_step": 32,
+  "largest_draw_total": -313.1183614724755,
+  "largest_draw_variance_share": 0.016824317396115545,
+  "alpha": 2.1133032463866672,
+  "alpha_sqrt_n": 2.1133032463866672,
+  "alpha_0p1pct": 2.7681591303980886,
+  "trim_1e-4_shift_iid_sigma": 0.0702890215037378,
+  "acceptance_mean": 0.984375,
+  "acceptance_chain_min": 0.984375,
+  "acceptance_last_over_first": 1.0666666666666667,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.0654296875,
+  "high_chain_delta_logabs": 1.1904712514931175,
+  "mode_weight": 0.7076280452021434,
+  "logabs_chain_median_spread": 4.018331263379407
+ },
+ "n_chains": 1024,
+ "n_steps": 64,
+ "n_samples": 65536,
+ "imag_max": 1.0450613172407025e-13,
+ "wall_s": 1072.084907732,
+ "device": "TFRT_CPU_0",
+ "netket": "3.23.0",
+ "jax": "0.8.3",
+ "host": "runnervmqxpcs",
+ "seed": 8810802,
+ "n_burn": 4112,
+ "record": {
+  "energy_total": -210.4272,
+  "sigma_total": 0.0432,
+  "energy_per_site": -0.4871,
+  "method": "VMC",
+  "bound_type": "variational",
+  "reference": "[paper](https://journals.aps.org/prx/abstract/10.1103/PhysRevX.11.041021)"
+ },
+ "margin_per_site": 0.004330991533337832,
+ "z_vs_record": 41.66780071893081,
+ "beats_qmbl_bar": true,
+ "beats_project_bar": true,
+ "state_hash": "a34d5a207586ed24",
+ "stop": "budget",
+ "kernel_checks": [
+  {
+   "n": 32,
+   "max_abs_diff": 0.0,
+   "max_rel": 0.0,
+   "rtol": 1e-07,
+   "pass": true,
+   "control_check": {
+    "n": 32,
+    "pass": true,
+    "max_rel": 0.0
+   },
+   "when": "block 0"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 0.0,
+   "max_rel": 0.0,
+   "rtol": 1e-07,
+   "pass": true,
+   "control_check": {
+    "n": 4,
+    "pass": true,
+    "max_rel": 0.0
+   },
+   "when": "block 1"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 0.0,
+   "max_rel": 0.0,
+   "rtol": 1e-07,
+   "pass": true,
+   "control_check": {
+    "n": 4,
+    "pass": true,
+    "max_rel": 0.0
+   },
+   "when": "block 2"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 0.0,
+   "max_rel": 0.0,
+   "rtol": 1e-07,
+   "pass": true,
+   "control_check": {
+    "n": 4,
+    "pass": true,
+    "max_rel": 0.0
+   },
+   "when": "block 3"
+  }
+ ],
+ "repeat_check": {
+  "n": 48,
+  "max_diff": 0.0,
+  "tol": 1e-08,
+  "pass": true
+ },
+ "speedups": {
+  "energy_check": {
+   "used": true,
+   "rows_per_call": 512,
+   "stopped_growing": "too few rows for a larger batch"
+  }
+ },
+ "local_energy": "verifier's own estimator over the connected elements (compiled), cross-checked against the unchunked one (compact spin padding, checked energy and control)",
+ "guided_burn": {
+  "sweeps": 4096,
+  "physical_accepted": 2375952,
+  "physical_changed": 2375951,
+  "inner_attempts": 452984832,
+  "inner_accepted": 98224134,
+  "direct_attempts": 4194304,
+  "direct_accepted": 908731,
+  "outer_accepted": 2375952,
+  "swaps": 0,
+  "swapped": 0,
+  "replays": 14,
+  "max_drift": 6.704770862953069e-07,
+  "max_final_error": 7.810482038905775e-09,
+  "reference_paths": 4096,
+  "repeat_max": 0.0,
+  "replicas": 1,
+  "sites": 108,
+  "ordinary_extra": 16,
+  "guide_sha256": "3274734c3349e0acf21e2dc63ed0250038063a28726787fbcb943ac7c62c70d0",
+  "min_physical_changes": 2030,
+  "min_moves": 2927
+ },
+ "production_protocol": "netket-exchange",
+ "compact_work": {
+  "samples": 65536,
+  "connections": 21299200,
+  "padding_skipped": 8287170,
+  "model_rows": 16105472
+ },
+ "variant": "second",
+ "budget_samples": 65536,
+ "sigma_target_per_site": null,
+ "qualified": true,
+ "__METRIC__": -0.49143099153333786,
+ "scorer": "qrec_verify.score v1.12",
+ "spin_screen": false,
+ "aborted": false,
+ "abort_report": "pair108/second.diagnostics.json",
+ "spin_advisories": [
+  "pct1_below_3",
+  "spikes",
+  "sqrt_below_3"
+ ],
+ "verifier": "research 2.10.0 (based on QMBL v1.14.3)",
+ "research": {
+  "instance_sha256": "6bce9af0e7b9ee3658af31f26f411c84f1edeffe0815e36edbd1ab94e403acc0",
+  "verifier_sha256": "0a2cd46a83f3196b019bd92091d64a8975fe0f5c8d1e9066ad603a857ca18cbc",
+  "verifier_commit": "8cd69713244b5232d5efcbae429c99291da54b96",
+  "dependencies": {
+   "python": "3.13.18",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "netket": "3.23.0",
+   "jax": "0.8.3",
+   "jaxlib": "0.8.3",
+   "flax": "0.12.6",
+   "h5py": null
+  },
+  "plain": false,
+  "spin_guide_sha256": "3274734c3349e0acf21e2dc63ed0250038063a28726787fbcb943ac7c62c70d0",
+  "spin_hybrid": "pt-full-physical-v2",
+  "spin_compact": true,
+  "spin_host_dedup": true,
+  "framework": "c",
+  "entry_point": null,
+  "state_file_sha256": "92f5c37c086e23cadb093fdb89a7e8f21c034e9c03dc44667f835baa7c1c612e",
+  "checkpoint_sha256": "c17ed0821bb3d579c587817223556921095900e02a5bebd6a84113fde87e7189",
+  "kernel_sha256": null,
+  "refresh": false,
+  "spin_burn": null,
+  "spin_chains": null
+ },
+ "full_budget": true,
+ "evidence": "research",
+ "state_spec": "c:host.so",
+ "state_framework": "c",
+ "isolation": {
+  "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it",
+  "transport": "log psi over a pipe"
+ },
+ "resumed_at": [],
+ "host_calls": {
+  "calls": 20876,
+  "configurations": 33490460
+ }
+}
+
+summary.json
+
+{
+  "mode": "research",
+  "passed": true,
+  "problems": [],
+  "energy_per_site": -0.4914335904378072,
+  "sigma_per_site": 2.138314770755881e-05,
+  "agreement_sigmas": 0.13961999102506795,
+  "warnings": [
+    [
+      "tails"
+    ],
+    [
+      "rhat",
+      "tails",
+      "modes"
+    ]
+  ],
+  "speedups": [
+    {
+      "energy_check": {
+        "used": true,
+        "rows_per_call": 512,
+        "stopped_growing": "too few rows for a larger batch"
+      }
+    },
+    {
+      "energy_check": {
+        "used": true,
+        "rows_per_call": 512,
+        "stopped_growing": "too few rows for a larger batch"
+      }
+    }
+  ],
+  "unreliable_sigma_seeds": [],
+  "burn_cap_seeds": [],
+  "skipped_kernel_check_seeds": [],
+  "nonfinite_fields_by_sampler": [
+    {},
+    {}
+  ]
+}
+
