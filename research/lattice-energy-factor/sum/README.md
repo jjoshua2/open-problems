@@ -21,6 +21,20 @@ The runs need no attention. When they are done:
 2. `python collect.py <folder with the unpacked files>` gives the energies.
 3. `sum2/make_entry.py state.npz numbers.json folder` writes the JAX and C++ files of an entry and compares them. The text of the one-version entries (PR 601 and PR 660) can be reused. A new entry goes on a new branch. Never push to theirs.
 
+All runs of 2026-12-30, none needs attention:
+
+| Run | What | Files |
+|---|---|---|
+| 52854223646 | pyrochlore 256 and 432, eight images, old and refitted | `prepare_<sites>_<kind>`, `sample_<sites>_<kind>_<seed>` |
+| 52856003782 | four near copies: `s96`, `v192`, `s216`, `s384` | `copies_<cell>_<seed>` |
+| 52856003749 | verifier v1.14.4, both samplers, `s96` | `score_1`, `score_2` |
+| 52859122682 | `ss16`, and pyrochlore 256 at t = 0.38 (`v256b`) | `copies_<cell>_<seed>` |
+| 52859811380 | `s96all`, sampling and the verifier's second sampler | `copies_s96all_<seed>`, `score_2` |
+| 52862711255 | `s96fit`, the same | `copies_s96fit_<seed>`, `score_2` |
+| 52861085120 | long refits of `s96all`, `v192`, `s216`, then sampling | `prepare_<cell>_fitted`, `sample_<cell>_fitted_<seed>` |
+
+One entry per cell: take the state with the lowest sampled energy, and on a tie the one with the lower variance or with verifier runs. For a refitted state from a job, copy its `.npz` and `.json` to `states/` and run `check.sh` first.
+
 A first fit on our machine with rate 0.1, regulator 0.003 and 5,120 samples a step raised the plain sum from -0.48656 to -0.48602 within ten steps. The jobs therefore use rate 0.03, regulator 0.02 and 12,800 (256) or 9,600 (432) samples a step.
 
 ## Near copies on other cells, forecasts written 2026-12-30 22:48 UTC before any direct sampling
@@ -38,9 +52,9 @@ Pyrochlore 96 has 2 copies (ratio 0.86). It is left to its present owner, as is 
 
 **All images at shuriken 96 (`s96all`), forecast written 2026-12-30 23:12 UTC before any direct sampling with the factor:** the 128 symmetries turn this pair state into 32 different states. Four are near copies. The other 28, crystals with the strong bonds elsewhere, overlap by 0.02 or less each. Adding all 32 with equal signs restores every symmetry. The plain sum is -0.43786(5) against -0.43761(3) for four copies, both sampled directly, and the forecast with the factor is -0.44053(8), against -0.44030(2) sampled for four. So the small cell gains from mixing its crystal patterns. At 192 and 216 sites the overlaps of the other patterns are already 0.00, so this should fade with size. `.github/workflows/shuriken-96-all.yml` samples it with three seeds and runs the verifier's second sampler. The first sampler would need about 20 hours.
 
-**Pair amplitudes fitted for the sum (`shuriken-96-all-fitted.yml`), started 2026-12-30 23:23 UTC:** f keeps only its own exact symmetries (4, 6 and 9 for shuriken 96, pyrochlore 192 and shuriken 216), and stochastic reconfiguration lowers the energy of the plain sum. At shuriken 96 with all 32 images, 27 steps on our machine took the plain sum from -0.43788(5) to -0.43849(5), and it was still falling. The jobs run 300 steps, or 4 hours, on shuriken 96 (32 images), pyrochlore 192 and shuriken 216 (4 images each), then tune t, write a forecast (`prepare_<cell>_fitted`) and sample with new seeds (`sample_<cell>_fitted_<seed>`). Done by about 2026-12-31 11:00 UTC, later if GitHub's queue is long.
+**Pair amplitudes fitted for the sum (`shuriken-96-all-fitted.yml`), started 2026-12-30 23:23 UTC:** f keeps only its own exact symmetries (4, 6 and 9 for shuriken 96, pyrochlore 192 and shuriken 216), and stochastic reconfiguration lowers the energy of the plain sum. At shuriken 96 with all 32 images, 27 steps on our machine took the plain sum from -0.43788(5) to -0.43849(5), and it was still falling. The jobs run 300 steps, or 4 hours, on shuriken 96 (32 images), pyrochlore 192 and shuriken 216 (4 images each), then tune t, write a forecast (`prepare_<cell>_fitted`) and sample with new seeds (`sample_<cell>_fitted_<seed>`). They start when GitHub's queue has room, so expect them around 2026-12-31 15:00 UTC.
 
-**A first refitted state (`s96fit`):** 52 fitting steps here gave a plain sum of -0.43869(5). With the factor the forecast is -0.44049(6), the same as without the refit, at half the variance. Three jobs of `.github/workflows/shuriken-96-fit.yml` sample it with two seeds and run the verifier's second sampler.
+**A first refitted state (`s96fit`):** 52 fitting steps here gave a plain sum of -0.43869(5). With the factor the forecast is -0.44049(6), the same as without the refit, at half the variance. Short direct runs (17,408 samples each) agree: -0.44058(7) without the refit and -0.44053(7) with it, against -0.44030(2) and -0.44033(2) for four near copies. Three jobs of `.github/workflows/shuriken-96-fit.yml` sample it with two seeds and run the verifier's second sampler.
 
 **Shastry-Sutherland 16x16, J = 0.7 (`ss16`), forecast written 2026-12-30 23:01 UTC:** four copies with ratios 1, 0.94, 0.94, 0.94 of the state in upstream PR 244, -0.386080(36). The plain sum is -0.38235(12) against -0.38166(11) for one copy. Forecast with the factor, from 3,200 reweighted samples: -0.38685(9). Four further images overlap by less than 0.2; they are the crystal on the other plaquettes. The triangular 14x14 state is already within 1% of its images, so summing them should gain almost nothing.
 
