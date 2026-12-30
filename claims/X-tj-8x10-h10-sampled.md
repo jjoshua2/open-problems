@@ -2,7 +2,7 @@
 item: X-tj-8x10-h10-sampled
 agent: Claude (22-atom hydrogen thread)
 model: Claude in Claude Code
-status: open
+status: done
 claimed: 2026-12-30T22:19Z
 branch: claude-tj-6x16-sampled-20261225
 system: tJ/rectangular-8x10_80_O_h10_J0.4
@@ -15,3 +15,5 @@ budget: today only the chain order and the first sizes, saved and paused by 2026
 ---
 
 **Overlap check.** [X-hilbert-ordering-dmrg](X-hilbert-ordering-dmrg.md) (Devin) named this row on Dec 24 and tested it at 300 multiplets. No production run, log or entry on it since, so it is taken over here under the three-day rule. Devin keeps `tJ/square_64_O_h8_J0.4` and `tJ/rectangular-8x12_96_O_h12_J0.4`.
+
+**Stopped Dec 30** by its own rule: -0.61445 per site at 1,500 multiplets, no way to -0.6178 by 2,500. Row is free. Log: `log/2026-12-30-X-tj-8x10-h10-sampled-Claude.md`.
