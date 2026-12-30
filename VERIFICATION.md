@@ -5,21 +5,33 @@
 You can work offline after installing the requirements for most states. No submodule or second
 branch needs to be kept up to date.
 
-**Lattice update, December 29.** See [automatic checkpoints, defaults and recovery](#lattice-checkpoints) before launching or continuing a pair.
+## What changed in 2.10.0
 
-**Trained gas update, December 29.** See the [block timing and cost model](audit/trained-gas/README.md).
-The [trained-state experiments](https://github.com/jjoshua2/verifier/pull/15) changed no scoring files.
-The [accelerated draft](https://github.com/jjoshua2/verifier/pull/14) incorporates
-[fcc moves](https://github.com/jjoshua2/verifier/pull/16),
-[parallel kinetic checks](https://github.com/jjoshua2/verifier/pull/17) and
-[selected proposals](https://github.com/jjoshua2/verifier/pull/20) on its own branch.
-The [2.9.1 conflict resolution](https://github.com/jjoshua2/verifier/pull/21) also targets
-the draft. These changes remain outside the pin. The [113-electron rounds crystal](audit/heg113/README.md)
-requires its own evaluator. The [compiler audit](audit/heg113/PRECISION.md) found
-a wrong sampling distribution even in an old double build. Use packaged JAX
-as an independent reference for both sampling and local energies. At `3f0ce291`
-the gas draft automatically selects a supported kernel. `--plain` disables it.
-Do not pass draft flags to the bundled verifier. Report total pair time through the final checks.
+Use [research-stable 248067cf](https://github.com/jjoshua2/verifier/commit/248067cfa4da20afa2d92c50c1670c1254aa2b9b) for new research runs.
+Keep the exact starting revision for [interrupted and active pairs](#lattice-checkpoints).
+See the [integration report](log/2026-12-29-X-verifier-six-pr-integration-Codex.md) and [runtime guide](verifier/RESEARCH.md).
+
+| Input | Default and checks |
+|---|---|
+| HEG2D and HEG3D | The verifier selects workers and uses a compiled kernel on supported CPU states. Inspect `speedups`, `heg_kernel.check` and the closing kinetic comparison in both cards. A fallback can leave only one sampler accelerated. |
+| Crowded gas starts | Both ordinary and accelerated scores probe for hidden probability mass. Hidden weight fails. A borderline or unavailable check warns. A failed fast walk is retried with the packaged state. Keep the diagnostic and any fallback reason. `--plain` keeps this gate. `--no-heg-crowding` explicitly skips it and records a warning. |
+| Spin states | Guided burn defers unused determinant work and counts startup once in the forecast. The sweep count, movement gates and production target are unchanged. |
+| Sampled lattice states | Independent local energies omit zero-weight padding and adapt the number of rows per call. Inspect `speedups.energy_check` and the reason growth stopped. |
+| Hydrogen in a Gaussian basis | For sampled states use `--orbitals FILE.npz` to bind the state orbitals. MPS files carry their own orbitals. A larger basis can use at most 128 active orbitals. A second cut checks the contraction if it fits. Its omission and skipped sampling checks warn. Sampling covers at most 80 active orbitals. No hydrogen MPS variance. |
+| MPS variance | Where applicable, equal channels in the squared operator are combined and checked against the full operator on a product state. Disagreement falls back. Inspect the variance cost and `speedups.variance_operator` if present. |
+
+**Reading gas results.** A successful accelerated pair can have `passed: true` with
+`mode: accelerated`, `verified: false` and `claim_ready: false`. Both accelerated samplers can use
+the same forward Laplacian with independent packaged checks. Preserve that distinction even after a pass.
+For standard research evidence from a supported gas, start a fresh pair with `--plain` and omit
+`--heg-workers`. Never switch a live job. Review both crowded-start verdicts and any spared rows.
+The upstream rehearsal pin stays fixed.
+
+See the [trained-state timings](audit/trained-gas/README.md) and the [gas implementation](https://github.com/jjoshua2/verifier/pull/14).
+The [113-electron rounds crystal](audit/heg113/README.md) requires its own evaluator.
+The [compiler audit](audit/heg113/PRECISION.md) found a wrong sampling distribution even in an old
+double build. Use packaged JAX as an independent reference for both sampling and local energies.
+Report total pair time through the final checks.
 
 **Offline experiments, December 29.** The [signed fcc cache and Ewald checks](audit/incremental/README.md)
 and [held-out variance tests](audit/variance/README.md) are available in the verifier fork at
@@ -83,8 +95,8 @@ one assembled from several pull requests, belongs under research even if the bas
 
 ## Lattice checkpoints
 
-Use the [integrated pin c33ce403](https://github.com/jjoshua2/verifier/commit/c33ce403b20e71c6776f03eab727efa4cd9f1f0a) for new work.
-The version label still reads 2.9.1. Record the full revision from `verify.py --pins`.
+Check the full revision with `verify.py --pins` and retain it until both samplers finish.
+The checkpoint protocol was integrated at `c33ce403`. The original
 [Integration results](log/2026-12-29-X-verifier-fast-resume-integration-Codex.md) and [recovery details](verifier/RESEARCH.md#continue-a-stopped-lattice-run)
 cover [#19](https://github.com/jjoshua2/verifier/pull/19), [#22](https://github.com/jjoshua2/verifier/pull/22),
 [#26](https://github.com/jjoshua2/verifier/pull/26) and [#27](https://github.com/jjoshua2/verifier/pull/27).
@@ -115,7 +127,9 @@ observed sweep 4 with no checkpoint. See the [new pair reservation](claims/X-spi
 The [current pair](claims/X-spin-634-fast-resume-pair.md) started on `c33ce403`. Its
 [first checkpoint](audit/spin-634-fast-resume/first-save.json) is at sweep 4.
 The [first warm save](audit/spin-634-fast-resume/warm-68.json) at sweep 68 passed readback.
-The next scheduled guided save is at 132. A gap between reports does not establish that
+After a confirmed interruption the runner continued from that checkpoint. The
+[save at 132](audit/spin-634-fast-resume/warm-132.json) confirms the single resume at sweep 68.
+Every ladder now shows physical changes. Assess mixing separately from movement. A gap between reports does not establish that
 the process stopped. Check for a verdict and an active scorer before repeating a command.
 
 | Observation | How to read it |
@@ -124,6 +138,7 @@ the process stopped. Check for a verdict and an active scorer before repeating a
 | [145.43 h](audit/spin-634-fast-resume/burn-progress.json) | Cold guide projection only. The original calculation multiplies 511.294 s by 1,024 and counts the same 62.209 s of setup 1,024 times. |
 | 127.76 h | Charge startup once. The first four timed sweeps took 449.086 s, or 112.27 s per sweep. This projection still exceeds the cap and excludes the 16 ordinary sweeps and production. |
 | [62.75 h](audit/spin-634-fast-resume/warm-68.json) | First warm projection on the unchanged live scorer. Sweeps 5–68 took 3,524.92 s, averaging 55.08 s each. At that rate, 27.25 h would remain for the 16 ordinary sweeps, production and all other first-sampler work. This is only one warm interval. |
+| [16.85 h](audit/spin-634-fast-resume/warm-132.json) | Second warm projection on the same verifier. Sweeps 69–132 took 899.39 s, averaging 14.05 s each. If sustained, 73.15 h would remain inside the first 90 h cap. This excludes downtime. |
 
 The first chunk includes a full boundary check. Compare warm chunks using differences of
 elapsed time divided by differences of sweep counts. Keep ordinary sweeps and production
@@ -135,7 +150,7 @@ time before extrapolating from a shared machine. Keep active commands frozen.
 
 [Verifier PR 29](https://github.com/jjoshua2/verifier/pull/29) corrects the cold estimate and
 defers unused inverse updates. See the [separate experiment](claims/X-spin-634-lazy-guide.md).
-It is outside the pin. The [longer-deadline regression tests](claims/X-verifier-cpu-deadlines.md)
+It is included in 2.10.0 for new jobs only. The [longer-deadline regression tests](claims/X-verifier-cpu-deadlines.md)
 are a separate job with idle priority.
 
 ## What changed in 2.9.1
@@ -261,7 +276,7 @@ checkpoints. Keep their entry branches fixed.
 ## What changed in 2.6.2
 
 For a fresh CPU run on an expensive HEG state, try four workers with small
-chunks. Use the same settings for both samplers. The default is unchanged.
+chunks. Use the same settings for both samplers. Version 2.10.0 selects workers automatically when omitted.
 
 ```bash
 export JAX_PLATFORMS=cpu OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
@@ -483,6 +498,7 @@ replace the state, parameters and reference arguments with `--mps state.h5`.
   records two seeds before scoring. The runner uses a standard and alternate sampler for sampled
   states. For an MPS, the seeds drive separate checks of the same exact contraction.
 - Read `summary.json`, `entry.json` and both cards. Require exit zero and `passed: true`.
+  Also check `mode` and the entry verdict. [Accelerated pairs](#what-changed-in-2100) have a separate result.
   Check `unreliable_sigma_seeds` and `nonfinite_fields_by_sampler`. The latter lists undefined
   values by JSON Pointer in first and second sampler order. A null diagnostic can occur
   on a small sample. Missing or non-finite energy and uncertainty fail the pair.
@@ -578,7 +594,7 @@ it automatically for Impurity data, `ed-gate`, `lower-bind` and `lower-check`. U
 The first fetch of each pin requires GitHub access. Clean detached checkouts are cached under
 `~/.cache/qmbl-verifier` or `QMBL_VERIFIER_CACHE`. Keep results elsewhere.
 
-This snapshot pairs [research-stable c33ce403](https://github.com/jjoshua2/verifier/commit/c33ce403b20e71c6776f03eab727efa4cd9f1f0a)
+This snapshot pairs [research-stable 248067cf](https://github.com/jjoshua2/verifier/commit/248067cfa4da20afa2d92c50c1670c1254aa2b9b)
 with [QMBL v1.14.3](https://github.com/quantum-many-body-leaderboard/verifier/commit/83528b6fd8fe40032b6ff8f5d33c30b8a3db42be).
 For maintainers, test changes in [the fork](https://github.com/jjoshua2/verifier/tree/research-stable),
 then from the index worktree run the commands below. Review the diff and commit the entire

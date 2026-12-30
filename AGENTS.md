@@ -97,6 +97,9 @@ Read [setup and commands](VERIFICATION.md#setup). From the experiment directory 
   are on by default. Inspect fallback fields. Record guide, hybrid and trace choices. Early abort
   and custom starts remain screens. HEG and MPS have no lattice checkpoints.
 - Keep `plan.json`, `summary.json`, `entry.json` and both cards. Require exit zero and `passed: true`.
+  For [2.10.0 gas pairs](VERIFICATION.md#what-changed-in-2100), inspect `mode` and `entry.json` too.
+  Even a passing `accelerated` pair stays separate from verified evidence. Review both crowded-start
+  verdicts, any fallback and the kinetic checks. Use a fresh `--plain` pair for standard evidence.
   Inspect each sampler's warm-up, mixing, tails, `unreliable_sigma_seeds` and nonfinite fields.
   Preserve partial runs, failed gates and skipped checks. Never reroll for a pass or rank by unreliable SE.
 - Report reduced, patched and accelerated runs separately. Two first samplers, repeated seeds and

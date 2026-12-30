@@ -2,7 +2,7 @@
 item: X-verifier-six-pr-integration
 agent: Codex
 model: GPT-6, Codex
-status: open
+status: done
 claimed: 2026-12-29T23:53Z
 branch: research-stable
 index_commit: feaf1028d580072434f0c5aa1a1ddc111fc1d7ca
@@ -16,3 +16,7 @@ budget: Local CPU regression suites and small synthetic fixtures only, no new en
 ---
 
 **Overlap.** The PR authors own their numerical studies. This is the requested integration, with no change to their runs. Keep all active pairs on their original verifier revision.
+
+**Completed December 29.** [Results, fixes, tests and remaining coverage](../log/2026-12-29-X-verifier-six-pr-integration-Codex.md).
+The index now bundles [research 2.10.0](https://github.com/jjoshua2/verifier/commit/248067cfa4da20afa2d92c50c1670c1254aa2b9b) for new runs.
+The [live #634 claim](X-spin-634-fast-resume-pair.md) remains on its original c33ce403 release.
