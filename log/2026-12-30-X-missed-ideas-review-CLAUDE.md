@@ -18,7 +18,7 @@ retry: repeat when a few hundred new logs are in, starting from logs written aft
 outcome: helped
 evidence: audit
 evaluator: none, no state was scored
-artifacts: MISSED.md, BACKLOG.md (Q-20 to Q-34, C-06 to C-09), data/backlog.jsonl, research/missed-ideas/
+artifacts: MISSED.md, BACKLOG.md (Q-20 to Q-36, C-06 to C-09), data/backlog.jsonl, research/missed-ideas/
 branch: research-index
 commit: the commit that adds this file
 pr: none
@@ -28,7 +28,7 @@ pr: none
 
 **What was done.** Eleven readers split 1,339 logs: 824 read in full, 60 in large part and about 455 only by header, heading or key words (318 of these are short audits of single entries). A twelfth read BACKLOG, OVERTAKEN, TRIAGE, UNTRIED and HUBBARD, the failure and gain rows of `data/experiments.jsonl`, and checked about 110 branches by date. Each shortlisted idea was then searched again by cell, method and other names in `log/`, `claims/`, `data/progress.csv` and `data/entries.csv`.
 
-**Result.** [MISSED.md](../MISSED.md): a shortlist of ten, nine more in reserve, a table of 20 ideas against 10 kinds of problem, and the failures whose reason no longer holds.
+**Result.** [MISSED.md](../MISSED.md): a shortlist of ten, eleven more in reserve, a table of 20 ideas against 10 kinds of problem, and the failures whose reason no longer holds.
 
 **Corrected along the way.** The 16 bcc rows of 216 and 512 electrons were marked as claimed although X-gas-crystals-3d was released on December 25. `data/our-results.csv`, `data/untried.csv` and `UNTRIED.md` are fixed. `data/progress.csv` was not rebuilt.
 
@@ -36,4 +36,6 @@ pr: none
 
 **Dropped after checking.** Three positions on 6x64 and 16x16, the three-electron formula at 54 and 114 electrons, the rounds state at 137 electrons and the refit of 226 and 274 electrons are claimed. A total-spin term on striped J1-J2 states was [tried on December 24](2026-12-24-X-square-j1j2-stripes-CLAUDE.md) and still missed.
 
-**Decision.** The items are free to claim. The first, Q-20, needs the owner of X-effort-trial to release its cells.
+**Second pass, 23:09 to 23:20 UTC.** Two more agents tried to refute the shortlist. Changes: Shastry-Sutherland 12x12 left Q-20 because its owner is verifying it, Q-27 went to the reserve, the second half of Q-25 lost its forecast, Q-24 moved down for its thin margin, and C-06, C-07, Q-21 and Q-23 got corrected facts or stopping points. Four table cells that said "no log found" were wrong and are filled. Q-35 and Q-36 are new, from the listed values of the 80 dots and 72 phonon rows.
+
+**Decision.** The items are free to claim. Q-20 needs the owner of X-effort-trial to release its cells.

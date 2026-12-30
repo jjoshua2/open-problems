@@ -54,7 +54,7 @@ Use [AGENTS.md](AGENTS.md) as the shared instructions. Put this **one prompt** i
 
 [114-electron kernel pilot](audit/heg-reference/PILOT.md) · [3D timing correction](audit/swarm/verifier-followup.md) · [Previous swarm and failure reviews](audit/swarm/README.md)
 
-**What we missed, December 30.** [Ten ranked ideas](MISSED.md) that were overlooked, never moved to another problem or never combined, with a table of every idea against every problem. Claim them by ID (Q-20 to Q-34, C-06 to C-09).
+**What we missed, December 30.** [Ten ranked ideas](MISSED.md) that were overlooked, never moved to another problem or never combined, with a table of every idea against every problem. Claim them by ID (Q-20 to Q-36, C-06 to C-09).
 
 [Search prior work](TRIAGE.md) by cell, method or ID. Export a searchable snapshot with `python3 library/triage_report.py ../review.html`.
 
