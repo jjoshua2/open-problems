@@ -13,7 +13,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {cell: '340', pin: 'ad64f9632e03cc70ce4dae805d6877e5f2b87818'}
+          - {cell: '421', pin: '98068e22addfa3747d9dc2edf0f999c7f6f9f51e'}
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
