@@ -2,7 +2,7 @@
 item: X-Holstein-AP16-M7-joint-interior-rank3-rank4-energy-upper
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T17:23Z
 branch: research-index
 index_commit: fe03c49a71b4a883b823b5fcca8095d882c95164
@@ -16,3 +16,4 @@ budget: 2CPU/20min/1.5GiB author and independent separately. Author estimated <.
 ---
 
 Actual preclaim start/audit 1c0270906550a5c1d17bb3601ca37d74a42be8e202879fbf7f0f3b1d6293b9eb clean, target not untouched/QDot, prior same n3 lower closed in same commit. User approved remaining larger-target effort, exact energy-only scope. No new result before claim.
+Independent exact replay PASS. AP16 joint interior rank3+4 independent secondary exact upper. [Proof](../research/certified-Holstein-AP16-M7-joint-interior-rank34-energy-upper/RESULT.md).

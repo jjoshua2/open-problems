@@ -2928,3 +2928,27 @@ Independent full physical replay PASS, scientific fixed primary −27.5t and str
 | Instance | Physical certified upper | Storage total upper | Witness |
 |---|---:|---:|---|
 | Hubbard/square_36_P_18_4 | -31504438389707027675829550147/42561546336984298690558071612 t/site | -31504438389707027675829550147/1182265176027341630293279767 t | [Exact U4 transfer](research/certified-Hubbard-P36-U4-U2-frozen-support-upper/independent/AUDIT.md) |
+
+## AP16 joint interior rank3+4 independent secondary exact upper (December 30 UTC)
+
+Exact full physical Rayleigh upper −22.557245919697t, strict gain .002335606023t, below fixed .005t material gate; valid secondary improvement; control rank3 gain .000141200951875t, rank4 .002169953199477t, joint advantage .000165652823691t. Exact qPrime/B5/C3/C4 and all G/T via independent raw q5 gather across 30,018,404 representatives and 960,269,310 expanded physical entries, 109824 signed AP CAR hops. Joint k3=2152 k4=−1483 fixed exact Sturm/adjugate roots; both controls and exact full Rayleigh matched. Existing L−23.456t gives width .898754080303t. No new H² variance or lower; inherited full physical parent moments independently audited in prior proof.
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Holstein/chain_16_A_f8_w1_g1.5 | -2215357249955092556798189271973206360810388341579/98210448999031080188771292609103139242247557994 t total | -2215357249955092556798189271973206360810388341579/98210448999031080188771292609103139242247557994 t | [Exact independent proof](research/certified-Holstein-AP16-M7-joint-interior-rank34-energy-upper/RESULT.md) |
+
+## P36 U4 rational AF Slater independent material and stretch PASS (December 30 UTC)
+
+Exact independently verified physical variational upper −28.6149155599t (raw rational in receipts), improvement 1.9673926281t against previously verified fixed support U−26.6475229318 and 1.6838386203t against pending lowkin author candidate. Fixed −27.5t material and −28t stretch pass. Exact K≈−47.0998007367461t, interaction≈18.4848851768386t; staggered expectation m≈.3487588591384, not a ground phase claim. Fixed conservative lower−31.791384 gives width3.1764684401t. Complete 18 momentum pairs per spin and independently exact full 36×36 real-space cyclotomic spin projectors P²=P, Hermitian, trace18, all72 periodic bonds and36 on-site products; malformed seam and denominator rejected. One fixed 80-digit 160-step stationary root proposal, rational ties-away grid2^40; certificate does not depend on minimizer proof. No brute-force Hilbert enumeration, no claim of unrestricted HF global optimum, ground-state magnetic order, FP32 or official record.
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Hubbard/square_36_P_18_4 | -251542716553275925196047643566194015095254051005000510241616797502992884606348917582019737754263391046214961485508476908206372623818533121633574741108259793044294267906258970083199814509/316462153346546585939440961842701809845823261104180002260459557565626249416133033019195144957464073322824422941171189576579017267347119090449687048132625458064027214060391863758956602500 t/site | -251542716553275925196047643566194015095254051005000510241616797502992884606348917582019737754263391046214961485508476908206372623818533121633574741108259793044294267906258970083199814509/8790615370737405164984471162297272495717312808449444507234987710156284706003695361644309582151779814522900637254755266016083812981864419179157973559239596057334089279455329548859905625 t | [Exact independent proof](research/certified-Hubbard-P36-U4-rational-antiferromagnetic-Slater-upper/RESULT.md) |
+
+## P36 U2 compact Ritz independent secondary exact upper (December 30 UTC)
+
+Independent full replay PASS, rigorous exact variational U−41.0366999783t, gain .4115426688326175t relative preceding deeper CI U−40.6251573095. Material −41.1t missed .06330002165t and stretch −41.3t missed: scoped scientific NONWIN with valid secondary upper. Existing L−41.849568 gives rigorous width .8128680217t. All16 complete physical exterior partitions 933,935,480 visits /586,296,552 unique/586,293,240 nonzero, full raw and aggregate SHA/count and residue² byte-identical. Independently proved GMP exact top1,048,576 plus first excluded, order and ties; 15 optimized scalar groups on1,347,056 masks, 4,257,565,994 legal full projection scatters/97,055,350 retained, directed and alternate undirected T match, all15 binary64→integer scalar rounding and exact N/H verified. No variance claim and no large raw disk spill. Author808.535s peak978MiB, peer567.993s peak1060788KiB.
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Hubbard/square_36_P_18_2 | -31106494168172741750041566156998894798699014290801649/27288592665711813151511966961996009681291448230401331 t/site | -124425976672690967000166264627995579194796057163206596/3032065851745757016834662995777334409032383136711259 t | [Exact independent proof](research/certified-Hubbard-P36-U2-compact-residual-shell-Ritz-upper/RESULT.md) |

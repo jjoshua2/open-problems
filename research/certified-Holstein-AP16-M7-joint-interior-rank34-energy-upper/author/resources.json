@@ -1,0 +1,37 @@
+{
+  "initialAvailable": 3563081728,
+  "minAvailable": 3126620160,
+  "monitoredPeakRSS": 373813248,
+  "childPeakRSSKiB": 364920,
+  "wallSeconds": 26.14612630299962,
+  "cpus": [
+    2,
+    3
+  ],
+  "phases": [
+    {
+      "command": [
+        "python3",
+        "prepare.py"
+      ],
+      "exit": 0,
+      "wall": 0.6007957349938806
+    },
+    {
+      "command": [
+        "./interior"
+      ],
+      "exit": 0,
+      "wall": 24.936097149002308
+    },
+    {
+      "command": [
+        "python3",
+        "optimize.py"
+      ],
+      "exit": 0,
+      "wall": 0.6021421999976155
+    }
+  ],
+  "stop": null
+}

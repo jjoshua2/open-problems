@@ -1,0 +1,8 @@
+{
+  "cpu": 7,
+  "elapsed": 0.1021610329989926,
+  "peak_rss_KiB": 8832,
+  "min_host_available_KiB": 4318520,
+  "stop_reason": null,
+  "exit": 0
+}

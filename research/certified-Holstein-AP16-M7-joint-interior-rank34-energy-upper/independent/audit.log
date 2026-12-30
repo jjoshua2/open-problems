@@ -1,0 +1,14 @@
+rank 0 reps 440 expanded 12870
+rank 1 reps 6470 expanded 205920
+rank 2 reps 55030 expanded 1750320
+rank 3 reps 328500 expanded 10501920
+rank 4 reps 1560534 expanded 49884120
+rank 5 reps 6237090 expanded 199536480
+rank 6 reps 21830340 expanded 698377680
+explicit signed hops 109824
+q5 compressed count 8188064 peak 1000000000000
+independently gathered Aq5 and qprime rows 30018404 aq peak 89853132580288 qprime peak 65376501982192768 SHA 92f317eeeaaad3a98efccf0e3a017c9401b91cf1e35ac525c25b22d10deb845e
+B5 independently regenerated 6237090 peak 11821110353620192 SHA ccd112413f37578c7b9cbe5d9e04a1f86a88ffc56798d9edac5b93853cb0d7ce
+C3 independent rows 328500 max 2253186471986561 SHA af7ccf00de7255c4513463e12c84b137f381a3ec6d247caf5f30701cc173c70a
+C4 independent rows 1560534 max 5401191245021639 SHA e167b5f90a78947e4a25383e4f97071e09eaf080cfe2b11b67fc0cb83a51b4c0
+Independent exact pencil complete; all physical alternate contractions agree

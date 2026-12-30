@@ -2,7 +2,7 @@
 item: X-Hubbard-P36-half-U2-compact-residual-shell-Ritz-upper
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T16:57Z
 branch: research-index
 index_commit: dde99bde2e2dcac396cd5c679cdae50c083461e8
@@ -16,3 +16,5 @@ budget: above cap, independent replay mandatory. User requested roughly 2h for b
 ---
 
 Actual latest preclaim audit0adf9f93fa7a009c395cfd840f12888eb8c96cff74d7872b529a59571fe3843b clean, exact U2 not untouched/QDot. Parent independent close and separate TFIM calibration close in same commit. No candidate evaluated preclaim.
+
+Independent exact replay PASS. P36 U2 compact Ritz independent secondary exact upper. [Proof](../research/certified-Hubbard-P36-U2-compact-residual-shell-Ritz-upper/RESULT.md).

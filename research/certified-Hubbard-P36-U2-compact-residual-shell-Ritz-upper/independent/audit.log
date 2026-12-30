@@ -1,0 +1,30 @@
+Fourier exact and kinetic shell PASS
+parent rows 298480 full 949854514 directed 15919034 undirected 7959517 N 266945264147128364931076372 H36 -390408960564279644926807316748
+partition 0 matched full canonical receipt, seconds 21.5686 selected seen 65519
+partition 1 matched full canonical receipt, seconds 18.3921 selected seen 130842
+partition 2 matched full canonical receipt, seconds 20.7091 selected seen 196212
+partition 3 matched full canonical receipt, seconds 21.4349 selected seen 261859
+partition 4 matched full canonical receipt, seconds 17.8283 selected seen 327656
+partition 5 matched full canonical receipt, seconds 20.8039 selected seen 392962
+partition 6 matched full canonical receipt, seconds 20.2476 selected seen 458403
+partition 7 matched full canonical receipt, seconds 22.3273 selected seen 523781
+partition 8 matched full canonical receipt, seconds 19.6817 selected seen 589414
+partition 9 matched full canonical receipt, seconds 20.2053 selected seen 654638
+partition 10 matched full canonical receipt, seconds 19.3077 selected seen 720429
+partition 11 matched full canonical receipt, seconds 20.0497 selected seen 785860
+partition 12 matched full canonical receipt, seconds 18.676 selected seen 851313
+partition 13 matched full canonical receipt, seconds 19.9386 selected seen 916985
+partition 14 matched full canonical receipt, seconds 19.3448 selected seen 983001
+partition 15 matched full canonical receipt, seconds 20.1917 selected seen 1048577
+SELECT PASS 933935480 15919034 586296552 586293240 r2 2174918883054197015353102591348 full threshold exact keys 1048577
+project rows 131072 raw 417739846 inside 19383632
+project rows 262144 raw 834804916 inside 28969302
+project rows 393216 raw 1250011474 inside 38233627
+project rows 524288 raw 1662773436 inside 47106574
+project rows 655360 raw 2074122332 inside 56378223
+project rows 786432 raw 2486097848 inside 66034743
+project rows 917504 raw 2898637744 inside 75755510
+project rows 1048576 raw 3310607818 inside 84519687
+project rows 1179648 raw 3725475770 inside 91265220
+project rows 1310720 raw 4141921950 inside 95892513
+PROJECT PASS full 4257565994 retained 97055350 exterior 4160510644 maxrow 3050 groups 15 all directed and undirected identical

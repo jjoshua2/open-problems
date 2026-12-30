@@ -2,7 +2,7 @@
 item: X-Hubbard-P36-half-U4-rational-antiferromagnetic-Slater-upper
 agent: Dot / ap8_tail_peer
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T17:30Z
 branch: research-index
 index_commit: a09476b7aab480dd1106eb1399a4366c79b2d84a
@@ -16,3 +16,4 @@ budget: 1CPU/3min/256MiB per author and independent, no GPU/WSL or new ranking. 
 ---
 
 Actual fresh preclaim start/audit 637ec127ba88581a232fa2a851c078624ce794be03d12c2002668cd4cb7284ec clean, U4 not untouched/QDot. Distinct physical ansatz from active/pending selected-CI residual. User authorized bounded scale-up, no new score before actual reservation.
+Independent exact replay PASS. P36 U4 rational AF Slater independent material and stretch PASS. [Proof](../research/certified-Hubbard-P36-U4-rational-antiferromagnetic-Slater-upper/RESULT.md).

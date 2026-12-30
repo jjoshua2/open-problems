@@ -1,0 +1,7 @@
+PREFLIGHT rows 30018404 slots 32829720 memory 761256927
+qprime complete 30018404 max 65376501982192768 SHA 92f317eeeaaad3a98efccf0e3a017c9401b91cf1e35ac525c25b22d10deb845e
+B5 fixed bank/hash and exact controls reproduced max 11821110353620192
+signed128 C bound 19296258597602978109 action 3936436753911007534236
+C3 fixed rows 328500 max 2253186471986561 SHA af7ccf00de7255c4513463e12c84b137f381a3ec6d247caf5f30701cc173c70a
+C4 fixed rows 1560534 max 5401191245021639 SHA e167b5f90a78947e4a25383e4f97071e09eaf080cfe2b11b67fc0cb83a51b4c0
+Exact G/T physical pencil and independent cross-contraction identities complete
