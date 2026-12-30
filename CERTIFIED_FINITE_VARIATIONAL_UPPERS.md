@@ -2856,3 +2856,11 @@ Actual P4×4 fixed8+8 U2 with independent exact signed physical 165,636,900 coor
 | Instance | Physical certified upper | Storage total upper | Witness |
 |---|---:|---:|---|
 | Hubbard/square_16_P_8_2 | −1.1260982327625 t/site | −18.017571724200 | Exact full repulsive Rayleigh, [independent audit](research/certified-Hubbard-P16-half-U2-fixed-ground-trial/independent/AUDIT.md) |
+
+## AP16 full rank5 projected residual — independently verified double PASS (December 30 UTC)
+
+Exact complete rank5 6,237,090 rounded residual coefficients and all29,627,964 AB rows, inherited full M8 and δ7 overlap, independent canonical B/AB byte hashes. U−22.530571009756t gain .012219779492 PASS, V .3079271499796275 down23.706251% PASS;25% stretch NONWIN. No support increase or lower. [Proof](research/certified-Holstein-AP16-M6-full-rank5-residual/RESULT.md).
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Holstein/chain_16_A_f8_w1_g1.5 | −22.530571009756 t total | −22.530571009756 | Exact full projected residual Rayleigh, [independent audit](research/certified-Holstein-AP16-M6-full-rank5-residual/independent/AUDIT.md) |

@@ -1,0 +1,35 @@
+--- prior-PA-basis.py	2026-12-30 07:18:21.357017358 -0500
++++ basis.py	2026-12-30 07:18:21.387857794 -0500
+@@ -8,7 +8,7 @@
+  p=[];s=[]
+  for i in range(N):
+   x=i%4;y=i//4;xx=3-x if rx else x;yy=3-y if ry else y
+-  p.append(idx(xx+a,yy+b));s.append((-1)**((yy+b)//4))
++  p.append(idx(xx+a,yy+b));s.append(1)
+  return tuple(p),tuple(s)
+ sp={g:transform(*g) for g in G}
+ def wedge(mask,g):
+@@ -19,7 +19,7 @@
+ bonds={}
+ for x,y in it.product(range(4),repeat=2):
+  a=idx(x,y)
+- for b,z in [(idx(x+1,y),-1),(idx(x,y+1),1 if y==3 else -1)]:
++ for b,z in [(idx(x+1,y),-1),(idx(x,y+1),-1)]:
+   key=tuple(sorted([a,b]));assert key not in bonds;bonds[key]=z
+ assert len(bonds)==32
+ for p,s in sp.values():
+@@ -67,7 +67,7 @@
+  valid=np.all((T[gs]!=np.arange(d)[None,:])|(sign[gs]*sign[gs,u,None]>0),axis=0)
+  total+=int(np.sum(valid[vs]));unsigned+=len(vs)
+  mapbytes+=d*5
+-assert total==d00
++assert total==d00==2593116
+ print('up reps',len(up),'stabilizer dist',stabilizer_dist,'unsigned pairs',unsigned,'sign-compatible',total,'compressed 32bit rep+sign table bytes',len(up)*d*4)
+ # independent signed CAR hop census for p=8 incl seams, degrees
+ hcount=0;degrees=[];Hs=[]
+@@ -125,4 +125,4 @@
+  blocks[str((i,j))]={'rank':rank,'selected_support_terms':support,'chosen_indices':chosen}
+ print('all 25 exact rational matrix-unit ranks verified, 283 orbits each; compression lookup terms for both matrices each',total_terms)
+ open('projector-bases.json','w').write(json.dumps(blocks,separators=(',',':'),default=int))
+-print('whole census elapsed',time.monotonic()-start,'rss',resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
++print('whole periodic census elapsed',time.monotonic()-start,'rss',resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)

@@ -9030,3 +9030,11 @@ Actual signed PA4x4 fixed8+8 U8 sourceaa8df537a3dfb01dc9c90adf939a522f44329009, 
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Hubbard/square_16_PA_8_8 | -0.5399194471500625 t/site | -8.638711154401 | HUBBARD-PA16-HALF-U8-CONE-FP32 | ready; independently verified full signed matrix residual and all25 PSD blocks |
+
+## Literal periodic half-filled P16 U2 exact matrix cone FP32 ground enclosure (December 30 UTC)
+
+Actual P4x4 fixed8+8 U2 sourceec2a26f5ccf41df4d363f149e26c3c6eb4691301. Fixed attractive ell−34.017571824200 and exact down-PH shift+16. Independently rebuilt P all25 W matrix units and character multiplicities, symmetric idempotent and independent mod65519 selected ranks, full165,636,900 C/R coordinates and88,517,824 visits; residual Frobenius²<.0001, all25 exact C blocks positive. Strict positive G gives L−18.017571824200 with prior U−18.017571724200, width1e−7t unique binary32. Original −18.018 gate NONWIN preserved and now rigorously impossible. No official score or phase/excitation claim. [Proof](research/certified-Hubbard-P16-half-U2-cone-FP32/RESULT.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Hubbard/square_16_P_8_2 | -1.1260982390125 t/site | -18.017571824200 | HUBBARD-P16-HALF-U2-CONE-FP32 | ready; independently verified full periodic matrix residual and newly certified all25 PSD blocks |

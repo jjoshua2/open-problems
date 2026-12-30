@@ -2,7 +2,7 @@
 item: X-Hubbard-P16-half-U2-cone-FP32
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T12:16Z
 branch: research-index
 index_commit: 8665db0b3cfd4ea4ba6916715203b6313017fabc
@@ -16,3 +16,5 @@ budget: 2CPU/30min/3GiB, exact resource and overflow preflight, no full dense C/
 ---
 
 Actual auditca517ed92500d28f1172781634b3e0d12439758560379fee68809da55b6f2aea clean. P ground peer manifest6ca6dfb7070e4806e811415567ac0fb89651d1a614e8824554d9a22dc5e0ac1d and frozen q/ab checked. Archive exact trial and fixed nonwin with claim. First literal P geometry cone, no retrospective gate rescue.
+
+**Done:** independent periodic-specific all25 exact W and block PSD, full C/R PASS; E0 [−18.017571824200,−18.017571724200]t width1e−7 unique FP32, original energy threshold NONWIN and impossible by L.

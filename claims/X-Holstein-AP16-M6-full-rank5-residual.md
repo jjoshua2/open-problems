@@ -2,7 +2,7 @@
 item: X-Holstein-AP16-M6-full-rank5-residual
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T12:15Z
 branch: research-index
 index_commit: 786b895aa52c2a5c4c774e51f788d3668bacf022
@@ -16,3 +16,5 @@ budget: 2CPU/30min/3.5GiB; preflight complete counts, M6 compact index, B signed
 ---
 
 Current actual audit27da1821c40e0138b79d4b8bf942de6adaa8983fe03b6104a19f2ae4abbb56ef clean. Design only before claim, no candidate/ranking run. Prior sparse material energy NONWIN preserved, rank5 projection explores interior error, not another rank7 K scan.
+
+**Done:** independent exact B and AB byte hashes and full 21 bilinears PASS; U−22.530571009756 gain .012219779492 PASS, V .3079271499796275 down23.706251% PASS, 25% stretch NONWIN. No support enlargement or lower.
