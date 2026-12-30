@@ -9,6 +9,7 @@ import sys
 ROOT=Path('work/window21')
 OUT=Path('window21/data')
 REV='9d3ac1701450cee06016a8e7cb9c863ca7537dc0'
+LATEST='c33ce403b20e71c6776f03eab727efa4cd9f1f0a'
 UPSTREAM='83528b6fd8fe40032b6ff8f5d33c30b8a3db42be'
 
 
@@ -42,7 +43,8 @@ def archive(name,relative,state,file,seeds,upstream=False,reference=None):
     instance=read(OUT/'instance30.json')
     digest=hashlib.sha256(json.dumps(instance,sort_keys=True,separators=(',',':')).encode()).hexdigest()
     provenance=plan['provenance']
-    assert provenance['verifier_commit']==(UPSTREAM if upstream else REV)
+    expected=LATEST if name=='pairstarFine' else REV
+    assert provenance['verifier_commit']==(UPSTREAM if upstream else expected)
     assert provenance['instance_sha256']==digest
     assert provenance['checkpoint_sha256']==sha(file) and provenance['state_file_sha256']==sha(state)
     assert provenance['kernel_sha256'] is None
