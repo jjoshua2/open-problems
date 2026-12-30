@@ -93,6 +93,19 @@
    "checkpoint": "https://github.com/jjoshua2/qmbl-artifacts/releases/download/v2026.12-tj-cylinder-mps/tj616_D1800.msgpack",
    "code": "https://github.com/jjoshua2/qmbl-artifacts/tree/c75753cfbc997b89b3b19f4e79b3bf8b753c29fa/tj-cylinder-mps",
    "asset": "tj616_D1800.msgpack"
+  },
+  {
+   "group": "others",
+   "branch": "submit-hubbard-8x48-176-response-carried-20261229",
+   "meta": "submissions/Hubbard/rectangular-8x48_384_P_176_8/2026-12-30_jjoshua2_propagator-backflow-response-carried/metadata.yaml",
+   "title": "Hubbard/rectangular-8x48_384_P_176_8: propagator backflow with two-body response, carried from a small cell",
+   "body": "**Instance:** Hubbard/rectangular-8x48_384_P_176_8\n**System:** Propagator backflow with two-body response, carried from a small cell (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.681323 ± 0.000015 per site. There is no listed variational value on this cell; the listed constrained-path AFQMC value is -0.6854 ± 0.0002, a projection and not an upper bound. It improves on our open entry #220, a state of the same form at -0.681030 ± 0.000015. #220 stays open and is not changed.\n\nOne determinant for both spins on a stripe, moved by a field and a hopping kernel that depend on the occupations, times pair factors and a linear two-body response (after #118 and our #225). It was trained mostly on a 6x16 cell with the same share of holes, then carried to 8x48 and trained there for 34 steps.\n\nThe energy combines two runs on our own machine, one with each of the verifier's two samplers, 131,072 samples each, which agree within 0.6 standard errors. They used our fork's research verifier (2.7.1, based on v1.14.3), not QMBL's own release. Both qualify, with warnings about slow mixing and, in the first, tails.\n\n**One of three earlier runs failed a test.** Its energy was the same, but its last half is lower than its first tenth by 3.7 standard errors, and the thermalisation gate allows 3. The other four runs pass that gate with |z| below 0.4. The README lists all five.\n\nQMBL has not measured this state, and it was never run on a GPU. We expect about 2 to 3.5 hours for one measurement on an A100, which is an estimate and not a timing.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It improves on #220 with another state, and #220 is left as it is.\n",
+   "instance": "Hubbard/rectangular-8x48_384_P_176_8",
+   "system": "Propagator backflow with two-body response, carried from a small cell (Claude Code)",
+   "energy": "-0.681323",
+   "sha256": "b5e6deffdeac7b4a8600200edebe336b7ec973bfed23c804f2ef849f7a50ec1c",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/f693a8943ae9f45374505c0d12c4cd5721691ab2/research/hubbard-response-carried/entry/8x48/state.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/da59803c8b4d722d0ae10e5f52eab94fd3c4d79c"
   }
  ],
  "pages": [],
