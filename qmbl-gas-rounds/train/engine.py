@@ -20,9 +20,17 @@ i4 = lambda a: np.ascontiguousarray(a, np.int32)
 
 
 def library(dim, real='float'):
-    src, lib = os.path.join(HERE, 'engine.cpp'), os.path.join(HERE, f'libgas{dim}{real[0]}.so')
+    if real not in ('float', 'double'):
+        raise ValueError(f'unknown precision {real!r}')
+    # Never reuse either fast-math binary when only the Python flags changed.
+    suffix = 'f-strict' if real == 'float' else 'd-strict'
+    src, lib = os.path.join(HERE, 'engine.cpp'), os.path.join(HERE, f'libgas{dim}{suffix}.so')
     if not os.path.exists(lib) or os.path.getmtime(lib) < os.path.getmtime(src):
-        flags = '-O3 -march=native -ffast-math -fopenmp -shared -fPIC -fno-gnu-unique'.split()  # the last one: else the 2D and the 3D library share static variables of different size in one process
+        # Fast math also broke log amplitudes and double kinetics on BCC.
+        # Match the build tested against the packaged JAX state in both dimensions.
+        opt = '-O3' if real == 'float' else '-O2'
+        flags = [opt, '-march=native', '-fno-math-errno', '-fno-strict-aliasing',
+                 '-fopenmp', '-shared', '-fPIC', '-fno-gnu-unique']
         subprocess.run(['g++', *flags, f'-DDIM={dim}', f'-DREAL={real}', src, '-o', lib + f'.{os.getpid()}'], check=True)
         os.replace(lib + f'.{os.getpid()}', lib)
     l = C.CDLL(lib)
@@ -167,7 +175,11 @@ def seen(p, stars, wide=1.0):
 
 
 class Engine:
-    def __init__(s, instance, p, real='float'):
+    def __init__(s, instance, p, real=None):
+        # The second-order liquid can have large float cancellation even
+        # with conservative flags. Explicit precision still works for probes.
+        if real is None:
+            real = 'double' if 'P2' in p and np.size(p['P2']) else 'float'
         q, s.instance = instance['params'], instance
         s.nup, s.n, s.rs = int(q['N_up']), int(q['N_up']) + int(q['N_dn']), float(q['rs'])
         c = s.cell = Cell(instance['lattice'], s.n)
