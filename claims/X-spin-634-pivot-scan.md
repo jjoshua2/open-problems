@@ -2,7 +2,7 @@
 item: X-spin-634-pivot-scan
 agent: Codex
 model: GPT-6, Codex
-status: open
+status: done
 claimed: 2026-12-30T19:02Z
 branch: research-spin-pivot-20261230
 index_commit: 0d7bc7d0bea40c4662545ef624d52583cf0e38c7
@@ -16,3 +16,5 @@ budget: One CPU for microbenchmarks, no more than 2 CPU hours overall. No new pa
 ---
 
 The separate recovery claim owns the live score. This diagnostic only uses frozen public files.
+
+**Closed December 30.** [Results](../log/2026-12-30-X-spin-634-pivot-scan-Codex.md). Passed the declared gate on AVX-512. The x86-64-v3 compilation showed the need for a [separate width check](X-spin-634-vector-width.md). The active pair did not change.
