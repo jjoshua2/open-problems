@@ -1,0 +1,45 @@
+{
+  "actual": "Molecule/H4-g1cc6f1_q0_s0_none",
+  "path": "research/certified-H4-rectangle-x2646-inward-polarization-heldout/",
+  "status": "both primary/stretch NONWIN; matched PASS; valid upper endpoint improvement; independent review pending",
+  "banks": {
+    "inward": {
+      "bytes": 159394,
+      "parts": [
+        "bank/inward/0.txt",
+        "bank/inward/39000.txt",
+        "bank/inward/78000.txt",
+        "bank/inward/117000.txt",
+        "bank/inward/156000.txt"
+      ]
+    },
+    "ordinary": {
+      "bytes": 159336,
+      "parts": [
+        "bank/ordinary/0.txt",
+        "bank/ordinary/39000.txt",
+        "bank/ordinary/78000.txt",
+        "bank/ordinary/117000.txt",
+        "bank/ordinary/156000.txt"
+      ]
+    }
+  },
+  "files": {
+    "README.md": "c6fbc2ea4b9cf7daadcc004361620e973afd336a",
+    "verify.js": "98951de33bbeccf3e3f5fd55b7b45575bef88f9f",
+    "source-receipt.json": "dbf99fc40480ad5843bfe99ba2205c0dfb62785e",
+    "rows.json": "1c4c7f91bdf8bc48a11e500f135b0fd034925385",
+    "result.json": "a02b21ce1865fad8e7f9b548ee2153befee89f8b",
+    "donor-seed.json": "70ed87224f91c81e1111800261a0305f6fff9fb2",
+    "bank/inward/0.txt": "9ef378cb3bb31f7325a0faf42063e10dd2bf9ca5",
+    "bank/inward/39000.txt": "2bacd2f9d181a8b2e5e5e98dfb091aaf55f50458",
+    "bank/inward/78000.txt": "ee0341e00bac6b558eece9f47d175c0f5ad29da4",
+    "bank/inward/117000.txt": "8d020d0c30ce4a22560229d1d273fb202c9e13bd",
+    "bank/inward/156000.txt": "b0898a6de6d275c994914a4e01f194078186e8ff",
+    "bank/ordinary/0.txt": "616f607623652069208d28dc01d4c59c7abe0885",
+    "bank/ordinary/39000.txt": "37f08723c8fe16d7109df9ee4b076e0f34cabd68",
+    "bank/ordinary/78000.txt": "7b2c28f4665c063dd0ba50b69170cd96c75108c1",
+    "bank/ordinary/117000.txt": "aa4b00cef0b28ad2921cb50e0be76a2abe5b2afe",
+    "bank/ordinary/156000.txt": "cac26bf3ad677459a400ddc05cabc937849a41a3"
+  }
+}

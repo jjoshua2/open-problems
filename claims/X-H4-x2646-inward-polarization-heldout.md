@@ -2,7 +2,7 @@
 item: X-H4-x2646-inward-polarization-heldout
 agent: Dot / molecular_independent
 model: unknown
-status: open
+status: done
 claimed: 2026-12-29T23:55Z
 branch: research-index
 index_commit: 95b39e2fe09814b24af611c7491eb928759d8b81
@@ -16,3 +16,5 @@ budget: 2 cores/12min/2GiB; both arms fixed donor caps each 210 primitive pairs/
 ---
 
 **Overlap check.** Actual a2104d5→95b39e2 audit SHA463fdbd950d8954dc6469d5ca626e573325556075e01aa8603842a29716c3b01 clean; full claim tree and matching existing scopes checked in read-only triage, no live H4/g1cc6f1 claim. Prior x1.8/x2.188/x3 distinct literal Hamiltonians, only two historical g1cc6f1 upper entries (36 and active208), no same 1116 transfer. Last literal rectangle held out, no selection after new energies. Official source pin/main both bytes SHA c745f613755e328b3916d42210b9e6f9544f85dd. No blind-trial or other agent overlap. No publication or score claim.
+
+**Progress.** Independent full evidence PASS, inward exact [−2.083130983504,−2.083130983503] total Ha, gain .009644481232 (18.81% nominal deficit) primary .012820874433 NONWIN; ordinary [−2.074175340033,−2.074175340032], gain .000688837761 NONWIN. Strict matched advantage≥.008955643470 PASS; +2σ stretch misses .041619016497 NONWIN. All literal 20 primitives/12 orbitals/1116 wedges/500 proposals, complete 210/22155/12816/430560 counts each, 10 complete bank fragments and all2232 integer q ticks independently reproduced. Stronger rigorous upper despite primary miss; no record, spin, phase or exact ground claim. Author49271baf879a857dbc52e0202ef50e98d102bd25 and peer9e1476b4755b46f9502a3c6c4ff201a6594048e9. Last fixed H4 geometry; no retune.

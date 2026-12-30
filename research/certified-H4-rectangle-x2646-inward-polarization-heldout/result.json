@@ -1,0 +1,57 @@
+{
+  "E": [
+    [
+      "-2083130983504",
+      "-2083130983503"
+    ],
+    [
+      "-2074175340033",
+      "-2074175340032"
+    ]
+  ],
+  "gains": [
+    "9644481232",
+    "688837761"
+  ],
+  "primary": "12820874433",
+  "primaryPass": [
+    false,
+    false
+  ],
+  "matched": "8955643470",
+  "matchedPass": true,
+  "stretchPass": [
+    false,
+    false
+  ],
+  "remainingNominal": "41639016497",
+  "remaining2Sigma": "41619016497",
+  "wall_seconds": 109.66,
+  "environment": "Hosted V8 single isolate; RSS/physical CPU telemetry unavailable; estimated retained matrix banks and numeric sparse topology well below 2GiB",
+  "counts": [
+    {
+      "primitives": 20,
+      "pairs": 210,
+      "primitiveERIs": 22155,
+      "states": 1116,
+      "one": 12816,
+      "two": 430560,
+      "proposal": {
+        "shift": 13.472679986986364,
+        "iterations": 500
+      }
+    },
+    {
+      "primitives": 20,
+      "pairs": 210,
+      "primitiveERIs": 22155,
+      "states": 1116,
+      "one": 12816,
+      "two": 430560,
+      "proposal": {
+        "shift": 21.59877424233388,
+        "iterations": 500
+      }
+    }
+  ]
+}

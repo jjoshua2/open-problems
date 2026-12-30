@@ -1,0 +1,33 @@
+{
+  "path": "research/certified-H4-rectangle-x2646-inward-polarization-heldout/independent/",
+  "author": "49271baf879a857dbc52e0202ef50e98d102bd25",
+  "claim": "84e6ac9a942531b7547545873a3bfbc7106821e5",
+  "donor": "6ec9479a9f0d4866fb23730d5534cfed9c066576",
+  "donorPeer": "7c38f0463951d4c7b491987aec799e019826a7dc",
+  "priorAudit": "30a45c8551173301b8da97fb5402832489e9b36b",
+  "files": {
+    "README.md": "ae39f18ec68aa830593b0447a5d6927163af59c9",
+    "alternate.js": "1b363e6cd63b089dc96c99713b3650c5bb777ccd",
+    "rows.json": "d89aa964174331fd9f3755d24976f3d2839b13c2",
+    "source.json": "c745f613755e328b3916d42210b9e6f9544f85dd"
+  },
+  "authorFiles": {
+    "README.md": "c6fbc2ea4b9cf7daadcc004361620e973afd336a",
+    "verify.js": "98951de33bbeccf3e3f5fd55b7b45575bef88f9f",
+    "source-receipt.json": "dbf99fc40480ad5843bfe99ba2205c0dfb62785e",
+    "rows.json": "1c4c7f91bdf8bc48a11e500f135b0fd034925385",
+    "result.json": "a02b21ce1865fad8e7f9b548ee2153befee89f8b",
+    "donor-seed.json": "70ed87224f91c81e1111800261a0305f6fff9fb2",
+    "bank/inward/0.txt": "9ef378cb3bb31f7325a0faf42063e10dd2bf9ca5",
+    "bank/inward/39000.txt": "2bacd2f9d181a8b2e5e5e98dfb091aaf55f50458",
+    "bank/inward/78000.txt": "ee0341e00bac6b558eece9f47d175c0f5ad29da4",
+    "bank/inward/117000.txt": "8d020d0c30ce4a22560229d1d273fb202c9e13bd",
+    "bank/inward/156000.txt": "b0898a6de6d275c994914a4e01f194078186e8ff",
+    "bank/ordinary/0.txt": "616f607623652069208d28dc01d4c59c7abe0885",
+    "bank/ordinary/39000.txt": "37f08723c8fe16d7109df9ee4b076e0f34cabd68",
+    "bank/ordinary/78000.txt": "7b2c28f4665c063dd0ba50b69170cd96c75108c1",
+    "bank/ordinary/117000.txt": "aa4b00cef0b28ad2921cb50e0be76a2abe5b2afe",
+    "bank/ordinary/156000.txt": "cac26bf3ad677459a400ddc05cabc937849a41a3"
+  },
+  "decision": "FULL PASS verification; both material primary NONWIN, matched PASS, nominal stretch NONWIN; valid exact physical U endpoint gain only."
+}

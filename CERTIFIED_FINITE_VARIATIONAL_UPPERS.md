@@ -2601,3 +2601,12 @@ Actual Holstein/chain_30_P_f1_w0.5_g1.14891, periodic30 single spinless electron
 | Instance | Physical certified upper | Storage total upper | Witness |
 |---|---:|---:|---|
 | Holstein/chain_30_P_f1_w0.5_g1.14891 | −3.151794180920 t total/electron | −3.151794180920 | Exact full gen21 residual nested rank4, independently verified |
+
+
+## H4 rectangle x2.646 × 2.4 bohr: final literal held-out inward-polarization transfer (December 30 UTC)
+
+Actual `Molecule/H4-g1cc6f1_q0_s0_none`, neutral2+2 full all-electron BO, all six nuclear pairs, literal pin and current source SHA c745f613755e328b3916d42210b9e6f9544f85dd. Strongest previous independent two-scale 208-wedge U−2.073486502271 total Ha. Fixed no-retune donor inward quarter-shifted α=.5 vs matched unshifted, 20 primitives/12 orbitals/1116 wedges/500 steps each. Exact inward [−2.083130983504,−2.083130983503] Ha, new upper gain .009644481232 (18.81% nominal VMC deficit) below primary .012820874433 NONWIN; unshifted [−2.074175340033,−2.074175340032], gain .000688837761 NONWIN. Strict matched advantage≥.008955643470 Ha passes .001. Nominal VMC−2.12477±.00001 and projected LR-DMC−2.1257±.0001 still stronger; +2σ stretch−2.12475 miss .041619016497 NONWIN. Independently exact complete 210 pairs/22155 ERIs/12816 onebody/430560 ordered two-body CAR per arm, 10 complete bank fragments, 85-digit alternative arithmetic and all2232 integer proposal ticks replicate. Explicit feasible full-domain upper supersedes old U despite missed primary gate. No nesting, pure spin, ground minimum, phase or record. [Independent FULL PASS](research/certified-H4-rectangle-x2646-inward-polarization-heldout/independent/README.md).
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Molecule/H4-g1cc6f1_q0_s0_none | −2.083130983503/4 Ha/e | −2083130983503/1000000000000 = −2.083130983503 Ha total | Full fixed 1116-wedge inward trial, independently verified |
