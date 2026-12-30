@@ -176,6 +176,6 @@ Written on 2026-12-30 (06:35 UTC) before any training. 60+60 electrons. The stri
 
 **Outcome of F19: failed.** After 40 training steps the state without stripes has -0.66612 on 5,120 samples, level with the stripe before the response. The first fit gains 0.0039(4) on held-out chains and gives -0.66992(26) on 5,120 direct samples, 0.0011(4) below the stripe at the same stage. After a second fit (326 coefficients, regulator 1) 10,240 fresh samples give -0.66972(17): the gain of 0.0005 on held-out chains did not show up in direct sampling. Against the verified stripe state with the energy factor, -0.66863(12), the difference is -0.0011(2). At 1/6 holes on 12x12 no stripes is lowest at every U tried, 2 to 15.
 
-F19, verifier (same run length): -0.669926(48), qualified, 0.0013(1) below the stripe state with the energy factor.
+F19, verifier (same run length): -0.669926(48), qualified, 0.0013(1) below the stripe state with the energy factor. A second, independent sampler gives -0.669971(49); the two agree to 0.65 standard errors (mean -0.669948(34)) and the pair passes, with a tail warning on both.
 
 F18, a second start (2026-12-30): the tables of the state without stripes trained at U = 10 instead of those of the U = 8 stripe, same field, U set to 8. After 10 and 15 steps -0.7521(3), the same plateau as before (-0.7522), so the run was stopped there. The result of F18 does not hang on the start.
