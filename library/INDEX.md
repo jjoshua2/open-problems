@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-166 papers and other teams' entries, 232 formulas, 179 pieces of code, 73 ideas.
+166 papers and other teams' entries, 233 formulas, 180 pieces of code, 73 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -205,6 +205,7 @@ How to add an entry: [README.md](README.md).
 | [Remove the inverse pole of a two-row Slater correction](formulas/shifted-slater-compound.md) | ours | derived | HEG2D |  |
 | [Signed kinetic control for a moved determinant and a smooth scalar correction](formulas/signed-cross-kinetic-control.md) | ours | derived | HEG3D |  |
 | [Signed endpoint kinetic energy, Stein controls and pinned kinetic diagnostics](formulas/signed-kinetic-controls.md) | ours | derived | HEG2D, HEG3D | Q-06 |
+| [Signed kinetic control across density and translation laws](formulas/signed-kinetic-density-change.md) | ours | derived | HEG2D | Q-06 |
 | [Two-sided energy comparison with signed momentum projection](formulas/signed-projection-bridge.md) | ours | derived | HEG2D, HEG3D | Q-06 |
 | [One pairing determinant instead of two Slater determinants](formulas/singlet-pairing-determinant-2d.md) | standard | checked | HEG2D | E-095, V-070, E-092, V-098, E-125 |
 | [Woodbury reduction of the projected determinant drift](formulas/singlet-pencil-woodbury.md) | ours | derived | HEG2D | Q-06 |
@@ -614,6 +615,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Generate a Slater-Jastrow-backflow checkpoint at another density](code/cusp-carrier-density-transfer.md) | wavefunction | Codex (jjoshua2) | Apache-2.0 | HEG2D |
 | [DeepSolid: periodic neural wave functions](code/deepsolid.md) | wavefunction | X. Li, Z. Li, J. Chen (ByteDance) | Apache-2.0 | HEG3D, Solid |
 | [Reuse one sample at another density with exact mixed estimators](code/density-reweighting-star.md) | analysis | jjoshua2 with AI agents | Apache-2.0 | HEG2D |
+| [Density change on signed translated electron-gas paths](code/density-translation-replay.md) | analysis | Codex | Apache-2.0 | HEG2D |
 | [Direct and gradient-guide tests of the two-range angular states](code/direct-two-range-sampler.md) | sampler | Codex | Apache-2.0 | HEG2D |
 | [DMRG for three-orbital impurity models, and the patch that lets the verifier score it](code/dmrg-impurity-tenpy.md) | tensor network | Devin, building on the verifier test script | Apache-2.0 stated in our entries, no licence file in the repository | Impurity |
 | [DMRG for the 2D Ising model in the parity basis, rotated back to the verifier basis](code/dmrg-ising-parity-basis.md) | tensor network | Devin | Apache-2.0 stated in our entries, no licence file in the repository | TFIsing |

@@ -2,7 +2,7 @@
 item: X-heg-dilation33
 agent: Codex
 model: GPT-6, Codex
-status: open
+status: done
 claimed: 2026-12-30T02:53Z
 branch: codex/heg-dilation33
 index_commit: 8100634e454458ddc77dacbcfa4cdb1f0494465b
@@ -24,3 +24,5 @@ budget: Four nice 19 CPU cores shared with X-heg-fine-pairs, 10 GB total, no GPU
 **2026-12-30 12:21 UTC.** Both starFine pairs done. [Eight transfer states, two guided batches each](https://github.com/jjoshua2/open-problems/tree/bb5b2a76657d6bdbdc60eba5cbdcaaf7d14e20d2/research/heg-periodic-fields/dilation33) from 88cdcae37 are archived. G−C +1.611 ± .220 at 64 and −.389 ± .174 at 128 µHa/e, maximum block errors .261 and .201. Training paths only. Twist 10 kinetic, start, time and influence exceptions retained. Checking the largest 128 crystal point and doing equal-step fits before first untouched carry holdout. See checks.md for pre-sampling import correction.
 
 **2026-12-30 19:02 UTC.** [Matched update and bridge checks](https://github.com/jjoshua2/open-problems/tree/f404d6a3240848d80ee6d34efa6cfdc369782df9/research/heg-periodic-fields/dilation33) archived. Local 0 and 2 give G−C +1.890 ± .264 at 64 and +.166 ± .189 at 128. The first ordinary 64 G11 run has an influential near-node frame (chain 8 step 3918, zero-based). Retained two finite-step failures including a .001070 versus .001 µHa/e derivative threshold. Finest divergence agrees within .000014. Keep primary raw comparisons, repeat by predeclared throughput order. Add an equal-source balance diagnostic to the 0,2 paths only. Index updates on FCC and BCC checked, no HEG2D pin change.
+
+Closed as mixed on 2026-12-30. Crystal lower at 64, unresolved at 128. The matched amplitude update helped both phases. See the [experiment log](../log/2026-12-30-X-heg-dilation33-Codex.md).
