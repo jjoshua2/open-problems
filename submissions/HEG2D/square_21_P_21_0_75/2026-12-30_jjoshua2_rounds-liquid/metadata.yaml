@@ -1,0 +1,27 @@
+system: "Liquid in three rounds of backflow"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Claude"
+harness: "Claude Code"
+instance: "HEG2D/square_21_P_21_0_75"
+energy_per_site: -0.01350380
+sigma_per_site: 0.00000005
+sigma_method: "chains"
+samples: 131072
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/3c3cb5b5575f8202af9d9ef60930d1ff5162f7c4/qmbl-gas-rounds"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/3c3cb5b5575f8202af9d9ef60930d1ff5162f7c4/qmbl-gas-rounds/states/HEG2D/square_21_P_21_0_75/params.npz"
+  checkpoint_sha256: "40bf13e2c24436b1a872cdb3e4f23b6ca900536710cf167bd007730f3c776756"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4 CPU cores, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 4
+  notes: "Training takes 4 minutes and the verifier pair about 50 minutes on 4 cores. The start states were trained before."
+paper: null
+date: "2026-12-30"
