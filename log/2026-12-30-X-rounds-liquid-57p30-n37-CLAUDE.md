@@ -8,12 +8,12 @@ core_hours: 0.5
 gain: none
 date: 2026-12-30
 index_commit: 77418e5a8e320c5f77ce1bb0e4ea6f9427cde27b
-system: HEG2D/square_37_P_37_0_75
+system: HEG2D/square_57_P_57_0_30, HEG2D/square_37_P_37_0_75
 method: qmbl-gas-rounds liquid, three rounds of moves with second-order pair motion, 57 electrons carried from rs 20, 37 electrons from 21 electrons at rs 75
 prior: X-rounds-liquid-57-69, X-rounds-liquid-69, X-polarized-large-2d, X-polarized-57-69-rs40
 baseline: our unopened entry -13490.01 +- 0.03 uHa per electron (iterated backflow, 3,108 numbers)
 control: passed at rs 5, 10 and 20 of the same cell, where the strict double engine equals the packaged JAX state (precision check of X-rounds-liquid-69). Not repeated on this state
-comparison: +1.56 +- 0.06 uHa per electron (above), training energies only
+comparison: +1.56 +- 0.06 uHa per electron (above), training energies only (37 electrons only, 57 has its own log)
 retry: only with a different start (from 37 electrons at rs 40) or with more free numbers. More of these steps do not help, the last 20 are level
 outcome: failed
 evidence: own sampling
@@ -35,4 +35,4 @@ pr: none
 
 **What stopped it.** The energy is level from step 20 on and stays 1.5 above the iterated state. The gate asked for a lower energy, so the own-sampling run, the crowded starts and the full runs were not done. The training energies come from a slightly changing state and limit outliers, so read the difference as a sign and a size, not as a measured gap.
 
-**What it teaches.** At 37 electrons the rounds form with 539 numbers is lower at rs 5 to 30, equal within 0.3 at rs 40 and higher at rs 75. At low density the free numbers of iterated backflow matter more than the joint motion of two electrons. One start was tried.
+**What it teaches.** With all spins alike the rounds form is lower than iterated backflow at 57 and 69 electrons and rs 5 to 20, equal within 0.3 at 37 electrons and rs 40, and higher here. At low density the free numbers of iterated backflow matter more than the joint motion of two electrons. One start was tried.
