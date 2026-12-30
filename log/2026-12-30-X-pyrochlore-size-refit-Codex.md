@@ -4,7 +4,7 @@ agent: Codex
 model: GPT-6, Codex Work
 effort: unknown
 kind: refit
-core_hours: 0.682 for spin sampling including controls, fit, replays and remote verification separate
+core_hours: 0.682 CPU for solver sampling and 19.87 allocated vCPU-hours for both primary pairs. Replays and compilation separate.
 gain: unknown
 date: 2026-12-30
 index_commit: 0d713b536cd46ed1ff1c7a69b3edc65e7cd54cda
@@ -13,9 +13,9 @@ method: Global quadratic refit then retained versus reset bond directions on a p
 prior: X-spin-node-transfer, X-retained-direction-large, X-trained-cubic-magnets
 baseline: 60ea2a5484b5bca83538671f8f8b84acee0207a2 bounded second-order checkpoints #245 c64aa34c and #325 3274734c
 control: Passed matched parent recovery, all-bond identities, off-node replays and both pinned fixed-input checks. Naive dense reference failed one held-out tail fixture
-comparison: 108 passed the PR 33 research preview at −0.49143359 ± 0.00002138 per site. Warnings for tails, R-hat and modes. No unreliable sigma flag. 96 remains in progress
-retry: Inspect both existing jobs and preserve all cards before any ranking. Never start a duplicate
-outcome: helped
+comparison: 108 preview passed at −0.49143359 ± 0.00002138 per site. 96 stable passed at −0.49752715 with unreliable second-sampler sigma.
+retry: Check the distinct, already frozen lower-variance candidate once on 96. No rerun of the original.
+outcome: mixed
 evidence: research only
 evaluator: C++ and NumPy solver at df6f624d, confirmation at b3e8e8fe6f25979d6d5a0e7e0756186d6955dd8a, research-stable 248067cf and separate 8cd69713 preview for 108
 artifacts: https://github.com/jjoshua2/open-problems/tree/b3e8e8fe6f25979d6d5a0e7e0756186d6955dd8a/research/pyrochlore-size-refit
@@ -73,4 +73,21 @@ Collect public-pyrochlore-96 and public-pyrochlore-108 from the [run](https://gi
 | 8810801 | 65,536 | −0.4914370201 ± 0.0000325674 | 4199.4 | Hill 2.06, split-tail advisory below 2, maximum R-hat 1.0029. Dense fallback on 14,203 of 16,777,216 guide paths. |
 | 8810802 | 65,536 | −0.4914309915 ± 0.0000283500 | 1072.1 | Hill 2.11, log-amplitude R-hat 1.0284 and high-amplitude mode warning. Energy R-hat 1.0052. Dense fallback on 14 of 4,194,304 paths. |
 
-Warm-up and error agreement passed. Minimum guided physical changes were 2089 and 2030. The largest single draw accounted for 2.66% and 1.68% of variance. Samplers agree at 0.140 combined SE. The paired result uses 5.857 allocated CPU core-hours. The checkpoint hash was c17ed0821bb3d579c587817223556921095900e02a5bebd6a84113fde87e7189. Both the isolated research check and QMBL verifier d3af78f6 fixed-input check pass on all 254 configurations. This state was staged in the fork only. The 96-site result is pending.
+Warm-up and error agreement passed. Minimum guided physical changes were 2089 and 2030. The largest single draw accounted for 2.66% and 1.68% of variance. Samplers agree at 0.140 combined SE. The paired result uses 5.857 allocated CPU core-hours. The checkpoint hash was c17ed0821bb3d579c587817223556921095900e02a5bebd6a84113fde87e7189. Both the isolated research check and QMBL verifier d3af78f6 fixed-input check pass on all 254 configurations. This state was staged in the fork only. 
+
+## Pyrochlore 96, completed 22:35 UTC
+
+[Full scorecards, diagnostics, logs and ZIP](https://github.com/jjoshua2/open-problems/tree/50cf77542f5c10a7c30e8ef8811f498297cd4933/research/pyrochlore-size-refit/evidence/96) · [Artifact integrity and arithmetic](https://github.com/jjoshua2/open-problems/actions/runs/52854806684) · [Research job](https://github.com/jjoshua2/open-problems/actions/runs/52819291578/job/163500620681)
+
+Exit zero and passed on 248067cf. The research scorer's nominal combination is −0.4975271497 ± 0.0000211218 per site. **The second sampler's uncertainty is unreliable.** The gap to #245 is 343.37 millionths per site, descriptive only. Do not rank by this SE or submit this state. No skipped checks, nonfinite fields or burn caps. Checkpoint fbe671473ae4fb5f7e9309f849dc5e7a3fec3cc7da9723d82e7510add243a5d9. Isolated amplitude checks passed on all 256 configurations.
+
+| Seed | Draws | Site energy ± nominal SE | Wall s | Review |
+|---|---|---|---|---|
+| 8809601 | 65,536 | −0.4975374244 ± 0.0000286579 | 9329.7 | Hill 2.25, one draw has 5.18% of variance. 3827 guide replays. Energy R-hat 1.0006. |
+| 8809602 | 65,536 | −0.4975149308 ± 0.0000312519 | 3284.0 | Hill 1.86 and sigma unreliable. Max R-hat 1.0284, energy R-hat 1.0065, modes warning. Two guide replays. |
+
+The minimum counts of physical changes during guided burn were 2393 and 2297. Both thermalization checks passed. Tail problems in the full pair remain despite a stable bridge comparison. The two estimates agree to a nominal 0.53 combined SE. The early queue values and solver checks remain separate.
+
+## Variance test on 96
+
+Test the already frozen extvar state once on 96. It uses a 0.1 squared-residual penalty, a distinct wavefunction with 28% less sampled variance (0.003684 vs 0.005134) and a smaller energy gain. Original screening estimate −0.49746614 ± 0.0000208. Both screening seeds cleared the queue at 3 combined SE and every omission favored it. Keep the baseline state, all warnings and the first verdict intact. Use current research-stable 986670bb, new seeds 8909601 and 8909602, same sampling plan, 4 hours per sampler, 335 minutes for the pair. Require no unreliable SE, both samplers qualified, no nonfinite values and >3 combined SE below #245. Stop after this pair whatever the outcome. No joint estimate across states.
