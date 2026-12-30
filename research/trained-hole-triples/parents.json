@@ -1,0 +1,62 @@
+{
+  "298": {
+    "pin": "4180da403e38d32a2d2a9c30649a10b5dccf0e4c",
+    "state": "research/dense-2d-gas/pair-motion/state.py",
+    "params": "research/dense-2d-gas/pair-motion/params/18b1.npz",
+    "sha": "d4f4b6b98299c708789a7859408c9545859deba6959a9dd9d5b4880337cb50b6",
+    "id": "HEG2D/square_18_P_9_9_1",
+    "bar": -0.25867766,
+    "se": 0.00002331,
+    "listed": -0.1618791710611111,
+    "listse": 0.001243312740972222,
+    "head": "ecc86cab3e3d768bd062998558463304be2ec0e6"
+  },
+  "299": {
+    "pin": "70882605b72a728f454cab336043b096f0e08290",
+    "state": "research/dense-2d-gas/pair-motion/state.py",
+    "params": "research/dense-2d-gas/pair-motion/params/18b2.npz",
+    "sha": "12e55490af91b037a661db3f01f5a2a16faac102f305da1b7ad45669dbe6914b",
+    "id": "HEG2D/square_18_P_9_9_2",
+    "bar": -0.2721684,
+    "se": 0.00000956,
+    "listed": -0.19729486899666665,
+    "listse": 0.0006216563704833333,
+    "head": "d41e7d852e1c4a0ab219689760cfcef3c642aec5"
+  },
+  "340": {
+    "pin": "d9927d9dc12ebdfcc9641e33451fd595c547218d",
+    "state": "qmbl-heg3d-pair-amplitude/state.py",
+    "params": "qmbl-heg3d-pair-amplitude/weights/sc_14_P_7_7_1/params.npz",
+    "sha": "844701b8c3ccd702466de89074d8806ec8f1547340da26bb4a3103f7cbfabe61",
+    "id": "HEG3D/sc_14_P_7_7_1",
+    "bar": 0.5686485,
+    "se": 0.0000079,
+    "listed": 0.5688507142857143,
+    "listse": 0.0000014285714285714286,
+    "head": "38cd9e47cd2e44e9956744693966a7649448aa2f"
+  },
+  "421": {
+    "pin": "8b17511536f6d3f80138b5914a6e3f09a008c558",
+    "state": "research/hubbard-paired-response/8x8_25_8/host_state.py",
+    "params": "research/hubbard-paired-response/8x8_25_8/state.npz",
+    "sha": "8e336be49c7cf8d1728b4dc8ee56f996a06b0db3a2293643d99602665f719d3e",
+    "id": "Hubbard/square_64_P_25_8",
+    "bar": -0.916452,
+    "se": 0.000077,
+    "listed": -0.91590336,
+    "listse": 0.0000457,
+    "head": "1ba9dffbd47be3595f01a647d75e35691b559b71"
+  },
+  "602": {
+    "pin": "86f37b39b871f983e31b547822f3f9068e1af0db",
+    "state": "qmbl-heg3d-pair-amplitude/state.py",
+    "params": "qmbl-heg3d-pair-amplitude/weights/sc_14_P_7_7_2/params.npz",
+    "sha": "b005222ff10dfb33fd5c28cef7d9dbc9be863af1072bf58e10371eef85f015ba",
+    "id": "HEG3D/sc_14_P_7_7_2",
+    "bar": -0.00856184750809388,
+    "se": 0.00001373129575868486,
+    "listed": -0.008427500000000001,
+    "listse": 7.142857142857143e-7,
+    "head": "eb47275c32941795383ad7d14cb1cb5f82ad944a"
+  }
+}
