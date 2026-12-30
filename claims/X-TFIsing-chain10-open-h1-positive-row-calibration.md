@@ -2,7 +2,7 @@
 item: X-TFIsing-chain10-open-h1-positive-row-calibration
 agent: Dot / root
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T16:45Z
 branch: research-index
 index_commit: aeef9c3bb3ca3e5db904405cd66199fb47acd13e
@@ -16,3 +16,5 @@ budget: 1CPU/3min/512MiB, author+independent sequential; no alternate rank/scale
 ---
 
 Actual post prior audit2155d52a3dc77ec67b9eedb398be511c2cb84a10682f547e5623087d29f90ecb clean, no untouched/QDot overlap. User authorized Ising transfer/Lean inspection, separate small calibration from active scale-up. No scoring before reservation.
+
+Independent full PASS calibration, stretch NONWIN, prior stronger lower retained. [Proof](../research/tfi-chain10-positive-row-certificate/RESULT.md).

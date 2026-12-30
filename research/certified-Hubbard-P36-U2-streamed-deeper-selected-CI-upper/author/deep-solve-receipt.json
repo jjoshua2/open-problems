@@ -1,0 +1,22 @@
+{
+  "mode": "deep",
+  "shape": [
+    298480,
+    298480
+  ],
+  "nnz": 16217514,
+  "which": "SA",
+  "k": 1,
+  "ncv": 40,
+  "maxiter": 250,
+  "tol": 1e-10,
+  "first_matvec_seconds": 0.024611360000562854,
+  "matvec_worst_seconds_est": 247.09805440565106,
+  "seconds": 2.920517305996327,
+  "peak_rss_kib": 355344,
+  "numeric_projected_E": -40.625157309517434,
+  "numeric_projected_residual36": 9.104410326378872e-11,
+  "native_sha": "afd274ca83f71586bd7ebb56c61cd9f79591d24e51c700151d3cf92125aaaaa7",
+  "q_sha": "38eada0163752b8d844e174ed234e8ba7e58b831ef55eb718ac1471a1f99eeee",
+  "v0_sha": "23cdf4cbf44802a4b72b59fbf17689692040cbea2de779db29922313ea04e4e1"
+}

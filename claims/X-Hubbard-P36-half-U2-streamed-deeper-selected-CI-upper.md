@@ -2,7 +2,7 @@
 item: X-Hubbard-P36-half-U2-streamed-deeper-selected-CI-upper
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T16:39Z
 branch: research-index
 index_commit: aaff339b88bbf25806f9f88018e517d0f0b14b17
@@ -16,3 +16,5 @@ budget: 2CPU/45min/1.5GiB own/4GiB scratch with preflight adequate storage, aggr
 ---
 
 Actual latest preclaim audit6c8e28108e509aadf1db2c166b8d68804d1ad6701df5a9ee170886d3de20bc7d clean, no untouched/QDot overlap. Parent closed with independent proof in same change; user approved bounded scale-up. No new candidate before reservation.
+
+Independent full PASS, material PASS stretch NONWIN. Certified U−40.6251573095t. [Proof](../research/certified-Hubbard-P36-U2-streamed-deeper-selected-CI-upper/RESULT.md).

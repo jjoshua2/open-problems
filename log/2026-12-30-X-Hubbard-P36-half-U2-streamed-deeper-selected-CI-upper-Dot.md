@@ -1,0 +1,7 @@
+# Periodic 6×6 half-filled Hubbard U/t=2 — deeper selected CI exact upper
+
+Independent full PASS, material gate −40.5t PASS, stretch −41.1t NONWIN. Exact raw Rayleigh total −32534080047023303743900609729/800835792441385094793229116, outward upper −40.6251573095t, improvement .5284282696812274t. Existing rigorous L−41.849568t gives width 1.2244106905t; no FP32 claim. Actual 298,480 K=0 retained configurations, 949,854,514 physical transition visits, 7,959,517 undirected retained transitions. Complete parent residual production 115,099,146 visits, 92,012,969 unique exterior, 92,010,921 nonzero; independently reproduced all64 bucket raw and aggregate hashes, exact ranking through first excluded and tie rounding. Exact N266945264147128364931076372 and H36−390408960564279644926807316748. Author 121.61s peak~347MiB; independent 161.38s peak167680KiB, 2,762,379,504 bytes spill. Author manifest cf5c0a23ce708b3ad3e6860c2764dc5d7c0f9f8bf1841468a17835f6425030d9, witness q38eada0163752b8d844e174ed234e8ba7e58b831ef55eb718ac1471a1f99eeee; independent ed7f4658892b0c68b1906153e21edd5a214735f667b675ffbae0e7548ed9953d.
+
+Restore complete frozen author package: cd author, sha256sum -c DATA_PARTS.sha256, cat evidence.tar.gz.part-* | gzip -dc | tar xf -, sha256sum -c SHA256SUMS. Independent source [AUDIT.md](independent/AUDIT.md). No stochastic score, no phase claim or official record.
+
+[Evidence](../research/certified-Hubbard-P36-U2-streamed-deeper-selected-CI-upper/RESULT.md).
