@@ -9,8 +9,8 @@ gain: none
 date: 2026-12-30
 index_commit: c1955b151a831e027841fe689c59593149d65f90
 system: research verifier, second sampler for spin lattices (single flips or exchanges, no tempering)
-method: 256 chains with 256 samples as claimed, then 1,024 chains with a sample every 4 sweeps, both with 65,536 samples
-prior: X-ising-21-pairs (settled chains of 64 samples give R-hat 1.062 and fail); the spacing is new
+method: 256 chains with 256 samples instead of 1,024 chains with 64 samples, the same 65,536 samples
+prior: X-ising-21-pairs (settled chains of 64 samples give R-hat 1.062 and fail); the variant with 1,024 chains and a sample every 4 sweeps is new and did better
 baseline: jjoshua2/verifier research-stable 986670bb, 1,024 chains, a sample every sweep
 control: passed, the baseline reproduces the failure on settled states with known energies, and five stuck states fail in every layout
 comparison: settled 16-site states go from 0 to 100% passed (Ising pair .20, Heisenberg pair .15), stuck ones stay at 0%; R-hat of the state of #286 falls from 1.0627 to 1.0093 in a screen with a short warm-up
