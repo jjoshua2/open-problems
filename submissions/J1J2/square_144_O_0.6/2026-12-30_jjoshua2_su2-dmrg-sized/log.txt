@@ -1,0 +1,292 @@
+# DMRG (block2, SU(2), 4 threads), continued from our earlier entry, #291: sweep, multiplets, n = with noise, total energy and energy per site (S.S)
+2 800 n E=-269.680177 E/N=-0.468194752 dw=5.27e-05 328s
+3 800   E=-269.700723 E/N=-0.468230422 dw=8.31e-05 434s
+4 1100 n E=-269.861282 E/N=-0.468509170 dw=2.20e-05 673s
+5 1100   E=-269.924475 E/N=-0.468618880 dw=5.59e-05 985s
+6 1100   E=-269.957997 E/N=-0.468677078 dw=7.33e-05 873s
+
+# Final sweeps at the chosen bond sizes: total energies (S.S)
+two-site sweeps at the chosen bonds [-269.957681546598, -269.7181907886589] 572s
+one-site sweeps [-269.7204104089239, -269.72178015823886, -269.72268072044665] 801s
+center 0
+one more [-269.7234094607006] 883s
+energy -269.7234094606998 per site -0.46826980809149277
+packed 4 908s
+
+# multiplets kept at each bond
+1 1 2 3 6 10 20 35 70 126 248 435 731 732 805 757 807 747 795 738 790 738 793 736 836 744 806 746 799 747 800 753 811 773 812 762 843 766 816 777 808 764 806 754 802 749 803 746 834 745 804 748 799 746 799 755 803 761 804 754 835 756 806 762 801 758 800 749 800 748 802 743 831 745 803 749 800 750 798 758 804 761 804 753 836 755 805 764 802 756 799 745 800 744 802 741 834 747 806 752 803 755 809 765 814 775 817 765 843 761 812 773 808 755 801 748 799 745 806 740 836 738 795 738 790 738 794 745 808 756 803 731 730 433 247 126 70 35 20 10 6 3 2 1 1
+
+# build.py
+J1J2-square_144_O_0.6-sized-20261230.h5 1893.4 MB, largest bond 3165, sha256 562efd92d393afc867eba40e3078cf15e88438e10e70e0700e6ea3731942624b 120 s
+
+# research verifier 248067cf, first run
+[mps] J1J2/square_144_O_0.6: J1J2/square_144_O_0.6: 506 pair terms, 0 on-site terms, max D 41; chi_max 3165; <H> needs 38.4 Tflop, 5.12 GB; file 16.7 GB; blocks of Sz (dense: 1.99e+03 Tflop)
+[mps] block contraction layers=1: site 8/144, 0.0 s
+[mps] block contraction layers=1: site 16/144, 10.8 s
+[mps] block contraction layers=1: site 24/144, 28.4 s
+[mps] block contraction layers=1: site 32/144, 45.6 s
+[mps] block contraction layers=1: site 40/144, 64.3 s
+[mps] block contraction layers=1: site 48/144, 82.2 s
+[mps] block contraction layers=1: site 56/144, 100.1 s
+[mps] block contraction layers=1: site 64/144, 118.3 s
+[mps] block contraction layers=1: site 72/144, 135.8 s
+[mps] block contraction layers=1: site 80/144, 153.7 s
+[mps] block contraction layers=1: site 88/144, 172.1 s
+[mps] block contraction layers=1: site 96/144, 189.4 s
+[mps] block contraction layers=1: site 104/144, 207.4 s
+[mps] block contraction layers=1: site 112/144, 226.2 s
+[mps] block contraction layers=1: site 120/144, 243.5 s
+[mps] block contraction layers=1: site 128/144, 260.5 s
+[mps] block contraction layers=1: site 136/144, 270.5 s
+[mps] block contraction layers=1: site 144/144, 270.5 s
+[mps-score] E/site -0.468269808091 (exact contraction), status warn, qualified True; format pass; size pass; real pass; sector pass; stated energy pass; sampling warn
+
+# scorecard, without the lists of sites and bonds
+{
+ "instance_id": "J1J2/square_144_O_0.6",
+ "kind": "mps",
+ "deterministic": true,
+ "seed": 3666964987,
+ "state": "J1J2-square_144_O_0.6-sized.h5",
+ "state_hash": "562efd92d393afc867eba40e3078cf15e88438e10e70e0700e6ea3731942624b",
+ "chi_max": 3165,
+ "dtype": "float64",
+ "local_basis": "spin-half",
+ "producer": "block2 (SU(2) DMRG), expanded with Clebsch-Gordan coefficients",
+ "cost": {
+  "tflop_energy": 38.370198045108,
+  "tflop_variance": 691.53359626576,
+  "gb_energy": 5.11620928,
+  "gb_variance": 39.884864416,
+  "gb_mps": 16.652227968,
+  "chi_max": 3165,
+  "mpo_D_max": 41,
+  "scaling": "flop ~ 4 N chi^3 d D (<H>), 4 N chi^3 d D^2 (<H^2>); memory ~ 2 chi^2 D (<H>), 2 chi^2 D^2 (<H^2>)",
+  "tflop_dense": 1986.600662042464,
+  "gb_dense": 10.253925128,
+  "charges": [
+   "Sz"
+  ],
+  "variance_operator": "809 of 1681 channels",
+  "tflop_variance_dense": 81453.62761590224,
+  "gb_variance_dense": 254.455973448
+ },
+ "mpo": "J1J2/square_144_O_0.6: 506 pair terms, 0 on-site terms, max D 41",
+ "contraction_wall_s": 270.52813534600136,
+ "log_norm": 1.0658141036401503e-14,
+ "sector_deviation": -9.420554752102646e-16,
+ "stated_energy_total": -269.7234094606998,
+ "speedups": {
+  "variance_operator": {
+   "used": true,
+   "channels": "809 of 1681 channels"
+  }
+ },
+ "variance_total": null,
+ "variance_skipped": "<H^2> needs 39.9 GB, 692 Tflop (limit 9.978192672 GB)",
+ "gates": [
+  {
+   "name": "format",
+   "status": "pass",
+   "detail": "144 sites, spin-half, chi_max 3165, float64"
+  },
+  {
+   "name": "size",
+   "status": "pass",
+   "detail": "5.12 GB, 38.4 Tflop"
+  },
+  {
+   "name": "real",
+   "status": "pass",
+   "detail": "Im <H>/<psi|psi> = 0.00e+00"
+  },
+  {
+   "name": "sector",
+   "status": "pass",
+   "detail": "<(S^z_total)^2> = -9.42e-16 (limit 1e-08; the instance's sector is {'Sz': 0.0})"
+  },
+  {
+   "name": "stated energy",
+   "status": "pass",
+   "detail": "verifier -269.723409460700, file -269.723409460700, relative difference 0.00e+00 (limit 1e-08); "
+  },
+  {
+   "name": "sampling",
+   "status": "warn",
+   "detail": "skipped: needs about 8.04 GB > 8.0 GB"
+  }
+ ],
+ "status": "warn",
+ "qualified": true,
+ "energy_total": -269.7234094606998,
+ "sigma_total": 0.0,
+ "energy_per_site": -0.46826980809149277,
+ "sigma_per_site": 0.0,
+ "method": "exact MPS contraction",
+ "wall_s": 433.39776722699753,
+ "n_samples": null,
+ "record": {
+  "energy_total": -269.351519409,
+  "energy_per_site": -0.467624165640625,
+  "method": "DMRG",
+  "bound_type": "variational"
+ },
+ "margin_per_site": 0.0006456424508677708,
+ "verifier": "research 2.10.0 (based on QMBL v1.14.3)",
+ "research": {
+  "instance_sha256": "8ade5c119129210218db67932d4b2d827d2726c9d6f220481b7ce5d031f01f70",
+  "verifier_sha256": "f2ff44ca36e099b01d52ff81a7d985ed9d8d8e7949388caf010b2186f954a86c",
+  "verifier_commit": "248067cfa4da20afa2d92c50c1670c1254aa2b9b",
+  "dependencies": {
+   "python": "3.13.18",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "netket": "3.22.4",
+   "jax": "0.8.3",
+   "jaxlib": "0.8.3",
+   "flax": "0.12.6",
+   "h5py": "3.16.0"
+  },
+  "plain": false,
+  "checkpoint_sha256": "562efd92d393afc867eba40e3078cf15e88438e10e70e0700e6ea3731942624b"
+ },
+ "full_budget": true,
+ "evidence": "research",
+ "__METRIC__": -0.46826980809149277
+}
+
+# research verifier 248067cf, second run
+[mps] J1J2/square_144_O_0.6: J1J2/square_144_O_0.6: 506 pair terms, 0 on-site terms, max D 41; chi_max 3165; <H> needs 38.4 Tflop, 5.12 GB; file 16.7 GB; blocks of Sz (dense: 1.99e+03 Tflop)
+[mps] block contraction layers=1: site 8/144, 0.0 s
+[mps] block contraction layers=1: site 16/144, 10.7 s
+[mps] block contraction layers=1: site 24/144, 27.6 s
+[mps] block contraction layers=1: site 32/144, 45.2 s
+[mps] block contraction layers=1: site 40/144, 64.7 s
+[mps] block contraction layers=1: site 48/144, 82.8 s
+[mps] block contraction layers=1: site 56/144, 100.5 s
+[mps] block contraction layers=1: site 64/144, 118.9 s
+[mps] block contraction layers=1: site 72/144, 137.1 s
+[mps] block contraction layers=1: site 80/144, 154.9 s
+[mps] block contraction layers=1: site 88/144, 173.4 s
+[mps] block contraction layers=1: site 96/144, 191.2 s
+[mps] block contraction layers=1: site 104/144, 209.5 s
+[mps] block contraction layers=1: site 112/144, 228.6 s
+[mps] block contraction layers=1: site 120/144, 246.1 s
+[mps] block contraction layers=1: site 128/144, 263.5 s
+[mps] block contraction layers=1: site 136/144, 273.9 s
+[mps] block contraction layers=1: site 144/144, 273.9 s
+[mps-score] E/site -0.468269808091 (exact contraction), status warn, qualified True; format pass; size pass; real pass; sector pass; stated energy pass; sampling warn
+
+# scorecard, without the lists of sites and bonds
+{
+ "instance_id": "J1J2/square_144_O_0.6",
+ "kind": "mps",
+ "deterministic": true,
+ "seed": 3072854914,
+ "state": "J1J2-square_144_O_0.6-sized.h5",
+ "state_hash": "562efd92d393afc867eba40e3078cf15e88438e10e70e0700e6ea3731942624b",
+ "chi_max": 3165,
+ "dtype": "float64",
+ "local_basis": "spin-half",
+ "producer": "block2 (SU(2) DMRG), expanded with Clebsch-Gordan coefficients",
+ "cost": {
+  "tflop_energy": 38.370198045108,
+  "tflop_variance": 691.53359626576,
+  "gb_energy": 5.11620928,
+  "gb_variance": 39.884864416,
+  "gb_mps": 16.652227968,
+  "chi_max": 3165,
+  "mpo_D_max": 41,
+  "scaling": "flop ~ 4 N chi^3 d D (<H>), 4 N chi^3 d D^2 (<H^2>); memory ~ 2 chi^2 D (<H>), 2 chi^2 D^2 (<H^2>)",
+  "tflop_dense": 1986.600662042464,
+  "gb_dense": 10.253925128,
+  "charges": [
+   "Sz"
+  ],
+  "variance_operator": "809 of 1681 channels",
+  "tflop_variance_dense": 81453.62761590224,
+  "gb_variance_dense": 254.455973448
+ },
+ "mpo": "J1J2/square_144_O_0.6: 506 pair terms, 0 on-site terms, max D 41",
+ "contraction_wall_s": 273.91426334300195,
+ "log_norm": 1.0658141036401503e-14,
+ "sector_deviation": -9.420554752102646e-16,
+ "stated_energy_total": -269.7234094606998,
+ "speedups": {
+  "variance_operator": {
+   "used": true,
+   "channels": "809 of 1681 channels"
+  }
+ },
+ "variance_total": null,
+ "variance_skipped": "<H^2> needs 39.9 GB, 692 Tflop (limit 10.499264672 GB)",
+ "gates": [
+  {
+   "name": "format",
+   "status": "pass",
+   "detail": "144 sites, spin-half, chi_max 3165, float64"
+  },
+  {
+   "name": "size",
+   "status": "pass",
+   "detail": "5.12 GB, 38.4 Tflop"
+  },
+  {
+   "name": "real",
+   "status": "pass",
+   "detail": "Im <H>/<psi|psi> = 0.00e+00"
+  },
+  {
+   "name": "sector",
+   "status": "pass",
+   "detail": "<(S^z_total)^2> = -9.42e-16 (limit 1e-08; the instance's sector is {'Sz': 0.0})"
+  },
+  {
+   "name": "stated energy",
+   "status": "pass",
+   "detail": "verifier -269.723409460700, file -269.723409460700, relative difference 0.00e+00 (limit 1e-08); "
+  },
+  {
+   "name": "sampling",
+   "status": "warn",
+   "detail": "skipped: needs about 8.04 GB > 8.0 GB"
+  }
+ ],
+ "status": "warn",
+ "qualified": true,
+ "energy_total": -269.7234094606998,
+ "sigma_total": 0.0,
+ "energy_per_site": -0.46826980809149277,
+ "sigma_per_site": 0.0,
+ "method": "exact MPS contraction",
+ "wall_s": 436.7352278849976,
+ "n_samples": null,
+ "record": {
+  "energy_total": -269.351519409,
+  "energy_per_site": -0.467624165640625,
+  "method": "DMRG",
+  "bound_type": "variational"
+ },
+ "margin_per_site": 0.0006456424508677708,
+ "verifier": "research 2.10.0 (based on QMBL v1.14.3)",
+ "research": {
+  "instance_sha256": "8ade5c119129210218db67932d4b2d827d2726c9d6f220481b7ce5d031f01f70",
+  "verifier_sha256": "f2ff44ca36e099b01d52ff81a7d985ed9d8d8e7949388caf010b2186f954a86c",
+  "verifier_commit": "248067cfa4da20afa2d92c50c1670c1254aa2b9b",
+  "dependencies": {
+   "python": "3.13.18",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "netket": "3.22.4",
+   "jax": "0.8.3",
+   "jaxlib": "0.8.3",
+   "flax": "0.12.6",
+   "h5py": "3.16.0"
+  },
+  "plain": false,
+  "checkpoint_sha256": "562efd92d393afc867eba40e3078cf15e88438e10e70e0700e6ea3731942624b"
+ },
+ "full_budget": true,
+ "evidence": "research",
+ "__METRIC__": -0.46826980809149277
+}
