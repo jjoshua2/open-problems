@@ -2784,3 +2784,11 @@ Actual signed AP16 fixed8 spinless g1.5, frozen M4 q and one exact residual R=(4
 | Instance | Physical certified upper | Storage total upper | Witness |
 |---|---:|---:|---|
 | Holstein/chain_16_A_f8_w1_g1.5 | −22.407105745654 t total | −22.407105745654 | Exact fixed residual polynomial, [independent audit](research/certified-Holstein-AP16-M4-single-residual/independent/AUDIT.md) |
+
+## PA16 half-filled U2 fixed signed full-lattice Rayleigh ground trial (December 30 UTC)
+
+Actual signed PA 4x4 fixed8+8 U2 t1 source918e620ef279f9c5d1e0cc28f5a4460697eb73c7. Independently expanded all165,636,900 original repulsive physical amplitudes and directly matched all88,473,600 signed row visits and exact moments. **U−20.112711434276t** total or −1.25704446464225/site; exact variance≤2.807846e−18t², residual norm≤1.676e−9t. Existing stochastic GFMC/AFQMC not a certified lower. Upper gate passes, no eigenvalue identity or full lower claimed. [Proof](research/certified-Hubbard-PA16-half-U2-fixed-ground-trial/RESULT.md).
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Hubbard/square_16_PA_8_2 | −1.25704446464225 t/site | −20.112711434276 | Exact full repulsive Rayleigh, [independent audit](research/certified-Hubbard-PA16-half-U2-fixed-ground-trial/independent/AUDIT.md) |

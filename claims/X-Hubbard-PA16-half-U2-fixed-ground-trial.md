@@ -2,7 +2,7 @@
 item: X-Hubbard-PA16-half-U2-fixed-ground-trial
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T11:20Z
 branch: research-index
 index_commit: 3586b8e5d15b87e29d8ca77cd9194ae13f55165d
@@ -16,3 +16,5 @@ budget: 2CPU/30min/3GiB RSS; preflight exact memory/census; if matrix-free 160 s
 ---
 
 Actual audit93bc3e5990061582408ff3eff370aa6c898d6c82a425d5cfc55b8445a15ec6b0 clean; independent structural feasibility archived 3586b8e5. Other U or particle count not reused. No overlap.
+
+**Done:** independent literal physical full repulsive moments PASS, U−20.112711434276t, residual ≤1.676e-9t. Upper gate passes; no lower yet. Separate cone target.
