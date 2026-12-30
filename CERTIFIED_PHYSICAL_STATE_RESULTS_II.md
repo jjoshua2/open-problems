@@ -1552,3 +1552,7 @@ Full signed fixed4 AP8, E0 [−11.388400250125,−11.388397266472]t and class ga
 ## AP8 PC-91501 M18 near-FP32 class-gap refinement (December 30 UTC)
 
 Full AP8 exact E0 [−11.388397462296,−11.388397321937]t; class **[.696790840669,.696790981029]t**, width 1.40360e-7, 95.30% narrower than M16. Independent complete exterior variance, 155,405,250 physical states, inherited invariant pole β=-11.10. [Proof](research/certified-Holstein-AP8-Temple-centered-M18-trial/RESULT.md). User's 1e-7 target narrowly remains open. No new external verdict or phase.
+
+## PC-91501 AP8 FP32-scale certified class-gap solved (December 30 UTC)
+
+Full signed AP8 fixed4, E0 [−11.388397354191,−11.388397323461]t, unchanged exact class scalar yields **[.696790842193,.696790872924]t**, width **3.0731e-8t**. Independent exact literal full 217,567,350 states incl complete rank20 exterior, all126 per-rank aggregates, fixed dyadic residual and sector pole. The user's 1e-7t target passed, original PC-91501 .01t target significantly exceeded; external submission/acceptance pending. Ground uniquely rounded binary32; class-gap width target only. [Independent exact proof](research/certified-Holstein-AP8-FP32-residual/RESULT.md). No phase or global physical excitation claim.

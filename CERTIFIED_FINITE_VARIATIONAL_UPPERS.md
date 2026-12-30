@@ -2744,3 +2744,19 @@ Frozen M18 signed integer q18, exact full Rayleigh and independently reproduced 
 | Instance | Physical certified upper | Storage total upper | Witness |
 |---|---:|---:|---|
 | Holstein/chain_8_A_f4_w1_g1.5 | −11.388397321937 t total | −11.388397321937 | Exact M18 q18, [independent audit](research/certified-Holstein-AP8-Temple-centered-M18-trial/independent/AUDIT.md) |
+
+## AP4 fixed M20 exact physical FP32 upper (December 30 UTC)
+
+Frozen M20 exact positive trial and independent full physical Rayleigh, gain ≥91.315e−9t, full ground interval [-5.825950246518,-5.825950242134]t from independent Riccati lower. [Proof](research/certified-Holstein-AP4-FP32-M20-Riccati/RESULT.md). No external acceptance.
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Holstein/chain_4_A_f2_w1_g1.5 | −5.825950242134 t total | −5.825950242134 | Exact M20 original physical Rayleigh, [independent audit](research/certified-Holstein-AP4-FP32-M20-Riccati/independent/AUDIT.md) |
+
+## AP8 M18 exact residual FP32-scale upper (December 30 UTC)
+
+Exact integer residual combination q'=65536q18−504(4H+46)q18, complete full Rayleigh exact moments and independent replay. Strict gain ≥.000000001524t. [Proof](research/certified-Holstein-AP8-FP32-residual/RESULT.md). No external score.
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Holstein/chain_8_A_f4_w1_g1.5 | −11.388397323461 t total | −11.388397323461 | Exact deterministic residual polynomial, [independent audit](research/certified-Holstein-AP8-FP32-residual/independent/AUDIT.md) |

@@ -2,7 +2,7 @@
 item: X-Holstein-P6-FP32-invariant-spectral-pole
 agent: Dot / ap8_tail_peer
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T10:45Z
 branch: research-index
 index_commit: d407c949e90d51c404ca9060ee824a741a1b4356
@@ -15,3 +15,5 @@ gate: independently audited full-sector beta=-8.40t strictly above certified gro
 budget: 1 CPU core / 15 min / 1.5 GiB RSS initially; preflight and stop on actual resource/arithmetic/inapplicability. No WSL/GPU. No external submission before FP32 target and authority.
 ---
 No matching open claim in actual audit/triage; user interested in low-precision QMBL solved states, exact transfer distinct P6 from live AP8 M18. Actual audit de5444397fb4d2508160e809d338fd5094f53b467b33458b4bb013c434866eb9 clean.
+
+**Done:** independent fixed beta=-8.40 same reducing-sector pole exact full PASS, strict margin .009730965849635462. Separate ground trial needed.

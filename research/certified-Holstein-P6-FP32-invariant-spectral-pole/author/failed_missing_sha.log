@@ -1,0 +1,6 @@
+local_census 1622 18480
+Traceback (most recent call last):
+  File "/tmp/p6pole/pole.py", line 141, in <module>
+    print('chart_block',d,m,len(orbits),nr,sha(sel),sha(z),float(be),float(bound),flush=True)
+                                           ^^^
+NameError: name 'sha' is not defined

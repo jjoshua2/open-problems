@@ -8974,3 +8974,19 @@ Independent exact full M19 physical scatter covers 155,405,250 states including 
 | Hubbard/square_576_P_252_8_t12_-0.2 | -0.817948 t | -471.138048 | HUB-RANGE `n7_U8_tm02` | ready |
 | Hubbard/square_1024_P_448_8 | -0.827193 t | -847.045632 | HUB-RANGE `n7_U8` | ready |
 | Hubbard/square_1024_P_448_8_t12_-0.2 | -0.818404 t | -838.045696 | HUB-RANGE `n7_U8_tm02` | ready |
+
+## AP4 fixed M20 exact full oscillator FP32 Riccati transfer (December 30 UTC)
+
+Actual fixed2 signed AP4 full oscillator. One fixed M20 positive trial, exact complete B20†B20 matrix and infinite Riccati d21=18.844487559504, independently verified full creation/annihilation all63756 rows and12144 exterior, exact positive congruence and full physical Rayleigh. Both endpoints stronger: E0 [−5.825950246518,−5.825950242134]t width 4.384e−9, both 1e−7/1e−8 PASS. [Proof](research/certified-Holstein-AP4-FP32-M20-Riccati/RESULT.md). No external verdict or physical phase claim.
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Holstein/chain_4_A_f2_w1_g1.5 | -5.825950246518 t total | -5.825950246518 | HOLSTEIN-AP4-FP32-M20-RICCATI | ready; independently verified complete infinite-oscillator tail and positive congruence |
+
+## AP8 M18 exact residual Temple FP32-scale certified ground bound (December 30 UTC)
+
+Same actual full signed fixed4 AP8. Sole previously archived q18 and one fixed residual R=(4H+46)q, exact dyadic grid selected k=-504/65536, independent complete physical scatter of all 217,567,350 rows including entire 62,162,100 M20 exterior, all126 rank aggregates match. With beta=-11.10, E0 **[-11.388397354191,-11.388397323461]t**, physical class gap [.696790842193,.696790872924]t width3.0731e-8t, FP32-scale <=1e-7 PASS. Both ground endpoints round to same IEEE binary32, class gap not uniquely rounded. [Proof](research/certified-Holstein-AP8-FP32-residual/RESULT.md). No external acceptance or phase claim.
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Holstein/chain_8_A_f4_w1_g1.5 | -11.388397354191 t total | -11.388397354191 | HOLSTEIN-AP8-INV-TEMPLE-M18-RESIDUAL-FP32 | ready; independent exact full moments and fixed pole |

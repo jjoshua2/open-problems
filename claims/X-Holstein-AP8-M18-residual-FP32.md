@@ -2,7 +2,7 @@
 item: X-Holstein-AP8-M18-residual-FP32
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T10:49Z
 branch: research-index
 index_commit: 4749340bac41cf1267ed0a2a83367a807f93c720
@@ -16,3 +16,5 @@ budget: 2CPU / 30min / 4GiB RSS maximum, no GPU/WSL; stop on resource/arithmetic
 ---
 
 Actual startup and audit bf05e0bb4ecf5acb723fa146c5d7a4acde277010c66238d180845ddf4815f49f clean. New fixed residual correction of M18, distinct from earlier M10 refinement. AP4 and P6 owners distinct, preserve blind tasks.
+
+**Done:** independently exact complete rank20 moments and unique k=-504, FP32-scale class width3.0731e-8t PASS. Ground unique IEEE binary32 rounding; class interval does not round uniquely. External submission pending.

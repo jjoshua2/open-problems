@@ -2,7 +2,7 @@
 item: X-Holstein-AP4-FP32-M20-Riccati
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T10:45Z
 branch: research-index
 index_commit: d407c949e90d51c404ca9060ee824a741a1b4356
@@ -15,3 +15,5 @@ gate: independently audited noninferior combined interval and absolute width <=1
 budget: 1 CPU core / 15 min / 1 GiB RSS initially. Full exact arithmetic, preflight and stop on blockers. No WSL/GPU or external submit before user FP32 criterion and authority.
 ---
 Direct smaller GFMC-exact-stochastic transfer; source and old proof in pinned index, no matching claim open. Audit from d407c949 de5444397fb4d2508160e809d338fd5094f53b467b33458b4bb013c434866eb9 clean.
+
+**Done:** independent exact full physical and infinite tail PASS, E0 [-5.825950246518,-5.825950242134]t width 4.384e-9, both gates pass.

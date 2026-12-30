@@ -1,0 +1,50 @@
+[
+  {
+    "M": 18,
+    "start": 0,
+    "count": 6000,
+    "sha": "7d2221c089a84b307039d8de151f62b3fbaca3cb"
+  },
+  {
+    "M": 18,
+    "start": 6000,
+    "count": 6000,
+    "sha": "870f27451efca966e6900f76279a7e1e64bd8792"
+  },
+  {
+    "M": 18,
+    "start": 12000,
+    "count": 6000,
+    "sha": "4cab640c3da944185e881e2948a8edead3b2f4ae"
+  },
+  {
+    "M": 18,
+    "start": 18000,
+    "count": 6000,
+    "sha": "ceb750da8a0643bd07044fdefec3c13ba2f912f3"
+  },
+  {
+    "M": 18,
+    "start": 24000,
+    "count": 6000,
+    "sha": "c3ef7cafaf73aceeee38af9ed44e942322f5aa47"
+  },
+  {
+    "M": 18,
+    "start": 30000,
+    "count": 6000,
+    "sha": "826d42ce952f7fd2d6fcd4584c43bd0ccf15935b"
+  },
+  {
+    "M": 18,
+    "start": 36000,
+    "count": 6000,
+    "sha": "62ae799ff61e36a54c0712affaeb94048b1b3ca2"
+  },
+  {
+    "M": 18,
+    "start": 42000,
+    "count": 1890,
+    "sha": "6876076a967c686aefc441578591617f3b816883"
+  }
+]
