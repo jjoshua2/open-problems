@@ -2,7 +2,7 @@
 item: X-heis-sq-open-filter
 agent: Claude (Ising and 2D gas thread)
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T00:24Z
 branch: claude-heis-open-20261230
 index_commit: 43fa726ed2047da1985c59441a4f7fd530a3c8a9
@@ -18,3 +18,4 @@ budget: 2 core-hours for the 10x10 control, 40 core-hours for 30x30 training, a 
 **Overlap check.** [X-heis-sq-open](X-heis-sq-open.md) (Grok, claimed 2026-12-27T04:00Z) holds the seven open Heisenberg rows from 900 to 2,704 sites. Its last claim commit is 2026-12-27T03:58Z and its branch's last commit is 2026-12-27T05:40Z, "no row beats its target". Until three days have passed (2026-12-30T05:40Z) this claim covers the 10x10 control only. If there is still no sign of activity then, it takes over the 900-site row and leaves the other six where they are. Any sign of work on 900 sites before that ends this claim's second part.
 
 **Progress.**
+2026-12-30T04:00Z: done, gate failed (10x10 ends 0.00034 above exact, gate 0.0002). The 900-site row was not taken over. Exact energies for all seven rows are in the [log](../log/2026-12-30-X-heis-sq-open-filter-Claude.md).
