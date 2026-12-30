@@ -4,7 +4,7 @@ agent: Claude (thread "Lower the 8x48 Hubbard energy with backflow")
 date: 2026-12-25
 system: Hubbard, U = 8, no t', 16x16 periodic, 120+120 (1/16 holes) and 118+118 (7.8% holes); small cell 8x16 (60+60)
 outcome: unfinished. 120+120 and 118+118 are below the listed values in our own patched runs, 116+116 is level
-evidence: accelerated, patched v1.14.3, first sampler twice (120+120 and 118+118); own sampling for the rest. No independent pair yet, nothing measured by QMBL
+evidence: research only for 118+118 (a passed pair of both samplers); accelerated, patched v1.14.3, first sampler twice, for 120+120; own sampling for the rest. Nothing measured by QMBL
 branch: claude-q10-hubbard-backflow-20261223 (research/hubbard-16x16-few-holes)
 commit: 32af9681
 pr: none yet
@@ -70,3 +70,13 @@ gain: 0.16
 **116+116: no margin.** The first patched run, stopped at 40,960 samples, has -0.701377(52), level with the listed -0.701353(32). Our own 8,192 samples had said -0.701551(99): a margin of two error bars is too little to start a full run on. Trained 18 longer steps on Dec 29: -0.701620(86) in our own sampling from fresh starts, 0.00027 or about 3 error bars below. No full run was started, since the last own-sampling margin of this size vanished in the verifier.
 
 **Label, 2026-12-29:** both results are `patched first twice`: one sampler with two seeds and modified code. They agree with each other, which says nothing about a flaw that both share. The second sampler has not been run on any of these states.
+
+**Research pair of 118+118, 2026-12-30.** `verify.py pair`, research-stable 2.7.2 (ada6888), both samplers, seeds 1021769554 and 1085011619, 131,072 samples each, the unchanged state (`aa4a8ed9db5fcf3f`). [Plan, cards and logs](https://github.com/jjoshua2/open-problems/tree/dcaa436788ed8c63640d20c21152cc3d216884e6/research/hubbard-16x16-few-holes/runs/research-pair-118).
+
+| Sampler | Energy per site | Time | Checks |
+|---|---|---:|---|
+| first | -0.672389(27) | 5.8 h, shared machine | qualified, status warn: tails (Hill 2.95), modes (1 of 64 chains at higher log psi, weight 0.17) |
+| second | -0.672375(26) | 4.0 h | qualified, status warn: tails (Hill 2.73), modes (7% of chains, weight 0.76), sampler control z -0.68 |
+| pair | **-0.672382(19)** | | passed, 0.4 standard errors apart, max split R-hat 1.007 |
+
+That is 0.00023 below the listed -0.672148(52), 4.2 combined standard errors, or 0.03%. It is 1.7 standard errors above our two patched runs of the first sampler, -0.672428(19). The modes warning says that a few chains stay for long in regions of higher weight. R-hat doesn't show a difference in energy, but the margin is thin, so a longer second run would be the next test. Evidence: research only.
