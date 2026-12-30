@@ -1,0 +1,18 @@
+---
+item: X-Mg-STU-first-P-triplet-angular-reserve
+agent: Dot / physical_state
+model: unknown
+status: open
+claimed: 2026-12-30T03:25Z
+branch: research-index
+index_commit: 02198527ea44436c029866ab7cc4d4ab074ab53c
+system: Atom/Mg_q0_s0_none_stu
+method: fixed odd-total-L1 angular selection complement and one auxiliary p2 inertia gate to test exact first-excitation spin and multiplicity
+prior: literal Mg STU prior unique even singlet L0 ground and both actual first distinct excitation/lowest triplet odd L1 proved research/certified-Mg-STU-first-excitation-odd-P-orbital with independent ee373a3f26c0536a4785b48d2564e76f5c10aa9b. Prior Mg ccECP different Hamiltonian p2 −.24/−.23 and odd singlet integrated inverse attempts nonwin; not generic physics impossibility. Same t7 exact half-line and integrated signed angular complement tools.
+baseline: actual Z12 core10 two-active scalar CPP-free Stuttgart source fb2d51bd43d0813b9c10323f6a5abf28a9acf169, literal table fca7b61..., no all-electron/SOC. U_T−.700103705541 Ha; prior non-P floor−.699969, exact unique ground, spin/multiplicity unresolved. Same auxiliary t7 true radial lower a_s0≥−.458969, b_s2≥−.257978, c_p0≥−.317429, d_l≥2≥−.241, full d sign retained. Prior physical s0/p q frozen.
+change: strict angular selection in odd total L1 implies |l1−l2|=1 (triangle plus odd parity), so complement to lowest s0p0 rank3 in each symmetry is min(a+p2,b+c,c+d,2d), not generic min(a+d,2c) with impossible s×d or p×p. One fixed full p second eigenvalue inertia count≤1 at −.235000 on prior6200 radial mesh/t7; no threshold sweep. If passes, prove complement floor≥−.693969 and target E=−.700000 strictly above U_T; one fixed same-H p auxiliary inverse adaptation 8 steps at shift−.319 using literal prior physical p q as unadapted matched arm, s0 fixed, exact directed aux norm/fidelity/energy, existing signed integrated320×32 angular inverse reserve for sp+ singlet. Check exact rank-three per spatial P irrep and triplet same complement codim3, Hamiltonian spin multiplets; no interacting fit. If p2 or singlet inverse gate fails, preserve scoped failure and stop before further tuning. No new energy upper.
+gate: exact literal source and all inherited priors; p2 single inertia at−.235000, correct angular selection/complement all odd L1 including higher l, actual singlet bound ≥E−.700000 via rigorous finite-rank inverse reserve, triplet same complement codim3. If both pass and inherited non-P/unique ground premise verified, actual first distinct excitation triplet L1 total magnetic dimension9, distinct others separated by positive min(E−U_T, non-P floor−U_T) (not ground-energy equality). Matched unadapted same-H p witness and old generic complement reported; no claim if any proof gate fails. No phase/SOC/physical Mg spectroscopy beyond literal scalar model.
+budget: 2cores/12min/2GiB; one fixed6200 p2 inertia, one fixed 8-step p proposal and matched literal control, fixed320×32 integrated angular full bins if p2 passes. No threshold or shift scan, basis enlargement, rank inflation or alternative atom; stop at first prerequisite/cap fail, independent alternate exact replay before archive.
+---
+
+**Overlap:** actual 02198527ea44436c029866ab7cc4d4ab074ab53c audit83c1c10c1bf246c2c2b2e6928e4933090349fbf9d994db8fcaddbc067d5007d2 clean. No active literal Mg STU spin-ordering claim; prior odd-P orbital label and singlet even exclusions already done but first spin unresolved; previous ccECP radial remainder misses different scalar Hamiltonian and prior generic complement, no repeat/sweep. New BCC/FCC/lattice/triple/fine-pairs/HEG and blind reservations unrelated. No material precision padding or existing known spin label.
