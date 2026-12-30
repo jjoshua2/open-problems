@@ -1,9 +1,9 @@
-name: Trained magnet offline reproducibility
+name: Trained magnet spin and reproducibility checks
 on:
   push:
     branches: [research/trained-cubic-magnets]
     paths:
-      - 'research/trained-cubic-magnets/SHA256SUMS'
+      - 'research/trained-cubic-magnets/spincheck.py'
 permissions:
   contents: read
   actions: read
@@ -37,3 +37,4 @@ jobs:
           bash build.sh
           cmp offline.so fast.so
           for p in checkpoints/host-"$SITES"-*.dat; do cmp "$p" "$(basename "$p")"; done
+          OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 python3 -u spincheck.py "$SITES"
