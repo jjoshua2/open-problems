@@ -14,3 +14,5 @@ change: Two fresh groups with 4 high and 4 low D starts per group, fixed trial, 
 gate: Primary raw parent minus trial above 0.03 microHa/e and 3 times larger chain or blocking SE, both seeds and starts positive, no sign reversal on deletion, ratio D and log R-hat below 1.01 full and halves, both kinetic and start checks within 3 errors with no failed energy diagnostics. Report parent discrepancy, tails, x64 extremes, no adjusted rescue
 budget: 1363071 and 1363072, 16 new chains total, 32768 log observations and 4096 paired energies. No reuse of old chains or changes to upstream entries
 ---
+
+**2026-12-30 20:36 UTC.** At least thirteen of 32 production chunks saved, spanning both seeds. Opposed starts and fixed burn completed. Both warm-up swap acceptance rates were about 18.5%. Keep the frozen timing and energy grid. Pause for failed parity, non-finite samples or bad position digest. Judge on both full groups with split diagnostics.
