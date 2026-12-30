@@ -86,3 +86,20 @@ Energies per site in own sampling; "value to beat" counts open upstream entries.
 12x12 with 63+63 (1/8 holes): stripes 6 apart with a weak d-wave field (`6,1,.4,.08,0 d:0.05:0.1`).
 12x12 at 1/6 holes, U = 4: the state without stripes (`6,0,0,0,0 d:0.02:0.1`) is 0.0013 lower than the striped one in `12x12_60_4`, which was not measured officially.
 The same at U = 2 (`6,0,0,0,0 d:0.01:0.1`): 0.0010 lower than the striped state in `12x12_60_2`.
+
+## Longer cells at 1/8 holes, U = 8, t' = -0.2 (2026-12-30)
+
+`lx` runs along the stripes. Energies per site; "start", "trained" and "corrected" are own sampling (without the response, without it, with the first fit), the last column is a qualified run of the official verifier (v1.14.3 with the burn-in fix), 16,384 samples.
+
+| cell | listed | stripes | start | trained | corrected | verifier |
+|---|---|---|---|---|---|---|
+| 12x16 | -0.7440 | 4 apart, 12 long | -0.7415(3) | -0.7424(1) | -0.7452(1) | -0.745268(116) |
+| 8x20 | -0.7433 | 4 apart, 20 long | -0.7405(5) | -0.7407(1) | -0.7437(2) | -0.743852(114) |
+| 8x18 | -0.7421 | 4 apart, 18 long | -0.7386(5) | -0.7400(1) | -0.7429(2) | -0.743064(121) |
+| 10x16 | -0.7434 | 5 apart, 16 long | -0.7379(6) | -0.7399(1), 130 steps | -0.7435(2), after the second fit -0.7432(2) on other samples | not run, a tie |
+| 10x16 | -0.7434 | 4 apart, 10 long | -0.7397(6) | -0.7391(1) | -0.7421(2) | |
+
+* Start fresh on a longer cell: `pstart.py w16.npz v3_4.h.pkl lx ly -0.2 256 5 70 d:.03 out.npz` puts the one-body Hamiltonian of the 16x16 state on it. Carrying the trained 8x16 pair function over (`pcarry.py`) starts 0.0025 higher on 12x16, and training does not make that up: 8x18 ended at -0.7389 from the carried state and at -0.7400 from the fresh one.
+* The spacing depends on the cell. On 10x16 stripes 5 apart and 16 long beat stripes 4 apart and 10 long by 0.0011, but only after the response: before it both have the same energy. A half-filled stripe of length 10 or 18 holds an odd number of holes, one of length 12 or 20 an even number that fills whole momentum pairs.
+* For spacing 5: `start_spacing.py w16.npz s5 16 10 .4 .08 5`, then `ttrain.py --kind cbf --init s5.npz --onebody s5.h.pkl --counts global --nel 140 --t2 -0.2 --lr 5 --lr_end 1.5 --steps 50` (from -0.731 to -0.7395 in 10 minutes), then `pstart.py` with its result.
+* Averaging the 10x16 state over the five stripe positions gains 0.0002(3): the copies barely overlap.
