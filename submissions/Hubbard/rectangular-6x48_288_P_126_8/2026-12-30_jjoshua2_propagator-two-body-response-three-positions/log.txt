@@ -1,0 +1,127 @@
+== verify.py pair, research-stable 2.7.1, first sampler, seed 155346842
+[score] Hubbard/rectangular-6x48_288_P_126_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 24.0 h; seed 155346842
+[score] burn-in 256/256 sweeps per chain, 37.3 min
+[score] local-energy check (block 0): max |dE| 4.91e-11, pass True
+[score] 8192 samples, 74.2 min, E_total -218.451183, sigma_total 0.0269
+[score] 16384 samples, 106.5 min, E_total -218.449704, sigma_total 0.0195
+[score] 24576 samples, 138.2 min, E_total -218.441450, sigma_total 0.0183
+[score] 32768 samples, 169.1 min, E_total -218.435585, sigma_total 0.0129
+[score] 40960 samples, 200.3 min, E_total -218.443105, sigma_total 0.013
+[score] 49152 samples, 230.4 min, E_total -218.441721, sigma_total 0.0129
+[score] 57344 samples, 259.8 min, E_total -218.440679, sigma_total 0.0128
+[score] 65536 samples, 288.8 min, E_total -218.437159, sigma_total 0.00916
+[score] 73728 samples, 316.8 min, E_total -218.443066, sigma_total 0.00942
+[score] 81920 samples, 345.9 min, E_total -218.449072, sigma_total 0.00924
+[score] 90112 samples, 375.3 min, E_total -218.448089, sigma_total 0.0093
+[score] 98304 samples, 400.5 min, E_total -218.449886, sigma_total 0.00916
+[score] 106496 samples, 426.0 min, E_total -218.445148, sigma_total 0.00929
+[score] 114688 samples, 453.9 min, E_total -218.446185, sigma_total 0.00932
+[score] 122880 samples, 482.1 min, E_total -218.443867, sigma_total 0.00919
+[score] 131072 samples, 510.3 min, E_total -218.444183, sigma_total 0.00702
+[score] research E/site -0.75848675 +- 2.4e-05, status warn, qualified True, 131072 samples, 8.51 h
+
+== verify.py pair, research-stable 2.7.1, second sampler, seed 2443867538
+[score] Hubbard/rectangular-6x48_288_P_126_8: second sampler: hop (graph distance <= 2) 0.50 + site exchange 0.50, 128 chains; budget 131072 samples; cap 24.0 h; seed 2443867538
+[score] burn-in 256/256 sweeps per chain, 59.3 min
+[score] local-energy check (block 0): max |dE| 7.53e-12, pass True
+[score] 16384 samples, 110.6 min, E_total -218.441228, sigma_total 0.019
+[score] 32768 samples, 168.7 min, E_total -218.442346, sigma_total 0.0127
+[score] 49152 samples, 218.9 min, E_total -218.438522, sigma_total 0.013
+[score] 65536 samples, 266.9 min, E_total -218.433659, sigma_total 0.00915
+[score] 81920 samples, 324.7 min, E_total -218.435833, sigma_total 0.00919
+[score] 98304 samples, 381.9 min, E_total -218.439155, sigma_total 0.00919
+[score] 114688 samples, 437.6 min, E_total -218.438844, sigma_total 0.00916
+[score] 131072 samples, 492.8 min, E_total -218.439010, sigma_total 0.00654
+[score] research E/site -0.75846879 +- 2.3e-05, status warn, qualified True, 131072 samples, 8.21 h
+
+== combined entry of the pair
+{
+ "instance_id": "Hubbard/rectangular-6x48_288_P_126_8",
+ "verifier": "research-stable 2.7.1 (based on QMBL v1.14.3)",
+ "measurements": [
+  {
+   "seed": 155346842,
+   "energy_per_site": -0.7584867463037539,
+   "sigma_per_site": 2.438504190863382e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 30618.695582876993,
+   "state_hash": "072430e9b552cfbe",
+   "variant": "first",
+   "verifier": "research-stable 2.7.1 (based on QMBL v1.14.3)"
+  },
+  {
+   "seed": 2443867538,
+   "energy_per_site": -0.7584687856733026,
+   "sigma_per_site": 2.271682525413415e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 29567.21304677702,
+   "state_hash": "072430e9b552cfbe",
+   "variant": "second",
+   "verifier": "research-stable 2.7.1 (based on QMBL v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "second"
+ ],
+ "second_sampler": true,
+ "evidence": "research only",
+ "research": {
+  "instance_sha256": "28d8e55b8010ad262e2bc2bcfbac9e0068e7326acdc2a51789989ec9e75c0729",
+  "verifier_sha256": "e6680c16050e097738f1121f4908113bd103770598fee4cccc7a11643a25a8f2",
+  "verifier_commit": "26ecd95d430f5f2b24f21cb1c4c84410a74cd510",
+  "dependencies": {
+   "python": "3.13.18",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "netket": "3.23.0",
+   "jax": "0.8.3",
+   "jaxlib": "0.8.3",
+   "flax": "0.12.6",
+   "h5py": null
+  },
+  "framework": "python",
+  "entry_point": "build",
+  "state_file_sha256": "65733ca4ec8b8512f0a9796262b01a1b53dd2470b5b126c034ecfc755308da0a",
+  "checkpoint_sha256": "dc3a49b8a4ffd36921ec454e8642e58f15c932e042bdcb76745c4ca380d58da7",
+  "kernel_sha256": null,
+  "refresh": false,
+  "spin_burn": null,
+  "spin_chains": null
+ },
+ "problems": [],
+ "verified": true,
+ "claim_ready": true,
+ "new_record": null,
+ "unreliable_sigma_seeds": [],
+ "agreement_sigmas": 0.538922402866964,
+ "energy_per_site": -0.758477130670063,
+ "sigma_per_site": 1.662171394510371e-05,
+ "energy_total": -218.44141363297814,
+ "sigma_total": 0.004787053616189868,
+ "target": null,
+ "gap": null,
+ "first_state_candidate": true,
+ "below_estimates": []
+}
+
+== log psi check
+{
+ "n": 48,
+ "max_abs_dlog_abs": 2.5579538487363607e-13,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "python",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+
+== chains from extreme starts
+random                       start log|psi| -259.9, then (mean, max) [(-160.8, -126.0), (-140.6, -116.1), (-139.9, -116.6)], E -0.75832(0.00031) worst chain -0.7542 log|psi| -139.09
+doublon_block                start log|psi| -1637.1, then (mean, max) [(-1433.6, -1179.7), (-758.8, -326.8), (-173.2, -117.3)], E -0.75865(0.00031) worst chain -0.7560 log|psi| -139.90
+holes_together               start log|psi| -217.4, then (mean, max) [(-218.5, -181.7), (-159.0, -125.7), (-140.3, -120.9)], E -0.75890(0.00026) worst chain -0.7564 log|psi| -139.77
+spins_apart                  start log|psi| -750.1, then (mean, max) [(-631.6, -515.8), (-376.4, -202.1), (-160.2, -121.6)], E -0.75817(0.00039) worst chain -0.7525 log|psi| -140.44
+doublons_on_one_sublattice   start log|psi| -261.9, then (mean, max) [(-150.3, -124.4), (-140.0, -122.6), (-139.6, -117.9)], E -0.75826(0.00043) worst chain -0.7512 log|psi| -139.49
