@@ -1,0 +1,37 @@
+--- prior-U4-cone.cpp	2026-12-30 06:57:27.911582860 -0500
++++ cone.cpp	2026-12-30 06:57:27.931207733 -0500
+@@ -94,7 +94,7 @@
+    int id=0;
+    if(!bad){
+     req(members[b]==1,"representative sign");id=rows.size()+1;
+-    rows.push_back({(uint16_t)a,(uint16_t)b,(uint8_t)size,(uint8_t)(4*pop(masks[a]&masks[b])),(uint16_t)k});
++    rows.push_back({(uint16_t)a,(uint16_t)b,(uint8_t)size,(uint8_t)(6*pop(masks[a]&masks[b])),(uint16_t)k});
+     cover+=size;rawvis+=hop[a].size()+hop[b].size();
+    }else invalid+=size;
+    for(auto [d,s]:members){req(!done[d],"orbit overlap");done[d]=1;t[d]=bad?0:s*id;}
+@@ -192,13 +192,13 @@
+  vector<int64_t>q(N);ifstream f("q.bin",ios::binary);f.read((char*)q.data(),q.size()*sizeof(int64_t));req(bool(f)&&f.peek()==EOF,"q input");
+  for(auto v:q)req(abs(v)<=1000000000000LL,"q bound");
+  I128 norm=0,H=0,H2=0;uint64_t nnz=0,vis=0;
+- // Exact physical rep H = H_attr +32; full residual from orbit weighted complete signed row action.
++ // Exact physical rep H = H_attr +48; full residual from orbit weighted complete signed row action.
+  for(int i=0;i<N;i++){
+-  if(i%200000==0)guard();Row r=rows[i];int64_t v=q[i],z=(32-r.diag)*v;
++  if(i%200000==0)guard();Row r=rows[i];int64_t v=q[i],z=(48-r.diag)*v;
+   for(auto h:hop[r.a]){int j=lookup(h.dst,r.b);if(j)z+=(h.sign*sgn(j))*q[idx(j)];vis++;}
+   const int32_t*t=tab.data()+(size_t)r.block*D;
+   for(auto h:hop[r.b]){int j=t[h.dst];if(j)z+=(h.sign*sgn(j))*q[idx(j)];vis++;}
+-  req(abs(z)<=96000000000000LL,"Hv int64 bound");
++  req(abs(z)<=112000000000000LL,"Hv int64 bound");
+   norm+=(I128)r.size*v*v;H+=(I128)r.size*v*z;H2+=(I128)r.size*z*z;nnz+=v!=0;
+  }
+  req(norm>0&&H2>0&&vis==88473600,"exact moments");
+@@ -207,7 +207,7 @@
+ 
+ using U128=__uint128_t;
+ using U256=mpz_class;
+-constexpr int64_t ellNum=-46593499020956LL,denEll=1000000000000LL;
++constexpr int64_t ellNum=-58912368181034LL,denEll=1000000000000LL;
+ const I128 scaleC=(I128)1<<24;
+ U128 abs128(I128 x){return x<0?(U128)(-x):(U128)x;}
+ void cone(){

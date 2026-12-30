@@ -2,7 +2,7 @@
 item: X-Hubbard-PA16-half-U6-cone-FP32
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T11:55Z
 branch: research-index
 index_commit: f4a930d745c71934ed1512271e553500921f5ef0
@@ -16,3 +16,5 @@ budget: 2CPU/30min/3GiB max, preflight memory and guards, no full dense C/R. No 
 ---
 
 Actual audit1fa13ccb5a2d4af474c178d15918d89ae0fdb2545f87c098f69daeedbd943873 clean. Frozen U6 exact moments independently matched (peer manifest878205c7149c1f66488a9b30daa5445c2cb3aa9276eb465394779f942ea1a1ee); U6 trial archived with this claim before any cone calculation. Held-out transfer, not tuning.
+
+**Done:** independent exact residual and all25 PSD blocks PASS; L−10.912368181034, U−10.912368081034, width1e−7t, unique FP32. No official verdict.
