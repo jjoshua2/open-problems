@@ -12,7 +12,7 @@ system: Holstein/chain_8_A_f4_w1_g1.5
 method: fixed conditioned M6 relative-vacuum full exterior Schur comparator with residual-certified approximate inverse retaining signed exterior hopping instead of further rank-splitting alone
 prior: X-Holstein-AP8-relative-M6-rank78 exact pass -11.55; rank789 exact scoped nonwin at -11.48 (ed01d69d); prior centered/unshifted scalar Riccati capacity blocker
 baseline: exact physical L -11.55, U -11.388161391493 t total, source 050366553bf46df294ff7cc8c4b03c5c10ea1b43, fixed M6 chart and rank7+8/9 bank from archived f4b00711/ed01d69d
-control: passed, all ten spectator contraction blocks exact alternate LDL, prior rank78 -11.55 positive control reproduced
+control: passed all ten spectator contraction blocks exact alternate LDL, prior rank78 -11.55 positive control reproduced
 comparison: fixed −11.48t comparator negative independent normalized coordinate Rayleigh [−0.016764902021,−0.016533488414]; worse than old rank789 numerical control, no new physical lower
 retry: only a distinct stronger exterior operator bound, no rank or theta scan
 outcome: failed
