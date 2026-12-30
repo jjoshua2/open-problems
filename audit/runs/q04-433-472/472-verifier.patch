@@ -1,0 +1,50 @@
+--- /home/claude/research-index/verifier/qrec_verify/continuum.py	2026-12-30 00:29:20.585895725 +0000
++++ qrec_verify/continuum.py	2026-12-30 16:23:31.154762100 +0000
+@@ -663,6 +663,27 @@
+     return jnp.where(acc[:, None], y, x), jnp.where(acc, lb, la), acc
+ 
+ 
++def _in_pieces(f, rows=128):
++    """The packaged log|psi| for the closing gates, at most `rows` configurations at a time. They ask for 4096 in one call,
++    which takes 33 GB for a state with pair motion and 114 electrons. The last piece is filled up with copies of its first row,
++    so that the function is compiled once."""
++    def g(x):
++        import jax
++        import jax.numpy as jnp
++        if isinstance(x, jax.core.Tracer):
++            return f(x)
++        x = np.asarray(x)
++        if x.ndim < 2 or len(x) <= rows:
++            return f(jnp.asarray(x))
++        out = []
++        for i in range(0, len(x), rows):
++            z = x[i:i + rows]
++            k = len(z)
++            out.append(np.asarray(f(jnp.asarray(z if k == rows else np.concatenate([z, np.repeat(z[:1], rows - k, 0)]))))[:k])
++        return jnp.asarray(np.concatenate(out))
++    return g
++
++
+ def _energy_batches(xs, eloc, chunk, workers, expired):
+     """Return ordered, bounded batches or a stop reason and actual evaluated row count."""
+     from concurrent.futures import ThreadPoolExecutor
+@@ -909,7 +930,7 @@
+             "compression_t_lap": np.take(tl, cols, axis=1)[:, :, None],
+             "compression_logabs": np.take(la, cols, axis=1)[:, :, None],
+             "compression_e": np.take(e.real, cols, axis=1)[:, :, None],
+-            "ewald": ewald, "logpsi": lp, "energy_fn": eloc, "kernel_check": check, "kernel_problem": kernel_problem,
++            "ewald": ewald, "logpsi": _in_pieces(lp), "energy_fn": eloc, "kernel_check": check, "kernel_problem": kernel_problem,
+             "heg_workers": heg_workers,
+             "device": str(jax.devices()[0]), "jax": jax.__version__}
+ 
+@@ -1009,6 +1030,10 @@
+                     **({"heg_workers": used} if "heg_workers" in cfg else {}))
+     from .molecule import KINETIC_PATHS_SAMPLES, kinetic_estimators_gate, kinetic_paths, paths_methods
+     card = Me.scorecard(inst, ser, state_id=state_id or Me.state_hash(variables), sampler_desc=desc)
++    import os, json                          # keep the statistics before the closing checks, which can take an hour
++    if os.environ.get('QKEEP'):
++        np.savez(f"{os.environ['QKEEP']}/{seed}.npz", e_loc=ser['e_loc'], logabs=ser['logabs'], t_lap=ser['t_lap'], t_grad=ser['t_grad'])
++        json.dump({k: card.get(k) for k in ('energy_per_site', 'sigma_per_site', 'status', 'gates', 'values', 'n_samples')}, open(f"{os.environ['QKEEP']}/{seed}.json", 'w'), indent=1, default=str)
+     captured = {}
+     methods = paths_methods(model, method)
+     gates = ([hamiltonian_gate(cell, ser["ewald"]),

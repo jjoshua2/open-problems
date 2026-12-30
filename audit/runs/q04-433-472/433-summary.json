@@ -1,0 +1,51 @@
+{
+  "mode": "research",
+  "passed": true,
+  "problems": [],
+  "energy_per_site": -0.04092441176600124,
+  "sigma_per_site": 1.81128487870005e-06,
+  "agreement_sigmas": 1.4107776601641313,
+  "warnings": [
+    [
+      "tails"
+    ],
+    []
+  ],
+  "speedups": [
+    {
+      "heg_kernel": {
+        "used": false,
+        "why_not": "with 14 electrons the ordinary code is quick, and its pair can be verified"
+      },
+      "heg_workers": 4
+    },
+    {
+      "heg_kernel": {
+        "used": false,
+        "why_not": "with 14 electrons the ordinary code is quick, and its pair can be verified"
+      },
+      "heg_workers": 4
+    }
+  ],
+  "crowded_starts": [
+    {
+      "verdict": "clear",
+      "detail": "all 128 squeezed clusters dissolved"
+    },
+    {
+      "verdict": "clear",
+      "detail": "all 128 squeezed clusters dissolved"
+    }
+  ],
+  "heg_advisories": [
+    [],
+    []
+  ],
+  "unreliable_sigma_seeds": [],
+  "burn_cap_seeds": [],
+  "skipped_kernel_check_seeds": [],
+  "nonfinite_fields_by_sampler": [
+    {},
+    {}
+  ]
+}

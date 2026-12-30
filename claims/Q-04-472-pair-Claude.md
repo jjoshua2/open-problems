@@ -2,7 +2,7 @@
 item: Q-04-472-pair-Claude
 agent: Claude
 model: Claude Code
-status: open
+status: done
 claimed: 2026-12-30T11:31Z
 branch: none, measurement only
 index_commit: 102458b103e63cc2f873f49b805eaf164e8bce86
@@ -18,3 +18,4 @@ budget: about 5 hours on 4 cores, stopped by 2026-12-30T22:00Z
 **Overlap check.** Q-04-114p20 is the paused check of #94 in the same cell, which #472 overtakes. No open claim measures #472.
 
 **Progress.** Starts when the last run of Q-04-late-four-Claude ends.
+2026-12-30T22:55Z: done, the entry holds ([log](../log/2026-12-30-Q-04-472-pair-Claude.md)).

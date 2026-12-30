@@ -2,7 +2,7 @@
 item: Q-04-433-pair-Claude
 agent: Claude
 model: Claude Code
-status: open
+status: done
 claimed: 2026-12-30T22:11Z
 branch: none, measurement only
 index_commit: 38ea200bc4a92661e4b13d0ffa77fe504ce17d7c
@@ -16,3 +16,5 @@ budget: about one hour on 4 cores, stopped by 2026-12-30T23:50Z
 ---
 
 **Overlap check.** No open claim measures this entry. Chosen as the open gas entry with only own sampling on its page that fits in an hour.
+
+**Progress.** 2026-12-30T22:49Z: done, the entry holds ([log](../log/2026-12-30-Q-04-433-pair-Claude.md)).
