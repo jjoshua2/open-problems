@@ -1,0 +1,48 @@
+@convex_transfer : ∀ {H : Type u_1} {ι : Type u_2} [inst : SeminormedAddCommGroup H] [inst_1 : Fintype ι] (D : Set H)
+  (q qmol : H → ℝ) (U : ι → H → H) (w : ι → ℝ) (L c : ℝ),
+  (∀ (A : ι), 0 ≤ w A) →
+    ∑ A, w A = 1 →
+      (∀ (A : ι), ∀ ψ ∈ D, U A ψ ∈ D) →
+        (∀ (A : ι), ∀ ψ ∈ D, ‖U A ψ‖ = ‖ψ‖) →
+          (∀ ψ ∈ D, qmol ψ = ∑ A, w A * q (U A ψ) + c * ‖ψ‖ ^ 2) →
+            (∀ φ ∈ D, L * ‖φ‖ ^ 2 ≤ q φ) → ∀ ψ ∈ D, (L + c) * ‖ψ‖ ^ 2 ≤ qmol ψ
+@united_atom_identity : ∀ {N n : ℕ} (Z : Fin n → ℝ) (R : Fin n → E3),
+  ∑ A, Z A ≠ 0 →
+    ∀ (ψ : Config N → ℂ),
+      molForm Z R ψ = ∑ A, (Z A / ∑ B, Z B) * atomForm (∑ B, Z B) (shift (R A) ψ) + nuclear Z R * normSq ψ
+@molecule_floor : ∀ {N n : ℕ} (σ : Fin N → Bool) (Z : Fin n → ℝ) (R : Fin n → E3),
+  (∀ (A : Fin n), 0 ≤ Z A) →
+    0 < ∑ A, Z A →
+      ∀ {L V : ℝ},
+        V ≤ nuclear Z R →
+          (∀ (φ : Config N → ℂ), Admissible σ φ → L * normSq φ ≤ atomForm (∑ A, Z A) φ) →
+            ∀ {ψ : Config N → ℂ}, Admissible σ ψ → (L + V) * normSq ψ ≤ molForm Z R ψ
+@admissible_of_smooth : ∀ {N : ℕ} {σ : Fin N → Bool} {ψ : Config N → ℂ},
+  ContDiff ℝ 1 ψ →
+    HasCompactSupport ψ →
+      (∀ (π : Equiv.Perm (Fin N)),
+          (∀ (i : Fin N), σ (π i) = σ i) → ∀ (x : Config N), (ψ fun i => x (π i)) = ↑↑(Equiv.Perm.sign π) * ψ x) →
+        Admissible σ ψ
+@inv_dist_floor : ∀ {k s d : ℝ}, 0 < s → 0 < d → k ^ 2 * d ^ 2 ≤ s ^ 2 → k / s ≤ d⁻¹
+@sector_step : ∀ {V : Type u_1} [inst : NormedAddCommGroup V] [inst_1 : InnerProductSpace ℂ V] {Sp Sm Sz : V →ₗ[ℂ] V}
+  {B : V → V → ℂ} {ι : Type u_2} [inst_2 : Fintype ι],
+  SpinForm Sp Sm Sz B →
+    (∀ (ψ : V), Sz (Sm ψ) - Sm (Sz ψ) = -Sm ψ) →
+      ∀ {M L : ℝ},
+        0 < M →
+          (∀ (φ : V), Sz φ = ↑(M - 1) • φ → L * ‖φ‖ ^ 2 ≤ (B φ φ).re) →
+            ∀ (S : ι → ℝ) (part : ι → V) (ψ : V),
+              (∀ (i : ι), M ≤ S i) →
+                (∀ (i : ι), Sz (part i) = ↑M • part i) →
+                  (∀ (i : ι), casimir Sp Sm Sz (part i) = ↑(S i * (S i + 1)) • part i) →
+                    ‖ψ‖ ^ 2 = ∑ i, ‖part i‖ ^ 2 → (B ψ ψ).re = ∑ i, (B (part i) (part i)).re → L * ‖ψ‖ ^ 2 ≤ (B ψ ψ).re
+all_molecules : (∀ a ∈ atomRows, a.Holds) → ∀ c ∈ certs, c.Holds
+'UnitedAtom.convex_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitedAtom.united_atom_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitedAtom.molecule_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitedAtom.admissible_of_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitedAtom.inv_dist_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitedAtom.sector_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitedAtom.Cert.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitedAtom.all_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitedAtom.all_molecules' depends on axioms: [propext, Classical.choice, Quot.sound]

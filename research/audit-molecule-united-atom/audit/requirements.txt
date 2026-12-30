@@ -1,0 +1,5 @@
+numpy==2.5.5
+pyscf==2.15.1
+python-flint==0.9.0
+scipy==1.18.1
+sympy==1.14.0

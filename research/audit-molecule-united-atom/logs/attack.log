@@ -1,0 +1,49 @@
+1. smallest found value of  sum 1/r_ij - sum V - C  (must be >= 0), and lowest V(r)
+   Z= 3 N= 2 single       0.0002   0.0e+00
+   Z= 4 N= 4 multi        0.1980   0.0e+00
+   Z= 5 N= 5 multi        0.4816   0.0e+00
+   Z= 6 N= 6 angular      0.8497   0.0e+00
+   Z= 7 N= 6 single       1.5238   0.0e+00
+   Z= 8 N= 8 angular      2.4222   0.0e+00
+   Z=10 N=10 angular      5.2573   0.0e+00
+   Z=11 N=11 angular      6.6465   0.0e+00
+   Z=12 N=12 angular      7.8053   0.0e+00
+   Z=13 N=13 angular      8.8739   0.0e+00
+   Z=14 N=14 single      17.8268   0.0e+00
+   Z=16 N=16 single      26.4674   0.0e+00
+   Z=16 N=16 angular     14.4110   0.0e+00
+   Z=17 N=17 angular     16.7610   0.0e+00
+   Z=18 N=18 angular     19.1119   0.0e+00
+2. smallest (true level - certified level), all 10 levels of each sector
+   Z= 3 N= 2 single   5.22e-03  at l=0 j=0
+   Z= 4 N= 4 multi    9.15e-03  at l=0 j=0
+   Z= 5 N= 5 multi    1.12e-02  at l=0 j=0
+   Z= 6 N= 6 angular  7.34e-04  at l=0 j=0
+   Z= 7 N= 6 single   5.12e-05  at l=3 j=0
+   Z= 8 N= 8 angular  1.21e-03  at l=0 j=0
+   Z=10 N=10 angular  1.80e-03  at l=0 j=0
+   Z=11 N=11 angular  1.91e-03  at l=0 j=0
+   Z=12 N=12 angular  1.94e-03  at l=0 j=0
+   Z=13 N=13 angular  1.95e-03  at l=0 j=0
+   Z=14 N=14 single   1.72e-03  at l=2 j=0
+   Z=16 N=16 single   1.76e-03  at l=0 j=0
+   Z=16 N=16 angular  3.68e-04  at l=0 j=0
+   Z=17 N=17 angular  4.41e-04  at l=0 j=0
+   Z=18 N=18 angular  4.50e-04  at l=0 j=0
+3. largest relative error of the potential identity over all molecules
+   9.60499175801198e-16
+4. corrupted witnesses
+   level 0 raised by 2% -> refused
+   level 1 raised by 2% -> refused
+   level 2 raised by 2% -> refused
+   level 3 raised by 2% -> refused
+   level 4 raised by 2% -> refused
+   level 5 raised by 2% -> refused
+   level 6 raised by 2% -> refused
+   level 7 raised by 2% -> refused
+   level 8 raised by 2% -> refused
+   level 9 raised by 2% -> refused
+   smaller q than 1/2 -> refused
+   overweight interval -> refused
+   moved node -> refused
+   wrong electron count -> refused

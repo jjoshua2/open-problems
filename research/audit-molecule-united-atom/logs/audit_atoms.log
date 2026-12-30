@@ -1,0 +1,18 @@
+PASS Z= 3 N= 2 2S_z=0 from 0  single    7 exact counts  floor -8.039340
+PASS Z= 4 N= 4 2S_z=0 from 0  multi    10 exact counts  floor -16.625007
+PASS Z= 5 N= 5 2S_z=1 from 1  multi    10 exact counts  floor -27.957626
+PASS Z= 6 N= 6 2S_z=0 from 0  angular  10 exact counts  floor -42.959353
+PASS Z= 7 N= 6 2S_z=0 from 0  single   10 exact counts  floor -61.292780
+PASS Z= 8 N= 8 2S_z=0 from 0  angular  10 exact counts  floor -85.574166
+PASS Z=10 N=10 2S_z=0 from 0  angular  10 exact counts  floor -148.185781
+PASS Z=10 N=10 2S_z=2 from 0  angular  10 exact counts  floor -148.185781
+PASS Z=11 N=11 2S_z=1 from 1  angular  10 exact counts  floor -187.227997
+PASS Z=12 N=12 2S_z=0 from 0  angular  10 exact counts  floor -231.610992
+PASS Z=12 N=12 2S_z=2 from 0  angular  10 exact counts  floor -231.610992
+PASS Z=13 N=13 2S_z=1 from 1  angular  10 exact counts  floor -280.863262
+PASS Z=14 N=14 2S_z=0 from 0  single   10 exact counts  floor -345.345474
+PASS Z=16 N=16 2S_z=0 from 0  single   10 exact counts  floor -476.525000
+PASS Z=16 N=16 2S_z=2 from 2  angular  10 exact counts  floor -464.301937
+PASS Z=17 N=17 2S_z=1 from 1  angular  10 exact counts  floor -536.882227
+PASS Z=18 N=18 2S_z=0 from 0  angular  10 exact counts  floor -615.798352
+PASS Z=18 N=18 2S_z=2 from 0  angular  10 exact counts  floor -615.798352

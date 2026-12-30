@@ -1,0 +1,11 @@
+rows 213 registry rows 213
+  basis 6-311G: 1
+  basis Roos-aug-DZ-ANO: 1
+  basis aug-cc-pCV5Z: 7
+  basis aug-cc-pCVQZ: 8
+  basis none: 196
+  unit: R label: 144
+  unit: g hash: 24
+  unit: named geometry (see hf_compare): 45
+smallest relative distance to a listed energy: 0.3210  Molecule/ClH-R2.40864_q0_s0_none
+PROBLEMS 0
