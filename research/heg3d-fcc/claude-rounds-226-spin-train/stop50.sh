@@ -1,0 +1,1 @@
+cd /home/claude/tr; until grep -q "| 14 E" t50.log; do sleep 2; done; until [ $(stat -c %Y t50.npz.stat.npz) -ge $(($(stat -c %Y t50.log)-3)) ]; do sleep 1; done; sleep 2; kill $(pgrep -f "^/home/claude/vver/bin/python train_sw.py s50.npz"); cp t50.npz t50.it14.npz; echo "t50 stopped after iteration 14 (planned 18) for time, $(date -u)" >> seeds.txt
