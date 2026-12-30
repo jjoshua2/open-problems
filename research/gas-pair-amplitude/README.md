@@ -431,8 +431,12 @@ network has -0.079090(2), the listed fixed-node energy is -0.079036(3). No numbe
 here, and the best numbers for this cell also -53. The formula took 800 samples of this cell for overlaps, no energies.
 
 **114 electrons at rs 5, a size that the law has never seen** (`states/sc114_rs5_motion.txt`, engine ranges `97 97 40 40 20 14`). On the same 592 samples the formula lowers the state from theory, spin rule and law by 44(13) µHa per
-electron. The energy with it is about -0.07599(4) Ha per electron, from 1,232 samples of our own. The best open entry has -0.0758346(25), the listed value is -0.074335(15), and our estimate of the exact energy is -0.07600(4). There is
-no verifier run yet: 16,384 samples take about 18 hours on one core.
+electron. The energy with it is about -0.07599(4) Ha per electron, from 1,232 samples of our own. The best open entry has -0.0758346(25), the listed value is -0.074335(15), and our estimate of the exact energy is -0.07600(4). On 30
+December two runs with the verifier's `evaluate()` (sampling loops in `engine/verifier-loops/`), 16,384 samples each, gave -0.0759666(87) and -0.0759283(88), 3.1 standard errors apart. A third run is in the hub log of X-three-electron-gas-cells.
+
+**54 electrons at rs 10 and 20**, theory, law and formula, nothing trained: the formula lowers the energy by 61(7) and 35(7) µHa per electron, but the states stay about 45 and 90 above the listed values.
+
+**Trained Hubbard states** gain nothing from the formula. What they lack is a step with H: `theory/lattice/trained/`.
 
 **What is left after it.** 14 electrons at rs 5 and 10, trained again with the formula (`states/sc14_rs5_motion.txt`, `states/sc14_rs10_motion.txt`), end 35 and 24 µHa per electron below the states before. The variance of the
 local energy fell by about 40% at both densities. What further terms could still give there, in µHa per electron, read off from forces and free of the noise bias:
