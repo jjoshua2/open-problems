@@ -158,7 +158,9 @@ Written on 2026-12-24 (23:00 UTC) before any sampling of the corrected state. Th
 
 Written on 2026-12-24 (23:05 UTC) before any run. The state without stripes, minus the stripe, both corrected: -0.0010(1), -0.0014(1), -0.0008(3) at U = 2, 4, 6. At U = 10 its training had stopped 0.002 above the stripe, without the response, and the response favoured the state without stripes by 0.0011 at U = 6. **Forecast: at U = 10 it ends 0.000 to 0.002 above the stripe, so stripes set in between U = 6 and 10.** To compare with: the stripe has -0.76243(16) before the response, -0.76465(16) after the first fit, -0.765174(79) after the second. Same number of samples for each fit (8,192 for the parent there, 5,120 here).
 
-**F17 is untested.** Its run stopped after 7 training steps (-0.7607(2) after 5 steps) and is left for later.
+F17, steps (2026-12-30): the state without stripes, 30 training steps, has -0.76109 on 5,120 samples (stripe: -0.76243(16)); the first response fit gains 0.0043(3) on held-out chains (stripe: 0.0022) and gives -0.76500(15) on 10,240 direct samples; the second fit (326 coefficients) gains 0.0005(1).
+
+**Outcome of F17: failed.** 10,240 fresh direct samples of the state after its second fit give -0.76582(17), 0.0006(2) below the stripe at the same stage (-0.765174(79)). The second fit used 10,240 samples here and 5,120 for the stripe. At 1/6 holes on 12x12 no stripes is therefore lowest at U = 2, 4, 6 and 10, and the response brings twice as much without stripes as with them.
 
 ## F18. Stripes or none at 1/8 holes, U = 8 on 12x12
 
