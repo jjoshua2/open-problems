@@ -9062,3 +9062,11 @@ Actual AP16 N8 t=ω=1 g=3/2; exact weighted open six-site full oscillator floor 
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Holstein/chain_16_A_f8_w1_g1.5 | -23.456 t, total | -23.456 | HOLSTEIN-AP16-WEIGHTED-SIX-WINDOW | ready; independently audited all-charge full oscillator finite cyclic transfer |
+
+## Literal periodic P16 half U8 exact matrix cone FP32 enclosure (December 30 UTC)
+
+Actual P4x4 fixed8+8 U8 source db8265adf6783d9e5674b2994b85371ee9f422a2. Fixed ell−72.468875114196, PH+64, all165,636,900 physical residual coordinates,88,517,824 signed visits, exact residual²<.0001, all25 actual P C positive blocks. Independent proof gives [−8.468875114196,−8.468875014196]t width1e−7t unique FP32, contains known two-code numerical ED. No new ED priority, phase, pole or official score. [Proof](research/certified-Hubbard-P16-half-U8-cone-FP32/RESULT.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Hubbard/square_16_P_8_8 | -0.52930469463725 t/site | -8.468875114196 | HUBBARD-P16-HALF-U8-CONE-FP32 | ready; independently verified complete P matrix residual and all25 PSD blocks |

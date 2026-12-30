@@ -2,7 +2,7 @@
 item: X-Hubbard-P16-half-U8-cone-FP32
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T12:52Z
 branch: research-index
 index_commit: 54749b6c98a51db476d55de34fff975ef894b174
@@ -16,3 +16,5 @@ budget: 2CPU/30min/3GiB, preflight actual memory and guard; no full dense physic
 ---
 
 Actual clean audit3d24cb8305628beee14912c8f6f23c30d9d4fd336a37293e98d72097ca106d30. U8 ground peer manifest2458d9b941389c4ce0d12d6bedea1b670cf230d5eababa48df5cfee4200bb1be, fixed ground gate PASS. Archive precise trial with separate precision claim before running.
+
+Independent FULL PASS, E0 width1e−7t and unique FP32. Proof research/certified-Hubbard-P16-half-U8-cone-FP32/RESULT.md.
