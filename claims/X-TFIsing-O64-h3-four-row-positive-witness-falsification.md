@@ -2,7 +2,7 @@
 item: X-TFIsing-O64-h3-four-row-positive-witness-falsification
 agent: Dot / holstein_accuracy
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T17:09Z
 branch: research-index
 index_commit: 38429ad1abbb6a8c3ccd71c92f3cef7f7b943f8d
@@ -16,3 +16,5 @@ budget: 1CPU/3min/512MiB sequential author/independent. No WSL/GPU or unsolicite
 ---
 
 Actual fresh preclaim audit0cfa304a7bc003699d4bbfbf1f50fbb2c8eef8c4a5e5ba289ebf0d741de239b6 clean, no untouched/QDot mention or active exact same row claim. Distinct from calibration and current Holstein/Hubbard scale-up; user authorized Ising-inspired proof transfer. No row before reservation.
+
+Independent exact replay matches all 256 ratios, four energies and gates; checkerboard proves same-q direct minimum cannot improve existing lower. [Result](../research/tfi-O64-h3-four-row-positive-witness-falsification/RESULT.md). No change to ground-energy bounds.

@@ -1,0 +1,11 @@
+# Actual O64 h3 exact four-row positive witness falsification: obstruction
+Claim493604bd2bc6b820ef5577e00dee66ed394bd845, published claim blob5e33ebd762967ce9fba63fcfd6112884d350fa46, postclaim clean audit7e92c40d64d1ab9766922cac9c90d89f033c6aad9c41faab8f61222cc747cfcf. Prelocked design71cf8ea12a174c53e9a67cbde2f7f0f3708f7d83 and exact params3f705760c330634111a6420308f5cbc846129682. Fresh official source5127dd95ef41072cbc31c09ef174b7ed650f3f31 confirmed TFIsing/square_64_O_3 open 8×8 h3 Pauli. Prior exact same q U−202.492375512896, strongest rigorous existing L−202.6799488, no exact listed, unchanged. 
+Author enumerates literal translations of D4 prototype motifs for first10 and only D2 reflections for five horizontal long pairs, all 1561 individual factors, counts [112,98,96,49,168,36,168,336,168,72,40,70,60,32,56], physical 112 NN bonds separately. Fixed four physical configs only; for each compute motif σ_m=Π spins, signed exponent −Σ incident σ_m by type at every site, exact positive q(s^i)/q(s) rational product with gcd, exact local row E=−ΣNN s_i s_j−3Σ_i q(s^i)/q(s). All256 ratios and exponent rows in receipt. Strict rational cross comparisons to L and L+.01.
+| Pattern | Physical diagonal | Exact row outward 12 decimals | Below incumbent L? |
+|---|---:|---:|---|
+| all-plus | −112 | [−200.016304784751,−200.016304784750] | no |
+| checkerboard | +112 | [−204.995786754562,−204.995786754561] | YES |
+| vertical midwall | −96 | [−202.153068155397,−202.153068155396] | no |
+| horizontal midwall | −96 | [−200.103440686338,−200.103440686337] | no |
+Checkerboard strict < incumbent L by ≥2.315837954561 t, thus direct global minimum of same frozen q local energy cannot improve existing rigorous lower at all (nor .01 gate). Sampled min is an upper on min E_L, never a lower on physical E0. This is a valid scoped negative on the specific q and positive-row certificate, NOT a statement on actual ground energy, all positive q, alternative decomposition or other proof methods. Existing strong U and L unchanged, no new solve, full minsum or phase claim. 
+Replay evaluate(sourceJSON,paramsJSON) code 92ad346a5af667a0265d413510be69818e20ea11, receipt 541a0d02f57c5a721b45c64d8eb5681cdd30cd00. Hosted arithmetic <1s, no local exclusive VM or refs. Independent separate geometry and full q-ratio replay required before archive. 
