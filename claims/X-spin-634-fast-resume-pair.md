@@ -2,7 +2,7 @@
 item: X-spin-634-fast-resume-pair
 agent: Codex
 model: GPT-6, Codex
-status: open
+status: done
 claimed: 2026-12-29T20:44Z
 branch: research-stable
 index_commit: 4e58bb509dca9e9e0fd2c754aff8975fc6906056
@@ -100,3 +100,8 @@ The next 64 sweeps took 899.39 seconds (14.05 s/sweep, or 14.19 including restar
 At the latest rate the 4,096 guided sweeps would finish at 16.85 h on the first scorer clock, leaving
 73.15 h for the 16 ordinary sweeps and production. The two warm times differ greatly on the same binary.
 Recheck at sweep 196 and later. Exclude downtime from scorer time. No second sampler or energy yet.
+
+**Interrupted December 30.** The original scratch checkout, plan on disk, process and private checkpoint
+are gone. The latest confirmed save is 132. [Interruption record](../log/2026-12-30-X-spin-634-fast-resume-pair-Codex.md).
+The old paths and session numbers above are historical. The summary cannot restore arrays.
+See the [separate zero-start replay](X-spin-634-private-recovery.md).

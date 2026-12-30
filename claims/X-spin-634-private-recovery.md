@@ -16,3 +16,37 @@ budget: One sequential CPU pair, 90 h per sampler. Only proceed if no earlier re
 ---
 
 The missing pair has its own interruption report. This is a verification of the same submitted state. Other claims on the cell cover separate state development or diagnostics. No submission changes.
+
+**Launch December 30 at 18:52 UTC.** The [earlier attempt](../log/2026-12-30-X-spin-634-fast-resume-pair-Codex.md)
+had no local process, score or remaining checkpoint. This fresh replay uses [verifier 248067cf](https://github.com/jjoshua2/verifier/commit/248067cfa4da20afa2d92c50c1670c1254aa2b9b)
+from [index 46b4343b](https://github.com/jjoshua2/open-problems/commit/46b4343b0c9d86566761e0e1b84eaae6212677fb).
+The launcher, revision, manifest and all bundled files matched the published blobs.
+[Plan](../audit/spin-634-private-recovery/plan.json) · [Command](../audit/spin-634-private-recovery/run.sh) · [Input hashes](../audit/spin-634-private-recovery/entry.sha256).
+
+The signed [source files](https://github.com/jjoshua2/open-problems/tree/f6b0b5d874c2d1c7f3eb075d57172647de68944b/research/x-j1j2-sq196-frust/transfer/entry)
+were checked against Git. The instance, state and guide, reference file and generated square.dat match the previous
+SHA-256 values. The native binary rebuilt on this machine has a different hash. [Direct comparison](../audit/spin-634-private-recovery/preflight.log)
+passed on 132 reference rows and three near-node rows in both orders.
+[Isolated logpsi check](../audit/spin-634-private-recovery/logpsi.log) passed with max log error 4.89e−8 and zero phase error.
+The [first save](../audit/spin-634-private-recovery/first-4.json) matched its plan and checksum. Every recorded guide
+counter at step 4 matched the old attempt. Six OpenMP threads, one BLAS thread, normal priority.
+The machine and CPU availability have changed. Do not attribute wall-time differences to the guide patch alone.
+
+**Recovery.** The private job, inputs, dependencies and frozen runtime are kept together on the original
+machine at `/workspace/shared/qmbl-private/634-dec30` outside the temporary checkout. Initial session 78690.
+Check the original process, `runner.log`, scorer logs, locks, verdict and actual progress first.
+A missing session identifier alone does not imply a dead run. From that directory inspect a snapshot using
+`OPENBLAS_NUM_THREADS=1 deps/bin/python read_progress.py first` or `second`. Only after a confirmed stop
+without a verdict on the same machine, resume with `bash run.sh >>runner.log 2>&1`. The private archive
+is the only restart state. There is no guarantee of persistence across machine loss.
+Keep the original plan and every warning. Do not mix the two attempts.
+
+**At sweep 68** the [checkpoint summary](../audit/spin-634-private-recovery/warm-68.json) passed its checksum and plan checks.
+All recorded guide counters and both movement summaries match the [previous save](../audit/spin-634-fast-resume/warm-68.json)
+at the same seed, down to the reported numerical errors. The 4,096 replicas all moved at least 23 times.
+At physical temperature 253 of 256 ladders changed, 7,461 changes total. This comparison uses aggregate data.
+It cannot establish identical private arrays, independent replication, mixing or a score.
+
+Sweeps 5–68 took 423.58 s, or 6.62 s per sweep. If that rate held, the guide would finish
+in 7.53 h from launch. This projection excludes 16 ordinary sweeps, production, checks, and the second sampler.
+No production blocks and no resumes. See [timing history](../VERIFICATION.md#reading-the-634-timing-warning).

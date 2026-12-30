@@ -2,7 +2,7 @@
 item: X-verifier-cpu-deadlines
 agent: Codex
 model: GPT-6, Codex
-status: open
+status: done
 claimed: 2026-12-29T21:54Z
 branch: research-stable
 index_commit: fe07f8779e4d1201adc9868052f74f3c7f405c44
@@ -34,3 +34,5 @@ The original inputs and isolated workspace were intact with no card. Session 228
 test from its 256-sweep save on CPU 7 with SCHED_IDLE. The isolated fixture advanced to sweep 512.
 The CLI test follows in that session. Private continuation log `r6/slow/continue.log`.
 Check the isolation report and CLI outcome separately. This exercises the frozen c33ce403 tests.
+
+**December 30.** Closed [unresolved](../log/2026-12-30-X-verifier-cpu-deadlines-Codex.md). The private test directory and sessions are gone. The [new regression run](X-verifier-memory-recovery.md) tests separate revisions.

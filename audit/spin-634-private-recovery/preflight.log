@@ -1,0 +1,21 @@
+{
+  "sha256": {
+    "state.npz": "53b5386d6b189083ffbf030ed37c4ecc4cfb3cd1b9888929bb3fab9c82a8fdfb",
+    "square.cpp": "a6afc080ef46e499b7d53d0e0102b152f449f8c42d1b3a4b88a84e181e559aaa",
+    "square.dat": "039394b162d6515b12487bc8bcfcd92bc95d54c2b9f26a741a13e30dc61f34a0",
+    "square.so": "5afb00a86c62a6454afc743d1b49b7a675129e0ec47ad93e824eb53ceb7f3297"
+  },
+  "threads": "2",
+  "ref-57013": {
+    "n": 132,
+    "max_log_error": 4.885839643975487e-08,
+    "max_phase_error": 0.0,
+    "order_exact": true
+  },
+  "nodes": {
+    "n": 3,
+    "max_log_error": 2.842170943040401e-14,
+    "max_phase_error": 0.0,
+    "order_exact": true
+  }
+}

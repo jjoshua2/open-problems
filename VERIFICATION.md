@@ -120,16 +120,22 @@ cover [#19](https://github.com/jjoshua2/verifier/pull/19), [#22](https://github.
   upstream runs have no lattice recovery. Older pins cannot supply these checkpoints.
 
 The [old #634 run](log/2026-12-29-X-spin-634-hybrid-v2-pair-Codex.md) stopped at its last
-observed sweep 4 with no checkpoint. See the [new pair reservation](claims/X-spin-634-fast-resume-pair.md).
+observed sweep 4 with no checkpoint. See the [current pair reservation](claims/X-spin-634-private-recovery.md).
 
 ## Reading the #634 timing warning
 
-The [current pair](claims/X-spin-634-fast-resume-pair.md) started on `c33ce403`. Its
+The [December 30 replay](claims/X-spin-634-private-recovery.md) started at zero with the same state
+and seeds on 248067cf. The earlier job's private restart data were lost. Keep the two attempts separate.
+The new machine runs the six OpenMP threads at normal priority. All reported guide counters and
+movement summaries matched at [sweep 68](audit/spin-634-private-recovery/warm-68.json).
+Three ladders had yet to change at physical temperature. There are no production samples at that save.
+
+The [December 29 pair](claims/X-spin-634-fast-resume-pair.md) started on `c33ce403`. Its
 [first checkpoint](audit/spin-634-fast-resume/first-save.json) is at sweep 4.
 The [first warm save](audit/spin-634-fast-resume/warm-68.json) at sweep 68 passed readback.
 After a confirmed interruption the runner continued from that checkpoint. The
 [save at 132](audit/spin-634-fast-resume/warm-132.json) confirms the single resume at sweep 68.
-Every ladder now shows physical changes. Assess mixing separately from movement. A gap between reports does not establish that
+Every ladder showed physical changes at 132 in that attempt. Assess mixing separately from movement. A gap between reports does not establish that
 the process stopped. Check for a verdict and an active scorer before repeating a command.
 
 | Observation | How to read it |
@@ -137,12 +143,13 @@ the process stopped. Check for a verdict and an active scorer before repeating a
 | [27.37 h](log/2026-12-29-X-sq196-06-634-guided-burn-timing-Hubbard.md) | Old preflight, one OpenMP thread, seed 9411829. The median warm rate of 22.51 s × 4,096 accounts for 25.61 h. The 16 ordinary sweeps add 1.75 h. |
 | [145.43 h](audit/spin-634-fast-resume/burn-progress.json) | Cold guide projection only. The original calculation multiplies 511.294 s by 1,024 and counts the same 62.209 s of setup 1,024 times. |
 | 127.76 h | Charge startup once. The first four timed sweeps took 449.086 s, or 112.27 s per sweep. This projection still exceeds the cap and excludes the 16 ordinary sweeps and production. |
-| [62.75 h](audit/spin-634-fast-resume/warm-68.json) | First warm projection on the unchanged live scorer. Sweeps 5–68 took 3,524.92 s, averaging 55.08 s each. At that rate, 27.25 h would remain for the 16 ordinary sweeps, production and all other first-sampler work. This is only one warm interval. |
+| [62.75 h](audit/spin-634-fast-resume/warm-68.json) | First warm projection on the original scorer. Sweeps 5–68 took 3,524.92 s, averaging 55.08 s each. At that rate, 27.25 h would remain for the 16 ordinary sweeps, production and all other first-sampler work. This is only one warm interval. |
 | [16.85 h](audit/spin-634-fast-resume/warm-132.json) | Second warm projection on the same verifier. Sweeps 69–132 took 899.39 s, averaging 14.05 s each. If sustained, 73.15 h would remain inside the first 90 h cap. This excludes downtime. |
+| [7.53 h](audit/spin-634-private-recovery/warm-68.json) | December 30 replay. Sweeps 5–68 took 423.58 s, averaging 6.62 s per sweep. Guide only. The host, scheduling and verifier all changed. |
 
 The first chunk includes a full boundary check. Compare warm chunks using differences of
 elapsed time divided by differences of sweep counts. Keep ordinary sweeps and production
-separate. At the job's nice level of 6, [four diagnostic batches](https://github.com/jjoshua2/verifier/tree/19f944f4d8ab837899bf63a2b1ee86af3edfbe2f/experiments/lazy_guide/scheduling.json)
+separate. At the December 29 job's nice level of 6, [four diagnostic batches](https://github.com/jjoshua2/verifier/tree/19f944f4d8ab837899bf63a2b1ee86af3edfbe2f/experiments/lazy_guide/scheduling.json)
 spent 16.78 of 28.14 s waiting for CPU time. A [one-minute VM sample](https://github.com/jjoshua2/verifier/tree/19f944f4d8ab837899bf63a2b1ee86af3edfbe2f/experiments/lazy_guide/cpu_time.json)
 recorded 52.7% steal time. The two observations overlap and were taken after the first save.
 Neither can assign the exact cause of an earlier delay. For a new run, check available CPU
@@ -151,7 +158,7 @@ time before extrapolating from a shared machine. Keep active commands frozen.
 [Verifier PR 29](https://github.com/jjoshua2/verifier/pull/29) corrects the cold estimate and
 defers unused inverse updates. See the [separate experiment](claims/X-spin-634-lazy-guide.md).
 It is included in 2.10.0 for new jobs only. The [longer-deadline regression tests](claims/X-verifier-cpu-deadlines.md)
-are a separate job with idle priority.
+ended [without a recovered verdict](log/2026-12-30-X-verifier-cpu-deadlines-Codex.md).
 
 ## What changed in 2.9.1
 
