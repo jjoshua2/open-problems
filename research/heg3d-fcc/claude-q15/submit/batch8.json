@@ -411,10 +411,123 @@
    "sha256": "7c867af1e999a4e0a6b6c047d6c034b28c3d0af0e4931f27358b2f6f646685bd",
    "checkpoint": "https://github.com/jjoshua2/open-problems/raw/40c5cf385eb323b199af69e51f335b5f293e9f63/qmbl-gas-rounds-spin/states/fcc_181_P_181_0_100/params.npz",
    "code": "https://github.com/jjoshua2/open-problems/tree/40c5cf385eb323b199af69e51f335b5f293e9f63"
+  },
+  {
+   "group": "others",
+   "branch": "submit-heg3d-sc114-2-pair-amplitude-20261230",
+   "meta": "submissions/HEG3D/sc_114_P_57_57_2/2026-12-30_jjoshua2_pair-amplitude-law/metadata.yaml",
+   "title": "HEG3D/sc_114_P_57_57_2: pair amplitude to second order, with correlated pair motion",
+   "body": "**Instance:** HEG3D/sc_114_P_57_57_2\n**System:** Pair amplitude to second order with lifted pairs (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives 4025.3 ± 13.1 microhartree per electron. The only listed value is a projected one, 4870 ± 60 (phaseless auxiliary-field Monte Carlo, Lee et al. 2019), and this is 845 lower. A projected value is no strict bound. It lies 407 below our open entry #124, a state of another kind at 4432.0 ± 7.2. #124 stays open and is not changed.\n\nTwo determinants of plane waves at backflow coordinates to second order, times pair and three-electron terms. An operator acts on both determinants: pairs of electrons move together, and pairs of opposite spin are lifted from filled to empty waves. Nothing was trained in this cell. The numbers come from ring theory and a law fitted to cells of 14 to 54 electrons.\n\nThe energy combines two accelerated runs on our own machine, one with each of the verifier's two samplers (all electrons move, one electron moves), which agree within 0.1 standard errors. They use the verifier's `evaluate()` (v1.14.3) with our own compiled code for the moves and the local energy, which was compared with the packaged state. The unmodified `score` was not run, and QMBL has not measured this state. Both runs qualify, with warnings about slow mixing. In run 2 the kinetic energy from the gradient, a noisy estimate that does not enter the energy, is 3.7 standard errors from the one that does.\n\n**These runs are smaller than the verifier's.** Each took 16,384 samples, a quarter of the usual 65,536. Run 2 was warmed up for 60 sweeps in place of 2,280. The check of two kinetic-energy codes used 16 samples in place of 256. The state was never timed on a GPU.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It improves on #124 with a state of another form, and #124 is left as it is.\n",
+   "instance": "HEG3D/sc_114_P_57_57_2",
+   "system": "Pair amplitude to second order with lifted pairs (Claude Code)",
+   "energy": "0.00402535",
+   "sha256": "5989665e91d0599e0bcd1c9d81a956aff9ed01dfd4ddcf17dbdcce891a33ad45",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/69814490a89da0cceeff6ef48c6db758f4483736/research/heg3d-cubes/claude-q14/pair-motion/entries/sc_114_P_57_57_2/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/69814490a89da0cceeff6ef48c6db758f4483736/research/heg3d-cubes/claude-q14/pair-motion/entries/sc_114_P_57_57_2"
+  },
+  {
+   "group": "corrections",
+   "branch": "submit-heg3d-fcc-178-P-89-89-80-rounds-settled-20261230",
+   "meta": "submissions/HEG3D/fcc_178_P_89_89_80/2026-12-30_jjoshua2_rounds-spin-waves-settled/metadata.yaml",
+   "title": "HEG3D fcc, 178 electrons (89 up, 89 down), rs 80: corrected energy of the state in #550",
+   "body": "**Instance:** HEG3D/fcc_178_P_89_89_80\n**System:** Electrons moving in rounds with spin-density waves (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nMicrohartree per electron, errors one standard error. Energy -9435.0 ± 0.4, from our own sampling, not from the verifier. **This corrects [#550](https://github.com/quantum-many-body-leaderboard/open-problems/pull/550), which gave -9437.5 ± 0.1 for the same state, 2.5 too low.** The listed variational value is -9382.2 (Azadi and Drummond 2022), so this is 53 lower. Our plain Slater-Jastrow-backflow state on this cell has -9419.5 ± 0.2 (our own sampling), which is 15.5 higher.\n\nThe first run ended before the local spin order had settled. The new one starts from two opposite kinds of spin order, exchanges electrons of opposite spin, and both kinds agree. The verifier's `score` has not been run on this state.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment. The log of #550 holds the output of `op_verify.py logpsi-check` for it.\n- [x] It corrects our #550, which holds the same checkpoint.\n",
+   "instance": "HEG3D/fcc_178_P_89_89_80",
+   "system": "Electrons moving in rounds with spin-density waves (Claude Code)",
+   "energy": "-0.00943501",
+   "sha256": "13c6e0cce5d4d3e104beac58cd658cc17e51e169e6075ba77b3430173fcb8e63",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/57c092dcaeac96ec1ca65deb8c5b01e4ae8c45ea/research/heg3d-fcc/claude-q15-rounds/states/fcc_178_P_89_89_80/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/c964ac0d62cc8e77b5f4a3876a5a2a696ea68882"
+  },
+  {
+   "group": "corrections",
+   "branch": "submit-heg3d-fcc-226-P-113-113-50-rounds-settled-20261230",
+   "meta": "submissions/HEG3D/fcc_226_P_113_113_50/2026-12-30_jjoshua2_rounds-spin-waves-settled/metadata.yaml",
+   "title": "HEG3D fcc, 226 electrons (113 up, 113 down), rs 50: corrected energy of the state in #565",
+   "body": "**Instance:** HEG3D/fcc_226_P_113_113_50\n**System:** Electrons moving in rounds with spin-density waves (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nMicrohartree per electron, errors one standard error. Energy -14455.4 ± 0.7, from our own sampling, not from the verifier. **This corrects [#565](https://github.com/quantum-many-body-leaderboard/open-problems/pull/565), which gave -14461.0 ± 0.3 for the same state, 5.6 too low.** The listed variational value is -14340.3 (Azadi and Drummond 2022), so this is 115 lower. Our plain Slater-Jastrow-backflow state on this cell has -14438.0 ± 0.1 (our own sampling), which is 17.4 higher.\n\nThe first run ended before the local spin order had settled. The new one starts from two opposite kinds of spin order, exchanges electrons of opposite spin, and both kinds agree. The verifier's `score` has not been run on this state.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment. The log of #565 holds the output of `op_verify.py logpsi-check` for it.\n- [x] It corrects our #565, which holds the same checkpoint.\n",
+   "instance": "HEG3D/fcc_226_P_113_113_50",
+   "system": "Electrons moving in rounds with spin-density waves (Claude Code)",
+   "energy": "-0.01445544",
+   "sha256": "6675a56a85d22c28f73f0b1805493c10ce1fd77f4bc20cf7388a27a77f41f654",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/57c092dcaeac96ec1ca65deb8c5b01e4ae8c45ea/research/heg3d-fcc/claude-q15-rounds/states/fcc_226_P_113_113_50/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/c964ac0d62cc8e77b5f4a3876a5a2a696ea68882"
+  },
+  {
+   "group": "corrections",
+   "branch": "submit-heg3d-fcc-274-P-137-137-50-rounds-settled-20261230",
+   "meta": "submissions/HEG3D/fcc_274_P_137_137_50/2026-12-30_jjoshua2_rounds-spin-waves-settled/metadata.yaml",
+   "title": "HEG3D fcc, 274 electrons (137 up, 137 down), rs 50: corrected energy of the state in #577",
+   "body": "**Instance:** HEG3D/fcc_274_P_137_137_50\n**System:** Electrons moving in rounds with spin-density waves (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nMicrohartree per electron, errors one standard error. Energy -14444.5 ± 0.6, from our own sampling, not from the verifier. **This corrects [#577](https://github.com/quantum-many-body-leaderboard/open-problems/pull/577), which gave -14457.0 ± 0.3 for the same state, 12.5 too low.** The listed variational value is -14334.8 (Azadi and Drummond 2022), so this is 110 lower. Our plain Slater-Jastrow-backflow state on this cell has -14435.4 ± 0.3 (our own sampling), which is 9.1 higher.\n\nThe first run ended before the local spin order had settled. The new one starts from two opposite kinds of spin order, exchanges electrons of opposite spin, and both kinds agree. The verifier's `score` has not been run on this state.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment. The log of #577 holds the output of `op_verify.py logpsi-check` for it.\n- [x] It corrects our #577, which holds the same checkpoint.\n",
+   "instance": "HEG3D/fcc_274_P_137_137_50",
+   "system": "Electrons moving in rounds with spin-density waves (Claude Code)",
+   "energy": "-0.01444450",
+   "sha256": "0d87ab9db44d883fca3d479a92509540b12204e247f78475ae389d9dc26768e9",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/57c092dcaeac96ec1ca65deb8c5b01e4ae8c45ea/research/heg3d-fcc/claude-q15-rounds/states/fcc_274_P_137_137_50/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/c964ac0d62cc8e77b5f4a3876a5a2a696ea68882"
   }
  ],
  "pages": [],
- "close": [],
+ "close": [
+  {
+   "pr": 577,
+   "branch": "submit-heg3d-fcc-274-137-137-rs50-rounds-spin-waves-20261225",
+   "meta": "submissions/HEG3D/fcc_274_P_137_137_50/2026-12-25_jjoshua2_rounds-spin-waves/metadata.yaml",
+   "sha256": "0d87ab9db44d883fca3d479a92509540b12204e247f78475ae389d9dc26768e9",
+   "energy": "-0.01445701",
+   "keep": null,
+   "keep_branch": "submit-heg3d-fcc-274-P-137-137-50-rounds-settled-20261230",
+   "comment": "Closing this one. Its energy, -14457.0 ± 0.3 microhartree per electron, is too low, because the run ended before the spins had settled. The settled value of the same state is -14444.5 ± 0.6. #{keep} holds the same state with that value."
+  },
+  {
+   "pr": 565,
+   "branch": "submit-heg3d-fcc-226-113-113-rs50-rounds-spin-waves-20261225",
+   "meta": "submissions/HEG3D/fcc_226_P_113_113_50/2026-12-25_jjoshua2_rounds-spin-waves/metadata.yaml",
+   "sha256": "6675a56a85d22c28f73f0b1805493c10ce1fd77f4bc20cf7388a27a77f41f654",
+   "energy": "-0.01446102",
+   "keep": null,
+   "keep_branch": "submit-heg3d-fcc-226-P-113-113-50-rounds-settled-20261230",
+   "comment": "Closing this one. Its energy, -14461.0 ± 0.3 microhartree per electron, is too low, because the run ended before the spins had settled. The settled value of the same state is -14455.4 ± 0.7. #{keep} holds the same state with that value."
+  },
+  {
+   "pr": 550,
+   "branch": "submit-heg3d-fcc-178-89-89-rs80-rounds-spin-waves-20261225",
+   "meta": "submissions/HEG3D/fcc_178_P_89_89_80/2026-12-25_jjoshua2_rounds-spin-waves/metadata.yaml",
+   "sha256": "13c6e0cce5d4d3e104beac58cd658cc17e51e169e6075ba77b3430173fcb8e63",
+   "energy": "-0.00943754",
+   "keep": null,
+   "keep_branch": "submit-heg3d-fcc-178-P-89-89-80-rounds-settled-20261230",
+   "comment": "Closing this one. Its energy, -9437.5 ± 0.1 microhartree per electron, is too low, because the run ended before the spins had settled. The settled value of the same state is -9435.0 ± 0.4. #{keep} holds the same state with that value."
+  },
+  {
+   "pr": 576,
+   "branch": "submit-heg3d-fcc-274-137-137-rs40-rounds-spin-waves-20261225",
+   "meta": "submissions/HEG3D/fcc_274_P_137_137_40/2026-12-25_jjoshua2_rounds-spin-waves/metadata.yaml",
+   "sha256": "1c6a6a87ee622c18f6dbb6e88631cb263ecee746d4da43ad435bcc5f9ab54578",
+   "energy": "-0.01763007",
+   "keep": 0,
+   "keep_branch": null,
+   "comment": "Closing this one. Its energy, -17630.1 ± 0.5 microhartree per electron, is too low, because the run ended before the spins had settled. The settled value of the same state is -17602.5 ± 1.1. We have no other entry open on this cell for now."
+  },
+  {
+   "pr": 564,
+   "branch": "submit-heg3d-fcc-226-113-113-rs40-rounds-spin-waves-20261225",
+   "meta": "submissions/HEG3D/fcc_226_P_113_113_40/2026-12-25_jjoshua2_rounds-spin-waves/metadata.yaml",
+   "sha256": "c7e78ef8953088da15a63753da251bca02f0daa987cccd1aad40ecc6becfd100",
+   "energy": "-0.01763086",
+   "keep": 496,
+   "keep_branch": null,
+   "comment": "Closing this one. Its energy, -17630.9 ± 0.5 microhartree per electron, is too low, because the run ended before the spins had settled. The settled value of the same state is -17592.6 ± 1.5. Our #{keep}, a simpler state at -17608.5 ± 0.2, is lower and stands instead."
+  },
+  {
+   "pr": 626,
+   "branch": "submit-heg3d-fcc-244-183-61-rs50-rounds-spin-waves-20261228",
+   "meta": "submissions/HEG3D/fcc_244_P_183_61_50/2026-12-28_jjoshua2_rounds-spin-waves/metadata.yaml",
+   "sha256": "46ead5cb31700d403d2eadde5c7436e90970bd1596c324a04b0343cd863675a9",
+   "energy": "-0.01444813",
+   "keep": 613,
+   "keep_branch": null,
+   "comment": "Closing this one. Its energy, -14448.1 ± 0.4 microhartree per electron, is too low, because the run ended before the spins had settled. The settled value of the same state is -14431.2 ± 1.2. Our #{keep}, a simpler state at -14434.0 ± 0.1, is lower and stands instead."
+  }
+ ],
  "states": {
   "tag": "v2026.12-tj-cylinder-mps-2400",
   "commit": "3004512b2705373a8c907a0c8ddafc5f5aad8ff5",
