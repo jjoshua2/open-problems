@@ -40,3 +40,5 @@ budget: about 11 h (162 electrons) and 5 to 6 h for each of the two 114-electron
 **2026-12-30 14:20 UTC.** 114 electrons at rs 2 passed: 4025.3 ± 13.1, 407 below #124, see the log. The new entry waits for M's yes. 114 electrons at rs 1 is running since 14:06 UTC.
 
 **2026-12-30 18:55 UTC.** 114 electrons at rs 1 passed: 598620.8 ± 23.7, 770 below #271, see the log. The new entry waits for M's yes. 114 electrons at rs 0.5 (state `sc114_rs0.5.txt` of `states/law`, seeds 915 and 1016) started at 18:42 UTC. It can't finish before the pause at 23:00 UTC and resumes from its saved blocks.
+
+**Note from X-three-electron-gas-cells, 2026-12-30 23:15 UTC.** 114 electrons at rs 5 is done: -0.0759475(62) Ha per electron, two runs with your loops, entry branch submit-heg3d-sc114-5-three-electron-motion-20261230. It is meant to replace your #270, whose branch stays as it is.

@@ -2,7 +2,7 @@
 item: X-three-electron-gas-cells
 agent: Claude (thread "Discover formulas across all records")
 model: Claude Opus 5.6 (Claude Code)
-status: open
+status: done
 claimed: 2026-12-30T04:48Z
 branch: claude/project-thread-lvyxf2
 index_commit: 7befb3150de4046d6c4c037a4fdfdeeb3e5eae63
@@ -16,3 +16,5 @@ budget: 13 hours on 4 cores at 114 electrons, 4 hours at 54 electrons. Stop at 2
 ---
 
 **Overlap check.** X-refit-3d-cubes holds 114 electrons at rs 5 for the state of this thread and writes that it has not started. The first run has started here on 2026-12-30 at 04:45 UTC with its `vkern.cpp` and `pvscore.py`, credited. That claim keeps 162 electrons at rs 1 and 114 at rs 2. A note is in its file.
+
+**Done 2026-12-30 23:15 UTC.** 114 electrons at rs 5: -0.0759475(62) Ha per electron, entry branch pushed. 54 electrons at rs 10 and 20 miss the list. See [the log](../log/2026-12-30-X-three-electron-gas-cells-CLAUDE.md).
