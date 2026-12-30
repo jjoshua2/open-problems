@@ -2,7 +2,7 @@
 item: X-J1J2-P16-j055-ground-gap-precision
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T22:05Z
 branch: research-index
 index_commit: 457d4c0c79713d5dc8812af0d24e3753470ea3ee
@@ -16,3 +16,5 @@ budget: 2CPU15min1.5GiB each author/peer, aggregate≥1GiB; stop if source, symm
 ---
 
 Fresh start and audit fc5193465c301feb20f7c4e27c411cbe7ce94fe764abbf8d634faeffdba5f90d at actual457d4c0c; unrelated FCC274 spin refit claim flagged missing index_commit, no overlap with this exact target. No numerical trial or census yet. [Frozen design](../research/certified-J1J2-P16-j055-ground-gap-precision/DESIGN.md) and [independent review](../research/certified-J1J2-P16-j055-ground-gap-precision/INDEPENDENT-DESIGN-REVIEW.md). User requested ongoing exact precision transfer; external submission held.
+
+Independent exact full-domain replay PASS; all ground, first and gap raw outward interval widths4e−12, unique correctly rounded FP32 values. [Evidence](../research/certified-J1J2-P16-j055-ground-gap-precision/RESULT.md). Stop fixed trial.

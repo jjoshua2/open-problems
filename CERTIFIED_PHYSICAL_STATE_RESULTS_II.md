@@ -1560,3 +1560,7 @@ Full signed AP8 fixed4, E0 [−11.388397354191,−11.388397323461]t, unchanged e
 ## P6 FP32-scale full oscillator class-gap transfer (December 30 UTC)
 
 Actual periodic fixed3 spinless six-site Holstein, independently verified fixed M20 exact variance full M21, all 5,920,200 physical configs, inherited D6 second pole −8.40. E0 [−8.584423625567,−8.584423625423]t, independent exact scalar Esep [−8.024142418337,−8.024142418336] gives **[.560281207086,.560281207231]t**, width **1.45e−10t**, far beyond FP32-scale. [Independent proof](research/certified-Holstein-P6-FP32-centered-M20/RESULT.md). No phase or cross-sector excitation claim, no external acceptance.
+
+## J1J2 P16 j=.55 full ground / first / gap precision transfer (December 30 UTC)
+
+Actual periodic 4×4 J2/J1=.55, prior certified unique S0 A1 k0 ground and unique S0 B1 k0 first, full global poles −8.214/−8.193. Fixed independent exact all12870 M0 H/H² per state, exact residual variances ~1e−21. Ground [−8.377513082234,−8.377513082233], first [−8.203849348319,−8.203849348318], **gap [0.173663733914,0.173663733915] J1**. Raw widths4e−12, unique FP32 bins all three. Prior identities unchanged, no new phase or thermodynamic inference. [Independent exact precision proof](research/certified-J1J2-P16-j055-ground-gap-precision/RESULT.md).

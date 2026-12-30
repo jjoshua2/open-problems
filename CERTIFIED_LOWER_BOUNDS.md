@@ -9127,3 +9127,11 @@ Full infinite positive coherent functional with exact directed rational sqrt, lo
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Holstein/chain_16_A_f8_w1_g1.5 | -23.335842 t, total | -23.335842 | HOLSTEIN-AP16-COHERENT-FINAL-ELECTRONIC-WEIGHT | ready; independently verified exact full-domain final fixed-shape electronic refit |
+
+## J1J2 P16 j=.55 full-domain Temple precision (December 30 UTC)
+
+Ground physical [−8.377513082234,−8.377513082233] J1, raw Pauli [−33.510052328936,−33.510052328932], width4e−12; independent exact full H/H² and prior global spectral pole, correctly rounded FP32. Same outward ground upper, strictly stronger lower. All three ground, first and gap passed. [Proof](research/certified-J1J2-P16-j055-ground-gap-precision/RESULT.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| J1J2/square_16_P_0.55 | -0.523594567639625 J/site | -33.510052328936 | J1J2-P16-J055-TEMPLE-FP32 | ready; independently validated exact full-domain Temple with prior spectral pole |

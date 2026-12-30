@@ -1,0 +1,13 @@
+{
+  "words": 12870,
+  "group": 256,
+  "bonds": 64,
+  "NN": 32,
+  "NNN": 32,
+  "A1_dim": 107,
+  "B1_dim": 92,
+  "B1_incompatible_orbits": 15,
+  "character_checks": 154440,
+  "A1_full_words": 12870,
+  "B1_nonzero_words": 11876
+}
