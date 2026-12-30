@@ -1,0 +1,128 @@
+{
+  "localCAR": {
+    "tests": 960,
+    "checks": [
+      "local spin algebra",
+      "local eta algebra",
+      "spin z plus",
+      "spin z minus",
+      "eta z plus",
+      "eta z minus",
+      "spin double commutator",
+      "eta double commutator",
+      "M eta scalar plus",
+      "M eta scalar minus",
+      "C spin scalar plus",
+      "C spin scalar minus",
+      "opposite-site staggered eta hopping",
+      "onsite eta lowering energy",
+      "spin invariance bond"
+    ],
+    "siteModes": "up,down",
+    "bondModes": "site0_up,site0_down,site1_up,site1_down",
+    "physicalEvenRingBonds": 10,
+    "sourceSeamOppositeStagger": true
+  },
+  "spinMassUpper": {
+    "exact": "25219043753412039/1000000000000000",
+    "outward15": [
+      "25219043753412039",
+      "25219043753412039"
+    ]
+  },
+  "spinChiLower": {
+    "exact": "10609117246719117/1000000000000000",
+    "outward15": [
+      "10609117246719117",
+      "10609117246719117"
+    ]
+  },
+  "chargeChiLower": {
+    "exact": "18396086474611/125000000000000",
+    "outward15": [
+      "147168691796888",
+      "147168691796888"
+    ]
+  },
+  "groundUpper": {
+    "exact": "-45580645591973/7812500000000",
+    "outward15": [
+      "-5834322635772544",
+      "-5834322635772544"
+    ]
+  },
+  "N8Floor": {
+    "exact": "-55288/6915",
+    "outward15": [
+      "-7995372378886479",
+      "-7995372378886478"
+    ]
+  },
+  "Sge2Floor": {
+    "exact": "-2281698532401/500000000000",
+    "outward15": [
+      "-4563397064802000",
+      "-4563397064802000"
+    ]
+  },
+  "spinBrightUpper": {
+    "exact": "8406347917804013/17681862077865195",
+    "outward15": [
+      "475422095296591",
+      "475422095296592"
+    ]
+  },
+  "chargeBrightLower": {
+    "exact": "19869282853698659/10804687500000000",
+    "outward15": [
+      "1838950256886065",
+      "1838950256886066"
+    ]
+  },
+  "chargeMinusSpin": {
+    "exact": "17366530449136227681701536951567/12736466277962273273437500000000",
+    "outward15": [
+      "1363528161589473",
+      "1363528161589474"
+    ]
+  },
+  "matchedChargeLower": {
+    "exact": "580799739/250000000000",
+    "outward15": [
+      "2323198956000",
+      "2323198956000"
+    ]
+  },
+  "matchedDifference": {
+    "exact": "-418263471714229029413363179/884093103893259750000000000",
+    "outward15": [
+      "-473098896340592",
+      "-473098896340591"
+    ]
+  },
+  "Sge2ExcitationLower": {
+    "exact": "79432848185659/62500000000000",
+    "outward15": [
+      "1270925570970544",
+      "1270925570970544"
+    ]
+  },
+  "Sge2MinusSpinUpper": {
+    "exact": "175824784241615243587946847701/221023275973314937500000000000",
+    "outward15": [
+      "795503475673952",
+      "795503475673953"
+    ]
+  },
+  "etaGe1MinusSpinUpper": {
+    "exact": "17366530449136227681701536951567/12736466277962273273437500000000",
+    "outward15": [
+      "1363528161589473",
+      "1363528161589474"
+    ]
+  },
+  "primaryPass": true,
+  "matchedNoncertifies": true,
+  "secondaryEtaPass": true,
+  "secondarySpinPass": true
+}

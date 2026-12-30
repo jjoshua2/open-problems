@@ -1,0 +1,38 @@
+{
+  "status": "AUTHOR fixed bright-onset ordering & two sector exclusions PASS, independent peer required",
+  "claim": "3f4914a8adc6a92efe9c4ac8d1e8e25946f4e424",
+  "files": {
+    "research/certified-Hubbard-P10-U4-spin-charge-spectral-onset/README.md": "cce4028bcb6fff88aa0745b639cf39f0151a1784",
+    "research/certified-Hubbard-P10-U4-spin-charge-spectral-onset/verify.js": "f7461f1b8084264d2ca67bf60c8bb0c71d866f27",
+    "research/certified-Hubbard-P10-U4-spin-charge-spectral-onset/rows.json": "7eebc99c8724d69ed515e29939acbdd6151452a8",
+    "research/certified-Hubbard-P10-U4-spin-charge-spectral-onset/source-receipt.json": "66ffd4a6d4bbe42229a38c006d84936ca372c5c0"
+  },
+  "source": {
+    "claim": "3f4914a8adc6a92efe9c4ac8d1e8e25946f4e424",
+    "claimBlob": "d66bad14ce48dc96215f69615c92b9c8f9a4fa2e",
+    "preclaim": "944588722efcf131c9443c7a99976e1c69815b37",
+    "officialRepo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "sourceCommit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sourcePath": "data/Hubbard/chain_10_P_5_4.json",
+    "pin": "d43c4917b733caa9803f026733c8a85cb911d4e2",
+    "main": "d43c4917b733caa9803f026733c8a85cb911d4e2",
+    "bytesEqual": true,
+    "neutralPeer": "8ed973d508ca891f31ffc8e436860be53db471e0",
+    "staticPeer": "0f7580dc9cae6387e9533982794e7f2461d4268a",
+    "N8Peer": "5301d462840a936c781a057609cfd5c548da2d7b",
+    "M2Peer": "54cfc2f7e6aa755f5e1d52ead44ce99ac2f66783",
+    "replayInputs": [
+      "0f7580dc9cae6387e9533982794e7f2461d4268a",
+      "5301d462840a936c781a057609cfd5c548da2d7b",
+      "54cfc2f7e6aa755f5e1d52ead44ce99ac2f66783",
+      "90cb732427a4195d0a92bb1f77d0d5c7bc20614f",
+      "e1edac3f6a9d2cd161931f8e23d9102910a43112",
+      "8ed973d508ca891f31ffc8e436860be53db471e0",
+      "d43c4917b733caa9803f026733c8a85cb911d4e2",
+      "97ca512c7e3fd039894a4c9dc15931bb97806517",
+      "db2eb44060b69c7bcac8c9795c1caea28d616df4",
+      "71d86e144ff3a809631f140a07404efc8390a712"
+    ]
+  },
+  "readback": true
+}

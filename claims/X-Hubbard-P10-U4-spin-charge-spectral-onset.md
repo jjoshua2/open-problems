@@ -2,7 +2,7 @@
 item: X-Hubbard-P10-U4-spin-charge-spectral-onset
 agent: Dot / molecular_independent
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T01:44Z
 branch: research-index
 index_commit: 944588722efcf131c9443c7a99976e1c69815b37
@@ -16,3 +16,5 @@ budget: 2cores/12min/2GiB; ≤20 directed scalar comparisons and1024 exact local
 ---
 
 **Overlap:** actual refreshed944588722efcf131c9443c7a99976e1c69815b37 audit465270ca324d9faae74e469e2354ed16b60d7f9e0aa48558ef1cd1fa48d6b01f clean, new owner tri91 HEG claim distinct. Prior static response proof explicitly only channels, not spectral order/true first identity; previous P10 charge/plateau proof did not make this observable claim. New N8 exact auxiliary floor independently verified, archive attached in same research-index update as this reservation. No existing same spectral-onset claim, X-frozen-four other Hubbard rows, no blind overlap. New fixed spectral proof consumer from retrospective exact moments and qualified new auxiliary pole; no new eigensolve.
+
+**Progress: independent FULL PASS.** All15 source/prior artifact hashes; literal source pin/default, unique S0 eta0 K0, exact static χ/m0 with error/fidelity, qualified N8−55288/6915 and S≥2 M2 floor−4.563397064802. Alternate Jordan-Wigner tensor ladder algebra all960 exact local entries, M S1η0, C S0η1, [H,η−]=−4η−, norm²η(η+1) for neutral eigenvectors, commuting Hamiltonian Casimirs. No elastic at π and both χ positive. Spin bright onset ≤.475422095296592t, charge ≥1.838950256886065t; difference≥1.363528161589473t, matched generic lower difference−.473098896340592 noncertifies. All η≥1/S≥2 levels respectively ≥1.363528161589473/.795503475673952t above available spin-bright excitation. Thus first distinct neutral eigenspace confined to eta0,S≤1, actual S0/S1/K/multiplicity unresolved. All primary and secondary gates PASS. No exact onset value, new q/energy solve/phase. Author9cdc4c5fdaa44f5588a497140d94d9ca916781f4; peer34a5d737919c4bd845d8c595c49a7aec34f9045d.

@@ -1,0 +1,223 @@
+{
+  "author": "9cdc4c5fdaa44f5588a497140d94d9ca916781f4",
+  "source": {
+    "claim": "3f4914a8adc6a92efe9c4ac8d1e8e25946f4e424",
+    "claimBlob": "d66bad14ce48dc96215f69615c92b9c8f9a4fa2e",
+    "preclaim": "944588722efcf131c9443c7a99976e1c69815b37",
+    "officialRepo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "sourceCommit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sourcePath": "data/Hubbard/chain_10_P_5_4.json",
+    "pin": "d43c4917b733caa9803f026733c8a85cb911d4e2",
+    "main": "d43c4917b733caa9803f026733c8a85cb911d4e2",
+    "bytesEqual": true,
+    "neutralPeer": "8ed973d508ca891f31ffc8e436860be53db471e0",
+    "staticPeer": "0f7580dc9cae6387e9533982794e7f2461d4268a",
+    "N8Peer": "5301d462840a936c781a057609cfd5c548da2d7b",
+    "M2Peer": "54cfc2f7e6aa755f5e1d52ead44ce99ac2f66783",
+    "replayInputs": [
+      "0f7580dc9cae6387e9533982794e7f2461d4268a",
+      "5301d462840a936c781a057609cfd5c548da2d7b",
+      "54cfc2f7e6aa755f5e1d52ead44ce99ac2f66783",
+      "90cb732427a4195d0a92bb1f77d0d5c7bc20614f",
+      "e1edac3f6a9d2cd161931f8e23d9102910a43112",
+      "8ed973d508ca891f31ffc8e436860be53db471e0",
+      "d43c4917b733caa9803f026733c8a85cb911d4e2",
+      "97ca512c7e3fd039894a4c9dc15931bb97806517",
+      "db2eb44060b69c7bcac8c9795c1caea28d616df4",
+      "71d86e144ff3a809631f140a07404efc8390a712"
+    ]
+  },
+  "hashes": {
+    "checks": [
+      "0f7580dc9cae6387e9533982794e7f2461d4268a",
+      "5301d462840a936c781a057609cfd5c548da2d7b",
+      "54cfc2f7e6aa755f5e1d52ead44ce99ac2f66783",
+      "90cb732427a4195d0a92bb1f77d0d5c7bc20614f",
+      "e1edac3f6a9d2cd161931f8e23d9102910a43112",
+      "8ed973d508ca891f31ffc8e436860be53db471e0",
+      "d43c4917b733caa9803f026733c8a85cb911d4e2",
+      "97ca512c7e3fd039894a4c9dc15931bb97806517",
+      "db2eb44060b69c7bcac8c9795c1caea28d616df4",
+      "71d86e144ff3a809631f140a07404efc8390a712",
+      "d66bad14ce48dc96215f69615c92b9c8f9a4fa2e",
+      "cce4028bcb6fff88aa0745b639cf39f0151a1784",
+      "f7461f1b8084264d2ca67bf60c8bb0c71d866f27",
+      "7eebc99c8724d69ed515e29939acbdd6151452a8",
+      "66ffd4a6d4bbe42229a38c006d84936ca372c5c0"
+    ],
+    "src": [
+      [
+        "data/Hubbard/chain_10_P_5_4.json",
+        "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "d43c4917b733caa9803f026733c8a85cb911d4e2"
+      ],
+      [
+        "data/Hubbard/chain_10_P_5_4.json",
+        null,
+        "d43c4917b733caa9803f026733c8a85cb911d4e2"
+      ]
+    ],
+    "staticPeer": {
+      "author": "9986dca923464cd8bbf0abd8cee4430eeda80911",
+      "note": "90cb732427a4195d0a92bb1f77d0d5c7bc20614f",
+      "code": "800e1fae79a2c11bdf07889c2ea8a20aa35fbfda",
+      "rows": "97ca512c7e3fd039894a4c9dc15931bb97806517",
+      "priorPeer": "8ed973d508ca891f31ffc8e436860be53db471e0",
+      "source": "d43c4917b733caa9803f026733c8a85cb911d4e2",
+      "q": "f41ef04d43cc756aab2fca495b165e42af396b40",
+      "spin": "86de1e24e3f5c789aa66acc44bf916723bb3c04e",
+      "charge": "810d7e16532bc2e7ecfa9c5eccf83c7a61fa1775"
+    },
+    "N8Peer": {
+      "author": "8a0814374cf383d8d5a0c31664407733647c4f74",
+      "path": "research/certified-Hubbard-P10-U4-all-number-plateau/independent/",
+      "status": "Independent exact PASS",
+      "files": {
+        "research/certified-Hubbard-P10-U4-all-number-plateau/independent/README.md": "3790f2578debe0197f2281a2d2bfc499cc127019",
+        "research/certified-Hubbard-P10-U4-all-number-plateau/independent/alternate.js": "51f9cce5b0d653fa49814e3ce48226d2f91c61bd",
+        "research/certified-Hubbard-P10-U4-all-number-plateau/independent/receipt.json": "db2eb44060b69c7bcac8c9795c1caea28d616df4"
+      }
+    },
+    "M2Peer": {
+      "author": "c657c9734442be060b72fc2be8498fa8dd7dba9a",
+      "status": "independent full pass, old dimer nonwin retained",
+      "files": {
+        "note": "e1edac3f6a9d2cd161931f8e23d9102910a43112",
+        "graphCode": "4b218b2210bf828b955f03a9b9abc6c4288e70bc",
+        "rowReceipts": "71d86e144ff3a809631f140a07404efc8390a712",
+        "treeReceipts": "1f9e5674130a242a109cc0fe202aa0a0600fb4c9",
+        "productCode": "75ea688f8ee1237c549e58d3c2029dcc676ae065",
+        "productReceipt": "fd4d802ee9be85fca1795325b810182aa3db6015",
+        "source": "57cf5b6c440e115be1f070696c0070e878f088c9"
+      }
+    }
+  },
+  "exact": {
+    "localCAR": {
+      "tests": 960,
+      "checks": [
+        "local spin algebra",
+        "local eta algebra",
+        "spin z plus",
+        "spin z minus",
+        "eta z plus",
+        "eta z minus",
+        "spin double commutator",
+        "eta double commutator",
+        "M eta scalar plus",
+        "M eta scalar minus",
+        "C spin scalar plus",
+        "C spin scalar minus",
+        "opposite-site staggered eta hopping",
+        "onsite eta lowering energy",
+        "spin invariance bond"
+      ],
+      "siteModes": "up,down",
+      "bondModes": "site0_up,site0_down,site1_up,site1_down",
+      "physicalEvenRingBonds": 10,
+      "sourceSeamOppositeStagger": true
+    },
+    "spinMassUpper": {
+      "exact": "25219043753412039/1000000000000000",
+      "outward15": [
+        "25219043753412039",
+        "25219043753412039"
+      ]
+    },
+    "spinChiLower": {
+      "exact": "10609117246719117/1000000000000000",
+      "outward15": [
+        "10609117246719117",
+        "10609117246719117"
+      ]
+    },
+    "chargeChiLower": {
+      "exact": "18396086474611/125000000000000",
+      "outward15": [
+        "147168691796888",
+        "147168691796888"
+      ]
+    },
+    "groundUpper": {
+      "exact": "-45580645591973/7812500000000",
+      "outward15": [
+        "-5834322635772544",
+        "-5834322635772544"
+      ]
+    },
+    "N8Floor": {
+      "exact": "-55288/6915",
+      "outward15": [
+        "-7995372378886479",
+        "-7995372378886478"
+      ]
+    },
+    "Sge2Floor": {
+      "exact": "-2281698532401/500000000000",
+      "outward15": [
+        "-4563397064802000",
+        "-4563397064802000"
+      ]
+    },
+    "spinBrightUpper": {
+      "exact": "8406347917804013/17681862077865195",
+      "outward15": [
+        "475422095296591",
+        "475422095296592"
+      ]
+    },
+    "chargeBrightLower": {
+      "exact": "19869282853698659/10804687500000000",
+      "outward15": [
+        "1838950256886065",
+        "1838950256886066"
+      ]
+    },
+    "chargeMinusSpin": {
+      "exact": "17366530449136227681701536951567/12736466277962273273437500000000",
+      "outward15": [
+        "1363528161589473",
+        "1363528161589474"
+      ]
+    },
+    "matchedChargeLower": {
+      "exact": "580799739/250000000000",
+      "outward15": [
+        "2323198956000",
+        "2323198956000"
+      ]
+    },
+    "matchedDifference": {
+      "exact": "-418263471714229029413363179/884093103893259750000000000",
+      "outward15": [
+        "-473098896340592",
+        "-473098896340591"
+      ]
+    },
+    "Sge2ExcitationLower": {
+      "exact": "79432848185659/62500000000000",
+      "outward15": [
+        "1270925570970544",
+        "1270925570970544"
+      ]
+    },
+    "Sge2MinusSpinUpper": {
+      "exact": "175824784241615243587946847701/221023275973314937500000000000",
+      "outward15": [
+        "795503475673952",
+        "795503475673953"
+      ]
+    },
+    "etaGe1MinusSpinUpper": {
+      "exact": "17366530449136227681701536951567/12736466277962273273437500000000",
+      "outward15": [
+        "1363528161589473",
+        "1363528161589474"
+      ]
+    },
+    "primaryPass": true,
+    "matchedNoncertifies": true,
+    "secondaryEtaPass": true,
+    "secondarySpinPass": true
+  }
+}
