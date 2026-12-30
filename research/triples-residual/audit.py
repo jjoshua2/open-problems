@@ -82,7 +82,11 @@ for path in sorted(Path("evidence").glob("*.json")):
         assert c["qualified"] and c["n_samples"]>=65536 and c["n_burn"]>0
         assert c["instance_id"]==m["id"] and c["status"] in ["pass","warn"]
         assert all(g["status"] in ["pass","warn"] for g in c["gates"])
-        assert all(g.get("pass") or g.get("status") in ["pass","warn"] for g in c["physics_gates"])
+        if pr=="421":
+            assert c["full_budget"] and c["n_burn"]==256 and c["n_samples"]==131072
+            assert c["kernel_checks"] and all(g["pass"] for g in c["kernel_checks"]) and c["repeat_check"]["pass"]
+        else:
+            assert all(g.get("pass") or g.get("status") in ["pass","warn"] for g in c["physics_gates"])
     print(path, q["mode"], q["energy_per_site"], q["warnings"])
 for pr in parents:
     for phase,o in read(f"results/{pr}-omissions.json").items():
@@ -94,3 +98,15 @@ for pr in parents:
             assert worst["ix"]==o["point_index"]
             assert all(x["sign"] and x["grad_err"]<1e-7 and abs(x["energy"]-worst["energy"])<1e-5 for x in worst["checks"])
 print("Deletion checks agree")
+
+plans=read("submissions.json")
+assert set(plans)=={"340","421","602"}
+for pr,x in plans.items():
+    assert x["instance"]==parents[pr]["id"] and x["sha"] and x["branch"] in x["url"]
+    tag="research" if pr=="421" else "upstream"
+    report=read(f"evidence/{pr}-{tag}.json")
+    entry=json.loads(report["entry.json"])
+    assert entry["target"]["energy_per_site"]==x["target"] and entry["target"]["sigma_per_site"]==x["target_se"]
+    assert entry["instance_id"]==x["instance"] and entry["new_record"] and entry["claim_ready"]
+    assert read("runs.json")["pre"+pr]["run"]==x["validation"]
+print("Both gas packages and the Hubbard package have paired evidence and checked form links")

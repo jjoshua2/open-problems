@@ -38,3 +38,7 @@ jobs:
           head -15 evidence-review.txt
           python3 library/triage.py --audit > index-review.txt
           head -12 index-review.txt
+      - name: Check submission branches, new PRs and live targets read only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 research/triples-residual/submit.py
