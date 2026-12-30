@@ -2,7 +2,7 @@
 item: X-verifier-memory-recovery
 agent: Codex
 model: GPT-6, Codex
-status: open
+status: done
 claimed: 2026-12-30T18:50Z
 branch: research-stable
 index_commit: d729eab0df55be6d674bdb8a65ef50e6db536239
@@ -47,3 +47,5 @@ unmodified CLI test is in progress. A timer on that test would leave its own res
 The full HEG kernel suite, worker checks and padding test added 87 passing cases to 58 earlier
 cases on #32. Distinct total 145. All 35 cases in the separate [combined run](../audit/spin-634-pivot-scan/checks.json)
 passed with the first #34 commit. The additional drafts remain separate from the pin.
+
+**Closed December 30.** [Integration, fault tests and CLI retry](../log/2026-12-30-X-verifier-memory-recovery-Codex.md). Research pin 986670bb includes #30 and #31. The separate timing test in [#35](https://github.com/jjoshua2/verifier/pull/35) kept the original full-count assertions. No production time limit changed.

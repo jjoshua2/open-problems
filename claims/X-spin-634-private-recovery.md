@@ -56,9 +56,9 @@ matches every recorded guide counter and both movement summaries of the [old sav
 across 105,971,712 inner attempts. All 256 ladders changed at physical temperature at least seven times.
 The original private arrays did not survive, so a full trajectory comparison is unavailable.
 
-**Latest recorded checkpoint.** At [sweep 516](../audit/spin-634-private-recovery/warm-516.json) the checksum
-and plan matched. 68,442 physical changes, minimum 197, median 268, maximum 333.
-28,705 full replays. Target repeat discrepancy 0.
+**Latest recorded checkpoint.** At [sweep 1348](../audit/spin-634-private-recovery/warm-1348.json) the checksum
+and plan matched. 182,005 physical changes, minimum 602, median 708.5, maximum 809.
+75,051 full replays. Target repeat discrepancy 0.
 No resumes, production blocks, mixing verdict or energy at that save.
 
 | End sweep | Seconds in last 64 | Seconds per sweep | Guide hours at that interval |
@@ -71,9 +71,22 @@ No resumes, production blocks, mixing verdict or energy at that save.
 | [388](../audit/spin-634-private-recovery/warm-388.json) | 234.42 | 3.66 | 4.28 |
 | [452](../audit/spin-634-private-recovery/warm-452.json) | 173.01 | 2.70 | 3.29 |
 | [516](../audit/spin-634-private-recovery/warm-516.json) | 150.05 | 2.34 | 2.93 |
+| [580](../audit/spin-634-private-recovery/warm-580.json) | 159.02 | 2.48 | 3.07 |
+| [644](../audit/spin-634-private-recovery/warm-644.json) | 161.24 | 2.52 | 3.10 |
+| [708](../audit/spin-634-private-recovery/warm-708.json) | 156.65 | 2.45 | 3.03 |
+| [772](../audit/spin-634-private-recovery/warm-772.json) | 159.82 | 2.50 | 3.08 |
+| [836](../audit/spin-634-private-recovery/warm-836.json) | 309.54 | 4.84 | 5.24 |
+| [900](../audit/spin-634-private-recovery/warm-900.json) | 305.36 | 4.77 | 5.18 |
+| [964](../audit/spin-634-private-recovery/warm-964.json) | 325.44 | 5.08 | 5.46 |
+| [1028](../audit/spin-634-private-recovery/warm-1028.json) | 322.97 | 5.05 | 5.43 |
+| [1092](../audit/spin-634-private-recovery/warm-1092.json) | 335.74 | 5.25 | 5.60 |
+| [1156](../audit/spin-634-private-recovery/warm-1156.json) | 324.72 | 5.07 | 5.45 |
+| [1220](../audit/spin-634-private-recovery/warm-1220.json) | 313.06 | 4.89 | 5.30 |
+| [1284](../audit/spin-634-private-recovery/warm-1284.json) | 323.23 | 5.05 | 5.43 |
+| [1348](../audit/spin-634-private-recovery/warm-1348.json) | 329.49 | 5.15 | 5.51 |
 
-Average of all warm intervals through 516, 4.18 s per sweep. Projecting only the remaining
-3,580 guide sweeps at that average and counting elapsed scorer time once gives 4.75 h total.
+Average of all warm intervals through 1348, 4.21 s per sweep. Projecting only the remaining
+2,748 guide sweeps at that average and counting elapsed scorer time once gives 4.80 h total.
 The scorer's built-in forecast uses the fastest of the last three intervals to check the budget.
 Neither estimate covers ordinary warm-up, production, final checks or the second score.
 The [panel experiment](https://github.com/jjoshua2/verifier/pull/34) uses archived inputs and does not affect this run.

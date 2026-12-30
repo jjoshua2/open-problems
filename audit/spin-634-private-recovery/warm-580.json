@@ -1,0 +1,153 @@
+{
+  "checkpoint": {
+    "label": "first",
+    "verifier": "248067cfa4da20afa2d92c50c1670c1254aa2b9b",
+    "seed": 3324911349,
+    "bytes": 987542,
+    "sha256": "6b813cb43f49b3a77eb66e2c9ab21480eaa5b8f3bb419c1d640fe4d6ad1bcc1e",
+    "format": 2,
+    "checksum_ok": true,
+    "matches_plan": true,
+    "trace_enabled": true,
+    "sampler_leaves": 11,
+    "burn": 580,
+    "blocks": 0,
+    "resumed_at": [],
+    "wall_s": 2312.614154628,
+    "engine": "8013a467d980fad11d4448dfb604e69e54691878983cce558c073af4ae9d4f7a",
+    "guided_burn": {
+      "sweeps": 580,
+      "physical_accepted": 77108,
+      "physical_changed": 77108,
+      "inner_attempts": 465633280,
+      "inner_accepted": 280593755,
+      "direct_attempts": 2375680,
+      "direct_accepted": 1461380,
+      "outer_accepted": 1496893,
+      "swaps": 1187840,
+      "swapped": 330167,
+      "replays": 32290,
+      "max_drift": 7.947638513883248e-05,
+      "max_final_error": 9.999951089412207e-09,
+      "reference_paths": 580,
+      "repeat_max": 0.0,
+      "replicas": 16,
+      "sites": 196,
+      "ordinary_extra": 0,
+      "guide_sha256": "53b5386d6b189083ffbf030ed37c4ecc4cfb3cd1b9888929bb3fab9c82a8fdfb",
+      "min_physical_changes": 225,
+      "min_moves": 299
+    }
+  },
+  "per_replica_moves": {
+    "count": 4096,
+    "zero": 0,
+    "total": 2958273,
+    "minimum": 299,
+    "median": 765.0,
+    "maximum": 1124
+  },
+  "per_ladder_guide_changes_at_beta_one": {
+    "count": 256,
+    "zero": 0,
+    "total": 77108,
+    "minimum": 225,
+    "median": 302.0,
+    "maximum": 372
+  },
+  "intervals": [
+    {
+      "sweeps": 4,
+      "seconds": 11.74135470400006,
+      "elapsed_s": 14.9472705889998,
+      "infeasible": false,
+      "phase": "guide",
+      "cold_guide_finish_s": 12026.353132781062
+    },
+    {
+      "sweeps": 68,
+      "seconds": 423.58492392000016,
+      "elapsed_s": 438.5398865970001,
+      "seconds_per_sweep": 6.618514436250003,
+      "infeasible": false,
+      "phase": "guide",
+      "guide_finish_s": 27097.916035812013
+    },
+    {
+      "sweeps": 132,
+      "seconds": 197.27938477399994,
+      "elapsed_s": 635.8292013979999,
+      "seconds_per_sweep": 3.082490387093749,
+      "infeasible": false,
+      "phase": "guide",
+      "guide_finish_s": 12854.821095837622
+    },
+    {
+      "sweeps": 196,
+      "seconds": 266.4223409479996,
+      "elapsed_s": 902.2617741070003,
+      "seconds_per_sweep": 3.082490387093749,
+      "infeasible": false,
+      "phase": "guide",
+      "guide_finish_s": 12923.974283772623
+    },
+    {
+      "sweeps": 260,
+      "seconds": 467.8268817070002,
+      "elapsed_s": 1370.1059341220002,
+      "seconds_per_sweep": 3.082490387093749,
+      "infeasible": false,
+      "phase": "guide",
+      "guide_finish_s": 13194.539059013621
+    },
+    {
+      "sweeps": 324,
+      "seconds": 225.95637339800032,
+      "elapsed_s": 1596.0684106570002,
+      "seconds_per_sweep": 3.530568334343755,
+      "infeasible": false,
+      "phase": "guide",
+      "guide_finish_s": 14913.372167801645
+    },
+    {
+      "sweeps": 388,
+      "seconds": 234.42375012199955,
+      "elapsed_s": 1830.4967179680002,
+      "seconds_per_sweep": 3.530568334343755,
+      "infeasible": false,
+      "phase": "guide",
+      "guide_finish_s": 14921.844101714645
+    },
+    {
+      "sweeps": 452,
+      "seconds": 173.00990191599976,
+      "elapsed_s": 2003.5253643720002,
+      "seconds_per_sweep": 2.7032797174374963,
+      "infeasible": false,
+      "phase": "guide",
+      "guide_finish_s": 11854.276654714236
+    },
+    {
+      "sweeps": 516,
+      "seconds": 150.05089668999972,
+      "elapsed_s": 2153.584685421,
+      "seconds_per_sweep": 2.3445452607812456,
+      "infeasible": false,
+      "phase": "guide",
+      "guide_finish_s": 10547.056719017859
+    },
+    {
+      "sweeps": 580,
+      "seconds": 159.01955927199924,
+      "elapsed_s": 2312.612843204,
+      "seconds_per_sweep": 2.3445452607812456,
+      "infeasible": false,
+      "phase": "guide",
+      "guide_finish_s": 10556.03398011086
+    }
+  ],
+  "last_interval_s_per_sweep": 2.484680613624988,
+  "elapsed_delta_s_per_sweep": 2.4848149653593765,
+  "projected_guide_hours_at_last_rate": 3.0690971890859604,
+  "hours_left_for_ordinary_and_production_at_last_rate": 86.93090281091403
+}
