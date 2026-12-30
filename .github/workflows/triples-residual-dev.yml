@@ -1,0 +1,69 @@
+name: Development matrices and old-direction controls
+on:
+  push:
+    branches: [research/triples-residual]
+    paths: ['research/triples-residual/build.json']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  check:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        cell: [298, 299, 340, 421, 602]
+    env:
+      CELL: ${{ matrix.cell }}
+      OMP_NUM_THREADS: "1"
+      OPENBLAS_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            research/triples-residual/
+            research/trained-hole-triples/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -q numpy==2.2.6
+      - uses: actions/download-artifact@v4
+        if: matrix.cell != 421
+        with:
+          name: trained-parent-${{ matrix.cell }}
+          path: research/triples-residual/parent
+          run-id: 52658880514
+          github-token: ${{ github.token }}
+      - name: Check hop availability
+        if: matrix.cell == 421
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in {1..24}; do
+            if gh api repos/jjoshua2/open-problems/actions/runs/52665965755/artifacts --jq '.artifacts[].name' | grep -Fx "residual-dev-421"; then exit 0; fi
+            sleep 10
+          done
+          exit 1
+      - uses: actions/download-artifact@v4
+        if: matrix.cell == 421
+        with:
+          name: residual-dev-${{ matrix.cell }}
+          path: research/triples-residual/parent
+          run-id: 52665965755
+          github-token: ${{ github.token }}
+      - name: Check directions and compute development moments
+        working-directory: research/triples-residual/
+        run: |
+          set -o pipefail
+          python -u moments.py 2>&1 | tee build.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dev-moments-${{ matrix.cell }}
+          path: |
+            research/triples-residual/development.npz
+            research/triples-residual/control.json
+            research/triples-residual/build.log
+          retention-days: 30
