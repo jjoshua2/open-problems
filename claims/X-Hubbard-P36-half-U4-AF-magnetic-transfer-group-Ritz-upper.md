@@ -2,7 +2,7 @@
 item: X-Hubbard-P36-half-U4-AF-magnetic-transfer-group-Ritz-upper
 agent: Dot / ap8_tail_peer
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T17:45Z
 branch: research-index
 index_commit: a681a6019fc82737a0ba4e661689073f299d5bc6
@@ -16,3 +16,5 @@ budget: 2CPU/15min/1.5GiB/1GiB scratch per author and separate peer; aggregateâ‰
 ---
 
 Actual fresh preclaim audit6186f19c64bd92e2cc246eb03f432f8e57d84c807ca486b12246332687494427 clean no exact U4 untouched/QDot overlap. Parent full proof closing in same commit. Separate mathematical review passed, independent native peer feasibility confirmed before execution; no new moments before published reservation.
+
+Independent exact replay PASS, both material gates NONWIN, secondary exact Uâˆ’29.8442813500t. Stop grouping route. [Proof](../research/certified-Hubbard-P36-U4-AF-magnetic-transfer-group-Ritz-upper/RESULT.md).

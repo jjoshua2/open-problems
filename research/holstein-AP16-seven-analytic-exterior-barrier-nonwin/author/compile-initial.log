@@ -1,0 +1,49 @@
+barrier.cpp: In constructor ‘Sha::Sha()’:
+barrier.cpp:43:43: warning: ‘int SHA256_Init(SHA256_CTX*)’ is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+   43 |  SHA256_CTX c;string buf;Sha(){SHA256_Init(&c);buf.reserve(1<<20);}
+      |                                ~~~~~~~~~~~^~~~
+In file included from barrier.cpp:17:
+/usr/include/openssl/sha.h:73:27: note: declared here
+   73 | OSSL_DEPRECATEDIN_3_0 int SHA256_Init(SHA256_CTX *c);
+      |                           ^~~~~~~~~~~
+barrier.cpp: In member function ‘void Sha::add(const std::string&)’:
+barrier.cpp:44:68: warning: ‘int SHA256_Update(SHA256_CTX*, const void*, size_t)’ is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+   44 |  void add(const string&s){buf+=s;if(buf.size()>1<<20){SHA256_Update(&c,buf.data(),buf.size());buf.clear();}}
+      |                                                       ~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/openssl/sha.h:74:27: note: declared here
+   74 | OSSL_DEPRECATEDIN_3_0 int SHA256_Update(SHA256_CTX *c,
+      |                           ^~~~~~~~~~~~~
+barrier.cpp: In member function ‘std::string Sha::finish()’:
+barrier.cpp:45:31: warning: ‘int SHA256_Update(SHA256_CTX*, const void*, size_t)’ is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+   45 |  string finish(){SHA256_Update(&c,buf.data(),buf.size());unsigned char x[32];SHA256_Final(x,&c);const char*h="0123456789abcdef";string s;for(auto v:x){s+=h[v>>4];s+=h[v&15];}return s;}
+      |                  ~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/openssl/sha.h:74:27: note: declared here
+   74 | OSSL_DEPRECATEDIN_3_0 int SHA256_Update(SHA256_CTX *c,
+      |                           ^~~~~~~~~~~~~
+barrier.cpp:45:90: warning: ‘int SHA256_Final(unsigned char*, SHA256_CTX*)’ is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+   45 |  string finish(){SHA256_Update(&c,buf.data(),buf.size());unsigned char x[32];SHA256_Final(x,&c);const char*h="0123456789abcdef";string s;for(auto v:x){s+=h[v>>4];s+=h[v&15];}return s;}
+      |                                                                              ~~~~~~~~~~~~^~~~~~
+/usr/include/openssl/sha.h:76:27: note: declared here
+   76 | OSSL_DEPRECATEDIN_3_0 int SHA256_Final(unsigned char *md, SHA256_CTX *c);
+      |                           ^~~~~~~~~~~~
+barrier.cpp: In function ‘int main()’:
+barrier.cpp:174:1: error: ‘J’ was not declared in this scope
+  174 | J proposed=J(100)*((J(maxold)+SC-1)/SC);if(proposed<1||proposed>100000000){ofstream o("certificate.json");o<<"{\"status\":\"C-cap-nonwin\"}\n";return 0;}
+      | ^
+barrier.cpp:174:44: error: ‘proposed’ was not declared in this scope
+  174 | J proposed=J(100)*((J(maxold)+SC-1)/SC);if(proposed<1||proposed>100000000){ofstream o("certificate.json");o<<"{\"status\":\"C-cap-nonwin\"}\n";return 0;}
+      |                                            ^~~~~~~~
+barrier.cpp:175:13: error: ‘proposed’ was not declared in this scope
+  175 | I C=checked(proposed),Mext=checked(J(SC)+J(980000000)*C),Mcap=checked(J(SC)*(1+C));
+      |             ^~~~~~~~
+barrier.cpp:175:5: error: ‘checked’ was not declared in this scope
+  175 | I C=checked(proposed),Mext=checked(J(SC)+J(980000000)*C),Mcap=checked(J(SC)*(1+C));
+      |     ^~~~~~~
+barrier.cpp:176:190: error: ‘Mext’ was not declared in this scope; did you mean ‘ext’?
+  176 | ofstream bp("barrier.json");bp<<"{\"oldBoundaryCount\":"<<boundarycount<<",\"oldBoundaryMax\":"<<maxold<<",\"oldBoundaryMaxKey\":"<<maxoldkey<<",\"C\":"<<C<<",\"rho\":\"49/50\",\"Mext\":"<<Mext<<",\"Mcap\":"<<Mcap<<"}\n";bp.close();
+      |                                                                                                                                                                                              ^~~~
+      |                                                                                                                                                                                              ext
+barrier.cpp:176:210: error: ‘Mcap’ was not declared in this scope; did you mean ‘Map’?
+  176 | ofstream bp("barrier.json");bp<<"{\"oldBoundaryCount\":"<<boundarycount<<",\"oldBoundaryMax\":"<<maxold<<",\"oldBoundaryMaxKey\":"<<maxoldkey<<",\"C\":"<<C<<",\"rho\":\"49/50\",\"Mext\":"<<Mext<<",\"Mcap\":"<<Mcap<<"}\n";bp.close();
+      |                                                                                                                                                                                                                  ^~~~
+      |                                                                                                                                                                                                                  Map

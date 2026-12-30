@@ -2,7 +2,7 @@
 item: X-Holstein-AP16-seven-window-n3-analytic-exterior-decay-barrier
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T17:36Z
 branch: research-index
 index_commit: 43310608f9e29f03a1cf2779db0500772de292ad
@@ -16,3 +16,4 @@ budget: 2CPU/20m/2.5GiB per author and peer, start aggregate≥3GiB, tmp≥256Mi
 ---
 
 Actual fresh preclaim audit afd40165daeebddcbca11f526f36aeb513d559eb395e5a1f7c9e9f3a0a78adcd on 43310608...: no AP16/U4 untouched or QDot overlaps. Unrelated existing Claude tprime-0.2 claim/log header omissions and system mismatch identified by audit; do not edit other owner. Current registry prefix unchanged, active AP16 new upper verified independently and closing in same commit. User authorized bounded scale-up; no early candidate.
+Independent replay exact finite PASS and boundary cap NONWIN, including preserved arithmetic guard and GMP-only replay. Global lower unchanged, terminate local route. [Result](../research/holstein-AP16-seven-analytic-exterior-barrier-nonwin/RESULT.md).

@@ -1,0 +1,17 @@
+Fixed prior graph/failing keys reproduced; added 20073 rows
+Fixed targeted parent graph/failing keys reproduced; added 1736 rows
+Fixed second parent graph/failing keys reproduced; added 1136 rows by two-hop union
+Radius layer 1 new graph keys 134
+Radius layer 2 new graph keys 612
+Radius layer 3 new graph keys 2254
+Radius layer 4 new graph keys 7130
+Fixed third parent graph/failing keys reproduced; added 4093 rows by four-hop union
+PREFLIGHT P 1244326 Qc 3293709 S 4565073 directed 29879578 ext directed 11137920 T 6085916 bytes 1725568488 graph 501ec53f3bf02c0f0e00db4a4ad8a25e37866888ad5742d1c678c7a0ca72cea2
+Exact retrospective boundary max 7435707275 count 3127944 C 800 Mext 785000000000 Mcap 801000000000
+CG 1 residual 3.81505e+06 target 8.99465e-05
+CG 51 residual 816.672 target 8.99465e-05
+CG 101 residual 0.00341206 target 8.99465e-05
+CG converged 114 recurrence 7.56232e-05 true 7.56232e-05 target 8.99465e-05
+FROZEN witness b5486f87ae972c07ebbaa00641664acaa636ebe34f2d241b5264b282d2c40a84
+Exact S rows 4565073 bad 0 min 11111293637963703710113906215/14174937108000000000000
+Boundary cap count 3127944 bad 364 max 1714453510333 cap 801000000000

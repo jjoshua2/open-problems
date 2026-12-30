@@ -1,0 +1,4 @@
+n 1 P exact 41944 tail guards 49 electron masks counted 7
+n 2 P exact 1331013 tail guards 147 electron masks counted 21
+n 3 P exact 1244326 tail guards 245 electron masks counted 35
+all fixed P censuses pass; no target lambda test; wall 0.10713883400603663 maxrss KiB 11776

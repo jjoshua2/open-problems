@@ -1,0 +1,12 @@
+old graph 655df57c49ebe80f5f70beb6e2f3094084da5d0e7b3afbe3733ab25cb823f39a F 6563 added 20073
+old graph 4a8a0adee35719d2ca3ab1067e72f84932dcc00c80311b4305e29da434ec882f F 388 added 1736
+old graph ad10b79fbd6fc33b28727978d9c6c9c7682ed8e5348c3728a19a713d6678c09a F 56 added 1136
+radius4 layer 1 134
+radius4 layer 2 612
+radius4 layer 3 2254
+radius4 layer 4 7130
+old graph 777e64b257f03c290d6c9a461be8639fd9fbc792ab1b4f0a606e6c8488b0ba1d F 18 added 4093
+final S4 4565073 T4 6085916 internal 29879578 external 11137920 graph 501ec53f3bf02c0f0e00db4a4ad8a25e37866888ad5742d1c678c7a0ca72cea2
+old boundary count 3127944 max 7435707275 key 12384898979463936 C 800 Mext 785000000000 Mcap 801000000000
+new boundary count 3127944 bad 364 max 1714453510333 key 12384898979463936
+audit: audit.cpp:20: X mul(X, X): Assertion `!__builtin_mul_overflow(a,b,&z)' failed.
