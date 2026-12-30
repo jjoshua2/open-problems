@@ -9117,3 +9117,13 @@ Full infinite positive coherent functional with exact directed rational sqrt, lo
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Holstein/chain_16_A_f8_w1_g1.5 | -23.385848 t, total | -23.385848 | HOLSTEIN-AP16-COHERENT-JOINT-COMMON | ready; independently verified exact full-domain fixed-q jointly optimized shape |
+
+## AP16 coherent-function final electronic-weight strict lower (December 30 UTC)
+
+**Certified full infinite oscillator lower bound −23.335842t**, directed outward to 1e−6. Strict gain 0.050006t over previous −23.385848t; primary ≥−23.35 and secondary PASS. Combined independently certified interval [−23.335842,−22.579435442878]t, width 0.756406557122t. No FP32/ground equality/phase/pole or official leaderboard claim.
+
+Full infinite positive coherent functional with exact directed rational sqrt, localized rational curvature allowance and global α/8; independently complete physical CAR and 257 exact maxima. Credit Denis Titov's coherent-functional theorem. No pole or oscillator cutoff; final fixed-shape electronic-weight refit. [Proof](research/certified-Holstein-AP16-final-electronic-weight-lower/RESULT.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Holstein/chain_16_A_f8_w1_g1.5 | -23.335842 t, total | -23.335842 | HOLSTEIN-AP16-COHERENT-FINAL-ELECTRONIC-WEIGHT | ready; independently verified exact full-domain final fixed-shape electronic refit |

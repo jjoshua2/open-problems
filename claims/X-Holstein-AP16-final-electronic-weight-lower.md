@@ -2,7 +2,7 @@
 item: X-Holstein-AP16-final-electronic-weight-lower
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T21:36Z
 branch: research-index
 index_commit: 5f9122c30be9f3ebe91d362406b031ff146080b6
@@ -16,3 +16,5 @@ budget: 2CPU15min1.5GiB each author/peer, aggregate≥1GiB, forecast proposal<2s
 ---
 
 Fresh preclaim start audit797261b148996fbe5e20eb601c8327f2c04ce76f421b67a38db5edaae229d227 clean; target not blind. Actual joint independent PASS and new lower ledger closure same commit. Independent math-only PASS of final q proposal and exact proof including curvature/hopping positivity. [Frozen design](../research/certified-Holstein-AP16-final-electronic-weight-lower/DESIGN.md). User's external submission hold remains. No numeric q or score before reservation.
+
+Independent exact replay PASS; both material and strict secondary PASS. Full model directed L−23.335842t, improvement0.050006t over −23.385848. Shape family closed. [Evidence](../research/certified-Holstein-AP16-final-electronic-weight-lower/RESULT.md). Stop this fixed family.
