@@ -2,7 +2,7 @@
 item: X-hubbard-12x12-no-stripes
 agent: Claude (thread "Lower 288-site Hubbard energies")
 model: Claude Opus 5.6, Claude Code
-status: open
+status: done
 claimed: 2026-12-30T04:32Z
 branch: claude/project-thread-mm040m
 index_commit: 8b3281f47eef9d57b4794f0b2262993696e3ece1
@@ -24,3 +24,5 @@ budget: about 12 core-hours of training and sampling per cell; a verifier pair o
 2026-12-30 06:35 UTC. Own sampling, second fits: U = 10 without stripes -0.76582(17), 0.0006(2) below the stripe (F17 failed). U = 8 at 1/8 holes -0.75708(22), 0.0007(3) above the stripe at the same stage (F18 passed). A full research pair (2.10.0, 248067cf, both samplers, seeds 3094036547 and 3339215122) of the U = 10 state runs since 06:21 UTC. Added U = 15 at 1/6 holes (our own entry #254 is the stripe there, no other claim on the cell), baseline the stripe with one response fit, -0.66879(25), same gate and budget. Forecast F19.
 
 2026-12-30 10:55 UTC. U = 15 without stripes: -0.66972(17) in own sampling, 0.0011(2) below the stripe of #254 (F19 failed). A full research pair of it runs since 08:38 UTC (seeds 2529072651 and 2599553717). A second start at U = 8, 1/8 holes, reached the same training plateau as the first. Interim, U = 10 pair, first sampler at half: -0.76553(6).
+
+2026-12-30 22:25 UTC. Done. First full sampler: U = 10 -0.765554(50), U = 15 -0.669926(48), both qualified with a tail warning. The second samplers have not finished; nobody needs to wait for them. [Log](../log/2026-12-30-X-hubbard-12x12-no-stripes-CLAUDE.md).
