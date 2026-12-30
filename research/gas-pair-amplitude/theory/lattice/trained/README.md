@@ -27,3 +27,14 @@ A step with H on a trial state is textbook (Lanczos step). We did not find the f
 ## Large cells
 
 `large/`: `pfeath.py` samples a response state with the new term as a feature, `pfith.py` fits, `pdirect.py` samples the new state, `emake.py` writes the verifier package (`ehost.cpp`, `host_state.py`).
+
+Gain of the new term per site, on samples that the fit did not see (`pfitw.py`: ridge on the response numbers only):
+
+| cell | gain | own direct samples | our open entry |
+|---|---:|---:|---:|
+| 8x8, 28+28, U = 8 | 0.00108(22) | -0.757177(249) | -0.755992(82) |
+| 8x8, 28+28, U = 4 | 0.00016(10) | | |
+| 8x8, 25+25, U = 8 | 0.00038(15) | | |
+| 8x8, 25+25, U = 4 | 0.0002(2) | | |
+
+So it is a term for strong coupling. Cost: 6 to 7.5 ms per amplitude at 64 sites, about 27 ms expected at 144, because `E0` is computed anew for each amplitude.
