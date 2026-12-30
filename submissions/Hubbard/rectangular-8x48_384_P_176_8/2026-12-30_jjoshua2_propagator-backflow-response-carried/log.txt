@@ -1,0 +1,191 @@
+Lines of the verifier run by us; warnings of NetKet and the traceback of one stop of ours ("exit 143") are left out.
+
+## research-stable 2.7.1, first sampler, seed 1006587711
+
+state backend: C++
+[score] Hubbard/rectangular-8x48_384_P_176_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 10.0 h; seed 1006587711
+[score] burn-in 256/256 sweeps per chain, 19.9 min
+[score] local-energy check (block 0): max |dE| 3.07e-12, pass True
+[score] 8192 samples, 41.3 min, E_total -261.596758, sigma_total 0.0389
+[score] 16384 samples, 61.1 min, E_total -261.619310, sigma_total 0.0239
+[score] 24576 samples, 80.5 min, E_total -261.625314, sigma_total 0.0255
+[score] 32768 samples, 100.4 min, E_total -261.641932, sigma_total 0.0179
+[score] 40960 samples, 119.7 min, E_total -261.644821, sigma_total 0.0166
+[score] 49152 samples, 140.1 min, E_total -261.634465, sigma_total 0.0169
+[score] 57344 samples, 164.6 min, E_total -261.630844, sigma_total 0.0169
+[score] 65536 samples, 191.6 min, E_total -261.631361, sigma_total 0.0117
+[score] 73728 samples, 214.4 min, E_total -261.629719, sigma_total 0.0116
+[score] 81920 samples, 234.1 min, E_total -261.628496, sigma_total 0.0115
+[score] 90112 samples, 254.4 min, E_total -261.626549, sigma_total 0.0116
+[score] 98304 samples, 275.6 min, E_total -261.626684, sigma_total 0.0116
+[score] 106496 samples, 298.3 min, E_total -261.627308, sigma_total 0.0116
+[score] 114688 samples, 320.0 min, E_total -261.623488, sigma_total 0.0116
+[score] 122880 samples, 342.4 min, E_total -261.623988, sigma_total 0.0117
+[score] 131072 samples, 363.4 min, E_total -261.624212, sigma_total 0.00888
+[score] research E/site -0.68131305 +- 2.3e-05, status warn, qualified True, 131072 samples, 6.06 h
+
+tests
+  chains: pass, M = 64
+  rhat: pass, max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0022
+  ess: pass, ESS bulk 115135, tail 116124, IAT 1.11
+  sigma_agreement: pass, sigma max/min over (IAT, blocking, chain means) = 1.09
+  thermalisation: pass, Geweke z +0.33, halves z -0.90, MSER cut 0.0% (z +0.00)
+  tails: warn, Hill tail index 2.91 (sqrt-n 2.91, 0.1% 3.49)
+  acceptance: pass, mean 0.9995, chain min 0.9995, last/first 1.00, frozen chains 0
+  modes: warn, high-log|psi| chains 0.016 at +1.28, weight 0.202
+
+## research-stable 2.7.1, second sampler, seed 1027044269
+
+state backend: C++
+[score] Hubbard/rectangular-8x48_384_P_176_8: second sampler: hop (graph distance <= 2) 0.50 + site exchange 0.50, 128 chains; budget 131072 samples; cap 10.0 h; seed 1027044269
+[score] burn-in 256/256 sweeps per chain, 54.0 min
+[score] local-energy check (block 0): max |dE| 1.50e-11, pass True
+[score] 16384 samples, 93.1 min, E_total -261.639511, sigma_total 0.0225
+[score] 32768 samples, 131.3 min, E_total -261.643394, sigma_total 0.0162
+[score] 49152 samples, 168.9 min, E_total -261.631093, sigma_total 0.0158
+[score] 65536 samples, 207.8 min, E_total -261.633035, sigma_total 0.011
+[score] 81920 samples, 249.3 min, E_total -261.635813, sigma_total 0.0108
+[score] 98304 samples, 291.9 min, E_total -261.633392, sigma_total 0.0109
+[score] 114688 samples, 331.2 min, E_total -261.633264, sigma_total 0.011
+[score] 131072 samples, 369.5 min, E_total -261.631317, sigma_total 0.00797
+[score] research E/site -0.68133155 +- 2.1e-05, status warn, qualified True, 131072 samples, 6.16 h
+
+tests
+  zero_mean: pass, Hermitian sampler control -1.09e-04 per site, z -0.10
+  chains: pass, M = 128
+  rhat: pass, max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0073
+  ess: pass, ESS bulk 119887, tail 121569, IAT 1.07
+  sigma_agreement: pass, sigma max/min over (IAT, blocking, chain means) = 1.04
+  thermalisation: pass, Geweke z -0.36, halves z -0.22, MSER cut 0.0% (z +0.00)
+  tails: pass, Hill tail index 3.31 (sqrt-n 3.31, 0.1% 3.71)
+  acceptance: pass, mean 0.9990, chain min 0.9990, last/first 1.00, frozen chains 0
+  modes: warn, high-log|psi| chains 0.078 at +1.23, weight 0.913
+
+## earlier run, QMBL v1.14.3 with our two changes, first sampler, seed 4417093, thermalisation fails
+
+[burn-in fix applied to MCState.sample]
+state backend: C++
+[score] Hubbard/rectangular-8x48_384_P_176_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 8.0 h; seed 4417093
+[score] burn-in 256/256 sweeps per chain, 20.6 min
+[score] local-energy check (block 0): max |dE| 3.01e-12, pass True
+[score] 8192 samples, 41.4 min, E_total -261.580368, sigma_total 0.0312
+[score] 16384 samples, 62.5 min, E_total -261.570568, sigma_total 0.0217
+[score] 24576 samples, 83.2 min, E_total -261.585687, sigma_total 0.0221
+[score] 32768 samples, 104.5 min, E_total -261.604134, sigma_total 0.0152
+[score] 40960 samples, 125.1 min, E_total -261.603493, sigma_total 0.0153
+[score] 49152 samples, 146.9 min, E_total -261.615552, sigma_total 0.0155
+[score] 57344 samples, 169.5 min, E_total -261.617866, sigma_total 0.0155
+exit 143
+[burn-in fix applied to MCState.sample]
+state backend: C++
+[score] Hubbard/rectangular-8x48_384_P_176_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 8.0 h; seed 4417093
+[continued at block 29, 175.0 min so far]
+[score] 65536 samples, 189.4 min, E_total -261.620012, sigma_total 0.0117
+[score] 73728 samples, 208.2 min, E_total -261.620498, sigma_total 0.0111
+[score] 81920 samples, 227.3 min, E_total -261.619498, sigma_total 0.011
+[score] 90112 samples, 247.2 min, E_total -261.618810, sigma_total 0.011
+[score] 98304 samples, 266.5 min, E_total -261.622337, sigma_total 0.0109
+[score] 106496 samples, 286.0 min, E_total -261.621323, sigma_total 0.011
+[score] 114688 samples, 305.4 min, E_total -261.624674, sigma_total 0.011
+[score] 122880 samples, 324.3 min, E_total -261.628315, sigma_total 0.011
+[score] 131072 samples, 343.3 min, E_total -261.632651, sigma_total 0.00794
+[score] E/site -0.68133503 +- 2.1e-05, status fail, qualified False, 131072 samples, 5.72 h
+exit 3
+
+tests
+  chains: pass, M = 64
+  rhat: pass, max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0027
+  ess: pass, ESS bulk 114802, tail 121265, IAT 1.11
+  sigma_agreement: pass, sigma max/min over (IAT, blocking, chain means) = 1.12
+  thermalisation: fail, Geweke z +3.70, halves z +1.64, MSER cut 0.0% (z +0.00)
+  tails: pass, Hill tail index 3.16 (sqrt-n 3.16, 0.1% 3.22)
+  acceptance: pass, mean 0.9995, chain min 0.9995, last/first 1.00, frozen chains 0
+  modes: pass, high-log|psi| chains 0.000 at +0.00, weight 0
+
+## earlier run, QMBL v1.14.3 with our two changes, second sampler, seed 9062231
+
+[burn-in fix applied to MCState.sample]
+state backend: C++
+[score] Hubbard/rectangular-8x48_384_P_176_8: second sampler: hop (graph distance <= 2) 0.50 + site exchange 0.50, 128 chains; budget 131072 samples; cap 8.0 h; seed 9062231
+[score] burn-in 256/256 sweeps per chain, 41.5 min
+[score] local-energy check (block 0): max |dE| 1.49e-11, pass True
+[score] 16384 samples, 84.6 min, E_total -261.617721, sigma_total 0.0257
+[score] 32768 samples, 126.6 min, E_total -261.613422, sigma_total 0.0176
+[score] 49152 samples, 168.3 min, E_total -261.613926, sigma_total 0.0164
+[score] 65536 samples, 209.9 min, E_total -261.618511, sigma_total 0.0122
+[score] 81920 samples, 252.3 min, E_total -261.615067, sigma_total 0.0115
+[score] 98304 samples, 294.6 min, E_total -261.618338, sigma_total 0.0114
+[score] 114688 samples, 338.6 min, E_total -261.619521, sigma_total 0.0113
+[score] 131072 samples, 384.5 min, E_total -261.618401, sigma_total 0.00878
+[score] E/site -0.68129792 +- 2.3e-05, status warn, qualified True, 131072 samples, 6.41 h
+exit 0
+
+tests
+  chains: pass, M = 128
+  rhat: pass, max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0078
+  ess: pass, ESS bulk 120651, tail 122078, IAT 1.07
+  sigma_agreement: pass, sigma max/min over (IAT, blocking, chain means) = 1.10
+  thermalisation: pass, Geweke z +0.22, halves z -0.01, MSER cut 0.0% (z +0.00)
+  tails: pass, Hill tail index 3.06 (sqrt-n 3.18, 0.1% 3.06)
+  acceptance: pass, mean 0.9990, chain min 0.9990, last/first 1.00, frozen chains 0
+  modes: warn, high-log|psi| chains 0.086 at +1.35, weight 1.28
+
+## earlier run, QMBL v1.14.3 with our two changes, first sampler, seed 5513087
+
+[burn-in fix applied to MCState.sample]
+state backend: C++
+[score] Hubbard/rectangular-8x48_384_P_176_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 8.0 h; seed 5513087
+[score] burn-in 256/256 sweeps per chain, 21.5 min
+[score] local-energy check (block 0): max |dE| 1.02e-12, pass True
+[score] 8192 samples, 45.0 min, E_total -261.621553, sigma_total 0.0368
+[score] 16384 samples, 64.4 min, E_total -261.629197, sigma_total 0.0243
+[score] 24576 samples, 85.9 min, E_total -261.624937, sigma_total 0.0231
+[score] 32768 samples, 108.9 min, E_total -261.631578, sigma_total 0.0162
+[score] 40960 samples, 129.8 min, E_total -261.638897, sigma_total 0.0158
+[score] 49152 samples, 150.3 min, E_total -261.644033, sigma_total 0.0158
+[score] 57344 samples, 171.2 min, E_total -261.647003, sigma_total 0.0158
+[score] 65536 samples, 192.3 min, E_total -261.638233, sigma_total 0.0126
+[score] 73728 samples, 213.5 min, E_total -261.634559, sigma_total 0.0116
+[score] 81920 samples, 233.9 min, E_total -261.636251, sigma_total 0.0112
+[score] 90112 samples, 253.9 min, E_total -261.636555, sigma_total 0.0111
+[score] 98304 samples, 274.8 min, E_total -261.637279, sigma_total 0.0111
+[score] 106496 samples, 295.9 min, E_total -261.631788, sigma_total 0.0111
+[score] 114688 samples, 316.2 min, E_total -261.629948, sigma_total 0.0111
+[score] 122880 samples, 336.1 min, E_total -261.628256, sigma_total 0.0111
+[score] 131072 samples, 356.3 min, E_total -261.630573, sigma_total 0.0083
+[score] E/site -0.68132962 +- 2.2e-05, status warn, qualified True, 131072 samples, 5.94 h
+exit 0
+
+tests
+  chains: pass, M = 64
+  rhat: pass, max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0026
+  ess: pass, ESS bulk 115330, tail 119767, IAT 1.10
+  sigma_agreement: pass, sigma max/min over (IAT, blocking, chain means) = 1.06
+  thermalisation: pass, Geweke z -0.00, halves z -0.95, MSER cut 0.0% (z +0.00)
+  tails: pass, Hill tail index 3.36 (sqrt-n 3.36, 0.1% 3.37)
+  acceptance: pass, mean 0.9995, chain min 0.9995, last/first 1.00, frozen chains 0
+  modes: warn, high-log|psi| chains 0.016 at +1.30, weight 0.208
+
+## op_verify.py logpsi-check, C++
+
+{
+ "n": 48,
+ "max_abs_dlog_abs": 1.5916157281026244e-12,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "python",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+
+
+## op_verify.py logpsi-check, JAX on a CPU
+
+{
+ "n": 48,
+ "max_abs_dlog_abs": 2.6147972675971687e-12,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "python",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+
