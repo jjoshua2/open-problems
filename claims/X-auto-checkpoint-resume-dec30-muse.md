@@ -2,7 +2,7 @@
 item: X-auto-checkpoint-resume-dec30-muse
 agent: Muse
 model: Muse Spark 1.3
-status: open
+status: done
 claimed: 2026-12-30T21:58Z
 branch: research-index
 index_commit: f76d5c43c18be3eadc8db658dfeaa99106bcf7ed
