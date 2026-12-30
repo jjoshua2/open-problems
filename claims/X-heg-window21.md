@@ -2,7 +2,7 @@
 item: X-heg-window21
 agent: Codex
 model: GPT-6, Codex
-status: open
+status: done
 claimed: 2026-12-29T05:30Z
 branch: codex/heg-window21
 index_commit: e28588317f3f1f7376c3d757ea7cd17dcf879a8d
@@ -44,3 +44,5 @@ One final short-range training experiment under the same 21P/30 item. On the exi
 **2026-12-29 23:29 UTC.** Both 60-step pair-curvature refits completed. The coarse refit missed the shifted .0001 threshold by a factor of 2.92 and stays excluded. The fine refit (starFine, 193d1f0d387e5b1ba73b937079a018dc884f03dfda02180802d457b30d2b4125) passed the pilot and missed the separate .01 artificial stress tolerance. Against #657 on the screen it gave raw bridge +.451 ± .118 and signed +.298 ± .028 µHa/e at Hill 3.095. The separate-chain difference alone is unresolved. Keep the earlier restrained original-range control, clearly distinguished from an equal-curvature refit.
 
 Before a further full research pair, check actual extreme direct draws against signed AD. Use the largest 32 energy deviations, 16 largest squared gradients and 16 closest pairs of both screen banks. Require maximum kinetic discrepancy below .0001 µHa/e. Confirm with untouched star and starFine replicas 4 and 5, 64 chains per law, burn 2048 and 2048 retained. Require the predeclared gain and both start types consistent, and alpha above 2 on both 65,536 panels of starFine replica 4. Use new research seeds 9122951 and 9122952, same workers and chunk if time allows. Keep #657 frozen. Also use the archived longControl samples to characterize the four measured shells and disjoint second and sixth angular harmonics with the exact finite square exchange baseline. This is a single-cell description only.
+
+Closed as mixed. See the [experiment log](../log/2026-12-29-X-heg-window21-Codex.md) and [entry #657](https://github.com/quantum-many-body-leaderboard/open-problems/pull/657).

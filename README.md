@@ -107,16 +107,16 @@ A large gain can mean an old or weak listed value as much as a good state of our
   <img src="figures/progress-ideas-light.svg" width="900" alt="Recorded experiments on the electron gas by number of electrons, split by outcome">
 </picture>
 
-958 experiments are recorded, and 614 name an electron-gas cell size. 210 of those are on the 26-electron 2D cell. Sizes are read from free text by a script, so treat the counts as approximate.
+1006 experiments are recorded, and 630 name an electron-gas cell size. 212 of those are on the 26-electron 2D cell. Sizes are read from free text by a script, so treat the counts as approximate.
 
 <details>
 <summary><b>The same numbers as a table</b></summary>
 
 | Family | Open | Verifier can score | Started | Entered | of these, passed our runs | Officially measured | Entries by other teams | Median gain | Experiments |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 2D gas | 73 | 73 | 2 | 71 |  | 9 | 18 | 0.56% | 499 |
-| 3D gas | 249 | 249 | 57 | 165 |  | 6 | 27 | 0.52% | 189 |
-| Hubbard | 119 | 118 | 20 | 58 |  |  | 16 | 0.76% | 91 |
+| 2D gas | 73 | 73 | 2 | 71 | 1 | 9 | 18 | 0.56% | 510 |
+| 3D gas | 249 | 249 | 57 | 165 |  | 6 | 27 | 0.52% | 197 |
+| Hubbard | 119 | 118 | 20 | 58 |  |  | 16 | 0.76% | 102 |
 | J1-J2 | 97 | 91 | 34 | 26 | 14 |  | 18 | 0.052% | 34 |
 | Heisenberg | 45 | 44 | 3 | 9 |  |  | 3 | 0.8% | 22 |
 | Hubbard-Holstein | 43 |  |  |  |  |  |  |  |  |
@@ -133,7 +133,7 @@ A large gain can mean an old or weak listed value as much as a good state of our
 | Quantum dots | 80 |  |  |  |  |  |  |  |  |
 | Solids | 11 |  |  |  |  |  |  |  |  |
 
-"Entries by other teams" counts problems where another team has an officially measured entry. An experiment on both the 2D and the 3D gas counts in both rows; 119 on methods and tools are in none.
+"Entries by other teams" counts problems where another team has an officially measured entry. An experiment on both the 2D and the 3D gas counts in both rows; 138 on methods and tools are in none.
 
 </details>
 
