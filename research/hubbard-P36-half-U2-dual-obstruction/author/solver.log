@@ -1,0 +1,16 @@
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [2e-02, 1e+02]
+  Cost   [2e-10, 1e+06]
+  Bound  [1e+00, 1e+00]
+  RHS    [1e+00, 1e+00]
+Solving LP without presolve, or with basis, or unconstrained
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Ph1: 0(0) 0s
+        314    -5.8666666744e+00 Pr: 0(0) 0s
+Model status        : Optimal
+Simplex   iterations: 314
+Objective value     : -5.8666666744e+00
+Relative P-D gap    :  1.8470073931e-14
+HiGHS run time      :          0.01

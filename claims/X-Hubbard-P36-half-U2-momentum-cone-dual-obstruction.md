@@ -2,7 +2,7 @@
 item: X-Hubbard-P36-half-U2-momentum-cone-dual-obstruction
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T13:28Z
 branch: research-index
 index_commit: 36e7212423af287b0462ca6a3fc2e6a0540ca8f1
@@ -16,3 +16,5 @@ budget: 1CPU/5min/512MiB, aggregate headroom512MiB; no alternate proposal or wei
 ---
 
 Fresh actual same-head audit05719f6c30eeae4ea1e1d9811e892083dcfc008779dd3d470b28da8bd8e46c4c clean. This is a separate retrospective-negative proof proposal based on previous frozen valid cuts, not a new physical trial or lower. No numerical evaluation during design.
+
+Strict exact negative bound on restricted family proved, gamma≤−5.866666648764533, no physical infeasibility or lower change. See research/hubbard-P36-half-U2-dual-obstruction/RESULT.md.

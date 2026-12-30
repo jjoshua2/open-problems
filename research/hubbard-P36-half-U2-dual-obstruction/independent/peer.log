@@ -1,0 +1,12 @@
+1277 complete master vectors correspond byte-identical prior independently verified Kelley chronological cuts
+all1277 clipped nearest ties-away weights exactly reconstructed; support [57, 391, 603, 701, 807, 975] sumw 281474976710658
+support signed cut 57 from iter01-cuts.tsv h 54963 E -28 exact W -1915554885497696 weight 177972410725722
+support signed cut 391 from iter04-cuts.tsv h 54963 E -28 exact W -1559220556503776 weight 32300423528067
+support signed cut 603 from iter06-cuts.tsv h 54963 E -28 exact W -1314144121184376 weight 45600158775517
+support signed cut 701 from iter07-cuts.tsv h 54963 E -28 exact W -1574629491686556 weight 8068268106081
+support signed cut 807 from iter08-cuts.tsv h 54963 E -28 exact W -1200205175079016 weight 9082083959287
+support signed cut 975 from iter10-cuts.tsv h 54963 E -28 exact W -1161084280467456 weight 8451631615984
+S [-297237575406452608, -360, -800, -2800, -640, 1240, -164252793449640160, -211926368385180800, -46033303231164920, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] N -319156415404358545264613712 D 54401661882658699408834560 reduced bound -6649091987590803026346119/1133367955888722904350720 approx -5.866666648764533
+solver provenance guard matches, resource {'elapsed': 0.7521849969998584, 'peak_group_rss_kib': 66300, 'min_host_available_kib': 6114056, 'stop_reason': None, 'exit': 0}
+EXACT RESTRICTED OBSTRUCTION PASS; no new solver/profile
+peer_elapsed=0.141785 peer_peak_rss_kib=26828
