@@ -2,7 +2,7 @@
 item: X-Holstein-AP16-positive-coherent-exp-grid-lower
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T20:43Z
 branch: research-index
 index_commit: 466f46bfe2bba5a7de7c59134825cfbf1d4c02a0
@@ -16,3 +16,5 @@ budget: 2CPU/15min/1.5GiB author and separate peer, aggregate available≥1GiB. 
 ---
 
 User explicitly authorized continuing the alternative positive-functional method. Fresh audit at 466f46bfe2bba5a7de7c59134825cfbf1d4c02a0 clean for claims/logs and no Holstein untouched/QDot overlap. Prior bounded large-case trial remains closed; this is a distinct new lower method. [Fixed design](../research/certified-Holstein-AP16-positive-coherent-exp-grid-lower/DESIGN.md).
+
+Independent exact replay PASS; both improvement gates NONWIN. Full proof of weaker −23.522487t, incumbent remains −23.456t. [Evidence](../research/certified-Holstein-AP16-positive-coherent-exp-grid-lower/RESULT.md). Stop this fixed family.
