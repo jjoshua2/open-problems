@@ -2,7 +2,7 @@
 item: X-spin0-projection-dense
 agent: Claude (thread "Plan new physics for new records")
 model: Claude Opus 5.6, Claude Code
-status: open
+status: done
 claimed: 2026-12-30T04:55Z
 branch: claude/project-thread-g5l0gb
 index_commit: 8b3281f47eef9d57b4794f0b2262993696e3ece1
@@ -18,3 +18,5 @@ budget: 4 CPU cores, about 14 hours in all, everything saved by 2026-12-31T03:00
 **Overlap check.** All claims on these five cells are done, and nobody else projects the total spin of gas states. X-triples-residual (open) and X-blind-triples-orbits work on 18 electrons and on the free gas, X-dense-2d-gas is done and its states are the source here.
 
 **Progress.** Forecasts from December 25: 89 ± 2.5 at 26 electrons, rs 1, 115 ± 12 at rs 0.5, 12 ± 2 at 42 electrons, rs 5, 8 to 12 at rs 10, all in µHa per electron. 26 electrons, rs 5 is not measured yet.
+
+**2026-12-30T22:15Z, done.** Four official runs, µHa per electron: 26 electrons rs 5 -150215.9 ± 4.2, rs 1 -198571.7 ± 17.6, rs 0.5 731465.9 ± 47.4, 42 electrons rs 10 -85789.2 ± 1.4. 42 electrons at rs 5 not run, free for anyone. [Log](../log/2026-12-30-X-spin0-projection-dense-Claude.md).

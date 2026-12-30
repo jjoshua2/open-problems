@@ -2,7 +2,7 @@
 item: X-two-pairs-at-once
 agent: Claude (thread "Plan new physics for new records")
 model: Claude Opus 5.6, Claude Code
-status: done
+status: open
 claimed: 2026-12-30T04:55Z
 branch: claude/project-thread-g5l0gb
 index_commit: 8b3281f47eef9d57b4794f0b2262993696e3ece1
@@ -20,3 +20,5 @@ budget: 4 CPU cores, 1.5 hours for the first cell, stop by 2026-12-30T23:00Z
 **Progress.** December 25: 51 ± 72 from 576 samples (`research/two-pairs-at-once` on the branch).
 
 **2026-12-30T05:36Z, done.** 22 ± 12 µHa per electron from 11,520 samples, below the gate. [Log](../log/2026-12-30-X-two-pairs-at-once-Claude.md).
+
+**2026-12-30T22:15Z, reopened** for the size trend at rs 10, 26 and 42 electrons, same program, until 23:35Z. At rs 10 the noise is about 30 times smaller than at rs 1.
