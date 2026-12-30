@@ -28,3 +28,7 @@ Our own full runs with a patched copy of the verifier (v1.14.3 with the burn-in 
 ## Research pair of 118+118 (2026-12-30)
 
 `verify.py pair` of research-stable 2.7.2, both samplers, unchanged state (`runs/research-pair-118`): **-0.672382(19)** per site, passed. First sampler -0.672389(27), second -0.672375(26), 0.4 standard errors apart. The listed value is -0.672148(52). Both runs warn about tails and modes. This is the first independent pair here. The older runs in `runs/official` used a patched verifier and the first sampler twice.
+
+## Research pair of 120+120 (2026-12-30)
+
+`verify.py pair` of research 2.9.1 with saved progress (verifier c33ce403), both samplers, unchanged state (`runs/research-pair-120`): **-0.641338(18)** per site, passed. First sampler -0.641349(26), second -0.641328(25), 0.6 standard errors apart. The listed value is -0.640529(49), 0.00081 higher. Both runs warn about tails and modes. It took 5.5 hours on four CPU cores.

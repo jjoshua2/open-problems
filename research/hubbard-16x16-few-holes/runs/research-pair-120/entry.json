@@ -1,0 +1,73 @@
+{
+ "instance_id": "Hubbard/square_256_P_120_8",
+ "verifier": "research 2.9.1 (based on QMBL v1.14.3)",
+ "measurements": [
+  {
+   "seed": 1204410663,
+   "energy_per_site": -0.6413489880152689,
+   "sigma_per_site": 2.6176303696465984e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 9340.952277407996,
+   "state_hash": "3a1c627d32fecd2b",
+   "variant": "first",
+   "verifier": "research 2.9.1 (based on QMBL v1.14.3)"
+  },
+  {
+   "seed": 377150928,
+   "energy_per_site": -0.6413275071763568,
+   "sigma_per_site": 2.5343454962992354e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 10577.317248349995,
+   "state_hash": "3a1c627d32fecd2b",
+   "variant": "second",
+   "verifier": "research 2.9.1 (based on QMBL v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "second"
+ ],
+ "second_sampler": true,
+ "evidence": "research only",
+ "research": {
+  "instance_sha256": "2a6586e2e496899f837959a34c8c6a2c52b0f50bdda52963142b0f1d1719d158",
+  "verifier_sha256": "b2906ed8e43792f1f3e1ef8e8f836334e42e81e0227652d7a1fc2282dfc86de7",
+  "verifier_commit": "c33ce403b20e71c6776f03eab727efa4cd9f1f0a",
+  "dependencies": {
+   "python": "3.13.18",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "netket": "3.23.0",
+   "jax": "0.8.3",
+   "jaxlib": "0.8.3",
+   "flax": "0.12.6",
+   "h5py": null
+  },
+  "framework": "python",
+  "entry_point": "build",
+  "state_file_sha256": "527e696000608a0ac116561c28d1a3044be2116dd5c885c501ee91bbbec3d486",
+  "checkpoint_sha256": "52504d243f46172cbfa9128c9c277ee909763c5c551283bfc0d9d5ddac466b44",
+  "kernel_sha256": null,
+  "refresh": false,
+  "spin_burn": null,
+  "spin_chains": null
+ },
+ "problems": [],
+ "verified": true,
+ "claim_ready": true,
+ "new_record": null,
+ "unreliable_sigma_seeds": [],
+ "agreement_sigmas": 0.5895704080407351,
+ "energy_per_site": -0.641337900435501,
+ "sigma_per_site": 1.8207846338068574e-05,
+ "energy_total": -164.18250251148825,
+ "sigma_total": 0.004661208662545555,
+ "target": null,
+ "gap": null,
+ "first_state_candidate": true,
+ "below_estimates": []
+}
