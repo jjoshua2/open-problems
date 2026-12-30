@@ -1,0 +1,82 @@
+{
+ "instance_id": "Heisenberg/pyrochlore-3x3x3_108_P",
+ "verifier": "research 2.10.0 (based on QMBL v1.14.3)",
+ "measurements": [
+  {
+   "seed": 8810801,
+   "energy_per_site": -0.49143702007489837,
+   "sigma_per_site": 3.256736395062535e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 4199.3696047739995,
+   "state_hash": "a34d5a207586ed24",
+   "variant": "first",
+   "verifier": "research 2.10.0 (based on QMBL v1.14.3)"
+  },
+  {
+   "seed": 8810802,
+   "energy_per_site": -0.49143099153333786,
+   "sigma_per_site": 2.8350040383888953e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 1072.084907732,
+   "state_hash": "a34d5a207586ed24",
+   "variant": "second",
+   "verifier": "research 2.10.0 (based on QMBL v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "second"
+ ],
+ "second_sampler": true,
+ "evidence": "research only",
+ "research": {
+  "instance_sha256": "6bce9af0e7b9ee3658af31f26f411c84f1edeffe0815e36edbd1ab94e403acc0",
+  "verifier_sha256": "0a2cd46a83f3196b019bd92091d64a8975fe0f5c8d1e9066ad603a857ca18cbc",
+  "verifier_commit": "8cd69713244b5232d5efcbae429c99291da54b96",
+  "dependencies": {
+   "python": "3.13.18",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "netket": "3.23.0",
+   "jax": "0.8.3",
+   "jaxlib": "0.8.3",
+   "flax": "0.12.6",
+   "h5py": null
+  },
+  "plain": false,
+  "spin_guide_sha256": "3274734c3349e0acf21e2dc63ed0250038063a28726787fbcb943ac7c62c70d0",
+  "spin_hybrid": "pt-full-physical-v2",
+  "spin_compact": true,
+  "spin_host_dedup": true,
+  "framework": "c",
+  "entry_point": null,
+  "state_file_sha256": "92f5c37c086e23cadb093fdb89a7e8f21c034e9c03dc44667f835baa7c1c612e",
+  "checkpoint_sha256": "c17ed0821bb3d579c587817223556921095900e02a5bebd6a84113fde87e7189",
+  "kernel_sha256": null,
+  "refresh": false,
+  "spin_burn": null,
+  "spin_chains": null
+ },
+ "problems": [],
+ "verified": true,
+ "claim_ready": true,
+ "new_record": true,
+ "unreliable_sigma_seeds": [],
+ "agreement_sigmas": 0.13961999102506795,
+ "energy_per_site": -0.4914335904378072,
+ "sigma_per_site": 2.138314770755881e-05,
+ "energy_total": -212.29931106913273,
+ "sigma_total": 0.009237519809665405,
+ "target": {
+  "energy_per_site": -0.4871,
+  "sigma_per_site": 0.0001,
+  "method": "VMC",
+  "reference": "[paper](https://journals.aps.org/prx/abstract/10.1103/PhysRevX.11.041021)"
+ },
+ "gap": -0.008896716152344967,
+ "below_estimates": []
+}

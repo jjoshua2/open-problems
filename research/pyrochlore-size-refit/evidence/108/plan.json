@@ -1,0 +1,67 @@
+{
+  "seeds": [
+    8810801,
+    8810802
+  ],
+  "instance_id": "Heisenberg/pyrochlore-3x3x3_108_P",
+  "inputs": [
+    "--state",
+    "c:host.so",
+    "--params",
+    "state108.dat",
+    "--chunk-size",
+    "4096",
+    "--host-chunk",
+    "8192"
+  ],
+  "provenance": {
+    "instance_sha256": "6bce9af0e7b9ee3658af31f26f411c84f1edeffe0815e36edbd1ab94e403acc0",
+    "verifier_sha256": "0a2cd46a83f3196b019bd92091d64a8975fe0f5c8d1e9066ad603a857ca18cbc",
+    "verifier_commit": "8cd69713244b5232d5efcbae429c99291da54b96",
+    "dependencies": {
+      "python": "3.13.18",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "netket": "3.23.0",
+      "jax": "0.8.3",
+      "jaxlib": "0.8.3",
+      "flax": "0.12.6",
+      "h5py": null
+    },
+    "plain": false,
+    "spin_guide_sha256": "3274734c3349e0acf21e2dc63ed0250038063a28726787fbcb943ac7c62c70d0",
+    "spin_hybrid": "pt-full-physical-v2",
+    "spin_compact": true,
+    "spin_host_dedup": true,
+    "framework": "c",
+    "entry_point": null,
+    "state_file_sha256": "92f5c37c086e23cadb093fdb89a7e8f21c034e9c03dc44667f835baa7c1c612e",
+    "checkpoint_sha256": "c17ed0821bb3d579c587817223556921095900e02a5bebd6a84113fde87e7189",
+    "kernel_sha256": null,
+    "refresh": false,
+    "spin_burn": null,
+    "spin_chains": null
+  },
+  "instance_file": "pyrochlore-3x3x3_108_P.json",
+  "reference_file": "ref108.npz",
+  "reference_sha256": "bee8522fb003592e3d64418f41f8cd8ef2d361051c32b050d948f5d864973ed4",
+  "mode": "research",
+  "max_hours": 4.0,
+  "spin_guide": "108.npz",
+  "spin_hybrid": true,
+  "spin_host_dedup": true,
+  "continues": true,
+  "runtime": {
+    "machine": "x86_64",
+    "cpu": "AMD EPYC 9V45 96-Core Processor",
+    "cores": 4,
+    "env": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "JAX_PLATFORMS": "cpu",
+      "OMP_NUM_THREADS": "4",
+      "JAX_ENABLE_X64": "true",
+      "MKL_NUM_THREADS": "1"
+    }
+  },
+  "spin_diagnostics": true
+}

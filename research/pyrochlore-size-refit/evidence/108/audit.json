@@ -1,0 +1,87 @@
+{
+ "archive_sha256": "68b0a0835c853bd70fea6de172e913966e8c66d294dd4e2398194dfd1e09e667",
+ "mode": "separate verifier PR 33 preview, diagnostic only",
+ "commit": "8cd69713244b5232d5efcbae429c99291da54b96",
+ "reports": [
+  {
+   "seed": 8810801,
+   "variant": "first",
+   "wall": 4199.3696047739995,
+   "energy": -0.49143702007489837,
+   "sigma": 3.256736395062535e-05,
+   "warnings": [
+    {
+     "name": "tails",
+     "status": "warn",
+     "detail": "Hill tail index 2.06 (sqrt-n 2.06, 0.1% 2.38)"
+    }
+   ],
+   "advisories": [
+    "pct1_below_2",
+    "pct1_below_3",
+    "spikes",
+    "sqrt_below_2",
+    "sqrt_below_3",
+    "sqrt_split_below_2"
+   ],
+   "tail_flags": [
+    "sqrt_split_below_2"
+   ],
+   "concentration": {
+    "draw_share": 0.026573421768293283,
+    "chain_share": 0.028760306886183883,
+    "chain": 132,
+    "draw": 167,
+    "max_variance_chain": 132
+   },
+   "guided_replays": 14203,
+   "final_error": 9.99771998522192e-09,
+   "min_changes": 2089
+  },
+  {
+   "seed": 8810802,
+   "variant": "second",
+   "wall": 1072.084907732,
+   "energy": -0.49143099153333786,
+   "sigma": 2.8350040383888953e-05,
+   "warnings": [
+    {
+     "name": "rhat",
+     "status": "warn",
+     "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0284"
+    },
+    {
+     "name": "tails",
+     "status": "warn",
+     "detail": "Hill tail index 2.11 (sqrt-n 2.11, 0.1% 2.77)"
+    },
+    {
+     "name": "modes",
+     "status": "warn",
+     "detail": "high-log|psi| chains 0.065 at +1.19, weight 0.708"
+    }
+   ],
+   "advisories": [
+    "pct1_below_3",
+    "spikes",
+    "sqrt_below_3"
+   ],
+   "tail_flags": [],
+   "concentration": {
+    "draw_share": 0.016824317396115552,
+    "chain_share": 0.017501108256632147,
+    "chain": 70,
+    "draw": 33,
+    "max_variance_chain": 70
+   },
+   "guided_replays": 14,
+   "final_error": 7.810482038905775e-09,
+   "min_changes": 2030
+  }
+ ],
+ "energy": -0.4914335904378072,
+ "sigma": 2.138314770755881e-05,
+ "queue_delta": -0.0004489204378071987,
+ "queue_error": 3.708542848455816e-05,
+ "screen_gap_z": -0.5902934057330694
+}
