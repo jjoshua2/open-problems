@@ -1,0 +1,21 @@
+{
+  "path": "research/certified-Hubbard-P14-U1-eta-pair-spectral-support/",
+  "claim": "147719177aecbb02125d90dc3b195501d9c5bd70",
+  "files": {
+    "README.md": "273f32214f4d64f76994f47baa255d6a4c95488c",
+    "verify.js": "f12dbc9f4588c8ec990569291b404dfe6ac654c4",
+    "rows.json": "0d4dc1e26ad32466b0f192344fb42450607557f1",
+    "source-receipt.json": "4056c8006dec1609027bb0fa4f47ab7369e38ae8"
+  },
+  "source": "3cc1883659bb243696be32071abe9dfee894ca17",
+  "prior": {
+    "physicalManifest": "98367888bee8eba8e4967d279a3f633b8cca0aff",
+    "physicalREADME": "98468eb788e988b7fb9e120e543bbca84d9e0a5a",
+    "tripletREADME": "df5b9ce695fca776094c239157aac1360b7fcb2f",
+    "tripletAuthor": "df2f7060b9eb1d53d9e6aec343f036c72dca77dc",
+    "U0": "-12.757075488461",
+    "ground": "S1 K0 magnetic3",
+    "distinctGapLower": "0.001"
+  },
+  "decision": "author PASS primary exclusion, addition weight, removal zero; matched direct N8 NONWIN; independent audit pending"
+}

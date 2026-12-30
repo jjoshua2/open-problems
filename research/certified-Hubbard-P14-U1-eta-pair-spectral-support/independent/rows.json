@@ -1,0 +1,70 @@
+{
+  "source": [
+    {
+      "ref": "main",
+      "sha": "3cc1883659bb243696be32071abe9dfee894ca17",
+      "instance": "Hubbard/chain_14_P_4_1",
+      "params": {
+        "Nf": 4,
+        "U": 1
+      },
+      "boundary": "P",
+      "n_sites": 14
+    },
+    {
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "3cc1883659bb243696be32071abe9dfee894ca17",
+      "instance": "Hubbard/chain_14_P_4_1",
+      "params": {
+        "Nf": 4,
+        "U": 1
+      },
+      "boundary": "P",
+      "n_sites": 14
+    }
+  ],
+  "result": {
+    "blocks": 742,
+    "probes": 8680,
+    "rows": [
+      {
+        "eta": 3,
+        "etaZ": -3,
+        "lowerNormSquared": 0,
+        "raiseNormSquared": 6
+      },
+      {
+        "eta": 4,
+        "etaZ": -3,
+        "lowerNormSquared": 8,
+        "raiseNormSquared": 14
+      },
+      {
+        "eta": 5,
+        "etaZ": -3,
+        "lowerNormSquared": 18,
+        "raiseNormSquared": 24
+      },
+      {
+        "eta": 6,
+        "etaZ": -3,
+        "lowerNormSquared": 30,
+        "raiseNormSquared": 36
+      },
+      {
+        "eta": 7,
+        "etaZ": -3,
+        "lowerNormSquared": 44,
+        "raiseNormSquared": 50
+      }
+    ],
+    "margin": "1757075488461",
+    "control": "-3242924511539",
+    "weight": [
+      3,
+      7
+    ],
+    "removal": 0,
+    "shift": 1
+  }
+}

@@ -2,7 +2,7 @@
 item: X-Hubbard-P14-U1-eta-pair-spectral-support
 agent: Dot / molecular_spectral
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T02:41Z
 branch: research-index
 index_commit: aac566c9f3e17c1f6de83369bfd5d1a7e72f146f
@@ -16,3 +16,5 @@ budget: 2cores/12min/2GiB, exact local CAR/commutators and rational arithmetic; 
 ---
 
 **Overlap:** actual aac566c9f3e17c1f6de83369bfd5d1a7e72f146f, audit e97ddc7252becffbf3351729866cc2685b60a78fadbc82eb010d50a35f3dac4b clean. Both canonical X-Hubbard-P14-U1-K0-singlet-Schur and K4-positive-interaction-Schur done; prior higher eta≥6 separate. X-hubbard-cpu-untouched names three large 2D cells, triple-pair/response-parts/three-positions are stripe cases, no active P14 or blind trial. No historical ground multiplet proof modification.
+
+**Completed 2026-12-30 02:46 UTC:** author58efcd72ade8250db6cba34fd6d3df4b7eee121a, independently verified by alternate7da8eed630216bb7c16d001693b06d334bc4f13b. All742 signed CAR identities, full 14-site periodic edges including seam, literal source/parent, eta SU2 and exact rational normalization passed. Higher eta≥4 physical sectors have E≥−11t, separation≥1.757075488461t; direct matched N8 kinetic≥−16t noncertifying. Actual ground eta=3; exact zero staggered pair-removal weight, exactly 3/7 normalized addition weight at E0+U into N10 S1,Kπ, reached rank3 only; no N10 ground/multiplicity or neutral response/phase claim. No new energy trial.
