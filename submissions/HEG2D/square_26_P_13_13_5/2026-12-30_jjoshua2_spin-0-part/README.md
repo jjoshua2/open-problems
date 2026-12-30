@@ -35,7 +35,7 @@ x is an operator acting on the two determinants, divided by the two determinants
 
 It qualifies, with status `warn`. Gates that warn: Hill tail index 2.86 for the local energy (a heavy tail from positions next to a zero).
 
-One check of the verifier, `kinetic_paths`, compares two independent Laplacians on 256 samples. Both need all 170 terms of psi0 here, so this run did the comparison on every eighth sample, 32 in all.
+One check of the verifier, `kinetic_paths`, compares two independent Laplacians on 256 samples. Both need all 170 terms of psi0 here, so this run did the comparison on every eighth sample, 32 in all. The checks of continuity and of crowded configurations, which ask for 90,000 values of log|psi|, use the compiled copy as the sampler does.
 
 Two parts of the verifier were replaced to make the runs fast on a CPU, and both are checked in the log: the local energy comes from our own exact Laplacian (compared with the verifier's own on recorded samples), and log|psi| inside the sampler from a compiled copy of `state.py` (compared on random configurations). **We did not run the unmodified `op_verify.py score`.** Its `logpsi-check` passes.
 
