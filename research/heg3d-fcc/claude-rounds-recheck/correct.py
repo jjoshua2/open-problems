@@ -1,7 +1,7 @@
 """correct.py PR... : corrected submission folders for rounds rows whose published energy came from chains that had not settled. Same weights, new energy, text and log. Nothing is published."""
 import sys,json,re,glob,subprocess,os,datetime
 G='/home/claude/open-problems'; g=lambda *a:subprocess.run(['git','-C',G,*a],capture_output=True,text=True,check=True).stdout
-CODE='18f9031467c1967909a2bbeb923a37e6ed81ea54'
+CODE='52dfefb86c87ecd9e42cfc7b25d0b572849fdaee'
 def result(n,rs,cell):
     f=f'runs/scr_{cell}.json'
     if n==274:
@@ -19,7 +19,7 @@ for pr in map(int,sys.argv[1:]):
     if P is not None: head+=f" Our plain Slater-Jastrow-backflow state on this cell has {pl[1]} ± {pl[2]} (our own sampling), "+(f'which is {P:.1f} higher.' if P>0 else f'which is {-P:.1f} lower than this state.')
     meas=f"""## Measurement
 
-**Why the first number was wrong.** Those chains started from positions of our plain state and ran 260 moves. The local spin order of this state changes much more slowly than that. At the end of that run the chains still held most of the spin order they started with.
+**Why the first number was wrong.** Those chains started from positions of our plain state and ran 260 moves. The local spin order of this state changes much more slowly than that. At the end of that run the spin order was still far from the level where it settles (table below).
 
 **What we did now.** {R['walkers']} chains, half started from {R['a']} and half from {R['b']}. A block is 10 all-electron moves with drift, {R['plain']} without, and {R['tries']} tries to exchange a random up electron with a random down electron, accepted on the change of |psi|^2. The proposal is symmetric, so the sampled density stays exact. After {R['warm']} blocks of warm-up, `energy_per_site` averages {R['samples']:,} samples. The error is from the spread of the chain means. All samples of this run count, and none is clipped.
 
