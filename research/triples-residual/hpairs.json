@@ -1,0 +1,10 @@
+{
+  "parent": 421,
+  "phase": "exploratory full pair",
+  "seeds": [
+    791421,
+    892421
+  ],
+  "arm": "selected",
+  "note": "Initial screen was weak. Independent replication and 4x longer burn both cleared the gate. No evidence for a triples gain over a pair refit."
+}
