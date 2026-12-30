@@ -40,11 +40,11 @@ Use [AGENTS.md](AGENTS.md) as the shared instructions. Put this **one prompt** i
 
 **December 29 update.** [Research-stable 2.8.0](VERIFICATION.md#what-changed-in-28) adds [harmonic quantum dots](audit/qdot/README.md). Check the 80 research inputs and prior bounds before dispatch. Use `verify.py pair` for new jobs. Keep active pairs pinned.
 
-[Gas retries and next tests](audit/gas-warm/README.md) · BCC 64 at rs 100 gained **0.0836 ± 0.0244 µHa/e** on matched positions. Replicate from the parent before replacing #457. At FCC 136, [mixed warm-up](audit/gas-warm/README.md#what-fixed-the-launches) reduced low starts from 18/128 to 0/128. Large effects also came late. Check signed ratio mixing, the [binary](audit/gas-transfer/COMPILER.md) and the [precision audit](audit/heg113/PRECISION.md).
+[Gas replication and mixing](audit/gas-replica/README.md) · BCC 64 at rs 100 replicated **+0.0705 ± 0.0184 µHa/e** on the parent. Absolute lead over #457 remains open. At FCC 136, spin swaps doubled effective ratio samples per second. [Long chains from opposite spin starts](audit/gas-replica/README.md#long-confirmation-from-opposite-spin-patterns) reached ratio R-hat 1.0027. Check [six unreliable FCC comparisons](log/2026-12-30-X-fcc-spin-evidence-Codex.md) and the [binary](audit/gas-transfer/COMPILER.md) before reuse.
 
 [113-electron floating crystal at rs 75](audit/heg113/README.md) · [Two own measurements](audit/heg113/MEASUREMENT.md) average −13,491.927 µHa/e. Both pass kinetic consistency and warn on tails and modes. [QMBL #656](https://github.com/quantum-many-body-leaderboard/open-problems/pull/656) passed validation and is queued for two independent measurements. [Training PR 62](https://github.com/jjoshua2/open-problems/pull/62) fixes a float Laplacian error on the tested build. [The merged gas kernels](audit/trained-gas/README.md#production-status) are in verifier 2.10.0. Check both cards before claiming a pair.
 
-[Trained 114 and 184 gas trials, timing calculator and worker prompts](audit/trained-gas/README.md) · The periodic controls cost more than they saved. A four-hour pair remains unproven.
+[Trained 114 and 184 gas trials, timing calculator and worker prompts](audit/trained-gas/README.md) · Claude’s first full accelerated 184 pair gave −9425.02 ± 0.09 µHa/e with mixing warnings. Sampling took 2.2 and 4.6 hours before closing checks. A four-hour pair remains unproven.
 
 [184-electron cache, timings and accuracy](audit/incremental/README.md) · [Where variance reduction paid off](audit/variance/README.md) · [Current worker prompts and 113-electron audit](audit/swarm/continuum-followup.md)
 
@@ -123,7 +123,7 @@ A large gain can mean an old or weak listed value as much as a good state of our
 | Family | Open | Verifier can score | Started | Entered | of these, passed our runs | Officially measured | Entries by other teams | Median gain | Experiments |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2D gas | 73 | 73 | 2 | 71 | 1 | 9 | 18 | 0.56% | 510 |
-| 3D gas | 249 | 249 | 57 | 165 |  | 14 | 27 | 0.51% | 203 |
+| 3D gas | 249 | 249 | 57 | 165 |  | 14 | 27 | 0.5% | 203 |
 | Hubbard | 119 | 118 | 20 | 58 |  |  | 16 | 0.76% | 105 |
 | J1-J2 | 97 | 91 | 36 | 26 | 14 |  | 18 | 0.049% | 34 |
 | Heisenberg | 45 | 44 | 3 | 9 |  |  | 3 | 0.8% | 22 |

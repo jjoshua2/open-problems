@@ -6,6 +6,18 @@ Two inventories answer different questions. The **32 experiment summaries** grou
 
 ## The 32 flags
 
+**December 30 retrospective at [d729eab0](https://github.com/jjoshua2/open-problems/tree/d729eab0df55be6d674bdb8a65ef50e6db536239).**
+Two more [source edits](reviews.csv) were checked against the prior blobs.
+[E-293](../../log/2026-12-24-X-q15-checks-232-274-CLAUDE.md) now reports
+**nine of twelve** accelerated comparisons complete. The plain state
+at 274 electrons and rs 40 gave −17605.58 ± 0.17 µHa/e. Both runs warn
+on R-hat and modes. The same protocol used 32 kinetic checks. See the
+[spin review](../../log/2026-12-30-X-fcc-spin-evidence-Codex.md) before
+reusing the separate rounds entry. Three plain cases remain incomplete.
+[E-439](../../log/2026-12-25-X-q15-checks-181-CLAUDE.md) gained the PR
+header #481 through #487 only. This is a review of reported results.
+Both protocol classifications remain unchanged.
+
 **December 30 retrospective at [85d9b53a](https://github.com/jjoshua2/open-problems/tree/85d9b53a177b697b99089a5bbabbc898ce6d6fce).**
 [E-465](../../log/2026-12-25-X-tj-6x16-sampled-Claude.md) moved from
 one accelerated run to two. The [archived cards and contraction](https://github.com/jjoshua2/open-problems/tree/c8d48c22ae427a7ec625136444b754f6eaec7784/research/tj-cylinder-mps/logs)
@@ -51,7 +63,7 @@ The [source inventory](sources.csv) records 98 distinct logs across 99 citations
 
 **None of these summaries alone establishes a new full pair with the unchanged scorer.** Treat a second run, two distinct sampler variants, and the implementation used for each as separate facts. The historical substring search selected this set for review. It gives no estimate of the fraction of all measurements that are reliable.
 
-- [E-293](../../log/2026-12-24-X-q15-checks-232-274-CLAUDE.md) went from one to eight completed accelerated comparisons out of twelve. The four incomplete cases are all at 274 electrons.
+- [E-293](../../log/2026-12-24-X-q15-checks-232-274-CLAUDE.md) went from one to nine completed accelerated comparisons out of twelve. The remaining three are all at 274 electrons.
 - [E-398](../../log/2026-12-24-X-hubbard-response-6x48-dilute-CLAUDE.md) finished the second sampler for both Hubbard fillings. Each second run warned on modes. The first and second estimates differ by 0.53 and 0.36 combined SE, respectively, using the rounded per-site uncertainties. Do not start the old unfinished runs again.
 - [E-420](../../log/2026-12-25-X-pair-motion-114b30-CLAUDE.md) at 114 electrons and rs 30 now has two accelerated runs at −31959.84 ± 0.12 µHa/e combined. That challenger has different weights from the historical #538. Check mixing and hash identity before spending time on a standard pair. The rs 50 warm-up issue is separate.
 - [E-436](../../log/2026-12-25-X-gas-crystals-3d-Claude.md) lists four rows from two samples. Each density reuses one state across the two spin sectors.

@@ -16,28 +16,43 @@ This study produces **no verified pair**.
 reports two full **26-electron 2D** accelerated pairs. All four runs warn on
 R-hat, three on tails, one on modes.
 
-At 04:19 UTC on December 30 the [merged #14 report](https://github.com/jjoshua2/verifier/pull/14)
-at `ae488c3e` gave one passing sampler per 3D state, each with 65,536
-observations. These runs started on different revisions before the merge.
+**The first full 184-electron pair passed as accelerated.** The
+[December 30 log](../../log/2026-12-29-X-heg-fast-kernel-option-CLAUDE.md)
+updates the earlier [#14 table](https://github.com/jjoshua2/verifier/pull/14).
+Both runs used revision `000addfe`, 128 chains and 65,536 observations
+per sampler on `HEG3D/fcc_184_P_161_23_80`. Both warned on R-hat and modes.
 
-| State | Starting revision | First run, µHa/e | Second run and total elapsed |
-|---|---|---:|---|
-| 184 electrons, rs 80 | `000addfe`, pair seeds 4101 and 4102 | −9425.02 ± 0.13 | Unreported |
-| 188 electrons, rs 100 | `39362506`, including #16, #17 and #20 | −7667.80 ± 0.11 | Unreported |
+| Sampler | Seed | µHa/e | Sampling hours | Closing hours on shared cores |
+|---|---:|---:|---:|---:|
+| First | 4101 | −9425.02 ± 0.13 | 2.2 | ~2.5 |
+| Second | 4102 | −9425.02 ± 0.13 | 4.6 | ~2.5 |
 
-Keep each pair on its starting revision. The two rows cannot make a pair.
-The 184-electron value −9424.85 ± 0.09 in the last column of #14 is
-an older comparison. Claude's log and #14 have no second 184 card or
-elapsed time for this pair yet. The branch still pointed to `ae488c3e`.
-The [136-electron warm-up study](../gas-warm/README.md#fcc-136) uses a different
-solver and does not supply the missing sampler. The earlier accelerated pair took
-1.6 h with only 32 closing samples, according to #14. To establish
+Combined **−9425.02 ± 0.09**, about 1.3 combined errors from the older
+−9424.85 ± 0.09. The reported stages add to about **11.8 hours**.
+Concurrent wall time was not given. The second sampler alone took
+4.6 hours before closing. The newer kernel and parallel closing changes
+need a timed pair together. Short-window speedups cannot establish that
+the pair fits four hours. At a hypothetical 2.4× on sampling and 3.8×
+on closing, the sequential sum is still 4.15 h before startup.
+
+The [188-electron rs 100 result](../../log/2026-12-30-X-q15-spin-settling-CLAUDE.md)
+is a different state. Keep its timing separate. The older 184-electron
+accelerated pair took 1.6 h with only 32 closing samples, according to #14. To establish
 the four-hour target, log both cards, actual sampler and kinetic method,
 all 256 closing checks per run, warnings and total elapsed time including
 startup and closing checks. A shared forward Laplacian with independent
 packaged checks gives accelerated evidence. Read `mode`, `verified` and
 `claim_ready` even after a pass. Check both crowded-start verdicts on
 2.10.0 jobs. Keep the original cards of earlier jobs intact.
+
+**Closing memory.** [Draft #31](https://github.com/jjoshua2/verifier/pull/31)
+at `02ff2c1d` preserved all complex log values and their order on the
+[184-electron split test](../gas-replica/closing.json). With 512 MiB of
+simulated free memory, XLA's 4,096-row scratch plus output estimate of
+10.38 GiB fell to 166 MiB per 64-row call. The odd-length case passed too.
+Only 16 distinct archived positions were used. Peak RSS was 582 MiB.
+[Reproduce](../gas-replica/REPLAY.md#packaged-closing-memory) before
+extrapolating to a different state. This draft is outside the research pin.
 
 At `3f0ce291` we ran 33 targeted planning, fallback and labeling tests
 and checked the actual frozen 113 crystal. Both kernels refused it. The

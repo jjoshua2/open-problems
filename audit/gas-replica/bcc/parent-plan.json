@@ -1,0 +1,20 @@
+{
+  "seed": 1006404,
+  "inputs": {
+    "sampler.npz": "7e64ea379c53d727677dd222339447dee3ddf82ab0d6b30de5f315732c0f4423",
+    "joint-000.npz": "ed4cfe34628989b36053d5bd6a82a8e50026b41b55968f633648eea8dc03316c",
+    "joint-032.npz": "b935e1aee50787beb4e81314f404a5ba7ade5effc7d2d67e0b836af6b1f24e06",
+    "joint-064.npz": "f35d8761c61cfeaf41deb4b5c8c161f0c173b51baf54adeff24bcffea1747c5a",
+    "joint-096.npz": "396be1ececcbec960995d0af6f69624e5a7bca5174cc01ce929c8f41b8b78268",
+    "joint-128.npz": "7f27881fcc946a8597e0ff61f2177b41183d8129a6061d209c96cf4888faf66f",
+    "joint-160.npz": "65ef657218c8a80945f5ee65fbe30eea34f12425b45e19e842bc80c240f03ddc",
+    "joint-192.npz": "851681bd8d1c768690388bc316d73ac40a158131cb93ae33d93826f8f241af69",
+    "joint-224.npz": "d7cf817640fdd56a266056becc5bf7145f8bbbad6b1e384e474bfa98c8212289"
+  },
+  "raw": 0.0757394699503493,
+  "scale": 2.9853396675070827,
+  "orientation": -1,
+  "coefficients": {
+    "hermitian": -0.8140697326202262
+  }
+}

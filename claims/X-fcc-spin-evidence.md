@@ -2,7 +2,7 @@
 item: X-fcc-spin-evidence
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-30T18:07Z
 branch: gas-parent-exchange
 index_commit: 91bf4f62db0c78e38b0e901f1c350616a62dbcb2
@@ -14,3 +14,5 @@ change: Link fresh evidence, flag unreliable comparisons, distinguish the plain 
 gate: Check exact PR and cell, preserve the original numbers, suppress all six misleading margins and use existing stronger alternatives where supported. No live submissions or edits
 budget: Six historical rows, two existing plain alternatives, source and generator checks only
 ---
+
+**Closed 2026-12-30 UTC.** Withheld six margins and reconciled two stronger open alternatives. Retained the original estimates with spin warnings. [Log and evidence](../log/2026-12-30-X-fcc-spin-evidence-Codex.md).

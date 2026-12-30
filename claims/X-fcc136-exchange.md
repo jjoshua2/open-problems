@@ -2,7 +2,7 @@
 item: X-fcc136-exchange
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-30T18:00Z
 branch: gas-parent-exchange
 index_commit: 86d3de2c2b7e3f8a292c2d506020b1f3bf078a4f
@@ -14,3 +14,5 @@ change: Replace eight of ten plain moves with uniform opposite-spin swaps after 
 gate: Primary signed-ratio bulk ESS per full cycle including mutation cost and ESS per elapsed second. Useful if bulk ESS per second improves at least 1.5x, split ratio R-hat improves, no low starts, sign or nonfinite failure, log magnitude and ratio means agree within 3 paired start SE. Call resolved only below 1.01 with both halves and per-chain extremes checked. Joint chain deletions and tail ESS secondary
 budget: Seed 1363061, 24 new mixed starts shared between two arms, then 160 cycles per arm after the launch observation, 7680 ratio measurements. Independent random streams. Validate against strict and packaged checks, log costs, no training or entry edits
 ---
+
+**Closed 2026-12-30 UTC.** Spin swaps helped ratio throughput, but R-hat 1.036 still misses 1.01. The matched trajectory experiment is separate. [Log and evidence](../log/2026-12-30-X-fcc136-exchange-Codex.md).

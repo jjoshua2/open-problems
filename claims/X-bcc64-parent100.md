@@ -2,7 +2,7 @@
 item: X-bcc64-parent100
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-30T18:00Z
 branch: gas-parent-exchange
 index_commit: a60fb7218c79b75555e86f92647f3251e05ba122
@@ -14,3 +14,5 @@ change: Switch the sampling density back to the parent and increase chain count.
 gate: Independent lead if raw parent minus joint exceeds 0.03 microHa/e and three times the larger chain and blocking error, both seeds and start groups positive, order and signed ratio R-hat below 1.01, parent and kinetic checks within 3 errors and no direct diagnostic failure. Report tails, deletions and compatibility with the old estimate. No adjusted rescue
 budget: Seeds 1006431 and 1006432. Each 16 jittered plus 16 uniform by 2048 blocks of 4 drift + 4 plain, measuring every fourth block. 32768 matched positions total, no old samples in the estimate. Fixed stop, no entry edits
 ---
+
+**Closed 2026-12-30 UTC.** Raw paired gain replicated on the parent at +0.07050 ± 0.01839 µHa/e. Absolute lead over #457 unresolved. Parent tails warn. [Log and evidence](../log/2026-12-30-X-bcc64-parent100-Codex.md).

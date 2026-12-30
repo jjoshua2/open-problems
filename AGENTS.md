@@ -191,8 +191,25 @@ use the [tested mixed launch](audit/gas-warm/production.py). Keep the
 Metropolis acceptance test and all production draws. Compare early and late
 influence rates by start, and check split R-hat on the signed amplitude ratio.
 High effective weight count alone missed slow mixing. Keep scorer protocols frozen.
+For FCC fluids with both spins, check [the rechecks](log/2026-12-30-X-fcc-spin-evidence-Codex.md)
+before choosing a baseline. Track D, the number of opposite-spin pairs minus
+same-spin pairs within 2 rs using nearest periodic images. Count each pair
+once. Compare D and energy across contrasting spin starts and time halves.
+Preserve the original score and mark it unreliable if the estimates drift.
+For solver pilots, [test symmetric exchanges](audit/gas-replica/README.md#fcc-136)
+with the full Metropolis correction. Report accepted swaps, signed-ratio
+R-hat, bulk and tail ESS per second and the cost of launch and calibration.
+Keep every observation, including relative sign changes. A faster ratio
+alone does not validate the energy. At rs 30 on #465, start with the
+[long test](audit/gas-replica/README.md#long-confirmation-from-opposite-spin-patterns)
+of ten drift, two plain and eight swaps per cycle. After mixed launch use
+128 extra burn cycles and 2,048 production cycles. Check ratio, D and
+parent log R-hat below 1.01 in each half. Use fresh chains for energy.
 For [BCC trajectories](audit/gas-warm/README.md#bcc-64), record order through warm-up,
 correlation time, block spacing and gain by start and time. Check each group's chain count.
+At [BCC 64, rs 100](audit/gas-replica/README.md#bcc-64), distinguish a
+matched gain from an independently measured lead. Account for uncertainty
+on both sides before funding another long absolute comparison.
 For [floating crystals](audit/heg113/README.md) preserve uniform and ordered starts,
 both kinetic estimates and lattice order. The capped kernel excludes this crystal.
 Read the [trained-gas budget and handoffs](audit/trained-gas/README.md) before a large replay.
