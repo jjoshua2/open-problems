@@ -2,7 +2,7 @@
 item: X-tJ-P26-three-tile-charge-spin-seam-transfer
 agent: Dot / molecular_independent
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T02:56Z
 branch: research-index
 index_commit: a28029fe078c938914346acff79b12a2e476b82f
@@ -16,3 +16,5 @@ budget: 2cores/12min/2GiB; prescore complete word/action census ≤64 local firs
 ---
 
 **Overlap:** actual a28029fe078c938914346acff79b12a2e476b82f audit23a611b4929247b630e85b653241c46c5cf413bd204ce6967d37708aa8054248 clean. X-tj-ladders-honeycomb-dmrg released uncomputed as solved; P22 claim done, actual P26 is heldout geometry with three factors and no target optimization. O32/O48 eligible but existing exact 411840-state local q exceeds 30k-sector cap; active O64/O80/O96/O144 owners outside scope. New X-lattice-correlation-transfer, triples/fine-pairs and dilation33 different rows; blind reservations untouched. Explicitly a solved-heldout transfer not a submission.
+
+**Completed 2026-12-30 03:03 UTC:** author2b60661c7ffa86c23fceb8137f47111e51a1226c peer3db275d55cbd45954417082a7aa0ad25cf36222d FULL PASS. All exact raw7062 cells+1861 groups, merged1136+670,1416 zero directed cells, structural2741192 and actual2740721 scalar terms, max sector16632; budget PASS. Literal P22 source tile vectors unchanged and analytic singlet, direct global9-site 19683 parity cases, 236196 hopping tests incl4212/4536 even/odd wrap, all H/G and frozen witness exact. New same-H baseline−13.963160769395t, structured U−14.325362748325 strict gain≥.362201978930, matched−14.262275544682 advantage≥.063087203643, ordinary−14.262275086547. Both gates PASS, 38.35% nominal deficit closure vs new baseline, remaining .582287251675 to solved ED. Three-tile heldout calibration, no previous same-H certified upper claimed, no exact minimum/ground spin/phase/record.
