@@ -1,0 +1,46 @@
+name: Check new residual submissions before opening PRs
+on:
+  push:
+    branches: [research/triples-residual]
+    paths: ['research/triples-residual/format.json']
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {cell: '602', pin: '83767b0e220f2ffe60e40df6cb3562f6b0defd56'}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ matrix.pin }}
+          persist-credentials: false
+          fetch-depth: 2
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: quantum-many-body-leaderboard/quantum-many-body-leaderboard
+          path: qmbl
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check scope and run upstream format validation
+        env:
+          QMBL_DIR: qmbl
+        run: |
+          test "$(git rev-parse HEAD^)" = "532ac1582b469719a5f000fec47972a2e3670313"
+          git diff --name-only HEAD^ HEAD
+          node --test scripts/validate.test.mjs scripts/readme.test.mjs
+          node scripts/validate.mjs
+          python3 - <<'PY'
+          import json,urllib.request
+          api=json.load(urllib.request.urlopen('https://qmbl.org/api/open-problems.json',timeout=60))
+          for t in api['targets']:
+              if t['instance_id'] in ['HEG3D/sc_14_P_7_7_1','HEG3D/sc_14_P_7_7_2','Hubbard/square_64_P_25_8']:
+                  bv=t['best_variational'] or {}
+                  print('TARGET',t['instance_id'],bv.get('energy_per_site'),bv.get('sigma_per_site'),api['built'])
+          PY
