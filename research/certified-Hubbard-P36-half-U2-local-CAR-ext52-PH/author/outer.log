@@ -1,0 +1,11 @@
+prior.npz: OK
+source-P36-U2.json: OK
+lts_hubbard_comp346726/run.py: OK
+lts_hubbard_comp346726/LICENSE: OK
+lts_hubbard_comp346726/NOTICE: OK
+struct/exact_finite-prior.py: OK
+struct/phsym.py: OK
+struct/solve_small-prior.py: OK
+struct/census.py: OK
+struct/census.json: OK
+struct/census.log: OK

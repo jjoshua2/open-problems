@@ -1,0 +1,4 @@
+census 3 1244326 3293709 7362746 3947309
+components 2384351 edges 963450 max 16 slots 5278241 hash c70b031e3c7d1c672183c79a8042e845df840a515497a6b6ae7e9b521e7e29e7
+hist 1928348 254264 102618 40474 23314 10892 8936 5348 4547 3844 1056 476 170 42 16 6 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+all Qc D_i exact positive >.184; all internal hops verified ratio and Cphi=Dphi by exact Laplacian edge identity; no solver executed

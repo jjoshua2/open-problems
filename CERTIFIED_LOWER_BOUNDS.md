@@ -9070,3 +9070,11 @@ Actual P4x4 fixed8+8 U8 source db8265adf6783d9e5674b2994b85371ee9f422a2. Fixed e
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Hubbard/square_16_P_8_8 | -0.52930469463725 t/site | -8.468875114196 | HUBBARD-P16-HALF-U8-CONE-FP32 | ready; independently verified complete P matrix residual and all25 PSD blocks |
+
+## P36 U2 full local CAR ext52+PH exact secondary lower improvement (December 30 UTC)
+
+Actual periodic 6x6 half-filled spinful Hubbard t=1 U2, original credited finite CAR/PQG moment proof from detochenko LTS #346726, new D4 ordered nearest/perpendicular second-neighbor cubic moment blocks and exact PH. Full directed exact Gram and residual/trace proof independently passed. Exact per-site -155421712402098629070759956755/133697524242821069689105416192; total -155421712402098629070759956755/3713820117856140824697372672, outward -41.849568; ≥.018792t gain over prior -41.86836. Fixed material -41.8 gate NONWIN, no upper/official score, original framework credited. [Proof and audit](research/certified-Hubbard-P36-half-U2-local-CAR-ext52-PH/RESULT.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Hubbard/square_36_P_18_2 | -155421712402098629070759956755/133697524242821069689105416192 t/site | -155421712402098629070759956755/3713820117856140824697372672 | HUB-FIN-PQG-P36-U2-EXT52-PH | ready; independently verified strict secondary improvement, material gate nonwin; credited original CAR framework |

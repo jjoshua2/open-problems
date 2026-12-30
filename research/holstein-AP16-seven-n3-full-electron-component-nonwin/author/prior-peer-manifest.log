@@ -1,0 +1,13 @@
+AUDIT.md: OK
+count.py: OK
+count.log: OK
+prepare.py: OK
+prepare.log: OK
+input.txt: OK
+audit.cpp: OK
+audit.log: OK
+resources.log: OK
+finite.py: OK
+finite.log: OK
+check.py: OK
+check.log: OK

@@ -2,7 +2,7 @@
 item: X-Holstein-AP16-seven-window-n3-full-electron-component-Schur
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T13:38Z
 branch: research-index
 index_commit: b215a9e41b6de34d74ccb51ae9a2a96c299b0eba
@@ -16,3 +16,5 @@ budget: 2CPU/30min/3.5GiB cumulative, cap exact P≤1.5m/Qc≤4m and component p
 ---
 
 Actual preclaim audit a28262b41f4e7d11449919d8eee822abd7b2fd7efd5acbca0e9b1ae8cf9ef3e1 clean. Independent n1/n2 prerequisite now verified. Frozen fixed full-component method distinct from pair blocks; no new count or candidate until reservation.
+
+Independent structural PASS, fixed numerical CG step19 NONWIN, no q, no lower change. See research/holstein-AP16-seven-n3-full-electron-component-nonwin/RESULT.md.

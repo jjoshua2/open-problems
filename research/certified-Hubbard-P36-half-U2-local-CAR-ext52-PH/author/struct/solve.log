@@ -1,0 +1,25 @@
+30.47s dimensions 1850 48000 1107 [114, 114, 54, 54] PH rows 197 RSS KiB 703488
+31.43s solver built RSS KiB 703488
+31.47s initial numerical state prior ext12 dual, padded; zero primal 0.008 RSS KiB 703488
+36.84s iteration 100 approx energy -1.1017549088245657 rho 0.008 RSS KiB 703488
+42.15s iteration 200 approx energy -1.1635369108384481 rho 0.008 RSS KiB 703488
+47.39s iteration 300 approx energy -1.1646802335619888 rho 0.008 RSS KiB 703488
+52.97s iteration 400 approx energy -1.1637515321438843 rho 0.008 RSS KiB 703488
+58.28s iteration 500 approx energy -1.1632610444555358 rho 0.008 RSS KiB 703488
+63.62s iteration 600 approx energy -1.1632018590468782 rho 0.008 RSS KiB 703488
+69.05s iteration 700 approx energy -1.1630980477959678 rho 0.008 RSS KiB 703488
+74.36s iteration 800 approx energy -1.1630081197780042 rho 0.008 RSS KiB 703488
+79.67s iteration 900 approx energy -1.162914789072461 rho 0.008 RSS KiB 703488
+84.87s iteration 1000 approx energy -1.1628921411223954 rho 0.021952 RSS KiB 703488
+90.05s iteration 1100 approx energy -1.1631988926287873 rho 0.030732799999999998 RSS KiB 703488
+95.20s iteration 1200 approx energy -1.163121219833409 rho 0.030732799999999998 RSS KiB 703488
+100.51s iteration 1300 approx energy -1.162950317839337 rho 0.030732799999999998 RSS KiB 703488
+105.60s iteration 1400 approx energy -1.1628066087629174 rho 0.030732799999999998 RSS KiB 703488
+110.84s iteration 1500 approx energy -1.1626777240033415 rho 0.030732799999999998 RSS KiB 703488
+116.16s iteration 1600 approx energy -1.1625127585821509 rho 0.030732799999999998 RSS KiB 703488
+121.37s iteration 1700 approx energy -1.1623964548035346 rho 0.030732799999999998 RSS KiB 703488
+126.37s iteration 1800 approx energy -1.1623465969097464 rho 0.030732799999999998 RSS KiB 703488
+131.53s iteration 1900 approx energy -1.1622986261900097 rho 0.030732799999999998 RSS KiB 703488
+136.51s iteration 2000 approx energy -1.1622545795677792 rho 0.030732799999999998 RSS KiB 703488
+136.51s fixed updates complete 2000 0.030732799999999998 RSS KiB 703488
+139.09s sole candidate frozen {'iterations': 2000, 'certificate_stop': 48, 'rho': 0.030732799999999998, 'source_seed_sha': '5b10f1c51e941456f426acfaadf98a294960874ef581a13095793ae43aebaea0', 'candidate_sha': '099107762f60e7242aff71e6ac799086321d930c1b43a5b946573543ef469cfb', 'no': [114, 114, 54, 54], 'global_mx': 1850, 'local_nz': 48000, 'neq': 1107, 'rss_kib': 703488} RSS KiB 703488

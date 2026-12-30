@@ -2,7 +2,7 @@
 item: X-Hubbard-P36-half-U2-local-CAR-ext52-PH
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T13:36Z
 branch: research-index
 index_commit: f5d06f62b17ae5ef66c6e305579e58519a37a609
@@ -16,3 +16,5 @@ budget: 1CPU/15min/2.5GiB, aggregate headroom512MiB; actual structural census31s
 ---
 
 Actual fresh audit43a87008d750dc4ae0093ea14e9fc2f81940cf7d0f3908b4727b6bd41d9d7247 clean, no ext52 or P36 U2 ext36 claim. Distinct valid operator moment hierarchy not previously used for this row. Credit earlier original and extension explicitly.
+
+Exact secondary floor gain, fixed material target NONWIN. Raw total≈−41.84955314739858, outward−41.849568 gain .018792; independent proof PASS. See research/certified-Hubbard-P36-half-U2-local-CAR-ext52-PH/RESULT.md.

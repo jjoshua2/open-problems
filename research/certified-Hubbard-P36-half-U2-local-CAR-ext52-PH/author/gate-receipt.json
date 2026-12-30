@@ -1,0 +1,14 @@
+{
+  "raw_site": "-155421712402098629070759956755/133697524242821069689105416192",
+  "raw_total": "-155421712402098629070759956755/3713820117856140824697372672",
+  "raw_total_float": -41.84955314739858,
+  "conservative_site": "-145311/125000",
+  "conservative_total": "-1307799/31250",
+  "conservative_total_float": -41.849568,
+  "prior_total": "-1046709/25000",
+  "gain_total": "2349/125000",
+  "gain_total_float": 0.018792,
+  "fixed_gate_total": "-209/5",
+  "gate_pass": false,
+  "gap_to_gate": 0.04955314739858148
+}

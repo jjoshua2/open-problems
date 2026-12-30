@@ -1,0 +1,2 @@
+Exact graph/census/hash and prior input controls PASS. Fixed CG nonwin is numeric-only; no q or negative vector saved; exact target not disproved.
+Original wrapper resource-file write invalid after assertion; recorded author max RSS unknown; no rerun.
