@@ -1,0 +1,14 @@
+{
+  "actual": "QDot2D/harmonic_3_O_2_1_w0.25",
+  "path": "research/certified-QDot2D-N3-w025-oddL0-nonlinear-shape/",
+  "status": "author primary/matched PASS; independent review pending",
+  "files": {
+    "source-receipt.json": "ea17b4f00967daf6b6350bc7677f2b75f50d462f",
+    "official-source.json": "27544f6a7001e886a08f24083e6f207b92fa376e",
+    "radial-input.json": "cda6737c6627de187eaa6c27f2ec32d3235eeeeb",
+    "prelock.md": "cc059804b20f429c8ea661902ab9cf72d7795d48",
+    "rows.json": "7d03e36518bd52e82e5a713b2fe88bed1dd466c2",
+    "README.md": "60904c1f7fc3b274f3f5ca31bc931dc317314f79",
+    "verify.js": "8ae50faeca6c9f2653decea78455edf592b38f75"
+  }
+}
