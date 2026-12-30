@@ -14,6 +14,10 @@ Paths in the scripts are those of the machine they ran on.
 
 `entries/sc_162_P_81_81_1/`: theory and law only (`cell.sh sc 81 1 "122 50 17 15" out 0 law.txt`, engine ranges `122 122 50 50 15 17`). 554637.8 ± 19.0 µHa per electron from two accelerated runs of 16,384 samples, one with each sampler (seeds 301 and 402, resumed after a break of the machine), 448 below our open entry #273. 0 of 48 crowded starts stayed trapped. `pfix.py` writes the rows for the research verifier's `compare-evaluators`, `pentry2.py` the entry. `queue-rs5-162.sh` is the queue. Compiler: g++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0. `unfinished/sc_162_P_81_81_1/` holds the state of the pause on December 25.
 
+## 114 electrons at rs 2, no step in the cell
+
+`entries/sc_114_P_57_57_2/`: theory and law only (`states/law/sc114_rs2.txt` of `research/gas-pair-amplitude`, engine ranges `97 97 40 40 12 14`). 4025.3 ± 13.1 µHa per electron from two accelerated runs of 16,384 samples, one with each sampler (seeds 511 and 612), 407 below our open entry #124. 0 of 96 crowded starts stayed trapped.
+
 ## Not finished
 
 - `unfinished/sc_66_rs10_rs20/`: 66 electrons at rs 10 and 20 with their short energy runs (`.e*`). They don't beat the state with plane-wave backflow by more than the error.
