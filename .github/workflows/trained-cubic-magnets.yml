@@ -3,23 +3,19 @@ on:
   push:
     branches: [research/trained-cubic-magnets]
     paths:
-      - 'research/trained-cubic-magnets/export.py'
+      - 'research/trained-cubic-magnets/SHA256SUMS'
 permissions:
   contents: read
   actions: read
 jobs:
-  rebuild:
+  bundle:
     runs-on: ubuntu-22.04
     timeout-minutes: 8
     strategy:
       fail-fast: false
       matrix:
-        include:
-          - {sites: 64, arm: 2}
-          - {sites: 96, arm: 1}
-          - {sites: 96, arm: 2}
+        sites: [64, 96]
     env:
-      ARM: ${{ matrix.arm }}
       SITES: ${{ matrix.sites }}
     steps:
       - name: Ensure verifier isolation is available
@@ -30,13 +26,14 @@ jobs:
           sparse-checkout: |
             research/krylov-normalized-cubics
             research/trained-cubic-magnets
-      - name: Reproduce the isolated scorer library and frozen checkpoint
+      - name: Check saved raw checkpoints, scores and independent amplitudes
         run: |
           cd research/trained-cubic-magnets
-          python3 prepare.py
-          g++ -O3 -march=native -ffp-contract=off -std=c++17 -fPIC -shared -fopenmp -Wl,-Bsymbolic -DTRANSPORT host.cpp -o fast.so
-          mv fast.so comparison.so
+          python3 -m pip install -q numpy
+          sha256sum -c SHA256SUMS
+          python3 summary.py
           bash build-host.sh
-          cmp comparison.so fast.so
-          sha256sum fast.so
-          python3 export.py "$SITES" "$ARM"
+          mv fast.so offline.so
+          bash build.sh
+          cmp offline.so fast.so
+          for p in checkpoints/host-"$SITES"-*.dat; do cmp "$p" "$(basename "$p")"; done
