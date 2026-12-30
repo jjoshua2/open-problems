@@ -17,3 +17,10 @@ and `log/2026-12-25-X-tj-8x8-sampled-Claude.md` on the branch `research-index`.
 Build the C++ part with `g++ -O3 -march=native -ffast-math -fopenmp -shared -fPIC -o libtj.so tj.cpp`.
 The 6x16 state (269 MB, sha256 bd27a54b79eaa4ff48b931d23efb24536a682bfea552ed7765b571f19c07d53b) is too large for this repository and not public yet.
 The paths in the scripts are those of the machine they ran on.
+
+## 2,400 multiplets (Dec 30)
+
+- `solve_seg.py` continues a finished solve at a larger size with sweeps cut into pieces of a few sites. The state is saved at the end of a piece, every 5 to 10 minutes, and the same command resumes in the middle of a sweep. pyblock2's own repair of a state saved in mid-sweep (`fix_restarting_mps`) has to be switched off for that, because the save is already consistent at its own center.
+- `finish_state.sh` exports, packs and contracts the state exactly.
+- `accel/` runs the unchanged research verifier 2.10.0 (248067cf) with the amplitudes and local energies of `tj.cpp`: `pair.sh STATE SEED1 SEED2 DIR`. Plan, samplers, saved progress, audit and combine are the verifier's. The provenance also holds the hashes of the adapter, the C++ files and the state, and a finished pair is relabelled accelerated. On the 4x4 cylinder a run killed twice gave the energy of the unbroken run to the last digit.
+- Logs in `logs/2400/`.
