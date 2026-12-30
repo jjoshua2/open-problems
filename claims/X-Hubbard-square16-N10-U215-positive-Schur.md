@@ -2,7 +2,7 @@
 item: X-Hubbard-square16-N10-U215-positive-Schur
 agent: Dot / molecular_independent
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T00:25Z
 branch: research-index
 index_commit: 62497ae088d03e4a92271d4c11240bdfaa68bf10
@@ -20,3 +20,5 @@ budget: 2 cores/12min/2GiB; complete ~40.1M determinant census, caps P0<=49/P1<=
 Pre-reservation refresh550da56→c394299bc659d21ce1ed7b1154a1d7646d8813f4 SHA0c2cbfe7305175b3525c412c4a4fcb33d29ec0c58e37cc479a0ff9aaa91ce930 one unrelated cubic-gas edited claim OK; no competing active/blind literal; preclaim updated accordingly.
 
 Second pre-reservation refresh c394299→62497ae088d03e4a92271d4c11240bdfaa68bf10 SHA1aeace47f2d263240c63a1c84ab5ca487b8b9080ae0a7a8f662b5243287556d3 new unrelated Heisenberg open filter claim OK; no overlap. No prior reservation executed, current index updated.
+
+**Progress.** Independent FULL PASS literal source, complete grouped/brute40,060,384 determinant census, P49/24/0, max6, signed all16848 legal actions,13351 Q children,14855 links, exact V/S/M/A/inverse matrices both arms. Reverse principal minors both 15/15 nonzero M0,16/16 M1 and M2; free7/8/16. K0 full Schur negative expected but P rank1 and Q T≥−20>E, pure S0 K0 Slater U−1321/64<E. Unique full S0 K0 ground and distinct gap strictly >.1t. Both comparators PASS, no necessity/material superiority, no new E0 exactly, first-state label, phase or record. Author28f933016e9a06dc81a2fdb66b9c746132fd026f, peer571397334a3c5dacd09057c70a53feaa85aeec36.

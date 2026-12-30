@@ -1,0 +1,10 @@
+{
+  "author": "28f933016e9a06dc81a2fdb66b9c746132fd026f",
+  "path": "research/certified-Hubbard-square16-N10-U215-positive-Schur/independent/",
+  "status": "Independent exact PASS",
+  "files": {
+    "research/certified-Hubbard-square16-N10-U215-positive-Schur/independent/README.md": "a826756cb0091af6bdacae86e57ac9ca228af27f",
+    "research/certified-Hubbard-square16-N10-U215-positive-Schur/independent/alternate.js": "d092342b80838bbf918e055a94636c07a447d1ef",
+    "research/certified-Hubbard-square16-N10-U215-positive-Schur/independent/receipt.json": "de60f5386f946f66c1048bb9bb5ca1a5edec3f11"
+  }
+}

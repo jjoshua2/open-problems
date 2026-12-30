@@ -1,0 +1,48 @@
+{
+  "actual": "Hubbard/square_16_P_5_2.15",
+  "path": "research/certified-Hubbard-square16-N10-U215-positive-Schur/",
+  "status": "author PASS both comparators; free nonwin, independent review pending",
+  "childBank": {
+    "bytes": 402861,
+    "parts": [
+      {
+        "path": "child-bank.json.part-00",
+        "length": 100000,
+        "sha": "f0fe253f4ad813c634b19edc83cc4d2a06e42e51"
+      },
+      {
+        "path": "child-bank.json.part-01",
+        "length": 100000,
+        "sha": "cec013ef1a0c78be95972eb6a83e05410f8fafa5"
+      },
+      {
+        "path": "child-bank.json.part-02",
+        "length": 100000,
+        "sha": "227b7b1c88bbbb4592fc865cf257afeba2f9d109"
+      },
+      {
+        "path": "child-bank.json.part-03",
+        "length": 100000,
+        "sha": "1ef897e73685dc439f372e708465d6aec2234dc2"
+      },
+      {
+        "path": "child-bank.json.part-04",
+        "length": 2861,
+        "sha": "ad43afb746badbe4550d2a55d7dfd128b65804cf"
+      }
+    ]
+  },
+  "files": {
+    "README.md": "e9ff3a15e97e2f40bda05feb88ec7b23653af5e4",
+    "source-receipt.json": "f2d1486be40e6cd1b31c40c865adc20e3ed548a7",
+    "official-source.json": "4d376cab38f11b48ecb5817985ad7c7f9385b295",
+    "prelock.md": "92c46b309ecddf3ab977e9a1b968dcdafe637a0e",
+    "verify.js": "37b17b40d3f2eabc6052fb6362e8558b0d54f553",
+    "rows.json": "fd6dfa16106187615f30f385a97f268644409668",
+    "child-bank.json.part-00": "f0fe253f4ad813c634b19edc83cc4d2a06e42e51",
+    "child-bank.json.part-01": "cec013ef1a0c78be95972eb6a83e05410f8fafa5",
+    "child-bank.json.part-02": "227b7b1c88bbbb4592fc865cf257afeba2f9d109",
+    "child-bank.json.part-03": "1ef897e73685dc439f372e708465d6aec2234dc2",
+    "child-bank.json.part-04": "ad43afb746badbe4550d2a55d7dfd128b65804cf"
+  }
+}
