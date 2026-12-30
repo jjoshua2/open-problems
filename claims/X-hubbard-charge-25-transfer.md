@@ -2,7 +2,7 @@
 item: X-hubbard-charge-25-transfer
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-30T19:06Z
 branch: research/pyrochlore-size-refit
 index_commit: f32a4ea754085e91d99fb3c1eddc3add69524680
@@ -16,3 +16,5 @@ budget: CPU up to one core hour. Check fixtures and hop energies first. Train on
 ---
 
 No overlap with X-hubbard-12x12-no-stripes. The previous trained-hole-triples test concerned a different three-body response. No queued PR edits or new entries from a paired micro-effect.
+
+2026-12-30. [Final log](../log/2026-12-30-X-hubbard-charge-25-transfer-Codex.md). Frozen half step raised energy +3.41 ± 0.64 millionths per site. Fresh ten-channel fit −4.21 ± 1.00 paired but −2.32 ± 5.12 directly. Retire only the fixed factor across these fillings. Check a density-dependent slope against a fresh reset on a third cell.

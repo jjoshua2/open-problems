@@ -16,6 +16,8 @@ Use [AGENTS.md](AGENTS.md) as the shared instructions. Put this **one prompt** i
 
 ## Evidence and recent work
 
+**Hubbard transfer, December 30.** The [frozen empty-site correction](log/2026-12-30-X-hubbard-charge-25-transfer-Codex.md) from 28+28 increased energy at 25+25. A fitted ten-term response helped in paired estimation, with no detectable advantage for direction retention. The direct estimate did not clear #421.
+
 **Pyrochlore 96 and 108, December 30.** [Paired tests and ablations](log/2026-12-30-X-pyrochlore-size-refit-Codex.md) lowered the two queued estimates by 362 ± 36 and 430 ± 38 millionths per site in own sampling. Adding diagonal products helped both. The extra history step cleared 3 SE only on 108. [Both jobs](https://github.com/jjoshua2/open-problems/actions/runs/52819291578) are reserved. The 96-site pair uses research-stable and 108 tests [verifier PR 33](log/2026-12-30-X-spin-guide-108-Codex.md). No new verified entries.
 
 **Three locally checked candidates await submission.** Both 14-electron 3D gases passed local upstream pairs at 9.78 and 13.20 combined SE below the listed values. The 8×8 Hubbard research pair cleared its target by 10.15 SE. All three had tail warnings. Only 3D showed a clear gain from adding triples beyond pairs. Neither 2D fit met the threshold. [Ready PR forms and verification evidence](research/triples-residual/README.md#submission-status) · [Research log](log/2026-12-30-X-triples-residual-Codex.md)
