@@ -1,0 +1,7 @@
+{
+  "elapsed": 0.7521401569974842,
+  "peak_group_rss_kib": 59780,
+  "min_host_available_kib": 6149360,
+  "stop_reason": null,
+  "exit": 1
+}

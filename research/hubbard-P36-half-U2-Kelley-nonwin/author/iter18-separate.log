@@ -1,0 +1,3 @@
+motifs 429 tuples 8304 local assignments 365217536 subset increments 758083776 signatures 149 histograms 54964
+EXACT rows 54964 positive_bounds 1 motif_terms 8840930 min -1161084280467456 max 18026496 negative 842 zero 0 argmin 54963 added 0 elapsed 0.189756
+EXACT DUPLICATE STALL

@@ -2,7 +2,7 @@
 item: X-Hubbard-P36-half-U2-momentum-cone-Kelley
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T13:22Z
 branch: research-index
 index_commit: 417ede69a6e39138ceb29b1582af12e14f94f9a9
@@ -16,3 +16,5 @@ budget: 2CPU/30min/3GiB (prefer own 2.5GiB conservative), aggregate headroom gua
 ---
 
 Actual preclaim audit174a147cfc2506efcd37da484c1f981fc8535f8e6d0344574d152326a0562a32 clean. Literal source, independent structural proof and direct nonwin preserved. New mathematical formulation, same physical family and unchanged exact gate, no trial performed during design.
+
+Scoped exact NONWIN duplicate stall iter18/32,842 negative; unchanged lower. No physical/family infeasibility. Independent audit FULL PASS on scoped nonwin. See research/hubbard-P36-half-U2-Kelley-nonwin/RESULT.md.

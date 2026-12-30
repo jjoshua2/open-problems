@@ -1,0 +1,11 @@
+--- /tmp/p36_cone_kelley/preflight-blocker/kelley.py	2026-12-30 08:25:19.812818894 -0500
++++ /tmp/p36_cone_kelley/kelley.py	2026-12-30 08:25:19.821719332 -0500
+@@ -33,7 +33,7 @@
+  assert A.nnz<=n*57
+  cost=np.zeros(57);cost[-1]=-1
+  lower=np.full(57,2**-30);lower[-1]=-np.inf
+- upper=np.full(57,2**20);upper[-1]=np.inf
++ upper=np.full(57,2**20,dtype=float);upper[-1]=np.inf
+  h=hc._Highs()
+  options={'solver':'simplex','simplex_strategy':1,'presolve':'off','ipm_iteration_limit':0,'run_crossover':'off','threads':2,'primal_feasibility_tolerance':1e-8,'dual_feasibility_tolerance':1e-8,'time_limit':limit,'output_flag':True,'log_to_console':True}
+  for k,v in options.items():

@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/tmp/p36_cone_kelley/kelley.py", line 111, in <module>
+    main()
+  File "/tmp/p36_cone_kelley/kelley.py", line 83, in main
+    x,receipt=solve(cuts,prefix)
+              ^^^^^^^^^^^^^^^^^^
+  File "/tmp/p36_cone_kelley/kelley.py", line 36, in solve
+    upper=np.full(57,2**20);upper[-1]=np.inf
+                            ~~~~~^^^^
+OverflowError: cannot convert float infinity to integer

@@ -1,0 +1,22 @@
+MOTIFS 429 tuples 8304 masks 365217536 direct tests 12129340416 implied author subset increments 758083776 sigs 149
+ALL_LOCAL_MAXIMA_EXACT 365217536 tests 12129340416 cells 210753 elapsed 2.76865 rss 3200
+FULL_CSR_MATCH rows 69534 cols 7343 histogram_nnz 5928790 nnz 5995992 maxrow 151 elapsed 4.43421 rss 53264
+ITER 1 master 57 negatives 1468 zero 0 min -1915554885497696 max 9391449905036 argmin 54963 added 98 terms 8840930 elapsed 4.60351
+ITER 2 master 155 negatives 3358 zero 0 min -4755863356547496 max 325995102959026 argmin 54963 added 122 terms 8840930 elapsed 4.76424
+ITER 3 master 277 negatives 2455 zero 0 min -2426872326212276 max 144596404121130 argmin 54963 added 114 terms 8840930 elapsed 4.92781
+ITER 4 master 391 negatives 1775 zero 0 min -1559220556503776 max 14498393327852 argmin 54963 added 106 terms 8840930 elapsed 5.09441
+ITER 5 master 497 negatives 1889 zero 0 min -2227633772161336 max 18026496 argmin 54963 added 106 terms 8840930 elapsed 5.25898
+ITER 6 master 603 negatives 1301 zero 0 min -1314144121184376 max 18026496 argmin 54963 added 98 terms 8840930 elapsed 5.42143
+ITER 7 master 701 negatives 1777 zero 0 min -1574629491686556 max 18026496 argmin 54963 added 106 terms 8840930 elapsed 5.58417
+ITER 8 master 807 negatives 842 zero 0 min -1200205175079016 max 18026496 argmin 54963 added 86 terms 8840930 elapsed 5.74746
+ITER 9 master 893 negatives 842 zero 0 min -1197215768591776 max 18026496 argmin 54963 added 82 terms 8840930 elapsed 5.9122
+ITER 10 master 975 negatives 842 zero 0 min -1161084280467456 max 18026496 argmin 54963 added 81 terms 8840930 elapsed 6.07598
+ITER 11 master 1056 negatives 842 zero 0 min -1161084280467456 max 18026496 argmin 54963 added 61 terms 8840930 elapsed 6.24224
+ITER 12 master 1117 negatives 842 zero 0 min -1161084280467456 max 18026496 argmin 54963 added 48 terms 8840930 elapsed 6.41815
+ITER 13 master 1165 negatives 842 zero 0 min -1161084280467456 max 18026496 argmin 54963 added 39 terms 8840930 elapsed 6.58284
+ITER 14 master 1204 negatives 842 zero 0 min -1161084280467456 max 18026496 argmin 54963 added 30 terms 8840930 elapsed 6.76453
+ITER 15 master 1234 negatives 842 zero 0 min -1161084280467456 max 18026496 argmin 54963 added 24 terms 8840930 elapsed 6.92715
+ITER 16 master 1258 negatives 842 zero 0 min -1161084280467456 max 18026496 argmin 54963 added 16 terms 8840930 elapsed 7.08922
+ITER 17 master 1274 negatives 842 zero 0 min -1161084280467456 max 18026496 argmin 54963 added 3 terms 8840930 elapsed 7.25253
+ITER 18 master 1277 negatives 842 zero 0 min -1161084280467456 max 18026496 argmin 54963 added 0 terms 8840930 elapsed 7.422
+FULL_KELLEY_EXACT_REPLAY PASS; terminal scoped NONWIN; no solver invoked. peak 54800 elapsed 7.42202

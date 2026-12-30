@@ -1,0 +1,23 @@
+ITER 1 guard PASS simplex 57 gamma 0.04751332014634697 q bounds 541125354 1099511627776 master 57 native dual_valid flag True
+ITER 2 guard PASS simplex 10 gamma -3.4509070511949074 q bounds 1024 1099511627776 master 155 native dual_valid flag True
+ITER 3 guard PASS simplex 16 gamma -5.185496056422826 q bounds 1024 1099511627776 master 277 native dual_valid flag True
+ITER 4 guard PASS simplex 21 gamma -5.538545207752952 q bounds 1024 1099511627776 master 391 native dual_valid flag True
+ITER 5 guard PASS simplex 65 gamma -5.666664709578803 q bounds 1024 1099511627776 master 497 native dual_valid flag True
+ITER 6 guard PASS simplex 46 gamma -5.74356576106331 q bounds 1024 1099511627776 master 603 native dual_valid flag True
+ITER 7 guard PASS simplex 59 gamma -5.81682857916678 q bounds 1024 1099511627776 master 701 native dual_valid flag True
+ITER 8 guard PASS simplex 30 gamma -5.857011109087174 q bounds 1024 1099511627776 master 807 native dual_valid flag True
+ITER 9 guard PASS simplex 36 gamma -5.864050984134077 q bounds 1024 1099511627776 master 893 native dual_valid flag True
+ITER 10 guard PASS simplex 87 gamma -5.866666674427694 q bounds 1024 1099511627776 master 975 native dual_valid flag True
+ITER 11 guard PASS simplex 77 gamma -5.866666674427688 q bounds 1024 1099511627776 master 1056 native dual_valid flag True
+ITER 12 guard PASS simplex 24 gamma -5.866666674427688 q bounds 1024 1099511627776 master 1117 native dual_valid flag True
+ITER 13 guard PASS simplex 24 gamma -5.866666674427688 q bounds 1024 1099511627776 master 1165 native dual_valid flag True
+ITER 14 guard PASS simplex 84 gamma -5.866666674427686 q bounds 1024 1099511627776 master 1204 native dual_valid flag True
+ITER 15 guard PASS simplex 70 gamma -5.866666674427687 q bounds 1024 1099511627776 master 1234 native dual_valid flag True
+ITER 16 guard PASS simplex 93 gamma -5.866666674427687 q bounds 1024 1099511627776 master 1258 native dual_valid flag True
+ITER 17 guard PASS simplex 73 gamma -5.866666674427691 q bounds 1024 1099511627776 master 1274 native dual_valid flag True
+ITER 18 guard PASS simplex 87 gamma -5.866666674427689 q bounds 1024 1099511627776 master 1277 native dual_valid flag True
+all iterations 10–18 identical exact q; total simplex iterations 959
+monitor {'elapsed': 4.512818133996916, 'peak_group_rss_kib': 71844, 'min_host_available_kib': 6105908, 'stop_reason': None, 'exit': 0}
+dual-named artifact paths []
+no terminal proof q or exact success receipt; only native 57-column primal vectors persisted
+all 18 independent exact row extrema/counts and selected batches match full author summary; terminal hash verified

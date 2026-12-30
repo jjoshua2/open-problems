@@ -1,0 +1,6 @@
+{
+  "status": "SCOPED_BLOCKER",
+  "summary": [],
+  "exception": "OverflowError('cannot convert float infinity to integer')",
+  "seconds": 0.002021540996793192
+}

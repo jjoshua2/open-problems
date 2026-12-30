@@ -1,0 +1,40 @@
+{
+  "shape": [
+    1277,
+    57
+  ],
+  "nnz": 17810,
+  "options": {
+    "solver": "simplex",
+    "simplex_strategy": 1,
+    "presolve": "off",
+    "ipm_iteration_limit": 0,
+    "run_crossover": "off",
+    "threads": 2,
+    "primal_feasibility_tolerance": 1e-08,
+    "dual_feasibility_tolerance": 1e-08,
+    "time_limit": 1705.8969864030005,
+    "output_flag": true,
+    "log_to_console": true
+  },
+  "counters": {
+    "simplex_iteration_count": 87,
+    "ipm_iteration_count": 0,
+    "crossover_iteration_count": 0
+  },
+  "fallback": [],
+  "guard": true,
+  "run_status": "HighsStatus.kOk",
+  "model_status": "HighsModelStatus.kOptimal",
+  "message": "Optimal",
+  "value_valid": true,
+  "dual_valid": true,
+  "length": 57,
+  "finite": true,
+  "seconds": 0.006170710999867879,
+  "peak_rss_kib": 67536,
+  "gamma": -5.866666674427689,
+  "min_c": 9.313225746154785e-10,
+  "max_c": 0.8333333334885528,
+  "native_sha": "45230ce078d10d1d5c648cb90394a4391ed78b9d8f64bbcbacf04000d59246a3"
+}
