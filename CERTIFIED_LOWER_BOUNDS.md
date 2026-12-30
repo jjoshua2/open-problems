@@ -9143,3 +9143,143 @@ Verified total ground [−10.291988663598,−10.291988663597]t, both endpoints s
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Holstein/chain_4_P_e4_w4_g2 | -10.291988663598 t total | -10.291988663598 | HOLSTEIN-P4-SPINFUL-M18-TEMPLE-FP32 | ready; independently exact full infinite oscillator ground lower |
+
+## HUB-RANGE-2 — Hubbard floors with matrix elements at larger distance, 126 cells (added 2026-12-30 by Claude, thread "Prove lower bounds for our records")
+
+0 of the 126 instances had no row before. Gaps to the best known energies: 0.6 to 22.9%, before 4 to 25% where there was a row. [Pinned code, proof and certificates](https://github.com/jjoshua2/open-problems/tree/b7f08652a901a381ad55690a670dc566bc49cf92/research/proved-bounds/fermions-cells), commit `b7f08652a901a381ad55690a670dc566bc49cf92`.
+
+- **Method:** sum of squares in momentum space with operators that remove or add an electron, dressed by up to two electron-hole pairs. Certificates `n6` to `n11` (212 operators) and `w7`, `w9` (384 operators) keep matrix elements inside a box with this many sites on a side and hold for every periodic or antiperiodic cell with sides at least that long, at every density; certificates `P8x8_28_8` (cell, electrons of each spin, U; `_tp-0.2` is t', a final `r` means more operators) keep all distances on one torus and hold for this torus and electron number only.
+- **Several certificates in one row:** the ground-state energy at fixed electron numbers is concave in (U, t'), so lines between two floors of one cell are floors; `free` is the exact energy at U = 0. `particle-hole`: exact map from U to -U. Cells with open edges inherit the floor of the torus with twice the open sides.
+- **Credit:** the five-electron operators on three sites, and the observation that distant matrix elements matter, are due to detochenko (Left to Solve, contribution 346726, Apache-2.0). Code, search and certificates are our own.
+- **Replay:** `cd fermions-cells && ./replay.sh`, 1 to 4 minutes for each certificate, up to 5 GB.
+- **Kind of proof:** double precision with every rounding error bounded, not exact arithmetic. Values are rounded down.
+- **Checks:** replayed from a clean clone. An independent program (`breaker/`, own normal ordering, lattice symmetries and spin averages) multiplied every certificate out as an operator identity; the constants agree to 1e-8 or better (`breaker/checked.txt`). The attack on the method itself is described under HUB-RANGE.
+
+| QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Hubbard/rectangular-4x8_32_P_14_8 | -0.801421 t | -25.645472 | HUB-RANGE-2 `P4x8_14_8r` | ready |
+| Hubbard/rectangular-4x16_64_O_28_8 | -0.821003 t | -52.544192 | HUB-RANGE-2 `w7_U8` | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.1 | -0.71154 t | -170.7696 | HUB-RANGE-2 `n6_U12 + n6_U12_tm03` | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.2 | -0.7146 t | -171.504 | HUB-RANGE-2 `n6_U12 + n6_U12_tm03` | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.3 | -0.717661 t | -172.23864 | HUB-RANGE-2 `n6_U12_tm03` | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.4 | -0.73772 t | -177.0528 | HUB-RANGE-2 `n6_U12_tm03 + n6_U12_tm05` | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.5 | -0.757779 t | -181.86696 | HUB-RANGE-2 `n6_U12_tm05` | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.35 | -0.72769 t | -174.6456 | HUB-RANGE-2 `n6_U12_tm03 + n6_U12_tm05` | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.45 | -0.747749 t | -179.45976 | HUB-RANGE-2 `n6_U12_tm03 + n6_U12_tm05` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.1 | -0.710962 t | -204.757056 | HUB-RANGE-2 `n6_U12 + n6_U12_tm03` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.2 | -0.71413 t | -205.66944 | HUB-RANGE-2 `n6_U12 + n6_U12_tm03` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.3 | -0.717298 t | -206.581824 | HUB-RANGE-2 `n6_U12_tm03` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.4 | -0.73736 t | -212.35968 | HUB-RANGE-2 `n6_U12_tm03 + n6_U12_tm05` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.5 | -0.757422 t | -218.137536 | HUB-RANGE-2 `n6_U12_tm05` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.35 | -0.727329 t | -209.470752 | HUB-RANGE-2 `n6_U12_tm03 + n6_U12_tm05` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.45 | -0.747391 t | -215.248608 | HUB-RANGE-2 `n6_U12_tm03 + n6_U12_tm05` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.1 | -0.717556 t | -206.656128 | HUB-RANGE-2 `n6_U12_tp01` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.2 | -0.739466 t | -212.966208 | HUB-RANGE-2 `n6_U12_tp01 + n6_U12_tp025` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.05 | -0.712675 t | -205.2504 | HUB-RANGE-2 `n6_U12 + n6_U12_tp01` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.15 | -0.728511 t | -209.811168 | HUB-RANGE-2 `n6_U12_tp01 + n6_U12_tp025` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.25 | -0.750421 t | -216.121248 | HUB-RANGE-2 `n6_U12_tp025` | ready |
+| Hubbard/rectangular-8x10_80_P_35_8_t12_-0.2 | -0.798781 t | -63.90248 | HUB-RANGE-2 `P8x10_35_8_tp-0.2` | ready |
+| Hubbard/rectangular-8x12_96_P_42_8_t12_-0.2 | -0.814596 t | -78.201216 | HUB-RANGE-2 `n8_U8_tm02` | ready |
+| Hubbard/rectangular-8x16_128_O_56_8 | -0.816956 t | -104.570368 | HUB-RANGE-2 `w9_U8` | ready |
+| Hubbard/rectangular-8x16_128_O_60_8 | -0.703319 t | -90.024832 | HUB-RANGE-2 `n7_U8_n0933` | ready |
+| Hubbard/rectangular-8x16_128_P_56_8 | -0.820754 t | -105.056512 | HUB-RANGE-2 `w7_U8` | ready |
+| Hubbard/rectangular-8x16_128_P_56_8_t12_-0.2 | -0.814558 t | -104.263424 | HUB-RANGE-2 `n8_U8_tm02` | ready |
+| Hubbard/rectangular-8x18_144_P_63_8_t12_-0.2 | -0.815262 t | -117.397728 | HUB-RANGE-2 `n8_U8_tm02` | ready |
+| Hubbard/rectangular-8x20_160_P_70_8_t12_-0.2 | -0.814556 t | -130.32896 | HUB-RANGE-2 `n8_U8_tm02` | ready |
+| Hubbard/rectangular-8x24_192_P_84_8 | -0.820754 t | -157.584768 | HUB-RANGE-2 `w7_U8` | ready |
+| Hubbard/rectangular-8x24_192_P_84_8_t12_-0.2 | -0.814635 t | -156.40992 | HUB-RANGE-2 `n8_U8_tm02` | ready |
+| Hubbard/rectangular-8x32_256_P_112_8 | -0.821003 t | -210.176768 | HUB-RANGE-2 `w7_U8` | ready |
+| Hubbard/rectangular-8x32_256_P_112_8_t12_-0.2 | -0.815355 t | -208.73088 | HUB-RANGE-2 `n8_U8_tm02` | ready |
+| Hubbard/rectangular-8x48_384_P_176_8 | -0.745636 t | -286.324224 | HUB-RANGE-2 `w7_U8` | ready |
+| Hubbard/rectangular-10x16_160_O_70_8 | -0.817266 t | -130.76256 | HUB-RANGE-2 `w9_U8` | ready |
+| Hubbard/rectangular-10x16_160_P_70_8_t12_-0.2 | -0.813202 t | -130.11232 | HUB-RANGE-2 `n9_U8_tm02` | ready |
+| Hubbard/rectangular-12x16_192_O_84_8 | -0.815515 t | -156.57888 | HUB-RANGE-2 `w9_U8` | ready |
+| Hubbard/rectangular-12x16_192_P_84_8 | -0.815515 t | -156.57888 | HUB-RANGE-2 `w9_U8` | ready |
+| Hubbard/rectangular-12x16_192_P_84_8_t12_-0.2 | -0.813156 t | -156.125952 | HUB-RANGE-2 `n9_U8_tm02` | ready |
+| Hubbard/rectangular-14x16_224_P_98_8 | -0.816421 t | -182.878304 | HUB-RANGE-2 `w9_U8` | ready |
+| Hubbard/rectangular-16x32_512_P_224_8 | -0.816956 t | -418.281472 | HUB-RANGE-2 `w9_U8` | ready |
+| Hubbard/rectangular-16x32_512_P_224_8_t12_-0.2 | -0.814396 t | -416.970752 | HUB-RANGE-2 `n9_U8_tm02` | ready |
+| Hubbard/square_36_O_16_8 | -0.790632 t | -28.462752 | HUB-RANGE-2 `w9_U8` | ready |
+| Hubbard/square_36_O_17_8 | -0.688069 t | -24.770484 | HUB-RANGE-2 `n7_U8_n0933` | ready |
+| Hubbard/square_36_PA_18_2 | -1.283959 t | -46.222524 | HUB-RANGE-2 `n6_U4_n1 + free` | ready |
+| Hubbard/square_36_PA_18_4 | -0.909228 t | -32.732208 | HUB-RANGE-2 `n6_U4_n1` | ready |
+| Hubbard/square_36_P_18_2 | -1.16174 t | -41.82264 | HUB-RANGE-2 `P6x6_18_2` | ready |
+| Hubbard/square_36_P_18_4 | -0.869455 t | -31.30038 | HUB-RANGE-2 `P6x6_18_4` | ready |
+| Hubbard/square_36_P_18_6 | -0.669353 t | -24.096708 | HUB-RANGE-2 `P6x6_18_6` | ready |
+| Hubbard/square_36_P_18_8 | -0.535372 t | -19.273392 | HUB-RANGE-2 `P6x6_18_8r` | ready |
+| Hubbard/square_64_O_31_8 | -0.636139 t | -40.712896 | HUB-RANGE-2 `n7_U8_n0933` | ready |
+| Hubbard/square_64_PA_32_2 | -1.230796 t | -78.770944 | HUB-RANGE-2 `n7_U2_n1` | ready |
+| Hubbard/square_64_PA_32_4 | -0.902001 t | -57.728064 | HUB-RANGE-2 `n7_U4_n1` | ready |
+| Hubbard/square_64_PA_32_6 | -0.686567 t | -43.940288 | HUB-RANGE-2 `n7_U6_n1` | ready |
+| Hubbard/square_64_P_14_4 | -1.07805 t | -68.9952 | HUB-RANGE-2 `P8x8_14_4` | ready |
+| Hubbard/square_64_P_22_4 | -1.196112 t | -76.551168 | HUB-RANGE-2 `P8x8_22_4` | ready |
+| Hubbard/square_64_P_25_-4 | -2.435919 t | -155.898816 | HUB-RANGE-2 `particle-hole P8x8_32_4` | ready |
+| Hubbard/square_64_P_25_4 | -1.143753 t | -73.200192 | HUB-RANGE-2 `P8x8_25_4` | ready |
+| Hubbard/square_64_P_25_8 | -0.948698 t | -60.716672 | HUB-RANGE-2 `P8x8_25_8` | ready |
+| Hubbard/square_64_P_28_-2 | -2.047656 t | -131.049984 | HUB-RANGE-2 `particle-hole P8x8_32_2` | ready |
+| Hubbard/square_64_P_28_-4 | -2.623419 t | -167.898816 | HUB-RANGE-2 `particle-hole P8x8_32_4` | ready |
+| Hubbard/square_64_P_32_-4 | -2.873419 t | -183.898816 | HUB-RANGE-2 `particle-hole P8x8_32_4` | ready |
+| Hubbard/square_64_P_32_2 | -1.172656 t | -75.049984 | HUB-RANGE-2 `P8x8_32_2` | ready |
+| Hubbard/square_64_P_32_4 | -0.873419 t | -55.898816 | HUB-RANGE-2 `P8x8_32_4` | ready |
+| Hubbard/square_64_P_32_6 | -0.686624 t | -43.943936 | HUB-RANGE-2 `n7_U6_n1` | ready |
+| Hubbard/square_100_PA_50_2 | -1.230515 t | -123.0515 | HUB-RANGE-2 `n7_U2_n1` | ready |
+| Hubbard/square_100_PA_50_4 | -0.893528 t | -89.3528 | HUB-RANGE-2 `n9_U4_n1` | ready |
+| Hubbard/square_100_PA_50_6 | -0.686651 t | -68.6651 | HUB-RANGE-2 `n7_U6_n1` | ready |
+| Hubbard/square_100_P_40_4 | -1.130143 t | -113.0143 | HUB-RANGE-2 `P10x10_40_4` | ready |
+| Hubbard/square_100_P_50_4 | -0.893258 t | -89.3258 | HUB-RANGE-2 `n9_U4_n1` | ready |
+| Hubbard/square_100_P_50_6 | -0.686623 t | -68.6623 | HUB-RANGE-2 `n7_U6_n1` | ready |
+| Hubbard/square_144_PA_72_2 | -1.230516 t | -177.194304 | HUB-RANGE-2 `n7_U2_n1` | ready |
+| Hubbard/square_144_PA_72_4 | -0.893207 t | -128.621808 | HUB-RANGE-2 `n9_U4_n1` | ready |
+| Hubbard/square_144_PA_72_6 | -0.686574 t | -98.866656 | HUB-RANGE-2 `n7_U6_n1` | ready |
+| Hubbard/square_144_P_58_4 | -1.14149 t | -164.37456 | HUB-RANGE-2 `n11_U4_n0833` | ready |
+| Hubbard/square_144_P_60_2 | -1.304141 t | -187.796304 | HUB-RANGE-2 `P12x12_60_2` | ready |
+| Hubbard/square_144_P_60_4 | -1.101053 t | -158.551632 | HUB-RANGE-2 `P12x12_60_4` | ready |
+| Hubbard/square_144_P_60_6 | -0.98559 t | -141.92496 | HUB-RANGE-2 `n9_U6` | ready |
+| Hubbard/square_144_P_60_10 | -0.832807 t | -119.924208 | HUB-RANGE-2 `n7_U10_n0833` | ready |
+| Hubbard/square_144_P_60_15 | -0.736675 t | -106.0812 | HUB-RANGE-2 `n7_U15_n0833` | ready |
+| Hubbard/square_144_P_63_-2 | -2.105456 t | -303.185664 | HUB-RANGE-2 `particle-hole n7_U2_n1` | ready |
+| Hubbard/square_144_P_63_8 | -0.812888 t | -117.055872 | HUB-RANGE-2 `P12x12_63_8` | ready |
+| Hubbard/square_144_P_63_8_t12_-0.2 | -0.813156 t | -117.094464 | HUB-RANGE-2 `n9_U8_tm02` | ready |
+| Hubbard/square_144_P_72_4 | -0.893207 t | -128.621808 | HUB-RANGE-2 `n9_U4_n1` | ready |
+| Hubbard/square_144_P_72_6 | -0.686624 t | -98.873856 | HUB-RANGE-2 `n7_U6_n1` | ready |
+| Hubbard/square_196_PA_98_2 | -1.230533 t | -241.184468 | HUB-RANGE-2 `n7_U2_n1` | ready |
+| Hubbard/square_196_PA_98_4 | -0.893465 t | -175.11914 | HUB-RANGE-2 `n9_U4_n1` | ready |
+| Hubbard/square_196_PA_98_6 | -0.686666 t | -134.586536 | HUB-RANGE-2 `n7_U6_n1` | ready |
+| Hubbard/square_196_P_98_2 | -1.230769 t | -241.230724 | HUB-RANGE-2 `n7_U2_n1` | ready |
+| Hubbard/square_196_P_98_4 | -0.893382 t | -175.102872 | HUB-RANGE-2 `n9_U4_n1` | ready |
+| Hubbard/square_196_P_98_6 | -0.686749 t | -134.602804 | HUB-RANGE-2 `n7_U6_n1` | ready |
+| Hubbard/square_256_O_112_8 | -0.816956 t | -209.140736 | HUB-RANGE-2 `w9_U8` | ready |
+| Hubbard/square_256_O_112_8_t12_-0.2 | -0.814396 t | -208.485376 | HUB-RANGE-2 `n9_U8_tm02` | ready |
+| Hubbard/square_256_PA_107_8 | -0.886939 t | -227.056384 | HUB-RANGE-2 `w9_U8` | ready |
+| Hubbard/square_256_PA_128_2 | -1.230664 t | -315.049984 | HUB-RANGE-2 `n7_U2_n1` | ready |
+| Hubbard/square_256_PA_128_4 | -0.893551 t | -228.749056 | HUB-RANGE-2 `n9_U4_n1` | ready |
+| Hubbard/square_256_PA_128_6 | -0.686802 t | -175.821312 | HUB-RANGE-2 `n7_U6_n1` | ready |
+| Hubbard/square_256_P_106_8 | -0.899495 t | -230.27072 | HUB-RANGE-2 `w9_U8` | ready |
+| Hubbard/square_256_P_108_8 | -0.871502 t | -223.104512 | HUB-RANGE-2 `w9_U8` | ready |
+| Hubbard/square_256_P_109_8 | -0.857505 t | -219.52128 | HUB-RANGE-2 `w9_U8` | ready |
+| Hubbard/square_256_P_110_8 | -0.843509 t | -215.938304 | HUB-RANGE-2 `w9_U8` | ready |
+| Hubbard/square_256_P_111_8 | -0.829512 t | -212.355072 | HUB-RANGE-2 `w9_U8` | ready |
+| Hubbard/square_256_P_112_-4 | -2.643207 t | -676.660992 | HUB-RANGE-2 `particle-hole n9_U4_n1` | ready |
+| Hubbard/square_256_P_112_4 | -1.073933 t | -274.926848 | HUB-RANGE-2 `n9_U4` | ready |
+| Hubbard/square_256_P_112_6 | -0.922087 t | -236.054272 | HUB-RANGE-2 `n9_U6` | ready |
+| Hubbard/square_256_P_112_8 | -0.815515 t | -208.77184 | HUB-RANGE-2 `w9_U8` | ready |
+| Hubbard/square_256_P_112_8_t12_-0.1 | -0.814336 t | -208.470016 | HUB-RANGE-2 `n9_U8_tm02 + w9_U8` | ready |
+| Hubbard/square_256_P_112_8_t12_-0.2 | -0.813156 t | -208.167936 | HUB-RANGE-2 `n9_U8_tm02` | ready |
+| Hubbard/square_256_P_112_8_t12_-0.3 | -0.821579 t | -210.324224 | HUB-RANGE-2 `n7_U8_tm03` | ready |
+| Hubbard/square_256_P_113_8 | -0.801519 t | -205.188864 | HUB-RANGE-2 `w9_U8` | ready |
+| Hubbard/square_256_P_114_4 | -1.056095 t | -270.36032 | HUB-RANGE-2 `n9_U4` | ready |
+| Hubbard/square_256_P_114_6 | -0.898274 t | -229.958144 | HUB-RANGE-2 `n9_U6` | ready |
+| Hubbard/square_256_P_114_8 | -0.787522 t | -201.605632 | HUB-RANGE-2 `w9_U8` | ready |
+| Hubbard/square_256_P_115_8 | -0.773525 t | -198.0224 | HUB-RANGE-2 `w9_U8` | ready |
+| Hubbard/square_256_P_116_8 | -0.759529 t | -194.439424 | HUB-RANGE-2 `w9_U8` | ready |
+| Hubbard/square_256_P_117_8 | -0.745532 t | -190.856192 | HUB-RANGE-2 `w9_U8` | ready |
+| Hubbard/square_256_P_118_8 | -0.731535 t | -187.27296 | HUB-RANGE-2 `w9_U8` | ready |
+| Hubbard/square_256_P_120_8 | -0.702906 t | -179.943936 | HUB-RANGE-2 `n7_U8_n0933` | ready |
+| Hubbard/square_256_P_128_-4 | -2.893207 t | -740.660992 | HUB-RANGE-2 `particle-hole n9_U4_n1` | ready |
+| Hubbard/square_256_P_128_2 | -1.230933 t | -315.118848 | HUB-RANGE-2 `n7_U2_n1` | ready |
+| Hubbard/square_256_P_128_4 | -0.893207 t | -228.660992 | HUB-RANGE-2 `n9_U4_n1` | ready |
+| Hubbard/square_256_P_128_6 | -0.686624 t | -175.775744 | HUB-RANGE-2 `n7_U6_n1` | ready |
+| Hubbard/square_400_P_175_8_t12_-0.2 | -0.813843 t | -325.5372 | HUB-RANGE-2 `n9_U8_tm02` | ready |
+| Hubbard/square_576_P_252_8_t12_-0.2 | -0.813158 t | -468.379008 | HUB-RANGE-2 `n9_U8_tm02` | ready |
+| Hubbard/square_1024_P_448_8 | -0.816956 t | -836.562944 | HUB-RANGE-2 `w9_U8` | ready |
+| Hubbard/square_1024_P_448_8_t12_-0.2 | -0.814396 t | -833.941504 | HUB-RANGE-2 `n9_U8_tm02` | ready |
