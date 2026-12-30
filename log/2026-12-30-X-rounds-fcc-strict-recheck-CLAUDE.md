@@ -20,7 +20,7 @@ evidence: own sampling
 evaluator: qmbl-gas-rounds-spin/train at c964ac0d, double, GCC 13.3, checked against its state.py in JAX x64
 artifacts: https://github.com/jjoshua2/open-problems/tree/claude-rounds-fcc-strict-20261230/research/heg3d-fcc/claude-rounds-recheck
 branch: claude-rounds-fcc-strict-20261230
-commit: 7cfa7940785b2ded9c39e2c17a54017e681df352
+commit: 92e6a69a92366fc9b382c6b4478306c1ff7d2036
 pr: none
 ---
 
@@ -54,10 +54,12 @@ pr: none
 <!-- verdicts start -->
 | electrons | rs | entry | published | settled, fresh | shift | D, end of published run | D settled, two starts | warm-up blocks | below the listed value | below our plain state | verdict |
 |---|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| 178 (89:89) | 50 | #547 | -14461.38 ± 0.27 | -14462.00 ± 0.42 | -0.6 ± 0.5 | 25 | 13, 15 ± 2 | 40 | 130 | +28 | sound |
 | 178 (89:89) | 80 | #550 | -9437.54 ± 0.15 | -9435.01 ± 0.36 | +2.5 ± 0.4 | 2 | -47, -51 ± 5 | 40 | 53 | +16 | **fails** |
 | 184 (115:69) | 40 | #509 | -17638.13 ± 0.45 | -17638.08 ± 0.80 | +0.0 ± 0.9 | 4 | 0, 1 ± 1 | 40 | 156 | +29 | sound |
 | 226 (113:113) | 40 | #564 | -17630.86 ± 0.53 | -17592.63 ± 1.45 | +38.2 ± 1.5 | 36 | -97, -98 ± 6 | 89 | 38 | -16 | **fails** |
 | 226 (113:113) | 50 | #565 | -14461.02 ± 0.32 | -14455.44 ± 0.71 | +5.6 ± 0.8 | 37 | 7, 15 ± 3 | 40 | 115 | +17 | **fails** |
+| 232 (145:87) | 50 | #571 | -14458.50 ± 0.28 | -14457.67 ± 0.87 | +0.8 ± 0.9 | -13 | -15, -19 ± 3 | 40 | 119 | +23 | sound |
 <!-- verdicts end -->
 
 **Decision.** #576 and #577 need corrected values or a warning. The other 48 rounds rows were judged with the same short warm-up and **have not been tested for this**. Before anyone enters or measures another rounds state of a fluid: compare D and the energy from two kinds of start, or add swaps. Not done: a run with the verifier's samplers on any of these states.
