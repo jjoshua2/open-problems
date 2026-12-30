@@ -24,7 +24,7 @@ def act(x,pilot,arm,edges,seed):
     x=np.ascontiguousarray(x,np.int32)
     pc=np.ascontiguousarray(pilot,np.float64)
     assert len(pc)==5 and pc[1]>0 and pc[4]>0 and arm in (1,2,3) and edges>=0
-    out=np.empty((len(x),2,27))
+    out=np.empty((len(x),58))
     lib.act(len(x),x.ctypes.data,pc.ctypes.data,arm,edges,seed,out.ctypes.data)
     assert np.isfinite(out).all()
     return out
@@ -58,7 +58,7 @@ def smoke(n):
     for arm,edges in [(1,8),(2,8),(3,2),(2,0),(3,0)]:
         start=time.process_time()
         a=act(xs[:,0],pc,arm,edges,68100+n)
-        delta=abs(a[:,0,1]/a[:,0,0]+m-raw[:,0,0]).max()
+        delta=abs(a[:,1]/a[:,0]+m-raw[:,0,0]).max()
         print('action',n,arm,edges,'sec/row',(time.process_time()-start)/len(a),'drift',delta)
         assert delta<1.e-5
 if __name__=='__main__':

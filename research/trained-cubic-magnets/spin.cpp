@@ -181,7 +181,7 @@ extern "C" void act(int count,int* xs,double* pc,int arm,int samples,long seed,d
             s.set(xs+z*N);
             Obs2 os=evaluate_all(s);
             Val w=eval2(s,os,a);
-            Row X{},Y{};
+            Row X{},Y{},sampled{};
             X[0]=1; X[1]=w.u; X[2]=w.v; X[3]=previous(s,w.u,w.v);
             action(s,os,w,a,Y,true);
             if(arm==3) X[26]=Y[2];
@@ -196,6 +196,7 @@ extern "C" void act(int count,int* xs,double* pc,int arm,int samples,long seed,d
                 total+=.2+std::abs(s.ratio(i,j));
                 left[num]=i; right[num]=j; cdf[num++]=total;
             }
+            for(int m=0;m<4;m++)sampled[m]=(w.d-c[1])*X[m];
             int k=0;
             for(int q=0;q<(samples?samples:num);q++) {
                 double alpha=.5;
@@ -208,6 +209,10 @@ extern "C" void act(int count,int* xs,double* pc,int arm,int samples,long seed,d
                 Obs2 y;
                 double r=neighbor(s,t,i,j,s.ratio(i,j),fragile(os),unused,a.h,y);
                 Val h=eval2(t,y,a);
+                sampled[0]+=alpha*r;
+                sampled[1]+=alpha*r*h.u;
+                sampled[2]+=alpha*r*h.v;
+                sampled[3]+=alpha*r*previous(t,h.u,h.v);
                 Row adj{};
                 if(arm==3) {
                     Row B{};
@@ -218,8 +223,9 @@ extern "C" void act(int count,int* xs,double* pc,int arm,int samples,long seed,d
             }
             double den=std::hypot(1-c[0]*w.u+c[2]*w.v,std::sqrt(.02*(1+os.R)+.002*w.v*w.v));
             for(int m=0;m<P;m++) {
-                xy[z*2*P+m]=X[m]/den;
-                xy[z*2*P+P+m]=Y[m]/den;
+                xy[z*(2*P+4)+m]=X[m]/den;
+                xy[z*(2*P+4)+P+m]=Y[m]/den;
+                if(m<4)xy[z*(2*P+4)+2*P+m]=sampled[m]/den;
             }
         }
     }

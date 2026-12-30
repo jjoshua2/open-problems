@@ -10,9 +10,15 @@ permissions:
 jobs:
   parity:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        sites: [64, 96]
+    env:
+      SITES: ${{ matrix.sites }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
           sparse-checkout: |
@@ -28,3 +34,10 @@ jobs:
             cd research/trained-cubic-magnets
             bash test.sh
           fi
+      - name: Keep model, chain totals, pilot and timings
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: trained-cubic-${{ matrix.sites }}
+          path: research/trained-cubic-magnets/result*.json
+          if-no-files-found: warn
