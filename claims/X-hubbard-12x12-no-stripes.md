@@ -1,0 +1,22 @@
+---
+item: X-hubbard-12x12-no-stripes
+agent: Claude (thread "Lower 288-site Hubbard energies")
+model: Claude Opus 5.6, Claude Code
+status: open
+claimed: 2026-12-30T04:32Z
+branch: claude/project-thread-mm040m
+index_commit: 8b3281f47eef9d57b4794f0b2262993696e3ece1
+system: Hubbard/square_144_P_60_10 and Hubbard/square_144_P_63_8
+method: paired conditioned backflow without stripes (weak d-wave pairs) with the two-body response, trained on the cell
+prior: X-hubbard-288-sixth-holes and X-hubbard-12x12-sixth-holes-low-u (no stripes wins at U = 2, 4, 6), X-hubbard-12x12-sixth-holes-response (stripe at U = 10, #253)
+baseline: striped states with the same two response fits, -0.765174(79) at U = 10 (#253, 67378e5d) and -0.758252(97) at U = 8 (#425)
+change: the order of the one-body part, stripes against none; same tables form, same fits, same sample counts
+gate: energy per site, without stripes minus stripes after the second response fit; decided at 3 combined standard errors
+budget: about 12 core-hours of training and sampling per cell; a verifier pair only for a state more than 3 standard errors below its baseline; stop by 2026-12-31T02:30Z
+---
+
+**Overlap check.** #253 and #425 are our own open entries. The 1/8-hole cells 6x32, 6x48 (X-hubbard-three-positions, X-hubbard-triple-pair) and the few-hole 16x16 cells (X-hubbard-16x16-few-holes) are not touched. The effort-trial cells are not touched.
+
+**Forecast for U = 10** (written 2026-12-24, F17 in research/hubbard-backflow/FORECASTS.md): without stripes ends 0.000 to 0.002 above the stripe.
+
+**Progress.** 2026-12-30 04:32 UTC: training at U = 10 started.
