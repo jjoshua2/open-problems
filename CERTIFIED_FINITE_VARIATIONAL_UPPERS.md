@@ -2992,3 +2992,11 @@ Fixed complete first-residual support of 5869 configurations (5519 nonzero), not
 | Instance | Physical certified upper | Storage total upper | Witness |
 |---|---:|---:|---|
 | Holstein/chain_16_A_f8_w1_g1.5 | -4753015409444236059538631755387333773424199232828/210501959691081337118895544566538040590941574777 t total | -4753015409444236059538631755387333773424199232828/210501959691081337118895544566538040590941574777 t | [Exact independent proof](research/certified-Holstein-AP16-coupled-five-residual-energy-variance/RESULT.md) |
+
+## AP16 half Lang–Firsov displaced relative M4 exact physical upper (December 30 UTC)
+
+**Certified physical full-infinite Rayleigh upper −22.607569846232t**, guaranteed true gain 0.02813440335344042t and directed gain .028134403354 relative to previous independent U−22.579435442878. Both fixed material and strict improvement gates PASS. With separate verified lower−23.335842t, rigorous width **0.728272153768t**. The catalogue nominal stochastic estimates −22.656 and −22.664 remain stronger, not rigorous endpoints. No new variance, lower, pole, phase, FP32 or official score. Full exact split moments and directed Taylor bound in immutable receipts.
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Holstein/chain_16_A_f8_w1_g1.5 | -22.607569846232 t total | -22.607569846232 t | [Exact independent directed full-oscillator proof](research/certified-Holstein-AP16-half-Lang-Firsov-M4-upper/RESULT.md) |

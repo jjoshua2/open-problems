@@ -2,7 +2,7 @@
 item: X-Holstein-AP16-half-Lang-Firsov-M4-upper
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T21:48Z
 branch: research-index
 index_commit: c0fb6cd7dc709ac9e2693c43212a79d1e061ccf6
@@ -16,3 +16,5 @@ budget: 2CPU15min1.5GiB each author/peer, aggregate≥1GiB. Exact canonical CSR 
 ---
 
 Fresh preclaim start/audit d008641f78924eda40766aa813962144172370393d2cf268405c00fd52edb1bb clean, no blind row overlap. Independent mathematical PASS conditional resource gate with explicit full canonical counts and first measured recurrence forecast; frozen design [DESIGN](../research/certified-Holstein-AP16-half-Lang-Firsov-M4-upper/DESIGN.md). User authorized ongoing research, publication held. No numeric census/candidate or score before reservation.
+
+Independent full physical replay PASS, both gates PASS. Certified U−22.607569846232t, directed gain .028134403354; no new full variance. [Evidence](../research/certified-Holstein-AP16-half-Lang-Firsov-M4-upper/RESULT.md). Stop fixed M4 solve, no alternate α/rank under this claim.

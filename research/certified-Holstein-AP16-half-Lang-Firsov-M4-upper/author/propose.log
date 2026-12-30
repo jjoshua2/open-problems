@@ -1,0 +1,14 @@
+Exact Weyl P reverse/factorial checks PASS L 524288 maxPL 1152576 signed128 row bound 1275294178344960000000000000
+PREFLIGHT rows 1950974 links 56576178 self 0 duplicates 91306 zeros 0 memory 1143616420 seconds 2.22778
+Single exact CSR allocated, all raw self/duplicate/zero links retained 56576178
+Measured first actual recurrence 0.0881505s forecast incl exact reserve 266.416s remaining 861.304s
+Lanczos 20
+Lanczos 40
+Lanczos 60
+Lanczos 80
+Lanczos 100
+Lanczos 120
+Lanczos 140
+Lanczos 160
+sole numerical Ritz proposal A/4 -22.607569846232668
+Sole frozen displaced M4 integer trial 1950974 rows
