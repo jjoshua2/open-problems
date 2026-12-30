@@ -1,0 +1,1 @@
+{"firstExecution":{"wall":0.715897,"user":0.092243,"sys":0.586253,"RSS_KiB":215284,"exit":1,"legalCount":1636,"stage":"seed CSR rank target","error":"FAIL rank range count 1636","diagnosis":"C++ u||v Boolean returns 1 for either occupied spin. Physical hop digit should be u?u:v; original bug before q reconstruction or any candidate score.","score":false,"stop":true}}

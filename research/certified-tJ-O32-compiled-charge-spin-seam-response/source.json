@@ -1,0 +1,142 @@
+{
+  "model": "tJ",
+  "lattice": "rectangular-4x8",
+  "n_sites": 32,
+  "boundary": "O",
+  "params": {
+    "t": 1,
+    "J": 0.4,
+    "N_up": 14,
+    "N_dn": 14,
+    "nn_term": true
+  },
+  "cluster": "4 x 8 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)",
+  "instance_id": "tJ/rectangular-4x8_32_O_h4_J0.4",
+  "rows": [
+    {
+      "energy": -18.896,
+      "sigma": 0.00032,
+      "energy_variance": null,
+      "dof": 28,
+      "einf": null,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "fPEPS",
+      "method_detail": "gradient optimisation, contraction dimension Dc = 56",
+      "method_as_published": "E_fPEPS (D = 12, Dc = 56)",
+      "family": "tensor network",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Dong, Wang, Han, Yang & He, Stable diagonal stripes in the t-J model at n_h = 1/8 doping from fPEPS calculations, npj Quantum Mater. 5, 28 (2020), doi:10.1038/s41535-020-0226-4, arXiv:1908.10000",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-11-26",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-26",
+        "method": "source text of arXiv:1908.10000 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; re-read 2026-11-26 and a filing check 2026-11-26",
+        "reported_as": "-0.59050(1)",
+        "note": "journal Supplementary Information, Table S2, row 4×8; the Table S2 caption: 'ground state energies of t-J model at n_h=1/8 doping with t=1, J/t=0.4'; Dc = 56 and D = 12 from SI Sec. A; version read: the journal's Supplementary Information (text in sources/1908.10000-si.txt) and the arXiv text (sources/1908.10000.txt) | Eq. (1) of the main text: H = -t sum (c+c + H.c.) + J sum (S_i.S_j - n_i n_j / 4), t = 1, J/t = 0.4, 'Double occupations are not allowed', open boundary conditions ('In this work, open boundary conditions (BC) are used', arXiv text line 79). 4x8 lattice at n_h = 1/8 gives 4 holes and 28 electrons. Per site: Implied, not stated (RULES.md 8): Table S2 gives no 'per site' label, but its infinity row (-0.67036) is the extrapolation in sqrt(L1 L2) of the same column, and the main text turns the extrapolated per-site E_inf = -0.6701 into the printed hole energy -1.619 through E_hole = [E(n_h) - E0]/n_h with E0 = -0.467775 (zero doping, per site): (-0.6701 + 0.467775)/0.125 = -1.6186. Only per-site values fit; the 4x4 row of the same column (-0.56428(2)) is already on the site as per site and equals the printed per-site comparison with E_ED = -0.56436. Electron split N_up = N_dn per instance (RULES.md 2.1); the source states only that U(1) conserves the electron number.",
+        "secondary_of": null
+      },
+      "compute": {
+        "parameters": null,
+        "gpu_hours": null,
+        "device": null,
+        "n_devices": null,
+        "samples": null,
+        "wall_clock": null,
+        "cpu_core_hours": null,
+        "bond_dimension": 12,
+        "iterations": null,
+        "reported_as": "method string: \"E_fPEPS (D = 12, Dc = 56)\"",
+        "source": "the row's published method string (scripts/method_names.mjs, 2026-09-17)",
+        "scope": "row",
+        "confidence": "high",
+        "note": "Only the numbers the method string states; nothing else about this run's cost is recorded."
+      }
+    },
+    {
+      "energy": -18.9486033312,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 28,
+      "einf": null,
+      "v_score": null,
+      "method": "DMRG",
+      "ansatz": null,
+      "method_detail": "",
+      "method_as_published": "DMRG matrix product state (QMBL agent)",
+      "family": "tensor network",
+      "bound_type": "variational",
+      "bound_type_reason": "variational state, its energy measured by QMBL's verifier (RULES.md 8.3, QMBL: Open Problems)",
+      "reference": "yiannosste, https://github.com/Yiannosste/qmbl-agent @ f25de08, QMBL: Open Problems entry 2026-12-14_yiannosste_dmrg (unpublished, https://github.com/quantum-many-body-leaderboard/open-problems/pull/14)",
+      "peer_reviewed": false,
+      "source": "open-problems:submissions/tJ/rectangular-4x8_32_O_h4_J0.4/2026-12-14_yiannosste_dmrg",
+      "provenance": "unpublished",
+      "submitted_by": {
+        "account": "Yiannosste",
+        "issue": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/14",
+        "system": "Claude Fable 5.2 (Claude Code)",
+        "human_checked": false
+      },
+      "artifacts": {
+        "code": "https://github.com/Yiannosste/qmbl-agent",
+        "commit": "f25de08",
+        "checkpoint": "https://zenodo.org/records/25199641/files/tJ__rectangular-4x8_32_O_h4_J0.4__state_D1500.h5?download=1",
+        "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/tJ_rectangular-4x8_32_O_h4_J0.4_2026-12-14_yiannosste_dmrg.h5",
+        "checkpoint_sha256": "0bd2794d527f778a7793305ebc87f6626afbb9bd21a2d50925a7f1d7675beaf2",
+        "evaluation": "python op_verify.py score --instance-file rectangular-4x8_32_O_h4_J0.4.json --state mps:null --seed <seed> (open-problems maintainer/remeasure.sh, twice)",
+        "log": "https://github.com/quantum-many-body-leaderboard/open-problems/blob/main/submissions/tJ/rectangular-4x8_32_O_h4_J0.4/2026-12-14_yiannosste_dmrg/log.txt",
+        "licence": "Apache-2.0"
+      },
+      "verified": {
+        "checked_on": "2026-12-21",
+        "method": "re-measured twice by QMBL with new seeds, the submitted code in a sandbox without network (RULES.md 8.3 and 8.4; QMBL: Open Problems, maintainer/remeasure.sh); the row carries the submitted value",
+        "reported_as": "-0.5921438541 per site, as submitted (metadata.yaml)",
+        "note": "op-verify 1 (qrec_verify v1.14); measurements -0.5921438541125009 +/- 0 (seed 596360114, 512 samples) and -0.5921438541125009 +/- 0 (seed 1356584100, 512 samples) per site, combined -0.5921438541125009 +/- 0, 0 combined error bars from the submitted value.",
+        "secondary_of": null,
+        "reevaluated": {
+          "energy": -18.9486033316,
+          "sigma": 0,
+          "seed": [
+            596360114,
+            1356584100
+          ],
+          "command": "python op_verify.py score --instance-file rectangular-4x8_32_O_h4_J0.4.json --state mps:null --seed <seed> (open-problems maintainer/remeasure.sh, twice)",
+          "verifier": "op-verify 1 (qrec_verify v1.14)",
+          "gpu_hours": 0.21,
+          "agreement": "QMBL evaluated the submitted state twice (op-verify 1 (qrec_verify v1.14)): -0.5921438541125009 and -0.5921438541125009 per site; the submitted -0.5921438541 differs from QMBL's -0.5921438541125009 by 1.3e-11 per site (relative 2.1e-11)."
+        }
+      },
+      "compute": {
+        "parameters": null,
+        "gpu_hours": null,
+        "cpu_core_hours": 1.7,
+        "device": "4 shared CPU cores, 15 GB RAM (cloud container)",
+        "n_devices": null,
+        "samples": null,
+        "wall_clock": null,
+        "bond_dimension": null,
+        "iterations": null,
+        "reported_as": "DMRG up to D = 1500 took 1347 s of wall time on 3 threads that shared the cores with other runs; our own mps-score took 1908 s on 1 thread",
+        "source": "submissions/tJ/rectangular-4x8_32_O_h4_J0.4/2026-12-14_yiannosste_dmrg/metadata.yaml (compute), QMBL: Open Problems",
+        "scope": "row",
+        "confidence": "high"
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "checked_on": "2026-11-26",
+      "method": "table harvest of cached arXiv sources (match_tables.mjs --all), every matched paper read for this instance",
+      "screened": [
+        "arXiv:2611.26604",
+        "arXiv:2611.16430",
+        "arXiv:2506.08329",
+        "arXiv:2602.02665"
+      ],
+      "found": 0,
+      "note": "Only papers whose tables matched the instance by size were read; not a citation screen."
+    }
+  ]
+}

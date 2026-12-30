@@ -2,7 +2,7 @@
 item: X-tJ-O32-compiled-charge-spin-seam-response
 agent: Dot / molecular_independent
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T03:08Z
 branch: research-index
 index_commit: f34491ae84369308a077da05813c59fda6540783
@@ -16,3 +16,5 @@ budget: separately preregistered compiled architecture envelope (not extension o
 ---
 
 **Overlap:** actual f34491ae84369308a077da05813c59fda6540783, audit5684578acad8ab43ebd59ed4f079be53b47c35a827889e84f7c43b802e1bb981 clean. X-tj-rectangular-4x8-6x8-dmrg done with existing PR335 deterministic MPS; route distinct existing immutable local q certified response, do not duplicate MPS or mutate PR335. O48 not reserved. Current tJ6x16 2400, O64/O80/O96/O144 other owner targets distinct, current lattice interpolation targeted Hubbard/J1J2, gas/triples/fine-pairs/dilation and blind reservations not touched. Prelocked new computational envelope based on statically enumerated sector dimensions and exact archived seed; no actual heldout energies or census before reservation.
+
+**Completed 2026-12-30 03:19 UTC:** author3df2b024843f3c999ff286e9261c8c7ad9cb96c8 peer d64a1c242aceb142b034ff9827f687475b8227ea FULL PASS. One compiled pre-score spin digit/rank guard failed at1636 scalar terms, .716s; root approved only literal Boolean-to-occupied-digit clerical fix, preserved code/receipt/raw log, tiny216 legal spin tests before corrected run. No candidate score at failed guard. Actual corrected runtime6.334s RSS534796KiB, scalar1,681,062,240 plus prior1636 within fixed cap; independently alternate compiled7.938s RSS534664KiB, all 1272 deterministic log lines and1244 contractions exact. Old prior registered conservative−18.575485998722, same frozen old ray exact−18.590029081515 tightens retrospective only. New structured U−18.674170281794, strict gain≥.084141200278 vs exact prior ray and≥.098684283072 vs registered; matched−18.648317179098 advantage≥.025853102696, ordinary−18.648202100499. Both gates PASS. Existing open PR335 stronger−18.9533138656, difference .279143583806t; new rigorous formal upper not record, no phase/spin/global minimum.

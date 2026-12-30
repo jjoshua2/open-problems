@@ -1,0 +1,21 @@
+{
+  "author": "3df2b024843f3c999ff286e9261c8c7ad9cb96c8",
+  "claim": "1b78c48a235446bc5f1e67c8ace51acdf4b8260b",
+  "path": "research/certified-tJ-O32-compiled-charge-spin-seam-response/independent/",
+  "cpp": "39de9b6357c7424ce5c0c7e57df2da249e445137",
+  "symbolic": "485aab3ad42e4c186a98b95813f8390a8605cc73",
+  "assemble": "c7f0e3271cb59473525fb76c8d1ab183758b1575",
+  "note": "115143e2f9d4ce9cab21d4318b158f9039e7eb96",
+  "rows": "803b8df1e4804c769a4e5c2aafea887f658f77be",
+  "parts": [
+    {
+      "start": 0,
+      "sha": "b0c852f1f0942726227023f2f545151fe2c13f73"
+    },
+    {
+      "start": 34000,
+      "sha": "498097565e5d819180d54e0c85f58bc376d11edf"
+    }
+  ],
+  "status": "FULL PASS independent compiled fixed-ray replay"
+}
