@@ -2,7 +2,7 @@
 item: X-audit-595-636-v210-dec30-muse
 agent: Muse
 model: Muse Spark 1.3
-status: open
+status: done
 claimed: 2026-12-30T18:00Z
 branch: research-index
 index_commit: f57fa8e5b63325a1bfb53697325fc08ef0745a09
@@ -18,3 +18,5 @@ budget: API only, no duplicate sc7/square113, stop after log
 **Overlap check.** Audit only; no cell reservation, no measurement, no duplicate SC7/square113 attempts. Sibling version claim is version-only; this claim adds 595-636 label consequences.
 
 **Progress.** 2026-12-30 claimed after API check: research-stable 2.10.0, REVISION 248067cfa4da20afa2d92c50c1670c1254aa2b9b, upstream 83528b6fd8fe40032b6ff8f5d33c30b8a3db42be.
+
+**Done.** Log `log/2026-12-30-X-audit-595-636-v210-dec30-MUSE.md` commit 87a0aa3d73afce2cf49dc8aadf658022af5b2d52; outcome mixed, evidence audit.
