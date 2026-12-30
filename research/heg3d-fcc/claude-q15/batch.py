@@ -1,11 +1,12 @@
 # python batch.py CELL NU:ND "RS RS ..." NAME [push] : entry folders, one submission branch per entry on the fork, NAME-batch.md with the full text, finish_NAME.py for the account owner
 import sys,os,subprocess,json,re,shutil,glob
 c,u,ds,name=sys.argv[1:5]; push='push' in sys.argv; ready=next((x[6:] for x in sys.argv if x.startswith('ready=')),None); n=tuple(int(v) for v in u.split(':')); N=sum(n); py=sys.executable; Q='/home/claude/q15'; G='/home/claude/open-problems'; sh=lambda *a,cwd=Q:subprocess.run(a,cwd=cwd,check=True,capture_output=True,text=True).stdout.strip()
+WAY="They were made with our fork's research verifier, which runs the Metropolis moves and the local energy in compiled C++ code and compares it with the packaged state. QMBL's own `score` was not run" if 'MKENTRY' in os.environ else "They use the verifier's `evaluate()` with the Metropolis moves and the local energy in our own C++ code, which was compared with the packaged state. The unmodified `score` was not run"
 C=sh('git','rev-parse','HEAD',cwd='/home/claude/q15b'); rows=[]; day=__import__('os').environ.get('DAY','2026-12-25')
 for d in ds.split():
     iid=f'fcc_{N}_P_{n[0]}_{n[1]}_{d}'; O=Q+'/out'
     if ready: shutil.rmtree(f'{O}/submissions/HEG3D/{iid}',ignore_errors=True); shutil.copytree(f'{ready}/submissions/HEG3D/{iid}',f'{O}/submissions/HEG3D/{iid}')
-    else: print(sh(py,'mkentry.py',c,u,d,C))
+    else: print(sh(py,os.environ.get('MKENTRY','mkentry.py'),c,u,d,C))
     D=glob.glob(f'{O}/submissions/HEG3D/{iid}/*')[0]; rel=os.path.relpath(D,O)
     if ready: m=open(D+'/metadata.yaml').read(); assert m.count('ai_model: "Claude"')+m.count('ai_model: "FILL IN"')==1; open(D+'/metadata.yaml','w').write(m.replace('ai_model: "Claude"','ai_model: "FILL IN"'))
     rd=open(D+'/README.md').read(); md=open(D+'/metadata.yaml').read()
@@ -16,7 +17,7 @@ for d in ds.split():
 **AI involvement:** ai
 **AI model and harness:** as named in `metadata.yaml`, Claude Code
 
-The state gives {e:.8f} ± {s:.8f} hartree per electron. The listed value is {bar[1]}, {bar[2]} of Azadi and Drummond (2022), so this is {low} microhartree per electron lower. It is the combination of two accelerated runs on our own machine, one with each of the verifier's two samplers (all electrons move, one electron moves), 65,536 samples each. They use the verifier's `evaluate()` with the Metropolis moves and the local energy in our own C++ code, which was compared with the packaged state. The unmodified `score` was not run, and QMBL has not measured this state.
+The state gives {e:.8f} ± {s:.8f} hartree per electron. The listed value is {bar[1]}, {bar[2]} of Azadi and Drummond (2022), so this is {low} microhartree per electron lower. It is the combination of two accelerated runs on our own machine, one with each of the verifier's two samplers (all electrons move, one electron moves), 65,536 samples each. {WAY}, and QMBL has not measured this state.
 
 One determinant of plane waves per spin at backflow coordinates, times pair terms, density waves and a three-electron term whose exponent is capped for each electron, so that crowded configurations gain no weight.
 

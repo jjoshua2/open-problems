@@ -1,0 +1,5 @@
+[heg] HEG3D/fcc_188_P_141_47_100: one-electron Gaussian Metropolis, 128 chains, 188 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 10.0 h; seed 6102
+[heg] compiled kernel capped3d covers this state
+[heg] compiled kernel capped3d: equal to the packaged state on the start configurations
+[heg] burn-in 706900 moves, step 23.17 bohr, 20380.2 s
+[score] accelerated E/electron -0.00766783 +- 1.3e-07 Ha, status warn, qualified True

@@ -1,0 +1,54 @@
+{
+  "mode": "accelerated",
+  "passed": true,
+  "problems": [],
+  "energy_per_site": -0.007667812367334001,
+  "sigma_per_site": 8.091931817111156e-08,
+  "agreement_sigmas": 0.1547499869100335,
+  "warnings": [
+    [
+      "rhat",
+      "modes"
+    ],
+    [
+      "rhat",
+      "modes"
+    ]
+  ],
+  "evidence": "accelerated",
+  "verified": false,
+  "claim_ready": false,
+  "heg_kernel": {
+    "name": "capped3d",
+    "form": "Slater-Jastrow-backflow with a capped three-electron term, fcc cell",
+    "sources_sha256": "59524b08b321274e66676b2c24bac885bc24294c809ee6d3befe59c6f1ded90c",
+    "verifier_commit": "3936250c8db70d63ca93c39cd515566cd0acaabc"
+  },
+  "speedups": [
+    {
+      "heg_kernel": {
+        "used": true,
+        "why_not": null
+      },
+      "heg_workers": 4
+    },
+    {
+      "heg_kernel": {
+        "used": true,
+        "why_not": null
+      },
+      "heg_workers": 4
+    }
+  ],
+  "heg_advisories": [
+    [],
+    []
+  ],
+  "unreliable_sigma_seeds": [],
+  "burn_cap_seeds": [],
+  "skipped_kernel_check_seeds": [],
+  "nonfinite_fields_by_sampler": [
+    {},
+    {}
+  ]
+}

@@ -4,7 +4,7 @@ o=subprocess.run([sys.executable,'summ.py'],capture_output=True,text=True).stdou
 for l in o.splitlines():
     m=re.match(r'h(\S+?)_(\d+)\s+(\d+):(\d+) rs\s+\d+ E (\S+)\((\S+)\).*below bar (\S+)',l)
     if m and 'trapped 0 of' in open(f'runs/c_h{m[1]}_{m[2]}.log').read(): R.setdefault((m[1],int(m[3]),int(m[4])),[]).append((int(m[2]),m[7]))
-note={'130':'done, #255 to #261','137p':'done, #262 to #268','136':'done, #364 to #369','140':'done, #370 to #376','178':'done, #360 to #363 and #478 to #480','152':'done, all but rs 80 open','216':'done, all but rs 80 open','184b':'done, all but rs 60 and 80 open','244':'rs 30 and 50 done, #612 and #613; the rest is entered with the rounds state','188':'rs 100 running; the rest is entered with the rounds state','229p':'rs 50 and 70 done, the rest queued','169p':'rs 50 done, #543; the rest queued','274':'rs 30 and 80 done; the rest is entered with the rounds state'}
+note={'130':'done, #255 to #261','137p':'done, #262 to #268','136':'done, #364 to #369','140':'done, #370 to #376','178':'done, #360 to #363 and #478 to #480','152':'done, open upstream','216':'done, open upstream','184b':'done, open upstream','244':'rs 30 and 50 done, #612 and #613; the rest is entered with the rounds state','188':'rs 100 running; the rest is entered with the rounds state','229p':'rs 50 and 70 done, #646 and #647, the rest queued','169p':'rs 50 done, #543; the rest with X-q15-checks-169','274':'rs 30 and 80 done; the rest is entered with the rounds state'}
 s+=f'''
 ## Fitted cells and their accelerated runs
 
