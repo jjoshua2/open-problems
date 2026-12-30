@@ -8,10 +8,10 @@ core_hours: 53
 gain: 0.081
 date: 2026-12-30
 index_commit: f61be98d536ed7eb2cd5256b6671a10598287ce3
-system: HEG3D/sc_162_P_81_81_1, then HEG3D/sc_114_P_57_57_2
-method: pair-amplitude state from theory, corrected law and three-electron cap (C++ kernels inside the verifier's evaluate(), accelerated)
+system: HEG3D/sc_162_P_81_81_1, then HEG3D/sc_114_P_57_57_2, then HEG3D/sc_114_P_57_57_5
+method: pair-amplitude state from theory, corrected law and three-electron cap ; at rs 5 also the spin rule and the three-electron formula (C++ kernels inside the verifier's evaluate(), accelerated)
 prior: success at 66 electrons rs 1, 2, 5 (#145, #120, #99, log 2026-12-24-X-refit-3d-cubes-CLAUDE); miss at 66 electrons rs 20, 72 uHa per electron higher; 162 electrons is a larger cell than any the law was fitted to
-baseline: our open entries #273 (555085.4 +- 14.0) and #124 (4432.0 +- 7.2), uHa per electron
+baseline: our open entries #273 (555085.4 +- 14.0) #124 (4432.0 +- 7.2) and #270 (-75834.6 +- 2.5), uHa per electron
 control: compare-evaluators of research verifier 2.10.0 on 16 recorded samples and 4 crowded rows passed on 19; the 20th is a crowded row with log|psi| 103 against at least 258 in the samples
 comparison: 162 electrons rs 1, -447.6 +- 23.6 uHa per electron against #273, gate was at least 50 and 5 combined SE; 114 electrons rs 2 still running
 retry: 246 electrons at rs 1 with cell.sh sc 123 1 and the law, about 3 times the cost per sample; a step in the cell could still lower 162 electrons
