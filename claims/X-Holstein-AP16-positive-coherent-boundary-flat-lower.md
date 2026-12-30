@@ -2,7 +2,7 @@
 item: X-Holstein-AP16-positive-coherent-boundary-flat-lower
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T21:09Z
 branch: research-index
 index_commit: 278b202f577703e1a992cddd76b39861be21143b
@@ -16,3 +16,5 @@ budget: 2CPU15min1.5GiB each author and peer, aggregate≥1GiB; estimates <60s a
 ---
 
 Fresh start/audit d5dfd0f391a98acc9cccf8491c0d6e304fab197ccc1b1bc85d8e833bb6415ce7 no issues, no blind row or QDot overlap. Initial frozen structural table failed independent review due int zero propagation introducing rounded floating coefficients (cell(-1,4) exact 583/16777216, initial decimal slightly below). Corrected Fraction(0) and exact type guards + rational serialization; all256 cell and289 vertex corrections independently match and dominate. No new global score or parameter before correction. [Frozen design](../research/certified-Holstein-AP16-positive-coherent-boundary-flat-lower/DESIGN.md). Public submission held per user.
+
+Independent exact replay PASS; new primary and secondary PASS. Full model directed L−23.396809t, improvement0.031821t over −23.428630. Earlier same-witness material NONWIN remains unchanged. [Evidence](../research/certified-Holstein-AP16-positive-coherent-boundary-flat-lower/RESULT.md). Stop this fixed family.

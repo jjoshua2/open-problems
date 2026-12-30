@@ -1,0 +1,7 @@
+exact result and β/unary scale match
+weight fields dict_keys(['beta_lower', 'beta_upper', 'M', 'M_bits', 'unary', 'edge', 'corr', 'boundarysafe', 'sqrt_B', 'sqrt_z', 'sqrt_lower', 'sqrt_upper', 'edge_lower', 'edge_upper', 'interpolation_penalty'])
+every exact row numerator, ratio and maximizer tuple matched all257
+all33 edge powers, penalty, scale bits and every per-site representative adjacency matched
+all289 pair coefficients exact match
+sqrt exact bounds and complete directed 33 factors agree
+all289 corrected boundary-flat pair factors and full exact curvature table agree
