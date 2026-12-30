@@ -2904,3 +2904,11 @@ All21,830,340 rank6 B6 entries and complete AB6 ranks5–7, exact full inherited
 | Instance | Physical certified upper | Storage total upper | Witness |
 |---|---:|---:|---|
 | Holstein/chain_16_A_f8_w1_g1.5 | −22.554910313674 t total | −22.554910313674 | Exact full rank6 projection, [independent audit](research/certified-Holstein-AP16-M7-full-rank6-residual/independent/AUDIT.md) |
+
+## Literal P36 U2 momentum selected-CI exact finite Rayleigh (December 30 UTC)
+
+Independent complete physical CAR, fixed K0 core and exact exterior ranking, selected union36336 masks. Exact raw total −100782425680298537732415886217/2513482473350157531608148831, upward−40.0967290398t, material −40.5 NONWIN, secondary independently certified upper. With prior rigorous lower−41.849568t width1.7528389602. No phase/official ground claim. [Proof](research/certified-Hubbard-P36-U2-momentum-selected-CI-upper/RESULT.md).
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Hubbard/square_36_P_18_2 | −100782425680298537732415886217/90485369040605671137893357916 t/site | −100782425680298537732415886217/2513482473350157531608148831 | Exact integer momentum selected Rayleigh, [independent audit](research/certified-Hubbard-P36-U2-momentum-selected-CI-upper/independent/AUDIT.md) |

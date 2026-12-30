@@ -1,0 +1,14 @@
+{
+  "core_raw": "-709/18",
+  "union_raw": "-100782425680298537732415886217/2513482473350157531608148831",
+  "improvement_core_raw": "3558287626679109919256492303/5026964946700315063216297662",
+  "improvement_display": 0.7078401509472946,
+  "upper_outward": "-200483645199/5000000000",
+  "lower_existing": "-1307799/31250",
+  "interval_width": "8764194801/5000000000",
+  "width_display": 1.7528389602,
+  "material_gate": "-81/2",
+  "miss_display": 0.40327096016381647,
+  "material_pass": false,
+  "stretch_pass": false
+}

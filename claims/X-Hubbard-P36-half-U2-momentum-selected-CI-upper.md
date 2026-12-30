@@ -2,7 +2,7 @@
 item: X-Hubbard-P36-half-U2-momentum-selected-CI-upper
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T16:31Z
 branch: research-index
 index_commit: c68d50a6e6aedd42a6ba8410b88a63b44b55e1fe
@@ -16,3 +16,5 @@ budget: 2CPU/45min/1.25GiB, disk1GiB, aggregate available≥1GiB; cap complete f
 ---
 
 Actual fresh preclaim audit5626d8fa2d72053d09dbf30647dce9c00942a2ebab11793b20bb1eed58355070 clean, no untouched or Q-Dot overlap. Distinct upper route; user approved continued bounded scale-up and rigorous result submission. No prospective compute prior to reservation.
+
+Independent all physical Hamiltonian/CAR and complete residual ranking exact PASS. Core−709/18, sole selected union upper−40.0967290398t, gain .70784015; fixed material−40.5 and stretch−41.1 NONWIN. Valid secondary upper, first literal two-sided enclosure with prior lower [−41.849568,−40.0967290398]t. Proof research/certified-Hubbard-P36-U2-momentum-selected-CI-upper/RESULT.md.
