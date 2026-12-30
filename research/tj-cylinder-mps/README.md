@@ -24,3 +24,11 @@ The paths in the scripts are those of the machine they ran on.
 - `finish_state.sh` exports, packs and contracts the state exactly.
 - `accel/` runs the unchanged research verifier 2.10.0 (248067cf) with the amplitudes and local energies of `tj.cpp`: `pair.sh STATE SEED1 SEED2 DIR`. Plan, samplers, saved progress, audit and combine are the verifier's. The provenance also holds the hashes of the adapter, the C++ files and the state, and a finished pair is relabelled accelerated. On the 4x4 cylinder a run killed twice gave the energy of the unbroken run to the last digit.
 - Logs in `logs/2400/`.
+
+## One hole on the open 8x8 lattice (Dec 30)
+
+`tJ/square_64_O_h1_J0.333333`, 63 electrons, total spin 1/2. `cyl.py`, `export_tj.py`, `exactE.py`, `tj.cpp` and `make_configs.py` now take an odd electron number; the results for even numbers are unchanged.
+
+- `ghost.py` finishes a state with total spin 1/2 without losing energy in the export. It adds one far spin 1/2 that couples to nothing, so the whole chain is a singlet, and runs one-site sweeps. In a singlet the kept multiplets are the same seen from the left and from the right, so moving the center drops nothing (discarded weight 1e-16). With total spin 1/2 the same move drops about 1.4e-5 per bond and 0.0005 in total energy. A sweep at 2,000 multiplets takes 5 to 7 minutes on 4 cores. It saves inside the sweep and the same command resumes; on 4x4 a killed run gave the same state.
+- `pair_any.sh` is `pair.sh` for the states of `tj_any.py`. `instances/` holds the 4x4 test cell, whose exact energy (-6.653209247) the code reproduces.
+- Logs in `logs/8x8_h1/`.

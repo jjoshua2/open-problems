@@ -32,14 +32,14 @@ def psi(up, dn):                                                  # occupations 
                     w[j2] = w.get(j2, 0) + (cg(j, M, u - d, j2) if u + d == 1 else 1.0) * vec @ t
             v, N, M = w, N + u + d, M + u - d
     p = np.array(order); swaps = int((p[:, None] > p[None, :])[np.triu_indices(len(p), 1)].sum())
-    return (-1) ** swaps * float(v[0][0]) if 0 in v else 0.0
+    return (-1) ** swaps * float(v[Ne % 2][0]) if Ne % 2 in v else 0.0                 # total spin 0, or 1/2 for an odd electron number
 
 
 rng = np.random.default_rng(7); X, A = [], []; tries = 0
 while len(X) < m:                                                 # an antiferromagnet with holes near columns L/5 and 3L/4 and up to 12 swapped pairs
     tries += 1; spin = np.array([(a // L + a % L) % 2 for a in range(n)]); col = np.arange(n) % L; h = (n - Ne) // 2
     w = np.exp(-((col - L / 5) / 1.5) ** 2) + np.exp(-((col - .72 * L) / 1.5) ** 2)
-    hole = np.concatenate([rng.choice(np.flatnonzero(spin == q), h, False, w[spin == q] / w[spin == q].sum()) for q in (0, 1)]); up, dn = (spin == 0).astype(int), (spin == 1).astype(int); up[hole] = dn[hole] = 0
+    hole = rng.choice(np.flatnonzero(spin == 1), 1) if n - Ne == 1 else np.concatenate([rng.choice(np.flatnonzero(spin == q), h, False, w[spin == q] / w[spin == q].sum()) for q in (0, 1)]); up, dn = (spin == 0).astype(int), (spin == 1).astype(int); up[hole] = dn[hole] = 0
     for _ in range(rng.integers(0, 13)):
         a = rng.integers(n); b = a + 1 if a % L < L - 1 else a - 1
         for q in (up, dn): q[a], q[b] = q[b], q[a]

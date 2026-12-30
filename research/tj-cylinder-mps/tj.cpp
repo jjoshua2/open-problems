@@ -42,7 +42,8 @@ void right(const V& w, int p, int N, int M, int s, V& o) {      // w lives right
 double dot(const V& a, const V& b) { double s = 0; for (int j = 0; j < JM; ++j) if (!a[j].empty() && a[j].size() == b[j].size()) for (size_t k = 0; k < a[j].size(); ++k) s += a[j][k] * b[j][k]; return s; }
 struct Conf { vector<int8_t> s; vector<int> N, M; };
 void charges(Conf& c) { c.N.assign(n + 1, 0); c.M.assign(n + 1, 0); for (int p = 0; p < n; ++p) { c.N[p+1] = c.N[p] + DN[c.s[p]]; c.M[p+1] = c.M[p] + DM[c.s[p]]; } }
-V one() { V v(JM); v[0] = {1.0}; return v; }
+V one(int j = 0) { V v(JM); v[j] = {1.0}; return v; }
+#define TOT (Ne & 1)                                              // total spin: 0 for an even electron number, 1/2 for an odd one
 double order_sign(const int8_t* x) {                            // chain order up_0 dn_0 up_1 ... against the verifier's: n of one spin, then n of the other
   int c = 0; vector<int> u, d;                                  // x: down orbitals first, then up, each by verifier site
   for (int p = 0; p < n; ++p) { int site = ord[p]; if (x[n + site]) { for (int v : u) c += v > site; u.push_back(site); } if (x[site]) { for (int v : d) c += v > site; d.push_back(site); c += (int)u.size(); } }
@@ -52,7 +53,7 @@ struct Slot { Conf c, y; vector<V> l, r; int lv = 0, rv = 0; bool on = false; };
 vector<Slot> slots; long steps = 0;
 void span(const Conf& a, const Conf& b, int& i, int& j) { i = 0; while (i < n && a.s[i] == b.s[i]) ++i; j = n - 1; while (j >= i && a.s[j] == b.s[j]) --j; }
 double amp(Slot& S, const Conf& x) {
-  if (!S.on) { S.on = true; S.c = x; S.l.assign(n + 1, V()); S.r.assign(n + 1, V()); S.l[0] = one(); S.r[n] = one(); S.lv = 0; S.rv = n; S.y = x; }
+  if (!S.on) { S.on = true; S.c = x; S.l.assign(n + 1, V()); S.r.assign(n + 1, V()); S.l[0] = one(); S.r[n] = one(TOT); S.lv = 0; S.rv = n; S.y = x; }
   int i, j, i1, j1; span(S.c, x, i, j); span(S.y, x, i1, j1);
   if (j1 - i1 < j - i) { int a, b; span(S.c, S.y, a, b); S.c = S.y; S.lv = std::min(S.lv, a); S.rv = std::max(S.rv, b + 1); i = i1; j = j1; }
   S.y = x;
@@ -84,10 +85,10 @@ extern "C" void hub_eloc(const int8_t* x, int64_t M, double* e) {
 #pragma omp parallel
   { _mm_setcsr(_mm_getcsr() | 0x8040);
 #pragma omp for schedule(dynamic, 1)
-  for (int64_t k = 0; k < M; ++k) { Conf c; load(x + k * 2 * n, c); vector<V> l(n + 1), r(n + 1); l[0] = one(); r[n] = one();
+  for (int64_t k = 0; k < M; ++k) { Conf c; load(x + k * 2 * n, c); vector<V> l(n + 1), r(n + 1); l[0] = one(); r[n] = one(TOT);
     for (int p = 0; p < n; ++p) left(l[p], p, c.N[p], c.M[p], c.s[p], l[p+1]);
     for (int p = n - 1; p >= 0; --p) right(r[p+1], p, c.N[p], c.M[p], c.s[p], r[p]);
-    double psi = l[n][0].empty() ? 0.0 : l[n][0][0], E = 0; for (int a = 0; a < n; ++a) for (int b : late[a]) if (c.s[a] + c.s[b] == 3 && c.s[a] * c.s[b] == 2) E -= 0.5 * tJ;
+    double psi = l[n][TOT].empty() ? 0.0 : l[n][TOT][0], E = 0; for (int a = 0; a < n; ++a) for (int b : late[a]) if (c.s[a] + c.s[b] == 3 && c.s[a] * c.s[b] == 2) E -= 0.5 * tJ;
     if (psi == 0) { e[k] = E; continue; }
     double sum = 0; V v, o;
     for (int a = 0; a < n; ++a) for (int t = 0; t < 3; ++t) {   // site a takes state t from a later neighbour b, which takes a's

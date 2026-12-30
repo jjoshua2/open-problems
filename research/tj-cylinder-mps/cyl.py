@@ -30,7 +30,7 @@ P = inst['params']; nel = P['N_up']+P['N_dn'] if basis == 'electron' else N; uni
 scr = f'{out}/scr' if mode == 'run' else f'{out}/ex'
 if mode == 'export': shutil.rmtree(scr, ignore_errors=True)
 d = DMRGDriver(scratch=scr, symm_type=SymmetryTypes.SAnySU2, n_threads=int(os.environ.get('NT', '4')), stack_mem=int(float(os.environ.get('MEM', '4'))*1e9))
-d.set_symmetry_groups('U1Fermi', 'SU2', 'SU2'); Q = d.bw.SX; d.initialize_system(n_sites=N, vacuum=Q(0, 0, 0), target=Q(nel, 0, 0), hamil_init=False)
+d.set_symmetry_groups('U1Fermi', 'SU2', 'SU2'); Q = d.bw.SX; d.initialize_system(n_sites=N, vacuum=Q(0, 0, 0), target=Q(nel, nel % 2, nel % 2), hamil_init=False)
 r2 = 2**.5; s3 = -np.sqrt(3)/2
 site = [(Q(0, 0, 0), 1), (Q(1, 1, 1), 1)]
 ops = {'': np.eye(2), 'C': np.array([[0, 0], [1., 0]]), 'D': np.array([[0, r2], [0, 0.]])}

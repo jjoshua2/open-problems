@@ -5,12 +5,14 @@ import sys, os, json, time, shutil, numpy as np
 iid, out, parent, plan = sys.argv[1:5]; piece = int(sys.argv[5]) if len(sys.argv) > 5 else 6; dur = os.environ['DUR']
 os.makedirs(out, exist_ok=True); shutil.copy(f'{parent}/order.npy', out)
 sys.argv = ['cyl.py', 'run', iid, out, 'given']
-exec(open('/home/claude/work/tj/cyl.py').read().split("mpo = operator({})")[0]); mpo = operator({})
+exec(open('/home/claude/work/tj1/cyl.py').read().split("mpo = operator({})")[0]); mpo = operator({})
 src = next(p for p in (out, dur, parent) if os.path.exists(f'{p}/seg.json') or p == parent)
 for f in os.listdir(f'{src}/ck'): shutil.copy(f'{src}/ck/{f}', scr)
 st = json.load(open(f'{src}/seg.json')) if src != parent else dict(parent=json.load(open(f'{parent}/state.json'))['log'][-1], log=[], part=None)
 if st['part']: d.fix_restarting_mps = lambda m: None        # the save is consistent at its own center; pyblock2's repair would move it and break the restart
 ket = d.load_mps('K', nroots=1); print('start from', src, 'center', ket.center, 'finished sweeps', len(st['log']), 'open sweep', st['part'], flush=True)
+if os.environ.get('DOT') == '1' and ket.dot == 2: ket = d.adjust_mps(ket, dot=1)[0]        # one-site sweeps at a fixed size: no truncation at the end
+dot = ket.dot; print('dot', dot, 'center', ket.center, flush=True)
 steps = [(int(a.split(':')[0]), 'n' in a) for a in plan.split(',') for _ in range(int(a.split(':')[1].strip('n')))]; last = time.time()
 
 
@@ -36,10 +38,10 @@ for k, (D, noisy) in enumerate(steps):
     print(f'sweep {k+1} D={D} environments {time.time()-t:.0f}s', flush=True)
     while True:
         c = ket.center
-        if fw: G.sweep_end_site = N if c+piece+2 > N-2 else c+piece+1
+        if fw: G.sweep_end_site = N if c+piece+dot > N-2 else c+piece+dot-1
         else: G.sweep_start_site = 0 if c-piece < 2 else c-piece+1
         G.solve(1, fw, 0); p['e'].append(min(float(np.ravel(e)[0]) for e in G.sweep_energies)); p['dw'].append(float(max(G.sweep_discarded_weights)))
-        done = ket.center == (N-2 if fw else 0); print(f'   {c}->{ket.center} E={p["e"][-1]*unit:.6f} {time.time()-t:.0f}s', flush=True)
+        done = ket.center == (N-dot if fw else 0); print(f'   {c}->{ket.center} E={p["e"][-1]*unit:.6f} {time.time()-t:.0f}s', flush=True)
         if done: break
         if time.time()-last > 300: st['part'] = dict(p, t=p['t']+time.time()-t); save()
     E = min(p['e'])*unit; st['log'].append([D, noisy, E, E/N/unit, max(p['dw']), round(p['t']+time.time()-t)]); st['part'] = None; save()

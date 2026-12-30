@@ -8,7 +8,7 @@ W, L = [int(v) for v in inst['lattice'].replace('rectangular-', '').split('x')] 
 tmp = tempfile.mkdtemp(dir='.', prefix='ex_')
 for f in os.listdir(ck): shutil.copy(f'{ck}/{f}', tmp)
 d = DMRGDriver(scratch=tmp, symm_type=SymmetryTypes.SAnySU2, n_threads=4, stack_mem=5 << 30)
-d.set_symmetry_groups('U1Fermi', 'SU2', 'SU2'); Q = d.bw.SX; d.initialize_system(n_sites=N, vacuum=Q(0, 0, 0), target=Q(nel, 0, 0), hamil_init=False)
+d.set_symmetry_groups('U1Fermi', 'SU2', 'SU2'); Q = d.bw.SX; d.initialize_system(n_sites=N, vacuum=Q(0, 0, 0), target=Q(nel, nel % 2, nel % 2), hamil_init=False)
 r2 = 2**.5; d.ghamil = d.get_custom_hamiltonian([[(Q(0, 0, 0), 1), (Q(1, 1, 1), 1)]]*N, [{'': np.eye(2), 'C': np.array([[0, 0], [1., 0]]), 'D': np.array([[0, r2], [0, 0.]])}]*N)
 k = d.load_mps('K', nroots=1)
 if k.dot != 1: k = d.adjust_mps(k, dot=1)[0]
