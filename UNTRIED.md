@@ -10,17 +10,17 @@ The leaderboard has 1,474 open rows, and its verifier can score 781 of them. On 
 
 | Family | Rows | Entered | State, not entered | Claimed | Untouched | Open rival entries | What is left |
 |---|---:|---:|---:|---:|---:|---:|---|
-| Electron gas, 3D | 225 | 141 | 31 | 26 | 27 | 2 | Ten finished fcc states are lower and not entered (169, 188 and 229 electrons). The 216 and 512 electron crystals are claimed. The 27 untouched rows have strong published values |
+| Electron gas, 3D | 225 | 142 | 37 | 4 | 42 | 2 | Ten finished fcc states are lower and not entered (169, 188 and 229 electrons). The 216 and 512 electron crystals are free ([Q-21](MISSED.md#q-21-the-rounds-crystal-in-3d)). The 27 untouched rows have strong published values |
 | Hydrogen chains and sheets | 151 | 23 | 2 | 17 | 109 | 13 | 10 and 30 atoms in free space are claimed. 41 rows in Gaussian bases have lower states that wait for a verifier change. 48 have strong published values |
 | Hubbard | 117 | 57 | 15 | 5 | 40 | 1 | See [HUBBARD.md](HUBBARD.md) |
-| J1-J2 | 91 | 25 | 33 | 1 | 32 | 1 | 18x18 at J2 = 0.4 to 0.55 has lower states that are not entered. 14x14 at 0.6 has room but no safe state yet. 8x8 and 10x10 periodic: the pair states only tie or miss |
-| Heisenberg | 44 | 8 | 4 |  | 32 | 1 | 3 kagome cells of 1,200 sites and more (Q-18), pyrochlore with 1,024 sites, 28 that need a GPU |
+| J1-J2 | 91 | 26 | 33 | 1 | 31 | 1 | 18x18 at J2 = 0.4 to 0.55 has lower states that are not entered. 14x14 at 0.6 has room but no safe state yet. 8x8 and 10x10 periodic: the pair states only tie or miss |
+| Heisenberg | 44 | 9 | 3 |  | 32 | 1 | 3 kagome cells of 1,200 sites and more (Q-18), pyrochlore with 1,024 sites, 28 that need a GPU |
 | Transverse-field Ising | 19 | 15 | 4 |  |  |  | Nothing worth taking |
-| Electron gas, 2D | 14 | 11 | 2 | 1 |  | 2 | One triangular cell with 91 electrons is claimed, and one misses |
+| Electron gas, 2D | 14 | 12 | 1 | 1 |  | 2 | One triangular cell with 91 electrons is claimed, and one misses |
 | Shastry-Sutherland | 9 | 1 |  |  | 8 | 1 | Listed as needing a GPU, but the route of [#244](https://github.com/quantum-many-body-leaderboard/open-problems/pull/244) runs on a CPU and may carry over |
-| t-J | 9 | 3 | 2 | 2 | 2 |  | 6x16 with 8 holes has one full run below the listed value and needs the second. 8x8 open is entered ([#603](https://github.com/quantum-many-body-leaderboard/open-problems/pull/603)). 8x10 and 8x12 are above so far |
-| Impurity | 5 |  |  |  | 5 |  | Q-07 covers them |
-| **All** | **684** | **284** | **93** | **52** | **255** | **21** |  |
+| t-J | 9 | 3 | 3 | 1 | 2 |  | 6x16 with 8 holes has one full run below the listed value and needs the second. 8x8 open is entered ([#603](https://github.com/quantum-many-body-leaderboard/open-problems/pull/603)). 8x10 and 8x12 are above so far |
+| Impurity | 5 | 1 |  |  | 4 |  | Q-07 covers them |
+| **All** | **684** | **289** | **98** | **29** | **268** | **21** |  |
 
 ## What the first five days showed
 
@@ -47,7 +47,6 @@ The leaderboard has 1,474 open rows, and its verifier can score 781 of them. On 
 
 | Cell | Listed value | Best open entry | PR | Ours |
 |---|---:|---:|---|---|
-| HEG2D/square_113_P_113_0_30 | -0.0318215(30) | -0.03185196(53) | [#155](https://github.com/quantum-many-body-leaderboard/open-problems/pull/155) (yiannosste) | -0.0318411(99), level |
 | Hchain/chain_10_O_R1.2_none | -0.514360(15) | -0.5145961(75) | [#187](https://github.com/quantum-many-body-leaderboard/open-problems/pull/187) (scidis) | claimed |
 | Hchain/chain_10_O_R1.4_none | -0.548659(14) | -0.5488783(69) | [#188](https://github.com/quantum-many-body-leaderboard/open-problems/pull/188) (scidis) | claimed |
 | Hchain/chain_10_O_R1.6_none | -0.562810(17) | -0.5629791(60) | [#189](https://github.com/quantum-many-body-leaderboard/open-problems/pull/189) (scidis) | claimed |
@@ -177,7 +176,7 @@ What to expect:
 
 ## Later, or not at all
 
-- **Crystals in 3D, 64 to 512 electrons, 20 rows.** 64 electrons at rs 90 polarized and rs 125 are entered ([#250](https://github.com/quantum-many-body-leaderboard/open-problems/pull/250), [#359](https://github.com/quantum-many-body-leaderboard/open-problems/pull/359)). Polarized at rs 100 and 125 our states miss. The 216 and 512 electron cells are [claimed](claims/X-gas-crystals-3d.md).
+- **Crystals in 3D, 64 to 512 electrons, 20 rows.** 64 electrons at rs 90 polarized and rs 125 are entered ([#250](https://github.com/quantum-many-body-leaderboard/open-problems/pull/250), [#359](https://github.com/quantum-many-body-leaderboard/open-problems/pull/359)). Polarized at rs 100 and 125 our states miss. The 216 and 512 electron cells are free again since Dec 25, and 216 polarized at rs 80 is already below the listed value after three training steps: [Q-21](MISSED.md#q-21-the-rounds-crystal-in-3d).
 - **30-atom hydrogen chains in free space, 10 rows. Six are entered since** ([#319](https://github.com/quantum-many-body-leaderboard/open-problems/pull/319) to [#324](https://github.com/quantum-many-body-leaderboard/open-problems/pull/324)). The values to beat are Slater-Jastrow states without backflow, 0.23% to 0.84% above diffusion Monte Carlo, so the electron-gas recipe should carry over (untested). It needs orbitals and electron-nucleus terms we don't have. The verifier already warns about slow mixing at 30 atoms.
 - **70- and 102-atom chains in STO-6G, 8 rows with no value listed. Entered since** ([#391](https://github.com/quantum-many-body-leaderboard/open-problems/pull/391) to [#398](https://github.com/quantum-many-body-leaderboard/open-problems/pull/398)) with converged matrix product states. A spin-broken Hartree-Fock determinant is a valid first entry and takes seconds: -0.49279 at 70 atoms and 2.8 bohr. It is a weak foothold.
 - **16-atom chain in STO-3G. Entered since** ([#390](https://github.com/quantum-many-body-leaderboard/open-problems/pull/390), equal to the exact value). **A rival had opened [#196](https://github.com/quantum-many-body-leaderboard/open-problems/pull/196) at -0.5254558.** The value to beat is a quantum-circuit result, -0.525227 per atom. CCSD(T) gives -0.525418, so an exact state should win about 0.0002. The state would be a table or a matrix product state behind an amplitude function.

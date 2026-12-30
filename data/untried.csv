@@ -147,9 +147,9 @@ Hchain/chain_8_O_R10_none,Hchain,8,-0.499985,3e-06,VMC,2020,,,CPU now,Q-17,,,,en
 Hchain/chain_8_O_R15_none,Hchain,8,-0.499993,2e-06,VMC,2020,,,CPU now,Q-17,,,,entered,-0.5000003173,2.293e-07,#541
 Hchain/chain_82_O_R1_none,Hchain,82,-0.4164935762,1.870134146e-05,VMC,2017,-0.4201754575,,blocked: verifier sampler fails above 50 atoms,,,,,,,,
 Hchain/chain_82_O_R1.2_none,Hchain,82,-0.4954398299,1.242780488e-05,VMC,2017,-0.4989647235,,blocked: verifier sampler fails above 50 atoms,,,,,,,,
-HEG2D/square_113_P_113_0_30,HEG2D,113,-0.0318215,3e-06,VMC,1989,,#155,CPU later,Q-16,,-0.03185196,0.0000005281,"state, not entered",-0.03184114,9.9e-06,
+HEG2D/square_113_P_113_0_30,HEG2D,113,-0.0318215,3e-06,VMC,1989,,#155,CPU later,Q-16,,-0.03185196,0.0000005281,entered,-0.03192968,0.00000009,#651
 HEG2D/square_113_P_113_0_40,HEG2D,113,-0.0243555,2e-06,VMC,1989,,,CPU later,Q-16,,,,entered,-0.02441424,8.3e-07,#336
-HEG2D/square_113_P_113_0_75,HEG2D,113,-0.0134245,5e-07,VMC,1989,,,CPU now,Q-16,,,,entered,-0.013444004,7.22e-07,#182
+HEG2D/square_113_P_113_0_75,HEG2D,113,-0.0134245,5e-07,VMC,1989,,,CPU now,Q-16,,,,entered,-0.01349192655311,0.00000003031057,#656
 HEG2D/square_114_P_57_57_1,HEG2D,114,-0.19835,0.0002,VMC,1993,,,CPU later,Q-16,,,,entered,-0.20965367,0.00001430,#435
 HEG2D/square_21_P_21_0_10,HEG2D,21,-0.0853877,6.755e-07,VMC,2026,,,strong published value,,patunz,,,entered,-0.08541670691724462,3.699753434028085e-06,#594
 HEG2D/square_21_P_21_0_5,HEG2D,21,-0.14636028,9.37e-07,VMC,2026,,,strong published value,,patunz,,,entered,-0.146419018,0.000002281,#447
@@ -161,14 +161,14 @@ HEG2D/triangular_16_P_16_0_30,HEG2D,16,-0.031990687,3e-09,VMC,2026,-0.03199636,,
 HEG2D/triangular_169_P_169_0_30,HEG2D,169,-0.03192077,3e-08,VMC,2026,-0.0319197,,strong published value,,,,,entered,-0.03192580,0.00000008,#516
 HEG2D/triangular_91_P_91_0_30,HEG2D,91,-0.0319428958,1.217e-07,VMC,2026,,,strong published value,,,,,claimed,,,
 HEG2D/triangular_91_P_91_0_40,HEG2D,91,-0.0244420227,7.906e-08,VMC,2026,,,strong published value,,,,,"state, not entered",-0.024430104,2.35e-7,
-HEG3D/bcc_216_P_108_108_100,HEG3D,216,-0.00765917,9e-08,VMC,2022,-0.0076828,,CPU later,Next,,,,claimed,,,
-HEG3D/bcc_216_P_108_108_125,HEG3D,216,-0.00623503,4e-08,VMC,2022,-0.00624956,,CPU later,Next,,,,claimed,,,
-HEG3D/bcc_216_P_108_108_80,HEG3D,216,-0.0093763,1e-07,VMC,2022,-0.0094299,,CPU later,Next,,,,claimed,,,
-HEG3D/bcc_216_P_108_108_90,HEG3D,216,-0.00843572,7e-08,VMC,2022,-0.0084658,,CPU later,Next,,,,claimed,,,
-HEG3D/bcc_216_P_216_0_100,HEG3D,216,-0.0076584,2e-07,VMC,2022,-0.0076816,,CPU later,Next,,,,claimed,,,
-HEG3D/bcc_216_P_216_0_125,HEG3D,216,-0.00623504,4e-08,VMC,2022,-0.00624968,,CPU later,Next,,,,claimed,,,
-HEG3D/bcc_216_P_216_0_80,HEG3D,216,-0.00939055,8e-08,VMC,2022,-0.0094277,,CPU later,Next,,,,claimed,,,
-HEG3D/bcc_216_P_216_0_90,HEG3D,216,-0.00843484,6e-08,VMC,2022,-0.0084646,,CPU later,Next,,,,claimed,,,
+HEG3D/bcc_216_P_108_108_100,HEG3D,216,-0.00765917,9e-08,VMC,2022,-0.0076828,,CPU later,Next,,,,,,,
+HEG3D/bcc_216_P_108_108_125,HEG3D,216,-0.00623503,4e-08,VMC,2022,-0.00624956,,CPU later,Next,,,,,,,
+HEG3D/bcc_216_P_108_108_80,HEG3D,216,-0.0093763,1e-07,VMC,2022,-0.0094299,,CPU later,Next,,,,,,,
+HEG3D/bcc_216_P_108_108_90,HEG3D,216,-0.00843572,7e-08,VMC,2022,-0.0084658,,CPU later,Next,,,,,,,
+HEG3D/bcc_216_P_216_0_100,HEG3D,216,-0.0076584,2e-07,VMC,2022,-0.0076816,,CPU later,Next,,,,,,,
+HEG3D/bcc_216_P_216_0_125,HEG3D,216,-0.00623504,4e-08,VMC,2022,-0.00624968,,CPU later,Next,,,,,,,
+HEG3D/bcc_216_P_216_0_80,HEG3D,216,-0.00939055,8e-08,VMC,2022,-0.0094277,,CPU later,Next,,,,"state, not entered",-0.0094174,5e-07,
+HEG3D/bcc_216_P_216_0_90,HEG3D,216,-0.00843484,6e-08,VMC,2022,-0.0084646,,CPU later,Next,,,,,,,
 HEG3D/bcc_27_P_27_0_0.2,HEG3D,27,44.18067,2e-05,VMC,2023,44.18224,,strong published value,,,,,,,,
 HEG3D/bcc_27_P_27_0_0.5,HEG3D,27,6.318704,2e-06,VMC,2023,6.319754,,strong published value,,,,,,,,
 HEG3D/bcc_27_P_27_0_1,HEG3D,27,1.261547,1e-06,VMC,2023,1.261975,,strong published value,,,,,,,,
@@ -180,14 +180,14 @@ HEG3D/bcc_27_P_27_0_5,HEG3D,27,-0.057691,4e-06,VMC,2023,-0.057702,,strong publis
 HEG3D/bcc_27_P_27_0_50,HEG3D,27,-0.014478,4e-06,VMC,2023,-0.0144918,,strong published value,,,,,"state, not entered",-0.0143831,8e-06,
 HEG3D/bcc_27_P_27_0_70,HEG3D,27,-0.010693,3e-06,VMC,2023,-0.0107118,,strong published value,,,,,"state, not entered",-0.0106344,4.5e-06,
 HEG3D/bcc_27_P_27_0_90,HEG3D,27,-0.008496,1e-06,VMC,2023,-0.0085137,,strong published value,,,,,"state, not entered",-0.0084179,4.8e-06,
-HEG3D/bcc_512_P_256_256_100,HEG3D,512,-0.00765566,9e-08,VMC,2022,-0.007679,,CPU later,Next,,,,claimed,,,
-HEG3D/bcc_512_P_256_256_125,HEG3D,512,-0.00623185,4e-08,VMC,2022,-0.00624652,,CPU later,Next,,,,claimed,,,
-HEG3D/bcc_512_P_256_256_80,HEG3D,512,-0.0093843,1e-07,VMC,2022,-0.0094232,,CPU later,Next,,,,claimed,,,
-HEG3D/bcc_512_P_256_256_90,HEG3D,512,-0.00843112,8e-08,VMC,2022,-0.0084611,,CPU later,Next,,,,claimed,,,
-HEG3D/bcc_512_P_512_0_100,HEG3D,512,-0.0076578,4e-07,VMC,2022,-0.0076795,,CPU later,Next,,,,claimed,,,
-HEG3D/bcc_512_P_512_0_125,HEG3D,512,-0.00623263,4e-08,VMC,2022,-0.00624666,,CPU later,Next,,,,claimed,,,
-HEG3D/bcc_512_P_512_0_80,HEG3D,512,-0.00938865,8e-08,VMC,2022,-0.0094226,,CPU later,Next,,,,claimed,,,
-HEG3D/bcc_512_P_512_0_90,HEG3D,512,-0.00843318,7e-08,VMC,2022,-0.0084605,,CPU later,Next,,,,claimed,,,
+HEG3D/bcc_512_P_256_256_100,HEG3D,512,-0.00765566,9e-08,VMC,2022,-0.007679,,CPU later,Next,,,,,,,
+HEG3D/bcc_512_P_256_256_125,HEG3D,512,-0.00623185,4e-08,VMC,2022,-0.00624652,,CPU later,Next,,,,,,,
+HEG3D/bcc_512_P_256_256_80,HEG3D,512,-0.0093843,1e-07,VMC,2022,-0.0094232,,CPU later,Next,,,,,,,
+HEG3D/bcc_512_P_256_256_90,HEG3D,512,-0.00843112,8e-08,VMC,2022,-0.0084611,,CPU later,Next,,,,,,,
+HEG3D/bcc_512_P_512_0_100,HEG3D,512,-0.0076578,4e-07,VMC,2022,-0.0076795,,CPU later,Next,,,,,,,
+HEG3D/bcc_512_P_512_0_125,HEG3D,512,-0.00623263,4e-08,VMC,2022,-0.00624666,,CPU later,Next,,,,,,,
+HEG3D/bcc_512_P_512_0_80,HEG3D,512,-0.00938865,8e-08,VMC,2022,-0.0094226,,CPU later,Next,,,,,,,
+HEG3D/bcc_512_P_512_0_90,HEG3D,512,-0.00843318,7e-08,VMC,2022,-0.0084605,,CPU later,Next,,,,,,,
 HEG3D/bcc_64_P_32_32_125,HEG3D,64,-0.0062378,1e-07,VMC,2022,-0.0062597,,CPU later,Next,,,,entered,-0.006239455485018,3.874315e-07,#359
 HEG3D/bcc_64_P_64_0_100,HEG3D,64,-0.0076803,2e-07,VMC,2022,-0.00769619,,CPU later,Next,,,,entered,-0.007696383,0.000000063,#457
 HEG3D/bcc_64_P_64_0_125,HEG3D,64,-0.00624309,3e-08,VMC,2022,-0.0062592,,CPU later,Next,,,,"state, not entered",-0.0062357,1e-06,
@@ -225,12 +225,12 @@ HEG3D/fcc_152_P_133_19_50,HEG3D,152,-0.0143617,3e-07,VMC,2022,-0.0144243,,CPU no
 HEG3D/fcc_152_P_133_19_60,HEG3D,152,-0.0121888,3e-07,VMC,2022,-0.012246,,CPU now,Q-15,,,,entered,-0.01225287,0.00000013,#618
 HEG3D/fcc_152_P_133_19_70,HEG3D,152,-0.010596,2e-07,VMC,2022,-0.0106479,,CPU now,Q-15,,,,entered,-0.01065157,0.00000011,#607
 HEG3D/fcc_152_P_133_19_80,HEG3D,152,-0.0093769,3e-07,VMC,2022,-0.0094245,,CPU now,Q-15,,,,claimed,,,
-HEG3D/fcc_169_P_169_0_30,HEG3D,169,-0.0224527,6e-07,VMC,2022,-0.0224795,,CPU now,Q-15,,,,claimed,,,
-HEG3D/fcc_169_P_169_0_40,HEG3D,169,-0.0175196,5e-07,VMC,2022,-0.0175515,,CPU now,Q-15,,,,claimed,,,
+HEG3D/fcc_169_P_169_0_30,HEG3D,169,-0.0224527,6e-07,VMC,2022,-0.0224795,,CPU now,Q-15,,,,"state, not entered",-0.02253485,0.00000018,
+HEG3D/fcc_169_P_169_0_40,HEG3D,169,-0.0175196,5e-07,VMC,2022,-0.0175515,,CPU now,Q-15,,,,"state, not entered",-0.01758342,0.00000015,
 HEG3D/fcc_169_P_169_0_50,HEG3D,169,-0.0143793,4e-07,VMC,2022,-0.0144154,,CPU now,Q-15,,,,entered,-0.01443504,0.00000037,#543
-HEG3D/fcc_169_P_169_0_60,HEG3D,169,-0.012208,3e-07,VMC,2022,-0.0122425,,CPU now,Q-15,,,,claimed,,,
-HEG3D/fcc_169_P_169_0_70,HEG3D,169,-0.0106158,3e-07,VMC,2022,-0.010647,,CPU now,Q-15,,,,"state, not entered",-0.0106553,1e-07,
-HEG3D/fcc_169_P_169_0_80,HEG3D,169,-0.0093933,3e-07,VMC,2022,-0.0094248,,CPU now,Q-15,,,,"state, not entered",-0.0094298,1e-07,
+HEG3D/fcc_169_P_169_0_60,HEG3D,169,-0.012208,3e-07,VMC,2022,-0.0122425,,CPU now,Q-15,,,,"state, not entered",-0.01225529,0.00000010,
+HEG3D/fcc_169_P_169_0_70,HEG3D,169,-0.0106158,3e-07,VMC,2022,-0.010647,,CPU now,Q-15,,,,"state, not entered",-0.01065506,0.00000009,
+HEG3D/fcc_169_P_169_0_80,HEG3D,169,-0.0093933,3e-07,VMC,2022,-0.0094248,,CPU now,Q-15,,,,"state, not entered",-0.00942985,0.00000008,
 HEG3D/fcc_178_P_89_89_100,HEG3D,178,-0.0076356,2e-07,VMC,2022,-0.00767661,,CPU now,Q-15,,,,entered,-0.00766595,8e-08,#363
 HEG3D/fcc_178_P_89_89_30,HEG3D,178,-0.0225404,4e-07,VMC,2022,-0.0226461,,CPU now,Q-15,,,,entered,-0.02264911,0.00000061,#545
 HEG3D/fcc_178_P_89_89_40,HEG3D,178,-0.0175445,6e-07,VMC,2022,-0.01762589,,CPU now,Q-15,,,,entered,-0.01763037,0.00000044,#546
@@ -256,7 +256,7 @@ HEG3D/fcc_184_P_161_23_40,HEG3D,184,-0.0175027,4e-07,VMC,2022,-0.0175701,,CPU no
 HEG3D/fcc_184_P_161_23_50,HEG3D,184,-0.0143616,3e-07,VMC,2022,-0.014422,,CPU now,Q-15,,,,entered,-0.01443600,0.00000013,#611
 HEG3D/fcc_184_P_161_23_60,HEG3D,184,-0.0121877,3e-07,VMC,2022,-0.012244,,CPU now,Q-15,,,,claimed,,,
 HEG3D/fcc_184_P_161_23_70,HEG3D,184,-0.0105942,2e-07,VMC,2022,-0.0106463,,CPU now,Q-15,,,,entered,-0.01065064,0.00000010,#623
-HEG3D/fcc_184_P_161_23_80,HEG3D,184,-0.0093734,3e-07,VMC,2022,-0.0094229,,CPU now,Q-15,,,,claimed,,,
+HEG3D/fcc_184_P_161_23_80,HEG3D,184,-0.0093734,3e-07,VMC,2022,-0.0094229,,CPU now,Q-15,,,,entered,-0.00942485,0.00000009,#645
 HEG3D/fcc_188_P_141_47_100,HEG3D,188,-0.007641,1e-07,VMC,2022,-0.00767704,,CPU now,Q-15,,,,"state, not entered",-0.0076677,1e-07,
 HEG3D/fcc_188_P_141_47_30,HEG3D,188,-0.0225381,5e-07,VMC,2022,-0.0226138,,CPU now,Q-15,,,,entered,-0.02262433,0.00000074,#557
 HEG3D/fcc_188_P_141_47_40,HEG3D,188,-0.0175518,5e-07,VMC,2022,-0.01761386,,CPU now,Q-15,,,,entered,-0.01762072,0.00000052,#558
@@ -271,8 +271,8 @@ HEG3D/fcc_216_P_189_27_60,HEG3D,216,-0.0121833,3e-07,VMC,2022,-0.0122417,,CPU no
 HEG3D/fcc_216_P_189_27_70,HEG3D,216,-0.010586,2e-07,VMC,2022,-0.0106436,,CPU now,Q-15,,,,entered,-0.01064577,0.00000009,#621
 HEG3D/fcc_216_P_189_27_80,HEG3D,216,-0.0093712,2e-07,VMC,2022,-0.0094211,,CPU now,Q-15,,,,claimed,,,
 HEG3D/fcc_226_P_113_113_100,HEG3D,226,-0.0076375,1e-07,VMC,2022,-0.0076755,,CPU now,Q-15,,,,entered,-0.00766518,0.00000007,#500
-HEG3D/fcc_226_P_113_113_30,HEG3D,226,-0.0225531,4e-07,VMC,2022,-0.0226358,,CPU now,Q-15,,,,entered,-0.02265734,0.00000065,#563
-HEG3D/fcc_226_P_113_113_40,HEG3D,226,-0.0175548,6e-07,VMC,2022,-0.01762088,,CPU now,Q-15,,,,entered,-0.01763086,0.00000053,#564
+HEG3D/fcc_226_P_113_113_30,HEG3D,226,-0.0226265,2.3e-07,VMC,2022,-0.0226358,,CPU now,Q-15,,,,entered,-0.02265734,0.00000065,#563
+HEG3D/fcc_226_P_113_113_40,HEG3D,226,-0.0175548,6e-07,VMC,2022,-0.01762088,,CPU now,Q-15,,,,entered,-0.01760851,0.00000019,#496
 HEG3D/fcc_226_P_113_113_50,HEG3D,226,-0.0143403,4e-07,VMC,2022,-0.0144151,,CPU now,Q-15,,,,entered,-0.01446102,0.00000032,#565
 HEG3D/fcc_226_P_113_113_60,HEG3D,226,-0.0122056,4e-07,VMC,2022,-0.0122608,,CPU now,Q-15,,,,entered,-0.01227244,0.00000019,#566
 HEG3D/fcc_226_P_113_113_70,HEG3D,226,-0.0105783,3e-07,VMC,2022,-0.0106371,,CPU now,Q-15,,,,entered,-0.01066603,0.00000017,#567
@@ -293,7 +293,7 @@ HEG3D/fcc_232_P_145_87_80,HEG3D,232,-0.0093482,3e-07,VMC,2022,-0.00941375,,CPU n
 HEG3D/fcc_244_P_183_61_100,HEG3D,244,-0.00764,1e-07,VMC,2022,-0.0076754,,CPU now,Q-15,,,,claimed,,,
 HEG3D/fcc_244_P_183_61_30,HEG3D,244,-0.0225369,5e-07,VMC,2022,-0.0226077,,CPU now,Q-15,,,,entered,-0.02261748,0.00000075,#624
 HEG3D/fcc_244_P_183_61_40,HEG3D,244,-0.0175366,6e-07,VMC,2022,-0.0176088,,CPU now,Q-15,,,,entered,-0.01761737,0.00000055,#625
-HEG3D/fcc_244_P_183_61_50,HEG3D,244,-0.0143394,3e-07,VMC,2022,-0.0144168,,CPU now,Q-15,,,,entered,-0.01444813,0.00000039,#626
+HEG3D/fcc_244_P_183_61_50,HEG3D,244,-0.0143394,3e-07,VMC,2022,-0.0144168,,CPU now,Q-15,,,,entered,-0.01443404,0.00000014,#613
 HEG3D/fcc_244_P_183_61_60,HEG3D,244,-0.012202,4e-07,VMC,2022,-0.0122585,,CPU now,Q-15,,,,entered,-0.01226633,0.00000022,#627
 HEG3D/fcc_244_P_183_61_70,HEG3D,244,-0.0105734,3e-07,VMC,2022,-0.0106399,,CPU now,Q-15,,,,entered,-0.01066230,0.00000020,#628
 HEG3D/fcc_244_P_183_61_80,HEG3D,244,-0.0093813,3e-07,VMC,2022,-0.0094298,,CPU now,Q-15,,,,entered,-0.00943594,0.00000015,#629
@@ -330,19 +330,19 @@ HEG3D/sc_14_P_7_7_0.7,HEG3D,14,1.51500656,0.0001272345,VMC,2026,,,strong publish
 HEG3D/sc_14_P_7_7_0.8,HEG3D,14,1.07090813,7.52593e-05,VMC,2026,,,strong published value,,patunz,,,entered,1.0688865,1.15e-05,#338
 HEG3D/sc_14_P_7_7_0.9,HEG3D,14,0.77542578,5.65335e-05,VMC,2026,,,strong published value,,patunz,,,entered,0.7736191,1.1e-05,#339
 HEG3D/sc_14_P_7_7_1,HEG3D,14,0.5688507143,1.428571429e-06,VMC,2026,0.5686911429,#204,strong published value,,,0.568680099086651,2.5110979352193684e-05,entered,0.5686485,7.9e-06,#340
-HEG3D/sc_14_P_7_7_10,HEG3D,14,-0.0552126,6e-07,VMC,2024,-0.055218,,strong published value,,,,,entered,-0.05527745,0.00000240,#456
+HEG3D/sc_14_P_7_7_10,HEG3D,14,-0.05527745,2.4e-06,VMC,2024,-0.055218,,strong published value,,,,,entered,-0.05527745,0.00000240,#456
 HEG3D/sc_14_P_7_7_100,HEG3D,14,-0.00773024,1.5e-08,VMC,2023,-0.007734295,,strong published value,,,,,"state, not entered",-0.007728553,1.591e-06,
 HEG3D/sc_14_P_7_7_15,HEG3D,14,-0.04086192857,1.428571429e-07,VMC,2026,,,strong published value,,,,,entered,-0.04092782,0.00000151,#433
 HEG3D/sc_14_P_7_7_2,HEG3D,14,-0.0084275,7.142857143e-07,VMC,2023,-0.0085325,#205,strong published value,,,-0.008545170089395945,1.279564163226955e-05,entered,-0.00856184750809388,1.373129575868486e-05,#602
 HEG3D/sc_14_P_7_7_20,HEG3D,14,-0.0324553,2e-07,VMC,2024,-0.03245785,,strong published value,,,,,"state, not entered",-0.032490732,1.144e-05,
-HEG3D/sc_14_P_7_7_3,HEG3D,14,-0.07338896,1.38984e-05,VMC,2026,-0.07352078164,,strong published value,,patunz,,,entered,-0.07429423,3e-06,#328
-HEG3D/sc_14_P_7_7_4,HEG3D,14,-0.08206512,1.02359e-05,VMC,2026,,,strong published value,,patunz,,,entered,-0.08283437,2.37e-06,#329
-HEG3D/sc_14_P_7_7_5,HEG3D,14,-0.079863,2.142857143e-07,VMC,2026,-0.079842,,strong published value,,,,,entered,-0.07995660,0.00000576,#454
+HEG3D/sc_14_P_7_7_3,HEG3D,14,-0.07429423,2.9999999999999997e-06,VMC,2026,-0.07352078164,,strong published value,,patunz,,,entered,-0.07429423,3e-06,#328
+HEG3D/sc_14_P_7_7_4,HEG3D,14,-0.08283437,2.3699999999999998e-06,VMC,2026,,,strong published value,,patunz,,,entered,-0.08283437,2.37e-06,#329
+HEG3D/sc_14_P_7_7_5,HEG3D,14,-0.0799566,5.76e-06,VMC,2026,-0.079842,,strong published value,,,,,entered,-0.07995660,0.00000576,#454
 HEG3D/sc_14_P_7_7_50,HEG3D,14,-0.01462631,6e-08,VMC,2024,-0.01462865,,strong published value,,,,,"state, not entered",-0.01461095,5.6e-07,
-HEG3D/sc_14_P_7_7_6,HEG3D,14,-0.07406686,7.0715e-06,VMC,2026,,,strong published value,,patunz,,,entered,-0.07459483,1.69e-06,#330
-HEG3D/sc_14_P_7_7_7,HEG3D,14,-0.06857833,5.8211e-06,VMC,2026,,,strong published value,,patunz,,,entered,-0.06904157,1.6e-06,#331
-HEG3D/sc_14_P_7_7_8,HEG3D,14,-0.06348305,4.6068e-06,VMC,2026,,,strong published value,,patunz,,,entered,-0.06390167,1.31e-06,#332
-HEG3D/sc_14_P_7_7_9,HEG3D,14,-0.05893701,3.4683e-06,VMC,2026,,,strong published value,,patunz,,,entered,-0.0593108,1.22e-06,#333
+HEG3D/sc_14_P_7_7_6,HEG3D,14,-0.07459483,1.6900000000000001e-06,VMC,2026,,,strong published value,,patunz,,,entered,-0.07459483,1.69e-06,#330
+HEG3D/sc_14_P_7_7_7,HEG3D,14,-0.06904157,1.6e-06,VMC,2026,,,strong published value,,patunz,,,entered,-0.06904157,1.6e-06,#331
+HEG3D/sc_14_P_7_7_8,HEG3D,14,-0.06390167,1.31e-06,VMC,2026,,,strong published value,,patunz,,,entered,-0.06390167,1.31e-06,#332
+HEG3D/sc_14_P_7_7_9,HEG3D,14,-0.0593108,1.22e-06,VMC,2026,,,strong published value,,patunz,,,entered,-0.0593108,1.22e-06,#333
 HEG3D/sc_162_P_81_81_1,HEG3D,162,0.5581,0.0002,VMC,1998,,,CPU now,Q-14,,,,entered,0.55508541,1.399e-05,#273
 HEG3D/sc_162_P_81_81_5,HEG3D,162,-0.07619,1.5e-05,VMC,1998,,,CPU now,Q-14,,,,entered,-0.07745514,1.91e-06,#272
 HEG3D/sc_19_P_19_0_1,HEG3D,19,1.0462415,2.5e-06,VMC,2023,1.046225,,strong published value,,,,,entered,1.0461433580292183,1.8797928392349657e-05,#527
@@ -382,11 +382,11 @@ HEG3D/sc_54_P_27_27_7.5,HEG3D,54,-0.06532462,2.4023e-06,VMC,2026,,,strong publis
 HEG3D/sc_7_P_7_0_1,HEG3D,7,1.1203575,3.5e-06,VMC,2023,1.1204,,strong published value,,,,,"state, not entered",1.1203491,1.9e-06,
 HEG3D/sc_7_P_7_0_10,HEG3D,7,-0.0531436,2.5e-07,VMC,2023,-0.053138,,strong published value,,,,,"state, not entered",-0.05311048,1.643e-05,
 HEG3D/sc_7_P_7_0_100,HEG3D,7,-0.007746545,1e-08,VMC,2023,-0.00774625,,strong published value,,,,,,,,
-HEG3D/sc_7_P_7_0_2,HEG3D,7,0.11085,1e-06,VMC,2023,0.110879,,strong published value,,,,,claimed,,,
+HEG3D/sc_7_P_7_0_2,HEG3D,7,0.11085,1e-06,VMC,2023,0.110879,,strong published value,,,,,"state, not entered",0.1108341,2.6e-06,
 HEG3D/sc_7_P_7_0_20,HEG3D,7,-0.03226895,1.5e-07,VMC,2023,-0.0322665,,strong published value,,,,,,,,
-HEG3D/sc_7_P_7_0_5,HEG3D,7,-0.0664225,5e-07,VMC,2023,-0.0664055,,strong published value,,,,,claimed,,,
+HEG3D/sc_7_P_7_0_5,HEG3D,7,-0.0664225,5e-07,VMC,2023,-0.0664055,,strong published value,,,,,"state, not entered",-0.0664295,1.7e-06,
 HEG3D/sc_7_P_7_0_50,HEG3D,7,-0.01466089,1.5e-08,VMC,2023,-0.0146604,,strong published value,,,,,,,,
-Heisenberg/honeycomb-7x7_98_P,Heisenberg,98,-0.5460126295575988,8.805477197157627e-07,VMC,2026,,,needs GPU,,scidis;yiannosste,,,,,,
+Heisenberg/honeycomb-7x7_98_P,Heisenberg,98,-0.54596707,4.1e-06,VMC,2026,,,needs GPU,,scidis;yiannosste,,,,,,
 Heisenberg/kagome-10x10_300_P,Heisenberg,300,-0.435947,3e-06,VMC,2026,,,needs GPU,,,,,,,,
 Heisenberg/kagome-12x12_432_P,Heisenberg,432,-0.435813,2e-06,VMC,2026,,,needs GPU,,,,,,,,
 Heisenberg/kagome-14x14_588_P,Heisenberg,588,-0.435749,2e-06,VMC,2026,,,needs GPU,,,,,,,,
@@ -398,8 +398,8 @@ Heisenberg/kagome-28x28_2352_P,Heisenberg,2352,-0.428711,1.2e-05,VMC,2018,,,CPU 
 Heisenberg/kagome-6x6_108_P,Heisenberg,108,-0.436788,4e-06,VMC,2026,-0.436072,,needs GPU,,,,,,,,
 Heisenberg/kagome-8x8_192_P,Heisenberg,192,-0.436252,3e-06,VMC,2026,-0.435633,,needs GPU,,,,,,,,
 Heisenberg/pyrochlore-2x2x2_128_P,Heisenberg,128,-0.49229,7e-05,VMC,2023,,,CPU now,X-pyrochlore-shuriken,,,,entered,-0.4926432,2.45e-05,#344
-Heisenberg/pyrochlore-2x2x3_48_P,Heisenberg,48,-0.5038641220384056,1.5434674072041137e-05,VMC,2026,,,CPU now,X-pyrochlore-shuriken,scidis,,,"state, not entered",-0.4945,,
-Heisenberg/pyrochlore-2x2x4_64_P,Heisenberg,64,-0.4924,0.0002,VMC,2021,,,CPU now,X-pyrochlore-shuriken,,,,entered,-0.49652747,3.68e-05,#183
+Heisenberg/pyrochlore-2x2x3_48_P,Heisenberg,48,-0.5028,0.00019999999999999998,VMC,2026,,,CPU now,X-pyrochlore-shuriken,scidis,,,"state, not entered",-0.4945,,
+Heisenberg/pyrochlore-2x2x4_64_P,Heisenberg,64,-0.4924,0.0002,VMC,2021,,,CPU now,X-pyrochlore-shuriken,,,,entered,-0.49837197712266,2.4530714034229208e-05,#659
 Heisenberg/pyrochlore-2x2x6_96_P,Heisenberg,96,-0.4917,0.0004,VMC,2021,,,CPU now,X-pyrochlore-shuriken,,,,entered,-0.49718378,2.82e-05,#245
 Heisenberg/pyrochlore-2x4x6_192_P,Heisenberg,192,-0.4915,0.0002,VMC,2021,,,CPU now,X-pyrochlore-shuriken,,,,entered,-0.49665709,0.0000237,#429
 Heisenberg/pyrochlore-3x3x3_108_P,Heisenberg,108,-0.4871,0.0001,VMC,,,,CPU now,X-pyrochlore-shuriken,,,,entered,-0.49098467,3.03e-05,#325
@@ -407,8 +407,8 @@ Heisenberg/pyrochlore-3x3x3_432_P,Heisenberg,432,-0.48851,3e-05,VMC,2023,,,CPU n
 Heisenberg/pyrochlore-4x4x4_1024_P,Heisenberg,1024,-0.4880021973,1.171875e-05,VMC,,,,CPU now,X-pyrochlore-shuriken,,,,,,,
 Heisenberg/pyrochlore-4x4x4_256_P,Heisenberg,256,-0.4855840457,2.889179688e-06,VMC,2026,,,CPU now,X-pyrochlore-shuriken,,,,entered,-0.49039275,0.00002106,#601
 Heisenberg/shuriken_216_P,Heisenberg,216,-0.437599537,9.953703704e-05,VMC,2021,,,CPU now,X-pyrochlore-shuriken,,,,entered,-0.43949113,1.28e-05,#343
-Heisenberg/shuriken_384_P,Heisenberg,384,-0.4371289062,0.0001,VMC,2021,,,CPU now,X-pyrochlore-shuriken,,,,"state, not entered",-0.43899,3e-05,
-Heisenberg/shuriken_96_P,Heisenberg,96,-0.4382598958,1.25e-05,VMC,2021,,#247,CPU now,X-pyrochlore-shuriken,,-0.439222,0.000043,entered,-0.43998185,1.62e-05,#246
+Heisenberg/shuriken_384_P,Heisenberg,384,-0.4371289062,0.0001,VMC,2021,,,CPU now,X-pyrochlore-shuriken,,,,entered,-0.439193935298841,0.000025873267593,#635
+Heisenberg/shuriken_96_P,Heisenberg,96,-0.4382598958,1.25e-05,VMC,2021,,#247,CPU now,X-pyrochlore-shuriken,,-0.439222,0.000043,entered,-0.44007762896036223,1.1509823187099028e-05,#633
 Heisenberg/square_1296_O,Heisenberg,1296,-0.657523,4e-06,VMC,2026,,,needs GPU,,,,,,,,
 Heisenberg/square_1600_O,Heisenberg,1600,-0.658657,4e-06,VMC,2026,,,needs GPU,,,,,,,,
 Heisenberg/square_1936_O,Heisenberg,1936,-0.659565,4e-06,VMC,2026,,,needs GPU,,,,,,,,
@@ -537,13 +537,13 @@ Hubbard/square_288_P_120_6,Hubbard,288,-0.91859,6e-05,VMC,2025,,,see HUBBARD.md,
 Hubbard/square_36_O_16_8,Hubbard,36,-0.6573063,,DMRG,2025,,,see HUBBARD.md,,,,,"state, not entered",-0.63778,0.00027,
 Hubbard/square_36_O_17_8,Hubbard,36,-0.5599001,,DMRG,2025,,,see HUBBARD.md,,,,,,,,
 Hubbard/square_36_P_12_4,Hubbard,36,-1.18477752,1.95e-05,VAFQMC,2026,-1.18525,,see HUBBARD.md,,Alex Kaplan / Devin;scidis,,,,,,
-Hubbard/square_36_P_24_4,Hubbard,36,0.14925612484316392,3.084126464644418e-05,VMC,2026,0.14809,#37,see HUBBARD.md,,scidis,0.14858133,0.0000207,entered,0.14856975704641698,8.048109748564678e-05,#604
+Hubbard/square_36_P_24_4,Hubbard,36,0.14858132999999998,2.0700000000000002e-05,VMC,2026,0.14809,#37,see HUBBARD.md,,Alex Kaplan / Devin;scidis,0.14858133,0.0000207,entered,0.14856975704641698,8.048109748564678e-05,#604
 Hubbard/square_400_P_175_8_t12_-0.2,Hubbard,400,-0.74382,1e-05,VMC,2026,,,see HUBBARD.md,,,,,,,,
 Hubbard/square_50_P_21_8,Hubbard,50,-0.823276,3.2e-05,VAFQMC,2023,,,see HUBBARD.md,,,,,"state, not entered",-0.820469,0.001028,
 Hubbard/square_576_P_252_8_t12_-0.2,Hubbard,576,-0.74585,1e-05,VMC,2026,,,see HUBBARD.md,,,,,,,,
 Hubbard/square_64_O_28_8,Hubbard,64,-0.69952,,VMC,2026,,,see HUBBARD.md,,,,,,,,
 Hubbard/square_64_O_31_8,Hubbard,64,-0.53226028,,DMRG,2025,,,see HUBBARD.md,,,,,,,,
-Hubbard/square_64_P_14_4,Hubbard,64,-1.07147806,1.02e-05,VMC,2026,-1.0718,,see HUBBARD.md,,Alex Kaplan / Devin;scidis,,,"state, not entered",-1.071452,0.000127,
+Hubbard/square_64_P_14_4,Hubbard,64,-1.07147806,1.02e-05,VMC,2026,-1.0718,,see HUBBARD.md,,Alex Kaplan / Devin;scidis,,,"state, not entered",-1.07114379,0.00005394,
 Hubbard/square_64_P_22_4,Hubbard,64,-1.1858080656276633,7.4408378379090314e-06,VMC,2026,-1.1858,,see HUBBARD.md,,Alex Kaplan / Devin;scidis,,,"state, not entered",-1.18489948,0.00008496,
 Hubbard/square_64_P_25_4,Hubbard,64,-1.1315206098273014,1.251228217540291e-05,VAFQMC,2024,-1.13253,,see HUBBARD.md,,Alex Kaplan / Devin;scidis,,,"state, not entered",-1.1311,0.0001,
 Hubbard/square_64_P_25_8,Hubbard,64,-0.91590336,4.57e-05,VMC,,-0.9252,,see HUBBARD.md,,Alex Kaplan / Devin;scidis,,,entered,-0.916452,0.000077,#421
@@ -553,9 +553,9 @@ Hubbard/square_64_P_28_8_t12_-0.2,Hubbard,64,-0.75058,1e-05,VMC,2026,,,see HUBBA
 Impurity/TB-DMFT_119,Impurity,119,-1307.564542,,DMRG,,,,see Q-07,,,,,,,,
 Impurity/TB-DMFT_309,Impurity,309,-3378.676237,,DMRG,,,,see Q-07,,,,,,,,
 Impurity/TB-DMFT-SOC_119,Impurity,119,-1305.390231,,DMRG,,,,see Q-07,,,,,,,,
-Impurity/TB-DMFT-SOC_19,Impurity,19,-219.766911,,DMRG,,,,see Q-07,,,,,,,,
+Impurity/TB-DMFT-SOC_19,Impurity,19,-219.766911,,DMRG,,,,see Q-07,,,,,entered,-219.76691104318792,,#641
 Impurity/TB-DMFT-SOC_309,Impurity,309,-3351.757359,,DMRG,,,,see Q-07,,,,,,,,
-J1J2/honeycomb-7x7_98_P_0.2,J1J2,98,-0.45394058317443,6.690054777514502e-06,VMC,2026,,,needs GPU,,scidis,,,,,,
+J1J2/honeycomb-7x7_98_P_0.2,J1J2,98,-0.4538,0.00039999999999999996,VMC,2026,,,needs GPU,,scidis,,,,,,
 J1J2/rectangular-8x16_128_PO_0.5,J1J2,128,-0.4955358281,,DMRG,2026,,,CPU later,Q-19,,,,entered,-0.4955444435,,#523
 J1J2/square_100_O_0.2,J1J2,100,-0.5651904701,,DMRG,2026,,,CPU now,Q-19,yiannosste,,,entered,-0.5653784881,,#587
 J1J2/square_100_O_0.3,J1J2,100,-0.536125,1e-05,VMC,2023,,,CPU later,Q-19,,,,entered,-0.5362268784,,#526
@@ -568,7 +568,7 @@ J1J2/square_100_P_0.1,J1J2,100,-0.631365,,VMC,2026,-0.608385,,needs GPU,,,,,"sta
 J1J2/square_100_P_0.2,J1J2,100,-0.592982,,VMC,2026,-0.59039,,needs GPU,,,,,,,,
 J1J2/square_100_P_0.3,J1J2,100,-0.556912,,VMC,2026,-0.533178,,needs GPU,,,,,,,,
 J1J2/square_100_P_0.4,J1J2,100,-0.524361,,VMC,2026,-0.51901,,needs GPU,,,,,"state, not entered",-0.524092,0.000029,
-J1J2/square_100_P_0.44,J1J2,100,-0.51273,,VMC,2022,,,needs GPU,,,,,"state, not entered",-0.512679,0.000021,
+J1J2/square_100_P_0.44,J1J2,100,-0.51273,,VMC,2022,,,needs GPU,,,,,"state, not entered",-0.51271426,0.00001344,
 J1J2/square_100_P_0.45,J1J2,100,-0.51001,1e-05,VMC,2013,-0.501,,needs GPU,,,,,"state, not entered",-0.509997,0.000028,
 J1J2/square_100_P_0.46,J1J2,100,-0.50744,,VMC,2023,,,needs GPU,,,,,"state, not entered",-0.507414,0.000020,
 J1J2/square_100_P_0.48,J1J2,100,-0.50231,,VMC,2023,,,needs GPU,,,,,"state, not entered",-0.502301,0.000016,
@@ -596,7 +596,7 @@ J1J2/square_144_P_0.48,J1J2,144,-0.50183,,VMC,2023,,,needs GPU,,,,,,,,
 J1J2/square_144_P_0.5,J1J2,144,-0.496989,,VMC,2023,,,needs GPU,,,,,,,,
 J1J2/square_144_P_0.52,J1J2,144,-0.49120333,3.31e-05,VMC,2026,,#154,needs GPU,,patunz,-0.49146086,0.0000167,entered,-0.49239760,0.0000122,#412
 J1J2/square_144_P_0.55,J1J2,144,-0.486068,1e-05,VMC,2023,,,needs GPU,,,,,entered,-0.48629389,0.0000342,#414
-J1J2/square_144_P_0.6,J1J2,144,-0.47715,,VMC,2023,,,needs GPU,,,,,,,,
+J1J2/square_144_P_0.6,J1J2,144,-0.47715,,VMC,2023,,,needs GPU,,,,,"state, not entered",-0.47678067,0.00006811,
 J1J2/square_196_P_0.4,J1J2,196,-0.52287,1e-05,VMC,2013,,,needs GPU,,,,,entered,-0.52316803,0.0000143,#417
 J1J2/square_196_P_0.44,J1J2,196,-0.512,,VMC,2022,,,needs GPU,,,,,"state, not entered",-0.511981,0.000016,
 J1J2/square_196_P_0.45,J1J2,196,-0.50899,1e-05,VMC,2013,,,needs GPU,,,,,entered,-0.50926781,0.0000155,#416
@@ -604,7 +604,7 @@ J1J2/square_196_P_0.46,J1J2,196,-0.50675,,VMC,2023,,,needs GPU,,,,,"state, not e
 J1J2/square_196_P_0.48,J1J2,196,-0.50159,,VMC,2023,,,needs GPU,,,,,"state, not entered",-0.501570,0.000019,
 J1J2/square_196_P_0.5,J1J2,196,-0.49674,,VMC,2023,,,needs GPU,,,,,"state, not entered",-0.49668,5e-05,
 J1J2/square_196_P_0.55,J1J2,196,-0.48581,,VMC,2023,,,needs GPU,,,,,entered,-0.48593833,0.0000235,#418
-J1J2/square_196_P_0.6,J1J2,196,-0.47678,,VMC,2023,,,needs GPU,,,,,"state, not entered",-0.476846,0.000053,
+J1J2/square_196_P_0.6,J1J2,196,-0.47678,,VMC,2023,,,needs GPU,,,,,entered,-0.477032779620563,0.000012331363219,#634
 J1J2/square_256_P_0.44,J1J2,256,-0.51188,,VMC,2022,,,needs GPU,,,,,,,,
 J1J2/square_256_P_0.45,J1J2,256,-0.5088627,1.44e-05,VMC,2026,,,needs GPU,,jquesnelle;scidis,,,entered,-0.50912092,0.0000116,#461
 J1J2/square_256_P_0.46,J1J2,256,-0.50662,,VMC,2023,,,needs GPU,,,,,,,,
@@ -640,12 +640,12 @@ J1J2/square_64_P_0.7,J1J2,64,-0.522091,,VMC,2026,,,needs GPU,,,,,"state, not ent
 J1J2/square_64_P_0.8,J1J2,64,-0.57731,,VMC,2026,,,needs GPU,,,,,"state, not entered",-0.573950,0.000095,
 J1J2/square_64_P_0.9,J1J2,64,-0.637518,,VMC,2026,,,needs GPU,,,,,"state, not entered",-0.633416,0.000104,
 J1J2/square_64_P_1,J1J2,64,-0.700508,,VMC,2026,,,needs GPU,,,,,"state, not entered",-0.696306,0.000129,
-J1J2/triangular_100_P_0.125,J1J2,100,-0.510976167162181,1.671491768221365e-05,VMC,2026,,,needs GPU,,scidis,,,"state, not entered",-0.510630,0.000111,
+J1J2/triangular_100_P_0.125,J1J2,100,-0.510721,5e-06,VMC,2026,,,needs GPU,,scidis,,,"state, not entered",-0.510630,0.000111,
 J1J2/triangular_108_P_0.125,J1J2,108,-0.51268,9e-05,VMC,2023,,,needs GPU,,,,,,,,
 J1J2/triangular_144_P_0.125,J1J2,144,-0.51218,9e-05,VMC,2023,,,needs GPU,,,,,,,,
 J1J2/triangular_196_P_0.125,J1J2,196,-0.510245,7e-06,VMC,2016,,,needs GPU,,,,,entered,-0.51042676,3.72e-05,#326
 J1J2/triangular_400_P_0.125,J1J2,400,-0.507056,3e-06,VMC,2016,,,needs GPU,,,,,entered,-0.509561,0.000127,#327
-J1J2/triangular_64_P_0.125,J1J2,64,-0.512511856662462,2.3529305915605084e-05,VMC,2026,,,needs GPU,,scidis,,,,,,
+J1J2/triangular_64_P_0.125,J1J2,64,-0.51195,4e-06,VMC,2026,,,needs GPU,,scidis,,,,,,
 ShastrySutherland/square_100_P_J0.8_Jd1,ShastrySutherland,100,-0.449342,4e-06,VMC,2025,,,needs GPU,,,,,,,,
 ShastrySutherland/square_144_P_J0.7_Jd1,ShastrySutherland,144,-0.38359354,1.82e-05,VMC,2026,,,needs GPU,,yiannosste,,,,,,
 ShastrySutherland/square_144_P_J0.8_Jd1,ShastrySutherland,144,-0.449078,,VMC,2025,,,needs GPU,,,,,,,,
@@ -675,11 +675,11 @@ TFIsing/square_441_O_3.5,TFIsing,441,-3.64873,,full update,2014,,,CPU later,Q-19
 TFIsing/square_441_O_4,TFIsing,441,-4.12694,,full update,2014,,,CPU later,Q-19,,,,"state, not entered",-4.12693828,2.2675737e-08,
 TFIsing/square_64_P_3.05,TFIsing,64,-3.241642,2e-06,VMC,2024,,,strong published value,,,,,"state, not entered",-3.24164594,3.125e-07,
 tJ/rectangular-4x8_32_O_h4_J0.4,tJ,32,-0.5921438541,,DMRG,2026,,,CPU later,Q-19,yiannosste,,,entered,-0.5922910583,,#335
-tJ/rectangular-6x16_96_PO_h8_J0.35,tJ,96,-0.5470833333,,DMRG,2001,,,CPU later,Q-19,,,,"state, not entered",-0.547486,0.000015,
+tJ/rectangular-6x16_96_PO_h8_J0.35,tJ,96,-0.5470833333,,DMRG,2001,,,CPU later,Q-19,,,,"state, not entered",-0.547707,0.000008,
 tJ/rectangular-6x8_48_O_h6_J0.4,tJ,48,-0.6062777596,,DMRG,2026,,,CPU later,Q-19,yiannosste,,,entered,-0.6075265570,,#334
 tJ/rectangular-8x10_80_O_h10_J0.4,tJ,80,-0.6178,1e-05,VMC,2020,,,CPU later,Q-19,,,,"state, not entered",-0.60188,,
 tJ/rectangular-8x12_96_O_h12_J0.4,tJ,96,-0.62188,1e-05,VMC,2020,,,CPU later,Q-19,,,,claimed,,,
 tJ/square_144_O_h18_J0.4,tJ,144,-0.63032,1e-05,VMC,2020,,,CPU later,Q-19,,,,,,,
-tJ/square_64_O_h1_J0.333333,tJ,64,-0.3800989583,,DMRG,2026,,,CPU later,Q-19,,,,claimed,,,
+tJ/square_64_O_h1_J0.333333,tJ,64,-0.3800989583,,DMRG,2026,,,CPU later,Q-19,,,,"state, not entered",-0.3801103,0.0000029,
 tJ/square_64_O_h8_J0.4,tJ,64,-0.61212,2e-05,VMC,2020,,,CPU later,Q-19,,,,entered,-0.6125058783,,#603
 tJ/square_64_P_h14_J0.2,tJ,64,-0.6917087460187626,2.4510922222338145e-05,Power-Lanczos,2001,,,taken,,scidis,,,,,,

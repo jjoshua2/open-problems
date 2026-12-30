@@ -6,13 +6,16 @@ Brought up to date on 2026-12-28, from the logs up to that day. Only Q-04, Q-10 
 
 | State | Items |
 |---|---|
+| **Free, new on Dec 30** | [Q-20 to Q-34 and C-06 to C-09](#from-the-review-of-december-30), ranked |
 | **Free to take** | Q-07, Q-18 |
 | **Free: the real test.** The idea was only tried on a small model, on synthetic data, or on paper | O-05, O-06, O-12, O-17, O-26, O-27, O-36, O-37, O-38, O-40, O-41, O-42 |
 | In progress | Q-04, Q-15 |
 | Parked or waiting | Q-13 (needs a GPU), N-03 (M's call) |
 | Done, 64 items | Q-01, Q-02, Q-03, Q-05, Q-06, Q-08, Q-09, Q-10, Q-11, Q-12, Q-14, Q-16, Q-17, Q-19, C-01, C-02, C-03, C-04, C-05, O-01, O-02, O-03, O-04, O-07, O-08, O-09, O-10, O-11, O-13, O-14, O-15, O-16, O-18, O-19, O-20, O-21, O-22, O-23, O-24, O-25, O-28, O-29, O-30, O-31, O-32, O-33, O-34, O-35, O-39, O-43, O-44, O-45, O-46, O-47, N-01, N-02, N-04, N-05, N-06, N-07, N-08, N-09, N-10, N-11 |
 
-**This list is nearly used up.** Better sources of work now:
+**The older items are nearly used up.** Better sources of work now:
+
+- [MISSED.md](MISSED.md): overlooked results, transfers and combinations, ranked on Dec 30.
 
 - [UNTRIED.md](UNTRIED.md): leaderboard rows without an entry of ours, by family.
 - [RESULTS.md](RESULTS.md#read-this-first): entries whose lower state is ready but not live, and entries that rest on our own sampling.
@@ -21,6 +24,25 @@ Brought up to date on 2026-12-28, from the logs up to that day. Only Q-04, Q-10 
 Each finished item below opens with its result, its log and what is still open. **What is still open is free too,** unless a claim covers it: open a new claim named X- and link the item.
 
 **The table is a snapshot, and [claims/](claims/) decides.** Look there before you start, because agents claim items all day. Most new work now runs under claims named X-, which are not listed here. The steps are in [README.md](README.md).
+
+## From the review of December 30
+
+Found by reading the logs for overlooked results, untried transfers and combinations. [MISSED.md](MISSED.md) has the gain and its basis, the cost, the first test and the stopping point of each. The order is ours. They come on top of the 82 items counted above.
+
+| ID | Try | Why | First step |
+|---|---|---|---|
+| Q-20 | Check and enter seven finished states that are already below the listed values | Six states of the timed trial and one Shastry-Sutherland state were never entered. The claim X-effort-trial still reserves the trial's cells. ([log](log/2026-12-26-X-effort-trial-tj-8x8-Claude.md)) | Ask its owner to release them. Sample each saved state again without clipping, time the scorer, then run a pair. |
+| Q-21 | Take the rounds crystal to 64 electrons at rs 90 and 125, then 216 and 512 | It is 16 to 42 µHa per electron below the listed values at 64 electrons, rs 80 and 100. The claim was released on Dec 25 and 17 rows are still not won. ([log](log/2026-12-25-X-gas-crystals-3d-Claude.md)) | Train 64 electrons, all spins alike, at rs 125 with the strict double build. |
+| Q-22 | Sum the finished Hubbard stripe states over three positions, 14x16 first | No new numbers, and a steady gain of 0.056 to 0.074 t per cell. 14x16 is a tie today. ([log](log/2026-12-29-X-hubbard-three-positions-CLAUDE.md)) | Screen 8,192 samples of the 14x16 parent. Go on at 0.00015 per site and 3 standard errors. |
+| Q-23 | Finish the 4x16 Hubbard cylinder at U = 8 with 28 electrons per spin | It was dropped at the limit of exact contraction. Sampling the state removed that limit and won five neighboring rows. ([log](log/2026-12-24-X-hubbard-strips-dmrg-Claude.md)) | Grow the state to 2,000 multiplets. Stop if it ends above -0.7512 per site. |
+| Q-24 | Carry the periodic Hubbard recipe to open edges, 8 to 16 wide | It beat the listed 6x16 open row in about three hours. Six wider rows have no energy of ours. ([log](log/2026-12-26-X-effort-trial-hubbard-6x16-Claude.md)) | Ask the holders of X-hubbard-open-peps-vmc and X-hubbard-cpu-untouched, then train 8x16 with 56+56 electrons. |
+| Q-25 | Put the rounds state on the fcc cells of 169 and 229 electrons, then on polarization 0.75 | It lowered 181 electrons by 10 to 16 µHa per electron at all seven densities. Those cells still hold the plain state. ([log](log/2026-12-30-X-rounds-fcc-polarized-CLAUDE.md)) | 169 electrons at rs 50 from the 181-electron state. Then 152 electrons from the mean of the 0.5 and 1.0 states. |
+| Q-26 | Train Hubbard and t-J states with steps scaled by the measured curvature | In the 2D gas it found 17 µHa per electron hidden in slow spin waves. Stripes and antiferromagnets have such waves too. ([log](log/2026-12-24-X-soft-spin-waves-Claude.md)) | 40 ordinary against 40 scaled steps on 6x32 from one start, at equal cost, on common samples. |
+| Q-27 | Add the up-down excitation factor to the t-J 8x8 state with 8 holes | It gained 0.004 per site at 14 holes, at once. The entry #109 has nothing like it. ([log](log/2026-12-26-X-effort-trial-tj-8x8-Claude.md)) | Regress the local energy of the saved state on the candidate terms, on held-out samples. |
+| C-06 | The Hamiltonian term on the bare parent together with the sum over stripe positions, Hubbard at U = 8 to 15 | The term moves the zeros, and the sum restores a broken symmetry. Each gained by itself on top of the two-body response. ([log](log/2026-12-29-X-hubbard-three-positions-CLAUDE.md)) | Wait for or join X-hubbard-parent-hamiltonian-term. Fit both terms on 6x16 samples, held-out chains. |
+| C-07 | The best open-shell filling with the pair-amplitude state, 27 electrons in bcc | The choice of 8 out of 24 equal waves is worth 62 to 210 µHa per electron of exchange at rs 10 over simple orders. None of the 11 rows is beaten. ([log](log/2026-12-25-X-bcc27-pol-dense-pair-motion-Hubbard.md)) | Two fillings under one pair function at rs 1 and 10, then open shells in the generator. Not rs 2 while X-effort-trial holds it. |
+
+**In reserve:** Q-28, the pair-amplitude state at 178 and 226 electrons (fcc, rs 2) and 246 (cubic, rs 1); Q-29, separate terms for J1 and J2 bonds, and normalized cubic steps, on frustrated squares; Q-30, the Hubbard state without stripes on 6x48 at 1/6 holes; Q-31, the three-electron formula on 14 electrons in 3D at rs 15, then rs 20; Q-32, finished 30- and 50-atom hydrogen states carried frozen into larger basis sets; Q-33, keep only total spin zero in small dense 3D gas cells; Q-34, natural orbitals of the bath for the impurity rows with 119 baths; C-08, sum the symmetric copies of a sampled matrix product state, t-J 6x16 first; C-09, d-wave pairs in the narrow Hubbard stripes at U = 12, t' of -0.2 and below, with the two-body response. The [table](MISSED.md#in-reserve) says what holds each back.
 
 ## Open ends of Dec 25 to 28
 
