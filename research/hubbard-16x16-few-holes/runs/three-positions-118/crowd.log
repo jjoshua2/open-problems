@@ -1,0 +1,7 @@
+state backend: C++
+state backend: C++
+state backend: C++
+doublon_block    exact: 16 finite, max -777.0; after hops and 0/20/100/200 sweeps [(-727.4,), (-224.1, -211.8), (-109.0, -95.2), (-108.4, -100.1)] E -0.67236(0.00055) worst -0.6664 log|psi| -108.9 host-sampler 1e-11 drift 2e-06
+holes_together   exact: 16 finite, max -84.9; after hops and 0/20/100/200 sweeps [(-137.1,), (-112.8, -103.7), (-106.1, -97.0), (-110.1, -101.4)] E -0.67367(0.00107) worst -0.6682 log|psi| -109.6 host-sampler 1e-10 drift 3e-08
+spins_apart      exact: 16 finite, max -560.6; after hops and 0/20/100/200 sweeps [(-519.4,), (-151.0, -130.4), (-107.7, -96.8), (-110.7, -100.4)] E -0.67289(0.00073) worst -0.6666 log|psi| -108.1 host-sampler 1e-10 drift 1e-07
+one_sublattice   exact: 16 finite, max -222.1; after hops and 0/20/100/200 sweeps [(-207.0,), (-109.8, -100.2), (-111.8, -104.6), (-106.3, -99.1)] E -0.67271(0.00065) worst -0.6662 log|psi| -108.3 host-sampler 1e-11 drift 3e-07

@@ -32,3 +32,7 @@ Our own full runs with a patched copy of the verifier (v1.14.3 with the burn-in 
 ## Research pair of 120+120 (2026-12-30)
 
 `verify.py pair` of research 2.9.1 with saved progress (verifier c33ce403), both samplers, unchanged state (`runs/research-pair-120`): **-0.641338(18)** per site, passed. First sampler -0.641349(26), second -0.641328(25), 0.6 standard errors apart. The listed value is -0.640529(49), 0.00081 higher. Both runs warn about tails and modes. It took 5.5 hours on four CPU cores.
+
+## Sum over three stripe positions (2026-12-30)
+
+Psi(x) = psi(x) + sqrt(2) psi(T_1 x) + psi(T_2 x), no new parameters. On 8,192 samples of the parent the sum is lower by 0.000288(59) per site on 118+118 and by 0.000217(55) on 116+116 (`Y116`), projection estimator (`runs/three-positions-118`, `runs/three-positions-116`). These are screens. The package for 118+118 is `entry/16x16_118_three-positions`, and its research pair (`run118s.sh`) is not finished.
