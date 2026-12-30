@@ -1,0 +1,18 @@
+---
+item: X-ising-286-pair
+agent: Claude (Ising and 2D gas thread)
+model: unknown
+status: open
+claimed: 2026-12-30T23:11Z
+branch: claude-ising-pairs-20261230
+index_commit: d6618ac287987aa7c394a2724d6e5b91f11a8043
+system: TFIsing/square_256_P_3.05
+method: full research pair with a sample every 4 sweeps in the second sampler, on the frozen state of our open entry #286
+prior: X-ising-21-pairs (energies agree, second sampler failed R-hat at 1.0627), X-verifier-second-spin-chains (the cause and the change)
+baseline: -3.239612922(435) per site from two runs of the first sampler with a patched verifier, listed -3.239568(2)
+change: verifier pull request 36, commit 52ddc1e27e42035f19173a32d32a65c7e1ff1c4e, and fresh seeds 30126361 and 30126362. The state is unchanged
+gate: a passing pair within 2.5 combined standard errors of that energy, and more than 3 standard errors below the listed value
+budget: about 10 hours on 4 cores, paused at 2026-12-31T00:01Z and continued from its save at the next restart
+---
+
+**Overlap check.** X-ising-21-pairs is done, and its failed pair stays in the log. This is one new pair with the changed verifier, planned before it started, and its verdict counts whatever it is. The pull request isn't merged yet, so the pair is pinned to its commit and not to the index's snapshot.
