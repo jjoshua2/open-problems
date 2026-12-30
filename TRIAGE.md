@@ -1,12 +1,15 @@
 # Should we run this again?
 
 **Gas rounds.** Check [the compiler audit and retry queue](audit/heg113/PRECISION.md)
-before reusing a failure. Read the [fresh E-436 test](audit/bcc64/README.md)
-before trying another BCC move. A fourth round cleared its paired research
-gate. Keep its weights and check tails. Park the single linear order step. The next untouched comparison in the
-queue is the 136-electron FCC lift law in E-437. Search successful
-experiments for abandoned variants. The similarly named capped
-and pair-motion F entries have different implementations.
+before reusing a failure. [Test the local FCC binary](audit/gas-transfer/COMPILER.md).
+Read the [fresh E-436 test](audit/bcc64/README.md) and the
+[controlled transfer](audit/gas-transfer/README.md). Keep the full BCC 64
+round at rs 80 and check absolute tails. Park the single linear order step.
+At rs 100 try a density-specific joint refit against a matched control.
+In E-437 the new FCC 136 refit failed a compressed-pair kinetic check
+and concentrated on six effective training observations. Resolve the
+numerics and constrain the step before spending another test bank. Search successful experiments for abandoned variants.
+The similarly named capped and pair-motion F entries have different implementations.
 
 Search the cell, then the method. Look for the closest success as well as the closest failure. Start from the research-index worktree after pulling.
 

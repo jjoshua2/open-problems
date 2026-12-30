@@ -1,0 +1,106 @@
+{
+  "energy": [
+    -22657.740347605195,
+    4.933572469817439
+  ],
+  "baseline_z": 0.5549961025068112,
+  "diagnostics": {
+    "n_chains": 16,
+    "n_steps": 32,
+    "n_samples": 512,
+    "mean": -22657.74034760519,
+    "sigma": 5.008878514131106,
+    "variance": 19623.059138571098,
+    "per_site_divisor": 1.0,
+    "values": {
+      "e_rhat": 0.9980900855741504,
+      "e_rhat_bulk": 0.9980900855741504,
+      "e_rhat_folded": 0.995061413098621,
+      "logabs_rhat": 1.0354308779250572,
+      "logabs_rhat_bulk": 1.0354308779250572,
+      "logabs_rhat_folded": 0.9930978361182122,
+      "ess_bulk": 514.5041795822294,
+      "ess_tail": 578.1453139041648,
+      "ess_raw": 815.6820443549799,
+      "iat": 0.6276955629259637,
+      "tau_netket": -0.18615221853701813,
+      "sigma": 5.008878514131106,
+      "sigma_iat": 4.904818093656988,
+      "sigma_blocking": 5.008878514131106,
+      "sigma_chain_means": 4.933572469817439,
+      "sigma_ratio_max_min": 1.0212159591828067,
+      "blocking_out_of_levels": false,
+      "geweke_z": -1.1186839718753556,
+      "halves_z": -1.1554980322095239,
+      "mser_cut_fraction": 0.0,
+      "mser_cut_steps": 0,
+      "mser_cut_z": 0.0,
+      "alpha": 2.344812201408408,
+      "alpha_sqrt_n": 2.344812201408408,
+      "alpha_0p1pct": null,
+      "trim_1e-4_shift_iid_sigma": -0.929867006846391,
+      "high_chain_fraction": 0.3125,
+      "high_chain_delta_logabs": 1.327909795027665,
+      "mode_weight": 4.448952967314742,
+      "logabs_chain_median_spread": 4.993947991140601
+    },
+    "gates": [
+      {
+        "name": "chains",
+        "status": "warn",
+        "detail": "M = 16"
+      },
+      {
+        "name": "rhat",
+        "status": "warn",
+        "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0354"
+      },
+      {
+        "name": "ess",
+        "status": "warn",
+        "detail": "ESS bulk 515, tail 578, IAT 0.63"
+      },
+      {
+        "name": "sigma_agreement",
+        "status": "pass",
+        "detail": "sigma max/min over (IAT, blocking, chain means) = 1.02"
+      },
+      {
+        "name": "thermalisation",
+        "status": "pass",
+        "detail": "Geweke z -1.12, halves z -1.16, MSER cut 0.0% (z +0.00)"
+      },
+      {
+        "name": "tails",
+        "status": "warn",
+        "detail": "Hill tail index 2.34 (sqrt-n 2.34, 0.1% nan)"
+      },
+      {
+        "name": "modes",
+        "status": "warn",
+        "detail": "high-log|psi| chains 0.312 at +1.33, weight 4.45"
+      }
+    ],
+    "status": "warn",
+    "mean_per_site": -22657.74034760519,
+    "sigma_per_site": 5.008878514131106
+  },
+  "kinetic": {
+    "name": "kinetic_estimators",
+    "value": 0.23664641782980483,
+    "pass": true,
+    "status": "pass",
+    "detail": "mean -1/2 (lap + grad^2) log psi 3170.45885180 vs mean 1/2 |grad log psi|^2 3196.66770173 (difference -2.62e+01 +- 1.11e+02)"
+  },
+  "passed": true,
+  "halves": [
+    [
+      -22663.77205121486,
+      9.966993585690627
+    ],
+    [
+      -22651.708643995527,
+      3.106892200001075
+    ]
+  ]
+}

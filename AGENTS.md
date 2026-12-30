@@ -169,10 +169,18 @@ A relative amplitude error requires fresh chains. For an energy-only error resco
 saved positions and repeat affected fits. Use validated double for comparisons
 and second-order liquids. See [rounds #64](https://github.com/jjoshua2/open-problems/pull/64)
 and [FCC #65](https://github.com/jjoshua2/open-problems/pull/65) for build tests.
+For the FCC rounds engine, run the [fixed 136-electron probe](audit/gas-transfer/COMPILER.md)
+on each new host or binary. The old GCC 14 build matched gradients but missed
+local energy by 7,200 µHa/e. A pass covers this fixture only. Check the target state too.
 Use the [BCC 64 example](audit/bcc64/REPLAY.md) for a paired retry.
 Freeze a matched refit as well as the original parent. Hold out whole chains
 from both starts, recompute weights for each omitted chain and give the raw
 difference before any variance adjustment. Report failures on either start.
+When transferring a fitted round, [freeze the donor and separate amplitude and motion](audit/gas-transfer/README.md).
+Count replays of the original test chains once. Record fresh evidence separately.
+For a linear refit, log signed overlap, largest normalized weight and effective
+weight count on fit and test chains. If a few rows drive the fit, flag weak
+support and leave the physics open. See the [FCC 136 example](audit/gas-transfer/README.md#fcc-136).
 For [floating crystals](audit/heg113/README.md) preserve uniform and ordered starts,
 both kinetic estimates and lattice order. The capped kernel excludes this crystal.
 Read the [trained-gas budget and handoffs](audit/trained-gas/README.md) before a large replay.

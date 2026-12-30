@@ -2,7 +2,7 @@
 item: X-fcc136-compiler
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-30T00:56Z
 branch: gas-fourth-transfer
 index_commit: b42f2317fa00593a24ddf1d14dd0b09c1b9ac9f5
@@ -17,3 +17,5 @@ budget: At most 14 GCC builds on 3 fixed configurations plus up to 5 additional 
 
 This is a build diagnosis. Claude owns the larger FCC recheck on another machine.
 The separate lift-law test owns the fresh 136 chains. No production data enter this comparison.
+
+**Closed 2026-12-30 UTC.** Four builds failed despite matching signs and gradients. Use the fixed probe on each machine. [Log and evidence](../log/2026-12-30-X-fcc136-compiler-Codex.md).

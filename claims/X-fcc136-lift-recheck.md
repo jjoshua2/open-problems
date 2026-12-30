@@ -2,7 +2,7 @@
 item: X-fcc136-lift-recheck
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-30T00:06Z
 branch: gas-fourth-transfer
 index_commit: 07d3891a3d63a0c6b258f5c7814400659da2b6a0
@@ -29,3 +29,5 @@ warnings, failures and chain sensitivity. Use one untrimmed solve for the 12
 coefficients plus the constant with ridge 0.001. No tuning, shrinking or second
 fit after looking at the test bank. Use the raw paired change and a delete-one-
 chain error. Stop at the time cap if needed.
+
+**Closed 2026-12-30 UTC.** The parent passed. The refit failed a compressed-pair check and had poor overlap. No physics verdict. [Log and evidence](../log/2026-12-30-X-fcc136-lift-recheck-Codex.md).

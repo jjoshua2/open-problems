@@ -1,4 +1,4 @@
-"""BCC64 polarized rs80. All positions are in bohr. Rebuild fresh chains from seeds."""
+"""BCC64 polarized, rs80 by default. All positions are in bohr. Rebuild fresh chains from seeds."""
 
 import hashlib
 import sys
@@ -28,27 +28,34 @@ P = dict(np.load(path, allow_pickle=False))
 def measures(E, p, x):
     e, l, s, lap, g = E.energy(p, x)
     order = (
-        abs(np.exp(1j * (x.reshape(-1, 64, 3) / 80) @ p["order"][:, :3].T).mean(1)) ** 2
+        abs(np.exp(1j * (x.reshape(-1, 64, 3) / E.rs) @ p["order"][:, :3].T).mean(1)) ** 2
     ).mean(1)
     r = np.stack(
-        (e * 1e6 / 64, l, -(lap + g) * 1e6 / (2 * 64 * 80**2), g * 1e6 / (2 * 64 * 80**2), order),
+        (
+            e * 1e6 / 64,
+            l,
+            -(lap + g) * 1e6 / (2 * 64 * E.rs**2),
+            g * 1e6 / (2 * 64 * E.rs**2),
+            order,
+        ),
         axis=-1,
     )
     assert np.isfinite(r).all() and (np.abs(s) == 1).all()
     return r
 
 
-def sample(tag, p, seed, n, blocks, plain=1400, burn=500):
+def sample(tag, p, seed, n, blocks, plain=1400, burn=500, *, instance=I):
     t = time.monotonic()
-    E = Engine(I, p, "double")
+    E = Engine(instance, p, "double")
+    assert E.n == E.nup == 64 and E.dim == 3 and instance["lattice"] == "bcc"
 
     def report(*args):
         print(tag, *args, round(time.monotonic() - t, 2), flush=True)
 
     rng = np.random.default_rng(seed)
-    z = rng.normal(size=(n // 2, 64, 3)) * 0.8 / 80**0.25 + lattice_of(I)[1]
+    z = rng.normal(size=(n // 2, 64, 3)) * 0.8 / E.rs**0.25 + lattice_of(instance)[1]
     u = rng.random(size=(n // 2, 64, 3)) * E.cell.box
-    x = 80 * np.concatenate([z, u]).reshape(n, 192)
+    x = E.rs * np.concatenate([z, u]).reshape(n, 192)
     warm = []
 
     def show(kind, j, width, acc):
@@ -65,7 +72,7 @@ def sample(tag, p, seed, n, blocks, plain=1400, burn=500):
         width *= np.exp(ac - 0.45)
         if j in (50, 400, 800, plain):
             show(0, j, width, ac)
-    tau = 0.05 * 80**1.5 / 4
+    tau = 0.05 * E.rs**1.5 / 4
     for j in range(10, burn + 1, 10):
         x, _, ac = step(x, tau, 10, 1)
         tau *= np.exp(ac - 0.6)
