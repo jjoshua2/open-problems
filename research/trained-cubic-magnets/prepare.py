@@ -49,3 +49,28 @@ replace("double y=direct ? r*f2/F : f2/F/z;", """
     double y=direct ? r*ratio : ratio/z;""")
 replace("q[4]=local(s,a,nr,h,weight,o,F,V,basis+sample,st);","q[4]=0;")
 pl.Path('bridge.cpp').write_text(s)
+# Make the already computed H^2 contractions available to the cubic host.
+# This is separate from the timing experiment in spin.so.
+s=pl.Path('fused.hpp').read_text()
+replace('static Obs2 evaluate_all(const State &s) {','static Obs2 evaluate_all(const State &s, double *transport=nullptr) {')
+replace('o.W-=.5*J*(.5*D+p[s.slot[i]]*diag);','''o.W-=.5*J*(.5*D+p[s.slot[i]]*diag);
+        if(transport) {
+            int v=s.slot[i];
+            const double *x=s.blk(j), *y=x+N;
+            double t0=0,t1=0,t2=0,t3=0,z=0;
+            // (M Y)_ji, (P Y2)_ji. Y=sum g adj(M_kl) M_k*.
+            #pragma omp simd reduction(+:t0,t1,t2,t3)
+            for(int k=0;k<N;k++) {
+                const double *q=w.Y.data()+k*N+2*v;
+                t0+=x[k]*q[0]; t1+=x[k]*q[1];
+                t2+=y[k]*q[0]; t3+=y[k]*q[1];
+            }
+            #pragma omp simd reduction(+:z)
+            for(int k=0;k<n;k++) z+=p[k]*w.Y2[k*n+v];
+            double tr=y[2*v+1]*t0-x[2*v+1]*t2-y[2*v]*t1+x[2*v]*t3;
+            transport[b]=o.E+diag+(.5*D+z-tr)/p[v];
+        }''')
+pl.Path('transport.hpp').write_text(s)
+s=pl.Path('bridge.cpp').read_text()
+replace('#include "fused.hpp"', '#ifdef TRANSPORT\n#include "transport.hpp"\n#else\n#include "fused.hpp"\n#endif')
+pl.Path('bridge.cpp').write_text(s)

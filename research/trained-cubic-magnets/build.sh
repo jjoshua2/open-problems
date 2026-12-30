@@ -6,3 +6,5 @@ g++ -O3 -march=native -ffp-contract=off -std=c++17 -fPIC -shared -fopenmp spin.c
 g++ -O3 -march=native -ffp-contract=off -std=c++17 -fPIC -shared -fopenmp -Wl,-Bsymbolic host.cpp -o host.so
 python3 -u freeze.py "$SITES"
 python3 -u reference.py "$SITES"
+g++ -O3 -march=native -ffp-contract=off -std=c++17 -fPIC -shared -fopenmp -Wl,-Bsymbolic -DTRANSPORT host.cpp -o fast.so
+python3 -u speed.py "$SITES"

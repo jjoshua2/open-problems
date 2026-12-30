@@ -38,7 +38,14 @@ extern "C" void logpsi(const int8_t* x,int count,int size,double* re,double* im)
             }
             if(nup!=N/2) {re[k]=im[k]=NAN; continue;}
             s.set(spin);
+            double work[192]={};
+            double *transport=nullptr;
+#ifdef TRANSPORT
+            if(selected!=3)transport=work;
+            Obs2 o=evaluate_all(s,transport);
+#else
             Obs2 o=evaluate_all(s);
+#endif
             Val v=eval2(s,o,tmp);
             Row a{};
             a[0]=1; a[1]=v.u; a[2]=v.v; a[3]=previous(s,v.u,v.v);
@@ -47,7 +54,7 @@ extern "C" void logpsi(const int8_t* x,int count,int size,double* re,double* im)
                 action(s,o,v,tmp,b,false);
                 a[26]=b[2];
             } else {
-                cubic(s,o,v,tmp,fixed,a,selected==2);
+                cubic(s,o,v,tmp,fixed,a,selected==2,transport);
             }
             double z=0;
             for(int j=0;j<P;j++)z+=weights[j]*a[j];

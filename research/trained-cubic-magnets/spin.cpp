@@ -67,7 +67,7 @@ void action(const State& s,Obs2 o,Val w,Aux& a, Row& b, bool ref) {
 inline void mid(double z,double& f,double& g) {
     f=z*z/(1+z*z); g=f*z;
 }
-void cubic(const State& s,Obs2 o,Val w,Aux& a,const Config& pilot,Row& out,bool diag) {
+void cubic(const State& s,Obs2 o,Val w,Aux& a,const Config& pilot,Row& out,bool diag,const double *transport=nullptr) {
     double u=pilot.q1(w.u),v=pilot.q2(w.u,w.v);
     double a0=1/(1+u*u+v*v);
     out[4]=u*u*a0; out[5]=u*v*a0; out[6]=v*v*a0;
@@ -94,7 +94,9 @@ void cubic(const State& s,Obs2 o,Val w,Aux& a,const Config& pilot,Row& out,bool 
         if(s.spin[i]<0)std::swap(i,j);
         double r=s.ratio(i,j),e;
         bool fresh=fragile(o)||std::abs(r)<1.e-6;
-        if(!fresh){
+        if(!fresh && transport && o.R < 1.e4 && std::abs(r)>.0001 && std::abs(transport[k])<500) {
+            e=transport[k];
+        } else if(!fresh){
             Obs y=s.elx(i,j);
             e=y.E;
             fresh=y.R>1.e6||!std::isfinite(e);

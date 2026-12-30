@@ -42,7 +42,7 @@ jobs:
           python-version: '3.13'
       - name: Install the pinned research verifier environment
         run: python -m pip install -q -r scorer/requirements.txt
-      - name: Compare six frozen states with a dense NumPy implementation
+      - name: Check dense references and benchmark algebraically identical transport
         run: |
           cd research/trained-cubic-magnets
           bash build.sh

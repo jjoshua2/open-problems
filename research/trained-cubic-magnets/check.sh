@@ -8,6 +8,8 @@ case "$SITES" in
     *) exit 2 ;;
 esac
 for arm in 1 2 3; do
+    host=host
+    if [ "$arm" -lt 3 ]; then host=fast; fi
     python "$V/op_verify.py" logpsi-check --instance-file "$V/instances/Heisenberg/$instance.json" \
-      --state c:host.so --params "host-$SITES-$arm.dat" --configs "ref-$SITES-$arm.npz"
+      --state c:"$host".so --params "host-$SITES-$arm.dat" --configs "ref-$SITES-$arm.npz"
 done
