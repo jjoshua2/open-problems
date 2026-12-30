@@ -2,7 +2,7 @@
 item: X-Holstein-P6-strong-first-doublet-M18
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T22:30Z
 branch: research-index
 index_commit: a2690d3773a4754f4e92e089d22a015fe9188340
@@ -16,3 +16,5 @@ budget: 2CPU15min1.5GiB each author/peer aggregate≥1GiB, exact source and prem
 ---
 
 Fresh audit8e70df23f5994ffcb83b169df29f32f22be9fc7e96213142c1bbc8c63d84e77f at actuala2690d37 clean and exact row not reserved. [Frozen design](../research/certified-Holstein-P6-strong-first-doublet-M18/DESIGN.md) and independent design review. No numerical score/candidate/census before reservation. External submissions held.
+
+Independent exact full-infinite replay PASS; first energy9e−12t and gap1.2e−11t directed width, unique FP32. [Evidence](../research/certified-Holstein-P6-strong-first-doublet-M18/RESULT.md). Ground unchanged; stop fixed M18 trial.

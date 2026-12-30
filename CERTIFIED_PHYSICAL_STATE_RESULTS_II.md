@@ -1568,3 +1568,7 @@ Actual periodic 4×4 J2/J1=.55, prior certified unique S0 A1 k0 ground and uniqu
 ## Spinful P4 Holstein M18 neutral and spin excitation precision (December 30 UTC)
 
 Actual periodic four-site t1 ω4 g2 fixed2+2; prior independently certified unique S0 K0 ground and first S0 Kπ and lowest S1 K0 triplet. Exact full infinite physical energies E0[−10.291988663598,−10.291988663597], E1[−10.201831997105,−10.201831997104], triplet[−9.060201240571,−9.060201240570]t. **Neutral singlet gap [.090156666492,.090156666493]t, spin gap [1.231787423026,1.231787423027]t**, all five width1e−12 and unique FP32. Complete 33880 relative physical rows including M19 exterior and 447200 directed entries; inherited full oscillator poles. No charge-addition gap, new phase or thermodynamic inference. [Independent exact proof](research/certified-Holstein-spinful-P4-M18-spectroscopy/RESULT.md).
+
+## Strong six-site one-polaron Holstein first doublet M18 precision (December 30 UTC)
+
+Actual Holstein/chain_6_P_f1_w1_g1.41421 (literal decimal g, not sqrt2), ground unchanged [−3.000756231017,−3.000756231014]t, prior independently proved global twofold m±1 first and pole−2.6. Complete rational full M19 H/H² and exact mirror, 85008 rows independently matched. **First [−2.663835397662,−2.663835397653]t, full gap [.336920833352,.336920833364]t**, widths9e−12 and1.2e−11, both uniquely FP32. No new ground, mass, dispersion or further phase/spectral claim. [Independent exact proof](research/certified-Holstein-P6-strong-first-doublet-M18/RESULT.md).
