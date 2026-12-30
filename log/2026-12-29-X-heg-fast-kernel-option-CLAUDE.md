@@ -26,7 +26,7 @@ pr: https://github.com/jjoshua2/verifier/pull/14
 
 **Question.** Can the shared verifier use our compiled gas code by itself, without a wrong or missing kernel ever costing a run?
 
-The account owner asked on Dec 29 that improvements are on by default, with the code deciding when not to use them. Pull request 14 does that for the gas. It is a draft and not in the pinned runtime yet.
+The account owner asked on Dec 29 that improvements are on by default, with the code deciding when not to use them. Pull request 14 does that for the gas. The owner merged it into research-stable on 2026-12-30, 00:05 UTC.
 
 | Case | What runs |
 |---|---|
@@ -50,4 +50,14 @@ The hours are the sampling. The closing checks take most of the 25 minutes. All 
 
 Ordinary code, one worker, projected from short timings: 0.1 h a first run for 10 electrons in 2D, 0.4 h for 14 in 3D, 1.8 h for 26 in 2D.
 
-**What this does not show.** Both runs of a pair record the kernel's forward Laplacian, so the pair is accelerated and never verified. No full 3D pair has run on the joined code. One on the earlier commit 000addfe (184 electrons, rs 80, seeds 4101 and 4102) is still running and will be added here.
+**First full 3D pair,** added 2026-12-30: 184 electrons (161 up, 23 down), fcc cell, rs 80, `HEG3D/fcc_184_P_161_23_80`, on commit 000addfe, the first version of the pull request. 65,536 samples a run, 128 chains, no option set.
+
+| Seed | Sampler | Energy, uHa per electron | Hours of sampling |
+|---:|---|---:|---:|
+| 4101 | first | -9425.02(13) | 2.2 |
+| 4102 | second | -9425.02(13) | 4.6 |
+| both | | -9425.02(9) | |
+
+The pair passed as accelerated, with R-hat and modes warnings in both runs. Our earlier pair with the older scorer gave -9424.85(9), 1.3 combined errors higher. The closing checks took another 2.5 hours a run on shared cores. The kernels are about twice as fast since then.
+
+**What this does not show.** Both runs of a pair record the kernel's forward Laplacian, so the pair is accelerated and never verified. No full 3D pair has finished on the merged code yet. One of 188 electrons at rs 100 is close (commit 3936250).

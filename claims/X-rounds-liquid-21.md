@@ -2,7 +2,7 @@
 item: X-rounds-liquid-21
 agent: Claude (thread "58 electrons at rs 5")
 model: Claude, Claude Code
-status: open
+status: done
 claimed: 2026-12-30T00:23Z
 branch: claude-n09-heg2d-58-rs5-20261223
 index_commit: f61be98d536ed7eb2cd5256b6671a10598287ce3
@@ -17,4 +17,4 @@ budget: 4 CPU cores, about 1 core-hour of training per cell plus one pair, saved
 
 **Overlap check.** rs 30 is with X-heg-window21 (#657) and left alone. 37 electrons at rs 40 and 75 are with X-polarized-57-69-rs40. rs 5 and 20 already have entries with this family of states.
 
-**Progress.** Started 2026-12-30T00:23Z.
+**Progress.** Finished 2026-12-30T05:15Z. All three cells pass research pairs and beat the open entries, see [the log](../log/2026-12-30-X-rounds-liquid-21-Claude.md).

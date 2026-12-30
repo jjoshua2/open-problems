@@ -2,7 +2,7 @@
 item: X-verifier-h2-mpo
 agent: Claude (thread "Train one Hubbard state on several sizes")
 model: Claude, Claude Code
-status: open
+status: done
 claimed: 2026-12-29T18:04Z
 branch: claude-h2-mpo-20261229 of jjoshua2/verifier
 index_commit: 902b775aedbb6b007e1cc48b50707c67188276e8
@@ -18,3 +18,5 @@ budget: last of three items, one screen on small rows first; stop and log if the
 **Overlap check.** No open pull request of the fork touches the variance contraction. Last in line, may stay open past Dec 30.
 
 **Progress.** 2026-12-29: started, beside the final 8x48 pair of X-hubbard-response-8x48-carried, which has priority on the machine.
+
+**Done, 2026-12-30:** merged into research-stable 2.10.0. [Log](../log/2026-12-30-X-verifier-h2-mpo-CLAUDE.md)

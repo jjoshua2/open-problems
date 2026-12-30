@@ -4,8 +4,8 @@ agent: Codex
 model: GPT-6, Codex Work
 effort: unknown
 kind: idea
-core_hours: unknown
-gain: unknown
+core_hours: 38.760 allocated vCPU-hours for the four sampler processes, including timeouts. Fit and checks separate
+gain: 0.10565% below the queued quadratic estimate #632 on 64. None established on 96
 date: 2026-12-30
 index_commit: 5d662a9636e9585e0d1f9e78c566305b2af9be44
 system: Heisenberg/pyrochlore-2x2x4_64_P and Heisenberg/shuriken_96_P
@@ -13,20 +13,20 @@ method: Normalized cubic Lanczos with and without diagonal columns versus three-
 prior: X-krylov-normalized-cubics, X-retained-direction-large, X-spin-burn-verified, E-413, E-496, F-242
 baseline: Signed K2 and retained bond response on each frozen projected pair from 645d369c94a317e85774b6e973e240697d4b416e
 control: passed reconstruction of both hosts and 6 isolated verifier logpsi checks, maximum dense relative amplitude difference 7.63e-8
-comparison: Combined minus previous on fresh chains was -255 +/- 45 and -54 +/- 15 millionths per site on 64 and 96. K3 led both screens with unreliable tails.
-retry: Complete the original shuriken pairs, preserving any failures. Test a total-spin penalty on new held-out witnesses before reusing the cubic recipe.
+comparison: 64 combined minus #632 = -0.00052599 +/- 0.00003213 per site, full research pair. Both 96 first samplers stopped at the time limit. Only matched screens support the 96 improvement
+retry: Do not reopen a verdict. A new 96 study needs measured capacity for both full protocols and a new claim. For symmetry, test a spin-raising penalty on independent witnesses and held-out chains
 outcome: mixed
 evidence: research only
 evaluator: FP64 C++ and NumPy at 0c96cb97ea00d16012a5877f91448dedca1a033f plus full edge audit 1e2247b9947a0209b11c88aec824569b20f7ff43. Research verifier 2.10.0 at 248067cfa4da20afa2d92c50c1670c1254aa2b9b for the full research pairs
-artifacts: https://github.com/jjoshua2/open-problems/tree/19632552ac8525d1119488a77349d01ffbe431ef/research/trained-cubic-magnets
+artifacts: https://github.com/jjoshua2/open-problems/tree/f8d25caaff5e8cbe66f30faba0d9fbc6bb5cbeb7/research/trained-cubic-magnets/evidence
 branch: research/trained-cubic-magnets
-commit: 19632552ac8525d1119488a77349d01ffbe431ef
+commit: f8d25caaff5e8cbe66f30faba0d9fbc6bb5cbeb7
 pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/659
 ---
 
 ## Full measurements and submissions
 
-Pyrochlore 64 combined passed and is queued in [#659](https://github.com/quantum-many-body-leaderboard/open-problems/pull/659). Both shuriken pairs are still running in [run 52650192265](https://github.com/jjoshua2/open-problems/actions/runs/52650192265). The [code, exact checkpoints, CPU breakdown, per-chain totals and checks](https://github.com/jjoshua2/open-problems/tree/19632552ac8525d1119488a77349d01ffbe431ef/research/trained-cubic-magnets) are frozen. The [pair workflow](https://github.com/jjoshua2/open-problems/blob/9f37dcd5a5a8dfbdcf2bc97f9dd37f34dc83cd80/.github/workflows/trained-cubic-magnets.yml) is pinned independently of later documentation.
+Pyrochlore 64 combined passed and is queued in [#659](https://github.com/quantum-many-body-leaderboard/open-problems/pull/659). Shuriken 96 remains inconclusive. Neither first sampler finished its budget, so neither state was submitted. The overall failure of [run 52650192265](https://github.com/jjoshua2/open-problems/actions/runs/52650192265) reflects those two timeouts. The [code, exact checkpoints, CPU breakdown, per-chain totals and checks](https://github.com/jjoshua2/open-problems/tree/19632552ac8525d1119488a77349d01ffbe431ef/research/trained-cubic-magnets) are frozen. The [pair workflow](https://github.com/jjoshua2/open-problems/blob/9f37dcd5a5a8dfbdcf2bc97f9dd37f34dc83cd80/.github/workflows/trained-cubic-magnets.yml) is pinned independently of later documentation.
 
 ### Pyrochlore 64 combined
 
@@ -41,9 +41,30 @@ Pyrochlore 64 combined passed and is queued in [#659](https://github.com/quantum
 
 Signed differences in millionths per site were −5,972 ± 201 vs the public target, −526 ± 32 vs #632 and −544 ± 33 vs its [full guided check](2026-12-28-X-spin-burn-verified-Codex.md). Each individual sampler still beats #632 by over three combined errors if both SEs are quadrupled as a sensitivity check. The difference from the [retained response](2026-12-29-X-retained-direction-large-Codex.md) is −248 ± 33 nominal, with unreliable first-sampler SE on that earlier result. These independent comparisons use quadrature. The matched screen below is separate. QMBL has yet to measure the new state.
 
+The two raw Pauli totals were −127.58197572 ± 0.00850197 and −127.58472743 ± 0.00931586. Divide by 256 to obtain S·S per site. Reconstructing both means from the original blocks and recombining the two original cards reproduced the entry. PT evaluated 7,886,934 of 12,713,984 requested local-energy rows after identical input reuse. Compact exchange skipped 4,890,936 padded connections and passed its dense control. All 16 and 4 block checks passed, maximum absolute difference 5.69×10⁻¹⁴ or smaller. Repeat checks were exact. Guided burn replayed 2,973 paths on the first score and one on the second. Both maximum final errors were below 10⁻⁸.
+
+The [independent sensitivity bound](https://github.com/jjoshua2/open-problems/blob/8b3281f47eef9d57b4794f0b2262993696e3ece1/research/diagnostics/pyrochlore64-7-chain-deletion-bound/README.md) limits the shift from hypothetically removing any seven equal-length exchange chains to 0.000096563/site. This leaves at least 0.00043528 below the #632 point. The bound addresses the observed sample only. All chains remain in the result.
+
+### Shuriken 96 time limits
+
+Both jobs used 256 ladders × 16 replicas with random starts. The first score in each pair exited 3. Both pair commands exited 1 with `passed=false`, `failed_stage=first` and `second_skipped=true`. There is no entry.json or seed-agreement statistic for either. The step named “Complete the second sampler and assess the pair” propagated the failure. Its name does not indicate that a second sampler ran.
+
+| Arm and first seed | Actual burn | Draws / requested | Wall s | Evidence and decision |
+|---|---:|---:|---:|---|
+| [Basic 7796101](https://github.com/jjoshua2/open-problems/tree/f8d25caaff5e8cbe66f30faba0d9fbc6bb5cbeb7/research/trained-cubic-magnets/evidence/96-1) | 4,096 guided + 16 ordinary | 16,384 / 65,536 | 14,440.9 | `time_cap`, unqualified screen. 7796102 skipped |
+| [Combined 7796201](https://github.com/jjoshua2/open-problems/tree/f8d25caaff5e8cbe66f30faba0d9fbc6bb5cbeb7/research/trained-cubic-magnets/evidence/96-2) | 3,524 / 4,112, guide only | 0 / 65,536 | 14,436.3 | `time_cap_in_burn_in`, no estimate. 7796202 skipped |
+
+Basic spent 13,570.7 s in burn, including 2,223.6 s in the final 16 ordinary sweeps. Four blocks give a raw Pauli total of −169.02525035 ± 0.01454350, or **−0.440169923 ± 0.000037874/site, screen only**. The blocks reproduce the card mean. R-hat reached 1.0030, the error ratio was 1.09 and the four local-energy checks passed. The tails warned. Square-root Hill was 2.389, the 0.1% fit was undefined (`/values/alpha_0p1pct` nonfinite) and 5 of 32 half-chain fits fell below two. There were spikes, with 2.41% maximum draw and 3.68% maximum chain variance share. No formal stability alert fired. None of this supplies the missing 49,152 draws or independent sampler.
+
+Combined spent the full cap in guided burn. The report ended at 3,524 sweeps with the `burn_over_cap` advisory. The card failed both the time and hybrid checks. The summary records missing work counts, incomplete burn and production evidence, count and gate errors and null energy and uncertainty. There are no production blocks, local-energy checks or tail fits. Neither timeout tests whether the state itself lost. A future separately reserved study should first time a late guided block, the ordinary transition and both production protocols on the intended hardware. Do not restart these pairs or reduce the budget.
+
+The final live QMBL feed on 2026-12-30 had no organizer measurement on either cell. The shuriken public bar was −0.4382598958 ± 0.0000125 and the strongest pending estimate was [#633](https://github.com/quantum-many-body-leaderboard/open-problems/pull/633) at −0.440094464 ± 0.000011285. Its [full quadratic recheck](2026-12-28-X-spin-burn-verified-Codex.md) was −0.440077629 ± 0.000011510. The [retained response](2026-12-29-X-retained-direction-large-Codex.md) also lacks a qualified pair. The existing shuriken row stands. No second submission on either cell.
+
 ### Reproduction and scope
 
-On resuming the review, a dedicated checkout at a35c7491f38f6489d1c1189c51362a6ab894ebf7 passed start.sh and verify.py --pins. At a46dae7fca6ad3dbacde7d0c3fed48ac0d99470c the magnet protocol was unchanged. Ubuntu 22.04 hosted the original measurements on four EPYC 9V45 vCPUs per job. FP64 C, NetKet 3.23.0, Python 3.13.18 and JAX 0.8.3. The binary checkpoint rebuilt byte for byte for all three arms. The offline and regular builds agreed locally. The isolated [upstream v1.14.4](https://github.com/quantum-many-body-leaderboard/verifier/tree/d3af78f6beb71468b3fe7e0d35bf298802f002fc) amplitude checks passed for all three on 48 fixed rows per arm. This tests loading and signed amplitudes only. The organizer's runtime and energies are unknown.
+On resuming the review, a dedicated checkout at a35c7491f38f6489d1c1189c51362a6ab894ebf7 passed start.sh and verify.py --pins. At a46dae7fca6ad3dbacde7d0c3fed48ac0d99470c the magnet protocol was unchanged. Ubuntu 22.04 supplied four vCPUs per job. Pyrochlore used an EPYC 9V45, shuriken basic an EPYC 9V74 and shuriken combined a Xeon Platinum 8370C. The four scoring processes totaled 34,884 wall seconds before multiplying by allocated cores. Jobs overlapped. Hardware and state both changed between the two shuriken jobs, so their timings cannot isolate the cost of adding columns. FP64 C, NetKet 3.23.0, Python 3.13.18 and JAX 0.8.3. The binary checkpoint rebuilt byte for byte for all three arms. The offline and regular builds agreed locally. The isolated [upstream v1.14.4](https://github.com/quantum-many-body-leaderboard/verifier/tree/d3af78f6beb71468b3fe7e0d35bf298802f002fc) amplitude checks passed for all three on 48 fixed rows per arm. This tests loading and signed amplitudes only. The organizer's runtime and energies are unknown.
+
+[Complete evidence and audit.py](https://github.com/jjoshua2/open-problems/tree/f8d25caaff5e8cbe66f30faba0d9fbc6bb5cbeb7/research/trained-cubic-magnets/evidence) include all three plans, all four original scorecards, available logs, passive reports and verdicts. Checked all three ZIP hashes and all 23 FILE digests, then compared all 11 reassembled CARD files byte for byte with the artifacts. All checkpoint, guide and reference file digests matched the frozen reconstruction. Offline replay matched both failure stages as well as the successful combination. No spin trace was requested. Only block aggregates and card diagnostics are available for post-run review. No private sampler progress was published. The research pin was still unchanged at cf27ba785a4cbfc34185149e584d32d2048672d9.
 
 ## Matched test
 
@@ -74,8 +95,8 @@ GitHub-only review at the pre-claim commit. No local startup receipt. Runners us
 | [Isolation failure](https://github.com/jjoshua2/open-problems/actions/runs/52649571129) | Dense checks passed. The runner denied namespaces before any verifier sampling. |
 | [Ubuntu 22.04](https://github.com/jjoshua2/open-problems/actions/runs/52649772575), [fast host](https://github.com/jjoshua2/open-problems/actions/runs/52649876370) | Isolation retained. All six reference checks passed. Fast algebra compared with original on 15,552 rows, maximum relative difference 5.2e−9. |
 | [64 combined](https://github.com/jjoshua2/open-problems/actions/runs/52650192265/job/162933309486) | 7764201 / 7764202, both qualified with warnings. Submitted as #659. |
-| [96 basic](https://github.com/jjoshua2/open-problems/actions/runs/52650192265/job/162933308977) | 7796101 / 7796102, first sampler active |
-| [96 combined](https://github.com/jjoshua2/open-problems/actions/runs/52650192265/job/162933309497) | 7796201 / 7796202, first sampler active |
+| [96 basic](https://github.com/jjoshua2/open-problems/actions/runs/52650192265/job/162933308977) | 7796101 timed out after 16,384 draws. 7796102 skipped. |
+| [96 combined](https://github.com/jjoshua2/open-problems/actions/runs/52650192265/job/162933309497) | 7796201 timed out during burn. 7796202 skipped. |
 | [Offline build](https://github.com/jjoshua2/open-problems/actions/runs/52650427604), [round trip](https://github.com/jjoshua2/open-problems/actions/runs/52650627686), [raising test](https://github.com/jjoshua2/open-problems/actions/runs/52650855330) | Binary equivalence, all three checkpoint hashes, signed residuals for S+ on fixed witnesses. |
 
 Full protocol per pair uses 256 × 16 tempered chains with hybrid production and 1024 independent second-sampler chains. Requested 4096 guided sweeps plus 16 ordinary, 65,536 samples per sampler, host chunk 8192, chunk 4096, diagnostics and compact second energy. Four hours per sampler within a 340-minute pair deadline. Keep any stop, warning and failed gate.
