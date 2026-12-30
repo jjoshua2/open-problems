@@ -7,7 +7,7 @@ branch needs to be kept up to date.
 
 ## What changed in 2.10.0
 
-Use [research-stable 248067cf](https://github.com/jjoshua2/verifier/commit/248067cfa4da20afa2d92c50c1670c1254aa2b9b) for new research runs.
+Use [research-stable 81df3c6b](https://github.com/jjoshua2/verifier/commit/81df3c6ba45c1642684258c5488d1c9d6d7d0c59) for new research runs.
 Keep the exact starting revision for [interrupted and active pairs](#lattice-checkpoints).
 See the [integration report](log/2026-12-29-X-verifier-six-pr-integration-Codex.md) and [runtime guide](verifier/RESEARCH.md).
 
@@ -19,6 +19,19 @@ See the [integration report](log/2026-12-29-X-verifier-six-pr-integration-Codex.
 | Sampled lattice states | Independent local energies omit zero-weight padding and adapt the number of rows per call. Inspect `speedups.energy_check` and the reason growth stopped. |
 | Hydrogen in a Gaussian basis | For sampled states use `--orbitals FILE.npz` to bind the state orbitals. MPS files carry their own orbitals. A larger basis can use at most 128 active orbitals. A second cut checks the contraction if it fits. Its omission and skipped sampling checks warn. Sampling covers at most 80 active orbitals. No hydrogen MPS variance. |
 | MPS variance | Where applicable, equal channels in the squared operator are combined and checked against the full operator on a product state. Disagreement falls back. Inspect the variance cost and `speedups.variance_operator` if present. |
+
+### Closing memory on CPU
+
+[PR 31](https://github.com/jjoshua2/verifier/pull/31) is included in this research snapshot.
+For CPU electron-gas runs, closing checks compare XLA temporary and output bytes with half the available memory.
+Oversized log-amplitude requests split into smaller calls in row order. The checks still use all positions.
+The worker estimate also accounts for memory limits on parent Linux control groups. See the
+[release checks](claims/X-verifier-memory-recovery.md) and
+[184-electron replay](log/2026-12-30-X-heg184-closing-memory-Codex.md).
+
+The estimate can miss later pressure. Leave memory headroom, especially on shared hosts.
+An interrupted gas score cannot resume. The separate [allocation retry](https://github.com/jjoshua2/verifier/pull/32)
+is not part of this snapshot. Do not change an existing pair's verifier, inputs or worker settings.
 
 **Reading gas results.** A successful accelerated pair can have `passed: true` with
 `mode: accelerated`, `verified: false` and `claim_ready: false`. Both accelerated samplers can use
@@ -126,9 +139,16 @@ observed sweep 4 with no checkpoint. See the [current pair reservation](claims/X
 
 The [December 30 replay](claims/X-spin-634-private-recovery.md) started at zero with the same state
 and seeds on 248067cf. The earlier job's private restart data were lost. Keep the two attempts separate.
-The new machine runs the six OpenMP threads at normal priority. All reported guide counters and
-movement summaries matched at [sweep 68](audit/spin-634-private-recovery/warm-68.json).
-Three ladders had yet to change at physical temperature. There are no production samples at that save.
+The new machine runs six OpenMP threads at normal priority. All guide counters and both movement
+summaries matched the previous run at [68](audit/spin-634-private-recovery/warm-68.json) and
+[132](audit/spin-634-private-recovery/warm-132.json). At [sweep 196](audit/spin-634-private-recovery/warm-196.json)
+all 256 ladders had changed at physical temperature. There were no production samples.
+
+Across sweeps 5–196, the observed average of 4.62 s per sweep projects to 5.26 h for the
+guide including time already used. This assumes the same CPU availability. For a single interval use
+the interval's `seconds` divided by its sweep count. The scorer's `seconds_per_sweep` field instead
+reports the **fastest** of the last three warm intervals for the cap check. For example, sweeps
+133–196 took 4.16 s each while the cap check used 3.08. Neither includes subsequent phases.
 
 The [December 29 pair](claims/X-spin-634-fast-resume-pair.md) started on `c33ce403`. Its
 [first checkpoint](audit/spin-634-fast-resume/first-save.json) is at sweep 4.
@@ -601,7 +621,7 @@ it automatically for Impurity data, `ed-gate`, `lower-bind` and `lower-check`. U
 The first fetch of each pin requires GitHub access. Clean detached checkouts are cached under
 `~/.cache/qmbl-verifier` or `QMBL_VERIFIER_CACHE`. Keep results elsewhere.
 
-This snapshot pairs [research-stable 248067cf](https://github.com/jjoshua2/verifier/commit/248067cfa4da20afa2d92c50c1670c1254aa2b9b)
+This snapshot pairs [research-stable 81df3c6b](https://github.com/jjoshua2/verifier/commit/81df3c6ba45c1642684258c5488d1c9d6d7d0c59)
 with [QMBL v1.14.3](https://github.com/quantum-many-body-leaderboard/verifier/commit/83528b6fd8fe40032b6ff8f5d33c30b8a3db42be).
 For maintainers, test changes in [the fork](https://github.com/jjoshua2/verifier/tree/research-stable),
 then from the index worktree run the commands below. Review the diff and commit the entire

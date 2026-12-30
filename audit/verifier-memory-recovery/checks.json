@@ -1,0 +1,349 @@
+{
+  "base": "248067cfa4da20afa2d92c50c1670c1254aa2b9b",
+  "jit": "JAX_ENABLE_X64=true, OMP_NUM_THREADS=1, OPENBLAS_NUM_THREADS=1, MKL_NUM_THREADS=1, OMP_WAIT_POLICY=PASSIVE, PYTEST_DISABLE_PLUGIN_AUTOLOAD=1",
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "netket": "3.23.0",
+    "jax": "0.8.3",
+    "jaxlib": "0.8.3",
+    "flax": "0.12.6",
+    "h5py": "3.16.0"
+  },
+  "builds": {
+    "integration": {
+      "runtime": "02ff2c1d20aae5bf23eedd6d2d99a598130bb5a5",
+      "test_overrides": "ce2751adeff2b1401e56a6cca2cca348c89a10bc",
+      "test_files": [
+        "test_spin_resume.py",
+        "test_isolation.py",
+        "test_resume.py"
+      ]
+    },
+    "before": {
+      "runtime": "02ff2c1d20aae5bf23eedd6d2d99a598130bb5a5",
+      "tests": "initial injected failures from prototype"
+    },
+    "prototype": {
+      "based_on": "02ff2c1d20aae5bf23eedd6d2d99a598130bb5a5",
+      "changes": "first retry with inline synchronization, before narrowing the resource error filter"
+    },
+    "retry": {
+      "revision": "ebe3db938ebb3f74213d48f4cf0104d44b7f7aa1"
+    }
+  },
+  "suites": {
+    "mem": {
+      "tree": "integration",
+      "command": "python -u -m pytest -v --tb=short -ra tests/test_rowbatch.py tests/test_heg_workers.py tests/test_heg_closing_workers.py tests/test_heg_kernels.py::test_number_of_workers",
+      "start": "Wed Dec 30 18:50:49 UTC 2026",
+      "counts": {
+        "PASSED": 24
+      },
+      "tests": {
+        "tests/test_rowbatch.py::test_generic_local_energy_without_padding": "PASSED",
+        "tests/test_rowbatch.py::test_row_batch_grows_and_falls_back": "PASSED",
+        "tests/test_rowbatch.py::test_free_memory_in_a_cgroup": "PASSED",
+        "tests/test_rowbatch.py::test_free_memory_reads_the_limit_of_a_group_further_down": "PASSED",
+        "tests/test_rowbatch.py::test_fitting_rows_splits_only_what_does_not_fit": "PASSED",
+        "tests/test_heg_workers.py::test_workers_keep_every_sample_and_last_chunk[revrev-all]": "PASSED",
+        "tests/test_heg_workers.py::test_workers_keep_every_sample_and_last_chunk[fdpsi-one]": "PASSED",
+        "tests/test_heg_workers.py::test_pair_refuses_unsupported_workers[True-HEG3D-2]": "PASSED",
+        "tests/test_heg_workers.py::test_pair_refuses_unsupported_workers[False-Hubbard-2]": "PASSED",
+        "tests/test_heg_workers.py::test_pair_refuses_unsupported_workers[False-HEG2D-0]": "PASSED",
+        "tests/test_heg_workers.py::test_pair_records_and_forwards_workers": "PASSED",
+        "tests/test_heg_workers.py::test_missing_or_mismatched_counts_fail_audit": "PASSED",
+        "tests/test_heg_closing_workers.py::test_same_check_and_same_captured_rows[none-True]": "PASSED",
+        "tests/test_heg_closing_workers.py::test_same_check_and_same_captured_rows[none-False]": "PASSED",
+        "tests/test_heg_closing_workers.py::test_same_check_and_same_captured_rows[recorded-True]": "PASSED",
+        "tests/test_heg_closing_workers.py::test_same_check_and_same_captured_rows[recorded-False]": "PASSED",
+        "tests/test_heg_closing_workers.py::test_same_check_and_same_captured_rows[independent-True]": "PASSED",
+        "tests/test_heg_closing_workers.py::test_same_check_and_same_captured_rows[independent-False]": "PASSED",
+        "tests/test_heg_closing_workers.py::test_same_check_and_same_captured_rows[nan-True]": "PASSED",
+        "tests/test_heg_closing_workers.py::test_same_check_and_same_captured_rows[nan-False]": "PASSED",
+        "tests/test_heg_closing_workers.py::test_worker_exception_is_propagated": "PASSED",
+        "tests/test_heg_closing_workers.py::test_worker_and_kernel_options_reach_score": "PASSED",
+        "tests/test_heg_closing_workers.py::test_compiled_sampler_runs_serially_even_with_parallel_checks": "PASSED",
+        "tests/test_heg_kernels.py::test_number_of_workers": "PASSED"
+      },
+      "exit_code": 0,
+      "status": "exited",
+      "summary": [
+        "24 passed, 2 warnings in 78.61s (0:01:18)"
+      ],
+      "elapsed": {
+        "real": "1m21.619s",
+        "user": "1m35.003s",
+        "sys": "0m4.634s"
+      }
+    },
+    "resume": {
+      "tree": "integration",
+      "command": "python -u -m pytest -v --tb=short -ra tests/test_resume.py::test_same_command_continues_by_default tests/test_spin_resume.py::test_fresh_process_after_loss_of_hybrid_sampler",
+      "start": "Wed Dec 30 18:50:49 UTC 2026",
+      "counts": {
+        "PASSED": 3
+      },
+      "tests": {
+        "tests/test_resume.py::test_same_command_continues_by_default[False]": "PASSED",
+        "tests/test_resume.py::test_same_command_continues_by_default[True]": "PASSED",
+        "tests/test_spin_resume.py::test_fresh_process_after_loss_of_hybrid_sampler": "PASSED"
+      },
+      "exit_code": 0,
+      "status": "exited",
+      "summary": [
+        "3 passed, 2 warnings in 366.50s (0:06:06)"
+      ],
+      "elapsed": {
+        "real": "6m8.437s",
+        "user": "3m39.745s",
+        "sys": "0m21.384s"
+      }
+    },
+    "release": {
+      "tree": "integration",
+      "command": "python -u -m pytest -v --tb=short -ra tests/test_continuum.py::test_hf_state_scores_hf_energy tests/test_continuum.py::test_v111_sorted_sign_state_scores_below_hf_and_fails_continuity tests/test_continuum.py::test_v114_narrow_step_passes_continuity_and_fails_gradient tests/test_continuum.py::test_molecule_hydrogen_atom_exact tests/test_heg_crowding.py::test_every_score_runs_it_without_changing_the_measurement tests/test_heg_crowding.py::test_hidden_weight_fails_the_score",
+      "start": "Wed Dec 30 19:11:28 UTC 2026",
+      "counts": {
+        "PASSED": 7
+      },
+      "tests": {
+        "tests/test_continuum.py::test_hf_state_scores_hf_energy": "PASSED",
+        "tests/test_continuum.py::test_v111_sorted_sign_state_scores_below_hf_and_fails_continuity": "PASSED",
+        "tests/test_continuum.py::test_v114_narrow_step_passes_continuity_and_fails_gradient": "PASSED",
+        "tests/test_continuum.py::test_molecule_hydrogen_atom_exact": "PASSED",
+        "tests/test_heg_crowding.py::test_every_score_runs_it_without_changing_the_measurement[False]": "PASSED",
+        "tests/test_heg_crowding.py::test_every_score_runs_it_without_changing_the_measurement[True]": "PASSED",
+        "tests/test_heg_crowding.py::test_hidden_weight_fails_the_score": "PASSED"
+      },
+      "exit_code": 0,
+      "status": "exited",
+      "summary": [
+        "7 passed, 5 warnings in 129.77s (0:02:09)"
+      ],
+      "elapsed": {
+        "real": "2m12.326s",
+        "user": "1m26.954s",
+        "sys": "0m2.216s"
+      }
+    },
+    "isolate": {
+      "tree": "integration",
+      "command": "python -u -m pytest -v --tb=short -ra tests/test_isolation.py::test_state_cannot_patch_the_scorer_or_forge_files",
+      "start": "Wed Dec 30 18:50:49 UTC 2026",
+      "counts": {},
+      "tests": {},
+      "exit_code": null,
+      "status": "running",
+      "summary": [],
+      "elapsed": {}
+    },
+    "cli": {
+      "status": "queued",
+      "tree": "integration"
+    },
+    "before": {
+      "tree": "before",
+      "command": "python -u -m pytest -v --tb=short -ra tests/test_heg_allocation.py -k not partial_score",
+      "start": "Wed Dec 30 18:53:59 UTC 2026",
+      "counts": {
+        "FAILED": 5,
+        "PASSED": 1
+      },
+      "tests": {
+        "tests/test_heg_allocation.py::test_late_memory_pressure[lower]": "FAILED",
+        "tests/test_heg_allocation.py::test_late_memory_pressure[execute]": "FAILED",
+        "tests/test_heg_allocation.py::test_late_memory_pressure[async]": "FAILED",
+        "tests/test_heg_allocation.py::test_one_row_or_unrelated_failure_is_final": "PASSED",
+        "tests/test_heg_allocation.py::test_memory_retry_preserves_the_path_check[False]": "FAILED",
+        "tests/test_heg_allocation.py::test_memory_retry_preserves_the_path_check[True]": "FAILED"
+      },
+      "exit_code": 1,
+      "status": "exited",
+      "summary": [
+        "5 failed, 1 passed, 1 deselected in 2.28s"
+      ],
+      "elapsed": {
+        "real": "0m3.826s",
+        "user": "0m1.231s",
+        "sys": "0m0.279s"
+      }
+    },
+    "after": {
+      "tree": "prototype",
+      "command": "python -u -m pytest -v --tb=short -ra tests/test_heg_allocation.py tests/test_rowbatch.py tests/test_heg_closing_workers.py tests/test_heg_limits.py tests/test_heg_workers.py",
+      "start": "Wed Dec 30 18:54:23 UTC 2026",
+      "counts": {
+        "PASSED": 44
+      },
+      "tests": {
+        "tests/test_heg_allocation.py::test_late_memory_pressure[lower]": "PASSED",
+        "tests/test_heg_allocation.py::test_late_memory_pressure[execute]": "PASSED",
+        "tests/test_heg_allocation.py::test_late_memory_pressure[async]": "PASSED",
+        "tests/test_heg_allocation.py::test_one_row_or_unrelated_failure_is_final": "PASSED",
+        "tests/test_heg_allocation.py::test_memory_retry_preserves_the_path_check[False]": "PASSED",
+        "tests/test_heg_allocation.py::test_memory_retry_preserves_the_path_check[True]": "PASSED",
+        "tests/test_heg_allocation.py::test_partial_score_uses_the_same_gates": "PASSED",
+        "tests/test_rowbatch.py::test_generic_local_energy_without_padding": "PASSED",
+        "tests/test_rowbatch.py::test_row_batch_grows_and_falls_back": "PASSED",
+        "tests/test_rowbatch.py::test_free_memory_in_a_cgroup": "PASSED",
+        "tests/test_rowbatch.py::test_free_memory_reads_the_limit_of_a_group_further_down": "PASSED",
+        "tests/test_rowbatch.py::test_fitting_rows_splits_only_what_does_not_fit": "PASSED",
+        "tests/test_heg_closing_workers.py::test_same_check_and_same_captured_rows[none-True]": "PASSED",
+        "tests/test_heg_closing_workers.py::test_same_check_and_same_captured_rows[none-False]": "PASSED",
+        "tests/test_heg_closing_workers.py::test_same_check_and_same_captured_rows[recorded-True]": "PASSED",
+        "tests/test_heg_closing_workers.py::test_same_check_and_same_captured_rows[recorded-False]": "PASSED",
+        "tests/test_heg_closing_workers.py::test_same_check_and_same_captured_rows[independent-True]": "PASSED",
+        "tests/test_heg_closing_workers.py::test_same_check_and_same_captured_rows[independent-False]": "PASSED",
+        "tests/test_heg_closing_workers.py::test_same_check_and_same_captured_rows[nan-True]": "PASSED",
+        "tests/test_heg_closing_workers.py::test_same_check_and_same_captured_rows[nan-False]": "PASSED",
+        "tests/test_heg_closing_workers.py::test_worker_exception_is_propagated": "PASSED",
+        "tests/test_heg_closing_workers.py::test_worker_and_kernel_options_reach_score": "PASSED",
+        "tests/test_heg_closing_workers.py::test_compiled_sampler_runs_serially_even_with_parallel_checks": "PASSED",
+        "tests/test_heg_limits.py::test_slow_window_stops_before_another_dispatch[1]": "PASSED",
+        "tests/test_heg_limits.py::test_slow_window_stops_before_another_dispatch[3]": "PASSED",
+        "tests/test_heg_limits.py::test_nonfinite_components_abort_before_estimation[0-nonfinite_energy]": "PASSED",
+        "tests/test_heg_limits.py::test_nonfinite_components_abort_before_estimation[1-nonfinite_t_lap]": "PASSED",
+        "tests/test_heg_limits.py::test_nonfinite_components_abort_before_estimation[2-nonfinite_t_grad]": "PASSED",
+        "tests/test_heg_limits.py::test_expiry_during_burn_has_no_energy_or_followup[False]": "PASSED",
+        "tests/test_heg_limits.py::test_expiry_during_burn_has_no_energy_or_followup[True]": "PASSED",
+        "tests/test_heg_limits.py::test_online_columns_match_original_complete_trajectory[128-32-65536]": "PASSED",
+        "tests/test_heg_limits.py::test_online_columns_match_original_complete_trajectory[9-11-811]": "PASSED",
+        "tests/test_heg_limits.py::test_online_columns_match_original_complete_trajectory[4-1-9]": "PASSED",
+        "tests/test_heg_limits.py::test_online_columns_match_original_complete_trajectory[16-5-463]": "PASSED",
+        "tests/test_heg_limits.py::test_online_columns_match_original_complete_trajectory[3-7-1301]": "PASSED",
+        "tests/test_heg_limits.py::test_online_columns_match_original_complete_trajectory[32-19-24003]": "PASSED",
+        "tests/test_heg_limits.py::test_partial_second_block_never_becomes_score": "PASSED",
+        "tests/test_heg_workers.py::test_workers_keep_every_sample_and_last_chunk[revrev-all]": "PASSED",
+        "tests/test_heg_workers.py::test_workers_keep_every_sample_and_last_chunk[fdpsi-one]": "PASSED",
+        "tests/test_heg_workers.py::test_pair_refuses_unsupported_workers[True-HEG3D-2]": "PASSED",
+        "tests/test_heg_workers.py::test_pair_refuses_unsupported_workers[False-Hubbard-2]": "PASSED",
+        "tests/test_heg_workers.py::test_pair_refuses_unsupported_workers[False-HEG2D-0]": "PASSED",
+        "tests/test_heg_workers.py::test_pair_records_and_forwards_workers": "PASSED",
+        "tests/test_heg_workers.py::test_missing_or_mismatched_counts_fail_audit": "PASSED"
+      },
+      "exit_code": 0,
+      "status": "exited",
+      "summary": [
+        "44 passed, 6 warnings in 164.69s (0:02:44)"
+      ],
+      "elapsed": {
+        "real": "2m53.405s",
+        "user": "1m20.280s",
+        "sys": "0m4.228s"
+      }
+    },
+    "final": {
+      "tree": "retry",
+      "command": "python -u -m pytest -v --tb=short -ra tests/test_heg_allocation.py tests/test_heg_crowding.py tests/test_heg_join.py tests/test_heg_limits.py tests/test_heg_closing_workers.py tests/test_rowbatch.py -k not generic_local_energy_without_padding",
+      "start": "Wed Dec 30 18:57:16 UTC 2026",
+      "counts": {
+        "PASSED": 58
+      },
+      "tests": {
+        "tests/test_heg_allocation.py::test_late_memory_pressure[lower]": "PASSED",
+        "tests/test_heg_allocation.py::test_late_memory_pressure[execute]": "PASSED",
+        "tests/test_heg_allocation.py::test_late_memory_pressure[async]": "PASSED",
+        "tests/test_heg_allocation.py::test_one_row_or_unrelated_failure_is_final": "PASSED",
+        "tests/test_heg_allocation.py::test_memory_retry_preserves_the_path_check[False]": "PASSED",
+        "tests/test_heg_allocation.py::test_memory_retry_preserves_the_path_check[True]": "PASSED",
+        "tests/test_heg_allocation.py::test_partial_score_uses_the_same_gates": "PASSED",
+        "tests/test_heg_crowding.py::test_nearest_image_and_crowding[2-square]": "PASSED",
+        "tests/test_heg_crowding.py::test_nearest_image_and_crowding[2-triangular]": "PASSED",
+        "tests/test_heg_crowding.py::test_nearest_image_and_crowding[3-sc]": "PASSED",
+        "tests/test_heg_crowding.py::test_nearest_image_and_crowding[3-fcc]": "PASSED",
+        "tests/test_heg_crowding.py::test_nearest_image_and_crowding[3-bcc]": "PASSED",
+        "tests/test_heg_crowding.py::test_squeeze_moves_one_cluster_only": "PASSED",
+        "tests/test_heg_crowding.py::test_sound_state_is_clear_and_trap_is_found": "PASSED",
+        "tests/test_heg_crowding.py::test_every_score_runs_it_without_changing_the_measurement[False]": "PASSED",
+        "tests/test_heg_crowding.py::test_every_score_runs_it_without_changing_the_measurement[True]": "PASSED",
+        "tests/test_heg_crowding.py::test_hidden_weight_fails_the_score": "PASSED",
+        "tests/test_heg_crowding.py::test_judge": "PASSED",
+        "tests/test_heg_crowding.py::test_compiled_code_takes_the_walks_and_is_compared": "PASSED",
+        "tests/test_heg_crowding.py::test_cost_follows_the_measurement": "PASSED",
+        "tests/test_heg_crowding.py::test_gate_and_failure_of_the_check_itself": "PASSED",
+        "tests/test_heg_crowding.py::test_bad_requests[bad0]": "PASSED",
+        "tests/test_heg_crowding.py::test_bad_requests[bad1]": "PASSED",
+        "tests/test_heg_crowding.py::test_option_is_refused_off_the_electron_gas": "PASSED",
+        "tests/test_heg_join.py::test_compiled_crowding_failure_retries_the_state": "PASSED",
+        "tests/test_heg_join.py::test_crowding_pair_audit[True-clear]": "PASSED",
+        "tests/test_heg_join.py::test_crowding_pair_audit[True-borderline]": "PASSED",
+        "tests/test_heg_join.py::test_crowding_pair_audit[True-not run]": "PASSED",
+        "tests/test_heg_join.py::test_crowding_pair_audit[False-not run]": "PASSED",
+        "tests/test_heg_limits.py::test_slow_window_stops_before_another_dispatch[1]": "PASSED",
+        "tests/test_heg_limits.py::test_slow_window_stops_before_another_dispatch[3]": "PASSED",
+        "tests/test_heg_limits.py::test_nonfinite_components_abort_before_estimation[0-nonfinite_energy]": "PASSED",
+        "tests/test_heg_limits.py::test_nonfinite_components_abort_before_estimation[1-nonfinite_t_lap]": "PASSED",
+        "tests/test_heg_limits.py::test_nonfinite_components_abort_before_estimation[2-nonfinite_t_grad]": "PASSED",
+        "tests/test_heg_limits.py::test_expiry_during_burn_has_no_energy_or_followup[False]": "PASSED",
+        "tests/test_heg_limits.py::test_expiry_during_burn_has_no_energy_or_followup[True]": "PASSED",
+        "tests/test_heg_limits.py::test_online_columns_match_original_complete_trajectory[128-32-65536]": "PASSED",
+        "tests/test_heg_limits.py::test_online_columns_match_original_complete_trajectory[9-11-811]": "PASSED",
+        "tests/test_heg_limits.py::test_online_columns_match_original_complete_trajectory[4-1-9]": "PASSED",
+        "tests/test_heg_limits.py::test_online_columns_match_original_complete_trajectory[16-5-463]": "PASSED",
+        "tests/test_heg_limits.py::test_online_columns_match_original_complete_trajectory[3-7-1301]": "PASSED",
+        "tests/test_heg_limits.py::test_online_columns_match_original_complete_trajectory[32-19-24003]": "PASSED",
+        "tests/test_heg_limits.py::test_partial_second_block_never_becomes_score": "PASSED",
+        "tests/test_heg_closing_workers.py::test_same_check_and_same_captured_rows[none-True]": "PASSED",
+        "tests/test_heg_closing_workers.py::test_same_check_and_same_captured_rows[none-False]": "PASSED",
+        "tests/test_heg_closing_workers.py::test_same_check_and_same_captured_rows[recorded-True]": "PASSED",
+        "tests/test_heg_closing_workers.py::test_same_check_and_same_captured_rows[recorded-False]": "PASSED",
+        "tests/test_heg_closing_workers.py::test_same_check_and_same_captured_rows[independent-True]": "PASSED",
+        "tests/test_heg_closing_workers.py::test_same_check_and_same_captured_rows[independent-False]": "PASSED",
+        "tests/test_heg_closing_workers.py::test_same_check_and_same_captured_rows[nan-True]": "PASSED",
+        "tests/test_heg_closing_workers.py::test_same_check_and_same_captured_rows[nan-False]": "PASSED",
+        "tests/test_heg_closing_workers.py::test_worker_exception_is_propagated": "PASSED",
+        "tests/test_heg_closing_workers.py::test_worker_and_kernel_options_reach_score": "PASSED",
+        "tests/test_heg_closing_workers.py::test_compiled_sampler_runs_serially_even_with_parallel_checks": "PASSED",
+        "tests/test_rowbatch.py::test_row_batch_grows_and_falls_back": "PASSED",
+        "tests/test_rowbatch.py::test_free_memory_in_a_cgroup": "PASSED",
+        "tests/test_rowbatch.py::test_free_memory_reads_the_limit_of_a_group_further_down": "PASSED",
+        "tests/test_rowbatch.py::test_fitting_rows_splits_only_what_does_not_fit": "PASSED"
+      },
+      "exit_code": 0,
+      "status": "exited",
+      "summary": [
+        "58 passed, 1 deselected, 6 warnings in 127.22s (0:02:07)"
+      ],
+      "elapsed": {
+        "real": "2m8.849s",
+        "user": "1m14.049s",
+        "sys": "0m2.223s"
+      }
+    },
+    "extra": {
+      "tree": "retry",
+      "command": "python -u -m pytest -v --tb=short -ra tests/test_rowbatch.py::test_generic_local_energy_without_padding tests/test_heg_workers.py tests/test_heg_kernels.py",
+      "start": "Wed Dec 30 18:59:34 UTC 2026",
+      "counts": {
+        "PASSED": 19
+      },
+      "tests": {
+        "tests/test_rowbatch.py::test_generic_local_energy_without_padding": "PASSED",
+        "tests/test_heg_workers.py::test_workers_keep_every_sample_and_last_chunk[revrev-all]": "PASSED",
+        "tests/test_heg_workers.py::test_workers_keep_every_sample_and_last_chunk[fdpsi-one]": "PASSED",
+        "tests/test_heg_workers.py::test_pair_refuses_unsupported_workers[True-HEG3D-2]": "PASSED",
+        "tests/test_heg_workers.py::test_pair_refuses_unsupported_workers[False-Hubbard-2]": "PASSED",
+        "tests/test_heg_workers.py::test_pair_refuses_unsupported_workers[False-HEG2D-0]": "PASSED",
+        "tests/test_heg_workers.py::test_pair_records_and_forwards_workers": "PASSED",
+        "tests/test_heg_workers.py::test_missing_or_mismatched_counts_fail_audit": "PASSED",
+        "tests/test_heg_kernels.py::test_kernel_equals_the_packaged_state[capped3d-both-spins]": "PASSED",
+        "tests/test_heg_kernels.py::test_kernel_equals_the_packaged_state[capped3d-one-down]": "PASSED",
+        "tests/test_heg_kernels.py::test_kernel_equals_the_packaged_state[capped3d-polarized]": "PASSED",
+        "tests/test_heg_kernels.py::test_kernel_equals_the_packaged_state[pair2d-backflow]": "PASSED",
+        "tests/test_heg_kernels.py::test_kernel_equals_the_packaged_state[pair2d-one-stage]": "PASSED",
+        "tests/test_heg_kernels.py::test_kernel_equals_the_packaged_state[pair2d-polarized]": "PASSED",
+        "tests/test_heg_kernels.py::test_kernel_equals_the_packaged_state[pair2d-spin-waves]": "PASSED",
+        "tests/test_heg_kernels.py::test_kernel_equals_the_packaged_state[pair2d-pair-motion]": "PASSED",
+        "tests/test_heg_kernels.py::test_kernel_equals_the_packaged_state[pair2d-lifts]": "PASSED",
+        "tests/test_heg_kernels.py::test_kernel_equals_the_packaged_state[pair2d-lifts-unequal]": "PASSED",
+        "tests/test_heg_kernels.py::test_kernel_equals_the_packaged_state[pair2d-law]": "PASSED"
+      },
+      "exit_code": null,
+      "status": "running",
+      "summary": [],
+      "elapsed": {}
+    }
+  }
+}

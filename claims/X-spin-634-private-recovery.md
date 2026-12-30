@@ -50,3 +50,25 @@ It cannot establish identical private arrays, independent replication, mixing or
 Sweeps 5–68 took 423.58 s, or 6.62 s per sweep. If that rate held, the guide would finish
 in 7.53 h from launch. This projection excludes 16 ordinary sweeps, production, checks, and the second sampler.
 No production blocks and no resumes. See [timing history](../VERIFICATION.md#reading-the-634-timing-warning).
+
+**Same-seed comparison at 132.** The [new summary](../audit/spin-634-private-recovery/warm-132.json)
+matches every recorded guide counter and both movement summaries of the [old save](../audit/spin-634-fast-resume/warm-132.json)
+across 105,971,712 inner attempts. All 256 ladders changed at physical temperature at least seven times.
+The original private arrays did not survive, so a full trajectory comparison is unavailable.
+
+**Latest recorded checkpoint.** At [sweep 196](../audit/spin-634-private-recovery/warm-196.json) the checksum
+and plan matched. 24,733 physical changes, minimum 38, median 99, maximum 129.
+10,953 full replays. Target repeat discrepancy 0.
+No resumes, production blocks, mixing verdict or energy at that save.
+
+| End sweep | Seconds in last 64 | Seconds per sweep | Guide hours at that interval |
+|---:|---:|---:|---:|
+| [68](../audit/spin-634-private-recovery/warm-68.json) | 423.58 | 6.62 | 7.53 |
+| [132](../audit/spin-634-private-recovery/warm-132.json) | 197.28 | 3.08 | 3.57 |
+| [196](../audit/spin-634-private-recovery/warm-196.json) | 266.42 | 4.16 | 4.76 |
+
+Average of all warm intervals through 196, 4.62 s per sweep. Projecting only the remaining
+3,900 guide sweeps at that average and counting elapsed scorer time once gives 5.26 h total.
+The scorer's built-in forecast uses the fastest of the last three intervals to check the budget.
+Neither estimate covers ordinary warm-up, production, final checks or the second score.
+The [panel experiment](https://github.com/jjoshua2/verifier/pull/34) uses archived inputs and does not affect this run.

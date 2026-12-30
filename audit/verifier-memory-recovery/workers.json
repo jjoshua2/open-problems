@@ -1,0 +1,27 @@
+[
+  {
+    "free_bytes": null,
+    "workers": 1,
+    "output_equal": true
+  },
+  {
+    "free_bytes": 0,
+    "workers": 1,
+    "output_equal": true
+  },
+  {
+    "free_bytes": 160,
+    "workers": 1,
+    "output_equal": true
+  },
+  {
+    "free_bytes": 350,
+    "workers": 2,
+    "output_equal": true
+  },
+  {
+    "free_bytes": 2048,
+    "workers": 4,
+    "output_equal": true
+  }
+]

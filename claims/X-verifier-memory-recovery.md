@@ -16,3 +16,23 @@ budget: Up to 5 CPU hours of bounded synthetic tests including isolation and CLI
 ---
 
 The separate 184-electron replay and the 229-electron measurements belong to other workers. This is a release check only.
+
+**December 30.** Merged [#31](https://github.com/jjoshua2/verifier/pull/31) as
+[81df3c6b](https://github.com/jjoshua2/verifier/commit/81df3c6ba45c1642684258c5488d1c9d6d7d0c59).
+The integration tree used 02ff2c1d with only the three test overrides from ce2751ad.
+The 24 memory and worker checks and all seven gas and molecule controls passed. Five simulated
+memory budgets selected 1, 1, 1, 2 and 4 workers with identical output, including the final partial chunk.
+See the [test inventory](../audit/verifier-memory-recovery/checks.json),
+[worker probe](../audit/verifier-memory-recovery/check_workers.py) and [output](../audit/verifier-memory-recovery/workers.json).
+The [archived 184-electron replay](../log/2026-12-30-X-heg184-closing-memory-Codex.md) is a separate diagnostic.
+The source tree matched the reviewed GitHub blobs. The launcher verified the bundle and all seven launcher tests passed.
+No upstream or impurity pin change.
+
+All three changed restart cases of [#30](https://github.com/jjoshua2/verifier/pull/30) passed, including a new process
+after hybrid sampler loss. The first Linux isolation score reached 4,096 warm-up sweeps and 16,384 draws.
+The paired control is running. The separate CLI fixture uses its original deadline.
+
+[PR 32](https://github.com/jjoshua2/verifier/pull/32) handles allocation failures after the estimate.
+Five injected failures reproduced on #31. The revised tests passed on the follow-up including
+a discontinuous path, unrelated errors and unchanged gates on a partial five-electron score.
+This code remains outside the release.
