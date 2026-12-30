@@ -17,14 +17,14 @@ def automorphisms(N, bi, bj, J=1.):
             if len(set(g)) == N and (A[np.ix_(g, g)] == A).all(): out.append(g)
     return np.array(out, np.int32)
 def logs(c, X): o = np.empty((len(X), 4)); w = np.empty((len(X), len(c.bi), 3)); e = np.empty(len(X)); pair._l.probe(c.N, len(c.bi), c.bi, c.bj, c.J, c.f, np.array([0., 0., 1., 2.]), len(X), np.ascontiguousarray(X, np.int32), o, w, e); return o[:, 0], o[:, 1] * (-1.)**((X > 0) * np.arange(c.N)).sum(1)
-def dets(c, X):
-    s, l = np.linalg.slogdet(np.stack([c.f[np.ix_(np.nonzero(x > 0)[0], np.nonzero(x < 0)[0])] for x in X])); return l, s * (-1.)**((X > 0) * np.arange(c.N)).sum(1)
+def dets(c, X, turn=False):      # turn: every spin turned over, the same as f(i, j) -> f(j, i)
+    f = c.f.T if turn else c.f; s, l = np.linalg.slogdet(np.stack([f[np.ix_(np.nonzero(x > 0)[0], np.nonzero(x < 0)[0])] for x in X])); return l, s * (-1.)**((X > 0) * np.arange(c.N)).sum(1)
 if __name__ == "__main__":
     if sys.argv[1].endswith(".npz"):      # f, K and x of an entry's state file
         z = np.load(sys.argv[1]); K = np.triu(z["K"], 1); i, j = np.nonzero(K); c = pair.Cell(len(K), np.stack([i, j], 1), K[i, j], np.ascontiguousarray(z["f"].astype(float))); x = c.start(16, 1); x, *_ = c.run(x, pair.HOST, 5, 300, 1, 1, 0, mode=0)
     else: c, x, tw, _ = hosts.cell(sys.argv[1])
     n = int(sys.argv[2]) if len(sys.argv) > 2 else 64; G = automorphisms(c.N, c.bi, c.bj, c.J); print(sys.argv[1], len(G), "symmetries", flush=True)
-    X = c.run(np.concatenate([x] * (64 // len(x) + 1))[:64], pair.HOST, 3, 60, max(1, n // 64), 8, 0, mode=0)[3].reshape(-1, c.N)[:n]; l0, s0 = dets(c, X); r = np.array([s0 * s * np.exp(np.clip(l - l0, -50, 50)) for l, s in (dets(c, X[:, g]) for g in G)]); m = np.median(r, 1); a = np.minimum(1, r**2).mean(1); o = np.argsort(-a)      # a: Metropolis acceptance of g, 1 for an exact symmetry
+    X = c.run(np.concatenate([x] * (64 // len(x) + 1))[:64], pair.HOST, 3, 60, max(1, n // 64), 8, 0, mode=0)[3].reshape(-1, c.N)[:n]; l0, s0 = dets(c, X); G = G if np.allclose(c.f, c.f.T) else np.concatenate([G, -1 - G]); r = np.array([s0 * s * np.exp(np.clip(l - l0, -50, 50)) for l, s in (dets(c, X[:, -1 - g if g[0] < 0 else g], g[0] < 0) for g in G)]); m = np.median(r, 1); a = np.minimum(1, r**2).mean(1); o = np.argsort(-a)      # a: Metropolis acceptance of g, 1 for an exact symmetry
     exact = np.abs(np.abs(r) - 1).max(1) < 1e-6; print("exact symmetries", exact.sum(), "| largest acceptances of the others", [(round(float(a[k]), 3), round(float(r[k].mean()), 2)) for k in o if not exact[k]][:24], "| above 0.2:", int((a[~exact] > .2).sum()), "above 0.05:", int((a[~exact] > .05).sum()), flush=True); 
     keep = [int(np.nonzero((G == np.arange(c.N)).all(1))[0][0])]      # one operation per copy: copies that differ by an exact symmetry have the same amplitudes
     for k in o:

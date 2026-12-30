@@ -1,7 +1,7 @@
 """Sum of versions of one projected pair state times a second-order factor of the sum's own local energy, for S = 1/2 magnets (one spin per site, total S^z = 0).
 
     phi(x) = det f(up sites, down sites), both lists sorted, times (-1)^(sum of the up sites)      (f is an N x N table)
-    Psi(x) = sum_g phi(x o g),   (x o g)_i = x_{g(i)}                                               (g: site permutations that are symmetries of H)
+    Psi(x) = sum_g phi(x o g),   (x o g)_i = x_{g(i)}                                               (g: site permutations that are symmetries of H; a row of -1 - g(i) also turns every spin over, that is f(i, j) -> f(j, i))
     state  = Psi exp(a G) (1 + (1 - a) (G + s' u^2)),    G = -t u + s' (W - w),    s' = s / (1 + (R / 100000 q)^2)
     u = E - m,    E = (H Psi)(x) / Psi(x) = sum_g p_g E_g,    W = (H^2 Psi)(x) / Psi(x) - E^2 = sum_g p_g (W_g + E_g^2) - E^2,    p_g = phi(x o g) / Psi(x)
     a = 1 / (1 + (R/q)^2 + ((W - w)/k)^2),    R = (sum_g phi_g^2 R_g / sum_g phi_g^2) (sum_g |phi_g| / Psi)^2
@@ -45,7 +45,7 @@ def build(instance):
         return logabs, 1.0 - 2.0 * (odd % 2), E, R, W
 
     def one(p, x):
-        l, sg, E, R, W = jax.vmap(lambda g: version(p["f"], p["K"], x[g]))(p["G"].astype(jnp.int32))
+        l, sg, E, R, W = jax.vmap(lambda g: version(jnp.where(g[0] < 0, p["f"].T, p["f"]), p["K"], x[jnp.where(g < 0, -1 - g, g)]))(p["G"].astype(jnp.int32))
         top = jax.lax.stop_gradient(jnp.max(l))
         phi = sg * jnp.exp(l - top)
         Psi, total, square = jnp.sum(phi), jnp.sum(jnp.abs(phi)), jnp.sum(phi * phi)

@@ -8,13 +8,14 @@
 #include "fast.cpp"
 #undef qmbl_init
 #undef logpsi
-static int ng; static vector<int> G, Gi;      // G[g][i] = g(i): site i of version g reads spin g(i);  Gi: its inverse
-static void versions(int n, const int *g) { if (n > 64) std::abort(); ng = n; G.assign(g, g + size_t(n) * N); Gi.resize(G.size()); for (int v = 0; v < n; v++) for (int i = 0; i < N; i++) Gi[size_t(v) * N + G[size_t(v) * N + i]] = i; }
+static int ng; static vector<char> flip; static vector<double> fT; static Lat LT;      // flip[v]: version v also turns every spin over, which is the same as f(i, j) -> f(j, i).  Its row of the input holds -1 - g(i)
+static vector<int> G, Gi;      // G[g][i] = g(i): site i of version g reads spin g(i);  Gi: its inverse
+static void versions(int n, const int *g) { if (n > 64) std::abort(); ng = n; G.assign(g, g + size_t(n) * N); flip.assign(n, 0); for (int v = 0; v < n; v++) if (G[size_t(v) * N] < 0) { flip[v] = 1; for (int i = 0; i < N; i++) G[size_t(v) * N + i] = -1 - G[size_t(v) * N + i]; } fT.resize(size_t(N) * N); for (int i = 0; i < N; i++) for (int j = 0; j < N; j++) fT[size_t(i) * N + j] = f[size_t(j) * N + i]; LT = L; LT.f = fT.data(); Gi.resize(G.size()); for (int v = 0; v < n; v++) for (int i = 0; i < N; i++) Gi[size_t(v) * N + G[size_t(v) * N + i]] = i; }
 static inline int at(int v, int s) { return Gi[size_t(v) * N + s]; }
 struct Sum { double lg; int sg; Obs2 o; };      // log|Psi|, sign, local values
 struct Many {
   vector<State> S; vector<int> X; vector<Obs2> o; Many(int k = ng) : S(k, State(L)), X(N), o(k) {}
-  static void rebuild(State &T, int v, const int *x) { vector<int> y(N); int odd = 0; for (int s = 0; s < N; s++) { y[at(v, s)] = x[s]; if (x[s] > 0) odd ^= at(v, s) & 1; } T.set(y.data()); if (odd) T.sg = -T.sg; }
+  static void rebuild(State &T, int v, const int *x) { vector<int> y(N); int odd = 0; for (int s = 0; s < N; s++) { y[at(v, s)] = x[s]; if (x[s] > 0) odd ^= at(v, s) & 1; } if (flip[v]) { static thread_local std::unique_ptr<State> Z; if (!Z || Z->N != N) Z.reset(new State(LT)); Z->set(y.data()); T.assign(*Z); } else T.set(y.data()); if (odd) T.sg = -T.sg; }
   void one(int v, const int *x) { rebuild(S[v], v, x); }
   void set(const int *x) { X.assign(x, x + N); for (int v = 0; v < ng; v++) one(v, x); }
   double top() const { double m = -INFINITY; for (auto &s : S) m = std::max(m, s.lg); return m; }
@@ -73,7 +74,7 @@ void logpsi(const int8_t *x, int nc, int ns, double *re, double *im) {      // b
 void slopes(int K, const int *cls, int ns, const int *x, double *O, double *size) {
 #pragma omp parallel for schedule(dynamic, 8)
   for (int s = 0; s < ns; s++) { Many M; M.set(x + size_t(s) * N); double *o = O + size_t(s) * K, m = M.top(), z = 0, u = 0; std::fill(o, o + K, 0.); for (auto &S : M.S) { double a = S.sg * std::exp(S.lg - m); z += a; u += std::fabs(a); } size[s] = u / std::fabs(z);
-    for (auto &S : M.S) { double a = S.sg * std::exp(S.lg - m) / z; for (int b = 0; b < L.n; b++) for (int c = 0; c < L.n; c++) o[cls[size_t(S.up[c]) * N + S.dn[b]]] -= a * S.M[size_t(2 * b + 1) * N + 2 * c]; } } }
+    for (int v = 0; v < ng; v++) { auto &S = M.S[v]; double a = S.sg * std::exp(S.lg - m) / z; for (int b = 0; b < L.n; b++) for (int c = 0; c < L.n; c++) o[cls[flip[v] ? size_t(S.dn[b]) * N + S.up[c] : size_t(S.up[c]) * N + S.dn[b]]] -= a * S.M[size_t(2 * b + 1) * N + 2 * c]; } } }
 // E, R, W of the sum at x and at every exchange of a bond, with h_b = J_b / 2 Psi(x_b) / Psi(x); same layout as table2 of pair.cpp, so second.py can tune from it
 static void around(const Many &M, const Sum &a, double *q) { Many &A = scratch(); for (int b = 0; b < nb; b++, q += 4) { q[0] = q[1] = q[2] = q[3] = 0; int i = bi[b], j = bj[b]; if (M.X[i] == M.X[j]) continue; if (M.X[i] < 0) std::swap(i, j); Sum c = M.near(A, i, j); q[0] = c.o.E; q[1] = c.o.R; q[2] = c.o.W; q[3] = .5 * Jb[b] * std::exp(c.lg - a.lg) * c.sg * a.sg; } q[0] = a.o.E; q[1] = a.o.R; q[2] = a.o.W; q[3] = 0; }
 void table(int ns, const int *x, double *o) {

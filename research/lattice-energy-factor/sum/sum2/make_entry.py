@@ -3,7 +3,7 @@
 import ctypes, json, os, sys, numpy as np, sum2, state
 import jax; jax.config.update("jax_enable_x64", True); import jax.numpy as jnp
 c, G, x0 = sum2.load(sys.argv[1]); r = json.load(open(sys.argv[2])); out = sys.argv[3]; os.makedirs(out, exist_ok=True); N = c.N; tw = [float(r[k]) for k in ("t", "m", "q", "s", "w", "k")]; b = np.stack([c.bi, c.bj], 1); K = np.zeros((N, N)); np.add.at(K, (c.bi, c.bj), c.J); K = K + K.T
-f = c.f / np.abs(c.f).max(); assert np.allclose(f, f.T); p = {a: jnp.asarray(v) for a, v in dict(f=f, K=K, G=G.astype(np.int32), **dict(zip("tmqswk", tw))).items()}; np.savez_compressed(out + "/state.npz", **p)
+f = c.f / np.abs(c.f).max(); p = {a: jnp.asarray(v) for a, v in dict(f=f, K=K, G=G.astype(np.int32), **dict(zip("tmqswk", tw))).items()}; np.savez_compressed(out + "/state.npz", **p)
 np.concatenate([[N, len(b)], tw, f.ravel(), np.column_stack([b, c.J]).ravel(), [len(G)], G.ravel()]).astype(np.float64).tofile(out + "/state.bin"); q = np.random.default_rng(9); x = np.concatenate([x0[:8], c.start(8, 9)]).astype(np.int8); fn = jax.jit(state.build({"n_sites": N})); l = np.asarray(fn(p, jnp.asarray(x))); np.savez(out + "/configs.npz", x=x, logpsi=l)
 D = sum2._s; print("init", D.qmbl_init((out + "/state.bin").encode())); re, im = sum2.logpsi(x); print("JAX against C++ on 16 configurations: %.1e, signs %.1e" % (abs(re - l.real).max(), abs(np.exp(1j * im) - np.exp(1j * l.imag)).max()))
 def exchange(y): y = y.copy(); i, j = q.choice(np.nonzero(y > 0)[0]), q.choice(np.nonzero(y < 0)[0]); y[i], y[j] = -1, 1; return y
