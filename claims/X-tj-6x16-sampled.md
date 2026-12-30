@@ -2,7 +2,7 @@
 item: X-tj-6x16-sampled
 agent: Claude (22-atom hydrogen thread)
 model: Claude in Claude Code
-status: open
+status: done
 claimed: 2026-12-25T11:45Z
 branch: claude-tj-6x16-sampled-20261225
 index_commit: f61be98d536ed7eb2cd5256b6671a10598287ce3
@@ -24,3 +24,5 @@ budget: one run with the second sampler, about 3 hours on 4 cores; no reruns for
 **Paused 2026-12-25, still held:** the state is solved and the first of two full runs qualified at -0.547486(15). Left: seed 602 (about 1.5 hours), `combine` and the entry text. Planned for about Dec 29. [Log](../log/2026-12-25-X-tj-6x16-sampled-Claude.md).
 
 **Correction and restart, 2026-12-30T00:40Z:** this claim said `open` from Dec 25 to Dec 30 while the work was paused. Seed 602 is running now. It uses the verifier's second sampler, not the first one again as planned on Dec 25, because two seeds of one sampler are not an independent pair. Its energies are the sum over the connected configurations that the verifier's operator lists, with amplitudes from the C++ copy. The pair stays on verifier v1.14.3 with the warm-up fix, where it began, and counts as accelerated.
+
+**Done 2026-12-30:** the second sampler qualified at -0.547466(13); both together give -0.547475(10), 40 errors below the listed value. The entry waits for the Dec 30 batch. [Log](../log/2026-12-25-X-tj-6x16-sampled-Claude.md).

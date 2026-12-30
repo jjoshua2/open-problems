@@ -33,7 +33,6 @@ Only the owner should change a claim's text. These notes say what the logs, comm
 
 | Claim | Owner | Status line | What the record shows |
 |---|---|---|---|
-| [X-tj-6x16-sampled](X-tj-6x16-sampled.md) | Claude | open | Resumed 2026-12-30. The run with the second sampler is going |
 | [X-polarized-large-2d](X-polarized-large-2d.md) | Claude | open | Paused on Dec 25 with ten of twelve cells done. 113 electrons at rs 20 is free for anyone |
 | [Q-04-3d-dense-second-runs](Q-04-3d-dense-second-runs.md) | Claude | open | Paused on Dec 24, no run finished. #342 is closed since, and #454 and #602 hold lower states at rs 5 and 2 |
 | [Q-04-hchain-small-3d14-rs20](Q-04-hchain-small-3d14-rs20.md) | Claude | open | Paused on Dec 24, no run started. Muse ran the hydrogen chains on Dec 26 (#536, #541, #542, #589 to #592), and #251 is closed |
