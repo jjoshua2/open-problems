@@ -1,6 +1,8 @@
 #!/bin/bash
-# family.sh name json [narrow-coarse...] : universal certificate, box 7, then grids 48 and 32
-cd /tmp/hub/fw
-MEMORY=12 python3 whole.py $1 "$2" '[[1.0,80],[1.0,120,1],[1.0,250,1]]' '[[16,[[0.3,80]]]]' > /tmp/hub/fam_$1.log 2>&1
-python3 refine.py $1 48 20 >> /tmp/hub/fam_$1.log 2>&1
-python3 refine.py ${1}_g48 32 20 >> /tmp/hub/fam_$1.log 2>&1
+# family.sh name json [first fine grid] : certificate for all cells: coarse grid, a finer one, polishing on 48 by 48 momenta, floors of all shapes
+set -e
+cd "$(dirname "$0")"
+MEMORY=${MEMORY:-12} python3 whole.py $1_a "$2" '[[1.0,80],[1.0,120,1],[1.0,250,1]]' "[[${3:-16},[[0.3,80]]]]" $4
+python3 refine.py $1_a 48 20
+mv certificates/$1_a_g48.npz certificates/$1.npz
+python3 floors.py $1
