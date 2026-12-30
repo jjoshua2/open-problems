@@ -1,0 +1,47 @@
+{
+  "seconds": 27.3732508749963,
+  "maxRssKiB": 314888,
+  "cpus": [
+    0,
+    1
+  ],
+  "steps": [
+    {
+      "step": "original-manifest",
+      "seconds": 0.0508181799959857,
+      "peakRssKiB": 28
+    },
+    {
+      "step": "independent-manifest",
+      "seconds": 0.05095461600285489,
+      "peakRssKiB": 12
+    },
+    {
+      "step": "fixed-sector-primary",
+      "seconds": 11.872170098002243,
+      "peakRssKiB": 313756
+    },
+    {
+      "step": "fixed-sector-qside",
+      "seconds": 13.378352772000653,
+      "peakRssKiB": 273476
+    },
+    {
+      "step": "archived-transfer-cover",
+      "seconds": 0.05074683200655272,
+      "peakRssKiB": 92
+    },
+    {
+      "step": "external-independent-audit",
+      "seconds": 0.15103725199878681,
+      "peakRssKiB": 28692
+    },
+    {
+      "step": "finite-ap16-transfer",
+      "seconds": 1.8183480299994699,
+      "peakRssKiB": 13232
+    }
+  ],
+  "user": 26.114031,
+  "system": 1.112567
+}

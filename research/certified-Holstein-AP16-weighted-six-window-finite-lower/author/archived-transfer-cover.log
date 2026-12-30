@@ -1,0 +1,6 @@
+cover 7 exact
+cover 8 exact
+cover 15 exact
+cover 64 exact
+shifted PH exact all 64 electron states
+{'id': 'Holstein/chain_51_O_f25_w1_g1.5', 'sha': '5308af412ce57553604e935e14050183869bfd18', 'tdl_floor': '-733/500', 'finite_total': '-73641/1000', 'lower_float': -73.641, 'prior_weighted_total': '-74.2245318', 'gain': 0.5835318, 'stated_variational': '-708626288747/10000000000'}

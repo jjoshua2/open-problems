@@ -1,0 +1,4 @@
+source and all three fixed archived W/T/g/lambda witnesses match
+PH all 64 local determinant phases/charges and hopping checked {1: 10, 2: 40, 3: 60, 4: 40, 5: 10}
+literal finite windows unsigned site weights [100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100] signed edge weights [100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, -100] CAR checks 549120 seams 34320 all charges {6: 720, 5: 11520, 4: 50400, 3: 80640, 2: 50400, 1: 11520, 0: 720}
+exact finite L -2932/125 gain 327456311/625000000 U -1408866332297/62500000000 width 57133667703/62500000000

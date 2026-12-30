@@ -2,7 +2,7 @@
 item: X-Holstein-AP16-weighted-six-window-finite-lower
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T12:50Z
 branch: research-index
 index_commit: 26caf8c4a02e01e68f765aaedc71910e55096700
@@ -16,3 +16,5 @@ budget: 2CPU/10min/2GiB preflight source dependencies and exact scripts, no cand
 ---
 
 Current actual archive audit e5abfbaca2de8b6929228672297a07da6093f266cf1cfd16370d275c59806c08 clean. Design-only source archive read and hashes verified before claim. Prior smaller AP4/P6/AP8 precise lowers stronger; no padding those rows. Exact weighted AP16 finite transfer only.
+
+Independent PASS: L−23.456, gain .5239300976t, width .914138683248t. See research/certified-Holstein-AP16-weighted-six-window-finite-lower/RESULT.md.

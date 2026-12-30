@@ -1,0 +1,10 @@
+{
+  "instance": "Holstein/chain_16_A_f8_w1_g1.5",
+  "officialBlob": "54f057a69cddb4f83335aaa892a93ed674f05012",
+  "CARLocalGaugeChecks": 549120,
+  "seamCARChecks": 34320,
+  "weightedChargeSum": 8,
+  "lower": "-2932/125",
+  "strictGain": "327456311/625000000",
+  "width": "57133667703/62500000000"
+}

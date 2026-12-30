@@ -1,0 +1,6 @@
+chain_inf_f0.5_w1_g1.5.json 94c59267441136b637d87568c746ee5f707d4f2d
+chain_51_O_f25_w1_g1.5.json 5308af412ce57553604e935e14050183869bfd18
+sector 1 P 7676 connected Q 10176 cross 10678 all per occupation cutoff completeness conditions exact
+sector 2 P 168805 connected Q 304611 cross 355976 all per occupation cutoff completeness conditions exact
+sector 3 P 366546 connected Q 764100 cross 950938 all per occupation cutoff completeness conditions exact
+PASS TDL -733/500 finite -73641/1000

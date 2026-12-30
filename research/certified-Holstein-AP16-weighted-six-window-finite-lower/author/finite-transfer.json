@@ -1,0 +1,415 @@
+{
+  "instance": "Holstein/chain_16_A_f8_w1_g1.5",
+  "officialBlob": "54f057a69cddb4f83335aaa892a93ed674f05012",
+  "W": [
+    "3/25",
+    "17/100",
+    "21/100",
+    "21/100",
+    "17/100",
+    "3/25"
+  ],
+  "T": [
+    "1/10",
+    "23/100",
+    "17/50",
+    "23/100",
+    "1/10"
+  ],
+  "lambda": "-341/1000",
+  "localShiftedChargeFloors": [
+    "0",
+    "-341/1000",
+    "-341/1000",
+    "-341/1000",
+    "-341/1000",
+    "-341/1000",
+    "0"
+  ],
+  "windows": [
+    {
+      "start": 0,
+      "sites": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "gauge": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "crossesSeam": false
+    },
+    {
+      "start": 1,
+      "sites": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gauge": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "crossesSeam": false
+    },
+    {
+      "start": 2,
+      "sites": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "gauge": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "crossesSeam": false
+    },
+    {
+      "start": 3,
+      "sites": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "gauge": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "crossesSeam": false
+    },
+    {
+      "start": 4,
+      "sites": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "gauge": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "crossesSeam": false
+    },
+    {
+      "start": 5,
+      "sites": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "gauge": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "crossesSeam": false
+    },
+    {
+      "start": 6,
+      "sites": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "gauge": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "crossesSeam": false
+    },
+    {
+      "start": 7,
+      "sites": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "gauge": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "crossesSeam": false
+    },
+    {
+      "start": 8,
+      "sites": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "gauge": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "crossesSeam": false
+    },
+    {
+      "start": 9,
+      "sites": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "gauge": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "crossesSeam": false
+    },
+    {
+      "start": 10,
+      "sites": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gauge": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "crossesSeam": false
+    },
+    {
+      "start": 11,
+      "sites": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        0
+      ],
+      "gauge": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "crossesSeam": true
+    },
+    {
+      "start": 12,
+      "sites": [
+        12,
+        13,
+        14,
+        15,
+        0,
+        1
+      ],
+      "gauge": [
+        1,
+        1,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "crossesSeam": true
+    },
+    {
+      "start": 13,
+      "sites": [
+        13,
+        14,
+        15,
+        0,
+        1,
+        2
+      ],
+      "gauge": [
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "crossesSeam": true
+    },
+    {
+      "start": 14,
+      "sites": [
+        14,
+        15,
+        0,
+        1,
+        2,
+        3
+      ],
+      "gauge": [
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "crossesSeam": true
+    },
+    {
+      "start": 15,
+      "sites": [
+        15,
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "gauge": [
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "crossesSeam": true
+    }
+  ],
+  "siteCoverage": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+  ],
+  "bondCoverage": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+  ],
+  "signedBondCoverage": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "-1"
+  ],
+  "globalFixedChargeMasks": 12870,
+  "CARLocalGaugeChecks": 549120,
+  "seamCARChecks": 34320,
+  "weightedChargeSum": 8,
+  "lower": "-2932/125",
+  "priorLower": "-14987456311/625000000",
+  "strictGain": "327456311/625000000",
+  "upperUnchanged": "-1408866332297/62500000000",
+  "width": "57133667703/62500000000",
+  "allDomain": "local even CAR operators tensor spectator electronic/phonon identity; each window shifted floor on every charge sector; finite support quadratic-form identity extends by density, bounded hopping and oscillator coupling relatively form bounded; no oscillator cutoff."
+}

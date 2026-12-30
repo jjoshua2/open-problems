@@ -9054,3 +9054,11 @@ Actual signed P4x4 fixed8+8 U6 source372f1cb3c524e037476a6f87e48d8a1226704381; f
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Hubbard/square_16_P_8_6 | -0.6595136307229375 t/site | -10.552218091567 | HUBBARD-P16-HALF-U6-CONE-FP32 | ready; independently verified complete P matrix residual and all25 PSD blocks |
+
+## AP16 weighted six-window exact finite cyclic transfer (December 30 UTC)
+
+Actual AP16 N8 t=ω=1 g=3/2; exact weighted open six-site full oscillator floor λ=−341/1000 all local charges. Independent literal AP finite cyclic weight coverage, CAR/PH, full archived tail replay. Sum translated local operators equals H+g²N; L=16λ−18=−23.456t. Prior U−22.541861316752 unchanged. New finite transfer, existing local proof retrospective. [Proof and audit](research/certified-Holstein-AP16-weighted-six-window-finite-lower/RESULT.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Holstein/chain_16_A_f8_w1_g1.5 | -23.456 t, total | -23.456 | HOLSTEIN-AP16-WEIGHTED-SIX-WINDOW | ready; independently audited all-charge full oscillator finite cyclic transfer |

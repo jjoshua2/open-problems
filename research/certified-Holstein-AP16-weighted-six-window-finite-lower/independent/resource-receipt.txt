@@ -1,0 +1,9 @@
+Observed fixed archived replay (fresh extraction, CPU0 pinned; 2GiB RLIMIT_AS and 600s timeout):
+original-manifest 0.010472136003954802
+independent-manifest 0.003552970003466711
+primary 12.1604690690001
+qside 13.916342716001964
+cover 0.033238834999792743
+old-independent 0.1641922849958064
+all archived witnesses passed byte-identical 26.28866770100285 314908 KiB maxRss
+Finite independent Python exact proof ran on CPU0 (brief concurrent overlap on same pinned CPU, no additional CPU); finite.log complete receipt.
