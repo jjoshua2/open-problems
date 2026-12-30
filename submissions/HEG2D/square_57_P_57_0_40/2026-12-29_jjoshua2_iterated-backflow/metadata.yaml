@@ -14,8 +14,8 @@ state:
   entry_point: "state.py:build"
   build: null
   kernel: null
-  code_url: "https://github.com/jjoshua2/open-problems/tree/23bfa7933dafd6ebe8c4fe89e4184cfd70f3045f/research/heg2d-ladder/claude-iterated-polarized/square_57_P_57_0_40"
-  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/23bfa7933dafd6ebe8c4fe89e4184cfd70f3045f/research/heg2d-ladder/claude-iterated-polarized/square_57_P_57_0_40/params.npz"
+  code_url: "https://github.com/jjoshua2/open-problems/tree/3f783846f017964ecf0b6295ecbb57fe8362cf69/research/heg2d-ladder/claude-iterated-polarized/square_57_P_57_0_40"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/3f783846f017964ecf0b6295ecbb57fe8362cf69/research/heg2d-ladder/claude-iterated-polarized/square_57_P_57_0_40/params.npz"
   checkpoint_sha256: "ac6fea6c5606752705fbb92e6e1878d9ac03752a4d48871a45296ce46749d7af"
   licence: "Apache-2.0"
 compute:
