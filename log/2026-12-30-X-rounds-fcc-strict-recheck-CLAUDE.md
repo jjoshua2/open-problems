@@ -20,7 +20,7 @@ evidence: own sampling
 evaluator: qmbl-gas-rounds-spin/train at c964ac0d, double, GCC 13.3, checked against its state.py in JAX x64
 artifacts: https://github.com/jjoshua2/open-problems/tree/claude-rounds-fcc-strict-20261230/research/heg3d-fcc/claude-rounds-recheck
 branch: claude-rounds-fcc-strict-20261230
-commit: 76827021bad0d7461dae7b78f85a890e910fc854
+commit: 416642c368eefb0e9e8e3901cf1624cd3bb468a4
 pr: none
 ---
 
