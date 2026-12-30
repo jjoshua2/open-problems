@@ -1,0 +1,14 @@
+P D 9075135300 D2 82358080713306090000 single levels 57 histograms 54964
+fixed structural comparison t -208/5 single K < t/2 1606672 pair K < t 9560475941312
+fixed structural comparison t -41457/1000 single K < t/2 1606672 pair K < t 9560475941312
+fixed structural comparison t -209/5 single K < t/2 1606672 pair K < t 9560475941312
+orbital levels/mult [((-4, 0), 1), ((-3, 0), 4), ((-2, 0), 4), ((-1, 0), 4), ((0, 0), 10), ((1, 0), 4), ((2, 0), 4), ((3, 0), 4), ((4, 0), 1)]
+PA D 9075135300 D2 82358080713306090000 single levels 843 histograms 1116229
+fixed structural comparison t -218/5 single K < t/2 570320 pair K < t 1600161491728
+fixed structural comparison t -43499/1000 single K < t/2 570432 pair K < t 1944667228944
+fixed structural comparison t -46 single K < t/2 177933 pair K < t 170712308779
+orbital levels/mult [((-2, -1), 2), ((-2, 0), 2), ((-2, 1), 2), ((-1, -1), 4), ((-1, 0), 4), ((-1, 1), 4), ((1, -1), 4), ((1, 0), 4), ((1, 1), 4), ((2, -1), 2), ((2, 0), 2), ((2, 1), 2)]
+P nonzero motifs 429 orbital pair-of-pairs 8304 difference families 240
+canonical abs signatures 149
+LP structure rows 54964 row nonzeros (before final coefficient cancellations) 5873826 max row 150 aux variables 7285 two inequality nonzeros 67202
+exact local-envelope assignments 365217536 direct tuple checks 12129340416 subset-increment updates 758083776

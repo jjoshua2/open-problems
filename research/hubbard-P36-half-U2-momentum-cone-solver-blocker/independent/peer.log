@@ -1,0 +1,3 @@
+MOTIFS 429 tuples 8304 masks 365217536 direct tests 12129340416 implied author subset increments 758083776 sigs 149
+ALL_LOCAL_MAXIMA_EXACT 365217536 tests 12129340416 cells 210753 elapsed 2.68552 rss 3200
+FULL_CSR_MATCH rows 69534 cols 7343 histogram_nnz 5928790 nnz 5995992 maxrow 151 elapsed 4.43225 rss 53252

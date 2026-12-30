@@ -1,0 +1,13 @@
+scipy 1.17.0 standalone highspy None
+bundled HiGHS 1 8 0
+before solver (<HighsStatus.kOk: 0>, 'choose') set HighsStatus.kOk after (<HighsStatus.kOk: 0>, 'ipm')
+before run_crossover (<HighsStatus.kOk: 0>, 'on') set HighsStatus.kOk after (<HighsStatus.kOk: 0>, 'off')
+before simplex_iteration_limit (<HighsStatus.kOk: 0>, 2147483647) set HighsStatus.kOk after (<HighsStatus.kOk: 0>, 0)
+callback registration on empty handle OK, input fields ['__class__', '__delattr__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__pybind11_module_local_v11_system_libstdcpp_gxx_abi_1xxx_use_cxx11_abi_1__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__str__', '__subclasshook__', '_pybind11_conduit_v1_', 'user_interrupt']
+callback output fields ['__class__', '__delattr__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__pybind11_module_local_v11_system_libstdcpp_gxx_abi_1xxx_use_cxx11_abi_1__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__str__', '__subclasshook__', '_pybind11_conduit_v1_', 'ipm_iteration_count', 'log_type', 'mip_dual_bound', 'mip_gap', 'mip_node_count', 'mip_primal_bound', 'mip_solution', 'objective_function_value', 'pdlp_iteration_count', 'running_time', 'simplex_iteration_count']
+getSolution fields ['__class__', '__delattr__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__pybind11_module_local_v11_system_libstdcpp_gxx_abi_1xxx_use_cxx11_abi_1__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__str__', '__subclasshook__', '_pybind11_conduit_v1_', 'col_dual', 'col_value', 'dual_valid', 'row_dual', 'row_value', 'value_valid'] empty False 0
+getInfo counters 0 0 0
+wrapper 244     lpFailCondition = model_status != _h.HighsModelStatus.kOptimal
+wrapper 245     if (isMip and mipFailCondition) or (not isMip and lpFailCondition):
+wrapper 261     solution = highs.getSolution()
+No model passed, no solve invoked.

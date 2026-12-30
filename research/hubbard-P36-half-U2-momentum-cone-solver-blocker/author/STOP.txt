@@ -1,0 +1,1 @@
+STOP: own command interrupted immediately after seeing unrequested HiGHS automatic dual-simplex cleanup from imprecise IPX/crossover. Exit130; no return profile. This is required by frozen no-alternate-solver protocol. Scope NONWIN/solver blocker. No numerical candidate exact score.

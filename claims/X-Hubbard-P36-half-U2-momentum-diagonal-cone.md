@@ -2,7 +2,7 @@
 item: X-Hubbard-P36-half-U2-momentum-diagonal-cone
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T13:07Z
 branch: research-index
 index_commit: 97659deb9d2c2d5652072f595219dbc17615bf19
@@ -16,3 +16,5 @@ budget: 2CPU/30min/3GiB including preflight exact envelope counts and sparse mem
 ---
 
 Fresh current audit 25cc4e930e97fb63cccdc8b67c91f784be6c19f231ba7b6dfdbd11fcd837b671 clean. Exact design only, no held-out effort trial or same P36 claim. P36 full catalogue row not open-problems subset. Prior rigorous L preserved unless independent pass. See research/hubbard-P36-U2-momentum-cone-design/DESIGN.md.
+
+Author structural PASS; sole IPM solve stopped automatic unapproved fallback, no q or result. Scoped solver blocker, prior lower unchanged; independent structural audit FULL PASS. See research/hubbard-P36-half-U2-momentum-cone-solver-blocker/RESULT.md.
