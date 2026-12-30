@@ -162,6 +162,8 @@ F17, steps (2026-12-30): the state without stripes, 30 training steps, has -0.76
 
 **Outcome of F17: failed.** 10,240 fresh direct samples of the state after its second fit give -0.76582(17), 0.0006(2) below the stripe at the same stage (-0.765174(79)). The second fit used 10,240 samples here and 5,120 for the stripe. At 1/6 holes on 12x12 no stripes is therefore lowest at U = 2, 4, 6 and 10, and the response brings twice as much without stripes as with them.
 
+F17, verifier (research 2.10.0, first sampler, 131,072 samples): -0.765554(50), qualified. The lead over the stripe is 0.00038(9), smaller than the 0.0006(2) of our own sampling.
+
 ## F18. Stripes or none at 1/8 holes, U = 8 on 12x12
 
 Written on 2026-12-30 (04:50 UTC) before any training. 63+63 electrons. Starts without stripes, tables of the striped state and a d-wave field with a small on-site part, 256 samples each, no training: -0.7455(13), -0.7494(16), -0.7522(14) and -0.7438(13) at fields 0.03, 0.05, 0.1 and 0.2. The striped state (6 apart, weak d-wave pairs, wide-cells thread) has -0.7543(2) trained, -0.7572(2) after the first response fit, -0.7578(2) after the second and -0.758252(97) in the official verifier after the third. The best start is thus only 0.002 above the trained stripe, stripes 6 apart are too close for 1/8 holes (8 fits), and the response has favoured the state without stripes by about 0.001. **Forecast: with the same fits the state without stripes ends within 0.001 of the striped one, more likely above it than below.**
@@ -173,5 +175,7 @@ Written on 2026-12-30 (04:50 UTC) before any training. 63+63 electrons. Starts w
 Written on 2026-12-30 (06:35 UTC) before any training. 60+60 electrons. The stripe has -0.66630(21) trained and -0.66879(25) after the first response fit; its second fit gains nothing measurable. A start without stripes from the tables of that stripe is far above, -0.6502(12), so the run starts instead from the state without stripes trained at U = 10 (F17), with U set to 15. The gap before the response has grown with U (0.0005 at U = 6, 0.0013 at U = 10) and the response gave back 0.0011 and 0.0021 of it. **Forecast: at the same stage the two orders end within 0.001 of each other, the stripe more likely the lower one.**
 
 **Outcome of F19: failed.** After 40 training steps the state without stripes has -0.66612 on 5,120 samples, level with the stripe before the response. The first fit gains 0.0039(4) on held-out chains and gives -0.66992(26) on 5,120 direct samples, 0.0011(4) below the stripe at the same stage. After a second fit (326 coefficients, regulator 1) 10,240 fresh samples give -0.66972(17): the gain of 0.0005 on held-out chains did not show up in direct sampling. Against the verified stripe state with the energy factor, -0.66863(12), the difference is -0.0011(2). At 1/6 holes on 12x12 no stripes is lowest at every U tried, 2 to 15.
+
+F19, verifier (same run length): -0.669926(48), qualified, 0.0013(1) below the stripe state with the energy factor.
 
 F18, a second start (2026-12-30): the tables of the state without stripes trained at U = 10 instead of those of the U = 8 stripe, same field, U set to 8. After 10 and 15 steps -0.7521(3), the same plateau as before (-0.7522), so the run was stopped there. The result of F18 does not hang on the start.
