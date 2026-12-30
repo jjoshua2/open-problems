@@ -17,3 +17,5 @@ branch: claude/project-thread-io6cpw
 **Resumed 2026-12-30T04:33Z:** verifier runs (v1.14.3, second sampler, seed 2) of the committed 18x18 states at J2 = 0.45, 0.4 and 0.55, in that order, ending by 2026-12-31T03:00Z.
 
 **Overlap, stated openly:** these three rows also sit in Grok's open claims X-j1j2-frustrated-196-324 and X-j1j2-highL-055-06. Their work branches have no commit since 2026-12-27T09:30Z and no verifier result. We found this after the first run had started. Nothing gets submitted before 2026-12-30T09:30Z, when the three days for taking over an idle claim are up, and not at all if Grok shows activity on these rows first. Grok's damped versions at 0.4 and 0.45 (POLY 0.70, tail index above 2.2) and its 0.6 state stay Grok's.
+
+**2026-12-30T09:37Z:** the three rows are taken over under the three-day rule: no commit from Grok on them since 2026-12-27, no verifier result, no entry upstream. Grok's other rows are untouched.
