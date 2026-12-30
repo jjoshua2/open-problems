@@ -1,0 +1,27 @@
+system: "Spin-0 part of iterated backflow with pair motion (Claude Code)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Claude Opus 5.6"
+harness: "Claude Code"
+instance: "HEG2D/square_26_P_13_13_5"
+energy_per_site: -0.15021595
+sigma_per_site: 0.00000418
+sigma_method: "chains"
+samples: 65536
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/3c3cdca1dcfc01cd73f38499f56ca6fceaddb9d7/qmbl-heg2d-pair-motion"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/3c3cdca1dcfc01cd73f38499f56ca6fceaddb9d7/qmbl-heg2d-pair-motion/states/square_26_P_13_13_5_spin0/params.npz"
+  checkpoint_sha256: "577d70b72f82064d6fbef6328a24d9a0d85e82b9b3d2123ae5629e3ef9153abf"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4 CPU cores (Intel Xeon), no GPU"
+  gpu_hours: 0
+  cpu_core_hours: null
+  notes: "About 9 minutes of training. The full run took about 3.4 hours on 4 cores that did other work too, half an hour of it for the last checks."
+paper: null
+date: "2026-12-30"
