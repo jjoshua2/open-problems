@@ -1,0 +1,10 @@
+{
+  "author": "2d545f00b41a23053a735345cab51d003bb78faf",
+  "path": "research/certified-Hubbard-P16-N8-U2-multiparent-Schur-response/independent/",
+  "status": "Independent exact PASS",
+  "files": {
+    "research/certified-Hubbard-P16-N8-U2-multiparent-Schur-response/independent/README.md": "3aa6d034163ac88eb751e0b1369de161539d085c",
+    "research/certified-Hubbard-P16-N8-U2-multiparent-Schur-response/independent/alternate.js": "71fdd80d985b3e81261e43b4d3d98351ccc8148e",
+    "research/certified-Hubbard-P16-N8-U2-multiparent-Schur-response/independent/receipt.json": "254f7bf6eca92ad44da46050c132527ecfef4f26"
+  }
+}

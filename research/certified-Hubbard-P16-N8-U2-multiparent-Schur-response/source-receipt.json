@@ -1,0 +1,14 @@
+{
+  "actual": "Hubbard/square_16_P_4_2",
+  "repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+  "path": "data/Hubbard/square_16_P_4_2.json",
+  "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "sourceSHA": "86f32a22b198eb9aba9a32c5ad9efb6ca5d6482e",
+  "pinMainByteEqual": true,
+  "priorAuthor": "24aa1e1a705550640c94b255fdce479e70bdf4c3",
+  "priorIndependent": "e1aa290a2176c29920a95c429f18612982aed427",
+  "priorRows": "b4bc72d40929215fd7746f6e682ef6c3cdc0a11a",
+  "preclaim": "bd37a6ae34b8f4dd66984ca88750e2a4346c5295",
+  "reservation": "5d662a9636e9585e0d1f9e78c566305b2af9be44",
+  "audit": "e1a79f7400b1df4e9045603f54eab91a6e9cd051a1849401f28e9f59312029f8"
+}

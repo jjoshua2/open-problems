@@ -1,0 +1,1049 @@
+{
+  "eps": [
+    -4,
+    -2,
+    0,
+    -2,
+    -2,
+    0,
+    2,
+    0,
+    0,
+    2,
+    4,
+    2,
+    -2,
+    0,
+    2,
+    0
+  ],
+  "actions": 3772,
+  "rows": [
+    {
+      "M": 0,
+      "K": 0,
+      "count": 207184,
+      "min": -20,
+      "qmin": -16,
+      "n": 4,
+      "free": false,
+      "scalar": false,
+      "weighted": false,
+      "acts": 712,
+      "children": 543,
+      "links": 636,
+      "denSc": "128960",
+      "den": "183044969640",
+      "scalarPiv": [
+        "-195128"
+      ],
+      "weightedPiv": [
+        "-112669900602"
+      ],
+      "P": [
+        [
+          27,
+          4107,
+          -20
+        ],
+        [
+          4107,
+          27,
+          -20
+        ],
+        [
+          4115,
+          4121,
+          -20
+        ],
+        [
+          4121,
+          4115,
+          -20
+        ]
+      ],
+      "V": [
+        [
+          "16",
+          "1",
+          "1",
+          "1"
+        ],
+        [
+          "1",
+          "16",
+          "1",
+          "1"
+        ],
+        [
+          "1",
+          "1",
+          "16",
+          "1"
+        ],
+        [
+          "1",
+          "1",
+          "1",
+          "16"
+        ]
+      ],
+      "B": [
+        [
+          "-112669900602",
+          "11065109105",
+          "19335213155",
+          "19335213155"
+        ],
+        [
+          "11065109105",
+          "-112669900602",
+          "19335213155",
+          "19335213155"
+        ],
+        [
+          "19335213155",
+          "19335213155",
+          "-112669900602",
+          "11065109105"
+        ],
+        [
+          "19335213155",
+          "19335213155",
+          "11065109105",
+          "-112669900602"
+        ]
+      ]
+    },
+    {
+      "M": 0,
+      "K": 1,
+      "count": 206976,
+      "min": -18,
+      "qmin": -18,
+      "n": 0,
+      "free": true,
+      "scalar": true,
+      "weighted": true
+    },
+    {
+      "M": 0,
+      "K": 2,
+      "count": 207168,
+      "min": -20,
+      "qmin": -16,
+      "n": 2,
+      "free": false,
+      "scalar": false,
+      "weighted": false,
+      "acts": 356,
+      "children": 308,
+      "links": 322,
+      "denSc": "128960",
+      "den": "183044969640",
+      "scalarPiv": [
+        "-195128"
+      ],
+      "weightedPiv": [
+        "-116521073952"
+      ],
+      "P": [
+        [
+          4115,
+          4115,
+          -20
+        ],
+        [
+          4121,
+          4121,
+          -20
+        ]
+      ],
+      "V": [
+        [
+          "16",
+          "1"
+        ],
+        [
+          "1",
+          "16"
+        ]
+      ],
+      "B": [
+        [
+          "-116521073952",
+          "23754143855"
+        ],
+        [
+          "23754143855",
+          "-116521073952"
+        ]
+      ]
+    },
+    {
+      "M": 0,
+      "K": 3,
+      "count": 206976,
+      "min": -18,
+      "qmin": -18,
+      "n": 0,
+      "free": true,
+      "scalar": true,
+      "weighted": true
+    },
+    {
+      "M": 0,
+      "K": 4,
+      "count": 206976,
+      "min": -18,
+      "qmin": -18,
+      "n": 0,
+      "free": true,
+      "scalar": true,
+      "weighted": true
+    },
+    {
+      "M": 0,
+      "K": 5,
+      "count": 206976,
+      "min": -20,
+      "qmin": -16,
+      "n": 2,
+      "free": false,
+      "scalar": false,
+      "weighted": false,
+      "acts": 344,
+      "children": 302,
+      "links": 310,
+      "denSc": "128960",
+      "den": "183044969640",
+      "scalarPiv": [
+        "-195128"
+      ],
+      "weightedPiv": [
+        "-108250969902"
+      ],
+      "P": [
+        [
+          27,
+          4115,
+          -20
+        ],
+        [
+          4115,
+          27,
+          -20
+        ]
+      ],
+      "V": [
+        [
+          "16",
+          "1"
+        ],
+        [
+          "1",
+          "16"
+        ]
+      ],
+      "B": [
+        [
+          "-108250969902",
+          "15484039805"
+        ],
+        [
+          "15484039805",
+          "-108250969902"
+        ]
+      ]
+    },
+    {
+      "M": 0,
+      "K": 6,
+      "count": 206976,
+      "min": -18,
+      "qmin": -18,
+      "n": 0,
+      "free": true,
+      "scalar": true,
+      "weighted": true
+    },
+    {
+      "M": 0,
+      "K": 7,
+      "count": 206976,
+      "min": -20,
+      "qmin": -16,
+      "n": 2,
+      "free": false,
+      "scalar": false,
+      "weighted": false,
+      "acts": 344,
+      "children": 302,
+      "links": 310,
+      "denSc": "128960",
+      "den": "183044969640",
+      "scalarPiv": [
+        "-195128"
+      ],
+      "weightedPiv": [
+        "-108250969902"
+      ],
+      "P": [
+        [
+          27,
+          4121,
+          -20
+        ],
+        [
+          4121,
+          27,
+          -20
+        ]
+      ],
+      "V": [
+        [
+          "16",
+          "1"
+        ],
+        [
+          "1",
+          "16"
+        ]
+      ],
+      "B": [
+        [
+          "-108250969902",
+          "15484039805"
+        ],
+        [
+          "15484039805",
+          "-108250969902"
+        ]
+      ]
+    },
+    {
+      "M": 0,
+      "K": 8,
+      "count": 207168,
+      "min": -20,
+      "qmin": -16,
+      "n": 2,
+      "free": false,
+      "scalar": false,
+      "weighted": false,
+      "acts": 356,
+      "children": 308,
+      "links": 322,
+      "denSc": "128960",
+      "den": "183044969640",
+      "scalarPiv": [
+        "-195128"
+      ],
+      "weightedPiv": [
+        "-116521073952"
+      ],
+      "P": [
+        [
+          27,
+          27,
+          -20
+        ],
+        [
+          4107,
+          4107,
+          -20
+        ]
+      ],
+      "V": [
+        [
+          "16",
+          "1"
+        ],
+        [
+          "1",
+          "16"
+        ]
+      ],
+      "B": [
+        [
+          "-116521073952",
+          "23754143855"
+        ],
+        [
+          "23754143855",
+          "-116521073952"
+        ]
+      ]
+    },
+    {
+      "M": 0,
+      "K": 9,
+      "count": 206976,
+      "min": -18,
+      "qmin": -18,
+      "n": 0,
+      "free": true,
+      "scalar": true,
+      "weighted": true
+    },
+    {
+      "M": 0,
+      "K": 10,
+      "count": 207168,
+      "min": -16,
+      "qmin": -16,
+      "n": 0,
+      "free": true,
+      "scalar": true,
+      "weighted": true
+    },
+    {
+      "M": 0,
+      "K": 11,
+      "count": 206976,
+      "min": -18,
+      "qmin": -18,
+      "n": 0,
+      "free": true,
+      "scalar": true,
+      "weighted": true
+    },
+    {
+      "M": 0,
+      "K": 12,
+      "count": 206976,
+      "min": -18,
+      "qmin": -18,
+      "n": 0,
+      "free": true,
+      "scalar": true,
+      "weighted": true
+    },
+    {
+      "M": 0,
+      "K": 13,
+      "count": 206976,
+      "min": -20,
+      "qmin": -16,
+      "n": 2,
+      "free": false,
+      "scalar": false,
+      "weighted": false,
+      "acts": 344,
+      "children": 302,
+      "links": 310,
+      "denSc": "128960",
+      "den": "183044969640",
+      "scalarPiv": [
+        "-195128"
+      ],
+      "weightedPiv": [
+        "-108250969902"
+      ],
+      "P": [
+        [
+          4107,
+          4115,
+          -20
+        ],
+        [
+          4115,
+          4107,
+          -20
+        ]
+      ],
+      "V": [
+        [
+          "16",
+          "1"
+        ],
+        [
+          "1",
+          "16"
+        ]
+      ],
+      "B": [
+        [
+          "-108250969902",
+          "15484039805"
+        ],
+        [
+          "15484039805",
+          "-108250969902"
+        ]
+      ]
+    },
+    {
+      "M": 0,
+      "K": 14,
+      "count": 206976,
+      "min": -18,
+      "qmin": -18,
+      "n": 0,
+      "free": true,
+      "scalar": true,
+      "weighted": true
+    },
+    {
+      "M": 0,
+      "K": 15,
+      "count": 206976,
+      "min": -20,
+      "qmin": -16,
+      "n": 2,
+      "free": false,
+      "scalar": false,
+      "weighted": false,
+      "acts": 344,
+      "children": 302,
+      "links": 310,
+      "denSc": "128960",
+      "den": "183044969640",
+      "scalarPiv": [
+        "-195128"
+      ],
+      "weightedPiv": [
+        "-108250969902"
+      ],
+      "P": [
+        [
+          4107,
+          4121,
+          -20
+        ],
+        [
+          4121,
+          4107,
+          -20
+        ]
+      ],
+      "V": [
+        [
+          "16",
+          "1"
+        ],
+        [
+          "1",
+          "16"
+        ]
+      ],
+      "B": [
+        [
+          "-108250969902",
+          "15484039805"
+        ],
+        [
+          "15484039805",
+          "-108250969902"
+        ]
+      ]
+    },
+    {
+      "M": 1,
+      "K": 0,
+      "count": 152880,
+      "min": -20,
+      "qmin": -16,
+      "n": 2,
+      "free": false,
+      "scalar": false,
+      "weighted": false,
+      "acts": 324,
+      "children": 282,
+      "links": 294,
+      "denSc": "103360",
+      "den": "183044969640",
+      "scalarPiv": [
+        "-149168"
+      ],
+      "weightedPiv": [
+        "-123735009707"
+      ],
+      "P": [
+        [
+          4123,
+          11,
+          -20
+        ],
+        [
+          4123,
+          4113,
+          -20
+        ]
+      ],
+      "V": [
+        [
+          "15",
+          "0"
+        ],
+        [
+          "0",
+          "15"
+        ]
+      ],
+      "B": [
+        [
+          "-123735009707",
+          "0"
+        ],
+        [
+          "0",
+          "-123735009707"
+        ]
+      ]
+    },
+    {
+      "M": 1,
+      "K": 1,
+      "count": 152880,
+      "min": -18,
+      "qmin": -18,
+      "n": 0,
+      "free": true,
+      "scalar": true,
+      "weighted": true
+    },
+    {
+      "M": 1,
+      "K": 2,
+      "count": 152880,
+      "min": -16,
+      "qmin": -16,
+      "n": 0,
+      "free": true,
+      "scalar": true,
+      "weighted": true
+    },
+    {
+      "M": 1,
+      "K": 3,
+      "count": 152880,
+      "min": -18,
+      "qmin": -18,
+      "n": 0,
+      "free": true,
+      "scalar": true,
+      "weighted": true
+    },
+    {
+      "M": 1,
+      "K": 4,
+      "count": 152880,
+      "min": -18,
+      "qmin": -18,
+      "n": 0,
+      "free": true,
+      "scalar": true,
+      "weighted": true
+    },
+    {
+      "M": 1,
+      "K": 5,
+      "count": 152880,
+      "min": -20,
+      "qmin": -16,
+      "n": 1,
+      "free": false,
+      "scalar": false,
+      "weighted": false,
+      "acts": 162,
+      "children": 147,
+      "links": 147,
+      "denSc": "103360",
+      "den": "183044969640",
+      "scalarPiv": [
+        "-149168"
+      ],
+      "weightedPiv": [
+        "-123735009707"
+      ],
+      "P": [
+        [
+          4123,
+          19,
+          -20
+        ]
+      ],
+      "V": [
+        [
+          "15"
+        ]
+      ],
+      "B": [
+        [
+          "-123735009707"
+        ]
+      ]
+    },
+    {
+      "M": 1,
+      "K": 6,
+      "count": 152880,
+      "min": -18,
+      "qmin": -18,
+      "n": 0,
+      "free": true,
+      "scalar": true,
+      "weighted": true
+    },
+    {
+      "M": 1,
+      "K": 7,
+      "count": 152880,
+      "min": -20,
+      "qmin": -16,
+      "n": 1,
+      "free": false,
+      "scalar": false,
+      "weighted": false,
+      "acts": 162,
+      "children": 147,
+      "links": 147,
+      "denSc": "103360",
+      "den": "183044969640",
+      "scalarPiv": [
+        "-149168"
+      ],
+      "weightedPiv": [
+        "-123735009707"
+      ],
+      "P": [
+        [
+          4123,
+          25,
+          -20
+        ]
+      ],
+      "V": [
+        [
+          "15"
+        ]
+      ],
+      "B": [
+        [
+          "-123735009707"
+        ]
+      ]
+    },
+    {
+      "M": 1,
+      "K": 8,
+      "count": 152880,
+      "min": -16,
+      "qmin": -16,
+      "n": 0,
+      "free": true,
+      "scalar": true,
+      "weighted": true
+    },
+    {
+      "M": 1,
+      "K": 9,
+      "count": 152880,
+      "min": -18,
+      "qmin": -18,
+      "n": 0,
+      "free": true,
+      "scalar": true,
+      "weighted": true
+    },
+    {
+      "M": 1,
+      "K": 10,
+      "count": 152880,
+      "min": -16,
+      "qmin": -16,
+      "n": 0,
+      "free": true,
+      "scalar": true,
+      "weighted": true
+    },
+    {
+      "M": 1,
+      "K": 11,
+      "count": 152880,
+      "min": -18,
+      "qmin": -18,
+      "n": 0,
+      "free": true,
+      "scalar": true,
+      "weighted": true
+    },
+    {
+      "M": 1,
+      "K": 12,
+      "count": 152880,
+      "min": -18,
+      "qmin": -18,
+      "n": 0,
+      "free": true,
+      "scalar": true,
+      "weighted": true
+    },
+    {
+      "M": 1,
+      "K": 13,
+      "count": 152880,
+      "min": -20,
+      "qmin": -16,
+      "n": 1,
+      "free": false,
+      "scalar": false,
+      "weighted": false,
+      "acts": 162,
+      "children": 147,
+      "links": 147,
+      "denSc": "103360",
+      "den": "183044969640",
+      "scalarPiv": [
+        "-149168"
+      ],
+      "weightedPiv": [
+        "-123735009707"
+      ],
+      "P": [
+        [
+          4123,
+          4099,
+          -20
+        ]
+      ],
+      "V": [
+        [
+          "15"
+        ]
+      ],
+      "B": [
+        [
+          "-123735009707"
+        ]
+      ]
+    },
+    {
+      "M": 1,
+      "K": 14,
+      "count": 152880,
+      "min": -18,
+      "qmin": -18,
+      "n": 0,
+      "free": true,
+      "scalar": true,
+      "weighted": true
+    },
+    {
+      "M": 1,
+      "K": 15,
+      "count": 152880,
+      "min": -20,
+      "qmin": -16,
+      "n": 1,
+      "free": false,
+      "scalar": false,
+      "weighted": false,
+      "acts": 162,
+      "children": 147,
+      "links": 147,
+      "denSc": "103360",
+      "den": "183044969640",
+      "scalarPiv": [
+        "-149168"
+      ],
+      "weightedPiv": [
+        "-123735009707"
+      ],
+      "P": [
+        [
+          4123,
+          4105,
+          -20
+        ]
+      ],
+      "V": [
+        [
+          "15"
+        ]
+      ],
+      "B": [
+        [
+          "-123735009707"
+        ]
+      ]
+    },
+    {
+      "M": 2,
+      "K": 0,
+      "count": 60144,
+      "min": -16,
+      "qmin": -16,
+      "n": 0,
+      "free": true,
+      "scalar": true,
+      "weighted": true
+    },
+    {
+      "M": 2,
+      "K": 1,
+      "count": 60032,
+      "min": -18,
+      "qmin": -18,
+      "n": 0,
+      "free": true,
+      "scalar": true,
+      "weighted": true
+    },
+    {
+      "M": 2,
+      "K": 2,
+      "count": 60144,
+      "min": -16,
+      "qmin": -16,
+      "n": 0,
+      "free": true,
+      "scalar": true,
+      "weighted": true
+    },
+    {
+      "M": 2,
+      "K": 3,
+      "count": 60032,
+      "min": -18,
+      "qmin": -18,
+      "n": 0,
+      "free": true,
+      "scalar": true,
+      "weighted": true
+    },
+    {
+      "M": 2,
+      "K": 4,
+      "count": 60032,
+      "min": -18,
+      "qmin": -18,
+      "n": 0,
+      "free": true,
+      "scalar": true,
+      "weighted": true
+    },
+    {
+      "M": 2,
+      "K": 5,
+      "count": 60032,
+      "min": -16,
+      "qmin": -16,
+      "n": 0,
+      "free": true,
+      "scalar": true,
+      "weighted": true
+    },
+    {
+      "M": 2,
+      "K": 6,
+      "count": 60032,
+      "min": -18,
+      "qmin": -18,
+      "n": 0,
+      "free": true,
+      "scalar": true,
+      "weighted": true
+    },
+    {
+      "M": 2,
+      "K": 7,
+      "count": 60032,
+      "min": -16,
+      "qmin": -16,
+      "n": 0,
+      "free": true,
+      "scalar": true,
+      "weighted": true
+    },
+    {
+      "M": 2,
+      "K": 8,
+      "count": 60144,
+      "min": -16,
+      "qmin": -16,
+      "n": 0,
+      "free": true,
+      "scalar": true,
+      "weighted": true
+    },
+    {
+      "M": 2,
+      "K": 9,
+      "count": 60032,
+      "min": -18,
+      "qmin": -18,
+      "n": 0,
+      "free": true,
+      "scalar": true,
+      "weighted": true
+    },
+    {
+      "M": 2,
+      "K": 10,
+      "count": 60144,
+      "min": -16,
+      "qmin": -16,
+      "n": 0,
+      "free": true,
+      "scalar": true,
+      "weighted": true
+    },
+    {
+      "M": 2,
+      "K": 11,
+      "count": 60032,
+      "min": -18,
+      "qmin": -18,
+      "n": 0,
+      "free": true,
+      "scalar": true,
+      "weighted": true
+    },
+    {
+      "M": 2,
+      "K": 12,
+      "count": 60032,
+      "min": -18,
+      "qmin": -18,
+      "n": 0,
+      "free": true,
+      "scalar": true,
+      "weighted": true
+    },
+    {
+      "M": 2,
+      "K": 13,
+      "count": 60032,
+      "min": -16,
+      "qmin": -16,
+      "n": 0,
+      "free": true,
+      "scalar": true,
+      "weighted": true
+    },
+    {
+      "M": 2,
+      "K": 14,
+      "count": 60032,
+      "min": -18,
+      "qmin": -18,
+      "n": 0,
+      "free": true,
+      "scalar": true,
+      "weighted": true
+    },
+    {
+      "M": 2,
+      "K": 15,
+      "count": 60032,
+      "min": -16,
+      "qmin": -16,
+      "n": 0,
+      "free": true,
+      "scalar": true,
+      "weighted": true
+    }
+  ]
+}

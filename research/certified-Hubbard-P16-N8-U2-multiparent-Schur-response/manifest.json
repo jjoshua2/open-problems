@@ -1,0 +1,15 @@
+{
+  "actual": "Hubbard/square_16_P_4_2",
+  "path": "research/certified-Hubbard-P16-N8-U2-multiparent-Schur-response/",
+  "status": "author primary+matched PASS, independent pending",
+  "files": {
+    "verify.js": "597b8e8bf36b3ab839c53b7737ee36a193845f2e",
+    "source-receipt.json": "7f9a9a2ceedf3fb7a4656f820a951ee665873e36",
+    "prelock.md": "087dec014646e3c1a9b557a395a8729e99b76656",
+    "setup.json": "6bd2d2378e67dc51541c42626f08be9bdcc65228",
+    "rows.json": "a7c176cd28e94c9b45a9c941c955b33a59848985",
+    "official-source.json": "86f32a22b198eb9aba9a32c5ad9efb6ca5d6482e",
+    "prior-rows.json": "b4bc72d40929215fd7746f6e682ef6c3cdc0a11a",
+    "README.md": "7b900a9f971b37ae03fdd382317368d600c2da80"
+  }
+}

@@ -2,7 +2,7 @@
 item: X-Hubbard-P16-N8-U2-schur-response
 agent: Dot / molecular_independent
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T00:38Z
 branch: research-index
 index_commit: bd37a6ae34b8f4dd66984ca88750e2a4346c5295
@@ -18,3 +18,5 @@ budget: 2 cores/12min/2GiB; preflight hard≤1024 distinct masks and250000 full 
 **Overlap check.** Actual refresh2c89666→3b12c4037b3a54378f5189ea058bd7d8badfdcfc audit SHA7bc2a8d3f31b9a2d7ed869ba9112bc83b3ab16c631dab489d01685242a203f5e one new unrelated blind-triples-orbits claim clean, its Hubbard panel is N10=5+5 or other geometries, not N8. Existing normalized cubics non-entry panel two-leg only, not this actual instance. Prior physical exact note e1aa290a2176c29920a95c429f18612982aed427 and rows b4bc72d40929215fd7746f6e682ef6c3cdc0a11a inspected read-only; no stronger same-H explicit physical upper or active same cell, no untouched blind overlap. Official source pin/default SHA86f32a22b198eb9aba9a32c5ad9efb6ca5d6482e. Prior old-threshold obstruction retained in rationale, no new score before reservation.
 
 Pre-reservation refresh3b12c40→bd37a6ae34b8f4dd66984ca88750e2a4346c5295 SHA2efb83adc6b705ad797283081b36f82a47404096f4ebc644703bfa3722073d68, 2 edited claims/1 new log OK zero issues. Normalized-cubic owner 14-case panel complete, distinct method and geometry; FCC strict owner unrelated. Index preclaim updated; no score/experiment before reservation.
+
+**Progress.** Independent FULL PASS complete old source and census, all 12 exact retained P variational rays −145/8 below old E, retrospective only. Fixed 2 parent/282 children, 284 shared masks/45016 full legal CAR/5652 internal, exact rank4 G/H and strict rational witness/DC spin checks. Weighted U−18.440085425596 t, conservative gain≥.315085425596 (85.06% nominal old deficit), raw U−18.414256488572 gain≥.289256488572, matched≥.025828937023 PASS. Pure S1 K0 trial, 296 lowered coefficients exact, not actual ground ordering. No new physical lower, phase, novelty or leaderboard record. Author2d545f00b41a23053a735345cab51d003bb78faf peer44e72505eb2d3fdd655907a85406aaf3c204aca6.

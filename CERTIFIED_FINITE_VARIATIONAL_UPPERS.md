@@ -2619,3 +2619,12 @@ Actual `Atom/Na_q0_s1_none` Z=N11 fixed6+5, literal official source SHA2d92aa4ab
 | Instance | Physical certified upper | Storage total upper | Witness |
 |---|---:|---:|---|
 | Atom/Na_q0_s1_none | −161.986852120965/11 Ha/e | −161986852120965/1000000000000 = −161.986852120965 Ha | Exact full 8686-mask projected d tight trial |
+
+
+## Actual Hubbard P16 N8 U2: fixed two-parent kinetic-resolvent response upper (December 30 UTC)
+
+Actual `Hubbard/square_16_P_4_2`, periodic4×4 N8 fixed4+4 U2,t1 source86f32a22b198eb9aba9a32c5ad9efb6ca5d6482e. Prior rigorous pure S1 K0 nested-spin Slater U−18.125t from physical proof. Fixed two prior M1 K0 pure S1 Slater parents, old E−18.075 and equal-rank weighted Y=−(T_Q−E)^−1 QDP versus raw Z=−QDP; common full284 masks (2+282 children),294 links,45016 legal signed CAR/5652 nonzero H8 entries. Exact full signed G/H and rank4 rational minimum brackets/negative-shift witnesses. Independent alternate sparse pull/reverse integer Sylvester, exact original48-sector6,719,440 census P/V/B and all full columns, S+ exact zero, S− norm²2 and S+S− returns2q,296 lowered physical M0 coefficients. **Weighted U−18.440085425596t**, strict gain≥.315085425596t (85.06% prior nominal ED deficit), raw U−18.414256488572 gain≥.289256488572, matched≥.025828937023 both prelocked material gates PASS. Nominal numerical ED−18.495436619460737 remains stronger by .055351193864737t. Exact pure S1 K0 feasible trial, not actual ground spin/momentum, new lower, exact energy, novelty or record. Prior old-threshold retrospective obstruction separately reproduced. [Independent FULL PASS](research/certified-Hubbard-P16-N8-U2-multiparent-Schur-response/independent/README.md).
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Hubbard/square_16_P_4_2 | −18.440085425596/16 t/site | −18440085425596/1000000000000 = −18.440085425596t | Weighted rank4 full signed pure trial |
