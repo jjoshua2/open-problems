@@ -1,0 +1,45 @@
+{
+  "seeds": [
+    845120,
+    207339
+  ],
+  "instance_id": "HEG2D/square_21_P_21_0_75",
+  "inputs": [
+    "--state",
+    "jax:state.py:build",
+    "--params",
+    "params.npz",
+    "--chunk-size",
+    "4"
+  ],
+  "provenance": {
+    "instance_sha256": "fc7d136dab2bba90f24de2a4c5d07c08030f9df347404a3a551836c7de20705c",
+    "verifier_sha256": "b2906ed8e43792f1f3e1ef8e8f836334e42e81e0227652d7a1fc2282dfc86de7",
+    "verifier_commit": "c33ce403b20e71c6776f03eab727efa4cd9f1f0a",
+    "dependencies": {
+      "python": "3.13.18",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "netket": "3.22.4",
+      "jax": "0.8.3",
+      "jaxlib": "0.8.3",
+      "flax": "0.12.6",
+      "h5py": null
+    },
+    "heg_workers": 4,
+    "framework": "jax",
+    "entry_point": "build",
+    "state_file_sha256": "8d602d4816f8b2308fe59c22498ffa5387d4fdf74c936110ad66d91e07df4c3c",
+    "checkpoint_sha256": "40bf13e2c24436b1a872cdb3e4f23b6ca900536710cf167bd007730f3c776756",
+    "kernel_sha256": null,
+    "refresh": false,
+    "spin_burn": null,
+    "spin_chains": null
+  },
+  "instance_file": "/home/claude/qmbl/data/HEG2D/square_21_P_21_0_75.json",
+  "reference_file": "cfg.npz",
+  "reference_sha256": "93c25f063b9a8618dd28b64b04ce7c6913db70a4aed55959e9117a8916efb330",
+  "mode": "research",
+  "max_hours": 4,
+  "heg_residuals": true
+}
