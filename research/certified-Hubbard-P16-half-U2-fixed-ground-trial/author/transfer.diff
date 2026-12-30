@@ -1,0 +1,95 @@
+--- prior-PA-U2.cpp	2026-12-30 07:12:04.669199722 -0500
++++ ground.cpp	2026-12-30 07:12:04.688267820 -0500
+@@ -3,7 +3,8 @@
+ #include <omp.h>
+ using namespace std;
+ using I128=__int128_t;
+-const int D=12870,G=64,N=2591844,steps=160;
++const int D=12870,G=64,steps=160;
++int N=0; uint64_t rawExpected=0;
+ const double cap=1750;
+ auto start=chrono::steady_clock::now();
+ double elapsed(){return chrono::duration<double>(chrono::steady_clock::now()-start).count();}
+@@ -34,14 +35,14 @@
+  for(int x=0;x<4;x++)for(int y=0;y<4;y++){
+   int a=site(x,y),b=site(x+1,y),c=site(x,y+1);
+   req(bonds.emplace(minmax(a,b),-1).second,"bond x");
+-  req(bonds.emplace(minmax(a,c),y==3?1:-1).second,"bond y");
++  req(bonds.emplace(minmax(a,c),-1).second,"bond y");
+  }
+  req(bonds.size()==32,"bonds");
+  int g=0;
+  for(int x=0;x<4;x++)for(int rx=0;rx<2;rx++)for(int y=0;y<4;y++)for(int ry=0;ry<2;ry++,g++){
+   for(int i=0;i<16;i++){
+    int a=rx?3-i%4:i%4,b=ry?3-i/4:i/4;
+-   pos[g][i]=site(a+x,b+y);phase[g][i]=((b+y)/4)&1?-1:1;
++   pos[g][i]=site(a+x,b+y);phase[g][i]=1;
+   }
+   for(auto [ab,t]:bonds){auto [a,b]=ab;req(bonds.at(minmax(pos[g][a],pos[g][b]))==t*phase[g][a]*phase[g][b],"signed graph");}
+   for(int k=0;k<D;k++){
+@@ -69,13 +70,41 @@
+   req(findhop(h.dst,i,h.sign),"reverse CAR");
+   for(int g=0;g<G;g++){int ai=act[g][i],aj=act[g][h.dst];req(findhop(idx(ai),idx(aj),h.sign*sgn(ai)*sgn(aj)),"CAR equivariance");car++;}
+  }
++ // Actual P graph bipartite and connected; literal nearest links, both seam signs −1.
++ auto eps=[](int i){return ((i%4+i/4)&1)?-1:1;};
++ set<int> reachable={0};for(int k=0;k<16;k++)for(auto [ab,z]:bonds){
++  auto [a,b]=ab;req(z==-1&&eps(a)*eps(b)==-1,"P bipartite signed bond");
++  if(reachable.count(a)||reachable.count(b)){reachable.insert(a);reachable.insert(b);}
++ }
++ req(reachable.size()==16,"connected graph");
++ vector<int> comp(D),chi(D);
++ for(int a=0;a<D;a++){
++  comp[a]=indexmask[masks[a]^65535];chi[a]=1;
++  for(int i=0;i<16;i++)if(masks[a]>>i&1)chi[a]*=((i&1)?-1:1)*eps(i);
++  req(comp[a]>=0,"complement");
++ }
++ uint64_t phcar=0,phsp=0;
++ for(int a=0;a<D;a++){
++  req(comp[comp[a]]==a,"PH involution");
++  for(auto h:hop[a]){
++   auto &v=hop[comp[a]];int b=comp[h.dst],target=h.sign*chi[a]*chi[h.dst];
++   auto p=lower_bound(v.begin(),v.end(),b,[](Hop h,int k){return h.dst<k;});
++   req(p!=v.end()&&p->dst==b&&p->sign==target,"PH complement CAR");phcar++;
++  }
++  for(int g=0;g<G;g++){
++   int v=act[g][a],w=act[g][comp[a]];
++   req(comp[idx(v)]==idx(w)&&sgn(v)*chi[idx(v)]==chi[a]*sgn(w),"PH spatial char +1");phsp++;
++  }
++ }
++ req(phcar==219648&&phsp==G*D,"PH census");
++ cout<<"exact P PH CAR "<<phcar<<" spatial complement "<<phsp<<" connected "<<reachable.size()<<endl;
+  for(int a=0;a<D;a++){
+   grepr[a]=0;arepr[a]=a;
+   for(int g=0;g<G;g++)if(idx(act[g][a])<arepr[a]){arepr[a]=idx(act[g][a]);grepr[a]=g;}
+   if(arepr[a]==a){blockof[a]=ups.size();ups.push_back(a);}
+  }
+  req(ups.size()==283,"up reps");for(int a=0;a<D;a++)blockof[a]=blockof[arepr[a]];
+- tab.resize(ups.size()*(size_t)D);rows.reserve(N);
++ tab.resize(ups.size()*(size_t)D);rows.reserve(2617648);
+  uint64_t cover=0,invalid=0,rawvis=0,zeros=0,orbitchecks=0;int unsignedpairs=0;
+  for(int k=0;k<(int)ups.size();k++){
+   int a=ups[k];vector<int> stab;for(int g=0;g<G;g++)if(idx(act[g][a])==a)stab.push_back(g);
+@@ -99,7 +128,12 @@
+    for(auto [d,s]:members){req(!done[d],"orbit overlap");done[d]=1;t[d]=bad?0:s*id;}
+   }
+  }
+- req(rows.size()==N&&unsignedpairs==2617648&&cover+invalid==(uint64_t)D*D&&rawvis==88473600,"full orbit census");
++ N=rows.size();rawExpected=rawvis;
++ req(N>0&&N<=2617648&&unsignedpairs==2617648&&cover+invalid==(uint64_t)D*D&&rawvis<=64ULL*N,"full orbit census");
++ uint64_t char2=0;
++ for(int g=0;g<G;g++){int c=0;for(int a=0;a<D;a++)if(idx(act[g][a])==a)c+=sgn(act[g][a]);char2+=(int64_t)c*c;}
++ req(char2==64ULL*N,"signed Burnside count");
++ cout<<"signed char square sum "<<char2<<" actual N "<<N<<" rawExpected "<<rawExpected<<endl;
+  // Full physical orbit closure: every g action of each canonical allowed row maps back with correct sign.
+  // Number of distinct images and full orbit weights checked via exact stabilizer count.
+  for(int i=0;i<N;i++){
+@@ -200,7 +234,7 @@
+   req(abs(z)<=80000000000000LL,"Hv int64 bound");
+   norm+=(I128)r.size*v*v;H+=(I128)r.size*v*z;H2+=(I128)r.size*z*z;nnz+=v!=0;
+  }
+- req(norm>0&&H2>0&&vis==88473600,"exact moments");
++ req(norm>0&&H2>0&&vis==rawExpected,"exact moments");
+  cout<<"EXACT N "<<dec(norm)<<" H "<<dec(H)<<" H2 "<<dec(H2)<<" nnz "<<nnz<<" visits "<<vis<<" elapsed "<<elapsed()<<" rss "<<rss()<<endl;
+ }
+ int main(int argc,char**argv){

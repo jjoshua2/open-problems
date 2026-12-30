@@ -2848,3 +2848,11 @@ Exact fixed top65,536 rank7 metric residual coordinates, full ranking all68,596,
 | Instance | Physical certified upper | Storage total upper | Witness |
 |---|---:|---:|---|
 | Holstein/chain_16_A_f8_w1_g1.5 | −22.518351230264 t total | −22.518351230264 | Exact sparse selected residual Rayleigh, [independent audit](research/certified-Holstein-AP16-M6-selected-rank7-residual/independent/AUDIT.md) |
+
+## Literal periodic Hubbard P16 half U2 fixed trial (December 30 UTC)
+
+Actual P4×4 fixed8+8 U2 with independent exact signed physical 165,636,900 coordinates, 88,517,824 visits and rebuilt P representative census. U−18.017571724200t, V≤1.8437842e−17, residual≤4.294e−9; locked U≤−18.018 NONWIN, valid exact U. No new lower/spectral identity, phase or official result. [Proof](research/certified-Hubbard-P16-half-U2-fixed-ground-trial/RESULT.md).
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Hubbard/square_16_P_8_2 | −1.1260982327625 t/site | −18.017571724200 | Exact full repulsive Rayleigh, [independent audit](research/certified-Hubbard-P16-half-U2-fixed-ground-trial/independent/AUDIT.md) |
