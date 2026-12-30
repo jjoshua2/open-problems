@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/11ceae138d77/ap16_coherent_odd_peer/audit.py", line 90, in <module>
+    assert list(map(F,odd['beta']))==[blo,bhi] and int(odd['sqrt_B'])==B and int(odd['sqrt_z'])==rootz
+                                                                       ^
+NameError: name 'B' is not defined. Did you mean: 'b'?

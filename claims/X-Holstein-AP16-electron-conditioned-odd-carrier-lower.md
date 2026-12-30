@@ -2,7 +2,7 @@
 item: X-Holstein-AP16-electron-conditioned-odd-carrier-lower
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T21:47Z
 branch: research-index
 index_commit: f914bad05d6f90e67ebbf69f4df75b47cc8d111f
@@ -16,3 +16,5 @@ budget: 2CPU15min1.5GiB each, aggregate≥1GiB; 20.2M integer transitions, <200M
 ---
 
 Fresh preclaim start/audit15ac0427ca7c3b82dd6abec248ac42f39a17ecf6b91187eafd41e8166264c74a clean, no blind-row overlap. Independent math and structural PASS; exact alternate Bernstein matrix conversion reproduces every coefficient/interval/vertex. [Frozen design](../research/certified-Holstein-AP16-electron-conditioned-odd-carrier-lower/DESIGN.md). User authorized research but held public submissions. No global score before reservation.
+
+Independent exact replay PASS; both improvement gates NONWIN. Full proof of weaker −25.721212t, incumbent remains −23.335842t. [Evidence](../research/certified-Holstein-AP16-electron-conditioned-odd-carrier-lower/RESULT.md). Stop this fixed family.

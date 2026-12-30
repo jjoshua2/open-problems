@@ -1,0 +1,2 @@
+All257 exact maxima, ratio, lex path; literal graph/coefficients/roots/curvature and gates matched.
+Frozen worst witness odd-only terms: {'raw_odd_drift': 1.217211105027463, 'odd_drift_correction': 0.06796503128125443, 'raw_hop_change': 1.5984867966652665, 'hop_correction': 0.04507510333725311}
