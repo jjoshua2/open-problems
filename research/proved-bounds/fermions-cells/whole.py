@@ -75,7 +75,7 @@ def search(name, q, coarse, fine, start=None):
         for i, (rho, n) in enumerate(steps):
             if i:
                 S.change(rho); w = S.w
-            z, lam = S.run(n, every=50, w=w, log=say, memory=MEMORY)
+            z, lam = S.run(n, every=50, w=w, log=say, memory=int(os.environ.get("FINE_MEMORY", MEMORY)))
         if not steps:
             z = at[1]
         grid = new

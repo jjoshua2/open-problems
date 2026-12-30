@@ -10,6 +10,7 @@
 //
 // Sites are points of the infinite lattice, so the result holds on every cell in which the sites of the
 // product stay distinct; or they are points of one square cell.
+#include <malloc.h>
 #include <algorithm>
 #include <array>
 #include <cstdint>
@@ -184,6 +185,9 @@ void words_reset(const double *t, int width, int height) {
   number.clear(); names.clear(); closed = false;
   number.emplace(Key(0), 0); names.push_back(0);
 }
+
+// Gives the memory of the list back, when the relaxation is built.
+void words_free() { decltype(number)().swap(number); decltype(names)().swap(names); malloc_trim(0); }
 
 i64 words_count() { return names.size(); }
 

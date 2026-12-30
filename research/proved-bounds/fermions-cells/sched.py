@@ -1,11 +1,11 @@
 """python3 sched.py LIST : lines "memory_GB <tab> name <tab> command"; runs them in order within 13.5 GB and 4 programs; done when logs/name.done exists. The list may grow."""
 import subprocess, sys, os, time
 L = sys.argv[1]; run = {}
-BUDGET, SLOTS = float(sys.argv[2]), 4
+BUDGET, SLOTS = float(sys.argv[2]), int(sys.argv[3])
 base = {}                                                 # programs of an earlier sched.py: pid -> (name, memory)
 for l in open(L):
     m, n, _ = l.split("\t")
-    p = subprocess.run(["pgrep", "-f", f"^/bin/bash ./(one|family).sh {n} "], capture_output=True, text=True).stdout.split()
+    p = subprocess.run(["pgrep", "-f", f"^/bin/bash ./(one|family|more9).sh {n.replace("_more","")} "], capture_output=True, text=True).stdout.split()
     if p: base[int(p[0])] = n, float(m)
 print(base, flush=True)
 alive = lambda p: os.path.exists(f"/proc/{p}")

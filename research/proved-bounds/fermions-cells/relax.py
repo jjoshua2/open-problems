@@ -701,7 +701,7 @@ class Relaxation:
             B = sp.vstack([sp.csr_matrix(np.array(B)), M]).tocsr()
         self.A = [sp.csr_matrix((v, (r, k)), shape=(len(b.count), known)) for b, (r, k, v) in zip(blocks, table)]
         if numbers:
-            more = [self.number(a, b) for a, b in enumerate(blocks) if b.name in ("h", "h+")]
+            more = [self.number(a, b, None if numbers is True else numbers) for a, b in enumerate(blocks) if b.name in ("h", "h+")]
             log(f"number rows: {[m.shape[0] for m in more]}", flush=True)
             B = sp.vstack([sp.csr_matrix(np.array(B)) if isinstance(B, list) else B, *more]).tocsr()
         # which independent rows are taken can depend on rounding, so a certificate names those that it uses
@@ -710,9 +710,10 @@ class Relaxation:
         self.B = B[self.rows]
         log(f"{known} moments, {self.B.shape[0]} equalities", flush=True)
 
-    def number(self, a, b):
+    def number(self, a, b, reach=None):
         """Rows for <O_i' T_r (N c_0 - (number of electrons) c_0)> = 0 (block h) or the same with the adjoint operators (h+): on a cell the sum of
-        n_d c_0 over all sites d is N - 1 times c_0. Every product is an entry of the block, because all distances are kept."""
+        n_d c_0 over all sites d is N - 1 times c_0. Every product is an entry of the block, because all distances are kept.
+        reach: only those with r and the sites of O_i up to this distance along each side."""
         L, n, S = b.side, b.n, len(b.shifts)
         c = b.find["c", ((0, 0),)]
         place = np.full(n * n * S, -1)
@@ -739,6 +740,10 @@ class Relaxation:
         parts.append((c, (0, 0), -(round(self.density * L[0] * L[1]) - (not b.dag))))
         I, R = np.meshgrid(np.arange(n), np.arange(S), indexing="ij")
         I, R = I.ravel(), R.ravel()
+        if reach is not None:
+            near = lambda s: all(min(x % l, -x % l) <= reach for x, l in zip(s, L))
+            use = np.array([all(near(s) for s in set(o[1])) for o in b.ops])[I] & np.array([near(s) for s in b.shifts.tolist()])[R]
+            I, R = I[use], R[use]
         r = b.shifts[R]
         rows, cols, vals = [], [], []
         for j, s, x in parts:

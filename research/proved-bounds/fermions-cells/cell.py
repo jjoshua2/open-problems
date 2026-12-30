@@ -4,6 +4,7 @@
 
 start: an earlier search with the same operators; its matrices and its basis are taken over. Otherwise a short run gives the basis.
 The matrices of the solver go to build/name.npz after every stage, the best certificate so far to certificates/name.npz."""
+import fcntl
 import json
 import os
 import sys
@@ -25,8 +26,15 @@ MEMORY = int(os.environ.get("MEMORY", 16))
 def search(name, q, steps, start=None):
     t0 = time.time()
     say = lambda *a, **k: print(*a, f"[{time.time() - t0:.0f}s]", flush=True)
+    lock = open("/tmp/build.lock", "w")
+    fcntl.flock(lock, fcntl.LOCK_EX)                   # one build at a time: it needs the most memory
     P = relax.build(q, log=say)
     B = P.blocks
+    for b in B if not DRESS else ():                   # the search needs only the compact tables
+        b.arrays()
+        b.place = b.gather = b.sign = None
+    P.words.lib.words_free()
+    lock.close()
     if start:
         d = np.load(os.path.join(HERE, "build", start + ".npz"))
         m, state = list(d["m"]), d["state"].astype(float)
