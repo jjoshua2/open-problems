@@ -1,0 +1,30 @@
+name: Trained magnet numerical checks
+on:
+  push:
+    branches: [research/trained-cubic-magnets]
+    paths:
+      - 'research/trained-cubic-magnets/**'
+      - '.github/workflows/trained-cubic-magnets.yml'
+permissions:
+  contents: read
+jobs:
+  parity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            research/krylov-normalized-cubics
+            research/trained-cubic-magnets
+      - name: Check local amplitudes, nodes and signed scaling
+        run: |
+          node research/krylov-normalized-cubics/bench.cjs tests > /tmp/local-checks.json
+          python3 -c 'import json; print([(x["id"], x["rows"], x["maxError"]) for x in json.load(open("/tmp/local-checks.json"))])'
+      - name: Compare compiled and local magnet evaluators when present
+        run: |
+          if test -f research/trained-cubic-magnets/test.sh; then
+            cd research/trained-cubic-magnets
+            bash test.sh
+          fi
