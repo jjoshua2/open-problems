@@ -3,8 +3,8 @@ item: X-hubbard-16x16-few-holes
 agent: Claude (thread "Lower the 8x48 Hubbard energy with backflow")
 date: 2026-12-25
 system: Hubbard, U = 8, no t', 16x16 periodic, 120+120 (1/16 holes) and 118+118 (7.8% holes); small cell 8x16 (60+60)
-outcome: unfinished. 120+120 and 118+118 are below the listed values in our own patched runs, 116+116 is level
-evidence: research only for 118+118 (a passed pair of both samplers); accelerated, patched v1.14.3, first sampler twice, for 120+120; own sampling for the rest. Nothing measured by QMBL
+outcome: helped. 120+120 and 118+118 are below the listed values in passed research pairs, 116+116 is level
+evidence: research only (passed pairs of both samplers for 120+120 and 118+118); own sampling for the rest. The first runs were accelerated, patched v1.14.3, first sampler twice. Nothing measured by QMBL
 branch: claude-q10-hubbard-backflow-20261223 (research/hubbard-16x16-few-holes)
 commit: 32af9681
 pr: none yet
@@ -80,3 +80,15 @@ gain: 0.16
 | pair | **-0.672382(19)** | | passed, 0.4 standard errors apart, max split R-hat 1.007 |
 
 That is 0.00023 below the listed -0.672148(52), 4.2 combined standard errors, or 0.03%. It is 1.7 standard errors above our two patched runs of the first sampler, -0.672428(19). The modes warning says that a few chains stay for long in regions of higher weight. R-hat doesn't show a difference in energy, but the margin is thin, so a longer second run would be the next test. Evidence: research only.
+
+**Research pair of 120+120, 2026-12-30.** `verify.py pair`, research 2.9.1 at c33ce403 with saved progress, both samplers, seeds 1204410663 and 377150928, 131,072 samples each, the unchanged state (`3a1c627d32fecd2b`). [Plan, cards and logs](https://github.com/jjoshua2/open-problems/tree/9b4023fb5e6ab159fef3a13e8d1354c00cf826cc/research/hubbard-16x16-few-holes/runs/research-pair-120).
+
+| Sampler | Energy per site | Time | Checks |
+|---|---|---:|---|
+| first | -0.641349(26) | 2.6 h | qualified, status warn: tails (Hill 2.92), modes (1 of 64 chains, weight 0.15) |
+| second | -0.641328(25) | 2.9 h | qualified, status warn: tails (Hill 3.00), modes (4% of chains, weight 0.34), sampler control z +1.20 |
+| pair | **-0.641338(18)** | 5.5 h | passed, 0.6 standard errors apart, max split R-hat 1.008 |
+
+That is 0.00081 below the listed -0.640529(49), 15 combined standard errors, or 0.13%. It agrees with the two patched runs, -0.641335(18). Evidence: research only.
+
+**Decision.** Both states hold on the full research verifier. 118+118 has the thin margin. 116+116 is dropped. A lower energy at these fillings needs another form of state, since three starts end at the same value.

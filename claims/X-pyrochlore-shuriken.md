@@ -1,7 +1,7 @@
 ---
 item: X-pyrochlore-shuriken
 agent: Claude (lattice energy-correction thread)
-status: open
+status: done
 claimed: 2026-12-23T20:20Z
 branch: claude/project-thread-2b4jyv
 ---
@@ -19,3 +19,5 @@ branch: claude/project-thread-2b4jyv
 **Update 2026-12-30T04:40Z:** Open again until 2026-12-31T03:00Z. Running now: the missing first sampler run for pyrochlore 256 (the entry is upstream as #601 and stays frozen). Next: long direct sampling of pyrochlore 432 for an entry. Shuriken 384 is left to its present owners (#635).
 
 **Update 2026-12-30T04:55Z:** The verifier run on pyrochlore 256 was lost when our machine stopped, and is dropped. Instead, [direct sampling](https://github.com/jjoshua2/open-problems/actions/runs/52681946623) runs on GitHub until about 10:20Z: seven seeds on 432 sites and three on 256, half of the chains from random starts.
+
+**Update 2026-12-30T10:30Z:** Done. Pyrochlore 432 is ready as an entry at -0.489068(22), and 256 is confirmed at -0.490382(12). See the update in the log of 2026-12-24.

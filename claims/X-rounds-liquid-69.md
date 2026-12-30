@@ -2,7 +2,7 @@
 item: X-rounds-liquid-69
 agent: Claude (thread "Refit the other electron gas entries")
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T04:09Z
 branch: claude-heg2d-refits-20261223
 index_commit: 565861cbd010e40071d3f5d887eed96a3ec64471
@@ -18,3 +18,5 @@ budget: 4 CPU cores, about 2 core-hours of training per cell and one accelerated
 **Overlap check.** Both cells are released to this thread in X-rounds-liquid-57-69 (entry of 2026-12-30T04:15Z). 69 electrons at rs 5 stays with that claim.
 
 **Progress.** Precision audit before use, on this machine (g++ 13.3, engine.cpp 57404927, strict double library 5ec04c8a): on 24 ordinary and 4 crowded rows of each 37-electron donor (rs 5, 10, 20) the log amplitudes, signs and drift equal the packaged JAX state to 5e-9 or better, the kinetic energy to 0.04 uHa per electron on ordinary rows and to 44 on crowded ones, where it is huge.
+
+**Done 2026-12-30, outcome helped.** Accelerated pairs, uHa per electron: rs 10 -84805.85 +- 0.57 (3.6 +- 0.7 below #441), rs 20 -46302.02 +- 0.21 (1.0 +- 0.3 below #443). Logs: log/2026-12-30-X-rounds-liquid-69-rs10-CLAUDE.md and -rs20-CLAUDE.md. The gain of this form over iterated backflow shrinks as rs grows, and at rs 40 it is gone (X-rounds-liquid-tri91).

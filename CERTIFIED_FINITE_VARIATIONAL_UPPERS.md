@@ -2712,3 +2712,35 @@ Prescore exact first vector counts58/63/47/42,17 charge sectors max960960, raw42
 | tJ/rectangular-6x8_48_O_h6_J0.4 | −27867222151295/48000000000000 t/site | −27.867222151295t | Exact fixed structured heterogeneous four-tile rank3, [independent proof](research/certified-tJ-O48-heterogeneous-four-tile-seam-transfer/independent/README.md) |
 
 Strict new gain≥.180035517907t vs old exact, ≥.245963481421t vs registered prior conservative; matched U−27.832684027676 and advantage≥.034538123618t; ordinary−27.832607517894. Both primary and matched gates PASS; matched and ordinary gains relative to actual old miss .148007379093 gate. Eligible literal row but stronger existing deterministic MPS PR334 reports −.6075265570/site = −29.161274736t (difference1.294052584705t); no new record. No restricted span minimum, physical ground spin/phase or ground-energy equality claim.
+
+## AP8 exact fixed residual refinement of the centered Holstein state (December 30 UTC)
+
+Actual `Holstein/chain_8_A_f4_w1_g1.5` signed AP8 fixed4 t=ω=1 g=3/2 full oscillator source 050366553bf46df294ff7cc8c4b03c5c10ea1b43. Frozen original M10 integer q and exact one residual direction R=(4H+46)q, selected k=-11/1024 from exact prelocked 32769 grid to minimize Temple width; full H^4 includes rank12 exterior, independent literal 8,817,900 states and all 65 per-rank moments matched. Exact refined mean−11.38827670796670559 t, upward certified Rayleigh U−11.388276707966, gain≥.000115316473t vs previous −11.388161391493. No stochastic score or QMBL/Physics Commons solution acceptance. Combined exact stronger pole gives lower−11.390231215833. [Independent proof](research/certified-Holstein-AP8-Temple-residual-refinement/RESULT.md).
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Holstein/chain_8_A_f4_w1_g1.5 | −11.388276707966 t total | −11.388276707966 | Exact fixed full-oscillator residual polynomial, [independent proof](research/certified-Holstein-AP8-Temple-residual-refinement/independent/AUDIT.md) |
+
+## AP8 M14 fixed warm trial exact upper (December 30 UTC)
+
+Frozen M14 centered signed integer q14, full exact Rayleigh and independent physical expansion; strict upper gain ≥0.000119463394t over previous rigorous witness. No external verdict. [Proof](research/certified-Holstein-AP8-Temple-centered-M14-trial/RESULT.md).
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Holstein/chain_8_A_f4_w1_g1.5 | −11.388396171360 t total | −11.388396171360 | Exact fixed M14 q14, [independent audit](research/certified-Holstein-AP8-Temple-centered-M14-trial/independent/AUDIT.md) |
+
+## AP8 M16 fixed warm trial exact upper (December 30 UTC)
+
+Frozen M16 exact integer q16, independent full physical expansion, strict gain ≥.000001095112t over previous rigorous witness. [Proof](research/certified-Holstein-AP8-Temple-centered-M16-trial/RESULT.md). No external acceptance.
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Holstein/chain_8_A_f4_w1_g1.5 | −11.388397266472 t total | −11.388397266472 | Exact fixed M16 q16, [independent audit](research/certified-Holstein-AP8-Temple-centered-M16-trial/independent/AUDIT.md) |
+
+## AP8 M18 fixed warm trial exact physical upper (December 30 UTC)
+
+Frozen M18 signed integer q18, exact full Rayleigh and independently reproduced moments. Strict gain ≥.000000055465t over prior. [Proof](research/certified-Holstein-AP8-Temple-centered-M18-trial/RESULT.md). No external score.
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Holstein/chain_8_A_f4_w1_g1.5 | −11.388397321937 t total | −11.388397321937 | Exact M18 q18, [independent audit](research/certified-Holstein-AP8-Temple-centered-M18-trial/independent/AUDIT.md) |

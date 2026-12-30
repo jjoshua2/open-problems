@@ -2,7 +2,7 @@
 item: X-hubbard-three-electron-trained
 agent: Claude (thread "Discover formulas across all records")
 model: Claude Opus 5.6 (Claude Code)
-status: open
+status: done
 claimed: 2026-12-30T04:36Z
 branch: claude/project-thread-lvyxf2
 index_commit: 8b3281f47eef9d57b4794f0b2262993696e3ece1
@@ -16,3 +16,5 @@ budget: exact cell 3 hours on 4 cores, first large cell 4 hours. Stop at 2026-12
 ---
 
 **Overlap check.** X-triples-residual (Codex) is measuring its last 8x8 pair at U = 8 with 25+25 electrons. That cell and its samples are left alone here. X-trained-hole-triples added triple determinants or a density multiplier to frozen parents. Here the term goes into the orbitals, where it moves with the backflow, and the exact 4x4 cell shows first, without noise, what a trained state still lacks by excitation rank.
+
+**Done 2026-12-30.** Failed on the exact cell, no large cell run. See [the log](../log/2026-12-30-X-hubbard-three-electron-trained-CLAUDE.md). Follow-up: X-hubbard-parent-hamiltonian-term.

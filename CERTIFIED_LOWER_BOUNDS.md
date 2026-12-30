@@ -8796,3 +8796,181 @@ Actual `J1J2/square_16_P_0.8`, periodic4×4 spin-half j=.8, physical total J1, r
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | J1J2/square_16_P_0.8 | -10037361663876467/16000000000000000 J/site | -10037361663876467/250000000000000 | J1J2-P16-J08-RESPONSE-TEMPLE-FULL-DOMAIN | ready; independently verified strict full finite ground lower, reused prior reducing-sector witness and exact pole |
+
+## Actual AP8 Holstein PC-91501 exact variance and invariant-sector Temple pole (December 30 UTC)
+
+Actual `Holstein/chain_8_A_f4_w1_g1.5`, signed AP8 fixed4 spinless full oscillator, t=ω=1,g=3/2, unshifted density, no zero point, source 050366553bf46df294ff7cc8c4b03c5c10ea1b43. Frozen centered M10 q SHA256 f3fb064913fc13dc066dc8b89786b7c147dd8d2c78ed834fcdf75dd158bc4423; exact original mean −11.388161391493059, variance .0021081555152592476 t²; independent full scatter all 5,290,740 physical rows including 2,227,680 rank11 exterior, exact moments identical. Prelocked same-D8-invariant pole β=−11.177345839943; conditional LF uniform mode decoupled, previous rigorous L−11.55 implies uniform excitation floor−10.55>β. All relative vacuum M6 7,620 columns; full signed rank789 exterior Schur lower comparator with exact residual Gram (all exterior ranks). Fixed dyadic rank-one lift plus full exact directed factor residual certifies positive margin .0146193618927; independent alternate signed assembly, 2^-21 Cholesky grid and .01 reserve gives margin .007049367749799893, hence at most one invariant-sector eigenvalue below β. Positive original ground unique and D8 invariant, no pole claimed for other sectors. Exact Temple lower **−11.398161391492t**, gain≥.151838608508t over prior −11.55, same U−11.388161391493. Physical width .009999999999t; inherited exact separable class gives gap [0.696554910225,0.706554910225]t, width exactly .01t. This meets the numerical problem target PC-91501, not an official accepted solution, not a phase/physical excitation gap or QMBL record. Author and independent receipts, code and hash manifests [archived here](research/certified-Holstein-AP8-Temple-PC91501/RESULT.md). Separate same-day exterior compression attempt was independently verified scoped nonwin and gives no new physical bound. No refit or threshold/rank sweep.
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Holstein/chain_8_A_f4_w1_g1.5 | -11.398161391492 t total | -11.398161391492 | HOLSTEIN-AP8-INV-TEMPLE-FULL-OSCILLATOR | ready; independently verified exact full oscillator lower, fixed D8 second-pole plus full-domain variance, PC-91501 target met |
+
+## AP8 PC-91501 refined exact residual trial and stronger reusable invariant pole (December 30 UTC)
+
+Same signed AP8 fixed4 spinless full oscillator actual source 050366553bf46df294ff7cc8c4b03c5c10ea1b43. Independently audited parent M10 q, exact complete moments m0..m4 with rank12 exterior, all 8,817,900 physical states (3,527,160 new exterior), exact full per-rank scatter matched. Fixed one residual direction R=(4H+46)q; prelocked 32769 integer coefficients, unique exact Temple width minimizer k=-704/65536=-11/1024; no adaptive refit, mean−11.38827670796670559 and variance .00056343909328507225t². Existing β−11.177345839943 with refined q yields lower−11.390947910616, class width .002671202651t, 50% gate PASS/.001 stretch NONWIN. Separate prelocked stronger β−11.10 certified via same full relative-invariant M6 rank789 Schur comparator and dyadic rank-one lift, independent alternate all banks and 2^-22 factor grid, .015 reserve gives rigorously positive margin .013281932610899893. No other sector excitation claim; ground and all invariant trial components covered, uniform excitation floor −10.55. Stronger pole alone gives old-q width .007315884702, not strongest. Exact combined Temple using new q and new pole: **L−11.390231215833t, U−11.388276707966t**, class gap [.696670226698,.698624734566]t, width .001954507868, 80.45% narrower than original .01 PC-91501 certificate. Gain≥.007930175659t lower and≥.000115316473t upper versus former rigorous endpoints. No external acceptance, physical first-excitation gap or phase or QMBL score. [Combined result and independent proofs](research/certified-Holstein-AP8-Temple-residual-refinement/RESULT.md). User seeks .00001t; no claim met yet.
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Holstein/chain_8_A_f4_w1_g1.5 | -11.390231215833 t total | -11.390231215833 | HOLSTEIN-AP8-INV-TEMPLE-REFINED-STRONGER-POLE | ready; independently verified full oscillator lower, exact refined variance and stronger sector pole |
+
+## AP8 M14 fixed warm trial exact Temple refinement (December 30 UTC)
+
+Independent full physical expansion of all 34,321,980 states including all 11,938,080 M15 exterior states matches every rank moment for frozen M14 q14, SHA256 a46e9d2ca61690ae590155247d3e8d884e9d163e2dbac0678e9dfa0fa9b08d71. Mean -11.3883961713602313, variance 0.0000148615376997084 t², inherited independently certified invariant beta=-11.10. Ground [−11.388447703035,−11.388396171360]t; class gap [0.696789690092,0.696841221768]t width .000051531676, 97.36% tighter, .0005 gate PASS/.00001 stretch NONWIN. [Proof and frozen coefficients](research/certified-Holstein-AP8-Temple-centered-M14-trial/RESULT.md). No external verdict or QMBL score.
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Holstein/chain_8_A_f4_w1_g1.5 | -11.388447703035 t total | -11.388447703035 | HOLSTEIN-AP8-INV-TEMPLE-M14-FIXED | ready; independently verified exact full exterior moments and inherited pole |
+
+## AP8 M16 fixed warm trial exact Temple five-decimal refinement (December 30 UTC)
+
+Author one fixed 120-step M16 from sole q14, full independent literal scatter includes all 75,710,250 physical states, 24,227,280 M17 exterior; exact 54 rank moments independently match. Frozen q16 SHA 3b8ac26bc007f7a30eca44c5a1875e439f320d226f44d69dbc674b3ccba312e2. Mean −11.3883972664722124, variance 8.604771110651639e−7, inherited invariant beta −11.10. Ground [−11.388400250125,−11.388397266472]t; class gap [.696790785204,.696793768858]t width .000002983654, 1e-5 gate PASS and 1e-7 stretch NONWIN. [Exact proof and frozen q](research/certified-Holstein-AP8-Temple-centered-M16-trial/RESULT.md). No phase or external acceptance.
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Holstein/chain_8_A_f4_w1_g1.5 | -11.388400250125 t total | -11.388400250125 | HOLSTEIN-AP8-INV-TEMPLE-M16-FIXED | ready; independently verified exact full exterior moments and inherited pole |
+
+## AP8 M18 fixed warm trial near-FP32 Temple refinement (December 30 UTC)
+
+Independent exact full M19 physical scatter covers 155,405,250 states including 46,046,000 exterior; all60 moments match. Sole frozen q18 SHA 124649327ba2a71555a94099a26427e63412af5049612ff57794ff487195239c, mean −11.38839732193756034, exact variance 4.047873490102461e−8, inherited beta −11.10. Ground [−11.388397462296,−11.388397321937]t and class gap [.696790840669,.696790981029]t width 1.40360e−7, intermediate PASS / FP32 1e−7 NONWIN. [Proof](research/certified-Holstein-AP8-Temple-centered-M18-trial/RESULT.md). No external acceptance.
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Holstein/chain_8_A_f4_w1_g1.5 | -11.388397462296 t total | -11.388397462296 | HOLSTEIN-AP8-INV-TEMPLE-M18-FIXED | ready; independently verified exact full exterior moments and inherited pole |
+
+## HUB-RANGE — Hubbard floors with matrix elements at larger distance, 124 cells (added 2026-12-30 by Claude, thread "Prove lower bounds for our records")
+
+0 of the 124 instances had no row before. Gaps to the best known energies: 0.8 to 25.2%, before 2 to 32% where there was a row. [Pinned code, proof and certificates](https://github.com/jjoshua2/open-problems/tree/3961b48eac2dfe887317f77e87a003dbe044658e/research/proved-bounds/fermions-cells), commit `3961b48eac2dfe887317f77e87a003dbe044658e`.
+
+- **Method:** sum of squares in momentum space with operators that remove or add an electron, dressed by up to two electron-hole pairs. Certificates `n7`, `w7` (`n6`) keep matrix elements inside a box of 7 by 7 (6 by 6) sites and hold for every periodic or antiperiodic cell with sides at least that long, at every density; certificates `P8x8_28_8` (cell, electrons of each spin, U) keep all distances on one torus and hold for this torus and electron number only.
+- **Several certificates in one row:** the ground-state energy at fixed electron numbers is concave in (U, t'), so lines between two floors of one cell are floors; `free` is the exact energy at U = 0. `particle-hole`: exact map from U to -U. Cells with open edges inherit the floor of the torus with twice the open sides.
+- **Credit:** the five-electron operators on three sites, and the observation that distant matrix elements matter, are due to detochenko (Left to Solve, contribution 346726, Apache-2.0). Code, search and certificates are our own.
+- **Replay:** `cd fermions-cells && ./replay.sh`, 1 to 4 minutes for each certificate, up to 5 GB.
+- **Kind of proof:** double precision with every rounding error bounded, not exact arithmetic. Values are rounded down.
+- **Checks:** replayed from a clean clone. An independent program (`breaker/`, own normal ordering, lattice symmetries and spin averages) multiplied every certificate out as an operator identity; the constants agree to 1e-9. It also confirmed the identity on exact interacting eigenstates (4 by 4, 6 by 6, 7 by 7, 7 by 8 cells), the positivity at all momenta and the table of cells for the first five certificates. The 4 by 4 floor at 1/8 holes, U = 8 (-0.773105) lies below the exact energy -0.74178.
+
+| QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Hubbard/rectangular-4x8_32_PO_14_8 | -0.806347 t | -25.803104 | HUB-RANGE `P4x16_28_8` | ready |
+| Hubbard/rectangular-4x8_32_P_14_8 | -0.803696 t | -25.718272 | HUB-RANGE `P4x8_14_8` | ready |
+| Hubbard/rectangular-4x12_48_P_21_8 | -0.805885 t | -38.68248 | HUB-RANGE `P4x12_21_8` | ready |
+| Hubbard/rectangular-4x16_64_O_28_8 | -0.827193 t | -52.940352 | HUB-RANGE `n7_U8` | ready |
+| Hubbard/rectangular-4x16_64_P_28_8 | -0.806347 t | -51.606208 | HUB-RANGE `P4x16_28_8` | ready |
+| Hubbard/rectangular-6x16_96_P_42_8 | -0.832189 t | -79.890144 | HUB-RANGE `n6_U8` | ready |
+| Hubbard/rectangular-6x32_192_P_84_8 | -0.832908 t | -159.918336 | HUB-RANGE `n6_U8` | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.1 | -0.727455 t | -174.5892 | HUB-RANGE `mid_U12_tm05_n0875 + n6_U12` | ready |
+| Hubbard/rectangular-6x40_240_P_105_12_t12_-0.2 | -0.74643 t | -179.1432 | HUB-RANGE `mid_U12_tm05_n0875 + n6_U12` | ready |
+| Hubbard/rectangular-6x48_288_P_120_8 | -0.90772 t | -261.42336 | HUB-RANGE `n6_U8` | ready |
+| Hubbard/rectangular-6x48_288_P_126_8 | -0.832277 t | -239.695776 | HUB-RANGE `n6_U8` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12 | -0.707794 t | -203.844672 | HUB-RANGE `n6_U12` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.1 | -0.726518 t | -209.237184 | HUB-RANGE `mid_U12_tm05_n0875 + n6_U12` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_-0.2 | -0.745243 t | -214.629984 | HUB-RANGE `mid_U12_tm05_n0875 + n6_U12` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.1 | -0.737497 t | -212.399136 | HUB-RANGE `mid_U12_tp025_n0875 + n6_U12` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.2 | -0.7672 t | -220.9536 | HUB-RANGE `mid_U12_tp025_n0875 + n6_U12` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.05 | -0.722645 t | -208.12176 | HUB-RANGE `mid_U12_tp025_n0875 + n6_U12` | ready |
+| Hubbard/rectangular-6x48_288_P_126_12_t12_0.15 | -0.752349 t | -216.676512 | HUB-RANGE `mid_U12_tp025_n0875 + n6_U12` | ready |
+| Hubbard/rectangular-6x48_288_P_132_8 | -0.756833 t | -217.967904 | HUB-RANGE `n6_U8` | ready |
+| Hubbard/rectangular-6x64_384_P_168_8 | -0.832908 t | -319.836672 | HUB-RANGE `n6_U8` | ready |
+| Hubbard/rectangular-8x10_80_P_35_8_t12_-0.2 | -0.818073 t | -65.44584 | HUB-RANGE `n7_U8_tm02` | ready |
+| Hubbard/rectangular-8x12_96_P_42_8_t12_-0.2 | -0.817896 t | -78.518016 | HUB-RANGE `n7_U8_tm02` | ready |
+| Hubbard/rectangular-8x16_128_O_56_8 | -0.827193 t | -105.880704 | HUB-RANGE `n7_U8` | ready |
+| Hubbard/rectangular-8x16_128_O_60_8 | -0.71508 t | -91.53024 | HUB-RANGE `n7_U8` | ready |
+| Hubbard/rectangular-8x16_128_P_56_8 | -0.825808 t | -105.703424 | HUB-RANGE `n7_U8` | ready |
+| Hubbard/rectangular-8x16_128_P_56_8_t12_-0.2 | -0.817882 t | -104.688896 | HUB-RANGE `n7_U8_tm02` | ready |
+| Hubbard/rectangular-8x18_144_P_63_8_t12_-0.2 | -0.81799 t | -117.79056 | HUB-RANGE `n7_U8_tm02` | ready |
+| Hubbard/rectangular-8x20_160_P_70_8_t12_-0.2 | -0.818074 t | -130.89184 | HUB-RANGE `n7_U8_tm02` | ready |
+| Hubbard/rectangular-8x24_192_P_84_8 | -0.825808 t | -158.555136 | HUB-RANGE `n7_U8` | ready |
+| Hubbard/rectangular-8x24_192_P_84_8_t12_-0.2 | -0.817911 t | -157.038912 | HUB-RANGE `n7_U8_tm02` | ready |
+| Hubbard/rectangular-8x32_256_P_112_8 | -0.827193 t | -211.761408 | HUB-RANGE `n7_U8` | ready |
+| Hubbard/rectangular-8x32_256_P_112_8_t12_-0.2 | -0.818352 t | -209.498112 | HUB-RANGE `n7_U8_tm02` | ready |
+| Hubbard/rectangular-8x48_384_P_176_8 | -0.751066 t | -288.409344 | HUB-RANGE `n7_U8` | ready |
+| Hubbard/rectangular-10x16_160_O_70_8 | -0.827193 t | -132.35088 | HUB-RANGE `n7_U8` | ready |
+| Hubbard/rectangular-10x16_160_P_70_8_t12_-0.2 | -0.818123 t | -130.89968 | HUB-RANGE `n7_U8_tm02` | ready |
+| Hubbard/rectangular-12x16_192_O_84_8 | -0.827193 t | -158.821056 | HUB-RANGE `n7_U8` | ready |
+| Hubbard/rectangular-12x16_192_P_84_8 | -0.825808 t | -158.555136 | HUB-RANGE `n7_U8` | ready |
+| Hubbard/rectangular-12x16_192_P_84_8_t12_-0.2 | -0.817916 t | -157.039872 | HUB-RANGE `n7_U8_tm02` | ready |
+| Hubbard/rectangular-14x16_224_P_98_8 | -0.826731 t | -185.187744 | HUB-RANGE `n7_U8` | ready |
+| Hubbard/rectangular-16x32_512_P_224_8 | -0.827193 t | -423.522816 | HUB-RANGE `n7_U8` | ready |
+| Hubbard/rectangular-16x32_512_P_224_8_t12_-0.2 | -0.818352 t | -418.996224 | HUB-RANGE `n7_U8_tm02` | ready |
+| Hubbard/square_16_O_7_8 | -0.804861 t | -12.877776 | HUB-RANGE `P8x8_28_8` | ready |
+| Hubbard/square_16_O_8_8 | -0.535648 t | -8.570368 | HUB-RANGE `P8x8_32_8` | ready |
+| Hubbard/square_16_P_5_8 | -1.097107 t | -17.553712 | HUB-RANGE `P4x4_5_8` | ready |
+| Hubbard/square_16_P_7_8 | -0.773105 t | -12.36968 | HUB-RANGE `P4x4_7_8r` | ready |
+| Hubbard/square_16_P_8_2 | -1.129975 t | -18.0796 | HUB-RANGE `P4x4_8_2` | ready |
+| Hubbard/square_16_P_8_4 | -0.857084 t | -13.713344 | HUB-RANGE `P4x4_8_4` | ready |
+| Hubbard/square_16_P_8_6 | -0.664515 t | -10.63224 | HUB-RANGE `P4x4_8_6` | ready |
+| Hubbard/square_16_P_8_8 | -0.53296 t | -8.52736 | HUB-RANGE `P4x4_8_8` | ready |
+| Hubbard/square_36_O_16_8 | -0.800894 t | -28.832184 | HUB-RANGE `n7_U8` | ready |
+| Hubbard/square_36_O_17_8 | -0.701239 t | -25.244604 | HUB-RANGE `n7_U8` | ready |
+| Hubbard/square_36_P_18_8 | -0.536067 t | -19.298412 | HUB-RANGE `P6x6_18_8` | ready |
+| Hubbard/square_64_O_31_8 | -0.657639 t | -42.088896 | HUB-RANGE `n7_U8` | ready |
+| Hubbard/square_64_PA_32_4 | -0.943453 t | -60.380992 | HUB-RANGE `n7_U4` | ready |
+| Hubbard/square_64_PA_32_8 | -0.54658 t | -34.98112 | HUB-RANGE `n7_U8_n1` | ready |
+| Hubbard/square_64_PO_32_8 | -0.54658 t | -34.98112 | HUB-RANGE `n7_U8_n1` | ready |
+| Hubbard/square_64_P_22_4 | -1.300815 t | -83.25216 | HUB-RANGE `n7_U4` | ready |
+| Hubbard/square_64_P_25_-8 | -3.660648 t | -234.281472 | HUB-RANGE `particle-hole P8x8_32_8` | ready |
+| Hubbard/square_64_P_25_4 | -1.193671 t | -76.394944 | HUB-RANGE `n7_U4` | ready |
+| Hubbard/square_64_P_25_8 | -0.979722 t | -62.702208 | HUB-RANGE `n7_U8_n0833` | ready |
+| Hubbard/square_64_P_28_-8 | -4.035648 t | -258.281472 | HUB-RANGE `particle-hole P8x8_32_8` | ready |
+| Hubbard/square_64_P_28_4 | -1.048176 t | -67.083264 | HUB-RANGE `P8x8_28_4` | ready |
+| Hubbard/square_64_P_28_8_t12_-0.2 | -0.798523 t | -51.105472 | HUB-RANGE `P8x8_28_8_tp-0.2` | ready |
+| Hubbard/square_64_P_32_-8 | -4.535648 t | -290.281472 | HUB-RANGE `particle-hole P8x8_32_8` | ready |
+| Hubbard/square_64_P_32_8 | -0.535648 t | -34.281472 | HUB-RANGE `P8x8_32_8` | ready |
+| Hubbard/square_100_PA_50_4 | -0.943633 t | -94.3633 | HUB-RANGE `n7_U4` | ready |
+| Hubbard/square_100_PA_50_8 | -0.546639 t | -54.6639 | HUB-RANGE `n7_U8_n1` | ready |
+| Hubbard/square_100_P_50_8 | -0.546741 t | -54.6741 | HUB-RANGE `n7_U8_n1` | ready |
+| Hubbard/square_144_PA_72_2 | -1.286987 t | -185.326128 | HUB-RANGE `n7_U4 + free` | ready |
+| Hubbard/square_144_PA_72_4 | -0.943543 t | -135.870192 | HUB-RANGE `n7_U4` | ready |
+| Hubbard/square_144_PA_72_8 | -0.54658 t | -78.70752 | HUB-RANGE `n7_U8_n1` | ready |
+| Hubbard/square_144_P_58_4 | -1.16596 t | -167.89824 | HUB-RANGE `n7_U4` | ready |
+| Hubbard/square_144_P_60_2 | -1.366813 t | -196.821072 | HUB-RANGE `n7_U4 + free` | ready |
+| Hubbard/square_144_P_60_4 | -1.134214 t | -163.326816 | HUB-RANGE `n7_U4` | ready |
+| Hubbard/square_144_P_60_6 | -1.015725 t | -146.2644 | HUB-RANGE `n7_U4 + n7_U8_n0833` | ready |
+| Hubbard/square_144_P_60_10 | -0.846435 t | -121.88664 | HUB-RANGE `n6_U12 + n7_U8_n0833` | ready |
+| Hubbard/square_144_P_63_-2 | -2.148435 t | -309.37464 | HUB-RANGE `particle-hole n7_U4 + free` | ready |
+| Hubbard/square_144_P_63_-8 | -4.04658 t | -582.70752 | HUB-RANGE `particle-hole n7_U8_n1` | ready |
+| Hubbard/square_144_P_63_8 | -0.825808 t | -118.916352 | HUB-RANGE `n7_U8` | ready |
+| Hubbard/square_144_P_63_8_t12_-0.2 | -0.817925 t | -117.7812 | HUB-RANGE `n7_U8_tm02` | ready |
+| Hubbard/square_144_P_72_4 | -0.943737 t | -135.898128 | HUB-RANGE `n7_U4` | ready |
+| Hubbard/square_144_P_72_8 | -0.54658 t | -78.70752 | HUB-RANGE `n7_U8_n1` | ready |
+| Hubbard/square_196_PA_98_2 | -1.285747 t | -252.006412 | HUB-RANGE `n7_U4 + free` | ready |
+| Hubbard/square_196_PA_98_4 | -0.943535 t | -184.93286 | HUB-RANGE `n7_U4` | ready |
+| Hubbard/square_196_PA_98_8 | -0.546786 t | -107.170056 | HUB-RANGE `n7_U8_n1` | ready |
+| Hubbard/square_196_P_98_2 | -1.275805 t | -250.05778 | HUB-RANGE `n7_U4 + free` | ready |
+| Hubbard/square_196_P_98_4 | -0.943801 t | -184.984996 | HUB-RANGE `n7_U4` | ready |
+| Hubbard/square_196_P_98_8 | -0.546796 t | -107.172016 | HUB-RANGE `n7_U8_n1` | ready |
+| Hubbard/square_256_O_112_8 | -0.827193 t | -211.761408 | HUB-RANGE `n7_U8` | ready |
+| Hubbard/square_256_O_112_8_t12_-0.2 | -0.818404 t | -209.511424 | HUB-RANGE `n7_U8_tm02` | ready |
+| Hubbard/square_256_PA_107_8 | -0.893296 t | -228.683776 | HUB-RANGE `n7_U8_n0833` | ready |
+| Hubbard/square_256_PA_128_2 | -1.285033 t | -328.968448 | HUB-RANGE `n7_U4 + free` | ready |
+| Hubbard/square_256_PA_128_4 | -0.943708 t | -241.589248 | HUB-RANGE `n7_U4` | ready |
+| Hubbard/square_256_PA_128_8 | -0.54694 t | -140.01664 | HUB-RANGE `n7_U8_n1` | ready |
+| Hubbard/square_256_P_106_8 | -0.905484 t | -231.803904 | HUB-RANGE `n7_U8_n0833` | ready |
+| Hubbard/square_256_P_108_8 | -0.880738 t | -225.468928 | HUB-RANGE `n7_U8_n0833` | ready |
+| Hubbard/square_256_P_109_8 | -0.867851 t | -222.169856 | HUB-RANGE `n7_U8` | ready |
+| Hubbard/square_256_P_110_8 | -0.853836 t | -218.582016 | HUB-RANGE `n7_U8` | ready |
+| Hubbard/square_256_P_111_8 | -0.839822 t | -214.994432 | HUB-RANGE `n7_U8` | ready |
+| Hubbard/square_256_P_112_-4 | -2.693734 t | -689.595904 | HUB-RANGE `particle-hole n7_U4` | ready |
+| Hubbard/square_256_P_112_-8 | -4.04658 t | -1035.92448 | HUB-RANGE `particle-hole n7_U8_n1` | ready |
+| Hubbard/square_256_P_112_4 | -1.086592 t | -278.167552 | HUB-RANGE `n7_U4` | ready |
+| Hubbard/square_256_P_112_6 | -0.9562 t | -244.7872 | HUB-RANGE `n7_U4 + n7_U8` | ready |
+| Hubbard/square_256_P_112_8 | -0.825808 t | -211.406848 | HUB-RANGE `n7_U8` | ready |
+| Hubbard/square_256_P_112_8_t12_-0.1 | -0.821845 t | -210.39232 | HUB-RANGE `n7_U8 + n7_U8_tm02` | ready |
+| Hubbard/square_256_P_112_8_t12_-0.2 | -0.817882 t | -209.377792 | HUB-RANGE `n7_U8_tm02` | ready |
+| Hubbard/square_256_P_113_8 | -0.811794 t | -207.819264 | HUB-RANGE `n7_U8` | ready |
+| Hubbard/square_256_P_114_4 | -1.068735 t | -273.59616 | HUB-RANGE `n7_U4` | ready |
+| Hubbard/square_256_P_114_6 | -0.933257 t | -238.913792 | HUB-RANGE `n7_U4 + n7_U8` | ready |
+| Hubbard/square_256_P_114_8 | -0.79778 t | -204.23168 | HUB-RANGE `n7_U8` | ready |
+| Hubbard/square_256_P_115_8 | -0.783766 t | -200.644096 | HUB-RANGE `n7_U8` | ready |
+| Hubbard/square_256_P_116_8 | -0.769752 t | -197.056512 | HUB-RANGE `n7_U8` | ready |
+| Hubbard/square_256_P_117_8 | -0.755738 t | -193.468928 | HUB-RANGE `n7_U8` | ready |
+| Hubbard/square_256_P_118_8 | -0.741724 t | -189.881344 | HUB-RANGE `n7_U8` | ready |
+| Hubbard/square_256_P_120_8 | -0.713696 t | -182.706176 | HUB-RANGE `n7_U8` | ready |
+| Hubbard/square_256_P_128_-4 | -2.943734 t | -753.595904 | HUB-RANGE `particle-hole n7_U4` | ready |
+| Hubbard/square_256_P_128_-8 | -4.54658 t | -1163.92448 | HUB-RANGE `particle-hole n7_U8_n1` | ready |
+| Hubbard/square_256_P_128_2 | -1.277309 t | -326.991104 | HUB-RANGE `n7_U4 + free` | ready |
+| Hubbard/square_256_P_128_4 | -0.943734 t | -241.595904 | HUB-RANGE `n7_U4` | ready |
+| Hubbard/square_256_P_128_8 | -0.54658 t | -139.92448 | HUB-RANGE `n7_U8_n1` | ready |
+| Hubbard/square_400_P_175_8_t12_-0.2 | -0.818151 t | -327.2604 | HUB-RANGE `n7_U8_tm02` | ready |
+| Hubbard/square_576_P_252_8_t12_-0.2 | -0.817948 t | -471.138048 | HUB-RANGE `n7_U8_tm02` | ready |
+| Hubbard/square_1024_P_448_8 | -0.827193 t | -847.045632 | HUB-RANGE `n7_U8` | ready |
+| Hubbard/square_1024_P_448_8_t12_-0.2 | -0.818404 t | -838.045696 | HUB-RANGE `n7_U8_tm02` | ready |

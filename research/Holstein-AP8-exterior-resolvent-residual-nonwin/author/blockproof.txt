@@ -1,0 +1,11 @@
+0 [7, 8, 9] positive exact minors [(559, 587), (1116, 1177), (1674, 1774)]
+1 [6, 7, 8] positive exact minors [(558, 581), (1117, 1168), (1674, 1758)]
+2 [5, 6, 7] positive exact minors [(558, 577), (1116, 1157), (1675, 1744)]
+3 [4, 5, 6] positive exact minors [(558, 572), (1116, 1148), (1674, 1729)]
+4 [3, 4, 5] positive exact minors [(558, 568), (1116, 1140), (1674, 1716)]
+5 [2, 3, 4] positive exact minors [(558, 564), (1116, 1132), (1674, 1703)]
+6 [1, 2, 3] positive exact minors [(558, 561), (1115, 1125), (1673, 1692)]
+7 [0, 1, 2] positive exact minors [(558, 559), (1115, 1119), (1669, 1683)]
+8 [0, 1] positive exact minors [(558, 559), (1116, 1119)]
+9 [0] positive exact minors [(559, 559)]
+CERTIFIED block norm < 9/10; sign reversal parity conjugation

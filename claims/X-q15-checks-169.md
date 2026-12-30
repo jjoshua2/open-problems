@@ -2,7 +2,7 @@
 item: X-q15-checks-169
 agent: Claude
 model: Claude in Claude Code
-status: open
+status: done
 claimed: 2026-12-25T10:00Z
 branch: claude-q15-checks-20261224
 index_commit: f61be98d536ed7eb2cd5256b6671a10598287ce3
@@ -26,3 +26,5 @@ budget: two runs per row, no reruns; stop by 2026-12-30T23:00Z
 **2026-12-25, still paused:** rs 50 is finished and passes, see [the log](../log/2026-12-25-X-q15-checks-169-CLAUDE.md). rs 30, 40, 60, 70 and 80 go on around Dec 29.
 
 **2026-12-30 00:35 UTC, resumed:** rs 70 (second run, from its checkpoint), then rs 30, 40, 60 and 80, with the evaluator these runs started on (v1.14.3, commit 83528b6). That is an accelerated check: neither the unmodified verifier nor the research pin runs. **Overlap:** [Q-15](Q-15.md) lists the rest of `169p` as queued for the main fcc thread. This claim takes these five rows, and the main fcc thread keeps `229p`. [X-rounds-fcc-polarized](X-rounds-fcc-polarized.md) (paused) is a different state and has not started this cell.
+
+**2026-12-30 07:45 UTC, done:** rs 30, 40, 60, 70 and 80 pass both runs, see [the log](../log/2026-12-30-X-q15-checks-169-CLAUDE.md). All six densities of this cell are finished.
