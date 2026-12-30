@@ -1,0 +1,28 @@
+name: Check trained triples evidence
+on:
+  push:
+    branches: [research/trained-hole-triples]
+    paths: ['research/trained-hole-triples/audit.json']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            research/trained-hole-triples
+            claims
+            log
+            library
+      - name: Check the frozen inputs and rows
+        run: |
+          set -o pipefail
+          python3 library/triage.py --check-claim claims/X-trained-hole-triples.md
+          if test -e log/2026-12-30-X-trained-hole-triples-Codex.md; then python3 library/triage.py --check log/2026-12-30-X-trained-hole-triples-Codex.md --claim claims/X-trained-hole-triples.md; fi
+          cd research/trained-hole-triples/
+          python3 -m py_compile *.py
+          if test -e comparison.csv; then python3 audit.py; else python3 audit.py --emit | sed 's/^/TABLE /'; fi

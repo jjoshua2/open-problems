@@ -1,0 +1,189 @@
+{
+  "sample": {
+    "commit": "0ba4481e27ab246a8a966276685045e3f7705138",
+    "run": 52658880514,
+    "jobs": [
+      {
+        "id": 162961952775,
+        "cell": "lattice",
+        "elapsed_log_seconds": 28
+      },
+      {
+        "id": 162961953102,
+        "cell": "602",
+        "elapsed_log_seconds": 97
+      },
+      {
+        "id": 162961953124,
+        "cell": "421",
+        "elapsed_log_seconds": 233
+      },
+      {
+        "id": 162961953173,
+        "cell": "340",
+        "elapsed_log_seconds": 72
+      },
+      {
+        "id": 162961953214,
+        "cell": "299",
+        "elapsed_log_seconds": 353
+      },
+      {
+        "id": 162961953247,
+        "cell": "298",
+        "elapsed_log_seconds": 347
+      }
+    ]
+  },
+  "projection": {
+    "commit": "ddc6ea8c8b2b8eea58496c0570fae29db0b2bbeb",
+    "run": 52659379520,
+    "jobs": [
+      {
+        "id": 162963574197,
+        "cell": "340",
+        "elapsed_log_seconds": 90
+      },
+      {
+        "id": 162963574545,
+        "cell": "421",
+        "elapsed_log_seconds": 110
+      },
+      {
+        "id": 162963574635,
+        "cell": "602",
+        "elapsed_log_seconds": 106
+      },
+      {
+        "id": 162963574661,
+        "cell": "298",
+        "elapsed_log_seconds": 174
+      },
+      {
+        "id": 162963574714,
+        "cell": "299",
+        "elapsed_log_seconds": 191
+      }
+    ]
+  },
+  "density": {
+    "commit": "747733fc9be972d08baefd4b365d159a55212b58",
+    "run": 52659763393,
+    "jobs": [
+      {
+        "id": 162964855663,
+        "cell": "602",
+        "elapsed_log_seconds": 24
+      },
+      {
+        "id": 162964856044,
+        "cell": "298",
+        "elapsed_log_seconds": 13
+      },
+      {
+        "id": 162964856090,
+        "cell": "421",
+        "elapsed_log_seconds": 94
+      },
+      {
+        "id": 162964856093,
+        "cell": "299",
+        "elapsed_log_seconds": 10
+      },
+      {
+        "id": 162964856098,
+        "cell": "340",
+        "elapsed_log_seconds": 17
+      }
+    ]
+  },
+  "scalar": {
+    "commit": "02a880ba5b3477d96a19748762784845915acdd9",
+    "run": 52660040895,
+    "jobs": [
+      {
+        "id": 162965784605,
+        "cell": "299",
+        "elapsed_log_seconds": 38
+      },
+      {
+        "id": 162965784926,
+        "cell": "602",
+        "elapsed_log_seconds": 64
+      },
+      {
+        "id": 162965784971,
+        "cell": "298",
+        "elapsed_log_seconds": 37
+      },
+      {
+        "id": 162965785013,
+        "cell": "340",
+        "elapsed_log_seconds": 67
+      },
+      {
+        "id": 162965785078,
+        "cell": "421",
+        "elapsed_log_seconds": 49
+      }
+    ]
+  },
+  "fresh": {
+    "commit": "4a3f3cb763f049a1963400aee0aad543a5522740",
+    "run": 52659987681,
+    "jobs": [
+      {
+        "id": 162965604056,
+        "cell": "299",
+        "elapsed_log_seconds": 109
+      }
+    ]
+  },
+  "cross": {
+    "commit": "0005cd5b39eb58971785e346751668ca32fc68c6",
+    "run": 52660203155,
+    "jobs": [
+      {
+        "id": 162966339019,
+        "cell": "421",
+        "elapsed_log_seconds": 16
+      },
+      {
+        "id": 162966339022,
+        "cell": "340",
+        "elapsed_log_seconds": 14
+      },
+      {
+        "id": 162966339091,
+        "cell": "299",
+        "elapsed_log_seconds": 9
+      },
+      {
+        "id": 162966339148,
+        "cell": "298",
+        "elapsed_log_seconds": 11
+      },
+      {
+        "id": 162966339166,
+        "cell": "602",
+        "elapsed_log_seconds": 9
+      }
+    ]
+  },
+  "repeat": {
+    "commit": "a6f1c6f1df6ecd33f4a4da881a9eb1ba7f1e2676",
+    "run": 52660356309,
+    "jobs": [
+      {
+        "id": 162966873225,
+        "cell": "299",
+        "elapsed_log_seconds": 32
+      },
+      {
+        "id": 162966873639,
+        "cell": "602",
+        "elapsed_log_seconds": 61
+      }
+    ]
+  }
+}

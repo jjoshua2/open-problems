@@ -1,0 +1,87 @@
+{
+  "298": {
+    "qualified": true,
+    "error": 1.979886571449389e-15,
+    "connectedHash": "db53dcf7e8d0a29fffe527393fc70902c2b26d1cf7b8abe33a8122579882ebe3",
+    "files": {
+      "data/298-diag.npz": {
+        "size": 1653,
+        "sha256": "9b0290860dfbc3908606013a77be55ada02ec81bdc4a047d37a166e3bd81b962",
+        "blob": "8f9c5397cf2c2f0b32cc574a39117c97b24c221b"
+      },
+      "data/298-coef.npz": {
+        "size": 19121,
+        "sha256": "e8b8ffa2fa2f3cf7a67eb5de8adfd0414f1819b891caf0b9d3b650170766fb80",
+        "blob": "6423d9396d916a7267b3885fc4732dc62d1e20f7"
+      }
+    }
+  },
+  "299": {
+    "qualified": true,
+    "error": 1.5885662673456191e-15,
+    "connectedHash": "f71d22c33ccdcf2c8fefd234e21acb5e8811212fcf4a93851f5792e37f94e049",
+    "files": {
+      "data/299-coef.npz": {
+        "size": 19173,
+        "sha256": "51638531986b1ea279217b7f33ea4323a0b81239b9d71d227249b5be13524ae9",
+        "blob": "189b1c0def2b758ab080b710206dbb9a81759630"
+      },
+      "data/299-diag.npz": {
+        "size": 1645,
+        "sha256": "7a256f67b00cdcc2fbdc7f905a3e62ca5875e31de1eb1655efb3b46e13d004a0",
+        "blob": "17468d81e5750c6ebf2312175fa4d9f9ea7785c7"
+      }
+    }
+  },
+  "340": {
+    "qualified": true,
+    "error": 1.4534473882553983e-14,
+    "connectedHash": "d14998745897dbe20474cf6176e64c2de5f363407d856a95d55a0b4e97e5e4d7",
+    "files": {
+      "data/340-diag.npz": {
+        "size": 3245,
+        "sha256": "2436af59943a67daa72f30be7fecde568b56923bd329d81a6d0a10b22945f96f",
+        "blob": "386c86775f5c0e712913ec7a7c868500eae2a588"
+      },
+      "data/340-coef.npz": {
+        "size": 33179,
+        "sha256": "3e1c37a098d9a5d834f4882476fd3d9c6c09ad7fce120c27c80e6c5fc138d0ce",
+        "blob": "2c4584f7459c3450e5829d2d64ba6018c3e4d1f2"
+      }
+    }
+  },
+  "421": {
+    "qualified": true,
+    "error": 0,
+    "connectedHash": "d4559bd4ab0552ea5bc613cdc2215e486e9cf13516c2852bd02ef7a44ffc68c4",
+    "files": {
+      "data/421-diag.npz": {
+        "size": 3672,
+        "sha256": "b62871fb436b82e4f26075bb2adc9a463103509b8d1f4639ae31b8a9d83ea565",
+        "blob": "bd9e08635b66b2a178c7ed5def943cec404cd0e2"
+      },
+      "data/421-coef.npz": {
+        "size": 30187,
+        "sha256": "93fdea2833c9a011712047d41b5099e9b1635b91a2ddabf0a79f69d37e44cddc",
+        "blob": "0e6b8ddf4bbc36206889237a7fa8da0c4be82608"
+      }
+    }
+  },
+  "602": {
+    "qualified": true,
+    "error": 3.566084325280428e-15,
+    "connectedHash": "88a55e87607127c43f3a49ac826f4eeaa42e2ede89c511deffc514545085cd87",
+    "files": {
+      "data/602-diag.npz": {
+        "size": 3228,
+        "sha256": "a3e7ebf383de73406ca6b2885ad04f4a44f20c93c6dd8fcc20baf794dfad8ca6",
+        "blob": "607749fae8a3800cf532ae1184de2968c9e68950"
+      },
+      "data/602-coef.npz": {
+        "size": 33632,
+        "sha256": "e241241a84b1f4c6378708e01dd1842a4ae48138eafb376adadaf55d39296581",
+        "blob": "02ca0197ae11a1a20d91ab3bde1fad59b9801963"
+      }
+    }
+  }
+}
