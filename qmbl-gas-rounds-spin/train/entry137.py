@@ -36,13 +36,15 @@ for rs in PLAIN:
     moves, stuck = map(int, re.match(r'after (\d+) moves: far below ordinary log psi (\d+)', last).groups())
     over = float(re.search(r'highest log psi seen (-?[\d.]+) above', last).group(1))
     raw = open(f'{runs}/fin/137_{rs}/params.npz', 'rb').read(); sha = hashlib.sha256(raw).hexdigest()
+    count = re.search(r'(\d+) trained numbers', open(f'{runs}/fin/137_{rs}/final.log').read()).group(1)
     p0, s0, pr = PLAIN[rs]
     gain, sg = p0 - E, np.hypot(S, s0)
     table.append((rs, E, S, chi, gain, gain / sg, LISTED[rs] - E, stuck, over, sha))
     out = f'{root}/submissions/HEG3D/{name}/{date}_jjoshua2_rounds-polarized'; os.makedirs(out, exist_ok=True)
     rows = '\n'.join(f"| {d['samples']:,} | {('uniform random positions, %s plain moves until all were near ordinary log psi, then %d along the drift' % (format(d['plain'], ','), d['burn'])) if d['random'] else 'walkers kept from the training, %d moves along the drift' % d['burn']} | {d['energy']:.2f} ± {d['error']:.2f} | {d['first_half']:.2f} and {d['second_half']:.2f} |" for d in data)
     train = 'To this were added the changes that training had made on 181 electrons at the same density, and then came 10 training steps on this cell.'
-    clusters = f'128 chains began with a tight cluster of 4 to 137 electrons, squeezed to between 0.6 and 0.12 of its distances. After {moves:,} plain moves ' + ('all of them were back among ordinary configurations' if not stuck else f'{128 - stuck} were back among ordinary configurations, and {stuck} clusters still held together at a far lower log psi') + (', and no chain ever had a log psi above the largest ordinary one.' if over <= 0 else f'. The highest log psi on the way was {over:.1f} above the largest of 1,024 ordinary configurations.')
+    began = 72 if rs == 30 else 128  # the shorter test at rs 30
+    clusters = f'{began} chains began with a tight cluster of 4 to 137 electrons, squeezed to between 0.6 and 0.12 of its distances. After {moves:,} plain moves ' + ('all of them were back among ordinary configurations' if not stuck else f'{began - stuck} were back among ordinary configurations, and {stuck} clusters still held together at a far lower log psi') + (', and no chain ever had a log psi above the largest ordinary one.' if over <= 0 else f'. The highest log psi on the way was {over:.1f} above the largest of 1,024 ordinary configurations.')
     if os.path.exists(f'{runs}/knots_137_{rs}.json'):
         k = json.load(open(f'{runs}/knots_137_{rs}.json'))
         clusters += f" The clusters that hold together carry no weight. In a further test of {k['walkers']} clusters of 13 to 64 electrons, {k['held']} held out, and after moves that only go uphill the highest of them was still {-k['best']:.0f} below the average log psi of ordinary configurations, whose spread is {k['spread']:.0f}." + (' One more had come apart and was still on its way up.' if k.get('loose') else '')
@@ -56,7 +58,7 @@ Prepared by an AI system (Claude in Claude Code), not checked by a person. Energ
 
 Energy {E:.2f} ± {S:.2f}, from our own sampling, not from the verifier. The listed variational value is {LISTED[rs]:.1f}, so this is {LISTED[rs] - E:.0f} lower. Our simpler state on this cell, [#{pr}]({up}{pr}), has {p0:.2f} ± {s0:.2f} from full accelerated runs. This one is {gain:.1f} lower. It is a separate entry, and #{pr} stays open.
 
-**State.** exp(U) times one determinant of plane waves, at moved coordinates. 475 trained numbers, the same count at any number of electrons.
+**State.** exp(U) times one determinant of plane waves, at moved coordinates. {count} trained numbers.
 
 - The electrons move in two rounds. In each round every electron sums short-ranged functions over its neighbours (scalars, vectors and tensors). Products of the sums enter U, and the electron moves along the vectors among them.
 - Pair functions of all distances with the exact cusp.
