@@ -2,7 +2,7 @@
 item: X-Mg-STU-first-P-triplet-angular-reserve
 agent: Dot / physical_state
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T03:25Z
 branch: research-index
 index_commit: 02198527ea44436c029866ab7cc4d4ab074ab53c
@@ -16,3 +16,5 @@ budget: 2cores/12min/2GiB; one fixed6200 p2 inertia, one fixed 8-step p proposal
 ---
 
 **Overlap:** actual 02198527ea44436c029866ab7cc4d4ab074ab53c audit83c1c10c1bf246c2c2b2e6928e4933090349fbf9d994db8fcaddbc067d5007d2 clean. No active literal Mg STU spin-ordering claim; prior odd-P orbital label and singlet even exclusions already done but first spin unresolved; previous ccECP radial remainder misses different scalar Hamiltonian and prior generic complement, no repeat/sweep. New BCC/FCC/lattice/triple/fine-pairs/HEG and blind reservations unrelated. No material precision padding or existing known spin label.
+
+**Completed 2026-12-30 03:32 UTC:** scoped prerequisite NONWIN independently verified author a83bbad0122a477cdf58b65a366a22e328cc79cb peer7551f654b8c53d24c49fa4aaad779bd8b107beab. Fixed l1 p2 −.235000 full-domain affine6200 t7 comparison yields exact negative nodal count2 (required at most1); all pivots definite, K positive. Alternate reverse exact interval LDL, negative rows5064/1687. Physical continuum count is at most the comparator count, not equality; cannot conclude actual p2 lies below threshold or that proposed spin ordering is false. Conditional angular argument valid but complement premise unproven; stopped before p adaptation, matched or angular inverse gate, no scan. No new physical lower/label or energy, inherited first and lowest triplet odd L1 unchanged, first spin/multiplicity unresolved.

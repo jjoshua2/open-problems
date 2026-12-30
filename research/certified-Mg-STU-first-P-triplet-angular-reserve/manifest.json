@@ -1,0 +1,11 @@
+{
+  "path": "research/certified-Mg-STU-first-P-triplet-angular-reserve/",
+  "claim": "64e7957b5936eeb13e8a59378eea2a52fb2bd91b",
+  "files": {
+    "verify.js": "1e5734a66c9d5c169eef4796a9267a230bb6339e",
+    "README.md": "4c59e65742e6ee99dffd997c8ee6376016688208",
+    "rows.json": "10fd9690de80040efafa461b654f84a20a3052d6",
+    "source-receipt.json": "cde9265c215724cb8b2a29ca59c6431fe3ebde3f"
+  },
+  "status": "author scoped p2 count NONWIN; stopped before p/inverse, peer pending"
+}

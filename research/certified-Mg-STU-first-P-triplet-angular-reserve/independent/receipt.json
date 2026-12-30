@@ -1,0 +1,42 @@
+{
+  "author": "a83bbad0122a477cdf58b65a366a22e328cc79cb",
+  "claim": "64e7957b5936eeb13e8a59378eea2a52fb2bd91b",
+  "source": "fb2d51bd43d0813b9c10323f6a5abf28a9acf169",
+  "sourceLivePinMatch": true,
+  "table": "fca7b61d3b5876fd7e3b7f95aee7c6765ed2a157",
+  "priorUnion": "444b669733cad32e4d0fea1537f6f99de2ee0bef",
+  "priorOrbital": "ee373a3f26c0536a4785b48d2564e76f5c10aa9b",
+  "fixedRadialSource": "7c5bba543b4b0d24a58dc8c75ac9f4184a3579e7",
+  "rows": {
+    "scale": "10000000000000000000000000000000000000000",
+    "mesh": 6200,
+    "negative": 2,
+    "negativeRows": [
+      5064,
+      1687
+    ],
+    "allPivots": 6200,
+    "least": "124839510274105441799261961324468407483689",
+    "minK": [
+      "1439985177105605975652611415490583947759551385600",
+      "51200"
+    ],
+    "diagEndpoint": [
+      [
+        "11864733220300380234517334597201890202776967",
+        "11864733220300380234517334597201890202776969"
+      ],
+      [
+        "125005700667622426268025543480597034488511",
+        "125005700667622426268025543480597034488512"
+      ]
+    ],
+    "reverse": true,
+    "tail": {
+      "lower": "-27/140",
+      "threshold": "-47/200"
+    },
+    "decision": "NONWIN",
+    "elapsed": 0.298
+  }
+}

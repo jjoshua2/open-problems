@@ -1,0 +1,17 @@
+{
+  "path": "research/certified-Mg-STU-first-P-triplet-angular-reserve/independent/",
+  "author": "a83bbad0122a477cdf58b65a366a22e328cc79cb",
+  "claim": "64e7957b5936eeb13e8a59378eea2a52fb2bd91b",
+  "files": {
+    "README.md": "c1431c38ab9553224587f0706444436799802813",
+    "alternate.js": "e5a53ec03132838d8a5f15eba9fa30064d5ad72c",
+    "receipt.json": "d0f09aa511fad4362285e37c8d1e8379e8d91f1b"
+  },
+  "authorFiles": {
+    "verify.js": "1e5734a66c9d5c169eef4796a9267a230bb6339e",
+    "README.md": "4c59e65742e6ee99dffd997c8ee6376016688208",
+    "rows.json": "10fd9690de80040efafa461b654f84a20a3052d6",
+    "source-receipt.json": "cde9265c215724cb8b2a29ca59c6431fe3ebde3f"
+  },
+  "decision": "independent exact scoped NONWIN; comparator count2, physical count upper only; stop before other gates"
+}

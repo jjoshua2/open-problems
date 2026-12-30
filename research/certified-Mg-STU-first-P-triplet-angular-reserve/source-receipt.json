@@ -1,0 +1,39 @@
+{
+  "ss": [
+    {
+      "ref": "main",
+      "sha": "fb2d51bd43d0813b9c10323f6a5abf28a9acf169",
+      "id": "Atom/Mg_q0_s0_none_stu",
+      "params": {
+        "element": "Mg",
+        "Z": 12,
+        "charge": 0,
+        "N_up": 1,
+        "N_dn": 1,
+        "basis": "none",
+        "variant": "Stuttgart ECP (semi-empirical for Li, Be, Na, Mg; ab initio otherwise), core-polarization term omitted, from PySCF",
+        "core_electrons": 10
+      }
+    },
+    {
+      "ref": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+      "sha": "fb2d51bd43d0813b9c10323f6a5abf28a9acf169",
+      "id": "Atom/Mg_q0_s0_none_stu",
+      "params": {
+        "element": "Mg",
+        "Z": 12,
+        "charge": 0,
+        "N_up": 1,
+        "N_dn": 1,
+        "basis": "none",
+        "variant": "Stuttgart ECP (semi-empirical for Li, Be, Na, Mg; ab initio otherwise), core-polarization term omitted, from PySCF",
+        "core_electrons": 10
+      }
+    }
+  ],
+  "table": "fca7b61d3b5876fd7e3b7f95aee7c6765ed2a157",
+  "claim": "64e7957b5936eeb13e8a59378eea2a52fb2bd91b",
+  "index": "8b4ff5fea6ba7b841edcaf27527d57cddd085729",
+  "priorOrbitalPeer": "ee373a3f26c0536a4785b48d2564e76f5c10aa9b",
+  "priorUnionPeer": "444b669733cad32e4d0fea1537f6f99de2ee0bef"
+}
