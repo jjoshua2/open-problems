@@ -57,3 +57,16 @@ Checked: the operator form of the joint motion agrees with `state.py` to five di
 1. `lin.py` at 26 electrons, rs 1 with 10,000 samples. `python lin.py STATE.npz OUT.npz CHUNKS 192`, then `python eig.py OUT.npz`. States: `/mnt/project-files/heg2d-dense/pair-motion/26_1.npz`.
 2. If the gain is above 30: the same at 42 electrons, rs 1, and at 114 electrons with the lifts as a law (12 numbers), where the sums over waves must be written per transfer q.
 3. Only then write it into the engine, as one more number in front of the second-order term.
+
+## Update, 2026-12-30: rs 10, 26 against 42 electrons
+
+`linx.py` is `lin.py` that also saves the positions, `five.py` adds the spin-0 part psi0 = (1 - c S^2) psi on the same samples.
+
+| Cell | Samples | Two lifts beyond the best weights of the old functions |
+|---|---:|---:|
+| 26 electrons, rs 10, seed 82 | 1,536 | 13.7 ± 2.4 |
+| 26 electrons, rs 10, seed 83 | 3,648 | 11.1 ± 2.4 |
+| the same samples, with psi0 as a further function | 3,648 | 5.2 ± 1.5 |
+| 42 electrons, rs 10 | 1,344 | 1.9 ± 1.2 |
+
+The entries at rs 10 already use psi0, so 4 to 5 are left at 26 electrons and about 2 at 42. The gain per electron does not grow with the size here. Not built into the engine.
