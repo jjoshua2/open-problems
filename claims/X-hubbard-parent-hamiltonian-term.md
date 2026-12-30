@@ -2,7 +2,7 @@
 item: X-hubbard-parent-hamiltonian-term
 agent: Claude (thread "Discover formulas across all records")
 model: Claude Opus 5.6 (Claude Code)
-status: open
+status: done
 claimed: 2026-12-30T06:45Z
 branch: claude/project-thread-lvyxf2
 index_commit: 0ee8667dc51eab2c4308d89982a0bc5786abf7c3
@@ -22,3 +22,5 @@ budget: 12 hours on 4 cores in all. Stop at 2026-12-31T03:00Z
 **Overlap check.** X-triples-residual keeps its frozen 8x8 pair of #421. X-hubbard-response-edges and X-hubbard-response-parts keep 6x16 and 6x32. The term may help there too: `c0 + c.f` gets `+ ce E0`, and the hopping sums of the parent are cheap.
 
 **Checkpoint 2026-12-30 08:05 UTC.** Held-out gains per site at the other cells: 28+28, U = 4: 0.00016(10), below the gate, stopped. 25+25, U = 8: 0.00038(15) with the response numbers nearly frozen, not carried on now. 25+25, U = 4: 0.0002(2) on 1,280 samples. The verifier run at 28+28, U = 8 is sampling. The cost is 6 to 7.5 ms per amplitude at 64 sites, because the parent's local energy is computed anew each time.
+
+**Done 2026-12-31 00:00 UTC.** 28+28 at U = 8: -0.756812(192) per site, entry branch pushed. The term is free to use on other cells and together with the sum over stripe positions (C-06). See [the log](../log/2026-12-30-X-hubbard-parent-hamiltonian-term-CLAUDE.md).
