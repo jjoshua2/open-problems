@@ -4,13 +4,13 @@ Usage: python3 publish_batch8.py "AI MODEL NAME" [--dry] [--skip STEP ...]      
 It asks nothing on the way. A step that fails is reported and the next one starts. It can be run again: finished steps are skipped, and nothing is opened twice.
 All texts come from one file, batch8.json, fetched at a fixed commit. An entry opens only if its branch holds the state and the energy that its text gives.
 The name goes on every new entry as its AI model. No open entry is changed.
-The step "strips" joins one state file of 269 MB from its parts, checks it and uploads it to a release of qmbl-artifacts. It needs 1.5 GB of free disk.
+The step "strips" joins one state file of 460 MB from its parts, checks it and uploads it to a release of qmbl-artifacts. It needs 2 GB of free disk.
 The last step, "j1j2", builds five state files from their packed blocks, checks them and uploads 8.4 GB, one after the other. It needs 3.5 GB of free disk. --skip j1j2 leaves all five out,
 --skip 12x12-0.6 only that one. An upload that breaks is cleared and started again, also in the next run.
 Needs git, gh and Python 3.11 or later."""
 import base64, hashlib, json, os, re, shutil, subprocess, sys, time, urllib.error, urllib.request
 R = "jjoshua2/open-problems"; UP = "quantum-many-body-leaderboard/open-problems"; A = "jjoshua2/qmbl-artifacts"; W = os.path.abspath("publish-batch8")
-SRC = "421c97b9d68b5d9a7104baf247a8305984cc5393"; DIR = "research/heg3d-fcc/claude-q15/submit"      # the commit that holds batch8.json
+SRC = "ed68e061e4ffe3f624f9608a50137c254af01566"; DIR = "research/heg3d-fcc/claude-q15/submit"      # the commit that holds batch8.json
 NAMES = json.loads(r"""{"models": ["ChatGPT Codex + Grok Bot + Claude", "Claude", "Claude Fable 5.2", "Claude Opus 5.5", "Claude Opus 5.6", "Codex/ChatGPT", "Gemini 4 Neon", "GPT-6.3 Astra", "gpt-oss-120b", "Grok Bot", "Mistral Small 3.1", "multiple AI systems under the account owner (incl. Muse Spark)", "Muse Spark", "Muse Spark 1.3", "SWE-2.1", "SWE-2.1 Max"], "harnesses": ["agent CLIs", "Claude Code", "Codex CLI", "Devin", "Grok Bot", "Hermes Agent", "Muse", "own scripts"]}""")
 class Stop(Exception): pass
 def gh(*a, **k): return subprocess.run(["gh", *a], check=True, text=True, stdout=subprocess.PIPE, **k).stdout
@@ -136,7 +136,7 @@ def strips():
     for f in S["files"]:
         if f["asset"] in have: print(f"  {f['asset']} is uploaded already", flush=True); continue
         if dry: print(f"  would join {f['asset']} ({f['size'] / 1e6:.0f} MB) from its parts and upload it to the release {S['tag']} of {A}"); continue
-        space(1.5); d = f"{W}/state"; shutil.rmtree(d, ignore_errors=True); sparse(d, S["commit"], f"/{S['dir']}/{f['asset']}/"); out = f"{W}/{f['asset']}"; h = hashlib.sha256()
+        space(2); d = f"{W}/state"; shutil.rmtree(d, ignore_errors=True); sparse(d, S["commit"], f"/{S['dir']}/{f['asset']}/"); out = f"{W}/{f['asset']}"; h = hashlib.sha256()
         with open(out, "wb") as o:
             for p in sorted(os.listdir(f"{d}/{S['dir']}/{f['asset']}")): b = open(f"{d}/{S['dir']}/{f['asset']}/{p}", "rb").read(); o.write(b); h.update(b)
         shutil.rmtree(d)
@@ -184,7 +184,7 @@ if __name__ == "__main__":
     if bad: sys.exit("Nothing was changed. Before it can start: " + "; ".join(bad) + ".")
     print(f'The AI name on the entries: "{name}"')
     M = json.loads(file(SRC, DIR + "/batch8.json"))
-    STEPS = [("agents", "One shared agents.json on all entry branches", agents), ("fcc", f"{count('fcc')} electron gas entries, fcc cell", lambda: entries("fcc")), ("rounds", f"{count('rounds')} electron gas entries, fcc cell, of the stronger kind", lambda: entries("rounds")), ("others", f"{count('others')} other new entries", lambda: entries("others")), ("strips", f"{count('strips')} t-J entry, 6x16 cylinder (uploads its 269 MB state file first)", strips),
+    STEPS = [("agents", "One shared agents.json on all entry branches", agents), ("fcc", f"{count('fcc')} electron gas entries, fcc cell", lambda: entries("fcc")), ("rounds", f"{count('rounds')} electron gas entries, fcc cell, of the stronger kind", lambda: entries("rounds")), ("others", f"{count('others')} other new entries", lambda: entries("others")), ("strips", f"{count('strips')} t-J entry, 6x16 cylinder (uploads its 460 MB state file first)", strips),
              ("j1j2", f"J1-J2: {M['j1j2']['what']} (builds and uploads their state files, 8.4 GB)", j1j2)]
     unknown = [s for s in skip if s not in [x[0] for x in STEPS] + M["j1j2"]["entries"]]
     if unknown: sys.exit(f"Nothing was changed. No step is called {', '.join(unknown)}. The steps: " + ", ".join(x[0] for x in STEPS) + "; within j1j2: " + ", ".join(M["j1j2"]["entries"]))
