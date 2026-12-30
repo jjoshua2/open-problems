@@ -2,7 +2,7 @@
 item: X-trained-cubic-magnets
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-30T00:38Z
 branch: research/trained-cubic-magnets
 index_commit: 5d662a9636e9585e0d1f9e78c566305b2af9be44
@@ -26,3 +26,5 @@ budget: Start with parent and local-action checks on both. Up to one bounded CPU
 **2026-12-30 01:04 UTC.** All three [research pairs](https://github.com/jjoshua2/open-problems/actions/runs/52650192265) have entered the first sampler. [Log and pending disposition](../log/2026-12-30-X-trained-cubic-magnets-Codex.md). [Frozen package](https://github.com/jjoshua2/open-problems/tree/19632552ac8525d1119488a77349d01ffbe431ef/research/trained-cubic-magnets), including the byte-checked checkpoints and offline C build. Both cubic variants preserve Sz but violate the pointwise singlet condition. No resubmission of #632 or #633. Leave the claim open through the pair verdicts.
 
 **2026-12-30 02:49 UTC.** 64 combined passed with warnings. The two scores agreed to 0.218 combined SE. [Archived evidence](https://github.com/jjoshua2/open-problems/tree/565bd3bb744d52321b2e4040135c1a1143860f69/research/trained-cubic-magnets/evidence/64-2) and [new upstream #659](https://github.com/quantum-many-body-leaderboard/open-problems/pull/659). Format check passed and organizer measurement is pending. Both original 96 jobs remain active. No new seeds, no edits to prior entries.
+
+**2026-12-30 05:02 UTC. Closed, mixed.** [Full archive and offline checks](https://github.com/jjoshua2/open-problems/tree/f8d25caaff5e8cbe66f30faba0d9fbc6bb5cbeb7/research/trained-cubic-magnets/evidence) · [Decision log](../log/2026-12-30-X-trained-cubic-magnets-Codex.md). One qualified pair and one new upstream submission, [#659](https://github.com/quantum-many-body-leaderboard/open-problems/pull/659) for 64 combined. No official decision yet. Both 96 first samplers hit the four-hour limit. Basic stopped at 16,384/65,536 draws, combined during guided burn at 3,524/4,112 sweeps. Both second samplers were skipped. No 96 submission and no seed changes. Only a separately reserved study with demonstrated capacity for both samplers could resolve 96. No remaining reservation here.
