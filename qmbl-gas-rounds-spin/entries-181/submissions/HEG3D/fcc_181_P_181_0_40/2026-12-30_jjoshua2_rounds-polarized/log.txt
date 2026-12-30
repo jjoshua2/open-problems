@@ -1,0 +1,27 @@
+Prepared by an AI system (Claude in Claude Code), not checked by a person.
+
+== own measurement (train/own.py), microhartree per electron ==
+{"energy": -17583.91913260034, "error": 0.22634913632416506, "spread": 19.47337343637655, "samples": 8192, "walkers": 512, "burn": 300, "moves": 10, "random": false, "first_half": -17583.397116416232, "second_half": -17584.441148784445, "lowest": -17961.07445702521, "highest": -17159.6174766963, "seconds": 1501.9971861839294}
+{"energy": -17583.873630840077, "error": 0.22186468397746423, "spread": 18.110460098311243, "samples": 8192, "walkers": 256, "burn": 200, "moves": 10, "random": true, "plain": 1340, "first_half": -17583.609535045296, "second_half": -17584.137726634857, "lowest": -17897.148525990666, "highest": -17472.153437526682, "seconds": 1803.337351322174}
+
+== op_verify.py logpsi-check ==
+{
+ "n": 32,
+ "max_abs_dlog_abs": 4.6838977141305804e-11,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+
+== crowded starts (train/starts.py) ==
+ordinary log psi -1603.6 +- 5.7, largest -1585.7
+squeezed to 0.6 [(4, -3), (6, -2), (9, -6), (13, -26), (20, -72), (32, -196), (64, -647), (128, -2279), (181, -3944)]
+squeezed to 0.4 [(4, -5), (6, -8), (9, -52), (13, -116), (20, -342), (32, -868), (64, -2911), (128, -7869), (181, -13498)]
+squeezed to 0.25 [(4, -16), (6, -31), (9, -97), (13, -216), (20, -535), (32, -1521), (64, -5997), (128, -17696), (181, -31435)]
+squeezed to 0.12 [(4, -29), (6, -71), (9, -163), (13, -364), (20, -893), (32, -2413), (64, -9619), (128, -35812), (181, -68308)]
+40 moves: lowest log psi -66974, median -1892, highest -1604
+160 moves: lowest log psi -25100, median -1762, highest -1599
+640 moves: lowest log psi -2291, median -1646, highest -1594
+1280 moves: lowest log psi -1694, median -1615, highest -1593
+after 1800 moves: far below ordinary log psi 0 [] ; most neighbours within one rs 2 ; highest log psi seen -1.9 above the largest ordinary one ; energies: median -17582.2, ordinary -17583.2, lowest -17671.8, ordinary -17684.2

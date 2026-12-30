@@ -1,0 +1,28 @@
+Prepared by an AI system (Claude in Claude Code), not checked by a person.
+
+== own measurement (train/own.py), microhartree per electron ==
+{"energy": -12260.808911538166, "error": 0.11819795016457486, "spread": 9.794990250791976, "samples": 8192, "walkers": 512, "burn": 300, "moves": 10, "random": false, "first_half": -12260.817014587079, "second_half": -12260.800808489255, "lowest": -12364.23189859647, "highest": -12160.730047835148, "seconds": 1561.4128646850586}
+{"energy": -12260.839194652874, "error": 0.12536686906759753, "spread": 9.736905357974416, "samples": 8192, "walkers": 256, "burn": 200, "moves": 10, "random": true, "plain": 1620, "first_half": -12260.76714117443, "second_half": -12260.91124813132, "lowest": -12350.197501307837, "highest": -12200.347085465928, "seconds": 1839.8550815582275}
+
+== op_verify.py logpsi-check ==
+{
+ "n": 32,
+ "max_abs_dlog_abs": 2.3419488570652902e-11,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+
+== crowded starts (train/starts.py) ==
+ordinary log psi -1965.8 +- 6.2, largest -1946.2
+squeezed to 0.6 [(4, -1), (6, -2), (9, -14), (13, -30), (20, -100), (32, -222), (64, -813), (128, -2680), (181, -4831)]
+squeezed to 0.4 [(4, -15), (6, -18), (9, -59), (13, -163), (20, -459), (32, -1130), (64, -3711), (128, -9492), (181, -16353)]
+squeezed to 0.25 [(4, -20), (6, -40), (9, -135), (13, -275), (20, -715), (32, -1983), (64, -7450), (128, -21730), (181, -38160)]
+squeezed to 0.12 [(4, -32), (6, -102), (9, -220), (13, -503), (20, -1207), (32, -3202), (64, -12417), (128, -45841), (181, -86249)]
+40 moves: lowest log psi -83283, median -2357, highest -1967
+160 moves: lowest log psi -32764, median -2167, highest -1962
+640 moves: lowest log psi -2764, median -2018, highest -1959
+1280 moves: lowest log psi -2620, median -1982, highest -1952
+2560 moves: lowest log psi -2368, median -1968, highest -1956
+after 3520 moves: far below ordinary log psi 0 [] ; most neighbours within one rs 2 ; highest log psi seen -0.6 above the largest ordinary one ; energies: median -12260.7, ordinary -12260.9, lowest -12289.8, ordinary -12303.7
