@@ -59,7 +59,7 @@ Prepared by an AI system (Claude), not checked by a person.
 {"The fitted pair state is a crystal with a pattern of strong bonds. The lattice's 128 symmetries turn it into 32 different states: four near copies, and 28 with the pattern elsewhere, which overlap by 0.02 or less each. Adding all of them restores every symmetry and needs no new parameters." if cell == "s96all" else "The fitted pair state breaks a few of the lattice's symmetries by a little. `copies.py` finds the symmetries that turn it into a close but different state. Adding up those copies restores the symmetries and needs no new parameters."} The factor is a short step of imaginary time to second order, built from the sum's own local energy E and the next term W. `R` measures how close the configuration is to a zero (formula in `sum2/state.py`). Summing copies is standard symmetry projection. We found no earlier use of the factor as a state, after a short search.
 
 - **Parameters:** f, plus six: t = {g["t"]:.4f}, s = {g["s"]:.4f}, m = {g["m"]:.4f}, q = {g["q"]:.4f}, w = {g["w"]:.4f} and k = {g["k"]:.4f} (total S.S units).
-- **Training:** f was fitted on CPU as a single state, by stochastic reconfiguration. t was tuned afterwards on samples of the sum, with s = 0.188 t^2.
+- **Training:** f was fitted on CPU as a single state, by stochastic reconfiguration{", and then again for the energy of the sum without the factor" if "fitted" in files else ""}. t was tuned afterwards on samples of the sum, with s = 0.188 t^2.
 - **Provenance:** our own fits in the same project. This replaces a single copy of the same f in an earlier entry of ours.
 - **Forecast:** {fc["forecast"]:.6f} ± {fc["se"]:.6f}, from reweighted samples, written down before the sampling below.
 
