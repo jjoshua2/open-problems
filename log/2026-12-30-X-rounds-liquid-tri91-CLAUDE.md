@@ -12,7 +12,7 @@ system: HEG2D/triangular_91_P_91_0_40, HEG2D/triangular_91_P_91_0_30, HEG2D/squa
 method: qmbl-gas-rounds liquid, three rounds of moves with joint motion of two equal spins, one determinant
 prior: X-triangular-gas-2d (iterated backflow missed 91 electrons by 3 to 4), X-rounds-crystal-tri91-rs40 (crystal missed by 11), X-rounds-liquid-37 (this form won at 37 electrons, rs 5 to 30), X-polarized-57-69-rs40
 baseline: listed -24442.0227 +- 0.0791 (rs 40) uHa per electron; at 37 electrons rs 40 our iterated liquid, -24465.98 +- 0.08
-control: passed, on 32,768 common samples the packaged and the compiled iterated state agree, and both forms give the energies of their own runs
+control: passed on 32,768 common samples the packaged and the compiled iterated state agree, and both forms give the energies of their own runs
 comparison: 91 electrons rs 40, +3.6 +- 0.2 uHa per electron, above the listed value. 37 electrons rs 40, -0.28 +- 0.14 against our iterated liquid
 retry: not by adding terms of these families one at a time. A form with many more free numbers trained at 91 electrons, or a projection that the verifier can afford
 outcome: failed
