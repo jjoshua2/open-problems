@@ -10,7 +10,7 @@ The last step, "j1j2", builds five state files from their packed blocks, checks 
 Needs git, gh and Python 3.11 or later."""
 import base64, hashlib, json, os, re, shutil, subprocess, sys, time, urllib.error, urllib.request
 R = "jjoshua2/open-problems"; UP = "quantum-many-body-leaderboard/open-problems"; A = "jjoshua2/qmbl-artifacts"; W = os.path.abspath("publish-batch8")
-SRC = "59dd7085722051ca156d4cd50e39de9de6583785"; DIR = "research/heg3d-fcc/claude-q15/submit"      # the commit that holds batch8.json
+SRC = "e2c0d1bca45706e1ff0075b7d53ea19e597fb2d7"; DIR = "research/heg3d-fcc/claude-q15/submit"      # the commit that holds batch8.json
 NAMES = json.loads(r"""{"models": ["ChatGPT Codex + Grok Bot + Claude", "Claude", "Claude Fable 5.2", "Claude Opus 5.5", "Claude Opus 5.6", "Codex/ChatGPT", "Gemini 4 Neon", "GPT-6.3 Astra", "gpt-oss-120b", "Grok Bot", "Mistral Small 3.1", "multiple AI systems under the account owner (incl. Muse Spark)", "Muse Spark", "Muse Spark 1.3", "SWE-2.1", "SWE-2.1 Max"], "harnesses": ["agent CLIs", "Claude Code", "Codex CLI", "Devin", "Grok Bot", "Hermes Agent", "Muse", "own scripts"]}""")
 class Stop(Exception): pass
 def gh(*a, **k): return subprocess.run(["gh", *a], check=True, text=True, stdout=subprocess.PIPE, **k).stdout
