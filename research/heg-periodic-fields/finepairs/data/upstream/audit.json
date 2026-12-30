@@ -1,0 +1,58 @@
+{
+ "logs": {
+  "first.log": "[heg] HEG2D/square_21_P_21_0_30: all-electron Gaussian Metropolis, 128 chains, 21 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 5.0 h; seed 9122963\n[heg] burn-in 2000 moves, step 2.21 bohr, 62.4 s\n[score] E/electron -0.03206300 +- 1.3e-07 Ha, status warn, qualified True\n",
+  "second.log": "[heg] HEG2D/square_21_P_21_0_30: one-electron Gaussian Metropolis, 128 chains, 21 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 5.0 h; seed 9122964\n[heg] burn-in 42000 moves, step 12.15 bohr, 1204.8 s\n[score] E/electron -0.03206298 +- 1.4e-07 Ha, status warn, qualified True\n",
+  "logpsi.log": "{\n \"n\": 19,\n \"max_abs_dlog_abs\": 2.0626700347747828e-10,\n \"max_abs_dphase\": 0.0,\n \"pass\": true,\n \"framework\": \"jax\",\n \"isolation\": \"child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it\"\n}\n"
+ },
+ "resourceStart": {
+  "seconds": 0.0,
+  "cpus": [
+   16,
+   18,
+   20,
+   26
+  ],
+  "nice": 19,
+  "limitB": 8300000000,
+  "argv": [
+   "/tmp/heg-window21-upstream/bin/python",
+   "-u",
+   "/tmp/heg-assignment.exfduQcX/verify.py",
+   "--upstream",
+   "pair",
+   "--instance-file",
+   "/tmp/heg-fine-upstream.s3mh11Al/window21/data/instance30.json",
+   "--state",
+   "jax:/tmp/heg-fine-upstream.s3mh11Al/work/window21/rounds/state.py:build",
+   "--params",
+   "/tmp/heg-fine-upstream.s3mh11Al/window21/data/starFine.npz",
+   "--seeds",
+   "9122963",
+   "9122964",
+   "--configs",
+   "/tmp/heg-fine-upstream.s3mh11Al/window21/data/starFineref.npz",
+   "--dir",
+   "/tmp/heg-fine-upstream.s3mh11Al/work/window21/starFineupstream9122963",
+   "--max-hours",
+   "5",
+   "--chunk-size",
+   "2"
+  ]
+ },
+ "resourceEnd": {
+  "seconds": 12110.311,
+  "peakB": 1993281536,
+  "RSSlimitStop": false,
+  "code": 0,
+  "user": 20006.635035,
+  "system": 1887.784779,
+  "maxChildKiB": 1904256
+ },
+ "hashes": {
+  "summary.json": "6d73a8db2fa853e1d0fe7420aedbb81cb05a93a6a0459cc4322e0345f8a12758",
+  "entry.json": "f69f242a66108b00b9aa3377d275bb374eb151b604850aa4a8d0d07cff3b143b",
+  "plan.json": "37a5f670b0e1fcca2077d2be30d4aa0edc5118b38afa7e205ad52dbb2484b6aa",
+  "first.json": "b05522afb01998c01fc01fc4d2273e829e6e6a4ab07dae22260c93b810628f69",
+  "second.json": "0e04fd4704ae091e48f74f462fb99d1e34a693ff502ba4605f9d37ae0f8cd0ca"
+ }
+}
