@@ -1,0 +1,474 @@
+compiled log psi against state.py on 64 random configurations: largest difference 1.8372645627096063e-09 True
+[heg] HEG2D/square_69_P_69_0_5: one-electron Gaussian Metropolis, 128 chains, 69 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 50 h; seed 887659
+burn 10/2760 t 24
+burn 20/2760 t 39
+burn 30/2760 t 54
+burn 40/2760 t 69
+burn 50/2760 t 84
+burn 60/2760 t 99
+burn 70/2760 t 114
+burn 80/2760 t 130
+burn 90/2760 t 145
+burn 100/2760 t 160
+burn 110/2760 t 175
+burn 120/2760 t 190
+burn 130/2760 t 206
+burn 140/2760 t 221
+burn 150/2760 t 236
+burn 160/2760 t 251
+burn 170/2760 t 266
+burn 180/2760 t 281
+burn 190/2760 t 297
+burn 200/2760 t 312
+burn 210/2760 t 327
+burn 220/2760 t 342
+burn 230/2760 t 357
+burn 240/2760 t 373
+burn 250/2760 t 388
+burn 260/2760 t 403
+burn 270/2760 t 418
+burn 280/2760 t 433
+burn 290/2760 t 448
+burn 300/2760 t 464
+burn 310/2760 t 479
+burn 320/2760 t 494
+burn 330/2760 t 510
+burn 340/2760 t 526
+burn 350/2760 t 542
+burn 360/2760 t 557
+burn 370/2760 t 573
+burn 380/2760 t 589
+burn 390/2760 t 604
+burn 400/2760 t 621
+burn 410/2760 t 636
+burn 420/2760 t 652
+burn 430/2760 t 667
+burn 440/2760 t 682
+burn 450/2760 t 698
+burn 460/2760 t 713
+burn 470/2760 t 728
+burn 480/2760 t 744
+burn 490/2760 t 760
+burn 500/2760 t 775
+burn 510/2760 t 791
+burn 520/2760 t 806
+burn 530/2760 t 821
+burn 540/2760 t 837
+burn 550/2760 t 853
+burn 560/2760 t 868
+burn 570/2760 t 884
+burn 580/2760 t 900
+burn 590/2760 t 915
+burn 600/2760 t 930
+burn 610/2760 t 945
+burn 620/2760 t 961
+burn 630/2760 t 976
+burn 640/2760 t 991
+burn 650/2760 t 1006
+burn 660/2760 t 1022
+burn 670/2760 t 1037
+burn 680/2760 t 1052
+burn 690/2760 t 1068
+burn 700/2760 t 1083
+burn 710/2760 t 1098
+burn 720/2760 t 1114
+burn 730/2760 t 1129
+burn 740/2760 t 1146
+burn 750/2760 t 1161
+burn 760/2760 t 1176
+burn 770/2760 t 1191
+burn 780/2760 t 1207
+burn 790/2760 t 1222
+burn 800/2760 t 1237
+burn 810/2760 t 1252
+burn 820/2760 t 1267
+burn 830/2760 t 1282
+burn 840/2760 t 1298
+burn 850/2760 t 1313
+burn 860/2760 t 1328
+burn 870/2760 t 1343
+burn 880/2760 t 1359
+burn 890/2760 t 1374
+burn 900/2760 t 1389
+burn 910/2760 t 1404
+burn 920/2760 t 1419
+burn 930/2760 t 1434
+burn 940/2760 t 1449
+burn 950/2760 t 1464
+burn 960/2760 t 1480
+burn 970/2760 t 1495
+burn 980/2760 t 1510
+burn 990/2760 t 1525
+burn 1000/2760 t 1540
+burn 1010/2760 t 1555
+burn 1020/2760 t 1570
+burn 1030/2760 t 1585
+burn 1040/2760 t 1600
+burn 1050/2760 t 1616
+burn 1060/2760 t 1631
+burn 1070/2760 t 1646
+burn 1080/2760 t 1661
+burn 1090/2760 t 1676
+burn 1100/2760 t 1691
+burn 1110/2760 t 1706
+burn 1120/2760 t 1721
+burn 1130/2760 t 1736
+burn 1140/2760 t 1751
+burn 1150/2760 t 1766
+burn 1160/2760 t 1781
+burn 1170/2760 t 1796
+burn 1180/2760 t 1811
+burn 1190/2760 t 1826
+burn 1200/2760 t 1841
+burn 1210/2760 t 1856
+burn 1220/2760 t 1871
+burn 1230/2760 t 1886
+burn 1240/2760 t 1901
+burn 1250/2760 t 1916
+burn 1260/2760 t 1931
+burn 1270/2760 t 1946
+burn 1280/2760 t 1961
+burn 1290/2760 t 1976
+burn 1300/2760 t 1991
+burn 1310/2760 t 2006
+burn 1320/2760 t 2021
+burn 1330/2760 t 2036
+burn 1340/2760 t 2051
+burn 1350/2760 t 2067
+burn 1360/2760 t 2082
+burn 1370/2760 t 2097
+burn 1380/2760 t 2112
+burn 1390/2760 t 2127
+burn 1400/2760 t 2142
+burn 1410/2760 t 2157
+burn 1420/2760 t 2173
+burn 1430/2760 t 2188
+burn 1440/2760 t 2203
+burn 1450/2760 t 2218
+burn 1460/2760 t 2233
+burn 1470/2760 t 2248
+burn 1480/2760 t 2264
+burn 1490/2760 t 2279
+burn 1500/2760 t 2294
+burn 1510/2760 t 2309
+burn 1520/2760 t 2324
+burn 1530/2760 t 2339
+burn 1540/2760 t 2354
+burn 1550/2760 t 2369
+burn 1560/2760 t 2385
+burn 1570/2760 t 2400
+burn 1580/2760 t 2415
+burn 1590/2760 t 2430
+burn 1600/2760 t 2445
+burn 1610/2760 t 2460
+burn 1620/2760 t 2475
+burn 1630/2760 t 2491
+burn 1640/2760 t 2506
+burn 1650/2760 t 2521
+burn 1660/2760 t 2536
+burn 1670/2760 t 2551
+burn 1680/2760 t 2567
+burn 1690/2760 t 2582
+burn 1700/2760 t 2597
+burn 1710/2760 t 2612
+burn 1720/2760 t 2627
+burn 1730/2760 t 2642
+burn 1740/2760 t 2657
+burn 1750/2760 t 2673
+burn 1760/2760 t 2688
+burn 1770/2760 t 2703
+burn 1780/2760 t 2718
+burn 1790/2760 t 2733
+burn 1800/2760 t 2749
+burn 1810/2760 t 2764
+burn 1820/2760 t 2779
+burn 1830/2760 t 2794
+burn 1840/2760 t 2809
+burn 1850/2760 t 2824
+burn 1860/2760 t 2839
+burn 1870/2760 t 2854
+burn 1880/2760 t 2870
+burn 1890/2760 t 2885
+burn 1900/2760 t 2900
+burn 1910/2760 t 2915
+burn 1920/2760 t 2930
+burn 1930/2760 t 2945
+burn 1940/2760 t 2960
+burn 1950/2760 t 2975
+burn 1960/2760 t 2990
+burn 1970/2760 t 3005
+burn 1980/2760 t 3021
+burn 1990/2760 t 3036
+burn 2000/2760 t 3051
+burn 2010/2760 t 3066
+burn 2020/2760 t 3081
+burn 2030/2760 t 3096
+burn 2040/2760 t 3112
+burn 2050/2760 t 3127
+burn 2060/2760 t 3142
+burn 2070/2760 t 3157
+burn 2080/2760 t 3173
+burn 2090/2760 t 3188
+burn 2100/2760 t 3203
+burn 2110/2760 t 3218
+burn 2120/2760 t 3233
+burn 2130/2760 t 3249
+burn 2140/2760 t 3264
+burn 2150/2760 t 3279
+burn 2160/2760 t 3294
+burn 2170/2760 t 3309
+burn 2180/2760 t 3324
+burn 2190/2760 t 3339
+burn 2200/2760 t 3355
+burn 2210/2760 t 3370
+burn 2220/2760 t 3385
+burn 2230/2760 t 3400
+burn 2240/2760 t 3415
+burn 2250/2760 t 3430
+burn 2260/2760 t 3445
+burn 2270/2760 t 3460
+burn 2280/2760 t 3475
+burn 2290/2760 t 3490
+burn 2300/2760 t 3505
+burn 2310/2760 t 3520
+burn 2320/2760 t 3535
+burn 2330/2760 t 3550
+burn 2340/2760 t 3565
+burn 2350/2760 t 3581
+burn 2360/2760 t 3596
+burn 2370/2760 t 3611
+burn 2380/2760 t 3626
+burn 2390/2760 t 3642
+burn 2400/2760 t 3657
+burn 2410/2760 t 3672
+burn 2420/2760 t 3688
+burn 2430/2760 t 3703
+burn 2440/2760 t 3718
+burn 2450/2760 t 3733
+burn 2460/2760 t 3748
+burn 2470/2760 t 3763
+burn 2480/2760 t 3778
+burn 2490/2760 t 3793
+burn 2500/2760 t 3808
+burn 2510/2760 t 3823
+burn 2520/2760 t 3838
+burn 2530/2760 t 3853
+burn 2540/2760 t 3868
+burn 2550/2760 t 3883
+burn 2560/2760 t 3898
+burn 2570/2760 t 3913
+burn 2580/2760 t 3928
+burn 2590/2760 t 3943
+burn 2600/2760 t 3958
+burn 2610/2760 t 3973
+burn 2620/2760 t 3988
+burn 2630/2760 t 4002
+burn 2640/2760 t 4017
+burn 2650/2760 t 4032
+burn 2660/2760 t 4047
+burn 2670/2760 t 4062
+burn 2680/2760 t 4077
+burn 2690/2760 t 4092
+burn 2700/2760 t 4108
+burn 2710/2760 t 4123
+burn 2720/2760 t 4138
+burn 2730/2760 t 4153
+burn 2740/2760 t 4168
+burn 2750/2760 t 4183
+burn 2760/2760 t 4198
+[heg] burn-in 138000 moves, step 2.984 bohr, 4189.7 s
+block 16 mean -144376.76 t 4369
+block 32 mean -144419.16 t 4540
+block 48 mean -144436.55 t 4710
+block 64 mean -144411.87 t 4881
+block 80 mean -144412.32 t 5052
+block 96 mean -144378.91 t 5223
+block 112 mean -144401.41 t 5395
+block 128 mean -144406.48 t 5568
+local energy, ours against the verifier on 8 samples: largest difference 1.9184653865522705e-13
+{
+ "instance_id": "HEG2D/square_69_P_69_0_5",
+ "state": "f5c810815cb3585d",
+ "sampler": "one-electron Gaussian Metropolis, 128 chains, 69 moves per sample, step tuned to acceptance 0.5 in burn-in",
+ "energy_total": -9.963679633122283,
+ "sigma_total": 0.00013202204641191032,
+ "energy_per_site": -0.1444011541032215,
+ "sigma_per_site": 1.913362991476961e-06,
+ "variance_total": 0.000759080640908394,
+ "v_score": null,
+ "einf": null,
+ "dof": 69,
+ "status": "pass",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 128"
+  },
+  {
+   "name": "rhat",
+   "status": "pass",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0078"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 45641, tail 54491, IAT 1.39"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.05"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z +1.33, halves z +1.61, MSER cut 0.0% (z +0.00)"
+  },
+  {
+   "name": "tails",
+   "status": "pass",
+   "detail": "Hill tail index 3.41 (sqrt-n 3.71, 0.1% 3.41)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "pass",
+   "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+  }
+ ],
+ "values": {
+  "e_rhat": 1.000669581128537,
+  "e_rhat_bulk": 1.000669581128537,
+  "e_rhat_folded": 1.000124331852535,
+  "logabs_rhat": 1.0078264184086596,
+  "logabs_rhat_bulk": 1.0078264184086596,
+  "logabs_rhat_folded": 1.0015036806563342,
+  "ess_bulk": 45641.00368004775,
+  "ess_tail": 54490.56402338547,
+  "ess_raw": 47254.31390660735,
+  "iat": 1.3868786695226234,
+  "tau_netket": 0.1934393347613117,
+  "sigma": 0.00013202204641191032,
+  "sigma_iat": 0.0001267427794270463,
+  "sigma_blocking": 0.00012620175043422842,
+  "sigma_chain_means": 0.00013202204641191032,
+  "sigma_ratio_max_min": 1.0461189797895492,
+  "blocking_out_of_levels": false,
+  "geweke_z": 1.334513692860909,
+  "halves_z": 1.6100339653160651,
+  "mser_cut_fraction": 0.0,
+  "mser_cut_steps": 0,
+  "mser_cut_z": 0.0,
+  "alpha": 3.407705962399176,
+  "alpha_sqrt_n": 3.7122429685595946,
+  "alpha_0p1pct": 3.407705962399176,
+  "trim_1e-4_shift_iid_sigma": -0.11352670571580407,
+  "acceptance_mean": 1.0,
+  "acceptance_chain_min": 1.0,
+  "acceptance_last_over_first": 1.0,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.0,
+  "high_chain_delta_logabs": 0.0,
+  "mode_weight": 0.0,
+  "logabs_chain_median_spread": 1.5293586653776856
+ },
+ "n_chains": 128,
+ "n_steps": 512,
+ "n_samples": 65536,
+ "imag_max": 0.0,
+ "wall_s": 5847.768487215042,
+ "device": "TFRT_CPU_0",
+ "netket": null,
+ "jax": "0.8.3",
+ "host": "vm",
+ "seed": 887659,
+ "n_burn": 138000,
+ "record": {
+  "energy_total": -9.8739,
+  "sigma_total": 0.00345,
+  "energy_per_site": -0.1431,
+  "method": "VMC",
+  "bound_type": "variational",
+  "reference": "B. Tanatar & D. M. Ceperley, Ground state of the two-dimensional electron gas, Phys. Rev. B 39, 5005 (1989), doi:10.1103/PhysRevB.39.5005"
+ },
+ "margin_per_site": 0.0013011541032214749,
+ "z_vs_record": 26.00404908379631,
+ "beats_qmbl_bar": true,
+ "beats_project_bar": true,
+ "state_hash": "f5c810815cb3585d",
+ "physics_gates": [
+  {
+   "name": "madelung",
+   "value": 0.0,
+   "pass": true,
+   "detail": "xi -0.0529815452644995 (kappa 0.0543364) vs hf.mjs formula -0.0529815452644995"
+  },
+  {
+   "name": "kinetic_paths",
+   "value": 1.0869790041732768e-05,
+   "pass": true,
+   "mean_gap": 4.2595266869227544e-07,
+   "mean_limit": 1.644414711474229e-05,
+   "detail": "forward Laplacian vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 1.09e-05); mean 3.24194205 vs 3.24194247, gap 4.26e-07 (limit 1.64e-05: 0.1 of the error bar 1.32e-04)"
+  },
+  {
+   "name": "kinetic_estimators",
+   "value": 0.8626162917393826,
+   "pass": true,
+   "status": "pass",
+   "detail": "mean -1/2 (lap + grad^2) log psi 3.23665001 vs mean 1/2 |grad log psi|^2 3.22291275 (difference +1.37e-02 +- 1.59e-02)"
+  },
+  {
+   "name": "continuity",
+   "value": 2.2343127348278813e-11,
+   "pass": true,
+   "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)"
+  },
+  {
+   "name": "gradient",
+   "value": 2.074058838332056,
+   "pass": true,
+   "detail": "largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 8.862 bohr, times 8.862 bohr (max 1000)"
+  },
+  {
+   "name": "compression",
+   "value": 6.369562636766776,
+   "pass": true,
+   "detail": "B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 128 chains; largest B 6.37 (electron 26 to 15 x 0.5)"
+  },
+  {
+   "name": "repeat",
+   "value": 7.38741369923854e-14,
+   "pass": true,
+   "detail": "log|psi| of 864 samples asked again = the sampler's value (tol 1e-08)"
+  },
+  {
+   "name": "antisymmetry",
+   "value": 1.1368683772161603e-13,
+   "pass": true,
+   "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (72 pairs)"
+  },
+  {
+   "name": "twist",
+   "value": 7.58859641791787e-12,
+   "pass": true,
+   "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"
+  }
+ ],
+ "stop": "budget",
+ "step_bohr": 2.9842573080007435,
+ "local_energy": "verifier Ewald (kappa 0.0543364) + kinetic by fwdlap (forward Laplacian)",
+ "variant": "second",
+ "moves": "one",
+ "budget_samples": 65536,
+ "qualified": true,
+ "__METRIC__": -0.1444011541032215,
+ "scorer": "qrec_verify.continuum v1.14.2",
+ "verifier": "op-verify 1 (qrec_verify v1.14.2)",
+ "local_energy_note": "hand-written forward Laplacian; differs from the verifier by at most 1.92e-13 Ha on 8 samples"
+}
