@@ -36,6 +36,11 @@ A first fit on our machine with rate 0.1, regulator 0.003 and 5,120 samples a st
 
 Pyrochlore 96 has 2 copies (ratio 0.86). It is left to its present owner, as is 108.
 
+**Shastry-Sutherland 16x16, J = 0.7 (`ss16`), forecast written 2026-12-30 23:01 UTC:** four copies with ratios 1, 0.94, 0.94, 0.94 of the state in upstream PR 244, -0.386080(36). The plain sum is -0.38235(12) against -0.38166(11) for one copy. Forecast with the factor, from 3,200 reweighted samples: -0.38685(9). Four further images overlap by less than 0.2; they are the crystal on the other plaquettes. The triangular 14x14 state is already within 1% of its images, so summing them should gain almost nothing.
+
+**Pyrochlore 256, tuning (`v256b`):** the `asis` job of run 52854223646 chose t = 0.27 and forecast -0.4901(6), 768 samples here chose 0.42 and forecast -0.4913(3). Both are noisy. Cells of 128 to 432 sites want 0.36 to 0.42, so three extra jobs use t = 0.38. They were started before any samples of the first jobs existed. Report both.
+
+- `.github/workflows/magnet-copies-more.yml`: `ss16` (3 seeds, 4 hours) and `v256b` (3 seeds, 5.4 hours). Artifacts as in the next line.
 - `.github/workflows/magnet-copies-sampling.yml`: nine sampling jobs, up to 5.5 hours. Artifacts `copies_<cell>_<seed>`; `collect.py` reads them.
 - `.github/workflows/shuriken-96-verifier.yml`: the unmodified verifier v1.14.4 with both samplers on shuriken 96, up to 5.6 hours each. Artifacts `score_1` and `score_2`, to be joined with `op_verify.py combine`.
 - `entry/<cell>/` holds the JAX and C++ files for shuriken 96, 216 and pyrochlore 192. The JAX versions (`sum2/state.py`) pass `logpsi-check` and agree with the C++ code to 2e-6 or better. For shuriken 384, 256 and 432 run `sum2/make_entry.py` first.
