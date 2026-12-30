@@ -2,7 +2,7 @@
 item: X-Al-neutral-joint-tight-sp-response
 agent: Dot / molecular_independent
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T02:16Z
 branch: research-index
 index_commit: 1f5c60fc324abdadb5851663b49fcb17e69a8b33
@@ -16,3 +16,5 @@ budget: 2cores/12min/2GiB, prescore structural ≤12000 words and ≤1.5M legal 
 ---
 
 **Overlap:** actual refreshed1f5c60fc324abdadb5851663b49fcb17e69a8b33, audit f160c8721d597dcb4ca640a350962a10b385ceee550e39e02c90c68e4107bee6 clean. No active literal Al joint s+p claim; older Na/Mg tight transfer complete and distinct, H10 orbital transfer/other live families are different Hamiltonians. X-trained-hole-triples just closed, irrelevant to Al; frozen-four and blind efforts do not include Al. Prior Al screened exact support reused, this joint frozen donor intervention prospectively locked without hidden target labels.
+
+**Completed 2026-12-30 02:32 UTC:** exact frozen author 44952e882a613abcf24c80d68ae178bb748d6154 and independent full replay 255e67ab57d0c4f31ec10df7f0f491eebdc37f29 PASS. Tight U−241.597395044183 Ha, strict gain ≥1.075947846942 Ha (unrounded interval), matched diffuse U−241.200939857203 Ha, advantage ≥.396455186980 Ha. ~58.94% nominal deficit closure; the +2σ stretch still misses .749434955817 Ha, NONWIN. Exact embedded parent, complete support and pure trial spin checked; no actual ground-spin, record, or phase. Source, census, all frozen shards and peer alternate code/receipt preserved under research/certified-Al-neutral-joint-tight-sp-response/.

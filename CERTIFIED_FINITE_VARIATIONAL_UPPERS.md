@@ -2649,3 +2649,14 @@ Actual square L12/L20, fixed N=L², t=1, U=84/5. Literal official SHA37f5a1e97e0
 | BoseHubbard/square_400_P_b400_U16.8 | -405692241212/1000000000000 outward | -162276896485123/1000000000000 outward | Same unchanged donor; historical upper gain≥.031175471275/site, matched cap2 gain≥.026250023400/site. | Nominal VMC −.54182±.00004/site stronger; ~18.63% nominal gap closure, no record. | [Independent exact proof](research/certified-Bose-U16p8-rectangular-frozen-transfer/independent/README.md) |
 
 Both fixed .01/site, 10% nominal-gap and .005 matched improvement gates PASS. Cap2-only material controls and +2 quoted SE stretch both NONWIN. Prospective frozen intervention, historical target labels visible; not hidden-label blind. No physical ground proximity, lower, phase, BEC, TDL, or new record.
+
+
+## Neutral all-electron Al: fixed projected joint tight radial s+p transfer (December 30 UTC)
+
+Actual `Atom/Al_q0_s1_none`, Z=N13 fixed7+6, no ECP, literal official source SHA3c9bcb3a252ebd374f225ef99d5f847a1109b3e9. Prior independently audited exact U−240.521447197241 Ha; fixed Mg donor exponents s3.6/p7 versus diffuse s.25/p1.2, common prespecified 11/10 scaling and orthogonal radial projection. Identical 18 spatial orbitals / 5466 determinant support / 268205 legal pair visits / fixed 2×22 response proposal, exact original q embedded. Independent full 75-digit alternate incomplete-gamma/Legendre integrals (171 onebody,14706 canonical ERIs), signed wedge reciprocity and all spin traces, parent full exact archived H/N/E bytes. No independent optimizer rerun; both frozen rays fully certified.
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Atom/Al_q0_s1_none | −241.597395044183/13 Ha/e | −241597395044183/1000000000000 = −241.597395044183 Ha | Fixed tight joint s+p exact full trial, [independent proof](research/certified-Al-neutral-joint-tight-sp-response/independent/README.md) |
+
+Strict unrounded parent improvement ≥1.075947846942 Ha (~58.94% nominal LAVA deficit closed), matched diffuse U−241.200939857203 Ha and advantage ≥.396455186980 Ha; primary and matched gates PASS. +2 quoted SE stretch still misses .749434955817 Ha NONWIN. Pure trial S=1/2, not ground-spin, ground-energy confidence, phase or leaderboard record.
