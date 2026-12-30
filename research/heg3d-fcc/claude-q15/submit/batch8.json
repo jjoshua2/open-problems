@@ -190,6 +190,45 @@
    "sha256": "b5e6deffdeac7b4a8600200edebe336b7ec973bfed23c804f2ef849f7a50ec1c",
    "checkpoint": "https://github.com/jjoshua2/open-problems/raw/f693a8943ae9f45374505c0d12c4cd5721691ab2/research/hubbard-response-carried/entry/8x48/state.npz",
    "code": "https://github.com/jjoshua2/open-problems/tree/da59803c8b4d722d0ae10e5f52eab94fd3c4d79c"
+  },
+  {
+   "group": "others",
+   "branch": "submit-heg2d-69-P-69-0-10-rounds-liquid-20261230",
+   "meta": "submissions/HEG2D/square_69_P_69_0_10/2026-12-30_jjoshua2_rounds-liquid/metadata.yaml",
+   "title": "HEG2D/square_69_P_69_0_10: liquid in three rounds of backflow",
+   "body": "**Instance:** HEG2D/square_69_P_69_0_10\n**System:** Liquid in three rounds of backflow\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -84805.85 ± 0.57 microhartree per electron. The best listed variational value is -84120 ± 30 (Tanatar and Ceperley 1989), so this is 686 lower. It lies 3.6 ± 0.7 below our open entry #441, an iterated-backflow state at -84802.27 ± 0.43. #441 stays open and is not changed.\n\nOne determinant of plane waves, all spins alike, at coordinates that move in three rounds of backflow, times pair terms and products of sums over neighbours. A last factor lets two electrons move together, to second order.\n\nThe energy combines two accelerated runs on our own machine, one with each of the verifier's two samplers (all electrons move, one electron moves), 65,536 samples each. They use the samplers, gates and statistics of our fork's research verifier (research-stable, based on QMBL v1.14.3) with our own compiled energy code, which was compared with the packaged state. The unmodified `score` was not run, and QMBL has not measured this state. The runs agree within 0.2 standard errors. Run 1 qualifies with a warning about its tails, run 2 passes every gate.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It improves on #441 with a state of another form, and that entry is left as it is.\n",
+   "instance": "HEG2D/square_69_P_69_0_10",
+   "system": "Liquid in three rounds of backflow",
+   "energy": "-0.084805852",
+   "sha256": "7d184e5a0056dbbe3b20509343b7561ddc89f6aa15a067d4cdbda789a71d88df",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/2251e7d333f8e2a1eb5769c65d126703d25ffedb/research/heg2d-ladder/claude-rounds-liquid/square_69_P_69_0_10/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/2251e7d333f8e2a1eb5769c65d126703d25ffedb/research/heg2d-ladder/claude-rounds-liquid/square_69_P_69_0_10"
+  },
+  {
+   "group": "others",
+   "branch": "submit-heg2d-69-P-69-0-20-rounds-liquid-20261230",
+   "meta": "submissions/HEG2D/square_69_P_69_0_20/2026-12-30_jjoshua2_rounds-liquid/metadata.yaml",
+   "title": "HEG2D/square_69_P_69_0_20: liquid in three rounds of backflow",
+   "body": "**Instance:** HEG2D/square_69_P_69_0_20\n**System:** Liquid in three rounds of backflow\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -46302.02 ± 0.21 microhartree per electron. The best listed variational value is -46085 ± 5 (Tanatar and Ceperley 1989), so this is 217 lower. The gain over our open entry #443, an iterated-backflow state at -46301.06 ± 0.24, is small: 1.0 ± 0.3. #443 stays open and is not changed.\n\nOne determinant of plane waves, all spins alike, at coordinates that move in three rounds of backflow, times pair terms and products of sums over neighbours. A last factor lets two electrons move together, to second order.\n\nThe energy combines two accelerated runs on our own machine, one with each of the verifier's two samplers (all electrons move, one electron moves), 65,536 samples each. They use the samplers, gates and statistics of our fork's research verifier (research-stable, based on QMBL v1.14.3) with our own compiled energy code, which was compared with the packaged state. The unmodified `score` was not run, and QMBL has not measured this state. The runs agree within 1.1 standard errors. Run 1 passes every gate, run 2 qualifies with a warning about slow mixing.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It improves on #443 with a state of another form, and that entry is left as it is.\n",
+   "instance": "HEG2D/square_69_P_69_0_20",
+   "system": "Liquid in three rounds of backflow",
+   "energy": "-0.046302024",
+   "sha256": "8d32bae93597cdea2da030691aa3b19f2aaf86138c988c68f0dc4f83f0785c60",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/9a75640b5b968353ea320f5f884081a178371509/research/heg2d-ladder/claude-rounds-liquid/square_69_P_69_0_20/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/9a75640b5b968353ea320f5f884081a178371509/research/heg2d-ladder/claude-rounds-liquid/square_69_P_69_0_20"
+  },
+  {
+   "group": "others",
+   "branch": "submit-heg3d-sc162-1-pair-amplitude-20261230",
+   "meta": "submissions/HEG3D/sc_162_P_81_81_1/2026-12-30_jjoshua2_pair-amplitude-law/metadata.yaml",
+   "title": "HEG3D/sc_162_P_81_81_1: pair amplitude to second order, with correlated pair motion",
+   "body": "**Instance:** HEG3D/sc_162_P_81_81_1\n**System:** Pair amplitude to second order with lifted pairs (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives 554637.8 ± 19.0 microhartree per electron. The best listed variational value is 558100 ± 200 (Kwon, Ceperley and Martin 1998), so this is 3462 lower. It lies 448 below our open entry #273, a state of another kind at 555085.4 ± 14.0. #273 stays open and is not changed.\n\nTwo determinants of plane waves at backflow coordinates to second order, times pair and three-electron terms. An operator acts on both determinants: pairs of electrons move together, and pairs of opposite spin are lifted from filled to empty waves. Nothing was trained in this cell. The numbers come from ring theory and a law fitted to cells of 14 to 54 electrons.\n\nThe energy combines two accelerated runs on our own machine, one with each of the verifier's two samplers (all electrons move, one electron moves), which agree within 0.8 standard errors. They use the verifier's `evaluate()` (v1.14.3) with our own compiled code for the moves and the local energy, which was compared with the packaged state. The unmodified `score` was not run, and QMBL has not measured this state. Both runs qualify, with warnings about slow mixing.\n\n**These runs are smaller than the verifier's.** Each took 16,384 samples, a quarter of the usual 65,536. Run 2 was warmed up for 60 sweeps in place of 3,240. The check of two kinetic-energy codes used 16 samples in place of 256. The state was never timed on a GPU.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It improves on #273 with a state of another kind, and #273 is left as it is.\n",
+   "instance": "HEG3D/sc_162_P_81_81_1",
+   "system": "Pair amplitude to second order with lifted pairs (Claude Code)",
+   "energy": "0.55463783",
+   "sha256": "e3d2150a133b4c25184cb259ab68ea6793dabbdd254e9e76922a66ce97724bed",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/eb30be4d7bd1635e64b31051b020eed62bbafdd0/research/heg3d-cubes/claude-q14/pair-motion/entries/sc_162_P_81_81_1/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/eb30be4d7bd1635e64b31051b020eed62bbafdd0/research/heg3d-cubes/claude-q14/pair-motion/entries/sc_162_P_81_81_1"
   }
  ],
  "pages": [],
