@@ -169,10 +169,11 @@ assert np.max(abs(avg3(F)-F))<1e-10
 source=Path("sample.npz")
 digest=hashlib.sha256(source.read_bytes()).hexdigest()
 data=np.load(source)
-B=int(data["B"]); assert int(data["seed"])==390000+int(job)
+B=int(data["B"]); assert int(data["seed"])==(490000 if os.getenv("INDEPENDENT") else 390000)+int(job)
 X,S,A,E=[data[k] for k in ("X","S","A","E")]
 if hub:
     pts=np.array([(i%8,i//8) for i in range(64)])
     X=pts[np.nonzero(X.reshape(-1,64))[1].reshape(-1,N)]
 fit=np.arange(len(E))%B < B//3
+if os.getenv("INDEPENDENT"):fit[:]=False
 test=~fit

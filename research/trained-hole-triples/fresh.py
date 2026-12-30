@@ -12,7 +12,7 @@ assert hashlib.sha256(params.read_bytes()).hexdigest()==m["sha"]
 module=importlib.util.spec_from_file_location('trained',root/m['state'])
 state=importlib.util.module_from_spec(module)
 module.loader.exec_module(state)
-assert job=='299'
+assert job in ('299','602')
 seed=490000+int(job)
 rng=np.random.default_rng(seed)
 start=time.monotonic()
