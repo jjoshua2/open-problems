@@ -1,0 +1,48 @@
+{
+ "instance_id": "HEG2D/square_42_P_21_21_1",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "measurements": [
+  {
+   "seed": 101,
+   "energy_per_site": -0.23121010787036897,
+   "sigma_per_site": 3.556308269810825e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 275.3959503173828,
+   "state_hash": "3d1c86f1aa0b7ace",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  },
+  {
+   "seed": 202,
+   "energy_per_site": -0.2312359129111534,
+   "sigma_per_site": 4.2641719144345724e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 494.77084469795227,
+   "state_hash": "3d1c86f1aa0b7ace",
+   "variant": "second",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "second"
+ ],
+ "second_sampler": true,
+ "agreement_sigmas": 0.4647445780869077,
+ "energy_per_site": -0.23122069365156767,
+ "sigma_per_site": 2.7311395229968182e-05,
+ "energy_total": -9.711269133365843,
+ "sigma_total": 0.0011470785996586636,
+ "target": null,
+ "gap": null,
+ "new_record": null,
+ "first_state_candidate": true,
+ "below_estimates": [],
+ "problems": [],
+ "verified": true,
+ "claim_ready": true
+}
