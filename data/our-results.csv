@@ -135,12 +135,12 @@ HEG3D/fcc_152_P_133_19_50,entered,-0.01443656,0.00000015,sampling,606,log/2026-1
 HEG3D/fcc_152_P_133_19_60,entered,-0.01225287,0.00000013,sampling,618,log/2026-12-25-X-rounds-fcc-184-Claude.md
 HEG3D/fcc_152_P_133_19_70,entered,-0.01065157,0.00000011,sampling,607,log/2026-12-27-fcc-same-cell-comparison.md
 HEG3D/fcc_152_P_133_19_80,started,,,,,claims/Q-15.md
-HEG3D/fcc_169_P_169_0_30,started,,,,,claims/Q-15.md
-HEG3D/fcc_169_P_169_0_40,started,,,,,claims/Q-15.md
+HEG3D/fcc_169_P_169_0_30,not submitted,-0.02253485,0.00000018,accelerated,,log/2026-12-30-X-q15-checks-169-CLAUDE.md
+HEG3D/fcc_169_P_169_0_40,not submitted,-0.01758342,0.00000015,accelerated,,log/2026-12-30-X-q15-checks-169-CLAUDE.md
 HEG3D/fcc_169_P_169_0_50,entered,-0.01443504,0.00000037,sampling,543,log/2026-12-25-X-q15-checks-169-CLAUDE.md
-HEG3D/fcc_169_P_169_0_60,started,,,,,claims/Q-15.md
-HEG3D/fcc_169_P_169_0_70,not submitted,-0.0106553,1e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
-HEG3D/fcc_169_P_169_0_80,not submitted,-0.0094298,1e-07,sampling,,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_169_P_169_0_60,not submitted,-0.01225529,0.00000010,accelerated,,log/2026-12-30-X-q15-checks-169-CLAUDE.md
+HEG3D/fcc_169_P_169_0_70,not submitted,-0.01065506,0.00000009,accelerated,,log/2026-12-30-X-q15-checks-169-CLAUDE.md
+HEG3D/fcc_169_P_169_0_80,not submitted,-0.00942985,0.00000008,accelerated,,log/2026-12-30-X-q15-checks-169-CLAUDE.md
 HEG3D/fcc_178_P_89_89_100,entered,-0.00766595,8e-08,sampling,363,log/2026-12-24-X-q15-checks-137-178-CLAUDE.md
 HEG3D/fcc_178_P_89_89_2,entered,0.00875874,0.00019032,sampling,127,RESULTS.md
 HEG3D/fcc_178_P_89_89_30,entered,-0.02264911,0.00000061,sampling,545,log/2026-12-25-X-rounds-fcc-184-Claude.md
