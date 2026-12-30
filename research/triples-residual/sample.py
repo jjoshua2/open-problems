@@ -119,7 +119,8 @@ def lattice():
     nn=np.array([[8*((i//8+a)%8)+(i%8+b)%8 for a,b in [(1,0),(0,1),(-1,0),(0,-1)]] for i in range(64)])
     rows=[]
     ix=np.arange(B)
-    for k in range(128):
+    burn=192 if os.getenv("MODE")=="longburn" else 48
+    for k in range(burn+80):
         accepted=0
         for it in range(64):
             # Draw a particle and direction. The reverse proposal has the same probability.
@@ -133,7 +134,7 @@ def lattice():
             accepted+=np.sum(ok&(x[ix,b]==0))
             x[ok]=y[ok];v[ok]=w[ok]
         if k in (0,16,47,95,127):report("chain",k,accepted/(64*B),v.real.mean())
-        if k>=48:rows.append((x.copy(),v.copy()))
+        if k>=burn:rows.append((x.copy(),v.copy()))
     X,V=[np.concatenate(q) for q in zip(*rows)]
     E=connected(host,X,V)
     return X,np.sign(np.cos(V.imag)),V.real,E,B,N

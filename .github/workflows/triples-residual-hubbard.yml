@@ -1,0 +1,76 @@
+name: Longer warm-up for the frozen Hubbard panel
+on:
+  push:
+    branches: [research/triples-residual]
+    paths: ['research/triples-residual/longburn.json']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  parent:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {cell: '421', phase: 'longburn', pin: '8b17511536f6d3f80138b5914a6e3f09a008c558', folder: 'research/hubbard-paired-response/8x8_25_8'}
+    env:
+      CELL: ${{ matrix.cell }}
+      SOURCE: ${{ github.workspace }}/source
+      SEED_BASE: "790000"
+      PHASE: longburn
+      MODE: ${{ matrix.phase }}
+      OMP_NUM_THREADS: "3"
+      OPENBLAS_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            research/triples-residual/
+            research/trained-hole-triples/
+            library
+            claims
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          ref: ${{ matrix.pin }}
+          path: source
+          sparse-checkout: ${{ matrix.folder }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        if: matrix.phase == 'dev'
+        with:
+          name: trained-parent-421
+          path: research/triples-residual/
+          run-id: 52658880514
+          github-token: ${{ github.token }}
+      - run: |
+          python library/triage.py --check-claim claims/X-triples-residual.md
+          python -m pip install -q numpy==2.2.6 scipy==1.15.3 jax==0.6.2
+      - name: Frozen sampler or development hop replay
+        working-directory: research/triples-residual/
+        run: |
+          set -o pipefail
+          python -u sample.py 2>&1 | tee sampler.log
+          sha256sum sample.npz
+          mkdir parent
+          ln -s ../sample.npz parent/
+          if test -f edges.npy; then ln -s ../edges.npy parent/; fi
+          python -u score.py 2>&1 | tee scores.log
+          python emit.py scores.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: residual-${{ matrix.phase }}-${{ matrix.cell }}
+          path: |
+            research/triples-residual/sample.npz
+            research/triples-residual/edges.npy
+            research/triples-residual/sampler.log
+            research/triples-residual/scores.json
+            research/triples-residual/scores.log
+          retention-days: 21

@@ -14,7 +14,7 @@ def compute(source,pr,phase):
     seed=int(a["seed"]);dev=phase=="dev"
     if dev: assert digest==previous["projection"][pr]["sha256"]
     else: assert digest!=previous["projection"][pr]["sha256"]
-    assert seed=={"dev":390000,"fresh":590000,"confirm":690000}[phase]+int(pr)
+    assert seed=={"dev":390000,"fresh":590000,"confirm":690000,"longburn":790000}[phase]+int(pr)
     assert len(E)%B==0 and np.isfinite(E).all()
     b=Basis(pr);Q=len(E);n=b.sites
     if b.hub:
