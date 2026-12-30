@@ -22,6 +22,10 @@ Paths in the scripts are those of the machine they ran on.
 
 `entries/sc_114_P_57_57_1/`: theory and law only (`states/law/sc114_rs1.txt`, engine ranges `97 97 40 40 12 14`). 598620.8 ± 23.7 µHa per electron from two accelerated runs of 16,384 samples, one with each sampler (seeds 713 and 814), 770 below our open entry #271. 0 of 96 crowded starts stayed trapped.
 
+## 114 electrons at rs 0.5, no step in the cell
+
+`entries/sc_114_P_57_57_0.5/`: theory and law only (`states/law/sc114_rs0.5.txt`, engine ranges `97 97 40 40 12 14`). 3483690.2 ± 46.4 µHa per electron from two accelerated runs of 16,384 samples, one with each sampler (seeds 915 and 1016), 1,243 below our open entry #125. 0 of 96 crowded starts stayed trapped. A separate sampler (`engine/energy`, 3,000 samples) gives 3483697.5 ± 128.3.
+
 ## Not finished
 
 - `unfinished/sc_66_rs10_rs20/`: 66 electrons at rs 10 and 20 with their short energy runs (`.e*`). They don't beat the state with plane-wave backflow by more than the error.
