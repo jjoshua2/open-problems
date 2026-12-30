@@ -24,3 +24,5 @@ budget: at most about 12 CPU core-hours per row
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
 
 **Progress.** Done 2026-12-28: 54 rows on nine cells, all open upstream. Energies rest on our own sampling. Log: [2026-12-25](../log/2026-12-25-X-rounds-fcc-184-Claude.md).
+
+**Warning, 2026-12-30.** The energies of this claim were measured after a short warm-up from plain-state positions. #576 and #577 (274 electrons, rs 40 and 50) don't hold. The other rows are being retested in [X-rounds-fcc-strict-recheck](X-rounds-fcc-strict-recheck.md). Don't build on a row until it has a verdict there.
