@@ -2,7 +2,7 @@
 item: X-Hubbard-PA16-half-U4-cone-FP32
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T11:48Z
 branch: research-index
 index_commit: 56ec7b2f83d7164ad4a7216ebe920a825b8bac1c
@@ -16,3 +16,5 @@ budget: 2CPU/30min/3GiB maximum; preflight memory with other jobs, no full dense
 ---
 
 Archive and actual audit 02df0566b9d13488652f8aad0f9a4366127327856a12e993dc54db868d297ffc clean. Prior U4 trial author and independently exact repulsive moments all165636900 physical amplitudes. No matching open U4 claim.
+
+**Done:** full independent exact residual/all25 block positivity PASS, [−14.593499020956,−14.593498920956]t width1e−7; unique FP32. No official acceptance.

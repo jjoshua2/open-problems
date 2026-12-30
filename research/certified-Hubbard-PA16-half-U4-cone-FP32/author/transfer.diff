@@ -1,0 +1,54 @@
+--- prior-U2-cone.cpp	2026-12-30 06:48:45.373478413 -0500
++++ cone.cpp	2026-12-30 06:48:45.401075264 -0500
+@@ -94,7 +94,7 @@
+    int id=0;
+    if(!bad){
+     req(members[b]==1,"representative sign");id=rows.size()+1;
+-    rows.push_back({(uint16_t)a,(uint16_t)b,(uint8_t)size,(uint8_t)(2*pop(masks[a]&masks[b])),(uint16_t)k});
++    rows.push_back({(uint16_t)a,(uint16_t)b,(uint8_t)size,(uint8_t)(4*pop(masks[a]&masks[b])),(uint16_t)k});
+     cover+=size;rawvis+=hop[a].size()+hop[b].size();
+    }else invalid+=size;
+    for(auto [d,s]:members){req(!done[d],"orbit overlap");done[d]=1;t[d]=bad?0:s*id;}
+@@ -192,13 +192,13 @@
+  vector<int64_t>q(N);ifstream f("q.bin",ios::binary);f.read((char*)q.data(),q.size()*sizeof(int64_t));req(bool(f)&&f.peek()==EOF,"q input");
+  for(auto v:q)req(abs(v)<=1000000000000LL,"q bound");
+  I128 norm=0,H=0,H2=0;uint64_t nnz=0,vis=0;
+- // Exact physical rep H = H_attr +16; full residual from orbit weighted complete signed row action.
++ // Exact physical rep H = H_attr +32; full residual from orbit weighted complete signed row action.
+  for(int i=0;i<N;i++){
+-  if(i%200000==0)guard();Row r=rows[i];int64_t v=q[i],z=(16-r.diag)*v;
++  if(i%200000==0)guard();Row r=rows[i];int64_t v=q[i],z=(32-r.diag)*v;
+   for(auto h:hop[r.a]){int j=lookup(h.dst,r.b);if(j)z+=(h.sign*sgn(j))*q[idx(j)];vis++;}
+   const int32_t*t=tab.data()+(size_t)r.block*D;
+   for(auto h:hop[r.b]){int j=t[h.dst];if(j)z+=(h.sign*sgn(j))*q[idx(j)];vis++;}
+-  req(abs(z)<=80000000000000LL,"Hv int64 bound");
++  req(abs(z)<=96000000000000LL,"Hv int64 bound");
+   norm+=(I128)r.size*v*v;H+=(I128)r.size*v*z;H2+=(I128)r.size*z*z;nnz+=v!=0;
+  }
+  req(norm>0&&H2>0&&vis==88473600,"exact moments");
+@@ -207,7 +207,7 @@
+ 
+ using U128=__uint128_t;
+ using U256=mpz_class;
+-constexpr int64_t ellNum=-36112711534276LL,denEll=1000000000000LL;
++constexpr int64_t ellNum=-46593499020956LL,denEll=1000000000000LL;
+ const I128 scaleC=(I128)1<<24;
+ U128 abs128(I128 x){return x<0?(U128)(-x):(U128)x;}
+ void cone(){
+@@ -304,7 +304,7 @@
+    if(u==v){if(!(z>0)||!isfinite(z)){chol=false;break;}minpivot=min(minpivot,z);L[(size_t)u*n+v]=sqrt(z);}
+    else L[(size_t)u*n+v]=z/L[(size_t)v*n+v];
+   }
+-  if(!chol){cout<<"BLOCK "<<i<<" "<<j<<" n "<<n<<" FACTOR NONWIN"<<endl;pass=false;continue;}
++  if(!chol){cout<<"BLOCK "<<i<<" "<<j<<" n "<<n<<" FACTOR NONWIN"<<endl;throw runtime_error("fixed Cholesky scoped nonwin");}
+   vector<int64_t>Z((size_t)n*n);
+   U128 maxnorm=0;
+   for(int u=0;u<n;u++){
+@@ -334,6 +334,7 @@
+   cout<<"BLOCK "<<i<<" "<<j<<" n "<<n<<" terms "<<accumulate(w.begin(),w.end(),(uint64_t)0,[](uint64_t x,const auto&v){return x+v.size();})*n<<" minpivot "<<setprecision(16)<<minpivot<<" rowmax "<<dec((I128)mx)<<" reserve "<<dec(reserve)<<" margin "<<ldexp((long double)(reserve-(I128)mx),-80)<<" norm "<<dec((I128)maxnorm)<<" "<<(ok?"PASS":"NONWIN")<<" time "<<elapsed()<<" rss "<<rss()<<endl;
+   ofstream f("factor-"+to_string(i)+"-"+to_string(j)+".bin",ios::binary);f.write((char*)Z.data(),Z.size()*sizeof(int64_t));req(bool(f),"factor write");
+   guard();
++  if(!ok)throw runtime_error("fixed exact PSD scoped nonwin");
+  }
+  req(weighted==D&&squares==N&&terms==83749732,"all block counts");
+  cout<<"BLOCK TOTAL rank sum "<<ranks<<" weighted "<<weighted<<" squares "<<squares<<" support "<<terms<<" "<<(pass?"ALL PSD PASS":"PSD NONWIN")<<" elapsed "<<elapsed()<<" rss "<<rss()<<endl;

@@ -9006,3 +9006,11 @@ Actual signed PA4x4 fixed8+8 U2 source918e620ef279f9c5d1e0cc28f5a4460697eb73c7. 
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Hubbard/square_16_PA_8_2 | -1.25704447089225 t/site | -20.112711534276 | HUBBARD-PA16-HALF-U2-CONE-FP32 | ready; independently verified full signed matrix residual and all25 PSD blocks |
+
+## PA16 half-filled U4 exact full spin-reflection matrix cone FP32-scale bound (December 30 UTC)
+
+Actual signed PA4x4 fixed8+8 U4 source0b027f71a78ab2518f57c9f288c2ea819d4d8966, down-PH Hrep=Hattr+32. Fixed attractive ell−46.593499020956. Independent exact full C transpose and residual all165,636,900 coordinates, 88,473,600 direct visits; Frobenius residual² <.0001, all25 real irrep blocks and83,749,732 lookups exact PD. Strictly positive G, hence Tr(GR)=(Eattr−ell)Tr(GC)≥0 and conservative L−14.593499020956. With prior rigorous U−14.593498920956, width1e−7t and unique FP32 total/site. No pole required, no ground-spin/phase/excitation or official record claim. [Proof and independent receipt](research/certified-Hubbard-PA16-half-U4-cone-FP32/RESULT.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Hubbard/square_16_PA_8_4 | -0.91209368880975 t/site | -14.593499020956 | HUBBARD-PA16-HALF-U4-CONE-FP32 | ready; independently verified full signed matrix residual and all25 PSD blocks |
