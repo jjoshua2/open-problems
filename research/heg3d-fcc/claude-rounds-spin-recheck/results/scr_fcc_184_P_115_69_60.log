@@ -1,0 +1,6 @@
+fcc_184_P_115_69_60 relaxed in 6+7 rounds, left 0; D when set 175 -404, after relaxing 157 -345 t 175
+fcc_184_P_115_69_60 warm-up 10: D 31.3 -55.9 +- 2.5 acc 0.59 0.11 swap 0.19 t 352
+fcc_184_P_115_69_60 warm-up 20: D 10.5 -10.7 +- 1.7 acc 0.59 0.12 swap 0.19 t 531
+fcc_184_P_115_69_60 warm-up 30: D 1.6 5.4 +- 1.1 acc 0.58 0.09 swap 0.17 t 701
+fcc_184_P_115_69_60 warm-up 40: D 2.2 4.1 +- 1.4 acc 0.59 0.14 swap 0.20 t 869
+fcc_184_P_115_69_60 warm-up ends after 40 blocks, D differs by -1.9 +- 2.0; settled 3.1 +- 1.0, end of the published run 4.0 +- 1.3
