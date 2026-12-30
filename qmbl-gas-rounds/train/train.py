@@ -68,7 +68,7 @@ if __name__ == '__main__':
     ap.add_argument('--seed', type=int, default=0)
     a = ap.parse_args()
     s, inst, p = load(a.start)
-    E, rng, T0 = Engine(inst, p), np.random.default_rng(a.seed), time.time()
+    E, rng, T0 = Engine(inst, p, 'double'), np.random.default_rng(a.seed), time.time()
     n, rs, N = E.n, E.rs, a.nw
     x, tau = np.resize(s['x'], (N, s['x'].shape[1])), float(s['tau'])
     fix = set(a.fix.split(',')) | (set() if p['wave'][..., -1].any() else {'t'})  # plane waves have no mixing
@@ -200,7 +200,7 @@ if __name__ == '__main__':
             flush=True,
         )
         last = E.unflat(avg, p) if navg else p
-        if it % 10 == 9 or it == a.iters - 1:
+        if it % 4 == 3 or it == a.iters - 1:
             np.savez(a.out + '.tmp.npz', instance=s['instance'], **({'site': s['site']} if 'site' in s else {}), x=E.sample(p, x, tau, 10, it)[0] if guide else x, tau=tau, log=np.array(log), **{'p_' + k: np.asarray(b) for k, b in last.items()})
             os.replace(a.out + '.tmp.npz', a.out)
             np.savez(a.out + '.stat.npz', S=S.astype(np.float32), D=D.astype(np.float32), W=W, kind=kind, rs=rs, n=n)

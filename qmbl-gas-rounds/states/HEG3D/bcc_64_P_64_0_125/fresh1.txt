@@ -1,0 +1,30 @@
+250 plain: order 0.025 (stored crystal 0.192), below 0.05 251 of 256, log psi -196.6 (-87.2), median E -6417.45, step 0.0660 rs, t 38
+500 plain: order 0.049 (stored crystal 0.192), below 0.05 143 of 256, log psi -138.3 (-87.2), median E -6272.48, step 0.0260 rs, t 74
+750 plain: order 0.070 (stored crystal 0.192), below 0.05 36 of 256, log psi -117.1 (-87.2), median E -6258.65, step 0.0228 rs, t 111
+1000 plain: order 0.092 (stored crystal 0.192), below 0.05 5 of 256, log psi -107.0 (-87.2), median E -6257.52, step 0.0228 rs, t 147
+1250 plain: order 0.112 (stored crystal 0.192), below 0.05 1 of 256, log psi -100.9 (-87.2), median E -6255.98, step 0.0227 rs, t 183
+1500 plain: order 0.128 (stored crystal 0.192), below 0.05 0 of 256, log psi -97.6 (-87.2), median E -6258.28, step 0.0230 rs, t 220
+1600: acceptance 0.59, not moved 0, order 0.190 0.196, t 298
+1700: acceptance 0.59, not moved 0, order 0.190 0.191, t 364
+1800: acceptance 0.61, not moved 0, order 0.188 0.189, t 430
+1900: acceptance 0.60, not moved 0, order 0.191 0.189, t 499
+2 rounds: random -6260.06 +- 0.20, stored -6259.54 +- 0.22, all -6259.80 +- 0.15; order 0.192 0.192; not moved 0; lowest -6279 highest -6237; t 532
+4 rounds: random -6259.88 +- 0.15, stored -6259.79 +- 0.17, all -6259.84 +- 0.11; order 0.191 0.193; not moved 0; lowest -6279 highest -6226; t 563
+6 rounds: random -6260.00 +- 0.13, stored -6259.79 +- 0.14, all -6259.89 +- 0.09; order 0.190 0.192; not moved 0; lowest -6305 highest -6226; t 595
+8 rounds: random -6259.84 +- 0.12, stored -6259.83 +- 0.12, all -6259.84 +- 0.08; order 0.189 0.191; not moved 0; lowest -6305 highest -6223; t 627
+10 rounds: random -6259.95 +- 0.10, stored -6259.84 +- 0.11, all -6259.90 +- 0.08; order 0.189 0.191; not moved 0; lowest -6305 highest -6223; t 659
+12 rounds: random -6259.90 +- 0.09, stored -6259.88 +- 0.10, all -6259.89 +- 0.07; order 0.189 0.191; not moved 0; lowest -6305 highest -6223; t 692
+14 rounds: random -6259.88 +- 0.08, stored -6259.78 +- 0.09, all -6259.83 +- 0.06; order 0.189 0.191; not moved 1; lowest -6305 highest -6191; t 724
+16 rounds: random -6259.88 +- 0.08, stored -6259.83 +- 0.08, all -6259.85 +- 0.06; order 0.189 0.191; not moved 0; lowest -6305 highest -6191; t 758
+18 rounds: random -6259.87 +- 0.07, stored -6259.84 +- 0.08, all -6259.85 +- 0.05; order 0.190 0.191; not moved 0; lowest -6305 highest -6191; t 791
+20 rounds: random -6259.88 +- 0.07, stored -6259.85 +- 0.07, all -6259.87 +- 0.05; order 0.190 0.191; not moved 0; lowest -6305 highest -6191; t 823
+22 rounds: random -6259.91 +- 0.07, stored -6259.86 +- 0.07, all -6259.89 +- 0.05; order 0.190 0.190; not moved 0; lowest -6305 highest -6191; t 857
+24 rounds: random -6259.91 +- 0.06, stored -6259.89 +- 0.07, all -6259.90 +- 0.05; order 0.189 0.190; not moved 0; lowest -6305 highest -6191; t 892
+26 rounds: random -6259.88 +- 0.06, stored -6259.91 +- 0.07, all -6259.90 +- 0.05; order 0.189 0.190; not moved 0; lowest -6325 highest -6191; t 925
+28 rounds: random -6259.84 +- 0.07, stored -6259.91 +- 0.06, all -6259.87 +- 0.05; order 0.189 0.190; not moved 0; lowest -6325 highest -6019; t 959
+30 rounds: random -6259.86 +- 0.07, stored -6259.90 +- 0.06, all -6259.88 +- 0.04; order 0.189 0.190; not moved 0; lowest -6325 highest -6019; t 994
+32 rounds: random -6259.87 +- 0.06, stored -6259.89 +- 0.06, all -6259.88 +- 0.04; order 0.189 0.190; not moved 0; lowest -6325 highest -6019; t 1027
+34 rounds: random -6259.89 +- 0.06, stored -6259.88 +- 0.06, all -6259.89 +- 0.04; order 0.189 0.190; not moved 0; lowest -6336 highest -6019; t 1062
+36 rounds: random -6259.89 +- 0.06, stored -6259.88 +- 0.06, all -6259.88 +- 0.04; order 0.189 0.190; not moved 0; lowest -6336 highest -6019; t 1096
+38 rounds: random -6259.90 +- 0.06, stored -6259.89 +- 0.05, all -6259.89 +- 0.04; order 0.189 0.189; not moved 0; lowest -6336 highest -6019; t 1132
+40 rounds: random -6259.88 +- 0.06, stored -6259.88 +- 0.05, all -6259.88 +- 0.04; order 0.189 0.189; not moved 0; lowest -6336 highest -6019; t 1170

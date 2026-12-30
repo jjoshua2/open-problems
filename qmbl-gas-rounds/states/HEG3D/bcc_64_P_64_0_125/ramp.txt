@@ -1,0 +1,2 @@
+Q of the stars at rest [0.742] spread [0.053] ramp [0.31  0.709] samples below its limit 0.250
+energy at rest +0.015 +- 0.005 uHa per electron, largest change of log psi 0.21

@@ -271,7 +271,7 @@ if __name__ == '__main__':
         stars = (a.seen if a.seen >= 0 else min(p0['q0'].size // WINDOWS + max(more, 0), p['f'].shape[1])) if p0['q0'].size or a.seen > 0 else 0
         p |= restar(p, stars, a.wide or min(float(p0['wide']) if p0['q0'].size else float(p['reach']), c1.rc))
         x = (places(c1, site.reshape(-1, c1.dim), n1, a.walkers, rng) + rng.normal(size=(a.walkers, n1, c1.dim)) * 0.8 / rs1**0.25).reshape(a.walkers, -1) * rs1
-    eng, tau = Engine(i1, p), 0.05 * rs1**1.5 / n1 ** (1 / 3)
+    eng, tau = Engine(i1, p, 'double'), 0.05 * rs1**1.5 / n1 ** (1 / 3)
     for i in range(2 * n1 // 10 if liquid else 0):  # from random places: plain moves first, those along the drift can end in a trap right next to a zero of psi
         x, _, ac = eng.sample(p, x, tau / 6, 10, 1000 + i, drift=0)
         tau *= np.exp(1.5 * (ac - 0.5))
@@ -280,11 +280,11 @@ if __name__ == '__main__':
         tau *= np.exp(1.5 * (ac - 0.6))
         if a.fresh and i == 4:  # the means of the sums, which have no weight yet
             p |= {f'h{q}': m[: p['e0'].size] for q, m in enumerate(eng.means(p, x)[0])}
-            eng = Engine(i1, p)
+            eng = Engine(i1, p, 'double')
         if p['q0'].size and i == 4 and (p['q0'] == 0).any():  # means of the sums over the lattice that the source doesn't have; their coefficients are zero
             mean = eng.means(p, x)[0][:, p['e0'].size :]
             p |= {f'q{q}': np.where(p[f'q{q}'] == 0, mean[q], p[f'q{q}']) for q in range(rounds)}
-            eng = Engine(i1, p)
+            eng = Engine(i1, p, 'double')
     e = eng.energy(p, x)[0] / n1 * 1e6
     np.savez(a.out, instance=json.dumps(i1), **({} if liquid else {'site': site}), x=x, tau=tau, **{'p_' + k: np.asarray(b) for k, b in p.items()})
     if not liquid:

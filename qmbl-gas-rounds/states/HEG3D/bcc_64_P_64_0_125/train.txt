@@ -1,0 +1,13 @@
+527 numbers, 527 free; burnt in, t 90
+0 E -6259.77 +- 0.15 off 1 trap 0 sd 4.9 acc 0.59 tau 263.16 way 1.30 step 0.078 most 0.6 held 0 still 3.35 mix -0.09 -0.71 3.79 t 125 (moves 15.1 energy 15.2 rest 4.0)
+1 E -6259.65 +- 0.17 off 0 trap 0 sd 5.5 acc 0.60 tau 263.77 way 0.36 step 0.038 most 0.2 held 0 still 0.90 mix -0.10 -0.70 3.77 t 159 (moves 15.2 energy 15.3 rest 4.0)
+2 E -6259.84 +- 0.17 off 1 trap 0 sd 5.5 acc 0.60 tau 262.58 way 0.21 step 0.031 most 0.2 held 0 still 0.54 mix -0.10 -0.70 3.83 t 193 (moves 14.7 energy 15.0 rest 3.9)
+3 E -6259.56 +- 0.16 off 6 trap 0 sd 5.3 acc 0.60 tau 262.04 way 0.17 step 0.030 most 0.3 held 0 still 0.41 mix -0.10 -0.70 3.90 t 231 (moves 14.7 energy 19.0 rest 4.6)
+4 E -6259.76 +- 0.16 off 3 trap 0 sd 5.1 acc 0.61 tau 264.08 way 0.13 step 0.027 most 0.2 held 0 still 0.29 mix -0.11 -0.70 4.12 t 264 (moves 14.5 energy 14.7 rest 3.9)
+5 E -6259.66 +- 0.15 off 2 trap 0 sd 4.9 acc 0.60 tau 265.56 way 0.11 step 0.025 most 0.3 held 0 still 0.19 mix -0.11 -0.69 4.15 t 298 (moves 14.8 energy 14.9 rest 4.1)
+6 E -6259.62 +- 0.15 off 1 trap 0 sd 4.9 acc 0.61 tau 267.71 way 0.07 step 0.017 most 0.2 held 0 still 0.12 mix -0.11 -0.69 4.14 t 331 (moves 14.2 energy 14.9 rest 4.0)
+7 E -6259.98 +- 0.15 off 3 trap 0 sd 4.9 acc 0.59 tau 265.44 way 0.07 step 0.017 most 0.2 held 0 still 0.10 mix -0.12 -0.68 4.21 t 365 (moves 14.8 energy 15.1 rest 4.0)
+8 E -6260.01 +- 0.16 off 2 trap 0 sd 5.0 acc 0.59 tau 262.69 way 0.07 step 0.017 most 0.3 held 0 still 0.09 mix -0.13 -0.68 4.28 t 399 (moves 15.1 energy 15.0 rest 4.0)
+9 E -6260.10 +- 0.15 off 4 trap 0 sd 4.8 acc 0.60 tau 262.00 way 0.07 step 0.018 most 0.1 held 0 still 0.08 mix -0.13 -0.68 4.34 t 433 (moves 15.0 energy 15.5 rest 4.0)
+10 E -6259.67 +- 0.15 off 9 trap 0 sd 4.8 acc 0.61 tau 264.78 way 0.07 step 0.018 most 0.3 held 0 still 0.08 mix -0.13 -0.68 4.40 t 468 (moves 15.2 energy 15.3 rest 4.0)
+11 E -6259.71 +- 0.15 off 0 trap 0 sd 4.9 acc 0.60 tau 263.85 way 0.05 step 0.015 most 0.2 held 0 still 0.06 mix -0.15 -0.68 4.60 t 503 (moves 15.7 energy 15.6 rest 4.0)
