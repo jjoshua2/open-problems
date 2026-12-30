@@ -1,0 +1,2 @@
+487 numbers; sampled -51421.3 +- 101.9, median -51763.9, spread 3261.5, acceptance 0.60; misfit of the pair function 2.7415
+709 numbers, 487 before; log|psi| changes by 0.0e+00 at most; numbers that change nothing: ['P2']
