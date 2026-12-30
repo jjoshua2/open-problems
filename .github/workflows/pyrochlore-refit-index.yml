@@ -1,0 +1,54 @@
+name: Check indexed physics evidence for the refit
+on:
+  push:
+    branches: [research/pyrochlore-size-refit]
+    paths: ['research/pyrochlore-size-refit/index-snapshot.txt']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: research/pyrochlore-size-refit
+      - name: Read the index snapshot under review
+        id: index
+        run: |
+          rev=$(cat research/pyrochlore-size-refit/index-snapshot.txt)
+          [[ "$rev" =~ ^[0-9a-f]{40}$ ]]
+          echo "rev=$rev" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          path: index
+          ref: ${{ steps.index.outputs.rev }}
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /AGENTS.md
+            /verify.py
+            /library/*.py
+            /verifier/
+            /claims/*.md
+            /log/*.md
+            /data/*.csv
+            /data/experiments.jsonl
+            /data/Q-04*/*.json
+            /audit/checkpoints.csv
+            /audit/budget/*.csv
+      - name: Verify pins and matched claim headers
+        working-directory: index
+        run: |
+          python3 verify.py --pins
+          for id in X-spin-guide-108 X-pyrochlore-size-refit X-hubbard-charge-25-transfer; do
+            python3 library/triage.py --check "log/2026-12-30-$id-Codex.md" --claim "claims/$id.md"
+          done
+      - name: Check archived evidence
+        working-directory: index
+        run: python3 library/audit_evidence.py
+      - name: Audit the research summaries
+        working-directory: index
+        if: always()
+        run: python3 library/triage.py --audit

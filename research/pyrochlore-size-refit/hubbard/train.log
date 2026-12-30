@@ -1,0 +1,2 @@
+chains [2.85112061e-01 4.62909355e-09 0.00000000e+00] 0 cpu 167.227757567
+diag {'U': 8, 'chains': 32, 'count': 256, 'thin': 2, 'burn': 160, 'seed': 46125, 'energy_error': None, 'cpu': 398.352504585, 'names': ['freeH', 'hh2', 'd-m2', 'h-m2', 'dd3', 'D', 'M', 'dh1', 'freeD', 'qstag2'], 'sha256': '8e336be49c7cf8d1728b4dc8ee56f996a06b0db3a2293643d99602665f719d3e', 'accept': np.float64(0.2851120606021227), 'drift': np.float64(4.629093552921404e-09)} -0.916604162132788

@@ -1,0 +1,4 @@
+input/state.npz: OK
+parent reference 48 2.6432189770240794e-12
+chains [2.76526356e-01 6.23572305e-11 0.00000000e+00] 0 cpu 4.090078519
+diag {'U': 8, 'chains': 8, 'count': 8, 'thin': 2, 'burn': 24, 'seed': 46025, 'energy_error': 3.6162788319415995e-09, 'cpu': 5.821269863, 'names': ['freeH', 'hh2', 'd-m2', 'h-m2', 'dd3', 'D', 'M', 'dh1', 'freeD', 'qstag2'], 'sha256': '8e336be49c7cf8d1728b4dc8ee56f996a06b0db3a2293643d99602665f719d3e', 'accept': np.float64(0.2765263557072431), 'drift': np.float64(6.235723049030639e-11)} -0.9110152047280233
