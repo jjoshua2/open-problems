@@ -1,22 +1,25 @@
-name: Trained magnet numerical checks
+name: Trained magnet research pairs
 on:
   push:
     branches: [research/trained-cubic-magnets]
     paths:
-      - 'research/trained-cubic-magnets/**'
-      - '.github/workflows/trained-cubic-magnets.yml'
+      - 'research/trained-cubic-magnets/run-20261230.json'
 permissions:
   contents: read
   actions: read
 jobs:
-  parity:
+  measure:
     runs-on: ubuntu-22.04
-    timeout-minutes: 15
+    timeout-minutes: 355
     strategy:
       fail-fast: false
       matrix:
-        sites: [64, 96]
+        include:
+          - {sites: 64, arm: 2}
+          - {sites: 96, arm: 1}
+          - {sites: 96, arm: 2}
     env:
+      ARM: ${{ matrix.arm }}
       SITES: ${{ matrix.sites }}
     steps:
       - name: Ensure verifier isolation is available
@@ -50,3 +53,48 @@ jobs:
         run: |
           cd research/trained-cubic-magnets
           bash check.sh ../../scorer
+      - name: Start full pair and confirm first guided sweeps
+        timeout-minutes: 15
+        run: |
+          cd research/trained-cubic-magnets
+          nohup bash -c 'timeout -k 45s 340m bash pair.sh ../../scorer; echo "$?" > finished' > pair.log 2>&1 < /dev/null &
+          d="pair-$SITES-$ARM"
+          until grep -qs 'burn-in .*sweeps per chain' "$d/first.log"; do
+            if test -s finished; then cat pair.log; exit 1; fi
+            sleep 5
+          done
+          tail -10 "$d/first.log"
+      - name: Complete the first sampler
+        run: |
+          cd research/trained-cubic-magnets
+          d="pair-$SITES-$ARM"
+          while ! test -f "$d/second.log" && ! test -s finished; do
+            tail -2 "$d/first.log"
+            sleep 30
+          done
+          tail -10 "$d/first.log"
+      - name: Complete the second sampler and assess the pair
+        run: |
+          cd research/trained-cubic-magnets
+          d="pair-$SITES-$ARM"
+          while ! test -s finished; do
+            tail -2 "$d/second.log" || true
+            sleep 30
+          done
+          cat pair.log
+          exit "$(cat finished)"
+      - name: Preserve the verdict and any partial scores
+        if: always()
+        run: |
+          cd research/trained-cubic-magnets
+          d="pair-$SITES-$ARM"
+          if test -f pair.log; then tail -60 pair.log; fi
+          for f in "$d"/*.log; do if test -f "$f"; then tail -30 "$f"; fi; done
+          python3 collect.py "$d"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: magnet-pair-${{ matrix.sites }}-${{ matrix.arm }}
+          path: research/trained-cubic-magnets/evidence/
+          retention-days: 30
+          if-no-files-found: warn

@@ -1,0 +1,25 @@
+{
+  "index": "0434c634386fc8156f66f58e096ed7a8a2fbe4a7",
+  "frozen": "9fffecb7377fc0717b8fdb2177e511f7f28e6dda",
+  "runtime": "248067cfa4da20afa2d92c50c1670c1254aa2b9b",
+  "changes": "No refit. Full runs of the contracted form after isolated reference and time checks.",
+  "seeds": {
+    "64-2": [
+      7764201,
+      7764202
+    ],
+    "96-1": [
+      7796101,
+      7796102
+    ],
+    "96-2": [
+      7796201,
+      7796202
+    ]
+  },
+  "limits": {
+    "hours_per_sampler": 4,
+    "minutes_per_pair": 340
+  },
+  "hybrid": true
+}
