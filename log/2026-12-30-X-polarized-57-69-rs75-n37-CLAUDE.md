@@ -21,7 +21,7 @@ evaluator: accelerated: samplers, statistics and gates of research 2.9.1 (0cc969
 artifacts: https://github.com/jjoshua2/open-problems/tree/b910a873f8f715090b16dd2fab43bc5af91b4b7e/research/heg2d-ladder/claude-iterated-polarized/square_37_P_37_0_75
 branch: claude-heg2d-refits-20261223
 commit: b910a873f8f715090b16dd2fab43bc5af91b4b7e
-pr: none
+pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/679
 ---
 
 **Question and conditions.** Our iterated-backflow liquid was new at rs 40 for this size, and #22 still held a refitted Slater-Jastrow-backflow state. Does the liquid also hold at rs 75, where the larger cells are crystals? Start: our 37-electron state at rs 40 with all lengths scaled, then 15 stochastic reconfiguration steps (2,048 walkers) and 24 curvature-scaled steps (4,096 walkers), weights averaged over the last 12. The state, and a warm-up of three times the default for both samplers, were frozen before the runs, because rs 40 needed it. Two dimensions, zero twist, double precision, 4 CPU cores. Energies in uHa per electron.

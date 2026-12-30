@@ -21,7 +21,7 @@ evaluator: accelerated: samplers, warm-up, statistics and gates of research-stab
 artifacts: https://github.com/jjoshua2/open-problems/tree/0383551771a399b7b2c84608837307b304582a44/research/heg2d-ladder/claude-crystal/square_57_P_57_0_75
 branch: claude-heg2d-refits-20261223
 commit: 0383551771a399b7b2c84608837307b304582a44
-pr: none
+pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/677
 ---
 
 **Question and conditions.** The 57-electron crystal of E-428 was trained on December 25 and its weights were lost. Does a retrained one beat our liquid entry #177 in two full runs? Start: the 69-electron state of #445, carried by `carry.py`, which repairs the last pair function at zero distance. Then 2 measuring steps and 23 curvature-scaled steps with 2,048 walkers (10 minutes on 4 busy cores), `--wall 2 --quiet 2 --hold 1e-3`, and the term that drives random starts to order (costs 0.46 ± 0.09 at rest). Frozen before the runs. Energies in uHa per electron.

@@ -2,7 +2,7 @@
 item: X-Holstein-AP16-six-window-mask-Schur
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T23:48Z
 branch: research-index
 index_commit: 18075761e3d6ee0d0f9b9abe8652d895924b557f
@@ -23,3 +23,5 @@ Fresh lease retry actual 933c5dae83619f3e6354f078bbff07f3bcdc1718 auditd95056eea
 Fresh lease retry actual f11cf42a84a2d03b1ec53fcc1d56dc114aece87a auditc8a8f9b69215924928c28f8de842f15ebf257c6545233df1a868c0f23ffd924d: unrelated 4x16 sampled metadata warning, no overlap.
 
 Fresh lease retry actual 18075761e3d6ee0d0f9b9abe8652d895924b557f auditf17c92ebf2f876a5d815890a5bd6abad1feed4e8e764fc61e66969224812b4cf clean unrelated FCC claim.
+
+Independent exact replay PASS, fixed necessary screen NONWIN. No new lower. [Evidence](../research/certified-Holstein-AP16-six-window-mask-Schur/RESULT.md). Stop fixed family.
