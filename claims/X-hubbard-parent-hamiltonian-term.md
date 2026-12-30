@@ -20,3 +20,5 @@ budget: 12 hours on 4 cores in all. Stop at 2026-12-31T03:00Z
 **First large cell, 2026-12-30.** 8x8, 28+28, U = 8: held-out gain 0.00108(22) per site on 4,096 samples of #419. Refitting the response alone gives 0.00020(11). Direct samples of the new state: -0.757177(249), variance per site 0.016 against 0.024. Verifier run going.
 
 **Overlap check.** X-triples-residual keeps its frozen 8x8 pair of #421. X-hubbard-response-edges and X-hubbard-response-parts keep 6x16 and 6x32. The term may help there too: `c0 + c.f` gets `+ ce E0`, and the hopping sums of the parent are cheap.
+
+**Checkpoint 2026-12-30 08:05 UTC.** Held-out gains per site at the other cells: 28+28, U = 4: 0.00016(10), below the gate, stopped. 25+25, U = 8: 0.00038(15) with the response numbers nearly frozen, not carried on now. 25+25, U = 4: 0.0002(2) on 1,280 samples. The verifier run at 28+28, U = 8 is sampling. The cost is 6 to 7.5 ms per amplitude at 64 sites, because the parent's local energy is computed anew each time.
