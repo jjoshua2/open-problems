@@ -25,6 +25,7 @@ ap.add_argument('--lifts', type=int, default=0, help='classes of pair lifts to a
 ap.add_argument('--law', type=int, default=0, help='1: all lifts by a law of 12 numbers, next to the list; for 58 electrons and more')
 ap.add_argument('--crystal', type=int, default=0, help='sites of a crystal: electrons near the sites of the lowest crystal of the cell instead of a liquid')
 ap.add_argument('--seeds', default='101,202')
+ap.add_argument('--own', type=int, default=65536, help='samples of our own sampler; 0 leaves that step for a later call')
 ap.add_argument('--sizes', default='65536,131072,262144,524288', help='samples of a full run; the next one is taken only if the R-hat gate fails')
 ap.add_argument(
     '--python',
@@ -106,8 +107,9 @@ for i, seed in enumerate(a.seeds.split(','), 1):
         if failed != ['rhat']:
             break
     open(F(f'score{i}.done'), 'w').write(name + '\n')
-step('own', 'own.done', 'direct.py', '65536', F('train.npz') + '@avg', START='random')
-print(open(F('own.log')).read())
+if a.own:
+    step('own', 'own.done', 'direct.py', str(a.own), F('train.npz') + '@avg', START='random')
+    print(open(F('own.log')).read())
 if ',' in a.seeds:
     step('combine', 'combine.done', 'comb.py', F('score1.json'), F('score2.json'), os.path.abspath(a.instance), F('combined.json'), python=a.python)
     print(open(F('combine.log')).read())

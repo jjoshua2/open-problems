@@ -38,6 +38,7 @@ if __name__ == '__main__':
     )
     ap.add_argument('--tame', type=float, default=0.0, help='samples whose derivatives are together this many times larger than typical (4) are scaled down to it, 0: none')
     ap.add_argument('--fromavg', type=int, default=1)
+    ap.add_argument('--guard', type=float, default=3.0, help='go back when the mean energy of six steps is this many standard errors above the best; 0: never')
     ap.add_argument('--burn', type=int, default=60)
     ap.add_argument('--seed', type=int, default=0)
     a = ap.parse_args()
@@ -68,7 +69,7 @@ if __name__ == '__main__':
         """derivatives of log|psi| over the numbers, and the weight that undoes the guide. A walker where they overflow (a tight cluster, or right on a zero) counts nothing"""
         o = E.run(p, x, 2)
         O, w = o[3][:, order], 1 / (1 + guide * (o[2] ** 2).sum(1))
-        off = ~(np.isfinite(O).all(1) & np.isfinite(w))
+        off = ~(np.isfinite(O).all(1) & np.isfinite(w))  # an overflow (a tight cluster, or right on a zero) counts nothing
         if off.any():
             O[off], w[off] = 0, 0
         return O, w
@@ -89,6 +90,7 @@ if __name__ == '__main__':
         l, sg = E.run(p, y.reshape(-1, 2 * c.n), 0)[:2]
         return nd - c.nup * w @ (np.exp(l.reshape(N, nd) - l0[:, None]) * sg.reshape(N, nd) * s0[:, None]).sum(1) / w.sum()
 
+    stuck = [np.zeros(N, bool)]  # walkers far off at their last use
     def tame(b):
         if not a.tame:
             return b
@@ -103,7 +105,10 @@ if __name__ == '__main__':
         O, w = numbers(x)
         med = np.median(e)
         ok, top = abs(e - med) < bad_(c), 5 * np.mean(np.clip(abs(e - med), 0, 0.3 * esc(c)))
-        ec = np.where(ok, np.clip(e, med - top, med + top), med + top)  # a walker in a spurious pocket is pushed out of it, however low its energy
+        # A walker far off twice in a row sits in a spurious pocket and is pushed out of it, however low its energy. One that is far off only now is at a close pair or
+        # near a zero, where the state is poor: its energy keeps its sign, or the force would point the wrong way (57 electrons carried from rs 20 to 10 got worse).
+        ec = np.where(ok | ~stuck[0], np.clip(e, med - top, med + top), med + top)
+        stuck[0] = ~ok
         if a.window:
             top = a.window * np.median(abs(e - med))
             ec = np.clip(e, med - top, med + top)
@@ -160,6 +165,7 @@ if __name__ == '__main__':
     print('%d numbers; first force and curvature from %d batches, t %.0f' % (P, a.warm, time.time() - T0), flush=True)
     tck = time.time()
     past = []  # the last states with a normal spread of the energy
+    trail = []  # energy, its error, numbers and walkers of every step since the last return
     for it in range(it0, a.iters):
         t0 = time.time()
         ac, E0, sd, err, ok, g, O, x0, w = batch()
@@ -171,6 +177,20 @@ if __name__ == '__main__':
                 F = F + batch()[5] / 5
             continue
         past = (past + [(p, x0, sd)])[-5:]
+        # The weights of the small networks have flat directions. Noise can carry them so far that the linear model of a step fails, and the energy then climbs
+        # slowly at a normal spread (seen at 57 electrons, rs 20, after 65 good steps). Then back to the mean of the best six steps.
+        trail.append((E0, err, flat(p, keys), x0))
+        if a.guard and len(trail) >= 12:
+            means = np.convolve([q[0] for q in trail], np.ones(6) / 6, 'valid')
+            j = int(np.argmin(means[:-6]))
+            if means[-1] - means[j] > a.guard * np.sqrt(sum(q[1] ** 2 for q in trail[j : j + 6] + trail[-6:])) / 6 + 0.5e-6 * c.n:
+                avg = np.mean([q[2] for q in trail[j : j + 6]], 0)
+                p, x, F, navg = unflat(avg, p, keys), trail[j + 5][3], 0 * F, 6 if it >= a.iters // 2 else 0
+                print(f'{it} energy climbs, {means[-1] / c.n * 1e6:.1f} after {means[j] / c.n * 1e6:.1f}: back to the mean of the best six steps', flush=True)
+                a.clip, a.share, past, trail = 0.6 * a.clip, 0.6 * a.share, [], []
+                for _ in range(5):  # fresh force
+                    F = F + batch()[5] / 5
+                continue
         mc *= np.exp(0.3 * (ac - 0.65))
         t1 = time.time()
         F = a.mu * F + (1 - a.mu) * g
@@ -178,10 +198,18 @@ if __name__ == '__main__':
         M = (D + np.float32(a.soft * unit + max(gain, 0)) * S) / np.float32(W[0])
         M /= sc.astype(np.float32)[:, None]
         M /= sc.astype(np.float32)
-        M[np.diag_indices(P)] += np.float32(a.damp * np.median(np.diag(M)))
         if P < 4000:
             M = M.astype(float)
-        q = sl.cho_solve(sl.cho_factor(M, lower=True, overwrite_a=True, check_finite=False), (F / sc).astype(M.dtype)) / sc
+        dg = np.diag(M).copy()
+        for own in (1e-5, 1e-4, 1e-3, 1e-2):  # numbers that nearly do the same thing leave the matrix singular in single precision, more so at high density
+            M[np.diag_indices(P)] = dg * M.dtype.type(1 + own) + M.dtype.type(a.damp * np.median(dg))
+            try:
+                q = sl.cho_solve(sl.cho_factor(M, lower=True, check_finite=False), (F / sc).astype(M.dtype)) / sc
+                break
+            except np.linalg.LinAlgError:
+                print(f'{it} matrix singular with a damping of {own:g} of the diagonal', flush=True)
+        else:
+            raise SystemExit('the curvature matrix stays singular')
         gain = float(F @ q)
         size = np.sqrt(max(0, q @ (S @ q.astype(np.float32)) / W[0]))
         lr = min(a.share, a.clip / size)
