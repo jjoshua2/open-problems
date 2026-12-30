@@ -1,0 +1,38 @@
+{
+  "dims": {
+    "4": [
+      4,
+      6,
+      16,
+      24,
+      36
+    ],
+    "3": [
+      3,
+      3,
+      9,
+      9,
+      9
+    ],
+    "2": [
+      2,
+      1,
+      4,
+      2,
+      1
+    ]
+  },
+  "proposed_count": 589113,
+  "proof_count": 894000,
+  "largest": 236196,
+  "maximum_sparse_raw": 4960116,
+  "source_rows": [
+    "Holstein/chain_12_P_e4_w1_g1",
+    "Holstein/chain_16_O_e4_w1_g1",
+    "Holstein/chain_16_P_e4_w1_g1",
+    "Holstein/chain_24_O_e4_w1_g1",
+    "Holstein/chain_24_P_e4_w1_g1",
+    "Holstein/chain_60_O_e4_w1_g1"
+  ],
+  "bound": "-239/20"
+}

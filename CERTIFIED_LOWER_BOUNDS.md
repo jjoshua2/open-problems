@@ -9283,3 +9283,16 @@ Verified total ground [−10.291988663598,−10.291988663597]t, both endpoints s
 | Hubbard/square_576_P_252_8_t12_-0.2 | -0.813158 t | -468.379008 | HUB-RANGE-2 `n9_U8_tm02` | ready |
 | Hubbard/square_1024_P_448_8 | -0.816956 t | -836.562944 | HUB-RANGE-2 `w9_U8` | ready |
 | Hubbard/square_1024_P_448_8_t12_-0.2 | -0.814396 t | -833.941504 | HUB-RANGE-2 `n9_U8_tm02` | ready |
+
+## Full-oscillator spinful four-window local lower (December 30 UTC)
+
+Independent exact all fifteen local sectors and six global covers, common strict lower −239/20t; +.05t each over previous −12. No O12 change. No new upper, ground equality, TDL or official score. [Proof](research/certified-Holstein-spinful-four-window-full-tail/RESULT.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Holstein/chain_12_P_e4_w1_g1 | -239/20 t, total | -239/20 | HOL-WEIGHTED-FOUR-WINDOW-TAIL | ready; strict independently verified full-oscillator weighted local lower |
+| Holstein/chain_16_O_e4_w1_g1 | -239/20 t, total | -239/20 | HOL-WEIGHTED-FOUR-WINDOW-TAIL | ready; strict independently verified full-oscillator weighted local lower |
+| Holstein/chain_16_P_e4_w1_g1 | -239/20 t, total | -239/20 | HOL-WEIGHTED-FOUR-WINDOW-TAIL | ready; strict independently verified full-oscillator weighted local lower |
+| Holstein/chain_24_O_e4_w1_g1 | -239/20 t, total | -239/20 | HOL-WEIGHTED-FOUR-WINDOW-TAIL | ready; strict independently verified full-oscillator weighted local lower |
+| Holstein/chain_24_P_e4_w1_g1 | -239/20 t, total | -239/20 | HOL-WEIGHTED-FOUR-WINDOW-TAIL | ready; strict independently verified full-oscillator weighted local lower |
+| Holstein/chain_60_O_e4_w1_g1 | -239/20 t, total | -239/20 | HOL-WEIGHTED-FOUR-WINDOW-TAIL | ready; strict independently verified full-oscillator weighted local lower |

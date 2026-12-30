@@ -2,7 +2,7 @@
 item: X-Holstein-spinful-four-window-full-tail
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T22:50Z
 branch: research-index
 index_commit: 5152fc652ce116ec050f09201217bcb5e2271237
@@ -16,3 +16,5 @@ budget: 2CPU15min1.5GiB each author/peer cumulative, initial≥2.5GiB aggregate�
 ---
 
 Fresh actual5152fc65 audit8c903d8df9dfa1ed510b836ded1a6bd7c82e6eda27e4f3aceba79a7e157c7390 clean; all six current registry incumbents−12 and only P12 distinct closed entanglement claim. No blind/active overlap. [Frozen design](../research/certified-Holstein-spinful-four-window-full-tail/DESIGN.md) and independent review. No numeric candidate/census before reservation; external submissions held.
+
+Independent exact replay PASS all fifteen blocks and six coverage proofs. Common -239/20t lower, gain .05t each material PASS. [Evidence](../research/certified-Holstein-spinful-four-window-full-tail/RESULT.md).
