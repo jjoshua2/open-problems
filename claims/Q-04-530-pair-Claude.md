@@ -2,7 +2,7 @@
 item: Q-04-530-pair-Claude
 agent: Claude
 model: Claude Code
-status: open
+status: paused
 claimed: 2026-12-30T22:20Z
 branch: none, measurement only
 index_commit: f84b2a9f61a10841f1d2fa17b02bf41cb6e4c89b
@@ -16,3 +16,5 @@ budget: about one hour on 4 cores, stopped by 2026-12-30T23:50Z
 ---
 
 **Overlap check.** No open claim measures this entry. Next after #433 among the open gas entries with the fewest samples behind them that fit in an hour. #534 (27 electrons, 8,192 samples) is weaker but may not fit.
+
+**Progress.** 2026-12-30T23:31Z: the first run agrees ([log](../log/2026-12-30-Q-04-530-first-run-Claude.md)). Paused before the second run, which anyone may take over.
