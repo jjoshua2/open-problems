@@ -1,0 +1,198 @@
+{
+  "model": "Hubbard",
+  "lattice": "square",
+  "n_sites": 36,
+  "boundary": "PA",
+  "params": {
+    "Nf": 18,
+    "U": 2
+  },
+  "instance_id": "Hubbard/square_36_PA_18_2",
+  "rows": [
+    {
+      "energy": -43.4844,
+      "sigma": 0.0036,
+      "energy_variance": null,
+      "dof": 36,
+      "einf": 18,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "HFDS",
+      "method_detail": "8 hidden fermions, full hidden sub-matrix, α = 78",
+      "method_as_published": "VMC Hidden Fermion Determinant State Ansatz (N_hidden = 8, fully parametrized hidden sub-matrix, hidden-unit density alpha = 78)",
+      "family": "backflow / Pfaffian",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz; energy is a strict upper bound (assigned during source verification)",
+      "reference": "Robledo Moreno, Carleo, Georges & Stokes, Fermionic wave functions from neural-network constrained hidden states, Proc. Natl. Acad. Sci. U.S.A. 119, e2122059119 (2022), arXiv:2111.10420, doi:10.1073/pnas.2122059119",
+      "peer_reviewed": true,
+      "source": "sweep-worklist-2026-09-15",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-09-15",
+        "method": "PNAS supplementary PDF (via Europe PMC, PMC9371695) extracted locally, cross-read against the arXiv version; no LLM transcription",
+        "reported_as": "-1.2079(1) per site, no variance",
+        "note": "PNAS SI Table 5 (identical to arXiv SI Table V), \"Variational energy per site in the L x L Hubbard model at half filling with periodic boundary conditions along one of the sides of the square and anti-periodic boundary conditions along the other side\", row L = 6, column U = 2. SI Sec. 6: N_hidden = 8, alpha = 78 for 6x6; no projection or constraint stated, nor what the error bar is. Column alignment checked: the VarBench HFDS rows for 6x6 at U = 4, 6, 8 and 8x8 at U = 2, 4, 8 match the printed digits. As a total, -43.4844 sits 3.4e-4 (relative) above the sign-free AFQMC value -43.499(2) for this lattice (Qin, Shi & Zhang, PRB 94, 085103 (2016), Table IV, PBC-APBC) and above the non-interacting bound -59.712813.",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-09-29",
+          "scope": "value",
+          "method": "arXiv:2111.10420v2 PDF (shared cache 2111.10420v2.pdf, re-extracted as sources/vp16_2111.10420v2.{layout,plain}.txt, pypdf layout + plain) and the PNAS SI PDF pnas.2122059119.sapp.pdf (re-extracted as sources/vp16_pnas.2122059119.sapp.{layout,plain}.txt)",
+          "location": "arXiv v2 SI Table V (p. 21) and PNAS SI Table 5, row L = 6, column U = 2",
+          "reported_as": "-1.2079(1) (energy per site, units of t)",
+          "conversion": "-1.2079 x 36 = -43.4844; sigma 0.0001 x 36 = 0.0036",
+          "note": "Record row (best variational bound; the instance record is the sign-free AFQMC -43.499(2)). Energy, sigma, lattice 6x6, boundary PA, half filling N_up = N_dn = 18 (zero magnetization), U = 2 with plain U n_up n_dn (einf 18 consistent), bound_type variational, own computation, peer reviewed (PNAS) all agree. Sits 0.0146 above AFQMC -43.499(2), as a bound must. Duplicate check: the instance's only other variational row, VarBench -76.162 (flag wrong-instance), is the 8x8 U = 2 upload (-76.162/64 = -1.190031 = Table V L = 8 cell -1.1900(2)), not this number; no duplicate.",
+          "source_entry": "VP16-heisenberg-hubbard-j1j2-tfising#0 (qmbl-verify 2026-09-29)"
+        },
+        "journal_read": {
+          "checked_on": "2026-10-15",
+          "scope": "value",
+          "method": "PNAS SI (publisher file via PMC9371695), sources/journal/pnas119-e2122059119-supp.pdf, sha256 c6e62d9c, pypdf layout; main text from the PMC full text; pnas.org PDF HTTP 403; arXiv:2111.10420v2 SI Table V compared: identical",
+          "location": "SI Table 5, row L = 6, column U = 2",
+          "reported_as": "-1.2079(1)",
+          "conversion": "-1.2079 x 36 = -43.4844; sigma 1e-4 x 36 = 0.0036",
+          "note": "Record row read hardest: 6 x 6, periodic x antiperiodic (PA), half filling (N_up = N_dn = 18), U = 2 with plain U n_up n_dn (Eq. 1, so no constant shift; einf 18 = U N/4 consistent), N_hidden = 8, alpha = 78, variational, own computation, peer reviewed. Duplicate check: the instance's other HFDS row -76.162 (VarBench, 'N_hidden = 16') is the 8 x 8 U = 2 total (-1.1900 x 64 = -76.16), a known misfiled VarBench row, not a duplicate of this one.",
+          "source_entry": "JP12-heisenberg-j1j2-hubbard-tv-tfising#11"
+        }
+      },
+      "artifacts": {
+        "libraries": [
+          {
+            "name": "NetKet",
+            "version": null,
+            "url": "https://www.netket.org/"
+          }
+        ],
+        "libraries_read_from": {
+          "quote": "We use the Python library NetKet45 for the implementation (see the SI36 for details), where gradients of the wave function amplitudes with respect to the variational parameters are computed by the so called automatic differentiation implemented in the Python library Jax46.",
+          "location": "arXiv:2111.10420 (sources/2111.10420.txt), Sec. II, subsection 'Parametrized constraint function, practical implementation' (VMC of the hidden fermion determinant state); SI Appendix G describes the NetKet implementation",
+          "checked_on": "2026-10-22",
+          "pass": "passes/code/libraries-2026-10-22.json"
+        }
+      }
+    },
+    {
+      "energy": -43.499,
+      "sigma": 0.002,
+      "energy_variance": null,
+      "dof": 36,
+      "einf": 18,
+      "v_score": null,
+      "method": "AFQMC",
+      "ansatz": null,
+      "method_detail": "Δτ = 0.01",
+      "method_as_published": "AFQMC, sign-problem-free at half filling (tau = 0.01, Trotter error below the statistical error)",
+      "family": "AFQMC / GFMC",
+      "bound_type": "exact",
+      "bound_type_reason": "sign-problem-free AFQMC at half filling on a bipartite lattice; the paper states the results are numerically exact (RULES.md 4)",
+      "reference": "Qin, Shi & Zhang, Benchmark study of the two-dimensional Hubbard model with auxiliary-field quantum Monte Carlo method, Phys. Rev. B 94, 085103 (2016), arXiv:1605.09421",
+      "peer_reviewed": true,
+      "source": "exact-2026-09-15",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-09-15",
+        "method": "arXiv PDF extracted locally with pypdf in layout mode, E rows of Table IV parsed by column position; no LLM transcription",
+        "reported_as": "E = -43.499(2) (total), 6 x 6, U = 2, PBC-APBC",
+        "note": "Table IV, \"Total ground state energy (E) ... in the Hubbard model at half-filling, for U = 2, 4, 6, 8 ... for both PBC and PBC-APBC. Statistical errors are on the last digit.\" Row 6 x 6, column U = 2 PBC-APBC. Half filling: N_up = N_dn = 18. Cross-checks: the 8 x 8 PBC values at U = 4 and 8 agree with VarBench's own AFQMC exact rows to 1.3 sigma, and the 8 x 8, 10 x 10 and 12 x 12 PBC U = 8 values with the AFQMC references quoted by arXiv:2507.02644 (Table S1) to the printed digits.",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-09-29",
+          "scope": "value",
+          "method": "arXiv:1605.09421v2 PDF, pypdf 6.19.0 layout mode, Table IV parsed by column position; cross-read against the v1 PDF (layout mode) and the v2 arXiv HTML table cells (node); no LLM transcription",
+          "location": "Appendix (Finite-size data at half-filling), Table IV, row 6 x 6 E, column U = 2 PBC-APBC, p. 14",
+          "reported_as": "-43.499(2) (total ground state energy, units of t; \"Statistical errors are on the last digit\")",
+          "conversion": "stored as printed (total): energy -43.499; sigma 2 x 1e-3 = 0.002",
+          "note": "Value, sigma, cluster (6 x 6, N = 36), boundary (PBC-APBC = periodic x, antiperiodic y = VarBench PA), filling (half filling, N_up = N_dn = 18), U = 2, t = 1 and bound_type (sign-free ground-state AFQMC, tau = 0.01, stated numerically exact -> exact (stochastic)) agree with the source; Hamiltonian identical to VarBench's (no constant shift); dof 36 = N_up + N_dn and einf 18 = U N_up N_dn / N; own computation, peer reviewed (PRB 94, 085103). Same cell in v1 PDF, v2 PDF and v2 HTML. Table row check: E - (P + K) = 0.001 (P = 14.357(1), K = -57.857(4), 0.22 sigma). No other row on the instance carries this number (no duplicate).",
+          "source_entry": "VP3-arxiv-1605-09421#40 (qmbl-verify 2026-09-29)"
+        },
+        "journal_read": {
+          "checked_on": "2026-10-15",
+          "scope": "value",
+          "method": "journal PDF (PRB 94, 085103) and arXiv:1605.09421v2 PDF, both pypdf layout mode, Table IV E rows parsed by column position with node; no LLM transcription",
+          "location": "Appendix (Finite-size data at half-filling), Table IV, p. 085103-11, row 6 x 6 E, column U = 2 PBC-APBC",
+          "reported_as": "-43.499(2) (total ground-state energy, units of t; \"Statistical errors are on the last digit and are indicated in parenthesis\")",
+          "conversion": "stored as printed (total): energy -43.499; sigma 0.002",
+          "version_read": "published PDF Phys. Rev. B 94, 085103 (2016) (published 4 Aug 2016), sources/journal/prb94-085103.pdf, sha256 3e2a87a9; no Supplemental Material listed on the APS abstract page; compared with arXiv:1605.09421v2 (sources/arxiv-1605.09421/latest.pdf, sha256 227f31f5)",
+          "note": "Journal and arXiv v2 print the same cell (-43.499(2)); no difference between versions. Hamiltonian Eq. (1) H = -t sum (c+c + H.c.) + U sum n_up n_dn, no constant shift (same as VarBench). 6 x 6 square, N = 36, PBC-APBC = periodic along x, antiperiodic along y (Sec. IV A) = QMBL PA, half filling N_up = N_dn = 18 (spin-balanced, n = 1), U = 2. Sign-free ground-state AFQMC, tau = 0.01 with Trotter error below the statistical error (Sec. II B), stated numerically exact at half filling (Sec. IV) -> exact (stochastic) with sigma. Own computation; peer reviewed, reference string correct. dof 36, einf 18 = U N/4 consistent. No duplicate: no other row on the instance carries this number.",
+          "source_entry": "JP3-arxiv-1605-09421#40"
+        }
+      },
+      "compute": {
+        "parameters": null,
+        "gpu_hours": null,
+        "device": "XSEDE resources (most calculations); Oak Ridge Leadership Computing Facility (earlier calculations); College of William and Mary facilities (acknowledgement only, no machine or processor named)",
+        "n_devices": null,
+        "samples": null,
+        "wall_clock": null,
+        "cpu_core_hours": null,
+        "bond_dimension": null,
+        "iterations": null,
+        "reported_as": "We typically choose tau = 0.01 in this work, with which we have verified that the Trotter error is below the targeted statistical errors. || In this section, we present results at half-filling. As mentioned, the AFQMC results are numerically exact, as the sign problem is absent because of the particle-hole symmetry. We use a combination of the path-integral approach [40] and the random walk approach [25]. || In this work, we use a special form of the generalized Hartree-Fock (GHF) [34] wave function as TWF in the AFQMC calculations. This will increase the computation time by a factor of 2 to 4 in different portions of algorithm, because now the Slater determinant of up and down spin are coupled. || Earlier calculations were carried out at the Oak Ridge Leadership Computing Facility at the Oak Ridge National Laboratory. Most of the calculations were carried out at the Extreme Science and Engineering Discovery Environment (XSEDE), which is supported by National Science Foundation Grant No. ACI-1053575, and the computational facilities at the College of William and Mary.",
+        "source": "Sec. II B (Trotter step); Sec. IV Results at half filling; Sec. III B (GHF trial wave function); Acknowledgments; energies from Appendix Table IV, arXiv:1605.09421 (compute pass 2026-09-16)",
+        "scope": "paper",
+        "confidence": "low",
+        "note": "Half-filling AFQMC data of Appendix Table IV (PBC and PBC-APBC, 4x4 to 16x16, U = 2-8). No walker counts, projection times, sample/block counts, core counts, core-hours or wall-clock are stated anywhere for these runs; the only quantitative method setting is the Trotter step tau = 0.01 (with a tau -> 0 extrapolation used only for the TABC data). The GHF trial-wave-function remark is a relative cost (factor 2-4 in computation time), not an absolute one."
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "checked_on": "2026-09-15",
+      "method": "table harvest of cached arXiv sources (match_tables.mjs --all), every matched paper read for this instance",
+      "screened": [
+        "arXiv:2502.17144",
+        "arXiv:2506.08329",
+        "arXiv:2507.10705",
+        "arXiv:2511.07566",
+        "arXiv:2511.12551",
+        "arXiv:2606.00924"
+      ],
+      "found": 0,
+      "note": "Only papers whose tables matched the instance by size were read; not a citation screen."
+    },
+    {
+      "checked_on": "2026-09-15",
+      "method": "citation screen of Robledo Moreno et al. 2022 (PNAS, HFDS): citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+      "screened_count": 29,
+      "found": 0,
+      "note": "142 citing works, 118 on arXiv, 118 fetched; 29 read in full, 89 excluded by a text filter (no energy to four decimals, or no QMBL model named)."
+    },
+    {
+      "checked_on": "2026-11-11",
+      "method": "table harvest of cached arXiv sources (match_tables.mjs --all), every matched paper read for this instance",
+      "screened": [
+        "arXiv:2610.30321",
+        "arXiv:2611.04333",
+        "arXiv:2111.10420",
+        "arXiv:2606.00924",
+        "arXiv:2210.05871"
+      ],
+      "found": 1,
+      "note": "Only papers whose tables matched the instance by size were read; not a citation screen. Energies from: arXiv:2111.10420."
+    },
+    {
+      "checked_on": "2026-11-11",
+      "method": "citation screen of ketboard-hubbard: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+      "screened": [
+        "arXiv:2610.30321",
+        "arXiv:2611.04333",
+        "arXiv:2111.10420",
+        "arXiv:2606.00924",
+        "arXiv:2210.05871"
+      ],
+      "found": 1,
+      "note": "5 citing works, 5 on arXiv, 5 fetched; 5 read in full, 0 excluded by a text filter (no energy to four decimals, or no QMBL model named). Energies from: arXiv:2111.10420."
+    },
+    {
+      "checked_on": "2026-11-26",
+      "method": "table harvest of cached arXiv sources (match_tables.mjs --all), every matched paper read for this instance",
+      "screened": [
+        "arXiv:2611.26604",
+        "arXiv:2611.16430",
+        "arXiv:2506.08329",
+        "arXiv:2602.02665"
+      ],
+      "found": 0,
+      "note": "Only papers whose tables matched the instance by size were read; not a citation screen."
+    }
+  ]
+}
