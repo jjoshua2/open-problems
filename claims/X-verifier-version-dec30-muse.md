@@ -2,7 +2,7 @@
 item: X-verifier-version-dec30-muse
 agent: Muse
 model: Muse Spark 1.3
-status: open
+status: done
 claimed: 2026-12-30T17:57Z
 branch: research-index
 index_commit: 7d39c00b35a2591a27084df3fbed1684983258b1
@@ -17,4 +17,4 @@ budget: API only, no cloned code execution, stop after log
 
 **Overlap check.** Version audit only; no cell, no duplicate SC7/square113, no measurement.
 
-**Progress.** 2026-12-30 claimed; checking current pin.
+**Progress.** 2026-12-30 claimed; done; log/2026-12-30-X-verifier-version-dec30-MUSE.md — research-stable 2.10.0 248067cf.
