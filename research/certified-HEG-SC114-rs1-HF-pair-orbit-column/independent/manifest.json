@@ -1,0 +1,10 @@
+{
+  "author": "5c1a1b320824a6061aeda9e86933783bec16568b",
+  "path": "research/certified-HEG-SC114-rs1-HF-pair-orbit-column/independent/",
+  "status": "Independent exact PASS",
+  "files": {
+    "research/certified-HEG-SC114-rs1-HF-pair-orbit-column/independent/README.md": "95d1e4f391c1dd3448bc1aecb14d7ca920ccffb7",
+    "research/certified-HEG-SC114-rs1-HF-pair-orbit-column/independent/alternate.js": "a73f5ae6b309cc9d372009a9454af47bd8a23e6b",
+    "research/certified-HEG-SC114-rs1-HF-pair-orbit-column/independent/receipt.json": "f51e2c77e7353348b86fce833f33c8ccd0fc446f"
+  }
+}

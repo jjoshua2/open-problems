@@ -1,0 +1,132 @@
+{
+  "status": "AUTHOR exact larger-shell pair-orbit compression PASS, independent peer required",
+  "claim": "8f7726a371047ecb46de300df2eaf1ab6f4fcb05",
+  "files": {
+    "research/certified-HEG-SC114-rs1-HF-pair-orbit-column/hist/same-00.json": "0df175f9409695440c692952442e52d16eb9f479",
+    "research/certified-HEG-SC114-rs1-HF-pair-orbit-column/hist/same-01.json": "886518a5d369f6a9113df972a4d496c653545f97",
+    "research/certified-HEG-SC114-rs1-HF-pair-orbit-column/hist/same-02.json": "877655ea8651b1e54a3a6bbb4044490f48445b1c",
+    "research/certified-HEG-SC114-rs1-HF-pair-orbit-column/hist/same-03.json": "7ec5bacd0b35aaefcab8f077522e0fcb74ef845c",
+    "research/certified-HEG-SC114-rs1-HF-pair-orbit-column/hist/same-04.json": "e72588365881022d333b89be74a0a263f32e3a1a",
+    "research/certified-HEG-SC114-rs1-HF-pair-orbit-column/hist/same-05.json": "d5c5ffee351e10f5cbc670b1bf3ba73141d448a3",
+    "research/certified-HEG-SC114-rs1-HF-pair-orbit-column/hist/same-06.json": "2dd8a3d9a1ac3ecbee75735b6044fb671cd017b3",
+    "research/certified-HEG-SC114-rs1-HF-pair-orbit-column/hist/same-07.json": "ff6341ba9ecd0f839cd362bc6f6b3d0469391cc0",
+    "research/certified-HEG-SC114-rs1-HF-pair-orbit-column/hist/same-08.json": "67e85a8fc1e6a9be146b4416c65514c3a331ac5c",
+    "research/certified-HEG-SC114-rs1-HF-pair-orbit-column/hist/same-09.json": "d71c2cd21995727a12e6579a739cd1aabd544b4c",
+    "research/certified-HEG-SC114-rs1-HF-pair-orbit-column/hist/same-10.json": "43dd9b42ad4ccd66d069a5fa261755ebb2889981",
+    "research/certified-HEG-SC114-rs1-HF-pair-orbit-column/geometry-orbits.json": "a0bfa28982346231d09cee6826ad8ff5a397cf28",
+    "research/certified-HEG-SC114-rs1-HF-pair-orbit-column/R2-control.json": "8212a49161cda7d3beb88ac6a60efd6cb499b5fb",
+    "research/certified-HEG-SC114-rs1-HF-pair-orbit-column/hist/large-direct-counts.json": "f2e6fbbbc0e1050e842668e42f9661dec208e9da",
+    "research/certified-HEG-SC114-rs1-HF-pair-orbit-column/README.md": "ec669638b5b20a8f72d3d830a66438d04ce91f50",
+    "research/certified-HEG-SC114-rs1-HF-pair-orbit-column/verify.js": "78a7cb76bf95daa8eea3eeb12e468209da728948",
+    "research/certified-HEG-SC114-rs1-HF-pair-orbit-column/rows.json": "94cc1ff178751d7acb7438f424de4acac95181b6",
+    "research/certified-HEG-SC114-rs1-HF-pair-orbit-column/source-receipt.json": "04e1ad10171c34f35275f5094c37e516ae6b698c"
+  },
+  "source": {
+    "claim": "8f7726a371047ecb46de300df2eaf1ab6f4fcb05",
+    "claimBlob": "9cfaa9618617b5dd2e2c4c868cad2bc84dbaa196",
+    "preclaim": "d3fb441c5d41da1169f4159a032609adfbab900b",
+    "officialRepo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "sourceCommit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sourcePath": "data/HEG3D/sc_114_P_57_57_1.json",
+    "pin": "58f9a9ebcf95cad018f08f8714c6eb452812a334",
+    "main": "58f9a9ebcf95cad018f08f8714c6eb452812a334",
+    "bytesEqual": true,
+    "priorDepletionPeer": "33b611d92e69634fae2c38b732f0d448146460d4",
+    "priorMeanPeer": "2eed6a99e1d4b75dff6af58ef847c8ddd6c9783f",
+    "priorSC38Peer": "8185febbf4c64b1dbc5ad81593eff6264d0c0959",
+    "priorEnergyPeer": "0dd0e0baa47e4aa58f4c2040a4bd7a2852b80d76",
+    "upperLedger": "7f557519e412521c1c0fcc16d86d812ca43c513c",
+    "histChunks": [
+      {
+        "file": "hist/same-00.json",
+        "sha": "0df175f9409695440c692952442e52d16eb9f479",
+        "start": 0,
+        "count": 4000
+      },
+      {
+        "file": "hist/same-01.json",
+        "sha": "886518a5d369f6a9113df972a4d496c653545f97",
+        "start": 4000,
+        "count": 4000
+      },
+      {
+        "file": "hist/same-02.json",
+        "sha": "877655ea8651b1e54a3a6bbb4044490f48445b1c",
+        "start": 8000,
+        "count": 4000
+      },
+      {
+        "file": "hist/same-03.json",
+        "sha": "7ec5bacd0b35aaefcab8f077522e0fcb74ef845c",
+        "start": 12000,
+        "count": 4000
+      },
+      {
+        "file": "hist/same-04.json",
+        "sha": "e72588365881022d333b89be74a0a263f32e3a1a",
+        "start": 16000,
+        "count": 4000
+      },
+      {
+        "file": "hist/same-05.json",
+        "sha": "d5c5ffee351e10f5cbc670b1bf3ba73141d448a3",
+        "start": 20000,
+        "count": 4000
+      },
+      {
+        "file": "hist/same-06.json",
+        "sha": "2dd8a3d9a1ac3ecbee75735b6044fb671cd017b3",
+        "start": 24000,
+        "count": 4000
+      },
+      {
+        "file": "hist/same-07.json",
+        "sha": "ff6341ba9ecd0f839cd362bc6f6b3d0469391cc0",
+        "start": 28000,
+        "count": 4000
+      },
+      {
+        "file": "hist/same-08.json",
+        "sha": "67e85a8fc1e6a9be146b4416c65514c3a331ac5c",
+        "start": 32000,
+        "count": 4000
+      },
+      {
+        "file": "hist/same-09.json",
+        "sha": "d71c2cd21995727a12e6579a739cd1aabd544b4c",
+        "start": 36000,
+        "count": 4000
+      },
+      {
+        "file": "hist/same-10.json",
+        "sha": "43dd9b42ad4ccd66d069a5fa261755ebb2889981",
+        "start": 40000,
+        "count": 3765
+      }
+    ],
+    "replayInputs": [
+      "58f9a9ebcf95cad018f08f8714c6eb452812a334",
+      "5d227d13039c9b7e3a93d0c64b623dcf07508800",
+      "a212cfc50cfa3b5b840256a095de3fcc49025594",
+      "33b611d92e69634fae2c38b732f0d448146460d4",
+      "2eed6a99e1d4b75dff6af58ef847c8ddd6c9783f",
+      "8185febbf4c64b1dbc5ad81593eff6264d0c0959",
+      "0dd0e0baa47e4aa58f4c2040a4bd7a2852b80d76",
+      "0df175f9409695440c692952442e52d16eb9f479",
+      "886518a5d369f6a9113df972a4d496c653545f97",
+      "877655ea8651b1e54a3a6bbb4044490f48445b1c",
+      "7ec5bacd0b35aaefcab8f077522e0fcb74ef845c",
+      "e72588365881022d333b89be74a0a263f32e3a1a",
+      "d5c5ffee351e10f5cbc670b1bf3ba73141d448a3",
+      "2dd8a3d9a1ac3ecbee75735b6044fb671cd017b3",
+      "ff6341ba9ecd0f839cd362bc6f6b3d0469391cc0",
+      "67e85a8fc1e6a9be146b4416c65514c3a331ac5c",
+      "d71c2cd21995727a12e6579a739cd1aabd544b4c",
+      "43dd9b42ad4ccd66d069a5fa261755ebb2889981",
+      "a0bfa28982346231d09cee6826ad8ff5a397cf28",
+      "8212a49161cda7d3beb88ac6a60efd6cb499b5fb",
+      "f2e6fbbbc0e1050e842668e42f9661dec208e9da"
+    ]
+  },
+  "readback": true
+}

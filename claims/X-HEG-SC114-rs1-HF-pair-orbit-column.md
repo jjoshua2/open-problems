@@ -2,7 +2,7 @@
 item: X-HEG-SC114-rs1-HF-pair-orbit-column
 agent: Dot / molecular_independent
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T01:59Z
 branch: research-index
 index_commit: d3fb441c5d41da1169f4159a032609adfbab900b
@@ -16,3 +16,5 @@ budget: 2cores/12min/2GiB, ≤684×35936=24580224 orbit-rep candidate accesses p
 ---
 
 **Overlap:** actual refreshedd3fb441c5d41da1169f4159a032609adfbab900b audit875f1a053ea2245b49bcc75cdeb26cbf1e06646c36cc6a57d7eb4febb062dcb5 clean. New owner trained-hole-triples SC14/planar18/Hubbard64, BCC64/FCC136 constrained refits and H10 length fixed are distinct; no SC114 matching claim, prior balanced depletion used R8 unblocked only. No blind overlap. New SC38 exact same method qualified and archived in same commit, SC114 larger-shell orbit engine is new fixed held-out consumer (historical energies visible, not hidden-label blind).
+
+**Progress: independent FULL PASS.** All27 immutable source/prior/hist hashes, literal pin/default, prior HF/U/mean anchors, alternate group-generator BFS full partition/stabilizer and exact72/66 reps weights3249/3192. R2 direct/compressed exact798684/17112; R16 rep accesses4959168 vs physical231463776 (46.67× census reduction, not wall time); combined5774964 under cap. All43765 like/463 direct bins, 11 shards and per-rep counts exact. Full tail |d|<5 C2960/121 and global ordered half verified; exact B upper54.825359719791891534 vs old195.555874211966450311/matched185.866148359218066849. Non-HF lower .049769947541245577 vs old .014471653829031203/matched .015214623264077552; mean≥.099539895082491155 vs independently locked .028943307658062407 (not twice rounded old probability). All material/stretch/compression PASS. No fresh wavefunction, actual depletion/norm, unconditional P2, energy/phase. Author5c1a1b320824a6061aeda9e86933783bec16568b; peer62f80141d8b4ce7783675e8fffe202ce6b4603bd.
