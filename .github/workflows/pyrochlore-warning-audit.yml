@@ -1,0 +1,26 @@
+name: Check the 96-site archive and retain warnings
+on:
+  push:
+    branches: [research/pyrochlore-size-refit]
+    paths: ['research/pyrochlore-size-refit/review_warning.py']
+permissions:
+  actions: read
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: research/pyrochlore-size-refit
+      - name: Download the public evidence from run 52819291578
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/jjoshua2/open-problems/actions/artifacts/18284076357/zip > "$RUNNER_TEMP/public.zip"
+      - name: Check inputs and both warning cards
+        run: |
+          cd research/pyrochlore-size-refit
+          python3 review_warning.py "$RUNNER_TEMP/public.zip"
