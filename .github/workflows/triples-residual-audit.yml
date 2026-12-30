@@ -1,0 +1,40 @@
+name: Audit stored residual experiments
+on:
+  push:
+    branches: [research/triples-residual]
+    paths: ['research/triples-residual/audit.py','log/2026-12-30-X-triples-residual-Codex.md']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            library
+            data
+            audit
+            claims
+            log
+            research/triples-residual/
+            research/trained-hole-triples/
+      - name: Reconcile frozen comparisons and verify package digests
+        run: |
+          cd research/triples-residual/
+          python3 -m compileall -q .
+          python3 audit.py
+      - name: Check assignment and research record
+        run: |
+          python3 library/triage.py --check-claim claims/X-triples-residual.md
+          if test -f log/2026-12-30-X-triples-residual-Codex.md; then
+            python3 library/triage.py --check log/2026-12-30-X-triples-residual-Codex.md --claim claims/X-triples-residual.md
+          fi
+      - name: Review standing evidence
+        run: |
+          python3 library/audit_evidence.py > evidence-review.txt
+          head -15 evidence-review.txt
+          python3 library/triage.py --audit > index-review.txt
+          head -12 index-review.txt
