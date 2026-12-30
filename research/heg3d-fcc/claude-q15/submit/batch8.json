@@ -18,8 +18,8 @@
    "system": "Capped three-body Slater-Jastrow-backflow (Claude Code)",
    "energy": "-0.00766781",
    "sha256": "7feadae4cd58513cd8b7a094affce98e5e2933706c6d30437946327d5dc6ea51",
-   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/6f3e94c99411fd4470bd87ec4e9bb01d5bbb278d/research/heg3d-fcc/claude-q15/entries/fcc_188_P_141_47_100/params.npz",
-   "code": "https://github.com/jjoshua2/open-problems/tree/6f3e94c99411fd4470bd87ec4e9bb01d5bbb278d/research/heg3d-fcc/claude-q15/entries/fcc_188_P_141_47_100"
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/c57cfc0138cf5070e09eed8370b0036f3a602cc7/research/heg3d-fcc/claude-q15/entries/fcc_188_P_141_47_100/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/c57cfc0138cf5070e09eed8370b0036f3a602cc7/research/heg3d-fcc/claude-q15/entries/fcc_188_P_141_47_100"
   },
   {
    "group": "others",
