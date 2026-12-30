@@ -9,9 +9,14 @@ from pyscf import fci, scf
 from transfer import NE, jobs, setup, translated, integrals
 
 
-def check(n, r, b, full=False):
+def check(n, r, b, full=False, mode="aligned"):
     start = time.process_time()
     m, D, U, ci, info = setup(n, r, b)
+    if mode == 'direct':
+        U = np.eye(n)
+    elif mode != 'aligned':
+        from weight import rotation
+        U = rotation(m, D, U, ci, info, mode)
     ao = m.intor('int2e', aosym='s8') if full else translated(m)
     h, v = integrals(m, D @ U, ao)
     del ao
@@ -35,13 +40,17 @@ def check(n, r, b, full=False):
     edet = (m.energy_nuc() + (P*(h + .5*J - .25*K)).sum())/n
     rows = {x['instance']: x for x in map(json.loads, open('predictions.jsonl'))}
     ref = rows[info['instance']]
-    result = dict(instance=info['instance'], full_ao=full, energy=e, det=edet,
-                  err=e-ref['aligned'], det_err=edet-ref['det'], cpu=time.process_time()-start)
+    if mode not in ('direct', 'aligned'):
+        ref = next(x for x in map(json.loads, open('weighted.jsonl')) if x['instance']==info['instance'])
+    result = dict(instance=info['instance'], full_ao=full, mode=mode, energy=e,
+                  err=e-ref[mode], cpu=time.process_time()-start)
+    if mode == 'aligned':
+        result.update(det=edet, det_err=edet-ref['det'])
     print(json.dumps(result, allow_nan=False), flush=True)
-    assert max(abs(result[k]) for k in ('err', 'det_err')) < 1.e-9
+    assert max(abs(result['err']), abs(result.get('det_err', 0))) < 1.e-9
 
 
 if __name__ == '__main__':
     j = int(sys.argv[1]), float(sys.argv[2]), sys.argv[3]
     assert j in jobs()
-    check(*j, full='--full' in sys.argv)
+    check(*j, full='--full' in sys.argv, mode=sys.argv[4] if len(sys.argv)>4 and not sys.argv[4].startswith('-') else 'aligned')
