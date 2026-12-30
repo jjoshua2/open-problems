@@ -1,0 +1,45 @@
+{
+  "initialAvailable": 4851298304,
+  "minAvailable": 4806909952,
+  "monitoredPeakRSS": 48898048,
+  "childPeakRSSKiB": 47652,
+  "wallSeconds": 2.9200489799986826,
+  "cpus": [
+    2
+  ],
+  "phases": [
+    {
+      "command": [
+        "python3",
+        "prepare.py"
+      ],
+      "exit": 0,
+      "wall": 0.5022503559885081
+    },
+    {
+      "command": [
+        "python3",
+        "propose.py"
+      ],
+      "exit": 0,
+      "wall": 2.2086873759981245
+    },
+    {
+      "command": [
+        "sha256sum",
+        "candidate.json"
+      ],
+      "exit": 0,
+      "wall": 0.10046483999758493
+    },
+    {
+      "command": [
+        "python3",
+        "score.py"
+      ],
+      "exit": 0,
+      "wall": 0.10040889799711294
+    }
+  ],
+  "stop": null
+}

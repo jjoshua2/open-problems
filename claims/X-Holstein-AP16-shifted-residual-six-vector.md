@@ -2,7 +2,7 @@
 item: X-Holstein-AP16-shifted-residual-six-vector
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T21:18Z
 branch: research-index
 index_commit: 43cd9ff847db7aac81957783e6f8a16e26b7398f
@@ -16,3 +16,5 @@ budget: each 1CPU3min256MiB author/independent, aggregate≥1GiB. Same six exact
 ---
 
 Actual preclaim start and audit ca01657b8cbd51387bd9453fea5e8f3083f1f61a76c1bb8b67236b623977c7fa clean (one unrelated FCC claim); no blind row overlap. Prior positive lower and energy upper registered separately. User approved continued combined research; publication held. Independent math PASS with explicit half-tie root condition. [Frozen design](../research/certified-Holstein-AP16-shifted-residual-six-vector/DESIGN.md). No new numerical trial before this reservation.
+
+Independent exact replay PASS; shifted candidate variance PASS V=.1502143934733786t², energy and combined gates NONWIN. Certified upper incumbent unchanged. [Evidence](../research/certified-Holstein-AP16-shifted-residual-six-vector/RESULT.md). Stop this fixed shift; no retune. Separate final constrained blend only.

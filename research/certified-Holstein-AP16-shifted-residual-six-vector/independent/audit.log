@@ -1,0 +1,2 @@
+exact Bareiss interpolation determinant/cofactors, all six simple roots and coefficient intervals PASS [1, 707, -1096, -194, 461, 91]
+exact physical -22.555966728972972 0.1502143934733786 energyGate False varianceGate True stretchVariance True stretchEnergy False
