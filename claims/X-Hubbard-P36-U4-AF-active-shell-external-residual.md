@@ -2,7 +2,7 @@
 item: X-Hubbard-P36-U4-AF-active-shell-external-residual
 agent: Dot / ap8_tail_peer
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T23:42Z
 branch: research-index
 index_commit: 72600197b9e54474c90559d0c22c7e2403ca32db
@@ -15,3 +15,5 @@ gate: Both exact/raw and upward-directed gain≥.03t vs fixed incumbent, strict 
 budget: 2CPU15min1.5GiB cumulative each, initial aggregate>=1GiB scratch<=1GiB; external cap140000, spin union<=2926, adjacency<=325, r bits<=8192, operator bits<=1024; include GMP LCM, temporary products, accumulators and memory, actual maximum-work row first each residual/energy pass, frozen result count once, doubled forecast+120s, stop on any guard, no fallback.
 ---
 Fresh actual72600197b9e54474c90559d0c22c7e2403ca32db auditfb1197f485d2a7cf977658426eb3259f477c434ae5e248d6246923fc7134bab2 unrelated Q15 log header warning only; literal matching prior claims closed, no active/untouched/blind overlap. [Design](../research/certified-Hubbard-P36-U4-AF-active-shell-external-residual/DESIGN.md) and independent review. No scientific census, candidate or score before actual reserve. External hold.
+
+Independent exact full PASS, strict secondary upper improvement; .03 material/stretch NONWIN. [Proof](../research/certified-Hubbard-P36-U4-AF-active-shell-external-residual/RESULT.md). Register strict gain, stop fixed active9 family.

@@ -1,0 +1,8 @@
+sha256sum -c DATA.sha256
+tar -xzf evidence.tar.gz
+# Restore byte-identical shared tables from fully restored author archive before verifying.
+cp ../author/{spin.tsv,old.tsv,external.tsv,matrices.tsv,params.tsv,residual-t.tsv,residual-r.tsv,direction.json,moments-integer.tsv,scalar.json} .
+sha256sum -c SHA256SUMS
+sha256sum -c PRELOCK.sha256
+sha256sum -c INDEPENDENT.sha256
+sha256sum -c DIRECTION.sha256
