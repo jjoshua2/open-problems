@@ -1,0 +1,1545 @@
+From 06444b1c990fe1fc8aa2d8bf56ba9e6c9a78ef63 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 24 Dec 2026 18:49:58 +0000
+Subject: [PATCH 1/3] mps-score for hydrogen in a Gaussian basis: exact
+ two-electron energy, a state's own orbitals
+
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_017G5PMUyFWAf3ELGozeQ1Eu
+---
+ adapters/mps_numpy.py     |   8 +-
+ op_verify.py              |  17 +
+ qrec_verify/chem.py       |  84 ++++-
+ qrec_verify/chem_large.py |   2 +
+ qrec_verify/mps.py        | 110 ++++---
+ qrec_verify/mps_chem.py   | 660 ++++++++++++++++++++++++++++++++++++++
+ tests/test_mps.py         | 135 +++++++-
+ 7 files changed, 968 insertions(+), 48 deletions(-)
+ create mode 100644 qrec_verify/mps_chem.py
+
+diff --git a/adapters/mps_numpy.py b/adapters/mps_numpy.py
+index 9ad06ca..5ac4442 100644
+--- a/adapters/mps_numpy.py
++++ b/adapters/mps_numpy.py
+@@ -53,11 +53,13 @@ def _canon(t: np.ndarray, k: int, n: int, leg_order: str) -> np.ndarray:
+ def write_mps(path: str, tensors, site_order, local_basis: str, *, energy: float | None = None,
+               instance_id: str | None = None, producer: str | None = None, leg_order: str = "lpr",
+               basis_map=None, double_sign: int = 1, quantum_numbers: dict | None = None,
+-              dtype=None) -> str:
++              dtype=None, orbitals=None) -> str:
+     """Write the file. `energy` is the state's energy in QMBL's units (total; spins in Pauli units,
+     i.e. 4 x the S.S total), as the producing code computes it for these tensors; the verifier
+     reports whether it reproduces it. `basis_map[v]` = the code's local index of the format's index
+-    v. `quantum_numbers` (optional dict name -> array) is stored under /quantum_numbers and ignored."""
++    v. `quantum_numbers` (optional dict name -> array) is stored under /quantum_numbers and ignored. `orbitals` (hydrogen in a Gaussian
++    basis): (n_ao, n), column i = orbital i of site_order in pyscf's atomic orbitals, when the state is not
++    written in the verifier's Loewdin orbitals."""
+     import h5py
+     if local_basis not in DIMS:
+         raise ValueError(f"local_basis must be one of {sorted(DIMS)}")
+@@ -96,6 +98,8 @@ def write_mps(path: str, tensors, site_order, local_basis: str, *, energy: float
+         if producer is not None:
+             f.attrs["producer"] = producer
+         f.create_dataset("site_order", data=order)
++        if orbitals is not None:
++            f.create_dataset("orbitals", data=np.asarray(orbitals, dtype=np.float64))
+         g = f.create_group("tensors")
+         for k, a in enumerate(out):
+             g.create_dataset(str(k), data=np.ascontiguousarray(a, dtype=dtype))
+diff --git a/op_verify.py b/op_verify.py
+index e26bc03..c06caf0 100644
+--- a/op_verify.py
++++ b/op_verify.py
+@@ -53,6 +53,7 @@ first verified entry sets the target and takes the mark; combine leaves that to
+ from __future__ import annotations
+ 
+ import argparse
++import hashlib
+ import json
+ import math
+ import pathlib
+@@ -196,6 +197,9 @@ def main(argv=None):
+         p.add_argument("--seed", type=int, default=None)
+         p.add_argument("--out", default=None)
+         p.add_argument("--kernel", default=None, help="file.py:factory(model, instance) -> fn(variables, x) -> e_loc")
++        p.add_argument("--orbitals", default=None,
++                       help="hydrogen in a Gaussian basis: .npz with `orbitals` (n_ao, m), the orthonormal orbitals "
++                            "the state is written in (at most 128; default: the Loewdin orbitals of the whole basis)")
+         p.add_argument("--max-hours", type=float, default=SC.MAX_HOURS_DEFAULT)
+         p.add_argument("--chunk-size", type=int, default=None)
+         p.add_argument("--progress", default=None,
+@@ -324,6 +328,17 @@ def main(argv=None):
+         print(SC.to_json(SC.fermi_sea_reference(inst)))
+         return 0
+ 
++    orbitals_sha = None
++    if getattr(a, "orbitals", None):
++        from qrec_verify import chem
++        if a.cmd == "ed-gate":
++            ap.error("--orbitals is for the instance itself; ed-gate runs on a smaller system")
++        try:
++            inst = chem.attach_orbitals(inst, chem.load_orbitals(a.orbitals))
++        except (ValueError, OSError) as exc:
++            ap.error(str(exc))
++        orbitals_sha = hashlib.sha256(pathlib.Path(a.orbitals).read_bytes()).hexdigest()
++
+     # (v1.12) What the child that runs the state may read but never change: the score's directory, the instance file
+     # and the configurations (the state's own files are added by load_state).
+     ro = [str(pathlib.Path(a.instance_file).resolve().parent)]
+@@ -414,6 +429,8 @@ def main(argv=None):
+     card["state_spec"] = a.state
+     card["state_framework"] = st.kind
+     card["isolation"] = st.info
++    if orbitals_sha is not None:
++        card["orbitals"] = {"file": a.orbitals, "sha256": orbitals_sha, "n": chem.n_orbitals(inst)}
+     if st.host is not None:
+         card["host_calls"] = {"calls": st.host.n_calls, "configurations": st.host.n_configs}
+     st.close()
+diff --git a/qrec_verify/chem.py b/qrec_verify/chem.py
+index 045f9f8..dd5feee 100644
+--- a/qrec_verify/chem.py
++++ b/qrec_verify/chem.py
+@@ -76,9 +76,71 @@ def molecule(inst: dict):
+ 
+ 
+ def n_orbitals(inst: dict) -> int:
++    """Orbitals of one configuration: the basis set's, or those of the state's own orbital set (attach_orbitals)."""
++    if inst.get(FRAME_KEY) is not None:
++        return len(inst[FRAME_KEY]["C"][0])
+     return int(molecule(inst).nao)
+ 
+ 
++# ------------------------------------------------------------------ a state's own orbitals
++
++FRAME_KEY = "state_orbitals"  # of the instance dict, for the length of one score
++FRAME_TOL = 1e-6             # largest |C^T S C - 1| of the orbitals as submitted
++FRAME_NORM = 1e3             # largest singular value of C: rounding of the integrals grows with its fourth power
++
++
++def orthonormal_orbitals(C, S: np.ndarray) -> np.ndarray:
++    """The orbitals a state is written in: C (n_ao, m), columns = coefficients of pyscf's atomic orbitals, m <= n_ao.
++    They must be orthonormal to FRAME_TOL; the verifier removes the rest, C (C^T S C)^-1/2 (the nearest orthonormal
++    set in the same span). A state in m orthonormal orbitals of the basis, all others empty, is a state of the
++    instance's own Hilbert space, so its energy with the Hamiltonian projected onto them is <psi|H|psi> exactly and an
++    upper bound."""
++    C = np.asarray(C)
++    if C.ndim != 2 or C.shape[0] != S.shape[0] or not 1 <= C.shape[1] <= C.shape[0]:
++        raise ValueError(f"orbitals of shape {C.shape}; expected ({S.shape[0]}, m) with m <= {S.shape[0]}: the "
++                         "coefficients of the basis set's atomic orbitals, one orbital per column")
++    if C.dtype.kind != "f" or not np.all(np.isfinite(C)):
++        raise ValueError("orbitals must be finite real numbers")
++    C = C.astype(np.float64)
++    size = float(np.linalg.norm(C, 2))
++    if size > FRAME_NORM:
++        raise ValueError(f"the orbitals use nearly dependent combinations of the basis (largest singular value of the "
++                         f"coefficients {size:.1e} > {FRAME_NORM:.0e}): leave those out")
++    for _ in range(3):
++        M = C.T @ S @ C
++        dev = float(np.abs(M - np.eye(C.shape[1])).max())
++        if dev > FRAME_TOL:
++            raise ValueError(f"the orbitals are not orthonormal: largest deviation of C^T S C from 1 is {dev:.1e} "
++                             f"(limit {FRAME_TOL:.0e})")
++        C = C @ loewdin(0.5 * (M + M.T))
++    return C
++
++
++def load_orbitals(path: str) -> np.ndarray:
++    """The array `orbitals` (n_ao, m) of an .npz file."""
++    with np.load(path, allow_pickle=False) as z:
++        if "orbitals" not in z:
++            raise ValueError(f"{path}: no array 'orbitals'")
++        return np.asarray(z["orbitals"])
++
++
++def attach_orbitals(inst: dict, C) -> dict:
++    """A copy of the instance whose configurations are over the state's own orbitals C (orthonormal_orbitals)."""
++    if not is_chem(inst):
++        raise ValueError(f"{inst.get('instance_id')}: only hydrogen in a Gaussian basis takes a state's own orbitals")
++    C = orthonormal_orbitals(C, molecule(inst).intor("int1e_ovlp"))
++    if C.shape[1] > MAX_ORBITALS:
++        raise ValueError(f"{C.shape[1]} orbitals; a state's own orbitals can be at most {MAX_ORBITALS}")
++    return dict(inst, **{FRAME_KEY: {"C": C.tolist()}})
++
++
++def orbitals(inst: dict, mol) -> np.ndarray:
++    """The orthonormal orbitals of the configurations (columns): the state's own ones, else the Loewdin orbitals."""
++    if inst.get(FRAME_KEY) is not None:
++        return np.asarray(inst[FRAME_KEY]["C"], dtype=np.float64)
++    return loewdin(mol.intor("int1e_ovlp"))
++
++
+ def loewdin(S: np.ndarray) -> np.ndarray:
+     w, U = np.linalg.eigh(S)
+     if w.min() < 1e-10:
+@@ -90,11 +152,11 @@ def integrals(inst: dict, max_orbitals: int = MAX_ORBITALS) -> dict:
+     """E_nuc, h (n, n) and the chemists' (pq|rs) (n, n, n, n) in the Loewdin orbitals."""
+     from pyscf import ao2mo
+     mol = molecule(inst)
+-    n = int(mol.nao)
++    n = n_orbitals(inst)
+     if n > max_orbitals:
+         raise ValueError(f"{inst['instance_id']}: {n} orbitals; the verifier builds at most {max_orbitals} "
+                          f"(the two-electron integrals alone are {8 * n ** 4 / 1e9:.1f} GB)")
+-    X = loewdin(mol.intor("int1e_ovlp"))
++    X = orbitals(inst, mol)
+     h = X.T @ (mol.intor("int1e_kin") + mol.intor("int1e_nuc")) @ X
+     eri = ao2mo.restore(1, ao2mo.kernel(mol, X, compact=True), n)
+     # exact index symmetry (h_pq = h_qp, the 8-fold symmetry of real (pq|rs)): NetKet's sparse operator builder
+@@ -104,7 +166,7 @@ def integrals(inst: dict, max_orbitals: int = MAX_ORBITALS) -> dict:
+            + eri.transpose(2, 3, 0, 1) + eri.transpose(3, 2, 0, 1) + eri.transpose(2, 3, 1, 0)
+            + eri.transpose(3, 2, 1, 0)) / 8.0
+     return {"e_nuc": float(mol.energy_nuc()), "h": h, "eri": eri, "n_orb": n, "X": X, "mol": mol,
+-            "ao_labels": mol.ao_labels()}
++            "ao_labels": mol.ao_labels() if inst.get(FRAME_KEY) is None else [f"orbital {k}" for k in range(n)]}
+ 
+ 
+ def hilbert(n_orb: int, n_up: int, n_dn: int):
+@@ -121,6 +183,19 @@ def operator(mol, X: np.ndarray, cutoff: float = CUTOFF):
+     return PNS.from_pyscf_molecule(mol, X, cutoff=cutoff)
+ 
+ 
++def operator_from_integrals(ints: dict, n_up: int, n_dn: int, cutoff: float = CUTOFF):
++    """The same NetKet operator from pyscf's transformed integrals (`integrals`), for orbitals that are fewer than the
++    basis functions: `from_pyscf_molecule` would hold the full n_ao^4 array and takes the number of orbitals from
++    the molecule. The tests compare the two on a basis both can build."""
++    import sparse
++    from netket.experimental.operator import ParticleNumberAndSpinConservingFermioperator2nd as PNS
++    h, v = ints["h"], ints["eri"].transpose(0, 2, 3, 1)                    # (pq|rs) c+_p c+_r c_s c_q
++    h = sparse.COO.from_numpy(np.where(np.abs(h) > cutoff, h, 0.0))
++    v = 0.5 * sparse.COO.from_numpy(np.where(np.abs(v) > cutoff, v, 0.0))
++    return PNS._from_sparse_arrays_normal_order_all_sectors(hilbert(ints["n_orb"], n_up, n_dn), [ints["e_nuc"], h, v],
++                                                            cutoff=cutoff)
++
++
+ def build(inst: dict):
+     """(hilbert, H, graph over the orbitals, integrals dict, params) of a Gaussian-basis instance. Above
+     MAX_ORBITALS (v1.10) H is chem_large.FactorisedHamiltonian (Cholesky-factorised integrals, no NetKet operator)
+@@ -138,7 +213,8 @@ def build(inst: dict):
+     else:
+         ints = integrals(inst)
+         hi = hilbert(n, p["n_up"], p["n_dn"])
+-        H = operator(ints["mol"], ints["X"])
++        H = (operator(ints["mol"], ints["X"]) if inst.get(FRAME_KEY) is None
++             else operator_from_integrals(ints, p["n_up"], p["n_dn"]))
+         if H.hilbert != hi:
+             raise RuntimeError("NetKet's molecular Hilbert space differs from the verifier's")
+     # hops for the sampler: every pair of orbitals (v1.10; v1.9 took the pairs with |h_ab| > 1e-6, which leaves the
+diff --git a/qrec_verify/chem_large.py b/qrec_verify/chem_large.py
+index 030a2ab..0629543 100644
+--- a/qrec_verify/chem_large.py
++++ b/qrec_verify/chem_large.py
+@@ -177,6 +177,8 @@ def factorised(inst: dict, log=None, tol: float = CD_TOL) -> dict:
+     """E_nuc, h (n, n) and the Cholesky vectors Lp (n_chol, n_pair) in the Loewdin orbitals of chem.py (kept for
+     the last instance, so a score builds them once)."""
+     from . import chem
++    if inst.get(chem.FRAME_KEY) is not None:
++        raise ValueError("a determinant state (det:) is written in the Loewdin orbitals; it takes no --orbitals")
+     key = (inst.get("model"), inst.get("lattice"), int(inst["n_sites"]), str(inst["params"]["basis"]).lower(),
+            float(inst["params"]["R"]), tol)
+     if key in _CACHE:
+diff --git a/qrec_verify/mps.py b/qrec_verify/mps.py
+index 47877ba..23de26a 100644
+--- a/qrec_verify/mps.py
++++ b/qrec_verify/mps.py
+@@ -51,10 +51,11 @@ def basis_for(inst: dict) -> str:
+     if inst["model"] == "Impurity":
+         raise ValueError("model Impurity has no MPS route in this verifier yet: its spin-dependent complex hybridisation "
+                          "and Kanamori terms are not in the MPO builder (score a sampled state instead)")
+-    if inst["model"] in ("Hchain", "Hsheet"):
+-        raise ValueError(f"model {inst['model']} has no MPS route: the MPO of a full two-electron Hamiltonian has a "
+-                         "bond dimension of order n_orbitals^2, which this verifier does not build (score a sampled "
+-                         "state instead)")
++    if inst["model"] in ("Hchain", "Hsheet"):       # Gaussian basis: mps_chem.py, no MPO
++        from . import chem
++        if chem.is_chem(inst):
++            return "electron"
++        raise ValueError("hydrogen without a basis (basis none) has no orbitals for an MPS")
+     raise ValueError(f"model {inst['model']} has no MPS route yet")
+ 
+ 
+@@ -70,6 +71,7 @@ class MPSFile:
+     bond_dims: list                   # chi_0 = 1, ..., chi_N = 1
+     dtype: str
+     attrs: dict = field(default_factory=dict)
++    orbitals: np.ndarray | None = None        # hydrogen: the state's own orbitals (n_ao, n_sites)
+ 
+     def tensor(self, k: int) -> np.ndarray:
+         import h5py
+@@ -151,17 +153,33 @@ def load(path: str, inst: dict | None = None) -> MPSFile:
+             dtypes.add(str(ds.dtype))
+         if dims[-1] != 1:
+             raise ValueError(f"the last tensor's right bond is {dims[-1]}, must be 1")
++        orbitals = np.asarray(f["orbitals"][()]) if "orbitals" in f else None
+     if inst is not None:
+         want = basis_for(inst)
+         if basis != want:
+             raise ValueError(f"instance {inst['instance_id']} needs local_basis {want!r}, file has {basis!r}")
+-        if n != int(inst["n_sites"]):
++        if inst["model"] in ("Hchain", "Hsheet"):
++            from . import chem
++            nao = int(chem.molecule(inst).nao)
++            if n > chem.MAX_ORBITALS:
++                raise ValueError(f"{n} orbitals; the verifier takes at most {chem.MAX_ORBITALS}: write the state in fewer "
++                                 "orbitals of its own (dataset 'orbitals')")
++            if orbitals is None and n != nao:
++                raise ValueError(f"file has {n} sites, the basis has {nao} orbitals: a state in fewer orbitals needs the "
++                                 "dataset 'orbitals'")
++            if orbitals is not None:
++                if orbitals.ndim != 2 or orbitals.shape[1] != n:
++                    raise ValueError(f"dataset 'orbitals' has shape {orbitals.shape}, expected ({nao}, {n})")
++                orbitals = chem.orthonormal_orbitals(orbitals, chem.molecule(inst).intor("int1e_ovlp"))
++        elif orbitals is not None:
++            raise ValueError("dataset 'orbitals' is for hydrogen in a Gaussian basis only")
++        elif n != int(inst["n_sites"]):
+             raise ValueError(f"file has {n} sites, instance {inst['instance_id']} has {inst['n_sites']}")
+         iid = attrs.get("instance_id")
+         if iid and iid != inst["instance_id"]:
+             raise ValueError(f"file is for instance {iid!r}, not {inst['instance_id']!r}")
+     dtype = "complex128" if any("complex" in t for t in dtypes) else "float64"
+-    return MPSFile(str(path), file_sha256(path), basis, n, order, dims, dtype, attrs)
++    return MPSFile(str(path), file_sha256(path), basis, n, order, dims, dtype, attrs, orbitals)
+ 
+ 
+ # ------------------------------------------------------------------ local operators
+@@ -618,41 +636,48 @@ def evaluate(inst: dict, path: str, *, seed: int = 0, n_samples: int = 512, limi
+                  "dtype": mps.dtype, "site_order": mps.order.tolist(), "local_basis": mps.basis,
+                  "producer": mps.attrs.get("producer")})
+     gate("format", "pass", f"{mps.n_sites} sites, {mps.basis}, chi_max {mps.chi_max}, {mps.dtype}")
+-    mpo = build_mpo(inst, mps.order)
+-    d = BASES[mps.basis]
+-    item = 16 if mps.dtype == "complex128" else 8
+-    cost = cost_estimate(mps.bond_dims, mpo.bond_dims, d, item)
+-    card["cost"] = cost
+-    card["mpo"] = mpo.description
+-    log(f"[mps] {inst['instance_id']}: {mpo.description}; chi_max {mps.chi_max}; <H> needs "
+-        f"{cost['tflop_energy']:.3g} Tflop, {cost['gb_energy']:.3g} GB; file {cost['gb_mps']:.3g} GB")
+-    if cost["gb_energy"] > lim["max_gb"] or cost["tflop_energy"] > lim["max_tflop"]:
+-        gate("size", "fail", f"<H> needs {cost['gb_energy']:.3g} GB and {cost['tflop_energy']:.3g} Tflop; "
+-             f"limits {lim['max_gb']} GB, {lim['max_tflop']} Tflop (raise them with --max-gb / --max-tflop)")
+-        return _finish(card, gates, None, div, t0, inst)
+-    gate("size", "pass", f"{cost['gb_energy']:.3g} GB, {cost['tflop_energy']:.3g} Tflop")
+-
+-    r = contract(mps, mpo, log=log)
+-    E = r["value"]
+-    card["contraction_wall_s"] = r["wall_s"]
+-    card["log_norm"] = r["log_norm"]
+-    tol_im = 1e-10 * max(1.0, abs(E))
+-    gate("real", "pass" if abs(r["imag"]) <= tol_im else "fail", f"Im <H>/<psi|psi> = {r['imag']:.2e}")
+-    if not math.isfinite(E):
+-        gate("finite", "fail", "the energy is not finite")
+-        return _finish(card, gates, None, div, t0, inst)
+-
+-    if not sector_targets(inst):
+-        card["sector_deviation"] = None
+-        gate("sector", "pass", "the Hamiltonian conserves no charge the instance fixes (transverse-field Ising)")
++    hydrogen = inst["model"] in ("Hchain", "Hsheet")
++    if hydrogen:
++        from . import mps_chem
++        E = mps_chem.score(inst, mps, card, gate, lim, n_samples, seed, log)
++        if E is None:
++            return _finish(card, gates, None, div, t0, inst)
+     else:
+-        q = contract(mps, charge_mpo(mps.basis, mps.n_sites, sector_targets(inst)))
+-        card["sector_deviation"] = q["value"]
+-        what = "<(N_up - n_up)^2> + <(N_dn - n_dn)^2>" if mps.basis == "electron" else "<(S^z_total)^2>"
+-        if "nn" in sector_targets(inst):
+-            what += " + <(number of doubly occupied sites)^2>"
+-        gate("sector", "pass" if q["value"] <= SECTOR_TOL else "fail",
+-             f"{what} = {q['value']:.2e} (limit {SECTOR_TOL:g}; the instance's sector is {sector_targets(inst)})")
++        mpo = build_mpo(inst, mps.order)
++        d = BASES[mps.basis]
++        item = 16 if mps.dtype == "complex128" else 8
++        cost = cost_estimate(mps.bond_dims, mpo.bond_dims, d, item)
++        card["cost"] = cost
++        card["mpo"] = mpo.description
++        log(f"[mps] {inst['instance_id']}: {mpo.description}; chi_max {mps.chi_max}; <H> needs "
++            f"{cost['tflop_energy']:.3g} Tflop, {cost['gb_energy']:.3g} GB; file {cost['gb_mps']:.3g} GB")
++        if cost["gb_energy"] > lim["max_gb"] or cost["tflop_energy"] > lim["max_tflop"]:
++            gate("size", "fail", f"<H> needs {cost['gb_energy']:.3g} GB and {cost['tflop_energy']:.3g} Tflop; "
++                 f"limits {lim['max_gb']} GB, {lim['max_tflop']} Tflop (raise them with --max-gb / --max-tflop)")
++            return _finish(card, gates, None, div, t0, inst)
++        gate("size", "pass", f"{cost['gb_energy']:.3g} GB, {cost['tflop_energy']:.3g} Tflop")
++
++        r = contract(mps, mpo, log=log)
++        E = r["value"]
++        card["contraction_wall_s"] = r["wall_s"]
++        card["log_norm"] = r["log_norm"]
++        tol_im = 1e-10 * max(1.0, abs(E))
++        gate("real", "pass" if abs(r["imag"]) <= tol_im else "fail", f"Im <H>/<psi|psi> = {r['imag']:.2e}")
++        if not math.isfinite(E):
++            gate("finite", "fail", "the energy is not finite")
++            return _finish(card, gates, None, div, t0, inst)
++
++        if not sector_targets(inst):
++            card["sector_deviation"] = None
++            gate("sector", "pass", "the Hamiltonian conserves no charge the instance fixes (transverse-field Ising)")
++        else:
++            q = contract(mps, charge_mpo(mps.basis, mps.n_sites, sector_targets(inst)))
++            card["sector_deviation"] = q["value"]
++            what = "<(N_up - n_up)^2> + <(N_dn - n_dn)^2>" if mps.basis == "electron" else "<(S^z_total)^2>"
++            if "nn" in sector_targets(inst):
++                what += " + <(number of doubly occupied sites)^2>"
++            gate("sector", "pass" if q["value"] <= SECTOR_TOL else "fail",
++                 f"{what} = {q['value']:.2e} (limit {SECTOR_TOL:g}; the instance's sector is {sector_targets(inst)})")
+ 
+     claim = mps.attrs.get("energy")
+     if claim is None:
+@@ -667,6 +692,11 @@ def evaluate(inst: dict, path: str, *, seed: int = 0, n_samples: int = 512, limi
+              + ("" if dev <= CLAIM_RTOL else "a wrong site order, local basis or fermion ordering, or a "
+                 "different Hamiltonian, gives this"))
+ 
++    if hydrogen:
++        card["variance_total"] = None
++        card["variance_skipped"] = "no <H^2> for the two-electron Hamiltonian"
++        return _finish(card, gates, E, div, t0, inst)
++
+     # sampling cross-check with NetKet's Hamiltonian
+     gb_s = 2 * cost["gb_mps"] + 1e-9 * 16 * n_samples * mps.chi_max * 64
+     if n_samples <= 0:
+diff --git a/qrec_verify/mps_chem.py b/qrec_verify/mps_chem.py
+new file mode 100644
+index 0000000..5fcc4e9
+--- /dev/null
++++ b/qrec_verify/mps_chem.py
+@@ -0,0 +1,660 @@
++"""Exact energy of a matrix product state for hydrogen in a Gaussian basis (`op_verify.py mps-score`, MPS_FORMAT.md).
++
++The Hamiltonian (chem.py) couples every four orbitals, so its matrix product operator has a bond dimension of order
++n_orbitals^2 and is never written down here. The chain of orbitals is cut in the middle, and the sum
++
++    H = E_nuc + sum_{pq, s} h_pq c+_ps c_qs + 1/2 sum_{pqrs, s t} (pq|rs) c+_ps c+_rt c_st c_qs
++
++is taken by how many of the operators act left of the cut:
++
++    4 | 0   the energy H_L of the left half on its own, built up site by site;
++    3 | 1   sum_{a right} c+_as R_as + h.c. with R_as = sum_{q} h_aq c_qs + sum_{qrs left, t} (aq|rs) c+_rt c_st c_qs;
++    2 | 2   products of the pairs c c and c+ c of both halves with the integrals between them;
++    1 | 3 and 0 | 4   the same two with the halves exchanged.
++
++`Half` holds the reduced matrices <a'| O |a> of these operators between the bond states of one half: the unit
++operator, c_is, the pairs c_is c_jt and c+_is c_jt, R_as and H_L. The right half is the left half of the mirrored
++chain: reversing the order of all modes (which also exchanges up and down within a site) multiplies a configuration
++of N electrons by (-1)^(N (N - 1) / 2), and H is symmetric in the two spins.
++
++Cost: 5 L^2 pairs per bond with L sites on its left, each multiplied by the site tensors: about 10 n^3 / 3 products of
++bond-dimension matrices, i.e. of order n^3 chi^3 before the quantum numbers reduce it, and n^2 chi^2 numbers. The
++state must carry definite (N_up, N_dn) on every bond, as every DMRG code with conserved particle numbers writes it;
++`charges` reads them off the zeros of the tensors. That also proves the sector: nothing outside it can be stored.
++No energy, integral or operator of the submitter enters.
++"""
++
++from __future__ import annotations
++
++import time
++
++import numpy as np
++
++# local basis [empty, up, down, up+down], |up+down> = c+_up c+_dn |0>, matrices O[out, in]
++CU = np.zeros((4, 4))
++CU[0, 1] = CU[2, 3] = 1.0
++CD = np.zeros((4, 4))
++CD[0, 2] = 1.0
++CD[1, 3] = -1.0
++C = (CU, CD)
++ID = np.eye(4)
++NN = CU.T @ CU + CD.T @ CD
++DQ = ((-1, 0), (0, -1))                              # charge of c_up, c_dn
++SITE_Q = ((0, 0), (1, 0), (0, 1), (1, 1))
++
++
++def _add(q, r):
++    return (q[0] + r[0], q[1] + r[1])
++
++
++def _neg(q):
++    return (-q[0], -q[1])
++
++
++# ------------------------------------------------------------------ quantum numbers
++
++def charges(tensors: list, target: tuple) -> list:
++    """(N_up, N_dn) to the left of every bond state, from the zeros of the tensors; one int array (chi, 2) per bond.
++    Raises ValueError if a bond state mixes charges or the state's total differs from `target`. States that nothing
++    reaches get the charge (-1, -1) and drop out."""
++    out = [np.zeros((1, 2), dtype=np.int64)]
++    sq = np.array(SITE_Q)
++    for k, A in enumerate(tensors):
++        ql, cr = out[-1], A.shape[2]
++        lo = np.full((cr, 2), 1 << 30, dtype=np.int64)
++        hi = np.full((cr, 2), -1, dtype=np.int64)
++        for s in range(4):
++            nz = (A[:, s, :] != 0) & (ql[:, :1] >= 0)
++            for c in range(2):
++                v = (ql[:, c] + sq[s, c])[:, None]
++                lo[:, c] = np.minimum(lo[:, c], np.where(nz, v, 1 << 30).min(axis=0))
++                hi[:, c] = np.maximum(hi[:, c], np.where(nz, v, -1).max(axis=0))
++        reached = hi[:, 0] >= 0
++        if np.any(lo[reached] != hi[reached]):
++            b = int(np.nonzero(reached & np.any(lo != hi, axis=1))[0][0])
++            raise ValueError(f"state {b} of the bond right of tensor {k} mixes particle numbers "
++                             f"{tuple(lo[b].tolist())} and {tuple(hi[b].tolist())}: every bond state needs definite (N_up, N_dn), "
++                             "with exact zeros elsewhere (DMRG with both particle numbers conserved writes this)")
++        q = np.where(reached[:, None], hi, -1)
++        out.append(q)
++    end = tuple(int(v) for v in out[-1][0])
++    if end != tuple(target):
++        raise ValueError(f"the state has (N_up, N_dn) = {end}, the instance needs {tuple(target)}")
++    return out
++
++
++def blocks(tensors: list, qs: list) -> list:
++    """Per site a dict {(ql, s): block} of the tensors, bond states grouped by charge."""
++    out = []
++    for k, A in enumerate(tensors):
++        gl, gr = _groups(qs[k]), _groups(qs[k + 1])
++        d = {}
++        for ql, il in gl.items():
++            for s in range(4):
++                ir = gr.get(_add(ql, SITE_Q[s]))
++                if ir is not None:
++                    b = A[np.ix_(il, [s], ir)][:, 0, :]
++                    if np.any(b):
++                        d[ql, s] = np.ascontiguousarray(b)
++        out.append(d)
++    return out
++
++
++def _groups(q: np.ndarray) -> dict:
++    g = {}
++    for i, (u, d) in enumerate(q.tolist()):
++        if u >= 0:
++            g.setdefault((u, d), []).append(i)
++    return {k: np.array(v) for k, v in g.items()}
++
++
++def mirrored(tensors: list) -> list:
++    """The same state read from the right end, with up and down exchanged (module docstring)."""
++    return [A.transpose(2, 1, 0)[:, [0, 2, 1, 3], :] for A in reversed(tensors)]
++
++
++# ------------------------------------------------------------------ batches of operators on one half
++
++class Ops:
++    """n operators of one charge dq between the bond states: {ket charge q: array (n, D(q + dq), D(q))}."""
++    __slots__ = ("n", "dq", "b")
++
++    def __init__(self, n, dq, b=None):
++        self.n, self.dq, self.b = n, dq, {} if b is None else b
++
++    def dag(self):
++        return Ops(self.n, _neg(self.dq), {_add(q, self.dq): x.conj().transpose(0, 2, 1) for q, x in self.b.items()})
++
++    def mix(self, coef):
++        """coef (m, n) times the n operators: m operators."""
++        coef = np.asarray(coef)
++        return Ops(coef.shape[0], self.dq,
++                   {q: (coef @ x.reshape(self.n, -1)).reshape((coef.shape[0],) + x.shape[1:]) for q, x in self.b.items()}
++                   if self.n else {})
++
++    def parity(self):
++        """O F, F = (-1)^N of the half (acting on the ket first)."""
++        return Ops(self.n, self.dq, {q: (-x if sum(q) % 2 else x) for q, x in self.b.items()})
++
++    def __neg__(self):
++        return Ops(self.n, self.dq, {q: -x for q, x in self.b.items()})
++
++    def iadd(self, o):
++        if o.n != self.n or o.dq != self.dq:
++            raise ValueError("operator batches do not match")
++        for q, x in o.b.items():
++            self.b[q] = self.b[q] + x if q in self.b else x
++        return self
++
++
++def cat(parts: list) -> Ops:
++    """The batches one after the other (missing blocks are zero)."""
++    n, dq = sum(p.n for p in parts), parts[0].dq
++    out = {}
++    for p in parts:
++        if p.dq != dq:
++            raise ValueError("operator batches do not match")
++        for q, x in p.b.items():
++            out.setdefault(q, x.shape[1:])
++    b = {q: np.zeros((n,) + sh, dtype=np.result_type(*[p.b[q] for p in parts if q in p.b])) for q, sh in out.items()}
++    a = 0
++    for p in parts:
++        for q, x in p.b.items():
++            b[q][a:a + p.n] = x
++        a += p.n
++    return Ops(n, dq, b)
++
++
++def grow(X: Ops, T: dict, o: np.ndarray) -> Ops:
++    """X (on the half) times the site operator o[out, in]: the reduced matrices one site further. An odd o acts after
++    the string of the half: pass X.parity()."""
++    nz = [(int(a), int(b), float(o[a, b])) for a, b in zip(*np.nonzero(o))]
++    a, b, _ = nz[0]
++    do = _add(SITE_Q[a], _neg(SITE_Q[b]))
++    out = Ops(X.n, _add(X.dq, do))
++    for q, x in X.b.items():
++        n, dl, dr = x.shape
++        for t, s, v in nz:
++            K, B = T.get((q, s)), T.get((_add(q, X.dq), t))
++            if K is None or B is None:
++                continue
++            y = (x.reshape(n * dl, dr) @ K).reshape(n, dl, K.shape[1])
++            y = np.matmul(B.conj().T, y) if n < 4 else np.tensordot(B.conj(), y, axes=(0, 1)).transpose(1, 0, 2)
++            q2 = _add(q, SITE_Q[s])
++            y = v * y if v != 1.0 else y
++            if q2 in out.b:
++                out.b[q2] += y
++            else:
++                out.b[q2] = np.ascontiguousarray(y)
++    return out
++
++
++# ------------------------------------------------------------------ one half
++
++class Half:
++    """The operators of the module docstring on the first L sites. h (n, n), g = (pq|rs) (n, n, n, n) in chain order.
++    Pairs: cc[s, s] = c_is c_js for i < j; cc[0, 1] = c_iu c_jd for all i, j; cd[s, s] = c+_is c_js for i <= j (the rest
++    are their adjoints); cd[0, 1] = c+_iu c_jd for all i, j."""
++
++    def __init__(self, h, g, dtype=np.float64):
++        self.h, self.g, self.n, self.L = h, g, h.shape[0], 0
++        one = {(0, 0): np.ones((1, 1, 1), dtype=dtype)}
++        zero = {(0, 0): np.zeros((1, 1, 1), dtype=dtype)}
++        self.I, self.H = Ops(1, (0, 0), one), Ops(1, (0, 0), zero)
++        self.c = [Ops(0, DQ[s]) for s in range(2)]
++        self.R = [Ops(self.n, DQ[s]) for s in range(2)]                  # one per site a >= L
++        self.cc = {(s, t): Ops(0, _add(DQ[s], DQ[t])) for s, t in ((0, 0), (1, 1), (0, 1))}
++        self.cd = {(s, t): Ops(0, _add(_neg(DQ[s]), DQ[t])) for s, t in ((0, 0), (1, 1), (0, 1))}
++        # (i, j) of the pairs, in the order they are stored
++        self.lt = np.zeros((0, 2), dtype=int)                            # i < j
++        self.le = np.zeros((0, 2), dtype=int)                            # i <= j
++        self.al = np.zeros((0, 2), dtype=int)                            # all
++
++    # sums over pairs with a coefficient array M (m, L, L); index order as named
++    def sum_cc(self, M, s, t) -> Ops:
++        """sum_ij M[:, i, j] c_is c_jt."""
++        if s == t:
++            i, j = self.lt.T
++            return self.cc[s, s].mix(M[:, i, j] - M[:, j, i])
++        i, j = self.al.T
++        if (s, t) == (0, 1):
++            return self.cc[0, 1].mix(M[:, i, j])
++        return self.cc[0, 1].mix(-M[:, j, i])                            # c_id c_ju = - c_ju c_id
++
++    def sum_cd(self, M, s, t) -> Ops:
++        """sum_ij M[:, i, j] c+_is c_jt."""
++        if s == t:
++            i, j = self.le.T
++            a = self.cd[s, s].mix(M[:, i, j])
++            return a.iadd(self.cd[s, s].mix(np.where(i == j, 0.0, M[:, j, i])).dag())
++        i, j = self.al.T
++        if (s, t) == (0, 1):
++            return self.cd[0, 1].mix(M[:, i, j])
++        return self.cd[0, 1].mix(M[:, j, i]).dag()                       # c+_id c_ju = (c+_ju c_id)^+
++
++    def step(self, T: dict):
++        """Absorb site k = L with the tensor blocks T."""
++        k, L, h, g = self.L, self.L, self.h, self.g
++        rest = np.arange(k + 1, self.n)
++        cdag = [C[s].T for s in range(2)]
++        I, c = self.I, self.c
++        IF = I.parity()
++        cF = [x.parity() for x in c]
++        cp = [x.dag() for x in c]                                        # c+_i on the half
++        cpF = [x.parity() for x in cp]
++
++        # --- H of the half
++        H = grow(self.H, T, ID)
++        H.iadd(grow(I, T, h[k, k] * NN + g[k, k, k, k] * (cdag[0] @ C[0] @ cdag[1] @ C[1])))
++        for s in range(2):
++            t = 1 - s
++            # three on the half, one on the site: c+_ks R_ks + h.c. = -(R_ks F) x c+_ks + h.c.
++            x = grow(-self.R[s].mix(np.eye(self.n)[k:k + 1]).parity(), T, cdag[s])
++            # one on the half, three on the site: c+_as (ak|kk) n_kt c_ks + h.c.
++            if L:
++                x.iadd(grow(cpF[s].mix(g[None, :L, k, k, k]), T, cdag[t] @ C[t] @ C[s]))
++            H.iadd(x).iadd(x.dag())
++        if L:
++            # two and two: both annihilated on the half, 1/2 sum (kq|ks) c+_ks c+_kt c_st c_qs + h.c., s != t: twice the
++            # term with s = up, t = down
++            x = grow(self.sum_cc(g[None, k, :L, k, :L].transpose(0, 2, 1), 1, 0), T, cdag[0] @ cdag[1])
++            H.iadd(x).iadd(x.dag())
++            M = g[None, :L, :L, k, k]
++            K = -g[None, :L, k, k, :L]
++            for s in range(2):
++                H.iadd(grow(self.sum_cd(M, s, s), T, NN))
++                for t in range(2):                                       # -(pk|ks) c+_ps c_st c+_kt c_ks
++                    H.iadd(grow(self.sum_cd(K, s, t), T, cdag[t] @ C[s]))
++
++        # --- R_a for the sites a > k
++        R = []
++        for s in range(2):
++            t = 1 - s
++            if not len(rest):
++                R.append(Ops(self.n, DQ[s]))
++                continue
++            r = grow(self.R[s].mix(np.eye(self.n)[rest]), T, ID)
++            r.iadd(grow(IF.mix(h[rest, k][:, None]), T, C[s]))
++            r.iadd(grow(IF.mix(g[rest, k, k, k][:, None]), T, cdag[t] @ C[t] @ C[s]))
++            if L:
++                r.iadd(grow(c[s].mix(g[rest, :L, k, k]), T, NN))                      # c_qs n_k
++                r.iadd(grow(cp[t].mix(g[rest, k, :L, k]), T, C[t] @ C[s]))            # c+_rt c_kt c_ks
++                for u in range(2):
++                    r.iadd(grow(-c[u].mix(g[rest, k, k, :L]), T, cdag[u] @ C[s]))     # -c_su c+_ku c_ks
++                E = self.sum_cd(g[rest, k][:, :L, :L], 0, 0).iadd(self.sum_cd(g[rest, k][:, :L, :L], 1, 1))
++                r.iadd(grow(E.parity(), T, C[s]))                                     # E_rs c_ks
++                for u in range(2):
++                    # -c+_ru c_qs c_ku (aq|rk) and c_su c_qs c+_ku (aq|ks)
++                    r.iadd(grow(-self.sum_cd(g[rest, :L, :L, k].transpose(0, 2, 1), u, s).parity(), T, C[u]))
++                    r.iadd(grow(self.sum_cc(g[rest, :L, k, :L].transpose(0, 2, 1), u, s).parity(), T, cdag[u]))
++            full = Ops(self.n, DQ[s])
++            sel = np.zeros((self.n, len(rest)))
++            sel[rest, np.arange(len(rest))] = 1.0
++            R.append(full.iadd(r.mix(sel)))
++        self.R, self.H = R, H
++
++        # --- pairs and single operators
++        cc, cd = {}, {}
++        for s in range(2):
++            cc[s, s] = cat([grow(self.cc[s, s], T, ID), grow(cF[s], T, C[s])])
++            cd[s, s] = cat([grow(self.cd[s, s], T, ID), grow(cpF[s], T, C[s]), grow(I, T, cdag[s] @ C[s])])
++        # all pairs (i, j): the old ones, (i, k), (k, j), (k, k)
++        cc[0, 1] = cat([grow(self.cc[0, 1], T, ID), grow(cF[0], T, C[1]), grow(-cF[1], T, C[0]), grow(I, T, C[0] @ C[1])])
++        cd[0, 1] = cat([grow(self.cd[0, 1], T, ID), grow(cpF[0], T, C[1]), grow(-cF[1], T, cdag[0]),
++                        grow(I, T, cdag[0] @ C[1])])
++        old = np.arange(L)
++        ik = np.stack([old, np.full(L, k)], 1)
++        kk = np.array([[k, k]])
++        self.lt = np.concatenate([self.lt, ik])
++        self.le = np.concatenate([self.le, ik, kk])
++        self.al = np.concatenate([self.al, ik, ik[:, ::-1], kk])
++        self.cc, self.cd = cc, cd
++        self.c = [cat([grow(c[s], T, ID), grow(IF, T, C[s])]) for s in range(2)]
++        self.I = grow(I, T, ID)
++        self.L += 1
++
++    def nbytes(self) -> int:
++        return sum(x.nbytes for o in [self.I, self.H, *self.c, *self.R, *self.cc.values(), *self.cd.values()]
++                   for x in o.b.values())
++
++
++# ------------------------------------------------------------------ the whole chain
++
++def _join(X: Ops, Y: Ops, total: tuple, sign) -> complex:
++    """sum_n <X_n (left half) x Y_n (right half, mirrored)>. The bond states of the two halves are the same ones: bond
++    charge q on the left is total - q on the right, with up and down exchanged. sign(N) corrects Y's matrix elements
++    from the mirrored to the chain's own mode order, N = electrons of the right ket."""
++    e = 0.0
++    for q, x in X.b.items():
++        r = (total[1] - q[1], total[0] - q[0])
++        y = Y.b.get(r)
++        if y is not None:
++            e = e + sign(sum(r)) * np.sum(x * y)
++    return e
++
++
++def energy(tensors: list, h: np.ndarray, g: np.ndarray, e_nuc: float, target: tuple, cut: int | None = None,
++           log=None) -> dict:
++    """<psi|H|psi> / <psi|psi> of an MPS in the electron basis of MPS_FORMAT.md, orbitals in chain order."""
++    t0 = time.perf_counter()
++    n = len(tensors)
++    if h.shape != (n, n) or g.shape != (n,) * 4:
++        raise ValueError(f"integrals of {h.shape[0]} orbitals for a chain of {n}")
++    qs = charges(tensors, target)
++    cut = n // 2 if cut is None else int(cut)
++    dtype = np.result_type(*tensors)
++    # scale the tensors so that no reduced matrix overflows; the ratio does not change
++    T = blocks([A / max(float(np.max(np.abs(A))), 1e-300) for A in tensors], qs)
++    halves, peak = [], 0
++    rev = np.arange(n)[::-1]
++    for side in range(2):
++        if side == 0:
++            H, sites, hh, gg = None, [T[k] for k in range(cut)], h, g
++        else:
++            # the mirrored tensors: block (ql, s) of site k becomes (total - qr, up and down exchanged)
++            swap = (0, 2, 1, 3)
++            sites = []
++            for k in range(n - 1, cut - 1, -1):
++                d = {}
++                for (ql, s), b in T[k].items():
++                    qr = _add(ql, SITE_Q[s])
++                    d[(target[1] - qr[1], target[0] - qr[0]), swap[s]] = np.ascontiguousarray(b.T)
++                sites.append(d)
++            hh, gg = h[np.ix_(rev, rev)].copy(), g[np.ix_(rev, rev, rev, rev)]
++            hh[:n - cut, n - cut:] = hh[n - cut:, :n - cut] = 0.0         # the left half's R_a carries the hops across
++        H = Half(hh, gg, dtype)
++        for i, t in enumerate(sites):
++            H.step(t)
++            s = max(float(np.max(np.abs(x))) for x in H.I.b.values()) if H.I.b else 0.0
++            if not (s > 0 and np.isfinite(s)):
++                raise FloatingPointError("the state is zero or not finite")
++            for o in [H.I, H.H, *H.c, *H.R, *H.cc.values(), *H.cd.values()]:
++                for x in o.b.values():
++                    x /= s
++            peak = max(peak, H.nbytes())
++            if log and (i % 8 == 7 or i == len(sites) - 1):
++                log(f"[mps] {'left' if side == 0 else 'right'} half: site {i + 1}/{len(sites)}, "
++                    f"{H.nbytes() / 1e9:.2f} GB, {time.perf_counter() - t0:.1f} s")
++        halves.append(H)
++    A, B = halves
++    tot = tuple(target)
++    plus = lambda N: 1.0                                                  # noqa: E731
++    odd = lambda N: -1.0 if (N - 1) % 2 else 1.0                          # noqa: E731  N -> N - 1
++    odd_dag = lambda N: -1.0 if N % 2 else 1.0                            # noqa: E731  N -> N + 1
++    minus = lambda N: -1.0                                                # noqa: E731  N -> N -+ 2
++    J = lambda X, Y, f: _join(X, Y, tot, f)                           # noqa: E731
++    norm = J(A.I, B.I, plus)
++    parts = {"4|0": J(A.H, B.I, plus), "0|4": J(A.I, B.H, plus)}
++    # 3|1: c+_as R_as + h.c. = -(R_as F) x c+_as + h.c., a on the right; site a of the chain is n - 1 - a in B
++    nl, nr = cut, n - cut
++    ra = n - 1 - np.arange(nr)                                            # chain site of B's site
++    e = 0.0
++    for s in range(2):
++        X = A.R[s].mix(np.eye(n)[ra]).parity()
++        e = e - J(X, B.c[1 - s].dag(), odd_dag)                           # B's spins are exchanged
++    parts["3|1"] = 2.0 * np.real(e)
++    # 1|3: c+_as R_as + h.c. with a on the left, R on the right: (c+_as F) x R_as
++    e = 0.0
++    la = n - 1 - np.arange(nl)                                            # B's label of the left sites
++    for s in range(2):
++        e = e + J(A.c[s].dag().parity(), B.R[1 - s].mix(np.eye(n)[la]), odd)
++    parts["1|3"] = 2.0 * np.real(e)
++    # 2|2: contract the integrals with the left pairs, then join
++    e = 0.0
++    G = g[np.ix_(np.arange(nl), ra, np.arange(nl), ra)]                   # (q p | s r): left q, s; right p, r (B's labels)
++    # 1/2 sum (pq|rs) c+_ps c+_rt c_st c_qs, p r right: c_st c_qs on the left, c+_p c+_r on the right.
++    # c+_ps c+_rt = (c_rt c_ps)^+
++    for s in range(2):
++        for t in range(2):
++            S, U = 1 - s, 1 - t                                           # B's spins
++            # the right pairs stored: c_rU c_pS
++            if S == U:
++                i, j = B.lt.T                                             # r = i, p = j with i < j; (r, p) -> (p, r) antisymmetric
++                M = G[:, j, :, i] - G[:, i, :, j]
++                Y = B.cc[S, S]
++            elif (U, S) == (0, 1):
++                i, j = B.al.T
++                M, Y = G[:, j, :, i], B.cc[0, 1]
++            else:
++                i, j = B.al.T                                             # c_rd c_pu = -c_pu c_rd: stored (p, r) = (i, j)
++                M, Y = -G[:, i, :, j], B.cc[0, 1]
++            if Y.n:
++                X = A.sum_cc(M.transpose(0, 2, 1), t, s)                 # M[pair, q, s] (numpy puts split indices first)
++                e = e + 0.5 * J(X, Y.dag(), minus)
++    parts["2|2 cc"] = 2.0 * np.real(e)
++    e = 0.0
++    D = g[np.ix_(np.arange(nl), np.arange(nl), ra, ra)]                   # (pq|rs), pq left, rs right
++    i, j = B.le.T
++    w = np.where(i == j, 0.5, 1.0)                                        # c+_j c_i = (c+_i c_j)^+: twice the real part
++    for s in range(2):
++        X = A.sum_cd((D[:, :, i, j] * w).transpose(2, 0, 1), 0, 0).iadd(A.sum_cd((D[:, :, i, j] * w).transpose(2, 0, 1), 1, 1))
++        e = e + 2.0 * np.real(J(X, B.cd[s, s], plus))
++    parts["2|2 J"] = e
++    e = 0.0
++    K = g[np.ix_(np.arange(nl), ra, ra, np.arange(nl))]                   # (pq|rs): p, s left; q, r right
++    # -sum (pq|rs) (c+_ps c_st)_L (c+_rt c_qs)_R
++    for s in range(2):                                                    # t = s
++        X = A.sum_cd((K[:, j, i, :] * w[None, :, None]).transpose(1, 0, 2), s, s)      # r = i, q = j
++        X2 = A.sum_cd((K[:, i, j, :] * w[None, :, None]).transpose(1, 0, 2), s, s)     # r = j, q = i: the adjoint
++        Y = B.cd[1 - s, 1 - s]
++        e = e - J(X, Y, plus) - J(X2, Y.dag(), plus)
++    i, j = B.al.T
++    # s = up, t = down: (c+_pu c_sd)_L (c+_rd c_qu)_R, B's spins exchanged: c+_r0 c_q1 = cd[0, 1]; s = down, t = up is its
++    # adjoint
++    X = A.sum_cd(K[:, j, i, :].transpose(1, 0, 2), 0, 1)
++    e = np.real(e) - 2.0 * np.real(J(X, B.cd[0, 1], plus))
++    parts["2|2 K"] = e
++    tot_e = sum(parts.values())
++    ratio = tot_e / norm
++    return {"value": float(np.real(ratio)) + float(e_nuc), "imag": float(np.imag(ratio)), "wall_s": time.perf_counter() - t0,
++            "peak_gb": peak / 1e9, "parts": {k: float(np.real(v / norm)) for k, v in parts.items()},
++            "sector_dims": max(len(v) for q in qs for v in _groups(q).values()), "cut": cut}
++
++
++def cost(qs: list, cut: int | None = None) -> dict:
++    """Floating-point operations (1e12) and memory (GB, real numbers) of `energy`: the multiplications of the operators
++    of `Half` by the site tensors, and the reduced matrices of both halves on their widest bonds."""
++    n = len(qs) - 1
++    cut = n // 2 if cut is None else cut
++    dims = [{q: len(v) for q, v in _groups(x).items()} for x in qs]
++    flop, held = 0.0, 0.0
++    for side in range(2):
++        widest = 0.0
++        for L in range(cut if side == 0 else n - cut):
++            ops = 4 * L * L + 6 * L + 2 * n + 2                            # pairs, single operators, R_a, I, H
++            a, b = (dims[L], dims[L + 1]) if side == 0 else (dims[n - L], dims[n - L - 1])
++            for q, dl in a.items():
++                for s in SITE_Q:
++                    dr = b.get(_add(q, s) if side == 0 else _add(q, _neg(s)), 0)
++                    flop += 2.0 * ops * (dl * dl * dr + dl * dr * dr)
++            widest = max(widest, (4 * (L + 1) ** 2 + 2 * n) * float(sum(d * d for d in b.values())) * 8)
++        held += widest
++    return {"tflop_energy": flop / 1e12, "gb_energy": (1.5 * held + 3 * 8.0 * n ** 4) / 1e9, "chi_max": max(len(q) for q in qs),
++            "sector_max": max(max(d.values()) for d in dims),
++            "scaling": "flop ~ 5 n^3 chi^3 / 3 before the charges; memory ~ n^2 chi^2 / 2 + 3 n^4"}
++
++
++# ------------------------------------------------------------------ amplitudes and perfect samples by charge
++
++def _tails(T: list) -> list:
++    """Reduced norms <right part> of every bond: {q: (D, D)}, rescaled per bond."""
++    n = len(T)
++    out = [None] * (n + 1)
++    out[n] = None
++    for k in range(n - 1, -1, -1):
++        e = {}
++        for (q, s), b in T[k].items():
++            r = np.eye(b.shape[1]) if k == n - 1 else out[k + 1].get(_add(q, SITE_Q[s]))
++            if r is None:
++                continue
++            y = b @ r @ b.conj().T
++            e[q] = e[q] + y if q in e else y
++        m = max(float(np.max(np.abs(x))) for x in e.values())
++        out[k] = {q: x / m for q, x in e.items()}
++    return out
++
++
++def _advance(v: np.ndarray, qk: np.ndarray, s: np.ndarray, Tk: dict, width: int) -> tuple:
++    """Rows v (their first D(q) entries) times the block of (q, s) of each row."""
++    new = np.zeros((len(v), width), dtype=np.result_type(v, *Tk.values()))
++    q2 = qk + np.array(SITE_Q)[s]
++    key = (qk[:, 0] * 1000 + qk[:, 1]) * 4 + s
++    order = np.argsort(key, kind="stable")
++    cuts = np.nonzero(np.diff(key[order]))[0] + 1
++    for g in np.split(order, cuts):
++        if len(g):
++            b = Tk.get((tuple(int(a) for a in qk[g[0]]), int(s[g[0]])))
++            if b is not None:
++                new[g, :b.shape[1]] = v[g, :b.shape[0]] @ b
++    return new, q2
++
++
++def amplitudes(T: list, idx: np.ndarray) -> np.ndarray:
++    """psi for configurations idx (n_configs, n) of local indices in chain order, T from `blocks`."""
++    v = np.ones((len(idx), 1))
++    q = np.zeros((len(idx), 2), dtype=np.int64)
++    for k, Tk in enumerate(T):
++        v, q = _advance(v, q, idx[:, k], Tk, max(b.shape[1] for b in Tk.values()))
++    return v[:, 0]
++
++
++def perfect_samples(T: list, m: int, rng) -> np.ndarray:
++    """m independent configurations from |psi|^2."""
++    tails = _tails(T)
++    n = len(T)
++    idx = np.zeros((m, n), dtype=np.int64)
++    v, q = np.ones((m, 1)), np.zeros((m, 2), dtype=np.int64)
++    for k in range(n):
++        width = max(b.shape[1] for b in T[k].values())
++        p, cand = np.zeros((m, 4)), []
++        for s in range(4):
++            w, q2 = _advance(v, q, np.full(m, s), T[k], width)
++            for c in np.unique(q2, axis=0):
++                g = np.nonzero(np.all(q2 == c, axis=1))[0]
++                r = np.eye(1) if k == n - 1 else tails[k + 1].get(tuple(int(a) for a in c))
++                if r is not None:
++                    x = w[g][:, :r.shape[0]]
++                    p[g, s] = np.real(np.sum((x @ r) * x.conj(), axis=1))
++            cand.append((w, q2))
++        p = np.maximum(p, 0.0)
++        cum = np.cumsum(p / p.sum(1, keepdims=True), axis=1)
++        s = np.minimum((rng.random(m)[:, None] > cum).sum(1), 3)
++        # never a state of zero weight through rounding of the last cumulative sum
++        s = np.where(p[np.arange(m), s] > 0, s, np.argmax(p, axis=1))
++        idx[:, k] = s
++        v = np.stack([c[0] for c in cand], 1)[np.arange(m), s]
++        q = q + np.array(SITE_Q)[s]
++        v = v / np.maximum(np.linalg.norm(v, axis=1, keepdims=True), 1e-300)
++    return idx
++
++
++MAX_CHECK_AMPLITUDES = 2.0e7   # connected configurations of all samples of the cross-check
++MIN_CHECK_SAMPLES = 32
++MAX_CHECK_ORBITALS = 80        # NetKet's operator holds several copies of the n^4 integrals
++
++
++def sampling_check(inst: dict, T: list, order: np.ndarray, e_exact: float, n_samples: int, seed: int, log=None) -> dict:
++    """mps.sampling_check for hydrogen: perfect samples, local energies with NetKet's molecular operator
++    (chem.operator) and amplitudes in NetKet's basis. Fewer samples when each has many connected configurations."""
++    import math
++    from . import chem_large, hamiltonians as Hm
++    from .mps import NetKetMap
++    t0 = time.perf_counter()
++    system = Hm.build(inst)
++    conn = chem_large.n_connected(system.n_sites, system.meta["n_dn"], system.meta["n_up"])
++    n_samples = int(min(n_samples, MAX_CHECK_AMPLITUDES // conn))
++    idx = perfect_samples(T, n_samples, np.random.default_rng(seed))
++    nmap = NetKetMap(system, order, "electron")
++    x = nmap.to_netket(idx, dtype=np.int8)
++    e_loc = np.empty(n_samples, dtype=complex)
++    psi0 = amplitudes(T, idx) * nmap.to_chain(x)[1]
++    for a in range(n_samples):
++        xp, mels = system.hamiltonian.get_conn_padded(x[a:a + 1])
++        xp, mels = np.asarray(xp)[0], np.asarray(mels)[0]
++        keep = mels != 0
++        i1, s1 = nmap.to_chain(xp[keep])
++        e_loc[a] = np.sum(mels[keep] * amplitudes(T, i1) * s1) / psi0[a]
++    e = np.real(e_loc)
++    mean, sd = float(e.mean()), float(e.std(ddof=1))
++    se = sd / math.sqrt(n_samples)
++    z = (mean - e_exact) / se if se > 1e-10 * max(1.0, abs(e_exact)) else 0.0 if abs(mean - e_exact) < 1e-8 else math.inf
++    if log:
++        log(f"[mps] sampling check: {n_samples} perfect samples, mean {mean:.8f} +- {se:.2g} vs exact {e_exact:.8f} (z {z:+.2f})")
++    return {"n_samples": n_samples, "seed": seed, "mean_total": mean, "stderr_total": se,
++            "sample_variance_total": sd ** 2, "z": z, "imag_max": float(np.max(np.abs(np.imag(e_loc)))),
++            "connected_per_sample": int(conn), "wall_s": time.perf_counter() - t0}
++
++
++# ------------------------------------------------------------------ the scorecard's middle part
++
++def score(inst: dict, mps, card: dict, gate, lim: dict, n_samples: int, seed: int, log=print) -> float | None:
++    """The gates `size`, `real`, `sector`, `second cut` and `sampling` of one MPS file; returns the energy (total, with
++    the nuclear repulsion) or None. mps.evaluate does the format, the stated energy and the scorecard around it."""
++    import math
++    from . import chem, chem_large
++    p = chem.params(inst)
++    target = (p["n_up"], p["n_dn"])
++    if mps.orbitals is not None:
++        inst = chem.attach_orbitals(inst, mps.orbitals)
++    card["orbitals"] = {"n": mps.n_sites, "basis_functions": int(chem.molecule(inst).nao),
++                        "kind": "Loewdin" if mps.orbitals is None else "the file's own"}
++    tensors = mps.tensors()
++    try:
++        qs = charges(tensors, target)
++    except ValueError as exc:
++        gate("sector", "fail", str(exc))
++        return None
++    card["sector_deviation"] = 0.0
++    gate("sector", "pass", f"every bond state has definite particle numbers and the total is {target}")
++    c = cost(qs)
++    c2 = cost(qs, mps.n_sites // 3)
++    card["cost"] = dict(c, tflop_second_cut=c2["tflop_energy"])
++    log(f"[mps] {inst['instance_id']}: {mps.n_sites} orbitals of {card['orbitals']['basis_functions']} basis functions; "
++        f"chi_max {mps.chi_max} (largest charge sector {c['sector_max']}); <H> needs {c['tflop_energy']:.3g} Tflop, "
++        f"{c['gb_energy']:.3g} GB")
++    if c["gb_energy"] > lim["max_gb"] or c["tflop_energy"] > lim["max_tflop"]:
++        gate("size", "fail", f"<H> needs {c['gb_energy']:.3g} GB and {c['tflop_energy']:.3g} Tflop; "
++             f"limits {lim['max_gb']} GB, {lim['max_tflop']} Tflop (raise them with --max-gb / --max-tflop)")
++        return None
++    gate("size", "pass", f"{c['gb_energy']:.3g} GB, {c['tflop_energy']:.3g} Tflop")
++    t0 = time.perf_counter()
++    ints = chem.integrals(inst)
++    card["integrals_wall_s"] = time.perf_counter() - t0
++    o = mps.order
++    h, g = ints["h"][np.ix_(o, o)], ints["eri"][np.ix_(o, o, o, o)]
++    e_nuc = ints["e_nuc"]
++    del ints
++    r = energy(tensors, h, g, e_nuc, target, log=log)
++    E = r["value"]
++    card.update({"contraction_wall_s": r["wall_s"], "peak_gb": r["peak_gb"], "parts": r["parts"], "cut": r["cut"]})
++    gate("real", "pass" if abs(r["imag"]) <= 1e-10 * max(1.0, abs(E)) else "fail",
++         f"Im <H>/<psi|psi> = {r['imag']:.2e}")
++    if not math.isfinite(E):
++        gate("finite", "fail", "the energy is not finite")
++        return None
++    if c2["gb_energy"] <= lim["max_gb"] and c2["tflop_energy"] <= lim["max_tflop"]:
++        r2 = energy(tensors, h, g, e_nuc, target, cut=mps.n_sites // 3, log=log)
++        d = abs(r2["value"] - E)
++        gate("second cut", "pass" if d <= 1e-9 * max(1.0, abs(E)) else "fail",
++             f"the chain cut after {r2['cut']} orbitals instead of {r['cut']}, which moves terms between all parts of the "
++             f"sum, gives {r2['value']:.12f}, difference {d:.1e}")
++    else:
++        gate("second cut", "warn", f"skipped: needs {c2['gb_energy']:.3g} GB, {c2['tflop_energy']:.3g} Tflop")
++    del h, g
++    T = blocks([A / max(float(np.max(np.abs(A))), 1e-300) for A in tensors], qs)
++    conn = chem_large.n_connected(mps.n_sites, target[1], target[0])
++    if n_samples <= 0:
++        gate("sampling", "warn", "skipped (n_samples = 0)")
++    elif mps.n_sites > MAX_CHECK_ORBITALS or MAX_CHECK_AMPLITUDES / conn < MIN_CHECK_SAMPLES:
++        gate("sampling", "warn", f"skipped: {mps.n_sites} orbitals, {conn} connected configurations per sample")
++    else:
++        try:
++            s = sampling_check(inst, T, o, E, n_samples, seed, log=log)
++            card["sampling"] = s
++            ok = abs(s["z"]) <= 4.0 and s["imag_max"] <= 1e-6 * max(1.0, abs(E))
++            gate("sampling", "pass" if ok else "fail",
++                 f"{s['n_samples']} perfect samples, NetKet local energies: {s['mean_total']:.8f} +- "
++                 f"{s['stderr_total']:.2g} vs exact {E:.8f}, z {s['z']:+.2f} (limit 4.0)")
++        except ImportError as exc:
++            gate("sampling", "warn", f"skipped: {exc}")
++    return E
+diff --git a/tests/test_mps.py b/tests/test_mps.py
+index e18741c..98ae41e 100644
+--- a/tests/test_mps.py
++++ b/tests/test_mps.py
+@@ -3,7 +3,7 @@
+ Part A (numpy, h5py): the file format, its validation, the sector gate, the cost estimate.
+ Part B (--netket): the verifier's MPO against NetKet's Hamiltonian on random MPS in the instance's
+   sector (dense state vector over the sector, NetKet sparse matrix), several site orders, an
+-  antiperiodic axis, t', V1, V2, open axes; <H^2>; the sampling cross-check.
++  antiperiodic axis, t', V1, V2, open axes; <H^2>; the sampling cross-check; hydrogen in a Gaussian basis.
+ Part C (--tenpy): DMRG ground states with TeNPy on solved 4x4 instances, written with
+   adapters/mps_tenpy.py, against QMBL's exact energy, TeNPy's own energy and the dense NetKet
+   evaluation; a snake order; an antiperiodic axis with t' and V1 (against NetKet's ED); a wrong site
+@@ -148,6 +148,56 @@ def test_cost_estimate():
+               f"dense file {c['gb_mps']:.3g} GB")
+ 
+ 
++def test_hydrogen_energy_bruteforce():
++    """mps_chem.energy (every part of the two-electron sum, every cut) against the sum over all orbital quadruples with
++    explicit Jordan-Wigner matrices, on random charged MPS and random integrals (no integral symmetry beyond the
++    real 8-fold one, no symmetry between the halves); real and complex; states with mixed charges are refused."""
++    import itertools
++    import scipy.sparse as sp
++    from qrec_verify import mps_chem as MC
++    rng = np.random.default_rng(5)
++    F = MPS.local_ops("electron")["F"]
++    worst = 0.0
++    for n, target, cplx in ((4, (2, 1), False), (4, (2, 2), True), (5, (2, 3), True), (5, (3, 2), False)):
++        h = rng.normal(size=(n, n))
++        h = h + h.T
++        g = rng.normal(size=(n,) * 4)
++        g = g + g.transpose(1, 0, 2, 3)
++        g = g + g.transpose(0, 1, 3, 2)
++        g = g + g.transpose(2, 3, 0, 1)
++        ts = random_sector_mps(n, "electron", target, 2, rng, complex if cplx else float)
++        psi = np.ones((1, 1))
++        for A in ts:
++            psi = np.tensordot(psi, A, axes=(1, 0)).reshape(-1, A.shape[2])
++        psi = psi[:, 0]
++        ops = []                                         # c_(k,up), c_(k,dn) on the chain's Fock space
++        for k in range(n):
++            for s in range(2):
++                o = sp.identity(1)
++                for j in range(n):
++                    o = sp.kron(o, F if j < k else MC.C[s] if j == k else np.eye(4), format="csr")
++                ops.append(o)
++        one = [o @ psi for o in ops]
++        two = {(a, b): ops[a] @ one[b] for a in range(2 * n) for b in range(2 * n)}
++        e = sum(h[p, q] * np.vdot(one[2 * p + s], one[2 * q + s]) for p in range(n) for q in range(n) for s in range(2))
++        for p, q, r, s in itertools.product(range(n), repeat=4):
++            for x, y in itertools.product(range(2), repeat=2):
++                e += 0.5 * g[p, q, r, s] * np.vdot(two[2 * r + y, 2 * p + x], two[2 * s + y, 2 * q + x])
++        e = e / np.vdot(psi, psi)
++        for cut in range(n + 1):
++            worst = max(worst, abs(MC.energy(ts, h, g, 0.0, target, cut=cut)["value"] - e))
++        bad = [t.copy() for t in ts]
++        bad[1] = rng.normal(size=bad[1].shape)
++        for wrong, tgt in ((bad, target), (ts, (target[1] + 1, target[0]))):
++            try:
++                MC.energy(wrong, h, g, 0.0, tgt)
++            except ValueError:
++                continue
++            raise AssertionError("a state outside the sector was scored")
++    assert worst < 1e-11, worst
++    print(f"  hydrogen energy at every cut vs all orbital quadruples: {worst:.1e}")
++
++
+ def test_combine_deterministic():
+     """Two exact evaluations (sigma 0) of one file: equal energies verify, a difference above
+     rounding does not."""
+@@ -303,6 +353,87 @@ def nk_sampling_check_random():
+ 
+ # ------------------------------------------------------------------ part C (TeNPy)
+ 
++def nk_hydrogen():
++    """MPS files for hydrogen (qrec_verify/mps_chem.py; needs pyscf). On a 4-atom cc-pVDZ chain (20 orbitals): random MPS
++    in 5 orbitals of their own (a random orthonormal set) and in the 4 Loewdin orbitals of STO-6G score the energy of
++    NetKet's operator in the sector; the two ways of building that operator agree; pyscf's FCI in the state's orbitals
++    lies above FCI in the whole basis; the scorecard passes with a stated energy and fails with a wrong one; orbitals that
++    are not orthonormal, nearly dependent or of the wrong size are refused. Above 128 orbitals: a determinant written as
++    an MPS in RHF orbitals of H10 cc-pVTZ (140) scores pyscf's RHF energy."""
++    try:
++        from pyscf import scf
++    except ImportError:
++        print("  SKIP: pyscf is not installed (requirements-chem.txt)")
++        return
++    from qrec_verify import chem, hamiltonians as Hm, mps_chem as MC, score as SC
++    rng = np.random.default_rng(11)
++    quiet = lambda *_: None                                                                # noqa: E731
++    inst = json.loads(json.dumps(I.load("Hchain/chain_10_O_R1.8_sto6g")))
++    inst.update(instance_id="test/H4", n_sites=4, rows=[])
++    inst["params"].update(N_up=2, N_dn=2)
++    big = json.loads(json.dumps(inst))
++    big["params"]["basis"] = "cc-pVDZ"
++    S = chem.molecule(big).intor("int1e_ovlp")
++    X = chem.loewdin(S)
++    C = X @ np.linalg.qr(rng.normal(size=(20, 5)))[0]
++    # the operator from transformed integrals is from_pyscf_molecule's
++    a = Hm.build(big).hamiltonian
++    ints = chem.integrals(big)
++    b = chem.operator_from_integrals(ints, 2, 2)
++    x = np.asarray(a.hilbert.random_state(__import__("jax").random.PRNGKey(0), 4))
++    for v in x:
++        got = []
++        for H in (a, b):
++            xp, m = H.get_conn_padded(v[None])
++            d = {}
++            for y, w in zip(np.asarray(xp)[0].astype(int), np.asarray(m)[0]):
++                d[y.tobytes()] = d.get(y.tobytes(), 0.0) + float(w)
++            got.append(d)
++        dev = max(abs(got[0].get(k, 0.0) - got[1].get(k, 0.0)) for k in set(got[0]) | set(got[1]))
++        assert dev < 1e-10, dev
++    for label, ins, orb in (("5 orbitals of their own", big, C), ("Loewdin orbitals", inst, None)):
++        n = 4 if orb is None else 5
++        order = rng.permutation(n)
++        ts = random_sector_mps(n, "electron", (2, 2), 3, rng)
++        framed = ins if orb is None else chem.attach_orbitals(ins, orb)
++        system = Hm.build(framed)
++        nmap = MPS.NetKetMap(system, order, "electron")
++        xs = np.asarray(system.hilbert.all_states())
++        idx, sg = nmap.to_chain(xs)
++        psi = MPS.amplitudes(ts, idx) * sg
++        e = float(psi @ (system.hamiltonian.to_sparse() @ psi) / (psi @ psi))
++        path = write_mps(str(OUT / "h4.h5"), ts, order, "electron", energy=e, instance_id="test/H4", orbitals=orb)
++        card = MPS.evaluate(ins, path, seed=3, n_samples=256, log=quiet)
++        assert card["qualified"] and card["status"] == "pass" and abs(card["energy_total"] - e) < 1e-10, card
++        path = write_mps(str(OUT / "h4.h5"), ts, order, "electron", energy=e + 1e-4, orbitals=orb)
++        assert not MPS.evaluate(ins, path, seed=3, n_samples=0, log=quiet)["qualified"]
++        print(f"  random MPS in {label}: {card['energy_total']:.10f}, NetKet {e:.10f}, sampling z {card['sampling']['z']:+.2f}")
++    f5 = chem.fci_energy(chem.attach_orbitals(big, C))["fci_loewdin"]
++    f20 = chem.fci_energy(big)["fci_loewdin"]
++    assert f20 < f5, (f20, f5)
++    for wrong in (C * 1.001, C[:, [0, 0, 1]], C[:10], C + np.nan):
++        try:
++            chem.attach_orbitals(big, wrong)
++        except ValueError:
++            continue
++        raise AssertionError("wrong orbitals were accepted")
++    # above 128 orbitals
++    inst = I.load("Hchain/chain_10_O_R1.8_ccpvtz")
++    mol = chem.molecule(inst)
++    mf = scf.RHF(mol).run(conv_tol=1e-11)
++    n = 12
++    ts = []
++    for k in range(n):
++        A = np.zeros((1, 4, 1))
++        A[0, 3 if k < 5 else 0, 0] = 1.0
++        ts.append(A)
++    path = write_mps(str(OUT / "h10.h5"), ts, range(n), "electron", energy=mf.e_tot, orbitals=mf.mo_coeff[:, :n])
++    card = MPS.evaluate(inst, path, seed=1, n_samples=16, log=quiet)
++    assert card["qualified"] and abs(card["energy_total"] - mf.e_tot) < 1e-8, card
++    print(f"  RHF determinant of {inst['instance_id']} ({mol.nao} basis functions) as an MPS: {card['energy_total']:.9f}, "
++          f"pyscf {mf.e_tot:.9f}")
++
++
+ def chain_terms(inst, order):
+     basis, onsite, pairs = MPS.hamiltonian_terms(inst)
+     pos = np.empty(len(order), dtype=int)
+@@ -563,7 +694,7 @@ def bench():
+     note("bench", rows)
+ 
+ 
+-NETKET = [nk_mpo_vs_netket_random, nk_mpo_lattices, nk_sampling_check_random]
++NETKET = [nk_mpo_vs_netket_random, nk_mpo_lattices, nk_sampling_check_random, nk_hydrogen]
+ TENPY = [tp_j1j2_snake, tp_hubbard, tp_hubbard_antiperiodic]
+ ITENSOR = [it_j1j2, it_hubbard, it_hubbard_antiperiodic]
+ 
+-- 
+2.43.0
+
+
+From 01d7cff1c03488c5abe97d740e107e481295fbbb Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 24 Dec 2026 18:58:26 +0000
+Subject: [PATCH 2/3] block2 writer, documentation and tests for hydrogen MPS
+ files
+
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_017G5PMUyFWAf3ELGozeQ1Eu
+---
+ DESIGN.md              | 18 +++++++++--
+ MPS_FORMAT.md          | 34 ++++++++++++++++++++-
+ README.md              | 26 +++++++++++-----
+ adapters/mps_block2.py | 68 ++++++++++++++++++++++++++++++++++++++++++
+ 4 files changed, 136 insertions(+), 10 deletions(-)
+ create mode 100644 adapters/mps_block2.py
+
+diff --git a/DESIGN.md b/DESIGN.md
+index b1b3af2..0aae7f1 100644
+--- a/DESIGN.md
++++ b/DESIGN.md
+@@ -85,8 +85,8 @@ NetKet Hamiltonian, the spin sampler's exchange moves, the MPO and the exact dia
+ built from it. Square and Hubbard systems are unchanged bit for bit.
+ 
+ MPS route (`mps-score`): the new spin lattices, TFIsing and t-J are built as MPOs (checked against NetKet's operators
+-in `tests/test_mps.py`). Hydrogen (an MPO of the full two-electron Hamiltonian has bond dimension of order n_orb^2) and
+-the impurity models (spin-dependent complex hybridisation, Kanamori terms) are refused with that reason.
++in `tests/test_mps.py`). Hydrogen in a Gaussian basis is contracted without an MPO (`mps_chem.py`, below). The impurity
++models (spin-dependent complex hybridisation, Kanamori terms) are refused with that reason.
+ 
+ Gates of the new models (the statistics are unchanged):
+ - Hamiltonian identity: every new lattice or model reproduces QMBL's exact rows (1e-8 relative, or half a unit of the
+@@ -337,6 +337,20 @@ with different seeds and equal energies (relative 1e-11). `tests/test_mps.py` ch
+ NetKet's sparse Hamiltonian on random states in the sector (1e-10) and DMRG states from TeNPy and
+ ITensors.jl against QMBL's exact energies.
+ 
++### Hydrogen in a Gaussian basis
++
++An MPO of the full two-electron Hamiltonian has a bond dimension of order n_orb^2, so `mps_chem.py` sums
++`<psi|H|psi>` by parts instead: the chain is cut in the middle, and the terms with 4, 3, 2, 1 and 0 operators left of
++the cut are contracted from the reduced matrices of c, c c and c+ c and of the sums of three operators that end on one
++operator across the cut. The cost is about 5 n^3 chi^3 / 3 operations before the particle numbers divide it, the memory
++n^2 chi^2 / 2. Checks: `tests/test_mps.py` compares it with the sum over all orbital quadruples on random states, at
++every cut, and with NetKet's operator; on the scorecard, a second cut and perfect samples with NetKet's local energies.
++
++A state may bring its own orbitals (`chem.attach_orbitals`), m <= 128 orthonormal combinations of the basis functions.
++With P the projector on Fock states of these orbitals, psi = P psi and <psi|H|psi> = <psi|P H P|psi>, and P H P is the
++same Hamiltonian with the integrals over the m orbitals: the energy is exact for the instance's full basis. That is
++what opens the instances above 128 orbitals.
++
+ ## Decision
+ 
+ - One state is measured twice with independent sampler seeds, each with a fixed sample budget. The
+diff --git a/MPS_FORMAT.md b/MPS_FORMAT.md
+index bfc0442..1237958 100644
+--- a/MPS_FORMAT.md
++++ b/MPS_FORMAT.md
+@@ -11,12 +11,13 @@ reads the tensors, builds the instance's Hamiltonian itself and contracts the en
+ |---|---|---|
+ | `/` attribute `format` | string | `"qmbl-mps"` |
+ | `/` attribute `format_version` | integer | `1` |
+-| `/` attribute `local_basis` | string | `"spin-half"` (J1-J2, Heisenberg) or `"electron"` (Hubbard) |
++| `/` attribute `local_basis` | string | `"spin-half"` (J1-J2, Heisenberg) or `"electron"` (Hubbard, t-J, hydrogen in a Gaussian basis) |
+ | `/` attribute `n_sites` | integer | N, the number of lattice sites |
+ | `/` attribute `instance_id` | string, optional | the QMBL instance, e.g. `"Hubbard/square_16_P_4_8"`; checked when present |
+ | `/` attribute `energy` | float, optional | the energy of these tensors as the producing code computes it, total, in QMBL's units (below); checked when present |
+ | `/` attribute `producer` | string, optional | code and version |
+ | `/site_order` | int64, shape (N,) | `site_order[k]` = the QMBL site of chain position k |
++| `/orbitals` | float64, shape (n_ao, N), optional | hydrogen in a Gaussian basis only: the state's own orbitals, column i = orbital i (below) |
+ | `/tensors/0` ... `/tensors/{N-1}` | float64 or complex128, shape (chi_l, d, chi_r) | the tensor of chain position k |
+ | `/quantum_numbers/...` | anything, optional | ignored by the verifier |
+ 
+@@ -63,6 +64,32 @@ The Hubbard Hamiltonian is the verifier's (`qrec_verify/hamiltonians.py`):
+ `H = - sum_s sum_bonds t_b s_b (c+_i c_j + h.c.) + U sum_i n_i,up n_i,dn + V1 sum_<ij> n_i n_j + V2 sum_<<ij>> n_i n_j`,
+ t_b = t1 on nearest and t2 on next-nearest bonds, s_b = -1 on a bond that wraps an antiperiodic axis.
+ 
++## Hydrogen in a Gaussian basis
++
++`Hchain` and `Hsheet` instances with a basis set (not `none`) take the `electron` basis; N is the number of
++orbitals, not of atoms, at most 128. `site_order[k]` is the orbital at chain position k:
++
++- without `/orbitals`: the verifier's Loewdin orbitals (`qrec_verify/chem.py`: S^-1/2 of pyscf's atomic orbitals in
++  pyscf's order); N must be the size of the basis;
++- with `/orbitals`: column i holds the coefficients of orbital i in pyscf's atomic orbitals (`mol.ao_labels()`,
++  `cart=False`), N of them, at most as many as the basis has. Any orthonormal set: natural orbitals, localised ones,
++  all of a small basis or a part of a large one. This is how a state of a basis with more than 128 orbitals is
++  submitted.
++
++A state in N orthonormal orbitals, with all others empty, is a state of the instance's own Hilbert space. Its energy
++is therefore an upper bound to the instance's ground state whatever the orbitals are; a poor choice only costs energy.
++The verifier computes all integrals itself from the orbitals. It refuses orbitals that are not orthonormal to 1e-6
++(what is below that it removes) and ones built on nearly dependent combinations of the basis (a singular value of the
++coefficients above 1000), where rounding in the integrals would show.
++
++Every bond state must have definite (N_up, N_dn), i.e. the tensors have exact zeros elsewhere: DMRG with both
++particle numbers conserved gives this. A state from an SU(2) code must be expanded to that form first.
++`adapters/mps_block2.py` writes the file from block2 with SU(2) or SZ symmetry.
++
++    H = E_nuc + sum_{pq,s} h_pq c+_ps c_qs + 1/2 sum_{pqrs,s,t} (pq|rs) c+_ps c+_rt c_st c_qs
++
++`energy` is the total in hartree with the nuclear repulsion.
++
+ ## Units of the stated energy
+ 
+ `energy` is a total, in QMBL's convention: spins in Pauli units (4 x the S.S total; QMBL's per-site
+@@ -81,6 +108,11 @@ operators, multiply its energy by 4.
+ | sampling | perfect samples from the MPS, local energies with the verifier's NetKet Hamiltonian, which uses its own fermion ordering; mean against the exact energy | \|z\| > 4 (skipped with a warning above `max_gb_sampling`) |
+ | variance | `<H^2> - <H>^2 >= 0`, computed where `chi^2 D^2` fits in memory | negative |
+ 
++For hydrogen `sector` holds exactly or the file is refused; there is no `variance`; and one gate is added:
++`second cut`, the energy summed with the chain divided at another place (N/3 instead of N/2), which moves terms
++between all parts of the sum, must agree to 1e-9 relative. `sampling` runs up to 80 orbitals and about 6 x 10^5
++connected configurations per sample and is skipped with a warning above.
++
+ A wrong site order, local basis or fermion convention cannot produce a too-low energy: the verifier
+ evaluates whatever state the file describes with the correct Hamiltonian, which is always an upper
+ bound. Such a mistake usually makes the energy higher. It shows up only against a stated energy, so
+diff --git a/README.md b/README.md
+index 606a8f0..493d899 100644
+--- a/README.md
++++ b/README.md
+@@ -149,12 +149,17 @@ spin-up ones (NetKet's `SpinOrbitalFermions(n_orb, s=1/2, n_fermions_per_spin=(N
+ convention, as for Hubbard). A state written in another orbital basis (canonical RHF orbitals, natural orbitals) must
+ be rotated to these first; `op_verify.py neel-check` scores one Slater determinant of Loewdin orbitals, and
+ `op_verify.py ed-gate --small hchain:N:R:BASIS` scores your state's family on a small chain against exact
+-diagonalisation. MPS files of these models are refused with the reason.
++diagonalisation. MPS files of the impurity models are refused with the reason; those of hydrogen are scored exactly
++("Submitting an MPS").
+ 
+ Above 128 orbitals (v1.10; `qrec_verify/chem_large.py`) the verifier stores the two-electron integrals as Cholesky
+-vectors and scores Slater determinants: `--state det:state.npz` with `phi_dn` (n_orb x N_dn) and `phi_up`
++vectors and scores Slater determinants of all its orbitals: `--state det:state.npz` with `phi_dn` (n_orb x N_dn) and `phi_up`
+ (n_orb x N_up), real, in the Loewdin orbitals above; the local energy is the verifier's own determinant kernel. Other
+-states are not scored there (each sample would need psi on about 10^6 connected configurations). Refused with the
++states of all orbitals are not scored there (each sample would need psi on about 10^6 connected configurations). A state
++that lives in at most 128 orthonormal orbitals of the basis, all others empty, is scored like one of a small basis: as an
++MPS file with a dataset `orbitals`, or sampled with `--orbitals FILE.npz` (array `orbitals`, n_ao x m, in pyscf's
++atomic orbitals; configurations are then over these m orbitals). It is a state of the whole basis, so its energy is an
++upper bound for the instance. Refused with the
+ reason: bases whose Cholesky vectors would exceed 64 GB (above 850 orbitals) and bases whose overlap matrix is
+ nearly singular (smallest eigenvalue below 1e-10: no well-defined Loewdin orbitals).
+ 
+@@ -185,6 +190,13 @@ E = inner(psi', H, psi) / inner(psi, psi)
+ write_qmbl_mps("state.h5", psi, site_order; energy = E, instance_id = "Hubbard/square_16_P_4_8")
+ ```
+ 
++From block2, hydrogen in a Gaussian basis (SU(2) or SZ symmetry; `orbitals` as in `MPS_FORMAT.md`):
++
++```python
++from adapters.mps_block2 import write_block2
++write_block2("state.h5", driver, ket, orbitals=C, energy=E, instance_id="Hchain/chain_10_O_R1.8_ccpvtz")
++```
++
+ From any code that can dump its tensors as arrays:
+ 
+ ```python
+@@ -224,7 +236,8 @@ By model and lattice (v1.10; `DESIGN.md` has the checks behind each):
+ - t-J (with the n n / 4 term): square (L x L and the tilted tori), rectangular, ladders (periodic or antiperiodic),
+   the 24-site honeycomb flake.
+ - Hydrogen chains and sheets in a Gaussian basis (STO-nG, cc-pVXZ, aug-cc-pVXZ): any state up to 128 orbitals;
+-  Slater determinants up to 850 orbitals (v1.10) (`requirements-chem.txt`).
++  Slater determinants up to 850 orbitals (v1.10) (`requirements-chem.txt`); matrix product states and sampled states in
++  at most 128 orbitals of their own out of a basis of any size.
+ - Hydrogen chains and sheets in continuous space (`basis: none`, v1.10), open boundary; 4096 Markov chains on a GPU, 512 on CPU
+   (a 2^20-sample score of the largest chains takes hours on CPU).
+   Known limit (v1.10.1): on long chains the sampler's log|psi| decorrelates slowly, so the R-hat gate on log|psi|
+@@ -234,9 +247,8 @@ By model and lattice (v1.10; `DESIGN.md` has the checks behind each):
+ - Anderson impurity models: VarBench's single-band and three-band models, with spin-orbit coupling since v1.10.
+ - The electron gas (since v1.8): 2D and 3D cells.
+ 
+-Not covered: periodic hydrogen cells in continuous space; states other than Slater determinants above 128 orbitals,
+-Gaussian bases above 850 orbitals or with a nearly singular overlap; MPS files for hydrogen and impurity
+-models.
++Not covered: periodic hydrogen cells in continuous space; states that occupy more than 128 orbitals, other than Slater
++determinants (up to 850 orbitals, overlap not nearly singular); MPS files for impurity models.
+ 
+ ## Environment
+ 
+diff --git a/adapters/mps_block2.py b/adapters/mps_block2.py
+new file mode 100644
+index 0000000..6a3682d
+--- /dev/null
++++ b/adapters/mps_block2.py
+@@ -0,0 +1,68 @@
++"""Write a block2 MPS (pyblock2's DMRGDriver) of hydrogen in a Gaussian basis to the verifier's file format.
++
++    from adapters.mps_block2 import write_block2
++    write_block2("state.h5", driver, ket, orbitals=C, energy=E, instance_id="Hchain/chain_10_O_R1.8_ccpvtz")
++
++`driver` with symm_type SU2 or SZ, `ket` its MPS with one root, `orbitals` (n_ao, n_sites) the orbitals of the integrals
++the DMRG was run with, in pyscf's atomic orbitals (None: the verifier's Loewdin orbitals, all of them). An SU(2) state is
++expanded to one with definite (N_up, N_dn) on every bond; its bond dimension grows by a factor of 2 to 3. If the driver
++reordered the orbitals, pass `site_order` = the orbital (column of `orbitals`) at each chain position. Tested with
++block2 0.5.4. (On a chain in x -> -x, y -> -y irreps the point group of the driver is dropped: only the particle numbers
++matter to the file.)
++"""
++
++from __future__ import annotations
++
++import numpy as np
++
++from .mps_numpy import write_mps
++
++LOCAL = {(0, 0): 0, (1, 1): 1, (1, -1): 2, (2, 0): 3}        # block2 (N, 2 S_z) -> [empty, up, down, up+down]
++
++
++def block2_tensors(driver, ket) -> list:
++    """Dense tensors (left bond, 4, right bond) in the format's local basis."""
++    from pyblock2.algebra.io import MPSTools
++    from pyblock2.driver.core import SymmetryTypes
++    ket = driver.copy_mps(ket, tag="QMBL-EXPORT")
++    if ket.dot != 1:
++        ket = driver.adjust_mps(ket, dot=1)[0]
++    if SymmetryTypes.SU2 in driver.symm_type:
++        ket = driver.mps_change_to_sz(ket, "QMBL-EXPORT-SZ")
++    blocks = MPSTools.from_block2(ket).tensors
++    n = len(blocks)
++
++    def label(q):
++        return int(q.n), int(q.twos), int(q.pg)
++
++    offset, size, sites = [{} for _ in range(n + 1)], [0] * (n + 1), []
++    for k, t in enumerate(blocks):
++        site = []
++        for b in t.blocks:
++            a, q = np.asarray(b.reduced), [label(x) for x in b.q_labels]
++            if k == 0 and a.ndim == 2:
++                q, a = ["left end"] + q, a[None]
++            elif k == n - 1 and a.ndim == 2:
++                q, a = q + ["right end"], a[..., None]
++            for bond, c, d in ((k, q[0], a.shape[0]), (k + 1, q[2], a.shape[2])):
++                if c not in offset[bond]:
++                    offset[bond][c] = size[bond]
++                    size[bond] += d
++            site.append((q, a))
++        sites.append(site)
++    out = []
++    for k, site in enumerate(sites):
++        A = np.zeros((size[k], 4, size[k + 1]))
++        for q, a in site:
++            i, j = offset[k][q[0]], offset[k + 1][q[2]]
++            A[i:i + a.shape[0], LOCAL[q[1][:2]], j:j + a.shape[2]] = a[:, 0, :]
++        out.append(A)
++    return out
++
++
++def write_block2(path: str, driver, ket, *, orbitals=None, site_order=None, energy: float | None = None,
++                 instance_id: str | None = None, producer: str = "block2") -> str:
++    tensors = block2_tensors(driver, ket)
++    order = range(len(tensors)) if site_order is None else site_order
++    return write_mps(path, tensors, order, "electron", energy=energy, instance_id=instance_id, producer=producer,
++                     orbitals=orbitals)
+-- 
+2.43.0
+
+
+From 9644385ea57d47e160c701e3a9bd7123c196fc73 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Thu, 24 Dec 2026 19:50:59 +0000
+Subject: [PATCH 3/3] MPS writer: gzip tensors that are mostly zeros; less
+ memory for the mirrored half
+
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_017G5PMUyFWAf3ELGozeQ1Eu
+---
+ adapters/mps_numpy.py   | 3 ++-
+ qrec_verify/mps_chem.py | 6 +++---
+ 2 files changed, 5 insertions(+), 4 deletions(-)
+
+diff --git a/adapters/mps_numpy.py b/adapters/mps_numpy.py
+index 5ac4442..78f3253 100644
+--- a/adapters/mps_numpy.py
++++ b/adapters/mps_numpy.py
+@@ -102,7 +102,8 @@ def write_mps(path: str, tensors, site_order, local_basis: str, *, energy: float
+             f.create_dataset("orbitals", data=np.asarray(orbitals, dtype=np.float64))
+         g = f.create_group("tensors")
+         for k, a in enumerate(out):
+-            g.create_dataset(str(k), data=np.ascontiguousarray(a, dtype=dtype))
++            zeros = a.size - np.count_nonzero(a)         # blocks written densely: gzip removes the zeros, h5py reads it back
++            g.create_dataset(str(k), data=np.ascontiguousarray(a, dtype=dtype), compression="gzip" if 2 * zeros > a.size else None)
+         if quantum_numbers:
+             q = f.create_group("quantum_numbers")
+             for name, v in quantum_numbers.items():
+diff --git a/qrec_verify/mps_chem.py b/qrec_verify/mps_chem.py
+index 5fcc4e9..a6baf9c 100644
+--- a/qrec_verify/mps_chem.py
++++ b/qrec_verify/mps_chem.py
+@@ -360,7 +360,7 @@ def energy(tensors: list, h: np.ndarray, g: np.ndarray, e_nuc: float, target: tu
+                     qr = _add(ql, SITE_Q[s])
+                     d[(target[1] - qr[1], target[0] - qr[0]), swap[s]] = np.ascontiguousarray(b.T)
+                 sites.append(d)
+-            hh, gg = h[np.ix_(rev, rev)].copy(), g[np.ix_(rev, rev, rev, rev)]
++            hh, gg = h[np.ix_(rev, rev)].copy(), g[::-1, ::-1, ::-1, ::-1]
+             hh[:n - cut, n - cut:] = hh[n - cut:, :n - cut] = 0.0         # the left half's R_a carries the hops across
+         H = Half(hh, gg, dtype)
+         for i, t in enumerate(sites):
+@@ -469,9 +469,9 @@ def cost(qs: list, cut: int | None = None) -> dict:
+                     flop += 2.0 * ops * (dl * dl * dr + dl * dr * dr)
+             widest = max(widest, (4 * (L + 1) ** 2 + 2 * n) * float(sum(d * d for d in b.values())) * 8)
+         held += widest
+-    return {"tflop_energy": flop / 1e12, "gb_energy": (1.5 * held + 3 * 8.0 * n ** 4) / 1e9, "chi_max": max(len(q) for q in qs),
++    return {"tflop_energy": flop / 1e12, "gb_energy": (1.5 * held + 2 * 8.0 * n ** 4) / 1e9, "chi_max": max(len(q) for q in qs),
+             "sector_max": max(max(d.values()) for d in dims),
+-            "scaling": "flop ~ 5 n^3 chi^3 / 3 before the charges; memory ~ n^2 chi^2 / 2 + 3 n^4"}
++            "scaling": "flop ~ 5 n^3 chi^3 / 3 before the charges; memory ~ n^2 chi^2 / 2 + 2 n^4"}
+ 
+ 
+ # ------------------------------------------------------------------ amplitudes and perfect samples by charge
+-- 
+2.43.0
+

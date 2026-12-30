@@ -1,0 +1,2 @@
+N 30 R 2.4 step 0.128 Rhat log|psi| 64:1.209 128:1.090 256:1.040  staggered moment 1.140  start value 0.042 later 0.022 rms 0.221 218s
+N 30 R 3.2 step 0.132 Rhat log|psi| 64:1.278 128:1.102 256:1.052  staggered moment 1.246  start value 0.241 later 0.119 rms 0.239 213s

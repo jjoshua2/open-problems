@@ -1,0 +1,19 @@
+[hydrogen] Hchain/chain_30_O_R2.8_none: all-electron Gaussian Metropolis, 32 chains, 50 moves per sample, step tuned to acceptance 0.5 in the first 80 % of 4000 burn-in moves; budget 8192 samples; cap 12.0 h; seed 1
+[hydrogen] burn-in 4000 moves, step 0.1332 bohr, 122.7 s
+Hchain/chain_30_O_R2.8_none E/atom -0.5380832 +- 6.4e-05 status warn qualified True
+  gate chains pass M = 32
+  gate rhat warn max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0467
+  gate ess warn ESS bulk 4111, tail 4458, IAT 1.85
+  gate sigma_agreement pass sigma max/min over (IAT, blocking, chain means) = 1.19
+  gate thermalisation pass Geweke z +0.77, halves z +0.63, MSER cut 3.9% (z +1.14)
+  gate tails pass Hill tail index 3.41 (sqrt-n 3.41, 0.1% nan)
+  gate acceptance pass mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0
+  gate modes warn high-log|psi| chains 0.094 at +1.13, weight 0.906
+  physics coulomb True potential on 16 samples and the nuclear repulsion 32.089147831290 vs pyscf point charges (gto.mole.energy_nuc)
+  physics kinetic_paths True forward Laplacian vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 8.39e-06); mean 12.98406246 vs 12.98406223, gap 2.33e-07 (limit 2.06e-04: 0
+  physics kinetic_estimators True mean -1/2 (lap + grad^2) log psi 13.23802021 vs mean 1/2 |grad log psi|^2 13.19004464 (difference +4.80e-02 +- 1.06e-01)
+  physics continuity True largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron through the molecule (tol 1e-06)
+  physics gradient True largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 1 bohr, times 1 bohr (max 1000)
+  physics compression True B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (towards the centre of the nuclei) (all electrons squeezed, one electron moved towards another) on 32 samples of each of
+  physics antisymmetry True log psi after swapping two electrons of the same spin = log psi + i pi (36 pairs)
+  physics decay True log|psi| falls as one electron moves 20, 40, 80 bohr beyond the molecule (8 samples)
