@@ -1,0 +1,12 @@
+{
+  "seconds": 77.26579263599706,
+  "conservativePriorSeconds": 30,
+  "cumulativeConservativeSeconds": 107.26583710200066,
+  "maxRssKiB": 1589064,
+  "cpus": [
+    0,
+    1
+  ],
+  "user": 77.04976,
+  "system": 3.566287
+}

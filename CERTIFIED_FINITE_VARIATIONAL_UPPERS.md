@@ -2840,3 +2840,11 @@ Actual signed PA4×4 fixed8+8 U8. Full exact signed Rayleigh independently check
 | Instance | Physical certified upper | Storage total upper | Witness |
 |---|---:|---:|---|
 | Hubbard/square_16_PA_8_8 | −0.5399194409000625 t/site | −8.638711054401 | Exact full repulsive Rayleigh, [independent audit](research/certified-Hubbard-PA16-half-U8-fixed-ground-trial/independent/AUDIT.md) |
+
+## AP16 selected sparse rank7 chart — independently verified mixed (December 30 UTC)
+
+Exact fixed top65,536 rank7 metric residual coordinates, full ranking all68,596,440 reps, exact inherited M7 plus complete sparse reachable rank8 (382,333 orbits). U−22.518351230264t gain .000753605073 misses .005 material gate; V .403607314043772 down1.790226% passes no-higher, 25% stretch NONWIN. [Proof](research/certified-Holstein-AP16-M6-selected-rank7-residual/RESULT.md). No pole/lower/phase/official record.
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Holstein/chain_16_A_f8_w1_g1.5 | −22.518351230264 t total | −22.518351230264 | Exact sparse selected residual Rayleigh, [independent audit](research/certified-Holstein-AP16-M6-selected-rank7-residual/independent/AUDIT.md) |

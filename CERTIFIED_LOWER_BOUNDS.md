@@ -9022,3 +9022,11 @@ Actual signed PA4x4 fixed8+8 U6 source9c3cb1326fc70080446580905d404eafbed6637b, 
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Hubbard/square_16_PA_8_6 | -0.682023011314625 t/site | -10.912368181034 | HUBBARD-PA16-HALF-U6-CONE-FP32 | ready; independently verified full signed matrix residual and all25 PSD blocks |
+
+## PA16 half-filled U8 exact full spin-reflection matrix cone FP32 precision bound (December 30 UTC)
+
+Actual signed PA4x4 fixed8+8 U8 sourceaa8df537a3dfb01dc9c90adf939a522f44329009, down-PH shift+64, fixed attractive ell−72.638711154401. Independent exact full signed C/R over165,636,900 coords,88,473,600 visits, exact residual²<.001 and all25 C real irrep blocks PD,83,749,732 lookups. Strictly positive G yields exact L−8.638711154401 with prior U−8.638711054401, width1e−7t, unique IEEE binary32. Original U≤−8.64 energy gate NONWIN stands, lower proves that threshold impossible by .001288845599t. No pole, phase or official score. [Independent proof](research/certified-Hubbard-PA16-half-U8-cone-FP32/RESULT.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Hubbard/square_16_PA_8_8 | -0.5399194471500625 t/site | -8.638711154401 | HUBBARD-PA16-HALF-U8-CONE-FP32 | ready; independently verified full signed matrix residual and all25 PSD blocks |

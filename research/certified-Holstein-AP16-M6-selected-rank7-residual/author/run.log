@@ -1,0 +1,6 @@
+basis 6 rows 30018404 expanded 960269310
+signed128 preflight maxAbsBase 65376501982192768, rank7 row bound 1372906541626048128, full row bound 13336806404367324672
+selection frozen 65536 rows
+chart sparse directed links 145626 dimension 65537
+sole delta frozen, base coefficient -1.8153544908007726
+exact sparse complete rows 1189795 rank8 382333

@@ -2,7 +2,7 @@
 item: X-Hubbard-PA16-half-U8-cone-FP32
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T12:04Z
 branch: research-index
 index_commit: 8f58a5424fa5e2191795e10609b18546b43e7e05
@@ -16,3 +16,5 @@ budget: 2CPU/30min/3GiB, preflight combined memory, no full dense C/R or WSL/GPU
 ---
 
 Actual prior index audit321a0322a675419a6f8625e6bcc88dace3b9afe09f7440f1af88af64dcbb8861 clean. U8 ground independent exact evidence manifestdeb2139fbd09b3a26a914c995afb47d2a5eea0d8612d106c9b2b82995b83e79d; original nonwin preserved and archived with this claim. New objective independently certify ground interval FP32, no threshold rescue.
+
+**Done:** independent exact full residual and all25 positive blocks PASS, E0 [−8.638711154401,−8.638711054401]t width1e−7, unique FP32. Original upper gate NONWIN preserved; now proved impossible by exact L.

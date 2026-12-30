@@ -2,7 +2,7 @@
 item: X-Holstein-AP16-M6-selected-rank7-residual
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T11:57Z
 branch: research-index
 index_commit: c361739a5f4cde6993d93c5b77f026bcd9b85d12
@@ -16,3 +16,5 @@ budget: 2CPU/30min/3.5GiB, preflight full counts/memory, no dense M7/M8; abort o
 ---
 
 Actual archive/postclaim audit993fd0f8dac0fdfa66b161a18dfdce1f7f55fefa8140ecab3d6363ba66481780 clean, unrelated Claude tJ result preserved. Design only before claim, no numerical candidate or threshold scan. One selected sparse extension intended to scale beyond dense tiers.
+
+**Done:** independent exact selection/full sparse exterior PASS, U−22.518351230264 gain .000753605073 below .005 NONWIN; V=.403607314043772 down1.790226% PASS no-higher, 25% stretch NONWIN. Exact arithmetic-only repair preserved, no candidate before it. No lower.

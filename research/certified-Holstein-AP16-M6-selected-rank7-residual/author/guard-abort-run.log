@@ -1,0 +1,2 @@
+basis 6 rows 30018404 expanded 960269310
+selected: selected.cpp:177: void exact(): Assertion `J(maxbase)*204<INT64_MAX' failed.

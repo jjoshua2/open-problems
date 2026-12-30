@@ -1,0 +1,112 @@
+--- /tmp/ap16_m6_selected/guard-abort-selected.cpp	2026-12-30 07:02:04.333657975 -0500
++++ /tmp/ap16_m6_selected/selected.cpp	2026-12-30 07:02:04.355990621 -0500
+@@ -76,13 +76,13 @@
+ cpp_int big(W x){uint64_t v[2]={(uint64_t)x,(uint64_t)(x>>64)};cpp_int a;mpz_import(a.get_mpz_t(),2,-1,sizeof(uint64_t),0,0,v);return a;}
+ cpp_int bigSigned(J x){return x>=0?big(W(x)):-big(W(-x));}
+ I checked(J x){assert(x>=-J(INT64_MAX)&&x<=J(INT64_MAX));return (I)x;}
+-I aval(const Basis& b,const vector<I>& x,Row r) {
++J aval(const Basis& b,const vector<I>& x,Row r) {
+  int k=r.r;I q=k<=b.M?x[b.get(r.m,r.t)]:0;J v=J(4*k-36)*q;
+  if(k<=b.M)for(int j:sym[r.m].hop)v-=J(4)*x[b.get(j,r.t)];
+  for(int h=0;h<16;h++){int n=(r.t>>(3*h))&7,s=(r.m&(1<<h))?3:-3;K d=1ull<<(3*h);if(n)v-=J(s)*n*x[b.get(r.m,r.t-d)];if(k<b.M)v-=J(s)*x[b.get(r.m,r.t+d)];}
+- return checked(v);
++ return v;
+ }
+-struct Entry{K key;I a;uint64_t weight;W score;};
++struct Entry{K key;J a;uint64_t weight;cpp_int score;};
+ bool better(const Entry&a,const Entry&b){return a.score!=b.score?a.score>b.score:a.key<b.key;}
+ struct Better { bool operator()(const Entry&a,const Entry&b)const{return better(a,b);} };
+ template<class F> void enrank(int rank,F func){
+@@ -140,7 +140,7 @@
+  {int t=omp_get_thread_num();size_t l=a.size()*t/2,u=a.size()*(t+1)/2;double v=0;for(size_t i=l;i<u;i++)v+=a[i]*b[i];partial[t]=v;}return partial[0]+partial[1];}
+ void scalev(vector<double>&a,double c){for(double&v:a)v*=c;}
+ void axpy(vector<double>&a,const vector<double>&b,double c){for(size_t i=0;i<a.size();i++)a[i]+=c*b[i];}
+-vector<I> propose(const vector<Entry>&sel,const unordered_map<K,U>&ix,cpp_int N0,cpp_int M0){
++vector<J> propose(const vector<Entry>&sel,const unordered_map<K,U>&ix,cpp_int N0,cpp_int M0){
+  Chart A(sel,ix,N0,M0);const int steps=80;size_t n=sel.size()+1;
+  vector<double> start(n,0.),prev(n),v(n),w(n),alpha(steps),beta(steps);start[0]=1;v=start;
+  for(int j=0;j<steps;j++){A.apply(v,w);if(j)axpy(w,prev,-beta[j-1]);alpha[j]=dot(v,w);axpy(w,v,-alpha[j]);beta[j]=sqrt(dot(w,w));assert(beta[j]>1e-12&&isfinite(beta[j]));scalev(w,1/beta[j]);prev.swap(v);v.swap(w);}
+@@ -149,21 +149,21 @@
+  vector<double> coeff(steps);ifstream ci("coefficients.txt");for(double&c:coeff)assert(ci>>c);
+  fill(prev.begin(),prev.end(),0.);v=start;vector<double>out(n,0.);
+  for(int j=0;j<steps;j++){axpy(out,v,coeff[j]);if(j+1==steps)break;A.apply(v,w);if(j)axpy(w,prev,-beta[j-1]);axpy(w,v,-alpha[j]);scalev(w,1/beta[j]);prev.swap(v);v.swap(w);}
+- assert(isfinite(out[0])&&out[0]!=0);vector<I> delta(sel.size());
++ assert(isfinite(out[0])&&out[0]!=0);vector<J> delta(sel.size());
+  for(size_t i=0;i<sel.size();i++){
+    long double x=(long double)out[i+1]/out[0]*sqrtl((long double)N0.get_d()/(8*sel[i].weight));
+-   assert(isfinite(x)&&fabsl(x)<(long double)INT64_MAX-1);
+-   delta[i]=llroundl(x);
++   assert(isfinite(x)&&fabsl(x)<ldexpl(1.L,110));
++   delta[i]=(J)roundl(x);
+  }
+- writeq("delta.json",delta);cerr<<"sole delta frozen, base coefficient "<<setprecision(17)<<out[0]<<"\n";return delta;
++ ofstream ds("delta.json");ds<<"[";for(size_t i=0;i<delta.size();i++){if(i)ds<<",";ds<<"\""<<bigSigned(delta[i])<<"\"";}ds<<"]";ds.close();cerr<<"sole delta frozen, base coefficient "<<setprecision(17)<<out[0]<<"\n";return delta;
+ }
+-I deltaAt(int m,K t,const unordered_map<K,U>&ix,const vector<I>&d){auto it=ix.find(key(m,to3(t)));return it==ix.end()?0:d[it->second];}
+-I adelta(Key80 r,int rank,const unordered_map<K,U>&ix,const vector<I>&delta){
++J deltaAt(int m,K t,const unordered_map<K,U>&ix,const vector<J>&d){auto it=ix.find(key(m,to3(t)));return it==ix.end()?0:d[it->second];}
++J adelta(Key80 r,int rank,const unordered_map<K,U>&ix,const vector<J>&delta){
+  J v=0;int m=r.m;K t=r.t;
+  if(rank==7){v=J(-8)*deltaAt(m,t,ix,delta);for(int j:sym[m].hop)v-=J(4)*deltaAt(j,t,ix,delta);}
+  if(rank==6)for(int h=0;h<16;h++){int s=(m&(1<<h))?3:-3;v-=J(s)*deltaAt(m,t+(1ull<<(4*h)),ix,delta);}
+  if(rank==8)for(int h=0;h<16;h++){int n=(t>>(4*h))&15,s=(m&(1<<h))?3:-3;if(n)v-=J(s)*n*deltaAt(m,t-(1ull<<(4*h)),ix,delta);}
+- return checked(v);
++ return v;
+ }
+ void exact(){
+  Basis b(6);
+@@ -174,21 +174,21 @@
+  for(size_t i=0;i<base.size();i++){assert((i<q.size())==(b.rows[i].r<=5));I x=i<q.size()?q[i]:0;assert(abs(x)<=1000000000000LL&&abs(base[i])<=190000000000000LL);base[i]=checked(-J(32204)*x-J(1086)*base[i]);maxbase=max(maxbase,abs(base[i]));}
+  vector<I>().swap(q);b.releaseRows();
+  // A full row absolute bound for ranks<=8, and rank7 exterior uses downward only.
+- assert(J(maxbase)*204<INT64_MAX);
+- W bound=W(maxbase)*21,maxw=32*fac[7];assert(bound<=W(-1)/bound&&bound*bound<=W(-1)/maxw);
++ assert(maxbase>0&&J(maxbase)*204<(J(1)<<72));
++ J bound=J(maxbase)*21;cerr<<"signed128 preflight maxAbsBase "<<maxbase<<", rank7 row bound "<<bigSigned(bound)<<", full row bound "<<bigSigned(J(maxbase)*204)<<"\n";
+  cpp_int N0,M0,S0,expectedRank7;ifstream pin("parent-exact.txt");pin>>N0>>M0>>S0>>expectedRank7;assert(pin&&N0>0&&S0>0);
+  priority_queue<Entry,vector<Entry>,Better> heap;const size_t Ksel=65536;
+- uint64_t count=0,expanded=0,nonzero=0;cpp_int total=0;W running=0;
++ uint64_t count=0,expanded=0,nonzero=0;cpp_int total=0;
+  enrank(7,[&](Row r){
+-   I a=aval(b,base,r);uint64_t g=tf(r.t);assert(fac[7]%g==0);uint64_t w=uint64_t(r.w)*(fac[7]/g);W aa=W(abs(a));assert(aa<=bound);W score=aa*aa*w;
++   J a=aval(b,base,r);uint64_t g=tf(r.t);assert(fac[7]%g==0);uint64_t w=uint64_t(r.w)*(fac[7]/g);J aa=a<0?-a:a;assert(aa<=bound);cpp_int z=bigSigned(a);cpp_int score=z*z*w;
+    count++;expanded+=r.w;if(!score)return;nonzero++;
+-   if(W(-1)-running<score){total+=big(running);running=0;}running+=score;
++   total+=score;
+    Entry x{((K)r.m<<48)|r.t,a,w,score};if(heap.size()<Ksel)heap.push(x);else if(better(x,heap.top())){heap.pop();heap.push(x);}
+  });
+- total+=big(running);assert(count==68596440&&expanded==2194901280&&heap.size()==Ksel&&total==expectedRank7);
++ assert(count==68596440&&expanded==2194901280&&heap.size()==Ksel&&total==expectedRank7);
+  vector<Entry> sel;while(!heap.empty()){sel.push_back(heap.top());heap.pop();}sort(sel.begin(),sel.end(),better);
+  unordered_map<K,U> ix;ix.reserve(sel.size()*2);cpp_int captured=0;ofstream f("selection.tsv");
+- f<<"key\tAqprime\tweight7\tscore\n";for(size_t i=0;i<sel.size();i++){auto r=sel[i];assert(ix.emplace(r.key,i).second);f<<r.key<<"\t"<<r.a<<"\t"<<r.weight<<"\t"<<big(r.score)<<"\n";captured+=big(r.score);}f.close();
++ f<<"key\tAqprime\tweight7\tscore\n";for(size_t i=0;i<sel.size();i++){auto r=sel[i];assert(ix.emplace(r.key,i).second);f<<r.key<<"\t"<<bigSigned(r.a)<<"\t"<<r.weight<<"\t"<<r.score<<"\n";captured+=r.score;}f.close();
+  ofstream sr("selection-receipt.json");sr<<"{\"rank7Rows\":"<<count<<",\"expanded\":"<<expanded<<",\"nonzero\":"<<nonzero<<",\"selected\":"<<sel.size()<<",\"maxAbsBase\":"<<maxbase<<",\"scoreTotal\":\""<<total<<"\",\"scoreCaptured\":\""<<captured<<"\"}\n";sr.close();
+  assert(system("sha256sum selection.tsv > selection.sha256")==0);cerr<<"selection frozen "<<sel.size()<<" rows\n";
+  auto delta=propose(sel,ix,N0,M0);
+@@ -197,19 +197,19 @@
+   reach.insert(key4(m,t));for(int j:sym[m].hop)reach.insert(key4(j,t));
+   for(int h=0;h<16;h++){K step=1ull<<(4*h);if((t>>(4*h))&15)reach.insert(key4(m,t-step));reach.insert(key4(m,t+step));}
+  }
+- assert(reach.size()<=40*Ksel);array<array<cpp_int,6>,9> sums{};array<uint64_t,9> counts{},exp{};I maxd=0,maxAd=0;for(I x:delta)maxd=max(maxd,abs(x));assert(J(maxd)*204<INT64_MAX);
++ assert(reach.size()<=40*Ksel);array<array<cpp_int,6>,9> sums{};array<uint64_t,9> counts{},exp{};J maxd=0,maxAd=0;for(J x:delta)maxd=max(maxd,x<0?-x:x);assert(maxd<(J(1)<<110)&&maxd*204<(J(1)<<118));
+  for(auto r:reach){int rank=rank4(r.t);assert(rank>=6&&rank<=8);uint64_t w=weight4(r); // includes 8! metric
+-   I d=rank==7?deltaAt(r.m,r.t,ix,delta):0;
+-   I ad=adelta(r,rank,ix,delta);maxAd=max(maxAd,abs(ad));I aq=rank<=7?aval(b,base,Row{to3(r.t),r.m,(uint8_t)rank,0}):0;
++   J d=rank==7?deltaAt(r.m,r.t,ix,delta):0;
++   J ad=adelta(r,rank,ix,delta);maxAd=max(maxAd,ad<0?-ad:ad);J aq=rank<=7?aval(b,base,Row{to3(r.t),r.m,(uint8_t)rank,0}):0;
+    I q0=rank==6?base[b.get(r.m,to3(r.t))]:0;
+-   cpp_int ww(w);
+-   sums[rank][0]+=ww*d*d;sums[rank][1]+=ww*d*aq;sums[rank][2]+=ww*q0*ad;sums[rank][3]+=ww*d*ad;sums[rank][4]+=ww*aq*ad;sums[rank][5]+=ww*ad*ad;
++   cpp_int ww(w),dd=bigSigned(d),aa=bigSigned(ad),aq0=bigSigned(aq);
++   sums[rank][0]+=ww*dd*dd;sums[rank][1]+=ww*dd*aq0;sums[rank][2]+=ww*q0*aa;sums[rank][3]+=ww*dd*aa;sums[rank][4]+=ww*aq0*aa;sums[rank][5]+=ww*aa*aa;
+    counts[rank]++;
+    // Disjoint physical orbit expansion from w times prod factorial /8!
+    uint64_t ff=1;for(int h=0;h<16;h++)ff*=fac[(r.t>>(4*h))&15];assert((w*ff)%fac[8]==0);exp[rank]+=w*ff/fac[8];
+  }
+  assert(counts[8]<=16*Ksel);
+- array<cpp_int,6> corr{};ofstream o("correction.json");o<<"{\"reachableRows\":"<<reach.size()<<",\"maxAbsDelta\":"<<maxd<<",\"maxAbsAdelta\":"<<maxAd<<",\"ranks\":[";
++ array<cpp_int,6> corr{};ofstream o("correction.json");o<<"{\"reachableRows\":"<<reach.size()<<",\"maxAbsDelta\":"<<bigSigned(maxd)<<",\"maxAbsAdelta\":"<<bigSigned(maxAd)<<",\"ranks\":[";
+  for(int k=6;k<=8;k++){if(k>6)o<<",";o<<"{\"rank\":"<<k<<",\"rows\":"<<counts[k]<<",\"expanded\":"<<exp[k]<<",\"moments\":[";for(int j=0;j<6;j++){if(j)o<<",";o<<"\""<<sums[k][j]<<"\"";corr[j]+=sums[k][j];}o<<"]}";}
+  assert(corr[1]==corr[2]&&sums[8][5]>0);
+  o<<"],\"corrections\":[";for(int j=0;j<6;j++){if(j)o<<",";o<<"\""<<corr[j]<<"\"";}
