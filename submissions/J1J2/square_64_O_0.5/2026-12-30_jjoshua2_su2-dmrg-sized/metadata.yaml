@@ -22,7 +22,7 @@ state:
 compute:
   hardware: "4-core Intel Xeon 2.1 GHz virtual machine, 16 GB memory, no GPU"
   gpu_hours: 0
-  cpu_core_hours: 4
+  cpu_core_hours: 2
   notes: "DMRG only, continued from an earlier state. Each of our two scoring runs took 8 minutes for the contraction on 4 shared threads."
 paper: null
 date: "2026-12-30"
