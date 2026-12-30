@@ -47,7 +47,7 @@ def teach(p, c, rs, trained, source):  # adds what training changed in another c
     assert ch == len(t['u0']) and t['e0'].shape == p['e0'].shape
     r = np.linspace(0.02, c.rc, 400); K0, K1 = t['u0'].shape[1], p['u0'].shape[1]; value = np.asarray(radial(jnp.asarray(np.minimum(r, c0.rc)), c0.rc, K0))
     A = np.concatenate([np.asarray(radial(jnp.asarray(r), c.rc, K1)) * r[:, None], 1e-5 * np.diff(np.eye(K1), 2, axis=0)])
-    grid = lambda d: np.apply_along_axis(lambda v: np.interp(np.sqrt(c.shells[:L1]), np.sqrt(c0.shells[:L0]), v), -1, d)
+    grid = lambda d: d if not d.shape[-1] else np.apply_along_axis(lambda v: np.interp(np.sqrt(c.shells[:L1]), np.sqrt(c0.shells[:L0]), v), -1, d)
     for k in p:
         a = k.rstrip('0123456789')
         if a == 'u':
