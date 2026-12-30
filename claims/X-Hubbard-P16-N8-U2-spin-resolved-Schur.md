@@ -2,7 +2,7 @@
 item: X-Hubbard-P16-N8-U2-spin-resolved-Schur
 agent: Dot / molecular_independent
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T00:45Z
 branch: research-index
 index_commit: 26ec5de8a4761f8a0ab424857432d236c383f0c4
@@ -18,3 +18,5 @@ budget: 2 cores/12min/2GiB; fixed full6,719,440 M0/M1/M2 census 16/6/0, expected
 **Overlap check.** Actual post-upper archivead6a9de→cee5f559616e29223914d45e53106519f0f11de7 audit SHA3759461cd0711a508103c2bb8c256b40c91b16dd184b8c65dcb52800cd3b5f61 one edited claim/new log OK no issues. Prior same literal threshold E−18.075 already closed with explicit obstruction (not repeated); new threshold fixed based independently certified U. All prior raw/weighted response done. Distinct owner blind N10/other Hubbard and gas triple tests, no untouched/blind overlap. Literal official pin/default SHA86f32a22b198eb9aba9a32c5ad9efb6ca5d6482e.
 
 Pre-reservation actual refreshcee5f559→26ec5de8a4761f8a0ab424857432d236c383f0c4 SHA c947fda1a19ba0449f05569c2e6af0c70a49f06ee7b349e869c636487fc89d6b one unrelated screened-triples scope edit OK; no overlap or new prior score. Index updated.
+
+**Progress.** Independent FULL PASS complete6,719,440 M0/M1/M2 configurations/P16/6/0, all3772 CAR/3237 children/3402 links, exact V/B and S/V/M/A/old/new full rational matrices, complete exact S+ kernels and reverse Sylvester. Matched old 0/11 excluded, retained4/11 complete S0 K5,7,13,15 >E−18.390085425596, strict >.05t above actual ground; both material count gates PASS, seven other blocks scoped nonwins, M1 K0 untested. Remaining full ground support S0 K0,2,8 or S1 K0,5,7,13,15 (12→8). No actual particular spin/K, multiplicity, E0, first excitation/phase/record or general superiority/novelty. Author b7252b3ce33d6b826fcebdb03cbd59b0d0b843b5, peer fa96b4367426f2aaacbe77412f66e4f45cfd17da.

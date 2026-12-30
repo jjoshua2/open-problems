@@ -1,0 +1,31 @@
+{
+  "actual": "Hubbard/square_16_P_4_2",
+  "path": "research/certified-Hubbard-P16-N8-U2-spin-resolved-Schur/",
+  "status": "author primary+matched PASS four S0 sectors, independent review pending",
+  "bank": {
+    "bytes": 138479,
+    "parts": [
+      {
+        "path": "child-bank.json.part-00",
+        "length": 100000,
+        "sha": "e25e352ff176c84e103d4ecfb2484b2c3a9ebdc0"
+      },
+      {
+        "path": "child-bank.json.part-01",
+        "length": 38479,
+        "sha": "870e8c41d6911fc4016743e0505ea793bb826db2"
+      }
+    ]
+  },
+  "files": {
+    "README.md": "cf402db81298d886ad542cf6776318356296b4a0",
+    "prelock.md": "57114e3609c9748981a21d316b841b7c87156fb7",
+    "source-receipt.json": "04f37dfaa0ef9ef119cf03c9b6e1013d409b11ba",
+    "rows.json": "e1d368442d12630cff585ca103988b09b1c8f9e0",
+    "official-source.json": "86f32a22b198eb9aba9a32c5ad9efb6ca5d6482e",
+    "verify.js": "d1a493846bdd2b5e1e4c448d03510a83068be3fd",
+    "prior-rows.json": "b4bc72d40929215fd7746f6e682ef6c3cdc0a11a",
+    "child-bank.json.part-00": "e25e352ff176c84e103d4ecfb2484b2c3a9ebdc0",
+    "child-bank.json.part-01": "870e8c41d6911fc4016743e0505ea793bb826db2"
+  }
+}
