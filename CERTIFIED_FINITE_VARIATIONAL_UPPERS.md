@@ -2698,3 +2698,17 @@ Prescore compiled exact projected local CAR/transpose equivalences raw9296→124
 | tJ/rectangular-4x8_32_O_h4_J0.4 | −18674170281794/32000000000000 t/site | −18.674170281794t | Fixed structured rank3 charge/spin transfer, [independent exact audit](research/certified-tJ-O32-compiled-charge-spin-seam-response/independent/README.md) |
 
 True new improvement≥.084141200278t compared with actual old ray, ≥.098684283072t vs registered prior conservative, matched U−18.648317179098t and advantage≥.025853102696t, ordinary U−18.648202100499t. Both prelocked gates PASS. Existing open deterministic MPS PR335 describes −.5922910583/site = −18.9533138656t, stronger by .279143583806t, so no claimed leaderboard improvement. This is a formal rigorous Rayleigh upper transfer to an eligible larger cell, not exact span minimum, actual ground spin/phase or full ground equality.
+
+
+## Actual open 6×8 t–J O48: heterogeneous four-tile exact compiled charge/spin response (December 30 UTC)
+
+Actual `tJ/rectangular-6x8_48_O_h6_J0.4`, projected fixed21+21,82 literal open bonds, t=1,J=2/5 with density subtraction, source SHAa73d11c8d86cf7678191040996d612aa8b7ee6ea. Transfer O32 compiled architecture to original four factor layout (4×4,4×4,2×4,2×4), exact old big/small q and reversed-spin fourth factor. Full68 internal/14 seams, nonadjacent interposed parity after local operator actions. Prior registered conservative U−27.621258669874t, exact unchanged prior frozen ray [2000,0,−49,0] in common H10 bank reevaluated U−27.687186633387t; .065927963513 tightening retrospective only. Exact separate charge-hop C and exchange D directions rank3 [A,C,D], matched [A,B,C+D], ordinary [A,B+C+D]. All16 prior g/h/ret and conservative-retention formulas reproduced independently via exhaustive endpoint subset minima.
+
+Prescore exact first vector counts58/63/47/42,17 charge sectors max960960, raw42908 directed local cells→5916 representatives+2847 exact action groups=8763,7560 identically zero, structural upper6,945,278,530 and actual3,338,430,667 scalar terms. Direct heterogeneous graded parity truth104976 attempts/11664 legal, nonadjacent1944 even/3888 odd intermediary, full exchange/density. Independent sector-streamed compiled target-bit CSR and occupied-between parity reproduce all5974 deterministic log lines, exact q identity and full G/H/positive Gram via alternate Bareiss. Author12.303791s peak747204KiB, peer17.215s peak747072KiB, both within new 2core/12min/2GiB/20B cap; no retuning.
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| tJ/rectangular-6x8_48_O_h6_J0.4 historical | −27687186633387/48000000000000 t/site | −27.687186633387t | Earlier fixed ray with complete exact bank, retrospective |
+| tJ/rectangular-6x8_48_O_h6_J0.4 | −27867222151295/48000000000000 t/site | −27.867222151295t | Exact fixed structured heterogeneous four-tile rank3, [independent proof](research/certified-tJ-O48-heterogeneous-four-tile-seam-transfer/independent/README.md) |
+
+Strict new gain≥.180035517907t vs old exact, ≥.245963481421t vs registered prior conservative; matched U−27.832684027676 and advantage≥.034538123618t; ordinary−27.832607517894. Both primary and matched gates PASS; matched and ordinary gains relative to actual old miss .148007379093 gate. Eligible literal row but stronger existing deterministic MPS PR334 reports −.6075265570/site = −29.161274736t (difference1.294052584705t); no new record. No restricted span minimum, physical ground spin/phase or ground-energy equality claim.

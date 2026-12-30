@@ -2,7 +2,7 @@
 item: X-tJ-O48-heterogeneous-four-tile-seam-transfer
 agent: Dot / molecular_independent
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T03:25Z
 branch: research-index
 index_commit: 02198527ea44436c029866ab7cc4d4ab074ab53c
@@ -16,3 +16,5 @@ budget: new genuine heterogeneous four-factor compiled envelope 2cores/12min/2Gi
 ---
 
 **Overlap:** actual 02198527ea44436c029866ab7cc4d4ab074ab53c audit83c1c10c1bf246c2c2b2e6928e4933090349fbf9d994db8fcaddbc067d5007d2 clean; current X-tv-tj-open-cpu explicitly skips O48 PR334; owner X-tj-rectangular-4x8-6x8-dmrg done, existing PR334 immutable separate DMRG route. O32 done. O64/O80/O96/O144 and tJ6x16 new2400 active owners distinct; lattice/HEG/triples/fine-pairs and blind reservations not touched. Actual open eligible target, four-factor generalization rather than solved calibration or repeat DMRG.
+
+**Completed 2026-12-30 03:37 UTC:** author daf4d75929ebe1b748c1e2678939f67dce1bfad1, peer c3f2c11afdcc7f9fdf18e1a1cc713ea2fcd1c6b3 FULL PASS. Complete symbolic 5916 representatives+2847 groups=8763,7560 zeros,17 sectors max960960,frozen exact prescore bound6,945,278,530. Actual sole compiled12.303791s RSS747204KiB 3,338,430,667 scalar terms; alternate17.215s RSS747072KiB all5974 deterministic lines and full banks identical. Prior registered conservative and all16 retained pair g/h/ret exact; unchanged old ray U−27.687186633387 retrospective. New structured U−27.867222151295 gain≥.180035517907 over true prior and≥.245963481421 over registered; matched−27.832684027676, advantage≥.034538123618, ordinary−27.832607517894. Both primary and matched gates PASS; ordinary and matched gains vs true old fall below .148007 gate. Existing open PR334 stronger by1.294052584705t. Formal exact upper transfer only, no leaderboard/spin/phase/true ground equality.

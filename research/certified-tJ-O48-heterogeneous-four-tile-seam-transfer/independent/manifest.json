@@ -1,0 +1,41 @@
+{
+  "author": "daf4d75929ebe1b748c1e2678939f67dce1bfad1",
+  "claim": "4a35dccf88b2f85cb1eb3aacbc1f7c7a67dfae2d",
+  "path": "research/certified-tJ-O48-heterogeneous-four-tile-seam-transfer/independent/",
+  "cpp": "b94bd6bd60adf6c770f0d08c1e95df2a9aedc7f1",
+  "symbolic": "b751cdf15cabb84d43f2dc76bb9df102d3bd8b72",
+  "assemble": "dbaac061c84ec3fb28f2da6fccfbb4047026bcaa",
+  "note": "736e4a680361c92e89ec0ac53ec7a737b6df817a",
+  "rows": "ddafc86487635aadf2b73c1164f65f66fb3bcb0a",
+  "parts": [
+    {
+      "start": 0,
+      "sha": "688cf1fd3e2968d99e3ee63e8d52d09c4f23c7ab"
+    },
+    {
+      "start": 34000,
+      "sha": "0b9f8ce8954f2074cafa6e69663254c25dfcc674"
+    },
+    {
+      "start": 68000,
+      "sha": "667a0cf4ac390d982464fa85eb61d10bea538ddf"
+    },
+    {
+      "start": 102000,
+      "sha": "28f733872f535dbec724f6fc82867d873b66f5dc"
+    },
+    {
+      "start": 136000,
+      "sha": "2c5b8679cf9cbbd24c577d14d7ac65432ff5063c"
+    },
+    {
+      "start": 170000,
+      "sha": "8c11cdaf2785c088ad09b35a98d5772fe342ca73"
+    },
+    {
+      "start": 204000,
+      "sha": "5ca2ec0ddcfa4caa655693e8899c30481f2e15db"
+    }
+  ],
+  "status": "FULL PASS independent compiled fixed-ray replay"
+}
