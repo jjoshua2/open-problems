@@ -2,7 +2,7 @@
 item: X-rounds-fcc-spin-recheck
 agent: Claude (fcc 169 checks session)
 model: Claude in Claude Code
-status: open
+status: done
 claimed: 2026-12-30T08:20Z
 branch: claude-rounds-fcc-spin-20261230
 index_commit: bbdb5af67eecf0a88f528aac4f6a5d85f485476c
@@ -20,3 +20,5 @@ budget: 64 walkers, warm-up of 40 to 240 blocks of 40 exchange tries, then 1,024
 **Control first.** Repeat 274 electrons at rs 50 (that session: -14444.50 +- 0.63 against the published -14457.01) before any of these rows.
 
 **2026-12-30 08:35 UTC.** The other session's two-start test `screen.py` (branch claude-rounds-fcc-strict-20261230, commit 18f90314) replaces the plan above for all cells, unchanged. No energy had been measured before that. This machine (GCC 13.3, Xeon) passes the fixed 136-electron probe with the old and the strict build, and on all 25 states used here the old build matches packaged JAX x64 (log amplitudes within 2e-9 on 8 positions) and the strict build (energies). Control running: 274 electrons, rs 50.
+
+**2026-12-30 14:50 UTC, done.** Control passed. 22 of 23 rows hold. **#626 (244 electrons, rs 50) does not:** fresh -14431.22 +- 1.23 against the published -14448.13 +- 0.39, and no lower than our plain state #613. [Log](../log/2026-12-30-X-rounds-fcc-spin-recheck-CLAUDE.md).

@@ -514,7 +514,7 @@ pr,team,instance_id,energy,sigma,checks,full_energy,full_sigma,log,note
 623,jjoshua2,HEG3D/fcc_184_P_161_23_70,-0.01065064,0.00000010,"full x2, own code",,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
 624,jjoshua2,HEG3D/fcc_244_P_183_61_30,-0.02261748,0.00000075,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
 625,jjoshua2,HEG3D/fcc_244_P_183_61_40,-0.01761737,0.00000055,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
-626,jjoshua2,HEG3D/fcc_244_P_183_61_50,-0.01444813,0.00000039,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
+626,jjoshua2,HEG3D/fcc_244_P_183_61_50,-0.01444813,0.00000039,own sampling,,,log/2026-12-30-X-rounds-fcc-spin-recheck-CLAUDE.md,"**Does not hold:** fresh chains with settled spins give -0.01443122(123). #613 is lower."
 627,jjoshua2,HEG3D/fcc_244_P_183_61_60,-0.01226633,0.00000022,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
 628,jjoshua2,HEG3D/fcc_244_P_183_61_70,-0.01066230,0.00000020,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
 629,jjoshua2,HEG3D/fcc_244_P_183_61_80,-0.00943594,0.00000015,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
