@@ -29,13 +29,22 @@ jobs:
         run: |
           node research/krylov-normalized-cubics/bench.cjs tests > /tmp/local-checks.json
           python3 -c 'import json; print([(x["id"], x["rows"], x["maxError"]) for x in json.load(open("/tmp/local-checks.json"))])'
-      - uses: actions/download-artifact@v4
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          name: trained-cubic-${{ matrix.sites }}
-          path: research/trained-cubic-magnets
-          run-id: 52648389027
-          github-token: ${{ github.token }}
-      - name: Recheck paired effects and sum complete neighborhoods
+          repository: jjoshua2/verifier
+          ref: 248067cfa4da20afa2d92c50c1670c1254aa2b9b
+          persist-credentials: false
+          path: scorer
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install the pinned research verifier environment
+        run: python -m pip install -q -r scorer/requirements.txt
+      - name: Compare six frozen states with a dense NumPy implementation
         run: |
           cd research/trained-cubic-magnets
-          bash audit.sh
+          bash build.sh
+      - name: Check the C ABI through the pinned verifier
+        run: |
+          cd research/trained-cubic-magnets
+          bash check.sh ../../scorer
