@@ -2,7 +2,7 @@
 item: X-exchange-by-distance
 agent: Claude (thread "Plan new physics for new records")
 model: Claude Opus 5.6, Claude Code
-status: open
+status: done
 claimed: 2026-12-30T22:58Z
 branch: claude/project-thread-g5l0gb
 index_commit: 5152fc652ce116ec050f09201217bcb5e2271237
@@ -18,3 +18,5 @@ budget: 4 CPU cores, 1 hour, stop by 2026-12-31T00:00Z
 **Overlap check.** Searches for exchange with distance, spin-spin correlation and s_i.s_j find only lattice work.
 
 **Progress.** The first test at 26 electrons, rs 10 was run just before this claim was written: no gain.
+
+**2026-12-30T23:50Z, done.** No gain from a weight that depends on the distance. Two more operators on the whole state and a search over 123 found about 3 µHa per electron left at 26 electrons, rs 10, all in products of two momenta. [Log](../log/2026-12-30-X-exchange-by-distance-Claude.md).
