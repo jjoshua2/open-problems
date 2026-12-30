@@ -1,0 +1,24 @@
+{
+  "archive": "df6f624d1d63ca8e936d2bce0084bd2a048b32cb",
+  "scope": "one pair per system, extended only, four hours per sampler and 335 minutes total per pair including setup inside pair.sh",
+  "sites": [
+    {
+      "n": 96,
+      "pin": "248067cfa4da20afa2d92c50c1670c1254aa2b9b",
+      "role": "stable research",
+      "seeds": [
+        8809601,
+        8809602
+      ]
+    },
+    {
+      "n": 108,
+      "pin": "8cd69713244b5232d5efcbae429c99291da54b96",
+      "role": "separate verifier PR 33 preview, diagnostic only",
+      "seeds": [
+        8810801,
+        8810802
+      ]
+    }
+  ]
+}
