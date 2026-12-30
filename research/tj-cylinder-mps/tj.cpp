@@ -99,3 +99,11 @@ extern "C" void hub_eloc(const int8_t* x, int64_t M, double* e) {
           left(v, b, c.N[b] + dN, c.M[b] + dM, c.s[a], o); double h = (t && c.s[a]) ? 0.5 * tJ : ((c.N[b] - c.N[a + 1]) & 1 ? 1.0 : -1.0); sum += h * dot(o, r[b+1]); }
         if (b < last) { left(v, b, c.N[b] + dN, c.M[b] + dM, c.s[b], o); v.swap(o); } } }
     e[k] = E + sum / psi; } } }
+// log psi of groups of nearby configurations: group k is rows at[k] .. at[k+1] - 1, its first row the sample itself. The rows of a
+// group share the partial products of that sample. Used for the verifier's own sum over connected configurations.
+extern "C" void hub_groups(const int8_t* x, const int64_t* at, int64_t G, double* la, double* sg) {
+#pragma omp parallel
+  { _mm_setcsr(_mm_getcsr() | 0x8040);
+#pragma omp for schedule(dynamic, 1)
+  for (int64_t g = 0; g < G; ++g) { Slot S; for (int64_t k = at[g]; k < at[g + 1]; ++k) { Conf c; load(x + k * 2 * n, c); double a = amp(S, c) * order_sign(x + k * 2 * n);
+      sg[k] = a < 0 ? -1 : 1; la[k] = std::fabs(a) > 1e-290 ? std::log(std::fabs(a)) : -1e300; } } } }

@@ -7,7 +7,8 @@
 3. speed: the verifier's cross-check (generic_local_energy: every connected configuration of 32 samples in the first block, 4 in
    later ones) takes one sample at a time, skips zero matrix elements and takes its amplitudes from tj.cpp (the first 2
    samples from the submitted state).
-With --second the verifier's second sampler runs; its local energies come from tj.cpp too.
+With --second the verifier's second sampler runs, and its local energies are the sum over the connected configurations that the
+verifier's operator lists, with log psi from tj.cpp.
 usage: python score_tj.py <verifier checkout> score --instance-file ... (the arguments of op_verify.py)"""
 import inspect, os, sys, textwrap
 import numpy as np
@@ -50,6 +51,20 @@ def generic_local_energy(system, model, variables, x, chunk=64):
 
 
 SC.generic_local_energy = generic_local_energy
+
+
+def connected(system, x, per=128):
+    """The verifier's own estimator: the sum over every connected configuration that its operator lists, with log psi from tj.cpp."""
+    x = np.asarray(x); shape, x = x.shape[:-1], x.reshape(-1, x.shape[-1]); out = np.empty(len(x))
+    for k in range(0, len(x), per):
+        y = x[k:k + per]; pad = np.concatenate([y, np.repeat(y[-1:], per - len(y), 0)]) if len(y) < per else y
+        xp, m = (np.array(a) for a in system.hamiltonian.get_conn_padded(pad)); xp, m = xp[:len(y)], m[:len(y)]
+        use = m != 0; use[:, 0] = True; at = np.concatenate([[0], np.cumsum(use.sum(1))])
+        assert (xp[:, 0] == y).all()                                   # the first row is the sample itself
+        la, sg = eng.groups(xp[use] > 0.5, at); i = np.repeat(np.arange(len(y)), np.diff(at))
+        out[k:k + per] = np.bincount(i, m[use] * np.exp(la - la[at[:-1]][i]) * sg * sg[at[:-1]][i], len(y))
+    return out.reshape(shape)
+
 evaluate = SC.evaluate
 
 
@@ -63,7 +78,7 @@ def with_fast(inst, model, variables, *, kernel, **kw):
             seen.append(1); p = np.linspace(0, len(e) - 1, 16).astype(int); k = np.asarray(kernel(v, x[p]))
             print(f"[tj.cpp against the submitted kernel, 16 samples: largest difference {abs(k - e[p]).max():.2e}]", flush=True)
         return e
-    if kw.get("second"): SC.own_local_energy_fn = lambda *a, **k: fast
+    if kw.get("second"): SC.own_local_energy_fn = lambda system, *a, **k: (lambda v, x: connected(system, x))
 
     class CppState(nn.Module):
         def __call__(self, x):
@@ -74,5 +89,6 @@ def with_fast(inst, model, variables, *, kernel, **kw):
 
 
 SC.evaluate = with_fast
+if __name__ != "__main__": raise SystemExit
 import op_verify
 sys.exit(op_verify.main(sys.argv[1:]))

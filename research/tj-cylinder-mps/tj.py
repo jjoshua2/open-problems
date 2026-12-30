@@ -12,3 +12,5 @@ class Hub:
     def logpsi(s, x, cached=False):
         x = np.ascontiguousarray(x, np.int8); a, g = np.empty(len(x)), np.empty(len(x)); lib.hub_logpsi(P(x), I6(len(x)), int(cached), P(a), P(g)); return a, g
     def eloc(s, x): x = np.ascontiguousarray(x, np.int8); e = np.empty(len(x)); lib.hub_eloc(P(x), I6(len(x)), P(e)); return e
+    def groups(s, x, at):
+        x = np.ascontiguousarray(x, np.int8); at = np.ascontiguousarray(at, np.int64); a, g = np.empty(len(x)), np.empty(len(x)); lib.hub_groups(P(x), P(at), I6(len(at)-1), P(a), P(g)); return a, g
