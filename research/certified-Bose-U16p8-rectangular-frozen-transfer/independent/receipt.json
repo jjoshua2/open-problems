@@ -1,0 +1,372 @@
+{
+  "author": "37a31f55b346cddd097822fc877d8110f535c797",
+  "source": {
+    "claim": "a35c7491f38f6489d1c1189c51362a6ab894ebf7",
+    "claimBlob": "6ebac28a316764c5708c5035369846a89c1787e8",
+    "preclaim": "e3222c25ad4bb26a5b6d5ca1fa013348d40724ac",
+    "officialRepo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "sourceCommit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sourceReadback": [
+      {
+        "L": 12,
+        "path": "data/BoseHubbard/square_144_P_b144_U16.8.json",
+        "sha": "37f5a1e97e0ac2d8d43adf18e16b8c0cd5aa0b89",
+        "bytesEqual": true
+      },
+      {
+        "L": 20,
+        "path": "data/BoseHubbard/square_400_P_b400_U16.8.json",
+        "sha": "9aa621220e0c9cf6efe1f42414ce2fccc9d5b375",
+        "bytesEqual": true
+      }
+    ],
+    "forkCopy": [
+      {
+        "L": 12,
+        "sha": "37f5a1e97e0ac2d8d43adf18e16b8c0cd5aa0b89"
+      },
+      {
+        "L": 20,
+        "sha": "9aa621220e0c9cf6efe1f42414ce2fccc9d5b375"
+      }
+    ],
+    "priorAuthor": "4de46b23c6dc9b4156faba9e169d2a54a4f644f8",
+    "priorPeer": "c7ca6109e7b2027555d268e47b8cb4c53cc31204",
+    "priorAudit": "6d434091052768a15451404834a0499a9e1b4054",
+    "oldAuthor": "33b9eb7890b318e16e0e0848393c8979fe44a255",
+    "replayInputs": [
+      "4de46b23c6dc9b4156faba9e169d2a54a4f644f8",
+      "c7ca6109e7b2027555d268e47b8cb4c53cc31204",
+      "f99faa791bdb684aaba8154b1dd424f940d388fe",
+      "ad967935d744f2e34b44caa1c3314bfa637843b2",
+      "4500d4a03a909786828695951932c76a8f85b92f",
+      "fd4da8bccfebf268aa283702012a4a6083cc3b70",
+      "e56e92bd0d68c2dbecb805ea3c00bc69caae05d8",
+      "effef35749a9915d557b5c4a21a0769ddc5917cc",
+      "36c3fd839551cb083de39d607e090940fd91a2c2",
+      "aa534b56a59daea0061a3ed3f06b7bd0b91365e0",
+      "5bf2c087329e96cb55733adfb286d5694d7def0a",
+      "6472349f2f6d396a3d82e436e38a1d37d557566b",
+      "eee5070c24f3d2abe53a9bce1c00e625f4cd781a",
+      "8a79edafb78e449fe489d1d15f8426685096886e",
+      "968be6a215fbb9bc652441fd600c2fbff3669683",
+      "7cfc5c248a12e05eea4f718b3f810a3d8b136350",
+      "7c220016d6275bd40b2987eada1b5dc2d5a2b5d6",
+      "5791092267b23404bb7a95461a582016b184f549",
+      "aa180a1d667b25b076d1831dd4500ff2119534e0",
+      "3b5871dddaf76bc31a20df24c74ae0c826583b23",
+      "7d4a18bf60579777a9321a90e43891145cb6ccc9",
+      "37f5a1e97e0ac2d8d43adf18e16b8c0cd5aa0b89",
+      "9aa621220e0c9cf6efe1f42414ce2fccc9d5b375"
+    ],
+    "chunksets": [
+      {
+        "id": "cap2-2",
+        "w": 2,
+        "h": 2,
+        "cap": 2,
+        "mu": 5,
+        "g": 0.5,
+        "scale": 1000000000,
+        "nnz": 81,
+        "parts": [
+          "f99faa791bdb684aaba8154b1dd424f940d388fe"
+        ]
+      },
+      {
+        "id": "cap2-4",
+        "w": 4,
+        "h": 2,
+        "cap": 2,
+        "mu": 7,
+        "g": 0.5,
+        "scale": 1000000000,
+        "nnz": 6561,
+        "parts": [
+          "ad967935d744f2e34b44caa1c3314bfa637843b2",
+          "4500d4a03a909786828695951932c76a8f85b92f",
+          "fd4da8bccfebf268aa283702012a4a6083cc3b70",
+          "e56e92bd0d68c2dbecb805ea3c00bc69caae05d8"
+        ]
+      },
+      {
+        "id": "cap3-4",
+        "w": 4,
+        "h": 2,
+        "cap": 3,
+        "mu": 7,
+        "g": 0.5,
+        "scale": 1000000000,
+        "nnz": 16315,
+        "parts": [
+          "effef35749a9915d557b5c4a21a0769ddc5917cc",
+          "36c3fd839551cb083de39d607e090940fd91a2c2",
+          "aa534b56a59daea0061a3ed3f06b7bd0b91365e0",
+          "5bf2c087329e96cb55733adfb286d5694d7def0a",
+          "6472349f2f6d396a3d82e436e38a1d37d557566b",
+          "eee5070c24f3d2abe53a9bce1c00e625f4cd781a",
+          "8a79edafb78e449fe489d1d15f8426685096886e",
+          "968be6a215fbb9bc652441fd600c2fbff3669683",
+          "7cfc5c248a12e05eea4f718b3f810a3d8b136350",
+          "7c220016d6275bd40b2987eada1b5dc2d5a2b5d6"
+        ]
+      }
+    ]
+  },
+  "hashes": {
+    "checks": [
+      "4de46b23c6dc9b4156faba9e169d2a54a4f644f8",
+      "c7ca6109e7b2027555d268e47b8cb4c53cc31204",
+      "f99faa791bdb684aaba8154b1dd424f940d388fe",
+      "ad967935d744f2e34b44caa1c3314bfa637843b2",
+      "4500d4a03a909786828695951932c76a8f85b92f",
+      "fd4da8bccfebf268aa283702012a4a6083cc3b70",
+      "e56e92bd0d68c2dbecb805ea3c00bc69caae05d8",
+      "effef35749a9915d557b5c4a21a0769ddc5917cc",
+      "36c3fd839551cb083de39d607e090940fd91a2c2",
+      "aa534b56a59daea0061a3ed3f06b7bd0b91365e0",
+      "5bf2c087329e96cb55733adfb286d5694d7def0a",
+      "6472349f2f6d396a3d82e436e38a1d37d557566b",
+      "eee5070c24f3d2abe53a9bce1c00e625f4cd781a",
+      "8a79edafb78e449fe489d1d15f8426685096886e",
+      "968be6a215fbb9bc652441fd600c2fbff3669683",
+      "7cfc5c248a12e05eea4f718b3f810a3d8b136350",
+      "7c220016d6275bd40b2987eada1b5dc2d5a2b5d6",
+      "5791092267b23404bb7a95461a582016b184f549",
+      "aa180a1d667b25b076d1831dd4500ff2119534e0",
+      "3b5871dddaf76bc31a20df24c74ae0c826583b23",
+      "7d4a18bf60579777a9321a90e43891145cb6ccc9",
+      "37f5a1e97e0ac2d8d43adf18e16b8c0cd5aa0b89",
+      "9aa621220e0c9cf6efe1f42414ce2fccc9d5b375",
+      "6d434091052768a15451404834a0499a9e1b4054",
+      "33b9eb7890b318e16e0e0848393c8979fe44a255",
+      "6ebac28a316764c5708c5035369846a89c1787e8",
+      "507d3f4927fb78e41704d4b2a1de83c0decd54aa",
+      "1fddc0b2609912be8921b654d3c961c797d39e25",
+      "93dce51d11e8179cc70cca03435e85c3bcedd02b",
+      "79c72ba329fc5d4d3f2e68611a279b377e4b9926"
+    ],
+    "src": [
+      [
+        "data/BoseHubbard/square_144_P_b144_U16.8.json",
+        "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "37f5a1e97e0ac2d8d43adf18e16b8c0cd5aa0b89"
+      ],
+      [
+        "data/BoseHubbard/square_144_P_b144_U16.8.json",
+        null,
+        "37f5a1e97e0ac2d8d43adf18e16b8c0cd5aa0b89"
+      ],
+      [
+        "data/BoseHubbard/square_400_P_b400_U16.8.json",
+        "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "9aa621220e0c9cf6efe1f42414ce2fccc9d5b375"
+      ],
+      [
+        "data/BoseHubbard/square_400_P_b400_U16.8.json",
+        null,
+        "9aa621220e0c9cf6efe1f42414ce2fccc9d5b375"
+      ]
+    ],
+    "priorPeer": {
+      "author": "4de46b23c6dc9b4156faba9e169d2a54a4f644f8",
+      "verdict": "PASS",
+      "files": {
+        "INDEPENDENT_AUDIT.md": "6d434091052768a15451404834a0499a9e1b4054",
+        "alternate-coefficients.js": "619ca40ad37aaf13109af6c90745f581e39d1760",
+        "alternate-rows.json": "aa180a1d667b25b076d1831dd4500ff2119534e0",
+        "alternate-literal.js": "0bd31066ddab12c7442139cee57f1f924bdf9aa9",
+        "literal-rows.json": "6967e3bbe862ff62881d6ec5f4a27819a860278f",
+        "comparisons.json": "46686ac93d87709d5d9e9c1ca7a9ce22d159eee7",
+        "source-readback.json": "9b66175d04ce91c75a878bddf03905aee5e70172"
+      }
+    },
+    "oldAuthor": {
+      "status": "Author exact candidate; independent audit pending",
+      "scope": "8 actual finite BoseHubbard fixed N P squares; seven internal-anchor improvements, one nonwin, no nominal",
+      "files": {
+        "README.md": "a33797141758f217f63e0fefd90dc939ac243fc5",
+        "proposal.js": "838053a84ed9efa32f996ff43a19a7150305d052",
+        "proposal-grid.json": "806b401f07e672ecdb9972dc845fdb7e7e65111f",
+        "witness.json": "5791092267b23404bb7a95461a582016b184f549",
+        "verify.js": "a699ff04d47f579ca0488487de3a34c85a7bc6c5",
+        "brute-control.js": "4836fc9cf3d4118f5606ed9687c2c096898e23cf",
+        "brute-rows.json": "03b234a32c309e9aa2636307fe357d2c855ecc4f",
+        "comparisons.json": "aecc8c6add1a1427b7c5d99cfcda87f3526bba51",
+        "source-prior.json": "0ff8092287cbc1cc17e7920fe24495f79c715f9e",
+        "row-0.json": "aebab50305eaebf2417548bcc05bf13a72085b55",
+        "row-1.json": "07c403c35b53c0ee6fddc3dd13a04a8982ce766c",
+        "row-2.json": "3b5871dddaf76bc31a20df24c74ae0c826583b23",
+        "row-3.json": "97833e71164b55541d5281c32ded9d01846554d0",
+        "row-4.json": "7d4a18bf60579777a9321a90e43891145cb6ccc9",
+        "row-5.json": "0f2ea3bc57ce59e2d87d6dbc774b1d1ee4dde812",
+        "row-6.json": "e8e9aaf70d498e38d7aace81199a6a9200140448",
+        "row-7.json": "658a1cb29e274afeee4531d5387851c583d93569"
+      }
+    }
+  },
+  "exact": {
+    "donor": [
+      {
+        "id": "cap2-2",
+        "L": 8,
+        "siteUpper12": "-368385232913"
+      },
+      {
+        "id": "cap2-2",
+        "L": 16,
+        "siteUpper12": "-347641969353"
+      },
+      {
+        "id": "cap2-4",
+        "L": 8,
+        "siteUpper12": "-399707040769"
+      },
+      {
+        "id": "cap2-4",
+        "L": 16,
+        "siteUpper12": "-381554407613"
+      },
+      {
+        "id": "cap3-4",
+        "L": 8,
+        "siteUpper12": "-424401400727"
+      },
+      {
+        "id": "cap3-4",
+        "L": 16,
+        "siteUpper12": "-407650522725"
+      }
+    ],
+    "target": [
+      {
+        "id": "cap4-2-old",
+        "L": 12,
+        "siteUpper12": "-382196499156",
+        "totalUpper12": "-55036295878565",
+        "inside": 144,
+        "outside": 144,
+        "wraps": 24,
+        "legalHop": 2832,
+        "legalRaise": 1812,
+        "transitions": 2784,
+        "localB": 1640
+      },
+      {
+        "id": "cap2-4",
+        "L": 12,
+        "siteUpper12": "-386153363116",
+        "totalUpper12": "-55606084288758",
+        "inside": 180,
+        "outside": 108,
+        "wraps": 24,
+        "legalHop": 58320,
+        "legalRaise": 34992,
+        "transitions": 58320,
+        "localB": 34992
+      },
+      {
+        "id": "cap3-4",
+        "L": 12,
+        "siteUpper12": "-411909845480",
+        "totalUpper12": "-59315017749235",
+        "inside": 180,
+        "outside": 108,
+        "wraps": 24,
+        "legalHop": 199100,
+        "legalRaise": 120536,
+        "transitions": 165200,
+        "localB": 85368
+      },
+      {
+        "id": "cap4-2-old",
+        "L": 20,
+        "siteUpper12": "-374516769937",
+        "totalUpper12": "-149806707974808",
+        "inside": 400,
+        "outside": 400,
+        "wraps": 40,
+        "legalHop": 2832,
+        "legalRaise": 1812,
+        "transitions": 2784,
+        "localB": 1640
+      },
+      {
+        "id": "cap2-4",
+        "L": 20,
+        "siteUpper12": "-379442217812",
+        "totalUpper12": "-151776887125014",
+        "inside": 500,
+        "outside": 300,
+        "wraps": 40,
+        "legalHop": 58320,
+        "legalRaise": 34992,
+        "transitions": 58320,
+        "localB": 34992
+      },
+      {
+        "id": "cap3-4",
+        "L": 20,
+        "siteUpper12": "-405692241212",
+        "totalUpper12": "-162276896485123",
+        "inside": 500,
+        "outside": 300,
+        "wraps": 40,
+        "legalHop": 199100,
+        "legalRaise": 120536,
+        "transitions": 165200,
+        "localB": 85368
+      }
+    ],
+    "comparisons": [
+      {
+        "L": 12,
+        "oldSiteUpper12": "-382196499156",
+        "matchedSiteUpper12": "-386153363116",
+        "candidateSiteUpper12": "-411909845480",
+        "actualGainTicks": [
+          "29713346324",
+          "29713346325"
+        ],
+        "matchedGainTicks": [
+          "25756482364",
+          "25756482365"
+        ],
+        "registeredConservativeGainTicks": "29713346324",
+        "nominalCenterTicks": "-543200000000",
+        "nominalSETicks": "70000000",
+        "nominalDeficitTicks": "161003500844",
+        "requiredTenPercentTicks": "16100350085",
+        "primaryAbsolutePass": true,
+        "primary10pctPass": true,
+        "matchedPass": true,
+        "stretch2SEP": false,
+        "remainingNominalDeficitTicks": "131290154520"
+      },
+      {
+        "L": 20,
+        "oldSiteUpper12": "-374516769937",
+        "matchedSiteUpper12": "-379442217812",
+        "candidateSiteUpper12": "-405692241212",
+        "actualGainTicks": [
+          "31175471275",
+          "31175471276"
+        ],
+        "matchedGainTicks": [
+          "26250023400",
+          "26250023401"
+        ],
+        "registeredConservativeGainTicks": "31175471275",
+        "nominalCenterTicks": "-541820000000",
+        "nominalSETicks": "40000000",
+        "nominalDeficitTicks": "167303230063",
+        "requiredTenPercentTicks": "16730323007",
+        "primaryAbsolutePass": true,
+        "primary10pctPass": true,
+        "matchedPass": true,
+        "stretch2SEP": false,
+        "remainingNominalDeficitTicks": "136127758788"
+      }
+    ]
+  }
+}

@@ -2,7 +2,7 @@
 item: X-Bose-U16p8-rectangular-frozen-transfer
 agent: Dot / molecular_independent
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T01:16Z
 branch: research-index
 index_commit: e3222c25ad4bb26a5b6d5ca1fa013348d40724ac
@@ -18,3 +18,5 @@ budget: 2 cores/12min/2GiB, archived cap3 q <=16315 positive masks (plus fixed s
 Second literal row `BoseHubbard/square_400_P_b400_U16.8`. Official default/pin SHA for L12 and L20 37f5a1e97e0ac2d8d43adf18e16b8c0cd5aa0b89 / 9aa621220e0c9cf6efe1f42414ce2fccc9d5b375; confirm literal mapping. Current best and source donor inspected in the exact upper ledger. Prior cap3 proof includes L8/L16 only; both target rows have historical comparator values visible, not hidden-label blind. Prospective fixed no-retrain test, not claim of complete historical blinding.
 
 **Overlap:** actual postclose index e3222c25ad4bb26a5b6d5ca1fa013348d40724ac, audit cda1ddb3820f7f399a875e4328ffa869ef25100721849e09cd2f0d275d0f9dc1 clean. X-frozen-four excludes Bose by literal model scope. Search all existing claims and registry, no same frozen rectangular L12/20 transfer. Generic sum-of-squares lower claim distinct. No active or untouched effort-trial overlap. Evidence above is historical, target experiment new.
+
+**Progress: independent FULL PASS both sizes.** Exact all30 immutable SHA and 15 q chunks, all six prior L8/L16 donor and six target arms, every N/D/K/B/Norm/Hraw integer identity; alternate one-direction doubled hopping, both factorial conventions, exponentiation by squaring, exact global number and complete torus seam pair census. Cap3 319636 actual legal visits, 456820 attempted bound; 180/108 and500/300 internal/seam edges. L12 U/site −.411909845480, total −59.315017749235, old gain≥.029713346324, matched gain≥.025756482364. L20 −.405692241212, total −162.276896485123, old gain≥.031175471275, matched≥.026250023400. Historical nominal gap closure ~18.45/18.63%; both primary and matched gates pass. Cap2 alone material NONWIN, both +2SE stretch NONWIN. No target training or selection, preexisting historical labels visible, not complete blindness. Different historic support/compute means no isolated cap causality. No ground/phase/TDL, record or new lower. Author 37a31f55b346cddd097822fc877d8110f535c797; independent fd48067764ca91926f2fd8f22e39d653d30e16c4.

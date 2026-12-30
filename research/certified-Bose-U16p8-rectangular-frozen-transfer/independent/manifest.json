@@ -1,0 +1,10 @@
+{
+  "author": "37a31f55b346cddd097822fc877d8110f535c797",
+  "path": "research/certified-Bose-U16p8-rectangular-frozen-transfer/independent/",
+  "status": "Independent exact PASS",
+  "files": {
+    "research/certified-Bose-U16p8-rectangular-frozen-transfer/independent/README.md": "af0cbacb036d37dd0f28d7c0c11381b05bd10603",
+    "research/certified-Bose-U16p8-rectangular-frozen-transfer/independent/alternate.js": "2d8cd16871b1e32d132d641ded56f30068887e9f",
+    "research/certified-Bose-U16p8-rectangular-frozen-transfer/independent/receipt.json": "240a24fbea309fef29425c0c5504204a51ede130"
+  }
+}

@@ -2637,3 +2637,15 @@ Same literal `J1J2/square_16_P_0.8`, physical J1 and Pauli total×4. Prior indep
 | Instance | Physical certified upper | Storage total upper | Witness |
 |---|---:|---:|---|
 | J1J2/square_16_P_0.8 | -5018680831938233/8000000000000000 J/site | -5018680831938233/125000000000000 | Historical independently audited response q; stronger registered full Rayleigh |
+
+
+## Bose–Hubbard U16.8 frozen rectangular tile no-retrain transfer to periodic 144 and 400 sites (December 30 UTC)
+
+Actual square L12/L20, fixed N=L², t=1, U=84/5. Literal official SHA37f5a1e97e0ac2d8d43adf18e16b8c0cd5aa0b89 / 9aa621220e0c9cf6efe1f42414ce2fccc9d5b375. Same original L8-trained 2×4 cap3 q from previously independently audited L8/L16 archive, no target retraining/selection. Exact full number projection and complete hopping incl every periodic seam; cap denotes trial support only in unrestricted physical Fock, not Hamiltonian cutoff. Independent exact 30 immutable hashes/15 q chunks, six historical and six target arms, factorial opposite conventions checked, N/D/K/B/Norm/Hraw integer equalities, 319636 legal cap3 visits, 180/108 and500/300 internal/seam edge census. Prior 2×2 cap4 and fixed 2×4 cap2 matched comparators independently reproduced. Different historic support and compute means no isolated cap causality.
+
+| Actual case | Certified upper/site | Certified total upper | Certificate | Comparison | Audit |
+|---|---:|---:|---|---|---|
+| BoseHubbard/square_144_P_b144_U16.8 | -411909845480/1000000000000 outward | -59315017749235/1000000000000 outward | Frozen 2×4 cap3 projected global-number trial, full periodic edge contraction; historical upper gain≥.029713346324/site, matched cap2 gain≥.025756482364/site. | Nominal VMC −.5432±.00007/site stronger; ~18.45% nominal gap closure, no record. | [Independent exact proof](research/certified-Bose-U16p8-rectangular-frozen-transfer/independent/README.md) |
+| BoseHubbard/square_400_P_b400_U16.8 | -405692241212/1000000000000 outward | -162276896485123/1000000000000 outward | Same unchanged donor; historical upper gain≥.031175471275/site, matched cap2 gain≥.026250023400/site. | Nominal VMC −.54182±.00004/site stronger; ~18.63% nominal gap closure, no record. | [Independent exact proof](research/certified-Bose-U16p8-rectangular-frozen-transfer/independent/README.md) |
+
+Both fixed .01/site, 10% nominal-gap and .005 matched improvement gates PASS. Cap2-only material controls and +2 quoted SE stretch both NONWIN. Prospective frozen intervention, historical target labels visible; not hidden-label blind. No physical ground proximity, lower, phase, BEC, TDL, or new record.
