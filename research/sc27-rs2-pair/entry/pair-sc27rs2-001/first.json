@@ -1,0 +1,552 @@
+{
+ "instance_id": "HEG3D/sc_27_P_27_0_2",
+ "state": "params.npz",
+ "sampler": "all-electron Gaussian Metropolis, 128 chains, 27 moves per sample, step tuned to acceptance 0.5 in burn-in",
+ "energy_total": 2.6578904446320797,
+ "sigma_total": 0.00022175257472248472,
+ "energy_per_site": 0.09844038683822517,
+ "sigma_per_site": 8.21305832305499e-06,
+ "variance_total": 0.0019408479562380032,
+ "v_score": null,
+ "einf": null,
+ "dof": 27,
+ "status": "warn",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 128"
+  },
+  {
+   "name": "rhat",
+   "status": "pass",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0049"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 47537, tail 56649, IAT 1.32"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.12"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z +0.67, halves z -0.25, MSER cut 0.0% (z +0.00)"
+  },
+  {
+   "name": "tails",
+   "status": "warn",
+   "detail": "Hill tail index 2.61 (sqrt-n 3.15, 0.1% 2.61)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "pass",
+   "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+  }
+ ],
+ "values": {
+  "e_rhat": 1.0012597258737297,
+  "e_rhat_bulk": 1.0012597258737297,
+  "e_rhat_folded": 1.0006369833798439,
+  "logabs_rhat": 1.0049238350729217,
+  "logabs_rhat_bulk": 1.0049238350729217,
+  "logabs_rhat_folded": 1.0014937503825754,
+  "ess_bulk": 47536.8899251865,
+  "ess_tail": 56648.71241932419,
+  "ess_raw": 49499.70572226187,
+  "iat": 1.3239674669525563,
+  "tau_netket": 0.16198373347627815,
+  "sigma": 0.00022175257472248472,
+  "sigma_iat": 0.0001980133397535231,
+  "sigma_blocking": 0.00020395008692726847,
+  "sigma_chain_means": 0.00022175257472248472,
+  "sigma_ratio_max_min": 1.1198870490165511,
+  "blocking_out_of_levels": false,
+  "geweke_z": 0.673033542991472,
+  "halves_z": -0.2472449825684326,
+  "mser_cut_fraction": 0.0,
+  "mser_cut_steps": 0,
+  "mser_cut_z": 0.0,
+  "largest_draw_chain": 19,
+  "largest_draw_step": 17,
+  "largest_draw_total": 3.695166880657947,
+  "largest_draw_variance_share": 0.008459100910331706,
+  "alpha": 2.6070601130876305,
+  "alpha_sqrt_n": 3.1492503920093826,
+  "alpha_0p1pct": 2.6070601130876305,
+  "trim_1e-4_shift_iid_sigma": 0.15783050339946472,
+  "acceptance_mean": 1.0,
+  "acceptance_chain_min": 1.0,
+  "acceptance_last_over_first": 1.0,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.0,
+  "high_chain_delta_logabs": 0.0,
+  "mode_weight": 0.0,
+  "logabs_chain_median_spread": 0.7867334470662755
+ },
+ "n_chains": 128,
+ "n_steps": 512,
+ "n_samples": 65536,
+ "imag_max": 0.0,
+ "wall_s": 6541.200575695024,
+ "device": "TFRT_CPU_0",
+ "netket": null,
+ "jax": "0.8.3",
+ "host": "grok-bot-vm-421486664",
+ "seed": 27212291,
+ "n_burn": 2000,
+ "record": {
+  "energy_total": 2.65842,
+  "sigma_total": 5.4e-05,
+  "energy_per_site": 0.09846,
+  "method": "VMC",
+  "bound_type": "variational",
+  "reference": "G. Pescia, J. Nys, J. Kim, A. Lovato & G. Carleo, Message-passing neural quantum states for the homogeneous electron gas, Phys. Rev. B 110, 035108 (2024), arXiv:2305.07240, doi:10.1103/PhysRevB.110.035108"
+ },
+ "margin_per_site": 1.9613161774826675e-05,
+ "z_vs_record": 2.320242320417784,
+ "beats_qmbl_bar": true,
+ "beats_project_bar": false,
+ "below_references": [
+  {
+   "energy_per_site": 0.09866,
+   "bound_type": "projected",
+   "method": "FN-DMC"
+  }
+ ],
+ "plausibility": "below a non-variational reference: second measurement with another sampler and local-energy implementation required",
+ "state_hash": "ca790abd1494c3e7",
+ "physics_gates": [
+  {
+   "name": "madelung",
+   "value": 5.551115123125783e-17,
+   "pass": true,
+   "detail": "xi -0.293353147370572 (kappa 0.413567) vs hf.mjs formula -0.293353147370572"
+  },
+  {
+   "name": "kinetic_paths",
+   "value": 1.0306302120557026e-06,
+   "pass": true,
+   "mean_gap": 2.673716057444153e-07,
+   "mean_limit": 3.3806800024601574e-05,
+   "detail": "reverse-over-reverse Hessian trace vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 1.03e-06); mean 11.63154282 vs 11.63154255, gap 2.67e-07 (limit 3.38e-05: 0.1 of the error bar 2.22e-04); recorded vs independent path: largest 1.03e-06, mean gap 2.67e-07",
+   "recorded_max_diff": 1.0306302120557026e-06,
+   "recorded_mean_gap": 2.673716057444153e-07
+  },
+  {
+   "name": "kinetic_estimators",
+   "value": 1.9104345680785741,
+   "pass": true,
+   "status": "pass",
+   "detail": "mean -1/2 (lap + grad^2) log psi 11.65351596 vs mean 1/2 |grad log psi|^2 11.45476561 (difference +1.99e-01 +- 1.04e-01)"
+  },
+  {
+   "name": "continuity",
+   "value": 1.1088796547653601e-11,
+   "pass": true,
+   "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)"
+  },
+  {
+   "name": "gradient",
+   "value": 2.3479586618668495,
+   "pass": true,
+   "detail": "largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 3.224 bohr, times 3.224 bohr (max 1000)"
+  },
+  {
+   "name": "compression",
+   "value": 3.693615208468876,
+   "pass": true,
+   "detail": "B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 128 chains; largest B 3.69 (electron 6 to 17 x 0.5)"
+  },
+  {
+   "name": "repeat",
+   "value": 0.0,
+   "pass": true,
+   "detail": "log|psi| of 864 samples asked again = the sampler's value (tol 1e-08)"
+  },
+  {
+   "name": "antisymmetry",
+   "value": 1.0658141036401503e-14,
+   "pass": true,
+   "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (30 pairs)"
+  },
+  {
+   "name": "twist",
+   "value": 1.4210854715202004e-14,
+   "pass": true,
+   "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"
+  }
+ ],
+ "stop": "budget",
+ "step_bohr": 0.1567839108125143,
+ "minimum_burn": 2000,
+ "burn_cap_reached": false,
+ "local_energy": "verifier Ewald (kappa 0.413567) + kinetic by revrev (reverse-over-reverse Hessian trace)",
+ "variant": "first",
+ "moves": "all",
+ "heg_workers": 2,
+ "budget_samples": 65536,
+ "qualified": true,
+ "__METRIC__": 0.09844038683822517,
+ "scorer": "qrec_verify.continuum v1.14.3",
+ "heg_diagnostics": {
+  "diagnostic_only": true,
+  "methods": [
+   "revrev",
+   "fdpsi"
+  ],
+  "kinetic": {
+   "units": "microhartree/electron",
+   "comparisons": {
+    "fresh_vs_independent": {
+     "n": 256,
+     "rms": 0.1280085047795097,
+     "mean_real": 0.009902652059468053,
+     "max_abs": 0.4526176181835134,
+     "p95": 0.23943372723172834
+    },
+    "recorded_vs_independent": {
+     "n": 256,
+     "rms": 0.1280085047795097,
+     "mean_real": 0.009902652059468053,
+     "max_abs": 0.4526176181835134,
+     "p95": 0.23943372723172834
+    },
+    "recorded_vs_fresh": {
+     "n": 256,
+     "rms": 0.0,
+     "mean_real": 0.0,
+     "max_abs": 0.0,
+     "p95": 0.0
+    }
+   },
+   "strata": {
+    "closest_pair_bohr": {
+     "median": 1.2708625431524485,
+     "low": {
+      "fresh_vs_independent": {
+       "n": 128,
+       "rms": 0.13341719797992288,
+       "mean_real": 0.004060139863204525,
+       "max_abs": 0.4526176181835134,
+       "p95": 0.2505397985502959
+      },
+      "recorded_vs_independent": {
+       "n": 128,
+       "rms": 0.13341719797992288,
+       "mean_real": 0.004060139863204525,
+       "max_abs": 0.4526176181835134,
+       "p95": 0.2505397985502959
+      },
+      "recorded_vs_fresh": {
+       "n": 128,
+       "rms": 0.0,
+       "mean_real": 0.0,
+       "max_abs": 0.0,
+       "p95": 0.0
+      }
+     },
+     "high": {
+      "fresh_vs_independent": {
+       "n": 128,
+       "rms": 0.1223609654871911,
+       "mean_real": 0.01574516425573158,
+       "max_abs": 0.28759962924753935,
+       "p95": 0.23623715122701158
+      },
+      "recorded_vs_independent": {
+       "n": 128,
+       "rms": 0.1223609654871911,
+       "mean_real": 0.01574516425573158,
+       "max_abs": 0.28759962924753935,
+       "p95": 0.23623715122701158
+      },
+      "recorded_vs_fresh": {
+       "n": 128,
+       "rms": 0.0,
+       "mean_real": 0.0,
+       "max_abs": 0.0,
+       "p95": 0.0
+      }
+     }
+    },
+    "logabs": {
+     "median": 30.087234753397485,
+     "low": {
+      "fresh_vs_independent": {
+       "n": 128,
+       "rms": 0.1330982244472516,
+       "mean_real": 0.019048689884193913,
+       "max_abs": 0.4526176181835134,
+       "p95": 0.23750351735666678
+      },
+      "recorded_vs_independent": {
+       "n": 128,
+       "rms": 0.1330982244472516,
+       "mean_real": 0.019048689884193913,
+       "max_abs": 0.4526176181835134,
+       "p95": 0.23750351735666678
+      },
+      "recorded_vs_fresh": {
+       "n": 128,
+       "rms": 0.0,
+       "mean_real": 0.0,
+       "max_abs": 0.0,
+       "p95": 0.0
+      }
+     },
+     "high": {
+      "fresh_vs_independent": {
+       "n": 128,
+       "rms": 0.12270785321551568,
+       "mean_real": 0.000756614234742191,
+       "max_abs": 0.38539629002535225,
+       "p95": 0.24161143665850723
+      },
+      "recorded_vs_independent": {
+       "n": 128,
+       "rms": 0.12270785321551568,
+       "mean_real": 0.000756614234742191,
+       "max_abs": 0.38539629002535225,
+       "p95": 0.24161143665850723
+      },
+      "recorded_vs_fresh": {
+       "n": 128,
+       "rms": 0.0,
+       "mean_real": 0.0,
+       "max_abs": 0.0,
+       "p95": 0.0
+      }
+     }
+    }
+   },
+   "rms_alert": {
+    "fresh_vs_independent": 0.25,
+    "recorded_vs_independent": 0.25,
+    "recorded_vs_fresh": 0.05
+   },
+   "peak_multiplier": 4,
+   "alerts": [],
+   "followup": {
+    "n": 0
+   }
+  },
+  "residuals": {
+   "train_chains": 64,
+   "test_chains": 64,
+   "draws_per_chain": 32,
+   "baseline": "training mean",
+   "models": {
+    "charge": {
+     "heldout_r2": -0.0056073105735992,
+     "rank": 4
+    },
+    "all": {
+     "heldout_r2": -0.0056459865716806945,
+     "rank": 5
+    },
+    "extended": {
+     "heldout_r2": -0.0051513421665561054,
+     "rank": 14
+    }
+   },
+   "shell_k2": [
+    0.4220185066986664,
+    0.8440370133973328,
+    1.2660555200959993,
+    1.6880740267946657,
+    2.110092533493332,
+    2.5321110401919986,
+    3.3761480535893313,
+    3.7981665602879975,
+    4.220185066986664,
+    4.642203573685331,
+    5.064222080383997,
+    5.486240587082663,
+    5.9082590937813295
+   ],
+   "gradient_units": "microhartree/electron per training SD of log amplitude",
+   "gradients": {
+    "charge_1": {
+     "train": -32.43489876154428,
+     "test": -132.38017783644725,
+     "train_chain_se": 82.82623834243938,
+     "test_chain_se": 73.83441853375197
+    },
+    "charge_2": {
+     "train": 75.89023924701829,
+     "test": -183.69419523581257,
+     "train_chain_se": 96.15708366332439,
+     "test_chain_se": 72.2239917545636
+    },
+    "charge_3": {
+     "train": 195.95530036325198,
+     "test": 35.23459328370906,
+     "train_chain_se": 80.46954856057883,
+     "test_chain_se": 67.9471545425567
+    },
+    "charge_4": {
+     "train": 159.6965467600068,
+     "test": 83.61912517519221,
+     "train_chain_se": 76.72418660763613,
+     "test_chain_se": 70.44281482248525
+    },
+    "charge_5": {
+     "train": 96.74584740335433,
+     "test": 184.4883756935867,
+     "train_chain_se": 72.74664110196967,
+     "test_chain_se": 74.51083004887776
+    },
+    "charge_6": {
+     "train": 139.11195638200545,
+     "test": 115.25376785404177,
+     "train_chain_se": 81.41096101855231,
+     "test_chain_se": 85.36125412495082
+    },
+    "charge_7": {
+     "train": 62.78652560841093,
+     "test": 61.51244523661633,
+     "train_chain_se": 74.3032715174996,
+     "test_chain_se": 70.60144858382604
+    },
+    "charge_8": {
+     "train": 2.74493367748795,
+     "test": -119.3894743318921,
+     "train_chain_se": 76.81043247452173,
+     "test_chain_se": 64.50036492913341
+    },
+    "charge_9": {
+     "train": -57.414585882257676,
+     "test": -146.52453350548953,
+     "train_chain_se": 78.00211390814776,
+     "test_chain_se": 62.28396471523246
+    },
+    "charge_10": {
+     "train": 26.86571554074825,
+     "test": -27.421364925081463,
+     "train_chain_se": 65.89256915708398,
+     "test_chain_se": 68.1947478036449
+    },
+    "charge_11": {
+     "train": -51.53058349629663,
+     "test": -8.796076461543713,
+     "train_chain_se": 75.61285357406746,
+     "test_chain_se": 67.77152982204728
+    },
+    "charge_12": {
+     "train": 60.95922915662492,
+     "test": 128.4982141531377,
+     "train_chain_se": 68.06850841349016,
+     "test_chain_se": 87.0169759412118
+    },
+    "charge_13": {
+     "train": 52.28357861878873,
+     "test": 99.58773113520499,
+     "train_chain_se": 67.10343551144956,
+     "test_chain_se": 73.94547841820622
+    },
+    "closest_pair_rs": {
+     "train": -75.53036788780011,
+     "test": -6.8350195871159745,
+     "train_chain_se": 69.89965211468595,
+     "test_chain_se": 65.04431427200498
+    }
+   }
+  },
+  "bands": {
+   "diagnostic_only": true,
+   "train_chains": 64,
+   "test_chains": 64,
+   "draws_per_chain": 512,
+   "units": "microhartree/electron per training SD of log amplitude",
+   "h_unit_inverse_bohr": 0.6496295149534591,
+   "gradients": {
+    "charge_h3.5": {
+     "train": 118.98577820163874,
+     "train_chain_se": 19.028939819887103,
+     "test": 114.75169152891421,
+     "test_chain_se": 17.14378223444531
+    },
+    "charge_h4": {
+     "train": 9.641504943231665,
+     "train_chain_se": 21.83054657257744,
+     "test": -0.17659621951072735,
+     "test_chain_se": 18.775429389657862
+    },
+    "charge_h4.5": {
+     "train": -56.80532286970783,
+     "train_chain_se": 21.413564028887595,
+     "test": -74.12462344542192,
+     "test_chain_se": 16.212859293620497
+    },
+    "charge_h5": {
+     "train": -199.55828730001735,
+     "train_chain_se": 18.878481625229295,
+     "test": -194.8682405671664,
+     "test_chain_se": 18.073408649206385
+    },
+    "charge_h5.5": {
+     "train": -178.65862117655644,
+     "train_chain_se": 22.156367871565905,
+     "test": -120.01508171862378,
+     "test_chain_se": 19.144195668154964
+    },
+    "cubic_charge_466": {
+     "train": -35.18878211062725,
+     "train_chain_se": 19.44772382196176,
+     "test": -33.955532261039025,
+     "test_chain_se": 18.530801665676194
+    },
+    "cubic_charge_888": {
+     "train": 22.30595267534489,
+     "train_chain_se": 20.918024708588785,
+     "test": 35.789487351545034,
+     "test_chain_se": 18.04165813854996
+    }
+   }
+  }
+ },
+ "verifier": "research 2.9.1 (based on QMBL v1.14.3)",
+ "research": {
+  "instance_sha256": "b6a0773eb7c0092a63f4ef1ad90a0055245cf101d9d557a18bf06354b712fa51",
+  "verifier_sha256": "b2906ed8e43792f1f3e1ef8e8f836334e42e81e0227652d7a1fc2282dfc86de7",
+  "verifier_commit": "c33ce403b20e71c6776f03eab727efa4cd9f1f0a",
+  "dependencies": {
+   "python": "3.13.5",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "netket": "3.23.0",
+   "jax": "0.8.3",
+   "jaxlib": "0.8.3",
+   "flax": "0.12.6",
+   "h5py": null
+  },
+  "heg_workers": 2,
+  "framework": "jax",
+  "entry_point": "build",
+  "state_file_sha256": "bfa45cd506cc49d2729302a7ef16544c5263255e19da0514d0892419e42bf03d",
+  "checkpoint_sha256": "6f16656342bc6ff681d59697c4bef425a96bd2030e6095963a4d3f033bdf73e3",
+  "kernel_sha256": null,
+  "refresh": false,
+  "spin_burn": null,
+  "spin_chains": null
+ },
+ "full_budget": true,
+ "evidence": "research",
+ "state_spec": "jax:state.py:build",
+ "state_framework": "jax",
+ "isolation": {
+  "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it",
+  "transport": "jax.export (StableHLO), symbolic batch, derivatives to second order (reverse mode)",
+  "variables_from": "the parameter file, read by the scorer"
+ }
+}
