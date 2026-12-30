@@ -1,0 +1,10 @@
+{
+  "author": "315035dd283bc88d00bde91d6ca68965a325d921",
+  "path": "research/certified-Kitaev-P32-local-spin-spectral-window/independent/",
+  "status": "Independent exact PASS",
+  "files": {
+    "research/certified-Kitaev-P32-local-spin-spectral-window/independent/README.md": "0eefe74900ba7550ed0b256f5ea6af2ff670bd14",
+    "research/certified-Kitaev-P32-local-spin-spectral-window/independent/alternate.js": "076273edc277d024417af7cfccd28a65ba13c8c5",
+    "research/certified-Kitaev-P32-local-spin-spectral-window/independent/receipt.json": "6c58822abcdecef68a5169290afc1e770c628d43"
+  }
+}

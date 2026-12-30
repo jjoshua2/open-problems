@@ -1,0 +1,7788 @@
+{
+  "geometry": {
+    "es": [
+      {
+        "id": 0,
+        "a": 0,
+        "b": 12,
+        "c": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": 1,
+        "a": 0,
+        "b": 3,
+        "c": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": 2,
+        "a": 0,
+        "b": 0,
+        "c": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": 3,
+        "a": 1,
+        "b": 13,
+        "c": 0,
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": 4,
+        "a": 1,
+        "b": 0,
+        "c": 1,
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": 5,
+        "a": 1,
+        "b": 1,
+        "c": 2,
+        "x": 0,
+        "y": 1
+      },
+      {
+        "id": 6,
+        "a": 2,
+        "b": 14,
+        "c": 0,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "id": 7,
+        "a": 2,
+        "b": 1,
+        "c": 1,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "id": 8,
+        "a": 2,
+        "b": 2,
+        "c": 2,
+        "x": 0,
+        "y": 2
+      },
+      {
+        "id": 9,
+        "a": 3,
+        "b": 15,
+        "c": 0,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 10,
+        "a": 3,
+        "b": 2,
+        "c": 1,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 11,
+        "a": 3,
+        "b": 3,
+        "c": 2,
+        "x": 0,
+        "y": 3
+      },
+      {
+        "id": 12,
+        "a": 4,
+        "b": 0,
+        "c": 0,
+        "x": 1,
+        "y": 0
+      },
+      {
+        "id": 13,
+        "a": 4,
+        "b": 7,
+        "c": 1,
+        "x": 1,
+        "y": 0
+      },
+      {
+        "id": 14,
+        "a": 4,
+        "b": 4,
+        "c": 2,
+        "x": 1,
+        "y": 0
+      },
+      {
+        "id": 15,
+        "a": 5,
+        "b": 1,
+        "c": 0,
+        "x": 1,
+        "y": 1
+      },
+      {
+        "id": 16,
+        "a": 5,
+        "b": 4,
+        "c": 1,
+        "x": 1,
+        "y": 1
+      },
+      {
+        "id": 17,
+        "a": 5,
+        "b": 5,
+        "c": 2,
+        "x": 1,
+        "y": 1
+      },
+      {
+        "id": 18,
+        "a": 6,
+        "b": 2,
+        "c": 0,
+        "x": 1,
+        "y": 2
+      },
+      {
+        "id": 19,
+        "a": 6,
+        "b": 5,
+        "c": 1,
+        "x": 1,
+        "y": 2
+      },
+      {
+        "id": 20,
+        "a": 6,
+        "b": 6,
+        "c": 2,
+        "x": 1,
+        "y": 2
+      },
+      {
+        "id": 21,
+        "a": 7,
+        "b": 3,
+        "c": 0,
+        "x": 1,
+        "y": 3
+      },
+      {
+        "id": 22,
+        "a": 7,
+        "b": 6,
+        "c": 1,
+        "x": 1,
+        "y": 3
+      },
+      {
+        "id": 23,
+        "a": 7,
+        "b": 7,
+        "c": 2,
+        "x": 1,
+        "y": 3
+      },
+      {
+        "id": 24,
+        "a": 8,
+        "b": 4,
+        "c": 0,
+        "x": 2,
+        "y": 0
+      },
+      {
+        "id": 25,
+        "a": 8,
+        "b": 11,
+        "c": 1,
+        "x": 2,
+        "y": 0
+      },
+      {
+        "id": 26,
+        "a": 8,
+        "b": 8,
+        "c": 2,
+        "x": 2,
+        "y": 0
+      },
+      {
+        "id": 27,
+        "a": 9,
+        "b": 5,
+        "c": 0,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 28,
+        "a": 9,
+        "b": 8,
+        "c": 1,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 29,
+        "a": 9,
+        "b": 9,
+        "c": 2,
+        "x": 2,
+        "y": 1
+      },
+      {
+        "id": 30,
+        "a": 10,
+        "b": 6,
+        "c": 0,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": 31,
+        "a": 10,
+        "b": 9,
+        "c": 1,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": 32,
+        "a": 10,
+        "b": 10,
+        "c": 2,
+        "x": 2,
+        "y": 2
+      },
+      {
+        "id": 33,
+        "a": 11,
+        "b": 7,
+        "c": 0,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 34,
+        "a": 11,
+        "b": 10,
+        "c": 1,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 35,
+        "a": 11,
+        "b": 11,
+        "c": 2,
+        "x": 2,
+        "y": 3
+      },
+      {
+        "id": 36,
+        "a": 12,
+        "b": 8,
+        "c": 0,
+        "x": 3,
+        "y": 0
+      },
+      {
+        "id": 37,
+        "a": 12,
+        "b": 15,
+        "c": 1,
+        "x": 3,
+        "y": 0
+      },
+      {
+        "id": 38,
+        "a": 12,
+        "b": 12,
+        "c": 2,
+        "x": 3,
+        "y": 0
+      },
+      {
+        "id": 39,
+        "a": 13,
+        "b": 9,
+        "c": 0,
+        "x": 3,
+        "y": 1
+      },
+      {
+        "id": 40,
+        "a": 13,
+        "b": 12,
+        "c": 1,
+        "x": 3,
+        "y": 1
+      },
+      {
+        "id": 41,
+        "a": 13,
+        "b": 13,
+        "c": 2,
+        "x": 3,
+        "y": 1
+      },
+      {
+        "id": 42,
+        "a": 14,
+        "b": 10,
+        "c": 0,
+        "x": 3,
+        "y": 2
+      },
+      {
+        "id": 43,
+        "a": 14,
+        "b": 13,
+        "c": 1,
+        "x": 3,
+        "y": 2
+      },
+      {
+        "id": 44,
+        "a": 14,
+        "b": 14,
+        "c": 2,
+        "x": 3,
+        "y": 2
+      },
+      {
+        "id": 45,
+        "a": 15,
+        "b": 11,
+        "c": 0,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 46,
+        "a": 15,
+        "b": 14,
+        "c": 1,
+        "x": 3,
+        "y": 3
+      },
+      {
+        "id": 47,
+        "a": 15,
+        "b": 15,
+        "c": 2,
+        "x": 3,
+        "y": 3
+      }
+    ],
+    "tree": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13,
+      14,
+      15,
+      17,
+      18,
+      20,
+      21,
+      24,
+      25,
+      26,
+      27,
+      29,
+      30,
+      32,
+      33,
+      36,
+      39,
+      42,
+      45
+    ],
+    "chords": [
+      11,
+      16,
+      19,
+      22,
+      23,
+      28,
+      31,
+      34,
+      35,
+      37,
+      38,
+      40,
+      41,
+      43,
+      44,
+      46,
+      47
+    ],
+    "faces": [
+      [
+        0,
+        40,
+        41,
+        3,
+        4,
+        2
+      ],
+      [
+        3,
+        43,
+        44,
+        6,
+        7,
+        5
+      ],
+      [
+        6,
+        46,
+        47,
+        9,
+        10,
+        8
+      ],
+      [
+        9,
+        37,
+        38,
+        0,
+        1,
+        11
+      ],
+      [
+        12,
+        4,
+        5,
+        15,
+        16,
+        14
+      ],
+      [
+        15,
+        7,
+        8,
+        18,
+        19,
+        17
+      ],
+      [
+        18,
+        10,
+        11,
+        21,
+        22,
+        20
+      ],
+      [
+        21,
+        1,
+        2,
+        12,
+        13,
+        23
+      ],
+      [
+        24,
+        16,
+        17,
+        27,
+        28,
+        26
+      ],
+      [
+        27,
+        19,
+        20,
+        30,
+        31,
+        29
+      ],
+      [
+        30,
+        22,
+        23,
+        33,
+        34,
+        32
+      ],
+      [
+        33,
+        13,
+        14,
+        24,
+        25,
+        35
+      ],
+      [
+        36,
+        28,
+        29,
+        39,
+        40,
+        38
+      ],
+      [
+        39,
+        31,
+        32,
+        42,
+        43,
+        41
+      ],
+      [
+        42,
+        34,
+        35,
+        45,
+        46,
+        44
+      ],
+      [
+        45,
+        25,
+        26,
+        36,
+        37,
+        47
+      ]
+    ],
+    "incidence": [
+      9,
+      136,
+      129,
+      3,
+      17,
+      18,
+      6,
+      34,
+      36,
+      12,
+      68,
+      72,
+      144,
+      2176,
+      2064,
+      48,
+      272,
+      288,
+      96,
+      544,
+      576,
+      192,
+      1088,
+      1152,
+      2304,
+      34816,
+      33024,
+      768,
+      4352,
+      4608,
+      1536,
+      8704,
+      9216,
+      3072,
+      17408,
+      18432,
+      36864,
+      32776,
+      4104,
+      12288,
+      4097,
+      8193,
+      24576,
+      8194,
+      16386,
+      49152,
+      16388,
+      32772
+    ],
+    "faceRank": 15,
+    "inv": 3012,
+    "site": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        6,
+        7,
+        8
+      ],
+      [
+        9,
+        10,
+        11
+      ],
+      [
+        12,
+        13,
+        14
+      ],
+      [
+        15,
+        16,
+        17
+      ],
+      [
+        18,
+        19,
+        20
+      ],
+      [
+        21,
+        22,
+        23
+      ],
+      [
+        24,
+        25,
+        26
+      ],
+      [
+        27,
+        28,
+        29
+      ],
+      [
+        30,
+        31,
+        32
+      ],
+      [
+        33,
+        34,
+        35
+      ],
+      [
+        36,
+        37,
+        38
+      ],
+      [
+        39,
+        40,
+        41
+      ],
+      [
+        42,
+        43,
+        44
+      ],
+      [
+        45,
+        46,
+        47
+      ],
+      [
+        12,
+        4,
+        2
+      ],
+      [
+        15,
+        7,
+        5
+      ],
+      [
+        18,
+        10,
+        8
+      ],
+      [
+        21,
+        1,
+        11
+      ],
+      [
+        24,
+        16,
+        14
+      ],
+      [
+        27,
+        19,
+        17
+      ],
+      [
+        30,
+        22,
+        20
+      ],
+      [
+        33,
+        13,
+        23
+      ],
+      [
+        36,
+        28,
+        26
+      ],
+      [
+        39,
+        31,
+        29
+      ],
+      [
+        42,
+        34,
+        32
+      ],
+      [
+        45,
+        25,
+        35
+      ],
+      [
+        0,
+        40,
+        38
+      ],
+      [
+        3,
+        43,
+        41
+      ],
+      [
+        6,
+        46,
+        44
+      ],
+      [
+        9,
+        37,
+        47
+      ]
+    ],
+    "linkChecks": 4608,
+    "physicalChecks": 3072,
+    "bondConjugationChecks": 4608,
+    "momentCounts": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "maps": [
+      {
+        "ground": 31881,
+        "edge": 0,
+        "targetMask": 28809,
+        "flux": 9,
+        "gaugeVertexBits": "268435456",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 1,
+        "targetMask": 31888,
+        "flux": 136,
+        "gaugeVertexBits": "524416",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 2,
+        "targetMask": 28816,
+        "flux": 129,
+        "gaugeVertexBits": "4026007422",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 31881,
+        "edge": 3,
+        "targetMask": 19593,
+        "flux": 3,
+        "gaugeVertexBits": "536870912",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 4,
+        "targetMask": 128546,
+        "flux": 17,
+        "gaugeVertexBits": "3865470574",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 5,
+        "targetMask": 116258,
+        "flux": 18,
+        "gaugeVertexBits": "3328599660",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 31881,
+        "edge": 6,
+        "targetMask": 48265,
+        "flux": 6,
+        "gaugeVertexBits": "1073741824",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 7,
+        "targetMask": 122436,
+        "flux": 34,
+        "gaugeVertexBits": "3292808268",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 8,
+        "targetMask": 73284,
+        "flux": 36,
+        "gaugeVertexBits": "2219066440",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 31881,
+        "edge": 9,
+        "targetMask": 97929,
+        "flux": 12,
+        "gaugeVertexBits": "2147483648",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 10,
+        "targetMask": 97928,
+        "flux": 68,
+        "gaugeVertexBits": "2147483656",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 11,
+        "targetMask": 31880,
+        "flux": 72,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 31881,
+        "edge": 12,
+        "targetMask": 129595,
+        "flux": 144,
+        "gaugeVertexBits": "160471312",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 13,
+        "targetMask": 32025,
+        "flux": 2176,
+        "gaugeVertexBits": "8390656",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 14,
+        "targetMask": 129963,
+        "flux": 2064,
+        "gaugeVertexBits": "152080640",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 31881,
+        "edge": 15,
+        "targetMask": 25839,
+        "flux": 48,
+        "gaugeVertexBits": "35660320",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 16,
+        "targetMask": 31883,
+        "flux": 272,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 17,
+        "targetMask": 25837,
+        "flux": 288,
+        "gaugeVertexBits": "35660288",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 31881,
+        "edge": 18,
+        "targetMask": 7237,
+        "flux": 96,
+        "gaugeVertexBits": "71320640",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 19,
+        "targetMask": 31885,
+        "flux": 544,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 20,
+        "targetMask": 7233,
+        "flux": 576,
+        "gaugeVertexBits": "71320576",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 31881,
+        "edge": 21,
+        "targetMask": 31889,
+        "flux": 192,
+        "gaugeVertexBits": "128",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 22,
+        "targetMask": 31873,
+        "flux": 1088,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 23,
+        "targetMask": 31897,
+        "flux": 1152,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 31881,
+        "edge": 24,
+        "targetMask": 129961,
+        "flux": 2304,
+        "gaugeVertexBits": "151032064",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 25,
+        "targetMask": 130441,
+        "flux": 34816,
+        "gaugeVertexBits": "134250496",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 26,
+        "targetMask": 31401,
+        "flux": 33024,
+        "gaugeVertexBits": "16781312",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 31881,
+        "edge": 27,
+        "targetMask": 25833,
+        "flux": 768,
+        "gaugeVertexBits": "33563136",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 28,
+        "targetMask": 31913,
+        "flux": 4352,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 29,
+        "targetMask": 25801,
+        "flux": 4608,
+        "gaugeVertexBits": "33562624",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 31881,
+        "edge": 30,
+        "targetMask": 7241,
+        "flux": 1536,
+        "gaugeVertexBits": "67126272",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 31,
+        "targetMask": 31945,
+        "flux": 8704,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 32,
+        "targetMask": 7177,
+        "flux": 9216,
+        "gaugeVertexBits": "67125248",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 31881,
+        "edge": 33,
+        "targetMask": 32009,
+        "flux": 3072,
+        "gaugeVertexBits": "2048",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 34,
+        "targetMask": 31753,
+        "flux": 17408,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 35,
+        "targetMask": 32137,
+        "flux": 18432,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 31881,
+        "edge": 36,
+        "targetMask": 31369,
+        "flux": 36864,
+        "gaugeVertexBits": "4096",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 37,
+        "targetMask": 32393,
+        "flux": 32776,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 38,
+        "targetMask": 30857,
+        "flux": 4104,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 31881,
+        "edge": 39,
+        "targetMask": 25737,
+        "flux": 12288,
+        "gaugeVertexBits": "8192",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 40,
+        "targetMask": 29833,
+        "flux": 4097,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 41,
+        "targetMask": 27785,
+        "flux": 8193,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 31881,
+        "edge": 42,
+        "targetMask": 7305,
+        "flux": 24576,
+        "gaugeVertexBits": "16384",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 43,
+        "targetMask": 23689,
+        "flux": 8194,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 44,
+        "targetMask": 15497,
+        "flux": 16386,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 31881,
+        "edge": 45,
+        "targetMask": 130185,
+        "flux": 49152,
+        "gaugeVertexBits": "32768",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 46,
+        "targetMask": 64649,
+        "flux": 16388,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 47,
+        "targetMask": 97417,
+        "flux": 32772,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 98953,
+        "edge": 0,
+        "targetMask": 102025,
+        "flux": 9,
+        "gaugeVertexBits": "268435456",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 1,
+        "targetMask": 98960,
+        "flux": 136,
+        "gaugeVertexBits": "524416",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 98953,
+        "edge": 2,
+        "targetMask": 102032,
+        "flux": 129,
+        "gaugeVertexBits": "4026007422",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 3,
+        "targetMask": 111241,
+        "flux": 3,
+        "gaugeVertexBits": "536870912",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 4,
+        "targetMask": 2082,
+        "flux": 17,
+        "gaugeVertexBits": "3865470574",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 98953,
+        "edge": 5,
+        "targetMask": 14370,
+        "flux": 18,
+        "gaugeVertexBits": "3328599660",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 6,
+        "targetMask": 82569,
+        "flux": 6,
+        "gaugeVertexBits": "1073741824",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 7,
+        "targetMask": 8260,
+        "flux": 34,
+        "gaugeVertexBits": "3292808268",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 98953,
+        "edge": 8,
+        "targetMask": 57412,
+        "flux": 36,
+        "gaugeVertexBits": "2219066440",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 9,
+        "targetMask": 32905,
+        "flux": 12,
+        "gaugeVertexBits": "2147483648",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 10,
+        "targetMask": 32904,
+        "flux": 68,
+        "gaugeVertexBits": "2147483656",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 98953,
+        "edge": 11,
+        "targetMask": 98952,
+        "flux": 72,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 12,
+        "targetMask": 1083,
+        "flux": 144,
+        "gaugeVertexBits": "160471312",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 13,
+        "targetMask": 99097,
+        "flux": 2176,
+        "gaugeVertexBits": "8390656",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 98953,
+        "edge": 14,
+        "targetMask": 1451,
+        "flux": 2064,
+        "gaugeVertexBits": "152080640",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 15,
+        "targetMask": 105199,
+        "flux": 48,
+        "gaugeVertexBits": "35660320",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 16,
+        "targetMask": 98955,
+        "flux": 272,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 98953,
+        "edge": 17,
+        "targetMask": 105197,
+        "flux": 288,
+        "gaugeVertexBits": "35660288",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 18,
+        "targetMask": 123461,
+        "flux": 96,
+        "gaugeVertexBits": "71320640",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 19,
+        "targetMask": 98957,
+        "flux": 544,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 98953,
+        "edge": 20,
+        "targetMask": 123457,
+        "flux": 576,
+        "gaugeVertexBits": "71320576",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 21,
+        "targetMask": 98961,
+        "flux": 192,
+        "gaugeVertexBits": "128",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 22,
+        "targetMask": 98945,
+        "flux": 1088,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 98953,
+        "edge": 23,
+        "targetMask": 98969,
+        "flux": 1152,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 24,
+        "targetMask": 1449,
+        "flux": 2304,
+        "gaugeVertexBits": "151032064",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 25,
+        "targetMask": 905,
+        "flux": 34816,
+        "gaugeVertexBits": "134250496",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 98953,
+        "edge": 26,
+        "targetMask": 99497,
+        "flux": 33024,
+        "gaugeVertexBits": "16781312",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 27,
+        "targetMask": 105193,
+        "flux": 768,
+        "gaugeVertexBits": "33563136",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 28,
+        "targetMask": 98985,
+        "flux": 4352,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 98953,
+        "edge": 29,
+        "targetMask": 105161,
+        "flux": 4608,
+        "gaugeVertexBits": "33562624",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 30,
+        "targetMask": 123465,
+        "flux": 1536,
+        "gaugeVertexBits": "67126272",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 31,
+        "targetMask": 99017,
+        "flux": 8704,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 98953,
+        "edge": 32,
+        "targetMask": 123401,
+        "flux": 9216,
+        "gaugeVertexBits": "67125248",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 33,
+        "targetMask": 99081,
+        "flux": 3072,
+        "gaugeVertexBits": "2048",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 34,
+        "targetMask": 98825,
+        "flux": 17408,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 98953,
+        "edge": 35,
+        "targetMask": 99209,
+        "flux": 18432,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 36,
+        "targetMask": 99465,
+        "flux": 36864,
+        "gaugeVertexBits": "4096",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 37,
+        "targetMask": 98441,
+        "flux": 32776,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 98953,
+        "edge": 38,
+        "targetMask": 99977,
+        "flux": 4104,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 39,
+        "targetMask": 105097,
+        "flux": 12288,
+        "gaugeVertexBits": "8192",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 40,
+        "targetMask": 101001,
+        "flux": 4097,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 98953,
+        "edge": 41,
+        "targetMask": 103049,
+        "flux": 8193,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 42,
+        "targetMask": 123529,
+        "flux": 24576,
+        "gaugeVertexBits": "16384",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 43,
+        "targetMask": 107145,
+        "flux": 8194,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 98953,
+        "edge": 44,
+        "targetMask": 115337,
+        "flux": 16386,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 45,
+        "targetMask": 649,
+        "flux": 49152,
+        "gaugeVertexBits": "32768",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 46,
+        "targetMask": 66185,
+        "flux": 16388,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 98953,
+        "edge": 47,
+        "targetMask": 33417,
+        "flux": 32772,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 0,
+        "targetMask": 127488,
+        "flux": 9,
+        "gaugeVertexBits": "268435456",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 130560,
+        "edge": 1,
+        "targetMask": 130585,
+        "flux": 136,
+        "gaugeVertexBits": "524416",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 2,
+        "targetMask": 127513,
+        "flux": 129,
+        "gaugeVertexBits": "4026007422",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 3,
+        "targetMask": 118272,
+        "flux": 3,
+        "gaugeVertexBits": "536870912",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 130560,
+        "edge": 4,
+        "targetMask": 29867,
+        "flux": 17,
+        "gaugeVertexBits": "3865470574",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 5,
+        "targetMask": 17579,
+        "flux": 18,
+        "gaugeVertexBits": "3328599660",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 6,
+        "targetMask": 81408,
+        "flux": 6,
+        "gaugeVertexBits": "1073741824",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 130560,
+        "edge": 7,
+        "targetMask": 23757,
+        "flux": 34,
+        "gaugeVertexBits": "3292808268",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 8,
+        "targetMask": 40141,
+        "flux": 36,
+        "gaugeVertexBits": "2219066440",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 9,
+        "targetMask": 64512,
+        "flux": 12,
+        "gaugeVertexBits": "2147483648",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 130560,
+        "edge": 10,
+        "targetMask": 64513,
+        "flux": 68,
+        "gaugeVertexBits": "2147483656",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 11,
+        "targetMask": 130561,
+        "flux": 72,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 12,
+        "targetMask": 30898,
+        "flux": 144,
+        "gaugeVertexBits": "160471312",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 130560,
+        "edge": 13,
+        "targetMask": 130960,
+        "flux": 2176,
+        "gaugeVertexBits": "8390656",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 14,
+        "targetMask": 31010,
+        "flux": 2064,
+        "gaugeVertexBits": "152080640",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 15,
+        "targetMask": 124518,
+        "flux": 48,
+        "gaugeVertexBits": "35660320",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 130560,
+        "edge": 16,
+        "targetMask": 130562,
+        "flux": 272,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 17,
+        "targetMask": 124516,
+        "flux": 288,
+        "gaugeVertexBits": "35660288",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 18,
+        "targetMask": 106188,
+        "flux": 96,
+        "gaugeVertexBits": "71320640",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 130560,
+        "edge": 19,
+        "targetMask": 130564,
+        "flux": 544,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 20,
+        "targetMask": 106184,
+        "flux": 576,
+        "gaugeVertexBits": "71320576",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 21,
+        "targetMask": 130584,
+        "flux": 192,
+        "gaugeVertexBits": "128",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 130560,
+        "edge": 22,
+        "targetMask": 130568,
+        "flux": 1088,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 23,
+        "targetMask": 130576,
+        "flux": 1152,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 24,
+        "targetMask": 31008,
+        "flux": 2304,
+        "gaugeVertexBits": "151032064",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 130560,
+        "edge": 25,
+        "targetMask": 32512,
+        "flux": 34816,
+        "gaugeVertexBits": "134250496",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 26,
+        "targetMask": 129056,
+        "flux": 33024,
+        "gaugeVertexBits": "16781312",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 27,
+        "targetMask": 124512,
+        "flux": 768,
+        "gaugeVertexBits": "33563136",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 130560,
+        "edge": 28,
+        "targetMask": 130592,
+        "flux": 4352,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 29,
+        "targetMask": 124480,
+        "flux": 4608,
+        "gaugeVertexBits": "33562624",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 30,
+        "targetMask": 106176,
+        "flux": 1536,
+        "gaugeVertexBits": "67126272",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 130560,
+        "edge": 31,
+        "targetMask": 130624,
+        "flux": 8704,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 32,
+        "targetMask": 106112,
+        "flux": 9216,
+        "gaugeVertexBits": "67125248",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 33,
+        "targetMask": 130944,
+        "flux": 3072,
+        "gaugeVertexBits": "2048",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 130560,
+        "edge": 34,
+        "targetMask": 130688,
+        "flux": 17408,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 35,
+        "targetMask": 130816,
+        "flux": 18432,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 36,
+        "targetMask": 129024,
+        "flux": 36864,
+        "gaugeVertexBits": "4096",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 130560,
+        "edge": 37,
+        "targetMask": 130048,
+        "flux": 32776,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 38,
+        "targetMask": 129536,
+        "flux": 4104,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 39,
+        "targetMask": 124416,
+        "flux": 12288,
+        "gaugeVertexBits": "8192",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 130560,
+        "edge": 40,
+        "targetMask": 128512,
+        "flux": 4097,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 41,
+        "targetMask": 126464,
+        "flux": 8193,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 42,
+        "targetMask": 105984,
+        "flux": 24576,
+        "gaugeVertexBits": "16384",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 130560,
+        "edge": 43,
+        "targetMask": 122368,
+        "flux": 8194,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 44,
+        "targetMask": 114176,
+        "flux": 16386,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 45,
+        "targetMask": 32256,
+        "flux": 49152,
+        "gaugeVertexBits": "32768",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 130560,
+        "edge": 46,
+        "targetMask": 97792,
+        "flux": 16388,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 47,
+        "targetMask": 65024,
+        "flux": 32772,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      }
+    ]
+  },
+  "spectra": {
+    "sectors": [
+      {
+        "mask": 28809,
+        "det": "-15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 31888,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 28816,
+        "det": "123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 19593,
+        "det": "-15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 128546,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 116258,
+        "det": "123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 48265,
+        "det": "-15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 122436,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 73284,
+        "det": "123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 97929,
+        "det": "-15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 97928,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 31880,
+        "det": "123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 129595,
+        "det": "-15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 32025,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 129963,
+        "det": "123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 25839,
+        "det": "-15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 31883,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 25837,
+        "det": "123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 7237,
+        "det": "-15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 31885,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 7233,
+        "det": "123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 31889,
+        "det": "-15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 31873,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 31897,
+        "det": "123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 129961,
+        "det": "-15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 130441,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 31401,
+        "det": "123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 25833,
+        "det": "-15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 31913,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 25801,
+        "det": "123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 7241,
+        "det": "-15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 31945,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 7177,
+        "det": "123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 32009,
+        "det": "-15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 31753,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 32137,
+        "det": "123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 31369,
+        "det": "-15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 32393,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 30857,
+        "det": "123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 25737,
+        "det": "-15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 29833,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 27785,
+        "det": "123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 7305,
+        "det": "-15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 23689,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 15497,
+        "det": "123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 130185,
+        "det": "-15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 64649,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 97417,
+        "det": "123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 102025,
+        "det": "-15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 98960,
+        "det": "123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 102032,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 111241,
+        "det": "-15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 2082,
+        "det": "123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 14370,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 82569,
+        "det": "-15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 8260,
+        "det": "123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 57412,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 32905,
+        "det": "-15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 32904,
+        "det": "123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 98952,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 1083,
+        "det": "-15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 99097,
+        "det": "123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 1451,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 105199,
+        "det": "-15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 98955,
+        "det": "123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 105197,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 123461,
+        "det": "-15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 98957,
+        "det": "123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 123457,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 98961,
+        "det": "-15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 98945,
+        "det": "123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 98969,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 1449,
+        "det": "-15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 905,
+        "det": "123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 99497,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 105193,
+        "det": "-15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 98985,
+        "det": "123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 105161,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 123465,
+        "det": "-15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 99017,
+        "det": "123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 123401,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 99081,
+        "det": "-15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 98825,
+        "det": "123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 99209,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 99465,
+        "det": "-15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 98441,
+        "det": "123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 99977,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 105097,
+        "det": "-15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 101001,
+        "det": "123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 103049,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 123529,
+        "det": "-15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 107145,
+        "det": "123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 115337,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 649,
+        "det": "-15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 66185,
+        "det": "123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 33417,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 127488,
+        "det": "-123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 130585,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 127513,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 118272,
+        "det": "-123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 29867,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 17579,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 81408,
+        "det": "-123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 23757,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 40141,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 64512,
+        "det": "-123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 64513,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 130561,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 30898,
+        "det": "-123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 130960,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 31010,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 124518,
+        "det": "-123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 130562,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 124516,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 106188,
+        "det": "-123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 130564,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 106184,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 130584,
+        "det": "-123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 130568,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 130576,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 31008,
+        "det": "-123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 32512,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 129056,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 124512,
+        "det": "-123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 130592,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 124480,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 106176,
+        "det": "-123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 130624,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 106112,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 130944,
+        "det": "-123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 130688,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 130816,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 129024,
+        "det": "-123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 130048,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 129536,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 124416,
+        "det": "-123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 128512,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 126464,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 105984,
+        "det": "-123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 122368,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 114176,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 32256,
+        "det": "-123",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "target": 1,
+        "vac": -1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ]
+      },
+      {
+        "mask": 97792,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      },
+      {
+        "mask": 65024,
+        "det": "15",
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "target": -1,
+        "vac": 1,
+        "odd": true,
+        "nullity": 0,
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111116",
+          "-656832",
+          "2802552",
+          "-8768952",
+          "20229190",
+          "-34284656",
+          "42143352",
+          "-36666840",
+          "21667532",
+          "-8105376",
+          "1682440",
+          "-141576",
+          "225"
+        ],
+        "clusters": [
+          {
+            "lo": "16202053",
+            "hi": "16202054",
+            "multiplicity": 1,
+            "slo": "402517738",
+            "shi": "402517752"
+          },
+          {
+            "lo": "2160992119",
+            "hi": "2160992120",
+            "multiplicity": 1,
+            "slo": "4648647243",
+            "shi": "4648647245"
+          },
+          {
+            "lo": "5403979472",
+            "hi": "5403979473",
+            "multiplicity": 1,
+            "slo": "7351176417",
+            "shi": "7351176419"
+          },
+          {
+            "lo": "9999999999",
+            "hi": "10000000000",
+            "multiplicity": 2,
+            "slo": "9999999999",
+            "shi": "10000000000"
+          },
+          {
+            "lo": "16141064533",
+            "hi": "16141064534",
+            "multiplicity": 1,
+            "slo": "12704748928",
+            "shi": "12704748929"
+          },
+          {
+            "lo": "17359112504",
+            "hi": "17359112505",
+            "multiplicity": 1,
+            "slo": "13175398477",
+            "shi": "13175398478"
+          },
+          {
+            "lo": "22703066262",
+            "hi": "22703066263",
+            "multiplicity": 1,
+            "slo": "15067536713",
+            "shi": "15067536715"
+          },
+          {
+            "lo": "25732370751",
+            "hi": "25732370752",
+            "multiplicity": 1,
+            "slo": "16041312524",
+            "shi": "16041312525"
+          },
+          {
+            "lo": "29999999999",
+            "hi": "30000000000",
+            "multiplicity": 2,
+            "slo": "17320508075",
+            "shi": "17320508076"
+          },
+          {
+            "lo": "40943625610",
+            "hi": "40943625611",
+            "multiplicity": 1,
+            "slo": "20234531279",
+            "shi": "20234531280"
+          },
+          {
+            "lo": "53016832069",
+            "hi": "53016832070",
+            "multiplicity": 1,
+            "slo": "23025384268",
+            "shi": "23025384269"
+          },
+          {
+            "lo": "64213055004",
+            "hi": "64213055005",
+            "multiplicity": 1,
+            "slo": "25340294987",
+            "shi": "25340294988"
+          },
+          {
+            "lo": "73233695037",
+            "hi": "73233695038",
+            "multiplicity": 1,
+            "slo": "27061724822",
+            "shi": "27061724823"
+          },
+          {
+            "lo": "79076004579",
+            "hi": "79076004580",
+            "multiplicity": 1,
+            "slo": "28120456002",
+            "shi": "28120456003"
+          }
+        ],
+        "zero": 0,
+        "sturmEvaluations": 928,
+        "gcdTowers": [
+          16,
+          2
+        ]
+      },
+      {
+        "char": [
+          "1",
+          "-48",
+          "1032",
+          "-13160",
+          "111108",
+          "-656624",
+          "2800376",
+          "-8757544",
+          "20202062",
+          "-34298192",
+          "42420088",
+          "-37490872",
+          "22947604",
+          "-9256848",
+          "2269960",
+          "-294072",
+          "15129"
+        ],
+        "clusters": [
+          {
+            "lo": "1647013625",
+            "hi": "1647013626",
+            "multiplicity": 1,
+            "slo": "4058341563",
+            "shi": "4058341566"
+          },
+          {
+            "lo": "1715728752",
+            "hi": "1715728753",
+            "multiplicity": 1,
+            "slo": "4142135623",
+            "shi": "4142135625"
+          },
+          {
+            "lo": "5821011008",
+            "hi": "5821011009",
+            "multiplicity": 1,
+            "slo": "7629555038",
+            "shi": "7629555039"
+          },
+          {
+            "lo": "9999999999",
+            "hi": "10000000000",
+            "multiplicity": 3,
+            "slo": "9999999999",
+            "shi": "10000000000"
+          },
+          {
+            "lo": "19142648657",
+            "hi": "19142648658",
+            "multiplicity": 1,
+            "slo": "13835696099",
+            "shi": "13835696101"
+          },
+          {
+            "lo": "24772106546",
+            "hi": "24772106547",
+            "multiplicity": 1,
+            "slo": "15739157075",
+            "shi": "15739157077"
+          },
+          {
+            "lo": "25834449628",
+            "hi": "25834449629",
+            "multiplicity": 1,
+            "slo": "16073098527",
+            "shi": "16073098528"
+          },
+          {
+            "lo": "29999999999",
+            "hi": "30000000000",
+            "multiplicity": 2,
+            "slo": "17320508075",
+            "shi": "17320508076"
+          },
+          {
+            "lo": "46012019582",
+            "hi": "46012019583",
+            "multiplicity": 1,
+            "slo": "21450412486",
+            "shi": "21450412487"
+          },
+          {
+            "lo": "52184062281",
+            "hi": "52184062282",
+            "multiplicity": 1,
+            "slo": "22843831176",
+            "shi": "22843831177"
+          },
+          {
+            "lo": "58284271247",
+            "hi": "58284271248",
+            "multiplicity": 1,
+            "slo": "24142135623",
+            "shi": "24142135624"
+          },
+          {
+            "lo": "73613556987",
+            "hi": "73613556988",
+            "multiplicity": 1,
+            "slo": "27131818403",
+            "shi": "27131818404"
+          },
+          {
+            "lo": "80973131682",
+            "hi": "80973131683",
+            "multiplicity": 1,
+            "slo": "28455778267",
+            "shi": "28455778268"
+          }
+        ],
+        "zero": 0,
+        "sturmEvaluations": 1284,
+        "gcdTowers": [
+          16,
+          3,
+          1
+        ]
+      }
+    ],
+    "Bcount": 144,
+    "SturmCalls": 2212
+  },
+  "edgeGaps": [
+    {
+      "edge": 0,
+      "color": 0,
+      "sites": [
+        0,
+        28
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 1,
+      "color": 1,
+      "sites": [
+        0,
+        19
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 2,
+      "color": 2,
+      "sites": [
+        0,
+        16
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 3,
+      "color": 0,
+      "sites": [
+        1,
+        29
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 4,
+      "color": 1,
+      "sites": [
+        1,
+        16
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 5,
+      "color": 2,
+      "sites": [
+        1,
+        17
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 6,
+      "color": 0,
+      "sites": [
+        2,
+        30
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 7,
+      "color": 1,
+      "sites": [
+        2,
+        17
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 8,
+      "color": 2,
+      "sites": [
+        2,
+        18
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 9,
+      "color": 0,
+      "sites": [
+        3,
+        31
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 10,
+      "color": 1,
+      "sites": [
+        3,
+        18
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 11,
+      "color": 2,
+      "sites": [
+        3,
+        19
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 12,
+      "color": 0,
+      "sites": [
+        4,
+        16
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 13,
+      "color": 1,
+      "sites": [
+        4,
+        23
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 14,
+      "color": 2,
+      "sites": [
+        4,
+        20
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 15,
+      "color": 0,
+      "sites": [
+        5,
+        17
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 16,
+      "color": 1,
+      "sites": [
+        5,
+        20
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 17,
+      "color": 2,
+      "sites": [
+        5,
+        21
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 18,
+      "color": 0,
+      "sites": [
+        6,
+        18
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 19,
+      "color": 1,
+      "sites": [
+        6,
+        21
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 20,
+      "color": 2,
+      "sites": [
+        6,
+        22
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 21,
+      "color": 0,
+      "sites": [
+        7,
+        19
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 22,
+      "color": 1,
+      "sites": [
+        7,
+        22
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 23,
+      "color": 2,
+      "sites": [
+        7,
+        23
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 24,
+      "color": 0,
+      "sites": [
+        8,
+        20
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 25,
+      "color": 1,
+      "sites": [
+        8,
+        27
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 26,
+      "color": 2,
+      "sites": [
+        8,
+        24
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 27,
+      "color": 0,
+      "sites": [
+        9,
+        21
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 28,
+      "color": 1,
+      "sites": [
+        9,
+        24
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 29,
+      "color": 2,
+      "sites": [
+        9,
+        25
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 30,
+      "color": 0,
+      "sites": [
+        10,
+        22
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 31,
+      "color": 1,
+      "sites": [
+        10,
+        25
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 32,
+      "color": 2,
+      "sites": [
+        10,
+        26
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 33,
+      "color": 0,
+      "sites": [
+        11,
+        23
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 34,
+      "color": 1,
+      "sites": [
+        11,
+        26
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 35,
+      "color": 2,
+      "sites": [
+        11,
+        27
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 36,
+      "color": 0,
+      "sites": [
+        12,
+        24
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 37,
+      "color": 1,
+      "sites": [
+        12,
+        31
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 38,
+      "color": 2,
+      "sites": [
+        12,
+        28
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 39,
+      "color": 0,
+      "sites": [
+        13,
+        25
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 40,
+      "color": 1,
+      "sites": [
+        13,
+        28
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 41,
+      "color": 2,
+      "sites": [
+        13,
+        29
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 42,
+      "color": 0,
+      "sites": [
+        14,
+        26
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 43,
+      "color": 1,
+      "sites": [
+        14,
+        29
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 44,
+      "color": 2,
+      "sites": [
+        14,
+        30
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 45,
+      "color": 0,
+      "sites": [
+        15,
+        27
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 46,
+      "color": 1,
+      "sites": [
+        15,
+        30
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    },
+    {
+      "edge": 47,
+      "color": 2,
+      "sites": [
+        15,
+        31
+      ],
+      "lowerRaw": "4272032888",
+      "physicalLower": "0.106800822200"
+    }
+  ],
+  "rawGroundRegistered": [
+    "-251281743010",
+    "-251281742990"
+  ],
+  "allLocalPhysicalLower": "0.106800822200",
+  "bestPairPhysicalLower": "0.106800822200",
+  "matchedGenericPhysicalLower": "0.001715775",
+  "aggregateMass": "24",
+  "aggregateFirstMoment": "-2 E0 (physical)",
+  "aggregateUpperFraction": [
+    "251281743010",
+    "480000000000"
+  ],
+  "aggregateUpper12": "523503631271",
+  "primaryPass": true,
+  "aggregatePass": true,
+  "ordered": true
+}

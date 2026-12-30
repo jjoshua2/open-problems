@@ -1,0 +1,2009 @@
+{
+  "author": "315035dd283bc88d00bde91d6ca68965a325d921",
+  "source": {
+    "claim": "cf06e7045ea204bf21c538e18d6704c187e36965",
+    "claimBlob": "6bae62d6757f0dfee8e118f4b8f7b8a1c89bb788",
+    "preclaim": "349660602d96e698f37660d6f3c0c73464e93759",
+    "officialRepo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "sourceCommit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sourcePath": "data/Kitaev/honeycomb-4x4_32_P_K-1.json",
+    "pin": "3e1383217f62c78691212c2e4d79d5219d3bcb2f",
+    "main": "3e1383217f62c78691212c2e4d79d5219d3bcb2f",
+    "bytesEqual": true,
+    "forkCopy": "3e1383217f62c78691212c2e4d79d5219d3bcb2f",
+    "priorFullAuthor": "426dfe5b4933f94d80a6e67e3b3b63e2b6b29592",
+    "priorFullPeer": "03032e693df3c30b92461153c6164cb72f3fe138",
+    "priorFullNote": "bd3cf1eda3cbf8bb1edf86fd9794cfc735bb0d53",
+    "priorFullRows": "98d02edf64de1c886ce362744cf25ba1a7d98b55",
+    "priorFullPeerRows": "7abbc49237d3b8d93acb64a9d9ace020fd6c07aa",
+    "priorAllGaugePeer": "cf4719b5f5f3f827b5911a08c183ce5360ace34e",
+    "localP24DonorPeer": "c677e298c94e9892f336b0246c76ef35d2030072",
+    "localP24DonorNote": "4a438919fe045ddd879ce5b66d8539595a32f1b5",
+    "replayInputs": [
+      "3e1383217f62c78691212c2e4d79d5219d3bcb2f",
+      "03032e693df3c30b92461153c6164cb72f3fe138",
+      "7abbc49237d3b8d93acb64a9d9ace020fd6c07aa",
+      "98d02edf64de1c886ce362744cf25ba1a7d98b55"
+    ]
+  },
+  "hashes": {
+    "checks": [
+      "3e1383217f62c78691212c2e4d79d5219d3bcb2f",
+      "03032e693df3c30b92461153c6164cb72f3fe138",
+      "7abbc49237d3b8d93acb64a9d9ace020fd6c07aa",
+      "98d02edf64de1c886ce362744cf25ba1a7d98b55",
+      "426dfe5b4933f94d80a6e67e3b3b63e2b6b29592",
+      "bd3cf1eda3cbf8bb1edf86fd9794cfc735bb0d53",
+      "cf4719b5f5f3f827b5911a08c183ce5360ace34e",
+      "c677e298c94e9892f336b0246c76ef35d2030072",
+      "4a438919fe045ddd879ce5b66d8539595a32f1b5",
+      "6bae62d6757f0dfee8e118f4b8f7b8a1c89bb788",
+      "74ee143d67f7e9bafc772960558be34701a61403",
+      "2f8a84ac50a9bf17b5849ced9aec0b4375697c53",
+      "1e0a3a08c73838484800443eb64ee031e0bc3e0c",
+      "bfa293a9d62b094d2934175a98a9503ca33d0f31"
+    ],
+    "src": [
+      [
+        "data/Kitaev/honeycomb-4x4_32_P_K-1.json",
+        "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "3e1383217f62c78691212c2e4d79d5219d3bcb2f"
+      ],
+      [
+        "data/Kitaev/honeycomb-4x4_32_P_K-1.json",
+        null,
+        "3e1383217f62c78691212c2e4d79d5219d3bcb2f"
+      ]
+    ]
+  },
+  "exact": {
+    "priorMasks": [
+      0,
+      98953,
+      130560,
+      31881
+    ],
+    "link": 4608,
+    "physical": 3072,
+    "conj": 4608,
+    "polyChecks": 2448,
+    "parityChecks": 144,
+    "groups": [
+      {
+        "count": 96,
+        "factors": [
+          [
+            "1",
+            2
+          ],
+          [
+            "3",
+            2
+          ]
+        ],
+        "remainingDegree": 12,
+        "raw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "rootRows": [
+          {
+            "lo": "16202053",
+            "hi": "16202054",
+            "simple": 1,
+            "removed": 0
+          },
+          {
+            "lo": "2160992119",
+            "hi": "2160992120",
+            "simple": 1,
+            "removed": 0
+          },
+          {
+            "lo": "5403979472",
+            "hi": "5403979473",
+            "simple": 1,
+            "removed": 0
+          },
+          {
+            "lo": "9999999999",
+            "hi": "10000000000",
+            "simple": 0,
+            "removed": 2
+          },
+          {
+            "lo": "16141064533",
+            "hi": "16141064534",
+            "simple": 1,
+            "removed": 0
+          },
+          {
+            "lo": "17359112504",
+            "hi": "17359112505",
+            "simple": 1,
+            "removed": 0
+          },
+          {
+            "lo": "22703066262",
+            "hi": "22703066263",
+            "simple": 1,
+            "removed": 0
+          },
+          {
+            "lo": "25732370751",
+            "hi": "25732370752",
+            "simple": 1,
+            "removed": 0
+          },
+          {
+            "lo": "29999999999",
+            "hi": "30000000000",
+            "simple": 0,
+            "removed": 2
+          },
+          {
+            "lo": "40943625610",
+            "hi": "40943625611",
+            "simple": 1,
+            "removed": 0
+          },
+          {
+            "lo": "53016832069",
+            "hi": "53016832070",
+            "simple": 1,
+            "removed": 0
+          },
+          {
+            "lo": "64213055004",
+            "hi": "64213055005",
+            "simple": 1,
+            "removed": 0
+          },
+          {
+            "lo": "73233695037",
+            "hi": "73233695038",
+            "simple": 1,
+            "removed": 0
+          },
+          {
+            "lo": "79076004579",
+            "hi": "79076004580",
+            "simple": 1,
+            "removed": 0
+          }
+        ]
+      },
+      {
+        "count": 48,
+        "factors": [
+          [
+            "1",
+            3
+          ],
+          [
+            "3",
+            2
+          ]
+        ],
+        "remainingDegree": 11,
+        "raw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "rootRows": [
+          {
+            "lo": "1647013625",
+            "hi": "1647013626",
+            "simple": 1,
+            "removed": 0
+          },
+          {
+            "lo": "1715728752",
+            "hi": "1715728753",
+            "simple": 1,
+            "removed": 0
+          },
+          {
+            "lo": "5821011008",
+            "hi": "5821011009",
+            "simple": 1,
+            "removed": 0
+          },
+          {
+            "lo": "9999999999",
+            "hi": "10000000000",
+            "simple": 0,
+            "removed": 3
+          },
+          {
+            "lo": "19142648657",
+            "hi": "19142648658",
+            "simple": 1,
+            "removed": 0
+          },
+          {
+            "lo": "24772106546",
+            "hi": "24772106547",
+            "simple": 1,
+            "removed": 0
+          },
+          {
+            "lo": "25834449628",
+            "hi": "25834449629",
+            "simple": 1,
+            "removed": 0
+          },
+          {
+            "lo": "29999999999",
+            "hi": "30000000000",
+            "simple": 0,
+            "removed": 2
+          },
+          {
+            "lo": "46012019582",
+            "hi": "46012019583",
+            "simple": 1,
+            "removed": 0
+          },
+          {
+            "lo": "52184062281",
+            "hi": "52184062282",
+            "simple": 1,
+            "removed": 0
+          },
+          {
+            "lo": "58284271247",
+            "hi": "58284271248",
+            "simple": 1,
+            "removed": 0
+          },
+          {
+            "lo": "73613556987",
+            "hi": "73613556988",
+            "simple": 1,
+            "removed": 0
+          },
+          {
+            "lo": "80973131682",
+            "hi": "80973131683",
+            "simple": 1,
+            "removed": 0
+          }
+        ]
+      }
+    ],
+    "all": "0.106800822200",
+    "best": "0.106800822200",
+    "aggregateUpper12": "523503631271",
+    "maps": [
+      {
+        "ground": 31881,
+        "edge": 0,
+        "targetMask": 28809,
+        "flux": 9,
+        "gaugeVertexBits": "268435456",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 1,
+        "targetMask": 31888,
+        "flux": 136,
+        "gaugeVertexBits": "524416",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 2,
+        "targetMask": 28816,
+        "flux": 129,
+        "gaugeVertexBits": "4026007422",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 31881,
+        "edge": 3,
+        "targetMask": 19593,
+        "flux": 3,
+        "gaugeVertexBits": "536870912",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 4,
+        "targetMask": 128546,
+        "flux": 17,
+        "gaugeVertexBits": "3865470574",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 5,
+        "targetMask": 116258,
+        "flux": 18,
+        "gaugeVertexBits": "3328599660",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 31881,
+        "edge": 6,
+        "targetMask": 48265,
+        "flux": 6,
+        "gaugeVertexBits": "1073741824",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 7,
+        "targetMask": 122436,
+        "flux": 34,
+        "gaugeVertexBits": "3292808268",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 8,
+        "targetMask": 73284,
+        "flux": 36,
+        "gaugeVertexBits": "2219066440",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 31881,
+        "edge": 9,
+        "targetMask": 97929,
+        "flux": 12,
+        "gaugeVertexBits": "2147483648",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 10,
+        "targetMask": 97928,
+        "flux": 68,
+        "gaugeVertexBits": "2147483656",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 11,
+        "targetMask": 31880,
+        "flux": 72,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 31881,
+        "edge": 12,
+        "targetMask": 129595,
+        "flux": 144,
+        "gaugeVertexBits": "160471312",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 13,
+        "targetMask": 32025,
+        "flux": 2176,
+        "gaugeVertexBits": "8390656",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 14,
+        "targetMask": 129963,
+        "flux": 2064,
+        "gaugeVertexBits": "152080640",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 31881,
+        "edge": 15,
+        "targetMask": 25839,
+        "flux": 48,
+        "gaugeVertexBits": "35660320",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 16,
+        "targetMask": 31883,
+        "flux": 272,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 17,
+        "targetMask": 25837,
+        "flux": 288,
+        "gaugeVertexBits": "35660288",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 31881,
+        "edge": 18,
+        "targetMask": 7237,
+        "flux": 96,
+        "gaugeVertexBits": "71320640",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 19,
+        "targetMask": 31885,
+        "flux": 544,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 20,
+        "targetMask": 7233,
+        "flux": 576,
+        "gaugeVertexBits": "71320576",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 31881,
+        "edge": 21,
+        "targetMask": 31889,
+        "flux": 192,
+        "gaugeVertexBits": "128",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 22,
+        "targetMask": 31873,
+        "flux": 1088,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 23,
+        "targetMask": 31897,
+        "flux": 1152,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 31881,
+        "edge": 24,
+        "targetMask": 129961,
+        "flux": 2304,
+        "gaugeVertexBits": "151032064",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 25,
+        "targetMask": 130441,
+        "flux": 34816,
+        "gaugeVertexBits": "134250496",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 26,
+        "targetMask": 31401,
+        "flux": 33024,
+        "gaugeVertexBits": "16781312",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 31881,
+        "edge": 27,
+        "targetMask": 25833,
+        "flux": 768,
+        "gaugeVertexBits": "33563136",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 28,
+        "targetMask": 31913,
+        "flux": 4352,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 29,
+        "targetMask": 25801,
+        "flux": 4608,
+        "gaugeVertexBits": "33562624",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 31881,
+        "edge": 30,
+        "targetMask": 7241,
+        "flux": 1536,
+        "gaugeVertexBits": "67126272",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 31,
+        "targetMask": 31945,
+        "flux": 8704,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 32,
+        "targetMask": 7177,
+        "flux": 9216,
+        "gaugeVertexBits": "67125248",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 31881,
+        "edge": 33,
+        "targetMask": 32009,
+        "flux": 3072,
+        "gaugeVertexBits": "2048",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 34,
+        "targetMask": 31753,
+        "flux": 17408,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 35,
+        "targetMask": 32137,
+        "flux": 18432,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 31881,
+        "edge": 36,
+        "targetMask": 31369,
+        "flux": 36864,
+        "gaugeVertexBits": "4096",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 37,
+        "targetMask": 32393,
+        "flux": 32776,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 38,
+        "targetMask": 30857,
+        "flux": 4104,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 31881,
+        "edge": 39,
+        "targetMask": 25737,
+        "flux": 12288,
+        "gaugeVertexBits": "8192",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 40,
+        "targetMask": 29833,
+        "flux": 4097,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 41,
+        "targetMask": 27785,
+        "flux": 8193,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 31881,
+        "edge": 42,
+        "targetMask": 7305,
+        "flux": 24576,
+        "gaugeVertexBits": "16384",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 43,
+        "targetMask": 23689,
+        "flux": 8194,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 44,
+        "targetMask": 15497,
+        "flux": 16386,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 31881,
+        "edge": 45,
+        "targetMask": 130185,
+        "flux": 49152,
+        "gaugeVertexBits": "32768",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 46,
+        "targetMask": 64649,
+        "flux": 16388,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 31881,
+        "edge": 47,
+        "targetMask": 97417,
+        "flux": 32772,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 98953,
+        "edge": 0,
+        "targetMask": 102025,
+        "flux": 9,
+        "gaugeVertexBits": "268435456",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 1,
+        "targetMask": 98960,
+        "flux": 136,
+        "gaugeVertexBits": "524416",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 98953,
+        "edge": 2,
+        "targetMask": 102032,
+        "flux": 129,
+        "gaugeVertexBits": "4026007422",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 3,
+        "targetMask": 111241,
+        "flux": 3,
+        "gaugeVertexBits": "536870912",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 4,
+        "targetMask": 2082,
+        "flux": 17,
+        "gaugeVertexBits": "3865470574",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 98953,
+        "edge": 5,
+        "targetMask": 14370,
+        "flux": 18,
+        "gaugeVertexBits": "3328599660",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 6,
+        "targetMask": 82569,
+        "flux": 6,
+        "gaugeVertexBits": "1073741824",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 7,
+        "targetMask": 8260,
+        "flux": 34,
+        "gaugeVertexBits": "3292808268",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 98953,
+        "edge": 8,
+        "targetMask": 57412,
+        "flux": 36,
+        "gaugeVertexBits": "2219066440",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 9,
+        "targetMask": 32905,
+        "flux": 12,
+        "gaugeVertexBits": "2147483648",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 10,
+        "targetMask": 32904,
+        "flux": 68,
+        "gaugeVertexBits": "2147483656",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 98953,
+        "edge": 11,
+        "targetMask": 98952,
+        "flux": 72,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 12,
+        "targetMask": 1083,
+        "flux": 144,
+        "gaugeVertexBits": "160471312",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 13,
+        "targetMask": 99097,
+        "flux": 2176,
+        "gaugeVertexBits": "8390656",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 98953,
+        "edge": 14,
+        "targetMask": 1451,
+        "flux": 2064,
+        "gaugeVertexBits": "152080640",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 15,
+        "targetMask": 105199,
+        "flux": 48,
+        "gaugeVertexBits": "35660320",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 16,
+        "targetMask": 98955,
+        "flux": 272,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 98953,
+        "edge": 17,
+        "targetMask": 105197,
+        "flux": 288,
+        "gaugeVertexBits": "35660288",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 18,
+        "targetMask": 123461,
+        "flux": 96,
+        "gaugeVertexBits": "71320640",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 19,
+        "targetMask": 98957,
+        "flux": 544,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 98953,
+        "edge": 20,
+        "targetMask": 123457,
+        "flux": 576,
+        "gaugeVertexBits": "71320576",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 21,
+        "targetMask": 98961,
+        "flux": 192,
+        "gaugeVertexBits": "128",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 22,
+        "targetMask": 98945,
+        "flux": 1088,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 98953,
+        "edge": 23,
+        "targetMask": 98969,
+        "flux": 1152,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 24,
+        "targetMask": 1449,
+        "flux": 2304,
+        "gaugeVertexBits": "151032064",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 25,
+        "targetMask": 905,
+        "flux": 34816,
+        "gaugeVertexBits": "134250496",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 98953,
+        "edge": 26,
+        "targetMask": 99497,
+        "flux": 33024,
+        "gaugeVertexBits": "16781312",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 27,
+        "targetMask": 105193,
+        "flux": 768,
+        "gaugeVertexBits": "33563136",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 28,
+        "targetMask": 98985,
+        "flux": 4352,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 98953,
+        "edge": 29,
+        "targetMask": 105161,
+        "flux": 4608,
+        "gaugeVertexBits": "33562624",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 30,
+        "targetMask": 123465,
+        "flux": 1536,
+        "gaugeVertexBits": "67126272",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 31,
+        "targetMask": 99017,
+        "flux": 8704,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 98953,
+        "edge": 32,
+        "targetMask": 123401,
+        "flux": 9216,
+        "gaugeVertexBits": "67125248",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 33,
+        "targetMask": 99081,
+        "flux": 3072,
+        "gaugeVertexBits": "2048",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 34,
+        "targetMask": 98825,
+        "flux": 17408,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 98953,
+        "edge": 35,
+        "targetMask": 99209,
+        "flux": 18432,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 36,
+        "targetMask": 99465,
+        "flux": 36864,
+        "gaugeVertexBits": "4096",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 37,
+        "targetMask": 98441,
+        "flux": 32776,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 98953,
+        "edge": 38,
+        "targetMask": 99977,
+        "flux": 4104,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 39,
+        "targetMask": 105097,
+        "flux": 12288,
+        "gaugeVertexBits": "8192",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 40,
+        "targetMask": 101001,
+        "flux": 4097,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 98953,
+        "edge": 41,
+        "targetMask": 103049,
+        "flux": 8193,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 42,
+        "targetMask": 123529,
+        "flux": 24576,
+        "gaugeVertexBits": "16384",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 43,
+        "targetMask": 107145,
+        "flux": 8194,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 98953,
+        "edge": 44,
+        "targetMask": 115337,
+        "flux": 16386,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 45,
+        "targetMask": 649,
+        "flux": 49152,
+        "gaugeVertexBits": "32768",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 98953,
+        "edge": 46,
+        "targetMask": 66185,
+        "flux": 16388,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 98953,
+        "edge": 47,
+        "targetMask": 33417,
+        "flux": 32772,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 0,
+        "targetMask": 127488,
+        "flux": 9,
+        "gaugeVertexBits": "268435456",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 130560,
+        "edge": 1,
+        "targetMask": 130585,
+        "flux": 136,
+        "gaugeVertexBits": "524416",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 2,
+        "targetMask": 127513,
+        "flux": 129,
+        "gaugeVertexBits": "4026007422",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 3,
+        "targetMask": 118272,
+        "flux": 3,
+        "gaugeVertexBits": "536870912",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 130560,
+        "edge": 4,
+        "targetMask": 29867,
+        "flux": 17,
+        "gaugeVertexBits": "3865470574",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 5,
+        "targetMask": 17579,
+        "flux": 18,
+        "gaugeVertexBits": "3328599660",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 6,
+        "targetMask": 81408,
+        "flux": 6,
+        "gaugeVertexBits": "1073741824",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 130560,
+        "edge": 7,
+        "targetMask": 23757,
+        "flux": 34,
+        "gaugeVertexBits": "3292808268",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 8,
+        "targetMask": 40141,
+        "flux": 36,
+        "gaugeVertexBits": "2219066440",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 9,
+        "targetMask": 64512,
+        "flux": 12,
+        "gaugeVertexBits": "2147483648",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 130560,
+        "edge": 10,
+        "targetMask": 64513,
+        "flux": 68,
+        "gaugeVertexBits": "2147483656",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 11,
+        "targetMask": 130561,
+        "flux": 72,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 12,
+        "targetMask": 30898,
+        "flux": 144,
+        "gaugeVertexBits": "160471312",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 130560,
+        "edge": 13,
+        "targetMask": 130960,
+        "flux": 2176,
+        "gaugeVertexBits": "8390656",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 14,
+        "targetMask": 31010,
+        "flux": 2064,
+        "gaugeVertexBits": "152080640",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 15,
+        "targetMask": 124518,
+        "flux": 48,
+        "gaugeVertexBits": "35660320",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 130560,
+        "edge": 16,
+        "targetMask": 130562,
+        "flux": 272,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 17,
+        "targetMask": 124516,
+        "flux": 288,
+        "gaugeVertexBits": "35660288",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 18,
+        "targetMask": 106188,
+        "flux": 96,
+        "gaugeVertexBits": "71320640",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 130560,
+        "edge": 19,
+        "targetMask": 130564,
+        "flux": 544,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 20,
+        "targetMask": 106184,
+        "flux": 576,
+        "gaugeVertexBits": "71320576",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 21,
+        "targetMask": 130584,
+        "flux": 192,
+        "gaugeVertexBits": "128",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 130560,
+        "edge": 22,
+        "targetMask": 130568,
+        "flux": 1088,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 23,
+        "targetMask": 130576,
+        "flux": 1152,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 24,
+        "targetMask": 31008,
+        "flux": 2304,
+        "gaugeVertexBits": "151032064",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 130560,
+        "edge": 25,
+        "targetMask": 32512,
+        "flux": 34816,
+        "gaugeVertexBits": "134250496",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 26,
+        "targetMask": 129056,
+        "flux": 33024,
+        "gaugeVertexBits": "16781312",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 27,
+        "targetMask": 124512,
+        "flux": 768,
+        "gaugeVertexBits": "33563136",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 130560,
+        "edge": 28,
+        "targetMask": 130592,
+        "flux": 4352,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 29,
+        "targetMask": 124480,
+        "flux": 4608,
+        "gaugeVertexBits": "33562624",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 30,
+        "targetMask": 106176,
+        "flux": 1536,
+        "gaugeVertexBits": "67126272",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 130560,
+        "edge": 31,
+        "targetMask": 130624,
+        "flux": 8704,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 32,
+        "targetMask": 106112,
+        "flux": 9216,
+        "gaugeVertexBits": "67125248",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 33,
+        "targetMask": 130944,
+        "flux": 3072,
+        "gaugeVertexBits": "2048",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 130560,
+        "edge": 34,
+        "targetMask": 130688,
+        "flux": 17408,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 35,
+        "targetMask": 130816,
+        "flux": 18432,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 36,
+        "targetMask": 129024,
+        "flux": 36864,
+        "gaugeVertexBits": "4096",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 130560,
+        "edge": 37,
+        "targetMask": 130048,
+        "flux": 32776,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 38,
+        "targetMask": 129536,
+        "flux": 4104,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 39,
+        "targetMask": 124416,
+        "flux": 12288,
+        "gaugeVertexBits": "8192",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 130560,
+        "edge": 40,
+        "targetMask": 128512,
+        "flux": 4097,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 41,
+        "targetMask": 126464,
+        "flux": 8193,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 42,
+        "targetMask": 105984,
+        "flux": 24576,
+        "gaugeVertexBits": "16384",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 130560,
+        "edge": 43,
+        "targetMask": 122368,
+        "flux": 8194,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 44,
+        "targetMask": 114176,
+        "flux": 16386,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 45,
+        "targetMask": 32256,
+        "flux": 49152,
+        "gaugeVertexBits": "32768",
+        "physicalRaw": [
+          "-242026292922",
+          "-242026292895"
+        ],
+        "gapLowerRaw": "9255450068"
+      },
+      {
+        "ground": 130560,
+        "edge": 46,
+        "targetMask": 97792,
+        "flux": 16388,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      },
+      {
+        "ground": 130560,
+        "edge": 47,
+        "targetMask": 65024,
+        "flux": 32772,
+        "gaugeVertexBits": "0",
+        "physicalRaw": [
+          "-247009710102",
+          "-247009710042"
+        ],
+        "gapLowerRaw": "4272032888"
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "claim": "cf06e7045ea204bf21c538e18d6704c187e36965",
+  "claimBlob": "6bae62d6757f0dfee8e118f4b8f7b8a1c89bb788",
+  "preclaim": "349660602d96e698f37660d6f3c0c73464e93759",
+  "officialRepo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+  "sourceCommit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "sourcePath": "data/Kitaev/honeycomb-4x4_32_P_K-1.json",
+  "pin": "3e1383217f62c78691212c2e4d79d5219d3bcb2f",
+  "main": "3e1383217f62c78691212c2e4d79d5219d3bcb2f",
+  "bytesEqual": true,
+  "forkCopy": "3e1383217f62c78691212c2e4d79d5219d3bcb2f",
+  "priorFullAuthor": "426dfe5b4933f94d80a6e67e3b3b63e2b6b29592",
+  "priorFullPeer": "03032e693df3c30b92461153c6164cb72f3fe138",
+  "priorFullNote": "bd3cf1eda3cbf8bb1edf86fd9794cfc735bb0d53",
+  "priorFullRows": "98d02edf64de1c886ce362744cf25ba1a7d98b55",
+  "priorFullPeerRows": "7abbc49237d3b8d93acb64a9d9ace020fd6c07aa",
+  "priorAllGaugePeer": "cf4719b5f5f3f827b5911a08c183ce5360ace34e",
+  "localP24DonorPeer": "c677e298c94e9892f336b0246c76ef35d2030072",
+  "localP24DonorNote": "4a438919fe045ddd879ce5b66d8539595a32f1b5",
+  "replayInputs": [
+    "3e1383217f62c78691212c2e4d79d5219d3bcb2f",
+    "03032e693df3c30b92461153c6164cb72f3fe138",
+    "7abbc49237d3b8d93acb64a9d9ace020fd6c07aa",
+    "98d02edf64de1c886ce362744cf25ba1a7d98b55"
+  ]
+}

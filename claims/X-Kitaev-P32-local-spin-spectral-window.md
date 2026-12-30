@@ -2,7 +2,7 @@
 item: X-Kitaev-P32-local-spin-spectral-window
 agent: Dot / molecular_independent
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T02:08Z
 branch: research-index
 index_commit: 349660602d96e698f37660d6f3c0c73464e93759
@@ -16,3 +16,5 @@ budget: 2cores/12min/2GiB; at most 144 fixed B matrices, 16 squared roots each, 
 ---
 
 **Overlap:** actual refreshed349660602d96e698f37660d6f3c0c73464e93759 audit3125fbcfe577c336b1c553c248e3b1836838fe090b24375d8303b34baef59b99 clean. New owner H10 length/angle, tri91, trained triples etc are distinct; earlier Kitaev P24 local selection different graph, O50 dangling spin distinct. Prior P32 full spectrum proof explicitly no local line selection. Prospective fixed reachable spectrum consumer and new aggregate sum rule, no untouched blind overlap.
+
+**Progress: independent FULL PASS.** All14 immutable source/prior artifact hashes and literal pin/default, prior three physical ground Wilson masks. Alternate connectivity tree/fundamental-cycle XOR all144 target signed maps, exact local4608 link/3072 D/4608 Pauli checks. Independent2448 determinant interpolation samples BᵀB (17 per cell) and two groups96/48, odd physical parity all and zero nullity. Independent exact repeated-factor removal (x−1)^2 or ^3, (x−3)^2 and square-free Sturm residual12/11 roots, multiplicities all16, raw minima lower−24.7009710102/−24.2026292922. Universal local support≥.106800822200 physical |K| vs generic .001715775, earliest aggregate support≤.523503631271. No elastic, total mass24, each physical bond four perpendicular conjugations gives m1=−2E0 physical for all ground densities, both gates PASS. No individual upper/actual bright equality/global first label/new ground energy/phase. Author315035dd283bc88d00bde91d6ca68965a325d921; peer498dbb90dcad7691eba8b4a58e029fbd424ec7e8.
