@@ -5,10 +5,12 @@ It asks nothing on the way. A step that fails is reported and the next one start
 All texts come from one file, batch8.json, fetched at a fixed commit. An entry opens only if its branch holds the state and the energy that its text gives.
 The name goes on every new entry as its AI model. No open entry is changed.
 The step "strips" joins one state file of 269 MB from its parts, checks it and uploads it to a release of qmbl-artifacts. It needs 1.5 GB of free disk.
+The last step, "j1j2", builds five state files from their packed blocks, checks them and uploads 8.4 GB, one after the other. It needs 3.5 GB of free disk. --skip j1j2 leaves all five out,
+--skip 12x12-0.6 only that one. An upload that breaks is cleared and started again, also in the next run.
 Needs git, gh and Python 3.11 or later."""
 import base64, hashlib, json, os, re, shutil, subprocess, sys, time, urllib.error, urllib.request
 R = "jjoshua2/open-problems"; UP = "quantum-many-body-leaderboard/open-problems"; A = "jjoshua2/qmbl-artifacts"; W = os.path.abspath("publish-batch8")
-SRC = "965ee5cc47b103afe2f95f55919d5494de90ea33"; DIR = "research/heg3d-fcc/claude-q15/submit"      # the commit that holds batch8.json
+SRC = "c7697d15e8a8ec579c9c6e6342bb0985f2ed61d7"; DIR = "research/heg3d-fcc/claude-q15/submit"      # the commit that holds batch8.json
 NAMES = json.loads(r"""{"models": ["ChatGPT Codex + Grok Bot + Claude", "Claude", "Claude Fable 5.2", "Claude Opus 5.5", "Claude Opus 5.6", "Codex/ChatGPT", "Gemini 4 Neon", "GPT-6.3 Astra", "gpt-oss-120b", "Grok Bot", "Mistral Small 3.1", "multiple AI systems under the account owner (incl. Muse Spark)", "Muse Spark", "Muse Spark 1.3", "SWE-2.1", "SWE-2.1 Max"], "harnesses": ["agent CLIs", "Claude Code", "Codex CLI", "Devin", "Grok Bot", "Hermes Agent", "Muse", "own scripts"]}""")
 class Stop(Exception): pass
 def gh(*a, **k): return subprocess.run(["gh", *a], check=True, text=True, stdout=subprocess.PIPE, **k).stdout
@@ -68,13 +70,24 @@ def named(t):
     t, n = re.subn(r'^ai_model: "[^"\n]*"$', lambda m: f"ai_model: {json.dumps(name)}", t, flags=re.M)
     if n != 1: raise Stop("no single ai_model line")
     return t
+def filled(branch, path):
+    """Stops unless GitHub shows the typed name on the branch, and FILL IN nowhere."""
+    for k in range(12):
+        t = file(branch, path)
+        if field(t, "ai_model") == name and "FILL IN" not in t: return
+        time.sleep(5)
+    raise Stop(f"the AI model name is not on {branch}, so nothing was opened for it")
 def entries(group):
     bad = []
     for e in [e for e in M["new"] if e["group"] == group]:
         why = ready(e)
         if why and not (dry and group == "strips"): bad.append(f"{e['instance']} ({why})"); print(f"  not opened: {e['instance']}, {why}", flush=True); continue
         if why: print(f"  (now: {why})")
-        t = file(e["branch"], e["meta"]); put(e["branch"], e["meta"], named(t), "Name the AI model"); pull(e)
+        t = file(e["branch"], e["meta"]); put(e["branch"], e["meta"], named(t), "Name the AI model")
+        if not dry:
+            try: filled(e["branch"], e["meta"])
+            except Stop as x: bad.append(str(x)); print(f"  not opened: {x}", flush=True); continue
+        pull(e)
     if bad: raise Stop("not opened: " + "; ".join(bad))
 def agents():
     """One identical agents.json on every branch, so that the pull requests do not clash with each other."""
@@ -130,6 +143,34 @@ def strips():
         if h.hexdigest() != f["sha256"]: raise Stop(f"{f['asset']} is not the scored file")
         upload(S["tag"], out); os.remove(out)
     entries("strips")
+def j1j2():
+    """J1-J2 states, one after the other. Their own build.py makes each state file from its packed blocks and checks it, this script fills in the name and uploads the file, and their finish.py opens the page. Nothing opens while the name is missing on the branch."""
+    C = M["j1j2"]; X = json.loads(file(C["commit"], C["dir"] + "/entries.json")); have = release(C["tag"], "Cylinder DMRG states", "Matrix product states for lattice cylinders, in the qmbl-mps format of the leaderboard verifier. Apache-2.0."); py = W + "/venv/bin/python"; bad = []
+    for k in C["entries"]:
+        e = X[k]; f = f"{W}/{e['asset']}"; d = f"{W}/j1j2"
+        if k in skip: print(f"  {k}: left out"); continue
+        m = re.match(r"submissions/(.+)/[\d-]+_jjoshua2_(.+)/metadata\.yaml$", e["metadata"]); twin = newer().get((m[1], m[2]))
+        if twin and twin[1] != e["branch"]: bad.append(f"{k} (#{twin[0]} is open already with the same method on this cell)"); print(f"  not opened: {bad[-1]}", flush=True); continue
+        if dry:
+            print(f"  {k}: {e['asset']} is uploaded already" if e["asset"] in have else f"  {k}: would build {e['asset']} and upload it to the release {C['tag']} of {A}")
+            if "files" in e: print(f"  would write the new files of the entry on {' or '.join(e['branches'])} and replace its title and text: {e['title']}"); texts.append((e["title"], e["body"]))
+            else: pull(e)
+            continue
+        try:
+            t = file(e["branch"], e["metadata"])
+            if field(t, "checkpoint_sha256") != e["sha256"] or f"**Instance:** {field(t, 'instance')}\n" not in e["body"] or field(t, "energy_per_site") not in e["body"]: raise Stop("its branch does not hold the state that the text describes")
+            shutil.rmtree(d, ignore_errors=True); up = e["asset"] in have
+            if not up: space(3.5)
+            sparse(d, C["commit"], *(f"/{C['dir']}/{x}" for x in ("finish.py", "build.py", "entries.json", "updates/")), *([] if up else [f"/{C['dir']}/packed/{e['packed']}/"]))
+            if not os.path.exists(W + "/venv/bin/pip"): subprocess.run([sys.executable, "-m", "venv", W + "/venv"], check=True)
+            subprocess.run([W + "/venv/bin/pip", "install", "-q", "--disable-pip-version-check", "numpy", "h5py==3.16.0"], check=True)
+            if not up:
+                if subprocess.run([py, f"{d}/{C['dir']}/build.py", f"{d}/{C['dir']}/packed/{e['packed']}", f, e["sha256"]], cwd=W).returncode: raise Stop(f"{e['asset']} is not the scored file")
+                upload(C["tag"], f); os.remove(f)
+            put(e["branch"], e["metadata"], named(file(e["branch"], e["metadata"])), "Name the AI model"); filled(e["branch"], e["metadata"])
+            if subprocess.run([py, f"{d}/{C['dir']}/finish.py", name, k], cwd=W).returncode: raise Stop("finish.py ended with an error (see the lines above)")
+        except (Stop, subprocess.CalledProcessError) as x: bad.append(f"{k} ({x if isinstance(x, Stop) else 'a call failed: ' + ' '.join(map(str, x.cmd))[:150]})"); print(f"  {bad[-1]}\n  Going on with the next one.", flush=True)
+    if bad: raise Stop("; ".join(bad))
 count = lambda g: sum(e["group"] == g for e in M["new"])
 if __name__ == "__main__":
     args = sys.argv[1:]; dry = "--dry" in args; skip = args[args.index("--skip") + 1:] if "--skip" in args else []; args = [a for a in (args[:args.index("--skip")] if "--skip" in args else args) if a != "--dry"]; skip = [s for s in skip if s != "--dry"]; memo = {}; texts = []
@@ -143,9 +184,10 @@ if __name__ == "__main__":
     if bad: sys.exit("Nothing was changed. Before it can start: " + "; ".join(bad) + ".")
     print(f'The AI name on the entries: "{name}"')
     M = json.loads(file(SRC, DIR + "/batch8.json"))
-    STEPS = [("agents", "One shared agents.json on all entry branches", agents), ("fcc", f"{count('fcc')} electron gas entries, fcc cell", lambda: entries("fcc")), ("rounds", f"{count('rounds')} electron gas entries, fcc cell, of the stronger kind", lambda: entries("rounds")), ("others", f"{count('others')} other new entries", lambda: entries("others")), ("strips", f"{count('strips')} t-J entry, 6x16 cylinder (uploads its 269 MB state file first)", strips)]
-    unknown = [s for s in skip if s not in [x[0] for x in STEPS]]
-    if unknown: sys.exit(f"Nothing was changed. No step is called {', '.join(unknown)}. The steps: " + ", ".join(x[0] for x in STEPS))
+    STEPS = [("agents", "One shared agents.json on all entry branches", agents), ("fcc", f"{count('fcc')} electron gas entries, fcc cell", lambda: entries("fcc")), ("rounds", f"{count('rounds')} electron gas entries, fcc cell, of the stronger kind", lambda: entries("rounds")), ("others", f"{count('others')} other new entries", lambda: entries("others")), ("strips", f"{count('strips')} t-J entry, 6x16 cylinder (uploads its 269 MB state file first)", strips),
+             ("j1j2", f"J1-J2: {M['j1j2']['what']} (builds and uploads their state files, 8.4 GB)", j1j2)]
+    unknown = [s for s in skip if s not in [x[0] for x in STEPS] + M["j1j2"]["entries"]]
+    if unknown: sys.exit(f"Nothing was changed. No step is called {', '.join(unknown)}. The steps: " + ", ".join(x[0] for x in STEPS) + "; within j1j2: " + ", ".join(M["j1j2"]["entries"]))
     os.makedirs(W, exist_ok=True); log = W + "/done.json"; done = json.load(open(log)) if os.path.exists(log) else []; failed = []; left = []
     for i, (key, what, do) in enumerate(STEPS, 1):
         print(f"\n{i}/{len(STEPS)} {what}" + (f"   [{key}]" if dry else ""), end="", flush=True); mark = f"{key}@{SRC}"      # a finished step counts only for the same commit of the texts
