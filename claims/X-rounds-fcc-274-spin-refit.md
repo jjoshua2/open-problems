@@ -12,7 +12,7 @@ prior: X-rounds-fcc-184 (carried from 136 electrons without training on this cel
 baseline: settled energies of the frozen states, -17602.50 ± 1.09 at rs 40 and -14444.50 ± 0.63 at rs 50; plain states -17605.58 ± 0.17 and -14435.65 ± 0.17
 change: first training on the cell itself, and swaps in the sampler; everything else frozen
 gate: on fresh chains with frozen numbers, more than 3 combined SE below the settled energy of the parent; to matter for an entry it must also be more than 3 combined SE below the plain state
-budget: 8 CPU core-hours before 2026-12-30 23:50Z, rs 40 first
+budget: 16 CPU core-hours, ends by 2026-12-31 02:30Z, rs 40 first (was 8 before 23:50Z; the session's end moved)
 ---
 
 **Overlap check.** The fcc 169 session tries the same at 226 electrons. The parent rows are frozen, their open entries stay as they are.
