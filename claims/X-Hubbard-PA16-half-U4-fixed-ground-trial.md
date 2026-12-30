@@ -2,7 +2,7 @@
 item: X-Hubbard-PA16-half-U4-fixed-ground-trial
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T11:38Z
 branch: research-index
 index_commit: 96de4028debcecf0904093c20bba577c5787d102
@@ -16,3 +16,5 @@ budget: 2CPU/30min/3GiB, preflight memory/census and signed transformation; no W
 ---
 
 Actual audit18b226fb1196f90d4db174d7f7ee67a6bf550f0db4e6553eeb17e3bf292deb8c clean; triage found no matching open PA16 half U4. Distinct held-out coupling, user wants more precise solved cases.
+
+**Done:** independent exact full repulsive moments PASS, U−14.593498920956t, V≤4.3533203e−17, residual≤6.598e−9. No lower.

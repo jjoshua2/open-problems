@@ -1,0 +1,11 @@
+census D 12870 G 64 rows 2591844 full signed cover 164825636 forbidden cover 811264 unsigned 2617648 hop checks 14057472 orbit checks 165878016 raw visits 88473600 elapsed 3.39691 rss 39808
+first sweep seconds 0.295533 projected 319 94.2752 rss 161664
+first 20 elapsed 9.84281 rss 161664
+first 40 elapsed 15.5691 rss 161664
+first 60 elapsed 22.0101 rss 161664
+first 80 elapsed 28.4647 rss 161664
+first 100 elapsed 34.4424 rss 161664
+first 120 elapsed 40.5717 rss 161664
+first 140 elapsed 46.8421 rss 161664
+first 160 elapsed 52.3728 rss 161664
+DONE first elapsed 52.3749 rss 161664

@@ -2800,3 +2800,19 @@ Actual signed fixed8 AP16, sole M5 160-step warm q SHA937c10930b4e79286c44720f90
 | Instance | Physical certified upper | Storage total upper | Witness |
 |---|---:|---:|---|
 | Holstein/chain_16_A_f8_w1_g1.5 | −22.463283144785 t total | −22.463283144785 | Exact frozen M5 Rayleigh, [independent audit](research/certified-Holstein-AP16-centered-M5-warm/independent/AUDIT.md) |
+
+## Hubbard PA16 half U4 fixed ground trial (December 30 UTC)
+
+Actual signed PA4×4, fixed8+8 unshifted U4. Exact full physical Rayleigh independently reproduced all165,636,900 amplitudes and88,473,600 direct signed visits. Variance≤4.3533203e−17, full residual≤6.598e−9t. No lower/eigenvalue identification or official record. [Proof](research/certified-Hubbard-PA16-half-U4-fixed-ground-trial/RESULT.md).
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Hubbard/square_16_PA_8_4 | −0.91209368255975 t/site | −14.593498920956 | Exact full repulsive Rayleigh, [independent audit](research/certified-Hubbard-PA16-half-U4-fixed-ground-trial/independent/AUDIT.md) |
+
+## AP16 centered M5 full-domain residual correction (December 30 UTC)
+
+Exact sole M5 residual and prelocked grid, k=−1086. Independently reproduced complete rank7 moments over3,155,170,590 physical configurations. U−22.517534741685t, gain .054251596900, variance .4109645095113553 down49.6454%. No pole/lower/phase or official score. [Proof](research/certified-Holstein-AP16-M5-single-residual/RESULT.md).
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Holstein/chain_16_A_f8_w1_g1.5 | −22.517534741685 t total | −22.517534741685 | Exact residual Rayleigh, [independent receipts](research/certified-Holstein-AP16-M5-single-residual/independent/SHA256SUMS) |

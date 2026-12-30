@@ -2,7 +2,7 @@
 item: X-Holstein-AP16-M5-single-residual
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T11:38Z
 branch: research-index
 index_commit: 96de4028debcecf0904093c20bba577c5787d102
@@ -16,3 +16,5 @@ budget: 2CPU/30min/3.5GiB, preflight exact counts and memory, stop on cap; no WS
 ---
 
 Actual audit18b226fb1196f90d4db174d7f7ee67a6bf550f0db4e6553eeb17e3bf292deb8c clean. No matching open AP16 scope.
+
+**Done:** independent double PASS U−22.517534741685t, gain .054251596900, V .4109645095113553 down49.6454% and better than prior best. Full M7 exterior verified. No lower.
