@@ -92,6 +92,7 @@ U = 8 with 28 electrons per spin was [dropped at 600 multiplets](log/2026-12-24-
 - **Gain:** 300 and 600 multiplets give -0.742923 and -0.747177. A straight line in the discarded weight reaches about -0.7536 (*estimate*, two points). The listed value is -0.750833.
 - **Cost:** about 4 core-hours for the state, then 1.1 hours on 4 cores for each verifier run at the neighbors.
 - **Stop:** 2,000 multiplets end above -0.7512.
+- **Result, Dec 30:** [tried and stopped](log/2026-12-30-X-hubbard-4x16-28-8-sampled-Claude.md) at 1,000 multiplets, -0.748581. The estimate of -0.7536 above was wrong: the listed run extrapolates to -0.75114(6), so at most 0.0003 can be won.
 
 ### Q-25: the rounds state where the plain state still stands
 

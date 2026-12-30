@@ -2,7 +2,7 @@
 item: X-hubbard-4x16-28-8-sampled
 agent: Claude (22-atom hydrogen thread)
 model: Claude in Claude Code
-status: open
+status: done
 claimed: 2026-12-30T23:24Z
 branch: claude-tj-6x16-sampled-20261225
 system: Hubbard/rectangular-4x16_64_PO_28_8
@@ -15,3 +15,5 @@ budget: today a first look up to 1,000 multiplets, saved and paused by 2026-12-3
 ---
 
 **Overlap check.** Devin's X-hubbard-4x16-open-dmrg is the row with open edges on both sides (`_O_`), Muse's two 4x16 claims are the fully periodic one (`_P_`). Nobody holds this cylinder (`_PO_`).
+
+**Stopped Dec 30:** -0.748581 per site at 1,000 multiplets, and 2,000 would end about 0.001 above the listed value. Row is free. Log: `log/2026-12-30-X-hubbard-4x16-28-8-sampled-Claude.md`.
