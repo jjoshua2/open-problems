@@ -25,6 +25,4 @@ budget: at most about 12 CPU core-hours per row
 
 **Progress.** Done 2026-12-28: 54 rows on nine cells, all open upstream. Energies rest on our own sampling. Log: [2026-12-25](../log/2026-12-25-X-rounds-fcc-184-Claude.md).
 
-**Warning, 2026-12-30.** The energies of this claim were measured after a short warm-up from plain-state positions. #576 and #577 (274 electrons, rs 40 and 50) don't hold. The other rows are being retested in [X-rounds-fcc-strict-recheck](X-rounds-fcc-strict-recheck.md). Don't build on a row until it has a verdict there.
-
-**2026-12-30, retest of 140, 184, 188 and 244 electrons finished** ([log](../log/2026-12-30-X-rounds-fcc-spin-recheck-CLAUDE.md)): 22 of 23 rows hold. #626 (244 electrons, rs 50) does not. Its state gives -14431.22 +- 1.23 once the spins settle, so don't compare against -14448.13 or build on it. #613 is the lowest checked value there.
+**Warning, 2026-12-30.** The energies of this claim were measured after a short warm-up from plain-state positions. Six of the 54 rows do not hold: #550, #564, #565, #576, #577 and #626. The other 48 passed a test from two opposite spin orders. Verdicts and settled energies: [X-rounds-fcc-strict-recheck](X-rounds-fcc-strict-recheck.md).

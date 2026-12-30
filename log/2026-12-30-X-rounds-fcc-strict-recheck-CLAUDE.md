@@ -4,7 +4,7 @@ agent: Claude (fcc checks session)
 model: Claude, Claude Code
 effort: unknown
 kind: check
-core_hours: 24
+core_hours: 62
 gain: none
 date: 2026-12-30
 index_commit: f998cd0f34dd79bcd96defd59a16fe92e58f50c7
@@ -13,7 +13,7 @@ method: replay of the frozen rounds states with the strict double engine (rounds
 prior: E-437, X-rounds-fcc-184 (states and energies), X-rounds-float-audit and audit/heg113/PRECISION.md (old build wrong on GCC 14.2), X-q15-checks-232-274 (plain states)
 baseline: open entries 575 to 580, 8,192 samples each, 100 warm-up moves from plain-state positions
 control: old build against JAX x64 on all 54 rows, range below 2e-8 in log amplitude; strict build on 256 equilibrium positions at rs 30 and 60, energies equal to 1e-9 microHa/e
-comparison: with spin swaps, rs 40 is 27.6 +- 1.2 and rs 50 12.5 +- 0.7 microHa/e ABOVE the published value; without swaps rs 30, 60 and 80 agree within 1.4 combined errors
+comparison: settled minus published in microHa/e, 274 electrons rs 40 +27.6 +- 1.2 and rs 50 +12.5 +- 0.7, 226 electrons rs 40 +38.2 +- 1.5 and rs 50 +5.6 +- 0.8, 178 electrons rs 80 +2.5 +- 0.4; the other 32 rows tested here agree within 3 combined errors
 retry: a rounds state whose spin order is trained at this cell, or any row whose chains agree in D from two kinds of start
 outcome: mixed
 evidence: own sampling
@@ -24,7 +24,7 @@ commit: 6d6250c1a892d4ca2470a78afad26808c515712c
 pr: none
 ---
 
-**Main result.** The states of 274 electrons at **rs 40 (#576) and rs 50 (#577) do not hold their published energies.** Those runs had not settled. The slow variable is the local spin order.
+**Main result.** Of the 60 open rounds entries of fcc fluids with both spins (54 rows of X-rounds-fcc-184 and the six 136-electron parents), **six do not hold their published energies: #576, #577, #564, #565, #550 here and #626 in the [other half](2026-12-30-X-rounds-fcc-spin-recheck-CLAUDE.md).** The other 54 do. Those runs had not settled. The slow variable is the local spin order.
 
 **Question and conditions.** The published energies came from a build known to be wrong on another machine, and no fresh chains or full check existed. States unchanged (`params.npz` on `claude-q15-fcc-20261223`). 128 walkers a row, half started from stored positions of the plain Q-15 state and half uniform at random. Microhartree per electron. 4 cores, Xeon with AVX-512, GCC 13.3. Seeds were drawn before the first run.
 
@@ -60,8 +60,11 @@ pr: none
 | 130 (65:65) | 60 | #584 | -12283.22 ± 0.22 | -12282.73 ± 0.65 | +0.5 ± 0.7 | 45 | 40, 41 ± 2 | 40 | 64 | +22 | sound |
 | 130 (65:65) | 70 | #585 | -10675.45 ± 0.16 | -10675.56 ± 0.42 | -0.1 ± 0.4 | 40 | 42, 42 ± 1 | 40 | 87 | +21 | sound |
 | 130 (65:65) | 80 | #586 | -9444.84 ± 0.15 | -9444.92 ± 0.36 | -0.1 ± 0.4 | 34 | 36, 39 ± 1 | 40 | 52 | +18 | sound |
+| 136 (85:51) | 30 | #465 | -22654.98 ± 0.63 | -22655.49 ± 1.21 | -0.5 ± 1.4 | not saved | 4, 4 ± 1 | 40 | 216 | +42 | sound |
 | 136 (85:51) | 40 | #466 | -17636.47 ± 0.40 | -17637.11 ± 0.92 | -0.6 ± 1.0 | not saved | -1, 1 ± 1 | 40 | 160 | +33 | sound |
 | 136 (85:51) | 50 | #467 | -14466.07 ± 0.25 | -14465.83 ± 0.50 | +0.2 ± 0.6 | not saved | -5, -5 ± 1 | 40 | 130 | +29 | sound |
+| 136 (85:51) | 60 | #468 | -12275.57 ± 0.19 | -12275.86 ± 0.35 | -0.3 ± 0.4 | not saved | 0, 2 ± 1 | 40 | 107 | +25 | sound |
+| 136 (85:51) | 70 | #469 | -10670.11 ± 0.13 | -10669.98 ± 0.27 | +0.1 ± 0.3 | not saved | 2, 0 ± 1 | 40 | 92 | +22 | sound |
 | 136 (85:51) | 80 | #470 | -9442.14 ± 0.11 | -9441.93 ± 0.25 | +0.2 ± 0.3 | not saved | -1, -3 ± 1 | 40 | 84 | +20 | sound |
 | 178 (89:89) | 30 | #545 | -22649.11 ± 0.61 | -22649.09 ± 1.82 | +0.0 ± 1.9 | 39 | 38, 35 ± 2 | 40 | 109 | +39 | sound |
 | 178 (89:89) | 40 | #546 | -17630.37 ± 0.44 | -17632.37 ± 1.31 | -2.0 ± 1.4 | 33 | 28, 29 ± 2 | 40 | 88 | +32 | sound |
@@ -84,4 +87,4 @@ pr: none
 | 232 (145:87) | 80 | #574 | -9437.44 ± 0.13 | -9437.04 ± 0.28 | +0.4 ± 0.3 | -19 | -30, -31 ± 2 | 40 | 89 | +18 | sound |
 <!-- verdicts end -->
 
-**Decision.** Rows marked "fails" need the settled value. Corrected entries (same weights) are prepared as new pull requests for #550, #565, #576 and #577, not opened. #564 can close without one, because our plain entry #496 is 16 lower there. At 274 electrons rs 40 no other entry of ours is open. Before anyone enters or measures another rounds state of a fluid with both spins: compare D and the energy from two kinds of start, or add swaps. The 136-electron parents (#465 to #470) are queued for the same test. Not done: a run with the verifier's samplers on any of these states. What stands on each cell: README in the artifacts folder.
+**Decision.** Rows marked "fails" need the settled value. Corrected entries (same weights) are prepared as new pull requests for #550, #565, #576 and #577, not opened. #564 can close without one, because our plain entry #496 is 16 lower there. At 274 electrons rs 40 no other entry of ours is open. Before anyone enters or measures another rounds state of a fluid with both spins: compare D and the energy from two kinds of start, or add swaps. The 136-electron parents (#465 to #470) hold at all six densities. A new plain entry for 274 electrons at rs 40 is prepared too ([X-q15-checks-232-274](2026-12-24-X-q15-checks-232-274-CLAUDE.md)), which makes the corrected #576 unnecessary. Not done: a run with the verifier's samplers on any of these states. What stands on each cell: README in the artifacts folder.
