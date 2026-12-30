@@ -1,0 +1,16 @@
+samples 24576 E -24438.44 +- 0.13 sd 19.7
+own numbers: still to gain 0.36, noise 0.06
+quartic@0                     64 terms: gain 0.03, of which noise 0.01   t 13
+quartic@3                     64 terms: gain 0.12, of which noise 0.02   t 89
+triple@0                      99 terms: gain 0.02, of which noise 0.02   t 26
+triple@3                      99 terms: gain 0.05, of which noise 0.03   t 106
+hexatic@0                     14 terms: gain 0.00, of which noise 0.00   t 9
+hexatic@3                     14 terms: gain 0.03, of which noise 0.00   t 83
+density@0                     20 terms: gain 0.03, of which noise 0.00   t 13
+density@3                     20 terms: gain 0.01, of which noise 0.01   t 86
+densitymoves@0                20 terms: gain 0.49, of which noise 0.00   t 294
+long@0                       342 terms: gain 0.33, of which noise 0.04   t 17
+products@3                    45 terms: gain 0.13, of which noise 0.01   t 66
+tensormoves@2                 50 terms: gain 0.14, of which noise 0.01   t 141
+partnervec@2                  25 terms: gain 0.06, of which noise 0.00   t 132
+partnersum@2                  25 terms: gain 0.05, of which noise 0.00   t 126

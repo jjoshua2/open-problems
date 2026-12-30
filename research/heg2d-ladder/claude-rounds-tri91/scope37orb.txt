@@ -1,0 +1,9 @@
+samples 32768 E -24466.39 +- 0.13 sd 23.4
+own numbers: still to gain 0.21, noise 0.03
+amph@orb                      15 terms: gain 0.05, of which noise 0.00   t 41
+phasev@orb                    15 terms: gain 0.11, of which noise 0.00   t 39
+ampQ@orb                      15 terms: gain 0.08, of which noise 0.00   t 39
+ampvv@orb                     30 terms: gain 0.03, of which noise 0.00   t 45
+phaseQv@orb                   50 terms: gain 0.14, of which noise 0.00   t 52
+phaseT@orb                     5 terms: gain 0.10, of which noise 0.00   t 45
+amphh@orb                     30 terms: gain 0.03, of which noise 0.00   t 42

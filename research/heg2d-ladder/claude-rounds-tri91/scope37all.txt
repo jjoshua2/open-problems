@@ -1,0 +1,4 @@
+samples 65536 E -24466.31 +- 0.09 sd 23.3
+own numbers: still to gain 0.18, noise 0.01
+long@0+long@3+octupole@0+octupole@3+fourth@0+fourth@3+tensormoves@0+tensormoves@2+gates@0+gates@2+partnersum@2+partnervec@2+phasev@orb+amph@orb 760 terms: gain 0.65, of which noise 0.02   t 360
+cubic@0+chain@0+cubic@3      700 terms: gain 0.22, of which noise 0.02   t 74

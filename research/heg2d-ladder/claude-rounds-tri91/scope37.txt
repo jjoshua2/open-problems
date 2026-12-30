@@ -1,0 +1,23 @@
+samples 40960 E -24466.38 +- 0.12 sd 23.4
+own numbers: still to gain 0.19, noise 0.02
+pair@0                        12 terms: gain -0.00, of which noise -0.00   t 3
+pair@3                        12 terms: gain 0.03, of which noise 0.00   t 29
+finepair@0                    19 terms: gain 0.08, of which noise 0.00   t 4
+products@0                    45 terms: gain 0.06, of which noise 0.00   t 6
+products@3                    45 terms: gain 0.07, of which noise 0.00   t 33
+octupole@0                    15 terms: gain 0.06, of which noise 0.00   t 6
+octupole@3                    15 terms: gain 0.03, of which noise 0.00   t 31
+fourth@0                      15 terms: gain 0.04, of which noise 0.00   t 17
+fourth@3                      15 terms: gain 0.03, of which noise 0.00   t 43
+long@0                       110 terms: gain 0.13, of which noise 0.00   t 6
+long@3                       110 terms: gain 0.08, of which noise 0.01   t 35
+density@0                     20 terms: gain 0.01, of which noise 0.00   t 5
+density@3                     20 terms: gain 0.03, of which noise 0.00   t 31
+ownmoves@0                    11 terms: gain 0.36, of which noise 0.00   t 79
+ownmoves@2                    11 terms: gain 0.07, of which noise 0.00   t 52
+tensormoves@0                 50 terms: gain 0.17, of which noise 0.00   t 75
+tensormoves@2                 50 terms: gain 0.09, of which noise 0.00   t 57
+densitymoves@0                20 terms: gain 0.35, of which noise 0.00   t 80
+densitymoves@2                20 terms: gain 0.07, of which noise 0.00   t 55
+partnersum@0                  25 terms: gain 0.01, of which noise 0.00   t 75
+partnervec@2                  25 terms: gain 0.03, of which noise 0.00   t 54
