@@ -1,0 +1,9 @@
+{
+  "initialAvailable": 6110076928,
+  "minAvailable": 5124247552,
+  "monitoredPeakRSS": 1042128896,
+  "childPeakRSSKiB": 1017448,
+  "wallSeconds": 32.148556000996905,
+  "exit": 0,
+  "stop": null
+}

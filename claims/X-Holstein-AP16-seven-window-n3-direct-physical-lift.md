@@ -2,7 +2,7 @@
 item: X-Holstein-AP16-seven-window-n3-direct-physical-lift
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T16:28Z
 branch: research-index
 index_commit: 1292f06a5b6ac46e0da53cc73f3d9212182b7169
@@ -16,3 +16,5 @@ budget: 2CPU/30min/3.5GiB cumulative, exact complete chart/halo preflight; enfor
 ---
 
 Actual preclaim audit dfc367470bfad3b0b6ed1c69ccd014c866820d199f65af41729fddcf47890319 clean; untouched and Q-Dot scopes exclude this row; prior n3 physical test independently closed. User approved ~2h scale-up. No new candidate score before reservation.
+
+Independent complete exact physical graph and witness row replay PASS. All S4,538,035 positive; 6,563 T negative even on tightened upper bracket, full infinite lower gate NONWIN. No new AP16 endpoint. [Proof and audit](../research/holstein-AP16-seven-n3-direct-physical-lift-nonwin/RESULT.md).

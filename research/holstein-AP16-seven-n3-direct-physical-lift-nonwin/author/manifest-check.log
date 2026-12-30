@@ -1,0 +1,15 @@
+DESIGN-SHA256SUMS: OK
+DESIGN.md: OK
+README.md: OK
+SOURCES.sha256: OK
+certificate.json: OK
+compile.log: OK
+input-pins.txt: OK
+launch.py: OK
+lift.cpp: OK
+n3-input.txt: OK
+preflight.json: OK
+prior-preflight.json: OK
+resources.json: OK
+run.log: OK
+witness.tsv: OK
