@@ -493,52 +493,161 @@
       }
     ]
   },
-  "pair": {
-    "commit": "4382c43698c49cc8484127123e9275d269088c23",
-    "run": 52667412146,
-    "url": "https://github.com/jjoshua2/open-problems/actions/runs/52667412146",
+  "qa": {
+    "commit": "69a76793daa58f78c85a11fb35945de74ce3fd56",
+    "run": 52669211568,
+    "url": "https://github.com/jjoshua2/open-problems/actions/runs/52669211568",
     "jobs": [
       {
-        "name": "measure (602, 2, 86f37b39b871f983e31b547822f3f9068e1af0db, qmbl-heg3d-pair-amplitude)",
-        "id": 162990210504,
-        "start": "2026-12-30T03:00:53Z",
-        "end": null,
-        "conclusion": null,
-        "seconds": null,
-        "steps": []
-      },
-      {
-        "name": "measure (340, 1, d9927d9dc12ebdfcc9641e33451fd595c547218d, qmbl-heg3d-pair-amplitude)",
-        "id": 162990210913,
-        "start": "2026-12-30T03:00:54Z",
-        "end": null,
-        "conclusion": null,
-        "seconds": null,
+        "name": "audit",
+        "id": 162996101096,
+        "start": "2026-12-30T03:13:56Z",
+        "end": "2026-12-30T03:14:03Z",
+        "conclusion": "success",
+        "seconds": 7,
         "steps": []
       }
     ]
   },
-  "u2": {
-    "commit": "180f31926bfce681af72a41a133aaa8f02db23c2",
-    "run": 52668668183,
-    "url": "https://github.com/jjoshua2/open-problems/actions/runs/52668668183",
+  "q2": {
+    "commit": "0da58cbdf4c2229fba8a37c8549866b34a1e92dd",
+    "run": 52669373053,
+    "url": "https://github.com/jjoshua2/open-problems/actions/runs/52669373053",
     "jobs": [
       {
-        "name": "measure (602, 2, 86f37b39b871f983e31b547822f3f9068e1af0db, qmbl-heg3d-pair-amplitude)",
-        "id": 162994314288,
-        "start": "2026-12-30T03:09:59Z",
-        "end": null,
-        "conclusion": null,
-        "seconds": null,
+        "name": "audit",
+        "id": 162996633221,
+        "start": "2026-12-30T03:15:07Z",
+        "end": "2026-12-30T03:15:15Z",
+        "conclusion": "success",
+        "seconds": 8,
+        "steps": []
+      }
+    ]
+  },
+  "pre602": {
+    "commit": "38d2193b78e7cef1cbcc4f5d7806f1b7fbaa6b38",
+    "run": 52672373787,
+    "url": "https://github.com/jjoshua2/open-problems/actions/runs/52672373787",
+    "jobs": [
+      {
+        "name": "check (602, 83767b0e220f2ffe60e40df6cb3562f6b0defd56)",
+        "id": 163006484213,
+        "start": "2026-12-30T03:37:04Z",
+        "end": "2026-12-30T03:37:24Z",
+        "conclusion": "success",
+        "seconds": 20,
+        "steps": []
+      }
+    ]
+  },
+  "pre340": {
+    "commit": "8550884974bdf393149df49a799b1d4baa6b2243",
+    "run": 52674115061,
+    "url": "https://github.com/jjoshua2/open-problems/actions/runs/52674115061",
+    "jobs": [
+      {
+        "name": "check (340, ad64f9632e03cc70ce4dae805d6877e5f2b87818)",
+        "id": 163012162167,
+        "start": "2026-12-30T03:50:12Z",
+        "end": "2026-12-30T03:50:28Z",
+        "conclusion": "success",
+        "seconds": 16,
+        "steps": []
+      }
+    ]
+  },
+  "om": {
+    "commit": "d490e9bbcd1e7f7f16df4a5d3fdd4d95781d8e44",
+    "run": 52674238444,
+    "url": "https://github.com/jjoshua2/open-problems/actions/runs/52674238444",
+    "jobs": [
+      {
+        "name": "check (340)",
+        "id": 163012558255,
+        "start": "2026-12-30T03:51:11Z",
+        "end": "2026-12-30T03:51:32Z",
+        "conclusion": "success",
+        "seconds": 21,
         "steps": []
       },
       {
-        "name": "measure (340, 1, d9927d9dc12ebdfcc9641e33451fd595c547218d, qmbl-heg3d-pair-amplitude)",
-        "id": 162994314530,
-        "start": "2026-12-30T03:10:01Z",
-        "end": null,
-        "conclusion": null,
-        "seconds": null,
+        "name": "check (602)",
+        "id": 163012558500,
+        "start": "2026-12-30T03:51:08Z",
+        "end": "2026-12-30T03:51:37Z",
+        "conclusion": "success",
+        "seconds": 29,
+        "steps": []
+      },
+      {
+        "name": "check (299)",
+        "id": 163012558540,
+        "start": "2026-12-30T03:51:06Z",
+        "end": "2026-12-30T03:51:31Z",
+        "conclusion": "success",
+        "seconds": 25,
+        "steps": []
+      },
+      {
+        "name": "check (421)",
+        "id": 163012558713,
+        "start": "2026-12-30T03:51:08Z",
+        "end": "2026-12-30T03:54:03Z",
+        "conclusion": "success",
+        "seconds": 175,
+        "steps": []
+      },
+      {
+        "name": "check (298)",
+        "id": 163012558734,
+        "start": "2026-12-30T03:51:06Z",
+        "end": "2026-12-30T03:51:31Z",
+        "conclusion": "success",
+        "seconds": 25,
+        "steps": []
+      }
+    ]
+  },
+  "pointsha": {
+    "commit": "26cfe77a3f2a6a476a897322f8927df7761e30a9",
+    "run": 52674432565,
+    "url": "https://github.com/jjoshua2/open-problems/actions/runs/52674432565",
+    "jobs": [
+      {
+        "name": "parent (340, confirm, d9927d9dc12ebdfcc9641e33451fd595c547218d, qmbl-heg3d-pair-amplitude)",
+        "id": 163013206638,
+        "start": "2026-12-30T03:52:37Z",
+        "end": "2026-12-30T03:53:08Z",
+        "conclusion": "success",
+        "seconds": 31,
+        "steps": []
+      },
+      {
+        "name": "parent (298, confirm, 4180da403e38d32a2d2a9c30649a10b5dccf0e4c, research/dense-2d-gas/pair-motion)",
+        "id": 163013206880,
+        "start": "2026-12-30T03:52:37Z",
+        "end": "2026-12-30T03:53:13Z",
+        "conclusion": "success",
+        "seconds": 36,
+        "steps": []
+      },
+      {
+        "name": "parent (602, confirm, 86f37b39b871f983e31b547822f3f9068e1af0db, qmbl-heg3d-pair-amplitude)",
+        "id": 163013206895,
+        "start": "2026-12-30T03:52:37Z",
+        "end": "2026-12-30T03:53:04Z",
+        "conclusion": "success",
+        "seconds": 27,
+        "steps": []
+      },
+      {
+        "name": "parent (299, confirm, 70882605b72a728f454cab336043b096f0e08290, research/dense-2d-gas/pair-motion)",
+        "id": 163013206912,
+        "start": "2026-12-30T03:52:37Z",
+        "end": "2026-12-30T03:53:06Z",
+        "conclusion": "success",
+        "seconds": 29,
         "steps": []
       }
     ]
@@ -564,6 +673,56 @@
         "end": null,
         "conclusion": null,
         "seconds": null,
+        "steps": []
+      }
+    ]
+  },
+  "pair": {
+    "commit": "4382c43698c49cc8484127123e9275d269088c23",
+    "run": 52667412146,
+    "url": "https://github.com/jjoshua2/open-problems/actions/runs/52667412146",
+    "jobs": [
+      {
+        "name": "measure (602, 2, 86f37b39b871f983e31b547822f3f9068e1af0db, qmbl-heg3d-pair-amplitude)",
+        "id": 162990210504,
+        "start": "2026-12-30T03:00:53Z",
+        "end": "2026-12-30T03:36:05Z",
+        "conclusion": "success",
+        "seconds": 2112,
+        "steps": []
+      },
+      {
+        "name": "measure (340, 1, d9927d9dc12ebdfcc9641e33451fd595c547218d, qmbl-heg3d-pair-amplitude)",
+        "id": 162990210913,
+        "start": "2026-12-30T03:00:54Z",
+        "end": "2026-12-30T03:34:34Z",
+        "conclusion": "success",
+        "seconds": 2020,
+        "steps": []
+      }
+    ]
+  },
+  "u2": {
+    "commit": "180f31926bfce681af72a41a133aaa8f02db23c2",
+    "run": 52668668183,
+    "url": "https://github.com/jjoshua2/open-problems/actions/runs/52668668183",
+    "jobs": [
+      {
+        "name": "measure (602, 2, 86f37b39b871f983e31b547822f3f9068e1af0db, qmbl-heg3d-pair-amplitude)",
+        "id": 162994314288,
+        "start": "2026-12-30T03:09:59Z",
+        "end": "2026-12-30T03:36:07Z",
+        "conclusion": "success",
+        "seconds": 1568,
+        "steps": []
+      },
+      {
+        "name": "measure (340, 1, d9927d9dc12ebdfcc9641e33451fd595c547218d, qmbl-heg3d-pair-amplitude)",
+        "id": 162994314530,
+        "start": "2026-12-30T03:10:01Z",
+        "end": "2026-12-30T03:49:27Z",
+        "conclusion": "success",
+        "seconds": 2366,
         "steps": []
       }
     ]
