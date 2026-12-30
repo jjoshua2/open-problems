@@ -1,0 +1,161 @@
+name: Run the upstream pair on portable trained 3D checkpoints
+on:
+  push:
+    branches: [research/triples-residual]
+    paths: ['research/triples-residual/upstream.json']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  measure:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {cell: '340', rs: 1, pin: 'd9927d9dc12ebdfcc9641e33451fd595c547218d', folder: 'qmbl-heg3d-pair-amplitude'}
+          - {cell: '602', rs: 2, pin: '86f37b39b871f983e31b547822f3f9068e1af0db', folder: 'qmbl-heg3d-pair-amplitude'}
+    env:
+      CELL: ${{ matrix.cell }}
+      SOURCE: ${{ github.workspace }}/source
+      INSTANCE: ${{ github.workspace }}/bench/data/HEG3D/sc_14_P_7_7_${{ matrix.rs }}.json
+      INDEX: ${{ github.workspace }}
+      JAX_PLATFORMS: cpu
+      OMP_NUM_THREADS: "3"
+      OPENBLAS_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            research/triples-residual/
+            research/trained-hole-triples/
+            library
+            claims
+            verifier
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          ref: ${{ matrix.pin }}
+          path: source
+          sparse-checkout: ${{ matrix.folder }}
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: quantum-many-body-leaderboard/quantum-many-body-leaderboard
+          ref: f98923b811e2e8b76bb8ffd1bcebd13217828984
+          path: bench
+          sparse-checkout: data/HEG3D
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - uses: actions/download-artifact@v4
+        with:
+          name: residual-confirm-${{ matrix.cell }}
+          path: research/triples-residual/parent
+          run-id: 52667035957
+          github-token: ${{ github.token }}
+      - name: Install pinned CPU environment
+        run: |
+          unshare -rmnpf true
+          python verify.py --pins
+          ROOT=$(python verify.py --upstream --path)
+          python -m pip install -q -r "$ROOT/requirements.txt"
+          python verify.py --upstream --version
+      - name: Check packaged values, gradients and Laplacians
+        working-directory: research/triples-residual/
+        run: |
+          set -o pipefail
+          python -u release.py | tee package.log
+          sha256sum entry/*.* "$INSTANCE"
+      - name: Start standard pair with both checks enabled
+        working-directory: research/triples-residual/entry
+        run: |
+          nohup bash -c 'timeout -k 45s 338m python -u "$INDEX/verify.py" --upstream pair --instance-file "$INSTANCE" --state jax:state.py:build --params params.npz --configs reference.npz --seeds "1791$CELL" "1892$CELL" --dir pair; echo "$?" > finished' > pair.log 2>&1 < /dev/null &
+          until test -s finished || test -s pair/first.log; do sleep 5; done
+          cat pair.log
+          cat pair/logpsi.log || true
+          if test -s finished; then exit "$(cat finished)"; fi
+      - name: First full sampler
+        working-directory: research/triples-residual/entry
+        run: |
+          until test -s finished || test -s pair/second.log; do tail -3 pair/first.log || true; sleep 30; done
+          tail -20 pair/first.log
+      - name: Second full sampler and combined verdict
+        working-directory: research/triples-residual/entry
+        run: |
+          until test -s finished; do tail -3 pair/second.log || true; sleep 30; done
+          cat pair.log
+          exit "$(cat finished)"
+      - name: Save evidence including failed gates
+        if: always()
+        working-directory: research/triples-residual/
+        run: |
+          tail -35 entry/pair.log || true
+          for f in entry/pair/*.log; do tail -30 "$f" || true; done
+          python evidence.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: release-evidence-${{ matrix.cell }}
+          path: |
+            research/triples-residual/entry/state.py
+            research/triples-residual/entry/params.npz
+            research/triples-residual/entry/reference.npz
+            research/triples-residual/package.log
+            research/triples-residual/evidence.json
+          retention-days: 30
+  portable:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {cell: '340', rs: 1, pin: 'd9927d9dc12ebdfcc9641e33451fd595c547218d', folder: 'qmbl-heg3d-pair-amplitude', file: 'state.py'}
+          - {cell: '340', rs: 1, pin: 'd9927d9dc12ebdfcc9641e33451fd595c547218d', folder: 'qmbl-heg3d-pair-amplitude', file: 'params.npz'}
+          - {cell: '602', rs: 2, pin: '86f37b39b871f983e31b547822f3f9068e1af0db', folder: 'qmbl-heg3d-pair-amplitude', file: 'state.py'}
+          - {cell: '602', rs: 2, pin: '86f37b39b871f983e31b547822f3f9068e1af0db', folder: 'qmbl-heg3d-pair-amplitude', file: 'params.npz'}
+    env:
+      CELL: ${{ matrix.cell }}
+      SOURCE: ${{ github.workspace }}/source
+      INSTANCE: ${{ github.workspace }}/bench/data/HEG3D/sc_14_P_7_7_${{ matrix.rs }}.json
+      INDEX: ${{ github.workspace }}
+      JAX_PLATFORMS: cpu
+      OMP_NUM_THREADS: "3"
+      OPENBLAS_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            research/triples-residual/
+            research/trained-hole-triples/
+            library
+            claims
+            agents
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          ref: ${{ matrix.pin }}
+          path: source
+          sparse-checkout: ${{ matrix.folder }}
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: quantum-many-body-leaderboard/quantum-many-body-leaderboard
+          ref: f98923b811e2e8b76bb8ffd1bcebd13217828984
+          path: bench
+          sparse-checkout: data/HEG3D
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Export deterministic JAX source and checkpoint digests
+        working-directory: research/triples-residual/
+        run: |
+          python -m pip install -q numpy==2.5.3
+          python release.py --source-only
+          python emit.py entry/${{ matrix.file }}
