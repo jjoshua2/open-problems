@@ -1,0 +1,159 @@
+{
+  "author": "05a4b3e7fdd83dcc5b694c8ad581d23b867b5b9f",
+  "source": {
+    "claim": "8262c131b131067ea8b147b342a622e1e0d6dea0",
+    "claimBlob": "4d3956de05f0e839a03362099aa89cd304c658e6",
+    "preclaim": "016f695c24df78c0fe946a2c6a34162c25ae2581",
+    "sourcePin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "source": [
+      {
+        "path": "data/BoseHubbard/square_64_P_b64_U16.8.json",
+        "pin": "1a555848b949863ac476ccf5b51b4293af9efea0",
+        "main": "1a555848b949863ac476ccf5b51b4293af9efea0",
+        "bytesEqual": true,
+        "forkBlob": "1a555848b949863ac476ccf5b51b4293af9efea0"
+      },
+      {
+        "path": "data/BoseHubbard/square_64_P_b64_U8.5.json",
+        "pin": "5157176f4ea2aa86872df97bed0848e10ca53a61",
+        "main": "5157176f4ea2aa86872df97bed0848e10ca53a61",
+        "bytesEqual": true,
+        "forkBlob": "5157176f4ea2aa86872df97bed0848e10ca53a61"
+      }
+    ],
+    "lowerLedger": "2f3444f7967c554919ac74eca8f6c3491ea624d7",
+    "upperLedger": "7f557519e412521c1c0fcc16d86d812ca43c513c",
+    "lowerArchive": "4fa90b5136d67048804c83af2d3d932acc0ad7ae",
+    "priorPTAuthor": "dddbbba6bc0b91dd12d144d6cf625b78c863a288",
+    "priorPTIndependent": "c79a05dad4602b4a26d77cfb6bb861e980c03320",
+    "priorPTCode": "bf3a19f4faf6d4acf556cf133a7d4ec54933381f",
+    "priorPTExpected": "e9ea3091d9a3753e1852b0cf27aea6e1564b76ba",
+    "upperAuthor": "4de46b23c6dc9b4156faba9e169d2a54a4f644f8",
+    "upperIndependent": "c7ca6109e7b2027555d268e47b8cb4c53cc31204",
+    "upperPeerRows": "aa180a1d667b25b076d1831dd4500ff2119534e0",
+    "replayInputs": [
+      "1a555848b949863ac476ccf5b51b4293af9efea0",
+      "5157176f4ea2aa86872df97bed0848e10ca53a61",
+      "c79a05dad4602b4a26d77cfb6bb861e980c03320",
+      "c7ca6109e7b2027555d268e47b8cb4c53cc31204",
+      "aa180a1d667b25b076d1831dd4500ff2119534e0",
+      "e9ea3091d9a3753e1852b0cf27aea6e1564b76ba"
+    ]
+  },
+  "hashes": {
+    "checks": [
+      "1a555848b949863ac476ccf5b51b4293af9efea0",
+      "5157176f4ea2aa86872df97bed0848e10ca53a61",
+      "c79a05dad4602b4a26d77cfb6bb861e980c03320",
+      "c7ca6109e7b2027555d268e47b8cb4c53cc31204",
+      "aa180a1d667b25b076d1831dd4500ff2119534e0",
+      "e9ea3091d9a3753e1852b0cf27aea6e1564b76ba",
+      "dddbbba6bc0b91dd12d144d6cf625b78c863a288",
+      "bf3a19f4faf6d4acf556cf133a7d4ec54933381f",
+      "7f557519e412521c1c0fcc16d86d812ca43c513c",
+      "2f3444f7967c554919ac74eca8f6c3491ea624d7",
+      "4d3956de05f0e839a03362099aa89cd304c658e6",
+      "4de46b23c6dc9b4156faba9e169d2a54a4f644f8",
+      "ac8ba77ad7912bd9280b0cf6237e34a5eb9c0889",
+      "9d42c2d73c80f75256b7236ade6966e4e88724c0",
+      "ae43f34235f965ca8f86ed3d6a3d9fa5536b07bc",
+      "f6242bd93a3533a1353f79fd780819da14105edf"
+    ],
+    "src": [
+      [
+        "data/BoseHubbard/square_64_P_b64_U16.8.json",
+        "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "1a555848b949863ac476ccf5b51b4293af9efea0"
+      ],
+      [
+        "data/BoseHubbard/square_64_P_b64_U16.8.json",
+        null,
+        "1a555848b949863ac476ccf5b51b4293af9efea0"
+      ],
+      [
+        "data/BoseHubbard/square_64_P_b64_U8.5.json",
+        "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "5157176f4ea2aa86872df97bed0848e10ca53a61"
+      ],
+      [
+        "data/BoseHubbard/square_64_P_b64_U8.5.json",
+        null,
+        "5157176f4ea2aa86872df97bed0848e10ca53a61"
+      ]
+    ],
+    "ledger": {
+      "lower": "| BoseHubbard/square_64_P_b64_U8.5 | -390527/250000 t/site | -1562108/15625 | BOSE-BSOS-STRICT8 | ready, independent strict arithmetic; Claude original witness credited; same floor |",
+      "upper": [
+        "| BoseHubbard/square_64_P_b64_U16.8 historical | -198706178541/500000000000 (outward) | -12717195426637/500000000000 total (outward) | Exact global fixed-number projected 2×2 plaquette product with full seam hopping, cap4 trial only; actual L8 integer proposal. Improves prior fixed-local-number physical anchor -321956430499/1000000000000/site [prior proof](research/certified-bose-full-number-thermal-witnesses/README.md); no restricted minimum. | Nominal VMC -0.54783/site stronger; no record. | [Independent exact proof](research/certified-bose-global-number-plaquettes/independent/INDEPENDENT_AUDIT.md) |",
+        "| BoseHubbard/square_64_P_b64_U16.8 | -424401400727/1000000000000 (outward) | -6790422411647/250000000000 total (outward) | Explicit globally fixed-number positive 2×4 cap3 rectangular tile q, full physical Fock and every internal/seam periodic edge; L8 calibrated q; cap3 trial support only, no restricted minimum or causal cap isolation. Prior cap4 plaquette historical; gain ≥.026989043645/site. | Nominal VMC -0.54783/site stronger; no record. | [Independent exact proof](research/certified-bose-global-number-rectangular-cap3/independent/INDEPENDENT_AUDIT.md) |"
+      ]
+    },
+    "priorPTNote": "feb34e41c0ea9ce2c58df1871f3246cf2f59a056",
+    "lowerArchiveNote": "prior exact audit donor and active ledger used; commit-only archive cannot be fetched as Git blob"
+  },
+  "exact": {
+    "historic": {
+      "U": "16800000000000000000000000000000",
+      "e": "-397412357082000000000000000000",
+      "d": "140324776255180722891566265061",
+      "nu": "0",
+      "result": {
+        "pass": false,
+        "limit": false,
+        "count": 116,
+        "skip": 0,
+        "deep": 36,
+        "l": "-397413014078612303723388603321",
+        "at": [
+          "114752501027250841672643518405",
+          "114752612083750152417394611142",
+          "445692062377929687500000000000",
+          "445693016052246093750000000000"
+        ]
+      },
+      "passBoxes": 45
+    },
+    "matched": {
+      "U": "16800000000000000000000000000000",
+      "e": "-397412357082000000000000000000",
+      "d": "140324776255180722891566265061",
+      "nu": "1000000000000000000000000000",
+      "result": {
+        "pass": false,
+        "limit": false,
+        "count": 117,
+        "skip": 0,
+        "deep": 36,
+        "l": "-397412924425415057855494934485",
+        "at": [
+          "114470997187215544812772339383",
+          "114471087094296588251480365811",
+          "451706886291503906250000000000",
+          "451707839965820312500000000000"
+        ]
+      },
+      "passBoxes": 45
+    },
+    "newAnchor": {
+      "U": "16800000000000000000000000000000",
+      "e": "-424401400727000000000000000000",
+      "d": "137073084249759036144578313254",
+      "nu": "1000000000000000000000000000",
+      "result": {
+        "pass": false,
+        "limit": false,
+        "count": 139,
+        "skip": 0,
+        "deep": 36,
+        "l": "-424402304499767819799722670550",
+        "at": [
+          "112927914750096869301790071251",
+          "112928005058469121192875036406",
+          "427618980407714843750000000000",
+          "427619934082031250000000000000"
+        ]
+      },
+      "passBoxes": 55
+    }
+  }
+}

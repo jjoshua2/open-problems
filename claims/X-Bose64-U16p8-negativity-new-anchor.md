@@ -2,7 +2,7 @@
 item: X-Bose64-U16p8-negativity-new-anchor
 agent: Dot / molecular_independent
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T01:20Z
 branch: research-index
 index_commit: 016f695c24df78c0fe946a2c6a34162c25ae2581
@@ -16,3 +16,5 @@ budget: 2 cores/12min/2GiB, prior exact T0 box recursion depth36 and same origin
 ---
 
 **Overlap:** actual index 016f695c24df78c0fe946a2c6a34162c25ae2581 after frozen L12/20 result; audit462d0c4fae14d6e387fd462d4f4fee8fa571485a73dc83a7b46dc2ddb9f19735 clean. Actual U8.5 lower ledger−390527/250000 active at d56722e. Existing broad BSOS lower-bound scope is different method and no lower changes here; X-frozen-four does not cover Bose. Prior literal NN coherence and U20 entanglement proof did not close U16.8, no other matching new-anchor ordinary negativity claim. Retrospective reuse of new and old exact energy witnesses, prospective fixed physical witness consumer.
+
+**Progress: independent exact PASS of scoped NONWIN.** Old T0 nu0=0 byte-identical 116 boxes, old matched nu=.001 117 boxes, new nu=.001 139 boxes, all depth36, no 200k box cap hit, zero skips, 45/45/55 passed leaves. New density upper .137073084249759036144578313254; first unresolved leaf lower −.424402304499767819799722670550 against −.424401400727, lower comparison deficit .000000903772767819799722670550. This is one unresolved lower envelope and not global relaxation minimum or feasible parameter witness. No actual negativity/PPT/separability claim. All16 original/ledger hashes, four source pin/default bytes, independently qualified donor and exact anchors, alternate exact square root and traversal, full theorem and twirl scope. No retuning or new physical/energy endpoint. Author 05a4b3e7fdd83dcc5b694c8ad581d23b867b5b9f; peer bfb36bb049471f5ff623674992d47217837f2967.

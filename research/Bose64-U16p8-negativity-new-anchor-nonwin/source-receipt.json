@@ -1,0 +1,40 @@
+{
+  "claim": "8262c131b131067ea8b147b342a622e1e0d6dea0",
+  "claimBlob": "4d3956de05f0e839a03362099aa89cd304c658e6",
+  "preclaim": "016f695c24df78c0fe946a2c6a34162c25ae2581",
+  "sourcePin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "source": [
+    {
+      "path": "data/BoseHubbard/square_64_P_b64_U16.8.json",
+      "pin": "1a555848b949863ac476ccf5b51b4293af9efea0",
+      "main": "1a555848b949863ac476ccf5b51b4293af9efea0",
+      "bytesEqual": true,
+      "forkBlob": "1a555848b949863ac476ccf5b51b4293af9efea0"
+    },
+    {
+      "path": "data/BoseHubbard/square_64_P_b64_U8.5.json",
+      "pin": "5157176f4ea2aa86872df97bed0848e10ca53a61",
+      "main": "5157176f4ea2aa86872df97bed0848e10ca53a61",
+      "bytesEqual": true,
+      "forkBlob": "5157176f4ea2aa86872df97bed0848e10ca53a61"
+    }
+  ],
+  "lowerLedger": "2f3444f7967c554919ac74eca8f6c3491ea624d7",
+  "upperLedger": "7f557519e412521c1c0fcc16d86d812ca43c513c",
+  "lowerArchive": "4fa90b5136d67048804c83af2d3d932acc0ad7ae",
+  "priorPTAuthor": "dddbbba6bc0b91dd12d144d6cf625b78c863a288",
+  "priorPTIndependent": "c79a05dad4602b4a26d77cfb6bb861e980c03320",
+  "priorPTCode": "bf3a19f4faf6d4acf556cf133a7d4ec54933381f",
+  "priorPTExpected": "e9ea3091d9a3753e1852b0cf27aea6e1564b76ba",
+  "upperAuthor": "4de46b23c6dc9b4156faba9e169d2a54a4f644f8",
+  "upperIndependent": "c7ca6109e7b2027555d268e47b8cb4c53cc31204",
+  "upperPeerRows": "aa180a1d667b25b076d1831dd4500ff2119534e0",
+  "replayInputs": [
+    "1a555848b949863ac476ccf5b51b4293af9efea0",
+    "5157176f4ea2aa86872df97bed0848e10ca53a61",
+    "c79a05dad4602b4a26d77cfb6bb861e980c03320",
+    "c7ca6109e7b2027555d268e47b8cb4c53cc31204",
+    "aa180a1d667b25b076d1831dd4500ff2119534e0",
+    "e9ea3091d9a3753e1852b0cf27aea6e1564b76ba"
+  ]
+}
