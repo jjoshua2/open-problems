@@ -1,9 +1,9 @@
 """python finish.py cell files run-url worktree [score_1.json score_2.json]     writes the submission folder of a cell into a checkout of the leaderboard's repository (upstream main, new branch)
-cell: s96 v192 s216 s384 v256 v432;  files: quoted glob of the sample files of one state, such as "in/*/384_s384_*.npz";  the state must be in entry/<name>/ (sum2/make_entry.py), committed and pushed first"""
+cell: s96 s96all ss16 v192 s216 s384 v256 v432;  files: quoted glob of the sample files of one state, such as "in/*/384_s384_*.npz";  the state must be in entry/<name>/ (sum2/make_entry.py), committed and pushed first"""
 import glob, hashlib, json, os, subprocess, sys, numpy as np
 h = os.path.dirname(os.path.abspath(__file__)); cell, files, run, wt = sys.argv[1:5]; cards = [json.load(open(p)) for p in sys.argv[5:7]]
-CELLS = {"s96": ("shuriken_96", 96, "-0.43826(1)"), "v192": ("pyrochlore-2x4x6_192", 192, "-0.4915(2)"), "s216": ("shuriken_216", 216, "-0.4376(1)"), "s384": ("shuriken_384", 384, "-0.4371(1)"), "v256": ("pyrochlore-4x4x4_256", 256, "-0.485584(3)"), "v432": ("pyrochlore-3x3x3_432", 432, "-0.48851(3)")}
-name, N, listed = CELLS[cell]; inst = name + "_P"; E = f"{h}/entry/{name}"; p = np.load(E + "/state.npz"); g = {k: float(p[k]) for k in "tmqswk"}; K = len(p["G"]); sh = lambda c: subprocess.run(c, shell=True, capture_output=True, text=True, cwd=h, check=True).stdout.strip(); commit = sh("git log -1 --format=%H -- entry sum2"); day = sh("date -u +%F")
+CELLS = {"s96": ("shuriken_96", 96, "-0.43826(1)"), "s96all": ("shuriken_96_all", 96, "-0.43826(1)"), "ss16": ("ss-16x16-0.7_256", 256, "-0.37642"), "v192": ("pyrochlore-2x4x6_192", 192, "-0.4915(2)"), "s216": ("shuriken_216", 216, "-0.4376(1)"), "s384": ("shuriken_384", 384, "-0.4371(1)"), "v256": ("pyrochlore-4x4x4_256", 256, "-0.485584(3)"), "v432": ("pyrochlore-3x3x3_432", 432, "-0.48851(3)")}
+name, N, listed = CELLS[cell]; family, inst = ("ShastrySutherland", "square_256_P_J0.7_Jd1") if cell == "ss16" else ("Heisenberg", name.replace("_all", "") + "_P"); E = f"{h}/entry/{name}"; p = np.load(E + "/state.npz"); g = {k: float(p[k]) for k in "tmqswk"}; K = len(p["G"]); sh = lambda c: subprocess.run(c, shell=True, capture_output=True, text=True, cwd=h, check=True).stdout.strip(); commit = sh("git log -1 --format=%H -- entry sum2"); day = sh("date -u +%F")
 F = sorted(glob.glob(files)); assert F, files; A = [(lambda e: e[:, e.shape[1] // 4:])(np.load(f)["o"][..., 4] / N) for f in F]; M = np.concatenate([a.mean(1) for a in A]); st = np.concatenate([np.arange(32) < 16] * len(A)); se = lambda y: y.std(ddof=1) / len(y)**.5; n = min(a.shape[1] for a in A); B = np.concatenate([a[:, -n:] for a in A]); e = np.concatenate([a.ravel() for a in A]); m = e.mean(); scatter = se(M); block = max(se(B[:, :n // b * b].reshape(len(B), -1, b).mean(2).ravel()) for b in (1, 3, 10, 30, 100, 300) if n // b > 3); s = max(scatter, block)
 d2 = np.sort(abs(e - np.median(e)))[::-1]; hill = lambda k: k / np.log(d2[:k] / d2[k]).sum(); t1, t2, share = hill(max(5, e.size // 100)), hill(max(5, e.size // 1000)), d2[0]**2 / (d2**2).sum(); fc = json.load(open(f"{h}/states/{cell}.json")); own = (m, s, e.size); ver = ""
 if cards:
@@ -14,14 +14,14 @@ if cards:
 |---|---:|---|
 """ + "".join(f"| seed {k+1}, {'first' if k == 0 else 'second'} sampler | {a:.6f} ± {b:.6f} | {c['status']}, qualified: {c['qualified']} |\n" for k, ((a, b), c) in enumerate(zip(q, cards))) + f"| **combined** | **{m:.6f} ± {s:.6f}** | the runs differ by {abs(q[0][0] - q[1][0]) / np.hypot(q[0][1], q[1][1]):.1f} sigma |\n\n" + "".join(f"- Gates of seed {k+1} that did not pass cleanly: {warn(c)}.\n" for k, c in enumerate(cards)) + "- The verifier runs 16 of its 4,096 burn-in sweeps on lattices ([verifier issue 2](https://github.com/quantum-many-body-leaderboard/verifier/issues/2)), so our own sampling below is the check on warm-up.\n\n### Our own sampling\n\n"
 else: size = e.size
-d = f"{wt}/submissions/Heisenberg/{inst}/{day}_jjoshua2_sum-of-copies-second-order"; os.makedirs(d, exist_ok=True); base = "https://github.com/jjoshua2/open-problems"; path = f"{commit}/research/lattice-energy-factor/sum"
+d = f"{wt}/submissions/{family}/{inst}/{day}_jjoshua2_sum-of-copies-second-order"; os.makedirs(d, exist_ok=True); base = "https://github.com/jjoshua2/open-problems"; path = f"{commit}/research/lattice-energy-factor/sum"
 open(d + "/metadata.yaml", "w").write(f'''system: "Sum of {K} copies of a projected pair state with second-order local-energy factor (Claude Code)"
 team: "jjoshua2"
 contact: "https://github.com/jjoshua2"
 ai_involvement: "ai"
 ai_model: "Claude Opus 5.6"
 harness: "Claude Code"
-instance: "Heisenberg/{inst}"
+instance: "{family}/{inst}"
 energy_per_site: {m:.8f}
 sigma_per_site: {s:.7f}
 sigma_method: "{'chains' if cards or scatter >= block else 'blocking'}"
@@ -51,12 +51,12 @@ Prepared by an AI system (Claude), not checked by a person.
 
 ## The state
 
-    phi(x) = det f(up sites, down sites)      one spin per site, total S^z = 0, f symmetric, with the sign (-1)^(sum of the up sites)
+    phi(x) = det f(up sites, down sites)      one spin per site, total S^z = 0, {"f not symmetric" if cell == "ss16" else "f symmetric"}, with the sign (-1)^(sum of the up sites)
     Psi(x) = sum_g phi(x g)                   g: {K} symmetries of the lattice, the identity among them
     state  = Psi exp(a G) (1 + (1 - a) (G + s' u^2)),    G = -t u + s' (W - w),    s' = s / (1 + (R / 100000 q)^2)
     u = E - m,    E = (H Psi)(x) / Psi(x),    W = (H^2 Psi)(x) / Psi(x) - E^2,    a = 1 / (1 + (R/q)^2 + ((W - w)/k)^2)
 
-The fitted pair state breaks a few of the lattice's symmetries by a little. `copies.py` finds the symmetries that turn it into a close but different state. Adding up those copies restores the symmetries and needs no new parameters. The factor is a short step of imaginary time to second order, built from the sum's own local energy E and the next term W. `R` measures how close the configuration is to a zero (formula in `sum2/state.py`). Summing copies is standard symmetry projection. We found no earlier use of the factor as a state, after a short search.
+{"The fitted pair state is a crystal with a pattern of strong bonds. The lattice's 128 symmetries turn it into 32 different states: four near copies, and 28 with the pattern elsewhere, which overlap by 0.02 or less each. Adding all of them restores every symmetry and needs no new parameters." if cell == "s96all" else "The fitted pair state breaks a few of the lattice's symmetries by a little. `copies.py` finds the symmetries that turn it into a close but different state. Adding up those copies restores the symmetries and needs no new parameters."} The factor is a short step of imaginary time to second order, built from the sum's own local energy E and the next term W. `R` measures how close the configuration is to a zero (formula in `sum2/state.py`). Summing copies is standard symmetry projection. We found no earlier use of the factor as a state, after a short search.
 
 - **Parameters:** f, plus six: t = {g["t"]:.4f}, s = {g["s"]:.4f}, m = {g["m"]:.4f}, q = {g["q"]:.4f}, w = {g["w"]:.4f} and k = {g["k"]:.4f} (total S.S units).
 - **Training:** f was fitted on CPU as a single state, by stochastic reconfiguration. t was tuned afterwards on samples of the sum, with s = 0.188 t^2.
