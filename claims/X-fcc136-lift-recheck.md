@@ -16,3 +16,16 @@ budget: Stage 1 up to 64 numerical probes. Stage 2 up to 4096 fresh observations
 ---
 
 Refit the lift coefficients alone. A cost or accuracy limit is not evidence against the physics.
+
+### Fixed design before sampling, 00:18 UTC
+
+The strict timing probe supports a short screen on this shared CPU. Require the
+independent parent checks first. Use 16 uniform fit chains × 10 observations and
+16 separate uniform test chains × 32, with seeds 1363001 and 1363002. Adapt
+each bank separately over 200 drift proposals, then fix 10 drift and 10 plain
+moves per observation. Keep all samples. Compare the test parent to #465 within
+three combined chain errors and require kinetic consistency. Report diagnostic
+warnings, failures and chain sensitivity. Use one untrimmed solve for the 12
+coefficients plus the constant with ridge 0.001. No tuning, shrinking or second
+fit after looking at the test bank. Use the raw paired change and a delete-one-
+chain error. Stop at the time cap if needed.
