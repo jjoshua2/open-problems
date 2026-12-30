@@ -9,7 +9,7 @@ def matrix(G, walls, m, V, tp):
     amp = np.round(np.sin(q * y), 12) if walls else np.ones(L); st = (-1.0) ** (l.x + l.y); h = np.kron(np.eye(2), -pbf.hop(l) - tp * d + np.diag(V * np.cos(2 * q * y) * (walls > 0))); M = np.diag(m * st * amp); h[:L, L:] += M; h[L:, :L] += M
     return h, st * np.sign(amp)                                  # and the sign pattern of the moments, used by the mixing gate
 def build(src, lx, ly, lam, walls, m, V, tp, t2=None, counts="global", nel=None):
-    G = cbf.Geo(lx, ly, lam, 0, src.geo.rb); N = nel or src.N * G.L // src.geo.L; h, prof = matrix(G, walls, m, V, tp); b, k = mf.tables(src, G); assert walls % 2 != lam % 2, "the moment must reverse after lam rows"
+    G = cbf.Geo(lx, ly, lam, 0, src.geo.rb); N = nel or src.N * G.L // src.geo.L; h, prof = matrix(G, walls, m, V, tp); b, k = mf.tables(src, G); assert walls % 2 or not walls
     return cbf.State(G, N, mf.by_momentum(h, G, N, counts=counts), b, U=src.U, t2=src.t2 if t2 is None else t2, prof=prof, **k, **{z: getattr(src, z) for z in ("f0", "fm", "hop", "kap", "ja")}), h
 if __name__ == "__main__":
     a = sys.argv; src, _ = cbf.load(a[1]); st, h = build(src, *map(int, a[3:7]), *map(float, a[7:10]), *(float(q) for q in a[10:11]), *a[11:12]); st.save(a[2], it=0); par = mf.parameters(h, st.geo); pickle.dump(par, open(a[2].replace(".npz", ".h.pkl"), "wb"))
