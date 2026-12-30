@@ -1,0 +1,28 @@
+system: "Codex normalized cubic Lanczos"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Codex/ChatGPT"
+harness: "Codex CLI"
+instance: "Heisenberg/pyrochlore-2x2x4_64_P"
+energy_per_site: -0.49837197712266
+sigma_per_site: 0.000024530714034229208
+sigma_method: "chains"
+samples: 65536
+state:
+  framework: "c"
+  entry_point: "state.so"
+  build: "g++ -O3 -std=c++17 -fPIC -shared -fopenmp -DTRANSPORT host.cpp -o state.so"
+  kernel: null
+  adapter: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/f8d25caaff5e8cbe66f30faba0d9fbc6bb5cbeb7/research/trained-cubic-magnets"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/f8d25caaff5e8cbe66f30faba0d9fbc6bb5cbeb7/research/trained-cubic-magnets/checkpoints/host-64-2.dat"
+  checkpoint_sha256: "2878ab65a03312595c5a410fa8e3d9e7d1b78f59a4d3e38a192df613e12ec84e"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4 CPU cores, x86-64 Linux"
+  gpu_hours: null
+  cpu_core_hours: 6.7
+  notes: "Research verifier pair used Ubuntu 22.04, Python 3.13.18, NetKet 3.23.0, JAX 0.8.3 and four OpenMP threads."
+paper: null
+date: "2026-12-30"
