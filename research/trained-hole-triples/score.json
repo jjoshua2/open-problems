@@ -1,0 +1,9 @@
+{
+  "run": 52658880514,
+  "pilot": "first third of chains, all times",
+  "test": "remaining two thirds, all times",
+  "gaps": "2D gas 8 and 3D gas 4 in dk^2/2, Hubbard <=2.344 t. All closed shells.",
+  "primary": "replace projected pilot triples with product plus connected term from pilot pairs",
+  "controls": "reverse, product-only replacement, additive connected correction, leading replacement, lattice effective coupling",
+  "diagnostics": "parent within 4 combined SE. Flag sea projection z below 5, norm ESS below 200, maximum norm weight above 5%, measured/analytic relative correction norm outside 0.5 to 2, single contribution above 5%. Require paired change >3 SE and >1e-7 per site/electron. Treat failed diagnostics as unresolved. No post-hoc choice of scale."
+}

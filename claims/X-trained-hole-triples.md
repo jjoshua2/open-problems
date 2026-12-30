@@ -8,7 +8,7 @@ system: HEG2D/square_18_P_9_9_1, HEG2D/square_18_P_9_9_2, HEG3D/sc_14_P_7_7_1, H
 method: Fixed particle and hole resolved triples on the frozen trained wavefunction in a low momentum determinant subspace
 prior: X-blind-triples-hole-paths, X-blind-triples-screened, X-three-electron-motion, X-dense-2d-gas, X-hubbard-8x8-response, X-sc14rs2-record-muse
 baseline: Trained submitted checkpoints for upstream PRs 298, 299, 340, 421 and 602. Full hashes below.
-status: open
+status: done
 claimed: 2026-12-30T01:56Z
 change: Estimate pair amplitudes on separate pilot configurations of the frozen parent. Resolve complementary blocked paths and test the resulting low shell triples on held-out configurations with both signs.
 gate: Match parent within four combined errors and require a paired reduction above 1e-7 per particle or site and 3 chain SE. Check overlap, tails, same support and prior best. Require an independent verifier pair and defensible gain against the strongest active result before submitting.
@@ -34,3 +34,5 @@ budget: Up to 65,536 sampled states per cell per screen. Five one-hour jobs plus
 **2026-12-30T02:05Z.** The five full replacements lost. For #299 connected only, 4.58 ± 48.35 microHa/e apparent gain had 58% leverage from one configuration. Freeze exactly that direction from run 52659379520 and measure again with 96 fresh chains, 48 burn blocks and 64 retained blocks, seed 490299. Keep the same threshold and diagnostic flags. Separately measure replacing only the scalar projection along the predicted triples vector, leaving all orthogonal components unchanged. Use the saved training projections from the same run, compare against the leading vector and reverse direction. This last check reuses the original held-out chains and is exploratory. Do not combine independent and selected samples.
 
 **2026-12-30T02:08Z.** The signed scalar screen had two nominal positive changes under one standard error. Recheck both frozen directions once, with no new fits. For #299 use the same fresh 96 chains as the additive check (already seen for that check). For #602 use seed 490602 and 96 independent chains, same burn and length. The sign-reversed #602 arm is a control. No changes to gates. The additive #299 gain did not repeat.
+
+**Closed.** [Decision and evidence](../log/2026-12-30-X-trained-hole-triples-Codex.md) · [All comparisons](../research/trained-hole-triples/comparison.csv). Five trained parents checked. No improvement passed. Both positive #299 point estimates reversed and the #602 reverse-sign control stayed inside one error on independent chains. No entry changes.
