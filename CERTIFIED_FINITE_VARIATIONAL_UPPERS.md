@@ -2610,3 +2610,12 @@ Actual `Molecule/H4-g1cc6f1_q0_s0_none`, neutral2+2 full all-electron BO, all si
 | Instance | Physical certified upper | Storage total upper | Witness |
 |---|---:|---:|---|
 | Molecule/H4-g1cc6f1_q0_s0_none | −2.083130983503/4 Ha/e | −2083130983503/1000000000000 = −2.083130983503 Ha total | Full fixed 1116-wedge inward trial, independently verified |
+
+
+## Neutral all-electron Na: complete projected d-shell held-out tight transfer (December 30 UTC)
+
+Actual `Atom/Na_q0_s1_none` Z=N11 fixed6+5, literal official source SHA2d92aa4ab95fe5eb2d23bc9de308352e95afd932, prior independently audited U−161.952941176157 Ha total. Transfer all5 projected d angular directions of Mg donor with exponents tight77/12 and matched diffuse11/10, complete fixed 23-spatial/46-mode common support8686 (7472 old+1214 new,226 complete groups),559316 legal pair visits and fixed two cycles. Both exact prior H/N/E/subbanks byte-identical, all276 onebody/38226 ERI and complete signed CAR, exact trial projected S+ zero. Independent 75-digit incomplete gamma/Legendre and full original 65-digit proposal replays, all22 raw fragments plus5 prior and both17372 raw q ticks, 967304 nnz. **New tight U−161.986852120965 Ha total, true strict gain [.033910944808,.033910944809]** (conservative rounded endpoint difference .033910944807); primary≥.030214882385 PASS. Diffuse U−161.955054226568 gain [.002113050410,.002113050411] NONWIN; matched tight advantage [.031797894397,.031797894398] PASS. Nominal LAVA−162.25509±.00009 central gap .268237879035, +2σ stretch−162.25491 missed .268057879035 NONWIN. New feasible full-domain upper, not actual ground spin or phase, no leaderboard record. No automatic more shell scans. [Independent FULL PASS](research/certified-Na-tight-projected-d-shell-heldout/independent/README.md).
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Atom/Na_q0_s1_none | −161.986852120965/11 Ha/e | −161986852120965/1000000000000 = −161.986852120965 Ha | Exact full 8686-mask projected d tight trial |

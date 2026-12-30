@@ -1,0 +1,23 @@
+{
+  "actual": "Atom/Na_q0_s1_none",
+  "source": "quantum-many-body-leaderboard/quantum-many-body-leaderboard/data/Atom/Na_q0_s1_none.json",
+  "pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "sha": "2d92aa4ab95fe5eb2d23bc9de308352e95afd932",
+  "mainPinByteEqual": true,
+  "priorManifest": "9b9280f9752d565116e740ea7abffabfa7436c55",
+  "priorPeer": "7b8d291e6786159089f73f9407e79a82afa925c3",
+  "priorCode": "50c54abc4a5816a63f3cab00c516edc578c04903",
+  "priorCensus": "a8f8df97792c71b5a911042772a9e11dfe73a115",
+  "priorTightFragments": [
+    "122d96d92451c8b985ed9135dbfe2eff6d4f3d7d",
+    "d9fb69646ee4e324575365d0adf7023e5050536f",
+    "332cd5e1587e20529eda142ce2b45e1fec7df916",
+    "ccf87f91cbc0eb7b160fbd36e4d81c825e741a31",
+    "77fc99b77de18e0c76f8ca0031127601d2ca058b"
+  ],
+  "priorSeed": "f780ee56560326a194346cc59d6e85b459fe9d0c",
+  "MgDonorPeer": "7b057dde78ed7c271cc988ee97b508ad11a16f13",
+  "preclaim": "48eeccbd1f19d556650332df69c9ae9a0a38954a",
+  "reservation": "2045c891988c73f7b6bdfee80e16c06ffc654c68",
+  "audit": "19e73c76e49af377ab588827f64c78fa32a158a193a21f4927f1d8c34ecbb932"
+}

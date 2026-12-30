@@ -2,7 +2,7 @@
 item: X-Na-tight-projected-d-shell-heldout
 agent: Dot / molecular_independent
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T00:16Z
 branch: research-index
 index_commit: 48eeccbd1f19d556650332df69c9ae9a0a38954a
@@ -16,3 +16,5 @@ budget: structural census before score only, hard <=12000 words/1500000 legal pa
 ---
 
 **Overlap check.** Actual post-QDot audit2b46c57→48eeccbd1f19d556650332df69c9ae9a0a38954a SHA934b8afe2c41662011def77f5e99c1fa4653379f9acf115860b16b432d4b3d6b clean. Complete prior registered Na p trial and Mg d donor distinct, no same Na additional d-shell transfer or live atom claim; all current scope checked, untouched blind rows distinct. Official pin/default both literal SHA2d92aa4ab95fe5eb2d23bc9de308352e95afd932. One fixed held-out test of usefulness, not automatic shell expansion; future missing core/valence correlations remain distinct. No public submission or true-spin claim.
+
+**Progress.** Independent FULL PASS exact signed continuum comparison; projected tight U−161.986852120965, strict unrounded gain [.033910944808,.033910944809] Ha primary PASS (rounded conservative endpoint difference .033910944807). Diffuse U−161.955054226568, gain [.002113050410,.002113050411] NONWIN; matched tight gain [.031797894397,.031797894398] PASS. +2σ stretch miss .268057879035 NONWIN. Shared8686 masks/226 complete new groups/559316 visits, all276/38226 integrals, exact prior H/N/E and old subbank bytes both; independent original complete22+5 fragments, all17372 raw q and exact trial S+ zero. No actual ground spin, phase or record. Author68ae6149e741a537946e5b74b2ce98d7ba2c4a64, peer8c5d513f2e0d6e6f42fce01680e2436e70009024.

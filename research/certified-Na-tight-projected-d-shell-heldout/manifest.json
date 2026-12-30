@@ -1,0 +1,163 @@
+{
+  "actual": "Atom/Na_q0_s1_none",
+  "path": "research/certified-Na-tight-projected-d-shell-heldout/",
+  "status": "tight material+matched PASS, diffuse primary NONWIN, nominal stretch NONWIN; peer pending",
+  "fragments": {
+    "input.json": {
+      "bytes": 191789,
+      "parts": [
+        {
+          "path": "input.json.part-00",
+          "sha": "bbe9d6ca5671698083a8bd742a006b39debf7e7e",
+          "length": 180000
+        },
+        {
+          "path": "input.json.part-01",
+          "sha": "37e4cbde77249220e8f521e9f5eeb0e3e554dbab",
+          "length": 11789
+        }
+      ]
+    },
+    "rows-tight.json": {
+      "bytes": 1726557,
+      "parts": [
+        {
+          "path": "rows-tight.json.part-00",
+          "sha": "2b522a6f4606380594ce682e2a58753ec06f1bce",
+          "length": 180000
+        },
+        {
+          "path": "rows-tight.json.part-01",
+          "sha": "dbf97379377b52637bca0df1d0912a15e5eaa5bf",
+          "length": 180000
+        },
+        {
+          "path": "rows-tight.json.part-02",
+          "sha": "a8e4b7a4d965f81b6382a601b24b7deb3cc5e89d",
+          "length": 180000
+        },
+        {
+          "path": "rows-tight.json.part-03",
+          "sha": "e2fef294d98510bb45c028ce4007af2b046be249",
+          "length": 180000
+        },
+        {
+          "path": "rows-tight.json.part-04",
+          "sha": "ca8c462cf5366bf97f275e0d42b4759e164f34da",
+          "length": 180000
+        },
+        {
+          "path": "rows-tight.json.part-05",
+          "sha": "83ef4500facc76edfffe25870149ad7b42d4d1c5",
+          "length": 180000
+        },
+        {
+          "path": "rows-tight.json.part-06",
+          "sha": "c4f6cc8ff431694be504c3b3b213a77206c7e62b",
+          "length": 180000
+        },
+        {
+          "path": "rows-tight.json.part-07",
+          "sha": "2dbe433b41bd9772afe969b2e9d30c4f2a1eea17",
+          "length": 180000
+        },
+        {
+          "path": "rows-tight.json.part-08",
+          "sha": "ddc0202e4cc11d3731696788a35152558acd9319",
+          "length": 180000
+        },
+        {
+          "path": "rows-tight.json.part-09",
+          "sha": "e686c9fff9d616cfb2c70b59b1c27c40ae9d0eac",
+          "length": 106557
+        }
+      ]
+    },
+    "rows-diffuse.json": {
+      "bytes": 1723343,
+      "parts": [
+        {
+          "path": "rows-diffuse.json.part-00",
+          "sha": "a56a1b41bdc8f469955d73e8f1467f0108385cca",
+          "length": 180000
+        },
+        {
+          "path": "rows-diffuse.json.part-01",
+          "sha": "ca5daa9d60981ac87e2316b7747f6782fee6bf5a",
+          "length": 180000
+        },
+        {
+          "path": "rows-diffuse.json.part-02",
+          "sha": "427aef4136642cb42361e0a69119571923506e2c",
+          "length": 180000
+        },
+        {
+          "path": "rows-diffuse.json.part-03",
+          "sha": "f23e123ab986220d98a6448fcf838c373b82c3b5",
+          "length": 180000
+        },
+        {
+          "path": "rows-diffuse.json.part-04",
+          "sha": "5742469171937ef489774918fe7eba0b1cab99db",
+          "length": 180000
+        },
+        {
+          "path": "rows-diffuse.json.part-05",
+          "sha": "c0af7b3af62c2275a5234a752aa12f5d0eec095e",
+          "length": 180000
+        },
+        {
+          "path": "rows-diffuse.json.part-06",
+          "sha": "bf01d6ea9bae1c474717483119b128130f198366",
+          "length": 180000
+        },
+        {
+          "path": "rows-diffuse.json.part-07",
+          "sha": "84dbfc6ef294cb64ad093f1a52753599a7aa31ca",
+          "length": 180000
+        },
+        {
+          "path": "rows-diffuse.json.part-08",
+          "sha": "677c2348f4865e22389d559dbcdce4582d2b8af7",
+          "length": 180000
+        },
+        {
+          "path": "rows-diffuse.json.part-09",
+          "sha": "b6c98bc9ea4c0295ca5ff1dd22f6e1bf3ec700e7",
+          "length": 103343
+        }
+      ]
+    }
+  },
+  "files": {
+    "README.md": "198553874a4974b0fb892bde64273b3b97e58fb7",
+    "prelock.md": "b7f10093cb2747854a7f53a33d3c7e79b1111104",
+    "result.json": "789d24bb42ddb598ce67e61ec4088e76c285fa18",
+    "official-source.json": "2d92aa4ab95fe5eb2d23bc9de308352e95afd932",
+    "source-receipt.json": "63b64e7664ba3509733db05bd3e2adeff89b8c13",
+    "verify.js": "ccfef31c7d3a4a7b2fdf24944805c472cf12ef28",
+    "census.json": "f57b44fb03f0f6e4c8139384bb39b3cf42f0f028",
+    "input.json.part-01": "37e4cbde77249220e8f521e9f5eeb0e3e554dbab",
+    "input.json.part-00": "bbe9d6ca5671698083a8bd742a006b39debf7e7e",
+    "rows-tight.json.part-01": "dbf97379377b52637bca0df1d0912a15e5eaa5bf",
+    "rows-tight.json.part-02": "a8e4b7a4d965f81b6382a601b24b7deb3cc5e89d",
+    "rows-tight.json.part-03": "e2fef294d98510bb45c028ce4007af2b046be249",
+    "rows-tight.json.part-00": "2b522a6f4606380594ce682e2a58753ec06f1bce",
+    "rows-tight.json.part-04": "ca8c462cf5366bf97f275e0d42b4759e164f34da",
+    "rows-tight.json.part-05": "83ef4500facc76edfffe25870149ad7b42d4d1c5",
+    "rows-tight.json.part-06": "c4f6cc8ff431694be504c3b3b213a77206c7e62b",
+    "rows-tight.json.part-07": "2dbe433b41bd9772afe969b2e9d30c4f2a1eea17",
+    "rows-tight.json.part-09": "e686c9fff9d616cfb2c70b59b1c27c40ae9d0eac",
+    "rows-tight.json.part-08": "ddc0202e4cc11d3731696788a35152558acd9319",
+    "rows-diffuse.json.part-01": "ca5daa9d60981ac87e2316b7747f6782fee6bf5a",
+    "rows-diffuse.json.part-02": "427aef4136642cb42361e0a69119571923506e2c",
+    "rows-diffuse.json.part-00": "a56a1b41bdc8f469955d73e8f1467f0108385cca",
+    "rows-diffuse.json.part-03": "f23e123ab986220d98a6448fcf838c373b82c3b5",
+    "rows-diffuse.json.part-05": "c0af7b3af62c2275a5234a752aa12f5d0eec095e",
+    "rows-diffuse.json.part-06": "bf01d6ea9bae1c474717483119b128130f198366",
+    "rows-diffuse.json.part-07": "84dbfc6ef294cb64ad093f1a52753599a7aa31ca",
+    "rows-diffuse.json.part-04": "5742469171937ef489774918fe7eba0b1cab99db",
+    "rows-diffuse.json.part-08": "677c2348f4865e22389d559dbcdce4582d2b8af7",
+    "rows-diffuse.json.part-09": "b6c98bc9ea4c0295ca5ff1dd22f6e1bf3ec700e7"
+  }
+}
