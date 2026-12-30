@@ -478,7 +478,7 @@ In a finite gas triples are known to matter: at 14 electrons and rs 5, coupled c
 
 **The same formula on a lattice.** The derivation only uses that the kinetic energy of electron i is not additive in the two momenta that it takes up. For any band energy eps(k) the factor G.H becomes
 eps(k+G+H) + eps(k) - eps(k+G) - eps(k+H). On the square lattice with hopping t that is -2t times the sum over both axes of Re[exp(i k_a) (exp(i G_a) - 1) (exp(i H_a) - 1)]. We tested it on the Hubbard model, 16 sites (4x4) with 5 + 5 electrons,
-where all energies are exact sums over all configurations and nothing has to be sampled or fitted (`theory/lattice`). The first state is a pair factor (densities at all distances) times the Fermi sea. In the second one the amplitudes of
+where trial energies are full configuration sums and the pair states are optimized variationally (`theory/lattice`). The first state is a pair factor (densities at all distances) times the Fermi sea. In the second one the amplitudes of
 all pairs of unlike spins are free as well, which is what backflow and lifts of pairs are for. Then the amplitudes of three electrons are set to what the formula makes of the state's own pairs:
 
 | U/t | exact energy (t) | pair factor: above exact | the formula closes | pair factor and free pairs: above exact | the formula closes | at the best strength |
@@ -487,7 +487,9 @@ all pairs of unlike spins are free as well, which is what backflow and lifts of 
 | 4 | -19.580938 | 0.1001 | 8.1% | 0.00631 | **61%** | 64% at 0.83 |
 | 8 | -17.510367 | 0.2318 | 15% | 0.0335 | **29%** | 46% at 0.62 |
 
-So on the lattice too the pairs come first, and once they are right the motion of three electrons is most of what is missing, with the size that the formula gives. The exact triples themselves follow the formula made from the exact pairs with slope 0.99, 0.96 and
+**Prediction and scoring.** The original test grouped pair coefficients by rounded amplitudes from the exact state. That allowed the answer to influence the basis. The revised `energy.py` uses only the eight square symmetries and exchange of the spin labels to construct 28 classes. It reads no checkpoint or target energy. The pair parameters use the trial Hamiltonian, and the triples coefficient stays at one. The best-strength column above is historical and excluded from scoring. An [independent binary64 implementation](https://github.com/jjoshua2/open-problems/tree/3fc4f585c80a5e330a2870c5ae908db4815f8623/research/blind-triples) froze trial energies before reference scoring and recovered 71.87%, 60.97% and 29.22% on these known controls. It improved 10 of 11 additional cases with free pairs. The 3×3 case with five up and five down at U/t=8 got worse. See the [research index](https://github.com/jjoshua2/open-problems/blob/research-index/research/blind-triples/README.md) for all cases.
+
+**Separate diagnostic after scoring.** The exact triples themselves follow the formula made from the exact pairs with slope 0.99, 0.96 and
 0.92 and correlation 0.998, 0.993 and 0.984 at U = 2, 4 and 8 (1,846 triples). The strength of the interaction in it is read off from the pairs (1.85, 3.4 and 5.7 in place of 2, 4 and 8). With the bare U it would be 20% too large at U = 4.
 
 In a program with positions this is one more backflow term, cheap enough for large cells: orbital k at site r_i also gets phi_k(r_i + a) for the four neighbours a, times (t / 2 E3) [(sum_j d_a f_ij)² - sum_j (d_a f_ij)²],
@@ -505,7 +507,10 @@ need to use constant part and motion together.
     python3 motion.py build dump modes.txt state.txt new.txt                                  # new state and its forecast
     ../engine/dump sc 7 7 10 24 24 6 6 6 4,4 state.txt 16000 1 samples.bin                    # samples for the tests of what is left; params.npz: the same state, packed
     python3 rest/two_pairs.py 10 params.npz samples.bin; python3 rest/four.py 10 state.txt params.npz samples.bin; python3 rest/weight.py sc 7 7 10 "24 24 6 6 6 4,4" state.txt samples.bin 2000
-    cd lattice && python3 ed.py 2 4 8 && python3 energy.py 4 -19.580938 && python3 triples.py 4   # the formula in the Hubbard model, a minute each
+    cd lattice
+    for u in 2 4 8; do python3 energy.py "$u"; done > trial.txt   # save predictions first
+    python3 check_prediction.py                                  # optional regression with ED and loading blocked
+    python3 ed.py 2 4 8 && python3 triples.py 4                   # optional reference analysis only
 
 ## Training
 

@@ -4,10 +4,15 @@
 
 First state: pair factor, exp of densities at all distances, times the Fermi sea.  Second state: the amplitudes of all pairs of unlike spins over the sea are free on top of it.  Both are measured as they are and
 with the triples of the formula in place of their own.  Triples of the formula: one electron takes up the momenta of two others, t3 = -(g/N) [t2(first kick) + t2(second kick)] / D3, with the hole terms and the exchange,
-t2: pair amplitudes that the state itself has, g: mean of -N t2 D2 over its pairs, D2 and D3: band energies that two and three electrons gain.  No fitted number."""
+t2: pair amplitudes that the state itself has, g: mean of -N t2 D2 over its pairs, D2 and D3: band energies that two and three electrons gain.  The triples strength is fixed to one."""
 import itertools, sys, time
 import numpy as np
-from ed import *
+# ed.py constructs the lattice and Hamiltonian at import. Its eigensolver is
+# guarded by __main__ and is not part of the trial-state calculation.
+from ed import H, N, det, empty, eps, full, kk, n, occ, reps, sea
+
+if len(sys.argv) != 2:
+    raise SystemExit("Usage: python3 energy.py U")
 
 U = float(sys.argv[1]); t0 = time.time(); mode = lambda q: tuple(np.round(q / np.pi * 2).astype(int) % 4); order = np.concatenate([sea, empty]); e = eps[order]; K = np.array([mode(kk[s]) for s in order]); pos = {tuple(K[a]): a for a in range(N)}
 add = lambda *z: tuple(sum(np.array(q) * s for q, s in z) % 4)
@@ -46,11 +51,11 @@ for it in range(6):
     x += step * min(1, 1 / max(1e-9, abs(step).max()))
     if abs(step).max() < 1e-4: break
 J = np.exp(sum(a * o for a, o in zip(x, O))); P = J * Sea; J /= np.linalg.norm(P); P /= np.linalg.norm(P); EJ = dot(P, H(P, U)); print('U %g  plain sea %.6f, pair factor %.6f (%d rounds, %.0f s)  numbers' % (U, dot(Sea, H(Sea, U)) / dot(Sea, Sea), EJ, it + 1, time.time() - t0), np.round(x, 3), flush=True)
-def report(name, M, W, base):
-    a, b, HM, HW = 1., 0, H(M, U), H(W, U); s = [dot(M, M), dot(M, W), dot(W, W)]; h = [dot(M, HM), dot(M, HW), dot(W, HW)]; en = lambda l: (h[0] + 2 * l * h[1] + l * l * h[2]) / (s[0] + 2 * l * s[1] + l * l * s[2]); ls = np.linspace(-1, 3, 4001); k = en(ls).argmin()
-    print('%-34s energy %.10f; with formula %.10f; gain %.10f; best strength %.2f (diagnostic only)' % (name, en(0), en(1.), en(0)-en(1.), ls[k]), flush=True)
+def report(name, M, W):
+    HM, HW = H(M, U), H(W, U); s = [dot(M, M), dot(M, W), dot(W, W)]; h = [dot(M, HM), dot(M, HW), dot(W, HW)]; en = lambda l: (h[0] + 2 * l * h[1] + l * l * h[2]) / (s[0] + 2 * l * s[1] + l * l * s[2])
+    print('%-34s energy %.10f; with formula %.10f; gain %.10f; opposite sign %.10f' % (name, en(0), en(1.), en(0)-en(1.), en(-1.)), flush=True)
 t2, t3, w0 = project(P); f3, g = formula(t2); print('pair factor: weight of the sea %.3f, strength from its pairs %.3f; its triples against the formula: slope %.3f' % (w0, g, (t3[mask] @ f3[mask]) / (f3[mask] @ f3[mask])))
-report('pair factor', P, J * v3((f3 - t3) * mask), Sea)
+report('pair factor', P, J * v3((f3 - t3) * mask))
 # A single replacement carries no sign under a common permutation of
 # reference and excited columns. The two sea permutation signs cancel.
 def orbit_key(i, a, j, b):
@@ -69,8 +74,8 @@ def orbit_key(i, a, j, b):
 cl = {}
 for x_, y_, i, a, j, b in pairs:
     cl.setdefault(orbit_key(i, a, j, b), []).append((x_, y_))
-assert sum(map(len, cl.values())) == len(pairs)
+assert len(cl) == 28 and sum(map(len, cl.values())) == len(pairs)
 V = []
 for q in cl.values(): t = np.zeros((len(sg), len(sg))); t[tuple(np.array(q).T)] = 1.; V.append(J * v2(t))
 E2, c, _, _ = linear([P] + V); P2 = c[0] * P + sum(a * v for a, v in zip(c[1:], V)); J2 = J / np.linalg.norm(P2) * c[0]; P2 = P2 / np.linalg.norm(P2); t2, t3, w0 = project(P2); f3, g = formula(t2); print('+ free pair amplitudes (%d symmetry classes): strength from its pairs %.3f, %.0f s' % (len(cl), g, time.time() - t0))
-report('pair factor, free pair amplitudes', P2, J2 * v3((f3 - t3) * mask), Sea)
+report('pair factor, free pair amplitudes', P2, J2 * v3((f3 - t3) * mask))
