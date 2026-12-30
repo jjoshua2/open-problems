@@ -1544,3 +1544,7 @@ Actual full fixed4 spinless signed AP8, t=ω=1,g=3/2, E_sep bracket unchanged. I
 ## AP8 PC-91501 M14 class-gap width .000051531676t (December 30 UTC)
 
 Actual full fixed4 spinless signed AP8; exact independently certified E0 [−11.388447703035,−11.388396171360]t, unchanged Esep gives class gap **[0.696789690092,0.696841221768]t**, width .000051531676. Exact full H² moments in entire M15 including 11,938,080 exterior physical states, independently matched. Inherited invariant second pole −11.10. [Proof](research/certified-Holstein-AP8-Temple-centered-M14-trial/RESULT.md). Intermediate pass; 1e-5t still open. No physical first excitation, phase, or external acceptance.
+
+## AP8 PC-91501 five-decimal class-gap width .000002983654t (December 30 UTC)
+
+Full signed fixed4 AP8, E0 [−11.388400250125,−11.388397266472]t and class gap **[.696790785204,.696793768858]t**, width .000002983654, both endpoints round .69679t. Independent all 75,710,250 physical states and exact moments, including complete exterior. [Proof](research/certified-Holstein-AP8-Temple-centered-M16-trial/RESULT.md). User five-decimal goal met, further 1e-7 stretch open. No physical excitation gap, phase or external acceptance.

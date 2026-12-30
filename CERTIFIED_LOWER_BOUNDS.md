@@ -8820,3 +8820,11 @@ Independent full physical expansion of all 34,321,980 states including all 11,93
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Holstein/chain_8_A_f4_w1_g1.5 | -11.388447703035 t total | -11.388447703035 | HOLSTEIN-AP8-INV-TEMPLE-M14-FIXED | ready; independently verified exact full exterior moments and inherited pole |
+
+## AP8 M16 fixed warm trial exact Temple five-decimal refinement (December 30 UTC)
+
+Author one fixed 120-step M16 from sole q14, full independent literal scatter includes all 75,710,250 physical states, 24,227,280 M17 exterior; exact 54 rank moments independently match. Frozen q16 SHA 3b8ac26bc007f7a30eca44c5a1875e439f320d226f44d69dbc674b3ccba312e2. Mean −11.3883972664722124, variance 8.604771110651639e−7, inherited invariant beta −11.10. Ground [−11.388400250125,−11.388397266472]t; class gap [.696790785204,.696793768858]t width .000002983654, 1e-5 gate PASS and 1e-7 stretch NONWIN. [Exact proof and frozen q](research/certified-Holstein-AP8-Temple-centered-M16-trial/RESULT.md). No phase or external acceptance.
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Holstein/chain_8_A_f4_w1_g1.5 | -11.388400250125 t total | -11.388400250125 | HOLSTEIN-AP8-INV-TEMPLE-M16-FIXED | ready; independently verified exact full exterior moments and inherited pole |

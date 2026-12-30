@@ -2728,3 +2728,11 @@ Frozen M14 centered signed integer q14, full exact Rayleigh and independent phys
 | Instance | Physical certified upper | Storage total upper | Witness |
 |---|---:|---:|---|
 | Holstein/chain_8_A_f4_w1_g1.5 | −11.388396171360 t total | −11.388396171360 | Exact fixed M14 q14, [independent audit](research/certified-Holstein-AP8-Temple-centered-M14-trial/independent/AUDIT.md) |
+
+## AP8 M16 fixed warm trial exact upper (December 30 UTC)
+
+Frozen M16 exact integer q16, independent full physical expansion, strict gain ≥.000001095112t over previous rigorous witness. [Proof](research/certified-Holstein-AP8-Temple-centered-M16-trial/RESULT.md). No external acceptance.
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Holstein/chain_8_A_f4_w1_g1.5 | −11.388397266472 t total | −11.388397266472 | Exact fixed M16 q16, [independent audit](research/certified-Holstein-AP8-Temple-centered-M16-trial/independent/AUDIT.md) |

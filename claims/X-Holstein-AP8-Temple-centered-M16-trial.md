@@ -2,7 +2,7 @@
 item: X-Holstein-AP8-Temple-centered-M16-trial
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T10:38Z
 branch: research-index
 index_commit: e8ce0e006aae227a9526897607e63a657cfa6e03
@@ -16,3 +16,5 @@ budget: 2 CPU cores, 30 minutes, 4GiB RSS; preflight census and peak memory, no 
 ---
 
 M14 closed with exact independent validation at e8ce0e00. Correct claim status to done in same new commit; prior actual audit af6a6006d7231b38042e777a7809cc9c492088c01913f317b5c8e320b3054226 flagged only status spelling, otherwise new log OK. No blind overlap. Fixed new M16 only. 
+
+**Done:** independent full literal rank17 moments match. Gap width .000002983654t fulfills five-decimal gate; 1e-7 stretch nonwin. New M18 separate reservation.
