@@ -232,8 +232,13 @@ function build(dim,N,R,cut,symmetry=true){
   }
 // Inserted into gas.js to share its determinant conventions and action.
 // The disconnected product and the connected correction are never fitted.
-  function screened(rs){
-    const {x,l,res}=parent(rs);
+  function screened(rs,resolveHoles=false,bare=false){
+    let {x,l,res}=parent(rs);
+    if(bare){
+      x=vec(nd);x[0]=1;
+      const col=action(x,rs);
+      for(let i=1;i<nd;i++)x[i]=-col[i]/K[i];
+    }
     const amplitudes=new Map(), means=new Map(), shifts=new Map();
     const spin0=i=>i-i%2;
     // Direct matrix element from an up-down pair. Index i maps to a and
@@ -278,18 +283,51 @@ function build(dim,N,R,cut,symmetry=true){
         const f=order.slice(0,3).map(t=>p[t]);
         if(f.some((a,i)=>a%2!==h[i]%2))continue;
         let E3=ek*gap;
-        for(let i=0;i<3;i++)E3+=shift(h[i],f[i]);
+        for(let i=0;i<3&&!bare;i++)E3+=shift(h[i],f[i]);
         for(let i=0;i<3;i++){
           let j=(i+1)%3,k=(i+2)%3;
           const prod=order[3]*Math.sqrt(weight)*x[0]*F(h[i],h[j],f[j])*F(h[i],h[k],f[k]);
           let gh=0;
           for(let t=0;t<dim;t++)gh+=(sites[h[j]>>1][t]-sites[f[j]>>1][t])*(sites[h[k]>>1][t]-sites[f[k]>>1][t]);
-          base[r]+=prod;
-          conn[r]-=prod*(2*ek*gh)/E3;
+          if(!resolveHoles){
+            base[r]+=prod;
+            conn[r]-=prod*(2*ek*gh)/E3;
+            continue;
+          }
+          const a=h[i],b=h[j],c=h[k],B=f[j],C=f[k];
+          const m=which.get(key[a]+key[b]-key[B]),n=which.get(key[a]+key[c]-key[C]);
+          const vg=V(b,B)*rs,vh=V(c,C)*rs;
+          const factor=order[3]*Math.sqrt(weight)*x[0];
+          let u=0,v=0;
+          if(m===undefined||n===undefined){
+            // A path outside the orbital cutoff has exactly zero amplitude.
+            // For the surviving path retain its unsplit numerator.
+            if(m!==undefined)v+=m<N?vg*F(m,c,C):-vh*F(a,b,B);
+            if(n!==undefined)v+=n<N?vh*F(n,b,B):-vg*F(a,c,C);
+          }else if(m>=N&&n>=N){
+            u=F(a,b,B)*F(a,c,C);v=-2*ek*gh*u;
+          }else if(m<N&&n<N){
+            u=-F(m,c,C)*F(n,b,B);v=2*ek*gh*u;
+          }else if(m<N){
+            v=2*ek*gh*vg/vh*F(a,c,C)*F(m,c,C);
+          }else{
+            v=2*ek*gh*vh/vg*F(a,b,B)*F(n,b,B);
+          }
+          base[r]+=factor*u;
+          conn[r]+=factor*v/E3;
         }
       }
     }
     const hf=(kin+pot*rs)/(rs*rs*N);
+    if(bare){
+      // Compare all orbit components with the bare second-order Hamiltonian action.
+      const inVec=vec(size);inVec.set(x);
+      const source=action(inVec,rs);
+      let error=0;
+      for(let k=nd;k<size;k++)error=Math.max(error,Math.abs(base[k]+conn[k]+source[k]/K[k]));
+      check(error<1e-9,"path identity "+error);
+      return error;
+    }
     const energy=v=>hf+dot(v,action(v,rs))/(dot(v,v)*rs*rs*N);
     const doubles=energy(x),product=energy(base);
     const trial=s=>energy(base.map((u,i)=>u+s*conn[i]));
