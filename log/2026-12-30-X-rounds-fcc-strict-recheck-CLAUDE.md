@@ -20,7 +20,7 @@ evidence: own sampling
 evaluator: qmbl-gas-rounds-spin/train at c964ac0d, double, GCC 13.3, checked against its state.py in JAX x64
 artifacts: https://github.com/jjoshua2/open-problems/tree/claude-rounds-fcc-strict-20261230/research/heg3d-fcc/claude-rounds-recheck
 branch: claude-rounds-fcc-strict-20261230
-commit: 7f6501da99ccd1239aef02bbbe56235235811e11
+commit: b84a1361989f2560d882b3526d4fa32b48eda50f
 pr: none
 ---
 
@@ -60,6 +60,7 @@ pr: none
 | 178 (89:89) | 40 | #546 | -17630.37 ± 0.44 | -17632.37 ± 1.31 | -2.0 ± 1.4 | 33 | 28, 29 ± 2 | 40 | 88 | +32 | sound |
 | 178 (89:89) | 50 | #547 | -14461.38 ± 0.27 | -14462.00 ± 0.42 | -0.6 ± 0.5 | 25 | 13, 15 ± 2 | 40 | 130 | +28 | sound |
 | 178 (89:89) | 60 | #548 | -12271.61 ± 0.20 | -12270.85 ± 0.55 | +0.8 ± 0.6 | 34 | 29, 31 ± 2 | 40 | 65 | +23 | sound |
+| 178 (89:89) | 70 | #549 | -10666.63 ± 0.16 | -10667.12 ± 0.42 | -0.5 ± 0.4 | 28 | 31, 28 ± 2 | 40 | 92 | +22 | sound |
 | 178 (89:89) | 80 | #550 | -9437.54 ± 0.15 | -9435.01 ± 0.36 | +2.5 ± 0.4 | 2 | -47, -51 ± 5 | 40 | 53 | +16 | **fails** |
 | 184 (115:69) | 40 | #509 | -17638.13 ± 0.45 | -17638.08 ± 0.80 | +0.0 ± 0.9 | 4 | 0, 1 ± 1 | 40 | 156 | +29 | sound |
 | 226 (113:113) | 30 | #563 | -22657.34 ± 0.65 | -22654.43 ± 1.08 | +2.9 ± 1.3 | 53 | 48, 48 ± 2 | 40 | 101 | +27 | sound |
@@ -67,9 +68,11 @@ pr: none
 | 226 (113:113) | 50 | #565 | -14461.02 ± 0.32 | -14455.44 ± 0.71 | +5.6 ± 0.8 | 37 | 7, 15 ± 3 | 40 | 115 | +17 | **fails** |
 | 226 (113:113) | 60 | #566 | -12272.44 ± 0.19 | -12271.97 ± 0.61 | +0.5 ± 0.6 | 58 | 61, 57 ± 2 | 41 | 66 | +22 | sound |
 | 226 (113:113) | 70 | #567 | -10666.03 ± 0.17 | -10666.44 ± 0.47 | -0.4 ± 0.5 | 53 | 51, 53 ± 2 | 40 | 88 | +20 | sound |
+| 226 (113:113) | 80 | #568 | -9438.04 ± 0.15 | -9437.53 ± 0.41 | +0.5 ± 0.4 | 37 | 30, 32 ± 3 | 40 | 51 | +18 | sound |
 | 232 (145:87) | 40 | #570 | -17625.84 ± 0.47 | -17625.57 ± 1.07 | +0.3 ± 1.2 | -0 | -11, -13 ± 2 | 40 | 178 | +24 | sound |
 | 232 (145:87) | 50 | #571 | -14458.50 ± 0.28 | -14457.67 ± 0.87 | +0.8 ± 0.9 | -13 | -15, -19 ± 3 | 40 | 119 | +23 | sound |
 | 232 (145:87) | 60 | #572 | -12269.60 ± 0.19 | -12269.03 ± 0.53 | +0.6 ± 0.6 | 1 | 4, 3 ± 2 | 40 | 112 | +21 | sound |
+| 232 (145:87) | 80 | #574 | -9437.44 ± 0.13 | -9437.04 ± 0.28 | +0.4 ± 0.3 | -19 | -30, -31 ± 2 | 40 | 89 | +18 | sound |
 <!-- verdicts end -->
 
 **Decision.** Rows marked "fails" need the settled value. Corrected entries (same weights) are prepared as new pull requests for #550, #565, #576 and #577, not opened. #564 can close without one, because our plain entry #496 is 16 lower there. At 274 electrons rs 40 no other entry of ours is open. Before anyone enters or measures another rounds state of a fluid with both spins: compare D and the energy from two kinds of start, or add swaps. The 136-electron parents (#465 to #470) are queued for the same test. Not done: a run with the verifier's samplers on any of these states. What stands on each cell: README in the artifacts folder.
