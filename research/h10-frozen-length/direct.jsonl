@@ -1,0 +1,8 @@
+{"instance": "Hchain/chain_30_O_R3.2_ccpvqz", "full_ao": true, "mode": "direct", "energy": -0.5128563517326593, "err": -3.3306690738754696e-16, "cpu": 1.2188657950000001}
+{"instance": "Hchain/chain_30_O_R3.2_ccpv5z", "full_ao": true, "mode": "direct", "energy": -0.5128256339894522, "err": 1.2212453270876722e-15, "cpu": 1.6840538170000001}
+{"instance": "Hchain/chain_30_O_R3.6_ccpvqz", "full_ao": true, "mode": "direct", "energy": -0.5075177947257337, "err": 8.881784197001252e-16, "cpu": 0.942225829}
+{"instance": "Hchain/chain_30_O_R3.6_ccpv5z", "full_ao": true, "mode": "direct", "energy": -0.5074655600370342, "err": -2.220446049250313e-16, "cpu": 2.176472807}
+{"instance": "Hchain/chain_50_O_R3.2_ccpvqz", "full_ao": true, "mode": "direct", "energy": -0.5124339191689369, "err": -7.771561172376096e-16, "cpu": 4.553277594}
+{"instance": "Hchain/chain_50_O_R3.2_ccpv5z", "full_ao": true, "mode": "direct", "energy": -0.512404783229319, "err": 0.0, "cpu": 4.9767065839999995}
+{"instance": "Hchain/chain_50_O_R3.6_ccpvqz", "full_ao": true, "mode": "direct", "energy": -0.507276096677774, "err": -1.1102230246251565e-16, "cpu": 3.1504239899999997}
+{"instance": "Hchain/chain_50_O_R3.6_ccpv5z", "full_ao": true, "mode": "direct", "energy": -0.507224641783224, "err": -4.440892098500626e-16, "cpu": 7.250082657}
