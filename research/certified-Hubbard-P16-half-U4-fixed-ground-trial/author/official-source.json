@@ -1,0 +1,758 @@
+{
+  "model": "Hubbard",
+  "lattice": "square",
+  "n_sites": 16,
+  "boundary": "P",
+  "params": {
+    "Nf": 8,
+    "U": 4
+  },
+  "instance_id": "Hubbard/square_16_P_8_4",
+  "rows": [
+    {
+      "energy": -13.616,
+      "sigma": 0.006,
+      "energy_variance": null,
+      "dof": 16,
+      "einf": 16,
+      "v_score": null,
+      "method": "AFQMC",
+      "ansatz": null,
+      "method_detail": "Δτ = 0.01",
+      "method_as_published": "AFQMC, sign-problem-free at half filling (tau = 0.01, Trotter error below the statistical error)",
+      "family": "AFQMC / GFMC",
+      "bound_type": "exact",
+      "bound_type_reason": "sign-problem-free AFQMC at half filling on a bipartite lattice; the paper states the results are numerically exact (RULES.md 4)",
+      "reference": "Qin, Shi & Zhang, Benchmark study of the two-dimensional Hubbard model with auxiliary-field quantum Monte Carlo method, Phys. Rev. B 94, 085103 (2016), arXiv:1605.09421",
+      "peer_reviewed": true,
+      "source": "exact-2026-09-15",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-09-15",
+        "method": "arXiv PDF extracted locally with pypdf in layout mode, E rows of Table IV parsed by column position; no LLM transcription",
+        "reported_as": "E = -13.616(6) (total), 4 x 4, U = 4, PBC",
+        "note": "Table IV, \"Total ground state energy (E) ... in the Hubbard model at half-filling, for U = 2, 4, 6, 8 ... for both PBC and PBC-APBC. Statistical errors are on the last digit.\" Row 4 x 4, column U = 4 PBC. Half filling: N_up = N_dn = 8. Cross-checks: the 8 x 8 PBC values at U = 4 and 8 agree with VarBench's own AFQMC exact rows to 1.3 sigma, and the 8 x 8, 10 x 10 and 12 x 12 PBC U = 8 values with the AFQMC references quoted by arXiv:2507.02644 (Table S1) to the printed digits.",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-09-29",
+          "scope": "value",
+          "method": "arXiv:1605.09421v2 PDF, pypdf 6.19.0 layout mode, Table IV parsed by column position; cross-read against the v1 PDF (layout mode) and the v2 arXiv HTML table cells (node); no LLM transcription",
+          "location": "Appendix (Finite-size data at half-filling), Table IV, row 4 x 4 E, column U = 4 PBC, p. 14",
+          "reported_as": "-13.616(6) (total ground state energy, units of t; \"Statistical errors are on the last digit\")",
+          "conversion": "stored as printed (total): energy -13.616; sigma 6 x 1e-3 = 0.006",
+          "note": "Value, sigma, cluster (4 x 4, N = 16), boundary (PBC = periodic both ways), filling (half filling, N_up = N_dn = 8), U = 4, t = 1 and bound_type (sign-free ground-state AFQMC, tau = 0.01, stated numerically exact -> exact (stochastic)) agree with the source; Hamiltonian identical to VarBench's (no constant shift); dof 16 = N_up + N_dn and einf 16 = U N_up N_dn / N; own computation, peer reviewed (PRB 94, 085103). Same cell in v1 PDF, v2 PDF and v2 HTML. Table row check: E - (P + K) = 0.003 (P = 7.370(8), K = -20.989(4), 0.28 sigma). No other row on the instance carries this number (no duplicate). Independent check: the paper's own Table I caption prints the exact 4x4 PBC U = 4 energy -13.62192 (also QMBL's ED row on this instance, quoted via arXiv:2602.03031); the AFQMC value sits 0.0059 = 0.99 sigma above it. The ED row holds the record (RULES 6); no duplicate (different number, different producer).",
+          "source_entry": "VP3-arxiv-1605-09421#21 (qmbl-verify 2026-09-29; reader verification, not in a skeptic's scope; applied by ruling A2, 2026-10-02)"
+        },
+        "journal_read": {
+          "checked_on": "2026-10-15",
+          "scope": "value",
+          "method": "journal PDF (PRB 94, 085103) and arXiv:1605.09421v2 PDF, both pypdf layout mode, Table IV E rows parsed by column position with node; no LLM transcription",
+          "location": "Appendix (Finite-size data at half-filling), Table IV, p. 085103-11, row 4 x 4 E, column U = 4 PBC",
+          "reported_as": "-13.616(6) (total ground-state energy, units of t; \"Statistical errors are on the last digit and are indicated in parenthesis\")",
+          "conversion": "stored as printed (total): energy -13.616; sigma 0.006",
+          "version_read": "published PDF Phys. Rev. B 94, 085103 (2016) (published 4 Aug 2016), sources/journal/prb94-085103.pdf, sha256 3e2a87a9; no Supplemental Material listed on the APS abstract page; compared with arXiv:1605.09421v2 (sources/arxiv-1605.09421/latest.pdf, sha256 227f31f5)",
+          "note": "Journal and arXiv v2 print the same cell (-13.616(6)); no difference between versions. Hamiltonian Eq. (1) H = -t sum (c+c + H.c.) + U sum n_up n_dn, no constant shift (same as VarBench). 4 x 4 square, N = 16, PBC, half filling N_up = N_dn = 8 (spin-balanced, n = 1), U = 4. Sign-free ground-state AFQMC, tau = 0.01 with Trotter error below the statistical error (Sec. II B), stated numerically exact at half filling (Sec. IV) -> exact (stochastic) with sigma. Own computation; peer reviewed, reference string correct. dof 16, einf 16 = U N/4 consistent. No duplicate: no other row on the instance carries this number.",
+          "source_entry": "JP3-arxiv-1605-09421#21"
+        }
+      },
+      "compute": {
+        "parameters": null,
+        "gpu_hours": null,
+        "device": "XSEDE resources (most calculations); Oak Ridge Leadership Computing Facility (earlier calculations); College of William and Mary facilities (acknowledgement only, no machine or processor named)",
+        "n_devices": null,
+        "samples": null,
+        "wall_clock": null,
+        "cpu_core_hours": null,
+        "bond_dimension": null,
+        "iterations": null,
+        "reported_as": "We typically choose tau = 0.01 in this work, with which we have verified that the Trotter error is below the targeted statistical errors. || In this section, we present results at half-filling. As mentioned, the AFQMC results are numerically exact, as the sign problem is absent because of the particle-hole symmetry. We use a combination of the path-integral approach [40] and the random walk approach [25]. || In this work, we use a special form of the generalized Hartree-Fock (GHF) [34] wave function as TWF in the AFQMC calculations. This will increase the computation time by a factor of 2 to 4 in different portions of algorithm, because now the Slater determinant of up and down spin are coupled. || Earlier calculations were carried out at the Oak Ridge Leadership Computing Facility at the Oak Ridge National Laboratory. Most of the calculations were carried out at the Extreme Science and Engineering Discovery Environment (XSEDE), which is supported by National Science Foundation Grant No. ACI-1053575, and the computational facilities at the College of William and Mary.",
+        "source": "Sec. II B (Trotter step); Sec. IV Results at half filling; Sec. III B (GHF trial wave function); Acknowledgments; energies from Appendix Table IV, arXiv:1605.09421 (compute pass 2026-09-16)",
+        "scope": "paper",
+        "confidence": "low",
+        "note": "Half-filling AFQMC data of Appendix Table IV (PBC and PBC-APBC, 4x4 to 16x16, U = 2-8). No walker counts, projection times, sample/block counts, core counts, core-hours or wall-clock are stated anywhere for these runs; the only quantitative method setting is the Trotter step tau = 0.01 (with a tau -> 0 extrapolation used only for the TABC data). The GHF trial-wave-function remark is a relative cost (factor 2-4 in computation time), not an absolute one."
+      }
+    },
+    {
+      "energy": -13.5776,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 16,
+      "einf": 16,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "HB",
+      "method_detail": "K = 1",
+      "method_as_published": "HB K = 1",
+      "family": "backflow / Pfaffian",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Locality-Induced Hierarchical Backflow Wavefunctions for Correlated Fermions, arXiv:2606.00924",
+      "peer_reviewed": false,
+      "source": "sweep-allresults-2026-09-15",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-09-15",
+        "method": "source text of arXiv:2606.00924 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "-0.8486",
+        "note": "Table II, row '4 × 4', column 'U = 4, K = 1' | Same row's quoted QMC value (-0.8510(4)) matches instance exact_per_site -0.851 exactly.",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-09-29",
+          "scope": "value",
+          "method": "arXiv:2606.00924v1 (only version) PDF, pypdf layout mode (sources/2606.00924v1.layout.txt, identical to qmbl sources/2606.00924.txt); every cell re-read in the arXiv HTML v1 tables (parsed with node) and the TeX source main.tex",
+          "location": "Supplemental Material Table II ('Energies per site for the Hubbard model at half-filling under periodic boundary conditions, for U = 2, 4, 6, and 8'), row '4 × 4', column 'U = 4', sub-column 'K = 1'",
+          "reported_as": "−0.8486 (energy per site; caption: 'The energy sampling errors are around 0.0003')",
+          "conversion": "-0.8486 × 16 = -13.5776 (Hubbard stored as total = per site × N)",
+          "note": "Half filling, PBC (caption), U = 4, 4 × 4: instance square_16_P_8_4 (N_up = N_dn = 8). The same row's quoted QMC cell −0.8510(4) is Qin et al.'s PBC total -13.616(6) / 16, stored on this instance as the AFQMC row (-13.616); that fixes per-site units, the U n_up n_dn convention and PBC (not PBC-APBC). The own value lies above it. bound_type variational (VMC + SR, no extrapolation). sigma stays null: the caption's table-wide 'The energy sampling errors are around 0.0003' is not a per-row sigma (2026-09-17, Journal 2026-09-17 and hub). Sz is not stated in the paper; at even electron number any-Sz variational energy bounds the N_up = N_dn instance energy from above.",
+          "source_entry": "VP6-arxiv-2606-00924#28 (qmbl-verify 2026-09-29; reader verification, not in a skeptic's scope; applied by ruling A2, 2026-10-02)"
+        }
+      },
+      "compute": {
+        "parameters": null,
+        "gpu_hours": null,
+        "device": null,
+        "n_devices": null,
+        "samples": 16000,
+        "wall_clock": null,
+        "cpu_core_hours": null,
+        "bond_dimension": null,
+        "iterations": null,
+        "reported_as": "where N_MC is the number of Monte Carlo samples, which is about 16000 in our calculations. Note O_p(s) can be stored trivially on different CPU processors, while still being convenient to iteratively solve the equation. In practice, we add a small diagonal regularization (e.g., eps = 1e-3) to S to ensure numerical stability. [...] where d tau is the step size, which can be tuned from d tau = 0.1 to 0.01.",
+        "source": "Supplemental Material Sec. 3 'Optimization with variational Monte Carlo', arXiv:2606.00924 (compute pass 2026-09-16)",
+        "scope": "paper",
+        "confidence": "medium",
+        "note": "One blanket statement for all VMC calculations in the paper; no device, wall-clock, GPU-hours or iteration count anywhere (Acknowledgment only says 'The computational resources utilized in this work were supported by SCNet Supercomputing Network'; the SR solver text mentions 'different CPU processors'). Parameter count never given as a number: End Matter states the HB parameter count 'scales as z d^2 M N K' with z=5, d=4, M electrons, N sites; not derived here. Sample count is stated as approximate ('about 16000')."
+      }
+    },
+    {
+      "energy": -13.61824,
+      "sigma": 0.00208,
+      "energy_variance": null,
+      "dof": 16,
+      "einf": 16,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "TQS",
+      "method_detail": "",
+      "method_as_published": "TQS",
+      "family": "transformer / ViT",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Yamazaki, Sakata, Konishi & Kawahara, Physics-inspired transformer quantum states via latent imaginary-time evolution, Phys. Rev. Research 8, 033032 (2026), arXiv:2602.03031, doi:10.1103/bjxb-8tsk",
+      "peer_reviewed": "true",
+      "source": "sweep-allresults-2026-09-15",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-09-15",
+        "method": "source text of arXiv:2602.03031 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; adversarial re-read: confirmed",
+        "reported_as": "-0.85114(13)",
+        "note": "Table 7, row 'TQS', column E(U/t=4): -0.85114(13), N_p=11,424. | Same Table 7 as the ED row above; same Hamiltonian/convention, no rescale.",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-09-29",
+          "scope": "value",
+          "method": "arXiv:2602.03031v1 (only version, 2026-02-03; PDF byte-identical to qmbl/sources/2602.03031.pdf): pypdf layout text (sources/2602.03031v1.vp14.layout.txt) and arXiv HTML (sources/2602.03031v1.vp14.html), Supplemental Material Sec. 'Benchmark for Hubbard models', Table VII; no LLM transcription",
+          "location": "SM Table VII, row 'TQS', column E(U/t = 4)",
+          "reported_as": "-0.85114(13) (energy per site, units of t)",
+          "conversion": "-0.85114 x 16 = -13.61824; sigma 13e-5 x 16 = 0.00208",
+          "note": "RECORD row (best variational bound on a solved instance). 4x4 PBC, half filling (Nf = 8 per spin), U/t as instance, per-site convention (Eq. 40 = VarBench form, no shift) and bound_type variational (VMC of a trained NQS, no extrapolation) agree. Own computation, arXiv preprint (Feb 2026), peer_reviewed false correct. The bracketed error is not defined for Table VII (C7); 'best final energy among five independent runs' is the SM's general reporting rule (C6). No other row on the instance carries this number (no duplicate). N_p = 11,424. Sits 0.00368 (1.8 sigma) above the ED -13.62192 and 0.3 sigma below Qin et al.'s AFQMC -13.616(6); not a duplicate of PITQS -0.85113(22), a different network.",
+          "source_entry": "VP14-hubbard-j1j2-heisenberg-tfising#9 (qmbl-verify 2026-09-29)"
+        }
+      },
+      "compute": {
+        "parameters": 11424,
+        "gpu_hours": null,
+        "device": "NVIDIA A100 40GB",
+        "n_devices": 2,
+        "samples": 4096,
+        "wall_clock": null,
+        "cpu_core_hours": null,
+        "bond_dimension": null,
+        "iterations": 10000,
+        "evaluation": {
+          "proposals_per_sample": 32,
+          "local_energy": "all",
+          "complex": false,
+          "sr": {
+            "kind": "minsr"
+          },
+          "code": "NetKet (version not stated)",
+          "jacobian": "complex"
+        },
+        "reported_as": "Supplemental Material, TABLE VII. Energy per site E for the 4×4 Hubbard model at half filling for U/t = 4 and 8 with periodic boundary conditions. N_p denotes the number of variational parameters. ED −0.85137 / −0.52931 (N/A); TQS −0.85114(13) / −0.52909(25), N_p = 11,424; PITQS −0.85113(22) / −0.52919(35), N_p = 4,752. ... For the Hubbard model, we optimized the variational parameters using MinSR with a learning rate of 0.01 and a diagonal shift of 10^−4. We performed 10,000 optimization iterations with 4,096 Monte Carlo samples per iteration. The hyperparameters were set to model dimension d = 16, number of heads n_h = 4, depth L = 4, and imaginary-time step ∆τ = 0.5. [EXPERIMENTAL DETAILS] ... Computations were performed on two NVIDIA A100 GPUs with 40 GB of memory each for models that fit in memory, while larger models were run on two NVIDIA H100 GPUs with 80 GB each. [EXPERIMENTAL DETAILS] ... Table VII summarizes the energies for the 4×4 Hubbard model at half filling with periodic boundary conditions, comparing PITQS and TQS at interaction strengths U/t = 4 and U/t = 8 under identical hyperparameters. [BENCHMARK FOR HUBBARD MODELS] || arXiv:2602.03031 (fermionic decoder): \"For the decoder \\hat{D}_\\theta, we employ a multi-Slater backflow [6, 7] to enforce antisymmetry.\" ... \"W_out ∈ R^{d×(2KN_e)} and b_out ∈ R^{2KN_e}\" ... \"Finally, the decoder outputs the complex log-amplitude corresponding to a real multi-determinant backflow form\" (Eqs. 32-35) || Experimental details: \"the variational energy is estimated from Monte Carlo samples n∼p_θ(n) with p_θ(n)∝|Ψ_θ(n)|^2 ... Our PITQS architectures were implemented in the NetKet library [26, 27]\"; \"For the Hubbard model, we optimized the variational parameters using MinSR with a learning rate of 0.01 and a diagonal shift of 10^-4. We performed 10,000 optimization iterations with 4,096 Monte Carlo samples per iteration. The hyperparameters were set to model dimension d=16, number of heads n_h=4, depth L=4\" || \"\\hat{U}_\\theta(\\beta) is realized by applying a shared Transformer layer with \\hat{V}_\\theta and \\hat{K}_\\theta L times.\" || NetKet netket/sampler/metropolis.py: \"if sweep_size is None: sweep_size = hilbert.size\" || jacobian pass 2026-09-29: arXiv:2602.03031 (sources/2602.03031.txt L372): \"the decoder outputs the complex log-amplitude\" (for Hubbard, of a real multi-determinant backflow); the networks are implemented in NetKet and optimised with MinSR (L391-393, L403-406). A complex output gets NetKet's complex mode by default, and the authors' published script for their J1-J2 runs passes it explicitly (Zenodo 18334851 vmc_calc.py L136-145: VMC_SRt(..., jacobian_mode=\"complex\")); the Hubbard run script is not public (medium). NetKet v3.13.0 netket/jax/_jacobian/default_mode.py L115-133 (a complex output gives the complex mode) and netket/experimental/driver/vmc_srt.py L62-65 (\"if mode == \\\"complex\\\": O_L = jnp.transpose(O_L, (1, 0, 2)).reshape(-1, O_L.shape[-1])\"): the MinSR matrix is (2S) x (2S). || jacobian pass 2026-09-29: arXiv:2602.03031 (sources/2602.03031.txt L372): \"the decoder outputs the complex log-amplitude\" (for Hubbard, of a real multi-determinant backflow); the networks are implemented in NetKet and optimised with MinSR (L391-393, L403-406). A complex output gets NetKet's complex mode by default, and the authors' published script for their J1-J2 runs passes it explicitly (Zenodo 18334851 vmc_calc.py L136-145: VMC_SRt(..., jacobian_mode=\"complex\")); the Hubbard run script is not public (medium). NetKet v3.13.0 netket/jax/_jacobian/default_mode.py L115-133 (a complex output gives the complex mode) and netket/experimental/driver/vmc_srt.py L62-65 (\"if mode == \\\"complex\\\": O_L = jnp.transpose(O_L, (1, 0, 2)).reshape(-1, O_L.shape[-1])\"): the MinSR matrix is (2S) x (2S).",
+        "source": "Supplemental Material: Table VII (Benchmark for Hubbard models); Experimental details (Hubbard paragraph; hardware paragraph), arXiv:2602.03031 (compute pass 2026-09-16) || arXiv:2602.03031 Eqs. (22)-(35), Experimental details, Table VII (qmbl/sources/2602.03031.txt L340-420); https://github.com/netket/netket/blob/v3.13.0/netket/sampler/metropolis.py#L310 (pass 2026-09-27) (compute pass 2026-09-27) (compute pass 2026-09-29) (compute pass 2026-09-29)",
+        "scope": "row",
+        "confidence": "medium",
+        "note": "parameters (11,424), iterations (10,000) and samples (4,096 per iteration) are stated for the 4×4 Hubbard benchmark (both U/t values, identical hyperparameters: d=16, n_h=4, depth L=4, ∆τ=0.5; MinSR lr 0.01, diagonal shift 1e-4). device/n_devices are the paper's blanket statement (two A100 40GB for models that fit in memory, two H100 80GB for larger models); which of the two applied to this small Hubbard run is not said, hence medium confidence. No wall-clock or GPU-hours stated. Fig. 3 (Supplement) reports peak GPU memory and seconds per iteration on two H100s for the J1-J2 ViT models only. || pass 2026-09-27: Not autoregressive: the fermionic TQS/PITQS decoder is a multi-Slater backflow (Eqs. 32-35) sampled by Markov chain from |Psi|^2 in NetKet, so proposals_per_sample = 2N = 32, NetKet's default sweep_size = hilbert.size for 16 sites x 2 spin orbitals (the sampler is not otherwise stated; the ARCH entry's 'ar' is wrong for these rows, verify/agent-C.md §6). local_energy all: NetKet's fermion operator pads to all 4 x bonds terms. sr minsr (MinSR). complex false: real embedding/output matrices and a \"real multi-determinant backflow form\" (complex log-amplitude only for the sign). Not expressible: the K = 4 determinants one decoder pass feeds (det term x4, ~3 % of the forward) and the attention scores (+18 %). Net x1.47 on the stored estimate (agent-C.md). || pass 2026-09-29: evaluation.jacobian \"complex\" (medium confidence), the matrix the code's SR builds (DATA.md). || pass 2026-09-29: evaluation.jacobian \"complex\" (medium confidence), the matrix the code's SR builds (DATA.md)."
+      },
+      "corrections": [
+        {
+          "field": "reference",
+          "to": "Yamazaki, Sakata, Konishi & Kawahara, Physics-inspired transformer quantum states via latent imaginary-time evolution, Phys. Rev. Research 8, 033032 (2026), arXiv:2602.03031, doi:10.1103/bjxb-8tsk",
+          "reported_as": "PHYSICAL REVIEW RESEARCH 8, 033032 (2026) ... Kimihiro Yamazaki, Itsushi Sakata, Takuya Konishi, and Yoshinobu Kawahara ... (Received 4 February 2026; accepted 10 June 2026; published 9 July 2026) DOI: 10.1103/bjxb-8tsk",
+          "location": "journal title page",
+          "version_read": "published PDF Phys. Rev. Research 8, 033032 (2026), doi:10.1103/bjxb-8tsk, sources/journal/prresearch8-033032.pdf, sha256 7c05ab41 (journals.aps.org, node fetch); compared with arXiv:2602.03031v1 (only version; HTML qmbl/sources/2602.03031.html, PDF sha256 e29c6b55): Table VII identical in every cell (ED reference renumbered [1] -> [37])",
+          "conversion": "n/a",
+          "checked_on": "2026-10-15",
+          "reason": "Published since the row was read (scope-pub.json lists it); the stored reference also names no authors. RECORD row. Value check: Table VII row TQS, column E (U/t = 4) prints '−0.851 14(13)' in the journal and in arXiv v1; -0.85114 x 16 = -13.61824; sigma 13e-5 x 16 = 0.00208. 4x4 PBC half filling, per-site units of t, no constant shift, variational; no duplicate on the instance (TQS and PITQS are different networks).",
+          "source_entry": "JP11-j1j2-heisenberg-hubbard#27",
+          "from": "Physics-inspired transformer quantum states via latent imaginary-time evolution, arXiv:2602.03031"
+        },
+        {
+          "field": "peer_reviewed",
+          "to": "true",
+          "reported_as": "PHYSICAL REVIEW RESEARCH 8, 033032 (2026) (Received 4 February 2026; accepted 10 June 2026; published 9 July 2026)",
+          "location": "journal title page",
+          "version_read": "published PDF Phys. Rev. Research 8, 033032 (2026), doi:10.1103/bjxb-8tsk, sources/journal/prresearch8-033032.pdf, sha256 7c05ab41 (journals.aps.org, node fetch); compared with arXiv:2602.03031v1 (only version; HTML qmbl/sources/2602.03031.html, PDF sha256 e29c6b55): Table VII identical in every cell (ED reference renumbered [1] -> [37])",
+          "conversion": "n/a",
+          "checked_on": "2026-10-15",
+          "reason": "Peer-reviewed journal version exists and prints the same Table VII value.",
+          "source_entry": "JP11-j1j2-heisenberg-hubbard#28",
+          "from": false
+        }
+      ]
+    },
+    {
+      "energy": -13.61808,
+      "sigma": 0.00352,
+      "energy_variance": null,
+      "dof": 16,
+      "einf": 16,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "PITQS",
+      "method_detail": "",
+      "method_as_published": "PITQS",
+      "family": "transformer / ViT",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Yamazaki, Sakata, Konishi & Kawahara, Physics-inspired transformer quantum states via latent imaginary-time evolution, Phys. Rev. Research 8, 033032 (2026), arXiv:2602.03031, doi:10.1103/bjxb-8tsk",
+      "peer_reviewed": "true",
+      "source": "sweep-allresults-2026-09-15",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-09-15",
+        "method": "source text of arXiv:2602.03031 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; adversarial re-read: confirmed",
+        "reported_as": "-0.85113(22)",
+        "note": "Table 7, row 'PITQS', column E(U/t=4): -0.85113(22), N_p=4,752. | Same Table 7 as the ED row above; same Hamiltonian/convention, no rescale.",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-09-29",
+          "scope": "value",
+          "method": "arXiv:2602.03031v1 (only version, 2026-02-03; PDF byte-identical to qmbl/sources/2602.03031.pdf): pypdf layout text (sources/2602.03031v1.vp14.layout.txt) and arXiv HTML (sources/2602.03031v1.vp14.html), Supplemental Material Sec. 'Benchmark for Hubbard models', Table VII; no LLM transcription",
+          "location": "SM Table VII, row 'PITQS', column E(U/t = 4)",
+          "reported_as": "-0.85113(22) (energy per site, units of t)",
+          "conversion": "-0.85113 x 16 = -13.61808; sigma 22e-5 x 16 = 0.00352",
+          "note": "4x4 PBC, half filling (Nf = 8 per spin), U/t as instance, per-site convention (Eq. 40 = VarBench form, no shift) and bound_type variational (VMC of a trained NQS, no extrapolation) agree. Own computation, arXiv preprint (Feb 2026), peer_reviewed false correct. The bracketed error is not defined for Table VII (C7); 'best final energy among five independent runs' is the SM's general reporting rule (C6). No other row on the instance carries this number (no duplicate). N_p = 4,752.",
+          "source_entry": "VP14-hubbard-j1j2-heisenberg-tfising#10 (qmbl-verify 2026-09-29; reader verification, not in a skeptic's scope; applied by ruling A2, 2026-10-02)"
+        }
+      },
+      "compute": {
+        "parameters": 4752,
+        "gpu_hours": null,
+        "device": "NVIDIA A100 40GB",
+        "n_devices": 2,
+        "samples": 4096,
+        "wall_clock": null,
+        "cpu_core_hours": null,
+        "bond_dimension": null,
+        "iterations": 10000,
+        "evaluation": {
+          "proposals_per_sample": 32,
+          "local_energy": "all",
+          "complex": false,
+          "reuse": 38.4646,
+          "sr": {
+            "kind": "minsr"
+          },
+          "code": "NetKet (version not stated)",
+          "jacobian": "complex"
+        },
+        "reported_as": "Supplemental Material, TABLE VII. Energy per site E for the 4×4 Hubbard model at half filling for U/t = 4 and 8 with periodic boundary conditions. N_p denotes the number of variational parameters. ED −0.85137 / −0.52931 (N/A); TQS −0.85114(13) / −0.52909(25), N_p = 11,424; PITQS −0.85113(22) / −0.52919(35), N_p = 4,752. ... For the Hubbard model, we optimized the variational parameters using MinSR with a learning rate of 0.01 and a diagonal shift of 10^−4. We performed 10,000 optimization iterations with 4,096 Monte Carlo samples per iteration. The hyperparameters were set to model dimension d = 16, number of heads n_h = 4, depth L = 4, and imaginary-time step ∆τ = 0.5. [EXPERIMENTAL DETAILS] ... Computations were performed on two NVIDIA A100 GPUs with 40 GB of memory each for models that fit in memory, while larger models were run on two NVIDIA H100 GPUs with 80 GB each. [EXPERIMENTAL DETAILS] ... Table VII summarizes the energies for the 4×4 Hubbard model at half filling with periodic boundary conditions, comparing PITQS and TQS at interaction strengths U/t = 4 and U/t = 8 under identical hyperparameters. [BENCHMARK FOR HUBBARD MODELS] || arXiv:2602.03031 (fermionic decoder): \"For the decoder \\hat{D}_\\theta, we employ a multi-Slater backflow [6, 7] to enforce antisymmetry.\" ... \"W_out ∈ R^{d×(2KN_e)} and b_out ∈ R^{2KN_e}\" ... \"Finally, the decoder outputs the complex log-amplitude corresponding to a real multi-determinant backflow form\" (Eqs. 32-35) || Experimental details: \"the variational energy is estimated from Monte Carlo samples n∼p_θ(n) with p_θ(n)∝|Ψ_θ(n)|^2 ... Our PITQS architectures were implemented in the NetKet library [26, 27]\"; \"For the Hubbard model, we optimized the variational parameters using MinSR with a learning rate of 0.01 and a diagonal shift of 10^-4. We performed 10,000 optimization iterations with 4,096 Monte Carlo samples per iteration. The hyperparameters were set to model dimension d=16, number of heads n_h=4, depth L=4\" || \"\\hat{U}_\\theta(\\beta) is realized by applying a shared Transformer layer with \\hat{V}_\\theta and \\hat{K}_\\theta L times.\" || NetKet netket/sampler/metropolis.py: \"if sweep_size is None: sweep_size = hilbert.size\" || jacobian pass 2026-09-29: arXiv:2602.03031 (sources/2602.03031.txt L372): \"the decoder outputs the complex log-amplitude\" (for Hubbard, of a real multi-determinant backflow); the networks are implemented in NetKet and optimised with MinSR (L391-393, L403-406). A complex output gets NetKet's complex mode by default, and the authors' published script for their J1-J2 runs passes it explicitly (Zenodo 18334851 vmc_calc.py L136-145: VMC_SRt(..., jacobian_mode=\"complex\")); the Hubbard run script is not public (medium). NetKet v3.13.0 netket/jax/_jacobian/default_mode.py L115-133 (a complex output gives the complex mode) and netket/experimental/driver/vmc_srt.py L62-65 (\"if mode == \\\"complex\\\": O_L = jnp.transpose(O_L, (1, 0, 2)).reshape(-1, O_L.shape[-1])\"): the MinSR matrix is (2S) x (2S). || jacobian pass 2026-09-29: arXiv:2602.03031 (sources/2602.03031.txt L372): \"the decoder outputs the complex log-amplitude\" (for Hubbard, of a real multi-determinant backflow); the networks are implemented in NetKet and optimised with MinSR (L391-393, L403-406). A complex output gets NetKet's complex mode by default, and the authors' published script for their J1-J2 runs passes it explicitly (Zenodo 18334851 vmc_calc.py L136-145: VMC_SRt(..., jacobian_mode=\"complex\")); the Hubbard run script is not public (medium). NetKet v3.13.0 netket/jax/_jacobian/default_mode.py L115-133 (a complex output gives the complex mode) and netket/experimental/driver/vmc_srt.py L62-65 (\"if mode == \\\"complex\\\": O_L = jnp.transpose(O_L, (1, 0, 2)).reshape(-1, O_L.shape[-1])\"): the MinSR matrix is (2S) x (2S).",
+        "source": "Supplemental Material: Table VII (Benchmark for Hubbard models); Experimental details (Hubbard paragraph; hardware paragraph), arXiv:2602.03031 (compute pass 2026-09-16) || arXiv:2602.03031 Eqs. (22)-(35), Experimental details, Table VII (qmbl/sources/2602.03031.txt L340-420); https://github.com/netket/netket/blob/v3.13.0/netket/sampler/metropolis.py#L310 (pass 2026-09-27) (compute pass 2026-09-27) (compute pass 2026-09-29) (compute pass 2026-09-29)",
+        "scope": "row",
+        "confidence": "medium",
+        "note": "parameters (4,752), iterations (10,000) and samples (4,096 per iteration) are stated for the 4×4 Hubbard benchmark (both U/t values, identical hyperparameters: d=16, n_h=4, depth L=4, ∆τ=0.5; MinSR lr 0.01, diagonal shift 1e-4). device/n_devices are the paper's blanket statement (two A100 40GB for models that fit in memory, two H100 80GB for larger models); which of the two applied to this small Hubbard run is not said, hence medium confidence. No wall-clock or GPU-hours stated. Fig. 3 (Supplement) reports peak GPU memory and seconds per iteration on two H100s for the J1-J2 ViT models only. || pass 2026-09-27: Not autoregressive: the fermionic TQS/PITQS decoder is a multi-Slater backflow (Eqs. 32-35) sampled by Markov chain from |Psi|^2 in NetKet, so proposals_per_sample = 2N = 32, NetKet's default sweep_size = hilbert.size for 16 sites x 2 spin orbitals (the sampler is not otherwise stated; the ARCH entry's 'ar' is wrong for these rows, verify/agent-C.md §6). local_energy all: NetKet's fermion operator pads to all 4 x bonds terms. sr minsr (MinSR). complex false: real embedding/output matrices and a \"real multi-determinant backflow form\" (complex log-amplitude only for the sign). reuse = N x (embedding 320 + L x layer 2224 + decoder 2208) / P = 16 x 11,424 / 4,752 = 38.4646: PITQS applies its one shared layer L = 4 times, so its forward equals TQS's (the SM: computational times \"comparable\"; agent-C.md), while the family reuse N charges the shared layer once. Not expressible: the K = 4 determinants one decoder pass feeds (det term x4, ~3 % of the forward) and the attention scores (+18 %). Net x3.53 on the stored estimate (agent-C.md). || pass 2026-09-29: evaluation.jacobian \"complex\" (medium confidence), the matrix the code's SR builds (DATA.md). || pass 2026-09-29: evaluation.jacobian \"complex\" (medium confidence), the matrix the code's SR builds (DATA.md)."
+      },
+      "corrections": [
+        {
+          "field": "reference",
+          "to": "Yamazaki, Sakata, Konishi & Kawahara, Physics-inspired transformer quantum states via latent imaginary-time evolution, Phys. Rev. Research 8, 033032 (2026), arXiv:2602.03031, doi:10.1103/bjxb-8tsk",
+          "reported_as": "PHYSICAL REVIEW RESEARCH 8, 033032 (2026) ... Kimihiro Yamazaki, Itsushi Sakata, Takuya Konishi, and Yoshinobu Kawahara ... (Received 4 February 2026; accepted 10 June 2026; published 9 July 2026) DOI: 10.1103/bjxb-8tsk",
+          "location": "journal title page",
+          "version_read": "published PDF Phys. Rev. Research 8, 033032 (2026), doi:10.1103/bjxb-8tsk, sources/journal/prresearch8-033032.pdf, sha256 7c05ab41 (journals.aps.org, node fetch); compared with arXiv:2602.03031v1 (only version; HTML qmbl/sources/2602.03031.html, PDF sha256 e29c6b55): Table VII identical in every cell (ED reference renumbered [1] -> [37])",
+          "conversion": "n/a",
+          "checked_on": "2026-10-15",
+          "reason": "Published since the row was read (scope-pub.json lists it); the stored reference also names no authors. Value check: Table VII row PITQS, column E (U/t = 4) prints '−0.851 13(22)' in the journal and in arXiv v1; -0.85113 x 16 = -13.61808; sigma 22e-5 x 16 = 0.00352. 4x4 PBC half filling, per-site units of t, no constant shift, variational; no duplicate on the instance (TQS and PITQS are different networks).",
+          "source_entry": "JP11-j1j2-heisenberg-hubbard#29",
+          "from": "Physics-inspired transformer quantum states via latent imaginary-time evolution, arXiv:2602.03031"
+        },
+        {
+          "field": "peer_reviewed",
+          "to": "true",
+          "reported_as": "PHYSICAL REVIEW RESEARCH 8, 033032 (2026) (Received 4 February 2026; accepted 10 June 2026; published 9 July 2026)",
+          "location": "journal title page",
+          "version_read": "published PDF Phys. Rev. Research 8, 033032 (2026), doi:10.1103/bjxb-8tsk, sources/journal/prresearch8-033032.pdf, sha256 7c05ab41 (journals.aps.org, node fetch); compared with arXiv:2602.03031v1 (only version; HTML qmbl/sources/2602.03031.html, PDF sha256 e29c6b55): Table VII identical in every cell (ED reference renumbered [1] -> [37])",
+          "conversion": "n/a",
+          "checked_on": "2026-10-15",
+          "reason": "Peer-reviewed journal version exists and prints the same Table VII value.",
+          "source_entry": "JP11-j1j2-heisenberg-hubbard#30",
+          "from": false
+        }
+      ],
+      "artifacts": {
+        "code": "https://doi.org/10.5281/zenodo.18334851",
+        "read_from": {
+          "quote": "The implementation source code associated with this work is openly available in Zenodo [23] .",
+          "location": "Phys. Rev. Research journal HTML (fulltext), DATA AVAILABILITY; ref [23] Zenodo doi 10.5281/zenodo.18334851",
+          "checked_on": "2026-10-22",
+          "pass": "passes/code/code-links-2026-10-22.json"
+        }
+      }
+    },
+    {
+      "energy": -13.478,
+      "sigma": 0.002,
+      "energy_variance": null,
+      "dof": 16,
+      "einf": 16,
+      "v_score": null,
+      "method": "CP-AFQMC",
+      "ansatz": "UHF",
+      "method_detail": "spin Hubbard-Stratonovich decomposition",
+      "method_as_published": "AFQMC UHF trial, spin HS, constrained path",
+      "family": "AFQMC / GFMC",
+      "bound_type": "projected",
+      "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+      "reference": "M. Qin, H. Shi & S. Zhang, Benchmark study of the two-dimensional Hubbard model with auxiliary-field quantum Monte Carlo method, Phys. Rev. B 94, 085103 (2016), arXiv:1605.09421",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-11-29",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-29",
+        "method": "source text of arXiv:1605.09421 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "-13.478(2)",
+        "note": "T I 4x4 PBC U=4 half filling | printed TOTAL E / 16; exact -13.62192; constraint bias",
+        "secondary_of": null
+      },
+      "corrections": [
+        {
+          "field": "peer_reviewed",
+          "to": true,
+          "reported_as": "-13.478(2)",
+          "location": "Table I, UHF trial, HS-spin column",
+          "version_read": "arXiv:1605.09421v2 PDF (pypdf layout) + PRB 94, 085103 publisher PDF",
+          "conversion": "total as printed: -13.478; sigma 0.002",
+          "checked_on": "2026-12-01",
+          "reason": "published: Phys. Rev. B 94, 085103 (2016); read the journal version (PRB 94, 085103 publisher PDF); the pass marked every row of this screen false | value check: 4x4 PBC, U = 4, half filling, standard U n_up n_dn; constraint applied deliberately at half filling (paper: 'leads to a bias'), tau -> 0 extrapolated; projected is right; journal identical (energy, lattice, boundary, couplings and bound_type confirmed)",
+          "source_entry": "RP5-heisenberg-j1j2-tfising-heg3d-hubbard#49",
+          "from": false
+        },
+        {
+          "field": "reference",
+          "to": "M. Qin, H. Shi & S. Zhang, Benchmark study of the two-dimensional Hubbard model with auxiliary-field quantum Monte Carlo method, Phys. Rev. B 94, 085103 (2016), arXiv:1605.09421",
+          "reported_as": "-13.478(2)",
+          "location": "Table I, UHF trial, HS-spin column",
+          "version_read": "arXiv:1605.09421v2 PDF (pypdf layout) + PRB 94, 085103 publisher PDF",
+          "conversion": "total as printed: -13.478; sigma 0.002",
+          "checked_on": "2026-12-01",
+          "reason": "bare arXiv id for a published paper; other QMBL rows cite authors, title and journal | value check: 4x4 PBC, U = 4, half filling, standard U n_up n_dn; constraint applied deliberately at half filling (paper: 'leads to a bias'), tau -> 0 extrapolated; projected is right; journal identical (energy, lattice, boundary, couplings and bound_type confirmed)",
+          "source_entry": "RP5-heisenberg-j1j2-tfising-heg3d-hubbard#50",
+          "from": "arXiv:1605.09421"
+        }
+      ]
+    },
+    {
+      "energy": -13.476,
+      "sigma": 0.00096,
+      "energy_variance": null,
+      "dof": 16,
+      "einf": 16,
+      "v_score": null,
+      "method": "CP-AFQMC",
+      "ansatz": "free electron",
+      "method_detail": "",
+      "method_as_published": "CP/FE",
+      "family": "AFQMC / GFMC",
+      "bound_type": "projected",
+      "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+      "reference": "Shi & Zhang, Symmetry in auxiliary-field quantum Monte Carlo calculations, Phys. Rev. B 88, 125132 (2013), arXiv:1307.2147",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-11-30",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-30",
+        "method": "source text of arXiv:1307.2147 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading; convention re-read 2026-11-29: implied",
+        "reported_as": "-0.84225(6)",
+        "note": "T I 4x4 (8,8,4) | implied: Table I caption: \"Computed ground-state energy per site (E/L) from CP ... compared with release-constraint (RC/SYM) and exact diagonalization results. ... The symmetry of the ground state is given in the last column.\" Column header \"(S2, Kx, Ky)\" with entries such as (0,2,2) on 4x4 and (0.75,0,1) on (Sec. I-II (Eq. 1 and text below it); Table I caption and last column; Fig. 4 caption); Normalisation is printed (caption: energy per site E/L, L = number of sites). Boundary is implied: the ground state is labelled by crystal momentum (Kx,Ky) with integer indices that run over the L-point Brillouin zone (Ky=2 on a 4-site side, Ky=1 on a 2-site side), which exists only for a translatio",
+        "secondary_of": null
+      },
+      "corrections": [
+        {
+          "field": "peer_reviewed",
+          "to": true,
+          "reported_as": "-0.84225(6)",
+          "location": "Table I (journal p. 125132-9; arXiv v3 p. 11), row 4 x 4 (8, 8, 4), column CP/FE",
+          "version_read": "Phys. Rev. B 88, 125132 (2013) publisher PDF (journals.aps.org, fetched 2026-12-01) and arXiv:1307.2147v1, v2, v3 PDFs, all pypdf layout + plain mode; Tables I and II identical in all four (v2 and v3 text identical)",
+          "conversion": "-0.84225 x 16 = -13.476; sigma 0.00006 x 16 = 0.00096",
+          "checked_on": "2026-12-01",
+          "reason": "Published: Phys. Rev. B 88, 125132 (2013), DOI 10.1103/PhysRevB.88.125132 (arXiv abs page journal-ref 'Phys. Rev. B 88, 125132 (2013)'; Crossref title 'Symmetry in auxiliary-field quantum Monte Carlo calculations', authors Hao Shi, Shiwei Zhang, issued 2013-09-23). The publisher PDF was read. Value check passed: printed -0.84225(6) per site (E/L, t = 1) in all four versions; -0.84225 x 16 = -13.476; sigma 0.00006 x 16 = 0.00096; stored energy -13.476, sigma 0.00096. 4 x 4 torus, N_up = N_dn = 8, U = 4, t = 1, H = -t sum c+c + U sum n_up n_dn (Eq. 1): the paper's own ED column (-0.85137) equals QMBL's stored torus ED -0.851365926325 per site to its printed digits, which settles boundary, filling and the absence of a constant shift for this row. Row sits 9.12e-3 per site from the stored ED (151.9 sigma). Bound type projected: constrained-path AFQMC, mixed estimate Eq. 16, 'the mixed estimate in Eq. (16) is not variational' (Sec. II B). Method string matches the column header. Own computation.",
+          "source_entry": "RP1-arxiv-1307-2147#42",
+          "from": false
+        },
+        {
+          "field": "reference",
+          "to": "Shi & Zhang, Symmetry in auxiliary-field quantum Monte Carlo calculations, Phys. Rev. B 88, 125132 (2013), arXiv:1307.2147",
+          "reported_as": "-0.84225(6)",
+          "location": "Table I (journal p. 125132-9; arXiv v3 p. 11), row 4 x 4 (8, 8, 4), column CP/FE",
+          "version_read": "Phys. Rev. B 88, 125132 (2013) publisher PDF (journals.aps.org, fetched 2026-12-01) and arXiv:1307.2147v1, v2, v3 PDFs, all pypdf layout + plain mode; Tables I and II identical in all four (v2 and v3 text identical)",
+          "conversion": "-0.84225 x 16 = -13.476; sigma 0.00006 x 16 = 0.00096",
+          "checked_on": "2026-12-01",
+          "reason": "The bare arXiv id omits the journal version; format as the 2026-11-29 journal-reference corrections (authors, title, journal, arXiv id). Title, authors and venue from Crossref 10.1103/PhysRevB.88.125132 (2026-12-01). The instances' VarBench rows already cite the same paper by its APS link.",
+          "source_entry": "RP1-arxiv-1307-2147#43",
+          "from": "arXiv:1307.2147"
+        }
+      ]
+    },
+    {
+      "energy": -13.6224,
+      "sigma": 0.00096,
+      "energy_variance": null,
+      "dof": 16,
+      "einf": 16,
+      "v_score": null,
+      "method": "CP-AFQMC",
+      "ansatz": "S² and K of the ground state",
+      "method_detail": "",
+      "method_as_published": "CP/SYM",
+      "family": "AFQMC / GFMC",
+      "bound_type": "projected",
+      "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+      "reference": "Shi & Zhang, Symmetry in auxiliary-field quantum Monte Carlo calculations, Phys. Rev. B 88, 125132 (2013), arXiv:1307.2147",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-11-30",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-30",
+        "method": "source text of arXiv:1307.2147 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading; convention re-read 2026-11-29: implied",
+        "reported_as": "-0.85140(6)",
+        "note": "T I 4x4 (8,8,4) | implied: Table I caption: \"Computed ground-state energy per site (E/L) from CP ... compared with release-constraint (RC/SYM) and exact diagonalization results. ... The symmetry of the ground state is given in the last column.\" Column header \"(S2, Kx, Ky)\" with entries such as (0,2,2) on 4x4 and (0.75,0,1) on (Sec. I-II (Eq. 1 and text below it); Table I caption and last column; Fig. 4 caption); Normalisation is printed (caption: energy per site E/L, L = number of sites). Boundary is implied: the ground state is labelled by crystal momentum (Kx,Ky) with integer indices that run over the L-point Brillouin zone (Ky=2 on a 4-site side, Ky=1 on a 2-site side), which exists only for a translatio",
+        "secondary_of": null
+      },
+      "corrections": [
+        {
+          "field": "peer_reviewed",
+          "to": true,
+          "reported_as": "-0.85140(6)",
+          "location": "Table I (journal p. 125132-9; arXiv v3 p. 11), row 4 x 4 (8, 8, 4), column CP/SYM",
+          "version_read": "Phys. Rev. B 88, 125132 (2013) publisher PDF (journals.aps.org, fetched 2026-12-01) and arXiv:1307.2147v1, v2, v3 PDFs, all pypdf layout + plain mode; Tables I and II identical in all four (v2 and v3 text identical)",
+          "conversion": "-0.8514 x 16 = -13.6224; sigma 0.00006 x 16 = 0.00096",
+          "checked_on": "2026-12-01",
+          "reason": "Published: Phys. Rev. B 88, 125132 (2013), DOI 10.1103/PhysRevB.88.125132 (arXiv abs page journal-ref 'Phys. Rev. B 88, 125132 (2013)'; Crossref title 'Symmetry in auxiliary-field quantum Monte Carlo calculations', authors Hao Shi, Shiwei Zhang, issued 2013-09-23). The publisher PDF was read. Value check passed: printed -0.85140(6) per site (E/L, t = 1) in all four versions; -0.8514 x 16 = -13.6224; sigma 0.00006 x 16 = 0.00096; stored energy -13.6224, sigma 0.00096. 4 x 4 torus, N_up = N_dn = 8, U = 4, t = 1, H = -t sum c+c + U sum n_up n_dn (Eq. 1): the paper's own ED column (-0.85137) equals QMBL's stored torus ED -0.851365926325 per site to its printed digits, which settles boundary, filling and the absence of a constant shift for this row. Row sits -3.41e-5 per site from the stored ED (-0.6 sigma). Bound type projected: constrained-path AFQMC, mixed estimate Eq. 16, 'the mixed estimate in Eq. (16) is not variational' (Sec. II B). Method string matches the column header. Own computation.",
+          "source_entry": "RP1-arxiv-1307-2147#44",
+          "from": false
+        },
+        {
+          "field": "reference",
+          "to": "Shi & Zhang, Symmetry in auxiliary-field quantum Monte Carlo calculations, Phys. Rev. B 88, 125132 (2013), arXiv:1307.2147",
+          "reported_as": "-0.85140(6)",
+          "location": "Table I (journal p. 125132-9; arXiv v3 p. 11), row 4 x 4 (8, 8, 4), column CP/SYM",
+          "version_read": "Phys. Rev. B 88, 125132 (2013) publisher PDF (journals.aps.org, fetched 2026-12-01) and arXiv:1307.2147v1, v2, v3 PDFs, all pypdf layout + plain mode; Tables I and II identical in all four (v2 and v3 text identical)",
+          "conversion": "-0.8514 x 16 = -13.6224; sigma 0.00006 x 16 = 0.00096",
+          "checked_on": "2026-12-01",
+          "reason": "The bare arXiv id omits the journal version; format as the 2026-11-29 journal-reference corrections (authors, title, journal, arXiv id). Title, authors and venue from Crossref 10.1103/PhysRevB.88.125132 (2026-12-01). The instances' VarBench rows already cite the same paper by its APS link.",
+          "source_entry": "RP1-arxiv-1307-2147#45",
+          "from": "arXiv:1307.2147"
+        }
+      ]
+    },
+    {
+      "energy": -13.62128,
+      "sigma": 0.00096,
+      "energy_variance": null,
+      "dof": 16,
+      "einf": 16,
+      "v_score": null,
+      "method": "CP-AFQMC",
+      "ansatz": "S² and K of the ground state",
+      "method_detail": "constraint release",
+      "method_as_published": "RC/SYM",
+      "family": "AFQMC / GFMC",
+      "bound_type": "projected",
+      "bound_type_reason": "projection (GFMC/fixed-node) on a trial state; not a strict variational bound (assigned during source reading)",
+      "reference": "Shi & Zhang, Symmetry in auxiliary-field quantum Monte Carlo calculations, Phys. Rev. B 88, 125132 (2013), arXiv:1307.2147",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-11-30",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-30",
+        "method": "source text of arXiv:1307.2147 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading; convention re-read 2026-11-29: implied",
+        "reported_as": "-0.85133(6)",
+        "note": "T I 4x4 (8,8,4) | implied: Table I caption: \"Computed ground-state energy per site (E/L) from CP ... compared with release-constraint (RC/SYM) and exact diagonalization results. ... The symmetry of the ground state is given in the last column.\" Column header \"(S2, Kx, Ky)\" with entries such as (0,2,2) on 4x4 and (0.75,0,1) on (Sec. I-II (Eq. 1 and text below it); Table I caption and last column; Fig. 4 caption); Normalisation is printed (caption: energy per site E/L, L = number of sites). Boundary is implied: the ground state is labelled by crystal momentum (Kx,Ky) with integer indices that run over the L-point Brillouin zone (Ky=2 on a 4-site side, Ky=1 on a 2-site side), which exists only for a translatio",
+        "secondary_of": null
+      },
+      "corrections": [
+        {
+          "field": "peer_reviewed",
+          "to": true,
+          "reported_as": "-0.85133(6)",
+          "location": "Table I (journal p. 125132-9; arXiv v3 p. 11), row 4 x 4 (8, 8, 4), column RC/SYM",
+          "version_read": "Phys. Rev. B 88, 125132 (2013) publisher PDF (journals.aps.org, fetched 2026-12-01) and arXiv:1307.2147v1, v2, v3 PDFs, all pypdf layout + plain mode; Tables I and II identical in all four (v2 and v3 text identical)",
+          "conversion": "-0.85133 x 16 = -13.62128; sigma 0.00006 x 16 = 0.00096",
+          "checked_on": "2026-12-01",
+          "reason": "Published: Phys. Rev. B 88, 125132 (2013), DOI 10.1103/PhysRevB.88.125132 (arXiv abs page journal-ref 'Phys. Rev. B 88, 125132 (2013)'; Crossref title 'Symmetry in auxiliary-field quantum Monte Carlo calculations', authors Hao Shi, Shiwei Zhang, issued 2013-09-23). The publisher PDF was read. Value check passed: printed -0.85133(6) per site (E/L, t = 1) in all four versions; -0.85133 x 16 = -13.62128; sigma 0.00006 x 16 = 0.00096; stored energy -13.62128, sigma 0.00096. 4 x 4 torus, N_up = N_dn = 8, U = 4, t = 1, H = -t sum c+c + U sum n_up n_dn (Eq. 1): the paper's own ED column (-0.85137) equals QMBL's stored torus ED -0.851365926325 per site to its printed digits, which settles boundary, filling and the absence of a constant shift for this row. Row sits 3.59e-5 per site from the stored ED (0.6 sigma). Bound type projected: release-constraint (RC) from a CP population, mixed estimator Eq. 17, 'The RC energy will asymptotically converge to the exact ground-state energy. However, it can converge from below or above' (Sec. II C); RULES.md 4 lists constraint-release schemes as projected. Method string matches the column header. Own computation.",
+          "source_entry": "RP1-arxiv-1307-2147#46",
+          "from": false
+        },
+        {
+          "field": "reference",
+          "to": "Shi & Zhang, Symmetry in auxiliary-field quantum Monte Carlo calculations, Phys. Rev. B 88, 125132 (2013), arXiv:1307.2147",
+          "reported_as": "-0.85133(6)",
+          "location": "Table I (journal p. 125132-9; arXiv v3 p. 11), row 4 x 4 (8, 8, 4), column RC/SYM",
+          "version_read": "Phys. Rev. B 88, 125132 (2013) publisher PDF (journals.aps.org, fetched 2026-12-01) and arXiv:1307.2147v1, v2, v3 PDFs, all pypdf layout + plain mode; Tables I and II identical in all four (v2 and v3 text identical)",
+          "conversion": "-0.85133 x 16 = -13.62128; sigma 0.00006 x 16 = 0.00096",
+          "checked_on": "2026-12-01",
+          "reason": "The bare arXiv id omits the journal version; format as the 2026-11-29 journal-reference corrections (authors, title, journal, arXiv id). Title, authors and venue from Crossref 10.1103/PhysRevB.88.125132 (2026-12-01). The instances' VarBench rows already cite the same paper by its APS link.",
+          "source_entry": "RP1-arxiv-1307-2147#47",
+          "from": "arXiv:1307.2147"
+        }
+      ]
+    },
+    {
+      "energy": -13.6219,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 16,
+      "einf": 16,
+      "v_score": null,
+      "method": "ED",
+      "ansatz": null,
+      "method_detail": "ALPS",
+      "method_as_published": "ED (ALPS)",
+      "family": "other",
+      "bound_type": "exact",
+      "bound_type_reason": "numerically exact reference as stated by the source (assigned during source reading)",
+      "reference": "J. S. M. Anderson, M. Nakata, R. Igarashi, K. Fujisawa & M. Yamashita, The second-order reduced density matrix method and the two-dimensional Hubbard model, Comput. Theor. Chem. 1003, 22-27 (2013) (Crossref, doi:10.1016/j.comptc.2012.08.018), arXiv:1207.4847",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-12-01",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-12-01",
+        "method": "source text of arXiv:1207.4847 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading 2026-12-01, journal version 2026-12-03",
+        "reported_as": "-13.6219 (E_ED, total energy, U/t = 4)",
+        "note": "sources/1207.4847.txt (pypdf layout of arxiv.org/pdf/1207.4847) line 600, Table IV, row U/t = 4, column E_ED = -13.6219; caption line 577 'The total energy of the ground state of the 2-dimensional Hubbard model'; lines 453-454 'we also performed the Exact Diagonalization method using ALPS'. arXiv version only; the journal version (Comput. Theor. Chem. 1003, 22) was not read, so admissible but not fully verified (RULES.md 8). Journal version (Comput. Theor. Chem. 1003, 22 (2013), Table 4, column E_ED) prints the same -13.6219 (U/t = 4); Sec. 3: 'the repulsive two-dimensional 4 x 4 Hubbard model with periodic boundary condition', 16 electrons, S^2 = 0 (read 2026-12-03). | Hamiltonian H = -t sum (c+c + h.c.) + U sum n_up n_dn, t = 1, no constant (the QMBL/VarBench form). Lines 436-438: 'the repulsive 2-dimensional 4 x 4 Hubbard model with periodic boundary condition, and using hopping term that is non-zero for nearest neighbors ... The number of electrons in the system is 16 (half-filled) and the total spin of the system being S2 = 0' (so N_up = N_dn = 8); 'we fixed to t = 1'. Source prints the TOTAL energy. eps here = printed total / 16 (exact decimal division by N = 16, per-site eps field of the pass format; precedent: the Robledo Moreno row Hubbard/square_16_P_4_3.6 in sweep-rows-2026-10-16-nqspapers.json); the printed string is in reported_as.",
+        "secondary_of": null
+      }
+    },
+    {
+      "energy": -13.62192,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 16,
+      "einf": 16,
+      "v_score": null,
+      "method": "Exact solution",
+      "ansatz": null,
+      "method_detail": "",
+      "method_as_published": "exact ground-state energy (Table I caption)",
+      "family": "other",
+      "bound_type": "exact",
+      "bound_type_reason": "numerically exact reference as stated by the source (assigned during source reading)",
+      "reference": "Qin, Shi & Zhang, Benchmark study of the two-dimensional Hubbard model with auxiliary-field quantum Monte Carlo method, Phys. Rev. B 94, 085103 (2016), arXiv:1605.09421",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-12-01",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-12-01",
+        "method": "source text of arXiv:1605.09421 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading 2026-12-01",
+        "reported_as": "-13.62192 (total, caption of Table I)",
+        "note": "sources/1605.09421.txt lines 257-262, TABLE I caption: 'Ground state energies are shown for 4x4 with PBC (U = 4) at half-filling. The exact ground state energy is -13.62192.' The caption names no producer. Table IV (line 783, row 4 x 4 E, U = 4 PBC) prints -13.616(6), the AFQMC row already in data/ as TOTAL, not per site x 16. | Hamiltonian H = -t sum (c+c + h.c.) + U sum n_up n_dn, t = 1, no constant (the QMBL/VarBench form). '4x4 with PBC (U = 4) at half-filling' printed; N_up = N_dn = 8 at half filling (n = 1, implied; the paper's AFQMC rows on this instance use the same reading). Total energy: the Table IV caption says 'Total ground state energy (E)' and Table I's -13.62192 sits 5.9e-3 from Table IV's total -13.616(6), so it is a total. eps = -13.62192 / 16 = -0.85137 (decimal division by N = 16, loader multiplies back).",
+        "secondary_of": null
+      }
+    },
+    {
+      "energy": -13.62192,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 16,
+      "einf": 16,
+      "v_score": null,
+      "method": "ED",
+      "ansatz": null,
+      "method_detail": "",
+      "method_as_published": "ED",
+      "family": "other",
+      "bound_type": "exact",
+      "bound_type_reason": "numerically exact reference as stated by the source (assigned during source reading)",
+      "reference": "Shi & Zhang, Symmetry in auxiliary-field quantum Monte Carlo calculations, Phys. Rev. B 88, 125132 (2013), arXiv:1307.2147",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-12-01",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-12-01",
+        "method": "source text of arXiv:1307.2147 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading 2026-12-01, journal version 2026-12-02",
+        "reported_as": "-0.85137",
+        "note": "sources/1307.2147.txt line 743, Table I, row '4 x 4 (8,8,4)', column ED = -0.85137 (caption lines 709-712: 'ground-state energy per site (E/L) ... compared with ... exact diagonalization results'). Re-read in sources/1307.2147-layout.txt (arXiv v3 PDF) line 755: same cell. v1, v2, v3 PDFs print the same. Journal version (Phys. Rev. B 88, 125132 (2013), Table I, p. 9) prints the same cell, -0.85137 (read 2026-12-02). | Hamiltonian H = -t sum (c+c + h.c.) + U sum n_up n_dn, t = 1, no constant (the QMBL/VarBench form). Source Eq. (1) and lines 73-75 'we will use t as units of energy and set t = 1'. Table lists (N_up, N_dn, U) = (8,8,4) on '4 x 4'. Boundary is not stated for this table (periodic is stated only for the 8 x 8 supercell, line 446); implied by the printed numbers: -0.85137 x 16 = -13.62192 is the PBC exact value printed in arXiv:1605.09421 (Table I caption) and -13.6219 is the PBC value of arXiv:1207.4847 (Table IV), so only the periodic reading fits. Energy printed per site; loader multiplies by 16, not applied here.",
+        "secondary_of": null
+      }
+    },
+    {
+      "energy": -13.47648,
+      "sigma": 0.00032,
+      "energy_variance": null,
+      "dof": 16,
+      "einf": 16,
+      "v_score": null,
+      "method": "projector QMC optimisation",
+      "ansatz": "PEPS",
+      "method_detail": "general pairing reference, sampled contraction",
+      "method_as_published": "PEPS (D = 2, general pairing reference, sampled contraction)",
+      "family": "tensor network",
+      "bound_type": "variational",
+      "bound_type_reason": "energy of a variational PEPS state; the tensor contraction is sampled, and Sec. 7.5-7.6 name non-linear biases of the sampling 'which cannot be removed', so the value is not a guaranteed strict bound (assigned during source reading)",
+      "reference": "L. R. Schwarz, Projector Quantum Monte Carlo Methods for Linear and Non-linear Wavefunction Ansatzes, PhD thesis, University of Cambridge (2017), doi:10.17863/CAM.13792",
+      "peer_reviewed": false,
+      "venue_type": "thesis",
+      "source": "sweep-allresults-2026-12-08",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-12-08",
+        "method": "doi:10.17863/CAM.13792: thesis PDF (Apollo repository, fetched over the ETH VPN), text layer of ch. 6 and 7 read end to end; the PRL of ch. 5-6 (PRL 118, 176403) and its supplement show chapter 5-6 results only in a figure; Sonnet reader (2026-12-08) + session read of ch. 6 and 7 in full; Table 6.3 checked against the page image (printed p. 142)",
+        "reported_as": "-0.84228(2)",
+        "note": "Table 7.2, row U/t = 4, column E_PEPS(D = 2); Sec. 7.6: rank-5 PEPS tensors with an optimised general pairing function, optimised by the Projector QMC method with stochastic PEPS contraction; chapter 7 is unpublished ('In preparation') | Table 7.2 caption: 'Ground state energy per site E_PEPS for 2D 4 x 4 Hubbard model on a square lattice at half-filling with periodic boundary conditions and U/t = 2 or U/t = 4 ... All energies are given in Eh/site' (energy unit t); Eq. 4.1 H = -t sum a+a + U sum n_up n_dn",
+        "secondary_of": null
+      },
+      "compute": {
+        "parameters": null,
+        "gpu_hours": null,
+        "device": null,
+        "n_devices": null,
+        "samples": null,
+        "wall_clock": null,
+        "cpu_core_hours": null,
+        "bond_dimension": 2,
+        "iterations": null,
+        "reported_as": "method string: \"PEPS (D = 2, general pairing reference, sampled contraction)\"",
+        "source": "the row's published method string (scripts/method_names.mjs, 2026-09-17)",
+        "scope": "row",
+        "confidence": "high",
+        "note": "Only the numbers the method string states; nothing else about this run's cost is recorded."
+      }
+    },
+    {
+      "energy": -13.5904,
+      "sigma": 0.00064,
+      "energy_variance": null,
+      "dof": 16,
+      "einf": 16,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "Propagator backflow",
+      "method_detail": "uniform unpaired mean-field state, N_c = 5, h = 16",
+      "method_as_published": "PBF, uniform unpaired mean-field, Nc=5, h=16",
+      "family": "backflow / Pfaffian",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Liu & Zhang, Propagator Backflow: Fermionic Wave Functions from Configuration-Conditioned Imaginary-Time Evolution, arXiv:2612.11302",
+      "peer_reviewed": false,
+      "source": "sweep-allresults-2026-12-10",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-12-10",
+        "method": "arXiv:2612.11302: the paper's text (pdftotext of the arXiv PDF and the arXiv HTML), read by two independent readers (qmbl-watch); the printed string found verbatim in the text by script; two independent readings (first reader sonnet, second reader opus, blind to the first value): same printed number and per-site value",
+        "reported_as": "−0.84940(4)",
+        "note": "pdf.txt, p. 15, SII: \"4×4 4 −0.851369 −0.84655(4) −0.84880(4) −0.84903(4) −0.84940(4)\"; second reading: pdf.txt, p. 15, SII: \"4×4            4          −0.851369             −0.84655(4)            −0.84880(4)          −0.84903(4)          −0.84940(4)\" | Same table as paper's exact -0.851369; PBF above exact as expected. | second reading: Paper prints E/t per site; instance stores per-site in units of t. The paper's own exact column for 4×4 U=4 (−0.851369) agrees with catalogue exact −0.851 / best −0.8514. Value is above exact.",
+        "secondary_of": null
+      },
+      "compute": {
+        "parameters": 566,
+        "gpu_hours": null,
+        "device": null,
+        "n_devices": null,
+        "samples": null,
+        "wall_clock": null,
+        "cpu_core_hours": null,
+        "bond_dimension": null,
+        "iterations": null,
+        "reported_as": "method string: \"PBF, uniform unpaired mean-field, Nc=5, h=16\"",
+        "source": "the row's published method string (scripts/method_names.mjs, 2026-09-17)",
+        "scope": "row",
+        "confidence": "high",
+        "note": "Only the numbers the method string states; nothing else about this run's cost is recorded."
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "checked_on": "2026-11-11",
+      "method": "table harvest of cached arXiv sources (match_tables.mjs --all), every matched paper read for this instance",
+      "screened_count": 16,
+      "found": 2,
+      "note": "Only papers whose tables matched the instance by size were read; not a citation screen. Energies from: arXiv:2606.00924, arXiv:2602.03031."
+    },
+    {
+      "checked_on": "2026-11-11",
+      "method": "table harvest of cached arXiv sources (match_tables.mjs --all), every matched paper read for this instance",
+      "screened": [
+        "arXiv:2510.08430",
+        "arXiv:2104.14869"
+      ],
+      "found": 0,
+      "note": "Only papers whose tables matched the instance by size were read; not a citation screen."
+    },
+    {
+      "checked_on": "2026-11-11",
+      "method": "citation screen of ketboard-hubbard: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+      "screened": [
+        "arXiv:2610.30321",
+        "arXiv:2611.04333",
+        "arXiv:2111.10420",
+        "arXiv:2606.00924",
+        "arXiv:2210.05871"
+      ],
+      "found": 1,
+      "note": "5 citing works, 5 on arXiv, 5 fetched; 5 read in full, 0 excluded by a text filter (no energy to four decimals, or no QMBL model named). Energies from: arXiv:2606.00924."
+    },
+    {
+      "checked_on": "2026-11-11",
+      "method": "citation screen of ketboard-spins: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+      "screened": [
+        "arXiv:2304.01996",
+        "arXiv:2611.05174",
+        "arXiv:2602.12998",
+        "arXiv:2602.03031",
+        "arXiv:2606.30464",
+        "arXiv:2603.14425",
+        "arXiv:1902.04057",
+        "arXiv:2206.14307",
+        "arXiv:2002.02973",
+        "arXiv:2110.06390",
+        "arXiv:2002.04613"
+      ],
+      "found": 1,
+      "note": "13 citing works, 13 on arXiv, 13 fetched; 11 read in full, 2 excluded by a text filter (no energy to four decimals, or no QMBL model named). Energies from: arXiv:2602.03031."
+    },
+    {
+      "checked_on": "2026-11-11",
+      "method": "citation screen of ketboardb-spins: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+      "screened": [
+        "arXiv:2510.08430",
+        "arXiv:2104.14869"
+      ],
+      "found": 0,
+      "note": "2 citing works, 2 on arXiv, 2 fetched; 2 read in full, 0 excluded by a text filter (no energy to four decimals, or no QMBL model named)."
+    },
+    {
+      "checked_on": "2026-11-26",
+      "method": "table harvest of cached arXiv sources (match_tables.mjs --all), every matched paper read for this instance",
+      "screened": [
+        "arXiv:2611.26604",
+        "arXiv:2611.16430",
+        "arXiv:2506.08329",
+        "arXiv:2602.02665"
+      ],
+      "found": 0,
+      "note": "Only papers whose tables matched the instance by size were read; not a citation screen."
+    }
+  ]
+}

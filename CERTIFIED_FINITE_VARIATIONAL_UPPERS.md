@@ -2864,3 +2864,11 @@ Exact complete rank5 6,237,090 rounded residual coefficients and all29,627,964 A
 | Instance | Physical certified upper | Storage total upper | Witness |
 |---|---:|---:|---|
 | Holstein/chain_16_A_f8_w1_g1.5 | −22.530571009756 t total | −22.530571009756 | Exact full projected residual Rayleigh, [independent audit](research/certified-Holstein-AP16-M6-full-rank5-residual/independent/AUDIT.md) |
+
+## Literal periodic Hubbard P16 half U4 trial — literal gate NONWIN (December 30 UTC)
+
+Exact periodic U4 full independent physical moments all165,636,900 states and88,517,824 visits. U−13.621854821162, V≤1.02355264e−16, residual≤1.0118e−8. Literal −13.6219 gate misses .000045178838t, exact mean rounds to printed four-decimal ED value; valid U, no lower or accepted score. [Proof](research/certified-Hubbard-P16-half-U4-fixed-ground-trial/RESULT.md).
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Hubbard/square_16_P_8_4 | −0.851365926322625 t/site | −13.621854821162 | Exact full periodic repulsive Rayleigh, [independent audit](research/certified-Hubbard-P16-half-U4-fixed-ground-trial/independent/AUDIT.md) |

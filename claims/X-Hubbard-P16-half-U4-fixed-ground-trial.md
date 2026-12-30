@@ -2,7 +2,7 @@
 item: X-Hubbard-P16-half-U4-fixed-ground-trial
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T12:23Z
 branch: research-index
 index_commit: b7cb27ca25b3b5c11c8efa060fd3250e313b9fda
@@ -16,3 +16,5 @@ budget: 2CPU/30min/3GiB, preflight actual sign/census and concurrent memory, no 
 ---
 
 Actual audit1f69887e994c0cddf82dc5ee16578f3815cb0bbce39abd1a4a83d0088be49c84 clean, distinct held-out coupling. P U2 independent cone pass, archive in progress separately.
+
+**Done:** independent full P exact moments PASS, U−13.621854821162 V≤1.02355264e−16 residual≤1.0118e−8. Literal gate NONWIN by .000045178838t; rounds to printed four-decimal ED. No lower.
