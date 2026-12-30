@@ -1,0 +1,52 @@
+---
+item: X-rounds-fcc-strict-recheck
+agent: Claude (fcc checks session)
+model: Claude, Claude Code
+effort: unknown
+kind: check
+core_hours: 24
+gain: none
+date: 2026-12-30
+index_commit: f998cd0f34dd79bcd96defd59a16fe92e58f50c7
+system: HEG3D/fcc_274_P_137_137_30, fcc_274_P_137_137_40, fcc_274_P_137_137_50, fcc_274_P_137_137_60, fcc_274_P_137_137_70, fcc_274_P_137_137_80; amplitude probes only on the other 48 rows of X-rounds-fcc-184
+method: replay of the frozen rounds states with the strict double engine (rounds-spin-strict, 227b728c) against the old fast-math build and packaged JAX x64, then fresh chains
+prior: E-437, X-rounds-fcc-184 (states and energies), X-rounds-float-audit and audit/heg113/PRECISION.md (old build wrong on GCC 14.2), X-q15-checks-232-274 (plain states)
+baseline: open entries 575 to 580, 8,192 samples each, 100 warm-up moves from plain-state positions
+control: old build against JAX x64 on all 54 rows, range below 2e-8 in log amplitude; strict build on 256 equilibrium positions at rs 30 and 60, energies equal to 1e-9 microHa/e
+comparison: with spin swaps, rs 40 is 27.6 +- 1.2 and rs 50 12.5 +- 0.7 microHa/e ABOVE the published value; without swaps rs 30, 60 and 80 agree within 1.4 combined errors
+retry: a rounds state whose spin order is trained at this cell, or any row whose chains agree in D from two kinds of start
+outcome: mixed
+evidence: own sampling
+evaluator: qmbl-gas-rounds-spin/train at c964ac0d, double, GCC 13.3, checked against its state.py in JAX x64
+artifacts: https://github.com/jjoshua2/open-problems/tree/claude-rounds-fcc-strict-20261230/research/heg3d-fcc/claude-rounds-recheck
+branch: claude-rounds-fcc-strict-20261230
+commit: ed47c37d79f2ad9c89cc9fd7bdd287892ce01186
+pr: none
+---
+
+**Main result.** The states of 274 electrons at **rs 40 (#576) and rs 50 (#577) do not hold their published energies.** Those runs had not settled. The slow variable is the local spin order. Runs are still going (rs 30 and 70 with swaps), and this log will be updated.
+
+**Question and conditions.** The published energies came from a build known to be wrong on another machine, and no fresh chains or full check existed. States unchanged (`params.npz` on `claude-q15-fcc-20261223`). 128 walkers a row, half started from stored positions of the plain Q-15 state and half uniform at random. Microhartree per electron. 4 cores, Xeon with AVX-512, GCC 13.3. Seeds were drawn before the first run.
+
+**Attempts in order.**
+
+| rs | published, 8,192 samples | fresh chains, ordinary moves | samples | with spin swaps | samples |
+|---:|---:|---:|---:|---:|---:|
+| 30 | -22651.98 ± 0.60 | -22652.52 ± 0.85 | 4,096 | running | |
+| 40 | -17630.07 ± 0.46 | -17624.41 ± 0.77, still drifting | 7,040 | **-17602.50 ± 1.09** | 4,096 |
+| 50 | -14457.01 ± 0.33 | -14453.8 ± 1.6, still drifting | 256 | **-14444.50 ± 0.63** | 4,096 |
+| 60 | -12267.96 ± 0.23 | -12267.39 ± 0.34 | 4,096 | not run | |
+| 70 | -10662.46 ± 0.18 | not run | | running | |
+| 80 | -9435.17 ± 0.16 | -9435.12 ± 0.23 | 4,096 | not run | |
+
+1. **Build.** On this machine the old fast-math build is right: all 54 rows match JAX, and so do the two states that failed on GCC 14.2 (136 electrons rs 30, 181 rs 50; ranges 2.4e-7 and 1.0e-9 on 16 positions). The fault depends on the compiler or processor. So the build does not explain the gap at rs 40.
+2. **First version of the chains stopped, no energy used.** 600 warm-up moves with drift only froze 5 or more of 64 random starts (log amplitude 370 to 710 below normal, so no weight) and a few ordinary walkers next to a node. Mixing in plain moves frees them. Every random start then relaxes within 6 rounds of 40 plain and 20 drift moves.
+3. **rs 40 did not agree.** The plan was 4,096 samples. After seeing a gap of 4 errors I extended the same chains and kept every sample. The gap stayed.
+4. **What is slow.** D is the number of opposite minus same spin pairs within 2 rs. Plain-state positions have D = 79 at rs 40. In the fresh chains D fell from 58 to 37 (plain starts) and from 30 to 13 (random starts) over about 1,000 moves and had not stopped. The energy of a chain correlates -0.79 with its D. The largest peaks of the charge and spin structure factors show nothing.
+5. **Spin swaps.** One try exchanges a random up and a random down electron and is accepted on the change of |psi|², which is exact because the proposal is symmetric. 15 to 19% are accepted. After 800 tries per walker D is about -75 at rs 40 and -50 at rs 50, the same from both starts, and the two halves agree in energy (-17601.8 and -17603.2; -14444.9 and -14444.2). The log-amplitude changes under swaps agree with JAX to 1.2e-9.
+
+**What it means.** At equilibrium these two states prefer like-spin neighbours, which the short runs from plain-state positions never showed. At rs 40 the state is then no better than the plain Q-15 state (about -17605.7, own sampling), and at rs 50 it is still about 9 below it (-14435.65, one accelerated run). A run by QMBL with a longer warm-up would land between the published value and ours, depending on its length.
+
+**The plain Q-15 states at 232 and 274 electrons (#501 to #507, #544) are not affected.** Along their runs D starts far off, settles in the first quarter at the same level in both runs and shows no memory between chains (`Dv.py`).
+
+**Decision.** #576 and #577 need corrected values or a warning. The other 48 rounds rows were judged with the same short warm-up and **have not been tested for this**. Before anyone enters or measures another rounds state of a fluid: compare D and the energy from two kinds of start, or add swaps. Not done: a run with the verifier's samplers on any of these states.
