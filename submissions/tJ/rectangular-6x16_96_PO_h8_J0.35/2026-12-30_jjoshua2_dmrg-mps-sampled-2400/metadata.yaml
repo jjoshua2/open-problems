@@ -1,0 +1,27 @@
+system: "DMRG matrix product state, sampled (Claude Code)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Claude"
+harness: "Claude Code"
+instance: "tJ/rectangular-6x16_96_PO_h8_J0.35"
+energy_per_site: -0.5477071487
+sigma_per_site: 0.0000081087
+sigma_method: "autocorrelation"
+samples: 262144
+state:
+  framework: "flax"
+  entry_point: "tj_mps.py:build_model"
+  build: null
+  kernel: "tj_mps.py:make_kernel"
+  code_url: "https://github.com/jjoshua2/qmbl-artifacts/tree/5840adf78d6edda19c9c82dc22d2a247dddcdfed/tj-cylinder-mps"
+  checkpoint_url: "https://github.com/jjoshua2/qmbl-artifacts/releases/download/v2026.12-tj-cylinder-mps-2400/tj616_D2400.msgpack"
+  checkpoint_sha256: "b8ac7de2df6584e8975db6e02e5f729f97c608a3c78dbf4465764e9a5b6475d8"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4-core x86 cloud machine, 16 GB, no GPU"
+  gpu_hours: null
+  cpu_core_hours: 14
+  notes: "DMRG only, without the checks."
+paper: null
+date: "2026-12-30"

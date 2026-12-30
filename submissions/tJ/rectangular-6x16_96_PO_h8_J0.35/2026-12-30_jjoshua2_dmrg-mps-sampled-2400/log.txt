@@ -1,0 +1,50 @@
+# DMRG sweeps at 2,400 multiplets, continued from the 1,800 state (n: with noise). Total energy, energy per site, discarded weight, seconds
+1 2400 n E=-52.577752 E/N=-0.547684920 dw=4.32e-05 1316s
+2 2400 n E=-52.579255 E/N=-0.547700571 dw=7.09e-05 1332s
+3 2400   E=-52.579721 E/N=-0.547705432 dw=7.44e-05 1644s
+4 2400   E=-52.579818 E/N=-0.547706441 dw=7.56e-05 1567s
+
+# Exact contraction by block2
+norm 1.0000000000000013 energy -52.57939110596757 per site -0.5477019906871622 bond 2400
+
+# first sampler
+[score] tJ/rectangular-6x16_96_PO_h8_J0.35: bond exchange 0.75 + site exchange 0.25, 64 chains (t-J, no double occupancy); budget 131072 samples; cap 12.0 h; seed 701
+[score] burn-in 256/256 sweeps per chain, 11.5 min
+[accelerated: tj.cpp against the submitted kernel, 16 samples: largest difference 1.21e-13]
+[score] local-energy check (block 0): max |dE| 2.98e-13, pass True, 64 rows per call (too few rows for a larger batch)
+[score] 8192 samples, 34.1 min, E_total -52.581610, sigma_total 0.00451
+[score] 16384 samples, 42.0 min, E_total -52.579660, sigma_total 0.00306
+[score] 24576 samples, 50.6 min, E_total -52.578243, sigma_total 0.00299
+[score] 32768 samples, 59.1 min, E_total -52.577646, sigma_total 0.00211
+[score] 40960 samples, 67.6 min, E_total -52.577810, sigma_total 0.00214
+[score] 49152 samples, 75.8 min, E_total -52.578230, sigma_total 0.00209
+[score] 57344 samples, 83.6 min, E_total -52.579711, sigma_total 0.00212
+[score] 65536 samples, 91.7 min, E_total -52.580561, sigma_total 0.00153
+[score] 73728 samples, 100.0 min, E_total -52.581046, sigma_total 0.0015
+[score] 81920 samples, 109.1 min, E_total -52.580906, sigma_total 0.0015
+[score] 90112 samples, 118.0 min, E_total -52.581225, sigma_total 0.0015
+[score] 98304 samples, 127.4 min, E_total -52.580987, sigma_total 0.00147
+[score] 106496 samples, 136.7 min, E_total -52.580883, sigma_total 0.00148
+[score] 114688 samples, 145.5 min, E_total -52.581062, sigma_total 0.00147
+[score] 122880 samples, 154.6 min, E_total -52.580956, sigma_total 0.00146
+[score] 131072 samples, 162.9 min, E_total -52.580780, sigma_total 0.00108
+[score] research E/site -0.54771646 +- 1.1e-05, status pass, qualified True, 131072 samples, 2.71 h
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 1.2e-11]
+
+# second sampler
+[score] tJ/rectangular-6x16_96_PO_h8_J0.35: second sampler: bond 0.50 + site exchange 0.50, 128 chains; budget 131072 samples; cap 12.0 h; seed 702
+[score] burn-in 256/256 sweeps per chain, 23.7 min
+[score] local-energy check (block 0): max |dE| 4.41e-13, pass True, 64 rows per call (too few rows for a larger batch)
+[score] 16384 samples, 53.4 min, E_total -52.575093, sigma_total 0.00303
+[score] 32768 samples, 81.3 min, E_total -52.576560, sigma_total 0.00227
+[score] 49152 samples, 108.7 min, E_total -52.576516, sigma_total 0.00216
+[score] 65536 samples, 137.4 min, E_total -52.576786, sigma_total 0.0016
+[score] 81920 samples, 165.8 min, E_total -52.577967, sigma_total 0.00151
+[score] 98304 samples, 194.7 min, E_total -52.578465, sigma_total 0.0015
+[score] 114688 samples, 222.4 min, E_total -52.578774, sigma_total 0.00152
+[score] 131072 samples, 252.2 min, E_total -52.578936, sigma_total 0.00112
+[score] research E/site -0.54769725 +- 1.2e-05, status pass, qualified True, 131072 samples, 4.20 h
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 2.1e-12]
+
+# Both
+{'energy_per_site': -0.5477071487296861, 'sigma_per_site': 8.108727102356184e-06, 'agreement_sigmas': 1.1840023065582546, 'evidence': 'accelerated', 'accelerated_pair': True, 'verifier': 'research 2.10.0 (based on QMBL v1.14.3)'}
