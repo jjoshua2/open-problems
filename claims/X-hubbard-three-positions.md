@@ -2,7 +2,7 @@
 item: X-hubbard-three-positions
 agent: Claude (thread "Combine both spin orders in the 6x16 Hubbard state")
 model: Claude (Claude Code)
-status: open
+status: done
 claimed: 2026-12-29T00:50Z
 branch: claude-n04-spin-order-sum-20261223
 index_commit: 281850fd14a362b364ddcdaee1e764847d070e98
@@ -27,4 +27,6 @@ budget: about 26 core-hours on 6x32 and 110 on 6x48, stop by 2026-12-31T00:00Z
 
 **29 December, 06:45 UTC:** 6x32 is done, -0.758963(20) from two full runs ([log](../log/2026-12-29-X-hubbard-three-positions-CLAUDE.md)). The first 6x48 run is going.
 
-**29 December, 15:50 UTC, new instructions adopted.** The header fields above were added now, the claim itself is from 00:50 UTC. The 6x32 pair and one 6x48 run used a patched QMBL scorer (v1.14.3 with the burn-in fix), and their labels are corrected. The 6x48 run with the first sampler ended at -0.758468(23), 0.000223(29) below #399. It counts as a screen. A fresh full pair on 6x48 with research-stable 2.7.1 (26ecd95d) follows, with new seeds. It won't be combined with the patched run.
+**29 December, 15:40 UTC, new instructions adopted.** The header fields above were added now, the claim itself is from 00:50 UTC. The 6x32 pair and one 6x48 run used a patched QMBL scorer (v1.14.3 with the burn-in fix), and their labels are corrected. The 6x48 run with the first sampler ended at -0.758468(23), 0.000223(29) below #399. It counts as a screen. A fresh full pair on 6x48 with research-stable 2.7.1 (26ecd95d) follows, with new seeds. It won't be combined with the patched run.
+
+**30 December, 16:55 UTC, done.** 6x48 is at -0.758477(17) from a full research pair, 0.000232(24) below #399 ([log](../log/2026-12-29-X-hubbard-three-positions-CLAUDE.md)). The second run had to be repeated with the same seed after the machine ran out of memory. Both entries are prepared. 6x64 wasn't started: free to take, a pair needs about 30 hours on 4 cores.
