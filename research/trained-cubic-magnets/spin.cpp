@@ -121,7 +121,13 @@ extern "C" int init(const char* path) {
     if(!fh)return 1;
     auto read=[&](auto* p,size_t n){return fread(p,sizeof(*p),n,fh)==n;};
     bool ok=read(&N,1)&&(N==64||N==96)&&read(&Lb,1)&&Lb==192&&read(c,4)&&read(I,Lb)&&read(Jj,Lb)
-        &&read(Jc,Lb)&&read(fmat,N*N)&&read(prev,3)&&read(T,Lb)&&fgetc(fh)==EOF;
+        &&read(Jc,Lb)&&read(fmat,N*N)&&read(prev,3)&&read(T,Lb);
+#ifdef PACKED
+    auto start=ftell(fh);
+    ok=ok&&!fseek(fh,0,SEEK_END)&&ftell(fh)-start==long(sizeof(int)+(P+5)*sizeof(double));
+#else
+    ok=ok&&fgetc(fh)==EOF;
+#endif
     fclose(fh);
     if(!ok)return 2;
     int counts[96]={};

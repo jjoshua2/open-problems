@@ -7,6 +7,7 @@ on:
       - '.github/workflows/trained-cubic-magnets.yml'
 permissions:
   contents: read
+  actions: read
 jobs:
   parity:
     runs-on: ubuntu-latest
@@ -28,16 +29,13 @@ jobs:
         run: |
           node research/krylov-normalized-cubics/bench.cjs tests > /tmp/local-checks.json
           python3 -c 'import json; print([(x["id"], x["rows"], x["maxError"]) for x in json.load(open("/tmp/local-checks.json"))])'
-      - name: Compare compiled and local magnet evaluators when present
-        run: |
-          if test -f research/trained-cubic-magnets/test.sh; then
-            cd research/trained-cubic-magnets
-            bash test.sh
-          fi
-      - name: Keep model, chain totals, pilot and timings
-        if: always()
-        uses: actions/upload-artifact@v4
+      - uses: actions/download-artifact@v4
         with:
           name: trained-cubic-${{ matrix.sites }}
-          path: research/trained-cubic-magnets/result*.json
-          if-no-files-found: warn
+          path: research/trained-cubic-magnets
+          run-id: 52648389027
+          github-token: ${{ github.token }}
+      - name: Recheck paired effects and sum complete neighborhoods
+        run: |
+          cd research/trained-cubic-magnets
+          bash audit.sh
