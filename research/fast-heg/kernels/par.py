@@ -116,6 +116,8 @@ def rawpar(P_):
 def kernel(P_): # P_ = PR number
     info=json.load(open(f'{HERE}/../code/{P_}/info.json'));SRC[0]=info['file'];inst=json.load(open(f"/home/claude/qmbl/data/{info['instance']}.json"));p={k:np.asarray(v,float) for k,v in np.load(f"{HERE}/../{info['params']}").items()}
     q=inst['params'];n=int(q['N_up'])+int(q['N_dn']);dim=int(inst['model'][3])
+    if 'ws0' in p and 'pw' in p:
+        from pair2 import Pair2;k=Pair2(inst,p);k.P=None;return info,inst,p,k
     if 'cutoff' in p and inst['model']=='HEG2D' and 'log_change' in open(f"{HERE}/../{info['file']}").read():
         from parflow import flow;P,lib=flow(info,inst,p)
     elif 'node' in p and 'node_ext' not in p:
