@@ -1,0 +1,1 @@
+cd /home/claude/rsr; export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=4 JAX_PLATFORMS=cpu; ../vver/bin/python train_sw.py tr/s40.npz tr/t40.npz --only c,b,cs,bs,u0,cq --iters 11 --nw 256 --moves 10 --plain 8 --burn 10 --clip 0.3 --share 0.4 --memory 0.85 --most 1.2 --quiet 1 --settle 0.6 --swaps 20 --seed 4030
