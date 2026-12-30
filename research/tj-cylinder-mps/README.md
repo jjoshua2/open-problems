@@ -12,6 +12,7 @@ and `log/2026-12-25-X-tj-8x8-sampled-Claude.md` on the branch `research-index`.
 | `tj.cpp`, `tj.py` | the same state in C++, for runs on a CPU |
 | `score_tj.py`, `full.sh` | the official verifier v1.14.3 with the burn-in fix and the C++ state; two seeds, then `combine` |
 | `make_configs.py`, `test_tj.py`, `start.py` | checks: separate numpy contraction, verifier's operator, do random starts reach the state |
+| `density.py` | electron density of a saved DMRG state |
 | `orders/`, `logs/` | chain orders tried on 8x8, and the logs |
 
 Build the C++ part with `g++ -O3 -march=native -ffast-math -fopenmp -shared -fPIC -o libtj.so tj.cpp`.
