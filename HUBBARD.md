@@ -108,7 +108,7 @@ Across [273 small controls](research/hubbard-response-edges/SPIN_SCAN.md), tryin
 | 6x16, summed over stripe shifts | 42+42 | -0.757810(28) | **-0.760047(24)** | [#225](https://github.com/quantum-many-body-leaderboard/open-problems/pull/225) | patched pair, both samplers | [log](log/2026-12-25-X-hubbard-stripe-shift-sum-CLAUDE.md) |
 | 6x32, summed over three stripe positions | 84+84 | -0.7483 | **-0.758963(20)** | [#652](https://github.com/quantum-many-body-leaderboard/open-problems/pull/652) | patched pair, both samplers | [log](log/2026-12-29-X-hubbard-three-positions-CLAUDE.md) |
 | 6x32 | 84+84 | -0.7483 | -0.758635(20) | [#287](https://github.com/quantum-many-body-leaderboard/open-problems/pull/287) | patched pair, both samplers | [log](log/2026-12-24-X-hubbard-response-6x32-CLAUDE.md) |
-| 6x48, summed over three stripe positions | 126+126 | -0.749102(38) | **-0.758477(17)** | not live yet, a new entry is ready | research pair, both samplers | [log](log/2026-12-29-X-hubbard-three-positions-CLAUDE.md) |
+| 6x48, summed over three stripe positions | 126+126 | -0.749102(38) | **-0.758477(17)** | [#692](https://github.com/quantum-many-body-leaderboard/open-problems/pull/692) | research pair, both samplers | [log](log/2026-12-29-X-hubbard-three-positions-CLAUDE.md) |
 | 6x48 | 126+126 | -0.749102(38) | -0.758245(18) | [#399](https://github.com/quantum-many-body-leaderboard/open-problems/pull/399) | patched pair, both samplers | [log](log/2026-12-24-X-hubbard-response-6x48-CLAUDE.md) |
 | 6x64 | 168+168 | -0.7482 | **-0.757965(22)** | [#517](https://github.com/quantum-many-body-leaderboard/open-problems/pull/517) | one patched run, first sampler | [log](log/2026-12-25-X-hubbard-response-6x64-CLAUDE.md) |
 | 8x16 | 56+56 | -0.7568 | **-0.759058(37)** | [#313](https://github.com/quantum-many-body-leaderboard/open-problems/pull/313) | one full run | [log](log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md) |
@@ -117,7 +117,7 @@ Across [273 small controls](research/hubbard-response-edges/SPIN_SCAN.md), tryin
 | 12x16 | 84+84 | -0.7562 | **-0.758165(67)** | [#427](https://github.com/quantum-many-body-leaderboard/open-problems/pull/427) | one short run | [log](log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md) |
 | 16x32 | 224+224 | -0.7507 | **-0.756778(97)** | [#463](https://github.com/quantum-many-body-leaderboard/open-problems/pull/463) | one short run | [log](log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md) |
 
-Older entries of ours are still open on three of these cells, all higher: [#178](https://github.com/quantum-many-body-leaderboard/open-problems/pull/178) (6x32), [#179](https://github.com/quantum-many-body-leaderboard/open-problems/pull/179) (6x48) and [#180](https://github.com/quantum-many-body-leaderboard/open-problems/pull/180) (6x64). On 6x32 a weighted sum of three stripe positions has -0.759009(94) in own sampling, and its full pair hasn't finished ([log](log/2026-12-26-X-hubbard-triple-pair-codex.md)).
+Older entries of ours are still open on three of these cells, all higher: [#178](https://github.com/quantum-many-body-leaderboard/open-problems/pull/178) (6x32), [#179](https://github.com/quantum-many-body-leaderboard/open-problems/pull/179) (6x48) and [#180](https://github.com/quantum-many-body-leaderboard/open-problems/pull/180) (6x64). A pair of the 6x64 state summed over three stripe positions has started and is paused between restarts ([claim](claims/X-hubbard-three-positions-6x64.md)).
 
 ### Other hole densities
 
