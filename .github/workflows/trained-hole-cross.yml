@@ -1,0 +1,52 @@
+name: Independent triples algebra and coefficients
+on:
+  push:
+    branches: [research/trained-hole-triples]
+    paths: ['research/trained-hole-triples/cross.json']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  score:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        cell: [298, 299, 340, 602, 421]
+    env:
+      CELL: ${{ matrix.cell }}
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            research/trained-hole-triples
+            research/blind-triples
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -q numpy==2.2.6
+      - uses: actions/download-artifact@v4
+        with:
+          name: trained-parent-${{ matrix.cell }}
+          path: research/trained-hole-triples/
+          run-id: 52658880514
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: trained-score-${{ matrix.cell }}
+          path: research/trained-hole-triples/coef
+          run-id: 52659379520
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: trained-density-${{ matrix.cell }}
+          path: research/trained-hole-triples/diag
+          run-id: 52659763393
+          github-token: ${{ github.token }}
+      - name: Check finite Hamiltonians and export numerical tensors
+        working-directory: research/trained-hole-triples
+        run: python -u cross.py
