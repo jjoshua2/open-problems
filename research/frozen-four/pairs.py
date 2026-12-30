@@ -3,6 +3,7 @@ import time,sys,tempfile,json
 import numpy as np
 import scipy.linalg as la
 from pyscf import gto,scf,ao2mo
+from radial import translated
 
 N=int(sys.argv[1]); R=float(sys.argv[2]); start=time.time()
 def stamp(k): print(k, time.time()-start, file=sys.stderr, flush=True)
@@ -31,6 +32,7 @@ def molecule(b):
     return mol,norms
 m,_=molecule('ccpvtz')
 mf=scf.RHF(m); mf.conv_tol=1e-10; mf.max_cycle=120
+if N==50 and R!=1.2: mf._eri=translated(m)
 hf=mf.kernel(); assert mf.converged
 stamp("rhf") 
 C=mf.mo_coeff
@@ -49,7 +51,7 @@ def operators(m,L,ao=None):
     err=abs(L.T@m.intor('int1e_ovlp')@L-np.eye(N)).max()
     assert err<1e-7,err
     h=L.T@scf.hf.get_hcore(m)@L
-    if ao is None: ao=m.intor('int2e',aosym='s8')
+    if ao is None: ao=translated(m) if N==50 and R!=1.2 else m.intor('int2e',aosym='s8')
     v=ao2mo.restore(1,ao2mo.incore.full(ao,L),N)
     J=np.einsum('iijj->ij',v); K=np.einsum('ijji->ij',v)
     H=np.zeros((N//2,2,2))
