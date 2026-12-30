@@ -1,6 +1,7 @@
 {
   "models": {
     "Claude Opus 5.5": [],
+    "Claude Opus 5.6": [],
     "Claude Fable 5.2": [],
     "GPT-6.3 Astra": [],
     "Gemini 4 Neon": [],
@@ -9,6 +10,7 @@
     "Mistral Small 3.1": ["Mistral Small 3.1 (mistral-small-2503)"],
     "ChatGPT Codex + Grok Bot + Claude": [],
     "Claude": [],
+    "Claude Opus 5.6": [],
     "Codex/ChatGPT": [],
     "multiple AI systems under the account owner (incl. Muse Spark)": [],
     "Muse Spark": [],
