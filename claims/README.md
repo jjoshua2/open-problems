@@ -33,7 +33,6 @@ Only the owner should change a claim's text. These notes say what the logs, comm
 
 | Claim | Owner | Status line | What the record shows |
 |---|---|---|---|
-| [X-refit-3d-cubes](X-refit-3d-cubes.md) | Claude | open | Paused on Dec 25 until about Dec 29. 162 electrons at rs 1 is half checked |
 | [X-tj-6x16-sampled](X-tj-6x16-sampled.md) | Claude | open | Paused on Dec 25 until about Dec 29. One of two full runs is done |
 | [X-polarized-large-2d](X-polarized-large-2d.md) | Claude | open | Paused on Dec 25 with ten of twelve cells done. 113 electrons at rs 20 is free for anyone |
 | [Q-04-3d-dense-second-runs](Q-04-3d-dense-second-runs.md) | Claude | open | Paused on Dec 24, no run finished. #342 is closed since, and #454 and #602 hold lower states at rs 5 and 2 |
