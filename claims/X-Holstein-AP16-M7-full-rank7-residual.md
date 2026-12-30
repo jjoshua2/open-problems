@@ -2,7 +2,7 @@
 item: X-Holstein-AP16-M7-full-rank7-residual
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T12:28Z
 branch: research-index
 index_commit: e829ff64c859a9f21b7a78e55ed7b654622f77e3
@@ -16,3 +16,5 @@ budget: 2CPU/30min/3.5GiB. Exact rank census/arith bounds/real memory & elapsed 
 ---
 
 Current actual archive audit580f012245264ead61a6ee0002b28182c571be7a4ff7cc61b17850f671bb6c98 clean, design and retrospective exact algebra only. Largest remaining rank error, same support ceiling rank7. Preserve earlier sparse and full rank5 outcomes.
+
+**Done:** independent B7 hash/full rank8 exterior and exact21 bilinears PASS; U−22.541861316752 gain.011290306996 PASS, V=.2744556753933317363 down10.86993% PASS, stretch NONWIN. No lower/rank9.

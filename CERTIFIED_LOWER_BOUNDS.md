@@ -9046,3 +9046,11 @@ Actual P4x4 fixed8+8 U4 source9d1e729b10ddaed35994cdcea60a6a521f531e04. Fixed el
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Hubbard/square_16_P_8_4 | -0.851365932572625 t/site | -13.621854921162 | HUBBARD-P16-HALF-U4-CONE-FP32 | ready; independently verified full periodic matrix residual and all25 PSD blocks |
+
+## Literal periodic P16 half U6 exact matrix cone FP32 enclosure (December 30 UTC)
+
+Actual signed P4x4 fixed8+8 U6 source372f1cb3c524e037476a6f87e48d8a1226704381; fixed attr ell−58.552218091567, PH+48. Independent full C/R all165,636,900 coordinates,88,517,824 visits, exact Frobenius²<.0001 and all25 P C blocks PD with83,784,796 lookups. Exact L−10.552218091567 and prior U−10.552217991567, width1e−7 unique FP32. Printed ED−10.552208 higher by9.991567µt, cause unestablished. No pole, ground equality, phase or official score. [Proof](research/certified-Hubbard-P16-half-U6-cone-FP32/RESULT.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Hubbard/square_16_P_8_6 | -0.6595136307229375 t/site | -10.552218091567 | HUBBARD-P16-HALF-U6-CONE-FP32 | ready; independently verified complete P matrix residual and all25 PSD blocks |

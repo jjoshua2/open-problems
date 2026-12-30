@@ -2,7 +2,7 @@
 item: X-Hubbard-P16-half-U6-cone-FP32
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T12:40Z
 branch: research-index
 index_commit: fea46bb7afa0e236ce2e657de94f698165681dc1
@@ -16,3 +16,5 @@ budget: 2CPU/30min/3GiB, preflight concurrent memory/overflow, no full dense mat
 ---
 
 Actual audit17bb5b4542d6cc77fb4198f83660df7f4131472971d6e5d35945117e17ef3ee4 clean. Frozen P U6 trial peer manifest7b3047771e294268a3d8af2c56c577dc8cd5cfc86a420c046a4ef10e27714b24. Archive exact U with claim. No scan.
+
+**Done:** independent complete literal P U6 residual + all25 C exact PSD PASS [−10.552218091567,−10.552217991567] width1e−7, unique FP32. Entire interval below printed ED, cause unknown.

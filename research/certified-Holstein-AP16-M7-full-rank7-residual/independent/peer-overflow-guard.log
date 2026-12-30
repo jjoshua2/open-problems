@@ -1,0 +1,1 @@
+audit: audit.cpp:149: main()::<lambda(int, int, X, X, uint64_t)>: Assertion `!__builtin_mul_overflow(au,av,&pv)' failed.

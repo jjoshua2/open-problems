@@ -1,0 +1,1 @@
+Independent checker interrupted during initial setup before scoring; fixed reading Q parent lines4–6 rather than sparse parent lines1–3 and explicitly widened GMP g1 factor. No scientific candidate or frozen source altered.

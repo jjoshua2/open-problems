@@ -2880,3 +2880,11 @@ Actual periodic U6 exact full signed Rayleigh independently verified all165,636,
 | Instance | Physical certified upper | Storage total upper | Witness |
 |---|---:|---:|---|
 | Hubbard/square_16_P_8_6 | −0.6595136244729375 t/site | −10.552217991567 | Exact full periodic repulsive Rayleigh, [independent audit](research/certified-Hubbard-P16-half-U6-fixed-ground-trial/independent/AUDIT.md) |
+
+## AP16 full rank7 projected residual — independently verified double PASS (December 30 UTC)
+
+All68,596,440 exact B7 entries and full rank8 exterior 197,216,213 orbits/6,310,341,180 configurations; complete exact21 bilinears and sparse overlap independently matched. U−22.541861316752t gain.011290306996 PASS; V .2744556753933317363 down10.86993% PASS, stretch25% NONWIN. No rank9, lower or phase/official score. [Proof](research/certified-Holstein-AP16-M7-full-rank7-residual/RESULT.md).
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Holstein/chain_16_A_f8_w1_g1.5 | −22.541861316752 t total | −22.541861316752 | Exact full rank7 projection, [independent audit](research/certified-Holstein-AP16-M7-full-rank7-residual/independent/AUDIT.md) |
