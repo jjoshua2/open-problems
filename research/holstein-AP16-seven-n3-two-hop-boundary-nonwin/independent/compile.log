@@ -1,0 +1,28 @@
+audit.cpp: In constructor ‘Sha::Sha()’:
+audit.cpp:16:53: warning: ‘int SHA256_Init(SHA256_CTX*)’ is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+   16 | struct Sha{SHA256_CTX c;string buf;Sha(){SHA256_Init(&c);buf.reserve(1<<20);}void add(string s){buf+=s;if(buf.size()>=1<<20){SHA256_Update(&c,buf.data(),buf.size());buf.clear();}}string finish(){SHA256_Update(&c,buf.data(),buf.size());unsigned char h[32];SHA256_Final(h,&c);string s;const char*d="0123456789abcdef";for(auto v:h){s+=d[v>>4];s+=d[v&15];}return s;}};
+      |                                          ~~~~~~~~~~~^~~~
+In file included from audit.cpp:3:
+/usr/include/openssl/sha.h:73:27: note: declared here
+   73 | OSSL_DEPRECATEDIN_3_0 int SHA256_Init(SHA256_CTX *c);
+      |                           ^~~~~~~~~~~
+audit.cpp: In member function ‘void Sha::add(std::string)’:
+audit.cpp:16:139: warning: ‘int SHA256_Update(SHA256_CTX*, const void*, size_t)’ is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+   16 | struct Sha{SHA256_CTX c;string buf;Sha(){SHA256_Init(&c);buf.reserve(1<<20);}void add(string s){buf+=s;if(buf.size()>=1<<20){SHA256_Update(&c,buf.data(),buf.size());buf.clear();}}string finish(){SHA256_Update(&c,buf.data(),buf.size());unsigned char h[32];SHA256_Final(h,&c);string s;const char*d="0123456789abcdef";for(auto v:h){s+=d[v>>4];s+=d[v&15];}return s;}};
+      |                                                                                                                              ~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/openssl/sha.h:74:27: note: declared here
+   74 | OSSL_DEPRECATEDIN_3_0 int SHA256_Update(SHA256_CTX *c,
+      |                           ^~~~~~~~~~~~~
+audit.cpp: In member function ‘std::string Sha::finish()’:
+audit.cpp:16:209: warning: ‘int SHA256_Update(SHA256_CTX*, const void*, size_t)’ is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+   16 | struct Sha{SHA256_CTX c;string buf;Sha(){SHA256_Init(&c);buf.reserve(1<<20);}void add(string s){buf+=s;if(buf.size()>=1<<20){SHA256_Update(&c,buf.data(),buf.size());buf.clear();}}string finish(){SHA256_Update(&c,buf.data(),buf.size());unsigned char h[32];SHA256_Final(h,&c);string s;const char*d="0123456789abcdef";for(auto v:h){s+=d[v>>4];s+=d[v&15];}return s;}};
+      |                                                                                                                                                                                                    ~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/openssl/sha.h:74:27: note: declared here
+   74 | OSSL_DEPRECATEDIN_3_0 int SHA256_Update(SHA256_CTX *c,
+      |                           ^~~~~~~~~~~~~
+audit.cpp:16:268: warning: ‘int SHA256_Final(unsigned char*, SHA256_CTX*)’ is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+   16 | struct Sha{SHA256_CTX c;string buf;Sha(){SHA256_Init(&c);buf.reserve(1<<20);}void add(string s){buf+=s;if(buf.size()>=1<<20){SHA256_Update(&c,buf.data(),buf.size());buf.clear();}}string finish(){SHA256_Update(&c,buf.data(),buf.size());unsigned char h[32];SHA256_Final(h,&c);string s;const char*d="0123456789abcdef";for(auto v:h){s+=d[v>>4];s+=d[v&15];}return s;}};
+      |                                                                                                                                                                                                                                                                ~~~~~~~~~~~~^~~~~~
+/usr/include/openssl/sha.h:76:27: note: declared here
+   76 | OSSL_DEPRECATEDIN_3_0 int SHA256_Final(unsigned char *md, SHA256_CTX *c);
+      |                           ^~~~~~~~~~~~

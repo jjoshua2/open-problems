@@ -2,7 +2,7 @@
 item: X-Holstein-AP16-seven-window-n3-two-hop-boundary-buffer
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T16:49Z
 branch: research-index
 index_commit: 4f50290ed11a482f55cb0607fc46438d39ceeab5
@@ -16,3 +16,5 @@ budget: 2CPU/30min/3.5GiB hard; aggregate available≥512MiB; independent replay
 ---
 
 Actual preclaim audit ca62646b5062edf2cb3eb542a992eed232a2f2c6ff185126a456e836aa874db1 clean, AP16 not untouched or QDot-overlapping. Prior independently closed in same commit. User authorized ~2h work and logging. No scored candidate yet.
+
+Independent finite PASS, infinite NONWIN, all18 strict negative boundary rows. [Result](../research/holstein-AP16-seven-n3-two-hop-boundary-nonwin/RESULT.md). No change to global bound.
