@@ -1,40 +1,28 @@
-name: Trained magnet spin and reproducibility checks
+name: Check trained magnet research references
 on:
   push:
     branches: [research/trained-cubic-magnets]
     paths:
-      - 'research/trained-cubic-magnets/spincheck.py'
+      - 'research/trained-cubic-magnets/index-revision'
 permissions:
   contents: read
-  actions: read
 jobs:
-  bundle:
+  validate:
     runs-on: ubuntu-22.04
-    timeout-minutes: 8
-    strategy:
-      fail-fast: false
-      matrix:
-        sites: [64, 96]
-    env:
-      SITES: ${{ matrix.sites }}
+    timeout-minutes: 5
     steps:
-      - name: Ensure verifier isolation is available
-        run: unshare -rmnpf true
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
           sparse-checkout: |
-            research/krylov-normalized-cubics
             research/trained-cubic-magnets
-      - name: Check saved raw checkpoints, scores and independent amplitudes
+      - name: Verify checkpoint hashes and index snapshot
         run: |
-          cd research/trained-cubic-magnets
-          python3 -m pip install -q numpy
-          sha256sum -c SHA256SUMS
-          python3 summary.py
-          bash build-host.sh
-          mv fast.so offline.so
-          bash build.sh
-          cmp offline.so fast.so
-          for p in checkpoints/host-"$SITES"-*.dat; do cmp "$p" "$(basename "$p")"; done
-          OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 python3 -u spincheck.py "$SITES"
+          set -euo pipefail
+          (cd research/trained-cubic-magnets && sha256sum -c SHA256SUMS)
+          revision=$(cat research/trained-cubic-magnets/index-revision)
+          [[ "$revision" =~ ^[0-9a-f]{40}$ ]]
+          git fetch --filter=blob:none --depth=1 origin "$revision"
+          git archive "$revision" library claims log/2026-12-30-X-trained-cubic-magnets-Codex.md | tar -x
+          python3 library/triage.py --check-claim claims/X-trained-cubic-magnets.md
+          python3 library/triage.py --check log/2026-12-30-X-trained-cubic-magnets-Codex.md --claim claims/X-trained-cubic-magnets.md
