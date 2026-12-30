@@ -2,7 +2,7 @@
 item: X-Holstein-AP8-exterior-resolvent-residual
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T10:11Z
 branch: research-index
 index_commit: 28b00541ac14e5fe47729615983cbf4888e681d3
@@ -16,3 +16,5 @@ budget: 2 CPU cores, initial 20 minutes, max 2.5 GiB RSS, no rank/target sweeps 
 ---
 
 **Overlap check.** All earlier AP8 energy claims closed. Actual startup and audit at 28b00541ac14e5fe47729615983cbf4888e681d3 clean (audit f7693041ea6a04299113e78261a6a91bbd35b7f354752c62a48b43cf37dd0ac7). User explicitly requested routes 2 and 3 first after PC-91501 acceptance. This is route 2 only; separate variance/pole lane does not share computation or trial refits. Preserve blind trials, exact prior comparisons, and existing entries. No outcome before prelocked method.
+
+**Progress 2026-12-30 10:20 UTC.** Independent exact audit completed. Prelocked θ=1/8,c=.9, signed compression and Cauchy splitting. Full rank789 Gram and D' positive; new min numeric −.0166492 vs prior −.0135700. Independent exact alternate rational block norms/direct scalar directed witness, all controls. Scoped comparator nonwin not physical impossibility. No refits or target/rank scans. [Final log](../log/2026-12-30-X-Holstein-AP8-exterior-resolvent-residual-Dot.md).

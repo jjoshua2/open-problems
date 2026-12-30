@@ -2,7 +2,7 @@
 item: X-Holstein-AP8-ground-variance-pole
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T10:11Z
 branch: research-index
 index_commit: 28b00541ac14e5fe47729615983cbf4888e681d3
@@ -16,3 +16,5 @@ budget: 2 CPU cores, initial 20 minutes, max 2.5 GiB RSS, fixed M10 trial, no re
 ---
 
 **Overlap check.** All prior AP8 energy claims closed; actual startup/audit 28b00541ac14e5fe47729615983cbf4888e681d3 clean, SHA f7693041ea6a04299113e78261a6a91bbd35b7f354752c62a48b43cf37dd0ac7. User selected route 3 in parallel with a distinct exterior inverse lane; no shared fitting or duplicated physical proof. Ground-sector identity must be proved/reused with exact provenance. Preserve blind trials.
+
+**Progress 2026-12-30 10:20 UTC.** Independent exact audit completed. Author exact variance .0021081555152592476; prelocked beta -11.177345839943; rank-one lift certified margin .0146193618927; independent full scatter/alternate banks and different dyadic factor margin .007049367749799893. Exact Temple floor -11.398161391492, U unchanged. Class gap [0.696554910225,0.706554910225]t. All timestamps and checks archived. Meets target PC-91501; no external solution acceptance or new phase/physical excitation gap. [Final log](../log/2026-12-30-X-Holstein-AP8-ground-variance-pole-Dot.md).
