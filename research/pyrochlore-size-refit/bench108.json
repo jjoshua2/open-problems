@@ -1,0 +1,9 @@
+{
+  "cpu": 8.264030621,
+  "wall": 4.452078786999664,
+  "threads": 4,
+  "sweeps": 3,
+  "paths": 4096,
+  "guide_cpu_per_sweep": 2.7546768736666665,
+  "guide_hours_at_four_cores": 0.783552532954074
+}

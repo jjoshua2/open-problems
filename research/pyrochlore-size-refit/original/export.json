@@ -1,0 +1,26 @@
+[
+ {
+  "n": 96,
+  "bonds": 288,
+  "geometry": "Heisenberg/pyrochlore-2x2x6_96_P",
+  "old_row": -0.4917,
+  "checkpoint": "fbe671473ae4fb5f7e9309f849dc5e7a3fec3cc7da9723d82e7510add243a5d9",
+  "reference_rows": 256,
+  "max_error": 6.799553309076082e-07,
+  "repeat_and_permutation": true,
+  "cpu_per_row": 0.00013617843127441406,
+  "wall8192": 0.824663173999852
+ },
+ {
+  "n": 108,
+  "bonds": 324,
+  "geometry": "Heisenberg/pyrochlore-3x3x3_108_P",
+  "old_row": -0.4871,
+  "checkpoint": "c17ed0821bb3d579c587817223556921095900e02a5bebd6a84113fde87e7189",
+  "reference_rows": 254,
+  "max_error": 9.448683568661279e-09,
+  "repeat_and_permutation": true,
+  "cpu_per_row": 0.00016146614038085936,
+  "wall8192": 1.037324930000068
+ }
+]

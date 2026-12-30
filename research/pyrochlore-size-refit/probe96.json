@@ -1,0 +1,26 @@
+{
+ "instance_id": "Heisenberg/pyrochlore-2x2x6_96_P",
+ "instance_sha256": "da5128cfd79b1e0f164fd6ccf16327ce9b2be44b924ed6f89ad24a72650e03a3",
+ "verifier": "research 2.10.0 (based on QMBL v1.14.3)",
+ "diagnostic_only": true,
+ "qualified": false,
+ "seed": 0,
+ "checks": [
+  {
+   "name": "repeat",
+   "pass": true
+  },
+  {
+   "name": "generic_local_energy_finite",
+   "n": 8,
+   "pass": true
+  }
+ ],
+ "n_inputs": 8,
+ "n_finite": 8,
+ "state_hash": "da4b6aa5409fb5a3",
+ "route": "Heisenberg",
+ "scope": "fixed inputs, repeatability and the checks listed below",
+ "pass": true,
+ "wall_s": 10.97056208999993
+}

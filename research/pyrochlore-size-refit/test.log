@@ -1,0 +1,16 @@
+PLAN.md: OK
+sample.py: OK
+action.cpp: OK
+fit.py: OK
+fit108.json: OK
+fit96.json: OK
+fused.hpp: OK
+node.hpp: OK
+pair.cpp: OK
+96.npz: OK
+108.npz: OK
+test.sh: OK
+test1-96 {'n': 96, 'seed': 393096, 'chains': 64, 'steps': 768, 'sha256': 'c64aa34c89e91156937f3ee63843727e15149aadad0f718a6c213dc97207bded', 'cpu': 267.06733258599996, 'wall': 59.915779939000004, 'host_burn': 160, 'burn': 96, 'thin': 2, 'host_seed': 393796, 'bridge_seed': 393996, 'errors': [np.float64(2.2251711584431177e-10), np.float64(6.162015342425775e-13), np.float64(3.842310679694205e-10)], 'interpolations': 75732, 'accepted': np.float64(0.09112824334038629)}
+test1-108 {'n': 108, 'seed': 393108, 'chains': 64, 'steps': 768, 'sha256': '3274734c3349e0acf21e2dc63ed0250038063a28726787fbcb943ac7c62c70d0', 'cpu': 402.013927376, 'wall': 91.25793199600002, 'host_burn': 160, 'burn': 96, 'thin': 2, 'host_seed': 393808, 'bridge_seed': 394008, 'errors': [np.float64(3.420330685344197e-11), np.float64(1.3574141810579476e-12), np.float64(1.7731257694747482e-09)], 'interpolations': 114054, 'accepted': np.float64(0.08622270748939043)}
+test2-96 {'n': 96, 'seed': 394096, 'chains': 64, 'steps': 768, 'sha256': 'c64aa34c89e91156937f3ee63843727e15149aadad0f718a6c213dc97207bded', 'cpu': 274.479341073, 'wall': 61.67986098099982, 'host_burn': 160, 'burn': 96, 'thin': 2, 'host_seed': 394796, 'bridge_seed': 394996, 'errors': [np.float64(1.012884220941146e-11), np.float64(6.855904732816498e-13), np.float64(5.957000027805026e-10)], 'interpolations': 75372, 'accepted': np.float64(0.09094566769070095)}
+test2-108 {'n': 108, 'seed': 394108, 'chains': 64, 'steps': 768, 'sha256': '3274734c3349e0acf21e2dc63ed0250038063a28726787fbcb943ac7c62c70d0', 'cpu': 408.31605040700003, 'wall': 94.63977175599985, 'host_burn': 160, 'burn': 96, 'thin': 2, 'host_seed': 394808, 'bridge_seed': 395008, 'errors': [np.float64(1.2591259146432776e-09), np.float64(7.986944439153376e-13), np.float64(1.412117194010687e-09)], 'interpolations': 112851, 'accepted': np.float64(0.08623278582537616)}
