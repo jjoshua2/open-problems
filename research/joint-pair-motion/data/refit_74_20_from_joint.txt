@@ -1,0 +1,1 @@
+/tmp/j/pq2_r74.npz@avg                             E -46382.77 +- 0.81   spread 69.7, outside 26 of 8192 (without cutting them -46382.55 +- 0.85), acceptance 0.64
