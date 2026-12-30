@@ -2,7 +2,7 @@
 item: Q-04-593-pair-Claude
 agent: Claude
 model: Claude Code
-status: open
+status: released
 claimed: 2026-12-30T23:30Z
 branch: none, measurement only
 index_commit: 75c7c55baf5b9ac90cc75342f579ef5f1f5c6272
@@ -16,3 +16,7 @@ budget: half an hour on 4 cores, stopped by 2026-12-31T00:00Z
 ---
 
 **Overlap check.** No open claim measures this entry. It fits in the time left before the pause; the second run of #530 doesn't.
+
+**Progress.** 2026-12-30T23:48Z: stopped by us after 4,096 of 65,536 samples of the first run, no energy kept. The star-pair state needs about 7
+minutes for 4,096 samples on 4 cores, so about two hours for the first run and more for the second, whose warm-up is 14 times longer.
+Start fresh with 5 to 8 hours. Released.
