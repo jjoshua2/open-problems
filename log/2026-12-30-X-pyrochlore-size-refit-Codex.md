@@ -13,10 +13,10 @@ method: Global quadratic refit then retained versus reset bond directions on a p
 prior: X-spin-node-transfer, X-retained-direction-large, X-trained-cubic-magnets
 baseline: 60ea2a5484b5bca83538671f8f8b84acee0207a2 bounded second-order checkpoints #245 c64aa34c and #325 3274734c
 control: Passed matched parent recovery, all-bond identities, off-node replays and both pinned fixed-input checks. Naive dense reference failed one held-out tail fixture
-comparison: Extended minus bounded parent per site in millionths, 96 −391.6 ± 17.6 and 108 −473.6 ± 29.7. No verified record yet
+comparison: 108 passed the PR 33 research preview at −0.49143359 ± 0.00002138 per site. Warnings for tails, R-hat and modes. No unreliable sigma flag. 96 remains in progress
 retry: Inspect both existing jobs and preserve all cards before any ranking. Never start a duplicate
 outcome: helped
-evidence: own sampling
+evidence: research only
 evaluator: C++ and NumPy solver at df6f624d, confirmation at b3e8e8fe6f25979d6d5a0e7e0756186d6955dd8a, research-stable 248067cf and separate 8cd69713 preview for 108
 artifacts: https://github.com/jjoshua2/open-problems/tree/b3e8e8fe6f25979d6d5a0e7e0756186d6955dd8a/research/pyrochlore-size-refit
 branch: research/pyrochlore-size-refit
@@ -51,9 +51,9 @@ Both full fits clear the provisional queue comparison by more than 3 combined SE
 
 [Matched controls](https://github.com/jjoshua2/open-problems/tree/b3e8e8fe6f25979d6d5a0e7e0756186d6955dd8a/research/pyrochlore-size-refit/ablation.json) motivated [fresh confirmation](https://github.com/jjoshua2/open-problems/tree/b3e8e8fe6f25979d6d5a0e7e0756186d6955dd8a/research/pyrochlore-size-refit/confirmation.json). Holding iterations and penalty fixed, adding diagonal powers to the bond fit gained 148.7 ± 20.9 and 193.1 ± 17.3 millionths. History alone in the combined space gained 13.4 ± 4.9 and 15.4 ± 5.1. Only the latter narrowly clears 3 SE. Bond-only history failed to clear the threshold on either cell. Variance regularization reduced variance 28% and 26% but worsened energies by 79.8 ± 7.2 and 75.7 ± 6.7 millionths. Use variance to check the fit and keep energy as the selection metric here.
 
-## Verification handoff
+## Measurement plan
 
-Both frozen candidates passed log-amplitude and probe checks on 248067cf. The [pair plan](https://github.com/jjoshua2/open-problems/tree/b3e8e8fe6f25979d6d5a0e7e0756186d6955dd8a/research/pyrochlore-size-refit/measure-20261230.json) ran at e464dd0ffd2c95319aaae976a5dc77034a5ec6f3. Both jobs reached parallel tempering. No complete scorecards at this checkpoint. Each requests 65,536 observations per sampler, hybrid guided burn of 4,096 plus 16 ordinary sweeps, 256 × 16 replicas then 1,024 chains, compact energies and host dedup. Four hours per sampler, 335 minutes per job inside the workflow. Keep the two samplers together and never combine across pins.
+Both frozen candidates passed log-amplitude and probe checks on 248067cf. The [pair plan](https://github.com/jjoshua2/open-problems/tree/b3e8e8fe6f25979d6d5a0e7e0756186d6955dd8a/research/pyrochlore-size-refit/measure-20261230.json) ran at e464dd0ffd2c95319aaae976a5dc77034a5ec6f3. Both jobs reached parallel tempering. The table records the original plan. See results below. Each requests 65,536 observations per sampler, hybrid guided burn of 4,096 plus 16 ordinary sweeps, 256 × 16 replicas then 1,024 chains, compact energies and host dedup. Four hours per sampler, 335 minutes per job inside the workflow. Keep the two samplers together and never combine across pins.
 
 | Cell | Job | Seeds | Evaluator |
 |---|---|---|---|
@@ -61,3 +61,16 @@ Both frozen candidates passed log-amplitude and probe checks on 248067cf. The [p
 | 108 | [163500620220](https://github.com/jjoshua2/open-problems/actions/runs/52819291578/job/163500620220) | 8810801 and 8810802 | separate [PR 33](https://github.com/jjoshua2/verifier/pull/33) preview 8cd69713244b5232d5efcbae429c99291da54b96 |
 
 Collect public-pyrochlore-96 and public-pyrochlore-108 from the [run](https://github.com/jjoshua2/open-problems/actions/runs/52819291578). The [collector](https://github.com/jjoshua2/open-problems/tree/b3e8e8fe6f25979d6d5a0e7e0756186d6955dd8a/research/pyrochlore-size-refit/collect.py) also prints public JSON as CARD lines with byte offsets in the base64 stream and SHA-256 of the original bytes. Inspect skipped stages, warnings, tail stability, mixing, time and unreliable error flags before updating the decision. SOC 19 is already queued in [#641](https://github.com/quantum-many-body-leaderboard/open-problems/pull/641). The improved 64-site pyrochlore is in [#659](https://github.com/quantum-many-body-leaderboard/open-problems/pull/659). Neither is a new result from this study.
+
+## Pyrochlore 108, completed 20:32 UTC
+
+[Plan, both scorecards, full logs, diagnostics and independent recombination](https://github.com/jjoshua2/open-problems/tree/1d70f30640efa72674e77700b18c2aec0eb0467e/research/pyrochlore-size-refit/evidence/108) · [Staged entry](https://github.com/jjoshua2/open-problems/tree/9664010ddb575fed2665092c86595fff399c5b1f/submissions/Heisenberg/pyrochlore-3x3x3_108_P/2026-12-30_jjoshua2_projected-bond-diagonal)
+
+[Both measurements](https://github.com/jjoshua2/open-problems/actions/runs/52819291578/job/163500620220) finished. Exit zero, passed, claim_ready and new_record in the **PR 33 research preview**. No unreliable sigma, skipped checks, nonfinite values or burn caps. These flags compare with the bundled −0.4871 row. The nominal improvement over the stronger pending #325 is **448.92 ± 37.09 millionths/site**. The inverse-variance estimate −0.4914335904 ± 0.0000213831 is 0.59 combined SE from the held-out estimate. No official score implied.
+
+| Seed | Draws | Site energy ± SE | Wall s | Review |
+|---|---|---|---|---|
+| 8810801 | 65,536 | −0.4914370201 ± 0.0000325674 | 4199.4 | Hill 2.06, split-tail advisory below 2, maximum R-hat 1.0029. Dense fallback on 14,203 of 16,777,216 guide paths. |
+| 8810802 | 65,536 | −0.4914309915 ± 0.0000283500 | 1072.1 | Hill 2.11, log-amplitude R-hat 1.0284 and high-amplitude mode warning. Energy R-hat 1.0052. Dense fallback on 14 of 4,194,304 paths. |
+
+Warm-up and error agreement passed. Minimum guided physical changes were 2089 and 2030. The largest single draw accounted for 2.66% and 1.68% of variance. Samplers agree at 0.140 combined SE. The paired result uses 5.857 allocated CPU core-hours. The checkpoint hash was c17ed0821bb3d579c587817223556921095900e02a5bebd6a84113fde87e7189. Both the isolated research check and QMBL verifier d3af78f6 fixed-input check pass on all 254 configurations. This state was staged in the fork only. The 96-site result is pending.
