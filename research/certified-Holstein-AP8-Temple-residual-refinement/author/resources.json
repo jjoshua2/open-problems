@@ -1,0 +1,10 @@
+{
+  "wallSeconds": 9.781320545997005,
+  "maxRssKiB": 535184,
+  "cpus": [
+    0,
+    1
+  ],
+  "cpuUserSeconds": 9.106112,
+  "cpuSystemSeconds": 1.035727
+}

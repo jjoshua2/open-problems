@@ -2,7 +2,7 @@
 item: X-Holstein-AP8-Temple-residual-refinement
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T10:24Z
 branch: research-index
 index_commit: 61e712a89c9e6b515f62f126e8cec0314a318444
@@ -16,3 +16,5 @@ budget: 2 CPU cores initial 20min, <=3GiB RSS, one residual direction (rank2), n
 ---
 
 **Overlap check.** Prior two AP8 claims independently closed in 61e712a8. Postarchive actual audit fd0fca7ec158d050dcfbc68de1f5b90759c02dcfb091bd0b62acf60114d76f9f flags only a wording issue in own tail log; repaired in this commit. User explicitly asked five digits accuracy; this distinct one-step variance minimization preserves inherited pole, no active other AP8 method. No blind scope.
+
+**Progress 2026-12-30 10:29 UTC.** Independent exact audit completed. One frozen two-vector residual direction and deterministic grid; k=-704, mean−11.38827670796670559, variance .00056343909328507225; current L−11.390231215833 after separately verified stronger beta, U−11.388276707966. Independent exact all-rank scatter and combination receipt. No external solution acceptance. [Final log](../log/2026-12-30-X-Holstein-AP8-Temple-residual-refinement-Dot.md).
