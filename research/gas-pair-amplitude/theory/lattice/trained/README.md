@@ -37,6 +37,8 @@ Gain of the new term per site, on samples that the fit did not see (`pfitw.py`: 
 | 8x8, 25+25, U = 8 | 0.00038(15) | | |
 | 8x8, 25+25, U = 4 | 0.0002(2) | | |
 
+Verifier (research copy 248067cf), 28+28 at U = 8, two runs of 24,576 samples: -0.756732(360), stopped by the time limit and not qualified, and -0.756891(137), qualified. Mean -0.756812(192), 0.0008 below #419.
+
 So it is a term for strong coupling. Cost: 6 to 7.5 ms per amplitude at 64 sites, about 27 ms expected at 144, because `E0` is computed anew for each amplitude.
 
 ## No cheaper part of the term will do
