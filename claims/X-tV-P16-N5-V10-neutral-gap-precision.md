@@ -2,7 +2,7 @@
 item: X-tV-P16-N5-V10-neutral-gap-precision
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T23:56Z
 branch: research-index
 index_commit: dc552a8c955088192de69d76839d70563a3dfa2e
@@ -15,3 +15,5 @@ gate: All ground, actual neutral first and gap widths <=1e-7t total, particularl
 budget: 2CPU15min1.5GiB aggregate >=1GiB; complete int64 matrices with checked magnitudes, big-int moments; independent replay separately. No further scan.
 ---
 Fresh actual dc552a8c955088192de69d76839d70563a3dfa2e, audit afae466837a93fd96103082651ac3c5b0af7799f5ee6e7f1d12307f95198ab3e clean, no overlapping active or untouched/blind reservation. Frozen design caf16635d590e579afac57119f8a3c4004058541c06efa6d6d7dc16470edc7fe and independent design PASS14e051fde4e754ce3cf08c759a9cd82d6fb74922ef762f8d1347bc4f6a0fc062. Retrospective evidence, not a new experiment or discovery; new proof precision goal. No external post.
+
+Independent exact full replay PASS, all three widths ≤1e-7 and FP32 bins unique. [Evidence](../research/certified-tV-P16-N5-V10-neutral-gap-precision/RESULT.md). No new trial or public post.

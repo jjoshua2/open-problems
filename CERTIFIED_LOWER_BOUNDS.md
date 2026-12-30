@@ -9365,3 +9365,11 @@ Replaces ENT16-CORRECTED on these cells; the older proofs stay valid. [Proof, da
 | Heisenberg/triangular_1200_P | -0.5679684 S·S | -2726.24832 (Pauli) | ENT18 | ready |
 | Heisenberg/triangular_1728_P | -0.5679684 S·S | -3925.7975808 (Pauli) | ENT18 | ready |
 | Heisenberg/triangular_1764_P | -0.5679684 S·S | -4007.5850304 (Pauli) | ENT18 | ready |
+
+## TV-RANK5-V10-TEMPLE — exact full-sector variance precision (December 30 2026)
+
+Prior all-momentum exact inertia and frozen momentum-zero integer trial, exact full H² and Temple bound; no new trial, original upper unchanged. Independent full exact replay. [Proof](research/certified-tV-P16-N5-V10-neutral-gap-precision/RESULT.md).
+
+| QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| tV/square_16_P_5_10 | -83510873023157898648835/329752157333281045160764 | -334043492092631594595340/82438039333320261290191 | TV-RANK5-V10-TEMPLE | ready; strict independently verified exact finite ground lower |

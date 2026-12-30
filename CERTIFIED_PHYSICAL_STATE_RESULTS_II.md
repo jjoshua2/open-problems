@@ -1572,3 +1572,7 @@ Actual periodic four-site t1 ω4 g2 fixed2+2; prior independently certified uniq
 ## Strong six-site one-polaron Holstein first doublet M18 precision (December 30 UTC)
 
 Actual Holstein/chain_6_P_f1_w1_g1.41421 (literal decimal g, not sqrt2), ground unchanged [−3.000756231017,−3.000756231014]t, prior independently proved global twofold m±1 first and pole−2.6. Complete rational full M19 H/H² and exact mirror, 85008 rows independently matched. **First [−2.663835397662,−2.663835397653]t, full gap [.336920833352,.336920833364]t**, widths9e−12 and1.2e−11, both uniquely FP32. No new ground, mass, dispersion or further phase/spectral claim. [Independent exact proof](research/certified-Holstein-P6-strong-first-doublet-M18/RESULT.md).
+
+## Strong-coupling tV P16 N5 V10 neutral excitation precision and state fidelity (December 30)
+
+Actual spinless 4×4 periodic N5,t1,V10; inherited exact all-momentum inertia proves unique k0 ground and unique k10=(π,π) first neutral excitation. Frozen two integer q and exact full H² with same-sector Temple pole give E0[−4.052055274411,−4.052055274410]t, E1[−3.479990673922,−3.479990673918]t, **neutral gap [.572064600489,.572064600493]t** width4e−12 vs prior width1.341672e−6. All three uniquely round to binary32. Rigorous q fidelity ≥.999999999999/.999999999351; no new trial or numerical ED discovery, charged/thermodynamic gap or phase. Full4368 masks, all16 momentum blocks and9539712 D4 checks; independent literal wedge exact moment replay. [Proof](research/certified-tV-P16-N5-V10-neutral-gap-precision/RESULT.md).
