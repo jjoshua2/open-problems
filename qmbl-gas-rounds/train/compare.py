@@ -1,7 +1,7 @@
 """python compare.py A.npz B.npz SAMPLES [--moves 8] [--walkers 512]: energies of two states of the same cell and their difference on common samples, uHa per electron.
 Half of the walkers follow |psi_A|^2, half |psi_B|^2; every sample counts for both states with its share of the mixed density |psi_A|^2 / Z_A + |psi_B|^2 / Z_B (Bennett), so no weight is large where one of them has a
-zero, and what the two local energies have in common drops out of the difference. Errors: jackknife over groups of walkers. Energies in single precision; those far from the median once more in double precision
-(next to a zero of the determinants alone, where psi itself has none, single precision fails: about 1 of 80,000 samples). Prepared by an AI system (Claude) for jjoshua2, not checked by a person."""
+zero, and what the two local energies have in common drops out of the difference. Errors: jackknife over groups of walkers. Both states use double precision on every row.
+Prepared by an AI system (Claude) for jjoshua2, not checked by a person."""
 import argparse
 
 from train import *
@@ -31,16 +31,9 @@ if __name__ == '__main__':
     ap.add_argument('--save', default='')
     a = ap.parse_args()
     S = [load(f) for f in (a.a, a.b)]
-    E = [Engine(i, p) for _, i, p in S]
-    P, exact = [p for _, _, p in S], [Engine(i, p, 'double') for _, i, p in S]
-
-    def energy(k, y):
-        e, l = E[k].energy(P[k], y)[:2]
-        d = abs(e - np.median(e))
-        far = d > 8 * np.median(d)
-        if far.any():
-            e[far] = exact[k].energy(P[k], y[far])[0]
-        return e, l
+    # A systematic drift or an error near the median evades an outlier-only check.
+    E = [Engine(i, p, 'double') for _, i, p in S]
+    P = [p for _, _, p in S]
 
     N, n, rng, T0 = a.walkers // 2, E[0].n, np.random.default_rng(a.seed), time.time()
     x = [np.resize(s['x'], (N, s['x'].shape[1])) for s, _, _ in S]
@@ -56,7 +49,7 @@ if __name__ == '__main__':
             x[k], _, _ = E[k].sample(P[k], x[k], tau[k] / 8, 1, rng.integers(2**62), drift=0)
             x[k], _, _ = E[k].sample(P[k], x[k], tau[k], a.moves, rng.integers(2**62))
         y = np.concatenate(x)
-        o = [energy(k, y) for k in (0, 1)]
+        o = [E[k].energy(P[k], y)[:2] for k in (0, 1)]
         L.append([v[1] for v in o])
         F.append([v[0] / n * 1e6 for v in o])
         if t % 8 == 7 or t == blocks - 1:
