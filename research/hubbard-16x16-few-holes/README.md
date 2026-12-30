@@ -24,3 +24,7 @@ Our own full runs with a patched copy of the verifier (v1.14.3 with the burn-in 
 | 116+116 (`U116`) | -0.701377(52), stopped by us at 40,960 samples | | level with the listed value, trained further |
 
 `write_entry.py` made the entry texts from these files.
+
+## Research pair of 118+118 (2026-12-30)
+
+`verify.py pair` of research-stable 2.7.2, both samplers, unchanged state (`runs/research-pair-118`): **-0.672382(19)** per site, passed. First sampler -0.672389(27), second -0.672375(26), 0.4 standard errors apart. The listed value is -0.672148(52). Both runs warn about tails and modes. This is the first independent pair here. The older runs in `runs/official` used a patched verifier and the first sampler twice.

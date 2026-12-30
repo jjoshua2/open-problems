@@ -1,0 +1,23 @@
+state backend: C++
+[score] Hubbard/square_256_P_118_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 9.0 h; seed 1021769554
+/home/claude/rv/lib/python3.13/site-packages/netket/vqs/mc/mc_state/state.py:322: UserWarning: For performance reasons, we suggest to use a power-of-two chunk size.
+  self.chunk_size = chunk_size
+[score] burn-in 256/256 sweeps per chain, 26.1 min
+[score] local-energy check (block 0): max |dE| 1.06e-11, pass True
+[score] 8192 samples, 48.3 min, E_total -172.138760, sigma_total 0.0252
+[score] 16384 samples, 68.1 min, E_total -172.149981, sigma_total 0.0178
+[score] 24576 samples, 87.3 min, E_total -172.133458, sigma_total 0.018
+[score] 32768 samples, 109.3 min, E_total -172.138601, sigma_total 0.0132
+[score] 40960 samples, 148.3 min, E_total -172.138314, sigma_total 0.0126
+[score] 49152 samples, 200.1 min, E_total -172.134935, sigma_total 0.0127
+[score] 57344 samples, 222.5 min, E_total -172.135897, sigma_total 0.0126
+[score] 65536 samples, 236.1 min, E_total -172.139695, sigma_total 0.0089
+[score] 73728 samples, 249.5 min, E_total -172.137023, sigma_total 0.00896
+[score] 81920 samples, 263.7 min, E_total -172.136486, sigma_total 0.00894
+[score] 90112 samples, 277.3 min, E_total -172.135032, sigma_total 0.00885
+[score] 98304 samples, 290.2 min, E_total -172.133158, sigma_total 0.00894
+[score] 106496 samples, 303.9 min, E_total -172.134041, sigma_total 0.00903
+[score] 114688 samples, 318.3 min, E_total -172.132744, sigma_total 0.00911
+[score] 122880 samples, 332.7 min, E_total -172.133286, sigma_total 0.00913
+[score] 131072 samples, 347.7 min, E_total -172.131551, sigma_total 0.00681
+[score] research E/site -0.67238887 +- 2.7e-05, status warn, qualified True, 131072 samples, 5.79 h
