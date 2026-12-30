@@ -857,7 +857,7 @@ Same full R¹² continuum fixed2↑2↓ with rational SPD axial ECG wedge, all e
 
 | Instance | Physical upper | QMBL storage total upper | Certificate | Status | Verifier |
 |---|---:|---:|---|---|---|
-| Molecule/HLi-R4.151_q0_s0_none | −7992682587325/4000000000000 Ha/e | −7992682587325/1000000000000 Ha total | Explicit 200 rational shifted ECG continuum Rayleigh, exact signed wedge | Strongest certified active U; strict .011118 gain; BOTH prereg .015/−8 gates missed; nominal stronger | [Independent FULL PASS](research/certified-LiH-R4.151-200-shifted-ECG-scale-ladder/independent/README.md) |
+| Molecule/HLi-R4.151_q0_s0_none historical | −7992682587325/4000000000000 Ha/e | −7992682587325/1000000000000 Ha total | Explicit 200 rational shifted ECG continuum Rayleigh, exact signed wedge | Superseded by the December 27 rank212 diagonal-width continuation below; strict .011118 gain; BOTH prereg .015/−8 gates missed; nominal stronger | [Independent FULL PASS](research/certified-LiH-R4.151-200-shifted-ECG-scale-ladder/independent/README.md) |
 
 
 ## Actual AP4 spinless two-electron Holstein full-oscillator precision interval
@@ -1633,9 +1633,11 @@ Separate fixed donor exponent Mg3.60→Na3.30 vs diffuse Mg1.20→Na1.10, one ad
 
 Exact old200 coefficient vector aggregate fixed, 12 new wedge primitives and 240 accepted candidates per arm. Independent 80-digit alternate full old20100 and both2478 new triangles, 100224 primitive kernels, all interval containment and exact pool/proposal replay (wall time metadata excepted). Pair U−7.995666260306, true gain [.002983672482,.002983673473]; equal-trace diagonal U−7.997351943939, gain [.004669356115,.004669393467]; both .002 fallback pass, diagonal strict advantage [.001685683141,.001685720486], pair hypothesis nonwin. Both −8 and nominal+2σ nonwins, best nominal deficit .050613056061 Ha. Peer narrower independent intervals corroborate, do not promote separately. No neutral binding or ground spin/phase/lower claim. [Independent FULL PASS](research/certified-LiH-R4.151-fixed-aggregate-width-comparison/independent/README.md).
 
-| Actual geometry | Physical total upper | Storage total upper | Method |
+| Instance | Physical upper | Storage total upper | Method |
 |---|---:|---:|---|
-| LiH R4.151 bohr | −7.997351943939 Ha | −7.997351943939 | Fixed old ECG aggregate plus diagonal width continuation |
+| Molecule/HLi-R4.151_q0_s0_none | −7997351943939/4000000000000 Ha/e | −7997351943939/1000000000000 = −7.997351943939 Ha total | Strongest registered certified U: fixed old ECG aggregate plus diagonal width continuation, rank212 |
+
+Retrospective alias reconciliation (December 30 UTC): this December 27 proof was already registered as `LiH R4.151 bohr`. It is the same literal Hamiltonian as the older rank200 row, source906cd54b0b2bd4d18f0bb3c036781ede4e20d474; author manifest c5acfdf924a2a1860dd2484ee447e66551747acc and independent manifest 4565683ee07ed0c8f37ec7af5894cdec142d1f68 unchanged. Supersedes only the active upper label; no new calculation, discovery, or change to historical proof premises.
 
 ## Actual HeH+ R1.4632 matched cusp-scale Gaussian width transfer (December 27)
 
