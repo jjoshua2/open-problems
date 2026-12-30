@@ -1,0 +1,99 @@
+{
+  "claim": "4bce73001984bd2b415aac4392d98d21a3822919",
+  "claimBlob": "1736e35bbf6ecdfe9b1fc9645f46ccb039d0c3ac",
+  "preclaim": "50f4e8b13a70a4187082c936fd741dea071889f2",
+  "sourceRepo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+  "sourceCommit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "sourcePath": "data/Hubbard/chain_10_P_5_4.json",
+  "pin": "d43c4917b733caa9803f026733c8a85cb911d4e2",
+  "main": "d43c4917b733caa9803f026733c8a85cb911d4e2",
+  "byteEqual": true,
+  "priorN9Author": "7697e749d5479dc16ae0b3c5e5ddd946818ca232",
+  "priorN9Peer": "83c247218fa867e6751ba11d9ea8805493d6bfd0",
+  "priorN9Receipt": "28a9709e2085fd776168c7349d0dd4a004d03bc4",
+  "priorN9PeerNote": "063a7600e35e16e1f18b9cadd0b6c60d808fa46e",
+  "priorN9Rule": "f7a8f084a6c9522d93264c41d26ca34228874682",
+  "priorN9Code": "047d4930f47f4a8c122e9b31114493ef0458547c",
+  "priorN10Peer": "8ed973d508ca891f31ffc8e436860be53db471e0",
+  "qChunks": [
+    {
+      "start": 0,
+      "count": 4000,
+      "sha": "c06932fa5805d1a84ae09eb602db2f513359f65a"
+    },
+    {
+      "start": 4000,
+      "count": 4000,
+      "sha": "6589c97f6a1c608c0bcc1d6ec12b78a143f315f7"
+    },
+    {
+      "start": 8000,
+      "count": 4000,
+      "sha": "d5ca27885d3b5103891f0e1bbb668bc36310a9d4"
+    },
+    {
+      "start": 12000,
+      "count": 4000,
+      "sha": "2be0faec9d5a94800f2f72cf70660b5955080fbf"
+    },
+    {
+      "start": 16000,
+      "count": 4000,
+      "sha": "bf032d850dd921ad1c4bc803348f429672a4784f"
+    },
+    {
+      "start": 20000,
+      "count": 4000,
+      "sha": "4b94d3bab48820012c30cf1eb3b4d853ed453ec0"
+    },
+    {
+      "start": 24000,
+      "count": 4000,
+      "sha": "655349baabaa81e856751d4096fda25a91fd3ec4"
+    },
+    {
+      "start": 28000,
+      "count": 4000,
+      "sha": "bfe9b31ea0df617cadb9aff540684ce5d416d348"
+    },
+    {
+      "start": 32000,
+      "count": 4000,
+      "sha": "f60757ff13e403c0a289a7103a6e0dc831c87664"
+    },
+    {
+      "start": 36000,
+      "count": 4000,
+      "sha": "9075af3916e3958d8403d4293cc21f7ce740f2ce"
+    },
+    {
+      "start": 40000,
+      "count": 4000,
+      "sha": "8c774135ae38536987e08d59e46c4c04ee786dfb"
+    },
+    {
+      "start": 44000,
+      "count": 100,
+      "sha": "3262d7c792997fb89ea96f8790f0a1a9b67c3be8"
+    }
+  ],
+  "replayInputs": [
+    "d43c4917b733caa9803f026733c8a85cb911d4e2",
+    "28a9709e2085fd776168c7349d0dd4a004d03bc4",
+    "83c247218fa867e6751ba11d9ea8805493d6bfd0",
+    "063a7600e35e16e1f18b9cadd0b6c60d808fa46e",
+    "8ed973d508ca891f31ffc8e436860be53db471e0",
+    "c06932fa5805d1a84ae09eb602db2f513359f65a",
+    "6589c97f6a1c608c0bcc1d6ec12b78a143f315f7",
+    "d5ca27885d3b5103891f0e1bbb668bc36310a9d4",
+    "2be0faec9d5a94800f2f72cf70660b5955080fbf",
+    "bf032d850dd921ad1c4bc803348f429672a4784f",
+    "4b94d3bab48820012c30cf1eb3b4d853ed453ec0",
+    "655349baabaa81e856751d4096fda25a91fd3ec4",
+    "bfe9b31ea0df617cadb9aff540684ce5d416d348",
+    "f60757ff13e403c0a289a7103a6e0dc831c87664",
+    "9075af3916e3958d8403d4293cc21f7ce740f2ce",
+    "8c774135ae38536987e08d59e46c4c04ee786dfb",
+    "3262d7c792997fb89ea96f8790f0a1a9b67c3be8"
+  ]
+}

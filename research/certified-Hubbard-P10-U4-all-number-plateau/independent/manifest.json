@@ -1,0 +1,10 @@
+{
+  "author": "8a0814374cf383d8d5a0c31664407733647c4f74",
+  "path": "research/certified-Hubbard-P10-U4-all-number-plateau/independent/",
+  "status": "Independent exact PASS",
+  "files": {
+    "research/certified-Hubbard-P10-U4-all-number-plateau/independent/README.md": "3790f2578debe0197f2281a2d2bfc499cc127019",
+    "research/certified-Hubbard-P10-U4-all-number-plateau/independent/alternate.js": "51f9cce5b0d653fa49814e3ce48226d2f91c61bd",
+    "research/certified-Hubbard-P10-U4-all-number-plateau/independent/receipt.json": "db2eb44060b69c7bcac8c9795c1caea28d616df4"
+  }
+}

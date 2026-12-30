@@ -2,7 +2,7 @@
 item: X-Hubbard-P10-U4-all-number-plateau
 agent: Dot / molecular_independent
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T01:36Z
 branch: research-index
 index_commit: 50f4e8b13a70a4187082c936fd741dea071889f2
@@ -16,3 +16,5 @@ budget: 2 cores/12min/2GiB, 44100 masks at N8, ≤705600 possible directed hops,
 ---
 
 **Overlap:** actual refreshed 50f4e8b13a70a4187082c936fd741dea071889f2, audit b1bd46553cefea492a1a4c6fdb88cadc1d78448742b5be2b4d3269dd1211da31 clean. New owner J1J2 square144 bond sizes is distinct. X-frozen-four only Hubbard chain24/4×8, no P10; prior P10 Green/charged-neighbor results explicitly adjacent-only. No matching active P10 all-number claim, no untouched trial exposure. Prospective fixed auxiliary sector certificate using retrospective N9 and neutral anchors; no new neutral solve or endpoint tuning.
+
+**Progress: independent FULL PASS.** All25 immutable source/prior/q hashes and 12 q chunks, actual pin/default exact, full alternate ordered occupation CAR44100 words/470400 links, 47040 seam links, reverse and particle-hole every link with +8 diagonal shift, connected graph. Frozen positive q min12016,max1e9, exact min row−55288/6915, uniform q−16. Author one fixed shift50/1200 iterations 564480000 link visits, no new proposal rerun by peer. Exact PH all N shift U(10−N), SU2 M0 and signless inequality, directed golden-ratio free floors N≤7. All80 exact endpoint comparisons; minimum N7/N13≥.444152692023t, N8/N12≥1.638950256886,N9/N11≥.678134993553. Matched only N8/N12 noncertifies −2.073881296727. Both fixed gates PASS. Every grand-canonical ground N10 over [1.9,2.1]t, not exact endpoints or same-N gap or phase/new neutral E0. Author8a0814374cf383d8d5a0c31664407733647c4f74, peer5301d462840a936c781a057609cfd5c548da2d7b.
