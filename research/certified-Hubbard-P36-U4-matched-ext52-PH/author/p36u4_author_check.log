@@ -1,0 +1,15 @@
+DESIGN.md: OK
+INPUT.sha256: OK
+PRELOCK.sha256: OK
+monitor.py: OK
+prior-U4.npz: OK
+prior-exact.json: OK
+prior-proposal.json: OK
+source-P36-U4.json: OK
+lts_hubbard_comp346726/run.py: OK
+lts_hubbard_comp346726/LICENSE: OK
+lts_hubbard_comp346726/NOTICE: OK
+ctrl/SHA256SUMS: OK
+transfer/SHA256SUMS: OK
+gate-receipt.json: OK
+RESULT.md: OK

@@ -1,0 +1,25 @@
+11.43s dimensions 1850 22200 794 [74, 74, 32, 32] PH rows 197 RSS KiB 291224
+11.82s solver built RSS KiB 291224
+11.84s initial numerical state prior ext12 dual, padded; zero primal 0.008 RSS KiB 291224
+14.23s iteration 100 approx energy -0.8776713567468608 rho 0.008 RSS KiB 291224
+16.64s iteration 200 approx energy -0.8835089205221559 rho 0.008 RSS KiB 291224
+19.04s iteration 300 approx energy -0.8842871952612297 rho 0.008 RSS KiB 291224
+21.50s iteration 400 approx energy -0.884510380899768 rho 0.008 RSS KiB 291224
+24.03s iteration 500 approx energy -0.8846335697557123 rho 0.008 RSS KiB 291224
+26.50s iteration 600 approx energy -0.8847232110575377 rho 0.008 RSS KiB 291224
+28.71s iteration 700 approx energy -0.884790348461051 rho 0.008 RSS KiB 291224
+31.02s iteration 800 approx energy -0.8847387654028869 rho 0.008 RSS KiB 291224
+33.36s iteration 900 approx energy -0.8846839345087881 rho 0.008 RSS KiB 291224
+35.68s iteration 1000 approx energy -0.8846623647941539 rho 0.008 RSS KiB 291224
+38.08s iteration 1100 approx energy -0.8847659791141181 rho 0.008 RSS KiB 291224
+40.32s iteration 1200 approx energy -0.8846988166691381 rho 0.021952 RSS KiB 291224
+42.54s iteration 1300 approx energy -0.8847058507162667 rho 0.021952 RSS KiB 291224
+44.77s iteration 1400 approx energy -0.8846301173380449 rho 0.021952 RSS KiB 291224
+47.02s iteration 1500 approx energy -0.8845688001955335 rho 0.021952 RSS KiB 291224
+49.24s iteration 1600 approx energy -0.884514912213082 rho 0.021952 RSS KiB 291224
+51.50s iteration 1700 approx energy -0.8844622136483932 rho 0.021952 RSS KiB 291224
+53.74s iteration 1800 approx energy -0.884413127716277 rho 0.021952 RSS KiB 291224
+55.99s iteration 1900 approx energy -0.8843723873479181 rho 0.021952 RSS KiB 291224
+58.28s iteration 2000 approx energy -0.8843392790260556 rho 0.021952 RSS KiB 291224
+58.28s fixed updates complete 2000 0.021952 RSS KiB 291224
+59.43s sole candidate frozen {'iterations': 2000, 'certificate_stop': 48, 'rho': 0.021952, 'source_seed_sha': '94429750fb7896a0977cd8399d448764c56d92cd904612b3e933c38d7845b9a1', 'candidate_sha': 'aa03d6affb2d14d042f9470ffe1fbc8400b18df7456d6f94b7e4d06be2554742', 'no': [74, 74, 32, 32], 'global_mx': 1850, 'local_nz': 22200, 'neq': 794, 'rss_kib': 291224} RSS KiB 291224

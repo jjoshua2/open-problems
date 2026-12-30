@@ -1,0 +1,25 @@
+--- exact_finite-prior.py	2026-12-30 08:37:39.481351350 -0500
++++ exact_finite.py	2026-12-30 08:37:39.493778602 -0500
+@@ -27,14 +27,19 @@
+  far=[(x,y) for x in range(-2,3) for y in range(-2,3) if 2<=x*x+y*y<=radius]
+  extra=[p for d in far for p in ((d,d),((0,0),d),(d,(0,0)))]
+  nb=[(1,0),(-1,0),(0,1),(0,-1)]
+- if variant in ('ext12','ext28','ext36'):extra += [(a,b) for a,b in orig.itertools.permutations(nb,2)]
+- if variant in ('ext28','ext36'):
++ if variant in ('ext12','ext28','ext36','ext52'):extra += [(a,b) for a,b in orig.itertools.permutations(nb,2)]
++ if variant in ('ext28','ext36','ext52'):
+   diag=[(x,y) for x in (-1,1) for y in (-1,1)]
+   bonds=[(a,b) for a in nb for b in diag if abs(a[0]-b[0])+abs(a[1]-b[1])==1]
+   extra += bonds+[(b,a) for a,b in bonds]
+- if variant=='ext36':
++ if variant in ('ext36','ext52'):
+   axial=[(a,(2*a[0],2*a[1])) for a in nb]
+   extra+=axial+[(b,a) for a,b in axial]
++ if variant=='ext52':
++  assert L==6
++  right=[(a,(2*b[0],2*b[1])) for a in nb for b in nb if a[0]*b[0]+a[1]*b[1]==0]
++  assert len(right)==8
++  extra+=right+[(b,a) for a,b in right]
+  assert len(extra)==len(set(extra))
+  return extra
+ 

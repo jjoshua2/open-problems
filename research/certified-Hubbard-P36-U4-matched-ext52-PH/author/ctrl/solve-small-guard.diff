@@ -1,0 +1,11 @@
+--- solve_small-prior.py	2026-12-30 08:37:39.500327856 -0500
++++ solve_small.py	2026-12-30 08:37:39.501994289 -0500
+@@ -10,7 +10,7 @@
+ def rss():return resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+ def log(*x):print(f'{time.time()-START:.2f}s',*x,'RSS KiB',rss(),flush=True)
+ def guard():
+- if rss()>1400*1024:raise RuntimeError('memory cap')
++ if rss()>2560*1024:raise RuntimeError('memory cap')
+ def pad(F,no):
+  out=[]
+  for x,n in zip(F,no):

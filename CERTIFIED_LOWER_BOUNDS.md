@@ -9078,3 +9078,12 @@ Actual periodic 6x6 half-filled spinful Hubbard t=1 U2, original credited finite
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Hubbard/square_36_P_18_2 | -155421712402098629070759956755/133697524242821069689105416192 t/site | -155421712402098629070759956755/3713820117856140824697372672 | HUB-FIN-PQG-P36-U2-EXT52-PH | ready; independently verified strict secondary improvement, material gate nonwin; credited original CAR framework |
+
+## P36 U4 matched local CAR ext12+PH and ext52+PH exact bound (December 30 UTC)
+
+Actual P/P half-filled 6x6 U4 fixed18+18, source302888552fcf444889479aa0fd84575a694c00e4. Identical previous U4 seed and fixed2000 updates, sole k48, exact PH/Gram/trace/residual; independent full proofs. Control is weaker than incumbent. Transfer independently proves outward−31.791384t +.047088 over incumbent; fixed material−31.78 NONWIN, matched relative exact raw gain+.052949813031306116 exceeds .018t. Equal update count not equal wall; prior original CAR framework credited. No upper, phase or official score. Both exact history witnesses retained. [Proof and audit](research/certified-Hubbard-P36-U4-matched-ext52-PH/RESULT.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Hubbard/square_36_P_18_4 | -354792239683993929355518239881/401092572728463209067316248576 t/site | -354792239683993929355518239881/11141460353568422474092118016 | HUB-FIN-PQG-P36-U4-MATCHED-EXT12-PH | ready; independently verified weaker control, nonwin; historical |
+| Hubbard/square_36_P_18_4 | -88550575360344192921649154473/100273143182115802266829062144 t/site | -88550575360344192921649154473/2785365088392105618523029504 | HUB-FIN-PQG-P36-U4-MATCHED-EXT52-PH | ready; independently verified strict secondary improvement, material nonwin, incremental gate pass; credited original CAR framework |

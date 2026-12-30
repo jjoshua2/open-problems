@@ -1,0 +1,17 @@
+{
+  "iterations": 2000,
+  "certificate_stop": 48,
+  "rho": 0.021952,
+  "source_seed_sha": "94429750fb7896a0977cd8399d448764c56d92cd904612b3e933c38d7845b9a1",
+  "candidate_sha": "aa03d6affb2d14d042f9470ffe1fbc8400b18df7456d6f94b7e4d06be2554742",
+  "no": [
+    74,
+    74,
+    32,
+    32
+  ],
+  "global_mx": 1850,
+  "local_nz": 22200,
+  "neq": 794,
+  "rss_kib": 291224
+}
