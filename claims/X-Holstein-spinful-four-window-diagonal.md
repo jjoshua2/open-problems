@@ -2,7 +2,7 @@
 item: X-Holstein-spinful-four-window-diagonal
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T23:05Z
 branch: research-index
 index_commit: c80fbc425227a53e21da06c700dff6d10318b4e0
@@ -17,3 +17,5 @@ budget: 2CPU15min1.5GiB each cumulative, initial≥2.5GiB aggregate≥1GiB disk�
 Fresh actual 63fee7585fd88001094e1e2b076573d4f4e82d1a audit5fa4a20acee1d1cd0822cf0cdd404b2adedf21a6396b09b489e72ec303e04f68 clean, literal search only closed parent and distinct closed P12 entanglement claim, no blind/active/untouched overlap. [Frozen design](../research/certified-Holstein-spinful-four-window-diagonal/DESIGN.md) and independent review. No new minima/DP/census before actual reservation. External submissions held.
 
 Refreshed before reservation c80fbc425227a53e21da06c700dff6d10318b4e0 audit4096214554e13e0c08f29aad5acdf58908f060b96a9035886fc6b2719c6242b0: unrelated magnet claim metadata warnings only; no Holstein overlap.
+
+Independent exact exhaustive alternative PASS all seven, all six .005 material PASS and O12 separate coverage. [Evidence](../research/certified-Holstein-spinful-four-window-diagonal/RESULT.md). No retune or new q.

@@ -9296,3 +9296,17 @@ Independent exact all fifteen local sectors and six global covers, common strict
 | Holstein/chain_24_O_e4_w1_g1 | -239/20 t, total | -239/20 | HOL-WEIGHTED-FOUR-WINDOW-TAIL | ready; strict independently verified full-oscillator weighted local lower |
 | Holstein/chain_24_P_e4_w1_g1 | -239/20 t, total | -239/20 | HOL-WEIGHTED-FOUR-WINDOW-TAIL | ready; strict independently verified full-oscillator weighted local lower |
 | Holstein/chain_60_O_e4_w1_g1 | -239/20 t, total | -239/20 | HOL-WEIGHTED-FOUR-WINDOW-TAIL | ready; strict independently verified full-oscillator weighted local lower |
+
+## Spinful four-window electronic-conditioned full-oscillator diagonal lower (December 30 UTC)
+
+Common exact lower −11.94487458376808t approximately; original six +.005125416231920889t (material PASS), O12 separate new cover and gain .050822947131920889t with base projection retrospective. Independent exhaustive all global mask pairs and all local full-tail rows. No new upper or official score. [Proof](research/certified-Holstein-spinful-four-window-diagonal/RESULT.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Holstein/chain_12_P_e4_w1_g1 | -55787523702445422500711727426345711609749833/4670415190315621428538937154375000000000000 t, total | -55787523702445422500711727426345711609749833/4670415190315621428538937154375000000000000 | HOL-FOUR-WINDOW-DIAGONAL-TAIL | ready; independently verified exact full-domain diagonal occupation lower |
+| Holstein/chain_16_O_e4_w1_g1 | -55787523702445422500711727426345711609749833/4670415190315621428538937154375000000000000 t, total | -55787523702445422500711727426345711609749833/4670415190315621428538937154375000000000000 | HOL-FOUR-WINDOW-DIAGONAL-TAIL | ready; independently verified exact full-domain diagonal occupation lower |
+| Holstein/chain_16_P_e4_w1_g1 | -55787523702445422500711727426345711609749833/4670415190315621428538937154375000000000000 t, total | -55787523702445422500711727426345711609749833/4670415190315621428538937154375000000000000 | HOL-FOUR-WINDOW-DIAGONAL-TAIL | ready; independently verified exact full-domain diagonal occupation lower |
+| Holstein/chain_24_O_e4_w1_g1 | -55787523702445422500711727426345711609749833/4670415190315621428538937154375000000000000 t, total | -55787523702445422500711727426345711609749833/4670415190315621428538937154375000000000000 | HOL-FOUR-WINDOW-DIAGONAL-TAIL | ready; independently verified exact full-domain diagonal occupation lower |
+| Holstein/chain_24_P_e4_w1_g1 | -55787523702445422500711727426345711609749833/4670415190315621428538937154375000000000000 t, total | -55787523702445422500711727426345711609749833/4670415190315621428538937154375000000000000 | HOL-FOUR-WINDOW-DIAGONAL-TAIL | ready; independently verified exact full-domain diagonal occupation lower |
+| Holstein/chain_60_O_e4_w1_g1 | -55787523702445422500711727426345711609749833/4670415190315621428538937154375000000000000 t, total | -55787523702445422500711727426345711609749833/4670415190315621428538937154375000000000000 | HOL-FOUR-WINDOW-DIAGONAL-TAIL | ready; independently verified exact full-domain diagonal occupation lower |
+| Holstein/chain_12_O_e4_w1_g1 | -55787523702445422500711727426345711609749833/4670415190315621428538937154375000000000000 t, total | -55787523702445422500711727426345711609749833/4670415190315621428538937154375000000000000 | HOL-FOUR-WINDOW-DIAGONAL-TAIL | ready; independently verified exact full-domain diagonal occupation lower |

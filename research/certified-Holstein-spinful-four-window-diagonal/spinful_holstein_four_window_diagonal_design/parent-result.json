@@ -1,0 +1,569 @@
+{
+  "status": "pass",
+  "floor": "-239/20",
+  "blocks": [
+    {
+      "L": 4,
+      "u": 1,
+      "d": 1,
+      "D": 16,
+      "N": 104976,
+      "links": 746496,
+      "rows": 160000,
+      "iterations": 62,
+      "solverInfo": 0,
+      "relativeResidual": 8.378668657850959e-11,
+      "solverSeconds": 0.06593383199651726,
+      "minDiagonal": 1.49375,
+      "minSolution": 1.4403673235076553e-10,
+      "maxSolution": 71.6945184241152,
+      "q": "q-4-1-1.bin",
+      "qsha": "51017ab76cf74509e5bd0415bbee821884d1e4154cb25d3e224f343dad2e02d4",
+      "minQ": 72206961473,
+      "maxQ": 1000000000000000,
+      "exactChecked": 160000,
+      "minimum": "499099493761/1250000000000000",
+      "minRow": [
+        0,
+        [
+          8,
+          0,
+          0,
+          0
+        ]
+      ],
+      "exactSeconds": 0.5539728339936119,
+      "passGate": true
+    },
+    {
+      "L": 4,
+      "u": 1,
+      "d": 2,
+      "D": 24,
+      "N": 157464,
+      "links": 1408428,
+      "rows": 240000,
+      "iterations": 50,
+      "solverInfo": 0,
+      "relativeResidual": 6.86545147027132e-11,
+      "solverSeconds": 0.06678961899888236,
+      "minDiagonal": 2.2406249999999996,
+      "minSolution": 2.1551927674995244e-10,
+      "maxSolution": 7.431587759023874,
+      "q": "q-4-1-2.bin",
+      "qsha": "091bf3b7b898db8b7ab45282023964fc8cf5ae11ecdce9aea65d9dc4d0e0da0e",
+      "minQ": 1242388341976,
+      "maxQ": 1000000000000000,
+      "exactChecked": 240000,
+      "minimum": "27739678761241/5000000000000000",
+      "minRow": [
+        1,
+        [
+          8,
+          0,
+          0,
+          0
+        ]
+      ],
+      "exactSeconds": 0.8813730819965713,
+      "passGate": true
+    },
+    {
+      "L": 4,
+      "u": 2,
+      "d": 2,
+      "D": 36,
+      "N": 236196,
+      "links": 2440692,
+      "rows": 360000,
+      "iterations": 66,
+      "solverInfo": 0,
+      "relativeResidual": 7.166019430521155e-11,
+      "solverSeconds": 0.28352707299927715,
+      "minDiagonal": 2.9875,
+      "minSolution": 5.054083028166809e-10,
+      "maxSolution": 10.38254605196041,
+      "q": "q-4-2-2.bin",
+      "qsha": "e92294d5d5c6a2743443b695c19f2e67cafc5c58d56215285bd4144012e444e7",
+      "minQ": 17222942361,
+      "maxQ": 1000000000000000,
+      "exactChecked": 360000,
+      "minimum": "34847507257/468750000000000",
+      "minRow": [
+        21,
+        [
+          8,
+          0,
+          0,
+          8
+        ]
+      ],
+      "exactSeconds": 1.3539975299936486,
+      "passGate": true
+    },
+    {
+      "L": 4,
+      "u": 0,
+      "d": 1,
+      "D": 4,
+      "N": 26244,
+      "links": 112266,
+      "rows": 40000,
+      "iterations": 29,
+      "solverInfo": 0,
+      "relativeResidual": 5.854474927440173e-11,
+      "solverSeconds": 0.02810279800905846,
+      "minDiagonal": 0.746875,
+      "minSolution": 1.01200578190699e-10,
+      "maxSolution": 19.150412358639144,
+      "q": "q-4-0-1.bin",
+      "qsha": "3ed7ddc46d0589e0f6cb3892d5244de562a439ac0dfb7993a7adf1843ed0664a",
+      "minQ": 8421357195887,
+      "maxQ": 1000000000000000,
+      "exactChecked": 40000,
+      "minimum": "7832729509367/150000000000000",
+      "minRow": [
+        1,
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "exactSeconds": 0.13323005799611565,
+      "passGate": true
+    },
+    {
+      "L": 4,
+      "u": 0,
+      "d": 2,
+      "D": 6,
+      "N": 39366,
+      "links": 258066,
+      "rows": 60000,
+      "iterations": 28,
+      "solverInfo": 0,
+      "relativeResidual": 6.52081537049757e-11,
+      "solverSeconds": 0.011387595994165167,
+      "minDiagonal": 1.49375,
+      "minSolution": 1.3033646460944673e-10,
+      "maxSolution": 3.8078031861073134,
+      "q": "q-4-0-2.bin",
+      "qsha": "9dbbf66178f051283176517b0f25021739c0a12412d039e33885ff1c4204ab40",
+      "minQ": 52958589783481,
+      "maxQ": 1000000000000000,
+      "exactChecked": 60000,
+      "minimum": "328273269104507/1250000000000000",
+      "minRow": [
+        1,
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "exactSeconds": 0.212658595002722,
+      "passGate": true
+    },
+    {
+      "L": 3,
+      "u": 1,
+      "d": 1,
+      "D": 9,
+      "N": 6561,
+      "links": 43497,
+      "rows": 9000,
+      "iterations": 56,
+      "solverInfo": 0,
+      "relativeResidual": 9.433760389896686e-11,
+      "solverSeconds": 0.0029419790080282837,
+      "minDiagonal": 1.49375,
+      "minSolution": 4.740003718377209e-08,
+      "maxSolution": 26.56547769724936,
+      "q": "q-3-1-1.bin",
+      "qsha": "199702d7647315fbd9b9dd838f3cda6c357eb91bd92d352519c2dc8290390222",
+      "minQ": 279260685716,
+      "maxQ": 1000000000000000,
+      "exactChecked": 9000,
+      "minimum": "58459392577/60000000000000",
+      "minRow": [
+        8,
+        [
+          0,
+          0,
+          8
+        ]
+      ],
+      "exactSeconds": 0.02923940500477329,
+      "passGate": true
+    },
+    {
+      "L": 3,
+      "u": 1,
+      "d": 2,
+      "D": 9,
+      "N": 6561,
+      "links": 51273,
+      "rows": 9000,
+      "iterations": 40,
+      "solverInfo": 0,
+      "relativeResidual": 9.119199227659376e-11,
+      "solverSeconds": 0.0023292349942494184,
+      "minDiagonal": 2.2406249999999996,
+      "minSolution": 1.0203246916576931e-07,
+      "maxSolution": 2.8924420386752416,
+      "q": "q-3-1-2.bin",
+      "qsha": "6640aa1388d7030b399fbe193f5ff1dadfaf7a3e52f4f08771511cc920ad8168",
+      "minQ": 10885731290610,
+      "maxQ": 1000000000000000,
+      "exactChecked": 9000,
+      "minimum": "344896144970261/15000000000000000",
+      "minRow": [
+        7,
+        [
+          0,
+          0,
+          8
+        ]
+      ],
+      "exactSeconds": 0.029417347002890892,
+      "passGate": true
+    },
+    {
+      "L": 3,
+      "u": 2,
+      "d": 2,
+      "D": 9,
+      "N": 6561,
+      "links": 55161,
+      "rows": 9000,
+      "iterations": 43,
+      "solverInfo": 0,
+      "relativeResidual": 5.691069737995022e-11,
+      "solverSeconds": 0.0026266439963364974,
+      "minDiagonal": 2.9875,
+      "minSolution": 5.303874675088949e-07,
+      "maxSolution": 1.9130009337075005,
+      "q": "q-3-2-2.bin",
+      "qsha": "fa9290c9c19b765804ac5270bc22e8f857d74254a20016c2ff4cad1e40cfde13",
+      "minQ": 2245818269029,
+      "maxQ": 1000000000000000,
+      "exactChecked": 9000,
+      "minimum": "5058551836529/1250000000000000",
+      "minRow": [
+        4,
+        [
+          8,
+          0,
+          8
+        ]
+      ],
+      "exactSeconds": 0.03069410999887623,
+      "passGate": true
+    },
+    {
+      "L": 3,
+      "u": 0,
+      "d": 1,
+      "D": 3,
+      "N": 2187,
+      "links": 8991,
+      "rows": 3000,
+      "iterations": 28,
+      "solverInfo": 0,
+      "relativeResidual": 9.807703568671212e-11,
+      "solverSeconds": 0.0007701060094404966,
+      "minDiagonal": 0.746875,
+      "minSolution": 3.06677334176347e-08,
+      "maxSolution": 10.877289437149662,
+      "q": "q-3-0-1.bin",
+      "qsha": "1dfc71f92b69014d1055b40454ca52efb3ef2bc7bc8644bf7e6188dcc8ffc992",
+      "minQ": 22193362153012,
+      "maxQ": 1000000000000000,
+      "exactChecked": 3000,
+      "minimum": "14364791973131/156250000000000",
+      "minRow": [
+        1,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "exactSeconds": 0.009064388999831863,
+      "passGate": true
+    },
+    {
+      "L": 3,
+      "u": 0,
+      "d": 2,
+      "D": 3,
+      "N": 2187,
+      "links": 12879,
+      "rows": 3000,
+      "iterations": 24,
+      "solverInfo": 0,
+      "relativeResidual": 5.121283189585868e-11,
+      "solverSeconds": 0.0008038360101636499,
+      "minDiagonal": 1.49375,
+      "minSolution": 4.580728286875164e-08,
+      "maxSolution": 2.0258315559282982,
+      "q": "q-3-0-2.bin",
+      "qsha": "ebc095e20bd212931d557dc61459a046d0413ea75c93a00c5afd92e9e943eb26",
+      "minQ": 170578507468559,
+      "maxQ": 1000000000000000,
+      "exactChecked": 3000,
+      "minimum": "4936244561334407/10000000000000000",
+      "minRow": [
+        1,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "exactSeconds": 0.009453683000174351,
+      "passGate": true
+    },
+    {
+      "L": 2,
+      "u": 1,
+      "d": 1,
+      "D": 4,
+      "N": 324,
+      "links": 1836,
+      "rows": 400,
+      "iterations": 45,
+      "solverInfo": 0,
+      "relativeResidual": 5.29403469646019e-11,
+      "solverSeconds": 0.0006956760043976828,
+      "minDiagonal": 1.49375,
+      "minSolution": 4.9347540039910936e-05,
+      "maxSolution": 10.977114417692256,
+      "q": "q-2-1-1.bin",
+      "qsha": "fffc809d49fd1a8f31c1d2565daa5f751b660727a563fa36ae77de6a896dd5fe",
+      "minQ": 4162840734668,
+      "maxQ": 1000000000000000,
+      "exactChecked": 400,
+      "minimum": "17731218086419/7500000000000000",
+      "minRow": [
+        3,
+        [
+          0,
+          8
+        ]
+      ],
+      "exactSeconds": 0.0012674699974013492,
+      "passGate": true
+    },
+    {
+      "L": 2,
+      "u": 1,
+      "d": 2,
+      "D": 2,
+      "N": 162,
+      "links": 900,
+      "rows": 200,
+      "iterations": 30,
+      "solverInfo": 0,
+      "relativeResidual": 7.661780582007082e-11,
+      "solverSeconds": 0.00044528700527735054,
+      "minDiagonal": 2.2406249999999996,
+      "minSolution": 0.0002319543038339407,
+      "maxSolution": 1.2271936075038217,
+      "q": "q-2-1-2.bin",
+      "qsha": "a22378355f0eb3d118aa6c67002c8a38005824b2a36ebf2fc85551aa24b46afe",
+      "minQ": 55870010287467,
+      "maxQ": 1000000000000000,
+      "exactChecked": 200,
+      "minimum": "929727922185097/15000000000000000",
+      "minRow": [
+        1,
+        [
+          8,
+          8
+        ]
+      ],
+      "exactSeconds": 0.0006289979937719181,
+      "passGate": true
+    },
+    {
+      "L": 2,
+      "u": 2,
+      "d": 2,
+      "D": 1,
+      "N": 81,
+      "links": 369,
+      "rows": 100,
+      "iterations": 29,
+      "solverInfo": 0,
+      "relativeResidual": 7.140005601454759e-11,
+      "solverSeconds": 0.00039401200774591416,
+      "minDiagonal": 2.9875,
+      "minSolution": 0.0007482213985293343,
+      "maxSolution": 0.6868851627203697,
+      "q": "q-2-2-2.bin",
+      "qsha": "addccc5a7edfdb53719247e18e3ba18a1809e8d9fc13bd48f6da0ba7ec737d16",
+      "minQ": 17833571311430,
+      "maxQ": 1000000000000000,
+      "exactChecked": 100,
+      "minimum": "10358560916229/312500000000000",
+      "minRow": [
+        0,
+        [
+          8,
+          8
+        ]
+      ],
+      "exactSeconds": 0.000300493004033342,
+      "passGate": true
+    },
+    {
+      "L": 2,
+      "u": 0,
+      "d": 1,
+      "D": 2,
+      "N": 162,
+      "links": 612,
+      "rows": 200,
+      "iterations": 23,
+      "solverInfo": 0,
+      "relativeResidual": 8.797532391291e-11,
+      "solverSeconds": 0.00033991200325544924,
+      "minDiagonal": 0.746875,
+      "minSolution": 1.0716900222664898e-05,
+      "maxSolution": 5.30805715463855,
+      "q": "q-2-0-1.bin",
+      "qsha": "fb1e58e36a7aade5d618a704bdfe2b34d70eab76356480526442dc3a19dc1395",
+      "minQ": 79408871913208,
+      "maxQ": 1000000000000000,
+      "exactChecked": 200,
+      "minimum": "706473176679853/3750000000000000",
+      "minRow": [
+        1,
+        [
+          0,
+          0
+        ]
+      ],
+      "exactSeconds": 0.0005984129966236651,
+      "passGate": true
+    },
+    {
+      "L": 2,
+      "u": 0,
+      "d": 2,
+      "D": 1,
+      "N": 81,
+      "links": 369,
+      "rows": 100,
+      "iterations": 20,
+      "solverInfo": 0,
+      "relativeResidual": 2.7177417722596095e-11,
+      "solverSeconds": 0.0003639170026872307,
+      "minDiagonal": 1.49375,
+      "minSolution": 3.006278541471231e-05,
+      "maxSolution": 1.0062893978737433,
+      "q": "q-2-0-2.bin",
+      "qsha": "e545a5b8322e131c977218b12dd3eb95369b5d5be3fc55755517ea4162fb5074",
+      "minQ": 830181644058622,
+      "maxQ": 1000000000000000,
+      "exactChecked": 100,
+      "minimum": "1031241702839659/1250000000000000",
+      "minRow": [
+        0,
+        [
+          8,
+          8
+        ]
+      ],
+      "exactSeconds": 0.00030146499921102077,
+      "passGate": true
+    }
+  ],
+  "geometries": [
+    {
+      "id": "Holstein/chain_12_P_e4_w1_g1",
+      "L": 12,
+      "P": true,
+      "patches": 12,
+      "pieces": {
+        "(288, 192, 192, 288)": 12
+      },
+      "bonds": 12,
+      "floor": "-239/20"
+    },
+    {
+      "id": "Holstein/chain_16_O_e4_w1_g1",
+      "L": 16,
+      "P": false,
+      "patches": 19,
+      "pieces": {
+        "(288,)": 2,
+        "(192, 288)": 1,
+        "(192, 192, 288)": 1,
+        "(288, 192, 192, 288)": 13,
+        "(288, 192, 192)": 1,
+        "(288, 192)": 1
+      },
+      "bonds": 15,
+      "floor": "-239/20"
+    },
+    {
+      "id": "Holstein/chain_16_P_e4_w1_g1",
+      "L": 16,
+      "P": true,
+      "patches": 16,
+      "pieces": {
+        "(288, 192, 192, 288)": 16
+      },
+      "bonds": 16,
+      "floor": "-239/20"
+    },
+    {
+      "id": "Holstein/chain_24_O_e4_w1_g1",
+      "L": 24,
+      "P": false,
+      "patches": 27,
+      "pieces": {
+        "(288,)": 2,
+        "(192, 288)": 1,
+        "(192, 192, 288)": 1,
+        "(288, 192, 192, 288)": 21,
+        "(288, 192, 192)": 1,
+        "(288, 192)": 1
+      },
+      "bonds": 23,
+      "floor": "-239/20"
+    },
+    {
+      "id": "Holstein/chain_24_P_e4_w1_g1",
+      "L": 24,
+      "P": true,
+      "patches": 24,
+      "pieces": {
+        "(288, 192, 192, 288)": 24
+      },
+      "bonds": 24,
+      "floor": "-239/20"
+    },
+    {
+      "id": "Holstein/chain_60_O_e4_w1_g1",
+      "L": 60,
+      "P": false,
+      "patches": 63,
+      "pieces": {
+        "(288,)": 2,
+        "(192, 288)": 1,
+        "(192, 192, 288)": 1,
+        "(288, 192, 192, 288)": 57,
+        "(288, 192, 192)": 1,
+        "(288, 192)": 1
+      },
+      "bonds": 59,
+      "floor": "-239/20"
+    }
+  ]
+}

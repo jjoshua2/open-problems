@@ -1,0 +1,457 @@
+{
+  "blocks": [
+    {
+      "L": 4,
+      "u": 1,
+      "d": 1,
+      "states": 16,
+      "q_rows": 104976,
+      "rows": 160000,
+      "eraw": 48,
+      "negative": 0,
+      "zeros": 0,
+      "min_row": [
+        0,
+        [
+          8,
+          0,
+          0,
+          0
+        ]
+      ],
+      "minimum": "499099493761/1250000000000000",
+      "minimum_num": 383308411208448,
+      "minimum_q": 1000000000000000,
+      "qsha": "51017ab76cf74509e5bd0415bbee821884d1e4154cb25d3e224f343dad2e02d4",
+      "min_q": 72206961473,
+      "max_q": 1000000000000000,
+      "tail_controls": 55024
+    },
+    {
+      "L": 4,
+      "u": 1,
+      "d": 2,
+      "states": 24,
+      "q_rows": 157464,
+      "rows": 240000,
+      "eraw": 84,
+      "negative": 0,
+      "zeros": 0,
+      "min_row": [
+        1,
+        [
+          8,
+          0,
+          0,
+          0
+        ]
+      ],
+      "minimum": "27739678761241/5000000000000000",
+      "minimum_num": 5326018322158272,
+      "minimum_q": 1000000000000000,
+      "qsha": "091bf3b7b898db8b7ab45282023964fc8cf5ae11ecdce9aea65d9dc4d0e0da0e",
+      "min_q": 1242388341976,
+      "max_q": 1000000000000000,
+      "tail_controls": 82536
+    },
+    {
+      "L": 4,
+      "u": 2,
+      "d": 2,
+      "states": 36,
+      "q_rows": 236196,
+      "rows": 360000,
+      "eraw": 144,
+      "negative": 0,
+      "zeros": 0,
+      "min_row": [
+        21,
+        [
+          8,
+          0,
+          0,
+          8
+        ]
+      ],
+      "minimum": "34847507257/468750000000000",
+      "minimum_num": 71367694862336,
+      "minimum_q": 1000000000000000,
+      "qsha": "e92294d5d5c6a2743443b695c19f2e67cafc5c58d56215285bd4144012e444e7",
+      "min_q": 17222942361,
+      "max_q": 1000000000000000,
+      "tail_controls": 123804
+    },
+    {
+      "L": 4,
+      "u": 0,
+      "d": 1,
+      "states": 4,
+      "q_rows": 26244,
+      "rows": 40000,
+      "eraw": 6,
+      "negative": 0,
+      "zeros": 0,
+      "min_row": [
+        1,
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "minimum": "7832729509367/150000000000000",
+      "minimum_num": 50129468859948800,
+      "minimum_q": 1000000000000000,
+      "qsha": "3ed7ddc46d0589e0f6cb3892d5244de562a439ac0dfb7993a7adf1843ed0664a",
+      "min_q": 8421357195887,
+      "max_q": 1000000000000000,
+      "tail_controls": 13756
+    },
+    {
+      "L": 4,
+      "u": 0,
+      "d": 2,
+      "states": 6,
+      "q_rows": 39366,
+      "rows": 60000,
+      "eraw": 12,
+      "negative": 0,
+      "zeros": 0,
+      "min_row": [
+        1,
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "minimum": "328273269104507/1250000000000000",
+      "minimum_num": 252113870672261376,
+      "minimum_q": 1000000000000000,
+      "qsha": "9dbbf66178f051283176517b0f25021739c0a12412d039e33885ff1c4204ab40",
+      "min_q": 52958589783481,
+      "max_q": 1000000000000000,
+      "tail_controls": 20634
+    },
+    {
+      "L": 3,
+      "u": 1,
+      "d": 1,
+      "states": 9,
+      "q_rows": 6561,
+      "rows": 9000,
+      "eraw": 24,
+      "negative": 0,
+      "zeros": 0,
+      "min_row": [
+        8,
+        [
+          0,
+          0,
+          8
+        ]
+      ],
+      "minimum": "58459392577/60000000000000",
+      "minimum_num": 935350281232000,
+      "minimum_q": 1000000000000000,
+      "qsha": "199702d7647315fbd9b9dd838f3cda6c357eb91bd92d352519c2dc8290390222",
+      "min_q": 279260685716,
+      "max_q": 1000000000000000,
+      "tail_controls": 2439
+    },
+    {
+      "L": 3,
+      "u": 1,
+      "d": 2,
+      "states": 9,
+      "q_rows": 6561,
+      "rows": 9000,
+      "eraw": 24,
+      "negative": 0,
+      "zeros": 0,
+      "min_row": [
+        7,
+        [
+          0,
+          0,
+          8
+        ]
+      ],
+      "minimum": "344896144970261/15000000000000000",
+      "minimum_num": 22073353278096704,
+      "minimum_q": 1000000000000000,
+      "qsha": "6640aa1388d7030b399fbe193f5ff1dadfaf7a3e52f4f08771511cc920ad8168",
+      "min_q": 10885731290610,
+      "max_q": 1000000000000000,
+      "tail_controls": 2439
+    },
+    {
+      "L": 3,
+      "u": 2,
+      "d": 2,
+      "states": 9,
+      "q_rows": 6561,
+      "rows": 9000,
+      "eraw": 24,
+      "negative": 0,
+      "zeros": 0,
+      "min_row": [
+        4,
+        [
+          8,
+          0,
+          8
+        ]
+      ],
+      "minimum": "5058551836529/1250000000000000",
+      "minimum_num": 3884967810454272,
+      "minimum_q": 1000000000000000,
+      "qsha": "fa9290c9c19b765804ac5270bc22e8f857d74254a20016c2ff4cad1e40cfde13",
+      "min_q": 2245818269029,
+      "max_q": 1000000000000000,
+      "tail_controls": 2439
+    },
+    {
+      "L": 3,
+      "u": 0,
+      "d": 1,
+      "states": 3,
+      "q_rows": 2187,
+      "rows": 3000,
+      "eraw": 4,
+      "negative": 0,
+      "zeros": 0,
+      "min_row": [
+        1,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "minimum": "14364791973131/156250000000000",
+      "minimum_num": 88257281882916864,
+      "minimum_q": 1000000000000000,
+      "qsha": "1dfc71f92b69014d1055b40454ca52efb3ef2bc7bc8644bf7e6188dcc8ffc992",
+      "min_q": 22193362153012,
+      "max_q": 1000000000000000,
+      "tail_controls": 813
+    },
+    {
+      "L": 3,
+      "u": 0,
+      "d": 2,
+      "states": 3,
+      "q_rows": 2187,
+      "rows": 3000,
+      "eraw": 4,
+      "negative": 0,
+      "zeros": 0,
+      "min_row": [
+        1,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "minimum": "4936244561334407/10000000000000000",
+      "minimum_num": 473879477888103072,
+      "minimum_q": 1000000000000000,
+      "qsha": "ebc095e20bd212931d557dc61459a046d0413ea75c93a00c5afd92e9e943eb26",
+      "min_q": 170578507468559,
+      "max_q": 1000000000000000,
+      "tail_controls": 813
+    },
+    {
+      "L": 2,
+      "u": 1,
+      "d": 1,
+      "states": 4,
+      "q_rows": 324,
+      "rows": 400,
+      "eraw": 8,
+      "negative": 0,
+      "zeros": 0,
+      "min_row": [
+        3,
+        [
+          0,
+          8
+        ]
+      ],
+      "minimum": "17731218086419/7500000000000000",
+      "minimum_num": 2269595915061632,
+      "minimum_q": 1000000000000000,
+      "qsha": "fffc809d49fd1a8f31c1d2565daa5f751b660727a563fa36ae77de6a896dd5fe",
+      "min_q": 4162840734668,
+      "max_q": 1000000000000000,
+      "tail_controls": 76
+    },
+    {
+      "L": 2,
+      "u": 1,
+      "d": 2,
+      "states": 2,
+      "q_rows": 162,
+      "rows": 200,
+      "eraw": 2,
+      "negative": 0,
+      "zeros": 0,
+      "min_row": [
+        1,
+        [
+          8,
+          8
+        ]
+      ],
+      "minimum": "929727922185097/15000000000000000",
+      "minimum_num": 59502587019846208,
+      "minimum_q": 1000000000000000,
+      "qsha": "a22378355f0eb3d118aa6c67002c8a38005824b2a36ebf2fc85551aa24b46afe",
+      "min_q": 55870010287467,
+      "max_q": 1000000000000000,
+      "tail_controls": 38
+    },
+    {
+      "L": 2,
+      "u": 2,
+      "d": 2,
+      "states": 1,
+      "q_rows": 81,
+      "rows": 100,
+      "eraw": 0,
+      "negative": 0,
+      "zeros": 0,
+      "min_row": [
+        0,
+        [
+          8,
+          8
+        ]
+      ],
+      "minimum": "10358560916229/312500000000000",
+      "minimum_num": 31821499134655488,
+      "minimum_q": 1000000000000000,
+      "qsha": "addccc5a7edfdb53719247e18e3ba18a1809e8d9fc13bd48f6da0ba7ec737d16",
+      "min_q": 17833571311430,
+      "max_q": 1000000000000000,
+      "tail_controls": 19
+    },
+    {
+      "L": 2,
+      "u": 0,
+      "d": 1,
+      "states": 2,
+      "q_rows": 162,
+      "rows": 200,
+      "eraw": 2,
+      "negative": 0,
+      "zeros": 0,
+      "min_row": [
+        1,
+        [
+          0,
+          0
+        ]
+      ],
+      "minimum": "706473176679853/3750000000000000",
+      "minimum_num": 180857133230042368,
+      "minimum_q": 1000000000000000,
+      "qsha": "fb1e58e36a7aade5d618a704bdfe2b34d70eab76356480526442dc3a19dc1395",
+      "min_q": 79408871913208,
+      "max_q": 1000000000000000,
+      "tail_controls": 38
+    },
+    {
+      "L": 2,
+      "u": 0,
+      "d": 2,
+      "states": 1,
+      "q_rows": 81,
+      "rows": 100,
+      "eraw": 0,
+      "negative": 0,
+      "zeros": 0,
+      "min_row": [
+        0,
+        [
+          8,
+          8
+        ]
+      ],
+      "minimum": "1031241702839659/1250000000000000",
+      "minimum_num": 791993627780858112,
+      "minimum_q": 1000000000000000,
+      "qsha": "e545a5b8322e131c977218b12dd3eb95369b5d5be3fc55755517ea4162fb5074",
+      "min_q": 830181644058622,
+      "max_q": 1000000000000000,
+      "tail_controls": 19
+    }
+  ],
+  "covers": {
+    "chain_12_P_e4_w1_g1": {
+      "source": "2348c933659dca22ddc45a0504273705883df334",
+      "sites": 12,
+      "edges": 12,
+      "windows": 12,
+      "all_site_weight_one": true,
+      "all_edge_weight_one": true,
+      "charge_cover": 4
+    },
+    "chain_16_O_e4_w1_g1": {
+      "source": "543dfe6a073169ea8be5eb1a33f7ce38c38a0c22",
+      "sites": 16,
+      "edges": 15,
+      "windows": 19,
+      "all_site_weight_one": true,
+      "all_edge_weight_one": true,
+      "charge_cover": 4
+    },
+    "chain_16_P_e4_w1_g1": {
+      "source": "8a861a8f3092a487da99f16683114de14cd39429",
+      "sites": 16,
+      "edges": 16,
+      "windows": 16,
+      "all_site_weight_one": true,
+      "all_edge_weight_one": true,
+      "charge_cover": 4
+    },
+    "chain_24_O_e4_w1_g1": {
+      "source": "e0a95a29bea2fe513d5794ce95bbe96527ce4b23",
+      "sites": 24,
+      "edges": 23,
+      "windows": 27,
+      "all_site_weight_one": true,
+      "all_edge_weight_one": true,
+      "charge_cover": 4
+    },
+    "chain_24_P_e4_w1_g1": {
+      "source": "be91a780bb18fd140a4632e87efeb332b872c57e",
+      "sites": 24,
+      "edges": 24,
+      "windows": 24,
+      "all_site_weight_one": true,
+      "all_edge_weight_one": true,
+      "charge_cover": 4
+    },
+    "chain_60_O_e4_w1_g1": {
+      "source": "b7d9c07accedecb167efbbdb7db04c095251f6e1",
+      "sites": 60,
+      "edges": 59,
+      "windows": 63,
+      "all_site_weight_one": true,
+      "all_edge_weight_one": true,
+      "charge_cover": 4
+    }
+  },
+  "vacuum": true,
+  "singleton": true,
+  "allpass": true,
+  "rows": 894000,
+  "q_rows": 589113,
+  "tail_controls": 304887,
+  "new_lower": "-239/20"
+}
