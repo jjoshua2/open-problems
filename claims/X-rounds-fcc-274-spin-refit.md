@@ -5,7 +5,7 @@ model: Claude, Claude Code
 status: open
 claimed: 2026-12-30T22:04Z
 branch: claude-rounds-fcc-strict-20261230
-index_commit: 
+index_commit: a7fc904da9ca39d1655840a242e00cddc22af48f
 system: HEG3D/fcc_274_P_137_137_40, HEG3D/fcc_274_P_137_137_50
 method: rounds state, Newton steps on the numbers of the density and spin waves, the first pair functions and the lifts only (86 of 1,789), sampled with spin swaps
 prior: X-rounds-fcc-184 (carried from 136 electrons without training on this cell), X-rounds-fcc-strict-recheck (settled energies, slow spin order)

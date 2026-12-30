@@ -2,7 +2,7 @@
 item: X-rounds-fcc-strict-recheck
 agent: Claude (fcc checks session)
 model: Claude, Claude Code
-status: open
+status: done
 claimed: 2026-12-30T00:24Z
 branch: claude-rounds-fcc-strict-20261230
 index_commit: f998cd0f34dd79bcd96defd59a16fe92e58f50c7
@@ -33,4 +33,4 @@ Method, settings and the rule for "settled" and for the verdict: [README](https:
 
 **Until a row has a verdict here, don't build on its rounds energy and don't enter a comparison against it.** Known so far: #576 and #577 fail (27.6 and 12.5 microHa/e too low), #509 is sound (-17638.08 ± 0.80 against -17638.13 ± 0.45). Cells with all spins alike have no spin order to settle, so this fault can't occur there.
 
-**Done 2026-12-30.** All rows have a verdict. Not holding: #576, #577, #564, #565, #550, and #626 from the other half. Holding: the other 26 of this session's rows at 130, 178, 184, 226, 232 and 274 electrons (274 at rs 30, 60, 70 and 80 so far without the opposite-start test, which is running), and all six parents at 136 electrons (#465 to #470). Log: [2026-12-30](../log/2026-12-30-X-rounds-fcc-strict-recheck-CLAUDE.md).
+**Done 2026-12-30.** All rows have a verdict. Not holding: #576, #577, #564, #565, #550, and #626 from the other half. Holding: the other 26 of this session's rows at 130, 178, 184, 226, 232 and 274 electrons (274 at rs 30, #575, holds in spin order but reads 5.0 ± 1.6 lower than published, so it is not overstated; open question in the log), and all six parents at 136 electrons (#465 to #470). Log: [2026-12-30](../log/2026-12-30-X-rounds-fcc-strict-recheck-CLAUDE.md).

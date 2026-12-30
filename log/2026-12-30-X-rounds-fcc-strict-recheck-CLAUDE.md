@@ -13,7 +13,7 @@ method: replay of the frozen rounds states with the strict double engine (rounds
 prior: E-437, X-rounds-fcc-184 (states and energies), X-rounds-float-audit and audit/heg113/PRECISION.md (old build wrong on GCC 14.2), X-q15-checks-232-274 (plain states)
 baseline: open entries 575 to 580, 8,192 samples each, 100 warm-up moves from plain-state positions
 control: old build against JAX x64 on all 54 rows, range below 2e-8 in log amplitude; strict build on 256 equilibrium positions at rs 30 and 60, energies equal to 1e-9 microHa/e
-comparison: settled minus published in microHa/e, 274 electrons rs 40 +27.6 +- 1.2 and rs 50 +12.5 +- 0.7, 226 electrons rs 40 +38.2 +- 1.5 and rs 50 +5.6 +- 0.8, 178 electrons rs 80 +2.5 +- 0.4; the other 32 rows tested here agree within 3 combined errors
+comparison: settled minus published in microHa/e, 274 electrons rs 40 +27.6 +- 1.2 and rs 50 +12.5 +- 0.7, 226 electrons rs 40 +38.2 +- 1.5 and rs 50 +5.6 +- 0.8, 178 electrons rs 80 +2.5 +- 0.4; 31 of the other 32 rows tested here agree within 3 combined errors, 274 electrons rs 30 is 5.0 +- 1.6 lower than published
 retry: a rounds state whose spin order is trained at this cell, or any row whose chains agree in D from two kinds of start
 outcome: mixed
 evidence: own sampling
@@ -85,6 +85,14 @@ pr: none
 | 232 (145:87) | 60 | #572 | -12269.60 ± 0.19 | -12269.03 ± 0.53 | +0.6 ± 0.6 | 1 | 4, 3 ± 2 | 40 | 112 | +21 | sound |
 | 232 (145:87) | 70 | #573 | -10663.85 ± 0.19 | -10664.48 ± 0.46 | -0.6 ± 0.5 | -3 | -3, 2 ± 2 | 40 | 93 | +19 | sound |
 | 232 (145:87) | 80 | #574 | -9437.44 ± 0.13 | -9437.04 ± 0.28 | +0.4 ± 0.3 | -19 | -30, -31 ± 2 | 40 | 89 | +18 | sound |
+| 274 (137:137) | 30 | #575 | -22651.98 ± 0.60 | -22656.96 ± 1.46 | -5.0 ± 1.6 | 75 | 77, 75 ± 2 | 40 | 204 | +35 | **fails** |
+| 274 (137:137) | 60 | #578 | -12267.96 ± 0.23 | -12268.10 ± 0.61 | -0.1 ± 0.7 | 77 | 74, 69 ± 2 | 40 | 108 | +21 | sound |
+| 274 (137:137) | 70 | #579 | -10662.46 ± 0.18 | -10662.90 ± 0.53 | -0.4 ± 0.6 | 60 | 62, 58 ± 3 | 40 | 90 | +19 | sound |
+| 274 (137:137) | 80 | #580 | -9435.17 ± 0.16 | -9435.30 ± 0.41 | -0.1 ± 0.4 | 53 | 55, 55 ± 3 | 40 | 92 | +17 | sound |
 <!-- verdicts end -->
+
+**274 electrons, rs 30, 60, 70 and 80 from opposite spin orders (22:00Z).** All four settle at the spin order of the published runs. rs 60, 70 and 80 also agree in energy. **rs 30 (#575) does not, in the other direction:** -22656.96 ± 1.46 on 1,024 samples, 5.0 ± 1.6 *below* the published value, 3.1 combined errors, so the rule says "fails". The first fresh run gave -22652.52 ± 0.85 on 4,096 samples. The three values together have chi-squared about 10 for 2 degrees of freedom. Spin order is not the reason, and the entry is not too low. Open. The fixed next step is to extend these same chains to 4,096 samples and keep every sample, not a new seed.
+
+**What does not explain the failures.** The coefficient of the longest spin-density waves is +1.8 in both failing 274-electron states and -2.7 in the sound one at rs 30, but it is as large or larger in sound rows (+3.1 at 184 electrons rs 80), and small at 226 electrons rs 40, which fails most.
 
 **Decision.** Rows marked "fails" need the settled value. Corrected entries (same weights) are prepared as new pull requests for #550, #565, #576 and #577, not opened. #564 can close without one, because our plain entry #496 is 16 lower there. At 274 electrons rs 40 no other entry of ours is open. Before anyone enters or measures another rounds state of a fluid with both spins: compare D and the energy from two kinds of start, or add swaps. The 136-electron parents (#465 to #470) hold at all six densities. A new plain entry for 274 electrons at rs 40 is prepared too ([X-q15-checks-232-274](2026-12-24-X-q15-checks-232-274-CLAUDE.md)), which makes the corrected #576 unnecessary. Not done: a run with the verifier's samplers on any of these states. What stands on each cell: README in the artifacts folder.
