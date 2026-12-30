@@ -78,6 +78,7 @@ mult = json.load(open(os.environ['BONDS']))['mult'] if os.environ.get('BONDS') e
 def sweeps(ns, label, shift=0):
     d.dmrg(mpo, ket, n_sweeps=-1, bond_dims=[max(mult)]*ns, noises=[0]*ns, thrds=[1e-7]*ns, iprint=0, tol=0); G = d._dmrg
     row = [int(v) for v in mult[1:N]]+[1]; G.site_dependent_bond_dims = d.bw.b.VectorVectorUBond([d.bw.b.VectorUBond(row)]*ns); G.me.init_environments(False)
+    if os.environ.get('TRUNC'): G.trunc_type = G.trunc_type | getattr(d.bw.b.TruncationTypes, os.environ['TRUNC'])       # Reduced: rank multiplets by weight per state
     G.solve(ns, ket.center == 0, 0); ket.save_data(); print(label, [unit*float(e[0]) for e in G.energies], f'{time.time()-t0:.0f}s', flush=True)
 if ket.dot == 2: sweeps(int(os.environ.get('SW2', '2')), 'two-site sweeps at the chosen bonds')
 if ket.dot != 1: ket = d.adjust_mps(ket, dot=1)[0]

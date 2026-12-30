@@ -20,7 +20,7 @@ for p in (0, 1, 2, 3):
         if cost(cut(mid, p)[0])['tflop_energy'] > lim: lo = mid
         else: hi = mid
     n, w, m = cut(hi, p); print(f'p={p} total dropped {w:.3e} max per bond chi {max(n)} multiplets {max(m)} cost {cost(n)["tflop_energy"]:.0f}')
-    if p == 2: json.dump({'chi': [int(v) for v in n], 'mult': [int(v) for v in m], 'lam': hi}, open(f.replace('.npz', '.alloc.json'), 'w'))
+    if p == 2: json.dump({'chi': [int(v) for v in n], 'mult': [int(v) for v in m]+[1], 'lam': hi}, open(f.replace('.npz', '.alloc-state.json'), 'w'))
 for D in (400, 700, 750, 1000):       # uniform number of multiplets, by per-state and by per-multiplet weight
     n, w = [1], 0.; n2, w2 = [1], 0.
     for k in range(1, N):
