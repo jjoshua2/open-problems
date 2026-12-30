@@ -1,0 +1,12 @@
+{
+  "input": "05136841a061a1a77335ab3d51e8a6ae2e2a5d0a81ec152e64fd67f11886ade4",
+  "scale": 0.33416007068652975,
+  "orientation": 1,
+  "raw": 0.03700674157062167,
+  "energy_center": -7696.305875203109,
+  "energy_p95": 16.89116159376157,
+  "influence_p95": 4.159009677325313,
+  "coefficients": {
+    "hermitian": 0.9302496699576985
+  }
+}

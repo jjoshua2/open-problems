@@ -12,7 +12,8 @@ from reverse100 import digest
 from draw100 import check
 
 
-def simulate():
+def simulate(*, seed=1006411, half=12, blocks=1024):
+    assert half > 1 and blocks > 0 and blocks % 64 == 0
     check()
     assert hashlib.sha256(Path("joint.npz").read_bytes()).hexdigest() == digest
     I, m = load(100)
@@ -22,11 +23,10 @@ def simulate():
     P = Engine(I, p, "double")
     binary = hashlib.sha256(Path(E.lib._name).read_bytes()).hexdigest()
     assert binary == "1b294ce234eda34cae2d396df05f35015cc9b5c16b8ba23040e35295fd2abc8f"
-    seed = 1006411
     rng = np.random.default_rng(seed)
-    z = rng.normal(size=(12, 64, 3)) * 0.8 / 100**0.25 + lattice_of(I)[1]
-    u = rng.random(size=(12, 64, 3)) * E.cell.box
-    x = 100 * np.concatenate([z, u]).reshape(24, 192)
+    z = rng.normal(size=(half, 64, 3)) * 0.8 / 100**0.25 + lattice_of(I)[1]
+    u = rng.random(size=(half, 64, 3)) * E.cell.box
+    x = 100 * np.concatenate([z, u]).reshape(2 * half, 192)
 
     def step(x, tau, k, d):
         return E.sample(q, x, tau, k, rng.integers(2**62), drift=d)
@@ -40,7 +40,7 @@ def simulate():
     widths = []
     width = 12.0
     for _ in range(28):
-        x[12:], _, ac = step(x[12:], width**2, 50, 0)
+        x[half:], _, ac = step(x[half:], width**2, 50, 0)
         width *= np.exp(ac - 0.45)
         widths.append([width, ac])
         warm.append(order(x))
@@ -52,13 +52,13 @@ def simulate():
         widths.append([tau, ac])
         warm.append(order(x))
     burn = time.monotonic() - t
-    print("warm", burn, tau, np.array(warm)[-1].reshape(2, 12).mean(1), flush=True)
+    print("warm", burn, tau, np.array(warm)[-1].reshape(2, half).mean(1), flush=True)
     ql = []
     acc = []
     rows = []
     signs = []
     pos = []
-    for k in range(1, 1025):
+    for k in range(1, blocks + 1):
         x, _, a = step(x, tau, 4, 1)
         x, l, b = step(x, tau / 8, 4, 0)
         ql.append(np.stack([order(x), l], -1))
@@ -98,7 +98,7 @@ def simulate():
             print(
                 "completed",
                 k,
-                np.array(ql)[-64:, :, 0].reshape(64, 2, 12).mean((0, 2)),
+                np.array(ql)[-64:, :, 0].reshape(64, 2, half).mean((0, 2)),
                 time.monotonic() - t,
                 flush=True,
             )

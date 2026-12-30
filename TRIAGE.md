@@ -6,13 +6,16 @@ Read the [fresh E-436 test](audit/bcc64/README.md) and the
 [controlled transfer](audit/gas-transfer/README.md). Keep the full BCC 64
 round at rs 80 and check absolute tails. Park the single linear order step.
 At rs 100 keep the [joint fit](audit/gas-refit/README.md#bcc-64) frozen.
-The [longer pilot](audit/gas-order/README.md#bcc-64) found order correlation
-over about 7.5 blocks. Keep both starts and the full mixed warm-up.
-Plan for enough independent chains per group and budget by the blocking error.
+The [2,048-block check](audit/gas-warm/README.md#bcc-64) passed its raw
+screen. Replicate on fresh parent-density chains. Keep both starts and the
+full mixed warm-up. Budget by the larger of chain and blocking errors.
+Check paired tails before using the promising variance correction.
 For E-437 use the [bounded FCC solve](audit/gas-refit/README.md#fcc-136).
 The [robust update](audit/gas-order/README.md#fcc-136) stabilized the direction
-but gave no clear gain. Before spending a larger bank, test whether extreme
-weighted energy contributions cluster near warm-up on independent pilots.
+but gave no clear gain. [Four stalled launches](audit/gas-warm/README.md#fcc-136)
+moved on their first plain proposal. At rs 30, use the tested mixed warm-up
+for new 136-electron solver screens. Track the signed ratio over time.
+Large contributions also occurred late. Extending drift alone did not fix this.
 
 Search successful experiments for abandoned variants.
 The similarly named capped and pair-motion F entries have different implementations.

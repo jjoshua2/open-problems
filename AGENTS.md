@@ -185,7 +185,13 @@ and check cancellation and both kinetic estimators on the compressed pair
 before sampling. [Check paired influence](audit/gas-order/README.md#fcc-136) even when
 weights look uniform. Recompute the gain leaving out each chain, report sign reversals
 and check any dominant position independently. Keep all observations in the result.
-For [BCC trajectories](audit/gas-order/README.md#bcc-64), record order through warm-up,
+For [FCC 136 at rs 30](audit/gas-warm/README.md#fcc-136), record motion per
+chain during warm-up and the first log magnitudes. For new solver screens
+use the [tested mixed launch](audit/gas-warm/production.py). Keep the
+Metropolis acceptance test and all production draws. Compare early and late
+influence rates by start, and check split R-hat on the signed amplitude ratio.
+High effective weight count alone missed slow mixing. Keep scorer protocols frozen.
+For [BCC trajectories](audit/gas-warm/README.md#bcc-64), record order through warm-up,
 correlation time, block spacing and gain by start and time. Check each group's chain count.
 For [floating crystals](audit/heg113/README.md) preserve uniform and ordered starts,
 both kinetic estimates and lattice order. The capped kernel excludes this crystal.
