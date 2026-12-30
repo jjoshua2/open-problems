@@ -1,0 +1,16 @@
+# PC-91501 full AP8 oscillator M18 trial, exact Temple enclosure
+Prospective claim d407c949e90d51c404ca9060ee824a741a1b4356, clean startup audit 81ba3012919600ef92be0dccde445fb9046ed6e0e3b32df6c5fdea139cd9a7ec. Parent sole M16 q SHA256 3b8ac26bc007f7a30eca44c5a1875e439f320d226f44d69dbc674b3ccba312e2; parent ground interval [−11.388400250125,−11.388397266472] t. Previously independently audited D8 invariant sector second pole β=−11.10 t, unchanged. No new rank or pole scan.
+
+## Fixed proposal, not part of proof
+Exactly M18; warm from frozen M16 q, zero outside M16. Same five-bit occupancy key as parent (40-bit phonon key and high electronic mask); max occupation 19 fits, no collision. Canonical D8 orbit order same as parent. Transform factorial q to orthonormal orbit vector q sqrt(orbit_size/prod ν_i!). Complete sparse matrix 6,845,092 orbit rows, 107,126,066 directed links, 109,359,250 expanded states. Exactly 120 fixed steps Lanczos, two threads, deterministic two-part dot product, no reorthogonalization or adaptive stopping; lowest tridiagonal Ritz vector, second-pass recurrence reconstruction, single factorial amplitude 10^12 rounding (nearest, ties away). Sole q18.json, no alternate candidates. Numerical eigensolver precision is irrelevant to exact proof.
+
+## Exact full-domain moments
+AP8 N=4, t=ω=1, g=3/2. Complete D8 permutations and multiplicities; AP CAR seam signed hopping guard. In factorial coordinates,
+Aq=(4r−18)q−4Σ electronic hopping q'−3Σ_i(2n_i−1)(ν_i q_down+q_up), A=4H.
+Evaluate Aq on every full M19 orbit including all upward exterior contributions from rank18; q=0 outside rank18. Metric w=orbit_size*19!/prod ν_i!; 19!×16=1,946,321,606,541,312,000 fits uint64 and int64; divisibility and bounds checked. GMP exact norm N=Σwq², M=Σwq(Aq), S=Σw(Aq)² in all ranks. Exact μ=M/(4N), V=(NS−M²)/(16N²). Parent invariant-sector pole applies to this D8 invariant trial. Temple lower μ−V/(β−μ), Rayleigh upper μ; Python Fraction directed 10^-12 rounding. No projected square or exterior truncation. moments.json preserves exact rank-wise sums.
+
+## Reproduce
+Linux g++ OpenMP/GMP development libraries, Python numpy/scipy. Compile g++ -O3 -fopenmp -std=c++17 -o trial trial.cpp -lgmpxx -lgmp. Run python launch.py (verifies immutable parent bank, AP8_PARENT_DIR defaults /tmp/ap8_m16), then python score.py. Independently certify frozen q directly with ./trial exact followed by python score.py. Full q, code, receipts, source hash, tridiagonal and coefficients and resource logs are manifest tracked.
+
+## Result
+Sole frozen q SHA 124649327ba2a71555a94099a26427e63412af5049612ff57794ff487195239c. Full M19 exterior 2,880,020 orbit rows / 46,046,000 expanded states. Total M19 155,405,250 physical configs. Exact mean −11.38839732193756033871823369407784755004 t and variance 4.047873490102460858263191746538515399900e−8 t². Ground E0 enclosure [−11.388397462296,−11.388397321937]t, width 1.40359e−7 t. Class gap using prior exact separable [−10.691606481268,−10.691606481267]t is [0.696790840669,0.696790981029]t, width 1.40360e−7 t. 95.30% narrower vs M16, 50% intermediate gate PASS; width≤1e−7 stretch target narrow NONWIN by factor 1.40359. No phase claim and no external submission; author only pending independent audit. Wall 82.1721s, peak RSS 2,243,960 KiB, affinity CPU 0/1.

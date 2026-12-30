@@ -2,7 +2,7 @@
 item: X-Holstein-AP8-Temple-centered-M18-trial
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T10:43Z
 branch: research-index
 index_commit: 96ebc2bc8e4298ddc13dab3b83bf2559e05713ae
@@ -16,3 +16,5 @@ budget: 2 CPU cores, 30 minutes, 4 GiB RSS; preflight full census and memory, no
 ---
 
 M16 done archive 96ebc2bc; actual startup and audit 4df68581ec55a51afc8ed7a5ecaea17eddd276200c324344beb01395817878cb clean. No blind overlap. User wants FP32 before submit; M18 only.
+
+**Done:** exact full rank19 independent audit matches all60 moments. Width 1.40360e-7, intermediate PASS, FP32 stretch NONWIN; new residual attempt separate claim.

@@ -1548,3 +1548,7 @@ Actual full fixed4 spinless signed AP8; exact independently certified E0 [−11.
 ## AP8 PC-91501 five-decimal class-gap width .000002983654t (December 30 UTC)
 
 Full signed fixed4 AP8, E0 [−11.388400250125,−11.388397266472]t and class gap **[.696790785204,.696793768858]t**, width .000002983654, both endpoints round .69679t. Independent all 75,710,250 physical states and exact moments, including complete exterior. [Proof](research/certified-Holstein-AP8-Temple-centered-M16-trial/RESULT.md). User five-decimal goal met, further 1e-7 stretch open. No physical excitation gap, phase or external acceptance.
+
+## AP8 PC-91501 M18 near-FP32 class-gap refinement (December 30 UTC)
+
+Full AP8 exact E0 [−11.388397462296,−11.388397321937]t; class **[.696790840669,.696790981029]t**, width 1.40360e-7, 95.30% narrower than M16. Independent complete exterior variance, 155,405,250 physical states, inherited invariant pole β=-11.10. [Proof](research/certified-Holstein-AP8-Temple-centered-M18-trial/RESULT.md). User's 1e-7 target narrowly remains open. No new external verdict or phase.

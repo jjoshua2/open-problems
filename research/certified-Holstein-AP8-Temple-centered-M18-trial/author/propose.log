@@ -1,0 +1,10 @@
+basis 18 rows 6845092 expanded 109359250
+basis 16 rows 3224112 expanded 51482970
+matrix links 107126066
+Lanczos step 20
+Lanczos step 40
+Lanczos step 60
+Lanczos step 80
+Lanczos step 100
+Lanczos step 120
+frozen trial ready, 6845092 rows

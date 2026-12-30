@@ -8828,3 +8828,11 @@ Author one fixed 120-step M16 from sole q14, full independent literal scatter in
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Holstein/chain_8_A_f4_w1_g1.5 | -11.388400250125 t total | -11.388400250125 | HOLSTEIN-AP8-INV-TEMPLE-M16-FIXED | ready; independently verified exact full exterior moments and inherited pole |
+
+## AP8 M18 fixed warm trial near-FP32 Temple refinement (December 30 UTC)
+
+Independent exact full M19 physical scatter covers 155,405,250 states including 46,046,000 exterior; all60 moments match. Sole frozen q18 SHA 124649327ba2a71555a94099a26427e63412af5049612ff57794ff487195239c, mean −11.38839732193756034, exact variance 4.047873490102461e−8, inherited beta −11.10. Ground [−11.388397462296,−11.388397321937]t and class gap [.696790840669,.696790981029]t width 1.40360e−7, intermediate PASS / FP32 1e−7 NONWIN. [Proof](research/certified-Holstein-AP8-Temple-centered-M18-trial/RESULT.md). No external acceptance.
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Holstein/chain_8_A_f4_w1_g1.5 | -11.388397462296 t total | -11.388397462296 | HOLSTEIN-AP8-INV-TEMPLE-M18-FIXED | ready; independently verified exact full exterior moments and inherited pole |
