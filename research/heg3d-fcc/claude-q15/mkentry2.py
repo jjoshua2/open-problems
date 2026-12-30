@@ -37,7 +37,7 @@ The Slater-Jastrow-backflow form follows patunz/qmbl-heg2d (`state3d.py`, Apache
 
 Two **accelerated** runs on our own machine, one with each of the verifier's two samplers, made with `run_pair.py` of our fork's research verifier ([{VER}](https://github.com/jjoshua2/verifier/tree/{VC}), based on QMBL's v1.14.3). Its warm-up length, statistics and gates are used as they are. For states of this form it runs the Metropolis moves and the local energy (Ewald sum and forward Laplacian) in compiled C++ code, because the JAX path is too slow on our CPU, and it compares that code with the packaged state in every block. The state gates used the JAX state in this entry. **QMBL has not measured this state, and QMBL's own `op_verify.py score` was not run.**
 
-The seeds were fixed beforehand. {OLD or 'These are the only two complete runs of this state.'} The two runs share the energy code, so they check the sampling and not the energy code. The comparison with the packaged state below does that.
+The seeds were fixed beforehand. {OLD or 'These are the only two complete runs of this state.'} The two runs in the table share the energy code, so they check the sampling and not the energy code. The comparison with the packaged state below does that.
 
 | run | sampler | warm-up moves | samples | energy per electron | status | warnings |
 |---|---|---:|---:|---|---|---|
@@ -50,7 +50,7 @@ Combined by inverse variance. The runs differ by {z:.1f} combined standard error
 - The compiled code against the packaged JAX state, in both runs: log|psi| agrees to a relative {max(k['worst']['log_abs'] for k in KC):.0e} on {sum(k['rows']['log_abs'] for k in KC):,} samples, and the local energy to {max(k['worst']['energy'] for k in KC):.0e} hartree on {sum(k['rows']['energy'] for k in KC)}. The kinetic energies of 256 samples of each run agree with two other methods, finite differences and a Hessian trace of the packaged state (`kinetic_paths`: largest relative difference {max(gate(r,'kinetic_paths')['value'] for r,_ in R):.0e}).
 - Asked twice, the packaged state gives the same log|psi|: largest relative difference {max(gate(r,'repeat')['value'] for r,_ in R):.0e}.{(' The crowded-start test of the research verifier gives '+' and '.join('`'+str(c['verdict'])+'`' for c in CR)+'.') if all(CR) else ''}
 - Crowded starts: 128 chains begun with all electrons squeezed to 35%, 55% or 75% of the cell, or half of them in a clump, all relax to {float(k[1])/1e6:.8f} ± {float(k[2])/1e6:.8f}.
-- Separate fresh samples with gradient-guided moves: {float(m[2])/1e6:.8f} ± {float(m[3])/1e6:.8f} ({int(m[1]):,} samples).
+{os.environ.get('EXTRA','')}- Separate fresh samples with gradient-guided moves: {float(m[2])/1e6:.8f} ± {float(m[3])/1e6:.8f} ({int(m[1]):,} samples).
 - The two forms of the kinetic energy differ by {KT[0][0]*1e6/N:.1f} ± {KT[0][1]*1e6/N:.1f} and {KT[1][0]*1e6/N:.1f} ± {KT[1][1]*1e6/N:.1f} microhartree per electron.
 - Largest split R-hat: {rh[0]} and {rh[1]} (the verifier warns above 1.01).
 

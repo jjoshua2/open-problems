@@ -1,0 +1,21 @@
+188 100 uniform -181.9+-3.3
+188_100_s D by block -162 -163 -158 -162 -159 -162 -159 -160 -162 -160 -163 -164 -163 -162 -164 -162 | se 1.7 | E halves [-1.44 -1.44]
+Traceback (most recent call last):
+  File "/home/claude/q15/swapchk.py", line 17, in <module>
+    z=np.load(p); C=z['s_c']; e=z['s_e'].mean((1,2)); print(p[7:-13],'D by block',' '.join(f'{Dv(C[b,:,-1]).mean():.0f}' for b in range(len(C))),'| se',round(se(Dv(C[-1,:,-1])),1),'| E halves',np.round([e[:len(e)//2].mean(),e[len(e)//2:].mean()],2),flush=True)
+                                ~~~~~~~~~~~~~^^^^^^^
+  File "/home/claude/vver/lib/python3.13/site-packages/numpy/_core/_methods.py", line 120, in _mean
+    rcount = _count_reduce_items(arr, axis, keepdims=keepdims, where=where)
+  File "/home/claude/vver/lib/python3.13/site-packages/numpy/_core/_methods.py", line 83, in _count_reduce_items
+    items *= arr.shape[mu.normalize_axis_index(ax, arr.ndim)]
+                       ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+numpy.exceptions.AxisError: axis 1 is out of bounds for array of dimension 1
+184b 80 uniform -404.3+-3.5
+184b_80_s D by block -373 -369 -368 -367 -369 -370 -365 -369 -368 -369 -368 -368 -367 -369 -367 -368 | se 1.1 | E halves [-1.73 -1.73]
+184b_80_s D by block -366 -368 -367 -370 -368 -367 -370 -366 -366 -368 -370 -367 -368 -370 -365 -370 | se 1.4 | E halves [-1.73 -1.73]
+152 80 uniform -335.2+-2.7
+152_80_s D by block -308 -305 -306 -307 -304 -305 -305 -305 -302 -305 -305 -303 -302 -303 -305 -304 | se 1.1 | E halves [-1.43 -1.43]
+152_80_s D by block -304 -304 -304 -304 -305 -306 -303 -304 -305 -303 -303 -305 -307 -303 -305 -306 | se 1.1 | E halves [-1.43 -1.43]
+216 80 uniform -478.3+-4.1
+216_80_s D by block -437 -438 -435 -432 -433 -431 -430 -431 -431 -432 -432 -431 -431 -431 -430 -429 | se 1.4 | E halves [-2.03 -2.03]
+216_80_s D by block -433 -434 -432 -429 -430 -430 -434 -430 -431 -431 -431 -431 -432 -429 -429 -431 | se 1.4 | E halves [-2.03 -2.03]
