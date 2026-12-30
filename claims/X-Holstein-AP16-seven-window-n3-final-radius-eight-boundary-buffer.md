@@ -2,7 +2,7 @@
 item: X-Holstein-AP16-seven-window-n3-final-radius-eight-boundary-buffer
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T17:14Z
 branch: research-index
 index_commit: b62ddb3e77aff3a8c53e2bd670779e94ce0ab864
@@ -16,3 +16,5 @@ budget: 2CPU/30min/3.5GiB, aggregate available start≥2.5GB+512MiB, tmp≥256Mi
 ---
 
 Actual preclaim audit cb34a05b0486bc021e16a6445ab7266419a7aa50defb2535c49eedc58cd09e98 clean, AP16 not untouched or QDot. Final bounded same-lambda finite-buffer attempt before user's cutoff, prior independently closed in same commit.
+
+Independent finite PASS, infinite NONWIN, 52 strict negative boundary rows; worsened, constant-tail buffer route terminated. [Result](../research/holstein-AP16-seven-n3-final-radius-eight-nonwin/RESULT.md). Global interval unchanged.

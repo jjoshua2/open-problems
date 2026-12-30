@@ -1,0 +1,25 @@
+Fixed prior graph/failing keys reproduced; added 20073 rows
+Fixed targeted parent graph/failing keys reproduced; added 1736 rows
+Fixed second parent graph/failing keys reproduced; added 1136 rows by two-hop union
+Radius layer 1 new graph keys 134
+Radius layer 2 new graph keys 612
+Radius layer 3 new graph keys 2254
+Radius layer 4 new graph keys 7130
+Fixed third parent graph/failing keys reproduced; added 4093 rows by four-hop union
+Radius layer 1 new graph keys 66 total visited 74 added count 40
+Radius layer 2 new graph keys 324 total visited 398 added count 188
+Radius layer 3 new graph keys 1244 total visited 1642 added count 748
+Radius layer 4 new graph keys 4026 total visited 5668 added count 2620
+Radius layer 5 new graph keys 11371 total visited 17039 added count 8048
+Radius layer 6 new graph keys 28598 total visited 45637 added count 22782
+Radius layer 7 new graph keys 64518 total visited 110155 added count 58456
+Radius layer 8 new graph keys 132596 total visited 242751 added count 138753
+Fixed fourth parent graph/failing keys reproduced; added 138753 rows by eight-hop union
+PREFLIGHT P 1244326 Qc 3293709 S 4703826 directed 30805514 ext directed 11406735 T 6118351 bytes 1764268092 graph b00e4e66caa4d423f286622d31cc9734cf3130fede73a7d6f9f7cf3484345a4b
+CG 1 residual 264.3 target 2.64753e-09
+CG 51 residual 0.251374 target 2.64753e-09
+CG 101 residual 8.44128e-07 target 2.64753e-09
+CG converged 120 recurrence 1.97857e-09 true 1.97859e-09 target 2.64753e-09
+FROZEN witness 887ee232138e760cb78275f298f68b5c3855d4ba44a3e05859ccaa453b5f2686
+S exact rows 4703826 bad 0 min 42270137778857210328412266/42426406872000000000000
+T exact rows 6118351 bad 52 min -1695372877558783919400000000000/8700221856000000000000
