@@ -20,9 +20,9 @@ def save(name, **kw):
     Path(name + ".tmp.npz").replace(name + ".npz")
 
 
-def draw(E, p, seed, count, t0):
+def draw(E, p, seed, count, t0, *, chains=16):
     rng = np.random.default_rng(seed)
-    x = (rng.random((16, 136, 3)) * E.cell.box * 30).reshape(16, -1)
+    x = (rng.random((chains, 136, 3)) * E.cell.box * 30).reshape(chains, -1)
     tau = 1.0
     warm = []
 
@@ -50,12 +50,12 @@ def draw(E, p, seed, count, t0):
     )
 
 
-def score(E, p, x):
+def score(E, p, x, *, chains=16):
     e, l, s, lap, g = E.energy(p, x)
     c = 1e6 / 136
     r = np.stack([c * e, l, s, -(lap + g) * c / (2 * 30**2), g * c / (2 * 30**2)], axis=-1)
     assert np.isfinite(r).all() and (abs(s) == 1).all()
-    return r.reshape(-1, 16, 5)
+    return r.reshape(-1, chains, 5)
 
 
 def fit(E, p, x, t0, meta):

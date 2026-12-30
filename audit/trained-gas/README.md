@@ -16,7 +16,7 @@ This study produces **no verified pair**.
 reports two full **26-electron 2D** accelerated pairs. All four runs warn on
 R-hat, three on tails, one on modes.
 
-At 01:23 UTC on December 30 the [merged #14 report](https://github.com/jjoshua2/verifier/pull/14)
+At 02:43 UTC on December 30 the [merged #14 report](https://github.com/jjoshua2/verifier/pull/14)
 at `ae488c3e` gave one passing sampler per 3D state, each with 65,536
 observations. These runs started on different revisions before the merge.
 
@@ -26,7 +26,10 @@ observations. These runs started on different revisions before the merge.
 | 188 electrons, rs 100 | `39362506`, including #16, #17 and #20 | −7667.80 ± 0.11 | Unreported |
 
 Keep each pair on its starting revision. The two rows cannot make a pair.
-The earlier 1.6 h projection allowed only 32 closing samples. To establish
+The 184-electron value −9424.85 ± 0.09 in the last column of #14 is
+an older comparison. Claude's log and #14 have no second 184 card or
+elapsed time for this pair yet. The earlier accelerated pair took
+1.6 h with only 32 closing samples, according to #14. To establish
 the four-hour target, log both cards, actual sampler and kinetic method,
 all 256 closing checks per run, warnings and total elapsed time including
 startup and closing checks. A shared forward Laplacian with independent
