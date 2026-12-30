@@ -442,7 +442,7 @@ pr,team,instance_id,energy,sigma,checks,full_energy,full_sigma,log,note
 547,jjoshua2,HEG3D/fcc_178_P_89_89_50,-0.01446138,0.00000027,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
 548,jjoshua2,HEG3D/fcc_178_P_89_89_60,-0.01227161,0.00000020,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
 549,jjoshua2,HEG3D/fcc_178_P_89_89_70,-0.01066663,0.00000016,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
-550,jjoshua2,HEG3D/fcc_178_P_89_89_80,-0.00943754,0.00000015,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
+550,jjoshua2,HEG3D/fcc_178_P_89_89_80,-0.00943754,0.00000015,sampling with unreliable sigma,,,log/2026-12-30-X-rounds-fcc-strict-recheck-CLAUDE.md,**Spin order had not settled.** Nominal -9437.54 ± 0.15. Fresh own sampling gave -9435.01 ± 0.36 µHa/e. Independent scoring pending
 551,jjoshua2,HEG3D/fcc_140_P_105_35_30,-0.02261478,0.00000080,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
 552,jjoshua2,HEG3D/fcc_140_P_105_35_40,-0.01761924,0.00000055,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
 553,jjoshua2,HEG3D/fcc_140_P_105_35_50,-0.01445764,0.00000029,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
@@ -456,8 +456,8 @@ pr,team,instance_id,energy,sigma,checks,full_energy,full_sigma,log,note
 561,jjoshua2,HEG3D/fcc_188_P_141_47_70,-0.01066682,0.00000016,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
 562,jjoshua2,HEG3D/fcc_188_P_141_47_80,-0.00943901,0.00000014,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
 563,jjoshua2,HEG3D/fcc_226_P_113_113_30,-0.02265734,0.00000065,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
-564,jjoshua2,HEG3D/fcc_226_P_113_113_40,-0.01763086,0.00000053,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
-565,jjoshua2,HEG3D/fcc_226_P_113_113_50,-0.01446102,0.00000032,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
+564,jjoshua2,HEG3D/fcc_226_P_113_113_40,-0.01763086,0.00000053,sampling with unreliable sigma,,,log/2026-12-30-X-rounds-fcc-strict-recheck-CLAUDE.md,**Spin order had not settled.** Nominal -17630.86 ± 0.53. Fresh own sampling gave -17592.63 ± 1.45 µHa/e. Independent scoring pending. Use plain #496
+565,jjoshua2,HEG3D/fcc_226_P_113_113_50,-0.01446102,0.00000032,sampling with unreliable sigma,,,log/2026-12-30-X-rounds-fcc-strict-recheck-CLAUDE.md,**Spin order had not settled.** Nominal -14461.02 ± 0.32. Fresh own sampling gave -14455.44 ± 0.71 µHa/e. Independent scoring pending
 566,jjoshua2,HEG3D/fcc_226_P_113_113_60,-0.01227244,0.00000019,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
 567,jjoshua2,HEG3D/fcc_226_P_113_113_70,-0.01066603,0.00000017,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
 568,jjoshua2,HEG3D/fcc_226_P_113_113_80,-0.00943804,0.00000015,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
@@ -468,8 +468,8 @@ pr,team,instance_id,energy,sigma,checks,full_energy,full_sigma,log,note
 573,jjoshua2,HEG3D/fcc_232_P_145_87_70,-0.01066385,0.00000019,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
 574,jjoshua2,HEG3D/fcc_232_P_145_87_80,-0.00943744,0.00000013,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
 575,jjoshua2,HEG3D/fcc_274_P_137_137_30,-0.02265198,0.00000060,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
-576,jjoshua2,HEG3D/fcc_274_P_137_137_40,-0.01763007,0.00000046,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
-577,jjoshua2,HEG3D/fcc_274_P_137_137_50,-0.01445701,0.00000033,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
+576,jjoshua2,HEG3D/fcc_274_P_137_137_40,-0.01763007,0.00000046,sampling with unreliable sigma,,,log/2026-12-30-X-rounds-fcc-strict-recheck-CLAUDE.md,**Spin order had not settled.** Nominal -17630.07 ± 0.46. Fresh own sampling gave -17602.50 ± 1.09 µHa/e. Independent scoring pending. See the [plain pair](log/2026-12-24-X-q15-checks-232-274-CLAUDE.md) at −17605.58 ± 0.17 with warnings
+577,jjoshua2,HEG3D/fcc_274_P_137_137_50,-0.01445701,0.00000033,sampling with unreliable sigma,,,log/2026-12-30-X-rounds-fcc-strict-recheck-CLAUDE.md,**Spin order had not settled.** Nominal -14457.01 ± 0.33. Fresh own sampling gave -14444.50 ± 0.63 µHa/e. Independent scoring pending
 578,jjoshua2,HEG3D/fcc_274_P_137_137_60,-0.01226796,0.00000023,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
 579,jjoshua2,HEG3D/fcc_274_P_137_137_70,-0.01066246,0.00000018,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
 580,jjoshua2,HEG3D/fcc_274_P_137_137_80,-0.00943517,0.00000016,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
@@ -514,7 +514,7 @@ pr,team,instance_id,energy,sigma,checks,full_energy,full_sigma,log,note
 623,jjoshua2,HEG3D/fcc_184_P_161_23_70,-0.01065064,0.00000010,"full x2, own code",,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
 624,jjoshua2,HEG3D/fcc_244_P_183_61_30,-0.02261748,0.00000075,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
 625,jjoshua2,HEG3D/fcc_244_P_183_61_40,-0.01761737,0.00000055,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
-626,jjoshua2,HEG3D/fcc_244_P_183_61_50,-0.01444813,0.00000039,own sampling,,,log/2026-12-30-X-rounds-fcc-spin-recheck-CLAUDE.md,"**Does not hold:** fresh chains with settled spins give -0.01443122(123). #613 is lower."
+626,jjoshua2,HEG3D/fcc_244_P_183_61_50,-0.01444813,0.00000039,sampling with unreliable sigma,,,log/2026-12-30-X-rounds-fcc-spin-recheck-CLAUDE.md,**Spin order had not settled.** Nominal -14448.13 ± 0.39. Fresh own sampling gave -14431.22 ± 1.23 µHa/e. Independent scoring pending. Use plain #613
 627,jjoshua2,HEG3D/fcc_244_P_183_61_60,-0.01226633,0.00000022,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
 628,jjoshua2,HEG3D/fcc_244_P_183_61_70,-0.01066230,0.00000020,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
 629,jjoshua2,HEG3D/fcc_244_P_183_61_80,-0.00943594,0.00000015,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,

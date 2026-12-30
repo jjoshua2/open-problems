@@ -7,15 +7,23 @@ Read the [fresh E-436 test](audit/bcc64/README.md) and the
 round at rs 80 and check absolute tails. Park the single linear order step.
 At rs 100 keep the [joint fit](audit/gas-refit/README.md#bcc-64) frozen.
 The [2,048-block check](audit/gas-warm/README.md#bcc-64) passed its raw
-screen. Replicate on fresh parent-density chains. Keep both starts and the
-full mixed warm-up. Budget by the larger of chain and blocking errors.
-Check paired tails before using the promising variance correction.
+screen. The [parent-density replication](audit/gas-replica/README.md#bcc-64)
+also passed (+0.0705 ± 0.0184 µHa/e). Keep the joint state. To resolve
+the absolute comparison, improve the precision on both states and track
+the tail warning. Keep both starts and raw estimates. The fixed signed
+correction reduced variance but missed cost recovery with the whole pilot.
 For E-437 use the [bounded FCC solve](audit/gas-refit/README.md#fcc-136).
 The [robust update](audit/gas-order/README.md#fcc-136) stabilized the direction
 but gave no clear gain. [Four stalled launches](audit/gas-warm/README.md#fcc-136)
 moved on their first plain proposal. At rs 30, use the tested mixed warm-up
 for new 136-electron solver screens. Track the signed ratio over time.
 Large contributions also occurred late. Extending drift alone did not fix this.
+[Spin swaps](audit/gas-replica/README.md#fcc-136) doubled ratio bulk ESS
+per second in the matched pilot. HMC missed its throughput target.
+The [2,048-cycle check](audit/gas-replica/README.md#long-confirmation-from-opposite-spin-patterns)
+passed on opposing spin starts. Next measure energies on fresh chains.
+Check [six disputed FCC margins](log/2026-12-30-X-fcc-spin-evidence-Codex.md)
+before choosing a baseline.
 
 Search successful experiments for abandoned variants.
 The similarly named capped and pair-motion F entries have different implementations.

@@ -2,7 +2,7 @@
 item: X-fcc136-long-swap
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-30T18:33Z
 branch: gas-parent-exchange
 index_commit: d048b8d030a70b3ee7f5f1b4925d5179e66abc20
@@ -14,3 +14,5 @@ change: After the mixed launch permute positions to high or low local spin order
 gate: Require ratio, parent log and D R-hat below 1.01 both full and in each time half. Opposed starts must differ at initialization, agree in production within three independent start SE for all three means, and no low launches at production, invalid signs or failed x64 checks. Report all warnings including low number of chains
 budget: Seed 1363063. Eight independent fresh starts (4 high, 4 low), 512 attempts to change D per start before the fixed burn, 16384 production draws. No verification, training or entry changes
 ---
+
+**Closed 2026-12-30 UTC.** All full and half ratio, log and D diagnostics passed on eight long chains. Energy and tail checks need new data. [Log and evidence](../log/2026-12-30-X-fcc136-long-swap-Codex.md).

@@ -2,7 +2,7 @@
 item: X-heg184-closing-memory
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-30T18:22Z
 branch: gas-parent-exchange
 index_commit: c5432a74afb2b3aa36a6aae52d6ccb0f21a97eb9
@@ -14,3 +14,5 @@ change: Ask XLA for the unsplit memory estimate without running the large unspli
 gate: Exact output length, order, signs and finite logs, max log error below 1e-8 and observed split on the 4096-row case. Report scratch, process peak, timing, no score or speed inference
 budget: One CPU-only script, 16 distinct measured inputs reused to 4096 and 4095, seeded order 184310. Focused draft tests only, no change to a pinned verifier or a running pair
 ---
+
+**Closed 2026-12-30 UTC.** The CPU split preserved both batch lengths, signs, order and exact log values under a simulated free-memory budget. No full score or wall-time claim. [Log and evidence](../log/2026-12-30-X-heg184-closing-memory-Codex.md).

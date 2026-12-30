@@ -148,7 +148,7 @@ HEG3D/fcc_178_P_89_89_40,entered,-0.01763037,0.00000044,sampling,546,log/2026-12
 HEG3D/fcc_178_P_89_89_50,entered,-0.01446138,0.00000027,sampling,547,log/2026-12-25-X-rounds-fcc-184-Claude.md
 HEG3D/fcc_178_P_89_89_60,entered,-0.01227161,0.00000020,sampling,548,log/2026-12-25-X-rounds-fcc-184-Claude.md
 HEG3D/fcc_178_P_89_89_70,entered,-0.01066663,0.00000016,sampling,549,log/2026-12-25-X-rounds-fcc-184-Claude.md
-HEG3D/fcc_178_P_89_89_80,entered,-0.00943754,0.00000015,sampling,550,log/2026-12-25-X-rounds-fcc-184-Claude.md
+HEG3D/fcc_178_P_89_89_80,entered,-0.00943754,0.00000015,sampling with unreliable sigma,550,log/2026-12-30-X-rounds-fcc-strict-recheck-CLAUDE.md
 HEG3D/fcc_181_P_181_0_100,entered,-0.00767222,0.00000006,sampling,487,log/2026-12-25-X-q15-checks-181-CLAUDE.md
 HEG3D/fcc_181_P_181_0_30,entered,-0.02251024,0.00000019,sampling,481,log/2026-12-25-X-q15-checks-181-CLAUDE.md
 HEG3D/fcc_181_P_181_0_40,entered,-0.01756905,0.00000014,sampling,482,log/2026-12-25-X-q15-checks-181-CLAUDE.md
@@ -184,8 +184,8 @@ HEG3D/fcc_216_P_189_27_80,started,,,,,claims/Q-15.md
 HEG3D/fcc_226_P_113_113_100,entered,-0.00766518,0.00000007,sampling,500,log/2026-12-25-X-q15-checks-226-CLAUDE.md
 HEG3D/fcc_226_P_113_113_2,entered,0.00189417,0.00019559,sampling,128,RESULTS.md
 HEG3D/fcc_226_P_113_113_30,entered,-0.02265734,0.00000065,sampling,563,log/2026-12-25-X-rounds-fcc-184-Claude.md
-HEG3D/fcc_226_P_113_113_40,entered,-0.01763086,0.00000053,sampling,564,log/2026-12-25-X-rounds-fcc-184-Claude.md
-HEG3D/fcc_226_P_113_113_50,entered,-0.01446102,0.00000032,sampling,565,log/2026-12-25-X-rounds-fcc-184-Claude.md
+HEG3D/fcc_226_P_113_113_40,entered,-0.01760851,0.00000019,accelerated,496,log/2026-12-25-X-q15-checks-226-CLAUDE.md
+HEG3D/fcc_226_P_113_113_50,entered,-0.01446102,0.00000032,sampling with unreliable sigma,565,log/2026-12-30-X-rounds-fcc-strict-recheck-CLAUDE.md
 HEG3D/fcc_226_P_113_113_60,entered,-0.01227244,0.00000019,sampling,566,log/2026-12-25-X-rounds-fcc-184-Claude.md
 HEG3D/fcc_226_P_113_113_70,entered,-0.01066603,0.00000017,sampling,567,log/2026-12-25-X-rounds-fcc-184-Claude.md
 HEG3D/fcc_226_P_113_113_80,entered,-0.00943804,0.00000015,sampling,568,log/2026-12-25-X-rounds-fcc-184-Claude.md
@@ -210,8 +210,8 @@ HEG3D/fcc_244_P_183_61_60,entered,-0.01226633,0.00000022,sampling,627,log/2026-1
 HEG3D/fcc_244_P_183_61_70,entered,-0.01066230,0.00000020,sampling,628,log/2026-12-25-X-rounds-fcc-184-Claude.md
 HEG3D/fcc_244_P_183_61_80,entered,-0.00943594,0.00000015,sampling,629,log/2026-12-25-X-rounds-fcc-184-Claude.md
 HEG3D/fcc_274_P_137_137_30,entered,-0.02265198,0.00000060,sampling,575,log/2026-12-25-X-rounds-fcc-184-Claude.md
-HEG3D/fcc_274_P_137_137_40,entered,-0.01763007,0.00000046,sampling,576,log/2026-12-25-X-rounds-fcc-184-Claude.md
-HEG3D/fcc_274_P_137_137_50,entered,-0.01445701,0.00000033,sampling,577,log/2026-12-25-X-rounds-fcc-184-Claude.md
+HEG3D/fcc_274_P_137_137_40,entered,-0.01763007,0.00000046,sampling with unreliable sigma,576,log/2026-12-30-X-rounds-fcc-strict-recheck-CLAUDE.md
+HEG3D/fcc_274_P_137_137_50,entered,-0.01445701,0.00000033,sampling with unreliable sigma,577,log/2026-12-30-X-rounds-fcc-strict-recheck-CLAUDE.md
 HEG3D/fcc_274_P_137_137_60,entered,-0.01226796,0.00000023,sampling,578,log/2026-12-25-X-rounds-fcc-184-Claude.md
 HEG3D/fcc_274_P_137_137_70,entered,-0.01066246,0.00000018,sampling,579,log/2026-12-25-X-rounds-fcc-184-Claude.md
 HEG3D/fcc_274_P_137_137_80,entered,-0.00943517,0.00000016,sampling,580,log/2026-12-25-X-rounds-fcc-184-Claude.md

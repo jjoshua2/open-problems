@@ -1,0 +1,41 @@
+{
+  "verifier": "02ff2c1d20aae5bf23eedd6d2d99a598130bb5a5",
+  "fixture": {
+    "pkg/state.py": "f57904a45547d6970ca49a37ef92b1808339f8e48b7555dfa1fad9712f490e6d",
+    "params/h184b_80.npz": "82da68306e82d41947f9e4f2f4afe8d5243ae432ff274d1d288a489d21361dd4",
+    "cmp/184b_80.npz": "d2a8a45edf1b2cb469c4c31591871f6dfd2c3a69c15585f83d6b87948e23652c"
+  },
+  "jax": "0.8.3",
+  "free_memory_override": 536870912,
+  "seed": 184310,
+  "reference_s": 1.3133430670000052,
+  "host_initial_free": 9064648704,
+  "cases": [
+    {
+      "n": 4096,
+      "rows_by_size": {
+        "64": 64
+      },
+      "unsplit_xla_bytes": 11150098520,
+      "max_leaf_xla_bytes": 174220376,
+      "compile_full_s": 1.1154774080000607,
+      "split_s": 25.168949935,
+      "max_error": 0.0,
+      "peak_rss_kib": 587740
+    },
+    {
+      "n": 4095,
+      "rows_by_size": {
+        "64": 63,
+        "63": 1
+      },
+      "unsplit_xla_bytes": 11147376328,
+      "max_leaf_xla_bytes": 174220376,
+      "compile_full_s": 1.3866838100000223,
+      "split_s": 27.098736350999843,
+      "max_error": 0.0,
+      "peak_rss_kib": 596332
+    }
+  ],
+  "passed": true
+}

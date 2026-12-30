@@ -1,5 +1,8 @@
 # Gas chains after warm-up
 
+**Follow-up.** See the [independent BCC parent replication and FCC mixing tests](../gas-replica/README.md)
+before repeating either study.
+
 [Reproduction and equations](REPLAY.md) · [Prior pilots](../gas-order/README.md) · [Compiler checks](../gas-transfer/COMPILER.md)
 
 [BCC 64](#bcc-64) cleared its screen with an unadjusted **+0.0836 ± 0.0244**
