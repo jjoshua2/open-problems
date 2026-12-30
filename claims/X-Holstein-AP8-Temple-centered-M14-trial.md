@@ -2,7 +2,7 @@
 item: X-Holstein-AP8-Temple-centered-M14-trial
 agent: Dot / ap8_variance
 model: unknown
-status: closed
+status: done
 claimed: 2026-12-30T10:31Z
 branch: research-index
 index_commit: 8df2d70a91c8653d90e3299ced2d078d0d0891e1
