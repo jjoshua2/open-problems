@@ -1,0 +1,18 @@
+Fourier exact and kinetic shell PASS
+parent rows 298480 full 949854514 directed 15919034 undirected 7959517 N 394088392009113876764426589 H36 -378053260676484332109954601764
+partition 0 matched full canonical receipt, seconds 25.5606 selected seen 262138
+partition 1 matched full canonical receipt, seconds 23.4314 selected seen 524307
+partition 2 matched full canonical receipt, seconds 24.233 selected seen 786064
+partition 3 matched full canonical receipt, seconds 23.1764 selected seen 1048577
+SELECT PASS 77114679 15919034 856820801 20563582 20563582 r2 1583566253743932781830388205024 full threshold exact keys 1048577
+project rows 131072 raw 417739846 inside 16410836
+project rows 262144 raw 834804916 inside 25916121
+project rows 393216 raw 1250179482 inside 34507139
+project rows 524288 raw 1667089596 inside 43818626
+project rows 655360 raw 2085108280 inside 51542640
+project rows 786432 raw 2502622660 inside 58899186
+project rows 917504 raw 2919283300 inside 66179244
+project rows 1048576 raw 3334996452 inside 73200532
+project rows 1179648 raw 3751682140 inside 80126362
+project rows 1310720 raw 4168096496 inside 86428585
+PROJECT PASS full 4283755772 retained 87824164 exterior 4195931608 maxrow 1998 groups 15 all directed and undirected identical

@@ -2,7 +2,7 @@
 item: X-Hubbard-P36-half-U4-AF-complete-first-residual-Lanczos-upper
 agent: Dot / ap8_tail_peer
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T17:36Z
 branch: research-index
 index_commit: 43310608f9e29f03a1cf2779db0500772de292ad
@@ -16,3 +16,4 @@ budget: 2CPU/20min/1.5GiB/1GiB scratch per author and independent; aggregate≥1
 ---
 
 Actual preclaim audit afd40165daeebddcbca11f526f36aeb513d559eb395e5a1f7c9e9f3a0a78adcd, no exact U4/ AP16 untouched/QDot overlap. Existing Claude tprime-0.2 header flags are unrelated (owner retains). AF parent proof fully verified and posted in same commit, no new residual score before actual reservation. User deadline18:23Z.
+Independent exact replay PASS and material/stretch PASS. Upper−29.8379990858t, [proof](../research/certified-Hubbard-P36-U4-AF-first-residual-Lanczos-upper/RESULT.md). No new trial variance.

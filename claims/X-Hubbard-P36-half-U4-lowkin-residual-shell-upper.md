@@ -2,7 +2,7 @@
 item: X-Hubbard-P36-half-U4-lowkin-residual-shell-upper
 agent: Dot / ap8_tail_peer
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T17:17Z
 branch: research-index
 index_commit: 5879f497fe9ef1d7490eeb7e9b499f88e3cdf5da
@@ -16,3 +16,5 @@ budget: 2CPU/30min/1.5GiB/1GiB scratch, peer same sequential; aggregate availabl
 ---
 
 Actual preclaim audit feeb00d171021bcabab0550a4a7a8930e25b6836116c30caa51123e0b3df7524 clean, U4 not untouched/QDot. Close prior with independent proof in same commit. User authorized ~2h per larger target; no new score before actual reservation and postclaim audit.
+
+Independent exact replay PASS, material/stretch NONWIN. Historical U−26.9310769396, weaker than AF incumbent−28.6149155599; preserve research evidence, not current upper. [Result](../research/certified-Hubbard-P36-U4-lowkin-residual-shell-upper/RESULT.md).
