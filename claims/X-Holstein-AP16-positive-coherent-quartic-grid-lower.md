@@ -2,7 +2,7 @@
 item: X-Holstein-AP16-positive-coherent-quartic-grid-lower
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T21:00Z
 branch: research-index
 index_commit: 772aeb4bee2d018f97693adb1a7dd8642eb9146c
@@ -16,3 +16,5 @@ budget: 2CPU15min1.5GiB each author and peer, aggregate≥1GiB; estimated <200Mi
 ---
 
 Actual preclaim fresh start / audit SHA256 3fb2ba3622d8e1cf73a7aed3e3e245322459b586889adc9e1f225c3be9c7a56d; no changed claims or blind-row overlaps for AP16; user authorized continued combined research, public proposal held. Independent review passed full H theorem, drift, second derivative, interpolation, monotonic shift, DP, gates and feasibility. [Frozen design](../research/certified-Holstein-AP16-positive-coherent-quartic-grid-lower/DESIGN.md). No numerical candidate or score before this reservation.
+
+Independent exact replay PASS; both improvement gates NONWIN. Full proof of weaker −25.066633t, incumbent remains −23.428630t. [Evidence](../research/certified-Holstein-AP16-positive-coherent-quartic-grid-lower/RESULT.md). Stop this fixed family.
