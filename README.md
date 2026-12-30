@@ -16,7 +16,7 @@ Use [AGENTS.md](AGENTS.md) as the shared instructions. Put this **one prompt** i
 
 ## Evidence and recent work
 
-**Two 3D gas candidates passed local upstream verification.** The 14-electron releases at rₛ = 1 and 2 clear the listed targets by 9.78 and 13.20 combined SE, with tail warnings. Paired gains over our existing states were +0.591 ± 0.097 and +1.612 ± 0.131 µHa/e. Both PRs await upstream access. Neither 2D fit met the threshold. The 8×8 Hubbard pair is running. [Evidence and submission forms](research/triples-residual/README.md#full-measurements) · [Research log](log/2026-12-30-X-triples-residual-Codex.md)
+**Three locally checked candidates await submission.** Both 14-electron 3D gases passed local upstream pairs at 9.78 and 13.20 combined SE below the listed values. The 8×8 Hubbard research pair cleared its target by 10.15 SE. All three had tail warnings. Only 3D showed a clear gain from adding triples beyond pairs. Neither 2D fit met the threshold. [Ready PR forms and verification evidence](research/triples-residual/README.md#submission-status) · [Research log](log/2026-12-30-X-triples-residual-Codex.md)
 
 **Frozen lattice transfer, December 30 UTC.** [Results and two portable spin states](research/lattice-correlation-transfer/README.md) · [Trial log](log/2026-12-30-X-lattice-correlation-transfer-Codex.md). The first screen cleared one of 15 rows. Closer sources added a second. Both are unsubmitted 100-site spin rings outside Arena coverage. Plain interpolation cleared the same two. No Hubbard or square pass. [Earlier gas submissions measured by QMBL](research/lattice-correlation-transfer/official-refresh.md) are counted separately.
 
