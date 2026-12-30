@@ -7,7 +7,9 @@ import resource
 import time
 import numpy as np
 from trial33 import Trial,RS,OUT,WORK,binary_hashes,source_hashes
-from innerdirect import paths,measure
+from innerdirect import paths as reference_paths,measure
+from order import geometry
+from umbrella import q,leap
 from inspect12 import anchors
 from confirm12 import ordinary
 from paths import eq,sha,compact,read,enrich
@@ -26,6 +28,10 @@ def config(s,r,smoke=False):
                 chains=12,burn=128 if smoke else 4096,count=32 if smoke else 4096,
                 models=s.models,source=source_hashes(),binary=binary_hashes(),
                 initial=['uniform','ordered'],startSweeps=96)
+
+def order(s,x):
+    star=geometry(s.n)[1]['Bragg']
+    return np.square(abs(np.exp(1j*x@star.T).mean(1))).mean(1)
 
 def init(s,c):
     # Uniform positions in the simulation cell and a narrow triangular grid.
@@ -47,6 +53,7 @@ def init(s,c):
             return b
         h=log(x)
         start=h.copy()
+        initial=order(s,x)
         hits=np.zeros(m,dtype=int)
         for _ in range(c['startSweeps']):
             y=x+rng.normal(size=x.shape)*.052
@@ -55,9 +62,81 @@ def init(s,c):
             x[hit]=y[hit]
             h[hit]=b[hit]
             hits+=hit
-        p.attempts=dict(initialLogDensity=start,finalLogDensity=h,accepted=hits)
+        p.attempts=dict(initialLogDensity=start,initialOrder=initial,finalLogDensity=h,accepted=hits)
         return x
     p.guarded=starts
+
+def paths(s,c):
+    # Same proposals, random stream and acceptance as innerdirect.paths.
+    # Keep per-chain checkpoints during warmup and first half of measurement.
+    p=s.parent
+    m,b,h=c['chains'],c['burn'],c['count']
+    rng=np.random.Generator(np.random.PCG64DXSM(c['seed']))
+    x=p.guarded(rng,m)
+    z=p.ev(x)
+    def target(x,z):
+        return 2*(z[:,0]+s.logratio(x))+(np.log1p(q(z)/(3*s.n)) if c['guide'] else 0.)
+    log=target(x,z)
+    X=np.empty((m,h,s.n,2))
+    acc=np.zeros((2,m))
+    warm=np.zeros((2,m),dtype=int)
+    trace=[]
+    rev=0.
+    for i in range(-b,h):
+        if i+b in (0,1,4,16,64,256,512,b//2,b) or i==h//2:
+            trace.append(dict(i=i,order=order(s,x),target=log.copy(),accepted=warm.copy()))
+        v=rng.normal(size=z[:,5:].shape)
+        args=c['step']*rng.uniform(.84,1.16,(m,1)),c['leaps'],3*s.n
+        y,u,r=leap(p,x,z,v,*args)
+        if i in (-b,0,h//2,h-1):
+            xr,_,vr=leap(p,y,u,r,*args)
+            rev=max(rev,float(abs(xr-x).max()),float(abs(vr-v).max()))
+            assert rev<1.e-6,rev
+        for k in (0,1):
+            if k==0:
+                ratio=.5*((v-r)*(v+r)).sum(1)
+            else:
+                y=x+rng.normal(size=x.shape)*.048
+                u=p.ev(y)
+                ratio=0.
+            ll=target(y,u)
+            lr=ll-log+ratio
+            assert not np.any(np.isnan(lr)|np.isposinf(lr))
+            hit=np.log(rng.random(m))<lr
+            if i>=0:
+                acc[k]+=hit
+            else:
+                warm[k]+=hit
+            x[hit],z[hit],log[hit]=y[hit],u[hit],ll[hit]
+        if i>=0:
+            X[:,i]=x
+    expected=2*s.ev(x,1)[:,0]+(np.log1p(q(z)/(3*s.n)) if c['guide'] else 0.)
+    eq(log,expected)
+    if c['smoke']:
+        ref,info=reference_paths(s,c)
+        np.testing.assert_array_equal(ref,X)
+        eq(info['accept'],acc/h)
+    return X,dict(reverse=rev,accept=acc/h,attempts=p.attempts,checkpoints=trace)
+
+def rhat(z):
+    halves=np.concatenate(np.split(z,2,axis=1))
+    n=halves.shape[1]
+    inner=halves.var(axis=1,ddof=1).mean()
+    between=halves.mean(axis=1).var(ddof=1)
+    if inner==0:
+        return 1. if between==0 else None
+    return float(np.sqrt(1-1/n+between/inner))
+
+def effects(u,w):
+    assert w.shape==u.shape and w.mean()>0
+    value=np.average(u,weights=w)
+    return (u-value)*w/w.mean()
+
+def influence(f,y):
+    i=np.unravel_index(abs(f).argmax(),f.shape)
+    denom=(f*f).sum()
+    return dict(index=list(i),row=y[i],maximum=abs(f[i]),squareShare=f[i]**2/denom if denom else 0.,
+                rmsByStartAndHalf=[[np.mean(x[a::2]**2)**.5 for x in np.split(f,2,axis=1)] for a in (0,1)])
 
 def stat(y,secs):
     assert y.shape[-1]==10 and np.isfinite(y).all()
@@ -70,7 +149,20 @@ def stat(y,secs):
     obj.update(baseline=ratio_rows(old,w*np.exp(-2*U)),tail=ratio_rows(q>30,pin))
     forms={k:{k:1} for k in obj}
     forms.update(gain={'baseline':1,'E':-1},gainPrice={'baseline':1,'priceForm':-1})
-    return enrich(obj,forms,secs,['B','weak0','weak1','reverse'])
+    z=enrich(obj,forms,secs,['B','weak0','weak1','reverse'])
+    current=effects(e,w)
+    prior=effects(old,w*np.exp(-2*U))
+    signed=np.exp(-U)
+    z['influence']={k:influence(f,y) for k,f in [('E',current),('B',effects(B,w)),
+                     ('gain',prior-current),('gainPrice',prior-effects(old+P,w))]}
+    z['splitRhat']={k:rhat(f) for k,f in [('ratio',signed),('weights',w),('E',current),('Bragg',br)]}
+    for k,v in z['influence'].items():
+        if v['squareShare']>.1:
+            z['flags'].append([k,'influence',v['squareShare']])
+    for k,v in z['splitRhat'].items():
+        if v is None or v>1.01:
+            z['flags'].append([k,'splitRhat',v])
+    return z
 
 def checks(s,x):
     # Compare signed wavefunction derivatives, exchange, wraps, translation and scale.
