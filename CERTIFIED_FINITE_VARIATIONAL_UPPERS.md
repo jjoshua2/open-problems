@@ -2720,3 +2720,11 @@ Actual `Holstein/chain_8_A_f4_w1_g1.5` signed AP8 fixed4 t=ω=1 g=3/2 full oscil
 | Instance | Physical certified upper | Storage total upper | Witness |
 |---|---:|---:|---|
 | Holstein/chain_8_A_f4_w1_g1.5 | −11.388276707966 t total | −11.388276707966 | Exact fixed full-oscillator residual polynomial, [independent proof](research/certified-Holstein-AP8-Temple-residual-refinement/independent/AUDIT.md) |
+
+## AP8 M14 fixed warm trial exact upper (December 30 UTC)
+
+Frozen M14 centered signed integer q14, full exact Rayleigh and independent physical expansion; strict upper gain ≥0.000119463394t over previous rigorous witness. No external verdict. [Proof](research/certified-Holstein-AP8-Temple-centered-M14-trial/RESULT.md).
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Holstein/chain_8_A_f4_w1_g1.5 | −11.388396171360 t total | −11.388396171360 | Exact fixed M14 q14, [independent audit](research/certified-Holstein-AP8-Temple-centered-M14-trial/independent/AUDIT.md) |

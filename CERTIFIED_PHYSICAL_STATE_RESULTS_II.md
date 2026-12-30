@@ -1540,3 +1540,7 @@ Full fixed-four spinless signed AP8, t=ω=1,g=3/2, source 050366553bf46df294ff7c
 ## AP8 PC-91501 class-gap narrowed by combined exact residual/pole refinement (December 30 UTC)
 
 Actual full fixed4 spinless signed AP8, t=ω=1,g=3/2, E_sep bracket unchanged. Independently exact fixed residual trial improves variance 73.27%; separate independently certified stronger reducing-sector pole −11.10t. Combining gives E0 [−11.390231215833,−11.388276707966]t and class gap **[0.696670226698,0.698624734566]t**, width .001954507868t, >5× tighter than prior solved .01t challenge. [Complete combined proof](research/certified-Holstein-AP8-Temple-residual-refinement/RESULT.md). Independent 8,817,900 full literal moment rows and positive stronger pole margin .013281932610899893. No claim on physical gap, phase, entropy, or official acceptance. User requests further .00001t precision; that target remains open.
+
+## AP8 PC-91501 M14 class-gap width .000051531676t (December 30 UTC)
+
+Actual full fixed4 spinless signed AP8; exact independently certified E0 [−11.388447703035,−11.388396171360]t, unchanged Esep gives class gap **[0.696789690092,0.696841221768]t**, width .000051531676. Exact full H² moments in entire M15 including 11,938,080 exterior physical states, independently matched. Inherited invariant second pole −11.10. [Proof](research/certified-Holstein-AP8-Temple-centered-M14-trial/RESULT.md). Intermediate pass; 1e-5t still open. No physical first excitation, phase, or external acceptance.

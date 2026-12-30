@@ -8812,3 +8812,11 @@ Same signed AP8 fixed4 spinless full oscillator actual source 050366553bf46df294
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Holstein/chain_8_A_f4_w1_g1.5 | -11.390231215833 t total | -11.390231215833 | HOLSTEIN-AP8-INV-TEMPLE-REFINED-STRONGER-POLE | ready; independently verified full oscillator lower, exact refined variance and stronger sector pole |
+
+## AP8 M14 fixed warm trial exact Temple refinement (December 30 UTC)
+
+Independent full physical expansion of all 34,321,980 states including all 11,938,080 M15 exterior states matches every rank moment for frozen M14 q14, SHA256 a46e9d2ca61690ae590155247d3e8d884e9d163e2dbac0678e9dfa0fa9b08d71. Mean -11.3883961713602313, variance 0.0000148615376997084 t², inherited independently certified invariant beta=-11.10. Ground [−11.388447703035,−11.388396171360]t; class gap [0.696789690092,0.696841221768]t width .000051531676, 97.36% tighter, .0005 gate PASS/.00001 stretch NONWIN. [Proof and frozen coefficients](research/certified-Holstein-AP8-Temple-centered-M14-trial/RESULT.md). No external verdict or QMBL score.
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Holstein/chain_8_A_f4_w1_g1.5 | -11.388447703035 t total | -11.388447703035 | HOLSTEIN-AP8-INV-TEMPLE-M14-FIXED | ready; independently verified exact full exterior moments and inherited pole |

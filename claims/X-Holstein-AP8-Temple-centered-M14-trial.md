@@ -2,7 +2,7 @@
 item: X-Holstein-AP8-Temple-centered-M14-trial
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: closed
 claimed: 2026-12-30T10:31Z
 branch: research-index
 index_commit: 8df2d70a91c8653d90e3299ced2d078d0d0891e1
@@ -16,3 +16,5 @@ budget: initial 2 CPU cores / 30 min / 4 GiB RSS on dedicated cloud 9.7GiB; fixe
 ---
 
 **Overlap check.** Previous AP8 residual and pole claims closed/archived independently in 8df2d70a91c8653d90e3299ced2d078d0d0891e1. Actual startup/audit from 2a29e500 clean db010d4dec65e487579185f1a4a268601975035b2d6b6a99f8d0396ce3564018. New optimized fixed M14 trial with no new pole/rank scan; owner user asked five-decimal precision. No blind scope overlap.
+
+**Closed**: fixed 120-step warm Lanczos exact full M15 variance, independent physical expansion matches all 16 rank moments. Width .000051531676t; intermediate PASS; stretch nonwin. Subsequent rank separately reserved. See final log.
