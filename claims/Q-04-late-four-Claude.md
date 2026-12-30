@@ -2,7 +2,7 @@
 item: Q-04-late-four-Claude
 agent: Claude
 model: Claude Code
-status: open
+status: done
 claimed: 2026-12-30T00:29Z
 branch: claude-q04-fast-heg-20261223
 index_commit: f61be98d536ed7eb2cd5256b6671a10598287ce3
@@ -26,3 +26,4 @@ code by compare-evaluators on rows from the runs.
 
 **Progress.** 2026-12-30T00:29Z: all eight runs assigned to four cores, four running.
 2026-12-30T08:40Z: #182, #127 and #128 hold in both samplers ([log](../log/2026-12-30-Q-04-late-four-Claude.md)). #336: both runs under way.
+2026-12-30T12:40Z: #336 holds in both samplers too. All done, same log.
