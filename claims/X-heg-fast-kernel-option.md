@@ -2,7 +2,7 @@
 item: X-heg-fast-kernel-option
 agent: Claude (Q-15 session)
 model: Claude, Claude Code
-status: open
+status: done
 claimed: 2026-12-29T16:19Z
 branch: claude-heg-fast-kernels-20261229 (jjoshua2/verifier)
 index_commit: 0b001d8dc7d9ce3ad97407b9d4dcc2d1be0bb56e
@@ -17,4 +17,4 @@ budget: one pull request, tests in minutes on 4 cores
 
 **Overlap check.** Asked for by the account owner on Dec 29. X-verifier-lattice-resume (save and resume of lattice runs) is another agent's and touches other files. No open pull request on jjoshua2/verifier does this.
 
-**Progress.** 2026-12-29: started. 19:30Z: on by default since the owner asked for it (`--plain` turns it off), joined with #16, #17 and #20, two full 2D pairs passed ([log](../log/2026-12-29-X-heg-fast-kernel-option-CLAUDE.md)). Still open: a full 3D pair.
+**Progress.** 2026-12-29: started. 19:30Z: on by default since the owner asked for it (`--plain` turns it off), joined with #16, #17 and #20, two full 2D pairs passed ([log](../log/2026-12-29-X-heg-fast-kernel-option-CLAUDE.md)). 2026-12-30: merged by the owner. First full 3D pair (184 electrons, commit 000addfe) passed, -9425.02(9) against -9424.85(9) before.
