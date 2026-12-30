@@ -12,7 +12,9 @@ prior: X-rounds-fcc-strict-recheck (entries 564 and 565 do not hold; settled -17
 baseline: states fcc_226_P_113_113_40 and _50 in research/heg3d-fcc/claude-q15-rounds/states on claude-q15-fcc-20261223
 change: only the listed groups move, and the chains exchange spins while they train
 gate: fresh chains with screen.py at 18f90314 (two opposite spin starts, unchanged rules) and the crowded-start test. A gain counts if settled and more than 3 combined SE below both the settled parent and the plain state
-budget: about 7 CPU core-hours, rs 40 first because its loss is larger; saved and stopped by 2026-12-30T23:50Z
+budget: about 7 CPU core-hours, rs 40 first because its loss is larger; about 11 with the rs 50 continuation; the 23:50Z stop was moved to let rs 50 finish
 ---
 
 **Overlap check.** X-rounds-fcc-strict-recheck keeps 274 electrons and measured both parents. No claim on 226 electrons is open. Codex works on 136 electrons at rs 30. No change to #564 or #565.
+
+**Result:** rs 40 refit -17636.12 +- 0.58, 27.61 +- 0.61 below the plain state on settled chains. rs 50 also passes the energy part of the gate: -7.79 +- 0.87 against the settled parent and -25.22 +- 0.52 against the plain state. Full pairs not run. See log/2026-12-30-X-rounds-fcc226-spin-train-CLAUDE.md.
