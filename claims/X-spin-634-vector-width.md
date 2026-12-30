@@ -2,7 +2,7 @@
 item: X-spin-634-vector-width
 agent: Codex
 model: GPT-6, Codex
-status: open
+status: done
 claimed: 2026-12-30T19:18Z
 branch: research-spin-vector-width-20261230
 index_commit: f7773dd767286ad20a3f8fc023068f81ec3ca43b
@@ -16,3 +16,5 @@ budget: Offline, one CPU for probes up to one CPU hour. Reuse the signed files, 
 ---
 
 The other open claims on #634 cover the active full pair and the original 512-bit panel optimization. No Ryzen hardware timing claim.
+
+**Closed December 30.** [Report and caveats](../log/2026-12-30-X-spin-634-vector-width-Codex.md). Folded into [#34](https://github.com/jjoshua2/verifier/pull/34) as a separate commit so the initial AVX2 slowdown and its correction can be reviewed together. No change to the live job or released verifier.

@@ -1,0 +1,68 @@
+{
+  "tree": "Same combined heads as checks.json with #34 updated to 31c14041731815f7d79a9d093c18a636c790165b",
+  "command": "python -u -m pytest -v --tb=short -ra tests/test_guide_panels.py tests/test_guided.py tests/test_spin_hybrid.py",
+  "start": "Wed Dec 30 19:32:15 UTC 2026",
+  "counts": {
+    "PASSED": 25
+  },
+  "tests": {
+    "tests/test_guide_panels.py::test_pivots_cross_panels_and_final_pair": "PASSED",
+    "tests/test_guided.py::test_all_states[0.03]": "PASSED",
+    "tests/test_guided.py::test_all_states[0.42]": "PASSED",
+    "tests/test_guided.py::test_all_states[1.0]": "PASSED",
+    "tests/test_guided.py::test_live_transitions": "PASSED",
+    "tests/test_guided.py::test_fast_dense_paths[16]": "PASSED",
+    "tests/test_guided.py::test_fast_dense_paths[64]": "PASSED",
+    "tests/test_guided.py::test_fast_dense_paths[96]": "PASSED",
+    "tests/test_guided.py::test_fast_dense_paths[108]": "PASSED",
+    "tests/test_guided.py::test_fast_dense_paths[196]": "PASSED",
+    "tests/test_guided.py::test_beta_swaps": "PASSED",
+    "tests/test_guided.py::test_audit_guide[J1J2/square_16_P_0.5-first]": "PASSED",
+    "tests/test_guided.py::test_audit_guide[J1J2/square_16_P_0.5-second]": "PASSED",
+    "tests/test_guided.py::test_audit_guide[Heisenberg/pyrochlore-3x3x3_108_P-first]": "PASSED",
+    "tests/test_guided.py::test_audit_guide[Heisenberg/pyrochlore-3x3x3_108_P-second]": "PASSED",
+    "tests/test_guided.py::test_wrong_mode": "PASSED",
+    "tests/test_guided.py::test_forecast_does_not_extrapolate_guide_to_production": "PASSED",
+    "tests/test_guided.py::test_extra_sweeps_do_not_rescue_reduced_guide": "PASSED",
+    "tests/test_guided.py::test_square196_last_column_and_reused_scratch": "PASSED",
+    "tests/test_guided.py::test_square196_accepts_entire_path_then_reuses_history": "PASSED",
+    "tests/test_spin_hybrid.py::test_physical_rows_and_rng_across_blocks": "PASSED",
+    "tests/test_spin_hybrid.py::test_scores_against_exact_sector": "PASSED",
+    "tests/test_spin_hybrid.py::test_reject_wrong_sampler_and_missing_guide": "PASSED",
+    "tests/test_spin_hybrid.py::test_pair_audits_work_movement_and_all_draws": "PASSED",
+    "tests/test_spin_hybrid.py::test_pair_records_both_flags_in_plan_and_scores": "PASSED"
+  },
+  "exit_code": 0,
+  "status": "exited",
+  "summary": [
+    "25 passed, 2 warnings in 42.14s"
+  ],
+  "elapsed": {
+    "real": "0m44.145s",
+    "user": "0m37.569s",
+    "sys": "0m3.602s"
+  },
+  "warning": "Two Equinox deprecations",
+  "native_sha256": {
+    "spin.bin": "2095184b8fd2c575cc77c1b484f79e290c340b1088172eaa352f7a5ee80950bd",
+    "spin.so": "6027dc97441628d0365a9a1d9f11deba1b4028309980cb48a04b2c7f1d165359",
+    "vtest.bin": "2095184b8fd2c575cc77c1b484f79e290c340b1088172eaa352f7a5ee80950bd",
+    "vtest.so": "6027dc97441628d0365a9a1d9f11deba1b4028309980cb48a04b2c7f1d165359"
+  },
+  "native_build": "g++ -O3 -march=native -mprefer-vector-width=512 -fno-math-errno -fopenmp -shared -fPIC qrec_verify/guide.cpp -o guide.so",
+  "v3_build": "Use compiler-wrapper.sh as g++ on PATH before /usr/bin for the test process.",
+  "development_seed": 3031196,
+  "development": [
+    "spin/qrec_verify/guide.cpp:139:20: warning: AVX512F vector return without AVX512F enabled changes the ABI [-Wpsabi]",
+    "0 base 0.66366 0 optimized 0.06103 changes 0 0 [0. 0. 0. 0. 0. 0.]",
+    "1 base 0.65419 1 optimized 0.04725 changes 0 0 [0. 0. 0. 0. 0. 0.]",
+    "2 base 0.54169 2 optimized 0.05958 changes 0 0 [0. 0. 0. 0. 0. 0.]",
+    "3 base 0.89399 3 optimized 0.12548 changes 0 0 [0. 0. 0. 0. 0. 0.]",
+    "4 base 0.5665 4 optimized 0.34211 changes 0 0 [0. 0. 0. 0. 0. 0.]"
+  ],
+  "signed_retry_notes": [
+    "Seed 3039196. Single CPU 3, stopped after one pair of step times. No verdict.",
+    "Same seed on CPU 7, stopped in initialization. Sample at 165 s showed external.py HostLogPsi.__call__ converting x to numpy and guided.py target waiting on the result.",
+    "Same seed with CPU affinity 5,6,7 available to JAX, OMP=1, sync CPU. Completed four steps. Periodic trace dumps recorded normal calls during the computation."
+  ]
+}
