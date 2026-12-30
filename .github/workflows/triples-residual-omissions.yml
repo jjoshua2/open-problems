@@ -1,0 +1,63 @@
+name: Check every held-out chain and individual deletion
+on:
+  push:
+    branches: [research/triples-residual]
+    paths: ['research/triples-residual/omissions.py']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  check:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        cell: [298, 299, 340, 421, 602]
+    env:
+      CELL: ${{ matrix.cell }}
+      OMP_NUM_THREADS: "1"
+      OPENBLAS_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            research/triples-residual/
+            research/trained-hole-triples/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -q numpy==2.2.6
+      - uses: actions/download-artifact@v4
+        with:
+          name: residual-fresh-${{ matrix.cell }}
+          path: research/triples-residual/fresh
+          run-id: 52665965755
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: residual-confirm-${{ matrix.cell }}
+          path: research/triples-residual/confirm
+          run-id: 52667035957
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        if: matrix.cell == 421
+        with:
+          name: residual-longburn-${{ matrix.cell }}
+          path: research/triples-residual/longburn
+          run-id: 52667499204
+          github-token: ${{ github.token }}
+      - name: Recompute exact leave-one-out shifts
+        working-directory: research/triples-residual/
+        run: |
+          set -o pipefail
+          python -u omissions.py
+          python emit.py omissions.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: residual-omissions-${{ matrix.cell }}
+          path: |
+            research/triples-residual/omissions.json
+          retention-days: 30
