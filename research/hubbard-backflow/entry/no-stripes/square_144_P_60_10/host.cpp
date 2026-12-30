@@ -11,7 +11,7 @@ static void fixed(Ch& c) { c.cache(); c.ca = true; }          // products kept f
 static double amplitude(const Ch& c) { return fabs(c.ratio); }
 static double whole(const Ch& c) { return c.logpsi() + log(fabs(c.c0 + c.cs)); }
 static int sgn(const Ch& c) { return c.c0 + c.cs < 0 ? -c.sg : c.sg; }
-static const int SLOTS = 512;                                 // chains kept
+static const int SLOTS = 128;                                 // chains kept, about 16 MB each at 144 sites; 512 of them ran a 16 GB machine out of memory with two runs side by side
 static const int REFRESH = 40; static const double SMALL = 0.1;      // accepted moves between recomputations; a move that shrinks the amplitude more than this is followed by one, as updates lose digits there
 struct Kept { std::unique_ptr<Ch> c; std::vector<int8_t> last; int age = 0, order = 1; bool have = false; };      // order: sign of the electrons' order in c against the order by site
 struct Host { Model m; RPar p; const double *F = nullptr, *coef = nullptr; double c0 = 1; std::vector<std::vector<double>> store; std::vector<std::vector<int>> istore; std::vector<Kept> slot, local; long full = 0, step = 0, near = 0; };
