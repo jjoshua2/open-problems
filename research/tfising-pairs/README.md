@@ -12,5 +12,5 @@ The state is the one of `research/tfising-dmrg` on `claude-q19-ising-20261223`; 
 | `mix.cpp`, `look.py` | own single-flip sampler on the same library, and the R-hat a run of given length shows even at equilibrium |
 
 Result: both samplers give the entry's energy, the pair does **not** pass, because the second one's R-hat is 1.0627 (limit 1.05).
-`look.py` finds 1.062 for equilibrated chains of that length (1,024 chains with 64 samples each), so this test can't be passed by
-this state at that chain length, however long the warm-up. See `log/2026-12-30-X-ising-21-pairs-Claude.md` on `research-index`.
+`look.py` finds 1.062 on average (1.049 to 1.075 in 64 windows) for settled chains of that length (64 samples each), so this state
+usually fails that test at that length, however long the warm-up. See `log/2026-12-30-X-ising-21-pairs-Claude.md` on `research-index`.
