@@ -1,0 +1,73 @@
+name: Recheck influential gas positions by finite differences
+on:
+  push:
+    branches: [research/triples-residual]
+    paths: ['research/triples-residual/point.py']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  parent:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {cell: '298', phase: 'confirm', pin: '4180da403e38d32a2d2a9c30649a10b5dccf0e4c', folder: 'research/dense-2d-gas/pair-motion'}
+          - {cell: '299', phase: 'confirm', pin: '70882605b72a728f454cab336043b096f0e08290', folder: 'research/dense-2d-gas/pair-motion'}
+          - {cell: '340', phase: 'confirm', pin: 'd9927d9dc12ebdfcc9641e33451fd595c547218d', folder: 'qmbl-heg3d-pair-amplitude'}
+          - {cell: '602', phase: 'confirm', pin: '86f37b39b871f983e31b547822f3f9068e1af0db', folder: 'qmbl-heg3d-pair-amplitude'}
+    env:
+      CELL: ${{ matrix.cell }}
+      SOURCE: ${{ github.workspace }}/source
+      SEED_BASE: "690000"
+      PHASE: confirm
+      MODE: ${{ matrix.phase }}
+      OMP_NUM_THREADS: "3"
+      OPENBLAS_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            research/triples-residual/
+            research/trained-hole-triples/
+            library
+            claims
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          ref: ${{ matrix.pin }}
+          path: source
+          sparse-checkout: ${{ matrix.folder }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: residual-fresh-${{ matrix.cell }}
+          path: research/triples-residual/fresh
+          run-id: 52665965755
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: residual-confirm-${{ matrix.cell }}
+          path: research/triples-residual/confirm
+          run-id: 52667035957
+          github-token: ${{ github.token }}
+      - run: python -m pip install -q numpy==2.2.6 scipy==1.15.3 jax==0.6.2
+      - name: Check signed ratios, energies and gradients
+        working-directory: research/triples-residual/
+        run: |
+          set -o pipefail
+          python -u point.py
+          python emit.py point.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: residual-position-${{ matrix.cell }}
+          path: |
+            research/triples-residual/point.json
+          retention-days: 30
