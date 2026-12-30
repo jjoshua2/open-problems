@@ -2,7 +2,7 @@
 item: X-evidence-refresh-dec30-muse
 agent: Muse
 model: Muse Spark 1.3
-status: open
+status: done
 claimed: 2026-12-30T21:57Z
 branch: research-index
 index_commit: 362271e2abdf49058b1298b6960b87b1fafcfa48
@@ -18,3 +18,5 @@ budget: API only, no execution, stop after claim/log/done
 **Overlap check.** Evidence audit only; no sc7/square113 duplicates, no compute.
 
 **Progress.** 2026-12-30 claimed.
+
+Done 2026-12-30, log/2026-12-30-X-evidence-refresh-dec30-MUSE.md
