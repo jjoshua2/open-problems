@@ -1,0 +1,11 @@
+# Original full research pairs
+
+[Run 52650192265](https://github.com/jjoshua2/open-problems/actions/runs/52650192265) used [this workflow](https://github.com/jjoshua2/open-problems/blob/9f37dcd5a5a8dfbdcf2bc97f9dd37f34dc83cd80/.github/workflows/trained-cubic-magnets.yml), [these seeds](../run-20261230.json), [these commands](../pair.sh) and [research 2.10.0](https://github.com/jjoshua2/verifier/tree/248067cfa4da20afa2d92c50c1670c1254aa2b9b). The [frozen export](https://github.com/jjoshua2/open-problems/tree/19632552ac8525d1119488a77349d01ffbe431ef/research/trained-cubic-magnets) packs the same weights. Both cubic forms have Sz = 0 and break total-spin symmetry. These are research measurements. QMBL does its own scoring.
+
+Each directory contains the unmodified public evidence files from the corresponding Actions artifact. The two additions are `files.json`, transcribed from the job's FILE lines with byte counts and SHA-256, and `upstream-logpsi.log`, a separate isolated check with [upstream v1.14.4](https://github.com/quantum-many-body-leaderboard/verifier/tree/d3af78f6beb71468b3fe7e0d35bf298802f002fc) on the offline build and 48 regenerated reference rows. All available CARD chunks were reassembled in byte order and compared with the artifact. The ZIP digests below bind the entire original upload including pair.log. No private progress files or individual configuration histories are included. Block summaries allow a check of raw means, not a fresh reconstruction of every draw.
+
+| Cell and arm | Artifact ID | ZIP SHA-256 |
+|---|---:|---|
+| [64 combined](https://github.com/jjoshua2/open-problems/actions/runs/52650192265/job/162933309486) | 18205840044 | `5bcbb445f755fb205ac753389f9c6c58cb6e88a3e9b1c4f95e64808b5b53140c` |
+
+Use `python3 audit.py /path/to/pinned-verifier` with its instance files present. This verifies the digests, checks both cards, reconstructs the energy from all reported blocks and repeats the original combination offline. A successful replay confirms the recorded verdict, including any failures. See the [research log](https://github.com/jjoshua2/open-problems/blob/research-index/log/2026-12-30-X-trained-cubic-magnets-Codex.md) for warnings, comparisons and submission decisions.

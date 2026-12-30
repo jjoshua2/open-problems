@@ -1,0 +1,45 @@
+[logpsi] pair-64-2/logpsi.log
+[first] pair-64-2/first.log
+[second] pair-64-2/second.log
+[combine] pair-64-2/combine.log
+{
+  "mode": "research",
+  "passed": true,
+  "problems": [],
+  "energy_per_site": -0.49837197712266,
+  "sigma_per_site": 2.4530714034229208e-05,
+  "agreement_sigmas": 0.2181779302980182,
+  "warnings": [
+    [
+      "tails"
+    ],
+    [
+      "rhat",
+      "tails",
+      "modes"
+    ]
+  ],
+  "speedups": [
+    {
+      "energy_check": {
+        "used": true,
+        "rows_per_call": 256,
+        "stopped_growing": "too few rows for a larger batch"
+      }
+    },
+    {
+      "energy_check": {
+        "used": true,
+        "rows_per_call": 256,
+        "stopped_growing": "too few rows for a larger batch"
+      }
+    }
+  ],
+  "unreliable_sigma_seeds": [],
+  "burn_cap_seeds": [],
+  "skipped_kernel_check_seeds": [],
+  "nonfinite_fields_by_sampler": [
+    {},
+    {}
+  ]
+}
