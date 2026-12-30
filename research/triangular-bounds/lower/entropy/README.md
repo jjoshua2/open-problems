@@ -102,6 +102,25 @@ multiply-adds, as the flags demand, the operations are the same ones in the same
 
 `floor.py` uses `exchange.so` if it finds it beside itself.
 
+## 18 sites and the corrected rounding budget
+
+An audit found that `floor.py` takes a maximum of two rounding errors where their sum is needed. `corrected.py` replaces every step that carries a rounding bound. The corrections are by the author
+of `research/certified-triangular-entropy-corrected19` (commit e25a5df5958fa46eb14e343efef6d8fb30df284b). Use it for proofs; its floors for the 16-site data are -0.5684406 (J2 = 0) and -0.5283923 (J2 = 1/8).
+
+`c18_J2_0.npz` holds T and X for 18 sites (overlaps of 14, 13, 13 and 10 sites, 616,000 numbers). The condition then needs 35 different sites, which every periodic cell from 100 to 1764 sites has.
+A start for L (`L18.npz`, 130 MB, kept outside the repository because of its size) saves most of the time:
+
+    OPENBLAS_NUM_THREADS=4 python corrected.py c18_J2_0.npz start=L18.npz single=6 double=3 clip=3e-7     # 25 minutes, 7 GB, with exchange.so
+    OPENBLAS_NUM_THREADS=4 python corrected.py c18_J2_0.npz                                               # finds L from zero, about an hour
+
+| 18 sites, J2 = 0 | |
+|---|---:|
+| value of the search | -0.56794 |
+| proved, 9 + 3 rounds for L | -0.5681002 |
+
+The search (`../../search/entropy/big.py`) had failed to settle before because T was moved together with X. With T fixed at 0.049 the mismatch of the marginals fell from 0.24 to 0.008 in 12 rounds
+of 2 minutes. Steps for L longer than one made it worse on 16 sites. Cutting L at 1e-5 of its largest eigenvalue instead of 1e-6 costs 0.007; 3e-7 is slightly better than 1e-6.
+
 ## Second checks
 
 - `check_full_space.py`: 10 sites, random X_j and L, in the full 1024-dimensional space with plain matrices and no spin-coupling paths. Agrees to 4e-8, always on the safe side.
