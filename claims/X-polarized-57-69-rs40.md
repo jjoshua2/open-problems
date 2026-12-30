@@ -19,4 +19,4 @@ budget: CPU only, stop before 2026-12-30T21:00Z
 
 **Overlap check.** All earlier claims on both cells are done. Our iterated-backflow entries cover 57 and 69 electrons from rs 5 to 30 only.
 
-**Progress.** 57 electrons: first full run -24444.46 +- 0.11, 19 below #115, second running.
+**Progress, 2026-12-30T01:20Z.** 57 and 69 electrons at rs 40 are logged. 37 at rs 40: first full run -24466.01 +- 0.11, 13 below #17; the second run failed the thermalisation gate and is repeated with a warm-up of 222,000 instead of 74,000 one-electron moves (same seed, both to be reported). At rs 75 the liquid of 57 electrons trains to -13484.5, 6 above our crystal, so it stops there. The liquid of 37 electrons trains to -13489.9, about 9 below #22 (-13480.36 +- 0.31), so HEG2D/square_37_P_37_0_75 now gets two full runs (seeds 7631, 7632), with the longer warm-up fixed beforehand.
