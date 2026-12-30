@@ -1,0 +1,27 @@
+system: "Capped three-body Slater-Jastrow-backflow (Claude Code)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Claude"
+harness: "Claude Code"
+instance: "HEG3D/fcc_274_P_137_137_40"
+energy_per_site: -0.01760558
+sigma_per_site: 0.00000017
+sigma_method: "chains"
+samples: 131072
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/c6f81f2d06720625aabbbf16e8b7d54234cb6488/research/heg3d-fcc/claude-q15-checks-232-274/entries/fcc_274_P_137_137_40"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/c6f81f2d06720625aabbbf16e8b7d54234cb6488/research/heg3d-fcc/claude-q15-checks-232-274/entries/fcc_274_P_137_137_40/params.npz"
+  checkpoint_sha256: "7cdce2cad23c11d10d8896dd361a00606a24c338920053316f9690b1210fc4ba"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4-core Intel Xeon virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 22
+  notes: "Rough estimate for the last fit and the two measurements. Earlier fits it started from are not counted."
+paper: null
+date: "2026-12-30"
