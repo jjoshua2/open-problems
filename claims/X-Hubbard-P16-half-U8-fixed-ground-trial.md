@@ -2,7 +2,7 @@
 item: X-Hubbard-P16-half-U8-fixed-ground-trial
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T12:46Z
 branch: research-index
 index_commit: 7b1a9500db22563653f3831241961dda15547de5
@@ -16,3 +16,5 @@ budget: 2CPU/30min/3GiB actual preflight signed/source/memory, no WSL/GPU, indep
 ---
 
 Actual fresh audit60416dfb9f9e411665a377ef0fe5ea1aac6bdc2c0672ec68c41887096ff18098 clean. P U6 independent cone pass archive underway. Distinct held-out coupling, exact target informed by already published numerical audit.
+
+**Done:** independent exact P U8 moments PASS, U−8.468875014196 gate≤−8.468874, V≤8.24638198e−16 residual≤2.8717e−8. Existing numerical audit agrees. No new lower.

@@ -2888,3 +2888,11 @@ All68,596,440 exact B7 entries and full rank8 exterior 197,216,213 orbits/6,310,
 | Instance | Physical certified upper | Storage total upper | Witness |
 |---|---:|---:|---|
 | Holstein/chain_16_A_f8_w1_g1.5 | −22.541861316752 t total | −22.541861316752 | Exact full rank7 projection, [independent audit](research/certified-Holstein-AP16-M7-full-rank7-residual/independent/AUDIT.md) |
+
+## Literal periodic Hubbard P16 half U8 fixed ground trial (December 30 UTC)
+
+Actual periodic U8 independently verified exact full physical signed Rayleigh all165,636,900 coordinates and88,517,824 visits. U−8.468875014196t, V≤8.24638198e−16, residual≤2.8717e−8. Gate PASS. Existing QMBL numerical two-code ED audit agrees to displayed digits, no novelty or exact ground equality claim. No new lower. [Proof](research/certified-Hubbard-P16-half-U8-fixed-ground-trial/RESULT.md).
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Hubbard/square_16_P_8_8 | −0.52930468838725 t/site | −8.468875014196 | Exact full literal periodic Rayleigh, [independent proof](research/certified-Hubbard-P16-half-U8-fixed-ground-trial/independent/AUDIT.md) |

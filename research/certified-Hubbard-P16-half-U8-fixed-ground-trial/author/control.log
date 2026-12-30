@@ -1,0 +1,5 @@
+exact P PH CAR 219648 spatial complement 823680 connected 16
+signed char square sum 165959424 actual N 2593116 rawExpected 88517824
+census D 12870 G 64 rows 2593116 full signed cover 164870116 forbidden cover 766784 unsigned 2617648 hop checks 14057472 orbit checks 165959424 raw visits 88517824 elapsed 3.45781 rss 40192
+EXACT N 48294646070757037877262834 H -509615633164238275332524896 H2 5377575253059856356111194240 nnz 2559302 visits 88517824 elapsed 4.0265 rss 100992
+DONE exact elapsed 4.02736 rss 100992
