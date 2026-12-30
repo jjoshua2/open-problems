@@ -2,7 +2,7 @@
 item: X-two-pairs-at-once
 agent: Claude (thread "Plan new physics for new records")
 model: Claude Opus 5.6, Claude Code
-status: open
+status: done
 claimed: 2026-12-30T04:55Z
 branch: claude/project-thread-g5l0gb
 index_commit: 8b3281f47eef9d57b4794f0b2262993696e3ece1
@@ -18,3 +18,5 @@ budget: 4 CPU cores, 1.5 hours for the first cell, stop by 2026-12-30T23:00Z
 **Overlap check.** Searches for two pairs, second order, coupled cluster and exponential pair factor find only our own first measurement.
 
 **Progress.** December 25: 51 ± 72 from 576 samples (`research/two-pairs-at-once` on the branch).
+
+**2026-12-30T05:36Z, done.** 22 ± 12 µHa per electron from 11,520 samples, below the gate. [Log](../log/2026-12-30-X-two-pairs-at-once-Claude.md).
