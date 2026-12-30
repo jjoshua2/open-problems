@@ -1,0 +1,23 @@
+[logpsi] pP16/logpsi.log
+[first] pP16/first.log
+[second] pP16/second.log
+{
+  "mode": "research",
+  "passed": false,
+  "failed_stage": "second",
+  "returncode": 3,
+  "problems": [
+    "incomplete or unqualified score",
+    "second: unqualified score",
+    "second: missing, malformed or failed checks in gates",
+    "second: failed check in gates"
+  ],
+  "log": "second.log",
+  "score": "second.json",
+  "failed_checks": [
+    "rhat"
+  ],
+  "stop": "budget",
+  "n_samples": 65536,
+  "last_progress": "65536 65536 6812.8"
+}

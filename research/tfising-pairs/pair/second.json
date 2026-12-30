@@ -1,0 +1,253 @@
+{
+ "instance_id": "TFIsing/square_256_P_3.05",
+ "state": "st/P16.dst",
+ "sampler": "second sampler: Metropolis single flips, 1024 chains, no tempering",
+ "energy_total": -829.3407207766072,
+ "sigma_total": 0.00015324077232335473,
+ "energy_per_site": -3.239612190533622,
+ "sigma_per_site": 5.985967668881044e-07,
+ "variance_total": 0.0012653407250252178,
+ "v_score": 4.709572334955872e-07,
+ "einf": 0.0,
+ "dof": 256,
+ "status": "fail",
+ "gates": [
+  {
+   "name": "zero_mean",
+   "status": "pass",
+   "detail": "Hermitian sampler control +1.51e-04 per site, z +0.30"
+  },
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 1024"
+  },
+  {
+   "name": "rhat",
+   "status": "fail",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0627"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 59069, tail 64798, IAT 1.11"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.05"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z -0.92, halves z +0.39, MSER cut 0.0% (z +0.00)"
+  },
+  {
+   "name": "tails",
+   "status": "pass",
+   "detail": "Hill tail index 5.02 (sqrt-n 6.49, 0.1% 5.02)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 0.9844, chain min 0.9844, last/first 1.07, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "warn",
+   "detail": "high-log|psi| chains 0.230 at +1.69, weight 6.79"
+  }
+ ],
+ "values": {
+  "zero_mean_z": 0.30116557772205327,
+  "zero_mean_mean": 0.03854681111734137,
+  "zero_mean_se": 0.1279920879700148,
+  "e_rhat": 1.0039339117980346,
+  "e_rhat_bulk": 1.0039339117980346,
+  "e_rhat_folded": 1.0027368368982181,
+  "logabs_rhat": 1.0627105080935877,
+  "logabs_rhat_bulk": 1.0627105080935877,
+  "logabs_rhat_folded": 1.0197972204529735,
+  "ess_bulk": 59068.928105769846,
+  "ess_tail": 64798.052809776535,
+  "ess_raw": 58857.9552891244,
+  "iat": 1.113460358554276,
+  "tau_netket": 0.05673017927713797,
+  "sigma": 0.00015324077232335473,
+  "sigma_iat": 0.0001466226814459996,
+  "sigma_blocking": 0.00015324077232335473,
+  "sigma_chain_means": 0.00015276043542831243,
+  "sigma_ratio_max_min": 1.0451368834077184,
+  "blocking_out_of_levels": false,
+  "geweke_z": -0.9166218994701154,
+  "halves_z": 0.38613838141756773,
+  "mser_cut_fraction": 0.0,
+  "mser_cut_steps": 0,
+  "mser_cut_z": 0.0,
+  "largest_draw_chain": 539,
+  "largest_draw_step": 18,
+  "largest_draw_total": -829.0144645466715,
+  "largest_draw_variance_share": 0.001283621069209716,
+  "alpha": 5.023385353124032,
+  "alpha_sqrt_n": 6.492999800398125,
+  "alpha_0p1pct": 5.023385353124032,
+  "trim_1e-4_shift_iid_sigma": 0.20268503732520463,
+  "acceptance_mean": 0.984375,
+  "acceptance_chain_min": 0.984375,
+  "acceptance_last_over_first": 1.0666666666666667,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.23046875,
+  "high_chain_delta_logabs": 1.6913609160632355,
+  "mode_weight": 6.78749420546332,
+  "logabs_chain_median_spread": 8.458362059825308
+ },
+ "n_chains": 1024,
+ "n_steps": 64,
+ "n_samples": 65536,
+ "imag_max": 0.0,
+ "wall_s": 6812.876791456001,
+ "device": "TFRT_CPU_0",
+ "netket": "3.23.0",
+ "jax": "0.8.3",
+ "host": "vm",
+ "seed": 73061016,
+ "n_burn": 4096,
+ "record": {
+  "energy_total": -829.329408,
+  "sigma_total": 0.000512,
+  "energy_per_site": -3.239568,
+  "method": "VMC",
+  "bound_type": "variational",
+  "reference": "Wang, Wu, He & Lu, Variational optimization of the amplitude of neural-network quantum many-body ground states, Phys. Rev. B 109, 245120 (2024), arXiv:2308.09664"
+ },
+ "margin_per_site": 4.419053362214598e-05,
+ "z_vs_record": 21.167510506755796,
+ "beats_qmbl_bar": true,
+ "beats_project_bar": true,
+ "state_hash": "ff52b50277a7fd73",
+ "stop": "budget",
+ "kernel_checks": [
+  {
+   "n": 32,
+   "max_abs_diff": 0.0,
+   "max_rel": 0.0,
+   "rtol": 1e-07,
+   "pass": true,
+   "control_check": {
+    "n": 32,
+    "pass": true,
+    "max_rel": 0.0
+   },
+   "when": "block 0"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 0.0,
+   "max_rel": 0.0,
+   "rtol": 1e-07,
+   "pass": true,
+   "control_check": {
+    "n": 4,
+    "pass": true,
+    "max_rel": 0.0
+   },
+   "when": "block 1"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 0.0,
+   "max_rel": 0.0,
+   "rtol": 1e-07,
+   "pass": true,
+   "control_check": {
+    "n": 4,
+    "pass": true,
+    "max_rel": 0.0
+   },
+   "when": "block 2"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 0.0,
+   "max_rel": 0.0,
+   "rtol": 1e-07,
+   "pass": true,
+   "control_check": {
+    "n": 4,
+    "pass": true,
+    "max_rel": 0.0
+   },
+   "when": "block 3"
+  }
+ ],
+ "repeat_check": {
+  "n": 48,
+  "max_diff": 0.0,
+  "tol": 1e-08,
+  "pass": true
+ },
+ "speedups": {
+  "energy_check": {
+   "used": true,
+   "rows_per_call": 512,
+   "stopped_growing": "too few rows for a larger batch"
+  }
+ },
+ "local_energy": "verifier's own estimator over the connected elements (compiled), cross-checked against the unchunked one (compact spin padding, checked energy and control)",
+ "compact_work": {
+  "samples": 65536,
+  "connections": 16842752,
+  "padding_skipped": 1,
+  "model_rows": 16941056
+ },
+ "variant": "second",
+ "budget_samples": 65536,
+ "sigma_target_per_site": null,
+ "qualified": false,
+ "__METRIC__": -3.239612190533622,
+ "scorer": "qrec_verify.score v1.12",
+ "spin_screen": false,
+ "aborted": false,
+ "abort_report": "pP16/second.diagnostics.json",
+ "spin_advisories": [],
+ "verifier": "research 2.10.0 (based on QMBL v1.14.3)",
+ "research": {
+  "instance_sha256": "0c3cd2b2730387ad971cac019810ebe7fb8d244ddb7abb13ae8b5d1acfd67587",
+  "verifier_sha256": "f2ff44ca36e099b01d52ff81a7d985ed9d8d8e7949388caf010b2186f954a86c",
+  "verifier_commit": "248067cfa4da20afa2d92c50c1670c1254aa2b9b",
+  "dependencies": {
+   "python": "3.13.18",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "netket": "3.23.0",
+   "jax": "0.8.3",
+   "jaxlib": "0.8.3",
+   "flax": "0.12.6",
+   "h5py": null
+  },
+  "plain": false,
+  "spin_compact": true,
+  "spin_host_dedup": true,
+  "framework": "c",
+  "entry_point": null,
+  "state_file_sha256": "bc935340a86d7d17ba4d443a68432e5c6c4332c79fe1c38dede544972c1a18ed",
+  "checkpoint_sha256": "0aa4b88fdcd64aef4caab370dd4b00cbf8ed5125a2ed7ff161ab24016b1d0d9c",
+  "kernel_sha256": null,
+  "refresh": false,
+  "spin_burn": null,
+  "spin_chains": null
+ },
+ "full_budget": true,
+ "evidence": "research",
+ "state_spec": "c:/home/claude/w/pairs/st/dstate.so",
+ "state_framework": "c",
+ "isolation": {
+  "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it",
+  "transport": "log psi over a pipe"
+ },
+ "resumed_at": [],
+ "host_calls": {
+  "calls": 1067096,
+  "configurations": 1107558876
+ }
+}

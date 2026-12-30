@@ -1,0 +1,24 @@
+[score] TFIsing/square_256_P_3.05: PT single flips, 256 chains x 16 replicas; budget 65536 samples; cap 30.0 h; seed 26123016
+[score] streaming connected configurations through the NetKet kernel
+[score] burn-in 256/4096 sweeps per chain, 27.6 min
+[score] burn-in 512/4096 sweeps per chain, 54.7 min
+[score] burn-in 768/4096 sweeps per chain, 82.4 min
+[score] burn-in 1024/4096 sweeps per chain, 110.2 min
+[score] burn-in 1280/4096 sweeps per chain, 137.4 min
+[score] burn-in 1536/4096 sweeps per chain, 164.2 min
+[score] burn-in 1792/4096 sweeps per chain, 191.2 min
+[score] burn-in 2048/4096 sweeps per chain, 218.0 min
+[score] burn-in 2304/4096 sweeps per chain, 244.8 min
+[score] burn-in 2560/4096 sweeps per chain, 271.5 min
+[score] burn-in 2816/4096 sweeps per chain, 298.3 min
+[score] burn-in 3072/4096 sweeps per chain, 324.7 min
+[score] burn-in 3328/4096 sweeps per chain, 351.0 min
+[score] burn-in 3584/4096 sweeps per chain, 377.4 min
+[score] burn-in 3840/4096 sweeps per chain, 404.1 min
+[score] burn-in 4096/4096 sweeps per chain, 430.6 min
+[score] local-energy check (block 0): max |dE| 2.27e-13, pass True, 512 rows per call (too few rows for a larger batch)
+[score] 16384 samples, 437.6 min, E_total -829.341148, sigma_total 0.0003
+[score] 32768 samples, 444.8 min, E_total -829.340823, sigma_total 0.000216
+[score] 49152 samples, 452.0 min, E_total -829.340753, sigma_total 0.000218
+[score] 65536 samples, 459.1 min, E_total -829.340911, sigma_total 0.000156
+[score] research E/site -3.23961293 +- 6.1e-07, status warn, qualified True, 65536 samples, 7.65 h

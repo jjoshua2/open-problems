@@ -1,0 +1,20 @@
+[score] TFIsing/square_256_P_3.05: second sampler: Metropolis single flips, 1024 chains, no tempering; budget 65536 samples; cap 30.0 h; seed 73061016
+[score] burn-in 256/4096 sweeps per chain, 6.9 min
+[score] burn-in 512/4096 sweeps per chain, 13.7 min
+[score] burn-in 768/4096 sweeps per chain, 21.0 min
+[score] burn-in 1024/4096 sweeps per chain, 28.6 min
+[score] burn-in 1280/4096 sweeps per chain, 35.3 min
+[score] burn-in 1536/4096 sweeps per chain, 42.0 min
+[score] burn-in 1792/4096 sweeps per chain, 48.6 min
+[score] burn-in 2048/4096 sweeps per chain, 55.3 min
+[score] burn-in 2304/4096 sweeps per chain, 62.1 min
+[score] burn-in 2560/4096 sweeps per chain, 68.8 min
+[score] burn-in 2816/4096 sweeps per chain, 75.7 min
+[score] burn-in 3072/4096 sweeps per chain, 82.5 min
+[score] burn-in 3328/4096 sweeps per chain, 89.3 min
+[score] burn-in 3584/4096 sweeps per chain, 96.1 min
+[score] burn-in 3840/4096 sweeps per chain, 102.9 min
+[score] burn-in 4096/4096 sweeps per chain, 110.0 min
+[score] local-energy check (block 0): max |dE| 0.00e+00, pass True, 512 rows per call (too few rows for a larger batch)
+[score] 65536 samples, 113.5 min, E_total -829.340721, sigma_total 0.000153
+[score] research E/site -3.23961219 +- 6e-07, status fail, qualified False, 65536 samples, 1.89 h
