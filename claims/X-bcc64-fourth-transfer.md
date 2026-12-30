@@ -2,7 +2,7 @@
 item: X-bcc64-fourth-transfer
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-30T00:06Z
 branch: gas-fourth-transfer
 index_commit: 07d3891a3d63a0c6b258f5c7814400659da2b6a0
@@ -16,3 +16,5 @@ budget: 48 fresh parent chains by 256 steps at rs 100, seed 1006401. Up to 3 fix
 ---
 
 Separate the fixed contrasts from any exploratory diagnostics. No fit or selection on rs 100.
+
+**Closed 2026-12-30 UTC.** The direct copy missed the rs 100 gate. Retain the rs 80 donor. [Log and evidence](../log/2026-12-30-X-bcc64-fourth-transfer-Codex.md).

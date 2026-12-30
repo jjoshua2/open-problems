@@ -5,6 +5,10 @@
 The linear order-dependent move was too small to pursue in this form.
 This is research evidence. The absolute energy still has tail warnings.
 
+**Follow-up.** The [amplitude and motion comparison](../gas-transfer/README.md)
+reuses the original held-out chains here. A separate transfer on fresh rs 100
+chains missed its gate. Keep the full fitted rs 80 state for further checks.
+
 This is a controlled retry of two ideas from [E-436](../../log/2026-12-25-X-gas-crystals-3d-Claude.md)
 on the fully polarized three-dimensional crystal. The old compiler settings
 changed **relative** amplitudes, so the [precision audit](../heg113/PRECISION.md)

@@ -1,34 +1,43 @@
 # Trained gas states and the four-hour target
 
-**December 29, 2026.** Use the [pinned verifier](../../VERIFICATION.md) for scores. The
+**December 30, 2026 UTC.** Use the [pinned verifier](../../VERIFICATION.md) for scores. The
 [experiments](https://github.com/jjoshua2/verifier/pull/15) are merged in the verifier fork.
 [Claude's CPU kernels](https://github.com/jjoshua2/verifier/pull/14) now include
 [faster proposals and tighter checks](https://github.com/jjoshua2/verifier/pull/16),
 [parallel packaged checks](https://github.com/jjoshua2/verifier/pull/17) and
-[selected proposals](https://github.com/jjoshua2/verifier/pull/20). They are outside
-the bundled runtime. This study produces **no verified pair**.
+[selected proposals](https://github.com/jjoshua2/verifier/pull/20). The
+[2.10.0 bundle](../../VERIFICATION.md#what-changed-in-2100) includes these
+kernels and [crowded-start checks](https://github.com/jjoshua2/verifier/pull/28).
+This study produces **no verified pair**.
 
-## Production status at 3f0ce291
+## Production status
 
 [Claude's log](../../log/2026-12-29-X-heg-fast-kernel-option-CLAUDE.md)
 reports two full **26-electron 2D** accelerated pairs. All four runs warn on
 R-hat, three on tails, one on modes.
 
-**184 electrons in 3D, rs 80.** On December 29 at 22:42 UTC the latest
-[report on draft #14](https://github.com/jjoshua2/verifier/pull/14) still
-described the full pair on `000addfe` (seeds 4101 and 4102) as in progress.
-No completion cards or end-to-end time were posted. Keep that pair on its
-original revision. The joined changes at `3f0ce291` still need a separate
-full 3D test. The earlier 1.6 hours used 32 closing samples. To establish
+At 01:23 UTC on December 30 the [merged #14 report](https://github.com/jjoshua2/verifier/pull/14)
+at `ae488c3e` gave one passing sampler per 3D state, each with 65,536
+observations. These runs started on different revisions before the merge.
+
+| State | Starting revision | First run, µHa/e | Second run and total elapsed |
+|---|---|---:|---|
+| 184 electrons, rs 80 | `000addfe`, pair seeds 4101 and 4102 | −9425.02 ± 0.13 | Unreported |
+| 188 electrons, rs 100 | `39362506`, including #16, #17 and #20 | −7667.80 ± 0.11 | Unreported |
+
+Keep each pair on its starting revision. The two rows cannot make a pair.
+The earlier 1.6 h projection allowed only 32 closing samples. To establish
 the four-hour target, log both cards, actual sampler and kinetic method,
 all 256 closing checks per run, warnings and total elapsed time including
-startup and closing checks. Keep the evidence label accelerated.
+startup and closing checks. A shared forward Laplacian with independent
+packaged checks gives accelerated evidence. Read `mode`, `verified` and
+`claim_ready` even after a pass. Check both crowded-start verdicts on
+2.10.0 jobs. Keep the original cards of earlier jobs intact.
 
-On `3f0ce291` the draft automatically chooses supported kernels on CPU.
-We ran 33 targeted planning, fallback and labeling tests and checked the
-actual frozen 113 crystal. Both kernels refused it. The bundled stable pin
-is unchanged. The [3D rounds training issue](../heg113/PRECISION.md) concerns
-a different implementation from the draft's capped FCC kernel.
+At `3f0ce291` we ran 33 targeted planning, fallback and labeling tests
+and checked the actual frozen 113 crystal. Both kernels refused it. The
+[3D rounds training issue](../heg113/PRECISION.md) concerns a different
+implementation from the capped FCC kernel.
 
 ## Selected electron proposals
 

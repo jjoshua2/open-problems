@@ -1,0 +1,66 @@
+{
+  "passed": false,
+  "columns": {
+    "log": {
+      "max_abs": 435.08905537563,
+      "limit": 1e-06,
+      "passed": false
+    },
+    "sign": {
+      "max_abs": 0.0,
+      "limit": 0,
+      "passed": true
+    },
+    "drift_log": {
+      "max_abs": 435.08905537563,
+      "limit": 1e-06,
+      "passed": false
+    },
+    "drift_sign": {
+      "max_abs": 0.0,
+      "limit": 0,
+      "passed": true
+    },
+    "gradient": {
+      "max_abs": 2.581268532253489e-14,
+      "limit": 1e-06,
+      "passed": true
+    },
+    "energy_log": {
+      "max_abs": 435.08905537563,
+      "limit": 1e-06,
+      "passed": false
+    },
+    "energy_sign": {
+      "max_abs": 0.0,
+      "limit": 0,
+      "passed": true
+    },
+    "energy": {
+      "max_abs": 7199.545960854226,
+      "limit": 0.0001,
+      "passed": false
+    },
+    "kinetic": {
+      "max_abs": 7199.545960854222,
+      "limit": 0.0001,
+      "passed": false
+    },
+    "grad_kinetic": {
+      "max_abs": 4.94765117764473e-10,
+      "limit": 0.0001,
+      "passed": true
+    },
+    "relative_log": {
+      "max_abs": 51.01829163361242,
+      "limit": 1e-06,
+      "passed": false
+    }
+  },
+  "binary": "8107505f5b376d36e688342d3cdcde8b77f8a757fdc6d59ada69a271a5a40651",
+  "engine": "4195807482e18c7e233cbfcdb8e38ba9b37979ff1556c74f3c2e5c2a10731cb1",
+  "state": "0f6d376348995a517c5ba6f1b7a2cc9581c47618cfd4af36a1dd6cbb876f8081",
+  "instance": "HEG3D/fcc_136_P_85_51_30",
+  "log_probes": 8,
+  "energy_probes": 3
+}
