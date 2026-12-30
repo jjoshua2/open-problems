@@ -4,3 +4,4 @@ fcc_184_P_115_69_60 warm-up 20: D 10.5 -10.7 +- 1.7 acc 0.59 0.12 swap 0.19 t 53
 fcc_184_P_115_69_60 warm-up 30: D 1.6 5.4 +- 1.1 acc 0.58 0.09 swap 0.17 t 701
 fcc_184_P_115_69_60 warm-up 40: D 2.2 4.1 +- 1.4 acc 0.59 0.14 swap 0.20 t 869
 fcc_184_P_115_69_60 warm-up ends after 40 blocks, D differs by -1.9 +- 2.0; settled 3.1 +- 1.0, end of the published run 4.0 +- 1.3
+RESULT {'cell': 'fcc_184_P_115_69_60', 'energy': -12273.2, 'error': 0.58, 'high': -12272.64, 'high_se': 0.78, 'low': -12273.77, 'low_se': 0.85, 'D_high': 6.24, 'D_low': 1.52, 'D_se': 1.67, 'warm': 40, 'samples': 1024, 'seconds': 1442.45, 'seed': 153868030154962, 'D_published': 3.98, 'D_published_se': 1.29, 'published': -12273.69, 'published_se': 0.2, 'shift': 0.49, 'shift_se': 0.61}
