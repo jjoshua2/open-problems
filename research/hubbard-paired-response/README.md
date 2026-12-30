@@ -96,7 +96,7 @@ The same at U = 2 (`6,0,0,0,0 d:0.01:0.1`): 0.0010 lower than the striped state 
 | 12x16 | -0.7440 | 4 apart, 12 long | -0.7415(3) | -0.7424(1) | -0.7452(1) | -0.745268(116) |
 | 8x20 | -0.7433 | 4 apart, 20 long | -0.7405(5) | -0.7407(1) | -0.7437(2) | -0.743852(114) |
 | 8x18 | -0.7421 | 4 apart, 18 long | -0.7386(5) | -0.7400(1) | -0.7429(2) | -0.743064(121) |
-| 10x16 | -0.7434 | 5 apart, 16 long | -0.7379(6) | -0.7399(1), 130 steps | -0.7435(2), after the second fit -0.7432(2) on other samples | not run, a tie |
+| 10x16 | -0.7434 | 5 apart, 16 long | -0.7379(6) | -0.7403(1), 210 steps | -0.7433(1), about -0.7435 after a second fit | not run, a tie |
 | 10x16 | -0.7434 | 4 apart, 10 long | -0.7397(6) | -0.7391(1) | -0.7421(2) | |
 
 * Start fresh on a longer cell: `pstart.py w16.npz v3_4.h.pkl lx ly -0.2 256 5 70 d:.03 out.npz` puts the one-body Hamiltonian of the 16x16 state on it. Carrying the trained 8x16 pair function over (`pcarry.py`) starts 0.0025 higher on 12x16, and training does not make that up: 8x18 ended at -0.7389 from the carried state and at -0.7400 from the fresh one.
