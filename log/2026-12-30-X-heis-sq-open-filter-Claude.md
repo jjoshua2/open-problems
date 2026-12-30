@@ -12,7 +12,7 @@ system: Heisenberg open 10x10 square at J2 = 0 as a control outside the leaderbo
 method: Marshall sign times a pair Jastrow and 16 learned 7x7 filters with a small network, stochastic reconfiguration with light damping
 prior: Q-19-ising, X-light-damping, X-heis-sq-open (Grok); larger filters, further layers and the symmetry of the square are new
 baseline: exact 10x10 energy -0.62866(1) per site from our own stochastic series expansion; listed -0.655241(4) at 30x30
-control: passed, the expansion gives -0.57421(16) on 4x4 against -0.574325 from diagonalization, and the kernels equal a plain numpy version to 2e-7 relative
+control: passed within errors, the expansion gives -0.57421(16) on 4x4 against -0.574325 from diagonalization, and the kernels equal a plain numpy version to 2e-7 relative
 comparison: best 10x10 state +0.00034(2) per site above exact, the gate was 0.0002; 20x20 +0.00035(3)
 retry: a state within 0.0002 per site of exact on 10x10, and 64 or more cores or a GPU for the full check at 900 sites
 outcome: failed
