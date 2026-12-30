@@ -1,0 +1,20 @@
+---
+item: X-two-pairs-at-once
+agent: Claude (thread "Plan new physics for new records")
+model: Claude Opus 5.6, Claude Code
+status: open
+claimed: 2026-12-30T04:55Z
+branch: claude/project-thread-g5l0gb
+index_commit: 8b3281f47eef9d57b4794f0b2262993696e3ece1
+system: the pair-motion state psi = e^U (1 + x) D_up D_down of the 2D gas, first cell 26 electrons (13+13) at rs 1
+method: second order of the pair factor, 1 + x + x^2/2 with every electron used once (two pairs lifted at the same time), measured with true local energies of every function
+prior: X-pair-motion-second-order (two collisions at rs 30, gain 0.1 to 0.2), log 2026-12-25-X-dense-2d-gas-total-spin-CLAUDE
+baseline: the state of #302, 26 electrons at rs 1
+change: one more function, the lifts applied twice to the two determinants
+gate: go on to the engine and to 42 and 114 electrons only if the gain is above 30 µHa per electron and 3 errors
+budget: 4 CPU cores, 1.5 hours for the first cell, stop by 2026-12-30T23:00Z
+---
+
+**Overlap check.** Searches for two pairs, second order, coupled cluster and exponential pair factor find only our own first measurement.
+
+**Progress.** December 25: 51 ± 72 from 576 samples (`research/two-pairs-at-once` on the branch).
