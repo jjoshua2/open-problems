@@ -1,0 +1,59 @@
+{
+ "diagnostic": "crowded starts",
+ "seed": 7751,
+ "moves": 1900,
+ "ordinary": {
+  "median_log_psi": -214.04425433225268,
+  "robust_sd": 3.022089496286529,
+  "low": -238.2209703025449,
+  "high": -189.86753836196044,
+  "neighbors": 3.0,
+  "crowded_above": 7.0
+ },
+ "sizes": [
+  4,
+  6,
+  9,
+  13,
+  17,
+  23,
+  32,
+  45,
+  64,
+  69
+ ],
+ "squeeze": [
+  0.6,
+  0.4,
+  0.25,
+  0.12
+ ],
+ "chains": 128,
+ "dissolved": 119,
+ "crowded_low": 9,
+ "borderline": 0,
+ "hidden": 0,
+ "crowded_low_highest_log_psi": -1928.1829060961766,
+ "crowded_low_starts": [
+  {
+   "electrons": 45,
+   "squeeze": 0.12,
+   "chains": 3
+  },
+  {
+   "electrons": 64,
+   "squeeze": 0.12,
+   "chains": 3
+  },
+  {
+   "electrons": 69,
+   "squeeze": 0.12,
+   "chains": 3
+  }
+ ],
+ "verdict": "clear",
+ "kernel_max_diff": 5.004039849154651e-09,
+ "wall_s": 130.13669113199285,
+ "detail": "119 of 128 squeezed clusters dissolved, the others stay at a log|psi| too low to matter (at most -1928.2, ordinary -214.0)",
+ "share_of_run": 0.07650665231773826
+}
