@@ -40,9 +40,15 @@ for rs in PLAIN:
     gain, sg = p0 - E, np.hypot(S, s0)
     table.append((rs, E, S, chi, gain, gain / sg, LISTED[rs] - E, stuck, over, sha))
     out = f'{root}/submissions/HEG3D/{name}/{date}_jjoshua2_rounds-polarized'; os.makedirs(out, exist_ok=True)
-    rows = '\n'.join(f"| {d['samples']:,} | {'uniform random positions' if d['random'] else 'walkers kept from the training'}, {d['burn']:,} moves | {d['energy']:.2f} ± {d['error']:.2f} | {d['first_half']:.2f} and {d['second_half']:.2f} |" for d in data)
+    rows = '\n'.join(f"| {d['samples']:,} | {('uniform random positions, %s plain moves until all were near ordinary log psi, then %d along the drift' % (format(d['plain'], ','), d['burn'])) if d['random'] else 'walkers kept from the training, %d moves along the drift' % d['burn']} | {d['energy']:.2f} ± {d['error']:.2f} | {d['first_half']:.2f} and {d['second_half']:.2f} |" for d in data)
     train = ('Then 40 training steps on this cell.' if rs == 50 else 'To this were added the changes that training made at a nearby density of the same cell, and then came 16 training steps at this density.')
-    clusters = f'128 chains began with a tight cluster of 4 to 181 electrons, squeezed to between 0.6 and 0.12 of its distances. After {moves:,} plain moves ' + ('all of them were back among ordinary configurations' if not stuck else f'{128 - stuck} were back among ordinary configurations and {stuck} still had a far lower log psi') + (', and no chain ever had a log psi above the largest ordinary one.' if over <= 0 else f'. The highest log psi on the way was {over:.1f} above the largest of 1,024 ordinary configurations.')
+    clusters = f'128 chains began with a tight cluster of 4 to 181 electrons, squeezed to between 0.6 and 0.12 of its distances. After {moves:,} plain moves ' + ('all of them were back among ordinary configurations' if not stuck else f'{128 - stuck} were back among ordinary configurations, and {stuck} clusters still held together at a far lower log psi') + (', and no chain ever had a log psi above the largest ordinary one.' if over <= 0 else f'. The highest log psi on the way was {over:.1f} above the largest of 1,024 ordinary configurations.')
+    if os.path.exists(f'{runs}/knots_{rs}.json'):
+        k = json.load(open(f'{runs}/knots_{rs}.json'))
+        clusters += f" The clusters that hold together carry no weight. In a further test of {k['walkers']} clusters of 13 to 64 electrons, {k['held']} held out, and after moves that only go uphill the highest of them was still {-k['best']:.0f} below the average log psi of ordinary configurations, whose spread is {k['spread']:.0f}." + (' One more had come apart and was still on its way up.' if k.get('loose') else '')
+    else: assert not stuck
+    dropped = ' An earlier run from random positions is left out: its burn-in made moves along the drift from the start, and 135 of its 512 chains stood still for hundreds of moves at places where psi is nearly zero.' if rs == 50 else ''
+    older = ' The training and the first run used an earlier build of the engine. On this machine it gave the same log psi to 1e-11 on 192 configurations.' if rs == 50 else ''
     spread = '' if chi <= 1 else f' The runs differ by more than their error bars, so the combined error is widened by a factor of {chi**0.5:.2f}.'
     open(out + '/README.md', 'w').write(f"""# Electrons that move in rounds, all spins alike, on HEG3D/{name}
 
@@ -68,14 +74,14 @@ It is the form of our entries on 136 electrons ([#465]({up}465) to [#470]({up}47
 |---:|---|---:|---|
 {rows}
 
-`energy_per_site` is their average, weighted by samples. The numbers of the state were fixed before, all samples count, and none is clipped. Each run has {data[0]['walkers']} chains, and its error bar comes from the spread of the chain means.{spread} The raw output is in `log.txt`.
+`energy_per_site` is their average, weighted by samples. The numbers of the state were fixed before, all samples of these runs count, and none is clipped. The runs have {' and '.join(str(d['walkers']) for d in data)} chains, and each error bar comes from the spread of the chain means.{spread}{dropped} The raw output is in `log.txt`.
 
 **The verifier's `score` has not been run on this state**, because we only have a 4-core CPU.
 
 ## Checks
 
 - `op_verify.py logpsi-check` passes on 32 configurations against the compiled engine.
-- The engine is built with strict floating-point rules. At this cell and rs 50 its log psi and gradient agree with automatic differentiation of the JAX version to 1e-10 (`train/test_fcc_precision.py`).
+- The engine is built with strict floating-point rules. At this cell and rs 50 its log psi and gradient agree with automatic differentiation of the JAX version to 1e-10 (`train/test_fcc_precision.py`).{older}
 - Crowded starts: {clusters}
 
 ## AI involvement
@@ -83,6 +89,7 @@ It is the form of our entries on 136 electrons ([#465]({up}465) to [#470]({up}47
 Claude in Claude Code chose the terms, wrote the code, trained the state and measured it. The account owner set the goal and the general direction.
 """)
     lines = ['Prepared by an AI system (Claude in Claude Code), not checked by a person.', '', '== own measurement (train/own.py), microhartree per electron ==', *map(json.dumps, data), '', '== op_verify.py logpsi-check ==', check, '', '== crowded starts (train/starts.py) ==', open(stats).read().strip()]
+    if os.path.exists(f'{runs}/knots_{rs}.json'): lines += ['', '== tight clusters, then moves uphill only (train/knots.py) ==', json.dumps(k)]
     open(out + '/log.txt', 'w').write('\n'.join(lines) + '\n')
     open(out + '/metadata.yaml', 'w').write(f"""system: "Electrons moving in rounds, all spins alike (Claude Code)"
 team: "jjoshua2"

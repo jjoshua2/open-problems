@@ -1,0 +1,16 @@
+{
+ "walkers": 48,
+ "held": 7,
+ "best": -178.0,
+ "spread": 7.061253855900678,
+ "by_size": {
+  "13": 0,
+  "20": 0,
+  "26": 2,
+  "32": 6,
+  "48": 0,
+  "64": 0
+ },
+ "loose": 1,
+ "note": "counted by hand from the last line of knots_80.log: the eighth walker (log psi - mean = -36) had 1 neighbour within one rs, so its cluster had come apart"
+}

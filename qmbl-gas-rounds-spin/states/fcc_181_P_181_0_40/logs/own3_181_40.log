@@ -1,0 +1,12 @@
+200 plain moves: log psi - mean: lowest -261, median -190.7, acceptance 0.33, t 100
+400 plain moves: log psi - mean: lowest -175, median -111.8, acceptance 0.36, t 201
+600 plain moves: log psi - mean: lowest -129, median -70.9, acceptance 0.39, t 317
+800 plain moves: log psi - mean: lowest -80, median -44.5, acceptance 0.39, t 422
+1000 plain moves: log psi - mean: lowest -54, median -29.9, acceptance 0.40, t 531
+1200 plain moves: log psi - mean: lowest -42, median -18.5, acceptance 0.39, t 630
+plain moves 1340, walkers still far below 0, highest log psi - largest ordinary one -13.8
+2048 samples -17583.70 +- 0.43, spread 18.9, acceptance 0.59, t 1126
+4096 samples -17583.61 +- 0.30, spread 18.6, acceptance 0.61, t 1353
+6144 samples -17583.85 +- 0.26, spread 18.2, acceptance 0.62, t 1577
+8192 samples -17583.87 +- 0.22, spread 18.1, acceptance 0.60, t 1803
+E -17583.87 +- 0.22 uHa per electron, 8192 samples; halves -17583.61 and -17584.14; lowest and highest -17897 -17472
