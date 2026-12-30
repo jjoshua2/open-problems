@@ -2,7 +2,7 @@
 item: X-Holstein-AP16-positive-coherent-nn-fine-grid-lower
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T20:50Z
 branch: research-index
 index_commit: fb9189f736a64de28c4ba1e13d82e0d45da82780
@@ -16,3 +16,5 @@ budget: 2CPU15min1.5GiB each author and separate independent, aggregate≥1GiB. 
 ---
 
 Author/peer NN closure and fixed new proof refinement in same commit. User authorized ongoing work; exact prospective design in research/certified-Holstein-AP16-positive-coherent-nn-fine-grid-lower/DESIGN.md. Actual fresh start/audit0defb4fcd0164cd87fc4008c454c91297bce9826ddccfd2fb54f174401b1bb21 clean; no numerical test run.
+
+Independent exact replay PASS; new primary and stretch PASS. Full model directed L−23.428630t, improvement0.027370t over −23.456. Original−23.4 historical material NONWIN unchanged. [Evidence](../research/certified-Holstein-AP16-positive-coherent-nn-fine-grid-lower/RESULT.md). Stop this fixed family.

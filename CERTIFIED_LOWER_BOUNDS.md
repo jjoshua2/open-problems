@@ -9087,3 +9087,13 @@ Actual P/P half-filled 6x6 U4 fixed18+18, source302888552fcf444889479aa0fd84575a
 |---|---:|---:|---|---|
 | Hubbard/square_36_P_18_4 | -354792239683993929355518239881/401092572728463209067316248576 t/site | -354792239683993929355518239881/11141460353568422474092118016 | HUB-FIN-PQG-P36-U4-MATCHED-EXT12-PH | ready; independently verified weaker control, nonwin; historical |
 | Hubbard/square_36_P_18_4 | -88550575360344192921649154473/100273143182115802266829062144 t/site | -88550575360344192921649154473/2785365088392105618523029504 | HUB-FIN-PQG-P36-U4-MATCHED-EXT52-PH | ready; independently verified strict secondary improvement, material nonwin, incremental gate pass; credited original CAR framework |
+
+## AP16 coherent-function same-witness fine-grid strict lower (December 30 UTC)
+
+**Certified full infinite oscillator lower bound −23.428630t**, directed outward to 1e−6. Gain 0.027370t over incumbent −23.456t; new strict primary and −23.43 stretch both PASS. Best two-sided interval [−23.428630,−22.557245919697]t, width 0.871384080303t. Prior original material −23.4 gate remains NONWIN; no FP32, exact eigenstate, gap, phase, variance or official leaderboard claim. Upper inherited unchanged.
+
+Full infinite positive coherent functional with exact directed rational sqrt and 1/64 multilinear correction; author/independent complete physical CAR and 257 exact row maxima match. Credit Denis Titov's coherent-functional theorem. No pole or oscillator cutoff; same frozen NN witness, verification refinement only. [Proof](research/certified-Holstein-AP16-positive-coherent-nn-fine-grid-lower/RESULT.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Holstein/chain_16_A_f8_w1_g1.5 | -23.428630 t, total | -23.428630 | HOLSTEIN-AP16-COHERENT-NN-FINE-GRID | ready; independently verified exact full-domain lower, same frozen NN witness |
