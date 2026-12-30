@@ -36,3 +36,14 @@ The paired control is running. The separate CLI fixture uses its original deadli
 Five injected failures reproduced on #31. The revised tests passed on the follow-up including
 a discontinuous path, unrelated errors and unchanged gates on a partial five-electron score.
 This code remains outside the release.
+
+**December 30, 19:27 UTC.** [#30](https://github.com/jjoshua2/verifier/pull/30) merged at
+[986670bb](https://github.com/jjoshua2/verifier/commit/986670bb285847f33a3fe917b9f64bea7a374723).
+The original test finished both the isolated and in-process paths in 2,170 seconds overall.
+All four changed cases passed. The combined tree matched all 639 reviewed files. Only the revision
+and manifest changed in the bundle after #31. Launcher checks passed again, 7 of 7. The separate
+unmodified CLI test is in progress. A timer on that test would leave its own result unresolved.
+
+The full HEG kernel suite, worker checks and padding test added 87 passing cases to 58 earlier
+cases on #32. Distinct total 145. All 35 cases in the separate [combined run](../audit/spin-634-pivot-scan/checks.json)
+passed with the first #34 commit. The additional drafts remain separate from the pin.

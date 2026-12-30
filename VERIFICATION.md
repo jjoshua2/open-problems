@@ -7,7 +7,7 @@ branch needs to be kept up to date.
 
 ## What changed in 2.10.0
 
-Use [research-stable 81df3c6b](https://github.com/jjoshua2/verifier/commit/81df3c6ba45c1642684258c5488d1c9d6d7d0c59) for new research runs.
+Use [research-stable 986670bb](https://github.com/jjoshua2/verifier/commit/986670bb285847f33a3fe917b9f64bea7a374723) for new research runs.
 Keep the exact starting revision for [interrupted and active pairs](#lattice-checkpoints).
 See the [integration report](log/2026-12-29-X-verifier-six-pr-integration-Codex.md) and [runtime guide](verifier/RESEARCH.md).
 
@@ -141,10 +141,10 @@ The [December 30 replay](claims/X-spin-634-private-recovery.md) started at zero 
 and seeds on 248067cf. The earlier job's private restart data were lost. Keep the two attempts separate.
 The new machine runs six OpenMP threads at normal priority. All guide counters and both movement
 summaries matched the previous run at [68](audit/spin-634-private-recovery/warm-68.json) and
-[132](audit/spin-634-private-recovery/warm-132.json). At [sweep 196](audit/spin-634-private-recovery/warm-196.json)
+[132](audit/spin-634-private-recovery/warm-132.json). At [sweep 516](audit/spin-634-private-recovery/warm-516.json)
 all 256 ladders had changed at physical temperature. There were no production samples.
 
-Across sweeps 5–196, the observed average of 4.62 s per sweep projects to 5.26 h for the
+Across sweeps 5–516, the observed average of 4.18 s per sweep projects to 4.75 h for the
 guide including time already used. This assumes the same CPU availability. For a single interval use
 the interval's `seconds` divided by its sweep count. The scorer's `seconds_per_sweep` field instead
 reports the **fastest** of the last three warm intervals for the cap check. For example, sweeps
@@ -621,7 +621,7 @@ it automatically for Impurity data, `ed-gate`, `lower-bind` and `lower-check`. U
 The first fetch of each pin requires GitHub access. Clean detached checkouts are cached under
 `~/.cache/qmbl-verifier` or `QMBL_VERIFIER_CACHE`. Keep results elsewhere.
 
-This snapshot pairs [research-stable 81df3c6b](https://github.com/jjoshua2/verifier/commit/81df3c6ba45c1642684258c5488d1c9d6d7d0c59)
+This snapshot pairs [research-stable 986670bb](https://github.com/jjoshua2/verifier/commit/986670bb285847f33a3fe917b9f64bea7a374723)
 with [QMBL v1.14.3](https://github.com/quantum-many-body-leaderboard/verifier/commit/83528b6fd8fe40032b6ff8f5d33c30b8a3db42be).
 For maintainers, test changes in [the fork](https://github.com/jjoshua2/verifier/tree/research-stable),
 then from the index worktree run the commands below. Review the diff and commit the entire

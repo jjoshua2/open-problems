@@ -132,16 +132,33 @@
       "tree": "integration",
       "command": "python -u -m pytest -v --tb=short -ra tests/test_isolation.py::test_state_cannot_patch_the_scorer_or_forge_files",
       "start": "Wed Dec 30 18:50:49 UTC 2026",
+      "counts": {
+        "PASSED": 1
+      },
+      "tests": {
+        "tests/test_isolation.py::test_state_cannot_patch_the_scorer_or_forge_files": "PASSED"
+      },
+      "exit_code": 0,
+      "status": "exited",
+      "summary": [
+        "1 passed, 2 warnings in 2170.14s (0:36:10)"
+      ],
+      "elapsed": {
+        "real": "36m11.089s",
+        "user": "39m12.024s",
+        "sys": "0m27.371s"
+      }
+    },
+    "cli": {
+      "tree": "integration",
+      "command": "python -u -m pytest -v --tb=short -ra tests/test_score.py::test_cli",
+      "start": "Wed Dec 30 19:27:00 UTC 2026",
       "counts": {},
       "tests": {},
       "exit_code": null,
       "status": "running",
       "summary": [],
       "elapsed": {}
-    },
-    "cli": {
-      "status": "queued",
-      "tree": "integration"
     },
     "before": {
       "tree": "before",
@@ -317,7 +334,7 @@
       "command": "python -u -m pytest -v --tb=short -ra tests/test_rowbatch.py::test_generic_local_energy_without_padding tests/test_heg_workers.py tests/test_heg_kernels.py",
       "start": "Wed Dec 30 18:59:34 UTC 2026",
       "counts": {
-        "PASSED": 19
+        "PASSED": 87
       },
       "tests": {
         "tests/test_rowbatch.py::test_generic_local_energy_without_padding": "PASSED",
@@ -338,12 +355,86 @@
         "tests/test_heg_kernels.py::test_kernel_equals_the_packaged_state[pair2d-pair-motion]": "PASSED",
         "tests/test_heg_kernels.py::test_kernel_equals_the_packaged_state[pair2d-lifts]": "PASSED",
         "tests/test_heg_kernels.py::test_kernel_equals_the_packaged_state[pair2d-lifts-unequal]": "PASSED",
-        "tests/test_heg_kernels.py::test_kernel_equals_the_packaged_state[pair2d-law]": "PASSED"
+        "tests/test_heg_kernels.py::test_kernel_equals_the_packaged_state[pair2d-law]": "PASSED",
+        "tests/test_heg_kernels.py::test_kernel_equals_the_packaged_state[pair2d-everything]": "PASSED",
+        "tests/test_heg_kernels.py::test_displaced_amplitudes_give_the_kinetic_energy[capped3d-both-spins]": "PASSED",
+        "tests/test_heg_kernels.py::test_displaced_amplitudes_give_the_kinetic_energy[pair2d-backflow]": "PASSED",
+        "tests/test_heg_kernels.py::test_displaced_amplitudes_give_the_kinetic_energy[pair2d-everything]": "PASSED",
+        "tests/test_heg_kernels.py::test_draws_are_the_samplers_own[all]": "PASSED",
+        "tests/test_heg_kernels.py::test_draws_are_the_samplers_own[one]": "PASSED",
+        "tests/test_heg_kernels.py::test_same_chains_as_the_ordinary_run[revrev-all-capped3d-both-spins]": "PASSED",
+        "tests/test_heg_kernels.py::test_same_chains_as_the_ordinary_run[revrev-all-pair2d-pair-motion]": "PASSED",
+        "tests/test_heg_kernels.py::test_same_chains_as_the_ordinary_run[fdpsi-one-capped3d-both-spins]": "PASSED",
+        "tests/test_heg_kernels.py::test_same_chains_as_the_ordinary_run[fdpsi-one-pair2d-pair-motion]": "PASSED",
+        "tests/test_heg_kernels.py::test_every_fault_is_seen[-names0]": "PASSED",
+        "tests/test_heg_kernels.py::test_every_fault_is_seen[phase-names1]": "PASSED",
+        "tests/test_heg_kernels.py::test_every_fault_is_seen[log_abs-names2]": "PASSED",
+        "tests/test_heg_kernels.py::test_every_fault_is_seen[t_lap-names3]": "PASSED",
+        "tests/test_heg_kernels.py::test_every_fault_is_seen[t_grad-names4]": "PASSED",
+        "tests/test_heg_kernels.py::test_every_fault_is_seen[potential-names5]": "PASSED",
+        "tests/test_heg_kernels.py::test_a_wrong_kernel_leaves_the_ordinary_run[phase-start]": "PASSED",
+        "tests/test_heg_kernels.py::test_a_wrong_kernel_leaves_the_ordinary_run[late-sampling]": "PASSED",
+        "tests/test_heg_kernels.py::test_a_state_without_a_kernel_runs_as_ever": "PASSED",
+        "tests/test_heg_kernels.py::test_automatic_choice_gives_its_reason": "PASSED",
+        "tests/test_heg_kernels.py::test_recorded_energies_are_checked_at_the_end": "PASSED",
+        "tests/test_heg_kernels.py::test_one_row_at_a_zero_is_spared_and_two_are_not": "PASSED",
+        "tests/test_heg_kernels.py::test_a_state_loaded_in_the_child_is_recognised": "PASSED",
+        "tests/test_heg_kernels.py::test_card_is_labelled_accelerated[False]": "PASSED",
+        "tests/test_heg_kernels.py::test_card_is_labelled_accelerated[True]": "PASSED",
+        "tests/test_heg_kernels.py::test_other_states_are_refused[inst0-p0-other names]": "PASSED",
+        "tests/test_heg_kernels.py::test_other_states_are_refused[inst1-p1-other names]": "PASSED",
+        "tests/test_heg_kernels.py::test_other_states_are_refused[inst2-p2-other shapes]": "PASSED",
+        "tests/test_heg_kernels.py::test_other_states_are_refused[inst3-p3-positive]": "PASSED",
+        "tests/test_heg_kernels.py::test_other_states_are_refused[inst4-p4-do not fill]": "PASSED",
+        "tests/test_heg_kernels.py::test_other_states_are_refused[inst5-p5-fcc]": "PASSED",
+        "tests/test_heg_kernels.py::test_other_states_are_refused[inst6-p6-gk]": "PASSED",
+        "tests/test_heg_kernels.py::test_other_states_are_refused[inst7-p7-ex]": "PASSED",
+        "tests/test_heg_kernels.py::test_other_states_are_refused[inst8-p8-needs f0]": "PASSED",
+        "tests/test_heg_kernels.py::test_other_states_are_refused[inst9-p9-lifts need]": "PASSED",
+        "tests/test_heg_kernels.py::test_other_states_are_refused[inst10-p10-other shapes]": "PASSED",
+        "tests/test_heg_kernels.py::test_other_states_are_refused[inst11-p11-closed shells]": "PASSED",
+        "tests/test_heg_kernels.py::test_other_states_are_refused[inst12-p12-other names]": "PASSED",
+        "tests/test_heg_kernels.py::test_twists_and_complex_numbers_are_refused": "PASSED",
+        "tests/test_heg_kernels.py::test_accelerated_pair_has_its_own_verdict": "PASSED",
+        "tests/test_heg_kernels.py::test_a_run_that_fell_back_still_makes_a_pair": "PASSED",
+        "tests/test_heg_kernels.py::test_the_card_must_say_what_was_used[change0]": "PASSED",
+        "tests/test_heg_kernels.py::test_the_card_must_say_what_was_used[change1]": "PASSED",
+        "tests/test_heg_kernels.py::test_the_card_must_say_what_was_used[change2]": "PASSED",
+        "tests/test_heg_kernels.py::test_the_card_must_say_what_was_used[change3]": "PASSED",
+        "tests/test_heg_kernels.py::test_the_card_must_say_what_was_used[change4]": "PASSED",
+        "tests/test_heg_kernels.py::test_accelerated_pair_needs_the_comparison[check]": "PASSED",
+        "tests/test_heg_kernels.py::test_accelerated_pair_needs_the_comparison[row]": "PASSED",
+        "tests/test_heg_kernels.py::test_accelerated_pair_needs_the_comparison[gate]": "PASSED",
+        "tests/test_heg_kernels.py::test_accelerated_pair_needs_the_comparison[record]": "PASSED",
+        "tests/test_heg_kernels.py::test_accelerated_pair_needs_the_comparison[other]": "PASSED",
+        "tests/test_heg_kernels.py::test_pair_plans_the_speedups[more0-plan0-passed0]": "PASSED",
+        "tests/test_heg_kernels.py::test_pair_plans_the_speedups[more1-plan1-passed1]": "PASSED",
+        "tests/test_heg_kernels.py::test_pair_plans_the_speedups[more2-plan2-passed2]": "PASSED",
+        "tests/test_heg_kernels.py::test_plain_and_workers_exclude_each_other": "PASSED",
+        "tests/test_heg_kernels.py::test_number_of_workers": "PASSED",
+        "tests/test_heg_kernels.py::test_small_energy_sets_have_no_spare_row[2]": "PASSED",
+        "tests/test_heg_kernels.py::test_small_energy_sets_have_no_spare_row[8]": "PASSED",
+        "tests/test_heg_kernels.py::test_small_energy_sets_have_no_spare_row[99]": "PASSED",
+        "tests/test_heg_kernels.py::test_nonfinite_reference_and_invalid_sign_fail": "PASSED",
+        "tests/test_heg_kernels.py::test_capped3d_pivoted_panels_and_remainders[17-9]": "PASSED",
+        "tests/test_heg_kernels.py::test_capped3d_pivoted_panels_and_remainders[31-0]": "PASSED",
+        "tests/test_heg_kernels.py::test_capped3d_pivoted_panels_and_remainders[161-23]": "PASSED",
+        "tests/test_heg_kernels.py::test_selected_draws_match_dense_bits[113-2-7-65]": "PASSED",
+        "tests/test_heg_kernels.py::test_selected_draws_match_dense_bits[184-3-128-50]": "PASSED",
+        "tests/test_heg_kernels.py::test_selected_coordinates_are_the_dense_endpoints": "PASSED",
+        "tests/test_heg_kernels.py::test_changed_coordinates_leave_the_dense_draws": "PASSED",
+        "tests/test_heg_kernels.py::test_one_bad_row_of_a_few_is_judged_by_a_hundred": "PASSED"
       },
-      "exit_code": null,
-      "status": "running",
-      "summary": [],
-      "elapsed": {}
+      "exit_code": 0,
+      "status": "exited",
+      "summary": [
+        "87 passed, 30 warnings in 1508.79s (0:25:08)"
+      ],
+      "elapsed": {
+        "real": "25m15.881s",
+        "user": "23m59.856s",
+        "sys": "0m37.466s"
+      }
     }
   }
 }

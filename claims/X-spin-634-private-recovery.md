@@ -56,9 +56,9 @@ matches every recorded guide counter and both movement summaries of the [old sav
 across 105,971,712 inner attempts. All 256 ladders changed at physical temperature at least seven times.
 The original private arrays did not survive, so a full trajectory comparison is unavailable.
 
-**Latest recorded checkpoint.** At [sweep 196](../audit/spin-634-private-recovery/warm-196.json) the checksum
-and plan matched. 24,733 physical changes, minimum 38, median 99, maximum 129.
-10,953 full replays. Target repeat discrepancy 0.
+**Latest recorded checkpoint.** At [sweep 516](../audit/spin-634-private-recovery/warm-516.json) the checksum
+and plan matched. 68,442 physical changes, minimum 197, median 268, maximum 333.
+28,705 full replays. Target repeat discrepancy 0.
 No resumes, production blocks, mixing verdict or energy at that save.
 
 | End sweep | Seconds in last 64 | Seconds per sweep | Guide hours at that interval |
@@ -66,9 +66,14 @@ No resumes, production blocks, mixing verdict or energy at that save.
 | [68](../audit/spin-634-private-recovery/warm-68.json) | 423.58 | 6.62 | 7.53 |
 | [132](../audit/spin-634-private-recovery/warm-132.json) | 197.28 | 3.08 | 3.57 |
 | [196](../audit/spin-634-private-recovery/warm-196.json) | 266.42 | 4.16 | 4.76 |
+| [260](../audit/spin-634-private-recovery/warm-260.json) | 467.83 | 7.31 | 8.17 |
+| [324](../audit/spin-634-private-recovery/warm-324.json) | 225.96 | 3.53 | 4.14 |
+| [388](../audit/spin-634-private-recovery/warm-388.json) | 234.42 | 3.66 | 4.28 |
+| [452](../audit/spin-634-private-recovery/warm-452.json) | 173.01 | 2.70 | 3.29 |
+| [516](../audit/spin-634-private-recovery/warm-516.json) | 150.05 | 2.34 | 2.93 |
 
-Average of all warm intervals through 196, 4.62 s per sweep. Projecting only the remaining
-3,900 guide sweeps at that average and counting elapsed scorer time once gives 5.26 h total.
+Average of all warm intervals through 516, 4.18 s per sweep. Projecting only the remaining
+3,580 guide sweeps at that average and counting elapsed scorer time once gives 4.75 h total.
 The scorer's built-in forecast uses the fastest of the last three intervals to check the budget.
 Neither estimate covers ordinary warm-up, production, final checks or the second score.
 The [panel experiment](https://github.com/jjoshua2/verifier/pull/34) uses archived inputs and does not affect this run.
