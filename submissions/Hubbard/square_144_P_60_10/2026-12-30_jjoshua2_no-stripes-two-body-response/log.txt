@@ -1,0 +1,35 @@
+Prepared by an AI system (Claude Opus 5.6 in Claude Code), not checked by a person.
+
+== verify.py pair, jjoshua2/verifier 2.10.0 at 248067c, a fork of v1.14.3 with the warm-up of lattice runs restored ==
+
+-- first --
+[score] Hubbard/square_144_P_60_10: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 12.0 h; seed 1294743926
+[score] burn-in 256/256 sweeps per chain, 34.9 min
+[score] local-energy check (block 0): max |dE| 2.84e-14, pass True, 1024 rows per call (too few rows for a larger batch)
+[score] 8192 samples, 65.0 min, E_total -110.281707, sigma_total 0.0268
+[score] 16384 samples, 97.8 min, E_total -110.256724, sigma_total 0.018
+[score] 24576 samples, 129.9 min, E_total -110.252308, sigma_total 0.0166
+[score] 32768 samples, 163.5 min, E_total -110.250737, sigma_total 0.0128
+[score] 40960 samples, 194.1 min, E_total -110.253319, sigma_total 0.0121
+[score] 49152 samples, 227.2 min, E_total -110.250384, sigma_total 0.0119
+[score] 57344 samples, 260.9 min, E_total -110.250055, sigma_total 0.0118
+[score] 65536 samples, 295.1 min, E_total -110.247876, sigma_total 0.0117
+[score] 73728 samples, 328.8 min, E_total -110.246323, sigma_total 0.0106
+[score] 81920 samples, 358.5 min, E_total -110.249147, sigma_total 0.0107
+[score] 90112 samples, 388.8 min, E_total -110.244613, sigma_total 0.0106
+[score] 98304 samples, 418.9 min, E_total -110.244806, sigma_total 0.0105
+[score] 106496 samples, 448.6 min, E_total -110.243296, sigma_total 0.0106
+[score] 114688 samples, 478.2 min, E_total -110.243815, sigma_total 0.0107
+[score] 122880 samples, 507.2 min, E_total -110.240695, sigma_total 0.0107
+[score] 131072 samples, 537.9 min, E_total -110.239729, sigma_total 0.00722
+[score] research E/site -0.76555367 +- 5e-05, status warn, qualified True, 131072 samples, 8.97 h
+
+== logpsi-check ==
+{
+ "n": 48,
+ "max_abs_dlog_abs": 8.348877145181177e-14,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "python",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
