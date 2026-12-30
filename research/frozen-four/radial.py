@@ -7,6 +7,9 @@ def translated(m):
     assert abs(np.diff(m.atom_coords(),axis=0)-m.atom_coords()[1]).max()<1e-10
     # Shell zero carries two s functions, as does every other center.
     tab=m.intor("int2e",aosym="s2kl",shls_slice=(0,1,0,n,0,n,0,n))
+    return pack(tab,n)
+
+def pack(tab,n):
     i,j=np.tril_indices(2*n)
     out=np.empty(len(i)*(len(i)+1)//2)
     for k,(a,b) in enumerate(zip(i,j)):
