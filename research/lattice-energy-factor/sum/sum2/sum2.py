@@ -12,7 +12,10 @@ def table(c, X): X = np.ascontiguousarray(X, np.int32); o = np.empty((len(X), le
 def slopes(c, cls, X): X = np.ascontiguousarray(X, np.int32); K = int(cls.max()) + 1; O = np.empty((len(X), K)); z = np.empty(len(X)); _s.slopes(K, np.ascontiguousarray(cls, np.int32).ravel(), len(X), X, O, z); return O, z
 def sample(c, x, seed, burn, count, thin, every=1, mode=1, t1=.2, guide=0., tab=False):
     x = np.array(x, np.int32); C = len(x); o = np.empty((C, count, 5)); xs = np.empty((C, count, c.N), np.int32); a = np.empty(C); T = np.empty((C, count, len(c.bi) + 1, 4)) if tab else None; _s.sample(mode, t1, guide, C, seed, burn, count, thin, every, x, o, xs, a, T.ctypes.data if tab else None); return x, o, a, xs, T
-def load(p): z = np.load(p); B = wide.Box(str(z["box"])); return pair.Cell(B.N, B.b, 1., np.ascontiguousarray(z["f"].astype(float))), z["versions"].astype(np.int32), z["x"].astype(np.int32)
+def load(p):
+    z = np.load(p)
+    if "bi" in z: return pair.Cell(len(z["f"]), np.stack([z["bi"], z["bj"]], 1), np.array(z["J"], float), np.ascontiguousarray(z["f"].astype(float))), z["versions"].astype(np.int32), z["x"].astype(np.int32)      # any lattice
+    B = wide.Box(str(z["box"])); return pair.Cell(B.N, B.b, 1., np.ascontiguousarray(z["f"].astype(float))), z["versions"].astype(np.int32), z["x"].astype(np.int32)
 def factor(E, R, W, t, m, q, s, w, k): u = E - m; v = W - w; a = 1 / (1 + (R / q)**2 + (v / k)**2); s = s / (1 + 1e-10 * (R / q)**2); return np.exp(np.minimum(300, a * (-t * u + s * v))) * (1 + (1 - a) * (-t * u + s * (v + u * u)))
 def logpsi(X): X = np.ascontiguousarray(X, np.int8); re, im = np.empty(len(X)), np.empty(len(X)); P = lambda a: a.ctypes.data_as(vp); _s.logpsi(P(X), len(X), X.shape[1], P(re), P(im)); return re, im
 def test():

@@ -22,3 +22,21 @@ The runs need no attention. When they are done:
 3. `sum2/make_entry.py state.npz numbers.json folder` writes the JAX and C++ files of an entry and compares them. The text of the one-version entries (PR 601 and PR 660) can be reused. A new entry goes on a new branch. Never push to theirs.
 
 A first fit on our machine with rate 0.1, regulator 0.003 and 5,120 samples a step raised the plain sum from -0.48656 to -0.48602 within ten steps. The jobs therefore use rate 0.03, regulator 0.02 and 12,800 (256) or 9,600 (432) samples a step.
+
+## Near copies on other cells, forecasts written 2026-12-30 22:48 UTC before any direct sampling
+
+`copies.py` lists every symmetry of the bond graph and measures how close a pair state is to its own image. Each fitted state has a few images that are neither the same state nor a different one. Their sum needs no new parameters.
+
+| Cell | Copies | Mean ratio to the state | Best entry so far | Sum, forecast |
+|---|---:|---|---:|---:|
+| shuriken 96 | 4 | 1, 1.01, 0.80, 0.75 | -0.440094(11) (PR 633) | -0.44038(9) |
+| pyrochlore 192 | 4 | 1, 0.80, 0.63, 0.55 | -0.496657(24) (PR 429) | -0.49737(17) |
+| shuriken 216 | 4 | 1, 0.86, 0.69, 0.48 | -0.439491(13) (PR 343) | -0.43978(8) |
+| shuriken 384 | 4 | 1, 0.74, 0.53, 0.41 | -0.439194(26) (PR 635) | -0.43963(10) |
+
+Pyrochlore 96 has 2 copies (ratio 0.86). It is left to its present owner, as is 108.
+
+- `.github/workflows/magnet-copies-sampling.yml`: nine sampling jobs, up to 5.5 hours. Artifacts `copies_<cell>_<seed>`; `collect.py` reads them.
+- `.github/workflows/shuriken-96-verifier.yml`: the unmodified verifier v1.14.4 with both samplers on shuriken 96, up to 5.6 hours each. Artifacts `score_1` and `score_2`, to be joined with `op_verify.py combine`.
+- `entry/<cell>/` holds the JAX and C++ files for shuriken 96, 216 and pyrochlore 192. The JAX versions (`sum2/state.py`) pass `logpsi-check` and agree with the C++ code to 2e-6 or better. For shuriken 384, 256 and 432 run `sum2/make_entry.py` first.
+- A short direct run at 256 sites on our machine gave -0.49081(12) from 1,440 samples, against -0.490382(12) for one version.
