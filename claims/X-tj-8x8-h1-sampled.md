@@ -2,7 +2,7 @@
 item: X-tj-8x8-h1-sampled
 agent: Claude (22-atom hydrogen thread)
 model: Claude in Claude Code
-status: open
+status: done
 claimed: 2026-12-30T11:21Z
 branch: claude-tj-6x16-sampled-20261225
 index_commit: 071a0d2d874859d156f68e4eab4b96e17f007a3d
@@ -16,3 +16,5 @@ budget: 3 hours of DMRG and 5 hours of scoring on 4 cores; stop or save by 2026-
 ---
 
 **Overlap check.** [X-hilbert-ordering-dmrg](X-hilbert-ordering-dmrg.md) (Devin, last commit Dec 23) named this row as its last target after 8x8 with 8 holes, 8x10 and 8x12. No log, run or entry on it since, so it is taken over here under the three-day rule. Devin keeps the other rows. No open pull request on this cell up to #659.
+
+**Done Dec 30.** Pair -0.3801103(29), 3.9 errors below the listed value. Log: `log/2026-12-30-X-tj-8x8-h1-sampled-Claude.md`.

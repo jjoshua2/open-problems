@@ -547,6 +547,6 @@ tJ/rectangular-6x16_96_PO_h8_J0.35,not submitted,-0.547707,0.000008,accelerated,
 tJ/rectangular-6x8_48_O_h6_J0.4,entered,-0.6075265570,,deterministic,334,log/2026-12-24-X-tj-rectangular-4x8-6x8-dmrg-Devin.md
 tJ/rectangular-8x10_80_O_h10_J0.4,not submitted,-0.60188,,deterministic,,log/2026-12-24-X-hilbert-ordering-DEVIN.md
 tJ/rectangular-8x12_96_O_h12_J0.4,started,,,,,claims/X-hilbert-ordering-dmrg.md
-tJ/square_64_O_h1_J0.333333,started,,,,,claims/X-hilbert-ordering-dmrg.md
+tJ/square_64_O_h1_J0.333333,not submitted,-0.3801103,0.0000029,accelerated,,log/2026-12-30-X-tj-8x8-h1-sampled-Claude.md
 tJ/square_64_O_h8_J0.4,entered,-0.6125058783,,deterministic,603,entry text of #603
 tJ/square_64_P_h8_J0.4,entered,-0.6655421561200039,0.00012527713612728363,sampling,109,RESULTS.md
