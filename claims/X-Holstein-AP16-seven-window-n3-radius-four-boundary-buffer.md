@@ -2,7 +2,7 @@
 item: X-Holstein-AP16-seven-window-n3-radius-four-boundary-buffer
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T17:02Z
 branch: research-index
 index_commit: cfa0810101939a5243115e92635b4e34a3c3f9e1
@@ -16,3 +16,5 @@ budget: 2CPU/30min/3.5GiB, aggregate 2.4GB+512MiB free start, guard512MiB; tmpâ‰
 ---
 
 Actual preclaim audit a1e394d81cb87e0919f8b2dd0cc4e9856136872f93773dac0d0b6a82584cf39a clean; no untouched/QDot overlap. Prior independently closed and evidence frozen; no solve before prospective claim.
+
+Independent finite PASS, infinite NONWIN, all8 strict negative boundary rows. [Result](../research/holstein-AP16-seven-n3-radius-four-nonwin/RESULT.md). Existing global bounds unchanged.
