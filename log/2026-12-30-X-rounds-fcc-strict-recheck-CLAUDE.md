@@ -20,11 +20,11 @@ evidence: own sampling
 evaluator: qmbl-gas-rounds-spin/train at c964ac0d, double, GCC 13.3, checked against its state.py in JAX x64
 artifacts: https://github.com/jjoshua2/open-problems/tree/claude-rounds-fcc-strict-20261230/research/heg3d-fcc/claude-rounds-recheck
 branch: claude-rounds-fcc-strict-20261230
-commit: ed47c37d79f2ad9c89cc9fd7bdd287892ce01186
+commit: 113dbf917f8eb146711449796e83089e3e02acf1
 pr: none
 ---
 
-**Main result.** The states of 274 electrons at **rs 40 (#576) and rs 50 (#577) do not hold their published energies.** Those runs had not settled. The slow variable is the local spin order. Runs are still going (rs 30 and 70 with swaps), and this log will be updated.
+**Main result.** The states of 274 electrons at **rs 40 (#576) and rs 50 (#577) do not hold their published energies.** Those runs had not settled. The slow variable is the local spin order.
 
 **Question and conditions.** The published energies came from a build known to be wrong on another machine, and no fresh chains or full check existed. States unchanged (`params.npz` on `claude-q15-fcc-20261223`). 128 walkers a row, half started from stored positions of the plain Q-15 state and half uniform at random. Microhartree per electron. 4 cores, Xeon with AVX-512, GCC 13.3. Seeds were drawn before the first run.
 
@@ -32,11 +32,11 @@ pr: none
 
 | rs | published, 8,192 samples | fresh chains, ordinary moves | samples | with spin swaps | samples |
 |---:|---:|---:|---:|---:|---:|
-| 30 | -22651.98 ± 0.60 | -22652.52 ± 0.85 | 4,096 | running | |
+| 30 | -22651.98 ± 0.60 | -22652.52 ± 0.85 | 4,096 | stopped after 10 warm-up blocks | |
 | 40 | -17630.07 ± 0.46 | -17624.41 ± 0.77, still drifting | 7,040 | **-17602.50 ± 1.09** | 4,096 |
 | 50 | -14457.01 ± 0.33 | -14453.8 ± 1.6, still drifting | 256 | **-14444.50 ± 0.63** | 4,096 |
 | 60 | -12267.96 ± 0.23 | -12267.39 ± 0.34 | 4,096 | not run | |
-| 70 | -10662.46 ± 0.18 | not run | | running | |
+| 70 | -10662.46 ± 0.18 | not run | | -10662.49 ± 0.26 | 4,096 |
 | 80 | -9435.17 ± 0.16 | -9435.12 ± 0.23 | 4,096 | not run | |
 
 1. **Build.** On this machine the old fast-math build is right: all 54 rows match JAX, and so do the two states that failed on GCC 14.2 (136 electrons rs 30, 181 rs 50; ranges 2.4e-7 and 1.0e-9 on 16 positions). The fault depends on the compiler or processor. So the build does not explain the gap at rs 40.
@@ -48,5 +48,14 @@ pr: none
 **What it means.** At equilibrium these two states prefer like-spin neighbours, which the short runs from plain-state positions never showed. At rs 40 the state is then no better than the plain Q-15 state (about -17605.7, own sampling), and at rs 50 it is still about 9 below it (-14435.65, one accelerated run). A run by QMBL with a longer warm-up would land between the published value and ours, depending on its length.
 
 **The plain Q-15 states at 232 and 274 electrons (#501 to #507, #544) are not affected.** Along their runs D starts far off, settles in the first quarter at the same level in both runs and shows no memory between chains (`Dv.py`).
+
+**Two-start test of the other cells** (`screen.py`, 2,048 samples or 1,024 where D matches; the rows of 188, 184, 140 and 244 electrons are with the fcc 169 session, which logs them itself).
+
+<!-- verdicts start -->
+| electrons | rs | entry | published | settled, fresh | shift | D, end of published run | D settled, two starts | warm-up blocks | below the listed value | below our plain state | verdict |
+|---|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| 184 (115:69) | 40 | #509 | -17638.13 ± 0.45 | -17638.08 ± 0.80 | +0.0 ± 0.9 | 4 | 0, 1 ± 1 | 40 | 156 | +29 | sound |
+| 226 (113:113) | 40 | #564 | -17630.86 ± 0.53 | -17592.63 ± 1.45 | +38.2 ± 1.5 | 4 | -97, -98 ± 6 | 89 | 38 | -16 | **fails** |
+<!-- verdicts end -->
 
 **Decision.** #576 and #577 need corrected values or a warning. The other 48 rounds rows were judged with the same short warm-up and **have not been tested for this**. Before anyone enters or measures another rounds state of a fluid: compare D and the energy from two kinds of start, or add swaps. Not done: a run with the verifier's samplers on any of these states.
