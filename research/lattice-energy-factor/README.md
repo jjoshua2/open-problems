@@ -115,7 +115,7 @@ The thread on weak magnet records took the factor to second order in imaginary t
 | pyrochlore 108 | -0.49130(22) | -0.49095(14) | -0.4871(1) |
 | pyrochlore 192 | -0.49683(14) | -0.49668(10) | -0.4915(2) |
 | pyrochlore 256 | -0.49019(25) | -0.49045(14) | -0.485584(3) |
-| pyrochlore 432 | -0.48905(17) | -0.48908(11) | -0.48851(3) |
+| pyrochlore 432 | -0.48905(17) | -0.489068(22) | -0.48851(3) |
 | shuriken 96 | -0.43997(11) | -0.44003(4) | -0.43826(1) |
 | shuriken 216 | -0.43962(9) | -0.43960(7) | -0.4376(1) |
 | shuriken 384 | -0.43939(13) | -0.43913(4) | -0.4371(1) |
@@ -134,14 +134,15 @@ Official verifier (v1.14.3), second-order factor. Runs are qualified, with warni
 
 Shuriken 384 failed the thermalisation gate: the verifier skips most of its burn-in, and this cell settles too slowly for that. The tail warnings are stronger than at first order (tail index 1.5 to 2.1 against 2.3 to 2.6), so the error bars are less certain.
 
-The samples for 432 and 384 sites (`second/samples/`) come from runs that were stopped early: the 20 finished chains of 32, 16 from stored configurations and 4 from random ones.
+The value for 384 sites comes from a run that was stopped early (`second/samples/long_384_partial.npz`): the 20 finished chains of 32, 16 from stored configurations and 4 from random ones.
+
+The value for 432 sites comes from seven runs of 5.3 hours on 2026-12-30 (`second/long.py`, on GitHub's machines). They have 224 chains, half of them from random configurations. The first quarter of each run is left out, which leaves 529,440 samples. Chains from random starts give -0.489053(26), the others -0.489083(24). One random chain sat at a near zero of the pair state (local energy of the pair state about -1e6) for its first 673 samples, all inside the part left out. `second/check_energy.py` gets the sampler's local energies from the JAX state, to 8 digits. The energies have heavy tails (index 1.7 from the largest 1% of deviations, 2.9 from the largest 0.1%).
+
+Three more runs on 256 sites give -0.490382(12) from 968,160 samples, against -0.490393(21) from the verifier's second sampler. Averages over 20 samples of all ten runs are in `second/samples/long_runs_blocks20.npz`.
 
 On pyrochlore 96 one chain from a random start read far too high for part of the run, which gives the large error.
 
-**Paused on 2026-12-25.** What is left:
-
-1. Pyrochlore 256: repeat the first sampler (seed 1), about 20 hours on 2 cores, then `combine` with `second/verifier/pyrochlore-4x4x4_256_2.json`. Both runs must use the same library file. The one used is saved with the project's files (`lattice-entries/paused-2026-12-25/libfast.so`, sha256 b0ed959a...). With a new build, repeat the 1.7-hour second run as well.
-2. Shuriken 384 and pyrochlore 432: both samplers on a larger machine. The second sampler needs a verifier whose burn-in works.
+What is left: neither 256 sites (one official run) nor 432 sites (none) has two official runs. The first sampler needs 20 hours or more on 2 cores and has no checkpoints in v1.14.3. The research verifier on the branch `research-index` has them.
 
 ## The verifier's burn-in
 
