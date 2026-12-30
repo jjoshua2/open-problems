@@ -1,0 +1,47 @@
+Prepared by an AI system (Claude Opus 5.6 in Claude Code), not checked by a person.
+
+== op_verify.py score --seed 1 --min-samples 16384 --chunk-size 32768 --host-chunk 65536 (verifier v1.14.3 with the burn-in fix) ==
+[score] Hubbard/rectangular-8x18_144_P_63_8_t12_-0.2: hop 0.75 + site exchange 0.25, 64 chains; budget 16384 samples; cap 8.0 h; seed 1
+[score] burn-in 256/256 sweeps per chain, 13.4 min
+[score] local-energy check (block 0): max |dE| 1.06e-11, pass True
+[score] 8192 samples, 31.2 min, E_total -106.985760, sigma_total 0.0251
+[score] 16384 samples, 49.9 min, E_total -107.001185, sigma_total 0.0174
+[score] E/site -0.74306378 +- 0.00012, status warn, qualified True, 16384 samples, 0.83 h
+
+== op_verify.py logpsi-check ==
+{
+ "n": 48,
+ "max_abs_dlog_abs": 2.596562964640725e-10,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "python",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+
+== training without the response (pairtrain.py) ==
+{"init": "s18.npz", "out": "runs/t18", "channel": "d", "field": 0.03, "gap": 0.3, "reg": 0, "chains": 256, "per": 16, "thin": 1, "burn": 40, "steps": 60, "lr": 4.0, "shift": 0.01, "b1": 0.95, "b2": 0.995, "maxnorm": 0.3, "minutes": 60.0, "nopair": false, "U": null, "t2": -0.2, "lr_end": 1.2} tables 1551 pair shapes 21
+5 E -0.73959 +- 0.00026 last10 -0.73955 var/L 0.0395 |d| 0.163 pair part 0.0199 acc 0.290 drift 1e-03 t 50.2+4.5+0.2
+10 E -0.73970 +- 0.00028 last10 -0.73956 var/L 0.0439 |d| 0.16 pair part 0.0197 acc 0.288 drift 6e-04 t 68.5+12.9+2.8
+15 E -0.73958 +- 0.00025 last10 -0.73955 var/L 0.0350 |d| 0.151 pair part 0.0139 acc 0.289 drift 5e-03 t 67.0+8.6+0.3
+20 E -0.73981 +- 0.00030 last10 -0.73968 var/L 0.0433 |d| 0.136 pair part 0.02 acc 0.288 drift 2e-03 t 85.5+7.5+2.5
+25 E -0.74010 +- 0.00028 last10 -0.73985 var/L 0.0437 |d| 0.131 pair part 0.0249 acc 0.289 drift 5e-04 t 78.9+7.9+2.6
+30 E -0.74034 +- 0.00029 last10 -0.73991 var/L 0.0487 |d| 0.121 pair part 0.0191 acc 0.291 drift 1e-02 t 86.5+8.3+2.6
+35 E -0.74023 +- 0.00032 last10 -0.74003 var/L 0.0507 |d| 0.108 pair part 0.0141 acc 0.292 drift 1e-02 t 30.7+4.0+0.2
+40 E -0.73983 +- 0.00030 last10 -0.74006 var/L 0.0385 |d| 0.0969 pair part 0.00742 acc 0.290 drift 2e-03 t 30.3+3.8+0.1
+45 E -0.73940 +- 0.00029 last10 -0.73991 var/L 0.0411 |d| 0.0928 pair part 0.0121 acc 0.291 drift 4e-04 t 31.2+4.1+0.2
+50 E -0.73939 +- 0.00036 last10 -0.73981 var/L 0.0577 |d| 0.0854 pair part 0.00941 acc 0.290 drift 2e-03 t 30.6+4.1+0.2
+55 E -0.74042 +- 0.00033 last10 -0.74005 var/L 0.0696 |d| 0.0745 pair part 0.0102 acc 0.290 drift 2e-03 t 30.4+4.1+0.2
+60 E -0.74040 +- 0.00026 last10 -0.74027 var/L 0.0369 |d| 0.0683 pair part 0.0091 acc 0.291 drift 2e-03 t 33.5+3.9+0.2
+
+== first fit, ridge 0.1, 0.3 (used), 1: gain, error, effective sample share (pfitsave.py) ==
+n 6400 E0 -0.7398678082962329 gain [-0.00282423] [0.00023423] [0.54334188]
+n 6400 E0 -0.7398678082962329 gain [-0.00270655] [0.00017331] [0.64159289]
+n 6400 E0 -0.7398678082962329 gain [-0.00228445] [0.00010955] [0.77423981]
+
+== energy of the state with the first fit, and second fits in units of 1e-5 per site, ch=NM,iso=False with ridge 0.3 used (prefit.py) ==
+6400 -0.7428793159149136 +- 0.0001895138631633481 var/L 0.02968237284529402
+ch=NM                        K  198 0.1:-21(6,0.95) 0.3:-14(4,0.97) 1:-6(4,0.99) 3:-2(3,0.99) 10:-0(2,1.00)
+ch=NM,iso=False              K  326 0.1:-29(11,0.88) 0.3:-22(8,0.91) 1:-15(7,0.93) 3:-11(6,0.96) 10:-8(4,0.98)
+ch=NM,pos=True               K  396 0.1:-20(10,0.89) 0.3:-15(8,0.93) 1:-10(6,0.97) 3:-6(5,0.98) 10:-3(3,0.99)
+ch=NM,iso=False,pos=True     K  652 0.1:-32(16,0.77) 0.3:-30(13,0.82) 1:-25(10,0.88) 3:-22(8,0.92) 10:-17(5,0.96)
+
