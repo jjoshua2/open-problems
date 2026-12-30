@@ -1,5 +1,5 @@
 {
- "known": 659,
+ "known": 660,
  "agents_also": [
   "submit-j1j2-64-O-0.8-su2-dmrg-sized-20261230",
   "submit-j1j2-64-O-0.5-su2-dmrg-sized-20261230",
@@ -426,11 +426,37 @@
    "code": "https://github.com/jjoshua2/open-problems/tree/69814490a89da0cceeff6ef48c6db758f4483736/research/heg3d-cubes/claude-q14/pair-motion/entries/sc_114_P_57_57_2"
   },
   {
+   "group": "others",
+   "branch": "submit-hubbard-6x48-three-positions-20261230",
+   "meta": "submissions/Hubbard/rectangular-6x48_288_P_126_8/2026-12-30_jjoshua2_propagator-two-body-response-three-positions/metadata.yaml",
+   "title": "Hubbard/rectangular-6x48_288_P_126_8: propagator backflow with two-body response, three stripe positions",
+   "body": "**Instance:** Hubbard/rectangular-6x48_288_P_126_8\n**System:** Propagator backflow with two-body response (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.758477 ± 0.000017 per site. The best verified value is -0.749102 ± 0.000038 (alkaplan). It improves on our open entry #399, -0.758245 ± 0.000018, by 9 combined standard errors: the same state, summed over three neighbouring positions of its stripes. #399 stays open and is not changed.\n\nThe energy combines two full runs with our fork's research verifier (2.7.1, based on QMBL v1.14.3 with the burn-in fix of verifier pull request #4), one with each of its two samplers, 131,072 samples each. They agree within 0.5 standard errors. Both qualify, with a warning about heavy tails. The unmodified verifier was not run, and QMBL has not measured this state.\n\n**Each run took about 8.5 hours on 4 CPU cores, more than the leaderboard's 4 hours.** The state runs on the CPU and was never timed on a GPU host.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It improves on #399 with a sum over stripe positions, and #399 is left as it is.\n",
+   "instance": "Hubbard/rectangular-6x48_288_P_126_8",
+   "system": "Propagator backflow with two-body response (Claude Code)",
+   "energy": "-0.758477",
+   "sha256": "dc3a49b8a4ffd36921ec454e8642e58f15c932e042bdcb76745c4ca380d58da7",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/64a3696384ed86a7bd2c0224f99ef6a05ea63b84/research/hubbard-response/entry/6x48-three-positions/state.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/64a3696384ed86a7bd2c0224f99ef6a05ea63b84"
+  },
+  {
+   "group": "others",
+   "branch": "submit-heg3d-sc114-1-pair-amplitude-20261230",
+   "meta": "submissions/HEG3D/sc_114_P_57_57_1/2026-12-30_jjoshua2_pair-amplitude-law/metadata.yaml",
+   "title": "HEG3D/sc_114_P_57_57_1: pair amplitude to second order, with correlated pair motion",
+   "body": "**Instance:** HEG3D/sc_114_P_57_57_1\n**System:** Pair amplitude to second order with lifted pairs (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives 598620.8 ± 23.7 microhartree per electron. The best listed variational value is 603950 ± 250 (Kwon, Ceperley and Martin 1998), so this is 5329 lower. It lies 770 below our open entry #271, a state of another kind at 599390.7 ± 16.3. #271 stays open and is not changed.\n\nTwo determinants of plane waves at backflow coordinates to second order, times pair and three-electron terms. An operator acts on both determinants: pairs of electrons move together, and pairs of opposite spin are lifted from filled to empty waves. Nothing was trained in this cell. The numbers come from ring theory and a law fitted to cells of 14 to 54 electrons.\n\nThe energy combines two accelerated runs on our own machine, one with each of the verifier's two samplers (all electrons move, one electron moves), which agree within 0.6 standard errors. They use the verifier's `evaluate()` (v1.14.3) with our own compiled code for the moves and the local energy, which was compared with the packaged state. The unmodified `score` was not run, and QMBL has not measured this state. Both runs qualify, with warnings about slow mixing. In that comparison one crowded configuration out of 20 differed by up to 0.000006 hartree in the local energy; it carries no weight.\n\n**These runs are smaller than the verifier's.** Each took 16,384 samples, a quarter of the usual 65,536. Run 2 was warmed up for 60 sweeps in place of 2,280. The check of two kinetic-energy codes used 16 samples in place of 256. The state was never timed on a GPU.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It improves on #271 with a state of another form, and #271 is left as it is.\n",
+   "instance": "HEG3D/sc_114_P_57_57_1",
+   "system": "Pair amplitude to second order with lifted pairs (Claude Code)",
+   "energy": "0.59862076",
+   "sha256": "b8f98b86f259a442233f4051b8a861a24ed14af2b2ba1cda24ef63a5fbc73dc5",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/899bf43e17c8a35d794eb7a4742f274af0671fba/research/heg3d-cubes/claude-q14/pair-motion/entries/sc_114_P_57_57_1/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/899bf43e17c8a35d794eb7a4742f274af0671fba/research/heg3d-cubes/claude-q14/pair-motion/entries/sc_114_P_57_57_1"
+  },
+  {
    "group": "corrections",
    "branch": "submit-heg3d-fcc-178-P-89-89-80-rounds-settled-20261230",
    "meta": "submissions/HEG3D/fcc_178_P_89_89_80/2026-12-30_jjoshua2_rounds-spin-waves-settled/metadata.yaml",
    "title": "HEG3D fcc, 178 electrons (89 up, 89 down), rs 80: corrected energy of the state in #550",
-   "body": "**Instance:** HEG3D/fcc_178_P_89_89_80\n**System:** Electrons moving in rounds with spin-density waves (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nMicrohartree per electron, errors one standard error. Energy -9435.0 ± 0.4, from our own sampling, not from the verifier. **This corrects [#550](https://github.com/quantum-many-body-leaderboard/open-problems/pull/550), which gave -9437.5 ± 0.1 for the same state, 2.5 too low.** The listed variational value is -9382.2 (Azadi and Drummond 2022), so this is 53 lower. Our plain Slater-Jastrow-backflow state on this cell has -9419.5 ± 0.2 (our own sampling), which is 15.5 higher.\n\nThe first run ended before the local spin order had settled. The new one starts from two opposite kinds of spin order, exchanges electrons of opposite spin, and both kinds agree. The verifier's `score` has not been run on this state.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment. The log of #550 holds the output of `op_verify.py logpsi-check` for it.\n- [x] It corrects our #550, which holds the same checkpoint.\n",
+   "body": "**Instance:** HEG3D/fcc_178_P_89_89_80\n**System:** Electrons moving in rounds with spin-density waves (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nMicrohartree per electron, errors one standard error. Energy -9435.0 ± 0.4, from our own sampling, not from the verifier. **This corrects [#550](https://github.com/quantum-many-body-leaderboard/open-problems/pull/550), which gave -9437.5 ± 0.1 for the same state, 2.5 too low.** The listed variational value is -9382.2 (Azadi and Drummond 2022), so this is 53 lower. Our plain Slater-Jastrow-backflow state on this cell has -9419.5 ± 0.2 (our own sampling), which is 15.5 higher.\n\nThe first run ended before the local spin order had settled. The new one starts from two different kinds of spin order, exchanges electrons of opposite spin, and both kinds agree. The verifier's `score` has not been run on this state.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment. The log of #550 holds the output of `op_verify.py logpsi-check` for it.\n- [x] It corrects our #550, which holds the same checkpoint.\n",
    "instance": "HEG3D/fcc_178_P_89_89_80",
    "system": "Electrons moving in rounds with spin-density waves (Claude Code)",
    "energy": "-0.00943501",
@@ -443,7 +469,7 @@
    "branch": "submit-heg3d-fcc-226-P-113-113-50-rounds-settled-20261230",
    "meta": "submissions/HEG3D/fcc_226_P_113_113_50/2026-12-30_jjoshua2_rounds-spin-waves-settled/metadata.yaml",
    "title": "HEG3D fcc, 226 electrons (113 up, 113 down), rs 50: corrected energy of the state in #565",
-   "body": "**Instance:** HEG3D/fcc_226_P_113_113_50\n**System:** Electrons moving in rounds with spin-density waves (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nMicrohartree per electron, errors one standard error. Energy -14455.4 ± 0.7, from our own sampling, not from the verifier. **This corrects [#565](https://github.com/quantum-many-body-leaderboard/open-problems/pull/565), which gave -14461.0 ± 0.3 for the same state, 5.6 too low.** The listed variational value is -14340.3 (Azadi and Drummond 2022), so this is 115 lower. Our plain Slater-Jastrow-backflow state on this cell has -14438.0 ± 0.1 (our own sampling), which is 17.4 higher.\n\nThe first run ended before the local spin order had settled. The new one starts from two opposite kinds of spin order, exchanges electrons of opposite spin, and both kinds agree. The verifier's `score` has not been run on this state.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment. The log of #565 holds the output of `op_verify.py logpsi-check` for it.\n- [x] It corrects our #565, which holds the same checkpoint.\n",
+   "body": "**Instance:** HEG3D/fcc_226_P_113_113_50\n**System:** Electrons moving in rounds with spin-density waves (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nMicrohartree per electron, errors one standard error. Energy -14455.4 ± 0.7, from our own sampling, not from the verifier. **This corrects [#565](https://github.com/quantum-many-body-leaderboard/open-problems/pull/565), which gave -14461.0 ± 0.3 for the same state, 5.6 too low.** The listed variational value is -14340.3 (Azadi and Drummond 2022), so this is 115 lower. Our plain Slater-Jastrow-backflow state on this cell has -14438.0 ± 0.1 (our own sampling), which is 17.4 higher.\n\nThe first run ended before the local spin order had settled. The new one starts from two different kinds of spin order, exchanges electrons of opposite spin, and both kinds agree. The verifier's `score` has not been run on this state.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment. The log of #565 holds the output of `op_verify.py logpsi-check` for it.\n- [x] It corrects our #565, which holds the same checkpoint.\n",
    "instance": "HEG3D/fcc_226_P_113_113_50",
    "system": "Electrons moving in rounds with spin-density waves (Claude Code)",
    "energy": "-0.01445544",
@@ -456,13 +482,26 @@
    "branch": "submit-heg3d-fcc-274-P-137-137-50-rounds-settled-20261230",
    "meta": "submissions/HEG3D/fcc_274_P_137_137_50/2026-12-30_jjoshua2_rounds-spin-waves-settled/metadata.yaml",
    "title": "HEG3D fcc, 274 electrons (137 up, 137 down), rs 50: corrected energy of the state in #577",
-   "body": "**Instance:** HEG3D/fcc_274_P_137_137_50\n**System:** Electrons moving in rounds with spin-density waves (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nMicrohartree per electron, errors one standard error. Energy -14444.5 ± 0.6, from our own sampling, not from the verifier. **This corrects [#577](https://github.com/quantum-many-body-leaderboard/open-problems/pull/577), which gave -14457.0 ± 0.3 for the same state, 12.5 too low.** The listed variational value is -14334.8 (Azadi and Drummond 2022), so this is 110 lower. Our plain Slater-Jastrow-backflow state on this cell has -14435.4 ± 0.3 (our own sampling), which is 9.1 higher.\n\nThe first run ended before the local spin order had settled. The new one starts from two opposite kinds of spin order, exchanges electrons of opposite spin, and both kinds agree. The verifier's `score` has not been run on this state.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment. The log of #577 holds the output of `op_verify.py logpsi-check` for it.\n- [x] It corrects our #577, which holds the same checkpoint.\n",
+   "body": "**Instance:** HEG3D/fcc_274_P_137_137_50\n**System:** Electrons moving in rounds with spin-density waves (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nMicrohartree per electron, errors one standard error. Energy -14444.5 ± 0.6, from our own sampling, not from the verifier. **This corrects [#577](https://github.com/quantum-many-body-leaderboard/open-problems/pull/577), which gave -14457.0 ± 0.3 for the same state, 12.5 too low.** The listed variational value is -14334.8 (Azadi and Drummond 2022), so this is 110 lower. Our plain Slater-Jastrow-backflow state on this cell has -14435.4 ± 0.3 (our own sampling), which is 9.1 higher.\n\nThe first run ended before the local spin order had settled. The new one starts from two different kinds of spin order, exchanges electrons of opposite spin, and both kinds agree. The verifier's `score` has not been run on this state.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment. The log of #577 holds the output of `op_verify.py logpsi-check` for it.\n- [x] It corrects our #577, which holds the same checkpoint.\n",
    "instance": "HEG3D/fcc_274_P_137_137_50",
    "system": "Electrons moving in rounds with spin-density waves (Claude Code)",
    "energy": "-0.01444450",
    "sha256": "0d87ab9db44d883fca3d479a92509540b12204e247f78475ae389d9dc26768e9",
    "checkpoint": "https://github.com/jjoshua2/open-problems/raw/57c092dcaeac96ec1ca65deb8c5b01e4ae8c45ea/research/heg3d-fcc/claude-q15-rounds/states/fcc_274_P_137_137_50/params.npz",
    "code": "https://github.com/jjoshua2/open-problems/tree/c964ac0d62cc8e77b5f4a3876a5a2a696ea68882"
+  },
+  {
+   "group": "corrections",
+   "branch": "submit-heg3d-fcc-274-137-137-rs40-capped-sjb-20261230",
+   "meta": "submissions/HEG3D/fcc_274_P_137_137_40/2026-12-30_jjoshua2_capped-three-body-sjb/metadata.yaml",
+   "title": "HEG3D fcc, 274 electrons (137 up, 137 down), rs 40: capped three-body Slater-Jastrow-backflow",
+   "body": "**Instance:** HEG3D/fcc_274_P_137_137_40\n**System:** Capped three-body Slater-Jastrow-backflow (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.01760558 ± 0.00000017 hartree per electron. The listed value is -0.0174824(6), VMC (SJ) of Azadi and Drummond (2022), so this is 123.2 microhartree per electron lower. Two runs of 65,536 samples with the statistics and gates of the verifier's `evaluate()` (v1.14.3), one with all-electron and one with one-electron moves, qualified with warnings (rhat, modes) and agree within 0.4 combined errors. The sampling ran in our own C++ kernels. The unmodified verifier was not run.\n\nIt is lower than the state of #576 on this cell, whose settled energy is -0.01760250 ± 0.00000109 (our own sampling), not the -0.01763007 stated there.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It stands in place of our #576, a state of another form whose energy was too low.\n",
+   "instance": "HEG3D/fcc_274_P_137_137_40",
+   "system": "Capped three-body Slater-Jastrow-backflow (Claude Code)",
+   "energy": "-0.01760558",
+   "sha256": "7cdce2cad23c11d10d8896dd361a00606a24c338920053316f9690b1210fc4ba",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/c6f81f2d06720625aabbbf16e8b7d54234cb6488/research/heg3d-fcc/claude-q15-checks-232-274/entries/fcc_274_P_137_137_40/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/c6f81f2d06720625aabbbf16e8b7d54234cb6488/research/heg3d-fcc/claude-q15-checks-232-274/entries/fcc_274_P_137_137_40"
   }
  ],
  "pages": [],
@@ -503,9 +542,9 @@
    "meta": "submissions/HEG3D/fcc_274_P_137_137_40/2026-12-25_jjoshua2_rounds-spin-waves/metadata.yaml",
    "sha256": "1c6a6a87ee622c18f6dbb6e88631cb263ecee746d4da43ad435bcc5f9ab54578",
    "energy": "-0.01763007",
-   "keep": 0,
-   "keep_branch": null,
-   "comment": "Closing this one. Its energy, -17630.1 ± 0.5 microhartree per electron, is too low, because the run ended before the spins had settled. The settled value of the same state is -17602.5 ± 1.1. We have no other entry open on this cell for now."
+   "keep": null,
+   "keep_branch": "submit-heg3d-fcc-274-137-137-rs40-capped-sjb-20261230",
+   "comment": "Closing this one. Its energy, -17630.1 ± 0.5 microhartree per electron, is too low, because the run ended before the spins had settled. The settled value of the same state is -17602.5 ± 1.1. Our #{keep}, a simpler state at -17605.6 ± 0.2, is lower and stands instead."
   },
   {
    "pr": 564,
