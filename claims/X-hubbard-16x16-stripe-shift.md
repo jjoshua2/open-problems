@@ -20,3 +20,5 @@ budget: about 6 core-hours, CPU only, saved and paused by 2026-12-30T23:45Z; a v
 **Forecast, before any run.** The gain in total energy was 0.063 to 0.067 on 6x16, 6x32 and 6x48. The same total here is 0.00025 per site, with an overlap between neighboring positions of about 0.4.
 
 **Progress.** 2026-12-30 22:02 UTC: screen started.
+
+2026-12-30 22:21 UTC: gate passed. On 8,192 samples of the parent the sum (1, sqrt 2, 1) is 0.000288(59) per site lower, projection estimator, overlap of neighboring positions 0.327(12). The research pair runs since 22:20 UTC (2.10.0, pin 986670bb), saved as it goes. It pauses by 23:45 UTC and continues in the same directory in a later session.
