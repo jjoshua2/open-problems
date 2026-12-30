@@ -39,3 +39,9 @@ States in `states/` (energies per site at U = 8, 1/8 holes, our own sampling, ra
 - `rwiden.py wide0 small0 small1 out`: gives a wider cell (`widen.py`) what training with the response did on a narrow one.
 - `ronenum.py state features out`: fits one multiple of a carried response and **resets its constant**. Always run it after `rwiden.py`, `rgrow.py` or `rcarry.py`: they assume that the bracket has mean one, which is no longer true after joint training.
 - `states/u8_6x16_response.npz` (6x16, -0.75950 ± 0.00017) and `states/u8_14x16.npz` (14x16, -0.75835 ± 0.00006, level with the listed -0.758299 ± 0.000043).
+
+## Sum over three stripe positions (X-hubbard-14x16-three-positions)
+
+- `rshift.py state out [samples per chain] [sweeps between] [burn] [seed]`: energy of sums over shifted copies of a state, on samples of the state itself. Resumable. No new parameters.
+- `entry/make_three.py package out` and `entry/wide/rbf_three_positions.py`: the sum psi + sqrt(2) T1 psi + T2 psi as a package for the verifier.
+- `entry/wide/cbf_host.cpp` now rebuilds its matrices after a move whose amplitude ratio is below 1e-5. A sum of copies can walk to a zero of one copy, where rank updates lose their digits.

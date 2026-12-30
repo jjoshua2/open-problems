@@ -91,8 +91,9 @@ void host_logpsi(Host* h, int64_t n, const int8_t* x, double* out) {     // out 
         if (differ(L, to.data(), y, d, 2) > 2) continue;
         if (!near_value(*k.c, to.data(), k.order, u)) continue;
         if (!std::isfinite(u.l)) continue;
+        const bool low = u.l - k.c->logpsi() < -11.5;            // next to a zero of this state (a sum of states goes there): matrices from scratch
         k.c->accept(); step++; k.order = u.sg * sign(*k.c);
-        if (++k.age >= REFRESH) { std::vector<int8_t> t(to); if (!fresh(k, t.data())) break; }
+        if (++k.age >= REFRESH || low) { std::vector<int8_t> t(to); if (!fresh(k, t.data())) break; }
         if (near_value(*k.c, y, k.order, v)) { near++; asked(); put(r, v); done = true; }
       }
       if (done) continue;
