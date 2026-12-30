@@ -29,7 +29,7 @@ best=min((r for r in rows if r['bound_type']=='variational'),key=lambda r:r['ene
 pk=open(f'x{c}.pocket').read();nb=[int(x) for x in re.findall(r'nbad (\d+)',pk)];cr=open(f'x{c}.crowd').read();ordm=float(re.search(r'ordinary log psi .*max ([\d.-]+)',cr)[1]);hi=float(re.search(r'highest log psi seen in any chain ([\d.-]+)',cr)[1]);left=int(re.search(r'further than [\d.]+ Ha: (\d+)',cr)[1])
 lg=lambda p:[l for l in open(p) if ' E ' in l]
 s1=len(lg(f'x{c}.log'));Z=np.load(f'sc/{c}.npz');npar=sum(v.size for v in Z.values());ncl=0 if P else int((Z['cl']!=0).sum());sq=re.search(r'still packed: (\d+) chains (\[.*?\]) their log psi at most (-?\d+), ordinary at least (-?\d+)',cr)
-crowd=('2,048 chains from uniform random positions '+('all reached ordinary configurations.' if max(nb[-4:])==0 else f'were run; at each of the last four checks at most {max(nb[-4:])} stood far from the usual energy.'))+f' In 252 more chains, a tight cluster of 4 to {n} electrons was the start, squeezed to between 0.6 and 0.12 of its size. '
+crowd=('2,048 chains from uniform random positions '+('all reached ordinary configurations.' if max(nb[-4:])==0 else f'were run; at each of the last four checks at most {max(nb[-4:])} stood far from the usual energy.'))+I.get('crowdnote','')+f' In 252 more chains, a tight cluster of 4 to {n} electrons was the start, squeezed to between 0.6 and 0.12 of its size. '
 if not sq: crowd+='All dissolved.'
 else:
     left=int(sq[1]);z=eval(sq[2]);sm=min(a for a,_ in z);hi_=max(b for _,b in z)
