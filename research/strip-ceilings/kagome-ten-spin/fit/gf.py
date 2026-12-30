@@ -1,0 +1,1 @@
+import sys; from kg import *; torch.set_num_threads(3); L=Seam(4,0); S,R,o=pickle.load(open('f400_4.pkl','rb')); R=[torch.tensor(r) for r in R]; O={q:v.detach() for q,v in L.dens(L.values(S.AL)).items()}; R=fit(L,O,R,float(sys.argv[1]),ev=60,rounds=2); pickle.dump((S,[r.numpy() for r in R],0),open('f400g.pkl','wb'))

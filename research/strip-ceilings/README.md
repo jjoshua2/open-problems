@@ -5,19 +5,20 @@ the Hubbard model with t = 1.
 
 | lattice | bound | status |
 |---|---|---|
-| kagome | **e_0 <= -0.43394** | proved by `kagome/run.py` in about 7 minutes on one core (0.9 GB) |
+| kagome | **e_0 <= -0.43472** | proved by `kagome-ten-spin/run.py` in about 6 minutes on one core (0.75 GB). The earlier -0.43394 is in `kagome/` |
 | Hubbard 8x8, periodic, U = 8, 28 + 28 electrons | **e_0 <= -0.7131** | proved by `hubbard-8x8/run.py` in about 4.5 minutes on one core (1.2 GB) |
 | square | **e_0 <= -0.66848** | proved by `square-long-range/proof/run.py` in about 4.5 minutes on one core (0.95 GB) |
 | Shastry-Sutherland, end of the dimer phase | **g_d <= 0.6793** | proved by `shastry-sutherland/proof/run.py` in about 6.5 minutes on one core (1.5 GB) |
 
 The last run of the kagome program gave -0.433971 with an error allowance of 3e-7 (437 s, 0.85 GB).
 
-**Attempts to break the proofs.** For each of the four, a second program was written from the text of the entry: ordinary spin or occupation states instead of total spin, its own list of the bonds, its own order of the gates
-and electrons. It shares only the numbers (tensors of a small random strip, couplings, gates) and computes every term of the energy by itself. All four proof programs passed.
+**Attempts to break the proofs.** For each of them, a second program was written from the text of the entry: ordinary spin or occupation states instead of total spin, its own list of the bonds, its own order of the gates
+and electrons. It shares only the numbers (tensors of a small random strip, couplings, gates) and computes every term of the energy by itself. All proof programs passed.
 
 | proof | separate program | energy of random strips agrees to |
 |---|---|---|
 | kagome | `search/whole.py` | 11 digits (five strips) |
+| kagome, ten-spin gates | `kagome-ten-spin/tests/whole.py` | 12 digits (six strips) |
 | Hubbard 8x8 | `hubbard-search/tests/whole.py` | 14 digits (two strips, all 96 terms of a strip and a seam, explicit electron signs) |
 | square | `square-long-range/proof/test_whole.py` | 13 digits (two strips) |
 | Shastry-Sutherland | `shastry-sutherland/tests/separate/` | 14 digits (three strips), seams and densities separately to 1e-15 |
@@ -33,7 +34,8 @@ The program gave -0.713186 (-0.713182 with OpenBLAS's Haswell kernels), error al
 
 ## Files
 
-* `kagome/`: the Left to Solve submission. `README.md` there holds the proof.
+* `kagome-ten-spin/`: the newer kagome submission, its parts, fits and tests.
+* `kagome/`: the first kagome submission. `README.md` there holds the proof.
 * `search/`: how its 45 couplings and 64 gate numbers were found. `su2.py` strip engine with full spin symmetry, `net.py` light cones
   of any gate circuit and the fit of the edge couplings, `loop3.py` the self-consistent loop, `cert.py` the proof code, `build.py`
   writes `run.py`, `full.py` growth from nothing, `indep.py` compares the proof code with the older Sz-only code (`u1.py`, `dens.py`).
@@ -46,6 +48,23 @@ The program gave -0.713186 (-0.713182 with OpenBLAS's Haswell kernels), error al
 * `square/`: the first square-lattice search (Sz-conserving), with its couplings `M8.pkl`.
 * `square-long-range/`: square lattice with a commuting long-range layer between the strips; the submission and how it was found.
 * `shastry-sutherland/`: the submission for the end of the dimer phase, with eight-spin gates in two layers and strips in the exact field of their seams, and how it was found.
+
+## Kagome with ten-spin gates (30 December 2026)
+
+One layer of ten-spin gates, each on two neighbouring bow ties of a seam, with the strip in the exact field of its seams. The bonds between neighbouring gates are products of 1024 x 1024 matrices, so the proof needs seconds for the seams.
+
+| what | energy per site |
+|---|---|
+| strip of the older entry with 160 multiplets, single bow-tie gates | -0.43350 |
+| same strip, ten-spin gates on the hexagon between C(2X) and C(2X+1) / between C(2X+1) and C(2X+2) | -0.43421 / -0.43420 |
+| plus a first layer of four-spin gates between the blocks | 0.000006 lower |
+| strip and gates in turn: 160 / 400 / 480 / 560 multiplets | -0.43452 / -0.43472 / -0.434725 / -0.434727 |
+| the same with half-integer spin on the closing bond, 160 multiplets | -0.4337 |
+| strips of five rows, 160 multiplets, whole / half-integer spin | -0.4326 / -0.4331 |
+
+More multiplets give almost nothing now: what is left sits at the seams or in the width of the strips.
+
+In the loop, take every new field as it is (mixing old fields made the energy rise), and grow the strip anew from a small seed in every step: a strip that is only swept keeps a poor choice of multiplets and stays 0.00003 to 0.00006 higher.
 
 ## What mattered
 

@@ -1,0 +1,242 @@
+# ============================================ THE STRIP AND ITS REDUCED DENSITIES (trusted) ============================================
+U=2.0**-53
+def gam(n): return 1.01*n*U
+def nf(X): return float(np.linalg.norm(X))*(1+1e-8)
+def split(X,k):
+    """leading part of X, a multiple of a power of two with k bits, and the rest"""
+    s=2.0**(k-math.frexp(max(float(X.max()),-float(X.min()))+1e-300)[1]); Y=X*s; np.rint(Y,out=Y); Y*=1/s; return Y,X-Y
+def product(A,B,size=1024):
+    """A@B rounded to float64, with a bound on the Frobenius norm of the total error far below the usual one: the leading
+    parts of A and B are short enough for their product to be exact. The longer factor is taken in pieces."""
+    n=A.shape[-1]; k=(52-math.ceil(math.log2(n+1)))//2; C=np.empty((len(A),B.shape[1])); e=0.
+    if len(A)>=B.shape[1]:
+        B1,B2=split(B,k); b,b2=nf(B),nf(B2)
+        for i in range(0,len(A),size): A1,A2=split(A[i:i+size],k); c=C[i:i+size]; np.matmul(A1,B1,out=c); L=A1@B2; L+=A2@B; c+=L; e+=(2*U*nf(c)+gam(n+4)*(nf(A1)*b2+nf(A2)*b))**2
+    else:
+        A1,A2=split(A,k); a1,a2=nf(A1),nf(A2)
+        for i in range(0,B.shape[1],size): x=B[:,i:i+size]; B1,B2=split(x,k); c=A1@B1; L=A1@B2; L+=A2@x; c+=L; C[:,i:i+size]=c; e+=(2*U*nf(c)+gam(n+4)*(a1*nf(B2)+a2*nf(x)))**2
+    return C,math.sqrt(e)*(1+1e-12)
+def isometry(blocks):
+    """columns k of a site: {j: block}, made orthonormal, with a bound on the distance to an exact isometry"""
+    js=sorted(blocks); M=np.concatenate([blocks[j].astype(np.float64) for j in js]); Q=np.linalg.qr(M)[0]; Q=Q*np.where(np.sum(Q*M,0)<0,-1.,1.); r=Q.shape[1]
+    for last in (0,1):
+        G,e=product(Q.T,Q); G=G.copy(); G[np.arange(r),np.arange(r)]-=1
+        if not last: Q=Q-.5*Q@G
+    d=nf(G)+e+2*U*math.sqrt(r); assert d<1e-6; out={}; i=0
+    for j in js: n=len(blocks[j]); out[j]=Q[i:i+n].copy(); i+=n
+    return out,d
+# exact coupling numbers, rounded once
+mp.mp.dps=40
+@lru_cache(None)
+def cgx(a,ma,b,mb,c,mc):
+    """<a ma; b mb|c mc>, all arguments doubled"""
+    if ma+mb!=mc or not abs(a-b)<=c<=a+b or max(abs(ma)-a,abs(mb)-b,abs(mc)-c)>0 or (a+b+c)%2 or (a-ma)%2 or (b-mb)%2: return mp.mpf(0)
+    F=lambda x: math.factorial(x//2); s=0; q=mp.mpf((c+1)*F(a+b-c)*F(a-b+c)*F(-a+b+c)*F(c+mc)*F(c-mc)*F(a-ma)*F(a+ma)*F(b-mb)*F(b+mb))/F(a+b+c+2)
+    for k in range(0,a+b+c+4,2):
+        d=[k,a+b-c-k,a-ma-k,b+mb-k,c-b+ma+k,c-a-mb+k]
+        if min(d)<0: continue
+        s+=mp.mpf((-1)**(k//2))/math.prod(F(x) for x in d)
+    return mp.sqrt(q)*s
+def ms(a): return range(-a,a+1,2)
+@lru_cache(None)
+def spin(s,t,mu): return cgx(1,t,2,mu,1,s)*mp.sqrt(3)/2          # component mu of the spin vector, bra s, ket t
+@lru_cache(None)
+def weight(op,r,h,a,b,c,d):
+    """number that multiplies  A[a,c]^T L^r(a,b) A[b,d]  in L'^h(c,d), see README"""
+    x=mp.mpf(0); mh=h        # one component of the result is enough: compare with tau at mh
+    num=mp.mpf(0); den=mp.mpf(0)
+    for mc in ms(c):
+        md=mc-mh            # tau^h(c,d)_mh = <d md; h mh|c mc>/sqrt(c+1)
+        if abs(md)>d: continue
+        t=cgx(d,md,h,mh,c,mc)
+        if t==0: continue
+        den+=t*t/(c+1); y=mp.mpf(0)
+        for s in (1,-1):
+            ma=mc-s
+            if abs(ma)>a: continue
+            for u in (1,-1):
+                mb=md-u
+                if abs(mb)>b: continue
+                if op=='I':
+                    if s!=u or r!=h: continue
+                    o=mp.mpf(1); m=mh
+                else:
+                    mu=s-u; m=mh-mu
+                    if abs(m)>r: continue
+                    o=spin(s,u,mu)*cgx(r,m,2,mu,h,mh)
+                if ma-mb!=m: continue
+                y+=o*cgx(b,mb,r,m,a,ma)/mp.sqrt(a+1)*cgx(a,ma,1,s,c,mc)/mp.sqrt(c+1)*cgx(b,mb,1,u,d,md)/mp.sqrt(d+1)
+        num+=y*t/mp.sqrt(c+1)
+    if den==0: return 0.
+    return float(num/den*mp.sqrt(mp.sqrt((a+1)*(b+1)*(c+1)*(d+1))))
+KAPPA=math.sqrt(5.)*(1+1e-12)        # size of the vector of Pauli matrices, 2 S, in the components used here: (1+2+2)^(1/2)
+SIZE=math.sqrt(6.)*(1+1e-9)          # (1+KAPPA^2)^(1/2): identity or vector at every spin
+def turn(op,r,h): return (-1.)**((r+2-h)//2) if op=='S' else 1.
+def signs(lab): return np.array([math.prod(turn(o,q[i-1][0] if i else 0,h) for i,(h,o) in enumerate(q)) for q in lab])      # paths -> signs under transposition
+@lru_cache(None)
+def signed_weight(op,r,h,a,b,c,d):
+    """weight(), after checking the rule for blocks with the two spins exchanged"""
+    x=weight(op,r,h,a,b,c,d); assert abs(weight(op,r,h,b,a,d,c)-x*turn(op,r,h)*(-1)**((a-b+c-d)//2))<1e-13; return x
+class Channel:
+    """The strip state: spins emitted from right to left. Everything is stored by total spin; see README for the normalisation.
+    rho: density on the bond that closes a period, {k: block}, sum of traces 1, exactly stationary for the channel with resets."""
+    RESET=1e-8
+    def __init__(S,AL,log=print):
+        S.W=len(AL); S.cache={}; S.A=[]; S.eps=[]
+        for a in AL:
+            out={}; e=0.
+            for k in sorted({k for j,k in a}):
+                b,d=isometry({j:m for (j,q),m in a.items() if q==k}); e=max(e,d)
+                for j,m in b.items(): out[j,k]=m
+            S.A.append(out); S.eps.append(e)
+        S.D=[{k:m.shape[1] for (j,k),m in a.items()} for a in S.A]; assert max(k for d in S.D for k in d)<=9; S.full=max(sum((k+1)*m for k,m in d.items()) for d in S.D)
+        D=S.D[-1]; full=sum((k+1)*m for k,m in D.items()); p=S.RESET
+        def T(q,A,exact=False):
+            e=0.
+            for y in reversed(range(S.W)):
+                n={}; le=0.
+                for (j,k),a in A[y].items():
+                    if exact: X,e1=product(a,q[k]); Z,e2=product(X,a.T); le+=e1*1.01+e2
+                    else: Z=a@q[k]@a.T
+                    if j in n: n[j]=n[j]+Z; le+=U*nf(n[j])
+                    else: n[j]=Z
+                if exact: e+=le*1.01*math.sqrt(max(map(len,n.values())))+3.1*S.eps[y]      # trace norm, which no later site increases; the density has trace norm below 1.01
+                q=n
+            return q,e
+        A32=[{k:m.astype(np.float32) for k,m in a.items()} for a in S.A]; q={k:np.eye(m,dtype=np.float32)*np.float32((k+1)/full) for k,m in D.items()}
+        for it in range(200):
+            n,_=T(q,A32); t=sum(np.trace(m) for m in n.values()); d=math.sqrt(sum(float(np.sum((n[k]/t-q[k])**2)) for k in q)); q={k:(m+m.T)/2/t for k,m in n.items()}
+            if d<3e-7: break
+        q={k:m.astype(np.float64) for k,m in q.items()}
+        for it2 in range(400):
+            n,_=T(q,S.A); t=sum(np.trace(m) for m in n.values()); n={k:(1-p)*(m+m.T)/2/t+p*(k+1)/full*np.eye(len(m)) for k,m in n.items()}
+            t=sum(np.trace(m) for m in n.values()); n={k:m/t for k,m in n.items()}; d=math.sqrt(sum(float(np.sum((n[k]-q[k])**2)) for k in q)); q=n
+            if d<1e-14: break
+        S.rho={k:(m+m.T)/2 for k,m in q.items()}; n,e=T(S.rho,S.A,True)
+        # Y = rho - (1-p) T(rho) must be positive: it is close to p (k+1)/full on every block
+        gap=min(p*(k+1)/full-nf(S.rho[k]-(1-p)*(n[k]+n[k].T)/2-p*(k+1)/full*np.eye(len(n[k])))-e-8*U for k in S.rho); assert gap>0,('not stationary enough',gap,e)
+        S.trace=sum(math.fsum(np.diag(m)) for m in S.rho.values()); assert abs(S.trace-1)<1e-9; S.start=abs(S.trace-1)+1e-12
+        log(f'strip: at most {S.full} states, isometry error {max(S.eps):.1e}, stationary after {it}+{it2} rounds, positivity margin {gap:.1e} of {p/full:.1e}')
+    def step(S,right,y,op,X,err,n,sg,only=None,drop=False):
+        """One site. X: {rank: {(a,b): (na,paths,nb)}} for a <= b; the other blocks are X[b,a] = sign (-1)^((a-b)/2) X[a,b]^T with a sign for every
+        path (sg: {rank: signs}), because spin operators at different sites commute and the state is real. err: bound on the error of the whole
+        stack of paths, root of the sum of squares, in spectral norm (left) or trace norm (right). n: spins met so far with this one; the exact
+        stack then has size at most SIZE^n. With drop, X is emptied on the way to save memory."""
+        A=S.A[y]; nb={}; bad={}; out={}
+        for (j,k) in A: nb.setdefault(k if right else j,[]).append(j if right else k)
+        for r in list(X):
+            E=X.pop(r) if drop else dict(X[r]); Z={}
+            for (a,b) in list(E):
+                m=E.pop((a,b)); na,cnt,n2=m.shape; m=m.reshape(na*cnt,n2)
+                for d in nb.get(b,()):
+                    if not any(c<=d for c in nb.get(a,())): continue
+                    a2=A[d,b].T if right else A[b,d]; C,e=product(m,a2); C=C.reshape(na,cnt,-1)
+                    for c in nb.get(a,()):
+                        if c>d: continue
+                        for h in ([r] if op=='I' else [x for x in (r-2,r,r+2) if x>=0]):
+                            if only is not None and h!=only: continue
+                            if not abs(c-d)<=h<=c+d: continue
+                            v=signed_weight(op,*((h,r,c,d,a,b) if right else (r,h,a,b,c,d)))*(2. if op=='S' else 1.)
+                            if v==0: continue
+                            if c==d and a==b: v*=.5       # such a block is completed with its own transpose below
+                            Z.setdefault((h,a,c,d),[]).append((v,C,e))
+                m=C=None
+            for (h,a,c,d) in list(Z):
+                l=Z.pop((h,a,c,d)); s=sum(v*C for v,C,e in l); e0=sum(abs(v)*e for v,C,e in l)+(len(l)+2)*U*sum(abs(v)*nf(C) for v,C,e in l); l=None
+                a1=A[c,a] if right else A[a,c].T; q,e1=product(a1,s.reshape(len(s),-1)); q=q.reshape(len(a1),s.shape[1],-1); k=(h,r,c,d); bad[k]=bad.get(k,0.)+e0*1.0001+e1
+                g=out.setdefault((h,r),{})
+                if (c,d) in g: g[c,d]=g[c,d]+q; bad[k]+=U*nf(g[c,d])
+                else: g[c,d]=q
+        for (h,r),g in out.items():
+            t=sg[r]*turn(op,r,h)
+            for (c,d) in g:
+                if c==d: q=g[c,d]; g[c,d]=q+q.transpose(2,1,0)*t[:,None]; bad[h,r,c,d]+=U*nf(g[c,d])
+        le=math.sqrt(sum((2.*e if c==d else 1.42*e)**2 for (h,r,c,d),e in bad.items()))       # blocks and their mirror images are orthogonal to each other
+        N={}; S.order={h:sorted(r for q,r in out if q==h) for h in {h for h,r in out}}
+        for h in sorted(S.order):      # paths: ordered by previous rank
+            rs=S.order[h]; ks=sorted({k for r in rs for k in out[h,r]}); N[h]={}
+            for k in ks: N[h][k]=np.concatenate([out[h,r][k] if k in out[h,r] else np.zeros((S.dim(y,right,k[0]),len(sg[r]),S.dim(y,right,k[1]))) for r in rs],1) if len(rs)>1 else out[h,rs[0]][k]
+            for r in rs: del out[h,r]
+        f=math.sqrt(10.)*(math.sqrt(S.full) if right else 1.)     # full Frobenius norm <= sqrt(k+1) x reduced one, k <= 9; trace norm <= sqrt(states) x Frobenius
+        return N,(err*(KAPPA if op=='S' else 1.)+le*f)*(1+1e-6)+3*S.eps[y]*SIZE**n      # the last term: exact isometries instead of A
+    def dim(S,y,right,k): return S.D[y-1][k] if right else S.D[y][k]
+    def half(S,right,sites,stop):
+        """all paths over the given sites, contracted up to (not including) position stop. Paths: a rank after every site, reached with S or the identity."""
+        key=(right,tuple(sites),stop)
+        if key in S.cache: return S.cache[key]
+        W=S.W; last=sites[-1]; cnt=len(sites)
+        if len(sites)==1:
+            if right:
+                X={0:{(k,k):m[:,None,:] for k,m in S.rho.items()}}; err=S.start; lab={0:[()]}
+                for p in range((last//W+1)*W-1,last,-1): X,err=S.step(True,p%W,'I',X,err,0,{0:np.ones(1)})
+            else: D=S.D[(last-1)%W]; X={0:{(k,k):np.eye(m)[:,None,:] for k,m in D.items()}}; err=0.; lab={0:[()]}
+        else: X,err,lab=S.half(right,sites[:-1],last); X={h:dict(E) for h,E in X.items()}
+        sg={h:signs(l) for h,l in lab.items()}; X1,e1=S.step(right,last%W,'I',X,err,cnt,sg); X2,e2=S.step(right,last%W,'S',X,err,cnt,sg,drop=True); order=S.order; N={}; L={}; err=e1+e2
+        for h in sorted(set(X1)|set(X2)):
+            parts=[]; L[h]=[]
+            if h in X1: parts.append((X1[h],len(lab[h]))); L[h]+=[q+((h,'I'),) for q in lab[h]]
+            if h in X2: rs=order[h]; n=sum(len(lab[r]) for r in rs); parts.append((X2[h],n)); L[h]+=[q+((h,'S'),) for r in rs for q in lab[r]]
+            ks=sorted({k for q,_ in parts for k in q}); N[h]={}
+            for k in ks:
+                sh=next(q[k].shape for q,_ in parts if k in q); N[h][k]=np.concatenate([q[k] if k in q else np.zeros((sh[0],n,sh[2])) for q,n in parts],1)
+            assert all(v.shape[1]==len(L[h]) for v in N[h].values()); parts=None; X1.pop(h,None); X2.pop(h,None)
+        sg={h:signs(l) for h,l in L.items()}
+        for p in (range(last-1,stop,-1) if right else range(last+1,stop)): N,err=S.step(right,p%W,'I',N,err,cnt,sg,drop=True)
+        if cnt==1: S.cache[key]=(N,err,L)
+        return N,err,L
+    def pieces(S,right,site,prev,h,stop,cnt):
+        """the paths of half() that end with rank h after one more site, carried on to the position stop, in groups by operator and previous rank"""
+        X,err,lab=prev; W=S.W
+        for op,r in [('I',h)]+[('S',q) for q in (h-2,h,h+2)]:
+            if r not in X: continue
+            new=[q+((h,op),) for q in lab[r]]; N,e=S.step(right,site%W,op,{r:X[r]},err,cnt,{r:signs(lab[r])},h)
+            if h not in N: continue
+            for p in (range(site-1,stop,-1) if right else range(site+1,stop)): N,e=S.step(right,p%W,'I',N,e,cnt,{h:signs(new)},drop=True)
+            if h not in N: continue        # no pair of spins on this bond couples to rank h
+            yield new,N[h],e
+    def density(S,key):
+        """reduced density of the sites (ascending positions), one leg 2*bra+ket per site, and a trace-norm error"""
+        n=len(key); nl=n//2; nr=n-nl; cut=key[nl]; rho=np.zeros((4**nl,4**nr)); one=({0:{(k,k):np.eye(m)[:,None,:] for k,m in S.D[(key[0]-1)%S.W].items()}},0.,{0:[()]})
+        A=S.half(False,key[:nl-1],key[nl-1]) if nl>1 else one; B=S.half(True,key[nl+1:][::-1],cut) if nr>1 else S.start_right(cut); sl=sr=e2=0.
+        for h in range(0,2*min(nl,nr)+1,2):
+            R=list(S.pieces(True,cut,B,h,cut-1,nr)); E=[]; pL=[]
+            for lab,X,e in S.pieces(False,key[nl-1],A,h,cut,nl):
+                row=[]; sl+=e**2; pL+=lab
+                for lab2,Y,_ in R:
+                    q=np.zeros((len(lab),len(lab2))); ks=[k for k in X if k in Y]
+                    for t in (1,-1):       # paths of opposite sign give zero, blocks with a < b count twice
+                        i,j=np.flatnonzero(signs(lab)==t),np.flatnonzero(signs(lab2)==t)
+                        if len(i) and len(j):
+                            for a,b in ks: z,f=product(X[a,b].transpose(1,0,2)[i].reshape(len(i),-1),Y[a,b].transpose(1,0,2)[j].reshape(len(j),-1).T); z*=1+(a<b); q[np.ix_(i,j)]+=z; e2+=2*f+len(ks)*U*nf(z)
+                    row.append(q)
+                if row: E.append(np.concatenate(row,1))
+            sr+=sum(e**2 for *_,e in R); pR=[q for lab,*_ in R for q in lab]
+            if not pL or not pR: continue
+            E=np.concatenate(E); OL,OR=path_ops({h:pL},False)[h],path_ops({h:pR},True)[h]; E/=np.array([2.**(nl-sum(o=='S' for _,o in q)) for q in pL])[:,None]; E/=np.array([2.**(nr-sum(o=='S' for _,o in q)) for q in pR])
+            for m in range(h+1):      # every component has its own S^z, and only a few pairs (bra, ket) go with it
+                x,y=OL[...,m].reshape(len(pL),-1),OR[...,m].reshape(len(pR),-1); i,j=np.flatnonzero(x.any(0)),np.flatnonzero(y.any(0)); rho[np.ix_(i,j)]+=x[:,i].T@E@y[:,j]
+        eL,eR=math.sqrt(sl)*(1+1e-12),math.sqrt(sr)*(1+1e-12)
+        # the first term comes from the errors of the expectation values, the second from rounding when they are put together, the third from the resets
+        err=(eL*SIZE**nr+SIZE**nl*eR+eL*eR+e2)*1.001+2.**(n/2)*1e-10+2*S.RESET*(key[-1]//S.W+1)
+        return rho.reshape([2]*(2*n)).transpose([v for i in range(nl) for v in (i,nl+i)]+[2*nl+v for i in range(nr) for v in (i,nr+i)]).reshape([4]*n),err      # rho: bra left, ket left ; bra right, ket right
+    def start_right(S,last):
+        """the density on the bond to the right of position last"""
+        X={0:{(k,k):m[:,None,:] for k,m in S.rho.items()}}; err=S.start; W=S.W
+        for p in range((last//W+1)*W-1,last,-1): X,err=S.step(True,p%W,'I',X,err,0,{0:np.ones(1)})
+        return X,err,{0:[()]}
+@lru_cache(None)
+def u_(r,h): return np.array([[[float(cgx(r,m,2,mu,h,q)) for q in ms(h)] for mu in (-2,0,2)] for m in ms(r)])
+SP=np.array([[[float(spin(s,t,mu)) for mu in (-2,0,2)] for t in (1,-1)] for s in (1,-1)])
+def path_ops(paths,right):
+    """the spin operator of every path, {rank: (paths, bra, ket, component)}; sites in ascending order"""
+    memo={}
+    def op(q):
+        if q in memo: return memo[q]
+        if q==(): x=np.ones((1,1,1))
+        else:
+            h,o=q[-1]; X=op(q[:-1]); r=q[-2][0] if len(q)>1 else 0; d=len(X)
+            if o=='I': x=np.einsum('abm,st->'+('satbm' if right else 'asbtm'),X,np.eye(2)).reshape(2*d,2*d,-1)
+            elif right: x=np.einsum('abn,stu,mun->satbm',X,SP,u_(h,r)).reshape(2*d,2*d,-1)
+            else: x=np.einsum('abm,stu,mun->asbtn',X,SP,u_(r,h)).reshape(2*d,2*d,-1)
+        memo[q]=x; return x
+    return {h:np.stack([op(q) for q in l]) for h,l in paths.items() if l}

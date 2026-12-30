@@ -1,0 +1,18 @@
+"""Kagome Heisenberg antiferromagnet, spin 1/2, J = 1: rigorous upper bound on the ground-state energy per site.
+
+The trial state of the infinite lattice is a product of identical infinite strips, @ROWS@ rows of cells wide, joined at every seam by one layer of
+ten-spin rotation-invariant gates. Each strip is a matrix-product state with full spin symmetry. It is not stored: the program finds it as
+the ground state of a strip in the field of its seams (FIELD, a matrix-product operator), and then bounds the energy with every rounding
+error accounted for. Nothing in the search is trusted. The proof is in README.md."""
+import os
+for v in ('OPENBLAS_NUM_THREADS','OMP_NUM_THREADS','MKL_NUM_THREADS'): os.environ[v]='1'
+import numpy as np, math, time, sys, json, base64
+import mpmath as mp
+from functools import lru_cache
+from fractions import Fraction
+START=time.time()
+def say(*a): print(f'[{time.time()-START:6.1f} s]',*a,file=sys.stderr,flush=True)
+UPPER='@UPPER@'          # the claim
+FULL_SIZE=@SIZE@          # multiplets kept on a bond at the end
+SEARCH_SECONDS=@SECONDS@     # no sweep starts that would end after this
+ROWS=@ROWS@
