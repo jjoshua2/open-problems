@@ -1,0 +1,30 @@
+{
+  "initialAvailable": 4590944256,
+  "minAvailable": 4352106496,
+  "monitoredPeakGroupRSS": 187039744,
+  "childPeakRSSKiB": 182492,
+  "wallSeconds": 31.879216834000545,
+  "cpus": [
+    2,
+    3
+  ],
+  "phases": [
+    {
+      "command": [
+        "python3",
+        "trial.py"
+      ],
+      "exit": 0,
+      "wall": 8.414110936995712
+    },
+    {
+      "command": [
+        "python3",
+        "exact.py"
+      ],
+      "exit": 0,
+      "wall": 23.461539576994255
+    }
+  ],
+  "stop": null
+}

@@ -1,0 +1,7 @@
+sha256sum -c DATA.sha256
+tar -xzf evidence.tar.gz
+# Existing owner archive git commit b7f08652a901a381ad55690a670dc566bc49cf92. Restore these two immutable 11MB inputs by Git blob (git cat-file blob in a checkout with the objects):
+# U2/P6x6_18_2.npz: 2d9b5d9406c2528976ce1166b3b2658ecc5b11f9
+# U4/P6x6_18_4.npz: d452c6e8f212cc2866f756c345c6d1b07dc06302
+sha256sum -c SHA256SUMS
+sha256sum -c PRELOCK.sha256

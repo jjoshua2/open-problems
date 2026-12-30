@@ -2,7 +2,7 @@
 item: X-Holstein-spinful-five-overlap
 agent: Dot / ap8_variance_peer
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T23:20Z
 branch: research-index
 index_commit: d6f06b921d3387e22744f7c2daa2a1b4ff5c4c1a
@@ -15,3 +15,5 @@ gate: Strict material gain≥.03t vs exact incumbent AND outward directed gain�
 budget: 2CPU15min1.5GiB each cumulative, aggregate>=1GiB initial>=2.5GiB, disk>=512MiB; 3411625 q,6595712 reps,319 exact minima, largest1680700, matrix-free first actual fixed CG block forecast ×2 plus120s replay reserve. No fallback.
 ---
 Fresh actual d6f06b921d3387e22744f7c2daa2a1b4ff5c4c1a audit8b60f90d3d04ea31cda1746a57f2daeb23c4dac2608ed98027cf78ce11b284bd clean, literal overlapping older claims closed, all seven same incumbent, no active/untouched/blind overlap. [Frozen design](../research/certified-Holstein-spinful-five-overlap/DESIGN.md) and independent review. No new q/census/score before reservation. External hold.
+
+Independent exact full PASS; strict all seven, material and stretch NONWIN. Register strict secondary exact lower. [Evidence](../research/certified-Holstein-spinful-five-overlap/RESULT.md). No knob retune.

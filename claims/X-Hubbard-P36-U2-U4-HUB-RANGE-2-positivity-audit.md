@@ -2,7 +2,7 @@
 item: X-Hubbard-P36-U2-U4-HUB-RANGE-2-positivity-audit
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T23:20Z
 branch: research-index
 index_commit: d6f06b921d3387e22744f7c2daa2a1b4ff5c4c1a
@@ -15,3 +15,5 @@ gate: All72 momentum each and exact norm/canonical checks. U2 primary loss≤3.2
 budget: 2CPU15min1.5GiB cumulative both cases, aggregate>=1GiB, separate process sequential, 144 matrices total, scratch<1GiB, no optimizer/fallback. 
 ---
 Fresh actual d6f06b921d3387e22744f7c2daa2a1b4ff5c4c1a audit8b60f90d3d04ea31cda1746a57f2daeb23c4dac2608ed98027cf78ce11b284bd clean. Literal U2/U4 completed lower/upper claims distinct; no blind/untouched or other active replay, owner other 8x8/6x16 U8 untouched. [Design](../research/audit-Hubbard-P36-U2-U4-HUB-RANGE-2-PSD/DESIGN.md). No new census/score before reservation.
+
+Both cases independently corroborated, all144 momentum matrices, both loss gates PASS conditional prior bounded identity; no new lower or ledger changes. [Evidence](../research/audit-Hubbard-P36-U2-U4-HUB-RANGE-2-PSD/RESULT.md).

@@ -1,0 +1,9 @@
+# P36 U2/U4 independent positivity evidence — both cases both gates PASS
+Actual unshifted periodic half-filled6×6 spinful with 18+18, U2/U4, t1 tp0; owner archive b7f08652a901a381ad55690a670dc566bc49cf92, original detochenko framework credited. Both existing HUB-RANGE-2 floors already registered, independent long-double operator identity agrees; no explicit later all-momentum positivity prior, no prior failure inferred. Correct finite density=1 implies stored μ0 despite nonzero actual λ0.
+One frozen independent checker transfer per case sequential, no coefficient/cost/phase or result reuse. Both independently rebuilt all72 Fourier matrices, 23,065,632 physical entries, 1,461,336 canonical names and verified name/count/forced-zero hashes vs prior U6. All local exact scaled norms (48 rational LDL) and bounded Hermitian PSD residual.
+| Case | Existing total lower | Independent positivity loss/site | Archived allowance/site | Gates |
+|---|---:|---:|---:|---|
+| U2 | −41.82264 | 1.6140997942821046e−8 | 3.232967448370499e−7 | both PASS |
+| U4 | −31.30038 | 2.0631253853621715e−8 | 4.004309804581446e−7 | both PASS |
+Losses and thresholds compared as exact fractions: [U2](independent/U2/RESULT.json), [U4](independent/U4/RESULT.json). This corroborates existing lower bounds conditional on author's previously rigorously bounded identity; not a new lower, optimizer, independent exact entire CAR identity or official score. No ledger changes.
+Independent prelock59f5764d82d9a212daca55805e63e6da92d7075ea847a2bc30e098a738cb7e0c; full SHA571941fb2c9b7a76cb80638b60be1453dd5f4272eff01923c205f888a51c097e. U2 82.60s peak315960KiB, U4 84.22s peak288596KiB, cumulative166.82s both exit0. Full archive restored and manifests validated with immutable original input NPZs by Git blob, no duplicate inputs in archive.

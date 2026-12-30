@@ -1,0 +1,10 @@
+{
+  "U": 2,
+  "loss": "21455066345504468356447474571/1329227995784915872903807060280344576",
+  "loss_decimal": 1.6140997942821046e-08,
+  "primary": "3053451423678689/9444732965739290427392",
+  "secondary": "15923466178197/14073748835532800000",
+  "primary_pass": true,
+  "secondary_pass": true,
+  "scope": "conditional on author bounded identity; no new score or lower"
+}
