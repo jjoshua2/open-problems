@@ -1,0 +1,9 @@
+25 complete identical audited basis selections
+R squared exact 314639402523423567654389713130109/7036874417766400000000000000000000000 R eigenfloor >0
+min PSD margin 294823275899060667695/302231454903657293676544 0.0009754883918123012
+interval -6810927460581/500000000000 -6810927410581/500000000000 width 1/10000000
+FP32 unique 1 hex 0xc159f31e exact rounded -7141775/524288 -13.621854782104492
+FP32 unique 16 hex 0xbf59f31e exact rounded -7141775/8388608 -0.8513659238815308
+all 25 exact block receipts and frozen factor SHA256s match independent replay
+old gate impossible by exact ground lower, margin 22539419/500000000000
+both round to four-decimal ED; separate printed exact-solution outside interval by 32539419/500000000000

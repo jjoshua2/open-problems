@@ -1,0 +1,14 @@
+--- prior-P-U2-resolve.py	2026-12-30 07:31:45.101425813 -0500
++++ resolve.py	2026-12-30 07:31:45.129058962 -0500
+@@ -1,9 +1,9 @@
+ import mpmath as mp,numpy as np,json,hashlib
+ mp.mp.dps=80
+ raw=open('ab.bin','rb').read()
+-assert hashlib.sha256(raw).hexdigest()=='686f8010a48964658e9cbcb96d557c24f2dc6a71128f0404bdb13db12f70818d'
++assert hashlib.sha256(raw).hexdigest()=='aaea82a60e438e74730e2b37f06ee3c5002ddd7c58c1a024c10412cdcb62dfe6'
+ a=np.frombuffer(raw,dtype='<f8').reshape(160,2)
+-ell=mp.mpf(-34017571824200)/10**12
++ell=mp.mpf(-45621854921162)/10**12
+ d=[mp.mpf(float(v))-ell for v in a[:,0]]
+ e=[mp.mpf(float(v)) for v in a[:-1,1]]
+ u=[mp.sqrt(12870)]+[mp.mpf(0)]*159

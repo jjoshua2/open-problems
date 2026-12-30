@@ -2,7 +2,7 @@
 item: X-Hubbard-P16-half-U4-cone-FP32
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T12:29Z
 branch: research-index
 index_commit: dbd51eac70d1962e69f61a0cce2c64d769522214
@@ -16,3 +16,5 @@ budget: 2CPU/30min/3GiB, preflight concurrent memory and exact guards, no full d
 ---
 
 Actual audit01be4d489cec955cf4896c764be9b522219aab3cf49ff8ca07e755aee7def746 clean, P U4 independent frozen manifest770b397eb57c0432fbadce3517b30cea0618b32c0c09b2c90cd5aebd457728a5. Archive valid U and fixed original nonwin with claim.
+
+**Done:** independent actual P exact residual and 25 PSD blocks PASS, [−13.621854921162,−13.621854821162]t width1e−7 unique binary32; literal gate impossible, four-decimal ED rounds same, separately printed exact solution discrepant cause unknown.
