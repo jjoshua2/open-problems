@@ -2,7 +2,7 @@
 item: X-Holstein-AP16-half-energy-cap-segment
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T21:26Z
 branch: research-index
 index_commit: b776f139b6ba497090b0a107bc9411160c349250
@@ -16,3 +16,5 @@ budget: author and independent each 1CPU3min256MiB aggregate≥1GiB, no large co
 ---
 
 Actual fresh preclaim start/audit02e5cbdb5a03ae87c73e76827c1ff20e3ea2594b66eb3b5463912a4ce13afbda clean no blind overlap. Independent exact mathematical review confirms endpoint order, uniqueness, dyadic feasibility proof and both gates. User ongoing authorization for research; external publication held. [Frozen design](../research/certified-Holstein-AP16-half-energy-cap-segment/DESIGN.md). No numerical trial or candidate before reservation.
+
+Independent full replay PASS; both primary gates PASS, stretch variance NONWIN, U−22.568340681288t, V=.17453170938857968t². Best upper and min variance separate, unchanged. [Evidence](../research/certified-Holstein-AP16-half-energy-cap-segment/RESULT.md). Final coefficient-only family closed, no retune.
