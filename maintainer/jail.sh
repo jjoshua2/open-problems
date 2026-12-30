@@ -8,8 +8,10 @@
 #   maintainer/jail.sh <rw dir> [--ro <path>]... -- <command> [args]
 #
 # The command starts in <rw dir> with an empty environment except PATH, HOME=<rw dir>/.home,
-# TMPDIR=<rw dir>/.tmp, and CUDA_VISIBLE_DEVICES, XLA_PYTHON_CLIENT_PREALLOCATE and
-# XLA_PYTHON_CLIENT_MEM_FRACTION (each passed through when set).
+# TMPDIR=<rw dir>/.tmp, and CUDA_VISIBLE_DEVICES, XLA_PYTHON_CLIENT_PREALLOCATE,
+# XLA_PYTHON_CLIENT_MEM_FRACTION, OPENBLAS_NUM_THREADS and OMP_NUM_THREADS (each passed through when set).
+# OPENBLAS_NUM_THREADS (2026-12-29): without it OpenBLAS sizes its buffers to every core of a large host and aborts
+# with "too many memory regions" (Open Problems #428 on a host with many cores).
 set -euo pipefail
 rw=$(realpath "$1"); shift
 ro=()
@@ -19,6 +21,7 @@ while [[ ${1-} == --ro ]]; do ro+=("$(realpath "$2")"); shift 2; done
 exec env HIDE_HOME="$HOME" HIDE_USER="$(id -un)" HIDE_UID="$(id -u)" ${CUDA_VISIBLE_DEVICES+JAIL_CVD="$CUDA_VISIBLE_DEVICES"} \
   ${XLA_PYTHON_CLIENT_PREALLOCATE+JAIL_XPA="$XLA_PYTHON_CLIENT_PREALLOCATE"} \
   ${XLA_PYTHON_CLIENT_MEM_FRACTION+JAIL_XMF="$XLA_PYTHON_CLIENT_MEM_FRACTION"} \
+  ${OPENBLAS_NUM_THREADS+JAIL_OBT="$OPENBLAS_NUM_THREADS"} ${OMP_NUM_THREADS+JAIL_OMP="$OMP_NUM_THREADS"} \
   unshare -rmnpf --mount-proc bash -c '
 set -euo pipefail
 rw=$1; n=$2; shift 2; ro=("${@:1:$n}"); shift "$n"
@@ -37,5 +40,6 @@ mkdir -p "$rw/.home" "$rw/.tmp"
 cd "$rw"
 exec env -i PATH=/usr/local/bin:/usr/bin:/bin HOME="$rw/.home" TMPDIR="$rw/.tmp" \
   ${JAIL_CVD+CUDA_VISIBLE_DEVICES="$JAIL_CVD"} ${JAIL_XPA+XLA_PYTHON_CLIENT_PREALLOCATE="$JAIL_XPA"} \
-  ${JAIL_XMF+XLA_PYTHON_CLIENT_MEM_FRACTION="$JAIL_XMF"} "$@"
+  ${JAIL_XMF+XLA_PYTHON_CLIENT_MEM_FRACTION="$JAIL_XMF"} ${JAIL_OBT+OPENBLAS_NUM_THREADS="$JAIL_OBT"} \
+  ${JAIL_OMP+OMP_NUM_THREADS="$JAIL_OMP"} "$@"
 ' jail "$rw" "${#ro[@]}" "${ro[@]}" "$@"

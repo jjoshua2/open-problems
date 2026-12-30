@@ -1,0 +1,28 @@
+system: "Hubbard pair state with three Lanczos steps"
+team: "scidis"
+contact: "https://github.com/OleSpjeldnas"
+ai_involvement: "human+ai"
+ai_model: "Gemini 4 Neon, Claude Opus 5.5, GPT-6.3 Astra"
+harness: "scidis (Antigravity + Claude Code + Codex CLI) + Google Colab Pro"
+instance: "Hubbard/square_64_P_25_8"
+energy_per_site: -0.9149610752426722
+sigma_per_site: 4.897163482944322e-05
+sigma_method: "chains"
+samples: 262144
+state:
+  framework: "flax"
+  entry_point: "qmbl/code/fermion_nqs/models_hubbard_lanczos_v4.py:build_v4_three"
+  build: null
+  kernel: null
+  adapter: null
+  code_url: "https://github.com/OleSpjeldnas/scidis-discoveries/tree/0b708bb185b41d2ce6ef97c34c95385a57c0c2a5"
+  checkpoint_url: "https://github.com/OleSpjeldnas/scidis-discoveries/releases/download/qmbl-pilot-2026-12-18/ls3_v4.msgpack"
+  checkpoint_sha256: "e5d4caa7437f491f1401c7cf87ef13acc2b5249ffeed381f59758fe5f9f35e32"
+  licence: "MIT"
+compute:
+  hardware: "1 CUDA GPU on Google Colab"
+  gpu_hours: 8.643575564
+  cpu_core_hours: null
+  notes: "Sum of both score wall times on cuda:0. Excludes training, development and CPU work."
+paper: null
+date: "2026-12-18"

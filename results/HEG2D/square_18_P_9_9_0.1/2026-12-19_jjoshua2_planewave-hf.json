@@ -1,0 +1,63 @@
+{
+ "entry": "submissions/HEG2D/square_18_P_9_9_0.1/2026-12-19_jjoshua2_planewave-hf",
+ "instance_id": "HEG2D/square_18_P_9_9_0.1",
+ "system": "Plane-wave Hartree-Fock determinant (Devin)",
+ "team": "jjoshua2",
+ "ai_involvement": "ai",
+ "ai_model": "SWE-2.1 Max",
+ "harness": "Devin CLI",
+ "energy_per_site": 40.26911033725733,
+ "sigma_per_site": 0.012433127409952293,
+ "remeasured": {
+  "energy_per_site": 40.255423299374954,
+  "sigma_per_site": 0.011506480423829554,
+  "agreement_sigmas": 0.808
+ },
+ "measured": "2026-12-26",
+ "verifier": "op-verify 1 (qrec_verify v1.14.1)",
+ "target_at_measurement": null,
+ "gap_at_measurement": null,
+ "new_record_at_measurement": null,
+ "verified": true,
+ "flags": [],
+ "measurements": [
+  {
+   "seed": 3112939002,
+   "energy_per_site": 40.2534170064969,
+   "sigma_per_site": 0.014904042310795526,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 54.021878746999846,
+   "state_hash": "c4c97e87c903167b",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.1)"
+  },
+  {
+   "seed": 2070472780,
+   "energy_per_site": 40.25838359418676,
+   "sigma_per_site": 0.018103993751905682,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 54.61633353199977,
+   "state_hash": "c4c97e87c903167b",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.1)"
+  }
+ ],
+ "compute": {
+  "hardware": "CPU-only, 1-2 cores x86-64",
+  "gpu_hours": null,
+  "cpu_core_hours": 2,
+  "notes": "two independent 65536-sample verifier measurements per row"
+ },
+ "licence": "Apache-2.0",
+ "links": {
+  "code": "https://github.com/jjoshua2/qmbl-artifacts/tree/68555adfa58204176e6b44fda5df8758708e7ae8/heg-planewave",
+  "checkpoint": "https://github.com/jjoshua2/qmbl-artifacts/raw/68555adfa58204176e6b44fda5df8758708e7ae8/heg-planewave/params/HEG2D_square_18_P_9_9_0.1.npz",
+  "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/HEG2D_square_18_P_9_9_0.1_2026-12-19_jjoshua2_planewave-hf.npz",
+  "paper": null,
+  "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/86"
+ }
+}

@@ -91,7 +91,9 @@ if [[ $code_url =~ ^https://github\.com/([^/]+)/([^/]+)/tree/([0-9a-f]{7,40})(/(
   repo="https://github.com/${BASH_REMATCH[1]}/${BASH_REMATCH[2]}.git"; commit=${BASH_REMATCH[3]}
   sub=${BASH_REMATCH[5]%/}
   [[ /$sub/ == */../* ]] && { echo "code_url folder must not contain ..: $code_url" >&2; exit 2; }
-  [[ -d $work/code/.git ]] || git clone --quiet "$repo" "$work/code"
+  # blobless (2026-12-28): only the files of the commit are fetched, at the checkout; a full clone of a large
+  # repository (9 GB) filled a host's disk
+  [[ -d $work/code/.git ]] || git clone --quiet --filter=blob:none --no-checkout "$repo" "$work/code"
   git -C "$work/code" checkout --quiet "$commit"
   codedir=$work/code${sub:+/$sub}
   [[ -d $codedir ]] || { echo "no folder $sub at $commit" >&2; exit 2; }
@@ -118,11 +120,12 @@ if [[ ${SANDBOX:-1} == 1 ]]; then
 else
   jail=()
 fi
-runit() { "${jail[@]}" bash -c 'cd "$1" && shift && "$@"' _ "$codedir" "$@"; }
+# Unbuffered python (2026-12-26): a measurement the watchdog stops keeps everything it printed in the log.
+runit() { "${jail[@]}" bash -c 'cd "$1" && shift && export PYTHONUNBUFFERED=1 && "$@"' _ "$codedir" "$@"; }
 [[ -n $build ]] && runit bash -c "$build"
 for s in "${seeds[@]}"; do
   if [[ $framework == mps ]]; then
-    runit "$py" "$verifier/op_verify.py" mps-score --instance-file "$inst" --mps "$ckpt" --seed "$s" --out "$work/score_$s.json" || true
+    runit "$py" -u "$verifier/op_verify.py" mps-score --instance-file "$inst" --mps "$ckpt" --seed "$s" --out "$work/score_$s.json" || true
   else
     spec=$entry_point; [[ $framework != flax ]] && spec="$framework:$entry_point"
     args=(--instance-file "$inst" --state "$spec" "${params[@]}" --max-hours "$hours")
@@ -132,8 +135,8 @@ for s in "${seeds[@]}"; do
     if grep -q -- '"--progress"' "$verifier/op_verify.py"; then
       pf=$work/progress_$s.txt; rm -f "$pf"
       # its own process group, so that a stop reaches the jail and everything in it
-      setsid "${jail[@]}" bash -c 'cd "$1" && shift && "$@"' _ "$codedir" \
-        "$py" "$verifier/op_verify.py" score "${args[@]}" --seed "$s" --out "$work/score_$s.json" --progress "$pf" &
+      setsid "${jail[@]}" bash -c 'cd "$1" && shift && export PYTHONUNBUFFERED=1 && "$@"' _ "$codedir" \
+        "$py" -u "$verifier/op_verify.py" score "${args[@]}" --seed "$s" --out "$work/score_$s.json" --progress "$pf" &
       pid=$!; t0=$(date +%s); why=
       while kill -0 "$pid" 2>/dev/null; do
         sleep "${WATCHDOG_POLL:-60}"; kill -0 "$pid" 2>/dev/null || break
@@ -158,9 +161,9 @@ for s in "${seeds[@]}"; do
         exit 4
       fi
     else
-      runit "$py" "$verifier/op_verify.py" score "${args[@]}" --seed "$s" --out "$work/score_$s.json" || true
+      runit "$py" -u "$verifier/op_verify.py" score "${args[@]}" --seed "$s" --out "$work/score_$s.json" || true
     fi
   fi
 done
 if [[ -n ${SECOND_TO:-} ]]; then pair=("$SECOND_TO" "$work/score_${seeds[0]}.json"); else pair=("$work/score_${seeds[0]}.json" "$work/score_${seeds[1]}.json"); fi
-"$py" "$verifier/op_verify.py" combine --instance-file "$inst" "${pair[@]}" --out "$work/entry.json"
+PYTHONUNBUFFERED=1 "$py" -u "$verifier/op_verify.py" combine --instance-file "$inst" "${pair[@]}" --out "$work/entry.json"

@@ -1,0 +1,85 @@
+{
+ "entry": "submissions/tJ/square_64_P_h14_J0.2/2026-12-20_scidis_singlet-backflow",
+ "instance_id": "tJ/square_64_P_h14_J0.2",
+ "system": "Projected singlet backflow with spin exchange",
+ "team": "scidis",
+ "ai_involvement": "human+ai",
+ "ai_model": "Gemini 4 Neon, GPT-6.3 Astra",
+ "harness": "Codex CLI",
+ "energy_per_site": -0.6917087460187626,
+ "sigma_per_site": 0.000024510922222338145,
+ "remeasured": {
+  "energy_per_site": -0.6917252514269878,
+  "sigma_per_site": 0.000026479765230950836,
+  "agreement_sigmas": 0.457
+ },
+ "measured": "2026-12-28",
+ "verifier": "op-verify 1 (qrec_verify v1.14.1)",
+ "target_at_measurement": {
+  "energy_per_site": -0.6855,
+  "sigma_per_site": 0.0013,
+  "method": "Power-Lanczos",
+  "reference": "Shih, Chen & Lee, Revisit phase separation of the two-dimensional t-J model by the power-Lanczos method, J. Phys. Chem. Solids 62, 1797 (2001), doi:10.1016/S0022-3697(01)00112-3, arXiv:cond-mat/0104067"
+ },
+ "gap_at_measurement": -0.0090572516685086,
+ "new_record_at_measurement": true,
+ "verified": true,
+ "flags": [],
+ "measurements": [
+  {
+   "seed": 2031654185,
+   "energy_per_site": -0.6916744771035441,
+   "sigma_per_site": 0.000034431540530550145,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 994.6252778689959,
+   "state_hash": "b332462e764b0187",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.1)"
+  },
+  {
+   "seed": 1304992738,
+   "energy_per_site": -0.6917987553294115,
+   "sigma_per_site": 0.000041427581478954784,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 999.4369058629964,
+   "state_hash": "b332462e764b0187",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.1)"
+  }
+ ],
+ "compute": {
+  "hardware": "1 NVIDIA A100-SXM4-40GB on Google Colab",
+  "gpu_hours": 0.787854517,
+  "cpu_core_hours": null,
+  "notes": "Sum of both verifier score wall times on cuda:0. Excludes training, development and CPU work."
+ },
+ "licence": "MIT",
+ "links": {
+  "code": "https://github.com/OleSpjeldnas/scidis-discoveries/tree/0d5a5884a8385e6699b47e127bedb723a60a3ddc",
+  "checkpoint": "https://github.com/OleSpjeldnas/scidis-discoveries/releases/download/qmbl-wave4a-wave5-2026-12-20/tj64_h14_j02.msgpack",
+  "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/tJ_square_64_P_h14_J0.2_2026-12-20_scidis_singlet-backflow.msgpack",
+  "paper": null,
+  "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/108"
+ },
+ "second_measurement": {
+  "seed": 1360606525,
+  "energy_per_site": -0.6916554066524061,
+  "sigma_per_site": 0.00003498617898112699,
+  "status": "warn",
+  "qualified": true,
+  "n_samples": 131072,
+  "wall_s": 1983.1073463929933,
+  "state_hash": "b332462e764b0187",
+  "variant": "second",
+  "verifier": "op-verify 1 (qrec_verify v1.14.1)",
+  "measured": "2026-12-28",
+  "paired_with_seed": 2031654185,
+  "agreement_sigmas": 0.389,
+  "claim_ready": true,
+  "problems": []
+ }
+}

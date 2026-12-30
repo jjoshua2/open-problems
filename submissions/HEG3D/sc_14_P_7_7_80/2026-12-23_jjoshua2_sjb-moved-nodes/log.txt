@@ -1,0 +1,87 @@
+Command (each seed): op_verify.py score --instance-file sc_14_P_7_7_80.json --state jax:qmbl-heg3d-q01-moved-nodes/state.py:build --params params.npz --seed <seed> --min-samples 65536 --max-hours 4 --chunk-size 16
+Verifier commit 83528b6 (v1.14.3), CPU, two runs side by side with 2 cores each.
+
+[heg] HEG3D/sc_14_P_7_7_80: all-electron Gaussian Metropolis, 128 chains, 14 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 4.0 h; seed 3777243462
+[heg] burn-in 2000 moves, step 4.861 bohr, 289.8 s
+[score] E/electron -0.00950244 +- 5e-07 Ha, status warn, qualified True
+[heg] HEG3D/sc_14_P_7_7_80: all-electron Gaussian Metropolis, 128 chains, 14 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 4.0 h; seed 1844696390
+[heg] burn-in 2000 moves, step 4.942 bohr, 289.6 s
+[score] E/electron -0.00950221 +- 5e-07 Ha, status warn, qualified True
+
+Physics gates
+seed 3777243462: madelung pass; kinetic_paths pass; kinetic_estimators pass; continuity pass; gradient pass; compression pass; repeat pass; antisymmetry pass; twist pass
+seed 1844696390: madelung pass; kinetic_paths pass; kinetic_estimators pass; continuity pass; gradient pass; compression pass; repeat pass; antisymmetry pass; twist pass
+
+Statistical gates
+seed 3777243462: chains pass; rhat warn; ess pass; sigma_agreement pass; thermalisation pass; tails pass; acceptance pass; modes pass
+seed 1844696390: chains pass; rhat warn; ess pass; sigma_agreement pass; thermalisation pass; tails pass; acceptance pass; modes pass
+
+op_verify.py combine
+{
+ "instance_id": "HEG3D/sc_14_P_7_7_80",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "measurements": [
+  {
+   "seed": 3777243462,
+   "energy_per_site": -0.009502440229058249,
+   "sigma_per_site": 4.961652713897203e-07,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 5907.803839916,
+   "state_hash": "168de0177a9da535",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  },
+  {
+   "seed": 1844696390,
+   "energy_per_site": -0.009502210074440845,
+   "sigma_per_site": 5.022265356347666e-07,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 5892.816393091,
+   "state_hash": "168de0177a9da535",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "first"
+ ],
+ "second_sampler": false,
+ "agreement_sigmas": 0.3260060638908606,
+ "energy_per_site": -0.00950232654897309,
+ "sigma_per_site": 3.5296529379265416e-07,
+ "energy_total": -0.13303257168562324,
+ "sigma_total": 4.941514113097158e-06,
+ "target": {
+  "energy_per_site": -0.00925831,
+  "sigma_per_site": 4.4530000000000005e-07,
+  "method": "VMC",
+  "reference": "patunz, https://github.com/patunz/qmbl-heg2d @ 7ea9812, QMBL: Open Problems entry 2026-12-09_patunz_sjb (unpublished, https://github.com/quantum-many-body-leaderboard/open-problems/pull/7)"
+ },
+ "gap": -0.026356489356382413,
+ "new_record": true,
+ "below_estimates": [
+  {
+   "energy_per_site": -0.008040303386785715,
+   "bound_type": "extrapolated",
+   "method": "CCD"
+  }
+ ],
+ "problems": [],
+ "verified": true,
+ "claim_ready": false
+}
+
+op_verify.py logpsi-check
+{
+ "n": 32,
+ "max_abs_dlog_abs": 4.938272013532696e-13,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
