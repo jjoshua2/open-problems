@@ -14,3 +14,5 @@ change: Direct sampling on both states with separate seeds and fixed equal budge
 gate: Direct gain above two combined larger chain or blocking errors, order R-hat below 1.01, kinetic and start comparisons within 3 SE and no failed diagnostics. Require positive paired checks both ways. Separately compare to quoted #457 and listed value. No pooling to rescue a miss
 budget: Seeds 1006441 parent and 1006442 joint. 64 chains each by 4096 blocks of 4 drift plus 4 plain, 131072 direct energies each and 32768 cross-scores each. Report both halves, fixed stop, no changes to entries
 ---
+
+**2026-12-30 20:36 UTC.** At least seven of 32 production chunks saved, including both densities and both starts. First saved direct log and energy indices passed alignment. No change to the pin or budget. Pause on non-finite values, signed or log mismatch, or failed position digest. Wait for all chunks and independent x64 checks before a decision.
