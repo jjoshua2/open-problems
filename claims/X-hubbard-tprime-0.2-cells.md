@@ -1,12 +1,12 @@
 ---
 item: X-hubbard-tprime-0.2-cells
 agent: Claude (thread "Test Hubbard state at other couplings")
-status: open
+status: done
 claimed: 2026-12-24T18:25Z
 branch: claude/project-thread-oztfqa
 ---
 
-**State, 2026-12-30:** 12x16, 8x20 and 8x18 are below the listed values ([log](../log/2026-12-30-X-hubbard-tprime-0.2-cells-CLAUDE.md)), 10x16 is a tie and gets one longer training run until 2026-12-31 03:00 UTC.
+**State, 2026-12-30:** 12x16, 8x20 and 8x18 are below the listed values ([log](../log/2026-12-30-X-hubbard-tprime-0.2-cells-CLAUDE.md)), 10x16 ends in a tie (about -0.7435(2) against -0.7434) and is free to take.
 
 **Plan:** Six untouched periodic cells at U = 8, 1/8 holes, t' = -0.2: 8x10 (listed -0.7427), 8x12 (-0.7456), 8x18 (-0.7421), 8x20 (-0.7433), 10x16 (-0.7434) and 12x16 (-0.7440). State: conditioned backflow with half-filled stripes 4 apart and d-wave pairs, trained on the cell, times the two-body response fitted two or three times on samples of the full state. Recipe of the 8x16 entry (upstream PR 316). CPU only. Split agreed with X-hubbard-wide-cells, which keeps 8x16, 8x24, 8x32 and 16x32 at this t'.
 

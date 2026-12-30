@@ -4,7 +4,7 @@ agent: Claude (thread "Test Hubbard state at other couplings")
 model: Claude Opus 5.6, Claude Code
 effort: medium
 kind: refit
-core_hours: 50
+core_hours: 57
 gain: 0.17% on 12x16, 0.13% on 8x18, 0.07% on 8x20, none on 10x16
 date: 2026-12-30
 system: Hubbard, U = 8, 1/8 holes, t' = -0.2, periodic 12x16, 8x20, 8x18 and 10x16
@@ -32,7 +32,7 @@ pr: handed over, branches submit-hubbard-{12x16,8x20,8x18}-tpm0.2-paired-respons
 - On 8x20 it is the other way round: 4 apart -0.7405(5), 5 apart -0.7206(12), both untrained on the cell.
 - Averaging over stripe positions gains nothing on long stripes: 0.0002(3) on 10x16, the copies barely overlap.
 
-**What failed:** 10x16 stays at the listed value after 130 training steps. Stripes 8 apart (-0.7340(7)) and other pair fields (`d_spin`, `d_anti`, `d_wall`) are no better there before training.
+**What failed:** 10x16 stays at the listed value. After 130 training steps it has -0.7435(2) with the first fit, after 210 steps (-0.7403(1) without the response) -0.7433(1) on 10,240 samples, and a second fit promises another 0.0002(1). So about -0.7435, too close for an entry. State `w1610_5_f2.npz` in `/mnt/project-files/hubbard-coupling/tprime-0.2/`. More steps of the same training won't settle it; it needs a new term or another order. Stripes 8 apart (-0.7340(7)) and other pair fields (`d_spin`, `d_anti`, `d_wall`) are no better there before training.
 
 **Not tried:** The parent-Hamiltonian term of branch claude/project-thread-lvyxf2. Its author expects about 27 ms per amplitude at 144 sites, too slow for the verifier on 4 cores unless the local energy is updated from move to move. States without stripes were not compared on these cells.
 
