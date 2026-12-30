@@ -6,6 +6,17 @@ Two inventories answer different questions. The **32 experiment summaries** grou
 
 ## The 32 flags
 
+**December 30 retrospective at [85d9b53a](https://github.com/jjoshua2/open-problems/tree/85d9b53a177b697b99089a5bbabbc898ce6d6fce).**
+[E-465](../../log/2026-12-25-X-tj-6x16-sampled-Claude.md) moved from
+one accelerated run to two. The [archived cards and contraction](https://github.com/jjoshua2/open-problems/tree/c8d48c22ae427a7ec625136444b754f6eaec7784/research/tj-cylinder-mps/logs)
+agree with the updated summary. The first and second samplers used 601
+and 602, both after 256 burn sweeps, both with 131,072 samples and
+state tag `9e1dd5ba171278e2`. Every measurement field in the combined
+report matches its card. Both warn on tails (2.76 and 2.92). The
+combined −0.54747536 per site is 1.97 nominal errors above the archived
+contraction at −0.54749477. The state used a compiled implementation
+and the warm-up fix. No new independent run was made for this review.
+
 **December 30 retrospective at [7daa6103](https://github.com/jjoshua2/open-problems/tree/7daa61031e898790158a372739431e0e563a907b).**
 The [two source edits](reviews.csv) across the 98 logs add no independent measurements.
 [E-293](../../log/2026-12-24-X-q15-checks-232-274-CLAUDE.md) released four
@@ -28,9 +39,9 @@ The [source inventory](sources.csv) records 98 distinct logs across 99 citations
 
 | Evidence at review | Summaries | IDs |
 |---|---:|---|
-| Two accelerated runs on the reported main comparisons | 14 | E-290, 291, 292, 367, 369, 378, 380, 395, 417, 418, 419, 429, 430, 439 |
+| Two accelerated runs on the reported main comparisons | 15 | E-290, 291, 292, 367, 369, 378, 380, 395, 417, 418, 419, 429, 430, 439, 465 |
 | Different coverage by cell, state or run | 7 | E-293, 382, 420, 428, 443, 445 and V-137 |
-| One accelerated run | 3 | E-436, 465, 473 |
+| One accelerated run | 2 | E-436, 473 |
 | One full local verifier run per cell | 2 | E-269, 442 |
 | Both samplers, patched burn-in | 1 | E-398 |
 | First sampler twice | 1 | E-402 |

@@ -10,6 +10,10 @@ small. Each comparison uses the same positions for both states. No
 evaluation samples were trimmed. These are paired research estimates.
 Neither submission was edited.
 
+**Follow-up.** The [longer BCC pilot](../gas-order/README.md#bcc-64)
+and [robust FCC fit](../gas-order/README.md#fcc-136) test the proposals
+below. The original budgets and decisions on this page are unchanged.
+
 ## BCC 64
 
 **At rs 100, the new round showed a small gain in both tests. Neither

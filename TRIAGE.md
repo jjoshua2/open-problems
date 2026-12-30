@@ -5,12 +5,14 @@ before reusing a failure. [Test the local FCC binary](audit/gas-transfer/COMPILE
 Read the [fresh E-436 test](audit/bcc64/README.md) and the
 [controlled transfer](audit/gas-transfer/README.md). Keep the full BCC 64
 round at rs 80 and check absolute tails. Park the single linear order step.
-At rs 100 the [joint refit and independent check](audit/gas-refit/README.md#bcc-64)
-both favored the new round but missed the declared threshold. Keep the
-weights. Investigate settling by start and lattice order before another run.
-For E-437 the [constrained FCC 136 fit](audit/gas-refit/README.md#fcc-136)
-passed the kinetic checks, but rare events dominated its energy comparison.
-Test influence on separate training folds before spending a larger bank.
+At rs 100 keep the [joint fit](audit/gas-refit/README.md#bcc-64) frozen.
+The [longer pilot](audit/gas-order/README.md#bcc-64) found order correlation
+over about 7.5 blocks. Keep both starts and the full mixed warm-up.
+Plan for enough independent chains per group and budget by the blocking error.
+For E-437 use the [bounded FCC solve](audit/gas-refit/README.md#fcc-136).
+The [robust update](audit/gas-order/README.md#fcc-136) stabilized the direction
+but gave no clear gain. Before spending a larger bank, test whether extreme
+weighted energy contributions cluster near warm-up on independent pilots.
 
 Search successful experiments for abandoned variants.
 The similarly named capped and pair-motion F entries have different implementations.
