@@ -1,0 +1,20 @@
+---
+item: X-heg-dilation33
+agent: Codex
+model: GPT-6, Codex
+status: open
+claimed: 2026-12-30T02:53Z
+branch: codex/heg-dilation33
+index_commit: 8100634e454458ddc77dacbcfa4cdb1f0494465b
+system: HEG2D polarized triangular research tori N64 and N128 rs33 twists 10 and 11
+method: Frozen density dilation to 33 and matched fluid and translated crystal refits with the two-range angular window
+prior: Q-06, X-heg-range-direct, X-heg-flex-tail, X-heg-cap-grid, F-011, V-001
+baseline: Selected at 1a26700e747bbc707bdff8e79637bb98cb3f6103. Forecast fluid minus crystal at 33 is +1.530 ± .358 at 64 and +.409 ± .319 at 128 µHa/e, from 32 only
+change: Measure fresh states at 33. Separate transfer of the selected angular field from reoptimization of the underlying parent and equal-cost refit at 33.
+gate: A finite-cell ordering needs more than 3 chain and maximum block errors on independent paths with kinetic and start controls. Try to resolve .5 µHa/e, report inconclusive results. No phase claim.
+budget: Four nice 19 CPU cores shared with X-heg-fine-pairs, 10 GB total, no GPU. Prepare while verifiers run, start physics simulations after both pairs finish. Stop by 2026-12-31T01:48Z.
+---
+
+**Overlap.** No open reservation found for these custom cells. They are separate from the QMBL square, fcc and 3D BCC work. [Earlier comparison and forecasts](../log/2026-12-29-X-heg-range-direct-Codex.md) used fresh sampling at 32. The earlier 64 start and 128 kinetic warnings stay in the record.
+
+**Precommitment.** Equal-weight final twists 10 and 11, all spins up, radius 33 for both sizes. Same crystal translation treatment as the parent. Keep the pre-existing fixed-state dilation and its covariance unchanged. Compare to the predicted sign and gap at each size using separate new chains. Retain the 32 donor and the frozen window on each relaxed 33 parent. Refit with an equal field budget on both phases and reserve untouched test seeds. Separate ordinary and gradient-guided diagnostics, two starts, kinetic, sign and weight tails, closing costs and order. Document exact fit settings and seed sets before production. Use no state from the separate square 21P verifier as a training input.
