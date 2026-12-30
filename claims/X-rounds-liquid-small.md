@@ -22,3 +22,5 @@ budget: 4 CPU cores, about 15 minutes of training and own sampling per cell, sto
 **2026-12-30T23:55Z.** 27 electrons in 3D: rs 5 passes both accelerated runs, -66566.2 ± 2.2 (13.9 below listed). At rs 10 the two accelerated runs disagree, -52615.21 ± 1.25 (seed 330417) and -52609.17 ± 1.34 (seed 905128), 3.3 errors, so that pair is not verified. A long sample of our own afterwards gives -52613.22 ± 0.88. 2D 21 electrons at rs 20 ties with #345. rs 30 in 3D is released, not started.
 
 **Fixed before the run:** one fresh pair of the frozen rs 10 weights (params.npz SHA-256 ba27da514a1033298ee509e6a110264ad077e036ccb15c6361441033f7bafbe2) with the unmodified research verifier, `verify.py pair --plain`, seeds 556031 and 208447, full budget. It is the only repeat. The entry needs this pair to pass by itself, and its text reports the failed pair and all four energies. If it fails, the cell stays a lead.
+
+**2026-12-30T23:59Z.** rs 30 in 3D is taken back: it trains at low priority beside the fresh pair.
