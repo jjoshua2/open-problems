@@ -1,0 +1,36 @@
+{
+  "run_status": "HighsStatus.kWarning",
+  "model_status": "HighsModelStatus.kUnknown",
+  "model_message": "Unknown",
+  "counters": {
+    "ipm_iteration_count": 98,
+    "simplex_iteration_count": 0,
+    "crossover_iteration_count": 0
+  },
+  "fallback": [],
+  "options": {
+    "solver": "(<HighsStatus.kOk: 0>, 'ipm')",
+    "run_crossover": "(<HighsStatus.kOk: 0>, 'off')",
+    "simplex_iteration_limit": "(<HighsStatus.kOk: 0>, 0)",
+    "presolve": "(<HighsStatus.kOk: 0>, 'on')",
+    "primal_feasibility_tolerance": "(<HighsStatus.kOk: 0>, 1e-08)",
+    "dual_feasibility_tolerance": "(<HighsStatus.kOk: 0>, 1e-08)",
+    "ipm_optimality_tolerance": "(<HighsStatus.kOk: 0>, 1e-09)",
+    "threads": "(<HighsStatus.kOk: 0>, 2)",
+    "output_flag": "(<HighsStatus.kOk: 0>, True)",
+    "log_to_console": "(<HighsStatus.kOk: 0>, True)",
+    "time_limit": "(<HighsStatus.kOk: 0>, 1709.5369621110003)"
+  },
+  "guard": true,
+  "seconds": 58.406971529002476,
+  "peak_rss_kib": 456256,
+  "value_valid": true,
+  "dual_valid": true,
+  "col_length": 7343,
+  "finite": true,
+  "gamma": 0.0,
+  "min_c": 0.4740782966412029,
+  "max_c": 617139.1069585895,
+  "q_min": 521254599633,
+  "q_max": 678551624056265728
+}

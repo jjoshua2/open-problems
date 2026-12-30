@@ -1,0 +1,10 @@
+option readbacks {'solver': 'ipm', 'run_crossover': 'off', 'simplex_iteration_limit': 0, 'presolve': 'on', 'primal_feasibility_tolerance': 1e-08, 'dual_feasibility_tolerance': 1e-08, 'ipm_optimality_tolerance': 1e-09, 'threads': 2, 'output_flag': True, 'log_to_console': True, 'time_limit': 1709.4656106549955}
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Traceback (most recent call last):
+  File "/tmp/p36_cone_direct/lp-direct.py", line 50, in <module>
+    assert h.passModel(lp)==ok
+           ^^^^^^^^^^^^^^^
+  File "/tmp/p36_cone_direct/lp-direct.py", line 38, in cb
+    inp.user_interrupt=True
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'user_interrupt'

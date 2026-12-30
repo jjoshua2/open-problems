@@ -1,0 +1,6 @@
+MOTIFS 429 tuples 8304 masks 365217536 direct tests 12129340416 implied author subset increments 758083776 sigs 149
+ALL_LOCAL_MAXIMA_EXACT 365217536 tests 12129340416 cells 210753 elapsed 2.74587 rss 3200
+FULL_CSR_MATCH rows 69534 cols 7343 histogram_nnz 5928790 nnz 5995992 maxrow 151 elapsed 4.40064 rss 53260
+PROFILE q0 3407334742154 required 1099511627776 normalized 0 magnitude_bounds 1 min 521254599633 max 678551624056265728
+EXACT rows 54964 negative 3347 zero 0 terms 8840930 min -3384342300746981149788 max 11725342208041248704372 argmin 0 hist 0 0 0 0 5 4 4 4 1 elapsed 4.57878 rss 53260
+SCOPED_NONWIN: normalization failure plus exact negative margins; no new solver

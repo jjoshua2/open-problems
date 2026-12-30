@@ -1,0 +1,4 @@
+frozen full vector finite 7343 all 57 ties-away exact gamma 0.0 q min/max 521254599633 678551624056265728
+normalization FAIL returned c_-28 exact 436138846995745/140737488355328 q0 3407334742154 required 1099511627776 delta 2307823114378
+solver guard matches 98 IPM, zero simplex/crossover, Unknown warning, no fallback
+monitor elapsed 59.167454021000594 peak group KiB 458176 min host available KiB 3493860

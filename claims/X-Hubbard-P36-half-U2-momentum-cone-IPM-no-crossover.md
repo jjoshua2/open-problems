@@ -2,7 +2,7 @@
 item: X-Hubbard-P36-half-U2-momentum-cone-IPM-no-crossover
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T13:14Z
 branch: research-index
 index_commit: 1b00f76e16bb1ad72258938fa40f1288150865b8
@@ -16,3 +16,5 @@ budget: 2CPU/30min/3GiB own group and aggregate headroom guard, stop or wait if 
 ---
 
 Fresh actual preclaim audit e41ffd36f0ed426ce4f8ceac61a59638680816634d401d8b14f01e1e5cf71f75 clean; original fixed structure independently verified. This is a separately reserved solver-only repair, same mathematical target, not a new physical experiment or retrospective candidate.
+
+Sole IPM guard PASS, frozen q normalization FAIL and 3347 exact negative row margins; no lower change. Independent exact scoped candidate NONWIN confirmed. See research/hubbard-P36-half-U2-no-crossover-nonwin/RESULT.md.
