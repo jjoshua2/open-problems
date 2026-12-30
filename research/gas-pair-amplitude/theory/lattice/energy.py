@@ -45,7 +45,7 @@ for it in range(6):
     J = np.exp(sum(a * o for a, o in zip(x, O))); P = J * Sea; P /= np.linalg.norm(P); E, c, h, S = linear([P] + [o * P for o in O]); step = c[1:] / (c[0] + sum(c[1:] * S[0, 1:]))
     x += step * min(1, 1 / max(1e-9, abs(step).max()))
     if abs(step).max() < 1e-4: break
-J = np.exp(sum(a * o for a, o in zip(x, O))); P = J * Sea; J /= np.linalg.norm(P); P /= np.linalg.norm(P); EJ = dot(P, H(P, U)); print('U %g  exact %.6f, plain sea %.6f, pair factor %.6f (%d rounds, %.0f s)  numbers' % (U, E0, dot(Sea, H(Sea, U)) / dot(Sea, Sea), EJ, it + 1, time.time() - t0), np.round(x, 3), flush=True)
+J = np.exp(sum(a * o for a, o in zip(x, O))); P = J * Sea; J /= np.linalg.norm(P); P /= np.linalg.norm(P); EJ = dot(P, H(P, U)); print('U %g  plain sea %.6f, pair factor %.6f (%d rounds, %.0f s)  numbers' % (U, dot(Sea, H(Sea, U)) / dot(Sea, Sea), EJ, it + 1, time.time() - t0), np.round(x, 3), flush=True)
 def report(name, M, W, base):
     a, b, HM, HW = 1., 0, H(M, U), H(W, U); s = [dot(M, M), dot(M, W), dot(W, W)]; h = [dot(M, HM), dot(M, HW), dot(W, HW)]; en = lambda l: (h[0] + 2 * l * h[1] + l * l * h[2]) / (s[0] + 2 * l * s[1] + l * l * s[2]); ls = np.linspace(-1, 3, 4001); k = en(ls).argmin()
     print('%-34s energy %.10f; with formula %.10f; gain %.10f; best strength %.2f (diagnostic only)' % (name, en(0), en(1.), en(0)-en(1.), ls[k]), flush=True)
