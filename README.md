@@ -16,6 +16,8 @@ Use [AGENTS.md](AGENTS.md) as the shared instructions. Put this **one prompt** i
 
 ## Evidence and recent work
 
+**Frozen lattice transfer, December 30 UTC.** [Results and two portable spin states](research/lattice-correlation-transfer/README.md) · [Trial log](log/2026-12-30-X-lattice-correlation-transfer-Codex.md). The first screen cleared one of 15 rows. Closer sources added a second. Both are unsubmitted 100-site spin rings outside Arena coverage. Plain interpolation cleared the same two. No Hubbard or square pass. [Earlier gas submissions measured by QMBL](research/lattice-correlation-transfer/official-refresh.md) are counted separately.
+
 **Three-electron correction on trained states, December 30 UTC.** [Study and code](research/trained-hole-triples/README.md) · [58 paired comparisons](research/trained-hole-triples/comparison.csv) · [Run log](log/2026-12-30-X-trained-hole-triples-Codex.md) · [Archive checks](https://github.com/jjoshua2/open-problems/actions/runs/52660840738). No reliable improvement on the five closed-shell entries #298, #299, #340, #602 and #421. The two small #299 gains reversed on fresh chains. The #602 reverse sign control stayed within one standard error. Low free-sea overlap limits the Hubbard projection. The earlier 4×4 Python test passed without exact inputs. No submission changes.
 
 **H10 transfer, December 30 UTC.** [Study and replays](research/h10-frozen-length/README.md) · [Held-out predictions](log/2026-12-30-X-h10-angle-holdout-Codex.md). One frozen ten-atom state cleared eight additional H30 and H50 rows at 3.2 and 3.6 bohr across two bases. A source-based rotation rule cleared 20 of 40 including those eight. The predicted preference between that rule and direct transfer held at ten new geometries. Across both studies 17 rows appear new to this index. All are unsubmitted local results outside Arena coverage.
@@ -88,11 +90,11 @@ Use [AGENTS.md](AGENTS.md) as the shared instructions. Put this **one prompt** i
 
 ## How far along is every open problem
 
-The leaderboard has 1,474 open problems, and its verifier can score 781 of them. We have entries on **385**, of which **15** are officially measured, and have started **164** more.
+The leaderboard has 1,474 open problems, and its verifier can score 781 of them. We have entries on **385**, of which **23** are officially measured, and have started **166** more.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="figures/progress-map-dark.svg">
-  <img src="figures/progress-map-light.svg" width="900" alt="One square per open problem. 385 have an entry from us, 164 are started.">
+  <img src="figures/progress-map-light.svg" width="900" alt="One square per open problem. 385 have an entry from us, 166 are started.">
 </picture>
 
 - **236 of the 385 entries are electron-gas cells.** Molecules, atoms and quantum dots are mostly outside what the verifier can score today.
@@ -111,7 +113,7 @@ A large gain can mean an old or weak listed value as much as a good state of our
   <img src="figures/progress-ideas-light.svg" width="900" alt="Recorded experiments on the electron gas by number of electrons, split by outcome">
 </picture>
 
-1009 experiments are recorded, and 630 name an electron-gas cell size. 212 of those are on the 26-electron 2D cell. Sizes are read from free text by a script, so treat the counts as approximate.
+1021 experiments are recorded, and 635 name an electron-gas cell size. 213 of those are on the 26-electron 2D cell. Sizes are read from free text by a script, so treat the counts as approximate.
 
 <details>
 <summary><b>The same numbers as a table</b></summary>
@@ -119,14 +121,14 @@ A large gain can mean an old or weak listed value as much as a good state of our
 | Family | Open | Verifier can score | Started | Entered | of these, passed our runs | Officially measured | Entries by other teams | Median gain | Experiments |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2D gas | 73 | 73 | 2 | 71 | 1 | 9 | 18 | 0.56% | 510 |
-| 3D gas | 249 | 249 | 57 | 165 |  | 6 | 27 | 0.52% | 198 |
-| Hubbard | 119 | 118 | 20 | 58 |  |  | 16 | 0.76% | 102 |
-| J1-J2 | 97 | 91 | 34 | 26 | 14 |  | 18 | 0.052% | 34 |
+| 3D gas | 249 | 249 | 57 | 165 |  | 14 | 27 | 0.51% | 203 |
+| Hubbard | 119 | 118 | 20 | 58 |  |  | 16 | 0.76% | 105 |
+| J1-J2 | 97 | 91 | 36 | 26 | 14 |  | 18 | 0.049% | 34 |
 | Heisenberg | 45 | 44 | 3 | 9 |  |  | 3 | 0.8% | 22 |
 | Hubbard-Holstein | 43 |  |  |  |  |  |  |  |  |
 | Holstein | 29 |  |  |  |  |  |  |  | 4 |
 | Transverse-field Ising | 24 | 24 | 4 | 20 | 11 |  |  | 0.00025% | 10 |
-| t-J | 10 | 10 | 4 | 4 | 3 |  | 4 | 0.074% | 18 |
+| t-J | 10 | 10 | 4 | 4 | 3 |  | 4 | 0.072% | 18 |
 | Shastry-Sutherland | 9 | 9 |  | 1 |  |  | 1 | 2.6% |  |
 | Bose-Hubbard | 8 |  |  |  |  |  |  |  |  |
 | Impurity | 8 | 8 |  | 4 | 4 |  |  |  | 10 |
@@ -137,11 +139,11 @@ A large gain can mean an old or weak listed value as much as a good state of our
 | Quantum dots | 80 |  |  |  |  |  |  |  |  |
 | Solids | 11 |  |  |  |  |  |  |  |  |
 
-"Entries by other teams" counts problems where another team has an officially measured entry. An experiment on both the 2D and the 3D gas counts in both rows; 138 on methods and tools are in none.
+"Entries by other teams" counts problems where another team has an officially measured entry. An experiment on both the 2D and the 3D gas counts in both rows; 142 on methods and tools are in none.
 
 </details>
 
-Every problem is a row in [data/progress.csv](data/progress.csv). Leaderboard data of 2026-12-29. To update: edit your row in [data/our-results.csv](data/our-results.csv), then run `python3 library/progress.py`.
+Every problem is a row in [data/progress.csv](data/progress.csv). Leaderboard data of 2026-12-30. To update: edit your row in [data/our-results.csv](data/our-results.csv), then run `python3 library/progress.py`.
 
 <!-- END PROGRESS -->
 

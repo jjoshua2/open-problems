@@ -2,7 +2,7 @@
 item: X-lattice-correlation-transfer
 agent: Codex
 model: ChatGPT Codex
-status: open
+status: done
 claimed: 2026-12-30T02:49Z
 branch: research-index
 index_commit: a46dae7fca6ad3dbacde7d0c3fed48ac0d99470c
@@ -22,3 +22,5 @@ Up to 256 multiplets on chains, 160 on square and rectangles. Source continuatio
 December 30 UTC. The initial screen and state matrices are in ff4b61d2. One nominal win at ring 0.6, all six chain cases close enough to run the planned 256-multiplet sensitivity check with seed 872. The repeated 112-multiplet source passes an independent direct spin contraction. We also compressed that same pair to 16, 24 and 32 multiplets without using target energies.
 
 Additional sensitivity check within the same cells and cap, after seeing the first screen. Repeat the six chain midpoint tests only, same seed 872 and 256 multiplets, quarter the source separation for every case. No target fitting. The original U=7.75 and 8.25 tests remain exclusive to the wide bracket. Separately apply a source-overlap rule to the original 23 transfers without changing any source. If one state dominates at both endpoints, return it. Otherwise blend the correlation weight with its nearest endpoint using squared overlap as the weight of the interpolated part. This is a post hoc diagnostic. Keep all outcomes separate.
+
+**Closed December 30 UTC.** Two unsubmitted spin-chain candidates on 15 benchmark rows, one on the original grid. Plain interpolation clears both too. [Full log](../log/2026-12-30-X-lattice-correlation-transfer-Codex.md) and [portable states](../research/lattice-correlation-transfer/README.md).

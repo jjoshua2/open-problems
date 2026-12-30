@@ -23,10 +23,10 @@
 <path d="M850 94L850 436" stroke="#303030" stroke-width="1"/>
 <text x="850" y="454" font-size="12" fill="#9c9c9c" text-anchor="middle" font-weight="400">250</text>
 <text x="16" y="113" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">26 electrons, 2D</text>
-<rect x="190" y="101" width="198.64" height="16" rx="0" fill="#338ced"/>
-<rect x="390.64" y="101" width="182.8" height="16" rx="0" fill="#5c5c5c"/>
-<path d="M575.44 101h170.24a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-170.24z" fill="#e76624"/>
-<text x="756.68" y="113" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">212</text>
+<rect x="190" y="101" width="201.28" height="16" rx="0" fill="#338ced"/>
+<rect x="393.28" y="101" width="182.8" height="16" rx="0" fill="#5c5c5c"/>
+<path d="M578.08 101h170.24a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-170.24z" fill="#e76624"/>
+<text x="759.32" y="113" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">213</text>
 <text x="16" y="137" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">74 electrons, 2D</text>
 <rect x="190" y="125" width="79.84" height="16" rx="0" fill="#338ced"/>
 <rect x="271.84" y="125" width="58.72" height="16" rx="0" fill="#5c5c5c"/>
@@ -42,8 +42,8 @@
 <text x="16" y="185" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">14 electrons, 3D</text>
 <rect x="190" y="173" width="82.48" height="16" rx="0" fill="#338ced"/>
 <rect x="274.48" y="173" width="71.92" height="16" rx="0" fill="#5c5c5c"/>
-<path d="M348.4 173h43.52a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-43.52z" fill="#e76624"/>
-<text x="402.92" y="185" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">78</text>
+<path d="M348.4 173h46.16a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-46.16z" fill="#e76624"/>
+<text x="405.56" y="185" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">79</text>
 <text x="16" y="209" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">37 electrons, 2D</text>
 <rect x="190" y="197" width="56.08" height="16" rx="0" fill="#338ced"/>
 <rect x="248.08" y="197" width="56.08" height="16" rx="0" fill="#5c5c5c"/>
@@ -92,9 +92,9 @@
 <rect x="211.12" y="389" width="13.84" height="16" rx="0" fill="#5c5c5c"/>
 <path d="M226.96 389h17.12a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-17.12z" fill="#e76624"/>
 <text x="255.08" y="401" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">22</text>
-<text x="16" y="425" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">29 electrons, 2D</text>
-<rect x="190" y="413" width="13.84" height="16" rx="0" fill="#338ced"/>
-<rect x="205.84" y="413" width="21.76" height="16" rx="0" fill="#5c5c5c"/>
-<path d="M229.6 413h6.56a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-6.56z" fill="#e76624"/>
-<text x="247.16" y="425" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">19</text>
+<text x="16" y="425" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">64 electrons, 3D</text>
+<rect x="190" y="413" width="21.76" height="16" rx="0" fill="#338ced"/>
+<rect x="213.76" y="413" width="21.76" height="16" rx="0" fill="#5c5c5c"/>
+<path d="M237.52 413h1.28a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-1.28z" fill="#e76624"/>
+<text x="249.8" y="425" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">20</text>
 </svg>
