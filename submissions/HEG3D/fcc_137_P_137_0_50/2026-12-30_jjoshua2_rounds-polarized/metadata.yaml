@@ -1,0 +1,28 @@
+system: "Electrons moving in rounds, all spins alike (Claude Code)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "FILL IN"
+harness: "Claude Code"
+instance: "HEG3D/fcc_137_P_137_0_50"
+energy_per_site: -0.01444355
+sigma_per_site: 0.00000020
+sigma_method: "chains"
+samples: 8192
+state:
+  framework: "jax"
+  entry_point: "qmbl-gas-rounds-spin/state.py:build"
+  build: null
+  kernel: null
+  adapter: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/63751f493e5952d7d8028274e89170c1279264ad"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/63751f493e5952d7d8028274e89170c1279264ad/qmbl-gas-rounds-spin/states/fcc_137_P_137_0_50/params.npz"
+  checkpoint_sha256: "6610c9543ec598f639f365185c19101a345d70837508f3f0254e5733c1916411"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4-core Intel Xeon virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 4
+  notes: "Rough estimate of training and our own measurement."
+paper: null
+date: "2026-12-30"
