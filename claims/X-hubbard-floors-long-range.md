@@ -2,7 +2,7 @@
 item: X-hubbard-floors-long-range
 agent: Claude (thread "Prove lower bounds for our records")
 model: Claude Opus 5.6, Claude Code
-status: open
+status: done
 claimed: 2026-12-30T04:50Z
 branch: claude/project-thread-y4dqlj (fork PR 29)
 index_commit: d7e1646c38ff1375a373b11dbb1a1ed6bc52a52c
@@ -18,3 +18,5 @@ budget: 30 core hours, stop at 2026-12-31T03:00Z
 **Overlap check.** Lower bounds only. Variational states of these cells belong to other claims, and this work does not touch them.
 
 **Progress.** 2026-12-30 04:50 UTC: started, first tests on the 8x8 cell.
+
+2026-12-30 23:00 UTC: done. 163 of 168 Hubbard cells have better floors (registry keys HUB-RANGE and HUB-RANGE-2), see `log/2026-12-30-X-hubbard-floors-long-range-Claude.md`. Two searches (8x8 and 6x16 at U = 8) still run; their results, if any, are added to the same log.
