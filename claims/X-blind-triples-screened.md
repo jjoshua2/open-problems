@@ -8,7 +8,7 @@ method: finite-momentum screened pair product triples with crossed momentum dot 
 prior: E-435, X-blind-triples-orbits leading unscreened test and 18-electron rs 2 loss
 baseline: 3fc4f585c80a5e330a2870c5ae908db4815f8623 gas.js doubles and the disconnected product built from those same amplitudes
 branch: research-index
-status: open
+status: done
 claimed: 2026-12-30T00:42Z
 change: evaluate the explicit screened connected part of PR 21 motion.py over a finite set of determinant triples. Direct opposite-spin doubles define the common pair kernel before exchange.
 gate: unit term lowers the product-only state by >1e-7 Ha/e. Also report versus doubles and reverse sign. Separate sensitivity at larger 14-electron cutoff. Compare bars at three quoted errors plus 1e-7.
@@ -22,3 +22,5 @@ budget: one run per cell and cutoff, max 800 CPU seconds total. No energy select
 **Progress.** GitHub-only refresh. No shell. Binary64 standalone calculation.
 
 **2026-12-30 00:44 UTC amendment.** The 54-electron shell at gap 4 contains zero triples. The positivity assertion stopped that run. The 50-electron shell at gap 6 has only 64 triples and misses the gate. Preserve both. For a populated 54-electron check increase the gap once to 8 with the original radius, no other changes. This is a recovery from an empty sector. Run the leading approximation on this same space for attribution. Do not replace the empty row. The same larger gap as a sensitivity diagnostic at N=50 is separate from the primary call.
+
+**Closed.** [Run log and decision](../log/2026-12-30-X-blind-triples-screened-Codex.md) · [Study and full tables](../research/blind-triples/README.md). 0/17 original points cleared 1e-7 Ha/e vs product. 2D N=50 gained only 0.00208 microHa/e and 3D N=54 gap 8 lost 18.53 microHa/e. Research only. No entry edits.

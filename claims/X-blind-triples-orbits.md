@@ -8,7 +8,7 @@ method: answer-free symmetry orbits and a frozen leading triples correction from
 prior: E-435 and its 66-electron miss, E-269, X-sc14-dense-records-muse, X-heg2d-dense-18-26-42
 baseline: PR 21 at 1e96e096fb1ba7edc852a19a87fc9b7332173020 lattice/energy.py with geometric grouping only. For gases use the same truncated plane-wave doubles state with zero triples.
 branch: research-index
-status: open
+status: done
 claimed: 2026-12-30T00:35Z
 change: remove exact grouping, use unit-strength triples before looking at any reference. Gas tests isolate the leading unscreened triples limit in a determinants basis.
 gate: lower by >1e-7 t/site or Ha/e vs parent. Compare frozen energies with listed and pending separately at >3 quoted SE plus numerical tolerance. No claim of official verification.
@@ -20,3 +20,5 @@ budget: one deterministic calculation per cell and cutoff plus implementation ch
 No overlap with the effort trial, H10 Schur bounds, the other gas checkpoints or the wide Hubbard production claims. X-three-electron-motion, X-ring-shares-dense-3d, X-sc14-dense-records-muse and X-heg2d-dense-18-26-42 are done. X-heg3d-small-dense-sweep uses different targets. No entry edits or higher precision scoring work reserved.
 
 **Progress.** GitHub-only branch refresh and direct file checks. Shell provisioning failed. Standalone numerical runs use JS binary64. No Python startup or verifier receipt.
+
+**Closed.** [Run log and decision](../log/2026-12-30-X-blind-triples-orbits-Codex.md) · [Study and full tables](../research/blind-triples/README.md). 10/11 additional Hubbard states gained over J plus optimized pairs. Leading gas triples gained in 16/17. Gates above 1e-7 t/site or Ha/e. Research only. No entry edits.

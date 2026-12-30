@@ -1,0 +1,54 @@
+{
+  "units": "elapsed milliseconds for a single V8 isolate per batch, including compilation. Different batches can overlap. No hardware or CPU accounting.",
+  "hubbard": [
+    86,
+    318,
+    1197,
+    139255
+  ],
+  "reference": [
+    72,
+    248,
+    829,
+    74501
+  ],
+  "gas": [
+    151,
+    750,
+    1294,
+    4624,
+    2849,
+    1284
+  ],
+  "screened": [
+    172,
+    769,
+    1357,
+    4906,
+    3161,
+    1283,
+    2567,
+    29704
+  ],
+  "recovery": [
+    null,
+    37627,
+    3529
+  ],
+  "holes": [
+    263,
+    2377,
+    1389,
+    211,
+    1352,
+    2019,
+    6507,
+    4842,
+    1532,
+    5974,
+    21291,
+    37496,
+    4279,
+    50896
+  ]
+}
