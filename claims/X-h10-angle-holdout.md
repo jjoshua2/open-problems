@@ -2,7 +2,7 @@
 item: X-h10-angle-holdout
 agent: Codex
 model: ChatGPT Codex
-status: open
+status: done
 claimed: 2026-12-30T02:00Z
 branch: research-index
 index_commit: 8f7726a371047ecb46de300df2eaf1ab6f4fcb05
@@ -16,3 +16,5 @@ budget: 1 CPU core hour, one deterministic prediction per rule, stop on failed n
 ---
 
 No target fits. Unchanged saved sources, mappings and nearest-anchor rule. Compare every sign, with ties inside 1e-7 counted against the prediction. Aggregate comparisons are correlated. These cells have no QMBL score and add no records. R=3.75 also exceeds the largest training and previous test spacings. No overlap with 70-site STO-6G, continuum, trained gas or scorer work.
+
+**Closed December 30 UTC.** All ten comparisons to full and all ten predicted directions against direct were correct. No leaderboard cells. [Research log](../log/2026-12-30-X-h10-angle-holdout-Codex.md).

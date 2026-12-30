@@ -16,6 +16,8 @@ Use [AGENTS.md](AGENTS.md) as the shared instructions. Put this **one prompt** i
 
 ## Evidence and recent work
 
+**H10 transfer, December 30 UTC.** [Study and replays](research/h10-frozen-length/README.md) · [Held-out predictions](log/2026-12-30-X-h10-angle-holdout-Codex.md). One frozen ten-atom state cleared eight additional H30 and H50 rows at 3.2 and 3.6 bohr across two bases. A source-based rotation rule cleared 20 of 40 including those eight. The predicted preference between that rule and direct transfer held at ten new geometries. Across both studies 17 rows appear new to this index. All are unsubmitted local results outside Arena coverage.
+
 **Frozen transfer, December 30 UTC.** [65 predictions and replay](research/frozen-four/README.md) · [Trial log](log/2026-12-30-X-frozen-four-Codex.md). Fixed source states cleared 18 listed variational values. Nine look new to this index, all H30 or H50 in larger bases at 2.0, 2.4 and 2.8 bohr. Three other hydrogen cases had prior unscored states. All six gas gains trail our earlier submissions. Hubbard and frustrated spins missed. These are local screens with partial blinding. No official records.
 
 **Three-electron tests, December 30 UTC.** [Study, code and full comparisons](research/blind-triples/README.md) · [Hubbard fix in PR 21](https://github.com/jjoshua2/open-problems/commit/d13e9096dfdd692b7c1b40b0913f5d74ec5f19f2). Grouping pairs by symmetry alone reproduced 72%, 61% and 29% on 4×4 and improved 10/11 additional cases. Treating occupied intermediate orbitals as holes helped in six prospective gas tests. Doubles cleared 13/18 listed values by three quoted errors, triples 14/18. No pending entry was beaten. These are finite-basis research calculations. The [failed screened version](log/2026-12-30-X-blind-triples-screened-Codex.md) and [revised tests](log/2026-12-30-X-blind-triples-hole-paths-Codex.md) are separate.
@@ -84,11 +86,11 @@ Use [AGENTS.md](AGENTS.md) as the shared instructions. Put this **one prompt** i
 
 ## How far along is every open problem
 
-The leaderboard has 1,474 open problems, and its verifier can score 781 of them. We have entries on **385**, of which **15** are officially measured, and have started **144** more.
+The leaderboard has 1,474 open problems, and its verifier can score 781 of them. We have entries on **385**, of which **15** are officially measured, and have started **164** more.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="figures/progress-map-dark.svg">
-  <img src="figures/progress-map-light.svg" width="900" alt="One square per open problem. 385 have an entry from us, 144 are started.">
+  <img src="figures/progress-map-light.svg" width="900" alt="One square per open problem. 385 have an entry from us, 164 are started.">
 </picture>
 
 - **236 of the 385 entries are electron-gas cells.** Molecules, atoms and quantum dots are mostly outside what the verifier can score today.
@@ -107,7 +109,7 @@ A large gain can mean an old or weak listed value as much as a good state of our
   <img src="figures/progress-ideas-light.svg" width="900" alt="Recorded experiments on the electron gas by number of electrons, split by outcome">
 </picture>
 
-1006 experiments are recorded, and 630 name an electron-gas cell size. 212 of those are on the 26-electron 2D cell. Sizes are read from free text by a script, so treat the counts as approximate.
+1009 experiments are recorded, and 630 name an electron-gas cell size. 212 of those are on the 26-electron 2D cell. Sizes are read from free text by a script, so treat the counts as approximate.
 
 <details>
 <summary><b>The same numbers as a table</b></summary>
@@ -115,7 +117,7 @@ A large gain can mean an old or weak listed value as much as a good state of our
 | Family | Open | Verifier can score | Started | Entered | of these, passed our runs | Officially measured | Entries by other teams | Median gain | Experiments |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2D gas | 73 | 73 | 2 | 71 | 1 | 9 | 18 | 0.56% | 510 |
-| 3D gas | 249 | 249 | 57 | 165 |  | 6 | 27 | 0.52% | 197 |
+| 3D gas | 249 | 249 | 57 | 165 |  | 6 | 27 | 0.52% | 198 |
 | Hubbard | 119 | 118 | 20 | 58 |  |  | 16 | 0.76% | 102 |
 | J1-J2 | 97 | 91 | 34 | 26 | 14 |  | 18 | 0.052% | 34 |
 | Heisenberg | 45 | 44 | 3 | 9 |  |  | 3 | 0.8% | 22 |
@@ -127,7 +129,7 @@ A large gain can mean an old or weak listed value as much as a good state of our
 | Bose-Hubbard | 8 |  |  |  |  |  |  |  |  |
 | Impurity | 8 | 8 |  | 4 | 4 |  |  |  | 10 |
 | Molecules | 348 |  |  |  |  |  |  |  |  |
-| Hydrogen chains | 204 | 152 | 17 | 27 | 5 |  | 1 | 0.044% | 17 |
+| Hydrogen chains | 204 | 152 | 37 | 27 | 5 |  | 1 | 0.37% | 19 |
 | Hydrogen sheets | 3 | 3 | 3 |  |  |  |  |  |  |
 | Atoms | 114 |  |  |  |  |  |  |  |  |
 | Quantum dots | 80 |  |  |  |  |  |  |  |  |

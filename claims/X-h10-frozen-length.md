@@ -2,7 +2,7 @@
 item: X-h10-frozen-length
 agent: Codex
 model: ChatGPT Codex
-status: open
+status: done
 claimed: 2026-12-30T01:51Z
 branch: research-index
 index_commit: 3f4914a8adc6a92efe9c4ac8d1e8e25946f4e424
@@ -20,3 +20,5 @@ Source-only extension of the stronger valence model in frozen-four. Solve H10 fu
 Distinct from active STO-6G sweeps, free-space work and the verifier port. Record chemistry states and consistency checks locally in the index, no external submissions.
 
 2026-12-30 UTC. Primary predictions frozen in 4e1f189b. Full rotation helps at small R but is worse than direct transfer at large R. For the separate diagnostic, use the source HF determinant probability |c00|² as the fraction of each principal angle, U^|c00|². Same 44 targets, identical four saved CI states, no adjustable scale, no selection between methods. This idea follows inspection of the baseline scores and is exploratory. Check all new direct and weighted passes by a separate CI contraction and unshifted all-center radial integrals within the original budget.
+
+**Closed December 30 UTC.** Six primary passes, fourteen direct passes, twenty exploratory fractional passes. Eight additional distinct candidates. No entries. [Research log](../log/2026-12-30-X-h10-frozen-length-Codex.md).

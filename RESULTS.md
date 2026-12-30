@@ -542,7 +542,27 @@ Improved states for cells that already have an entry are in the last column abov
 | HEG3D/fcc_229_P_229_0_80 | -9389.9 ± 0.1 | -9415.6 ± 0.1 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
 | HEG3D/fcc_229_P_229_0_100 | -7642.8 ± 0.2 | -7665.0 ± 0.1 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
 | Hchain/chain_10_O_R1_augccpvtz | -0.41495 | -0.438899 | tensor network or exact | [log](log/2026-12-24-X-verifier-large-basis-Claude.md) |  |
+| Hchain/chain_30_O_R2_ccpvqz | -0.5386234667 | -0.5467637256 | tensor network or exact | [log](log/2026-12-30-X-frozen-four-Codex.md) |  |
 | Hchain/chain_30_O_R2_ccpvtz | -0.5384493 | -0.555513 | tensor network or exact | [log](log/2026-12-24-X-verifier-large-basis-Claude.md) |  |
+| Hchain/chain_30_O_R2_ccpv5z | -0.5386818 | -0.5470132095 | tensor network or exact | [log](log/2026-12-30-X-frozen-four-Codex.md) |  |
+| Hchain/chain_30_O_R2.4_ccpvqz | -0.5291748667 | -0.5341387684 | tensor network or exact | [log](log/2026-12-30-X-h10-frozen-length-Codex.md) |  |
+| Hchain/chain_30_O_R2.4_ccpv5z | -0.5292216 | -0.5342533476 | tensor network or exact | [log](log/2026-12-30-X-h10-frozen-length-Codex.md) |  |
+| Hchain/chain_30_O_R2.8_ccpvqz | -0.5183116 | -0.5239766726 | tensor network or exact | [log](log/2026-12-30-X-h10-frozen-length-Codex.md) |  |
+| Hchain/chain_30_O_R2.8_ccpv5z | -0.5183555667 | -0.5239715332 | tensor network or exact | [log](log/2026-12-30-X-h10-frozen-length-Codex.md) |  |
+| Hchain/chain_30_O_R3.2_ccpvqz | -0.5102287333 | -0.5128563517 | tensor network or exact | [log](log/2026-12-30-X-h10-frozen-length-Codex.md) |  |
+| Hchain/chain_30_O_R3.2_ccpv5z | -0.5102735333 | -0.512825634 | tensor network or exact | [log](log/2026-12-30-X-h10-frozen-length-Codex.md) |  |
+| Hchain/chain_30_O_R3.6_ccpvqz | -0.5053287333 | -0.5075177947 | tensor network or exact | [log](log/2026-12-30-X-h10-frozen-length-Codex.md) |  |
+| Hchain/chain_30_O_R3.6_ccpv5z | -0.5053753333 | -0.50746556 | tensor network or exact | [log](log/2026-12-30-X-h10-frozen-length-Codex.md) |  |
+| Hchain/chain_50_O_R2_ccpvqz | -0.53872474 | -0.5390195005 | tensor network or exact | [log](log/2026-12-30-X-frozen-four-Codex.md) |  |
+| Hchain/chain_50_O_R2_ccpv5z | -0.5387831 | -0.5392741706 | tensor network or exact | [log](log/2026-12-30-X-frozen-four-Codex.md) |  |
+| Hchain/chain_50_O_R2.4_ccpvqz | -0.52939622 | -0.533133013 | tensor network or exact | [log](log/2026-12-30-X-h10-frozen-length-Codex.md) |  |
+| Hchain/chain_50_O_R2.4_ccpv5z | -0.52944288 | -0.5332485109 | tensor network or exact | [log](log/2026-12-30-X-h10-frozen-length-Codex.md) |  |
+| Hchain/chain_50_O_R2.8_ccpvqz | -0.51850022 | -0.5231200438 | tensor network or exact | [log](log/2026-12-30-X-h10-frozen-length-Codex.md) |  |
+| Hchain/chain_50_O_R2.8_ccpv5z | -0.51854404 | -0.5231139239 | tensor network or exact | [log](log/2026-12-30-X-h10-frozen-length-Codex.md) |  |
+| Hchain/chain_50_O_R3.2_ccpvqz | -0.51035146 | -0.5124339192 | tensor network or exact | [log](log/2026-12-30-X-h10-frozen-length-Codex.md) |  |
+| Hchain/chain_50_O_R3.2_ccpv5z | -0.51039614 | -0.5124047832 | tensor network or exact | [log](log/2026-12-30-X-h10-frozen-length-Codex.md) |  |
+| Hchain/chain_50_O_R3.6_ccpvqz | -0.50539806 | -0.5072760967 | tensor network or exact | [log](log/2026-12-30-X-h10-frozen-length-Codex.md) |  |
+| Hchain/chain_50_O_R3.6_ccpv5z | -0.50544456 | -0.5072246418 | tensor network or exact | [log](log/2026-12-30-X-h10-frozen-length-Codex.md) |  |
 | Heisenberg/kagome-18x18_972_P | -0.4287370 ± 0.0000010 | -0.43218 ± 0.00011 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-23-Q-18-Claude.md) |  |
 | Hubbard/square_256_P_120_8 | -0.640529 ± 0.000049 | -0.64157 ± 0.00010 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-25-X-hubbard-16x16-few-holes-CLAUDE.md) |  |
 | J1J2/square_324_P_0.4 | -0.522590 ± 0.000010 | -0.522900 ± 0.000060 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md) |  |

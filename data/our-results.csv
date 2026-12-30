@@ -322,14 +322,34 @@ Hchain/chain_30_O_R1.4_none,entered,-0.5423799,8.24e-05,short run,319,entry text
 Hchain/chain_30_O_R1.6_none,entered,-0.5602327,6.2e-05,short run,320,entry text of #320
 Hchain/chain_30_O_R1.8_none,entered,-0.5652541,6.44e-05,short run,321,entry text of #321
 Hchain/chain_30_O_R1_none,started,,,,,claims/X-hchain-free-space.md
+Hchain/chain_30_O_R2.4_ccpv5z,not submitted,-0.5342533476375723,,deterministic,,log/2026-12-30-X-h10-frozen-length-Codex.md
+Hchain/chain_30_O_R2.4_ccpvqz,not submitted,-0.5341387684236619,,deterministic,,log/2026-12-30-X-h10-frozen-length-Codex.md
 Hchain/chain_30_O_R2.4_none,entered,-0.5522465,4.33e-05,short run,323,entry text of #323
+Hchain/chain_30_O_R2.8_ccpv5z,not submitted,-0.5239715332396931,,deterministic,,log/2026-12-30-X-h10-frozen-length-Codex.md
+Hchain/chain_30_O_R2.8_ccpvqz,not submitted,-0.5239766726327623,,deterministic,,log/2026-12-30-X-h10-frozen-length-Codex.md
 Hchain/chain_30_O_R2.8_none,entered,-0.538039,4.02e-05,short run,324,entry text of #324
+Hchain/chain_30_O_R2_ccpv5z,not submitted,-0.5470132094669821,,deterministic,,log/2026-12-30-X-frozen-four-Codex.md
+Hchain/chain_30_O_R2_ccpvqz,not submitted,-0.5467637255633558,,deterministic,,log/2026-12-30-X-frozen-four-Codex.md
 Hchain/chain_30_O_R2_ccpvtz,not submitted,-0.555513,,deterministic,,log/2026-12-24-X-verifier-large-basis-Claude.md
 Hchain/chain_30_O_R2_none,entered,-0.5636354,6.28e-05,short run,322,entry text of #322
+Hchain/chain_30_O_R3.2_ccpv5z,not submitted,-0.5128256339894535,,deterministic,,log/2026-12-30-X-h10-frozen-length-Codex.md
+Hchain/chain_30_O_R3.2_ccpvqz,not submitted,-0.512856351732659,,deterministic,,log/2026-12-30-X-h10-frozen-length-Codex.md
 Hchain/chain_30_O_R3.2_none,started,,,,,claims/X-hchain-free-space.md
+Hchain/chain_30_O_R3.6_ccpv5z,not submitted,-0.507465560037034,,deterministic,,log/2026-12-30-X-h10-frozen-length-Codex.md
+Hchain/chain_30_O_R3.6_ccpvqz,not submitted,-0.5075177947257346,,deterministic,,log/2026-12-30-X-h10-frozen-length-Codex.md
 Hchain/chain_30_O_R3.6_none,started,,,,,claims/X-hchain-free-space.md
 Hchain/chain_4_O_R10_none,entered,-0.5000021201320602,7.302951087038188e-07,passed,536,log/2026-12-26-X-refit-hchain4-r10-verifier2-muse.md
 Hchain/chain_4_O_R15_none,entered,-0.5000005468,4.662192e-07,short run,176,log/2026-12-23-X-q17-hchain-submit-MUSE.md
+Hchain/chain_50_O_R2.4_ccpv5z,not submitted,-0.5332485108529472,,deterministic,,log/2026-12-30-X-h10-frozen-length-Codex.md
+Hchain/chain_50_O_R2.4_ccpvqz,not submitted,-0.5331330130254963,,deterministic,,log/2026-12-30-X-h10-frozen-length-Codex.md
+Hchain/chain_50_O_R2.8_ccpv5z,not submitted,-0.5231139238699329,,deterministic,,log/2026-12-30-X-h10-frozen-length-Codex.md
+Hchain/chain_50_O_R2.8_ccpvqz,not submitted,-0.5231200437942697,,deterministic,,log/2026-12-30-X-h10-frozen-length-Codex.md
+Hchain/chain_50_O_R2_ccpv5z,not submitted,-0.5392741705696017,,deterministic,,log/2026-12-30-X-frozen-four-Codex.md
+Hchain/chain_50_O_R2_ccpvqz,not submitted,-0.5390195004514575,,deterministic,,log/2026-12-30-X-frozen-four-Codex.md
+Hchain/chain_50_O_R3.2_ccpv5z,not submitted,-0.512404783229319,,deterministic,,log/2026-12-30-X-h10-frozen-length-Codex.md
+Hchain/chain_50_O_R3.2_ccpvqz,not submitted,-0.5124339191689361,,deterministic,,log/2026-12-30-X-h10-frozen-length-Codex.md
+Hchain/chain_50_O_R3.6_ccpv5z,not submitted,-0.5072246417832236,,deterministic,,log/2026-12-30-X-h10-frozen-length-Codex.md
+Hchain/chain_50_O_R3.6_ccpvqz,not submitted,-0.5072760966777738,,deterministic,,log/2026-12-30-X-h10-frozen-length-Codex.md
 Hchain/chain_6_O_R10_none,entered,-0.4999997639,8.868588e-07,passed,590,log/2026-12-26-X-pair24-52-174-175-176-muse.md
 Hchain/chain_6_O_R15_none,entered,-0.5000004787,6.139823e-07,short run,175,log/2026-12-23-X-q17-hchain-submit-MUSE.md
 Hchain/chain_70_O_R1.4_sto6g,entered,-0.511317336,6.73e-07,patched two seeds,392,log/2026-12-24-X-hchain-mps-long-Claude.md
