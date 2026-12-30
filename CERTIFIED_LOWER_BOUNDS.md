@@ -8998,3 +8998,11 @@ Actual periodic fixed3 signed Holstein g1.5. Fixed160-step centered M20 integer 
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | Holstein/chain_6_P_f3_w1_g1.5 | -8.584423625567 t total | -8.584423625567 | HOLSTEIN-P6-FP32-M20-TEMPLE | ready; independently verified full invariant sector pole and complete exterior variance |
+
+## PA16 half-filled U2 exact full spin-reflection matrix cone FP32-scale bound (December 30 UTC)
+
+Actual signed PA4x4 fixed8+8 U2 source918e620ef279f9c5d1e0cc28f5a4460697eb73c7. Exact down-particle-hole transformation Hrep=Hattr+16, strictly PD ground coefficient G by spin-reflection theorem. Fixed ell−36.112711534276; C nonzero PSD verified all25 real irrep multiplicity blocks, strict exact full residual ||(Hattr−ell)C−I||F²<1, independent physical C expansion and full 165,636,900 coordinates, 88,473,600 visits and 83,749,732 matrix-unit lookups. Thus Tr(GR)=(Eattr−ell)Tr(GC)≥0. No spectral pole needed. **E0 [−20.112711534276,−20.112711434276]t total, width1e−7t, unique IEEE FP32 rounding** with prior rigorous upper. [Proof](research/certified-Hubbard-PA16-half-U2-cone-FP32/RESULT.md). No official verdict or phase/excitation claim.
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Hubbard/square_16_PA_8_2 | -1.25704447089225 t/site | -20.112711534276 | HUBBARD-PA16-HALF-U2-CONE-FP32 | ready; independently verified full signed matrix residual and all25 PSD blocks |

@@ -2,7 +2,7 @@
 item: X-Holstein-AP16-centered-M5-warm
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T11:25Z
 branch: research-index
 index_commit: 0a4ab677a2263d48696a869f087e8c5736652826
@@ -16,3 +16,5 @@ budget: 2CPU / 30min / 3.5GiB; no higher rank, no alternate parameter scan, no G
 ---
 
 Actual audit0a9f5f9aa12b3bb8b27288b2a226908c89dd95407265900126242bc551af6356 clean, no overlapping active AP16. PA16 peer separate and capped; avoid extra memory-heavy jobs.
+
+**Done:** independent full exact energy PASS with .056177399131t gain; variance NONWIN +31.7925%. No lower.

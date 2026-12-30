@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/tmp/pa16_cone/resolve.py", line 4, in <module>
+    assert hashlib.sha256(raw).hexdigest()=='2ceaecb727ee67c54e507415c4648599c7ee89cb9195e78a43900bb525091'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

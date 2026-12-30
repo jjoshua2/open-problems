@@ -1,0 +1,4 @@
+# AP16 centered M5 warm trial — exact mixed result
+Actual signed AP16 fixed8 spinless, t=omega=1,g=3/2, source54f057a69cddb4f83335aaa892a93ed674f05012. Fixed160-step M5 warm from exact prior residual q, exact full M6 moments independently reproduced all21 per-rank aggregates and all960,269,310 physical states including 698,377,680 exterior. **U−22.463283144785t**, strict gain .056177399131t (energy gate PASS). **V=.816140938805715t²**, 31.7925% greater than prior residual (variance gate NONWIN), almost entirely rank6 exterior. No new lower or spectral pole, phase, or official record.
+
+Author [recipe](author/README.md), [manifest](author/SHA256SUMS), frozen sole q5.json SHA937c10930b4e79286c44720f9008784ef7e784b6a6577b59076a8b74f60bc3c5. Reconstruct in author/ via `sha256sum -c Q_PARTS.sha256 && cat ap16-q5.gz.part-* | gzip -d > q5.json`, then verify manifest. Independent [audit](independent/AUDIT.md), [manifest](independent/SHA256SUMS).

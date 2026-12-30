@@ -2792,3 +2792,11 @@ Actual signed PA 4x4 fixed8+8 U2 t1 source918e620ef279f9c5d1e0cc28f5a4460697eb73
 | Instance | Physical certified upper | Storage total upper | Witness |
 |---|---:|---:|---|
 | Hubbard/square_16_PA_8_2 | −1.25704446464225 t/site | −20.112711434276 | Exact full repulsive Rayleigh, [independent audit](research/certified-Hubbard-PA16-half-U2-fixed-ground-trial/independent/AUDIT.md) |
+
+## AP16 centered M5 fixed warm Rayleigh — mixed energy/variance (December 30 UTC)
+
+Actual signed fixed8 AP16, sole M5 160-step warm q SHA937c10930b4e79286c44720f9008784ef7e784b6a6577b59076a8b74f60bc3c5. Exact full M6 independently verified all960,269,310 physical configs incl698,377,680 exterior, all21 exact moments match. U−22.463283144785t, gain .056177399131t energy PASS; V=.816140938805715 increased31.7925% relative residual, variance NONWIN. No pole/lower, phase or official score. [Proof](research/certified-Holstein-AP16-centered-M5-warm/RESULT.md).
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Holstein/chain_16_A_f8_w1_g1.5 | −22.463283144785 t total | −22.463283144785 | Exact frozen M5 Rayleigh, [independent audit](research/certified-Holstein-AP16-centered-M5-warm/independent/AUDIT.md) |

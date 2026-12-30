@@ -1,0 +1,10 @@
+census D 12870 G 64 rows 2591844 full signed cover 164825636 forbidden cover 811264 unsigned 2617648 hop checks 14057472 orbit checks 165878016 raw visits 88473600 elapsed 3.1476 rss 40064
+cone replay 20 elapsed 9.10131 rss 182016
+cone replay 40 elapsed 14.5419 rss 182016
+cone replay 60 elapsed 20.308 rss 182016
+cone replay 80 elapsed 25.789 rss 182016
+cone replay 100 elapsed 31.4995 rss 182016
+cone replay 120 elapsed 37.2261 rss 182016
+cone replay 140 elapsed 42.9328 rss 182016
+C frozen count 2591844 max int 10582121588603 nonzero 2587408 scale 2^24 elapsed 48.7452 rss 202240
+DONE cone elapsed 48.7489 rss 202240

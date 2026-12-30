@@ -2,7 +2,7 @@
 item: X-Hubbard-PA16-half-U2-cone-FP32
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T11:28Z
 branch: research-index
 index_commit: 1d89c739bbfb1633648d00b2a206ccad185633cf
@@ -16,3 +16,5 @@ budget: 2CPU/30min/3GiB maximum; preflight memory with concurrent AP16 cap3.5GiB
 ---
 
 Actual refresh/audit2abc0316ae22d19edbce2f0bbcb9f3d63c030f852441660e93506400c4825e0f clean; exact q archive9f4e08e3, other owner FCC log only. Fixed target plus fixed recurrence one candidate. User wants FP32 accuracy, not numerical-only.
+
+**Done:** all full matrix-residual and C-positive gates independently exact PASS; E0 [−20.112711534276,−20.112711434276]t width1e-7, unique IEEE binary32. No external acceptance.
