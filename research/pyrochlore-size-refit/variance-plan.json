@@ -1,0 +1,12 @@
+{
+  "scope": "Test the already frozen extvar state once on 96. It uses a 0.1 squared-residual penalty, a distinct wavefunction with 28% less sampled variance (0.003684 vs 0.005134) and a smaller energy gain. Original screening estimate −0.49746614 ± 0.0000208. Both screening seeds cleared the queue at 3 combined SE and every omission favored it. Keep the baseline state, all warnings and the first verdict intact. Use current research-stable 986670bb, new seeds 8909601 and 8909602, same sampling plan, 4 hours per sampler, 335 minutes for the pair. Require no unreliable SE, both samplers qualified, no nonfinite values and >3 combined SE below #245. Stop after this pair whatever the outcome. No joint estimate across states.",
+  "first_verdict": "50cf77542f5c10a7c30e8ef8811f498297cd4933",
+  "index": "22140e9f951b512d6467ab2d900122364bbb3453",
+  "verifier": "986670bb285847f33a3fe917b9f64bea7a374723",
+  "weights": "fe62e1ebd1ae7eb7c64ff82a8c430d000b4fa66a",
+  "arm": "extvar",
+  "seeds": [
+    8909601,
+    8909602
+  ]
+}
