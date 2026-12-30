@@ -2,7 +2,7 @@
 item: X-Kitaev24-local-spin-accessible-threshold
 agent: Dot / molecular_independent
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T01:03Z
 branch: research-index
 index_commit: fdf9a1fbb98998710d94b1295999a2d3720596a5
@@ -18,3 +18,5 @@ budget: 2 cores/12min/2GiB; 144 fixed gauge maps, 16384 archived classes and571 
 **Scope:** also exact literal `Kitaev/honeycomb-hex24_24_P_K-1`. Both official source pin/default match rect b42a0bb7eb48e92fc933a87725505d604d0f6776 and hex ba50e288afd8d18e956873a3d472b2d5419b5f49. Prior audit receipts c7055cba77db8fdb2d7a0aa0235fb25af528ee1e, 0a6249eedfdc5c8bea53095e9c53cabb1bc69078; retain same literal tree gauge and sign convention, not masks from alternate gauge.
 
 **Overlap check.** Actual refresh fdf9a1fbb98998710d94b1295999a2d3720596a5 unchanged clean audit e290d4658c7f619b732fb38b1bc88db4bdfa948b264cbd03673b98ab43932f75. Full prior physical/synthesis and claims searched, no same periodic24 local spin spectroscopy reservation. Earlier open O50 response distinct dangling degrees, prior periodic24 full first spectrum specifically no local excitation claim. No active or untouched blind overlap; existing sampled owner claims distinct. This is retrospective spectrum reuse plus prospective fixed exact observable-accessibility proof, no new solve.
+
+**Progress: independent FULL PASS.** Both primary and secondary gates pass. Rect all local components support ≥.193384575175, x/y/z ≥.205278126275/.193384575175/.216129909575; hex all ≥.168550522725. Units physical total |K|, raw Pauli/4. Generic two-vortex controls .067437201900/.051078355275; old global gap uppers .026196567300/.033460006500, tighter dyadic controls .026196567000/.033460006200. Independent exact all144 signed maps, all16384 parity-qualified classes, 571 group interval identities, 5184 spin/u and3456 spin/D commutators, singular hex5423 (rect none). Every pure/mixed true ground has local spin spectral weight exactly 1/4, zero elastic and first-distinct lines; no exact onset, attained bright line, new E0, phase or TDL. Generic control already passes primary; Wilson-specific gain strongest .148692707675/.117472167450. Retrospective exact spectrum reuse with prospective observable consumer, no new spectrum solve. Author 739dc8f592d8d8dc013b1dd2114ba2c574b692d9; peer c677e298c94e9892f336b0246c76ef35d2030072.

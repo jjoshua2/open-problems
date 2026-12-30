@@ -1,0 +1,3158 @@
+{
+  "author": "739dc8f592d8d8dc013b1dd2114ba2c574b692d9",
+  "hashes": {
+    "checks": [
+      [
+        "AUTHOR.md",
+        "7dbcb32d06d7cfe4920986bab23affcb7fa39363"
+      ],
+      [
+        "verify.js",
+        "7c67ef9d165d76b1f6a16b2ac1db71af7567f350"
+      ],
+      [
+        "Kitaev24_rect_first_excitation_receipt_20261227.json",
+        "c7055cba77db8fdb2d7a0aa0235fb25af528ee1e"
+      ],
+      [
+        "Kitaev24_hex_first_excitation_receipt_20261227.json",
+        "0a6249eedfdc5c8bea53095e9c53cabb1bc69078"
+      ],
+      [
+        "groups_rect_000.json",
+        "b1962d825772bfc6901094a68ee71462af04853c"
+      ],
+      [
+        "groups_rect_040.json",
+        "4d0ad9dc6667d629c7639c5c7b0a574b54be0cee"
+      ],
+      [
+        "groups_rect_080.json",
+        "c241344cde5dd3b2cfc77dfefed26e12d7885acb"
+      ],
+      [
+        "groups_rect_120.json",
+        "0ce15d90d51426f10b3a98a46268911bbc388901"
+      ],
+      [
+        "groups_rect_160.json",
+        "7426ad4d18f8ef8941b8d48c586e4ef4ccf032f0"
+      ],
+      [
+        "groups_rect_200.json",
+        "38bcf783e3fb3a12e2a77061b0375e64d450b8ce"
+      ],
+      [
+        "groups_rect_240.json",
+        "1b5329b6458ab7d530eba62e398c636229f2032a"
+      ],
+      [
+        "groups_rect_280.json",
+        "21068c912831664c90f38f2cae03cd23c02d00fc"
+      ],
+      [
+        "groups_rect_320.json",
+        "f371a4224272c1729341688b71ffc5abe58db985"
+      ],
+      [
+        "groups_rect_360.json",
+        "975209c41cabacc66e06b0ad2c881070242dda7e"
+      ],
+      [
+        "groups_rect_400.json",
+        "8e4b47bc346994ec13c2e1e4b362f00c101b526f"
+      ],
+      [
+        "groups_rect_440.json",
+        "903e542913f895189c3102d487c6a61f59a30ad7"
+      ],
+      [
+        "groups_hex_000.json",
+        "2ef40b6942f74db6f39832e1e85786c6069740e1"
+      ],
+      [
+        "groups_hex_040.json",
+        "abb0706ccb6a005c178482b4c040a5c4709d7bd3"
+      ],
+      [
+        "groups_hex_080.json",
+        "e795c497d9f607741e3acc9f3bd6429d16f5fea7"
+      ],
+      [
+        "groups_hex_120.json",
+        "05f79d294fb86dc6faf3dbf758a777996287a183"
+      ],
+      [
+        "honeycomb-3x4_24_P_K-1.source.json",
+        "b42a0bb7eb48e92fc933a87725505d604d0f6776"
+      ],
+      [
+        "honeycomb-hex24_24_P_K-1.source.json",
+        "ba50e288afd8d18e956873a3d472b2d5419b5f49"
+      ],
+      [
+        "priorManifest",
+        "71e1381353b852782de60f16af2523727f4fc403"
+      ],
+      [
+        "priorAuthor",
+        "b6ef00541c0117f48244ba73e801471ed1ad2b58"
+      ],
+      [
+        "priorIndependent",
+        "b2ab424dd275865b820370b6c3e9e6b85c17b089"
+      ],
+      [
+        "earlierIndependentGround",
+        "cf4719b5f5f3f827b5911a08c183ce5360ace34e"
+      ],
+      [
+        "research/certified-Kitaev24-local-spin-accessible-threshold/README.md",
+        "071bcda35d2fb90cb2271180a7377c1efd2d0992"
+      ],
+      [
+        "research/certified-Kitaev24-local-spin-accessible-threshold/verify.js",
+        "8ca1c332664f731e2baf956806ff16ca8e92392f"
+      ],
+      [
+        "research/certified-Kitaev24-local-spin-accessible-threshold/rows.json",
+        "c75bb0ab0ea232ec3ba8c7dae0ee9f04c4cfe7a7"
+      ],
+      [
+        "research/certified-Kitaev24-local-spin-accessible-threshold/source-receipt.json",
+        "3aaecba928bb68b71ba2597139c998fd9f052ae5"
+      ]
+    ],
+    "srcs": [
+      [
+        "data/Kitaev/honeycomb-3x4_24_P_K-1.json",
+        "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "b42a0bb7eb48e92fc933a87725505d604d0f6776"
+      ],
+      [
+        "data/Kitaev/honeycomb-3x4_24_P_K-1.json",
+        null,
+        "b42a0bb7eb48e92fc933a87725505d604d0f6776"
+      ],
+      [
+        "data/Kitaev/honeycomb-hex24_24_P_K-1.json",
+        "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+        "ba50e288afd8d18e956873a3d472b2d5419b5f49"
+      ],
+      [
+        "data/Kitaev/honeycomb-hex24_24_P_K-1.json",
+        null,
+        "ba50e288afd8d18e956873a3d472b2d5419b5f49"
+      ]
+    ]
+  },
+  "figure": {
+    "source": "9246792400571379214e2e8cbe4e40d054d4f523",
+    "pairs": [
+      [
+        [
+          17,
+          10
+        ],
+        [
+          19,
+          8
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          4,
+          18
+        ],
+        [
+          21,
+          20
+        ],
+        [
+          23,
+          22
+        ]
+      ],
+      [
+        [
+          22,
+          11
+        ],
+        [
+          10,
+          9
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          13,
+          20
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          6,
+          23
+        ],
+        [
+          5,
+          21
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          18,
+          19
+        ]
+      ],
+      [
+        [
+          10,
+          11
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          3,
+          15
+        ],
+        [
+          16,
+          23
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          22,
+          21
+        ],
+        [
+          18,
+          17
+        ],
+        [
+          20,
+          19
+        ]
+      ]
+    ],
+    "iso": [
+      [
+        0,
+        20,
+        8,
+        19,
+        5,
+        17,
+        12,
+        1,
+        21,
+        9,
+        15,
+        3,
+        14,
+        2,
+        13,
+        7,
+        18,
+        4,
+        16,
+        10,
+        22,
+        11,
+        23,
+        6
+      ],
+      [
+        1,
+        21,
+        9,
+        20,
+        0,
+        12,
+        13,
+        2,
+        22,
+        10,
+        16,
+        4,
+        15,
+        3,
+        14,
+        8,
+        19,
+        5,
+        17,
+        11,
+        23,
+        6,
+        18,
+        7
+      ],
+      [
+        2,
+        22,
+        10,
+        21,
+        1,
+        13,
+        14,
+        3,
+        23,
+        11,
+        17,
+        5,
+        16,
+        4,
+        15,
+        9,
+        20,
+        0,
+        12,
+        6,
+        18,
+        7,
+        19,
+        8
+      ],
+      [
+        3,
+        23,
+        11,
+        22,
+        2,
+        14,
+        15,
+        4,
+        18,
+        6,
+        12,
+        0,
+        17,
+        5,
+        16,
+        10,
+        21,
+        1,
+        13,
+        7,
+        19,
+        8,
+        20,
+        9
+      ],
+      [
+        4,
+        18,
+        6,
+        23,
+        3,
+        15,
+        16,
+        5,
+        19,
+        7,
+        13,
+        1,
+        12,
+        0,
+        17,
+        11,
+        22,
+        2,
+        14,
+        8,
+        20,
+        9,
+        21,
+        10
+      ],
+      [
+        5,
+        19,
+        7,
+        18,
+        4,
+        16,
+        17,
+        0,
+        20,
+        8,
+        14,
+        2,
+        13,
+        1,
+        12,
+        6,
+        23,
+        3,
+        15,
+        9,
+        21,
+        10,
+        22,
+        11
+      ],
+      [
+        6,
+        12,
+        0,
+        17,
+        11,
+        23,
+        18,
+        7,
+        13,
+        1,
+        21,
+        9,
+        20,
+        8,
+        19,
+        5,
+        16,
+        10,
+        22,
+        2,
+        14,
+        3,
+        15,
+        4
+      ],
+      [
+        7,
+        13,
+        1,
+        12,
+        6,
+        18,
+        19,
+        8,
+        14,
+        2,
+        22,
+        10,
+        21,
+        9,
+        20,
+        0,
+        17,
+        11,
+        23,
+        3,
+        15,
+        4,
+        16,
+        5
+      ],
+      [
+        8,
+        14,
+        2,
+        13,
+        7,
+        19,
+        20,
+        9,
+        15,
+        3,
+        23,
+        11,
+        22,
+        10,
+        21,
+        1,
+        12,
+        6,
+        18,
+        4,
+        16,
+        5,
+        17,
+        0
+      ],
+      [
+        9,
+        15,
+        3,
+        14,
+        8,
+        20,
+        21,
+        10,
+        16,
+        4,
+        18,
+        6,
+        23,
+        11,
+        22,
+        2,
+        13,
+        7,
+        19,
+        5,
+        17,
+        0,
+        12,
+        1
+      ],
+      [
+        10,
+        16,
+        4,
+        15,
+        9,
+        21,
+        22,
+        11,
+        17,
+        5,
+        19,
+        7,
+        18,
+        6,
+        23,
+        3,
+        14,
+        8,
+        20,
+        0,
+        12,
+        1,
+        13,
+        2
+      ],
+      [
+        11,
+        17,
+        5,
+        16,
+        10,
+        22,
+        23,
+        6,
+        12,
+        0,
+        20,
+        8,
+        19,
+        7,
+        18,
+        4,
+        15,
+        9,
+        21,
+        1,
+        13,
+        2,
+        14,
+        3
+      ],
+      [
+        12,
+        6,
+        18,
+        7,
+        13,
+        1,
+        0,
+        17,
+        11,
+        23,
+        3,
+        15,
+        4,
+        16,
+        5,
+        19,
+        8,
+        14,
+        2,
+        22,
+        10,
+        21,
+        9,
+        20
+      ],
+      [
+        13,
+        7,
+        19,
+        8,
+        14,
+        2,
+        1,
+        12,
+        6,
+        18,
+        4,
+        16,
+        5,
+        17,
+        0,
+        20,
+        9,
+        15,
+        3,
+        23,
+        11,
+        22,
+        10,
+        21
+      ],
+      [
+        14,
+        8,
+        20,
+        9,
+        15,
+        3,
+        2,
+        13,
+        7,
+        19,
+        5,
+        17,
+        0,
+        12,
+        1,
+        21,
+        10,
+        16,
+        4,
+        18,
+        6,
+        23,
+        11,
+        22
+      ],
+      [
+        15,
+        9,
+        21,
+        10,
+        16,
+        4,
+        3,
+        14,
+        8,
+        20,
+        0,
+        12,
+        1,
+        13,
+        2,
+        22,
+        11,
+        17,
+        5,
+        19,
+        7,
+        18,
+        6,
+        23
+      ],
+      [
+        16,
+        10,
+        22,
+        11,
+        17,
+        5,
+        4,
+        15,
+        9,
+        21,
+        1,
+        13,
+        2,
+        14,
+        3,
+        23,
+        6,
+        12,
+        0,
+        20,
+        8,
+        19,
+        7,
+        18
+      ],
+      [
+        17,
+        11,
+        23,
+        6,
+        12,
+        0,
+        5,
+        16,
+        10,
+        22,
+        2,
+        14,
+        3,
+        15,
+        4,
+        18,
+        7,
+        13,
+        1,
+        21,
+        9,
+        20,
+        8,
+        19
+      ],
+      [
+        18,
+        4,
+        16,
+        5,
+        19,
+        7,
+        6,
+        23,
+        3,
+        15,
+        9,
+        21,
+        10,
+        22,
+        11,
+        17,
+        0,
+        20,
+        8,
+        14,
+        2,
+        13,
+        1,
+        12
+      ],
+      [
+        19,
+        5,
+        17,
+        0,
+        20,
+        8,
+        7,
+        18,
+        4,
+        16,
+        10,
+        22,
+        11,
+        23,
+        6,
+        12,
+        1,
+        21,
+        9,
+        15,
+        3,
+        14,
+        2,
+        13
+      ],
+      [
+        20,
+        0,
+        12,
+        1,
+        21,
+        9,
+        8,
+        19,
+        5,
+        17,
+        11,
+        23,
+        6,
+        18,
+        7,
+        13,
+        2,
+        22,
+        10,
+        16,
+        4,
+        15,
+        3,
+        14
+      ],
+      [
+        21,
+        1,
+        13,
+        2,
+        22,
+        10,
+        9,
+        20,
+        0,
+        12,
+        6,
+        18,
+        7,
+        19,
+        8,
+        14,
+        3,
+        23,
+        11,
+        17,
+        5,
+        16,
+        4,
+        15
+      ],
+      [
+        22,
+        2,
+        14,
+        3,
+        23,
+        11,
+        10,
+        21,
+        1,
+        13,
+        7,
+        19,
+        8,
+        20,
+        9,
+        15,
+        4,
+        18,
+        6,
+        12,
+        0,
+        17,
+        5,
+        16
+      ],
+      [
+        23,
+        3,
+        15,
+        4,
+        18,
+        6,
+        11,
+        22,
+        2,
+        14,
+        8,
+        20,
+        9,
+        21,
+        10,
+        16,
+        5,
+        19,
+        7,
+        13,
+        1,
+        12,
+        0,
+        17
+      ]
+    ]
+  },
+  "exact": [
+    {
+      "kind": "rect",
+      "records": 8192,
+      "groups": 447,
+      "zero": 0,
+      "parityCounts": [
+        4079,
+        4113,
+        0
+      ],
+      "comm": 2592,
+      "phys": 1728,
+      "ground": [
+        5002
+      ],
+      "first": [
+        5194
+      ],
+      "all": "0.193384575175",
+      "best": "0.216129909575",
+      "color": [
+        "0.205278126275",
+        "0.193384575175",
+        "0.216129909575"
+      ],
+      "generic": "0.067437201900",
+      "oldGap": "0.026196567300",
+      "strongGap": "0.026196567000",
+      "rows": [
+        {
+          "ground": 5002,
+          "edge": 0,
+          "endpoints": [
+            0,
+            14
+          ],
+          "color": 0,
+          "vertexGaugeMask": 9660852,
+          "dest": 2084,
+          "flux": 36,
+          "group": 85,
+          "rawLow": "-182706728172",
+          "rawUpper": "-182706728128"
+        },
+        {
+          "ground": 5002,
+          "edge": 1,
+          "endpoints": [
+            0,
+            21
+          ],
+          "color": 1,
+          "vertexGaugeMask": 7079488,
+          "dest": 2155,
+          "flux": 5,
+          "group": 406,
+          "rawLow": "-183182470216",
+          "rawUpper": "-183182470164"
+        },
+        {
+          "ground": 5002,
+          "edge": 2,
+          "endpoints": [
+            0,
+            12
+          ],
+          "color": 2,
+          "vertexGaugeMask": 36874,
+          "dest": 5061,
+          "flux": 33,
+          "group": 305,
+          "rawLow": "-182272656840",
+          "rawUpper": "-182272656798"
+        },
+        {
+          "ground": 5002,
+          "edge": 3,
+          "endpoints": [
+            1,
+            12
+          ],
+          "color": 0,
+          "vertexGaugeMask": 2,
+          "dest": 5001,
+          "flux": 9,
+          "group": 85,
+          "rawLow": "-182706728172",
+          "rawUpper": "-182706728128"
+        },
+        {
+          "ground": 5002,
+          "edge": 4,
+          "endpoints": [
+            1,
+            22
+          ],
+          "color": 1,
+          "vertexGaugeMask": 0,
+          "dest": 5003,
+          "flux": 3,
+          "group": 406,
+          "rawLow": "-183182470216",
+          "rawUpper": "-183182470164"
+        },
+        {
+          "ground": 5002,
+          "edge": 5,
+          "endpoints": [
+            1,
+            13
+          ],
+          "color": 2,
+          "vertexGaugeMask": 0,
+          "dest": 5000,
+          "flux": 10,
+          "group": 305,
+          "rawLow": "-182272656840",
+          "rawUpper": "-182272656798"
+        },
+        {
+          "ground": 5002,
+          "edge": 6,
+          "endpoints": [
+            2,
+            13
+          ],
+          "color": 0,
+          "vertexGaugeMask": 8208,
+          "dest": 5008,
+          "flux": 18,
+          "group": 85,
+          "rawLow": "-182706728172",
+          "rawUpper": "-182706728128"
+        },
+        {
+          "ground": 5002,
+          "edge": 7,
+          "endpoints": [
+            2,
+            23
+          ],
+          "color": 1,
+          "vertexGaugeMask": 9439232,
+          "dest": 4010,
+          "flux": 6,
+          "group": 406,
+          "rawLow": "-183182470216",
+          "rawUpper": "-183182470164"
+        },
+        {
+          "ground": 5002,
+          "edge": 8,
+          "endpoints": [
+            2,
+            14
+          ],
+          "color": 2,
+          "vertexGaugeMask": 9447444,
+          "dest": 4016,
+          "flux": 20,
+          "group": 305,
+          "rawLow": "-182272656840",
+          "rawUpper": "-182272656798"
+        },
+        {
+          "ground": 5002,
+          "edge": 9,
+          "endpoints": [
+            3,
+            17
+          ],
+          "color": 0,
+          "vertexGaugeMask": 0,
+          "dest": 5006,
+          "flux": 288,
+          "group": 85,
+          "rawLow": "-182706728172",
+          "rawUpper": "-182706728128"
+        },
+        {
+          "ground": 5002,
+          "edge": 10,
+          "endpoints": [
+            3,
+            12
+          ],
+          "color": 1,
+          "vertexGaugeMask": 32776,
+          "dest": 5062,
+          "flux": 40,
+          "group": 406,
+          "rawLow": "-183182470216",
+          "rawUpper": "-183182470164"
+        },
+        {
+          "ground": 5002,
+          "edge": 11,
+          "endpoints": [
+            3,
+            15
+          ],
+          "color": 2,
+          "vertexGaugeMask": 32768,
+          "dest": 5058,
+          "flux": 264,
+          "group": 305,
+          "rawLow": "-182272656840",
+          "rawUpper": "-182272656798"
+        },
+        {
+          "ground": 5002,
+          "edge": 12,
+          "endpoints": [
+            4,
+            15
+          ],
+          "color": 0,
+          "vertexGaugeMask": 0,
+          "dest": 4994,
+          "flux": 72,
+          "group": 85,
+          "rawLow": "-182706728172",
+          "rawUpper": "-182706728128"
+        },
+        {
+          "ground": 5002,
+          "edge": 13,
+          "endpoints": [
+            4,
+            13
+          ],
+          "color": 1,
+          "vertexGaugeMask": 16,
+          "dest": 5010,
+          "flux": 24,
+          "group": 406,
+          "rawLow": "-183182470216",
+          "rawUpper": "-183182470164"
+        },
+        {
+          "ground": 5002,
+          "edge": 14,
+          "endpoints": [
+            4,
+            16
+          ],
+          "color": 2,
+          "vertexGaugeMask": 0,
+          "dest": 5018,
+          "flux": 80,
+          "group": 305,
+          "rawLow": "-182272656840",
+          "rawUpper": "-182272656798"
+        },
+        {
+          "ground": 5002,
+          "edge": 15,
+          "endpoints": [
+            5,
+            16
+          ],
+          "color": 0,
+          "vertexGaugeMask": 65664,
+          "dest": 4634,
+          "flux": 144,
+          "group": 85,
+          "rawLow": "-182706728172",
+          "rawUpper": "-182706728128"
+        },
+        {
+          "ground": 5002,
+          "edge": 16,
+          "endpoints": [
+            5,
+            14
+          ],
+          "color": 1,
+          "vertexGaugeMask": 197024,
+          "dest": 5150,
+          "flux": 48,
+          "group": 406,
+          "rawLow": "-183182470216",
+          "rawUpper": "-183182470164"
+        },
+        {
+          "ground": 5002,
+          "edge": 17,
+          "endpoints": [
+            5,
+            17
+          ],
+          "color": 2,
+          "vertexGaugeMask": 131328,
+          "dest": 5518,
+          "flux": 160,
+          "group": 305,
+          "rawLow": "-182272656840",
+          "rawUpper": "-182272656798"
+        },
+        {
+          "ground": 5002,
+          "edge": 18,
+          "endpoints": [
+            6,
+            20
+          ],
+          "color": 0,
+          "vertexGaugeMask": 0,
+          "dest": 5034,
+          "flux": 2304,
+          "group": 85,
+          "rawLow": "-182706728172",
+          "rawUpper": "-182706728128"
+        },
+        {
+          "ground": 5002,
+          "edge": 19,
+          "endpoints": [
+            6,
+            15
+          ],
+          "color": 1,
+          "vertexGaugeMask": 0,
+          "dest": 5066,
+          "flux": 320,
+          "group": 406,
+          "rawLow": "-183182470216",
+          "rawUpper": "-183182470164"
+        },
+        {
+          "ground": 5002,
+          "edge": 20,
+          "endpoints": [
+            6,
+            18
+          ],
+          "color": 2,
+          "vertexGaugeMask": 64,
+          "dest": 5098,
+          "flux": 2112,
+          "group": 305,
+          "rawLow": "-182272656840",
+          "rawUpper": "-182272656798"
+        },
+        {
+          "ground": 5002,
+          "edge": 21,
+          "endpoints": [
+            7,
+            18
+          ],
+          "color": 0,
+          "vertexGaugeMask": 0,
+          "dest": 4874,
+          "flux": 576,
+          "group": 85,
+          "rawLow": "-182706728172",
+          "rawUpper": "-182706728128"
+        },
+        {
+          "ground": 5002,
+          "edge": 22,
+          "endpoints": [
+            7,
+            16
+          ],
+          "color": 1,
+          "vertexGaugeMask": 128,
+          "dest": 4618,
+          "flux": 192,
+          "group": 406,
+          "rawLow": "-183182470216",
+          "rawUpper": "-183182470164"
+        },
+        {
+          "ground": 5002,
+          "edge": 23,
+          "endpoints": [
+            7,
+            19
+          ],
+          "color": 2,
+          "vertexGaugeMask": 0,
+          "dest": 4746,
+          "flux": 640,
+          "group": 305,
+          "rawLow": "-182272656840",
+          "rawUpper": "-182272656798"
+        },
+        {
+          "ground": 5002,
+          "edge": 24,
+          "endpoints": [
+            8,
+            19
+          ],
+          "color": 0,
+          "vertexGaugeMask": 0,
+          "dest": 4490,
+          "flux": 1152,
+          "group": 85,
+          "rawLow": "-182706728172",
+          "rawUpper": "-182706728128"
+        },
+        {
+          "ground": 5002,
+          "edge": 25,
+          "endpoints": [
+            8,
+            17
+          ],
+          "color": 1,
+          "vertexGaugeMask": 256,
+          "dest": 5514,
+          "flux": 384,
+          "group": 406,
+          "rawLow": "-183182470216",
+          "rawUpper": "-183182470164"
+        },
+        {
+          "ground": 5002,
+          "edge": 26,
+          "endpoints": [
+            8,
+            20
+          ],
+          "color": 2,
+          "vertexGaugeMask": 0,
+          "dest": 6026,
+          "flux": 1280,
+          "group": 305,
+          "rawLow": "-182272656840",
+          "rawUpper": "-182272656798"
+        },
+        {
+          "ground": 5002,
+          "edge": 27,
+          "endpoints": [
+            9,
+            23
+          ],
+          "color": 0,
+          "vertexGaugeMask": 0,
+          "dest": 7050,
+          "flux": 2052,
+          "group": 85,
+          "rawLow": "-182706728172",
+          "rawUpper": "-182706728128"
+        },
+        {
+          "ground": 5002,
+          "edge": 28,
+          "endpoints": [
+            9,
+            18
+          ],
+          "color": 1,
+          "vertexGaugeMask": 262208,
+          "dest": 4970,
+          "flux": 2560,
+          "group": 406,
+          "rawLow": "-183182470216",
+          "rawUpper": "-183182470164"
+        },
+        {
+          "ground": 5002,
+          "edge": 29,
+          "endpoints": [
+            9,
+            21
+          ],
+          "color": 2,
+          "vertexGaugeMask": 262720,
+          "dest": 7018,
+          "flux": 516,
+          "group": 305,
+          "rawLow": "-182272656840",
+          "rawUpper": "-182272656798"
+        },
+        {
+          "ground": 5002,
+          "edge": 30,
+          "endpoints": [
+            10,
+            21
+          ],
+          "color": 0,
+          "vertexGaugeMask": 4719616,
+          "dest": 139,
+          "flux": 513,
+          "group": 85,
+          "rawLow": "-182706728172",
+          "rawUpper": "-182706728128"
+        },
+        {
+          "ground": 5002,
+          "edge": 31,
+          "endpoints": [
+            10,
+            19
+          ],
+          "color": 1,
+          "vertexGaugeMask": 524288,
+          "dest": 4234,
+          "flux": 1536,
+          "group": 406,
+          "rawLow": "-183182470216",
+          "rawUpper": "-183182470164"
+        },
+        {
+          "ground": 5002,
+          "edge": 32,
+          "endpoints": [
+            10,
+            22
+          ],
+          "color": 2,
+          "vertexGaugeMask": 4194304,
+          "dest": 907,
+          "flux": 1025,
+          "group": 305,
+          "rawLow": "-182272656840",
+          "rawUpper": "-182272656798"
+        },
+        {
+          "ground": 5002,
+          "edge": 33,
+          "endpoints": [
+            11,
+            22
+          ],
+          "color": 0,
+          "vertexGaugeMask": 0,
+          "dest": 906,
+          "flux": 1026,
+          "group": 85,
+          "rawLow": "-182706728172",
+          "rawUpper": "-182706728128"
+        },
+        {
+          "ground": 5002,
+          "edge": 34,
+          "endpoints": [
+            11,
+            20
+          ],
+          "color": 1,
+          "vertexGaugeMask": 1048576,
+          "dest": 6058,
+          "flux": 3072,
+          "group": 406,
+          "rawLow": "-183182470216",
+          "rawUpper": "-183182470164"
+        },
+        {
+          "ground": 5002,
+          "edge": 35,
+          "endpoints": [
+            11,
+            23
+          ],
+          "color": 2,
+          "vertexGaugeMask": 1050624,
+          "dest": 1962,
+          "flux": 2050,
+          "group": 305,
+          "rawLow": "-182272656840",
+          "rawUpper": "-182272656798"
+        }
+      ]
+    },
+    {
+      "kind": "hex",
+      "records": 8192,
+      "groups": 124,
+      "zero": 5423,
+      "parityCounts": [
+        1386,
+        1383,
+        5423
+      ],
+      "comm": 2592,
+      "phys": 1728,
+      "ground": [
+        860,
+        2110,
+        2914
+      ],
+      "first": [
+        2988,
+        3418,
+        7039
+      ],
+      "all": "0.168550522725",
+      "best": "0.168550522725",
+      "color": [
+        "0.168550522725",
+        "0.168550522725",
+        "0.168550522725"
+      ],
+      "generic": "0.051078355275",
+      "oldGap": "0.033460006500",
+      "strongGap": "0.033460006200",
+      "rows": [
+        {
+          "ground": 860,
+          "edge": 0,
+          "endpoints": [
+            0,
+            17
+          ],
+          "color": 0,
+          "vertexGaugeMask": 13307068,
+          "dest": 3234,
+          "flux": 2080,
+          "group": 25,
+          "rawLow": "-180703726895",
+          "rawUpper": "-180703726857"
+        },
+        {
+          "ground": 860,
+          "edge": 1,
+          "endpoints": [
+            0,
+            20
+          ],
+          "color": 1,
+          "vertexGaugeMask": 3195648,
+          "dest": 3937,
+          "flux": 33,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 860,
+          "edge": 2,
+          "endpoints": [
+            0,
+            12
+          ],
+          "color": 2,
+          "vertexGaugeMask": 274498,
+          "dest": 159,
+          "flux": 2049,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 860,
+          "edge": 3,
+          "endpoints": [
+            1,
+            12
+          ],
+          "color": 0,
+          "vertexGaugeMask": 8194,
+          "dest": 351,
+          "flux": 65,
+          "group": 25,
+          "rawLow": "-180703726895",
+          "rawUpper": "-180703726857"
+        },
+        {
+          "ground": 860,
+          "edge": 4,
+          "endpoints": [
+            1,
+            21
+          ],
+          "color": 1,
+          "vertexGaugeMask": 0,
+          "dest": 861,
+          "flux": 3,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 860,
+          "edge": 5,
+          "endpoints": [
+            1,
+            13
+          ],
+          "color": 2,
+          "vertexGaugeMask": 8192,
+          "dest": 350,
+          "flux": 66,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 860,
+          "edge": 6,
+          "endpoints": [
+            2,
+            13
+          ],
+          "color": 0,
+          "vertexGaugeMask": 0,
+          "dest": 862,
+          "flux": 130,
+          "group": 25,
+          "rawLow": "-180703726895",
+          "rawUpper": "-180703726857"
+        },
+        {
+          "ground": 860,
+          "edge": 7,
+          "endpoints": [
+            2,
+            22
+          ],
+          "color": 1,
+          "vertexGaugeMask": 4,
+          "dest": 858,
+          "flux": 6,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 860,
+          "edge": 8,
+          "endpoints": [
+            2,
+            14
+          ],
+          "color": 2,
+          "vertexGaugeMask": 0,
+          "dest": 856,
+          "flux": 132,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 860,
+          "edge": 9,
+          "endpoints": [
+            3,
+            14
+          ],
+          "color": 0,
+          "vertexGaugeMask": 0,
+          "dest": 852,
+          "flux": 260,
+          "group": 25,
+          "rawLow": "-180703726895",
+          "rawUpper": "-180703726857"
+        },
+        {
+          "ground": 860,
+          "edge": 10,
+          "endpoints": [
+            3,
+            23
+          ],
+          "color": 1,
+          "vertexGaugeMask": 8,
+          "dest": 836,
+          "flux": 12,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 860,
+          "edge": 11,
+          "endpoints": [
+            3,
+            15
+          ],
+          "color": 2,
+          "vertexGaugeMask": 0,
+          "dest": 844,
+          "flux": 264,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 860,
+          "edge": 12,
+          "endpoints": [
+            4,
+            15
+          ],
+          "color": 0,
+          "vertexGaugeMask": 0,
+          "dest": 892,
+          "flux": 520,
+          "group": 25,
+          "rawLow": "-180703726895",
+          "rawUpper": "-180703726857"
+        },
+        {
+          "ground": 860,
+          "edge": 13,
+          "endpoints": [
+            4,
+            18
+          ],
+          "color": 1,
+          "vertexGaugeMask": 0,
+          "dest": 796,
+          "flux": 24,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 860,
+          "edge": 14,
+          "endpoints": [
+            4,
+            16
+          ],
+          "color": 2,
+          "vertexGaugeMask": 16,
+          "dest": 828,
+          "flux": 528,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 860,
+          "edge": 15,
+          "endpoints": [
+            5,
+            16
+          ],
+          "color": 0,
+          "vertexGaugeMask": 66576,
+          "dest": 6972,
+          "flux": 1040,
+          "group": 25,
+          "rawLow": "-180703726895",
+          "rawUpper": "-180703726857"
+        },
+        {
+          "ground": 860,
+          "edge": 16,
+          "endpoints": [
+            5,
+            19
+          ],
+          "color": 1,
+          "vertexGaugeMask": 524416,
+          "dest": 1116,
+          "flux": 48,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 860,
+          "edge": 17,
+          "endpoints": [
+            5,
+            17
+          ],
+          "color": 2,
+          "vertexGaugeMask": 591024,
+          "dest": 7228,
+          "flux": 1056,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 860,
+          "edge": 18,
+          "endpoints": [
+            6,
+            23
+          ],
+          "color": 0,
+          "vertexGaugeMask": 0,
+          "dest": 988,
+          "flux": 2056,
+          "group": 25,
+          "rawLow": "-180703726895",
+          "rawUpper": "-180703726857"
+        },
+        {
+          "ground": 860,
+          "edge": 19,
+          "endpoints": [
+            6,
+            12
+          ],
+          "color": 1,
+          "vertexGaugeMask": 262208,
+          "dest": 668,
+          "flux": 2112,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 860,
+          "edge": 20,
+          "endpoints": [
+            6,
+            18
+          ],
+          "color": 2,
+          "vertexGaugeMask": 262144,
+          "dest": 540,
+          "flux": 72,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 860,
+          "edge": 21,
+          "endpoints": [
+            7,
+            18
+          ],
+          "color": 0,
+          "vertexGaugeMask": 0,
+          "dest": 604,
+          "flux": 80,
+          "group": 25,
+          "rawLow": "-180703726895",
+          "rawUpper": "-180703726857"
+        },
+        {
+          "ground": 860,
+          "edge": 22,
+          "endpoints": [
+            7,
+            13
+          ],
+          "color": 1,
+          "vertexGaugeMask": 0,
+          "dest": 348,
+          "flux": 192,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 860,
+          "edge": 23,
+          "endpoints": [
+            7,
+            19
+          ],
+          "color": 2,
+          "vertexGaugeMask": 128,
+          "dest": 92,
+          "flux": 144,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 860,
+          "edge": 24,
+          "endpoints": [
+            8,
+            19
+          ],
+          "color": 0,
+          "vertexGaugeMask": 0,
+          "dest": 1884,
+          "flux": 160,
+          "group": 25,
+          "rawLow": "-180703726895",
+          "rawUpper": "-180703726857"
+        },
+        {
+          "ground": 860,
+          "edge": 25,
+          "endpoints": [
+            8,
+            14
+          ],
+          "color": 1,
+          "vertexGaugeMask": 16384,
+          "dest": 848,
+          "flux": 384,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 860,
+          "edge": 26,
+          "endpoints": [
+            8,
+            20
+          ],
+          "color": 2,
+          "vertexGaugeMask": 16640,
+          "dest": 1872,
+          "flux": 288,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 860,
+          "edge": 27,
+          "endpoints": [
+            9,
+            20
+          ],
+          "color": 0,
+          "vertexGaugeMask": 2130432,
+          "dest": 2925,
+          "flux": 257,
+          "group": 25,
+          "rawLow": "-180703726895",
+          "rawUpper": "-180703726857"
+        },
+        {
+          "ground": 860,
+          "edge": 28,
+          "endpoints": [
+            9,
+            15
+          ],
+          "color": 1,
+          "vertexGaugeMask": 32768,
+          "dest": 876,
+          "flux": 768,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 860,
+          "edge": 29,
+          "endpoints": [
+            9,
+            21
+          ],
+          "color": 2,
+          "vertexGaugeMask": 2097152,
+          "dest": 2909,
+          "flux": 513,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 860,
+          "edge": 30,
+          "endpoints": [
+            10,
+            21
+          ],
+          "color": 0,
+          "vertexGaugeMask": 0,
+          "dest": 2908,
+          "flux": 514,
+          "group": 25,
+          "rawLow": "-180703726895",
+          "rawUpper": "-180703726857"
+        },
+        {
+          "ground": 860,
+          "edge": 31,
+          "endpoints": [
+            10,
+            16
+          ],
+          "color": 1,
+          "vertexGaugeMask": 1024,
+          "dest": 7004,
+          "flux": 1536,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 860,
+          "edge": 32,
+          "endpoints": [
+            10,
+            22
+          ],
+          "color": 2,
+          "vertexGaugeMask": 0,
+          "dest": 4956,
+          "flux": 1026,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 860,
+          "edge": 33,
+          "endpoints": [
+            11,
+            22
+          ],
+          "color": 0,
+          "vertexGaugeMask": 4194308,
+          "dest": 4954,
+          "flux": 1028,
+          "group": 25,
+          "rawLow": "-180703726895",
+          "rawUpper": "-180703726857"
+        },
+        {
+          "ground": 860,
+          "edge": 34,
+          "endpoints": [
+            11,
+            17
+          ],
+          "color": 1,
+          "vertexGaugeMask": 12584972,
+          "dest": 5058,
+          "flux": 3072,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 860,
+          "edge": 35,
+          "endpoints": [
+            11,
+            23
+          ],
+          "color": 2,
+          "vertexGaugeMask": 8388616,
+          "dest": 964,
+          "flux": 2052,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2110,
+          "edge": 0,
+          "endpoints": [
+            0,
+            17
+          ],
+          "color": 0,
+          "vertexGaugeMask": 13307068,
+          "dest": 1984,
+          "flux": 2080,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2110,
+          "edge": 1,
+          "endpoints": [
+            0,
+            20
+          ],
+          "color": 1,
+          "vertexGaugeMask": 3195648,
+          "dest": 1027,
+          "flux": 33,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2110,
+          "edge": 2,
+          "endpoints": [
+            0,
+            12
+          ],
+          "color": 2,
+          "vertexGaugeMask": 274498,
+          "dest": 3069,
+          "flux": 2049,
+          "group": 25,
+          "rawLow": "-180703726895",
+          "rawUpper": "-180703726857"
+        },
+        {
+          "ground": 2110,
+          "edge": 3,
+          "endpoints": [
+            1,
+            12
+          ],
+          "color": 0,
+          "vertexGaugeMask": 8194,
+          "dest": 2621,
+          "flux": 65,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2110,
+          "edge": 4,
+          "endpoints": [
+            1,
+            21
+          ],
+          "color": 1,
+          "vertexGaugeMask": 0,
+          "dest": 2111,
+          "flux": 3,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2110,
+          "edge": 5,
+          "endpoints": [
+            1,
+            13
+          ],
+          "color": 2,
+          "vertexGaugeMask": 8192,
+          "dest": 2620,
+          "flux": 66,
+          "group": 25,
+          "rawLow": "-180703726895",
+          "rawUpper": "-180703726857"
+        },
+        {
+          "ground": 2110,
+          "edge": 6,
+          "endpoints": [
+            2,
+            13
+          ],
+          "color": 0,
+          "vertexGaugeMask": 0,
+          "dest": 2108,
+          "flux": 130,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2110,
+          "edge": 7,
+          "endpoints": [
+            2,
+            22
+          ],
+          "color": 1,
+          "vertexGaugeMask": 4,
+          "dest": 2104,
+          "flux": 6,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2110,
+          "edge": 8,
+          "endpoints": [
+            2,
+            14
+          ],
+          "color": 2,
+          "vertexGaugeMask": 0,
+          "dest": 2106,
+          "flux": 132,
+          "group": 25,
+          "rawLow": "-180703726895",
+          "rawUpper": "-180703726857"
+        },
+        {
+          "ground": 2110,
+          "edge": 9,
+          "endpoints": [
+            3,
+            14
+          ],
+          "color": 0,
+          "vertexGaugeMask": 0,
+          "dest": 2102,
+          "flux": 260,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2110,
+          "edge": 10,
+          "endpoints": [
+            3,
+            23
+          ],
+          "color": 1,
+          "vertexGaugeMask": 8,
+          "dest": 2086,
+          "flux": 12,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2110,
+          "edge": 11,
+          "endpoints": [
+            3,
+            15
+          ],
+          "color": 2,
+          "vertexGaugeMask": 0,
+          "dest": 2094,
+          "flux": 264,
+          "group": 25,
+          "rawLow": "-180703726895",
+          "rawUpper": "-180703726857"
+        },
+        {
+          "ground": 2110,
+          "edge": 12,
+          "endpoints": [
+            4,
+            15
+          ],
+          "color": 0,
+          "vertexGaugeMask": 0,
+          "dest": 2078,
+          "flux": 520,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2110,
+          "edge": 13,
+          "endpoints": [
+            4,
+            18
+          ],
+          "color": 1,
+          "vertexGaugeMask": 0,
+          "dest": 2174,
+          "flux": 24,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2110,
+          "edge": 14,
+          "endpoints": [
+            4,
+            16
+          ],
+          "color": 2,
+          "vertexGaugeMask": 16,
+          "dest": 2142,
+          "flux": 528,
+          "group": 25,
+          "rawLow": "-180703726895",
+          "rawUpper": "-180703726857"
+        },
+        {
+          "ground": 2110,
+          "edge": 15,
+          "endpoints": [
+            5,
+            16
+          ],
+          "color": 0,
+          "vertexGaugeMask": 66576,
+          "dest": 4190,
+          "flux": 1040,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2110,
+          "edge": 16,
+          "endpoints": [
+            5,
+            19
+          ],
+          "color": 1,
+          "vertexGaugeMask": 524416,
+          "dest": 3902,
+          "flux": 48,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2110,
+          "edge": 17,
+          "endpoints": [
+            5,
+            17
+          ],
+          "color": 2,
+          "vertexGaugeMask": 591024,
+          "dest": 5982,
+          "flux": 1056,
+          "group": 25,
+          "rawLow": "-180703726895",
+          "rawUpper": "-180703726857"
+        },
+        {
+          "ground": 2110,
+          "edge": 18,
+          "endpoints": [
+            6,
+            23
+          ],
+          "color": 0,
+          "vertexGaugeMask": 0,
+          "dest": 2238,
+          "flux": 2056,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2110,
+          "edge": 19,
+          "endpoints": [
+            6,
+            12
+          ],
+          "color": 1,
+          "vertexGaugeMask": 262208,
+          "dest": 2558,
+          "flux": 2112,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2110,
+          "edge": 20,
+          "endpoints": [
+            6,
+            18
+          ],
+          "color": 2,
+          "vertexGaugeMask": 262144,
+          "dest": 2430,
+          "flux": 72,
+          "group": 25,
+          "rawLow": "-180703726895",
+          "rawUpper": "-180703726857"
+        },
+        {
+          "ground": 2110,
+          "edge": 21,
+          "endpoints": [
+            7,
+            18
+          ],
+          "color": 0,
+          "vertexGaugeMask": 0,
+          "dest": 2366,
+          "flux": 80,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2110,
+          "edge": 22,
+          "endpoints": [
+            7,
+            13
+          ],
+          "color": 1,
+          "vertexGaugeMask": 0,
+          "dest": 2622,
+          "flux": 192,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2110,
+          "edge": 23,
+          "endpoints": [
+            7,
+            19
+          ],
+          "color": 2,
+          "vertexGaugeMask": 128,
+          "dest": 2878,
+          "flux": 144,
+          "group": 25,
+          "rawLow": "-180703726895",
+          "rawUpper": "-180703726857"
+        },
+        {
+          "ground": 2110,
+          "edge": 24,
+          "endpoints": [
+            8,
+            19
+          ],
+          "color": 0,
+          "vertexGaugeMask": 0,
+          "dest": 3134,
+          "flux": 160,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2110,
+          "edge": 25,
+          "endpoints": [
+            8,
+            14
+          ],
+          "color": 1,
+          "vertexGaugeMask": 16384,
+          "dest": 2098,
+          "flux": 384,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2110,
+          "edge": 26,
+          "endpoints": [
+            8,
+            20
+          ],
+          "color": 2,
+          "vertexGaugeMask": 16640,
+          "dest": 3122,
+          "flux": 288,
+          "group": 25,
+          "rawLow": "-180703726895",
+          "rawUpper": "-180703726857"
+        },
+        {
+          "ground": 2110,
+          "edge": 27,
+          "endpoints": [
+            9,
+            20
+          ],
+          "color": 0,
+          "vertexGaugeMask": 2130432,
+          "dest": 15,
+          "flux": 257,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2110,
+          "edge": 28,
+          "endpoints": [
+            9,
+            15
+          ],
+          "color": 1,
+          "vertexGaugeMask": 32768,
+          "dest": 2062,
+          "flux": 768,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2110,
+          "edge": 29,
+          "endpoints": [
+            9,
+            21
+          ],
+          "color": 2,
+          "vertexGaugeMask": 2097152,
+          "dest": 63,
+          "flux": 513,
+          "group": 25,
+          "rawLow": "-180703726895",
+          "rawUpper": "-180703726857"
+        },
+        {
+          "ground": 2110,
+          "edge": 30,
+          "endpoints": [
+            10,
+            21
+          ],
+          "color": 0,
+          "vertexGaugeMask": 0,
+          "dest": 62,
+          "flux": 514,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2110,
+          "edge": 31,
+          "endpoints": [
+            10,
+            16
+          ],
+          "color": 1,
+          "vertexGaugeMask": 1024,
+          "dest": 4158,
+          "flux": 1536,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2110,
+          "edge": 32,
+          "endpoints": [
+            10,
+            22
+          ],
+          "color": 2,
+          "vertexGaugeMask": 0,
+          "dest": 6206,
+          "flux": 1026,
+          "group": 25,
+          "rawLow": "-180703726895",
+          "rawUpper": "-180703726857"
+        },
+        {
+          "ground": 2110,
+          "edge": 33,
+          "endpoints": [
+            11,
+            22
+          ],
+          "color": 0,
+          "vertexGaugeMask": 4194308,
+          "dest": 6200,
+          "flux": 1028,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2110,
+          "edge": 34,
+          "endpoints": [
+            11,
+            17
+          ],
+          "color": 1,
+          "vertexGaugeMask": 12584972,
+          "dest": 6304,
+          "flux": 3072,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2110,
+          "edge": 35,
+          "endpoints": [
+            11,
+            23
+          ],
+          "color": 2,
+          "vertexGaugeMask": 8388616,
+          "dest": 2214,
+          "flux": 2052,
+          "group": 25,
+          "rawLow": "-180703726895",
+          "rawUpper": "-180703726857"
+        },
+        {
+          "ground": 2914,
+          "edge": 0,
+          "endpoints": [
+            0,
+            17
+          ],
+          "color": 0,
+          "vertexGaugeMask": 13307068,
+          "dest": 1180,
+          "flux": 2080,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2914,
+          "edge": 1,
+          "endpoints": [
+            0,
+            20
+          ],
+          "color": 1,
+          "vertexGaugeMask": 3195648,
+          "dest": 1887,
+          "flux": 33,
+          "group": 25,
+          "rawLow": "-180703726895",
+          "rawUpper": "-180703726857"
+        },
+        {
+          "ground": 2914,
+          "edge": 2,
+          "endpoints": [
+            0,
+            12
+          ],
+          "color": 2,
+          "vertexGaugeMask": 274498,
+          "dest": 2209,
+          "flux": 2049,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2914,
+          "edge": 3,
+          "endpoints": [
+            1,
+            12
+          ],
+          "color": 0,
+          "vertexGaugeMask": 8194,
+          "dest": 2401,
+          "flux": 65,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2914,
+          "edge": 4,
+          "endpoints": [
+            1,
+            21
+          ],
+          "color": 1,
+          "vertexGaugeMask": 0,
+          "dest": 2915,
+          "flux": 3,
+          "group": 25,
+          "rawLow": "-180703726895",
+          "rawUpper": "-180703726857"
+        },
+        {
+          "ground": 2914,
+          "edge": 5,
+          "endpoints": [
+            1,
+            13
+          ],
+          "color": 2,
+          "vertexGaugeMask": 8192,
+          "dest": 2400,
+          "flux": 66,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2914,
+          "edge": 6,
+          "endpoints": [
+            2,
+            13
+          ],
+          "color": 0,
+          "vertexGaugeMask": 0,
+          "dest": 2912,
+          "flux": 130,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2914,
+          "edge": 7,
+          "endpoints": [
+            2,
+            22
+          ],
+          "color": 1,
+          "vertexGaugeMask": 4,
+          "dest": 2916,
+          "flux": 6,
+          "group": 25,
+          "rawLow": "-180703726895",
+          "rawUpper": "-180703726857"
+        },
+        {
+          "ground": 2914,
+          "edge": 8,
+          "endpoints": [
+            2,
+            14
+          ],
+          "color": 2,
+          "vertexGaugeMask": 0,
+          "dest": 2918,
+          "flux": 132,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2914,
+          "edge": 9,
+          "endpoints": [
+            3,
+            14
+          ],
+          "color": 0,
+          "vertexGaugeMask": 0,
+          "dest": 2922,
+          "flux": 260,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2914,
+          "edge": 10,
+          "endpoints": [
+            3,
+            23
+          ],
+          "color": 1,
+          "vertexGaugeMask": 8,
+          "dest": 2938,
+          "flux": 12,
+          "group": 25,
+          "rawLow": "-180703726895",
+          "rawUpper": "-180703726857"
+        },
+        {
+          "ground": 2914,
+          "edge": 11,
+          "endpoints": [
+            3,
+            15
+          ],
+          "color": 2,
+          "vertexGaugeMask": 0,
+          "dest": 2930,
+          "flux": 264,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2914,
+          "edge": 12,
+          "endpoints": [
+            4,
+            15
+          ],
+          "color": 0,
+          "vertexGaugeMask": 0,
+          "dest": 2882,
+          "flux": 520,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2914,
+          "edge": 13,
+          "endpoints": [
+            4,
+            18
+          ],
+          "color": 1,
+          "vertexGaugeMask": 0,
+          "dest": 2850,
+          "flux": 24,
+          "group": 25,
+          "rawLow": "-180703726895",
+          "rawUpper": "-180703726857"
+        },
+        {
+          "ground": 2914,
+          "edge": 14,
+          "endpoints": [
+            4,
+            16
+          ],
+          "color": 2,
+          "vertexGaugeMask": 16,
+          "dest": 2818,
+          "flux": 528,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2914,
+          "edge": 15,
+          "endpoints": [
+            5,
+            16
+          ],
+          "color": 0,
+          "vertexGaugeMask": 66576,
+          "dest": 4866,
+          "flux": 1040,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2914,
+          "edge": 16,
+          "endpoints": [
+            5,
+            19
+          ],
+          "color": 1,
+          "vertexGaugeMask": 524416,
+          "dest": 3170,
+          "flux": 48,
+          "group": 25,
+          "rawLow": "-180703726895",
+          "rawUpper": "-180703726857"
+        },
+        {
+          "ground": 2914,
+          "edge": 17,
+          "endpoints": [
+            5,
+            17
+          ],
+          "color": 2,
+          "vertexGaugeMask": 591024,
+          "dest": 5122,
+          "flux": 1056,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2914,
+          "edge": 18,
+          "endpoints": [
+            6,
+            23
+          ],
+          "color": 0,
+          "vertexGaugeMask": 0,
+          "dest": 3042,
+          "flux": 2056,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2914,
+          "edge": 19,
+          "endpoints": [
+            6,
+            12
+          ],
+          "color": 1,
+          "vertexGaugeMask": 262208,
+          "dest": 2722,
+          "flux": 2112,
+          "group": 25,
+          "rawLow": "-180703726895",
+          "rawUpper": "-180703726857"
+        },
+        {
+          "ground": 2914,
+          "edge": 20,
+          "endpoints": [
+            6,
+            18
+          ],
+          "color": 2,
+          "vertexGaugeMask": 262144,
+          "dest": 2594,
+          "flux": 72,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2914,
+          "edge": 21,
+          "endpoints": [
+            7,
+            18
+          ],
+          "color": 0,
+          "vertexGaugeMask": 0,
+          "dest": 2658,
+          "flux": 80,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2914,
+          "edge": 22,
+          "endpoints": [
+            7,
+            13
+          ],
+          "color": 1,
+          "vertexGaugeMask": 0,
+          "dest": 2402,
+          "flux": 192,
+          "group": 25,
+          "rawLow": "-180703726895",
+          "rawUpper": "-180703726857"
+        },
+        {
+          "ground": 2914,
+          "edge": 23,
+          "endpoints": [
+            7,
+            19
+          ],
+          "color": 2,
+          "vertexGaugeMask": 128,
+          "dest": 2146,
+          "flux": 144,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2914,
+          "edge": 24,
+          "endpoints": [
+            8,
+            19
+          ],
+          "color": 0,
+          "vertexGaugeMask": 0,
+          "dest": 3938,
+          "flux": 160,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2914,
+          "edge": 25,
+          "endpoints": [
+            8,
+            14
+          ],
+          "color": 1,
+          "vertexGaugeMask": 16384,
+          "dest": 2926,
+          "flux": 384,
+          "group": 25,
+          "rawLow": "-180703726895",
+          "rawUpper": "-180703726857"
+        },
+        {
+          "ground": 2914,
+          "edge": 26,
+          "endpoints": [
+            8,
+            20
+          ],
+          "color": 2,
+          "vertexGaugeMask": 16640,
+          "dest": 3950,
+          "flux": 288,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2914,
+          "edge": 27,
+          "endpoints": [
+            9,
+            20
+          ],
+          "color": 0,
+          "vertexGaugeMask": 2130432,
+          "dest": 851,
+          "flux": 257,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2914,
+          "edge": 28,
+          "endpoints": [
+            9,
+            15
+          ],
+          "color": 1,
+          "vertexGaugeMask": 32768,
+          "dest": 2898,
+          "flux": 768,
+          "group": 25,
+          "rawLow": "-180703726895",
+          "rawUpper": "-180703726857"
+        },
+        {
+          "ground": 2914,
+          "edge": 29,
+          "endpoints": [
+            9,
+            21
+          ],
+          "color": 2,
+          "vertexGaugeMask": 2097152,
+          "dest": 867,
+          "flux": 513,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2914,
+          "edge": 30,
+          "endpoints": [
+            10,
+            21
+          ],
+          "color": 0,
+          "vertexGaugeMask": 0,
+          "dest": 866,
+          "flux": 514,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2914,
+          "edge": 31,
+          "endpoints": [
+            10,
+            16
+          ],
+          "color": 1,
+          "vertexGaugeMask": 1024,
+          "dest": 4962,
+          "flux": 1536,
+          "group": 25,
+          "rawLow": "-180703726895",
+          "rawUpper": "-180703726857"
+        },
+        {
+          "ground": 2914,
+          "edge": 32,
+          "endpoints": [
+            10,
+            22
+          ],
+          "color": 2,
+          "vertexGaugeMask": 0,
+          "dest": 7010,
+          "flux": 1026,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2914,
+          "edge": 33,
+          "endpoints": [
+            11,
+            22
+          ],
+          "color": 0,
+          "vertexGaugeMask": 4194308,
+          "dest": 7012,
+          "flux": 1028,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        },
+        {
+          "ground": 2914,
+          "edge": 34,
+          "endpoints": [
+            11,
+            17
+          ],
+          "color": 1,
+          "vertexGaugeMask": 12584972,
+          "dest": 7164,
+          "flux": 3072,
+          "group": 25,
+          "rawLow": "-180703726895",
+          "rawUpper": "-180703726857"
+        },
+        {
+          "ground": 2914,
+          "edge": 35,
+          "endpoints": [
+            11,
+            23
+          ],
+          "color": 2,
+          "vertexGaugeMask": 8388616,
+          "dest": 3066,
+          "flux": 2052,
+          "group": 9,
+          "rawLow": "-183829913438",
+          "rawUpper": "-183829913376"
+        }
+      ]
+    }
+  ]
+}

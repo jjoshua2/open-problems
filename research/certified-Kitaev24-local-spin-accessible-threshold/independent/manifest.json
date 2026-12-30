@@ -1,0 +1,10 @@
+{
+  "author": "739dc8f592d8d8dc013b1dd2114ba2c574b692d9",
+  "path": "research/certified-Kitaev24-local-spin-accessible-threshold/independent/",
+  "status": "Independent exact PASS",
+  "files": {
+    "research/certified-Kitaev24-local-spin-accessible-threshold/independent/README.md": "4a438919fe045ddd879ce5b66d8539595a32f1b5",
+    "research/certified-Kitaev24-local-spin-accessible-threshold/independent/alternate.js": "832b91624a5afb6883e035287346dfb4902c04e1",
+    "research/certified-Kitaev24-local-spin-accessible-threshold/independent/receipt.json": "f72e6332b1645ee26603225c7fde0d3408543fa1"
+  }
+}

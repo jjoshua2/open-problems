@@ -1,0 +1,48 @@
+{
+  "officialRepository": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+  "sourceCommit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+  "readbacks": [
+    {
+      "path": "data/Kitaev/honeycomb-3x4_24_P_K-1.json",
+      "pin": "b42a0bb7eb48e92fc933a87725505d604d0f6776",
+      "main": "b42a0bb7eb48e92fc933a87725505d604d0f6776",
+      "bytesEqual": true
+    },
+    {
+      "path": "data/Kitaev/honeycomb-hex24_24_P_K-1.json",
+      "pin": "ba50e288afd8d18e956873a3d472b2d5419b5f49",
+      "main": "ba50e288afd8d18e956873a3d472b2d5419b5f49",
+      "bytesEqual": true
+    }
+  ],
+  "preclaim": "fdf9a1fbb98998710d94b1295999a2d3720596a5",
+  "lowerIndex": "2f3444f7967c554919ac74eca8f6c3491ea624d7",
+  "priorManifest": "71e1381353b852782de60f16af2523727f4fc403",
+  "priorAuthor": "b6ef00541c0117f48244ba73e801471ed1ad2b58",
+  "priorIndependent": "b2ab424dd275865b820370b6c3e9e6b85c17b089",
+  "earlierIndependentGround": "cf4719b5f5f3f827b5911a08c183ce5360ace34e",
+  "priorFiles": {
+    "AUTHOR.md": "7dbcb32d06d7cfe4920986bab23affcb7fa39363",
+    "verify.js": "7c67ef9d165d76b1f6a16b2ac1db71af7567f350",
+    "Kitaev24_rect_first_excitation_receipt_20261227.json": "c7055cba77db8fdb2d7a0aa0235fb25af528ee1e",
+    "Kitaev24_hex_first_excitation_receipt_20261227.json": "0a6249eedfdc5c8bea53095e9c53cabb1bc69078",
+    "groups_rect_000.json": "b1962d825772bfc6901094a68ee71462af04853c",
+    "groups_rect_040.json": "4d0ad9dc6667d629c7639c5c7b0a574b54be0cee",
+    "groups_rect_080.json": "c241344cde5dd3b2cfc77dfefed26e12d7885acb",
+    "groups_rect_120.json": "0ce15d90d51426f10b3a98a46268911bbc388901",
+    "groups_rect_160.json": "7426ad4d18f8ef8941b8d48c586e4ef4ccf032f0",
+    "groups_rect_200.json": "38bcf783e3fb3a12e2a77061b0375e64d450b8ce",
+    "groups_rect_240.json": "1b5329b6458ab7d530eba62e398c636229f2032a",
+    "groups_rect_280.json": "21068c912831664c90f38f2cae03cd23c02d00fc",
+    "groups_rect_320.json": "f371a4224272c1729341688b71ffc5abe58db985",
+    "groups_rect_360.json": "975209c41cabacc66e06b0ad2c881070242dda7e",
+    "groups_rect_400.json": "8e4b47bc346994ec13c2e1e4b362f00c101b526f",
+    "groups_rect_440.json": "903e542913f895189c3102d487c6a61f59a30ad7",
+    "groups_hex_000.json": "2ef40b6942f74db6f39832e1e85786c6069740e1",
+    "groups_hex_040.json": "abb0706ccb6a005c178482b4c040a5c4709d7bd3",
+    "groups_hex_080.json": "e795c497d9f607741e3acc9f3bd6429d16f5fea7",
+    "groups_hex_120.json": "05f79d294fb86dc6faf3dbf758a777996287a183",
+    "honeycomb-3x4_24_P_K-1.source.json": "b42a0bb7eb48e92fc933a87725505d604d0f6776",
+    "honeycomb-hex24_24_P_K-1.source.json": "ba50e288afd8d18e956873a3d472b2d5419b5f49"
+  }
+}
