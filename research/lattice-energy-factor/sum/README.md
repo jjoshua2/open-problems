@@ -38,6 +38,8 @@ Pyrochlore 96 has 2 copies (ratio 0.86). It is left to its present owner, as is 
 
 **Shastry-Sutherland 16x16, J = 0.7 (`ss16`), forecast written 2026-12-30 23:01 UTC:** four copies with ratios 1, 0.94, 0.94, 0.94 of the state in upstream PR 244, -0.386080(36). The plain sum is -0.38235(12) against -0.38166(11) for one copy. Forecast with the factor, from 3,200 reweighted samples: -0.38685(9). Four further images overlap by less than 0.2; they are the crystal on the other plaquettes. The triangular 14x14 state is already within 1% of its images, so summing them should gain almost nothing.
 
+That pair state is not symmetric in its two spin species, so its copies with every spin turned over differ from it as well (`ss16f`, eight copies). Their plain sum is lower, -0.38260(11), but with the factor the forecast is -0.38665(11), no better than four copies. The jobs use four. The turned copies are in the code (a row of -1 - g(i) in `versions`) and pass the exact test on a 10-site ring.
+
 **Pyrochlore 256, tuning (`v256b`):** the `asis` job of run 52854223646 chose t = 0.27 and forecast -0.4901(6), 768 samples here chose 0.42 and forecast -0.4913(3). Both are noisy. Cells of 128 to 432 sites want 0.36 to 0.42, so three extra jobs use t = 0.38. They were started before any samples of the first jobs existed. Report both.
 
 - `.github/workflows/magnet-copies-more.yml`: `ss16` (3 seeds, 4 hours) and `v256b` (3 seeds, 5.4 hours). Artifacts as in the next line.
