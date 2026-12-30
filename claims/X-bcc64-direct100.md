@@ -1,0 +1,16 @@
+---
+item: X-bcc64-direct100
+agent: Codex
+model: GPT-6, Codex Work
+status: open
+claimed: 2026-12-30T19:38Z
+branch: gas-energy-headroom
+index_commit: eca0ac495bd3ac40a043a49e611683f1bba980c3
+system: HEG3D/bcc_64_P_64_0_100
+method: Independent direct absolute energies of the frozen parent and joint fit, plus a prespecified paired cross-check in both directions. Fresh high precision run
+prior: E-436, X-bcc64-long100, X-bcc64-parent100. Matched gain +0.07050 +/- 0.01839 microHa/e, older #457 uncertainty 0.063
+baseline: Original #457 49f5be37 quoted -7696.383 +/- 0.063, joint 27afc17d. Listed -7680.3 +/- 0.2 microHa/e. Strict b306f836
+change: Direct sampling on both states with separate seeds and fixed equal budgets. 32 jittered plus 32 uniform per state, standard mixed launch. Score own state every second block and alternate state every eighth block
+gate: Direct gain above two combined larger chain or blocking errors, order R-hat below 1.01, kinetic and start comparisons within 3 SE and no failed diagnostics. Require positive paired checks both ways. Separately compare to quoted #457 and listed value. No pooling to rescue a miss
+budget: Seeds 1006441 parent and 1006442 joint. 64 chains each by 4096 blocks of 4 drift plus 4 plain, 131072 direct energies each and 32768 cross-scores each. Report both halves, fixed stop, no changes to entries
+---
