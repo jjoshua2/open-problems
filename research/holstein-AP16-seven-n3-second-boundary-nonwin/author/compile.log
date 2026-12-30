@@ -1,0 +1,28 @@
+lift.cpp: In constructor ‘Sha::Sha()’:
+lift.cpp:42:43: warning: ‘int SHA256_Init(SHA256_CTX*)’ is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+   42 |  SHA256_CTX c;string buf;Sha(){SHA256_Init(&c);buf.reserve(1<<20);}
+      |                                ~~~~~~~~~~~^~~~
+In file included from lift.cpp:16:
+/usr/include/openssl/sha.h:73:27: note: declared here
+   73 | OSSL_DEPRECATEDIN_3_0 int SHA256_Init(SHA256_CTX *c);
+      |                           ^~~~~~~~~~~
+lift.cpp: In member function ‘void Sha::add(const std::string&)’:
+lift.cpp:43:68: warning: ‘int SHA256_Update(SHA256_CTX*, const void*, size_t)’ is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+   43 |  void add(const string&s){buf+=s;if(buf.size()>1<<20){SHA256_Update(&c,buf.data(),buf.size());buf.clear();}}
+      |                                                       ~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/openssl/sha.h:74:27: note: declared here
+   74 | OSSL_DEPRECATEDIN_3_0 int SHA256_Update(SHA256_CTX *c,
+      |                           ^~~~~~~~~~~~~
+lift.cpp: In member function ‘std::string Sha::finish()’:
+lift.cpp:44:31: warning: ‘int SHA256_Update(SHA256_CTX*, const void*, size_t)’ is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+   44 |  string finish(){SHA256_Update(&c,buf.data(),buf.size());unsigned char x[32];SHA256_Final(x,&c);const char*h="0123456789abcdef";string s;for(auto v:x){s+=h[v>>4];s+=h[v&15];}return s;}
+      |                  ~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/openssl/sha.h:74:27: note: declared here
+   74 | OSSL_DEPRECATEDIN_3_0 int SHA256_Update(SHA256_CTX *c,
+      |                           ^~~~~~~~~~~~~
+lift.cpp:44:90: warning: ‘int SHA256_Final(unsigned char*, SHA256_CTX*)’ is deprecated: Since OpenSSL 3.0 [-Wdeprecated-declarations]
+   44 |  string finish(){SHA256_Update(&c,buf.data(),buf.size());unsigned char x[32];SHA256_Final(x,&c);const char*h="0123456789abcdef";string s;for(auto v:x){s+=h[v>>4];s+=h[v&15];}return s;}
+      |                                                                              ~~~~~~~~~~~~^~~~~~
+/usr/include/openssl/sha.h:76:27: note: declared here
+   76 | OSSL_DEPRECATEDIN_3_0 int SHA256_Final(unsigned char *md, SHA256_CTX *c);
+      |                           ^~~~~~~~~~~~

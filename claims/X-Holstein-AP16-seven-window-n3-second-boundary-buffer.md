@@ -2,7 +2,7 @@
 item: X-Holstein-AP16-seven-window-n3-second-boundary-buffer
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T16:41Z
 branch: research-index
 index_commit: c270a39b49eefb2093f5ecec246f96dcb5441cbc
@@ -16,3 +16,5 @@ budget: 2CPU/30min/3.5GiB hard; aggregate≥512MiB guard; independent proof mand
 ---
 
 Actual preclaim audit eb31fac9956d149206099ff8f48bb651a8ffff550e7d405df4d44687af5b334e clean, target not among untouched or QDot scopes. Parent independently closed in same change. User authorized ~2h bounded scale-up. Sole prospective next buffer, no candidate scored.
+
+Completed independent finite PASS/infinite NONWIN: 56 strict negative boundary rows. See [result](../research/holstein-AP16-seven-n3-second-boundary-nonwin/RESULT.md). No change to global bound.

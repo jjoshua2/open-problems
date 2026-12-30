@@ -1,0 +1,10 @@
+Fixed prior graph/failing keys reproduced; added 20073 rows
+Fixed targeted parent graph/failing keys reproduced; added 1736 rows
+PREFLIGHT P 1244326 Qc 3293709 S 4559844 directed 29847132 ext directed 11127886 T 6086069 bytes 1721683524 graph ad10b79fbd6fc33b28727978d9c6c9c7682ed8e5348c3728a19a713d6678c09a
+CG 1 residual 264.3 target 2.64753e-09
+CG 51 residual 0.248815 target 2.64753e-09
+CG 101 residual 8.29928e-07 target 2.64753e-09
+CG converged 120 recurrence 1.94895e-09 true 1.94898e-09 target 2.64753e-09
+FROZEN witness 394826766f443977df3d05ddb8181449ad1fb79a5e0ff792e40b2634937d7434
+S exact rows 4559844 bad 0 min 28085251940624268735484917/28188718956000000000000
+T exact rows 6086069 bad 56 min -700043099453450698355680402608/14174937108000000000000
