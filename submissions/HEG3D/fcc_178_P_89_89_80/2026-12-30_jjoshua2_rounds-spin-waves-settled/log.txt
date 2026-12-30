@@ -1,0 +1,8 @@
+Settled measurement of fcc_178_P_89_89_80, microhartree per electron, seed 210661072858387
+fcc_178_P_89_89_80 relaxed in 6+1 rounds, left 0; D when set 225 -388, after relaxing 204 -385 t 114
+fcc_178_P_89_89_80 warm-up 10: D 33.9 -111.5 +- 3.9 acc 0.61 0.10 swap 0.19 t 272
+fcc_178_P_89_89_80 warm-up 20: D -7.9 -66.4 +- 4.1 acc 0.59 0.11 swap 0.19 t 432
+fcc_178_P_89_89_80 warm-up 30: D -38.7 -52.8 +- 5.1 acc 0.60 0.13 swap 0.19 t 591
+fcc_178_P_89_89_80 warm-up 40: D -43.5 -54.1 +- 5.6 acc 0.61 0.14 swap 0.19 t 800
+fcc_178_P_89_89_80 warm-up ends after 40 blocks, D differs by 10.6 +- 8.1; settled -48.8 +- 4.1, end of the published run 1.7 +- 1.8
+RESULT {'cell': 'fcc_178_P_89_89_80', 'energy': -9435.01, 'error': 0.36, 'high': -9434.87, 'high_se': 0.5, 'low': -9435.16, 'low_se': 0.52, 'D_high': -47.29, 'D_low': -50.98, 'D_se': 5.25, 'warm': 40, 'samples': 2048, 'seconds': 1905.85, 'seed': 210661072858387, 'D_published': 1.73, 'D_published_se': 1.75, 'published': -9437.54, 'published_se': 0.15, 'shift': 2.53, 'shift_se': 0.39}
