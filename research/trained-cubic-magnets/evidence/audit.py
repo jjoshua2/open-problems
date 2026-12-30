@@ -34,6 +34,7 @@ def check(arm):
     assert meta['checkpoint_sha256'] == R.file_digest(PACKAGE / 'checkpoints' / ('host-' + arm + '.dat'))
     assert read(d / 'logpsi.log')['pass'] and read(d / 'upstream-logpsi.log')['pass']
     cards = []
+    issues = []
     for name, seed in zip(('first', 'second'), plan['seeds']):
         path = d / (name + '.json')
         if not path.exists():
@@ -42,6 +43,7 @@ def check(arm):
         c = read(path)
         assert c['variant'] == name and c['seed'] == seed and c['research'] == meta
         problems = R.audit_card(inst, c, name)
+        issues.extend(problems)
         print(arm, name, c['status'], c['n_samples'], 'audit', problems, 'unreliable sigma', R.unreliable_sigma(c))
         report = read(d / (name + '.diagnostics.json'))
         assert report['seed'] == seed and report['mode'] == 'observe' and report['provenance'] == meta
@@ -63,14 +65,23 @@ def check(arm):
         cards.append(c)
     summary = read(d / 'summary.json')
     if (d / 'entry.json').exists():
-        assert len(cards) == 2
+        assert len(cards) == 2 and not issues
+        assert all(c['full_budget'] and c['qualified'] and c['n_samples'] == 65536 for c in cards)
         entry = read(d / 'entry.json')
         assert combine(inst, *cards) == entry
         assert summary['passed'] == (entry['verified'] and entry['claim_ready'] and not entry['problems'])
         for k in ('energy_per_site', 'sigma_per_site', 'agreement_sigmas', 'unreliable_sigma_seeds'):
             assert entry[k] == summary[k]
     else:
-        assert summary['passed'] is False
+        assert summary['passed'] is False and summary['second_skipped']
+        assert summary['failed_stage'] == 'first' and summary['returncode'] == 3
+        assert len(cards) == 1 and not cards[0]['qualified'] and issues
+        assert set(issues).issubset(summary['problems'])
+        stop, burn, n = {'96-1': ('time_cap', 4112, 16384),
+                         '96-2': ('time_cap_in_burn_in', 3524, 0)}[arm]
+        assert summary['stop'] == cards[0]['stop'] == stop and cards[0]['n_burn'] == burn
+        assert summary['n_samples'] == cards[0]['n_samples'] == n
+        assert (cards[0].get('energy_per_site') is None) == (n == 0)
     print(arm, 'original pair passed:', summary['passed'], 'problems:', summary.get('problems'))
 
 

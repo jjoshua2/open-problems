@@ -1,0 +1,171 @@
+[score] Heisenberg/shuriken_96_P: PT exchange on the J1 and J2 graph (distance <= 2), 256 chains x 16 replicas; budget 65536 samples; cap 4.0 h; seed 7796201
+[guide] 4096 corrected sweeps plus 16 ordinary sweeps
+[guide] outer 0.471, direct 0.713, dense replays 40, max checked error 9.75e-09
+[score] burn-in 4/4112 sweeps per chain, 0.5 min
+[spin] cold burn estimate exceeds the cap, awaiting warm timings
+[guide] outer 0.608, direct 0.644, dense replays 649, max checked error 9.95e-09
+[score] burn-in 68/4112 sweeps per chain, 5.0 min
+[spin] estimated guide 4.81 h vs 4 h cap, screen options {'spin_burn': 1705, 'second': True, 'spin_chains': 32}
+[guide] outer 0.620, direct 0.640, dense replays 1300, max checked error 9.95e-09
+[score] burn-in 132/4112 sweeps per chain, 9.4 min
+[spin] estimated guide 4.76 h vs 4 h cap, screen options {'spin_burn': 1720, 'second': True, 'spin_chains': 32}
+[guide] outer 0.624, direct 0.638, dense replays 1981, max checked error 9.99e-09
+[score] burn-in 196/4112 sweeps per chain, 13.8 min
+[spin] estimated guide 4.71 h vs 4 h cap, screen options {'spin_burn': 1741, 'second': True, 'spin_chains': 32}
+[guide] outer 0.627, direct 0.637, dense replays 2592, max checked error 9.99e-09
+[score] burn-in 260/4112 sweeps per chain, 18.2 min
+[spin] estimated guide 4.66 h vs 4 h cap, screen options {'spin_burn': 1762, 'second': True, 'spin_chains': 32}
+[guide] outer 0.628, direct 0.637, dense replays 3240, max checked error 9.99e-09
+[score] burn-in 324/4112 sweeps per chain, 22.5 min
+[spin] estimated guide 4.64 h vs 4 h cap, screen options {'spin_burn': 1767, 'second': True, 'spin_chains': 32}
+[guide] outer 0.629, direct 0.636, dense replays 3905, max checked error 9.99e-09
+[score] burn-in 388/4112 sweeps per chain, 26.9 min
+[spin] estimated guide 4.65 h vs 4 h cap, screen options {'spin_burn': 1767, 'second': True, 'spin_chains': 32}
+[guide] outer 0.629, direct 0.636, dense replays 4550, max checked error 9.99e-09
+[score] burn-in 452/4112 sweeps per chain, 31.3 min
+[spin] estimated guide 4.65 h vs 4 h cap, screen options {'spin_burn': 1767, 'second': True, 'spin_chains': 32}
+[guide] outer 0.629, direct 0.636, dense replays 5190, max checked error 9.99e-09
+[score] burn-in 516/4112 sweeps per chain, 35.7 min
+[spin] estimated guide 4.67 h vs 4 h cap, screen options {'spin_burn': 1758, 'second': True, 'spin_chains': 32}
+[guide] outer 0.630, direct 0.636, dense replays 5858, max checked error 9.99e-09
+[score] burn-in 580/4112 sweeps per chain, 40.1 min
+[spin] estimated guide 4.67 h vs 4 h cap, screen options {'spin_burn': 1758, 'second': True, 'spin_chains': 32}
+[guide] outer 0.630, direct 0.636, dense replays 6479, max checked error 9.99e-09
+[score] burn-in 644/4112 sweeps per chain, 44.5 min
+[spin] estimated guide 4.67 h vs 4 h cap, screen options {'spin_burn': 1758, 'second': True, 'spin_chains': 32}
+[guide] outer 0.630, direct 0.636, dense replays 7118, max checked error 9.99e-09
+[score] burn-in 708/4112 sweeps per chain, 48.9 min
+[spin] estimated guide 4.68 h vs 4 h cap, screen options {'spin_burn': 1752, 'second': True, 'spin_chains': 32}
+[guide] outer 0.630, direct 0.636, dense replays 7739, max checked error 9.99e-09
+[score] burn-in 772/4112 sweeps per chain, 53.2 min
+[spin] estimated guide 4.66 h vs 4 h cap, screen options {'spin_burn': 1763, 'second': True, 'spin_chains': 32}
+[guide] outer 0.630, direct 0.636, dense replays 8365, max checked error 9.99e-09
+[score] burn-in 836/4112 sweeps per chain, 57.6 min
+[spin] estimated guide 4.66 h vs 4 h cap, screen options {'spin_burn': 1763, 'second': True, 'spin_chains': 32}
+[guide] outer 0.631, direct 0.636, dense replays 9005, max checked error 9.99e-09
+[score] burn-in 900/4112 sweeps per chain, 61.9 min
+[spin] estimated guide 4.66 h vs 4 h cap, screen options {'spin_burn': 1763, 'second': True, 'spin_chains': 32}
+[guide] outer 0.631, direct 0.636, dense replays 9691, max checked error 9.99e-09
+[score] burn-in 964/4112 sweeps per chain, 66.3 min
+[spin] estimated guide 4.64 h vs 4 h cap, screen options {'spin_burn': 1769, 'second': True, 'spin_chains': 32}
+[guide] outer 0.631, direct 0.636, dense replays 10315, max checked error 9.99e-09
+[score] burn-in 1028/4112 sweeps per chain, 70.6 min
+[spin] estimated guide 4.59 h vs 4 h cap, screen options {'spin_burn': 1797, 'second': True, 'spin_chains': 32}
+[guide] outer 0.631, direct 0.635, dense replays 10936, max checked error 9.99e-09
+[score] burn-in 1092/4112 sweeps per chain, 74.9 min
+[spin] estimated guide 4.59 h vs 4 h cap, screen options {'spin_burn': 1797, 'second': True, 'spin_chains': 32}
+[guide] outer 0.631, direct 0.635, dense replays 11589, max checked error 9.99e-09
+[score] burn-in 1156/4112 sweeps per chain, 79.2 min
+[spin] estimated guide 4.59 h vs 4 h cap, screen options {'spin_burn': 1797, 'second': True, 'spin_chains': 32}
+[guide] outer 0.631, direct 0.635, dense replays 12213, max checked error 9.99e-09
+[score] burn-in 1220/4112 sweeps per chain, 83.6 min
+[spin] estimated guide 4.62 h vs 4 h cap, screen options {'spin_burn': 1780, 'second': True, 'spin_chains': 32}
+[guide] outer 0.631, direct 0.635, dense replays 12837, max checked error 9.99e-09
+[score] burn-in 1284/4112 sweeps per chain, 87.9 min
+[spin] estimated guide 4.63 h vs 4 h cap, screen options {'spin_burn': 1777, 'second': True, 'spin_chains': 32}
+[guide] outer 0.631, direct 0.635, dense replays 13510, max checked error 9.99e-09
+[score] burn-in 1348/4112 sweeps per chain, 92.3 min
+[spin] estimated guide 4.63 h vs 4 h cap, screen options {'spin_burn': 1777, 'second': True, 'spin_chains': 32}
+[guide] outer 0.631, direct 0.635, dense replays 14145, max checked error 1.00e-08
+[score] burn-in 1412/4112 sweeps per chain, 96.6 min
+[spin] estimated guide 4.63 h vs 4 h cap, screen options {'spin_burn': 1777, 'second': True, 'spin_chains': 32}
+[guide] outer 0.631, direct 0.635, dense replays 14788, max checked error 1.00e-08
+[score] burn-in 1476/4112 sweeps per chain, 100.9 min
+[spin] estimated guide 4.64 h vs 4 h cap, screen options {'spin_burn': 1773, 'second': True, 'spin_chains': 32}
+[guide] outer 0.632, direct 0.635, dense replays 15427, max checked error 1.00e-08
+[score] burn-in 1540/4112 sweeps per chain, 105.3 min
+[spin] estimated guide 4.63 h vs 4 h cap, screen options {'spin_burn': 1778, 'second': True, 'spin_chains': 32}
+[guide] outer 0.632, direct 0.635, dense replays 16058, max checked error 1.00e-08
+[score] burn-in 1604/4112 sweeps per chain, 109.6 min
+[spin] estimated guide 4.63 h vs 4 h cap, screen options {'spin_burn': 1778, 'second': True, 'spin_chains': 32}
+[guide] outer 0.632, direct 0.635, dense replays 16759, max checked error 1.00e-08
+[score] burn-in 1668/4112 sweeps per chain, 113.9 min
+[spin] estimated guide 4.62 h vs 4 h cap, screen options {'spin_burn': 1786, 'second': True, 'spin_chains': 32}
+[guide] outer 0.632, direct 0.635, dense replays 17434, max checked error 1.00e-08
+[score] burn-in 1732/4112 sweeps per chain, 118.3 min
+[spin] estimated guide 4.62 h vs 4 h cap, screen options {'spin_burn': 1786, 'second': True, 'spin_chains': 32}
+[guide] outer 0.632, direct 0.635, dense replays 18074, max checked error 1.00e-08
+[score] burn-in 1796/4112 sweeps per chain, 122.6 min
+[spin] estimated guide 4.62 h vs 4 h cap, screen options {'spin_burn': 1786, 'second': True, 'spin_chains': 32}
+[guide] outer 0.632, direct 0.635, dense replays 18707, max checked error 1.00e-08
+[score] burn-in 1860/4112 sweeps per chain, 126.9 min
+[spin] estimated guide 4.63 h vs 4 h cap, screen options {'spin_burn': 1777, 'second': True, 'spin_chains': 32}
+[guide] outer 0.632, direct 0.635, dense replays 19335, max checked error 1.00e-08
+[score] burn-in 1924/4112 sweeps per chain, 131.3 min
+[spin] estimated guide 4.63 h vs 4 h cap, screen options {'spin_burn': 1777, 'second': True, 'spin_chains': 32}
+[guide] outer 0.632, direct 0.635, dense replays 19993, max checked error 1.00e-08
+[score] burn-in 1988/4112 sweeps per chain, 135.7 min
+[spin] estimated guide 4.66 h vs 4 h cap, screen options {'spin_burn': 1755, 'second': True, 'spin_chains': 32}
+[guide] outer 0.632, direct 0.635, dense replays 20614, max checked error 1.00e-08
+[score] burn-in 2052/4112 sweeps per chain, 140.1 min
+[spin] estimated guide 4.66 h vs 4 h cap, screen options {'spin_burn': 1754, 'second': True, 'spin_chains': 32}
+[guide] outer 0.632, direct 0.635, dense replays 21287, max checked error 1.00e-08
+[score] burn-in 2116/4112 sweeps per chain, 144.5 min
+[spin] estimated guide 4.66 h vs 4 h cap, screen options {'spin_burn': 1761, 'second': True, 'spin_chains': 32}
+[guide] outer 0.632, direct 0.635, dense replays 21984, max checked error 1.00e-08
+[score] burn-in 2180/4112 sweeps per chain, 148.8 min
+[spin] estimated guide 4.66 h vs 4 h cap, screen options {'spin_burn': 1761, 'second': True, 'spin_chains': 32}
+[guide] outer 0.632, direct 0.635, dense replays 22634, max checked error 1.00e-08
+[score] burn-in 2244/4112 sweeps per chain, 153.3 min
+[spin] estimated guide 4.66 h vs 4 h cap, screen options {'spin_burn': 1761, 'second': True, 'spin_chains': 32}
+[guide] outer 0.632, direct 0.635, dense replays 23338, max checked error 1.00e-08
+[score] burn-in 2308/4112 sweeps per chain, 157.7 min
+[spin] estimated guide 4.66 h vs 4 h cap, screen options {'spin_burn': 1756, 'second': True, 'spin_chains': 32}
+[guide] outer 0.632, direct 0.635, dense replays 23956, max checked error 1.00e-08
+[score] burn-in 2372/4112 sweeps per chain, 162.1 min
+[spin] estimated guide 4.67 h vs 4 h cap, screen options {'spin_burn': 1751, 'second': True, 'spin_chains': 32}
+[guide] outer 0.632, direct 0.635, dense replays 24646, max checked error 1.00e-08
+[score] burn-in 2436/4112 sweeps per chain, 166.5 min
+[spin] estimated guide 4.67 h vs 4 h cap, screen options {'spin_burn': 1751, 'second': True, 'spin_chains': 32}
+[guide] outer 0.632, direct 0.635, dense replays 25315, max checked error 1.00e-08
+[score] burn-in 2500/4112 sweeps per chain, 170.8 min
+[spin] estimated guide 4.66 h vs 4 h cap, screen options {'spin_burn': 1760, 'second': True, 'spin_chains': 32}
+[guide] outer 0.632, direct 0.635, dense replays 25938, max checked error 1.00e-08
+[score] burn-in 2564/4112 sweeps per chain, 175.1 min
+[spin] estimated guide 4.64 h vs 4 h cap, screen options {'spin_burn': 1780, 'second': True, 'spin_chains': 32}
+[guide] outer 0.632, direct 0.635, dense replays 26618, max checked error 1.00e-08
+[score] burn-in 2628/4112 sweeps per chain, 179.5 min
+[spin] estimated guide 4.64 h vs 4 h cap, screen options {'spin_burn': 1780, 'second': True, 'spin_chains': 32}
+[guide] outer 0.632, direct 0.635, dense replays 27258, max checked error 1.00e-08
+[score] burn-in 2692/4112 sweeps per chain, 183.9 min
+[spin] estimated guide 4.64 h vs 4 h cap, screen options {'spin_burn': 1780, 'second': True, 'spin_chains': 32}
+[guide] outer 0.632, direct 0.635, dense replays 27940, max checked error 1.00e-08
+[score] burn-in 2756/4112 sweeps per chain, 188.3 min
+[spin] estimated guide 4.65 h vs 4 h cap, screen options {'spin_burn': 1768, 'second': True, 'spin_chains': 32}
+[guide] outer 0.632, direct 0.635, dense replays 28610, max checked error 1.00e-08
+[score] burn-in 2820/4112 sweeps per chain, 192.6 min
+[spin] estimated guide 4.66 h vs 4 h cap, screen options {'spin_burn': 1758, 'second': True, 'spin_chains': 32}
+[guide] outer 0.632, direct 0.635, dense replays 29308, max checked error 1.00e-08
+[score] burn-in 2884/4112 sweeps per chain, 197.1 min
+[spin] estimated guide 4.66 h vs 4 h cap, screen options {'spin_burn': 1758, 'second': True, 'spin_chains': 32}
+[guide] outer 0.632, direct 0.635, dense replays 29921, max checked error 1.00e-08
+[score] burn-in 2948/4112 sweeps per chain, 201.5 min
+[spin] estimated guide 4.66 h vs 4 h cap, screen options {'spin_burn': 1758, 'second': True, 'spin_chains': 32}
+[guide] outer 0.632, direct 0.635, dense replays 30587, max checked error 1.00e-08
+[score] burn-in 3012/4112 sweeps per chain, 205.9 min
+[spin] estimated guide 4.67 h vs 4 h cap, screen options {'spin_burn': 1754, 'second': True, 'spin_chains': 32}
+[guide] outer 0.632, direct 0.635, dense replays 31236, max checked error 1.00e-08
+[score] burn-in 3076/4112 sweeps per chain, 210.2 min
+[spin] estimated guide 4.65 h vs 4 h cap, screen options {'spin_burn': 1773, 'second': True, 'spin_chains': 32}
+[guide] outer 0.632, direct 0.635, dense replays 31903, max checked error 1.00e-08
+[score] burn-in 3140/4112 sweeps per chain, 214.6 min
+[spin] estimated guide 4.65 h vs 4 h cap, screen options {'spin_burn': 1773, 'second': True, 'spin_chains': 32}
+[guide] outer 0.632, direct 0.635, dense replays 32583, max checked error 1.00e-08
+[score] burn-in 3204/4112 sweeps per chain, 218.9 min
+[spin] estimated guide 4.65 h vs 4 h cap, screen options {'spin_burn': 1773, 'second': True, 'spin_chains': 32}
+[guide] outer 0.632, direct 0.635, dense replays 33252, max checked error 1.00e-08
+[score] burn-in 3268/4112 sweeps per chain, 223.1 min
+[spin] estimated guide 4.63 h vs 4 h cap, screen options {'spin_burn': 1817, 'second': True, 'spin_chains': 32}
+[guide] outer 0.632, direct 0.635, dense replays 33891, max checked error 1.00e-08
+[score] burn-in 3332/4112 sweeps per chain, 227.5 min
+[spin] estimated guide 4.63 h vs 4 h cap, screen options {'spin_burn': 1817, 'second': True, 'spin_chains': 32}
+[guide] outer 0.632, direct 0.635, dense replays 34554, max checked error 1.00e-08
+[score] burn-in 3396/4112 sweeps per chain, 231.9 min
+[spin] estimated guide 4.63 h vs 4 h cap, screen options {'spin_burn': 1817, 'second': True, 'spin_chains': 32}
+[guide] outer 0.632, direct 0.635, dense replays 35170, max checked error 1.00e-08
+[score] burn-in 3460/4112 sweeps per chain, 236.2 min
+[spin] estimated guide 4.65 h vs 4 h cap, screen options {'spin_burn': 1784, 'second': True, 'spin_chains': 32}
+[guide] outer 0.632, direct 0.635, dense replays 35833, max checked error 1.00e-08
+[score] burn-in 3524/4112 sweeps per chain, 240.6 min
+[spin] estimated guide 4.66 h vs 4 h cap, screen options {'spin_burn': 1758, 'second': True, 'spin_chains': 32}
+[score] time_cap_in_burn_in after 0 samples, no estimate

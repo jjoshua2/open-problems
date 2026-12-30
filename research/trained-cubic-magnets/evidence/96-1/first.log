@@ -1,0 +1,145 @@
+[score] Heisenberg/shuriken_96_P: PT exchange on the J1 and J2 graph (distance <= 2), 256 chains x 16 replicas; budget 65536 samples; cap 4.0 h; seed 7796101
+[guide] 4096 corrected sweeps plus 16 ordinary sweeps
+[guide] outer 0.515, direct 0.699, dense replays 47, max checked error 9.95e-09
+[score] burn-in 4/4112 sweeps per chain, 0.3 min
+[spin] cold burn estimate exceeds the cap, awaiting warm timings
+[guide] outer 0.625, direct 0.639, dense replays 690, max checked error 9.97e-09
+[score] burn-in 68/4112 sweeps per chain, 3.3 min
+[guide] outer 0.632, direct 0.635, dense replays 1337, max checked error 1.00e-08
+[score] burn-in 132/4112 sweeps per chain, 6.2 min
+[guide] outer 0.635, direct 0.633, dense replays 1975, max checked error 1.00e-08
+[score] burn-in 196/4112 sweeps per chain, 9.2 min
+[guide] outer 0.636, direct 0.633, dense replays 2645, max checked error 1.00e-08
+[score] burn-in 260/4112 sweeps per chain, 12.1 min
+[guide] outer 0.637, direct 0.632, dense replays 3311, max checked error 1.00e-08
+[score] burn-in 324/4112 sweeps per chain, 15.1 min
+[guide] outer 0.638, direct 0.632, dense replays 3946, max checked error 1.00e-08
+[score] burn-in 388/4112 sweeps per chain, 18.0 min
+[guide] outer 0.639, direct 0.632, dense replays 4598, max checked error 1.00e-08
+[score] burn-in 452/4112 sweeps per chain, 21.0 min
+[guide] outer 0.639, direct 0.632, dense replays 5244, max checked error 1.00e-08
+[score] burn-in 516/4112 sweeps per chain, 24.0 min
+[guide] outer 0.639, direct 0.632, dense replays 5900, max checked error 1.00e-08
+[score] burn-in 580/4112 sweeps per chain, 26.9 min
+[guide] outer 0.639, direct 0.632, dense replays 6541, max checked error 1.00e-08
+[score] burn-in 644/4112 sweeps per chain, 29.8 min
+[guide] outer 0.639, direct 0.632, dense replays 7190, max checked error 1.00e-08
+[score] burn-in 708/4112 sweeps per chain, 32.8 min
+[guide] outer 0.639, direct 0.632, dense replays 7866, max checked error 1.00e-08
+[score] burn-in 772/4112 sweeps per chain, 35.7 min
+[guide] outer 0.640, direct 0.632, dense replays 8496, max checked error 1.00e-08
+[score] burn-in 836/4112 sweeps per chain, 38.7 min
+[guide] outer 0.640, direct 0.632, dense replays 9176, max checked error 1.00e-08
+[score] burn-in 900/4112 sweeps per chain, 41.7 min
+[guide] outer 0.640, direct 0.632, dense replays 9835, max checked error 1.00e-08
+[score] burn-in 964/4112 sweeps per chain, 44.6 min
+[guide] outer 0.640, direct 0.632, dense replays 10465, max checked error 1.00e-08
+[score] burn-in 1028/4112 sweeps per chain, 47.6 min
+[guide] outer 0.640, direct 0.631, dense replays 11113, max checked error 1.00e-08
+[score] burn-in 1092/4112 sweeps per chain, 50.5 min
+[guide] outer 0.640, direct 0.631, dense replays 11739, max checked error 1.00e-08
+[score] burn-in 1156/4112 sweeps per chain, 53.5 min
+[guide] outer 0.640, direct 0.631, dense replays 12344, max checked error 1.00e-08
+[score] burn-in 1220/4112 sweeps per chain, 56.4 min
+[guide] outer 0.640, direct 0.631, dense replays 12975, max checked error 1.00e-08
+[score] burn-in 1284/4112 sweeps per chain, 59.4 min
+[guide] outer 0.640, direct 0.631, dense replays 13602, max checked error 1.00e-08
+[score] burn-in 1348/4112 sweeps per chain, 62.3 min
+[guide] outer 0.640, direct 0.631, dense replays 14231, max checked error 1.00e-08
+[score] burn-in 1412/4112 sweeps per chain, 65.3 min
+[guide] outer 0.640, direct 0.631, dense replays 14882, max checked error 1.00e-08
+[score] burn-in 1476/4112 sweeps per chain, 68.2 min
+[guide] outer 0.640, direct 0.631, dense replays 15591, max checked error 1.00e-08
+[score] burn-in 1540/4112 sweeps per chain, 71.2 min
+[guide] outer 0.640, direct 0.631, dense replays 16229, max checked error 1.00e-08
+[score] burn-in 1604/4112 sweeps per chain, 74.1 min
+[guide] outer 0.640, direct 0.631, dense replays 16903, max checked error 1.00e-08
+[score] burn-in 1668/4112 sweeps per chain, 77.1 min
+[guide] outer 0.640, direct 0.631, dense replays 17591, max checked error 1.00e-08
+[score] burn-in 1732/4112 sweeps per chain, 80.0 min
+[guide] outer 0.641, direct 0.631, dense replays 18250, max checked error 1.00e-08
+[score] burn-in 1796/4112 sweeps per chain, 83.0 min
+[guide] outer 0.641, direct 0.631, dense replays 18877, max checked error 1.00e-08
+[score] burn-in 1860/4112 sweeps per chain, 86.0 min
+[guide] outer 0.641, direct 0.631, dense replays 19532, max checked error 1.00e-08
+[score] burn-in 1924/4112 sweeps per chain, 88.9 min
+[guide] outer 0.641, direct 0.631, dense replays 20211, max checked error 1.00e-08
+[score] burn-in 1988/4112 sweeps per chain, 91.9 min
+[guide] outer 0.641, direct 0.631, dense replays 20850, max checked error 1.00e-08
+[score] burn-in 2052/4112 sweeps per chain, 94.9 min
+[guide] outer 0.641, direct 0.631, dense replays 21488, max checked error 1.00e-08
+[score] burn-in 2116/4112 sweeps per chain, 97.8 min
+[guide] outer 0.641, direct 0.631, dense replays 22137, max checked error 1.00e-08
+[score] burn-in 2180/4112 sweeps per chain, 100.8 min
+[guide] outer 0.641, direct 0.631, dense replays 22810, max checked error 1.00e-08
+[score] burn-in 2244/4112 sweeps per chain, 103.7 min
+[guide] outer 0.641, direct 0.631, dense replays 23515, max checked error 1.00e-08
+[score] burn-in 2308/4112 sweeps per chain, 106.7 min
+[guide] outer 0.641, direct 0.631, dense replays 24166, max checked error 1.00e-08
+[score] burn-in 2372/4112 sweeps per chain, 109.6 min
+[guide] outer 0.641, direct 0.631, dense replays 24805, max checked error 1.00e-08
+[score] burn-in 2436/4112 sweeps per chain, 112.6 min
+[guide] outer 0.641, direct 0.631, dense replays 25477, max checked error 1.00e-08
+[score] burn-in 2500/4112 sweeps per chain, 115.5 min
+[guide] outer 0.641, direct 0.631, dense replays 26125, max checked error 1.00e-08
+[score] burn-in 2564/4112 sweeps per chain, 118.5 min
+[guide] outer 0.641, direct 0.631, dense replays 26731, max checked error 1.00e-08
+[score] burn-in 2628/4112 sweeps per chain, 121.4 min
+[guide] outer 0.641, direct 0.631, dense replays 27355, max checked error 1.00e-08
+[score] burn-in 2692/4112 sweeps per chain, 124.3 min
+[guide] outer 0.641, direct 0.631, dense replays 28031, max checked error 1.00e-08
+[score] burn-in 2756/4112 sweeps per chain, 127.3 min
+[guide] outer 0.641, direct 0.631, dense replays 28695, max checked error 1.00e-08
+[score] burn-in 2820/4112 sweeps per chain, 130.2 min
+[guide] outer 0.641, direct 0.631, dense replays 29332, max checked error 1.00e-08
+[score] burn-in 2884/4112 sweeps per chain, 133.2 min
+[guide] outer 0.641, direct 0.631, dense replays 29994, max checked error 1.00e-08
+[score] burn-in 2948/4112 sweeps per chain, 136.2 min
+[guide] outer 0.641, direct 0.631, dense replays 30634, max checked error 1.00e-08
+[score] burn-in 3012/4112 sweeps per chain, 139.1 min
+[guide] outer 0.641, direct 0.631, dense replays 31300, max checked error 1.00e-08
+[score] burn-in 3076/4112 sweeps per chain, 142.0 min
+[guide] outer 0.641, direct 0.631, dense replays 31939, max checked error 1.00e-08
+[score] burn-in 3140/4112 sweeps per chain, 145.0 min
+[guide] outer 0.641, direct 0.631, dense replays 32608, max checked error 1.00e-08
+[score] burn-in 3204/4112 sweeps per chain, 147.9 min
+[guide] outer 0.641, direct 0.631, dense replays 33269, max checked error 1.00e-08
+[score] burn-in 3268/4112 sweeps per chain, 150.9 min
+[guide] outer 0.641, direct 0.631, dense replays 33885, max checked error 1.00e-08
+[score] burn-in 3332/4112 sweeps per chain, 153.8 min
+[guide] outer 0.641, direct 0.631, dense replays 34571, max checked error 1.00e-08
+[score] burn-in 3396/4112 sweeps per chain, 156.8 min
+[guide] outer 0.641, direct 0.631, dense replays 35232, max checked error 1.00e-08
+[score] burn-in 3460/4112 sweeps per chain, 159.7 min
+[guide] outer 0.641, direct 0.631, dense replays 35909, max checked error 1.00e-08
+[score] burn-in 3524/4112 sweeps per chain, 162.7 min
+[guide] outer 0.641, direct 0.631, dense replays 36520, max checked error 1.00e-08
+[score] burn-in 3588/4112 sweeps per chain, 165.7 min
+[guide] outer 0.641, direct 0.631, dense replays 37172, max checked error 1.00e-08
+[score] burn-in 3652/4112 sweeps per chain, 168.6 min
+[guide] outer 0.641, direct 0.631, dense replays 37828, max checked error 1.00e-08
+[score] burn-in 3716/4112 sweeps per chain, 171.6 min
+[guide] outer 0.641, direct 0.631, dense replays 38515, max checked error 1.00e-08
+[score] burn-in 3780/4112 sweeps per chain, 174.5 min
+[guide] outer 0.641, direct 0.631, dense replays 39155, max checked error 1.00e-08
+[score] burn-in 3844/4112 sweeps per chain, 177.5 min
+[guide] outer 0.641, direct 0.631, dense replays 39781, max checked error 1.00e-08
+[score] burn-in 3908/4112 sweeps per chain, 180.4 min
+[guide] outer 0.641, direct 0.631, dense replays 40432, max checked error 1.00e-08
+[score] burn-in 3972/4112 sweeps per chain, 183.4 min
+[guide] outer 0.641, direct 0.631, dense replays 41088, max checked error 1.00e-08
+[score] burn-in 4036/4112 sweeps per chain, 186.3 min
+[guide] outer 0.641, direct 0.631, dense replays 41705, max checked error 1.00e-08
+[score] burn-in 4096/4112 sweeps per chain, 189.1 min
+[score] burn-in 4112/4112 sweeps per chain, 226.2 min
+[guide] production uses corrected PT, four physical guide refreshes and a full exchange sweep per draw
+[guide] block 0 sampling 139.86 s, physical exchanges accepted 82628/393216 cumulative
+[score] local-energy check (block 0): max |dE| 5.68e-14, pass True, 256 rows per call (too few rows for a larger batch)
+[spin] block 1: sqrt_below_3 (see pair-96-1/first.diagnostics.json)
+[spin] block 1: pct1_below_3 (see pair-96-1/first.diagnostics.json)
+[spin] block 1: spikes (see pair-96-1/first.diagnostics.json)
+[guide] block 1 sampling 137.22 s, physical exchanges accepted 165447/786432 cumulative
+[guide] block 2 sampling 138.21 s, physical exchanges accepted 248325/1179648 cumulative
+[guide] block 3 sampling 138.01 s, physical exchanges accepted 330936/1572864 cumulative
+[score] 16384 samples, 240.7 min, E_total -169.025250, sigma_total 0.0145
+[score] screen E/site -0.44016992 +- 3.8e-05, status warn, qualified False, 16384 samples, 4.01 h

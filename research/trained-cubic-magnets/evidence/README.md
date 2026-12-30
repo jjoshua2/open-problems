@@ -7,5 +7,9 @@ Each directory contains the unmodified public evidence files from the correspond
 | Cell and arm | Artifact ID | ZIP SHA-256 |
 |---|---:|---|
 | [64 combined](https://github.com/jjoshua2/open-problems/actions/runs/52650192265/job/162933309486) | 18205840044 | `5bcbb445f755fb205ac753389f9c6c58cb6e88a3e9b1c4f95e64808b5b53140c` |
+| [96 basic](https://github.com/jjoshua2/open-problems/actions/runs/52650192265/job/162933308977) | 18213081069 | `51498c5453d6fe9d29bf24bbe43c34e58eacead946c75e1261df68b18d2b4cf5` |
+| [96 combined](https://github.com/jjoshua2/open-problems/actions/runs/52650192265/job/162933309497) | 18211809206 | `0eac91a0063e0e084eab3e95e224ffb0cbc2fb959360e678bc912fbe67c71019` |
+
+**One of three research pairs passed.** [64 combined](64-2/summary.json) qualified with warnings and is in [upstream PR #659](https://github.com/quantum-many-body-leaderboard/open-problems/pull/659). Both 96-site jobs ended at the first sampler's time limit. [Basic](96-1/summary.json) produced only 16,384 draws and [combined](96-2/summary.json) stopped after 3,524 guided sweeps with no draws. The verifier skipped both second samplers. Neither directory has a second card or combined entry. Neither is eligible. The failed overall workflow includes the successful 64-site job.
 
 Use `python3 audit.py /path/to/pinned-verifier` with its instance files present. This verifies the digests, checks both cards, reconstructs the energy from all reported blocks and repeats the original combination offline. A successful replay confirms the recorded verdict, including any failures. See the [research log](https://github.com/jjoshua2/open-problems/blob/research-index/log/2026-12-30-X-trained-cubic-magnets-Codex.md) for warnings, comparisons and submission decisions.

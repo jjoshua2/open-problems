@@ -1,0 +1,29 @@
+{
+  "mode": "research",
+  "passed": false,
+  "failed_stage": "first",
+  "returncode": 3,
+  "problems": [
+    "invalid energy or uncertainty",
+    "incomplete or unqualified score",
+    "first: invalid spin host work counts",
+    "first: missing, inconsistent or failed guided burn evidence",
+    "first: missing, inconsistent or failed hybrid PT evidence",
+    "first: unqualified score",
+    "first: full budget not established",
+    "first: missing or short burn-in",
+    "first: sample count mismatch",
+    "first: missing, malformed or failed checks in gates",
+    "first: failed check in gates",
+    "first: invalid energy or uncertainty"
+  ],
+  "log": "first.log",
+  "second_skipped": true,
+  "score": "first.json",
+  "failed_checks": [
+    "time_cap_in_burn_in",
+    "hybrid"
+  ],
+  "stop": "time_cap_in_burn_in",
+  "n_samples": 0
+}

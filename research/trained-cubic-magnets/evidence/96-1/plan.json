@@ -1,0 +1,67 @@
+{
+  "seeds": [
+    7796101,
+    7796102
+  ],
+  "instance_id": "Heisenberg/shuriken_96_P",
+  "inputs": [
+    "--state",
+    "c:fast.so",
+    "--params",
+    "host-96-1.dat",
+    "--chunk-size",
+    "4096",
+    "--host-chunk",
+    "8192"
+  ],
+  "provenance": {
+    "instance_sha256": "149500bc91e724da38fe455deebbdc3a49230855135572e54fe9d107680ae40a",
+    "verifier_sha256": "f2ff44ca36e099b01d52ff81a7d985ed9d8d8e7949388caf010b2186f954a86c",
+    "verifier_commit": "248067cfa4da20afa2d92c50c1670c1254aa2b9b",
+    "dependencies": {
+      "python": "3.13.18",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "netket": "3.23.0",
+      "jax": "0.8.3",
+      "jaxlib": "0.8.3",
+      "flax": "0.12.6",
+      "h5py": null
+    },
+    "plain": false,
+    "spin_guide_sha256": "541d20457e98685c164a3c885648a2bd54d7b6df0dcc2ff8520e6a09af9a7272",
+    "spin_hybrid": "pt-full-physical-v2",
+    "spin_compact": true,
+    "spin_host_dedup": true,
+    "framework": "c",
+    "entry_point": null,
+    "state_file_sha256": "7f4403f870d954e90c935f92dba6231c851933e11eedd5c10190e4b2379d215c",
+    "checkpoint_sha256": "04ec0c9f7773311d0352ff45ea4e1a086de5315cb45d4223496981959aa8a744",
+    "kernel_sha256": null,
+    "refresh": false,
+    "spin_burn": null,
+    "spin_chains": null
+  },
+  "instance_file": "/home/runner/work/open-problems/open-problems/scorer/instances/Heisenberg/shuriken_96_P.json",
+  "reference_file": "ref-96-1.npz",
+  "reference_sha256": "ed620187b972066bdd04fac38eac9b5683b66069e18c1aa74843d8c536a970f9",
+  "mode": "research",
+  "max_hours": 4.0,
+  "spin_guide": "guide96.npz",
+  "spin_hybrid": true,
+  "spin_host_dedup": true,
+  "continues": true,
+  "runtime": {
+    "machine": "x86_64",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "cores": 4,
+    "env": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "JAX_PLATFORMS": "cpu",
+      "OMP_NUM_THREADS": "4",
+      "JAX_ENABLE_X64": "true",
+      "MKL_NUM_THREADS": "1"
+    }
+  },
+  "spin_diagnostics": true
+}
