@@ -1,0 +1,72 @@
+name: Independent trained parent samples
+on:
+  push:
+    branches: [research/triples-residual]
+    paths: ['research/triples-residual/sample.json']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  parent:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {cell: '298', phase: 'fresh', pin: '4180da403e38d32a2d2a9c30649a10b5dccf0e4c', folder: 'research/dense-2d-gas/pair-motion'}
+          - {cell: '299', phase: 'fresh', pin: '70882605b72a728f454cab336043b096f0e08290', folder: 'research/dense-2d-gas/pair-motion'}
+          - {cell: '340', phase: 'fresh', pin: 'd9927d9dc12ebdfcc9641e33451fd595c547218d', folder: 'qmbl-heg3d-pair-amplitude'}
+          - {cell: '421', phase: 'fresh', pin: '8b17511536f6d3f80138b5914a6e3f09a008c558', folder: 'research/hubbard-paired-response/8x8_25_8'}
+          - {cell: '602', phase: 'fresh', pin: '86f37b39b871f983e31b547822f3f9068e1af0db', folder: 'qmbl-heg3d-pair-amplitude'}
+          - {cell: '421', phase: 'dev', pin: '8b17511536f6d3f80138b5914a6e3f09a008c558', folder: 'research/hubbard-paired-response/8x8_25_8'}
+    env:
+      CELL: ${{ matrix.cell }}
+      SOURCE: ${{ github.workspace }}/source
+      MODE: ${{ matrix.phase }}
+      OMP_NUM_THREADS: "3"
+      OPENBLAS_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            research/triples-residual/
+            research/trained-hole-triples/
+            library
+            claims
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          ref: ${{ matrix.pin }}
+          path: source
+          sparse-checkout: ${{ matrix.folder }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        if: matrix.phase == 'dev'
+        with:
+          name: trained-parent-421
+          path: research/triples-residual/
+          run-id: 52658880514
+          github-token: ${{ github.token }}
+      - run: |
+          python library/triage.py --check-claim claims/X-triples-residual.md
+          python -m pip install -q numpy==2.2.6 scipy==1.15.3 jax==0.6.2
+      - name: Frozen sampler or development hop replay
+        working-directory: research/triples-residual/
+        run: |
+          set -o pipefail
+          python -u sample.py 2>&1 | tee sampler.log
+          sha256sum sample.npz
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: residual-${{ matrix.phase }}-${{ matrix.cell }}
+          path: |
+            research/triples-residual/sample.npz
+            research/triples-residual/edges.npy
+            research/triples-residual/sampler.log
+          retention-days: 21
