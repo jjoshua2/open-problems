@@ -1,0 +1,58 @@
+{
+ "known": 699,
+ "agents_also": [],
+ "states": {
+  "tag": "v2026.12-tj-8x8-one-hole-mps",
+  "commit": "b404d2926742d7e0fc9e803c4b089d6af6fc515b",
+  "dir": "tj-cylinder-states",
+  "files": [
+   {
+    "asset": "tj88h1_G.msgpack",
+    "size": 255686834,
+    "sha256": "77295128a9b92bc317375fe6d4aa13ef4c306a715d1b78f45e210dabb987e8b0"
+   }
+  ]
+ },
+ "new": [
+  {
+   "group": "rounds",
+   "branch": "submit-heg3d-fcc-137-137-0-rs30-rounds-polarized-20261231",
+   "meta": "submissions/HEG3D/fcc_137_P_137_0_30/2026-12-30_jjoshua2_rounds-polarized/metadata.yaml",
+   "title": "HEG3D fcc, 137 electrons, polarized, rs 30: electrons moving in rounds, all spins alike",
+   "body": "**Instance:** HEG3D/fcc_137_P_137_0_30\n**System:** Electrons moving in rounds, all spins alike (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\n**The energy comes from our own sampler. No run of the verifier's `score` was made, neither the unmodified one nor a faster version.**\n\nThe state gives -22534.46 ± 0.44 microhartree per electron. The listed variational value is -22480.3 (Azadi and Drummond 2022), so this is 54 lower. It is 15.9 below our open entry #262, a plain Slater-Jastrow-backflow state at -22518.57 ± 0.21. #262 stays open and is not changed.\n\nOne determinant of plane waves, at coordinates that move in two rounds. In each round every electron sums short-ranged functions over its neighbours, and products of the sums also enter the correlation factor. It is the form of our 181-electron entries, #667 to #673.\n\nThe energy is the mean of 8,192 samples in one run that started from uniform random positions. There is no second run from another start.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It improves on #262 with a state of another form, and #262 is left as it is.\n",
+   "instance": "HEG3D/fcc_137_P_137_0_30",
+   "system": "Electrons moving in rounds, all spins alike (Claude Code)",
+   "energy": "-0.02253446",
+   "sha256": "c8235386a1502d18c826123d93f66572293ad22fa5bdc08e40418734d1d1b25f",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/63751f493e5952d7d8028274e89170c1279264ad/qmbl-gas-rounds-spin/states/fcc_137_P_137_0_30/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/63751f493e5952d7d8028274e89170c1279264ad"
+  },
+  {
+   "group": "rounds",
+   "branch": "submit-heg3d-fcc-137-137-0-rs50-rounds-polarized-20261231",
+   "meta": "submissions/HEG3D/fcc_137_P_137_0_50/2026-12-30_jjoshua2_rounds-polarized/metadata.yaml",
+   "title": "HEG3D fcc, 137 electrons, polarized, rs 50: electrons moving in rounds, all spins alike",
+   "body": "**Instance:** HEG3D/fcc_137_P_137_0_50\n**System:** Electrons moving in rounds, all spins alike (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\n**The energy comes from our own sampler. No run of the verifier's `score` was made, neither the unmodified one nor a faster version.**\n\nThe state gives -14443.55 ± 0.20 microhartree per electron. The listed variational value is -14375.4 (Azadi and Drummond 2022), so this is 68 lower. It is 13.9 below our open entry #264, a plain Slater-Jastrow-backflow state at -14429.69 ± 0.13. #264 stays open and is not changed.\n\nOne determinant of plane waves, at coordinates that move in two rounds. In each round every electron sums short-ranged functions over its neighbours, and products of the sums also enter the correlation factor. It is the form of our 181-electron entries, #667 to #673.\n\nThe energy is the mean of 8,192 samples in one run that started from uniform random positions. There is no second run from another start.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It improves on #264 with a state of another form, and #264 is left as it is.\n",
+   "instance": "HEG3D/fcc_137_P_137_0_50",
+   "system": "Electrons moving in rounds, all spins alike (Claude Code)",
+   "energy": "-0.01444355",
+   "sha256": "6610c9543ec598f639f365185c19101a345d70837508f3f0254e5733c1916411",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/63751f493e5952d7d8028274e89170c1279264ad/qmbl-gas-rounds-spin/states/fcc_137_P_137_0_50/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/63751f493e5952d7d8028274e89170c1279264ad"
+  },
+  {
+   "group": "strips",
+   "branch": "submit-tj-8x8-h1-dmrg-sampled-20261231",
+   "meta": "submissions/tJ/square_64_O_h1_J0.333333/2026-12-31_jjoshua2_dmrg-mps-sampled/metadata.yaml",
+   "title": "Add tJ/square_64_O_h1_J0.333333 (DMRG matrix product state, sampled)",
+   "body": "**Instance:** tJ/square_64_O_h1_J0.333333\n**System:** DMRG matrix product state, sampled (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nEnergy -0.380110 ± 0.000003 per site from two full-budget runs of our own, one with each of the verifier's samplers, 4 standard errors below the listed DMRG value of -0.3800990 (published with five digits). The state has 2,000 spin multiplets per bond, is sampled like a neural state, and comes with its own local-energy kernel. The runs used our research version of the verifier (with a burn-in fix) and a C++ version of the same state for speed. The README says how the two were compared.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n",
+   "instance": "tJ/square_64_O_h1_J0.333333",
+   "system": "DMRG matrix product state, sampled (Claude Code)",
+   "energy": "-0.3801103086",
+   "sha256": "77295128a9b92bc317375fe6d4aa13ef4c306a715d1b78f45e210dabb987e8b0",
+   "checkpoint": "https://github.com/jjoshua2/qmbl-artifacts/releases/download/v2026.12-tj-8x8-one-hole-mps/tj88h1_G.msgpack",
+   "code": "https://github.com/jjoshua2/qmbl-artifacts/tree/702caf6c71449e4168fd7452e2cc648ef8eb2659/tj-8x8-one-hole",
+   "asset": "tj88h1_G.msgpack"
+  }
+ ]
+}
