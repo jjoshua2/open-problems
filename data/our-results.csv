@@ -361,7 +361,7 @@ Hchain/chain_8_O_R15_none,entered,-0.5000003173,2.293e-07,passed,541,log/2026-12
 Heisenberg/kagome-18x18_972_P,not submitted,-0.43218,0.00011,sampling,,log/2026-12-23-Q-18-Claude.md
 Heisenberg/pyrochlore-2x2x2_128_P,entered,-0.4926432,2.45e-05,warm-up review,344,entry text of #344
 Heisenberg/pyrochlore-2x2x3_48_P,not submitted,-0.4945,,sampling,,log/2026-12-24-X-pyrochlore-shuriken-Claude.md
-Heisenberg/pyrochlore-2x2x4_64_P,entered,-0.4978276943502114,2.1595498588831103e-05,accelerated,632,log/2026-12-28-X-spin-burn-verified-Codex.md
+Heisenberg/pyrochlore-2x2x4_64_P,entered,-0.49837197712266,2.4530714034229208e-05,accelerated,659,log/2026-12-30-X-trained-cubic-magnets-Codex.md
 Heisenberg/pyrochlore-2x2x6_96_P,entered,-0.49718378,2.82e-05,warm-up review,245,entry text of #245
 Heisenberg/pyrochlore-2x4x6_192_P,entered,-0.49665709,0.0000237,sampling,429,log/2026-12-24-X-pyrochlore-shuriken-Claude.md
 Heisenberg/pyrochlore-3x3x3_108_P,entered,-0.49098467,3.03e-05,warm-up review,325,entry text of #325

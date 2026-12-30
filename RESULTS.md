@@ -55,9 +55,9 @@ The leaderboard's own runs verified 13 of our results. "Beat" is the listed valu
 | HEG3D/sc_14_P_7_7_90 | [#65](https://github.com/quantum-many-body-leaderboard/open-problems/pull/65) | -8521.9 ± 0.3 | -8246.7 ± 0.4 | yes | 2026-12-26 |  |
 | TFIsing/chain_8_P_0.5 | [#68](https://github.com/quantum-many-body-leaderboard/open-problems/pull/68) | -1.0636352794 | -1.0636352794 | no | 2026-12-26 |  |
 
-## Evidence behind the 486 open entries
+## Evidence behind the 487 open entries
 
-One pull request can hold several cells: 483 pull requests cover 383 cells.
+One pull request can hold several cells: 484 pull requests cover 383 cells.
 
 | Evidence | Entries |
 |---|---:|
@@ -73,7 +73,7 @@ One pull request can hold several cells: 483 pull requests cover 383 cells.
 | two accelerated runs, failed checks | 1 |
 | reported short warm-up, provisional | 8 |
 | reduced run, warm-up unconfirmed | 3 |
-| two full-budget runs, both passed, with our own fast code for the state | 145 |
+| two full-budget runs, both passed, with our own fast code for the state | 146 |
 | one full verifier run by us | 32 |
 | one full-budget run with our own fast code for the state | 30 |
 | two full verifier runs by us that disagree | 1 |
@@ -407,7 +407,7 @@ HEG energies are in µHa per electron, with rs the last number in the name. Othe
 | System | To beat | Live entry | PR | Margin | Evidence | Log, better states, rivals, warnings |
 |---|---:|---:|---|---:|---|---|
 | pyrochlore-2x2x2_128_P | -0.492290 ± 0.000070 | -0.492643 ± 0.000024 | [#344](https://github.com/quantum-many-body-leaderboard/open-problems/pull/344) | 4.8 | **[Review warm-up](VERIFIER_AUDIT.md)** · reported short warm-up, provisional | [log](log/2026-12-24-X-pyrochlore-128-sum-Claude.md); heavy tails, so the error bar is uncertain |
-| pyrochlore-2x2x4_64_P | -0.49240 ± 0.00020 | -0.497846 ± 0.000021 | [#632](https://github.com/quantum-many-body-leaderboard/open-problems/pull/632) | 27.0 | two full-budget runs, both passed, with our own fast code for the state: **-0.497828 ± 0.000022** | [log](log/2026-12-28-X-spin-burn-verified-Codex.md); Same quadratic state, guided research burn on the equivalent C host. Both samplers warned on R-hat and tails. First sampler's largest draw contributed 11.6% of variance. The [submitted estimate](log/2026-12-28-X-spin-entry-fast-checks-Codex.md) used short warm-up.; [#183](https://github.com/quantum-many-body-leaderboard/open-problems/pull/183) also open, at -0.496527 ± 0.000037 |
+| pyrochlore-2x2x4_64_P | -0.49240 ± 0.00020 | -0.498372 ± 0.000025 | [#659](https://github.com/quantum-many-body-leaderboard/open-problems/pull/659) | 29.6 | two full-budget runs, both passed, with our own fast code for the state: **-0.498372 ± 0.000025** | [log](log/2026-12-30-X-trained-cubic-magnets-Codex.md); Research 2.10.0, guided hybrid PT and ordinary exchange. Sz=0, breaks total spin. Tails on both, log-amplitude R-hat and possible modes on second. No unreliable sigma or stability alerts. [Cards](https://github.com/jjoshua2/open-problems/tree/565bd3bb744d52321b2e4040135c1a1143860f69/research/trained-cubic-magnets/evidence/64-2). Organizer pending; [#632](https://github.com/quantum-many-body-leaderboard/open-problems/pull/632) also open, at -0.497828 ± 0.000022; [#183](https://github.com/quantum-many-body-leaderboard/open-problems/pull/183) also open, at -0.496527 ± 0.000037 |
 | pyrochlore-2x2x6_96_P | -0.49170 ± 0.00040 | -0.497184 ± 0.000028 | [#245](https://github.com/quantum-many-body-leaderboard/open-problems/pull/245) | 13.7 | **[Review warm-up](VERIFIER_AUDIT.md)** · reported short warm-up, provisional | [log](log/2026-12-24-X-pyrochlore-shuriken-Claude.md); the JAX version has not been scored |
 | pyrochlore-2x4x6_192_P | -0.49150 ± 0.00020 | -0.496657 ± 0.000024 | [#429](https://github.com/quantum-many-body-leaderboard/open-problems/pull/429) | 25.6 | **[Review warm-up](VERIFIER_AUDIT.md)** · two full-budget runs, both passed, with our own fast code for the state | [log](log/2026-12-24-X-pyrochlore-shuriken-Claude.md) |
 | pyrochlore-3x3x3_108_P | -0.48710 ± 0.00010 | -0.490985 ± 0.000030 | [#325](https://github.com/quantum-many-body-leaderboard/open-problems/pull/325) | 37.2 | **[Review warm-up](VERIFIER_AUDIT.md)** · reported short warm-up, provisional | [log](log/2026-12-24-X-pyrochlore-shuriken-Claude.md); the JAX version has not been scored |
