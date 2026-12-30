@@ -25,6 +25,6 @@ for n in (64,128):
     sample|fit|holdout|dilate|structure)
         sha256sum --quiet -c work/dilation33/build.sha256
         run_heg "dilation33/$cmd.py" "$@" ;;
-    report) run_heg dilation33/report.py "$@" ;;
+    report) run_heg dilation33/ledger33.py "$@" ;;
     *) echo "Unknown stage $cmd" >&2; exit 2 ;;
 esac
