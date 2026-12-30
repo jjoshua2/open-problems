@@ -31,10 +31,12 @@ Put these files over `research/hubbard-backflow` (branch `claude/project-thread-
 | 6, second fit, official verifier | -0.929887(74) | -0.929155(63) | -0.0007(1) |
 | 10, first response fit | -0.76500(15) | -0.76465(16) | -0.0003(2) |
 | 10, second fit | -0.76582(17), own sampling | -0.765174(79), official verifier | -0.0006(2) |
+| 15, first response fit | -0.66992(26) | -0.66879(25) | -0.0011(4) |
+| 15, best state | -0.66972(17), own sampling | -0.66863(12), official verifier, energy factor | -0.0011(2) |
 
 U = 2, 4 and the stripe at U = 6 are from `research/hubbard-paired-response` (branch `claude/project-thread-zi246i`). At U = 10 the second fit used 10,240 samples without stripes and 5,120 with them. On the 288 sites at U = 6: -0.928890(100) without stripes (verifier with the patch), -0.92859(12) sampled with them.
 
-No stripes is the lower state of our family at every U tried up to 10. Without the response the stripe leads from U = 6 on (-0.9260(2) against -0.9255(2) at U = 6, -0.76243(16) against -0.7611(2) at U = 10): the response lowers the state without stripes by 0.0037 and 0.0043, the stripe by 0.0026 and 0.0022.
+No stripes is the lower state of our family at every U tried, 2 to 15. Without the response the stripe leads from U = 6 on (-0.9260(2) against -0.9255(2) at U = 6, -0.76243(16) against -0.7611(2) at U = 10): the response lowers the state without stripes by 0.0037 and 0.0043, the stripe by 0.0026 and 0.0022.
 
 At 1/8 holes (63+63 electrons, U = 8) the stripe with weak pairs stays lower by 0.0007(3) at the same stage: -0.7578(2) against -0.75708(22) (F18 in `../hubbard-backflow/FORECASTS.md`).
 
