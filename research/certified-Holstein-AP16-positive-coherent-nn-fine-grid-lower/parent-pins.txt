@@ -1,0 +1,3 @@
+c249996b3ab25e04bfed0565b77c1861b5681fc341b90ca4f8b8cde26e7fa3d7  ../ap16_coherent_nn_author/SHA256SUMS
+728d3539d462a653e4eab6983392a653afa496f437e34cc96546d8fc947afd97  ../ap16_coherent_nn_author/q.tsv
+8dcddecec5ea2131db7412699209ea7e7854ae804e4b2dca65cc7bb83618c6a5  ../ap16_coherent_nn_author/result.json

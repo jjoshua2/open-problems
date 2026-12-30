@@ -2,7 +2,7 @@
 item: X-Holstein-AP16-positive-coherent-nn-grid-lower
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T20:47Z
 branch: research-index
 index_commit: a6b16ff6013f67f261d50c8c4c28b026b6592704
@@ -16,3 +16,5 @@ budget: 2CPU/15min/1.5GiB author and separate independent replay; aggregate≥1G
 ---
 
 User authorized ongoing exploration. Parent closes with verified NONWIN in same commit. Fresh start/audit108fe99ef71996029126dd68ad4743e4f8732a14176891fe9f577e7a218c4d94 clean. Frozen NN design and witness reasoning in research/certified-Holstein-AP16-positive-coherent-nn-grid-lower/DESIGN.md. Not a numerical retuning of the earlier trial; no score yet.
+
+Independent exact replay PASS; both improvement gates NONWIN. Full proof of weaker −23.474203t, incumbent remains −23.456t. [Evidence](../research/certified-Holstein-AP16-positive-coherent-nn-grid-lower/RESULT.md). Stop this fixed family.

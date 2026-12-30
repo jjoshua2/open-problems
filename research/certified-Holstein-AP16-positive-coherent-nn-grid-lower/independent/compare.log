@@ -1,0 +1,5 @@
+exact result and β/unary scale match
+weight fields dict_keys(['beta_lower', 'beta_upper', 'M', 'M_bits', 'unary', 'edge', 'corr', 'interpolation_penalty'])
+every exact row numerator, ratio and maximizer tuple matched all257
+all17 edge powers, penalty, scale bits and every per-site representative adjacency matched
+all81 pair coefficients exact match

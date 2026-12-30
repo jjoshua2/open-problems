@@ -1,0 +1,118 @@
+from fractions import Fraction as F
+from itertools import combinations
+from math import lcm,comb
+from collections import Counter
+import json,hashlib
+from pathlib import Path
+source=json.loads(Path('../ap16_coherent_nn_design/source-AP16.json').read_text())
+assert source['instance_id']=='Holstein/chain_16_A_f8_w1_g1.5'
+N=16; ALL=(1<<N)-1
+masks=[sum(1<<j for j in occ) for occ in combinations(range(N),8)]
+masks.sort();assert len(masks)==comb(16,8)==12870
+maskset=set(masks)
+def mapped(s,p):
+ return sum(((s>>i)&1)<<j for i,j in enumerate(p))
+perms=[tuple((r+eps*i)%N for i in range(N)) for eps in (-1,1) for r in range(N)]
+assert len(set(perms))==32
+def orb(s):
+ o={mapped(s,p) for p in perms}
+ return o|{v^ALL for v in o}
+canon={};mult={}
+for s in masks:
+ if s in canon:continue
+ o=orb(s);assert s==min(o) and o<=maskset and not any(v in canon for v in o)
+ for v in o:canon[v]=s
+ mult[s]=len(o)
+assert len(canon)==12870 and len(mult)==257 and sum(mult.values())==12870
+# Actual physical signed CAR, either direction for each unlike adjacent edge.
+def hop(s,i,j):
+ assert s>>i&1 and not s>>j&1
+ sign=(-1)**((s&((1<<i)-1)).bit_count())
+ t=s^(1<<i)
+ sign*=(-1)**((t&((1<<j)-1)).bit_count())
+ t|=1<<j
+ twist=-1 if {i,j}=={0,15} else 1
+ return t,-twist*sign
+graph={}
+dircount=0
+for s in masks:
+ row=[]
+ for i in range(N):
+  j=(i+1)%N
+  a,b=(s>>i)&1,(s>>j)&1
+  if a==b:continue
+  t,val=hop(s,i,j) if a else hop(s,j,i)
+  assert val==-1 and t in maskset
+  row.append((i,t));dircount+=1
+ assert len({t for i,t in row})==len(row)
+ graph[s]=row
+assert dircount==109824==16*2*comb(14,7)
+for s,row in graph.items():
+ for i,t in row:assert (i,s) in graph[t]
+ # complete graph covariance for all 64 transforms, using literal destination masks and edge index.
+ for p in perms:
+  sm=mapped(s,p); ss=sm^ALL
+  dest={(min(p[i],p[(i+1)%N]) if {p[i],p[(i+1)%N]}!={0,15} else 15,mapped(t,p)) for i,t in row}
+  assert dest==set(graph[sm])
+  assert {(j,v^ALL) for j,v in dest}==set(graph[ss])
+assert all(canon[s]==canon[s^ALL] for s in masks)
+with open('census.tsv','w') as f:
+ for s in masks:print(s,canon[s],len(graph[s]),','.join(f'{i}:{t}' for i,t in graph[s]),sep='\t',file=f)
+# Every literal periodic pair sign, including unlike and like bonds.
+pair_signs={s:tuple((1 if ((s>>i)&1)==((s>>((i+1)%16))&1) else -1) for i in range(16)) for s in masks}
+assert sum(map(len,pair_signs.values()))==205920
+for s,signs in pair_signs.items():
+ assert signs==pair_signs[s^ALL] and all((v==-1)==(i in dict(graph[s])) for i,v in enumerate(signs))
+with open('bond-signs.tsv','w') as out:
+ for s,ss in pair_signs.items():print(s,*ss,sep='\t',file=out)
+print('literal correlation signs',sum(map(len,pair_signs.values())),'representatives',16*len(mult),flush=True)
+print('full masks' ,len(masks),'reps',len(mult),'edges',dircount,'complete covariance 64 transforms per mask',flush=True)
+q={}
+for line in Path('../ap16_coherent_nn_author/q.tsv').read_text().splitlines():
+ s,w=map(int,line.split());assert s not in q and s in mult and 0<w<=10**12;q[s]=w
+assert set(q)==set(mult) and max(q.values())==10**12
+# β=4 atanh(3/67); exact series lower and strict geometric upper.
+a=F(3,67);terms=[4*a**(2*j+1)/ (2*j+1) for j in range(12)]
+blo=sum(terms);bhi=blo+4*a**25/(25*(1-a*a));assert 0<blo<bhi<F(1,4)
+# Grid k=-4…4; upper unary at k, coefficient (1-x) nonnegative.
+ks=list(range(-4,5));x={k:F(k,4) for k in ks}
+u={k:bhi*(1-x[k])+F(13,16)*x[k]-F(1,4)*x[k]**2 for k in ks}
+f={j:F(35,32)**(-j) for j in range(-8,9)}
+g={(k,l):F(1,32)*(x[k]+x[l]-2*x[k]*x[l]) for k in ks for l in ks}
+assert len(g)==81 and max(map(abs,g.values()))==F(1,8)
+D=lcm(*(v.denominator for v in list(u.values())+list(f.values())+list(g.values())))
+au={k:int(D*v) for k,v in u.items()};ep={j:int(D*v) for j,v in f.items()}
+assert all(F(au[k],D)==u[k] for k in ks) and all(F(ep[j],D)==f[j] for j in f)
+gp={kl:int(D*v) for kl,v in g.items()};assert all(F(gp[kl],D)==v for kl,v in g.items())
+assert all(au[k]+2*D>0 for k in ks) # stronger than global shift positivity.
+# Independent suffix elimination. First vertex fixed; eliminate its predecessor chain backward.
+rows=[];worst=None
+for s,w in sorted(q.items()):
+ e={i:q[canon[t]] for i,t in graph[s]}
+ def edge(i,k,l):return ep[k+l]*e.get(i,0)+w*pair_signs[s][i]*gp[k,l]
+ U={k:au[k]*w for k in ks};best=None
+ for k0 in ks:
+  back={k:(U[k]+edge(15,k,k0),(k,)) for k in ks}
+  for i in range(14,0,-1):
+   nxt={}
+   for k in ks:
+    # ks ordered; max-value ties use lexicographically smallest suffix.
+    v,tail=max(((U[k]+edge(i,k,l)+back[l][0],back[l][1]) for l in ks),key=lambda z:(z[0],tuple(-x for x in z[1])))
+    nxt[k]=(v,(k,)+tail)
+   back=nxt
+  t=max(((U[k0]+edge(0,k0,k)+back[k][0],(k0,)+back[k][1]) for k in ks),key=lambda z:(z[0],tuple(-x for x in z[1])))
+  if best is None or t[0]>best[0] or (t[0]==best[0] and t[1]<best[1]):best=t
+ value,labels=best;assert len(labels)==16
+ assert value==sum(U[k] for k in labels)+sum(edge(i,labels[i],labels[(i+1)%N]) for i in range(N))
+ ratio=F(value,D*w);rows.append((s,mult[s],w,value,str(ratio),','.join(map(str,labels))))
+ if worst is None or ratio>worst[0] or (ratio==worst[0] and (s,labels)<worst[1:]):worst=(ratio,s,labels)
+# Concave interpolation penalty 2α product ≤2αh²/4 per coordinate.
+alpha=F(1,8);h=F(1,4);penalty=16*2*alpha*h*h/4;assert penalty==F(1,16)
+rho=worst[0]+penalty;L=-9-rho
+z=L*10**6;bound=F(z.numerator//z.denominator,10**6)
+assert bound<=L<bound+F(1,10**6)
+with open('rows.tsv','w') as out:
+ for r in rows:print(*r,sep='\t',file=out)
+res=dict(n_masks=len(masks),n_reps=len(mult),directed_edges=dircount,beta_lower=str(blo),beta_upper=str(bhi),scale=str(D),unary={str(k):str(v) for k,v in au.items()},edge={str(k):str(v) for k,v in ep.items()},grid_max=str(worst[0]),max_rep=worst[1],max_labels=worst[2],pair={f"{k},{l}":str(v) for (k,l),v in gp.items()},interpolation=str(penalty),rho=str(rho),unrounded_lower=str(L),directed_lower=str(bound),display=f'{float(bound):.6f}',primary=bound>=F('-23.4'),secondary=bound>F('-23.456'))
+Path('independent-result.json').write_text(json.dumps(res,indent=2)+'\n')
+print('independent directed lower',res['display'],'primary',res['primary'],'secondary',res['secondary'],'rep',worst[1],flush=True)
