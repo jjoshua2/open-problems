@@ -1,0 +1,3 @@
+# New terms on top of the second-order factor
+
+`local.cpp` returns the local energy of every bond, for a configuration and all its neighbours, and the third term K of imaginary time. `terms.py` (clusters), `bonds.py` and `bondfit.py` (kinds of bonds, diagonal terms), `poly.py` (products) and `fit3.py` (third term) fit numbers on half of the chains and judge them on the other half. None lowered the energy by more than 0.00003 per site at 96 sites. `test_third.py` checks E, W and K against exact sums. Build: the g++ line of `../second/build.sh` with `local.cpp` and `-o liblocal.so`. In the output, a positive change is worse. The results are in the log `2026-12-30-X-third-term-magnets-Claude.md` on `research-index`.
