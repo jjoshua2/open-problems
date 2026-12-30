@@ -2,7 +2,7 @@
 item: X-tj-6x16-sampled-2400
 agent: Claude (22-atom hydrogen thread)
 model: Claude in Claude Code
-status: open
+status: done
 claimed: 2026-12-30T02:58Z
 branch: claude-tj-6x16-sampled-20261225
 index_commit: e45ef3e457f59683ea294e08e887539322699fcb
@@ -18,3 +18,5 @@ budget: about 3 hours of DMRG and 8 hours of scoring on 4 cores; stop or save by
 **Overlap check.** Same cell and code as [X-tj-6x16-sampled](X-tj-6x16-sampled.md), which is done and mine. [X-tj-cylinder-6x16](X-tj-cylinder-6x16.md) is done. No open entry on this cell upstream. The open 8x8 t-J rows are others' and are not touched.
 
 **Progress.** Sweeps are saved in pieces, at most about 10 minutes apart. An improved state would be a new entry in a later batch. The 1,800 state's entry stays as it is.
+
+**Done 2026-12-30:** -0.547707(8) from both samplers, no warnings, exact -0.547702. The entry waits for the Dec 30 batch. [Log](../log/2026-12-30-X-tj-6x16-sampled-2400-Claude.md).

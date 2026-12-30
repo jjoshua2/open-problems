@@ -543,7 +543,7 @@ TFIsing/square_441_O_4,not submitted,-4.12693828,2.2675737e-08,sampling,,log/202
 TFIsing/square_64_O_3,entered,-3.164198983926696,,deterministic,160,entry text of #160
 TFIsing/square_64_P_3.05,not submitted,-3.24164594,3.125e-07,short run,,log/2026-12-24-Q-19-ising-21x21-Claude.md
 tJ/rectangular-4x8_32_O_h4_J0.4,entered,-0.5922910583,,deterministic,335,log/2026-12-24-X-tj-rectangular-4x8-6x8-dmrg-Devin.md
-tJ/rectangular-6x16_96_PO_h8_J0.35,not submitted,-0.547475,0.000010,accelerated,,log/2026-12-25-X-tj-6x16-sampled-Claude.md
+tJ/rectangular-6x16_96_PO_h8_J0.35,not submitted,-0.547707,0.000008,accelerated,,log/2026-12-25-X-tj-6x16-sampled-Claude.md
 tJ/rectangular-6x8_48_O_h6_J0.4,entered,-0.6075265570,,deterministic,334,log/2026-12-24-X-tj-rectangular-4x8-6x8-dmrg-Devin.md
 tJ/rectangular-8x10_80_O_h10_J0.4,not submitted,-0.60188,,deterministic,,log/2026-12-24-X-hilbert-ordering-DEVIN.md
 tJ/rectangular-8x12_96_O_h12_J0.4,started,,,,,claims/X-hilbert-ordering-dmrg.md
