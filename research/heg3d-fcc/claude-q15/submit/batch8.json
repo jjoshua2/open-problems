@@ -1,6 +1,12 @@
 {
  "known": 659,
- "agents_also": [],
+ "agents_also": [
+  "submit-j1j2-64-O-0.8-su2-dmrg-sized-20261230",
+  "submit-j1j2-64-O-0.5-su2-dmrg-sized-20261230",
+  "submit-j1j2-144-O-0.8-su2-dmrg-sized-20261230",
+  "submit-j1j2-144-O-0.7-su2-dmrg-sized-20261230",
+  "submit-j1j2-144-O-0.6-su2-dmrg-sized-20261230"
+ ],
  "new": [
   {
    "group": "fcc",
@@ -134,5 +140,18 @@
     "sha256": "bd27a54b79eaa4ff48b931d23efb24536a682bfea552ed7765b571f19c07d53b"
    }
   ]
+ },
+ "j1j2": {
+  "commit": "0f5f5e42842daaaf0f8c8e802edb3436cdf37bf3",
+  "dir": "cylinder-dmrg",
+  "tag": "v2026.12-cylinder-dmrg",
+  "entries": [
+   "8x8-0.8",
+   "8x8-0.5",
+   "12x12-0.8",
+   "12x12-0.7",
+   "12x12-0.6"
+  ],
+  "what": "five new entries, 8x8 and 12x12"
  }
 }
