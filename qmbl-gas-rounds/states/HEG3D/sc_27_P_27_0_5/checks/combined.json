@@ -1,0 +1,58 @@
+{
+ "instance_id": "HEG3D/sc_27_P_27_0_5",
+ "verifier": "op-verify 1 (qrec_verify v1.14.2)",
+ "measurements": [
+  {
+   "seed": 471903,
+   "energy_per_site": -0.06656727539546742,
+   "sigma_per_site": 3.1830864131015404e-06,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 796.3507578372955,
+   "state_hash": "ed07130686149d9c",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.2)"
+  },
+  {
+   "seed": 118264,
+   "energy_per_site": -0.06656527554010229,
+   "sigma_per_site": 3.076622539644591e-06,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 1947.030395269394,
+   "state_hash": "ed07130686149d9c",
+   "variant": "second",
+   "verifier": "op-verify 1 (qrec_verify v1.14.2)"
+  }
+ ],
+ "variants": [
+  "first",
+  "second"
+ ],
+ "second_sampler": true,
+ "agreement_sigmas": 0.4517484178548222,
+ "energy_per_site": -0.06656624146448219,
+ "sigma_per_site": 2.2121812090958906e-06,
+ "energy_total": -1.797288519541019,
+ "sigma_total": 5.9728892645589046e-05,
+ "target": {
+  "energy_per_site": -0.0665523,
+  "sigma_per_site": 6.000000000000001e-07,
+  "method": "VMC",
+  "reference": "G. Pescia, J. Nys, J. Kim, A. Lovato & G. Carleo, Message-passing neural quantum states for the homogeneous electron gas, Phys. Rev. B 110, 035108 (2024), arXiv:2305.07240, doi:10.1103/PhysRevB.110.035108"
+ },
+ "gap": -0.0002094813324587166,
+ "new_record": true,
+ "below_estimates": [
+  {
+   "energy_per_site": -0.066429,
+   "bound_type": "projected",
+   "method": "FN-DMC"
+  }
+ ],
+ "problems": [],
+ "verified": true,
+ "claim_ready": true
+}
