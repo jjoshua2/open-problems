@@ -1,0 +1,31 @@
+Prepared by an AI system (Claude in Claude Code), not checked by a person.
+
+== own measurement (train/own.py), microhartree per electron ==
+{"energy": -14443.54955049235, "error": 0.19639123658648128, "spread": 16.083624425399382, "samples": 8192, "walkers": 256, "burn": 200, "moves": 10, "random": true, "plain": 1020, "first_half": -14443.284519630206, "second_half": -14443.81458135449, "lowest": -14571.275396975023, "highest": -14287.661644883314, "seconds": 1256.1609029769897}
+
+== op_verify.py logpsi-check ==
+{
+ "n": 32,
+ "max_abs_dlog_abs": 3.637978807091713e-12,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+
+== crowded starts (train/starts.py) ==
+ordinary log psi -551.9 +- 5.3, largest -534.3
+squeezed to 0.6 [(4, -3), (6, -5), (9, -17), (13, -28), (20, -88), (32, -195), (64, -790), (128, -2523), (137, -2878)]
+squeezed to 0.4 [(4, -1), (6, -22), (9, -54), (13, -137), (20, -391), (32, -977), (64, -3553), (128, -8891), (137, -9850)]
+squeezed to 0.25 [(4, -21), (6, -38), (9, -111), (13, -232), (20, -655), (32, -1768), (64, -6852), (128, -20751), (137, -22951)]
+squeezed to 0.12 [(4, -30), (6, -74), (9, -195), (13, -422), (20, -1054), (32, -2822), (64, -11190), (128, -41887), (137, -47186)]
+40 moves: lowest log psi -46023, median -893, highest -550
+160 moves: lowest log psi -19969, median -715, highest -547
+640 moves: lowest log psi -1976, median -587, highest -544
+1280 moves: lowest log psi -1852, median -561, highest -544
+2560 moves: lowest log psi -1583, median -553, highest -542
+5120 moves: lowest log psi -1180, median -552, highest -540
+after 5120 moves: far below ordinary log psi 5 [(20, 0.4), (20, 0.4), (32, 0.4), (32, 0.4), (32, 0.4)] ; most neighbours within one rs 8 ; highest log psi seen 2.8 above the largest ordinary one ; energies: median -14441.5, ordinary -14442.8, lowest -14479.1, ordinary -14532.1
+
+== tight clusters, then moves uphill only (train/knots.py) ==
+{"walkers": 48, "held": 8, "best": -275.87309707774614, "spread": 5.3236458664221455, "by_size": {"13": 0, "20": 1, "26": 3, "32": 4, "48": 0, "64": 0}}
