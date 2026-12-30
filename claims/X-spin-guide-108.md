@@ -2,7 +2,7 @@
 item: X-spin-guide-108
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-30T18:59Z
 branch: research/spin-guide-108
 index_commit: 7f9d2d9180ac85af8a97af537831ddc3b35e08af
@@ -16,3 +16,5 @@ budget: CPU up to one core hour for regression and replay. Stop for discrepancie
 ---
 
 The related optimization claim covers both cell screens. This reservation is for verifier support only. The open memory and HEG changes are separate.
+
+2026-12-30. [Final log](../log/2026-12-30-X-spin-guide-108-Codex.md). 108-site replay fell from 1011/1024 paths to 0/1024. CPU cost fell from 10.64 to 2.75 s per 4096 paths with both target batches. Keep PR 33 separate from stable pending review and inspect the live pair for long-run replay and drift.
