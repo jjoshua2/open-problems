@@ -13,7 +13,7 @@ import numpy as np
 
 def load(path):
     with np.load(path, allow_pickle=False) as f:
-        idx, val = f['idx'], f['val']
+        idx, val = f['idx'], f['val'].astype(np.float64)
     n = int(idx[:,1].max())+1
     states = [[{} for _ in range(n)] for _ in range(2)]
     pos = 0
@@ -22,6 +22,16 @@ def load(path):
         states[z][i][l,r] = val[pos:pos+a*b].reshape(a,b)
         pos += a*b
     assert pos==len(val)
+    for psi in states:
+        prev = {0:1}
+        for site in psi:
+            assert {l for l,r in site}==set(prev)
+            following = {}
+            for (l,r),v in site.items():
+                assert prev[l]==v.shape[0]
+                assert following.setdefault(r,v.shape[1])==v.shape[1]
+            prev = following
+        assert prev=={0:1}
     return states
 
 

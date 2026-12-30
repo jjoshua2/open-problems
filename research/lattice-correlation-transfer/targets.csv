@@ -1,0 +1,16 @@
+instance,listed,sigma,method,supported,built,url
+Hubbard/chain_24_O_10_8,-0.56309964,,DMRG,False,2026-12-30,https://qmbl.org/i/Hubbard/chain_24_O_10_8/
+Hubbard/rectangular-4x8_32_PO_14_8,-0.736390625,,DMRG,True,2026-12-30,https://qmbl.org/i/Hubbard/rectangular-4x8_32_PO_14_8/
+Hubbard/rectangular-4x8_32_P_14_8,-0.768337,2e-06,VMC,True,2026-12-30,https://qmbl.org/i/Hubbard/rectangular-4x8_32_P_14_8/
+J1J2/chain_100_P_0.1,-0.42541739999999995,,VMC,False,2026-12-30,https://qmbl.org/i/J1J2/chain_100_P_0.1/
+J1J2/chain_100_P_0.2,-0.408572967,,DMRG,False,2026-12-30,https://qmbl.org/i/J1J2/chain_100_P_0.2/
+J1J2/chain_100_P_0.3,-0.393126745,,DMRG,False,2026-12-30,https://qmbl.org/i/J1J2/chain_100_P_0.3/
+J1J2/chain_100_P_0.4,-0.3803882,,DMRG,False,2026-12-30,https://qmbl.org/i/J1J2/chain_100_P_0.4/
+J1J2/chain_100_P_0.6,-0.380804138,,DMRG,False,2026-12-30,https://qmbl.org/i/J1J2/chain_100_P_0.6/
+J1J2/square_64_P_0.4,-0.525653,1e-06,VMC,True,2026-12-30,https://qmbl.org/i/J1J2/square_64_P_0.4/
+J1J2/square_64_P_0.45,-0.511331,1e-06,VMC,True,2026-12-30,https://qmbl.org/i/J1J2/square_64_P_0.45/
+J1J2/square_64_P_0.48,-0.50348481,1.35e-05,VMC,True,2026-12-30,https://qmbl.org/i/J1J2/square_64_P_0.48/
+J1J2/square_64_P_0.5,-0.4989634765625,1.875e-06,VMC,True,2026-12-30,https://qmbl.org/i/J1J2/square_64_P_0.5/
+J1J2/square_64_P_0.52,-0.49436991,1.93e-05,VMC,True,2026-12-30,https://qmbl.org/i/J1J2/square_64_P_0.52/
+J1J2/square_64_P_0.55,-0.48882,2e-06,VMC,True,2026-12-30,https://qmbl.org/i/J1J2/square_64_P_0.55/
+J1J2/square_64_P_0.6,-0.481606,,VMC,True,2026-12-30,https://qmbl.org/i/J1J2/square_64_P_0.6/

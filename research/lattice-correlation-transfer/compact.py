@@ -34,6 +34,13 @@ def compress(state,budget):
                 site2[l,r] = u[start:start+len(z),:k]
                 start += len(z)
         result.append(site2)
+    # An entire outgoing sector may lose its continuations on the next cut.
+    # Remove these zero-amplitude paths so adjacent sector lists agree.
+    allowed = {0}
+    for i in reversed(range(len(result))):
+        result[i] = {k:v for k,v in result[i].items() if k[1] in allowed}
+        allowed = {k[0] for k in result[i]}
+    assert allowed == {0}
     return result
 
 
