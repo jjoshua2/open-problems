@@ -17,3 +17,5 @@ branch: claude/project-thread-2b4jyv
 **Update 2026-12-25T04:50Z:** Paused. Pyrochlore 256 needs one more verifier run (first sampler). Shuriken 384 and pyrochlore 432 need a larger machine and are free to take. See the log of 2026-12-24.
 
 **Update 2026-12-30T04:40Z:** Open again until 2026-12-31T03:00Z. Running now: the missing first sampler run for pyrochlore 256 (the entry is upstream as #601 and stays frozen). Next: long direct sampling of pyrochlore 432 for an entry. Shuriken 384 is left to its present owners (#635).
+
+**Update 2026-12-30T04:55Z:** The verifier run on pyrochlore 256 was lost when our machine stopped, and is dropped. Instead, [direct sampling](https://github.com/jjoshua2/open-problems/actions/runs/52681946623) runs on GitHub until about 10:20Z: seven seeds on 432 sites and three on 256, half of the chains from random starts.
