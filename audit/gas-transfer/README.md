@@ -9,6 +9,10 @@ is a verifier pair, record or reason to update a queued entry.
 [BCC log](../../log/2026-12-30-X-bcc64-fourth-transfer-Codex.md) ·
 [FCC log](../../log/2026-12-30-X-fcc136-lift-recheck-Codex.md)
 
+**Follow-up.** See the [joint rs 100 fit and reverse test](../gas-refit/README.md#bcc-64)
+and [constrained FCC retry](../gas-refit/README.md#fcc-136). The results
+below describe the original transfer and unrestricted fit.
+
 ## BCC 64
 
 All gains are **parent minus trial in µHa per electron**. Positive lowers the
@@ -44,11 +48,11 @@ The full trial has 99.76% effective weight fraction, no sign changes, a
 2.73 tail estimate on the paired influence and at most 0.0049 change on
 deleting a chain. Shared step adaptation and slow modes still matter.
 
-**What to try.** Both densities show a similar extra gain when the terms
+**Motivation for the follow-up.** Both densities show a similar extra gain when the terms
 are combined. The interaction estimates have tail indices 1.75 and 1.51,
 so the nominal significance is unreliable. Treat this as a hypothesis.
-Fit both groups at rs 100 against a matched three-round refit, keep a
-motion-only control, and freeze all directions before testing new chains.
+The [rs 100 follow-up](../gas-refit/README.md#bcc-64) tested both groups
+against a matched three-round refit and a motion-only control.
 Do not promote the copied weights or pool balanced and polarized entries.
 
 ### What the comparison holds fixed
@@ -122,8 +126,7 @@ The raw influence tail estimate was 1.13. The nominal error is unreliable.
 The signed diagnostic was −14.15 ± 24.16. Weight counts use
 `1 / sum(normalized_weight²)` before accounting for serial correlation.
 
-First resolve the compressed-pair discrepancy. A useful retry would constrain the change in the wavefunction using
-fit-only overlap and concentration limits, then draw separate chains
-from the frozen candidate. Set the limits and one evaluation budget
-before sampling. Preserve the original test bank as spent. This test
-does not settle the polarization transfer or the capped 184-electron pair.
+The [bounded retry](../gas-refit/README.md#fcc-136) resolved the
+compressed-pair discrepancy for a new fit. It used separate chains
+from the frozen candidate and kept the original test data out of the fit.
+The polarization transfer and capped 184-electron pair remain separate.

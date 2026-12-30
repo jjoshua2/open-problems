@@ -14,25 +14,29 @@ from qrec_verify import continuum as C
 from states30 import load
 
 
-def check(rs, names):
+def check(rs, names, *, positions=None, output=None):
     t0 = time.monotonic()
     jax.config.update("jax_enable_x64", True)
     I, models = load(rs)
     E = Engine(I, models["parent"], "double")
     n = E.n
-    rng = np.random.default_rng(106401)
-    y = rng.random((3, n, 3)) * E.cell.box * rs
-    if rs != 30:
-        from start import lattice_of
+    if positions is None:
+        rng = np.random.default_rng(106401)
+        y = rng.random((3, n, 3)) * E.cell.box * rs
+        if rs != 30:
+            from start import lattice_of
 
-        y[0] = rs * (lattice_of(I)[1] + rng.normal(size=(n, 3)) * 0.21)
+            y[0] = rs * (lattice_of(I)[1] + rng.normal(size=(n, 3)) * 0.21)
+        else:
+            y[0] = E.sample(models["parent"], y[0].reshape(1, -1), 1.0, 24, 3519, drift=0)[
+                0
+            ].reshape(n, 3)
+        y[2] = y[0]
+        y[2, 1] = y[2, 0] + rs * np.array([0.23, 0.27, 0.09])
+        y = y.reshape(3, -1)
     else:
-        y[0] = E.sample(models["parent"], y[0].reshape(1, -1), 1.0, 24, 3519, drift=0)[
-            0
-        ].reshape(n, 3)
-    y[2] = y[0]
-    y[2, 1] = y[2, 0] + rs * np.array([0.23, 0.27, 0.09])
-    y = y.reshape(3, -1)
+        y = np.asarray(positions, dtype=np.float64)
+        assert y.ndim == 2 and y.shape[1] == 3 * n and len(y) > 0 and np.isfinite(y).all()
     c = C.cell_from_instance(I)
     pot = np.asarray(jax.jit(jax.vmap(C.Ewald.build(c.A).energy_fn(n)))(y))
     apply = state.build(I)
@@ -70,7 +74,9 @@ def check(rs, names):
                 print("axis", j, int(time.monotonic() - t0), flush=True)
         return phase[0], value[0], g, -0.5 * (d2.sum() + g @ g), 0.5 * g @ g
 
-    public = streamed if n == 136 and names == ["refit"] else jax.jit(ref)
+    public = (
+        streamed if n == 136 and (positions is not None or names == ["refit"]) else jax.jit(ref)
+    )
     out = dict(
         rs=rs,
         jax=jax.__version__,
@@ -101,7 +107,7 @@ def check(rs, names):
             errors.append(err)
         out["errors"][name] = errors
         out["seconds"] = time.monotonic() - t0
-        Path("check-" + names[0] + ".json").write_text(
+        Path(output or ("check-" + names[0] + ".json")).write_text(
             json.dumps(out, allow_nan=False, indent=2) + "\n"
         )
         assert (np.abs(errors) < [1e-6, 1e-6, 1e-4, 1e-4, 1e-4, 1e-4]).all()

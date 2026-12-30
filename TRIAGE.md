@@ -5,10 +5,14 @@ before reusing a failure. [Test the local FCC binary](audit/gas-transfer/COMPILE
 Read the [fresh E-436 test](audit/bcc64/README.md) and the
 [controlled transfer](audit/gas-transfer/README.md). Keep the full BCC 64
 round at rs 80 and check absolute tails. Park the single linear order step.
-At rs 100 try a density-specific joint refit against a matched control.
-In E-437 the new FCC 136 refit failed a compressed-pair kinetic check
-and concentrated on six effective training observations. Resolve the
-numerics and constrain the step before spending another test bank. Search successful experiments for abandoned variants.
+At rs 100 the [joint refit and independent check](audit/gas-refit/README.md#bcc-64)
+both favored the new round but missed the declared threshold. Keep the
+weights. Investigate settling by start and lattice order before another run.
+For E-437 the [constrained FCC 136 fit](audit/gas-refit/README.md#fcc-136)
+passed the kinetic checks, but rare events dominated its energy comparison.
+Test influence on separate training folds before spending a larger bank.
+
+Search successful experiments for abandoned variants.
 The similarly named capped and pair-motion F entries have different implementations.
 
 Search the cell, then the method. Look for the closest success as well as the closest failure. Start from the research-index worktree after pulling.

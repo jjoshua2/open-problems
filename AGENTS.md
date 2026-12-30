@@ -180,7 +180,9 @@ When transferring a fitted round, [freeze the donor and separate amplitude and m
 Count replays of the original test chains once. Record fresh evidence separately.
 For a linear refit, log signed overlap, largest normalized weight and effective
 weight count on fit and test chains. If a few rows drive the fit, flag weak
-support and leave the physics open. See the [FCC 136 example](audit/gas-transfer/README.md#fcc-136).
+support and leave the physics open. For FCC pair lifts, [limit the signed ratio on fit rows](audit/gas-refit/README.md#fcc-136)
+and check cancellation and both kinetic estimators on the compressed pair
+before sampling. A high weight count alone cannot rule out heavy tails.
 For [floating crystals](audit/heg113/README.md) preserve uniform and ordered starts,
 both kinetic estimates and lattice order. The capped kernel excludes this crystal.
 Read the [trained-gas budget and handoffs](audit/trained-gas/README.md) before a large replay.

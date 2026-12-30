@@ -1,0 +1,226 @@
+{
+  "all": {
+    "gain": {
+      "raw": 0.04335800233093323,
+      "se": 0.1737793722949809,
+      "adjusted": 0.11524571337577072,
+      "adjusted_se": 0.24068994352564593,
+      "max_chain_shift": 0.1276217601953249,
+      "influence": {
+        "rhat": 1.0066704642761355,
+        "hill_sqrt_n": 1.45523205541795,
+        "max_row_shift": 0.18172123005616214,
+        "sigma": 0.22264133186198545,
+        "sigma_iat": 0.16205590172354067,
+        "sigma_blocking": 0.22264133186198545,
+        "sigma_chain_means": 0.17326955935507715,
+        "sigma_ratio_max_min": 1.3738551295823864,
+        "blocking_out_of_levels": false
+      }
+    },
+    "states": {
+      "candidate": {
+        "energy": -22656.445005948128,
+        "se": 3.931191730591257,
+        "kinetic_gap": -43.007044498718564,
+        "kinetic_se": 87.64852532635821,
+        "flips": 0,
+        "max_share": 0.0006510416666666666,
+        "weight_count": 1536.0000000000011,
+        "signed_overlap": 1.0,
+        "max_share_row": 0
+      },
+      "parent": {
+        "energy": -22656.401647945797,
+        "se": 4.000688503738543,
+        "kinetic_gap": -46.000167042711205,
+        "kinetic_se": 89.91253060285929,
+        "flips": 0,
+        "max_share": 0.0011602682946550602,
+        "weight_count": 1532.2888360500335,
+        "signed_overlap": 0.9997107962003241,
+        "max_share_row": 1369
+      }
+    }
+  },
+  "early": {
+    "gain": {
+      "raw": -0.074236565924366,
+      "se": 0.2993307192750004,
+      "adjusted": -0.03923271444728016,
+      "adjusted_se": 0.3349970435332068,
+      "max_chain_shift": 0.23875446660531452
+    },
+    "states": {
+      "candidate": {
+        "energy": -22662.55951399777,
+        "se": 7.342927990902873,
+        "kinetic_gap": -124.6047185558953,
+        "kinetic_se": 152.3106081351642,
+        "flips": 0,
+        "max_share": 0.0013020833333333333,
+        "weight_count": 767.9999999999999,
+        "signed_overlap": 1.0,
+        "max_share_row": 0
+      },
+      "parent": {
+        "energy": -22662.633750563695,
+        "se": 7.461810335168801,
+        "kinetic_gap": -129.40772057728387,
+        "kinetic_se": 156.77917529199752,
+        "flips": 0,
+        "max_share": 0.0015500230967139318,
+        "weight_count": 766.3306765709775,
+        "signed_overlap": 0.9997271445681662,
+        "max_share_row": 443
+      }
+    }
+  },
+  "late": {
+    "gain": {
+      "raw": 0.1659364811348496,
+      "se": 0.1324124517824004,
+      "adjusted": 0.2747227999716415,
+      "adjusted_se": 0.28181417169949396,
+      "max_chain_shift": 0.11082870903555886
+    },
+    "states": {
+      "candidate": {
+        "energy": -22650.33049789848,
+        "se": 2.2476615124360935,
+        "kinetic_gap": 38.590629558458176,
+        "kinetic_se": 95.96370943272542,
+        "flips": 0,
+        "max_share": 0.0013020833333333333,
+        "weight_count": 767.9999999999999,
+        "signed_overlap": 1.0,
+        "max_share_row": 0
+      },
+      "parent": {
+        "energy": -22650.164561417347,
+        "se": 2.2498815928763327,
+        "kinetic_gap": 37.47408882510948,
+        "kinetic_se": 97.06272091194585,
+        "flips": 0,
+        "max_share": 0.002321464474125914,
+        "weight_count": 765.9581970615362,
+        "signed_overlap": 0.9996944812328302,
+        "max_share_row": 601
+      }
+    }
+  },
+  "sampler": {
+    "seed": 1363003,
+    "energy": [
+      -22656.44500594812,
+      3.9311917305915136
+    ],
+    "accept": [
+      0.6535807291666668,
+      0.2734375
+    ],
+    "tau": 11.20843552480069,
+    "diagnostics": {
+      "n_chains": 24,
+      "n_steps": 64,
+      "n_samples": 1536,
+      "mean": -22656.445005948128,
+      "sigma": 5.763711738928998,
+      "variance": 16313.340766002202,
+      "per_site_divisor": 1.0,
+      "values": {
+        "e_rhat": 1.0035650738244113,
+        "e_rhat_bulk": 1.0035650738244113,
+        "e_rhat_folded": 0.9989958529515869,
+        "logabs_rhat": 1.029010241058564,
+        "logabs_rhat_bulk": 1.029010241058564,
+        "logabs_rhat_folded": 1.0076337519084513,
+        "ess_bulk": 1425.1529733595912,
+        "ess_tail": 1520.7886053367945,
+        "ess_raw": 1059.602959063981,
+        "iat": 1.4495995758230542,
+        "tau_netket": 0.2247997879115271,
+        "sigma": 5.763711738928998,
+        "sigma_iat": 3.9237368467920377,
+        "sigma_blocking": 5.763711738928998,
+        "sigma_chain_means": 3.9311917305915136,
+        "sigma_ratio_max_min": 1.468934325613932,
+        "blocking_out_of_levels": false,
+        "geweke_z": -1.4717198388257349,
+        "halves_z": -1.5924794623727956,
+        "mser_cut_fraction": 0.25,
+        "mser_cut_steps": 15,
+        "mser_cut_z": -1.5820216901419641,
+        "alpha": 1.7546214492674026,
+        "alpha_sqrt_n": 1.7546214492674026,
+        "alpha_0p1pct": null,
+        "trim_1e-4_shift_iid_sigma": -0.6143781735427721,
+        "high_chain_fraction": 0.25,
+        "high_chain_delta_logabs": 1.2923827352833257,
+        "mode_weight": 3.315044705758065,
+        "logabs_chain_median_spread": 4.771489984056132
+      },
+      "gates": [
+        {
+          "name": "chains",
+          "status": "warn",
+          "detail": "M = 24"
+        },
+        {
+          "name": "rhat",
+          "status": "warn",
+          "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0290"
+        },
+        {
+          "name": "ess",
+          "status": "warn",
+          "detail": "ESS bulk 1425, tail 1521, IAT 1.45"
+        },
+        {
+          "name": "sigma_agreement",
+          "status": "pass",
+          "detail": "sigma max/min over (IAT, blocking, chain means) = 1.47"
+        },
+        {
+          "name": "thermalisation",
+          "status": "warn",
+          "detail": "Geweke z -1.47, halves z -1.59, MSER cut 25.0% (z -1.58)"
+        },
+        {
+          "name": "tails",
+          "status": "warn",
+          "detail": "Hill tail index 1.75 (sqrt-n 1.75, 0.1% nan); below 2: variance infinite, sigma unreliable"
+        },
+        {
+          "name": "modes",
+          "status": "warn",
+          "detail": "high-log|psi| chains 0.250 at +1.29, weight 3.32"
+        }
+      ],
+      "status": "warn",
+      "mean_per_site": -22656.445005948128,
+      "sigma_per_site": 5.763711738928998
+    },
+    "kinetic": {
+      "name": "kinetic_estimators",
+      "value": 0.3700260266182333,
+      "pass": true,
+      "status": "pass",
+      "detail": "mean -1/2 (lap + grad^2) log psi 3191.29992099 vs mean 1/2 |grad log psi|^2 3234.30696549 (difference -4.30e+01 +- 1.16e+02)"
+    },
+    "max_condition": [
+      105.92637373475556,
+      99.02966669723538
+    ],
+    "n_at_risk": [
+      0,
+      0
+    ],
+    "sampling_seconds": 704.9734143280002,
+    "energy_seconds": 712.8799135000008,
+    "elapsed": 1442.286974116003
+  },
+  "baseline_z": 0.351025163189158,
+  "control": true,
+  "gain_gate": false
+}
