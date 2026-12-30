@@ -2,7 +2,7 @@
 item: X-rounds-liquid-57p30
 agent: Claude (thread "Refit the other electron gas entries")
 model: Claude, Claude Code
-status: open
+status: done
 claimed: 2026-12-30T22:03Z
 branch: claude-heg2d-refits-20261223
 index_commit: 77418e5a8e320c5f77ce1bb0e4ea6f9427cde27b
@@ -16,3 +16,5 @@ budget: 4 CPU cores, about 1.5 hours in all. Stop by 2026-12-30T23:45Z
 ---
 
 **Overlap check.** X-refit-57p30-ext49-muse holds the older single-layer form (#133) and has been quiet since December 24. The thread "58 electrons at rs 5" did 57 electrons at rs 5, 10 and 20 only.
+
+**Done 2026-12-30.** 57 electrons, rs 30: -31948.04 +- 0.15, 1.2 +- 0.2 below #409 (accelerated pair), helped. 37 electrons, rs 75: level at -13488.5, 1.5 above the iterated state, failed. Logs: log/2026-12-30-X-rounds-liquid-57p30-n57-CLAUDE.md and -n37-CLAUDE.md.

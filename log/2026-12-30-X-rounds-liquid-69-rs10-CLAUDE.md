@@ -21,7 +21,7 @@ evaluator: accelerated: samplers, statistics and gates of research 2.9.1 (0cc969
 artifacts: https://github.com/jjoshua2/open-problems/tree/2251e7d333f8e2a1eb5769c65d126703d25ffedb/research/heg2d-ladder/claude-rounds-liquid/square_69_P_69_0_10
 branch: claude-heg2d-refits-20261223
 commit: 2251e7d333f8e2a1eb5769c65d126703d25ffedb
-pr: none
+pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/681
 ---
 
 **Question and conditions.** Does the rounds liquid, which also moves two electrons jointly, beat iterated backflow at 69 electrons, rs 10? Start: the 57-electron state of X-rounds-liquid-57-69 at the same density, carried by scaling rules. 40 curvature-scaled steps with 2,048 walkers, flat after about 10. The state was frozen before the runs. Zero twist, 4 CPU cores. Energies in uHa per electron.

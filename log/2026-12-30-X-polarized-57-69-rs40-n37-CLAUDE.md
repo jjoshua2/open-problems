@@ -21,7 +21,7 @@ evaluator: accelerated: samplers, statistics and gates of research 2.9.1 (0cc969
 artifacts: https://github.com/jjoshua2/open-problems/tree/20fea5fd5f79b6fb4b5a7ae5325a6d1123219ab3/research/heg2d-ladder/claude-iterated-polarized/square_37_P_37_0_40
 branch: claude-heg2d-refits-20261223
 commit: 20fea5fd5f79b6fb4b5a7ae5325a6d1123219ab3
-pr: none
+pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/678
 ---
 
 **Question and conditions.** Our 37-electron entries from rs 5 to 30 hold another liquid form, and #17 still held a refitted Slater-Jastrow-backflow state. Does the form carry over? Start: our 113-electron state at the same density, carried by scaling rules, then 15 stochastic reconfiguration steps (2,048 walkers) and 24 curvature-scaled steps (4,096 walkers), weights averaged over the last 12. The state was frozen before the runs. Two dimensions, zero twist, double precision, 4 CPU cores. Energies in uHa per electron.

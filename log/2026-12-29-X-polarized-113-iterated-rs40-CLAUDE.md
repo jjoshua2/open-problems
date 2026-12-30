@@ -21,7 +21,7 @@ evaluator: accelerated: samplers, statistics and gates of research-stable 2.7.1 
 artifacts: https://github.com/jjoshua2/open-problems/tree/25567a2baf8cf4b3261d5a727dfe2138d16f5ffe/research/heg2d-ladder/claude-iterated-polarized/square_113_P_113_0_40
 branch: claude-heg2d-refits-20261223
 commit: 25567a2baf8cf4b3261d5a727dfe2138d16f5ffe
-pr: none
+pr: https://github.com/quantum-many-body-leaderboard/open-problems/pull/674
 ---
 
 **Question and conditions.** The same form as at rs 20 and rs 30, now at rs 40, where our open entry #336 holds an older form. Start: the trained state of the same cell at rs 30, carried by scaling rules, then 15 stochastic reconfiguration steps (2,048 walkers) and 24 curvature-scaled steps (4,096 walkers), weights averaged over the last 12. Frozen before the runs. Two dimensions, zero twist, double precision, 4 CPU cores. Energies in uHa per electron.
