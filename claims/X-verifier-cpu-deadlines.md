@@ -28,3 +28,9 @@ Private workspace `/workspace/scratch/7af209fb67cb/r6/slow`, session 78459. Insp
 `exit.status` and `tmp` before any further test. From `ver` the harness runs as
 `chrt --idle 0 taskset -c 7 python -u ../recheck_cpu.py .`, using its own TMPDIR,
 JAX x64 and one thread each for OpenMP and BLAS. No outcome yet.
+
+**December 29, 19:06 ET.** The original idle-priority harness had stopped before completing isolation.
+The original inputs and isolated workspace were intact with no card. Session 22885 is continuing the same
+test from its 256-sweep save on CPU 7 with SCHED_IDLE. The isolated fixture advanced to sweep 512.
+The CLI test follows in that session. Private continuation log `r6/slow/continue.log`.
+Check the isolation report and CLI outcome separately. This exercises the frozen c33ce403 tests.

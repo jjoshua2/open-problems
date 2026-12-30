@@ -84,3 +84,19 @@ temperature. The median count was 30. The other three need further observation. 
 and temperature exchanges are separate. All 68 reference paths completed, with 3,804 replays,
 zero repeat discrepancy and maximum final error 9.995e−9. No production draws or mixing verdict.
 Check at 132 and later saves for rates and zero counts. Do not shorten burn or override the movement gate.
+
+**Resumed December 29 at 18:51 ET.** The first scorer and runner no longer held their logs open. There was no verdict.
+The original sweep-68 checkpoint passed checksum and plan checks. Repeated the identical command in the same directory
+(session 20330). The log confirmed 68 burn sweeps, zero blocks and 67.3 minutes carried forward. No change to
+`c33ce403`, thread settings, seeds, budget or the private sampler state.
+
+**December 29 at 19:06 ET.** [Readback at sweep 132](../audit/spin-634-fast-resume/warm-132.json) confirms the single
+resume at sweep 68 and zero blocks. Every one of the 4,096 replica slots had at least 42 moves. All 256 ladders
+changed configuration through the guide at physical temperature, with minimum 7 and median 64 changes.
+All 132 reference paths completed, with 7,344 dense replays, zero repeat discrepancy and maximum final error
+9.9985e−9. Movement alone cannot establish mixing or the uncertainty of an energy.
+
+The next 64 sweeps took 899.39 seconds (14.05 s/sweep, or 14.19 including restart overhead).
+At the latest rate the 4,096 guided sweeps would finish at 16.85 h on the first scorer clock, leaving
+73.15 h for the 16 ordinary sweeps and production. The two warm times differ greatly on the same binary.
+Recheck at sweep 196 and later. Exclude downtime from scorer time. No second sampler or energy yet.
