@@ -1,0 +1,36 @@
+U 2  plain sea -20.875000, pair factor -21.344689 (3 rounds, 6 s)  numbers [-0.371 -0.095 -0.063 -0.043 -0.01  -0.005 -0.003]
+pair factor: weight of the sea 0.931, strength from its pairs 1.877; its triples against the formula: slope 0.754
+pair factor                        energy -21.3446886955; with formula -21.3455042568; gain 0.0008155613; opposite sign -21.3428795152
++ free pair amplitudes (28 symmetry classes): strength from its pairs 1.852, 15 s
+pair factor, free pair amplitudes  energy -21.3763072788; with formula -21.3767698936; gain 0.0004626148; opposite sign -21.3747855139
+
+exact -21.376951 trained -21.374264 missing 0.002687, 1-overlap^2 3.72e-04;  free pairs state missing 0.000644, 1-ov^2 7.48e-05
+weight of sea, pairs, triples (1+2), 2+2:  exact [9.1791e-01 7.9140e-02 5.8000e-04 2.2200e-03]  trained [9.1972e-01 7.7380e-02 5.9000e-04 2.1400e-03]  missing [0.00336158 0.74514882 0.13809202 0.04470431]
+trained/J: strength 0.221; slope of its triples on the formula 3.277, of the exact ones 2.621; correlation of missing triples with the formula -0.076, with own triples -0.603
+formula triples added, with J                  closes 0.0%, strength 0.48
+triples replaced by the formula, with J        closes 8.3%, strength 0.53
+triples replaced by the exact ones, with J     closes 15.3%, strength 0.95
+pairs replaced by exact, with J                closes 69.7%, strength 1.00
+spin exchange parity 0.9999999999999996
+real two-body response, 151 numbers
+   cut 1e-04 keeps 81: closes 63.2%
+   cut 1e-05 keeps 100: closes 70.8%
+trained missing 0.002687, with response missing 0.000807, closes 70.0%; 1-ov^2 6.67e-05; 68 s
+   weights missing after it (sea, pairs, 1+2, 2+2) [2.42395068e-04 1.57160170e-01 2.77937067e-01 1.26280527e-01]
+--- shares are now of what the state with response misses
+triples of the state against the exact ones: slope 0.921, correlation of missing ones with formula 0.097
+formula triples added, with J                                            1 numbers, closes 0.3%  (80 s)
+triples replaced by the formula                                          1 numbers, closes 5.7%  (81 s)
+triples replaced by the exact ones                                       1 numbers, closes 20.4%  (81 s)
+pairs replaced by the exact ones                                         1 numbers, closes 12.2%  (81 s)
+formula as backflow                                                      1 numbers, closes 0.4%  (82 s)
+two-electron terms once more                                            29 numbers, closes 86.0%  (89 s)
+  densities only                                                         7 numbers, closes 0.7%  (90 s)
+  hops conditioned on unlike                                            12 numbers, closes 23.8%  (92 s)
+  hops conditioned on like                                              10 numbers, closes 1.1%  (93 s)
+  densities and hops conditioned on unlike                              19 numbers, closes 85.3%  (97 s)
+  one Lanczos step (H)                                                   1 numbers, closes 85.0%  (98 s)
+  kinetic energy and double occupancy apart                              2 numbers, closes 85.0%  (98 s)
+  kinetic energy split by double occupancy at the two ends               4 numbers, closes 15.6%  (100 s)
+  the same and double occupancy                                          5 numbers, closes 85.0%  (101 s)
+101 s

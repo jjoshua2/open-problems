@@ -1,0 +1,48 @@
+U 8  plain sea -11.500000, pair factor -17.278562 (5 rounds, 8 s)  numbers [-1.237 -0.277 -0.171 -0.111 -0.047 -0.025 -0.012]
+pair factor: weight of the sea 0.526, strength from its pairs 5.982; its triples against the formula: slope 0.727
+pair factor                        energy -17.2785618352; with formula -17.3136998643; gain 0.0351380291; opposite sign -17.1456990273
++ free pair amplitudes (28 symmetry classes): strength from its pairs 5.712, 16 s
+pair factor, free pair amplitudes  energy -17.4768653333; with formula -17.4866530093; gain 0.0097876759; opposite sign -17.3832845902
+
+exact -17.510367 trained -17.492611 missing 0.017756, 1-overlap^2 2.84e-03;  free pairs state missing 0.033501, 1-ov^2 4.21e-03
+weight of sea, pairs, triples (1+2), 2+2:  exact [0.49079 0.37396 0.02399 0.09116]  trained [0.49738 0.37119 0.02308 0.08889]  missing [0.01138613 0.3489221  0.24938852 0.20260147]
+trained/J: strength 0.401; slope of its triples on the formula 1.647, of the exact ones 1.401; correlation of missing triples with the formula -0.039, with own triples -0.080
+formula triples added, with J                  closes 2.8%, strength 1.93
+triples replaced by the formula, with J        closes 1.4%, strength 0.09
+triples replaced by the exact ones, with J     closes 18.9%, strength 0.76
+pairs replaced by exact, with J                closes 52.1%, strength 0.93
+spin exchange parity 0.9999999999999991
+real two-body response, 151 numbers
+   cut 1e-04 keeps 94: closes 64.6%
+   cut 1e-05 keeps 110: closes 66.8%
+trained missing 0.017756, with response missing 0.006043, closes 66.0%; 1-ov^2 6.16e-04; 61 s
+   weights missing after it (sea, pairs, 1+2, 2+2) [0.0016388  0.07430263 0.20516303 0.16927442]
+--- shares are now of what the state with response misses
+triples of the state against the exact ones: slope 0.983, correlation of missing ones with formula -0.119
+formula triples added, with J                                            1 numbers, closes 0.5%  (72 s)
+triples replaced by the formula                                          1 numbers, closes 1.8%  (73 s)
+triples replaced by the exact ones                                       1 numbers, closes 15.5%  (73 s)
+pairs replaced by the exact ones                                         1 numbers, closes 6.1%  (73 s)
+formula as backflow                                                      1 numbers, closes 0.1%  (74 s)
+two-electron terms once more                                            29 numbers, closes 80.9%  (80 s)
+  densities only                                                         7 numbers, closes 0.4%  (81 s)
+  hops conditioned on unlike                                            12 numbers, closes 22.9%  (83 s)
+  hops conditioned on like                                              10 numbers, closes 0.8%  (84 s)
+  densities and hops conditioned on unlike                              19 numbers, closes 80.3%  (87 s)
+  one Lanczos step (H)                                                   1 numbers, closes 79.9%  (88 s)
+  kinetic energy and double occupancy apart                              2 numbers, closes 79.9%  (88 s)
+  bare hop, double occupancy and hop conditioned on class 0 (0, 0)       3 numbers, closes 80.0%  (89 s)
+  bare hop, double occupancy and hop conditioned on class 1 (1, 0)       3 numbers, closes 79.9%  (89 s)
+  bare hop, double occupancy and hop conditioned on class 2 (2, 0)       3 numbers, closes 79.9%  (90 s)
+  bare hop, double occupancy and hop conditioned on class 3 (3, 0)       3 numbers, closes 79.9%  (90 s)
+  bare hop, double occupancy and hop conditioned on class 4 (0, 1)       3 numbers, closes 79.9%  (90 s)
+  bare hop, double occupancy and hop conditioned on class 5 (1, 1)       3 numbers, closes 79.9%  (91 s)
+  bare hop, double occupancy and hop conditioned on class 6 (2, 1)       3 numbers, closes 80.0%  (91 s)
+  bare hop, double occupancy and hop conditioned on class 7 (3, 1)       3 numbers, closes 79.9%  (92 s)
+  bare hop, double occupancy and hop conditioned on class 8 (0, 2)       3 numbers, closes 79.9%  (92 s)
+  bare hop, double occupancy and hop conditioned on class 9 (1, 2)       3 numbers, closes 80.0%  (92 s)
+  bare hop, double occupancy and hop conditioned on class 10 (2, 2)      3 numbers, closes 79.9%  (93 s)
+  bare hop, double occupancy and hop conditioned on class 11 (3, 2)      3 numbers, closes 80.0%  (93 s)
+  kinetic energy split by double occupancy at the two ends               4 numbers, closes 20.6%  (95 s)
+  the same and double occupancy                                          5 numbers, closes 80.0%  (95 s)
+95 s
