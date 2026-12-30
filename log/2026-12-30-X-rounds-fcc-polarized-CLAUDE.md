@@ -21,7 +21,7 @@ evaluator: train/own.py at 40c5cf38 (own sampler, strict engine). No verifier ru
 artifacts: qmbl-gas-rounds-spin/states/fcc_181_P_181_0_*/ (weights, logs) and entries-181/ on the branch, copies in the project files heg3d-fcc-checks-181/
 branch: claude-rounds-fcc-polarized-20261225
 commit: 6557bb4285584c02c34a9ba30fdd380e882273c3
-pr: none
+pr: "#667 to #673"
 ---
 
 **Question and conditions.** Does the rounds state help the other six densities of 181 electrons with all spins alike, as it did at rs 50? Start: the plain Q-15 states in the new numbers, plus what training changed at the neighbouring density (`fromq.py --teach`), then 16 training steps of 1,024 walkers. 475 numbers. Order: 50 to 60, 70, 80, 100, then 50 to 40, 30. Engine: strict build of `fd7178a1`, double precision for all energies, GCC 13.3.0, Xeon 2.3 GHz, 4 cores. The numbers were fixed before both measurements. Rule: more than 5 combined SE and 3 µHa below the plain state, and no hidden crowded weight.
@@ -46,4 +46,4 @@ At rs 70 the combined error is widened by 1.53, the scatter of the two runs. The
 
 **Smaller finding.** `fromq.py --teach` failed on states with one spin (empty waves of the spin density). Fixed on the branch.
 
-**Decision.** Helped at all seven densities. The gain over the plain state falls from 15.8 to 10.3 as the gas gets thinner, about half of what the same form gives with both spins. Taking over a neighbour's changes gave nearly all of it: at rs 60 the first samples before any training stood at -12259.1 ± 0.8, and 16 steps added about 2. The fault of [X-rounds-fcc-strict-recheck](2026-12-30-X-rounds-fcc-strict-recheck-CLAUDE.md) (spin order not settled) can't occur with all spins alike, and the two kinds of start agree. Not done: any verifier run, `evaluate()` or an independent sampler. New entries are written for all seven and wait for the next batch. #481 to #487 stay open. Next: a full pair when an evaluator for this form is fast enough. 137 electrons are free for anyone.
+**Decision.** Helped at all seven densities. The gain over the plain state falls from 15.8 to 10.3 as the gas gets thinner, about half of what the same form gives with both spins. Taking over a neighbour's changes gave nearly all of it: at rs 60 the first samples before any training stood at -12259.1 ± 0.8, and 16 steps added about 2. The fault of [X-rounds-fcc-strict-recheck](2026-12-30-X-rounds-fcc-strict-recheck-CLAUDE.md) (spin order not settled) can't occur with all spins alike, and the two kinds of start agree. Not done: any verifier run, `evaluate()` or an independent sampler. New entries are open as #667 to #673. #481 to #487 stay open. Next: a full pair when an evaluator for this form is fast enough. 137 electrons are free for anyone.

@@ -134,13 +134,13 @@ HEG3D/fcc_178_P_89_89_50,entered,-0.01446138,0.00000027,sampling,547,log/2026-12
 HEG3D/fcc_178_P_89_89_60,entered,-0.01227161,0.00000020,sampling,548,log/2026-12-25-X-rounds-fcc-184-Claude.md
 HEG3D/fcc_178_P_89_89_70,entered,-0.01066663,0.00000016,sampling,549,log/2026-12-25-X-rounds-fcc-184-Claude.md
 HEG3D/fcc_178_P_89_89_80,entered,-0.00943754,0.00000015,sampling with unreliable sigma,550,log/2026-12-30-X-rounds-fcc-strict-recheck-CLAUDE.md
-HEG3D/fcc_181_P_181_0_100,entered,-0.00767222,0.00000006,sampling,487,log/2026-12-25-X-q15-checks-181-CLAUDE.md
-HEG3D/fcc_181_P_181_0_30,entered,-0.02251024,0.00000019,sampling,481,log/2026-12-25-X-q15-checks-181-CLAUDE.md
-HEG3D/fcc_181_P_181_0_40,entered,-0.01756905,0.00000014,sampling,482,log/2026-12-25-X-q15-checks-181-CLAUDE.md
-HEG3D/fcc_181_P_181_0_50,entered,-0.01442540,0.00000009,sampling,483,log/2026-12-25-X-q15-checks-181-CLAUDE.md
-HEG3D/fcc_181_P_181_0_60,entered,-0.01224833,0.00000011,sampling,484,log/2026-12-25-X-q15-checks-181-CLAUDE.md
-HEG3D/fcc_181_P_181_0_70,entered,-0.01064968,0.00000009,sampling,485,log/2026-12-25-X-q15-checks-181-CLAUDE.md
-HEG3D/fcc_181_P_181_0_80,entered,-0.00942554,0.00000008,sampling,486,log/2026-12-25-X-q15-checks-181-CLAUDE.md
+HEG3D/fcc_181_P_181_0_100,entered,-0.00768248,0.00000004,sampling,673,log/2026-12-30-X-rounds-fcc-polarized-CLAUDE.md
+HEG3D/fcc_181_P_181_0_30,entered,-0.02252607,0.00000026,sampling,667,log/2026-12-30-X-rounds-fcc-polarized-CLAUDE.md
+HEG3D/fcc_181_P_181_0_40,entered,-0.01758390,0.00000016,sampling,668,log/2026-12-30-X-rounds-fcc-polarized-CLAUDE.md
+HEG3D/fcc_181_P_181_0_50,entered,-0.01443907,0.00000011,sampling,669,log/2026-12-30-X-rounds-fcc-polarized-CLAUDE.md
+HEG3D/fcc_181_P_181_0_60,entered,-0.01226082,0.00000009,sampling,670,log/2026-12-30-X-rounds-fcc-polarized-CLAUDE.md
+HEG3D/fcc_181_P_181_0_70,entered,-0.01066182,0.00000011,sampling,671,log/2026-12-30-X-rounds-fcc-polarized-CLAUDE.md
+HEG3D/fcc_181_P_181_0_80,entered,-0.00943697,0.00000005,sampling,672,log/2026-12-30-X-rounds-fcc-polarized-CLAUDE.md
 HEG3D/fcc_184_P_115_69_30,entered,-0.02266100,0.00000052,sampling,508,log/2026-12-25-X-rounds-fcc-184-Claude.md
 HEG3D/fcc_184_P_115_69_40,entered,-0.01763813,0.00000045,sampling,509,log/2026-12-25-X-rounds-fcc-184-Claude.md
 HEG3D/fcc_184_P_115_69_50,entered,-0.01446447,0.00000028,sampling,510,log/2026-12-25-X-rounds-fcc-184-Claude.md
