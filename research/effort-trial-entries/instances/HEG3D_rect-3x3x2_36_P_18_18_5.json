@@ -1,0 +1,232 @@
+{
+  "model": "HEG3D",
+  "lattice": "rect-3x3x2",
+  "n_sites": 36,
+  "boundary": "P",
+  "params": {
+    "N_up": 18,
+    "N_dn": 18,
+    "rs": 5,
+    "twist": "Gamma"
+  },
+  "instance_id": "HEG3D/rect-3x3x2_36_P_18_18_5",
+  "rows": [
+    {
+      "energy": -2.72139,
+      "sigma": 0.00003,
+      "energy_variance": null,
+      "dof": 36,
+      "einf": null,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "MP-NQS",
+      "method_detail": "1 message-passing iterations, plane-wave reference",
+      "method_as_published": "MPNN (1 message-passing iterations, plane-wave reference), before basis transformation",
+      "family": "other NQS",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Liu, Qian & Wang, Enhancing Neural-Network Variational Monte Carlo through Basis Transformation, arXiv:2604.15888",
+      "peer_reviewed": false,
+      "source": "sweep-allresults-2026-10-16",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-16",
+        "method": "source text of arXiv:2604.15888 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "-2.72139(3)",
+        "note": "Table IV (SM S3.D), rs=5, column E' iteration=1; sources/2604.15888.txt line 1339; printed in Ha, total; version read: arXiv text with its Supplemental Material; no journal version (Crossref); qmbl-verify 2026-10-19 SP3-arxiv-2604-15888#12: sigma 0.00002988 -> 0.00003 (Stored sigma is the printed total error bar divided by N, rounded to 2 significant figures per electron, and multiplied back (generator qmbl-worklist/2026-10-16-heg/make_rows.mjs line 25 uses .toPreci) | Total energies in Hartree (captions 'Total energies, in Hartree'), divided by N; the SM's Ewald sum includes the self-image terms. Printed in the source (arXiv:2604.15888, sources/2604.15888.txt): 'rectangular simulation cell with aspect ratio 3 : 3 : 2' (line 998); Table IV caption 'Total energy in Hartree' (line 1334); Coulomb sum over lattice vectors Ls under periodic boundary conditions in which terms with i=j are omitted only when Ls = 0, evaluated by Ewald summation (lines 817-820 and 143).",
+        "secondary_of": null
+      },
+      "corrections": [
+        {
+          "field": "verified.note",
+          "edit": [
+            "QMBL's HF check: N = 14, rs = 1, sc: E/N = 0.56902 is 0.0375 Ha below QMBL's HF energy 0.6065343, as arXiv:2202.04622's are.",
+            "Printed in the source (arXiv:2604.15888, sources/2604.15888.txt): 'rectangular simulation cell with aspect ratio 3 : 3 : 2' (line 998); Table IV caption 'Total energy in Hartree' (line 1334); Coulomb sum over lattice vectors Ls under periodic boundary conditions in which terms with i=j are omitted only when Ls = 0, evaluated by Ewald summation (lines 817-820 and 143)."
+          ],
+          "reported_as": "-2.72139(3)",
+          "location": "see edit text (printed lines cited there)",
+          "version_read": "sources/ text of the cited papers, as stated in the edit",
+          "conversion": "none (text field)",
+          "checked_on": "2026-11-26",
+          "reason": "The sentence reported a check against QMBL's own Hartree-Fock energy. By the rulings of 2026-11-24/26 (RULES.md 5, 8) no fact, convention or label rests on a computation of QMBL's own, so the sentence goes and the printed passages that state the same conventions replace it. Wording only; no number changes.",
+          "source_entry": "retro-qmbl-evidence-2026-11-26 heg-hf-2 entry 12",
+          "from": "Table IV (SM S3.D), rs=5, column E' iteration=1; sources/2604.15888.txt line 1339; printed in Ha, total; version read: arXiv text with its Supplemental Material; no journal version (Crossref); qmbl-verify 2026-10-19 SP3-arxiv-2604-15888#12: sigma 0.00002988 -> 0.00003 (Stored sigma is the printed total error bar divided by N, rounded to 2 significant figures per electron, and multiplied back (generator qmbl-worklist/2026-10-16-heg/make_rows.mjs line 25 uses .toPreci) | Total energies in Hartree (captions 'Total energies, in Hartree'), divided by N; the SM's Ewald sum includes the self-image terms. QMBL's HF check: N = 14, rs = 1, sc: E/N = 0.56902 is 0.0375 Ha below QMBL's HF energy 0.6065343, as arXiv:2202.04622's are.",
+          "to": "Table IV (SM S3.D), rs=5, column E' iteration=1; sources/2604.15888.txt line 1339; printed in Ha, total; version read: arXiv text with its Supplemental Material; no journal version (Crossref); qmbl-verify 2026-10-19 SP3-arxiv-2604-15888#12: sigma 0.00002988 -> 0.00003 (Stored sigma is the printed total error bar divided by N, rounded to 2 significant figures per electron, and multiplied back (generator qmbl-worklist/2026-10-16-heg/make_rows.mjs line 25 uses .toPreci) | Total energies in Hartree (captions 'Total energies, in Hartree'), divided by N; the SM's Ewald sum includes the self-image terms. Printed in the source (arXiv:2604.15888, sources/2604.15888.txt): 'rectangular simulation cell with aspect ratio 3 : 3 : 2' (line 998); Table IV caption 'Total energy in Hartree' (line 1334); Coulomb sum over lattice vectors Ls under periodic boundary conditions in which terms with i=j are omitted only when Ls = 0, evaluated by Ewald summation (lines 817-820 and 143)."
+        }
+      ]
+    },
+    {
+      "energy": -2.72155,
+      "sigma": 0.00004,
+      "energy_variance": null,
+      "dof": 36,
+      "einf": null,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "MP-NQS",
+      "method_detail": "1 message-passing iterations, plane-wave reference, Gaussian basis transformation",
+      "method_as_published": "MPNN (1 message-passing iterations, plane-wave reference), after basis transformation",
+      "family": "other NQS",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Liu, Qian & Wang, Enhancing Neural-Network Variational Monte Carlo through Basis Transformation, arXiv:2604.15888",
+      "peer_reviewed": false,
+      "source": "sweep-allresults-2026-10-16",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-16",
+        "method": "source text of arXiv:2604.15888 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "-2.72155(4)",
+        "note": "Table IV (SM S3.D), rs=5, column E iteration=1; sources/2604.15888.txt line 1339; printed in Ha, total; version read: arXiv text with its Supplemental Material; no journal version (Crossref); qmbl-verify 2026-10-19 SP3-arxiv-2604-15888#13: sigma 0.0000396 -> 0.00004 (Stored sigma is the printed total error bar divided by N, rounded to 2 significant figures per electron, and multiplied back (generator qmbl-worklist/2026-10-16-heg/make_rows.mjs line 25 uses .toPreci) | Total energies in Hartree (captions 'Total energies, in Hartree'), divided by N; the SM's Ewald sum includes the self-image terms. Printed in the source (arXiv:2604.15888, sources/2604.15888.txt): 'rectangular simulation cell with aspect ratio 3 : 3 : 2' (line 998); Table IV caption 'Total energy in Hartree' (line 1334); Coulomb sum over lattice vectors Ls under periodic boundary conditions in which terms with i=j are omitted only when Ls = 0, evaluated by Ewald summation (lines 817-820 and 143).",
+        "secondary_of": null
+      },
+      "corrections": [
+        {
+          "field": "verified.note",
+          "edit": [
+            "QMBL's HF check: N = 14, rs = 1, sc: E/N = 0.56902 is 0.0375 Ha below QMBL's HF energy 0.6065343, as arXiv:2202.04622's are.",
+            "Printed in the source (arXiv:2604.15888, sources/2604.15888.txt): 'rectangular simulation cell with aspect ratio 3 : 3 : 2' (line 998); Table IV caption 'Total energy in Hartree' (line 1334); Coulomb sum over lattice vectors Ls under periodic boundary conditions in which terms with i=j are omitted only when Ls = 0, evaluated by Ewald summation (lines 817-820 and 143)."
+          ],
+          "reported_as": "-2.72155(4)",
+          "location": "see edit text (printed lines cited there)",
+          "version_read": "sources/ text of the cited papers, as stated in the edit",
+          "conversion": "none (text field)",
+          "checked_on": "2026-11-26",
+          "reason": "The sentence reported a check against QMBL's own Hartree-Fock energy. By the rulings of 2026-11-24/26 (RULES.md 5, 8) no fact, convention or label rests on a computation of QMBL's own, so the sentence goes and the printed passages that state the same conventions replace it. Wording only; no number changes.",
+          "source_entry": "retro-qmbl-evidence-2026-11-26 heg-hf-2 entry 13",
+          "from": "Table IV (SM S3.D), rs=5, column E iteration=1; sources/2604.15888.txt line 1339; printed in Ha, total; version read: arXiv text with its Supplemental Material; no journal version (Crossref); qmbl-verify 2026-10-19 SP3-arxiv-2604-15888#13: sigma 0.0000396 -> 0.00004 (Stored sigma is the printed total error bar divided by N, rounded to 2 significant figures per electron, and multiplied back (generator qmbl-worklist/2026-10-16-heg/make_rows.mjs line 25 uses .toPreci) | Total energies in Hartree (captions 'Total energies, in Hartree'), divided by N; the SM's Ewald sum includes the self-image terms. QMBL's HF check: N = 14, rs = 1, sc: E/N = 0.56902 is 0.0375 Ha below QMBL's HF energy 0.6065343, as arXiv:2202.04622's are.",
+          "to": "Table IV (SM S3.D), rs=5, column E iteration=1; sources/2604.15888.txt line 1339; printed in Ha, total; version read: arXiv text with its Supplemental Material; no journal version (Crossref); qmbl-verify 2026-10-19 SP3-arxiv-2604-15888#13: sigma 0.0000396 -> 0.00004 (Stored sigma is the printed total error bar divided by N, rounded to 2 significant figures per electron, and multiplied back (generator qmbl-worklist/2026-10-16-heg/make_rows.mjs line 25 uses .toPreci) | Total energies in Hartree (captions 'Total energies, in Hartree'), divided by N; the SM's Ewald sum includes the self-image terms. Printed in the source (arXiv:2604.15888, sources/2604.15888.txt): 'rectangular simulation cell with aspect ratio 3 : 3 : 2' (line 998); Table IV caption 'Total energy in Hartree' (line 1334); Coulomb sum over lattice vectors Ls under periodic boundary conditions in which terms with i=j are omitted only when Ls = 0, evaluated by Ewald summation (lines 817-820 and 143)."
+        }
+      ]
+    },
+    {
+      "energy": -2.72254,
+      "sigma": 0.00001,
+      "energy_variance": null,
+      "dof": 36,
+      "einf": null,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "MP-NQS",
+      "method_detail": "2 message-passing iterations, plane-wave reference",
+      "method_as_published": "MPNN (2 message-passing iterations, plane-wave reference), before basis transformation",
+      "family": "other NQS",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Liu, Qian & Wang, Enhancing Neural-Network Variational Monte Carlo through Basis Transformation, arXiv:2604.15888",
+      "peer_reviewed": false,
+      "source": "sweep-allresults-2026-10-16",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-16",
+        "method": "source text of arXiv:2604.15888 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "-2.72254(1)",
+        "note": "Table IV (SM S3.D), rs=5, column E' iteration=2; sources/2604.15888.txt line 1339; printed in Ha, total; version read: arXiv text with its Supplemental Material; no journal version (Crossref); qmbl-verify 2026-10-19 SP3-arxiv-2604-15888#14: sigma 0.00001008 -> 0.00001 (Stored sigma is the printed total error bar divided by N, rounded to 2 significant figures per electron, and multiplied back (generator qmbl-worklist/2026-10-16-heg/make_rows.mjs line 25 uses .toPreci) | Total energies in Hartree (captions 'Total energies, in Hartree'), divided by N; the SM's Ewald sum includes the self-image terms. Printed in the source (arXiv:2604.15888, sources/2604.15888.txt): 'rectangular simulation cell with aspect ratio 3 : 3 : 2' (line 998); Table IV caption 'Total energy in Hartree' (line 1334); Coulomb sum over lattice vectors Ls under periodic boundary conditions in which terms with i=j are omitted only when Ls = 0, evaluated by Ewald summation (lines 817-820 and 143).",
+        "secondary_of": null
+      },
+      "corrections": [
+        {
+          "field": "verified.note",
+          "edit": [
+            "QMBL's HF check: N = 14, rs = 1, sc: E/N = 0.56902 is 0.0375 Ha below QMBL's HF energy 0.6065343, as arXiv:2202.04622's are.",
+            "Printed in the source (arXiv:2604.15888, sources/2604.15888.txt): 'rectangular simulation cell with aspect ratio 3 : 3 : 2' (line 998); Table IV caption 'Total energy in Hartree' (line 1334); Coulomb sum over lattice vectors Ls under periodic boundary conditions in which terms with i=j are omitted only when Ls = 0, evaluated by Ewald summation (lines 817-820 and 143)."
+          ],
+          "reported_as": "-2.72254(1)",
+          "location": "see edit text (printed lines cited there)",
+          "version_read": "sources/ text of the cited papers, as stated in the edit",
+          "conversion": "none (text field)",
+          "checked_on": "2026-11-26",
+          "reason": "The sentence reported a check against QMBL's own Hartree-Fock energy. By the rulings of 2026-11-24/26 (RULES.md 5, 8) no fact, convention or label rests on a computation of QMBL's own, so the sentence goes and the printed passages that state the same conventions replace it. Wording only; no number changes.",
+          "source_entry": "retro-qmbl-evidence-2026-11-26 heg-hf-2 entry 14",
+          "from": "Table IV (SM S3.D), rs=5, column E' iteration=2; sources/2604.15888.txt line 1339; printed in Ha, total; version read: arXiv text with its Supplemental Material; no journal version (Crossref); qmbl-verify 2026-10-19 SP3-arxiv-2604-15888#14: sigma 0.00001008 -> 0.00001 (Stored sigma is the printed total error bar divided by N, rounded to 2 significant figures per electron, and multiplied back (generator qmbl-worklist/2026-10-16-heg/make_rows.mjs line 25 uses .toPreci) | Total energies in Hartree (captions 'Total energies, in Hartree'), divided by N; the SM's Ewald sum includes the self-image terms. QMBL's HF check: N = 14, rs = 1, sc: E/N = 0.56902 is 0.0375 Ha below QMBL's HF energy 0.6065343, as arXiv:2202.04622's are.",
+          "to": "Table IV (SM S3.D), rs=5, column E' iteration=2; sources/2604.15888.txt line 1339; printed in Ha, total; version read: arXiv text with its Supplemental Material; no journal version (Crossref); qmbl-verify 2026-10-19 SP3-arxiv-2604-15888#14: sigma 0.00001008 -> 0.00001 (Stored sigma is the printed total error bar divided by N, rounded to 2 significant figures per electron, and multiplied back (generator qmbl-worklist/2026-10-16-heg/make_rows.mjs line 25 uses .toPreci) | Total energies in Hartree (captions 'Total energies, in Hartree'), divided by N; the SM's Ewald sum includes the self-image terms. Printed in the source (arXiv:2604.15888, sources/2604.15888.txt): 'rectangular simulation cell with aspect ratio 3 : 3 : 2' (line 998); Table IV caption 'Total energy in Hartree' (line 1334); Coulomb sum over lattice vectors Ls under periodic boundary conditions in which terms with i=j are omitted only when Ls = 0, evaluated by Ewald summation (lines 817-820 and 143)."
+        }
+      ]
+    },
+    {
+      "energy": -2.72256,
+      "sigma": 0.00002,
+      "energy_variance": null,
+      "dof": 36,
+      "einf": null,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "MP-NQS",
+      "method_detail": "2 message-passing iterations, plane-wave reference, Gaussian basis transformation",
+      "method_as_published": "MPNN (2 message-passing iterations, plane-wave reference), after basis transformation",
+      "family": "other NQS",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Liu, Qian & Wang, Enhancing Neural-Network Variational Monte Carlo through Basis Transformation, arXiv:2604.15888",
+      "peer_reviewed": false,
+      "source": "sweep-allresults-2026-10-16",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-16",
+        "method": "source text of arXiv:2604.15888 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "-2.72256(2)",
+        "note": "Table IV (SM S3.D), rs=5, column E iteration=2; sources/2604.15888.txt line 1339; printed in Ha, total; version read: arXiv text with its Supplemental Material; no journal version (Crossref); qmbl-verify 2026-10-19 SP3-arxiv-2604-15888#15: sigma 0.00002016 -> 0.00002 (Stored sigma is the printed total error bar divided by N, rounded to 2 significant figures per electron, and multiplied back (generator qmbl-worklist/2026-10-16-heg/make_rows.mjs line 25 uses .toPreci) | Total energies in Hartree (captions 'Total energies, in Hartree'), divided by N; the SM's Ewald sum includes the self-image terms. Printed in the source (arXiv:2604.15888, sources/2604.15888.txt): 'rectangular simulation cell with aspect ratio 3 : 3 : 2' (line 998); Table IV caption 'Total energy in Hartree' (line 1334); Coulomb sum over lattice vectors Ls under periodic boundary conditions in which terms with i=j are omitted only when Ls = 0, evaluated by Ewald summation (lines 817-820 and 143).",
+        "secondary_of": null
+      },
+      "corrections": [
+        {
+          "field": "verified.note",
+          "edit": [
+            "QMBL's HF check: N = 14, rs = 1, sc: E/N = 0.56902 is 0.0375 Ha below QMBL's HF energy 0.6065343, as arXiv:2202.04622's are.",
+            "Printed in the source (arXiv:2604.15888, sources/2604.15888.txt): 'rectangular simulation cell with aspect ratio 3 : 3 : 2' (line 998); Table IV caption 'Total energy in Hartree' (line 1334); Coulomb sum over lattice vectors Ls under periodic boundary conditions in which terms with i=j are omitted only when Ls = 0, evaluated by Ewald summation (lines 817-820 and 143)."
+          ],
+          "reported_as": "-2.72256(2)",
+          "location": "see edit text (printed lines cited there)",
+          "version_read": "sources/ text of the cited papers, as stated in the edit",
+          "conversion": "none (text field)",
+          "checked_on": "2026-11-26",
+          "reason": "The sentence reported a check against QMBL's own Hartree-Fock energy. By the rulings of 2026-11-24/26 (RULES.md 5, 8) no fact, convention or label rests on a computation of QMBL's own, so the sentence goes and the printed passages that state the same conventions replace it. Wording only; no number changes.",
+          "source_entry": "retro-qmbl-evidence-2026-11-26 heg-hf-2 entry 15",
+          "from": "Table IV (SM S3.D), rs=5, column E iteration=2; sources/2604.15888.txt line 1339; printed in Ha, total; version read: arXiv text with its Supplemental Material; no journal version (Crossref); qmbl-verify 2026-10-19 SP3-arxiv-2604-15888#15: sigma 0.00002016 -> 0.00002 (Stored sigma is the printed total error bar divided by N, rounded to 2 significant figures per electron, and multiplied back (generator qmbl-worklist/2026-10-16-heg/make_rows.mjs line 25 uses .toPreci) | Total energies in Hartree (captions 'Total energies, in Hartree'), divided by N; the SM's Ewald sum includes the self-image terms. QMBL's HF check: N = 14, rs = 1, sc: E/N = 0.56902 is 0.0375 Ha below QMBL's HF energy 0.6065343, as arXiv:2202.04622's are.",
+          "to": "Table IV (SM S3.D), rs=5, column E iteration=2; sources/2604.15888.txt line 1339; printed in Ha, total; version read: arXiv text with its Supplemental Material; no journal version (Crossref); qmbl-verify 2026-10-19 SP3-arxiv-2604-15888#15: sigma 0.00002016 -> 0.00002 (Stored sigma is the printed total error bar divided by N, rounded to 2 significant figures per electron, and multiplied back (generator qmbl-worklist/2026-10-16-heg/make_rows.mjs line 25 uses .toPreci) | Total energies in Hartree (captions 'Total energies, in Hartree'), divided by N; the SM's Ewald sum includes the self-image terms. Printed in the source (arXiv:2604.15888, sources/2604.15888.txt): 'rectangular simulation cell with aspect ratio 3 : 3 : 2' (line 998); Table IV caption 'Total energy in Hartree' (line 1334); Coulomb sum over lattice vectors Ls under periodic boundary conditions in which terms with i=j are omitted only when Ls = 0, evaluated by Ewald summation (lines 817-820 and 143)."
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "checked_on": "2026-11-26",
+      "method": "citation screen of the seed papers of the HEG3D-sc instances, restricted to citing works dated 2024 or later whose text names the model at least 3 times: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+      "screened_count": 30,
+      "found": 1,
+      "note": "52 citing works, 52 on arXiv, 52 fetched; 30 read in full, 22 excluded by a text filter (no energy to four decimals, or no QMBL model named). Energies from: arXiv:2604.15888."
+    }
+  ],
+  "url": "https://qmbl.org/i/HEG3D/rect-3x3x2_36_P_18_18_5/",
+  "per_site_divisor": 36,
+  "per_site_label": "E/N (Ha)",
+  "best": {
+    "exact": null,
+    "variational": {
+      "energy": -2.72256,
+      "sigma": 0.00002,
+      "method": "VMC",
+      "ansatz": "MP-NQS",
+      "method_detail": "2 message-passing iterations, plane-wave reference, Gaussian basis transformation",
+      "reference": "Liu, Qian & Wang, Enhancing Neural-Network Variational Monte Carlo through Basis Transformation, arXiv:2604.15888",
+      "bound_type": "variational",
+      "energy_per_site": -0.07562666666666668
+    },
+    "projected": null,
+    "extrapolated": null,
+    "approximate": null,
+    "below_exact": []
+  },
+  "no_best_reason": null,
+  "record": {
+    "energy": -2.72256,
+    "sigma": 0.00002,
+    "method": "VMC",
+    "ansatz": "MP-NQS",
+    "method_detail": "2 message-passing iterations, plane-wave reference, Gaussian basis transformation",
+    "reference": "Liu, Qian & Wang, Enhancing Neural-Network Variational Monte Carlo through Basis Transformation, arXiv:2604.15888",
+    "bound_type": "variational",
+    "energy_per_site": -0.07562666666666668
+  },
+  "no_record_reason": null
+}
