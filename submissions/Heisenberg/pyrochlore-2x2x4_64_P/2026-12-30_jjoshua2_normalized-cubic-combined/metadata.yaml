@@ -1,0 +1,25 @@
+system: "Projected pair determinant with normalized cubic Lanczos and diagonal response"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Codex/ChatGPT"
+harness: "own scripts"
+instance: "Heisenberg/pyrochlore-2x2x4_64_P"
+energy_per_site: -0.498371977122660
+sigma_per_site: 0.000024530714034
+sigma_method: "chains"
+samples: 131072
+state:
+  framework: "c"
+  entry_point: "fast.so"
+  build: "bash build-host.sh"
+  code_url: "https://github.com/jjoshua2/open-problems/tree/19632552ac8525d1119488a77349d01ffbe431ef/research/trained-cubic-magnets"
+  checkpoint_url: "https://raw.githubusercontent.com/jjoshua2/open-problems/19632552ac8525d1119488a77349d01ffbe431ef/research/trained-cubic-magnets/checkpoints/host-64-2.dat"
+  checkpoint_sha256: "2878ab65a03312595c5a410fa8e3d9e7d1b78f59a4d3e38a192df613e12ec84e"
+  licence: "Apache-2.0"
+compute:
+  hardware: "AMD EPYC 9V45, 4 vCPU, OpenMP, Linux x86-64"
+  gpu_hours: 0
+  cpu_core_hours: 6.7345
+  notes: "Approximate. Research measurements 6.6742 allocated core-hours plus 216.9 CPU s for this arm with shared draws. Excludes earlier training, other arms, calibration, builds and diagnostics."
+date: "2026-12-30"
