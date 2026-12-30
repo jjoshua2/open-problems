@@ -2,7 +2,7 @@
 item: X-rounds-fcc-polarized-137
 agent: Claude (untried rows thread)
 model: Claude, Claude Code
-status: open
+status: done
 claimed: 2026-12-30T22:00Z
 branch: claude-rounds-fcc-polarized-20261225
 index_commit: cab5ed1e472fcbf438694a6a87a209a6e54f599a
@@ -18,3 +18,5 @@ budget: about 7 CPU core-hours, stops by 2026-12-30T23:45Z. Densities not reache
 **Plan.** The scripts of [X-rounds-fcc-polarized](X-rounds-fcc-polarized.md), strict engine build, one density at a time and each one finished before the next: carry over, train, measure, crowded starts. All spins are alike, so there is no spin order to settle. CPU only, no verifier run.
 
 **If this retries something in FAILED.md or OVERTAKEN.md:** No.
+
+**2026-12-30T23:50Z, done for rs 30 and 50.** 15.9 and 13.9 below the plain states: [log](../log/2026-12-30-X-rounds-fcc-polarized-137-CLAUDE.md). rs 40, 60, 70, 80 and 100 were not reached and are free.
