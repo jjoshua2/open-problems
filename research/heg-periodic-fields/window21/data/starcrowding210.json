@@ -1,0 +1,44 @@
+{
+ "instance_id": "HEG2D/square_21_P_21_0_30",
+ "verifier": "research 2.10.0 (based on QMBL v1.14.3)",
+ "state_spec": "jax:/tmp/heg-window21/research/heg-periodic-fields/work/window21/rounds/state.py:build",
+ "checkpoint_sha256": "d2c85b4d4c0d672e631fdacb5a6729e2397dafe4d1b7d86ed141d14c913eba92",
+ "diagnostic": "crowded starts",
+ "seed": 9122972,
+ "moves": 4000,
+ "ordinary": {
+  "median_log_psi": 36.1989415590964,
+  "robust_sd": 1.5014160813529098,
+  "low": 24.187612908273117,
+  "high": 48.21027020991968,
+  "neighbors": 2.0,
+  "crowded_above": 6.0
+ },
+ "sizes": [
+  4,
+  6,
+  9,
+  13,
+  17,
+  21
+ ],
+ "squeeze": [
+  0.6,
+  0.4,
+  0.25,
+  0.12
+ ],
+ "chains": 128,
+ "dissolved": 128,
+ "crowded_low": 0,
+ "borderline": 0,
+ "hidden": 0,
+ "verdict": "clear",
+ "wall_s": 102.74302719894331,
+ "detail": "all 128 squeezed clusters dissolved",
+ "uniform": {
+  "chains": 128,
+  "apart": 0,
+  "late_drift": -1.3245620047756717
+ }
+}

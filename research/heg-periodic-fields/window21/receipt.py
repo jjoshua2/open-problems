@@ -9,7 +9,8 @@ import sys
 ROOT=Path('work/window21')
 OUT=Path('window21/data')
 REV='9d3ac1701450cee06016a8e7cb9c863ca7537dc0'
-LATEST='c33ce403b20e71c6776f03eab727efa4cd9f1f0a'
+CURVATURE='c33ce403b20e71c6776f03eab727efa4cd9f1f0a'
+PLAIN='248067cfa4da20afa2d92c50c1670c1254aa2b9b'
 UPSTREAM='83528b6fd8fe40032b6ff8f5d33c30b8a3db42be'
 
 
@@ -21,7 +22,7 @@ def read(path):
     return json.loads(path.read_bytes())
 
 
-def archive(name,relative,state,file,seeds,upstream=False,reference=None):
+def archive(name,relative,state,file,seeds,upstream=False,reference=None,plain=False):
     src=ROOT/relative
     out=OUT/name
     resources=[json.loads(s) for s in src.with_suffix('.resources').read_text().splitlines()]
@@ -43,8 +44,12 @@ def archive(name,relative,state,file,seeds,upstream=False,reference=None):
     instance=read(OUT/'instance30.json')
     digest=hashlib.sha256(json.dumps(instance,sort_keys=True,separators=(',',':')).encode()).hexdigest()
     provenance=plan['provenance']
-    expected=LATEST if name=='pairstarFine' else REV
+    expected=PLAIN if plain else CURVATURE if name=='pairstarFine' else REV
     assert provenance['verifier_commit']==(UPSTREAM if upstream else expected)
+    if plain:
+        assert not upstream and provenance['speedups']=='off'
+        assert provenance['heg_crowding'] is True and 'heg_workers' not in provenance
+        assert '--plain' in resources[0]['argv']
     assert provenance['instance_sha256']==digest
     assert provenance['checkpoint_sha256']==sha(file) and provenance['state_file_sha256']==sha(state)
     assert provenance['kernel_sha256'] is None
@@ -58,8 +63,19 @@ def archive(name,relative,state,file,seeds,upstream=False,reference=None):
             assert 'research' not in card
         else:
             assert card['research']==provenance and card['full_budget']
-            assert card['heg_workers']==provenance['heg_workers']==3
-        assert len(card['physics_gates'])==9
+            if plain:
+                assert entry['claim_ready'] and not entry.get('accelerated_pair')
+                assert not card.get('heg_kernel') and not card.get('speedups',{}).get('heg_kernel',{}).get('used')
+                assert card.get('heg_workers',1)==1 and len(summary['crowded_starts'])==2
+                crowd=card['heg_crowding']
+                assert crowd['verdict'] in ('clear','borderline','not run')
+                assert summary['crowded_starts'][i]=={k:crowd[k] for k in ('verdict','detail')}
+                gate,=[g for g in card['physics_gates'] if g['name']=='crowded_starts']
+                assert gate['verdict']==crowd['verdict']
+                print(tag,crowd,card.get('speedups'))
+            else:
+                assert card['heg_workers']==provenance['heg_workers']==3
+        assert len(card['physics_gates'])==(10 if plain else 9)
         assert all(s['pass'] for s in card['physics_gates'])
         assert all(card[k]==v for k,v in entry['measurements'][i].items())
         paths.append(tag+'.json')
@@ -95,7 +111,8 @@ if __name__=='__main__':
     else:
         args=sys.argv[1:]
         upstream=args[0]=='--upstream'
-        if upstream:
+        plain=args[0]=='--plain'
+        if upstream or plain:
             args=args[1:]
         name=args[0]
         seeds=list(map(int,args[1:]))
@@ -104,5 +121,5 @@ if __name__=='__main__':
         if (Path('window21')/(name+'.py')).exists():
             state=Path('window21')/(name+'.py')
         mode='upstream' if upstream else 'pair'
-        archive(mode+name,name+mode+str(seeds[0]),state,OUT/(name+'.npz'),seeds,
-                upstream,OUT/(name+'ref.npz'))
+        archive(('plain' if plain else mode)+name,name+mode+str(seeds[0]),state,OUT/(name+'.npz'),seeds,
+                upstream,OUT/(name+'ref.npz'),plain)

@@ -1,0 +1,1581 @@
+{
+ "items": 181,
+ "coreHours": 52.540801251666686,
+ "wallHours": 17.490592222222226,
+ "peakB": 3812564992,
+ "rows": [
+  {
+   "tag": "train21",
+   "index": 0,
+   "nonzero": false,
+   "wall": 0.11,
+   "peakB": 34213888.0,
+   "user": 0.07,
+   "system": 0.03
+  },
+  {
+   "tag": "train21",
+   "index": 1,
+   "nonzero": false,
+   "wall": 316.09,
+   "peakB": 506626048.0,
+   "user": 1013.21,
+   "system": 39.54
+  },
+  {
+   "tag": "pilot21",
+   "index": 0,
+   "nonzero": false,
+   "wall": 0.41,
+   "peakB": 65605632.0,
+   "user": 0.3,
+   "system": 0.09
+  },
+  {
+   "tag": "pilot21",
+   "index": 1,
+   "nonzero": false,
+   "wall": 12.87,
+   "peakB": 82239488.0,
+   "user": 42.24,
+   "system": 0.98
+  },
+  {
+   "tag": "banks21",
+   "index": 0,
+   "nonzero": false,
+   "wall": 358.05,
+   "peakB": 233201664.0,
+   "user": 1305.92,
+   "system": 12.8
+  },
+  {
+   "tag": "banks21",
+   "index": 1,
+   "nonzero": false,
+   "wall": 63.08,
+   "peakB": 108515328.0,
+   "user": 219.51,
+   "system": 3.42
+  },
+  {
+   "tag": "controls21",
+   "index": 0,
+   "nonzero": false,
+   "wall": 0.86,
+   "peakB": 76771328.0,
+   "user": 1.64,
+   "system": 0.12
+  },
+  {
+   "tag": "controls21",
+   "index": 1,
+   "nonzero": true,
+   "wall": 0.24,
+   "peakB": 44548096.0,
+   "user": 0.14,
+   "system": 0.09
+  },
+  {
+   "tag": "angcontrol21",
+   "index": 0,
+   "nonzero": false,
+   "wall": 0.5,
+   "peakB": 79712256.0,
+   "user": 0.45,
+   "system": 0.11
+  },
+  {
+   "tag": "fit21",
+   "index": 0,
+   "nonzero": false,
+   "wall": 37.46,
+   "peakB": 341016576.0,
+   "user": 29.14,
+   "system": 22.82
+  },
+  {
+   "tag": "select21",
+   "index": 0,
+   "nonzero": false,
+   "wall": 240.01,
+   "peakB": 233598976.0,
+   "user": 861.96,
+   "system": 8.07
+  },
+  {
+   "tag": "select21",
+   "index": 1,
+   "nonzero": false,
+   "wall": 1.21,
+   "peakB": 99581952.0,
+   "user": 1.06,
+   "system": 0.14
+  },
+  {
+   "tag": "select21",
+   "index": 2,
+   "nonzero": false,
+   "wall": 3.79,
+   "peakB": 219324416.0,
+   "user": 3.18,
+   "system": 0.61
+  },
+  {
+   "tag": "select21",
+   "index": 3,
+   "nonzero": false,
+   "wall": 40.39,
+   "peakB": 219308032.0,
+   "user": 140.28,
+   "system": 0.84
+  },
+  {
+   "tag": "brtest21",
+   "index": 0,
+   "nonzero": false,
+   "wall": 0.84,
+   "peakB": 116862976.0,
+   "user": 0.92,
+   "system": 0.15
+  },
+  {
+   "tag": "brtest21",
+   "index": 1,
+   "nonzero": false,
+   "wall": 120.41,
+   "peakB": 153862144.0,
+   "user": 427.8,
+   "system": 0.34
+  },
+  {
+   "tag": "confirm21",
+   "index": 0,
+   "nonzero": false,
+   "wall": 1.15,
+   "peakB": 82616320.0,
+   "user": 2.29,
+   "system": 0.09
+  },
+  {
+   "tag": "confirm21",
+   "index": 1,
+   "nonzero": false,
+   "wall": 238.24,
+   "peakB": 233586688.0,
+   "user": 864.27,
+   "system": 7.81
+  },
+  {
+   "tag": "confirm21",
+   "index": 2,
+   "nonzero": false,
+   "wall": 372.8,
+   "peakB": 192434176.0,
+   "user": 1344.59,
+   "system": 9.02
+  },
+  {
+   "tag": "triple21",
+   "index": 0,
+   "nonzero": false,
+   "wall": 12.38,
+   "peakB": 138899456.0,
+   "user": 9.53,
+   "system": 2.76
+  },
+  {
+   "tag": "triple21",
+   "index": 1,
+   "nonzero": false,
+   "wall": 41.61,
+   "peakB": 203329536.0,
+   "user": 15.75,
+   "system": 25.69
+  },
+  {
+   "tag": "refit21",
+   "index": 0,
+   "nonzero": true,
+   "wall": 345.09,
+   "peakB": 378912768.0,
+   "user": 1028.94,
+   "system": 49.78
+  },
+  {
+   "tag": "recover21",
+   "index": 0,
+   "nonzero": false,
+   "wall": 0.31,
+   "peakB": 75411456.0,
+   "user": 0.28,
+   "system": 0.08
+  },
+  {
+   "tag": "further21",
+   "index": 0,
+   "nonzero": false,
+   "wall": 240.21,
+   "peakB": 233205760.0,
+   "user": 871.98,
+   "system": 10.31
+  },
+  {
+   "tag": "further21",
+   "index": 1,
+   "nonzero": false,
+   "wall": 403.88,
+   "peakB": 432254976.0,
+   "user": 1232.2,
+   "system": 86.32
+  },
+  {
+   "tag": "density21",
+   "index": 0,
+   "nonzero": false,
+   "wall": 0.48,
+   "peakB": 116236288.0,
+   "user": 0.26,
+   "system": 0.21
+  },
+  {
+   "tag": "density21",
+   "index": 1,
+   "nonzero": false,
+   "wall": 270.03,
+   "peakB": 233037824.0,
+   "user": 990.65,
+   "system": 9.26
+  },
+  {
+   "tag": "density21",
+   "index": 2,
+   "nonzero": false,
+   "wall": 372.54,
+   "peakB": 677023744.0,
+   "user": 1249.74,
+   "system": 47.63
+  },
+  {
+   "tag": "density21",
+   "index": 3,
+   "nonzero": false,
+   "wall": 283.05,
+   "peakB": 232865792.0,
+   "user": 1055.94,
+   "system": 6.71
+  },
+  {
+   "tag": "density21",
+   "index": 4,
+   "nonzero": false,
+   "wall": 452.77,
+   "peakB": 722886656.0,
+   "user": 1489.53,
+   "system": 64.01
+  },
+  {
+   "tag": "density21",
+   "index": 5,
+   "nonzero": false,
+   "wall": 313.74,
+   "peakB": 233668608.0,
+   "user": 1171.7,
+   "system": 7.13
+  },
+  {
+   "tag": "density21",
+   "index": 6,
+   "nonzero": false,
+   "wall": 112.23,
+   "peakB": 154927104.0,
+   "user": 441.04,
+   "system": 0.36
+  },
+  {
+   "tag": "density21",
+   "index": 7,
+   "nonzero": false,
+   "wall": 109.42,
+   "peakB": 154664960.0,
+   "user": 430.95,
+   "system": 0.42
+  },
+  {
+   "tag": "density21",
+   "index": 8,
+   "nonzero": false,
+   "wall": 119.24,
+   "peakB": 154857472.0,
+   "user": 461.21,
+   "system": 2.43
+  },
+  {
+   "tag": "density21",
+   "index": 9,
+   "nonzero": false,
+   "wall": 120.25,
+   "peakB": 154583040.0,
+   "user": 472.99,
+   "system": 0.58
+  },
+  {
+   "tag": "density21",
+   "index": 10,
+   "nonzero": false,
+   "wall": 124.31,
+   "peakB": 155054080.0,
+   "user": 490.41,
+   "system": 0.45
+  },
+  {
+   "tag": "density21",
+   "index": 11,
+   "nonzero": false,
+   "wall": 115.6,
+   "peakB": 154279936.0,
+   "user": 447.25,
+   "system": 0.4
+  },
+  {
+   "tag": "tail21",
+   "index": 0,
+   "nonzero": false,
+   "wall": 12.72,
+   "peakB": 256434176.0,
+   "user": 25.02,
+   "system": 1.35
+  },
+  {
+   "tag": "angle21",
+   "index": 0,
+   "nonzero": false,
+   "wall": 0.71,
+   "peakB": 88252416.0,
+   "user": 0.33,
+   "system": 0.19
+  },
+  {
+   "tag": "angle21",
+   "index": 1,
+   "nonzero": false,
+   "wall": 114.19,
+   "peakB": 188026880.0,
+   "user": 442.64,
+   "system": 1.49
+  },
+  {
+   "tag": "angle21",
+   "index": 2,
+   "nonzero": false,
+   "wall": 108.6,
+   "peakB": 188678144.0,
+   "user": 421.78,
+   "system": 1.61
+  },
+  {
+   "tag": "angle21",
+   "index": 3,
+   "nonzero": false,
+   "wall": 108.45,
+   "peakB": 188641280.0,
+   "user": 424.72,
+   "system": 0.92
+  },
+  {
+   "tag": "angle21",
+   "index": 4,
+   "nonzero": false,
+   "wall": 111.45,
+   "peakB": 188592128.0,
+   "user": 437.58,
+   "system": 0.48
+  },
+  {
+   "tag": "angle21",
+   "index": 5,
+   "nonzero": false,
+   "wall": 109.81,
+   "peakB": 188452864.0,
+   "user": 432.05,
+   "system": 0.4
+  },
+  {
+   "tag": "angle21",
+   "index": 6,
+   "nonzero": false,
+   "wall": 111.15,
+   "peakB": 188035072.0,
+   "user": 432.37,
+   "system": 1.48
+  },
+  {
+   "tag": "angle21",
+   "index": 7,
+   "nonzero": false,
+   "wall": 120.89,
+   "peakB": 188973056.0,
+   "user": 475.18,
+   "system": 0.65
+  },
+  {
+   "tag": "angle21",
+   "index": 8,
+   "nonzero": false,
+   "wall": 121.54,
+   "peakB": 188542976.0,
+   "user": 478.69,
+   "system": 0.51
+  },
+  {
+   "tag": "angle21",
+   "index": 9,
+   "nonzero": false,
+   "wall": 123.43,
+   "peakB": 188575744.0,
+   "user": 480.75,
+   "system": 1.69
+  },
+  {
+   "tag": "angle21",
+   "index": 10,
+   "nonzero": false,
+   "wall": 117.1,
+   "peakB": 189300736.0,
+   "user": 456.12,
+   "system": 0.81
+  },
+  {
+   "tag": "tietest21",
+   "index": 0,
+   "nonzero": false,
+   "wall": 0.29,
+   "peakB": 71094272.0,
+   "user": 0.21,
+   "system": 0.09
+  },
+  {
+   "tag": "ann21",
+   "index": 0,
+   "nonzero": false,
+   "wall": 414.85,
+   "peakB": 438042624.0,
+   "user": 1465.63,
+   "system": 37.38
+  },
+  {
+   "tag": "ann21",
+   "index": 1,
+   "nonzero": false,
+   "wall": 284.57,
+   "peakB": 233390080.0,
+   "user": 1019.42,
+   "system": 15.25
+  },
+  {
+   "tag": "ann21",
+   "index": 2,
+   "nonzero": false,
+   "wall": 579.37,
+   "peakB": 598220800.0,
+   "user": 1816.09,
+   "system": 108.82
+  },
+  {
+   "tag": "ann21",
+   "index": 3,
+   "nonzero": false,
+   "wall": 319.87,
+   "peakB": 234270720.0,
+   "user": 1194.49,
+   "system": 7.09
+  },
+  {
+   "tag": "ann21",
+   "index": 4,
+   "nonzero": false,
+   "wall": 514.93,
+   "peakB": 757223424.0,
+   "user": 1773.53,
+   "system": 49.72
+  },
+  {
+   "tag": "ann21",
+   "index": 5,
+   "nonzero": false,
+   "wall": 306.39,
+   "peakB": 233488384.0,
+   "user": 1147.14,
+   "system": 6.61
+  },
+  {
+   "tag": "ann21",
+   "index": 6,
+   "nonzero": false,
+   "wall": 11.42,
+   "peakB": 253984768.0,
+   "user": 22.28,
+   "system": 1.38
+  },
+  {
+   "tag": "ann21",
+   "index": 7,
+   "nonzero": false,
+   "wall": 113.92,
+   "peakB": 188100608.0,
+   "user": 437.39,
+   "system": 0.37
+  },
+  {
+   "tag": "ann21",
+   "index": 8,
+   "nonzero": false,
+   "wall": 111.5,
+   "peakB": 188309504.0,
+   "user": 437.27,
+   "system": 0.44
+  },
+  {
+   "tag": "ann21",
+   "index": 9,
+   "nonzero": false,
+   "wall": 129.89,
+   "peakB": 189333504.0,
+   "user": 488.96,
+   "system": 1.62
+  },
+  {
+   "tag": "ann21",
+   "index": 10,
+   "nonzero": false,
+   "wall": 125.35,
+   "peakB": 189206528.0,
+   "user": 490.31,
+   "system": 0.34
+  },
+  {
+   "tag": "ann21",
+   "index": 11,
+   "nonzero": false,
+   "wall": 125.18,
+   "peakB": 189026304.0,
+   "user": 491.53,
+   "system": 0.45
+  },
+  {
+   "tag": "ann21",
+   "index": 12,
+   "nonzero": false,
+   "wall": 123.63,
+   "peakB": 188796928.0,
+   "user": 486.72,
+   "system": 0.5
+  },
+  {
+   "tag": "long21",
+   "index": 0,
+   "nonzero": false,
+   "wall": 2072.31,
+   "peakB": 349429760.0,
+   "user": 7669.82,
+   "system": 56.08
+  },
+  {
+   "tag": "long21",
+   "index": 1,
+   "nonzero": false,
+   "wall": 225.6,
+   "peakB": 253571072.0,
+   "user": 866.21,
+   "system": 5.82
+  },
+  {
+   "tag": "long21",
+   "index": 2,
+   "nonzero": false,
+   "wall": 216.29,
+   "peakB": 253714432.0,
+   "user": 851.0,
+   "system": 0.8
+  },
+  {
+   "tag": "long21",
+   "index": 3,
+   "nonzero": false,
+   "wall": 252.49,
+   "peakB": 254660608.0,
+   "user": 985.41,
+   "system": 3.21
+  },
+  {
+   "tag": "long21",
+   "index": 4,
+   "nonzero": false,
+   "wall": 245.16,
+   "peakB": 254111744.0,
+   "user": 955.62,
+   "system": 2.09
+  },
+  {
+   "tag": "long21",
+   "index": 5,
+   "nonzero": false,
+   "wall": 208.33,
+   "peakB": 253267968.0,
+   "user": 819.97,
+   "system": 0.85
+  },
+  {
+   "tag": "long21",
+   "index": 6,
+   "nonzero": false,
+   "wall": 219.89,
+   "peakB": 253374464.0,
+   "user": 865.93,
+   "system": 0.83
+  },
+  {
+   "tag": "long21",
+   "index": 7,
+   "nonzero": false,
+   "wall": 252.97,
+   "peakB": 255045632.0,
+   "user": 984.15,
+   "system": 3.94
+  },
+  {
+   "tag": "long21",
+   "index": 8,
+   "nonzero": false,
+   "wall": 248.86,
+   "peakB": 254328832.0,
+   "user": 975.68,
+   "system": 1.85
+  },
+  {
+   "tag": "rep21",
+   "index": 0,
+   "nonzero": true,
+   "wall": 374.24,
+   "peakB": 432504832.0,
+   "user": 1217.75,
+   "system": 60.83
+  },
+  {
+   "tag": "rep21",
+   "index": 1,
+   "nonzero": false,
+   "wall": 0.38,
+   "peakB": 75788288.0,
+   "user": 0.36,
+   "system": 0.06
+  },
+  {
+   "tag": "repRem",
+   "index": 0,
+   "nonzero": false,
+   "wall": 318.34,
+   "peakB": 381022208.0,
+   "user": 1042.0,
+   "system": 50.51
+  },
+  {
+   "tag": "repRem",
+   "index": 1,
+   "nonzero": false,
+   "wall": 239.43,
+   "peakB": 233893888.0,
+   "user": 884.43,
+   "system": 7.0
+  },
+  {
+   "tag": "repRem",
+   "index": 2,
+   "nonzero": false,
+   "wall": 517.35,
+   "peakB": 754860032.0,
+   "user": 1730.29,
+   "system": 62.16
+  },
+  {
+   "tag": "repRem",
+   "index": 3,
+   "nonzero": false,
+   "wall": 320.44,
+   "peakB": 233259008.0,
+   "user": 1192.05,
+   "system": 7.34
+  },
+  {
+   "tag": "repRem",
+   "index": 4,
+   "nonzero": true,
+   "wall": 424.17,
+   "peakB": 442920960.0,
+   "user": 1475.11,
+   "system": 44.59
+  },
+  {
+   "tag": "repRem",
+   "index": 5,
+   "nonzero": false,
+   "wall": 0.46,
+   "peakB": 75988992.0,
+   "user": 0.3,
+   "system": 0.1
+  },
+  {
+   "tag": "repRem",
+   "index": 6,
+   "nonzero": false,
+   "wall": 266.74,
+   "peakB": 233402368.0,
+   "user": 987.91,
+   "system": 6.9
+  },
+  {
+   "tag": "repRem",
+   "index": 7,
+   "nonzero": false,
+   "wall": 127.49,
+   "peakB": 188985344.0,
+   "user": 488.26,
+   "system": 3.81
+  },
+  {
+   "tag": "repRem",
+   "index": 8,
+   "nonzero": false,
+   "wall": 131.52,
+   "peakB": 188919808.0,
+   "user": 498.29,
+   "system": 5.41
+  },
+  {
+   "tag": "checkbuild",
+   "index": 0,
+   "nonzero": false,
+   "wall": 28.65,
+   "peakB": 417157120.0,
+   "user": 21.13,
+   "system": 8.86
+  },
+  {
+   "tag": "crowd21",
+   "index": 0,
+   "nonzero": true,
+   "wall": 136.28,
+   "peakB": 274911232.0,
+   "user": 508.1,
+   "system": 2.96
+  },
+  {
+   "tag": "crowdFix",
+   "index": 0,
+   "nonzero": false,
+   "wall": 276.04,
+   "peakB": 313729024.0,
+   "user": 1009.15,
+   "system": 12.12
+  },
+  {
+   "tag": "ablate1",
+   "index": 0,
+   "nonzero": false,
+   "wall": 1.74,
+   "peakB": 169742336.0,
+   "user": 3.37,
+   "system": 0.24
+  },
+  {
+   "tag": "ablate1",
+   "index": 1,
+   "nonzero": true,
+   "wall": 1.17,
+   "peakB": 99250176.0,
+   "user": 2.12,
+   "system": 0.12
+  },
+  {
+   "tag": "ablateRun",
+   "index": 0,
+   "nonzero": true,
+   "wall": 2.08,
+   "peakB": 169975808.0,
+   "user": 4.55,
+   "system": 0.25
+  },
+  {
+   "tag": "ablateRun2",
+   "index": 0,
+   "nonzero": false,
+   "wall": 4.47,
+   "peakB": 170151936.0,
+   "user": 11.85,
+   "system": 0.29
+  },
+  {
+   "tag": "ablateRun2",
+   "index": 1,
+   "nonzero": true,
+   "wall": 0.56,
+   "peakB": 90804224.0,
+   "user": 0.42,
+   "system": 0.11
+  },
+  {
+   "tag": "ablateRun2",
+   "index": 2,
+   "nonzero": true,
+   "wall": 0.47,
+   "peakB": 90591232.0,
+   "user": 0.37,
+   "system": 0.1
+  },
+  {
+   "tag": "ablateRun2",
+   "index": 3,
+   "nonzero": false,
+   "wall": 287.73,
+   "peakB": 237232128.0,
+   "user": 1088.52,
+   "system": 4.33
+  },
+  {
+   "tag": "ablateRun2",
+   "index": 4,
+   "nonzero": true,
+   "wall": 0.67,
+   "peakB": 90546176.0,
+   "user": 0.57,
+   "system": 0.08
+  },
+  {
+   "tag": "ablateRun2",
+   "index": 5,
+   "nonzero": true,
+   "wall": 0.6,
+   "peakB": 90804224.0,
+   "user": 0.49,
+   "system": 0.11
+  },
+  {
+   "tag": "shiftRun",
+   "index": 0,
+   "nonzero": false,
+   "wall": 291.45,
+   "peakB": 236498944.0,
+   "user": 1097.78,
+   "system": 7.16
+  },
+  {
+   "tag": "shiftRun",
+   "index": 1,
+   "nonzero": false,
+   "wall": 282.85,
+   "peakB": 236863488.0,
+   "user": 1073.79,
+   "system": 5.36
+  },
+  {
+   "tag": "shiftRun",
+   "index": 2,
+   "nonzero": false,
+   "wall": 159.16,
+   "peakB": 236826624.0,
+   "user": 590.33,
+   "system": 4.16
+  },
+  {
+   "tag": "shiftRun",
+   "index": 3,
+   "nonzero": false,
+   "wall": 155.33,
+   "peakB": 236613632.0,
+   "user": 574.08,
+   "system": 3.49
+  },
+  {
+   "tag": "ctrlCurv",
+   "index": 0,
+   "nonzero": false,
+   "wall": 0.4,
+   "peakB": 97968128.0,
+   "user": 0.51,
+   "system": 0.08
+  },
+  {
+   "tag": "ctrlCurv",
+   "index": 1,
+   "nonzero": false,
+   "wall": 0.06,
+   "peakB": 17616896.0,
+   "user": 0.03,
+   "system": 0.02
+  },
+  {
+   "tag": "ctrlCurv",
+   "index": 2,
+   "nonzero": false,
+   "wall": 0.06,
+   "peakB": 17268736.0,
+   "user": 0.04,
+   "system": 0.01
+  },
+  {
+   "tag": "ctrlCurv",
+   "index": 3,
+   "nonzero": false,
+   "wall": 0.06,
+   "peakB": 17121280.0,
+   "user": 0.05,
+   "system": 0.0
+  },
+  {
+   "tag": "ctrlCurv",
+   "index": 4,
+   "nonzero": false,
+   "wall": 0.06,
+   "peakB": 17133568.0,
+   "user": 0.05,
+   "system": 0.0
+  },
+  {
+   "tag": "ctrlCurv",
+   "index": 5,
+   "nonzero": false,
+   "wall": 0.06,
+   "peakB": 17125376.0,
+   "user": 0.04,
+   "system": 0.01
+  },
+  {
+   "tag": "ctrlCurv",
+   "index": 6,
+   "nonzero": false,
+   "wall": 0.05,
+   "peakB": 17006592.0,
+   "user": 0.04,
+   "system": 0.01
+  },
+  {
+   "tag": "ctrlCurv",
+   "index": 7,
+   "nonzero": false,
+   "wall": 0.05,
+   "peakB": 17428480.0,
+   "user": 0.02,
+   "system": 0.02
+  },
+  {
+   "tag": "ctrlCurv",
+   "index": 8,
+   "nonzero": false,
+   "wall": 0.05,
+   "peakB": 17182720.0,
+   "user": 0.04,
+   "system": 0.01
+  },
+  {
+   "tag": "ctrlCurv",
+   "index": 9,
+   "nonzero": false,
+   "wall": 0.51,
+   "peakB": 89542656.0,
+   "user": 0.42,
+   "system": 0.1
+  },
+  {
+   "tag": "curvA",
+   "index": 0,
+   "nonzero": false,
+   "wall": 1182.06,
+   "peakB": 759726080.0,
+   "user": 3298.03,
+   "system": 319.98
+  },
+  {
+   "tag": "curvA",
+   "index": 1,
+   "nonzero": false,
+   "wall": 1.99,
+   "peakB": 183246848.0,
+   "user": 2.38,
+   "system": 0.38
+  },
+  {
+   "tag": "fine0",
+   "index": 0,
+   "nonzero": false,
+   "wall": 160.08,
+   "peakB": 237617152.0,
+   "user": 592.69,
+   "system": 3.94
+  },
+  {
+   "tag": "fine0",
+   "index": 1,
+   "nonzero": false,
+   "wall": 127.82,
+   "peakB": 189091840.0,
+   "user": 502.89,
+   "system": 0.42
+  },
+  {
+   "tag": "fine0",
+   "index": 2,
+   "nonzero": false,
+   "wall": 0.06,
+   "peakB": 17375232.0,
+   "user": 0.03,
+   "system": 0.02
+  },
+  {
+   "tag": "fine0",
+   "index": 3,
+   "nonzero": false,
+   "wall": 128.56,
+   "peakB": 189038592.0,
+   "user": 503.93,
+   "system": 0.55
+  },
+  {
+   "tag": "fine0",
+   "index": 4,
+   "nonzero": false,
+   "wall": 0.07,
+   "peakB": 17145856.0,
+   "user": 0.05,
+   "system": 0.01
+  },
+  {
+   "tag": "freshFine",
+   "index": 0,
+   "nonzero": false,
+   "wall": 269.35,
+   "peakB": 348258304.0,
+   "user": 991.57,
+   "system": 7.89
+  },
+  {
+   "tag": "freshFine",
+   "index": 1,
+   "nonzero": false,
+   "wall": 312.59,
+   "peakB": 365060096.0,
+   "user": 1136.51,
+   "system": 11.56
+  },
+  {
+   "tag": "freshFine",
+   "index": 2,
+   "nonzero": false,
+   "wall": 260.34,
+   "peakB": 254914560.0,
+   "user": 1004.25,
+   "system": 6.27
+  },
+  {
+   "tag": "freshFine",
+   "index": 3,
+   "nonzero": false,
+   "wall": 271.71,
+   "peakB": 366161920.0,
+   "user": 990.86,
+   "system": 10.94
+  },
+  {
+   "tag": "freshFine",
+   "index": 4,
+   "nonzero": false,
+   "wall": 325.68,
+   "peakB": 364630016.0,
+   "user": 1195.31,
+   "system": 11.85
+  },
+  {
+   "tag": "freshFine",
+   "index": 5,
+   "nonzero": false,
+   "wall": 257.81,
+   "peakB": 254676992.0,
+   "user": 986.59,
+   "system": 8.4
+  },
+  {
+   "tag": "freshFine",
+   "index": 6,
+   "nonzero": false,
+   "wall": 0.07,
+   "peakB": 17203200.0,
+   "user": 0.05,
+   "system": 0.01
+  },
+  {
+   "tag": "shellOrder",
+   "index": 0,
+   "nonzero": false,
+   "wall": 169.41,
+   "peakB": 441077760.0,
+   "user": 190.92,
+   "system": 44.54
+  },
+  {
+   "tag": "bandPrice",
+   "index": 0,
+   "nonzero": false,
+   "wall": 42.34,
+   "peakB": 331808768.0,
+   "user": 16.28,
+   "system": 25.57
+  },
+  {
+   "tag": "anchorStar2.resources",
+   "nonzero": true,
+   "wall": 17.229,
+   "peakB": 647655424,
+   "user": 34.378493,
+   "system": 1.4615719999999999
+  },
+  {
+   "tag": "anchor_regular.resources",
+   "nonzero": false,
+   "wall": 17.366,
+   "peakB": 650149888,
+   "user": 34.095471,
+   "system": 1.514835
+  },
+  {
+   "tag": "anchor_regular2.resources",
+   "nonzero": false,
+   "wall": 18.084,
+   "peakB": 639328256,
+   "user": 35.285127,
+   "system": 1.596673
+  },
+  {
+   "tag": "anchor_star.resources",
+   "nonzero": false,
+   "wall": 21.305,
+   "peakB": 666677248,
+   "user": 42.466779,
+   "system": 1.7819530000000001
+  },
+  {
+   "tag": "annularpoint2.resources",
+   "nonzero": false,
+   "wall": 21.299,
+   "peakB": 783388672,
+   "user": 43.055378,
+   "system": 1.354042
+  },
+  {
+   "tag": "annularsigned3.resources",
+   "nonzero": false,
+   "wall": 14.127,
+   "peakB": 639201280,
+   "user": 27.521299,
+   "system": 1.108763
+  },
+  {
+   "tag": "curvbuild.resources",
+   "nonzero": false,
+   "wall": 42.626,
+   "peakB": 1014218752,
+   "user": 92.83957,
+   "system": 2.599411
+  },
+  {
+   "tag": "curveextreme.resources",
+   "nonzero": false,
+   "wall": 33.639,
+   "peakB": 779874304,
+   "user": 68.820534,
+   "system": 3.726385
+  },
+  {
+   "tag": "finepoint2.resources",
+   "nonzero": false,
+   "wall": 12.804,
+   "peakB": 731537408,
+   "user": 25.947232,
+   "system": 1.198693
+  },
+  {
+   "tag": "finesigned3.resources",
+   "nonzero": false,
+   "wall": 11.284,
+   "peakB": 569880576,
+   "user": 21.624053,
+   "system": 0.9507169999999999
+  },
+  {
+   "tag": "pr38/pair.resources",
+   "nonzero": false,
+   "wall": 8995.85,
+   "peakB": 3812564992,
+   "user": 29967.38782,
+   "system": 142.41032
+  },
+  {
+   "tag": "refit2point2.resources",
+   "nonzero": false,
+   "wall": 16.481,
+   "peakB": 772952064,
+   "user": 32.430283,
+   "system": 0.947446
+  },
+  {
+   "tag": "refit2signed3.resources",
+   "nonzero": false,
+   "wall": 11.444,
+   "peakB": 571600896,
+   "user": 22.328994,
+   "system": 0.854443
+  },
+  {
+   "tag": "refitpoint2.resources",
+   "nonzero": false,
+   "wall": 16.327,
+   "peakB": 709193728,
+   "user": 32.488962,
+   "system": 0.86039
+  },
+  {
+   "tag": "refitsigned3.resources",
+   "nonzero": false,
+   "wall": 11.977,
+   "peakB": 588345344,
+   "user": 22.983771,
+   "system": 1.053982
+  },
+  {
+   "tag": "regular2buildpole.resources",
+   "nonzero": false,
+   "wall": 25.009,
+   "peakB": 694317056,
+   "user": 48.381315,
+   "system": 3.169394
+  },
+  {
+   "tag": "regular2point2.resources",
+   "nonzero": false,
+   "wall": 19.919,
+   "peakB": 776286208,
+   "user": 40.571097,
+   "system": 1.572376
+  },
+  {
+   "tag": "regular2signed3.resources",
+   "nonzero": false,
+   "wall": 13.732,
+   "peakB": 625504256,
+   "user": 26.775033,
+   "system": 1.157928
+  },
+  {
+   "tag": "regularbuildpole.resources",
+   "nonzero": false,
+   "wall": 31.52,
+   "peakB": 637640704,
+   "user": 60.863093,
+   "system": 4.115617
+  },
+  {
+   "tag": "regularpair9122911.resources",
+   "nonzero": false,
+   "wall": 5606.653,
+   "peakB": 2231410688,
+   "user": 16580.05806,
+   "system": 351.515771
+  },
+  {
+   "tag": "regularpoint2.resources",
+   "nonzero": false,
+   "wall": 17.134,
+   "peakB": 758247424,
+   "user": 36.949601,
+   "system": 1.104846
+  },
+  {
+   "tag": "regularsigned3.resources",
+   "nonzero": false,
+   "wall": 11.948,
+   "peakB": 659066880,
+   "user": 23.491437,
+   "system": 0.816202
+  },
+  {
+   "tag": "restrained2point2.resources",
+   "nonzero": false,
+   "wall": 21.157,
+   "peakB": 825470976,
+   "user": 43.415075,
+   "system": 1.06059
+  },
+  {
+   "tag": "restrained2signed3.resources",
+   "nonzero": false,
+   "wall": 13.808,
+   "peakB": 622096384,
+   "user": 27.169779,
+   "system": 0.86407
+  },
+  {
+   "tag": "restrainedpoint2.resources",
+   "nonzero": false,
+   "wall": 20.155,
+   "peakB": 785031168,
+   "user": 41.183702,
+   "system": 1.151074
+  },
+  {
+   "tag": "restrainedsigned3.resources",
+   "nonzero": false,
+   "wall": 13.823,
+   "peakB": 631451648,
+   "user": 27.563373,
+   "system": 0.9734609999999999
+  },
+  {
+   "tag": "roundspair9122903.resources",
+   "nonzero": false,
+   "wall": 4164.786,
+   "peakB": 1935818752,
+   "user": 11838.916263,
+   "system": 280.826102
+  },
+  {
+   "tag": "roundspoint1.resources",
+   "nonzero": false,
+   "wall": 17.623,
+   "peakB": 1081536512,
+   "user": 31.942301,
+   "system": 2.012866
+  },
+  {
+   "tag": "roundsprobe9122901.resources",
+   "nonzero": false,
+   "wall": 12.41,
+   "peakB": 570482688,
+   "user": 13.884462,
+   "system": 0.6780349999999999
+  },
+  {
+   "tag": "roundsscreen9122902.resources",
+   "nonzero": true,
+   "wall": 348.279,
+   "peakB": 1722724352,
+   "user": 841.253108,
+   "system": 38.550924
+  },
+  {
+   "tag": "star2point2.resources",
+   "nonzero": true,
+   "wall": 20.007,
+   "peakB": 792850432,
+   "user": 40.678098,
+   "system": 0.9542339999999999
+  },
+  {
+   "tag": "star2signed3.resources",
+   "nonzero": true,
+   "wall": 13.597,
+   "peakB": 627458048,
+   "user": 26.569384,
+   "system": 0.9952869999999999
+  },
+  {
+   "tag": "starCoarsepoint11.resources",
+   "nonzero": true,
+   "wall": 16.822,
+   "peakB": 832888832,
+   "user": 33.708179,
+   "system": 1.027371
+  },
+  {
+   "tag": "starCoarsepole.resources",
+   "nonzero": true,
+   "wall": 20.177,
+   "peakB": 648179712,
+   "user": 36.84446,
+   "system": 1.775831
+  },
+  {
+   "tag": "starFinecrowding210.resources",
+   "nonzero": false,
+   "wall": 304.199,
+   "peakB": 645672960,
+   "user": 487.400974,
+   "system": 16.649826
+  },
+  {
+   "tag": "starFinepoint11.resources",
+   "nonzero": false,
+   "wall": 20.433,
+   "peakB": 804818944,
+   "user": 41.6682,
+   "system": 1.500582
+  },
+  {
+   "tag": "starFinepole.resources",
+   "nonzero": false,
+   "wall": 17.307,
+   "peakB": 647217152,
+   "user": 33.850137,
+   "system": 1.6929029999999998
+  },
+  {
+   "tag": "starHanchor.resources",
+   "nonzero": false,
+   "wall": 18.242,
+   "peakB": 662474752,
+   "user": 35.023231,
+   "system": 1.50451
+  },
+  {
+   "tag": "starHpoints.resources",
+   "nonzero": true,
+   "wall": 22.204,
+   "peakB": 762916864,
+   "user": 41.590011,
+   "system": 1.340833
+  },
+  {
+   "tag": "starManchor.resources",
+   "nonzero": true,
+   "wall": 17.459,
+   "peakB": 636637184,
+   "user": 34.54584,
+   "system": 1.555181
+  },
+  {
+   "tag": "starMpoints.resources",
+   "nonzero": true,
+   "wall": 20.217,
+   "peakB": 744382464,
+   "user": 41.195174,
+   "system": 1.367275
+  },
+  {
+   "tag": "starQanchor.resources",
+   "nonzero": true,
+   "wall": 17.99,
+   "peakB": 650940416,
+   "user": 34.884469,
+   "system": 1.52246
+  },
+  {
+   "tag": "starQpoints.resources",
+   "nonzero": true,
+   "wall": 21.61,
+   "peakB": 792682496,
+   "user": 43.758733,
+   "system": 1.688863
+  },
+  {
+   "tag": "starTpoints.resources",
+   "nonzero": false,
+   "wall": 20.963,
+   "peakB": 777003008,
+   "user": 43.370406,
+   "system": 1.564616
+  },
+  {
+   "tag": "starUanchor.resources",
+   "nonzero": false,
+   "wall": 17.677,
+   "peakB": 630022144,
+   "user": 34.559084,
+   "system": 1.638552
+  },
+  {
+   "tag": "starUpoints.resources",
+   "nonzero": true,
+   "wall": 20.288,
+   "peakB": 800235520,
+   "user": 41.133155,
+   "system": 1.367079
+  },
+  {
+   "tag": "starbuildpole.resources",
+   "nonzero": false,
+   "wall": 24.129,
+   "peakB": 698601472,
+   "user": 46.86948,
+   "system": 3.366538
+  },
+  {
+   "tag": "starcrowding210.resources",
+   "nonzero": false,
+   "wall": 227.833,
+   "peakB": 587448320,
+   "user": 379.62037,
+   "system": 14.087377
+  },
+  {
+   "tag": "starpair9122931.resources",
+   "nonzero": false,
+   "wall": 5002.088,
+   "peakB": 2019430400,
+   "user": 13648.802319,
+   "system": 323.031388
+  },
+  {
+   "tag": "starpoint2.resources",
+   "nonzero": true,
+   "wall": 20.082,
+   "peakB": 743817216,
+   "user": 40.949169,
+   "system": 1.010794
+  },
+  {
+   "tag": "starsigned3.resources",
+   "nonzero": false,
+   "wall": 13.351,
+   "peakB": 620797952,
+   "user": 26.755891,
+   "system": 1.040901
+  },
+  {
+   "tag": "starupstream9122941.resources",
+   "nonzero": false,
+   "wall": 10347.721,
+   "peakB": 1876324352,
+   "user": 16280.825484,
+   "system": 1759.107528
+  },
+  {
+   "tag": "strict/build.resources",
+   "nonzero": false,
+   "wall": 83.528,
+   "peakB": 1176301568,
+   "user": 183.325308,
+   "system": 3.975632
+  },
+  {
+   "tag": "togetherpoint2.resources",
+   "nonzero": false,
+   "wall": 20.174,
+   "peakB": 787095552,
+   "user": 40.919511,
+   "system": 1.5506069999999998
+  },
+  {
+   "tag": "togethersigned3.resources",
+   "nonzero": false,
+   "wall": 13.108,
+   "peakB": 672677888,
+   "user": 25.953485,
+   "system": 0.9794919999999999
+  },
+  {
+   "tag": "starFinepair9122951.resources",
+   "nonzero": false,
+   "wall": 5655.268,
+   "peakB": 2273431552,
+   "user": 16616.047259,
+   "system": 342.670689
+  }
+ ]
+}

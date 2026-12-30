@@ -1,0 +1,60 @@
+{
+ "logs": {
+  "first.log": "[heg] HEG2D/square_21_P_21_0_30: all-electron Gaussian Metropolis, 128 chains, 21 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 5.0 h; seed 9122951\n[heg] burn-in 2000 moves, step 2.206 bohr, 60.6 s\n[score] E/electron -0.03206318 +- 1.5e-07 Ha, status warn, qualified True\n",
+  "second.log": "[heg] HEG2D/square_21_P_21_0_30: one-electron Gaussian Metropolis, 128 chains, 21 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 5.0 h; seed 9122952\n[heg] burn-in 42000 moves, step 12.19 bohr, 1188.8 s\n[score] E/electron -0.03206304 +- 1.4e-07 Ha, status warn, qualified True\n",
+  "logpsi.log": "{\n \"n\": 19,\n \"max_abs_dlog_abs\": 2.0626700347747828e-10,\n \"max_abs_dphase\": 0.0,\n \"pass\": true,\n \"framework\": \"jax\",\n \"isolation\": \"child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it\"\n}\n"
+ },
+ "resourceStart": {
+  "seconds": 0.0,
+  "cpus": [
+   16,
+   18,
+   20,
+   26
+  ],
+  "nice": 19,
+  "limitB": 8300000000,
+  "argv": [
+   "/tmp/heg-window21-pinned/bin/python",
+   "-u",
+   "/tmp/heg-assignment.ktX3Jwx4/verify.py",
+   "pair",
+   "--instance-file",
+   "/tmp/heg-pair-starFine.ATnkaVQR/window21/data/instance30.json",
+   "--state",
+   "jax:/tmp/heg-pair-starFine.ATnkaVQR/work/window21/rounds/state.py:build",
+   "--params",
+   "/tmp/heg-pair-starFine.ATnkaVQR/window21/data/starFine.npz",
+   "--seeds",
+   "9122951",
+   "9122952",
+   "--configs",
+   "/tmp/heg-pair-starFine.ATnkaVQR/window21/data/starFineref.npz",
+   "--dir",
+   "/tmp/heg-pair-starFine.ATnkaVQR/work/window21/starFinepair9122951",
+   "--max-hours",
+   "5",
+   "--heg-workers",
+   "3",
+   "--chunk-size",
+   "2",
+   "--heg-residuals"
+  ]
+ },
+ "resourceEnd": {
+  "seconds": 5655.268,
+  "peakB": 2273431552,
+  "RSSlimitStop": false,
+  "code": 0,
+  "user": 16616.047259,
+  "system": 342.670689,
+  "maxChildKiB": 2108384
+ },
+ "hashes": {
+  "summary.json": "d839b02f68816e7d65b245e5b4f7284f2536b6dd516d98dff0d4a384d565c420",
+  "entry.json": "286d285657c2ab1e41d373074803aa9a61421f1fe8124c27dfa37a6f073070da",
+  "plan.json": "e66361be1467085462977ce6331df41345595a3f4c2543110fc96537dbed9791",
+  "first.json": "5064e39a0803734f4e57ef740608d04c4913518a82c779165395f58903f6be0e",
+  "second.json": "a012377c53e0bd07290dc8158421f516eb748219cfee6619b2857940e1fbc31f"
+ }
+}

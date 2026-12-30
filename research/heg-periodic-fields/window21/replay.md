@@ -203,3 +203,30 @@ export HEG_REPLAY_REV=0cc96966e85493fce7f28d19c43e365bd15eec0d
 HOURS=5 CHUNK=2 bash window21/verify.sh star upstream 9122941 9122942
 python3 -B window21/receipt.py --upstream star 9122941 9122942
 ```
+
+## New runs after the 2.10.0 release
+
+Use the current start.sh and private export for each new assignment. The [index update](https://github.com/jjoshua2/open-problems/blob/a50e6b55a332f838e7aafaaa5e399feb34f27368/VERIFICATION.md#what-changed-in-2100) landed **during** the starFine pair. That pair used its unchanged c33ce403 export. Keep `HEG_REPLAY_REV` confined to historical replays, including when resuming the old research scripts. No running checkout was updated.
+
+At 248067cfa4da20afa2d92c50c1670c1254aa2b9b, `verify.sh` now requests `--plain` and omits `--heg-workers` for new scores and pairs. The packaged evaluator runs on one worker. The previous three-worker protocol and previous pin are compatible only with the replay switch. The upstream pair still uses its original pin. The wrapper checks pins and stops for an unknown revision. The dry runs checked argument selection for all three command paths and the archival reader was retested on full historical research and upstream cards. The new plain protocol has not been timed on starFine.
+
+A fresh independent check for the owner of the next claim can use the following from a clean copy. Allocate four physical cores at nice 19, CPU JAX, 10 GB memory and a clean scratch directory. Allow 5 hours per sampler, including the crowded-start checks. The previous upstream pair took 2.87 hours total on a slightly smaller state. A 3–5 hour total is a planning estimate. For an upstream rehearsal use a CPU Python environment with the unmodified upstream requirements and a separate output directory.
+
+```bash
+# Start here from the research root of a fresh, unmodified worktree.
+# Set HEG_FROZEN_INDEX from physics-start.sh, VPY and UPY to absolute CPU Python paths.
+set -euo pipefail
+: "${HEG_FROZEN_INDEX:?}" "${VPY:?}"
+export INDEX="$HEG_FROZEN_INDEX" VPY
+nice -n 19 taskset -c 16 bash window21/bootstrap.sh prepare
+cmp window21/data/source.sha256 work/window21/source.sha256
+sha256sum -c <(grep -E 'instance30.json|starFine(ref)?.npz|rounds/state.py' window21/data/pairstarFine/input.sha256)
+unset HEG_REPLAY_REV
+HEG_SHOW_COMMAND=1 bash window21/verify.sh starFine pair 9122961 9122962
+HOURS=5 CHUNK=2 bash window21/verify.sh starFine pair 9122961 9122962
+python3 -B window21/receipt.py --plain starFine 9122961 9122962
+VPY="${UPY:?}" HOURS=5 CHUNK=2 bash window21/verify.sh starFine upstream 9122963 9122964
+python3 -B window21/receipt.py --upstream starFine 9122963 9122964
+```
+
+The new standard run must have mode research, a verified entry, both physical and numerical checks and both crowded-start verdicts. Inspect any fallback, warning, nonfinite fields and unreliable uncertainties. A passing accelerated verdict alone cannot supply this evidence. Do not push to an existing entry as a result of these checks.
