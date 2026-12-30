@@ -1,0 +1,1 @@
+LIB=$(python3 -c "import numpy,glob,os;print(glob.glob(os.path.join(os.path.dirname(numpy.__file__),'..','numpy.libs','libscipy_openblas64_*.so'))[0])"); g++ -O3 -march=native -mprefer-vector-width=512 -ffast-math -fno-finite-math-only -fopenmp -shared -fPIC -std=c++17 $1.cpp "$LIB" -Wl,-rpath,"$(dirname "$(realpath "$LIB")")" -o lib$1.so 2>&1 | grep error
