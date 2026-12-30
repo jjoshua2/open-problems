@@ -1,0 +1,39 @@
+name: Long sampling of pyrochlore states
+on:
+  push:
+    branches: [claude/project-thread-2b4jyv]
+    paths: ['research/lattice-energy-factor/second/runs/start']
+permissions:
+  contents: read
+jobs:
+  sample:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        cell: [pyrochlore-3x3x3_432]
+        seed: [11, 12, 13, 14, 15, 16, 17]
+        include:
+          - {cell: pyrochlore-4x4x4_256, seed: 21}
+          - {cell: pyrochlore-4x4x4_256, seed: 22}
+          - {cell: pyrochlore-4x4x4_256, seed: 23}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: research/lattice-energy-factor
+      - run: pip install numpy==2.2.6 scipy==1.15.3
+      - name: Build and sample
+        working-directory: research/lattice-energy-factor/second
+        run: |
+          set -euo pipefail
+          lscpu | grep 'Model name'; bash build.sh; mkdir -p out
+          export OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=1
+          python -u long.py ${{ matrix.cell }} ${{ matrix.seed }} out/${{ matrix.cell }}_${{ matrix.seed }}.npz $(date -u -d '+320 min' +%Y-%m-%dT%H:%M:%S) 32 20 | tee out/${{ matrix.cell }}_${{ matrix.seed }}.log
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: ${{ matrix.cell }}_${{ matrix.seed }}
+          path: research/lattice-energy-factor/second/out
