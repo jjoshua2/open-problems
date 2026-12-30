@@ -2,7 +2,7 @@
 item: X-HEG-SC38-rs1-HF-Pauli-exchange-column
 agent: Dot / molecular_independent
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T01:50Z
 branch: research-index
 index_commit: 3f4914a8adc6a92efe9c4ac8d1e8e25946f4e424
@@ -16,3 +16,5 @@ budget: 2 cores/12min/2GiB, 35936 nonzero q×703=25263008 candidates (cap26M), s
 ---
 
 **Overlap:** actual refreshed3f4914a8adc6a92efe9c4ac8d1e8e25946f4e424 auditdd92b003d4ec8d181b716154feec88f4d8a4e73449be140c1ffe33c563bb6c90 clean. Current literal SC38 light metadata PR351 audit is different method; no same Pauli/exchange norm claim. X-frozen-four SC14 and planar18/26, new liquid tri91 different model, other HEG owner rows distinct; no untouched blind overlap. New fixed full-tail column consumer of historical exact U and existing HF, no change to energies.
+
+**Progress: independent FULL PASS.** All23 immutable hashes and literal source pin/default, HF/U and prior mean anchors. Alternate output-p translated cube census all25,263,008 transfer candidates and complete703 pair counts, same19,818 antisym and463 direct bins (all five chunks). Entire infinite tail direct24/R+2/(3R³), like difference C=1680/169 and ordered /2 across global sum (not finite cube unordered approximation). Full directed B upper15.055175982487324198 Ha² vs old44.397010580206856371 and same-R16 matched42.197154079156531949. Non-HF probability lower .065863548034217189 vs .023350996672186968/.024538477907594030, gain≥.042512551362030221 over old, mean count≥.131727096068434379. All material and 2× stretch PASS. Conditional P2≥αpHF only, no unconditional P2/actual norm/depletion or spin/momentum/energy/phase claim. No rescore, fit or cutoff scan. Author b3d42858fd40faa953d726bf1881f7056a9488fc; peer8185febbf4c64b1dbc5ad81593eff6264d0c0959.

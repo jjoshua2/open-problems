@@ -1,0 +1,86 @@
+{
+  "status": "AUTHOR fixed full-tail Pauli/exchange refinement PASS, independent peer mandatory",
+  "claim": "13689765c082477c2a4e46385c25b2aea1d5cd1c",
+  "files": {
+    "research/certified-HEG-SC38-rs1-HF-Pauli-exchange-column/hist/same-00.json": "2208e127e21e5a9d54e4405aa5835c6c7cdb04f4",
+    "research/certified-HEG-SC38-rs1-HF-Pauli-exchange-column/hist/same-01.json": "d6ee0fc1c35f1f09fdae398a729f5d23d48a4ba1",
+    "research/certified-HEG-SC38-rs1-HF-Pauli-exchange-column/hist/same-02.json": "bd4917af03b36ac8f9c82bec568e8256c7df2a96",
+    "research/certified-HEG-SC38-rs1-HF-Pauli-exchange-column/hist/same-03.json": "4e510d2a05e53f9f518f8abc2b9e59261f8fccca",
+    "research/certified-HEG-SC38-rs1-HF-Pauli-exchange-column/hist/same-04.json": "4ffaab57cb4cb2ebd23bdeacb4d1cc05a866fdb2",
+    "research/certified-HEG-SC38-rs1-HF-Pauli-exchange-column/hist/geometry-and-direct.json": "8b7f391973e3408800371ee706ba88e330fb9b7a",
+    "research/certified-HEG-SC38-rs1-HF-Pauli-exchange-column/hist/per-pair-counts.json": "34a0e507a8c153f071b31384aab604e2a4d062ef",
+    "research/certified-HEG-SC38-rs1-HF-Pauli-exchange-column/README.md": "954e56a261916b33c7105db3c064b968ef524b32",
+    "research/certified-HEG-SC38-rs1-HF-Pauli-exchange-column/verify.js": "2177ee44c8509ad3b2ae710b2ff971b6e6af2eb1",
+    "research/certified-HEG-SC38-rs1-HF-Pauli-exchange-column/rows.json": "c06bd1e4f8d77b7eeb1448bc2c6cab6ad81452fb",
+    "research/certified-HEG-SC38-rs1-HF-Pauli-exchange-column/source-receipt.json": "0af2468cd7b2b1fafadcf5ef54569a15c25f5f6c"
+  },
+  "source": {
+    "claim": "13689765c082477c2a4e46385c25b2aea1d5cd1c",
+    "claimBlob": "af21eea0a37147753ae25ea76566bc765cd7a21a",
+    "preclaim": "3f4914a8adc6a92efe9c4ac8d1e8e25946f4e424",
+    "officialRepo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "sourceCommit": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "sourcePath": "data/HEG3D/sc_38_P_19_19_1.json",
+    "pin": "a6e9cecaba72dc5afa084c44b4df46f2a1e1a11e",
+    "main": "a6e9cecaba72dc5afa084c44b4df46f2a1e1a11e",
+    "bytesEqual": true,
+    "priorDepletionPeer": "33b611d92e69634fae2c38b732f0d448146460d4",
+    "priorMeanPeer": "2eed6a99e1d4b75dff6af58ef847c8ddd6c9783f",
+    "priorHFSource": "91e0500567feb9a0ec7c6fd224759b4740e73ce7",
+    "priorSC7TailPeer": "291d0e49968bf2701ab9c5dbef218af79a61471a",
+    "priorEnergyPeer": "39c383ffffa2ed53797ddb8e3c2f35c602073b1e",
+    "priorEnergyReceipt": "1b616bdae30e482acfb6af9761ad7441d0619c7d",
+    "priorEnergyIndependentLog": "59bb822890df5c1c584c8299c40fee178c471d62",
+    "upperLedger": "7f557519e412521c1c0fcc16d86d812ca43c513c",
+    "histChunks": [
+      {
+        "file": "hist/same-00.json",
+        "start": 0,
+        "count": 4000,
+        "sha": "2208e127e21e5a9d54e4405aa5835c6c7cdb04f4"
+      },
+      {
+        "file": "hist/same-01.json",
+        "start": 4000,
+        "count": 4000,
+        "sha": "d6ee0fc1c35f1f09fdae398a729f5d23d48a4ba1"
+      },
+      {
+        "file": "hist/same-02.json",
+        "start": 8000,
+        "count": 4000,
+        "sha": "bd4917af03b36ac8f9c82bec568e8256c7df2a96"
+      },
+      {
+        "file": "hist/same-03.json",
+        "start": 12000,
+        "count": 4000,
+        "sha": "4e510d2a05e53f9f518f8abc2b9e59261f8fccca"
+      },
+      {
+        "file": "hist/same-04.json",
+        "start": 16000,
+        "count": 3818,
+        "sha": "4ffaab57cb4cb2ebd23bdeacb4d1cc05a866fdb2"
+      }
+    ],
+    "replayInputs": [
+      "a6e9cecaba72dc5afa084c44b4df46f2a1e1a11e",
+      "5d227d13039c9b7e3a93d0c64b623dcf07508800",
+      "a212cfc50cfa3b5b840256a095de3fcc49025594",
+      "33b611d92e69634fae2c38b732f0d448146460d4",
+      "2eed6a99e1d4b75dff6af58ef847c8ddd6c9783f",
+      "39c383ffffa2ed53797ddb8e3c2f35c602073b1e",
+      "1b616bdae30e482acfb6af9761ad7441d0619c7d",
+      "59bb822890df5c1c584c8299c40fee178c471d62",
+      "2208e127e21e5a9d54e4405aa5835c6c7cdb04f4",
+      "d6ee0fc1c35f1f09fdae398a729f5d23d48a4ba1",
+      "bd4917af03b36ac8f9c82bec568e8256c7df2a96",
+      "4e510d2a05e53f9f518f8abc2b9e59261f8fccca",
+      "4ffaab57cb4cb2ebd23bdeacb4d1cc05a866fdb2",
+      "8b7f391973e3408800371ee706ba88e330fb9b7a",
+      "34a0e507a8c153f071b31384aab604e2a4d062ef"
+    ]
+  },
+  "readback": true
+}

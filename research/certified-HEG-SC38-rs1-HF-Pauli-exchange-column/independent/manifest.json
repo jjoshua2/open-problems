@@ -1,0 +1,10 @@
+{
+  "author": "b3d42858fd40faa953d726bf1881f7056a9488fc",
+  "path": "research/certified-HEG-SC38-rs1-HF-Pauli-exchange-column/independent/",
+  "status": "Independent exact PASS",
+  "files": {
+    "research/certified-HEG-SC38-rs1-HF-Pauli-exchange-column/independent/README.md": "5aa24681a02f717187f1564838519d07bdae0973",
+    "research/certified-HEG-SC38-rs1-HF-Pauli-exchange-column/independent/alternate.js": "2347903dfa8d6cb4dd305369330aa684fc9ef921",
+    "research/certified-HEG-SC38-rs1-HF-Pauli-exchange-column/independent/receipt.json": "f5423754470785b56a2c1a2a95a5421f97b032de"
+  }
+}
