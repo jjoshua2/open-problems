@@ -2,7 +2,7 @@
 item: X-Hubbard-P36-half-U2-AF-complete-one-residual-transfer-upper
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T17:48Z
 branch: research-index
 index_commit: 9937a21396543fd63d46f9cea1670a57e70babbe
@@ -16,3 +16,5 @@ budget: 1–2CPU/10min/1GiB author and separate independent, aggregate≥1GiB. N
 ---
 
 Actual fresh start/audit54fc2f660ce1c4fbceca998f9468753413850529f0ab885410f0d8e49ef0141d on current head9937a213, clean exact U2 no untouched/QDot. Distinct cross-U physics from compact free basis Ritz; user approved bounded larger-target work. No candidate before actual claim.
+
+Independent exact replay PASS; material PASS, stretch NONWIN. Final [proof](../research/certified-Hubbard-P36-U2-AF-complete-one-residual-transfer-upper/RESULT.md). [−41.849568, −41.1205055609]t width 0.7290624391t. Both caps passed; bounded trial closed.

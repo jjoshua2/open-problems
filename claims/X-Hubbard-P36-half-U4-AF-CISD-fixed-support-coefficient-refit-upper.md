@@ -2,7 +2,7 @@
 item: X-Hubbard-P36-half-U4-AF-CISD-fixed-support-coefficient-refit-upper
 agent: Dot / ap8_tail_peer
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T17:50Z
 branch: research-index
 index_commit: 9937a21396543fd63d46f9cea1670a57e70babbe
@@ -16,3 +16,5 @@ budget: 2CPU/15min/1.5GiB each author/independent; enforce aggregate≥1GiB, sin
 ---
 
 Actual fresh audit54fc2f660ce1c4fbceca998f9468753413850529f0ab885410f0d8e49ef0141d clean no untouched/QDot. Parent verified closing in same commit. User authorized bounded two-hour work; no scores before actual reservation. Fail time forecast → stop.
+
+Independent exact replay PASS; material PASS, stretch NONWIN. Final [proof](../research/certified-Hubbard-P36-U4-AF-CISD-fixed-support-coefficient-refit-upper/RESULT.md). [−31.791384, −30.0612883709]t width 1.7300956291t. Both caps passed; bounded trial closed.
