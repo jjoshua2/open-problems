@@ -38,3 +38,18 @@ Gain of the new term per site, on samples that the fit did not see (`pfitw.py`: 
 | 8x8, 25+25, U = 4 | 0.0002(2) | | |
 
 So it is a term for strong coupling. Cost: 6 to 7.5 ms per amplitude at 64 sites, about 27 ms expected at 144, because `E0` is computed anew for each amplitude.
+
+## No cheaper part of the term will do
+
+`subset.py` (after `response_exact.py`): the same exact cell at U = 8, only some of the hops in `H psi0`, refitted together with the response. Share of what the response leaves:
+
+| hops | closes |
+|---|---:|
+| all | 76.5% |
+| between sites without a second electron | 19.6% |
+| that make or break a doubly occupied site, both ways together | 6.3% |
+| along x only | 0.4% |
+| onto one sublattice only | 0.3% |
+| touching one row, or inside half the cell | 0.1% |
+
+The hops only work together: the full sum is small where the state is good, and any part of it is not. So a faster term has to come from a faster way to get the whole sum.
