@@ -2,7 +2,7 @@
 item: X-Holstein-AP16-weighted-seven-window-pair-Schur-lower
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T13:29Z
 branch: research-index
 index_commit: 36e7212423af287b0462ca6a3fc2e6a0540ca8f1
@@ -16,3 +16,5 @@ budget: 2CPU/30min/3.5GiB cumulative; exact P/Q census and measured E memory pre
 ---
 
 Actual fresh audit05719f6c30eeae4ea1e1d9811e892083dcfc008779dd3d470b28da8bd8e46c4c clean. Separate method from diagonal-Q capacity stop: theta3 changed prospectively and stronger Q pair-block bound, fixed sole target. No new evaluation during design. See research/holstein-AP16-seven-pair-Schur-design/DESIGN.md.
+
+Partial n1/n2 exact PASS, n3 fixed numerical CG nonwin no witness, no finite lower. Independent partial-sector audit PASS. See research/certified-Holstein-AP16-weighted-seven-window-pair-Schur-lower/RESULT.md.

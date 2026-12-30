@@ -1,0 +1,15 @@
+n1 Q exact denominators done
+n1 pairs 1897 matchsha d242df045f6db8f1a95af0263cf5ef72a3972693dda3148199765aec9b72b681 exact inverse ready
+CG n1 iter 1 residual 68.2976
+CG converged n1 iterations 40 recursive residual 1.91463e-08 true residual 1.91463e-08
+n1 exact rows bad 0 minres 15999970383546036402172000000000000000000000
+n2 Q exact denominators done
+n2 pairs 416328 matchsha 7efbf6aa2268d8d1aa9ee851bfa8e88369d0cebbb3761a32cbe13244e8a3df06 exact inverse ready
+CG n2 iter 1 residual 496.509
+CG n2 iter 51 residual 0.0006304
+CG converged n2 iterations 78 recursive residual 1.04177e-07 true residual 1.04177e-07
+n2 exact rows bad 0 minres 15999945401245288865284800000000000000000000
+n3 Q exact denominators done
+n3 pairs 575246 matchsha 85532dde655253963c19cb007ef7f46ac866ee9d80d43862113cfcc9f6524eb0 exact inverse ready
+CG n3 iter 1 residual 798.275
+CG nonpositive direction n3 step 16 den -4.42941e+06

@@ -1,0 +1,24 @@
+# AP16 fixed seven-window pair-Q Schur — mixed local results, no new finite lower
+Prospective claim X-Holstein-AP16-weighted-seven-window-pair-Schur-lower at actual94ef569f523be959b175f9d780946f6f95081bb0, fresh actual audite62a40b3715eaddba5b35f1f74cc28953b7b8b09ef0e87356b37254cea605ce8. Frozen design manifest SHA4784dcba19d837865479cb991ebb7e262553469aa592f95ec2922e968c1e682d. Actual AP16 spinless N8 t=w=1,g=3/2 source54f057a69cddb4f83335aaa892a93ed674f05012. Prior independently verified L−23.456, U−22.554910313674. Fixed W=(12,29,38,42,38,29,12)/200,T=(10,33,57,57,33,10)/200, λ−.334,c1.5,R70, θ=(.3,.3,−.15). No tuning or alternate.
+
+## Preflight
+Exact small electron eigensolve per n to propose positive phi (nearest ties-even1e10), exact rational tau and per-mode costs, analytic all-tail r>70 exclusion across every electron mask and oscillator. Exact DP counts all P: n1=41,944; n2=1,331,013; n3=1,244,326 (all ≤1.5m). Complete P/Qc literal edge enumeration with compact 56-bit keys before matrices:
+- n1 Qc60,419, EPP91,290, EPQ63,139, conservative bytes557,367,744.
+- n2 Qc2,680,353, EPP5,833,116, EPQ3,099,248, conservative bytes1,409,881,920.
+- n3 Qc3,293,709, EPP7,362,746, EPQ3,947,309, conservative bytes1,524,431,280.
+All Qc≤4m and memory cap passed. No Q states included except direct neighbors of P; full infinite outside Qc remains scalar lower θ−λ. Exact directed edge and memory receipt in census.json.
+
+## Exact local pair-block lower method
+See frozen DESIGN.md; archived original six-window full-tail proof f71bd5437600f4d5942645ef0f7fafd6b96d960e joined SHA42486f2825cae1a38f1984d2d12b2e7eb9705b6851b45c3f35458a8feb2a3d0e. All Qc exact conservative D_i = h_i−λ plus all missing P-edge lower weighted magnitudes, strict D_i>θ−λ checked. Greedy matching ONLY Qc electron-hop pairs sharing oscillator tuple, descending T then ascending lower/upper packed key. Restored exact positive weighted Laplacian a[[r,−1],[−1,1/r]] with r=phi_j/phi_i, a=T_j; Dblock positive, exact rational inverse entrywise nonnegative. All other Q-Q edges, including infinite disconnected complement, use archived weighted row inequality. Exact inverse upper element ceilings at 10^12; no Loewner assertion for rounded elements. Full P comparator Schur proof: exact P diagonal and all literal P/P and P/Q negative edge upper magnitudes; Babs^T q GMP, pair inverse-upper row correction, exact scaled positive row identity. Numeric comparator only for one fixed CG A x=1 zero-init positive diagonal preconditioner, rtol1e−10/max5000, ties-even1e6 positive integer witness. No alternate on failure. Complete code and exact input rational tables retained.
+
+## Results — overall local target NONWIN
+n1: 1,897 matched Qc pairs (1017/812/68 by descending T), fixed CG40 iterations, true residual1.91463e−8 (≤sqrt(P)×1e−10), sole positive witness SHA febdf70bb7aaae815b4c5e18908546f3321e124aa0b72442ed67aef87894f797, all exact rows positive, 0 bad. Exact min scaled margin15999970383546036402172000000000000000000000, denominator16000000000000000000000000000000000000. Local n1 author PASS.
+
+n2: 416,328 matched Qc pairs (151601/111326/153401), fixed CG78 iterations, true residual1.04177e−7, sole positive witness SHA4e35647951fed62f2a98695721ea41970665c4b35e264e31031810d913fdc7f1, all exact rows positive, 0 bad. Exact min scaled margin15999945401245288865284800000000000000000000, same denominator. Local n2 author PASS.
+
+n3: 575,246 matched Qc pairs, all exact Q denominators and rational inverse constructed; fixed CG encountered nonpositive numerical direction denominator −4.42941e6 at step16. Stopped without generating or rounding a witness, no further solver, target, theta or weight retune. This is a fixed comparator/witness NONWIN, not proof true local energy violates λ. Therefore no all-charge certificate and no new AP16 finite lower, no PH/finite transfer assertion beyond incumbent. The previous capacity stop solved by smaller P, but paired Schur did not yield n3 witness at sole target.
+
+Full proof step wall17.4759s, conservative cumulative77.4759s, peak677,196KiB CPU0/1. Exact DP/Q census steps separately logged; no public edit/submission. Independent audit of partial local proofs and nonwin can replay fixed protocol; no claim of new finite lower.
+
+## Replay
+Python3+NumPy for fixed electron proposal and exact rational input creation; C++17 GMP/OpenMP/OpenSSL. Run python launch-preflight.py, python census_input.py, compile census.cpp and run ./census, python proof_input.py; compile pairproof.cpp with g++ -O3 -fopenmp -std=c++17 -Wno-deprecated-declarations -lgmpxx -lgmp -lcrypto; python launch-proof.py. Monitored RSS/time and exact gates. Matching TSV records header followed by canonical descending T/min/max order; embedded matchingSHA hashes data lines only; witnessSHA full text bytes one integer per line. All manifests frozen.

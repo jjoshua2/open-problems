@@ -1,0 +1,3 @@
+PH all 128 local determinant phases/charges and hopping checked {1: 12, 2: 60, 3: 120, 4: 120, 5: 60, 6: 12}
+literal finite windows unsigned site weights [200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200] signed edge weights [200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, -200] CAR checks 658944 seams 41184 all charges {7: 144, 6: 4032, 5: 28224, 4: 70560, 3: 70560, 2: 28224, 1: 4032, 0: 144}
+conditional finite L if all charge sectors pass -2918/125 n3/4 not certified; no new L; incumbent -23.456 remains

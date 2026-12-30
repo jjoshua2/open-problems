@@ -1,0 +1,7 @@
+# AP16 weighted seven-window pair-block Schur: partial sector passes, no new finite lower
+
+Sole λ−.334, fixed W/T and θ(.3,.3,−.15). All complete exact P/Qc/edge capacity preflights PASS. n1 41,944 P,60,419 Qc,1,897 deterministic pairs; n2 1,331,013 P,2,680,353 Qc,416,328 pairs; both fixed CG and complete exact positive GMP rows passed. n3 1,244,326 P,3,293,709 Qc,575,246 pairs; sole fixed CG stopped at numerical nonpositive direction step16, no saved negative direction or witness, no retry. This is a scoped **overall lower NONWIN**, not proof λ is false or exact Schur non-PSD. Exact local n1/n2 proof is useful partial evidence, not a finite AP16 bound without n3 and PH/all charges. Prior L−23.456, U−22.554910313674 unchanged.
+
+Author manifest SHA a9423ef5a184f36874507d1d898d3a47215dbd9743ccff220b5d6705c0bf1cda, n1/n2 witnesses and all matching records retained. Author proof wall17.476s, conservative77.48s, peak677196KiB. Reconstruct packed data using DATA_PARTS manifest, concatenate archive and extract in author; verify full SHA256SUMS. No solver rerun needed to audit frozen n1/n2 positive rows, no new candidate.
+
+[Independent partial audit](independent/AUDIT.md) SHA90ff885d6ac57f34fd38f974967b674696e9b0cb23b9ccbe17d4173c6bbfebbe: all exact P/Qc, edge counts, pair order, tail and PH checks; exact 10^12 min margins match and independent tighter 10^14 yields all positive n1/n2. n3 no witness, conditional finite AP identity only. Peer19.899s peak611376KiB. Reconstruct peer data via its DATA_PARTS archive and verify full manifest.
