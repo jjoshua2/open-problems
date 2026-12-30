@@ -1,0 +1,49 @@
+{
+  "initialAvailable": 4764270592,
+  "minAvailable": 4544192512,
+  "monitoredPeakGroupRSS": 205475840,
+  "childPeakRSSKiB": 202444,
+  "wallSeconds": 18.67291826599103,
+  "cpus": [
+    2,
+    3
+  ],
+  "phases": [
+    {
+      "command": [
+        "python3",
+        "prepare.py"
+      ],
+      "exit": 0,
+      "wall": 14.133433791997959
+    },
+    {
+      "command": [
+        "g++",
+        "-O3",
+        "-std=c++17",
+        "replay.cpp",
+        "-o",
+        "replay"
+      ],
+      "exit": 0,
+      "wall": 1.8024697939981706
+    },
+    {
+      "command": [
+        "./replay"
+      ],
+      "exit": 0,
+      "wall": 2.419701081002131
+    },
+    {
+      "command": [
+        "python3",
+        "final.py"
+      ],
+      "exit": 0,
+      "wall": 0.3004287869989639
+    }
+  ],
+  "stop": null
+}

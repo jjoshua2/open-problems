@@ -2,7 +2,7 @@
 item: X-Holstein-AP16-fixed-residual-Collatz
 agent: Dot / ap8_tail_peer
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T23:12Z
 branch: research-index
 index_commit: 09b031213514203957994f7d0b5208d1ae68a8ed
@@ -15,3 +15,5 @@ gate: Full-domain Jmax<=-.03(34+rho) proves L>=-23.305842t material; Jmax<0 yiel
 budget: 2CPU15min1.5GiB each cumulative, aggregate>=1GiB; fixed 12870 masks,109824 signed hops,257 representatives,65 grid, ~1.13B integer max-add operations; stream per rep, measured time forecast stop on cap/overflow, preserve partial, no fallback.
 ---
 Fresh actual09b031213514203957994f7d0b5208d1ae68a8ed audit3f33923cad10456d39b8ff0aee91a93c319a3018f2d5393594003a330e1f8713 clean, literal AP16 claims all closed, no blind/active/untouched overlap. [Frozen design](../research/certified-Holstein-AP16-fixed-residual-Collatz/DESIGN.md) and independent math review. No score/census before reservation; public hold.
+
+Independent exact full replay PASS, fixed material and strict gates NONWIN; no lower or ledger changed. [Evidence](../research/certified-Holstein-AP16-fixed-residual-Collatz/RESULT.md). No retune.

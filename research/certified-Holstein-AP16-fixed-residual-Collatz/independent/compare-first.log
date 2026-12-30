@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/11ceae138d77/ap16_frozen_residual_collatz_independent/compare.py", line 22, in <module>
+    h=next(l).split();assert int(h[0])==x['s'] and F(h[1])==F(x['constant']) and F(h[2])==F(x['curvature'])
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
