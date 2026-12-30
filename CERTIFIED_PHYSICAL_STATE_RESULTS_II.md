@@ -1564,3 +1564,7 @@ Actual periodic fixed3 spinless six-site Holstein, independently verified fixed 
 ## J1J2 P16 j=.55 full ground / first / gap precision transfer (December 30 UTC)
 
 Actual periodic 4×4 J2/J1=.55, prior certified unique S0 A1 k0 ground and unique S0 B1 k0 first, full global poles −8.214/−8.193. Fixed independent exact all12870 M0 H/H² per state, exact residual variances ~1e−21. Ground [−8.377513082234,−8.377513082233], first [−8.203849348319,−8.203849348318], **gap [0.173663733914,0.173663733915] J1**. Raw widths4e−12, unique FP32 bins all three. Prior identities unchanged, no new phase or thermodynamic inference. [Independent exact precision proof](research/certified-J1J2-P16-j055-ground-gap-precision/RESULT.md).
+
+## Spinful P4 Holstein M18 neutral and spin excitation precision (December 30 UTC)
+
+Actual periodic four-site t1 ω4 g2 fixed2+2; prior independently certified unique S0 K0 ground and first S0 Kπ and lowest S1 K0 triplet. Exact full infinite physical energies E0[−10.291988663598,−10.291988663597], E1[−10.201831997105,−10.201831997104], triplet[−9.060201240571,−9.060201240570]t. **Neutral singlet gap [.090156666492,.090156666493]t, spin gap [1.231787423026,1.231787423027]t**, all five width1e−12 and unique FP32. Complete 33880 relative physical rows including M19 exterior and 447200 directed entries; inherited full oscillator poles. No charge-addition gap, new phase or thermodynamic inference. [Independent exact proof](research/certified-Holstein-spinful-P4-M18-spectroscopy/RESULT.md).

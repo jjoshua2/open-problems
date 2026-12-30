@@ -1,0 +1,9 @@
+common.py: OK
+propose.py: OK
+score.py: OK
+run.sh: OK
+monitor.py: OK
+DESIGN-SHA256SUMS: OK
+ground sole candidate frozen 9f7bc7fcc1f009956b2b215514926dbceede8ed8c4d0ee1563c5e7706e9bb5c5
+singlet sole candidate frozen 9ac796c450d2d617b255d894ce2fff66470ed0246f3691af411c7499df8322c8
+triplet sole candidate frozen 2c1ae1d5933c7da10a28cfb9357b1b9941bb18a3a75c60e8910a0147b81dc70b

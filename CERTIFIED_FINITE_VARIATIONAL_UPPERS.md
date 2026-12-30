@@ -3008,3 +3008,11 @@ Fixed complete first-residual support of 5869 configurations (5519 nonzero), not
 | Instance | Physical certified upper | Storage total upper | Witness |
 |---|---:|---:|---|
 | Holstein/chain_16_A_f8_w1_g1.5 | -22.640623742729 t total | -22.640623742729 t | [Independent exact directed infinite oscillator Rayleigh](research/certified-Holstein-AP16-half-Lang-Firsov-rank5-residual-upper/RESULT.md) |
+
+## Spinful P4 Holstein M18 full oscillator Temple FP32 spectroscopy (December 30 UTC)
+
+Independent exact full physical Rayleigh, uniform coherent and full relative factorial trial; stronger directed ground upper−10.291988663597t. No nominal record.
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Holstein/chain_4_P_e4_w4_g2 | -10.291988663597 t total | -10.291988663597 | [Independent exact full infinite Rayleigh](research/certified-Holstein-spinful-P4-M18-spectroscopy/RESULT.md) |

@@ -2,7 +2,7 @@
 item: X-Holstein-spinful-P4-M18-spectroscopy
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T22:16Z
 branch: research-index
 index_commit: 06e0ccb003865a71724274c0ea7db13f751fb99f
@@ -16,3 +16,5 @@ budget: 2CPU15min1.5GiB each author/peer, aggregate≥1GiB; explicit full scope 
 ---
 
 Fresh preclaim audit c18c80854c386c50bc73c42dc5325480491caffb3fc73e30748376c1328d8140 current06e0ccb0 unrelated Hubbard log/claim OK, no overlap. [Frozen design](../research/certified-Holstein-spinful-P4-M18-spectroscopy/DESIGN.md) and [independent review](../research/certified-Holstein-spinful-P4-M18-spectroscopy/INDEPENDENT-DESIGN-REVIEW.md). Terminology clarification only: Kπ gap is neutral singlet excitation, not a conventional charge-addition/removal gap. No new numerical candidate or census; external submissions held.
+
+Independent exact full-infinite replay PASS; all five directed width1e−12t and unique correctly rounded FP32. [Evidence](../research/certified-Holstein-spinful-P4-M18-spectroscopy/RESULT.md). Stop this fixed trial.

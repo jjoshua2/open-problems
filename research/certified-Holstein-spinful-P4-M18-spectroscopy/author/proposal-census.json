@@ -1,0 +1,41 @@
+[
+  {
+    "M": 18,
+    "nu": 2,
+    "nd": 2,
+    "K": 0,
+    "n": 11980,
+    "creation": 82080,
+    "positive": 27360,
+    "negative": 54720,
+    "seed": 5,
+    "seed_em": 57,
+    "q_sha": "9f7bc7fcc1f009956b2b215514926dbceede8ed8c4d0ee1563c5e7706e9bb5c5"
+  },
+  {
+    "M": 18,
+    "nu": 2,
+    "nd": 2,
+    "K": 2,
+    "n": 11980,
+    "creation": 82080,
+    "positive": 27360,
+    "negative": 54720,
+    "seed": 0,
+    "seed_em": 51,
+    "q_sha": "9ac796c450d2d617b255d894ce2fff66470ed0246f3691af411c7499df8322c8"
+  },
+  {
+    "M": 18,
+    "nu": 3,
+    "nd": 1,
+    "K": 0,
+    "n": 5320,
+    "creation": 27360,
+    "positive": 4560,
+    "negative": 22800,
+    "seed": 1,
+    "seed_em": 27,
+    "q_sha": "2c1ae1d5933c7da10a28cfb9357b1b9941bb18a3a75c60e8910a0147b81dc70b"
+  }
+]

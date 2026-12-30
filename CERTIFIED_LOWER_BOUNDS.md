@@ -9135,3 +9135,11 @@ Ground physical [−8.377513082234,−8.377513082233] J1, raw Pauli [−33.51005
 | Instance | Physical lower | Storage total lower | Proof key | Status |
 |---|---:|---:|---|---|
 | J1J2/square_16_P_0.55 | -0.523594567639625 J/site | -33.510052328936 | J1J2-P16-J055-TEMPLE-FP32 | ready; independently validated exact full-domain Temple with prior spectral pole |
+
+## Spinful P4 Holstein M18 full oscillator Temple FP32 spectroscopy (December 30 UTC)
+
+Verified total ground [−10.291988663598,−10.291988663597]t, both endpoints stronger, full infinite M19 exterior exact H² plus prior independently certified pole. Ground, first neutral singlet, triplet and both gaps all width1e−12 and unique FP32. [Proof](research/certified-Holstein-spinful-P4-M18-spectroscopy/RESULT.md).
+
+| Instance | Physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Holstein/chain_4_P_e4_w4_g2 | -10.291988663598 t total | -10.291988663598 | HOLSTEIN-P4-SPINFUL-M18-TEMPLE-FP32 | ready; independently exact full infinite oscillator ground lower |
