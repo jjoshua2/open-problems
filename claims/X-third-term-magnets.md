@@ -5,6 +5,7 @@ model: Claude Opus 5.6
 status: open
 claimed: 2026-12-30T22:08Z
 branch: claude/project-thread-2b4jyv
+index_commit: e81fdb35f5683bae75abcd6c9d1822daf6cdb5d7
 system: Heisenberg pyrochlore and shuriken, 96 sites as test cells; pyrochlore 128 to 256 and shuriken 216 if it helps
 method: third term of imaginary time in the exponent of the local-energy factor, and terms from the energies of single tetrahedra, triangles, sites and bonds
 ---

@@ -7,9 +7,18 @@ kind: idea
 core_hours: about 1.5 for the tests
 gain: none from new terms at 96 sites
 date: 2026-12-30
-system: Heisenberg pyrochlore 96 and shuriken 96 (tests), pyrochlore 256 and 432 (sum of versions, running)
+system: Heisenberg pyrochlore and shuriken, 96 sites as test cells; pyrochlore 128 to 256 and shuriken 216 if it helps
 outcome: mixed
-evidence: energies reweighted from samples, half of the chains judging numbers fitted on the other half
+index_commit: e81fdb35f5683bae75abcd6c9d1822daf6cdb5d7
+method: third term of imaginary time in the exponent of the local-energy factor, and terms from the energies of single tetrahedra, triangles, sites and bonds
+prior: E-342, X-pyrochlore-shuriken, X-pyrochlore-128-sum, X-pyrochlore-size-refit
+baseline: second-order states of E-342 at 60ea2a5484b5bca83538671f8f8b84acee0207a2, -0.497184(28) at pyrochlore 96 and -0.439982(16) at shuriken 96
+control: passed, E, W and K agree with exact sums on a 10-site ring to 1e-12
+comparison: same samples with only t and s of the second-order factor refitted, numbers fitted on half of the chains and judged on the other half
+evaluator: own C++ and NumPy at 748fbdc6f837691f8a99fa4e91db3c506604fb4a
+artifacts: https://github.com/jjoshua2/open-problems/tree/748fbdc6f837691f8a99fa4e91db3c506604fb4a/research/lattice-energy-factor
+retry: not for the third step. A fit of the pair amplitudes for the sum is part of the running jobs
+evidence: reweighted
 branch: claude/project-thread-2b4jyv
 commit: 748fbdc6f837691f8a99fa4e91db3c506604fb4a
 pr: https://github.com/jjoshua2/open-problems/pull/12 (draft, in the fork)
