@@ -1,0 +1,27 @@
+{
+  "mode": "research",
+  "passed": true,
+  "problems": [],
+  "energy_per_site": -0.08544734106895949,
+  "sigma_per_site": 6.320561694392074e-07,
+  "agreement_sigmas": 1.2992523789243466,
+  "warnings": [
+    [
+      "tails"
+    ],
+    [
+      "tails"
+    ]
+  ],
+  "heg_advisories": [
+    [],
+    []
+  ],
+  "unreliable_sigma_seeds": [],
+  "burn_cap_seeds": [],
+  "skipped_kernel_check_seeds": [],
+  "nonfinite_fields_by_sampler": [
+    {},
+    {}
+  ]
+}
