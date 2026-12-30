@@ -2,7 +2,7 @@
 item: X-Hubbard-P36-U6-HUB-RANGE-2-positivity-audit
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T23:10Z
 branch: research-index
 index_commit: 2fe6054f0b46eaa1abf97a34657e4dcd2aa9e4fe
@@ -15,3 +15,5 @@ gate: Recomputed PSD loss at most stored author loss per site (primary) or at mo
 budget: 2CPU15min1.5GiB cumulative, aggregate>=1GiB, scratch<1GiB; monitor process group, stop on any failure or timeout/no alternative. 730668 canonical names each h/h+, 11532816 map entries each, 566 ops each, all36 momenta.
 ---
 Fresh actual2fe6054f0b46eaa1abf97a34657e4dcd2aa9e4fe auditc2f0ca9dc55ec0bf733999fd61d939e697d3f2f34aefc82809d76cc60e65e18a clean. Other owner 8x8/6x16 U8 not touched. Distinct from finished U6 lower and variational HFDS scope; no untouched/blind overlap. [Design and peer review](../research/audit-Hubbard-P36-U6-HUB-RANGE-2-PSD/DESIGN.md). No new score/census before reservation.
+
+All72 independent positivity matrices PASS both exact loss gates conditional prior bounded identity. No new floor or ledger change. [Evidence](../research/audit-Hubbard-P36-U6-HUB-RANGE-2-PSD/RESULT.md).

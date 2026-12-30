@@ -1,0 +1,5 @@
+mapping pass h
+block pass h loss 9.488219614674322e-09
+mapping pass h+
+block pass h+ loss 1.1093506267649952e-08
+{'loss': '218862449954851397704136166545/10633823966279326983230456482242756608', 'loss_decimal': 2.0581725882324274e-08, 'primary': '4253323495794109/9444732965739290427392', 'secondary': '71613901128409/140737488355328000000', 'primary_pass': True, 'secondary_pass': True, 'scope': 'conditional on author bounded identity; no new score or lower'}

@@ -1,0 +1,6 @@
+sha256sum -c DATA.sha256
+tar -xzf evidence.tar.gz
+# Restore the immutable existing 11MB certificate, not duplicated in this archive.
+# Original owner archive commit b7f08652a901a381ad55690a670dc566bc49cf92; retrieve exact Git blob b8bf5e8e48ecffd383f10804410911ffa6e74f9f into P6x6_18_6.npz (git cat-file blob from a checkout with this object).
+sha256sum -c SHA256SUMS
+sha256sum -c PRELOCK.sha256
