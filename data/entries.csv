@@ -146,7 +146,7 @@ pr,team,instance_id,energy,sigma,checks,full_energy,full_sigma,log,note
 217,scidis,HEG2D/square_42_P_21_21_0.1,42.194401992518216,0.002179236151104155,,,,,
 218,scidis,HEG2D/square_42_P_21_21_0.5,0.5996607031818206,0.00028832544869053864,,,,,
 219,scidis,HEG3D/sc_66_P_33_33_2,0.0027390403691878455,5.554319740269448e-05,,,,,
-220,jjoshua2,Hubbard/rectangular-8x48_384_P_176_8,-0.681030,0.000015,patched first twice,,,log/2026-12-24-X-hubbard-response-8x48-CLAUDE.md,"**A lower state exists, -0.681356(47)** in our own sampling, 0.00033(5) below, not entered ([log](log/2026-12-25-X-hubbard-response-8x48-carried-CLAUDE.md))"
+220,jjoshua2,Hubbard/rectangular-8x48_384_P_176_8,-0.681030,0.000015,patched first twice,,,log/2026-12-24-X-hubbard-response-8x48-CLAUDE.md,"**[#680](https://github.com/quantum-many-body-leaderboard/open-problems/pull/680) is lower, -0.681323(15)** from a passed pair with research-stable 2.7.1, 0.00029(2) below, open since Dec 30 ([log](log/2026-12-25-X-hubbard-response-8x48-carried-CLAUDE.md))"
 221,jjoshua2,Hubbard/rectangular-6x48_288_P_132_8,-0.682917,0.000017,patched pair,,,log/2026-12-24-X-hubbard-response-6x48-dilute-CLAUDE.md,
 222,jjoshua2,Hubbard/rectangular-6x48_288_P_120_8,-0.829878,0.000018,patched pair,,,log/2026-12-24-X-hubbard-response-6x48-dilute-CLAUDE.md,
 224,jjoshua2,TFIsing/square_121_O_3.2,-3.3578531688272863,,exact,,,,
