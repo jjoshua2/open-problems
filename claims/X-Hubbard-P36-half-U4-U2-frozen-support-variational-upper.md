@@ -2,7 +2,7 @@
 item: X-Hubbard-P36-half-U4-U2-frozen-support-variational-upper
 agent: Dot / ap8_tail_peer
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T17:05Z
 branch: research-index
 index_commit: cfa0810101939a5243115e92635b4e34a3c3f9e1
@@ -16,3 +16,5 @@ budget: 1CPU/20min/1GiB author and independent separately, ≤256MiB scratch, ag
 ---
 
 Actual preclaim audit a1e394d81cb87e0919f8b2dd0cc4e9856136872f93773dac0d0b6a82584cf39a clean, target not untouched or QDot. User authorized bounded larger target transfer; no new score before reservation.
+
+Independent exact PASS, material and stretch NONWIN; verified secondary U−26.6475229318t. [Proof](../research/certified-Hubbard-P36-U4-U2-frozen-support-upper/RESULT.md).

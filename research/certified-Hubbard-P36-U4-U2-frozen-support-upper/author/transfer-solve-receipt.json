@@ -1,0 +1,22 @@
+{
+  "mode": "transfer",
+  "shape": [
+    298480,
+    298480
+  ],
+  "nnz": 16217514,
+  "which": "SA",
+  "k": 1,
+  "ncv": 40,
+  "maxiter": 250,
+  "tol": 1e-10,
+  "first_matvec_seconds": 0.0159314069969696,
+  "matvec_worst_seconds_est": 159.95132624957478,
+  "seconds": 2.363265120999131,
+  "peak_rss_kib": 357660,
+  "numeric_projected_E": -26.647522931842172,
+  "numeric_projected_residual36": 2.7387257563850087e-10,
+  "native_sha": "4eb9cbc0686dca9566d5d2449bf7b17d191f68eb019e813780bc6cac2b269ae8",
+  "q_sha": "894ade2dbebd99b88bf1226c98a5bf8d8986ecfcb0da0581b51ee2c18e7718a6",
+  "v0_sha": "9e70d5c02a738118a24bc4c82b6665e2663844375514d9a35d602e4632cf97c7"
+}

@@ -2920,3 +2920,11 @@ Independent full PASS, material gate −40.5t PASS, stretch −41.1t NONWIN. Exa
 | Instance | Physical certified upper | Storage total upper | Witness |
 |---|---:|---:|---|
 | Hubbard/square_36_P_18_2 | -32534080047023303743900609729/28830088527889863412556248176 t/site | -32534080047023303743900609729/800835792441385094793229116 t | [Exact deeper CI](research/certified-Hubbard-P36-U2-streamed-deeper-selected-CI-upper/independent/AUDIT.md) |
+
+### Periodic half-filled 6×6 U/t=4 — fixed U2 support transfer
+
+Independent full physical replay PASS, scientific fixed primary −27.5t and stretch −29t **NONWIN**. Exact raw Rayleigh total −31504438389707027675829550147/1182265176027341630293279767, directed upper −26.6475229318t. Miss primary by .8524770682t. Existing outward rigorous L−31.791384t yields width5.1438610682t; valid first rigorous secondary upper for this row, not competitive or FP32. All 298,480 physical K0 masks, 949,854,514 visits, 15,919,034 retained directed and 933,935,480 exterior, exact N394088392009113876764426589 H36−378053260676484332109954601764 confirmed by independent CAR and alternative undirected sums. All quantization q verified; no extra candidate. Author33.08s peak357660KiB, independent34.59s peak338240KiB.
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Hubbard/square_36_P_18_4 | -31504438389707027675829550147/42561546336984298690558071612 t/site | -31504438389707027675829550147/1182265176027341630293279767 t | [Exact U4 transfer](research/certified-Hubbard-P36-U4-U2-frozen-support-upper/independent/AUDIT.md) |
