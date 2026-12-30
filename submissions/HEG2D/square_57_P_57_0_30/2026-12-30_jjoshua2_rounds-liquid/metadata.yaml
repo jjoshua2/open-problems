@@ -1,0 +1,27 @@
+system: "Liquid in three rounds of backflow"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Claude"
+harness: "Claude Code"
+instance: "HEG2D/square_57_P_57_0_30"
+energy_per_site: -0.031948042
+sigma_per_site: 0.000000147
+sigma_method: "chains"
+samples: 131072
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/196d4750d9c4f14b810b3eae6bc7e917e38ab1cd/research/heg2d-ladder/claude-rounds-liquid/square_57_P_57_0_30"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/196d4750d9c4f14b810b3eae6bc7e917e38ab1cd/research/heg2d-ladder/claude-rounds-liquid/square_57_P_57_0_30/params.npz"
+  checkpoint_sha256: "8a510dbf859d0fa459ae07d84b7a63830d8b172f83d25e4e4e9027635220c022"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4 CPU cores, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 7
+  notes: "Training, our own sampling and both full measurements. Training of the rs 20 state it started from is not counted."
+paper: null
+date: "2026-12-30"
