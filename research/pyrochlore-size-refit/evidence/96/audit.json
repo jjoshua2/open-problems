@@ -1,0 +1,133 @@
+{
+ "caution": "Unreliable second sigma. The first sampler has a dominant draw. Do not rank on this error bar.",
+ "reports": [
+  {
+   "seed": 8809601,
+   "variant": "first",
+   "wall": 9329.667930468,
+   "energy": -0.4975374243679352,
+   "sigma": 2.865792612935259e-05,
+   "warnings": [
+    {
+     "name": "tails",
+     "status": "warn",
+     "detail": "Hill tail index 2.25 (sqrt-n 2.46, 0.1% 2.25)"
+    }
+   ],
+   "advisories": [
+    "draw_dominates_variance",
+    "pct1_below_3",
+    "spikes",
+    "sqrt_below_3"
+   ],
+   "tail_flags": [
+    "draw_dominates_variance"
+   ],
+   "concentration": {
+    "draw_share": 0.05176856150131702,
+    "chain_share": 0.05382238847849234,
+    "chain": 175,
+    "draw": 194,
+    "max_variance_chain": 175
+   },
+   "guided_replays": 3827,
+   "final_error": 9.999656214176866e-09,
+   "physical_changes_min": 2393,
+   "energy_rhat": 1.0006304189925277,
+   "logabs_rhat": 1.0025060897120261
+  },
+  {
+   "seed": 8809602,
+   "variant": "second",
+   "wall": 3284.0027654020014,
+   "energy": -0.49751493079206993,
+   "sigma": 3.12519147853468e-05,
+   "warnings": [
+    {
+     "name": "rhat",
+     "status": "warn",
+     "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0284"
+    },
+    {
+     "name": "tails",
+     "status": "warn",
+     "detail": "Hill tail index 1.86 (sqrt-n 2.07, 0.1% 1.86), possible heavy tails, sigma unreliable"
+    },
+    {
+     "name": "modes",
+     "status": "warn",
+     "detail": "high-log|psi| chains 0.044 at +1.15, weight 0.441"
+    }
+   ],
+   "advisories": [
+    "pct1_below_2",
+    "pct1_below_3",
+    "spikes",
+    "sqrt_below_2",
+    "sqrt_below_3",
+    "sqrt_split_below_2"
+   ],
+   "tail_flags": [
+    "sqrt_split_below_2"
+   ],
+   "concentration": {
+    "draw_share": 0.04293132874850363,
+    "chain_share": 0.04372531607628768,
+    "chain": 44,
+    "draw": 8,
+    "max_variance_chain": 44
+   },
+   "guided_replays": 2,
+   "final_error": 5.843399764060564e-09,
+   "physical_changes_min": 2297,
+   "energy_rhat": 1.0065485357476494,
+   "logabs_rhat": 1.0284328298914367
+  }
+ ],
+ "nominal_energy": -0.497527149689046,
+ "nominal_sigma": 2.1121828375078113e-05,
+ "nominal_shift_from_queue": -0.0003433696890459692,
+ "summary": {
+  "mode": "research",
+  "passed": true,
+  "problems": [],
+  "energy_per_site": -0.497527149689046,
+  "sigma_per_site": 2.1121828375078113e-05,
+  "agreement_sigmas": 0.5304795188972997,
+  "warnings": [
+   [
+    "tails"
+   ],
+   [
+    "rhat",
+    "tails",
+    "modes"
+   ]
+  ],
+  "speedups": [
+   {
+    "energy_check": {
+     "used": true,
+     "rows_per_call": 512,
+     "stopped_growing": "too few rows for a larger batch"
+    }
+   },
+   {
+    "energy_check": {
+     "used": true,
+     "rows_per_call": 512,
+     "stopped_growing": "too few rows for a larger batch"
+    }
+   }
+  ],
+  "unreliable_sigma_seeds": [
+   8809602
+  ],
+  "burn_cap_seeds": [],
+  "skipped_kernel_check_seeds": [],
+  "nonfinite_fields_by_sampler": [
+   {},
+   {}
+  ]
+ }
+}
