@@ -2,7 +2,7 @@
 item: X-Holstein-AP16-seven-window-n3-targeted-boundary-repair
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T16:35Z
 branch: research-index
 index_commit: 0faa94f3518b61be1d4610ac65a43c08bd1f69e6
@@ -16,3 +16,5 @@ budget: 2CPU/30min/3.5GiB, aggregate available≥512MiB guard; independent proof
 ---
 
 Actual fresh auditdfcf825b4bf4aac8f2a6c9245993e31041f1d34043fe1e0142526b9e180f4232 clean; untouched/QDot scopes exclude target. Parent nonwin archived in same change and exact independently reproduced selection frozen; user authorized two-hour scale-up. No new candidate prior to reservation.
+
+Independent complete exact graph and row PASS all4,558,108 S′; complete T′6,086,191 has 388 strictly negative rows, original and tightened brackets. Failure count falls94.1%, worst normalized −.3135303363 vs −15.683. Full infinite lower NONWIN, AP16 unchanged. See research/holstein-AP16-seven-n3-targeted-boundary-nonwin/RESULT.md.
