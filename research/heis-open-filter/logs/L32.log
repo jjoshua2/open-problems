@@ -1,0 +1,6 @@
+free numbers 2061 pairs 748 start at 0
+10 E/N -0.655664 +- 0.000009 var/N 0.00172 mz2 0.0045 acc 0.25 step 1.03 t 924
+free numbers 2061 pairs 748 start at 10
+20 E/N -0.655898 +- 0.000008 var/N 0.00133 mz2 0.0034 acc 0.26 step 0.97 t 495
+30 E/N -0.656355 +- 0.000207 var/N 0.90160 mz2 0.0042 acc 0.26 step 0.99 t 986
+40 E/N -0.655299 +- 0.000256 var/N 1.36958 mz2 0.0065 acc 0.25 step 1.15 t 1482
