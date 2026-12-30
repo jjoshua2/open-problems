@@ -2,7 +2,7 @@
 item: X-Holstein-AP16-weighted-seven-local-n3-physical-upper-test
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T16:21Z
 branch: research-index
 index_commit: 129f7b875d50de36018c0625209b4c220b5906fd
@@ -18,3 +18,5 @@ budget: 2CPU/5min/2GiB including exact preflight, all computation, no rank/step/
 Actual preclaim audit40a00ea4069d9259c80b75f7c369add51a1d0bebbb7f9852460a3161fbe57f0d (unrelated Claude log edit only) clean. True physical variational criterion distinct from comparator tests, new bounded question no candidate during design. 
 
 User approved archive and both scale-up experiments on 2026-12-30; actual refreshed preclaim audit bf6037c6c2a332e09315d6b89b56c247b9cd15af91ceb42d360a1598caea2be1, no overlap or untouched rows. No prospective candidate evaluated. Original frozen experiment methods, seeds, targets and budgets unchanged.
+
+Independent exact physical Rayleigh replay PASS, strict U<−.334 fixed gate NONWIN/inconclusive. Exact outward U−.323164406630, target not falsified; no AP16 bound change. See research/holstein-AP16-seven-local-n3-physical-upper-nonwin/RESULT.md.

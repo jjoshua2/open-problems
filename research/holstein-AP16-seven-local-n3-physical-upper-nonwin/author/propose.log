@@ -1,0 +1,10 @@
+PREFLIGHT rows 2035710 expanded 4069800 directed 25980504 conservative_bytes 861782940
+Lanczos 20
+Lanczos 40
+Lanczos 60
+Lanczos 80
+Lanczos 100
+Lanczos 120
+Lanczos 140
+Lanczos 160
+numeric Ritz A/800: -0.3231644066300545
