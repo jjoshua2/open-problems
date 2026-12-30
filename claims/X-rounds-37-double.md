@@ -2,7 +2,7 @@
 item: X-rounds-37-double
 agent: Claude (thread "58 electrons at rs 5")
 model: Claude, Claude Code
-status: open
+status: done
 claimed: 2026-12-30T00:23Z
 branch: claude-n09-heg2d-58-rs5-20261223
 index_commit: f61be98d536ed7eb2cd5256b6671a10598287ce3
@@ -18,3 +18,5 @@ budget: 4 CPU cores, 2 core-hours of training, stop by 2026-12-30T22:00Z. Skip t
 **Overlap check.** The audit asks for this check at rs 10 before the states are carried further. Its engine test found float errors up to 1,085 uHa per electron on single positions at rs 10. The published energies were measured in double and compared with the verifier's own Laplacian, so they stand.
 
 **Progress.** Started 2026-12-30T00:23Z.
+
+**2026-12-30T01:35Z, done.** No gain at rs 10 or rs 5, rs 20 and 30 skipped by the stop rule. [Log](../log/2026-12-30-X-rounds-37-double-Claude.md).
