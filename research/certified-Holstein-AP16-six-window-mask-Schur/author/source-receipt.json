@@ -1,0 +1,32 @@
+[
+  {
+    "file": "part00",
+    "blob": "b60fa659ba48a57932156e033bb31da06aaa03fd",
+    "bytes": 1048576,
+    "sha256": "c1379a42b0f663773a19d70ad6dbec2a6d0f6dac798d421ad478b9aeddf765f0"
+  },
+  {
+    "file": "part01",
+    "blob": "1d1e7ad4c4a8b19b1ebb8400ea424963e496cff4",
+    "bytes": 1048576,
+    "sha256": "a159bb8551bace043cddb76d882bc2e1287ccebdee55bc70dac204a017e80bd5"
+  },
+  {
+    "file": "part02",
+    "blob": "ec6b5423b4736d17dbc8345c374ccb32fca52dbd",
+    "bytes": 115129,
+    "sha256": "655b5e976b1056c287d67a426e3be14ee223f4ecfbe16795a4b982306230fc7d"
+  },
+  {
+    "file": "independent.tar.gz",
+    "blob": "e78bac1d8ca936f08ac761a7ec4409341128127e",
+    "bytes": 4121,
+    "sha256": "0125f8ebe56b11fa95acd75af443f9d5a544efdd604b020b14fb76afb485f449"
+  },
+  {
+    "file": "official-ap16.json",
+    "blob": "54f057a69cddb4f83335aaa892a93ed674f05012",
+    "bytes": 16011,
+    "sha256": "cf3bfa2df983e1418baf6b8955ae336e2b5f9f70481de7fe857bd33a1946c151"
+  }
+]

@@ -1,0 +1,5 @@
+sha256sum -c DATA.sha256
+tar -xzf evidence.tar.gz
+sha256sum -c SHA256SUMS
+sha256sum -c INDEPENDENT.sha256
+Original shared input archive is in ../author/evidence.tar.gz; extract original.tar.gz to rebuild frozen source input as described in verify.py.
