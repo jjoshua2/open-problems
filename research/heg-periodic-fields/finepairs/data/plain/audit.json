@@ -1,0 +1,59 @@
+{
+ "logs": {
+  "first.log": "[heg] HEG2D/square_21_P_21_0_30: all-electron Gaussian Metropolis, 128 chains, 21 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 5.0 h; seed 9122961\n[heg] burn-in 2000 moves, step 2.184 bohr, 52.9 s\n[heg] crowded starts: CLEAR. all 128 squeezed clusters dissolved (1000 moves, 30 s)\n[score] research E/electron -0.03206288 +- 1.4e-07 Ha, status warn, qualified True\n",
+  "second.log": "[heg] HEG2D/square_21_P_21_0_30: one-electron Gaussian Metropolis, 128 chains, 21 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 5.0 h; seed 9122962\n[heg] burn-in 42000 moves, step 12.11 bohr, 1208.6 s\n[heg] crowded starts: CLEAR. all 128 squeezed clusters dissolved (2650 moves, 81 s)\n[score] research E/electron -0.03206274 +- 1.5e-07 Ha, status warn, qualified True\n",
+  "logpsi.log": "{\n \"n\": 19,\n \"max_abs_dlog_abs\": 2.0626700347747828e-10,\n \"max_abs_dphase\": 0.0,\n \"pass\": true,\n \"framework\": \"jax\",\n \"isolation\": \"child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it\"\n}\n"
+ },
+ "resourceStart": {
+  "seconds": 0.0,
+  "cpus": [
+   16,
+   18,
+   20,
+   26
+  ],
+  "nice": 19,
+  "limitB": 8300000000,
+  "argv": [
+   "/tmp/heg-window21-pinned/bin/python",
+   "-u",
+   "/tmp/heg-assignment.tiwZiWZq/verify.py",
+   "pair",
+   "--instance-file",
+   "/tmp/heg-fine-plain.27ObO5W0/window21/data/instance30.json",
+   "--state",
+   "jax:/tmp/heg-fine-plain.27ObO5W0/work/window21/rounds/state.py:build",
+   "--params",
+   "/tmp/heg-fine-plain.27ObO5W0/window21/data/starFine.npz",
+   "--seeds",
+   "9122961",
+   "9122962",
+   "--configs",
+   "/tmp/heg-fine-plain.27ObO5W0/window21/data/starFineref.npz",
+   "--dir",
+   "/tmp/heg-fine-plain.27ObO5W0/work/window21/starFinepair9122961",
+   "--max-hours",
+   "5",
+   "--plain",
+   "--chunk-size",
+   "2",
+   "--heg-residuals"
+  ]
+ },
+ "resourceEnd": {
+  "seconds": 12009.616,
+  "peakB": 2125033472,
+  "RSSlimitStop": false,
+  "code": 0,
+  "user": 19779.235246,
+  "system": 1822.652255,
+  "maxChildKiB": 2021676
+ },
+ "hashes": {
+  "summary.json": "e1fecf66fa300cd9c75aa6bea107b19a2b1d82a40f12f34eaa756da1a1ac1d74",
+  "entry.json": "0814323a9204263f79a04afa804880e8e5ad15965f6cb75d4950493d59c1b622",
+  "plan.json": "dce459d4eeabf465c00e19de3837c93488acdcb24abd3013c744bc7119b431ea",
+  "first.json": "bb6ab5d413f8b093b8946ebfce198dc558131118d925bfe606563df9f949e619",
+  "second.json": "233bc8de7eaa6186c733aef61a72aaf35a12ebec78d222f8c6a55622b67349ac"
+ }
+}
