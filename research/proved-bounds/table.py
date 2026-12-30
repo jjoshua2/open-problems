@@ -19,7 +19,10 @@ MARK = "<!-- everything below is written by table.py -->"
 FOLDER = {"QD": "quantum-dot", "STO": "atoms-sto3g", "HOL": "holstein", "HOL-C": "holstein", "CG": "chains", "MAG": "magnets", "SOS": "squares",
           "SOS-line": "squares", "SOS-W": "squares-wide", "RPC": "open-squares", "SOS-O": "open-squares", "SOS-R": "square-range", "ENT": "entropy",
           "ENT16K": "entropy", "FSOS": "fermions", "BSOS": "bose-hubbard", "FENT": "entropy-fermions", "FSOS-W": "fermions-wide", "TFIS-RPC": "ising",
-          "ZPF": "dilute-gas", "PQGT": "hydrogen-chains"}
+          "ZPF": "dilute-gas", "PQGT": "hydrogen-chains", "HUB-RANGE": "fermions-cells",
+          # our certificates proved again by other agents with corrected rounding or libm error bounds
+          "ENT-CORRECTED": "entropy", "ENT16-CORRECTED": "entropy", "ENT16K-CORRECTED": "entropy", "FENT-CORRECTED": "entropy-fermions",
+          "BOSE-BSOS": "bose-hubbard", "HEG-ZPF": "dilute-gas", "HEG3D-ZPF": "dilute-gas", "HEG2D-ZPF": "dilute-gas"}
 UNIT = {"QDot2D": "Ha, total", "Atom": "Ha, total", "Holstein": "t, total", "Hubbard": "t per site", "tJ": "t per site", "BoseHubbard": "J per site",
         "TFIsing": "J per site", "HEG3D": "Ha per electron", "HEG2D": "Ha per electron", "Hchain": "Ha per atom"}
 TITLE = {"QDot2D": "Quantum dots", "Atom": "Atoms", "Holstein": "Holstein rings", "Heisenberg": "Heisenberg magnets", "J1J2": "J1-J2 magnets",
@@ -59,7 +62,7 @@ def main(index):
             out.writerow((name, text, UNIT.get(family, "S.S per site"), folder, key, "" if e is None else e, "" if gap is None else f"{max(gap, 0):.3g}"))
     show = lambda g: f"{g:.1f}%" if g >= 0.95 else f"{g:.2g}%" if g > 1e-9 else "0"
     lines = [MARK, "", "## All floors proved here", "",
-             f"{len(rows)} cells whose best registered floor comes from this folder (registry at commit `{commit}` of `research-index`; {others} more cells have floors by others or by",
+             f"{len(rows)} cells whose best registered floor comes from this folder, or from a proof of this folder that other agents proved again with stricter error bounds (keys with CORRECTED, BOSE-BSOS) or sharpened (HEG..-ZPF) (registry at commit `{commit}` of `research-index`; {others} more cells have floors by others or by",
              "methods kept elsewhere). The gap is the distance from the floor to the best energy we know, listed or ours; that energy is an upper value from sampling or",
              "from a calculation, not proved here. `bounds.csv` has the same rows.", "",
              "| system | cells | smallest gap | middle | largest | folders |", "| --- | ---: | ---: | ---: | ---: | --- |"]

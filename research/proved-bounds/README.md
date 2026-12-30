@@ -18,6 +18,7 @@ give them. No Monte Carlo enters any proof. Everything runs on a CPU.
 | `entropy-fermions/` | Hubbard and t-J squares, periodic and open, an open chain | lower side for every density (a line in the density), 4% to 31% | the entropy condition for electrons |
 | `fermions/` | Hubbard squares, any density, U and t' | lower side, 2% to 30% | sums of squares of fermion operators, any size |
 | `fermions-wide/` | the same cells again | lower side, 1.6% to 27%, about 14% at U = 8 and density 7/8 (15% to 17% before) | the same with five-electron operators on three sites |
+| `fermions-cells/` | the same cells, 163 of 168 improved on 30 December 2026 | lower side, 0.6% to 23%, middle 9.4%; 7.3% to 8% for large cells at U = 8 and density 7/8 | matrix elements in a box of up to 11 sites, one certificate per small torus, a search that converges |
 | `ising/` | transverse-field Ising squares | lower side, 0.03% to 0.35% | mirror argument, exact small cells, sums of squares |
 | `bose-hubbard/` | Bose-Hubbard squares | lower side, 0.5% to 4.5% | sums of squares, no cut in the occupation |
 | `dilute-gas/` | the electron gas at low density, 3D and 2D, closed cells and large ones | lower side, 5% to 24% | the zero-point motion of electrons that keep apart, found in the smeared electric field |
