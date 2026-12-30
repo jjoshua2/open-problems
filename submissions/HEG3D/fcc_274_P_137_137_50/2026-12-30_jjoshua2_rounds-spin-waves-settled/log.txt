@@ -1,0 +1,42 @@
+Settled measurement of fcc_274_P_137_137_50, microhartree per electron, seed 245047835191935
+rs 50 start D stored 51.7 random 12.3
+rs 50 warm-up 5: D stored 36.0 random 7.7 +- 6.4 log|psi| -8065.0 -8064.6 acc 0.63 0.14 swap 0.193 t 295
+rs 50 warm-up 10: D stored 18.0 random -9.3 +- 6.2 log|psi| -8064.1 -8063.6 acc 0.61 0.13 swap 0.196 t 592
+rs 50 warm-up 15: D stored 8.3 random -16.7 +- 6.4 log|psi| -8063.4 -8062.5 acc 0.62 0.15 swap 0.193 t 893
+rs 50 warm-up 20: D stored -8.8 random -21.2 +- 7.3 log|psi| -8063.1 -8062.9 acc 0.57 0.14 swap 0.207 t 1203
+rs 50 warm-up 25: D stored -18.9 random -20.8 +- 6.3 log|psi| -8060.0 -8062.0 acc 0.61 0.14 swap 0.196 t 1512
+rs 50 warm-up 30: D stored -36.1 random -26.9 +- 6.9 log|psi| -8059.7 -8061.2 acc 0.59 0.12 swap 0.178 t 1808
+rs 50 warm-up 35: D stored -50.4 random -39.6 +- 6.5 log|psi| -8058.6 -8063.0 acc 0.60 0.16 swap 0.195 t 2110
+rs 50 warm-up 40: D stored -50.7 random -37.8 +- 6.5 log|psi| -8059.3 -8063.0 acc 0.59 0.13 swap 0.187 t 2434
+rs 50 128 samples -14442.87 +- 1.70 | stored -14442.13 random -14443.61 +- 2.18 | D -49.4 -37.1 +- 6.3 | median -14444.7 spread 19.2 range -14494 -14382 swap 0.184 t 2543
+rs 50 256 samples -14442.76 +- 1.40 | stored -14442.55 random -14442.97 +- 1.59 | D -50.5 -39.0 +- 5.9 | median -14444.0 spread 20.8 range -14498 -14382 swap 0.188 t 2650
+rs 50 384 samples -14444.08 +- 1.27 | stored -14443.47 random -14444.68 +- 1.59 | D -51.2 -40.4 +- 5.8 | median -14445.1 spread 21.4 range -14512 -14382 swap 0.177 t 2764
+rs 50 512 samples -14444.22 +- 1.22 | stored -14443.79 random -14444.65 +- 1.54 | D -51.2 -42.0 +- 5.8 | median -14445.1 spread 21.4 range -14512 -14377 swap 0.184 t 2873
+rs 50 640 samples -14443.98 +- 1.13 | stored -14443.56 random -14444.41 +- 1.44 | D -50.7 -43.1 +- 5.7 | median -14444.3 spread 21.4 range -14512 -14377 swap 0.173 t 3008
+rs 50 768 samples -14444.78 +- 1.03 | stored -14444.55 random -14445.01 +- 1.36 | D -51.4 -44.2 +- 5.6 | median -14444.8 spread 21.6 range -14513 -14377 swap 0.180 t 3132
+rs 50 896 samples -14444.60 +- 0.96 | stored -14444.10 random -14445.11 +- 1.29 | D -51.4 -44.2 +- 5.5 | median -14444.5 spread 21.4 range -14513 -14377 swap 0.164 t 3274
+rs 50 1024 samples -14444.47 +- 0.90 | stored -14444.04 random -14444.91 +- 1.18 | D -51.8 -44.8 +- 5.4 | median -14444.5 spread 21.9 range -14513 -14352 swap 0.176 t 3407
+rs 50 1152 samples -14444.54 +- 0.87 | stored -14444.31 random -14444.77 +- 1.21 | D -51.6 -45.0 +- 5.3 | median -14444.5 spread 21.9 range -14513 -14352 swap 0.178 t 3541
+rs 50 1280 samples -14444.54 +- 0.86 | stored -14444.42 random -14444.67 +- 1.17 | D -51.4 -44.9 +- 5.3 | median -14444.5 spread 21.9 range -14513 -14352 swap 0.180 t 3666
+rs 50 1408 samples -14444.66 +- 0.87 | stored -14444.68 random -14444.63 +- 1.21 | D -51.6 -45.1 +- 5.2 | median -14444.5 spread 22.4 range -14590 -14352 swap 0.189 t 3777
+rs 50 1536 samples -14444.91 +- 0.85 | stored -14445.00 random -14444.82 +- 1.15 | D -51.1 -45.7 +- 5.2 | median -14444.8 spread 22.6 range -14590 -14352 swap 0.191 t 3890
+rs 50 1664 samples -14444.88 +- 0.84 | stored -14444.97 random -14444.79 +- 1.13 | D -50.8 -46.2 +- 5.2 | median -14444.8 spread 22.6 range -14590 -14352 swap 0.165 t 4009
+rs 50 1792 samples -14444.54 +- 0.85 | stored -14444.58 random -14444.51 +- 1.14 | D -50.9 -46.1 +- 5.1 | median -14444.5 spread 23.1 range -14590 -14273 swap 0.185 t 4119
+rs 50 1920 samples -14444.70 +- 0.83 | stored -14444.79 random -14444.61 +- 1.14 | D -50.9 -46.3 +- 5.1 | median -14444.8 spread 23.2 range -14590 -14273 swap 0.176 t 4245
+rs 50 2048 samples -14444.96 +- 0.82 | stored -14445.25 random -14444.67 +- 1.10 | D -50.9 -46.2 +- 5.1 | median -14445.1 spread 23.4 range -14590 -14273 swap 0.184 t 4364
+rs 50 2176 samples -14445.22 +- 0.79 | stored -14445.43 random -14445.00 +- 1.03 | D -50.7 -46.3 +- 5.1 | median -14445.2 spread 23.4 range -14590 -14273 swap 0.168 t 4482
+rs 50 2304 samples -14445.24 +- 0.75 | stored -14445.43 random -14445.05 +- 0.99 | D -50.8 -46.6 +- 5.1 | median -14445.3 spread 23.4 range -14590 -14273 swap 0.185 t 4625
+rs 50 2432 samples -14445.32 +- 0.73 | stored -14445.40 random -14445.25 +- 0.94 | D -50.8 -46.6 +- 5.1 | median -14445.4 spread 23.3 range -14590 -14273 swap 0.179 t 4772
+rs 50 2560 samples -14445.27 +- 0.70 | stored -14445.33 random -14445.20 +- 0.91 | D -50.8 -46.7 +- 5.1 | median -14445.4 spread 23.2 range -14590 -14273 swap 0.178 t 4907
+rs 50 2688 samples -14445.15 +- 0.69 | stored -14445.08 random -14445.21 +- 0.88 | D -50.9 -47.0 +- 5.1 | median -14445.4 spread 23.5 range -14590 -14248 swap 0.183 t 5040
+rs 50 2816 samples -14445.08 +- 0.68 | stored -14445.09 random -14445.07 +- 0.86 | D -50.9 -47.3 +- 5.2 | median -14445.3 spread 23.6 range -14590 -14248 swap 0.170 t 5147
+rs 50 2944 samples -14445.02 +- 0.68 | stored -14445.05 random -14444.99 +- 0.85 | D -51.2 -47.5 +- 5.2 | median -14445.2 spread 23.7 range -14590 -14248 swap 0.169 t 5253
+rs 50 3072 samples -14444.99 +- 0.67 | stored -14445.16 random -14444.81 +- 0.85 | D -51.6 -47.9 +- 5.2 | median -14445.1 spread 23.6 range -14590 -14248 swap 0.160 t 5364
+rs 50 3200 samples -14444.87 +- 0.66 | stored -14445.16 random -14444.59 +- 0.86 | D -51.9 -48.2 +- 5.2 | median -14445.1 spread 23.5 range -14590 -14248 swap 0.172 t 5468
+rs 50 3328 samples -14444.73 +- 0.66 | stored -14444.98 random -14444.48 +- 0.88 | D -52.1 -48.6 +- 5.2 | median -14444.9 spread 23.6 range -14590 -14248 swap 0.165 t 5571
+rs 50 3456 samples -14444.63 +- 0.65 | stored -14444.92 random -14444.34 +- 0.86 | D -52.3 -48.9 +- 5.2 | median -14444.8 spread 23.6 range -14590 -14248 swap 0.196 t 5675
+rs 50 3584 samples -14444.64 +- 0.64 | stored -14444.90 random -14444.39 +- 0.86 | D -52.6 -49.1 +- 5.1 | median -14444.8 spread 23.6 range -14590 -14248 swap 0.185 t 5780
+rs 50 3712 samples -14444.65 +- 0.64 | stored -14444.98 random -14444.32 +- 0.86 | D -52.9 -49.6 +- 5.1 | median -14444.9 spread 23.6 range -14590 -14248 swap 0.195 t 5882
+rs 50 3840 samples -14444.60 +- 0.64 | stored -14445.03 random -14444.17 +- 0.87 | D -53.1 -50.1 +- 5.1 | median -14444.8 spread 23.7 range -14590 -14248 swap 0.198 t 5984
+rs 50 3968 samples -14444.44 +- 0.64 | stored -14444.81 random -14444.06 +- 0.88 | D -53.4 -50.4 +- 5.0 | median -14444.6 spread 23.7 range -14590 -14248 swap 0.174 t 6105
+rs 50 4096 samples -14444.50 +- 0.63 | stored -14444.85 random -14444.15 +- 0.85 | D -53.6 -50.7 +- 5.0 | median -14444.7 spread 23.6 range -14590 -14248 swap 0.175 t 6224
