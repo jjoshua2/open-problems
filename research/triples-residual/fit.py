@@ -16,8 +16,8 @@ def orth(S,V,exclude):
 def directions(keys,S,H):
     n=len(keys)+1
     s,h=S.mean(0),H.mean(0)
-    E=h[0,0]
-    I=np.eye(n);one=I[:,:1]
+    E=h[0,0]/s[0,0]  # respect floating-point normalization of <1,1>
+    I=np.eye(n);one=I[:,:1]/np.sqrt(s[0,0])
     p=np.array([k.startswith('p_') for k in keys])
     old=np.array([k.startswith('t_motion') for k in keys])
     P=orth(s,I[:,1:][:,p],one)
@@ -53,7 +53,7 @@ def directions(keys,S,H):
 
 def gain(S,H,c):
     y=c.copy();y[0]+=1
-    return H[:,0,0]-np.einsum('i,bij,j->b',y,H,y)/np.einsum('i,bij,j->b',y,S,y)
+    return H[:,0,0]/S[:,0,0]-np.einsum('i,bij,j->b',y,H,y)/np.einsum('i,bij,j->b',y,S,y)
 def fit(keys,S,H):
     D,diag=directions(keys,S,H)
     cv={}
@@ -88,7 +88,7 @@ def fit(keys,S,H):
     base=np.eye(len(keys)+1)
     p=np.array([k.startswith("p_") for k in keys])
     s=S.mean(0)
-    P=orth(s,base[:,1:][:,p],base[:,:1])
+    P=orth(s,base[:,1:][:,p],base[:,:1]/np.sqrt(s[0,0]))
     for k in ("joint","joint_half"):
         arms[k+"_pair_part"]=P@(P.T@s@arms[k])
     for c in arms.values():
@@ -102,6 +102,7 @@ if __name__=="__main__":
     S,H=a["S"],a["H"]
     arms,diag,chosen=fit(keys,S,H)
     # A constant local energy must generate zero force.
+    print("S00",S[:,0,0].min(),S[:,0,0].max())
     zero=H.copy()
     zero[:,0,:]=S[:,0,:]*.5;zero[:,:,0]=S[:,:,0]*.5
     assert max(np.linalg.norm(x) for x in directions(keys,S,zero)[0].values())<1e-10

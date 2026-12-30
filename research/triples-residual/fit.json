@@ -1,1 +1,1 @@
-{"folds":4,"steps":[0.125,0.25,0.5,1]}
+{"folds":4,"steps":[0.125,0.25,0.5,1],"normalize_constant":true}
