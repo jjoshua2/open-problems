@@ -1,0 +1,57 @@
+# DMRG sweeps, two sites at a time (n: with noise). Total energy, energy per site, discarded weight, seconds
+1 600 n E=-24.298240 E/N=-0.379660000 dw=4.33e-05 40s
+2 600 n E=-24.301476 E/N=-0.379710557 dw=1.32e-04 93s
+3 600   E=-24.305498 E/N=-0.379773410 dw=1.09e-04 137s
+4 600   E=-24.306362 E/N=-0.379786909 dw=1.53e-04 132s
+5 1200 n E=-24.319940 E/N=-0.379999067 dw=1.79e-05 267s
+6 1200 n E=-24.321586 E/N=-0.380024785 dw=4.41e-05 559s
+7 1200   E=-24.322808 E/N=-0.380043870 dw=4.36e-05 729s
+8 2000 n E=-24.326749 E/N=-0.380105454 dw=1.15e-05 1178s
+9 2000 n E=-24.327411 E/N=-0.380115794 dw=1.72e-05 1669s
+10 2000   E=-24.327595 E/N=-0.380118674 dw=1.90e-05 2632s
+
+# One-site sweeps at 2,002 multiplets with a far spin 1/2 added
+one-site sweep 1 lowest -24.327166 bond 2002 396s
+one-site sweep 2 lowest -24.327279 bond 2002 278s
+one-site sweep 3 lowest -24.327326 bond 2002 284s
+one-site sweep 4 lowest -24.327352 bond 2002 256s
+
+# Exact energy of the exported state (block2, total)
+-24.32735198807155
+
+# first sampler
+[score] tJ/square_64_O_h1_J0.333333: bond exchange 0.75 + site exchange 0.25, 64 chains (t-J, no double occupancy); budget 131072 samples; cap 8.0 h; seed 801
+[score] burn-in 256/256 sweeps per chain, 12.3 min
+[accelerated: tj.cpp against the submitted kernel, 16 samples: largest difference 5.33e-14]
+[score] local-energy check (block 0): max |dE| 2.81e-13, pass True, 64 rows per call (too few rows for a larger batch)
+[score] 8192 samples, 39.5 min, E_total -24.326202, sigma_total 0.00101
+[score] 16384 samples, 48.9 min, E_total -24.327089, sigma_total 0.000807
+[score] 24576 samples, 57.7 min, E_total -24.326685, sigma_total 0.000743
+[score] 32768 samples, 66.9 min, E_total -24.326385, sigma_total 0.000589
+[score] 40960 samples, 75.6 min, E_total -24.326395, sigma_total 0.000522
+[score] 49152 samples, 83.7 min, E_total -24.326534, sigma_total 0.000536
+[score] 57344 samples, 92.8 min, E_total -24.326655, sigma_total 0.000539
+[score] 65536 samples, 102.0 min, E_total -24.326750, sigma_total 0.000378
+[score] 73728 samples, 111.1 min, E_total -24.326726, sigma_total 0.000377
+[score] 81920 samples, 120.4 min, E_total -24.326920, sigma_total 0.000375
+[score] 90112 samples, 127.7 min, E_total -24.326835, sigma_total 0.000375
+[score] 98304 samples, 135.4 min, E_total -24.326946, sigma_total 0.000372
+[score] 106496 samples, 142.8 min, E_total -24.326989, sigma_total 0.000375
+[score] 114688 samples, 150.3 min, E_total -24.326877, sigma_total 0.000377
+[score] 122880 samples, 158.0 min, E_total -24.326959, sigma_total 0.000378
+[score] 131072 samples, 165.6 min, E_total -24.326970, sigma_total 0.000267
+[score] research E/site -0.38010891 +- 4.2e-06, status warn, qualified True, 131072 samples, 2.76 h
+
+# second sampler
+[score] tJ/square_64_O_h1_J0.333333: second sampler: bond 0.50 + site exchange 0.50, 128 chains; budget 131072 samples; cap 8.0 h; seed 802
+[score] burn-in 256/256 sweeps per chain, 18.8 min
+[score] local-energy check (block 0): max |dE| 1.78e-13, pass True, 64 rows per call (too few rows for a larger batch)
+[score] 16384 samples, 40.0 min, E_total -24.328257, sigma_total 0.000757
+[score] 32768 samples, 57.4 min, E_total -24.327339, sigma_total 0.000523
+[score] 49152 samples, 73.9 min, E_total -24.327112, sigma_total 0.000509
+[score] 65536 samples, 91.8 min, E_total -24.327199, sigma_total 0.000376
+[score] 81920 samples, 110.0 min, E_total -24.327284, sigma_total 0.00037
+[score] 98304 samples, 127.9 min, E_total -24.327319, sigma_total 0.000357
+[score] 114688 samples, 145.7 min, E_total -24.327256, sigma_total 0.000359
+[score] 131072 samples, 164.6 min, E_total -24.327147, sigma_total 0.000264
+[score] research E/site -0.38011167 +- 4.1e-06, status warn, qualified True, 131072 samples, 2.74 h
