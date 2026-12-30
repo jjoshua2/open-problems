@@ -1,0 +1,66 @@
+{
+ "n": 20,
+ "atol": 1e-06,
+ "rtol": 1e-08,
+ "phase_offset": 0.0,
+ "checks": {
+  "log_abs": {
+   "max_abs": 5.400124791776761e-13,
+   "index": 18,
+   "mean_real": -1.2789769243681813e-14,
+   "rms": 1.4338181990330483e-13,
+   "failed_count": 0,
+   "pass": true
+  },
+  "phase": {
+   "max_abs": 0.0,
+   "index": 0,
+   "mean_real": 0.0,
+   "rms": 0.0,
+   "failed_count": 0,
+   "pass": true
+  },
+  "eloc": {
+   "max_abs": 1.1451137993390148e-07,
+   "index": 19,
+   "mean_real": -1.0403933643488017e-07,
+   "rms": 1.042069545965872e-07,
+   "failed_count": 0,
+   "pass": true
+  },
+  "kinetic": {
+   "max_abs": 1.30385160446167e-08,
+   "index": 18,
+   "mean_real": 6.224315285408011e-10,
+   "rms": 2.9169433313002516e-09,
+   "failed_count": 0,
+   "pass": true
+  },
+  "t_grad": {
+   "max_abs": 1.658918336033821e-07,
+   "index": 18,
+   "mean_real": -8.394916228837701e-09,
+   "rms": 3.7097116025965975e-08,
+   "failed_count": 0,
+   "pass": true
+  }
+ },
+ "pass": true,
+ "kinetic_reference": "revrev",
+ "instance_id": "HEG3D/sc_114_P_57_57_2",
+ "diagnostic_only": true,
+ "candidate_dtypes": {
+  "logpsi": "complex128",
+  "kinetic": "float64",
+  "t_grad": "float64",
+  "eloc": "float64"
+ },
+ "reference_dtypes": {
+  "logpsi": "complex128",
+  "kinetic": "complex128",
+  "t_grad": "float64",
+  "eloc": "complex128"
+ },
+ "verifier": "research 2.10.0 (based on QMBL v1.14.3)",
+ "configs_sha256": "9df34cca00c99e656b7b6af677f4e51af73938138e662a9cb55eb3a35d1c86b4"
+}

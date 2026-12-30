@@ -1,0 +1,82 @@
+{
+ "n": 20,
+ "atol": 1e-06,
+ "rtol": 1e-08,
+ "phase_offset": 0.0,
+ "checks": {
+  "log_abs": {
+   "max_abs": 2.606272584415592e-07,
+   "index": 19,
+   "mean_real": -1.3031383527817297e-08,
+   "rms": 5.8278026666522863e-08,
+   "failed_count": 0,
+   "pass": true
+  },
+  "phase": {
+   "max_abs": 0.0,
+   "index": 0,
+   "mean_real": 0.0,
+   "rms": 0.0,
+   "failed_count": 0,
+   "pass": true
+  },
+  "eloc": {
+   "max_abs": 5.973482700483146e-06,
+   "index": 19,
+   "mean_real": -4.926790239778712e-07,
+   "rms": 1.3504816038169373e-06,
+   "failed_count": 1,
+   "pass": false,
+   "failed_indices": [
+    19
+   ],
+   "worst_failure": {
+    "index": 19,
+    "abs_error": 5.973482700483146e-06,
+    "limit": 1.744576823407287e-06
+   }
+  },
+  "kinetic": {
+   "max_abs": 5.749835850110685e-06,
+   "index": 19,
+   "mean_real": -2.8662863513773115e-07,
+   "rms": 1.2857077665497716e-06,
+   "failed_count": 0,
+   "pass": true
+  },
+  "t_grad": {
+   "max_abs": 0.0257059099531034,
+   "index": 19,
+   "mean_real": 0.001285295495426908,
+   "rms": 0.005748016207862763,
+   "failed_count": 1,
+   "pass": false,
+   "failed_indices": [
+    19
+   ],
+   "worst_failure": {
+    "index": 19,
+    "abs_error": 0.0257059099531034,
+    "limit": 0.000507730514585995
+   }
+  }
+ },
+ "pass": false,
+ "kinetic_reference": "revrev",
+ "instance_id": "HEG3D/sc_114_P_57_57_1",
+ "diagnostic_only": true,
+ "candidate_dtypes": {
+  "logpsi": "complex128",
+  "kinetic": "float64",
+  "t_grad": "float64",
+  "eloc": "float64"
+ },
+ "reference_dtypes": {
+  "logpsi": "complex128",
+  "kinetic": "complex128",
+  "t_grad": "float64",
+  "eloc": "complex128"
+ },
+ "verifier": "research 2.10.0 (based on QMBL v1.14.3)",
+ "configs_sha256": "bb69c8afb98c6f3d8f172e23db75de8cfd71f9a78ad24e13aebe5f19b6ae79d9"
+}
