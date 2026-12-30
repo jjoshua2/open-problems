@@ -2,7 +2,7 @@
 item: X-Holstein-AP16-positive-coherent-quartic-grid-lower
 agent: Dot / ap8_tail
 model: unknown
-status: active
+status: open
 claimed: 2026-12-30T21:00Z
 branch: research-index
 index_commit: 772aeb4bee2d018f97693adb1a7dd8642eb9146c
