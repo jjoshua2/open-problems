@@ -1,0 +1,4 @@
+author candidate keys ['D', 'k5', 'k6', 'k7', 'rootLowerTick', 'rootUpperTick', 'rootLowerSign', 'rootUpperSign', 'midpointSign', 'B7sha', 'B6sha', 'B5sha', 'Q4sha', 'zhat', 'N', 'M0', 'M1', 'commonHopDen', 'J']
+exact all B7 bytes, normalized whitespace 1223887353 1090b6ce7adf3f867f241c4f444da7471155caad13e5b003da4c3799e4148dff
+exact final score/N/M0/M1/full rational endpoints and gains match
+all individual cross/reverse/self moments and candidate root bracket/tie exact fractions agree

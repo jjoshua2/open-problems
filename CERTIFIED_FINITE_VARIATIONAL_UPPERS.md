@@ -3024,3 +3024,11 @@ Independent exact full physical Rayleigh, uniform coherent and full relative fac
 | Instance | Physical certified upper | Storage total upper | Witness |
 |---|---:|---:|---|
 | Holstein/chain_16_A_f8_w1_g1.5 | -22.657569777641 t total | -22.657569777641 t | [Independent exact directed infinite oscillator Rayleigh](research/certified-Holstein-AP16-half-Lang-Firsov-rank6-residual-upper/RESULT.md) |
+
+## AP16 half Lang–Firsov selected relative rank7 residual exact upper (December 30 UTC)
+
+**Certified full infinite physical Rayleigh upper −22.662854686635t**, guaranteed gain .005284908994622769t, directed .005284908994t vs independent rank6 U−22.657569777641t. Predeclared material .0065t **NONWIN**, strict positive gain PASS; retain strongest rigorous upper but not a material-gate success. Separate independently validated lower−23.335842t gives rigorous interval width **.672987313365t**. Above GFMC nominal central−22.664±.016 by .001145313365t; below VMC nominal−22.656±.0032 by .006854686635t. Nominal Monte Carlo estimates are not rigorous endpoints; no new statistical/official record, exact ground equality, phase, FP32, pole, variance or lower claim. Retain strict independently verified improvement, not material gate. Exact moments and directed Taylor bounds in immutable receipts.
+
+| Instance | Physical certified upper | Storage total upper | Witness |
+|---|---:|---:|---|
+| Holstein/chain_16_A_f8_w1_g1.5 | -22.662854686635 t total | -22.662854686635 t | [Independent exact directed full oscillator Rayleigh](research/certified-Holstein-AP16-half-Lang-Firsov-selected-rank7-residual-upper/RESULT.md) |

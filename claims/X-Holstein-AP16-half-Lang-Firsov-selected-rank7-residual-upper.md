@@ -2,7 +2,7 @@
 item: X-Holstein-AP16-half-Lang-Firsov-selected-rank7-residual-upper
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-30T22:30Z
 branch: research-index
 index_commit: 02f4b683dfdf92231664d8820a8bc58881006e67
@@ -22,3 +22,5 @@ Reconciled concurrent unrelated t-J 8x8 log method-label discrepancy: fresh actu
 Second race reconciled unrelated experiment metadata; fresh da5bff561254edfdc9becde09b33a005f9f7f807, audit65f976e8032b9132685876b8a18f01d39a25d96d2ad6b4ff2efabe8be23e0de2 clean.
 
 Third race reconciled unrelated BCC64/FCC136 claim updates. Actual preclaim 02f4b683dfdf92231664d8820a8bc58881006e67 audit c96a666e695a8d145e892fe52ed1a53667a0dd8f57953767d16ac01586d46b88 clean.
+
+Independent full physical replay PASS; material NONWIN .005284908994t <.0065t, strict gain PASS. Retain U−22.662854686635t. [Evidence](../research/certified-Holstein-AP16-half-Lang-Firsov-selected-rank7-residual-upper/RESULT.md). Stop this fixed selected rank7 direction.

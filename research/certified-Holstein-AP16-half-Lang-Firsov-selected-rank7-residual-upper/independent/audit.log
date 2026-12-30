@@ -1,0 +1,5 @@
+pre-action exact census total raw 2175234336 rank7 44669150 physical 1429290720
+preflight fixed B sample 0.148988 conservative forecast 729.299 elapsed 9.91826
+B7 done 44669150 zero 136 max 12869692105 seconds 91.9431
+reverse split cross exact match seconds 127.109
+complete independent B7 split cross/self moments and total raw 2175234336 seconds 161.869
