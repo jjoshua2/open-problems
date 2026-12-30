@@ -26,3 +26,5 @@ budget: about 12 core-hours of training and sampling per cell; a verifier pair o
 2026-12-30 10:55 UTC. U = 15 without stripes: -0.66972(17) in own sampling, 0.0011(2) below the stripe of #254 (F19 failed). A full research pair of it runs since 08:38 UTC (seeds 2529072651 and 2599553717). A second start at U = 8, 1/8 holes, reached the same training plateau as the first. Interim, U = 10 pair, first sampler at half: -0.76553(6).
 
 2026-12-30 22:25 UTC. Done. First full sampler: U = 10 -0.765554(50), U = 15 -0.669926(48), both qualified with a tail warning. The second samplers have not finished; nobody needs to wait for them. [Log](../log/2026-12-30-X-hubbard-12x12-no-stripes-CLAUDE.md).
+
+2026-12-30 23:50 UTC. The pair at U = 15 passed with both samplers, mean -0.669948(34). The second sampler at U = 10 was stopped in warm-up and is free to take.
