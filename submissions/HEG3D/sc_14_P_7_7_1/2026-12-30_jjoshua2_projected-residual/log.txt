@@ -1,0 +1,296 @@
+Prepared by Codex in ChatGPT Work using project scripts. The parent was developed by Claude Opus 5.6 in Claude Code. No human review is claimed.
+
+Our measurements, verifier 83528b6fd8fe40032b6ff8f5d33c30b8a3db42be
+ENTRY 340 b286ffb7a88921fdb9aa1d5e7ac30a2ffef475cc0fc8423341c1699b68105c7c b8e9b907ae662a4e9b353d42700e892062f57cd9bef20bada45183da33947a8e c3be5098826d005532ba1394abb097790891fe1f590cc7f77c0aa00abae807a1
+PACKAGE ERRORS [8.881784197001252e-16, 2.9571614254542133e-17, 2.6645352591003757e-15, 0.0, 0.0, 0.0]
+TRACE ERROR 1.7763568394002505e-15
+
+logpsi-check
+{
+ "n": 128,
+ "max_abs_dlog_abs": 2.6645352591003757e-15,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+
+
+first
+[heg] HEG3D/sc_14_P_7_7_1: all-electron Gaussian Metropolis, 128 chains, 14 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 4.0 h; seed 1791340
+[heg] burn-in 2000 moves, step 0.1387 bohr, 32.2 s
+[score] E/electron 0.56863762 +- 2.9e-05 Ha, status warn, qualified True
+
+{
+  "instance_id": "HEG3D/sc_14_P_7_7_1",
+  "variant": "first",
+  "seed": 1791340,
+  "state_hash": "2b6e900c7a6663b3",
+  "sampler": "all-electron Gaussian Metropolis, 128 chains, 14 moves per sample, step tuned to acceptance 0.5 in burn-in",
+  "n_chains": 128,
+  "n_burn": 2000,
+  "n_samples": 65536,
+  "wall_s": 770.512522301,
+  "energy_per_site": 0.5686376199935249,
+  "sigma_per_site": 0.000029078582035029783,
+  "status": "warn",
+  "qualified": true,
+  "gates": [
+    {
+      "name": "chains",
+      "status": "pass",
+      "detail": "M = 128"
+    },
+    {
+      "name": "rhat",
+      "status": "pass",
+      "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0038"
+    },
+    {
+      "name": "ess",
+      "status": "pass",
+      "detail": "ESS bulk 60675, tail 61107, IAT 1.05"
+    },
+    {
+      "name": "sigma_agreement",
+      "status": "pass",
+      "detail": "sigma max/min over (IAT, blocking, chain means) = 1.02"
+    },
+    {
+      "name": "thermalisation",
+      "status": "pass",
+      "detail": "Geweke z +1.17, halves z +1.58, MSER cut 0.0% (z +0.00)"
+    },
+    {
+      "name": "tails",
+      "status": "warn",
+      "detail": "Hill tail index 2.91 (sqrt-n 2.91, 0.1% 3.04)"
+    },
+    {
+      "name": "acceptance",
+      "status": "pass",
+      "detail": "mean 1.0000, chain min 0.9980, last/first 1.00, frozen chains 0"
+    },
+    {
+      "name": "modes",
+      "status": "pass",
+      "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+    }
+  ],
+  "physics_gates": [
+    {
+      "name": "madelung",
+      "value": 2.220446049250313e-16,
+      "pass": true,
+      "detail": "xi -0.730296676003796 (kappa 1.02957) vs hf.mjs formula -0.730296676003796"
+    },
+    {
+      "name": "kinetic_paths",
+      "value": 0.0000010918479773731072,
+      "pass": true,
+      "mean_gap": 2.0852013449257356e-7,
+      "mean_limit": 0.00005679861856567994,
+      "detail": "reverse-over-reverse Hessian trace vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 1.09e-06); mean 16.08860393 vs 16.08860372, gap 2.09e-07 (limit 5.68e-05: 0.1 of the error bar 4.07e-04)"
+    },
+    {
+      "name": "kinetic_estimators",
+      "value": 0.840556343714187,
+      "pass": true,
+      "status": "pass",
+      "detail": "mean -1/2 (lap + grad^2) log psi 16.11107569 vs mean 1/2 |grad log psi|^2 15.91502206 (difference +1.96e-01 +- 2.33e-01)"
+    },
+    {
+      "name": "continuity",
+      "value": 6.5074612365378925e-12,
+      "pass": true,
+      "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)"
+    },
+    {
+      "name": "gradient",
+      "value": 1.7130010766426567,
+      "pass": true,
+      "detail": "largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 1.612 bohr, times 1.612 bohr (max 1000)"
+    },
+    {
+      "name": "compression",
+      "value": 3.393502355671188,
+      "pass": true,
+      "detail": "B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 128 chains; largest B 3.39 (electron 13 to 12 x 0.5)"
+    },
+    {
+      "name": "repeat",
+      "value": 0,
+      "pass": true,
+      "detail": "log|psi| of 864 samples asked again = the sampler's value (tol 1e-08)"
+    },
+    {
+      "name": "antisymmetry",
+      "value": 2.6645352591003757e-15,
+      "pass": true,
+      "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (20 pairs)"
+    },
+    {
+      "name": "twist",
+      "value": 1.7763568394002505e-15,
+      "pass": true,
+      "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"
+    }
+  ],
+  "isolation": {
+    "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it",
+    "transport": "jax.export (StableHLO), symbolic batch, derivatives to second order (reverse mode)",
+    "variables_from": "the parameter file, read by the scorer"
+  },
+  "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+}
+
+second
+[heg] HEG3D/sc_14_P_7_7_1: one-electron Gaussian Metropolis, 128 chains, 14 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 4.0 h; seed 1892340
+[heg] burn-in 28000 moves, step 0.7085 bohr, 419.0 s
+[score] E/electron 0.56866033 +- 2.9e-05 Ha, status pass, qualified True
+
+{
+  "instance_id": "HEG3D/sc_14_P_7_7_1",
+  "variant": "second",
+  "seed": 1892340,
+  "state_hash": "2b6e900c7a6663b3",
+  "sampler": "one-electron Gaussian Metropolis, 128 chains, 14 moves per sample, step tuned to acceptance 0.5 in burn-in",
+  "n_chains": 128,
+  "n_burn": 28000,
+  "n_samples": 65536,
+  "wall_s": 1309.5735221940001,
+  "energy_per_site": 0.5686603274190954,
+  "sigma_per_site": 0.000029108153670742035,
+  "status": "pass",
+  "qualified": true,
+  "gates": [
+    {
+      "name": "chains",
+      "status": "pass",
+      "detail": "M = 128"
+    },
+    {
+      "name": "rhat",
+      "status": "pass",
+      "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0037"
+    },
+    {
+      "name": "ess",
+      "status": "pass",
+      "detail": "ESS bulk 51169, tail 56263, IAT 1.22"
+    },
+    {
+      "name": "sigma_agreement",
+      "status": "pass",
+      "detail": "sigma max/min over (IAT, blocking, chain means) = 1.05"
+    },
+    {
+      "name": "thermalisation",
+      "status": "pass",
+      "detail": "Geweke z -1.60, halves z -0.62, MSER cut 0.0% (z +0.00)"
+    },
+    {
+      "name": "tails",
+      "status": "pass",
+      "detail": "Hill tail index 3.01 (sqrt-n 3.01, 0.1% 3.83)"
+    },
+    {
+      "name": "acceptance",
+      "status": "pass",
+      "detail": "mean 0.9999, chain min 0.9980, last/first 1.00, frozen chains 0"
+    },
+    {
+      "name": "modes",
+      "status": "pass",
+      "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+    }
+  ],
+  "physics_gates": [
+    {
+      "name": "madelung",
+      "value": 2.220446049250313e-16,
+      "pass": true,
+      "detail": "xi -0.730296676003796 (kappa 1.02957) vs hf.mjs formula -0.730296676003796"
+    },
+    {
+      "name": "kinetic_paths",
+      "value": 5.757070561262284e-7,
+      "pass": true,
+      "mean_gap": 1.430941551916476e-7,
+      "mean_limit": 0.000056777940979909405,
+      "detail": "finite differences of psi vs reverse-over-reverse Hessian trace on 256 samples: each within rtol 0.001 (largest 5.76e-07); mean 16.02652570 vs 16.02652584, gap 1.43e-07 (limit 5.68e-05: 0.1 of the error bar 4.08e-04)"
+    },
+    {
+      "name": "kinetic_estimators",
+      "value": 0.691089768008488,
+      "pass": true,
+      "status": "pass",
+      "detail": "mean -1/2 (lap + grad^2) log psi 16.10875861 vs mean 1/2 |grad log psi|^2 15.98146310 (difference +1.27e-01 +- 1.84e-01)"
+    },
+    {
+      "name": "continuity",
+      "value": 6.432132604317076e-12,
+      "pass": true,
+      "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)"
+    },
+    {
+      "name": "gradient",
+      "value": 1.6955235703367748,
+      "pass": true,
+      "detail": "largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 1.612 bohr, times 1.612 bohr (max 1000)"
+    },
+    {
+      "name": "compression",
+      "value": 3.774326068803187,
+      "pass": true,
+      "detail": "B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 128 chains; largest B 3.77 (electron 1 to 8 x 0.5)"
+    },
+    {
+      "name": "repeat",
+      "value": 0,
+      "pass": true,
+      "detail": "log|psi| of 864 samples asked again = the sampler's value (tol 1e-08)"
+    },
+    {
+      "name": "antisymmetry",
+      "value": 1.7763568394002505e-15,
+      "pass": true,
+      "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (20 pairs)"
+    },
+    {
+      "name": "twist",
+      "value": 1.7763568394002505e-15,
+      "pass": true,
+      "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"
+    }
+  ],
+  "isolation": {
+    "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it",
+    "transport": "jax.export (StableHLO), symbolic batch, derivatives to second order (reverse mode)",
+    "variables_from": "the parameter file, read by the scorer"
+  },
+  "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+}
+
+Combined
+{
+  "mode": "local upstream",
+  "passed": true,
+  "problems": [],
+  "energy_per_site": 0.5686489621659558,
+  "sigma_per_site": 0.00002057210972606276,
+  "agreement_sigmas": 0.5518980343493659,
+  "warnings": [
+    [
+      "tails"
+    ],
+    []
+  ],
+  "unreliable_sigma_seeds": [],
+  "burn_cap_seeds": [],
+  "skipped_kernel_check_seeds": [],
+  "nonfinite_fields_by_sampler": [
+    {},
+    {}
+  ]
+}
