@@ -16,7 +16,7 @@ This study produces **no verified pair**.
 reports two full **26-electron 2D** accelerated pairs. All four runs warn on
 R-hat, three on tails, one on modes.
 
-At 03:20 UTC on December 30 the [merged #14 report](https://github.com/jjoshua2/verifier/pull/14)
+At 04:19 UTC on December 30 the [merged #14 report](https://github.com/jjoshua2/verifier/pull/14)
 at `ae488c3e` gave one passing sampler per 3D state, each with 65,536
 observations. These runs started on different revisions before the merge.
 
@@ -28,7 +28,9 @@ observations. These runs started on different revisions before the merge.
 Keep each pair on its starting revision. The two rows cannot make a pair.
 The 184-electron value −9424.85 ± 0.09 in the last column of #14 is
 an older comparison. Claude's log and #14 have no second 184 card or
-elapsed time for this pair yet. The earlier accelerated pair took
+elapsed time for this pair yet. The branch still pointed to `ae488c3e`.
+The [136-electron warm-up study](../gas-warm/README.md#fcc-136) uses a different
+solver and does not supply the missing sampler. The earlier accelerated pair took
 1.6 h with only 32 closing samples, according to #14. To establish
 the four-hour target, log both cards, actual sampler and kinetic method,
 all 256 closing checks per run, warnings and total elapsed time including

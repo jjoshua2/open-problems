@@ -29,11 +29,12 @@ def saved(name):
     return np.stack([v[:, :, :4], w]), s, v[:, :, 4].T, v[:, :, 1].T, reverse
 
 
-def current():
+def current(name="pilot"):
+    seed, blocks, n = {"pilot": (1006411, 1024, 24), "long": (1006421, 2048, 32)}[name]
     d = dict(np.load("pilot.npz"))
-    assert int(d["seed"]) == 1006411 and str(d["sha"]) == lock
-    assert d["ql"].shape == (1024, 24, 2) and d["rows"].shape == (256, 2, 24, 4)
-    assert d["warm"].shape == (79, 24)
+    assert int(d["seed"]) == seed and str(d["sha"]) == lock
+    assert d["ql"].shape == (blocks, n, 2) and d["rows"].shape == (blocks // 4, 2, n, 4)
+    assert d["warm"].shape == (79, n)
     np.testing.assert_allclose(
         d["ql"][3::4, :, 1], d["rows"][:, 0, :, 1], rtol=0, atol=1e-7
     )
@@ -154,7 +155,7 @@ def temporal_contrast(r, reverse, chunks):
 
 
 def full(name):
-    r, s, q, l, rev = current() if name == "pilot" else saved(name)
+    r, s, q, l, rev = current(name) if name in ("pilot", "long") else saved(name)
     stride = q.shape[1] // r.shape[1]
     Q = q[:, stride - 1 :: stride]
     sg = np.stack([np.ones_like(s), s])
@@ -196,7 +197,7 @@ def full(name):
         out["windows"].append({k: u[k]["gain"] for k in ["all", "ordered", "uniform"]})
     out["last_minus_first_quarter"] = temporal_contrast(r, rev, 4)
     out["second_minus_first_half"] = temporal_contrast(r, rev, 2)
-    if name != "pilot":
+    if name not in ("pilot", "long"):
         before = json.loads((prev / (name + ".json")).read_text())["all"][
             "gain" if rev else "joint"
         ]
@@ -217,10 +218,11 @@ def full(name):
         out["warm"] = [group(a[:, None]) for a in d["warm"]]
         out["acceptance"] = d["accept"].mean(0).tolist()
         out["time"] = [float(d[k]) for k in ("burn", "seconds")]
-        out["order_by_64"] = [group(x) for x in np.split(q, 16, axis=1)]
+        out["order_by_64"] = [group(x) for x in np.split(q, q.shape[1] // 64, axis=1)]
         out["rhat_prefix"] = {
             str(n): stats.rhat(q[:, :n])["rhat"]
-            for n in (128, 256, 320, 512, 768, 1024)
+            for n in (128, 256, 320, 512, 768, 1024, 1536, 2048)
+            if n <= q.shape[1]
         }
         par = report["all"]["states"]["parent"]
         out["parent_z"] = abs(par["energy"] + 7696.383) / np.hypot(0.063, par["se"])
@@ -233,7 +235,7 @@ def full(name):
 if __name__ == "__main__":
     assert hashlib.sha256((prev / "joint.npz").read_bytes()).hexdigest() == lock
     for name in sys.argv[1:]:
-        assert name in ("bcc", "direct", "pilot")
+        assert name in ("bcc", "direct", "pilot", "long")
         z = full(name)
         for k in ("order", "log", "energy", "paired_influence"):
             h = z[k]

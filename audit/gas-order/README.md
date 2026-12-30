@@ -1,7 +1,7 @@
 # BCC lattice order and FCC gradient stability
 
 [Commands and statistics](REPLAY.md) · [Earlier refits](../gas-refit/README.md) ·
-[Binary regression](../gas-transfer/COMPILER.md)
+[Binary regression](../gas-transfer/COMPILER.md) · [Later launch and longer-chain tests](../gas-warm/README.md)
 
 Gains are **parent minus trial in µHa per electron**. Positive lowers the
 energy. Errors are jackknife estimates over whole chains unless labeled

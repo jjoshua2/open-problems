@@ -2,7 +2,7 @@
 item: X-fcc136-mixedburn
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-30T03:31Z
 branch: gas-warm-control
 index_commit: 74af36c8093a9ff78485718514d89c8ff72f30d4
@@ -14,3 +14,5 @@ change: 20 blocks of ten drift proposals vs seven drift and three plain per bloc
 gate: Primary paired difference in fraction below -200 after 200 proposals. Require exact two-sided paired sign test p below 0.01 and fewer stalls on mixed. Secondary first observation and log path. Diagnostic only
 budget: Reconstruct the three spent launch histories to their first sample. Seed 1363031 for 128 new paired starts. One retained parent energy each per arm. No extrapolation to a verified score. No change to X-fcc136-warm
 ---
+
+**Closed 2026-12-30 UTC.** 18 of 128 low after 200 drift-only moves vs zero with the mixed schedule. This is a launch result only. [Log and evidence](../log/2026-12-30-X-fcc136-mixedburn-Codex.md).
