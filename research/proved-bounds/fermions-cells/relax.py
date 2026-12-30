@@ -451,13 +451,13 @@ class Block:
     def arrays(self):
         """Arguments of the routines in fourier.cpp."""
         if self.table is None:
-            assert len(self.shifts) <= 256 and (np.diff(self.place) > 0).all()
+            assert len(self.shifts) <= 600 and (np.diff(self.place) > 0).all()
             pair, K = np.divmod(self.place, len(self.shifts))
             upper = pair // self.n <= pair % self.n
             begin = np.searchsorted(pair[upper], np.arange(self.n**2 + 1))
             a, b, alpha, beta = self.real
             split = lambda z: np.ascontiguousarray(np.concatenate([z.T.real, z.T.imag]))
-            self.table = [np.ascontiguousarray(x) for x in (begin.astype(np.int64), K[upper].astype(np.uint8), self.gather[upper].astype(np.int32), self.sign[upper].astype(np.int8),
+            self.table = [np.ascontiguousarray(x) for x in (begin.astype(np.int64), K[upper].astype(np.uint16), self.gather[upper].astype(np.int32), self.sign[upper].astype(np.int8),
                           self.phase.real, self.phase.imag, a.astype(np.int64), b.astype(np.int64), split(alpha), split(beta), self.star)]
             self.lib = library("fourier", "-ffast-math")
         return self.table

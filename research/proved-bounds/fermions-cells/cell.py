@@ -29,7 +29,7 @@ def search(name, q, steps, start=None):
     B = P.blocks
     if start:
         d = np.load(os.path.join(HERE, "build", start + ".npz"))
-        m, state = list(d["m"]), d["state"]
+        m, state = list(d["m"]), d["state"].astype(float)
         if DRESS:
             P.dress(coef=m)
         P.rescale(scales=np.split(d["scale"], np.cumsum([b.n for b in B])[:-1]))

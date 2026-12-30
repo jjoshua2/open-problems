@@ -28,7 +28,7 @@ def refine(name, grid, steps=40, margin=1e-7):
     np.savez_compressed(os.path.join(HERE, "certificates", f"{name}_g{grid}.npz"), q=json.dumps(q), z=np.concatenate(z), lam=lam, rows=P.rows,
                         scale=np.concatenate([b.scale for b in P.blocks]))
     C = proof.Certificate(q, P, z, lam)
-    cells = [(a, a, False) for a in (8, 12, 16, 20, 24, 32, 48) if grid % a == 0] + [(18, 18, False)]
+    cells = [(a, a, False) for a in (8, 12, 16, 20, 24, 32, 48) if grid % a == 0 and a >= q['odd'][0]] + [(18, 18, False)]
     say("PROVED", "  ".join(f"{c[0]}x{c[1]}: {C.floor(c, q['density'])[0]:.6f}" for c in cells))
 
 

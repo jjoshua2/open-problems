@@ -43,7 +43,7 @@ def search(name, q, coarse, fine, start=None):
         d = np.load(os.path.join(HERE, "build", start + ".npz"))
         P.rescale(scales=np.split(d["scale"], np.cumsum([b.n for b in B])[:-1]))
         S = solve.Solver(P, coarse[0][0])
-        w = S.start_from(d["state"])
+        w = S.start_from(d["state"].astype(float))
     else:
         S = solve.Solver(P, 3e-2)
         S.run(80, every=80, log=say, memory=MEMORY)

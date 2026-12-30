@@ -12,7 +12,7 @@ typedef int64_t i64;
 extern "C" {
 
 // out[k][c][d] = W(k)' G(k) W(k) with G(k)_ij = sum_r e^(ikr) sign v[gather]
-void forward(int n, int K, const int64_t *begin, const uint8_t *S, const int32_t *gather, const int8_t *sign,
+void forward(int n, int K, const int64_t *begin, const uint16_t *S, const int32_t *gather, const int8_t *sign,
              const double *v, const double *pre, const double *pim, const int64_t *a, const int64_t *b,
              const double *alpha, const double *beta, double *out) {
   std::vector<double> G(size_t(n) * n * 2 * K, 0.0), sum(K);
@@ -46,7 +46,7 @@ void forward(int n, int K, const int64_t *begin, const uint8_t *S, const int32_t
 }
 
 // The adjoint, momenta weighted with star: res[gather] += sign sum_k star Re(e^(ikr) conj(W) X W^T)_ij over all (i, j).
-void backward(int n, int K, const int64_t *begin, const uint8_t *S, const int32_t *gather, const int8_t *sign,
+void backward(int n, int K, const int64_t *begin, const uint16_t *S, const int32_t *gather, const int8_t *sign,
               const double *X, const double *pre, const double *pim, const int64_t *a, const int64_t *b,
               const double *alpha, const double *beta, const double *star, double *res) {
   std::vector<double> G(size_t(n) * n * 2 * K, 0.0), x(K);
