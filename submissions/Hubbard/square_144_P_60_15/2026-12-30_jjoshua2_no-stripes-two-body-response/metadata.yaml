@@ -15,14 +15,14 @@ state:
   build: null
   kernel: null
   adapter: null
-  code_url: "https://github.com/jjoshua2/open-problems/tree/a02f390f2018d5423ca955d398a6869289d8bd1c"
-  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/a02f390f2018d5423ca955d398a6869289d8bd1c/research/hubbard-backflow/entry/no-stripes/square_144_P_60_15/state.npz"
+  code_url: "https://github.com/jjoshua2/open-problems/tree/c274d3cef4a661d70514dab57a8fd9ec12f99d04"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/c274d3cef4a661d70514dab57a8fd9ec12f99d04/research/hubbard-backflow/entry/no-stripes/square_144_P_60_15/state.npz"
   checkpoint_sha256: "88d8d4fdd0c61405096a3c9c987c026f46667411eeb1f366e37b179563252455"
   licence: "Apache-2.0"
 compute:
   hardware: "4-core Intel Xeon virtual machine, no GPU"
   gpu_hours: 0
-  cpu_core_hours: 40
+  cpu_core_hours: 60
   notes: "Rough estimate of training on this cell, the fits and measurement. Earlier states that the start goes back to, tests and discarded runs are not counted."
 paper: null
 date: "2026-12-30"

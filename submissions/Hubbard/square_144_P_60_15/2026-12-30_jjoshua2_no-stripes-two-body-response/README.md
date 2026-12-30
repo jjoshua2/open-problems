@@ -30,10 +30,11 @@ It needs g++ and numpy's wheel, whose OpenBLAS it links. If the state's folder i
 Verifier: jjoshua2/verifier 2.10.0 at 248067c, a fork of v1.14.3 with the warm-up of lattice runs restored.
 
 - First sampler, seed 2529072651: E/site -0.669926 ± 0.000048, 131,072 samples, status warn, 8.0 h (next to another run). Gates that do not pass: tails (warn: Hill tail index 2.81 (sqrt-n 2.81, 0.1% 3.02)).
-- The checks of our local energies pass (largest difference 7.2e-12).
+- Second sampler, seed 2599553717: E/site -0.669971 ± 0.000049, 131,072 samples, status warn, 7.0 h (next to another run). Gates that do not pass: tails (warn: Hill tail index 2.82 (sqrt-n 2.82, 0.1% 2.85)).
+- The checks of our local energies pass (largest difference 1.6e-11).
 - `logpsi-check` passes on 48 configurations against the engine's evaluation from scratch (largest difference 1.4e-14).
 - Our own sampler gave -0.66972(17) from 10,240 samples before these runs. Our forecast (F19 in `research/hubbard-backflow/FORECASTS.md`, committed before the training) called the stripe the more likely winner and was wrong.
-- Not run: `ed-gate` and a run of the unchanged upstream verifier. The second sampler (`score --second`) was started but has not finished, so this is not a verified pair.
+- Not run: `ed-gate` and a run of the unchanged upstream verifier.
 
 ## AI involvement
 

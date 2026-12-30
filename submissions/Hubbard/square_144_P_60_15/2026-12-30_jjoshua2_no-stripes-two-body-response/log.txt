@@ -24,6 +24,20 @@ Prepared by an AI system (Claude Opus 5.6 in Claude Code), not checked by a pers
 [score] 131072 samples, 482.5 min, E_total -96.469389, sigma_total 0.00687
 [score] research E/site -0.66992631 +- 4.8e-05, status warn, qualified True, 131072 samples, 8.04 h
 
+-- second --
+[score] Hubbard/square_144_P_60_15: second sampler: hop (graph distance <= 2) 0.50 + site exchange 0.50, 128 chains; budget 131072 samples; cap 12.0 h; seed 2599553717
+[score] burn-in 256/256 sweeps per chain, 58.8 min
+[score] local-energy check (block 0): max |dE| 0.00e+00, pass True, 1024 rows per call (too few rows for a larger batch)
+[score] 16384 samples, 121.0 min, E_total -96.515839, sigma_total 0.0248
+[score] 32768 samples, 176.5 min, E_total -96.510493, sigma_total 0.0157
+[score] 49152 samples, 232.1 min, E_total -96.496274, sigma_total 0.0144
+[score] 65536 samples, 286.4 min, E_total -96.492908, sigma_total 0.0104
+[score] 81920 samples, 334.4 min, E_total -96.492723, sigma_total 0.00985
+[score] 98304 samples, 363.9 min, E_total -96.485451, sigma_total 0.0098
+[score] 114688 samples, 392.9 min, E_total -96.479553, sigma_total 0.00993
+[score] 131072 samples, 420.7 min, E_total -96.475805, sigma_total 0.00699
+[score] research E/site -0.66997087 +- 4.9e-05, status warn, qualified True, 131072 samples, 7.01 h
+
 == logpsi-check ==
 {
  "n": 48,
