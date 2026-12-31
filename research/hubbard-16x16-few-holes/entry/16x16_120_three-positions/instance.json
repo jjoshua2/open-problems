@@ -1,0 +1,12 @@
+{
+ "model": "Hubbard",
+ "lattice": "square",
+ "n_sites": 256,
+ "boundary": "P",
+ "params": {
+  "Nf": 120,
+  "U": 8
+ },
+ "instance_id": "Hubbard/square_256_P_120_8",
+ "rows": []
+}
