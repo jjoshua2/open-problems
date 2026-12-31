@@ -15,7 +15,7 @@ baseline: #444 -31956.51 +- 0.16 uHa per electron (iterated backflow, one accele
 control: passed, state.py and the compiled engine agree within 4e-9 in log psi, every sign
 comparison: -0.28 +- 0.24 uHa per electron, 1.2 standard errors
 retry: not with this form at rs 30 and up, unless a pair with far more samples is affordable. A new kind of term would be a new idea
-outcome: no gain
+outcome: unresolved
 evidence: own sampling
 evaluator: own sampler along the drift with the compiled engine of qmbl-gas-rounds at 63ac82ad (strict double)
 artifacts: https://github.com/jjoshua2/open-problems/tree/c0d3bb89058d3d224e233e835230e91aeeeb20d4/research/heg2d-ladder/claude-rounds-69p30
@@ -35,4 +35,4 @@ pr: none
 
 **Decision.** The gate asked for 3 standard errors and this is 1.2, so no full runs and no entry. #444 stays the best state. The two energies come from different samplers and separate samples.
 
-**What it teaches.** The gain of the rounds form over iterated backflow with all spins alike: 57 electrons 22, 9, 2.7 and 1.2 at rs 5, 10, 20 and 30, and 69 electrons 9, 3.6, 1.0 and 0.3 at the same densities. It fades with rs and with size, so this form has nothing left to give at rs 30 and above in these cells.
+**What it teaches.** The gain of the rounds form over iterated backflow with all spins alike: 57 electrons 22, 9, 2.7 and 1.2 at rs 5, 10, 20 and 30, and 69 electrons 9, 3.6, 1.0 and 0.3 at the same densities. It fades with rs and with size, so expect little from this form at rs 30 and above in cells of this size.

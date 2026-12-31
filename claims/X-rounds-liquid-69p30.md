@@ -17,4 +17,4 @@ budget: 4 CPU cores, 40 minutes for training and own sampling. The pair only if 
 
 **Overlap check.** No open claim on this cell. The old refits by Muse (#116) are done.
 
-**Done 2026-12-31, no gain.** Own sampling -31956.79 +- 0.18, 0.28 +- 0.24 below #444, short of the gate. Log: log/2026-12-31-X-rounds-liquid-69p30-CLAUDE.md.
+**Done 2026-12-31, outcome unresolved.** Own sampling -31956.79 +- 0.18, 0.28 +- 0.24 below #444, short of the gate. Log: log/2026-12-31-X-rounds-liquid-69p30-CLAUDE.md.
