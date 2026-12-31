@@ -14,7 +14,7 @@ this page is an official measurement. QMBL accepts an entry of a new kind only w
 | Hydrogen solids (`Solid`) | 11 | 11 | draft [#39](https://github.com/jjoshua2/verifier/pull/39) | a full pair of a correlated state. A 16-atom determinant passes one |
 | Spin chains of 100 sites, 24-site Hubbard chain, 576-site kagome, 144-site triangular cylinder | 8 | 8 | draft [#40](https://github.com/jjoshua2/verifier/pull/40) | the row of the cylinder does not say how its ends are cut. Zigzag ends are assumed |
 | Atoms and molecules in a Gaussian basis | 30 | 30 | draft [#41](https://github.com/jjoshua2/verifier/pull/41) | a full pair of a sampled state on many orbitals |
-| Atoms and molecules with a pseudopotential | 146 | 146 | draft [#42](https://github.com/jjoshua2/verifier/pull/42) | a full pair of a correlated state. Determinants of carbon and water pass one. 14 rows include core polarization |
+| Atoms and molecules with a pseudopotential | 146 | 146 | draft [#42](https://github.com/jjoshua2/verifier/pull/42) | a full pair of a correlated state. Determinants of carbon and water pass one. 14 rows include core polarization. **For 13 of them a score and the listed energy cannot be compared**, see below |
 | Hydrogen chains in a large basis | 52 | 52 | draft [#43](https://github.com/jjoshua2/verifier/pull/43) | the largest, 50 atoms in cc-pV5Z, needs 4 to 6 hours on 4 cores for each set of orbitals, once |
 
 **Sum:** all 693 rows are accepted by the branches. They merge in the order #37 to #43. Research evidence, not official.
@@ -27,6 +27,9 @@ this page is an official measurement. QMBL accepts an entry of a new kind only w
   set of the family gives -76.06689.
 - Full CI is exact for the eight STO-3G atoms and ions and is below the listed Hartree-Fock value for B (-24.18926), Be (-14.40366) and C+ (-36.91165).
 
+- **13 rows with core polarization and more than one electron: listed energies and scores cannot be compared.** The source of the listed values displays
+  the term without the part that couples electrons, and the research verifier uses the whole term, which lies higher. They are two Hamiltonians, so a
+  gap or a record there means nothing. The rows are `_ecepp` of B, Be, C, N, O, F, LiH, BeH2, BH3, CH4, NH3, H2O and HF. The one-electron row, Li, is not affected.
 - **13 eCEPP CPP-on labels warrant convention review**: for `Atom/Be_q0_s0_none_ecepp`, the listed -1.01315 is about 1.1 millihartree below an exploratory full-field extrapolation, and close to the one-body-only result. The published displayed operators differ, but current rigorous bounds cannot exclude the listed energy. No reference value is proven wrong. See [independent convention audit](few-electrons/ecepp-convention-review.md) and the unchanged [few-electron numerical table](few-electrons/README.md).
 
 ## Plan for atoms and molecules
