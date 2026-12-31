@@ -1,0 +1,198 @@
+{
+ "instance_id": "HEG3D/bcc_64_P_64_0_125",
+ "state": "7cb4382da4f2ee68",
+ "sampler": "all-electron Gaussian Metropolis, 128 chains, 64 moves per sample, step tuned to acceptance 0.5 in burn-in",
+ "energy_total": -0.4006211956089606,
+ "sigma_total": 4.580694130929865e-06,
+ "energy_per_site": -0.006259706181390009,
+ "sigma_per_site": 7.157334579577914e-08,
+ "variance_total": 2.4748655113887887e-07,
+ "v_score": null,
+ "einf": null,
+ "dof": 64,
+ "status": "warn",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 128"
+  },
+  {
+   "name": "rhat",
+   "status": "warn",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0307"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 20273, tail 14742, IAT 5.34"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.02"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z +0.92, halves z +0.66, MSER cut 1.0% (z +1.49)"
+  },
+  {
+   "name": "tails",
+   "status": "warn",
+   "detail": "Hill tail index 1.14 (sqrt-n 1.71, 0.1% 1.14); below 2: variance infinite, sigma unreliable"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "warn",
+   "detail": "high-log|psi| chains 0.148 at +1.38, weight 2.37"
+  }
+ ],
+ "values": {
+  "e_rhat": 1.0051020369953756,
+  "e_rhat_bulk": 1.0051020369953756,
+  "e_rhat_folded": 1.0046650866142326,
+  "logabs_rhat": 1.0307109415151727,
+  "logabs_rhat_bulk": 1.0307109415151727,
+  "logabs_rhat_folded": 1.0094641846099583,
+  "ess_bulk": 20273.066967248615,
+  "ess_tail": 14742.415735859136,
+  "ess_raw": 12268.048662161602,
+  "iat": 5.342006850863983,
+  "tau_netket": 2.1710034254319917,
+  "sigma": 4.580694130929865e-06,
+  "sigma_iat": 4.491465382993629e-06,
+  "sigma_blocking": 4.4774715396026005e-06,
+  "sigma_chain_means": 4.580694130929865e-06,
+  "sigma_ratio_max_min": 1.0230537682739633,
+  "blocking_out_of_levels": false,
+  "geweke_z": 0.9155581033553452,
+  "halves_z": 0.6595172042563021,
+  "mser_cut_fraction": 0.00980392156862745,
+  "mser_cut_steps": 5,
+  "mser_cut_z": 1.4949519676323555,
+  "alpha": 1.137184760565734,
+  "alpha_sqrt_n": 1.7145216437806272,
+  "alpha_0p1pct": 1.137184760565734,
+  "trim_1e-4_shift_iid_sigma": 1.3544510600589985,
+  "acceptance_mean": 1.0,
+  "acceptance_chain_min": 1.0,
+  "acceptance_last_over_first": 1.0,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.1484375,
+  "high_chain_delta_logabs": 1.3845914190644066,
+  "mode_weight": 2.3669247846663213,
+  "logabs_chain_median_spread": 5.227933115708481
+ },
+ "n_chains": 128,
+ "n_steps": 512,
+ "n_samples": 65536,
+ "imag_max": 0.0,
+ "wall_s": 4010.724487066269,
+ "device": "TFRT_CPU_0",
+ "netket": null,
+ "jax": "0.8.3",
+ "seed": 6125,
+ "n_burn": 2000,
+ "record": {
+  "energy_total": -0.39955776,
+  "sigma_total": 1.92e-06,
+  "energy_per_site": -0.00624309,
+  "method": "VMC",
+  "bound_type": "variational",
+  "reference": "S. Azadi & N. D. Drummond, Low-density phase diagram of the three-dimensional electron gas, Phys. Rev. B 105, 245135 (2022), arXiv:2201.08743, doi:10.1103/PhysRevB.105.245135 (Supplemental Material)"
+ },
+ "margin_per_site": 1.6616181390009463e-05,
+ "z_vs_record": 214.10855914640482,
+ "beats_qmbl_bar": true,
+ "beats_project_bar": true,
+ "qmbl_record": {
+  "energy_per_site": -0.0062592,
+  "bound_type": "projected",
+  "method": "FN-DMC"
+ },
+ "below_references": [
+  {
+   "energy_per_site": -0.0062592,
+   "bound_type": "projected",
+   "method": "FN-DMC"
+  }
+ ],
+ "plausibility": "below a non-variational reference: second measurement with another sampler and local-energy implementation required",
+ "state_hash": "7cb4382da4f2ee68",
+ "physics_gates": [
+  {
+   "name": "madelung",
+   "value": 6.071532165918825e-18,
+   "pass": true,
+   "detail": "xi -0.00358371702272706 (kappa 0.00557056) vs hf.mjs formula -0.00358371702272706"
+  },
+  {
+   "name": "kinetic_paths",
+   "value": 6.999597743778674e-08,
+   "pass": true,
+   "mean_gap": 3.756976382773836e-09,
+   "mean_limit": 1.4580694130929864e-06,
+   "detail": "forward Laplacian vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 7.00e-08); mean 0.02841376 vs 0.02841376, gap 3.76e-09 (limit 1.46e-06: 0.1 of the error bar 4.58e-06)"
+  },
+  {
+   "name": "kinetic_estimators",
+   "value": 0.6377515027565286,
+   "pass": true,
+   "status": "pass",
+   "detail": "mean -1/2 (lap + grad^2) log psi 0.02799531 vs mean 1/2 |grad log psi|^2 0.02804224 (difference -4.69e-05 +- 7.36e-05)"
+  },
+  {
+   "name": "continuity",
+   "value": 2.603917081955842e-11,
+   "pass": true,
+   "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)"
+  },
+  {
+   "name": "gradient",
+   "value": 3.4015747945052555,
+   "pass": true,
+   "detail": "largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 201.5 bohr, times 201.5 bohr (max 1000)"
+  },
+  {
+   "name": "compression",
+   "value": 4.517915626520198,
+   "pass": true,
+   "detail": "B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 128 chains; largest B 4.52 (electron 0 to 11 x 0.5)"
+  },
+  {
+   "name": "repeat",
+   "value": 6.906801182091204e-15,
+   "pass": true,
+   "detail": "log|psi| of 864 samples asked again = the sampler's value (tol 1e-08)"
+  },
+  {
+   "name": "antisymmetry",
+   "value": 8.526512829121202e-14,
+   "pass": true,
+   "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (67 pairs)"
+  },
+  {
+   "name": "twist",
+   "value": 2.2737367544323206e-13,
+   "pass": true,
+   "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"
+  }
+ ],
+ "stop": "budget",
+ "step_bohr": 2.86557615045116,
+ "local_energy": "verifier Ewald (kappa 0.00557056) + kinetic by fwdlap (forward Laplacian)",
+ "variant": "first",
+ "moves": "all",
+ "budget_samples": 65536,
+ "qualified": true,
+ "__METRIC__": -0.006259706181390009,
+ "scorer": "qrec_verify.continuum v1.14.3",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "local_energy_note": "hand-written forward Laplacian; differs from the verifier by at most 2.58e-13 Ha on 12 samples"
+}

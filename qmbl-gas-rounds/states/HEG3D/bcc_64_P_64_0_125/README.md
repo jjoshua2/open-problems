@@ -1,6 +1,6 @@
 # 64 electrons, bcc, all spins alike, rs 125
 
-Prepared by an AI system (Claude) for jjoshua2, not checked by a person. Not an entry: no verifier run yet.
+Prepared by an AI system (Claude) for jjoshua2, not checked by a person. Not an entry: one run of the first sampler so far (`score1.json`), the second is still open.
 
 `params.npz` holds 527 trained numbers for `../../../state.py`. It was carried from `../bcc_64_P_64_0_100`, trained for 12 steps of 1,024 walkers in strict double, and given the ramp towards order. The [log on research-index](https://github.com/jjoshua2/open-problems/blob/research-index/log/2026-12-30-Q-21-CLAUDE.md) has the energies and checks.
 
@@ -12,3 +12,8 @@ Prepared by an AI system (Claude) for jjoshua2, not checked by a person. Not an 
     python fresh.py ramped.npz fresh1.npz --walkers 256 --plain 1500 --drift 400 --rounds 40 --seed 31
 
 SOURCE is the rs 100 `params.npz` with `p_` before each name and the instance as JSON text under `instance`.
+
+The remaining run, about 3.5 hours on 4 cores (estimate). It saves its blocks and resumes when the same command is repeated:
+
+    VERIFIER=checkout of quantum-many-body-leaderboard/verifier at 83528b6f
+    python score.py HEG3D/bcc_64_P_64_0_125.json params.npz 6126 score2.json 65536 second
