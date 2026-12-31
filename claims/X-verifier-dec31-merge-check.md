@@ -2,7 +2,7 @@
 item: X-verifier-dec31-merge-check
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-31T23:17Z
 branch: research-stable
 index_commit: 38e28cd075929d8ae3f352027a8105283f3618b3
@@ -16,3 +16,5 @@ budget: Up to six CPU hours for synthetic tests only. No submitted state, altere
 ---
 
 This scope covers the user-authorized merges of these PRs. The separate retrospective audit owns the broader release and record checks. The standalone recovery review owns its own fixtures. No HEG exchange or derivative changes here.
+
+**December 31.** [Decisions and controls](../log/2026-12-31-X-verifier-dec31-merge-check-Codex.md) and [evidence](../audit/verifier-dec31-merge-check/checks.json). The reviewed changes are on `research-stable` at `1bf0d6e6`. The shared pin and running jobs are unchanged.

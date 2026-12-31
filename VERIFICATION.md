@@ -12,11 +12,13 @@ Keep the exact starting revision for [interrupted and active pairs](#lattice-che
 See [December 30 release checks](log/2026-12-30-X-verifier-memory-recovery-Codex.md) for the memory change, restart, isolation and CLI results.
 See the [integration report](log/2026-12-29-X-verifier-six-pr-integration-Codex.md) and [runtime guide](verifier/RESEARCH.md).
 
-**December 31 review.** The [combined tests](log/2026-12-31-X-verifier-dec31-integration-Codex.md)
-cover pending changes and later merges in the fork. The bundle here still uses the pin above.
-Electron-gas recovery needs [#56](https://github.com/jjoshua2/verifier/pull/56) with
-[#52](https://github.com/jjoshua2/verifier/pull/52) to preserve the ordinary sampler after a kernel
-rejection and refuse changed residual-probe settings. This bundle has no gas restart support.
+**December 31 fork merges.** The [integration tests](log/2026-12-31-X-verifier-dec31-integration-Codex.md)
+and [recovery controls](log/2026-12-31-X-verifier-dec31-merge-check-Codex.md) cover the allocation retry, spin guide,
+electron-gas restart (#52, #56, #57) and boundary and claim fixes (#54) merged through
+[1bf0d6e6](https://github.com/jjoshua2/verifier/commit/1bf0d6e6b5d6f5199e79c405b09b2e8c24070403). The shared bundle above still lacks gas recovery.
+Keep each existing pair on its starting revision. Pending the [release audit](claims/X-verifier-dec31-release-audit.md),
+check the boundary phase for both spin species in mixed-spin gases independently and investigate
+any skipped large-basis chemistry kernel comparison before relying on the result.
 
 | Input | Default and checks |
 |---|---|

@@ -1,0 +1,364 @@
+{
+  "scope": "Synthetic diagnostics only",
+  "repository": "jjoshua2/verifier",
+  "base": "3962a3ac84a16ea6cb38d3e207d713fa1e31e740",
+  "local_test_commit": "453b2c0ee39b244030b77b5978bb6aed1bbed7f5",
+  "merged": "1bf0d6e6b5d6f5199e79c405b09b2e8c24070403",
+  "shared_git_tree": "8d4804c50168097cd3ff399a8723542f64dec4be",
+  "pulls": {
+    "32": {
+      "head": "ebe3db938ebb3f74213d48f4cf0104d44b7f7aa1",
+      "base_branch": "research-stable",
+      "merge": "4f58563a5720094d41bd26ce03ebbca66c1e19aa",
+      "merged_at": "2026-12-31T23:13:14Z",
+      "closed_at": "2026-12-31T23:13:14Z"
+    },
+    "33": {
+      "head": "8cd69713244b5232d5efcbae429c99291da54b96",
+      "base_branch": "research-stable",
+      "merge": "25ebb521c07391e10e94da2810c72e78149ee291",
+      "merged_at": "2026-12-31T23:13:16Z",
+      "closed_at": "2026-12-31T23:13:16Z"
+    },
+    "34": {
+      "head": "31c14041731815f7d79a9d093c18a636c790165b",
+      "base_branch": "research-stable",
+      "merge": "3962a3ac84a16ea6cb38d3e207d713fa1e31e740",
+      "merged_at": "2026-12-31T23:13:19Z",
+      "closed_at": "2026-12-31T23:13:19Z"
+    },
+    "35": {
+      "head": "0a8a0f4a44a242dcbe97575794301919c0f580f3",
+      "base_branch": "research-stable",
+      "merge": null,
+      "merged_at": null,
+      "closed_at": "2026-12-31T23:20:46Z"
+    },
+    "52": {
+      "head": "79eaf685715cd0c2c027a889f4e85dd57281c35d",
+      "base_branch": "research-stable",
+      "merge": "eb73a58d112d0a967d4b8e60d74fbed91a31517c",
+      "merged_at": "2026-12-31T23:18:35Z",
+      "closed_at": "2026-12-31T23:18:35Z"
+    },
+    "54": {
+      "head": "36d372009609dc5e8a5153479be01831f83fd508",
+      "base_branch": "research-stable",
+      "merge": "1bf0d6e6b5d6f5199e79c405b09b2e8c24070403",
+      "merged_at": "2026-12-31T23:19:30Z",
+      "closed_at": "2026-12-31T23:19:30Z"
+    },
+    "56": {
+      "head": "6380edd2467af0afe9f702e8c315fe4942dfa7db",
+      "base_branch": "hubbard-heg-checkpoint-20261231",
+      "merge": "79eaf685715cd0c2c027a889f4e85dd57281c35d",
+      "merged_at": "2026-12-31T23:17:09Z",
+      "closed_at": "2026-12-31T23:17:09Z"
+    },
+    "57": {
+      "head": "bd34cef2b3f8ed901bfe49738c22c7e049f1ff32",
+      "base_branch": "research-heg-restart-route-20261231",
+      "merge": "6380edd2467af0afe9f702e8c315fe4942dfa7db",
+      "merged_at": "2026-12-31T23:16:55Z",
+      "closed_at": "2026-12-31T23:16:55Z"
+    }
+  },
+  "supersedes_35": "d3aa178629a789778188767bf1e4b97fd041adb9",
+  "runtime": {
+    "machine": "x86_64",
+    "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "cores": 5,
+    "env": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "JAX_ENABLE_X64": "true",
+      "MKL_NUM_THREADS": "1"
+    }
+  },
+  "dependencies": {
+    "python": "3.12.16",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "netket": "3.23.0",
+    "jax": "0.8.3",
+    "jaxlib": "0.8.3",
+    "flax": "0.12.6",
+    "h5py": "3.16.0"
+  },
+  "pytest": "9.2.0",
+  "groups": {
+    "confirm54": {
+      "selectors": "tests/test_bosons.py::test_bosons_on_an_antiperiodic_ring tests/test_bosons.py::test_the_audit_asks_for_the_limit_on_a_site tests/test_pseudopotentials.py::test_no_claim_against_another_hamiltonian tests/test_bosons.py::test_every_instance tests/test_bosons.py::test_exact_diagonalisation_reaches_certified_energies tests/test_bosons.py::test_matrix_elements_of_both_codes",
+      "passed": 98,
+      "summary": "98 passed, 2 warnings in 49.12s",
+      "cases": [
+        "tests/test_bosons.py::test_bosons_on_an_antiperiodic_ring",
+        "tests/test_bosons.py::test_the_audit_asks_for_the_limit_on_a_site",
+        "tests/test_pseudopotentials.py::test_no_claim_against_another_hamiltonian[Atom/Be_q0_s0_none_ecepp-False]",
+        "tests/test_pseudopotentials.py::test_no_claim_against_another_hamiltonian[Atom/Be_q0_s0_none_eceppnocpp-True]",
+        "tests/test_pseudopotentials.py::test_no_claim_against_another_hamiltonian[Atom/Be_q0_s0_none-True]",
+        "tests/test_bosons.py::test_every_instance[square_100_P_b100_U16]",
+        "tests/test_bosons.py::test_every_instance[square_100_P_b100_U20]",
+        "tests/test_bosons.py::test_every_instance[square_144_P_b144_U16.8]",
+        "tests/test_bosons.py::test_every_instance[square_256_P_b256_U16.8]",
+        "tests/test_bosons.py::test_every_instance[square_400_P_b400_U16.8]",
+        "tests/test_bosons.py::test_every_instance[square_64_P_b64_U16.8]",
+        "tests/test_bosons.py::test_every_instance[square_64_P_b64_U17]",
+        "tests/test_bosons.py::test_every_instance[square_64_P_b64_U8.5]",
+        "tests/test_bosons.py::test_every_instance[chain_12_O_e4_w1_g1]",
+        "tests/test_bosons.py::test_every_instance[chain_12_P_e4_w1_g1]",
+        "tests/test_bosons.py::test_every_instance[chain_16_O_e4_w1_g1]",
+        "tests/test_bosons.py::test_every_instance[chain_16_P_e4_w1_g1]",
+        "tests/test_bosons.py::test_every_instance[chain_16_P_f1_w1_g1.41421]",
+        "tests/test_bosons.py::test_every_instance[chain_16_P_f1_w1_g1]",
+        "tests/test_bosons.py::test_every_instance[chain_24_O_e4_w1_g1]",
+        "tests/test_bosons.py::test_every_instance[chain_24_P_e4_w1_g1]",
+        "tests/test_bosons.py::test_every_instance[chain_30_P_f1_w0.5_g0.574456]",
+        "tests/test_bosons.py::test_every_instance[chain_30_P_f1_w0.5_g0.812404]",
+        "tests/test_bosons.py::test_every_instance[chain_30_P_f1_w0.5_g0.994987]",
+        "tests/test_bosons.py::test_every_instance[chain_30_P_f1_w0.5_g1.14891]",
+        "tests/test_bosons.py::test_every_instance[chain_30_P_f1_w0.5_g1.28452]",
+        "tests/test_bosons.py::test_every_instance[chain_30_P_f1_w0.5_g1.40712]",
+        "tests/test_bosons.py::test_every_instance[chain_30_P_f1_w0.5_g1.51987]",
+        "tests/test_bosons.py::test_every_instance[chain_30_P_f1_w0.5_g1.62481]",
+        "tests/test_bosons.py::test_every_instance[chain_30_P_f1_w0.5_g1.72337]",
+        "tests/test_bosons.py::test_every_instance[chain_32_P_f1_w1_g1.41421]",
+        "tests/test_bosons.py::test_every_instance[chain_32_P_f1_w1_g1]",
+        "tests/test_bosons.py::test_every_instance[chain_4_P_e4_w4_g2]",
+        "tests/test_bosons.py::test_every_instance[chain_4_P_f1_w0.5_g0.707107]",
+        "tests/test_bosons.py::test_every_instance[chain_4_P_f1_w0.5_g1.09545]",
+        "tests/test_bosons.py::test_every_instance[chain_4_P_f1_w0.5_g1]",
+        "tests/test_bosons.py::test_every_instance[chain_51_O_f25_w1_g0.5]",
+        "tests/test_bosons.py::test_every_instance[chain_51_O_f25_w1_g1.5]",
+        "tests/test_bosons.py::test_every_instance[chain_51_O_f25_w1_g2]",
+        "tests/test_bosons.py::test_every_instance[chain_60_O_e4_w1_g1]",
+        "tests/test_bosons.py::test_every_instance[chain_6_P_f1_w1_g1.41421]",
+        "tests/test_bosons.py::test_every_instance[chain_6_P_f1_w1_g1]",
+        "tests/test_bosons.py::test_every_instance[chain_32_A_e32_U0.025_w0.5_g0.353553]",
+        "tests/test_bosons.py::test_every_instance[chain_32_A_e32_U0.025_w0.5_g0.524404]",
+        "tests/test_bosons.py::test_every_instance[chain_32_A_e32_U0.025_w0.5_g0.612372]",
+        "tests/test_bosons.py::test_every_instance[chain_32_A_e32_U0.4_w0.5_g0.5]",
+        "tests/test_bosons.py::test_every_instance[chain_32_A_e32_U0.4_w0.5_g0.612372]",
+        "tests/test_bosons.py::test_every_instance[chain_32_A_e32_U0.8_w0.5_g0.591608]",
+        "tests/test_bosons.py::test_every_instance[chain_32_A_e32_U1.6_w0.5_g0.353553]",
+        "tests/test_bosons.py::test_every_instance[chain_32_A_e32_U1_w5_g2.23607]",
+        "tests/test_bosons.py::test_every_instance[chain_32_A_e32_U1_w5_g3.16228]",
+        "tests/test_bosons.py::test_every_instance[chain_32_A_e32_U1_w5_g4]",
+        "tests/test_bosons.py::test_every_instance[chain_32_A_e32_U2_w5_g3.16228]",
+        "tests/test_bosons.py::test_every_instance[chain_32_A_e32_U2_w5_g3.4641]",
+        "tests/test_bosons.py::test_every_instance[chain_32_A_e32_U4_w5_g3.87298]",
+        "tests/test_bosons.py::test_every_instance[chain_32_A_e32_U5_w5_g2.23607]",
+        "tests/test_bosons.py::test_every_instance[chain_32_O_e32_U0.025_w0.5_g0.353553]",
+        "tests/test_bosons.py::test_every_instance[chain_32_O_e32_U0.025_w0.5_g0.524404]",
+        "tests/test_bosons.py::test_every_instance[chain_32_O_e32_U0.025_w0.5_g0.612372]",
+        "tests/test_bosons.py::test_every_instance[chain_32_O_e32_U0.4_w0.5_g0.5]",
+        "tests/test_bosons.py::test_every_instance[chain_32_O_e32_U0.4_w0.5_g0.612372]",
+        "tests/test_bosons.py::test_every_instance[chain_32_O_e32_U0.8_w0.5_g0.591608]",
+        "tests/test_bosons.py::test_every_instance[chain_32_O_e32_U1.6_w0.5_g0.353553]",
+        "tests/test_bosons.py::test_every_instance[chain_32_O_e32_U1_w5_g2.23607]",
+        "tests/test_bosons.py::test_every_instance[chain_32_O_e32_U1_w5_g3.16228]",
+        "tests/test_bosons.py::test_every_instance[chain_32_O_e32_U1_w5_g4]",
+        "tests/test_bosons.py::test_every_instance[chain_32_O_e32_U2_w5_g3.16228]",
+        "tests/test_bosons.py::test_every_instance[chain_32_O_e32_U2_w5_g3.4641]",
+        "tests/test_bosons.py::test_every_instance[chain_32_O_e32_U4_w5_g3.87298]",
+        "tests/test_bosons.py::test_every_instance[chain_32_O_e32_U5_w5_g2.23607]",
+        "tests/test_bosons.py::test_every_instance[chain_504_A_e504_U0.025_w0.5_g0.353553]",
+        "tests/test_bosons.py::test_every_instance[chain_504_A_e504_U0.025_w0.5_g0.524404]",
+        "tests/test_bosons.py::test_every_instance[chain_504_A_e504_U0.025_w0.5_g0.612372]",
+        "tests/test_bosons.py::test_every_instance[chain_504_A_e504_U0.4_w0.5_g0.5]",
+        "tests/test_bosons.py::test_every_instance[chain_504_A_e504_U0.4_w0.5_g0.612372]",
+        "tests/test_bosons.py::test_every_instance[chain_504_A_e504_U0.8_w0.5_g0.591608]",
+        "tests/test_bosons.py::test_every_instance[chain_504_A_e504_U1.6_w0.5_g0.353553]",
+        "tests/test_bosons.py::test_every_instance[chain_504_A_e504_U1_w5_g2.23607]",
+        "tests/test_bosons.py::test_every_instance[chain_504_A_e504_U1_w5_g3.16228]",
+        "tests/test_bosons.py::test_every_instance[chain_504_A_e504_U1_w5_g4]",
+        "tests/test_bosons.py::test_every_instance[chain_504_A_e504_U2_w5_g3.16228]",
+        "tests/test_bosons.py::test_every_instance[chain_504_A_e504_U2_w5_g3.4641]",
+        "tests/test_bosons.py::test_every_instance[chain_504_A_e504_U4_w5_g3.87298]",
+        "tests/test_bosons.py::test_every_instance[chain_504_A_e504_U5_w5_g2.23607]",
+        "tests/test_bosons.py::test_every_instance[chain_8_O_e8_U8_w0.25_g0.5]",
+        "tests/test_bosons.py::test_exact_diagonalisation_reaches_certified_energies[Holstein/chain_4_P_f1_w0.5_g1--2.834349023519]",
+        "tests/test_bosons.py::test_exact_diagonalisation_reaches_certified_energies[Holstein/chain_6_P_f1_w1_g1--2.471477664238]",
+        "tests/test_bosons.py::test_matrix_elements_of_both_codes[Holstein/chain_3_P_f1_w1_g1.2-10]",
+        "tests/test_bosons.py::test_matrix_elements_of_both_codes[Holstein/chain_4_P_f2_w1_g0.8-7]",
+        "tests/test_bosons.py::test_matrix_elements_of_both_codes[Holstein/chain_4_A_f2_w1_g0.8-7]",
+        "tests/test_bosons.py::test_matrix_elements_of_both_codes[Holstein/chain_4_O_f3_w2_g1-7]",
+        "tests/test_bosons.py::test_matrix_elements_of_both_codes[Holstein/chain_3_P_e2_w2_g1-8]",
+        "tests/test_bosons.py::test_matrix_elements_of_both_codes[HubbardHolstein/chain_4_A_e4_U3_w2_g1-4]",
+        "tests/test_bosons.py::test_matrix_elements_of_both_codes[HubbardHolstein/chain_3_O_e3_U4_w1_g0.5-8]",
+        "tests/test_bosons.py::test_matrix_elements_of_both_codes[BoseHubbard/chain_5_P_b5_U3-None]",
+        "tests/test_bosons.py::test_matrix_elements_of_both_codes[BoseHubbard/square_9_P_b4_U8.5-None]",
+        "tests/test_bosons.py::test_matrix_elements_of_both_codes[BoseHubbard/chain_4_O_b6_U1-None]",
+        "tests/test_bosons.py::test_matrix_elements_of_both_codes[BoseHubbard/chain_4_A_b3_U2-None]"
+      ],
+      "warnings": [
+        "jax.core.mapped_aval is deprecated.",
+        "jax.core.unmapped_aval is deprecated."
+      ]
+    },
+    "confirm57": {
+      "selectors": "tests/test_heg_resume_integrity.py tests/test_heg_restart_route.py tests/test_heg_bands.py ../index/audit/verifier-dec31-integration/gas_boundaries.py",
+      "passed": 74,
+      "summary": "74 passed, 4 warnings in 317.95s (0:05:17)",
+      "cases": [
+        "tests/test_heg_resume_integrity.py::test_unchanged_on_bad_restore[refresh_attempted-None]",
+        "tests/test_heg_resume_integrity.py::test_unchanged_on_bad_restore[refresh_attempted--1]",
+        "tests/test_heg_resume_integrity.py::test_unchanged_on_bad_restore[refresh_attempted-nan]",
+        "tests/test_heg_resume_integrity.py::test_unchanged_on_bad_restore[refresh_attempted-1]",
+        "tests/test_heg_resume_integrity.py::test_unchanged_on_bad_restore[refresh_accepted-True]",
+        "tests/test_heg_resume_integrity.py::test_unchanged_on_bad_restore[refresh_accepted-1]",
+        "tests/test_heg_resume_integrity.py::test_unchanged_on_bad_restore[refresh_accepted--1]",
+        "tests/test_heg_resume_integrity.py::test_unchanged_on_bad_restore[completed-4.0]",
+        "tests/test_heg_resume_integrity.py::test_unchanged_on_bad_restore[rep_n-4.0]",
+        "tests/test_heg_resume_integrity.py::test_unchanged_on_bad_restore[done-0]",
+        "tests/test_heg_resume_integrity.py::test_unchanged_on_bad_restore[a.m_b.0-bad10]",
+        "tests/test_heg_resume_integrity.py::test_unchanged_on_bad_restore[a.e_b.0-bad11]",
+        "tests/test_heg_resume_integrity.py::test_unchanged_on_bad_restore[a.tl_b.0-bad12]",
+        "tests/test_heg_resume_integrity.py::test_unchanged_on_bad_restore[a.tg_b.0-bad13]",
+        "tests/test_heg_resume_integrity.py::test_unchanged_on_bad_restore[resumed_at-oops]",
+        "tests/test_heg_resume_integrity.py::test_unchanged_on_bad_restore[resumed_at-bad15]",
+        "tests/test_heg_resume_integrity.py::test_unchanged_on_bad_restore[resumed_at-bad16]",
+        "tests/test_heg_resume_integrity.py::test_unchanged_on_bad_restore[resumed_at-bad17]",
+        "tests/test_heg_resume_integrity.py::test_burn_endpoint_and_phase",
+        "tests/test_heg_resume_integrity.py::test_optional_accumulators_before_receipt[missing_check]",
+        "tests/test_heg_resume_integrity.py::test_optional_accumulators_before_receipt[missing_probe]",
+        "tests/test_heg_resume_integrity.py::test_optional_accumulators_before_receipt[wrong_count]",
+        "tests/test_heg_resume_integrity.py::test_optional_accumulators_before_receipt[bad_total]",
+        "tests/test_heg_resume_integrity.py::test_optional_accumulators_before_receipt[bad_check]",
+        "tests/test_heg_resume_integrity.py::test_optional_accumulators_before_receipt[zero_rows]",
+        "tests/test_heg_resume_integrity.py::test_optional_accumulators_before_receipt[nan_worst]",
+        "tests/test_heg_resume_integrity.py::test_optional_accumulators_before_receipt[refresh_count]",
+        "tests/test_heg_resume_integrity.py::test_optional_accumulators_before_receipt[None]",
+        "tests/test_heg_resume_integrity.py::test_early_disabled_probe_restarts",
+        "tests/test_heg_resume_integrity.py::test_initialized_disabled_probe[None]",
+        "tests/test_heg_resume_integrity.py::test_initialized_disabled_probe[nan]",
+        "tests/test_heg_resume_integrity.py::test_initialized_disabled_probe[shape]",
+        "tests/test_heg_resume_integrity.py::test_initialized_disabled_probe[missing_origin]",
+        "tests/test_heg_resume_integrity.py::test_initialized_disabled_probe[active]",
+        "tests/test_heg_resume_integrity.py::test_initialized_disabled_probe[empty]",
+        "tests/test_heg_restart_route.py::test_bad_stop_counts_are_refused[None-HEG2D]",
+        "tests/test_heg_restart_route.py::test_bad_stop_counts_are_refused[None-J1J2]",
+        "tests/test_heg_restart_route.py::test_bad_stop_counts_are_refused[1-HEG2D]",
+        "tests/test_heg_restart_route.py::test_bad_stop_counts_are_refused[1-J1J2]",
+        "tests/test_heg_restart_route.py::test_bad_stop_counts_are_refused[0.5-HEG2D]",
+        "tests/test_heg_restart_route.py::test_bad_stop_counts_are_refused[0.5-J1J2]",
+        "tests/test_heg_restart_route.py::test_bad_stop_counts_are_refused[True-HEG2D]",
+        "tests/test_heg_restart_route.py::test_bad_stop_counts_are_refused[True-J1J2]",
+        "tests/test_heg_restart_route.py::test_bad_stop_counts_are_refused[blocks4-HEG2D]",
+        "tests/test_heg_restart_route.py::test_bad_stop_counts_are_refused[blocks4-J1J2]",
+        "tests/test_heg_restart_route.py::test_bad_stop_counts_are_refused[-1-HEG2D]",
+        "tests/test_heg_restart_route.py::test_bad_stop_counts_are_refused[-1-J1J2]",
+        "tests/test_heg_restart_route.py::test_bad_stop_counts_are_refused[3-HEG2D]",
+        "tests/test_heg_restart_route.py::test_bad_stop_counts_are_refused[3-J1J2]",
+        "tests/test_heg_restart_route.py::test_kill_after_kernel_rejection",
+        "tests/test_heg_restart_route.py::test_invalid_save_is_unchanged[done-50]",
+        "tests/test_heg_restart_route.py::test_invalid_save_is_unchanged[done-101]",
+        "tests/test_heg_restart_route.py::test_invalid_save_is_unchanged[route-kernel other]",
+        "tests/test_heg_restart_route.py::test_invalid_save_is_unchanged[rep_n-2]",
+        "tests/test_heg_restart_route.py::test_invalid_save_is_unchanged[completed-3]",
+        "tests/test_heg_restart_route.py::test_invalid_save_is_unchanged[rep_worst-1.0]",
+        "tests/test_heg_restart_route.py::test_invalid_save_is_unchanged[a.rep_x-bad6]",
+        "tests/test_heg_restart_route.py::test_invalid_save_is_unchanged[a.prev-bad7]",
+        "tests/test_heg_restart_route.py::test_invalid_save_is_unchanged[a.e_b.0-bad8]",
+        "tests/test_heg_restart_route.py::test_stop_at_last_block_is_valid_only_for_gas",
+        "tests/test_heg_restart_route.py::test_residual_option_is_bound_before_loading[False-False]",
+        "tests/test_heg_restart_route.py::test_residual_option_is_bound_before_loading[False-True]",
+        "tests/test_heg_restart_route.py::test_residual_option_is_bound_before_loading[True-False]",
+        "tests/test_heg_restart_route.py::test_residual_option_is_bound_before_loading[True-True]",
+        "tests/test_heg_bands.py::test_all_reflections_and_spin_channels[2-21-0]",
+        "tests/test_heg_bands.py::test_all_reflections_and_spin_channels[2-3-4]",
+        "tests/test_heg_bands.py::test_all_reflections_and_spin_channels[3-7-7]",
+        "tests/test_heg_bands.py::test_all_reflections_and_spin_channels[3-0-4]",
+        "tests/test_heg_bands.py::test_chain_split_and_unequal_blocks",
+        "tests/test_heg_bands.py::test_unavailable_never_partial",
+        "tests/test_heg_bands.py::test_no_hidden_subsampling_and_large_shell_fallback",
+        "tests/test_heg_bands.py::test_default_and_opt_in_match",
+        "../index/audit/verifier-dec31-integration/gas_boundaries.py::test_many_stops[2-all-revrev]",
+        "../index/audit/verifier-dec31-integration/gas_boundaries.py::test_many_stops[3-one-fdpsi]"
+      ],
+      "warnings": [
+        "jax.core.TraceTag is deprecated.",
+        "jax.core.take_current_trace is deprecated.",
+        "jax.core.set_current_trace is deprecated.",
+        "jax.core.get_aval is deprecated; use jax.typeof instead."
+      ]
+    },
+    "compiled18": {
+      "selectors": "-s ../index/audit/verifier-dec31-merge-check/compiled_control.py",
+      "passed": 1,
+      "summary": "1 passed in 136.92s (0:02:16)",
+      "cases": [
+        "../index/audit/verifier-dec31-merge-check/compiled_control.py::test_production_and_last_block"
+      ],
+      "warnings": [],
+      "kernel_report": {
+        "worst": {
+          "log_abs": 6.394884621840902e-14,
+          "phase": 0.0,
+          "energy": 2.220446049250313e-15,
+          "t_lap": 7.216449660063518e-16,
+          "t_grad": 4.440892098500626e-16
+        },
+        "rows": {
+          "log_abs": 40,
+          "phase": 40,
+          "energy": 10,
+          "t_lap": 10,
+          "t_grad": 10
+        },
+        "spared": {},
+        "tolerances": {
+          "logpsi": 1e-07,
+          "atol": 1e-07,
+          "rtol": 1e-07
+        },
+        "loose": 0.001,
+        "start_rtol": 1e-06,
+        "problem": null,
+        "pass": true
+      }
+    }
+  },
+  "pair": {
+    "first_card_and_log_sha256": [
+      "ca70dfdcf315e8df0a39581f6b7b3a642146ba1ab151375ef28fd843d1269289",
+      "a0273f87034acbf6a52d283db12e780f595cd3835b030eadd2e69f64b8661f85"
+    ],
+    "returncodes": [
+      0,
+      0
+    ],
+    "first": {
+      "resumed_at": [],
+      "samples": 65536,
+      "status": "warn",
+      "untimed_sha256": "d1f41e2edd5ccc2a04be91f7cdbfb303bca881a750e2a72fb254b74506827d6c"
+    },
+    "second": {
+      "resumed_at": [
+        {
+          "burn": 4000,
+          "blocks": 1
+        }
+      ],
+      "samples": 65536,
+      "status": "warn",
+      "untimed_sha256": "3de24c0637e4e4f30c3ae1c1d429d060ccca64e2cd566642e35c8ec1f6b4f7d3"
+    }
+  },
+  "launcher": {
+    "passed": 7,
+    "output": ".Fetching fixture/only at b21101cbda5861463741fee91c91f376f52bb406\n..Impurity MPS research preview 4ec3ca28b0dee8b2ebb2116ff8f13e00b0ca1bba\n....\n----------------------------------------------------------------------\nRan 7 tests in 0.610s\n\nOK\n",
+    "isolated_pins": [
+      "research-stable 1bf0d6e6b5d6f5199e79c405b09b2e8c24070403",
+      "upstream 83528b6fd8fe40032b6ff8f5d33c30b8a3db42be",
+      "impurity-preview 4ec3ca28b0dee8b2ebb2116ff8f13e00b0ca1bba"
+    ]
+  },
+  "sha256": {
+    "pair_control.py": "68b2c5540b6571599645514e7d170e8c6827409506976d8740e0d9dfd2437c89",
+    "compiled_control.py": "3cd2c047a1ba4c024ad8a05e0bffcf98618c22f5295e3afc7edbf92bec69c82d",
+    "pair_evidence.json": "03f1934113b7a8bc5359455b17f5210cdc803eaecaca313210ca399967ec1d87",
+    "gas_boundaries.py": "d6c845354e079888f9d615d874bd4125b4563123b95ea3ffc0951fabf545a6d6"
+  }
+}
