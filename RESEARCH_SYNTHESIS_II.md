@@ -1928,3 +1928,7 @@ A stronger exact all-μ exclusion for N7/N9 follows from prior exact N6 lower an
 ## Partial phonon relaxation and finite magnetic ordering (December 31 UTC)
 
 AP504 same a,q,balanced tree with fixed beta2/5 half phonon shift improves rigorous full oscillator U by .763180896329t. Exact 81 mixed overlaps and AP wrap, no retuning. [Proof](research/certified-HH-AP504-dressed-seam/RESULT.md). HH O8 direct strict exact full Mz2 row positivity certifies lowest nonsinglet spin1, separated from higher spin by ≥.005t. No local repair or claim full first excitation. [Proof](research/certified-HH-O8-triplet-quintet-order/RESULT.md).
+
+## O8 full-oscillator charge plateau and derived atomic coverage (December 31 UTC)
+
+Independent exact lower floors and PH certify finite N8 plateau [1.5,2.5]t with ≥.554803442881t competing margin, Δadj≥2.109606885762t. [Proof](research/certified-HH-O8-charge-plateau/RESULT.md). Two previously uncovered open catalogue IDs Be and Li aug-cc-pCV5Z receive exact restriction corollaries from their prior all-electron continuum floors, explicit inherited proof keys, no new discovery. [Proof lineage](research/certified-atom-Be-Li-augccpcv5z-restriction/RESULT.md).

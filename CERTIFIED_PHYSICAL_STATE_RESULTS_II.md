@@ -1640,3 +1640,7 @@ Repulsive Hall–Post particle-removal bound and exact prior N6 lower imply L7=�
 ## Actual HH O8 U8: lowest nonsinglet excitation is spin 1 (December 31 UTC)
 
 Exact full oscillator Mz2 positivity and tail, fixed pure triplet comparison: S>=2 L−10.068526140711t, U(S1)−10.073526140711t, separation≥.005t. Direct all560560 exact rows independently passed; no local repair or first global excitation/unique triplet/phase claim. [Proof](research/certified-HH-O8-triplet-quintet-order/RESULT.md).
+
+## Actual HH O8 U8: finite half-filled grand-canonical plateau (December 31 UTC)
+
+All fixed charge electronic floors from full oscillator square, exact signed PH, independent 9705 positive rows. Every ground charge N8 throughout closed μ/t∈[1.5,2.5], competing margin≥.554803442881t; adjacent charge gap lower≥2.109606885762t. No exact endpoints, uniqueness, bulk phase or new energy score. [Proof](research/certified-HH-O8-charge-plateau/RESULT.md).

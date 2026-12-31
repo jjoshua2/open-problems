@@ -1,0 +1,1 @@
+Author full gzip checksum c6662cf2e28c0b1f573fe9d4e47f748e68d156b82d5a285b7face8560436773a. Extract separately, verify all FINAL.sha256 members. Local restore verified. Peer was read-only; independent comparison transcript separately recorded.

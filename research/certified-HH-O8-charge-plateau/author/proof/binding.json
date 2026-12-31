@@ -1,0 +1,19 @@
+{
+  "reservation": "4480dff340da834446430d9ba8c7fb1da7199422",
+  "audit": "8bda8d1ed08b274fb604ea37a2b52c673418131cbd4e7475d2753aa6a8f6335c",
+  "source_git": "e42abdcb54ce5d181de605346083d15165b73c1d",
+  "prior": {
+    "source.json": "e42abdcb54ce5d181de605346083d15165b73c1d",
+    "prior-upper-result.md": "8d1c3318aeab117e9559711f16e6992bcd858017",
+    "prior-upper-peer.md": "c39dce1b95333f69ae7f906bfb65f68c84149bfc"
+  },
+  "upper_exact": [
+    "-63562465369795959835972190",
+    "6090090453607933942362877"
+  ],
+  "upper_ticks": -10437031412585,
+  "mu_interval": [
+    "3/2",
+    "5/2"
+  ]
+}

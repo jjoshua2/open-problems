@@ -1,0 +1,132 @@
+{
+  "status": "PASS",
+  "mu": [
+    "3/2",
+    "5/2"
+  ],
+  "upper_ticks": -10437031412585,
+  "allrows": [
+    {
+      "N": 0,
+      "up": 0,
+      "dn": 0,
+      "dim": 1,
+      "hops": 0,
+      "lambda_ticks": 0,
+      "L_ticks": 0,
+      "mirrorN": 16,
+      "mirrorL_ticks": 32000000000000,
+      "margin_ticks": 22437031412585,
+      "minimum_row": 0
+    },
+    {
+      "N": 1,
+      "up": 1,
+      "dn": 0,
+      "dim": 8,
+      "hops": 14,
+      "lambda_ticks": -1879385241574,
+      "L_ticks": -2879385241574,
+      "mirrorN": 15,
+      "mirrorL_ticks": 25120614758426,
+      "margin_ticks": 18057646171011,
+      "minimum_row": 1
+    },
+    {
+      "N": 2,
+      "up": 1,
+      "dn": 1,
+      "dim": 64,
+      "hops": 224,
+      "lambda_ticks": -3481603074846,
+      "L_ticks": -5481603074846,
+      "mirrorN": 14,
+      "mirrorL_ticks": 18518396925154,
+      "margin_ticks": 13955428337739,
+      "minimum_row": 0
+    },
+    {
+      "N": 3,
+      "up": 2,
+      "dn": 1,
+      "dim": 224,
+      "hops": 1064,
+      "lambda_ticks": -4654960211279,
+      "L_ticks": -7654960211279,
+      "mirrorN": 13,
+      "mirrorL_ticks": 12345039788721,
+      "margin_ticks": 10282071201306,
+      "minimum_row": 8
+    },
+    {
+      "N": 4,
+      "up": 2,
+      "dn": 2,
+      "dim": 784,
+      "hops": 4704,
+      "lambda_ticks": -5413690201695,
+      "L_ticks": -9413690201695,
+      "mirrorN": 12,
+      "mirrorL_ticks": 6586309798305,
+      "margin_ticks": 7023341210890,
+      "minimum_row": 29
+    },
+    {
+      "N": 5,
+      "up": 3,
+      "dn": 2,
+      "dim": 1568,
+      "hops": 10584,
+      "lambda_ticks": -5581940409858,
+      "L_ticks": -10581940409858,
+      "mirrorN": 11,
+      "mirrorL_ticks": 1418059590142,
+      "margin_ticks": 4355091002727,
+      "minimum_row": 0
+    },
+    {
+      "N": 6,
+      "up": 3,
+      "dn": 3,
+      "dim": 3136,
+      "hops": 23520,
+      "lambda_ticks": -5301018031032,
+      "L_ticks": -11301018031032,
+      "mirrorN": 10,
+      "mirrorL_ticks": -3301018031032,
+      "margin_ticks": 2136013381553,
+      "minimum_row": 1
+    },
+    {
+      "N": 7,
+      "up": 4,
+      "dn": 3,
+      "dim": 3920,
+      "hops": 30380,
+      "lambda_ticks": -4382227969704,
+      "L_ticks": -11382227969704,
+      "mirrorN": 9,
+      "mirrorL_ticks": -7382227969704,
+      "margin_ticks": 554803442881,
+      "minimum_row": 0
+    }
+  ],
+  "min_margin": {
+    "N": 7,
+    "up": 4,
+    "dn": 3,
+    "dim": 3920,
+    "hops": 30380,
+    "lambda_ticks": -4382227969704,
+    "L_ticks": -11382227969704,
+    "mirrorN": 9,
+    "mirrorL_ticks": -7382227969704,
+    "margin_ticks": 554803442881,
+    "minimum_row": 0
+  },
+  "delta1_lower_ticks": 2109606885762,
+  "elapsed": 1.4823153349998393,
+  "min_available": 9033068544,
+  "maxrss": 59428864,
+  "scope": "finite grand-canonical all charges; every ground has N8 if strict"
+}

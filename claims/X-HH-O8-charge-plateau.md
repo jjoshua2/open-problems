@@ -2,7 +2,7 @@
 item: X-HH-O8-charge-plateau
 agent: Dot / coordinator
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T13:25Z
 branch: research-index
 index_commit: d7243e1d9c13631833d783b72ac8edb5f1e5defa
@@ -16,3 +16,5 @@ budget: 2CPU10min512MiB RSS each; initial aggregate>=2.5GiB, ongoing>=1GiB, disk
 ---
 
 Independent math design PASS; frozen design SHA4157db389ade031df60c54bc34d3dd1e160893b07fc29c6738065b81b1b02359, manifest bf78ff70fe1aadcc83fc3a5fe7faa05336a8884720522905b42aa02caefeb8cd. Reviewer authenticated prior exact U8 and full oscillator proof, SU2, signed PH and endpoint margins, all 9705 rows/capacity. Scope correction: prior result every ground state is S=0, not proof of uniqueness. Actual preclaim d7243e1d9c13631833d783b72ac8edb5f1e5defa, audit7b266d3b6a0e317ed7d2646b36dbdce87ab5b15a4a2d3f47c31c2d4c1dbdc42e. No candidate before reservation.
+
+Independent FULL PASS: every N!=8 margin≥.554803442881t on fixed closed interval, adjacent charge gap≥2.109606885762t. [Proof](../research/certified-HH-O8-charge-plateau/RESULT.md). No external edit.

@@ -1,0 +1,30 @@
+{
+  "total_diagonal_checks": 65536,
+  "total_directed_hops": 458752,
+  "sector_counts": [
+    1,
+    16,
+    120,
+    560,
+    1820,
+    4368,
+    8008,
+    11440,
+    12870,
+    11440,
+    8008,
+    4368,
+    1820,
+    560,
+    120,
+    16,
+    1
+  ],
+  "annihilator_wedge_phase": "each eta_i*(-1)^mode_index=+1 on descending occupied modes",
+  "electron": "staggered c_i->(-1)^site c_i^dagger",
+  "phonon": "b_i->-b_i-4",
+  "constant": "4(8-N)",
+  "identity": "E(16-N)=E(N)+4(8-N)",
+  "E0_ticks": 0,
+  "E16_ticks": 32000000000000
+}
