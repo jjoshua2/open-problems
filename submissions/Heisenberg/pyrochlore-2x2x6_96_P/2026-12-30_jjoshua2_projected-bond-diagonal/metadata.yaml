@@ -1,0 +1,25 @@
+system: "Projected pair state with bond and diagonal energy response"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Codex/ChatGPT"
+harness: "own scripts"
+instance: "Heisenberg/pyrochlore-2x2x6_96_P"
+energy_per_site: -0.4974700311643769
+sigma_per_site: 0.00001817775444191
+sigma_method: "chains"
+samples: 131072
+state:
+  framework: "c"
+  entry_point: "host.so"
+  build: "bash host.sh"
+  code_url: "https://github.com/jjoshua2/open-problems/tree/ee4945ef8b69ff0a2182422257a20f8c8c318b2f/research/pyrochlore-size-refit"
+  checkpoint_url: "https://raw.githubusercontent.com/jjoshua2/open-problems/ee4945ef8b69ff0a2182422257a20f8c8c318b2f/research/pyrochlore-size-refit/variance96.dat"
+  checkpoint_sha256: "6eb942b7967c9494c1f812ef9c098b1f09f05376f80abdd6254e21c65c6fbae9"
+  licence: "Apache-2.0"
+compute:
+  hardware: "Linux x86-64 CPU, g++ and OpenMP, 4 vCPUs for the research measurements"
+  gpu_hours: 0
+  cpu_core_hours: 6.2508
+  notes: "Approximate. 5.9812 allocated core-hours for two research measurements plus 970.36 CPU seconds of sampling for the fit, screen and confirmation. Excludes original host training, builds, diagnostic replays and the separate energy-only pair."
+date: "2026-12-30"
