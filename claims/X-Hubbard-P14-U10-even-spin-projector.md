@@ -2,7 +2,7 @@
 item: X-Hubbard-P14-U10-even-spin-projector
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T02:09Z
 branch: research-index
 index_commit: 0f2cfe4e8de77e70841eae46768075d5a61619f2
@@ -16,3 +16,5 @@ budget: 2CPU15min1.5GiB, first actual spectral/Gram/overlap row guard forecasts,
 ---
 
 Frozen design4828de9fead129c980ffcbb1688a1025a30b86dbb02911b8afc5c253df9be7f9, peer PASS7db5a0c403d5e8207b324c720e8d8afe8d368536880de47c7d41eefbe9442f99. Actual preclaim0f2cfe4e8de77e70841eae46768075d5a61619f2 audit2b1075aa0fe4ab26ca601d30c632a31025ed00f503971cea84d03c4ab9d81df6 clean/no untouched or blind overlap. No external edit.
+
+Independent structural guard failure confirmed; no eigensolve or scientific comparison. [Evidence](../research/certified-Hubbard-P14-U10-even-spin-projector-guard/RESULT.md). Distinct mirror-average algebra may be claimed separately after review. No external edit.

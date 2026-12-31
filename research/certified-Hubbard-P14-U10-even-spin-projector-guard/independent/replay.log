@@ -1,0 +1,70 @@
+{
+  "q": {
+    "mismatch_ordered": 8456,
+    "mismatch_unordered": 4228,
+    "first_index": 2,
+    "swapped_index": 2002,
+    "masks": [
+      15,
+      27
+    ],
+    "rank": [
+      0,
+      2
+    ],
+    "values": [
+      9045670,
+      9045669
+    ],
+    "max_abs_difference": 1
+  },
+  "X": {
+    "mismatch_ordered": 100072,
+    "mismatch_unordered": 50036,
+    "first_index": 1,
+    "swapped_index": 1001,
+    "masks": [
+      15,
+      23
+    ],
+    "rank": [
+      0,
+      1
+    ],
+    "values": [
+      -22695218,
+      -22695217
+    ],
+    "max_abs_difference": 30
+  },
+  "lambda_symmetry": {
+    "mismatch_ordered": 103040
+  },
+  "d_tables": {
+    "adaptive": {
+      "labels": 73,
+      "mismatches": 0
+    },
+    "correlated": {
+      "labels": 73,
+      "mismatches": 0
+    },
+    "A": {
+      "labels": 73,
+      "mismatches": 0
+    },
+    "B": {
+      "labels": 73,
+      "mismatches": 0
+    }
+  },
+  "candidate_files_exist": {
+    "proposal.log": false,
+    "proposals.json": false,
+    "estimates.json": false,
+    "vectors.i64": false,
+    "factors-i64le.bin": false,
+    "J-full.i64": false,
+    "overlap.tsv": false
+  }
+}

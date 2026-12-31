@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/11ceae138d77/hubbard_p14_u10_even_spin_projector_author/symmetry.py", line 5, in <module>
+    assert np.array_equal(q,q.T) and np.array_equal(X,X.T)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,1 @@
+single_spin_edges 6160 single_spin_seam 440 signed_covariance 86240 spectator_reps 73 short 3 long 70 all_translation_q 2004002 physical_hops 12332320 physical_seams 880880
