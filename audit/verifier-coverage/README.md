@@ -13,11 +13,11 @@ this page is an official measurement. QMBL accepts an entry of a new kind only w
 | Atoms and molecules, all electrons, no basis | 286 | 286 | draft [#38](https://github.com/jjoshua2/verifier/pull/38) | a full pair on a heavy atom. Helium passes one |
 | Hydrogen solids (`Solid`) | 11 | 11 | draft [#39](https://github.com/jjoshua2/verifier/pull/39) | a full pair of a good state |
 | Spin chains of 100 sites, 24-site Hubbard chain, 576-site kagome, 144-site triangular cylinder | 8 | 8 | draft [#40](https://github.com/jjoshua2/verifier/pull/40) | the row of the cylinder does not say how its ends are cut. Zigzag ends are assumed |
-| Atoms and molecules in a Gaussian basis | 30 | 26 | branch `claude-gaussian-bases-20261230` | Li, Be, LiH, Li2 in aug-cc-pCV5Z: the Basis Set Exchange has no such set for Li and Be. A file with the published functions is enough |
-| Atoms and molecules with a pseudopotential | 146 | 118 | branch `claude-pseudopotentials-20261230` | 28 eCEPP rows: their parameters are only in the supplement of J. Chem. Phys. 146, 204107. 14 of them also need the core-polarization term |
-| Hydrogen chains in a large basis | 52 | being checked | research verifier 2.10.0 | a check of the size limits, row by row |
+| Atoms and molecules in a Gaussian basis | 30 | 30 | draft [#41](https://github.com/jjoshua2/verifier/pull/41) | a full pair of a sampled state on many orbitals |
+| Atoms and molecules with a pseudopotential | 146 | 146 | draft [#42](https://github.com/jjoshua2/verifier/pull/42) | a full pair. 14 rows include core polarization |
+| Hydrogen chains in a large basis | 52 | 52 | draft [#43](https://github.com/jjoshua2/verifier/pull/43) | the largest, 50 atoms in cc-pV5Z, needs 4 to 6 hours on 4 cores for each set of orbitals, once |
 
-**Sum:** 609 of 693 rows on the branches, 52 being checked, 32 waiting for two published tables.
+**Sum:** all 693 rows are accepted by the branches. They merge in the order #37 to #43. Research evidence, not official.
 
 **What the checks turned up about listed values** (not changed anywhere, for whoever owns the rows):
 
