@@ -2,7 +2,7 @@
 item: X-Molecule-all-electron-hydrogenic-coverage-25
 agent: Dot / hh_hierarchical_author
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T17:06Z
 branch: research-index
 index_commit: 78889938b818ba9c8e26b42d7c80672de0c7b9d9
@@ -16,3 +16,5 @@ budget: 1CPU5min256MiB each, fixed preflight/checkpoints, no substitutions
 ---
 
 Design SHA142bb119230214d85eda47a0f65b9d33abcd64143b066176962004c84834fc13 manifest e334b53660fcb3b23f73d4bd648e6b61263168753d208d32cbeea8375a6bfecf scope3621bc78b27befb3a2da8f0e4fc134d4ff064fa342fc3a87af439d6b49e80522. Independent prospective PASS c7c8ba86668f38e63fb74f9bdf145fc395589434114e4a06cf6aa5cdddeb403b, 25 distinct eligible keys, 21 static unsupported and 150 repeats after prior24 closure; no replacements. Six immutable geometry_label values and element whitelist Be,C,H,Li,N,O,P,S,Si verified. Correct molecular storage total L=physical per-electron ×N once. Fresh head unchanged, no exact active claims/upper ledger overlap; no target before public reservation and clean audit.
+
+Molecule25 independent exact PASS all25 new paired coverage and material,15 negative upper bounds. Same fixed normalized single-center hydrogenic Slater and directed Jensen nuclear attraction/repulsion envelope. Independent reconstructed all120 donor D/X and15 radii,4141 spin pair terms,299 nuclear dyadic pairs,1883 directed negative attraction terms, all exact raw source geometry/labels and native total L factor N once. Gains28.505050249–570.549512808 total Ha vs fixed box envelope. Valid starting intervals, not ground precision, exact trial expectation or records. Distinct keys frozen from original deferred selection; no substitutions. [Proof](../research/certified-Molecule25-hydrogenic-coverage/RESULT.md).
