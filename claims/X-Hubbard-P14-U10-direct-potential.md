@@ -2,7 +2,7 @@
 item: X-Hubbard-P14-U10-direct-potential
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T01:56Z
 branch: research-index
 index_commit: ed8613d74fbc14fab6db103df04056e7f79ee865
@@ -16,3 +16,5 @@ budget: 2CPU15min1.5GiB cumulative, >=1GiB available, scratch<=1GiB, BLAS1; firs
 ---
 
 Frozen design 1eaced431f99aba7bad5b2e9ad57611d3b9bf314a479adafe1c028bbf4248f89, independent review PASS d9316eddf850673fc4e1b6016d3f67101b733a93ab0fccc60754a4b04f1b6771. Preclaim actual ed8613d74fbc14fab6db103df04056e7f79ee865 audit6698ff82c12ea2fae74cc55c1ab5bcf0e766e758b4490ff5c4743789960bb933 clean; no untouched/blind overlap. No external edit.
+
+Independent complete exact validation PASS, strict/material NONWIN; candidate weaker .0057201385498046875t. Prior bound retained. [Evidence](../research/certified-Hubbard-P14-U10-direct-potential/RESULT.md). No retry or external edit.
