@@ -3702,3 +3702,13 @@ Independent exact PASS on four fixed all-electron neutral molecular geometries; 
 | Molecule/C6H8O-s22n17_q0_s0_none | 110151012253/13000000000 | 110151012253/250000000 | Exact normalized hydrogenic Slater trial, donor37 directed envelope | Fixed box 1794329347353/1000000000 total; broad, no binding | [Proof](research/certified-Molecule-tier2-hydrogenic-coverage/RESULT.md) |
 | Molecule/C10H8-g5c0a57_q0_s0_none | 5026950869/800000000 | 85458164773/200000000 | Exact normalized hydrogenic Slater trial, donor37 directed envelope | Fixed box 747694317477/250000000 total; broad, no binding | [Proof](research/certified-Molecule-tier2-hydrogenic-coverage/RESULT.md) |
 | Molecule/CCl4-g7491a7_q0_s0_none | 172602753591/14800000000 | 172602753591/200000000 | Exact normalized hydrogenic Slater trial, donor37 directed envelope | Fixed box 683637668881/200000000 total; broad, no binding | [Proof](research/certified-Molecule-tier2-hydrogenic-coverage/RESULT.md) |
+
+## Molecule Tier3: fixed donor58 hydrogenic baseline (December 31 UTC)
+
+Independent exact PASS final three original all-electron neutral molecular sources; accepted donor58, 18,290 spin pairs,877 nuclear pairs,7836 signed remote terms. Width shrank 47.69–52.66% versus matched box, all positive broad initial upper envelopes, not binding or chemical precision.
+
+| Actual instance | Physical per-electron upper | Storage total upper | Certificate | Comparator | Proof |
+|---|---:|---:|---|---|---|
+| Molecule/C12H12O2-s22n22_q0_s0_none | 293664800031/25000000000 | 293664800031/250000000 | Exact normalized hydrogenic Slater trial, donor58 directed envelope | Fixed box 766264689219/125000000 total; broad, no binding | [Proof](research/certified-Molecule-tier3-hydrogenic-coverage/RESULT.md) |
+| Molecule/C8H8N4O4-s22n13_q0_s0_none | 395378292531/29000000000 | 395378292531/250000000 | Exact normalized hydrogenic Slater trial, donor58 directed envelope | Fixed box 8266470373041/1000000000 total; broad, no binding | [Proof](research/certified-Molecule-tier3-hydrogenic-coverage/RESULT.md) |
+| Molecule/C8H8N4O4-s22n5_q0_s0_none | 1462663414259/116000000000 | 1462663414259/1000000000 | Exact normalized hydrogenic Slater trial, donor58 directed envelope | Fixed box 4068640805833/500000000 total; broad, no binding | [Proof](research/certified-Molecule-tier3-hydrogenic-coverage/RESULT.md) |
