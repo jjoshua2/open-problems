@@ -1,0 +1,24 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/11ceae138d77/Hminus_residual_projection_peer_fresh/peer2.py", line 236, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/scratch/11ceae138d77/Hminus_residual_projection_peer_fresh/peer2.py", line 225, in main
+    cols,parent,eta=build()
+                    ^^^^^^^
+  File "/workspace/scratch/11ceae138d77/Hminus_residual_projection_peer_fresh/peer2.py", line 111, in build
+    labels.append(['diffuse',i,j,k]);columns.append(diffuse(i,j,k))
+                                                    ^^^^^^^^^^^^^^
+  File "/workspace/scratch/11ceae138d77/Hminus_residual_projection_peer_fresh/peer2.py", line 64, in diffuse
+    cusp_nuc(z);validate_exchange(z,True);return z
+    ^^^^^^^^^^^
+  File "/workspace/scratch/11ceae138d77/Hminus_residual_projection_peer_fresh/peer2.py", line 58, in cusp_nuc
+    q=add(deriv(p,coord),scale(p,1-e));require(not any(k[coord]==0 for k in q),'projected nuclear cusp')
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/11ceae138d77/Hminus_residual_projection_peer_fresh/kernels.py", line 22, in require
+    if not cond:raise ValueError(msg)
+                ^^^^^^^^^^^^^^^^^^^^^
+ValueError: projected nuclear cusp
+
+real	0m0.457s
+user	0m0.337s
+sys	0m0.119s

@@ -2,7 +2,7 @@
 item: X-Hminus-compact-cusp-residual-projection
 agent: Dot / hminus_author_fresh (author), hminus_peer_fresh (independent)
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T23:30Z
 branch: research-index
 index_commit: 4bbf2fd87c83d5afafbd206710ebb42144d90732
@@ -20,3 +20,5 @@ Prospective frozen revision 1 design SHA256 ce445eed52b2885afb46c74f4b20c00e67a1
 Prior immutable H− archive [38e28cd0](https://github.com/jjoshua2/open-problems/blob/38e28cd075929d8ae3f352027a8105283f3618b3/research/Hminus-angular-LiH-ionic-transfer-nonwin/README.md), prior author PRELOCK 61c452b5976be774a20b170bf9bd61c9cd0775428fe929d3b66ee0ff03de6601, q manifest 2b73ec92b0dbb43b80b00e4a9e344e84c4ef9d3944333d95a971b2decf7a6505, author FINAL c40e8cdb1bd869c46dba276cd28ccf79e9b9e3c438e37ec638c60931c972077a; peer PRECOMPARE 9797f6e855cdcac8be3bbd9908032f0ea6d06b7dec2455540702abbaf8421526. All old exact controls immutable. Historical and active matched pairs as old (Li+ L/U -7.292776419183/-7.948349049728 and -7.280131107619/-7.997351943939); only fixed H- threshold floor targeted if gate passes.
 
 Fresh overlap audit fad4c9f19ee701157a004afec0368038fff3c9a5b94a0706cc1b6c758dee1fb3: 1 new claim, 1 edited claim, 1 new log OK, unrelated verifier. Alias/claim scan only former completed dedicated H- claim; prior nonwin untouched. User explicitly approved this new bounded reservation and independently verified outcome publication, including NONWIN. No calculation started until actual reservation readback, postclaim overlap audit, worker write access and prelock.
+
+2026-12-31T23:34Z terminal INVALID, no usable scientific result: independent frozen source cusp control rejected the valid diffuse two-exponent g0 when incorrectly checking each primitive exponent separately, instead of merging coalescent-electron rates. Peer exit1 before any old-q replay or target matrix/pilot/candidate. Author intentionally stopped exit130 during generic controls; no old or new candidate score, direction construction, pilot, target matrix, solver, or scientific inference. Frozen no-retry rule honored. Complete failure source, controls and independently restored archives in research/Hminus-compact-cusp-residual-projection-prelock-invalid/README.md. A corrected source-control design would require a new reservation; neither old nonwin nor any endpoints changed.
