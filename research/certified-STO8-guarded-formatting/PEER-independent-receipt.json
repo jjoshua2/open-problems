@@ -1,0 +1,263 @@
+{
+  "source_authentication": "official tree blob IDs + recovered source metadata; raw fetch independently attempted 404",
+  "rows": [
+    {
+      "id": "Atom/Be_q0_s0_sto3g",
+      "source_blob": "39553f5fbcde86e3f8945ef9a05fed759f99a62f",
+      "scope": {
+        "element": "Be",
+        "Z": 4,
+        "charge": 0,
+        "N_up": 2,
+        "N_dn": 2,
+        "basis": "STO-3G"
+      },
+      "reported_L": "-1440365510806967/100000000000000",
+      "reported_U": "-1440365510806767/100000000000000",
+      "old_registry_L": "-1440365510806967/100000000000000",
+      "guarded_L": "-1440365510807067/100000000000000",
+      "guarded_U": "-1440365510806667/100000000000000",
+      "width": "1/250000000000",
+      "binary32_hex": "c166755f",
+      "binary32_exact": "-15103327/1048576",
+      "midpoint_margins": [
+        "5388179799/12800000000000000",
+        "6818800251/12800000000000000"
+      ],
+      "dets": 100,
+      "determinant_pair_difference_count": {
+        "0": 100,
+        "1": 1200,
+        "2": 4200,
+        "3": 4500
+      },
+      "no_prior_strict_overlap": true
+    },
+    {
+      "id": "Atom/B_q0_s1_sto3g",
+      "source_blob": "53ba64705ef146f395aa679293c5196b82c76b28",
+      "scope": {
+        "element": "B",
+        "Z": 5,
+        "charge": 0,
+        "N_up": 3,
+        "N_dn": 2,
+        "basis": "STO-3G"
+      },
+      "reported_L": "-2418926491710237/100000000000000",
+      "reported_U": "-604731622927509/25000000000000",
+      "old_registry_L": "-2418926491710237/100000000000000",
+      "guarded_L": "-2418926491710337/100000000000000",
+      "guarded_U": "-151182905731871/6250000000000",
+      "width": "401/100000000000000",
+      "binary32_hex": "c1c1839d",
+      "binary32_exact": "-12682141/524288",
+      "midpoint_margins": [
+        "2137960307/6400000000000000",
+        "10069045279/6400000000000000"
+      ],
+      "dets": 100,
+      "determinant_pair_difference_count": {
+        "0": 100,
+        "1": 1200,
+        "2": 4200,
+        "3": 4500
+      },
+      "no_prior_strict_overlap": true
+    },
+    {
+      "id": "Atom/C_q0_s2_sto3g",
+      "source_blob": "b6fab8d5f3b030842448a0e407cb12567c76b9ae",
+      "scope": {
+        "element": "C",
+        "Z": 6,
+        "charge": 0,
+        "N_up": 4,
+        "N_dn": 2,
+        "basis": "STO-3G"
+      },
+      "reported_L": "-744374671012769/20000000000000",
+      "reported_U": "-744374671012729/20000000000000",
+      "old_registry_L": "-744374671012769/20000000000000",
+      "guarded_L": "-744374671012789/20000000000000",
+      "guarded_U": "-744374671012709/20000000000000",
+      "width": "1/250000000000",
+      "binary32_hex": "c214dffc",
+      "binary32_exact": "-2439167/65536",
+      "midpoint_margins": [
+        "1982668877/640000000000000",
+        "458734813/640000000000000"
+      ],
+      "dets": 50,
+      "determinant_pair_difference_count": {
+        "0": 50,
+        "1": 500,
+        "2": 1350,
+        "3": 600
+      },
+      "no_prior_strict_overlap": true
+    },
+    {
+      "id": "Atom/C_q1_s1_sto3g",
+      "source_blob": "8be8ff8eca996c41c95b5298bf378e14a291c977",
+      "scope": {
+        "element": "C",
+        "Z": 6,
+        "charge": 1,
+        "N_up": 3,
+        "N_dn": 2,
+        "basis": "STO-3G"
+      },
+      "reported_L": "-3691165385874331/100000000000000",
+      "reported_U": "-3691165385874127/100000000000000",
+      "old_registry_L": "-3691165385874331/100000000000000",
+      "guarded_L": "-3691165385874431/100000000000000",
+      "guarded_U": "-3691165385874027/100000000000000",
+      "width": "101/25000000000000",
+      "binary32_hex": "c213a589",
+      "binary32_exact": "-9676169/262144",
+      "midpoint_margins": [
+        "11118815083/3200000000000000",
+        "1088203239/3200000000000000"
+      ],
+      "dets": 100,
+      "determinant_pair_difference_count": {
+        "0": 100,
+        "1": 1200,
+        "2": 4200,
+        "3": 4500
+      },
+      "no_prior_strict_overlap": true
+    },
+    {
+      "id": "Atom/N_q0_s3_sto3g",
+      "source_blob": "5f82f05c1a14d767f35dd1e791f64ac1f52e8264",
+      "scope": {
+        "element": "N",
+        "Z": 7,
+        "charge": 0,
+        "N_up": 5,
+        "N_dn": 2,
+        "basis": "STO-3G"
+      },
+      "reported_L": "-1074380203251919/20000000000000",
+      "reported_U": "-1342975254064849/25000000000000",
+      "old_registry_L": "-1074380203251919/20000000000000",
+      "guarded_L": "-1074380203251939/20000000000000",
+      "guarded_U": "-167871906758103/3125000000000",
+      "width": "399/100000000000000",
+      "binary32_hex": "c256e044",
+      "binary32_exact": "-3520529/65536",
+      "midpoint_margins": [
+        "732266077/640000000000000",
+        "8545688097/3200000000000000"
+      ],
+      "dets": 10,
+      "determinant_pair_difference_count": {
+        "0": 10,
+        "1": 60,
+        "2": 30,
+        "3": 0
+      },
+      "no_prior_strict_overlap": true
+    },
+    {
+      "id": "Atom/O_q0_s2_sto3g",
+      "source_blob": "b5f31dda1594caac2ad69f9fc4efbecaf4df10ab",
+      "scope": {
+        "element": "O",
+        "Z": 8,
+        "charge": 0,
+        "N_up": 5,
+        "N_dn": 3,
+        "basis": "STO-3G"
+      },
+      "reported_L": "-1845103755831447/25000000000000",
+      "reported_U": "-7380415023325589/100000000000000",
+      "old_registry_L": "-1845103755831447/25000000000000",
+      "guarded_L": "-115318984739467/1562500000000",
+      "guarded_U": "-7380415023325489/100000000000000",
+      "width": "399/100000000000000",
+      "binary32_hex": "c2939bba",
+      "binary32_exact": "-4836829/65536",
+      "midpoint_margins": [
+        "11238113917/1600000000000000",
+        "968910949/1600000000000000"
+      ],
+      "dets": 10,
+      "determinant_pair_difference_count": {
+        "0": 10,
+        "1": 60,
+        "2": 30,
+        "3": 0
+      },
+      "no_prior_strict_overlap": true
+    },
+    {
+      "id": "Atom/F_q0_s1_sto3g",
+      "source_blob": "6a67d92580c78b6aed8624cd05af32a21565875a",
+      "scope": {
+        "element": "F",
+        "Z": 9,
+        "charge": 0,
+        "N_up": 5,
+        "N_dn": 4,
+        "basis": "STO-3G"
+      },
+      "reported_L": "-4899325247936897/50000000000000",
+      "reported_U": "-1959730099174719/20000000000000",
+      "old_registry_L": "-4899325247936897/50000000000000",
+      "guarded_L": "-4899325247936947/50000000000000",
+      "guarded_U": "-1959730099174699/20000000000000",
+      "width": "399/100000000000000",
+      "binary32_hex": "c2c3f917",
+      "binary32_exact": "-12843287/131072",
+      "midpoint_margins": [
+        "3931252071/1600000000000000",
+        "1655154559/320000000000000"
+      ],
+      "dets": 5,
+      "determinant_pair_difference_count": {
+        "0": 5,
+        "1": 20,
+        "2": 0,
+        "3": 0
+      },
+      "no_prior_strict_overlap": true
+    },
+    {
+      "id": "Atom/Ne_q0_s0_sto3g",
+      "source_blob": "c993cac62f8d765cef7555bcbcd6e70d0dd4c51c",
+      "scope": {
+        "element": "Ne",
+        "Z": 10,
+        "charge": 0,
+        "N_up": 5,
+        "N_dn": 5,
+        "basis": "STO-3G"
+      },
+      "reported_L": "-316511312492017/2500000000000",
+      "reported_U": "-79127828123003/625000000000",
+      "old_registry_L": "-316511312492017/2500000000000",
+      "guarded_L": "-633022624984039/5000000000000",
+      "guarded_U": "-633022624984019/5000000000000",
+      "width": "1/250000000000",
+      "binary32_hex": "c2fd3584",
+      "binary32_exact": "-4148577/32768",
+      "midpoint_margins": [
+        "487349629/320000000000000",
+        "1954055341/320000000000000"
+      ],
+      "dets": 1,
+      "determinant_pair_difference_count": {
+        "0": 1,
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "no_prior_strict_overlap": true
+    }
+  ],
+  "prior_all_binary32_count": 47,
+  "no_new_eigensolve": true
+}

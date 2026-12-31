@@ -174,14 +174,14 @@ Independent replay: all proofs were run again from an exported copy; logs in [`r
 | QDot2D/harmonic_2_O_1_1_w0.166667 | 0.66666666666666 Ha, total | 0.66666666666666 | QD | ready, meets the upper bound |
 | QDot2D/harmonic_2_O_1_1_w0.25 | 0.93014057982889 Ha, total | 0.93014057982889 | QD | ready, meets the upper bound |
 | QDot2D/harmonic_2_O_1_1_w0.28 | 1.02164401360051 Ha, total | 1.02164401360051 | QD | ready, meets the upper bound |
-| Atom/Be_q0_s0_sto3g | -14.40365510806967 Ha, total | -14.40365510806967 | STO | ready, meets the upper bound |
-| Atom/B_q0_s1_sto3g | -24.18926491710237 Ha, total | -24.18926491710237 | STO | ready, meets the upper bound |
-| Atom/C_q0_s2_sto3g | -37.21873355063845 Ha, total | -37.21873355063845 | STO | ready, meets the upper bound |
-| Atom/C_q1_s1_sto3g | -36.91165385874331 Ha, total | -36.91165385874331 | STO | ready, meets the upper bound |
-| Atom/N_q0_s3_sto3g | -53.71901016259595 Ha, total | -53.71901016259595 | STO | ready, meets the upper bound |
-| Atom/O_q0_s2_sto3g | -73.80415023325788 Ha, total | -73.80415023325788 | STO | ready, meets the upper bound |
-| Atom/F_q0_s1_sto3g | -97.98650495873794 Ha, total | -97.98650495873794 | STO | ready, meets the upper bound |
-| Atom/Ne_q0_s0_sto3g | -126.6045249968068 Ha, total | -126.6045249968068 | STO | ready, meets the upper bound |
+| Atom/Be_q0_s0_sto3g | -14.40365510806967 Ha, total | -14.40365510806967 | STO | CONDITIONAL: nearest 16-significant-digit display is not an outward bound; superseded by STO8-GUARDED |
+| Atom/B_q0_s1_sto3g | -24.18926491710237 Ha, total | -24.18926491710237 | STO | CONDITIONAL: nearest 16-significant-digit display is not an outward bound; superseded by STO8-GUARDED |
+| Atom/C_q0_s2_sto3g | -37.21873355063845 Ha, total | -37.21873355063845 | STO | CONDITIONAL: nearest 16-significant-digit display is not an outward bound; superseded by STO8-GUARDED |
+| Atom/C_q1_s1_sto3g | -36.91165385874331 Ha, total | -36.91165385874331 | STO | CONDITIONAL: nearest 16-significant-digit display is not an outward bound; superseded by STO8-GUARDED |
+| Atom/N_q0_s3_sto3g | -53.71901016259595 Ha, total | -53.71901016259595 | STO | CONDITIONAL: nearest 16-significant-digit display is not an outward bound; superseded by STO8-GUARDED |
+| Atom/O_q0_s2_sto3g | -73.80415023325788 Ha, total | -73.80415023325788 | STO | CONDITIONAL: nearest 16-significant-digit display is not an outward bound; superseded by STO8-GUARDED |
+| Atom/F_q0_s1_sto3g | -97.98650495873794 Ha, total | -97.98650495873794 | STO | CONDITIONAL: nearest 16-significant-digit display is not an outward bound; superseded by STO8-GUARDED |
+| Atom/Ne_q0_s0_sto3g | -126.6045249968068 Ha, total | -126.6045249968068 | STO | CONDITIONAL: nearest 16-significant-digit display is not an outward bound; superseded by STO8-GUARDED |
 | Holstein/chain_4_P_f1_w0.5_g0.707107 | -2.3921588152 t, total | -2.3921588152 | HOL | ready, double precision with allowance |
 | Holstein/chain_4_P_f1_w0.5_g1 | -2.8343490236 t, total | -2.8343490236 | HOL | ready, double precision with allowance |
 | Holstein/chain_4_P_f1_w0.5_g1.09545 | -3.0431017534 t, total | -3.0431017534 | HOL | ready, double precision with allowance |
@@ -9649,3 +9649,18 @@ Independent full continuum mathematically checked Li scalar Stuttgart singular C
 | QMBL instance | Certified physical lower | QMBL storage total lower | Key | Status |
 |---|---:|---:|---|---|
 | Atom/Li_q0_s1_none_stu | -0.196036701133 Ha | -0.196036701133 | LI-STU-32X-SINGULAR-ORIGIN | ready; independently exact full scalar STU continuum all angular and exterior; strict unique FP32 |
+
+## STO8-GUARDED: retrospective historical display correction (December 31 UTC)
+
+Retrospective mathematical audit of eight existing finite STO-3G atomic full determinant sector proofs, not a new numerical calculation. Original code and identical archived result/replay blob authenticated; precision40 interval endpoints printed with nearest 16 significant digits. Exact ±10^-12 Ha guard dominates worst formatting/conversion, both endpoints outward; all eight intervals uniquely round to binary32 (width 3.99–4.04e-12 Ha). Full fixed literal N_up,N_dn finite five-orbital space; not continuum, no extra total-S or spin ordering claim. Source metadata and pinned official tree IDs match archived convention, but fresh raw official source body authentication unavailable; no new full original eigensolve, record or external submission. Old unguarded nearest displays preserved as conditional history and excluded from strict best. Correction uses same historic proof and independent archived replay; independent static code, CAR and exact rounding audit, no duplicate discovery. For future external submission reauthenticate raw source and replay full original interval proof. [Proof](research/certified-STO8-guarded-formatting/RESULT.md).
+
+| QMBL instance | Certified lower | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Atom/Be_q0_s0_sto3g | -14.40365510807067 Ha, total | -14.40365510807067 | STO8-GUARDED | ready, guarded historic finite-basis interval, independent retrospective audit; source metadata/tree matched |
+| Atom/B_q0_s1_sto3g | -24.18926491710337 Ha, total | -24.18926491710337 | STO8-GUARDED | ready, guarded historic finite-basis interval, independent retrospective audit; source metadata/tree matched |
+| Atom/C_q0_s2_sto3g | -37.21873355063945 Ha, total | -37.21873355063945 | STO8-GUARDED | ready, guarded historic finite-basis interval, independent retrospective audit; source metadata/tree matched |
+| Atom/C_q1_s1_sto3g | -36.91165385874431 Ha, total | -36.91165385874431 | STO8-GUARDED | ready, guarded historic finite-basis interval, independent retrospective audit; source metadata/tree matched |
+| Atom/N_q0_s3_sto3g | -53.71901016259695 Ha, total | -53.71901016259695 | STO8-GUARDED | ready, guarded historic finite-basis interval, independent retrospective audit; source metadata/tree matched |
+| Atom/O_q0_s2_sto3g | -73.80415023325888 Ha, total | -73.80415023325888 | STO8-GUARDED | ready, guarded historic finite-basis interval, independent retrospective audit; source metadata/tree matched |
+| Atom/F_q0_s1_sto3g | -97.98650495873894 Ha, total | -97.98650495873894 | STO8-GUARDED | ready, guarded historic finite-basis interval, independent retrospective audit; source metadata/tree matched |
+| Atom/Ne_q0_s0_sto3g | -126.6045249968078 Ha, total | -126.6045249968078 | STO8-GUARDED | ready, guarded historic finite-basis interval, independent retrospective audit; source metadata/tree matched |

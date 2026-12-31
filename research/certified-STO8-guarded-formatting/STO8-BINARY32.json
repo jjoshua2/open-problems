@@ -1,0 +1,58 @@
+[
+  {
+    "instance": "Atom/Be_q0_s0_sto3g",
+    "binary32_hex": "c166755f",
+    "exact_bin": "-15103327/1048576",
+    "exact_width": "1/250000000000",
+    "previous_census_bin_overlap": false
+  },
+  {
+    "instance": "Atom/B_q0_s1_sto3g",
+    "binary32_hex": "c1c1839d",
+    "exact_bin": "-12682141/524288",
+    "exact_width": "401/100000000000000",
+    "previous_census_bin_overlap": false
+  },
+  {
+    "instance": "Atom/C_q0_s2_sto3g",
+    "binary32_hex": "c214dffc",
+    "exact_bin": "-2439167/65536",
+    "exact_width": "1/250000000000",
+    "previous_census_bin_overlap": false
+  },
+  {
+    "instance": "Atom/C_q1_s1_sto3g",
+    "binary32_hex": "c213a589",
+    "exact_bin": "-9676169/262144",
+    "exact_width": "101/25000000000000",
+    "previous_census_bin_overlap": false
+  },
+  {
+    "instance": "Atom/N_q0_s3_sto3g",
+    "binary32_hex": "c256e044",
+    "exact_bin": "-3520529/65536",
+    "exact_width": "399/100000000000000",
+    "previous_census_bin_overlap": false
+  },
+  {
+    "instance": "Atom/O_q0_s2_sto3g",
+    "binary32_hex": "c2939bba",
+    "exact_bin": "-4836829/65536",
+    "exact_width": "399/100000000000000",
+    "previous_census_bin_overlap": false
+  },
+  {
+    "instance": "Atom/F_q0_s1_sto3g",
+    "binary32_hex": "c2c3f917",
+    "exact_bin": "-12843287/131072",
+    "exact_width": "399/100000000000000",
+    "previous_census_bin_overlap": false
+  },
+  {
+    "instance": "Atom/Ne_q0_s0_sto3g",
+    "binary32_hex": "c2fd3584",
+    "exact_bin": "-4148577/32768",
+    "exact_width": "1/250000000000",
+    "previous_census_bin_overlap": false
+  }
+]

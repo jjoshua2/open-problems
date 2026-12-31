@@ -1,0 +1,162 @@
+[
+  {
+    "instance": "Atom/Be_q0_s0_sto3g",
+    "source_blob": "39553f5fbcde86e3f8945ef9a05fed759f99a62f",
+    "scope": {
+      "element": "Be",
+      "Z": 4,
+      "charge": 0,
+      "N_up": 2,
+      "N_dn": 2,
+      "basis": "STO-3G"
+    },
+    "reported_L": "-14.40365510806967",
+    "reported_U": "-14.40365510806767",
+    "guarded_L": "-14.40365510807067",
+    "guarded_U": "-14.40365510806667",
+    "scale": "total atomic Ha (one site)",
+    "historical_proof_commit": "f35704a5112d7a7295f76b84851bd9cad778d885",
+    "code_blob": "a8f125c016d0e2b35d9e1be87e1656bfa70d0ec0",
+    "results_and_replay_blob": "e37fae7e09ef985b3edade4784928cf0dc40948f"
+  },
+  {
+    "instance": "Atom/B_q0_s1_sto3g",
+    "source_blob": "53ba64705ef146f395aa679293c5196b82c76b28",
+    "scope": {
+      "element": "B",
+      "Z": 5,
+      "charge": 0,
+      "N_up": 3,
+      "N_dn": 2,
+      "basis": "STO-3G"
+    },
+    "reported_L": "-24.18926491710237",
+    "reported_U": "-24.18926491710036",
+    "guarded_L": "-24.18926491710337",
+    "guarded_U": "-24.18926491709936",
+    "scale": "total atomic Ha (one site)",
+    "historical_proof_commit": "f35704a5112d7a7295f76b84851bd9cad778d885",
+    "code_blob": "a8f125c016d0e2b35d9e1be87e1656bfa70d0ec0",
+    "results_and_replay_blob": "e37fae7e09ef985b3edade4784928cf0dc40948f"
+  },
+  {
+    "instance": "Atom/C_q0_s2_sto3g",
+    "source_blob": "b6fab8d5f3b030842448a0e407cb12567c76b9ae",
+    "scope": {
+      "element": "C",
+      "Z": 6,
+      "charge": 0,
+      "N_up": 4,
+      "N_dn": 2,
+      "basis": "STO-3G"
+    },
+    "reported_L": "-37.21873355063845",
+    "reported_U": "-37.21873355063645",
+    "guarded_L": "-37.21873355063945",
+    "guarded_U": "-37.21873355063545",
+    "scale": "total atomic Ha (one site)",
+    "historical_proof_commit": "f35704a5112d7a7295f76b84851bd9cad778d885",
+    "code_blob": "a8f125c016d0e2b35d9e1be87e1656bfa70d0ec0",
+    "results_and_replay_blob": "e37fae7e09ef985b3edade4784928cf0dc40948f"
+  },
+  {
+    "instance": "Atom/C_q1_s1_sto3g",
+    "source_blob": "8be8ff8eca996c41c95b5298bf378e14a291c977",
+    "scope": {
+      "element": "C",
+      "Z": 6,
+      "charge": 1,
+      "N_up": 3,
+      "N_dn": 2,
+      "basis": "STO-3G"
+    },
+    "reported_L": "-36.91165385874331",
+    "reported_U": "-36.91165385874127",
+    "guarded_L": "-36.91165385874431",
+    "guarded_U": "-36.91165385874027",
+    "scale": "total atomic Ha (one site)",
+    "historical_proof_commit": "f35704a5112d7a7295f76b84851bd9cad778d885",
+    "code_blob": "a8f125c016d0e2b35d9e1be87e1656bfa70d0ec0",
+    "results_and_replay_blob": "e37fae7e09ef985b3edade4784928cf0dc40948f"
+  },
+  {
+    "instance": "Atom/N_q0_s3_sto3g",
+    "source_blob": "5f82f05c1a14d767f35dd1e791f64ac1f52e8264",
+    "scope": {
+      "element": "N",
+      "Z": 7,
+      "charge": 0,
+      "N_up": 5,
+      "N_dn": 2,
+      "basis": "STO-3G"
+    },
+    "reported_L": "-53.71901016259595",
+    "reported_U": "-53.71901016259396",
+    "guarded_L": "-53.71901016259695",
+    "guarded_U": "-53.71901016259296",
+    "scale": "total atomic Ha (one site)",
+    "historical_proof_commit": "f35704a5112d7a7295f76b84851bd9cad778d885",
+    "code_blob": "a8f125c016d0e2b35d9e1be87e1656bfa70d0ec0",
+    "results_and_replay_blob": "e37fae7e09ef985b3edade4784928cf0dc40948f"
+  },
+  {
+    "instance": "Atom/O_q0_s2_sto3g",
+    "source_blob": "b5f31dda1594caac2ad69f9fc4efbecaf4df10ab",
+    "scope": {
+      "element": "O",
+      "Z": 8,
+      "charge": 0,
+      "N_up": 5,
+      "N_dn": 3,
+      "basis": "STO-3G"
+    },
+    "reported_L": "-73.80415023325788",
+    "reported_U": "-73.80415023325589",
+    "guarded_L": "-73.80415023325888",
+    "guarded_U": "-73.80415023325489",
+    "scale": "total atomic Ha (one site)",
+    "historical_proof_commit": "f35704a5112d7a7295f76b84851bd9cad778d885",
+    "code_blob": "a8f125c016d0e2b35d9e1be87e1656bfa70d0ec0",
+    "results_and_replay_blob": "e37fae7e09ef985b3edade4784928cf0dc40948f"
+  },
+  {
+    "instance": "Atom/F_q0_s1_sto3g",
+    "source_blob": "6a67d92580c78b6aed8624cd05af32a21565875a",
+    "scope": {
+      "element": "F",
+      "Z": 9,
+      "charge": 0,
+      "N_up": 5,
+      "N_dn": 4,
+      "basis": "STO-3G"
+    },
+    "reported_L": "-97.98650495873794",
+    "reported_U": "-97.98650495873595",
+    "guarded_L": "-97.98650495873894",
+    "guarded_U": "-97.98650495873495",
+    "scale": "total atomic Ha (one site)",
+    "historical_proof_commit": "f35704a5112d7a7295f76b84851bd9cad778d885",
+    "code_blob": "a8f125c016d0e2b35d9e1be87e1656bfa70d0ec0",
+    "results_and_replay_blob": "e37fae7e09ef985b3edade4784928cf0dc40948f"
+  },
+  {
+    "instance": "Atom/Ne_q0_s0_sto3g",
+    "source_blob": "c993cac62f8d765cef7555bcbcd6e70d0dd4c51c",
+    "scope": {
+      "element": "Ne",
+      "Z": 10,
+      "charge": 0,
+      "N_up": 5,
+      "N_dn": 5,
+      "basis": "STO-3G"
+    },
+    "reported_L": "-126.6045249968068",
+    "reported_U": "-126.6045249968048",
+    "guarded_L": "-126.6045249968078",
+    "guarded_U": "-126.6045249968038",
+    "scale": "total atomic Ha (one site)",
+    "historical_proof_commit": "f35704a5112d7a7295f76b84851bd9cad778d885",
+    "code_blob": "a8f125c016d0e2b35d9e1be87e1656bfa70d0ec0",
+    "results_and_replay_blob": "e37fae7e09ef985b3edade4784928cf0dc40948f"
+  }
+]
