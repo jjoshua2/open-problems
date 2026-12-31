@@ -17,7 +17,7 @@ control: same literal source and immutable A/B/F
 comparison: full baseline replay; grouped screen diagnostic; final raw checker stopped by resource forecast
 retry: separate resource-only claim proposed, no rerun of this claim
 outcome: unresolved
-evidence: partial exact checks only
+evidence: diagnostic
 evaluator: exact full infinite oscillator positive witness, mandatory final replay incomplete
 artifacts: research/holmstein-P30-g162481-frozen-threshold-resource-nonwin/RESULT.md
 commit: frozen author archive ebc58463fd5ba8362ba1bacec55385bef1b2101825b1e71d3fc5bd99fc818499
