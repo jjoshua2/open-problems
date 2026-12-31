@@ -1,0 +1,8 @@
+# Direct integer Schur root versus bisection — independent retrospective calibration
+Both existing certified g1.40712 and g1.51987 M40/M46 witnesses were re-run under preregistered AB/BA order. Both independently implemented direct roots, original bisection, reconstructed complete raw rows, charges, full infinite tails and adjacent failures match the two earlier certified endpoints exactly. All 12 old/final raw streams byte-identical across four implementations, 30,765 boundary caps, 32,844 exterior Q caps and all 85 historical screen receipts matched. No new energy, improved endpoint or new physics.
+| Inclusive selection | Bisection A wall / CPU | Direct root B wall / CPU |
+|---|---:|---:|
+| Author total two sources | 3.345 / 3.335 s | 3.457 / 3.442 s |
+| Independent total two sources | 2.655 / 2.640 s | 1.668 / 1.667 s |
+Common full raw checks dominated 84.7% of author whole wall and 90.2% of peer whole wall. Direct root is exact and algebraically removes binary search, but one mixed retrospective timing does not establish an actionable end-to-end speedup; optimizing repeated raw-row replay is better motivated.
+Complete preserved evidence is reconstructed from the compact payload and explicitly pinned previously published byte-identical archive members; see RECONSTRUCT.md, BUNDLE.sha256, original_inventory.json and RESTORE-CHECK.log. All 279 original files (280,929,017 bytes) restored with exact file hashes, sizes and modes; author FINAL f2f49929153194873da7b40be2ee8f04c96651db686ad9fd4f81f7e8a93b8c08, independent FINAL eb0eef75a2ccf1ca447a6c2c8734d02236ae74ffa5c903332fc92b22c4dc2129. No raw proof relaxation or extra fit.

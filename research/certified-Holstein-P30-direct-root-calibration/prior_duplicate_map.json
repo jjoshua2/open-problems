@@ -1,0 +1,389 @@
+[
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_g140712_window_strict_peer_final/F.raw",
+    "bytes": 9774072,
+    "mode": 420,
+    "path": "schur_integer_root_P30_retrospective_author/140712/base/F.raw",
+    "sha256": "01e62d6e6a4525f40f3971331d1c36fdc3ccc7aa91364c6513598e15b986924b",
+    "source": "fixed140712"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_g140712_window_strict_peer_final/charges.bin",
+    "bytes": 551368,
+    "mode": 420,
+    "path": "schur_integer_root_P30_retrospective_author/140712/base/charges.bin",
+    "sha256": "e0a4e2eaa3db71640b7e80ce4ac3e8c143745a02da764cd152c542f873229ab7",
+    "source": "fixed140712"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_g140712_window_strict_peer_final/outside_rows.json",
+    "bytes": 846130,
+    "mode": 420,
+    "path": "schur_integer_root_P30_retrospective_author/140712/base/outside_rows.json",
+    "sha256": "7f40211bc034c967456561a383de3a2d052f08c45784b150c48208b2c6fdede4",
+    "source": "fixed140712"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_g140712_window_strict_peer_final/rows.bin",
+    "bytes": 9774072,
+    "mode": 420,
+    "path": "schur_integer_root_P30_retrospective_author/140712/base/rows.bin",
+    "sha256": "5489f42ed63c59c31fde45353e73fd76e334a4c5c776432563bd8b8b6da81ead",
+    "source": "fixed140712"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_g140712_window_strict_peer_final/F.raw",
+    "bytes": 9774072,
+    "mode": 420,
+    "path": "schur_integer_root_P30_retrospective_author/140712/final/F.raw",
+    "sha256": "01e62d6e6a4525f40f3971331d1c36fdc3ccc7aa91364c6513598e15b986924b",
+    "source": "fixed140712"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_frozen_threshold_tightening_author/140712/final/charges.bin",
+    "bytes": 551368,
+    "mode": 420,
+    "path": "schur_integer_root_P30_retrospective_author/140712/final/charges.bin",
+    "sha256": "1f5ff4474b64f02951007c45b0980f1e374a94d4f08d6b297ba675d892e7b5d5",
+    "source": "strongest"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_frozen_threshold_tightening_author/140712/final/outside_rows.json",
+    "bytes": 827499,
+    "mode": 420,
+    "path": "schur_integer_root_P30_retrospective_author/140712/final/outside_rows.json",
+    "sha256": "2fff13ed8987346252b2ad88c1df546ecff5fd0c1ddba88a8ed2195cab7d5d6f",
+    "source": "strongest"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_frozen_threshold_tightening_author/140712/final/rows.bin",
+    "bytes": 9774072,
+    "mode": 420,
+    "path": "schur_integer_root_P30_retrospective_author/140712/final/rows.bin",
+    "sha256": "4bced89810be7508aa87e6b929505e0c0b206a899d823973e215cf43afe75510",
+    "source": "strongest"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_frozen_threshold_tightening_author/140712/final_check",
+    "bytes": 63200,
+    "mode": 493,
+    "path": "schur_integer_root_P30_retrospective_author/140712/final_check",
+    "sha256": "9119e10abe0099d24d1a5d0556503a7675d5630c997ca7e1f3f2acccad7657e4",
+    "source": "strongest"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_frozen_threshold_tightening_author/140712/groups.json",
+    "bytes": 4086818,
+    "mode": 420,
+    "path": "schur_integer_root_P30_retrospective_author/140712/groups.json",
+    "sha256": "65496b4e234f0fd432dcf6fbe765d2a52ee6143ffa74841e5136f9b512ba1dd7",
+    "source": "strongest"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_frozen_threshold_tightening_author/140712/old",
+    "bytes": 62984,
+    "mode": 493,
+    "path": "schur_integer_root_P30_retrospective_author/140712/old",
+    "sha256": "4b281ff0b190f1364c862065f83ca24e530e1db5aa8f0b55ec2cb6d76f6d7973",
+    "source": "strongest"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_g151987_window_strict_author/F.raw",
+    "bytes": 18792480,
+    "mode": 420,
+    "path": "schur_integer_root_P30_retrospective_author/151987/base/F.raw",
+    "sha256": "5b7c00f6c742020cd586f87ada9b6d85ddb3c8be88504bf0a3ce86240fab197e",
+    "source": "fixed151987"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_g151987_window_strict_author/charges.bin",
+    "bytes": 830584,
+    "mode": 420,
+    "path": "schur_integer_root_P30_retrospective_author/151987/base/charges.bin",
+    "sha256": "fe8688e9739def1b97f4f60aeabf0b90a91b6028c0de1b610fbcf0f114147876",
+    "source": "fixed151987"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_g151987_window_strict_author/outside_rows.json",
+    "bytes": 1232793,
+    "mode": 420,
+    "path": "schur_integer_root_P30_retrospective_author/151987/base/outside_rows.json",
+    "sha256": "111df3ab7138b22cfae6e52bde170881cc30466dfce6a70464932a8395c62b9e",
+    "source": "fixed151987"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_g151987_window_strict_author/rows.bin",
+    "bytes": 18792480,
+    "mode": 420,
+    "path": "schur_integer_root_P30_retrospective_author/151987/base/rows.bin",
+    "sha256": "ff4d4214977c090a6228843d5ee5af94f61a8cb9dfeb1b2b3215fa708c5dd7b0",
+    "source": "fixed151987"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_g151987_window_strict_author/F.raw",
+    "bytes": 18792480,
+    "mode": 420,
+    "path": "schur_integer_root_P30_retrospective_author/151987/final/F.raw",
+    "sha256": "5b7c00f6c742020cd586f87ada9b6d85ddb3c8be88504bf0a3ce86240fab197e",
+    "source": "fixed151987"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_frozen_threshold_tightening_author/151987/final/charges.bin",
+    "bytes": 830584,
+    "mode": 420,
+    "path": "schur_integer_root_P30_retrospective_author/151987/final/charges.bin",
+    "sha256": "5980f0737d10b071f043ac3e669eec38df04a97c30330e8490d9774736e86416",
+    "source": "strongest"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_frozen_threshold_tightening_author/151987/final/outside_rows.json",
+    "bytes": 1208641,
+    "mode": 420,
+    "path": "schur_integer_root_P30_retrospective_author/151987/final/outside_rows.json",
+    "sha256": "3769b36bdae5005d5abe931f4981c0c0615bba4583db2c7538a61287412adecd",
+    "source": "strongest"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_frozen_threshold_tightening_author/151987/final/rows.bin",
+    "bytes": 18792480,
+    "mode": 420,
+    "path": "schur_integer_root_P30_retrospective_author/151987/final/rows.bin",
+    "sha256": "072966d1a1a0fb5ed82a13f8356d952723a80704d6fc516a16729866541c9a0d",
+    "source": "strongest"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_frozen_threshold_tightening_author/151987/final_check",
+    "bytes": 63200,
+    "mode": 493,
+    "path": "schur_integer_root_P30_retrospective_author/151987/final_check",
+    "sha256": "0657b14fc8a0538e5a10cfb8ce8a6898c6920b574c4d08cd16f2ddfee23d0444",
+    "source": "strongest"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_frozen_threshold_tightening_author/151987/groups.json",
+    "bytes": 6017301,
+    "mode": 420,
+    "path": "schur_integer_root_P30_retrospective_author/151987/groups.json",
+    "sha256": "9c6419d9f08ce930a02fc49312897407013a6eb0c9f98338f2ac48ea2a9865d8",
+    "source": "strongest"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_frozen_threshold_tightening_author/151987/old",
+    "bytes": 62984,
+    "mode": 493,
+    "path": "schur_integer_root_P30_retrospective_author/151987/old",
+    "sha256": "3b90afb193d65369e8b329314d6d25dabad456acf5157eecafe092c5eb2b924a",
+    "source": "strongest"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_frozen_threshold_tightening_author/AGENTS.md",
+    "bytes": 18727,
+    "mode": 420,
+    "path": "schur_integer_root_P30_retrospective_author/AGENTS.md",
+    "sha256": "8dfd2b0346f777c2d285cfbfc4d9cb9e36524a736458ff9c30346b31cc549304",
+    "source": "strongest"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_frozen_threshold_tightening_author/AGENTS.md",
+    "bytes": 18727,
+    "mode": 420,
+    "path": "schur_integer_root_P30_retrospective_design/AGENTS.md",
+    "sha256": "8dfd2b0346f777c2d285cfbfc4d9cb9e36524a736458ff9c30346b31cc549304",
+    "source": "strongest"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_g140712_window_strict_peer_final/F.raw",
+    "bytes": 9774072,
+    "mode": 420,
+    "path": "schur_integer_root_P30_retrospective_peer_final/140712/final/F.raw",
+    "sha256": "01e62d6e6a4525f40f3971331d1c36fdc3ccc7aa91364c6513598e15b986924b",
+    "source": "fixed140712"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_frozen_threshold_tightening_author/140712/final/charges.bin",
+    "bytes": 551368,
+    "mode": 420,
+    "path": "schur_integer_root_P30_retrospective_peer_final/140712/final/charges.bin",
+    "sha256": "1f5ff4474b64f02951007c45b0980f1e374a94d4f08d6b297ba675d892e7b5d5",
+    "source": "strongest"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_frozen_threshold_tightening_author/140712/final/outside_rows.json",
+    "bytes": 827499,
+    "mode": 420,
+    "path": "schur_integer_root_P30_retrospective_peer_final/140712/final/outside_rows.json",
+    "sha256": "2fff13ed8987346252b2ad88c1df546ecff5fd0c1ddba88a8ed2195cab7d5d6f",
+    "source": "strongest"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_frozen_threshold_tightening_author/140712/final/rows.bin",
+    "bytes": 9774072,
+    "mode": 420,
+    "path": "schur_integer_root_P30_retrospective_peer_final/140712/final/rows.bin",
+    "sha256": "4bced89810be7508aa87e6b929505e0c0b206a899d823973e215cf43afe75510",
+    "source": "strongest"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_g140712_window_strict_peer_final/F.raw",
+    "bytes": 9774072,
+    "mode": 420,
+    "path": "schur_integer_root_P30_retrospective_peer_final/140712/old/F.raw",
+    "sha256": "01e62d6e6a4525f40f3971331d1c36fdc3ccc7aa91364c6513598e15b986924b",
+    "source": "fixed140712"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_g140712_window_strict_peer_final/charges.bin",
+    "bytes": 551368,
+    "mode": 420,
+    "path": "schur_integer_root_P30_retrospective_peer_final/140712/old/charges.bin",
+    "sha256": "e0a4e2eaa3db71640b7e80ce4ac3e8c143745a02da764cd152c542f873229ab7",
+    "source": "fixed140712"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_g140712_window_strict_peer_final/outside_rows.json",
+    "bytes": 846130,
+    "mode": 420,
+    "path": "schur_integer_root_P30_retrospective_peer_final/140712/old/outside_rows.json",
+    "sha256": "7f40211bc034c967456561a383de3a2d052f08c45784b150c48208b2c6fdede4",
+    "source": "fixed140712"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_g140712_window_strict_peer_final/rows.bin",
+    "bytes": 9774072,
+    "mode": 420,
+    "path": "schur_integer_root_P30_retrospective_peer_final/140712/old/rows.bin",
+    "sha256": "5489f42ed63c59c31fde45353e73fd76e334a4c5c776432563bd8b8b6da81ead",
+    "source": "fixed140712"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_frozen_threshold_tightening_peer_final/140712/rows",
+    "bytes": 63424,
+    "mode": 493,
+    "path": "schur_integer_root_P30_retrospective_peer_final/140712/rows",
+    "sha256": "e8b645c572f0ec1ec0c493493a769b2c9e9028a63d622129a049271af2891239",
+    "source": "strongest"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_g151987_window_strict_author/F.raw",
+    "bytes": 18792480,
+    "mode": 420,
+    "path": "schur_integer_root_P30_retrospective_peer_final/151987/final/F.raw",
+    "sha256": "5b7c00f6c742020cd586f87ada9b6d85ddb3c8be88504bf0a3ce86240fab197e",
+    "source": "fixed151987"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_frozen_threshold_tightening_author/151987/final/charges.bin",
+    "bytes": 830584,
+    "mode": 420,
+    "path": "schur_integer_root_P30_retrospective_peer_final/151987/final/charges.bin",
+    "sha256": "5980f0737d10b071f043ac3e669eec38df04a97c30330e8490d9774736e86416",
+    "source": "strongest"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_frozen_threshold_tightening_author/151987/final/outside_rows.json",
+    "bytes": 1208641,
+    "mode": 420,
+    "path": "schur_integer_root_P30_retrospective_peer_final/151987/final/outside_rows.json",
+    "sha256": "3769b36bdae5005d5abe931f4981c0c0615bba4583db2c7538a61287412adecd",
+    "source": "strongest"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_frozen_threshold_tightening_author/151987/final/rows.bin",
+    "bytes": 18792480,
+    "mode": 420,
+    "path": "schur_integer_root_P30_retrospective_peer_final/151987/final/rows.bin",
+    "sha256": "072966d1a1a0fb5ed82a13f8356d952723a80704d6fc516a16729866541c9a0d",
+    "source": "strongest"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_g151987_window_strict_author/F.raw",
+    "bytes": 18792480,
+    "mode": 420,
+    "path": "schur_integer_root_P30_retrospective_peer_final/151987/old/F.raw",
+    "sha256": "5b7c00f6c742020cd586f87ada9b6d85ddb3c8be88504bf0a3ce86240fab197e",
+    "source": "fixed151987"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_g151987_window_strict_author/charges.bin",
+    "bytes": 830584,
+    "mode": 420,
+    "path": "schur_integer_root_P30_retrospective_peer_final/151987/old/charges.bin",
+    "sha256": "fe8688e9739def1b97f4f60aeabf0b90a91b6028c0de1b610fbcf0f114147876",
+    "source": "fixed151987"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_g151987_window_strict_author/outside_rows.json",
+    "bytes": 1232793,
+    "mode": 420,
+    "path": "schur_integer_root_P30_retrospective_peer_final/151987/old/outside_rows.json",
+    "sha256": "111df3ab7138b22cfae6e52bde170881cc30466dfce6a70464932a8395c62b9e",
+    "source": "fixed151987"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_g151987_window_strict_author/rows.bin",
+    "bytes": 18792480,
+    "mode": 420,
+    "path": "schur_integer_root_P30_retrospective_peer_final/151987/old/rows.bin",
+    "sha256": "ff4d4214977c090a6228843d5ee5af94f61a8cb9dfeb1b2b3215fa708c5dd7b0",
+    "source": "fixed151987"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_frozen_threshold_tightening_peer_final/151987/rows",
+    "bytes": 63424,
+    "mode": 493,
+    "path": "schur_integer_root_P30_retrospective_peer_final/151987/rows",
+    "sha256": "4a4610f206c46e40ef7d9e6c1ca887e87a70f5ad45b3d43d7059f83357588b6a",
+    "source": "strongest"
+  },
+  {
+    "archive_hardlink_target": null,
+    "archive_member": "./holstein_P30_frozen_threshold_tightening_author/AGENTS.md",
+    "bytes": 18727,
+    "mode": 420,
+    "path": "schur_integer_root_P30_retrospective_peer_final/AGENTS.md",
+    "sha256": "8dfd2b0346f777c2d285cfbfc4d9cb9e36524a736458ff9c30346b31cc549304",
+    "source": "strongest"
+  }
+]
