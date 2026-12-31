@@ -2,7 +2,7 @@
 item: X-tV-P16-V10-N8-checkerboard-weight
 agent: Dot / ap8_tail_peer
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T03:12Z
 branch: research-index
 index_commit: 7d4b839f91d68dbbf22ed8ab9f379fdd61babb46
@@ -16,3 +16,5 @@ budget: 2CPU 2min 512MiB, exact enumeration only, no new eigensolve/fit/scanning
 ---
 
 Frozen design 1d272a8798853618c39300672faabeaa2651736d58673e5f80a9ab782101f77b, independent design PASS ef7a45a50a5ef7bf075ad1d72fecd6ad80ae6277a5c95548b99767dbe7c19479. Actual preclaim head7d4b839f91d68dbbf22ed8ab9f379fdd61babb46 audit0ae3770d5069906011665869dc08c88292cd98668b4bb2e4e0501b9ca801001d clean/no untouched overlap. No external edit.
+
+Independent FULL PASS: every N8 ground W_cb≥14015/20271, D²≥896960/20271, all gates. [Proof](../research/certified-tV-P16-V10-N8-checkerboard-weight/RESULT.md). Auxiliary sector only; no phase or external edit.

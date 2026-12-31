@@ -1,0 +1,11 @@
+--- checker.preflight-failed.py	2026-12-30 22:12:29.869268010 -0500
++++ checker.py	2026-12-30 22:12:29.879538102 -0500
+@@ -62,7 +62,7 @@
+ # Fixed observable inequality h >= -52/5 + (29/10) P_bad
+ shift=F(52,5);kap=F(29,10)
+ assert all(lower[q]>=-shift+kap for q in (0,1,3,4))
+-schur_obs=shift-10-F(BBt[0][0],4)/(shift-5-kap)
++schur_obs=shift-10-F(BB[0][0],4)/(shift-5-kap)
+ assert shift-5-kap==F(5,2) and schur_obs==0
+ # Exact N8 census all increasing bit masks
+ masks=[m for m in range(1<<16) if m.bit_count()==8]

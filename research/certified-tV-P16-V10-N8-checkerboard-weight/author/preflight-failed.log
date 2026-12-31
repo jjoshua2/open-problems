@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/11ceae138d77/tv_p16_v10_n8_charge_order_author/checker.py", line 65, in <module>
+    schur_obs=shift-10-F(BBt[0][0],4)/(shift-5-kap)
+                         ^^^
+NameError: name 'BBt' is not defined. Did you mean: 'BB'?
+Traceback (most recent call last):
+  File "/workspace/scratch/11ceae138d77/tv_p16_v10_n8_charge_order_author/guard.py", line 11, in <module>
+    assert p.returncode==0 and r['peak_kib']<=512*1024 and r['scratch_bytes']<=128*1024**2
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

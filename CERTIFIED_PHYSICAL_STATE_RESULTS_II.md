@@ -1612,3 +1612,7 @@ Prior unique S0 A1 k0 ground and S0 B1 k0 first preserved. E0 [−8.457923351394
 ## Actual J1J2 P16 j=.5 exact B-only shift-invert first-singlet precision (December 31 UTC)
 
 Same pre-certified S0 A1 ground and S0 B1 first. E0 unchanged [−8.457923351394848,−8.457923351394846] J. Exact first singlet [−8.138989060843297,−8.138989060843296] J and **gap [.318934290551549,.318934290551552] J** widths1e−15/3e−15, all unique binary32. Nine fixed rational inverse steps, exact KD, sole rounded and spin-projected candidate, full independent literal physical H/H². Variance ~2.34716e−5→7.9678e−31 J². All gates PASS. No unique binary64, ground change, new state identity, phase/TDL or official result. [Proof](research/certified-J1J2-P16-j05-B-shiftinvert/RESULT.md).
+
+## Actual tV P16 V10: every N8 ground state checkerboard weight (December 31 UTC)
+
+Same spinless 4×4 P, V=10, fixed auxiliary half-filled N8 (catalogue N5). Exact signed plaquette defect inequality H≥−32/5+(29/10)B, local q2 Schur zero, exhaustive12870 masks b_min6, sole fixed integer A trial gives U=−240/233 t. Every ground state, including degenerate superpositions, has **checkerboard weight≥14015/20271=69.138%**, versus fixed Fock control55/87; **D²≥896960/20271=44.2484** out of64. All gates independent FULL PASS. Also holds throughout prior N8 grand-canonical plateau. No unique order sign, nonzero Dmean, new catalogue row, TDL phase or exact energy. [Proof](research/certified-tV-P16-V10-N8-checkerboard-weight/RESULT.md).

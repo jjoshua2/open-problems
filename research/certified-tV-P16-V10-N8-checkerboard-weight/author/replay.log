@@ -1,0 +1,86 @@
+{
+  "source_sha256": "342d97fbe9a698d809d161101a7cd0748f2709e790449ab0103d87d26c97ad1c",
+  "source_git_blob": "d5ff2ebe8f4a3e9a245d8536eb05fc0325fc3f7c",
+  "plaquettes": 16,
+  "bonds": 32,
+  "local_q2_B": [
+    [
+      -1,
+      -1,
+      -1,
+      1
+    ],
+    [
+      1,
+      -1,
+      -1,
+      -1
+    ]
+  ],
+  "BBt": [
+    [
+      4,
+      0
+    ],
+    [
+      0,
+      4
+    ]
+  ],
+  "schur_prior": "1/130",
+  "schur_observable": "0",
+  "local_lower": [
+    "0",
+    "-6",
+    "-51/5",
+    "-6",
+    "0"
+  ],
+  "embedded_car_checks": 2097152,
+  "shift": "52/5",
+  "kappa": "29/10",
+  "physical_H_bound_constant": "-32/5",
+  "N8_masks": 12870,
+  "histogram": {
+    "0": 2,
+    "6": 64,
+    "8": 120,
+    "10": 640,
+    "11": 256,
+    "12": 2088,
+    "13": 1792,
+    "14": 3328,
+    "15": 2432,
+    "16": 2148
+  },
+  "checkerboards": [
+    23130,
+    42405
+  ],
+  "b_min": 6,
+  "min_count": 64,
+  "min_witness": 6750,
+  "trial": {
+    "checkerboard": 42405,
+    "coefficient": 30,
+    "hop_support": 32,
+    "support": 33,
+    "action_rows": 409,
+    "directed_actions": 864,
+    "exterior_actions": 800,
+    "N": 932,
+    "H1": -960,
+    "H2": 2432,
+    "U": "-240/233"
+  },
+  "control_U": "0",
+  "control_defect_upper": "64/29",
+  "control_weight_lower": "55/87",
+  "defect_upper": "12512/6757",
+  "weight_lower": "14015/20271",
+  "D2_lower": "896960/20271",
+  "normalized_D2_lower": "14015/81084",
+  "primary": true,
+  "secondary": true,
+  "strict": true
+}
