@@ -1,0 +1,33 @@
+{
+  "seeds": [
+    2821303614,
+    2188393581
+  ],
+  "instance_id": "HubbardHolstein/chain_504_A_e504_U1_w5_g4",
+  "inputs": [
+    "--mps",
+    "/home/claude/work/hh504.h5"
+  ],
+  "provenance": {
+    "instance_sha256": "5d754e4f489186679882c551be9d10831c14f329acec6cbd85f69b6de2776a3b",
+    "verifier_sha256": "16aab30b8360a46fb61518edcc748ac0ba85b99955516b30b589cab94cc8589a",
+    "verifier_commit": "6aee7e004014836c61ff2607555b1c78b7c1e291",
+    "dependencies": {
+      "python": "3.13.18",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "netket": "3.23.0",
+      "jax": "0.8.3",
+      "jaxlib": "0.8.3",
+      "flax": "0.12.6",
+      "h5py": "3.16.0"
+    },
+    "plain": false,
+    "checkpoint_sha256": "d7e743652e2e5da449be2dc901ca9129275ea37359ff1ac2d2c794847e409ce2"
+  },
+  "instance_file": "instances/HubbardHolstein/chain_504_A_e504_U1_w5_g4.json",
+  "reference_file": null,
+  "reference_sha256": null,
+  "mode": "research",
+  "max_hours": 4
+}

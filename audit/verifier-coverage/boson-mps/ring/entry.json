@@ -1,0 +1,67 @@
+{
+ "instance_id": "HubbardHolstein/chain_504_A_e504_U1_w5_g4",
+ "verifier": "research 2.10.0 (based on QMBL v1.14.3)",
+ "measurements": [
+  {
+   "seed": 2821303614,
+   "energy_per_site": -6.119072212145056,
+   "sigma_per_site": 0.0,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 512,
+   "wall_s": 578.0346255960001,
+   "state_hash": "d7e743652e2e5da449be2dc901ca9129275ea37359ff1ac2d2c794847e409ce2",
+   "variant": null,
+   "verifier": "research 2.10.0 (based on QMBL v1.14.3)"
+  },
+  {
+   "seed": 2188393581,
+   "energy_per_site": -6.119072212145056,
+   "sigma_per_site": 0.0,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 512,
+   "wall_s": 594.6603298470004,
+   "state_hash": "d7e743652e2e5da449be2dc901ca9129275ea37359ff1ac2d2c794847e409ce2",
+   "variant": null,
+   "verifier": "research 2.10.0 (based on QMBL v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "first"
+ ],
+ "second_sampler": false,
+ "evidence": "research only",
+ "research": {
+  "instance_sha256": "5d754e4f489186679882c551be9d10831c14f329acec6cbd85f69b6de2776a3b",
+  "verifier_sha256": "16aab30b8360a46fb61518edcc748ac0ba85b99955516b30b589cab94cc8589a",
+  "verifier_commit": "6aee7e004014836c61ff2607555b1c78b7c1e291",
+  "dependencies": {
+   "python": "3.13.18",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "netket": "3.23.0",
+   "jax": "0.8.3",
+   "jaxlib": "0.8.3",
+   "flax": "0.12.6",
+   "h5py": "3.16.0"
+  },
+  "plain": false,
+  "checkpoint_sha256": "d7e743652e2e5da449be2dc901ca9129275ea37359ff1ac2d2c794847e409ce2"
+ },
+ "problems": [],
+ "verified": true,
+ "claim_ready": true,
+ "new_record": null,
+ "unreliable_sigma_seeds": [],
+ "agreement_sigmas": 0.0,
+ "energy_per_site": -6.119072212145056,
+ "sigma_per_site": 0.0,
+ "energy_total": -3084.0123949211084,
+ "sigma_total": 0.0,
+ "target": null,
+ "gap": null,
+ "first_state_candidate": true,
+ "below_estimates": []
+}
