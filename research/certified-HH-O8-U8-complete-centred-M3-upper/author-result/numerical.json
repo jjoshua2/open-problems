@@ -1,0 +1,9 @@
+{
+  "solver": "single fixed eigsh SA",
+  "matvec_count_including_preflight": 82,
+  "reported_value": -10.437031412585965,
+  "maxabs_q": 1099511627776,
+  "q_sha256": "c88e470ad7ef8338c0142f24a033cba92fc8e2e6e7583207648853aeaaa5008d",
+  "rounding": "exact serialized binary64 ratio, ties-away",
+  "wall_to_freeze": 4.9906014790030895
+}

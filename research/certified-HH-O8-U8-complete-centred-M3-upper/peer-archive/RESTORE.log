@@ -1,0 +1,11 @@
+replay.py: OK
+launch.py: OK
+parent-pins.sha256: OK
+independent.json: OK
+independent-hq4.bin: OK
+run.log: OK
+resources.json: OK
+INDEPENDENT.sha256: OK
+compare.log: OK
+REVIEW.md: OK
+restored independent-hq4.bin 6468000 c54ca05bb540b156f8ebddb229b22f4d880815bc6a0f810747162bdaf6e90716

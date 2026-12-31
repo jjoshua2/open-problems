@@ -1,0 +1,7 @@
+{
+  "first": 0.03242379199946299,
+  "forecast": 638.7806719914079,
+  "remaining": 899.8650434699957,
+  "resource_peak_KiB": 89912,
+  "warm_matvec_count": 1
+}

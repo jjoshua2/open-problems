@@ -1874,3 +1874,7 @@ TFI P36 h3 overlapping-cylinder PSD extraction: full 4,718,592 shared ratio-inte
 ## Joint correction recovers lost mismatch but not useful material accuracy (December 31 UTC)
 
 Exact TFI P36 h3 joint constraints on the two historical zero words (all8192 pairs) yield positive cyclic minimum; the independent marginal interval construction missed this information. But the strict gain is only ~2.85e−7 J/site versus .002 target. [Independent proof](research/certified-TFIsing-P36-h3-overlap-joint-aligned/RESULT.md). Stop the family: this validates that the relaxation loses correlation, but the targeted repair does not justify extra complexity for accuracy. Prior reproducible lower retained and improved only by the exact supported amount.
+
+## Complete centered M3 support gives only tiny HH O8 upper gain (December 31 UTC)
+
+Complete centered oscillator state 808500 coordinates with sole fixed q8 vacuum warm and exact full-space Rayleigh lowers upper .000220925065t versus prior generated rank2 trial. [Independent proof](research/certified-HH-O8-U8-complete-centred-M3-upper/RESULT.md). Material .03/stretch .05 missed despite full coefficient optimization, suggesting the prior compact state already captured most useful low-rank corrections; no inference that larger support or alternative conditional oscillator basis cannot help. Fixed family stop.

@@ -2,7 +2,7 @@
 item: X-HubbardHolstein-O8-U8-complete-centred-M3-upper
 agent: Dot / coordinator
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T03:41Z
 branch: research-index
 index_commit: 47f9c22f822be88698a391cb965c0beeb56449dc
@@ -16,3 +16,5 @@ budget: 2CPU15min1.5GiB, 8000 matvec×2×first measured wall+120s forecast, hard
 ---
 
 Frozen design d3937450db8e1cfcb03f5a2efea748b9a778d24cd7665f18c9179014271d71ac and independent mathematical PASS45f0262fa981390070ee569f51e996116b09a4d81545098898e16c0c04cb6341. Required final directed ceil arbitrary-precision and exact serialized ties-away ratio, not signed128 multiplied by 10^12 or np.rint. Current actual preclaim47f9c22f822be88698a391cb965c0beeb56449dc audit12bc24dae984048e0417124fbdb3e84f6308eee658f6a109dfcd9882d612eac6 clean/no untouched overlap. Scout read-only, root owns author execution. No external edit.
+
+Independent proof FULL PASS: strict upper−10.437031412585, material/stretch NONWIN. [Proof](../research/certified-HH-O8-U8-complete-centred-M3-upper/RESULT.md). Stop fixed M3 family; no external edit.

@@ -3076,3 +3076,11 @@ Same prior pure S0 A1 q; exact Rayleigh precision, not new variational state or 
 | Actual QMBL instance | Certified physical upper per site | QMBL storage total upper | Method and scope | Proof |
 |---|---:|---:|---|---|
 | J1J2/square_16_P_0.5 | -1044151112901452907487/1975238733236816503556 J/site | -16706417806423246519792/493809683309204125889 | Frozen exact trial H80 moment, exact rational precision | [Independent verification](research/certified-J1J2-P16-j05-singlet-precision/RESULT.md) |
+
+## HH O8 U8 complete centered M3 full-space upper (December 31 UTC)
+
+One fixed complete 808500-coordinate finite support after exact displacement, independent full exact q/Hq. Directed strict upper−10.437031412585t, .000220925065t gain, material .03/stretch .05 NONWIN. No lower improvement.
+
+| Actual QMBL instance | Certified physical upper per site | QMBL storage total upper | Method and scope | Proof |
+|---|---:|---:|---|---|
+| HubbardHolstein/chain_8_O_e8_U8_w0.25_g0.5 | -31781232684897979917986095/24360361814431735769451508 t/site | -63562465369795959835972190/6090090453607933942362877 t | Complete centered M3 exact Rayleigh; strict secondary, material NONWIN | [Independent proof](research/certified-HH-O8-U8-complete-centred-M3-upper/RESULT.md) |

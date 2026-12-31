@@ -1,0 +1,12 @@
+{
+  "author_manifest_sha256": "73cba1d23732fb873dcc66b07f4002abe65d550c27bfcc1e5bf88f4d86aa243f",
+  "peer_manifest_sha256": "e27f3b6c5eb371b0d743591534422d27ad772f335c9e62ec5659e6518255f35e",
+  "banks": [
+    {
+      "author_path": "hq4.bin",
+      "peer_path": "independent-hq4.bin",
+      "bytes": 6468000,
+      "sha256": "c54ca05bb540b156f8ebddb229b22f4d880815bc6a0f810747162bdaf6e90716"
+    }
+  ]
+}
