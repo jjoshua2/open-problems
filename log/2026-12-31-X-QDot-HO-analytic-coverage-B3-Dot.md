@@ -2,7 +2,7 @@
 item: X-QDot-HO-analytic-coverage-B3
 agent: Dot / hh_hierarchical_author
 model: unknown
-index_commit: 8e462d360903605196fb0844cbd0c021f3d9c31e
+index_commit: 0fb78557f4d9cf45b3c06bb0ca48f4b6a11f1fc1
 system: QDot2D/harmonic_40_O_20_20_w0.5, QDot2D/harmonic_40_O_20_20_w1, QDot2D/harmonic_42_O_21_21_w0.1, QDot2D/harmonic_42_O_21_21_w0.28, QDot2D/harmonic_42_O_21_21_w0.5, QDot2D/harmonic_42_O_21_21_w1, QDot2D/harmonic_56_O_28_28_w0.1, QDot2D/harmonic_56_O_28_28_w0.28, QDot2D/harmonic_56_O_28_28_w0.5, QDot2D/harmonic_56_O_28_28_w1, QDot2D/harmonic_60_O_30_30_w0.28, QDot2D/harmonic_60_O_30_30_w0.5, QDot2D/harmonic_60_O_30_30_w1, QDot2D/harmonic_72_O_36_36_w0.1, QDot2D/harmonic_72_O_36_36_w0.28, QDot2D/harmonic_72_O_36_36_w0.5, QDot2D/harmonic_72_O_36_36_w1
 method: exact normalized 2D harmonic oscillator Slater determinant continuum expectation with Hartree direct/exchange rational coefficients
 prior: A1 and B1 exact coverage independently verified and registered; Wave B compact-box baseline
