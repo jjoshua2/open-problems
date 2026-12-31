@@ -1,0 +1,31 @@
+node:assert:152
+  throw new AssertionError(obj);
+  ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
++ actual - expected
+
++ '33cf038abd1b1304c2c5e4d8a43dc4b9bc9ccbe3a650c9fb74fab22ab3be746a'
+- '56a54c7074272f7e1c1bfc801353a51dd000e2a29d63e0401f9b52e6f003d910'
+
+    at Object.<anonymous> (/workspace/scratch/11ceae138d77/p12_localrepair_author/repair.js:15:78)
+    at Module._compile (node:internal/modules/cjs/loader:1941:14)
+    at Object..js (node:internal/modules/cjs/loader:2072:10)
+    at Module.load (node:internal/modules/cjs/loader:1663:32)
+    at Module._load (node:internal/modules/cjs/loader:1453:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: '33cf038abd1b1304c2c5e4d8a43dc4b9bc9ccbe3a650c9fb74fab22ab3be746a',
+  expected: '56a54c7074272f7e1c1bfc801353a51dd000e2a29d63e0401f9b52e6f003d910',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.24.0
+
+real	0m0.390s
+user	0m0.216s
+sys	0m0.170s

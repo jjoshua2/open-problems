@@ -2,7 +2,7 @@
 item: X-Holstein-P12-S1-localrepair
 agent: Dot / coordinator
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T12:05Z
 branch: research-index
 index_commit: 2341215e7988a315eca25408141b7dcbcc4abb3f
@@ -18,3 +18,5 @@ budget: 1CPU15min1GiB each author/peer, one exact local solve only, no target/se
 Actual fresh preclaim2341215e7988a315eca25408141b7dcbcc4abb3f audit236be4e67924e575721292cbb4afc9e22e9b44bda3bf955788d176306acabf50 clean. Matching actual row ground/observable claims closed distinct. Recovered prior independently mathematically reviewed design, manifestef2f993dd394fd5bec7dbe31bdfca8e3f908a04c4418f59859ef1491dd6e5f85. No new numerical candidate before reservation.
 
 Pre-candidate integrity amendment: historical derived canonical q SHA mismatch (old56a54... vs fresh33cf...), independently authenticated all raw chunks and exact complete old rows; both diagnostics match every old receipt. Cause unknown, original manifest preserved. New binding explicit raw exact bytes, fresh canonical33cf... and alternate re-encode. Target/J/cap unchanged, no correction yet. [Amendment](../research/certified-Holstein-P12-S1-localrepair/preflight/INTEGRITY-AMENDMENT.md).
+
+Independent validation PASS / sole .024 J29 repair NONWIN: DD and ceil gates pass, two outside rows negative, stopped before q freeze. [Proof](../research/certified-Holstein-P12-S1-localrepair/RESULT.md). Prior≥.0225 unchanged.

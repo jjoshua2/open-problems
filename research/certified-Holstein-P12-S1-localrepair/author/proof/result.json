@@ -1,0 +1,7 @@
+{
+  "status": "NONWIN",
+  "reason": "outside_positivity_failure",
+  "badOutside": 2,
+  "minOutside": "-242995616679311182740000000",
+  "maxInc": "1390"
+}

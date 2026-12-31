@@ -1910,3 +1910,7 @@ AP504 current minimizer uses half of windows in untreated sector, but an older l
 ## Hierarchical exact boundary-charge response tightens large physical variational upper (December 31 UTC)
 
 AP504 two fixed rational seam-response layers convert original 6-site blocks→12→24. Use full coherent oscillator charge contractions with old displacements and exact CAR/Weyl polynomials; outer zero seam by fixed block species. +1.802314749121t upper improvement, independent alternate directed exact proof. [Proof](research/certified-HH-AP504-hierarchical-seam-upper/RESULT.md). Generalizable hierarchy may require bounded new charge contexts; no claim exact physical ground or phase.
+
+## Local positive-witness repair also needs exact outside-neighbor margins (December 31 UTC)
+
+P12 Holstein .024 spin target has valid full tail and 29 bad rows; exact DD inverse and single ceil ≤1390 pass, but two mirrored outside rows become negative, while 227 affected neighbors remain positive. [Independent proof](research/certified-Holstein-P12-S1-localrepair/RESULT.md). This scopes the fixed repair failure, not physical infeasibility. Raw q archive authentication and complete original row replay also resolve proof provenance despite an unexplained historical derived checksum mismatch (preserved, not silently changed).
