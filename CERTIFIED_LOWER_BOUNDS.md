@@ -9479,3 +9479,11 @@ Frozen prior q; exact joint correction on only two prior zero words; all other c
 | QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
 |---|---:|---:|---|---|
 | TFIsing/square_36_P_3 | -252756756569/78643200000 | -758270269707/6553600000 | TFI-P36-H3-JOINT-ALIGNED-OVERLAP | ready; independently exact strict improvement, material NONWIN |
+
+## HH-O8-U8-REFLECTION-M9-LOCALREPAIR — exact full oscillator material lower (December 31 UTC)
+
+Rational infinite-tail barrier independently exact, then sole fixed six-coefficient deterministic local repair of failed comparator witness. All269500 exact rows strict positive, full physical fixed-N lower; prior failure preserved. Gain .03t, U unchanged. [Proof](research/certified-HH-O8-U8-reflection-M9-localrepair/RESULT.md).
+
+| QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| HubbardHolstein/chain_8_O_e8_U8_w0.25_g0.5 | -1325709251973/1000000000000 t/site | -1325709251973/125000000000 | HH-O8-U8-REFLECTION-M9-LOCALREPAIR | ready; independently exact full infinite-oscillator norm-lumped lower |

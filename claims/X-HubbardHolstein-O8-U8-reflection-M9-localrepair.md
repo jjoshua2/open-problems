@@ -2,7 +2,7 @@
 item: X-HubbardHolstein-O8-U8-reflection-M9-localrepair
 agent: Dot / coordinator
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T04:05Z
 branch: research-index
 index_commit: 21afcb3553be7dbe7d0cff756a84ee4fdd00b550
@@ -18,3 +18,5 @@ budget: 1CPU2min512MiB per author and peer. Single exact rational local correcti
 Actual prior closure ba5df383fd67c762796931e87930cc7b17937fb7 audit8badcbc518502bde3b5ac3616f99d50524c9d7f43c932a944136c127e82bc07f clean. Prior exact row diagnosis retrospectively read, design8867906318f88220c68eeb0be710a476f17f71ba022ab1a755c22561caa4d533 independent math review PASS conditional complete checks. No corrected q or delta evaluated before reservation. Unchanged target/rank/tail, distinct exact six-row witness repair of frozen error; prior failure remains.
 
 Concurrent disjoint few-electrons polarization.py commit 21afcb3553be7dbe7d0cff756a84ee4fdd00b550, actual refreshed audit ceb38aee9b88e1b55fd448d6510abc05c3617b60f01d101e501e053b5c25df3e clean; no overlapping claim.
+
+Independent FULL material PASS: all269500 exact rows positive after sole six-entry integer correction, exact unrestricted full oscillator L−10.605674015784t. [Proof](../research/certified-HH-O8-U8-reflection-M9-localrepair/RESULT.md). No external edit.

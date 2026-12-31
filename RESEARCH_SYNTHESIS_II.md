@@ -1894,3 +1894,7 @@ For HH O8 U8 reflection norm-lump M9, at the same fixed target and asymptotic co
 ## Verify sector occupancy before enlarging the global kinetic shell (December 31 UTC)
 
 For Hubbard P16 N8 U2, carrying T≤−18 rather than T=−20 expands totals16/6 to312/178, yet none of the seven remaining target spin-momentum sectors gets any T=−18 state; their individual ranks and exact retained comparator unchanged. [Independent proof](research/certified-Hubbard-P16-N8-U2-enlarged-kinetic-shell/RESULT.md). This is structural redundancy, not failure of the general Schur technique. Use exact combinatorial sector support to choose resource-effective retained spaces prospectively.
+
+## Sparse exact witness repair can rescue an otherwise failed positive-row certificate (December 31 UTC)
+
+HH O8 reflection M9 exact rational tail passed but one FP64 normalized eigensolver q had six bad integer rows. Independently validated strict DD Z principal block, positive adjacent margins and exact rational solve with fixed slack enabled a single six-coordinate ceil correction; all269500 rows strict and +.03t physical lower certified. [Proof](research/certified-HH-O8-U8-reflection-M9-localrepair/RESULT.md). Not a new eigensolver or wavefunction optimization. Generalize by checking affected adjacency, sign/DD inverse and integer rounding margins before a prospectively reserved correction; otherwise failure remains inconclusive.
