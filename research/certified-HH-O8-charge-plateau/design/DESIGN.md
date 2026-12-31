@@ -18,4 +18,3 @@ Independent reviewer reauth source/U proof, rebuild site-major interleaved liter
 
 ## Budget/stop
 Author and independent each 2CPU/10min/512MiB RSS, initial aggregate≥2.5GiB disk≥128MiB; 9705 exact rows and max3920 sparse problem, estimated seconds to minutes, not benchmark promise. Fixed target μ/t∈[1.5,2.5], fixed U and no scans/extra candidates/adaptive threshold. No expensive computation/new score before separate prospectively reserved clean audit and independent design review. No external/index edits by author. Suspected blocker only if completion-square lower in N7 too weak or positivity candidate fails; prior effective electronic floor at N8 close to ground and repulsive U_eff6 make finite charge exclusion plausible, not evidence of success. No candidate or new score evaluated.
-

@@ -1,0 +1,19 @@
+{
+  "max_de": "186000",
+  "abs_rr_box_bound": "34360000000000000000000",
+  "abs_rr_tail_probe_bound": "118360000000000000000000",
+  "den_max": "240000000000000000000",
+  "cross_bits": 144,
+  "scaled_rr_bits": 116,
+  "ratio_tick_lo": "-574000000000",
+  "ratio_tick_hi": "31000000000000",
+  "dp_steps": 504,
+  "dp_starts": 256,
+  "selected_words": 400,
+  "PH_spin_count": [
+    1024,
+    1024
+  ],
+  "candidate_ratio_evaluated": false,
+  "dp_run": false
+}
