@@ -1,0 +1,74 @@
+name: Direct and paired gas analysis
+on:
+  push:
+    branches: [research/gas-analysis-bcc]
+permissions:
+  actions: read
+  contents: read
+jobs:
+  analyze:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 28
+    strategy:
+      fail-fast: false
+      matrix:
+        cell: [bcc]
+    env:
+      CELL: ${{ matrix.cell }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            audit/gas-energy
+            audit/gas-replica
+            audit/gas-warm
+            audit/gas-order
+            audit/gas-refit
+            audit/gas-transfer
+            audit/bcc64
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: quantum-many-body-leaderboard/verifier
+          ref: 83528b6fd8fe40032b6ff8f5d33c30b8a3db42be
+          path: scorer
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ matrix.cell == 'bcc' && 'b306f836d7622e4bc3d12b12e902d76e3b115b98' || 'fd7178a152b83c17c43a4a326c3a6a4b5c7e6a7b' }}
+          path: source
+          persist-credentials: false
+          sparse-checkout: |
+            qmbl-gas-rounds
+            qmbl-gas-rounds-spin
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52853713408
+          pattern: '*-${{ matrix.cell }}-*'
+          path: data-run/banks
+      - name: Reproduce gates and check stress positions
+        run: |
+          source audit/gas-energy/qualify.sh
+          for d in banks/measurements-*; do (cd "$d" && sha256sum --check SHA256SUMS); done
+          python "$W/test_energy.py" -v
+          python "$W/energy_report.py" "$CELL"
+          python "$W/sufficient.py" "$CELL"
+          OMP_NUM_THREADS=1 python -u "$W/verify_extreme.py" "$CELL"
+      - name: Save public results
+        if: always()
+        run: cd data-run && python ../audit/gas-energy/export.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: checked-${{ matrix.cell }}
+          path: |
+            data-run/report.json
+            data-run/chains.json
+            data-run/stress.json
+            data-run/native.json
+            data-run/extreme.npz
+          retention-days: 60
