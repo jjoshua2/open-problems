@@ -68,12 +68,12 @@ def export():
             if i == 0 and len(q) == 2: q, a = [(0, 0)]+q, a[None]
             a = a[:, 0]; meta.append([i, *q[0], q[1][0], q[2][1], *a.shape]); data.append(a.astype(np.float32).ravel())
     data = np.concatenate(data)*1.; m = np.array(meta, np.int32); f = f'{dst}.tmp.npz'; np.savez(f, meta=m, data=data.astype(np.float32), order=order, wrap=wrap, L=L, W=W, Ne=nel); os.replace(f, dst)
-    if dur: os.makedirs(dur, exist_ok=True); shutil.copy(dst, dur)
+    if dur: os.makedirs(dur, exist_ok=True); os.system(f'split -b 200M -d {dst} {dur}/{os.path.basename(dst)}.')
     print('blocks', len(m), 'MB', data.nbytes/1e6, flush=True)
 
 
 def put(to, frm):
-    os.makedirs(to, exist_ok=True); t = f'{to}/ck.new'; shutil.rmtree(t, ignore_errors=True); os.makedirs(t)
+    os.makedirs(to, exist_ok=True); t = f'{to}/ck.new'; shutil.rmtree(t, ignore_errors=True); shutil.rmtree(f'{to}/ck.old', ignore_errors=True); os.makedirs(t)
     for f in os.listdir(frm):
         if '.G.' in f or 'G-mps_info' in f: shutil.copy(f'{frm}/{f}', t)
     shutil.rmtree(f'{to}/ck.old', ignore_errors=True)

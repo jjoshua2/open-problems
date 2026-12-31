@@ -1,0 +1,85 @@
+[score] tJ/square_16_O_h1_J0.333333: bond exchange 0.75 + site exchange 0.25, 64 chains (t-J, no double occupancy); budget 131072 samples; cap 1.0 h; seed 811
+[score] burn-in 256/256 sweeps per chain, 0.2 min
+[accelerated: tj.cpp against the submitted kernel, 16 samples: largest difference 3.55e-15]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 1.5e-14]
+[score] local-energy check (block 0): max |dE| 1.51e-14, pass True, 64 rows per call (too few rows for a larger batch)
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 1.5e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 1.5e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 1.5e-14]
+[score] 8192 samples, 1.1 min, E_total -6.653816, sigma_total 0.000819
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 1.5e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 1.5e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 1.5e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 1.5e-14]
+[score] 16384 samples, 1.2 min, E_total -6.652602, sigma_total 0.000523
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 1.5e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 1.5e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 1.5e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 1.5e-14]
+[score] 24576 samples, 1.3 min, E_total -6.652134, sigma_total 0.000551
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 1.5e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 1.5e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 1.5e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 1.5e-14]
+[score] 32768 samples, 1.4 min, E_total -6.651968, sigma_total 0.000352
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 1.6e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 1.6e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 1.6e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 3.6e-14]
+[score] 40960 samples, 1.6 min, E_total -6.652053, sigma_total 0.000348
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 3.6e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 3.6e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[score] 49152 samples, 1.6 min, E_total -6.652049, sigma_total 0.000353
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[score] 57344 samples, 1.8 min, E_total -6.651989, sigma_total 0.000355
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[score] 65536 samples, 1.8 min, E_total -6.651944, sigma_total 0.000241
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[score] 73728 samples, 1.9 min, E_total -6.651866, sigma_total 0.000239
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[score] 81920 samples, 2.0 min, E_total -6.651810, sigma_total 0.000239
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[score] 90112 samples, 2.1 min, E_total -6.651775, sigma_total 0.000236
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[score] 98304 samples, 2.2 min, E_total -6.651792, sigma_total 0.000245
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[score] 106496 samples, 2.4 min, E_total -6.651874, sigma_total 0.000244
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[score] 114688 samples, 2.5 min, E_total -6.651868, sigma_total 0.000241
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[score] 122880 samples, 2.6 min, E_total -6.651880, sigma_total 0.000239
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[accelerated: log psi of the sampler against the submitted state, largest difference so far 8.2e-14]
+[score] 131072 samples, 2.7 min, E_total -6.651889, sigma_total 0.000165
+[score] research E/site -0.41574307 +- 1e-05, status warn, qualified True, 131072 samples, 0.04 h

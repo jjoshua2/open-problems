@@ -1,0 +1,137 @@
+shapes (1, 1) (1, 1, 2) (1, 1, 1)
+continue from h1h center 64 {'done': 0, 'part': None}
+start -24.327351988071637 largest bond 3000 center 64 dot 1
+one-site sweep 1 environments 47s
+   64->59 E=-24.327352 dw=0.0e+00 48s
+   59->54 E=-24.327352 dw=0.0e+00 51s
+   54->49 E=-24.327373 dw=9.8e-09 99s
+   49->44 E=-24.327464 dw=1.5e-08 166s
+   44->39 E=-24.327561 dw=1.4e-08 240s
+   39->34 E=-24.327654 dw=1.4e-08 344s
+   34->29 E=-24.327765 dw=1.7e-08 440s
+Traceback (most recent call last):
+  File "/home/claude/work/tj1/ghost.py", line 87, in tarup
+    with tarfile.open(f'{dur}/ck.tar', 'w') as t: t.add(f'{out}/ck', 'ck'); t.add(f'{out}/seg.json', 'seg.json')
+                                                  ~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/tarfile.py", line 2340, in add
+    self.add(os.path.join(name, f), os.path.join(arcname, f),
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            recursive, filter=filter)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/tarfile.py", line 2334, in add
+    self.addfile(tarinfo, f)
+    ~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/usr/lib/python3.13/tarfile.py", line 2367, in addfile
+    copyfileobj(fileobj, self.fileobj, tarinfo.size, bufsize=bufsize)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/tarfile.py", line 253, in copyfileobj
+    dst.write(buf)
+    ~~~~~~~~~^^^^^
+OSError: [Errno 27] File too large
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/claude/work/tj1/ghost.py", line 105, in <module>
+    if time.time()-last > every: st['part'] = dict(fw=fw, e=e); save()
+                                                                ~~~~^^
+  File "/home/claude/work/tj1/ghost.py", line 92, in save
+    ket.save_data(); ket.info.save_data(f'{scr}/G-mps_info.bin'); put(out, scr); last = time.time(); dur and tarup(); print(f'   saved at center {ket.center}', flush=True)
+                                                                                                             ~~~~~^^
+  File "/home/claude/work/tj1/ghost.py", line 87, in tarup
+    with tarfile.open(f'{dur}/ck.tar', 'w') as t: t.add(f'{out}/ck', 'ck'); t.add(f'{out}/seg.json', 'seg.json')
+         ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/tarfile.py", line 3031, in __exit__
+    self.fileobj.close()
+    ~~~~~~~~~~~~~~~~~~^^
+OSError: [Errno 27] File too large
+shapes (1, 1) (1, 1, 2) (1, 1, 1)
+continue from h1h center 29 {'done': 0, 'part': {'fw': False, 'e': [-24.327351988071552, -24.32735198807157, -24.32737307358471, -24.32746367369197, -24.327560764101438, -24.327653692360197, -24.327764795073886]}}
+start  largest bond 3000 center 29 dot 1
+one-site sweep 1 environments 196s
+   29->24 E=-24.327864 dw=1.5e-08 358s
+   24->19 E=-24.327930 dw=9.3e-09 535s
+   saved at center 19
+   19->14 E=-24.327977 dw=7.6e-09 717s
+   14->9 E=-24.327983 dw=4.0e-09 860s
+   9->4 E=-24.327983 dw=6.5e-13 902s
+   4->0 E=-24.327983 dw=7.1e-20 904s
+   saved at center 0
+one-site sweep 1 lowest -24.327983 bond 3000 912s
+one-site sweep 2 environments 450s
+   0->5 E=-24.327983 dw=0.0e+00 453s
+   saved at center 5
+   5->10 E=-24.327983 dw=4.9e-20 483s
+   10->15 E=-24.327996 dw=7.0e-18 655s
+   15->20 E=-24.328049 dw=1.7e-17 855s
+   saved at center 20
+   20->25 E=-24.328115 dw=2.9e-17 1009s
+   25->30 E=-24.328222 dw=2.8e-17 1291s
+Traceback (most recent call last):
+  File "/home/claude/work/tj1/ghost.py", line 112, in <module>
+    if time.time()-last > every: st['part'] = dict(fw=fw, e=e); save()
+                                                                ~~~~^^
+  File "/home/claude/work/tj1/ghost.py", line 99, in save
+    ket.save_data(); ket.info.save_data(f'{scr}/G-mps_info.bin'); put(out, scr); last = time.time(); dur and tarup(); print(f'   saved at center {ket.center}', flush=True)
+                                                                  ~~~^^^^^^^^^^
+  File "/home/claude/work/tj1/ghost.py", line 78, in put
+    if '.G.' in f or 'G-mps_info' in f: shutil.copy(f'{frm}/{f}', t)
+                                        ~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/shutil.py", line 428, in copy
+    copyfile(src, dst, follow_symlinks=follow_symlinks)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/shutil.py", line 273, in copyfile
+    _fastcopy_sendfile(fsrc, fdst)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/usr/lib/python3.13/shutil.py", line 164, in _fastcopy_sendfile
+    raise err from None
+  File "/usr/lib/python3.13/shutil.py", line 150, in _fastcopy_sendfile
+    sent = os.sendfile(outfd, infd, offset, blocksize)
+OSError: [Errno 28] No space left on device: 'h1h/scr/F.MPS.G.35' -> 'h1h/ck.new/F.MPS.G.35'
+shapes (1, 1) (1, 1, 2) (1, 1, 1)
+continue from h1h center 20 {'done': 1, 'part': {'fw': True, 'e': [-24.32798309451994, -24.32798320390915, -24.32799617390461, -24.328048776602444]}}
+start  largest bond 3000 center 20 dot 1
+one-site sweep 2 environments 372s
+   20->25 E=-24.328115 dw=2.3e-17 523s
+   saved at center 25
+   25->30 E=-24.328222 dw=3.2e-17 630s
+   30->35 E=-24.328329 dw=5.1e-17 721s
+   35->40 E=-24.328421 dw=8.1e-17 814s
+   40->45 E=-24.328526 dw=7.1e-17 907s
+   45->50 E=-24.328589 dw=3.1e-16 989s
+   50->55 E=-24.328600 dw=1.6e-16 1045s
+   saved at center 55
+   55->60 E=-24.328600 dw=6.3e-19 1055s
+   60->64 E=-24.328600 dw=3.9e-20 1055s
+   saved at center 64
+one-site sweep 2 lowest -24.328600 bond 3000 1065s
+before -24.328599540673203 64 LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLK
+after -24.328599540673164 0.9999999999999984 LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLS 3000
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/shutil.py", line 273, in copyfile
+    _fastcopy_sendfile(fsrc, fdst)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/usr/lib/python3.13/shutil.py", line 170, in _fastcopy_sendfile
+    raise err
+  File "/usr/lib/python3.13/shutil.py", line 150, in _fastcopy_sendfile
+    sent = os.sendfile(outfd, infd, offset, blocksize)
+OSError: [Errno 27] File too large: 'tj88h1_H.npz' -> '/mnt/project-files/hubbard-strips/tj88h1_h/tj88h1_H.npz'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/claude/work/tj1/ghost.py", line 114, in <module>
+    if ket.center == N: export()        # only from the right end, where the tensors are left-coupled
+                        ~~~~~~^^
+  File "/home/claude/work/tj1/ghost.py", line 71, in export
+    if dur: os.makedirs(dur, exist_ok=True); shutil.copy(dst, dur)
+                                             ~~~~~~~~~~~^^^^^^^^^^
+  File "/usr/lib/python3.13/shutil.py", line 428, in copy
+    copyfile(src, dst, follow_symlinks=follow_symlinks)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/shutil.py", line 262, in copyfile
+    with open(dst, 'wb') as fdst:
+         ~~~~^^^^^^^^^^^
+OSError: [Errno 27] File too large
+shapes (1, 1) (1, 1, 2) (1, 1, 1)
+continue from h1h center 64 {'done': 2, 'part': None}

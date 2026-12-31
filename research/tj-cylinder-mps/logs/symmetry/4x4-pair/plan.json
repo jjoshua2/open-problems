@@ -1,0 +1,60 @@
+{
+  "seeds": [
+    811,
+    812
+  ],
+  "instance_id": "tJ/square_16_O_h1_J0.333333",
+  "inputs": [
+    "--state",
+    "tj_sym.py:build_model",
+    "--params",
+    "g46s.msgpack",
+    "--kernel",
+    "tj_sym.py:make_kernel"
+  ],
+  "provenance": {
+    "instance_sha256": "f9814ece9df963c8f244771465c7cb450534efa95503cf903da6a833098bf674",
+    "verifier_sha256": "f2ff44ca36e099b01d52ff81a7d985ed9d8d8e7949388caf010b2186f954a86c",
+    "verifier_commit": "248067cfa4da20afa2d92c50c1670c1254aa2b9b",
+    "dependencies": {
+      "python": "3.13.18",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "netket": "3.23.0",
+      "jax": "0.8.3",
+      "jaxlib": "0.8.3",
+      "flax": "0.12.6",
+      "h5py": null
+    },
+    "plain": false,
+    "framework": "flax",
+    "entry_point": "build_model",
+    "state_file_sha256": "0875b5d358a453c58f05be440f435787e4b83a27532d223d7fa793e79d84122f",
+    "checkpoint_sha256": "539339b8cb4dac7d5313d2a1bdcaa4c5dc19a8dd51f9f679fb9e2a7677036309",
+    "kernel_sha256": "0875b5d358a453c58f05be440f435787e4b83a27532d223d7fa793e79d84122f",
+    "refresh": false,
+    "spin_burn": null,
+    "spin_chains": null,
+    "accelerated": {
+      "adapter": "bbc29522a47a52478086c5e61da9a432d988747f54e6037a3cfa7aacd47ab592",
+      "cpp": "28cbe187dfb52800f71fada91b1b83364a1d1360e1bfdbf218ce1a08fb5cefc6",
+      "library": "680f1c757b78b36aa17b52cdbd7673a4043ebc4bbfc4664aca8ce9bb36175a51",
+      "binding": "236429b2683f8aeb4e65ca0a50f0f43d929606cb9a6410b0bfd1f3a4920b6913",
+      "state": "a0ecfbe44f6b0b05a2febda74d319676cdb19d27ff7f885703d749ebe7d2fb3a"
+    }
+  },
+  "instance_file": "../data/tJ/square_16_O_h1_J0.333333.json",
+  "reference_file": null,
+  "reference_sha256": null,
+  "mode": "research",
+  "max_hours": 1.0,
+  "continues": true,
+  "runtime": {
+    "machine": "x86_64",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+    "cores": 4,
+    "env": {
+      "OMP_NUM_THREADS": "2"
+    }
+  }
+}
