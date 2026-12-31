@@ -2,7 +2,7 @@
 item: X-Hubbard-P14-U10-recursive-residual-balance
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T01:43Z
 branch: research-index
 index_commit: 50c79f23b9369fbfb2767305c7a03f8a8ba924a5
@@ -16,3 +16,5 @@ budget: 2CPU15min1.5GiB cumulative, aggregate≥1GiB scratch≤1GiB. Each stage 
 ---
 
 Actual50c79f23b9369fbfb2767305c7a03f8a8ba924a5 audit5a5cc23d3cff42cf620e7b2b49b4c8b2d5a2684bd6fa63b814f7f67270479f31 clean; no untouched/blind overlap. Design9a25e679c9070e34009aa039fc8d78a79b5b099ba1306c5522450b67be932aaa independent PASSca0e66e5eb4e67f1dd086724a1cdb2bd1adfdd2c77f23d8127deaa06eb37c72f. No external edit.
+
+Independent full exact PASS both stages, material total .01505279541015625t. [Proof](../research/certified-Hubbard-P14-U10-recursive-residual-balance/RESULT.md). Prespecified maximum two completed; no third or spin inference. No external edit.

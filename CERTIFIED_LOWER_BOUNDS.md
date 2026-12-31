@@ -9439,3 +9439,11 @@ Full prior nonnegative F potential, fixed half transfer, exact all146 positivity
 | QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
 |---|---:|---:|---|---|
 | Hubbard/chain_14_P_4_10 | -58468024642919/81768848293888 | -58468024642919/5840632020992 | HUB-P14-U10-CORRELATED-DIAGONAL-TRANSFER | ready; independently exact unrestricted signed lower; material PASS |
+
+## HUB-P14-U10-RECURSIVE-RESIDUAL-BALANCE — exact two-stage residual balance (December 30 2026)
+
+Full recursive nonnegative residual telescope, two fixed stages, complete 292 exact PSD fiber certificates. Strict material PASS. [Proof](research/certified-Hubbard-P14-U10-recursive-residual-balance/RESULT.md).
+
+| QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Hubbard/chain_14_P_4_10 | -58380106804041/81768848293888 | -58380106804041/5840632020992 | HUB-P14-U10-RECURSIVE-RESIDUAL-BALANCE | ready; independently exact unrestricted signed lower; material PASS |

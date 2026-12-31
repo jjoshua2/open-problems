@@ -1,0 +1,28 @@
+{
+  "old_L": "-15156772777/1507611500",
+  "L": "-117332882693911/11681264041984",
+  "gain": "39465388750218173267/4402702001057890304000",
+  "gain_display": 0.008963901881329998,
+  "U": "-994509395969/100000000000",
+  "ticks": [
+    -10044536470728,
+    -9945093959690
+  ],
+  "material": false,
+  "strict": true,
+  "estimates": 146,
+  "attempted": 146,
+  "passed": 146,
+  "fallback": 0,
+  "row_checks": 146146,
+  "min_margin": "1152485830598652643",
+  "limiting": {
+    "index": 34,
+    "up": 15,
+    "down": 120,
+    "lambda_exact": "-224038939/22280243",
+    "delta_up": "5747/1048576",
+    "delta_down": "5747/1048576"
+  },
+  "scope": "Unrestricted signed physical M0 lower via certified heterogeneous spectator floors, no q refit/physical spin inference"
+}
