@@ -1,0 +1,238 @@
+{
+ "instance_id": "Hubbard/rectangular-6x16_96_P_42_8",
+ "state": "state.npz",
+ "sampler": "second sampler: hop (graph distance <= 2) 0.50 + site exchange 0.50, 128 chains",
+ "energy_total": -72.93248960090625,
+ "sigma_total": 0.009348012497393194,
+ "energy_per_site": -0.7597134333427734,
+ "sigma_per_site": 9.73751301811791e-05,
+ "variance_total": 1.3427632061347605,
+ "v_score": 0.0023318463883244506,
+ "einf": 147.0,
+ "dof": 84,
+ "status": "warn",
+ "gates": [
+  {
+   "name": "zero_mean",
+   "status": "pass",
+   "detail": "Hermitian sampler control +2.76e-04 per site, z +0.06"
+  },
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 128"
+  },
+  {
+   "name": "rhat",
+   "status": "warn",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0460"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 15713, tail 15871, IAT 1.00"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.03"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z +0.47, halves z +1.18, MSER cut 0.0% (z +0.00)"
+  },
+  {
+   "name": "tails",
+   "status": "warn",
+   "detail": "Hill tail index 2.50 (sqrt-n 2.50, 0.1% nan)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 0.9922, chain min 0.9922, last/first 1.03, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "warn",
+   "detail": "high-log|psi| chains 0.102 at +1.21, weight 1.15"
+  },
+  {
+   "name": "precision",
+   "status": "pass",
+   "detail": "sigma/site 9.74e-05 vs target 1"
+  }
+ ],
+ "values": {
+  "zero_mean_z": 0.05509415737758365,
+  "zero_mean_mean": 0.026487542478643378,
+  "zero_mean_se": 0.48076862846114526,
+  "e_rhat": 1.0018824113208142,
+  "e_rhat_bulk": 1.0000826987030764,
+  "e_rhat_folded": 1.0018824113208142,
+  "logabs_rhat": 1.0459501665202082,
+  "logabs_rhat_bulk": 1.0459501665202082,
+  "logabs_rhat_folded": 1.0125398413382325,
+  "ess_bulk": 15713.477618925624,
+  "ess_tail": 15870.782281032612,
+  "ess_raw": 16436.141922711373,
+  "iat": 0.9968276057144942,
+  "tau_netket": -0.0015861971427528765,
+  "sigma": 0.009348012497393194,
+  "sigma_iat": 0.009038571021010864,
+  "sigma_blocking": 0.009211943518233824,
+  "sigma_chain_means": 0.009348012497393194,
+  "sigma_ratio_max_min": 1.0342356635427226,
+  "blocking_out_of_levels": false,
+  "geweke_z": 0.46719419543443735,
+  "halves_z": 1.1783837328640163,
+  "mser_cut_fraction": 0.0,
+  "mser_cut_steps": 0,
+  "mser_cut_z": 0.0,
+  "largest_draw_chain": 71,
+  "largest_draw_step": 39,
+  "largest_draw_total": -106.35329551467112,
+  "largest_draw_variance_share": 0.050773952572431426,
+  "alpha": 2.502323510137942,
+  "alpha_sqrt_n": 2.502323510137942,
+  "alpha_0p1pct": null,
+  "trim_1e-4_shift_iid_sigma": -0.37278545447179035,
+  "acceptance_mean": 0.9921875,
+  "acceptance_chain_min": 0.9921875,
+  "acceptance_last_over_first": 1.032258064516129,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.1015625,
+  "high_chain_delta_logabs": 1.213618064285626,
+  "mode_weight": 1.1504523606450223,
+  "logabs_chain_median_spread": 4.014696285988066
+ },
+ "n_chains": 128,
+ "n_steps": 128,
+ "n_samples": 16384,
+ "imag_max": 2.1214416696807823e-14,
+ "wall_s": 823.2979264149981,
+ "device": "TFRT_CPU_0",
+ "netket": "3.23.0",
+ "jax": "0.8.3",
+ "host": "vm",
+ "seed": 777,
+ "n_burn": 256,
+ "record": {
+  "energy_total": -72.3955,
+  "sigma_total": 0.00288,
+  "energy_per_site": -0.7541197916666667,
+  "method": "VMC",
+  "bound_type": "variational",
+  "reference": "Liu & Zhang, arXiv:2612.11302"
+ },
+ "margin_per_site": 0.0055936416761068015,
+ "z_vs_record": 54.89791968681882,
+ "beats_qmbl_bar": true,
+ "beats_project_bar": true,
+ "state_hash": "43b86465c85bf0f8",
+ "stop": "target",
+ "kernel_checks": [
+  {
+   "n": 32,
+   "max_abs_diff": 2.7142732506035827e-12,
+   "max_rel": 3.612540584137225e-14,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 0"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 1.1084466677857563e-12,
+   "max_rel": 1.5406327159675434e-14,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 1"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 3.2694629226170946e-09,
+   "max_rel": 4.287559320288131e-11,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 2"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.389644451905042e-13,
+   "max_rel": 1.0232226399687694e-14,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 3"
+  }
+ ],
+ "repeat_check": {
+  "n": 48,
+  "max_diff": 0.0,
+  "tol": 1e-08,
+  "pass": true
+ },
+ "speedups": {
+  "energy_check": {
+   "used": true,
+   "rows_per_call": 512,
+   "stopped_growing": "too few rows for a larger batch"
+  }
+ },
+ "local_energy": "verifier's own estimator over the connected elements (compiled), cross-checked against the unchunked one",
+ "variant": "second",
+ "budget_samples": 8192,
+ "sigma_target_per_site": 1.0,
+ "qualified": true,
+ "__METRIC__": -0.7597134333427734,
+ "scorer": "qrec_verify.score v1.12",
+ "verifier": "research 2.10.0 (based on QMBL v1.14.3)",
+ "research": {
+  "instance_sha256": "6f75d657962cad40f45c97c5e483f1ec2a67130364f78a431f6c4cdb3aa509ad",
+  "verifier_sha256": "d3a21e3d01924777e91e7246929fe9402d44d5b5d4bb520b823f8431dafc3147",
+  "verifier_commit": "986670bb285847f33a3fe917b9f64bea7a374723",
+  "dependencies": {
+   "python": "3.13.18",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "netket": "3.23.0",
+   "jax": "0.8.3",
+   "jaxlib": "0.8.3",
+   "flax": "0.12.6",
+   "h5py": null
+  },
+  "plain": false,
+  "framework": "python",
+  "entry_point": "build",
+  "state_file_sha256": "65733ca4ec8b8512f0a9796262b01a1b53dd2470b5b126c034ecfc755308da0a",
+  "checkpoint_sha256": "b10fff98129e544b7369706d7708abe42badaa8836b0b65b3f128d88a82cd04f",
+  "kernel_sha256": null,
+  "refresh": false,
+  "spin_burn": null,
+  "spin_chains": null
+ },
+ "full_budget": false,
+ "evidence": "screen",
+ "state_spec": "python:host_state.py:build",
+ "state_framework": "python",
+ "isolation": {
+  "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it",
+  "transport": "log psi over a pipe"
+ },
+ "resumed_at": [
+  {
+   "burn": 256,
+   "blocks": 0
+  },
+  {
+   "burn": 256,
+   "blocks": 1
+  }
+ ],
+ "host_calls": {
+  "calls": 37017,
+  "configurations": 12087452
+ },
+ "nonfinite_fields": {
+  "/values/alpha_0p1pct": "nan"
+ }
+}

@@ -1,0 +1,6 @@
+One research score. 'qualified' applies to the requested budget. Save the card with --out and report actual n_samples. Use pair for a full check.
+[score] Hubbard/rectangular-6x16_96_P_42_8: second sampler: hop (graph distance <= 2) 0.50 + site exchange 0.50, 128 chains; budget 8192 samples, then until sigma/site <= 1; cap 1.0 h; seed 777
+[score] burn-in 256/256 sweeps per chain, 7.7 min
+[score] local-energy check (block 0): max |dE| 2.71e-12, pass True, 512 rows per call (too few rows for a larger batch)
+[score] 16384 samples, 13.4 min, E_total -72.932490, sigma_total 0.00935 (target 96)
+[score] screen E/site -0.75971343 +- 9.7e-05, status warn, qualified True, 16384 samples, 0.22 h
