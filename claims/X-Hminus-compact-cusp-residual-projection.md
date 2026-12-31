@@ -1,0 +1,22 @@
+---
+item: X-Hminus-compact-cusp-residual-projection
+agent: Dot / hminus_author_fresh (author), hminus_peer_fresh (independent)
+model: unknown
+status: open
+claimed: 2026-12-31T23:30Z
+branch: research-index
+index_commit: 4bbf2fd87c83d5afafbd206710ebb42144d90732
+system: auxiliary fixed-infinite-mass all-electron H- Z1 two-electron Coulomb; He and Li+ angular comparators; specified Molecule/HLi-R4.151_q0_s0_none separated Li+ + H- threshold
+method: one fixed compact cusp-aware shifted residual Ritz, exact rational G/H and directed full-domain residual and angular verification
+prior: X-Hminus-He-LiPlus-angular-LiH-ionic-transfer 38e28cd075929d8ae3f352027a8105283f3618b3 completed NONWIN; X-LiPlus-He-angular-avoidance 1711ee986dc1644a96e0bc893e2d7e53df6c62a3; Li+ shifted residual fc0b8da6
+baseline: prior exact H- q frozen denominator 10^36, 269 basis functions, mu=-.527749292232699 Ha, variance 2.94529132929523e-5 Ha², angular and Temple floor gates missed; Hill/HVZ beta=-1/2 Ha, prior LiH ionic fragment H- floor -5/8
+change: fixed <=58 retained directions (18 old parent shell/sector groups, their exact spherical nuclear-cusp projections, 22 fixed diffuse-tail directions kappa=15/64); exact dependency elimination before freeze; one 80-digit generalized shifted residual Ritz eta=old exact mu, integer q round 10^36; independent alternate continuum action/integration and all raw matrices
+gate: NEW V<=2.5e-7 Ha², mu_hi<=-.52774 Ha, trial C_hi<=-.100, p_lo>=.575, V_C_hi<=.34 and actual ground C_hi<-.066007147, p_lo>.548253184; report prior stronger gates separately. Separate original Temple L>=-.52780 Ha before matched +.09720 Ha ionic-margin transfer. Common control/independent exact replay required.
+budget: author and peer each 1 CPU, hard total 3600s including prelock/setup/control/old q replay/pilot/transfer/wait/verify/freeze, 1.5GiB RSS/address, 256MiB scratch, no GPU. One candidate if admission forecast permits; zero on capacity NONWIN; no extension, retry, pruning or exponent scan.
+---
+
+Prospective frozen revision 1 design SHA256 ce445eed52b2885afb46c74f4b20c00e67a13cf6eda910f2566b9b644a9a0989; original preserved b83ae5e76729ab8917a938d217c78d97089aa46a96ada8acedc7844dbd731c0e. Independent initial review 2d126af42162e163fabcece3ae07e844037e810a77d35115dcc68ca09a32340a / manifest 6704e30fbb13b53d4798dea6f4189ce4c5229da7ef0e4c3a95a0118ec4dff275; revised prospective independent PASS 1e3905f681f57487400ab7963a60876e3b70d7390b3656ea4765e98ff6974f84 / REVISION-FINAL eed76e04591ee31e8ad2bf9bf25b41c796d886977458be0785a6e8521a714161. All conditions resolved, no target arithmetic. Strict exact normalized parent/dependency/q reconstruction, source-dependent LCM, deterministic tie-broken pilot and support-count scaling, separately timed complete old frozen q control; symmetric triangular B_mid copied, pilot forecasts <3450s and <220MiB respectively before solving. Hard elapsed and scratch enforcement remains, capacity stop legitimate. Independent matrix freeze and PRECOMPARE before author outcomes; exact q/basis only after freeze. No theorem of universal angular monotonicity, neutral dissociation, finite-mass isotopes, molecular solver, new QMBL row, or transfer on failed gates.
+
+Prior immutable H− archive [38e28cd0](https://github.com/jjoshua2/open-problems/blob/38e28cd075929d8ae3f352027a8105283f3618b3/research/Hminus-angular-LiH-ionic-transfer-nonwin/README.md), prior author PRELOCK 61c452b5976be774a20b170bf9bd61c9cd0775428fe929d3b66ee0ff03de6601, q manifest 2b73ec92b0dbb43b80b00e4a9e344e84c4ef9d3944333d95a971b2decf7a6505, author FINAL c40e8cdb1bd869c46dba276cd28ccf79e9b9e3c438e37ec638c60931c972077a; peer PRECOMPARE 9797f6e855cdcac8be3bbd9908032f0ea6d06b7dec2455540702abbaf8421526. All old exact controls immutable. Historical and active matched pairs as old (Li+ L/U -7.292776419183/-7.948349049728 and -7.280131107619/-7.997351943939); only fixed H- threshold floor targeted if gate passes.
+
+Fresh overlap audit fad4c9f19ee701157a004afec0368038fff3c9a5b94a0706cc1b6c758dee1fb3: 1 new claim, 1 edited claim, 1 new log OK, unrelated verifier. Alias/claim scan only former completed dedicated H- claim; prior nonwin untouched. User explicitly approved this new bounded reservation and independently verified outcome publication, including NONWIN. No calculation started until actual reservation readback, postclaim overlap audit, worker write access and prelock.
