@@ -2,7 +2,7 @@
 item: X-bcc64-direct100
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-30T19:38Z
 branch: gas-energy-headroom
 index_commit: eca0ac495bd3ac40a043a49e611683f1bba980c3
@@ -18,3 +18,5 @@ budget: Seeds 1006441 parent and 1006442 joint. 64 chains each by 4096 blocks of
 **2026-12-30 20:36 UTC.** At least seven of 32 production chunks saved, including both densities and both starts. First saved direct log and energy indices passed alignment. No change to the pin or budget. Pause on non-finite values, signed or log mismatch, or failed position digest. Wait for all chunks and independent x64 checks before a decision.
 
 **2026-12-30 22:31 UTC.** The original host went offline during production. At least 16/32 chunks were saved locally before access was lost. No estimate from that interrupted job. Restart from the reserved seeds on public CPU runners with the same checkpoint, source, estimator and fixed stop. Four OpenMP threads per bank, independent local build checks before scoring. Exclude all prior draws. Save per-bank evidence as Actions artifacts. Stop on failed native parity or incomplete budget.
+
+**Closed.** Both paired directions favor the joint state. The fresh independent gain was +0.06706 ± 0.04113 µHa/e, below two combined errors. No replacement. [Log and evidence](../log/2026-12-30-X-bcc64-direct100-Codex.md).

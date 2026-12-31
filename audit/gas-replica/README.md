@@ -1,5 +1,7 @@
 # Independent BCC replication and FCC mixing
 
+**Follow-up.** The [direct BCC and paired FCC measurements](../gas-energy/README.md) supersede the next-run suggestions below. Both states remain candidates.
+
 [Reproduce the tests](REPLAY.md) · [Previous warm-up work](../gas-warm/README.md) · [Entry warnings](#corrections-to-other-fcc-comparisons)
 
 - [BCC 64](#bcc-64) gained **0.07050 ± 0.01839 µHa/e** in an independent paired test on the parent. The absolute lead over #457 remains open.

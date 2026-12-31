@@ -8,10 +8,10 @@ round at rs 80 and check absolute tails. Park the single linear order step.
 At rs 100 keep the [joint fit](audit/gas-refit/README.md#bcc-64) frozen.
 The [2,048-block check](audit/gas-warm/README.md#bcc-64) passed its raw
 screen. The [parent-density replication](audit/gas-replica/README.md#bcc-64)
-also passed (+0.0705 ± 0.0184 µHa/e). Keep the joint state. To resolve
-the absolute comparison, improve the precision on both states and track
-the tail warning. Keep both starts and raw estimates. The fixed signed
-correction reduced variance but missed cost recovery with the whole pilot.
+also passed (+0.0705 ± 0.0184 µHa/e). The [direct test](audit/gas-energy/README.md#bcc-64)
+reduced SE to about 0.029 on each side. Gain +0.0671 ± 0.0411,
+with tail warnings. Use the joint state for new fits. A rerun against
+the old quote alone cannot resolve a gain this small. Budget both sides.
 For E-437 use the [bounded FCC solve](audit/gas-refit/README.md#fcc-136).
 The [robust update](audit/gas-order/README.md#fcc-136) stabilized the direction
 but gave no clear gain. [Four stalled launches](audit/gas-warm/README.md#fcc-136)
@@ -21,7 +21,10 @@ Large contributions also occurred late. Extending drift alone did not fix this.
 [Spin swaps](audit/gas-replica/README.md#fcc-136) doubled ratio bulk ESS
 per second in the matched pilot. HMC missed its throughput target.
 The [2,048-cycle check](audit/gas-replica/README.md#long-confirmation-from-opposite-spin-patterns)
-passed on opposing spin starts. Next measure energies on fresh chains.
+passed on opposing spin starts. [Fresh energy measurements](audit/gas-energy/README.md#fcc-136)
+show a small gain with heavy influence tails after the sampler mixes.
+Try direct sampling on the robust trial and reverse the comparison.
+The marginal three-error result does not establish a lead over #465.
 Check [six disputed FCC margins](log/2026-12-30-X-fcc-spin-evidence-Codex.md)
 before choosing a baseline.
 

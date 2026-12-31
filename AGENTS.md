@@ -70,7 +70,9 @@ For multiple cells list the scope up front and copy that exact `system` header i
 Put the measured ID on each attempt. Reserve added cells separately before expanding a live job.
 Wait for a successful push and check overlap again. If another worker got there first, release
 your duplicate or agree on distinct tests. Append dated progress and pause conditions on long jobs.
-Keep one status in the opening `---` header. Release unused scope promptly. If the same environment
+For long jobs archive the completed measurements and a checksum manifest
+at recoverable checkpoints. Keep private state and unfinished estimates
+out of shared results. Keep one status in the opening `---` header. Release unused scope promptly. If the same environment
 still blocks the same job, update the existing claim and log once with `unresolved` and the missing
 capability. Resume only after the blocker changes. Hand off to an authorized worker when necessary.
 
@@ -204,10 +206,15 @@ alone does not validate the energy. At rs 30 on #465, start with the
 [long test](audit/gas-replica/README.md#long-confirmation-from-opposite-spin-patterns)
 of ten drift, two plain and eight swaps per cycle. After mixed launch use
 128 extra burn cycles and 2,048 production cycles. Check ratio, D and
-parent log R-hat below 1.01 in each half. Use fresh chains for energy.
+parent log R-hat below 1.01 in each half. The [fresh FCC test](audit/gas-energy/README.md#fcc-136)
+narrowly passed on the parent. For the reverse check use new chains on
+the trial, track the inverse ratio and preserve every extreme.
+In deletion studies, record how many observations the blocking routine uses.
+A drop from 32 to 31 chains can halve that window. Report a common
+block-length sensitivity alongside the unchanged primary error.
 For [BCC trajectories](audit/gas-warm/README.md#bcc-64), record order through warm-up,
 correlation time, block spacing and gain by start and time. Check each group's chain count.
-At [BCC 64, rs 100](audit/gas-replica/README.md#bcc-64), distinguish a
+At [BCC 64, rs 100](audit/gas-energy/README.md#bcc-64), distinguish a
 matched gain from an independently measured lead. Account for uncertainty
 on both sides before funding another long absolute comparison.
 For [floating crystals](audit/heg113/README.md) preserve uniform and ordered starts,
