@@ -5,6 +5,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 How to add an entry: [README.md](README.md).
 
 166 papers and other teams' entries, 235 formulas, 183 pieces of code, 73 ideas.
+166 papers and other teams' entries, 234 formulas, 181 pieces of code, 74 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -336,6 +337,7 @@ How to add an entry: [README.md](README.md).
 | [Build a total-spin singlet on the nodes of a polarized state](ideas/spin-singlets-from-a-polarized-state.md) | mixed | HEG2D, HEG3D | V-001, E-001, F-001, F-002, V-072, F-109 … |
 | [Separate weights for hopping and exchange instead of plain Lanczos steps](ideas/split-hopping-and-exchange-steps.md) | works | tJ | E-134, F-134, V-103 |
 | [Avoid the cubic cost of the map Jacobian](ideas/stochastic-flow-volume.md) | open | HEG2D | E-166 |
+| [Sum a finished matrix product state over the symmetries of its lattice](ideas/sum-the-images-of-a-matrix-product-state.md) | works | tJ, Hubbard | E-499 |
 | [Test local angular products on both sides of a finite crystal crossing](ideas/transfer-angular-invariants.md) | mixed | HEG2D | Q-06 |
 | [Carry corrections to another size, density or dimension](ideas/transfer-between-sizes-densities-and-dimensions.md) | mixed | HEG2D, HEG3D | V-019, V-086, F-108, F-032, E-029, F-033 … |
 
@@ -443,6 +445,7 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Penalize unbalanced neighbors with a three-electron field, after removing what the pair term already does](ideas/projected-three-electron-field.md) (works on HEG2D, HEG3D; carried over: yes)
 - [Get the signs right before tuning correlation factors](ideas/signs-before-correlation-on-lattices.md) (works on Hubbard, tJ; carried over: partly)
 - [Separate weights for hopping and exchange instead of plain Lanczos steps](ideas/split-hopping-and-exchange-steps.md) (works on tJ)
+- [Sum a finished matrix product state over the symmetries of its lattice](ideas/sum-the-images-of-a-matrix-product-state.md) (works on tJ, Hubbard)
 - [Put the capped periodic field on top of the angular terms](ideas/bounded-field-on-top-of-the-angular-layer.md) (mixed on HEG2D, HEG3D)
 - [Start crystal states from the harmonic lattice and its cubic response](ideas/crystal-energy-from-lattice-dynamics.md) (mixed on HEG2D, HEG3D)
 - [Refit charge and spin wave powers, and couple three waves](ideas/density-waves-in-the-amplitude.md) (mixed on HEG2D, HEG3D)
@@ -492,6 +495,7 @@ Our inference unless marked. Each idea page says what would have to change.
 - [Short-axis snake order for DMRG on narrow open rectangles](ideas/dmrg-ordering-orientation-rectangles.md) (works on tJ)
 - [The error of a chi-limited MPS is geometric, not algebraic](ideas/mps-error-is-geometric-not-algebraic.md) (works on J1J2)
 - [exact-MPS verification is hundreds of times cheaper than the dense cost model suggests](ideas/mps-verification-economics.md) (works on tJ, Hubbard, J1J2, Heisenberg, TFIsing; carried over: yes)
+- [Sum a finished matrix product state over the symmetries of its lattice](ideas/sum-the-images-of-a-matrix-product-state.md) (works on tJ, Hubbard)
 - [Start crystal states from the harmonic lattice and its cubic response](ideas/crystal-energy-from-lattice-dynamics.md) (mixed on HEG2D, HEG3D)
 - [Exact-MPS verification cost ceiling makes large lattice rows a catch-22; cost ~ N chi^3 d D_mpo](ideas/exact-mps-verification-ceiling.md) (mixed on tJ; carried over: partly)
 - [Screen a bounded local-energy step with one random neighbor](ideas/hubbard-bounded-step.md) (mixed on Hubbard)
@@ -542,6 +546,7 @@ Our inference unless marked. Each idea page says what would have to change.
 
 - [The error of a chi-limited MPS is geometric, not algebraic](ideas/mps-error-is-geometric-not-algebraic.md) (works on J1J2)
 - [exact-MPS verification is hundreds of times cheaper than the dense cost model suggests](ideas/mps-verification-economics.md) (works on tJ, Hubbard, J1J2, Heisenberg, TFIsing; carried over: yes)
+- [Sum a finished matrix product state over the symmetries of its lattice](ideas/sum-the-images-of-a-matrix-product-state.md) (works on tJ, Hubbard)
 - [Compress the squared Hamiltonian MPO before contracting for the exact variance](ideas/mps-h2-mpo-compression.md) (mixed on tJ, Hubbard, J1J2, Heisenberg)
 - [Converged-ladder variance extrapolation protocol for exact-MPS energies](ideas/mps-variance-extrapolation-protocol.md) (mixed on tJ, Hubbard, J1J2, Heisenberg)
 
@@ -553,6 +558,10 @@ Our inference unless marked. Each idea page says what would have to change.
 **To HEG:**
 
 - [Converged-ladder variance extrapolation protocol for exact-MPS energies](ideas/mps-variance-extrapolation-protocol.md) (mixed on tJ, Hubbard, J1J2, Heisenberg)
+
+**To HubbardHolstein:**
+
+- [Sum a finished matrix product state over the symmetries of its lattice](ideas/sum-the-images-of-a-matrix-product-state.md) (works on tJ, Hubbard)
 
 **To Transverse-field Ising:**
 
