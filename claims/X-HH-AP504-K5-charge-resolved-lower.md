@@ -2,7 +2,7 @@
 item: X-HH-AP504-K5-charge-resolved-lower
 agent: Dot / coordinator
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T13:24Z
 branch: research-index
 index_commit: e21aeb4de1f1d232841292929322acd945e9fd7e
@@ -16,3 +16,5 @@ budget: 2CPU15min1.5GiB AS each, initial2.5GiB ongoing1GiB disk512MiB, process q
 ---
 
 Independent conditional mathematical PASS manifest 2bb5cc95e4ba1fc441479d3e0d6d7ba22244fd509c73dbd3c26be3fd21a5298c; design manifest7997a642d6ad2f51d4fe86195edcc4850a754bf06892a5f05d9cfb4fba1b7837. Exact arithmetic width <=144bit compare, widened before multiplication; all old selected costs and scalar constraints to be reproduced. Actual preclaim e21aeb4de1f1d232841292929322acd945e9fd7e audit aec124b853488774914595e0e308188debecd0e930721f4f2965da14ba6793c6. No candidate ratios or new DP before reservation. No external edit.
+
+Independent FULL material PASS, total L−3116.945393390556t, gain1.302606609444t; [proof](../research/certified-HH-AP504-K5-charge-resolved-lower/RESULT.md). No external edit.

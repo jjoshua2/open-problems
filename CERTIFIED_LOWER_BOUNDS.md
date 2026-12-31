@@ -9504,3 +9504,11 @@ Same all-electron atom, charge, fixed spin populations and open geometry as the 
 |---|---:|---:|---|---|
 | Atom/Be_q0_s0_augccpcv5z | -153/10 Ha | -153/10 | ATOM-BE-N4-CROSS-RESERVE | ready; derived finite-basis restriction of prior certified full continuum lower, no new optimization |
 | Atom/Li_q0_s1_augccpcv5z | -7803/1000 Ha | -7803/1000 | ATOM-LI-N4-CROSS-RESERVE | ready; derived finite-basis restriction of prior certified full continuum lower, no new optimization |
+
+## HH-AP504-K5-CHARGE-RESOLVED — exact per-electronic ratio lower (December 31 UTC)
+
+Same fixed q, exact simultaneous tail and per-electronic ratio minima instead of one scalar energy floor; independent all20M rows and four complete closed-walk cost arrays. +1.302606609444t, no new eigensolve. [Proof](research/certified-HH-AP504-K5-charge-resolved-lower/RESULT.md).
+
+| QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | -12368830926153/2000000000000 t/site | -779236348347639/250000000000 | HH-AP504-K5-CHARGE-RESOLVED | ready; independently exact full oscillator finite lower |

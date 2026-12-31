@@ -1932,3 +1932,7 @@ AP504 same a,q,balanced tree with fixed beta2/5 half phonon shift improves rigor
 ## O8 full-oscillator charge plateau and derived atomic coverage (December 31 UTC)
 
 Independent exact lower floors and PH certify finite N8 plateau [1.5,2.5]t with ≥.554803442881t competing margin, Δadj≥2.109606885762t. [Proof](research/certified-HH-O8-charge-plateau/RESULT.md). Two previously uncovered open catalogue IDs Be and Li aug-cc-pCV5Z receive exact restriction corollaries from their prior all-electron continuum floors, explicit inherited proof keys, no new discovery. [Proof lineage](research/certified-atom-Be-Li-augccpcv5z-restriction/RESULT.md).
+
+## AP504 charge-resolved row ratio transfer (December 31 UTC)
+
+Reuse frozen K5 positive witnesses with exact per-electronic rr/den minimum in the complete simultaneous tail. This replaces a scalar lower floor with a richer charge-resolved diagonal bound; independent exact min-plus matrix powers and literal fixed-charge path check. +1.302606609444t. [Proof](research/certified-HH-AP504-K5-charge-resolved-lower/RESULT.md). No new q, phase claim, or exact ground equality.
