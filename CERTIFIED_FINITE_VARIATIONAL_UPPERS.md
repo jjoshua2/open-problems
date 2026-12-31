@@ -3460,3 +3460,12 @@ Molecule12 independent exact PASS all 12 distinct source geometries, 9 negative 
 | Molecule/C2H6-bbmep02_q0_s0_none | 9266665919/18000000000 | 9266665919/1000000000 | Exact normalized hydrogenic Slater trial, directed upper envelope | Fixed coarse box envelope 262127829167/1000000000 total; not ground precision or record | [Proof](research/certified-Molecule12-hydrogenic-coverage/RESULT.md) |
 | Molecule/CH3NO-bbmep01_q0_s0_none | 37979632591/24000000000 | 37979632591/1000000000 | Exact normalized hydrogenic Slater trial, directed upper envelope | Fixed coarse box envelope 436831950071/1000000000 total; not ground precision or record | [Proof](research/certified-Molecule12-hydrogenic-coverage/RESULT.md) |
 | Molecule/C4H6-quest_q0_s0_none | 44637071519/15000000000 | 44637071519/500000000 | Exact normalized hydrogenic Slater trial, directed upper envelope | Fixed coarse box envelope 26055512407/40000000 total; not ground precision or record | [Proof](research/certified-Molecule12-hydrogenic-coverage/RESULT.md) |
+
+## BeO two-geometry retrospective upper recovery (December 31 UTC)
+
+Two originally independently audited full all-electron continuum fixed-population (Nup=7, Ndn=5) ground-infimum upper bounds recovered from existing BeO archive. Compact 11e plus dilute far-field down-electron trial sequence, not a total-S eigenstate proof or physical ionization or new candidate. Source hashes, outward rounding, and archive integrity freshly authenticated. Prior L unchanged; no official record or precision claim.
+
+| Actual instance | Physical per-electron upper | Storage total upper | Certificate | Comparator | Proof |
+|---|---:|---:|---|---|---|
+| Molecule/BeO-R9.015_q0_s2_none | -79849013924819/12000000000000 | -79849013924819/1000000000000 | Existing independently audited compact all-electron variational sequence, archival source authenticated | Prior U recovered, not a fresh trial or competitive record | [Proof](research/retrospective-BeO-two-geometry-uppers/README.md) |
+| Molecule/BeO-R8.515_q0_s2_none | -79613224550759/12000000000000 | -79613224550759/1000000000000 | Existing independently audited compact all-electron variational sequence, archival source authenticated | Prior U recovered, not a fresh trial or competitive record | [Proof](research/retrospective-BeO-two-geometry-uppers/README.md) |

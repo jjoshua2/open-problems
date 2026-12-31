@@ -1,0 +1,91 @@
+{
+  "index": "e7414f3ea0c505f7913365b8d238217b2e74001a",
+  "official_tree": "f98923b811e2e8b76bb8ffd1bcebd13217828984",
+  "files": {
+    "AUDIT.md": {
+      "git_blob": "54c21f6af8bd43c9aa9d2a34be64d0f3bc30ecad",
+      "sha256": "1af1f88d7114049e8ea4890f8e23962ff39eeeac5433049b985d2e6f184ab285",
+      "bytes": 4884
+    },
+    "LICENSE": {
+      "git_blob": "b4ef87f2b60a214ca3eb2819f899940fb1ef0c2b",
+      "sha256": "feb39d08315eb3838fc3a12ddc6a085692d4253a30dae51f72a99bd68162205a",
+      "bytes": 11345
+    },
+    "README.md": {
+      "git_blob": "3b937ac06e7e0528859e0045a0ac583b9704548e",
+      "sha256": "3813fcf7cb5155eb9c4f5352aeacb35a32e5644f13c8c9f9b1d7b4289041bcb2",
+      "bytes": 9640
+    },
+    "independent.log": {
+      "git_blob": "efa1a7bfd94d973d03b0d10ad83c33edc70d5537",
+      "sha256": "d3d66561b8e7a52bafeafe571f948db570330f1e2a589db5dc8065781849f33a",
+      "bytes": 378
+    },
+    "independent.py": {
+      "git_blob": "2c5be04fa03b0019a61c312c6cee63db4e54dae5",
+      "sha256": "f8870172b994a2cda80aade3f5d4e6dab33cc7366ccdfb202ac0c18cffc20c7d",
+      "bytes": 3183
+    },
+    "inputs.json": {
+      "git_blob": "e34d0066caa28bc8762129363b4f5c8c506ff0fc",
+      "sha256": "5b506f6f0482b93af2fb77538ef2b50aec5ec2784289caf69e9c710ff72ffc76",
+      "bytes": 5740
+    },
+    "negatives.json": {
+      "git_blob": "983bbed0dae389724bd317d62c2f3d63b52cb87f",
+      "sha256": "660461c811edacc8a78a034e3bed164dfda283746e7b46792ae4ce2059554d32",
+      "bytes": 132710
+    },
+    "rows.json": {
+      "git_blob": "f3c9622f0a71f08caa114af3de93185907a4bcd5",
+      "sha256": "16b0d38211c1e64c6332a6196693b16f5f1a1d96dbda59ba9d4af57023680333",
+      "bytes": 36485
+    },
+    "verify-fixed.py": {
+      "git_blob": "11befd8540ffd5301cbadf3e915102dc97abd41c",
+      "sha256": "6dc00f9f79c062ba442399db2754391f2c3aa8e9c53ae44116fad84b904cd144",
+      "bytes": 5962
+    },
+    "verify.py": {
+      "git_blob": "5e2f0df91edeaa72b1d70462503271e22a0bfee6",
+      "sha256": "9698f64981fb3f48688e08c2274b3dbdaaf1f59dd886af064c28bfcc11e506b3",
+      "bytes": 5937
+    }
+  },
+  "rows": [
+    {
+      "id": "Molecule/BeO-R9.015_q0_s2_none",
+      "source_blob": "e13fe233a43f03d8383e53d7fce5fa2807e8005c",
+      "source_bytes_match": true,
+      "aliases": [
+        "data/Molecule/BeO-R9.015_q0_s2_none.json"
+      ],
+      "upper_native_total": "-79849013924819/1000000000000",
+      "upper_physical_per_electron": "-79849013924819/12000000000000",
+      "lower_native_total": "-56935231/500000",
+      "lower_physical_per_electron": "-56935231/6000000",
+      "lower_proof": "MOLECULE-N3-IMS-CROSS-RESERVE",
+      "scope": "all-electron continuum fixed Nup=7 Ndn=5 (Sz=1), no total-S claim; variational sequence",
+      "direction": "ceil1e-12 Ha of stored sum",
+      "registered_upper": false
+    },
+    {
+      "id": "Molecule/BeO-R8.515_q0_s2_none",
+      "source_blob": "e39ded00343490c2851196adffaeee8d63fe2407",
+      "source_bytes_match": true,
+      "aliases": [
+        "data/Molecule/BeO-R8.515_q0_s2_none.json"
+      ],
+      "upper_native_total": "-79613224550759/1000000000000",
+      "upper_physical_per_electron": "-79613224550759/12000000000000",
+      "lower_native_total": "-115062159/1000000",
+      "lower_physical_per_electron": "-38354053/4000000",
+      "lower_proof": "MOLECULE-N3-IMS-CROSS-RESERVE",
+      "scope": "all-electron continuum fixed Nup=7 Ndn=5 (Sz=1), no total-S claim; variational sequence",
+      "direction": "ceil1e-12 Ha of stored sum",
+      "registered_upper": false
+    }
+  ],
+  "scope": "retrospective archival authentication only; no physical rerun; original proof/audit direct Git files, no original tar manifest"
+}
