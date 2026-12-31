@@ -2,7 +2,7 @@
 item: X-Molecule-all-electron-box-coverage-24
 agent: Dot / hh_hierarchical_peer
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T15:28Z
 branch: research-index
 index_commit: f134dccd989c96bebe8165311d02d3a5672a8a6f
@@ -16,3 +16,5 @@ budget: 1CPU5min256MiB per reserved batch, exact source/table and spin/geometry 
 ---
 
 Design SHA162ae70d69c767857348dbcbfdaf0ddd3de7489bcce732e5343f948761aaab54 manifestd0ddd898342705c7419f06172b8a972caafbb7ae70a7583af3ac85d42775095c fixed-batches86372ded3d225ac1d4fe4680cb8c22ba2bf497089d16e813a98180615938cfb6. Independent prospective 40-source audit digest dd6ef338bbe76c7f8b9a52fc15b87a3862909632c2a5a4db14374d00ae4ab5cc. Exact IDs independently matched; active literal aliases screened, no held Hsheet/Hchain/blind or existing upper proof. Fail affected row if fresh evidence or source restriction conflicts; separate claim from other wave. No target energy arithmetic before reservation.
+
+Independent exact FULL PASS 24/24 broad continuum coverage-only bounds. No replacement or record claim. [Proof](../research/certified-Atom-Molecule-box-coverage-40/RESULT.md).

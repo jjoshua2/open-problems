@@ -1,0 +1,20 @@
+--- failed-prelock/checker.py	2026-12-31 10:30:18.461310329 -0500
++++ checker.py	2026-12-31 10:30:50.080995232 -0500
+@@ -91,7 +91,7 @@
+     for fn in [lag,direct_poly,exchange_poly,moment]:fn.cache_clear()
+     print('synthetic32 PASS wall',elapsed,'forecast seconds',forecast,flush=True)
+ def verify_source(row,inst):
+-    p=inst['params'];n=row['n'];nu=row['up'];nd=row['dn'];w=p['omega']
++    p=inst['params'];n=row['n'];nu=row['up'];nd=row['dn'];w=F(p['omega'])
+     ck(inst['instance_id']==row['id'] and inst['model']=='QDot2D' and inst['lattice']=='harmonic' and inst['boundary']=='O','source identity')
+     ck(set(p)=={'omega','N_up','N_dn'} and n==inst['n_sites']==nu+nd and nu>=nd>=0 and 0<w and p['N_up']==nu and p['N_dn']==nd,'literal parameters')
+     ck(n<=90 and nu<=45,'resource/sector cap')
+@@ -161,7 +161,7 @@
+             ck(r['upper']>=L and r['control']['upper']>=L,'same-scope lower guard')
+             r.update(id=id,source_blob=row['sha'],lower=L,coverage='PASS',controls=controls,elapsed=time.monotonic()-t)
+         except (ValueError,KeyError) as e:r=dict(id=id,coverage='BLOCKED',reason=str(e))
+-        result.append(r);s={k:r[k] for k in ['id','coverage','reason','omega','K','C','lower','upper'] if k in r}
++        result.append(r);(P/'candidate.checkpoint.json').write_text(json.dumps(result,default=enc,indent=2)+'\n');s={k:r[k] for k in ['id','coverage','reason','omega','K','C','lower','upper'] if k in r}
+         if r['coverage']=='PASS':s.update(control_upper=r['control']['upper'],trial_width=str(r['trial_width']))
+         print(json.dumps(s,default=enc),flush=True)
+     (P/'candidate.json').write_text(json.dumps(result,default=enc,indent=2)+'\n')

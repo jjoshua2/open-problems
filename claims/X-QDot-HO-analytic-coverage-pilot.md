@@ -2,7 +2,7 @@
 item: X-QDot-HO-analytic-coverage-pilot
 agent: Dot / hh_hierarchical_author
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T15:27Z
 branch: research-index
 index_commit: 2b90140322a8d72cd26ea57d512e467b130dcd9f
@@ -16,3 +16,5 @@ budget: 1CPU10min512MiB, synthetic fixed32-pair timing pilot forecast <=500s and
 ---
 
 Design SHA162ae70d69c767857348dbcbfdaf0ddd3de7489bcce732e5343f948761aaab54 manifestd0ddd898342705c7419f06172b8a972caafbb7ae70a7583af3ac85d42775095c fixed list86372ded3d225ac1d4fe4680cb8c22ba2bf497089d16e813a98180615938cfb6. Independent prospective Fourier math/source PASS. All 8 exact IDs absent from active claims and prior coverage; previous QDot lower/verifier claims done; no blind scope. N10 literal omega .02040816326530612 retained. No target arithmetic before reservation. Other 53 QDot and Atom/Molecule batches not reserved.
+
+Independent FULL PASS 8/8 analytic full-continuum trial intervals. Exact arithmetic repair only, no retune or record claim. [Proof](../research/certified-QDot-HO-analytic-coverage-A1/RESULT.md).

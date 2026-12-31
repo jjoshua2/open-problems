@@ -1,0 +1,294 @@
+{
+  "Atom_box_batch": {
+    "count": 16,
+    "all_exact_match": true,
+    "rows": [
+      {
+        "id": "Atom/Cl_q0_s1_none",
+        "source_equal": true,
+        "upper_equal": true,
+        "independent": "799/4",
+        "author": "799/4"
+      },
+      {
+        "id": "Atom/Co_q0_s3_none",
+        "source_equal": true,
+        "upper_equal": true,
+        "independent": "1809/4",
+        "author": "1809/4"
+      },
+      {
+        "id": "Atom/Co_q1_s2_none",
+        "source_equal": true,
+        "upper_equal": true,
+        "independent": "845/2",
+        "author": "845/2"
+      },
+      {
+        "id": "Atom/Fe_q0_s4_none",
+        "source_equal": true,
+        "upper_equal": true,
+        "independent": "845/2",
+        "author": "845/2"
+      },
+      {
+        "id": "Atom/Fe_q1_s5_none",
+        "source_equal": true,
+        "upper_equal": true,
+        "independent": "1575/4",
+        "author": "1575/4"
+      },
+      {
+        "id": "Atom/K_q0_s1_none",
+        "source_equal": true,
+        "upper_equal": true,
+        "independent": "969/4",
+        "author": "969/4"
+      },
+      {
+        "id": "Atom/K_q1_s0_none",
+        "source_equal": true,
+        "upper_equal": true,
+        "independent": "441/2",
+        "author": "441/2"
+      },
+      {
+        "id": "Atom/Ni_q0_s2_none",
+        "source_equal": true,
+        "upper_equal": true,
+        "independent": "483",
+        "author": "483"
+      },
+      {
+        "id": "Atom/Ni_q1_s1_none",
+        "source_equal": true,
+        "upper_equal": true,
+        "independent": "1809/4",
+        "author": "1809/4"
+      },
+      {
+        "id": "Atom/P_q0_s3_none",
+        "source_equal": true,
+        "upper_equal": true,
+        "independent": "645/4",
+        "author": "645/4"
+      },
+      {
+        "id": "Atom/S_q0_s2_none",
+        "source_equal": true,
+        "upper_equal": true,
+        "independent": "180",
+        "author": "180"
+      },
+      {
+        "id": "Atom/Si_q0_s2_none",
+        "source_equal": true,
+        "upper_equal": true,
+        "independent": "287/2",
+        "author": "287/2"
+      },
+      {
+        "id": "Atom/V_q0_s3_none",
+        "source_equal": true,
+        "upper_equal": true,
+        "independent": "1357/4",
+        "author": "1357/4"
+      },
+      {
+        "id": "Atom/V_q1_s4_none",
+        "source_equal": true,
+        "upper_equal": true,
+        "independent": "627/2",
+        "author": "627/2"
+      },
+      {
+        "id": "Atom/Zn_q0_s0_none",
+        "source_equal": true,
+        "upper_equal": true,
+        "independent": "1095/2",
+        "author": "1095/2"
+      },
+      {
+        "id": "Atom/Zn_q1_s1_none",
+        "source_equal": true,
+        "upper_equal": true,
+        "independent": "2059/4",
+        "author": "2059/4"
+      }
+    ]
+  },
+  "Molecule_box_first": {
+    "count": 24,
+    "all_exact_match": true,
+    "rows": [
+      {
+        "id": "Molecule/HLi-R2.882_q0_s0_none",
+        "source_equal": true,
+        "upper_equal": true,
+        "independent": "2204094379/100000000",
+        "author": "2204094379/100000000"
+      },
+      {
+        "id": "Molecule/BeH-R2.50748_q0_s1_none",
+        "source_equal": true,
+        "upper_equal": true,
+        "independent": "6069045001/200000000",
+        "author": "6069045001/200000000"
+      },
+      {
+        "id": "Molecule/BH-R2.3109_q0_s0_none",
+        "source_equal": true,
+        "upper_equal": true,
+        "independent": "39663662041/1000000000",
+        "author": "39663662041/1000000000"
+      },
+      {
+        "id": "Molecule/BeH2-cccbdbexp_q0_s0_none",
+        "source_equal": true,
+        "upper_equal": true,
+        "independent": "40891138641/1000000000",
+        "author": "40891138641/1000000000"
+      },
+      {
+        "id": "Molecule/CH-R2.13713_q1_s0_none",
+        "source_equal": true,
+        "upper_equal": true,
+        "independent": "8061500949/200000000",
+        "author": "8061500949/200000000"
+      },
+      {
+        "id": "Molecule/Li2-R5.05086_q0_s0_none",
+        "source_equal": true,
+        "upper_equal": true,
+        "independent": "1571274991/40000000",
+        "author": "1571274991/40000000"
+      },
+      {
+        "id": "Molecule/BH3-cccbdbexp_q0_s0_none",
+        "source_equal": true,
+        "upper_equal": true,
+        "independent": "8180051691/125000000",
+        "author": "8180051691/125000000"
+      },
+      {
+        "id": "Molecule/Be2-R4.64873_q0_s0_none",
+        "source_equal": true,
+        "upper_equal": true,
+        "independent": "30720901499/500000000",
+        "author": "30720901499/500000000"
+      },
+      {
+        "id": "Molecule/B2-R3.00504_q0_s2_none",
+        "source_equal": true,
+        "upper_equal": true,
+        "independent": "4540967497/50000000",
+        "author": "4540967497/50000000"
+      },
+      {
+        "id": "Molecule/CH4-g622e3f_q0_s0_none",
+        "source_equal": true,
+        "upper_equal": true,
+        "independent": "9593953603/100000000",
+        "author": "9593953603/100000000"
+      },
+      {
+        "id": "Molecule/FH-R1.73055_q0_s0_none",
+        "source_equal": true,
+        "upper_equal": true,
+        "independent": "43850325649/500000000",
+        "author": "43850325649/500000000"
+      },
+      {
+        "id": "Molecule/H2O-cccbdbexp_q0_s0_none",
+        "source_equal": true,
+        "upper_equal": true,
+        "independent": "91689533763/1000000000",
+        "author": "91689533763/1000000000"
+      },
+      {
+        "id": "Molecule/H3N-cccbdbexp_q0_s0_none",
+        "source_equal": true,
+        "upper_equal": true,
+        "independent": "9445399373/100000000",
+        "author": "9445399373/100000000"
+      },
+      {
+        "id": "Molecule/FH2-bh76hfhts_q0_s1_none",
+        "source_equal": true,
+        "upper_equal": true,
+        "independent": "52429267507/500000000",
+        "author": "52429267507/500000000"
+      },
+      {
+        "id": "Molecule/BeO-R2.115_q0_s0_none",
+        "source_equal": true,
+        "upper_equal": true,
+        "independent": "126130023641/1000000000",
+        "author": "126130023641/1000000000"
+      },
+      {
+        "id": "Molecule/BeO-R3.515_q0_s2_none",
+        "source_equal": true,
+        "upper_equal": true,
+        "independent": "120103840683/1000000000",
+        "author": "120103840683/1000000000"
+      },
+      {
+        "id": "Molecule/C2-R1.88066_q0_s0_none",
+        "source_equal": true,
+        "upper_equal": true,
+        "independent": "130142262453/1000000000",
+        "author": "130142262453/1000000000"
+      },
+      {
+        "id": "Molecule/C2-R1.88066_q0_s2_none",
+        "source_equal": true,
+        "upper_equal": true,
+        "independent": "130142262453/1000000000",
+        "author": "130142262453/1000000000"
+      },
+      {
+        "id": "Molecule/HNa-R3.56667_q0_s0_none",
+        "source_equal": true,
+        "upper_equal": true,
+        "independent": "114084110057/1000000000",
+        "author": "114084110057/1000000000"
+      },
+      {
+        "id": "Molecule/HMg-R3.26866_q0_s1_none",
+        "source_equal": true,
+        "upper_equal": true,
+        "independent": "130421230001/1000000000",
+        "author": "130421230001/1000000000"
+      },
+      {
+        "id": "Molecule/CHN-bh76hcn_q0_s0_none",
+        "source_equal": true,
+        "upper_equal": true,
+        "independent": "167424182013/1000000000",
+        "author": "167424182013/1000000000"
+      },
+      {
+        "id": "Molecule/CO-R2.14209_q0_s0_none",
+        "source_equal": true,
+        "upper_equal": true,
+        "independent": "82954023013/500000000",
+        "author": "82954023013/500000000"
+      },
+      {
+        "id": "Molecule/N2-R1.6_q0_s0_none",
+        "source_equal": true,
+        "upper_equal": true,
+        "independent": "174125000001/1000000000",
+        "author": "174125000001/1000000000"
+      },
+      {
+        "id": "Molecule/C2H4-g1e449c_q0_s0_none",
+        "source_equal": true,
+        "upper_equal": true,
+        "independent": "42608939727/200000000",
+        "author": "42608939727/200000000"
+      }
+    ]
+  }
+}
