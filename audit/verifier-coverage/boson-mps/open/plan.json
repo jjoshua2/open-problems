@@ -1,0 +1,52 @@
+{
+  "seeds": [
+    750672048,
+    795430038
+  ],
+  "instance_id": "HubbardHolstein/chain_504_A_e504_U5_w5_g2.23607",
+  "inputs": [
+    "--state",
+    "c:/home/claude/work/u5/libstate.so",
+    "--params",
+    "/home/claude/work/u5/s20.bin"
+  ],
+  "provenance": {
+    "instance_sha256": "1b65a8e13d38f17b5c17d37026b66070b6bf1b74cf973764066c4712b5042b31",
+    "verifier_sha256": "16aab30b8360a46fb61518edcc748ac0ba85b99955516b30b589cab94cc8589a",
+    "verifier_commit": "6aee7e004014836c61ff2607555b1c78b7c1e291",
+    "dependencies": {
+      "python": "3.13.18",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "netket": "3.23.0",
+      "jax": "0.8.3",
+      "jaxlib": "0.8.3",
+      "flax": "0.12.6",
+      "h5py": "3.16.0"
+    },
+    "plain": false,
+    "framework": "c",
+    "entry_point": null,
+    "state_file_sha256": "95a4cb24fabab595c6e8e61d45d51b954b90a7c8be9a84ee78fd83f0080cc749",
+    "checkpoint_sha256": "ab42597b986f5c065162fb74938a5dfe04f83d4fb70fb0eebf5f0b4da5dd315f",
+    "kernel_sha256": null,
+    "refresh": false,
+    "spin_burn": null,
+    "spin_chains": null
+  },
+  "instance_file": "instances/HubbardHolstein/chain_504_A_e504_U5_w5_g2.23607.json",
+  "reference_file": null,
+  "reference_sha256": null,
+  "mode": "research",
+  "max_hours": 14.0,
+  "continues": true,
+  "runtime": {
+    "machine": "x86_64",
+    "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "cores": 4,
+    "env": {
+      "OMP_NUM_THREADS": "3",
+      "JAX_ENABLE_X64": "true"
+    }
+  }
+}

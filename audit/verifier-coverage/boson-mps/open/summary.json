@@ -1,0 +1,40 @@
+{
+  "mode": "research",
+  "passed": true,
+  "problems": [],
+  "energy_per_site": -1.5775934154410916,
+  "sigma_per_site": 7.999653951529664e-06,
+  "agreement_sigmas": 0.7584562220884474,
+  "warnings": [
+    [
+      "tails"
+    ],
+    [
+      "tails",
+      "modes"
+    ]
+  ],
+  "speedups": [
+    {
+      "energy_check": {
+        "used": true,
+        "rows_per_call": 64,
+        "stopped_growing": "too few rows for a larger batch"
+      }
+    },
+    {
+      "energy_check": {
+        "used": true,
+        "rows_per_call": 64,
+        "stopped_growing": "too few rows for a larger batch"
+      }
+    }
+  ],
+  "unreliable_sigma_seeds": [],
+  "burn_cap_seeds": [],
+  "skipped_kernel_check_seeds": [],
+  "nonfinite_fields_by_sampler": [
+    {},
+    {}
+  ]
+}

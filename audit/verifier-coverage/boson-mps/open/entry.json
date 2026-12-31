@@ -1,0 +1,74 @@
+{
+ "instance_id": "HubbardHolstein/chain_504_A_e504_U5_w5_g2.23607",
+ "verifier": "research 2.10.0 (based on QMBL v1.14.3)",
+ "measurements": [
+  {
+   "seed": 750672048,
+   "energy_per_site": -1.5775998411346712,
+   "sigma_per_site": 1.1652056446990194e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 9728.521246893999,
+   "state_hash": "754daa3aeca1b133",
+   "variant": "first",
+   "verifier": "research 2.10.0 (based on QMBL v1.14.3)"
+  },
+  {
+   "seed": 795430038,
+   "energy_per_site": -1.5775876863803509,
+   "sigma_per_site": 1.1002320386948905e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 19632.417647213,
+   "state_hash": "754daa3aeca1b133",
+   "variant": "second",
+   "verifier": "research 2.10.0 (based on QMBL v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "second"
+ ],
+ "second_sampler": true,
+ "evidence": "research only",
+ "research": {
+  "instance_sha256": "1b65a8e13d38f17b5c17d37026b66070b6bf1b74cf973764066c4712b5042b31",
+  "verifier_sha256": "16aab30b8360a46fb61518edcc748ac0ba85b99955516b30b589cab94cc8589a",
+  "verifier_commit": "6aee7e004014836c61ff2607555b1c78b7c1e291",
+  "dependencies": {
+   "python": "3.13.18",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "netket": "3.23.0",
+   "jax": "0.8.3",
+   "jaxlib": "0.8.3",
+   "flax": "0.12.6",
+   "h5py": "3.16.0"
+  },
+  "plain": false,
+  "framework": "c",
+  "entry_point": null,
+  "state_file_sha256": "95a4cb24fabab595c6e8e61d45d51b954b90a7c8be9a84ee78fd83f0080cc749",
+  "checkpoint_sha256": "ab42597b986f5c065162fb74938a5dfe04f83d4fb70fb0eebf5f0b4da5dd315f",
+  "kernel_sha256": null,
+  "refresh": false,
+  "spin_burn": null,
+  "spin_chains": null
+ },
+ "problems": [],
+ "verified": true,
+ "claim_ready": true,
+ "new_record": null,
+ "unreliable_sigma_seeds": [],
+ "agreement_sigmas": 0.7584562220884474,
+ "energy_per_site": -1.5775934154410916,
+ "sigma_per_site": 7.999653951529664e-06,
+ "energy_total": -795.1070813823102,
+ "sigma_total": 0.00403182559157095,
+ "target": null,
+ "gap": null,
+ "first_state_candidate": true,
+ "below_estimates": []
+}

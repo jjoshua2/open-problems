@@ -7,9 +7,9 @@ this page is an official measurement. QMBL accepts an entry of a new kind only w
 | Kind | Rows | Covered | Where | What is missing |
 |---|---:|---:|---|---|
 | Quantum dots (`QDot2D`) | 80 | 80 | research verifier 2.8.0 | nothing |
-| `Holstein` | 29 | 29 | [#37](https://github.com/jjoshua2/verifier/pull/37) | nothing |
-| `HubbardHolstein` | 43 | 43 | #37 | nothing. A 32-site pair passes |
-| `BoseHubbard` | 8 | 8 | #37 | nothing |
+| `Holstein` | 29 | 29 | [#37](https://github.com/jjoshua2/verifier/pull/37), matrix product states in draft [#49](https://github.com/jjoshua2/verifier/pull/49) | nothing |
+| `HubbardHolstein` | 43 | 43 | #37, draft #49 | nothing. A 32-site pair passes, and [two on 504 sites](boson-mps/README.md) |
+| `BoseHubbard` | 8 | 8 | #37, draft #49 | nothing |
 | Atoms and molecules, all electrons, no basis | 286 | 286 | [#38](https://github.com/jjoshua2/verifier/pull/38) | a full pair on a heavy atom. Helium passes one, and an argon determinant passes shorter runs of both samplers |
 | Hydrogen solids (`Solid`) | 11 | 11 | [#39](https://github.com/jjoshua2/verifier/pull/39) | nothing. A trained 16-atom state passes a pair |
 | Spin chains of 100 sites, 24-site Hubbard chain, 576-site kagome, 144-site triangular cylinder | 8 | 8 | [#40](https://github.com/jjoshua2/verifier/pull/40) | the row of the cylinder does not say how its ends are cut. Zigzag ends are assumed, so its results are marked `provisional`, are not compared with the listed energies and are never ready for a claim |
