@@ -1,0 +1,33 @@
+{
+  "content_keys": 111,
+  "file_counts_by_origin": {
+    "old_failed": 9,
+    "old_strict": 42,
+    "payload": 92
+  },
+  "files": 143,
+  "logical_bytes": 299032231,
+  "logical_bytes_by_origin": {
+    "old_failed": 14683599,
+    "old_strict": 207016802,
+    "payload": 77331830
+  },
+  "payload_files": 85,
+  "prior_archive_checks": {
+    "old_failed": {
+      "archive_hardlinks": 0,
+      "archive_regular_members": 58,
+      "new_content_hashes_assigned": 7
+    },
+    "old_strict": {
+      "archive_hardlinks": 19,
+      "archive_regular_members": 100,
+      "new_content_hashes_assigned": 19
+    }
+  },
+  "roots": [
+    "holstein_P30_g162481_frozen_threshold_resource_retry_author",
+    "holstein_P30_g162481_frozen_threshold_resource_retry_peer"
+  ],
+  "unique_payload_bytes": 43827452
+}

@@ -9709,3 +9709,11 @@ One fixed regenerated original L2/M52 positive witness, exact factorial-gauge an
 | QMBL instance | Certified lower | QMBL storage total lower | Key | Status |
 |---|---:|---:|---|---|
 | Holstein/chain_30_P_f1_w0.5_g1.62481 | -5.4815 t total | -5.4815 | HOLSTEIN-P30-WINDOW-STRICT-G162481 | ready; independently verified exact infinite oscillator floor and Young positive witness |
+
+## HOLSTEIN-P30-FROZEN-THRESHOLD-MAX-G162481 — exact resource-only completion retry (December 31 UTC)
+
+Separate user-approved resource-only retry of original same frozen M52 witness. Old baseline 4,187,106 rows verified byte-exact; complete 26,235 grouped constraints and 41 screens/fresh lo and adjacent, all final rows and exact infinite oscillator tail independently replayed. 2 zero rows, 4,187,104 positive, next tick fails two boundary groups (first row1430, −1). Exact maximal frozen grid lower L below; unchanged U−5.480889843574t, gain≥.000464708906498t, width≤.000145447520t. No new energy fit or FP32, historical floating-allowance rows remain conditional. [Proof](research/certified-Holstein-P30-g162481-frozen-threshold-max/README.md).
+
+| QMBL instance | Certified lower | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Holstein/chain_30_P_f1_w0.5_g1.62481 | -1542774280910827/281474976710656 t total | -1542774280910827/281474976710656 | HOLSTEIN-P30-FROZEN-THRESHOLD-MAX-G162481 | ready; exact independent full oscillator and adjacent-grid failure |
