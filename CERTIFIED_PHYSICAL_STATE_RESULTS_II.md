@@ -1596,3 +1596,8 @@ Actual periodic14 N8 t1 U10; sign-free odd M1=5+3, irreducibility PF, nonzero ov
 ## Actual P14 Hubbard U10 unrestricted interval from diamagnetic comparison (December 30)
 
 Full physical M0=4+4 every fixed N8 spin multiplet, literal periodic seam positive; signless comparator only. Exact global [−10.055500372610,−9.945093959690]t width.110406412920, strict improvement over free floor ≥3.646209778t. No global spin identity; prior lowest S1 spatial triplet preserved, possible competing singlet unresolved. [Independent proof](research/certified-Hubbard-P14-U10-M0-diamagnetic-lower/RESULT.md).
+
+## Actual tV P16 V10: finite half-filled grand-canonical plateau (December 31 UTC)
+
+For the same unshifted 4×4 periodic spinless nearest-neighbor Hamiltonian at t=1,V=10, every grand-canonical ground state has **N=8 for 6.4<μ/t<33.6**. Exact signed half-bond plaquette decomposition gives H−20N≥−816/5+(84/5)|N−8| by local q2 Schur margin1/130 and number triangle; compare the checkerboard Fock upper E8≤0. Independently validated all16 plaques, 32 twice-counted bonds, 2,097,152 signed embedded hopping links and all16 other particle sectors; strict interior only. Distinct from earlier skipped-number chord, which excludes N5,6,10,11 for every μ but does not prove a winning sector. No new eigensolve, true N8 energy, exact endpoint, within-N8 uniqueness, spatial checkerboard order or thermodynamic phase. [Independent proof](research/certified-tV-P16-V10-half-filled-plateau/RESULT.md).
+

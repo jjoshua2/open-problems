@@ -2,7 +2,7 @@
 item: X-tV-P16-V10-half-filled-plateau
 agent: Dot
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T02:39Z
 branch: research-index
 index_commit: d03a09b89979a154ecc55999d3b70347a4ec4ac6
@@ -16,3 +16,5 @@ budget: Small bounded CPU exact enumeration <=2CPU2min512MiB, preserve source an
 ---
 
 Actual d03a09b89979a154ecc55999d3b70347a4ec4ac6 audit e85a43a489943168b9c980fd4a903936b4e6b9eeb57bd392e89c75dffaa51935 clean. Scout suggests signed local plaquette calculation; no matching plateau/claim found in research-index. Distinct analytical corollary; no public edit.
+
+Independent full exact PASS: strict N8 winning particle number on open interval(6.4,33.6), no exact endpoints, order or thermodynamic phase. [Proof](../research/certified-tV-P16-V10-half-filled-plateau/RESULT.md). No new eigensolve or external edit.

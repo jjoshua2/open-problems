@@ -1,0 +1,60 @@
+{
+  "source_sha256": "342d97fbe9a698d809d161101a7cd0748f2709e790449ab0103d87d26c97ad1c",
+  "bonds": 32,
+  "plaquettes": 16,
+  "local_q2_B": [
+    [
+      -1,
+      -1,
+      1,
+      -1
+    ],
+    [
+      1,
+      -1,
+      -1,
+      -1
+    ]
+  ],
+  "BBt": [
+    [
+      4,
+      0
+    ],
+    [
+      0,
+      4
+    ]
+  ],
+  "schur": "1/130",
+  "signed_embedding_links": 2097152,
+  "wrapped_links": 524288,
+  "physical_diagonals": 65536,
+  "all_number_triangle": 65536,
+  "checkerboard_mask": 42405,
+  "mu_open": [
+    "32/5",
+    "168/5"
+  ],
+  "sector_excess_formula": "(84/5-abs(mu-20))*abs(N-8)-16/5",
+  "edge_margins": {
+    "0": "112/5",
+    "1": "96/5",
+    "2": "16",
+    "3": "64/5",
+    "4": "48/5",
+    "5": "32/5",
+    "6": "16/5",
+    "7": "0",
+    "9": "0",
+    "10": "16/5",
+    "11": "32/5",
+    "12": "48/5",
+    "13": "64/5",
+    "14": "16",
+    "15": "96/5",
+    "16": "112/5"
+  },
+  "scope": "Finite N=8 strict winning particle-number sector in open interval; no uniqueness/order/phase, exact endpoints or new eigensolve.",
+  "wall_seconds": 3.17447951399663
+}
