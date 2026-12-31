@@ -13,6 +13,7 @@ energy, the 30 hydrogen atoms, and also below this index's previous -0.5075178. 
 | `Solid/H-bcc-2x2x2_16_P_rs1.31_none` | plane-wave determinant with a trained Jastrow factor ([code](jastrow/)) | none, the bare determinant has -0.38943 | 592016874, 899777457 | -0.474925(339) | -0.473775(391) | -0.474431(256) | pass, no warnings, 2.2 combined SE apart |
 | `Hchain/chain_30_O_R3.6_ccpvqz` | product of full-CI states of three groups of ten atoms, one 1s orbital per atom ([code](tiles/)) | -0.5098140800 per atom | 2468818266, 3645874966 | -0.5098152(27) | -0.5098122(30) | -0.5098138(20) | pass, R-hat warns in both. Listed: -0.5053287 (Hartree-Fock) |
 | `Atom/Fe_q0_s4_none_ccecp` | Hartree-Fock determinant with a trained Jastrow factor ([code](jastrow/)) | none, the bare determinant has -122.57164 | 2673014468, 161413778 | -123.23767(129) | -123.23830(132) | -123.23798(92) | pass, no warnings, 0.3 combined SE apart. Listed: -123.3754 |
+| `Atom/Be_q0_s0_augccpcv5z`, all 181 functions, scored with random excitations (draft [#51](https://github.com/jjoshua2/verifier/pull/51)) | product of a core and a valence geminal ([code](geminals/)) | -14.6289036893 | 3009066750, 1146231168 | -14.62225(439) | -14.63003(456) | -14.62599(316) | pass, tails warn. The full-CI state above is lower |
 
 **What failed first.**
 
