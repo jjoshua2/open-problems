@@ -14,3 +14,5 @@ change: Add reciprocal shell and finite-range pair fields plus kinetic control, 
 gate: Pursue fresh replication only if the combined larger-of-blocking-or-refit-jackknife error falls by at least 10 percent, both time halves and starts agree within three errors, and gradient, periodicity, divergence and raw replay checks pass. Exploratory only, never revise the earlier decision
 budget: One analysis of both full 64 by 2048 banks, no new chains. Max 4 CPU hours. Stop on missing coordinates, digest mismatch or parity failure. Distinct from Q-21 at rs 125
 ---
+
+**2026-12-31 22:50 UTC.** Both original position archives verified by SHA-256. The strict native check passed and the parent replay finished. Recomputing the joint gradients, without drawing any new positions.
