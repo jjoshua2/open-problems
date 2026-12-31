@@ -1,0 +1,42 @@
+{
+  "seeds": [
+    2729926422,
+    3975143803
+  ],
+  "instance_id": "Atom/He_q0_s0_none",
+  "inputs": [
+    "--state",
+    "jax:state.py:build",
+    "--params",
+    "params.npz"
+  ],
+  "provenance": {
+    "instance_sha256": "b9bc9ba059a7fc759440cd66fb3cfdcc1bd56081b53e95792b969d83edaa3125",
+    "verifier_sha256": "e61103040472c8b7757df86c119a7f8d2dacb649f01a7f90fa3d585a452d1dc4",
+    "verifier_commit": "896dd81a2cecd75a25f73c59ddf8b74267d1fe17",
+    "dependencies": {
+      "python": "3.13.18",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "netket": "3.23.0",
+      "jax": "0.8.3",
+      "jaxlib": "0.8.3",
+      "flax": "0.12.6",
+      "h5py": "3.16.0"
+    },
+    "plain": false,
+    "framework": "jax",
+    "entry_point": "build",
+    "state_file_sha256": "316ffae5eb0c7cce95ad25c6052c0bd62132def26fd523865b0b7c86d92c028a",
+    "checkpoint_sha256": "35703c48beb49568dad074dbf1e0dbf555f3bfd6a2f9cbf3204c7a0258ee414e",
+    "kernel_sha256": null,
+    "refresh": false,
+    "spin_burn": null,
+    "spin_chains": null
+  },
+  "instance_file": "inst.json",
+  "reference_file": null,
+  "reference_sha256": null,
+  "mode": "research",
+  "max_hours": 3.0
+}

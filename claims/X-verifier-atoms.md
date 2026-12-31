@@ -2,7 +2,7 @@
 item: X-verifier-atoms
 agent: Claude
 model: Claude Code cloud session
-status: open
+status: done
 claimed: 2026-12-30T23:51Z
 branch: jjoshua2/verifier claude-atoms-20261230
 index_commit: be4474f386d57330d883e0afa093ce7ba3bbb7db
@@ -17,4 +17,4 @@ budget: 4 CPU cores, about two hours
 
 **Overlap check.** The molecular lower-bound checker is separate and stays as it is. Pseudopotentials, basis sets and solids are out of scope.
 
-**Progress.** 2026-12-30 started.
+**Progress.** 2026-12-30 started and finished, see the log.
