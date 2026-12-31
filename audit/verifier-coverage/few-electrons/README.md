@@ -25,4 +25,18 @@ about 1e-5 estimated numerical precision, not a rigorous enclosure. The listed v
 
 **Possible operator-convention mismatch.** The full-field CPP includes electron-pair cross terms. The exploratory extrapolation with that term gives -1.01206; excluding it gives -1.01317, close to the listed -1.01315. Wang et al. Eq. 11 displays a radial one-body CPP; Trail and Needs Eq. 3–4 describe a many-body CPP, with the radial expression restricted to one valence electron. The unpublished runtime implementation is not independently verified. The discrepancy is not a certified ground-energy exclusion: the current rigorous common lower -1.381509762397004 Ha cannot rule out the listed number. The NIST ionisation sum is for a different all-electron Hamiltonian. Thirteen CPP-on labels warrant a convention check, not a conclusion that thirteen energies are wrong. See [independent evidence-gap audit](ecepp-convention-review.md). The numerical table is unchanged.
 
+**Full pairs of the research verifier on the exact one-electron states**, 1,048,576 samples each, commit 73fff92. All eight pass, and the two scores
+agree to 3e-9 hartree. They are candidates for when a verifier of QMBL covers these rows.
+
+| Row | Seeds | Pair | Radial equation |
+|---|---|---:|---:|
+| `Atom/Li_q0_s1_none_bfd` | 4269398546, 1723923768 | -0.1963259199 | -0.1963259199 |
+| `Atom/Li_q0_s1_none_ccecp` | 967771887, 3723680106 | -0.1968528405 | -0.1968528405 |
+| `Atom/Li_q0_s1_none_ecepp` | 1653856927, 2302701124 | -0.1978502645 | -0.1978502645 |
+| `Atom/Li_q0_s1_none_eceppnocpp` | 120832258, 1724336895 | -0.1958637726 | -0.1958637726 |
+| `Atom/Li_q0_s1_none_stu` | 2865411214, 3816026094 | -0.1960367010 | -0.1960367010 |
+| `Atom/Na_q0_s1_none_bfd` | 618512945, 3210035840 | -0.1821439408 | -0.1821439408 |
+| `Atom/Na_q0_s1_none_ccecp` | 1696977022, 2936296321 | -0.1862061256 | -0.1862061256 |
+| `Atom/Na_q0_s1_none_stu` | 2479889976, 3990222581 | -0.1821270440 | -0.1821270440 |
+
 Scripts: `two.py L m rows...`, `make.py row` with `state_one.py`, and `make_two.py row L m` with `state_two.py` for the verifier.

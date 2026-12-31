@@ -47,7 +47,11 @@ pass, with a warning for heavy tails, which determinants without cusps have. Fil
 | Same for water | 1687859435, 2662522890 | -16.72369 ± 0.00376, -16.71989 ± 0.00366 | -16.72174 ± 0.00262 | -16.721953 |
 | Plane waves in bcc hydrogen, 16 atoms, rs 1.31 | 3017276134, 2721143973 | -6.25197 ± 0.01601, -6.24479 ± 0.02286 | -6.24961 ± 0.01312 | -6.230817 |
 
-Argon with all electrons, 65,536 samples in each sampler, seed 11: -526.650 ± 0.180 and -526.301 ± 0.942, known -526.79987. Not a pair.
+Argon with all electrons, 65,536 samples in each sampler, seed 11: -526.650 ± 0.180 and -526.301 ± 0.942, known -526.79987. Zinc, 30 electrons, the same way:
+-1778.74 ± 1.19 and -1773.00 ± 2.58, known -1777.4811. These are not pairs.
+
+**Rows with one or two valence electrons** were also solved without sampling, and the eight with one electron pass a full pair at their exact energy, see
+[few-electrons](../audit/verifier-coverage/few-electrons/README.md). One listed value does not fit its potential.
 
 **Two mistakes on the way.** The eCEPP tables and the Li and Be functions were first reported as out of reach. Both are in public
 repositories (QMCPACK's pseudopotential library and Psi4). And pyscf's own Hartree-Fock drops a nearly dependent combination of functions in aug-cc-pCV5Z,
