@@ -1960,3 +1960,7 @@ Recover a source-specific directed 12x32 periodic floor from pre-existing generi
 ## Complex SOC donor19 transfer (December 31 UTC)
 
 Source-authenticated SOC19 exact complex six family projection and total-charge certificate transfers previous noSOC19 donor law. +1.291389190eV vs matched scalar, first all-Fock floor. [Proof](research/certified-impurity-SOC19-complex-bath-transfer/RESULT.md). Nominal DMRG not a rigorous upper.
+
+## Signed t2 Hamiltonian chord at fixed density (December 31 UTC)
+
+Two archived generic t2−.3/−.2 SOS floors, actual PA16x16 finite losses and target d107/128 slopes, exact chord yields first t12 lower. Independent dyadic Fourier free control material gain ≥.6492235999t/site, inherited bounded-rounding. [Proof](research/certified-Hubbard-PA256-t12-chord/RESULT.md).

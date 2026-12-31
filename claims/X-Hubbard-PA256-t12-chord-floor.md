@@ -2,7 +2,7 @@
 item: X-Hubbard-PA256-t12-chord-floor
 agent: Dot / coordinator
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T14:00Z
 branch: research-index
 index_commit: ba6c95d1982a46e28ee8eb93737aad138343170c
@@ -16,3 +16,5 @@ budget: 1CPU5min256MiB, verify literal source/hash, parent arrays finite positiv
 ---
 
 Prospective manifest245703bb8df7343599072fb5a31fc2bbbb7d200cb447c373a791d71695a21ce0 independent math PASS0f52370cb0161ae8889ad6e179465b4b7ddbb281bddd0b2e0ef60bd5a89bfe00. Actual PA t2 coefficient +1/4 on interior diagonal hopping, row0 and all boundary crossing signs exact. No historical VMC seam claim. No candidate arithmetic until fresh reservation.
+
+Independent FULL material PASS L−224.792320t, exact basic free control and inherited rounding. [Proof](../research/certified-Hubbard-PA256-t12-chord/RESULT.md).
