@@ -25,6 +25,28 @@ about 1e-5 estimated numerical precision, not a rigorous enclosure. The listed v
 
 **Possible operator-convention mismatch.** The full-field CPP includes electron-pair cross terms. The exploratory extrapolation with that term gives -1.01206; excluding it gives -1.01317, close to the listed -1.01315. Wang et al. Eq. 11 displays a radial one-body CPP; Trail and Needs Eq. 3–4 describe a many-body CPP, with the radial expression restricted to one valence electron. The unpublished runtime implementation is not independently verified. The discrepancy is not a certified ground-energy exclusion: the current rigorous common lower -1.381509762397004 Ha cannot rule out the listed number. The NIST ionisation sum is for a different all-electron Hamiltonian. Thirteen CPP-on labels warrant a convention check, not a conclusion that thirteen energies are wrong. See [independent evidence-gap audit](ecepp-convention-review.md). The numerical table is unchanged.
 
+**The other rows, by means in a Hartree-Fock determinant** (`polarization.py`, aug-cc-pVTZ, exploratory like the numbers above). The first column is the
+listed energy with core polarization minus the one without, the others the mean of each form of the term, in millihartree. A mean leaves out
+relaxation and correlation, about 0.3 to 1.2 millihartree here. In all 12 rows with three or more electrons or a hydrogen nucleus the listed change is
+near the one-body form, which is also the form that Wang et al. display.
+
+| Row | Listed change | One-body form | Whole term |
+|---|---:|---:|---:|
+| Li (one electron) | -1.98 | -2.03 | -2.03 |
+| Be | -5.45 | -5.16 | -5.16 |
+| B | -9.87 | -9.47 | -8.28 |
+| C | -14.42 | -13.83 | -11.24 |
+| N | -20.32 | -19.65 | -15.39 |
+| O | -15.33 | -14.98 | -10.73 |
+| F | -15.92 | -15.53 | -10.59 |
+| LiH | -4.21 | -4.37 | -3.26 |
+| BeH2 | -9.07 | -8.59 | -5.90 |
+| BH3 | -13.88 | -13.02 | -9.41 |
+| CH4 | -18.50 | -17.31 | -12.75 |
+| NH3 | -22.63 | -21.53 | -16.43 |
+| H2O | -16.58 | -15.90 | -11.24 |
+| HF | -16.49 | -15.94 | -10.83 |
+
 **Full pairs of the research verifier on the exact one-electron states**, 1,048,576 samples each, commit 73fff92. All eight pass, and the two scores
 agree to 3e-9 hartree. They are candidates for when a verifier of QMBL covers these rows.
 
