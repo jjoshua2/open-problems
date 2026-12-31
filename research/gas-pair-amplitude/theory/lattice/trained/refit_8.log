@@ -1,0 +1,8 @@
+U 8 parent misses 0.017756, 124 response numbers, 30 s
+parent and H on it                                 misses 0.004577, closes 74.2% of the parent error, 26.2% of what the response leaves
+response                                           misses 0.006205, closes 65.1% of the parent error, 0.0% of what the response leaves
+response and H on the parent                       misses 0.001442, closes 91.9% of the parent error, 76.8% of what the response leaves
+  kinetic energy alone                             misses 0.001457, closes 91.8% of the parent error, 76.5% of what the response leaves
+  kinetic energy split by doubly occupied ends     misses 0.001299, closes 92.7% of the parent error, 79.1% of what the response leaves
+  H once and twice                                 misses 0.000424, closes 97.6% of the parent error, 93.2% of what the response leaves
+parent, H once and twice                           misses 0.001455, closes 91.8% of the parent error, 76.6% of what the response leaves

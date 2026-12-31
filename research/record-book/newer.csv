@@ -1,0 +1,107 @@
+instance_id,energy,sigma,source
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.2,-0.62463,0.00014,log/2026-12-24-X-hubbard-u12-tprime-CLAUDE.md
+HEG2D/square_114_P_57_57_20,-0.0462473,0.0000047,log/2026-12-23-X-refit-114b20-MUSE.md
+HEG2D/square_26_P_13_13_30,-0.0319823,0.0000007,"thread Plan new physics for new records, own sampling, entry ready"
+HEG2D/square_21_P_21_0_30,-0.0320581,0.0000007,"thread Plan new physics for new records, own sampling"
+HEG2D/square_18_P_9_9_0.5,0.49374,0.00011,"thread Improve dense 2D electron gas records, two verifier runs"
+HEG2D/square_26_P_13_13_0.5,0.7342,0.0002,"thread Improve dense 2D electron gas records, own sampling"
+HEG3D/sc_14_P_7_7_3,-0.0740406,0.0000146,log/2026-12-23-X-dress-3d-14-CLAUDE.md
+HEG3D/sc_14_P_7_7_4,-0.0826027,0.0000103,log/2026-12-23-X-dress-3d-14-CLAUDE.md
+HEG3D/sc_14_P_7_7_6,-0.0744361,0.0000064,log/2026-12-23-X-dress-3d-14-CLAUDE.md
+HEG3D/sc_14_P_7_7_7,-0.0689032,0.0000054,log/2026-12-23-X-dress-3d-14-CLAUDE.md
+HEG3D/sc_14_P_7_7_8,-0.0637830,0.0000045,log/2026-12-23-X-dress-3d-14-CLAUDE.md
+HEG3D/sc_14_P_7_7_9,-0.0592039,0.0000039,log/2026-12-23-X-dress-3d-14-CLAUDE.md
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.45,-0.63429,0.00017,log/2026-12-24-X-hubbard-u12-tprime-CLAUDE.md
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.4,-0.63166,0.00017,log/2026-12-24-X-hubbard-u12-tprime-CLAUDE.md
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.35,-0.6298,0.00014,log/2026-12-24-X-hubbard-u12-tprime-CLAUDE.md
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.3,-0.62865,0.00016,log/2026-12-24-X-hubbard-u12-tprime-CLAUDE.md
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.2,-0.6268,0.00013,log/2026-12-24-X-hubbard-u12-tprime-CLAUDE.md
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.1,-0.62623,0.00017,log/2026-12-24-X-hubbard-u12-tprime-CLAUDE.md
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.5,-0.63574,0.00017,log/2026-12-24-X-hubbard-u12-tprime-CLAUDE.md
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.45,-0.63345,0.00016,log/2026-12-24-X-hubbard-u12-tprime-CLAUDE.md
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.4,-0.63029,0.00016,log/2026-12-24-X-hubbard-u12-tprime-CLAUDE.md
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.35,-0.62865,0.00013,log/2026-12-24-X-hubbard-u12-tprime-CLAUDE.md
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.3,-0.62704,0.00014,log/2026-12-24-X-hubbard-u12-tprime-CLAUDE.md
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.1,-0.62332,0.00013,log/2026-12-24-X-hubbard-u12-tprime-CLAUDE.md
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.2,-0.65936,0.00011,log/2026-12-24-X-hubbard-u12-tprime-CLAUDE.md
+HEG2D/square_113_P_113_0_10,-0.0845793,0.0000018,log/2026-12-23-X-refit-113p10-CLAUDE.md
+Heisenberg/pyrochlore-4x4x4_256_P,-0.48917,0.00004,log/2026-12-24-X-spin-phase-map-4-Claude.md
+HEG3D/fcc_130_P_65_65_30,-0.0226628,0.0000006,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_130_P_65_65_40,-0.0176303,0.0000004,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_130_P_65_65_50,-0.0144528,0.0000003,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_130_P_65_65_60,-0.0122605,0.0000002,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_130_P_65_65_70,-0.0106547,0.0000002,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_130_P_65_65_80,-0.0094265,0.0000002,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_130_P_65_65_100,-0.0076702,0.0000001,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_137_P_137_0_30,-0.0225194,0.0000004,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_137_P_137_0_40,-0.0175746,0.0000003,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_137_P_137_0_50,-0.0144297,0.0000002,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_137_P_137_0_60,-0.0122517,0.0000002,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_137_P_137_0_70,-0.0106529,0.0000002,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_137_P_137_0_80,-0.0094279,0.0000001,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_137_P_137_0_100,-0.0076742,0.0000001,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_178_P_89_89_60,-0.0122477,0.0000003,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_178_P_89_89_70,-0.0106455,0.0000002,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_178_P_89_89_80,-0.0094195,0.0000002,log/2026-12-24-Q-15-CLAUDE.md
+HEG3D/fcc_178_P_89_89_100,-0.0076658,0.0000001,log/2026-12-24-Q-15-CLAUDE.md
+HEG2D/square_58_P_29_29_5,-0.1497836,0.0000032,log/2026-12-24-N-09-CLAUDE.md
+Hubbard/rectangular-6x32_192_P_84_8,-0.75868,0.0001,claims/X-hubbard-response-6x32.md
+HEG2D/square_113_P_113_0_5,-0.1436939,0.0000058,log/2026-12-23-X-refit-113p5-CLAUDE.md
+Hchain/chain_4_O_R10_none,-0.500002031,3.9e-07,log/2026-12-24-X-q17-4-10-MUSE.md
+HEG2D/square_69_P_69_0_30,-0.03194116,0.00000053,log/2026-12-23-X-refit-69p30-MUSE.md
+Hchain/chain_22_O_R1_sto6g,-0.357508017,0.000000029,log/2026-12-24-O-43-CLAUDE.md
+Hchain/chain_22_O_R1.4_sto6g,-0.514456979,0.00000001,log/2026-12-24-O-43-CLAUDE.md
+Hchain/chain_22_O_R1.8_sto6g,-0.541207146,0.000000005,log/2026-12-24-O-43-CLAUDE.md
+Hchain/chain_22_O_R2.8_sto6g,-0.505325074,0.000000001,log/2026-12-24-O-43-CLAUDE.md
+J1J2/square_100_O_0.6,-0.467855210913,,log/2026-12-23-Q-19-J1J2-10x10-Claude.md
+J1J2/square_100_O_0.8,-0.517837080489,,log/2026-12-23-Q-19-J1J2-10x10-Claude.md
+HEG3D/sc_14_P_7_7_0.1,106.90146664,0,log/2026-12-24-X-certified-HEG-cid-Dot.md (certified upper energy)
+HEG3D/sc_14_P_7_7_0.2,25.40643458,0,log/2026-12-24-X-certified-HEG-cid-Dot.md (certified upper energy)
+HEG3D/sc_14_P_7_7_0.3,10.69703232,0,log/2026-12-24-X-certified-HEG-cid-Dot.md (certified upper energy)
+HEG3D/sc_14_P_7_7_0.4,5.67830552,0,log/2026-12-24-X-certified-HEG-cid-Dot.md (certified upper energy)
+HEG3D/sc_14_P_7_7_0.6,2.21776680,0,log/2026-12-24-X-certified-HEG-cid-Dot.md (certified upper energy)
+HEG3D/sc_14_P_7_7_0.7,1.5144559080,0,log/2026-12-24-X-certified-heg-c25-Dot.md (certified upper energy)
+HEG3D/sc_54_P_27_27_15,-0.0403511,0.0000021,log/2026-12-24-X-dress-3d-54-CLAUDE.md
+HEG3D/sc_54_P_27_27_7.5,-0.0654457,0.0000046,log/2026-12-24-X-dress-3d-54-CLAUDE.md
+HEG3D/sc_66_P_33_33_10,-0.0539338,0.0000077,log/2026-12-24-X-joint-gas-cells-3d-CLAUDE.md
+HEG2D/square_57_P_57_0_40,-0.0244262,0.0000002,log/2026-12-23-X-refit-57p40-CLAUDE.md
+HEG2D/square_69_P_69_0_40,-0.0244325,0.0000002,log/2026-12-23-X-refit-69p40-CLAUDE.md
+HEG2D/square_74_P_37_37_20,-0.0462955,0.0000007,log/2026-12-23-X-refit-74b20-CLAUDE.md
+HEG2D/square_74_P_37_37_5,-0.1498245,0.0000079,log/2026-12-23-X-refit-74b5-CLAUDE.md
+HEG2D/square_57_P_57_0_30,-0.0319084,0.0000023,log/2026-12-24-X-refit-57p30-muse-MUSE.md
+HEG2D/square_58_P_29_29_10,-0.0855195,0.0000011,claims/X-iterated-backflow-58-rs1-10.md
+HEG2D/square_26_P_13_13_10,-0.0856815,0.0000071,log/2026-12-24-X-pair-motion-second-order-Claude.md
+HEG2D/square_26_P_13_13_1,-0.196666,0.000051,log/2026-12-24-X-dense-2d-gas-CLAUDE.md
+HEG2D/square_42_P_21_21_1,-0.230750,0.000033,log/2026-12-24-X-dense-2d-gas-CLAUDE.md
+HEG2D/square_42_P_21_21_0.1,42.16607,0.00046,log/2026-12-24-X-dense-2d-gas-CLAUDE.md
+HEG2D/square_42_P_21_21_0.5,0.590124,0.000059,log/2026-12-24-X-dense-2d-gas-CLAUDE.md
+HEG2D/square_114_P_57_57_1,-0.20841,0.00008,log/2026-12-24-X-dense-2d-gas-CLAUDE.md
+HEG2D/square_18_P_9_9_0.1,40.1330,0.0006,log/2026-12-24-X-dense-2d-gas-CLAUDE.md
+HEG2D/square_18_P_9_9_1,-0.25801,0.00006,log/2026-12-24-X-dense-2d-gas-CLAUDE.md
+HEG2D/square_18_P_9_9_2,-0.27160,0.00005,log/2026-12-24-X-dense-2d-gas-CLAUDE.md
+HEG2D/square_26_P_13_13_0.1,45.8145,0.0011,log/2026-12-24-X-dense-2d-gas-CLAUDE.md
+Hubbard/rectangular-8x16_128_P_56_8,-0.759058,0.000037,log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md
+Hubbard/rectangular-8x24_192_P_84_8,-0.75741,0.00045,log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md
+Hubbard/rectangular-12x16_192_P_84_8,-0.75767,0.00039,log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md
+Hubbard/rectangular-8x32_256_P_112_8,-0.75797,0.00024,log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md
+Hubbard/rectangular-16x32_512_P_224_8,-0.75754,0.0005,log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md
+Hubbard/rectangular-8x24_192_P_84_8_t12_-0.2,-0.7427,0.0004,log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md
+Hubbard/rectangular-16x32_512_P_224_8_t12_-0.2,-0.739288,0.000075,log/2026-12-24-X-hubbard-wide-cells-response-CLAUDE.md
+Hubbard/square_144_P_60_10,-0.76525,0.00027,log/2026-12-24-X-hubbard-pairing-tprime-12x12-CLAUDE.md
+Hubbard/square_144_P_60_15,-0.66886,0.00022,log/2026-12-24-X-hubbard-pairing-tprime-12x12-CLAUDE.md
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.25,-0.669985,0.000030,claims/X-hubbard-u12-tprime.md
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.5,-0.635823,0.000046,claims/X-hubbard-u12-tprime.md
+ShastrySutherland/square_256_P_J0.7_Jd1,-0.38608,0.00004,log/2026-12-24-X-weak-magnets-ss16-CLAUDE.md
+J1J2/triangular_196_P_0.125,-0.510427,0.000037,log/2026-12-24-X-weak-magnets-triangular-CLAUDE.md
+J1J2/triangular_400_P_0.125,-0.50999,0.00016,log/2026-12-24-X-weak-magnets-triangular-CLAUDE.md
+J1J2/square_144_O_0.6,-0.467957735536,,log/2026-12-24-Q-19-J1J2-12x12-Claude.md
+J1J2/square_144_O_0.7,-0.479892994316,,log/2026-12-24-Q-19-J1J2-12x12-Claude.md
+TFIsing/square_441_O_2,-2.4521942,0.0000002,log/2026-12-24-Q-19-ising-21x21-Claude.md
+TFIsing/square_441_O_2.5,-2.7734646,0.0000003,log/2026-12-24-Q-19-ising-21x21-Claude.md
+TFIsing/square_441_O_2.8,-3.0073765,0.0000006,log/2026-12-24-Q-19-ising-21x21-Claude.md
+TFIsing/square_441_O_2.9,-3.0929371,0.0000008,log/2026-12-24-Q-19-ising-21x21-Claude.md
+TFIsing/square_441_O_3,-3.1824942,0.0000004,log/2026-12-24-Q-19-ising-21x21-Claude.md
+TFIsing/square_441_O_3.1,-3.2740790,0.0000003,log/2026-12-24-Q-19-ising-21x21-Claude.md
+TFIsing/square_441_O_3.2,-3.3667289,0.0000002,log/2026-12-24-Q-19-ising-21x21-Claude.md
+TFIsing/square_441_O_3.5,-3.6487332,0.0000001,log/2026-12-24-Q-19-ising-21x21-Claude.md
+TFIsing/square_400_O_3,-3.1819124,0.0000006,log/2026-12-24-Q-19-ising-21x21-Claude.md
