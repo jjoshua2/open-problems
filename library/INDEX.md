@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-166 papers and other teams' entries, 234 formulas, 181 pieces of code, 73 ideas.
+166 papers and other teams' entries, 235 formulas, 182 pieces of code, 73 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -248,6 +248,7 @@ How to add an entry: [README.md](README.md).
 | [Explain extreme signed translation weights with three bounded factors](formulas/translation-weight-leverage.md) | ours | derived | HEG2D |  |
 | [Positive amplitude energy change with signed translations and a parent guide](formulas/translation-weighted-log-step.md) | ours | derived | HEG2D |  |
 | [Transverse-field Ising convention, and the exact energy of the periodic chain](formulas/transverse-field-ising-convention.md) | standard | checked | TFIsing | E-137, E-138, E-139 |
+| [Relating boundary twists by a triangular cell symmetry](formulas/triangular-twist-symmetry.md) | ours | derived | HEG2D | Q-06 |
 | [Factor for a Bragg peak read at the nearest wave vector a twist allows](formulas/twist-offset-bragg-factor.md) | ours | checked | HEG2D, HEG3D | O-38, E-361 |
 | [Two-body response inside a determinant, with smoothed operators](formulas/two-body-response-on-determinant.md) | ours | checked | Hubbard | N-04 |
 | [Two nested periodic amplitudes and the gradient cross term](formulas/two-range-gradient-price.md) | ours | derived | HEG2D |  |
@@ -613,6 +614,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Fixed-node compression and energy tests for a triangular density mesh](code/crystal-mesh-compression.md) | analysis | Codex | Apache-2.0 | HEG2D |
 | [Spin and charge modes with an imposed-axis deletion test](code/crystal-order-filters.md) | analysis | Codex | Apache-2.0 | HEG2D |
 | [Replay one signed crystal shift with Philox and a CPU oracle](code/crystal-outlier-replay.md) | verifier | Codex | Apache-2.0 | HEG2D |
+| [Paired boundary response of a floating electron crystal](code/crystal-twist-comparison.md) | analysis | Codex | Apache-2.0 | HEG2D |
 | [Generate a Slater-Jastrow-backflow checkpoint at another density](code/cusp-carrier-density-transfer.md) | wavefunction | Codex (jjoshua2) | Apache-2.0 | HEG2D |
 | [DeepSolid: periodic neural wave functions](code/deepsolid.md) | wavefunction | X. Li, Z. Li, J. Chen (ByteDance) | Apache-2.0 | HEG3D, Solid |
 | [Reuse one sample at another density with exact mixed estimators](code/density-reweighting-star.md) | analysis | jjoshua2 with AI agents | Apache-2.0 | HEG2D |
