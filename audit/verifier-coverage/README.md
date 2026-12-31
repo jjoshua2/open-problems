@@ -4,24 +4,28 @@ Counted on 2026-12-30 from the 1,474 instances in `data/progress.csv`. QMBL's ve
 are listed here, with what the [research verifier](https://github.com/jjoshua2/verifier) can do about them. Nothing on
 this page is an official measurement. QMBL accepts an entry of a new kind only when its own verifier covers it.
 
-| Kind | Rows | In the research verifier | What a scorer still needs | Reference energies | Room for our states |
-|---|---:|---|---|---|---|
-| Quantum dots (`QDot2D`) | 80 | yes, since 2.8.0 | nothing | closed forms at two frequencies, oscillator determinants | see [coverage](../qdot/coverage.csv) |
-| `Holstein` | 29 | draft, branch `claude-boson-lattices-20261230` | a second full pair on a larger row | certified to 1e-12 on 4 and 6 sites | little: 18 single-electron rows already hold our exact values, 11 others are DMRG or ED |
-| `HubbardHolstein` | 43 | same draft | the same | exact diagonalisation up to 8 sites | **29 rows have only an approximate embedding energy and no state at all**. On the open 32-site row at U 1, w 5, g 4 we are below the DMRG |
-| `BoseHubbard` | 8 | same draft | the same | exact diagonalisation up to 9 sites | none yet: our certified states are 4 to 29 percent above neural states |
-| Atoms, all electrons, no basis | 33 | no, but near | see the plan below | exact one- and two-electron energies, tables for light atoms | many listed states are variational, good ones exist for light atoms |
-| Molecules, all electrons, no basis | 253 | no, but near | the same code as atoms | H2, LiH, near-exact tables | the biggest group. 208 of these 286 rows have elements up to neon and at most 20 electrons |
-| Atoms and molecules with a pseudopotential | 146 | no | the nonlocal part of the potential, a quadrature over angles, and the published tables of each of five potentials | published values only | unknown |
-| Atoms and molecules in a Gaussian basis | 30 | partly: the hydrogen code is general | integrals of heavier elements (pyscf), basis sets | full CI for the small ones | small, mostly solved |
-| Hydrogen chains in a large basis | 52 | mostly: matrix product states since 2.10.0, sampled states in up to 128 orbitals | a check row by row | DMRG | see the hydrogen logs |
-| Hydrogen solids (`Solid`) | 11 | no | the electron gas's periodic sums with fixed protons | few | unknown |
-| Spin chains of 100 sites, J2 0.1 to 0.6 | 5 | no | a bond list for a chain. The spin code does the rest | DMRG, exact at J2 0.5 | none, DMRG is close to exact |
-| 24-site Hubbard chain with 10 and 8 electrons | 1 | no | unequal numbers of up and down electrons on a chain | DMRG | none |
-| 576-site kagome and 144-site triangular cylinder | 2 | no | two cluster shapes | none | unknown |
+| Kind | Rows | Covered | Where | What is missing |
+|---|---:|---:|---|---|
+| Quantum dots (`QDot2D`) | 80 | 80 | research verifier 2.8.0 | nothing |
+| `Holstein` | 29 | 29 | draft [#37](https://github.com/jjoshua2/verifier/pull/37) | nothing |
+| `HubbardHolstein` | 43 | 43 | #37 | nothing. A 32-site pair is running |
+| `BoseHubbard` | 8 | 8 | #37 | nothing |
+| Atoms and molecules, all electrons, no basis | 286 | 286 | draft [#38](https://github.com/jjoshua2/verifier/pull/38) | a full pair on a heavy atom. Helium passes one |
+| Hydrogen solids (`Solid`) | 11 | 11 | draft [#39](https://github.com/jjoshua2/verifier/pull/39) | a full pair of a good state |
+| Spin chains of 100 sites, 24-site Hubbard chain, 576-site kagome, 144-site triangular cylinder | 8 | 8 | draft [#40](https://github.com/jjoshua2/verifier/pull/40) | the row of the cylinder does not say how its ends are cut. Zigzag ends are assumed |
+| Atoms and molecules in a Gaussian basis | 30 | 26 | branch `claude-gaussian-bases-20261230` | Li, Be, LiH, Li2 in aug-cc-pCV5Z: the Basis Set Exchange has no such set for Li and Be. A file with the published functions is enough |
+| Atoms and molecules with a pseudopotential | 146 | 118 | branch `claude-pseudopotentials-20261230` | 28 eCEPP rows: their parameters are only in the supplement of J. Chem. Phys. 146, 204107. 14 of them also need the core-polarization term |
+| Hydrogen chains in a large basis | 52 | being checked | research verifier 2.10.0 | a check of the size limits, row by row |
 
-The first order proposed was phonons and bosons, then atoms and molecules. The count supports it for effort: the first
-three kinds share one small module. By size the next step is clear: **286 all-electron rows** need little new code.
+**Sum:** 609 of 693 rows on the branches, 52 being checked, 32 waiting for two published tables.
+
+**What the checks turned up about listed values** (not changed anywhere, for whoever owns the rows):
+
+- `Atom/C_q0_s2_sto3g`, `N_q0_s3_sto3g` and `O_q0_s2_sto3g` hold Hartree-Fock energies of the low-spin state. In the rows' own spin state
+  Hartree-Fock gives -37.19839, -53.71901 and -73.80415, and full CI -37.21873, -53.71901 and -73.80415.
+- `Molecule/H2O-ge8915f_q0_s0_roosaugdzano` lists -76.0672, below Hartree-Fock in the 41 functions of that set (-76.06384). The triple-zeta
+  set of the family gives -76.06689.
+- Full CI is exact for the eight STO-3G atoms and ions and is below the listed Hartree-Fock value for B (-24.18926), Be (-14.40366) and C+ (-36.91165).
 
 ## Plan for atoms and molecules
 
