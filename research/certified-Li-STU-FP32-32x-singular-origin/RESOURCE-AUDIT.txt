@@ -1,0 +1,1 @@
+author fixed 4096-cell pilot/positive pivot stream, prefix bytes, conservative forecast 458.508 seconds and 50532360 bytes verified; fixed 20-iteration proposal diagnostics and frozen q hash checked, no new optimization

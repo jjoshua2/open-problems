@@ -9641,3 +9641,11 @@ Na scalar ccECP one-valence continuum exact directed 198400-cell proof, all angu
 | QMBL instance | Certified physical lower | QMBL storage total lower | Key | Status |
 |---|---:|---:|---|---|
 | Atom/Na_q0_s1_none_ccecp | -0.186206125747 Ha | -0.186206125747 | NA-CC-ECP-32X-FINE-SCHUR | ready; independent exact full scalar ccECP continuum all angular and exterior, strict unique FP32 |
+
+## LI-STU-32X-SINGULAR-ORIGIN — strict unique FP32 full continuum (December 31 UTC)
+
+Independent full continuum mathematically checked Li scalar Stuttgart singular Coulomb potential. Full 198400 directed cells with Hardy affine origin correction, exact frozen normalized H1 upper, all 19 fixed threshold decisions including 6 search-only failures and 595200 strictly positive final s/p/d pivots. Old 40 numerical spectral predicates and 4 q upper contractions independently replayed. Infinite exterior and all higher partial waves rigorously covered. Interval [-0.196036701133,-0.196036700867] Ha width266pHa, 1742.921x narrower than prior463617pHa, lower improvement298867pHa, upper164484pHa, strict unique binary32 be48bdd8, 2.75160nHa nearest-midpoint margin. Existing S/P ordering proof retained, no new phase, no unsupported all-electron or exact-real equality claim. Author118.052s peer119.687s. [Proof](research/certified-Li-STU-FP32-32x-singular-origin/README.md).
+
+| QMBL instance | Certified physical lower | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Atom/Li_q0_s1_none_stu | -0.196036701133 Ha | -0.196036701133 | LI-STU-32X-SINGULAR-ORIGIN | ready; independently exact full scalar STU continuum all angular and exterior; strict unique FP32 |

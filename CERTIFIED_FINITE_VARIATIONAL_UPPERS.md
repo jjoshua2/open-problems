@@ -3565,3 +3565,9 @@ Independent exact PASS all 48 literal C2/N2 geometry variants, all negative U an
 | Molecule/N2-R5.1613_q0_s0_none | -1303326111/700000000 | -1303326111/50000000 | Exact normalized hydrogenic Slater trial, directed upper envelope | Fixed coarse box envelope 152993750001/1000000000 total; no ground precision or record | [Proof](research/certified-Molecule48-hydrogenic-coverage/RESULT.md) |
 | Molecule/N2-R5.3161_q0_s0_none | -25942095537/14000000000 | -25942095537/1000000000 | Exact normalized hydrogenic Slater trial, directed upper envelope | Fixed coarse box envelope 15271723301/100000000 total; no ground precision or record | [Proof](research/certified-Molecule48-hydrogenic-coverage/RESULT.md) |
 | Molecule/N2-R5.471_q0_s0_none | -6455418647/3500000000 | -6455418647/250000000 | Exact normalized hydrogenic Slater trial, directed upper envelope | Fixed coarse box envelope 6098254717/40000000 total; no ground precision or record | [Proof](research/certified-Molecule48-hydrogenic-coverage/RESULT.md) |
+
+## Li STU 32x full continuum unique-FP32 singular-origin refinement (December 31 UTC)
+
+| Actual instance | Physical upper | Storage total upper | Certificate | Comparator | Proof |
+|---|---:|---:|---|---|---|
+| Atom/Li_q0_s1_none_stu | -0.196036700867 Ha | -0.196036700867 | Explicit normalized continuum H1 trial exact directed expectation, full independent singular-origin lower and all angular channels; width2.66e-10 Ha | Both endpoints improved, unique binary32; not official record | [Proof](research/certified-Li-STU-FP32-32x-singular-origin/README.md) |

@@ -1,0 +1,3 @@
+FULL PASS all author raw exact values, all 19 initial/bisection thresholds 6 failed, all 595200 final pivots byte-identical.
+Endpoints -196036701133 -196036700867 width 266 bits be48bdd8 unique True margin 90164481/32768000000000000 389400481/32768000000000000
+Independent 119.68725891899885 144752 author {'elapsed': 118.052, 'availableKiB': 7770948, 'rss': 211025920, 'maxRSS': 211025920, 'diskBytes': 15087280128}
