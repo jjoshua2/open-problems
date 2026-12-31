@@ -1,0 +1,62 @@
+name: Check opposed spin starts on 274 electrons
+on:
+  push:
+    branches: [research/fcc274-opposed]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        seed: [274501, 274502, 274503, 274504]
+    env:
+      SEED: ${{ matrix.seed }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '4'
+      OMP_WAIT_POLICY: passive
+      JAX_ENABLE_X64: 'true'
+      JAX_PLATFORMS: cpu
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: audit/gas-refit274
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 227b728cdfbfc8f9cbdba02d446fb4b42fae0b96
+          persist-credentials: false
+          path: solver
+          sparse-checkout: qmbl-gas-rounds-spin
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: bc1ba14434ece0a2267273d8b79a4d31a52edf79
+          persist-credentials: false
+          path: weights
+          sparse-checkout: research/heg3d-fcc/claude-rounds-recheck/spin-refit
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check engine and run one bank
+        run: |
+          set -euo pipefail
+          g++ --version
+          lscpu | head -22
+          python -m pip install 'numpy==2.5.3' 'scipy==1.18.1' 'jax[cpu]==0.8.3'
+          export PYTHONPATH="$PWD/solver/qmbl-gas-rounds-spin/train:$PWD/solver/qmbl-gas-rounds-spin"
+          mkdir evidence
+          cd evidence
+          p=fcc_274_P_137_137_50.npz
+          cp ../weights/research/heg3d-fcc/claude-rounds-recheck/spin-refit/"$p" .
+          test "$(git hash-object "$p")" = 3e36936a88ac4f81a88fc3e9b2fe6f9c74e9cb0b
+          python -u ../audit/gas-refit274/opposed.py "$SEED"
+          sha256sum "$SEED".npz "$SEED"-positions.npy "$p" > SHA256SUMS
+          cat SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: refit-${{ matrix.seed }}
+          path: evidence
+          retention-days: 14
