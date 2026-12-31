@@ -43,5 +43,5 @@ The paths in the scripts are those of the machine they ran on.
 - `ghost.py` grows the bond with `GROW=3000 NGROW=1` and copies its save as archives of about 100 MB.
 - `dmrg_hub.py` starts the holes of a Hubbard cylinder in chosen columns with `HOLES=2,6,9,13`.
 - `sum/`: the same sum in C++ and the accelerated pair for it, on the unchanged research verifier 2.10.0. Pack with `pack_sym.py`, then `sumnpz.py`, then `pair.sh STATE SEED1 SEED2 DIR INSTANCE`; the same line continues a stopped pair. `make_configs_sum.py` writes the reference amplitudes from numpy. On the 4x4 cell with one hole a pair gives -0.4157438(75) per site against the exact -0.4157468 of the summed state.
-- `hub_sym.py`, `test_hub_sym.py`: the sum for Hubbard cylinders, in the parameter file of `hub_mps2.py` plus `pack_sym.py`. Tested on 4x4 against C++ images and a Hamiltonian written out by hand; no C++ pair for it yet.
+- `sum-hubbard/`, `test_hub_sym.py`: the same for Hubbard cylinders, on the parameter file of `hub_mps2.py` plus `pack_sym.py`. Tested on 4x4 against images put together by hand, a Hamiltonian written out by hand and the verifier's operator. A 4x4 pair (7 per spin, U = 8, four images) gives -0.702009(18) per site; our own sampling gives -0.701992(31) for the sum and -0.701905(45) for the single state.
 - Logs in `logs/symmetry/`.

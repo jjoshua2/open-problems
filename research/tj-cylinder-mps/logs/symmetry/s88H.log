@@ -1,0 +1,4 @@
+192 samples 225s overlaps 1:+1.0000(0) r2:-0.9984(2) d:+0.9991(2) d':-0.9983(2)
+   weight 0.9989 energy -24.33142 plain -24.33049 change -0.000927(237) per site -0.00001448
+384 samples 740s overlaps 1:+1.0000(0) r2:-0.9986(1) d:+0.9992(1) d':-0.9985(1)
+   weight 0.9991 energy -24.32921 plain -24.32843 change -0.000771(146) per site -0.00001205
