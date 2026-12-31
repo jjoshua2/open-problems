@@ -57,6 +57,6 @@ A finite-difference test of the kernel failed at first and the breadth thread sa
 
 **Time of the pair**, 4 cores with other work beside it: 3.8 hours for the first run and 8 for the second. The ordinary code needs 34 seconds for one energy of this state, so 25 days for the energies of one run. Two thirds of the first run and 40 % of the second are now closing checks on the packaged state.
 
-**Evidence.** `audit/runs/583-rounds-pair/` holds the plan, both cards, the summary and the failed card without swaps. Accelerated evidence: both runs share the energy code, which is compared with the packaged state on every scored sample (log psi) and 256 samples a run (energies).
+**Evidence.** `audit/runs/583-rounds-pair/` holds the plan, both cards, the summary and the failed card without swaps. Accelerated evidence: both runs share the energy code, which was compared with the packaged state on 992 samples a run for log psi, on 10 for whole energies and on 256 for the kinetic energy. The run used research 2.10.0 cards, before the audit was tightened, so they are no evidence for the current version and not official.
 
 **Reviews found a real mistake of mine.** The first fix of #44 compared more numbers, and the pair audit still expected the old list, so every accelerated pair would have been turned down. The running pair used the older commit. Fixed, with a test that runs two whole scores and pairs them.
