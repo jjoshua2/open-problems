@@ -2,7 +2,7 @@
 item: X-Hubbard-P14-U10-M0-diamagnetic-lower
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T00:55Z
 branch: research-index
 index_commit: 0bc0c640c2868f82a4b5e3e6c1efe00b938f7713
@@ -16,3 +16,5 @@ budget: 2CPU15min1.5GiB, actual resource and matvec forecast guard, scratch≤1G
 ---
 
 Fresh actual0bc0c640c2868f82a4b5e3e6c1efe00b938f7713 audit 2c346487d8063196e99b72b705d3d3df03ba4cb4615239c2248cac99c00735ac clean; no untouched/blind overlap. Frozen design e44bb90333104ccd50afb6e8cccc511ff99f178848845706f92e80287f10b9ce and independent design PASS48e0c5c84c4984715610afb7111ce7acca304acd70b1c30712340c8aeefc5299. Do not update external submissions.
+
+Independent full exact PASS all three gates, global lower and .110406412920t width. [Evidence](../research/certified-Hubbard-P14-U10-M0-diamagnetic-lower/RESULT.md). No physical spin inference or external edit.

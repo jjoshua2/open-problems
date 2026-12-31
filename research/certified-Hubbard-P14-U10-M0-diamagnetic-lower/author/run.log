@@ -1,0 +1,7 @@
+comparison full translation chart 71603 elapsed 1.0819689159980044
+complete integer COMP H 937453 elapsed 23.314411676008604
+Traceback (most recent call last):
+  File "/workspace/scratch/11ceae138d77/hubbard_p14_u10_m0_diamagnetic_lower_author/verify.py", line 77, in <module>
+    v0=sq/math.sqrt(1002001);assert abs(np.linalg.norm(v0)-1)<1e-14
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1592,3 +1592,7 @@ Actual N8 away from half filling, fixed t=U=1. Inherited unique spatial S1 K0 tr
 ## Actual P14 Hubbard U10: exact lowest nonzero-spin multiplet without spectral pole (December 30)
 
 Actual periodic14 N8 t1 U10; sign-free odd M1=5+3, irreducibility PF, nonzero overlap with pure S1 highest-weight determinant (down subset up) establishes **lowest among S≥1 is a unique spatial S1 K0 triplet**, all S≥2 strictly higher. Full exact728728 physical words,52052 length14 orbits and positive integer q. Independent exact Collatz/Rayleigh gives restricted E1-spin [−9.945241042149,−9.945093959690]t width.000147082459 (precision NONWIN), strict global variational upper improves .236929943174t (material PASS). No spectral pole/Temple, no global lower or ground-spin identity because a lower S0 could exist, no phase/TDL. [Independent proof](research/certified-Hubbard-P14-U10-triplet-positive-row/RESULT.md).
+
+## Actual P14 Hubbard U10 unrestricted interval from diamagnetic comparison (December 30)
+
+Full physical M0=4+4 every fixed N8 spin multiplet, literal periodic seam positive; signless comparator only. Exact global [−10.055500372610,−9.945093959690]t width.110406412920, strict improvement over free floor ≥3.646209778t. No global spin identity; prior lowest S1 spatial triplet preserved, possible competing singlet unresolved. [Independent proof](research/certified-Hubbard-P14-U10-M0-diamagnetic-lower/RESULT.md).

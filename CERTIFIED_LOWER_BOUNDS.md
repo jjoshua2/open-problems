@@ -9399,3 +9399,11 @@ Actual periodic14 U1 N8. Sign-free M1 with exact all14 translation orbits; inher
 | QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
 |---|---:|---:|---|---|
 | Hubbard/chain_14_P_4_1 | -37715674985312980240665219241364910343/41371682319289421819798235545294579008 | -37715674985312980240665219241364910343/2955120165663530129985588253235327072 | HUB-P14-U1-SITE-TEMPLE | ready; strict independently verified exact finite ground lower |
+
+## HUB-P14-U10-M0-DIAMAGNETIC — exact unrestricted physical lower (December 30 2026)
+
+Literal periodic14 N8 U10; absolute hopping comparison in full M0, SU2 all spin multiplets, unsigned weighted positive comparator and exact independent all rows. No comparator physical equality. [Proof](research/certified-Hubbard-P14-U10-M0-diamagnetic-lower/RESULT.md).
+
+| QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Hubbard/chain_14_P_4_10 | -2165684/3015223 | -30319576/3015223 | HUB-P14-U10-M0-DIAMAGNETIC | ready; independent exact unrestricted lower, all gates PASS |

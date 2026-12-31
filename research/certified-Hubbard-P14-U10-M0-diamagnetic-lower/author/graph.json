@@ -1,0 +1,11 @@
+{
+  "physical": 1002001,
+  "chart": 71603,
+  "short_orbits": 63,
+  "long_orbits": 71540,
+  "nnz": 937453,
+  "all_physical_directed_hops": 12332320,
+  "physical_positive_seam": 880880,
+  "all_translated_row_checks": 930398,
+  "source": "96bded2281dd3ec6348ffb822007aebc56591a4c"
+}
