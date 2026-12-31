@@ -9,6 +9,7 @@ Research evidence, not official, and controls rather than entries: none of these
 | `BoseHubbard/square_64_P_b64_U16.8` | Jastrow factor with bound doublons and holes ([code](bosons/)) | none | 3126338259, 818611913 | -0.522627(321) | -0.522737(309) | -0.522684(222) | pass, R-hat and modes warn in the second |
 | `Hubbard/chain_24_O_10_8` | product of the exact states of two 12-site halves ([code](tiles/)) | -0.5490549085823 per site | 3048862784, 209029147 | -0.54905490823(21) | -0.54905490844(18) | -0.54905490835(14) | pass, tails warn |
 | `Atom/Be_q0_s0_augccpcv5z` | full CI in 24 natural orbitals ([code](tiles/)) | -14.6605806579 | 2521046622, 3552432484 | -14.6605806666(95) | -14.6605806519(44) | -14.6605806545(40) | pass, tails warn |
+| `Solid/H-bcc-2x2x2_16_P_rs1.31_none` | plane-wave determinant with a trained Jastrow factor ([code](jastrow/)) | none, the bare determinant has -0.38943 | 592016874, 899777457 | -0.474925(339) | -0.473775(391) | -0.474431(256) | pass, no warnings, 2.2 combined SE apart |
 
 **What failed first.**
 
