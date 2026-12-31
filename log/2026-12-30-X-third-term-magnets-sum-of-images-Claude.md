@@ -33,7 +33,7 @@ pr: https://github.com/jjoshua2/open-problems/pull/12 (draft, in the fork)
 | shuriken 96 | 4 near copies | -0.440094(11) (PR 633) | -0.44038(9) | -0.440329(23); verifier, second sampler: -0.440299(20), qualified with warnings |
 | shuriken 96 | all 32 | same | -0.44053(8) | -0.44058(7), short run |
 | shuriken 96 | all 32, amplitudes fitted for the plain sum | same | -0.44049(6) | -0.44053(7), short run |
-| Shastry-Sutherland 12x12, J = 0.7 | 8, half turned | -0.386003(82), same pair state alone (own sampling of X-shastry-sutherland-cpu-route) | -0.38687(19) | -0.38663(8) |
+| Shastry-Sutherland 12x12, J = 0.7 | 8, half turned | -0.386003(82), same pair state alone (own sampling of X-shastry-sutherland-cpu-route) | -0.38687(19) | -0.38652(9) |
 | Shastry-Sutherland 16x16 | 4 | -0.386080(36) (PR 244) | -0.38685(9) | -0.38638(15), short run |
 | Shastry-Sutherland 16x16 | 8, half with every spin turned over | same | -0.38665(11) | not run |
 | shuriken 216 | 4 | -0.439491(13) (PR 343) | -0.43978(8) | running |
