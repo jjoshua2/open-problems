@@ -1,6 +1,6 @@
 // log psi for the QMBL verifier of  psi(x) = psi0(x) [ c0 + sum_k c_k f_k(x) + ce E0(x) ],  E0(x) = (H psi0)(x) / psi0(x):
 // psi0: paired conditioned-backflow state (cbf.cpp), f_k: two-body response (prf.cpp), E0: the local energy of psi0 itself. So psi = psi0-response state + ce H psi0.
-// No state is carried from call to call. Rows of one call that are all one hop away from a common configuration are computed together (group), every other row from its own configuration. A repeated row in one call is computed once.
+// The rows of a small call of unrelated configurations are taken for Markov chains, whose matrices are kept (chains). Rows of a larger call that are all one hop away from a common configuration are computed together (group), every other row from its own configuration. A repeated row in one call is computed once.
 // Input: int8 configurations (n, 2 L), down occupations first. Double precision.
 #include "prf.cpp"
 #include "hop.h"
@@ -10,12 +10,16 @@
 #include <unordered_map>
 #include <string>
 typedef RChain Ch;
-struct Group; struct Host { ~Host(); std::vector<std::unique_ptr<Group>> grp; std::vector<std::unique_ptr<Ch>> cen; Model m; RPar p; const double *F = nullptr, *coef = nullptr; double c0 = 1, ce = 0; std::vector<std::vector<double>> store; std::vector<std::vector<int>> istore; std::vector<std::unique_ptr<Ch>> work; std::vector<std::unique_ptr<PChain<double>>> par; long rows = 0, done = 0, grouped = 0; };
-static double parent(PChain<double>& q, const Ch& c) {      // (H psi0)(x) / psi0(x); everything of the configuration is taken over from c, whose Omega is the upper left part of its larger matrix
-  const Model& m = *q.m; const int L = q.L; q.s = c.s; q.at = c.at; q.idx = c.idx; q.code[0] = c.code[0]; q.code[1] = c.code[1]; q.E = c.E; q.fq = c.fq; q.fs = c.fs; q.fp = c.fp; q.lj = c.lj; q.lpf = c.lpf; q.sg = c.sg;
-  for (int i = 0; i < q.D; i++) memcpy(&q.Om[(size_t)i * q.D], &c.Om[(size_t)i * c.DW], sizeof(double) * q.D); q.cache2(); q.ca = true; double e = 0; for (int i = 0; i < L; i++) if (q.s[i] == 3) e += m.U;
+struct Kept { std::unique_ptr<Ch> c; std::vector<int8_t> last; int age = 0, order = 1; };      // the matrices of one chain; order: sign of the electrons' order in c against the order by site
+struct Group; struct Host { ~Host(); std::vector<Kept> slot; std::vector<std::unique_ptr<PChain<double>>> tmp; long steps = 0; std::vector<std::unique_ptr<Group>> grp; std::vector<std::unique_ptr<Ch>> cen; Model m; RPar p; const double *F = nullptr, *coef = nullptr; double c0 = 1, ce = 0; std::vector<std::vector<double>> store; std::vector<std::vector<int>> istore; std::vector<std::unique_ptr<Ch>> work; std::vector<std::unique_ptr<PChain<double>>> par; long rows = 0, done = 0, grouped = 0; };
+static void copy(PChain<double>& q, const Ch& c) {      // the configuration and its matrices are taken over from c, whose Omega is the upper left part of its larger matrix
+  q.s = c.s; q.at = c.at; q.idx = c.idx; q.code[0] = c.code[0]; q.code[1] = c.code[1]; q.E = c.E; q.fq = c.fq; q.fs = c.fs; q.fp = c.fp; q.lj = c.lj; q.lpf = c.lpf; q.sg = c.sg;
+  for (int i = 0; i < q.D; i++) memcpy(&q.Om[(size_t)i * q.D], &c.Om[(size_t)i * c.DW], sizeof(double) * q.D); }
+static double own(PChain<double>& q) {      // (H psi0)(x) / psi0(x)
+  const Model& m = *q.m; const int L = q.L; q.cache2(); q.ca = true; double e = 0; for (int i = 0; i < L; i++) if (q.s[i] == 3) e += m.U;
   for (int far = 0; far < (m.t2 != 0 ? 2 : 1); far++) for (int i = 0; i < L; i++) for (int d = 0; d < 4; d++) { const int j = (far ? m.dg : m.nn)[4 * i + d]; for (int bit = 1; bit <= 2; bit++) if ((q.s[i] & bit) && !(q.s[j] & bit)) e -= (far ? m.t2 * m.sd[4 * i + d] : m.sn[4 * i + d]) * q.hop(i, j, q.s[i] ^ bit, q.s[j] ^ bit); }
   q.ca = false; return e; }
+static double parent(PChain<double>& q, const Ch& c) { copy(q, c); return own(q); }
 static double diag(const Model& m, const std::vector<int8_t>& s) { double e = 0; for (int i = 0; i < m.L; i++) if (s[i] == 3) e += m.U; return e; }
 // All rows of a group are one hop away from a common configuration x, as in the verifier's local energies. Everything is then written over psi0(x): a configuration x'' two hops from x is
 // reached through two or more of the rows and its amplitude is computed once, and the matrices of a row come from those of x by one update. Same numbers as from scratch up to rounding.
@@ -24,6 +28,32 @@ static uint64_t zob(uint64_t z) { z = (z + 1) * 0x9E3779B97F4A7C15ull; z = (z ^ 
 static int between(const std::vector<int8_t>& s, int bit, int i, int j) { int n = 0; for (int k = std::min(i, j) + 1; k < std::max(i, j); k++) n += (s[k] & bit) != 0; return n & 1 ? -1 : 1; }      // sign of putting the moved electron back into the order of the sites
 struct Group { Ch* c; PChain<double> b, q; Seen t; bool made = false; long used = 0; };
 Host::~Host() {}
+// Markov chains: row r of a small call is chain r. Its matrices are kept from call to call, and a proposal one move away gets its amplitude and its own matrices by an update.
+static const int SLOTS = 128, REFRESH = 40; static const double SMALL = 0.1;      // accepted moves between recomputations; a move that shrinks the amplitude more than this is followed by one, as updates lose digits there
+static int order_sign(const Ch& c) { int n = 0; for (int i = 0; i < c.N; i++) for (int j = 0; j < i; j++) n += c.at[j] > c.at[i]; return n & 1 ? -1 : 1; }
+struct Value { double l; int sg; };
+static bool near_value(const Host* h, Ch& c, PChain<double>& q, const int8_t* y, int order, bool whole, Value& o) {      // whole: with the own-energy term, else only c.ratio and the new matrices for take() are wanted
+  int at[3], n = 0; for (int i = 0; i < c.L; i++) if (c.s[i] != y[i]) { if (n == 2) return false; at[n++] = i; } c.ca = false;
+  auto val = [&](double l, int sg, double cs) { const double a = h->c0 + cs + (whole ? h->ce * own(q) : 0.); o = {a == 0 ? -INFINITY : l + log(fabs(a)), a < 0 ? -sg : sg}; };
+  if (n == 0) { if (whole) copy(q, c); val(c.logpsi(), c.sg * order, c.cs); return true; } if (n != 2) return false;
+  const int a = at[0], b = at[1], xa = c.s[a], xb = c.s[b], ya = y[a], yb = y[b]; if ((xa & 1) + (xb & 1) != (ya & 1) + (yb & 1) || (xa >> 1) + (xb >> 1) != (ya >> 1) + (yb >> 1)) return false;
+  const double r = c.prepare(a, b, ya, yb); if (whole && !(fabs(c.ratio) > 1e-3)) return false; c.factor(); if (!whole) { o = {0, 1}; return r != 0; }
+  int jumped = 0; for (int t = 0; t < 2; t++) if ((xa ^ ya) >> t & 1) for (int i = a + 1; i < b; i++) jumped += y[i] >> t & 1;
+  copy(q, c); q.prepare(a, b, ya, yb); q.accept(); val(c.logpsi() + c.dj + log(fabs(c.ratio)), c.sg * order * (r < 0 ? -1 : 1) * (jumped & 1 ? -1 : 1), c.csn); return true; }
+static void chains(Host* h, int64_t n, const std::vector<int8_t>& S, double* out) {
+  const int L = h->m.L; if (h->slot.empty()) h->slot.resize(SLOTS); if ((int)h->tmp.size() < omp_get_max_threads()) h->tmp.resize(omp_get_max_threads()); long steps = 0;
+  auto put = [&](int64_t r, Value v) { out[2 * r] = v.l; out[2 * r + 1] = v.sg < 0 ? M_PI : 0.0; };
+  auto fresh = [&](Kept& k, const int8_t* y) { if (!k.c) { k.c.reset(new Ch); k.c->start(&h->m, h->F, &h->p, h->coef, h->c0); } Ch& c = *k.c; memcpy(c.s.data(), y, L); c.ca = false; k.age = 0; k.order = 1; if (c.rebuild()) return true; k.c.reset(); return false; };
+  #pragma omp parallel for schedule(dynamic, 1) reduction(+ : steps)
+  for (int64_t r = 0; r < n; r++) {
+    Kept& k = h->slot[r]; auto& t = h->tmp[omp_get_thread_num()]; if (!t) { t.reset(new PChain<double>); t->init(&h->m, h->F); } const int8_t* y = &S[r * L]; Value v; bool ok = false;
+    if (k.c) { int n1 = 0, n2 = 0; for (int i = 0; i < L; i++) { n1 += y[i] != k.c->s[i]; n2 += y[i] != k.last[i]; }
+      if (n1 > 2 && n2 <= 2 && near_value(h, *k.c, *t, k.last.data(), k.order, false, v)) {      // the chain has moved to the configuration asked last
+        const bool lossy = !(fabs(k.c->ratio) > SMALL); k.c->take(); steps++; if (++k.age >= REFRESH || lossy) fresh(k, k.last.data()); else k.order = order_sign(*k.c); }
+      ok = k.c && near_value(h, *k.c, *t, y, k.order, true, v); }
+    if (!ok) { if (fresh(k, y)) near_value(h, *k.c, *t, y, k.order, true, v); else v = {-INFINITY, 1}; }
+    k.last.assign(y, y + L); put(r, v); }
+  h->steps += steps; }
 template <class S> static bool group(Host* h, Group& g, Ch& c, const std::vector<int8_t>& x, const std::vector<int64_t>& rows, S spins, double* out) {
   const Model& m = h->m; const int L = m.L; if (!g.made) { g.b.init(&m, h->F); g.q.init(&m, h->F); g.made = true; } PChain<double>&b = g.b, &q = g.q; c.s = x; c.ca = false; if (!c.rebuild()) return false;
   const double lx = c.logpsi(); const int sx = c.sg; b.s = c.s; b.at = c.at; b.idx = c.idx; b.code[0] = c.code[0]; b.code[1] = c.code[1]; b.E = c.E; b.fq = c.fq; b.fs = c.fs; b.fp = c.fp; b.lj = c.lj; b.lpf = c.lpf; b.sg = c.sg; for (int i = 0; i < b.D; i++) memcpy(&b.Om[(size_t)i * b.D], &c.Om[(size_t)i * c.DW], sizeof(double) * b.D);
@@ -52,6 +82,8 @@ Host* host_new(const Pars* p, const double* F, const RPar* r, const double* coef
 void host_stats(Host* h, int64_t* o) { o[0] = h->rows; o[1] = h->done; o[2] = h->grouped; }
 void host_logpsi(Host* h, int64_t n, const int8_t* x, double* out) {     // out (n, 2): log|psi|, phase
   scipy_openblas_set_num_threads64_(1); const int L = h->m.L; const int nt = omp_get_max_threads(); if ((int)h->work.size() < nt) { h->work.resize(nt); h->par.resize(nt); h->cen.resize(nt); }
+  if (n >= 2 && n <= SLOTS) { std::vector<int8_t> S((size_t)n * L); for (int64_t r = 0; r < n; r++) for (int i = 0; i < L; i++) S[r * L + i] = (int8_t)(x[r * 2 * L + L + i] + 2 * x[r * 2 * L + i]);
+    int close = 0; for (int64_t r = 1; r < n; r++) { int d = 0; for (int i = 0; i < L; i++) d += S[r * L + i] != S[(r - 1) * L + i]; close += d <= 4; } if (2 * close < n) { h->rows += n; h->done += n; chains(h, n, S, out); return; } }
   std::unordered_map<std::string, int64_t> seen; std::vector<int64_t> todo, from(n); seen.reserve(n * 2);
   for (int64_t r = 0; r < n; r++) { auto a = seen.emplace(std::string((const char*)x + r * 2 * L, 2 * L), r); from[r] = a.first->second; if (a.second) todo.push_back(r); }
   h->rows += n; h->done += todo.size();

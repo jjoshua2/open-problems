@@ -14,7 +14,9 @@ configuration, 412 on 8x12 and 690 on 10x16 with t', each a Pfaffian ratio. That
    once pairs are put side by side (with a pivoting fallback). 2.4 times faster at 96 sites, 3 at 160.
 2. **Configurations one hop from a common one share their work** (`package/ehost.cpp`, `group()`). The verifier's local energy asks for all neighbours of a sample in one call. A configuration two hops away is
    reached through at least two of them and its amplitude is computed once; each neighbour's matrices come from the centre by one update. The centre is found from the rows themselves (majority of
-   the next 24), nothing is kept between calls, and rows without such a centre are computed one by one. Next to a zero of psi0 (ratio below 0.001) a row is computed from scratch.
+   the next 24), and rows without such a centre are computed one by one. Next to a zero of psi0 (ratio below 0.001) a row is computed from scratch.
+3. **Markov chains keep their matrices** (`chains()`), as in the host of `research/hubbard-paired-response`: a proposal one move away gets its amplitude, and the matrices for its own energy, by one update each.
+   Recomputed after 40 accepted moves or a move that shrinks the amplitude tenfold. 1.4 to 2 times faster in burn-in.
 
 Core-milliseconds per amplitude, 4 cores:
 
@@ -27,13 +29,14 @@ Core-milliseconds per amplitude, 4 cores:
 
 Checks: `hop_test.py` (every hop of 8 configurations against the old ratio: largest difference 4e-14 and 4e-12), `single_test.py` (whole amplitudes against the old host: 7e-15),
 `group_test.py` (random neighbours of 6 configurations against the old host: median 1e-14 to 5e-14, largest 2e-9 in log|psi|, all signs equal), `verifier_layout.py` (the verifier's own list of connected configurations
-on 8x12: all are recognised as groups), and `logpsi-check` of the verifier on the 8x12 package (largest difference 1.6e-11).
+on 8x12: all are recognised as groups), `chain_test.py` (220 steps of 32 chains against the old host: 1e-11 to 3e-10), and `logpsi-check` of the verifier on the 8x12 package (largest difference 1.6e-11).
 
 Estimated verifier run with 16,384 samples on 4 free cores: about 3 hours at 96 sites and 11 at 160. At 160 sites more than half of it is the burn-in, whose configurations are not neighbours.
 
 ## What the term gives
 
-Energy of H on the term needs E0 at every neighbour of a sample. `sample.py` takes about 100 of the hops, with known probabilities, and corrects for them (checked: with all hops it equals the exact sum).
+Energy of H on the term needs E0 at every neighbour of a sample. `sample.py` takes about 100 of the hops, with known probabilities, and corrects for them (checked: with all hops it equals the exact sum). `sample_exact.py` with `psq.cpp` does the whole sum with the shared work, 4 times cheaper than before
+(1.7 core-seconds a sample at 96 sites, 5.7 at 160; `square_test.py`: equal to the old sum in 11 digits) and only about twice the cost of the estimate, which it replaces.
 
 8x12 (3,072 samples, held out by chains): the term lowers the energy by a further 0.0010(4) per site beyond a refit of the response. 10x16: sampling.
 
