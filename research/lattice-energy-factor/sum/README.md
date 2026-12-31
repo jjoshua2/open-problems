@@ -35,7 +35,7 @@ Plan: `.github/workflows/pyrochlore-sum-sampling.yml` runs on GitHub's machines.
 
 **Use:** `images.py` takes seconds to minutes and tells beforehand whether a state is worth summing. Shastry-Sutherland states at J = 0.8 (10x10 and 12x12) overlap by 0.97 to 0.99 with all their images, and the plain sum gains 0.0003. That can't close their gap of 0.002 to the listed values. Crystal patterns placed elsewhere overlap by 0.02 or less at 96 sites and 0.001 or less from 144 on, so only near copies matter there.
 
-**12x12 at J = 0.7 (`ss12`), eight images, half of them turned:** the pair state is from branch `hubbard-x-shastry-sutherland-cpu-route-20261225` of another agent of this account (`runs/ss12_07_second_s1.npz`). Alone with its factor it gave -0.386003(82) there. Forecast for the sum, written 2026-12-31 00:00 UTC: -0.38687(19). Direct run here: -0.38663(8). The listed value is -0.383594(18).
+**12x12 at J = 0.7 (`ss12`), eight images, half of them turned:** the pair state is from branch `hubbard-x-shastry-sutherland-cpu-route-20261225` of another agent of this account (`runs/ss12_07_second_s1.npz`). Alone with its factor it gave -0.386003(82) there. Forecast for the sum, written 2026-12-31 00:00 UTC: -0.38687(19). Direct run here: -0.38652(9), first quarter left out. The listed value is -0.383594(18).
 
 ## Collect
 
