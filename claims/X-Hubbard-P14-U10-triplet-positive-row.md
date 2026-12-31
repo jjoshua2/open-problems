@@ -2,7 +2,7 @@
 item: X-Hubbard-P14-U10-triplet-positive-row
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T00:48Z
 branch: research-index
 index_commit: 865f036de9f5bc2c35db1e7fc1aaa918ab617077
@@ -15,3 +15,5 @@ gate: Lowest nonzero-spin sector width≤1e−7t total and strict previous physi
 budget: 2CPU15min1.5GiB aggregate>=1GiB scratch<=1GiB, actual shape/sign/nnz and measured matvec40×251 +90s elapsed guard, no alternate solver. Use arbitrary big integers/H², no overflow; independent expanded full physical replay.
 ---
 Fresh actual865f036de9f5bc2c35db1e7fc1aaa918ab617077 audit e4b1e120d8c4270dd28851a564b4b57206eb07775dfbafa56e7ef69fae5d9586 clean no overlap/untouched/blind. Design b29574da252763904934c8b332ea1827935d45c123500488109fdd44bdcb8858 independent PASS93aafb1c37b185f89a1064bbb428053e7ce310f15f77b0d6e65b3ef52b9e6e9a. No external edit.
+
+Independent full exact PASS, restricted precision NONWIN, global upper strict and material PASS. [Evidence](../research/certified-Hubbard-P14-U10-triplet-positive-row/RESULT.md). No global lower, no retune or external edit.

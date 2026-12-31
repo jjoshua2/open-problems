@@ -3054,3 +3054,9 @@ Strict independent upper −30.0625093822t, raw gain .0005550567958139605t; mate
 | Instance | E/site | Total E | Evidence | Comparison | Proof |
 |---|---:|---:|---|---|---|
 | Hubbard/chain_14_P_4_1 | -5589745449452169303980540637/6131593112690774977088103872 | -5589745449452169303980540637/437970936620769641220578848 | exact full physical Rayleigh, signed site chart M1 triplet | strict .005747297408t improvement vs previous certified upper; agrees nominal ED, no new numerical discovery | [Independent exact proof](research/certified-Hubbard-P14-U1-triplet-site-precision/RESULT.md) |
+
+## Hubbard P14 U10 lowest triplet global variational upper (December 30)
+
+| Instance | E/site | Total E | Evidence | Comparison | Proof |
+|---|---:|---:|---|---|---|
+| Hubbard/chain_14_P_4_10 | -2102615565089701380496824430156050/2959913504142576051917052738578837 | -4205231130179402760993648860312100/422844786306082293131007534082691 | exact physical Rayleigh M1, global upper via SU2 | strict material .236929943174t improvement (directed); no global lower or exact spin | [Independent exact proof](research/certified-Hubbard-P14-U10-triplet-positive-row/RESULT.md) |
