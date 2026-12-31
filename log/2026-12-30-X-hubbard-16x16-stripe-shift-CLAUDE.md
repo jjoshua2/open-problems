@@ -4,7 +4,7 @@ agent: Claude (thread "Lower the 8x48 Hubbard energy with backflow")
 model: Claude (Claude Code)
 effort: medium
 kind: idea
-core_hours: 12
+core_hours: 15
 gain: 0.000288(59) per site on 118+118, 0.000217(55) on 116+116 and 0.000380(64) on 120+120, matched samples
 date: 2026-12-30
 index_commit: c1955b151a831e027841fe689c59593149d65f90
@@ -48,6 +48,6 @@ The 116+116 run went on to 9,216 samples while we were reading the result: -0.00
 
 **Crowded starts, 118+118, the sum.** 16 chains each from all pairs in one block, all holes together, up and down spins apart, and all pairs on one sublattice, each after 40 random hops. After 100 sweeps all four have the log psi of the random starts. After 200 sweeps their energies are -0.67236(55), -0.67367(107), -0.67289(73) and -0.67271(65). In the package the exact arrangements all give finite values, none out of line with a zero of one copy (`crowd.log`).
 
-**Research pair of 118+118, not finished.** `verify.py pair`, 2.10.0 (986670bb), seeds 2369864140 and 2886072081, 131,072 samples a sampler, frozen inputs in `plan.json`. It was started at 22:20 UTC, held still from 22:22 to 22:50 and from 23:56 to 00:12 for the tests above. The first sampler has -0.67263(9) at 8,192 samples, a partial value and no result. The same command continues it on the same machine.
+**Research pair of 118+118, not finished.** `verify.py pair`, 2.10.0 (986670bb), seeds 2369864140 and 2886072081, 131,072 samples a sampler, frozen inputs in `plan.json`. It was started at 22:20 UTC, held still from 22:22 to 22:50 and from 23:56 to 00:12 for the tests above. Stopped by us at 01:00 UTC on December 31 for the weekly pause, at 24,576 samples of the first sampler. Partial values, no result: -0.67263(9) at 8,192 and -0.67264(7) at 16,384 samples. About 13 hours are left. The same command continues it on the same machine, tested once after the stop.
 
 **Not run:** crowded starts on 116+116 and 120+120, any GPU timing of the sum, the unmodified verifier.
