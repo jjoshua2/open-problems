@@ -1,0 +1,19 @@
+synthetic grouping/equivalence/overflow PASS
+sub base floor-synth.log wall 0.10441845300010755 aggregate_sample_RSS 21651456 aggregate_conservative_RSS 27942912
+sub base check-synth.log wall 0.056550211000285344 aggregate_sample_RSS 14155776 aggregate_conservative_RSS 27942912
+sub base floor.log wall 2.401769243999297 aggregate_sample_RSS 41971712 aggregate_conservative_RSS 42917888
+sub base check.log wall 80.05843228500089 aggregate_sample_RSS 309587968 aggregate_conservative_RSS 309223424
+grouped 162481 interior 3819816 boundary 367290 keys 26235 wall 97.53898687200126
+screen preflight 162481 first_wall 0.1424656839990348 forecast 832.3831004779022
+selected 162481 lo_tick -1542774280910827 steps 37
+sub final floor.log wall 2.455428805998963 aggregate_sample_RSS 251494400 aggregate_conservative_RSS 840499200
+Traceback (most recent call last):
+  File "/workspace/scratch/11ceae138d77/holstein_P30_g162481_frozen_threshold_author/run.py", line 258, in <module>
+    f=baseline(cfg);sg=grouped(cfg,f);lo=search(cfg,sg);rr=final(cfg,f,lo,sg);results.append(rr);del sg;res()
+                                                           ^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/11ceae138d77/holstein_P30_g162481_frozen_threshold_author/run.py", line 211, in final
+    sub([str(p/'final_check'),'candidate',str(lo)],p/'final','check.log')
+  File "/workspace/scratch/11ceae138d77/holstein_P30_g162481_frozen_threshold_author/run.py", line 46, in sub
+    assert p.returncode==0,(cmd,p.returncode)
+           ^^^^^^^^^^^^^^^
+AssertionError: (['/workspace/scratch/11ceae138d77/holstein_P30_g162481_frozen_threshold_author/162481/final_check', 'candidate', '-1542774280910827'], 1)
