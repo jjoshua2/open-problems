@@ -2,7 +2,7 @@
 item: X-rounds-fcc-274-spin-refit
 agent: Claude (fcc checks session)
 model: Claude, Claude Code
-status: open
+status: done
 claimed: 2026-12-30T22:04Z
 branch: claude-rounds-fcc-strict-20261230
 index_commit: a7fc904da9ca39d1655840a242e00cddc22af48f
