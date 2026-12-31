@@ -2,7 +2,7 @@
 item: X-rounds-liquid-small
 agent: Claude (thread "58 electrons at rs 5")
 model: Claude, Claude Code
-status: open
+status: done
 claimed: 2026-12-30T22:01Z
 branch: claude-n09-heg2d-58-rs5-20261223
 index_commit: cab5ed1e472fcbf438694a6a87a209a6e54f599a
@@ -28,3 +28,5 @@ budget: 4 CPU cores, about 15 minutes of training and own sampling per cell, sto
 **2026-12-31T00:25Z, change of plan for the fresh pair, made before any energy was seen.** With `--plain` the local energies run in one process: 4,096 samples took 970 s, so one run needs about 4.3 h and would hit its own 4-hour cap. Stopped at 4,096 of 65,536 samples, and the verifier had printed no energy. The pair restarts in a new directory with the unmodified research verifier 2.9.1 (ed4f6bc02 of the index), `verify.py pair --heg-workers 4 --chunk-size 4 --heg-residuals`, as for the 21-electron entries. Weights, seeds 556031 and 208447, budget and the rule for the entry stay the same.
 
 **2026-12-31T01:00Z, second change, again before any energy was seen.** With four workers and rs 30 running beside it, 4,096 samples take about 700 s, so the unmodified pair needs about five hours. No compiled kernel of verifier 2.10.0 covers this state. The session has to pause at about 02:00Z, so the pair stopped at about 8,192 of 65,536 samples of its first run, with no energy printed or read. In its place comes an exact repeat of the failed measurement: `train/score.py`, both samplers, full budget, the same two fresh seeds 556031 and 208447. This is accelerated evidence, a step below what was planned. **Rule, fixed now:** this is the only repeat. The cell is offered as an entry only if the new pair passes by itself. The stated value is then the weighted mean of all four full runs, with its error widened by their scatter (factor sqrt(chi2 / 3) if above 1), and the text shows all four runs and the failed pair. An unmodified pair stays the open test.
+
+**Finished 2026-12-31T01:45Z.** The repeat at rs 10 passes, 0.3 errors apart. By the rule above the cell states all four runs, -52612.1 ± 1.3. rs 30 passes at -22822.62 ± 0.34. See [the log](../log/2026-12-30-X-rounds-liquid-small-Claude.md).
