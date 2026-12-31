@@ -1,0 +1,63 @@
+{
+  "pairs": {
+    "active": {
+      "LiH_upper": "-7.997351943939",
+      "Li_plus_lower": "-7.280131107619",
+      "gain": "0.096189314451",
+      "new_ionic_threshold_floor": "-7.808941793168",
+      "new_margin": "0.188410150771",
+      "old_H_minus_floor": "-0.625000000000",
+      "old_ionic_threshold_floor": "-7.905131107619",
+      "old_margin": "0.092220836320",
+      "reused_H_minus_floor": "-0.528810685549"
+    },
+    "historical": {
+      "LiH_upper": "-7.948349049728",
+      "Li_plus_lower": "-7.292776419183",
+      "gain": "0.096189314451",
+      "new_ionic_threshold_floor": "-7.821587104732",
+      "new_margin": "0.126761944996",
+      "old_H_minus_floor": "-0.625000000000",
+      "old_ionic_threshold_floor": "-7.917776419183",
+      "old_margin": "0.030572630545",
+      "reused_H_minus_floor": "-0.528810685549"
+    }
+  },
+  "retained_fraction": "32063104817/32400000000",
+  "scope": "specified separated Li+ + H- ionic channel only; no new energy or neutral/all-channel binding or ionic occupation",
+  "source_pins": {
+    "H_compare": {
+      "blob": "136caa272cd25a571089f3ef63322f459c9c4b63",
+      "commit": "38e28cd075929d8ae3f352027a8105283f3618b3",
+      "path": "research/Hminus-angular-LiH-ionic-transfer-nonwin/Hminus_angular_LiH_peer_fresh_capsule/COMPARE.json"
+    },
+    "H_peer": {
+      "blob": "ef281323afea9983f66012eb6432be09f30eefd3",
+      "commit": "38e28cd075929d8ae3f352027a8105283f3618b3",
+      "path": "research/Hminus-angular-LiH-ionic-transfer-nonwin/peer-result/PEER-RESULT.json"
+    },
+    "H_readme": {
+      "blob": "2242c25a8d4d6bee55db00a65364cd532ad91c6c",
+      "commit": "38e28cd075929d8ae3f352027a8105283f3618b3",
+      "path": "research/Hminus-angular-LiH-ionic-transfer-nonwin/README.md"
+    },
+    "active_Li": {
+      "blob": "8902ebeff0aefbb5ab13b031f1be6d5dc0195415",
+      "commit": "fc0b8da6e9d14c1ead8483b4693df3de437a64ba",
+      "path": "research/certified-Li-auxiliary-ionization-Hylleraas-residual/COMPARE.md"
+    },
+    "active_U": {
+      "blob": "957970410507ab91d39cbb74414089f8ac1366d4",
+      "commit": "23daaf87d2de49b81beabe4fbfdc12661a872253",
+      "path": "research/certified-LiH-R4.151-fixed-aggregate-width-comparison/independent/README.md"
+    },
+    "historical_channel": {
+      "blob": "12988e48513aa73b8f0d06380f0398896ab8f269",
+      "commit": "ff662acfa5d44ef68e9bede730ad5e39eb3df7a5",
+      "path": "research/certified-LiH-R4.151-separated-Li-plus-H-minus-channel/independent/README.md"
+    }
+  },
+  "status": "PASS retrospective exact endpoint arithmetic; original NONWIN unchanged",
+  "target_gain": "0.097200000000",
+  "units": "total Ha"
+}
