@@ -1,0 +1,49 @@
+name: Archive the variance test and cross-check amplitudes
+on:
+  push:
+    branches: [research/pyrochlore-size-refit]
+    paths: ['research/pyrochlore-size-refit/review_variance.py']
+permissions:
+  actions: read
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: research/pyrochlore-size-refit
+      - name: Download the public evidence from run 52855411468
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/jjoshua2/open-problems/actions/artifacts/18288863233/zip > "$RUNNER_TEMP/public.zip"
+      - name: Compare inputs, scorecards and arithmetic
+        run: |
+          cd research/pyrochlore-size-refit
+          python3 review_variance.py "$RUNNER_TEMP/public.zip"
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: quantum-many-body-leaderboard/verifier
+          ref: d3af78f6beb71468b3fe7e0d35bf298802f002fc
+          persist-credentials: false
+          path: scorer
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Check the frozen amplitudes on upstream
+        env:
+          OPENBLAS_NUM_THREADS: 1
+          OMP_NUM_THREADS: 4
+          JAX_ENABLE_X64: 'true'
+          JAX_PLATFORMS: cpu
+        run: |
+          python -m pip install -q -r scorer/requirements.txt
+          cd research/pyrochlore-size-refit
+          unzip -p "$RUNNER_TEMP/public.zip" variance-ref96.npz > variance-ref96.npz
+          bash host.sh
+          python ../../scorer/op_verify.py logpsi-check --instance-file pyrochlore-2x2x6_96_P.json --state c:host.so --params variance96.dat --configs variance-ref96.npz > upstream.log
+          cat upstream.log
+          echo "PUBLIC upstream.log 0 $(base64 -w0 upstream.log)"
