@@ -1,0 +1,451 @@
+Verifier electron-gas code v1.14.2 with our own Laplacian and compiled log|psi|
+
+RUN 1
+{
+ "instance_id": "HEG3D/sc_27_P_27_0_30",
+ "state": "80d5e7e12b3b2f7f",
+ "sampler": "all-electron Gaussian Metropolis, 128 chains, 27 moves per sample, step tuned to acceptance 0.5 in burn-in",
+ "energy_total": -0.6162153102410098,
+ "sigma_total": 2.003595608761315e-05,
+ "energy_per_site": -0.02282278926818555,
+ "sigma_per_site": 7.420724476893759e-07,
+ "variance_total": 1.127694830026682e-05,
+ "v_score": null,
+ "einf": null,
+ "dof": 27,
+ "status": "warn",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 128"
+  },
+  {
+   "name": "rhat",
+   "status": "warn",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0127"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 44882, tail 51125, IAT 2.17"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.04"
+  },
+  {
+   "name": "thermalisation",
+   "status": "warn",
+   "detail": "Geweke z -0.37, halves z +0.78, MSER cut 47.1% (z +0.86)"
+  },
+  {
+   "name": "tails",
+   "status": "warn",
+   "detail": "Hill tail index 1.67 (sqrt-n 2.34, 0.1% 1.67); below 2: variance infinite, sigma unreliable"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "pass",
+   "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+  }
+ ],
+ "values": {
+  "e_rhat": 1.0010928091378453,
+  "e_rhat_bulk": 1.0010296084231731,
+  "e_rhat_folded": 1.0010928091378453,
+  "logabs_rhat": 1.01270272032558,
+  "logabs_rhat_bulk": 1.01270272032558,
+  "logabs_rhat_folded": 1.0032644217391158,
+  "ess_bulk": 44881.69717913753,
+  "ess_tail": 51124.815227980376,
+  "ess_raw": 30231.759738624656,
+  "iat": 2.1677864790738592,
+  "tau_netket": 0.5838932395369296,
+  "sigma": 2.003595608761315e-05,
+  "sigma_iat": 1.9313637729168935e-05,
+  "sigma_blocking": 1.9345416895259707e-05,
+  "sigma_chain_means": 2.003595608761315e-05,
+  "sigma_ratio_max_min": 1.0373993945922115,
+  "blocking_out_of_levels": false,
+  "geweke_z": -0.37472788775376187,
+  "halves_z": 0.7840646745578298,
+  "mser_cut_fraction": 0.47058823529411764,
+  "mser_cut_steps": 240,
+  "mser_cut_z": 0.8581210893762082,
+  "alpha": 1.6680271492316414,
+  "alpha_sqrt_n": 2.341825648556735,
+  "alpha_0p1pct": 1.6680271492316414,
+  "trim_1e-4_shift_iid_sigma": 0.9552063521470322,
+  "acceptance_mean": 1.0,
+  "acceptance_chain_min": 1.0,
+  "acceptance_last_over_first": 1.0,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.0,
+  "high_chain_delta_logabs": 0.0,
+  "mode_weight": 0.0,
+  "logabs_chain_median_spread": 1.3466542447587866
+ },
+ "n_chains": 128,
+ "n_steps": 512,
+ "n_samples": 65536,
+ "imag_max": 0.0,
+ "wall_s": 1009.3312423229218,
+ "device": "TFRT_CPU_0",
+ "netket": null,
+ "jax": "0.8.3",
+ "seed": 640271,
+ "n_burn": 2000,
+ "record": {
+  "energy_total": -0.6160968,
+  "sigma_total": 2.7e-06,
+  "energy_per_site": -0.0228184,
+  "method": "VMC",
+  "bound_type": "variational",
+  "reference": "G. Pescia, J. Nys, J. Kim, A. Lovato & G. Carleo, Message-passing neural quantum states for the homogeneous electron gas, Phys. Rev. B 110, 035108 (2024), arXiv:2305.07240, doi:10.1103/PhysRevB.110.035108"
+ },
+ "margin_per_site": 4.389268185549604e-06,
+ "z_vs_record": 5.861892773812136,
+ "beats_qmbl_bar": true,
+ "beats_project_bar": true,
+ "below_references": [
+  {
+   "energy_per_site": -0.022808000000000002,
+   "bound_type": "projected",
+   "method": "FN-DMC"
+  }
+ ],
+ "plausibility": "below a non-variational reference: second measurement with another sampler and local-energy implementation required",
+ "state_hash": "80d5e7e12b3b2f7f",
+ "physics_gates": [
+  {
+   "name": "madelung",
+   "value": 3.469446951953614e-18,
+   "pass": true,
+   "detail": "xi -0.0195568764913715 (kappa 0.0275711) vs hf.mjs formula -0.0195568764913715"
+  },
+  {
+   "name": "kinetic_paths",
+   "value": 1.485091708913755e-07,
+   "pass": true,
+   "mean_gap": 2.877086069386081e-09,
+   "mean_limit": 3.0035956087613154e-06,
+   "detail": "forward Laplacian vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 1.49e-07); mean 0.09015807 vs 0.09015807, gap 2.88e-09 (limit 3.00e-06: 0.1 of the error bar 2.00e-05)"
+  },
+  {
+   "name": "kinetic_estimators",
+   "value": 1.0372808940330922,
+   "pass": true,
+   "status": "pass",
+   "detail": "mean -1/2 (lap + grad^2) log psi 0.08967485 vs mean 1/2 |grad log psi|^2 0.09085428 (difference -1.18e-03 +- 1.14e-03)"
+  },
+  {
+   "name": "continuity",
+   "value": 1.1731504656609104e-11,
+   "pass": true,
+   "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)"
+  },
+  {
+   "name": "gradient",
+   "value": 2.478556560116488,
+   "pass": true,
+   "detail": "largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 48.36 bohr, times 48.36 bohr (max 1000)"
+  },
+  {
+   "name": "compression",
+   "value": 5.149255097011503,
+   "pass": true,
+   "detail": "B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 128 chains; largest B 5.15 (electron 24 to 16 x 0.5)"
+  },
+  {
+   "name": "repeat",
+   "value": 5.123452370917859e-14,
+   "pass": true,
+   "detail": "log|psi| of 864 samples asked again = the sampler's value (tol 1e-08)"
+  },
+  {
+   "name": "antisymmetry",
+   "value": 1.7763568394002505e-14,
+   "pass": true,
+   "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (30 pairs)"
+  },
+  {
+   "name": "twist",
+   "value": 5.542233338928781e-13,
+   "pass": true,
+   "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"
+  }
+ ],
+ "stop": "budget",
+ "step_bohr": 1.6330939878047948,
+ "local_energy": "verifier Ewald (kappa 0.0275711) + kinetic by fwdlap (forward Laplacian)",
+ "variant": "first",
+ "moves": "all",
+ "budget_samples": 65536,
+ "qualified": true,
+ "__METRIC__": -0.02282278926818555,
+ "scorer": "qrec_verify.continuum v1.14.2",
+ "verifier": "op-verify 1 (qrec_verify v1.14.2)",
+ "local_energy_note": "hand-written forward Laplacian; differs from the verifier by at most 6.03e-13 Ha on 64 samples"
+}
+
+RUN 2
+{
+ "instance_id": "HEG3D/sc_27_P_27_0_30",
+ "state": "80d5e7e12b3b2f7f",
+ "sampler": "one-electron Gaussian Metropolis, 128 chains, 27 moves per sample, step tuned to acceptance 0.5 in burn-in",
+ "energy_total": -0.6162094545715222,
+ "sigma_total": 1.0404971670398133e-05,
+ "energy_per_site": -0.02282257239153786,
+ "sigma_per_site": 3.8536932112585675e-07,
+ "variance_total": 4.248613143972425e-06,
+ "v_score": null,
+ "einf": null,
+ "dof": 27,
+ "status": "warn",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 128"
+  },
+  {
+   "name": "rhat",
+   "status": "warn",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0110"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 35865, tail 45423, IAT 1.48"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.06"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z +0.76, halves z +0.64, MSER cut 1.0% (z +1.55)"
+  },
+  {
+   "name": "tails",
+   "status": "warn",
+   "detail": "Hill tail index 2.11 (sqrt-n 2.80, 0.1% 2.11)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "pass",
+   "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+  }
+ ],
+ "values": {
+  "e_rhat": 1.001772877698743,
+  "e_rhat_bulk": 1.001772877698743,
+  "e_rhat_folded": 1.0010749311953053,
+  "logabs_rhat": 1.010971494070514,
+  "logabs_rhat_bulk": 1.010971494070514,
+  "logabs_rhat_folded": 1.0037629601774014,
+  "ess_bulk": 35864.84759637024,
+  "ess_tail": 45423.2467506624,
+  "ess_raw": 44294.85623102776,
+  "iat": 1.479539738388251,
+  "tau_netket": 0.23976986919412546,
+  "sigma": 1.0404971670398133e-05,
+  "sigma_iat": 9.793703368208416e-06,
+  "sigma_blocking": 1.0005352497378366e-05,
+  "sigma_chain_means": 1.0404971670398133e-05,
+  "sigma_ratio_max_min": 1.0624144186533124,
+  "blocking_out_of_levels": false,
+  "geweke_z": 0.7648552331806945,
+  "halves_z": 0.6402864369515852,
+  "mser_cut_fraction": 0.00980392156862745,
+  "mser_cut_steps": 5,
+  "mser_cut_z": 1.5453079070804927,
+  "alpha": 2.110607649636453,
+  "alpha_sqrt_n": 2.800086527534392,
+  "alpha_0p1pct": 2.110607649636453,
+  "trim_1e-4_shift_iid_sigma": -0.09367836391448388,
+  "acceptance_mean": 1.0,
+  "acceptance_chain_min": 1.0,
+  "acceptance_last_over_first": 1.0,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.0,
+  "high_chain_delta_logabs": 0.0,
+  "mode_weight": 0.0,
+  "logabs_chain_median_spread": 1.4772685518791775
+ },
+ "n_chains": 128,
+ "n_steps": 512,
+ "n_samples": 65536,
+ "imag_max": 0.0,
+ "wall_s": 2588.7747778892517,
+ "device": "TFRT_CPU_0",
+ "netket": null,
+ "jax": "0.8.3",
+ "seed": 293856,
+ "n_burn": 54000,
+ "record": {
+  "energy_total": -0.6160968,
+  "sigma_total": 2.7e-06,
+  "energy_per_site": -0.0228184,
+  "method": "VMC",
+  "bound_type": "variational",
+  "reference": "G. Pescia, J. Nys, J. Kim, A. Lovato & G. Carleo, Message-passing neural quantum states for the homogeneous electron gas, Phys. Rev. B 110, 035108 (2024), arXiv:2305.07240, doi:10.1103/PhysRevB.110.035108"
+ },
+ "margin_per_site": 4.172391537859565e-06,
+ "z_vs_record": 10.479906046940826,
+ "beats_qmbl_bar": true,
+ "beats_project_bar": true,
+ "below_references": [
+  {
+   "energy_per_site": -0.022808000000000002,
+   "bound_type": "projected",
+   "method": "FN-DMC"
+  }
+ ],
+ "plausibility": "below a non-variational reference: second measurement with another sampler and local-energy implementation required",
+ "state_hash": "80d5e7e12b3b2f7f",
+ "physics_gates": [
+  {
+   "name": "madelung",
+   "value": 3.469446951953614e-18,
+   "pass": true,
+   "detail": "xi -0.0195568764913715 (kappa 0.0275711) vs hf.mjs formula -0.0195568764913715"
+  },
+  {
+   "name": "kinetic_paths",
+   "value": 1.3523011943572527e-07,
+   "pass": true,
+   "mean_gap": 2.876894791836726e-09,
+   "mean_limit": 2.0404971670398133e-06,
+   "detail": "forward Laplacian vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 1.35e-07); mean 0.08743033 vs 0.08743033, gap 2.88e-09 (limit 2.04e-06: 0.1 of the error bar 1.04e-05)"
+  },
+  {
+   "name": "kinetic_estimators",
+   "value": 0.6596179415990188,
+   "pass": true,
+   "status": "pass",
+   "detail": "mean -1/2 (lap + grad^2) log psi 0.08962985 vs mean 1/2 |grad log psi|^2 0.08997991 (difference -3.50e-04 +- 5.31e-04)"
+  },
+  {
+   "name": "continuity",
+   "value": 1.1050271808699108e-11,
+   "pass": true,
+   "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)"
+  },
+  {
+   "name": "gradient",
+   "value": 2.329989449046333,
+   "pass": true,
+   "detail": "largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 48.36 bohr, times 48.36 bohr (max 1000)"
+  },
+  {
+   "name": "compression",
+   "value": 7.570090682213168,
+   "pass": true,
+   "detail": "B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 128 chains; largest B 7.57 (electron 8 to 17 x 0.5)"
+  },
+  {
+   "name": "repeat",
+   "value": 7.091180472001915e-14,
+   "pass": true,
+   "detail": "log|psi| of 864 samples asked again = the sampler's value (tol 1e-08)"
+  },
+  {
+   "name": "antisymmetry",
+   "value": 2.1316282072803006e-14,
+   "pass": true,
+   "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (30 pairs)"
+  },
+  {
+   "name": "twist",
+   "value": 3.623767952376511e-13,
+   "pass": true,
+   "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"
+  }
+ ],
+ "stop": "budget",
+ "step_bohr": 9.945293759772104,
+ "local_energy": "verifier Ewald (kappa 0.0275711) + kinetic by fwdlap (forward Laplacian)",
+ "variant": "second",
+ "moves": "one",
+ "budget_samples": 65536,
+ "qualified": true,
+ "__METRIC__": -0.02282257239153786,
+ "scorer": "qrec_verify.continuum v1.14.2",
+ "verifier": "op-verify 1 (qrec_verify v1.14.2)",
+ "local_energy_note": "hand-written forward Laplacian; differs from the verifier by at most 5.89e-13 Ha on 64 samples"
+}
+
+COMBINED
+{
+ "instance_id": "HEG3D/sc_27_P_27_0_30",
+ "verifier": "op-verify 1 (qrec_verify v1.14.2)",
+ "measurements": [
+  {
+   "seed": 640271,
+   "energy_per_site": -0.02282278926818555,
+   "sigma_per_site": 7.420724476893759e-07,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 1009.3312423229218,
+   "state_hash": "80d5e7e12b3b2f7f",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.2)"
+  },
+  {
+   "seed": 293856,
+   "energy_per_site": -0.02282257239153786,
+   "sigma_per_site": 3.8536932112585675e-07,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 2588.7747778892517,
+   "state_hash": "80d5e7e12b3b2f7f",
+   "variant": "second",
+   "verifier": "op-verify 1 (qrec_verify v1.14.2)"
+  }
+ ],
+ "variants": [
+  "first",
+  "second"
+ ],
+ "second_sampler": true,
+ "agreement_sigmas": 0.259368943454612,
+ "energy_per_site": -0.022822618457211886,
+ "sigma_per_site": 3.4200198462127756e-07,
+ "energy_total": -0.6162106983447209,
+ "sigma_total": 9.234053584774494e-06,
+ "target": {
+  "energy_per_site": -0.0228184,
+  "sigma_per_site": 1e-07,
+  "method": "VMC",
+  "reference": "G. Pescia, J. Nys, J. Kim, A. Lovato & G. Carleo, Message-passing neural quantum states for the homogeneous electron gas, Phys. Rev. B 110, 035108 (2024), arXiv:2305.07240, doi:10.1103/PhysRevB.110.035108"
+ },
+ "gap": -0.00018487085912626143,
+ "new_record": true,
+ "below_estimates": [
+  {
+   "energy_per_site": -0.022808000000000002,
+   "bound_type": "projected",
+   "method": "FN-DMC"
+  }
+ ],
+ "problems": [],
+ "verified": true,
+ "claim_ready": true
+}
