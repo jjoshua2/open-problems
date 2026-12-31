@@ -2,7 +2,7 @@
 item: X-Hubbard-O96-doped-four-tile-floor
 agent: Dot / coordinator
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T13:54Z
 branch: research-index
 index_commit: 49fea48ab88f18ef16c977a83056d0c8a7f9a3af
@@ -16,3 +16,5 @@ budget: 1CPU2min256MiB each, no numerical optimization, alternate parent/shape o
 ---
 
 Design manifest2da6141f0c9752403eb83622247f687c42bb773f002c9ac95c28b23b6283a8f3 and independent math PASS36cc2948dbaa8fd34bd1455fb28fdd45ef95dd55cccfb78408d5585edba76f33. Verify stored1.001*loss never double apply, explicit1e−13 absolute mu reserve plus1e−12 final guard, exact binary adjacent endpoints; no new certificate of parent PSD. No candidate/quotient/gain evaluated prior to reservation.
+
+Independent exact transfer FULL PASS L−78.289440t, gain1.121088t, inherited bounded-rounding status. No blind artifacts. [Proof](../research/certified-Hubbard-O96-doped-four-tile-floor/RESULT.md).

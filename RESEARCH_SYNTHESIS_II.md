@@ -1952,3 +1952,7 @@ Four same-density open8×8 tiles yield trial expectation exactly4E_O in P16×16 
 ## Complex bath-vector SOC transfer (December 31 UTC)
 
 Fixed noSOC9 donor law survives actual SOC source via complete complex cross projection, Hermitian inertia and total-charge sectors. First unconditional SOC9 lower, +1.474731982eV vs matched scalar. [Proof](research/certified-impurity-SOC9-complex-bath-transfer/RESULT.md). Conditional fixed N only separately; nominal DMRG not a rigorously certified upper.
+
+## Archived finite periodic shape loss transfers to open O96 (December 31 UTC)
+
+Recover a source-specific directed 12x32 periodic floor from pre-existing generic SOS proof banks and exact finite loss archive; fixed-charge four-tile Rayleigh transfer yields missing O96 lower. +.011678t/site vs matched old donor; inherited parent bounded-rounding, no new PSD, no blind artifacts. [Proof](research/certified-Hubbard-O96-doped-four-tile-floor/RESULT.md).

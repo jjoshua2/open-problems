@@ -1,0 +1,1 @@
+wall= 0.6188116439998339 rss_self_kib= 73552 rss_child_max_kib= 73552

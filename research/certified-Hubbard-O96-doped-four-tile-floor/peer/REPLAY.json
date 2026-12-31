@@ -1,0 +1,61 @@
+{
+  "correct_shape_hash": "505a5c0a971a5fa8f5188e22cedaa73affd90381",
+  "gain_site": "5839/500000",
+  "gain_total": "17517/15625",
+  "geometry": {
+    "cross": 88,
+    "directed": 3072,
+    "directed_cross": 352,
+    "inside": 680,
+    "open": 170,
+    "periodic": 768,
+    "sites": 384,
+    "spin_orbitals": 768
+  },
+  "parent_charges": [
+    168,
+    168
+  ],
+  "parent_evidence": "inherited bounded-rounding",
+  "parent_shape": [
+    12,
+    32
+  ],
+  "rows": {
+    "n7": {
+      "child_total": "-2481579/31250",
+      "guarded_parent_per_site": "-37253417297613862940227556097/45035996273704960000000000000",
+      "loss_up": "6383890934798169/4611686018427387904",
+      "mu_up": "8078574813226137/4503599627370496",
+      "parent_total": "-4963158/15625",
+      "per_site": "-827193/1000000",
+      "ticks": -827193,
+      "value_down": "-3719107461265061/4503599627370496"
+    },
+    "w9": {
+      "child_total": "-489309/6250",
+      "guarded_parent_per_site": "-4701122904331351397882069946037/5764607523034234880000000000000",
+      "loss_up": "1510784211172769/4722366482869645213696",
+      "mu_up": "4034262109384797/2251799813685248",
+      "parent_total": "-978618/3125",
+      "per_site": "-163103/200000",
+      "ticks": -815515,
+      "value_down": "-1836375414103729/2251799813685248"
+    }
+  },
+  "scope": "archived shape-specific exact algebra; no blind trial data or new PSD proof",
+  "sha256_git_objects": {
+    "1d8d732b0a6abe75129747d691f305c558ddd132": "aa9318821e0e8cf61ddad27bc1a9e81ee0b07925bb133ea9dcd9024f5cbeaad8",
+    "250f4cdea4d1610493536d016c1481f92a38f192": "2290cd91d9c87e171640bb62799077fc32cbe106b583133bce375d924306cf19",
+    "2cb984fe47f88242856a7d9cbc984f51926c1eda": "57dc1031fba50a45c620565123d812e737bd8e88ae425c51aec92b3577695523",
+    "30bad25b24cb34385f87f34906db5409bb7f895e": "afc2ed2c471097c8e30d6d5a574c7ac89abc538ace220451c8f7742d19086bd1",
+    "33613b440a566007bbd3064ff728f46cc6a4d86f": "89401baefef11acefecd185aeeec5f1d359fb9e57d1efdc964363fe017333ca2",
+    "3d2b576fc65665fadf2462bcb152224f360c480c": "45acb18fda8a32d8cc52d1e7a31df7b8b2455b06dd2b1be5b4d255e1ee29e840",
+    "505a5c0a971a5fa8f5188e22cedaa73affd90381": "82c566de1b294f8b5862c16c12de13b29bdbd5243641e417a7728f519f11fcec",
+    "86dbd8bdf336cd82f227e82c10f7359a3fb0bc48": "1eba15bcd5695a50f606276f6bfe3df46580343676a34a7ee41921c6dd77df1b",
+    "d761d60501bb329f47c228c13ef592daa567574d": "5bbeb2ecdbd4ff1474419f08087da13731d195c719f88bc05793d7cc55cfd1ea",
+    "e20ccc37d4a5d2aadb1fdd253791c5c03126efc6": "69a5e5b232856c69ecfda19fd4284f64d644c977ce4cb70f7152f13e1d1967e2"
+  },
+  "target": "Hubbard/rectangular-6x16_96_O_42_8",
+  "verdict": "PASS"
+}
