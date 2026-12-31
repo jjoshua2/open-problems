@@ -3129,3 +3129,14 @@ Independently verified literal finite geometry/charge, exact native total, no po
 | HubbardHolstein/chain_32_A_e32_U0.025_w0.5_g0.353553 | -15599999999/32000000000 | -15599999999/1000000000 | Exact fixed physical trial full expectation; independent all terms | Fixed control -124999999999806420891649/15625000000000000000000 native total; material PASS; baseline not record | [Proof](research/certified-upper-coverage-wave-A/RESULT.md) |
 | HubbardHolstein/chain_32_A_e32_U2_w5_g3.4641 | -19/5 | -608/5 | Exact fixed physical trial full expectation; independent all terms | Fixed control -30000000000038891693049/390625000000000000000 native total; material PASS; baseline not record | [Proof](research/certified-upper-coverage-wave-A/RESULT.md) |
 | J1J2/square_100_P_0.2 | -3/8 | -150 | Exact fixed physical trial full expectation; independent all terms | Fixed control -160 native total; material NONWIN; baseline not record | [Proof](research/certified-upper-coverage-wave-A/RESULT.md) |
+
+## Wave B: four fixed full-continuum trial upper enclosures (December 31 UTC)
+
+Physical normalized pure spin-adapted disjoint support trial, broad exact outward bounds, no estimated trial-energy ordering, no competitive record or precision. Three active Hsheet excluded.
+
+| Actual instance | Physical upper | Storage total upper | Certificate | Comparator | Proof |
+|---|---:|---:|---|---|---|
+| QDot2D/harmonic_10_O_10_0_w0.04 | 37195649831/500000000 | 37195649831/500000000 | Rigorous compact support full physical trial upper enclosure; independent exact match | Fixed control envelope 132109714709/1000000000 native total; coverage only | [Proof](research/certified-upper-coverage-wave-B/RESULT.md) |
+| QDot2D/harmonic_10_O_6_4_w0.28 | 58196625977/500000000 | 58196625977/500000000 | Rigorous compact support full physical trial upper enclosure; independent exact match | Fixed control envelope 105210991211/500000000 native total; coverage only | [Proof](research/certified-upper-coverage-wave-B/RESULT.md) |
+| Atom/Ar_q0_s0_none | 441/2 | 441/2 | Rigorous compact support full physical trial upper enclosure; independent exact match | Fixed control envelope 693/2 native total; coverage only | [Proof](research/certified-upper-coverage-wave-B/RESULT.md) |
+| Molecule/AlH-R3.11389_q0_s0_none | 147674841451/14000000000 | 147674841451/1000000000 | Rigorous compact support full physical trial upper enclosure; independent exact match | Fixed control envelope 259674841451/1000000000 native total; coverage only | [Proof](research/certified-upper-coverage-wave-B/RESULT.md) |

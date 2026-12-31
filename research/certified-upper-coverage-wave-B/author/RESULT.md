@@ -1,0 +1,11 @@
+# Wave B author upper-bound evidence: exact reserved FOUR only
+Reservation 9d3440b04e2beb6daa218d9089b609ef93f3d6a5, independent prospective full-design math/source PASS, post-audit f7f5f5cd8ce661a81781501486488687c05ef47be380ac6ae931ec731ccfdffc clean. Design 8a42c47dbaf5808126c49660cb0902641c44d2c68bc454caf4626627d42aef38; prelock 0d40b68e2e59a1469cfe046c68fbc2909d50dd67620de924f951c6338464fdba. Scope reduced before trial to FOUR exact source IDs below. Three Hsheet reserved by active X-hchain-free-space, explicitly excluded from both data and executable, none computed. 
+4/4 author coverage PASS with finite physical normalized pure spin-adapted trial and exact outward envelopes, not exact energies or requested record improvement. No selection, fit, or adaptation. Raw source current official Git blobs and literal sectors verified. Fixed widths b=a versus comparator b=a/2 at same centers, exact polynomial moments, explicit all support separations, spin-adapted CAR and highest-weight test on all 2^p terms, wrong-phase controls, basis/boundary/frequency malformed controls, exact nuclear pair and outward integer sqrt enclosure. Complete receipt candidate.json contains state/terms/geometry/sectors/raw rationals, both upper bounds, lower provenance, all support pairs, and exact rounding. 
+| Instance | Candidate upper total | Comparator upper total | Coverage |
+|---|---:|---:|---|
+| QDot2D harmonic10 spin10+0 w.04 | 74.391299662 effective Ha | 132.109714709 | PASS |
+| QDot2D harmonic10 spin6+4 w.28 | 116.393251954 effective Ha | 210.421982422 | PASS |
+| Atom Ar neutral basis-none | 220.5 Ha | 346.5 | PASS |
+| Molecule AlH neutral basis-none R3.113890708058309 | 147.674841451 Ha | 259.674841451 | PASS |
+These envelopes are deliberately broad: they omit only negative all-electron nuclear attraction and conservatively bound all pair Coulomb repulsion by support separation. They are not good estimates or evidence of actual trial energy ordering, nor competitive with known stochastic results. No material gate; coverage only. 
+One CPU pinned via taskset, 256MiB AS, 300s wall/CPU cap. Actual script wall .11333s, RSS15,360KiB. No repo/upstream edits. Independent final replay required before registration.

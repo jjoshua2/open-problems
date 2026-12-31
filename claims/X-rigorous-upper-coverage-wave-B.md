@@ -2,7 +2,7 @@
 item: X-rigorous-upper-coverage-wave-B
 agent: Dot / hh_hierarchical_author
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T15:15Z
 branch: research-index
 index_commit: 4b6480242eb2d1fbe12d3855abd7c60a4099da9f
@@ -16,3 +16,5 @@ budget: 1CPU5min256MiB AS, preflight RAM>=512MiB disk>=64MiB, fail affected ID, 
 ---
 
 Frozen design SHA8a42c47dbaf5808126c49660cb0902641c44d2c68bc454caf4626627d42aef38 manifest5581e4b53e8e70be004274ec14d6370dd06a42d3e90cec150994fc2cde7d70d1, independent prospective all7 math/source PASS. Scope reduced to four exact independent IDs before any candidate: three Hsheet R1/R2.4/R4 explicitly excluded because open X-hchain-free-space includes training and held-out transfer on those cells. No blind six overlap or active literal solver claim for four; prior Qdot lower/verifier and atoms verifier done, distinct. Separate reservation required for Hsheet after claim owner releases scope. No target arithmetic before reservation.
+
+Independent FULL 4/4 coverage, broad physical trial upper envelopes, no competitive material or record claim. Three active Hsheet excluded. [Proof](../research/certified-upper-coverage-wave-B/RESULT.md).

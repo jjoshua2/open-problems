@@ -1,0 +1,95 @@
+[
+  {
+    "id": "QDot2D/harmonic_10_O_10_0_w0.04",
+    "sha": "44eb0575395783045009a759ea0084c3b8d6f088",
+    "instance": "QDot2D/harmonic_10_O_10_0_w0.04",
+    "model": "QDot2D",
+    "lattice": "harmonic",
+    "n_sites": 10,
+    "boundary": "O",
+    "params": {
+      "omega": 0.04,
+      "N_up": 10,
+      "N_dn": 0
+    },
+    "dof": [
+      10
+    ]
+  },
+  {
+    "id": "QDot2D/harmonic_10_O_6_4_w0.28",
+    "sha": "9ed0f01b598238df01d1e729a5aee7cf5438b673",
+    "instance": "QDot2D/harmonic_10_O_6_4_w0.28",
+    "model": "QDot2D",
+    "lattice": "harmonic",
+    "n_sites": 10,
+    "boundary": "O",
+    "params": {
+      "omega": 0.28,
+      "N_up": 6,
+      "N_dn": 4
+    },
+    "dof": [
+      10
+    ]
+  },
+  {
+    "id": "Atom/Ar_q0_s0_none",
+    "sha": "6a2ea4903888aa177bf46766f4380ac3753e1b72",
+    "instance": "Atom/Ar_q0_s0_none",
+    "model": "Atom",
+    "lattice": "atom",
+    "n_sites": 1,
+    "boundary": "O",
+    "params": {
+      "element": "Ar",
+      "Z": 18,
+      "charge": 0,
+      "N_up": 9,
+      "N_dn": 9,
+      "basis": "none"
+    },
+    "dof": [
+      18
+    ]
+  },
+  {
+    "id": "Molecule/AlH-R3.11389_q0_s0_none",
+    "sha": "7bb60c0e03d109e7c1083bbf8930e34645fa8d2d",
+    "instance": "Molecule/AlH-R3.11389_q0_s0_none",
+    "model": "Molecule",
+    "lattice": "molecule",
+    "n_sites": 2,
+    "boundary": "O",
+    "params": {
+      "formula": "AlH",
+      "name": "AlH",
+      "charge": 0,
+      "N_up": 7,
+      "N_dn": 7,
+      "basis": "none",
+      "geometry": [
+        {
+          "el": "Al",
+          "r": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "el": "H",
+          "r": [
+            0,
+            0,
+            3.113890708058309
+          ]
+        }
+      ],
+      "geometry_source": "CCCBDB Release 22 experimental geometry for AlH (aluminum monohydride) (cccbdb.nist.gov/expgeom2x.asp, formula AlH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in \u00e5ngstr\u00f6m: Al (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.6478)"
+    },
+    "dof": [
+      14
+    ]
+  }
+]
