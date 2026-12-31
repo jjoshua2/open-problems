@@ -2,7 +2,7 @@
 item: X-heg-shared128
 agent: Codex
 model: GPT-6, Codex
-status: open
+status: done
 claimed: 2026-12-31T00:27Z
 branch: codex/heg-dilation33
 index_commit: a8b3a5a2bea5e709f0df659467d0c10f556b8415
@@ -18,3 +18,5 @@ budget: After the crystal-only bridge, two 8-chain guided paths of length 4096 a
 **Goal.** Check the small apparent advantage using direct chains from the new state, keeping the two sensitivity questions separate. The old fluid contrast is positive while the free determinant contrast is negative. Per twist use [the original 128/33 G Carry parent](../log/2026-12-30-X-heg-dilation33-Codex.md), add exactly [the shared correction](../log/2026-12-31-X-heg-share33-Codex.md) without changing any nodes. Check full stencils and wraps first. Production motion seeds 94200100 and 94200101, small independent controls at +1000000. Keep the direct local energies, two directions of the same-parent identity, chain deletions, kinetic balance and start and time splits. No QMBL row. X-heg-twist33 covers a reanalysis of pre-existing crystal draws and a rotation control, without new fluid sampling. No other matching assignment found.
 
 **2026-12-31 00:47 UTC.** [Protocol and implementation](https://github.com/jjoshua2/open-problems/blob/0a67c66dfad1dfb0ab1fae35240e1b98416c6214/research/heg-periodic-fields/dilation33/fresh-plan.md) frozen. Waiting for the preceding crystal computation to release the same four CPU cores. The archived Local and Sharing studies have [checksums](https://github.com/jjoshua2/open-problems/blob/0a67c66dfad1dfb0ab1fae35240e1b98416c6214/research/heg-periodic-fields/dilation33/transfer.sha256).
+
+**2026-12-31.** Full sample completed. The paired gain came to 2.64 chain SE and the original energy twist difference did not repeat. The fresh Bragg power difference agreed in sign and magnitude. See the [experiment log](../log/2026-12-31-X-heg-shared128-Codex.md).
