@@ -1,0 +1,82 @@
+{
+ "instance_id": "HEG3D/fcc_229_P_229_0_80",
+ "verifier": "research 2.10.0 (based on QMBL v1.14.3)",
+ "measurements": [
+  {
+   "seed": 7011,
+   "energy_per_site": -0.00941563880079896,
+   "sigma_per_site": 9.85621747730497e-08,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 4326.816651236004,
+   "state_hash": "e34be9eccaf23609",
+   "variant": "first",
+   "verifier": "research 2.10.0 (based on QMBL v1.14.3)"
+  },
+  {
+   "seed": 7012,
+   "energy_per_site": -0.009415500561598681,
+   "sigma_per_site": 1.0912139836554677e-07,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 16874.329921785,
+   "state_hash": "e34be9eccaf23609",
+   "variant": "second",
+   "verifier": "research 2.10.0 (based on QMBL v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "second"
+ ],
+ "second_sampler": true,
+ "evidence": "accelerated",
+ "research": {
+  "instance_sha256": "cb552702a8a47d142ec8851453ce3738ae143e98c8a81ed63922691bafec80e9",
+  "verifier_sha256": "d3a21e3d01924777e91e7246929fe9402d44d5b5d4bb520b823f8431dafc3147",
+  "verifier_commit": "02ff2c1d20aae5bf23eedd6d2d99a598130bb5a5",
+  "dependencies": {
+   "python": "3.13.18",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "netket": "3.23.0",
+   "jax": "0.8.3",
+   "jaxlib": "0.8.3",
+   "flax": "0.12.6",
+   "h5py": "3.16.0"
+  },
+  "speedups": "auto",
+  "heg_crowding": true,
+  "heg_workers": "auto",
+  "framework": "jax",
+  "entry_point": "build",
+  "state_file_sha256": "f57904a45547d6970ca49a37ef92b1808339f8e48b7555dfa1fad9712f490e6d",
+  "checkpoint_sha256": "12c2b05a5369c8ee7d9520080461a02cf9bd7a380406e8c846a7f7c2d6a20fd6",
+  "kernel_sha256": null,
+  "refresh": false,
+  "spin_burn": null,
+  "spin_chains": null
+ },
+ "problems": [],
+ "verified": false,
+ "claim_ready": false,
+ "new_record": false,
+ "accelerated_pair": true,
+ "heg_kernel": {
+  "name": "capped3d",
+  "form": "Slater-Jastrow-backflow with a capped three-electron term, fcc cell",
+  "sources_sha256": "59524b08b321274e66676b2c24bac885bc24294c809ee6d3befe59c6f1ded90c",
+  "verifier_commit": "02ff2c1d20aae5bf23eedd6d2d99a598130bb5a5"
+ },
+ "unreliable_sigma_seeds": [],
+ "agreement_sigmas": 0.940120370850254,
+ "energy_per_site": -0.009415576691551245,
+ "sigma_per_site": 7.314294638689899e-08,
+ "energy_total": -2.156167062365235,
+ "sigma_total": 1.6749734722599866e-05,
+ "target": null,
+ "gap": null,
+ "below_estimates": []
+}

@@ -1,0 +1,12 @@
+{
+  "mode": "research",
+  "passed": false,
+  "failed_stage": "first",
+  "returncode": -9,
+  "problems": [
+    "first did not produce a usable score"
+  ],
+  "log": "first.log",
+  "second_skipped": true,
+  "last_progress": "65536 65536 4058.5"
+}

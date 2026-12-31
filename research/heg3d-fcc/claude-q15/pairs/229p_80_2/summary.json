@@ -1,0 +1,64 @@
+{
+  "mode": "accelerated",
+  "passed": true,
+  "problems": [],
+  "energy_per_site": -0.009415576691551245,
+  "sigma_per_site": 7.314294638689899e-08,
+  "agreement_sigmas": 0.940120370850254,
+  "warnings": [
+    [
+      "rhat",
+      "modes"
+    ],
+    [
+      "rhat",
+      "modes"
+    ]
+  ],
+  "evidence": "accelerated",
+  "verified": false,
+  "claim_ready": false,
+  "heg_kernel": {
+    "name": "capped3d",
+    "form": "Slater-Jastrow-backflow with a capped three-electron term, fcc cell",
+    "sources_sha256": "59524b08b321274e66676b2c24bac885bc24294c809ee6d3befe59c6f1ded90c",
+    "verifier_commit": "02ff2c1d20aae5bf23eedd6d2d99a598130bb5a5"
+  },
+  "speedups": [
+    {
+      "heg_kernel": {
+        "used": true,
+        "why_not": null
+      },
+      "heg_workers": 4
+    },
+    {
+      "heg_kernel": {
+        "used": true,
+        "why_not": null
+      },
+      "heg_workers": 4
+    }
+  ],
+  "crowded_starts": [
+    {
+      "verdict": "clear",
+      "detail": "all 128 squeezed clusters dissolved"
+    },
+    {
+      "verdict": "clear",
+      "detail": "all 128 squeezed clusters dissolved"
+    }
+  ],
+  "heg_advisories": [
+    [],
+    []
+  ],
+  "unreliable_sigma_seeds": [],
+  "burn_cap_seeds": [],
+  "skipped_kernel_check_seeds": [],
+  "nonfinite_fields_by_sampler": [
+    {},
+    {}
+  ]
+}

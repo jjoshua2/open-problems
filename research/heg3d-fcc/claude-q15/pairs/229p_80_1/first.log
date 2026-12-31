@@ -1,0 +1,4 @@
+[heg] HEG3D/fcc_229_P_229_0_80: all-electron Gaussian Metropolis, 128 chains, 229 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 14.0 h; seed 7011
+[heg] compiled kernel capped3d covers this state
+[heg] compiled kernel capped3d: equal to the packaged state on the start configurations
+[heg] burn-in 17200 moves, step 1.138 bohr, 456.0 s
