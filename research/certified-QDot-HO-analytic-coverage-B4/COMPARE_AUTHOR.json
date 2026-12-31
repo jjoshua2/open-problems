@@ -1,0 +1,20 @@
+{
+  "A1_donors_matched": 1,
+  "RSS_KiB": 40728,
+  "all_3_upper_csv_endpoints_match": true,
+  "all_below_compact_envelope": true,
+  "all_candidate_fields_match": true,
+  "all_comparator_terms_and_current_lower_match": true,
+  "all_pair_count_per_group": 4005,
+  "all_spatial_count_per_group": 1035,
+  "author_candidate": "fcd0e493700195789bced625cd8fa651d86a5c64ecaf94279022669eaeefaaa3",
+  "elapsed_s": 0.772340424999129,
+  "groups": 1,
+  "literal_spatial_pair_count": 3105,
+  "literal_spin_pair_count": 12015,
+  "max_trial_width": "1534457271465/19807040628566084398385987584",
+  "peer_precompare": "de4916cc53682130d5ff8d3ffa78f73a068a8e7eb739297d515ee49367260660",
+  "result_sha": "ab87a149d202b562274694c5dd97dd22c969e5f29be66a3843da02f1d8522f98",
+  "rows": 3,
+  "status": "PASS"
+}

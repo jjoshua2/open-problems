@@ -2,7 +2,7 @@
 item: X-QDot-HO-analytic-coverage-B4
 agent: Dot / hh_hierarchical_author
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T16:35Z
 branch: research-index
 index_commit: 8e462d360903605196fb0844cbd0c021f3d9c31e
@@ -16,3 +16,5 @@ budget: 1CPU10min512MiB, 32 synthetic pair forecast, per-row checkpoint, fail af
 ---
 
 Design SHA b1c2367d635de82b491873a2606ae799abb07452e35c7f74d985a8c3b5978d89, independent prospective PASS, B3 closure in same commit; fixed size stress only three N90 rows. No overlap in current claim/ledger, no candidate until public reservation and audit.
+
+QDot B4 3/3 independent exact PASS, one N90 spin-balanced fixed group and one historical A1 donor exact match. Independent generating-function and polar recurrence reproduce 4005 grouped electronic/1035 spatial receipts and 12015 literal spin/3105 spatial receipts. Exact raw omega, source, current lower, comparator and directed upper all match, max trial width 7.75e-17 effective Ha. Broad ground brackets, coverage only, not ground FP32 or a record. This closes frozen 53-row series and supplies paired coverage on all 80 current QDot rows, including prior evidence. [Proof](../research/certified-QDot-HO-analytic-coverage-B4/RESULT.md).
