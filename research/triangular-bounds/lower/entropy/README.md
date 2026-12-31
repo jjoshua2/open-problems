@@ -119,6 +119,8 @@ A start for L (`L18.npz`, 130 MB, kept outside the repository because of its siz
 | **proved** (`logs/c18_J2_0.log`, run from a clean copy of commit 074ac21d0) | **-0.5679684** |
 | proved before L had settled | -0.5681002 |
 
+`c18_J2_0.125.npz` is the same for J2 = 1/8 (T = 0.034, value of the search -0.52648). It has not been proved yet.
+
 The search (`../../search/entropy/big.py`) had failed to settle before because T was moved together with X. With T fixed at 0.049 the mismatch of the marginals fell from 0.24 to 0.008 in 12 rounds
 of 2 minutes. Steps for L longer than one made it worse on 16 sites. Cutting L at 1e-5 of its largest eigenvalue instead of 1e-6 costs 0.007; 3e-7 is slightly better than 1e-6.
 
