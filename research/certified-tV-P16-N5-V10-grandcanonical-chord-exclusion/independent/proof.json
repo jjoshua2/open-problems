@@ -1,0 +1,48 @@
+{
+  "source": "d5ff2ebe8f4a3e9a245d8536eb05fc0325fc3f7c",
+  "adjacent_blob": "8357cc61ca534160536991bddd32348f61e9b176",
+  "neutral_blob": "703621f79a1860d7014ad06de0b020a46aa882f0",
+  "graph": {
+    "bonds": 32,
+    "checkerboard": 42405,
+    "checkerboardOccupiedBonds": 0,
+    "checkerboardDirectedHops": 32,
+    "PHFockStates": 65536,
+    "PHHoppingLinks": 1048576,
+    "seamEdges": 8
+  },
+  "U4": "-6024374478503/1000000000000",
+  "U8": "0",
+  "corollary": {
+    "5": {
+      "weights": [
+        "3/4",
+        "1/4"
+      ],
+      "L": "-4052055274411/1000000000000",
+      "chord": "-18073123435509/4000000000000",
+      "gap": "372980467573/800000000000",
+      "gapDisplay": 0.46622558446625,
+      "complement": 11,
+      "competitors": [
+        12,
+        8
+      ]
+    },
+    "6": {
+      "weights": [
+        "1/2",
+        "1/2"
+      ],
+      "L": "-1815449248229/1000000000000",
+      "chord": "-6024374478503/2000000000000",
+      "gap": "478695196409/400000000000",
+      "gapDisplay": 1.1967379910225,
+      "complement": 10,
+      "competitors": [
+        12,
+        8
+      ]
+    }
+  }
+}

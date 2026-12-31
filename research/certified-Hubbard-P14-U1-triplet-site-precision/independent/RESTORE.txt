@@ -1,0 +1,7 @@
+sha256sum -c PARTS.sha256
+cat evidence.tar.gz.part-* > evidence.tar.gz
+sha256sum -c DATA.sha256
+tar -xzf evidence.tar.gz
+sha256sum -c FINAL.sha256
+sha256sum -c PRECOMPARE.sha256
+sha256sum -c PRELOCK.sha256

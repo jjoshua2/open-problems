@@ -1,0 +1,11 @@
+{
+  "physical": 728728,
+  "chart": 52052,
+  "orbit_size": 14,
+  "nnz": 664664,
+  "rep_directed_hops": 624624,
+  "rep_seam": 70928,
+  "all_physical_directed_hops": 8744736,
+  "all_translated_row_checks": 676676,
+  "source": "3cc1883659bb243696be32071abe9dfee894ca17"
+}

@@ -9391,3 +9391,11 @@ Independent full infinite oscillator local sector proof and complete exact finit
 | QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
 |---|---:|---:|---|---|
 | HubbardHolstein/chain_504_A_e504_U1_w5_g4 | -12376191748447/2000000000000 | -779700080152161/250000000000 | HH-FIVE-WINDOW-TARGETED-FINITE | ready; strict independently verified full oscillator finite lower; material NONWIN |
+
+## HUB-P14-U1-SITE-TEMPLE — exact triplet site chart (December 30 2026)
+
+Actual periodic14 U1 N8. Sign-free M1 with exact all14 translation orbits; inherited rigorous global triplet distinct pole, independent complete H² and Temple. [Proof](research/certified-Hubbard-P14-U1-triplet-site-precision/RESULT.md).
+
+| QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Hubbard/chain_14_P_4_1 | -37715674985312980240665219241364910343/41371682319289421819798235545294579008 | -37715674985312980240665219241364910343/2955120165663530129985588253235327072 | HUB-P14-U1-SITE-TEMPLE | ready; strict independently verified exact finite ground lower |

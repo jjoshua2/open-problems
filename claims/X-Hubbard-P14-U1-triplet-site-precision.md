@@ -2,7 +2,7 @@
 item: X-Hubbard-P14-U1-triplet-site-precision
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T00:38Z
 branch: research-index
 index_commit: aa87b2434012f87d57764657fb73e0dc9127b56e
@@ -17,3 +17,5 @@ budget: 2CPU15min1.5GiB aggregate>=1GiB scratch<=1GiB, actual dimensions/nnz/cap
 Actual 5034dd27729995fc47889b3f184115c638a8fb22 fresh audit49d498b8012d39fa97471b1ea9f13b9a9fbefdc816087ccbf87acdd79fe57128 clean no active/untouched/blind overlap. Frozen design ebe66ef9fa8ca0df361dee48dd58e96578918cbc0061b1cfe6cbb4834e80e690 independent PASS57ebbb3a204db90ea6ac54e97951805c25c90753af555214a0028b5f2fdb8992. Prospective trial, inherited pole retrospective. No external edit.
 
 Fresh lease retry actual aa87b2434012f87d57764657fb73e0dc9127b56e audit91a9aeb009f51d2ac2192b519d35c2d7e744b02ec6117e7c3387faad5db19d92 clean, no exact overlap.
+
+Independent full exact replay PASS, ground and eta line width1e-12, strict upper and exact lower. [Evidence](../research/certified-Hubbard-P14-U1-triplet-site-precision/RESULT.md). No external post.
