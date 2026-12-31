@@ -1,0 +1,23 @@
+burn D 51 sd 31 swap 0.19 t 39
+1789 numbers, 112 free; burnt in, t 39
+curvature of an earlier run for 112 of 112 numbers
+D 50 sd 29 corr 0.03 swap 0.19 | 0 E -14464.39 +- 1.09 off 0 trap 0 sd 17.4 acc 0.61 tau 25.69 way 0.43 step 0.000 most 0.0 held 0 still 0.25 mix 0.00 0.00 0.00 t 104 (moves 35.8 energy 21.8 rest 7.2)
+D 52 sd 28 corr -0.08 swap 0.18 | 1 E -14460.35 +- 1.11 off 0 trap 0 sd 17.7 acc 0.63 tau 26.97 way 0.18 step 0.070 most 0.2 held 13 still 0.25 mix 0.00 0.00 0.00 t 168 (moves 35.5 energy 21.6 rest 7.3)
+D 53 sd 28 corr 0.05 swap 0.18 | 2 E -14465.60 +- 1.09 off 0 trap 0 sd 17.4 acc 0.57 tau 25.70 way 0.18 step 0.072 most 0.2 held 15 still 0.27 mix 0.00 0.00 0.00 t 233 (moves 35.8 energy 21.5 rest 7.3)
+D 54 sd 25 corr -0.06 swap 0.18 | 3 E -14462.63 +- 1.19 off 0 trap 0 sd 19.0 acc 0.59 tau 25.48 way 0.14 step 0.056 most 0.2 held 24 still 0.17 mix 0.00 0.00 0.00 t 297 (moves 35.5 energy 21.5 rest 7.3)
+D 54 sd 28 corr -0.04 swap 0.18 | 4 E -14465.38 +- 1.21 off 0 trap 0 sd 19.4 acc 0.62 tau 26.37 way 0.12 step 0.049 most 0.2 held 21 still 0.23 mix 0.00 0.00 0.00 t 362 (moves 35.6 energy 21.6 rest 7.5)
+D 56 sd 26 corr 0.01 swap 0.18 | 5 E -14462.93 +- 1.11 off 0 trap 0 sd 17.7 acc 0.61 tau 26.75 way 0.12 step 0.049 most 0.2 held 30 still 0.18 mix 0.00 0.00 0.00 t 426 (moves 35.4 energy 21.3 rest 7.2)
+D 54 sd 27 corr 0.01 swap 0.19 | 6 E -14463.55 +- 1.19 off 0 trap 0 sd 19.1 acc 0.60 tau 26.61 way 0.14 step 0.057 most 0.2 held 29 still 0.21 mix 0.00 0.00 0.00 t 489 (moves 35.3 energy 21.4 rest 7.1)
+D 53 sd 27 corr 0.06 swap 0.18 | 7 E -14461.81 +- 1.21 off 1 trap 0 sd 19.3 acc 0.59 tau 26.10 way 0.20 step 0.080 most 0.2 held 26 still 0.32 mix 0.00 0.00 0.00 t 554 (moves 35.6 energy 21.5 rest 7.3)
+D 54 sd 25 corr 0.01 swap 0.18 | 8 E -14464.62 +- 1.07 off 0 trap 0 sd 17.2 acc 0.60 tau 25.91 way 0.16 step 0.062 most 0.6 held 28 still 0.30 mix 0.00 0.00 0.00 t 618 (moves 35.4 energy 21.7 rest 7.2)
+D 53 sd 27 corr -0.03 swap 0.19 | 9 E -14463.19 +- 1.17 off 1 trap 0 sd 18.7 acc 0.61 tau 26.20 way 0.18 step 0.072 most 0.4 held 22 still 0.28 mix 0.00 0.00 0.00 t 684 (moves 35.9 energy 21.9 rest 8.5)
+D 50 sd 28 corr -0.03 swap 0.19 | 10 E -14465.65 +- 1.22 off 0 trap 0 sd 19.4 acc 0.60 tau 26.17 way 0.15 step 0.061 most 0.2 held 28 still 0.25 mix 0.00 0.00 0.00 t 753 (moves 38.2 energy 22.1 rest 7.8)
+D 51 sd 28 corr -0.08 swap 0.19 | 11 E -14463.45 +- 1.12 off 0 trap 0 sd 17.9 acc 0.60 tau 26.14 way 0.14 step 0.054 most 0.2 held 31 still 0.24 mix 0.00 0.00 0.00 t 820 (moves 37.6 energy 22.3 rest 7.6)
+D 48 sd 27 corr -0.13 swap 0.18 | 12 E -14460.47 +- 1.21 off 0 trap 0 sd 19.3 acc 0.59 tau 25.58 way 0.18 step 0.071 most 0.3 held 31 still 0.28 mix 0.00 0.00 0.00 t 887 (moves 37.2 energy 21.9 rest 7.8)
+D 48 sd 28 corr -0.04 swap 0.18 | 13 E -14464.06 +- 1.16 off 0 trap 0 sd 18.6 acc 0.60 tau 25.54 way 0.14 step 0.057 most 0.2 held 28 still 0.23 mix 0.00 0.00 0.00 t 954 (moves 37.2 energy 22.3 rest 7.9)
+D 46 sd 28 corr -0.13 swap 0.19 | 14 E -14464.38 +- 1.23 off 0 trap 0 sd 19.7 acc 0.63 tau 26.65 way 0.09 step 0.036 most 0.2 held 32 still 0.18 mix 0.00 0.00 0.00 t 1023 (moves 38.1 energy 22.4 rest 8.2)
+D 46 sd 26 corr -0.05 swap 0.17 | 15 E -14460.95 +- 1.31 off 0 trap 0 sd 20.9 acc 0.58 tau 25.81 way 0.11 step 0.045 most 0.2 held 38 still 0.25 mix 0.00 0.00 0.00 t 1090 (moves 37.9 energy 22.3 rest 7.4)
+D 49 sd 28 corr 0.02 swap 0.19 | 16 E -14464.30 +- 1.17 off 0 trap 0 sd 18.8 acc 0.58 tau 25.17 way 0.10 step 0.038 most 0.1 held 39 still 0.22 mix 0.00 0.00 0.00 t 1156 (moves 36.5 energy 21.5 rest 7.3)
+D 49 sd 26 corr -0.04 swap 0.19 | 17 E -14464.70 +- 1.16 off 0 trap 0 sd 18.6 acc 0.62 tau 25.99 way 0.10 step 0.038 most 0.2 held 36 still 0.18 mix 0.00 0.00 0.00 t 1221 (moves 36.4 energy 22.0 rest 7.4)
+D 52 sd 26 corr -0.09 swap 0.19 | 18 E -14465.57 +- 1.16 off 0 trap 0 sd 18.6 acc 0.60 tau 26.01 way 0.09 step 0.037 most 0.1 held 38 still 0.17 mix 0.00 0.00 0.00 t 1287 (moves 36.9 energy 21.5 rest 7.3)
+D 51 sd 27 corr -0.08 swap 0.19 | 19 E -14462.88 +- 1.15 off 0 trap 0 sd 18.4 acc 0.61 tau 26.24 way 0.13 step 0.052 most 0.2 held 41 still 0.19 mix 0.00 0.00 0.00 t 1353 (moves 35.7 energy 22.4 rest 8.0)

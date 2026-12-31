@@ -9,3 +9,4 @@ Claim and log: `X-rounds-fcc226-spin-train` on `research-index`. Starting states
 - `chk.py`: log amplitude, sign and energy against packaged JAX x64 and the strict build.
 
 Prepared by an AI system (Claude), not checked by a person. This is our own sampling with our own kernels, not a verifier run.
+- `rs50-continued/`: rs 50 trained for a fixed 20 further steps (`go2.sh`), its tests, and `melt.py`, the long runs of the 20-electron clusters.
