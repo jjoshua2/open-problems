@@ -1,0 +1,17 @@
+# Author result — fixed strict P30 Holstein g1.62481 third window certificate
+**Author PASS, pending independent exact replay.** Literal source Git17801695b76b650092892a32776b5a678511308b, spinless one electron P30, t=1, omega=1/2, g=1.62480768093=162480768093/100000000000. Total t, full infinite oscillator space, zero-point excluded. Actual reservation b0670690568be907f4900e33062e1d6de142b62e tree dae8475223eaf507a609e11f68ecb092466fa2bf claim4dc0edbe68b4e719cf15cfa9c4a1691c7d9be265 clean audit. Prospective independent FINAL0d5f65ad95efb93a6f531a10a371c19e7a1d88c95f39f953d6f329e3dcc3e81b.
+
+| metric | exact |
+|---|---:|
+| Prior strict lower | −36400000000091246856649/5000000000000000000000 |
+| Fixed author-proven T | −10963/2000 = −5.4815 |
+| Unchanged independent rank4 upper | −5.480889843574 |
+| Strict lower gain | 8992500000091246856649/5000000000000000000000 =1.7985000000182494 |
+| New width |305078213/500000000000 =0.000610156426 |
+| All exact rows≥T, gain≥1.79, width≤.001 | all PASS |
+
+Original fixed single M52 command window 0.5 1.62480768093 2 52 200 0 1 .06; original stopping after160 iterations, no fit or proposal alteration. Old diagnostic−5.4810376898 intentionally remains conditional, not accepted as proof. Exact certified witness uses raw positive finite binary64 bits interpreted as exact dyadics times exact factorial isqrt scale; full one-site, affine infinite tail, cross-hop Young split and unique center-creation complement as locked DESIGN. Frozen PRELOCK94758b998239ae2dea27f20d7eda7e2a7f5a696209c2f814719c14b335c0f3d6, CANDIDATE0d7b5eb2b99461f7c0fb99a44a95177d10a60db9f56e803fa9d6c336d7558cb8 before exact arithmetic. Exact source/size/count changes to previous approved GMP/Python timer, no new infrastructure failure/retry. Both synthetic checkers pass.
+
+Exact one-site selected indices(10,5,0), s=u=1/4, ns=26400000000091246856649/2500000000000000000000, c=162480768093/12500000000, tail slope1/8; minimum directed floor tick−2279750223364942 at n214, tail tick4825888475686218. All27,720 exterior Q triples positive, min2513965220471242252963757772257/335544320000000000000000000000 (~7.492200197); edge monotonicity and increasing infinite tail guard pass. Exact148,877 charge slots (invalid slots zero). Full physical all4,187,106 retained tuples checked, zero negative/zero equal, 153,527,220 return-hop alternatives,7,639,632 ladder transitions. Worst row1428 tuple(0,0,0,51,0) in fixed lex (−2,−1,+1,+2,0), min row−1542774280906193/2^48 =−5.481035291077038, margin16350491658483/35184372088832000 (~0.000464708923). Diagnostic row minimum NOT a second endpoint or stronger lower; user requested separate later threshold proof after independent verification. No target scan or alternate T.
+
+Full signed little-endian row stream SHA56710f891ce412746eb8ae5607264de0bc6fc21729bca9657005b2ff06f13b30; floor receipt8a03355801545de5c6360db355bf3fa36fa8a4e4b76d44e70ec849deee8b08dc; charges45c062c52fcd7375c24a44abad92abce696d09b9d9a6ec21e54a25c8187f5b13; exterior bc13ca5150c819d7420c67849f3de9cfc8f8f617ad343b20892fd3fdafec8981. Independent separate exact replay with alternate rank/tuple and rational method required, precompare freeze before reading author result. Proposal301.020s, exact floor1.547s, checker148.226s, sum wall450.793s CPU757.882s maxRSS288148KiB; all proposal and row forecasts pass, 2CPU affinity, 1.5GiB AS, 3600s hard timeout, scratch68MiB. First and only actual target run; no other coupling, no FP32/ground equality/phase claim. No public/index writes.

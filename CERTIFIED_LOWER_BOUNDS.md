@@ -9701,3 +9701,11 @@ User-requested separate exact monotone threshold search on the same two independ
 |---|---:|---:|---|---|
 | Holstein/chain_30_P_f1_w0.5_g1.40712 | -298300513339473/70368744177664 t total | -298300513339473/70368744177664 | HOLSTEIN-P30-FROZEN-THRESHOLD-MAX | ready; exact independent full oscillator and adjacent-grid failure |
 | Holstein/chain_30_P_f1_w0.5_g1.51987 | -682999920186379/140737488355328 t total | -682999920186379/140737488355328 | HOLSTEIN-P30-FROZEN-THRESHOLD-MAX | ready; exact independent full oscillator and adjacent-grid failure |
+
+## HOLSTEIN-P30-WINDOW-STRICT-G162481 — exact full oscillator reconstruction (December 31 UTC)
+
+One fixed regenerated original L2/M52 positive witness, exact factorial-gauge and infinite oscillator floor/Young charges. Independent exact PASS all302 floor ticks plus affine tail,27720 exterior triples,4187106 rows,153527220 hop alternatives,7639632 ladder alternatives. L−5.4815t unchanged U−5.480889843574t width.000610156426t, strict fallback gain1.7985000000182494t. Historical allowance conditional; new prospective strict certificate, not FP32. [Proof](research/certified-Holstein-P30-g162481-window-strict-reconstruction/README.md).
+
+| QMBL instance | Certified lower | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Holstein/chain_30_P_f1_w0.5_g1.62481 | -5.4815 t total | -5.4815 | HOLSTEIN-P30-WINDOW-STRICT-G162481 | ready; independently verified exact infinite oscillator floor and Young positive witness |

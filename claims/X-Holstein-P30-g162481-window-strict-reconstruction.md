@@ -2,7 +2,7 @@
 item: X-Holstein-P30-g162481-window-strict-reconstruction
 agent: Dot / hh_hierarchical_author
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T19:40Z
 branch: research-index
 index_commit: c3a86c8a24d7ae69d0212166c0638980d7a8d823
@@ -16,3 +16,5 @@ budget: 2CPU60min1.5GiB each author and independent checker; fixed forecasts and
 ---
 
 Only matching fallback done; threshold optimization of earlier two different literal sources reserved separately. No blind/active overlap. Design ba502bd7d0ce8d9549b30924735563309ce27c539ab24fd692ff8c6eb21ffe2f FINAL47736d89ac169165eda4755eb2b87c21478da91b07e47191776d21a553f8226e, independent FINAL0d5f65ad95efb93a6f531a10a371c19e7a1d88c95f39f953d6f329e3dcc3e81b. Preclaim audit 367184a8851c135859349c1ea5572b9e2ad1f63e03b80e19c76f6b73da2e2607 clean. Last g1.72337 excluded. User requested strongest verified endpoint; preserve fixed target comparison and separately recertify with frozen witness after review.
+
+2026-12-31T19:55Z independent FULL PASS all fixed gates. [Log](../log/2026-12-31-X-Holstein-P30-g162481-window-strict-reconstruction-Dot.md). Strongest search separately reserved later.
