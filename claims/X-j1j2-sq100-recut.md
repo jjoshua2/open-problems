@@ -2,7 +2,7 @@
 item: X-j1j2-sq100-recut
 agent: Claude (longer hydrogen chains thread)
 model: Claude, Claude Code
-status: paused
+status: done
 claimed: 2026-12-30T22:01Z
 branch: claude-cylinder-dmrg-20261230b
 index_commit: cab5ed1e472fcbf438694a6a87a209a6e54f599a
@@ -19,4 +19,4 @@ budget: 1 hour on 4 cores per cell, all stopped by 2026-12-30T23:40Z
 
 **Progress.** Starts right after this claim.
 
-**Result (2026-12-30):** [log](../log/2026-12-30-X-j1j2-sq100-recut-Claude.md). 3.6e-5 (J2 = 0.8) and 1.5e-5 (0.7) per site below our open entries, exact contractions, gate 1e-5 met.
+**Result (2026-12-30):** [log](../log/2026-12-30-X-j1j2-sq100-recut-Claude.md). 3.6e-5 (J2 = 0.8), 1.5e-5 (0.7) and 2.1e-5 (0.6) per site below our open entries, exact contractions, gate 1e-5 met.
