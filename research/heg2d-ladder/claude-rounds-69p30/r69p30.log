@@ -1,0 +1,6 @@
+23:57:34 carry done in 44 s: 551 numbers; sampled -31833.2 +- 30.0, median -31951.6, spread 679.4, acceptance 0.71; misfit of the pair function 0.0001
+00:15:40 train done in 1086 s: 39 E -31955.47 +- 0.71 off 3 trap 0 sd 32.3 acc 0.60 tau 29.61 way 0.02 step 0.006 most 0.6 held 0 still 0.10 mix 0.02 -0.57 1.26 t 1085 (moves 11.6 energy 9.4 rest 3.4)
+00:20:43 starts done in 303 s: after 5120 moves: far below ordinary log psi 24 [(13, 0.12), (13, 0.12), (13, 0.12), (20, 0.12), (20, 0.12), (20, 0.12), (20, 0.12), (20, 0.12), (20, 0.12), (20, 0.25), (20, 0.25), (20, 0.25), (20, 0.25), (20, 0.25), (20
+00:20:51 final done in 9 s: /home/claude/rl/w69p30/params.npz 18538 bytes, 551 trained numbers; state.py and engine differ by 3.6e-09 in log|psi|, signs agree: True
+00:21:00 logpsi done in 9 s: }
+00:33:29 own done in 749 s: E -31956.79 +- 0.18 uHa per electron, 65536 samples; halves -31956.66 and -31956.92; lowest and highest -32815 -23847

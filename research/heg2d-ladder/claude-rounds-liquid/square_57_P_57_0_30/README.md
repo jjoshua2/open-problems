@@ -34,4 +34,4 @@ This is 123 below the listed variational value, -31825.0 ± 5.0 (B. Tanatar & D.
 
 An AI system designed, trained and measured the state, and wrote this text. A person set the goal and approved the entry.
 
-Code, weights and both score files: https://github.com/jjoshua2/open-problems/tree/COMMIT/research/heg2d-ladder/claude-rounds-liquid/square_57_P_57_0_30
+Code, weights and both score files: https://github.com/jjoshua2/open-problems/tree/196d4750d9c4f14b810b3eae6bc7e917e38ab1cd/research/heg2d-ladder/claude-rounds-liquid/square_57_P_57_0_30
