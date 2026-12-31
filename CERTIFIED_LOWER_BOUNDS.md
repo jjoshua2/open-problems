@@ -194,12 +194,12 @@ Independent replay: all proofs were run again from an exported copy; logs in [`r
 | Holstein/chain_30_P_f1_w0.5_g0.574456 | -2.2294695215 t, total | -2.2294695215 | HOL | ready, double precision with allowance |
 | Holstein/chain_30_P_f1_w0.5_g0.812404 | -2.4833509555 t, total | -2.4833509555 | HOL | ready, double precision with allowance |
 | Holstein/chain_30_P_f1_w0.5_g0.994987 | -2.7794494132 t, total | -2.7794494132 | HOL | ready, double precision with allowance |
-| Holstein/chain_30_P_f1_w0.5_g1.14891 | -3.1528838226 t, total | -3.1528838226 | HOL | ready, double precision with allowance |
-| Holstein/chain_30_P_f1_w0.5_g1.28452 | -3.6551631506 t, total | -3.6551631506 | HOL | ready, double precision with allowance |
-| Holstein/chain_30_P_f1_w0.5_g1.40712 | -4.239107508 t, total | -4.239107508 | HOL | ready, double precision with allowance |
-| Holstein/chain_30_P_f1_w0.5_g1.51987 | -4.853008663 t, total | -4.853008663 | HOL | ready, double precision with allowance |
-| Holstein/chain_30_P_f1_w0.5_g1.62481 | -5.4810376898 t, total | -5.4810376898 | HOL | ready, double precision with allowance |
-| Holstein/chain_30_P_f1_w0.5_g1.72337 | -6.117239586 t, total | -6.117239586 | HOL | ready, double precision with allowance |
+| Holstein/chain_30_P_f1_w0.5_g1.14891 | -3.1528838226 t, total | -3.1528838226 | HOL | CONDITIONAL: historical double precision with allowance; no certified forward rounding error; strict alternative selected separately |
+| Holstein/chain_30_P_f1_w0.5_g1.28452 | -3.6551631506 t, total | -3.6551631506 | HOL | CONDITIONAL: historical double precision with allowance; no certified forward rounding error; strict alternative selected separately |
+| Holstein/chain_30_P_f1_w0.5_g1.40712 | -4.239107508 t, total | -4.239107508 | HOL | CONDITIONAL: historical double precision with allowance; no certified forward rounding error; strict alternative selected separately |
+| Holstein/chain_30_P_f1_w0.5_g1.51987 | -4.853008663 t, total | -4.853008663 | HOL | CONDITIONAL: historical double precision with allowance; no certified forward rounding error; strict alternative selected separately |
+| Holstein/chain_30_P_f1_w0.5_g1.62481 | -5.4810376898 t, total | -5.4810376898 | HOL | CONDITIONAL: historical double precision with allowance; no certified forward rounding error; strict alternative selected separately |
+| Holstein/chain_30_P_f1_w0.5_g1.72337 | -6.117239586 t, total | -6.117239586 | HOL | CONDITIONAL: historical double precision with allowance; no certified forward rounding error; strict alternative selected separately |
 | Heisenberg/kagome-10x10_300_P | -113229/250000 = -0.4529160 S.S per site | -339687/625 (Pauli) | MAG `k18_r7` | ready |
 | Heisenberg/kagome-12x12_432_P | -113229/250000 = -0.4529160 S.S per site | -12228732/15625 (Pauli) | MAG `k18_r7` | ready |
 | Heisenberg/kagome-14x14_588_P | -113229/250000 = -0.4529160 S.S per site | -16644663/15625 (Pauli) | MAG `k18_r7` | ready |
@@ -346,17 +346,17 @@ These replace the HOL and MAG rows above for the same instances; the older ones 
 |---|---:|---:|---|---|
 | Holstein/chain_30_P_f1_w0.5_g0.812404 | -2.4833384218 t, total | -2.4833384218 | HOL-C | ready, double precision with allowance |
 | Holstein/chain_30_P_f1_w0.5_g0.994987 | -2.7772746528 t, total | -2.7772746528 | HOL-C | ready, double precision with allowance |
-| Holstein/chain_30_P_f1_w0.5_g1.14891 | -3.1518020995 t, total | -3.1518020995 | HOL-C | ready, double precision with allowance |
-| Holstein/chain_30_P_f1_w0.5_g1.28452 | -3.6542661498 t, total | -3.6542661498 | HOL-C | ready, double precision with allowance |
-| Holstein/chain_30_P_f1_w0.5_g1.40712 | -4.2381788301 t, total | -4.2381788301 | HOL-C | ready, double precision with allowance |
-| Holstein/chain_30_P_f1_w0.5_g1.51987 | -4.8526306518 t, total | -4.8526306518 | HOL-C | ready, double precision with allowance |
-| Holstein/chain_30_P_f1_w0.5_g1.62481 | -5.4808997573 t, total | -5.4808997573 | HOL-C | ready, double precision with allowance |
-| Holstein/chain_30_P_f1_w0.5_g1.72337 | -6.1170681750 t, total | -6.1170681750 | HOL-C | ready, double precision with allowance |
-| J1J2/chain_100_P_0.1 | -0.426172894 S.S per site | -170.4691576 (Pauli) | CG | ready, double precision with allowance |
-| J1J2/chain_100_P_0.2 | -0.409128623 S.S per site | -163.6514492 (Pauli) | CG | ready, double precision with allowance |
-| J1J2/chain_100_P_0.3 | -0.393643116 S.S per site | -157.4572464 (Pauli) | CG | ready, double precision with allowance |
-| J1J2/chain_100_P_0.4 | -0.380898314 S.S per site | -152.3593256 (Pauli) | CG | ready, double precision with allowance |
-| J1J2/chain_100_P_0.6 | -0.380922678 S.S per site | -152.3690712 (Pauli) | CG | ready, double precision with allowance |
+| Holstein/chain_30_P_f1_w0.5_g1.14891 | -3.1518020995 t, total | -3.1518020995 | HOL-C | CONDITIONAL: historical double precision with allowance; no certified forward rounding error; strict alternative selected separately |
+| Holstein/chain_30_P_f1_w0.5_g1.28452 | -3.6542661498 t, total | -3.6542661498 | HOL-C | CONDITIONAL: historical double precision with allowance; no certified forward rounding error; strict alternative selected separately |
+| Holstein/chain_30_P_f1_w0.5_g1.40712 | -4.2381788301 t, total | -4.2381788301 | HOL-C | CONDITIONAL: historical double precision with allowance; no certified forward rounding error; strict alternative selected separately |
+| Holstein/chain_30_P_f1_w0.5_g1.51987 | -4.8526306518 t, total | -4.8526306518 | HOL-C | CONDITIONAL: historical double precision with allowance; no certified forward rounding error; strict alternative selected separately |
+| Holstein/chain_30_P_f1_w0.5_g1.62481 | -5.4808997573 t, total | -5.4808997573 | HOL-C | CONDITIONAL: historical double precision with allowance; no certified forward rounding error; strict alternative selected separately |
+| Holstein/chain_30_P_f1_w0.5_g1.72337 | -6.1170681750 t, total | -6.1170681750 | HOL-C | CONDITIONAL: historical double precision with allowance; no certified forward rounding error; strict alternative selected separately |
+| J1J2/chain_100_P_0.1 | -0.426172894 S.S per site | -170.4691576 (Pauli) | CG | CONDITIONAL: historical double precision with allowance; no certified forward rounding error; strict alternative selected separately |
+| J1J2/chain_100_P_0.2 | -0.409128623 S.S per site | -163.6514492 (Pauli) | CG | CONDITIONAL: historical double precision with allowance; no certified forward rounding error; strict alternative selected separately |
+| J1J2/chain_100_P_0.3 | -0.393643116 S.S per site | -157.4572464 (Pauli) | CG | CONDITIONAL: historical double precision with allowance; no certified forward rounding error; strict alternative selected separately |
+| J1J2/chain_100_P_0.4 | -0.380898314 S.S per site | -152.3593256 (Pauli) | CG | CONDITIONAL: historical double precision with allowance; no certified forward rounding error; strict alternative selected separately |
+| J1J2/chain_100_P_0.6 | -0.380922678 S.S per site | -152.3690712 (Pauli) | CG | CONDITIONAL: historical double precision with allowance; no certified forward rounding error; strict alternative selected separately |
 
 ## KAG-EXT344906 — stronger attributed kagome bound reproduced and transferred
 
@@ -9664,3 +9664,15 @@ Retrospective mathematical audit of eight existing finite STO-3G atomic full det
 | Atom/O_q0_s2_sto3g | -73.80415023325888 Ha, total | -73.80415023325888 | STO8-GUARDED | ready, guarded historic finite-basis interval, independent retrospective audit; source metadata/tree matched |
 | Atom/F_q0_s1_sto3g | -97.98650495873894 Ha, total | -97.98650495873894 | STO8-GUARDED | ready, guarded historic finite-basis interval, independent retrospective audit; source metadata/tree matched |
 | Atom/Ne_q0_s0_sto3g | -126.6045249968078 Ha, total | -126.6045249968078 | STO8-GUARDED | ready, guarded historic finite-basis interval, independent retrospective audit; source metadata/tree matched |
+
+## Strict selection restoration: four P30 full-oscillator analytic fallbacks and seven historical alternatives (December 31 UTC)
+
+Independent strict selector correction for eleven existing open cases. Preserve all seventeen historical HOL/HOL-C/CG allowance rows and their exact displayed values as CONDITIONAL history, without asserting numerical error. Five earlier exact MAG certificates and one already-registered strict P30 g1.28452 Temple lower remain unchanged; one valid historical g1.14891 rank4 full-oscillator Temple lower recovered retrospectively (L−3.151805861843t, U−3.151794180920t, width11.680923µt, missed earlier tighter width/allowance gate). Four separate new exact conservative floors use bounded one-particle cyclic hopping and local oscillator completion square, without truncation or eigensolve, at literal source g and t=1,w=1/2,N=1. All independently verified rational L<=existing same-source rigorous U; widths 1.72183,1.76738,1.79911,1.82294t, wider than historical conditional numerical intervals. Strict provenance restoration, not physical gain or FP32/record. Seven historical alternatives not new experiments; four exact floors new coverage only. Author .087s, peer first failed metadata CSV read before target arithmetic, frozen approved metadata-only repair and precompare preserved; 8 negative controls, all 900 projector entries and native CSV exact match. No other source or target. [Independent verification and history](research/certified-P30-strict-four-fallback-and-allowance-audit/RESULT.md).
+
+| QMBL instance | Certified lower | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Holstein/chain_30_P_f1_w0.5_g1.14891 | -3151805861843/1000000000000 t total | -3151805861843/1000000000000 | HOLSTEIN-P30-RANK4-STRICT-RECOVERED | ready; independently certified prior full oscillator Temple; retrospective recovery, precision nonwin |
+| Holstein/chain_30_P_f1_w0.5_g1.40712 | -1192000000003344604481/200000000000000000000 t total | -1192000000003344604481/200000000000000000000 | HOLSTEIN-P30-STRICT-SQUARE | ready; independently verified full oscillator floor, lower than historical allowance |
+| Holstein/chain_30_P_f1_w0.5_g1.51987 | -8081054687521771201/1220703125000000000 t total | -8081054687521771201/1220703125000000000 | HOLSTEIN-P30-STRICT-SQUARE | ready; independently verified full oscillator floor, lower than historical allowance |
+| Holstein/chain_30_P_f1_w0.5_g1.62481 | -36400000000091246856649/5000000000000000000000 t total | -36400000000091246856649/5000000000000000000000 | HOLSTEIN-P30-STRICT-SQUARE | ready; independently verified full oscillator floor, lower than historical allowance |
+| Holstein/chain_30_P_f1_w0.5_g1.72337 | -2481249999996965582801/312500000000000000000 t total | -2481249999996965582801/312500000000000000000 | HOLSTEIN-P30-STRICT-SQUARE | ready; independently verified full oscillator floor, lower than historical allowance |

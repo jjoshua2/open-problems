@@ -1,0 +1,518 @@
+{
+  "Holstein": [
+    {
+      "id": "Holstein/chain_30_P_f1_w0.5_g1.14891",
+      "source": "7816e231157ea649fe18a39f3fac58b1f0410129",
+      "path": "data/Holstein/chain_30_P_f1_w0.5_g1.14891.json",
+      "g": "1.14891252931",
+      "hist": [
+        "| Holstein/chain_30_P_f1_w0.5_g1.14891 | -3.1528838226 t, total | -3.1528838226 | HOL | ready, double precision with allowance |",
+        "| Holstein/chain_30_P_f1_w0.5_g1.14891 | -3.1518020995 t, total | -3.1518020995 | HOL-C | ready, double precision with allowance |"
+      ],
+      "active": {
+        "instance": "Holstein/chain_30_P_f1_w0.5_g1.14891",
+        "physical_lower_exact": "-6303604199/2000000000",
+        "storage_total_lower_exact": "-6303604199/2000000000",
+        "physical_lower_decimal": "-3.1518020995",
+        "storage_total_lower_decimal": "-3.1518020995",
+        "storage_per_physical_factor": "1",
+        "proof_key": "HOL-C",
+        "status_attribution": "ready, double precision with allowance",
+        "source_section": "Tighter floors for 13 chain instances (2026-12-24, later the same day)",
+        "registry_line": "349",
+        "historical_row_count": "2",
+        "registry_blob_sha": "f1bfeef68eaa697841e271c91db4860ed7ce6007",
+        "source_url": "https://github.com/jjoshua2/open-problems/blob/a05410430065ce260be344ff4e751bfb7ce0f035/CERTIFIED_LOWER_BOUNDS.md#L349"
+      },
+      "progress": {
+        "instance_id": "Holstein/chain_30_P_f1_w0.5_g1.14891",
+        "family": "Holstein",
+        "stage": "unscorable",
+        "verifier_can_score": "False",
+        "listed_energy": "-0.1050598118521867",
+        "listed_sigma": "",
+        "our_energy": "",
+        "our_sigma": "",
+        "lower_by_percent": "",
+        "lower_by_2_sigma": "",
+        "evidence": "",
+        "pr": "",
+        "source": "",
+        "entry_by_others": ""
+      },
+      "upper_rows": [
+        "| Holstein/chain_30_P_f1_w0.5_g1.14891 | \u22123.145207885185 t | \u22123.145207885185 | 152-profile exact coarse coherent bank refit |",
+        "| Holstein/chain_30_P_f1_w0.5_g1.14891 | \u22123.146940181179 t | \u22123.146940181179 | Conditional nearby coherent shift trial |",
+        "| Holstein/chain_30_P_f1_w0.5_g1.14891 | \u22123.151570636041 t | \u22123.151570636041 | Exact full-domain rank4 oscillator Krylov heldout |",
+        "| Holstein/chain_30_P_f1_w0.5_g1.14891 | \u22123.151576101252 t | \u22123.151576101252 | Exact weighted retained-profile residual 2D Rayleigh |",
+        "| Holstein/chain_30_P_f1_w0.5_g1.14891 | \u22123.151580913576 t | \u22123.151580913576 | Exact weighted local quadratic conditional correction, material nonwin |",
+        "| Holstein/chain_30_P_f1_w0.5_g1.14891 | \u22123.151644479074 t | \u22123.151644479074 | Exact full-domain rank2 Krylov variational upper |",
+        "| Holstein/chain_30_P_f1_w0.5_g1.14891 | \u22123.151673531682 t | \u22123.151673531682 | Exact second fixed full-domain restarted Krylov variational upper |",
+        "| Holstein/chain_30_P_f1_w0.5_g1.14891 | \u22123.151790956606 t total/electron | \u22123.151790956606 | Retrospective gen17 exact original-coordinate Rayleigh; historical independent audit |",
+        "| Holstein/chain_30_P_f1_w0.5_g1.14891 | \u22123.151792752703 t total/electron | \u22123.151792752703 | Independently exact full-residual rank2 Jacobi Temple-optimized Rayleigh; matched advantage nonmaterial |",
+        "| Holstein/chain_30_P_f1_w0.5_g1.14891 | \u22123.151793737053 t total/electron | \u22123.151793737053 | Exact full gen20 residual nested rank3, independently verified |",
+        "| Holstein/chain_30_P_f1_w0.5_g1.14891 | \u22123.151794180920 t total/electron | \u22123.151794180920 | Exact full gen21 residual nested rank4, independently verified |"
+      ]
+    },
+    {
+      "id": "Holstein/chain_30_P_f1_w0.5_g1.28452",
+      "source": "7d95514dfc51341a65eaeafd14f1514bd7219156",
+      "path": "data/Holstein/chain_30_P_f1_w0.5_g1.28452.json",
+      "g": "1.28452325787",
+      "hist": [
+        "| Holstein/chain_30_P_f1_w0.5_g1.28452 | -3.6551631506 t, total | -3.6551631506 | HOL | ready, double precision with allowance |",
+        "| Holstein/chain_30_P_f1_w0.5_g1.28452 | -3.6542661498 t, total | -3.6542661498 | HOL-C | ready, double precision with allowance |",
+        "| Holstein/chain_30_P_f1_w0.5_g1.28452 | -3655255847101/1000000000000 t total | -3655255847101/1000000000000 | HOLSTEIN-P30-STRICT-RESIDUAL-TEMPLE | ready; independently exact full oscillator Temple floor, numerically dominated by historical allowance-based bound |"
+      ],
+      "active": {
+        "instance": "Holstein/chain_30_P_f1_w0.5_g1.28452",
+        "physical_lower_exact": "-18271330749/5000000000",
+        "storage_total_lower_exact": "-18271330749/5000000000",
+        "physical_lower_decimal": "-3.6542661498",
+        "storage_total_lower_decimal": "-3.6542661498",
+        "storage_per_physical_factor": "1",
+        "proof_key": "HOL-C",
+        "status_attribution": "ready, double precision with allowance",
+        "source_section": "Tighter floors for 13 chain instances (2026-12-24, later the same day)",
+        "registry_line": "350",
+        "historical_row_count": "3",
+        "registry_blob_sha": "f1bfeef68eaa697841e271c91db4860ed7ce6007",
+        "source_url": "https://github.com/jjoshua2/open-problems/blob/a05410430065ce260be344ff4e751bfb7ce0f035/CERTIFIED_LOWER_BOUNDS.md#L350"
+      },
+      "progress": {
+        "instance_id": "Holstein/chain_30_P_f1_w0.5_g1.28452",
+        "family": "Holstein",
+        "stage": "unscorable",
+        "verifier_can_score": "False",
+        "listed_energy": "-0.12180862017579479",
+        "listed_sigma": "",
+        "our_energy": "",
+        "our_sigma": "",
+        "lower_by_percent": "",
+        "lower_by_2_sigma": "",
+        "evidence": "",
+        "pr": "",
+        "source": "",
+        "entry_by_others": ""
+      },
+      "upper_rows": [
+        "| Holstein/chain_30_P_f1_w0.5_g1.28452 | \u22123.654256624079 t total | \u22123.654256624079 | Exact adaptive residual full oscillator Rayleigh |"
+      ]
+    },
+    {
+      "id": "Holstein/chain_30_P_f1_w0.5_g1.40712",
+      "source": "5b4c2eef4e5b3ea1f0dbb55de7b5e9233acb0e36",
+      "path": "data/Holstein/chain_30_P_f1_w0.5_g1.40712.json",
+      "g": "1.40712472795",
+      "hist": [
+        "| Holstein/chain_30_P_f1_w0.5_g1.40712 | -4.239107508 t, total | -4.239107508 | HOL | ready, double precision with allowance |",
+        "| Holstein/chain_30_P_f1_w0.5_g1.40712 | -4.2381788301 t, total | -4.2381788301 | HOL-C | ready, double precision with allowance |"
+      ],
+      "active": {
+        "instance": "Holstein/chain_30_P_f1_w0.5_g1.40712",
+        "physical_lower_exact": "-42381788301/10000000000",
+        "storage_total_lower_exact": "-42381788301/10000000000",
+        "physical_lower_decimal": "-4.2381788301",
+        "storage_total_lower_decimal": "-4.2381788301",
+        "storage_per_physical_factor": "1",
+        "proof_key": "HOL-C",
+        "status_attribution": "ready, double precision with allowance",
+        "source_section": "Tighter floors for 13 chain instances (2026-12-24, later the same day)",
+        "registry_line": "351",
+        "historical_row_count": "2",
+        "registry_blob_sha": "f1bfeef68eaa697841e271c91db4860ed7ce6007",
+        "source_url": "https://github.com/jjoshua2/open-problems/blob/a05410430065ce260be344ff4e751bfb7ce0f035/CERTIFIED_LOWER_BOUNDS.md#L351"
+      },
+      "progress": {
+        "instance_id": "Holstein/chain_30_P_f1_w0.5_g1.40712",
+        "family": "Holstein",
+        "stage": "unscorable",
+        "verifier_can_score": "False",
+        "listed_energy": "-0.14127241194740334",
+        "listed_sigma": "",
+        "our_energy": "",
+        "our_sigma": "",
+        "lower_by_percent": "",
+        "lower_by_2_sigma": "",
+        "evidence": "",
+        "pr": "",
+        "source": "",
+        "entry_by_others": ""
+      },
+      "upper_rows": [
+        "| Holstein/chain_30_P_f1_w0.5_g1.40712 | \u22124.237921200206 t | \u22124.237921200206 | 152-profile exact coarse coherent bank refit |",
+        "| Holstein/chain_30_P_f1_w0.5_g1.40712 | \u22124.238159692998 t | \u22124.238159692998 | Full-domain rank3 H\u03c8/H\u00b2\u03c8 Krylov strict heldout |",
+        "| Holstein/chain_30_P_f1_w0.5_g1.40712 | \u22124.238166707528 t | \u22124.238166707528 | Full-domain fixed rank4 cubic Krylov continuation |"
+      ]
+    },
+    {
+      "id": "Holstein/chain_30_P_f1_w0.5_g1.51987",
+      "source": "d389c5cfa8dd1b0ccc5d93f7e1e6f3ddf5fb699b",
+      "path": "data/Holstein/chain_30_P_f1_w0.5_g1.51987.json",
+      "g": "1.51986841536",
+      "hist": [
+        "| Holstein/chain_30_P_f1_w0.5_g1.51987 | -4.853008663 t, total | -4.853008663 | HOL | ready, double precision with allowance |",
+        "| Holstein/chain_30_P_f1_w0.5_g1.51987 | -4.8526306518 t, total | -4.8526306518 | HOL-C | ready, double precision with allowance |"
+      ],
+      "active": {
+        "instance": "Holstein/chain_30_P_f1_w0.5_g1.51987",
+        "physical_lower_exact": "-24263153259/5000000000",
+        "storage_total_lower_exact": "-24263153259/5000000000",
+        "physical_lower_decimal": "-4.8526306518",
+        "storage_total_lower_decimal": "-4.8526306518",
+        "storage_per_physical_factor": "1",
+        "proof_key": "HOL-C",
+        "status_attribution": "ready, double precision with allowance",
+        "source_section": "Tighter floors for 13 chain instances (2026-12-24, later the same day)",
+        "registry_line": "352",
+        "historical_row_count": "2",
+        "registry_blob_sha": "f1bfeef68eaa697841e271c91db4860ed7ce6007",
+        "source_url": "https://github.com/jjoshua2/open-problems/blob/a05410430065ce260be344ff4e751bfb7ce0f035/CERTIFIED_LOWER_BOUNDS.md#L352"
+      },
+      "progress": {
+        "instance_id": "Holstein/chain_30_P_f1_w0.5_g1.51987",
+        "family": "Holstein",
+        "stage": "unscorable",
+        "verifier_can_score": "False",
+        "listed_energy": "-0.16175410662152828",
+        "listed_sigma": "",
+        "our_energy": "",
+        "our_sigma": "",
+        "lower_by_percent": "",
+        "lower_by_2_sigma": "",
+        "evidence": "",
+        "pr": "",
+        "source": "",
+        "entry_by_others": ""
+      },
+      "upper_rows": [
+        "| Holstein/chain_30_P_f1_w0.5_g1.51987 | \u22124.852535415645 t | \u22124.852535415645 | Fixed coherent bank coefficient refit |",
+        "| Holstein/chain_30_P_f1_w0.5_g1.51987 | \u22124.852618639671 t | \u22124.852618639671 | Full-domain actual H\u03c8/H\u00b2\u03c8 Krylov heldout |"
+      ]
+    },
+    {
+      "id": "Holstein/chain_30_P_f1_w0.5_g1.62481",
+      "source": "17801695b76b650092892a32776b5a678511308b",
+      "path": "data/Holstein/chain_30_P_f1_w0.5_g1.62481.json",
+      "g": "1.62480768093",
+      "hist": [
+        "| Holstein/chain_30_P_f1_w0.5_g1.62481 | -5.4810376898 t, total | -5.4810376898 | HOL | ready, double precision with allowance |",
+        "| Holstein/chain_30_P_f1_w0.5_g1.62481 | -5.4808997573 t, total | -5.4808997573 | HOL-C | ready, double precision with allowance |"
+      ],
+      "active": {
+        "instance": "Holstein/chain_30_P_f1_w0.5_g1.62481",
+        "physical_lower_exact": "-54808997573/10000000000",
+        "storage_total_lower_exact": "-54808997573/10000000000",
+        "physical_lower_decimal": "-5.4808997573",
+        "storage_total_lower_decimal": "-5.4808997573",
+        "storage_per_physical_factor": "1",
+        "proof_key": "HOL-C",
+        "status_attribution": "ready, double precision with allowance",
+        "source_section": "Tighter floors for 13 chain instances (2026-12-24, later the same day)",
+        "registry_line": "353",
+        "historical_row_count": "2",
+        "registry_blob_sha": "f1bfeef68eaa697841e271c91db4860ed7ce6007",
+        "source_url": "https://github.com/jjoshua2/open-problems/blob/a05410430065ce260be344ff4e751bfb7ce0f035/CERTIFIED_LOWER_BOUNDS.md#L353"
+      },
+      "progress": {
+        "instance_id": "Holstein/chain_30_P_f1_w0.5_g1.62481",
+        "family": "Holstein",
+        "stage": "unscorable",
+        "verifier_can_score": "False",
+        "listed_energy": "-0.18269641751516616",
+        "listed_sigma": "",
+        "our_energy": "",
+        "our_sigma": "",
+        "lower_by_percent": "",
+        "lower_by_2_sigma": "",
+        "evidence": "",
+        "pr": "",
+        "source": "",
+        "entry_by_others": ""
+      },
+      "upper_rows": [
+        "| Holstein/chain_30_P_f1_w0.5_g1.62481 | \u22125.480847075424 t | \u22125.480847075424 | Fixed coherent bank coefficient refit |",
+        "| Holstein/chain_30_P_f1_w0.5_g1.62481 | \u22125.480889843574 t | \u22125.480889843574 | Full-domain rank4 oscillator Krylov strict heldout |"
+      ]
+    },
+    {
+      "id": "Holstein/chain_30_P_f1_w0.5_g1.72337",
+      "source": "304881443701f879e250de3a3b92cbef201d135a",
+      "path": "data/Holstein/chain_30_P_f1_w0.5_g1.72337.json",
+      "g": "1.72336879396",
+      "hist": [
+        "| Holstein/chain_30_P_f1_w0.5_g1.72337 | -6.117239586 t, total | -6.117239586 | HOL | ready, double precision with allowance |",
+        "| Holstein/chain_30_P_f1_w0.5_g1.72337 | -6.1170681750 t, total | -6.1170681750 | HOL-C | ready, double precision with allowance |"
+      ],
+      "active": {
+        "instance": "Holstein/chain_30_P_f1_w0.5_g1.72337",
+        "physical_lower_exact": "-244682727/40000000",
+        "storage_total_lower_exact": "-244682727/40000000",
+        "physical_lower_decimal": "-6.117068175",
+        "storage_total_lower_decimal": "-6.117068175",
+        "storage_per_physical_factor": "1",
+        "proof_key": "HOL-C",
+        "status_attribution": "ready, double precision with allowance",
+        "source_section": "Tighter floors for 13 chain instances (2026-12-24, later the same day)",
+        "registry_line": "354",
+        "historical_row_count": "2",
+        "registry_blob_sha": "f1bfeef68eaa697841e271c91db4860ed7ce6007",
+        "source_url": "https://github.com/jjoshua2/open-problems/blob/a05410430065ce260be344ff4e751bfb7ce0f035/CERTIFIED_LOWER_BOUNDS.md#L354"
+      },
+      "progress": {
+        "instance_id": "Holstein/chain_30_P_f1_w0.5_g1.72337",
+        "family": "Holstein",
+        "stage": "unscorable",
+        "verifier_can_score": "False",
+        "listed_energy": "-0.20390216866664573",
+        "listed_sigma": "",
+        "our_energy": "",
+        "our_sigma": "",
+        "lower_by_percent": "",
+        "lower_by_2_sigma": "",
+        "evidence": "",
+        "pr": "",
+        "source": "",
+        "entry_by_others": ""
+      },
+      "upper_rows": [
+        "| Holstein/chain_30_P_f1_w0.5_g1.72337 | \u22126.117030937880 t | \u22126.117030937880 | Exact translated rational coherent bank |",
+        "| Holstein/chain_30_P_f1_w0.5_g1.72337 | \u22126.117032911004 t | \u22126.117032911004 | Full coherent far-residual profile expansion; accuracy gate nonwin |",
+        "| Holstein/chain_30_P_f1_w0.5_g1.72337 | \u22126.117058264985 t | \u22126.117058264985 | Full-domain actual H\u03c8/H\u00b2\u03c8 Krylov signed coherent polynomial Rayleigh |",
+        "| Holstein/chain_30_P_f1_w0.5_g1.72337 | \u22126.117061485325 t | \u22126.117061485325 | Full-domain signed cubic oscillator Krylov rank4 |"
+      ]
+    }
+  ],
+  "MAG": [
+    {
+      "id": "J1J2/chain_100_P_0.1",
+      "source": "b075baaff13b24aad1456d74a33a9a876ad8e820",
+      "cert": "e668bced207d76c5912a362b02fda37fd03f9214",
+      "physical": "-428273/1000000",
+      "native": "-428273/2500",
+      "current": {
+        "instance": "J1J2/chain_100_P_0.1",
+        "physical_lower_exact": "-213086447/500000000",
+        "storage_total_lower_exact": "-213086447/1250000",
+        "physical_lower_decimal": "-0.426172894",
+        "storage_total_lower_decimal": "-170.4691576",
+        "storage_per_physical_factor": "400",
+        "proof_key": "CG",
+        "status_attribution": "ready, double precision with allowance",
+        "source_section": "Tighter floors for 13 chain instances (2026-12-24, later the same day)",
+        "registry_line": "355",
+        "historical_row_count": "2",
+        "registry_blob_sha": "f1bfeef68eaa697841e271c91db4860ed7ce6007",
+        "source_url": "https://github.com/jjoshua2/open-problems/blob/a05410430065ce260be344ff4e751bfb7ce0f035/CERTIFIED_LOWER_BOUNDS.md#L355"
+      },
+      "hist": [
+        "| J1J2/chain_100_P_0.1 | -428273/1000000 = -0.4282730 S.S per site | -428273/2500 (Pauli) | MAG `c1-10_16_r9` | ready |",
+        "| J1J2/chain_100_P_0.1 | -0.426172894 S.S per site | -170.4691576 (Pauli) | CG | ready, double precision with allowance |"
+      ],
+      "log": "certificates/c1-10_16_r9.json: E0/N >= -428273/1000000 = -0.4282730  PROVED  for N = [100]  (15 s)",
+      "progress": {
+        "instance_id": "J1J2/chain_100_P_0.1",
+        "family": "J1J2",
+        "stage": "unscorable",
+        "verifier_can_score": "False",
+        "listed_energy": "-0.42541739999999995",
+        "listed_sigma": "",
+        "our_energy": "",
+        "our_sigma": "",
+        "lower_by_percent": "",
+        "lower_by_2_sigma": "",
+        "evidence": "",
+        "pr": "",
+        "source": "",
+        "entry_by_others": ""
+      }
+    },
+    {
+      "id": "J1J2/chain_100_P_0.2",
+      "source": "35a03eb53ae078dea4fb9fb6c74d966cf413bd37",
+      "cert": "604fd6440b6bcdfff1cd5e7b61e42551d799538e",
+      "physical": "-10277/25000",
+      "native": "-20554/125",
+      "current": {
+        "instance": "J1J2/chain_100_P_0.2",
+        "physical_lower_exact": "-409128623/1000000000",
+        "storage_total_lower_exact": "-409128623/2500000",
+        "physical_lower_decimal": "-0.409128623",
+        "storage_total_lower_decimal": "-163.6514492",
+        "storage_per_physical_factor": "400",
+        "proof_key": "CG",
+        "status_attribution": "ready, double precision with allowance",
+        "source_section": "Tighter floors for 13 chain instances (2026-12-24, later the same day)",
+        "registry_line": "356",
+        "historical_row_count": "2",
+        "registry_blob_sha": "f1bfeef68eaa697841e271c91db4860ed7ce6007",
+        "source_url": "https://github.com/jjoshua2/open-problems/blob/a05410430065ce260be344ff4e751bfb7ce0f035/CERTIFIED_LOWER_BOUNDS.md#L356"
+      },
+      "hist": [
+        "| J1J2/chain_100_P_0.2 | -10277/25000 = -0.4110800 S.S per site | -20554/125 (Pauli) | MAG `c1-5_16_r9` | ready |",
+        "| J1J2/chain_100_P_0.2 | -0.409128623 S.S per site | -163.6514492 (Pauli) | CG | ready, double precision with allowance |"
+      ],
+      "log": "certificates/c1-5_16_r9.json: E0/N >= -10277/25000 = -0.4110800  PROVED  for N = [100]  (16 s)",
+      "progress": {
+        "instance_id": "J1J2/chain_100_P_0.2",
+        "family": "J1J2",
+        "stage": "unscorable",
+        "verifier_can_score": "False",
+        "listed_energy": "-0.408572967",
+        "listed_sigma": "",
+        "our_energy": "",
+        "our_sigma": "",
+        "lower_by_percent": "",
+        "lower_by_2_sigma": "",
+        "evidence": "",
+        "pr": "",
+        "source": "",
+        "entry_by_others": ""
+      }
+    },
+    {
+      "id": "J1J2/chain_100_P_0.3",
+      "source": "99919c80a74505d97eec6d3b2ce6eb8eda3a7e0d",
+      "cert": "a5800f980b42c1e9610afba8258ec39ad9f09db5",
+      "physical": "-395251/1000000",
+      "native": "-395251/2500",
+      "current": {
+        "instance": "J1J2/chain_100_P_0.3",
+        "physical_lower_exact": "-98410779/250000000",
+        "storage_total_lower_exact": "-98410779/625000",
+        "physical_lower_decimal": "-0.393643116",
+        "storage_total_lower_decimal": "-157.4572464",
+        "storage_per_physical_factor": "400",
+        "proof_key": "CG",
+        "status_attribution": "ready, double precision with allowance",
+        "source_section": "Tighter floors for 13 chain instances (2026-12-24, later the same day)",
+        "registry_line": "357",
+        "historical_row_count": "2",
+        "registry_blob_sha": "f1bfeef68eaa697841e271c91db4860ed7ce6007",
+        "source_url": "https://github.com/jjoshua2/open-problems/blob/a05410430065ce260be344ff4e751bfb7ce0f035/CERTIFIED_LOWER_BOUNDS.md#L357"
+      },
+      "hist": [
+        "| J1J2/chain_100_P_0.3 | -395251/1000000 = -0.3952510 S.S per site | -395251/2500 (Pauli) | MAG `c3-10_16_r9` | ready |",
+        "| J1J2/chain_100_P_0.3 | -0.393643116 S.S per site | -157.4572464 (Pauli) | CG | ready, double precision with allowance |"
+      ],
+      "log": "certificates/c3-10_16_r9.json: E0/N >= -395251/1000000 = -0.3952510  PROVED  for N = [100]  (15 s)",
+      "progress": {
+        "instance_id": "J1J2/chain_100_P_0.3",
+        "family": "J1J2",
+        "stage": "unscorable",
+        "verifier_can_score": "False",
+        "listed_energy": "-0.393126745",
+        "listed_sigma": "",
+        "our_energy": "",
+        "our_sigma": "",
+        "lower_by_percent": "",
+        "lower_by_2_sigma": "",
+        "evidence": "",
+        "pr": "",
+        "source": "",
+        "entry_by_others": ""
+      }
+    },
+    {
+      "id": "J1J2/chain_100_P_0.4",
+      "source": "3b7c913d82ce76082241b6a05d523b24a62e1f73",
+      "cert": "caeb726d121a819c79f03bb80d0769ef2a0f071d",
+      "physical": "-95463/250000",
+      "native": "-95463/625",
+      "current": {
+        "instance": "J1J2/chain_100_P_0.4",
+        "physical_lower_exact": "-190449157/500000000",
+        "storage_total_lower_exact": "-190449157/1250000",
+        "physical_lower_decimal": "-0.380898314",
+        "storage_total_lower_decimal": "-152.3593256",
+        "storage_per_physical_factor": "400",
+        "proof_key": "CG",
+        "status_attribution": "ready, double precision with allowance",
+        "source_section": "Tighter floors for 13 chain instances (2026-12-24, later the same day)",
+        "registry_line": "358",
+        "historical_row_count": "2",
+        "registry_blob_sha": "f1bfeef68eaa697841e271c91db4860ed7ce6007",
+        "source_url": "https://github.com/jjoshua2/open-problems/blob/a05410430065ce260be344ff4e751bfb7ce0f035/CERTIFIED_LOWER_BOUNDS.md#L358"
+      },
+      "hist": [
+        "| J1J2/chain_100_P_0.4 | -95463/250000 = -0.3818520 S.S per site | -95463/625 (Pauli) | MAG `c2-5_16_r9` | ready |",
+        "| J1J2/chain_100_P_0.4 | -0.380898314 S.S per site | -152.3593256 (Pauli) | CG | ready, double precision with allowance |"
+      ],
+      "log": "certificates/c2-5_16_r9.json: E0/N >= -95463/250000 = -0.3818520  PROVED  for N = [100]  (16 s)",
+      "progress": {
+        "instance_id": "J1J2/chain_100_P_0.4",
+        "family": "J1J2",
+        "stage": "progress",
+        "verifier_can_score": "False",
+        "listed_energy": "-0.3803882",
+        "listed_sigma": "",
+        "our_energy": "-0.3803892176691017",
+        "our_sigma": "",
+        "lower_by_percent": "0.0002675",
+        "lower_by_2_sigma": "True",
+        "evidence": "deterministic",
+        "pr": "",
+        "source": "log/2026-12-30-X-lattice-correlation-transfer-Codex.md",
+        "entry_by_others": ""
+      }
+    },
+    {
+      "id": "J1J2/chain_100_P_0.6",
+      "source": "821752e72fc149eda852aa722fe718e42ed56eaa",
+      "cert": "b5d6100e8bfd4ff02b68af248ffbc3b1474e9f55",
+      "physical": "-381173/1000000",
+      "native": "-381173/2500",
+      "current": {
+        "instance": "J1J2/chain_100_P_0.6",
+        "physical_lower_exact": "-190461339/500000000",
+        "storage_total_lower_exact": "-190461339/1250000",
+        "physical_lower_decimal": "-0.380922678",
+        "storage_total_lower_decimal": "-152.3690712",
+        "storage_per_physical_factor": "400",
+        "proof_key": "CG",
+        "status_attribution": "ready, double precision with allowance",
+        "source_section": "Tighter floors for 13 chain instances (2026-12-24, later the same day)",
+        "registry_line": "359",
+        "historical_row_count": "2",
+        "registry_blob_sha": "f1bfeef68eaa697841e271c91db4860ed7ce6007",
+        "source_url": "https://github.com/jjoshua2/open-problems/blob/a05410430065ce260be344ff4e751bfb7ce0f035/CERTIFIED_LOWER_BOUNDS.md#L359"
+      },
+      "hist": [
+        "| J1J2/chain_100_P_0.6 | -381173/1000000 = -0.3811730 S.S per site | -381173/2500 (Pauli) | MAG `c3-5_16_r9` | ready |",
+        "| J1J2/chain_100_P_0.6 | -0.380922678 S.S per site | -152.3690712 (Pauli) | CG | ready, double precision with allowance |"
+      ],
+      "log": "certificates/c3-5_16_r9.json: E0/N >= -381173/1000000 = -0.3811730  PROVED  for N = [100]  (15 s)",
+      "progress": {
+        "instance_id": "J1J2/chain_100_P_0.6",
+        "family": "J1J2",
+        "stage": "progress",
+        "verifier_can_score": "False",
+        "listed_energy": "-0.380804138",
+        "listed_sigma": "",
+        "our_energy": "-0.3808098610855459",
+        "our_sigma": "",
+        "lower_by_percent": "0.001503",
+        "lower_by_2_sigma": "True",
+        "evidence": "deterministic",
+        "pr": "",
+        "source": "log/2026-12-30-X-lattice-correlation-transfer-Codex.md",
+        "entry_by_others": ""
+      }
+    }
+  ],
+  "rank4_recovered": {
+    "L": "-3151805861843/1000000000000",
+    "U": "-78794854523/25000000000",
+    "source": "7816e231157ea649fe18a39f3fac58b1f0410129",
+    "audit_blob": "bcdc0f289e5da44e6aec4ca49e485a5db6c22c63",
+    "result_blob": "fc2007afeeecd99c033336b64cf36252f78b5108",
+    "width_nonwin": true
+  },
+  "g128_existing_L": "-3655255847101/1000000000000",
+  "fallback_remaining": [
+    "Holstein/chain_30_P_f1_w0.5_g1.40712",
+    "Holstein/chain_30_P_f1_w0.5_g1.51987",
+    "Holstein/chain_30_P_f1_w0.5_g1.62481",
+    "Holstein/chain_30_P_f1_w0.5_g1.72337"
+  ]
+}
