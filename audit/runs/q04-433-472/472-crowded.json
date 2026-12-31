@@ -1,0 +1,209 @@
+{
+ "1449200941": {
+  "chains": 128,
+  "dissolved": 89,
+  "crowded_low": 39,
+  "borderline": 0,
+  "hidden": 0,
+  "crowded_low_highest_log_psi": -704.7387450985964,
+  "crowded_low_starts": [
+   {
+    "electrons": 13,
+    "squeeze": 0.12,
+    "chains": 1
+   },
+   {
+    "electrons": 17,
+    "squeeze": 0.12,
+    "chains": 2
+   },
+   {
+    "electrons": 23,
+    "squeeze": 0.12,
+    "chains": 3
+   },
+   {
+    "electrons": 32,
+    "squeeze": 0.12,
+    "chains": 3
+   },
+   {
+    "electrons": 32,
+    "squeeze": 0.25,
+    "chains": 3
+   },
+   {
+    "electrons": 45,
+    "squeeze": 0.12,
+    "chains": 2
+   },
+   {
+    "electrons": 45,
+    "squeeze": 0.25,
+    "chains": 3
+   },
+   {
+    "electrons": 64,
+    "squeeze": 0.12,
+    "chains": 2
+   },
+   {
+    "electrons": 64,
+    "squeeze": 0.25,
+    "chains": 3
+   },
+   {
+    "electrons": 64,
+    "squeeze": 0.4,
+    "chains": 1
+   },
+   {
+    "electrons": 91,
+    "squeeze": 0.12,
+    "chains": 2
+   },
+   {
+    "electrons": 91,
+    "squeeze": 0.25,
+    "chains": 3
+   },
+   {
+    "electrons": 91,
+    "squeeze": 0.4,
+    "chains": 3
+   },
+   {
+    "electrons": 114,
+    "squeeze": 0.12,
+    "chains": 2
+   },
+   {
+    "electrons": 114,
+    "squeeze": 0.25,
+    "chains": 3
+   },
+   {
+    "electrons": 114,
+    "squeeze": 0.4,
+    "chains": 3
+   }
+  ],
+  "verdict": "clear",
+  "moves": 6000,
+  "seed": 1449200941,
+  "ordinary": {
+   "median_log_psi": -472.13237722666247,
+   "robust_sd": 4.442538676037032,
+   "low": -507.6726866349587,
+   "high": -436.5920678183662,
+   "neighbors": 3.0,
+   "crowded_above": 7.0
+  }
+ },
+ "2562838376": {
+  "chains": 128,
+  "dissolved": 86,
+  "crowded_low": 42,
+  "borderline": 0,
+  "hidden": 0,
+  "crowded_low_highest_log_psi": -641.4127745256394,
+  "crowded_low_starts": [
+   {
+    "electrons": 17,
+    "squeeze": 0.12,
+    "chains": 1
+   },
+   {
+    "electrons": 17,
+    "squeeze": 0.25,
+    "chains": 3
+   },
+   {
+    "electrons": 23,
+    "squeeze": 0.12,
+    "chains": 3
+   },
+   {
+    "electrons": 23,
+    "squeeze": 0.25,
+    "chains": 1
+   },
+   {
+    "electrons": 32,
+    "squeeze": 0.12,
+    "chains": 3
+   },
+   {
+    "electrons": 32,
+    "squeeze": 0.25,
+    "chains": 3
+   },
+   {
+    "electrons": 45,
+    "squeeze": 0.12,
+    "chains": 2
+   },
+   {
+    "electrons": 45,
+    "squeeze": 0.25,
+    "chains": 3
+   },
+   {
+    "electrons": 64,
+    "squeeze": 0.12,
+    "chains": 2
+   },
+   {
+    "electrons": 64,
+    "squeeze": 0.25,
+    "chains": 3
+   },
+   {
+    "electrons": 64,
+    "squeeze": 0.4,
+    "chains": 2
+   },
+   {
+    "electrons": 91,
+    "squeeze": 0.12,
+    "chains": 2
+   },
+   {
+    "electrons": 91,
+    "squeeze": 0.25,
+    "chains": 3
+   },
+   {
+    "electrons": 91,
+    "squeeze": 0.4,
+    "chains": 3
+   },
+   {
+    "electrons": 114,
+    "squeeze": 0.12,
+    "chains": 2
+   },
+   {
+    "electrons": 114,
+    "squeeze": 0.25,
+    "chains": 3
+   },
+   {
+    "electrons": 114,
+    "squeeze": 0.4,
+    "chains": 3
+   }
+  ],
+  "verdict": "clear",
+  "moves": 6000,
+  "seed": 2562838376,
+  "ordinary": {
+   "median_log_psi": -472.13237722666247,
+   "robust_sd": 4.442538676037032,
+   "low": -507.6726866349587,
+   "high": -436.5920678183662,
+   "neighbors": 3.0,
+   "crowded_above": 7.0
+  }
+ }
+}
