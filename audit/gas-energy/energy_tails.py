@@ -8,11 +8,14 @@ from energy_report import pair
 from read_energy import liquid, CONFIRM
 
 
-def point(a, b, level=None):
+def point(a, b, level=None, orientation=1):
     value, jack = pair(a, b)
+    assert orientation in (-1, 1)
+    value *= orientation
+    jack *= orientation
     w = np.exp(2 * (b[:, :, 1] - a[:, :, 1]))
     w /= w.mean()
-    influence = (
+    influence = orientation * (
         a[:, :, 0] - a[:, :, 0].mean() - w * (b[:, :, 0] - (w * b[:, :, 0]).mean())
     )
     chain = jack.std() * np.sqrt(len(jack) - 1)
@@ -38,20 +41,23 @@ def point(a, b, level=None):
     ), influence
 
 
-def run():
-    rows, _, _, _ = liquid(CONFIRM)
-    main, u = point(*rows)
+def run(seeds=CONFIRM, orientation=1):
+    rows, _, _, _ = liquid(seeds)
+    main, u = point(*rows, orientation=orientation)
     np.testing.assert_allclose(main["blocking"], main["fixed"], atol=1e-12, rtol=0)
     dropped = [
-        point(*np.delete(rows, i, axis=2), level=main["level"])[0]
+        point(
+            *np.delete(rows, i, axis=2), level=main["level"], orientation=orientation
+        )[0]
         for i in range(rows.shape[2])
     ]
     a, b = rows
     w = np.exp(2 * (b[:, :, 1] - a[:, :, 1]))
     va, vb = a[:, :, 0], w * b[:, :, 0]
     deleted = (va.sum() - va) / (va.size - 1) - (vb.sum() - vb) / (w.sum() - w)
+    deleted *= orientation
     np.testing.assert_allclose(
-        [x["gain"] for x in dropped], pair(a, b)[1], rtol=0, atol=2e-9
+        [x["gain"] for x in dropped], orientation * pair(a, b)[1], rtol=0, atol=2e-9
     )
     top = np.argsort(abs(u).ravel())[::-1][:8]
     extremes = []

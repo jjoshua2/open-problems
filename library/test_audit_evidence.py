@@ -23,6 +23,27 @@ class Evidence(unittest.TestCase):
         self.assertFalse(r["claim_ready"])
         self.assertFalse(next(r for r in rows if r["pr"] == "98")["verified"])
 
+    def test_pair_advisory_requires_matching_pr_cell_and_success(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "data").mkdir()
+            rows = root / "data/entries.csv"
+            header = "pr,team,instance_id,checks\n"
+            rows.write_text(header + "583,jjoshua2,Gas/A,own sampling\n")
+            folder = root / "audit/runs/583-example"
+            folder.mkdir(parents=True)
+            summary, plan = folder / "summary.json", folder / "plan.json"
+            summary.write_text('{"passed": true}')
+            for instance in ("Gas/B", "Gas/A"):
+                plan.write_text(json.dumps({"instance_id": instance}))
+                self.assertEqual(len(list(audit.unlinked_pairs(root))), int(instance == "Gas/A"))
+            summary.write_text('{"passed": false}')
+            self.assertFalse(list(audit.unlinked_pairs(root)))
+            summary.write_text('{"passed": true}')
+            for line in ["583,jjoshua2,Gas/A,accelerated", "584,jjoshua2,Gas/A,own sampling"]:
+                rows.write_text(header + line + "\n")
+                self.assertFalse(list(audit.unlinked_pairs(root)))
+
     def test_match_needs_both_numbers(self):
         r = dict(energy=-.024425487665025593, sigma=2.931811677405487e-7)
         self.assertTrue(audit.match("-.02442549", "2.9e-7", r))

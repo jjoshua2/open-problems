@@ -475,7 +475,7 @@ pr,team,instance_id,energy,sigma,checks,full_energy,full_sigma,log,note
 580,jjoshua2,HEG3D/fcc_274_P_137_137_80,-0.00943517,0.00000016,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
 581,jjoshua2,HEG3D/fcc_130_P_65_65_30,-0.02269445,0.00000077,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
 582,jjoshua2,HEG3D/fcc_130_P_65_65_40,-0.01765762,0.00000048,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
-583,jjoshua2,HEG3D/fcc_130_P_65_65_50,-0.01447817,0.00000030,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
+583,jjoshua2,HEG3D/fcc_130_P_65_65_50,-0.01447817,0.00000030,"full x2, own code",-0.014478159593201754,8.608318396409669e-08,log/2026-12-31-X-heg583-pair-reconcile-Codex.md,"Accelerated spin exchanges in both samplers. [Cards](audit/runs/583-rounds-pair) warn on R-hat and modes, first also on tails. [No swaps](audit/runs/583-rounds-pair/first-without-exchanges.json) failed thermalisation."
 584,jjoshua2,HEG3D/fcc_130_P_65_65_60,-0.01228322,0.00000022,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
 585,jjoshua2,HEG3D/fcc_130_P_65_65_70,-0.01067545,0.00000016,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,
 586,jjoshua2,HEG3D/fcc_130_P_65_65_80,-0.00944484,0.00000015,own sampling,,,log/2026-12-25-X-rounds-fcc-184-Claude.md,

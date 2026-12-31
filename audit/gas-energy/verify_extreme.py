@@ -16,7 +16,7 @@ def verify(family):
     from validate30 import check
 
     bcc = family == "bcc"
-    stride = 4 if family == "fcc" else 8
+    stride = 4 if family in ("fcc", "reverse") else 8
     rs, names = (100, ["parent", "joint"]) if bcc else (30, ["parent", "robust"])
     events = read("report.json")["extremes"]
     xyz = []
@@ -63,7 +63,8 @@ def verify(family):
         else:
             assert k % stride == stride - 1
             for j, name in enumerate(names):
-                delta.append(scores_by_model[name][i] - a["rows"][j, k // stride, c])
+                index = 1 - j if family == "reverse" else j
+                delta.append(scores_by_model[name][i] - a["rows"][index, k // stride, c])
     delta = np.max(np.abs(delta), axis=0)
     print("Native row maximum absolute deviations", delta, flush=True)
     limit = [1e-4, 1e-6, 1e-4, 1e-4] if bcc else [1e-4, 1e-6, 0, 1e-4, 1e-4]
@@ -84,5 +85,5 @@ def verify(family):
 
 
 if __name__ == "__main__":
-    assert sys.argv[1] in ("bcc", "screen", "fcc")
+    assert sys.argv[1] in ("bcc", "screen", "fcc", "reverse")
     verify(sys.argv[1])

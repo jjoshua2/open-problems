@@ -437,7 +437,7 @@ HEG3D/fcc_102_P_51_51_2,HEG3D,entered,True,,,-0.00082711,4.386e-05,,,short run,4
 HEG3D/fcc_130_P_65_65_100,HEG3D,entered,True,-0.0076434,2e-07,-0.00767014,9e-08,0.3498,True,sampling,261,entry text of #261,
 HEG3D/fcc_130_P_65_65_30,HEG3D,entered,True,-0.022599900000000003,8e-07,-0.02269445,7.7e-07,0.4184,True,sampling,581,log/2026-12-25-X-rounds-fcc-184-Claude.md,
 HEG3D/fcc_130_P_65_65_40,HEG3D,entered,True,-0.0175766,8e-07,-0.01765762,4.8e-07,0.461,True,sampling,582,log/2026-12-25-X-rounds-fcc-184-Claude.md,
-HEG3D/fcc_130_P_65_65_50,HEG3D,entered,True,-0.0143571,4e-07,-0.01447817,3e-07,0.8433,True,sampling,583,log/2026-12-25-X-rounds-fcc-184-Claude.md,
+HEG3D/fcc_130_P_65_65_50,HEG3D,entered,True,-0.0143571,4e-07,-0.014478159593201754,8.608318396409669e-08,0.8432,True,accelerated,583,log/2026-12-31-X-heg583-pair-reconcile-Codex.md,
 HEG3D/fcc_130_P_65_65_60,HEG3D,entered,True,-0.0122189,4e-07,-0.01228322,2.2e-07,0.5264,True,sampling,584,log/2026-12-25-X-rounds-fcc-184-Claude.md,
 HEG3D/fcc_130_P_65_65_70,HEG3D,entered,True,-0.0105888,4e-07,-0.01067545,1.6e-07,0.8183,True,sampling,585,log/2026-12-25-X-rounds-fcc-184-Claude.md,
 HEG3D/fcc_130_P_65_65_80,HEG3D,entered,True,-0.0093925,4e-07,-0.00944484,1.5e-07,0.5573,True,sampling,586,log/2026-12-25-X-rounds-fcc-184-Claude.md,

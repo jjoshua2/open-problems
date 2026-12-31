@@ -2,7 +2,7 @@
 item: X-heg583-pair-reconcile
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-31T22:53Z
 branch: gas-reverse-and-recovery
 index_commit: 3eae8a8341a67760b9f31d98dc9800bcffa3b21b
@@ -14,3 +14,5 @@ change: Validate linked source and checkpoint, seeds, budgets, failure history a
 gate: Exact input match and consistent full pair required for accelerated label. Retain original quote and failed card, keep passed and official status separate
 budget: One static audit, one fixture regression and generator checks. No new scoring or entry edit
 ---
+
+**Closed.** Matched inputs and two qualifying cards. Linked the accelerated pair and the failed no-exchange run in the index. [Log and evidence](../log/2026-12-31-X-heg583-pair-reconcile-Codex.md).

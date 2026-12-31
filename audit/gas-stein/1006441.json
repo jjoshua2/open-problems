@@ -1,0 +1,12 @@
+{
+  "seed": 1006441,
+  "max_div_score_error": 8.634439296884011e-08,
+  "max_period_error": 5.229594535194337e-12,
+  "waves": 100,
+  "sha256": "13c99e0161fddd1272ca0a36c748d655e8309dc295e4a4040a9d93ebef33cd1e",
+  "max_log": 1.8474111129762605e-13,
+  "max_grad_kinetic": 9.367795428261161e-11,
+  "gradient_seconds": 440.4847503289998,
+  "field_seconds": 26.10477329300045,
+  "total_seconds": 471.94037611299996
+}

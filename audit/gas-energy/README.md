@@ -61,7 +61,8 @@ per state just to reach that threshold if variance and mixing hold.
 A higher-powered study needs more. Repeating only the candidate against
 the old 0.063 uncertainty cannot settle a 0.05 difference. Keep the cross
 checks and watch the late joint-density result. The [rs 125 transfer](../../claims/Q-21.md)
-is a different question.
+is a different question. The [held-out gradient control](../gas-stein/README.md)
+on these observations did not tighten the direct comparison.
 
 ## FCC 136
 

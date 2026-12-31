@@ -2,7 +2,7 @@
 item: X-bcc64-stein100
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-31T22:39Z
 branch: gas-reverse-and-recovery
 index_commit: 8edbba4849a7197f253d72670e3677e431184923
@@ -16,3 +16,5 @@ budget: One analysis of both full 64 by 2048 banks, no new chains. Max 4 CPU hou
 ---
 
 **2026-12-31 22:50 UTC.** Both original position archives verified by SHA-256. The strict native check passed and the parent replay finished. Recomputing the joint gradients, without drawing any new positions.
+
+**Closed.** Single-draw variance improved but the error of the independent energy gap increased by 0.74%. Retain the raw comparison. [Log and evidence](../log/2026-12-31-X-bcc64-stein100-Codex.md).

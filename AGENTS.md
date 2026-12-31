@@ -136,6 +136,10 @@ After submission, check that the exact PR and instance appear in both the entry 
 the generated results. Preserve older open entries. For own sampling with an unreliable
 standard error, use `sampling with unreliable sigma` in both [data files](data/README.md).
 Record the nominal error, warnings and independent verification status in the note.
+For follow-up pairs stored in `audit/runs/<PR>-*/`, keep the plan, both cards,
+summary, entry if produced and any failed attempts together. Check the
+[evidence audit](library/audit_evidence.py) for stale rows. Match the actual
+submitted source and checkpoint before upgrading the label. See [#583](log/2026-12-31-X-heg583-pair-reconcile-Codex.md).
 Return the claim, log, evidence level, decision and next test to the coordinator.
 
 ## Before reusing an energy
@@ -217,6 +221,9 @@ correlation time, block spacing and gain by start and time. Check each group's c
 At [BCC 64, rs 100](audit/gas-energy/README.md#bcc-64), distinguish a
 matched gain from an independently measured lead. Account for uncertainty
 on both sides before funding another long absolute comparison.
+For [variance controls](audit/gas-stein/README.md), check block means and
+held-out whole chains. Lower variance on individual draws disappeared at
+longer block sizes here. Keep the raw result and count the fitting cost.
 For [floating crystals](audit/heg113/README.md) preserve uniform and ordered starts,
 both kinetic estimates and lattice order. The capped kernel excludes this crystal.
 Read the [trained-gas budget and handoffs](audit/trained-gas/README.md) before a large replay.

@@ -118,6 +118,26 @@ def scan(root=ROOT):
     return sorted(refs.values(), key=lambda r: int(r["pr"])), errors
 
 
+def unlinked_pairs(root=ROOT):
+    """Surface a possible stale row. Names and matching values cannot certify a pair."""
+    entries = {(r["pr"], r["instance_id"]): r for r in read(root / "data/entries.csv")
+               if r.get("team") == "jjoshua2"}
+    for path in sorted((root / "audit/runs").glob("*/summary.json")):
+        folder = path.parent
+        number = folder.name.split("-", 1)[0]
+        plan = folder / "plan.json"
+        if not number.isdigit() or not plan.is_file():
+            continue
+        result = json.loads(path.read_text())
+        if result.get("passed") is not True:
+            continue
+        instance = json.loads(plan.read_text()).get("instance_id")
+        row = entries.get((number, instance))
+        if row and row.get("checks") in ("own sampling", "short run", "full x1", ""):
+            yield (f"Review #{number} {instance}: {folder.name} reports a passing pair but "
+                   f"the table says {row['checks'] or 'unknown'}. Match inputs and both cards first.")
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--csv", type=Path, help="Write card matches to a new file")
@@ -128,6 +148,8 @@ def main():
             w = csv.DictWriter(f, fieldnames=rows[0], lineterminator="\n")
             w.writeheader()
             w.writerows(rows)
+    for notice in unlinked_pairs():
+        print(notice, file=sys.stderr)
     for error in errors:
         print(error, file=sys.stderr)
     print(f"Checked {len(rows)} accelerated combinations and any reviewed entry matches. "

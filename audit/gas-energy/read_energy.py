@@ -11,6 +11,7 @@ from frozen import base, digest
 BCC = (1006441, 1006442)
 SCREEN = (1363071, 1363072)
 CONFIRM = (1363081, 1363082, 1363083, 1363084)
+REVERSE = (1363091, 1363092, 1363093, 1363094)
 
 
 def read(path):
@@ -18,8 +19,8 @@ def read(path):
 
 
 def layout(seeds):
-    assert seeds in (SCREEN, CONFIRM)
-    stride = 4 if seeds == CONFIRM else 8
+    assert seeds in (SCREEN, CONFIRM, REVERSE)
+    stride = 8 if seeds == SCREEN else 4
     order = np.arange(8 * len(seeds)).reshape(len(seeds), 2, 4)
     return stride, order.transpose(1, 0, 2).reshape(-1)
 
@@ -40,7 +41,7 @@ def bank(seed, verify_positions=None):
     if verify_positions is None:
         verify_positions = os.environ.get("GAS_MEASUREMENTS_ONLY") != "1"
     bcc = seed in BCC
-    assert bcc or seed in SCREEN + CONFIRM
+    assert bcc or seed in SCREEN + CONFIRM + REVERSE
     size, stride = (256, 2) if bcc else (128, 8 if seed in SCREEN else 4)
     root = directory(seed)
     gate = read(root / "native.json")

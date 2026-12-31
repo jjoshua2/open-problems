@@ -87,12 +87,12 @@ One pull request can hold several cells: 485 pull requests cover 384 cells.
 | two accelerated runs, failed checks | 1 |
 | reported short warm-up, provisional | 8 |
 | reduced run, warm-up unconfirmed | 3 |
-| two full-budget runs, both passed, with our own fast code for the state | 147 |
+| two full-budget runs, both passed, with our own fast code for the state | 148 |
 | one full verifier run by us | 32 |
 | one full-budget run with our own fast code for the state | 30 |
 | two full verifier runs by us that disagree | 1 |
 | one short verifier run by us, or our sampling pooled with one | 52 |
-| our own sampling, no verifier run | 102 |
+| our own sampling, no verifier run | 101 |
 | own sampling, **unreliable uncertainty** | 7 |
 
 ([#88](https://github.com/quantum-many-body-leaderboard/open-problems/pull/88) is a schema change, not an entry.)
@@ -242,7 +242,7 @@ HEG energies are in µHa per electron, with rs the last number in the name. Othe
 | sc_114_P_57_57_20 | -31390.0 ± 5.0 | -31799.5 ± 0.6 | [#100](https://github.com/quantum-many-body-leaderboard/open-problems/pull/100) | 81.4 | two full-budget runs, both passed, with our own fast code for the state | [log](log/2026-12-24-X-refit-3d-cubes-CLAUDE.md) |
 | fcc_130_P_65_65_30 | -22599.9 ± 0.8 | -22694.5 ± 0.8 | [#581](https://github.com/quantum-many-body-leaderboard/open-problems/pull/581) | 85.2 | our own sampling, no verifier run | [log](log/2026-12-25-X-rounds-fcc-184-Claude.md); [#255](https://github.com/quantum-many-body-leaderboard/open-problems/pull/255) also open, at -22663.3 ± 0.3 |
 | fcc_130_P_65_65_40 | -17576.6 ± 0.8 | -17657.6 ± 0.5 | [#582](https://github.com/quantum-many-body-leaderboard/open-problems/pull/582) | 86.8 | our own sampling, no verifier run | [log](log/2026-12-25-X-rounds-fcc-184-Claude.md); [#256](https://github.com/quantum-many-body-leaderboard/open-problems/pull/256) also open, at -17630.3 ± 0.2 |
-| fcc_130_P_65_65_50 | -14357.1 ± 0.4 | -14478.2 ± 0.3 | [#583](https://github.com/quantum-many-body-leaderboard/open-problems/pull/583) | 242.1 | our own sampling, no verifier run | [log](log/2026-12-25-X-rounds-fcc-184-Claude.md); [#257](https://github.com/quantum-many-body-leaderboard/open-problems/pull/257) also open, at -14452.4 ± 0.2 |
+| fcc_130_P_65_65_50 | -14357.1 ± 0.4 | -14478.2 ± 0.3 | [#583](https://github.com/quantum-many-body-leaderboard/open-problems/pull/583) | 295.9 | two full-budget runs, both passed, with our own fast code for the state: **-14478.2 ± 0.1** | [log](log/2026-12-31-X-heg583-pair-reconcile-Codex.md); Accelerated spin exchanges in both samplers. [Cards](audit/runs/583-rounds-pair) warn on R-hat and modes, first also on tails. [No swaps](audit/runs/583-rounds-pair/first-without-exchanges.json) failed thermalisation.; [#257](https://github.com/quantum-many-body-leaderboard/open-problems/pull/257) also open, at -14452.4 ± 0.2 |
 | fcc_130_P_65_65_60 | -12218.9 ± 0.4 | -12283.2 ± 0.2 | [#584](https://github.com/quantum-many-body-leaderboard/open-problems/pull/584) | 140.9 | our own sampling, no verifier run | [log](log/2026-12-25-X-rounds-fcc-184-Claude.md); [#258](https://github.com/quantum-many-body-leaderboard/open-problems/pull/258) also open, at -12260.5 ± 0.2 |
 | fcc_130_P_65_65_70 | -10588.8 ± 0.4 | -10675.4 ± 0.2 | [#585](https://github.com/quantum-many-body-leaderboard/open-problems/pull/585) | 201.1 | our own sampling, no verifier run | [log](log/2026-12-25-X-rounds-fcc-184-Claude.md); [#259](https://github.com/quantum-many-body-leaderboard/open-problems/pull/259) also open, at -10654.9 ± 0.1 |
 | fcc_130_P_65_65_80 | -9392.5 ± 0.4 | -9444.8 ± 0.1 | [#586](https://github.com/quantum-many-body-leaderboard/open-problems/pull/586) | 122.5 | our own sampling, no verifier run | [log](log/2026-12-25-X-rounds-fcc-184-Claude.md); [#260](https://github.com/quantum-many-body-leaderboard/open-problems/pull/260) also open, at -9426.7 ± 0.1 |

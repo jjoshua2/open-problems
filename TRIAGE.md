@@ -12,6 +12,8 @@ also passed (+0.0705 ± 0.0184 µHa/e). The [direct test](audit/gas-energy/READM
 reduced SE to about 0.029 on each side. Gain +0.0671 ± 0.0411,
 with tail warnings. Use the joint state for new fits. A rerun against
 the old quote alone cannot resolve a gain this small. Budget both sides.
+[Periodic gradient controls](audit/gas-stein/README.md) reduced pointwise
+variance by 8% but increased the combined SE by 0.74%. Park this version.
 For E-437 use the [bounded FCC solve](audit/gas-refit/README.md#fcc-136).
 The [robust update](audit/gas-order/README.md#fcc-136) stabilized the direction
 but gave no clear gain. [Four stalled launches](audit/gas-warm/README.md#fcc-136)

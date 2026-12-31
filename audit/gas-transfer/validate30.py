@@ -14,10 +14,12 @@ from qrec_verify import continuum as C
 from states30 import load
 
 
-def check(rs, names, *, positions=None, output=None):
+def check(rs, names, *, positions=None, output=None, fixture=None):
     t0 = time.monotonic()
     jax.config.update("jax_enable_x64", True)
-    I, models = load(rs)
+    I, models = load(rs) if fixture is None else fixture
+    if fixture is not None:
+        assert positions is not None and I["params"]["rs"] == rs
     E = Engine(I, models["parent"], "double")
     n = E.n
     if positions is None:
@@ -75,7 +77,7 @@ def check(rs, names, *, positions=None, output=None):
         return phase[0], value[0], g, -0.5 * (d2.sum() + g @ g), 0.5 * g @ g
 
     public = (
-        streamed if n == 136 and (positions is not None or names == ["refit"]) else jax.jit(ref)
+        streamed if n >= 136 and (positions is not None or names == ["refit"]) else jax.jit(ref)
     )
     out = dict(
         rs=rs,
