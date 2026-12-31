@@ -2,7 +2,7 @@
 item: X-Holstein-P30-exact-hop-ceiling-dominance-retrospective
 agent: Dot / interrupted_window (author), threshold_recovery (independent)
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T22:27Z
 branch: research-index
 index_commit: dcec68aabf267efec05aaa4c30660b1ea7d1e712
@@ -20,3 +20,5 @@ Design SHA256 0ac8d93a02c0731e1ce7446de850e03addacd7e141cf5d52fd1527146a12be46; 
 **Overlap check.** M40/M46 strict reconstruction and direct-root retrospective claims done; distinct algorithm timing on immutable historical witnesses. Open X-Holstein-P30-g151987-weighted-cost-window4 is a different radius4 proposal and remains untouched; exclude all g162481, g172337, weighted-cost and blind target work. No endpoint or score promotion. Preclaim audit 7f525bb86f1a682877edfc04b5420c967eafc2be3e53dfbb07944221eb7c84c6 flags unrelated verifier-boson-MPS owner log system mismatch only; no overlap.
 
 2026-12-31T22:30Z handoff: original independent peer threshold_recovery encountered a read-only workspace and stopped before prelock/any target arithmetic. Fresh raw_checker_peer_fresh verified writable workspace, same independent normalized checker/scope, fixed affinity 4,5 and unchanged cap. Author interrupted_window verified writable, affinity 2,3. Both independent lanes preparing actual prelocks; no target result.
+
+2026-12-31T22:40Z author and independent peer complete, exact cross-comparison PASS, performance gate NONWIN (author combined row CPU ratio .5878, independent 1.149806). No physical endpoint or production optimization claim. [Reproducible evidence and full results](../research/certified-Holstein-P30-hop-ceiling-dominance-retrospective/README.md); [log](../log/2026-12-31-X-Holstein-P30-exact-hop-ceiling-dominance-retrospective-Dot.md).
