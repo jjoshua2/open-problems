@@ -52,3 +52,35 @@ jobs:
         working-directory: index
         if: always()
         run: python3 library/triage.py --audit
+      - name: Check out the 108 candidate with its original upstream tree
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          path: check
+          ref: 9664010ddb575fed2665092c86595fff399c5b1f
+      - name: Add the 96 candidate from the same base
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          path: other
+          ref: 7acc0c61fd10bcf2cf52ed59edd132e7cc9b8a83
+          sparse-checkout: submissions/Heisenberg/pyrochlore-2x2x6_96_P/2026-12-30_jjoshua2_projected-bond-diagonal
+      - name: Read the leaderboard data for validation
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          path: qmbl
+          repository: quantum-many-body-leaderboard/quantum-many-body-leaderboard
+          ref: f98923b811e2e8b76bb8ffd1bcebd13217828984
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validate both entries in a combined checkout
+        working-directory: check
+        env:
+          QMBL_DIR: ../qmbl
+        run: |
+          mkdir -p submissions/Heisenberg/pyrochlore-2x2x6_96_P
+          cp -R ../other/submissions/Heisenberg/pyrochlore-2x2x6_96_P/2026-12-30_jjoshua2_projected-bond-diagonal submissions/Heisenberg/pyrochlore-2x2x6_96_P/2026-12-30_jjoshua2_projected-bond-diagonal
+          node --test scripts/validate.test.mjs scripts/readme.test.mjs
+          node scripts/validate.mjs
