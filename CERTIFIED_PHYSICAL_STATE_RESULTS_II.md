@@ -1648,3 +1648,7 @@ All fixed charge electronic floors from full oscillator square, exact signed PH,
 ## Li Stuttgart scalar valence model: refined gap intervals (retrospective December 31 UTC)
 
 Reused independently proved ground interval [−.196036701133,−.196036700867] Ha and separately certified excited states: first P gap [.067419700867,.067420815688], second S [.122295700867,.122296701133], second P [.139265700867,.139268701133], first D [.140480700867,.140481392547] Ha. Removal to continuum threshold0 [.196036700867,.196036701133] Ha. Independent exact endpoint subtraction; no new eigensolve, state identity, all-electron/experimental result or energy record. [Proof and sources](research/certified-Li-Stuttgart-retrospective-gap-refinement/RESULT.md).
+
+## Actual scalar Li Stuttgart versus ccECP true radial ground orbitals (December 31 UTC)
+
+Both fixed one-valence-electron scalar models' true radial ground states certified using same-S-subspace spectral lower poles and the frozen exact PL trial integrals. True fixed-spin overlap² [.999968992647,.999970311670], trace distance [.005448699935,.005568424616]. At 2bohr ccECP CDF exceeds STU by [.001604381156,.001724105839], at 4bohr by [.003806189940,.003925914621]. All eight CDF uncertainty widths ≤.0001; primary and both contrast gates PASS, independently exact; 1/8bohr material nonwins retained. No new energy, fit, global radial ordering, all-electron/experimental model or ECP superiority claim. [Proof](research/certified-Li-scalar-radial-ground-probability/README.md).

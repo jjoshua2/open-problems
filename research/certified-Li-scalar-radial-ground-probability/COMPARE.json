@@ -1,0 +1,38 @@
+{
+  "status": "FULL PASS",
+  "models": [
+    {
+      "model": "stu",
+      "N": "14047865650016540260130380862779635",
+      "all_four_cdf_exact": true,
+      "old_controls": true
+    },
+    {
+      "model": "cc",
+      "N": "56004440883237005475319805562073945",
+      "all_four_cdf_exact": true,
+      "old_controls": true
+    }
+  ],
+  "all_eight_cdf_and_controls_exact": true,
+  "cross_masses_and_overlap_exact": true,
+  "all_outward_trace_and_fidelity_intervals_verified": true,
+  "all_four_contrast_intervals_and_gates_verified": true,
+  "author_precompare": "360128c4b755862c536f7b56a63ad7bd23857e35acff0eee17010917329032fc",
+  "peer_precompare": "3248319d3b5ba16f29184714a2bfe38aa9cc642619788f44b45127ca0b154a43",
+  "author_resource": {
+    "wall": 2.293587408003077,
+    "rss": 25960,
+    "forecast": 30
+  },
+  "peer_resource": {
+    "wall": 6.17327741400004,
+    "pilot": 0.13354120700023486,
+    "forecast": 33.354120700023486,
+    "rss": 27240,
+    "affinity": [
+      5
+    ]
+  },
+  "scope": "two scalar fixed-spin ECP radial ground orbitals; no all-electron, SOC, experiments, ECP quality or new energy. Existing spectral proof reused."
+}
