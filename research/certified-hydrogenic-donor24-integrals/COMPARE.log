@@ -1,0 +1,7 @@
+basis.json 74babc8bb70ea1395c17fe6340e33566476d76f58f342c545ea002f1c57895f7 byte identical
+harmonic-receipts.json c9196ab4b853a39456077b5bf287b1cd1dfc00d44473a3abeac72f699151cf67 byte identical
+synthetic-basis.json ce5a43bc36786a0c12d82034513cf098f609ae465e698da63976cbe3e59a17be byte identical
+pair-table.json 4de9596afe186a840294d54a68d62273663eaad22e3e8d2ab73a986f27b51442 byte identical
+new-pairs.json 215e15831c7518cd789bb3ec8d4faf2e8bde3069b98b67c5e7e89de7506be9fd byte identical
+All32 synthetic controls exact; author forecast 66.36676557746796 peer forecast 68.62211187000867
+All300 complete pair rows byte-identical including old120/new180, all24 basis/Gram/radii/ODE plus synthetic 30 structural checks; mathematical PASS, metadata repair sequencing limitation separate.

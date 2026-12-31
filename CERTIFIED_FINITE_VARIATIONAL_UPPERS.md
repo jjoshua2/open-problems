@@ -3640,3 +3640,11 @@ Both fixed CH3F2 anion geometries independently exact PASS as valid broad two-si
 |---|---:|---:|---|---|---|
 | Molecule/CH3F2-bh76fch3fcomp_q-1_s0_none | 4385067279/1750000000 | 4385067279/62500000 | Exact normalized fixed-charge hydrogenic Slater trial, directed upper envelope | Fixed coarse box envelope 547362234737/1000000000 total; no ground precision or binding claim | [Proof](research/certified-Molecule-charge-tier0-hydrogenic-coverage/RESULT.md) |
 | Molecule/CH3F2-bh76fch3fts_q-1_s0_none | 78037281747/28000000000 | 78037281747/1000000000 | Exact normalized fixed-charge hydrogenic Slater trial, directed upper envelope | Fixed coarse box envelope 274683065651/500000000 total; no ground precision or binding claim | [Proof](research/certified-Molecule-charge-tier0-hydrogenic-coverage/RESULT.md) |
+
+## Ethane compact multicenter refinement (December 31 UTC)
+
+Independent exact PASS fixed ethane trial with all18 electrons in normalized paired singlet compact supports; two compact C cores plus seven finite diffuse pairs. Author and peer exact same certified upper -35.384377171 Ha vs prior +8.806629244, gain44.191006415 Ha, unchanged lower -342.612780832736 total Ha, interval width307.228403661736, shrink12.575%. Primary10Ha and negative PASS, stretch20% NONWIN. Independent alternative directed Taylor intervals tighter and contained in author, all105 signed cross pairs, source/spin, strict disjointness and counts verified. No actual ground occupation, binding, ionization, phase, record or FP32 claim. Combined localization and valence representation, not one-factor isolation. Existing coverage refinement, no count increment.
+
+| Actual instance | Physical per-electron upper | Storage total upper | Certificate | Comparator | Proof |
+|---|---:|---:|---|---|---|
+| Molecule/C2H6-bbmep03_q0_s0_none | -35384377171/18000000000 | -35384377171/1000000000 | exact normalized finite-support multicenter and diffuse paired trial, directed spherical cross envelope | old +8.806629244 total Ha, material PASS, stretch NONWIN | [Proof](research/certified-ethane-compact-multicenter-upper/RESULT.md) |
