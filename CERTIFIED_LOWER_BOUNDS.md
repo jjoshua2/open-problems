@@ -9463,3 +9463,11 @@ Full39 inherited exact PSD, actual serialized matrices, independent literal exac
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
 | J1J2/square_16_P_0.5 | -322562661160175777629937/610197369276428832314156 J/site | -5161002578562812442078992/152549342319107208078539 | J1J2-P16-J05-SINGLET-PRECISION | ready; independently exact finite unrestricted ground lower |
+
+## TFI-P36-H3-CYLINDER — exact six-by-four gauge-transfer lower (December 31 UTC)
+
+True 6×4 strip with inherited exact 4×4 gauges, finite cover12q0 H, full16,777,216 physical configurations covered, exact independently replayed row lower. Primary/secondary PASS, no full36 upper change. [Proof](research/certified-TFIsing-P36-h3-cylinder-lower/RESULT.md).
+
+| QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| TFIsing/square_36_P_3 | -30854099/9600000 | -92562297/800000 | TFI-P36-H3-CYLINDER | ready; independently exact unrestricted physical Pauli lower |

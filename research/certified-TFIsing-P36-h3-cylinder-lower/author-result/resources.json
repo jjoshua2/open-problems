@@ -1,0 +1,14 @@
+{
+  "stage": [
+    {
+      "name": "trial",
+      "elapsed": 1.8120324869960314,
+      "rc": 0
+    }
+  ],
+  "elapsed_total": 68.80183339118958,
+  "peak_rss_kib": 264980,
+  "min_host_available_kib": 3829464,
+  "user": 4.584561,
+  "sys": 0.528242
+}

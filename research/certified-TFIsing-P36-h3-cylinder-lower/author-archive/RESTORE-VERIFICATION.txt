@@ -1,0 +1,1 @@
+All author/design SHA manifests, ten immutable original parent parts and concatenated archive, source/witness bytes, full orbit/q/128-bit row bank and final exact receipts restored. No numerical replay.

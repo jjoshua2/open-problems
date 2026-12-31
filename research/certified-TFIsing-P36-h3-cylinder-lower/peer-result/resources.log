@@ -1,0 +1,1 @@
+0 1.5034061240003211 resource.struct_rusage(ru_utime=1.2740339999999999, ru_stime=0.196229, ru_maxrss=140104, ru_ixrss=0, ru_idrss=0, ru_isrss=0, ru_minflt=36361, ru_majflt=0, ru_nswap=0, ru_inblock=0, ru_oublock=44000, ru_msgsnd=0, ru_msgrcv=0, ru_nsignals=0, ru_nvcsw=1, ru_nivcsw=17)
