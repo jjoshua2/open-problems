@@ -18,3 +18,5 @@ budget: screen about 20 minutes on 4 cores; if it passes, a resumable research p
 **Overlap check.** No open claim names 14x16. 6x64 and 16x16 belong to other claims. This is the first cell of Q-22; the other cells of Q-22 stay free.
 
 **Forecast before the run:** the total gain on other cells is 0.056 to 0.074, so about 0.0003 per site here.
+
+**2026-12-31, 00:05 UTC.** The screen passes narrowly: -0.000156(47) per site. The research pair is started and resumable. See the log.
