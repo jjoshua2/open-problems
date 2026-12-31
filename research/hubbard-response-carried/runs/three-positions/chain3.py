@@ -12,4 +12,4 @@ for k in range(n):
             a=rng.integers(L); d=[((xs[a]+1)%lx)*ly+ys[a],((xs[a]-1)%lx)*ly+ys[a],xs[a]*ly+(ys[a]+1)%ly,xs[a]*ly+(ys[a]-1)%ly][rng.integers(4)]; t_=1+rng.integers(2)
             if X[q,a]&t_ and not X[q,d]&t_: Y[q,a]^=t_; Y[q,d]^=t_; break
     m=f(b(Y)); ok=np.log(rng.random(64))<2*(m.real-l.real); ok&=np.isfinite(m.real); X[ok]=Y[ok]; l=np.where(ok,m,l); acc+=ok.mean()
-print(f'{(time.time()-t)/n*1e3:.1f} ms a step of 64, acceptance {acc/n:.2f}'); z=g(b(X)); h=f(b(X)); print('running vs fresh',np.abs(l.real-z.real).max(),np.abs(np.exp(1j*l.imag)-np.exp(1j*z.imag)).max(),'sublattice rows',l[:2].real,z[:2].real)
+print(f'{(time.time()-t)/n*1e3:.1f} ms a step of 64, acceptance {acc/n:.2f}'); z=g(b(X)); h=f(b(X)); e_=np.abs(l.real-z.real); print('typical rows',e_[2:].max(),'zero starts',e_[:2]); print('running vs fresh',np.abs(l.real-z.real).max(),np.abs(np.exp(1j*l.imag)-np.exp(1j*z.imag)).max(),'sublattice rows',l[:2].real,z[:2].real)
