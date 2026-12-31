@@ -38,9 +38,34 @@ Replay: `python3 floors.py NAME` proves one certificate on all shapes of cells (
 | one torus, 8 by 8, 28 + 28 electrons, U = 8 | -0.80486, weaker than the floor of Left to Solve 346726 (-0.803511), which stays the best one there |
 
 Failures: a change of basis of the operators by the free Fermi sea ("dress") made each step dearer and gained nothing; without rescaling, searches at rho = 1 stalled 1 to 3% above the value they later reached;
-a richer set for the 8 by 8 cell and all cells above 64 sites are limited by memory (4 to 10 GB each), not by time: the 8 by 8 search with 622 operators, which would probably pass -0.803511, was killed three times on 15 GB next to other programs (run it alone); pair and particle-hole blocks gave less than 0.001.
+a richer set for the 8 by 8 cell and all cells above 64 sites are limited by memory (4 to 10 GB each), not by time: the 8 by 8 search with 622 operators reached -0.803969 after 600 steps; pair and particle-hole blocks gave less than 0.001.
 
 ## Checks
 
 A separate agent attacked the method with its own program (`breaker/README.md`): it multiplies out the sum of squares of a certificate on a torus and compares it with H term by term, and it tests the bounds on exact eigenstates.
 `breaker/check.sh NAME` repeats this for one certificate; `breaker/checked.txt` holds the value of every certificate and the constant which that program finds. The program is second to the proof, it does not replace it.
+
+## Which operators are missing at U = 8 (31 December, searches on 4 by 4 with 7 + 7 electrons)
+
+Start: 454 operators, -0.773104; exact -0.74178. Values are of the search, not proved.
+
+| added | operators | floor |
+|---|---:|---:|
+| `full: 8, five: 8`: c'c'ccc on two sites up to squared distance 8, with full pairs | +16 | -0.76998 |
+| `triple: 12`: c'cc on three sites, sum of the squared distances up to 12 | +132 | -0.76930 |
+| eight more triangle types: 4,4,8; 4,8,4; 2,5,5; 5,5,2; 4,5,5; 5,5,4; 2,2,8; 2,8,2 | +135 | -0.76966 |
+| the first line and `plaquette: [2,2,3]`, five fermions on three sites of a 2 by 2 patch | +160 | not finished, moments at -0.7690 |
+| the first line and `plaquette: [2,2,4]`, the same on all four sites | +264 | not finished, moments at -0.7685 |
+
+Each kind gains about 0.003, the patches little beyond the first line. The first line is almost free, so it comes first for the large cells. No set tried so far closes more than an eighth of the gap; operators of seven fermions are untested.
+
+## Where to go on
+
+Finished but not registered, in the project's shared files, folder `proved-bounds/fermions-cells-paused-2026-12-31`: `P12x12_58_4` (search -1.126201, before -1.141490; proof still to run), `P12x12_60_6` (-0.969140751 by `cellproof.py`, before -0.985590; `floors.py` and the second program still to run),
+`P8x8_28_8r` (-0.803968564, weaker than the outside -0.803511) and its solver state `P8r1.npz`.
+
+1. Put the first two into `certificates/`, then for each `python3 cellproof.py NAME; python3 floors.py NAME; breaker/check.sh NAME`, `python3 cells.py`, clean clone, registry.
+2. 8 by 8 at U = 8 with the 16 operators more (662 in all; stopped before its first stage was over, about 75 minutes): `./one.sh P8x8_28_8b JSON` with the JSON of `P8x8_28_8r` in `jobs.txt` and `"five": 8, "full": 8`.
+   Or 300 more steps from the saved state: `P8r1.npz` into `build/`, then `python3 cell.py P8x8_28_8s JSON '[[1.0,300],[0.3,150]]' P8r1`.
+3. The large cells: `"five": 8, "full": 8` in the box of 9 (`w9_U8`), and 12 by 12 as a single cell with it.
+4. 6 by 16 stops with a memory error in the factorization of the moment equations (3.9 million moments).

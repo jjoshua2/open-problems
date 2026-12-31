@@ -26,7 +26,7 @@ MEMORY = int(os.environ.get("MEMORY", 16))
 def search(name, q, steps, start=None):
     t0 = time.time()
     say = lambda *a, **k: print(*a, f"[{time.time() - t0:.0f}s]", flush=True)
-    lock = open("/tmp/build.lock", "w")
+    lock = open(os.environ.get("LOCK", "/tmp/build.lock"), "w")
     fcntl.flock(lock, fcntl.LOCK_EX)                   # one build at a time: it needs the most memory
     P = relax.build(q, log=say)
     B = P.blocks

@@ -157,7 +157,9 @@ def canonical(kind, s):
     """Standard order of the sites and the sign it costs."""
     if kind == "w":                 # the two singlets commute
         a, b, p, q, r = s
-        return ((a, b, p, q, r) if a < b else (b, a, q, p, r)), 1
+        if a == b:
+            p, q = sorted((p, q))
+        return ((a, b, p, q, r) if a <= b else (b, a, q, p, r)), 1
     s, sign = list(s), 1
     for i, z in PAIRS.get(kind, []):
         if s[i] > s[i + 1]:
@@ -198,6 +200,61 @@ def triangles(types):
             a, b = (x for x in s if x != h)
             if (dist(a, h), dist(b, h), dist(a, b)) in want:
                 out += [("w", canonical("w", (a, b, *p))[0]) for p in itertools.permutations((a, b, h)) if p != (b, a, h)]
+    return out
+
+
+def plaquette(have, size=(2, 2), most=4):
+    """More operators of the kind "w", with all five places anywhere on a patch of sites (touching `most` of them at most): whole orbits under
+    the eight operations of the square, as long as they add something independent to the five-fermion operators `have` and those chosen before."""
+    patch = [(x, y) for x in range(size[0]) for y in range(size[1])]
+    inside = lambda s: {shift(s, r) for r in itertools.product(range(-max(size), max(size) + 1), repeat=2) if set(shift(s, r)) <= set(patch)}
+    basis = []                                                  # rows in echelon form, as {monomial: number}, over a large prime
+    prime = 2**61 - 1
+    def vector(kind, s):
+        v = {}
+        for a, u in KINDS[kind](*s):
+            up, sign = list(u), 1
+            for group in (0, 1):                                # creation operators first, each group in order
+                i, j = (0, 2) if group == 0 else (2, len(up))
+                part = up[i:j]
+                for x in range(len(part)):
+                    for y in range(len(part) - 1 - x):
+                        if part[y] > part[y + 1]:
+                            part[y], part[y + 1] = part[y + 1], part[y]; sign = -sign
+                if len(set(part)) < len(part):
+                    sign = 0
+                up[i:j] = part
+            if sign:
+                v[tuple(up)] = (v.get(tuple(up), 0) + a * sign) % prime
+        return {k: x for k, x in v.items() if x}
+    def insert(v):
+        for lead, w in basis:
+            if lead in v:
+                f = v[lead]
+                for k, x in w.items():
+                    z = (v.get(k, 0) - f * x) % prime
+                    if z: v[k] = z
+                    else: v.pop(k, None)
+        if not v:
+            return False
+        lead = next(iter(v)); f = pow(v[lead], prime - 2, prime)
+        basis.append((lead, {k: x * f % prime for k, x in v.items()}))
+        return True
+    for kind, s in have:
+        if kind in ("w", "s5", "t5"):
+            for m in inside(s):
+                insert(vector(kind, m))
+    home = lambda s: canonical("w", shift(s, tuple(-c for c in min(s))))[0]
+    out, seen = [], {home(s) for kind, s in have if kind == "w"}
+    ops = [g for g in itertools.product((1, -1), (1, -1), (False, True))]
+    for s in sorted(itertools.product(patch, repeat=5), key=lambda s: (len(set(s)), s)):
+        if len(set(s)) < 3 or len(set(s)) > most or home(s) in seen or not vector("w", s):
+            continue
+        orbit = {home(tuple(move(g, a) for a in s)) for g in ops}
+        seen |= orbit
+        gain = [insert(vector("w", m)) for o in sorted(orbit) for m in sorted(inside(o))]
+        if any(gain):
+            out += [("w", o) for o in sorted(orbit)]
     return out
 
 
@@ -948,6 +1005,8 @@ def build(q, log=print, rows=None):
         removal += make([s for s in shapes(3, w["triple"]) if total(s) <= w["triple"]], "s", "t")
         removal += [o for s in fits if total(s) <= max(w["five"], w["full"]) for o in make([s], "s5", "t5") if o[1][0] != o[1][1] or total(s) <= w["full"]]
         removal += triangles(w["triangle"]) if w["triangle"] else []
+        if w.get("plaquette"):
+            removal += plaquette(removal, tuple(w["plaquette"][:2]), w["plaquette"][2])
     for name, ops in ("h", removal), ("q", make(cubic, "q") + make(bond, "q5")):
         add(name, ops, q["odd"])
         add(name + "+", ops, q["odd"], dag=True)
