@@ -12,6 +12,12 @@ Keep the exact starting revision for [interrupted and active pairs](#lattice-che
 See [December 30 release checks](log/2026-12-30-X-verifier-memory-recovery-Codex.md) for the memory change, restart, isolation and CLI results.
 See the [integration report](log/2026-12-29-X-verifier-six-pr-integration-Codex.md) and [runtime guide](verifier/RESEARCH.md).
 
+**December 31 review.** The [combined tests](log/2026-12-31-X-verifier-dec31-integration-Codex.md)
+cover pending changes and later merges in the fork. The bundle here still uses the pin above.
+Electron-gas recovery needs [#56](https://github.com/jjoshua2/verifier/pull/56) with
+[#52](https://github.com/jjoshua2/verifier/pull/52) to preserve the ordinary sampler after a kernel
+rejection and refuse changed residual-probe settings. This bundle has no gas restart support.
+
 | Input | Default and checks |
 |---|---|
 | HEG2D and HEG3D | The verifier selects workers and uses a compiled kernel on supported CPU states. Inspect `speedups`, `heg_kernel.check` and the closing kinetic comparison in both cards. A fallback can leave only one sampler accelerated. |
