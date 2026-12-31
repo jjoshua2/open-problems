@@ -9593,3 +9593,11 @@ All source, ranks and local rows independently exact. Valid first all-Fock bound
 |---|---:|---:|---|---|
 | Impurity/TB-DMFT_309 | -33814078697481/10000000000 | -33814078697481/10000000000 | IMPURITY-TB309-BATH-TRANSFER | ready; independently exact unconditional all-Fock proof PASS; primary material NONWIN |
 | Impurity/TB-DMFT-SOC_309 | -33545112584501/10000000000 | -33545112584501/10000000000 | IMPURITY-SOC309-DYADIC-BATH-TRANSFER | ready; independently exact unconditional all-Fock proof PASS; primary material NONWIN |
+
+## HOL-P30-0994987-TEMPLE-FUNCTIONAL — independently verified FP32 residual transfer (December 31 UTC)
+
+Fixed three-direction exact functional, all 1475571 physical original coordinate configurations and inherited infinite tail pole. Both bounds independently replayed and unique binary32. [Proof](research/certified-Holstein-P30-g0994987-Temple-functional/RESULT.md).
+
+| QMBL instance | Certified physical lower | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Holstein/chain_30_P_f1_w0.5_g0.994987 | -2.777270330498 t total/electron | -2.777270330498 | HOL-P30-0994987-TEMPLE-FUNCTIONAL | ready; independently exact full oscillator residual and k0 Temple; unique FP32 |

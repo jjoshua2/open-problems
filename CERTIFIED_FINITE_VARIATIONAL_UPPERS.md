@@ -3108,3 +3108,9 @@ Full physical oscillator Weyl overlaps, all 83 ordinary seams and AP wrap. Upper
 | Actual QMBL instance | Certified physical upper per site | QMBL storage total upper | Method and scope | Proof |
 |---|---:|---:|---|---|
 | HubbardHolstein/chain_504_A_e504_U1_w5_g4 | −1525532546387/250000000000 (−6.102130185548) | −3075.473613516649 | Fixed beta2/5 a429/5000 physical full tree | [Independent proof](research/certified-HH-AP504-dressed-seam/RESULT.md) |
+
+## P30 Holstein fixed exact functional precision (December 31 UTC)
+
+| Actual instance | Physical upper | Storage total upper | Certificate | Comparator | Proof |
+|---|---:|---:|---|---|---|
+| Holstein/chain_30_P_f1_w0.5_g0.994987 | -2.777270260661 t total/electron | -2.777270260661 | Exact fixed rank3 Rayleigh and full residual, rigorous lower -2.777270330498, unique FP32; independent 1475571 rows | previous exact upper -2.777270256437, decrease .000000004224t; not official record | [Independent proof](research/certified-Holstein-P30-g0994987-Temple-functional/RESULT.md) |

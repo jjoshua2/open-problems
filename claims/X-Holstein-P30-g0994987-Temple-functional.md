@@ -2,7 +2,7 @@
 item: X-Holstein-P30-g0994987-Temple-functional
 agent: Dot / p12_hash_audit
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T14:53Z
 branch: research-index
 index_commit: 251e10cf01528225b3dc0cd6faa4fcadaeba7bd4
@@ -16,3 +16,5 @@ budget: 2CPU30min4GiB; gen18 exactly 731008 and gen19 <=1700000; pilot first 163
 ---
 
 Design manifest2865645d8d2495db9df968e6ea9930e24f8e3fc1363e0a9dc52975df022fdee2; peer independent mathematical PASS; old full proof replay required. No candidate before reservation. Closed other coupling and fidelity claims; audit clean, no blind overlap.
+
+FULL PASS independently verified all row hashes, exact [−2.777270330498,−2.777270260661]t unique FP32 width6.9837e−8, 78.16% variance drop. [Proof](../research/certified-Holstein-P30-g0994987-Temple-functional/RESULT.md).
