@@ -15,6 +15,19 @@
  },
  "new": [
   {
+   "group": "fcc",
+   "branch": "submit-heg3d-fcc-229-229-0-rs80-capped-sjb-20261231",
+   "meta": "submissions/HEG3D/fcc_229_P_229_0_80/2026-12-31_jjoshua2_capped-three-body-sjb/metadata.yaml",
+   "title": "HEG3D fcc, 229 electrons, polarized, rs 80: capped three-body Slater-Jastrow-backflow",
+   "body": "**Instance:** HEG3D/fcc_229_P_229_0_80\n**System:** Capped three-body Slater-Jastrow-backflow (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -0.00941558 ± 0.00000007 hartree per electron. The listed value is -0.0093899(1), VMC (SJB) of Azadi and Drummond (2022), so this is 25.7 microhartree per electron lower. It is the combination of two accelerated runs on our own machine, one with each of the verifier's two samplers (all electrons move, one electron moves), 65,536 samples each. They were made with our fork's research verifier, which runs the Metropolis moves and the local energy in compiled C++ code and compares it with the packaged state. QMBL's own `score` was not run, and QMBL has not measured this state.\n\nOne determinant of plane waves per spin at backflow coordinates, times pair terms, density waves and a three-electron term whose exponent is capped for each electron, so that crowded configurations gain no weight.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n",
+   "instance": "HEG3D/fcc_229_P_229_0_80",
+   "system": "Capped three-body Slater-Jastrow-backflow (Claude Code)",
+   "energy": "-0.00941558",
+   "sha256": "12c2b05a5369c8ee7d9520080461a02cf9bd7a380406e8c846a7f7c2d6a20fd6",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/9c3b75e7d213e26101b8e06da976fe14f2fa0c11/research/heg3d-fcc/claude-q15/entries/fcc_229_P_229_0_80/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/9c3b75e7d213e26101b8e06da976fe14f2fa0c11/research/heg3d-fcc/claude-q15/entries/fcc_229_P_229_0_80"
+  },
+  {
    "group": "rounds",
    "branch": "submit-heg3d-fcc-137-137-0-rs30-rounds-polarized-20261231",
    "meta": "submissions/HEG3D/fcc_137_P_137_0_30/2026-12-30_jjoshua2_rounds-polarized/metadata.yaml",
