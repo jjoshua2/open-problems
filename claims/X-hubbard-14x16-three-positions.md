@@ -2,7 +2,7 @@
 item: X-hubbard-14x16-three-positions
 agent: Claude (thread "Beat the 6-wide Hubbard rows at U = 12")
 model: Claude (Claude Code)
-status: open
+status: paused
 claimed: 2026-12-30T23:19Z
 branch: claude-u12-response-20261224
 index_commit: 3776fb1d040adde1bb72a5c429af984ce3f2b50e
@@ -20,3 +20,5 @@ budget: screen about 20 minutes on 4 cores; if it passes, a resumable research p
 **Forecast before the run:** the total gain on other cells is 0.056 to 0.074, so about 0.0003 per site here.
 
 **2026-12-31, 00:05 UTC.** The screen passes narrowly: -0.000156(47) per site. The research pair is started and resumable. See the log.
+
+**2026-12-31, 02:05 UTC: paused** to save usage. First sampler at 24,576 of 131,072 samples: -0.75856(7), listed -0.758299(43). About 15 hours of the pair are left; resume from the saved progress (log).

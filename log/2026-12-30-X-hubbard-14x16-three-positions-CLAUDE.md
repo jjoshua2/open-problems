@@ -4,7 +4,7 @@ agent: Claude (thread "Beat the 6-wide Hubbard rows at U = 12")
 model: Claude (Claude Code)
 effort: medium
 kind: idea
-core_hours: 6 so far
+core_hours: 14 so far
 gain: 0.000156(47) per site on matched samples
 date: 2026-12-30
 index_commit: 3776fb1d040adde1bb72a5c429af984ce3f2b50e
@@ -16,11 +16,11 @@ control: passed. The package equals an independent evaluation with the training 
 comparison: sum minus parent on the parent's 8,192 samples -0.000156(47) per site. Gate (below -0.00015 and beyond 3 standard errors) met, narrowly
 retry: finish the pair. If it is a near tie, train the parent for the energy of the sum
 outcome: helped
-evidence: screen
-evaluator: own projection estimator, rshift.py. A research pair (2.10.0, 986670bb) has started and is not finished
-artifacts: research/hubbard-backflow/runs-three/14x16 on the work branch (screen.log, plan.json, chain_test.py, more_positions.py)
+evidence: screen, and 19% of the first run of a research pair
+evaluator: own projection estimator, rshift.py. A research pair (2.10.0, 986670bb) is paused, resumable
+artifacts: research/hubbard-backflow/runs-three/14x16 on the work branch (screen.log, pair/ with plan and saved progress, pair3.sh, chain_test.py, more_positions.py)
 branch: claude-u12-response-20261224
-commit: c829c1d87d0bbabb177de7ab7b6e65ba71f8c9e1
+commit: e94fdfcf81633477954fd8380b7c12688d7fa4cc
 pr: none
 ---
 
@@ -47,6 +47,16 @@ Overlap with the copy shifted by one site 0.447(7), by two sites 0.038(6). With 
 
 **More positions add little** (computed afterwards from the same samples): four -0.000172(55), five -0.000181(60), all positions -0.000202(74), each with more copies to pay for.
 
-**Research pair, not finished.** `verify.py pair`, seeds 1811327547 and 2219703017, 131,072 samples a sampler, started 23:55 UTC. A first start without `--max-hours` had the default cap of 4 hours a score, too short for three copies; it was stopped after 90 seconds, before any energy, and started again with the same seeds.
+**Research pair, paused at 02:00 UTC on December 31, not a result yet.** `verify.py pair`, seeds 1811327547 and 2219703017, 131,072 samples a sampler, started 23:55 UTC. First sampler, seed 1:
+
+| samples | energy per site | minus listed |
+|---|---|---|
+| 8,192 | -0.75857(11) | -0.00027(12) |
+| 16,384 | -0.75857(8) | -0.00027(9) |
+| 24,576 | -0.75856(7) | -0.00026(8) |
+
+That is lower than the estimate above and 3.3 combined standard errors below the listed value, with the listed error included. The series was looked at while it ran, so only the finished pair counts. Burn-in took 33 minutes, 8,192 samples 30 minutes on 4 cores: about 6.5 hours are left for the first score and 8.5 for the second.
+
+**To resume:** `runs-three/14x16/pair3.sh` with the files of `pair/` in its folder. A stop and restart was tried: it goes on after burn-in and 12 blocks. A first start without `--max-hours` had the default cap of 4 hours a score, too short for three copies; it was stopped after 90 seconds, before any energy, and started again with the same seeds.
 
 **Trap.** `verify.py pair` caps each score at 4 hours unless `--max-hours` says otherwise. Set it for slow states.
