@@ -1,0 +1,58 @@
+{
+  "tests": [
+    [
+      0,
+      0,
+      4,
+      false,
+      false
+    ],
+    [
+      0,
+      2,
+      2,
+      false,
+      false
+    ],
+    [
+      0,
+      8,
+      2,
+      false,
+      false
+    ],
+    [
+      1,
+      5,
+      1,
+      false,
+      false
+    ],
+    [
+      1,
+      7,
+      1,
+      false,
+      false
+    ],
+    [
+      1,
+      13,
+      1,
+      false,
+      false
+    ],
+    [
+      1,
+      15,
+      1,
+      false,
+      false
+    ]
+  ],
+  "new_kinetic": [],
+  "new_retained": [],
+  "attempts": 3008,
+  "elapsed": 4.357925930002239,
+  "peak": 60840
+}

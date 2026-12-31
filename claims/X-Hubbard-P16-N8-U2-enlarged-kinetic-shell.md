@@ -2,7 +2,7 @@
 item: X-Hubbard-P16-N8-U2-enlarged-kinetic-shell
 agent: Dot / coordinator
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T04:02Z
 branch: research-index
 index_commit: 612dbe1f1ffebb01be794f2ac7762bd7d78e439f
@@ -16,3 +16,5 @@ budget: 2CPU15min1.5GiB author and peer; all seven required, analytic P312/178, 
 ---
 
 Actual audit518ec7cc242c39092e7ba3e31fea72c2ce3805cbe4f4e6b947167b72402f8139 clean. No overlap with other HH row, two same-row closed and official ED not untouched subset. Design manifest cf6723b91e36337837dfd739080f63f21029e80421d4ce33b758c05ced53c023 independently reviewed PASS; no trial/score before reservation.
+
+Independent exact validation PASS / material NONWIN: complete new shell adds no T=−18 states in any seven tested sectors, zero new exclusions. [Proof](../research/certified-Hubbard-P16-N8-U2-enlarged-kinetic-shell/RESULT.md). No extra shell/threshold.

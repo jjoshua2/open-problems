@@ -1890,3 +1890,7 @@ For auxiliary tV N8, exact stabilizer-sign orbit completeness shrank 12870 physi
 ## Decaying rational infinite-tail barrier can repair an affine sufficient-condition failure (December 31 UTC)
 
 For HH O8 U8 reflection norm-lump M9, at the same fixed target and asymptotic constant .5, a d_r=r/4−.5−4/(r+1) barrier proves strictly positive slack for every r≥100 using inherited λ5/λ6 chord, and every finite backward pivot passes. However six of269500 exact candidate rows are nonpositive, so no new physical lower. [Proof](research/certified-HH-O8-U8-reflection-M9-rational-tail/RESULT.md). Separate tail mathematical improvement from finite witness failure; never infer energy infeasibility from this failed certificate.
+
+## Verify sector occupancy before enlarging the global kinetic shell (December 31 UTC)
+
+For Hubbard P16 N8 U2, carrying T≤−18 rather than T=−20 expands totals16/6 to312/178, yet none of the seven remaining target spin-momentum sectors gets any T=−18 state; their individual ranks and exact retained comparator unchanged. [Independent proof](research/certified-Hubbard-P16-N8-U2-enlarged-kinetic-shell/RESULT.md). This is structural redundancy, not failure of the general Schur technique. Use exact combinatorial sector support to choose resource-effective retained spaces prospectively.
