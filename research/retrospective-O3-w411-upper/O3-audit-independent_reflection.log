@@ -1,0 +1,3 @@
+full AO reflection/parity PASS w411_spd_grouped_alt.npz 4888521 2327616
+full AO reflection/parity PASS w411_spd_grouped_sparse.npz 4888521 2327616
+independent sparse exact 60 endpoint cases PASS

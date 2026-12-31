@@ -1,0 +1,39 @@
+{
+  "instance_id": "Molecule/O3-w411_q0_s0_none",
+  "official_blob": "e7939958150e65603146e9ad8da6c0b99275db69",
+  "basis": "none",
+  "electrons": 24,
+  "upper_exact": "-56188609/250000",
+  "upper_total": -224.754436,
+  "extrapolated_reference": -225.4368,
+  "relative_gap_percent": 0.30268527587332683,
+  "determinants": 3237,
+  "contractions": [
+    {
+      "mode": "spd",
+      "alt": false,
+      "energy_upper_exact": "-56188609/250000",
+      "raw_upper": -224.75443655648152,
+      "raw_lower": -224.75444580956676,
+      "orth_error": 4.611265303935934e-06,
+      "metric_error": 5.290366915364834e-10,
+      "determinants": 3237
+    },
+    {
+      "mode": "spd",
+      "alt": true,
+      "energy_upper_exact": "-56188609/250000",
+      "raw_upper": -224.7544365489952,
+      "raw_lower": -224.75444581737955,
+      "orth_error": 4.6189814747399626e-06,
+      "metric_error": 5.299219447591595e-10,
+      "determinants": 3237
+    }
+  ],
+  "scope": "improved deterministic continuum variational upper in explicit Gaussian trial span; no named-basis Hamiltonian or exact ground energy claim",
+  "coordinate_permutation": "none; exact native planar geometry with reflection x\u2192\u2212x",
+  "integral_scope": "two complete strict reflection-canonical grouped ERI reconstructions, primary differential Hermite/Laplacian/direct Boys and sparse certified contraction, ALT explicit combinatorial Hermite/gradient/positive downward Boys and dense certified contraction; independent full primary S/H, direct Gaussian overlap, 22 contracted ERI spot checks, exact independent Slater-Condon/CAR weights",
+  "independent_eri_spots": 22,
+  "previous_upper": -223.9172981,
+  "strict_gain": 0.8371379
+}
