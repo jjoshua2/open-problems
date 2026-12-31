@@ -4,11 +4,11 @@
 No parameters beyond those of psi. The idea and the weights 1, sqrt(2), 1 are from the three-position states of the 6x32 and 6x48 cells, the code from the 16x16 one.
 one_position.py picks the GPU (jax_host.py) or the CPU (fast_host.cpp). Each position has its own copy, since a copy follows its Markov chains."""
 import importlib.util, os, numpy as np
-_h = os.path.dirname(os.path.abspath(__file__)); WEIGHTS = np.sqrt([1.0, 2.0, 1.0])
+_h = os.path.dirname(os.path.abspath(__file__))
 
 def build(params_path):
     spec = importlib.util.spec_from_file_location("one_position", os.path.join(_h, "one_position.py")); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
-    copies = [m.build(params_path) for _ in WEIGHTS]; lx, ly = 8, 48; L = lx * ly; assert int(np.load(params_path)["L"]) == L; w = WEIGHTS[:, None]
+    weights = np.load(params_path)["position_weights"]; copies = [m.build(params_path) for _ in weights]; lx, ly = 8, 48; L = lx * ly; assert int(np.load(params_path)["L"]) == L; w = weights[:, None]
     def logpsi(x):                                      # site = column * ly + row; a shift moves the last b rows of every column to the front
         x = np.ascontiguousarray(x, np.int8).reshape(-1, 2 * L); q = x.reshape(-1, 2, lx, ly); l = np.empty((len(w), len(x))); s = np.empty_like(l)
         for b, f in enumerate(copies):

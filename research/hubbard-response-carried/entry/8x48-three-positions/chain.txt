@@ -1,0 +1,2 @@
+54.1 ms a step of 64, acceptance 0.19
+running vs fresh 0.007648393336012305 0.0 sublattice rows [-237.40843605 -265.64584147] [-237.40843605 -265.65348987]
