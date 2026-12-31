@@ -2,7 +2,7 @@
 item: X-fcc136-swap-confirm
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-30T21:19Z
 branch: gas-energy-headroom
 index_commit: 43441b5dbebce27014cba8b48dbc6e6638808f2a
@@ -16,3 +16,5 @@ budget: One repeat only. Seeds 1363081-84 with 4 high and 4 low D per seed. Mixe
 ---
 
 **2026-12-30 22:31 UTC.** The original host went offline during production. The independent 32-chain confirmation had started burn. The earlier 16-chain screen finished separately. No estimate from that interrupted job. Restart from the reserved seeds on public CPU runners with the same checkpoint, source, estimator and fixed stop. Four OpenMP threads per bank, independent local build checks before scoring. Exclude all prior draws. Save per-bank evidence as Actions artifacts. Stop on failed native parity or incomplete budget.
+
+**Closed.** Matched gain +0.03963 ± 0.01304 µHa/e barely passed. Retain as a candidate. The absolute lead is unresolved and the influence tail is heavy. [Log and evidence](../log/2026-12-30-X-fcc136-swap-confirm-Codex.md).

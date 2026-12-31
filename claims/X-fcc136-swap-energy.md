@@ -2,7 +2,7 @@
 item: X-fcc136-swap-energy
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-30T19:37Z
 branch: gas-energy-headroom
 index_commit: 914e7b642ec01f3f4ee8ac03d274d2674e94267e
@@ -16,3 +16,5 @@ budget: 1363071 and 1363072, 16 new chains total, 32768 log observations and 409
 ---
 
 **2026-12-30 20:36 UTC.** At least thirteen of 32 production chunks saved, spanning both seeds. Opposed starts and fixed burn completed. Both warm-up swap acceptance rates were about 18.5%. Keep the frozen timing and energy grid. Pause for failed parity, non-finite samples or bad position digest. Judge on both full groups with split diagnostics.
+
+**Closed.** Mixing passed, but +0.04706 ± 0.02706 µHa/e missed the gain gate. Retain the sampler and keep #465. A separate confirmation uses new chains. [Log and evidence](../log/2026-12-30-X-fcc136-swap-energy-Codex.md).
