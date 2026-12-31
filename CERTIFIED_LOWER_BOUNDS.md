@@ -9609,3 +9609,19 @@ Exact signed conditional far angular residual (22,050 cells), same 479-term tria
 | QMBL instance | Certified physical lower | QMBL storage total lower | Key | Status |
 |---|---:|---:|---|---|
 | Hchain/chain_2_O_R15_none | -0.500000325728 Ha/e | -1.000000651456 | H2-R15-SIGNED-FAR-ANGULAR-TEMPLE | ready; independently verified full continuum lower; unique FP32 interval |
+
+## HE-FC-RATIO-RESIDUAL-TEMPLE — exact continuum unique-FP32 refinement (December 31 UTC)
+
+Fixed 179 directions, exact 766-monomial candidate, full continuum N/E/R and existing stronger pole; independent all exact groups and intervals nested. Primary width<=1e-7 NONWIN; both endpoints uniquely round to c039d69f and strict lower/upper gains. [Proof](research/certified-helium-FC-ratio-residual-Temple/README.md).
+
+| QMBL instance | Certified physical lower | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Atom/He_q0_s0_none | -2.903724507596305209 Ha | -2.903724507596305209 | HE-FC-RATIO-RESIDUAL-TEMPLE | ready; exact independently verified full continuum, unique FP32; primary width NONWIN |
+
+## LI-CC-ECP-32X-FINE-SCHUR — subnanohartree continuum precision, midpoint NONWIN (December 31 UTC)
+
+Exact full 198400 cells, scalar ccECP one active particle, both l0/l1 and higher angular channels, Neumann tail and fixed explicit upper. Independent FULL PASS, width3.41e-10 Ha, exceeds midpoint both sides, unique FP32 NONWIN. [Proof](research/certified-Li-ccECP-FP32-fine-Schur/README.md).
+
+| QMBL instance | Certified physical lower | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Atom/Li_q0_s1_none_ccecp | -0.196852840692 Ha | -0.196852840692 | LI-CC-ECP-32X-FINE-SCHUR | ready; independent exact full continuum all angular; width PASS, unique FP32 NONWIN |

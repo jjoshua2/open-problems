@@ -2,7 +2,7 @@
 item: X-Li-ccECP-FP32-fine-Schur
 agent: Dot / p12_localrepair_author
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T15:27Z
 branch: research-index
 index_commit: 2b90140322a8d72cd26ea57d512e467b130dcd9f
@@ -16,3 +16,5 @@ budget: 1CPU20min2GiB, fixed4096-cell proof/resource pilot, all thresholds/old r
 ---
 
 Design manifest1046debe9bb18bf6b8bbdacce463f8ab9bf886f439eac565518af7228337fac3 independent prospective mathematical/source PASS. No active literal Li ground overlap; prior radial nonwin and other ECP variants separate, no blind held cells. No candidate arithmetic before reservation.
+
+Independent FULL exact proof PASS: [-0.196852840692,-0.196852840351] Ha width3.41e-10; precision-width PASS but unique FP32 NONWIN straddles exact midpoint. Both endpoints improved. [Proof](../research/certified-Li-ccECP-FP32-fine-Schur/README.md).

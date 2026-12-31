@@ -1,0 +1,46 @@
+[
+  {
+    "instance": "HEG3D/bcc_27_P_27_0_0.2",
+    "N": 27,
+    "U_total_exact": "2386654433781/2000000000",
+    "U_per_e_exact": "795551477927/18000000000",
+    "U_trial_L_exact": "1491659021113/1250000000",
+    "registered_ground_L": "73036161/62500",
+    "ground_width_exact": "49497281781/2000000000",
+    "material_gain_per_e_rounded_control": "55421113/18000000000",
+    "trial_width_exact": "1/10000000000"
+  },
+  {
+    "instance": "HEG3D/bcc_27_P_27_0_0.5",
+    "N": 27,
+    "U_total_exact": "855329633681/5000000000",
+    "U_per_e_exact": "855329633681/135000000000",
+    "U_trial_L_exact": "1710659267361/10000000000",
+    "registered_ground_L": "20145807/125000",
+    "ground_width_exact": "49497353681/5000000000",
+    "material_gain_per_e_rounded_control": "332526677/270000000000",
+    "trial_width_exact": "1/10000000000"
+  },
+  {
+    "instance": "HEG3D/bcc_27_P_27_0_1",
+    "N": 27,
+    "U_total_exact": "21555502103/625000000",
+    "U_per_e_exact": "21555502103/16875000000",
+    "U_trial_L_exact": "344888033647/10000000000",
+    "registered_ground_L": "29539053/1000000",
+    "ground_width_exact": "1546796989/312500000",
+    "material_gain_per_e_rounded_control": "83131669/135000000000",
+    "trial_width_exact": "1/10000000000"
+  },
+  {
+    "instance": "HEG2D/square_42_P_21_21_0.5",
+    "N": 42,
+    "U_total_exact": "149407698127/5000000000",
+    "U_per_e_exact": "149407698127/210000000000",
+    "U_trial_L_exact": "298815396253/10000000000",
+    "registered_ground_L": "888993/100000",
+    "ground_width_exact": "104958048127/5000000000",
+    "material_gain_per_e_rounded_control": null,
+    "trial_width_exact": "1/10000000000"
+  }
+]

@@ -1,0 +1,13 @@
+Old 3100/6200 source-specific controls, all gates and exact q replay PASS
+PILOT_CELLS.tsv 4096 937262 b9a8b66fc38d58b5f95c22bb607887288d39de8fa9b88ad117cd428dbd918e6b
+PILOT_PIVOTS.tsv 4096 147452 9e0dc9246edd84db8a4408db7c498e7a8f88270aabbc8a77a26228b4139d79cf
+Fixed resource-only prefix exact omitted byte receipts PASS (not physical evidence)
+CELLS.tsv 198400 44916129 3a14ff78cc2bd1990e3702ea89857ef350911f9a0a18958947846cf103a6c2fc
+L1_PIVOTS.tsv 198400 7027195 923ae2d89fe2a0e17ac5496f998da3f0f8946ae9cac1242729132e555c788e9f
+FINAL_PIVOTS.tsv 198400 7027195 af89a4674f27437494d92338b001d273f66c1d792cdac913ff239a1661b4158d
+Frozen physical interval in 10^-12 Ha ticks -196852840692 -196852840351 width 341 exact midpoint -26421141/134217728
+ALL EXACT ARCHIVAL REPLAY PASS; unique binary32 MATERIAL NONWIN; no candidate regenerated
+
+real	1m24.365s
+user	1m21.162s
+sys	0m2.861s

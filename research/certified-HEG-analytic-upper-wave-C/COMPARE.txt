@@ -1,0 +1,5 @@
+HEG3D/bcc_27_P_27_0_0.2 exact ticks, native total/divisor, occupied transfer, bound and material PASS [11933272168904, 11933272168905]
+HEG3D/bcc_27_P_27_0_0.5 exact ticks, native total/divisor, occupied transfer, bound and material PASS [1710659267361, 1710659267362]
+HEG3D/bcc_27_P_27_0_1 exact ticks, native total/divisor, occupied transfer, bound and material PASS [344888033647, 344888033648]
+HEG2D/square_42_P_21_21_0.5 exact ticks, native total/divisor, occupied transfer, bound and material PASS [298815396253, 298815396254]
+All source IDs, grouped Ewald terms/tails, periods/normalization, exact interval and donor overlap: PASS

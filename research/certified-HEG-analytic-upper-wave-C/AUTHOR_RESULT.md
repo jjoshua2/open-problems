@@ -1,0 +1,16 @@
+# Author-side exact full continuum upper enclosures: four coverage PASS (independent final replay pending)
+
+Reservation feec4ed48e0efcf8dc7533148cc6beb2f0dc7de8, fresh audit280af974dfdd12c326449a8f672604a2613bae45ec016a69f09f872d73d15359. Exact prospective design d66bc4eb73c4fd96fc691a46cb9e282027b0875b464fbb5765ff4b9c3b4d68ae, prelock d385e920a1444d244a55fbe1e7d8b25320bd2b71de0050b1d35e8ff451b071f6. Candidate 35c58197808a52b312e4801ce6ba05e63654abef78a8da556b5db26fb2b5d7c7. Source pin official f98923b811e2e8b76bb8ffd1bcebd13217828984, raw bytes Git SHA1 plus SHA256 and live bytes match all four. No blind rs2 or other target sampled/read, no new fitting, no replacement.
+
+| Source | Rigorous total trial interval (Ha) | Total certified ground bracket width (Ha), using current registered L | Gain ≥ over BCC same T lexical shell (Ha/e) |
+|---|---:|---:|---:|
+| BCC27 27+0 Gamma rs=0.2 | [1193.3272168904,1193.3272168905] | 24.7486408905 | .00307895072518 |
+| BCC27 27+0 Gamma rs=0.5 | [171.0659267361,171.0659267362] | 9.8994707362 | .00123158029007 |
+| BCC27 27+0 Gamma rs=1 | [34.4888033647,34.4888033648] | 4.9497503648 | .00061579014503 |
+| square42 21+21 Gamma rs=0.5 | [29.8815396253,29.8815396254] | 20.9916096254 | not applicable |
+
+Exact total U are the right endpoints; not independently verified yet. Candidate true-state interval width exactly 1e−10 Ha at presentation ticks, while ground bracket wider due to pre-existing lower. Per-electron outward intervals separately in candidate.json. BCC material gain PASS each ≥1e−4 Ha/e (no nominal VMC record). Prior donor at rs10+ frozen quantum states not optimized; fixed candidate shell exact V=−3251/40, control −51103/630, T96, candidate total momentum (-11,-6,-3). 351 exact unordered pairs in each state; primitive reciprocal even-sum coordinate check. Square all21 spatial orbitals doubled, K136, 420 same-spin unordered pairs; historical .1 calibration [1777.051891968280,1777.051892004844] overlaps fresh trial interval, held-out .5 exact direct and density-dilated result overlap. Not a new .1 result.
+
+Fresh 80-digit outward interval arithmetic and Machin pi; Ewald direct 15,624 real +15,624 reciprocal BCC lattice terms, 624 square real terms duplicated by symmetry, exact rational grouping, erfc alternating series and Mills, positive reciprocal exp Taylor, bounded omitted lattice tails. Actual xi BCC≈−3.6392334495086436, square≈−3.900264920001956, prior archive overlap. Exact fractions and counters saved, no unguarded floats in proof. Mutation checks reject mismatched source geometry/twist/sector/density, wrong self and exchange factor. Both BCC and square total U ≥ actual current registered L. Source total dof N checked and neutral scaling sign included exactly once.
+
+Initial launcher /usr/bin/time missing, exited before numerical execution; log retained. Numerical candidate executed once using frozen code, 1CPU, 256 MiB AS cap, timeout 300s, 0.889s wall and 12,672KiB max RSS. Replay sha256sum -c PRELOCK.sha256 then python -B author.py in this directory (with equivalent resource guard). No external writes or submission; only four candidate upper coverage transfers. Ground exactness/phase/competitive improvement over Monte Carlo not established.

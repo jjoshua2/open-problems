@@ -3195,3 +3195,26 @@ Independently verified fixed physical trials, distinct exact instances. Broad ba
 | QDot2D/harmonic_20_O_10_10_w0.5 | 22682529507/200000000 | 22682529507/200000000 | Exact fixed full continuum HO Slater trial interval width<1e-9 total; independently matched | Fixed crude box envelope larger, no ground energy or record claim | [Proof](research/certified-QDot-HO-analytic-coverage-A1/RESULT.md) |
 | QDot2D/harmonic_40_O_20_20_w0.28 | 53572741279/200000000 | 53572741279/200000000 | Exact fixed full continuum HO Slater trial interval width<1e-9 total; independently matched | Fixed crude box envelope larger, no ground energy or record claim | [Proof](research/certified-QDot-HO-analytic-coverage-A1/RESULT.md) |
 | QDot2D/harmonic_90_O_45_45_w1 | 590269880163/250000000 | 590269880163/250000000 | Exact fixed full continuum HO Slater trial interval width<1e-9 total; independently matched | Fixed crude box envelope larger, no ground energy or record claim | [Proof](research/certified-QDot-HO-analytic-coverage-A1/RESULT.md) |
+
+## Wave C: four exact normalized continuum plane-wave upper enclosures (December 31 UTC)
+
+Fixed BCC27 shell-state transfers and square42 closed-shell HF calibration, independently exact Ewald tails; expectation interval width 1e−10 total Ha, ground brackets much wider. No nominal record, no new phase or ground exactness.
+
+| Actual instance | Physical upper | Storage total upper | Certificate | Comparator | Proof |
+|---|---:|---:|---|---|---|
+| HEG3D/bcc_27_P_27_0_0.2 | 795551477927/18000000000 Ha/e | 2386654433781/2000000000 Ha | Explicit normalized full continuum determinant; exact independently replayed interval width 1e−10 Ha total | Same-T lex shell strict gain ≥55421113/18000000000 Ha/e; current ground bracket width 24.7486408905 Ha; no nominal record | [Proof](research/certified-HEG-analytic-upper-wave-C/RESULT.md) |
+| HEG3D/bcc_27_P_27_0_0.5 | 855329633681/135000000000 Ha/e | 855329633681/5000000000 Ha | Explicit normalized full continuum determinant; exact independently replayed interval width 1e−10 Ha total | Same-T lex shell strict gain ≥332526677/270000000000 Ha/e; current ground bracket width 9.8994707362 Ha; no nominal record | [Proof](research/certified-HEG-analytic-upper-wave-C/RESULT.md) |
+| HEG3D/bcc_27_P_27_0_1 | 21555502103/16875000000 Ha/e | 21555502103/625000000 Ha | Explicit normalized full continuum determinant; exact independently replayed interval width 1e−10 Ha total | Same-T lex shell strict gain ≥83131669/135000000000 Ha/e; current ground bracket width 4.9497503648 Ha; no nominal record | [Proof](research/certified-HEG-analytic-upper-wave-C/RESULT.md) |
+| HEG2D/square_42_P_21_21_0.5 | 149407698127/210000000000 Ha/e | 149407698127/5000000000 Ha | Explicit normalized full continuum determinant; exact independently replayed interval width 1e−10 Ha total | Independent rs.1 historical HF calibration and same-state density dilation; ground bracket width 20.9916096254 Ha; coverage only | [Proof](research/certified-HEG-analytic-upper-wave-C/RESULT.md) |
+
+## Helium full continuum FC-ratio residual refinement (December 31 UTC)
+
+| Actual instance | Physical upper | Storage total upper | Certificate | Comparator | Proof |
+|---|---:|---:|---|---|---|
+| Atom/He_q0_s0_none | -2.903724366120261891 Ha | -2.903724366120261891 | Independently exact full continuum fixed rational trial, full residual Temple interval width1.41476043318e-7 Ha, unique FP32 | Both strict endpoints improved; primary 1e-7 width NONWIN; no official record or ground equality | [Proof](research/certified-helium-FC-ratio-residual-Temple/README.md) |
+
+## Li ccECP full continuum 32x refined radial trial (December 31 UTC)
+
+| Actual instance | Physical upper | Storage total upper | Certificate | Comparator | Proof |
+|---|---:|---:|---|---|---|---|
+| Atom/Li_q0_s1_none_ccecp | -0.196852840351 Ha | -0.196852840351 | Exact explicit full continuum PL Rayleigh and independently replayed Schur lower, width3.41e-10 Ha | Both endpoints improved, width1060.8x narrower; straddles binary32 midpoint; unique FP32 NONWIN | [Proof](research/certified-Li-ccECP-FP32-fine-Schur/README.md) |

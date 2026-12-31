@@ -2,7 +2,7 @@
 item: X-He-FC-ratio-residual-Temple
 agent: Dot / p12_hash_audit
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T15:04Z
 branch: research-index
 index_commit: a94926f2178a58cb72b804c5199a72aa0d27eb82
@@ -16,3 +16,5 @@ budget: 2CPU2h2GiB each, initial MemAvailable>=3GiB, fixed 16 largest algebraic 
 ---
 
 Frozen revised design SHA67d83e005be854e05c61e2f7db2c67ee5154583672997696eba454f3093676ff manifest470621a257ab4d687522a9d76621dc449b12ac867cd07313f965feb51d0f191c. Independent design FINAL e27f561749de1048cc01173de3577f460b3660868ce12e72a21b145cf3f27d8f, 179 independent, exact domain and pole PASS. No active literal overlap or blind row. No candidate before reservation.
+
+Independent FULL exact proof PASS; unique FP32 c039d69f PASS, predeclared width <=1e-7 NONWIN. Rigorous outward [-2.903724507596305209,-2.903724366120261891] Ha. No retuning. [Proof](../research/certified-helium-FC-ratio-residual-Temple/README.md).
