@@ -39,6 +39,10 @@ Crowded starts (train/starts.py, 252 walkers, 5,120 moves): 1 cluster at rs 5 an
 
 **Does 1 + x allow too few events in a large cell?** No. x is the sum over all pairs, so one factor 1 + x holds one joint motion in the whole cell. At 113 electrons, rs 5, x has mean -0.26 and spread 0.10 (64 samples), so the second order is about 2% of the term. Not worth a new term at this size.
 
-**Cost.** A full run with the first sampler takes 2.5 hours on 4 cores at 113 electrons, 15 to 25 minutes of it for the final checks. The one-electron sampler needs about 10 hours. It is running for rs 5; the result will be added here if it finishes before 2026-12-31 03:00 UTC.
+**Cost.** A full run with the first sampler takes 2.5 hours on 4 cores at 113 electrons, 15 to 25 minutes of it for the final checks. The one-electron sampler needs about 10 hours.
+
+**Second sampler at rs 5, not finished.** Stopped on 2026-12-31 at 00:27 UTC at M's wish after 53,248 of 65,536 samples (seed 7552): -143751.0 ± 1.7, error from the 128 chain means, no gates run. That is 1.8 combined errors above the first run. It is not in the entry. The finished blocks are saved, so the run can go on.
+
+**Forecast, not tested by training.** The sums over neighbours in this form end at 4.06 rs (half the period of 21 electrons), against 9.4 rs of room at 113 electrons. On 2,048 samples at rs 5 (train/scope.py, own numbers projected out), first moves of the full range would gain 13.7 uHa per electron (0.6 of it noise), last-round ones 8.8 (0.7), and 24 more shells of density waves in U and the first move 13.1 (2.0). The gains overlap. The waves need no new code. Training with 27 shells was stopped after 4 steps, no result.
 
 **Decision.** Both cells go in as new entries. #464 and #446 stay open.
