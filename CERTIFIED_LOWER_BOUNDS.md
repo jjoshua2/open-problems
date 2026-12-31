@@ -9455,3 +9455,11 @@ Full 39 inherited exact PSD cuts and independent full frozen trial moments, Temp
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
 | J1J2/square_16_P_0.25 | -1191780532866315815939311/1983146027661828167482912 J/site | -2383561065732631631878622/61973313364432130233841 | J1J2-P16-J025-TRIPLET-PRECISION | ready; independently exact finite unrestricted ground lower |
+
+## J1J2-P16-J05-SINGLET-PRECISION — exact ground precision, first mixed (December 31 UTC)
+
+Full39 inherited exact PSD, actual serialized matrices, independent literal exact frozen trial moments and reducing-sector Temple. Ground width2e−15J, unique binary32; first and gap strict improvement but material NONWIN. QMBL Pauli total4×physical. [Proof](research/certified-J1J2-P16-j05-singlet-precision/RESULT.md).
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| J1J2/square_16_P_0.5 | -322562661160175777629937/610197369276428832314156 J/site | -5161002578562812442078992/152549342319107208078539 | J1J2-P16-J05-SINGLET-PRECISION | ready; independently exact finite unrestricted ground lower |

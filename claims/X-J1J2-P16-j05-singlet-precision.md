@@ -2,7 +2,7 @@
 item: X-J1J2-P16-j05-singlet-precision
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T02:49Z
 branch: research-index
 index_commit: be2dea70443e336f79c9346a9ff144a3ee4fe3be
@@ -16,3 +16,5 @@ budget: 2CPU15min1.5GiB, A-L0 m107 and C2-10 m460 complete fixed weighted replay
 ---
 
 Frozen design9de245e26cb8048a7bdc9c239db34db7552feb13c3a04a1d5f0481535ff99b0a, independent PASS c1ad517f65233aa63f39b1466344dc3922e5177f74c6a91ab0acd35fbe9947cc. Actual preclaim be2dea70443e336f79c9346a9ff144a3ee4fe3be audit f54c92762cbf2cfaa2de128606a61b38a9b419cdbe1b7610d402f592c789125c clean/no target overlap. No external edit.
+
+Independent exact proof PASS: ground width2e−15 and uniquely binary32, B/gap strict improvement but material NONWIN. [Proof](../research/certified-J1J2-P16-j05-singlet-precision/RESULT.md). No new spin identity, no external edit.

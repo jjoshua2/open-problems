@@ -1604,3 +1604,7 @@ For the same unshifted 4×4 periodic spinless nearest-neighbor Hamiltonian at t=
 ## Actual J1J2 P16 j=.25 first-triplet spectroscopy precision (December 31 UTC)
 
 Prior unique S0 A1 k0 ground and first unique spatial S1 A1 k=(π,π) triplet multiplicity3 preserved. Exact frozen q moments and all39 inherited PSD cuts replay, E0 [−9.615272027316724,−9.615272027316180] J, E1 [−8.988889042884812,−8.988889042884502] J, **first gap [.626382984431368,.626382984432222] J**, widths5.44e−13/3.10e−13/8.54e−13, unique binary32 each. No refit, new state identity, TDL phase or official record. [Independent proof](research/certified-J1J2-P16-j025-triplet-precision/RESULT.md).
+
+## Actual J1J2 P16 j=.5 ground precision and first singlet refinement (December 31 UTC)
+
+Prior unique S0 A1 k0 ground and S0 B1 k0 first preserved. E0 [−8.457923351394848,−8.457923351394846] J, width2e−15, unique FP32. E1[−8.141122166858154,−8.138985587437899] J and **gap [.316801184536692,.318937763956949] J** widths.002136579420255/.002136579420257 (strict improvement, paired precision NONWIN). All39 exact PSD actual Q/M/R serialized and independently checked, full exact moments. No new trial, state identity, unique FP64, phase/TDL or official record. [Independent proof](research/certified-J1J2-P16-j05-singlet-precision/RESULT.md).

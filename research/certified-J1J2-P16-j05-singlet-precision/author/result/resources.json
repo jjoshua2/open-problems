@@ -1,0 +1,24 @@
+{
+  "stage": [
+    {
+      "name": "replay",
+      "elapsed": 1.9204206050053472,
+      "rc": 0
+    },
+    {
+      "name": "moments",
+      "elapsed": 1.6140949379914673,
+      "rc": 0
+    },
+    {
+      "name": "finish",
+      "elapsed": 0.1009714540123241,
+      "rc": 0
+    }
+  ],
+  "elapsed_total": 246.87396907806396,
+  "peak_rss_kib": 148232,
+  "min_host_available_kib": 3921240,
+  "user": 4.038254,
+  "sys": 0.659972
+}

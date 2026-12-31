@@ -1,0 +1,1 @@
+Restored all manifests, 59 immutable original Git-blob receipts, 39 exact PSD replay receipts and 117 complete actual Q/M/R arrays, 22,111,540 exact bytes, full q/Hq and moment evidence. No numerical replay.

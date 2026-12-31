@@ -1,0 +1,6 @@
+A all12870 full q,Hq rows, rational mean/variance/Temple, ticks and binary32 match
+B all12870 full q,Hq rows, rational mean/variance/Temple, ticks and binary32 match
+gap exact Temple raw endpoints give one-tick tighter upper than author subtraction of outward endpoints; both rigorous, same nonunique FP32
+conservative author gap ticks [316801184536692, 318937763956949] peer direct rational gap ticks [316801184536692, 318937763956948]
+exact cross overlap and H matrix element zero; global primary/stretch NONWIN match
+all39 old exact PSD replay receipts identical; actual serialized Q/M/R independently exact
