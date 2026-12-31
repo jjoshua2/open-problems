@@ -1,0 +1,42 @@
+{
+  "seeds": [
+    2298129541,
+    1115120594
+  ],
+  "instance_id": "Atom/C_q0_s2_none_ecepp",
+  "inputs": [
+    "--state",
+    "jax:state.py:build",
+    "--params",
+    "p.npz"
+  ],
+  "provenance": {
+    "instance_sha256": "edb45033f3965e77d23ec10c34efcdc6a022d1128bb8fd3b045d646df5bbaadf",
+    "verifier_sha256": "a8741d81e74273fcdfb08912da5c70af7fc0dbc407bc32fd6add6403b2727e7a",
+    "verifier_commit": "79d922d822d0a49150237bd85ec1892a590a1768",
+    "dependencies": {
+      "python": "3.13.18",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "netket": "3.23.0",
+      "jax": "0.8.3",
+      "jaxlib": "0.8.3",
+      "flax": "0.12.6",
+      "h5py": "3.16.0"
+    },
+    "plain": false,
+    "framework": "jax",
+    "entry_point": "build",
+    "state_file_sha256": "9bae7b052a2eabe71467f4f4a3ecf434f066b9ca552d4851c536b4f94feff93c",
+    "checkpoint_sha256": "a05cbfe44af9528d9e96611e2be0c8c5c554868ade05d6ca767cbfc59c602a3a",
+    "kernel_sha256": null,
+    "refresh": false,
+    "spin_burn": null,
+    "spin_chains": null
+  },
+  "instance_file": "/root/w/frozen3/instances/Atom/C_q0_s2_none_ecepp.json",
+  "reference_file": null,
+  "reference_sha256": null,
+  "mode": "research",
+  "max_hours": 6.0
+}

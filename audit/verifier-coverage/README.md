@@ -8,13 +8,13 @@ this page is an official measurement. QMBL accepts an entry of a new kind only w
 |---|---:|---:|---|---|
 | Quantum dots (`QDot2D`) | 80 | 80 | research verifier 2.8.0 | nothing |
 | `Holstein` | 29 | 29 | draft [#37](https://github.com/jjoshua2/verifier/pull/37) | nothing |
-| `HubbardHolstein` | 43 | 43 | #37 | nothing. A 32-site pair is running |
+| `HubbardHolstein` | 43 | 43 | #37 | nothing. A 32-site pair passes |
 | `BoseHubbard` | 8 | 8 | #37 | nothing |
-| Atoms and molecules, all electrons, no basis | 286 | 286 | draft [#38](https://github.com/jjoshua2/verifier/pull/38) | a full pair on a heavy atom. Helium passes one |
-| Hydrogen solids (`Solid`) | 11 | 11 | draft [#39](https://github.com/jjoshua2/verifier/pull/39) | a full pair of a good state |
+| Atoms and molecules, all electrons, no basis | 286 | 286 | draft [#38](https://github.com/jjoshua2/verifier/pull/38) | a full pair on a heavy atom. Helium passes one, and an argon determinant passes shorter runs of both samplers |
+| Hydrogen solids (`Solid`) | 11 | 11 | draft [#39](https://github.com/jjoshua2/verifier/pull/39) | a full pair of a correlated state. A 16-atom determinant passes one |
 | Spin chains of 100 sites, 24-site Hubbard chain, 576-site kagome, 144-site triangular cylinder | 8 | 8 | draft [#40](https://github.com/jjoshua2/verifier/pull/40) | the row of the cylinder does not say how its ends are cut. Zigzag ends are assumed |
 | Atoms and molecules in a Gaussian basis | 30 | 30 | draft [#41](https://github.com/jjoshua2/verifier/pull/41) | a full pair of a sampled state on many orbitals |
-| Atoms and molecules with a pseudopotential | 146 | 146 | draft [#42](https://github.com/jjoshua2/verifier/pull/42) | a full pair. 14 rows include core polarization |
+| Atoms and molecules with a pseudopotential | 146 | 146 | draft [#42](https://github.com/jjoshua2/verifier/pull/42) | a full pair of a correlated state. Determinants of carbon and water pass one. 14 rows include core polarization |
 | Hydrogen chains in a large basis | 52 | 52 | draft [#43](https://github.com/jjoshua2/verifier/pull/43) | the largest, 50 atoms in cc-pV5Z, needs 4 to 6 hours on 4 cores for each set of orbitals, once |
 
 **Sum:** all 693 rows are accepted by the branches. They merge in the order #37 to #43. Research evidence, not official.

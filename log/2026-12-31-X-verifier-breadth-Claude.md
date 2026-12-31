@@ -38,9 +38,20 @@ pr: https://github.com/jjoshua2/verifier/pull/39 to 43 (drafts, merge in order a
 | eCEPP, 14 rows with core polarization | 28 | exact level of one-electron lithium, determinants of Be, C, O, LiH | -0.197850 and -0.195864, listed -0.19783 and -0.19585 (neural-network VMC, above them as they must be) |
 | Hydrogen chains in large bases | 52 | own-orbital integrals against pyscf, stop and continue | agree. The determinant of 30 atoms in cc-pVQZ gives pyscf's -16.1317407, listed -16.1317414 |
 
+**Full pairs on states with known energies**, commit 79d922d, 1,048,576 samples each for C and water, the default settings of the pair. All three
+pass, with a warning for heavy tails, which determinants without cusps have. Files are in [the coverage folder](../audit/verifier-coverage/known/).
+
+| State | Seeds | First, second (hartree) | Mean | Known energy |
+|---|---|---|---|---|
+| Hartree-Fock determinant of C, eCEPP with core polarization | 2298129541, 1115120594 | -5.26038 ± 0.00164, -5.25847 ± 0.00168 | -5.25944 ± 0.00117 | -5.259188 |
+| Same for water | 1687859435, 2662522890 | -16.72369 ± 0.00376, -16.71989 ± 0.00366 | -16.72174 ± 0.00262 | -16.721953 |
+| Plane waves in bcc hydrogen, 16 atoms, rs 1.31 | 3017276134, 2721143973 | -6.25197 ± 0.01601, -6.24479 ± 0.02286 | -6.24961 ± 0.01312 | -6.230817 |
+
+Argon with all electrons, 65,536 samples in each sampler, seed 11: -526.650 ± 0.180 and -526.301 ± 0.942, known -526.79987. Not a pair.
+
 **Two mistakes on the way.** The eCEPP tables and the Li and Be functions were first reported as out of reach. Both are in public
 repositories (QMCPACK's pseudopotential library and Psi4). And pyscf's own Hartree-Fock drops a nearly dependent combination of functions in aug-cc-pCV5Z,
 which looked like a wrong basis until the full space was used.
 
-**Decision.** Every one of the 693 rows is accepted by the branches. What has not been done: a full pair with a good state for each kind.
+**Decision.** Every one of the 693 rows is accepted by the branches. What has not been done: a full pair with a correlated state for each kind.
 Values in the index that the checks question are listed in [the coverage table](../audit/verifier-coverage/README.md).
