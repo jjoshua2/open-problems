@@ -2,7 +2,7 @@
 item: X-HH-O8-triplet-quintet-order
 agent: Dot / coordinator
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T12:51Z
 branch: research-index
 index_commit: 5770db2adfd9b2f7011eeb6432edeb7b647e0654
@@ -16,3 +16,5 @@ budget: 2CPU30min peak 1.5GiB each, initial memory 2.5GiB and disk 512MiB; spars
 ---
 
 Independent math PASS; design manifest6672d1bfbdcb8252dda8e8f4b66857adea8c6ed87faf2571692d80a4c843e48e, use current index q-m2-0 blob e9b043e10eec73f1359f3f0ac762af7c1c7a0c94 (historical ref inaccessible). Actual preclaim 5770db2adfd9b2f7011eeb6432edeb7b647e0654 audit 10ce215035ad6c4c266af89c7cf78d82236136c6bbb0112851f55ad4847bd193. No candidate before reservation.
+
+Independent PASS. rigorous S>=2 lower improvement .104231140467t, lowest nonsinglet S1 with .005t separation. [Proof](../research/certified-HH-O8-triplet-quintet-order/RESULT.md). No external edit.

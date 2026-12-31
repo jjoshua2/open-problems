@@ -1,0 +1,2 @@
+PASS [250, 750, 810] W, H coefficients, O coefficients; all 25 leaf raw receipts and 56 mixed coefficients, all 167 nodes, every beta0 W/H versus prior; wrap, total, gain, per-site and thresholds.
+peer frozen SHA 7844fec95289c4d0329b6f9d972f42795d6adb35279bd2ea7762a376997e29ce CAR 25600 gain ticks 763180896329 per_site_ticks -6102130185548

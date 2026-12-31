@@ -1924,3 +1924,7 @@ P12 J31 adds the two exact failed outside labels of the prior J29. One fixed exa
 ## Repulsive particle-removal inequality avoids unnecessary eigensolve (December 31 UTC; retrospective)
 
 A stronger exact all-μ exclusion for N7/N9 follows from prior exact N6 lower and N4/N8 uppers; margin 0.181490041625234t. Proposed numerical factorization not run. [Proof](research/certified-tV-P16-V10-N7-N9-Hall-Post/RESULT.md).
+
+## Partial phonon relaxation and finite magnetic ordering (December 31 UTC)
+
+AP504 same a,q,balanced tree with fixed beta2/5 half phonon shift improves rigorous full oscillator U by .763180896329t. Exact 81 mixed overlaps and AP wrap, no retuning. [Proof](research/certified-HH-AP504-dressed-seam/RESULT.md). HH O8 direct strict exact full Mz2 row positivity certifies lowest nonsinglet spin1, separated from higher spin by ≥.005t. No local repair or claim full first excitation. [Proof](research/certified-HH-O8-triplet-quintet-order/RESULT.md).

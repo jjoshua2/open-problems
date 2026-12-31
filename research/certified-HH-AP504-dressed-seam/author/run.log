@@ -1,0 +1,54 @@
+DESIGN.md: OK
+inputs/AUTHOR.sha256: OK
+inputs/PRIOR-BLOBS.txt: OK
+inputs/block-contractions.json: OK
+inputs/controls.json: OK
+inputs/fulltree.py: OK
+inputs/global-car.json: OK
+inputs/hierarchical-result.json: OK
+inputs/peer_result.json: OK
+inputs/prior/INDEPENDENT_SUBSPACE_AUDIT.md: OK
+inputs/prior/README.md: OK
+inputs/prior/SUBSPACE.md: OK
+inputs/prior/assemble.py: OK
+inputs/prior/certify_seam.py: OK
+inputs/prior/independent_subspace.py: OK
+inputs/prior/official1.json: OK
+inputs/prior/old_corrected_result.json: OK
+inputs/prior/seam_results.json: OK
+inputs/prior/subspace_results.json: OK
+inputs/prior/witness1.part: OK
+inputs/prior/witness2.part: OK
+inputs/prior/witness3.part: OK
+inputs/prior/witness4.part: OK
+inputs/prior/witness5.part: OK
+inputs/q.bin: OK
+inputs/rational-tables.json: OK
+inputs/result.json: OK
+inputs/tree.json: OK
+leaf bare complete
+leaf 0,0,-1 complete
+leaf 0,0,1 complete
+leaf 0,1,-1 complete
+leaf 0,1,1 complete
+leaf 1,0,-1 complete
+leaf 1,0,1 complete
+leaf 1,1,-1 complete
+leaf 1,1,1 complete
+leaf 0,0,-1;1,0,-1 complete
+leaf 0,0,-1;1,0,1 complete
+leaf 0,0,-1;1,1,-1 complete
+leaf 0,0,-1;1,1,1 complete
+leaf 0,0,1;1,0,-1 complete
+leaf 0,0,1;1,0,1 complete
+leaf 0,0,1;1,1,-1 complete
+leaf 0,0,1;1,1,1 complete
+leaf 0,1,-1;1,0,-1 complete
+leaf 0,1,-1;1,0,1 complete
+leaf 0,1,-1;1,1,-1 complete
+leaf 0,1,-1;1,1,1 complete
+leaf 0,1,1;1,0,-1 complete
+leaf 0,1,1;1,0,1 complete
+leaf 0,1,1;1,1,-1 complete
+leaf 0,1,1;1,1,1 complete
+directed -61509472270333/20000000000 -3075473613516649/1000000000000 gain 763180896329/1000000000000

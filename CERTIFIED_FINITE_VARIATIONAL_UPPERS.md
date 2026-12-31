@@ -3100,3 +3100,11 @@ All 83 ordinary seams and rigorous true AP wrap included; physical oscillator Ra
 | Actual QMBL instance | Certified physical upper per site | QMBL storage total upper | Method and scope | Proof |
 |---|---:|---:|---|---|
 | HubbardHolstein/chain_504_A_e504_U1_w5_g4 | −3050307968869/500000000000 (−6.100615937738) | −3074.710432620320 | Exact full tree, 252+252, full coherent oscillator | [Independent proof](research/certified-HH-AP504-fulltree-upper/RESULT.md) |
+
+## HH AP504 fixed half-relaxed dressed seam response (December 31 UTC)
+
+Full physical oscillator Weyl overlaps, all 83 ordinary seams and AP wrap. Upper improves .763180896329t, material PASS/stretch NONWIN, no ground equality.
+
+| Actual QMBL instance | Certified physical upper per site | QMBL storage total upper | Method and scope | Proof |
+|---|---:|---:|---|---|
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | −1525532546387/250000000000 (−6.102130185548) | −3075.473613516649 | Fixed beta2/5 a429/5000 physical full tree | [Independent proof](research/certified-HH-AP504-dressed-seam/RESULT.md) |

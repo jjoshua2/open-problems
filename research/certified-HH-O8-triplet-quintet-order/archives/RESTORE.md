@@ -1,0 +1,1 @@
+Concatenate O8-author.part* in numeric order; gzip SHA256 886dd70751aa350bdf2213b596f31eeb946c9e9c73c9180a4bd01086b767aebb. Extract into separate directory, verify FINAL.sha256. Local extraction and verification passed. Independent replay was read-only; the reported precomparison hash and full match transcript are separately recorded.

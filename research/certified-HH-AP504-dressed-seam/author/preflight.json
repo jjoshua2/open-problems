@@ -1,0 +1,23 @@
+{
+  "first_heavy": {
+    "coefficient_int": 179344968448032379695226,
+    "context": [
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        1,
+        0,
+        1
+      ]
+    ],
+    "denominator": 450359963060886682812500,
+    "mismatch": 3,
+    "nonzero_pairs": 144000,
+    "seconds": 0.05190855000000738
+  },
+  "forecast_seconds": 127.67282808800064,
+  "remaining_mixed": 55
+}

@@ -1636,3 +1636,7 @@ Single fixed J31 rational repair includes prior two failed outside neighbors, al
 ## Actual t–V P16 V10 auxiliary N7/N9 (retrospective December 31 UTC)
 
 Repulsive Hall–Post particle-removal bound and exact prior N6 lower imply L7=−12708144737603/6000000000000t, stronger than unrun proposed −2.25t. Convex N4/N8 chord and exact particle-hole identity exclude N7,N9 as grand-canonical ground sectors for **all real μ** by at least 217788049950281/1200000000000000t ≈0.181490041625234t. Independent PASS, no new eigensolve, direct charge jump or official fixed-N5 score. [Proof](research/certified-tV-P16-V10-N7-N9-Hall-Post/RESULT.md).
+
+## Actual HH O8 U8: lowest nonsinglet excitation is spin 1 (December 31 UTC)
+
+Exact full oscillator Mz2 positivity and tail, fixed pure triplet comparison: S>=2 L−10.068526140711t, U(S1)−10.073526140711t, separation≥.005t. Direct all560560 exact rows independently passed; no local repair or first global excitation/unique triplet/phase claim. [Proof](research/certified-HH-O8-triplet-quintet-order/RESULT.md).

@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "mode": "direct_no_local_repair",
+  "target": -10068526140711,
+  "rows": 560560,
+  "minimum": "989569454863756000000000000",
+  "arg": 188824,
+  "qSHA": "d3d152c725df0daf685ddd4533ec140e88b982a5ba2118209053cc3ea9cd7f6a",
+  "rowsSHA": "4a675d70cf86970f94eca73b710bc17f6e908eae719d31c0784e43d8ed476789",
+  "elapsed": 4.281301714000165
+}
