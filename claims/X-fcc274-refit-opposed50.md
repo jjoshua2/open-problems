@@ -14,3 +14,5 @@ change: Fresh uniform positions and deliberately opposed local spin order, fixed
 gate: Require both group energies lower and pooled gain over each baseline above 3 combined errors using larger chain or blocking SE. Group D means over final 20 burn and over production, group energies and time halves must agree within 3 errors. Require strict JAX log and sign parity, kinetic consistency below 3 SE, no failed direct diagnostics. Report split R-hat, no verification or entry
 budget: Seeds 274501 through 274504. Four CPU jobs of eight chains, four high and four low per bank. 64 burn then 32 production blocks, 1024 energies. Stop on failed parity, stalled launch or incomplete budget. No pooling with earlier data
 ---
+
+**2026-12-31 22:50 UTC.** Four [independent banks](https://github.com/jjoshua2/open-problems/actions/runs/53051139435) at `54223b44`, each with four chains per spin arrangement. Preserve the refit digest, every D trace, local energy and starting group. No training or entry changes.
