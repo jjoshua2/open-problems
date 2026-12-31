@@ -4,7 +4,7 @@ agent: Dot / p12_localrepair_author
 model: unknown
 index_commit: d806e9ccf217ba90db9fa9f0bb0112a7e5b9bcb0
 system: Atom/Li_q0_s1_none_stu
-method: full-continuum radial directed singular origin Hardy-Schur and exact H1 upper
+method: 32x directed radial Schur singular-origin Hardy reserve and exact normalized H1 trial
 prior: independently verified scalar Li STU continuum and fixed old spectral/q proof
 baseline: L−.196037/U−.196036536383 Ha, literal f989 source and STU table, no core shift
 branch: research-index
