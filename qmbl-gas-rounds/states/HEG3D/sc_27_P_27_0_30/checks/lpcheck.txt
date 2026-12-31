@@ -1,0 +1,1 @@
+s27p30 walkers 2.4e-12 random median 9.1e-13 largest 3.3e-11 log psi walkers 15, random -73 to -8
