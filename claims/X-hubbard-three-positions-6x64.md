@@ -17,4 +17,6 @@ budget: about 34 hours on 4 cores for the pair, in parts between pauses
 
 **Overlap check.** [X-hubbard-three-positions](X-hubbard-three-positions.md) is done and left 6x64 free. No open claim names this cell.
 
-**Progress.** Dec 30: a killed 6x16 run resumed with an identical card ([log](../log/2026-12-30-X-hubbard-three-positions-6x64-CLAUDE.md)). The 6x64 pair started at 22:13 UTC on research-stable 2.10.0 (986670bb). The burn-in of the first run took 74.4 min and is saved. The pair stops at 00:01 UTC on Dec 31 for the weekly usage reset and goes on at the next restart, with the same command and directory. Please don't start a second pair of this state.
+**Progress.** Dec 30: killed 6x16 runs of both samplers resumed with identical cards ([log](../log/2026-12-30-X-hubbard-three-positions-6x64-CLAUDE.md)). The 6x64 pair started at 22:13 UTC on research-stable 2.10.0 (986670bb).
+
+**Paused** Dec 31, 01:29 UTC, for the weekly usage reset: burn-in and 14,336 of 131,072 samples of the first run are saved. It goes on at the next restart, with the same command and directory, about 34 more hours. Please don't start a second pair of this state.
