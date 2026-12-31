@@ -26,3 +26,18 @@ The [runner](repeat33.sh) exports tracked code and the four locked coefficient f
 **Physics.** Measure the same first-star power and triangular triplet excess at a third commensurate shape, with both twists retained. The 64 geometry contains a rotation relating 10 to 11. The 128 shape lacks it. Keep the free determinant as an explicit null model. A separate equal-cost comparison of two same-size fits with a pooled 64/128 fit would isolate whether the shared improvement came from more independent training or from transfer.
 
 **Square 21.** The candidate to check is starFine SHA-256 193d1f0d387e5b1ba73b937079a018dc884f03dfda02180802d457b30d2b4125 with the packaged x64 [state and independent checks](https://github.com/jjoshua2/open-problems/blob/31d4600881b5ef5d512330440ea70348eb3fd8ae/research/heg-periodic-fields/finepairs/memory.md). Revisit the high-influence bridge points on both states before funding another verifier comparison. Each new plain pair took about 3 h 20 min on the four allocated CPU cores, about six core hours and up to 2.13 GB peak. Do not push to #657.
+
+## Split checks on the longer runs
+
+The [repeat audit](audit_repeat.py) checks eight complete crystal chains before splitting each into two equal halves. The original [short-run checker](splitsC.py) remains frozen for the published 1024-step cards. In a long export the runner now runs the synthetic check before building and writes both directC1?split.json files after sampling. The audit verifies the input hash and metadata, all 512-step block errors and all start and time contrasts for E, T, V, kinetic balance and Bragg power. It also saves each start group's time contrast and the full deletion ranges. Use the original flag list on each direct card. Verification means the arithmetic agrees. It does not clear mixing warnings.
+
+From the research root in the [original environment](replay.md), run the following. The first command needs no private observations. The second needs the two original short banks.
+
+```bash
+source flex24/env.sh
+export PYTHONPATH=dilation33:range12:$PYTHONPATH
+run_heg dilation33/audit_repeat.py fixture
+run_heg dilation33/audit_repeat.py historical
+```
+
+At launch index f7512d375f4598e1f9dfced7dd914e327d0c8084 the signed fixture gave half energies 5.5 and .5, with every deletion yielding 5 for their difference. All three truncations were rejected. A separate deterministic perturbation exercised the full 4096-step writer in a temporary directory. Both original banks recovered the published numerical split records exactly, including the C11 warnings. Combined elapsed .38 seconds, peak 61700 KiB. No long production data were generated.

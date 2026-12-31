@@ -60,11 +60,12 @@ for f in (*data.glob('carry*.json'),*data.glob('local*.json'),*stored.glob('*.js
     assert set(seeds).isdisjoint([c.get('seed'),c.get('shift')])
 print('Seeds including smoke and shift',seeds)
 SETUP
-sha256sum dilation33/{fresh128,freshC}.py dilation33/data/fit*json > new-inputs.sha256
+sha256sum dilation33/{fresh128,freshC,splitsC,audit_repeat}.py dilation33/data/fit*json > new-inputs.sha256
 if [[ $action == prepare ]]; then exit 0; fi
 # The shared request has now been refreshed. These are native research jobs.
 source flex24/env.sh
 export PYTHONPATH=dilation33:range12:$PYTHONPATH
+run_heg dilation33/audit_repeat.py fixture
 bash dilation33/run.sh build
 for trial in fresh128 freshC; do
     for stage in smoke sample reduce; do
@@ -73,4 +74,6 @@ for trial in fresh128 freshC; do
         sha256sum dilation33/data/"${trial/freshC/directC}"*.json > "$trial-$stage.sha256"
     done
 done
+sha256sum --quiet -c new-inputs.sha256
+run_heg dilation33/audit_repeat.py repeat
 sha256sum dilation33/data/{fresh,directC}*.json > new-results.sha256
