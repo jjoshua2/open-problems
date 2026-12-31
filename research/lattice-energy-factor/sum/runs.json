@@ -122,13 +122,6 @@
     "forecast": "in its prepare file",
     "cards": null
    },
-   "v192fitted": {
-    "sites": 192,
-    "system": "pyrochlore 192",
-    "files": "96_v192_fitted_*.npz",
-    "forecast": "in its prepare file",
-    "cards": null
-   },
    "s216fitted": {
     "sites": 216,
     "system": "shuriken 216",
@@ -153,5 +146,17 @@
  "52867224335": {
   "what": "verifier, second sampler, four cells",
   "cells": {}
+ },
+ "52869680476": {
+  "what": "long refit of pyrochlore 192, then sampling",
+  "cells": {
+   "v192fitted": {
+    "sites": 192,
+    "system": "pyrochlore 192",
+    "files": "96_v192_fitted_*.npz",
+    "forecast": "in its prepare file",
+    "cards": null
+   }
+  }
  }
 }

@@ -58,6 +58,7 @@ All runs of 2026-12-30, none needs attention:
 | 52859811380 | `s96all`, sampling and the verifier's second sampler | `copies_s96all_<seed>`, `score_2` |
 | 52862711255 | `s96fit`, the same | `copies_s96fit_<seed>`, `score_2` |
 | 52861085120 | long refits of `s96all`, `v192`, `s216`, then sampling | `prepare_<cell>_fitted`, `sample_<cell>_fitted_<seed>` |
+| 52869680476 | the refit of `v192`, which crashed in 52861085120 | as above |
 | 52867224329 | `ss12`, Shastry-Sutherland 12x12 | `copies_ss12_<seed>` |
 | 52867224335 | verifier's second sampler: `ss12`, `ss16`, `v192`, `s216` | `score2_<name>` |
 
