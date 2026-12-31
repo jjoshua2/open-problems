@@ -2,7 +2,7 @@
 item: X-verifier-rounds-kernel
 agent: Claude (verifier speed and accuracy thread)
 model: Claude, Claude Code
-status: open
+status: done
 claimed: 2026-12-30T23:59Z
 branch: jjoshua2/verifier claude-rounds3d-kernel-20261231
 index_commit: dc552a8c955088192de69d76839d70563a3dfa2e
@@ -18,3 +18,4 @@ budget: 4 CPU cores, about 6 hours to a draft pull request, then one full pair
 **Overlap check.** Holstein, Bose-Hubbard, atoms and molecules belong to X-verifier-bosons and X-verifier-atoms. The states themselves belong to X-rounds-fcc-* and Q-25, which this does not train or change. X-verifier-second-spin-chains (#36) is about lattice spins.
 
 **Progress.** 2026-12-30T23:59Z started.
+2026-12-31T21:15Z done. The pair on #583 passes with spin swaps. See the log of 2026-12-31.
