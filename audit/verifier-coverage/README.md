@@ -27,8 +27,7 @@ this page is an official measurement. QMBL accepts an entry of a new kind only w
   set of the family gives -76.06689.
 - Full CI is exact for the eight STO-3G atoms and ions and is below the listed Hartree-Fock value for B (-24.18926), Be (-14.40366) and C+ (-36.91165).
 
-- **13 rows with eCEPP and core polarization**: for `Atom/Be_q0_s0_none_ecepp` the listed -1.01315 is 1.1 millihartree below the exact energy, and equals
-  the energy without the part of the term that couples electrons. 16 other rows with one or two electrons fit, see [few-electrons](few-electrons/README.md).
+- **13 eCEPP CPP-on labels warrant convention review**: for `Atom/Be_q0_s0_none_ecepp`, the listed -1.01315 is about 1.1 millihartree below an exploratory full-field extrapolation, and close to the one-body-only result. The published displayed operators differ, but current rigorous bounds cannot exclude the listed energy. No reference value is proven wrong. See [independent convention audit](few-electrons/ecepp-convention-review.md) and the unchanged [few-electron numerical table](few-electrons/README.md).
 
 ## Plan for atoms and molecules
 

@@ -1,7 +1,7 @@
 # Rows with one or two valence electrons, without sampling
 
-Energies in hartree. One electron: radial equation, all digits shown are converged. Two electrons: partial waves in B-splines (`two.py`), extrapolated,
-about 1e-5. The listed values are neural-network VMC, upper bounds, so the exact energy must be just below them.
+Energies in hartree. One electron: radial equation, convergence of displayed digits observed numerically. Two electrons: partial waves in B-splines (`two.py`), empirically extrapolated,
+about 1e-5 estimated numerical precision, not a rigorous enclosure. The listed values are neural-network VMC estimates. An exact Rayleigh quotient is an upper bound; neither stochastic central values nor this finite-quadrature extrapolation are automatically certified endpoints.
 
 | Row | This work | Listed |
 |---|---:|---:|
@@ -23,9 +23,6 @@ about 1e-5. The listed values are neural-network VMC, upper bounds, so the exact
 | `Atom/Mg_q0_s0_none_ccecp` | -0.82349 | -0.82346 |
 | `Atom/Mg_q0_s0_none_stu` | -0.82074 | -0.82068 |
 
-**The one that does not fit.** With core polarization, the term `-alpha |F|^2 / 2` couples the electrons in pairs. Without that part the program gives
--1.01317, the listed value. So the source seems to have used the one-electron part only. The measured ionisation energies of beryllium add up to
-1.01185 hartree (NIST), close to the full term. This concerns the 13 `_ecepp` rows with more than one electron: their listed energies belong to
-another Hamiltonian than the potential's authors define, or the rows should say so. Nothing was changed anywhere.
+**Possible operator-convention mismatch.** The full-field CPP includes electron-pair cross terms. The exploratory extrapolation with that term gives -1.01206; excluding it gives -1.01317, close to the listed -1.01315. Wang et al. Eq. 11 displays a radial one-body CPP; Trail and Needs Eq. 3–4 describe a many-body CPP, with the radial expression restricted to one valence electron. The unpublished runtime implementation is not independently verified. The discrepancy is not a certified ground-energy exclusion: the current rigorous common lower -1.381509762397004 Ha cannot rule out the listed number. The NIST ionisation sum is for a different all-electron Hamiltonian. Thirteen CPP-on labels warrant a convention check, not a conclusion that thirteen energies are wrong. See [independent evidence-gap audit](ecepp-convention-review.md). The numerical table is unchanged.
 
 Scripts: `two.py L m rows...`, `make.py row` with `state_one.py`, and `make_two.py row L m` with `state_two.py` for the verifier.
