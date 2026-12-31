@@ -2,7 +2,7 @@
 item: X-Hubbard-P14-U10-even-spin-stable-inertia
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T02:26Z
 branch: research-index
 index_commit: e22e9d02ac3dece1aca8d7e8f2c47438733104d6
@@ -16,3 +16,5 @@ budget: 2CPU15min1.5GiB, fail fast conditional feasibility, forecast actual firs
 ---
 
 Frozen design95699c8c1c1ea6b8cfbca2784cfda2c9d150aa5b3f16b2310e71cfe577b29c4f, peer PASSc37305be5dc225694ee1a23608d241924f151c76f4af8ccc13a3ea6e61a00c1e. Actual preclaim e22e9d02ac3dece1aca8d7e8f2c47438733104d6 audit a3ffb70483d32a8cea36838f66e87d50d05e07bd741b2a1f91343bf5b2bed546 clean/no blind overlap. No external edit.
+
+Independent exact conditional gate NONWIN, 7840 nonpositive D entries; ideal zero-angle same. No stable inertia/overlap executed or spin conclusion. [Evidence](../research/certified-Hubbard-P14-U10-even-spin-stable-inertia/RESULT.md). No retune.
