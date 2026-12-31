@@ -2,7 +2,7 @@
 item: X-TFIsing-P36-h3-overlap-joint-aligned
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T03:39Z
 branch: research-index
 index_commit: 94378b35d8cfab88238852b4e44de1869bbc143d
@@ -16,3 +16,5 @@ budget: 2CPU15min1.5GiB, four fixed pair preflights and two fixed DP sources cou
 ---
 
 Frozen design9f2140dc579ebd5eb77707eb0637f8cda94e6a01f504cff174e0e19714c9ea76; independent mathematical PASS a5b241109765540e738ac0c1cfc02c8588206d64f9fc1139e6672ac1947c30ee. Actual preclaim94378b35d8cfab88238852b4e44de1869bbc143d auditbfe5f802993d6986276c4030dfec75327a7fe384ab07199d4a45b445abe86447 clean. Only historical cost bank read; no target pair or minimum before claim. No external edits.
+
+Independent exact proof PASS; strict tiny gain, material NONWIN, family stop. [Proof](../research/certified-TFIsing-P36-h3-overlap-joint-aligned/RESULT.md). No external edit.

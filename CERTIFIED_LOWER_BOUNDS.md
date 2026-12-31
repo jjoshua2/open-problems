@@ -9471,3 +9471,11 @@ True 6×4 strip with inherited exact 4×4 gauges, finite cover12q0 H, full16,777
 | QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
 |---|---:|---:|---|---|
 | TFIsing/square_36_P_3 | -30854099/9600000 | -92562297/800000 | TFI-P36-H3-CYLINDER | ready; independently exact unrestricted physical Pauli lower |
+
+## TFI-P36-H3-JOINT-ALIGNED-OVERLAP — strict tiny floor gain, material NONWIN (December 31 UTC)
+
+Frozen prior q; exact joint correction on only two prior zero words; all other costs unchanged, complete finite min independently exact. Material .002/site failed; retain strict valid lower, stop family. [Proof](research/certified-TFIsing-P36-h3-overlap-joint-aligned/RESULT.md).
+
+| QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| TFIsing/square_36_P_3 | -252756756569/78643200000 | -758270269707/6553600000 | TFI-P36-H3-JOINT-ALIGNED-OVERLAP | ready; independently exact strict improvement, material NONWIN |

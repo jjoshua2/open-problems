@@ -1,0 +1,23 @@
+replay.cpp: OK
+replay: OK
+launch.py: OK
+matrix.txt: OK
+parent-pins.sha256: OK
+run.log: OK
+resources.json: OK
+score.log: OK
+A3-choice.bin: OK
+A3.bin: OK
+cost.bin: OK
+joint-costs.bin: OK
+joint-terms.bin: OK
+INDEPENDENT.sha256: OK
+comparison.log: OK
+cover.py: OK
+cover.log: OK
+REVIEW.md: OK
+restored A3-choice.bin 16777216 2c7ac48010f810d172af064a4367851035c10407c8440171a5a7c292739d4088
+restored A3.bin 134217728 54ff257520e78fe6d9d2d0f1914b00fdf34a19fc35c29012c137bee626497987
+restored cost.bin 2097152 f1bea8b154dd64d9b70c2cd5845402cd76e1022cb840f32aab4b9a57fd15cc75
+restored joint-costs.bin 65536 027366285ff469cde1e10732883f4d592375a661abe643b381d76341d4fdad47
+restored joint-terms.bin 1310720 1ce7d3363dee6245b12da35c30746b7c8e797ae66b126db9e2e89adbfd2e819d

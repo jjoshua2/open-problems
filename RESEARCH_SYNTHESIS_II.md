@@ -1870,3 +1870,7 @@ Hubbard P36 U4: PHP=0 for no doublon at half filling and E Pψ=A†Qψ, giving p
 ## Marginal ratio overlap can erase shared-edge certificate gain (December 31 UTC)
 
 TFI P36 h3 overlapping-cylinder PSD extraction: full 4,718,592 shared ratio-interval pairs overlapped under independent outer-row marginals. All mismatch floors zero, exact finite cyclic minimum0 identical to matched residual-only control. [Independent NONWIN](research/certified-TFIsing-P36-h3-overlap-Dirichlet/RESULT.md). The algebra is valid and independently replayed; the relaxation loses all mismatch information. This is not proof exact correlated outer-row constraints cannot improve the lower. Do not repeat same independent marginals; only distinct joint constraints with predeclared resource/gain gates warrant retry. No new lower or record.
+
+## Joint correction recovers lost mismatch but not useful material accuracy (December 31 UTC)
+
+Exact TFI P36 h3 joint constraints on the two historical zero words (all8192 pairs) yield positive cyclic minimum; the independent marginal interval construction missed this information. But the strict gain is only ~2.85e−7 J/site versus .002 target. [Independent proof](research/certified-TFIsing-P36-h3-overlap-joint-aligned/RESULT.md). Stop the family: this validates that the relaxation loses correlation, but the targeted repair does not justify extra complexity for accuracy. Prior reproducible lower retained and improved only by the exact supported amount.

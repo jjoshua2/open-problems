@@ -1,0 +1,19 @@
+{
+  "stage": [
+    {
+      "name": "pins",
+      "elapsed": 0.3049451729893917,
+      "rc": 0
+    },
+    {
+      "name": "joint",
+      "elapsed": 2.020083210998564,
+      "rc": 0
+    }
+  ],
+  "elapsed_total": 17.611431121826172,
+  "peak_rss_kib": 260824,
+  "min_host_available_kib": 3949808,
+  "user": 5.107967,
+  "sys": 0.736441
+}

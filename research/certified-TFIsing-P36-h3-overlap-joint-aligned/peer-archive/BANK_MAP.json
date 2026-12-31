@@ -1,0 +1,36 @@
+{
+  "author_manifest_sha256": "e06b6bd2031c8c3767c1b3931d4b7a1debd78335b84b5f91cf78e407c5da10ae",
+  "peer_manifest_sha256": "43741729cc4708774d23e083a0dae367d345c9d41663bf3436a775baab49ce18",
+  "banks": [
+    {
+      "peer_path": "A3-choice.bin",
+      "author_path": "A3-choice.bin",
+      "bytes": 16777216,
+      "sha256": "2c7ac48010f810d172af064a4367851035c10407c8440171a5a7c292739d4088"
+    },
+    {
+      "peer_path": "A3.bin",
+      "author_path": "A3.bin",
+      "bytes": 134217728,
+      "sha256": "54ff257520e78fe6d9d2d0f1914b00fdf34a19fc35c29012c137bee626497987"
+    },
+    {
+      "peer_path": "cost.bin",
+      "author_path": "cost.bin",
+      "bytes": 2097152,
+      "sha256": "f1bea8b154dd64d9b70c2cd5845402cd76e1022cb840f32aab4b9a57fd15cc75"
+    },
+    {
+      "peer_path": "joint-costs.bin",
+      "author_path": "joint-costs.bin",
+      "bytes": 65536,
+      "sha256": "027366285ff469cde1e10732883f4d592375a661abe643b381d76341d4fdad47"
+    },
+    {
+      "peer_path": "joint-terms.bin",
+      "author_path": "joint-terms.bin",
+      "bytes": 1310720,
+      "sha256": "1ce7d3363dee6245b12da35c30746b7c8e797ae66b126db9e2e89adbfd2e819d"
+    }
+  ]
+}
