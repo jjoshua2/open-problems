@@ -1936,3 +1936,7 @@ Independent exact lower floors and PH certify finite N8 plateau [1.5,2.5]t with 
 ## AP504 charge-resolved row ratio transfer (December 31 UTC)
 
 Reuse frozen K5 positive witnesses with exact per-electronic rr/den minimum in the complete simultaneous tail. This replaces a scalar lower floor with a richer charge-resolved diagonal bound; independent exact min-plus matrix powers and literal fixed-charge path check. +1.302606609444t. [Proof](research/certified-HH-AP504-K5-charge-resolved-lower/RESULT.md). No new q, phase claim, or exact ground equality.
+
+## Literal H2 geometry exact scaling transfer (December 31 UTC)
+
+Two exact continuum donor floors and the unitary scale identity R H(R)=T/R+V derive a new literal geometry lower without energy interpolation. Independently checked .071330030074 Ha width, first actual ID coverage. Generalizable to uniform nuclear-shape scaling over bracketed positive R, not arbitrary geometry interpolation. [Proof](research/certified-H2-R140218-two-geometry-chord/RESULT.md).

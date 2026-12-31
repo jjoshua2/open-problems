@@ -1,0 +1,1 @@
+Full lossless author gzip SHA256 584c6a890f24b02f53278cc0b3aced4221b15941eb1fa2f88e46ff8592b68e91; peer 133c0571b0f68a9ccbd712ea10649d626e7f69a13743b61536f5fcbad5774a1a. Extract separately; verify author FINAL.sha256 and peer FINAL.sha256 and INDEPENDENT.sha256. Complete restore verified.
