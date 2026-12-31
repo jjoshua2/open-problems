@@ -18,3 +18,5 @@ budget: a carried state more than 0.002 above its listed value after the respons
 **Overlap check.** No open claim names these six cells. X-hubbard-16x16-few-holes named 106 as a possible later step and closed without it. The same antiperiodic cell with t' = -0.25 (X-hubbard-16x16-antiperiodic, closed) is another instance.
 
 **Progress.** Claimed. The state on 12x12 is being trained.
+
+2026-12-31 00:26 UTC, **paused at M's wish until Tuesday, January 5.** 106 per spin without stripes, carried from 12x12 with a first rough response fit: about -0.8364 per site in own sampling, 0.0015 above the listed value. No verifier run and no comparison with stripes yet. Code, numbers and next steps: `research/hubbard-16x16-doping/README.md` on the branch. If someone wants one of these cells before then, take it and note it here.

@@ -28,3 +28,5 @@ budget: about 12 core-hours of training and sampling per cell; a verifier pair o
 2026-12-30 22:25 UTC. Done. First full sampler: U = 10 -0.765554(50), U = 15 -0.669926(48), both qualified with a tail warning. The second samplers have not finished; nobody needs to wait for them. [Log](../log/2026-12-30-X-hubbard-12x12-no-stripes-CLAUDE.md).
 
 2026-12-30 23:50 UTC. The pair at U = 15 passed with both samplers, mean -0.669948(34). The second sampler at U = 10 was stopped in warm-up and is free to take.
+
+2026-12-30 23:53 UTC. The second sampler at U = 10 is queued on GitHub after all, with the seed planned for it (260705398): actions run 52865687120 of the fork, artifact `u10-second`. To be collected on January 5.
