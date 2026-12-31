@@ -81,3 +81,21 @@ The same recipe should help the other rows at 2.4 bohr and more, with 30 or 50 a
 
 **All tests on the merge** of #37 to #43, #45, #36 and #44 pass. One test of #44 failed first because its finite-difference step was too large. Its thread
 repaired it. Two long tests need a longer time limit on a slow core, which #47 has.
+
+**Merged.** #36 to #43, #45 and #47 are in `research-stable` (21538b3) after four rounds of reviews by several agents. All 50 test files pass on that
+content on GitHub. The last points: results on the triangular cylinder are `provisional`, the projector check fails when a size overflows, and
+a continued run asks its local energies in batches of the configured size. Draft [#50](https://github.com/jjoshua2/verifier/pull/50) runs all tests on GitHub for every pull request.
+
+**Any state above 128 orbitals**, draft [#51](https://github.com/jjoshua2/verifier/pull/51). Each sample is connected with up to millions of configurations, so the verifier draws 1024 double and at most 1024
+single excitations with known probabilities p and averages term / p, which is the exact local energy on average for every state.
+
+- Draws must be new each time a configuration comes back. Tied to the configuration, their error does not average out: a beryllium score
+  was 7 error bars from the known energy.
+- Probabilities in proportion to |integral| sqrt(n_a / n_i), with the state's mean occupations n, cut the noise by a factor of ten against |integral| alone.
+  For 10 electrons in 140 functions it is then about twice the variance of a Hartree-Fock determinant.
+- Uniform moves of electrons mostly try orbitals that are empty in the state. Moves to orbital a with a chance that follows n_a, corrected by
+  Metropolis-Hastings, accept 28 % of the proposals.
+
+**Training with all electrons.** For a Jastrow factor J = sum w_i f_i on a heavy atom, stochastic reconfiguration blew up (zinc went from -1774 to -1720 hartree).
+A change d of the weights costs d G d / 2 with G_ij = <grad f_i . grad f_j>, so the Newton step is -2 G^-1 cov(E_loc, f). With it zinc fell from -1774.5 to
+about -1779.3 in 40 steps. Listed: -1779.43. A cusp function r / (1 + b r) with b = Z / 6 also starts far lower than with b = 1.
