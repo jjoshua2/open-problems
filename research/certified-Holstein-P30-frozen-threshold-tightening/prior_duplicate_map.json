@@ -1,0 +1,122 @@
+[
+  {
+    "path": "holstein_P30_frozen_threshold_tightening_author/140712/base/F.raw",
+    "source": "140712",
+    "prior_path": "holstein_P30_g140712_window_strict_author/F.raw",
+    "sha256": "01e62d6e6a4525f40f3971331d1c36fdc3ccc7aa91364c6513598e15b986924b"
+  },
+  {
+    "path": "holstein_P30_frozen_threshold_tightening_author/140712/base/charges.bin",
+    "source": "140712",
+    "prior_path": "holstein_P30_g140712_window_strict_author/charges.bin",
+    "sha256": "e0a4e2eaa3db71640b7e80ce4ac3e8c143745a02da764cd152c542f873229ab7"
+  },
+  {
+    "path": "holstein_P30_frozen_threshold_tightening_author/140712/base/outside_rows.json",
+    "source": "140712",
+    "prior_path": "holstein_P30_g140712_window_strict_author/outside_rows.json",
+    "sha256": "7f40211bc034c967456561a383de3a2d052f08c45784b150c48208b2c6fdede4"
+  },
+  {
+    "path": "holstein_P30_frozen_threshold_tightening_author/140712/base/rows.bin",
+    "source": "140712",
+    "prior_path": "holstein_P30_g140712_window_strict_author/rows.bin",
+    "sha256": "5489f42ed63c59c31fde45353e73fd76e334a4c5c776432563bd8b8b6da81ead"
+  },
+  {
+    "path": "holstein_P30_frozen_threshold_tightening_author/140712/final/F.raw",
+    "source": "140712",
+    "prior_path": "holstein_P30_g140712_window_strict_author/F.raw",
+    "sha256": "01e62d6e6a4525f40f3971331d1c36fdc3ccc7aa91364c6513598e15b986924b"
+  },
+  {
+    "path": "holstein_P30_frozen_threshold_tightening_author/151987/base/F.raw",
+    "source": "151987",
+    "prior_path": "holstein_P30_g151987_window_strict_author/F.raw",
+    "sha256": "5b7c00f6c742020cd586f87ada9b6d85ddb3c8be88504bf0a3ce86240fab197e"
+  },
+  {
+    "path": "holstein_P30_frozen_threshold_tightening_author/151987/base/charges.bin",
+    "source": "151987",
+    "prior_path": "holstein_P30_g151987_window_strict_author/charges.bin",
+    "sha256": "fe8688e9739def1b97f4f60aeabf0b90a91b6028c0de1b610fbcf0f114147876"
+  },
+  {
+    "path": "holstein_P30_frozen_threshold_tightening_author/151987/base/outside_rows.json",
+    "source": "151987",
+    "prior_path": "holstein_P30_g151987_window_strict_author/outside_rows.json",
+    "sha256": "111df3ab7138b22cfae6e52bde170881cc30466dfce6a70464932a8395c62b9e"
+  },
+  {
+    "path": "holstein_P30_frozen_threshold_tightening_author/151987/base/rows.bin",
+    "source": "151987",
+    "prior_path": "holstein_P30_g151987_window_strict_author/rows.bin",
+    "sha256": "ff4d4214977c090a6228843d5ee5af94f61a8cb9dfeb1b2b3215fa708c5dd7b0"
+  },
+  {
+    "path": "holstein_P30_frozen_threshold_tightening_author/151987/final/F.raw",
+    "source": "151987",
+    "prior_path": "holstein_P30_g151987_window_strict_author/F.raw",
+    "sha256": "5b7c00f6c742020cd586f87ada9b6d85ddb3c8be88504bf0a3ce86240fab197e"
+  },
+  {
+    "path": "holstein_P30_frozen_threshold_tightening_peer_final/140712/final/F.raw",
+    "source": "140712",
+    "prior_path": "holstein_P30_g140712_window_strict_author/F.raw",
+    "sha256": "01e62d6e6a4525f40f3971331d1c36fdc3ccc7aa91364c6513598e15b986924b"
+  },
+  {
+    "path": "holstein_P30_frozen_threshold_tightening_peer_final/140712/old/F.raw",
+    "source": "140712",
+    "prior_path": "holstein_P30_g140712_window_strict_author/F.raw",
+    "sha256": "01e62d6e6a4525f40f3971331d1c36fdc3ccc7aa91364c6513598e15b986924b"
+  },
+  {
+    "path": "holstein_P30_frozen_threshold_tightening_peer_final/140712/old/charges.bin",
+    "source": "140712",
+    "prior_path": "holstein_P30_g140712_window_strict_author/charges.bin",
+    "sha256": "e0a4e2eaa3db71640b7e80ce4ac3e8c143745a02da764cd152c542f873229ab7"
+  },
+  {
+    "path": "holstein_P30_frozen_threshold_tightening_peer_final/140712/old/outside_rows.json",
+    "source": "140712",
+    "prior_path": "holstein_P30_g140712_window_strict_author/outside_rows.json",
+    "sha256": "7f40211bc034c967456561a383de3a2d052f08c45784b150c48208b2c6fdede4"
+  },
+  {
+    "path": "holstein_P30_frozen_threshold_tightening_peer_final/140712/old/rows.bin",
+    "source": "140712",
+    "prior_path": "holstein_P30_g140712_window_strict_author/rows.bin",
+    "sha256": "5489f42ed63c59c31fde45353e73fd76e334a4c5c776432563bd8b8b6da81ead"
+  },
+  {
+    "path": "holstein_P30_frozen_threshold_tightening_peer_final/151987/final/F.raw",
+    "source": "151987",
+    "prior_path": "holstein_P30_g151987_window_strict_author/F.raw",
+    "sha256": "5b7c00f6c742020cd586f87ada9b6d85ddb3c8be88504bf0a3ce86240fab197e"
+  },
+  {
+    "path": "holstein_P30_frozen_threshold_tightening_peer_final/151987/old/F.raw",
+    "source": "151987",
+    "prior_path": "holstein_P30_g151987_window_strict_author/F.raw",
+    "sha256": "5b7c00f6c742020cd586f87ada9b6d85ddb3c8be88504bf0a3ce86240fab197e"
+  },
+  {
+    "path": "holstein_P30_frozen_threshold_tightening_peer_final/151987/old/charges.bin",
+    "source": "151987",
+    "prior_path": "holstein_P30_g151987_window_strict_author/charges.bin",
+    "sha256": "fe8688e9739def1b97f4f60aeabf0b90a91b6028c0de1b610fbcf0f114147876"
+  },
+  {
+    "path": "holstein_P30_frozen_threshold_tightening_peer_final/151987/old/outside_rows.json",
+    "source": "151987",
+    "prior_path": "holstein_P30_g151987_window_strict_author/outside_rows.json",
+    "sha256": "111df3ab7138b22cfae6e52bde170881cc30466dfce6a70464932a8395c62b9e"
+  },
+  {
+    "path": "holstein_P30_frozen_threshold_tightening_peer_final/151987/old/rows.bin",
+    "source": "151987",
+    "prior_path": "holstein_P30_g151987_window_strict_author/rows.bin",
+    "sha256": "ff4d4214977c090a6228843d5ee5af94f61a8cb9dfeb1b2b3215fa708c5dd7b0"
+  }
+]

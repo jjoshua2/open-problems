@@ -9692,3 +9692,12 @@ One fixed regenerated original L2/M46 positive witness, exact factorial-gauge an
 | QMBL instance | Certified lower | QMBL storage total lower | Key | Status |
 |---|---:|---:|---|---|
 | Holstein/chain_30_P_f1_w0.5_g1.51987 | -4.8535 t total | -4.8535 | HOLSTEIN-P30-WINDOW-STRICT-G151987 | ready; independently verified exact infinite oscillator floor and Young positive witness |
+
+## HOLSTEIN-P30-FROZEN-THRESHOLD-MAX — strongest directed fixed-witness grid bounds (December 31 UTC)
+
+User-requested separate exact monotone threshold search on the same two independently registered witnesses; no new q fit. Recomputed all threshold-dependent Q guards and Young/Schur charges, exact original baseline and final raw full row replays. Every 43/42 midpoint and all12 baseline/final row/charge/outside streams match independent replay. Both next higher 2^-48 thresholds fail one invariant interior row by one tick. New exact L below, unchanged strict U−4.238166707528/−4.852618639671, width.00093854900942809/.000387678460598107t, gains.00039474346257191/.00049368186840189t. This proves only maximal grid endpoints for the unchanged directed witness certificate, not energy equality or FP32. [Proof](research/certified-Holstein-P30-frozen-threshold-tightening/README.md).
+
+| QMBL instance | Certified lower | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Holstein/chain_30_P_f1_w0.5_g1.40712 | -298300513339473/70368744177664 t total | -298300513339473/70368744177664 | HOLSTEIN-P30-FROZEN-THRESHOLD-MAX | ready; exact independent full oscillator and adjacent-grid failure |
+| Holstein/chain_30_P_f1_w0.5_g1.51987 | -682999920186379/140737488355328 t total | -682999920186379/140737488355328 | HOLSTEIN-P30-FROZEN-THRESHOLD-MAX | ready; exact independent full oscillator and adjacent-grid failure |
