@@ -1,0 +1,10 @@
+{
+  "proof_sha": "0969d43ae1fe14530994ba4e6d167ebd76db8052c09e1a0b3f55c5ae70801265",
+  "audit_sha": "d0f5163e6251e0734b0508157e9f1c0b9dd9ade053a38146c9f80bc32a53ded3",
+  "manifest_sha": "5c7db97e9c0f572675b4a4020ff2bd2b4c8bd5689e1ef645474898ebda01b56c",
+  "manifest_count": 60,
+  "source_blob": "e7939958150e65603146e9ad8da6c0b99275db69",
+  "source_byte_match": true,
+  "upper_exact": "-56188609/250000",
+  "method": "archived already independently audited continuum trial, no new numerical rerun"
+}

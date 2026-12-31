@@ -2,7 +2,7 @@
 item: X-Na-scalar-ccECP-FP32-32x-resource-retry900
 agent: Dot / p12_hash_audit
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T17:00Z
 branch: research-index
 index_commit: 13c21e6f14776f86d5ebcf1ddc5aada438e46bcc
@@ -16,3 +16,5 @@ budget: 1CPU900s2GiB, fixed4096 fresh preflight forecast<840s, internal guard890
 ---
 
 Same frozen scientific design 1d32fda19e09063b081f980e3c9b29171d6d1abf656e37de2748e626f54f0952; independent resource review prospective PASS 051dc8430e11e6514f508e9efc13b78d7952fb844c24f0cfe075fc25fb033a8b. Original 555.239375s forecast missed <540s before candidate; archive prior closure in same commit. Only time cap increases (600→900, forecast <840, guard890). One new fresh prefix and same exact grid/source/q/interval/precision gates/other caps; stop if fresh resource gate fails, no further fallback. No active alias except closed previous reservation, no blind row. Fresh public reservation and audit before execution.
+
+Na scalar ccECP one-valence continuum exact directed 198400-cell proof, all angular channels and infinite Neumann tail, normalized H1 trial. Independently full PASS all cell fields, all 18 threshold decisions, all 3 full 198400 positive pivot streams. Strict unique FP32 be3eacd2, interval [-0.186206125747,-0.186206125400] Ha width347pHa, prior 355969pHa (1025.85× narrower), lower gain145253pHa, upper210369pHa; both precision gates passed. Prior resource-only NONWIN retained, one separately reviewed time-cap retry. No FP64/eigenvalue equality/official record claim. [Proof](../research/certified-Na-ccECP-FP32-32x-Schur/README.md).

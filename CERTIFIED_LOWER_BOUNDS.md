@@ -9633,3 +9633,11 @@ Independent FULL PASS 793600 directed potential/curvature cells, complete exact 
 | QMBL instance | Certified physical lower | QMBL storage total lower | Key | Status |
 |---|---:|---:|---|---|
 | Atom/Li_q0_s1_none_ccecp | -0.1968528405574 Ha | -0.1968528405574 | LI-CC-ECP-128X-FINE-SCHUR | ready; independent full scalar ccECP continuum, unique FP32 |
+
+## NA-CC-ECP-32X-FINE-SCHUR — strict unique FP32 scalar continuum (December 31 UTC)
+
+Na scalar ccECP one-valence continuum exact directed 198400-cell proof, all angular channels and infinite Neumann tail, normalized H1 trial. Independently full PASS all cell fields, all 18 threshold decisions, all 3 full 198400 positive pivot streams. Strict unique FP32 be3eacd2, interval [-0.186206125747,-0.186206125400] Ha width347pHa, prior 355969pHa (1025.85× narrower), lower gain145253pHa, upper210369pHa; both precision gates passed. Prior resource-only NONWIN retained, one separately reviewed time-cap retry. No FP64/eigenvalue equality/official record claim. [Proof](research/certified-Na-ccECP-FP32-32x-Schur/README.md).
+
+| QMBL instance | Certified physical lower | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Atom/Na_q0_s1_none_ccecp | -0.186206125747 Ha | -0.186206125747 | NA-CC-ECP-32X-FINE-SCHUR | ready; independent exact full scalar ccECP continuum all angular and exterior, strict unique FP32 |

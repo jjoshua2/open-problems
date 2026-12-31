@@ -772,7 +772,7 @@ Actual isolated Z11 core10, one valence spin-up, basis none. Independently audit
 
 | Instance | Physical upper | QMBL storage total upper | Certificate | Status | Verifier |
 |---|---:|---:|---|---|---|
-| Atom/Na_q0_s1_none_ccecp | −.186205915031 Ha total | −.186205915031 Ha total | Explicit integer radial H¹ Rayleigh with directed affine potential enclosure | First dedicated U; no reported VMC sigma | [Independent FULL PASS](research/certified-Atom-Na-scalar-ccECP-full-continuum-interval/independent/README.md) |
+| Atom/Na_q0_s1_none_ccecp historical | −.186205915031 Ha total | −.186205915031 Ha total | Explicit integer radial H¹ Rayleigh with directed affine potential enclosure | First dedicated U; no reported VMC sigma | [Independent FULL PASS](research/certified-Atom-Na-scalar-ccECP-full-continuum-interval/independent/README.md) |
 
 ## Actual N18 coherent high-shell missing-double transfer, four directions
 
@@ -1710,7 +1710,7 @@ U−.186205915030 Ha; prior nominal rounded −.18618, no σ/official record. [I
 
 | Instance | Physical total upper | Storage total upper | Method |
 |---|---:|---:|---|
-| Atom/Na_q0_s1_none_ccecp | −.186205915030 Ha | −.186205915030 | Exact scalar radial trial |
+| Atom/Na_q0_s1_none_ccecp historical | −.186205915030 Ha | −.186205915030 | Exact scalar radial trial |
 
 ## Actual spinful P4 Holstein M10 full oscillator warm trial (December 27)
 
@@ -3429,3 +3429,15 @@ Molecule25 independent exact PASS all25 new paired coverage and material,15 nega
 | Molecule/C2H7N-bh76rkt19_q0_s2_none | 8446332627/2600000000 | 8446332627/100000000 | Exact normalized hydrogenic Slater trial, directed upper envelope | Fixed coarse box envelope 494357201693/1000000000 total; not ground precision or record | [Proof](research/certified-Molecule25-hydrogenic-coverage/RESULT.md) |
 | Molecule/C2H2O2-quest_q0_s0_none | 703127117/200000000 | 2109381351/20000000 | Exact normalized hydrogenic Slater trial, directed upper envelope | Fixed coarse box envelope 324738405761/500000000 total; not ground precision or record | [Proof](research/certified-Molecule25-hydrogenic-coverage/RESULT.md) |
 | Molecule/C4H6-g7e886a_q0_s0_none | 101179366021/30000000000 | 101179366021/1000000000 | Exact normalized hydrogenic Slater trial, directed upper envelope | Fixed coarse box envelope 332042172939/500000000 total; not ground precision or record | [Proof](research/certified-Molecule25-hydrogenic-coverage/RESULT.md) |
+
+## Na ccECP 32x full continuum unique-FP32 refinement (December 31 UTC)
+
+| Actual instance | Physical upper | Storage total upper | Certificate | Comparator | Proof |
+|---|---:|---:|---|---|---|
+| Atom/Na_q0_s1_none_ccecp | -0.186206125400 Ha | -0.186206125400 | Explicit normalized continuum radial H1 trial exact directed expectation, full independent Schur lower and all angular channels; width3.47e-10 Ha | Both prior endpoints strict improvements, unique FP32; not official record | [Proof](research/certified-Na-ccECP-FP32-32x-Schur/README.md) |
+
+## O3-w411 retrospective exact upper recovery (December 31 UTC)
+
+| Actual instance | Physical per-electron upper | Storage total upper | Certificate | Comparator | Proof |
+|---|---:|---:|---|---|---|
+| Molecule/O3-w411_q0_s0_none | -56188609/6000000 | -56188609/250000 | Existing independently audited full-continuum normalized CI trial, same source and archived receipts authenticated retrospectively | No new trial; previous proven upper retained, broad interval vs current lower | [Retrospective audit and original proof](research/retrospective-O3-w411-upper/README.md) |
