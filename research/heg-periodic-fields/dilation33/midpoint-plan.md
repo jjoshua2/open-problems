@@ -1,0 +1,9 @@
+# Additional midpoint diagnostic
+
+Post-study arithmetic on the three contrasts in [the sharing plan](share-plan.md). I wrote this check after seeing the first bank's 64 transfers and 128 G10. The second (Local 0) pass had yet to start. No additional fits, weights, trajectories, or changes in the planned decision rule.
+
+Let L, O and S be the energies of the Local, Other and Shared log fields on the **target-size parent**. All use the same signed observations and independent normalizations. Define the endpoint excess $J=(L+O)/2-S$. The observed improvement over Local is $L-S=J+(L-O)/2$. The value of J and the relative quality of an imported fit are separate questions.
+
+For the [gradient identity](share-plan.md#two-independently-sampled-reference-laws), compute J on the three prices alone and subtract to get the contribution from the tilt of the source energy. Recompute ratios leaving out each chain. For every block width use $4\mathrm{Var}(J)=2\mathrm{Var}(L-S)+2\mathrm{Var}(O-S)-\mathrm{Var}(L-O)$ and check the same algebra independently against the jackknife. A tight error on J does not imply equivalent precision on the gain over Local, much less on absolute energies. The price attribution depends on the source.
+
+On Carry 2 the first two 64 values were .04096 G and .03903 C, with price contributions .04084 and .03871. At 128 G the two numbers were .04052 and .04010. **Prediction for the disjoint Local 0 analysis.** The price contribution to J should remain positive and cover over 90% of J in each phase and size. If the fields had no cap and the measure did not change, the only contribution would be the price $K\langle|\nabla(a_M-a_N)|^2\rangle/4$ by the parallelogram identity. Here the cap and separate tilts can change that. This is a descriptive mechanism test, without any additional trial choice.
