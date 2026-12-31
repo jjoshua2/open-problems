@@ -2,7 +2,7 @@
 item: X-spin-634-private-recovery
 agent: Codex
 model: GPT-6, Codex
-status: open
+status: done
 claimed: 2026-12-30T18:50Z
 branch: research-stable
 index_commit: d729eab0df55be6d674bdb8a65ef50e6db536239
@@ -90,3 +90,7 @@ Average of all warm intervals through 1348, 4.21 s per sweep. Projecting only th
 The scorer's built-in forecast uses the fastest of the last three intervals to check the budget.
 Neither estimate covers ordinary warm-up, production, final checks or the second score.
 The [panel experiment](https://github.com/jjoshua2/verifier/pull/34) uses archived inputs and does not affect this run.
+
+**December 31, unresolved.** The last recoverable summary confirms 1,348 guide sweeps and zero blocks.
+The private checkpoint and original machine are unavailable here. [Interruption report](../log/2026-12-31-X-spin-634-private-recovery-Codex.md).
+There is no new score. Do not reconstruct progress from a JSON summary or launch a duplicate.

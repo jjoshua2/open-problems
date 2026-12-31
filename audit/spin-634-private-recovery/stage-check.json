@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-31",
+  "source": "f6b0b5d874c2d1c7f3eb075d57172647de68944b",
+  "index_commit": "8edbba4849a7197f253d72670e3677e431184923",
+  "verifier": "986670bb285847f33a3fe917b9f64bea7a374723",
+  "cpu": "Intel Xeon Platinum 8573C",
+  "stage_only": true,
+  "production_draws": 0,
+  "preflight": {
+    "sha256": {
+      "state.npz": "53b5386d6b189083ffbf030ed37c4ecc4cfb3cd1b9888929bb3fab9c82a8fdfb",
+      "square.cpp": "a6afc080ef46e499b7d53d0e0102b152f449f8c42d1b3a4b88a84e181e559aaa",
+      "square.dat": "039394b162d6515b12487bc8bcfcd92bc95d54c2b9f26a741a13e30dc61f34a0",
+      "square.so": "2c32f0f1a0755370852f3d2abf235d23b0c452cf353a6b180fca483c2cec635e"
+    },
+    "threads": "6",
+    "ref-57013": {
+      "n": 132,
+      "max_log_error": 4.885839643975487e-08,
+      "max_phase_error": 0.0,
+      "order_exact": true
+    },
+    "nodes": {
+      "n": 3,
+      "max_log_error": 2.842170943040401e-14,
+      "max_phase_error": 0.0,
+      "order_exact": true
+    }
+  },
+  "isolated": {
+    "n": 132,
+    "max_abs_dlog_abs": 4.885839643975487e-08,
+    "max_abs_dphase": 0.0,
+    "pass": true,
+    "framework": "c",
+    "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+  },
+  "refusals": [
+    "Missing first score and progress. Inspect this attempt before a new launch.",
+    "Missing second score and progress. Inspect this attempt before a new launch.",
+    "instance.json: OK",
+    "ref-57013.npz: OK",
+    "square.dat: FAILED",
+    "square.so: OK",
+    "state.npz: OK",
+    "sha256sum: WARNING: 1 computed checksum did NOT match"
+  ],
+  "exit_codes": [
+    4,
+    4,
+    1
+  ]
+}

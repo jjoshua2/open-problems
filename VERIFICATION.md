@@ -143,16 +143,18 @@ cover [#19](https://github.com/jjoshua2/verifier/pull/19), [#22](https://github.
   upstream runs have no lattice recovery. Older pins cannot supply these checkpoints.
 
 The [old #634 run](log/2026-12-29-X-spin-634-hybrid-v2-pair-Codex.md) stopped at its last
-observed sweep 4 with no checkpoint. See the [current pair reservation](claims/X-spin-634-private-recovery.md).
+observed sweep 4 with no checkpoint. See the [December 31 interruption report](log/2026-12-31-X-spin-634-private-recovery-Codex.md).
 
 ## Reading the #634 timing warning
 
 The [December 30 replay](claims/X-spin-634-private-recovery.md) started at zero with the same state
 and seeds on 248067cf. The earlier job's private restart data were lost. Keep the two attempts separate.
-The new machine runs six OpenMP threads at normal priority. All guide counters and both movement
+The December 30 host ran six OpenMP threads at normal priority. All guide counters and both movement
 summaries matched the previous run at [68](audit/spin-634-private-recovery/warm-68.json) and
 [132](audit/spin-634-private-recovery/warm-132.json). At [sweep 1348](audit/spin-634-private-recovery/warm-1348.json)
 all 256 ladders had changed at physical temperature. There were no production samples.
+The private restart file was unavailable on December 31. A summary cannot supply walkers or random state.
+Use the [persistent host procedure](audit/spin-634-private-recovery/README.md) before any new attempt.
 
 Across sweeps 5–1348, the observed average of 4.21 s per sweep projects to 4.80 h for the
 guide including time already used. This assumes the same CPU availability. For a single interval use
