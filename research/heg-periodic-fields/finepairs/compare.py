@@ -26,7 +26,9 @@ def difference(a,b):
     e,s=a[0]-b[0],hypot(a[1],b[1])
     return dict(delta=e,se=s,z=e/s)
 
-def pair(label,path,seen):
+def pair(label,path,seen,pin=None,first=None,wrapper_pin=None):
+    pin=pin or PINS[label]
+    first=first or FIRST[label]
     def doc(k):
         return json.loads((path/(k+'.json')).read_bytes())
     plan,entry,summary,audit=[doc(k) for k in ('plan','entry','summary','audit')]
@@ -35,7 +37,7 @@ def pair(label,path,seen):
     assert not any(summary['nonfinite_fields_by_sampler'])
     assert summary['mode']==plan['mode']==('local upstream' if label in ('upstream','star') else 'research')
     provenance=plan['provenance']
-    assert provenance['verifier_commit']==PINS[label]
+    assert provenance['verifier_commit']==pin
     assert provenance['state_file_sha256']==STATE and provenance['kernel_sha256'] is None
     assert provenance['checkpoint_sha256']==(sha(OLD/'star.npz') if label=='star' else TRIAL)
     for f,digest in audit['hashes'].items():
@@ -44,7 +46,12 @@ def pair(label,path,seen):
     if label in ('plain','upstream'):
         for row in (path/'input.sha256').read_text().splitlines():
             h,f=row.split()
-            assert (STATE if f=='work/window21/rounds/state.py' else sha(Path(f)))==h
+            if wrapper_pin and f in ('window21/verify.sh','window21/receipt.py'):
+                raw=Path(f).read_bytes()
+                assert raw.count(PINS['plain'].encode())==1 and pin==wrapper_pin
+                assert sha256(raw.replace(PINS['plain'].encode(),pin.encode())).hexdigest()==h
+            else:
+                assert (STATE if f=='work/window21/rounds/state.py' else sha(Path(f)))==h
     cards=[]
     bands=[]
     ids=set()
@@ -52,7 +59,7 @@ def pair(label,path,seen):
         c=doc(tag)
         assert all(c[k]==v for k,v in entry['measurements'][i].items())
         assert c['instance_id']==TARGET and 'CPU' in c['device']
-        assert c['variant']==tag and c['qualified'] and c['seed']==plan['seeds'][i]==FIRST[label]+i
+        assert c['variant']==tag and c['qualified'] and c['seed']==plan['seeds'][i]==first+i
         assert c['seed'] not in seen
         seen.add(c['seed'])
         assert (c['n_samples'],c['n_steps'],c['n_chains'])==(65536,512,128)
@@ -90,7 +97,7 @@ def pair(label,path,seen):
     assert all(isclose(x,y,abs_tol=1.e-9) for x,y in zip(calc,energy(summary)))
     z=abs(a-b)/hypot(s,t)
     assert isclose(z,summary['agreement_sigmas'],abs_tol=1.e-8)
-    data=dict(value=calc,mode=summary['mode'],scorer=PINS[label],cards=cards,stateHash=ids.pop(),
+    data=dict(value=calc,mode=summary['mode'],scorer=pin,cards=cards,stateHash=ids.pop(),
               wall=audit['resourceEnd'],agreement=z,warnings=summary['warnings'])
     if bands:
         assert bands[0].keys()==bands[1].keys()

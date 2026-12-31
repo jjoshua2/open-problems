@@ -1,0 +1,36 @@
+{
+  "mode": "research",
+  "passed": true,
+  "problems": [],
+  "energy_per_site": -0.03206272965850477,
+  "sigma_per_site": 9.422544666309499e-08,
+  "agreement_sigmas": 1.0229145891875484,
+  "warnings": [
+    [],
+    [
+      "rhat",
+      "tails"
+    ]
+  ],
+  "crowded_starts": [
+    {
+      "verdict": "clear",
+      "detail": "126 of 128 squeezed clusters dissolved, the others stay at a log|psi| too low to matter (at most 6.3, ordinary 28.7)"
+    },
+    {
+      "verdict": "clear",
+      "detail": "all 128 squeezed clusters dissolved"
+    }
+  ],
+  "heg_advisories": [
+    [],
+    []
+  ],
+  "unreliable_sigma_seeds": [],
+  "burn_cap_seeds": [],
+  "skipped_kernel_check_seeds": [],
+  "nonfinite_fields_by_sampler": [
+    {},
+    {}
+  ]
+}

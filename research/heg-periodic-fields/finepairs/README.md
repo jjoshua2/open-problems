@@ -1,5 +1,9 @@
 # Independent starFine verification
 
+**December 31 update.** The [subsequent plain pair on 986670bb](memory.md) also passed at **−32062.730 ± .094 µHa/e**. Both crowding checks cleared. The second sampler had R-hat and tail warnings. Keep it separate from the two December 30 measurements below.
+
+## First two verifier runs on December 30
+
 Both full pairs passed. These are fresh evaluations of **one fixed wavefunction** on HEG2D/square_21_P_21_0_30. Units are µHa per electron. The PR #657 comparator uses the earlier four-shell checkpoint and the same unmodified upstream version as the new upstream test. None of these measurements is an organizer result.
 
 | Trial and scorer | Energy ± SE | Sampler separation in SE | Interpretation |

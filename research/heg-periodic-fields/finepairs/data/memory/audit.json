@@ -1,0 +1,59 @@
+{
+ "logs": {
+  "first.log": "[heg] HEG2D/square_21_P_21_0_30: all-electron Gaussian Metropolis, 128 chains, 21 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 5.0 h; seed 9122965\n[heg] burn-in 2000 moves, step 2.188 bohr, 64.4 s\n[heg] crowded starts: CLEAR. 126 of 128 squeezed clusters dissolved, the others stay at a log|psi| too low to matter (at most 6.3, ordinary 28.7) (1000 moves, 35 s)\n[score] research E/electron -0.03206264 +- 1.3e-07 Ha, status pass, qualified True\n",
+  "second.log": "[heg] HEG2D/square_21_P_21_0_30: one-electron Gaussian Metropolis, 128 chains, 21 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 5.0 h; seed 9122966\n[heg] burn-in 42000 moves, step 12.25 bohr, 1235.7 s\n[heg] crowded starts: CLEAR. all 128 squeezed clusters dissolved (2650 moves, 90 s)\n[score] research E/electron -0.03206284 +- 1.4e-07 Ha, status warn, qualified True\n",
+  "logpsi.log": "{\n \"n\": 19,\n \"max_abs_dlog_abs\": 2.0626700347747828e-10,\n \"max_abs_dphase\": 0.0,\n \"pass\": true,\n \"framework\": \"jax\",\n \"isolation\": \"child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it\"\n}\n"
+ },
+ "resourceStart": {
+  "seconds": 0.0,
+  "cpus": [
+   16,
+   18,
+   20,
+   26
+  ],
+  "nice": 19,
+  "limitB": 8300000000,
+  "argv": [
+   "/tmp/heg-window21-pinned/bin/python",
+   "-u",
+   "/tmp/heg-assignment.0RlBmAZu/verify.py",
+   "pair",
+   "--instance-file",
+   "/tmp/heg-fine-memory.ICiI5cV7/window21/data/instance30.json",
+   "--state",
+   "jax:/tmp/heg-fine-memory.ICiI5cV7/work/window21/rounds/state.py:build",
+   "--params",
+   "/tmp/heg-fine-memory.ICiI5cV7/window21/data/starFine.npz",
+   "--seeds",
+   "9122965",
+   "9122966",
+   "--configs",
+   "/tmp/heg-fine-memory.ICiI5cV7/window21/data/starFineref.npz",
+   "--dir",
+   "/tmp/heg-fine-memory.ICiI5cV7/work/window21/starFinepair9122965",
+   "--max-hours",
+   "5",
+   "--plain",
+   "--chunk-size",
+   "2",
+   "--heg-residuals"
+  ]
+ },
+ "resourceEnd": {
+  "seconds": 11944.089,
+  "peakB": 2068758528,
+  "RSSlimitStop": false,
+  "code": 0,
+  "user": 19500.731368,
+  "system": 1810.846022,
+  "maxChildKiB": 1971600
+ },
+ "hashes": {
+  "summary.json": "bbf14bb51a765fd1a5fb4cbec9a766ba040bed9e7adbf9f604b86dfcaa7b400f",
+  "entry.json": "2c41df44d42940266235ac740e4d102f19efb717a8ef4130f0fa88ff4e224884",
+  "plan.json": "7b1fa9df3b98f70707e6436180a46eef46ddce1922887e07411049792a703c40",
+  "first.json": "0e74a32704967d5142ecb3292cc8958fdf1ed159ddda6e343dc5d6468094958d",
+  "second.json": "f5d31cdae7fb3bd5cf00ca4319f13f74777128d96ed820fc614f88b4767815fd"
+ }
+}
