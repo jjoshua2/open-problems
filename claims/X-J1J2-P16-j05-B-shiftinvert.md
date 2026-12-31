@@ -2,7 +2,7 @@
 item: X-J1J2-P16-j05-B-shiftinvert
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T03:00Z
 branch: research-index
 index_commit: 03ade06144071fed1b3f960f0d34c08170dc0f38
@@ -16,3 +16,5 @@ budget: 2CPU15min1.5GiB, fixed exact integer inverse proof/bit/time/memory guard
 ---
 
 Frozen design36594b2653ff3c9fcc5fa0dca47c93791eb57a055b280aea8d5539b0dac2d344, independent PASS1c42dca52c35d173ae58e2ec067ee54e6390d3b227dc4521dd32cd53ecfd0f1d. Actual preclaim 03ade06144071fed1b3f960f0d34c08170dc0f38 audit13579288f46b106ab0823df3af2ac0bf4e8daa457c5e71f4019e53936809f442 clean/no untouched overlap. No external edit.
+
+Independent FULL PASS: B width1e−15 J, gap width3e−15 J, both unique binary32, all gates. Ground unchanged. [Proof](../research/certified-J1J2-P16-j05-B-shiftinvert/RESULT.md). No external edit.

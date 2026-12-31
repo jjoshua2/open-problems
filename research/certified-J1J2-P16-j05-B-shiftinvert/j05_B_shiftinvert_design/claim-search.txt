@@ -1,0 +1,3 @@
+c081514cc7b17f4bf11569b2d8f295c095e2f470:claims/X-J1J2-P16-j05-singlet-precision.md:2:item: X-J1J2-P16-j05-singlet-precision
+c081514cc7b17f4bf11569b2d8f295c095e2f470:claims/X-J1J2-P16-j05-singlet-precision.md:9:system: J1J2/square_16_P_0.5
+c081514cc7b17f4bf11569b2d8f295c095e2f470:claims/X-J1J2-P16-j05-singlet-precision.md:20:Independent exact proof PASS: ground width2e−15 and uniquely binary32, B/gap strict improvement but material NONWIN. [Proof](../research/certified-J1J2-P16-j05-singlet-precision/RESULT.md). No new spin identity, no external edit.

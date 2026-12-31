@@ -1,0 +1,15 @@
+all exact literal B92 matrix, metric, reps, K agree
+step 1 all coefficients/gcd/bits and normalized hash match
+step 2 all coefficients/gcd/bits and normalized hash match
+step 3 all coefficients/gcd/bits and normalized hash match
+step 4 all coefficients/gcd/bits and normalized hash match
+step 5 all coefficients/gcd/bits and normalized hash match
+step 6 all coefficients/gcd/bits and normalized hash match
+step 7 all coefficients/gcd/bits and normalized hash match
+step 8 all coefficients/gcd/bits and normalized hash match
+step 9 all coefficients/gcd/bits and normalized hash match
+sole rounded bank and final projected full/representative vectors exactly match
+old all12870 q/Hq and exact moments agree
+new all12870 q/Hq and exact moments agree
+all exact Temple ratios, variance/mean gains, directed gap/FP32 and fixed gates match
+source and frozen parent q raw Git bytes plus exact parent proof manifests matched

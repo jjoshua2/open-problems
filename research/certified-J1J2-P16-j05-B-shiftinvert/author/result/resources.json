@@ -1,0 +1,34 @@
+{
+  "stage": [
+    {
+      "name": "assemble",
+      "elapsed": 0.20503987198753748,
+      "rc": 0
+    },
+    {
+      "name": "solve",
+      "elapsed": 4.022629530008999,
+      "rc": 0
+    },
+    {
+      "name": "project",
+      "elapsed": 0.4019880150008248,
+      "rc": 0
+    },
+    {
+      "name": "moments",
+      "elapsed": 0.7068919470038963,
+      "rc": 0
+    },
+    {
+      "name": "finish",
+      "elapsed": 0.10090357399894856,
+      "rc": 0
+    }
+  ],
+  "elapsed_total": 26.960001468658447,
+  "peak_rss_kib": 108556,
+  "min_host_available_kib": 3900892,
+  "user": 5.412605,
+  "sys": 0.275901
+}

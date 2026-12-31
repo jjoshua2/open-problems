@@ -1,0 +1,2 @@
+6128689e876f70489f0debbc8541a29dcc30ee33a38ca0f0556301ac963f2b50  ../j05_singlet_precision_author/SHA256SUMS
+3a4b082136d313aabe70ec3b5816df05314a0822c3339cadc77cf20609835266  ../j05_singlet_precision_peer/SHA256SUMS

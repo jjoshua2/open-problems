@@ -1608,3 +1608,7 @@ Prior unique S0 A1 k0 ground and first unique spatial S1 A1 k=(π,π) triplet mu
 ## Actual J1J2 P16 j=.5 ground precision and first singlet refinement (December 31 UTC)
 
 Prior unique S0 A1 k0 ground and S0 B1 k0 first preserved. E0 [−8.457923351394848,−8.457923351394846] J, width2e−15, unique FP32. E1[−8.141122166858154,−8.138985587437899] J and **gap [.316801184536692,.318937763956949] J** widths.002136579420255/.002136579420257 (strict improvement, paired precision NONWIN). All39 exact PSD actual Q/M/R serialized and independently checked, full exact moments. No new trial, state identity, unique FP64, phase/TDL or official record. [Independent proof](research/certified-J1J2-P16-j05-singlet-precision/RESULT.md).
+
+## Actual J1J2 P16 j=.5 exact B-only shift-invert first-singlet precision (December 31 UTC)
+
+Same pre-certified S0 A1 ground and S0 B1 first. E0 unchanged [−8.457923351394848,−8.457923351394846] J. Exact first singlet [−8.138989060843297,−8.138989060843296] J and **gap [.318934290551549,.318934290551552] J** widths1e−15/3e−15, all unique binary32. Nine fixed rational inverse steps, exact KD, sole rounded and spin-projected candidate, full independent literal physical H/H². Variance ~2.34716e−5→7.9678e−31 J². All gates PASS. No unique binary64, ground change, new state identity, phase/TDL or official result. [Proof](research/certified-J1J2-P16-j05-B-shiftinvert/RESULT.md).

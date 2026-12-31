@@ -1,0 +1,1 @@
+All author/design/prior manifests, exact source and prior B factor/receipt bytes, nine actual integer vector hashes, candidate freeze and immutable parent bundle pins restored; no numerical replay.
