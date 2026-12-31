@@ -1,0 +1,16 @@
+{
+  "shape": [
+    146,
+    57640
+  ],
+  "up_shape": [
+    73,
+    57640
+  ],
+  "dtype": "little-endian uint64 bitwise view of signed int64",
+  "codec": "original first73 blocks, next73 blocks modulo-2^64 subtraction from corresponding first73, exact addition restores",
+  "original_sha256": "233eef2e8d0989d8cf002bdd703406ec758e276b95de89619039d084914337d2",
+  "delta_zero_fraction": 0.9994410274447919,
+  "labels": "target-p.tsv, same spectator rank order in both halves, all146 attempted PASS",
+  "symbolic": "symbolic.tsv original per-column positions"
+}

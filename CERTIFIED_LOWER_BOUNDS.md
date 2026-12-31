@@ -9423,3 +9423,11 @@ Full signed physical ground transform, exact gauge and complete 146 rational Gra
 | QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
 |---|---:|---:|---|---|
 | Hubbard/chain_14_P_4_10 | -15156772777/21106561000 | -15156772777/1507611500 | HUB-P14-U10-SIGNED-FIBER-PSD | ready; independently exact unrestricted signed lower; material PASS |
+
+## HUB-P14-U10-HETEROGENEOUS-FIBER-PSD — exact heterogeneous signed spectator lower (December 30 2026)
+
+Frozen per-fiber proposals, exact all146 positivity and complete heterogeneous global min. Strict gain, material NONWIN. [Proof](research/certified-Hubbard-P14-U10-heterogeneous-fiber-PSD/RESULT.md).
+
+| QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Hubbard/chain_14_P_4_10 | -117332882693911/163537696587776 | -117332882693911/11681264041984 | HUB-P14-U10-HETEROGENEOUS-FIBER-PSD | ready; independently exact unrestricted signed lower; material NONWIN |

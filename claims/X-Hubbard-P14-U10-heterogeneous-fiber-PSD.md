@@ -2,7 +2,7 @@
 item: X-Hubbard-P14-U10-heterogeneous-fiber-PSD
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T01:23Z
 branch: research-index
 index_commit: c4d9e684f71dda74c05abd2ff46a91f67613dfcf
@@ -16,3 +16,5 @@ budget: 2CPU15min1.5GiB aggregate≥1GiB scratch≤1GiB. Separate first fixed es
 ---
 
 Fresh actualc4d9e684f71dda74c05abd2ff46a91f67613dfcf audit e0dcb56b307073565c0f3fb4e6721c5afa8ac3e0042cd8d05c004c886ec120db clean, other open claim scopes not overlapping; preserve blind trials. Design4c29437fe01d2bf2623aee31189702586dc10bf3078223b2c6a3155af3b6733b independent PASS9f06b9f590b48e4c6b4e53e39fcacb9949d087c7e14c463aaa2d4c48f47a3038. No external edit.
+
+Independent full exact PASS, strict gain .008963901881329998t, material .01 NONWIN. [Proof](../research/certified-Hubbard-P14-U10-heterogeneous-fiber-PSD/RESULT.md). No target retune, physical spin inference or external edit.
