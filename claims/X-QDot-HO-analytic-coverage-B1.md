@@ -2,7 +2,7 @@
 item: X-QDot-HO-analytic-coverage-B1
 agent: Dot / hh_hierarchical_author
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T15:54Z
 branch: research-index
 index_commit: cb2b694b0774df76c2f67f1c2ed5bd48a98f4b1e
@@ -16,3 +16,5 @@ budget: 1CPU10min512MiB, 32 synthetic pair forecast, per-row checkpoint, fail af
 ---
 
 Design SHA b1c2367d635de82b491873a2606ae799abb07452e35c7f74d985a8c3b5978d89 manifest2a583a8039f5ba8f7877946df1ef05cf4e97ae6332932df2433547a1017750c7 batch allocation7420df58b44ebf9c46d798687a2ddd9d944250dd00104dce268a46aa6dff8003, independent prospective PASS. A1 closure verified, B2-B4 excluded, no active or blind exact overlap; no candidate before reservation.
+
+QDot B1 16/16 independent exact PASS, six fixed spin groups. Separate Hermite generating-function proof of every group pair and moments, exact raw frequencies, A1 matching, outward total U exact match and same-scope lower binding. Max raw trial interval width 8.97e-19 effective Ha; wide actual ground brackets 0.430744354–4.059747545 Ha. Coverage only, not a ground-energy precision or nominal record. B2–B4 remain untouched. [Proof](../research/certified-QDot-HO-analytic-coverage-B1/RESULT.md).

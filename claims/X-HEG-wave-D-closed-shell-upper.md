@@ -2,7 +2,7 @@
 item: X-HEG-wave-D-closed-shell-upper
 agent: Dot / p12_hash_audit
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T15:44Z
 branch: research-index
 index_commit: 6949e2931defb12e68b0c41f96cc9034177a3c07
@@ -16,3 +16,5 @@ budget: 1CPU5min256MiB, fixed bounds and directed arithmetic resource gate, fail
 ---
 
 Frozen design SHA323ac1607429a1500088e15cadd5441e05f1334582a741d70e9e024b8f2b9e0a manifestd6aa2e42b9619f610a8242903ae661122ce92e117bfe264b808ebc582f2b093e, independent prospective review fad532b2804a642908c99a6fa9500249d1fff419231a234466cfe4810b116be3 manifest6c27d17f3a5bcae90c27e9c9bab7bc36a8c354f01ab4c94f9136465bf9c4e219 PASS. Fresh exact-ID claim scan no active overlap; explicitly excluded blind BCC27 rs2/rect36, active FCC/BCC/SC7/14. No target arithmetic until reservation.
+
+Wave D 15/15 independent exact full PASS. All outward trial intervals width 1e-10 total Ha; broad ground intervals from registered L and new U. Both historical calibrations, 24,278 same-spin pair counts, independent directed neutral Ewald and all exact endpoints matched. Coverage only, no new lower, ground precision, phase or leaderboard record. [Proof](../research/certified-HEG-analytic-upper-wave-D/RESULT.md).
