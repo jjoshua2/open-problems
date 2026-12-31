@@ -1956,3 +1956,7 @@ Fixed noSOC9 donor law survives actual SOC source via complete complex cross pro
 ## Archived finite periodic shape loss transfers to open O96 (December 31 UTC)
 
 Recover a source-specific directed 12x32 periodic floor from pre-existing generic SOS proof banks and exact finite loss archive; fixed-charge four-tile Rayleigh transfer yields missing O96 lower. +.011678t/site vs matched old donor; inherited parent bounded-rounding, no new PSD, no blind artifacts. [Proof](research/certified-Hubbard-O96-doped-four-tile-floor/RESULT.md).
+
+## Complex SOC donor19 transfer (December 31 UTC)
+
+Source-authenticated SOC19 exact complex six family projection and total-charge certificate transfers previous noSOC19 donor law. +1.291389190eV vs matched scalar, first all-Fock floor. [Proof](research/certified-impurity-SOC19-complex-bath-transfer/RESULT.md). Nominal DMRG not a rigorous upper.
