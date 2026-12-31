@@ -3691,3 +3691,14 @@ Independent complete exact PASS for two literal 19+0 polarized simple cubic Gamm
 |---|---:|---:|---|---|---|
 | HEG3D/sc_19_P_19_0_5 | -614759065777/9500000000000 | -614759065777/500000000000 | fixed C20 exact polarized continuum normalized Rayleigh trial | certified HF/donor gains .142012505651 / .017574154892 Ha total | [Proof](research/certified-HEG3D-SC19-density5-10-upper-transfer/RESULT.md) |
 | HEG3D/sc_19_P_19_0_10 | -950163569611/19000000000000 | -950163569611/1000000000000 | fixed C20 exact polarized continuum normalized Rayleigh trial | certified HF/donor gains .086357054188 / .018519650772 Ha total | [Proof](research/certified-HEG3D-SC19-density5-10-upper-transfer/RESULT.md) |
+
+## Molecule Tier2: fixed donor37 hydrogenic baseline (December 31 UTC)
+
+Independent exact PASS on four fixed all-electron neutral molecular geometries; accepted donor37, 7530 spin pairs,373 nuclear pairs,2880 signed remote terms, all exact source/population and endpoints agree. Widths 35.4–54.4% smaller than matched box; four initial broad positive upper bounds, not binding or competitive records, no precision claim. No additional tier.
+
+| Actual instance | Physical per-electron upper | Storage total upper | Certificate | Comparator | Proof |
+|---|---:|---:|---|---|---|
+| Molecule/C7H8-gd2029b_q0_s0_none | 247166749969/50000000000 | 247166749969/1000000000 | Exact normalized hydrogenic Slater trial, donor37 directed envelope | Fixed box 336310664333/200000000 total; broad, no binding | [Proof](research/certified-Molecule-tier2-hydrogenic-coverage/RESULT.md) |
+| Molecule/C6H8O-s22n17_q0_s0_none | 110151012253/13000000000 | 110151012253/250000000 | Exact normalized hydrogenic Slater trial, donor37 directed envelope | Fixed box 1794329347353/1000000000 total; broad, no binding | [Proof](research/certified-Molecule-tier2-hydrogenic-coverage/RESULT.md) |
+| Molecule/C10H8-g5c0a57_q0_s0_none | 5026950869/800000000 | 85458164773/200000000 | Exact normalized hydrogenic Slater trial, donor37 directed envelope | Fixed box 747694317477/250000000 total; broad, no binding | [Proof](research/certified-Molecule-tier2-hydrogenic-coverage/RESULT.md) |
+| Molecule/CCl4-g7491a7_q0_s0_none | 172602753591/14800000000 | 172602753591/200000000 | Exact normalized hydrogenic Slater trial, donor37 directed envelope | Fixed box 683637668881/200000000 total; broad, no binding | [Proof](research/certified-Molecule-tier2-hydrogenic-coverage/RESULT.md) |
