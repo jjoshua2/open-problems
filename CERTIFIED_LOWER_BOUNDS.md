@@ -9676,3 +9676,11 @@ Independent strict selector correction for eleven existing open cases. Preserve 
 | Holstein/chain_30_P_f1_w0.5_g1.51987 | -8081054687521771201/1220703125000000000 t total | -8081054687521771201/1220703125000000000 | HOLSTEIN-P30-STRICT-SQUARE | ready; independently verified full oscillator floor, lower than historical allowance |
 | Holstein/chain_30_P_f1_w0.5_g1.62481 | -36400000000091246856649/5000000000000000000000 t total | -36400000000091246856649/5000000000000000000000 | HOLSTEIN-P30-STRICT-SQUARE | ready; independently verified full oscillator floor, lower than historical allowance |
 | Holstein/chain_30_P_f1_w0.5_g1.72337 | -2481249999996965582801/312500000000000000000 t total | -2481249999996965582801/312500000000000000000 | HOLSTEIN-P30-STRICT-SQUARE | ready; independently verified full oscillator floor, lower than historical allowance |
+
+## HOLSTEIN-P30-WINDOW-STRICT-G140712 — exact full oscillator reconstruction (December 31 UTC)
+
+One fixed regenerated archival L2/M40 proposal, exact factorial-gauge positive weights and rigorous oscillator floor/Young charges. Independent full exact PASS all302 floor values, 13244 complement triples, 1221759 retained rows, 35023758 hop alternatives, 2172016 ladder transitions; all streams identical. Fixed L−4.2395t, unchanged U−4.238166707528t, width .001333292472t; gain1.720500000016723t vs strict floor. Historical allowance rows remain conditional; new strict certificate rather than retrospective recovery, not FP32. [Proof](research/certified-Holstein-P30-g140712-window-strict-reconstruction/README.md).
+
+| QMBL instance | Certified lower | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Holstein/chain_30_P_f1_w0.5_g1.40712 | -4.2395 t total | -4.2395 | HOLSTEIN-P30-WINDOW-STRICT-G140712 | ready; independently verified exact infinite oscillator floor and Young positive witness |
