@@ -9415,3 +9415,11 @@ All actual periodic winding signs and capacitated exact full loops. Strict lower
 | QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
 |---|---:|---:|---|---|
 | Hubbard/chain_14_P_4_10 | -398316179277564863098354496853/554597137599850363154807652352 | -398316179277564863098354496853/39614081257132168796771975168 | HUB-P14-U10-MAGNETIC-WINDING | ready; independently exact unrestricted signed lower; material NONWIN |
+
+## HUB-P14-U10-SIGNED-FIBER-PSD — exact whole signed spectator fiber lower (December 30 2026)
+
+Full signed physical ground transform, exact gauge and complete 146 rational Gram residual certificates. Strict material PASS. [Proof](research/certified-Hubbard-P14-U10-signed-fiber-PSD/RESULT.md).
+
+| QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Hubbard/chain_14_P_4_10 | -15156772777/21106561000 | -15156772777/1507611500 | HUB-P14-U10-SIGNED-FIBER-PSD | ready; independently exact unrestricted signed lower; material PASS |

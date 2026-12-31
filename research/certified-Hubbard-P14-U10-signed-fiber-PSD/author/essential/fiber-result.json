@@ -1,0 +1,19 @@
+{
+  "old_L": "-398316179277564863098354496853/39614081257132168796771975168",
+  "diamagnetic_L": "-30319576/3015223",
+  "fixed_delta_per_spin": "1/1000",
+  "L": "-15156772777/1507611500",
+  "gain": "21106032737921623280637957358551991/14930661116296728674488648160247808000",
+  "gain_display": 0.0014136033611321145,
+  "U": "-994509395969/100000000000",
+  "ticks": [
+    -10053500372610,
+    -9945093959690
+  ],
+  "material": true,
+  "strict": true,
+  "all_fibers": 146,
+  "row_checks": 146146,
+  "min_margin": "1152492930580928860",
+  "scope": "Unrestricted physical fixed N8 lower via complete signed spectator fibers; no global spin inference"
+}

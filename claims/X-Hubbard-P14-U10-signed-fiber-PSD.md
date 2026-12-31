@@ -2,7 +2,7 @@
 item: X-Hubbard-P14-U10-signed-fiber-PSD
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T01:16Z
 branch: research-index
 index_commit: b329e0989f56fee4b8584606f6ac2da1f8da17ac
@@ -16,3 +16,5 @@ budget: 2CPU15min1.5GiB aggregate≥1GiB scratch≤1GiB. Symbolic pair-update ca
 ---
 
 Fresh actualb329e0989f56fee4b8584606f6ac2da1f8da17ac audit6c1286b475714664b8e19bb615a92513e197eb3f1a371b64d938f0befd1ad382 clean; no untouched/blind overlap. Design9926acb2dcda759de6b30f7e888b7eb98f8f9a2803d8d6446188fcca7833dd85 independent PASS54a7dd5f8a29a7495381353e7d50b457dc711c26972d9caa45ea98e1c4cad434. No external edit.
+
+Independent full exact PASS all146, strict/material .0014136033611321145t. [Proof](../research/certified-Hubbard-P14-U10-signed-fiber-PSD/RESULT.md). No physical spin inference or external edit.
