@@ -9684,3 +9684,11 @@ One fixed regenerated archival L2/M40 proposal, exact factorial-gauge positive w
 | QMBL instance | Certified lower | QMBL storage total lower | Key | Status |
 |---|---:|---:|---|---|
 | Holstein/chain_30_P_f1_w0.5_g1.40712 | -4.2395 t total | -4.2395 | HOLSTEIN-P30-WINDOW-STRICT-G140712 | ready; independently verified exact infinite oscillator floor and Young positive witness |
+
+## HOLSTEIN-P30-WINDOW-STRICT-G151987 — exact full oscillator reconstruction (December 31 UTC)
+
+One fixed regenerated original L2/M46 positive witness, exact factorial-gauge and infinite oscillator floor/Young charges. Independent full exact PASS all302 floor values plus affine tail,19600 complement triples,2349060 retained rows,76735960 hop alternatives,4237520 ladder transitions. Fixed L−4.8535t, unchanged U−4.852618639671t, width.000881360329t; gain1.766500000017835t vs strict fallback. Historical allowance conditional; new prospective strict proof, not FP32. [Proof](research/certified-Holstein-P30-g151987-window-strict-reconstruction/README.md).
+
+| QMBL instance | Certified lower | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Holstein/chain_30_P_f1_w0.5_g1.51987 | -4.8535 t total | -4.8535 | HOLSTEIN-P30-WINDOW-STRICT-G151987 | ready; independently verified exact infinite oscillator floor and Young positive witness |
