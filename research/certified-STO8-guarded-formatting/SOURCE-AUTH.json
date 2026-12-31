@@ -1,0 +1,163 @@
+{
+  "official_catalogue_pin": "f98923b811e2e8b76bb8ffd1bcebd13217828984",
+  "fetched_utc": "2026-12-31T18:33Z",
+  "all_16_git_blob_ids_match": true,
+  "literal": [
+    {
+      "instance": "Atom/Be_q0_s0_sto3g",
+      "expected": "39553f5fbcde86e3f8945ef9a05fed759f99a62f",
+      "pin": "39553f5fbcde86e3f8945ef9a05fed759f99a62f",
+      "main": "39553f5fbcde86e3f8945ef9a05fed759f99a62f",
+      "match": true,
+      "params": {
+        "element": "Be",
+        "Z": 4,
+        "charge": 0,
+        "N_up": 2,
+        "N_dn": 2,
+        "basis": "STO-3G"
+      },
+      "n_electrons": 4,
+      "n_sites": 1,
+      "boundary": "O",
+      "catalogue_rows": 1
+    },
+    {
+      "instance": "Atom/B_q0_s1_sto3g",
+      "expected": "53ba64705ef146f395aa679293c5196b82c76b28",
+      "pin": "53ba64705ef146f395aa679293c5196b82c76b28",
+      "main": "53ba64705ef146f395aa679293c5196b82c76b28",
+      "match": true,
+      "params": {
+        "element": "B",
+        "Z": 5,
+        "charge": 0,
+        "N_up": 3,
+        "N_dn": 2,
+        "basis": "STO-3G"
+      },
+      "n_electrons": 5,
+      "n_sites": 1,
+      "boundary": "O",
+      "catalogue_rows": 1
+    },
+    {
+      "instance": "Atom/C_q0_s2_sto3g",
+      "expected": "b6fab8d5f3b030842448a0e407cb12567c76b9ae",
+      "pin": "b6fab8d5f3b030842448a0e407cb12567c76b9ae",
+      "main": "b6fab8d5f3b030842448a0e407cb12567c76b9ae",
+      "match": true,
+      "params": {
+        "element": "C",
+        "Z": 6,
+        "charge": 0,
+        "N_up": 4,
+        "N_dn": 2,
+        "basis": "STO-3G"
+      },
+      "n_electrons": 6,
+      "n_sites": 1,
+      "boundary": "O",
+      "catalogue_rows": 1
+    },
+    {
+      "instance": "Atom/C_q1_s1_sto3g",
+      "expected": "8be8ff8eca996c41c95b5298bf378e14a291c977",
+      "pin": "8be8ff8eca996c41c95b5298bf378e14a291c977",
+      "main": "8be8ff8eca996c41c95b5298bf378e14a291c977",
+      "match": true,
+      "params": {
+        "element": "C",
+        "Z": 6,
+        "charge": 1,
+        "N_up": 3,
+        "N_dn": 2,
+        "basis": "STO-3G"
+      },
+      "n_electrons": 5,
+      "n_sites": 1,
+      "boundary": "O",
+      "catalogue_rows": 1
+    },
+    {
+      "instance": "Atom/N_q0_s3_sto3g",
+      "expected": "5f82f05c1a14d767f35dd1e791f64ac1f52e8264",
+      "pin": "5f82f05c1a14d767f35dd1e791f64ac1f52e8264",
+      "main": "5f82f05c1a14d767f35dd1e791f64ac1f52e8264",
+      "match": true,
+      "params": {
+        "element": "N",
+        "Z": 7,
+        "charge": 0,
+        "N_up": 5,
+        "N_dn": 2,
+        "basis": "STO-3G"
+      },
+      "n_electrons": 7,
+      "n_sites": 1,
+      "boundary": "O",
+      "catalogue_rows": 1
+    },
+    {
+      "instance": "Atom/O_q0_s2_sto3g",
+      "expected": "b5f31dda1594caac2ad69f9fc4efbecaf4df10ab",
+      "pin": "b5f31dda1594caac2ad69f9fc4efbecaf4df10ab",
+      "main": "b5f31dda1594caac2ad69f9fc4efbecaf4df10ab",
+      "match": true,
+      "params": {
+        "element": "O",
+        "Z": 8,
+        "charge": 0,
+        "N_up": 5,
+        "N_dn": 3,
+        "basis": "STO-3G"
+      },
+      "n_electrons": 8,
+      "n_sites": 1,
+      "boundary": "O",
+      "catalogue_rows": 1
+    },
+    {
+      "instance": "Atom/F_q0_s1_sto3g",
+      "expected": "6a67d92580c78b6aed8624cd05af32a21565875a",
+      "pin": "6a67d92580c78b6aed8624cd05af32a21565875a",
+      "main": "6a67d92580c78b6aed8624cd05af32a21565875a",
+      "match": true,
+      "params": {
+        "element": "F",
+        "Z": 9,
+        "charge": 0,
+        "N_up": 5,
+        "N_dn": 4,
+        "basis": "STO-3G"
+      },
+      "n_electrons": 9,
+      "n_sites": 1,
+      "boundary": "O",
+      "catalogue_rows": 1
+    },
+    {
+      "instance": "Atom/Ne_q0_s0_sto3g",
+      "expected": "c993cac62f8d765cef7555bcbcd6e70d0dd4c51c",
+      "pin": "c993cac62f8d765cef7555bcbcd6e70d0dd4c51c",
+      "main": "c993cac62f8d765cef7555bcbcd6e70d0dd4c51c",
+      "match": true,
+      "params": {
+        "element": "Ne",
+        "Z": 10,
+        "charge": 0,
+        "N_up": 5,
+        "N_dn": 5,
+        "basis": "STO-3G"
+      },
+      "n_electrons": 10,
+      "n_sites": 1,
+      "boundary": "O",
+      "catalogue_rows": 1
+    }
+  ],
+  "pyscf_basis_ref": "v2.11.0",
+  "pyscf_basis_git_blob": "3872f2b96504636679a6f3ad79bb15697ec6dbae",
+  "matched_exact_decimal_entries": 105,
+  "solver_rerun": false
+}

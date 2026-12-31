@@ -1,0 +1,88 @@
+{
+  "result": "FULL PASS",
+  "rows": [
+    {
+      "rs": 5,
+      "trials": {
+        "candidate": {
+          "L12": "-307379532999/250000000000",
+          "U12": "-614759065777/500000000000",
+          "shell_keys": 66,
+          "exact_bounds_nested_and_ticks_equal": true
+        },
+        "HF": {
+          "L12": "-1087505625903/1000000000000",
+          "U12": "-54375281273/50000000000",
+          "shell_keys": 7,
+          "exact_bounds_nested_and_ticks_equal": true
+        },
+        "dilated_rs2": {
+          "L12": "-605971988331/500000000000",
+          "U12": "-1211943976219/1000000000000",
+          "shell_keys": 66,
+          "exact_bounds_nested_and_ticks_equal": true
+        }
+      },
+      "gates": {
+        "primary": true,
+        "secondary": true
+      },
+      "upper": "-614759065777/500000000000",
+      "lower": "-1648877/1000000",
+      "conservative_gain": {
+        "HF": "142012505651365960918227480699/1000000000000000000000000000000",
+        "dilated_rs2": "17574154892311607447527283467/1000000000000000000000000000000"
+      }
+    },
+    {
+      "rs": 10,
+      "trials": {
+        "candidate": {
+          "L12": "-950163569833/1000000000000",
+          "U12": "-950163569611/1000000000000",
+          "shell_keys": 66,
+          "exact_bounds_nested_and_ticks_equal": true
+        },
+        "HF": {
+          "L12": "-863806515423/1000000000000",
+          "U12": "-863806515201/1000000000000",
+          "shell_keys": 7,
+          "exact_bounds_nested_and_ticks_equal": true
+        },
+        "dilated_rs2": {
+          "L12": "-931643918839/1000000000000",
+          "U12": "-931643918617/1000000000000",
+          "shell_keys": 66,
+          "exact_bounds_nested_and_ticks_equal": true
+        }
+      },
+      "gates": {
+        "primary": true,
+        "secondary": true
+      },
+      "upper": "-950163569611/1000000000000",
+      "lower": "-611439/500000",
+      "conservative_gain": {
+        "HF": "21589263547080868464219677727/250000000000000000000000000000",
+        "dilated_rs2": "1157478173293655828283259551/62500000000000000000000000000"
+      }
+    }
+  ],
+  "independent_resource": {
+    "wall": 2.322159304996603,
+    "rss_kib": 52516,
+    "affinity": [
+      5
+    ]
+  },
+  "author_resource": {
+    "preflight": 2.5675431090021448,
+    "candidate": 0.49205957999947714,
+    "proof": 0.15922692299864138,
+    "rss_peak_kib": 103664
+  },
+  "author_manifest": "6ec11b05f842be7c8de45ea054cf7c9aa3a907f4e67106bf2dbead5e92f09a2d",
+  "candidate_manifest": "9c4b27b6721ba66fbadf14d4cf6357c4d859b3baf10ccda1e0f89f0d133f0a67",
+  "precompare": "3795faa40364539cd347edc80f856f5e8b7fbea2fb4db021c7aca748091532d5",
+  "scope": "Variational upper only, full fixed polarized finite continuum. Prior Ewald bounds inherited authenticated; no new full CAR pair search beyond archived independent matrix receipts. No record, exact minimizer, phase or thermodynamic claim."
+}
