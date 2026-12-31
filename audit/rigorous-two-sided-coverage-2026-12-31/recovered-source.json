@@ -1,0 +1,345 @@
+[
+  {
+    "id": "Hubbard/square_64_P_28_4",
+    "sha": "e4df6f63857a98bbc804f29367d1ba2ca3ab872c",
+    "instance": "Hubbard/square_64_P_28_4",
+    "model": "Hubbard",
+    "lattice": "square",
+    "n_sites": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 28,
+      "U": 4
+    },
+    "dof": [
+      56
+    ]
+  },
+  {
+    "id": "Hubbard/square_64_P_28_8",
+    "sha": "c10774b7233f98f2c14bbd985226bde035d0f81e",
+    "instance": "Hubbard/square_64_P_28_8",
+    "model": "Hubbard",
+    "lattice": "square",
+    "n_sites": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 28,
+      "U": 8
+    },
+    "dof": [
+      56
+    ]
+  },
+  {
+    "id": "Hubbard/square_64_P_25_4",
+    "sha": "5c8a2d0e6c235c256fb928e45f909ba54e7e70a5",
+    "instance": "Hubbard/square_64_P_25_4",
+    "model": "Hubbard",
+    "lattice": "square",
+    "n_sites": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 25,
+      "U": 4
+    },
+    "dof": [
+      50
+    ]
+  },
+  {
+    "id": "Hubbard/square_64_P_25_8",
+    "sha": "933aca9fb425b2acc99d2903ccaee8f8d0bf217f",
+    "instance": "Hubbard/square_64_P_25_8",
+    "model": "Hubbard",
+    "lattice": "square",
+    "n_sites": 64,
+    "boundary": "P",
+    "params": {
+      "Nf": 25,
+      "U": 8
+    },
+    "dof": [
+      50
+    ]
+  },
+  {
+    "id": "Impurity/TB-DMFT_9",
+    "sha": "f8b901bf6fcdaeb8e4757c2bdd97243d41f992c2",
+    "instance": "Impurity/TB-DMFT_9",
+    "model": "Impurity",
+    "lattice": "TB-DMFT",
+    "n_sites": 9,
+    "params": {},
+    "dof": [
+      38
+    ]
+  },
+  {
+    "id": "Impurity/TB-DMFT_19",
+    "sha": "2a186b79dc8a9d4bf219ff6123c36dd14149c750",
+    "instance": "Impurity/TB-DMFT_19",
+    "model": "Impurity",
+    "lattice": "TB-DMFT",
+    "n_sites": 19,
+    "params": {},
+    "dof": [
+      78
+    ]
+  },
+  {
+    "id": "Molecule/HLi-R2.815_q0_s0_none",
+    "sha": "1dd71b2e96953f14409c451c80adc9b02f0dc50d",
+    "instance": "Molecule/HLi-R2.815_q0_s0_none",
+    "model": "Molecule",
+    "lattice": "molecule",
+    "n_sites": 2,
+    "boundary": "O",
+    "params": {
+      "formula": "HLi",
+      "name": "Lithium hydride",
+      "charge": 0,
+      "N_up": 2,
+      "N_dn": 2,
+      "basis": "none",
+      "geometry": [
+        {
+          "el": "H",
+          "r": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "el": "Li",
+          "r": [
+            0,
+            0,
+            2.815
+          ]
+        }
+      ],
+      "geometry_source": "Nat. Commun. 15, 5214, Supplementary Data Tables (Lithium hydride), bond length 2.815 a0 as printed"
+    },
+    "dof": [
+      4
+    ]
+  },
+  {
+    "id": "Molecule/HLi-R3.015_q0_s0_none",
+    "sha": "bb6aa18f8d057249c35cd2ca1334be6996c28f61",
+    "instance": "Molecule/HLi-R3.015_q0_s0_none",
+    "model": "Molecule",
+    "lattice": "molecule",
+    "n_sites": 2,
+    "boundary": "O",
+    "params": {
+      "formula": "HLi",
+      "name": "LiH",
+      "charge": 0,
+      "N_up": 2,
+      "N_dn": 2,
+      "basis": "none",
+      "geometry": [
+        {
+          "el": "H",
+          "r": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "el": "Li",
+          "r": [
+            0,
+            0,
+            3.015
+          ]
+        }
+      ],
+      "geometry_source": "arXiv:1909.02487 (PRR 2, 033429): bond length 3.015 a0 (Table II)"
+    },
+    "dof": [
+      4
+    ]
+  },
+  {
+    "id": "Hubbard/chain_24_O_10_8",
+    "sha": "b7f0cb1d4e1d752a13fcdf0384de89ba8b490169",
+    "instance": "Hubbard/chain_24_O_10_8",
+    "model": "Hubbard",
+    "lattice": "chain",
+    "n_sites": 24,
+    "boundary": "O",
+    "params": {
+      "Nf": 10,
+      "U": 8
+    },
+    "dof": [
+      20
+    ]
+  },
+  {
+    "id": "HEG3D/sc_14_P_7_7_0.7",
+    "sha": "57fdbe5da52df5508d9decec020197ff61e79925",
+    "instance": "HEG3D/sc_14_P_7_7_0.7",
+    "model": "HEG3D",
+    "lattice": "sc",
+    "n_sites": 14,
+    "boundary": "P",
+    "params": {
+      "N_up": 7,
+      "N_dn": 7,
+      "rs": 0.7,
+      "twist": "Gamma"
+    },
+    "dof": [
+      14
+    ]
+  },
+  {
+    "id": "TFIsing/square_441_O_4",
+    "sha": "2bdf9cc66b49ffe74f2db9f97170eb1ba0ee3373",
+    "instance": "TFIsing/square_441_O_4",
+    "model": "TFIsing",
+    "lattice": "square",
+    "n_sites": 441,
+    "boundary": "O",
+    "params": {
+      "h": 4
+    },
+    "dof": [
+      441
+    ]
+  },
+  {
+    "id": "Atom/Be_q0_s0_sto3g",
+    "sha": "39553f5fbcde86e3f8945ef9a05fed759f99a62f",
+    "model": "Atom",
+    "lattice": "atom",
+    "n_sites": 1,
+    "boundary": "O",
+    "params": {
+      "element": "Be",
+      "Z": 4,
+      "charge": 0,
+      "N_up": 2,
+      "N_dn": 2,
+      "basis": "STO-3G"
+    }
+  },
+  {
+    "id": "Atom/B_q0_s1_sto3g",
+    "sha": "53ba64705ef146f395aa679293c5196b82c76b28",
+    "model": "Atom",
+    "lattice": "atom",
+    "n_sites": 1,
+    "boundary": "O",
+    "params": {
+      "element": "B",
+      "Z": 5,
+      "charge": 0,
+      "N_up": 3,
+      "N_dn": 2,
+      "basis": "STO-3G"
+    }
+  },
+  {
+    "id": "Atom/C_q0_s2_sto3g",
+    "sha": "b6fab8d5f3b030842448a0e407cb12567c76b9ae",
+    "model": "Atom",
+    "lattice": "atom",
+    "n_sites": 1,
+    "boundary": "O",
+    "params": {
+      "element": "C",
+      "Z": 6,
+      "charge": 0,
+      "N_up": 4,
+      "N_dn": 2,
+      "basis": "STO-3G"
+    }
+  },
+  {
+    "id": "Atom/C_q1_s1_sto3g",
+    "sha": "8be8ff8eca996c41c95b5298bf378e14a291c977",
+    "model": "Atom",
+    "lattice": "atom",
+    "n_sites": 1,
+    "boundary": "O",
+    "params": {
+      "element": "C",
+      "Z": 6,
+      "charge": 1,
+      "N_up": 3,
+      "N_dn": 2,
+      "basis": "STO-3G"
+    }
+  },
+  {
+    "id": "Atom/N_q0_s3_sto3g",
+    "sha": "5f82f05c1a14d767f35dd1e791f64ac1f52e8264",
+    "model": "Atom",
+    "lattice": "atom",
+    "n_sites": 1,
+    "boundary": "O",
+    "params": {
+      "element": "N",
+      "Z": 7,
+      "charge": 0,
+      "N_up": 5,
+      "N_dn": 2,
+      "basis": "STO-3G"
+    }
+  },
+  {
+    "id": "Atom/O_q0_s2_sto3g",
+    "sha": "b5f31dda1594caac2ad69f9fc4efbecaf4df10ab",
+    "model": "Atom",
+    "lattice": "atom",
+    "n_sites": 1,
+    "boundary": "O",
+    "params": {
+      "element": "O",
+      "Z": 8,
+      "charge": 0,
+      "N_up": 5,
+      "N_dn": 3,
+      "basis": "STO-3G"
+    }
+  },
+  {
+    "id": "Atom/F_q0_s1_sto3g",
+    "sha": "6a67d92580c78b6aed8624cd05af32a21565875a",
+    "model": "Atom",
+    "lattice": "atom",
+    "n_sites": 1,
+    "boundary": "O",
+    "params": {
+      "element": "F",
+      "Z": 9,
+      "charge": 0,
+      "N_up": 5,
+      "N_dn": 4,
+      "basis": "STO-3G"
+    }
+  },
+  {
+    "id": "Atom/Ne_q0_s0_sto3g",
+    "sha": "c993cac62f8d765cef7555bcbcd6e70d0dd4c51c",
+    "model": "Atom",
+    "lattice": "atom",
+    "n_sites": 1,
+    "boundary": "O",
+    "params": {
+      "element": "Ne",
+      "Z": 10,
+      "charge": 0,
+      "N_up": 5,
+      "N_dn": 5,
+      "basis": "STO-3G"
+    }
+  }
+]

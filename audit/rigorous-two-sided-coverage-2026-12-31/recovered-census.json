@@ -1,0 +1,116 @@
+[
+  {
+    "instance": "HEG3D/sc_14_P_7_7_0.7",
+    "historical_reported_upper": "21.216503409012",
+    "scope": "historical proof independently reviewed; current source defining metadata checked; no fresh energy replay",
+    "proof": "dedicated upper ledger prose + certified-HEG3D-SC14-rs07-direct-signed-Schur-gap"
+  },
+  {
+    "instance": "Hubbard/chain_24_O_10_8",
+    "historical_reported_upper": "-12.320841794084",
+    "scope": "historical proof independently reviewed; current source defining metadata checked; no fresh energy replay",
+    "proof": "certified-Hubbard-O24-static-minority-weighted-spin-separation independent exact trial"
+  },
+  {
+    "instance": "Hubbard/square_64_P_25_4",
+    "historical_reported_upper": "-4080/197",
+    "scope": "historical proof independently reviewed; current source defining metadata checked; no fresh energy replay",
+    "proof": "historical independent dimer product: certified-hubbard-projected-sector-schur-probability/INDEPENDENT_AUDIT.md"
+  },
+  {
+    "instance": "Hubbard/square_64_P_25_8",
+    "historical_reported_upper": "-720/61",
+    "scope": "historical proof independently reviewed; current source defining metadata checked; no fresh energy replay",
+    "proof": "historical independent dimer product: certified-hubbard-projected-sector-schur-probability/INDEPENDENT_AUDIT.md"
+  },
+  {
+    "instance": "Hubbard/square_64_P_28_4",
+    "historical_reported_upper": "-22848/985",
+    "scope": "historical proof independently reviewed; current source defining metadata checked; no fresh energy replay",
+    "proof": "historical independent dimer product: certified-hubbard-projected-sector-schur-probability/INDEPENDENT_AUDIT.md"
+  },
+  {
+    "instance": "Hubbard/square_64_P_28_8",
+    "historical_reported_upper": "-44.25572672",
+    "scope": "historical proof independently reviewed; current source defining metadata checked; no fresh energy replay",
+    "proof": "P64 archived MPS checked in certified-hubbard-P64-p28-U8-spin-rank-plaquette/independent/README.md; independent dimer also valid"
+  },
+  {
+    "instance": "Impurity/TB-DMFT_19",
+    "historical_reported_upper": "-224203133211/1000000000",
+    "scope": "historical proof independently reviewed; current source defining metadata checked; no fresh energy replay",
+    "proof": "same exact Gutzwiller audit"
+  },
+  {
+    "instance": "Impurity/TB-DMFT_9",
+    "historical_reported_upper": "-56389360273/500000000",
+    "scope": "historical proof independently reviewed; current source defining metadata checked; no fresh energy replay",
+    "proof": "certified-tb-impurity-gutzwiller-charge-bounds exact replay"
+  },
+  {
+    "instance": "Molecule/HLi-R2.815_q0_s0_none",
+    "historical_reported_upper": "-7.984966048405",
+    "scope": "historical proof independently reviewed; current source defining metadata checked; no fresh energy replay",
+    "proof": "certified-LiH-symmetric-event-IMS-presence corrected physical-state prior"
+  },
+  {
+    "instance": "Molecule/HLi-R3.015_q0_s0_none",
+    "historical_reported_upper": "-7.987355425692",
+    "scope": "historical proof independently reviewed; current source defining metadata checked; no fresh energy replay",
+    "proof": "same prior correlated LiH"
+  },
+  {
+    "instance": "TFIsing/square_441_O_4",
+    "historical_reported_upper": "-1812.433242689721",
+    "scope": "historical proof independently reviewed; current source defining metadata checked; no fresh energy replay",
+    "proof": "dedicated upper ledger prose + TFI-nested-Hamming-rank-transfer exact nine-tile proof"
+  },
+  {
+    "instance": "Atom/Be_q0_s0_sto3g",
+    "historical_reported_upper": "-14.40365510806767",
+    "scope": "interval proof and archived independent replay; print mp.nstr rounds nearest; extract outward-safe endpoint on replay before precision count",
+    "proof": "f35704a5112d7a7295f76b84851bd9cad778d885 atoms-sto3g/results.txt and replay/atoms.log"
+  },
+  {
+    "instance": "Atom/B_q0_s1_sto3g",
+    "historical_reported_upper": "-24.18926491710036",
+    "scope": "interval proof and archived independent replay; print mp.nstr rounds nearest; extract outward-safe endpoint on replay before precision count",
+    "proof": "f35704a5112d7a7295f76b84851bd9cad778d885 atoms-sto3g/results.txt and replay/atoms.log"
+  },
+  {
+    "instance": "Atom/C_q0_s2_sto3g",
+    "historical_reported_upper": "-37.21873355063645",
+    "scope": "interval proof and archived independent replay; print mp.nstr rounds nearest; extract outward-safe endpoint on replay before precision count",
+    "proof": "f35704a5112d7a7295f76b84851bd9cad778d885 atoms-sto3g/results.txt and replay/atoms.log"
+  },
+  {
+    "instance": "Atom/C_q1_s1_sto3g",
+    "historical_reported_upper": "-36.91165385874127",
+    "scope": "interval proof and archived independent replay; print mp.nstr rounds nearest; extract outward-safe endpoint on replay before precision count",
+    "proof": "f35704a5112d7a7295f76b84851bd9cad778d885 atoms-sto3g/results.txt and replay/atoms.log"
+  },
+  {
+    "instance": "Atom/N_q0_s3_sto3g",
+    "historical_reported_upper": "-53.71901016259396",
+    "scope": "interval proof and archived independent replay; print mp.nstr rounds nearest; extract outward-safe endpoint on replay before precision count",
+    "proof": "f35704a5112d7a7295f76b84851bd9cad778d885 atoms-sto3g/results.txt and replay/atoms.log"
+  },
+  {
+    "instance": "Atom/O_q0_s2_sto3g",
+    "historical_reported_upper": "-73.80415023325589",
+    "scope": "interval proof and archived independent replay; print mp.nstr rounds nearest; extract outward-safe endpoint on replay before precision count",
+    "proof": "f35704a5112d7a7295f76b84851bd9cad778d885 atoms-sto3g/results.txt and replay/atoms.log"
+  },
+  {
+    "instance": "Atom/F_q0_s1_sto3g",
+    "historical_reported_upper": "-97.98650495873595",
+    "scope": "interval proof and archived independent replay; print mp.nstr rounds nearest; extract outward-safe endpoint on replay before precision count",
+    "proof": "f35704a5112d7a7295f76b84851bd9cad778d885 atoms-sto3g/results.txt and replay/atoms.log"
+  },
+  {
+    "instance": "Atom/Ne_q0_s0_sto3g",
+    "historical_reported_upper": "-126.6045249968048",
+    "scope": "interval proof and archived independent replay; print mp.nstr rounds nearest; extract outward-safe endpoint on replay before precision count",
+    "proof": "f35704a5112d7a7295f76b84851bd9cad778d885 atoms-sto3g/results.txt and replay/atoms.log"
+  }
+]
