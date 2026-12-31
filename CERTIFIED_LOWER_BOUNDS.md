@@ -9431,3 +9431,11 @@ Frozen per-fiber proposals, exact all146 positivity and complete heterogeneous g
 | QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
 |---|---:|---:|---|---|
 | Hubbard/chain_14_P_4_10 | -117332882693911/163537696587776 | -117332882693911/11681264041984 | HUB-P14-U10-HETEROGENEOUS-FIBER-PSD | ready; independently exact unrestricted signed lower; material NONWIN |
+
+## HUB-P14-U10-CORRELATED-DIAGONAL-TRANSFER — exact correlated signed spectator lower (December 30 2026)
+
+Full prior nonnegative F potential, fixed half transfer, exact all146 positivity and complete global min. Strict material PASS. [Proof](research/certified-Hubbard-P14-U10-correlated-diagonal-transfer/RESULT.md).
+
+| QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Hubbard/chain_14_P_4_10 | -58468024642919/81768848293888 | -58468024642919/5840632020992 | HUB-P14-U10-CORRELATED-DIAGONAL-TRANSFER | ready; independently exact unrestricted signed lower; material PASS |

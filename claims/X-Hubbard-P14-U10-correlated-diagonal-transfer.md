@@ -2,7 +2,7 @@
 item: X-Hubbard-P14-U10-correlated-diagonal-transfer
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T01:34Z
 branch: research-index
 index_commit: 636b60f06dca254821ce9454c24b23b0f68325d5
@@ -16,3 +16,5 @@ budget: 2CPU15min1.5GiB aggregate≥1GiB scratch≤1GiB. Fixed first estimate/fa
 ---
 
 Fresh actual636b60f06dca254821ce9454c24b23b0f68325d5 audit7d540f3fc41c626c0fdc1ce77adbacf454134bfa0d9a4a0198c9548ac3a40844 clean, no untouched/blind overlap. Designab49057c9e5799ef3eed7a84ef0fbff7c03a6080b42aac6fa5adb380847aa687 independent PASSe027e712451f25d66704775001449dab3bb1e72b09e1d04caf51ae98fa7d8f36. No external edit.
+
+Independent full exact PASS all146, strict/material .03397178649902344t. [Proof](../research/certified-Hubbard-P14-U10-correlated-diagonal-transfer/RESULT.md). No physical spin inference or external edit.

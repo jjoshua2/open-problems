@@ -1,0 +1,27 @@
+{
+  "old_L": "-117332882693911/11681264041984",
+  "L": "-58468024642919/5840632020992",
+  "gain": "17811/524288",
+  "gain_display": 0.03397178649902344,
+  "U": "-994509395969/100000000000",
+  "ticks": [
+    -10010564684229,
+    -9945093959690
+  ],
+  "material": true,
+  "strict": true,
+  "estimates": 146,
+  "attempted": 146,
+  "passed": 146,
+  "fallback": 0,
+  "row_checks": 146146,
+  "min_margin": "1152481319955386235",
+  "limiting": {
+    "index": 0,
+    "up": 15,
+    "down": 15,
+    "eps_up": "17811/1048576",
+    "eps_down": "17811/1048576"
+  },
+  "scope": "Unrestricted signed physical M0 lower via correlated exact diagonal transfer, no q refit/physical spin inference"
+}
