@@ -1,0 +1,90 @@
+{
+  "model": "Hubbard",
+  "lattice": "rectangular-8x10",
+  "n_sites": 80,
+  "boundary": "P",
+  "params": {
+    "Nf": 35,
+    "U": 8,
+    "t1": 1,
+    "t2": -0.2
+  },
+  "instance_id": "Hubbard/rectangular-8x10_80_P_35_8_t12_-0.2",
+  "rows": [
+    {
+      "energy": -59.416,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 70,
+      "einf": 122.5,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "transformer BF",
+      "method_detail": "MARCH",
+      "method_as_published": "Transformer backflow + MARCH optimizer",
+      "family": "transformer / ViT",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Gu et al., Solving the Hubbard model with neural quantum states, Nat. Commun. 17, 7838 (2026), arXiv:2507.02644, doi:10.1038/s41467-026-74028-6",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-10-22",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-10-22",
+        "method": "source text of arXiv:2507.02644 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "−0.7427",
+        "note": "Supplementary Table 5, row 10 × 8, t' = -0.2; dl/gu-si.txt line 193; no error bar | Energy per site in units of t. PBC per the Supplementary Table 5 caption ('Raw data for the energies of Hubbard model under PBC'); U = 8 and hole doping 1/8 per the main text (Fig. 4 caption: 'U = 8 and hole doping δ = 1/8 under PBC'; the t' = -0.2 study: 'Lx × 8 with Lx ranging from 8 to 32, with t' = -0.2 and δ = 1/8'). H has -t' sum_<<ij>>, so t2 = t'. The 16 x 4 and 16 x 16 values at t' = 0 equal the arXiv text's -0.76298 and -0.75630 to the printed digits. No error bar printed. Version read: journal Supplementary Information (41467_2026_74028_MOESM1_ESM.pdf); the arXiv text has no raw-data table.",
+        "secondary_of": null
+      },
+      "artifacts": {
+        "code": "https://github.com/bytedance/laqx",
+        "read_from": {
+          "quote": "The initial version of the code for producing the results in this work is available on Code Ocean: https://codeocean.com/capsule/8740417/tree/v1. The full code is available at https://github.com/bytedance/laqx.",
+          "location": "Nature Communications journal HTML, Code availability (as amended by the Author Correction, Nat. Commun. 17, 11000)",
+          "checked_on": "2026-10-22",
+          "pass": "passes/code/code-links-2026-10-22.json"
+        }
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "checked_on": "2026-11-11",
+      "method": "table harvest of cached arXiv sources (match_tables.mjs --all), every matched paper read for this instance",
+      "screened": [
+        "arXiv:2610.30321",
+        "arXiv:2611.04333",
+        "arXiv:2111.10420",
+        "arXiv:2606.00924",
+        "arXiv:2210.05871"
+      ],
+      "found": 0,
+      "note": "Only papers whose tables matched the instance by size were read; not a citation screen."
+    },
+    {
+      "checked_on": "2026-11-11",
+      "method": "citation screen of ketboard-hubbard: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+      "screened": [
+        "arXiv:2610.30321",
+        "arXiv:2611.04333",
+        "arXiv:2111.10420",
+        "arXiv:2606.00924",
+        "arXiv:2210.05871"
+      ],
+      "found": 0,
+      "note": "5 citing works, 5 on arXiv, 5 fetched; 5 read in full, 0 excluded by a text filter (no energy to four decimals, or no QMBL model named)."
+    },
+    {
+      "checked_on": "2026-11-26",
+      "method": "table harvest of cached arXiv sources (match_tables.mjs --all), every matched paper read for this instance",
+      "screened": [
+        "arXiv:2611.26604",
+        "arXiv:2611.16430",
+        "arXiv:2506.08329",
+        "arXiv:2602.02665"
+      ],
+      "found": 0,
+      "note": "Only papers whose tables matched the instance by size were read; not a citation screen."
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+# Forecasts written before the test data were opened
+
+## F1. The short formula for the local field at U = 12 and U = 16 (2026-12-23, 20:22 UTC)
+
+`project.py ... exit1` replaces the 1,016 numbers of the tables `f0`, `fm` and `ja` by 11. The one environment term in the field is
+
+    log D(site holding the opposite spin) = const(own state) + g * n_open,      n_open = neighbours without an electron of the passing spin
+
+**Reasoning.** An electron passing through a site that already holds the opposite spin makes a virtual double occupation. Its amplitude is about t / (U - kappa n_open): every open neighbour lets it leave again and lowers its energy. Expanding the logarithm gives g = kappa / U, and a constant that falls by ln(U'/U).
+
+**Fitted at U = 8** on `a16_U8_all_terms.npz`: opposite - empty = -2.052, double - same = -1.574, g = 0.1406, so kappa = 1.12 t. (6x32: g = 0.1347.)
+
+**Forecast for the retrained tables, no new number:**
+
+| U | opposite - empty | double - same | g |
+|---|---|---|---|
+| 8 (fit) | -2.052 | -1.574 | 0.1406 |
+| 12 | -2.458 | -1.979 | 0.0937 |
+| 16 | -2.746 | -2.267 | 0.0703 |
+
+Success: every entry within 15%, and closer than leaving the U = 8 value unchanged. Test data: `a16_U12_trained.npz` and `a16_U16_trained.npz` of the thread "Test Hubbard state at other couplings". The U = 12 file appeared in the shared folder while this was being written; it was not opened, and nothing about its tables was known, before this file was committed.
+
+**Outcome of F1 at U = 12 (opened after commit d61fe5e): failed.** g went up, not down: 0.2170 against a forecast of 0.0937. Opposite - empty stayed at -2.047 (forecast -2.458). Double - same went to -1.911 (forecast -1.979, within 4%). The kappa / U reasoning is wrong for the learned gate.
+
+## F2. Relief per open neighbour at U = 16
+
+After the fact, the two values of g fit a line through zero: 0.1406 / 8 = 0.0176 and 0.2170 / 12 = 0.0181. Forecast for `a16_U16_trained.npz` (not in the shared folder when this was written): g = 0.285, success within 15%. Unchanged from U = 12 would be 0.217.
+
+## F3. The spin profile from the charge profile, one number
+
+A site's moment follows the average moment of its four neighbours, as in a classical magnet diluted by the holes (`molecular.py`):
+
+    2 M_i / (n_i - 2 D_i) = tanh( K n_i <M>_nn ),      M = 0 at the wall by symmetry
+
+n_i is the density, D_i the double occupancy, <M>_nn the mean staggered moment of the four neighbours. **K = 3.316 fitted on 6x16 and 6x32, U = 8, 1/8 holes**, rms 1.7% of the mean moment. Without the factor n_i the best fit is 9.4%.
+
+**Forecast:** with the same K and the measured n_i and D_i, the rule gives M_i within 10% rms on states not used in the fit, with no refit:
+- a) U = 12, 6x16, 1/8 holes (`a16_U12_trained.npz`; its tables were opened for F1, its order was not measured),
+- b) 1/12 holes, 6x24, charge period 12 (to be trained here),
+- c) 1/6 holes, 6x12, charge period 6 (to be trained here),
+- d) 1/8 holes, 6x16, charge period 4 (in training).
+
+Null model: the U = 8, period-8 profile as a sine of the new period with the same amplitude. The rule has to beat it.
+
+**Outcome of F3a (U = 12): failed.** The rule misses by 14.9% rms, above the 10% limit, and the U = 8 profile left unchanged does better (about 3%). The shape is right (refitting gives K = 3.131 and 2.4% rms), but K depends on U.
+
+## F4. The same rule with the field in units of the mean local moment
+
+    2 M_i / s_i = tanh( k n_i <M>_nn / s_mean ),      s_i = n_i - 2 D_i,  s_mean = its average over the cell
+
+Found after seeing U = 12, where it needs no refit: k = 2.61 fits U = 8 and U = 12 together. **Forecast with k = 2.61 for F3 b, c and d** (none of these states existed when this was written) **and for U = 16**: M_i within 10% rms, and closer than the null model. F3 with K = 3.316 is scored on b, c and d as well.
+
+Also for F4, e) half filling on 6x16, plain antiferromagnet, to be trained here with the same tables as the start: with double occupancy near 0.054 the rule gives a uniform M = 0.335 in this kind of state (AFQMC for the exact ground state is about 0.28, so this also shows how much the states overstate the moment).
+
+**Outcomes so far (k = 2.61 and K = 3.316 fixed, rms relative to the rms moment):**
+
+| test | F3 | F4 | null (sine, same amplitude) |
+|---|---|---|---|
+| c) 1/6 holes, 6x12, period 6 | 25.6%, failed | 10.6%, just missed | 72% |
+| d) 1/8 holes, 6x16, period 4 | 46%, failed | 47%, failed | 84% |
+| 16x32, period 8 (carried-over tables, so a weak test; not forecast) | | 4.9% | 4% |
+
+Refitting k gives 2.58 and 2.70: k itself moves by 4% or less, but near the threshold where the order disappears a small change in k is a large change in M.
+
+## F5. The same rule read locally
+
+Given the measured neighbours as well, M_i = (s_i / 2) tanh(2.61 n_i <M>_nn / s_mean). This doesn't amplify errors in k. Written before the 1/12-hole, half-filled, no-stripe and U = 16 states were measured: within 10% rms on each.
+
+**Outcome of F4b (1/12 holes, 6x24, period 12): failed.** 27.4% rms (F3: 36.4%), past the 25% failure mark, and the null model does better (12.5%). Best k there is 2.37.
+
+**Outcome of F5 at 1/12 holes: 7.8%, inside the limit, but it proves little.** M_i = 1.04 <M>_nn, which only says that the profile is smooth, does about as well over all states (`localnull.py`: 4.0% against 3.7% on unseen states). **The moment rule is not a law.** It describes the shape for well-developed stripes at 1/8 holes.
+
+## F6. Charge follows the square of the spin order
+
+First harmonics at 1/8 holes, period 8, U = 8: charge = 0.80 spin^2, within about 10%, for four published methods whose charge waves differ by a factor 4.6, and for our states. Seen after the fact. **Forecast** for the state started from a middle-sized stripe field (`runs/s_mid.npz`, not trained yet), at whatever order it has reached: charge / spin^2 between 0.64 and 0.96.
+
+**Outcome of F6: failed.** The middle start had charge / spin^2 = 1.12 after 100 steps (forecast 0.64 to 0.96). It was still far from converged, but the forecast was for "whatever order it has reached".
+
+**Outcome of F4e (half filling): inside the limit.** M = 0.319(2) against 0.334 from the rule with the measured double occupancy 0.0582, 4.7% off. F5 there: 2%.
+
+**Outcomes at U = 6, 16 and 20 (2026-12-24, states of the coupling thread, opened after F7 was committed), k = 2.61 fixed, rms relative to the rms moment:**
+
+| U | F4 | F5 | null (sine, same amplitude) |
+|---|---|---|---|
+| 6 | 4.3%, inside the limit but no better than the null | 1.1% | 4.5% |
+| 16 | 5.1%, **passed** | 1.6% | 7.7% |
+| 20 | 6.4%, **passed** | 2.1% | 8.2% |
+
+So at 1/8 holes with period 8 one number describes the moments from U = 6 to U = 20. The failures at other fillings and periods stand.
+
+**Outcome of F2 (U = 16): failed.** g = 0.230, 19% below the forecast of 0.285 (limit 15%).
+
+## F7. Relief per open neighbour at U = 6 and U = 20
+
+Written on 2026-12-24 after the coupling thread announced trained states for U = 6, 16 and 20 and before any of them was opened here; it also said that its U = 12 state was "halfway between the U = 8 and U = 16 states" in some setting, which was read but not used. The line through zero of F2, g = 0.0178 U, gives **g = 0.107 at U = 6 and 0.357 at U = 20**, within 15% each. If g instead levels off with U, U = 20 comes out low and U = 6 high. F4 and F5 are scored on U = 6 and 20 with the same limits as on U = 16.
+
+**Outcome of F7.** U = 6: g = 0.104 against 0.107, **passed**. U = 20: g = 0.222 against 0.357, **failed**. The strength grows in proportion to U up to about U = 12 (0.104, 0.141 to 0.161, 0.217 at U = 6, 8, 12) and then stays at 0.22 to 0.23. At U = 8 the two trainings we have give 0.141 and 0.161, so single values are uncertain by about 15%.
+
+## F8. The local-energy factor on a doped Hubbard state (12x12, 1/6 holes, U = 10)
+
+Written on 2026-12-24 before any direct sampling of the multiplied state. Host: the unpaired stripe state trained for 150 more steps (`s12b_U10`), training average -0.76197. Reweighting 512 of its samples at t = 0.06 (q = 469, m = -0.7620 per site) forecasts a gain of 0.0034(7) on those samples. **Forecast for direct sampling: -0.7646(6) per site**, failure outside two standard errors. Listed value: -0.76179.
+
+## F9. The same at U = 15
+
+Written on 2026-12-24 before any direct sampling of the multiplied state. Host: `s12b_U15`, trained for up to 150 more steps, last training averages about -0.6662. Reweighting 512 of its samples at t = 0.05 (q = 399, m = -0.6663 per site) gives a gain of 0.0029(8). **Forecast for direct sampling: -0.6691(8) per site**, failure outside two standard errors. Listed value: -0.66690.

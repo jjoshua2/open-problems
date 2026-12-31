@@ -1,0 +1,5 @@
+"""free linear fit that also has the coefficients of a smaller cell, times one number, as a direction: pfitsave2.py state.npz out.npz reg small.npz features.npz ..."""
+import sys, numpy as np, fit, lfit, ppf, prf
+st, d = ppf.load(sys.argv[1]); reg = float(sys.argv[3]); cs = np.load(sys.argv[4])['coef']; zs = [np.load(f) for f in sys.argv[5:]]; F, H_, e, ch = (np.concatenate([z[k] for z in zs]) for k in ('f', 'fh', 'e', 'ch')); fit.L = L = int(zs[0]['L']); nc = int(zs[0]['ncl']); m = F.shape[1] // nc // 128
+lab, n = lfit.groups(1, nc, ch=lfit.NM); lab = lab.reshape(nc, 6, 128)[:, :m].ravel(); A, B = (np.hstack([fit.reduce(X, lab, n), (X @ cs)[:, None].astype(float)]) for X in (F, H_)); print('n', len(e), 'E0', e.mean() / L, 'gain', *fit.cv(A, B, e, ch, [reg], k=8), 'one number alone', *fit.cv(A[:, -1:], B[:, -1:], e, ch, [.03], k=8))
+mu, (c,) = fit.solve(A, B, e, [reg]); print('multiple of the small cell', c[-1]); coef = np.where(lab >= 0, c[np.maximum(lab, 0)], 0.0) + c[-1] * cs; st.save(sys.argv[2], coef=coef, c0=1 - mu @ c, x=zs[-1]['x'], it=0)

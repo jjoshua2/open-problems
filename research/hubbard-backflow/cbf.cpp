@@ -40,6 +40,7 @@ static const int RM = 64;
 struct Pars {
   int L, N, KB; double U; const int *nn, *nbB;               // (L,4) order +y -y +x -x; (L,KB), slot 0 = the site, 1..4 = its neighbours
   const double *Phi, *b, *f0, *fm, *hop, *kap, *ja, *prof, *w, *u, *v;   // (2L,N) (KB) (1024) (1024) (4,4,4) (5,2,4) (1024) (L) (L,L) x 3
+  double t2; const int* dg;                                  // diagonal hopping (enters H as -t2, like the 1 of the neighbours) and the four diagonal sites (L,4)
 };
 static const int SW[4] = {0, 2, 1, 3}, ES = 6, PW[5] = {1, 4, 16, 64, 256};
 struct Model : Pars {
@@ -51,7 +52,9 @@ struct Model : Pars {
     hask = false; for (int q = 0; q < 40; q++) if (kap[q] != 0) hask = true;
   }
 };
+static double* RR = nullptr;                                  // if set, ceval also writes sum over moves of |H(x,x') psi(x') / psi(x)|^2
 template <class R> struct Chain {
+  double rr = 0;
   const Model* m; int L, N, C, KB; std::vector<int8_t> s; std::vector<R> T, TE, Tr, TEr, gu, VM, X_, Ud, G, GE; std::vector<int> at, idx, code[2]; std::vector<double> E, fq, fs, fp, M, W, work; std::vector<I> piv;
   double lj, logdet; int sg; bool cached = false; Rng r; long acc = 0, prop = 0;
   std::vector<int> slot, pos; std::vector<double> Zk; int nk, kl[512], un[RM]; std::pair<int, double> ul[RM][130];
@@ -214,9 +217,10 @@ template <class R> struct Chain {
     }
   }
   double eloc() {
-    cache();
+    cache(); rr = 0;
     double e = 0; for (int i = 0; i < L; i++) if (s[i] == 3) e += m->U;
-    for (int i = 0; i < L; i++) for (int d = 0; d < 4; d++) { int j = m->nn[4 * i + d]; for (int bit = 1; bit <= 2; bit++) if ((s[i] & bit) && !(s[j] & bit)) e -= prepare(i, j, s[i] ^ bit, s[j] ^ bit); }
+    for (int i = 0; i < L; i++) for (int d = 0; d < 4; d++) { int j = m->nn[4 * i + d]; for (int bit = 1; bit <= 2; bit++) if ((s[i] & bit) && !(s[j] & bit)) { double v = prepare(i, j, s[i] ^ bit, s[j] ^ bit); e -= v; rr += v * v; } }
+    if (m->t2 != 0) for (int i = 0; i < L; i++) for (int d = 0; d < 4; d++) { int j = m->dg[4 * i + d]; for (int bit = 1; bit <= 2; bit++) if ((s[i] & bit) && !(s[j] & bit)) { double v = m->t2 * prepare(i, j, s[i] ^ bit, s[j] ^ bit); e -= v; rr += v * v; } }
     cached = false; return e;
   }
   double logpsi() const { return logdet + lj; }
@@ -248,7 +252,7 @@ int ceval(const Pars* p, int n, const int8_t* conf, double* oe, double* ol, int*
     for (int z = 0; z < n; z++) {
       memcpy(c.s.data(), conf + (size_t)z * L, L);
       if (!c.refresh()) { bad++; ol[z] = -INFINITY; osg[z] = 0; if (oe) oe[z] = NAN; if (O) memset(O + (size_t)z * nP, 0, sizeof(float) * nP); continue; }
-      if (oe) oe[z] = c.eloc(); ol[z] = c.logpsi(); osg[z] = c.sg; if (!O) continue;
+      if (oe) { oe[z] = c.eloc(); if (RR) RR[z] = c.rr; } ol[z] = c.logpsi(); osg[z] = c.sg; if (!O) continue;
       std::fill(g.begin(), g.end(), 0.0); std::fill(H.begin(), H.end(), 0.0); double* o = g.data() + 1; const int8_t* s = c.s.data(); c.cache();
       for (int k = 0; k < m.N; k++) { int r = c.at[k], t = r / L, i = r - t * L, pr = s[i] == 3; const double* e = &c.TEr[(size_t)k * C]; for (int d = 0; d < KB; d++) { int j = m.nbB[i * KB + d]; double x = e[t * L + j]; o[cb[d]] += x; if (d < 5) o[ckap[(d * 2 + pr) * 4 + c.st(s[j], t)]] += x; } }
       for (int a = 0; a < C; a++) {
@@ -276,5 +280,6 @@ int clocal(const Pars* p, int n, const int8_t* conf, double* oe, int KS, float* 
         for (int d = 0; d < KS; d++) { int j = m.nbB[i * m.KB + d]; size_t q = ((size_t)z * C + a) * KS + d; g[q] = (float)(E[0] * y[o + j]); k_[2 * q] = k < 0 ? 0.f : (float)c.TEr[(size_t)k * C + o + j]; k_[2 * q + 1] = k < 0 ? 0.f : (float)c.TEr[(size_t)k * C + L - o + j]; } }
     } }
   return bad; }
+void crr(double* p) { RR = p; }
 void cthreads(int n) { scipy_openblas_set_num_threads64_(n); }
 }
