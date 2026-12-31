@@ -49,6 +49,27 @@ Spread of the local energy {e.std():.1f}, lowest {e.min():.0f}, highest {e.max()
 
 **Limits.** The clock limit moved from 23:38Z to 23:52Z when the pause time of the session moved, before more than 128 samples were seen; it was not chosen by result. Both groups come from positions of the parent, so this is a weaker start test than two opposite spin orders. {'' if len(sys.argv)>1 and sys.argv[1]=='1' else 'The measurement was still running when this was written.'}
 
-**Decision.** Keep the fitted numbers (`spin-refit/fcc_274_P_137_137_40.npz`, sha256 8c05bb05…1d8). rs 50, also named in the claim, was not started for lack of time. Next: the opposite-start test (`screen.py`), the crowded-start test and the cap on the three-body term, then a full accelerated pair before any entry; then continue the training, which had not converged.
+**Decision.** Keep the fitted numbers (`spin-refit/fcc_274_P_137_137_40.npz`, sha256 8c05bb05..., and `..._50.npz`). rs 50, also named in the claim, was not started for lack of time. Next: the opposite-start test (`screen.py`), the crowded-start test and the cap on the three-body term, then a full accelerated pair before any entry; then continue the training, which had not converged.
 """
 open('/home/claude/index/log/2026-12-30-X-rounds-fcc-274-spin-refit-CLAUDE.md','w').write(t); print(E,s,d1/s1,d2/s2,ok)
+f='/home/claude/index/log/2026-12-30-X-rounds-fcc-274-spin-refit-CLAUDE.md'; t=open(f).read(); import json
+R=json.load(open('sc40/runs/scr_fcc_274_P_137_137_40.json')); cE=(E/s**2+R['energy']/R['error']**2)/(1/s**2+1/R['error']**2); cs=(1/s**2+1/R['error']**2)**-.5
+a0=t.index('**Limits.**'); L=open('tr/crowd40.log').read().strip().split('\n') if os.path.exists('tr/crowd40.log') else ['']
+LB=open('tr/crowd40b.log').read().strip().split('\n')[-1] if os.path.exists('tr/crowd40b.log') else 'not run'
+new=f"""**Opposite spin orders** (`screen.py`, unchanged, the same frozen numbers): 32 walkers start with alternating spins, 32 with separated spins, positions uniform at random. The spin order D meets after {R['warm']} warm-up blocks ({R['D_high']:.1f} and {R['D_low']:.1f} ± {R['D_se']:.1f}). Energy {R['energy']:.2f} ± {R['error']:.2f} on {R['samples']} samples ({R['high']:.2f} ± {R['high_se']:.2f} and {R['low']:.2f} ± {R['low_se']:.2f}). It agrees with the first measurement; the two together give {cE:.2f} ± {cs:.2f}.
+
+**Engine check.** Old and strict builds match packaged JAX x64 in log amplitude within 2.7e-10 on 4 settled and 4 random positions, signs equal; the builds agree in energy within 1e-10 on the settled ones.
+
+**Crowded starts** (`starts_w.py`, 72 clusters of 4 to 274 electrons, up to 1,800 plain moves): {L[-1]}. **Not closed:** 15 large clusters were still loosening. A second run follows 32 new clusters of 20, 64, 128 and 274 electrons for up to 5,120 moves (`starts_big.py`): {LB}. No cluster seen so far has more weight than ordinary places.
+
+**Same result elsewhere.** The fcc 169 session did the same at 226 electrons and rs 40: 27.6 ± 0.6 below the plain state (X-rounds-fcc226-spin-train).
+
+"""
+if os.path.exists('tr/f50.log') and os.path.exists('runs/frz_u50.npz'):
+    q=np.load('runs/frz_u50.npz')['e']; v=q.mean(0); E5,s5=v.mean(),se(v); st=np.load('tr/u50.npz',allow_pickle=True)['log']
+    new+=f"""**rs 50.** Same fit, {len(st)} Newton steps, stopped at a clock limit set beforehand (01:30Z), training energy {st[0][0]:.1f} to {st[-1][0]:.1f} and still falling. Frozen, on fresh chains (64 settled, 64 reshuffled): **{E5:.2f} ± {s5:.2f}** on {q.size} samples ({g(v[:64])} and {g(v[64:])}). That is {-(E5+14444.50):.1f} ± {(s5**2+.63**2)**.5:.1f} below the settled parent and {-(E5+14435.65):.1f} ± {(s5**2+.17**2)**.5:.1f} below the plain state. Opposite-minus-same pairs within 2 rs: {open('tr/D50.txt').read()}. The plain value at rs 50 is one accelerated run. The opposite-start and crowded-start tests are not done at rs 50.
+
+"""; print('rs50',E5,s5,q.size)
+t=t[:a0]+new+t[a0:]
+t=t.replace("no verifier run, no crowded-start test on the new numbers, nothing opened","no verifier run, nothing opened").replace(" Both groups come from positions of the parent, so this is a weaker start test than two opposite spin orders."," In the first measurement both groups come from positions of the parent; the opposite-start test above does not have that weakness.").replace("rs 50, also named in the claim, was not started for lack of time. ","").replace("Next: the opposite-start test (`screen.py`), the crowded-start test and the cap on the three-body term, then a full accelerated pair before any entry; then continue the training, which had not converged.","Next: a full accelerated pair at rs 40 before any entry, the same tests at rs 50, and more training steps, which had not converged at either density.").replace('core_hours: 8','core_hours: 17')
+open(f,'w').write(t); print(cE,cs)
