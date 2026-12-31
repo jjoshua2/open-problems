@@ -2,7 +2,11 @@
 
 **Follow-up.** [Sharing the final amplitude coefficients across sizes](share.md) lowered energy in all four trials on two held-out banks. This small paired improvement leaves the phase comparison below unchanged.
 
-The [twist comparison](twist.md) locates most of the 128 response in the fluid. At 64 a lattice rotation connects the two boundary conditions.
+The [twist comparison](twist.md) locates most of the original 128 response in the fluid. At 64 a lattice rotation connects the two boundary conditions. [Fresh independent fluid chains](fresh.md) missed the three-error confirmation threshold for sharing and did not reproduce the energy split. The Bragg power difference did repeat.
+
+![Energy gaps by twist, paired boundary response and savings from the shared coefficients](comparison.svg)
+
+Run `bash dilation33/confirm.sh` from the research root for the [compact checks](confirm.sh) on the 33 data and the figure. The measurement commands and limitations are in the individual notes.
 
 **At 64 electrons the crystal wins. At 128 the ordering is unresolved.** These are fresh variational Monte Carlo estimates for triangular tori with all spins up. Use the two final twists with equal mass. Energies, kinetic terms and changes are in µHa per electron. A positive gap means the fluid is higher. These cells have no QMBL row.
 
