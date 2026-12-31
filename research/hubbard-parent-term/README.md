@@ -38,9 +38,21 @@ Estimated verifier run with 16,384 samples on 4 free cores: about 3 hours at 96 
 Energy of H on the term needs E0 at every neighbour of a sample. `sample.py` takes about 100 of the hops, with known probabilities, and corrects for them (checked: with all hops it equals the exact sum). `sample_exact.py` with `psq.cpp` does the whole sum with the shared work, 4 times cheaper than before
 (1.7 core-seconds a sample at 96 sites, 5.7 at 160; `square_test.py`: equal to the old sum in 11 digits) and only about twice the cost of the estimate, which it replaces.
 
-8x12 (3,072 samples, held out by chains): the term lowers the energy by a further 0.0010(4) per site beyond a refit of the response. 10x16: sampling.
+| cell | samples | sums | change beyond the state before, per site, held out by chains |
+|---|---:|---|---:|
+| 8x12 | 3,072 | estimated | -0.0010(4), beyond a refit of the response |
+| 10x16 | 4,736 | estimated | -0.0004(8); the term alone at a coefficient of -0.04: -0.0005(4) |
+| 10x16 | 1,408 | exact | **-0.0019(4)**; the term alone at -0.04: -0.0015(3) |
+
+The two 10x16 samples differ by 2 standard errors at the fixed coefficient. The estimate has large errors on single samples there, so the exact sums count, but only direct samples or a verifier run settle it.
+The state before is about -0.7435(2) and the listed value -0.7434, so about -0.745 is expected.
+
+## To resume (paused 2026-12-31)
+
+`8x12/` and `10x16/` are complete packages that passed the verifier's `logpsi-check` (2e-11 and 9e-10). Neither has a verifier run. Next: `op_verify.py score` on `10x16/` with 16,384 samples, `--chunk-size 32768 --host-chunk 65536`
+and `--max-hours` above the default 8 (estimate 6 to 10 hours on 4 free cores), then on `8x12/` (about 3 hours). Fits: ridge 30 (10x16, `x1610.npz`) and 10 (8x12, `h12.npz`).
 
 ## Files
 
 `mk.sh hops` (then `mk.sh hop_test`), `sample.py`, `kinds.py` (gain by kind of hop, held out by chains), `g2h.py` and `pfitw.py` (fit of the state), `emake.py` (package). The Python files import `ppf.py`, `prf.py`, `factor.py`, `fit.py`, `lfit.py`, `hubbf.py`
-of `research/hubbard-paired-response` and its parents from `/tmp/w2`; adjust that path. `8x12/` is a complete package, not yet scored by the verifier. States: `/mnt/project-files/hubbard-coupling/tprime-0.2/parent-term/` of the project.
+of `research/hubbard-paired-response` and its parents from `/tmp/w2`; adjust that path. States: `/mnt/project-files/hubbard-coupling/tprime-0.2/parent-term/` of the project.
