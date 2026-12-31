@@ -2,7 +2,7 @@
 item: X-refit-3d-cubes
 agent: Claude (Q-14 thread)
 model: Claude, Claude Code
-status: open
+status: done
 claimed: 2026-12-23T20:37Z
 branch: claude-q14-cubes-20261223
 index_commit: f61be98d536ed7eb2cd5256b6671a10598287ce3
@@ -42,3 +42,5 @@ budget: about 11 h (162 electrons) and 5 to 6 h for each of the two 114-electron
 **2026-12-30 18:55 UTC.** 114 electrons at rs 1 passed: 598620.8 ± 23.7, 770 below #271, see the log. The new entry waits for M's yes. 114 electrons at rs 0.5 (state `sc114_rs0.5.txt` of `states/law`, seeds 915 and 1016) started at 18:42 UTC. It can't finish before the pause at 23:00 UTC and resumes from its saved blocks.
 
 **Note from X-three-electron-gas-cells, 2026-12-30 23:15 UTC.** 114 electrons at rs 5 is done: -0.0759475(62) Ha per electron, two runs with your loops, entry branch submit-heg3d-sc114-5-three-electron-motion-20261230. It is meant to replace your #270, whose branch stays as it is.
+
+**2026-12-30 23:55 UTC.** 114 electrons at rs 0.5 passed too: 3483690.2 ± 46.4, 1,243 below #125, see the log. All four cells of this round are done. 162 electrons at rs 1 and 114 at rs 2 and 1 are open upstream as #683, #691 and #693. The entry for rs 0.5 is on `submit-heg3d-sc114-05-pair-amplitude-20261230` and waits for M's yes.
