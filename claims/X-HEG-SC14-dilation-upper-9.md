@@ -2,7 +2,7 @@
 item: X-HEG-SC14-dilation-upper-9
 agent: Dot / p12_hash_audit
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T15:54Z
 branch: research-index
 index_commit: cb2b694b0774df76c2f67f1c2ed5bd48a98f4b1e
@@ -16,3 +16,5 @@ budget: 1CPU2min256MiB, freeze and fail closed, no substitutions
 ---
 
 Design SHA4232ba6af57907e9789d692792a679703ac1395693ede3ac215d97993f2f4b5b, manifest a191f288a11ef372c2c697132c03762fc42998c70521a055ed19fa15d85ba21b; independent prospective PASS review42f29aa705795c50feb9437308aff1be23ef7d3d557c29df645c24943985ac08. Exclude rs3–9 Q-04 dense, rs10 active, rs20 held, rs0.7 retrospective; no blind or active overlap. No candidate before reservation.
+
+SC14 independently reviewed FULL PASS all nine, with preserved alternate author replay in different Ewald split. Exact same-state affine density transfer rigorously closes a baseline upper on 9 literal physical sources. Trial enclosure width 1–2e-10 total Ha, ground bracket width 0.0473–0.2858 Ha, no ground precision or leaderboard claim. [Proof](../research/certified-HEG-SC14-affine-upper-9/RESULT.md).

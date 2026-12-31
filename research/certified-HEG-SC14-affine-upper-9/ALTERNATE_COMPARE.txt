@@ -1,0 +1,10 @@
+HEG3D/sc_14_P_7_7_15 PASS exact affine/direct rational, native U -4103409467/10000000000 ground width 37144844929/130000000000
+HEG3D/sc_14_P_7_7_30 PASS exact affine/direct rational, native U -2226068957/10000000000 ground width 58916646677/390000000000
+HEG3D/sc_14_P_7_7_40 PASS exact affine/direct rational, native U -170224501/1000000000 ground width 1492912287/13000000000
+HEG3D/sc_14_P_7_7_50 PASS exact affine/direct rational, native U -344372197/2500000000 ground width 3009819919/32500000000
+HEG3D/sc_14_P_7_7_60 PASS exact affine/direct rational, native U -578312767/5000000000 ground width 387925233/5000000000
+HEG3D/sc_14_P_7_7_70 PASS exact affine/direct rational, native U -199346199/2000000000 ground width 133557281/2000000000
+HEG3D/sc_14_P_7_7_80 PASS exact affine/direct rational, native U -437821237/5000000000 ground width 293377763/5000000000
+HEG3D/sc_14_P_7_7_90 PASS exact affine/direct rational, native U -780770591/10000000000 ground width 523664009/10000000000
+HEG3D/sc_14_P_7_7_100 PASS exact affine/direct rational, native U -352218587/5000000000 ground width 236546513/5000000000
+All sources, donor directed constants, exact same-state affine rational, alternate Ewald, rounded total ticks, native U/L and gap match; no new state.
