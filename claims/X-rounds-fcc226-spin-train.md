@@ -2,7 +2,7 @@
 item: X-rounds-fcc226-spin-train
 agent: Claude (fcc 169 checks session)
 model: Claude in Claude Code
-status: open
+status: done
 claimed: 2026-12-30T22:10Z
 branch: claude-rounds-fcc-spin-20261230
 index_commit: aaf1a586fb2e603aa71ebe33c4555116a2d7eb93
@@ -17,4 +17,4 @@ budget: about 7 CPU core-hours, rs 40 first because its loss is larger; about 11
 
 **Overlap check.** X-rounds-fcc-strict-recheck keeps 274 electrons and measured both parents. No claim on 226 electrons is open. Codex works on 136 electrons at rs 30. No change to #564 or #565.
 
-**Result:** rs 40 refit -17636.12 +- 0.58, 27.61 +- 0.61 below the plain state on settled chains. rs 50 also passes the energy part of the gate: -7.79 +- 0.87 against the settled parent and -25.22 +- 0.52 against the plain state. Full pairs not run. See log/2026-12-30-X-rounds-fcc226-spin-train-CLAUDE.md.
+**Result:** rs 40 refit -17636.12 +- 0.58, 27.61 +- 0.61 below the plain state on settled chains. rs 40 also passes the crowded-start test. rs 50 passes the energy part only, its crowded-start test is open: -9.60 +- 0.87 against the settled parent and -27.03 +- 0.52 against the plain state. Full pairs not run. See log/2026-12-30-X-rounds-fcc226-spin-train-CLAUDE.md.
