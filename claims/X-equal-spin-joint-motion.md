@@ -18,3 +18,5 @@ budget: 4 CPU cores, about 10 hours with the official run
 **Overlap check.** All-alike cells already have this term in `qmbl-gas-rounds` (`P2`). For cells with both spins only our own forecasts exist.
 
 **Progress.** Before training, 24.4 ± 3.4 lower on common samples of the plain state.
+
+**2026-12-31T00:40Z, paused until January 5.** Term built and tested (`h0`, `h2`, `g0`, `g2` in `state.py` and the engine). 26 electrons, rs 1, plain state after training 41.6 ± 6.4 µHa per electron lower on common samples (part of it may be longer training). Spin-0 parts not compared yet, no official run. Continue from `research/new-terms-on-the-full-state/RESUME.md` on the branch.
