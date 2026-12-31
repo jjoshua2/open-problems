@@ -43,7 +43,7 @@ The [rounds crystal](log/2026-12-25-X-gas-crystals-3d-Claude.md) is 33 and 16 µ
 - **Gain, 216 electrons:** three training steps already gave -9417.4 ± 0.5 at rs 80 against -9390.6. That was the old build, so repeat it in strict double. A harmonic estimate puts the other densities 12 to 24 below the listed values.
 - **Two rows per run:** the state with all spins alike is also valid for equal numbers of up and down.
 - **First test:** 64 electrons, rs 125, all spins alike. Use the strict double build, because [the old one sampled wrongly](audit/heg113/PRECISION.md).
-- **First result, December 30:** [-6259.88 ± 0.04](log/2026-12-30-Q-21-CLAUDE.md) at rs 125 from our own sampling, 16.8 below the listed value, and random starts find the crystal. A verifier run is under way.
+- **First result, December 30:** [-6259.88 ± 0.04](log/2026-12-30-Q-21-CLAUDE.md) at rs 125 from our own sampling, 16.8 below the listed value, and random starts find the crystal. One full run of the first sampler gives -6259.71 ± 0.07 with warnings. The second sampler is open.
 - **Stop:** not 3 standard errors below -6243.1 after training, or random starts that don't order within the verifier's warm-up. At rs 100, 17% of the chains already sat apart, so check this at 64 electrons before 216.
 - **Not known:** the cost of a full run at 216 and 512 electrons.
 
