@@ -1,0 +1,15 @@
+# Independent read-only SOC9 exact replay (coordinator transcription)
+Canonical independent precompare digest 8cbc8fcbff798c16c528ccaa0aa9b97f3aeab5697687318ba9a747689e252dea frozen before opening author's outcome/mapping/source receipts and reproduced identically before comparison. Independent native H5 Dread API rather than author parser. Both pinned source and donor byte SHA and prior donor full retained9 replay. Pseudo-spin-major literal fermionic CAR and independent archived-weight permutation, all 3,072 SF/PH offdiagonal transitions, 4×4096 strict rows in full total charge blocks. Characteristic-polynomial/Descartes approach to 3×3 complex Hermitian Schur inertia independent from author pivot path; all120 global lower rank endpoints and zero-pivot controls. Omitted cutoff exact0, binary interaction bound205/140737488355328. Runtime1.552s, peak32832KiB, minimum available8605940KiB.
+After independent freeze all members of author AUTHOR.sha256 authenticated; compared every source floating path/hex/shape, SOC flags, donor prior replay, full mapping JSON (54 main complex vectors,162 extracted entries,18 projection coefficients/all tau), all52 local block sizes, strict minimum rows/λ, all16,384 exact weighted rows, every120 global endpoint, both block 3×3 Schur entries and exact strict inertia counts, totals/gains/deficits. No differences. Scalar both −116.6221727711, transferred row all-Fock −115.3802589661 / conditional N36 −115.3802589601; retained −115.1474407891 / −115.1474407831 eV; gains1.474731982 /1.474731988, nominal deficits2.27567045173461 /2.27567044573461. Both prospective gates pass, all-Fock unconditional only used in registry. No source tuning or independent optimization after freeze. Agent had read-only process capability and no writable evidence files, actual independent precomparison digest reported above. No fabricated peer archive.
+
+Additional full frozen digest receipts (reported from worker's existing independent transcript, not recalculated here):
+- source bits 82e0414ac97525403ae850dc0d59bdd938b2e5190bc0923753c21a8f65fedf68
+- complex mapping cf99a6c48d6ed345ef6fac30bbe12e17a72fba65256b347bc5572e1f28219895
+- scalar rank d6770ad42cec2b48b077418521535d4970806228e75d65514a4e9cfcaee5fc72
+- candidate rank 3e3f3f3fbec896c5154c2b04a9e17c8ca63f1c04136f53c05a90f7b0358c4ab6
+- scalar row 60a3ca44d5291c40837c19a8b40d1c71df80193efca1eac3b147a4e77dd010ca
+- scalar retained 920ede49c41c75a155229bb028478970a55b450de2b405d4a068d2b24728cc5c
+- candidate row 5b529a6a498ab5ddc5f0a2b5cdd9e6305afe934b6f41047469e1994120eedef6
+- candidate retained 7166960abfd435b697b89a444da6a4100c48f872f7bc5b961816996186a55a8d
+
+Strict local minima ticks scalar both −16982469301, candidate row−17718780760, retained−17485962583; literal SF/PH transitions3072. Exact imaginary diagonal absolute17664293626932621/5192296858534827628530496329220096. First computation1.552066386s. Comparison reran same fixed deterministic replay digest and matched asserted fields; no changed candidate or tuning.

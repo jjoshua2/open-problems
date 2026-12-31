@@ -1948,3 +1948,7 @@ A donor TB19 r/V interpolation transfers to literal TB119, with exact robust loc
 ## Exact fixed-charge product transfer to open doped Hubbard (December 31 UTC)
 
 Four same-density open8×8 tiles yield trial expectation exactly4E_O in P16×16 because cross hopping shifts tile-resolved charges. Existing P256 lower transfers to new literal O64 ID (+.047042t/site vs matched old floor); inherited parent certification, not new numerical discovery. [Proof](research/certified-Hubbard-O64-doped-four-tile-floor/RESULT.md). Blind trial untouched.
+
+## Complex bath-vector SOC transfer (December 31 UTC)
+
+Fixed noSOC9 donor law survives actual SOC source via complete complex cross projection, Hermitian inertia and total-charge sectors. First unconditional SOC9 lower, +1.474731982eV vs matched scalar. [Proof](research/certified-impurity-SOC9-complex-bath-transfer/RESULT.md). Conditional fixed N only separately; nominal DMRG not a rigorously certified upper.

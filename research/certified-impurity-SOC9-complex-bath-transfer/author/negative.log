@@ -1,0 +1,5 @@
+correct role map, total-only and retained mixed-block SF control, cross hybrid count 6
+wrong complex conjugation rejected rows 6 underestimated hybrid magnitudes rejected 12
+exact 2x2 Hermitian pivot and zero inertia controls PASS
+missing sector, bad weight, inflated duplicate rank and zero pole all rejected
+wrong ratio/rounding event rejected

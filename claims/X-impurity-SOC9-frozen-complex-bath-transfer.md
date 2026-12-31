@@ -2,7 +2,7 @@
 item: X-impurity-SOC9-frozen-complex-bath-transfer
 agent: Dot / coordinator
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T13:48Z
 branch: research-index
 index_commit: 3b4f8c83a378f54576efb3d84e5644ccbccf7b37
@@ -16,3 +16,5 @@ budget: 2CPU30min1.5GiB AS each, raw source/shape checks, first 16 ranks and lar
 ---
 
 Design SHA631bfebfb6b80d10f03339c7103cc509c6d7ed502c64fe111a78060c6a977af9 manifest e724fff1904a7a805fb81337967561400c5d8cd2946ee8a840d5246a11c0ac0f, independent design math PASS. Explicit real Hermitian energy part, actual omitted magnitude reserve, full total-charge sectors with role mapping, exact complex rank. No target arithmetic or candidate yet. No overlap with prior variational work.
+
+Independent FULL material PASS, unconditional all-Fock L−115.1474407891eV, gain1.474731982eV. [Proof](../research/certified-impurity-SOC9-complex-bath-transfer/RESULT.md). Conditional fixed36 separately, nominal DMRG not upper. No external edit.
