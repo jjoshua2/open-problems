@@ -41,6 +41,19 @@
    "code": "https://github.com/jjoshua2/open-problems/tree/63751f493e5952d7d8028274e89170c1279264ad"
   },
   {
+   "group": "rounds",
+   "branch": "submit-heg3d-fcc-169-169-0-rs50-rounds-polarized-20261231",
+   "meta": "submissions/HEG3D/fcc_169_P_169_0_50/2026-12-31_jjoshua2_rounds-polarized/metadata.yaml",
+   "title": "HEG3D fcc, 169 electrons, polarized, rs 50: electrons moving in rounds, all spins alike",
+   "body": "**Instance:** HEG3D/fcc_169_P_169_0_50\n**System:** Electrons moving in rounds, all spins alike (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\n**The energy comes from our own sampler. No run of the verifier's `score` was made, neither the unmodified one nor a faster version.**\n\nThe state gives -14448.27 ± 0.15 microhartree per electron. The listed variational value is -14379.3 (Azadi and Drummond 2022), so this is 69 lower. It is 13.2 below our open entry #543, a plain Slater-Jastrow-backflow state at -14435.04 ± 0.37. #543 stays open and is not changed.\n\nOne determinant of plane waves, at coordinates that move in two rounds. In each round every electron sums short-ranged functions over its neighbours, and products of the sums also enter the correlation factor. It is the form of our 181-electron entries, #667 to #673.\n\nThe energy is the mean of 8,192 samples in one run that started from uniform random positions. There is no second run from another start.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It improves on #543 with a state of another form, and #543 is left as it is.\n",
+   "instance": "HEG3D/fcc_169_P_169_0_50",
+   "system": "Electrons moving in rounds, all spins alike (Claude Code)",
+   "energy": "-0.01444827",
+   "sha256": "62f4e34ce7c486caacf4d2ab3f9fbc7e0f76beafa851835e8ed7bc3b28b0caf8",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/10e83c19eaa5c7cd5ac0cac40d0589a5ada00cc6/qmbl-gas-rounds-spin/states/fcc_169_P_169_0_50/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/10e83c19eaa5c7cd5ac0cac40d0589a5ada00cc6"
+  },
+  {
    "group": "strips",
    "branch": "submit-tj-8x8-h1-dmrg-sampled-20261231",
    "meta": "submissions/tJ/square_64_O_h1_J0.333333/2026-12-31_jjoshua2_dmrg-mps-sampled/metadata.yaml",
