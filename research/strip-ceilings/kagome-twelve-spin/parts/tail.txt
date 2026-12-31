@@ -1,0 +1,88 @@
+# ============================================ DATA AND MAIN ============================================
+def unpack(n,s): return np.frombuffer(base64.b64decode(s),'<i2').astype(np.float64)[:n]
+# FIELD: for every site of a period the sizes {rank: channels} of the operator's bond behind it, and its transitions
+# {"operator rank before rank after": [scale, 16-bit integers]}. The first and last channel of rank 0 are "nothing yet" and "finished".
+FIELD=json.loads("""@FIELD@""")
+# A small state to start from: for every site {"spin left, spin right": [columns, scale, 16-bit integers]}.
+SEED=json.loads("""@SEED@""")
+# The gate, compressed: for every total spin of the twelve spins an orthogonal matrix between its multiplets, see gate().
+GATE="""@GATE@"""
+def table(x,cols): return (x[0]*np.frombuffer(base64.b64decode(x[1]),'<i2').astype(np.float64)).reshape(-1,cols)
+class Stored:
+    def __init__(S):
+        S.W=len(FIELD); S.st=[]; S.T=[]
+        for sizes,t in FIELD: S.st.append({int(r):{('S' if i==0 else 'E' if i==n-1 else i) if r=='0' else i:i for i in range(n)} for r,n in sizes.items()}); S.T.append({(k[0],int(k[1]),int(k[2])):table(M,sizes[k[2]]).astype(np.float32) for k,M in t.items()})
+        for y in range(S.W): S.T[y]['I',0,0][0,0]=S.T[y]['I',0,0][-1,-1]=1.
+def total_spin(n):
+    """orthonormal states of n spins by total spin J (doubled): {J: (M, 2^n, multiplets)}, coupling one spin after the other"""
+    B={0:np.ones((1,1,1))}
+    for k in range(n):
+        C={}
+        for j,v in B.items():
+            for J in (j-1,j+1):
+                if J>=0: C.setdefault(J,[]).append(np.einsum('axm,msM->axsM',v,cg(j,1,J)).reshape(len(v),-1,J+1))
+        B={J:np.concatenate(l) for J,l in C.items()}
+    return {J:B[J].transpose(2,1,0) for J in sorted(B)}
+def swap(i,j):
+    s=np.arange(4096); a,b=11-i,11-j; x=(s>>a^s>>b)&1; return s^(x<<a|x<<b)
+def bases(top=None):
+    """for every total spin the eigenvectors of two Heisenberg models on the twelve spins, in the basis of total_spin: of the bonds inside LOW and inside HIGH, and of all bonds inside
+    the block. The strengths are slightly unequal, so that no levels coincide. The gate is stored between these two bases, in which few of its columns matter."""
+    top=top or {J:v[0] for J,v in total_spin(12).items()}; b=all_terms()['inside']; out=[]
+    for l in ([(i,j) for i,j in b if (i<6)==(j<6)],b):
+        B={}
+        for J,v in top.items():
+            a=SECTOR[(12-J)//2]; v=np.ascontiguousarray(v[a]); moved=lambda i,j: v[np.searchsorted(a,swap(i,j)[a])]      # exchange of two spins
+            h=sum((1+.1*math.sin(5*k+1))*(v.T@moved(i,j)) for k,(i,j) in enumerate(l)); h=h+sum(1e-2*math.sin(3*k+2)*(v.T@moved(k,k+1)) for k in range(11)); e,u=np.linalg.eigh((h+h.T)/2); B[J]=u*np.where(np.take_along_axis(u,abs(u).argmax(0)[None],0)[0]<0,-1.,1.)
+        out.append(B)
+    return out
+def gate():
+    top=total_spin(12); Bi,Bo=bases({J:v[0] for J,v in top.items()}); x=np.frombuffer(lzma.decompress(base64.b85decode(GATE),lzma.FORMAT_RAW,filters=[dict(id=lzma.FILTER_LZMA2,preset=9,lc=@LC@,lp=0,pb=0)]),np.int8); size=[v.shape[2] for v in top.values()]; at=0; a=0; steps,x=x[:sum(size)].astype(np.float64),x[sum(size):]; x=x[:len(x)//2].astype(np.uint8)+256.*x[len(x)//2:]; R={}; rng=np.random.default_rng(0)
+    for J,m in zip(top,size):
+        e=steps[a:a+m]; a+=m; k=np.flatnonzero(e!=99); M=rng.standard_normal((m,m)); M[:,k]=(x[at:at+m*len(k)].reshape(len(k),m)*2.**(e[k]/2)[:,None]).T; at+=m*len(k)
+        o=np.argsort(np.where(e==99,1000.,-0.)+e,kind='stable'); q,t=np.linalg.qr(M[:,o]); q=q*np.where(np.diag(t)<0,-1.,1.); N=np.empty((m,m)); N[:,o]=q; R[J]=Bo[J]@N@Bi[J].T      # columns in the order of their weight, those without data at random
+        for _ in range(2): R[J]=1.5*R[J]-.5*R[J]@(R[J].T@R[J])
+    assert at==len(x); G=[None]*13
+    for k in range(7):
+        g=sum(v[(J-12+2*k)//2][SECTOR[k]]@R[J]@v[(J-12+2*k)//2][SECTOR[k]].T for J,v in top.items() if J>=12-2*k); G[k]=g if k<6 else .5*(g+g[::-1,::-1])
+    for k in range(6): G[12-k]=G[k][::-1,::-1].copy()
+    return G
+def search():
+    S=Strip.__new__(Strip); S.W=n; S.H=Stored(); S.dt=np.float32; S.AL=[{tuple(map(int,k.split(','))):table(M[1:],M[0]).astype(np.float32) for k,M in a.items()} for a in SEED]; S.D=[{k:M.shape[1] for (j,k),M in sorted(a.items(),key=lambda z:z[0][1])} for a in S.AL]
+    S.AL=[S.isoL(y,S.AL[y],{k:np.eye(m,dtype=np.float32) for k,m in S.D[y].items()}) for y in range(n)]; S.canon(); [(S.left(),S.right()) for _ in range(6)]; best=(9.,None); last=0.
+    for m,k in ((60,6),(120,6),(240,6),(FULL_SIZE,99)):
+        if m>FULL_SIZE: continue
+        for _ in range(4):
+            if S.size()[0]<m: S.expand(m)
+        full=m==FULL_SIZE
+        for _ in range(k):
+            t=time.time(); S.sweep(); e=S.energy()/n; last=time.time()-t
+            if full:
+                say('sweep: strip energy in the field %.7f'%e)
+                if e<best[0]: gain=best[0]-e; best=(e,[dict(a) for a in S.AL])
+                else: gain=0.
+                if gain<1e-6: break       # hardly falling any more
+            if time.time()-START+last>SEARCH_SECONDS: break
+        say('multiplets, states on a bond',S.size(),'energy in the field %.7f'%e)
+    return best[1] or S.AL
+def upper_bound(AL,G,log=say):
+    """energy per site of the trial state, and a bound on its error"""
+    terms=all_terms(); strip=Channel(AL,log); e=err=0.; SS=np.zeros((4,4)); SS[0,0]=SS[3,3]=.25; SS[0,3]=SS[3,0]=-.25; SS[1,2]=SS[2,1]=.5      # S.S, one index 2 bra + ket per spin
+    for p,q in terms['plain']: X,d=strip.density((p,q)); e+=float(np.vdot(SS,X)); err+=.75*d+1e-14
+    log(f'{len(terms["plain"])} bonds inside a strip: {e:.9f}'); at=lambda s: where(s)[1]
+    def of(ps):
+        """density of the sites at the given positions, in the given order"""
+        m=min(ps)//n*n; ps=[p-m for p in ps]; key=sorted(ps); X,d=strip.density(tuple(key)); return X.transpose([key.index(p) for p in ps]),d
+    side=[[at(s) for s in LOW],[at(s) for s in HIGH]]; both=[]; one=np.ones(1); inner={}
+    for _ in range(6): one=np.outer(one,np.eye(2).reshape(-1)).ravel()
+    for i,p in terms['next']: X,d=of(side[i>=6]+[p]); inner[i,p]=(X.reshape(4096,4)@np.array([.5,0,0,-.5]),d+1e-13)
+    log('seven-spin densities')
+    for ps in side: X,d=of(ps+[p+n for p in ps]); X=X.reshape(4096,4096); both.append((by_shift(X),X@one,d+1e-13)); X=None; log(f'twelve-spin density, error {d:.1e}')
+    low,high=both
+    a,da=seam_energy(G,terms,low,high,inner); log(f'the other {len(terms["inside"])+len(terms["next"])+len(terms["side"])} bonds: {a:.9f}'); return (e+a)/n,(err+da)*1.001/n+1e-12
+def main():
+    AL=search(); e,d=upper_bound(AL,gate()); say(f'energy per site {e:.9f}, error at most {d:.1e}')
+    assert Fraction(e)+Fraction(d)+Fraction(1,10**12)<=Fraction(UPPER),'the claim is not reached'
+    # lower end: two triangles for three sites, each with energy at least -3/4
+    print(json.dumps({'interval':['-0.5',UPPER]}))
+if __name__=='__main__': main()

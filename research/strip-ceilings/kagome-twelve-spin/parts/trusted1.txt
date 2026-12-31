@@ -1,0 +1,42 @@
+# ============================================ LATTICE (trusted) ============================================
+# Sites (x,y,l), l = 0, 1, 2 for A, B, C. Triangles A(x,y), B(x-d,y), C(x,y-d) for d = 0, 1. Strip k holds the rows of cells ROWS*k .. ROWS*k+ROWS-1, except that
+# the C sites of its top row with even x belong to strip k+1. A strip is ordered by (x, y, l); one period of it is two columns of cells, n = 6*ROWS sites.
+# Block X joins strip k to strip k+1: the bow ties around C(2X,h) and C(2X+1,h), h the top row of strip k,
+# and the sites C(2X+1,h-1) and C(2X,h+1), which close a triangle with them in either strip. LOW: its spins in strip k, HIGH: its spins in strip k+1.
+n=6*ROWS; H=ROWS
+LOCAL=sorted([(0,-1,2)]+[(x,y,l) for x in (0,1) for y in range(H) for l in range(3) if (x,y,l)!=(0,H-1,2)]); assert len(LOCAL)==n
+PLACE={s:i for i,s in enumerate(LOCAL)}
+def where(s):
+    """(strip, position along it) of a site"""
+    x,y,l=s; r=x%2
+    for k in (y//H,y//H+1):
+        if (r,y-k*H,l) in PLACE: return k,x//2*n+PLACE[r,y-k*H,l]
+def bow(x): return [(x,H-1,0),(x,H-1,1),(x,H-1,2),(x,H,0),(x-1,H,1)]      # C(x,H-1) with its two triangles
+BLOCK=bow(0)+bow(1)+[(1,H-2,2),(0,H,2)]; LOW=sorted((s for s in BLOCK if where(s)[0]==0),key=where); HIGH=sorted((s for s in BLOCK if where(s)[0]==1),key=where); BLOCK=LOW+HIGH; assert len(LOW)==len(HIGH)==6
+def lattice_bonds():
+    """one period: 12*ROWS bonds, four at every site"""
+    out=[]
+    for x in (0,1):
+        for y in range(H):
+            for d in (0,1): a,b,c=(x,y,0),(x-d,y,1),(x,y-d,2); out+=[(a,b),(a,c),(b,c)]
+    cell=lambda s: (s[0]%2,s[1]%H,s[2]); ends=[cell(s) for b in out for s in b]; assert len(out)==12*H and len(set(ends))==n and all(ends.count(s)==4 for s in set(ends)); return out
+def all_terms():
+    """every bond of one period once, by the way its energy is computed: 'plain' away from the gates (two positions on a strip), 'inside' a block (two of its spins),
+    'next' from a spin of a block to a site without gate on the same strip, 'side' from a spin of a block to one of the block to its right"""
+    cell=lambda s: (s[0]%2,s[1]%H,s[2]); of={cell(s):i for i,s in enumerate(BLOCK)}; assert len(of)==12       # so gates never overlap, at one seam or at different ones
+    def spin(s):
+        """(block, seam, spin) or None"""
+        if cell(s) not in of: return None
+        i=of[cell(s)]; b=BLOCK[i]; X,Y=(s[0]-b[0])//2,(s[1]-b[1])//H; assert (b[0]+2*X,b[1]+H*Y,b[2])==s; return X,Y,i
+    out=dict(plain=[],inside=[],next=[],side=[])
+    for a,b in lattice_bonds():
+        p,q=spin(a),spin(b)
+        if p is None and q is None: (k,u),(j,v)=where(a),where(b); assert k==j; u,v=min(u,v),max(u,v); m=u//n*n; out['plain'].append((u-m,v-m)); continue
+        if p is None: a,b,p,q=b,a,q,p
+        if q is None:       # move the block to X = 0 at seam 0
+            c=(b[0]-2*p[0],b[1]-H*p[1],b[2]); k,u=where(c); assert k==(0 if p[2]<6 else 1); out['next'].append((p[2],u)); continue
+        assert p[1]==q[1]     # no bond reaches two seams
+        if p[0]==q[0]: out['inside'].append((p[2],q[2])); continue
+        if p[0]>q[0]: p,q=q,p
+        assert q[0]==p[0]+1 and (p[2]<6)==(q[2]<6); out['side'].append((p[2],q[2]))
+    assert sum(map(len,out.values()))==12*H; return out

@@ -1,0 +1,112 @@
+# ============================================ GATES AND SEAMS (trusted) ============================================
+# All 2^8 = 256 states of eight spins are numbered with the first spin as the highest bit. Layer Q acts first: one gate on the spins
+# b d b' d' of block x and a c a' c' of block x+1 (in this order). Layer G acts on every block (a b c d a' b' c' d').
+UPS=np.array([bin(k).count('1') for k in range(16)]); U8=np.array([bin(k).count('1') for k in range(256)]); U=2.0**-53
+def fro(x): return math.sqrt(float(np.vdot(x,x)))*(1+1e-12)
+def gate_error(G):
+    """distance (spectral norm) from G to an exactly orthogonal matrix that commutes with every rotation of the eight spins: the mean of R G R^-1 over
+    all rotations R by angles up to pi is invariant and lies within pi |[G, S]|; its polar factor is orthogonal, invariant and no further away than
+    |G^T G - 1| after that"""
+    assert G.shape==(256,256) and not G[U8[:,None]!=U8].any() and (G==G[::-1,::-1]).all()      # commutes with S^z and with turning over all spins, exactly
+    P=np.zeros((256,256))        # S^+
+    for k in range(8):
+        for s in range(256):
+            if not s>>k&1: P[s|1<<k,s]+=1
+    c=fro(G@P-P@G)+4*258*U*16*fro(P); d=math.pi*(1+1e-9)*c; o=fro(G.T@G-np.eye(256))+258*U*256.; e=o+2*d*(1+o)+d*d; assert e<1e-3; return d+e      # c bounds [G,S^+], [G,S^-] = F [G,S^+] F (F turns all spins over) and so [G,n.S] for every axis n
+def order(*l): return [v for k in l for v in k]
+def split_density(X):
+    """density of the twelve (or eight) spins of the two edge rows, columns one after the other -> index (bra, ket) of the four spins of each pair of columns"""
+    k=X.ndim//4; X=X.reshape([2]*(8*k)); return X.transpose(order(*[[8*j+2*i+s for s in (0,1) for i in range(4)] for j in range(k)])).reshape([256]*k)
+def through(Q,left):
+    """gate and its transpose around the densities, traced over the outer column: [spins that stay (bra, ket) ; lower pairs of both columns (bra, ket) ; upper ones]"""
+    q=Q.reshape(16,16,4,4,4,4); q=q if left else q.transpose(1,0,2,3,4,5)      # [traced, stays ; first column lower, upper, second column lower, upper]
+    return np.tensordot(q,q,([0],[0])).transpose(0,5,1,3,6,8,2,4,7,9).reshape(256,256,256)
+def by_columns(X):
+    """operator on a block -> [(bra, ket) of a c a' c' ; (bra, ket) of b d b' d']"""
+    return X.reshape([2]*16).transpose(0,2,4,6,8,10,12,14,1,3,5,7,9,11,13,15).reshape(256,256)
+ROOM=[1,4,6,4,1]; BY=[[k for k in range(16) if UPS[k]==u] for u in range(5)]; PAIR=[(b,k) for b in range(16) for k in range(16)]; CHARGE=np.array([UPS[b]-UPS[k] for b,k in PAIR])
+OF={q:np.flatnonzero(CHARGE==q) for q in range(-4,5)}; SQ={(u,v):np.array([16*b+k for b in BY[u] for k in BY[v]]) for u in range(5) for v in range(5)}
+def layout(N):
+    """states (x, y) of four and four spins with ups(x) - ups(y) = N: blocks by ups(x)"""
+    out=[]; r=0
+    for u in range(5):
+        if 0<=u-N<5: s=ROOM[u]*ROOM[u-N]; out.append((u,u-N,slice(r,r+s))); r+=s
+    return out,r
+LAY={N:layout(N) for N in range(-4,5)}; STATES={N:np.array([16*x+y for u,v,_ in LAY[N][0] for x in BY[u] for y in BY[v]]) for N in LAY}
+def cut_operator(Y):
+    """Y[r, s, (bra, ket)] with charge(r) + charge(s) + charge(bra, ket) = 0 -> matrices [s bra ket ; r]"""
+    out={}; tot=0.
+    for qs,s in OF.items():
+        for u in range(5):
+            for v in range(5):
+                q=-qs-(u-v)
+                if q in OF: z=Y[np.ix_(OF[q],s,SQ[u,v])]; out[qs,u,v]=z.reshape(len(z),-1).T.copy(); tot+=float(np.vdot(z,z))
+    return out,tot
+def cut_density(X):
+    """X[r, (bra, ket), t] with total charge zero -> matrices [r ; bra ket t]"""
+    out={}; tot=0.
+    for qt,t in OF.items():
+        for u in range(5):
+            for v in range(5):
+                q=-qt-(u-v)
+                if q in OF: z=X[np.ix_(OF[q],SQ[u,v],t)]; out[u,v,qt]=z.reshape(len(z),-1).copy(); tot+=float(np.vdot(z,z))
+    return out,tot
+def joined(Y,X,N1,N2,qs,qt,p,flip):
+    """sum over r of Y[r,s;(a,b)] X[r,(i,j),t] -> [(a,i), (b,j), s, t] for s in the slice p, or [.., .., t, s] for t in the slice p with flip"""
+    (R,nr),(C,nc)=LAY[N1],LAY[N2]; ns,nt=len(OF[qs]),len(OF[qt]); np_=p.stop-p.start; out=np.zeros((nr,nc)+((np_,ns) if flip else (np_,nt)))
+    for a,i,x in R:
+        for b,j,y in C:
+            if (qs,a,b) in Y and (i,j,qt) in X:
+                A,B=Y[qs,a,b],X[i,j,qt]; k,l=ROOM[a]*ROOM[b],ROOM[i]*ROOM[j]
+                if flip: z=(A@B.reshape(len(B)*l,nt)[:,p].reshape(len(B),-1)).reshape(ns,ROOM[a],ROOM[b],ROOM[i],ROOM[j],np_).transpose(1,3,2,4,5,0)
+                else: z=(A[p.start*k:p.stop*k]@B).reshape(np_,ROOM[a],ROOM[b],ROOM[i],ROOM[j],nt).transpose(1,3,2,4,0,5)
+                out[x,y]=z.reshape(x.stop-x.start,y.stop-y.start,*out.shape[2:])
+    return out
+class Seams:
+    """energy of the bonds that the gates touch. low: densities of the two top rows of a strip, high: of the two bottom rows of the next one"""
+    def __init__(S,Q,G,low,high):
+        """low = (twelve spins, error), high likewise"""
+        S.G,S.Q=G,Q; S.dg=5*2*(gate_error(Q)+gate_error(G))*1.01; S.l,S.el=low; S.u,S.eu=high; S.l,S.u=split_density(S.l),split_density(S.u); assert max(S.el,S.eu)<1e-3
+        # turning all spins over is a symmetry of the exact densities and gates: from here on also of the numbers (which cannot increase their errors)
+        S.l,S.u=(.5*(X+X[::-1,::-1,::-1]) for X in (S.l,S.u)); S.el+=1e-13; S.eu+=1e-13
+        for X in (S.l,S.u): assert not X[(CHARGE[:,None,None]+CHARGE[:,None]+CHARGE)!=0].any()
+        S.K=Q.reshape(16,16,4,4,4,4).transpose(0,2,4,1,3,5).reshape(256,256); one=np.eye(16).reshape(-1); S.l8,S.u8=S.l@one,S.u@one
+        S.TL,S.TR=through(Q,True),through(Q,False); S.nT=max(fro(S.TL),fro(S.TR)); S.eT=20*U*fro(Q)**2
+        z=lambda k: np.array([.5 if s>>(7-k)&1 else -.5 for s in range(256)]); S.z=[z(k) for k in range(8)]; S.X=[by_columns(G.T@(zk[:,None]*G)) for zk in S.z]; S.nX=max(map(fro,S.X)); S.eX=260*U*fro(G)**2
+    def dressed(S,l,u):
+        """[a c a' c' ; b d b' d'] density of a block behind the gates Q on both sides, from two densities of eight spins; and a bound on rounding"""
+        x=np.tensordot(S.TL,l,([1],[0]))                # c0, upper left, lower right
+        x=np.tensordot(x,u,([1],[0])); D=x.reshape(256,-1)@S.TR.reshape(256,-1).T; n=fro(l)*fro(u); return D,(3*300+65800)*U*S.nT**2*n+2.01*S.eT*S.nT*n
+    def small(S,g,nine_l,nine_u):
+        """bonds inside a block and bonds from a block to the next plaquettes of its strips; nine_l[j], nine_u[j]: ((eight spins ; S^z of spin j of the next plaquette), error)"""
+        zz=lambda i,j: S.z[i]*S.z[j]; D,e=S.dressed(S.l8,S.u8); tot=err=0.; low=[(i,j,'g') for i,j in INTRA]; bonds=low+[(4+i,4+j,w) for i,j,w in low]+[(i,4+j,w) for i,j,w in ABOVE]; W=sum((g if w=='g' else 1.)*3*zz(i,j) for i,j,w in bonds); w=sum((g if w=='g' else 1.) for *_,w in bonds)
+        h=by_columns(S.G.T@(W[:,None]*S.G)); tot+=float(np.vdot(h,D)); err+=.75*w*(S.el+S.eu+S.el*S.eu+S.dg)*1.001+3*w*4*(S.eX*fro(D)+S.nX*e)+70000*U*fro(h)*fro(D)
+        for side,nine in (('l',nine_l),('u',nine_u)):
+            for j,(x,ex) in nine.items():
+                x=split_density(x); D,e=S.dressed(x,S.u8) if side=='l' else S.dressed(S.l8,x)
+                for i,k,w in ABOVE:
+                    a=i if side=='u' else k; b=k if side=='u' else i       # spin of the block's plaquette, spin of the next one
+                    if b!=j: continue
+                    w=g if w=='g' else 1.; T=S.X[(4 if side=='u' else 0)+a]; tot+=w*3*float(np.vdot(T,D)); eo=S.eu if side=='l' else S.el; err+=.75*w*(ex+eo+ex*eo+S.dg)*1.001+3*w*(S.eX*fro(D)+S.nX*e+70000*U*fro(T)*fro(D))
+        return tot,err
+    def side(S,g,say):
+        """bonds between a block x and its right neighbour: lower plaquettes and upper plaquettes. The gate Q between the two blocks is K[(b d b' d' of x, lower inputs) ;
+        (a c a' c' of x+1, upper inputs)]; everything conserves S^z, so the sum runs over sectors"""
+        L,nl=cut_density(S.l); H,nh=cut_density(S.u.transpose(2,1,0)); K={N:S.K[np.ix_(STATES[N],STATES[-N])] for N in LAY}; nk=fro(S.K); nl,nh=fro(S.l),fro(S.u); S.l=S.u=None; tot=err=0.; assert abs(sum(float(np.vdot(k,k)) for k in K.values())-nk*nk)<1e-9*nk*nk
+        for o in (0,4):
+            for i in sorted({i for i,_,_ in RIGHT}):
+                js=[(j,g if w=='g' else 1.) for k,j,w in RIGHT if k==i]; w=sum(v for _,v in js); y=np.tensordot(S.TL,S.X[o+i],([0],[0])); ny=fro(y); Y,cy=cut_operator(y); y=None
+                z=np.tensordot(S.TR,sum(v*S.X[o+j] for j,v in js),([0],[1])); nz=fro(z); Z,cz=cut_operator(z.transpose(1,0,2)); z=None; assert abs(cy-ny*ny)<1e-9*ny*ny and abs(cz-nz*nz)<1e-9*nz*nz; part=[]
+                ey=262*U*S.nT*S.nX+S.eT*S.nX*1.01+S.nT*S.eX*1.01; ez=w*ey+4*U*w*S.nT*S.nX
+                for qs in OF:
+                    for qt in OF:
+                        for N in range(-4,5):
+                            M=N+qs-qt
+                            if abs(M)>4 or (qs,qt,N)<(-qs,-qt,-N): continue        # all spins turned over: the same contribution
+                            for p in range(0,len(OF[qs]),20):          # in pieces, to save memory
+                                p=slice(p,min(p+20,len(OF[qs]))); A=joined(Y,L,N,M,qs,qt,p,False); m=A.shape[2]*A.shape[3]; x=(K[N].T@A.reshape(len(A),-1)).reshape(K[N].shape[1],A.shape[1],m); x=np.matmul(K[M].T,x)
+                                part.append((2. if (qs,qt,N)!=(0,0,0) else 1.)*math.fsum(np.matmul(x.reshape(-1,1,m),joined(Z,H,-N,-M,qt,qs,p,True).reshape(-1,m,1)).ravel()))      # scalar products of at most 1400 terms
+                part=math.fsum(part)
+                tot+=3*part; a,b=ny*nl,nz*nh      # sizes of the two halves; every rounding error is bounded with Frobenius norms
+                err+=3*(nk**2*(ey*nl*b+a*ez*nh)*1.01+nk**2*a*b*(2*300+2*80+4910)*U*1.01)+.75*w*(S.el+S.eu+S.el*S.eu+S.dg)*1.001; say(f'neighbouring blocks, spin {o+i}: {3*part:+.9f}')
+        return tot,err

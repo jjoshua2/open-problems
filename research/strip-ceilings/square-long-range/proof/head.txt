@@ -1,0 +1,94 @@
+#!/usr/bin/env python3
+"""Certified upper bound for the ground-state energy per site of the spin-1/2 Heisenberg antiferromagnet, H = sum S_i.S_j over nearest
+neighbours, on the infinite square lattice. Prints {"interval": [lo, hi]} as its last line; progress goes to stderr.
+
+The bound is the energy of one explicit state, given by the numbers in DATA at the end of this file: infinite strips of six rows, each in the same
+matrix-product state, joined across every seam by a long-range commuting layer and two layers of 2x2 gates. README.md has the proof.
+NumPy and mpmath only, one core. Part 1: the strip state. Part 2: strips with strings of rotations. Part 3: the seam. Part 4: the sum."""
+import os
+for v in ('OPENBLAS_NUM_THREADS','OMP_NUM_THREADS','MKL_NUM_THREADS'): os.environ[v]='1'
+import sys,json,math,time,zlib,base64,itertools
+from fractions import Fraction
+import numpy as np
+from mpmath import mp,mpf
+mp.dps=40
+START=time.time()
+def say(*a): print(f'[{time.time()-START:6.1f} s]',*a,file=sys.stderr,flush=True)
+DT=np.float64; U=2.**-53; UL=float(np.finfo(np.longdouble).eps)      # unit roundoff; the same (at least) for the longer format, used once
+RESET=5e-9                      # probability of a reset per column (README, "Exactly stationary")
+sgn=lambda x,a: -1 if (x+a)%2 else 1
+fro=lambda m: float(np.linalg.norm(m))
+
+# ============================================ PART 1: THE STRIP STATE ============================================
+class Strip:
+    """One column a period, rows y = 0..H-1, sites in the order (x,0), (x,1), ..., (x+1,0), ... The bond after row y has the states dims[y] = [[charge,
+    number], ...]. The tensor of row y is a dict {(spin, left charge, right charge): matrix}; spin 0 (up) and 1 (down) change the charge by
+    +-(-1)^y, and at the end of a column the charge changes sign. E -> sum O[t,s] B[t] E B[s]^T is the map of one site on environments E (rows: bra,
+    columns: ket), with B[s] = A[s]^T to the right (side 0) and B[s] = A[s] to the left (side 1)."""
+    def __init__(S,dims,A):
+        S.H=H=len(A); S.D=[sum(k for _,k in d) for d in dims]; S.dmax=D=max(S.D); at=[]; S.B={}; S.eta=0.; assert H%2==0
+        for d in dims: c=[0]+list(itertools.accumulate(k for _,k in d)); at.append({q:slice(c[i],c[i+1]) for i,(q,_) in enumerate(d)})
+        for y in range(H):
+            new={}; bad=0.; count=0
+            for r in at[y]:
+                keys=[k for k in sorted(A[y]) if k[2]==r]; M=np.concatenate([A[y][k] for k in keys]).astype(np.float64); Q,R=np.linalg.qr(M); Q=Q*np.where(np.diag(R)<0,-1.,1.); n,m=Q.shape; assert n>=m
+                L=Q.astype(np.longdouble); bad+=(fro((L.T@L-np.eye(m)).astype(float))+1.01*(n+2)*UL*fro(Q)**2)**2; i=0      # distance of Q^T Q from one; bounds the distance of Q from the isometry of its polar decomposition
+                for s,l,_ in keys:
+                    assert r==(l+(1-2*s)*(-1)**y)*(-1 if y==H-1 else 1)      # charge rule
+                    k=at[y-1][l].stop-at[y-1][l].start; new[s,l,r]=np.ascontiguousarray(Q[i:i+k]); i+=k
+                assert i==n; count+=m
+            assert count==S.D[y]; S.eta=max(S.eta,1.01*math.sqrt(bad))
+            for side in (0,1):
+                S.B[y,side]=[]
+                for s in (0,1):
+                    b=[(at[y-1][l],at[y][r],m) if side else (at[y][r],at[y-1][l],np.ascontiguousarray(m.T)) for (t,l,r),m in new.items() if t==s]
+                    S.B[y,side].append(([(o,i,m,np.ascontiguousarray(m.T)) for o,i,m in b],sum(o.stop-o.start for o,_,_ in b)==S.D[y-1 if side else y]))
+        assert all(len({q%2 for q,_ in d})==1 for d in dims); q=np.array([q for q,k in dims[-1] for _ in range(k)]); S.sign=1.-2*(q//2%2); S.same=q[:,None]==q      # signs of the states between columns under the product of all Z; states of equal charge
+        S.buf=[np.empty((D,D)) for _ in range(5)]; S.local=1.01*(2*D+70)*D*U+2.02*S.eta      # error of one site (README, "Rounding")
+        S.stationary()
+    def step(S,E,y,side,parent=None,turn=None):
+        """one site for a stack E of shape (P,Q,D,D). Result p continues E[parent[p]] and has O = c + s [[0,1],[-1,0]] on the spin, (c,s) = turn[p]"""
+        P,Q,n,_=E.shape; m=S.D[y-1] if side else S.D[y]; (B0,f0),(B1,f1)=S.B[y,side]; parent=range(P) if parent is None else parent; kids=[[] for _ in range(P)]; mul=np.matmul
+        for p,q in enumerate(parent): kids[q].append(p)
+        out=np.empty((len(parent),Q,m,m),DT); X0,X1,W,V=[b[:n,:m] for b in S.buf[:4]]; T=S.buf[4][:m,:m]
+        for q in range(P):
+            for j in range(Q):
+                e=E[q,j]
+                if not f0: X0[:]=0
+                if not f1: X1[:]=0
+                for o,i,_,t in B0: mul(e[:,i],t,out=X0[:,o])
+                for o,i,_,t in B1: mul(e[:,i],t,out=X1[:,o])
+                for p in kids[q]:
+                    Y=out[p,j]; Z0,Z1=X0,X1
+                    if not f0: Y[:]=0
+                    if turn is not None: c,s=turn[p]; np.multiply(X0,c,out=W); np.multiply(X1,s,out=V); np.add(W,V,out=W); Z0=W
+                    for o,i,b,_ in B0: mul(b,Z0[i],out=Y[o])
+                    if turn is not None: np.multiply(X1,c,out=W); np.multiply(X0,s,out=V); np.subtract(W,V,out=W); Z1=W
+                    for o,i,b,_ in B1: mul(b,Z1[i],out=T[o]); np.add(Y[o],T[o],out=Y[o])
+        return out
+    def open(S,E,y,side,todo):
+        """one site whose spin stays open: (P,Q,D,D) -> (P,len(todo),D,D), todo = [(old index, 2*ket+bra), ...]"""
+        P,Q,n,_=E.shape; m=S.D[y-1] if side else S.D[y]; out=np.zeros((P,len(todo),m,m),DT); X=np.empty((n,m),DT)
+        for p in range(P):
+            for j in range(Q):
+                for s in (0,1):
+                    X[:]=0
+                    for o,i,_,t in S.B[y,side][s][0]: X[:,o]=E[p,j][:,i]@t
+                    for k,(q,u) in enumerate(todo):
+                        if q==j and u//2==s:
+                            for o,i,b,_ in S.B[y,side][u%2][0]: out[p,k][o]=b@X[i]
+        return out
+    def stationary(S):
+        """density rho of the bond between columns with rho - (1-RESET) T(rho) positive, T the map of one column; error of rho in trace norm"""
+        D=S.D[-1]; one=np.eye(D)/D; R=one
+        def T(R):
+            E=R[None,None]
+            for y in reversed(range(S.H)): E=S.step(E,y,1)
+            return E[0,0]
+        for k in range(400):
+            Q=(1-RESET)*T(R)+RESET*one; Q=(Q+Q.T)/2*S.same; Q/=np.trace(Q); d=np.abs(Q-R).max(); R=Q
+            if d<1e-15: break
+        f=1.01*fro(R); local=1.01*(2*S.dmax+70)*math.sqrt(S.dmax)*U*f+2.02*S.eta*f
+        bad=fro(R-(1-RESET)*T(R)-RESET*one)+local*sum(2**(j/2) for j in range(S.H))+4*U*f      # distance of rho - (1-RESET) T(rho) from RESET/D times one
+        say(f'strip state: {S.H} rows, bonds {S.D}, isometries to {S.eta:.1e}; stationary after {k} columns: {bad:.1e} < {RESET/D:.1e}'); assert bad<RESET/D
+        S.R=R; S.Rerr=2*abs(float(np.trace(R))-1)+4*D*U

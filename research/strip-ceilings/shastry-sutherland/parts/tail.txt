@@ -1,0 +1,67 @@
+# ============================================ DATA AND MAIN ============================================
+# FIELD: for every site of a period the sizes {rank: channels} of the operator's bond behind it, and its transitions
+# {"operator rank before rank after": matrix}. The first and last channel of rank 0 are "nothing yet" and "finished".
+FIELD=json.loads("""@FIELD@""")
+# A small state to start from: for every site {"spin left, spin right": matrix}.
+SEED=json.loads("""@SEED@""")
+# Gates of the layers Q and G: for every total spin of the eight spins the exponential of an antisymmetric matrix between its multiplets.
+GATES=json.loads("""@GATES@""")
+class Stored:
+    def __init__(S):
+        S.W=len(FIELD); S.st=[]; S.T=[]
+        for sizes,t in FIELD: S.st.append({int(r):{('S' if i==0 else 'E' if i==n-1 else i) if r=='0' else i:i for i in range(n)} for r,n in sizes.items()}); S.T.append({(k[0],int(k[1]),int(k[2])):np.array(M,np.float32) for k,M in t.items()})
+def exponential(K):
+    X=np.eye(len(K)); t=X; K=K/1024
+    for k in range(1,12): t=t@K/k; X=X+t
+    for _ in range(10): X=X@X
+    for _ in range(3): X=1.5*X-.5*X@(X.T@X)
+    return X
+def total_spin(n):
+    """orthonormal states of n spins by total spin J (doubled): {J: (M, 2^n, multiplets)}, coupling one spin after the other"""
+    B={0:np.ones((1,1,1))}
+    for k in range(n):
+        C={}
+        for j,v in B.items():
+            for J in (j-1,j+1):
+                if J>=0: C.setdefault(J,[]).append(np.einsum('axm,msM->axsM',v,cg(j,1,J)).reshape(len(v),-1,J+1))
+        B={J:np.concatenate(l) for J,l in C.items()}
+    return {J:B[J].transpose(2,1,0) for J in sorted(B)}
+def gate(x):
+    out=0.; i=0
+    for J,v in total_spin(8).items():
+        m=v.shape[2]; A=np.zeros((m,m)); k=m*(m-1)//2; A[np.triu_indices(m,1)]=x[i:i+k]; i+=k; out=out+np.einsum('Mxa,ab,Myb->xy',v,exponential(A-A.T),v,optimize=True)
+    assert i==len(x); out=np.where(U8[:,None]==U8,out,0.); return .5*(out+out[::-1,::-1])
+def search():
+    S=Strip.__new__(Strip); S.W=n; S.H=Stored(); S.dt=np.float32; S.AL=[{tuple(map(int,k.split(','))):np.array(M,np.float32) for k,M in a.items()} for a in SEED]; S.D=[{k:M.shape[1] for (j,k),M in sorted(a.items(),key=lambda z:z[0][1])} for a in S.AL]
+    S.AL=[S.isoL(y,S.AL[y],{k:np.eye(m,dtype=np.float32) for k,m in S.D[y].items()}) for y in range(n)]; S.canon(); [(S.left(),S.right()) for _ in range(6)]; best=(9.,None); last=0.
+    for m,k in ((60,6),(120,8),(220,10),(FULL_SIZE,99)):
+        if m>FULL_SIZE: continue
+        while S.size()[0]<m: S.expand(m)
+        full=m==FULL_SIZE
+        for _ in range(k):
+            t=time.time(); S.sweep(); e=S.energy()/n; last=time.time()-t
+            if full:
+                say('sweep: strip energy in the field %.7f'%e)
+                if e<best[0]: gain=best[0]-e; best=(e,[dict(a) for a in S.AL])
+                else: gain=0.
+                if gain<1.5e-6: break       # hardly falling any more
+            if time.time()-START+last>SEARCH_SECONDS: break
+        say('multiplets, states on a bond',S.size(),'energy in the field %.7f'%e)
+    return best[1] or S.AL
+def upper_bound(AL,Q,G,g,log=say):
+    """energy per site of the trial state at coupling g, and a bound on its error"""
+    plain=all_terms(); strip=Channel(AL,log); weight=lambda w: g if w=='g' else 1.; e=err=0.; SS=np.array([[.25,0,0,.25],[0,0,.5,0],[0,.5,0,0],[.25,0,0,.25]])
+    SS=np.zeros((4,4)); SS[0,0]=SS[3,3]=.25; SS[0,3]=SS[3,0]=-.25; SS[1,2]=SS[2,1]=.5      # S.S, one index 2 bra + ket per spin
+    for p,q,w in plain: X,d=strip.density(tuple(sorted((position(p),position(q))))); e+=weight(w)*float(np.vdot(SS,X)); err+=.75*weight(w)*d+1e-14
+    log(f'bonds inside a strip: {e:.9f}')
+    column=lambda q,rows: [ROWS*q+r for r in rows]; top,bottom=(ROWS-2,ROWS-1),(0,1); edge=lambda rows,m: [p for q in range(1,m+1) for p in column(q,rows)]      # columns 1..m: the first one is the right column of a block
+    def with_spin(rows,p): key=sorted(edge(rows,4)+[p]); X,d=strip.density(tuple(key)); return np.tensordot(X,np.array([-.5,0,0,.5]),([key.index(p)],[0])),d      # times S^z of the spin at p
+    nine_l={2:with_spin(top,ROWS*2+ROWS-3),3:with_spin(top,ROWS*3+ROWS-3)}; nine_u={0:with_spin(bottom,ROWS*2+2),1:with_spin(bottom,ROWS*3+2)}; log('nine-spin densities')
+    low=strip.density(tuple(edge(top,6))); log(f'twelve-spin density of the top rows, error {low[1]:.1e}'); high=strip.density(tuple(edge(bottom,6))); log(f'twelve-spin density of the bottom rows, error {high[1]:.1e}')
+    s=Seams(Q,G,low,high); del low,high; a,da=s.small(g,nine_l,nine_u); log(f'blocks {a:.9f}'); b,db=s.side(g,log); return (e+a+b)/n,(err+da+db)*1.001/n+1e-12
+def main():
+    AL=search(); Q,G=map(gate,GATES); e,d=upper_bound(AL,Q,G,float(UPPER)); say(f'energy per site {e:.9f}, error at most {d:.1e}, limit -0.375')
+    assert Fraction(e)+Fraction(d)+Fraction(1,10**12)<Fraction(-3,8),'the claim is not reached'
+    # lower end: for g <= 1/2 the dimer state is the ground state (every triangle of a dimer and two square bonds has energy at least -3/8)
+    print(json.dumps({'interval':['0.5',UPPER]}))
+if __name__=='__main__': main()

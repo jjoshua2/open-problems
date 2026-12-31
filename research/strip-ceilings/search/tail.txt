@@ -1,0 +1,52 @@
+# ============================================ DATA AND MAIN ============================================
+# Strip Hamiltonian: S_i.S_j with weight one on every bond inside a strip that no gate touches, plus these terms, given as
+# [weight, i, j] for S_i.S_j and [weight, i, j, k, l] for (S_i.S_j)(S_k.S_l); i, j, ... are positions along the strip.
+EDGE=json.loads("""@EDGE@""")
+# Gates: exp(sum of w (P - P^T)) over permutations P of the five spins, given as [w, P].
+GATES=json.loads("""@GATES@""")
+def permutation(p):
+    n=len(p); M=np.zeros((2**n,2**n))
+    for i in range(2**n):
+        b=[(i>>(n-1-k))&1 for k in range(n)]; j=0
+        for k in range(n): j=2*j+b[p[k]]
+        M[j,i]=1
+    return M
+def exponential(K):
+    X=np.eye(len(K)); t=X; K=K/1024
+    for k in range(1,12): t=t@K/k; X=X+t
+    for _ in range(10): X=X@X
+    return X
+def search(lat,plain):
+    global TAU
+    terms={((p,q),((0,1),)):1. for p,q in plain}
+    for w_,*s in EDGE:
+        q=sorted(s); r=[q.index(i) for i in s]; pr=((0,1),) if len(s)==2 else tuple(sorted((tuple(sorted(r[:2])),tuple(sorted(r[2:]))))); terms[tuple(q),pr]=w_
+    start={}
+    for a,b in lat.bonds():
+        (k1,p1),(k2,p2)=lat.where(a),lat.where(b)
+        if k1==k2: p,q=sorted((p1,p2)); m=p//lat.n*lat.n; start[(p-m,q-m),((0,1),)]=1.
+    n=lat.n; S=Strip(n,Mpo(n,start),[{1:2,3:1} if y%2==0 else {0:2,2:2} for y in range(n)],seed=1)
+    for m in (6,12,20): S.expand(m); S.sweep(); S.sweep()
+    for _ in range(8): S.truncate(15); S.expand(20); S.sweep(); S.sweep()
+    S.setH(Mpo(n,terms))
+    best=(0.,None); last=0.
+    for m,k in ((40,8),(80,8),(160,8),(@MID@,1),(FULL_SIZE,99)):
+        S.expand(m); S.expand(m); full=m==FULL_SIZE
+        for _ in range(k):
+            t=time.time(); S.sweep(); e=S.energy()/n; last=time.time()-t
+            if full:
+                say('sweep: strip energy %.7f'%e)
+                if e>best[0]-2e-7: break      # no longer falling: keep the best state
+                TAU=2. if best[1] is None else 1.      # smaller steps once the state is nearly relaxed
+                best=(e,[dict(a) for a in S.AL])
+            if time.time()-START+last>SEARCH_SECONDS: break
+        say('multiplets, states on a bond',S.size(),'strip energy %.6f'%e)
+    return best[1] or S.AL
+def main():
+    lat=Lattice(); plain,cones=networks(lat,circuit()); AL=search(lat,plain)
+    G=[exponential(sum(w_*(permutation(p)-permutation(p).T) for w_,p in g)) for g in GATES]
+    e,d=certified_upper(AL,G,plain,cones,say); say(f'energy per site {e:.9f}, error at most {d:.1e}')
+    assert Fraction(e)+Fraction(d)+Fraction(1,10**12)<=Fraction(UPPER),'the claim is not reached'
+    # lower end: the three bonds of a triangle add up to at least -3/4 (total spin at least 1/2); two triangles per three sites
+    print(json.dumps({'interval':['-0.5',UPPER]}))
+if __name__=='__main__': main()

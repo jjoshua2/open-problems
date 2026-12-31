@@ -1,0 +1,5 @@
+from e2 import *; torch.set_num_threads(int(sys.argv[1]))
+S=pickle.load(open('H4a_s.pkl','rb')); D=Dense(S); x,R,r=pickle.load(open('H4a_x.pkl','rb')); cp=Coupling(R,r,x[:len(Coupling(R,r).keys)]); b=Cone(D,'t',cp)
+u=b.dens(4,True); v=b.dens(4,False); p=pats(4); sg=torch.tensor([s_(k,0) for k in range(4)]); ix=(((p*sg)+1)*3**torch.arange(3,-1,-1)).sum(1).long(); print('lower from upper',float((u-v[ix]).abs().max()))
+t=time.time(); u=b.dens(6,True); print('dens6',f'{time.time()-t:.1f}s'); sg=torch.tensor([s_(k,0) for k in range(6)]); p=pats(6); ix=(((p*sg)+1)*3**torch.arange(5,-1,-1)).sum(1).long(); v=u[ix]; t=time.time(); rho=cone_rho(u,v,cp,6).real; print('rho6',f'{time.time()-t:.1f}s')
+g=gate(torch.randn(56)*.05).requires_grad_(True); t=time.time(); e=seam_energy(rho,[],[g,g]); e.backward(); print('energy and gradient',f'{time.time()-t:.1f}s')

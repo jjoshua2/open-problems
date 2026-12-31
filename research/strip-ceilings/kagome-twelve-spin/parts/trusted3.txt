@@ -1,0 +1,46 @@
+# ============================================ GATES AND SEAMS (trusted) ============================================
+# The 2^12 = 4096 states of the twelve spins of a block (LOW, then HIGH) are numbered with the first spin as the highest bit. A gate conserves the number k of
+# lowered spins and is kept as one matrix for every k, on the states SECTOR[k] in ascending order.
+DOWN=np.array([bin(k).count('1') for k in range(4096)]); SECTOR=[np.flatnonzero(DOWN==k) for k in range(13)]
+def fro(x): return math.sqrt(float(np.vdot(x,x)))*(1+1e-9)
+def total(l): return math.sqrt(sum(fro(x)**2 for x in l))*(1+1e-9)
+def gate_error(G):
+    """distance (spectral norm) from G to an exactly orthogonal matrix that commutes with every rotation of the twelve spins: the mean of R G R^-1 over
+    all rotations R by angles up to pi is invariant and lies within pi |[G, S]|; its polar factor is orthogonal, invariant and no further away than
+    |G^T G - 1| after that"""
+    assert len(G)==13 and all(g.shape==(len(s),)*2 for g,s in zip(G,SECTOR)) and all((G[k]==G[12-k][::-1,::-1]).all() for k in range(13))      # commutes with S^z and with turning over all spins, exactly
+    c=0.
+    for k in range(12):        # S^- from k to k+1 lowered spins
+        a,b=SECTOR[k],SECTOR[k+1]; P=np.zeros((len(b),len(a))); at={s:i for i,s in enumerate(b)}
+        for i,s in enumerate(a):
+            for j in range(12):
+                if not s>>j&1: P[at[s|1<<j],i]=1.
+        c+=(fro(G[k+1]@P-P@G[k])+1900*U*(fro(G[k+1])+fro(G[k]))*fro(P))**2
+    c=math.sqrt(c)*(1+1e-9); d=math.pi*(1+1e-9)*c; o=math.sqrt(sum((fro(g.T@g-np.eye(len(g)))+930*U*fro(g)**2)**2 for g in G))*(1+1e-9); e=o+2*d*(1+o)+d*d; assert e<1e-3; return d+e      # c bounds [G,S^-], [G,S^+] = F [G,S^-] F (F turns all spins over) and so [G,n.S] for every axis n
+PAIRED=np.arange(4096*4096,dtype=np.int32).reshape([2]*24).transpose([v for i in range(12) for v in (i,12+i)]).reshape(-1)      # [(bra, ket) of the six spins of LOW ; of HIGH] -> bra, ket
+SHIFT=np.zeros(1,int)
+for _ in range(6): SHIFT=(SHIFT[:,None]+np.array([0,1,-1,0])).ravel()
+OF={q:np.flatnonzero(SHIFT==q) for q in range(-6,7)}       # indices (bra, ket) of six spins by the change of S^z
+def dressed(G,d):
+    """G^T d G for a diagonal d, as [(bra, ket) of LOW ; (bra, ket) of HIGH], one matrix for every change q of S^z in LOW (rows OF[q], columns OF[-q])"""
+    X=np.zeros((4096,4096))
+    for g,s in zip(G,SECTOR): X[np.ix_(s,s)]=g.T@(d[s][:,None]*g)
+    X=X.reshape(-1)[PAIRED].reshape(4096,4096); return {q:X[np.ix_(OF[q],OF[-q])] for q in OF}
+def by_shift(X):
+    """density of the spins of two blocks in one strip, [first ; second]: one matrix for every change of S^z in the first"""
+    out={q:X[np.ix_(OF[q],OF[-q])] for q in OF}; assert sum(np.count_nonzero(x) for x in out.values())==np.count_nonzero(X); return out
+def seam_energy(G,terms,low,high,inner):
+    """energy of the bonds that the gates touch, per period, and a bound on its error. low: density of the LOW spins of two neighbouring blocks [first ; second], (bra, ket) per spin,
+    by_shift, that of one block, and the error; high likewise; inner[i, p]: density of the six spins on the side of spin i times S^z of the site p, (bra, ket) of the six spins, with its error"""
+    (L,l,el),(R,r,er)=low,high; nL,nR,nl,nr,nG=total(L.values()),total(R.values()),fro(l),fro(r),total(G); two=el+er+el*er; dg=4*gate_error(G)*1.01; tot=err=0.; u=1900*U; e0=930*U*nG**2
+    z=[np.array([-.5 if s>>(11-k)&1 else .5 for s in range(4096)]) for k in range(12)]; X={}
+    for i in sorted({i for i,_ in terms['next']}|{i for b in terms['side'] for i in b}): X[i]=dressed(G,z[i])
+    nX=max(total(x.values()) for x in X.values()); form=lambda a,x,b: sum(float(a[OF[q]]@x[q]@b[OF[-q]]) for q in OF)
+    # inside a block; S_i.S_j may be replaced by 3 S^z_i S^z_j because densities and gates are invariant
+    b=terms['inside']; w=len(b); h=dressed(G,sum(3*z[i]*z[j] for i,j in b)); nh=total(h.values()); tot+=form(l,h,r); err+=.75*w*(two+dg)*1.001+(3*w*e0+(u+80*U)*nh)*nl*nr*1.01
+    for i,p in terms['next']:
+        v,ev=inner[i,p]; eo=er if i<6 else el; o=r if i<6 else l; tot+=3*(form(v,X[i],r) if i<6 else form(l,X[i],v)); err+=.75*(ev+eo+ev*eo+dg)*1.001+3*(e0+(u+80*U)*nX)*fro(v)*fro(o)*1.01
+    for i,j in terms['side']:
+        for q in OF: tot+=3*float(np.vdot((L[-q].T@X[i][-q])@R[q],X[j][q]))
+        err+=.75*(two+dg)*1.001+3*nL*nR*(2.01*nX*e0+900000*U*nX*nX)*1.01
+    return tot,err+1e-12
