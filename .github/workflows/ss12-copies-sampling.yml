@@ -1,0 +1,33 @@
+name: Sum of near copies, Shastry-Sutherland 12x12
+on:
+  push:
+    branches: [claude/project-thread-2b4jyv]
+    paths: ['research/lattice-energy-factor/sum/start-ss12']
+permissions:
+  contents: read
+env:
+  OMP_NUM_THREADS: 4
+  OPENBLAS_NUM_THREADS: 1
+jobs:
+  sample:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        include:
+          - {cell: ss12, sites: 144, seed: 131, chunk: 60, minutes: 240}
+          - {cell: ss12, sites: 144, seed: 132, chunk: 60, minutes: 240}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with: {persist-credentials: false, sparse-checkout: research/lattice-energy-factor}
+      - run: pip install numpy==2.2.6 scipy==1.15.3 && sh research/lattice-energy-factor/sum/build.sh
+      - name: Sample
+        working-directory: research/lattice-energy-factor/sum/sum2
+        run: |
+          set -euo pipefail; mkdir -p out; N=${{ matrix.sites }}_${{ matrix.cell }}_${{ matrix.seed }}
+          python -u long_sum.py ../states/${{ matrix.cell }}.npz ../states/${{ matrix.cell }}.json ${{ matrix.seed }} out/$N.npz $(date -u -d '+${{ matrix.minutes }} min' +%Y-%m-%dT%H:%M:%S) ${{ matrix.chunk }} | tee out/$N.log
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with: {name: 'copies_${{ matrix.cell }}_${{ matrix.seed }}', path: research/lattice-energy-factor/sum/sum2/out}

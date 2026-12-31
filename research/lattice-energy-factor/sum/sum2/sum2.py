@@ -16,6 +16,8 @@ def load(p):
     z = np.load(p)
     if "bi" in z: return pair.Cell(len(z["f"]), np.stack([z["bi"], z["bj"]], 1), np.array(z["J"], float), np.ascontiguousarray(z["f"].astype(float))), z["versions"].astype(np.int32), z["x"].astype(np.int32)      # any lattice
     B = wide.Box(str(z["box"])); return pair.Cell(B.N, B.b, 1., np.ascontiguousarray(z["f"].astype(float))), z["versions"].astype(np.int32), z["x"].astype(np.int32)
+_s.parts.argtypes = [I, ip, dp]
+def parts(X, o): _s.parts(len(X), np.ascontiguousarray(X, np.int32), o)      # o[sample, version] = log, sign, energy of each version alone
 def factor(E, R, W, t, m, q, s, w, k): u = E - m; v = W - w; a = 1 / (1 + (R / q)**2 + (v / k)**2); s = s / (1 + 1e-10 * (R / q)**2); return np.exp(np.minimum(300, a * (-t * u + s * v))) * (1 + (1 - a) * (-t * u + s * (v + u * u)))
 def logpsi(X): X = np.ascontiguousarray(X, np.int8); re, im = np.empty(len(X)), np.empty(len(X)); P = lambda a: a.ctypes.data_as(vp); _s.logpsi(P(X), len(X), X.shape[1], P(re), P(im)); return re, im
 def test(turn=False):

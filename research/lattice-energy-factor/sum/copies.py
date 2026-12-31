@@ -20,8 +20,8 @@ def logs(c, X): o = np.empty((len(X), 4)); w = np.empty((len(X), len(c.bi), 3));
 def dets(c, X, turn=False):      # turn: every spin turned over, the same as f(i, j) -> f(j, i)
     f = c.f.T if turn else c.f; s, l = np.linalg.slogdet(np.stack([f[np.ix_(np.nonzero(x > 0)[0], np.nonzero(x < 0)[0])] for x in X])); return l, s * (-1.)**((X > 0) * np.arange(c.N)).sum(1)
 if __name__ == "__main__":
-    if sys.argv[1].endswith(".npz"):      # f, K and x of an entry's state file
-        z = np.load(sys.argv[1]); K = np.triu(z["K"], 1); i, j = np.nonzero(K); c = pair.Cell(len(K), np.stack([i, j], 1), K[i, j], np.ascontiguousarray(z["f"].astype(float))); x = c.start(16, 1); x, *_ = c.run(x, pair.HOST, 5, 300, 1, 1, 0, mode=0)
+    if sys.argv[1].endswith(".npz"):      # an entry's state file (f, K) or a state of this folder (f, bi, bj, J)
+        z = np.load(sys.argv[1]); K = np.triu(z["K"], 1) if "K" in z else None; i, j, J = (*np.nonzero(K), K[np.nonzero(K)]) if "K" in z else (z["bi"], z["bj"], z["J"].astype(float)); c = pair.Cell(len(z["f"]), np.stack([i, j], 1), J, np.ascontiguousarray(z["f"].astype(float))); x = c.start(16, 1); x, *_ = c.run(x, pair.HOST, 5, 300, 1, 1, 0, mode=0)
     else: c, x, tw, _ = hosts.cell(sys.argv[1])
     n = int(sys.argv[2]) if len(sys.argv) > 2 else 64; G = automorphisms(c.N, c.bi, c.bj, c.J); print(sys.argv[1], len(G), "symmetries", flush=True)
     X = c.run(np.concatenate([x] * (64 // len(x) + 1))[:64], pair.HOST, 3, 60, max(1, n // 64), 8, 0, mode=0)[3].reshape(-1, c.N)[:n]; l0, s0 = dets(c, X); G = G if np.allclose(c.f, c.f.T) else np.concatenate([G, -1 - G]); r = np.array([s0 * s * np.exp(np.clip(l - l0, -50, 50)) for l, s in (dets(c, X[:, -1 - g if g[0] < 0 else g], g[0] < 0) for g in G)]); m = np.median(r, 1); a = np.minimum(1, r**2).mean(1); o = np.argsort(-a)      # a: Metropolis acceptance of g, 1 for an exact symmetry

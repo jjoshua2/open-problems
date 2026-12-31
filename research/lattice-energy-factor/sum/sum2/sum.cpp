@@ -70,6 +70,10 @@ void logpsi(const int8_t *x, int nc, int ns, double *re, double *im) {      // b
     for (int l = 0; l < int(lone.size()); l++) { int k = lone[l]; if (chain) { if (!memory[k]) { memory[k].reset(new Memory); memory[k]->load(row(k)); } put(k, memory[k]->get(row(k))); } else { if (!own) own.reset(new Memory); own->load(row(k)); put(k, own->base); } }
   }
 }
+// log, sign and energy of every version alone
+void parts(int ns, const int *x, double *o) {
+#pragma omp parallel for schedule(dynamic, 8)
+  for (int s = 0; s < ns; s++) { Many M; M.set(x + size_t(s) * N); M.see(); for (int v = 0; v < ng; v++) { double *q = o + 3 * (size_t(s) * ng + v); q[0] = M.S[v].lg; q[1] = M.S[v].sg; q[2] = M.o[v].E; } } }
 // d log|Psi| / d f_k of the plain sum, f(i, j) = parameter cls[i*N+j]; size: sum |phi_g| / |Psi|, large where the versions cancel
 void slopes(int K, const int *cls, int ns, const int *x, double *O, double *size) {
 #pragma omp parallel for schedule(dynamic, 8)

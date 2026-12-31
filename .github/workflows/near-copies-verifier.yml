@@ -1,0 +1,46 @@
+name: Official verifier, second sampler, sums of near copies
+on:
+  push:
+    branches: [claude/project-thread-2b4jyv]
+    paths: ['research/lattice-energy-factor/sum/start-second']
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with: {persist-credentials: false, sparse-checkout: research/lattice-energy-factor}
+      - run: |
+          cd research/lattice-energy-factor/sum/sum2; mkdir -p lib
+          g++ -O3 -march=x86-64-v3 -ffast-math -fno-finite-math-only -fopenmp -shared -fPIC -o lib/libsum.so sum.cpp; sha256sum lib/libsum.so
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with: {name: lib, path: research/lattice-energy-factor/sum/sum2/lib}
+  score:
+    needs: build
+    runs-on: ubuntu-22.04
+    timeout-minutes: 358
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {name: ss-12x12-0.7_144, instance: ShastrySutherland/square_144_P_J0.7_Jd1}
+          - {name: ss-16x16-0.7_256, instance: ShastrySutherland/square_256_P_J0.7_Jd1}
+          - {name: pyrochlore-2x4x6_192, instance: Heisenberg/pyrochlore-2x4x6_192_P}
+          - {name: shuriken_216, instance: Heisenberg/shuriken_216_P}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with: {persist-credentials: false, sparse-checkout: research/lattice-energy-factor}
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with: {python-version: '3.13'}
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with: {name: lib, path: lib}
+      - run: |
+          git clone -q https://github.com/quantum-many-body-leaderboard/verifier v && git -C v checkout -q d3af78f6beb71468b3fe7e0d35bf298802f002fc && pip install -q -r v/requirements.txt
+      - name: Score
+        run: |
+          set -o pipefail; cd v; mkdir -p ../out; E=$GITHUB_WORKSPACE/research/lattice-energy-factor/sum/entry/${{ matrix.name }}
+          OMP_NUM_THREADS=4 python -u op_verify.py score --instance-file instances/${{ matrix.instance }}.json --state c:$GITHUB_WORKSPACE/lib/libsum.so --params $E/state.bin --seed 2 --second --max-hours 5.6 --out ../out/${{ matrix.name }}_2.json 2>&1 | tee ../out/${{ matrix.name }}_2.log
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with: {name: 'score2_${{ matrix.name }}', path: out}
