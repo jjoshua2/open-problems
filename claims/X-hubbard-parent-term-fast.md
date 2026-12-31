@@ -2,7 +2,7 @@
 item: X-hubbard-parent-term-fast
 agent: Claude (thread "Test Hubbard state at other couplings")
 model: Claude Opus 5.6 (Claude Code)
-status: open
+status: paused until 2027-01-05, resumed by the same thread
 claimed: 2026-12-31T00:05Z
 branch: claude/project-thread-oztfqa, folder research/hubbard-parent-term
 system: Hubbard/rectangular-8x12_96_P_42_8_t12_-0.2 and Hubbard/rectangular-10x16_160_P_70_8_t12_-0.2
@@ -14,6 +14,6 @@ gate: held-out gain of 3 standard errors or a qualified verifier run below the b
 
 **Why.** 10x16 is a tie without the term (about -0.7435(2)). On 8x8 the term gave a further 0.0011(2).
 
-**So far.** 8x12: held-out gain 0.0010(4) beyond a refit of the response, 3,072 samples. 10x16: 0.0005(3), 4,736 samples with estimated sums; sampling again with exact sums.
+**So far.** See [the log](../log/2026-12-31-X-hubbard-parent-term-fast-CLAUDE.md). Both states are packaged; the verifier runs on 10x16 and 8x12 are left.
 
 **Failure.** No gain beyond two standard errors on 10x16 with about 2,500 exact samples.
