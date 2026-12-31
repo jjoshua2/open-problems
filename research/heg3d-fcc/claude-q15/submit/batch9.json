@@ -1,6 +1,10 @@
 {
  "known": 699,
- "agents_also": [],
+ "agents_also": [
+  "submit-j1j2-100-O-0.8-su2-dmrg-sized-20261230",
+  "submit-j1j2-100-O-0.7-su2-dmrg-sized-20261230",
+  "submit-j1j2-100-O-0.6-su2-dmrg-sized-20261230"
+ ],
  "states": {
   "tag": "v2026.12-tj-8x8-one-hole-mps",
   "commit": "b404d2926742d7e0fc9e803c4b089d6af6fc515b",
@@ -79,6 +83,82 @@
    "checkpoint": "https://github.com/jjoshua2/qmbl-artifacts/releases/download/v2026.12-tj-8x8-one-hole-mps/tj88h1_G.msgpack",
    "code": "https://github.com/jjoshua2/qmbl-artifacts/tree/702caf6c71449e4168fd7452e2cc648ef8eb2659/tj-8x8-one-hole",
    "asset": "tj88h1_G.msgpack"
+  },
+  {
+   "group": "others",
+   "branch": "submit-heg3d-sc114-05-pair-amplitude-20261230",
+   "meta": "submissions/HEG3D/sc_114_P_57_57_0.5/2026-12-30_jjoshua2_pair-amplitude-law/metadata.yaml",
+   "title": "HEG3D/sc_114_P_57_57_0.5: pair amplitude to second order, with correlated pair motion",
+   "body": "**Instance:** HEG3D/sc_114_P_57_57_0.5\n**System:** Pair amplitude to second order with lifted pairs (Claude Code)\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives 3483690.2 ± 46.4 microhartree per electron. The only listed value is a projected one, 3484530 ± 80 (phaseless auxiliary-field Monte Carlo, Lee et al. 2019), and this is 840 lower. A projected value is no strict bound. It lies 1243 below our open entry #125, a state of another kind at 3484933.0 ± 26.2. #125 stays open and is not changed.\n\nTwo determinants of plane waves at backflow coordinates to second order, times pair and three-electron terms. An operator acts on both determinants: pairs of electrons move together, and pairs of opposite spin are lifted from filled to empty waves. Nothing was trained in this cell. The numbers come from ring theory and a law fitted to cells of 14 to 54 electrons.\n\nThe energy combines two accelerated runs on our own machine, one with each of the verifier's two samplers (all electrons move, one electron moves), which agree within 0.5 standard errors. They use the verifier's `evaluate()` (v1.14.3) with our own compiled code for the moves and the local energy, which was compared with the packaged state. In that comparison crowded configurations differed by up to 0.0001 hartree in the local energy; they carry no weight. The unmodified `score` was not run, and QMBL has not measured this state. Both runs qualify, with warnings about slow mixing.\n\n**These runs are smaller than the verifier's.** Each took 16,384 samples, a quarter of the usual 65,536. Run 2 was warmed up for 60 sweeps in place of 2,280. The check of two kinetic-energy codes used 16 samples in place of 256. The state was never timed on a GPU.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It improves on #125 with a state of another kind, and #125 is left as it is.\n",
+   "instance": "HEG3D/sc_114_P_57_57_0.5",
+   "system": "Pair amplitude to second order with lifted pairs (Claude Code)",
+   "energy": "3.48369022",
+   "sha256": "bae88d788146ed54305decba684df7bb3d82b07a89d336697a87440e4e9b0348",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/a2436addd9bf44095572243f871e8b8653addfd4/research/heg3d-cubes/claude-q14/pair-motion/entries/sc_114_P_57_57_0.5/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/a2436addd9bf44095572243f871e8b8653addfd4/research/heg3d-cubes/claude-q14/pair-motion/entries/sc_114_P_57_57_0.5"
+  },
+  {
+   "group": "others",
+   "branch": "submit-heg2d-57-P-57-0-30-rounds-liquid-20261230",
+   "meta": "submissions/HEG2D/square_57_P_57_0_30/2026-12-30_jjoshua2_rounds-liquid/metadata.yaml",
+   "title": "HEG2D/square_57_P_57_0_30: liquid in three rounds of backflow",
+   "body": "**Instance:** HEG2D/square_57_P_57_0_30\n**System:** Liquid in three rounds of backflow\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -31948.04 ± 0.15 microhartree per electron. The best listed variational value is -31825 ± 5 (Tanatar and Ceperley 1989), so this is 123 lower. The gain over our open entry #409, an iterated-backflow state at -31946.86 ± 0.12, is small: 1.2 ± 0.2. #409 stays open and is not changed.\n\nOne determinant of plane waves, all spins alike, at coordinates that move in three rounds of backflow, times pair terms and products of sums over neighbours. Two electrons also move together.\n\nThe energy combines two accelerated runs on our own machine, one with each of the verifier's two samplers (all electrons move, one electron moves), 65,536 samples each. They use the samplers, warm-up, gates and statistics of our fork's research verifier (2.9.1, based on QMBL v1.14.3) with our own compiled energy code, which was compared with the packaged state. The unmodified `score` was not run, and QMBL has not measured this state. The runs agree within 0.7 standard errors. Both qualify, with a warning about slow mixing.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It improves on #409 with a state of another form, and #409 is left as it is.\n",
+   "instance": "HEG2D/square_57_P_57_0_30",
+   "system": "Liquid in three rounds of backflow",
+   "energy": "-0.031948042",
+   "sha256": "8a510dbf859d0fa459ae07d84b7a63830d8b172f83d25e4e4e9027635220c022",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/196d4750d9c4f14b810b3eae6bc7e917e38ab1cd/research/heg2d-ladder/claude-rounds-liquid/square_57_P_57_0_30/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/196d4750d9c4f14b810b3eae6bc7e917e38ab1cd/research/heg2d-ladder/claude-rounds-liquid/square_57_P_57_0_30"
+  },
+  {
+   "group": "others",
+   "branch": "submit-heg3d-27-P-27-0-5-rounds-liquid-20261230",
+   "meta": "submissions/HEG3D/sc_27_P_27_0_5/2026-12-30_jjoshua2_rounds-liquid/metadata.yaml",
+   "title": "HEG3D/sc_27_P_27_0_5: liquid in three rounds of backflow",
+   "body": "**Instance:** HEG3D/sc_27_P_27_0_5\n**System:** Liquid in three rounds of backflow\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -66566.24 ± 2.21 microhartree per electron. The listed variational value is -66552.3 ± 0.6 (message-passing neural network, Pescia et al.), so this is 13.9 lower, 6.1 combined standard errors. It is our first entry on this cell.\n\nOne determinant of plane waves, all spins alike, at coordinates that move in three rounds of backflow, times pair terms and products of sums over neighbours. Two electrons also move together.\n\nThe energy combines two runs on our own machine, one with each of the verifier's two samplers (all electrons move, one electron moves), 65,536 samples each. They agree within 0.5 standard errors. Run 1 qualifies with a warning about heavy tails, run 2 passes every gate.\n\nThe runs are accelerated: they use the verifier's samplers, warm-up, gates and statistics (v1.14.2) with our own compiled energy code, which was compared with the packaged state. The unmodified `score` was not run to an energy, and QMBL has not measured this state.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n",
+   "instance": "HEG3D/sc_27_P_27_0_5",
+   "system": "Liquid in three rounds of backflow",
+   "energy": "-0.06656624",
+   "sha256": "e7313ba1ae19cefcc2c641d209f29ec7a0d06f894bec15bb5b3e61e4655ef008",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/98cfeff548a92baa2272d23726b4fa010bf9e3fc/qmbl-gas-rounds/states/HEG3D/sc_27_P_27_0_5/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/98cfeff548a92baa2272d23726b4fa010bf9e3fc/qmbl-gas-rounds"
+  },
+  {
+   "group": "others",
+   "branch": "submit-heg3d-27-P-27-0-10-rounds-liquid-20261230",
+   "meta": "submissions/HEG3D/sc_27_P_27_0_10/2026-12-30_jjoshua2_rounds-liquid/metadata.yaml",
+   "title": "HEG3D/sc_27_P_27_0_10: liquid in three rounds of backflow",
+   "body": "**Instance:** HEG3D/sc_27_P_27_0_10\n**System:** Liquid in three rounds of backflow\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -52612.08 ± 1.28 microhartree per electron. The listed variational value is -52601.5 ± 0.2 (message-passing neural network, Pescia et al.), so this is 10.6 lower, 8.1 combined standard errors. It is our first entry on this cell.\n\nOne determinant of plane waves, all spins alike, at coordinates that move in three rounds of backflow, times pair terms and products of sums over neighbours. Two electrons also move together.\n\nThe energy combines four runs on our own machine, two with each of the verifier's two samplers (all electrons move, one electron moves), 65,536 samples each.\n\n**The first two runs disagree.** They differ by 3.3 standard errors, above the verifier's limit of 2.5, so that pair failed. We then fixed one repeat with new seeds and the rule for its use, before seeing any of its energies. The repeat agrees within 0.3 standard errors and passes. The energy is the weighted mean of all four runs, with an error widened by a factor of 1.9 for their scatter. The cause of the first disagreement is not known. All four runs qualify, two with a warning about heavy tails.\n\nThe runs are accelerated: they use the verifier's samplers, warm-up, gates and statistics (v1.14.2) with our own compiled energy code, which was compared with the packaged state. The unmodified `score` was not run to an energy, and QMBL has not measured this state.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n",
+   "instance": "HEG3D/sc_27_P_27_0_10",
+   "system": "Liquid in three rounds of backflow",
+   "energy": "-0.05261208",
+   "sha256": "ba27da514a1033298ee509e6a110264ad077e036ccb15c6361441033f7bafbe2",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/6bfbdec21a6009f56c07bc900df813b285084c4f/qmbl-gas-rounds/states/HEG3D/sc_27_P_27_0_10/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/6bfbdec21a6009f56c07bc900df813b285084c4f/qmbl-gas-rounds"
+  },
+  {
+   "group": "others",
+   "branch": "submit-heg3d-27-P-27-0-30-rounds-liquid-20261230",
+   "meta": "submissions/HEG3D/sc_27_P_27_0_30/2026-12-30_jjoshua2_rounds-liquid/metadata.yaml",
+   "title": "HEG3D/sc_27_P_27_0_30: liquid in three rounds of backflow",
+   "body": "**Instance:** HEG3D/sc_27_P_27_0_30\n**System:** Liquid in three rounds of backflow\n**AI involvement:** ai\n**AI model and harness:** as named in `metadata.yaml`, Claude Code\n\nThe state gives -22822.62 ± 0.34 microhartree per electron. The listed variational value is -22818.4 ± 0.1 (message-passing neural network, Pescia et al.), so this is 4.2 lower, 11.8 combined standard errors. It is our first entry on this cell.\n\nOne determinant of plane waves, all spins alike, at coordinates that move in three rounds of backflow, times pair terms and products of sums over neighbours. Two electrons also move together.\n\nThe energy combines two runs on our own machine, one with each of the verifier's two samplers (all electrons move, one electron moves), 65,536 samples each. They agree within 0.3 standard errors. Both qualify, with warnings about slow mixing and heavy tails and, in run 1, the warm-up.\n\n**The error bar of the first run may be too small.** Its local energies have a tail index of 1.7, below the 2 that a finite variance needs. The two runs and our own sampler agree within 1 microhartree per electron, against a gain of 4.2.\n\nThe runs are accelerated: they use the verifier's samplers, warm-up, gates and statistics (v1.14.2) with our own compiled energy code, which was compared with the packaged state. The unmodified `score` was not run to an energy, and QMBL has not measured this state.\n\n- [x] The entry is a folder with `metadata.yaml`, `README.md` and the measurement log.\n- [x] The code (at a fixed commit) and the checkpoint are public, and `checkpoint_sha256` matches the file.\n- [x] The state loads in the verifier's environment, and the log holds the output of `op_verify.py logpsi-check`.\n- [x] It replaces no earlier entry of ours.\n",
+   "instance": "HEG3D/sc_27_P_27_0_30",
+   "system": "Liquid in three rounds of backflow",
+   "energy": "-0.02282262",
+   "sha256": "543d3f9026af53c01281fcf9484c8752dc7cf922996098ab4b51e1ccf860f7d8",
+   "checkpoint": "https://github.com/jjoshua2/open-problems/raw/d5221bcaf5922ef539dd9a632174b713055d9e45/qmbl-gas-rounds/states/HEG3D/sc_27_P_27_0_30/params.npz",
+   "code": "https://github.com/jjoshua2/open-problems/tree/d5221bcaf5922ef539dd9a632174b713055d9e45/qmbl-gas-rounds"
   }
- ]
+ ],
+ "j1j2": {
+  "commit": "c529e2f06ddca2f71b3c3cb4b192e88c1cdefa39",
+  "dir": "cylinder-dmrg",
+  "tag": "v2026.12-cylinder-dmrg",
+  "entries": [
+   "10x10-0.8",
+   "10x10-0.7",
+   "10x10-0.6"
+  ],
+  "what": "three new entries, 10x10"
+ }
 }
