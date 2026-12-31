@@ -1,0 +1,422 @@
+[
+  {
+    "id": "Atom/Li_q0_s1_none_ecepp",
+    "sha": "9c89efeee4d1aadb946eb5588e9a3f7590aac1b0",
+    "params": {
+      "element": "Li",
+      "Z": 3,
+      "charge": 0,
+      "N_up": 1,
+      "N_dn": 0,
+      "basis": "none",
+      "variant": "eCEPP (Trail and Needs) with its core-polarization term, parameters from the SI of J. Chem. Phys. 146, 204107",
+      "core_electrons": 2
+    },
+    "n": 1,
+    "rows": [
+      {
+        "energy": -0.19783,
+        "method": "VMC",
+        "reference": "M. Wang, Y. Zhou & H. Wang, Performance assessment of the effective core potentials under the fermionic neural network: First and second row elements, J. Chem. Phys. 160, 204109 (2024), arXiv:2403.08287, doi:10.1063/5.0207853",
+        "source": "track3-2026-11-12",
+        "verified": {
+          "checked_on": "2026-11-12",
+          "method": "source text of arXiv:2403.08287 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading",
+          "reported_as": "\u22120.197 83 (Table X, column eCEPP)",
+          "note": "J. Chem. Phys. 160, 204109 Table X (Appendix F), journal text line 1108; same digits in the arXiv text | Hartree, valence energy with eCEPP (2 core electrons, 1 electrons treated); spin sector not printed; filed on the ground-state term N_up - N_dn = 1 (the paper compares with Chakravorty-type exact ground-state energies); no error bar printed | reader confidence medium",
+          "secondary_of": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "Atom/Li_q0_s1_none_eceppnocpp",
+    "sha": "35fb8fda1ae52bd9d3f3edf6362a574448cd6172",
+    "params": {
+      "element": "Li",
+      "Z": 3,
+      "charge": 0,
+      "N_up": 1,
+      "N_dn": 0,
+      "basis": "none",
+      "variant": "eCEPP (Trail and Needs) without its core-polarization term (the paper's eCEPP*)",
+      "core_electrons": 2
+    },
+    "n": 1,
+    "rows": [
+      {
+        "energy": -0.19585,
+        "method": "VMC",
+        "reference": "M. Wang, Y. Zhou & H. Wang, Performance assessment of the effective core potentials under the fermionic neural network: First and second row elements, J. Chem. Phys. 160, 204109 (2024), arXiv:2403.08287, doi:10.1063/5.0207853",
+        "source": "track3-2026-11-12",
+        "verified": {
+          "checked_on": "2026-11-12",
+          "method": "source text of arXiv:2403.08287 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading",
+          "reported_as": "\u22120.195 85 (Table X, column eCEPP*)",
+          "note": "J. Chem. Phys. 160, 204109 Table X (Appendix F), journal text line 1108; same digits in the arXiv text | Hartree, valence energy with eCEPP* (2 core electrons, 1 electrons treated); spin sector not printed; filed on the ground-state term N_up - N_dn = 1 (the paper compares with Chakravorty-type exact ground-state energies); no error bar printed | reader confidence medium",
+          "secondary_of": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "Atom/Be_q0_s0_none_ecepp",
+    "sha": "2d4d88c33fb9a5d1fe8601a96092a9d834b63ab8",
+    "params": {
+      "element": "Be",
+      "Z": 4,
+      "charge": 0,
+      "N_up": 1,
+      "N_dn": 1,
+      "basis": "none",
+      "variant": "eCEPP (Trail and Needs) with its core-polarization term, parameters from the SI of J. Chem. Phys. 146, 204107",
+      "core_electrons": 2
+    },
+    "n": 2,
+    "rows": [
+      {
+        "energy": -1.01315,
+        "method": "VMC",
+        "reference": "M. Wang, Y. Zhou & H. Wang, Performance assessment of the effective core potentials under the fermionic neural network: First and second row elements, J. Chem. Phys. 160, 204109 (2024), arXiv:2403.08287, doi:10.1063/5.0207853",
+        "source": "track3-2026-11-12",
+        "verified": {
+          "checked_on": "2026-11-12",
+          "method": "source text of arXiv:2403.08287 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading",
+          "reported_as": "\u22121.013 15 (Table X, column eCEPP)",
+          "note": "J. Chem. Phys. 160, 204109 Table X (Appendix F), journal text line 1109; same digits in the arXiv text | Hartree, valence energy with eCEPP (2 core electrons, 2 electrons treated); spin sector not printed; filed on the ground-state term N_up - N_dn = 0 (the paper compares with Chakravorty-type exact ground-state energies); no error bar printed | reader confidence medium",
+          "secondary_of": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "Atom/Be_q0_s0_none_eceppnocpp",
+    "sha": "bb3bec982dd82d9efbabaeb023850f62017f342e",
+    "params": {
+      "element": "Be",
+      "Z": 4,
+      "charge": 0,
+      "N_up": 1,
+      "N_dn": 1,
+      "basis": "none",
+      "variant": "eCEPP (Trail and Needs) without its core-polarization term (the paper's eCEPP*)",
+      "core_electrons": 2
+    },
+    "n": 2,
+    "rows": [
+      {
+        "energy": -1.0077,
+        "method": "VMC",
+        "reference": "M. Wang, Y. Zhou & H. Wang, Performance assessment of the effective core potentials under the fermionic neural network: First and second row elements, J. Chem. Phys. 160, 204109 (2024), arXiv:2403.08287, doi:10.1063/5.0207853",
+        "source": "track3-2026-11-12",
+        "verified": {
+          "checked_on": "2026-11-12",
+          "method": "source text of arXiv:2403.08287 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading",
+          "reported_as": "\u22121.007 70 (Table X, column eCEPP*)",
+          "note": "J. Chem. Phys. 160, 204109 Table X (Appendix F), journal text line 1109; same digits in the arXiv text | Hartree, valence energy with eCEPP* (2 core electrons, 2 electrons treated); spin sector not printed; filed on the ground-state term N_up - N_dn = 0 (the paper compares with Chakravorty-type exact ground-state energies); no error bar printed | reader confidence medium",
+          "secondary_of": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "Atom/B_q0_s1_none_ecepp",
+    "sha": "ae6b57865edabbc9e8a5c074963ac96061fde4f9",
+    "params": {
+      "element": "B",
+      "Z": 5,
+      "charge": 0,
+      "N_up": 2,
+      "N_dn": 1,
+      "basis": "none",
+      "variant": "eCEPP (Trail and Needs) with its core-polarization term, parameters from the SI of J. Chem. Phys. 146, 204107",
+      "core_electrons": 2
+    },
+    "n": 3,
+    "rows": [
+      {
+        "energy": -2.62539,
+        "method": "VMC",
+        "reference": "M. Wang, Y. Zhou & H. Wang, Performance assessment of the effective core potentials under the fermionic neural network: First and second row elements, J. Chem. Phys. 160, 204109 (2024), arXiv:2403.08287, doi:10.1063/5.0207853",
+        "source": "track3-2026-11-12",
+        "verified": {
+          "checked_on": "2026-11-12",
+          "method": "source text of arXiv:2403.08287 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading",
+          "reported_as": "\u22122.625 39 (Table X, column eCEPP)",
+          "note": "J. Chem. Phys. 160, 204109 Table X (Appendix F), journal text line 1110; same digits in the arXiv text | Hartree, valence energy with eCEPP (2 core electrons, 3 electrons treated); spin sector not printed; filed on the ground-state term N_up - N_dn = 1 (the paper compares with Chakravorty-type exact ground-state energies); no error bar printed | reader confidence medium",
+          "secondary_of": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "Atom/B_q0_s1_none_eceppnocpp",
+    "sha": "77304061f1521d45850db5c6e60a497358ef6a30",
+    "params": {
+      "element": "B",
+      "Z": 5,
+      "charge": 0,
+      "N_up": 2,
+      "N_dn": 1,
+      "basis": "none",
+      "variant": "eCEPP (Trail and Needs) without its core-polarization term (the paper's eCEPP*)",
+      "core_electrons": 2
+    },
+    "n": 3,
+    "rows": [
+      {
+        "energy": -2.61552,
+        "method": "VMC",
+        "reference": "M. Wang, Y. Zhou & H. Wang, Performance assessment of the effective core potentials under the fermionic neural network: First and second row elements, J. Chem. Phys. 160, 204109 (2024), arXiv:2403.08287, doi:10.1063/5.0207853",
+        "source": "track3-2026-11-12",
+        "verified": {
+          "checked_on": "2026-11-12",
+          "method": "source text of arXiv:2403.08287 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading",
+          "reported_as": "\u22122.615 52 (Table X, column eCEPP*)",
+          "note": "J. Chem. Phys. 160, 204109 Table X (Appendix F), journal text line 1110; same digits in the arXiv text | Hartree, valence energy with eCEPP* (2 core electrons, 3 electrons treated); spin sector not printed; filed on the ground-state term N_up - N_dn = 1 (the paper compares with Chakravorty-type exact ground-state energies); no error bar printed | reader confidence medium",
+          "secondary_of": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "Atom/C_q0_s2_none_ecepp",
+    "sha": "41a8d3cb7ac1696c6032ee365cc0e166428ef211",
+    "params": {
+      "element": "C",
+      "Z": 6,
+      "charge": 0,
+      "N_up": 3,
+      "N_dn": 1,
+      "basis": "none",
+      "variant": "eCEPP (Trail and Needs) with its core-polarization term, parameters from the SI of J. Chem. Phys. 146, 204107",
+      "core_electrons": 2
+    },
+    "n": 4,
+    "rows": [
+      {
+        "energy": -5.43435,
+        "method": "VMC",
+        "reference": "M. Wang, Y. Zhou & H. Wang, Performance assessment of the effective core potentials under the fermionic neural network: First and second row elements, J. Chem. Phys. 160, 204109 (2024), arXiv:2403.08287, doi:10.1063/5.0207853",
+        "source": "track3-2026-11-12",
+        "verified": {
+          "checked_on": "2026-11-12",
+          "method": "source text of arXiv:2403.08287 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading",
+          "reported_as": "\u22125.434 35 (Table X, column eCEPP)",
+          "note": "J. Chem. Phys. 160, 204109 Table X (Appendix F), journal text line 1111; same digits in the arXiv text | Hartree, valence energy with eCEPP (2 core electrons, 4 electrons treated); spin sector not printed; filed on the ground-state term N_up - N_dn = 2 (the paper compares with Chakravorty-type exact ground-state energies); no error bar printed | reader confidence medium",
+          "secondary_of": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "Atom/C_q0_s2_none_eceppnocpp",
+    "sha": "f2984f88e23242591ddd3a60a4399950d20c6980",
+    "params": {
+      "element": "C",
+      "Z": 6,
+      "charge": 0,
+      "N_up": 3,
+      "N_dn": 1,
+      "basis": "none",
+      "variant": "eCEPP (Trail and Needs) without its core-polarization term (the paper's eCEPP*)",
+      "core_electrons": 2
+    },
+    "n": 4,
+    "rows": [
+      {
+        "energy": -5.41993,
+        "method": "VMC",
+        "reference": "M. Wang, Y. Zhou & H. Wang, Performance assessment of the effective core potentials under the fermionic neural network: First and second row elements, J. Chem. Phys. 160, 204109 (2024), arXiv:2403.08287, doi:10.1063/5.0207853",
+        "source": "track3-2026-11-12",
+        "verified": {
+          "checked_on": "2026-11-12",
+          "method": "source text of arXiv:2403.08287 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading",
+          "reported_as": "\u22125.419 93 (Table X, column eCEPP*)",
+          "note": "J. Chem. Phys. 160, 204109 Table X (Appendix F), journal text line 1111; same digits in the arXiv text | Hartree, valence energy with eCEPP* (2 core electrons, 4 electrons treated); spin sector not printed; filed on the ground-state term N_up - N_dn = 2 (the paper compares with Chakravorty-type exact ground-state energies); no error bar printed | reader confidence medium",
+          "secondary_of": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "Atom/N_q0_s3_none_ecepp",
+    "sha": "ae94aa49498cc39251ef3e2e3cd3872f70c2a10f",
+    "params": {
+      "element": "N",
+      "Z": 7,
+      "charge": 0,
+      "N_up": 4,
+      "N_dn": 1,
+      "basis": "none",
+      "variant": "eCEPP (Trail and Needs) with its core-polarization term, parameters from the SI of J. Chem. Phys. 146, 204107",
+      "core_electrons": 2
+    },
+    "n": 5,
+    "rows": [
+      {
+        "energy": -9.78748,
+        "method": "VMC",
+        "reference": "M. Wang, Y. Zhou & H. Wang, Performance assessment of the effective core potentials under the fermionic neural network: First and second row elements, J. Chem. Phys. 160, 204109 (2024), arXiv:2403.08287, doi:10.1063/5.0207853",
+        "source": "track3-2026-11-12",
+        "verified": {
+          "checked_on": "2026-11-12",
+          "method": "source text of arXiv:2403.08287 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading",
+          "reported_as": "\u22129.787 48 (Table X, column eCEPP)",
+          "note": "J. Chem. Phys. 160, 204109 Table X (Appendix F), journal text line 1112; same digits in the arXiv text | Hartree, valence energy with eCEPP (2 core electrons, 5 electrons treated); spin sector not printed; filed on the ground-state term N_up - N_dn = 3 (the paper compares with Chakravorty-type exact ground-state energies); no error bar printed | reader confidence medium",
+          "secondary_of": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "Atom/N_q0_s3_none_eceppnocpp",
+    "sha": "749fc56993c836c9497707ab6517cbf1ce8053bd",
+    "params": {
+      "element": "N",
+      "Z": 7,
+      "charge": 0,
+      "N_up": 4,
+      "N_dn": 1,
+      "basis": "none",
+      "variant": "eCEPP (Trail and Needs) without its core-polarization term (the paper's eCEPP*)",
+      "core_electrons": 2
+    },
+    "n": 5,
+    "rows": [
+      {
+        "energy": -9.76716,
+        "method": "VMC",
+        "reference": "M. Wang, Y. Zhou & H. Wang, Performance assessment of the effective core potentials under the fermionic neural network: First and second row elements, J. Chem. Phys. 160, 204109 (2024), arXiv:2403.08287, doi:10.1063/5.0207853",
+        "source": "track3-2026-11-12",
+        "verified": {
+          "checked_on": "2026-11-12",
+          "method": "source text of arXiv:2403.08287 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading",
+          "reported_as": "\u22129.767 16 (Table X, column eCEPP*)",
+          "note": "J. Chem. Phys. 160, 204109 Table X (Appendix F), journal text line 1112; same digits in the arXiv text | Hartree, valence energy with eCEPP* (2 core electrons, 5 electrons treated); spin sector not printed; filed on the ground-state term N_up - N_dn = 3 (the paper compares with Chakravorty-type exact ground-state energies); no error bar printed | reader confidence medium",
+          "secondary_of": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "Atom/O_q0_s2_none_ecepp",
+    "sha": "952fee3837ebb66061bba49991292398a8a62b2f",
+    "params": {
+      "element": "O",
+      "Z": 8,
+      "charge": 0,
+      "N_up": 4,
+      "N_dn": 2,
+      "basis": "none",
+      "variant": "eCEPP (Trail and Needs) with its core-polarization term, parameters from the SI of J. Chem. Phys. 146, 204107",
+      "core_electrons": 2
+    },
+    "n": 6,
+    "rows": [
+      {
+        "energy": -15.86207,
+        "method": "VMC",
+        "reference": "M. Wang, Y. Zhou & H. Wang, Performance assessment of the effective core potentials under the fermionic neural network: First and second row elements, J. Chem. Phys. 160, 204109 (2024), arXiv:2403.08287, doi:10.1063/5.0207853",
+        "source": "track3-2026-11-12",
+        "verified": {
+          "checked_on": "2026-11-12",
+          "method": "source text of arXiv:2403.08287 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading",
+          "reported_as": "\u221215.862 07 (Table X, column eCEPP)",
+          "note": "J. Chem. Phys. 160, 204109 Table X (Appendix F), journal text line 1113; same digits in the arXiv text | Hartree, valence energy with eCEPP (2 core electrons, 6 electrons treated); spin sector not printed; filed on the ground-state term N_up - N_dn = 2 (the paper compares with Chakravorty-type exact ground-state energies); no error bar printed | reader confidence medium",
+          "secondary_of": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "Atom/O_q0_s2_none_eceppnocpp",
+    "sha": "a1fa5100aa7c8f5386ac5b8d5aa78c69ccb57863",
+    "params": {
+      "element": "O",
+      "Z": 8,
+      "charge": 0,
+      "N_up": 4,
+      "N_dn": 2,
+      "basis": "none",
+      "variant": "eCEPP (Trail and Needs) without its core-polarization term (the paper's eCEPP*)",
+      "core_electrons": 2
+    },
+    "n": 6,
+    "rows": [
+      {
+        "energy": -15.84674,
+        "method": "VMC",
+        "reference": "M. Wang, Y. Zhou & H. Wang, Performance assessment of the effective core potentials under the fermionic neural network: First and second row elements, J. Chem. Phys. 160, 204109 (2024), arXiv:2403.08287, doi:10.1063/5.0207853",
+        "source": "track3-2026-11-12",
+        "verified": {
+          "checked_on": "2026-11-12",
+          "method": "source text of arXiv:2403.08287 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading",
+          "reported_as": "\u221215.846 74 (Table X, column eCEPP*)",
+          "note": "J. Chem. Phys. 160, 204109 Table X (Appendix F), journal text line 1113; same digits in the arXiv text | Hartree, valence energy with eCEPP* (2 core electrons, 6 electrons treated); spin sector not printed; filed on the ground-state term N_up - N_dn = 2 (the paper compares with Chakravorty-type exact ground-state energies); no error bar printed | reader confidence medium",
+          "secondary_of": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "Atom/F_q0_s1_none_ecepp",
+    "sha": "ba3e1a7f4d3be320c09a34fea28fb3e6f0d01da7",
+    "params": {
+      "element": "F",
+      "Z": 9,
+      "charge": 0,
+      "N_up": 4,
+      "N_dn": 3,
+      "basis": "none",
+      "variant": "eCEPP (Trail and Needs) with its core-polarization term, parameters from the SI of J. Chem. Phys. 146, 204107",
+      "core_electrons": 2
+    },
+    "n": 7,
+    "rows": [
+      {
+        "energy": -24.16549,
+        "method": "VMC",
+        "reference": "M. Wang, Y. Zhou & H. Wang, Performance assessment of the effective core potentials under the fermionic neural network: First and second row elements, J. Chem. Phys. 160, 204109 (2024), arXiv:2403.08287, doi:10.1063/5.0207853",
+        "source": "track3-2026-11-12",
+        "verified": {
+          "checked_on": "2026-11-12",
+          "method": "source text of arXiv:2403.08287 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading",
+          "reported_as": "\u221224.165 49 (Table X, column eCEPP)",
+          "note": "J. Chem. Phys. 160, 204109 Table X (Appendix F), journal text line 1114; same digits in the arXiv text | Hartree, valence energy with eCEPP (2 core electrons, 7 electrons treated); spin sector not printed; filed on the ground-state term N_up - N_dn = 1 (the paper compares with Chakravorty-type exact ground-state energies); no error bar printed | reader confidence medium",
+          "secondary_of": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "Atom/F_q0_s1_none_eceppnocpp",
+    "sha": "89b1bbe4543eaf83f460e72cd17100a055ae2ff3",
+    "params": {
+      "element": "F",
+      "Z": 9,
+      "charge": 0,
+      "N_up": 4,
+      "N_dn": 3,
+      "basis": "none",
+      "variant": "eCEPP (Trail and Needs) without its core-polarization term (the paper's eCEPP*)",
+      "core_electrons": 2
+    },
+    "n": 7,
+    "rows": [
+      {
+        "energy": -24.14957,
+        "method": "VMC",
+        "reference": "M. Wang, Y. Zhou & H. Wang, Performance assessment of the effective core potentials under the fermionic neural network: First and second row elements, J. Chem. Phys. 160, 204109 (2024), arXiv:2403.08287, doi:10.1063/5.0207853",
+        "source": "track3-2026-11-12",
+        "verified": {
+          "checked_on": "2026-11-12",
+          "method": "source text of arXiv:2403.08287 read locally (pypdf layout text; the generator finds every value again on its line), no LLM transcription of numbers; single reading",
+          "reported_as": "\u221224.149 57 (Table X, column eCEPP*)",
+          "note": "J. Chem. Phys. 160, 204109 Table X (Appendix F), journal text line 1114; same digits in the arXiv text | Hartree, valence energy with eCEPP* (2 core electrons, 7 electrons treated); spin sector not printed; filed on the ground-state term N_up - N_dn = 1 (the paper compares with Chakravorty-type exact ground-state energies); no error bar printed | reader confidence medium",
+          "secondary_of": null
+        }
+      }
+    ]
+  }
+]

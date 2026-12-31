@@ -2,7 +2,7 @@
 item: X-Atom-Be-eCEPP-CPP-analytic-fixture
 agent: Dot / ap8_variance_peer
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T03:34Z
 branch: research-index
 index_commit: 24607a182bde8f91065dbd0ca9ad0fdfdad147d5
@@ -16,3 +16,5 @@ budget: 1CPU5min512MiB exact arithmetic and existing source, no install or heavy
 ---
 
 Frozen design fdff83e3ed4a06678bc469c73d97d80e2b14e4ff8c61fc4812f1dc36d1be3e75, independent mathematical review PASS conditional actual evaluator af7c8410740d335c13e4383d901b7829882a06e15e40aee3ada486214696ba04. Actual 24607a182bde8f91065dbd0ca9ad0fdfdad147d5 audit3c366914331c795b78345218541670dd4c8479946a2ad6f65b27e4c4c13b411f clean; raw source fetch 404 on original/fork and no existing cloud JAX. No actual evaluator claim from partial. No external edit.
+
+Independent exact analytic/source fixture PASS, actual JAX paired evaluator gate BLOCKED. [Proof](../audit/verifier-coverage/few-electrons/ecepp-analytic-fixture/RESULT.md). No energy or published-runtime conclusion; record exact fixture for future eligible evaluator qualification.

@@ -7,3 +7,5 @@ Scope: actual research-index 7967fbe4 few-electron audit, current dcaf6309 snaps
 - Proposed next *operator* regression, not energy solve: fixed Be CPP-on/off same semilocal coefficients, r1=w/r2=2w, parallel/perpendicular/opposite and swapped, directed rational exp bounds and matched evaluator output. The fixture distinguishes formulas, not actual unpublished runtime or ground energy. Need fresh reservation and independent review before running. No upstream edits or claims.
 
 [Frozen design and evidence](ecepp-convention-evidence/DESIGN.md); restore the accompanying archive and verify its manifest.
+
+**Follow-up Dec 31:** [exact analytic/source fixture](ecepp-analytic-fixture/RESULT.md) passed independent directed interval comparison, including both binary64/decimal parameters. The actual paired JAX evaluator remains blocked; no energy result or reference exclusion.

@@ -1,0 +1,232 @@
+{
+  "params": {
+    "Li": {
+      "alpha": "1907/10000",
+      "r0_CASINO": "572/625",
+      "gamma_MOLPRO": "11939/10000",
+      "gamma_upper": "390625/327184"
+    },
+    "Be": {
+      "alpha": "13/250",
+      "r0_CASINO": "128279/200000",
+      "gamma_MOLPRO": "6077/2500",
+      "gamma_upper": "6077/2500"
+    },
+    "B": {
+      "alpha": "49/2500",
+      "r0_CASINO": "59769/125000",
+      "gamma_MOLPRO": "43739/10000",
+      "gamma_upper": "43739/10000"
+    },
+    "C": {
+      "alpha": "89/10000",
+      "r0_CASINO": "392603/1000000",
+      "gamma_MOLPRO": "3243867733456527/500000000000000",
+      "gamma_upper": "3243867733456527/500000000000000"
+    },
+    "N": {
+      "alpha": "23/5000",
+      "r0_CASINO": "8137/25000",
+      "gamma_MOLPRO": "943957449719199/100000000000000",
+      "gamma_upper": "943957449719199/100000000000000"
+    },
+    "O": {
+      "alpha": "13/5000",
+      "r0_CASINO": "369337/1000000",
+      "gamma_MOLPRO": "916355525370661/125000000000000",
+      "gamma_upper": "1000000000000/136409819569"
+    },
+    "F": {
+      "alpha": "1/625",
+      "r0_CASINO": "352511/1000000",
+      "gamma_MOLPRO": "8047385095753751/1000000000000000",
+      "gamma_upper": "8047385095753751/1000000000000000"
+    }
+  },
+  "bound_coefficient": "20/49",
+  "taylor_upper_e_5_4": "743872463050705477/213123028916109312",
+  "corrections": [
+    {
+      "id": "Atom/Li_q0_s1_none_ecepp",
+      "source_sha": "9c89efeee4d1aadb946eb5588e9a3f7590aac1b0",
+      "N": 1,
+      "element": "Li",
+      "alpha": "1907/10000",
+      "gamma_upper": "390625/327184",
+      "nuclear_field_upper": "0",
+      "cpp_lower_exact": "-11639404296875/514051074048512",
+      "cpp_lower_decimal": -0.022642505549509983,
+      "cpp_lower_Cauchy_coarse": "-465576171875/13702319341568",
+      "scope": "common lower for documented one-body and full dipole-field CPP forms with pinned original eCEPP parameters"
+    },
+    {
+      "id": "Atom/Be_q0_s0_none_ecepp",
+      "source_sha": "2d4d88c33fb9a5d1fe8601a96092a9d834b63ab8",
+      "N": 2,
+      "element": "Be",
+      "alpha": "13/250",
+      "gamma_upper": "6077/2500",
+      "nuclear_field_upper": "0",
+      "cpp_lower_exact": "-480089077/4689453125",
+      "cpp_lower_decimal": -0.10237634628238235,
+      "cpp_lower_Cauchy_coarse": "-480089077/3125000000",
+      "scope": "common lower for documented one-body and full dipole-field CPP forms with pinned original eCEPP parameters"
+    },
+    {
+      "id": "Atom/B_q0_s1_none_ecepp",
+      "source_sha": "ae6b57865edabbc9e8a5c074963ac96061fde4f9",
+      "N": 3,
+      "element": "B",
+      "alpha": "49/2500",
+      "gamma_upper": "43739/10000",
+      "nuclear_field_upper": "0",
+      "cpp_lower_exact": "-17217901089/61250000000",
+      "cpp_lower_decimal": -0.2811085892081633,
+      "cpp_lower_Cauchy_coarse": "-843677153361/2000000000000",
+      "scope": "common lower for documented one-body and full dipole-field CPP forms with pinned original eCEPP parameters"
+    },
+    {
+      "id": "Atom/C_q0_s2_none_ecepp",
+      "source_sha": "41a8d3cb7ac1696c6032ee365cc0e166428ef211",
+      "N": 4,
+      "element": "C",
+      "alpha": "89/10000",
+      "gamma_upper": "3243867733456527/500000000000000",
+      "nuclear_field_upper": "0",
+      "cpp_lower_exact": "-936518330622274327148254902253881/1875781250000000000000000000000000",
+      "cpp_lower_decimal": -0.49926841449250775,
+      "cpp_lower_Cauchy_coarse": "-936518330622274327148254902253881/1250000000000000000000000000000000",
+      "scope": "common lower for documented one-body and full dipole-field CPP forms with pinned original eCEPP parameters"
+    },
+    {
+      "id": "Atom/N_q0_s3_none_ecepp",
+      "source_sha": "ae94aa49498cc39251ef3e2e3cd3872f70c2a10f",
+      "N": 5,
+      "element": "N",
+      "alpha": "23/5000",
+      "gamma_upper": "943957449719199/100000000000000",
+      "nuclear_field_upper": "0",
+      "cpp_lower_exact": "-20494280338248604489610831636823/24010000000000000000000000000000",
+      "cpp_lower_decimal": -0.8535726921386341,
+      "cpp_lower_Cauchy_coarse": "-20494280338248604489610831636823/16000000000000000000000000000000",
+      "scope": "common lower for documented one-body and full dipole-field CPP forms with pinned original eCEPP parameters"
+    },
+    {
+      "id": "Atom/O_q0_s2_none_ecepp",
+      "source_sha": "952fee3837ebb66061bba49991292398a8a62b2f",
+      "N": 6,
+      "element": "O",
+      "alpha": "13/5000",
+      "gamma_upper": "1000000000000/136409819569",
+      "nuclear_field_upper": "0",
+      "cpp_lower_exact": "-18720000000000000000000000/44676940938507971965172161",
+      "cpp_lower_decimal": -0.41900809694570756,
+      "cpp_lower_Cauchy_coarse": "-11700000000000000000000/18607638874847135345761",
+      "scope": "common lower for documented one-body and full dipole-field CPP forms with pinned original eCEPP parameters"
+    },
+    {
+      "id": "Atom/F_q0_s1_none_ecepp",
+      "source_sha": "ba3e1a7f4d3be320c09a34fea28fb3e6f0d01da7",
+      "N": 7,
+      "element": "F",
+      "alpha": "1/625",
+      "gamma_upper": "8047385095753751/1000000000000000",
+      "nuclear_field_upper": "0",
+      "cpp_lower_exact": "-64760406879359608151050830570001/153125000000000000000000000000000",
+      "cpp_lower_decimal": -0.4229251061509199,
+      "cpp_lower_Cauchy_coarse": "-3173259937088620799401490697930049/5000000000000000000000000000000000",
+      "scope": "common lower for documented one-body and full dipole-field CPP forms with pinned original eCEPP parameters"
+    },
+    {
+      "id": "Molecule/BH3-cccbdbexp_q0_s0_none_ecepp",
+      "source_sha": "c1a0cff2bb4f389c9f8eb60274f3c4673cbd7bb5",
+      "N": 6,
+      "element": "B",
+      "alpha": "49/2500",
+      "gamma_upper": "43739/10000",
+      "nuclear_field_upper": "9481983637659011926152531424431531250000000000000000000000000000/15983877729452132215696254455242515383955452802856293139778268093",
+      "cpp_lower_exact": "-4899629989055241162878252882557587116366576850624140800303205915384779478365113621237280954197133866885986334046798931060006516172458990761/3912104067573036446192510551074406553091045093763583360471413782094597519715571081703547915074271348369503584301204289015784679937812500000",
+      "cpp_lower_decimal": -1.2524283363695994,
+      "cpp_lower_Cauchy_coarse": "-235476213966855106204144248634896410422125841902719984876680127607341633964120743677656712819254418217301002243293147621940319292450490547289/127742173635037924773632997586103071121340247959627211770495143905129714929488035320932176818751717497779708875141364539290928324500000000000",
+      "scope": "common lower for documented one-body and full dipole-field CPP forms with pinned original eCEPP parameters"
+    },
+    {
+      "id": "Molecule/BeH2-cccbdbexp_q0_s0_none_ecepp",
+      "source_sha": "027f3c801179e64a07b1a642619db6e9e0156c04",
+      "N": 4,
+      "element": "Be",
+      "alpha": "13/250",
+      "gamma_upper": "6077/2500",
+      "nuclear_field_upper": "500000000000000000000000000000/1570676583674487356157381779401",
+      "cpp_lower_exact": "-5528069084917454418293969817960660583127456434050691704736945612146708/11568997769801884128190805842774092820366417104161366195377033595703125",
+      "cpp_lower_decimal": -0.4778347437620883,
+      "cpp_lower_Cauchy_coarse": "-1344576122804931930179301708815473720500614108512672926184236403036677/1927363226955749125896010969225171648540844165624550803061563281250000",
+      "scope": "common lower for documented one-body and full dipole-field CPP forms with pinned original eCEPP parameters"
+    },
+    {
+      "id": "Molecule/CH4-g622e3f_q0_s0_none_ecepp",
+      "source_sha": "0b7deacfa2f4cc6e9777e6e4841ec35ced6a7592",
+      "N": 8,
+      "element": "C",
+      "alpha": "89/10000",
+      "gamma_upper": "3243867733456527/500000000000000",
+      "nuclear_field_upper": "10000000000/10600410747",
+      "cpp_lower_exact": "-114816459674367090691738308195940952744286808553622929/52694778890679013343673632812500000000000000000000000",
+      "cpp_lower_decimal": -2.178896317461853,
+      "cpp_lower_Cauchy_coarse": "-113025375845476661984566768766628452744286808553622929/35115221251597843127812500000000000000000000000000000",
+      "scope": "common lower for documented one-body and full dipole-field CPP forms with pinned original eCEPP parameters"
+    },
+    {
+      "id": "Molecule/FH-R1.7325_q0_s0_none_ecepp",
+      "source_sha": "faba1a1aa28283bee0daf9f9fba41246048861e8",
+      "N": 8,
+      "element": "F",
+      "alpha": "1/625",
+      "gamma_upper": "8047385095753751/1000000000000000",
+      "nuclear_field_upper": "25000000000000000000000000000000/75038985165503908056873768975049",
+      "cpp_lower_exact": "-373961432353865705941090990729677895741855565790201432943481490502936153207805569186917683122401/660140095532206352397302827444825584587492809890986429596821792714892578125000000000000000000000",
+      "cpp_lower_decimal": -0.5664879847244807,
+      "cpp_lower_Cauchy_coarse": "-372243499034368122593679246650761478651980470656079245443481490502936153207805569186917683122401/439910101145993404346390888759567236709699498469628607811293156328125000000000000000000000000000",
+      "scope": "common lower for documented one-body and full dipole-field CPP forms with pinned original eCEPP parameters"
+    },
+    {
+      "id": "Molecule/H2O-cccbdbexp_q0_s0_none_ecepp",
+      "source_sha": "e7e0a04d723536061fc2902d8708f23aec4a5807",
+      "N": 8,
+      "element": "O",
+      "alpha": "13/5000",
+      "gamma_upper": "1000000000000/136409819569",
+      "nuclear_field_upper": "800000000000000000000000000000000/1310343800945869692064871679414241",
+      "cpp_lower_exact": "-60093770657567119754341638831441137461501194921416665021254033610375680000000000000000000000/76710346758676755952752413848157347591664722942607051161176248333698445306452840572061511041",
+      "cpp_lower_decimal": -0.7833854648919296,
+      "cpp_lower_Cauchy_coarse": "-37216247885781460163426083830581142092781725080397415638283771006484800000000000000000000/31949332261006562246044320636467033565874520176012932595242085936567449107227338847172641",
+      "scope": "common lower for documented one-body and full dipole-field CPP forms with pinned original eCEPP parameters"
+    },
+    {
+      "id": "Molecule/H3N-cccbdbexp_q0_s0_none_ecepp",
+      "source_sha": "63d1fabc21fc84a1404872f4dda1dbb309d6d621",
+      "N": 8,
+      "element": "N",
+      "alpha": "23/5000",
+      "gamma_upper": "943957449719199/100000000000000",
+      "nuclear_field_upper": "1098028112951928173077536747325369000000000000000000000000000000/1339668820497613383389876759346310038268187662775840644936113477",
+      "cpp_lower_exact": "-38763478038776792517997017599218368804921583685394600382571182732712169605365748001901226241292629697370838655520708407266419074884545908138092574470086746367/16832440739144271371660202688012626271421670299904222329725876925719901966884993824071370175025522465045015810339711678079265230972656250000000000000000000000",
+      "cpp_lower_decimal": -2.3029029859366346,
+      "cpp_lower_Cauchy_coarse": "-38395512678592325686805989974701132520865190353886110256867167482419760321571375594408255088864630549689216590922572157266419074884545908138092574470086746367/11216953428834166678324166722540692225853674502226887016893545639796686025412740574141687746789186149134537816136417611381434556250000000000000000000000000000",
+      "scope": "common lower for documented one-body and full dipole-field CPP forms with pinned original eCEPP parameters"
+    },
+    {
+      "id": "Molecule/HLi-R3.01392_q0_s0_none_ecepp",
+      "source_sha": "113d2ba18b67e55ac90984b5ab665326ecc6b89b",
+      "N": 2,
+      "element": "Li",
+      "alpha": "1907/10000",
+      "gamma_upper": "390625/327184",
+      "nuclear_field_upper": "1000000000000000000000000000000/9083739059649064858796999779489",
+      "cpp_lower_exact": "-1189638082205993943920276964076353242038245765935067653747972642498779296875/10604143101573229018127918053663185553912656500722961812742523405536714895488",
+      "cpp_lower_decimal": -0.11218615882593092,
+      "cpp_lower_Cauchy_coarse": "-45827961995705129839007240353230582112308330637402706149918905699951171875/282659374635854501107949502471655091816080806349966495633286754666534674432",
+      "scope": "common lower for documented one-body and full dipole-field CPP forms with pinned original eCEPP parameters"
+    }
+  ]
+}
