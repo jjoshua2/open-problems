@@ -1,7 +1,8 @@
 # Full pairs of correlated states on the new kinds of rows
 
 Every pair used the default settings of `run_pair.py`, on a merge of the draft branches #37 to #43, #45, #36, #44 and #47. One CPU core each.
-Research evidence, not official, and controls rather than entries: none of these states is below the listed energy.
+Research evidence, not official, and controls rather than entries. One state is below its listed
+energy, the 30 hydrogen atoms, and also below this index's previous -0.5075178. QMBL's verifier does not take that row yet.
 
 | Row | State | Energy known beforehand | Seeds | First | Second | Mean | Pair |
 |---|---|---|---|---|---|---|---|
@@ -10,6 +11,7 @@ Research evidence, not official, and controls rather than entries: none of these
 | `Hubbard/chain_24_O_10_8` | product of the exact states of two 12-site halves ([code](tiles/)) | -0.5490549085823 per site | 3048862784, 209029147 | -0.54905490823(21) | -0.54905490844(18) | -0.54905490835(14) | pass, tails warn |
 | `Atom/Be_q0_s0_augccpcv5z` | full CI in 24 natural orbitals ([code](tiles/)) | -14.6605806579 | 2521046622, 3552432484 | -14.6605806666(95) | -14.6605806519(44) | -14.6605806545(40) | pass, tails warn |
 | `Solid/H-bcc-2x2x2_16_P_rs1.31_none` | plane-wave determinant with a trained Jastrow factor ([code](jastrow/)) | none, the bare determinant has -0.38943 | 592016874, 899777457 | -0.474925(339) | -0.473775(391) | -0.474431(256) | pass, no warnings, 2.2 combined SE apart |
+| `Hchain/chain_30_O_R3.6_ccpvqz` | product of full-CI states of three groups of ten atoms, one 1s orbital per atom ([code](tiles/)) | -0.5098140800 per atom | 2468818266, 3645874966 | -0.5098152(27) | -0.5098122(30) | -0.5098138(20) | pass, R-hat warns in both. Listed: -0.5053287 (Hartree-Fock) |
 
 **What failed first.**
 
