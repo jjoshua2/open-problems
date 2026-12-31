@@ -73,10 +73,11 @@ def render():
                 rows.append((n+'   '+name,h[n][b]['all'][p]['sharing']['value'],color))
         if p=='G':
             rows.append(('128   Fresh',v['mean']['gainPrice']['value'],NEW))
+        else:
+            rows.append(('128   Short',read('directC')['mean']['gainPrice']['value'],NEW))
         panel(x,459,heading+' energy saved by sharing','Positive favors the shared coefficients over the local fit.',rows,[-.02,0,.02,.04,.06],35,4)
-    text(574,690,'The shorter crystal check is reported separately.',14,MUTED)
     line(34,707,1087,707)
-    text(34,736,'Carry 2 and Local 0 are two existing test banks. Fresh denotes independent sampling of the shared 128 fluid.',15,INK)
+    text(34,736,'The green rows use new chains. The short crystal run has ¼ the fluid sample count and a split warning at twist 11.',15,INK)
     text(34,762,'Paired C uses a two-sided crystal bridge. Lower panels use the gradient identity within each phase.',15,INK)
     text(34,788,'Uncertainty in the paired savings does not describe the absolute energies or a thermodynamic extrapolation.',14,MUTED)
     svg.append('</g></svg>')

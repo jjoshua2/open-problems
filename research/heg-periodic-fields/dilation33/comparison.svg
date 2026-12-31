@@ -145,16 +145,16 @@
 <text x="550" y="663.5" text-anchor="end" font-size="13.5" fill="#172e42" font-weight="400">+0.0215 ± 0.0082</text>
 <text x="574" y="459" text-anchor="start" font-size="19" fill="#172e42" font-weight="700">Crystal energy saved by sharing</text>
 <text x="574" y="482" text-anchor="start" font-size="14" fill="#4e6679" font-weight="400">Positive favors the shared coefficients over the local fit.</text>
-<path d="M713.00 501.00L713.00 641.00" stroke="#d7e1e9" stroke-width="1"/>
-<text x="713.0" y="659" text-anchor="middle" font-size="12" fill="#4e6679" font-weight="400">−0.02</text>
-<path d="M772.75 501.00L772.75 641.00" stroke="#4e6679" stroke-width="1.6"/>
-<text x="772.75" y="659" text-anchor="middle" font-size="12" fill="#4e6679" font-weight="400">0</text>
-<path d="M832.50 501.00L832.50 641.00" stroke="#d7e1e9" stroke-width="1"/>
-<text x="832.5" y="659" text-anchor="middle" font-size="12" fill="#4e6679" font-weight="400">0.02</text>
-<path d="M892.25 501.00L892.25 641.00" stroke="#d7e1e9" stroke-width="1"/>
-<text x="892.25" y="659" text-anchor="middle" font-size="12" fill="#4e6679" font-weight="400">0.04</text>
-<path d="M952.00 501.00L952.00 641.00" stroke="#d7e1e9" stroke-width="1"/>
-<text x="952.0" y="659" text-anchor="middle" font-size="12" fill="#4e6679" font-weight="400">0.06</text>
+<path d="M713.00 501.00L713.00 676.00" stroke="#d7e1e9" stroke-width="1"/>
+<text x="713.0" y="694" text-anchor="middle" font-size="12" fill="#4e6679" font-weight="400">−0.02</text>
+<path d="M772.75 501.00L772.75 676.00" stroke="#4e6679" stroke-width="1.6"/>
+<text x="772.75" y="694" text-anchor="middle" font-size="12" fill="#4e6679" font-weight="400">0</text>
+<path d="M832.50 501.00L832.50 676.00" stroke="#d7e1e9" stroke-width="1"/>
+<text x="832.5" y="694" text-anchor="middle" font-size="12" fill="#4e6679" font-weight="400">0.02</text>
+<path d="M892.25 501.00L892.25 676.00" stroke="#d7e1e9" stroke-width="1"/>
+<text x="892.25" y="694" text-anchor="middle" font-size="12" fill="#4e6679" font-weight="400">0.04</text>
+<path d="M952.00 501.00L952.00 676.00" stroke="#d7e1e9" stroke-width="1"/>
+<text x="952.0" y="694" text-anchor="middle" font-size="12" fill="#4e6679" font-weight="400">0.06</text>
 <text x="574" y="523.5" text-anchor="start" font-size="14" fill="#ad5035" font-weight="600">64   Carry 2</text>
 <path d="M812.75 518.50L841.05 518.50" stroke="#ad5035" stroke-width="2"/>
 <path d="M812.75 514.50L812.75 522.50" stroke="#ad5035" stroke-width="1.6"/>
@@ -179,9 +179,14 @@
 <path d="M852.25 619.50L852.25 627.50" stroke="#ad5035" stroke-width="1.6"/>
 <circle cx="841.07" cy="623.5" r="5" fill="#ad5035" stroke="white" stroke-width="1"/>
 <text x="1090" y="628.5" text-anchor="end" font-size="13.5" fill="#172e42" font-weight="400">+0.0229 ± 0.0037</text>
-<text x="574" y="690" text-anchor="start" font-size="14" fill="#4e6679" font-weight="400">The shorter crystal check is reported separately.</text>
+<text x="574" y="663.5" text-anchor="start" font-size="14" fill="#00766b" font-weight="600">128   Short</text>
+<path d="M780.98 658.50L863.21 658.50" stroke="#00766b" stroke-width="2"/>
+<path d="M780.98 654.50L780.98 662.50" stroke="#00766b" stroke-width="1.6"/>
+<path d="M863.21 654.50L863.21 662.50" stroke="#00766b" stroke-width="1.6"/>
+<circle cx="822.10" cy="658.5" r="5" fill="#00766b" stroke="white" stroke-width="1"/>
+<text x="1090" y="663.5" text-anchor="end" font-size="13.5" fill="#172e42" font-weight="400">+0.0165 ± 0.0138</text>
 <path d="M34.00 707.00L1087.00 707.00" stroke="#d7e1e9" stroke-width="1"/>
-<text x="34" y="736" text-anchor="start" font-size="15" fill="#172e42" font-weight="400">Carry 2 and Local 0 are two existing test banks. Fresh denotes independent sampling of the shared 128 fluid.</text>
+<text x="34" y="736" text-anchor="start" font-size="15" fill="#172e42" font-weight="400">The green rows use new chains. The short crystal run has ¼ the fluid sample count and a split warning at twist 11.</text>
 <text x="34" y="762" text-anchor="start" font-size="15" fill="#172e42" font-weight="400">Paired C uses a two-sided crystal bridge. Lower panels use the gradient identity within each phase.</text>
 <text x="34" y="788" text-anchor="start" font-size="14" fill="#4e6679" font-weight="400">Uncertainty in the paired savings does not describe the absolute energies or a thermodynamic extrapolation.</text>
 </g></svg>

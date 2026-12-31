@@ -11,5 +11,7 @@ run_heg dilation33/midpoint.py
 run_heg dilation33/twist33.py reduce
 run_heg dilation33/twist_gap.py
 run_heg dilation33/fresh128.py reduce
+run_heg dilation33/freshC.py reduce
+run_heg dilation33/splitsC.py
 run_heg dilation33/figure.py
 echo "Compact 33 checks passed"

@@ -1,5 +1,7 @@
 # Polarized fluid and floating crystal at radius 33
 
+[New direct comparison](shortC.md) · [Longer repeat commands](next.md). With shared coefficients at 128 the fresh gap is −.760 ± .559 µHa/e. Crystal twist 11 has time and start warnings. The sign differs from the better sampled Local comparison below and neither establishes an ordering at 128.
+
 **Follow-up.** [Sharing the final amplitude coefficients across sizes](share.md) lowered energy in all four trials on two held-out banks. This small paired improvement leaves the phase comparison below unchanged.
 
 The [twist comparison](twist.md) locates most of the original 128 response in the fluid. At 64 a lattice rotation connects the two boundary conditions. [Fresh independent fluid chains](fresh.md) missed the three-error confirmation threshold for sharing and did not reproduce the energy split. The Bragg power difference did repeat.
