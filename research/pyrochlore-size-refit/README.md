@@ -2,7 +2,21 @@
 
 [Research claim](https://github.com/jjoshua2/open-problems/blob/research-index/claims/X-pyrochlore-size-refit.md) · [Frozen test plan](PLAN.md) · [Full verification jobs](https://github.com/jjoshua2/open-problems/actions/runs/52819291578) · [108-site support](https://github.com/jjoshua2/verifier/pull/33)
 
-Two candidates passed the energy screen. The 96-site full measurement uses the research pin. The 108-site measurement uses a separate verifier preview. Both jobs run independently of this experiment. No official or verified record follows from these numbers.
+**Two research candidates beat their queued comparisons.** [Pyrochlore 108](evidence/108/) passed on a separate guide preview. On 96 the [energy-only fit](evidence/96/) had an unreliable second error estimate. A [separate lower-variance state](variance-evidence/) qualified without that flag. Both candidates have warnings. QMBL independently evaluates submitted states.
+
+## Full measurements
+
+| Sites and objective | Research energy per site | Improvement over queue in millionths per site | Review |
+|---|---|---|---|
+| [108, energy](evidence/108/) | −0.49143359 ± 0.00002138 | 448.92 ± 37.09 vs #325 | PR 33 preview 8cd69713. Tails, log-amplitude R-hat 1.0284 and modes |
+| [96, energy](evidence/96/) | −0.49752715 | 343.37 vs #245, descriptive only | 248067cf. Unreliable second error estimate. Withhold |
+| [96, residual penalty](variance-evidence/) | −0.49747003 ± 0.00001818 | 286.25 ± 33.55 vs #245 | 986670bb. Tails, log-amplitude R-hat 1.0310, thermalization and modes |
+
+Each row used 65,536 observations per sampler, with 4,096 guided and 16 ordinary sweeps of warm-up. The first sampler used 256 chains with 16 replicas and the second used 1,024 chains. Queue comparisons combine reported SEs in quadrature. The queued entries have warm-up caveats. For the two candidates the last column lists warnings even though the pairs qualified. The flags inside the entry JSON use the verifier’s bundled benchmark. The queue is a stronger comparison. No estimates are pooled across states.
+
+The [predeclared variance test](variance-plan.json) used a separate fit frozen before either primary measurement. Only the coefficients changed. Both [96-site samplers](https://github.com/jjoshua2/open-problems/actions/runs/52855411468) agreed within 0.032 combined SE. Their observed variances in S·S units per site fell from 0.005175 to 0.003846 and from 0.005837 to 0.003668, respectively. Divide the cards’ Pauli variance by 16N. These reductions are descriptive because the original second tail estimate is unstable. The matched screen below better measures the energy cost. No thermalization adjustment or tail trimming was applied.
+
+To check the second 96-site state run `bash host.sh` then `OMP_NUM_THREADS=4 python check_export_order.py`. Both [exports](check_export_order.json) agree with their reference phases and returned identical amplitudes after shuffling and changing batch size. Run `python review_variance.py variance-evidence/96.zip` to check the ZIP digest, inputs, two cards and weighted combination. See [the arithmetic check](variance-evidence/audit.json) and [full research log](https://github.com/jjoshua2/open-problems/blob/research-index/log/2026-12-30-X-pyrochlore-size-refit-Codex.md) for warnings.
 
 ## Main test
 
@@ -30,7 +44,7 @@ The initial two-step bond-only test detected no clear history effect. A [matched
 
 The last row narrowly meets 3 SE on 108 only. Both seeds and all whole-chain omissions favor retention on each cell. One 108 observation accounts for 15.14% of squared influence on its seed. The [independent exchange replay](influence.json) agrees on that row. Treat the optimizer effect as tentative. The clearest next use is to add the diagonal products before spending more iterations on bond-only fits.
 
-On the original test, adding 0.1 times the squared residual at the training anchor energy reduced measured variance per site from 0.005134 to 0.003684 on 96 and 0.006253 to 0.004655 on 108. It cost 79.84 ± 7.15 and 75.70 ± 6.65 in energy, respectively. Every Hamiltonian image sums all exchanges. Configuration averages remain sampled. These are tests of variance regularization, separate from the exact SOC impurity contraction.
+On the original test, adding 0.1 times the squared residual at the training anchor energy reduced measured variance per site from 0.005134 to 0.003684 on 96 and 0.006253 to 0.004655 on 108. The paired variance changes were −0.001450 ± 0.000047 and −0.001598 ± 0.000062 per site. All 128 individual chain estimates favored the penalty on each cell. It cost 79.84 ± 7.15 and 75.70 ± 6.65 millionths per site in energy, respectively. Every Hamiltonian image sums all exchanges. Configuration averages remain sampled. These are tests of variance regularization, separate from the exact SOC impurity contraction.
 
 ## Reproduction and checks
 

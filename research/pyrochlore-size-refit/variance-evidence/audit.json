@@ -1,0 +1,133 @@
+{
+ "caution": "Check warnings and the unreliability flag before using nominal uncertainties.",
+ "reports": [
+  {
+   "seed": 8909601,
+   "variant": "first",
+   "wall": 4291.542665558,
+   "variance_per_site": 0.0038464870223975938,
+   "energy": -0.49746949732419704,
+   "sigma": 2.498728484463075e-05,
+   "warnings": [
+    {
+     "name": "tails",
+     "status": "warn",
+     "detail": "Hill tail index 2.21 (sqrt-n 2.25, 0.1% 2.21)"
+    }
+   ],
+   "advisories": [
+    "pct1_below_2",
+    "pct1_below_3",
+    "spikes",
+    "sqrt_below_2",
+    "sqrt_below_3"
+   ],
+   "tail_flags": [],
+   "concentration": {
+    "draw_share": 0.03543262955360057,
+    "chain_share": 0.03777113228164807,
+    "chain": 166,
+    "draw": 185,
+    "max_variance_chain": 166
+   },
+   "guided_replays": 4008,
+   "final_error": 9.998625927210014e-09,
+   "physical_changes_min": 2454,
+   "energy_rhat": 1.0011312654300948,
+   "logabs_rhat": 1.0028376290513812
+  },
+  {
+   "seed": 8909602,
+   "variant": "second",
+   "wall": 1091.5544637910007,
+   "variance_per_site": 0.0036681826380364,
+   "energy": -0.49747063129034447,
+   "sigma": 2.64932140348059e-05,
+   "warnings": [
+    {
+     "name": "rhat",
+     "status": "warn",
+     "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0310"
+    },
+    {
+     "name": "thermalisation",
+     "status": "warn",
+     "detail": "Geweke z -1.33, halves z -0.80, MSER cut 16.7% (z -0.15)"
+    },
+    {
+     "name": "tails",
+     "status": "warn",
+     "detail": "Hill tail index 2.56 (sqrt-n 2.56, 0.1% 2.75)"
+    },
+    {
+     "name": "modes",
+     "status": "warn",
+     "detail": "high-log|psi| chains 0.047 at +1.19, weight 0.507"
+    }
+   ],
+   "advisories": [
+    "pct1_below_3",
+    "spikes",
+    "sqrt_below_3"
+   ],
+   "tail_flags": [],
+   "concentration": {
+    "draw_share": 0.0373626325968015,
+    "chain_share": 0.03764771583849594,
+    "chain": 954,
+    "draw": 10,
+    "max_variance_chain": 954
+   },
+   "guided_replays": 2,
+   "final_error": 6.527168139314199e-09,
+   "physical_changes_min": 2378,
+   "energy_rhat": 1.0091436774193636,
+   "logabs_rhat": 1.0309634116662876
+  }
+ ],
+ "nominal_energy": -0.4974700311643769,
+ "nominal_sigma": 1.817775444190777e-05,
+ "nominal_shift_from_queue": -0.0002862511643768606,
+ "summary": {
+  "mode": "research",
+  "passed": true,
+  "problems": [],
+  "energy_per_site": -0.4974700311643769,
+  "sigma_per_site": 1.817775444190777e-05,
+  "agreement_sigmas": 0.031137705466416643,
+  "warnings": [
+   [
+    "tails"
+   ],
+   [
+    "rhat",
+    "thermalisation",
+    "tails",
+    "modes"
+   ]
+  ],
+  "speedups": [
+   {
+    "energy_check": {
+     "used": true,
+     "rows_per_call": 512,
+     "stopped_growing": "too few rows for a larger batch"
+    }
+   },
+   {
+    "energy_check": {
+     "used": true,
+     "rows_per_call": 512,
+     "stopped_growing": "too few rows for a larger batch"
+    }
+   }
+  ],
+  "unreliable_sigma_seeds": [],
+  "burn_cap_seeds": [],
+  "skipped_kernel_check_seeds": [],
+  "nonfinite_fields_by_sampler": [
+   {},
+   {}
+  ]
+ }
+}

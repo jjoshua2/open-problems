@@ -1,0 +1,28 @@
+{
+  "state96.dat": {
+    "sha256": "fbe671473ae4fb5f7e9309f849dc5e7a3fec3cc7da9723d82e7510add243a5d9",
+    "sites": 96,
+    "rows": 256,
+    "max_phase_error": 0.0,
+    "max_logabs_error": 4.1450842758194995e-11,
+    "identical_after_permuting": [
+      1,
+      31,
+      32,
+      97
+    ]
+  },
+  "variance96.dat": {
+    "sha256": "6eb942b7967c9494c1f812ef9c098b1f09f05376f80abdd6254e21c65c6fbae9",
+    "sites": 96,
+    "rows": 256,
+    "max_phase_error": 0.0,
+    "max_logabs_error": 3.992139951947138e-11,
+    "identical_after_permuting": [
+      1,
+      31,
+      32,
+      97
+    ]
+  }
+}
