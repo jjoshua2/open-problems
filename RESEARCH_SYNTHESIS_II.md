@@ -1866,3 +1866,7 @@ TFIsing P36 h3: reuse exact optimized 4×4 local gauges, combine six x translate
 ## Projected eigen-equation converts existing energy upper into event probability (December 31 UTC)
 
 Hubbard P36 U4: PHP=0 for no doublon at half filling and E Pψ=A†Qψ, giving p0≤||A||²/(U²+||A||²) from any valid negative U. Exact local singlet operator and spin-star constraint reduce ||A||² upper288→180, p0 floor complement≥83.39% for all grounds. [Independent proof](research/certified-Hubbard-P36-U4-doublon-event-star/RESULT.md). No eigengap, large occupation census or further trial optimization needed, but only bounds a global occupancy event; not average density, ground spin or thermodynamic phase. Generalizations must verify PHP and disjoint defect range, not assume arbitrary projection.
+
+## Marginal ratio overlap can erase shared-edge certificate gain (December 31 UTC)
+
+TFI P36 h3 overlapping-cylinder PSD extraction: full 4,718,592 shared ratio-interval pairs overlapped under independent outer-row marginals. All mismatch floors zero, exact finite cyclic minimum0 identical to matched residual-only control. [Independent NONWIN](research/certified-TFIsing-P36-h3-overlap-Dirichlet/RESULT.md). The algebra is valid and independently replayed; the relaxation loses all mismatch information. This is not proof exact correlated outer-row constraints cannot improve the lower. Do not repeat same independent marginals; only distinct joint constraints with predeclared resource/gain gates warrant retry. No new lower or record.

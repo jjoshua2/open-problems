@@ -2,7 +2,7 @@
 item: X-TFIsing-P36-h3-overlap-Dirichlet
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T03:26Z
 branch: research-index
 index_commit: 45104593f0a474cd2446c75943b0649778d24943
@@ -16,3 +16,5 @@ budget: 2CPU15min1.5GiB, two fixed margin preflight rows and DP sources count on
 ---
 
 Frozen design32ec78cdc143eda3ed4083cc71df348740240d356d9afc78837207d50728952d, independent mathematical PASS95bd97bc9445e8529593abab8f7fccb438c583c35b81608b5f8775389894107d. Actual preclaim45104593f0a474cd2446c75943b0649778d24943 auditf1d165fc8e4a6944642e412325504d30aa7d7aa70743f413547ede6ce39ce86e clean, no untouched overlap. No external edit.
+
+Independent exact proof PASS; primary and strict gate NONWIN: all intervals overlap, exact global gain0, old lower unchanged. [Proof](../research/certified-TFIsing-P36-h3-overlap-Dirichlet/RESULT.md). No external edit.

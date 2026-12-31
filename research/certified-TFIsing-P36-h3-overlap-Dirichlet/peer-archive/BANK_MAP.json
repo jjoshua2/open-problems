@@ -1,0 +1,54 @@
+{
+  "author_manifest_sha256": "71b4970472ec54051fea563438a40c2ec0710bfe9186456b145e8c6fc2cdc18d",
+  "peer_manifest_sha256": "d67724d5f2ddb0d3eb1171f2894387851e107def80fe90faa7cc6b2a44332059",
+  "banks": [
+    {
+      "peer_path": "A3-choice.bin",
+      "author_path": "A3-choice.bin",
+      "bytes": 16777216,
+      "sha256": "2c7ac48010f810d172af064a4367851035c10407c8440171a5a7c292739d4088"
+    },
+    {
+      "peer_path": "A3.bin",
+      "author_path": "A3.bin",
+      "bytes": 134217728,
+      "sha256": "3a7a3409adf148383faf20cb578f26fe48d03fad355bd472bebfca7d3fe61635"
+    },
+    {
+      "peer_path": "cost.bin",
+      "author_path": "cost.bin",
+      "bytes": 2097152,
+      "sha256": "63a743721f89d6eff3400c3d6291e1c6c7461b683bf45fd5796b52dd5fd72561"
+    },
+    {
+      "peer_path": "mismatch.bin",
+      "author_path": "mismatch.bin",
+      "bytes": 2097152,
+      "sha256": "5647f05ec18958947d32874eeb788fa396a05d0bab7c1b71f112ceb7e9b31eee"
+    },
+    {
+      "peer_path": "ratio-high.bin",
+      "author_path": "ratio-high.bin",
+      "bytes": 37748736,
+      "sha256": "229b393115de5d569a4f30e6d6731d4f9eb9750723180eaabef61f57db69d4ca"
+    },
+    {
+      "peer_path": "ratio-low.bin",
+      "author_path": "ratio-low.bin",
+      "bytes": 37748736,
+      "sha256": "3f796a1524ebb03fad4c4b5d4efef025a42cb526f1f5677503ad0e11e5bd927f"
+    },
+    {
+      "peer_path": "residual-arg.bin",
+      "author_path": "residual-arg.bin",
+      "bytes": 262144,
+      "sha256": "75c35adce17beb768c45d29f708c63ba72c9eb9abcd2d61e6ad9c57c9a389ed8"
+    },
+    {
+      "peer_path": "residual-min.bin",
+      "author_path": "residual-min.bin",
+      "bytes": 2097152,
+      "sha256": "478e23c9ca40d8d39bd3c7a3276dacbcd762e5f2fbe9959f199096560abc61a9"
+    }
+  ]
+}

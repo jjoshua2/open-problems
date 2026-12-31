@@ -1,0 +1,26 @@
+{
+  "proof": {
+    "orbits": "355684",
+    "physical": "16777216",
+    "raw_ratio_values": "301989888",
+    "marginals": "262144",
+    "nonzero_cost": "262142",
+    "overlap": "4718592",
+    "disjoint": "0",
+    "max_cost": "49995889740",
+    "control_e0": "0",
+    "all_aligned_mismatch": "0",
+    "minimum": "0",
+    "arg_u": "0",
+    "arg_v": "0",
+    "witness": "0 0 0 0 0 0"
+  },
+  "old_site": "-30854099/9600000",
+  "new_site": "-30854099/9600000",
+  "new_total": "-92562297/800000",
+  "gain_site": "0",
+  "gain_total": "0",
+  "material": false,
+  "strict_gain": false,
+  "matched_no_mismatch_minimum": 0
+}

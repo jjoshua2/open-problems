@@ -1,0 +1,29 @@
+replay.cpp: OK
+replay: OK
+launch.py: OK
+matrix.txt: OK
+parent-pins.sha256: OK
+run.log: OK
+resources.json: OK
+score.log: OK
+A3-choice.bin: OK
+A3.bin: OK
+cost.bin: OK
+mismatch.bin: OK
+ratio-high.bin: OK
+ratio-low.bin: OK
+residual-arg.bin: OK
+residual-min.bin: OK
+INDEPENDENT.sha256: OK
+comparison.log: OK
+cover.py: OK
+cover.log: OK
+REVIEW.md: OK
+restored A3-choice.bin 16777216 2c7ac48010f810d172af064a4367851035c10407c8440171a5a7c292739d4088
+restored A3.bin 134217728 3a7a3409adf148383faf20cb578f26fe48d03fad355bd472bebfca7d3fe61635
+restored cost.bin 2097152 63a743721f89d6eff3400c3d6291e1c6c7461b683bf45fd5796b52dd5fd72561
+restored mismatch.bin 2097152 5647f05ec18958947d32874eeb788fa396a05d0bab7c1b71f112ceb7e9b31eee
+restored ratio-high.bin 37748736 229b393115de5d569a4f30e6d6731d4f9eb9750723180eaabef61f57db69d4ca
+restored ratio-low.bin 37748736 3f796a1524ebb03fad4c4b5d4efef025a42cb526f1f5677503ad0e11e5bd927f
+restored residual-arg.bin 262144 75c35adce17beb768c45d29f708c63ba72c9eb9abcd2d61e6ad9c57c9a389ed8
+restored residual-min.bin 2097152 478e23c9ca40d8d39bd3c7a3276dacbcd762e5f2fbe9959f199096560abc61a9

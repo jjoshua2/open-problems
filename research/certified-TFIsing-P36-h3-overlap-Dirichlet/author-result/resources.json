@@ -1,0 +1,19 @@
+{
+  "stage": [
+    {
+      "name": "cover",
+      "elapsed": 0.10074132599402219,
+      "rc": 0
+    },
+    {
+      "name": "overlap",
+      "elapsed": 2.8166883589874487,
+      "rc": 0
+    }
+  ],
+  "elapsed_total": 49.954915046691895,
+  "peak_rss_kib": 256484,
+  "min_host_available_kib": 3687808,
+  "user": 6.305435,
+  "sys": 0.8831519999999999
+}
