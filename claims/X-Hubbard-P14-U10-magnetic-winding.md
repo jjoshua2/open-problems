@@ -2,7 +2,7 @@
 item: X-Hubbard-P14-U10-magnetic-winding
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T01:04Z
 branch: research-index
 index_commit: effde69c41b070d4fec8b8f4a474674edb963647
@@ -16,3 +16,5 @@ budget: 2CPU15min1.5GiB aggregate≥1GiB scratch≤1GiB. Exact first fixed fiber
 ---
 
 Fresh actualeffde69c41b070d4fec8b8f4a474674edb963647 audit534b100f0cb4b36fb69aa1a00a0354af7483282ae253b014e08b1511e7c2a8e4 clean; no untouched/blind overlap. Frozen design8ac5fd9cb4a09ffe69fa54fdcd1ede5e5b69b47dc5bb172af06067e7ca601164 and independent design PASSdc42b21ab991d52f36206f24921569e55bdd2dc6864fa74ac219fb7d42b670c8. No external edit.
+
+Independent full exact PASS, strict secondary gain .0005863966388678856t; material/stretch NONWIN. [Proof](../research/certified-Hubbard-P14-U10-magnetic-winding/RESULT.md). Fixed family stop. No external edit.

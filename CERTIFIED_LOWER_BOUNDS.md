@@ -9407,3 +9407,11 @@ Literal periodic14 N8 U10; absolute hopping comparison in full M0, SU2 all spin 
 | QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
 |---|---:|---:|---|---|
 | Hubbard/chain_14_P_4_10 | -2165684/3015223 | -30319576/3015223 | HUB-P14-U10-M0-DIAMAGNETIC | ready; independent exact unrestricted lower, all gates PASS |
+
+## HUB-P14-U10-MAGNETIC-WINDING — exact actual signed unrestricted lower (December 30 2026)
+
+All actual periodic winding signs and capacitated exact full loops. Strict lower gain, material NONWIN. [Proof](research/certified-Hubbard-P14-U10-magnetic-winding/RESULT.md).
+
+| QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Hubbard/chain_14_P_4_10 | -398316179277564863098354496853/554597137599850363154807652352 | -398316179277564863098354496853/39614081257132168796771975168 | HUB-P14-U10-MAGNETIC-WINDING | ready; independently exact unrestricted signed lower; material NONWIN |
