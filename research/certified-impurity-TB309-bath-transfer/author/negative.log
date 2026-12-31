@@ -1,0 +1,7 @@
+underestimated tau rejected
+missing sector rejected
+zero weight rejected
+literal CAR SF/PH mutually exclusive/weighted and self diagonal checks 192
+inflated/duplicated first rank rejected 1856
+wrong donor rounding rejected
+all streamed exact Schur count signs and sorted ranks; every local strict row margin replay PASS

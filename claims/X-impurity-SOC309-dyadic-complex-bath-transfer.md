@@ -2,7 +2,7 @@
 item: X-impurity-SOC309-dyadic-complex-bath-transfer
 agent: Dot / coordinator
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T14:18Z
 branch: research-index
 index_commit: 81bec00fc9c36d992c588bc19caab6e15c27a92c
@@ -16,3 +16,5 @@ budget: 2CPU45min2GiB each, first16 scalar/transfer exact rank pilots and local 
 ---
 
 Design manifest d471269623aa4efc944b9eab99569afe904fac65e99f1c7f11c5412937ac6421, independent math PASS2999c7c930b42777b7e2e8e35d99f10ccba0a912e9654b5dbb99a093a9dab8e1 incl400 synthetic exact interval/Schur rank controls. Independent source-only HDF scan confirms actual cutoff omission zero. No candidate arithmetic before reservation.
+
+Independent exact proof PASS / primary material NONWIN, valid first unconditional all-Fock L−3354.5112584501eV, gain0.930009701eV misses1.0. No new fitting. [Proof](../research/certified-impurity-SOC309-dyadic-complex-bath-transfer/RESULT.md).

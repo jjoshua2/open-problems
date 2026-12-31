@@ -1972,3 +1972,7 @@ Exact integer Q² tangent and clipped double-occupancy expectation relaxation co
 ## Complex SOC transfer at 119 bath modes (December 31 UTC)
 
 Fixed donor19 law scales to all6×119 complex channels using exact total-charge and full Hermitian rank certificate. First unconditional floor, +1.006844424eV vs matched scalar, independent source and all ranks/rows replay. [Proof](research/certified-impurity-SOC119-complex-bath-transfer/RESULT.md). Nominal DMRG not rigorous upper.
+
+## Large impurity 309 bath transfer: exact coverage, material NONWIN (December 31 UTC)
+
+The fixed donor19 law transfers to 309-bath noSOC and SOC sources. Exact scalar Schur and scalable dyadic complex interval Schur independently certify all3720 rank checks/class pair and local strict rows. Gains0.959330251/0.930009701eV fall short of 1eV predeclared threshold; both unconditional floors rigorously valid, no fitting. [TB309](research/certified-impurity-TB309-bath-transfer/RESULT.md), [SOC309](research/certified-impurity-SOC309-dyadic-complex-bath-transfer/RESULT.md). This completes missing catalogue lower coverage once normalized, not proof of tight precision or leaderboard acceptance.

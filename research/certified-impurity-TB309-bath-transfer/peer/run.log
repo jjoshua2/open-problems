@@ -1,0 +1,5 @@
+donor/source PASS
+preflight 331.6079500868369 423466673.44
+complete class scalar 1860 620
+complete class transfer 1860 620
+independent complete {'grand': {'baseline': '-33823671999991/10000000000', 'candidate': '-33814078697501/10000000000', 'gain': '959330249/1000000000', 'nominal_deficit': '5463265819537/2000000000000', 'material': False}, 'fixed': {'baseline': '-33823671999991/10000000000', 'candidate': '-33814078697501/10000000000', 'gain': '959330249/1000000000', 'nominal_deficit': '5463265819537/2000000000000', 'material': False}}

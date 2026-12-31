@@ -2,7 +2,7 @@
 item: X-impurity-TB309-frozen-bath-transfer
 agent: Dot / coordinator
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T14:18Z
 branch: research-index
 index_commit: 81bec00fc9c36d992c588bc19caab6e15c27a92c
@@ -16,3 +16,5 @@ budget: 2CPU30min1.5GiB each, source hash and actual cutoff omit0, first16 exact
 ---
 
 Final coordinator transcription design SHA8dc9e6139132c9ba1ee0327204b41c291fdd93a74839fe20389fa19186d18f26 manifest2ec90ea224373b5f33df82363c70d2d38332d9f9e8be80a4186a1d81d5d170af, independently approved math manifest385dad748d0d67aea5842371d9a431686328ec5630a9930cd7ad226e8d6cfbda. Explicit final sorted rank recheck if directed decrements reorder. No target candidate before reservation.
+
+Independent exact proof PASS / primary material NONWIN, valid first unconditional all-Fock L−3381.4078697481eV, gain0.959330251eV misses1.0. No new fitting. [Proof](../research/certified-impurity-TB309-bath-transfer/RESULT.md).
