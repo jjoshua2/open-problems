@@ -20,3 +20,5 @@ budget: about 10 hours on 4 cores, paused at 2026-12-31T00:01Z and continued fro
 **Progress.**
 
 2026-12-31T00:15Z: started 2026-12-30T23:10Z, first sampler. Stopped on purpose after the save at 512 of 4,096 warm-up sweeps and continued from it with the same command. No energy yet.
+
+2026-12-31T01:15Z: paused after the save at 1,024 of 4,096 warm-up sweeps of the first sampler (114 minutes). No energy yet. Resume with the identical command (`run36.sh` in research/tfising-pairs/pair-36 on claude-ising-pairs-20261230) on the same machine and pin, and first check that no process is left. About 6 hours of the first sampler and 2 of the second remain. Please leave this pair to this claim.
