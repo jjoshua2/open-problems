@@ -1940,3 +1940,7 @@ Reuse frozen K5 positive witnesses with exact per-electronic rr/den minimum in t
 ## Literal H2 geometry exact scaling transfer (December 31 UTC)
 
 Two exact continuum donor floors and the unitary scale identity R H(R)=T/R+V derive a new literal geometry lower without energy interpolation. Independently checked .071330030074 Ha width, first actual ID coverage. Generalizable to uniform nuclear-shape scaling over bracketed positive R, not arbitrary geometry interpolation. [Proof](research/certified-H2-R140218-two-geometry-chord/RESULT.md).
+
+## Fixed bath-vector transfer to 119 bath levels (December 31 UTC)
+
+A donor TB19 r/V interpolation transfers to literal TB119, with exact robust local comparison and global arrowhead inertia. +1.044165726eV vs matched scalar, first unconditional all-Fock lower. [Proof](research/certified-impurity-TB119-bath-transfer/RESULT.md). Nominal DMRG not an upper proof; fixed particle count only conditional.

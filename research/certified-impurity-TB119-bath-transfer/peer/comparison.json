@@ -1,0 +1,15 @@
+{
+  "all_totals_gains_deficits_match": true,
+  "author_local_rows_replayed": 16384,
+  "author_witnesses_replayed": 196,
+  "bad_weight_and_tau_rejected": true,
+  "hdf_extra_source_fields_authenticated": 13,
+  "hdf_paths_author_match": [
+    230,
+    1430
+  ],
+  "interpolation_entries": 238,
+  "rank_rows": 1440,
+  "source_U_J_Up_and_noSOC_flags_match": true,
+  "zero_pin_exact": true
+}
