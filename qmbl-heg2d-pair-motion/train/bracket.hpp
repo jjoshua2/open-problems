@@ -332,6 +332,7 @@
         }
       }
     lap += 2 * bare + 2 * mixed;
+    if (N.like) O += like(x, lap);
     for (int s = 0; s < 2; s++) {
       Spin &q = sp[s];
       for (int i = 0; i < q.m; i++) {
@@ -352,6 +353,170 @@
     if (N.lifted()) O += lifts(lap);
     for (int k = 0; k < D; k++) lap += gY[k] * LX[k], gO[k] = gx[k];
     for (int k = 0; k < D; k++) axpy(DS, R(gY[k]), &J[k * DS], gO.data());
+    return O;
+  }
+
+  // pairs of equal spin (state.py, like_motion): value; adds to aF, aH, gY, gx and lap what bracket() needs. The direct part is as for opposite spins, the exchange
+  // part - T_ab B^a_ij B^b_ji goes over the matrices B^a = (d_a Phi) Phi^-1
+  double like(const double *x, double &lap) {
+    const double L = N.L, Lc = L / 2;
+    alignas(64) double kn[32] = {}, wp[4][32] = {};
+    for (int k = 0; k < K; k++) {
+      kn[k] = .7 * k;
+      for (int t = 0; t < 4; t++) wp[t][k] = p[N.h0 + t * K + k];
+    }
+    double O = 0, bare = 0, mixed = 0;
+    for (int s_ = 0; s_ < 2; s_++) {
+      const Spin &q = sp[s_];
+      const int m = q.m, lo = q.lo, mm = m * m, M2 = 2 * m;
+      const Ds &B1 = W[s_], &B2 = X2[s_], &B3 = X3[s_];
+      Ds Gs(M2 * M2), FG(M2 * M2, 0.), Cx(2 * mm, 0.);
+      for (int i = 0; i < M2; i++)
+        for (int j = 0; j < M2; j++) Gs[i * M2 + j] = G[(2 * lo + i) * DS + 2 * lo + j];
+      for (int i = 0; i < M2; i++)
+        for (int k = 0; k < M2; k++) {
+          const double t = q.FY[i * q.s2 + k];
+#pragma GCC ivdep
+          for (int j = 0; j < M2; j++) FG[i * M2 + j] += t * Gs[k * M2 + j];
+        }
+      Ds dv(2 * M2), dz(2 * M2), vG(2 * M2);
+      for (int i_ = 0; i_ < m; i_++)
+        for (int j_ = i_ + 1; j_ < m; j_++) {
+          const int i = lo + i_, j = lo + j_, ij = i_ * m + j_, ji = j_ * m + i_;
+          double d[2] = {(x[2 * i] - x[2 * j]) / N.rs, (x[2 * i + 1] - x[2 * j + 1]) / N.rs};
+          d[0] -= L * std::nearbyint(d[0] / L), d[1] -= L * std::nearbyint(d[1] / L);
+          double s = d[0] * d[0] + d[1] * d[1], r = std::sqrt(s), cu = 1 - s / (Lc * Lc);
+          if (cu <= 0) continue;
+          double c0 = cu * cu * cu, c1 = -3 * cu * cu / (Lc * Lc), c2 = 6 * cu / (Lc * Lc * Lc * Lc), v[4] = {}, v1[4] = {}, v2[4] = {};
+          for (int k = 0; k < K; k += 8) {
+            V8 ck = *(const V8 *)&kn[k], u = r - ck, t = r + ck, a = Exp(-.5 / .36 * u * u), b = Exp(-.5 / .36 * t * t), g0 = a + b, g1 = (-u * a - t * b) * (1 / .36);
+            V8 g2 = ((u * u / .36 - 1) * a + (t * t / .36 - 1) * b) * (1 / .36), h1 = g1 / (2 * r), h2 = (g2 - g1 / r) / (4 * s);
+            V8 f0 = g0 * c0, f1 = h1 * c0 + g0 * c1, f2 = h2 * c0 + 2 * h1 * c1 + g0 * c2;
+            for (int t = 0; t < 4; t++) {
+              const V8 w = *(const V8 *)&wp[t][k];
+              v[t] += _mm512_reduce_add_pd((__m512d)(w * f0)), v1[t] += _mm512_reduce_add_pd((__m512d)(w * f1)), v2[t] += _mm512_reduce_add_pd((__m512d)(w * f2));
+            }
+          }
+          double ex = std::exp(-4 * s), h = -std::expm1(-4 * s) / s, h1 = (4 * ex - h) / s, h2 = (-16 * ex - 2 * h1) / s;
+          double a[2], a1[2], a2[2], b[2], b1[2], b2[2];
+          for (int t = 0; t < 2; t++) {
+            const int e = 2 * t, o = 2 * t + 1;
+            b[t] = h * v[o], b1[t] = h1 * v[o] + h * v1[o], b2[t] = h2 * v[o] + 2 * h1 * v1[o] + h * v2[o];
+            a[t] = v[e] - .5 * s * b[t], a1[t] = v1[e] - .5 * b[t] - .5 * s * b1[t], a2[t] = v2[e] - b1[t] - .5 * s * b2[t];
+          }
+          const double *u = &F[2 * i], *w = &F[2 * j], *hi = &H[3 * i], *hj = &H[3 * j];
+          double T[2][2], dT[2][2][2], S[3], dS[3][2];
+          for (int e = 0; e < 2; e++)
+            for (int f_ = 0; f_ < 2; f_++) {
+              T[e][f_] = (e == f_) * a[0] + b[0] * d[e] * d[f_];
+              for (int c = 0; c < 2; c++) dT[e][f_][c] = (e == f_) * 2 * a1[0] * d[c] + 2 * b1[0] * d[c] * d[e] * d[f_] + b[0] * ((e == c) * d[f_] + (f_ == c) * d[e]);
+            }
+          for (int t = 0; t < 3; t++) { // xx, 2 xy, yy
+            int e = t == 2, f_ = t > 0;
+            double w_ = t == 1 ? 2 : 1;
+            S[t] = w_ * ((e == f_) * a[1] + b[1] * d[e] * d[f_]);
+            for (int c = 0; c < 2; c++) dS[t][c] = w_ * ((e == f_) * 2 * a1[1] * d[c] + 2 * b1[1] * d[c] * d[e] * d[f_] + b[1] * ((e == c) * d[f_] + (f_ == c) * d[e]));
+          }
+          double E[2][2];
+          for (int e = 0; e < 2; e++)
+            for (int f_ = 0; f_ < 2; f_++) E[e][f_] = B1[e * mm + ij] * B1[f_ * mm + ji];
+          double hh[3] = {hi[0] + hj[0], hi[1] + hj[1], hi[2] + hj[2]}, trE = E[0][0] + E[1][1], dEd = d[0] * d[0] * E[0][0] + d[0] * d[1] * (E[0][1] + E[1][0]) + d[1] * d[1] * E[1][1];
+          double dudw = (d[0] * u[0] + d[1] * u[1]) * (d[0] * w[0] + d[1] * w[1]) - dEd, uw = u[0] * w[0] + u[1] * w[1] - trE;
+          double along = d[0] * d[0] * hh[0] + 2 * d[0] * d[1] * hh[1] + d[1] * d[1] * hh[2], tr = hh[0] + hh[2];
+          O += a[0] * uw + b[0] * dudw + a[1] * tr + b[1] * along;
+          bare += (4 * s * a2[0] + 4 * a1[0] + 2 * b[0]) * uw + (4 * s * b2[0] + 12 * b1[0]) * dudw + (4 * s * a2[1] + 4 * a1[1] + 2 * b[1]) * tr + (4 * s * b2[1] + 12 * b1[1]) * along;
+          // gradients of B^e_ij and B^f_ji over the moved coordinates of this spin
+          for (int e = 0; e < 2; e++) {
+            const double *bi = &B1[e * mm + i_ * m], *bj = &B1[e * mm + j_ * m];
+            for (int l = 0; l < m; l++)
+              for (int c = 0; c < 2; c++) dv[e * M2 + 2 * l + c] = -bi[l] * B1[c * mm + l * m + j_], dz[e * M2 + 2 * l + c] = -bj[l] * B1[c * mm + l * m + i_];
+            for (int c = 0; c < 2; c++) dv[e * M2 + 2 * i_ + c] += B2[(e + c) * mm + ij], dz[e * M2 + 2 * j_ + c] += B2[(e + c) * mm + ji];
+          }
+          std::fill(vG.begin(), vG.end(), 0.);
+          for (int e = 0; e < 2; e++)
+            for (int k = 0; k < M2; k++) {
+              const double t = dv[e * M2 + k], *g_ = &Gs[k * M2];
+#pragma GCC ivdep
+              for (int l = 0; l < M2; l++) vG[e * M2 + l] += t * g_[l];
+            }
+          double pv[2][2] = {}, pz[2][2] = {}; // their derivatives over the bare distance of the two electrons
+          for (int e = 0; e < 2; e++)
+            for (int k = 0; k < M2; k++) {
+              const R *r_ = &J[(2 * lo + k) * DS];
+              for (int c = 0; c < 2; c++) {
+                double t = r_[2 * i + c] - r_[2 * j + c];
+                pv[e][c] += dv[e * M2 + k] * t, pz[e][c] += dz[e * M2 + k] * t;
+              }
+            }
+          for (int e = 0; e < 2; e++) {
+            aF[2 * i + e] += T[e][0] * w[0] + T[e][1] * w[1], aF[2 * j + e] += T[0][e] * u[0] + T[1][e] * u[1];
+            for (int f_ = 0; f_ < 2; f_++) {
+              double r_ = 0;
+              const double *fg = &FG[(2 * i_ + e) * M2], *g_ = &vG[e * M2], *z_ = &dz[f_ * M2];
+              const R *fy = &q.FY[(2 * j_ + f_) * q.s2];
+              for (int k = 0; k < M2; k++) r_ += fg[k] * fy[k] - g_[k] * z_[k];
+              lap += 2 * T[e][f_] * r_;
+              Cx[e * mm + ij] -= T[e][f_] * B1[f_ * mm + ji], Cx[f_ * mm + ji] -= T[e][f_] * B1[e * mm + ij];
+              for (int c = 0; c < 2; c++) {
+                gx[2 * i + c] -= dT[e][f_][c] * E[e][f_], gx[2 * j + c] += dT[e][f_][c] * E[e][f_];
+                mixed -= dT[e][f_][c] * (pv[e][c] * B1[f_ * mm + ji] + pz[f_][c] * B1[e * mm + ij]);
+              }
+            }
+            const R *vi = &q.JF[(2 * i_ + e) * DS], *vj = &q.JF[(2 * j_ + e) * DS];
+            for (int c = 0; c < 2; c++) {
+              double t0 = dT[e][0][c] * w[0] + dT[e][1][c] * w[1], t1 = dT[0][e][c] * u[0] + dT[1][e][c] * u[1];
+              gx[2 * i + c] += t0 * u[e], gx[2 * j + c] -= t0 * u[e];
+              mixed += t0 * (vi[2 * i + c] - vi[2 * j + c]) + t1 * (vj[2 * i + c] - vj[2 * j + c]);
+            }
+          }
+          for (int t = 0; t < 3; t++) {
+            aH[3 * i + t] += S[t], aH[3 * j + t] += S[t];
+            const R *vi = &q.JH[(3 * i_ + t) * DS], *vj = &q.JH[(3 * j_ + t) * DS];
+            for (int c = 0; c < 2; c++) {
+              gx[2 * i + c] += dS[t][c] * hh[t], gx[2 * j + c] -= dS[t][c] * hh[t];
+              mixed += dS[t][c] * (vi[2 * i + c] - vi[2 * j + c] + vj[2 * i + c] - vj[2 * j + c]);
+            }
+          }
+        }
+      // the exchange part over the moved coordinates: gradient, and Cx . (second derivative of B, contracted with G)
+      Ds Mx(mm, 0.), Rm(mm, 0.), P(4 * mm, 0.), Y(mm);
+      for (int a = 0; a < 2; a++)
+        for (int i = 0; i < m; i++)
+          for (int j = 0; j < m; j++) {
+            const double t = Cx[a * mm + i * m + j];
+            for (int l = 0; l < m; l++) Mx[j * m + l] += t * B1[a * mm + i * m + l];
+          }
+      for (int l = 0; l < m; l++)
+        for (int c = 0; c < 2; c++) {
+          double t = 0;
+          for (int j = 0; j < m; j++) t += Cx[l * m + j] * B2[c * mm + l * m + j] + Cx[mm + l * m + j] * B2[(1 + c) * mm + l * m + j] - B1[c * mm + l * m + j] * Mx[j * m + l];
+          gY[2 * (lo + l) + c] += t;
+        }
+      for (int k = 0; k < m; k++) {
+        const double *g0 = &Gs[2 * k * M2], *g1 = g0 + M2, gxx = g0[2 * k], gxy = g0[2 * k + 1], gyy = g1[2 * k + 1];
+        for (int l = 0; l < m; l++)
+          for (int c = 0; c < 2; c++) {
+            const double t = 2 * (g0[2 * l + c] * B1[k * m + l] + g1[2 * l + c] * B1[mm + k * m + l]);
+            for (int j = 0; j < m; j++) Rm[k * m + j] += t * B1[c * mm + l * m + j];
+            for (int a = 0; a < 2; a++) P[(2 * a + c) * mm + k * m + l] = 2 * (g0[2 * l + c] * B2[a * mm + k * m + l] + g1[2 * l + c] * B2[(a + 1) * mm + k * m + l]);
+          }
+        for (int j = 0; j < m; j++) Rm[k * m + j] -= gxx * B2[k * m + j] + 2 * gxy * B2[mm + k * m + j] + gyy * B2[2 * mm + k * m + j];
+      }
+      for (int a = 0; a < 2; a++) {
+        for (int i = 0; i < m; i++) {
+          const double *g0 = &Gs[2 * i * M2], *g1 = g0 + M2, gxx = g0[2 * i], gxy = g0[2 * i + 1], gyy = g1[2 * i + 1];
+          double *y = &Y[i * m];
+          for (int j = 0; j < m; j++) y[j] = gxx * B3[a * mm + i * m + j] + 2 * gxy * B3[(a + 1) * mm + i * m + j] + gyy * B3[(a + 2) * mm + i * m + j];
+          for (int l = 0; l < m; l++) {
+            const double t = B1[a * mm + i * m + l], t0 = P[2 * a * mm + i * m + l], t1 = P[(2 * a + 1) * mm + i * m + l];
+#pragma GCC ivdep
+            for (int j = 0; j < m; j++) y[j] += t * Rm[l * m + j] - t0 * B1[l * m + j] - t1 * B1[mm + l * m + j];
+          }
+        }
+        for (int e = 0; e < mm; e++) lap += Cx[a * mm + e] * Y[e];
+      }
+    }
+    lap += 2 * bare + 2 * mixed;
     return O;
   }
 

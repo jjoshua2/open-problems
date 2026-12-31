@@ -51,6 +51,8 @@ void net_crystal(Net *N, int spins, int ns, const double *site, int no, const do
   if (Gs) N->Gs.assign(Gs, Gs + 4), N->Ps.assign(Ps, Ps + 4), N->zs.assign(zs, zs + 2);
   N->layout();
 }
+// joint motion of pairs of equal spin
+void net_like(Net *N) { N->like = true, N->layout(); }
 void net_free(Net *N) { delete N; }
 int net_size(const Net *N) { return N->np; }
 

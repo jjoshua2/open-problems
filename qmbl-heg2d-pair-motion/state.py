@@ -252,6 +252,7 @@ def build(instance):
             sign, logabs = sign * s, logabs + la
         if 'f0' in p:
             q = 1 + pair_motion(p, x.reshape(n, 2) / rs, X) + (lifts(p, X) if 'cl' in p else 0.0) + (law(p['cq'], X, nup, ks) if 'cq' in p else 0.0)
+            q = q + (like_motion(p, x.reshape(n, 2) / rs, X) if 'h0' in p else 0.0)
             sign, logabs = sign * jnp.sign(q), logabs + jnp.log(jnp.abs(q))
         return sign, logabs
 
@@ -293,6 +294,31 @@ def build(instance):
             out = out + jnp.sum((B @ p['e0']) * (xx + yy) + (B @ p['e2']) * line * (dx * dx * xx + 2 * dx * dy * xy + dy * dy * yy - 0.5 * r2 * (xx + yy)))
         if 'ex' in p:
             out = out - jnp.sum((B @ p['ex']) * (M[1] @ A[0]).T * (M[0] @ A[1]))
+        return out
+
+    def like_motion(p, x, Y):
+        # the same as pair_motion for pairs of equal spin, once per pair: the two rows belong to one determinant, so two first derivatives come with an exchange part,
+        # (d_ia d_jb D) / D = b_ia b_jb - B^a_ij B^b_ji, B^a = (d_a Phi) Phi^-1, b_ia = B^a_ii. h0, h2: one derivative on each electron; g0, g2: both on one of them
+        d = x[:, None] - x[None]
+        d = d - L * jax.lax.stop_gradient(jnp.round(d / L))
+        r2 = jnp.where(off, jnp.sum(d * d, -1), 1.0)
+        r = jnp.sqrt(r2)
+        c = jnp.arange(p['h0'].size) * H_KNOT
+        B = (jnp.exp(-((r[..., None] - c) ** 2) / (2 * W_KNOT**2)) + jnp.exp(-((r[..., None] + c) ** 2) / (2 * W_KNOT**2))) * (jnp.maximum(1 - r2 / Lc**2, 0.0) ** 3 * ms / 2)[..., None]
+        line = -jnp.expm1(-r2 / PAIR_CORE**2) / r2
+        out = 0.0
+        for y, k, i in zip((Y[:nup], Y[nup:]), ks, (slice(0, nup), slice(nup, n))):
+            ph = y @ k.T
+            C, Si = jnp.cos(ph), jnp.sin(ph)
+            inv, z = jnp.linalg.inv(jnp.concatenate([jnp.ones((y.shape[0], 1)), C, Si], 1)), jnp.zeros((y.shape[0], 1))
+            G = [jnp.concatenate([z, -Si * k[:, a], C * k[:, a]], 1) @ inv for a in (0, 1)]
+            xx, xy, yy = [(lambda v: v[:, None] + v)(jnp.sum(jnp.concatenate([z, -C * k[:, a] * k[:, b], -Si * k[:, a] * k[:, b]], 1) * inv.T, 1)) for a, b in ((0, 0), (0, 1), (1, 1))]
+            t = [[jnp.diag(G[a])[:, None] * jnp.diag(G[b]) - G[a] * G[b].T for b in (0, 1)] for a in (0, 1)]
+            dx, dy, rr, R, e = d[i, i, 0], d[i, i, 1], r2[i, i], B[i, i], line[i, i]
+            dot = t[0][0] + t[1][1]
+            along = dx * dx * t[0][0] + dx * dy * (t[0][1] + t[1][0]) + dy * dy * t[1][1]
+            out = out + jnp.sum((R @ p['h0']) * dot + (R @ p['h2']) * e * (along - 0.5 * rr * dot))
+            out = out + jnp.sum((R @ p['g0']) * (xx + yy) + (R @ p['g2']) * e * (dx * dx * xx + 2 * dx * dy * xy + dy * dy * yy - 0.5 * rr * (xx + yy)))
         return out
 
     def lifts(p, Y):

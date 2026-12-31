@@ -72,6 +72,8 @@ struct Net {
   // reciprocal vectors, Ps, the lattice vectors dual to them (over 2 pi), and zs, the weights of the down spins in these density waves
   vector<double> site[2], mix[2], extra[2], Gs, Ps, zs;
   int gk = 0;
+  bool like = false; // joint motion of pairs of equal spin (state.py, like_motion): h0, h2, g0, g2
+  int h0 = 0;
   bool crystal() const { return site[0].size(); }
   vector<double> strength(const double *c) const { // amplitude for each time and transfer; c: the numbers cq
     vector<double> F(nb * nq, 0.);
@@ -86,7 +88,7 @@ struct Net {
     auto take = [&](int m) { o += m; return o - m; };
     int u0 = take(2 * K);
     pw = take(npw), pwb = take(npw), sw = spin ? take(npw) : 0, swb = spin ? take(npw) : 0;
-    f0 = ncl >= 0 ? take(4 * K) : 0, cl = ncl > 0 ? take(ncl) : 0, cq = nb ? take(nb * ns) : 0, gk = crystal() ? take(3) : 0;
+    f0 = ncl >= 0 ? take(4 * K) : 0, cl = ncl > 0 ? take(ncl) : 0, cq = nb ? take(nb * ns) : 0, gk = crystal() ? take(3) : 0, h0 = like ? take(4 * K) : 0;
     la.resize(nl);
     for (int l = 0; l < nl; l++) {
       Layer &q = la[l];
@@ -137,7 +139,7 @@ struct Wave {
   int n, K, m[2];
   Radial R;
   Vs X, S, Vxy, T, z, h, y, g, t1, t2, e, C, Sn, bX, bh, bhp, bS, gx, gp, M[2], A[2], W[2], W2[2], F, Hs, bF, bH, P[2], bP[2], f[2], Rk[2], Qk[2], px, py;
-  Vs past[2];
+  Vs past[2], Lb[2], Lc_[2];
   vector<Re> Fl, lw[2];
   V la, sg, rc[64], rs_[64], rz[64], rw[64], bracket;
   explicit Wave(const Net &N) : N(N), n(N.n), K(N.K) {
@@ -454,6 +456,57 @@ struct Wave {
         V gx_ = rad * dx + q1 * (ux * dv + vx * du) + 2 * q3 * (dx * xx + dy * xy), gy_ = rad * dy + q1 * (uy * dv + vy * du) + 2 * q3 * (dx * xy + dy * yy);
         gx[2 * i] += gx_, gx[2 * i + 1] += gy_, gx[2 * j] -= gx_, gx[2 * j + 1] -= gy_;
       }
+    if (N.like) { // pairs of equal spin: two rows of one determinant, so an exchange part comes in
+      const Re *p = N.p.data() + N.h0;
+      V gl[4 * 32];
+      std::fill(gl, gl + 4 * K, V{});
+      for (int s = 0; s < 2; s++) {
+        const int q = m[s], nk = N.kx[s].size(), lo = s ? m[0] : 0, qq = q * q;
+        Lb[s].assign(2 * qq, V{}), Lc_[s].assign(2 * qq, V{}); // first derivatives of the rows times the inverse; derivatives of the exchange part over them
+        const V *Ms = M[s].data(), *a = A[s].data();
+        V *b0 = Lb[s].data(), *b1 = b0 + qq, *c0_ = Lc_[s].data(), *c1_ = c0_ + qq;
+        for (int i = 0; i < q; i++)
+          for (int k = 0; k < nk; k++) {
+            Re kx = N.kx[s][k] * g_, ky = N.ky[s][k] * g_;
+            V c = Ms[i * q + 1 + k], sn = Ms[i * q + 1 + nk + k];
+            const V *ac = a + (1 + k) * q, *as = a + (1 + nk + k) * q;
+            for (int j = 0; j < q; j++) {
+              V u = c * as[j] - sn * ac[j];
+              b0[i * q + j] += kx * u, b1[i * q + j] += ky * u;
+            }
+          }
+        for (int i_ = 0; i_ < q; i_++)
+          for (int j_ = i_ + 1; j_ < q; j_++) {
+            const int i = lo + i_, j = lo + j_, ij = i_ * q + j_, ji = j_ * q + i_;
+            V dx = X[2 * i] - X[2 * j], dy = X[2 * i + 1] - X[2 * j + 1], B[32], D[32], w[4] = {}, w1[4] = {};
+            dx -= L * Round(dx / L), dy -= L * Round(dy / L);
+            V r2 = dx * dx + dy * dy, r = Sqrt(r2);
+            R.at(r2, r, Lc), R.slopes(B, D);
+            for (int k = 0; k < K; k++)
+              for (int t = 0; t < 4; t++) w[t] += p[t * K + k] * B[k], w1[t] += p[t * K + k] * D[k];
+            V ex = Exp(-r2 / CORE2), hh = (1 - ex) / r2, h1 = 2 * (ex / CORE2 - hh) / r2;
+            V ux = F[2 * i], uy = F[2 * i + 1], vx = F[2 * j], vy = F[2 * j + 1], du = dx * ux + dy * uy, dv = dx * vx + dy * vy;
+            V Exx = b0[ij] * b0[ji], Eyy = b1[ij] * b1[ji], Exy = b0[ij] * b1[ji] + b1[ij] * b0[ji];
+            V fl = ux * vx + uy * vy - Exx - Eyy, al = du * dv - dx * dx * Exx - dx * dy * Exy - dy * dy * Eyy - .5f * r2 * fl;
+            V xx = Hs[3 * i] + Hs[3 * j], xy = Hs[3 * i + 1] + Hs[3 * j + 1], yy = Hs[3 * i + 2] + Hs[3 * j + 2], tr = xx + yy, a2 = dx * dx * xx + 2 * dx * dy * xy + dy * dy * yy - .5f * r2 * tr;
+            O += w[0] * fl + w[1] * hh * al + w[2] * tr + w[3] * hh * a2;
+            if (!grad) continue;
+            V q1 = w[1] * hh, q3 = w[3] * hh;
+            for (int k = 0; k < K; k++) gl[k] += B[k] * fl, gl[K + k] += B[k] * hh * al, gl[2 * K + k] += B[k] * tr, gl[3 * K + k] += B[k] * hh * a2;
+            V c0 = w[0] - .5f * r2 * q1, d0 = w[2] - .5f * r2 * q3;
+            bF[2 * i] += c0 * vx + q1 * dv * dx, bF[2 * i + 1] += c0 * vy + q1 * dv * dy, bF[2 * j] += c0 * ux + q1 * du * dx, bF[2 * j + 1] += c0 * uy + q1 * du * dy;
+            V tj = q1 * (dx * b0[ji] + dy * b1[ji]), ti = q1 * (dx * b0[ij] + dy * b1[ij]);
+            c0_[ij] -= c0 * b0[ji] + dx * tj, c1_[ij] -= c0 * b1[ji] + dy * tj, c0_[ji] -= c0 * b0[ij] + dx * ti, c1_[ji] -= c0 * b1[ij] + dy * ti;
+            V hx = d0 + q3 * dx * dx, hm = 2 * q3 * dx * dy, hy = d0 + q3 * dy * dy;
+            bH[3 * i] += hx, bH[3 * i + 1] += hm, bH[3 * i + 2] += hy, bH[3 * j] += hx, bH[3 * j + 1] += hm, bH[3 * j + 2] += hy;
+            V rad = w1[0] * fl + (w1[1] * hh + w[1] * h1) * al + w1[2] * tr + (w1[3] * hh + w[3] * h1) * a2 - q1 * fl - q3 * tr;
+            V gx_ = rad * dx + q1 * (ux * dv + vx * du - 2 * dx * Exx - dy * Exy) + 2 * q3 * (dx * xx + dy * xy), gy_ = rad * dy + q1 * (uy * dv + vy * du - 2 * dy * Eyy - dx * Exy) + 2 * q3 * (dx * xy + dy * yy);
+            gx[2 * i] += gx_, gx[2 * i + 1] += gy_, gx[2 * j] -= gx_, gx[2 * j + 1] -= gy_;
+          }
+      }
+      if (grad)
+        for (int k = 0; k < 4 * K; k++) gp[N.h0 + k] = gl[k]; // over the bracket below
+    }
     if (N.lifted()) { // lifts of two electrons
       for (int s = 0; s < 2; s++) {
         int q = m[s], nk = N.kx[s].size(), lo = s ? m[0] : 0, nK = N.Kx[s].size();
@@ -533,6 +586,7 @@ struct Wave {
     for (int i = 0; i < 2 * n; i++) gx[i] *= iq, bX[i] = F[i];
     for (int k = 0; k < 4 * K; k++) gp[N.f0 + k] = gf[k] * iq;
     for (int c = 0; c < N.ncl; c++) gp[N.cl + c] *= iq;
+    for (int k = 0; k < (N.like ? 4 * K : 0); k++) gp[N.h0 + k] *= iq;
     for (int c = 0; c < N.nb * N.ns; c++) gp[N.cq + c] *= iq;
     for (int s = 0; s < 2; s++) {
       int q = m[s], nk = N.kx[s].size(), lo = s ? m[0] : 0;
@@ -565,6 +619,20 @@ struct Wave {
           sx += t * w[j * q + i], sy += t * w[(q + j) * q + i];
         }
         bX[2 * (lo + j)] -= iq * sx, bX[2 * (lo + j) + 1] -= iq * sy;
+      }
+      if (N.like) { // the exchange part: C . dB with dB^a_ij = [i = l] (d_a d_c Phi Phi^-1)_ij - B^a_il B^c_lj for a move of electron l along c
+        const int qq = q * q;
+        const V *c = Lc_[s].data();
+        for (int l = 0; l < q; l++) {
+          V sx{}, sy{};
+          for (int j = 0; j < q; j++) {
+            V t{};
+            for (int i = 0; i < q; i++) t += c[i * q + j] * w[i * q + l] + c[qq + i * q + j] * w[qq + i * q + l];
+            const int o = l * q + j;
+            sx += c[o] * w2[o] + c[qq + o] * w2[qq + o] - w[o] * t, sy += c[o] * w2[qq + o] + c[qq + o] * w2[2 * qq + o] - w[qq + o] * t;
+          }
+          bX[2 * (lo + l)] += iq * sx, bX[2 * (lo + l) + 1] += iq * sy;
+        }
       }
       if (N.lifted()) {
         int nK = N.Kx[s].size();

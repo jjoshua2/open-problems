@@ -59,6 +59,7 @@ class Engine:
             + (['cl'] if s.ncl else [])
             + (['cq'] if 'cq' in p else [])
             + (['gk'] if 'gk' in p else [])
+            + (['h0', 'h2', 'g0', 'g2'] if 'h0' in p else [])
         )
         for l in range(c.layers):
             s.names += ([f'u{l}'] if l else []) + [f'{k}{l}' for k in 'ws wv wt eta P Q Pt Qt X1 X2 X3 W b uh cv ct'.split()]
@@ -97,6 +98,8 @@ class Engine:
             no, ne = np.shape(p['mix'])[-1] if 'mix' in p else 0, np.shape(p['extra'])[-2] if 'extra' in p else 0
             f = [None if a is None else ptr(a) for a in f] + [None] * (3 - len(move))
             s.lib.net_crystal(s.net, len(z), z.shape[1], f[0], no, f[1], ne, *f[2:])
+        if 'h0' in p:
+            s.lib.net_like(s.net)
         s.shape = {k: np.shape(p[k]) for k in s.names}
         e = np.cumsum([0] + [int(np.prod(s.shape[k])) for k in s.names])
         s.where = {k: (e[i], e[i + 1]) for i, k in enumerate(s.names)}
