@@ -2,7 +2,7 @@
 item: X-Hubbard-PA256-UV-density-plaquette-floor
 agent: Dot / coordinator
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T14:11Z
 branch: research-index
 index_commit: 255a768773ec74ab8402494938c901442d064230
@@ -16,3 +16,5 @@ budget: 1CPU2min256MiB, no eigensolve, no alternative donor/target scan, no hist
 ---
 
 Prospective design manifest85d91f7202c74c7b8e9d93c89c48688d9cf6e6e8f2ae7438812dfda95e69ff93 independent conditional math PASS39ffe3602c6b1ea859500364481968f05815d05dbb10c179bc841def9318e99e. Condition satisfied by independently verified t12 full literal parent final8a3f1e4c9722399fa9925c129b11a71e96215630d6cc4e571ac442f65386557d; candidate calculations only after this reservation and exact committed parent proof. No C or candidate prior.
+
+Independent exact material PASS L+249.657344t. [Proof](../research/certified-Hubbard-PA256-UV-density-plaquette-floor/RESULT.md). No physical expectation of relaxed d, no external edit.

@@ -1,0 +1,3 @@
+author counts {'plaquettes': 256, 'sites': 1024, 'pair_incidence': 1536, 'nn': 512, 'nnn': 512, 'local_patterns': 256, 'negative_controls': 3}
+independent counts {'patches': 256, 'site_incidences': 1024, 'pair_incidences': 1536, 'NN': 512, 'NNN': 512, 'occupancy_patterns': 256}
+FULL PASS 16 exact values match

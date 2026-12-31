@@ -1,0 +1,1 @@
+Complete author gzip SHA256 cf3ccb935d29d81db0f130414dd989c75f7f96ab5a9ca1c155e9ef3c29df9d0b; peer 0b8d7534353d49042d412ffaa907168381d39ec84f8217a761696845206064ba. Extract separately, verify author FINAL/SOURCE/CANDIDATE.sha256 and peer FINAL/INDEPENDENT/COMPARE.sha256. Full local restore passed.

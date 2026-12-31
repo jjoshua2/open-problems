@@ -1964,3 +1964,7 @@ Source-authenticated SOC19 exact complex six family projection and total-charge 
 ## Signed t2 Hamiltonian chord at fixed density (December 31 UTC)
 
 Two archived generic t2−.3/−.2 SOS floors, actual PA16x16 finite losses and target d107/128 slopes, exact chord yields first t12 lower. Independent dyadic Fourier free control material gain ≥.6492235999t/site, inherited bounded-rounding. [Proof](research/certified-Hubbard-PA256-t12-chord/RESULT.md).
+
+## Extended Hubbard density plaquette transfer (December 31 UTC)
+
+Exact integer Q² tangent and clipped double-occupancy expectation relaxation combine same-geometry Hubbard lower and free lower without double count. First extended UV lower, gain .4869175999t/site over rigorous control. [Proof](research/certified-Hubbard-PA256-UV-density-plaquette-floor/RESULT.md).
