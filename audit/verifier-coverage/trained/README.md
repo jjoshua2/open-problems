@@ -1,0 +1,18 @@
+# Full pairs of correlated states on the new kinds of rows
+
+Every pair used the default settings of `run_pair.py`, on a merge of the draft branches #37 to #43, #45, #36, #44 and #47. One CPU core each.
+Research evidence, not official, and controls rather than entries: none of these states is below the listed energy.
+
+| Row | State | Energy known beforehand | Seeds | First | Second | Mean | Pair |
+|---|---|---|---|---|---|---|---|
+| `Holstein/chain_30_P_f1_w0.5_g1.40712` | six coherent-state clouds around the electron, closed-form energy ([code](holstein/)) | -0.14121301 per site | 4078269552, 2564947237 | -0.14120383(1013) | -0.14121490(1260) | -0.14120817(789) | pass, tails warn |
+| `BoseHubbard/square_64_P_b64_U16.8` | Jastrow factor with bound doublons and holes ([code](bosons/)) | none | 3126338259, 818611913 | -0.522627(321) | -0.522737(309) | -0.522684(222) | pass, R-hat and modes warn in the second |
+| `Hubbard/chain_24_O_10_8` | product of the exact states of two 12-site halves ([code](tiles/)) | -0.5490549085823 per site | 3048862784, 209029147 | -0.54905490823(21) | -0.54905490844(18) | -0.54905490835(14) | pass, tails warn |
+| `Atom/Be_q0_s0_augccpcv5z` | full CI in 24 natural orbitals ([code](tiles/)) | -14.6605806579 | 2521046622, 3552432484 | -14.6605806666(95) | -14.6605806519(44) | -14.6605806545(40) | pass, tails warn |
+
+**What failed first.**
+
+- The first Holstein pair stopped after its first score: thermalisation, Geweke z 3.1. Three more scores with other seeds passed that check, and the second pair passed.
+- Beryllium failed with the old sampler: acceptance 0.7 %, 22 of 64 chains never moved. Between two hops the state often has amplitude zero by symmetry.
+  Draft [#47](https://github.com/jjoshua2/verifier/pull/47) moves two electrons at once for atoms and molecules in a basis, and the row above uses it.
+- `J1J2/chain_100_P_0.1` with the Haldane-Shastry state (closed form -0.4252648) was stopped: warm-up alone takes 9 hours on one core. No energy.
