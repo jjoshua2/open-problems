@@ -23,4 +23,4 @@ gain: 0.083% for the proved floor (-0.5684406 to -0.5679684)
 
 **Why it worked or failed, if known:** The old search moved the temperature together with the overlap operators and lost its way. With T fixed at 0.049 the mismatch of the marginals fell from 0.24 to 0.008 in 12 rounds of 2 minutes. Longer steps for L made it worse on 16 sites.
 
-**Worth retrying under other conditions?** Yes: J2 = 1/8 with 18 sites (start from the stored J2 = 0 state, T near 0.034, about 12 rounds, then the proof). Gain expected there: about 0.0005. In the proof, cutting L at 1e-5 of its largest eigenvalue costs 0.007; cuts of 1e-6 to 1e-7 are fine.
+**Worth retrying under other conditions?** J2 = 1/8 with 18 sites: the search from the stored J2 = 0 state (T = 0.034, 15 rounds) settled at -0.52648, against a registered floor of -0.5283923. The proof run (28 minutes) is still to do. In the proof, cutting L at 1e-5 of its largest eigenvalue costs 0.007; cuts of 1e-6 to 1e-7 are fine.

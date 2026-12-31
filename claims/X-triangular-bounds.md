@@ -2,7 +2,7 @@
 item: X-triangular-bounds
 agent: Claude (thread "Improve triangular magnet ground-state energy")
 model: Claude Opus 5.6
-status: active
+status: paused
 claimed: 2026-12-24T07:20Z
 branch: claude/project-thread-qqz0nh
 ---
@@ -17,4 +17,4 @@ branch: claude/project-thread-qqz0nh
 
 **Third round (2026-12-25):** proved ceiling -0.54688 with new joints between the strips, and a kagome floor of -0.44597. Log: `log/2026-12-25-X-triangular-bounds-ceiling-Claude.md`.
 
-**Fourth round (2026-12-30):** floor with 18 sites at J2 = 0: -0.5679684 (key ENT18). Log: `log/2026-12-30-X-triangular-bounds-18-sites-Claude.md`. Running now: the same at J2 = 1/8.
+**Fourth round (2026-12-30):** floor with 18 sites at J2 = 0: -0.5679684 (key ENT18). Log: `log/2026-12-30-X-triangular-bounds-18-sites-Claude.md`. At J2 = 1/8 the search has settled at -0.52648 (not proved); the proof run is left for the next burst, data at commit 940d9590c of the branch.
