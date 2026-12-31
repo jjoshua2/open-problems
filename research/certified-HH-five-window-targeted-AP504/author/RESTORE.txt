@@ -1,0 +1,10 @@
+sha256sum -c DATA.sha256
+tar -xzf evidence.tar.gz
+sha256sum -c QPARTS.sha256
+cat q.bin.xz.part-* > q.bin.xz
+sha256sum -c QCOMPRESSED.sha256
+xz -dc q.bin.xz > q.bin
+sha256sum -c SHA256SUMS
+sha256sum -c PRELOCK
+sha256sum -c GLOBAL-PRELOCK
+sha256sum -c QFREEZE.sha256

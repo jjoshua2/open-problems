@@ -9383,3 +9383,11 @@ All three full oscillator, exact independent per-electronic minimum/convex avera
 | HubbardHolstein/chain_504_A_e504_U1_w5_g4 | -3094381804187/500000000000 | -194946053663781/62500000000 | HH-FOUR-WINDOW-CONDITIONED-FINITE | ready; strict independently verified full oscillator finite lower; material NONWIN |
 | HubbardHolstein/chain_32_A_e32_U1_w5_g4 | -3094381804187/500000000000 | -3094381804187/15625000000 | HH-FOUR-WINDOW-CONDITIONED-FINITE | ready; strict independently verified full oscillator finite lower; material NONWIN |
 | HubbardHolstein/chain_32_O_e32_U1_w5_g4 | -99075341005563/16000000000000 | -99075341005563/500000000000 | HH-FOUR-WINDOW-CONDITIONED-FINITE | ready; strict independently verified full oscillator finite lower; material NONWIN |
+
+## HH-FIVE-WINDOW-TARGETED-FINITE — exact AP504 targeted projected local lower (December 30 2026)
+
+Independent full infinite oscillator local sector proof and complete exact finite global diagonal min, strict lower improvement but material NONWIN. [Proof](research/certified-HH-five-window-targeted-AP504/RESULT.md).
+
+| QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | -12376191748447/2000000000000 | -779700080152161/250000000000 | HH-FIVE-WINDOW-TARGETED-FINITE | ready; strict independently verified full oscillator finite lower; material NONWIN |

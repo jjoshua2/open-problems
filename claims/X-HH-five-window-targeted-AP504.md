@@ -2,7 +2,7 @@
 item: X-HH-five-window-targeted-AP504
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T00:27Z
 branch: research-index
 index_commit: 60a8b9b3a4e15875298d5a645f2b25f9affebd7c
@@ -17,3 +17,5 @@ budget: 2CPU15min1.5GiB per author/peer, initial available>=2.5GiB aggregate>=1G
 Fresh actual db9dc357bc0246f4bcaf4cb42cbfd3c572a230b2 audit90bfcfc01e944ca059616d92be59a02e155dbbf702b8578ced79ea289183e05b clean, no AP504 active/untouched/blind overlap. Original frozen design29cda5b9db2c42b8341e63b0c3f87278e380501d5a520c5cc6c6355f8d6bb0be peer math PASS9624ba6eb16061da267e4e5ce5ab9a82e8b2bc804dabdab017e3df74a96f927b recommended capacity-only heavy row guard. Amended manifest6da04f1a39e1c4a13860c2ab64f82dbd8c4d9a57b326e350b7897d63ea25fffc implements exact fixed heavy (10,5) both popcount2, no scientific change. No public edit.
 
 Fresh lease retry actual 60a8b9b3a4e15875298d5a645f2b25f9affebd7c audit2559a68d14eb067b3fd32aa54c371593782cbd3bbf50fb94abddc40b61eecfa7 unrelated polarized 2D metadata warnings; no overlap.
+
+Independent full exact PASS; strict improvement, material/stretch NONWIN. [Evidence](../research/certified-HH-five-window-targeted-AP504/RESULT.md). Stop fixed target family; no new upper or public edit.
