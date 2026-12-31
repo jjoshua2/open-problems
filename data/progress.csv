@@ -248,7 +248,7 @@ Hchain/chain_30_O_R3.2_none,Hchain,progress,True,-0.5234103835033334,8.650433333
 Hchain/chain_30_O_R3.2_sto6g,Hchain,untouched,True,-0.49130333333333337,,,,,,,,,
 Hchain/chain_30_O_R3.6_ccpv5z,Hchain,progress,False,-0.5053753333333334,,-0.507465560037034,,0.4136,True,deterministic,,log/2026-12-30-X-h10-frozen-length-Codex.md,
 Hchain/chain_30_O_R3.6_ccpvdz,Hchain,untouched,True,-0.5126509666666667,,,,,,,,,
-Hchain/chain_30_O_R3.6_ccpvqz,Hchain,progress,False,-0.5053287333333334,,-0.5075177947257346,,0.4332,True,deterministic,,log/2026-12-30-X-h10-frozen-length-Codex.md,
+Hchain/chain_30_O_R3.6_ccpvqz,Hchain,progress,False,-0.5053287333333334,,-0.5098140800017517,,0.8876,True,deterministic,,log/2026-12-31-X-verifier-breadth-Claude.md,
 Hchain/chain_30_O_R3.6_ccpvtz,Hchain,untouched,True,-0.5051879,,,,,,,,,
 Hchain/chain_30_O_R3.6_none,Hchain,progress,True,-0.5135768328466667,9.406833333333333e-06,,,,,,,claims/X-hchain-free-space.md,
 Hchain/chain_30_O_R3.6_sto6g,Hchain,untouched,True,-0.4820203333333334,,,,,,,,,

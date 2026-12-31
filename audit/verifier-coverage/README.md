@@ -11,13 +11,13 @@ this page is an official measurement. QMBL accepts an entry of a new kind only w
 | `HubbardHolstein` | 43 | 43 | #37 | nothing. A 32-site pair passes |
 | `BoseHubbard` | 8 | 8 | #37 | nothing |
 | Atoms and molecules, all electrons, no basis | 286 | 286 | draft [#38](https://github.com/jjoshua2/verifier/pull/38) | a full pair on a heavy atom. Helium passes one, and an argon determinant passes shorter runs of both samplers |
-| Hydrogen solids (`Solid`) | 11 | 11 | draft [#39](https://github.com/jjoshua2/verifier/pull/39) | a full pair of a correlated state. A 16-atom determinant passes one |
+| Hydrogen solids (`Solid`) | 11 | 11 | draft [#39](https://github.com/jjoshua2/verifier/pull/39) | nothing. A trained 16-atom state passes a pair |
 | Spin chains of 100 sites, 24-site Hubbard chain, 576-site kagome, 144-site triangular cylinder | 8 | 8 | draft [#40](https://github.com/jjoshua2/verifier/pull/40) | the row of the cylinder does not say how its ends are cut. Zigzag ends are assumed |
-| Atoms and molecules in a Gaussian basis | 30 | 30 | draft [#41](https://github.com/jjoshua2/verifier/pull/41) | a full pair of a sampled state on many orbitals |
-| Atoms and molecules with a pseudopotential | 146 | 146 | draft [#42](https://github.com/jjoshua2/verifier/pull/42) | a full pair of a correlated state. Determinants of carbon and water pass one. 14 rows include core polarization. **For 13 of them a score and the listed energy cannot be compared**, see below |
-| Hydrogen chains in a large basis | 52 | 52 | draft [#43](https://github.com/jjoshua2/verifier/pull/43) | the largest, 50 atoms in cc-pV5Z, needs 4 to 6 hours on 4 cores for each set of orbitals, once |
+| Atoms and molecules in a Gaussian basis | 30 | 30 | draft [#41](https://github.com/jjoshua2/verifier/pull/41) | nothing. A full-CI beryllium state passes a pair with draft [#47](https://github.com/jjoshua2/verifier/pull/47), which stops chains from getting stuck |
+| Atoms and molecules with a pseudopotential | 146 | 146 | draft [#42](https://github.com/jjoshua2/verifier/pull/42) | nothing. A trained iron state passes a pair without warnings. 14 rows include core polarization. **For 13 of them a score and the listed energy cannot be compared**, see below |
+| Hydrogen chains in a large basis | 52 | 52 | draft [#43](https://github.com/jjoshua2/verifier/pull/43) | the largest, 50 atoms in cc-pV5Z, needs 4 to 6 hours on 4 cores for each set of orbitals, once. A 30-atom pair passes |
 
-**Sum:** all 693 rows are accepted by the branches. They merge in the order #37 to #43. Research evidence, not official.
+**Sum:** all 693 rows are accepted by the branches. They merge in the order #37 to #43, #45, #47. Pairs of correlated states are in [trained](trained/README.md). Research evidence, not official.
 
 **What the checks turned up about listed values** (not changed anywhere, for whoever owns the rows):
 

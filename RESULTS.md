@@ -546,12 +546,14 @@ Improved states for cells that already have an entry are in the last column abov
 | HEG3D/sc_7_P_7_0_5 | -66422.5 ± 0.5 | -66429.5 ± 1.7 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-29-X-sc7-rs5-pair-amplitude-Hubbard.md) |  |
 | HEG3D/sc_14_P_7_7_20 | -32455.3 ± 0.2 | -32490.7 ± 11.4 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-sc14-rs20-100-muse-MUSE.md) |  |
 | HEG3D/sc_27_P_27_0_2 | 98460.0 ± 2.0 | 98424.7 ± 4.6 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-sc27-polarized-pair-motion-Hubbard.md) |  |
+| HEG3D/bcc_64_P_64_0_125 | -6243.1 ± 0.0 | -6259.9 ± 0.0 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-30-Q-21-CLAUDE.md) |  |
 | HEG3D/fcc_169_P_169_0_30 | -22452.7 ± 0.6 | -22534.8 ± 0.2 | accelerated evaluation | [log](log/2026-12-30-X-q15-checks-169-CLAUDE.md) |  |
 | HEG3D/fcc_169_P_169_0_40 | -17519.6 ± 0.5 | -17583.4 ± 0.1 | accelerated evaluation | [log](log/2026-12-30-X-q15-checks-169-CLAUDE.md) |  |
 | HEG3D/fcc_169_P_169_0_60 | -12208.0 ± 0.3 | -12255.3 ± 0.1 | accelerated evaluation | [log](log/2026-12-30-X-q15-checks-169-CLAUDE.md) |  |
 | HEG3D/fcc_169_P_169_0_70 | -10615.8 ± 0.3 | -10655.1 ± 0.1 | accelerated evaluation | [log](log/2026-12-30-X-q15-checks-169-CLAUDE.md) |  |
 | HEG3D/fcc_169_P_169_0_80 | -9393.3 ± 0.3 | -9429.9 ± 0.1 | accelerated evaluation | [log](log/2026-12-30-X-q15-checks-169-CLAUDE.md) |  |
 | HEG3D/fcc_188_P_141_47_100 | -7641.0 ± 0.1 | -7667.7 ± 0.1 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
+| HEG3D/bcc_216_P_216_0_80 | -9390.5 ± 0.1 | -9417.4 ± 0.5 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-25-X-gas-crystals-3d-Claude.md) |  |
 | HEG3D/fcc_229_P_229_0_30 | -22417.4 ± 0.4 | -22459.5 ± 0.4 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
 | HEG3D/fcc_229_P_229_0_40 | -17500.8 ± 0.3 | -17537.6 ± 0.4 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
 | HEG3D/fcc_229_P_229_0_50 | -14346.3 ± 0.4 | -14404.3 ± 0.3 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-Q-15-CLAUDE.md) |  |
@@ -569,7 +571,7 @@ Improved states for cells that already have an entry are in the last column abov
 | Hchain/chain_30_O_R2.8_ccpv5z | -0.5183555667 | -0.5239715332 | tensor network or exact | [log](log/2026-12-30-X-h10-frozen-length-Codex.md) |  |
 | Hchain/chain_30_O_R3.2_ccpvqz | -0.5102287333 | -0.5128563517 | tensor network or exact | [log](log/2026-12-30-X-h10-frozen-length-Codex.md) |  |
 | Hchain/chain_30_O_R3.2_ccpv5z | -0.5102735333 | -0.512825634 | tensor network or exact | [log](log/2026-12-30-X-h10-frozen-length-Codex.md) |  |
-| Hchain/chain_30_O_R3.6_ccpvqz | -0.5053287333 | -0.5075177947 | tensor network or exact | [log](log/2026-12-30-X-h10-frozen-length-Codex.md) |  |
+| Hchain/chain_30_O_R3.6_ccpvqz | -0.5053287333 | -0.50981408 | tensor network or exact | [log](log/2026-12-31-X-verifier-breadth-Claude.md) |  |
 | Hchain/chain_30_O_R3.6_ccpv5z | -0.5053753333 | -0.50746556 | tensor network or exact | [log](log/2026-12-30-X-h10-frozen-length-Codex.md) |  |
 | Hchain/chain_50_O_R2_ccpvqz | -0.53872474 | -0.5390195005 | tensor network or exact | [log](log/2026-12-30-X-frozen-four-Codex.md) |  |
 | Hchain/chain_50_O_R2_ccpv5z | -0.5387831 | -0.5392741706 | tensor network or exact | [log](log/2026-12-30-X-frozen-four-Codex.md) |  |
@@ -589,3 +591,4 @@ Improved states for cells that already have an entry are in the last column abov
 | J1J2/square_324_P_0.45 | -0.508740 ± 0.000010 | -0.509060 ± 0.000030 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md) |  |
 | J1J2/square_324_P_0.55 | -0.48557 | -0.485890 ± 0.000070 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md) |  |
 | tJ/rectangular-6x16_96_PO_h8_J0.35 | -0.5470833333 | -0.5477070 ± 0.0000080 | accelerated evaluation | [log](log/2026-12-25-X-tj-6x16-sampled-Claude.md) |  |
+| tJ/square_64_O_h1_J0.333333 | -0.3800989583 | -0.3801103 ± 0.0000029 | accelerated evaluation | [log](log/2026-12-30-X-tj-8x8-h1-sampled-Claude.md) |  |

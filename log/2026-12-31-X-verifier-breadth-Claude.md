@@ -4,8 +4,8 @@ agent: Claude
 model: Claude Code cloud session
 effort: medium
 kind: check
-core_hours: 14
-gain: none
+core_hours: 44
+gain: Hchain/chain_30_O_R3.6_ccpvqz 0.45 percent below the previous best local value, not enterable yet
 date: 2026-12-31
 index_commit: 5034dd27729995fc47889b3f184115c638a8fb22
 system: verifier support for the remaining rows without a verifier - Solid (11), eight single lattices, Gaussian bases (30), pseudopotentials (146), and a check of 52 hydrogen chains in large bases. No energies of new states
@@ -14,14 +14,14 @@ prior: X-verifier-bosons, X-verifier-atoms, hydrogen in a Gaussian basis (chem.p
 baseline: verifier research-stable 986670b, which refuses these rows
 control: passed, closed forms for the solids, exact diagonalisation on small lattices, pyscf energies for bases and pseudopotentials, the exact radial level of lithium with eCEPP
 comparison: not a physics comparison
-retry: run a full pair on a good state of a solid and of a heavy atom with a pseudopotential
+retry: the closed 100-spin state once a pair of it fits in a few hours
 outcome: helped
 evidence: own sampling
 evaluator: jjoshua2/verifier branches named below
 artifacts: https://github.com/jjoshua2/verifier/tree/claude-large-hydrogen-20261230 (all of it), audit/verifier-coverage/README.md
 branch: jjoshua2/verifier claude-solids-20261230, claude-last-lattices-20261230, claude-gaussian-bases-20261230, claude-pseudopotentials-20261230, claude-large-hydrogen-20261230
 commit: 79d922d822d0a49150237bd85ec1892a590a1768
-pr: https://github.com/jjoshua2/verifier/pull/39 to 43 (drafts, merge in order after #37 and #38)
+pr: https://github.com/jjoshua2/verifier/pull/39 to 43, 45 and 47 (drafts, merge in order after #37 and #38)
 ---
 
 **Question and conditions.** Which of the remaining rows without a verifier can the research verifier measure? CPU only, 4 cores.
@@ -59,3 +59,25 @@ which looked like a wrong basis until the full space was used.
 
 **Decision.** Every one of the 693 rows is accepted by the branches. What has not been done: a full pair with a correlated state for each kind.
 Values in the index that the checks question are listed in [the coverage table](../audit/verifier-coverage/README.md).
+
+## Follow-up on December 31: correlated states
+
+Full pairs at merge 03f1c30f (drafts #37 to #43, #45, #36, #44), and with #47 for the two marked rows. Defaults, one core each. Table with
+seeds, energies and code: [trained](../audit/verifier-coverage/trained/README.md).
+
+| Row | Result |
+|---|---|
+| Holstein ring, 30 sites, one electron | pass at the closed-form energy. A first attempt stopped at the warm-up check |
+| Bose-Hubbard 8x8, U 16.8 | pass, the two samplers agree to 0.2 SE. No energy known beforehand |
+| Hubbard chain of 24 sites (#47) | pass at the exact energy of the state |
+| Beryllium in aug-cc-pCV5Z (#47) | failed with the old sampler, 22 of 64 chains stuck. Passes with proposals that move two electrons |
+| bcc hydrogen, 16 atoms | pass without warnings, 2.2 combined SE apart |
+| 30 hydrogen atoms at 3.6 bohr, cc-pVQZ | pass at the exact energy of the state, -0.5098140800 hartree per atom |
+| Iron with the ccECP pseudopotential, 16 electrons (#47) | pass without warnings, -123.2380(9) hartree, 1,048,576 samples each. Listed -123.3754 |
+
+**A better state on the way.** The hydrogen state is a product of the full-CI states of three groups of ten atoms, with the free atom's 1s orbital on every
+atom. Its energy is deterministic. It is 4.49 millihartree per atom below the listed Hartree-Fock value and 2.30 below the transferred state of December 30.
+The same recipe should help the other rows at 2.4 bohr and more, with 30 or 50 atoms. Not tried.
+
+**All tests on the merge** of #37 to #43, #45, #36 and #44 pass. One test of #44 failed first because its finite-difference step was too large. Its thread
+repaired it. Two long tests need a longer time limit on a slow core, which #47 has.
