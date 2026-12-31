@@ -14,3 +14,5 @@ change: Sample robust trial directly and reweight to parent. Report parent minus
 gate: Gain above max of 0.03 and three larger chain or blocking errors in microHa/e, positive on both 16-chain replicates and both opposed starts and every chain deletion. Signed inverse ratio, D and sampled log R-hat below 1.01 full and both halves. Kinetic and start checks below 3 SE, no failed full diagnostics, x64 extremes pass. No pooling, adjustments or clipping
 budget: One fixed run, seeds 1363091-94 with 4 high and 4 low D per seed, mixed launch then 128 burn and 2048 production cycles of 10 drift, 2 plain and 8 swaps. 65536 logs, 16384 paired energies at stride 4. Four public 4-thread banks with checksum artifacts. Stop on failed parity or incomplete sample
 ---
+
+**2026-12-31 22:50 UTC.** All four banks started on [Actions](https://github.com/jjoshua2/open-problems/actions/runs/53049692834) at `dcf46d5b`. Preserve all four measurement and position archives. The local strict binary passed the fixed x64 fixtures. The acceptance test remains frozen.
