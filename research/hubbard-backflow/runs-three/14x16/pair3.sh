@@ -1,0 +1,3 @@
+# pair3.sh: full pair of the three-position sum on 14x16 on the research verifier. The same command goes on after a stop
+export JAX_PLATFORMS=cpu QMBL_BUILD_DIR=/home/claude/build OMP_NUM_THREADS=4; P=/home/claude/w14/P3; cd /home/claude/ri3-verifier
+/home/claude/vver/bin/python verify.py pair --instance-file $P/instance.json --state python:/home/claude/u12r-pair/research/hubbard-backflow/entry/wide/rbf_three_positions.py:build --params $P/state.npz --configs $P/configs.npz --host-chunk 65536 --seeds 1811327547 2219703017 --max-hours 40 --chunk-size 32768 --dir /home/claude/w14/pair3 >> /home/claude/w14/pair3.log 2>&1
