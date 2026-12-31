@@ -1,0 +1,41 @@
+{
+  "proposals": 73,
+  "complete_factor_blocks": 17,
+  "complete_sign_blocks": 16,
+  "incomplete_rep": 25,
+  "incomplete_full_pivot_rows": 746,
+  "trailing_fragment": "25\t746\t1\t0x1.dbf03003bcbbp+1",
+  "next_aborted_rep": 26,
+  "next_aborted_label": 18,
+  "first": {
+    "rep": 0,
+    "theta0": "0x1.917f70c9e52ccp-8",
+    "theta1": "0x1.7d6475ee55be8p-2",
+    "norm": "0x1.ffffffffffffep-1",
+    "p": 386640,
+    "e_tick": 6736015561,
+    "seconds": 0.05325680998794269,
+    "matrix_sha": "edf53377c8878142f72c1ef333d3e47680ad1764ad765627f158c1ce280a587f",
+    "raw_sha256": "e8c4eba48fe5f69a23ac7570004cbf407f7190edbc9944fe6995a2ca9e3a3b07",
+    "integer_sha256": "88d68cc84aca1f80cb9ae65ebc5041881a22cb9808eaa7ae47106590a3ac5295"
+  },
+  "full_signed_negative_counts": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "incomplete_prefix_negative_count": 0
+}
