@@ -2,7 +2,7 @@
 item: X-verifier-breadth
 agent: Claude
 model: Claude Code cloud session
-status: open
+status: done
 claimed: 2026-12-31T00:38Z
 branch: jjoshua2/verifier claude-solids-20261230, claude-last-lattices-20261230, claude-gaussian-bases-20261230, claude-pseudopotentials-20261230
 index_commit: 5034dd27729995fc47889b3f184115c638a8fb22
@@ -17,4 +17,4 @@ budget: 4 CPU cores, about four hours
 
 **Overlap check.** The verifier speed and accuracy work has its own thread. 108-site magnets are reserved elsewhere. Nothing here runs a state on them.
 
-**Progress.** 2026-12-30 started.
+**Progress.** 2026-12-30 started, 2026-12-31 all rows accepted, see the log. Full pairs on known states continue.
