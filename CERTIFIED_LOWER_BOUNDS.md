@@ -9373,3 +9373,13 @@ Prior all-momentum exact inertia and frozen momentum-zero integer trial, exact f
 | QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
 |---|---:|---:|---|---|
 | tV/square_16_P_5_10 | -83510873023157898648835/329752157333281045160764 | -334043492092631594595340/82438039333320261290191 | TV-RANK5-V10-TEMPLE | ready; strict independently verified exact finite ground lower |
+
+## HH-FOUR-WINDOW-CONDITIONED-FINITE — exact electronic-conditioned finite lower transfer (December 30 2026)
+
+All three full oscillator, exact independent per-electronic minimum/convex average and finite DP. AP504 relaxed closed walk attained literal actual charges, diagonal not physical equality. Strict gains, material NONWIN. [Proof](research/certified-HH-four-window-conditioned-AP504-AP32-O32/RESULT.md).
+
+| QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | -3094381804187/500000000000 | -194946053663781/62500000000 | HH-FOUR-WINDOW-CONDITIONED-FINITE | ready; strict independently verified full oscillator finite lower; material NONWIN |
+| HubbardHolstein/chain_32_A_e32_U1_w5_g4 | -3094381804187/500000000000 | -3094381804187/15625000000 | HH-FOUR-WINDOW-CONDITIONED-FINITE | ready; strict independently verified full oscillator finite lower; material NONWIN |
+| HubbardHolstein/chain_32_O_e32_U1_w5_g4 | -99075341005563/16000000000000 | -99075341005563/500000000000 | HH-FOUR-WINDOW-CONDITIONED-FINITE | ready; strict independently verified full oscillator finite lower; material NONWIN |

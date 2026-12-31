@@ -2,7 +2,7 @@
 item: X-HH-four-window-conditioned-AP504-AP32-O32
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T00:16Z
 branch: research-index
 index_commit: cceb921a41779fbd3767bfbca94e620d9ba96c81
@@ -15,3 +15,5 @@ gate: At least one actual row raw and outward gain≥.001t/site (AP504≥.504 to
 budget: 2CPU15min1.5GiB, initial host>=2.5GiB aggregate>=1GiB disk>=512MiB; exact int128/bigint ratios, integer ticks finite 504-window guard; measured first prefix DP ×2 remaining +120s proof reserve. No dropped fixed-charge constraint or fallback.
 ---
 Fresh actual cceb921a41779fbd3767bfbca94e620d9ba96c81 audit018a368d33922dd7262e88ca7b99d7c8a18668ed281892e896bbb58b9b20a65e clean, no exact overlapping claims or untouched/blind rows. Design40e29562e945bafcf17545622f7e7592c77efdc728bb870fb92db725ee46f3db independent PASS3372f76fe9e40a038e830b308baf3d331bb7a686c9c82caa78a23053786ed3e5. Report deterministic minimizer (not lex-global unless checked). No external edit or prior q change.
+
+Independent full exact PASS, all strict small lower improvements, material/stretch NONWIN. [Evidence](../research/certified-HH-four-window-conditioned-AP504-AP32-O32/RESULT.md). Stop fixed family; no new upper or publication.

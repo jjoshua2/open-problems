@@ -1,0 +1,21 @@
+local 4 0 1 all exact per-electronic minima/rows and witnesses match
+local 4 0 2 all exact per-electronic minima/rows and witnesses match
+local 4 0 3 all exact per-electronic minima/rows and witnesses match
+local 4 1 1 all exact per-electronic minima/rows and witnesses match
+local 4 1 2 all exact per-electronic minima/rows and witnesses match
+local 4 1 3 all exact per-electronic minima/rows and witnesses match
+local 4 2 2 all exact per-electronic minima/rows and witnesses match
+local 2 0 1 all exact per-electronic minima/rows and witnesses match
+local 2 1 1 all exact per-electronic minima/rows and witnesses match
+local 3 0 1 all exact per-electronic minima/rows and witnesses match
+local 3 0 2 all exact per-electronic minima/rows and witnesses match
+local 3 1 1 all exact per-electronic minima/rows and witnesses match
+local 3 1 2 all exact per-electronic minima/rows and witnesses match
+all340 exact symmetry costs and outward ticks match
+C504 cost and witness charges match; witness starts [0, 3, 0, 3] 3030
+C32 cost and witness charges match; witness starts [0, 3, 0, 3] 3030
+A32 cost and witness charges match; witness starts [0, 3, 0, 3] 0303
+O32 cost and witness charges match; witness starts [0, 3, 0, 3] 0303
+cycle control exact
+all three exact total/per-site values and raw/directed gains match
+all three literal source hashes, O/P covers and seam counts agree

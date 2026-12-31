@@ -1,0 +1,4 @@
+sha256sum -c DATA.sha256
+tar -xzf evidence.tar.gz
+sha256sum -c SHA256SUMS
+sha256sum -c PRELOCK
