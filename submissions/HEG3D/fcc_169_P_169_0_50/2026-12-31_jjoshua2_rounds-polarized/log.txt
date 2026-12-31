@@ -1,0 +1,26 @@
+Prepared by an AI system (Claude in Claude Code), not checked by a person.
+
+== own measurement (train/own.py), microhartree per electron ==
+{"energy": -14448.27314234501, "error": 0.15220803736068872, "spread": 13.532138425237457, "samples": 8192, "walkers": 256, "burn": 200, "moves": 10, "random": true, "plain": 1420, "first_half": -14448.235279613496, "second_half": -14448.311005076528, "lowest": -14750.332973543784, "highest": -14342.20846044729, "seconds": 1576.5713760852814}
+
+== op_verify.py logpsi-check ==
+{
+ "n": 32,
+ "max_abs_dlog_abs": 3.092281986027956e-11,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+
+== crowded starts (train/starts.py) ==
+ordinary log psi -866.5 +- 5.7, largest -844.7
+squeezed to 0.6 [(4, -1), (6, -1), (9, -11), (13, -25), (20, -84), (32, -199), (64, -701), (128, -2398), (169, -3871)]
+squeezed to 0.4 [(4, -11), (6, -24), (9, -57), (13, -142), (20, -395), (32, -1048), (64, -3443), (128, -8853), (169, -13466)]
+squeezed to 0.25 [(4, -24), (6, -45), (9, -109), (13, -256), (20, -624), (32, -1751), (64, -6704), (128, -20044), (169, -31409)]
+squeezed to 0.12 [(4, -32), (6, -82), (9, -205), (13, -427), (20, -1068), (32, -2832), (64, -11124), (128, -41407), (169, -68660)]
+40 moves: lowest log psi -66387, median -1190, highest -866
+160 moves: lowest log psi -27843, median -1027, highest -867
+640 moves: lowest log psi -1252, median -909, highest -853
+1280 moves: lowest log psi -1034, median -880, highest -856
+after 2000 moves: far below ordinary log psi 0 [] ; most neighbours within one rs 3 ; highest log psi seen -4.3 above the largest ordinary one ; energies: median -14446.9, ordinary -14448.3, lowest -14491.2, ordinary -14497.4
