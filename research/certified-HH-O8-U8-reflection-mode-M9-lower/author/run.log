@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/11ceae138d77/hh_reflection_M9_author/run.py", line 59, in <module>
+    assert aff>0
+           ^^^^^
+AssertionError
+
+real	0m0.444s
+user	0m0.510s
+sys	0m0.140s

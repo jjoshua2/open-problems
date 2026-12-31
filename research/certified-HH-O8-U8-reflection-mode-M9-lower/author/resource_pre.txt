@@ -1,0 +1,3 @@
+MemAvailable:    4232012 kB
+Filesystem       1B-blocks        Used  Available Use% Mounted on
+/dev/vdb       20957446144 15210827776 4656099328  77% /workspace/scratch/11ceae138d77

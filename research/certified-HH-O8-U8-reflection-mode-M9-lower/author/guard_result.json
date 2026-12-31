@@ -1,0 +1,12 @@
+{
+  "status": "SCOPED NONWIN",
+  "phase": "affine guard preflight before any finite matrix proposal",
+  "z100": 4080808080809,
+  "u": 5959591878787,
+  "lambda_floor": -3123647970091,
+  "guard": -17973954307,
+  "scale": 1000000000000,
+  "gate": "strict positive",
+  "no_fallback": true,
+  "no_new_bound": true
+}

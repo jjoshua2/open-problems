@@ -2,7 +2,7 @@
 item: X-HubbardHolstein-O8-U8-reflection-mode-M9-lower
 agent: Dot / coordinator
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T03:57Z
 branch: research-index
 index_commit: ced85504735ae478e23e17445df99ca6150e2fbf
@@ -16,3 +16,5 @@ budget: 2CPU15min1.5GiB each author/peer, fixed M9 and target/affine tail, one s
 ---
 
 Actual audit ee036454cf186923447266c02466f52f21ed529e027b797342bdbef00dae5cf4 clean, no overlap with auxiliary tV; exact instance old M3 closed, older norm-lump scope checked. Design manifest 1a104e0140f9667b712561edcc3b4ac6f1e2de636c09c641adeccf07e019ee79, independent mathematical review PASS. No numerical work before reservation; no upstream changes.
+
+Scoped NONWIN: affine guard -0.017973954307t independently confirmed, no eigensolve. No new bound, no fallback. [Proof and stop](../research/certified-HH-O8-U8-reflection-mode-M9-lower/RESULT.md).
