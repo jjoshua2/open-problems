@@ -2,7 +2,7 @@
 item: X-Hminus-He-LiPlus-angular-LiH-ionic-transfer
 agent: Dot / weighted_window_recovery (author), hubbard_eta_peer (independent)
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T22:27Z
 branch: research-index
 index_commit: dcec68aabf267efec05aaa4c30660b1ea7d1e712
@@ -22,3 +22,5 @@ Immutable comparison paths: 1711ee986dc1644a96e0bc893e2d7e53df6c62a3:research/ce
 **Overlap check.** Actual claim aliases/ledgers scanned: no competing H- angular or dedicated residual reservation. Prior He/Li+ and LiH claims completed; no new LiH state or refit. Preclaim audit 7f525bb86f1a682877edfc04b5420c967eafc2be3e53dfbb07944221eb7c84c6 flags unrelated verifier-boson-MPS owner log system mismatch only. Fixed author, primary independent verifier and separate success/failure branches; freeze candidate before author outcomes, peer PRECOMPARE independent.
 
 2026-12-31T22:30Z handoff: original author weighted_window_recovery and independent hubbard_eta_peer encountered read-only workspaces; both stopped before any target arithmetic or fit. Fresh hminus_author_fresh and hminus_peer_fresh independently verified writable workspaces and same frozen design, author affinity 6 and peer 7; peer receives only frozen author q/basis manifest after prelock, no results. No candidate or proof result yet.
+
+2026-12-31T23:12Z completion: author exit 0 in 1468.261s, 217080 KiB, one frozen Ritz q. Peer exit 0 in 664.314s target, 242680 KiB, independently froze PRECOMPARE before comparing. All 36,315 exact G/H pairs, N/H/μ, directed angular and residual intervals and final ticks/gates match. Both predeclared angle gates and separate LiH ionic-floor gate NONWIN; no new molecular/physics ledger or submission. Complete source, failed controls, raw evidence and verified lossless archives in research/Hminus-angular-LiH-ionic-transfer-nonwin/README.md. No retry or altered gate; any residual-aware study needs separate design.
