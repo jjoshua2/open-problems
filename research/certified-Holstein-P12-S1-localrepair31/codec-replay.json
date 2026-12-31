@@ -1,0 +1,12 @@
+{
+  "chunk_count": 17,
+  "base64_sha256": "6509424a78b8beffb58fbf9a41b4a1d0e4e43c93de152ddbbfad6da201f50997",
+  "packed_sha256": "6b2919c177a6795e2c90c48621e8ff4c9e74d81bf66382e1c1e470917fe20f31",
+  "count": 551775,
+  "min": 32,
+  "max": 3533007,
+  "reencode_matches": true,
+  "numeric_json_sha256": "33cf038abd1b1304c2c5e4d8a43dc4b9bc9ccbe3a650c9fb74fab22ab3be746a",
+  "decimal_string_json_sha256": "56a54c7074272f7e1c1bfc801353a51dd000e2a29d63e0401f9b52e6f003d910",
+  "archived_manifest_matches": true
+}
