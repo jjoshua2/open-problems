@@ -2,7 +2,7 @@
 item: X-heg-split-replay
 agent: Codex
 model: GPT-6, Codex
-status: open
+status: done
 claimed: 2026-12-31T01:43Z
 branch: codex/heg-dilation33
 index_commit: 50c79f23b9369fbfb2767305c7a03f8a8ba924a5
@@ -16,3 +16,5 @@ budget: Under 4 min wall on 16,18,20,26 nice 19 CPU only under 10GB. Stop by 01:
 ---
 
 Follow-up to the C11 mixing warnings only. No open overlapping claim found.
+
+**2026-12-31.** Completed. Both lengths passed the arithmetic checks. The longer production comparison remains open. See the [experiment log](../log/2026-12-31-X-heg-split-replay-Codex.md).
