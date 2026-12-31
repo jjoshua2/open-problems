@@ -1886,3 +1886,7 @@ The prior tV N8 defect inequality bounds every state orthogonal to rank2 checker
 ## Small complete signed momentum blocks plus inherited pole resolve a near-degenerate pair (December 31 UTC)
 
 For auxiliary tV N8, exact stabilizer-sign orbit completeness shrank 12870 physical configurations to 822/816 momentum coordinates. One fixed solve each plus full exact residual and inherited rank2 pole resolves tiny positive finite gap ~1.18859639e−7t, ground K0 and first excited Kππ. [Independent proof](research/certified-tV-P16-V10-N8-momentum-precision/RESULT.md). Do not infer degeneracy from low-level isolation or enlarged finite order weight. Transfer where exact count and symmetry-compatible trials establish a pole first; no new official row.
+
+## Decaying rational infinite-tail barrier can repair an affine sufficient-condition failure (December 31 UTC)
+
+For HH O8 U8 reflection norm-lump M9, at the same fixed target and asymptotic constant .5, a d_r=r/4−.5−4/(r+1) barrier proves strictly positive slack for every r≥100 using inherited λ5/λ6 chord, and every finite backward pivot passes. However six of269500 exact candidate rows are nonpositive, so no new physical lower. [Proof](research/certified-HH-O8-U8-reflection-M9-rational-tail/RESULT.md). Separate tail mathematical improvement from finite witness failure; never infer energy infeasibility from this failed certificate.

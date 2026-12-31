@@ -1,0 +1,38 @@
+--- ../hh_reflection_M9_author/run.py	2026-12-30 22:56:10.876387177 -0500
++++ run.py	2026-12-30 23:01:07.141423276 -0500
+@@ -1,4 +1,5 @@
+ import os, time, json, math, hashlib, resource
++from fractions import Fraction
+ from pathlib import Path
+ import numpy as np
+ from scipy.sparse import coo_matrix
+@@ -54,15 +55,24 @@
+             return (knots[a]*(b*S-u)+knots[b]*(u-a*S))//((b-a)*S)
+     return knots[8]
+ def v(z):return 8*S-ceil(z*500001000000,S)
+-z100=ceil(101*S*S,101*S//4-S//2)
+-aff=-E-8*S+lam(v(z100))+S//2
+-assert aff>0
+-d=100*S//4-S//2; tails=[]
++# Uniform rational analytic barrier; fixed d_r for all r >=100.
++theta=Fraction(500001,1000000)
++sl=Fraction(knots[6]-knots[5],S)
++eps=-Fraction(E,S)-8+Fraction(knots[6],S)+Fraction(1,2)+(2-4*theta)*sl
++Aconst=theta*sl
++assert 0<sl<Fraction(1,2) and eps>Fraction(1808977685,10**12)
++assert Fraction(101,20)>Fraction(1,2)+Fraction(4,102)
++assert 5*(2+Fraction(16,102))<11
++assert Aconst<Fraction(251,1000) and 4-11*Fraction(251,1000)==Fraction(1239,1000)
++d100=Fraction(100,4)-Fraction(1,2)-Fraction(4,101)
++d=d100.numerator*S//d100.denominator; tails=[]
++dump('analytic.json',dict(epsilon=str(eps),A=str(Aconst),d100_exact=str(d100),d100_floor=d,slack='epsilon+1.239/(r+1)>0 for all r>=100'))
++
+ for r in range(99,M,-1):
+     z=ceil((r+1)*S*S,d); u=v(z); d=r*S//4-E-8*S+lam(u)
+     tails.append([r,z,u,d]); assert d>0
+ z=ceil((M+1)*S*S,d)
+-dump('tail.json',dict(knots=knots,affine=aff,pivots=tails,z9=z))
++dump('tail.json',dict(knots=knots,rational_barrier='d_r=r/4−1/2−4/(r+1)',pivots=tails,z9=z))
+ ct=[(p,r) for p in range(M+1) for r in range(M+1-p)]; ci={x:i for i,x in enumerate(ct)}
+ assert len(ct)==K
+ n=4900*K; nums=np.arange(n,dtype=np.int32).reshape(4900,K)

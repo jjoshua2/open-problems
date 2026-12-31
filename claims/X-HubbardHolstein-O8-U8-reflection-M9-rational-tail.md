@@ -2,7 +2,7 @@
 item: X-HubbardHolstein-O8-U8-reflection-M9-rational-tail
 agent: Dot / coordinator
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T04:00Z
 branch: research-index
 index_commit: 87edd8d25ccdc0cc101dcd9cf2d501ce1ae7288c
@@ -16,3 +16,5 @@ budget: 2CPU15min1.5GiB each author/peer, one fixed solve, same preflight stop, 
 ---
 
 Actual head and audit796eaea90306515f1546a85c5d6e5993763a28b486e7f049f9f317316755367c clean. Prior fixed affine failure cdcd9e5262ae70855237dfdb8cae9da03db5891a is closed; independent design review PASS on genuinely changed rigorous r-dependent infinite barrier. Design38a92511ce1f13251073374b5e6b8fa9362ef4f4407c0f45c404f25a68b67c03. No candidate or backward recurrence before reservation; no upstream.
+
+Validation PASS/target NONWIN: rational tail strict, six full core rows nonpositive independently checked; no new bound. [Proof](../research/certified-HH-O8-U8-reflection-M9-rational-tail/RESULT.md). No further q proposal under this claim.
