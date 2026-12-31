@@ -1,0 +1,17 @@
+Hubbard/rectangular-4x12_48_P_21_8 FULL MATCH PASS PASS
+Hubbard/square_256_PA_107_8_t12_UV1V2 FULL MATCH PASS PASS
+Hubbard/square_1024_P_448_8_t12_-0.2 FULL MATCH PASS PASS
+Heisenberg/honeycomb-7x7_98_P FULL MATCH PASS NONWIN
+J1J2/square_100_P_0.2 FULL MATCH PASS NONWIN
+Holstein/chain_51_O_f25_w1_g2 FULL MATCH PASS PASS
+HubbardHolstein/chain_32_A_e32_U0.025_w0.5_g0.353553 FULL MATCH PASS PASS
+HubbardHolstein/chain_32_A_e32_U2_w5_g3.4641 FULL MATCH PASS PASS
+current lower Heisenberg/honeycomb-7x7_98_P -271429473/1250000 unchanged True
+current lower Holstein/chain_51_O_f25_w1_g2 -273467293/2500000 unchanged True
+current lower Hubbard/rectangular-4x12_48_P_21_8 -483531/12500 unchanged True
+current lower Hubbard/square_1024_P_448_8_t12_-0.2 -13030336/15625 unchanged True
+current lower Hubbard/square_256_PA_107_8_t12_UV1V2 3900896/15625 unchanged True
+current lower HubbardHolstein/chain_32_A_e32_U0.025_w0.5_g0.353553 -840687/15625 unchanged True
+current lower HubbardHolstein/chain_32_A_e32_U2_w5_g3.4641 -27281250000038891693049/195312500000000000000 unchanged True
+current lower J1J2/square_100_P_0.2 -74746050227/312500000 unchanged True
+PASS complete exact graph, placement, total, outward and L/gate comparisons; 8 coverage, 6 material; current index d539be6c02ef66d3dfe213876fc1148210e394ee

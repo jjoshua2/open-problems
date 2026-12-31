@@ -1,0 +1,387 @@
+{
+  "coverage": 8,
+  "localCAR": {
+    "D": "1/82",
+    "local_E": "-14/41",
+    "moves": 8,
+    "n0": "1",
+    "n1": "1",
+    "norm": "164/81",
+    "p01": "81/82",
+    "site-major-mutation": [
+      1,
+      1,
+      -1,
+      1
+    ]
+  },
+  "material": 6,
+  "results": {
+    "Heisenberg/honeycomb-7x7_98_P": {
+      "NN": 147,
+      "NNN": 294,
+      "candidate": "-147",
+      "control": "-147",
+      "coverage": true,
+      "details": {
+        "dimerCount": 49,
+        "localPauli": "-3",
+        "totalSz": 0
+      },
+      "gain_per_site": "0",
+      "lower": "-271429473/1250000",
+      "material": false,
+      "negativeNN": 0,
+      "negativeNNN": 0,
+      "outward": "-147"
+    },
+    "Holstein/chain_51_O_f25_w1_g2": {
+      "NN": 50,
+      "NNN": 0,
+      "candidate": "-100",
+      "control": "0",
+      "coverage": true,
+      "details": {
+        "D": 0,
+        "Dcontrol": 0,
+        "N_electrons": 25,
+        "alphas": [
+          "-2",
+          "0",
+          "-2",
+          "0",
+          "-2",
+          "0",
+          "-2",
+          "0",
+          "-2",
+          "0",
+          "-2",
+          "0",
+          "-2",
+          "0",
+          "-2",
+          "0",
+          "-2",
+          "0",
+          "-2",
+          "0",
+          "-2",
+          "0",
+          "-2",
+          "0",
+          "-2",
+          "0",
+          "-2",
+          "0",
+          "-2",
+          "0",
+          "-2",
+          "0",
+          "-2",
+          "0",
+          "-2",
+          "0",
+          "-2",
+          "0",
+          "-2",
+          "0",
+          "-2",
+          "0",
+          "-2",
+          "0",
+          "-2",
+          "0",
+          "-2",
+          "0",
+          "-2",
+          "0",
+          "0"
+        ],
+        "osc": "-100",
+        "source_hopping_vanishes": true
+      },
+      "gain_per_site": "100/51",
+      "lower": "-273467293/2500000",
+      "material": true,
+      "negativeNN": 0,
+      "negativeNNN": 0,
+      "outward": "-100"
+    },
+    "Hubbard/rectangular-4x12_48_P_21_8": {
+      "NN": 96,
+      "NNN": 96,
+      "candidate": "-294/41",
+      "control": "0",
+      "coverage": true,
+      "details": {
+        "activeDimerCount": 21,
+        "controlNNNdensity": 76,
+        "controlNNdensity": 79,
+        "dimerNNNdensity": "76",
+        "dimerNNdensity": "6457/82",
+        "globalPermutationSign": 1,
+        "localDouble": "1/82",
+        "localEnergy": "-14/41",
+        "localInternalDensity": "81/82",
+        "localNorm": "164/81",
+        "spinCounts": [
+          21,
+          21
+        ]
+      },
+      "gain_per_site": "49/328",
+      "lower": "-483531/12500",
+      "material": true,
+      "negativeNN": 0,
+      "negativeNNN": 0,
+      "outward": "-7170731707/1000000000"
+    },
+    "Hubbard/square_1024_P_448_8_t12_-0.2": {
+      "NN": 2048,
+      "NNN": 2048,
+      "candidate": "-6272/41",
+      "control": "0",
+      "coverage": true,
+      "details": {
+        "activeDimerCount": 448,
+        "controlNNNdensity": 1728,
+        "controlNNdensity": 1760,
+        "dimerNNNdensity": "1728",
+        "dimerNNdensity": "71936/41",
+        "globalPermutationSign": 1,
+        "localDouble": "1/82",
+        "localEnergy": "-14/41",
+        "localInternalDensity": "81/82",
+        "localNorm": "164/81",
+        "spinCounts": [
+          448,
+          448
+        ]
+      },
+      "gain_per_site": "49/328",
+      "lower": "-13030336/15625",
+      "material": true,
+      "negativeNN": 0,
+      "negativeNNN": 0,
+      "outward": "-38243902439/250000000"
+    },
+    "Hubbard/square_256_PA_107_8_t12_UV1V2": {
+      "NN": 512,
+      "NNN": 512,
+      "candidate": "46835/82",
+      "control": "609",
+      "coverage": true,
+      "details": {
+        "activeDimerCount": 107,
+        "controlNNNdensity": 396,
+        "controlNNdensity": 411,
+        "dimerNNNdensity": "396",
+        "dimerNNdensity": "33595/82",
+        "globalPermutationSign": -1,
+        "localDouble": "1/82",
+        "localEnergy": "-14/41",
+        "localInternalDensity": "81/82",
+        "localNorm": "164/81",
+        "spinCounts": [
+          107,
+          107
+        ]
+      },
+      "gain_per_site": "3103/20992",
+      "lower": "3900896/15625",
+      "material": true,
+      "negativeNN": 16,
+      "negativeNNN": 32,
+      "outward": "285579268293/500000000"
+    },
+    "HubbardHolstein/chain_32_A_e32_U0.025_w0.5_g0.353553": {
+      "NN": 32,
+      "NNN": 0,
+      "candidate": "-121874999999806420891649/7812500000000000000000",
+      "control": "-124999999999806420891649/15625000000000000000000",
+      "coverage": true,
+      "details": {
+        "D": 16,
+        "Dcontrol": 0,
+        "N_electrons": 32,
+        "alphas": [
+          "-353553390593/250000000000",
+          "0",
+          "-353553390593/250000000000",
+          "0",
+          "-353553390593/250000000000",
+          "0",
+          "-353553390593/250000000000",
+          "0",
+          "-353553390593/250000000000",
+          "0",
+          "-353553390593/250000000000",
+          "0",
+          "-353553390593/250000000000",
+          "0",
+          "-353553390593/250000000000",
+          "0",
+          "-353553390593/250000000000",
+          "0",
+          "-353553390593/250000000000",
+          "0",
+          "-353553390593/250000000000",
+          "0",
+          "-353553390593/250000000000",
+          "0",
+          "-353553390593/250000000000",
+          "0",
+          "-353553390593/250000000000",
+          "0",
+          "-353553390593/250000000000",
+          "0",
+          "-353553390593/250000000000",
+          "0"
+        ],
+        "osc": "-124999999999806420891649/7812500000000000000000",
+        "source_hopping_vanishes": true
+      },
+      "gain_per_site": "118749999999806420891649/500000000000000000000000",
+      "lower": "-840687/15625",
+      "material": true,
+      "negativeNN": 1,
+      "negativeNNN": 0,
+      "outward": "-15599999999/1000000000"
+    },
+    "HubbardHolstein/chain_32_A_e32_U2_w5_g3.4641": {
+      "NN": 32,
+      "NNN": 0,
+      "candidate": "-23750000000038891693049/195312500000000000000",
+      "control": "-30000000000038891693049/390625000000000000000",
+      "coverage": true,
+      "details": {
+        "D": 16,
+        "Dcontrol": 0,
+        "N_electrons": 32,
+        "alphas": [
+          "-173205080757/125000000000",
+          "0",
+          "-173205080757/125000000000",
+          "0",
+          "-173205080757/125000000000",
+          "0",
+          "-173205080757/125000000000",
+          "0",
+          "-173205080757/125000000000",
+          "0",
+          "-173205080757/125000000000",
+          "0",
+          "-173205080757/125000000000",
+          "0",
+          "-173205080757/125000000000",
+          "0",
+          "-173205080757/125000000000",
+          "0",
+          "-173205080757/125000000000",
+          "0",
+          "-173205080757/125000000000",
+          "0",
+          "-173205080757/125000000000",
+          "0",
+          "-173205080757/125000000000",
+          "0",
+          "-173205080757/125000000000",
+          "0",
+          "-173205080757/125000000000",
+          "0",
+          "-173205080757/125000000000",
+          "0"
+        ],
+        "osc": "-30000000000038891693049/195312500000000000000",
+        "source_hopping_vanishes": true
+      },
+      "gain_per_site": "17500000000038891693049/12500000000000000000000",
+      "lower": "-27281250000038891693049/195312500000000000000",
+      "material": true,
+      "negativeNN": 1,
+      "negativeNNN": 0,
+      "outward": "-608/5"
+    },
+    "J1J2/square_100_P_0.2": {
+      "NN": 200,
+      "NNN": 200,
+      "candidate": "-150",
+      "control": "-160",
+      "coverage": true,
+      "details": {
+        "dimerCount": 50,
+        "localPauli": "-3",
+        "totalSz": 0
+      },
+      "gain_per_site": "-1/10",
+      "lower": "-74746050227/312500000",
+      "material": false,
+      "negativeNN": 0,
+      "negativeNNN": 0,
+      "outward": "-150"
+    }
+  },
+  "source_hashes": {
+    "BEST_CERTIFIED_LOWER_BOUNDS.csv": {
+      "git": "1a704b33299d02c2b6d4504e82f57da5af5ef770",
+      "pin": "251e10cf01528225b3dc0cd6faa4fcadaeba7bd4",
+      "sha256": "299fd4ebef2f6b09148f7f6747c330e60fb1b0196c080427c1f2af185818bd8e"
+    },
+    "claims/X-rigorous-upper-coverage-wave-A.md": {
+      "git": "f9924529eb1f06292e2ce7b84a54352ec35de406",
+      "pin": "a94926f2178a58cb72b804c5199a72aa0d27eb82",
+      "sha256": "9cd0fcc94a8f3c68a27674ba7291319c41f1ba638fd5c75ad95758913ba86b3d"
+    },
+    "data/Heisenberg/honeycomb-7x7_98_P.json": {
+      "git": "3f75e0f3b05cb79db17517cc52791167b2625a22",
+      "pin": "f98923b811e2e8b76bb8ffd1bcebd13217828984",
+      "sha256": "5bdd81ec944486d25c504d7bf2fb7d79c3d923f54e6e971f6759864fe20d1a0b"
+    },
+    "data/Holstein/chain_51_O_f25_w1_g2.json": {
+      "git": "1a3ec33d343cc93770887b72cd28075f1bfe17a4",
+      "pin": "f98923b811e2e8b76bb8ffd1bcebd13217828984",
+      "sha256": "b2c339131682d674c74a0c9033535c17ad45ad3c5edf13f5ec02c54b0b7c94a0"
+    },
+    "data/Hubbard/rectangular-4x12_48_P_21_8.json": {
+      "git": "2a313da4ac12272d480dc5153e7820b9c15880ed",
+      "pin": "f98923b811e2e8b76bb8ffd1bcebd13217828984",
+      "sha256": "57561bde62402d74d80efd01396d0792cdc6da910b8b112fad872732d754d285"
+    },
+    "data/Hubbard/square_1024_P_448_8_t12_-0.2.json": {
+      "git": "3a694be627801171f72e7a2aae75cf69318b05f6",
+      "pin": "f98923b811e2e8b76bb8ffd1bcebd13217828984",
+      "sha256": "e90f40e0e157afa6d0ba1425eeec5f643ebbd0c4dd2bccc4aba774773ae07f71"
+    },
+    "data/Hubbard/square_256_PA_107_8_t12_UV1V2.json": {
+      "git": "4aa8e696e8a38f8e4ed28d0e0852dbd0768910cd",
+      "pin": "f98923b811e2e8b76bb8ffd1bcebd13217828984",
+      "sha256": "5f1e312085c6139cca7a5f991a7ead289383abbb4c7fcedb865f02e9c3347430"
+    },
+    "data/HubbardHolstein/chain_32_A_e32_U0.025_w0.5_g0.353553.json": {
+      "git": "f4969297cf9fc5524e0f0d0e4294e9bb8e71930e",
+      "pin": "f98923b811e2e8b76bb8ffd1bcebd13217828984",
+      "sha256": "60477ede909fe5e993defc4ee4e59eab4a143244ad8d6d6b4f3dbc56c824d167"
+    },
+    "data/HubbardHolstein/chain_32_A_e32_U2_w5_g3.4641.json": {
+      "git": "ca350d4cb3d8b4fadf137ec03389f45cee8c4741",
+      "pin": "f98923b811e2e8b76bb8ffd1bcebd13217828984",
+      "sha256": "d9bd7cec8f1e3bb7f2253f7c858922b0cf168152df87c515d34aadf36b67344e"
+    },
+    "data/J1J2/square_100_P_0.2.json": {
+      "git": "f281a2cef5936a295d12302c9437c1da330a7217",
+      "pin": "f98923b811e2e8b76bb8ffd1bcebd13217828984",
+      "sha256": "107fde87dca846179d019918e102ea2f9bea38936486f1e1184fc174f0136d2b"
+    },
+    "qrec_verify/hamiltonians.py": {
+      "git": "0966bfdfa8f6ec945618d6fc28017cb813680483",
+      "pin": "c2c1d668ee3b74ff1e59b1379c51ae5e0b640daa",
+      "sha256": "75ec8d9d029256dc4b89f70246cc73026bf7f0c78dc165eb2af4149faf4875d4"
+    },
+    "qrec_verify/instance.py": {
+      "git": "ff889a9c81239a716a782a79ce7d6b53fa37974c",
+      "pin": "c2c1d668ee3b74ff1e59b1379c51ae5e0b640daa",
+      "sha256": "2b2f4583450fcae1cf6c35cf933411550ea009a4a7de53b766cad823aecde667"
+    }
+  }
+}

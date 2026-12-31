@@ -3114,3 +3114,18 @@ Full physical oscillator Weyl overlaps, all 83 ordinary seams and AP wrap. Upper
 | Actual instance | Physical upper | Storage total upper | Certificate | Comparator | Proof |
 |---|---:|---:|---|---|---|
 | Holstein/chain_30_P_f1_w0.5_g0.994987 | -2.777270260661 t total/electron | -2.777270260661 | Exact fixed rank3 Rayleigh and full residual, rigorous lower -2.777270330498, unique FP32; independent 1475571 rows | previous exact upper -2.777270256437, decrease .000000004224t; not official record | [Independent proof](research/certified-Holstein-P30-g0994987-Temple-functional/RESULT.md) |
+
+## Wave A: eight exact fixed physical trial baseline uppers (December 31 UTC)
+
+Independently verified literal finite geometry/charge, exact native total, no postselection. Material gate separate from coverage; all eight newly evidenced baseline upper bounds, not precision or record.
+
+| Actual instance | Physical upper | Storage total upper | Certificate | Comparator | Proof |
+|---|---:|---:|---|---|---|---|
+| Heisenberg/honeycomb-7x7_98_P | -3/8 | -147 | Exact fixed physical trial full expectation; independent all terms | Fixed control -147 native total; material NONWIN; baseline not record | [Proof](research/certified-upper-coverage-wave-A/RESULT.md) |
+| Holstein/chain_51_O_f25_w1_g2 | -100 | -100 | Exact fixed physical trial full expectation; independent all terms | Fixed control 0 native total; material PASS; baseline not record | [Proof](research/certified-upper-coverage-wave-A/RESULT.md) |
+| Hubbard/rectangular-4x12_48_P_21_8 | -7170731707/48000000000 | -7170731707/1000000000 | Exact fixed physical trial full expectation; independent all terms | Fixed control 0 native total; material PASS; baseline not record | [Proof](research/certified-upper-coverage-wave-A/RESULT.md) |
+| Hubbard/square_1024_P_448_8_t12_-0.2 | -38243902439/256000000000 | -38243902439/250000000 | Exact fixed physical trial full expectation; independent all terms | Fixed control 0 native total; material PASS; baseline not record | [Proof](research/certified-upper-coverage-wave-A/RESULT.md) |
+| Hubbard/square_256_PA_107_8_t12_UV1V2 | 285579268293/128000000000 | 285579268293/500000000 | Exact fixed physical trial full expectation; independent all terms | Fixed control 609 native total; material PASS; baseline not record | [Proof](research/certified-upper-coverage-wave-A/RESULT.md) |
+| HubbardHolstein/chain_32_A_e32_U0.025_w0.5_g0.353553 | -15599999999/32000000000 | -15599999999/1000000000 | Exact fixed physical trial full expectation; independent all terms | Fixed control -124999999999806420891649/15625000000000000000000 native total; material PASS; baseline not record | [Proof](research/certified-upper-coverage-wave-A/RESULT.md) |
+| HubbardHolstein/chain_32_A_e32_U2_w5_g3.4641 | -19/5 | -608/5 | Exact fixed physical trial full expectation; independent all terms | Fixed control -30000000000038891693049/390625000000000000000 native total; material PASS; baseline not record | [Proof](research/certified-upper-coverage-wave-A/RESULT.md) |
+| J1J2/square_100_P_0.2 | -3/8 | -150 | Exact fixed physical trial full expectation; independent all terms | Fixed control -160 native total; material NONWIN; baseline not record | [Proof](research/certified-upper-coverage-wave-A/RESULT.md) |

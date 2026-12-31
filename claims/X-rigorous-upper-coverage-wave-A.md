@@ -2,7 +2,7 @@
 item: X-rigorous-upper-coverage-wave-A
 agent: Dot / hh_hierarchical_author
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T15:03Z
 branch: research-index
 index_commit: 684ea7d64d0cf7d38678c648d6bc690b20116d41
@@ -16,3 +16,5 @@ budget: 1CPU10min512MiB author and independent replay each; fail closed on liter
 ---
 
 Frozen design SHA64d5ffe82dd6b8533555ccec4321670e12367808273795eb2cb45dcd0fd2e6a8 manifest e40654dd73a32646bbb7e6a137037978a087f0a510aa03f60ba26363f95a002d. Independent prospective math/source PASS after deterministic lock. Active plain PA256 filling claim excludes UV suffix; J1J2 honeycomb claim differs from Heisenberg J2=0, closed prior Heisenberg VMC. Other matching exact claims closed. All six still-held blind rows excluded. No official leaderboard or inferred phase, no candidate arithmetic before reservation.
+
+Independent full coverage PASS 8/8, material 6/8; two spin NONWIN retained. [Proof](../research/certified-upper-coverage-wave-A/RESULT.md). No postselection or official record claim.
