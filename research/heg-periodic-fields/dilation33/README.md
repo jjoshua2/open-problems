@@ -1,5 +1,7 @@
 # Polarized fluid and floating crystal at radius 33
 
+**Follow-up.** [Sharing the final amplitude coefficients across sizes](share.md) lowered energy in all four trials on two held-out banks. This small paired improvement leaves the phase comparison below unchanged.
+
 **At 64 electrons the crystal wins. At 128 the ordering is unresolved.** These are fresh variational Monte Carlo estimates for triangular tori with all spins up. Use the two final twists with equal mass. Energies, kinetic terms and changes are in µHa per electron. A positive gap means the fluid is higher. These cells have no QMBL row.
 
 ## Direct measurements after matched refitting
