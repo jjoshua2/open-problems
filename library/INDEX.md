@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-166 papers and other teams' entries, 233 formulas, 180 pieces of code, 73 ideas.
+166 papers and other teams' entries, 234 formulas, 181 pieces of code, 73 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -31,6 +31,7 @@ How to add an entry: [README.md](README.md).
 | [Subtract the reference gradient when transporting a scalar amplitude in density](formulas/anchored-density-response.md) | ours | derived | HEG2D | Q-06 |
 | [Anderson impurity Hamiltonian with Kanamori interaction, as the verifier builds it](formulas/anderson-impurity-kanamori.md) | standard | checked | Impurity | E-141, E-142, E-143, E-176 |
 | [A symmetric kinetic estimator for two states whose nodes can differ](formulas/angle-energy-partition.md) | ours | derived | HEG2D |  |
+| [Midpoint test for transferring angular amplitudes](formulas/angular-amplitude-midpoint.md) | ours | derived | HEG2D | Q-06 |
 | [Three-electron angular features S(m,w) in 2D, and their spin split](formulas/angular-neighbor-features-2d.md) | ours | mismatch | HEG2D | V-067, V-069, V-071, F-130, E-092, E-094 |
 | [Separate radial and crystal-axis changes in finite-cell Bragg power](formulas/annular-star-alignment.md) | ours | derived | HEG2D | Q-06 |
 | [A radial extension with zero value and slope at contact](formulas/annular-tie.md) | ours | derived | HEG2D |  |
@@ -709,6 +710,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [sc7 polarized SJB capped crowding state (rs20/rs100)](code/sc7-polarized-sjb-capped-crowding.md) | wavefunction | Muse Spark 1.3, Muse | Apache-2.0 | HEG3D |
 | [scidis-discoveries: Lanczos-step states for t-J and Hubbard](code/scidis-discoveries.md) | wavefunction | O. Spjeldnas (scidis) | MIT (stated in the pull requests; the repository page could not be opened) | tJ, Hubbard, J1J2, Hchain, Heisenberg |
 | [Frozen angular selection, direct transfer and scaled-energy forecast](code/selected-window-transfer.md) | wavefunction | Codex | Apache-2.0 | HEG2D |
+| [Transfer a locked angular update between electron counts](code/shared-angular-update.md) | analysis | Codex | Apache-2.0 | HEG2D |
 | [Forward derivatives through a shifted polarized Slater matrix](code/shifted-slater-traces.md) | evaluator | Codex | Apache-2.0 | HEG2D |
 | [Two-stratum comparisons of signed crystal energies and paired winding costs](code/signed-crystal-comparisons.md) | analysis | Codex | Apache-2.0 | HEG2D |
 | [Total-spin-zero projection by angular quadrature, with checks](code/singlet-projection.md) | analysis | ChatGPT Codex | Apache-2.0 | HEG2D, HEG3D |
