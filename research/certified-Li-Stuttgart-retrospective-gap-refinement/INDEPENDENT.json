@@ -1,0 +1,33 @@
+{
+  "scope": "retrospective exact endpoint substitution only",
+  "rows": [
+    {
+      "level": "P1",
+      "lower": ".067419700867",
+      "upper": ".067420815688",
+      "pass_exact": true
+    },
+    {
+      "level": "S2",
+      "lower": ".122295700867",
+      "upper": ".122296701133",
+      "pass_exact": true
+    },
+    {
+      "level": "P2",
+      "lower": ".139265700867",
+      "upper": ".139268701133",
+      "pass_exact": true
+    },
+    {
+      "level": "D1",
+      "lower": ".140480700867",
+      "upper": ".140481392547",
+      "pass_exact": true
+    }
+  ],
+  "ionization": [
+    ".196036700867",
+    ".196036701133"
+  ]
+}

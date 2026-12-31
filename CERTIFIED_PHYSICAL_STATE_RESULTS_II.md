@@ -1644,3 +1644,7 @@ Exact full oscillator Mz2 positivity and tail, fixed pure triplet comparison: S>
 ## Actual HH O8 U8: finite half-filled grand-canonical plateau (December 31 UTC)
 
 All fixed charge electronic floors from full oscillator square, exact signed PH, independent 9705 positive rows. Every ground charge N8 throughout closed μ/t∈[1.5,2.5], competing margin≥.554803442881t; adjacent charge gap lower≥2.109606885762t. No exact endpoints, uniqueness, bulk phase or new energy score. [Proof](research/certified-HH-O8-charge-plateau/RESULT.md).
+
+## Li Stuttgart scalar valence model: refined gap intervals (retrospective December 31 UTC)
+
+Reused independently proved ground interval [−.196036701133,−.196036700867] Ha and separately certified excited states: first P gap [.067419700867,.067420815688], second S [.122295700867,.122296701133], second P [.139265700867,.139268701133], first D [.140480700867,.140481392547] Ha. Removal to continuum threshold0 [.196036700867,.196036701133] Ha. Independent exact endpoint subtraction; no new eigensolve, state identity, all-electron/experimental result or energy record. [Proof and sources](research/certified-Li-Stuttgart-retrospective-gap-refinement/RESULT.md).
