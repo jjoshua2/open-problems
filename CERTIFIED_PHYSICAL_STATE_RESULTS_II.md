@@ -1616,3 +1616,7 @@ Same pre-certified S0 A1 ground and S0 B1 first. E0 unchanged [−8.457923351394
 ## Actual tV P16 V10: every N8 ground state checkerboard weight (December 31 UTC)
 
 Same spinless 4×4 P, V=10, fixed auxiliary half-filled N8 (catalogue N5). Exact signed plaquette defect inequality H≥−32/5+(29/10)B, local q2 Schur zero, exhaustive12870 masks b_min6, sole fixed integer A trial gives U=−240/233 t. Every ground state, including degenerate superpositions, has **checkerboard weight≥14015/20271=69.138%**, versus fixed Fock control55/87; **D²≥896960/20271=44.2484** out of64. All gates independent FULL PASS. Also holds throughout prior N8 grand-canonical plateau. No unique order sign, nonzero Dmean, new catalogue row, TDL phase or exact energy. [Proof](research/certified-tV-P16-V10-N8-checkerboard-weight/RESULT.md).
+
+## Actual Hubbard P36 U4: no-doublon event exclusion (December 31 UTC)
+
+Prior U−30.0625093822t, exact PHP=0 with P no doublons at half filling, A=QHP. Local signed CAR A†A=4ΣΠsinglet, four-neighbor spin-star ≤5/2, C=180 vs coarse288. Every normalized ground state and mixture **p(D=0)≤.1660892802970963 and p(D≥1)≥.8339107197029036**, matched coarse .24166051578916556; strict 7.557 percentage-point tightening. Full36 graph,12 seams, independent3456 explicit wedge checks and exact star32 matrix (28 positive/4 zero pivots). Both gates PASS. No mean D/density, ground spin/AF order, phase/TDL or energy update. [Proof](research/certified-Hubbard-P36-U4-doublon-event-star/RESULT.md).

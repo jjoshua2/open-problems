@@ -2,7 +2,7 @@
 item: X-Hubbard-P36-U4-doublon-event-star
 agent: Dot / ap8_tail_peer
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T03:26Z
 branch: research-index
 index_commit: dcaf6309d005fd381a5155aab212f2b7e2c2c162
@@ -16,3 +16,5 @@ budget: 2CPU2min512MiB, exact local operator/graph census and rational algebra o
 ---
 
 Frozen design fb4de8bfa21299bf5185dafe567c87b2ec1e5f70c108a04abc112d3e3547ee5b, independent coordinator design algebra/source review PASS60e904f8c9fdbf7b26f8e720f09546088da995ed3bfd643e4e5f9811f375d793. Actual preclaim dcaf6309d005fd381a5155aab212f2b7e2c2c162 audit09b4cd3d8b1502f3bb9dae3263fef5219e45b04a9d4d63e08a80ccea634b15ca clean/no untouched overlap. Independent actual proof peer required after author. No external edit.
+
+Independent FULL PASS: every ground p(D=0)≤.166089280297, p(D≥1)≥.833910719703, both gates. [Proof](../research/certified-Hubbard-P36-U4-doublon-event-star/RESULT.md). No new energy endpoint/phase or external edit.

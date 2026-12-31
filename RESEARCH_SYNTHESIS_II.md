@@ -1862,3 +1862,7 @@ For tV P16 V10, a local signed PSD inequality H≥L+κB with diagonal defect cou
 ## Fixed-gauge cylindrical finite-cover transfer (December 31 UTC)
 
 TFIsing P36 h3: reuse exact optimized 4×4 local gauges, combine six x translates in a 6×4 cylinder, then six y translates to prove exact physical cover12q0 H, full 24-spin symmetry orbit certificate. Lower improved .13479163 total, with sole fixed positive-source iterate and exact row check. [Independent proof](research/certified-TFIsing-P36-h3-cylinder-lower/RESULT.md). Shows a scalable intermediate local support can tighten full36 lower without refitting smaller gauge weights. Geometry must be checked before run; initial invalid 6×4 with two y placements was rejected and corrected. Local Rayleigh is not full-system variational upper. No TDL or physical-phase inference.
+
+## Projected eigen-equation converts existing energy upper into event probability (December 31 UTC)
+
+Hubbard P36 U4: PHP=0 for no doublon at half filling and E Pψ=A†Qψ, giving p0≤||A||²/(U²+||A||²) from any valid negative U. Exact local singlet operator and spin-star constraint reduce ||A||² upper288→180, p0 floor complement≥83.39% for all grounds. [Independent proof](research/certified-Hubbard-P36-U4-doublon-event-star/RESULT.md). No eigengap, large occupation census or further trial optimization needed, but only bounds a global occupancy event; not average density, ground spin or thermodynamic phase. Generalizations must verify PHP and disjoint defect range, not assume arbitrary projection.
