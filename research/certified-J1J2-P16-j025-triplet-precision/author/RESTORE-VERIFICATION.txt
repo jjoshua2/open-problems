@@ -1,0 +1,1 @@
+All manifests, 67 archived raw Git-blob and SHA-256 receipts, 39 result receipts, exact full trial bytes and moment proof restored; no numerical replay.

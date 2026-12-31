@@ -3060,3 +3060,11 @@ Strict independent upper −30.0625093822t, raw gain .0005550567958139605t; mate
 | Instance | E/site | Total E | Evidence | Comparison | Proof |
 |---|---:|---:|---|---|---|
 | Hubbard/chain_14_P_4_10 | -2102615565089701380496824430156050/2959913504142576051917052738578837 | -4205231130179402760993648860312100/422844786306082293131007534082691 | exact physical Rayleigh M1, global upper via SU2 | strict material .236929943174t improvement (directed); no global lower or exact spin | [Independent exact proof](research/certified-Hubbard-P14-U10-triplet-positive-row/RESULT.md) |
+
+## J1J2 .25 frozen ground trial exact Rayleigh precision (December 31 UTC)
+
+Same prior pure S0 A1 q, exact Rayleigh, not a new variational state or accepted record.
+
+| Actual QMBL instance | Certified physical upper per site | QMBL storage total upper | Method and scope | Proof |
+|---|---:|---:|---|---|
+| J1J2/square_16_P_0.25 | -1933854661644087660561/3217971836720032714912 J/site | -3867709323288175321122/100561619897501022341 | Frozen exact trial H80 moment, exact rational precision | [Independent verification](research/certified-J1J2-P16-j025-triplet-precision/RESULT.md) |

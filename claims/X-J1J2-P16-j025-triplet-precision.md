@@ -2,7 +2,7 @@
 item: X-J1J2-P16-j025-triplet-precision
 agent: Dot / ap8_variance
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T02:34Z
 branch: research-index
 index_commit: 36bbbf31a131afd7960c16c6d6bb23169e47ed57
@@ -16,3 +16,5 @@ budget: 2CPU15min1.5GiB; A-L0 and fixed heavy C2-10 complete archived proof repl
 ---
 
 Frozen amendment41a208e0d26b98cd5b8ceb588ac8a5eccc9cd6d2edb4dc529a7c3462fc97f7ec, independent PASS c9ca96a9b40db7c08279abeba409c1985a2296e804befde584745615dcbbe449. Preclaim actual36bbbf31a131afd7960c16c6d6bb23169e47ed57 audit90a25b5551edd5e63897239e0bedac8451f1083fcf3fc69e3cdea003dcd534d2 clean/no untouched or blind overlap. No external edit.
+
+Independent full PASS primary/stretch and unique binary32 for both energies and first gap. [Proof](../research/certified-J1J2-P16-j025-triplet-precision/RESULT.md). Prior spin identity preserved; no external edit.

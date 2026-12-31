@@ -1,0 +1,89 @@
+node:assert:152
+  throw new AssertionError(obj);
+  ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+... Skipped lines
+
+  {
+    cut: -9626,
+    f: 0,
+    id: 'A-L0',
+    k: 0,
+...
+    ],
++   star: undefined
+  }
+
+    at check (/workspace/scratch/11ceae138d77/j025_triplet_precision_peer/replay.js:11:29)
+    at Object.<anonymous> (/workspace/scratch/11ceae138d77/j025_triplet_precision_peer/replay.js:18:13)
+    at Module._compile (node:internal/modules/cjs/loader:1941:14)
+    at Object..js (node:internal/modules/cjs/loader:2072:10)
+    at Module.load (node:internal/modules/cjs/loader:1663:32)
+    at Module._load (node:internal/modules/cjs/loader:1453:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: {
+    id: 'A-L0',
+    k: 0,
+    f: 0,
+    r: 0,
+    n: 107,
+    m: 107,
+    cut: -9626,
+    star: undefined,
+    lift: 0,
+    rows: [
+      {
+        F: 64,
+        max: 299392,
+        entries: 5778,
+        min: '-783521',
+        unweighted: false,
+        weighted: {
+          pass: true,
+          min: '26805',
+          maxQ: '1751060',
+          updates: 20,
+          sweeps: 5
+        },
+        pass: true
+      }
+    ]
+  },
+  expected: {
+    id: 'A-L0',
+    k: 0,
+    f: 0,
+    r: 0,
+    n: 107,
+    m: 107,
+    cut: -9626,
+    lift: 0,
+    rows: [
+      {
+        F: 64,
+        max: 299392,
+        entries: 5778,
+        min: '-783521',
+        unweighted: false,
+        weighted: {
+          pass: true,
+          min: '26805',
+          maxQ: '1751060',
+          updates: 20,
+          sweeps: 5
+        },
+        pass: true
+      }
+    ]
+  },
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.24.0

@@ -1,0 +1,1019 @@
+[
+  {
+    "id": "A-L0",
+    "k": 0,
+    "f": 0,
+    "r": 0,
+    "n": 107,
+    "m": 107,
+    "cut": -9626,
+    "lift": 0,
+    "rows": [
+      {
+        "F": 64,
+        "max": 299392,
+        "entries": 5778,
+        "min": "-783521",
+        "unweighted": false,
+        "weighted": {
+          "pass": true,
+          "min": "26805",
+          "maxQ": "1751060",
+          "updates": 20,
+          "sweeps": 5
+        },
+        "pass": true
+      }
+    ]
+  },
+  {
+    "id": "C2-10",
+    "k": 1,
+    "f": 1,
+    "r": 0,
+    "n": 230,
+    "m": 460,
+    "cut": -8978,
+    "star": 4,
+    "lift": 0,
+    "rows": [
+      {
+        "F": 256,
+        "max": 604202,
+        "entries": 106030,
+        "min": "-24690720",
+        "unweighted": false,
+        "weighted": {
+          "pass": true,
+          "min": "222038",
+          "maxQ": "3188533",
+          "updates": 80,
+          "sweeps": 5
+        },
+        "pass": true
+      }
+    ]
+  },
+  {
+    "id": "A-C2",
+    "k": 0,
+    "f": 0,
+    "r": 0,
+    "n": 107,
+    "m": 107,
+    "cut": -8978,
+    "lift": 1,
+    "rows": [
+      {
+        "F": 64,
+        "max": 290004,
+        "entries": 5778,
+        "min": "-3929955",
+        "unweighted": false,
+        "weighted": {
+          "pass": true,
+          "min": "10843",
+          "maxQ": "17305019",
+          "updates": 126,
+          "sweeps": 8
+        },
+        "pass": true
+      }
+    ]
+  },
+  {
+    "id": "T-C2",
+    "k": 10,
+    "f": 1,
+    "r": 0,
+    "n": 133,
+    "m": 133,
+    "cut": -8978,
+    "star": 1,
+    "lift": 1,
+    "rows": [
+      {
+        "F": 64,
+        "max": 212051,
+        "entries": 8911,
+        "min": "-4091694",
+        "unweighted": false,
+        "weighted": {
+          "pass": true,
+          "min": "14386",
+          "maxQ": "17705307",
+          "updates": 211,
+          "sweeps": 9
+        },
+        "pass": true
+      }
+    ]
+  },
+  {
+    "id": "T-L1",
+    "k": 10,
+    "f": 1,
+    "r": 0,
+    "n": 133,
+    "m": 133,
+    "cut": -8999,
+    "star": 1,
+    "lift": 0,
+    "rows": [
+      {
+        "F": 64,
+        "max": 212259,
+        "entries": 8911,
+        "min": "-2242949",
+        "unweighted": false,
+        "weighted": {
+          "pass": true,
+          "min": "102000",
+          "maxQ": "3206970",
+          "updates": 40,
+          "sweeps": 6
+        },
+        "pass": true
+      }
+    ]
+  },
+  {
+    "id": "B-C2",
+    "k": 0,
+    "f": 0,
+    "r": 4,
+    "n": 92,
+    "m": 92,
+    "cut": -8978,
+    "lift": 0,
+    "rows": [
+      {
+        "F": 64,
+        "max": 284669,
+        "entries": 4278,
+        "min": "-284260",
+        "unweighted": false,
+        "weighted": {
+          "pass": true,
+          "min": "374536",
+          "maxQ": "1397150",
+          "updates": 4,
+          "sweeps": 3
+        },
+        "pass": true
+      }
+    ]
+  },
+  {
+    "id": "C2-1",
+    "k": 0,
+    "f": 0,
+    "r": 1,
+    "n": 75,
+    "m": 75,
+    "cut": -8978,
+    "star": 1,
+    "lift": 0,
+    "rows": [
+      {
+        "F": 64,
+        "max": 212084,
+        "entries": 2850,
+        "min": "1291217",
+        "unweighted": true,
+        "weighted": null,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "id": "C2-2",
+    "k": 0,
+    "f": 0,
+    "r": 2,
+    "n": 75,
+    "m": 75,
+    "cut": -8978,
+    "star": 1,
+    "lift": 0,
+    "rows": [
+      {
+        "F": 64,
+        "max": 212027,
+        "entries": 2850,
+        "min": "1512345",
+        "unweighted": true,
+        "weighted": null,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "id": "C2-3",
+    "k": 0,
+    "f": 0,
+    "r": 3,
+    "n": 92,
+    "m": 92,
+    "cut": -8978,
+    "star": 1,
+    "lift": 0,
+    "rows": [
+      {
+        "F": 64,
+        "max": 212052,
+        "entries": 4278,
+        "min": "-1094782",
+        "unweighted": false,
+        "weighted": {
+          "pass": true,
+          "min": "664530",
+          "maxQ": "2006954",
+          "updates": 5,
+          "sweeps": 4
+        },
+        "pass": true
+      }
+    ]
+  },
+  {
+    "id": "C2-4",
+    "k": 0,
+    "f": 1,
+    "r": 0,
+    "n": 84,
+    "m": 84,
+    "cut": -8978,
+    "star": 1,
+    "lift": 0,
+    "rows": [
+      {
+        "F": 64,
+        "max": 212084,
+        "entries": 3570,
+        "min": "1225784",
+        "unweighted": true,
+        "weighted": null,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "id": "C2-5",
+    "k": 0,
+    "f": 1,
+    "r": 1,
+    "n": 108,
+    "m": 108,
+    "cut": -8978,
+    "star": 1,
+    "lift": 0,
+    "rows": [
+      {
+        "F": 64,
+        "max": 212052,
+        "entries": 5886,
+        "min": "-1429877",
+        "unweighted": false,
+        "weighted": {
+          "pass": true,
+          "min": "441999",
+          "maxQ": "1685598",
+          "updates": 8,
+          "sweeps": 4
+        },
+        "pass": true
+      }
+    ]
+  },
+  {
+    "id": "C2-6",
+    "k": 0,
+    "f": 1,
+    "r": 2,
+    "n": 108,
+    "m": 108,
+    "cut": -8978,
+    "star": 1,
+    "lift": 0,
+    "rows": [
+      {
+        "F": 64,
+        "max": 211989,
+        "entries": 5886,
+        "min": "-804844",
+        "unweighted": false,
+        "weighted": {
+          "pass": true,
+          "min": "1164998",
+          "maxQ": "1383514",
+          "updates": 1,
+          "sweeps": 2
+        },
+        "pass": true
+      }
+    ]
+  },
+  {
+    "id": "C2-7",
+    "k": 0,
+    "f": 1,
+    "r": 3,
+    "n": 81,
+    "m": 81,
+    "cut": -8978,
+    "star": 1,
+    "lift": 0,
+    "rows": [
+      {
+        "F": 64,
+        "max": 212084,
+        "entries": 3321,
+        "min": "1045113",
+        "unweighted": true,
+        "weighted": null,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "id": "C2-8",
+    "k": 1,
+    "f": 0,
+    "r": 0,
+    "n": 206,
+    "m": 412,
+    "cut": -8978,
+    "star": 4,
+    "lift": 0,
+    "rows": [
+      {
+        "F": 256,
+        "max": 604199,
+        "entries": 85078,
+        "min": "-26277817",
+        "unweighted": false,
+        "weighted": {
+          "pass": true,
+          "min": "12564252",
+          "maxQ": "2554621",
+          "updates": 4,
+          "sweeps": 3
+        },
+        "pass": true
+      }
+    ]
+  },
+  {
+    "id": "C2-9",
+    "k": 1,
+    "f": 0,
+    "r": 1,
+    "n": 186,
+    "m": 372,
+    "cut": -8978,
+    "star": 4,
+    "lift": 0,
+    "rows": [
+      {
+        "F": 256,
+        "max": 606737,
+        "entries": 69378,
+        "min": "-6886288",
+        "unweighted": false,
+        "weighted": {
+          "pass": true,
+          "min": "19638962",
+          "maxQ": "1205302",
+          "updates": 1,
+          "sweeps": 2
+        },
+        "pass": true
+      }
+    ]
+  },
+  {
+    "id": "C2-11",
+    "k": 1,
+    "f": 1,
+    "r": 1,
+    "n": 178,
+    "m": 356,
+    "cut": -8978,
+    "star": 4,
+    "lift": 0,
+    "rows": [
+      {
+        "F": 256,
+        "max": 606730,
+        "entries": 63546,
+        "min": "-2814688",
+        "unweighted": false,
+        "weighted": {
+          "pass": true,
+          "min": "31628812",
+          "maxQ": "1083902",
+          "updates": 1,
+          "sweeps": 2
+        },
+        "pass": true
+      }
+    ]
+  },
+  {
+    "id": "C2-12",
+    "k": 2,
+    "f": 0,
+    "r": 0,
+    "n": 131,
+    "m": 131,
+    "cut": -8978,
+    "star": 2,
+    "lift": 0,
+    "rows": [
+      {
+        "F": 64,
+        "max": 211994,
+        "entries": 8646,
+        "min": "-2224189",
+        "unweighted": false,
+        "weighted": {
+          "pass": true,
+          "min": "130028",
+          "maxQ": "3152457",
+          "updates": 46,
+          "sweeps": 6
+        },
+        "pass": true
+      }
+    ]
+  },
+  {
+    "id": "C2-13",
+    "k": 2,
+    "f": 0,
+    "r": 1,
+    "n": 132,
+    "m": 132,
+    "cut": -8978,
+    "star": 2,
+    "lift": 0,
+    "rows": [
+      {
+        "F": 64,
+        "max": 212025,
+        "entries": 8778,
+        "min": "-1981015",
+        "unweighted": false,
+        "weighted": {
+          "pass": true,
+          "min": "105453",
+          "maxQ": "5151033",
+          "updates": 64,
+          "sweeps": 6
+        },
+        "pass": true
+      }
+    ]
+  },
+  {
+    "id": "C2-14",
+    "k": 2,
+    "f": 0,
+    "r": 2,
+    "n": 94,
+    "m": 94,
+    "cut": -8978,
+    "star": 2,
+    "lift": 0,
+    "rows": [
+      {
+        "F": 64,
+        "max": 212028,
+        "entries": 4465,
+        "min": "139523",
+        "unweighted": true,
+        "weighted": null,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "id": "C2-15",
+    "k": 2,
+    "f": 0,
+    "r": 3,
+    "n": 73,
+    "m": 73,
+    "cut": -8978,
+    "star": 2,
+    "lift": 0,
+    "rows": [
+      {
+        "F": 64,
+        "max": 212051,
+        "entries": 2701,
+        "min": "5064678",
+        "unweighted": true,
+        "weighted": null,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "id": "C2-16",
+    "k": 2,
+    "f": 1,
+    "r": 0,
+    "n": 122,
+    "m": 122,
+    "cut": -8978,
+    "star": 2,
+    "lift": 0,
+    "rows": [
+      {
+        "F": 64,
+        "max": 212084,
+        "entries": 7503,
+        "min": "-1427508",
+        "unweighted": false,
+        "weighted": {
+          "pass": true,
+          "min": "300",
+          "maxQ": "4914775",
+          "updates": 24,
+          "sweeps": 5
+        },
+        "pass": true
+      }
+    ]
+  },
+  {
+    "id": "C2-17",
+    "k": 2,
+    "f": 1,
+    "r": 1,
+    "n": 75,
+    "m": 75,
+    "cut": -8978,
+    "star": 2,
+    "lift": 0,
+    "rows": [
+      {
+        "F": 64,
+        "max": 212051,
+        "entries": 2850,
+        "min": "5459914",
+        "unweighted": true,
+        "weighted": null,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "id": "C2-18",
+    "k": 2,
+    "f": 1,
+    "r": 2,
+    "n": 97,
+    "m": 97,
+    "cut": -8978,
+    "star": 2,
+    "lift": 0,
+    "rows": [
+      {
+        "F": 64,
+        "max": 212051,
+        "entries": 4753,
+        "min": "-293960",
+        "unweighted": false,
+        "weighted": {
+          "pass": true,
+          "min": "1798597",
+          "maxQ": "1141807",
+          "updates": 1,
+          "sweeps": 2
+        },
+        "pass": true
+      }
+    ]
+  },
+  {
+    "id": "C2-19",
+    "k": 2,
+    "f": 1,
+    "r": 3,
+    "n": 92,
+    "m": 92,
+    "cut": -8978,
+    "star": 2,
+    "lift": 0,
+    "rows": [
+      {
+        "F": 64,
+        "max": 212025,
+        "entries": 4278,
+        "min": "-928610",
+        "unweighted": false,
+        "weighted": {
+          "pass": true,
+          "min": "1783112",
+          "maxQ": "1430508",
+          "updates": 1,
+          "sweeps": 2
+        },
+        "pass": true
+      }
+    ]
+  },
+  {
+    "id": "C2-20",
+    "k": 5,
+    "f": 0,
+    "r": 0,
+    "n": 204,
+    "m": 408,
+    "cut": -8978,
+    "star": 4,
+    "lift": 0,
+    "rows": [
+      {
+        "F": 256,
+        "max": 606172,
+        "entries": 83436,
+        "min": "14371018",
+        "unweighted": true,
+        "weighted": null,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "id": "C2-21",
+    "k": 5,
+    "f": 0,
+    "r": 1,
+    "n": 188,
+    "m": 376,
+    "cut": -8978,
+    "star": 4,
+    "lift": 0,
+    "rows": [
+      {
+        "F": 256,
+        "max": 606172,
+        "entries": 70876,
+        "min": "-11450524",
+        "unweighted": false,
+        "weighted": {
+          "pass": true,
+          "min": "1526700",
+          "maxQ": "1687279",
+          "updates": 2,
+          "sweeps": 2
+        },
+        "pass": true
+      }
+    ]
+  },
+  {
+    "id": "C2-22",
+    "k": 5,
+    "f": 1,
+    "r": 0,
+    "n": 214,
+    "m": 428,
+    "cut": -8978,
+    "star": 4,
+    "lift": 0,
+    "rows": [
+      {
+        "F": 256,
+        "max": 606172,
+        "entries": 91806,
+        "min": "-29236290",
+        "unweighted": false,
+        "weighted": {
+          "pass": true,
+          "min": "2372893",
+          "maxQ": "4454855",
+          "updates": 17,
+          "sweeps": 4
+        },
+        "pass": true
+      }
+    ]
+  },
+  {
+    "id": "C2-23",
+    "k": 5,
+    "f": 1,
+    "r": 1,
+    "n": 194,
+    "m": 388,
+    "cut": -8978,
+    "star": 4,
+    "lift": 0,
+    "rows": [
+      {
+        "F": 256,
+        "max": 606172,
+        "entries": 75466,
+        "min": "18495495",
+        "unweighted": true,
+        "weighted": null,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "id": "C2-24",
+    "k": 6,
+    "f": 0,
+    "r": 0,
+    "n": 206,
+    "m": 412,
+    "cut": -8978,
+    "star": 4,
+    "lift": 0,
+    "rows": [
+      {
+        "F": 256,
+        "max": 606681,
+        "entries": 85078,
+        "min": "-5194893",
+        "unweighted": false,
+        "weighted": {
+          "pass": true,
+          "min": "23442711",
+          "maxQ": "1154436",
+          "updates": 4,
+          "sweeps": 3
+        },
+        "pass": true
+      }
+    ]
+  },
+  {
+    "id": "C2-25",
+    "k": 6,
+    "f": 0,
+    "r": 1,
+    "n": 186,
+    "m": 372,
+    "cut": -8978,
+    "star": 4,
+    "lift": 0,
+    "rows": [
+      {
+        "F": 256,
+        "max": 604096,
+        "entries": 69378,
+        "min": "-4082052",
+        "unweighted": false,
+        "weighted": {
+          "pass": true,
+          "min": "74278",
+          "maxQ": "1121338",
+          "updates": 4,
+          "sweeps": 3
+        },
+        "pass": true
+      }
+    ]
+  },
+  {
+    "id": "C2-26",
+    "k": 6,
+    "f": 1,
+    "r": 0,
+    "n": 230,
+    "m": 460,
+    "cut": -8978,
+    "star": 4,
+    "lift": 0,
+    "rows": [
+      {
+        "F": 256,
+        "max": 606679,
+        "entries": 106030,
+        "min": "-18290870",
+        "unweighted": false,
+        "weighted": {
+          "pass": true,
+          "min": "3226364",
+          "maxQ": "2916196",
+          "updates": 70,
+          "sweeps": 5
+        },
+        "pass": true
+      }
+    ]
+  },
+  {
+    "id": "C2-27",
+    "k": 6,
+    "f": 1,
+    "r": 1,
+    "n": 178,
+    "m": 356,
+    "cut": -8978,
+    "star": 4,
+    "lift": 0,
+    "rows": [
+      {
+        "F": 256,
+        "max": 604088,
+        "entries": 63546,
+        "min": "21996437",
+        "unweighted": true,
+        "weighted": null,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "id": "C2-28",
+    "k": 10,
+    "f": 0,
+    "r": 0,
+    "n": 112,
+    "m": 112,
+    "cut": -8978,
+    "star": 1,
+    "lift": 0,
+    "rows": [
+      {
+        "F": 64,
+        "max": 212028,
+        "entries": 6328,
+        "min": "-1350463",
+        "unweighted": false,
+        "weighted": {
+          "pass": true,
+          "min": "227802",
+          "maxQ": "1660371",
+          "updates": 5,
+          "sweeps": 4
+        },
+        "pass": true
+      }
+    ]
+  },
+  {
+    "id": "C2-29",
+    "k": 10,
+    "f": 0,
+    "r": 1,
+    "n": 113,
+    "m": 113,
+    "cut": -8978,
+    "star": 1,
+    "lift": 0,
+    "rows": [
+      {
+        "F": 64,
+        "max": 212051,
+        "entries": 6441,
+        "min": "-1545382",
+        "unweighted": false,
+        "weighted": {
+          "pass": true,
+          "min": "328421",
+          "maxQ": "2524203",
+          "updates": 26,
+          "sweeps": 5
+        },
+        "pass": true
+      }
+    ]
+  },
+  {
+    "id": "C2-30",
+    "k": 10,
+    "f": 0,
+    "r": 2,
+    "n": 113,
+    "m": 113,
+    "cut": -8978,
+    "star": 1,
+    "lift": 0,
+    "rows": [
+      {
+        "F": 64,
+        "max": 211994,
+        "entries": 6441,
+        "min": "-1711672",
+        "unweighted": false,
+        "weighted": {
+          "pass": true,
+          "min": "399749",
+          "maxQ": "2679591",
+          "updates": 26,
+          "sweeps": 5
+        },
+        "pass": true
+      }
+    ]
+  },
+  {
+    "id": "C2-31",
+    "k": 10,
+    "f": 0,
+    "r": 3,
+    "n": 92,
+    "m": 92,
+    "cut": -8978,
+    "star": 1,
+    "lift": 0,
+    "rows": [
+      {
+        "F": 64,
+        "max": 212025,
+        "entries": 4278,
+        "min": "-692982",
+        "unweighted": false,
+        "weighted": {
+          "pass": true,
+          "min": "848688",
+          "maxQ": "1446856",
+          "updates": 5,
+          "sweeps": 4
+        },
+        "pass": true
+      }
+    ]
+  },
+  {
+    "id": "C2-33",
+    "k": 10,
+    "f": 1,
+    "r": 1,
+    "n": 86,
+    "m": 86,
+    "cut": -8978,
+    "star": 1,
+    "lift": 0,
+    "rows": [
+      {
+        "F": 64,
+        "max": 212025,
+        "entries": 3741,
+        "min": "-610938",
+        "unweighted": false,
+        "weighted": {
+          "pass": true,
+          "min": "1549550",
+          "maxQ": "1294010",
+          "updates": 1,
+          "sweeps": 2
+        },
+        "pass": true
+      }
+    ]
+  },
+  {
+    "id": "C2-34",
+    "k": 10,
+    "f": 1,
+    "r": 2,
+    "n": 86,
+    "m": 86,
+    "cut": -8978,
+    "star": 1,
+    "lift": 0,
+    "rows": [
+      {
+        "F": 64,
+        "max": 212084,
+        "entries": 3741,
+        "min": "866768",
+        "unweighted": true,
+        "weighted": null,
+        "pass": true
+      }
+    ]
+  },
+  {
+    "id": "C2-35",
+    "k": 10,
+    "f": 1,
+    "r": 3,
+    "n": 81,
+    "m": 81,
+    "cut": -8978,
+    "star": 1,
+    "lift": 0,
+    "rows": [
+      {
+        "F": 64,
+        "max": 212051,
+        "entries": 3321,
+        "min": "1228113",
+        "unweighted": true,
+        "weighted": null,
+        "pass": true
+      }
+    ]
+  }
+]

@@ -9447,3 +9447,11 @@ Full recursive nonnegative residual telescope, two fixed stages, complete 292 ex
 | QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
 |---|---:|---:|---|---|
 | Hubbard/chain_14_P_4_10 | -58380106804041/81768848293888 | -58380106804041/5840632020992 | HUB-P14-U10-RECURSIVE-RESIDUAL-BALANCE | ready; independently exact unrestricted signed lower; material PASS |
+
+## J1J2-P16-J025-TRIPLET-PRECISION — exact two-level precision (December 31 UTC)
+
+Full 39 inherited exact PSD cuts and independent full frozen trial moments, Temple reducing-sector proof. Physical total ground interval width5.44e−13J. Pauli QMBL total four times physical total. [Proof](research/certified-J1J2-P16-j025-triplet-precision/RESULT.md).
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| J1J2/square_16_P_0.25 | -1191780532866315815939311/1983146027661828167482912 J/site | -2383561065732631631878622/61973313364432130233841 | J1J2-P16-J025-TRIPLET-PRECISION | ready; independently exact finite unrestricted ground lower |
