@@ -1,0 +1,9 @@
+{
+ "name": "pyrochlore-2x4x6_192",
+ "t": 0.2,
+ "m": -94.29655917462738,
+ "q": 88.23524986559099,
+ "note": "t lowered from 0.3 by hand: at 0.25 and above the energy drifts upward",
+ "direct": -0.49545655728051013,
+ "direct_se": 6.119144479082565e-05
+}

@@ -1,0 +1,175 @@
+{
+ "instance_id": "Heisenberg/pyrochlore-4x4x4_256_P",
+ "state": "/home/user/open-problems/research/lattice-energy-factor/second/entry/pyrochlore-4x4x4_256/state.bin",
+ "sampler": "second sampler: Metropolis exchange on the J1 and J2 bonds, 1024 chains, no tempering",
+ "energy_total": -502.1621746521431,
+ "sigma_total": 0.021560399850328586,
+ "energy_per_site": -0.4903927486837335,
+ "sigma_per_site": 2.105507797883651e-05,
+ "variance_total": 27.540765672790865,
+ "v_score": 0.027959408708884474,
+ "einf": 0.0,
+ "dof": 256,
+ "status": "warn",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 1024"
+  },
+  {
+   "name": "rhat",
+   "status": "warn",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0314"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 55942, tail 62627, IAT 1.00"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.05"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z +1.39, halves z +1.14, MSER cut 0.0% (z +0.00)"
+  },
+  {
+   "name": "tails",
+   "status": "warn",
+   "detail": "Hill tail index 2.12 (sqrt-n 2.12, 0.1% 2.15)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 0.9844, chain min 0.9844, last/first 1.07, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "warn",
+   "detail": "high-log|psi| chains 0.152 at +1.41, weight 2.58"
+  }
+ ],
+ "values": {
+  "e_rhat": 1.0060193834805533,
+  "e_rhat_bulk": 1.0060193834805533,
+  "e_rhat_folded": 1.0049499709310428,
+  "logabs_rhat": 1.031364676280589,
+  "logabs_rhat_bulk": 1.031364676280589,
+  "logabs_rhat_folded": 1.0077326901095351,
+  "ess_bulk": 55941.519567299874,
+  "ess_tail": 62626.985569845565,
+  "ess_raw": 65684.21499917199,
+  "iat": 0.9977435218008792,
+  "tau_netket": -0.0011282390995603908,
+  "sigma": 0.021560399850328586,
+  "sigma_iat": 0.020476583564626023,
+  "sigma_blocking": 0.021247732003662697,
+  "sigma_chain_means": 0.021560399850328586,
+  "sigma_ratio_max_min": 1.052929546683505,
+  "blocking_out_of_levels": false,
+  "geweke_z": 1.3928855027506208,
+  "halves_z": 1.1410336511350654,
+  "mser_cut_fraction": 0.0,
+  "mser_cut_steps": 0,
+  "mser_cut_z": 0.0,
+  "alpha": 2.122651185674105,
+  "alpha_sqrt_n": 2.122651185674105,
+  "alpha_0p1pct": 2.1529790462039196,
+  "trim_1e-4_shift_iid_sigma": 1.0239779636346928,
+  "acceptance_mean": 0.984375,
+  "acceptance_chain_min": 0.984375,
+  "acceptance_last_over_first": 1.0666666666666667,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.15234375,
+  "high_chain_delta_logabs": 1.414898812086733,
+  "mode_weight": 2.581012660060785,
+  "logabs_chain_median_spread": 6.399282032235092
+ },
+ "n_chains": 1024,
+ "n_steps": 64,
+ "n_samples": 65536,
+ "imag_max": 3.092394611386343e-13,
+ "wall_s": 6258.817537439001,
+ "device": "TFRT_CPU_0",
+ "netket": "3.22.4",
+ "jax": "0.8.3",
+ "host": "vm",
+ "seed": 2,
+ "n_burn": 4096,
+ "record": {
+  "energy_total": -497.238062785,
+  "sigma_total": 0.00295852,
+  "energy_per_site": -0.4855840456884766,
+  "method": "VMC",
+  "bound_type": "variational",
+  "reference": "Cheng & Li, Closely competing valence bond crystal orders in the ground state of the spin-1/2 antiferromagnetic Heisenberg model on the pyrochlore lattice: A large scale unrestricted variational study, Phys. Rev. B 113, 075158 (2026), arXiv:2509.13746, doi:10.1103/dsr3-sjt6"
+ },
+ "margin_per_site": 0.0048087029952569305,
+ "z_vs_record": 226.26656072379836,
+ "beats_qmbl_bar": true,
+ "beats_project_bar": true,
+ "state_hash": "c5a8b0c2ef6bd2ee",
+ "stop": "budget",
+ "kernel_checks": [
+  {
+   "n": 32,
+   "max_abs_diff": 1.6002559277694672e-09,
+   "max_rel": 3.200850570497831e-12,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 0"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 3.2289904083881993e-09,
+   "max_rel": 6.336637310879809e-12,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 1"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.634071153006516e-11,
+   "max_rel": 1.523914428425032e-13,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 2"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 2.725073500187136e-10,
+   "max_rel": 5.428963983527773e-13,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 3"
+  }
+ ],
+ "repeat_check": {
+  "n": 48,
+  "max_diff": 0.0,
+  "tol": 1e-08,
+  "pass": true
+ },
+ "local_energy": "verifier's own estimator over the connected elements (compiled), cross-checked against the unchunked one",
+ "variant": "second",
+ "budget_samples": 65536,
+ "sigma_target_per_site": null,
+ "qualified": true,
+ "__METRIC__": -0.4903927486837335,
+ "scorer": "qrec_verify.score v1.12",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "state_spec": "c:/tmp/ver2/libfast.so",
+ "state_framework": "c",
+ "isolation": {
+  "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it",
+  "transport": "log psi over a pipe"
+ },
+ "host_calls": {
+  "calls": 28855,
+  "configurations": 85054600
+ }
+}

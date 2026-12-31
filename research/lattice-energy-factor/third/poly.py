@@ -1,0 +1,6 @@
+"""python poly.py bondfit.npz cell     products of whole energies (diagonal D, total u, second term v) on top of the second-order factor; change > 0 is worse"""
+import sys, numpy as np; from terms import Fit, cross; import hosts, second
+z = np.load(sys.argv[1]); c, _, tw, _ = hosts.cell(sys.argv[2]); X, o, C, Z = z["X"], z["o"], int(z["C"]), z["Z"]; T = lambda y, k: k * np.tanh(np.nan_to_num(y) / k); D = Z[..., -2]; D = D - np.median(D[:, -1]); u = o[..., 0] - tw[1]; v = o[..., 2] - tw[4]
+f = {"D": D, "D2": D * D, "D3": T(D**3, 600), "uD": T(u * D, 60), "u2": T(u * u, 40), "uD2": T(u * D * D, 300), "uv": T(u * v, 60), "vD": T(v * D, 100), "u3": T(u**3, 90)}; N = list(f); F = Fit(c, o, X, np.stack(list(f.values()), -1), tw, C); print(sys.argv[2], len(X), "spread of D %.2f u %.2f v %.2f" % tuple(np.std(np.clip(a[:, -1], -30, 30)) for a in (D, u, v)), flush=True)
+for s in (["D2"], ["uD"], ["u2"], ["D", "D2", "uD"], ["D", "D2", "uD", "u2"], N):
+    k = [0, 1] + [2 + N.index(a) for a in s]; r = cross(F, k, [0, 1]); p = F.opt(k, np.arange(C)); print("+".join(s), "change %.0f(%.0f)e-6 share %.2f" % (r[0] * 1e6, r[1] * 1e6, r[2]), "| all chains %.6f" % F.value(p, np.arange(C))[0], np.round(np.r_[p[:2], p[2:] / F.sc], 5), flush=True)

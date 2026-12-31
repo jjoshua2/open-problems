@@ -1,0 +1,71 @@
+name: Sum of versions of pyrochlore states
+on:
+  push:
+    branches: [claude/project-thread-2b4jyv]
+    paths: ['research/lattice-energy-factor/sum/start']
+permissions:
+  contents: read
+env:
+  OMP_NUM_THREADS: 4
+  OPENBLAS_NUM_THREADS: 4
+jobs:
+  prepare:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {cell: 256, kind: asis, tune: 64, t: .38, s: .027}
+          - {cell: 432, kind: asis, tune: 20, t: .36, s: .0244}
+          - {cell: 256, kind: fitted, steps: 100, per: 400, limit: 9000, tune: 64, t: .38, s: .027}
+          - {cell: 432, kind: fitted, steps: 100, per: 300, limit: 14000, tune: 20, t: .36, s: .0244}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with: {persist-credentials: false, sparse-checkout: research/lattice-energy-factor}
+      - run: pip install numpy==2.2.6 scipy==1.15.3 && sh research/lattice-energy-factor/sum/build.sh
+      - name: Fit the amplitudes for the sum, tune the factor, forecast
+        working-directory: research/lattice-energy-factor/sum/sum2
+        run: |
+          set -euo pipefail; mkdir -p out; S=../states/v${{ matrix.cell }}.npz; N=out/${{ matrix.cell }}_${{ matrix.kind }}
+          if [ ${{ matrix.kind }} = fitted ]; then python -u sumfit.py $S $N.npz ${{ matrix.steps }} ${{ matrix.per }} .03 .95 .02 ${{ matrix.limit }} 1 | tee $N.fit.log; else cp $S $N.npz; fi
+          python -u sum2.py tune $N.npz ${{ matrix.tune }} $N.json ${{ matrix.t }} ${{ matrix.s }} | tee $N.tune.log; date -u | tee -a $N.tune.log; rm -f out/*.tab.npz
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with: {name: 'prepare_${{ matrix.cell }}_${{ matrix.kind }}', path: research/lattice-energy-factor/sum/sum2/out}
+  sample:
+    needs: prepare
+    if: always()
+    runs-on: ubuntu-22.04
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        include:
+          - {cell: 256, kind: asis, seed: 31, chunk: 4}
+          - {cell: 256, kind: asis, seed: 32, chunk: 4}
+          - {cell: 256, kind: asis, seed: 33, chunk: 4}
+          - {cell: 256, kind: fitted, seed: 41, chunk: 4}
+          - {cell: 256, kind: fitted, seed: 42, chunk: 4}
+          - {cell: 432, kind: asis, seed: 51, chunk: 2}
+          - {cell: 432, kind: asis, seed: 52, chunk: 2}
+          - {cell: 432, kind: asis, seed: 53, chunk: 2}
+          - {cell: 432, kind: asis, seed: 54, chunk: 2}
+          - {cell: 432, kind: fitted, seed: 61, chunk: 2}
+          - {cell: 432, kind: fitted, seed: 62, chunk: 2}
+          - {cell: 432, kind: fitted, seed: 63, chunk: 2}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with: {persist-credentials: false, sparse-checkout: research/lattice-energy-factor}
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with: {name: 'prepare_${{ matrix.cell }}_${{ matrix.kind }}', path: prep}
+      - run: pip install numpy==2.2.6 scipy==1.15.3 && sh research/lattice-energy-factor/sum/build.sh
+      - name: Sample
+        working-directory: research/lattice-energy-factor/sum/sum2
+        run: |
+          set -euo pipefail; mkdir -p out; N=${{ matrix.cell }}_${{ matrix.kind }}; P=$GITHUB_WORKSPACE/prep
+          python -u long_sum.py $P/$N.npz $P/$N.json ${{ matrix.seed }} out/${N}_${{ matrix.seed }}.npz $(date -u -d '+325 min' +%Y-%m-%dT%H:%M:%S) ${{ matrix.chunk }} | tee out/${N}_${{ matrix.seed }}.log
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with: {name: 'sample_${{ matrix.cell }}_${{ matrix.kind }}_${{ matrix.seed }}', path: research/lattice-energy-factor/sum/sum2/out}
