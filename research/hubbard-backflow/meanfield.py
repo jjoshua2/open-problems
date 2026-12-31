@@ -34,4 +34,4 @@ def tables(st, G):
     return np.array(b), k
 if __name__ == "__main__":
     st, _ = cbf.load(sys.argv[1]); lx, ly = map(int, sys.argv[3:5]); N = int(sys.argv[5]) if len(sys.argv) > 5 else st.N * lx * ly // st.geo.L; par = fit(st); G = cbf.Geo(lx, ly, st.geo.lam, 0, st.geo.rb); b, k = tables(st, G)
-    cbf.State(G, N, orbitals(par, G, N), b, U=st.U, **k, **{q: getattr(st, q) for q in ("f0", "fm", "hop", "kap", "ja")}).save(sys.argv[2], it=0)
+    cbf.State(G, N, orbitals(par, G, N), b, U=st.U, t2=st.t2, **k, **{q: getattr(st, q) for q in ("f0", "fm", "hop", "kap", "ja")}).save(sys.argv[2], it=0)

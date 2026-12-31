@@ -1,0 +1,40 @@
+name: Hubbard 16x16 between 1/8 and 1/6 holes
+on:
+  push:
+    branches: [claude/project-thread-mm040m]
+    paths: ['research/hubbard-16x16-doping/start']
+permissions:
+  contents: read
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs: {m: '${{ steps.m.outputs.m }}'}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with: {persist-credentials: false, sparse-checkout: research/hubbard-16x16-doping}
+      - id: m
+        run: echo "m=$(python3 -c "import json;print(json.dumps([l.split(None,1) for l in open('research/hubbard-16x16-doping/start') if l.strip() and l[0]!='#']))")" >> "$GITHUB_OUTPUT"
+  run:
+    needs: plan
+    name: ${{ matrix.j[0] }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      matrix: {j: '${{ fromJson(needs.plan.outputs.m) }}'}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with: {persist-credentials: false, sparse-checkout: research/hubbard-16x16-doping}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
+      - run: |
+          pip install -q numpy==2.5.3 scipy==1.18.1; lscpu | grep -E 'Model name|^CPU\(s\)'
+          cd research/hubbard-16x16-doping && bash build.sh hubbf pbf tbf cbf ppf prf
+      - name: Run
+        working-directory: research/hubbard-16x16-doping
+        env: {NAME: '${{ matrix.j[0] }}', LINE: '${{ matrix.j[1] }}'}
+        run: |
+          set -o pipefail; mkdir -p out; timeout 345m bash -c "$LINE" 2>&1 | tee "out/$NAME.txt" || true; rm -f out/*_f.npz out/*_v.npz; ls -la out
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with: {name: '${{ matrix.j[0] }}', path: research/hubbard-16x16-doping/out}
