@@ -19,4 +19,4 @@ budget: 30 core hours, stop at 2026-12-31T03:00Z
 
 **Progress.** 2026-12-30 04:50 UTC: started, first tests on the 8x8 cell.
 
-2026-12-30 23:00 UTC: done. 163 of 168 Hubbard cells have better floors (registry keys HUB-RANGE and HUB-RANGE-2), see `log/2026-12-30-X-hubbard-floors-long-range-Claude.md`. Two searches (8x8 and 6x16 at U = 8) still run; their results, if any, are added to the same log.
+2026-12-30 23:00 UTC: done. 163 of 168 Hubbard cells have better floors (registry keys HUB-RANGE and HUB-RANGE-2), see `log/2026-12-30-X-hubbard-floors-long-range-Claude.md`. Work paused until 2027-01-05; two finished 12x12 cells wait for their final proof (see the log).

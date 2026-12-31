@@ -14,7 +14,7 @@ prior: X-lower-bounds-sum-of-squares (FSOS-W, 13.5% off at 16x16); HUB-PQG-458-A
 baseline: registry rows FSOS-W, commit 8b4fb460ccb1856e4a9d1ea3b0071185965552a5
 control: passed, exact eigenstates of 4x4, 6x6, 7x7 and 7x8 cells satisfy the proved identity to 5e-14, and a certificate changed on purpose fails the check
 comparison: proved energy per site of the same cells, before and after; 163 of 168 cells higher, middle gap 14.7 to 9.4% (gate 0.005 t; the middle gain is about 0.04 t)
-retry: 8x8 with 28 + 28 electrons at U = 8 and 622 operators, alone on a machine with 15 GB or more; then 6x16 and 4x24 cells
+retry: 8x8 with 28 + 28 electrons at U = 8 with the 16 operators c'c'ccc with full pairs on two sites up to squared distance 8 added; then the same for the large cells
 evaluator: cellproof.py and floors.py (proof with bounded rounding errors), breaker/ (second program)
 artifacts: https://github.com/jjoshua2/open-problems/tree/b7f08652a901a381ad55690a670dc566bc49cf92/research/proved-bounds/fermions-cells
 outcome: helped
@@ -46,7 +46,7 @@ The best energies come from sampling or other calculations and are not proved.
 
 **What failed or gave next to nothing:**
 
-- 8x8 with 28 + 28 electrons at U = 8: 462 operators give -0.804861, weaker than the outside floor -0.803511 (detochenko, Left to Solve 346726), which stays registered. The search with 622 operators ran out of memory (15 GB, next to other programs). It is the first thing to repeat, alone on the machine.
+- 8x8 with 28 + 28 electrons at U = 8: 462 operators give -0.804861, weaker than the outside floor -0.803511 (detochenko, Left to Solve 346726), which stays registered. With 622 operators it is -0.803969, still 0.0005 short.
 - 12x12 with 63 + 63 at U = 8: 212 operators at all distances give -0.81289, only 0.003 better than the general floor. The operators limit this cell, not the range.
 - Single cells of 4x24, 6x16 and 8x12 sites: building the equations takes about 8 GB (rectangles have half the symmetry of squares); killed. Build one at a time.
 - A change of basis by the free Fermi sea made every step dearer and gained nothing.
@@ -55,4 +55,6 @@ The best energies come from sampling or other calculations and are not proved.
 
 **Checks:** all certificates were proved again from a clean clone before registering. A separate agent attacked the method with its own program (`breaker/README.md`): it multiplies the sum of squares out on a torus and compares it with H, and tests exact eigenstates. It found no error in a proof, but three missing checks of input files (unchecked density multiplier, sign of the scales), which were added. Its program agrees with the constant of every registered certificate (`breaker/checked.txt`).
 
-**Next:** the 622 operators for 8x8 at U = 8; 384 operators in a box of 11 at U = 4 and 2 for other densities; three-pair dressing is probably needed to go below 5% at U = 8.
+**After the second batch (until 00:28 UTC on 31 December):** 12x12 with 58 + 58 electrons at U = 4 reached -1.1262 in the search (3.1% before) and 60 + 60 at U = 6 -0.96914 (4.3%, before 6.1%); both are saved but not yet proved from a clean copy, so not registered. Tests on 4x4 (7 + 7 electrons, U = 8, start -0.7731, exact -0.7418): 16 operators c'c'ccc on two sites up to squared distance 8 give -0.7700, 132 of c'cc on wider triples -0.7693, 135 on wider triangles -0.7697. Five fermions on a 2 by 2 patch add little beyond that. No set closes more than an eighth of the gap.
+
+**Next:** see "Where to go on" in the REPORT.md of the folder: register the two finished cells, then the 16 operators for 8x8 and for the box of 9. Seven-fermion operators are untested and probably needed to go below 5% at U = 8.
