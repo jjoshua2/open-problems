@@ -20,6 +20,14 @@ Keep each existing pair on its starting revision. Pending the [release audit](cl
 check the boundary phase for both spin species in mixed-spin gases independently and investigate
 any skipped large-basis chemistry kernel comparison before relying on the result.
 
+**December 31 follow-up in the fork.** [#58](https://github.com/jjoshua2/verifier/pull/58) added
+the second spin's boundary test and rejects unchecked submitted chemistry kernels.
+[#59](https://github.com/jjoshua2/verifier/pull/59) checks compiled sources and derivative routes.
+[#61](https://github.com/jjoshua2/verifier/pull/61) checks gas sample spacing, restart boundaries,
+redraw counts and repeated amplitudes. [Downstream tests](log/2026-12-31-X-verifier-58-launcher-Codex.md) passed on
+the merged code. These changes are outside the 2.10.0 snapshot. Check the exact revision
+with `python verify.py --pins` and keep existing pairs on their starting version.
+
 | Input | Default and checks |
 |---|---|
 | HEG2D and HEG3D | The verifier selects workers and uses a compiled kernel on supported CPU states. Inspect `speedups`, `heg_kernel.check` and the closing kinetic comparison in both cards. A fallback can leave only one sampler accelerated. |

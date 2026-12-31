@@ -2,7 +2,7 @@
 item: X-verifier-58-launcher
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-31T23:38Z
 branch: research-verify-dec31-controls
 index_commit: 2e2df79782109a6578ddd5e8e9f863cca92e7bec
@@ -16,3 +16,5 @@ budget: Up to five CPU hours of synthetic release checks, no new physics claim o
 ---
 
 The independent release audit owns #58, retrospective checks and the release decision. This reservation covers the downstream bundle, cross-version handling and regression controls only. No changes to active or interrupted research jobs.
+
+**December 31.** [Merged verifier #61](https://github.com/jjoshua2/verifier/pull/61) at `cfdaef05` after the [downstream checks](../log/2026-12-31-X-verifier-58-launcher-Codex.md). The [test manifest](../audit/verifier-58-launcher/checks.json) preserves the controls and warnings. The shared runtime and active jobs are unchanged.
