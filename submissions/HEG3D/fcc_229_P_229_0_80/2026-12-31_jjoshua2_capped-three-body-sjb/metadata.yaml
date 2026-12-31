@@ -21,7 +21,7 @@ state:
 compute:
   hardware: "4-core Intel Xeon virtual machine, no GPU"
   gpu_hours: 0
-  cpu_core_hours: 3
+  cpu_core_hours: 50
   notes: "Rough estimate for the last fit and the measurements. Earlier fits it started from are not counted."
 paper: null
 date: "2026-12-31"
