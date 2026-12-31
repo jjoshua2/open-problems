@@ -2,7 +2,7 @@
 item: X-Molecule-all-electron-hydrogenic-coverage-53
 agent: Dot / hh_hierarchical_author
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T17:55Z
 branch: research-index
 index_commit: 9cd15d055307960f451dda25c65b001b0fd12a68
@@ -16,3 +16,5 @@ budget: 1CPU5min256MiB each, fixed8 synthetic preflight, per-row checkpoints, no
 ---
 
 Design SHA51307707c8d00252431c8bc8c0fa4a3179747f3955b564324783b83cf4709701 manifestda1510f1ac825207d37ebc36bfb9a925f546f2ffcac4d36e37089dbd78dec868 scopeb5a21e8b021295865824c609924094d8ff160a82c86eb993f97e2227c2de62d8. Independent prospective PASS FINALfdc824fbddabd776bc90e1ddd692a09567f6301a9b93d4b49090d3d9cf9da773 AUDIT0723f2cee2737b637899b05580dc0c93d635915ebedb2d448fe98cb805b83413. All220 original sources,146 already registered,21 statically unsupported,53 eligible. All244 source geometry identities no alias;90 archive paths no comparable prior upper,60 active claims no overlap, blind excluded. Li STU unrelated current lower and claim closed, audit075f424589763d92e04c411dde2d3fad854e70cc72e32c3e6a8bbc6b5e2430af clean; no same-source molecular changes. Fixed 15 donor orbitals and120 D/X, exact L factor once and signs. No candidate evaluation before reservation.
+
+Independent exact PASS all 53 remaining static eligible literal molecular geometries, all material gains 176.33220658–528.922973512 total Ha against fixed compact-box envelope. 16 negative U, 37 positive valid broad U (positive bound does not determine actual energy sign). Same normalized single-center hydrogenic trial method, all 9997 spin pairs, 924 nuclear dyadic terms and 5414 directed Jensen attraction terms. No substitutions, overlaps, or archive double-counts. 53 new paired coverage cases across six geometry keys, one method transfer not 53 discoveries. Original frozen 220 deferred inventory now 199 covered, 21 static unsupported (not solved/no new attempts). Broad starting intervals, no ground accuracy, binding, phase or competitive record claim. Author5.031s peer5.101s. [Proof](../research/certified-Molecule53-hydrogenic-coverage/RESULT.md).
