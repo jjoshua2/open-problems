@@ -9,7 +9,7 @@ prior: independently replayed Atom16 box upper coverage
 baseline: literal f989 source ion/charge/spin, prior exact box U and current L
 branch: research-index
 effort: unknown
-kind: improvement
+kind: check
 core_hours: under .001 CPU-hour author and peer
 gain: 16 exact certified upper refinements, 85.85–88.76% width shrink, no newly covered rows
 date: 2026-12-31
