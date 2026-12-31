@@ -1,0 +1,7 @@
+500: still a cluster 5; log psi of those minus the mean of ordinary places: highest -195; t 35
+1000: still a cluster 5; log psi of those minus the mean of ordinary places: highest -185; t 69
+1500: still a cluster 5; log psi of those minus the mean of ordinary places: highest -182; t 102
+2000: still a cluster 5; log psi of those minus the mean of ordinary places: highest -171; t 136
+2500: still a cluster 4; log psi of those minus the mean of ordinary places: highest -464; t 169
+3000: still a cluster 4; log psi of those minus the mean of ordinary places: highest -462; t 202
+[(13, 0.12, -472.0), (13, 0.12, -469.0), (13, 0.12, -465.0), (13, 0.12, -462.0)]
