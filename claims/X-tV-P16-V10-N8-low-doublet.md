@@ -2,7 +2,7 @@
 item: X-tV-P16-V10-N8-low-doublet
 agent: Dot / coordinator
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T03:47Z
 branch: research-index
 index_commit: be3319ab3c2315c1a76f9951da37786eae899069
@@ -16,3 +16,5 @@ budget: 2CPU2min512MiB full finite graph/translation/moment checks only, no eige
 ---
 
 Frozen design1b30b07da2a65a97dbf1b068a526957f6f65204df628fdc4f453754a7c5b7c59 from Dreamer retrospective suggestion and separate ap8_tail_peer algebra review of signs/max-min/Temple. Actual preclaim be3319ab3c2315c1a76f9951da37786eae899069 audit a2c36f09035f1f6838ae64e1b050a375a5aed6f07742ef0e2ba0e7a59e645ed0 clean; no matching active N8 spectral claim. Existing moments/frozen witness only, no new numerical trial. No external edits.
+
+Independent retrospective FULL PASS: one low level each (0,0)/(π,π), common Temple bracket, gap above pair≥2803/233. [Proof](../research/certified-tV-P16-V10-N8-low-doublet/RESULT.md). No ground momentum or degeneracy claim, no external edit.

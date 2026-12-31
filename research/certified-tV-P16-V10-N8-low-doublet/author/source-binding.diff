@@ -1,0 +1,20 @@
+--- check.initial.py	2026-12-30 22:48:08.703611465 -0500
++++ check.py	2026-12-30 22:48:14.777690220 -0500
+@@ -39,7 +39,7 @@
+   rhs={v:a*sw for v,a in R[tw].items()}
+   assert lhs==rhs
+   checks[z]+=len(lhs)
+-c,d0=23130,42405
++c,d0=42405,23130
+ for dx,dy in ((1,0),(0,1)):
+  assert trans(c,dx,dy)==(d0,1) and trans(d0,dx,dy)==(c,1)
+ trial={};prev_h={}
+@@ -66,7 +66,7 @@
+ assert (N,H,H2)==(932,-960,2432) and (dot(other,other),dot(other,hb),dot(hb,hb))==(N,H,H2)
+ assert dot(trial,other)==dot(trial,hb)==dot(ha,hb)==0
+ assert set(trial).isdisjoint(other) and set(ha).isdisjoint(hb)
+-parent=json.loads((d/'author-result.json').read_text());assert parent['checkerboards']==[c,d0] and parent['b_min']==6 and parent['N8_masks']==12870
++parent=json.loads((d/'author-result.json').read_text());assert set(parent['checkerboards'])=={c,d0} and parent['b_min']==6 and parent['N8_masks']==12870
+ census={int(x.split('\t')[0]):int(x.split('\t')[1]) for x in (d/'author-census.tsv').read_text().splitlines()}
+ assert set(census)==set(masks)
+ assert {w for w,v in census.items() if v==0}=={c,d0} and min(v for v in census.values() if v)>0 and min(v for v in census.values() if v)==6

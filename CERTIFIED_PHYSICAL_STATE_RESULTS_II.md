@@ -1620,3 +1620,7 @@ Same spinless 4×4 P, V=10, fixed auxiliary half-filled N8 (catalogue N5). Exact
 ## Actual Hubbard P36 U4: no-doublon event exclusion (December 31 UTC)
 
 Prior U−30.0625093822t, exact PHP=0 with P no doublons at half filling, A=QHP. Local signed CAR A†A=4ΣΠsinglet, four-neighbor spin-star ≤5/2, C=180 vs coarse288. Every normalized ground state and mixture **p(D=0)≤.1660892802970963 and p(D≥1)≥.8339107197029036**, matched coarse .24166051578916556; strict 7.557 percentage-point tightening. Full36 graph,12 seams, independent3456 explicit wedge checks and exact star32 matrix (28 positive/4 zero pivots). Both gates PASS. No mean D/density, ground spin/AF order, phase/TDL or energy update. [Proof](research/certified-Hubbard-P36-U4-doublon-event-star/RESULT.md).
+
+## Actual tV P16 V10 auxiliary N8 low two-momentum spectral isolation (December 31 UTC; retrospective)
+
+Prior defect operator H≥11I−(87/5)P_cb with rank2 P, plus two translated fixed A trials with signed translations and cross H/H² zero, yields exactly two levels below11t, one each **(0,0) and (π,π)**. Sector Temple both [−3248/2803,−240/233]t; their possible split ≤84064/653099≈.128716t, gap above pair≥2803/233≈12.0300t. Exact independent full finite graph/translation/moments. Not winner momentum, degeneracy, positive ordinary gap, TDL or new catalogue row/record. [Proof](research/certified-tV-P16-V10-N8-low-doublet/RESULT.md).

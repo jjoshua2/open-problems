@@ -1,0 +1,34 @@
+{
+  "source_blob": "d5ff2ebe8f4a3e9a245d8536eb05fc0325fc3f7c",
+  "masks": 12870,
+  "bonds": 32,
+  "directed_hops": 219648,
+  "covariance_checks": 439296,
+  "checkerboards": [
+    42405,
+    23130
+  ],
+  "B_min": 6,
+  "q_support": 33,
+  "hq_support": 353,
+  "N": 932,
+  "H": -960,
+  "H2": 2432,
+  "cross": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "M2": "608/233",
+  "variance": "84064/54289",
+  "U": "-240/233",
+  "L": "-3248/2803",
+  "width": "84064/653099",
+  "gap_above_pair": "2803/233",
+  "outward": [
+    "-231751694613/200000000000",
+    "-515021459227/500000000000"
+  ],
+  "primary": true
+}

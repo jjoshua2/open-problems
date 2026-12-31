@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/11ceae138d77/tv_n8_spectral_author/check.py", line 69, in <module>
+    parent=json.loads((d/'author-result.json').read_text());assert parent['checkerboards']==[c,d0] and parent['b_min']==6 and parent['N8_masks']==12870
+                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

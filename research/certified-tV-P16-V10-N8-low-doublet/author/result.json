@@ -1,0 +1,46 @@
+{
+  "scope": "retrospective auxiliary N8, no new variational optimization",
+  "source_git": "d5ff2ebe8f4a3e9a245d8536eb05fc0325fc3f7c",
+  "translation_covariance_checks": [
+    232516,
+    232516
+  ],
+  "directed_hops": 219648,
+  "c_d_translation_signs_x_y": [
+    1,
+    1,
+    1,
+    1
+  ],
+  "momentum_sectors": [
+    [
+      0,
+      0
+    ],
+    [
+      "pi",
+      "pi"
+    ]
+  ],
+  "trial_moments": [
+    932,
+    -960,
+    2432
+  ],
+  "cross": [
+    0,
+    0,
+    0
+  ],
+  "census_size": 12870,
+  "bmin": 6,
+  "E3_lower": "11",
+  "sector_energy_L": "-3248/2803",
+  "sector_energy_U": "-240/233",
+  "variance": "84064/54289",
+  "intra_pair_split_upper": "84064/653099",
+  "above_pair_gap_lower": "2803/233",
+  "gates": true,
+  "runtime": 0.43359895699541084,
+  "peak_KiB": 32520
+}

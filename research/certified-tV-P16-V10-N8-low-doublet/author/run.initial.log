@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/11ceae138d77/tv_n8_spectral_author/check.py", line 50, in <module>
+    assert len(trial)==33 and trial[c]==30
+                              ~~~~~^^^
+KeyError: 23130
