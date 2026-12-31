@@ -16,6 +16,8 @@ Each row used 65,536 observations per sampler, with 4,096 guided and 16 ordinary
 
 The [predeclared variance test](variance-plan.json) used a separate fit frozen before either primary measurement. Only the coefficients changed. Both [96-site samplers](https://github.com/jjoshua2/open-problems/actions/runs/52855411468) agreed within 0.032 combined SE. Their observed variances in S·S units per site fell from 0.005175 to 0.003846 and from 0.005837 to 0.003668, respectively. Divide the cards’ Pauli variance by 16N. These reductions are descriptive because the original second tail estimate is unstable. The matched screen below better measures the energy cost. No thermalization adjustment or tail trimming was applied.
 
+The [isolated upstream amplitude check](variance-evidence/upstream.log) at d3af78f6 passed on all 256 rows with no phase discrepancy. [The archive check](https://github.com/jjoshua2/open-problems/actions/runs/52868947727) reproduced the local arithmetic and matched all seven card digests.
+
 To check the second 96-site state run `bash host.sh` then `OMP_NUM_THREADS=4 python check_export_order.py`. Both [exports](check_export_order.json) agree with their reference phases and returned identical amplitudes after shuffling and changing batch size. Run `python review_variance.py variance-evidence/96.zip` to check the ZIP digest, inputs, two cards and weighted combination. See [the arithmetic check](variance-evidence/audit.json) and [full research log](https://github.com/jjoshua2/open-problems/blob/research-index/log/2026-12-30-X-pyrochlore-size-refit-Codex.md) for warnings.
 
 ## Main test
