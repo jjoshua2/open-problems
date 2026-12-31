@@ -1,0 +1,10 @@
+kind 0 n 187: bound on the norm 6.99, lowest eigenvalue surely above -1.5e-12, cost 2.8e-10
+kind 0 n 232: bound on the norm 13.4, lowest eigenvalue surely above -3.6e-12, cost 8.3e-10
+kind 1 n 18: bound on the norm 0.000958, lowest eigenvalue surely above -2.7e-17, cost 8.2e-14
+kind 1 n 51: bound on the norm 0.107, lowest eigenvalue surely above -6.9e-15, cost 6.0e-11
+h 3.05: positivity can cost at most 1.2e-09 per site
+kind 0 n 187: bound on the norm 7.05, lowest eigenvalue surely above -1.5e-12, cost 2.8e-10
+kind 0 n 232: bound on the norm 13.3, lowest eigenvalue surely above -3.5e-12, cost 8.2e-10
+kind 1 n 18: bound on the norm 0.00179, lowest eigenvalue surely above -5.0e-17, cost 1.5e-13
+kind 1 n 51: bound on the norm 0.107, lowest eigenvalue surely above -6.9e-15, cost 5.9e-11
+h 3.0: positivity can cost at most 1.2e-09 per site

@@ -1,0 +1,5 @@
+chains/certificates/j0.1.npz: E0/N >= -0.426172894  PROVED on rings of 38 or more sites  (deficit 3.6e-04, mismatch 5.2e-10, blocks up to 72, 0 s)
+chains/certificates/j0.2.npz: E0/N >= -0.409128623  PROVED on rings of 38 or more sites  (deficit 1.4e-04, mismatch 2.0e-10, blocks up to 72, 0 s)
+chains/certificates/j0.3.npz: E0/N >= -0.393643116  PROVED on rings of 36 or more sites  (deficit 1.7e-04, mismatch 4.6e-10, blocks up to 72, 0 s)
+chains/certificates/j0.4.npz: E0/N >= -0.380898314  PROVED on rings of 28 or more sites  (deficit 1.0e-04, mismatch 1.0e-10, blocks up to 72, 0 s)
+chains/certificates/j0.6.npz: E0/N >= -0.380922678  PROVED on rings of 24 or more sites  (deficit 5.3e-05, mismatch 3.5e-11, blocks up to 72, 0 s)

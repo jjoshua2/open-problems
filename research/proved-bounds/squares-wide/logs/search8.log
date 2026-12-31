@@ -1,0 +1,91 @@
+square8_1-2 217999 moments, 102273 variables, set up in 91 s
+   250      86s energy -0.4559500 dual -0.3984375 floor -3.2274261 step 7.91e-02 primal 6.7e-04 dual 9.5e-02 rho 3.0e-02 rejected 0
+   400     132s energy -0.5052427 dual -0.4946767 floor -1.1589525 step 2.91e-02 primal 1.7e-04 dual 9.7e-03 rho 1.0e-02 rejected 0
+   500     149s energy -0.5067289 dual -0.5061311 floor -0.5456895 step 6.64e-03 primal 3.6e-05 dual 2.1e-04 rho 3.0e-03 rejected 0
+   600     211s energy -0.5067226 dual -0.5062714 floor -0.5134291 step 4.92e-03 primal 2.6e-05 dual 3.7e-05 rho 1.0e-03 rejected 0
+square8_1-2 proved -0.506565388 mismatch 2.07e-04 positivity 2.18e-09 rounding 4.13e-09
+time 748 s
+square8_0-1 217999 moments, 102129 variables, set up in 30 s
+   200     262s energy -0.6393685 dual -0.5622479 floor -3.6074195 step 1.48e-01 primal 6.1e-04 dual 6.7e-02 rho 1.0e-02 rejected 0
+   400     652s energy -0.6766343 dual -0.6689463 floor -1.2374298 step 6.02e-02 primal 1.9e-04 dual 4.3e-03 rho 3.0e-03 rejected 0
+   600     820s energy -0.6771611 dual -0.6764517 floor -0.6808572 step 1.63e-02 primal 5.1e-05 dual 1.1e-04 rho 1.0e-03 rejected 0
+square8_0-1 proved -0.676490132 mismatch 8.00e-06 positivity 1.67e-09 rounding 8.44e-09
+time 2073 s
+square8_13-20 217999 moments, 102273 variables, set up in 21 s
+   200     270s energy -0.4738870 dual -0.5197664 floor -1.1153899 step 1.15e-01 primal 6.1e-04 dual 3.2e-02 rho 1.0e-02 rejected 0
+   400     439s energy -0.5134858 dual -0.5100048 floor -0.7319317 step 2.89e-02 primal 1.9e-04 dual 1.7e-03 rho 3.0e-03 rejected 0
+   600     839s energy -0.5130850 dual -0.5110141 floor -0.5280710 step 1.43e-02 primal 9.1e-05 dual 5.8e-05 rho 1.0e-03 rejected 0
+square8_13-20 proved -0.511450257 mismatch 2.97e-04 positivity 2.33e-09 rounding 5.22e-09
+time 1845 s
+square8_11-20 217999 moments, 102273 variables, set up in 20 s
+   200     226s energy -0.4869375 dual -0.4856475 floor -1.1331831 step 5.88e-02 primal 3.9e-04 dual 2.1e-02 rho 1.0e-02 rejected 0
+   400     476s energy -0.4996454 dual -0.4983397 floor -0.5650126 step 1.21e-02 primal 7.2e-05 dual 6.1e-04 rho 3.0e-03 rejected 0
+   600     195s energy -0.4994422 dual -0.4987881 floor -0.5052877 step 5.72e-03 primal 3.3e-05 dual 4.3e-05 rho 1.0e-03 rejected 0
+square8_11-20 proved -0.499018430 mismatch 1.44e-04 positivity 2.55e-09 rounding 4.02e-09
+time 1002 s
+square8_7-10 217999 moments, 102273 variables, set up in 5 s
+   200      59s energy -0.5143009 dual -0.5182846 floor -1.6034736 step 7.62e-02 primal 5.1e-04 dual 2.6e-02 rho 1.0e-02 rejected 0
+   400     121s energy -0.5341953 dual -0.5321225 floor -0.8087952 step 1.89e-02 primal 1.1e-04 dual 9.8e-04 rho 3.0e-03 rejected 0
+   600     172s energy -0.5341486 dual -0.5334286 floor -0.5493242 step 6.13e-03 primal 3.5e-05 dual 4.8e-05 rho 1.0e-03 rejected 0
+square8_7-10 proved -0.533861435 mismatch 3.16e-04 positivity 2.67e-09 rounding 3.76e-09
+time 423 s
+square8_9-20 217999 moments, 102273 variables, set up in 4 s
+   200      63s energy -0.4783668 dual -0.4677317 floor -1.8241110 step 1.26e-01 primal 8.4e-04 dual 4.9e-02 rho 1.0e-02 rejected 0
+   400     150s energy -0.5179056 dual -0.5165512 floor -0.7349561 step 1.80e-02 primal 9.1e-05 dual 1.1e-03 rho 3.0e-03 rejected 0
+   600     384s energy -0.5178346 dual -0.5173439 floor -0.5284251 step 6.75e-03 primal 3.3e-05 dual 4.6e-05 rho 1.0e-03 rejected 0
+square8_9-20 proved -0.517740525 mismatch 2.92e-04 positivity 2.52e-09 rounding 4.35e-09
+time 761 s
+square8_4-5 217999 moments, 102273 variables, set up in 11 s
+   200     157s energy -0.5448009 dual -0.5373336 floor -2.6511439 step 1.54e-01 primal 1.0e-03 dual 5.3e-02 rho 1.0e-02 rejected 0
+   400     294s energy -0.5921616 dual -0.5894850 floor -0.8155305 step 1.97e-02 primal 1.0e-04 dual 6.5e-04 rho 3.0e-03 rejected 0
+   600     462s energy -0.5915959 dual -0.5902265 floor -0.5968152 step 8.27e-03 primal 4.1e-05 dual 2.8e-05 rho 1.0e-03 rejected 0
+square8_4-5 proved -0.590403056 mismatch 1.29e-04 positivity 2.86e-09 rounding 3.44e-09
+time 1092 s
+square8_2-5 217999 moments, 102273 variables, set up in 13 s
+   200     152s energy -0.4852200 dual -0.4545480 floor -2.2783147 step 1.56e-01 primal 1.0e-03 dual 6.6e-02 rho 1.0e-02 rejected 0
+   400     280s energy -0.5313515 dual -0.5293128 floor -0.8607503 step 2.30e-02 primal 1.1e-04 dual 1.5e-03 rho 3.0e-03 rejected 0
+   600     364s energy -0.5315249 dual -0.5308686 floor -0.5404590 step 7.75e-03 primal 3.6e-05 dual 4.3e-05 rho 1.0e-03 rejected 0
+square8_2-5 proved -0.531162590 mismatch 2.12e-04 positivity 2.44e-09 rounding 5.43e-09
+time 983 s
+square8_1-1 217999 moments, 102273 variables, set up in 12 s
+   200     140s energy -0.6770001 dual -0.6105005 floor -5.4892240 step 1.95e-01 primal 1.1e-03 dual 6.3e-02 rho 1.0e-02 rejected 0
+   400     257s energy -0.7218053 dual -0.7171688 floor -0.9081333 step 2.90e-02 primal 1.2e-04 dual 7.2e-04 rho 3.0e-03 rejected 0
+   600     413s energy -0.7200951 dual -0.7172174 floor -0.7248908 step 1.59e-02 primal 6.6e-05 dual 4.5e-05 rho 1.0e-03 rejected 0
+square8_1-1 proved -0.717313339 mismatch 5.95e-05 positivity 3.02e-09 rounding 4.09e-09
+time 958 s
+square8_9-10 217999 moments, 102273 variables, set up in 9 s
+   200     115s energy -0.6545367 dual -0.6573843 floor -0.7881090 step 1.88e-02 primal 8.4e-05 dual 3.6e-03 rho 1.0e-02 rejected 0
+   400     190s energy -0.6537716 dual -0.6523230 floor -0.6685945 step 8.19e-03 primal 3.7e-05 dual 1.4e-04 rho 3.0e-03 rejected 0
+   600     194s energy -0.6534589 dual -0.6521954 floor -0.6531361 step 5.99e-03 primal 2.7e-05 dual 8.9e-06 rho 1.0e-03 rejected 0
+square8_9-10 proved -0.652238780 mismatch 2.94e-05 positivity 3.10e-09 rounding 3.14e-09
+time 594 s
+square8_3-10 217999 moments, 102273 variables, set up in 6 s
+   200      89s energy -0.5163935 dual -0.4502008 floor -3.2978858 step 1.82e-01 primal 1.1e-03 dual 8.4e-02 rho 1.0e-02 rejected 0
+   400     149s energy -0.5626826 dual -0.5593697 floor -1.1080118 step 3.63e-02 primal 1.5e-04 dual 2.7e-03 rho 3.0e-03 rejected 0
+   600     215s energy -0.5632341 dual -0.5625222 floor -0.5682361 step 1.11e-02 primal 4.5e-05 dual 5.9e-05 rho 1.0e-03 rejected 0
+square8_3-10 proved -0.562592756 mismatch 2.04e-05 positivity 2.25e-09 rounding 7.36e-09
+time 530 s
+square8_1-5 217999 moments, 102273 variables, set up in 5 s
+   200      57s energy -0.5977973 dual -0.5870402 floor -1.1877964 step 2.03e-02 primal 7.8e-05 dual 5.1e-03 rho 1.0e-02 rejected 0
+   400     120s energy -0.5984548 dual -0.5974749 floor -0.6565578 step 9.12e-03 primal 3.4e-05 dual 3.9e-04 rho 3.0e-03 rejected 0
+   600     182s energy -0.5982733 dual -0.5977467 floor -0.6014124 step 6.11e-03 primal 2.2e-05 dual 4.8e-05 rho 1.0e-03 rejected 0
+square8_1-5 proved -0.597968532 mismatch 1.21e-04 positivity 2.54e-09 rounding 6.39e-09
+time 448 s
+square8_1-10 217999 moments, 102273 variables, set up in 5 s
+   200      68s energy -0.6360337 dual -0.6282533 floor -1.1688921 step 2.06e-02 primal 7.1e-05 dual 4.6e-03 rho 1.0e-02 rejected 0
+   400     129s energy -0.6364026 dual -0.6359264 floor -0.6557915 step 7.82e-03 primal 2.6e-05 dual 2.7e-04 rho 3.0e-03 rejected 0
+   600     167s energy -0.6362684 dual -0.6358119 floor -0.6381439 step 5.15e-03 primal 1.7e-05 dual 3.5e-05 rho 1.0e-03 rejected 0
+square8_1-10 proved -0.635947959 mismatch 7.77e-05 positivity 2.72e-09 rounding 6.14e-09
+time 444 s
+square8_12-25 217999 moments, 102273 variables, set up in 5 s
+   200      62s energy -0.5032079 dual -0.5334135 floor -0.8113527 step 6.11e-02 primal 2.7e-04 dual 1.6e-02 rho 1.0e-02 rejected 0
+   400     121s energy -0.5111786 dual -0.5106957 floor -0.5349208 step 1.10e-02 primal 5.6e-05 dual 3.7e-04 rho 3.0e-03 rejected 0
+   600     175s energy -0.5111287 dual -0.5105112 floor -0.5140691 step 6.45e-03 primal 3.3e-05 dual 3.4e-05 rho 1.0e-03 rejected 0
+square8_12-25 proved -0.510591359 mismatch 3.25e-05 positivity 2.42e-09 rounding 5.24e-09
+time 435 s
+square8_13-25 217999 moments, 102273 variables, set up in 4 s
+   200      58s energy -0.5032926 dual -0.5057268 floor -0.5795832 step 1.32e-02 primal 6.9e-05 dual 3.7e-03 rho 1.0e-02 rejected 0
+   400     129s energy -0.5036393 dual -0.5029997 floor -0.5116388 step 7.08e-03 primal 3.8e-05 dual 1.8e-04 rho 3.0e-03 rejected 0
+   600     209s energy -0.5036145 dual -0.5028723 floor -0.5049136 step 5.91e-03 primal 3.2e-05 dual 2.7e-05 rho 1.0e-03 rejected 0
+square8_13-25 proved -0.502919064 mismatch 1.07e-05 positivity 2.53e-09 rounding 4.64e-09
+time 490 s

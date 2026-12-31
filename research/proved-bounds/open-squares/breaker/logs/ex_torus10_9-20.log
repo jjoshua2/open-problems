@@ -1,0 +1,1 @@
+torus 10 9/20 claimed -0.5190077585867315 {'value': -0.5189805270422893, 'mismatch': 2.72026442042245e-05, 'positivity': 1.2943780766226474e-09, 'rounding': 4.0150990445511647e-10} matched value -0.5189699245816014 largest coefficient left 3.864976209479409e-16 to pay 1.3035860165751343e-14 equalities 55 of 81 operators [160, 89, 69, 17, 8, 4] momenta 21 82 s

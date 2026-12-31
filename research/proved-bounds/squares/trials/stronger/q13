@@ -1,0 +1,5 @@
+k_BENT|mk(2,q1=has(SQ,BENT))
+k_PAR|mk(2,q1=has(SQ,PAR,SHIFT))
+k_DIA|mk(2,q1=has(SQ,DIA),q0=has(SQ,DIA))
+k_q0c|mk(2,q0=has(SQ,L4,T4,Z4))
+k_gs|dict(spec=mk(2)["spec"]+[(1,[(0,0),(1,2),(2,2)]),(1,[(6,2),(7,2)])])

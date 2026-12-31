@@ -1,0 +1,621 @@
+instance_id,lower_bound,unit,folder,proof,best_energy,gap_percent
+Atom/B_q0_s1_sto3g,-24.18926491710237,"Ha, total",atoms-sto3g,STO,,
+Atom/Be_q0_s0_sto3g,-14.40365510806967,"Ha, total",atoms-sto3g,STO,,
+Atom/C_q0_s2_sto3g,-37.21873355063845,"Ha, total",atoms-sto3g,STO,,
+Atom/C_q1_s1_sto3g,-36.91165385874331,"Ha, total",atoms-sto3g,STO,,
+Atom/F_q0_s1_sto3g,-97.98650495873794,"Ha, total",atoms-sto3g,STO,,
+Atom/N_q0_s3_sto3g,-53.71901016259595,"Ha, total",atoms-sto3g,STO,,
+Atom/Ne_q0_s0_sto3g,-126.60452499680680,"Ha, total",atoms-sto3g,STO,,
+Atom/O_q0_s2_sto3g,-73.80415023325788,"Ha, total",atoms-sto3g,STO,,
+Holstein/chain_30_P_f1_w0.5_g1.14891,-3.15180209950000,"t, total",holstein,HOL-C,,
+Holstein/chain_30_P_f1_w0.5_g1.28452,-3.65426614980000,"t, total",holstein,HOL-C,,
+Holstein/chain_30_P_f1_w0.5_g1.40712,-4.23817883010000,"t, total",holstein,HOL-C,,
+Holstein/chain_30_P_f1_w0.5_g1.51987,-4.85263065180000,"t, total",holstein,HOL-C,,
+Holstein/chain_30_P_f1_w0.5_g1.62481,-5.48089975730000,"t, total",holstein,HOL-C,,
+Holstein/chain_30_P_f1_w0.5_g1.72337,-6.11706817500000,"t, total",holstein,HOL-C,,
+Heisenberg/honeycomb-7x7_98_P,-0.55393770,S.S per site,entropy,ENT-CORRECTED honeycomb14b,-0.54596707,1.46
+Heisenberg/kagome-2r3x2r3-4x4_576_P,-0.44599600,S.S per site,entropy,ENT16K-CORRECTED,-0.42872,4.03
+Heisenberg/kagome-6x6_108_P,-0.44599600,S.S per site,entropy,ENT16K-CORRECTED,-0.436788,2.11
+Heisenberg/kagome-8x8_192_P,-0.44599600,S.S per site,entropy,ENT16K-CORRECTED,-0.43625200000000003,2.23
+Heisenberg/kagome-10x10_300_P,-0.44599600,S.S per site,entropy,ENT16K-CORRECTED,-0.435947,2.31
+Heisenberg/kagome-12x12_432_P,-0.44599600,S.S per site,entropy,ENT16K-CORRECTED,-0.435813,2.34
+Heisenberg/kagome-14x14_588_P,-0.44599600,S.S per site,entropy,ENT16K-CORRECTED,-0.435749,2.35
+Heisenberg/kagome-16x16_768_P,-0.44599600,S.S per site,entropy,ENT16K-CORRECTED,-0.43521000000000004,2.48
+Heisenberg/kagome-18x18_972_P,-0.44599600,S.S per site,entropy,ENT16K-CORRECTED,-0.43218,3.2
+Heisenberg/kagome-20x20_1200_P,-0.44599600,S.S per site,entropy,ENT16K-CORRECTED,-0.4287177,4.03
+Heisenberg/kagome-24x24_1728_P,-0.44599600,S.S per site,entropy,ENT16K-CORRECTED,-0.428725,4.03
+Heisenberg/kagome-28x28_2352_P,-0.44599600,S.S per site,entropy,ENT16K-CORRECTED,-0.428711,4.03
+Heisenberg/shuriken_96_P,-0.44937860,S.S per site,entropy,ENT-CORRECTED shuriken14,-0.44007762896036223,2.11
+Heisenberg/shuriken_216_P,-0.44937860,S.S per site,entropy,ENT-CORRECTED shuriken14,-0.43949113,2.25
+Heisenberg/shuriken_384_P,-0.44937860,S.S per site,entropy,ENT-CORRECTED shuriken14,-0.439193935298841,2.32
+Heisenberg/square_36_O,-0.60861674,S.S per site,squares-wide,SOS-W-OPEN-STRICT38,,
+Heisenberg/square_64_O,-0.62549012,S.S per site,squares-wide,SOS-W-OPEN-STRICT38,,
+Heisenberg/square_64_P,-0.67649012,S.S per site,squares-wide,SOS-W-STRICT70,,
+Heisenberg/square_100_O,-0.63552704,S.S per site,squares-wide,SOS-W-OPEN-STRICT38,,
+Heisenberg/square_100_P,-0.67502132,S.S per site,squares-wide,SOS-W-STRICT70,,
+Heisenberg/square_144_O,-0.64218202,S.S per site,squares-wide,SOS-W-OPEN-STRICT38,,
+Heisenberg/square_144_P,-0.67502132,S.S per site,squares-wide,SOS-W-STRICT70,,
+Heisenberg/square_196_O,-0.64691779,S.S per site,squares-wide,SOS-W-OPEN-STRICT38,,
+Heisenberg/square_196_P,-0.67502132,S.S per site,squares-wide,SOS-W-STRICT70,,
+Heisenberg/square_256_O,-0.65045990,S.S per site,squares-wide,SOS-W-OPEN-STRICT38,,
+Heisenberg/square_256_P,-0.67502132,S.S per site,squares-wide,SOS-W-STRICT70,,
+Heisenberg/square_324_O,-0.65320911,S.S per site,squares-wide,SOS-W-OPEN-STRICT38,,
+Heisenberg/square_324_P,-0.67502132,S.S per site,squares-wide,SOS-W-STRICT70,,
+Heisenberg/square_400_O,-0.65540485,S.S per site,squares-wide,SOS-W-OPEN-STRICT38,,
+Heisenberg/square_400_P,-0.67502132,S.S per site,squares-wide,SOS-W-STRICT70,,
+Heisenberg/square_484_O,-0.65719897,S.S per site,squares-wide,SOS-W-OPEN-STRICT38,,
+Heisenberg/square_484_P,-0.67502132,S.S per site,squares-wide,SOS-W-STRICT70,,
+Heisenberg/square_576_O,-0.65869241,S.S per site,squares-wide,SOS-W-OPEN-STRICT38,,
+Heisenberg/square_676_O,-0.65995493,S.S per site,squares-wide,SOS-W-OPEN-STRICT38,,
+Heisenberg/square_676_P,-0.67502132,S.S per site,squares-wide,SOS-W-STRICT70,,
+Heisenberg/square_784_O,-0.66103623,S.S per site,squares-wide,SOS-W-OPEN-STRICT38,,
+Heisenberg/square_784_P,-0.67502132,S.S per site,squares-wide,SOS-W-STRICT70,,
+Heisenberg/square_900_O,-0.66197271,S.S per site,squares-wide,SOS-W-OPEN-STRICT38,-0.655241,1.03
+Heisenberg/square_900_P,-0.67502132,S.S per site,squares-wide,SOS-W-STRICT70,,
+Heisenberg/square_1024_O,-0.66279165,S.S per site,squares-wide,SOS-W-OPEN-STRICT38,,
+Heisenberg/square_1024_P,-0.67502132,S.S per site,squares-wide,SOS-W-STRICT70,,
+Heisenberg/square_1296_O,-0.66415555,S.S per site,squares-wide,SOS-W-OPEN-STRICT38,-0.657523,1.01
+Heisenberg/square_1296_P,-0.67502132,S.S per site,squares-wide,SOS-W-STRICT70,,
+Heisenberg/square_1600_O,-0.66524575,S.S per site,squares-wide,SOS-W-OPEN-STRICT38,-0.658657,1
+Heisenberg/square_1600_P,-0.67502132,S.S per site,squares-wide,SOS-W-STRICT70,,
+Heisenberg/square_1936_O,-0.66613714,S.S per site,squares-wide,SOS-W-OPEN-STRICT38,-0.6595650000000001,0.996
+Heisenberg/square_1936_P,-0.67502132,S.S per site,squares-wide,SOS-W-STRICT70,,
+Heisenberg/square_2116_O,-0.66652453,S.S per site,squares-wide,SOS-W-OPEN-STRICT38,-0.659941,0.998
+Heisenberg/square_2304_O,-0.66687955,S.S per site,squares-wide,SOS-W-OPEN-STRICT38,,
+Heisenberg/square_2500_O,-0.66720609,S.S per site,squares-wide,SOS-W-OPEN-STRICT38,-0.6606489999999999,0.993
+Heisenberg/square_2704_O,-0.66750745,S.S per site,squares-wide,SOS-W-OPEN-STRICT38,-0.660967,0.99
+Heisenberg/square_2704_P,-0.67502132,S.S per site,squares-wide,SOS-W-STRICT70,,
+Heisenberg/square_3136_P,-0.67502132,S.S per site,squares-wide,SOS-W-STRICT70,,
+Heisenberg/square_3600_P,-0.67502132,S.S per site,squares-wide,SOS-W-STRICT70,,
+Heisenberg/square_4096_O,-0.66891925,S.S per site,squares-wide,SOS-W-OPEN-STRICT38,,
+Heisenberg/square_4096_P,-0.67502132,S.S per site,squares-wide,SOS-W-STRICT70,,
+Heisenberg/square_6400_P,-0.67502132,S.S per site,squares-wide,SOS-W-STRICT70,,
+Heisenberg/square_7744_P,-0.67502132,S.S per site,squares-wide,SOS-W-STRICT70,,
+Heisenberg/square_9216_O,-0.67095611,S.S per site,squares-wide,SOS-W-OPEN-STRICT38,,
+Heisenberg/square_16384_O,-0.67197347,S.S per site,squares-wide,SOS-W-OPEN-STRICT38,,
+Heisenberg/triangular_108_P,-0.56844060,S.S per site,entropy,ENT16-CORRECTED,-0.55315,2.76
+Heisenberg/triangular_144_P,-0.56844060,S.S per site,entropy,ENT16-CORRECTED,-0.5514765,3.08
+Heisenberg/triangular_256_O,-0.56844060,S.S per site,entropy,ENT16-CORRECTED,-0.5166796875,10
+Heisenberg/triangular_300_P,-0.56844060,S.S per site,entropy,ENT16-CORRECTED,-0.5516909,3.04
+Heisenberg/triangular_324_P,-0.56844060,S.S per site,entropy,ENT16-CORRECTED,-0.5517029999999999,3.03
+Heisenberg/triangular_576_P,-0.56844060,S.S per site,entropy,ENT16-CORRECTED,-0.551602,3.05
+Heisenberg/triangular_768_P,-0.56844060,S.S per site,entropy,ENT16-CORRECTED,-0.5515531,3.06
+Heisenberg/triangular_900_P,-0.56844060,S.S per site,entropy,ENT16-CORRECTED,-0.551528,3.07
+Heisenberg/triangular_1200_P,-0.56844060,S.S per site,entropy,ENT16-CORRECTED,-0.5515283000000001,3.07
+Heisenberg/triangular_1728_P,-0.56844060,S.S per site,entropy,ENT16-CORRECTED,-0.551525,3.07
+Heisenberg/triangular_1764_P,-0.56844060,S.S per site,entropy,ENT16-CORRECTED,-0.5514290000000001,3.09
+J1J2/chain_100_P_0.1,-0.42617290,S.S per site,chains,CG,-0.42541739999999995,0.178
+J1J2/chain_100_P_0.2,-0.40912863,S.S per site,chains,CG,-0.408572967,0.136
+J1J2/chain_100_P_0.3,-0.39364312,S.S per site,chains,CG,-0.393126745,0.131
+J1J2/chain_100_P_0.4,-0.38089832,S.S per site,chains,CG,-0.3803892176691017,0.134
+J1J2/chain_100_P_0.6,-0.38092268,S.S per site,chains,CG,-0.3808098610855459,0.0296
+J1J2/honeycomb-7x7_98_P_0.2,-0.45966370,S.S per site,entropy,ENT-CORRECTED honeycomb14_J2,-0.4538,1.29
+J1J2/rectangular-8x16_128_PO_0.5,-0.50348508,S.S per site,squares-wide,SOS-W-OPEN-STRICT38,-0.4955444435,1.6
+J1J2/square_64_O_0.2,-0.56543588,S.S per site,squares-wide,SOS-W-OPEN-STRICT38,-0.5593873133,1.08
+J1J2/square_64_O_0.5,-0.49116955,S.S per site,squares-wide,SOS-W-OPEN-STRICT38,-0.4838372814,1.52
+J1J2/square_64_O_0.8,-0.52764320,S.S per site,open-squares,SOS-O,-0.5054614099,4.39
+J1J2/square_64_P_0.1,-0.63594788,S.S per site,squares-wide,SOS-W-STRICT70,-0.633093,0.451
+J1J2/square_64_P_0.2,-0.59796841,S.S per site,squares-wide,SOS-W-STRICT70,-0.594508,0.582
+J1J2/square_64_P_0.3,-0.56259273,S.S per site,squares-wide,SOS-W-STRICT70,-0.558295,0.77
+J1J2/square_64_P_0.4,-0.53095523,S.S per site,squares-wide,SOS-W-STRICT70,-0.525653,1.01
+J1J2/square_64_P_0.5,-0.50636739,S.S per site,squares-wide,SOS-W-STRICT70,-0.4989634765625,1.48
+J1J2/square_64_P_0.6,-0.50508913,S.S per site,squares-wide,SOS-W-STRICT-CHORD-J060,-0.481606,4.88
+J1J2/square_64_P_0.7,-0.53386112,S.S per site,squares-wide,SOS-W-STRICT70,-0.522091,2.25
+J1J2/square_64_P_0.8,-0.58993710,S.S per site,squares,SOS `square8_4-5`,-0.57731,2.19
+J1J2/square_64_P_0.9,-0.65127141,S.S per site,squares,SOS `square8_9-10`,-0.637518,2.16
+J1J2/square_64_P_0.45,-0.51745273,S.S per site,squares-wide,SOS-W-STRICT70,-0.511331,1.2
+J1J2/square_64_P_0.48,-0.51059132,S.S per site,squares-wide,SOS-W-STRICT70,-0.50348481,1.41
+J1J2/square_64_P_0.52,-0.50291905,S.S per site,squares-wide,SOS-W-STRICT70,-0.49436991,1.73
+J1J2/square_64_P_0.55,-0.49901828,S.S per site,squares-wide,SOS-W-STRICT70,-0.48882,2.09
+J1J2/square_64_P_0.65,-0.51115997,S.S per site,squares-wide,SOS-W-STRICT70,-0.498312,2.58
+J1J2/square_64_P_1,-0.71509667,S.S per site,squares,SOS `square8_1-1`,-0.700508,2.08
+J1J2/square_100_O_0.2,-0.57221721,S.S per site,squares-wide,SOS-W-OPEN-STRICT38,-0.5653784881,1.21
+J1J2/square_100_O_0.3,-0.54368873,S.S per site,squares-wide,SOS-W-OPEN-STRICT38,-0.5362268784,1.39
+J1J2/square_100_O_0.4,-0.51656776,S.S per site,squares-wide,SOS-W-OPEN-STRICT38,-0.5095049954,1.39
+J1J2/square_100_O_0.5,-0.49470353,S.S per site,squares-wide,SOS-W-OPEN-STRICT38,-0.4862478939,1.74
+J1J2/square_100_O_0.6,-0.49768724,S.S per site,squares-wide,SOS-W-OPEN-STRICT38,-0.4679519003,6.35
+J1J2/square_100_O_0.7,-0.50067110,S.S per site,open-squares,SOS-O,-0.4750915666,5.38
+J1J2/square_100_O_0.8,-0.54344630,S.S per site,open-squares,SOS-O,-0.5179382415,4.92
+J1J2/square_100_P_0.1,-0.63586240,S.S per site,squares,SOS `square10_1-10`,-0.631365,0.712
+J1J2/square_100_P_0.2,-0.59796841,S.S per site,squares-wide,SOS-W-STRICT70,-0.592982,0.841
+J1J2/square_100_P_0.3,-0.56259273,S.S per site,squares-wide,SOS-W-STRICT70,-0.5569120000000001,1.02
+J1J2/square_100_P_0.4,-0.53066435,S.S per site,squares-wide,SOS-W-STRICT70,-0.5243610000000001,1.2
+J1J2/square_100_P_0.5,-0.50590456,S.S per site,squares-wide,SOS-W-STRICT70,-0.4976939,1.65
+J1J2/square_100_P_0.6,-0.49698542,S.S per site,squares-wide,SOS-W-STRICT70,-0.478424,3.88
+J1J2/square_100_P_0.7,-0.53206631,S.S per site,squares-wide,SOS-W-STRICT70,-0.519035,2.51
+J1J2/square_100_P_0.8,-0.58744463,S.S per site,squares,SOS `square10_4-5`,-0.5741299999999999,2.32
+J1J2/square_100_P_0.9,-0.64824948,S.S per site,squares,SOS `square10_9-10`,-0.63417,2.22
+J1J2/square_100_P_0.44,-0.51983482,S.S per site,squares-wide,SOS-W-STRICT70,-0.51273,1.39
+J1J2/square_100_P_0.45,-0.51712744,S.S per site,squares-wide,SOS-W-STRICT70,-0.51001,1.4
+J1J2/square_100_P_0.46,-0.51488286,S.S per site,squares-wide,SOS-W-STRICT70,-0.50744,1.47
+J1J2/square_100_P_0.48,-0.51039371,S.S per site,squares-wide,SOS-W-STRICT70,-0.50231,1.61
+J1J2/square_100_P_0.55,-0.49846731,S.S per site,squares-wide,SOS-W-STRICT70,-0.48693,2.37
+J1J2/square_100_P_0.65,-0.51018052,S.S per site,squares,SOS `square10_13-20`,-0.494672,3.14
+J1J2/square_100_P_1,-0.71157021,S.S per site,squares,SOS `square10_1-1`,-0.6967,2.13
+J1J2/square_100_P_1.2,-0.84202849,S.S per site,squares,SOS `square10_6-5`,-0.82565,1.98
+J1J2/square_100_P_1.5,-1.04200221,S.S per site,squares,SOS `square10_3-2`,-1.02371,1.79
+J1J2/square_144_O_0.2,-0.57666175,S.S per site,squares-wide,SOS-W-OPEN-STRICT38,-0.568615,1.42
+J1J2/square_144_O_0.3,-0.54710359,S.S per site,squares-wide,SOS-W-OPEN-STRICT38,-0.5388425,1.53
+J1J2/square_144_O_0.4,-0.51919317,S.S per site,squares-wide,SOS-W-OPEN-STRICT38,-0.5110925,1.58
+J1J2/square_144_O_0.5,-0.49689647,S.S per site,squares-wide,SOS-W-OPEN-STRICT38,-0.486715,2.09
+J1J2/square_144_O_0.6,-0.50492856,S.S per site,squares-wide,SOS-W-OPEN-STRICT38,-0.4679577355,7.9
+J1J2/square_144_O_0.7,-0.51296120,S.S per site,open-squares,SOS-O,-0.4798929943,6.89
+J1J2/square_144_O_0.8,-0.58046278,S.S per site,squares-wide,SOS-W-OPEN-STRICT38,-0.5237327357,10.8
+J1J2/square_144_P_0.5,-0.50590456,S.S per site,squares-wide,SOS-W-STRICT70,-0.496989,1.79
+J1J2/square_144_P_0.6,-0.49805990,S.S per site,squares,SOS `square12_3-5`,-0.47714999999999996,4.38
+J1J2/square_144_P_0.44,-0.51983482,S.S per site,squares-wide,SOS-W-STRICT70,-0.51225,1.48
+J1J2/square_144_P_0.45,-0.51712744,S.S per site,squares-wide,SOS-W-STRICT70,-0.50948603,1.5
+J1J2/square_144_P_0.46,-0.51488286,S.S per site,squares-wide,SOS-W-STRICT70,-0.50697,1.56
+J1J2/square_144_P_0.48,-0.51039371,S.S per site,squares-wide,SOS-W-STRICT70,-0.50183,1.71
+J1J2/square_144_P_0.52,-0.50354636,S.S per site,squares-wide,SOS-W-PERIODIC-STRICT2,-0.4923976,2.26
+J1J2/square_144_P_0.55,-0.50000907,S.S per site,squares,SOS `square12_11-20`,-0.48629389,2.82
+J1J2/square_196_P_0.4,-0.53066435,S.S per site,squares-wide,SOS-W-STRICT70,-0.52316803,1.43
+J1J2/square_196_P_0.5,-0.50590456,S.S per site,squares-wide,SOS-W-STRICT70,-0.49674,1.84
+J1J2/square_196_P_0.6,-0.50915750,S.S per site,square-range,SOS-R `J2_3-5`,-0.477032779620563,6.73
+J1J2/square_196_P_0.44,-0.51983482,S.S per site,squares-wide,SOS-W-STRICT70,-0.512,1.53
+J1J2/square_196_P_0.45,-0.51712744,S.S per site,squares-wide,SOS-W-STRICT70,-0.50926781,1.54
+J1J2/square_196_P_0.46,-0.51488286,S.S per site,squares-wide,SOS-W-STRICT70,-0.5067499999999999,1.6
+J1J2/square_196_P_0.48,-0.51039371,S.S per site,squares-wide,SOS-W-STRICT70,-0.50159,1.76
+J1J2/square_196_P_0.55,-0.50395040,S.S per site,square-range,SOS-R `J2_11-20`,-0.48593833,3.71
+J1J2/square_256_P_0.5,-0.50590456,S.S per site,squares-wide,SOS-W-STRICT70,-0.496914,1.81
+J1J2/square_256_P_0.6,-0.50915750,S.S per site,square-range,SOS-R `J2_3-5`,-0.47656,6.84
+J1J2/square_256_P_0.44,-0.51983482,S.S per site,squares-wide,SOS-W-STRICT70,-0.51188,1.55
+J1J2/square_256_P_0.45,-0.51712744,S.S per site,squares-wide,SOS-W-STRICT70,-0.50912092,1.57
+J1J2/square_256_P_0.46,-0.51488286,S.S per site,squares-wide,SOS-W-STRICT70,-0.50662,1.63
+J1J2/square_256_P_0.48,-0.51039371,S.S per site,squares-wide,SOS-W-STRICT70,-0.50147,1.78
+J1J2/square_256_P_0.52,-0.50512287,S.S per site,squares-wide,SOS-W-PERIODIC-STRICT2,-0.49215574,2.63
+J1J2/square_256_P_0.55,-0.50395040,S.S per site,square-range,SOS-R `J2_11-20`,-0.48578597,3.74
+J1J2/square_324_P_0.4,-0.53066435,S.S per site,squares-wide,SOS-W-STRICT70,-0.5229,1.48
+J1J2/square_324_P_0.5,-0.50590456,S.S per site,squares-wide,SOS-W-STRICT70,-0.49659,1.88
+J1J2/square_324_P_0.6,-0.50915750,S.S per site,square-range,SOS-R `J2_3-5`,-0.47652,6.85
+J1J2/square_324_P_0.44,-0.51983482,S.S per site,squares-wide,SOS-W-STRICT70,-0.5117900000000001,1.57
+J1J2/square_324_P_0.45,-0.51712744,S.S per site,squares-wide,SOS-W-STRICT70,-0.50906,1.58
+J1J2/square_324_P_0.46,-0.51488286,S.S per site,squares-wide,SOS-W-STRICT70,-0.50651,1.65
+J1J2/square_324_P_0.48,-0.51039371,S.S per site,squares-wide,SOS-W-STRICT70,-0.50139,1.8
+J1J2/square_324_P_0.55,-0.50395040,S.S per site,square-range,SOS-R `J2_11-20`,-0.48589,3.72
+J1J2/square_400_P_0.5,-0.50590456,S.S per site,squares-wide,SOS-W-STRICT70,-0.49679870000000004,1.83
+J1J2/triangular_100_P_0.125,-0.52839230,S.S per site,entropy,ENT16-CORRECTED,-0.510721,3.46
+J1J2/triangular_108_P_0.125,-0.52839230,S.S per site,entropy,ENT16-CORRECTED,-0.51268,3.06
+J1J2/triangular_144_P_0.125,-0.52839230,S.S per site,entropy,ENT16-CORRECTED,-0.51218,3.17
+J1J2/triangular_196_P_0.125,-0.52839230,S.S per site,entropy,ENT16-CORRECTED,-0.51042676,3.52
+J1J2/triangular_400_P_0.125,-0.52839230,S.S per site,entropy,ENT16-CORRECTED,-0.509561,3.7
+ShastrySutherland/square_64_P_J0.8_Jd1,-0.45847830,S.S per site,entropy,ENT-CORRECTED shastry8_15 finite64 transfer,-0.449829,1.92
+ShastrySutherland/square_100_P_J0.8_Jd1,-0.45847830,S.S per site,entropy,ENT-CORRECTED shastry8_15,-0.44934199999999996,2.03
+ShastrySutherland/square_144_P_J0.7_Jd1,-0.39956610,S.S per site,entropy,ENT-CORRECTED shastry7_15,-0.38359354,4.16
+ShastrySutherland/square_144_P_J0.8_Jd1,-0.45847830,S.S per site,entropy,ENT-CORRECTED shastry8_15,-0.449078,2.09
+ShastrySutherland/square_196_P_J0.8_Jd1,-0.45847830,S.S per site,entropy,ENT-CORRECTED shastry8_15,-0.44892899999999997,2.13
+ShastrySutherland/square_256_P_J0.7_Jd1,-0.39956610,S.S per site,entropy,ENT-CORRECTED shastry7_15,-0.38607988,3.49
+ShastrySutherland/square_256_P_J0.8_Jd1,-0.45847830,S.S per site,entropy,ENT-CORRECTED shastry8_15,-0.448881,2.14
+ShastrySutherland/square_324_P_J0.8_Jd1,-0.45847830,S.S per site,entropy,ENT-CORRECTED shastry8_15,-0.448859,2.14
+ShastrySutherland/square_400_O_J0.8_Jd1,-0.45847830,S.S per site,entropy,ENT-CORRECTED shastry8_15,-0.442928,3.51
+Hubbard/chain_24_O_10_8,-0.58634000,t per site,entropy-fermions,FENT-CORRECTED-FINAL,-0.56309964,4.13
+Hubbard/rectangular-4x8_32_PO_14_8,-0.80634700,t per site,fermions-cells,HUB-RANGE `P4x16_28_8`,-0.736390625,9.5
+Hubbard/rectangular-4x8_32_P_14_8,-0.80142100,t per site,fermions-cells,HUB-RANGE-2 `P4x8_14_8r`,-0.768337,4.31
+Hubbard/rectangular-4x12_48_P_21_8,-0.80588500,t per site,fermions-cells,HUB-RANGE `P4x12_21_8`,-0.7662,5.18
+Hubbard/rectangular-4x16_64_O_28_8,-0.82100300,t per site,fermions-cells,HUB-RANGE-2 `w7_U8`,-0.6853698,19.8
+Hubbard/rectangular-4x16_64_PO_26_2,-1.45576600,t per site,fermions,"FSOS `box4_U8_n0875` + `free`, open cell on the 4x32 torus",-1.285265625,13.3
+Hubbard/rectangular-4x16_64_PO_26_8,-1.02368700,t per site,fermions,"FSOS `box4_U8_n0875`, open cell on the 4x32 torus",-0.8533682435,20
+Hubbard/rectangular-4x16_64_PO_28_2,-1.44458500,t per site,fermions,"FSOS `box4_U8_n0875` + `free`, open cell on the 4x32 torus",-1.2614625556,14.5
+Hubbard/rectangular-4x16_64_PO_28_8,-0.90829300,t per site,fermions,"FSOS `box4_U8_n0875`, open cell on the 4x32 torus",-0.7508328125,21
+Hubbard/rectangular-4x16_64_PO_30_2,-1.42370500,t per site,fermions,"FSOS `box4_U8_n0875` + `free`, open cell on the 4x32 torus",-1.2201876833,16.7
+Hubbard/rectangular-4x16_64_PO_30_8,-0.79290000,t per site,fermions,"FSOS `box4_U8_n0875`, open cell on the 4x32 torus",-0.6380015172,24.3
+Hubbard/rectangular-4x16_64_PO_32_2,-1.37633500,t per site,fermions,"FSOS `box4_U8_n1` + `free`, open cell on the 4x32 torus",-1.171279513,17.5
+Hubbard/rectangular-4x16_64_PO_32_8,-0.60162000,t per site,fermions,"FSOS `box4_U8_n1`, open cell on the 4x32 torus",-0.514421875,17
+Hubbard/rectangular-4x16_64_P_28_8,-0.80634700,t per site,fermions-cells,HUB-RANGE `P4x16_28_8`,-0.766455,5.2
+Hubbard/rectangular-4x24_96_P_40_4,-1.29670700,t per site,fermions,FSOS `box4_U8_n0875` + `free`,-1.083196,19.7
+Hubbard/rectangular-6x16_96_P_42_8,-0.83218900,t per site,fermions-cells,HUB-RANGE `n6_U8`,-0.760047,9.49
+Hubbard/rectangular-6x32_192_P_84_8,-0.83290800,t per site,fermions-cells,HUB-RANGE `n6_U8`,-0.758635,9.79
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.1,-0.71154000,t per site,fermions-cells,HUB-RANGE-2 `n6_U12 + n6_U12_tm03`,-0.630167,12.9
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.2,-0.71460000,t per site,fermions-cells,HUB-RANGE-2 `n6_U12 + n6_U12_tm03`,-0.630562,13.3
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.3,-0.71766100,t per site,fermions-cells,HUB-RANGE-2 `n6_U12_tm03`,-0.633551,13.3
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.4,-0.73772000,t per site,fermions-cells,HUB-RANGE-2 `n6_U12_tm03 + n6_U12_tm05`,-0.638865,15.5
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.5,-0.75777900,t per site,fermions-cells,HUB-RANGE-2 `n6_U12_tm05`,-0.645703,17.4
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.35,-0.72769000,t per site,fermions-cells,HUB-RANGE-2 `n6_U12_tm03 + n6_U12_tm05`,-0.635717,14.5
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.45,-0.74774900,t per site,fermions-cells,HUB-RANGE-2 `n6_U12_tm03 + n6_U12_tm05`,-0.641912,16.5
+Hubbard/rectangular-6x48_288_P_120_8,-0.90772000,t per site,fermions-cells,HUB-RANGE `n6_U8`,-0.829878,9.38
+Hubbard/rectangular-6x48_288_P_126_8,-0.83227700,t per site,fermions-cells,HUB-RANGE `n6_U8`,-0.758245,9.76
+Hubbard/rectangular-6x48_288_P_126_12,-0.70779400,t per site,fermions-cells,HUB-RANGE `n6_U12`,-0.634373,11.6
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.1,-0.71096200,t per site,fermions-cells,HUB-RANGE-2 `n6_U12 + n6_U12_tm03`,-0.626553,13.5
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.2,-0.71413000,t per site,fermions-cells,HUB-RANGE-2 `n6_U12 + n6_U12_tm03`,-0.627429,13.8
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.3,-0.71729800,t per site,fermions-cells,HUB-RANGE-2 `n6_U12_tm03`,-0.630879,13.7
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.4,-0.73736000,t per site,fermions-cells,HUB-RANGE-2 `n6_U12_tm03 + n6_U12_tm05`,-0.6381,15.6
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.5,-0.75742200,t per site,fermions-cells,HUB-RANGE-2 `n6_U12_tm05`,-0.647068,17.1
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.35,-0.72732900,t per site,fermions-cells,HUB-RANGE-2 `n6_U12_tm03 + n6_U12_tm05`,-0.634579,14.6
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.45,-0.74739100,t per site,fermions-cells,HUB-RANGE-2 `n6_U12_tm03 + n6_U12_tm05`,-0.642604,16.3
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.1,-0.71755600,t per site,fermions-cells,HUB-RANGE-2 `n6_U12_tp01`,-0.646221,11
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.2,-0.73946600,t per site,fermions-cells,HUB-RANGE-2 `n6_U12_tp01 + n6_U12_tp025`,-0.662622,11.6
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.05,-0.71267500,t per site,fermions-cells,HUB-RANGE-2 `n6_U12 + n6_U12_tp01`,-0.639967,11.4
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.15,-0.72851100,t per site,fermions-cells,HUB-RANGE-2 `n6_U12_tp01 + n6_U12_tp025`,-0.652986,11.6
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.25,-0.75042100,t per site,fermions-cells,HUB-RANGE-2 `n6_U12_tp025`,-0.6734,11.4
+Hubbard/rectangular-6x48_288_P_132_8,-0.75683300,t per site,fermions-cells,HUB-RANGE `n6_U8`,-0.682917,10.8
+Hubbard/rectangular-6x64_384_P_168_8,-0.83290800,t per site,fermions-cells,HUB-RANGE `n6_U8`,-0.757965,9.89
+Hubbard/rectangular-8x10_80_P_35_8_t12_-0.2,-0.79878100,t per site,fermions-cells,HUB-RANGE-2 `P8x10_35_8_tp-0.2`,-0.743659,7.41
+Hubbard/rectangular-8x12_96_P_42_8_t12_-0.2,-0.81459600,t per site,fermions-cells,HUB-RANGE-2 `n8_U8_tm02`,-0.747142,9.03
+Hubbard/rectangular-8x16_128_O_56_8,-0.81695600,t per site,fermions-cells,HUB-RANGE-2 `w9_U8`,-0.71309,14.6
+Hubbard/rectangular-8x16_128_O_60_8,-0.70331900,t per site,fermions-cells,HUB-RANGE-2 `n7_U8_n0933`,-0.60188,16.9
+Hubbard/rectangular-8x16_128_P_56_8,-0.82075400,t per site,fermions-cells,HUB-RANGE-2 `w7_U8`,-0.759058,8.13
+Hubbard/rectangular-8x16_128_P_56_8_t12_-0.2,-0.81455800,t per site,fermions-cells,HUB-RANGE-2 `n8_U8_tm02`,-0.743581,9.55
+Hubbard/rectangular-8x18_144_P_63_8_t12_-0.2,-0.81526200,t per site,fermions-cells,HUB-RANGE-2 `n8_U8_tm02`,-0.7421,9.86
+Hubbard/rectangular-8x20_160_P_70_8_t12_-0.2,-0.81455600,t per site,fermions-cells,HUB-RANGE-2 `n8_U8_tm02`,-0.7433,9.59
+Hubbard/rectangular-8x24_192_P_84_8,-0.82075400,t per site,fermions-cells,HUB-RANGE-2 `w7_U8`,-0.757417,8.36
+Hubbard/rectangular-8x24_192_P_84_8_t12_-0.2,-0.81463500,t per site,fermions-cells,HUB-RANGE-2 `n8_U8_tm02`,-0.74322,9.61
+Hubbard/rectangular-8x32_256_P_112_8,-0.82100300,t per site,fermions-cells,HUB-RANGE-2 `w7_U8`,-0.757675,8.36
+Hubbard/rectangular-8x32_256_P_112_8_t12_-0.2,-0.81535500,t per site,fermions-cells,HUB-RANGE-2 `n8_U8_tm02`,-0.742,9.89
+Hubbard/rectangular-8x48_384_P_176_8,-0.74563600,t per site,fermions-cells,HUB-RANGE-2 `w7_U8`,-0.68103,9.49
+Hubbard/rectangular-10x16_160_O_70_8,-0.81726600,t per site,fermions-cells,HUB-RANGE-2 `w9_U8`,-0.71626,14.1
+Hubbard/rectangular-10x16_160_P_70_8_t12_-0.2,-0.81320200,t per site,fermions-cells,HUB-RANGE-2 `n9_U8_tm02`,-0.7434000000000001,9.39
+Hubbard/rectangular-12x16_192_O_84_8,-0.81551500,t per site,fermions-cells,HUB-RANGE-2 `w9_U8`,-0.72212,12.9
+Hubbard/rectangular-12x16_192_P_84_8,-0.81551500,t per site,fermions-cells,HUB-RANGE-2 `w9_U8`,-0.758165,7.56
+Hubbard/rectangular-12x16_192_P_84_8_t12_-0.2,-0.81315600,t per site,fermions-cells,HUB-RANGE-2 `n9_U8_tm02`,-0.7440000000000001,9.3
+Hubbard/rectangular-14x16_224_P_98_8,-0.81642100,t per site,fermions-cells,HUB-RANGE-2 `w9_U8`,-0.7582990000000001,7.66
+Hubbard/rectangular-16x32_512_P_224_8,-0.81695600,t per site,fermions-cells,HUB-RANGE-2 `w9_U8`,-0.756778,7.95
+Hubbard/rectangular-16x32_512_P_224_8_t12_-0.2,-0.81439600,t per site,fermions-cells,HUB-RANGE-2 `n9_U8_tm02`,-0.739288,10.2
+Hubbard/square_16_O_7_8,-0.80486100,t per site,fermions-cells,HUB-RANGE `P8x8_28_8`,,
+Hubbard/square_16_O_8_8,-0.53564800,t per site,fermions-cells,HUB-RANGE `P8x8_32_8`,,
+Hubbard/square_16_P_5_8,-1.09710700,t per site,fermions-cells,HUB-RANGE `P4x4_5_8`,,
+Hubbard/square_16_P_7_8,-0.77310500,t per site,fermions-cells,HUB-RANGE `P4x4_7_8r`,,
+Hubbard/square_36_O_16_8,-0.79063200,t per site,fermions-cells,HUB-RANGE-2 `w9_U8`,-0.6573063,20.3
+Hubbard/square_36_O_17_8,-0.68806900,t per site,fermions-cells,HUB-RANGE-2 `n7_U8_n0933`,-0.5599001,22.9
+Hubbard/square_36_PA_18_2,-1.28395900,t per site,fermions-cells,HUB-RANGE-2 `n6_U4_n1 + free`,,
+Hubbard/square_36_PA_18_4,-0.90922800,t per site,fermions-cells,HUB-RANGE-2 `n6_U4_n1`,,
+Hubbard/square_36_PA_18_6,-0.72749800,t per site,fermions-wide,FSOS-W `mid_U6_n1`,,
+Hubbard/square_36_PA_18_8,-0.57950400,t per site,entropy-fermions,FENT-CORRECTED-FINAL,,
+Hubbard/square_36_P_18_2,-1.16174000,t per site,fermions-cells,HUB-RANGE-2 `P6x6_18_2`,,
+Hubbard/square_36_P_18_4,-0.86945500,t per site,fermions-cells,HUB-RANGE-2 `P6x6_18_4`,,
+Hubbard/square_36_P_18_6,-0.66935300,t per site,fermions-cells,HUB-RANGE-2 `P6x6_18_6`,,
+Hubbard/square_36_P_18_8,-0.53537200,t per site,fermions-cells,HUB-RANGE-2 `P6x6_18_8r`,,
+Hubbard/square_50_P_21_8,-0.92556500,t per site,fermions-wide,FSOS-W `mid_U8_n0875`,-0.823276,12.4
+Hubbard/square_64_O_31_8,-0.63613900,t per site,fermions-cells,HUB-RANGE-2 `n7_U8_n0933`,-0.53226028,19.5
+Hubbard/square_64_PA_32_2,-1.23079600,t per site,fermions-cells,HUB-RANGE-2 `n7_U2_n1`,,
+Hubbard/square_64_PA_32_4,-0.90200100,t per site,fermions-cells,HUB-RANGE-2 `n7_U4_n1`,,
+Hubbard/square_64_PA_32_6,-0.68656700,t per site,fermions-cells,HUB-RANGE-2 `n7_U6_n1`,,
+Hubbard/square_64_PA_32_8,-0.54658000,t per site,fermions-cells,HUB-RANGE `n7_U8_n1`,,
+Hubbard/square_64_PO_32_8,-0.54658000,t per site,fermions-cells,HUB-RANGE `n7_U8_n1`,,
+Hubbard/square_64_P_14_4,-1.07805000,t per site,fermions-cells,HUB-RANGE-2 `P8x8_14_4`,-1.07147806,0.613
+Hubbard/square_64_P_22_4,-1.19611200,t per site,fermions-cells,HUB-RANGE-2 `P8x8_22_4`,-1.185808065628125,0.869
+Hubbard/square_64_P_25_-4,-2.43591900,t per site,fermions-cells,HUB-RANGE-2 `particle-hole P8x8_32_4`,,
+Hubbard/square_64_P_25_-8,-3.66064800,t per site,fermions-cells,HUB-RANGE `particle-hole P8x8_32_8`,,
+Hubbard/square_64_P_25_4,-1.14375300,t per site,fermions-cells,HUB-RANGE-2 `P8x8_25_4`,-1.1315206098265624,1.08
+Hubbard/square_64_P_25_8,-0.94869800,t per site,fermions-cells,HUB-RANGE-2 `P8x8_25_8`,-0.916452,3.52
+Hubbard/square_64_P_28_-2,-2.04765600,t per site,fermions-cells,HUB-RANGE-2 `particle-hole P8x8_32_2`,,
+Hubbard/square_64_P_28_-4,-2.62341900,t per site,fermions-cells,HUB-RANGE-2 `particle-hole P8x8_32_4`,,
+Hubbard/square_64_P_28_-8,-4.03564800,t per site,fermions-cells,HUB-RANGE `particle-hole P8x8_32_8`,,
+Hubbard/square_64_P_28_4,-1.04817600,t per site,fermions-cells,HUB-RANGE `P8x8_28_4`,-1.015872,3.18
+Hubbard/square_64_P_28_8_t12_-0.2,-0.79852300,t per site,fermions-cells,HUB-RANGE `P8x8_28_8_tp-0.2`,-0.75058,6.39
+Hubbard/square_64_P_32_-4,-2.87341900,t per site,fermions-cells,HUB-RANGE-2 `particle-hole P8x8_32_4`,,
+Hubbard/square_64_P_32_-8,-4.53564800,t per site,fermions-cells,HUB-RANGE `particle-hole P8x8_32_8`,,
+Hubbard/square_64_P_32_2,-1.17265600,t per site,fermions-cells,HUB-RANGE-2 `P8x8_32_2`,,
+Hubbard/square_64_P_32_4,-0.87341900,t per site,fermions-cells,HUB-RANGE-2 `P8x8_32_4`,,
+Hubbard/square_64_P_32_6,-0.68662400,t per site,fermions-cells,HUB-RANGE-2 `n7_U6_n1`,,
+Hubbard/square_64_P_32_8,-0.53564800,t per site,fermions-cells,HUB-RANGE `P8x8_32_8`,,
+Hubbard/square_100_PA_50_2,-1.23051500,t per site,fermions-cells,HUB-RANGE-2 `n7_U2_n1`,,
+Hubbard/square_100_PA_50_4,-0.89352800,t per site,fermions-cells,HUB-RANGE-2 `n9_U4_n1`,,
+Hubbard/square_100_PA_50_6,-0.68665100,t per site,fermions-cells,HUB-RANGE-2 `n7_U6_n1`,,
+Hubbard/square_100_PA_50_8,-0.54663900,t per site,fermions-cells,HUB-RANGE `n7_U8_n1`,,
+Hubbard/square_100_P_40_4,-1.13014300,t per site,fermions-cells,HUB-RANGE-2 `P10x10_40_4`,-1.11260534702,1.58
+Hubbard/square_100_P_50_4,-0.89325800,t per site,fermions-cells,HUB-RANGE-2 `n9_U4_n1`,,
+Hubbard/square_100_P_50_6,-0.68662300,t per site,fermions-cells,HUB-RANGE-2 `n7_U6_n1`,,
+Hubbard/square_100_P_50_8,-0.54674100,t per site,fermions-cells,HUB-RANGE `n7_U8_n1`,,
+Hubbard/square_144_PA_72_2,-1.23051600,t per site,fermions-cells,HUB-RANGE-2 `n7_U2_n1`,,
+Hubbard/square_144_PA_72_4,-0.89320700,t per site,fermions-cells,HUB-RANGE-2 `n9_U4_n1`,,
+Hubbard/square_144_PA_72_6,-0.68657400,t per site,fermions-cells,HUB-RANGE-2 `n7_U6_n1`,,
+Hubbard/square_144_PA_72_8,-0.54658000,t per site,fermions-cells,HUB-RANGE `n7_U8_n1`,,
+Hubbard/square_144_P_58_4,-1.14149000,t per site,fermions-cells,HUB-RANGE-2 `n11_U4_n0833`,-1.1076481523680557,3.06
+Hubbard/square_144_P_60_2,-1.30414100,t per site,fermions-cells,HUB-RANGE-2 `P12x12_60_2`,-1.296682,0.575
+Hubbard/square_144_P_60_4,-1.10105300,t per site,fermions-cells,HUB-RANGE-2 `P12x12_60_4`,-1.077833,2.15
+Hubbard/square_144_P_60_6,-0.98559000,t per site,fermions-cells,HUB-RANGE-2 `n9_U6`,-0.929887,5.99
+Hubbard/square_144_P_60_10,-0.83280700,t per site,fermions-cells,HUB-RANGE-2 `n7_U10_n0833`,-0.765174,8.84
+Hubbard/square_144_P_60_15,-0.73667500,t per site,fermions-cells,HUB-RANGE-2 `n7_U15_n0833`,-0.668632,10.2
+Hubbard/square_144_P_63_-2,-2.10545600,t per site,fermions-cells,HUB-RANGE-2 `particle-hole n7_U2_n1`,,
+Hubbard/square_144_P_63_-8,-4.04658000,t per site,fermions-cells,HUB-RANGE `particle-hole n7_U8_n1`,-4.015899999999999,0.764
+Hubbard/square_144_P_63_8,-0.81288800,t per site,fermions-cells,HUB-RANGE-2 `P12x12_63_8`,-0.758252,7.21
+Hubbard/square_144_P_63_8_t12_-0.2,-0.81315600,t per site,fermions-cells,HUB-RANGE-2 `n9_U8_tm02`,-0.74425,9.26
+Hubbard/square_144_P_72_4,-0.89320700,t per site,fermions-cells,HUB-RANGE-2 `n9_U4_n1`,,
+Hubbard/square_144_P_72_6,-0.68662400,t per site,fermions-cells,HUB-RANGE-2 `n7_U6_n1`,,
+Hubbard/square_144_P_72_8,-0.54658000,t per site,fermions-cells,HUB-RANGE `n7_U8_n1`,,
+Hubbard/square_196_PA_98_2,-1.23053300,t per site,fermions-cells,HUB-RANGE-2 `n7_U2_n1`,,
+Hubbard/square_196_PA_98_4,-0.89346500,t per site,fermions-cells,HUB-RANGE-2 `n9_U4_n1`,,
+Hubbard/square_196_PA_98_6,-0.68666600,t per site,fermions-cells,HUB-RANGE-2 `n7_U6_n1`,,
+Hubbard/square_196_PA_98_8,-0.54678600,t per site,fermions-cells,HUB-RANGE `n7_U8_n1`,,
+Hubbard/square_196_P_98_2,-1.23076900,t per site,fermions-cells,HUB-RANGE-2 `n7_U2_n1`,,
+Hubbard/square_196_P_98_4,-0.89338200,t per site,fermions-cells,HUB-RANGE-2 `n9_U4_n1`,,
+Hubbard/square_196_P_98_6,-0.68674900,t per site,fermions-cells,HUB-RANGE-2 `n7_U6_n1`,,
+Hubbard/square_196_P_98_8,-0.54679600,t per site,fermions-cells,HUB-RANGE `n7_U8_n1`,,
+Hubbard/square_256_O_112_8,-0.81695600,t per site,fermions-cells,HUB-RANGE-2 `w9_U8`,-0.728,12.2
+Hubbard/square_256_O_112_8_t12_-0.2,-0.81439600,t per site,fermions-cells,HUB-RANGE-2 `n9_U8_tm02`,-0.7097,14.8
+Hubbard/square_256_PA_107_8,-0.88693900,t per site,fermions-cells,HUB-RANGE-2 `w9_U8`,-0.823329,7.73
+Hubbard/square_256_PA_128_2,-1.23066400,t per site,fermions-cells,HUB-RANGE-2 `n7_U2_n1`,,
+Hubbard/square_256_PA_128_4,-0.89355100,t per site,fermions-cells,HUB-RANGE-2 `n9_U4_n1`,,
+Hubbard/square_256_PA_128_6,-0.68680200,t per site,fermions-cells,HUB-RANGE-2 `n7_U6_n1`,,
+Hubbard/square_256_PA_128_8,-0.54694000,t per site,fermions-cells,HUB-RANGE `n7_U8_n1`,,
+Hubbard/square_256_P_106_8,-0.89949500,t per site,fermions-cells,HUB-RANGE-2 `w9_U8`,-0.837877,7.35
+Hubbard/square_256_P_108_8,-0.87150200,t per site,fermions-cells,HUB-RANGE-2 `w9_U8`,-0.811984,7.33
+Hubbard/square_256_P_109_8,-0.85750500,t per site,fermions-cells,HUB-RANGE-2 `w9_U8`,-0.798962,7.33
+Hubbard/square_256_P_110_8,-0.84350900,t per site,fermions-cells,HUB-RANGE-2 `w9_U8`,-0.785301,7.41
+Hubbard/square_256_P_111_8,-0.82951200,t per site,fermions-cells,HUB-RANGE-2 `w9_U8`,-0.771957,7.46
+Hubbard/square_256_P_112_-4,-2.64320700,t per site,fermions-cells,HUB-RANGE-2 `particle-hole n9_U4_n1`,,
+Hubbard/square_256_P_112_-8,-4.04658000,t per site,fermions-cells,HUB-RANGE `particle-hole n7_U8_n1`,,
+Hubbard/square_256_P_112_4,-1.07393300,t per site,fermions-cells,HUB-RANGE-2 `n9_U4`,-1.029162,4.35
+Hubbard/square_256_P_112_6,-0.92208700,t per site,fermions-cells,HUB-RANGE-2 `n9_U6`,-0.865923,6.49
+Hubbard/square_256_P_112_8,-0.81551500,t per site,fermions-cells,HUB-RANGE-2 `w9_U8`,-0.760115,7.29
+Hubbard/square_256_P_112_8_t12_-0.1,-0.81433600,t per site,fermions-cells,HUB-RANGE-2 `n9_U8_tm02 + w9_U8`,-0.744006,9.45
+Hubbard/square_256_P_112_8_t12_-0.2,-0.81315600,t per site,fermions-cells,HUB-RANGE-2 `n9_U8_tm02`,-0.7466,8.91
+Hubbard/square_256_P_112_8_t12_-0.3,-0.82157900,t per site,fermions-cells,HUB-RANGE-2 `n7_U8_tm03`,-0.743157,10.6
+Hubbard/square_256_P_113_8,-0.80151900,t per site,fermions-cells,HUB-RANGE-2 `w9_U8`,-0.744552,7.65
+Hubbard/square_256_P_114_4,-1.05609500,t per site,fermions-cells,HUB-RANGE-2 `n9_U4`,-1.008494,4.72
+Hubbard/square_256_P_114_6,-0.89827400,t per site,fermions-cells,HUB-RANGE-2 `n9_U6`,-0.840579,6.86
+Hubbard/square_256_P_114_8,-0.78752200,t per site,fermions-cells,HUB-RANGE-2 `w9_U8`,-0.730384,7.82
+Hubbard/square_256_P_115_8,-0.77352500,t per site,fermions-cells,HUB-RANGE-2 `w9_U8`,-0.715837,8.06
+Hubbard/square_256_P_116_8,-0.75952900,t per site,fermions-cells,HUB-RANGE-2 `w9_U8`,-0.701353,8.29
+Hubbard/square_256_P_117_8,-0.74553200,t per site,fermions-cells,HUB-RANGE-2 `w9_U8`,-0.68678,8.55
+Hubbard/square_256_P_118_8,-0.73153500,t per site,fermions-cells,HUB-RANGE-2 `w9_U8`,-0.67231,8.81
+Hubbard/square_256_P_120_8,-0.70290600,t per site,fermions-cells,HUB-RANGE-2 `n7_U8_n0933`,-0.641571,9.56
+Hubbard/square_256_P_128_-4,-2.89320700,t per site,fermions-cells,HUB-RANGE-2 `particle-hole n9_U4_n1`,,
+Hubbard/square_256_P_128_-8,-4.54658000,t per site,fermions-cells,HUB-RANGE `particle-hole n7_U8_n1`,,
+Hubbard/square_256_P_128_2,-1.23093300,t per site,fermions-cells,HUB-RANGE-2 `n7_U2_n1`,,
+Hubbard/square_256_P_128_4,-0.89320700,t per site,fermions-cells,HUB-RANGE-2 `n9_U4_n1`,,
+Hubbard/square_256_P_128_6,-0.68662400,t per site,fermions-cells,HUB-RANGE-2 `n7_U6_n1`,,
+Hubbard/square_256_P_128_8,-0.54658000,t per site,fermions-cells,HUB-RANGE `n7_U8_n1`,,
+Hubbard/square_288_P_120_2,-1.40317600,t per site,fermions-wide,FSOS-W `mid_U4_n0875` + `free`,-1.297741,8.12
+Hubbard/square_288_P_120_4,-1.20555900,t per site,fermions-wide,FSOS-W `mid_U4_n0875`,-1.077835,11.9
+Hubbard/square_288_P_120_6,-1.07156300,t per site,fermions-wide,FSOS-W `mid_U4_n0875` + `mid_U8_n0875`,-0.92889,15.4
+Hubbard/square_400_P_175_8_t12_-0.2,-0.81384300,t per site,fermions-cells,HUB-RANGE-2 `n9_U8_tm02`,-0.74382,9.41
+Hubbard/square_576_P_252_8_t12_-0.2,-0.81315800,t per site,fermions-cells,HUB-RANGE-2 `n9_U8_tm02`,-0.74585,9.02
+Hubbard/square_1024_P_448_8,-0.81695600,t per site,fermions-cells,HUB-RANGE-2 `w9_U8`,-0.758727,7.67
+Hubbard/square_1024_P_448_8_t12_-0.2,-0.81439600,t per site,fermions-cells,HUB-RANGE-2 `n9_U8_tm02`,-0.7476,8.93
+tJ/rectangular-6x16_96_PO_h8_J0.35,-0.59865000,t per site,entropy-fermions,FENT-CORRECTED,-0.547475,9.35
+tJ/square_18_P_h2_J0.4,-0.69807700,t per site,entropy-fermions,FENT-CORRECTED,,
+tJ/square_26_P_h2_J0.4,-0.63756100,t per site,entropy-fermions,FENT-CORRECTED,,
+tJ/square_26_P_h4_J0.4,-0.77372300,t per site,entropy-fermions,FENT-CORRECTED,,
+tJ/square_64_P_h8_J0.4,-0.70878500,t per site,entropy-fermions,FENT-CORRECTED,-0.6655421561200039,6.5
+tJ/square_144_O_h18_J0.4,-0.70319600,t per site,entropy-fermions,FENT-CORRECTED,-0.63032,11.6
+BoseHubbard/square_64_P_b64_U8.5,-1.56210800,J per site,bose-hubbard,BOSE-BSOS-STRICT8,-1.544668,1.13
+BoseHubbard/square_64_P_b64_U16.8,-0.55921700,J per site,bose-hubbard,BOSE-BSOS-STRICT8,-0.54783,2.08
+BoseHubbard/square_64_P_b64_U17,-0.54831900,J per site,bose-hubbard,BOSE-BSOS-STRICT8,-0.53804,1.91
+BoseHubbard/square_100_P_b100_U16,-0.60717800,J per site,bose-hubbard,BOSE-BSOS-STRICT8,-0.58972,2.96
+BoseHubbard/square_100_P_b100_U20,-0.43538300,J per site,bose-hubbard,BOSE-BSOS-STRICT8,-0.43329,0.483
+BoseHubbard/square_144_P_b144_U16.8,-0.55723600,J per site,bose-hubbard,BOSE-BSOS-STRICT8,-0.5432,2.58
+BoseHubbard/square_256_P_b256_U16.8,-0.56601700,J per site,bose-hubbard,BOSE-BSOS-STRICT8,-0.54191,4.45
+BoseHubbard/square_400_P_b400_U16.8,-0.56317400,J per site,bose-hubbard,BOSE-BSOS-STRICT8,-0.54182,3.94
+TFIsing/square_64_O_3,-3.16687420,J per site,ising,"TFIS-RPC, interior: 8 x 8 torus",-3.164198983926696,0.0845
+TFIsing/square_64_P_3.05,-3.24626760,J per site,ising,"TFIS-RPC, sum of squares on 8 x 8",-3.24164594,0.143
+TFIsing/square_100_O_3,-3.17359870,J per site,ising,"TFIS-RPC, interior: 8 x 8 torus",-3.1699812074230094,0.114
+TFIsing/square_121_O_2,-2.40291350,J per site,ising,"TFIS-RPC, interior: 4 x 6 torus",-2.400760103317377,0.0897
+TFIsing/square_121_O_2.5,-2.75126910,J per site,ising,"TFIS-RPC, interior: 4 x 6 torus",-2.7424363534260245,0.322
+TFIsing/square_121_O_2.8,-3.00047280,J per site,ising,"TFIS-RPC, interior: 4 x 6 torus",-2.991063969459106,0.315
+TFIsing/square_121_O_2.9,-3.08802630,J per site,ising,"TFIS-RPC, interior: line in h",-3.0807524686948287,0.236
+TFIsing/square_121_O_3,-3.17608960,J per site,ising,"TFIS-RPC, interior: 8 x 8 torus",-3.1721106743360075,0.125
+TFIsing/square_121_O_3.1,-3.26822620,J per site,ising,"TFIS-RPC, interior: line in h",-3.2645742447431116,0.112
+TFIsing/square_121_O_3.2,-3.36160330,J per site,ising,"TFIS-RPC, interior: line in h",-3.3578535410201273,0.112
+TFIsing/square_121_O_3.5,-3.64349110,J per site,ising,"TFIS-RPC, interior: 4 x 6 torus",-3.6411613405933654,0.064
+TFIsing/square_121_O_4,-4.12185280,J per site,ising,"TFIS-RPC, interior: 4 x 6 torus",-4.1207113631624335,0.0277
+TFIsing/square_144_O_2,-2.41145920,J per site,ising,"TFIS-RPC, interior: 4 x 6 torus",-2.40960263,0.077
+TFIsing/square_144_O_2.5,-2.75595150,J per site,ising,TFIS-RPC-OMITTED-O144,,
+TFIsing/square_144_O_3,-3.17818390,J per site,ising,TFIS-RPC-OMITTED-O144,,
+TFIsing/square_144_O_3.5,-3.64501430,J per site,ising,TFIS-RPC-OMITTED-O144,,
+TFIsing/square_144_O_4,-4.12304240,J per site,ising,TFIS-RPC-OMITTED-O144,,
+TFIsing/square_256_P_3.05,-3.24626760,J per site,ising,"TFIS-RPC, from the 8 x 8 torus",-3.239612922,0.205
+TFIsing/square_400_O_3,-3.18759980,J per site,ising,"TFIS-RPC, interior: 8 x 8 torus",-3.18197,0.177
+TFIsing/square_441_O_2,-2.45295540,J per site,ising,"TFIS-RPC, interior: 4 x 6 torus",-2.452194235,0.031
+TFIsing/square_441_O_2.5,-2.77918300,J per site,ising,"TFIS-RPC, interior: 4 x 6 torus",-2.773464624,0.206
+TFIsing/square_441_O_2.8,-3.01795890,J per site,ising,"TFIS-RPC, interior: 4 x 6 torus",-3.007376501,0.352
+TFIsing/square_441_O_2.9,-3.10295040,J per site,ising,"TFIS-RPC, interior: line in h",-3.092937066,0.324
+TFIsing/square_441_O_3,-3.18828480,J per site,ising,"TFIS-RPC, interior: 8 x 8 torus",-3.1824931,0.182
+TFIsing/square_441_O_3.1,-3.27949940,J per site,ising,"TFIS-RPC, interior: line in h",-3.274079021,0.166
+TFIsing/square_441_O_3.2,-3.37244460,J per site,ising,"TFIS-RPC, interior: line in h",-3.366728873,0.17
+TFIsing/square_441_O_3.5,-3.65234210,J per site,ising,"TFIS-RPC, interior: 4 x 6 torus",-3.648733241,0.0989
+TFIsing/square_441_O_4,-4.12872720,J per site,ising,"TFIS-RPC, interior: 4 x 6 torus",-4.12694,0.0433
+HEG3D/bcc_27_P_27_0_30,-0.02622949,Ha per electron,dilute-gas,HEG-ZPF-STRICT-CHORD29,-0.022541000000000002,16.4
+HEG3D/bcc_27_P_27_0_70,-0.01185106,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.010693,10.8
+HEG3D/bcc_27_P_27_0_90,-0.00929055,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.008496,9.35
+HEG3D/bcc_64_P_32_32_80,-0.01039425,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.009441763,10.1
+HEG3D/bcc_64_P_32_32_90,-0.00927385,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.00846166,9.6
+HEG3D/bcc_64_P_32_32_100,-0.00837347,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.007696383,8.8
+HEG3D/bcc_64_P_32_32_125,-0.00674201,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.006239455485018,8.05
+HEG3D/bcc_64_P_64_0_80,-0.01039425,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.009441763,10.1
+HEG3D/bcc_64_P_64_0_90,-0.00927385,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.00845631,9.67
+HEG3D/bcc_64_P_64_0_100,-0.00837347,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.007696383,8.8
+HEG3D/bcc_64_P_64_0_125,-0.00674201,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.00624309,7.99
+HEG3D/bcc_216_P_108_108_80,-0.01038411,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.0093763,10.7
+HEG3D/bcc_216_P_108_108_90,-0.00926527,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.00843572,9.83
+HEG3D/bcc_216_P_108_108_100,-0.00836609,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.00765917,9.23
+HEG3D/bcc_216_P_108_108_125,-0.00673664,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.006235030000000001,8.05
+HEG3D/bcc_216_P_216_0_80,-0.01038411,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.00939055,10.6
+HEG3D/bcc_216_P_216_0_90,-0.00926527,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.00843484,9.85
+HEG3D/bcc_216_P_216_0_100,-0.00836609,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.0076584,9.24
+HEG3D/bcc_216_P_216_0_125,-0.00673664,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.006235040000000001,8.04
+HEG3D/bcc_512_P_256_256_80,-0.01038164,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.0093843,10.6
+HEG3D/bcc_512_P_256_256_90,-0.00926319,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.00843112,9.87
+HEG3D/bcc_512_P_256_256_100,-0.00836429,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.00765566,9.26
+HEG3D/bcc_512_P_256_256_125,-0.00673533,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.00623185,8.08
+HEG3D/bcc_512_P_512_0_80,-0.01038164,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.00938865,10.6
+HEG3D/bcc_512_P_512_0_90,-0.00926319,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.00843318,9.84
+HEG3D/bcc_512_P_512_0_100,-0.00836429,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.0076578,9.23
+HEG3D/bcc_512_P_512_0_125,-0.00673533,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.00623263,8.07
+HEG3D/fcc_130_P_65_65_30,-0.02671769,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.02269445,17.7
+HEG3D/fcc_130_P_65_65_40,-0.02026623,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.01765762,14.8
+HEG3D/fcc_130_P_65_65_50,-0.01635015,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.01447817,12.9
+HEG3D/fcc_130_P_65_65_60,-0.01371506,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-RS60,-0.01228322,11.7
+HEG3D/fcc_130_P_65_65_70,-0.01181834,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.01067545,10.7
+HEG3D/fcc_130_P_65_65_80,-0.01038693,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.00944484,9.97
+HEG3D/fcc_130_P_65_65_100,-0.00836815,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.00767014,9.1
+HEG3D/fcc_136_P_85_51_30,-0.02669737,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.02265498,17.8
+HEG3D/fcc_136_P_85_51_40,-0.02026540,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.01763647,14.9
+HEG3D/fcc_136_P_85_51_50,-0.01634954,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.01446607,13
+HEG3D/fcc_136_P_85_51_60,-0.01371459,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-RS60,-0.01227557,11.7
+HEG3D/fcc_136_P_85_51_70,-0.01181796,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.01067011,10.8
+HEG3D/fcc_136_P_85_51_80,-0.01038662,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.00944214,10
+HEG3D/fcc_137_P_137_0_30,-0.02645750,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-RS60,-0.02251857,17.5
+HEG3D/fcc_137_P_137_0_40,-0.02020744,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-RS60,-0.01757504,15
+HEG3D/fcc_137_P_137_0_50,-0.01634083,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-RS60,-0.01442969,13.2
+HEG3D/fcc_137_P_137_0_60,-0.01371451,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-RS60,-0.01225151,11.9
+HEG3D/fcc_137_P_137_0_70,-0.01181790,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.01065273,10.9
+HEG3D/fcc_137_P_137_0_80,-0.01038657,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.00942819,10.2
+HEG3D/fcc_137_P_137_0_100,-0.00836788,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.00767416,9.04
+HEG3D/fcc_140_P_105_35_30,-0.02666312,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.02261478,17.9
+HEG3D/fcc_140_P_105_35_40,-0.02026489,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.01761924,15
+HEG3D/fcc_140_P_105_35_50,-0.01634917,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.01445764,13.1
+HEG3D/fcc_140_P_105_35_60,-0.01371430,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-RS60,-0.0122706,11.8
+HEG3D/fcc_140_P_105_35_70,-0.01181773,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.0106673,10.8
+HEG3D/fcc_140_P_105_35_80,-0.01038643,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.00944012,10
+HEG3D/fcc_140_P_105_35_100,-0.00836778,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.00766795,9.13
+HEG3D/fcc_152_P_133_19_30,-0.02659824,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.02257397,17.8
+HEG3D/fcc_152_P_133_19_40,-0.02025275,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.01759467,15.1
+HEG3D/fcc_152_P_133_19_50,-0.01634816,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.01443656,13.2
+HEG3D/fcc_152_P_133_19_60,-0.01371351,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-RS60,-0.01225287,11.9
+HEG3D/fcc_152_P_133_19_70,-0.01181710,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.01065157,10.9
+HEG3D/fcc_152_P_133_19_80,-0.01038591,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.009376899999999999,10.8
+HEG3D/fcc_169_P_169_0_30,-0.02646036,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-RS60,-0.0224527,17.8
+HEG3D/fcc_169_P_169_0_40,-0.02020708,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-RS60,-0.0175196,15.3
+HEG3D/fcc_169_P_169_0_50,-0.01633933,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-RS60,-0.01443504,13.2
+HEG3D/fcc_169_P_169_0_60,-0.01371260,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-RS60,-0.012208,12.3
+HEG3D/fcc_169_P_169_0_70,-0.01181636,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.0106553,10.9
+HEG3D/fcc_169_P_169_0_80,-0.01038530,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.0094298,10.1
+HEG3D/fcc_178_P_89_89_40,-0.02026116,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.01763037,14.9
+HEG3D/fcc_178_P_89_89_50,-0.01634644,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.01446138,13
+HEG3D/fcc_178_P_89_89_60,-0.01371218,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-RS60,-0.01227161,11.7
+HEG3D/fcc_178_P_89_89_70,-0.01181603,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.01066663,10.8
+HEG3D/fcc_178_P_89_89_80,-0.01038502,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.00943754,10
+HEG3D/fcc_178_P_89_89_100,-0.00836675,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.00766595,9.14
+HEG3D/fcc_181_P_181_0_30,-0.02645247,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-RS60,-0.02251024,17.5
+HEG3D/fcc_181_P_181_0_40,-0.02020371,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-RS60,-0.01756905,15
+HEG3D/fcc_181_P_181_0_50,-0.01633787,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-RS60,-0.0144254,13.3
+HEG3D/fcc_181_P_181_0_60,-0.01371205,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-RS60,-0.01224833,12
+HEG3D/fcc_181_P_181_0_70,-0.01181592,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.01064968,11
+HEG3D/fcc_181_P_181_0_80,-0.01038493,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.00942554,10.2
+HEG3D/fcc_181_P_181_0_100,-0.00836669,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.00767222,9.05
+HEG3D/fcc_184_P_115_69_30,-0.02669635,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.022661,17.8
+HEG3D/fcc_184_P_115_69_40,-0.02026072,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.01763813,14.9
+HEG3D/fcc_184_P_115_69_50,-0.01634611,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.01446447,13
+HEG3D/fcc_184_P_115_69_60,-0.01371193,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-RS60,-0.01227369,11.7
+HEG3D/fcc_184_P_115_69_70,-0.01181582,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.01066877,10.8
+HEG3D/fcc_184_P_115_69_80,-0.01038485,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.00943994,10
+HEG3D/fcc_184_P_161_23_30,-0.02659706,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.02257584,17.8
+HEG3D/fcc_184_P_161_23_40,-0.02025082,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.01759466,15.1
+HEG3D/fcc_184_P_161_23_50,-0.01634611,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.014436,13.2
+HEG3D/fcc_184_P_161_23_60,-0.01371193,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-RS60,-0.0121877,12.5
+HEG3D/fcc_184_P_161_23_70,-0.01181582,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.01065064,10.9
+HEG3D/fcc_184_P_161_23_80,-0.01038485,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.00942485,10.2
+HEG3D/fcc_188_P_141_47_30,-0.02666319,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.02262433,17.9
+HEG3D/fcc_188_P_141_47_40,-0.02026043,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.01762072,15
+HEG3D/fcc_188_P_141_47_50,-0.01634590,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.01445732,13.1
+HEG3D/fcc_188_P_141_47_60,-0.01371177,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-RS60,-0.01227194,11.7
+HEG3D/fcc_188_P_141_47_70,-0.01181569,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.01066682,10.8
+HEG3D/fcc_188_P_141_47_80,-0.01038475,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.00943901,10
+HEG3D/fcc_188_P_141_47_100,-0.00836655,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.0076677,9.11
+HEG3D/fcc_216_P_189_27_30,-0.02658911,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.02255261,17.9
+HEG3D/fcc_216_P_189_27_40,-0.02024746,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.0175805,15.2
+HEG3D/fcc_216_P_189_27_50,-0.01634466,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.01442669,13.3
+HEG3D/fcc_216_P_189_27_60,-0.01371081,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-RS60,-0.01224549,12
+HEG3D/fcc_216_P_189_27_70,-0.01181492,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.01064577,11
+HEG3D/fcc_216_P_189_27_80,-0.01038411,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.0093712,10.8
+HEG3D/fcc_226_P_113_113_40,-0.02025825,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.01760851,15
+HEG3D/fcc_226_P_113_113_50,-0.01634430,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.01446102,13
+HEG3D/fcc_226_P_113_113_60,-0.01371053,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-RS60,-0.01227244,11.7
+HEG3D/fcc_226_P_113_113_70,-0.01181470,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.01066603,10.8
+HEG3D/fcc_226_P_113_113_80,-0.01038392,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.00943804,10
+HEG3D/fcc_226_P_113_113_100,-0.00836595,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.00766518,9.14
+HEG3D/fcc_229_P_229_0_30,-0.02643613,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-RS60,-0.0224595,17.7
+HEG3D/fcc_229_P_229_0_40,-0.02019638,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-RS60,-0.0175376,15.2
+HEG3D/fcc_229_P_229_0_50,-0.01633436,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-RS60,-0.0144043,13.4
+HEG3D/fcc_229_P_229_0_60,-0.01371045,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-RS60,-0.0122326,12.1
+HEG3D/fcc_229_P_229_0_70,-0.01181463,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.0106378,11.1
+HEG3D/fcc_229_P_229_0_80,-0.01038387,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.0094156,10.3
+HEG3D/fcc_229_P_229_0_100,-0.00836591,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.007665,9.14
+HEG3D/fcc_232_P_145_87_30,-0.02669076,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.02264217,17.9
+HEG3D/fcc_232_P_145_87_40,-0.02025797,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.01762584,14.9
+HEG3D/fcc_232_P_145_87_50,-0.01634409,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.0144585,13
+HEG3D/fcc_232_P_145_87_60,-0.01371037,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-RS60,-0.0122696,11.7
+HEG3D/fcc_232_P_145_87_70,-0.01181457,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.01066385,10.8
+HEG3D/fcc_232_P_145_87_80,-0.01038382,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.00943744,10
+HEG3D/fcc_244_P_183_61_30,-0.02666136,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.02261748,17.9
+HEG3D/fcc_244_P_183_61_40,-0.02025745,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.01761737,15
+HEG3D/fcc_244_P_183_61_50,-0.01634371,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.01443404,13.2
+HEG3D/fcc_244_P_183_61_60,-0.01371008,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-RS60,-0.01226633,11.8
+HEG3D/fcc_244_P_183_61_70,-0.01181433,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.0106623,10.8
+HEG3D/fcc_244_P_183_61_80,-0.01038362,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.00943594,10
+HEG3D/fcc_244_P_183_61_100,-0.00836573,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.00764,9.5
+HEG3D/fcc_274_P_137_137_30,-0.02670247,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.02265198,17.9
+HEG3D/fcc_274_P_137_137_40,-0.02025636,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.01763007,14.9
+HEG3D/fcc_274_P_137_137_50,-0.01634291,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.01445701,13
+HEG3D/fcc_274_P_137_137_60,-0.01370945,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-RS60,-0.01226796,11.8
+HEG3D/fcc_274_P_137_137_70,-0.01181383,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.01066246,10.8
+HEG3D/fcc_274_P_137_137_80,-0.01038321,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.00943517,10
+HEG3D/rect-3x3x2_36_P_18_18_10,-0.07102839,Ha per electron,dilute-gas,HEG-ZPF-STRICT-CHORD29,-0.05373963888888889,32.2
+HEG3D/rect-3x3x2_36_P_18_18_50,-0.01638614,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.014497947222194444,13
+HEG3D/rect-3x3x2_36_P_18_18_80,-0.01040545,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.009456197222222221,10
+HEG3D/rect-3x3x2_36_P_18_18_86.6,-0.00963638,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.008790258333333334,9.63
+HEG3D/rect-3x3x2_36_P_18_18_100,-0.00838163,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.007692872222222222,8.95
+HEG3D/sc_7_P_7_0_50,-0.01643857,Ha per electron,dilute-gas,HEG-ZPF-STRICT-CHORD29,-0.01466089,12.1
+HEG3D/sc_7_P_7_0_100,-0.00845888,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.007746545,9.2
+HEG3D/sc_14_P_7_7_15,-0.04971933,Ha per electron,dilute-gas,HEG-ZPF-STRICT-CHORD29,-0.04092782,21.5
+HEG3D/sc_14_P_7_7_20,-0.03866307,Ha per electron,dilute-gas,HEG-ZPF-STRICT-CHORD29,-0.032490732,19
+HEG3D/sc_14_P_7_7_30,-0.02669109,Ha per electron,dilute-gas,HEG-ZPF-STRICT-CHORD29,-0.02297792151170248,16.2
+HEG3D/sc_14_P_7_7_60,-0.01380340,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-RS60,-0.012382130612732996,11.5
+HEG3D/sc_14_P_7_7_70,-0.01188941,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.010748650477642856,10.6
+HEG3D/sc_14_P_7_7_80,-0.01044570,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.009502326549,9.93
+HEG3D/sc_14_P_7_7_90,-0.00931739,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.00852191628,9.33
+HEG3D/sc_14_P_7_7_100,-0.00841093,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.00773024,8.81
+HEG3D/sc_19_P_19_0_20,-0.03763131,Ha per electron,dilute-gas,HEG-ZPF-STRICT-CHORD29,-0.03201095,17.6
+HEG3D/sc_19_P_19_0_100,-0.00839831,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.00771899,8.8
+HEG3D/sc_27_P_27_0_30,-0.02622835,Ha per electron,dilute-gas,HEG-ZPF-STRICT-CHORD29,-0.0228184,14.9
+HEG3D/sc_27_P_27_0_70,-0.01185106,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.01074986,10.2
+HEG3D/sc_27_P_27_0_90,-0.00929056,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.00853156,8.9
+HEG3D/sc_54_P_27_27_10,-0.06965258,Ha per electron,dilute-gas,HEG-ZPF-STRICT-CHORD29,-0.054448,27.9
+HEG3D/sc_54_P_27_27_15,-0.04982260,Ha per electron,dilute-gas,HEG-ZPF-STRICT-CHORD29,-0.04036462,23.4
+HEG3D/sc_54_P_27_27_20,-0.03863728,Ha per electron,dilute-gas,HEG-ZPF-STRICT-CHORD29,-0.0320524,20.5
+HEG3D/sc_54_P_27_27_50,-0.01636955,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.0145015,12.9
+HEG3D/sc_54_P_27_27_100,-0.00837541,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.00769203,8.88
+HEG3D/sc_66_P_33_33_20,-0.03919462,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.0319016,22.9
+HEG3D/sc_114_P_57_57_20,-0.03913480,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.03179945,23.1
+HEG3D/sc_128_P_64_64_110,-0.00762897,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.0071121,7.27
+HEG3D/sc_128_P_64_64_200,-0.00426321,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.0040615,4.97
+HEG3D/sc_162_P_81_81_20,-0.03916885,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.03186326,22.9
+HEG3D/sc_246_P_123_123_20,-0.03912259,Ha per electron,dilute-gas,HEG3D-ZPF-STRICT-TRANSFER141,-0.03175185,23.2
+HEG2D/square_21_P_21_0_40,-0.02611260,Ha per electron,dilute-gas,HEG2D-ZPF-SELF-REFINE15,-0.024498822472202718,6.59
+HEG2D/square_21_P_21_0_75,-0.01410880,Ha per electron,dilute-gas,HEG2D-ZPF-SELF-TRANSFER20,-0.01349676,4.53
+HEG2D/square_26_P_13_13_5,-0.18569965,Ha per electron,dilute-gas,HEG2D-ZPF-SQRT-CHORD10,-0.1501827,23.6
+HEG2D/square_26_P_13_13_10,-0.09934008,Ha per electron,dilute-gas,HEG2D-ZPF-SQRT-CHORD10,-0.08575254,15.8
+HEG2D/square_26_P_13_13_20,-0.05129260,Ha per electron,dilute-gas,HEG2D-ZPF-SQRT5,-0.04645489,10.4
+HEG2D/square_26_P_13_13_30,-0.03457490,Ha per electron,dilute-gas,HEG2D-ZPF-SELF-TRANSFER20,-0.03201501,8
+HEG2D/square_26_P_13_13_50,-0.02098700,Ha per electron,dilute-gas,HEG2D-ZPF-SELF-REFINE15,-0.01983866,5.79
+HEG2D/square_37_P_37_0_20,-0.05073752,Ha per electron,dilute-gas,HEG2D-ZPF-SELF-CHORD18,-0.04635088,9.46
+HEG2D/square_37_P_37_0_40,-0.02610980,Ha per electron,dilute-gas,HEG2D-ZPF-SELF-REFINE15,-0.02445297,6.78
+HEG2D/square_37_P_37_0_75,-0.01410880,Ha per electron,dilute-gas,HEG2D-ZPF-SELF-TRANSFER20,-0.01348035717822998,4.66
+HEG2D/square_42_P_21_21_5,-0.18655714,Ha per electron,dilute-gas,HEG2D-ZPF-SQRT-CHORD10,-0.15083683,23.7
+HEG2D/square_42_P_21_21_10,-0.09948299,Ha per electron,dilute-gas,HEG2D-ZPF-SQRT-CHORD10,-0.08578257,16
+HEG2D/square_42_P_21_21_20,-0.05129260,Ha per electron,dilute-gas,HEG2D-ZPF-SQRT5,-0.04643245,10.5
+HEG2D/square_42_P_21_21_30,-0.03457490,Ha per electron,dilute-gas,HEG2D-ZPF-SELF-TRANSFER20,-0.0319937,8.07
+HEG2D/square_42_P_21_21_50,-0.02098700,Ha per electron,dilute-gas,HEG2D-ZPF-SELF-REFINE15,-0.01982684,5.85
+HEG2D/square_57_P_57_0_10,-0.09548450,Ha per electron,dilute-gas,HEG2D-ZPF-SELF-CHORD18,-0.08463611,12.8
+HEG2D/square_57_P_57_0_20,-0.05072475,Ha per electron,dilute-gas,HEG2D-ZPF-SELF-CHORD18,-0.04626832,9.63
+HEG2D/square_57_P_57_0_40,-0.02610800,Ha per electron,dilute-gas,HEG2D-ZPF-SELF-REFINE15,-0.024425487665025593,6.89
+HEG2D/square_57_P_57_0_75,-0.01410880,Ha per electron,dilute-gas,HEG2D-ZPF-SELF-TRANSFER20,-0.01347152,4.73
+HEG2D/square_58_P_29_29_5,-0.18617103,Ha per electron,dilute-gas,HEG2D-ZPF-SQRT-CHORD10,-0.14995638,24.2
+HEG2D/square_58_P_29_29_10,-0.09941864,Ha per electron,dilute-gas,HEG2D-ZPF-SQRT-CHORD10,-0.08558323,16.2
+HEG2D/square_58_P_29_29_20,-0.05129260,Ha per electron,dilute-gas,HEG2D-ZPF-SQRT5,-0.04638442,10.6
+HEG2D/square_58_P_29_29_30,-0.03457490,Ha per electron,dilute-gas,HEG2D-ZPF-SELF-TRANSFER20,-0.03197366,8.14
+HEG2D/square_58_P_29_29_50,-0.02098700,Ha per electron,dilute-gas,HEG2D-ZPF-SELF-REFINE15,-0.0198194,5.89
+HEG2D/square_69_P_69_0_10,-0.09556639,Ha per electron,dilute-gas,HEG2D-ZPF-SELF-CHORD18,-0.08480227,12.7
+HEG2D/square_69_P_69_0_20,-0.05074067,Ha per electron,dilute-gas,HEG2D-ZPF-SELF-CHORD18,-0.04630106,9.59
+HEG2D/square_69_P_69_0_40,-0.02610970,Ha per electron,dilute-gas,HEG2D-ZPF-SELF-REFINE15,-0.02443233,6.87
+HEG2D/square_69_P_69_0_75,-0.01410880,Ha per electron,dilute-gas,HEG2D-ZPF-SELF-TRANSFER20,-0.013491119,4.58
+HEG2D/square_74_P_37_37_5,-0.18644980,Ha per electron,dilute-gas,HEG2D-ZPF-SQRT-CHORD10,-0.15024447,24.1
+HEG2D/square_74_P_37_37_10,-0.09946510,Ha per electron,dilute-gas,HEG2D-ZPF-SQRT-CHORD10,-0.08561842,16.2
+HEG2D/square_74_P_37_37_20,-0.05129260,Ha per electron,dilute-gas,HEG2D-ZPF-SQRT5,-0.04638629,10.6
+HEG2D/square_74_P_37_37_30,-0.03457490,Ha per electron,dilute-gas,HEG2D-ZPF-SELF-TRANSFER20,-0.03197117,8.14
+HEG2D/square_74_P_37_37_50,-0.02098700,Ha per electron,dilute-gas,HEG2D-ZPF-SELF-REFINE15,-0.01981716,5.9
+HEG2D/square_90_P_45_45_30,-0.03457490,Ha per electron,dilute-gas,HEG2D-ZPF-SELF-TRANSFER20,-0.03196655,8.16
+HEG2D/square_113_P_113_0_10,-0.09554350,Ha per electron,dilute-gas,HEG2D-ZPF-SELF-CHORD18,-0.0846115,12.9
+HEG2D/square_113_P_113_0_20,-0.05073525,Ha per electron,dilute-gas,HEG2D-ZPF-SELF-CHORD18,-0.04624479,9.71
+HEG2D/square_113_P_113_0_40,-0.02610850,Ha per electron,dilute-gas,HEG2D-ZPF-SELF-REFINE15,-0.02441424,6.94
+HEG2D/square_113_P_113_0_75,-0.01410880,Ha per electron,dilute-gas,HEG2D-ZPF-SELF-TRANSFER20,-0.01349192655311,4.57
+HEG2D/square_114_P_57_57_5,-0.18631373,Ha per electron,dilute-gas,HEG2D-ZPF-SQRT-CHORD10,-0.14991214,24.3
+HEG2D/square_114_P_57_57_10,-0.09944243,Ha per electron,dilute-gas,HEG2D-ZPF-SQRT-CHORD10,-0.08553491,16.3
+HEG2D/square_114_P_57_57_20,-0.05129260,Ha per electron,dilute-gas,HEG2D-ZPF-SQRT5,-0.04636143,10.6
+HEG2D/square_114_P_57_57_30,-0.03457490,Ha per electron,dilute-gas,HEG2D-ZPF-SELF-TRANSFER20,-0.03189484445672353,8.4
+HEG2D/square_114_P_57_57_50,-0.02098700,Ha per electron,dilute-gas,HEG2D-ZPF-SELF-REFINE15,-0.01977236,6.14
+HEG2D/triangular_16_P_16_0_30,-0.03456410,Ha per electron,dilute-gas,HEG2D-ZPF-SELF-TRANSFER20,-0.03202187,7.94
+HEG2D/triangular_91_P_91_0_30,-0.03456300,Ha per electron,dilute-gas,HEG2D-ZPF-SELF-TRANSFER20,-0.031942895799999996,8.2
+HEG2D/triangular_91_P_91_0_40,-0.02613030,Ha per electron,dilute-gas,HEG2D-ZPF-SELF-TRANSFER20,-0.0244420227,6.91
+HEG2D/triangular_169_P_169_0_30,-0.03456230,Ha per electron,dilute-gas,HEG2D-ZPF-SELF-TRANSFER20,-0.0319258,8.26

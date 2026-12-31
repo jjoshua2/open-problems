@@ -1,0 +1,25 @@
+tj U/J=0.4 patch 3x2 PO N=1+1: E_open -5.14403529  (0 s)
+   product of 2 mirrored patches 3x2 N=1+1: norm 1.0000000000  <H_torus> -10.3547372538  copies (E_open - seam term) -10.3547372538   difference +2.7e-14
+tj U/J=0.4 patch 3x2 PO N=2+2: E_open -5.13753119  (0 s)
+   product of 2 mirrored patches 3x2 N=2+2: norm 1.0000000000  <H_torus> -10.5417290403  copies (E_open - seam term) -10.5417290403   difference -5.3e-15
+tj U/J=0.4 patch 2x2 O N=1+1: E_open -3.03548938  (0 s)
+   product of 4 mirrored patches 2x2 N=1+1: norm 1.0000000000  <H_torus> -12.5419575030  copies (E_open - seam term) -12.5419575030   difference +4.3e-14
+hubbard U/J=8.0 patch 3x2 PO N=2+2: E_open -5.62793804  (0 s)
+   product of 2 mirrored patches 3x2 N=2+2: norm 1.0000000000  <H_torus> -11.2558760701  copies (E_open - seam term) -11.2558760701   difference -8.9e-15
+tj U/J=0.4 patch 3x2 PO N=1+0: E_open -3.00000000  torus 3x4 / copies -3.75089440  + seams least 0.008333, true 0.008333: ok (margin 0.74256, without the seam term 0.75089)  (0 s)
+tj U/J=0.4 patch 3x2 PO N=1+1: E_open -5.14403529  torus 3x4 / copies -5.35098951  + seams least 0.033333, true 0.033333: ok (margin 0.17362, without the seam term 0.20695)  (0 s)
+tj U/J=0.4 patch 3x2 PO N=2+1: E_open -5.19627764  torus 3x4 / copies -6.05391764  + seams least 0.075000, true 0.075000: ok (margin 0.78264, without the seam term 0.85764)  (1 s)
+tj U/J=0.4 patch 3x2 PO N=2+2: E_open -5.13753119  torus 3x4 / copies -5.71935937  + seams least 0.133333, true 0.133333: ok (margin 0.44849, without the seam term 0.58183)  (2 s)
+tj U/J=0.4 patch 3x2 PO N=3+2: E_open -3.87234468  torus 3x4 / copies -4.65853649  + seams least 0.208333, true 0.208657: ok (margin 0.57786, without the seam term 0.78619)  (1 s)
+tj U/J=0.4 patch 3x2 PO N=3+3: E_open -2.12111026  torus 3x4 / copies -2.67364354  + seams least 0.300000, true 0.300000: ok (margin 0.25253, without the seam term 0.55253)  (0 s)
+tj U/J=2.0 patch 3x2 PO N=1+0: E_open -3.00000000  torus 3x4 / copies -4.00000000  + seams least 0.041667, true 0.041667: ok (margin 0.95833, without the seam term 1.00000)  (0 s)
+tj U/J=2.0 patch 3x2 PO N=1+1: E_open -6.00000000  torus 3x4 / copies -6.41421356  + seams least 0.166667, true 0.166667: ok (margin 0.24755, without the seam term 0.41421)  (0 s)
+tj U/J=2.0 patch 3x2 PO N=2+1: E_open -7.00000000  torus 3x4 / copies -8.63069264  + seams least 0.375000, true 0.375000: ok (margin 1.25569, without the seam term 1.63069)  (1 s)
+tj U/J=2.0 patch 3x2 PO N=2+2: E_open -9.23606798  torus 3x4 / copies -10.49864715  + seams least 0.666667, true 0.666667: ok (margin 0.59591, without the seam term 1.26258)  (2 s)
+tj U/J=2.0 patch 3x2 PO N=3+2: E_open -9.20440155  torus 3x4 / copies -11.96901284  + seams least 1.041667, true 1.049132: ok (margin 1.72294, without the seam term 2.76461)  (1 s)
+tj U/J=2.0 patch 3x2 PO N=3+3: E_open -10.60555128  torus 3x4 / copies -13.36821769  + seams least 1.500000, true 1.500000: ok (margin 1.26267, without the seam term 2.76267)  (0 s)
+tj U/J=0.4 patch 2x2 O N=1+0: E_open -2.00000000  torus 4x4 / copies -2.77970733  + seams least 0.025000, true 0.025000: ok (margin 0.75471, without the seam term 0.77971)  (0 s)
+tj U/J=0.4 patch 2x2 O N=1+1: E_open -3.03548938  torus 4x4 / copies -3.87624085  + seams least 0.100000, true 0.100000: ok (margin 0.74075, without the seam term 0.84075)  (94 s)
+hubbard U/J=8.0 patch 3x2 PO N=1+1: E_open -5.38638320  torus 3x4 / copies -5.51893696  + seams least 0.000000, true 0.000000: ok (margin 0.13255, without the seam term 0.13255)  (0 s)
+hubbard U/J=8.0 patch 3x2 PO N=2+1: E_open -5.66456349  torus 3x4 / copies -6.53357162  + seams least 0.000000, true 0.000000: ok (margin 0.86901, without the seam term 0.86901)  (1 s)
+hubbard U/J=8.0 patch 3x2 PO N=2+2: E_open -5.62793804  torus 3x4 / copies -6.32002708  + seams least 0.000000, true 0.000000: ok (margin 0.69209, without the seam term 0.69209)  (11 s)

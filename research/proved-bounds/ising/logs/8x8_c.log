@@ -1,0 +1,3 @@
+8x8pp 2.8 [187, 232, 18, 51] 316027 moments, 268534 variables, set up 25s
+    30      24s energy -3.0276066 dual -3.0053988 floor -5.0625337 step 1.37e+00 primal 1.1e-02 dual 1.2e-02 rho 3.0e-04 rejected 0
+    60      46s energy -3.0338753 dual -3.0158835 floor -4.3823889 step 7.78e-01 primal 3.8e-03 dual 5.2e-03 rho 3.0e-04 rejected 0

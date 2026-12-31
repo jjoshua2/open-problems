@@ -1,0 +1,9 @@
+four pairs: least nonzero eigenvalue 30.000000, largest coefficient 27.667 < 28
+2831 moments, energy per site -0.446350905131, from moments -0.446350905131
+stationarity: 34 equations, largest violation 2.2e-13
+Gram block of 89 operators, sectors [48, 41, 89, 48, 41]: least eigenvalue -1.3e-15
+Gram block of 45 operators, sectors [24, 21, 45, 24, 21]: least eigenvalue -2.5e-15
+Gram block of 23 operators, sectors [13, 10, 23, 13, 10]: least eigenvalue -4.7e-17
+ground-state block of 13 operators, sectors [8, 5, 13, 8, 5]: least eigenvalue -4.4e-16
+970 free entries, 2171 moments left, largest difference 1.8e-15
+maps are adjoint; all passed

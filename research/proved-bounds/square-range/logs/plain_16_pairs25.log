@@ -1,0 +1,7 @@
+n25 keys 158432 width 14 8 s
+n25 setup 14 s [107, 44, 40, 44] 298 0.549694 vars 11212 lu 1033518
+n25    100      16s energy -0.5308260 dual -0.3150369 floor -7.9394813 step 4.00e-01 primal 2.6e-03 least -7.1e-03 rho 1.0e-02 rejected 0
+n25    200      38s energy -0.6455391 dual -0.5372894 floor -3.7740372 step 1.96e-01 primal 8.9e-04 least -7.2e-03 rho 1.0e-02 rejected 0
+n25    125      36s energy -0.6696382 dual -0.6519065 floor -1.7901816 step 1.37e-01 primal 5.5e-04 least -2.6e-03 rho 4.0e-03 rejected 0
+n25    250      76s energy -0.6745194 dual -0.6572686 floor -1.5461643 step 8.46e-02 primal 3.2e-04 least -1.7e-03 rho 4.0e-03 rejected 0
+n25    125      45s energy -0.6784046 dual -0.6663490 floor -1.2941702 step 1.12e-01 primal 3.9e-04 least -7.9e-04 rho 1.5e-03 rejected 0

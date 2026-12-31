@@ -1,0 +1,16 @@
+4x6 open 1 0 h 3   : H - (-75.949780996) >= 0 in whole numbers, 0 violations of 8388608, smallest v 15801531247621; control above the lowest energy: 8388608 violations
+4x6 open 1 1 h 3   : H - (-75.492774945) >= 0 in whole numbers, 0 violations of 8388608, smallest v 39011663567814; control above the lowest energy: 8388608 violations
+4x6 open 0 0 h 2.5 : H - (-67.515104664) >= 0 in whole numbers, 0 violations of 8388608, smallest v 235043892853; control above the lowest energy: 8388608 violations
+4x6 open 0 0 h 2.8 : H - (-72.933436602) >= 0 in whole numbers, 0 violations of 8388608, smallest v 1288749329288; control above the lowest energy: 8388608 violations
+4x6 open 0 0 h 2   : H - (-60.273331339) >= 0 in whole numbers, 0 violations of 8388608, smallest v 9466778960; control above the lowest energy: 8388608 violations
+4x6 open 0 0 h 3.5 : H - (-87.899748364) >= 0 in whole numbers, 0 violations of 8388608, smallest v 18514304411675; control above the lowest energy: 8388608 violations
+4x6 open 0 0 h 4   : H - (-99.276079513) >= 0 in whole numbers, 0 violations of 8388608, smallest v 57321066080369; control above the lowest energy: 8388608 violations
+4x6 open 1 0 h 2.5 : H - (-65.269528431) >= 0 in whole numbers, 0 violations of 8388608, smallest v 1911950861116; control above the lowest energy: 8388608 violations
+4x6 open 1 0 h 2.8 : H - (-71.558492394) >= 0 in whole numbers, 0 violations of 8388608, smallest v 7738475436127; control above the lowest energy: 8388608 violations
+4x6 open 1 0 h 2.9 : H - (-73.740698818) >= 0 in whole numbers, 0 violations of 8388608, smallest v 11257884179327; control above the lowest energy: 8388608 violations
+4x6 open 1 0 h 3.1 : H - (-78.180109217) >= 0 in whole numbers, 0 violations of 8388608, smallest v 21507690678224; control above the lowest energy: 8388608 violations
+4x6 open 1 0 h 3.2 : H - (-80.427625741) >= 0 in whole numbers, 0 violations of 8388608, smallest v 28509775477795; control above the lowest energy: 8388608 violations
+4x6 open 1 0 h 2   : H - (-56.480238135) >= 0 in whole numbers, 0 violations of 8388608, smallest v 73828740971; control above the lowest energy: 8388608 violations
+4x6 open 1 0 h 3.5 : H - (-87.246881969) >= 0 in whole numbers, 0 violations of 8388608, smallest v 58518379745322; control above the lowest energy: 8388608 violations
+4x6 open 1 0 h 4   : H - (-98.779110808) >= 0 in whole numbers, 0 violations of 8388608, smallest v 144494798057481; control above the lowest energy: 8388608 violations
+proved 15 of 15

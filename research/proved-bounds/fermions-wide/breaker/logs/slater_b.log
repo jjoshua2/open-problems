@@ -1,0 +1,12 @@
+plane waves 29+29: cell 8 x 8 PA, density 0.875000, 4968589 Gram numbers, 787 products X, 35 s
+   mid_U4_n0875         energy +1.015885136865 certificate +1.015885136865 difference -6.0e-15   (floor -1.160458, sum of blocks 2.174345, least block +1.8e-05, stationarity +2.0e-03)
+   mid_U8_n0875         energy +1.781510136865 certificate +1.781510136865 difference -5.6e-17   (floor -0.862556, sum of blocks 2.642349, least block +2.4e-06, stationarity +1.7e-03)
+   mid_U8_n1            energy +1.781510136865 certificate +1.781510136865 difference +5.0e-15   (floor -0.956603, sum of blocks 2.736558, least block +2.4e-06, stationarity +1.6e-03)
+   mid_U8_tm02_n0875    energy +1.854763918498 certificate +1.854763918498 difference -1.0e-16   (floor -0.852140, sum of blocks 2.701016, least block +2.3e-06, stationarity +5.9e-03)
+   mid_U12_tp025_n0875  energy +2.455567909824 certificate +2.455567909824 difference -7.4e-15   (floor -0.782051, sum of blocks 3.248764, least block +2.4e-06, stationarity -1.1e-02)
+   mid_U12_tm05_n0875   energy +2.730269590947 certificate +2.730269590947 difference -3.1e-16   (floor -0.800673, sum of blocks 3.522210, least block +2.3e-06, stationarity +8.7e-03)
+   mid_U6_n1            energy +1.398697636865 certificate +1.398697636865 difference -8.4e-15   (floor -1.046765, sum of blocks 2.444129, least block +4.7e-06, stationarity +1.3e-03)
+   mid_U8_tm03_n0875    energy +1.891390809315 certificate +1.891390809315 difference -4.5e-15   (floor -0.859692, sum of blocks 2.743629, least block +2.4e-06, stationarity +7.5e-03)
+   mid_U10_n0875        energy +2.164322636865 certificate +2.164322636865 difference +2.1e-15   (floor -0.789554, sum of blocks 2.957289, least block +2.3e-06, stationarity -3.4e-03)
+   changed              energy +1.015885136865 certificate +1.015885137244 difference -3.8e-10   (floor -1.160458, sum of blocks 2.174345, least block +1.8e-05, stationarity +2.0e-03)
+   time 38 s

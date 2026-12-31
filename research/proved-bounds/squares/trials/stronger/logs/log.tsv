@@ -1,0 +1,54 @@
+t2	J2=1/2 L=6	{'triples': 2}	moments 9397	eqs 38	blocks [38, 27, 37, 17, 8, 4]	floor -0.517326	primal -0.518917	0.035 s/step	setup 9s	total 54s	0.29 GB
+t5	J2=1/2 L=6	{}	moments 34949	eqs 60	blocks [142, 63, 37, 17, 8, 4]	floor -0.511379	primal -0.511675	0.143 s/step	setup 21s	total 192s	0.46 GB
+t2_warm	J2=1/2 L=6	{'triples': 2}	moments 9397	eqs 38	blocks [38, 27, 37, 17, 8, 4]	floor -0.517317	primal -0.518889	0.047 s/step	setup 8s	total 27s	0.28 GB
+t2_stat	J2=1/2 L=6	dict(triples=2,odd=18,fives=8)	moments 9397	eqs 76	blocks [38, 27, 37, 17, 8, 4]	floor -0.517326	primal -0.518917	0.033 s/step	setup 15s	total 58s	0.29 GB
+t2_spin	J2=1/2 L=6	dict(triples=2,spin3=2,t7far=1)	moments 9397	eqs 38	blocks [38, 27, 37, 17, 8, 4, 4]	floor -0.517294	primal -0.518948	0.036 s/step	setup 7s	total 53s	0.28 GB
+t2_gs3	J2=1/2 L=6	dict(triples=2,gs7=2)	moments 9397	eqs 38	blocks [38, 27, 37, 17, 8, 16]	floor -0.518108	primal -0.519372	0.031 s/step	setup 9s	total 52s	0.28 GB
+t2_gs33	J2=1/2 L=6	dict(triples=2,gs7=2,gs3=2)	moments 9397	eqs 38	blocks [38, 27, 37, 17, 8, 16, 4]	floor -0.518178	primal -0.519405	0.035 s/step	setup 10s	total 55s	0.29 GB
+t2_onlyE0	J2=1/2 L=6	dict(spec=base(2)+E0())	moments 7716	eqs 30	blocks [38, 27, 37, 8]	floor -0.517120	primal -0.518108	0.018 s/step	setup 4s	total 27s	0.16 GB
+t2_none	J2=1/2 L=6	dict(spec=base(2))	moments 2566	eqs 16	blocks [38, 27, 37]	floor -0.518612	primal -0.518938	0.011 s/step	setup 3s	total 17s	0.12 GB
+t2_E0far	J2=1/2 L=6	dict(spec=base(2)+E0(A,2))	moments 21572	eqs 54	blocks [38, 27, 37, 23]	floor -0.517375	primal -0.518675	0.129 s/step	setup 39s	total 211s	1.07 GB
+t2_E0q	J2=1/2 L=6	dict(spec=base(2)+E0(2,2,2))	moments 23363	eqs 34	blocks [38, 27, 37, 11]	floor -0.517272	primal -0.517941	0.076 s/step	setup 34s	total 134s	1.03 GB
+a_none	J2=1/2 L=6	dict(spec=base(2))	moments 2566>2566	eqs 16	blocks [38, 27, 37]	floor -0.518587	primal -0.518661	0.014 s/step	setup 3s	total 38s	0.12 GB
+a_E0	J2=1/2 L=6	dict(spec=base(2)+E0())	moments 7716>2633	eqs 30	blocks [38, 27, 37, 8]	floor -0.517066	primal -0.517327	0.016 s/step	setup 5s	total 45s	0.12 GB
+a_E0far	J2=1/2 L=6	dict(spec=base(2)+E0(A,2))	moments 21572>2831	eqs 54	blocks [38, 27, 37, 23]	floor -0.516608	primal -0.517422	0.023 s/step	setup 9s	total 66s	0.13 GB
+a_E0q	J2=1/2 L=6	dict(spec=base(2)+E0(2,2,2))	moments 23363>2691	eqs 34	blocks [38, 27, 37, 11]	floor -0.516637	primal -0.517081	0.019 s/step	setup 23s	total 69s	0.13 GB
+a_E0t5	J2=1/2 L=6	dict(spec=base(2)+E0(2,5))	moments 48296>5774	eqs 67	blocks [38, 27, 37, 44]	floor -0.517791	primal -0.519217	0.026 s/step	setup 41s	total 105s	0.48 GB
+c_nochi	J2=1/2 L=6	dict(spec=[(0,[(0,0),(1,A),(2,2),(10,2)]),(0,[(3,0),(4,A),(9,2)]),(0,[(6,A)])]+E0(A,2))	moments 21572>2089	eqs 54	blocks [38, 23, 19, 23]	floor -0.517224	primal -0.518027	0.014 s/step	setup 6s	total 40s	0.15 GB
+c_q0A	J2=1/2 L=6	dict(spec=[(0,[(0,0),(1,A),(2,2),(10,2)]),(0,[(3,0),(4,A),(5,2),(9,(5,lambda d:d[1]==1 and d[2]<=2))]),(0,[(6,A)])]+E0(A,2))	moments 153843>20440	eqs 62	blocks [38, 111, 19, 23]	floor -0.513975	primal -0.514606	0.050 s/step	setup 56s	total 180s	2.76 GB
+c_t5col	J2=1/2 L=6	dict(spec=[(0,[(0,0),(1,A),(2,(4,lambda d:d[2]<=2 or (d[1]==1 and d[2]==4))),(10,2)]),(0,[(3,0),(4,A),(5,2),(9,2)]),(0,[(6,A)])]+E0(A,2))	moments 21836>2472	eqs 54	blocks [44, 27, 19, 23]	floor -0.514879	primal -0.515217	0.014 s/step	setup 7s	total 44s	0.19 GB
+c_t5b11	J2=1/2 L=6	dict(spec=[(0,[(0,0),(1,A),(2,(5,lambda d:d[0]==1)),(10,2)]),(0,[(3,0),(4,A),(5,2),(9,2)]),(0,[(6,A)])]+E0(A,2))	moments 28242>8930	eqs 58	blocks [92, 27, 19, 23]	floor -0.512437	primal -0.512561	0.035 s/step	setup 7s	total 92s	1.01 GB
+c_q1A	J2=1/2 L=6	dict(spec=[(0,[(0,0),(1,A),(2,2),(10,(5,lambda d:d[1]==1 and d[2]==1))]),(0,[(3,0),(4,A),(5,2),(9,2)]),(0,[(6,A)])]+E0(A,2))	moments 65623>28280	eqs 54	blocks [134, 27, 19, 23]	floor -0.512996	primal -0.513493	0.097 s/step	setup 30s	total 269s	0.60 GB
+a_E0far_b	J2=1/2 L=6	dict(spec=base(2)+E0(A,2))	moments 21572>2744	eqs 54	blocks [38, 27, 37, 23]	floor -0.516843	primal -0.517456	0.015 s/step	setup 6s	total 44s	0.13 GB
+d_full5	J2=1/2 L=6	dict(spec=base(5)+E0(A,2))	moments 43851>32984	eqs 67	blocks [142, 63, 37, 23]	floor -0.511169	primal -0.511409	0.093 s/step	setup 9s	total 233s	0.41 GB
+e_T1	J2=1/2 L=6	mk(bond3(1,5))	moments 28242>13307	eqs 58	blocks [54, 27, 19, 23]	floor -0.515681	dual -0.515667	primal -0.515838	0.017 s/step	setup 6s	total 47s	0.15 GB
+e_T2	J2=1/2 L=6	mk(bond3(2,5))	moments 34659>21989	eqs 66	blocks [78, 27, 19, 23]	floor -0.513567	dual -0.513554	primal -0.513687	0.030 s/step	setup 7s	total 79s	0.19 GB
+e_T1q0b1	J2=1/2 L=6	mk(bond3(1,5),q0=bond4(1,5))	moments 66156>20614	eqs 62	blocks [54, 40, 19, 23]	floor -0.515483	dual -0.515436	primal -0.515608	0.027 s/step	setup 9s	total 77s	0.23 GB
+e_T1q1b1	J2=1/2 L=6	mk(bond3(1,5),q1=bond4(1,5))	moments 62469>20514	eqs 62	blocks [80, 27, 19, 23]	floor -0.514013	dual -0.513997	primal -0.514166	0.029 s/step	setup 9s	total 80s	0.20 GB
+e_T1far	J2=1/2 L=6	mk(bond3(1,10))	moments 44248>34727	eqs 62	blocks [78, 27, 19, 23]	floor -0.514743	dual -0.514738	primal -0.514888	0.034 s/step	setup 6s	total 90s	0.22 GB
+g_t2_515	J2=1/2 L=6	dict(spec=base(2)+E0(A,2),after=with_energy(-0.515))	moments 21572>2744	eqs 63	blocks [38, 27, 37, 23]	floor -0.516843	dual -0.516592	primal -0.517456	0.014 s/step	setup 5s	total 40s	0.13 GB
+g_t2_513	J2=1/2 L=6	dict(spec=base(2)+E0(A,2),after=with_energy(-0.513))	moments 21572>2744	eqs 63	blocks [38, 27, 37, 23]	floor -0.516843	dual -0.516592	primal -0.517456	0.014 s/step	setup 5s	total 39s	0.13 GB
+g2_t2_515	J2=1/2 L=6	dict(spec=base(2)+E0(A,2),after=with_energy(-0.515))	moments 21572>2721	eqs 25	blocks [38, 27, 37, 23]	floor -0.515756	dual -0.515740	primal -0.515888	0.014 s/step	setup 5s	total 39s	0.13 GB
+g2_t2_513	J2=1/2 L=6	dict(spec=base(2)+E0(A,2),after=with_energy(-0.513))	moments 21572>2721	eqs 25	blocks [38, 27, 37, 23]	floor -0.515076	dual -0.515068	primal -0.515075	0.014 s/step	setup 5s	total 40s	0.12 GB
+a_E0far_c	J2=1/2 L=6	dict(spec=base(2)+E0(A,2))	moments 21572>2721	eqs 16	blocks [38, 27, 37, 23]	floor -0.516101	dual -0.516074	primal -0.516489	0.016 s/step	setup 5s	total 46s	0.13 GB
+s_loc	J2=1/2 L=6	dict(spec=base(5)+E0())	moments 34549>32804	eqs 47	blocks [142, 63, 37, 8]	floor -0.511307	dual -0.511236	primal -0.511345	0.093 s/step	setup 9s	total 232s	0.39 GB
+k_base	J2=1/2 L=6	mk(2)	moments 21572>2633	eqs 16	blocks [38, 27, 19, 23]	floor -0.517269	proved -0.517270	dual -0.516697	primal -0.517350	0.013 s/step	setup 5s	total 36s	0.11 GB
+h_light	J2=1/2 L=6	mk(nn(5),q1=has(SQ,L4,T4,Z4),q0=has(SQ,L4,T4,Z4))	moments 76110>41631	eqs 58	blocks [188, 75, 19, 23]	floor -0.509820	proved -0.509821	dual -0.509010	primal -0.509466	0.157 s/step	setup 43s	total 238s	0.67 GB
+h_noq0	J2=1/2 L=6	mk(nn(5),q1=has(SQ,L4,T4,Z4))	moments 71964>36177	eqs 58	blocks [188, 27, 19, 23]	floor -0.509419	proved -0.509419	dual -0.509092	primal -0.509512	0.139 s/step	setup 25s	total 197s	0.53 GB
+k_L4	J2=1/2 L=6	mk(2,q1=has(SQ,L4))	moments 34772>12480	eqs 38	blocks [86, 27, 19, 23]	floor -0.514437	proved -0.514437	dual -0.514435	primal -0.514916	0.034 s/step	setup 11s	total 94s	0.21 GB
+k_T4	J2=1/2 L=6	mk(2,q1=has(SQ,T4))	moments 25593>6611	eqs 34	blocks [62, 27, 19, 23]	floor -0.515067	proved -0.515067	dual -0.514988	primal -0.515509	0.020 s/step	setup 7s	total 55s	0.15 GB
+k_Z4	J2=1/2 L=6	mk(2,q1=has(SQ,Z4))	moments 25562>6601	eqs 35	blocks [62, 27, 19, 23]	floor -0.515253	proved -0.515253	dual -0.515231	primal -0.515817	0.019 s/step	setup 8s	total 54s	0.15 GB
+k_BENT	J2=1/2 L=6	mk(2,q1=has(SQ,BENT))	moments 34530>12677	eqs 39	blocks [86, 27, 19, 23]	floor -0.515482	proved -0.515482	dual -0.515459	primal -0.516076	0.030 s/step	setup 10s	total 84s	0.20 GB
+k_PAR	J2=1/2 L=6	mk(2,q1=has(SQ,PAR,SHIFT))	moments 42704>16603	eqs 42	blocks [98, 27, 19, 23]	floor -0.516167	proved -0.516167	dual -0.516031	primal -0.516698	0.040 s/step	setup 15s	total 115s	0.24 GB
+k_DIA	J2=1/2 L=6	mk(2,q1=has(SQ,DIA),q0=has(SQ,DIA))	moments 22916>3909	eqs 20	blocks [44, 30, 19, 23]	floor -0.516705	proved -0.516705	dual -0.516659	primal -0.517367	0.016 s/step	setup 8s	total 49s	0.13 GB
+k_q0c	J2=1/2 L=6	mk(2,q0=has(SQ,L4,T4,Z4))	moments 69802>17718	eqs 54	blocks [38, 75, 19, 23]	floor -0.514867	proved -0.514867	dual -0.514842	primal -0.515341	0.044 s/step	setup 27s	total 138s	0.32 GB
+k_gs	J2=1/2 L=6	dict(spec=mk(2)["spec"]+[(1,[(0,0),(1,2),(2,2)]),(1,[(6,2),(7,2)])])	moments 22902>2937	eqs 16	blocks [38, 27, 19, 23, 17, 16]	floor -0.516555	proved -0.516555	dual -0.516384	primal -0.517024	0.016 s/step	setup 7s	total 48s	0.17 GB
+j60_std	J2=3/5 L=6	dict(spec=base(5)+E0())	moments 34549>32804	eqs 47	blocks [142, 63, 37, 8]	floor -0.505253	proved -0.505253	dual -0.505226	primal -0.505632	0.109 s/step	setup 8s	total 151s	0.40 GB
+j60_new	J2=3/5 L=6	mk(5,q1=has(SQ,L4,T4,Z4),q0=has(SQ,L4,T4,Z4))	moments 91528>59139	eqs 67	blocks [238, 75, 19, 23]	floor -0.502264	proved -0.502264	dual -0.502191	primal -0.502838	0.279 s/step	setup 60s	total 425s	0.91 GB
+l8_noq0	J2=1/2 L=8	mk(nn(5),q1=has(SQ,L4,T4,Z4))	moments 217999>102273	eqs 54	blocks [202, 41, 33, 37]	floor -0.508732	proved -0.508734	dual -0.506421	primal -0.507282	0.269 s/step	setup 71s	total 388s	0.94 GB
+l8_more	J2=1/2 L=8	mk(nn(5),q1=has(SQ,L4,T4,Z4))	moments 217999>102273	eqs 54	blocks [202, 41, 33, 37]	floor -0.506713	proved -0.506714	dual -0.506471	primal -0.507158	0.277 s/step	setup 59s	total 322s	0.94 GB
+k_stat	J2=1/2 L=6	dict(spec=mk(2)["spec"],odd=18,fives=8)	moments 21572>2633	eqs 36	blocks [38, 27, 19, 23]	floor -0.516824	proved -0.516824	dual -0.516684	primal -0.517316	0.013 s/step	setup 12s	total 44s	0.12 GB
+k_spin3	J2=1/2 L=6	dict(spec=mk(2)["spec"]+[(0,[(12,5)])])	moments 30878>16675	eqs 35	blocks [38, 27, 19, 23, 40]	floor -0.516711	proved -0.516711	dual -0.516658	primal -0.517348	0.020 s/step	setup 7s	total 56s	0.14 GB
+s_nn5	J2=1/2 L=6	mk()	moments 28242>13301	eqs 52	blocks [92, 27, 19, 23]	floor -0.513143	proved -0.513144	dual -0.512530	primal -0.513219	0.037 s/step	setup 6s	total 54s	0.22 GB
+s_nn5stat	J2=1/2 L=6	dict(spec=mk()["spec"],odd=18,fives=8)	moments 28242>13300	eqs 97	blocks [92, 27, 19, 23]	floor -0.513142	proved -0.513143	dual -0.512530	primal -0.513219	0.036 s/step	setup 11s	total 55s	0.22 GB
+m_two7	J2=1/2 L=6	mk(nn(5),q1=has(SQ,L4,T4,Z4),two=((6,99),(7,2),(11,2)))	moments 71964>36254	eqs 58	blocks [188, 27, 37, 23]	floor -0.509154	proved -0.509154	dual -0.509080	primal -0.509475	0.151 s/step	setup 26s	total 230s	0.54 GB

@@ -1,0 +1,14 @@
+runq.sh: line 2: ulimit: virtual memory: cannot modify limit: Operation not permitted
+g2_t2_515 dict(spec=base(2)+E0(A,2),after=with_energy(-0.515)) moments 21572 2721 eqs 25 blocks [38, 27, 37, 23] setup 5s
+   250       3s energy -0.4977775 dual -0.4402314 floor -3.1739298 step 8.71e-02 primal 7.9e-04 dual 7.9e-02 rho 3.0e-02 rejected 0
+   400       5s energy -0.5184120 dual -0.5147520 floor -0.6745325 step 1.70e-02 primal 1.3e-04 dual 1.8e-03 rho 1.0e-02 rejected 0
+   600       8s energy -0.5168783 dual -0.5158157 floor -0.5243520 step 6.36e-03 primal 4.6e-05 dual 1.2e-04 rho 3.0e-03 rejected 0
+  1000      14s energy -0.5158883 dual -0.5157402 floor -0.5159192 step 2.61e-03 primal 1.9e-05 dual 9.6e-06 rho 1.0e-03 rejected 4
+g2_t2_515	J2=1/2 L=6	dict(spec=base(2)+E0(A,2),after=with_energy(-0.515))	moments 21572>2721	eqs 25	blocks [38, 27, 37, 23]	floor -0.515756	dual -0.515740	primal -0.515888	0.014 s/step	setup 5s	total 39s	0.13 GB
+g2_t2_513 dict(spec=base(2)+E0(A,2),after=with_energy(-0.513)) moments 21572 2721 eqs 25 blocks [38, 27, 37, 23] setup 5s
+   250       3s energy -0.4990021 dual -0.4422094 floor -3.1303095 step 8.63e-02 primal 7.8e-04 dual 7.8e-02 rho 3.0e-02 rejected 0
+   400       6s energy -0.5176801 dual -0.5141436 floor -0.6811485 step 1.79e-02 primal 1.3e-04 dual 1.9e-03 rho 1.0e-02 rejected 0
+   600       9s energy -0.5158494 dual -0.5151933 floor -0.5252124 step 7.30e-03 primal 5.3e-05 dual 1.5e-04 rho 3.0e-03 rejected 0
+  1000      14s energy -0.5150751 dual -0.5150678 floor -0.5152035 step 3.19e-03 primal 2.3e-05 dual 1.1e-05 rho 1.0e-03 rejected 0
+g2_t2_513	J2=1/2 L=6	dict(spec=base(2)+E0(A,2),after=with_energy(-0.513))	moments 21572>2721	eqs 25	blocks [38, 27, 37, 23]	floor -0.515076	dual -0.515068	primal -0.515075	0.014 s/step	setup 5s	total 40s	0.12 GB
+finished

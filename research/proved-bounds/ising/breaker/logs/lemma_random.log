@@ -1,0 +1,9 @@
+any real symmetric matrices, -ZZ across: 150 systems, violated 0, least slack +0.00033
+Ising, random couplings and fields X, Z, -ZZ across: 150 systems, violated 0, least slack +0.00001
+control: +ZZ across: 150 systems, violated 139, least slack -2.82258
+control: complex matrices: 150 systems, violated 0, least slack +0.00034
+control: -YY across: 150 systems, violated 1, least slack -0.00108
+
+real	0m9.650s
+user	0m5.140s
+sys	0m0.519s

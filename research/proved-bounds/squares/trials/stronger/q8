@@ -1,0 +1,7 @@
+e_T1|mk(bond3(1,5))
+e_T2|mk(bond3(2,5))
+e_T1q0b1|mk(bond3(1,5),q0=bond4(1,5))
+e_T1q1b1|mk(bond3(1,5),q1=bond4(1,5))
+e_T1far|mk(bond3(1,10))
+g_t2_515|dict(spec=base(2)+E0(A,2),after=with_energy(-0.515))
+g_t2_513|dict(spec=base(2)+E0(A,2),after=with_energy(-0.513))

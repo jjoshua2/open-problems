@@ -1,0 +1,14 @@
+h: 212 operators, 118302 entries, 130620 moments
+h+: 212 operators, 118302 entries, 130873 moments
+q: 30 operators, 3128 entries, 130873 moments
+q+: 30 operators, 3128 entries, 130873 moments
+P: 27 operators, 1496 entries, 132576 moments
+P+: 27 operators, 1496 entries, 132576 moments
+T: 22 operators, 1012 entries, 132576 moments
+T+: 22 operators, 1012 entries, 132576 moments
+n0: 68 operators, 11967 entries, 140742 moments
+n1: 61 operators, 9772 entries, 140742 moments
+n2: 4 operators, 48 entries, 140742 moments
+stationarity: 31415 products, 831 closed conditions
+140742 moments, 786 equalities
+mid_U4_n0875 {'U': 4, 'tp': 0.0, 'density': 0.875, 'grid': 20, 'odd': [5, 5, 5, 5, 4], 'even': [5, 5, 4, 4, 3], 'cubic': 3, 'quartic': 2, 'pairs': 8, 'bond': 1, 'wide': {'screen': 5, 'triple': 6, 'five': 2, 'full': 2, 'triangle': [(1, 1, 2), (1, 2, 1), (1, 1, 4), (1, 4, 1)]}, 'still': 3} value -1.160458 (before -1.209828) mu 1.0824 floors 8x8: -1.160458 12x12: -1.160458 6x48: -1.160458 32x32: -1.160458 time 110s

@@ -1,0 +1,7 @@
+d_full5|dict(spec=base(5)+E0(A,2))
+d_nn10|mk(nn(10))
+d_q0A|mk(q0=(5,lambda d:d[1]==1 and d[2]<=2))
+d_q0par|mk(q0=has(SQ,PAR))
+d_q0line|mk(q0=has(SQ,L4,T4,Z4))
+d_E0t5|mk(e=((4,99),(5,nn(5))))
+d_two7|mk(two=((6,99),(7,2),(11,2)))

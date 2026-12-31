@@ -1,0 +1,86 @@
+   best energy differs: Hubbard/rectangular-16x32_512_P_224_8 table -0.752095 file (-0.7507, 'VMC', 'variational')
+   best energy differs: Hubbard/rectangular-6x16_96_P_42_8 table -0.759349 file (-0.757810480178125, 'VMC', 'variational')
+   best energy differs: Hubbard/rectangular-6x32_192_P_84_8 table -0.754454 file (-0.7483, 'VMC', 'variational')
+   best energy differs: Hubbard/rectangular-6x48_288_P_120_8 table -0.82606 file (-0.82188917, 'VMC', 'variational')
+   best energy differs: Hubbard/rectangular-6x48_288_P_126_12 table -0.63156 file (-0.6266836100000001, 'VMC', 'variational')
+   best energy differs: Hubbard/rectangular-6x48_288_P_126_12_t12_-0.1 table -0.622028 file (-0.6147, 'VMC', 'variational')
+   best energy differs: Hubbard/rectangular-6x48_288_P_126_12_t12_-0.2 table -0.615782 file (-0.6113, 'VMC', 'variational')
+   best energy differs: Hubbard/rectangular-6x48_288_P_126_12_t12_0.05 table -0.636951 file (-0.6309, 'VMC', 'variational')
+   best energy differs: Hubbard/rectangular-6x48_288_P_126_12_t12_0.1 table -0.643207 file (-0.6375, 'VMC', 'variational')
+   best energy differs: Hubbard/rectangular-6x48_288_P_126_12_t12_0.15 table -0.649999 file (-0.6464, 'VMC', 'variational')
+   best energy differs: Hubbard/rectangular-6x48_288_P_126_12_t12_0.2 table -0.657689 file (-0.6562, 'VMC', 'variational')
+   best energy differs: Hubbard/rectangular-6x48_288_P_126_8 table -0.754349 file (-0.7491024655, 'VMC', 'variational')
+   best energy differs: Hubbard/rectangular-6x48_288_P_132_8 table -0.680006 file (-0.6730281362986111, 'VMC', 'variational')
+   best energy differs: Hubbard/rectangular-6x64_384_P_168_8 table -0.754192 file (-0.7482000000000001, 'VMC', 'variational')
+exact: Hubbard/square_100_PA_50_2         E/V -1.185050000  floor -1.370831  AFQMC
+exact: Hubbard/square_100_PA_50_4         E/V -0.862000000  floor -1.051838  AFQMC
+exact: Hubbard/square_100_PA_50_6         E/V -0.657600000  floor -0.772731  AFQMC
+exact: Hubbard/square_100_PA_50_8         E/V -0.524900000  floor -0.579707  AFQMC
+exact: Hubbard/square_100_P_50_2          E/V -1.169080000  floor -1.341583  AFQMC
+exact: Hubbard/square_100_P_50_4          E/V -0.861200000  floor -1.047001  AFQMC
+exact: Hubbard/square_100_P_50_6          E/V -0.658000000  floor -0.772731  AFQMC
+exact: Hubbard/square_100_P_50_8          E/V -0.525400000  floor -0.579707  AFQMC
+exact: Hubbard/square_144_PA_72_2         E/V -1.181333333  floor -1.367750  AFQMC
+exact: Hubbard/square_144_PA_72_4         E/V -0.861041667  floor -1.051838  AFQMC
+exact: Hubbard/square_144_PA_72_6         E/V -0.657430556  floor -0.772731  AFQMC
+exact: Hubbard/square_144_PA_72_8         E/V -0.524861111  floor -0.579707  AFQMC
+exact: Hubbard/square_144_P_72_2          E/V -1.171868056  floor -1.347277  AFQMC
+exact: Hubbard/square_144_P_72_4          E/V -0.860763889  floor -1.049532  AFQMC
+exact: Hubbard/square_144_P_72_6          E/V -0.657361111  floor -0.772731  AFQMC
+exact: Hubbard/square_144_P_72_8          E/V -0.524583333  floor -0.579707  AFQMC
+exact: Hubbard/square_196_PA_98_2         E/V -1.179255102  floor -1.365896  AFQMC
+exact: Hubbard/square_196_PA_98_4         E/V -0.860663265  floor -1.057807  AFQMC
+exact: Hubbard/square_196_PA_98_6         E/V -0.657040816  floor -0.772731  AFQMC
+exact: Hubbard/square_196_PA_98_8         E/V -0.524642857  floor -0.579707  AFQMC
+exact: Hubbard/square_196_P_98_2          E/V -1.173372449  floor -1.350784  AFQMC
+exact: Hubbard/square_196_P_98_4          E/V -0.860561224  floor -1.051091  AFQMC
+exact: Hubbard/square_196_P_98_6          E/V -0.656938776  floor -0.772731  AFQMC
+exact: Hubbard/square_196_P_98_8          E/V -0.524744898  floor -0.579707  AFQMC
+exact: Hubbard/square_256_PA_128_2        E/V -1.177976563  floor -1.364695  AFQMC
+exact: Hubbard/square_256_PA_128_4        E/V -0.860546875  floor -1.051838  AFQMC
+exact: Hubbard/square_256_PA_128_6        E/V -0.657070313  floor -0.772731  AFQMC
+exact: Hubbard/square_256_PA_128_8        E/V -0.524414062  floor -0.579707  AFQMC
+exact: Hubbard/square_256_P_128_2         E/V -1.174203125  floor -1.353090  AFQMC
+exact: Hubbard/square_256_P_128_4         E/V -0.860507812  floor -1.052115  AFQMC
+exact: Hubbard/square_256_P_128_6         E/V -0.656992187  floor -0.772731  AFQMC
+exact: Hubbard/square_256_P_128_8         E/V -0.524335937  floor -0.579707  AFQMC
+exact: Hubbard/square_36_PA_18_2          E/V -1.208305556  floor -1.388944  AFQMC
+exact: Hubbard/square_36_PA_18_4          E/V -0.873055556  floor -1.051838  AFQMC
+exact: Hubbard/square_36_PA_18_6          E/V -0.662222222  floor -0.772731  AFQMC
+exact: Hubbard/square_36_PA_18_8          E/V -0.528055556  floor -0.579707  AFQMC
+exact: Hubbard/square_36_P_18_2           E/V -1.151583333  floor -1.311594  AFQMC
+exact: Hubbard/square_36_P_18_4           E/V -0.857361111  floor -1.033673  AFQMC
+exact: Hubbard/square_36_P_18_6           E/V -0.659444444  floor -0.772731  AFQMC
+exact: Hubbard/square_36_P_18_8           E/V -0.527777778  floor -0.579707  AFQMC
+exact: Hubbard/square_64_PA_32_2          E/V -1.192312500  floor -1.376527  AFQMC
+exact: Hubbard/square_64_PA_32_4          E/V -0.864218750  floor -1.051838  AFQMC
+exact: Hubbard/square_64_PA_32_6          E/V -0.658906250  floor -0.772731  AFQMC
+exact: Hubbard/square_64_PA_32_8          E/V -0.525937500  floor -0.579707  AFQMC
+exact: Hubbard/square_64_P_32_2           E/V -1.163593750  floor -1.331507  AFQMC
+exact: Hubbard/square_64_P_32_4           E/V -0.860359375  floor -1.042523  AFQMC
+exact: Hubbard/square_64_P_32_6           E/V -0.658750000  floor -0.772731  AFQMC
+exact: Hubbard/square_64_P_32_8           E/V -0.526250000  floor -0.579707  AFQMC
+   cluster: tJ/rectangular-4x8_32_O_h4_J0.4 | 4 x 8 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)
+   cluster: tJ/rectangular-6x16_96_PO_h8_J0.35 | 16 x 6 cylinder, periodic along the 6-site direction, open along the 16-site direction (arXiv:cond-mat/0103096, lines 344-346 and Table I)
+   cluster: tJ/rectangular-6x8_48_O_h6_J0.4 | 6 x 8 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)
+   cluster: tJ/rectangular-8x10_80_O_h10_J0.4 | 8 x 10 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)
+   cluster: tJ/rectangular-8x12_96_O_h12_J0.4 | 8 x 12 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)
+   cluster: tJ/square_144_O_h18_J0.4 | 12 x 12 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)
+exact: tJ/square_18_P_h2_J0.4             E/V -0.659040000  floor -0.698076  ED
+   cluster: tJ/square_18_P_h2_J0.4 | square-shaped periodic cluster of 18 sites, edge vectors (3, 3) and (3, -3) (RULES.md 2.1); the periodic boundaries are fixed by QMBL's diagonalizatio
+exact: tJ/square_26_P_h2_J0.4             E/V -0.594520000  floor -0.637560  ED
+   cluster: tJ/square_26_P_h2_J0.4 | square-shaped periodic cluster of 26 sites, edge vectors (5, 1) and (-1, 5). The 26-site exact energies are D. Poilblanc's: arXiv:cond-mat/0009149 tha
+exact: tJ/square_26_P_h4_J0.4             E/V -0.714370000  floor -0.773722  ED
+   cluster: tJ/square_26_P_h4_J0.4 | square-shaped periodic cluster of 26 sites, edge vectors (5, 1) and (-1, 5). The 26-site exact energies are D. Poilblanc's: arXiv:cond-mat/0009149 tha
+   cluster: tJ/square_64_O_h1_J0.333333 | 8 x 8 square lattice, open boundaries (arXiv:2602.21206: 'N_x x N_y under the OBC')
+   cluster: tJ/square_64_O_h8_J0.4 | 8 x 8 square lattice, open boundaries (arXiv:1908.10000, line 79; sizes L1 x L2 of Table S2 in the SI)
+   best energy differs: tJ/square_64_P_h8_J0.4 table -0.66554215612 file (-0.663366742665625, 'VMC', 'variational')
+   cluster: tJ/square_64_P_h8_J0.4 | 8 x 8 torus (arXiv:cond-mat/0110460: '8 holes on the 8 x 8 lattice', PBC clusters)
+167 rows {('chain', 'O'): 1, ('hubbard', 'O'): 12, ('hubbard', 'P'): 108, ('hubbard', 'PO'): 9, ('hubbard', 'PA'): 25, ('tj', 'O'): 7, ('tj', 'PO'): 1, ('tj', 'P'): 4} with a mismatch: 0
+smallest gaps:
+   4.13% Hubbard/chain_24_O_10_8
+   5.92% tJ/square_18_P_h2_J0.4
+   6.92% tJ/square_64_P_h8_J0.4
+   7.24% tJ/square_26_P_h2_J0.4
+   8.31% tJ/square_26_P_h4_J0.4
+   9.43% tJ/rectangular-6x16_96_PO_h8_J0.35

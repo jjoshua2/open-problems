@@ -1,0 +1,12 @@
+205514 entry classes, 122904 linked, 54 equalities linked
+236870 moments reduced to 20723 (803 combinations), 35 equalities; 351 more entries are free
+J2 = 11/20 turn 0: value -0.5043236, least eigenvalues before ['-1.6e-07', '7.9e-07', '-3.5e-09', '-3.6e-05']
+J2 = 11/20 turn 1: value -0.5065622, least eigenvalues before ['-7.1e-06', '-6.5e-06', '-7.1e-06', '-7.7e-10']
+J2 = 11/20 turn 2: value -0.5070556, least eigenvalues before ['-2.1e-06', '-6.4e-07', '1.6e-06', '-7.7e-10']
+J2 = 11/20 turn 3: value -0.5072597, least eigenvalues before ['-8.2e-07', '-4.7e-07', '1.6e-06', '-7.7e-10']
+J2 = 11/20 turn 4: value -0.5073460, least eigenvalues before ['-3.4e-07', '-1.6e-07', '1.6e-06', '-7.7e-10']
+block of 209: 20301 momenta, reserve 1.9e-04, lift 3.6e-10, failures 0
+block of 47: 180901 momenta, reserve 1.2e-07, lift 1.2e-07, failures 0
+block of 40: 180901 momenta, reserve 7.6e-08, lift 3.6e-10, failures 0
+block of 4: 2003001 momenta, reserve 7.2e-07, lift 1.2e-09, failures 0
+every_11-20 J2 = 11/20 every cell of side 14 or more and the infinite lattice: floor -0.5073493 (49 s)

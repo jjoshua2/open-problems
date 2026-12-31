@@ -1,0 +1,145 @@
+38 cells [((4, 4), 'P'), ((4, 4), 'PA'), ((4, 8), 'P'), ((4, 12), 'P'), ((4, 16), 'P'), ((4, 24), 'P'), ((6, 6), 'P'), ((6, 6), 'PA'), ((6, 16), 'P'), ((6, 32), 'P'), ((6, 40), 'P'), ((6, 48), 'P'), ((6, 64), 'P'), ((8, 8), 'P'), ((8, 8), 'PA'), ((8, 10), 'P'), ((8, 12), 'P'), ((8, 16), 'P'), ((8, 18), 'P'), ((8, 20), 'P'), ((8, 24), 'P'), ((8, 32), 'P'), ((8, 48), 'P'), ((10, 10), 'P'), ((10, 10), 'PA'), ((10, 16), 'P'), ((12, 12), 'P'), ((12, 12), 'PA'), ((12, 16), 'P'), ((14, 14), 'P'), ((14, 14), 'PA'), ((14, 16), 'P'), ((16, 16), 'P'), ((16, 16), 'PA'), ((16, 32), 'P'), ((20, 20), 'P'), ((24, 24), 'P'), ((32, 32), 'P')]
+U8_n0875 h momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 9.824e-06
+U8_n0875 h+ momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 9.195e-06
+U8_n0875 q momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 1.000e-05
+U8_n0875 q+ momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 9.989e-06
+U8_n0875 P momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 1.013e-05
+U8_n0875 P+ momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.998e-06
+U8_n0875 T momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.814e-06
+U8_n0875 T+ momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.627e-06
+U8_n0875 n0 momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 3.628e-06
+U8_n0875 n1 momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.631e-06
+U8_n0875 n2 momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.937e-06
+U8_n0875 cells with a negative eigenvalue: 0 of 32 {}
+U8_tm02_n0875 h momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 9.809e-06
+U8_tm02_n0875 h+ momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 9.732e-06
+U8_tm02_n0875 q momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 9.990e-06
+U8_tm02_n0875 q+ momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 9.975e-06
+U8_tm02_n0875 P momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.887e-06
+U8_tm02_n0875 P+ momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.939e-06
+U8_tm02_n0875 T momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.852e-06
+U8_tm02_n0875 T+ momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.834e-06
+U8_tm02_n0875 n0 momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 7.901e-06
+U8_tm02_n0875 n1 momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.451e-06
+U8_tm02_n0875 n2 momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.992e-06
+U8_tm02_n0875 cells with a negative eigenvalue: 0 of 32 {}
+U8_n1 h momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 9.874e-06
+U8_n1 h+ momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 1.019e-05
+U8_n1 q momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 9.979e-06
+U8_n1 q+ momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 1.016e-05
+U8_n1 P momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.236e-06
+U8_n1 P+ momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.479e-06
+U8_n1 T momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.516e-06
+U8_n1 T+ momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.999e-06
+U8_n1 n0 momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 2.863e-06
+U8_n1 n1 momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.045e-06
+U8_n1 n2 momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.979e-06
+U8_n1 cells with a negative eigenvalue: 0 of 32 {}
+box4_U8_n0875 h momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 8.572e-06
+box4_U8_n0875 h+ momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 9.270e-06
+box4_U8_n0875 q momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 1.001e-05
+box4_U8_n0875 q+ momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 1.004e-05
+box4_U8_n0875 P momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 1.038e-05
+box4_U8_n0875 P+ momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.682e-06
+box4_U8_n0875 T momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.825e-06
+box4_U8_n0875 T+ momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 1.012e-05
+box4_U8_n0875 n0 momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 6.030e-06
+box4_U8_n0875 n1 momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.379e-06
+box4_U8_n0875 n2 momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 1.012e-05
+box4_U8_n0875 cells with a negative eigenvalue: 0 of 38 {}
+box4_U8_n1 h momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 8.477e-06
+box4_U8_n1 h+ momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 8.268e-06
+box4_U8_n1 q momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 9.976e-06
+box4_U8_n1 q+ momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 1.007e-05
+box4_U8_n1 P momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.159e-06
+box4_U8_n1 P+ momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 8.643e-06
+box4_U8_n1 T momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 1.009e-05
+box4_U8_n1 T+ momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 1.009e-05
+box4_U8_n1 n0 momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.553e-06
+box4_U8_n1 n1 momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 1.009e-05
+box4_U8_n1 n2 momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 1.018e-05
+box4_U8_n1 cells with a negative eigenvalue: 0 of 38 {}
+U12_n0875 h momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 9.781e-06
+U12_n0875 h+ momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 9.463e-06
+U12_n0875 q momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 9.977e-06
+U12_n0875 q+ momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 1.003e-05
+U12_n0875 P momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.481e-06
+U12_n0875 P+ momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 1.033e-05
+U12_n0875 T momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.986e-06
+U12_n0875 T+ momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.985e-06
+U12_n0875 n0 momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 2.968e-06
+U12_n0875 n1 momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.348e-06
+U12_n0875 n2 momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 1.002e-05
+U12_n0875 cells with a negative eigenvalue: 0 of 32 {}
+U12_tm05_n0875 h momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 1.005e-05
+U12_tm05_n0875 h+ momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 3.195e-06
+U12_tm05_n0875 q momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 9.991e-06
+U12_tm05_n0875 q+ momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 9.973e-06
+U12_tm05_n0875 P momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 1.006e-05
+U12_tm05_n0875 P+ momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.636e-06
+U12_tm05_n0875 T momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 1.000e-05
+U12_tm05_n0875 T+ momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 1.000e-05
+U12_tm05_n0875 n0 momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 3.964e-06
+U12_tm05_n0875 n1 momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 8.206e-06
+U12_tm05_n0875 n2 momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 1.015e-05
+U12_tm05_n0875 cells with a negative eigenvalue: 0 of 32 {}
+U12_tp025_n0875 h momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 9.946e-06
+U12_tp025_n0875 h+ momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 9.825e-06
+U12_tp025_n0875 q momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 9.953e-06
+U12_tp025_n0875 q+ momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 9.987e-06
+U12_tp025_n0875 P momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.898e-06
+U12_tp025_n0875 P+ momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 1.001e-05
+U12_tp025_n0875 T momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.760e-06
+U12_tp025_n0875 T+ momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.817e-06
+U12_tp025_n0875 n0 momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 6.250e-06
+U12_tp025_n0875 n1 momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.692e-06
+U12_tp025_n0875 n2 momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.986e-06
+U12_tp025_n0875 cells with a negative eigenvalue: 0 of 32 {}
+U4_n0875 h momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 3.120e-06
+U4_n0875 h+ momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 1.616e-06
+U4_n0875 q momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 9.994e-06
+U4_n0875 q+ momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 1.003e-05
+U4_n0875 P momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.480e-06
+U4_n0875 P+ momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 8.899e-06
+U4_n0875 T momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.519e-06
+U4_n0875 T+ momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.845e-06
+U4_n0875 n0 momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 3.504e-06
+U4_n0875 n1 momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 8.174e-06
+U4_n0875 n2 momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.677e-06
+U4_n0875 cells with a negative eigenvalue: 0 of 32 {}
+U4_n1 h momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 5.795e-06
+U4_n1 h+ momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 8.759e-06
+U4_n1 q momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 9.926e-06
+U4_n1 q+ momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 1.005e-05
+U4_n1 P momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 8.430e-06
+U4_n1 P+ momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.464e-06
+U4_n1 T momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.936e-06
+U4_n1 T+ momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.701e-06
+U4_n1 n0 momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 6.149e-06
+U4_n1 n1 momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 8.813e-06
+U4_n1 n2 momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 1.037e-05
+U4_n1 cells with a negative eigenvalue: 0 of 32 {}
+U6_n1 h momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 8.690e-06
+U6_n1 h+ momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 1.020e-05
+U6_n1 q momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 9.993e-06
+U6_n1 q+ momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 1.007e-05
+U6_n1 P momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.400e-06
+U6_n1 P+ momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 1.002e-05
+U6_n1 T momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 1.018e-05
+U6_n1 T+ momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.952e-06
+U6_n1 n0 momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 6.398e-06
+U6_n1 n1 momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 8.643e-06
+U6_n1 n2 momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 9.931e-06
+U6_n1 cells with a negative eigenvalue: 0 of 32 {}
+U2_n1 h momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells -5.971e-05
+U2_n1 h+ momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells -7.497e-05
+U2_n1 q momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 2.002e-05
+U2_n1 q+ momenta 2290 hermitian to 0.0e+00 least eigenvalue over all cells 2.001e-05
+U2_n1 P momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 1.919e-05
+U2_n1 P+ momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 1.949e-05
+U2_n1 T momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 1.986e-05
+U2_n1 T+ momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 1.923e-05
+U2_n1 n0 momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 1.307e-05
+U2_n1 n1 momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 2.008e-05
+U2_n1 n2 momenta 2122 hermitian to 0.0e+00 least eigenvalue over all cells 2.010e-05
+U2_n1 cells with a negative eigenvalue: 11 of 32 

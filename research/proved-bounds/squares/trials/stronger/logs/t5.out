@@ -1,0 +1,6 @@
+t5 {} moments 34949 eqs 60 blocks [142, 63, 37, 17, 8, 4] setup 21s
+   250      38s energy -0.4653885 dual -0.4113005 floor -2.5251949 step 6.57e-02 primal 5.5e-04 dual 1.1e-01 rho 3.0e-02 rejected 0
+   300      42s energy -0.5108650 dual -0.5043796 floor -0.8781175 step 2.85e-02 primal 1.7e-04 dual 1.2e-02 rho 1.0e-02 rejected 0
+   300      45s energy -0.5116255 dual -0.5112017 floor -0.5210035 step 7.21e-03 primal 4.2e-05 dual 1.9e-04 rho 3.0e-03 rejected 0
+   200      24s energy -0.5116754 dual -0.5113450 floor -0.5130762 step 6.01e-03 primal 3.5e-05 dual 4.7e-05 rho 1.0e-03 rejected 0
+t5	J2=1/2 L=6	{}	moments 34949	eqs 60	blocks [142, 63, 37, 17, 8, 4]	floor -0.511379	primal -0.511675	0.143 s/step	setup 21s	total 192s	0.46 GB

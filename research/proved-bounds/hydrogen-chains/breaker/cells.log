@@ -1,0 +1,56 @@
+chain_30_O_R1_sto6g: N 30 orbitals 30; E_nuc 89.8496139276; own - author's integrals: E_nuc 1.4e-13 h 9.8e-15 (pq|rs) 1.2e-12
+   sizes [465, 435, 900, 900, 1356, 564]; least eigenvalues of the stored matrices -8.7e-08 -4.6e-08 -3.8e-07 -1.0e-07 -5.2e-08 -3.3e-08; rest: up-up minus down-down 1.4e-16
+   (a) own lift: const 69.206610, least eigenvalue -0.183508006, floor -10.6193722, rounding 1.9e-08, allowance 4.1e-06: PROVED -10.6193763 total, -0.35397921 per atom
+   (b) author's lifted matrices (least eigenvalues proved here > 3.3e-08): own floor -10.62000955, author's -10.62000956, difference 3.5e-09; with allowance -10.6200137 / -10.6200137;  35 s
+chain_30_O_R3.6_sto6g: N 30 orbitals 30; E_nuc 24.9582260910; own - author's integrals: E_nuc 9.9e-14 h 1.3e-15 (pq|rs) 2.3e-15
+   sizes [465, 435, 900, 900, 1356, 564]; least eigenvalues of the stored matrices -2.5e-08 -4.3e-12 -1.8e-08 -2.8e-11 -2.4e-08 -2.6e-09; rest: up-up minus down-down 4.2e-17
+   (a) own lift: const 11.901370, least eigenvalue -0.060712198, floor -14.5084365, rounding 5.7e-09, allowance 4.1e-06: PROVED -14.5084406 total, -0.48361469 per atom
+   (b) author's lifted matrices (least eigenvalues proved here > 4.3e-12): own floor -14.50859987, author's -14.50859988, difference 2.6e-09; with allowance -14.5086040 / -14.5086040;  14 s
+chain_30_O_R1.2_sto6g: N 30 orbitals 30; E_nuc 74.8746782730; own - author's integrals: E_nuc 1.6e-13 h 4.9e-15 (pq|rs) 3.3e-13
+   sizes [465, 435, 900, 900, 1356, 564]; least eigenvalues of the stored matrices -7.1e-08 -2.1e-08 -2.1e-07 -5.5e-08 -4.1e-08 -2.5e-08; rest: up-up minus down-down 1.9e-16
+   (a) own lift: const 61.220841, least eigenvalue -0.172781617, floor -13.9391622, rounding 1.6e-08, allowance 4.1e-06: PROVED -13.9391663 total, -0.46463888 per atom
+   (b) author's lifted matrices (least eigenvalues proved here > 2.1e-08): own floor -13.93958738, author's -13.93958738, difference 3.4e-09; with allowance -13.9395915 / -13.9395915;  21 s
+chain_30_O_R1.4_sto6g: N 30 orbitals 30; E_nuc 64.1782956626; own - author's integrals: E_nuc 8.5e-14 h 3.6e-15 (pq|rs) 1.3e-13
+   sizes [465, 435, 900, 900, 1356, 564]; least eigenvalues of the stored matrices -7.2e-08 -4.5e-09 -1.5e-07 -5.6e-08 -4.0e-08 -2.8e-08; rest: up-up minus down-down 1.4e-16
+   (a) own lift: const 49.242432, least eigenvalue -0.148800631, floor -15.4858426, rounding 1.4e-08, allowance 4.1e-06: PROVED -15.4858467 total, -0.51619489 per atom
+   (b) author's lifted matrices (least eigenvalues proved here > 4.5e-09): own floor -15.48617508, author's -15.48617508, difference 3.1e-09; with allowance -15.4861792 / -15.4861792;  21 s
+chain_30_O_R1.6_sto6g: N 30 orbitals 30; E_nuc 56.1560087048; own - author's integrals: E_nuc 7.1e-15 h 3.1e-15 (pq|rs) 1.0e-13
+   sizes [465, 435, 900, 900, 1356, 564]; least eigenvalues of the stored matrices -6.0e-08 -7.7e-10 -1.6e-07 -5.1e-08 -3.5e-08 -1.8e-08; rest: up-up minus down-down 5.6e-17
+   (a) own lift: const 43.346771, least eigenvalue -0.136748769, floor -16.1389438, rounding 1.3e-08, allowance 4.1e-06: PROVED -16.1389479 total, -0.53796493 per atom
+   (b) author's lifted matrices (least eigenvalues proved here > 7.7e-10): own floor -16.13929950, author's -16.13929950, difference 2.9e-09; with allowance -16.1393036 / -16.1393036;  23 s
+chain_30_O_R1.8_sto6g: N 30 orbitals 30; E_nuc 49.9164521820; own - author's integrals: E_nuc 2.0e-13 h 2.2e-15 (pq|rs) 4.0e-14
+   sizes [465, 435, 900, 900, 1356, 564]; least eigenvalues of the stored matrices -8.8e-08 -1.7e-10 -1.5e-07 -2.9e-08 -4.0e-08 -2.9e-08; rest: up-up minus down-down 1.1e-16
+   (a) own lift: const 38.027755, least eigenvalue -0.124950027, floor -16.3255066, rounding 1.1e-08, allowance 4.1e-06: PROVED -16.3255108 total, -0.54418369 per atom
+   (b) author's lifted matrices (least eigenvalues proved here > 1.7e-10): own floor -16.32584590, author's -16.32584590, difference 2.7e-09; with allowance -16.3258500 / -16.3258500;  17 s
+chain_30_O_R2_sto6g: N 30 orbitals 30; E_nuc 44.9248069638; own - author's integrals: E_nuc 7.1e-14 h 1.8e-15 (pq|rs) 2.5e-14
+   sizes [465, 435, 900, 900, 1356, 564]; least eigenvalues of the stored matrices -3.8e-08 -7.9e-11 -9.6e-08 -1.6e-08 -3.4e-08 -1.8e-08; rest: up-up minus down-down 1.1e-16
+   (a) own lift: const 40.005074, least eigenvalue -0.129360359, floor -16.2666818, rounding 9.7e-09, allowance 4.1e-06: PROVED -16.2666859 total, -0.54222286 per atom
+   (b) author's lifted matrices (least eigenvalues proved here > 7.9e-11): own floor -16.26693377, author's -16.26693377, difference 2.5e-09; with allowance -16.2669379 / -16.2669379;  21 s
+chain_30_O_R2.4_sto6g: N 30 orbitals 30; E_nuc 37.4373391365; own - author's integrals: E_nuc 7.8e-14 h 1.8e-15 (pq|rs) 4.9e-15
+   sizes [465, 435, 900, 900, 1356, 564]; least eigenvalues of the stored matrices -2.8e-08 -1.2e-11 -1.1e-07 -1.2e-08 -3.4e-08 -8.4e-09; rest: up-up minus down-down 6.9e-17
+   (a) own lift: const 33.117483, least eigenvalue -0.112447584, floor -15.7972157, rounding 8.2e-09, allowance 4.1e-06: PROVED -15.7972198 total, -0.52657399 per atom
+   (b) author's lifted matrices (least eigenvalues proved here > 1.2e-11): own floor -15.79751845, author's -15.79751846, difference 2.2e-09; with allowance -15.7975226 / -15.7975226;  22 s
+chain_30_O_R2.8_sto6g: N 30 orbitals 30; E_nuc 32.0891478313; own - author's integrals: E_nuc 4.3e-14 h 1.3e-15 (pq|rs) 6.2e-15
+   sizes [465, 435, 900, 900, 1356, 564]; least eigenvalues of the stored matrices -2.3e-08 -7.2e-12 -7.1e-08 -2.2e-09 -3.2e-08 -5.1e-09; rest: up-up minus down-down 4.2e-17
+   (a) own lift: const 27.994134, least eigenvalue -0.099458466, floor -15.2702987, rounding 7.0e-09, allowance 4.1e-06: PROVED -15.2703028 total, -0.50901009 per atom
+   (b) author's lifted matrices (least eigenvalues proved here > 7.2e-12): own floor -15.27053417, author's -15.27053417, difference 2.0e-09; with allowance -15.2705383 / -15.2705383;  33 s
+chain_30_O_R3.2_sto6g: N 30 orbitals 30; E_nuc 28.0780043524; own - author's integrals: E_nuc 3.6e-15 h 1.3e-15 (pq|rs) 9.4e-16
+   sizes [465, 435, 900, 900, 1356, 564]; least eigenvalues of the stored matrices -3.1e-08 -8.9e-12 -2.5e-08 -1.1e-10 -2.0e-08 -4.2e-09; rest: up-up minus down-down 4.2e-17
+   (a) own lift: const 19.703478, least eigenvalue -0.079389591, floor -14.8309944, rounding 6.1e-09, allowance 4.1e-06: PROVED -14.8309985 total, -0.49436662 per atom
+   (b) author's lifted matrices (least eigenvalues proved here > 8.9e-12): own floor -14.83113855, author's -14.83113855, difference 1.8e-09; with allowance -14.8311427 / -14.8311426;  14 s
+chain_20_O_R3.6_sto6g: N 20 orbitals 20; E_nuc 14.4318869841; own - author's integrals: E_nuc 3.6e-14 h 8.9e-16 (pq|rs) 2.3e-15
+   sizes [210, 190, 400, 400, 856, 354]; least eigenvalues of the stored matrices -1.2e-08 -1.3e-12 -2.1e-08 -5.8e-12 -1.6e-08 -2.2e-09; rest: up-up minus down-down 8.3e-17
+   (a) own lift: const 5.445227, least eigenvalue -0.079502059, floor -9.6601642, rounding 1.5e-09, allowance 8.1e-07: PROVED -9.6601650 total, -0.48300825 per atom
+   (b) author's lifted matrices (least eigenvalues proved here > 1.3e-12): own floor -9.66021710, author's -9.66021710, difference 5.5e-10; with allowance -9.6602179 / -9.6602179;  2 s
+chain_22_O_R1_sto6g: N 22 orbitals 22; E_nuc 59.1978915048; own - author's integrals: E_nuc 2.8e-14 h 6.2e-15 (pq|rs) 9.8e-13
+   sizes [253, 231, 484, 484, 956, 396]; least eigenvalues of the stored matrices -1.1e-07 -2.0e-08 -2.8e-07 -6.1e-08 -7.2e-08 -2.5e-08; rest: up-up minus down-down 2.2e-16
+   (a) own lift: const 45.689870, least eigenvalue -0.232002906, floor -7.9028008, rounding 6.5e-09, allowance 1.2e-06: PROVED -7.9028020 total, -0.35921827 per atom
+   (b) author's lifted matrices (least eigenvalues proved here > 2.0e-08): own floor -7.90319827, author's -7.90319827, difference 1.5e-09; with allowance -7.9031995 / -7.9031995;  12 s
+chain_22_O_R1.4_sto6g: N 22 orbitals 22; E_nuc 42.2842082177; own - author's integrals: E_nuc 7.8e-14 h 4.9e-15 (pq|rs) 1.3e-13
+   sizes [253, 231, 484, 484, 956, 396]; least eigenvalues of the stored matrices -6.6e-08 -2.8e-09 -1.6e-07 -4.0e-08 -3.8e-08 -2.4e-08; rest: up-up minus down-down 1.1e-16
+   (a) own lift: const 36.512714, least eigenvalue -0.207231287, floor -11.3577134, rounding 4.7e-09, allowance 1.2e-06: PROVED -11.3577146 total, -0.51625976 per atom
+   (b) author's lifted matrices (least eigenvalues proved here > 2.8e-09): own floor -11.35791651, author's -11.35791651, difference 1.3e-09; with allowance -11.3579177 / -11.3579177;  22 s
+chain_22_O_R2.8_sto6g: N 22 orbitals 22; E_nuc 21.1421041089; own - author's integrals: E_nuc 3.9e-14 h 1.3e-15 (pq|rs) 6.2e-15
+   sizes [253, 231, 484, 484, 956, 396]; least eigenvalues of the stored matrices -3.4e-08 -7.4e-12 -5.9e-08 -2.4e-09 -3.2e-08 -8.1e-09; rest: up-up minus down-down 8.3e-17
+   (a) own lift: const 18.358769, least eigenvalue -0.127874567, floor -11.1802565, rounding 2.4e-09, allowance 1.2e-06: PROVED -11.1802577 total, -0.50819353 per atom
+   (b) author's lifted matrices (least eigenvalues proved here > 7.4e-12): own floor -11.18038875, author's -11.18038875, difference 7.9e-10; with allowance -11.1803899 / -11.1803899;  5 s

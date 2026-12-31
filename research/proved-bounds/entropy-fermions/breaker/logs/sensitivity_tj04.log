@@ -1,0 +1,7 @@
+  set up: 2 symmetries, 36 multiplets, largest 1890, asymmetry 1.7e-16 (25 s)
+tj04: author's L -2.2281135210  floor at n0 -0.70928852
+   state e^M / Z: tr K - mu n = -2.22731803, S(c|A) = 0.004570, together -2.22751100: above the floor by 6.03e-04
+   L rounded to steps of 2^-10: -2.2281298199  change -1.6e-05
+   L rounded to steps of 2^-13: -2.2281126655  change +8.6e-07
+   L rounded to steps of 2^-16: -2.2281136288  change -1.1e-07
+   L in single precision: -2.2281135210  change +0.0e+00

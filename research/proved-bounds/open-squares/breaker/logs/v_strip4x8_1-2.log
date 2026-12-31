@@ -1,0 +1,16 @@
+block kind 0: 260 operators, parts [127, 133, 129, 131, 127, 133, 129, 131, 127, 133], least eigenvalue -2.98e-08
+block kind 0: 86 operators, parts [47, 39, 45, 41, 47, 39, 45, 41, 47, 39], least eigenvalue -3.30e-08
+block kind 0: 64 operators, parts [34, 30, 32, 32, 34, 30, 32, 32, 34, 30], least eigenvalue -1.46e-08
+block kind 1: 76 operators, parts [40, 36, 38, 38, 40, 36, 38, 38, 40, 36], least eigenvalue -2.17e-07
+one lift per part: constant 4.490e-06, 3466 word classes 5.026e-04, payment 5.071e-04
+one lift per block: constant 1.150e-05, 102 word classes 1.120e-03, payment 1.131e-03
+strip 4x8 J2 = 1/2: N = 32, value -0.493707136; own floor -0.494214257; claimed -0.494839261; own - claimed +6.3e-04
+block 0: largest |imaginary coefficient| 2.1e-02, largest real 3.3e-02
+block 1: largest |imaginary coefficient| 5.7e-04, largest real 2.5e-03
+block 2: largest |imaginary coefficient| 5.5e-04, largest real 9.2e-04
+block 3: largest |imaginary coefficient| 5.7e-05, largest real 1.9e-04
+state 0: scattered clusters of 8: E/N -0.078088, squares ['+0.33535', '+0.06904', '+0.01062', '+0.00061'], equalities +0.00000, E/N - r0 - rest = +3.47e-16
+   largest multiplier 1.0e-09, largest <[H,A]> 2.5e+00; control: one coefficient of 2.5% off moves it by +8.3e-04; one multiplier 1% off by 6.8e-12; energy with J2 bonds 1% off by 3.4e-04 | final matrices: r0 -0.4937186, E/N - r0 - rest -7.18e-06 (allowance -1.12e-03)
+state 1: scattered clusters of 2: E/N -0.093750, squares ['+0.32408', '+0.06606', '+0.00937', '+0.00044'], equalities +0.00000, E/N - r0 - rest = +2.22e-16 | final matrices: r0 -0.4937186, E/N - r0 - rest -1.09e-05 (allowance -1.12e-03)
+state 2: compact clusters of 8: E/N -0.136278, squares ['+0.29030', '+0.05952', '+0.00699', '+0.00062'], equalities +0.00000, E/N - r0 - rest = +1.39e-16 | final matrices: r0 -0.4937186, E/N - r0 - rest -2.67e-05 (allowance -1.12e-03)
+done in 90 s

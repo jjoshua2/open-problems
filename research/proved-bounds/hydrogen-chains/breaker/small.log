@@ -1,0 +1,11 @@
+chain_6_O_R1.8_sto6g integrals, 2 electrons: exact singlet 0.449009418 triplet 0.495134784; const + least eigenvalue, author 0.449009418 0.495134784, own 0.449009418
+chain_8_O_R1_sto6g integrals, 2 electrons: exact singlet 6.154278471 triplet 6.249408848; const + least eigenvalue, author 6.154278471 6.249408848, own 6.154278471
+chain_4_O_R1_sto6g: exact -1.78868572 (all S_z: -1.78869 -1.10180 1.59430); own floor -1.78919119, below by 5.05e-04 = 0.0283%  OK
+chain_4_O_R1.8_sto6g: exact -2.19038422 (all S_z: -2.19038 -1.93421 -1.12794); own floor -2.19046842, below by 8.42e-05 = 0.0038%  OK
+chain_4_O_R3.6_sto6g: exact -1.92658191 (all S_z: -1.92658 -1.90491 -1.84786); own floor -1.92659539, below by 1.35e-05 = 0.0007%  OK
+chain_6_O_R1_sto6g: exact -2.47153879 (all S_z: -2.47154 -1.92360 -0.02162 3.72004); own floor -2.47400947, below by 2.47e-03 = 0.1000%  OK
+chain_6_O_R1.8_sto6g: exact -3.26674310 (all S_z: -3.26674 -3.07552 -2.47419 -1.51324); own floor -3.26876562, below by 2.02e-03 = 0.0619%  OK
+chain_6_O_R3.6_sto6g: exact -2.89052088 (all S_z: -2.89052 -2.87435 -2.82822 -2.76554); own floor -2.89240588, below by 1.88e-03 = 0.0652%  OK
+chain_8_O_R1_sto6g: exact -3.14904780 (all S_z: -3.14905 -2.69274 -1.19114 1.62246 5.86977); own floor -3.15496827, below by 5.92e-03 = 0.1880%  OK
+chain_8_O_R1.8_sto6g: exact -4.34507940 (all S_z: -4.34508 -4.19230 -3.71424 -2.92196 -1.89811); own floor -4.35057293, below by 5.49e-03 = 0.1264%  OK
+chain_8_O_R3.6_sto6g: exact -3.85458253 (all S_z: -3.85458 -3.84166 -3.80349 -3.74791 -3.68322); own floor -3.86054679, below by 5.96e-03 = 0.1547%  OK

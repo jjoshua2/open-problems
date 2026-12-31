@@ -1,0 +1,25 @@
+h: 212 operators, 118302 entries, 130620 moments
+h+: 212 operators, 118302 entries, 130873 moments
+q: 30 operators, 3128 entries, 130873 moments
+q+: 30 operators, 3128 entries, 130873 moments
+P: 27 operators, 1496 entries, 132576 moments
+P+: 27 operators, 1496 entries, 132576 moments
+T: 22 operators, 1012 entries, 132576 moments
+T+: 22 operators, 1012 entries, 132576 moments
+n0: 68 operators, 11967 entries, 140742 moments
+n1: 61 operators, 9772 entries, 140742 moments
+n2: 4 operators, 48 entries, 140742 moments
+stationarity: 31415 products, 831 closed conditions
+140742 moments, 786 equalities
+solver ready: 140741 moments, 786 equalities, 459 matrices
+    40      35s energy -0.858139 floor -1.766033 step 4.6e-01 gap 3.2e-03 rho 3.0e-03 rejected 0
+    40      39s energy -0.857823 floor -1.181091 step 3.3e-01 gap 2.2e-03 rho 1.0e-03 rejected 0
+    50      50s energy -0.858265 floor -1.150252 step 2.6e-01 gap 1.7e-03 rho 1.0e-03 rejected 0
+    40      40s energy -0.858987 floor -1.032017 step 2.7e-01 gap 1.7e-03 rho 3.0e-04 rejected 0
+    50      48s energy -0.858803 floor -1.010602 step 2.4e-01 gap 1.5e-03 rho 3.0e-04 rejected 0
+solver ready: 140741 moments, 786 equalities, 816 matrices
+    40      76s energy -0.859305 floor -1.061562 step 6.3e-01 gap 2.8e-03 rho 3.0e-04 rejected 0
+    50      88s energy -0.858834 floor -1.024254 step 5.2e-01 gap 2.2e-03 rho 3.0e-04 rejected 0
+    40      61s energy -0.859295 floor -0.956792 step 5.0e-01 gap 2.0e-03 rho 1.0e-04 rejected 0
+    50      78s energy -0.859308 floor -0.950272 step 4.5e-01 gap 1.8e-03 rho 1.0e-04 rejected 0
+mid_U8_n0875 {'U': 8.0, 'tp': 0.0, 'density': 0.875, 'grid': 20, 'odd': [5, 5, 5, 5, 4], 'even': [5, 5, 4, 4, 3], 'cubic': 3, 'quartic': 2, 'pairs': 8, 'bond': 1, 'wide': {'screen': 5, 'triple': 6, 'five': 2, 'full': 2, 'triangle': [(1, 1, 2), (1, 2, 1), (1, 1, 4), (1, 4, 1)]}, 'still': 3} value -0.863285 (before -0.862556) mu 1.8009 floors 8x8: -0.863285 12x12: -0.863288 6x48: -0.864343 32x32: -0.863998 time 428s

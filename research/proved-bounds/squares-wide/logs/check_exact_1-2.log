@@ -1,0 +1,15 @@
+four pairs: least nonzero eigenvalue 30.000000, largest coefficient 27.667 < 28
+energy per site -0.528620209462, from moments -0.528620209462
+stationarity: 114 equations, largest violation 3.8e-14
+Gram block of 166 operators: least eigenvalue -3.2e-15
+Gram block of 17 operators: least eigenvalue -7.2e-15
+Gram block of 9 operators: least eigenvalue -3.5e-15
+ground-state block of 13 operators: least eigenvalue -2.7e-15
+maps are adjoint
+6902 moments reduced to 4061, 107 equalities
+short problem: 6902 moments, 4061 variables; it reproduces the exact matrices to 2.5e-11 and the energy to 3.2e-14
+all passed
+
+real	0m20.136s
+user	0m19.477s
+sys	0m0.132s

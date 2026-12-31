@@ -1,0 +1,18 @@
+tj04 8 x 8 P fits N=62+1 one ground state: E/V -0.0864212507  tr K rho - E/V +2.8e-17 (X terms +2.0e-17)  tr rho 1.000000000  least single sum inf  S(c|A) 0.05613, spin averaged nan  tr K rho - mu n - T S = nan >= nan: ok   floor nan   (6 s)
+tj04 8 x 8 P fits N=62+1 random state 0: E/V -0.0117098840  tr K rho - E/V -6.9e-18 (X terms -5.0e-18)  tr rho 1.000000000  least single sum inf  S(c|A) 0.15518, spin averaged nan  tr K rho - mu n - T S = nan >= nan: ok   floor nan   (9 s)
+tj04 8 x 8 PA fits N=62+1 one ground state: E/V -0.0845977504  tr K rho - E/V +8.3e-17 (X terms +7.3e-17)  tr rho 1.000000000  least single sum inf  S(c|A) 0.06756, spin averaged nan  tr K rho - mu n - T S = nan >= nan: ok   floor nan   (5 s)
+tj04 8 x 8 PA fits N=62+1 random state 0: E/V -0.0126887630  tr K rho - E/V +1.6e-17 (X terms +2.0e-17)  tr rho 1.000000000  least single sum inf  S(c|A) 0.15523, spin averaged nan  tr K rho - mu n - T S = nan >= nan: ok   floor nan   (8 s)
+tj04 8 x 8 PA fits N=1+1 one ground state: E/V -0.1202424708  tr K rho - E/V -1.4e-17 (X terms -6.6e-22)  tr rho 1.000000000  least single sum inf  S(c|A) 0.06612, spin averaged nan  tr K rho - mu n - T S = nan >= nan: ok   floor nan   (4 s)
+tj04 8 x 8 PA fits N=1+1 random state 0: E/V -0.0001572135  tr K rho - E/V -1.6e-19 (X terms +1.9e-21)  tr rho 1.000000000  least single sum inf  S(c|A) 0.15510, spin averaged nan  tr K rho - mu n - T S = nan >= nan: ok   floor nan   (7 s)
+U8_tm02 6 x 8 PA fits N=47+1 one ground state: E/V -0.0437507588  tr K rho - E/V +1.9e-16 (X terms +6.7e-17)  tr rho 1.000000000  least single sum inf  S(c|A) 0.04421, spin averaged nan  tr K rho - mu n - T S = nan >= nan: ok   floor nan   (5 s)
+U8_tm02 6 x 8 PA fits N=47+1 random state 0: E/V 0.1627511096  tr K rho - E/V -2.8e-17 (X terms +2.6e-18)  tr rho 1.000000000  least single sum inf  S(c|A) 0.19485, spin averaged nan  tr K rho - mu n - T S = nan >= nan: ok   floor nan   (7 s)
+U8_tm02 6 x 8 PA fits N=1+1 one ground state: E/V -0.1295273100  tr K rho - E/V +0.0e+00 (X terms +5.9e-18)  tr rho 1.000000000  least single sum inf  S(c|A) 0.08050, spin averaged nan  tr K rho - mu n - T S = nan >= nan: ok   floor nan   (4 s)
+U8_tm02 6 x 8 PA fits N=1+1 random state 0: E/V 0.0030399601  tr K rho - E/V +5.2e-18 (X terms +8.9e-18)  tr rho 1.000000000  least single sum inf  S(c|A) 0.19480, spin averaged nan  tr K rho - mu n - T S = nan >= nan: ok   floor nan   (6 s)
+U8_tm02 6 x 8 PA fits N=48+46 one ground state: E/V 7.4755473879  tr K rho - E/V +2.7e-15 (X terms +0.0e+00)  tr rho 1.000000000  least single sum inf  S(c|A) 0.05483, spin averaged nan  tr K rho - mu n - T S = nan >= nan: ok   floor nan   (5 s)
+U8_tm02 6 x 8 PA fits N=48+46 random state 0: E/V 7.6691595128  tr K rho - E/V -2.7e-15 (X terms +0.0e+00)  tr rho 1.000000000  least single sum inf  S(c|A) 0.17042, spin averaged nan  tr K rho - mu n - T S = nan >= nan: ok   floor nan   (6 s)
+U12_tm03 8 x 10 P fits N=79+1 one ground state: E/V -0.0170766724  tr K rho - E/V +1.0e-17 (X terms -4.3e-18)  tr rho 1.000000000  least single sum inf  S(c|A) 0.02996, spin averaged nan  tr K rho - mu n - T S = nan >= nan: ok   floor nan   (9 s)
+U12_tm03 8 x 10 P fits N=79+1 random state 0: E/V 0.1471584482  tr K rho - E/V -2.8e-17 (X terms -2.7e-17)  tr rho 1.000000000  least single sum inf  S(c|A) 0.13184, spin averaged nan  tr K rho - mu n - T S = nan >= nan: ok   floor nan   (13 s)
+
+real	0m57.972s
+user	0m38.859s
+sys	0m0.230s

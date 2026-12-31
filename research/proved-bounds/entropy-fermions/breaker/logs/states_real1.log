@@ -1,0 +1,2 @@
+tj04 8 x 8 P fits N=62+1 one ground state: E/V -0.0864212507  tr K rho - E/V +6.9e-17 (X terms +2.8e-17)  tr rho 1.000000000  least single sum inf  S(c|A) 0.05613, spin averaged nan  tr K rho - mu n - T S = nan >= nan: ok   floor nan   (5 s)
+tj04 8 x 8 P fits N=62+1 random state 0: E/V -0.0117098840  tr K rho - E/V -6.9e-18 (X terms -5.0e-18)  tr rho 1.000000000  least single sum inf  S(c|A) 0.15518, spin averaged nan  tr K rho - mu n - T S = nan >= nan: ok   floor nan   (8 s)

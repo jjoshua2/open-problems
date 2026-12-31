@@ -1,0 +1,73 @@
+U8_n0875 polynomials 506 entries of Z 827269 written 4.5 s
+largest side of the box of the sites of an entry, by block: {'h': 5, 'h+': 5, 'q': 4, 'q+': 4, 'P': 5, 'P+': 5, 'T': 5, 'T+': 5, 'n0': 5, 'n1': 5, 'n2': 4}
+expanded 23.4 s
+U8_n0875 no lattice symmetry of the state used    : word box 5, classes 75525, constant -0.890576089614, author's value -0.890576089701, left after reduction 4.749e-08, constant - left - author's value = -4.74e-08
+U8_n0875 averaged over the eight point operations: word box 5, classes 10104, constant -0.890576089614, author's value -0.890576089701, left after reduction 9.802e-14, constant - left - author's value = +8.67e-11
+time 24.6 s
+U8_tm02_n0875 polynomials 506 entries of Z 827269 written 4.4 s
+largest side of the box of the sites of an entry, by block: {'h': 5, 'h+': 5, 'q': 4, 'q+': 4, 'P': 5, 'P+': 5, 'T': 5, 'T+': 5, 'n0': 5, 'n1': 5, 'n2': 4}
+expanded 24.0 s
+U8_tm02_n0875 no lattice symmetry of the state used    : word box 5, classes 75525, constant -0.884771090978, author's value -0.884771091064, left after reduction 7.390e-09, constant - left - author's value = -7.30e-09
+U8_tm02_n0875 averaged over the eight point operations: word box 5, classes 10104, constant -0.884771090978, author's value -0.884771091064, left after reduction 7.889e-14, constant - left - author's value = +8.59e-11
+time 25.6 s
+U8_n1 polynomials 506 entries of Z 827253 written 5.3 s
+largest side of the box of the sites of an entry, by block: {'h': 5, 'h+': 5, 'q': 4, 'q+': 4, 'P': 5, 'P+': 5, 'T': 5, 'T+': 5, 'n0': 5, 'n1': 5, 'n2': 4}
+expanded 26.8 s
+U8_n1 no lattice symmetry of the state used    : word box 5, classes 75525, constant -0.586801249658, author's value -0.586801249756, left after reduction 1.063e-11, constant - left - author's value = +8.69e-11
+U8_n1 averaged over the eight point operations: word box 5, classes 10104, constant -0.586801249658, author's value -0.586801249756, left after reduction 8.910e-14, constant - left - author's value = +9.74e-11
+time 28.3 s
+box4_U8_n0875 polynomials 506 entries of Z 704493 written 4.5 s
+largest side of the box of the sites of an entry, by block: {'h': 4, 'h+': 4, 'q': 4, 'q+': 4, 'P': 4, 'P+': 4, 'T': 4, 'T+': 4, 'n0': 4, 'n1': 4, 'n2': 4}
+expanded 22.4 s
+box4_U8_n0875 no lattice symmetry of the state used    : word box 4, classes 60478, constant -0.908292850528, author's value -0.908292850597, left after reduction 3.785e-11, constant - left - author's value = +3.13e-11
+box4_U8_n0875 averaged over the eight point operations: word box 4, classes 8097, constant -0.908292850528, author's value -0.908292850597, left after reduction 7.137e-14, constant - left - author's value = +6.91e-11
+time 23.9 s
+box4_U8_n1 polynomials 506 entries of Z 704477 written 4.6 s
+largest side of the box of the sites of an entry, by block: {'h': 4, 'h+': 4, 'q': 4, 'q+': 4, 'P': 4, 'P+': 4, 'T': 4, 'T+': 4, 'n0': 4, 'n1': 4, 'n2': 4}
+expanded 25.0 s
+box4_U8_n1 no lattice symmetry of the state used    : word box 4, classes 60478, constant -0.601619063881, author's value -0.601619063959, left after reduction 1.440e-08, constant - left - author's value = -1.43e-08
+box4_U8_n1 averaged over the eight point operations: word box 4, classes 8097, constant -0.601619063881, author's value -0.601619063959, left after reduction 5.410e-14, constant - left - author's value = +7.82e-11
+time 26.6 s
+U12_n0875 polynomials 506 entries of Z 827237 written 7.8 s
+largest side of the box of the sites of an entry, by block: {'h': 5, 'h+': 5, 'q': 4, 'q+': 4, 'P': 5, 'P+': 5, 'T': 5, 'T+': 5, 'n0': 5, 'n1': 5, 'n2': 4}
+expanded 28.1 s
+U12_n0875 no lattice symmetry of the state used    : word box 5, classes 75525, constant -0.771287738264, author's value -0.771287738359, left after reduction 9.182e-11, constant - left - author's value = +3.66e-12
+U12_n0875 averaged over the eight point operations: word box 5, classes 10104, constant -0.771287738264, author's value -0.771287738359, left after reduction 8.756e-14, constant - left - author's value = +9.54e-11
+time 30.0 s
+U12_tm05_n0875 polynomials 506 entries of Z 827269 written 5.7 s
+largest side of the box of the sites of an entry, by block: {'h': 5, 'h+': 5, 'q': 4, 'q+': 4, 'P': 5, 'P+': 5, 'T': 5, 'T+': 5, 'n0': 5, 'n1': 5, 'n2': 4}
+expanded 30.0 s
+U12_tm05_n0875 no lattice symmetry of the state used    : word box 5, classes 75525, constant -0.839586754761, author's value -0.839586754859, left after reduction 1.785e-10, constant - left - author's value = -7.99e-11
+U12_tm05_n0875 averaged over the eight point operations: word box 5, classes 10104, constant -0.839586754761, author's value -0.839586754859, left after reduction 1.125e-13, constant - left - author's value = +9.84e-11
+time 32.4 s
+U12_tp025_n0875 polynomials 506 entries of Z 827253 written 9.1 s
+largest side of the box of the sites of an entry, by block: {'h': 5, 'h+': 5, 'q': 4, 'q+': 4, 'P': 5, 'P+': 5, 'T': 5, 'T+': 5, 'n0': 5, 'n1': 5, 'n2': 4}
+expanded 38.7 s
+U12_tp025_n0875 no lattice symmetry of the state used    : word box 5, classes 75525, constant -0.814128977851, author's value -0.814128977951, left after reduction 6.942e-10, constant - left - author's value = -5.94e-10
+U12_tp025_n0875 averaged over the eight point operations: word box 5, classes 10104, constant -0.814128977851, author's value -0.814128977951, left after reduction 7.043e-14, constant - left - author's value = +9.98e-11
+time 41.3 s
+U4_n0875 polynomials 506 entries of Z 827253 written 5.7 s
+largest side of the box of the sites of an entry, by block: {'h': 5, 'h+': 5, 'q': 4, 'q+': 4, 'P': 5, 'P+': 5, 'T': 5, 'T+': 5, 'n0': 5, 'n1': 5, 'n2': 4}
+expanded 35.6 s
+U4_n0875 no lattice symmetry of the state used    : word box 5, classes 75525, constant -1.160753707873, author's value -1.160753707951, left after reduction 2.346e-08, constant - left - author's value = -2.34e-08
+U4_n0875 averaged over the eight point operations: word box 5, classes 10104, constant -1.160753707873, author's value -1.160753707951, left after reduction 5.930e-14, constant - left - author's value = +7.75e-11
+time 38.5 s
+U4_n1 polynomials 506 entries of Z 827269 written 6.7 s
+largest side of the box of the sites of an entry, by block: {'h': 5, 'h+': 5, 'q': 4, 'q+': 4, 'P': 5, 'P+': 5, 'T': 5, 'T+': 5, 'n0': 5, 'n1': 5, 'n2': 4}
+expanded 30.4 s
+U4_n1 no lattice symmetry of the state used    : word box 5, classes 75525, constant -0.965753532964, author's value -0.965753533047, left after reduction 7.227e-11, constant - left - author's value = +1.13e-11
+U4_n1 averaged over the eight point operations: word box 5, classes 10104, constant -0.965753532964, author's value -0.965753533047, left after reduction 5.624e-14, constant - left - author's value = +8.35e-11
+time 32.1 s
+U6_n1 polynomials 506 entries of Z 827253 written 7.7 s
+largest side of the box of the sites of an entry, by block: {'h': 5, 'h+': 5, 'q': 4, 'q+': 4, 'P': 5, 'P+': 5, 'T': 5, 'T+': 5, 'n0': 5, 'n1': 5, 'n2': 4}
+expanded 33.2 s
+U6_n1 no lattice symmetry of the state used    : word box 5, classes 75525, constant -0.734236283750, author's value -0.734236283841, left after reduction 3.032e-11, constant - left - author's value = +6.00e-11
+U6_n1 averaged over the eight point operations: word box 5, classes 10104, constant -0.734236283750, author's value -0.734236283841, left after reduction 6.475e-14, constant - left - author's value = +9.02e-11
+time 35.3 s
+U2_n1 polynomials 506 entries of Z 827253 written 7.2 s
+largest side of the box of the sites of an entry, by block: {'h': 5, 'h+': 5, 'q': 4, 'q+': 4, 'P': 5, 'P+': 5, 'T': 5, 'T+': 5, 'n0': 5, 'n1': 5, 'n2': 4}
+expanded 35.2 s
+U2_n1 no lattice symmetry of the state used    : word box 5, classes 75525, constant -1.287902258857, author's value -1.287902258933, left after reduction 2.457e-09, constant - left - author's value = -2.38e-09
+U2_n1 averaged over the eight point operations: word box 5, classes 10104, constant -1.287902258857, author's value -1.287902258933, left after reduction 6.167e-14, constant - left - author's value = +7.58e-11
+time 37.3 s
+ALL DONE

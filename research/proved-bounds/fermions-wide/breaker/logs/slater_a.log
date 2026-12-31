@@ -1,0 +1,9 @@
+plane waves 14+14: cell 6 x 6 P, density 0.777778, 4968589 Gram numbers, 786 products X, 26 s
+   mid_U8_tm02_n0875    energy +1.120987654321 certificate +1.120987654321 difference -3.4e-15   (floor -1.004351, sum of blocks 2.122793, least block +2.3e-06, stationarity +2.5e-03)
+   mid_U4_n0875         energy +0.493827160494 certificate +0.493827160494 difference +1.6e-15   (floor -1.265693, sum of blocks 1.758271, least block +1.8e-05, stationarity +1.2e-03)
+   mid_U8_n0875         energy +1.098765432099 certificate +1.098765432099 difference -6.5e-15   (floor -1.037579, sum of blocks 2.134364, least block +2.3e-06, stationarity +2.0e-03)
+   mid_U8_n1            energy +1.098765432099 certificate +1.098765432099 difference +2.9e-15   (floor -1.252797, sum of blocks 2.350303, least block +2.3e-06, stationarity +1.3e-03)
+   mid_U12_tp025_n0875  energy +1.675925925926 certificate +1.675925925926 difference -2.2e-15   (floor -1.031161, sum of blocks 2.707512, least block +2.3e-06, stationarity -4.3e-04)
+   mid_U12_tm05_n0875   energy +1.759259259259 certificate +1.759259259259 difference +9.3e-15   (floor -1.009790, sum of blocks 2.767098, least block +2.3e-06, stationarity +2.0e-03)
+   changed              energy +1.120987654321 certificate +1.120987654266 difference +5.5e-11   (floor -1.004351, sum of blocks 2.122793, least block +2.3e-06, stationarity +2.5e-03)
+   time 28 s

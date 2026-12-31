@@ -1,0 +1,12 @@
+polarised plane waves 15+8, averaged over spin rotations: cell 5 x 7 PA, density 0.657143, 4968589 Gram numbers, 787 products X, 106 s
+   mid_U4_n0875         energy +0.370633626978 certificate +0.370633626978 difference -2.3e-15   (floor -1.396269, sum of blocks 1.764938, least block +1.9e-05, stationarity +2.0e-03)
+   mid_U8_n0875         energy +0.762470361672 certificate +0.762470361672 difference +8.5e-16   (floor -1.254750, sum of blocks 2.014437, least block +2.4e-06, stationarity +2.8e-03)
+   mid_U8_n1            energy +0.762470361672 certificate +0.762470361672 difference +3.4e-16   (floor -1.620319, sum of blocks 2.381084, least block +2.4e-06, stationarity +1.7e-03)
+   mid_U8_tm02_n0875    energy +0.793997796229 certificate +0.793997796229 difference -2.2e-15   (floor -1.193216, sum of blocks 1.982744, least block +2.4e-06, stationarity +4.5e-03)
+   mid_U12_tp025_n0875  energy +1.114897803168 certificate +1.114897803168 difference +9.3e-17   (floor -1.340260, sum of blocks 2.455855, least block +2.4e-06, stationarity -7.0e-04)
+   mid_U12_tm05_n0875   energy +1.233125682760 certificate +1.233125682760 difference +3.2e-15   (floor -1.269265, sum of blocks 2.496281, least block +2.4e-06, stationarity +6.1e-03)
+   mid_U6_n1            energy +0.566551994325 certificate +0.566551994325 difference +2.3e-15   (floor -1.603205, sum of blocks 2.167595, least block +4.8e-06, stationarity +2.2e-03)
+   mid_U8_tm03_n0875    energy +0.809761513508 certificate +0.809761513508 difference +1.6e-15   (floor -1.189034, sum of blocks 1.993571, least block +2.5e-06, stationarity +5.2e-03)
+   mid_U10_n0875        energy +0.958388729019 certificate +0.958388729019 difference +7.5e-16   (floor -1.226524, sum of blocks 2.182485, least block +2.4e-06, stationarity +2.4e-03)
+   changed              energy +0.370633626978 certificate +0.370633627097 difference -1.2e-10   (floor -1.396269, sum of blocks 1.764938, least block +1.9e-05, stationarity +2.0e-03)
+   time 109 s

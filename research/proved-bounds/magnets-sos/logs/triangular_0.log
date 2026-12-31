@@ -1,0 +1,7 @@
+59209 moments reduced to 18896, 1 equalities
+triangular_0 blocks [223, 24, 15, 23] momenta 19 set up in 44 s
+   100      40s energy -0.5817843 dual -0.5715899 step 1.96e-01 primal 1.3e-03 dual 9.6e-03 rho 3.0e-03 rejected 0
+   200      85s energy -0.5832016 dual -0.5773253 step 8.32e-02 primal 5.2e-04 dual 2.7e-03 rho 3.0e-03 rejected 0
+   300     129s energy -0.5840404 dual -0.5798201 step 5.11e-02 primal 3.1e-04 dual 1.3e-03 rho 3.0e-03 rejected 0
+   400     184s energy -0.5842592 dual -0.5813253 step 3.61e-02 primal 2.1e-04 dual 6.9e-04 rho 3.0e-03 rejected 0
+   500     237s energy -0.5843994 dual -0.5820250 step 2.80e-02 primal 1.6e-04 dual 4.6e-04 rho 3.0e-03 rejected 0

@@ -1,0 +1,17 @@
+8870 moments reduced to 2531, 1 equalities
+honeycomb_0 blocks [158, 25, 18, 24] momenta 8 set up in 3 s
+   250      36s energy -0.4622961 dual -0.3472554 floor -1.7454363 step 9.81e-02 primal 7.3e-04 dual 2.1e-01 rho 3.0e-02 rejected 0
+   400      54s energy -0.5550493 dual -0.5414967 floor -1.4242254 step 4.12e-02 primal 1.9e-04 dual 1.1e-02 rho 1.0e-02 rejected 0
+   500      74s energy -0.5653801 dual -0.5610650 floor -0.7320749 step 3.39e-02 primal 1.3e-04 dual 6.7e-04 rho 3.0e-03 rejected 0
+   600      70s energy -0.5680095 dual -0.5669220 floor -0.5800683 step 2.60e-02 primal 8.6e-05 dual 1.1e-04 rho 1.0e-03 rejected 0
+polished on the search momenta: floor -0.5787593811117081 254 s
+8870 moments reduced to 2531, 1 equalities
+fine momenta 8 floor at the start -0.5787593370024807
+fine momenta: value -0.568081519106244 floor -0.577488530448659 6 s
+fine momenta: value -0.5682158742630921 floor -0.5764067897823678 12 s
+fine momenta: value -0.5683319953554316 floor -0.5754806052267878 18 s
+fine momenta: value -0.5684327247775006 floor -0.5746853191174817 23 s
+peak memory 0.32 GB
+honeycomb_0: value -0.568432725, remainder costs 1.2e-06, rounding 2.3e-12, traces [np.float64(816.8), np.float64(78.1), np.float64(36.0), np.float64(1224.3)]
+PROVED honeycomb_0 98 sites: energy per site >= -0.5769026   before None, best energy -0.545967, gap 5.67%   (least eigenvalues ['-6.7e-06', '-3.0e-06', '-8.3e-07', '-2.2e-06'], period 17.1 > 7.1)
+peak memory 0.1 GB

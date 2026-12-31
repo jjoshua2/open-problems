@@ -1,0 +1,15 @@
+/tmp/e1cache_6_5_[local-25-pairs-25].pkl keys 236870 width 14 0 s
+205514 entry classes, 122904 linked, 54 equalities linked
+236870 moments reduced to 20723 (803 combinations), 35 equalities; 351 more entries are free
+1/2 setup 22 s [209, 47, 40, 44] 250 1.227655 vars 20722 lu 3692425
+   100      70s energy -0.4938635 dual -0.4610073 floor -1.7482865 step 1.63e-01 primal 1.1e-03 least -3.8e-03 rho 6.0e-03 rejected 0
+   200     134s energy -0.5035918 dual -0.4844073 floor -1.2888786 step 8.93e-02 primal 5.3e-04 least -1.7e-03 rho 6.0e-03 rejected 0
+   100      67s energy -0.5094498 dual -0.5024891 floor -0.8470216 step 9.13e-02 primal 4.8e-04 least -3.8e-04 rho 2.0e-03 rejected 0
+   200     134s energy -0.5096359 dual -0.5062876 floor -0.6515270 step 4.18e-02 primal 2.1e-04 least -1.1e-04 rho 2.0e-03 rejected 0
+   250     167s energy -0.5095181 dual -0.5068178 floor -0.6082015 step 3.29e-02 primal 1.7e-04 least -6.7e-05 rho 2.0e-03 rejected 0
+   100      73s energy -0.5096104 dual -0.5075807 floor -0.5478592 step 3.95e-02 primal 2.0e-04 least -2.3e-05 rho 7.0e-04 rejected 0
+   200     145s energy -0.5095633 dual -0.5077437 floor -0.5326242 step 2.92e-02 primal 1.4e-04 least -1.2e-05 rho 7.0e-04 rejected 0
+1/2 done 468 s total 468 s
+205514 entry classes, 122904 linked, 54 equalities linked
+236870 moments reduced to 20723 (803 combinations), 35 equalities; 351 more entries are free
+11/20 setup 26 s [209, 47, 40, 44] 250 1.227655 vars 20722 lu 3940299

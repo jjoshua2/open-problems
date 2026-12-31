@@ -1,0 +1,5 @@
+small/tj5: 12 multiplets, true error of the exponent at most 9.2e-15, at most 0.0151 of the bound of check.py (largest bound 1.6e-12); dtype float128
+small/U8_5: 21 multiplets, true error of the exponent at most 6.1e-14, at most 0.0888 of the bound of check.py (largest bound 7.1e-12); dtype float128
+small/U8_star: 21 multiplets, true error of the exponent at most 3.4e-14, at most 0.0099 of the bound of check.py (largest bound 9.1e-12); dtype float128
+small/tj6: 16 multiplets, true error of the exponent at most 2.8e-14, at most 0.0084 of the bound of check.py (largest bound 6.8e-12); dtype float128
+tj04_box8: 25 multiplets, true error of the exponent at most 8.4e-14, at most 0.0087 of the bound of check.py (largest bound 2.3e-11); dtype float128

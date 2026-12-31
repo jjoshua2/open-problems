@@ -1,0 +1,36 @@
+ss36a shastry(6) sites 36 point group 8 distances [np.float64(0.0), np.float64(1.0), np.float64(2.0), np.float64(4.0), np.float64(5.0), np.float64(8.0), np.float64(9.0), np.float64(10.0)]
+blocks [194, 103, 70, 102]
+block kind 0: 194 operators, 21482 entries of 338724, 110530 terms, 9 translations
+block kind 0: 103 operators, 6063 entries of 95481, 12095 terms, 9 translations
+block kind 0: 70 operators, 2926 entries of 44100, 5500 terms, 9 translations
+block kind 1: 102 operators, 6042 entries of 93636, 340303 terms, 9 translations
+86484 moments reduced to 14515, 18 equalities
+set up 4 s
+   250      19s energy -0.3173485 dual -0.1842944 floor -3.6392274 step 1.09e-01 primal 8.4e-04 dual 3.9e-01 rho 3.0e-02 rejected 0
+   400      37s energy -0.4033861 dual -0.3985583 floor -0.7236979 step 2.16e-02 primal 1.1e-04 dual 1.3e-02 rho 1.0e-02 rejected 0
+   500      55s energy -0.4064027 dual -0.4059021 floor -0.4454166 step 6.81e-03 primal 3.1e-05 dual 7.8e-04 rho 3.0e-03 rejected 0
+SURVEY ss36a | shastry(6) | pairs=99,triples=5,hang=3,fours=5,chiral=5,local=99,odd=5,keep=two_dimers | 7/10,1 | blocks [194, 103, 70, 102] | variables 14515 | primal -0.406403 dual -0.405902 floor -0.411943 | 132 s 0.35 GB
+pyro32a pyrochlore((2,2,2)) sites 32 point group 48 distances [np.float64(0.0), np.float64(2.0), np.float64(6.0), np.float64(8.0), np.float64(10.0), np.float64(16.0)]
+blocks [224, 109, 76, 108]
+block kind 0: 224 operators, 4589 entries of 401408, 20957 terms, 8 translations
+block kind 0: 109 operators, 1179 entries of 95048, 2347 terms, 8 translations
+block kind 0: 76 operators, 664 entries of 46208, 1155 terms, 8 translations
+block kind 1: 108 operators, 1170 entries of 93312, 44422 terms, 8 translations
+12960 moments reduced to 2705, 0 equalities
+set up 4 s
+   250      27s energy -0.3658364 dual -0.1991643 floor -5.9750689 step 1.27e-01 primal 9.3e-04 dual 5.4e-01 rho 3.0e-02 rejected 0
+   400      49s energy -0.5300662 dual -0.5243313 floor -2.6050022 step 3.64e-02 primal 1.5e-04 dual 2.0e-02 rho 1.0e-02 rejected 0
+   500      61s energy -0.5347897 dual -0.5339069 floor -2.8345594 step 1.26e-02 primal 4.9e-05 dual 1.2e-03 rho 3.0e-03 rejected 0
+SURVEY pyro32a | pyrochlore((2,2,2)) | pairs=99,triples=8,hang=3,fours=2,chiral=6,local=99,odd=6 | 1 | blocks [224, 109, 76, 108] | variables 2705 | primal -0.534790 dual -0.533907 floor -4574072176.502679 | 164 s 0.33 GB
+shu24a shuriken((2,2)) sites 24 point group 8 distances [np.float64(0.0), np.float64(2.0), np.float64(4.0), np.float64(8.0), np.float64(10.0), np.float64(16.0), np.float64(18.0), np.float64(20.0)]
+blocks [222, 107, 78, 106]
+block kind 0: 222 operators, 12630 entries of 197136, 75628 terms, 4 translations
+block kind 0: 107 operators, 2998 entries of 45796, 6027 terms, 4 translations
+block kind 0: 78 operators, 1685 entries of 24336, 3042 terms, 4 translations
+block kind 1: 106 operators, 2974 entries of 44944, 86125 terms, 4 translations
+25999 moments reduced to 6578, 1 equalities
+set up 2 s
+   250      29s energy -0.3324092 dual -0.1992827 step 1.14e-01 primal 8.4e-04 dual 4.5e-01 rho 3.0e-02 rejected 0
+   400      51s energy -0.4612837 dual -0.4564831 step 1.92e-02 primal 8.5e-05 dual 1.1e-02 rho 1.0e-02 rejected 0
+   500      55s energy -0.4622307 dual -0.4617872 step 7.70e-03 primal 3.3e-05 dual 9.1e-04 rho 3.0e-03 rejected 0
+SURVEY shu24a | shuriken((2,2)) | pairs=99,triples=8,hang=2,fours=8,chiral=8,local=99,odd=8 | 1 | blocks [222, 107, 78, 106] | variables 6578 | primal -0.462231 dual -0.461787 floor -0.463039 | 139 s 0.32 GB

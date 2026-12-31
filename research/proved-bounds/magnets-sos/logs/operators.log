@@ -1,0 +1,48 @@
+ss36_base shastry(6) sites 36 point group 8 distances [np.float64(0.0), np.float64(1.0), np.float64(2.0), np.float64(4.0), np.float64(5.0), np.float64(8.0), np.float64(9.0), np.float64(10.0)]
+blocks [194, 103, 70, 102]
+block kind 0: 194 operators, 21482 entries of 338724, 110530 terms, 9 translations
+block kind 0: 103 operators, 6063 entries of 95481, 12095 terms, 9 translations
+block kind 0: 70 operators, 2926 entries of 44100, 5500 terms, 9 translations
+block kind 1: 102 operators, 6042 entries of 93636, 340303 terms, 9 translations
+86484 moments reduced to 14515, 18 equalities
+set up 7 s
+   200      15s energy -0.4100257 dual -0.4056003 step 1.19e-01 primal 5.5e-04 dual 4.7e-03 rho 1.0e-03 rejected 0
+   400      34s energy -0.4092540 dual -0.4070575 step 4.81e-02 primal 2.2e-04 dual 4.8e-04 rho 1.0e-03 rejected 0
+SURVEY ss36_base | shastry(6) | pairs=99,triples=5,hang=3,fours=5,chiral=5,local=99,odd=5,keep=two_dimers | 7/10,1 | blocks [194, 103, 70, 102] | variables 14515 | primal -0.409254 dual -0.407057 floor -0.407796 | 46 s 0.28 GB
+ss36_nofours shastry(6) sites 36 point group 8 distances [np.float64(0.0), np.float64(1.0), np.float64(2.0), np.float64(4.0), np.float64(5.0), np.float64(8.0), np.float64(9.0), np.float64(10.0)]
+blocks [170, 103, 70, 102]
+block kind 0: 170 operators, 16535 entries of 260100, 74395 terms, 9 translations
+block kind 0: 103 operators, 6063 entries of 95481, 12095 terms, 9 translations
+block kind 0: 70 operators, 2926 entries of 44100, 5500 terms, 9 translations
+block kind 1: 102 operators, 6042 entries of 93636, 340303 terms, 9 translations
+85722 moments reduced to 11594, 18 equalities
+set up 8 s
+   200      16s energy -0.4107747 dual -0.4068400 step 1.29e-01 primal 6.1e-04 dual 4.6e-03 rho 1.0e-03 rejected 0
+   400      31s energy -0.4099195 dual -0.4073308 step 5.27e-02 primal 2.4e-04 dual 9.0e-04 rho 1.0e-03 rejected 0
+SURVEY ss36_nofours | shastry(6) | pairs=99,triples=5,hang=3,fours=0,chiral=5,local=99,odd=5,keep=two_dimers | 7/10,1 | blocks [170, 103, 70, 102] | variables 11594 | primal -0.409919 dual -0.407331 floor -0.408508 | 43 s 0.27 GB
+   400      40s energy -0.4091158 dual -0.4071391 step 4.81e-02 primal 2.2e-04 dual 4.6e-04 rho 1.0e-03 rejected 0
+SURVEY ss36_quads | shastry(6) | pairs=99,triples=5,hang=3,fours=5,quads=5,chiral=5,local=99,odd=5,keep=two_dimers | 7/10,1 | blocks [194, 115, 70, 102] | variables 15238 | primal -0.409116 dual -0.407139 polished -0.407663 floor -0.407663 | 51 s 0.26 GB
+   250      53s energy -0.3729573 dual -0.2075507 step 1.22e-01 primal 8.4e-04 dual 5.2e-01 rho 3.0e-02 rejected 0
+   150      25s energy -0.5208832 dual -0.4240338 step 1.67e-01 primal 7.1e-04 dual 1.6e-01 rho 1.0e-02 rejected 0
+   100      20s energy -0.5337787 dual -0.5289712 step 1.36e-01 primal 5.4e-04 dual 1.9e-02 rho 3.0e-03 rejected 0
+   100      18s energy -0.5350500 dual -0.5301756 step 1.07e-01 primal 4.1e-04 dual 4.8e-03 rho 1.0e-03 rejected 0
+SURVEY pyro32_fours6 | pyrochlore((2,2,2)) | pairs=99,triples=8,hang=3,fours=6,chiral=6,local=99,odd=6 | 1 | blocks [368, 109, 76, 108] | variables 5668 | primal -0.535050 dual -0.530176 polished -0.536895 floor -0.537303 | 160 s 0.35 GB
+   250      23s energy -0.3616367 dual -0.1984893 step 1.28e-01 primal 9.4e-04 dual 5.4e-01 rho 3.0e-02 rejected 0
+   150      12s energy -0.5152052 dual -0.3995822 step 1.98e-01 primal 8.7e-04 dual 2.0e-01 rho 1.0e-02 rejected 0
+   100       7s energy -0.5358827 dual -0.5278623 step 1.50e-01 primal 6.0e-04 dual 1.9e-02 rho 3.0e-03 rejected 0
+   100       9s energy -0.5372219 dual -0.5333015 step 1.19e-01 primal 4.6e-04 dual 3.9e-03 rho 1.0e-03 rejected 0
+SURVEY pyro32_quads2 | pyrochlore((2,2,2)) | pairs=99,triples=8,hang=3,fours=2,quads=2,chiral=6,local=99,odd=6 | 1 | blocks [224, 115, 76, 108] | variables 2766 | primal -0.537222 dual -0.533302 polished -0.539238 floor -0.540394 | 70 s 0.17 GB
+   400      23s energy -0.5861815 dual -0.5820187 step 7.31e-02 primal 4.6e-04 dual 4.8e-04 rho 1.0e-03 rejected 0
+SURVEY tri36_base | triangular((6,6)) | pairs=99,triples=8,fours=6,chiral=6,local=99,odd=8 | 1,0 | blocks [125, 30, 19, 29] | variables 13363 | primal -0.586182 dual -0.582019 polished -0.582080 floor -0.582080 | 35 s 0.15 GB
+   400      12s energy -0.5913249 dual -0.5853231 step 9.59e-02 primal 6.1e-04 dual 7.3e-04 rho 1.0e-03 rejected 0
+SURVEY tri36_nofours | triangular((6,6)) | pairs=99,triples=8,fours=0,chiral=6,local=99,odd=8 | 1,0 | blocks [95, 30, 19, 29] | variables 10862 | primal -0.591325 dual -0.585323 polished -0.586230 floor -0.586230 | 19 s 0.12 GB
+   250      19s energy -0.3660475 dual -0.1983121 step 1.27e-01 primal 9.3e-04 dual 5.4e-01 rho 3.0e-02 rejected 0
+   150      10s energy -0.5192227 dual -0.4111478 step 1.89e-01 primal 8.3e-04 dual 1.9e-01 rho 1.0e-02 rejected 0
+   100       6s energy -0.5362043 dual -0.5228340 step 1.45e-01 primal 5.8e-04 dual 2.1e-02 rho 3.0e-03 rejected 0
+   100       7s energy -0.5382752 dual -0.5355611 step 1.14e-01 primal 4.4e-04 dual 4.4e-03 rho 1.0e-03 rejected 0
+SURVEY pyro32_base | pyrochlore((2,2,2)) | pairs=99,triples=8,hang=3,fours=2,chiral=6,local=99,odd=6 | 1 | blocks [224, 109, 76, 108] | variables 2705 | primal -0.538275 dual -0.535561 polished -0.539540 floor -0.539785 | 57 s 0.20 GB
+   250      22s energy -0.3664853 dual -0.1996563 step 1.27e-01 primal 9.3e-04 dual 5.4e-01 rho 3.0e-02 rejected 0
+   150      13s energy -0.5193032 dual -0.4086853 step 1.90e-01 primal 8.3e-04 dual 1.9e-01 rho 1.0e-02 rejected 0
+   100       8s energy -0.5362686 dual -0.5236044 step 1.45e-01 primal 5.8e-04 dual 2.1e-02 rho 3.0e-03 rejected 0
+   100       9s energy -0.5380356 dual -0.5354700 step 1.13e-01 primal 4.4e-04 dual 4.3e-03 rho 1.0e-03 rejected 0
+SURVEY pyro32_double | pyrochlore((2,2,2)) | pairs=99,triples=8,hang=3,fours=2,chiral=6,local=99,odd=6 | 1 | blocks [224, 109, 76, 108] | variables 2705 | primal -0.538036 dual -0.535470 polished -0.539460 floor -0.539710 | 72 s 0.21 GB

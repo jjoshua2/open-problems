@@ -1,0 +1,322 @@
+### author's replays in the copy
+every_1-2 J2 = 1/2 every cell of side 14 or more and the infinite lattice: floor -0.5152214 (67 s)
+every_11-20 J2 = 11/20 every cell of side 14 or more and the infinite lattice: floor -0.5073493 (55 s)
+J2_1-2 J2 = 1/2 cell 14 x 14: floor -0.5101171 (2 s)
+J2_1-2 J2 = 1/2 cell 16 x 16: floor -0.5101171 (2 s)
+J2_1-2 J2 = 1/2 cell 18 x 18: floor -0.5101171 (2 s)
+J2_1-2 J2 = 1/2 cell 20 x 20: floor -0.5101172 (2 s)
+J2_1-2 J2 = 1/2 cell 24 x 24: floor -0.5111879 (3 s)
+J2_11-20 J2 = 11/20 cell 14 x 14: floor -0.5039504 (1 s)
+J2_11-20 J2 = 11/20 cell 16 x 16: floor -0.5039504 (2 s)
+J2_11-20 J2 = 11/20 cell 18 x 18: floor -0.5039504 (2 s)
+J2_11-20 J2 = 11/20 cell 20 x 20: floor -0.5039596 (2 s)
+J2_11-20 J2 = 11/20 cell 24 x 24: floor -0.5040536 (3 s)
+J2_3-5 J2 = 3/5 cell 14 x 14: floor -0.5091575 (2 s)
+J2_3-5 J2 = 3/5 cell 16 x 16: floor -0.5091575 (2 s)
+J2_3-5 J2 = 3/5 cell 18 x 18: floor -0.5091575 (2 s)
+J2_3-5 J2 = 3/5 cell 20 x 20: floor -0.5091578 (3 s)
+J2_3-5 J2 = 3/5 cell 24 x 24: floor -0.5094239 (4 s)
+
+### own floors, square-range (mine.cpp, moments)
+every_1-2 every author's floor -0.5152213584885601 exact -18127739985175/35184372088832
+cell 14 x 14: 16333 moments (1492 of four pairs), strings 12308110
+floor(in units of escale: multiply by 5.6843418860808015e-14) -18127739984919
+FLOOR -0.515221358481284   FLOOR without the remainder -0.515171576845745
+cell 14 x 16: 32440 moments (2953 of four pairs), strings 24616220
+floor(in units of escale: multiply by 5.6843418860808015e-14) -18127739985047
+FLOOR -0.515221358484922   FLOOR without the remainder -0.515171576845745
+cell 16 x 16: 16340 moments (1492 of four pairs), strings 12308110
+floor(in units of escale: multiply by 5.6843418860808015e-14) -18127739985175
+FLOOR -0.515221358488560   FLOOR without the remainder -0.515171576845745
+cell 18 x 18: 16344 moments (1492 of four pairs), strings 12308110
+floor(in units of escale: multiply by 5.6843418860808015e-14) -18127739985159
+FLOOR -0.515221358488105   FLOOR without the remainder -0.515171576845745
+cell 15 x 15: 16333 moments (1492 of four pairs), strings 12308110
+floor(in units of escale: multiply by 5.6843418860808015e-14) -18127739984887
+FLOOR -0.515221358480375   FLOOR without the remainder -0.515171576845745
+cell 26 x 26: 16345 moments (1492 of four pairs), strings 12308110
+floor(in units of escale: multiply by 5.6843418860808015e-14) -18127739985175
+FLOOR -0.515221358488560   FLOOR without the remainder -0.515171576845745
+every_11-20 every author's floor -0.50734925489949489 exact -35701529926751/70368744177664
+cell 14 x 14: 16333 moments (1492 of four pairs), strings 12308110
+floor(in units of escale: multiply by 5.6843418860808015e-14) -178507649633643
+FLOOR -0.507349254899177   FLOOR without the remainder -0.507346936431608
+cell 14 x 16: 32440 moments (2953 of four pairs), strings 24616220
+floor(in units of escale: multiply by 5.6843418860808015e-14) -178507649633695
+FLOOR -0.507349254899324   FLOOR without the remainder -0.507346936431608
+cell 16 x 16: 16340 moments (1492 of four pairs), strings 12308110
+floor(in units of escale: multiply by 5.6843418860808015e-14) -178507649633747
+FLOOR -0.507349254899472   FLOOR without the remainder -0.507346936431608
+cell 18 x 18: 16344 moments (1492 of four pairs), strings 12308110
+floor(in units of escale: multiply by 5.6843418860808015e-14) -178507649633747
+FLOOR -0.507349254899472   FLOOR without the remainder -0.507346936431608
+cell 15 x 15: 16333 moments (1492 of four pairs), strings 12308110
+floor(in units of escale: multiply by 5.6843418860808015e-14) -178507649633691
+FLOOR -0.507349254899313   FLOOR without the remainder -0.507346936431608
+cell 26 x 26: 16345 moments (1492 of four pairs), strings 12308110
+floor(in units of escale: multiply by 5.6843418860808015e-14) -178507649633755
+FLOOR -0.507349254899495   FLOOR without the remainder -0.507346936431608
+J2_1-2 16 author's floor -0.51011701293373335 exact -560879587247/1099511627776
+cell 16 x 16: 16340 moments (1492 of four pairs), strings 12308110
+floor(in units of escale: multiply by 5.6843418860808015e-14) -17948146791904
+FLOOR -0.510117012933733   FLOOR without the remainder -0.510101573685915
+J2_1-2 20 author's floor -0.51011713488605892 exact -560879721335/1099511627776
+cell 20 x 20: 16345 moments (1492 of four pairs), strings 12308110
+floor(in units of escale: multiply by 5.6843418860808015e-14) -17948151082720
+FLOOR -0.510117134886059   FLOOR without the remainder -0.510101573685915
+J2_1-2 24 author's floor -0.51118782155867848 exact -2248227815125/4398046511104
+cell 24 x 24: 16345 moments (1492 of four pairs), strings 12308110
+floor(in units of escale: multiply by 5.6843418860808015e-14) -17985822521000
+FLOOR -0.511187821558678   FLOOR without the remainder -0.510101573685915
+J2_11-20 14 author's floor -0.50395031932583267 exact -88655877747229/175921860444160
+cell 14 x 14: 16333 moments (1492 of four pairs), strings 12308110
+floor(in units of escale: multiply by 5.6843418860808015e-14) -177311755494338
+FLOOR -0.503950319325492   FLOOR without the remainder -0.503950123311603
+cell 26 x 26: 16345 moments (1492 of four pairs), strings 12308110
+floor(in units of escale: multiply by 5.6843418860808015e-14) -177311755494458
+FLOOR -0.503950319325833   FLOOR without the remainder -0.503950123311603
+J2_11-20 16 author's floor -0.50395031932583267 exact -88655877747229/175921860444160
+cell 16 x 16: 16340 moments (1492 of four pairs), strings 12308110
+floor(in units of escale: multiply by 5.6843418860808015e-14) -177311755494450
+FLOOR -0.503950319325810   FLOOR without the remainder -0.503950123311603
+J2_3-5 14 author's floor -0.50915747809829104 exact -22392982701527/43980465111040
+cell 14 x 14: 16333 moments (1492 of four pairs), strings 12308110
+floor(in units of escale: multiply by 5.6843418860808015e-14) -44785965402734
+FLOOR -0.509157478094653   FLOOR without the remainder -0.509143593130489
+cell 26 x 26: 16345 moments (1492 of four pairs), strings 12308110
+floor(in units of escale: multiply by 5.6843418860808015e-14) -44785965403054
+FLOOR -0.509157478098291   FLOOR without the remainder -0.509143593130489
+J2_3-5 18 author's floor -0.50915747809829104 exact -22392982701527/43980465111040
+cell 18 x 18: 16344 moments (1492 of four pairs), strings 12308110
+floor(in units of escale: multiply by 5.6843418860808015e-14) -44785965403054
+FLOOR -0.509157478098291   FLOOR without the remainder -0.509143593130489
+J2_3-5 20 author's floor -0.5091577203824954 exact -22392993357299/43980465111040
+cell 20 x 20: 16345 moments (1492 of four pairs), strings 12308110
+floor(in units of escale: multiply by 5.6843418860808015e-14) -44785986714598
+FLOOR -0.509157720382495   FLOOR without the remainder -0.509143593130489
+J2_3-5 24 author's floor -0.50942386190170053 exact -22404698385099/43980465111040
+cell 24 x 24: 16345 moments (1492 of four pairs), strings 12308110
+floor(in units of escale: multiply by 5.6843418860808015e-14) -44809396770198
+FLOOR -0.509423861901701   FLOOR without the remainder -0.509143593130489
+
+### 8 x 8 (export2.py, mine.cpp)
+Thu Dec 24 23:45:24 UTC 2026
+stored matrices: largest entry 1.47
+square8 J2 = 1/2: author's floor -0.506565388 (np.float64(-0.5065653875559728)) {'value': np.float64(-0.5063582232489398), 'mismatch': np.float64(0.0002069510405090742), 'positivity': np.float64(2.1840977083051965e-09), 'rounding': np.float64(4.125066557825353e-09)}
+block 0 kind 0 operators 202 {0: 1, 1: 33, 2: 66, 10: 102} momenta 15 least eigenvalue of Z (in the original basis) 1.00e-12 asymmetry 3.5e-17
+block 1 kind 0 operators 41 {9: 3, 3: 1, 4: 33, 5: 4} momenta 15 least eigenvalue of Z (in the original basis) 1.00e-12 asymmetry 4.3e-19
+block 2 kind 0 operators 33 {6: 33} momenta 15 least eigenvalue of Z (in the original basis) 1.00e-12 asymmetry 5.4e-20
+block 3 kind 1 operators 37 {4: 33, 5: 4} momenta 15 least eigenvalue of Z (in the original basis) 1.00e-12 asymmetry 1.6e-19
+written 54 equalities
+stored matrices: largest entry 1.44
+square8 J2 = 3/5: author's floor -0.498400185 (np.float64(-0.49840018475313524)) {'value': np.float64(-0.4983757929079909), 'mismatch': np.float64(2.4360627038387607e-05), 'positivity': np.float64(2.3301159007413087e-09), 'rounding': np.float64(4.5205024186333896e-09)}
+block 0 kind 0 operators 202 {0: 1, 1: 33, 2: 66, 10: 102} momenta 15 least eigenvalue of Z (in the original basis) 1.00e-12 asymmetry 3.5e-17
+block 1 kind 0 operators 41 {9: 3, 3: 1, 4: 33, 5: 4} momenta 15 least eigenvalue of Z (in the original basis) 1.00e-12 asymmetry 4.3e-19
+block 2 kind 0 operators 33 {6: 33} momenta 15 least eigenvalue of Z (in the original basis) 1.00e-12 asymmetry 4.1e-20
+block 3 kind 1 operators 37 {4: 33, 5: 4} momenta 15 least eigenvalue of Z (in the original basis) 1.00e-12 asymmetry 5.4e-20
+written 54 equalities
+stored matrices: largest entry 1.49
+square8 J2 = 0: author's floor -0.676490132 (np.float64(-0.676490131600628)) {'value': np.float64(-0.6764821176222867), 'mismatch': np.float64(7.995866435535063e-06), 'positivity': np.float64(1.6688731838105141e-09), 'rounding': np.float64(8.437050176577361e-09)}
+block 0 kind 0 operators 202 {0: 1, 1: 33, 2: 66, 10: 102} momenta 15 least eigenvalue of Z (in the original basis) 1.00e-12 asymmetry 4.2e-17
+block 1 kind 0 operators 41 {9: 3, 3: 1, 4: 33, 5: 4} momenta 15 least eigenvalue of Z (in the original basis) 1.00e-12 asymmetry 8.7e-19
+block 2 kind 0 operators 33 {6: 33} momenta 15 least eigenvalue of Z (in the original basis) 1.00e-12 asymmetry 3.4e-20
+block 3 kind 1 operators 37 {4: 33, 5: 4} momenta 15 least eigenvalue of Z (in the original basis) 1.00e-12 asymmetry 2.2e-19
+written 62 equalities
+stored matrices: largest entry 1.51
+square8 J2 = 13/20: author's floor -0.511450257 (np.float64(-0.5114502563341811)) {'value': np.float64(-0.5111526651572984), 'mismatch': np.float64(0.00029728633491239134), 'positivity': np.float64(2.331817360933738e-09), 'rounding': np.float64(5.216259928367015e-09)}
+block 0 kind 0 operators 202 {0: 1, 1: 33, 2: 66, 10: 102} momenta 15 least eigenvalue of Z (in the original basis) 1.00e-12 asymmetry 4.2e-17
+block 1 kind 0 operators 41 {9: 3, 3: 1, 4: 33, 5: 4} momenta 15 least eigenvalue of Z (in the original basis) 1.00e-12 asymmetry 3.0e-19
+block 2 kind 0 operators 33 {6: 33} momenta 15 least eigenvalue of Z (in the original basis) 1.00e-12 asymmetry 5.4e-20
+block 3 kind 1 operators 37 {4: 33, 5: 4} momenta 15 least eigenvalue of Z (in the original basis) 1.00e-12 asymmetry 1.4e-20
+written 54 equalities
+Thu Dec 24 23:49:18 UTC 2026
+== 8 x 8, J2 = 1-2
+cell 8 x 8: 218852 moments (93159 of four pairs), strings 59184632
+-R_0 -0.50635822324893991743  sum|R|(<=3 pairs) 0.000206951040462  sum|R|(4 pairs) 5.0288480661e-15  largest |R| 7.18904e-05  largest partial mass 2^2.36
+floor(in units of escale: multiply by 2) -0.50656517428954262887
+FLOOR -0.506565174289543   FLOOR without the remainder -0.506358223248940
+Thu Dec 24 23:52:39 UTC 2026
+== 8 x 8, J2 = 3-5
+cell 8 x 8: 218852 moments (93159 of four pairs), strings 59184539
+-R_0 -0.49837579290799053594  sum|R|(<=3 pairs) 2.4360626985e-05  sum|R|(4 pairs) 6.14233086609e-15  largest |R| 7.80648e-06  largest partial mass 2^2.35
+floor(in units of escale: multiply by 5) -0.49840015353514752344
+FLOOR -0.498400153535147   FLOOR without the remainder -0.498375792907991
+Thu Dec 24 23:56:59 UTC 2026
+== 8 x 8, J2 = 0-1
+
+== 8 x 8, J2 = 0-1
+cell 8 x 8: 176944 moments (93159 of four pairs), strings 42222680
+-R_0 -0.676482117622286289  sum|R|(<=3 pairs) 7.9958663282e-06  sum|R|(4 pairs) 9.92348672504e-15  largest |R| 4.18981e-06  largest partial mass 2^2.39
+floor(in units of escale: multiply by 1) -0.67649011348889234643
+FLOOR -0.676490113488892   FLOOR without the remainder -0.676482117622286
+Thu Dec 24 23:58:40 UTC 2026
+== 8 x 8, J2 = 13-20
+cell 8 x 8: 218852 moments (93159 of four pairs), strings 59186156
+-R_0 -0.51115266515729822498  sum|R|(<=3 pairs) 0.000297286334847  sum|R|(4 pairs) 7.9978895089e-15  largest |R| 9.12732e-05  largest partial mass 2^2.37
+floor(in units of escale: multiply by 20) -0.51144995149236899615
+FLOOR -0.511449951492369   FLOOR without the remainder -0.511152665157298
+Thu Dec 24 23:59:45 UTC 2026
+== positivity on the cells
+14 112 momenta, least eigenvalue per block ['2.00e-11', '3.64e-06', '2.00e-11', '2.02e-11'] k = 0 with identity ['2.93e-06', '4.48e-10', '2.00e-11', '2.02e-11']
+16 144 momenta, least eigenvalue per block ['2.00e-11', '3.64e-06', '2.00e-11', '2.02e-11'] k = 0 with identity ['2.93e-06', '4.48e-10', '2.00e-11', '2.02e-11']
+18 180 momenta, least eigenvalue per block ['2.00e-11', '3.64e-06', '2.00e-11', '2.02e-11'] k = 0 with identity ['2.93e-06', '4.48e-10', '2.00e-11', '2.02e-11']
+20 220 momenta, least eigenvalue per block ['2.00e-11', '3.64e-06', '2.00e-11', '2.02e-11'] k = 0 with identity ['2.93e-06', '4.48e-10', '2.00e-11', '2.02e-11']
+24 312 momenta, least eigenvalue per block ['2.00e-11', '3.64e-06', '2.00e-11', '2.01e-11'] k = 0 with identity ['2.93e-06', '4.48e-10', '2.00e-11', '2.02e-11']
+14 112 momenta, least eigenvalue per block ['1.22e-06', '7.86e-07', '2.00e-11', '2.02e-11'] k = 0 with identity ['2.69e-06', '4.48e-10', '2.00e-11', '2.02e-11']
+16 144 momenta, least eigenvalue per block ['1.56e-06', '7.86e-07', '2.00e-11', '2.02e-11'] k = 0 with identity ['2.69e-06', '4.48e-10', '2.00e-11', '2.02e-11']
+18 180 momenta, least eigenvalue per block ['1.10e-06', '7.86e-07', '2.00e-11', '2.02e-11'] k = 0 with identity ['2.69e-06', '4.48e-10', '2.00e-11', '2.02e-11']
+14 112 momenta, least eigenvalue per block ['2.00e-11', '1.61e-05', '2.00e-11', '2.02e-11'] k = 0 with identity ['8.40e-06', '4.36e-10', '2.00e-11', '2.02e-11']
+16 144 momenta, least eigenvalue per block ['2.00e-11', '1.61e-05', '2.00e-11', '2.02e-11'] k = 0 with identity ['8.40e-06', '4.36e-10', '2.00e-11', '2.02e-11']
+18 180 momenta, least eigenvalue per block ['2.00e-11', '1.61e-05', '2.00e-11', '2.02e-11'] k = 0 with identity ['8.40e-06', '4.36e-10', '2.00e-11', '2.02e-11']
+20 220 momenta, least eigenvalue per block ['2.00e-11', '1.61e-05', '2.00e-11', '2.02e-11'] k = 0 with identity ['8.40e-06', '4.36e-10', '2.00e-11', '2.02e-11']
+24 312 momenta, least eigenvalue per block ['2.00e-11', '1.61e-05', '2.00e-11', '2.01e-11'] k = 0 with identity ['8.40e-06', '4.36e-10', '2.00e-11', '2.02e-11']
+Fri Dec 25 00:00:49 UTC 2026
+== all momenta
+block of 209 live 209 kind 0 curvature factor 2.3315, reserve up to 1.597e-04, 20301 grid points, not positive: 0  k = 0 with identity 3.94e-06 137 s
+block of 47 live 47 kind 0 curvature factor 2.7171, reserve up to 1.385e-07, 180901 grid points, not positive: 0  k = 0 with identity 2.07e-07 33 s
+block of 40 live 40 kind 0 curvature factor 2.2008, reserve up to 8.750e-08, 180901 grid points, not positive: 0  k = 0 with identity 2.40e-06 24 s
+block of 44 live 4 kind 1 curvature factor 0.9725, reserve up to 6.649e-07, 2003001 grid points, not positive: 0 (least there 8.42e-07) k = 0 with identity 2.02e-11 13 s
+Fri Dec 25 00:04:17 UTC 2026
+block of 209 live 209 kind 0 curvature factor 2.5610, reserve up to 1.686e-04, 20301 grid points, not positive: 0  k = 0 with identity 4.88e-06 122 s
+block of 47 live 47 kind 0 curvature factor 2.1849, reserve up to 1.148e-07, 180901 grid points, not positive: 0  k = 0 with identity 7.49e-08 31 s
+block of 40 live 40 kind 0 curvature factor 2.2319, reserve up to 7.478e-08, 180901 grid points, not positive: 0  k = 0 with identity 1.69e-06 18 s
+block of 44 live 4 kind 1 curvature factor 0.9969, reserve up to 7.112e-07, 2003001 grid points, not positive: 0 (least there 2.27e-06) k = 0 with identity 2.02e-11 11 s
+Fri Dec 25 00:07:20 UTC 2026
+== J2_1-2 on 14 x 14, explicit states
+st/a14_0_cell_2x1_g.st       S - E/N - sum R y = -1.137e-13 (allowance for four pairs 4.887e-08)
+st/a14_1_cell_2x2_g.st       S - E/N - sum R y = -1.026e-12 (allowance for four pairs 4.887e-08)
+st/a14_4_far_2x2_2+2.st      S - E/N - sum R y = 6.337e-25 (allowance for four pairs 4.887e-08)
+st/a14_5_far_2x2_4.st        S - E/N - sum R y = -1.310e-18 (allowance for four pairs 4.887e-08)
+st/a14_6_far_7x2_8+6.st      S - E/N - sum R y = -7.171e-17 (allowance for four pairs 4.887e-08)
+st/a14_0_cell_2x1_g.st       E/N -0.375000000000  S 0.135102666168  E/N - S = -0.510102666168   [blocks 0.1265 -0.0072 0.0001 0.0035 ; stationarity 0.0015]
+st/a14_1_cell_2x2_g.st       E/N -0.437500000000  S 0.072602952492  E/N - S = -0.510102952492   [blocks 0.0660 -0.0088 0.0001 0.0024 ; stationarity 0.0021]
+st/a14_4_far_2x2_2+2.st      E/N 0.000000000000  S 0.510101576540  E/N - S = -0.510101576540   [blocks 0.4934 0.0049 0.0010 -0.0000 ; stationarity 0.0000]
+st/a14_5_far_2x2_4.st        E/N 0.000000000000  S 0.510101572020  E/N - S = -0.510101572020   [blocks 0.4934 0.0049 0.0010 0.0000 ; stationarity 0.0000]
+st/a14_6_far_7x2_8+6.st      E/N -0.026227781311  S 0.483873869817  E/N - S = -0.510101651128   [blocks 0.4677 0.0040 0.0009 0.0003 ; stationarity 0.0002]
+Fri Dec 25 00:08:06 UTC 2026
+== the same with one entry spoiled by 1 %
+spoiled on purpose: block 0 entry 300000 (45 202; -1 -1) weight 1.65583e-05 times 1.01
+st/a14_4_far_2x2_2+2.st      S - E/N - sum R y = 6.337e-25 (allowance for four pairs 4.887e-08)
+st/a14_5_far_2x2_4.st        S - E/N - sum R y = -1.310e-18 (allowance for four pairs 4.887e-08)
+st/a14_4_far_2x2_2+2.st      E/N 0.000000000000  S 0.510101576540  E/N - S = -0.510101576540   [blocks 0.4934 0.0049 0.0010 -0.0000 ; stationarity 0.0000]
+st/a14_5_far_2x2_4.st        E/N 0.000000000000  S 0.510101572020  E/N - S = -0.510101572020   [blocks 0.4934 0.0049 0.0010 0.0000 ; stationarity 0.0000]
+Fri Dec 25 00:08:21 UTC 2026
+== 8 x 8, J2 = 1/2, explicit states
+st/b8_1_cell_2x2_g.st        S - E/N - sum R y = 3.699e-17 (allowance for four pairs 1.408e-13)
+st/b8_4_far_2x2_2+2.st       S - E/N - sum R y = 3.474e-17 (allowance for four pairs 1.408e-13)
+st/b8_5_far_2x4_8.st         S - E/N - sum R y = 1.686e-16 (allowance for four pairs 1.408e-13)
+st/b8_1_cell_2x2_g.st        E/N -0.437500000000  S 0.068880341428  E/N - S = -0.506380341428   [blocks 0.0625 0.0032 0.0000 0.0032 ; stationarity 0.0000]
+st/b8_4_far_2x2_2+2.st       E/N 0.000000000000  S 0.506356683940  E/N - S = -0.506356683940   [blocks 0.4598 0.0463 0.0001 0.0002 ; stationarity -0.0000]
+st/b8_5_far_2x4_8.st         E/N -0.038612453690  S 0.467749035279  E/N - S = -0.506361488969   [blocks 0.4078 0.0506 0.0082 0.0012 ; stationarity 0.0000]
+Fri Dec 25 00:11:51 UTC 2026
+== every_1-2 on 14 x 16
+FLOOR -0.515221358484922   FLOOR without the remainder -0.515171576845745
+st/r1416_0_cell_2x4_r.st     S - E/N - sum R y = 4.585e-14 (allowance for four pairs 4.658e-08)
+st/r1416_1_far_2x4_8.st      S - E/N - sum R y = -8.638e-18 (allowance for four pairs 4.658e-08)
+st/r1416_3_cell_2x2_g.st     S - E/N - sum R y = -1.077e-12 (allowance for four pairs 4.658e-08)
+st/r1416_0_cell_2x4_r.st     E/N -0.167198944345  S 0.347973776027  E/N - S = -0.515172720372   [blocks 0.3353 -0.0004 0.0008 0.0014 ; stationarity 0.0001]
+st/r1416_1_far_2x4_8.st      E/N -0.045805396554  S 0.469366449341  E/N - S = -0.515171845895   [blocks 0.4524 0.0037 0.0014 0.0008 ; stationarity 0.0003]
+st/r1416_3_cell_2x2_g.st     E/N -0.437500000000  S 0.077675200994  E/N - S = -0.515175200994   [blocks 0.0693 -0.0086 0.0005 0.0036 ; stationarity 0.0021]
+Fri Dec 25 00:12:32 UTC 2026
+== random momenta
+block of 209 kind 0 1500 random momenta: least 2.977e-06 after descent ['2.976e-06 at (np.float64(0.3142), np.float64(-0.0))', '2.976e-06 at (np.float64(0.0), np.float64(-0.3142))', '2.976e-06 at (np.float64(0.3142), np.float64(0.0))'] 67 s
+block of 47 kind 0 30000 random momenta: least 2.960e-07 after descent ['2.953e-07 at (np.float64(-0.441), np.float64(-0.0))', '2.953e-07 at (np.float64(0.0), np.float64(-0.441))', '2.953e-07 at (np.float64(0.441), np.float64(-0.0))'] 19 s
+block of 40 kind 0 30000 random momenta: least 2.405e-06 after descent ['2.405e-06 at (np.float64(-0.0), np.float64(0.0))', '2.405e-06 at (np.float64(0.0), np.float64(-0.0))', '2.405e-06 at (np.float64(-0.0), np.float64(0.0))'] 13 s
+block of 44 kind 1 30000 random momenta: least 2.019e-11 after descent ['2.019e-11 at (np.float64(-0.0025), np.float64(-0.0208))', '2.019e-11 at (np.float64(-0.0185), np.float64(0.0462))', '2.019e-11 at (np.float64(-0.0211), np.float64(0.003))'] 13 s
+block of 209 kind 0 1500 random momenta: least 4.215e-06 after descent ['4.213e-06 at (np.float64(-0.0374), np.float64(0.3479))', '4.213e-06 at (np.float64(-0.3479), np.float64(-0.0374))', '4.213e-06 at (np.float64(-0.0374), np.float64(-0.3479))'] 71 s
+block of 47 kind 0 30000 random momenta: least 8.880e-08 after descent ['8.160e-08 at (np.float64(-0.0), np.float64(0.0))', '8.160e-08 at (np.float64(0.0), np.float64(-0.0))', '8.160e-08 at (np.float64(-0.0), np.float64(0.0))'] 18 s
+block of 40 kind 0 30000 random momenta: least 1.686e-06 after descent ['1.686e-06 at (np.float64(-0.0), np.float64(-0.0))', '1.686e-06 at (np.float64(0.0), np.float64(0.0))', '1.686e-06 at (np.float64(0.0), np.float64(-0.0))'] 13 s
+block of 44 kind 1 30000 random momenta: least 2.019e-11 after descent ['2.019e-11 at (np.float64(0.0082), np.float64(0.0255))', '2.019e-11 at (np.float64(-0.0099), np.float64(0.0164))', '2.019e-11 at (np.float64(-0.059), np.float64(-0.0036))'] 12 s
+Fri Dec 25 00:16:23 UTC 2026
+== 11/20 on 16 x 16, states
+FLOOR -0.503950319325810   FLOOR without the remainder -0.503950123311603
+st/a16_1_cell_2x4_r.st       S - E/N - sum R y = 6.204e-15 (allowance for four pairs 4.911e-09)
+st/a16_2_far_2x4_8.st        S - E/N - sum R y = 2.413e-17 (allowance for four pairs 4.911e-09)
+st/a16_1_cell_2x4_r.st       E/N -0.113635123366  S 0.390315001932  E/N - S = -0.503950125299   [blocks 0.3770 0.0011 0.0003 0.0006 ; stationarity 0.0006]
+st/a16_2_far_2x4_8.st        E/N 0.000000000000  S 0.503950123602  E/N - S = -0.503950123602   [blocks 0.4878 0.0044 0.0009 0.0000 ; stationarity -0.0000]
+Fri Dec 25 00:16:57 UTC 2026
+== every_1-2 on 18 x 18, states
+FLOOR -0.515221358488105   FLOOR without the remainder -0.515171576845745
+st/a18_0_cell_2x3_g.st       S - E/N - sum R y = -1.170e-12 (allowance for four pairs 4.658e-08)
+st/a18_1_far_2x3_6.st        S - E/N - sum R y = 1.304e-18 (allowance for four pairs 4.658e-08)
+st/a18_0_cell_2x3_g.st       E/N -0.446314375553  S 0.068860794004  E/N - S = -0.515175169557   [blocks 0.0613 -0.0088 0.0004 0.0033 ; stationarity 0.0018]
+st/a18_1_far_2x3_6.st        E/N 0.000000000000  S 0.515171657889  E/N - S = -0.515171657889   [blocks 0.4976 0.0055 0.0014 -0.0003 ; stationarity 0.0001]
+Fri Dec 25 00:17:21 UTC 2026
+
+== sensitivity: J2_1-2 on 14 x 14
+spoiled on purpose: block 0 entry 300000 (45 202; -1 -1) weight 1.65583e-05 times 1.01
+FLOOR -0.510119330984985   FLOOR without the remainder -0.510101573685915
+spoiled on purpose: block 0 entry 1000 (0 6; -3 6) weight 8.04941e-06 times 1.01
+FLOOR -0.510117012926457   FLOOR without the remainder -0.510101573685915
+spoiled on purpose: block 3 entry 500 (0 10; -4 -1) weight 0.000228147 times 1.01
+FLOOR -0.510117012926457   FLOOR without the remainder -0.510101573685915
+spoiled on purpose: block 0 entry 300000 (45 202; -1 -1) weight 1.65583e-05 times 1.01
+st/a14_0_cell_2x1_g.st       S - E/N - sum R y = -1.137e-13 (allowance for four pairs 4.887e-08)
+st/a14_1_cell_2x2_g.st       S - E/N - sum R y = -3.680e-08 (allowance for four pairs 4.887e-08)
+== sensitivity: 8 x 8, J2 = 1/2
+spoiled on purpose: block 0 entry 100000 (7 176; 4 0) weight 1.6068e-05 times 1.01
+FLOOR -0.506567423812965   FLOOR without the remainder -0.506358223248940
+spoiled on purpose: block 3 entry 20000 (9 24; 4 0) weight 1.04148e-05 times 1.01
+FLOOR -0.506565174289543   FLOOR without the remainder -0.506358223248940
+Fri Dec 25 00:19:25 UTC 2026
+== small cells, stronger set
+4 x 4, J2 = 0: floor -0.702281933  exact -0.7017802005268039  BELOW, fine
+4 x 4, J2 = 1/2: floor -0.529140281  exact -0.5286202094621794  BELOW, fine
+4 x 4, J2 = 3/5: floor -0.526721509  exact -0.5258958220150122  BELOW, fine
+Fri Dec 25 00:23:51 UTC 2026
+6 x 6, J2 = 1/2: floor -0.668993653  exact -0.50381  BELOW, fine
+Fri Dec 25 00:26:28 UTC 2026
+
+== sensitivity of the ground-state block
+spoiled on purpose: block 3 entry 0 (0 0; -6 -6) weight 1.62104e-08 times 1.01
+FLOOR -0.510117012926457   FLOOR without the remainder -0.510101573685915
+== 8 x 8, J2 = 13-20, explicit states
+st/b8_1_cell_2x2_g.st        S - E/N - sum R y = 3.406e-17 (allowance for four pairs 2.239e-13)
+st/b8_3_cell_2x4_r.st        S - E/N - sum R y = 1.143e-16 (allowance for four pairs 2.239e-13)
+st/b8_1_cell_2x2_g.st        E/N -0.418750000000  S 0.092429367974  E/N - S = -0.511179367974   [blocks 0.0823 0.0047 0.0000 0.0054 ; stationarity -0.0000]
+st/b8_3_cell_2x4_r.st        E/N 0.053218285678  S 0.564368074779  E/N - S = -0.511149789101   [blocks 0.5020 0.0555 0.0086 -0.0017 ; stationarity 0.0000]
+Fri Dec 25 00:28:45 UTC 2026
+== 8 x 8, J2 = 0-1, explicit states
+st/b8_1_cell_2x2_g.st        S - E/N - sum R y = -3.495e-18 (allowance for four pairs 2.779e-13)
+st/b8_3_cell_2x4_r.st        S - E/N - sum R y = 3.718e-18 (allowance for four pairs 2.779e-13)
+st/b8_1_cell_2x2_g.st        E/N -0.500000000000  S 0.176483585086  E/N - S = -0.676483585086   [blocks 0.1587 0.0118 0.0000 0.0062 ; stationarity -0.0002]
+st/b8_3_cell_2x4_r.st        E/N 0.072303320735  S 0.748785243578  E/N - S = -0.676481922844   [blocks 0.6886 0.0548 0.0068 -0.0014 ; stationarity -0.0001]
+Fri Dec 25 00:30:23 UTC 2026
+== 8 x 8, J2 = 3-5, explicit states
+st/b8_1_cell_2x2_g.st        S - E/N - sum R y = -3.155e-17 (allowance for four pairs 1.720e-13)
+st/b8_3_cell_2x4_r.st        S - E/N - sum R y = -3.322e-17 (allowance for four pairs 1.720e-13)
+st/b8_1_cell_2x2_g.st        E/N -0.425000000000  S 0.073378118992  E/N - S = -0.498378118992   [blocks 0.0644 0.0037 0.0000 0.0052 ; stationarity 0.0000]
+st/b8_3_cell_2x4_r.st        E/N 0.054686365298  S 0.553061901288  E/N - S = -0.498375535990   [blocks 0.4912 0.0574 0.0063 -0.0018 ; stationarity 0.0000]
+Fri Dec 25 00:32:32 UTC 2026
+
+### table.py
+J1J2/square_196_P_0.44     table -0.5343243   mine -0.5343243 old -0.542353 registry -0.542353 best energy -0.512 gap 0.0223243 table gap 0.0223242 ok
+J1J2/square_196_P_0.45     table -0.5300801   mine -0.5300801 old -0.540116 registry -0.540116 best energy -0.5089899999999999 gap 0.0210901 table gap 0.0210901 ok
+J1J2/square_196_P_0.46     table -0.5258359   mine -0.5258359 old -0.537879 registry -0.537879 best energy -0.5067499999999999 gap 0.0190859 table gap 0.0190859 ok
+J1J2/square_196_P_0.48     table -0.5173475   mine -0.5173476 old -0.533405 registry -0.533405 best energy -0.50159 gap 0.0157575 table gap 0.0157574 <<<<<< NOT ESTABLISHED as printed, proved -0.5173475016
+J1J2/square_196_P_0.55     table -0.5039504   mine -0.5039504 old -0.523978 registry -0.523978 best energy -0.48581 gap 0.0181404 table gap 0.0181404 ok
+J1J2/square_196_P_0.6      table -0.5091575   mine -0.5091575 old -0.526311 registry -0.526311 best energy -0.47678000000000004 gap 0.0323775 table gap 0.0323775 ok
+J1J2/square_256_P_0.44     table -0.5348275   mine -0.5348275 old -0.542353 registry -0.542353 best energy -0.51188 gap 0.0229475 table gap 0.0229474 ok
+J1J2/square_256_P_0.45     table -0.5307091   mine -0.5307091 old -0.540116 registry -0.540116 best energy -0.5088627 gap 0.0218464 table gap 0.0218463 ok
+J1J2/square_256_P_0.46     table -0.5265907   mine -0.5265907 old -0.537879 registry -0.537879 best energy -0.50662 gap 0.0199707 table gap 0.0199706 ok
+J1J2/square_256_P_0.48     table -0.5183539   mine -0.5183539 old -0.533405 registry -0.533405 best energy -0.50147 gap 0.0168839 table gap 0.0168838 ok
+J1J2/square_256_P_0.5      table -0.5101171   mine -0.5101171 old -0.528931 registry -0.528931 best energy -0.496914 gap 0.0132031 table gap 0.0132031 ok
+J1J2/square_256_P_0.52     table -0.5076505   mine -0.5076504 old -0.5269498 registry -0.5269498 best energy None gap  table gap ? ok
+J1J2/square_256_P_0.55     table -0.5039504   mine -0.5039504 old -0.523978 registry -0.523978 best energy -0.48565 gap 0.0183004 table gap 0.0183004 ok
+J1J2/square_256_P_0.6      table -0.5091575   mine -0.5091575 old -0.526311 registry -0.526311 best energy -0.47656 gap 0.0325975 table gap 0.0325975 ok
+J1J2/square_324_P_0.44     table -0.5348275   mine -0.5348275 old -0.542353 registry -0.542353 best energy -0.5117900000000001 gap 0.0230375 table gap 0.0230374 ok
+J1J2/square_324_P_0.45     table -0.5307091   mine -0.5307091 old -0.540116 registry -0.540116 best energy -0.50874 gap 0.0219691 table gap 0.0219690 ok
+J1J2/square_324_P_0.46     table -0.5265907   mine -0.5265907 old -0.537879 registry -0.537879 best energy -0.50651 gap 0.0200807 table gap 0.0200806 ok
+J1J2/square_324_P_0.48     table -0.5183539   mine -0.5183539 old -0.533405 registry -0.533405 best energy -0.50139 gap 0.0169639 table gap 0.0169638 ok
+J1J2/square_324_P_0.5      table -0.5101171   mine -0.5101171 old -0.528931 registry -0.528931 best energy -0.49651300000000004 gap 0.0136041 table gap 0.0136041 ok
+J1J2/square_324_P_0.55     table -0.5039504   mine -0.5039504 old -0.523978 registry -0.523978 best energy -0.48557 gap 0.0183804 table gap 0.0183804 ok
+J1J2/square_324_P_0.6      table -0.5091575   mine -0.5091575 old -0.526311 registry -0.526311 best energy -0.47652 gap 0.0326375 table gap 0.0326375 ok
+J1J2/square_400_P_0.5      table -0.5101172   mine -0.5101172 old -0.528931 registry -0.528931 best energy -0.49679870000000004 gap 0.0133185 table gap 0.0133185 ok
+J1J2/square_100_O_0.5      table -0.5101172   mine -0.5101172 old -0.528931 registry -0.528931 best energy -0.4861 gap 0.0240172 table gap 0.0240172 ok
+J1J2/square_100_O_0.6      table -0.5091578   mine -0.5091578 old -0.526311 registry -0.526311 best energy -0.4675240952075 gap 0.0416337 table gap 0.0416338 ok
+J1J2/square_144_O_0.5      table -0.5111879   mine -0.5111879 old -0.528931 registry -0.528931 best energy -0.486715 gap 0.0244729 table gap 0.0244729 ok
+J1J2/square_144_O_0.6      table -0.5094239   mine -0.5094239 old -0.526311 registry -0.526311 best energy -0.467624165640625 gap 0.0417997 table gap 0.0417998 ok
+Fri Dec 25 00:32:32 UTC 2026
+spoiled on purpose: block 3 entry 0 (0 0; 0 0) weight 0.00117123 times 1.01
+FLOOR -0.508813935941545   FLOOR without the remainder -0.506358223248940
+Fri Dec 25 00:33:20 UTC 2026

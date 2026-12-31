@@ -1,0 +1,5 @@
+a_none|dict(spec=base(2))
+a_E0|dict(spec=base(2)+E0())
+a_E0far|dict(spec=base(2)+E0(A,2))
+a_E0q|dict(spec=base(2)+E0(2,2,2))
+a_E0t5|dict(spec=base(2)+E0(2,5))

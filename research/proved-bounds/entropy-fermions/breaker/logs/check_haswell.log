@@ -1,0 +1,3 @@
+kernel Haswell
+certificates/U15_7.npz: hubbard ['15', '0']: E0/V >= -2.6673097 + 2.2612000 n  PROVED  (at n = 0.8333333333333334: -0.782976)   7 sites, error of the exponent 6.5e-09, of its exponential 5.7e-11  (12 s)
+certificates/U8_n1.npz: hubbard ['8', '0']: E0/V >= -4.5797043 + 4.0000000 n  PROVED  (at n = 1.0: -0.579704)   8 sites, error of the exponent 9.6e-09, of its exponential 2.2e-10  (289 s)

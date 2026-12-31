@@ -1,0 +1,7 @@
+square8x8_4-5 115710 moments, 112077 variables, blocks [493, 221, 123, 57] set up in 20 s
+   100      42s energy -0.5170511 dual -0.4789756 floor -1.6568437 step 2.84e-01 primal 1.7e-03 dual 4.4e-02 rho 3.7e-03 rejected 0
+   100      49s energy -0.5309581 dual -0.5245385 floor -0.6379708 step 1.26e-01 primal 6.1e-04 dual 3.3e-03 rho 1.3e-03 rejected 0
+   120      63s energy -0.5301020 dual -0.5273867 floor -0.5311724 step 6.34e-02 primal 3.0e-04 dual 2.0e-04 rho 3.8e-04 rejected 0
+   150      85s energy -0.5300303 dual -0.5273760 floor -0.5287717 step 5.91e-02 primal 2.8e-04 dual 7.3e-05 rho 1.3e-04 rejected 0
+square8x8_4-5 proved -0.527643172 per site, mismatch 1.53e-04 positivity 2.62e-10 rounding 7.00e-12
+time 282 s

@@ -1,0 +1,43 @@
+e_T1 mk(bond3(1,5)) moments 28242 13307 eqs 58 blocks [54, 27, 19, 23] setup 6s
+   250       4s energy -0.4891046 dual -0.4352979 floor -2.1795972 step 7.37e-02 primal 7.2e-04 dual 7.4e-02 rho 3.0e-02 rejected 0
+   400       6s energy -0.5159191 dual -0.5145495 floor -0.6643383 step 8.31e-03 primal 6.0e-05 dual 1.7e-03 rho 1.0e-02 rejected 0
+   600      10s energy -0.5159067 dual -0.5156430 floor -0.5295515 step 2.41e-03 primal 1.7e-05 dual 9.0e-05 rho 3.0e-03 rejected 0
+  1000      18s energy -0.5158383 dual -0.5156668 floor -0.5158313 step 1.53e-03 primal 1.1e-05 dual 3.3e-06 rho 1.0e-03 rejected 0
+e_T1	J2=1/2 L=6	mk(bond3(1,5))	moments 28242>13307	eqs 58	blocks [54, 27, 19, 23]	floor -0.515681	dual -0.515667	primal -0.515838	0.017 s/step	setup 6s	total 47s	0.15 GB
+e_T2 mk(bond3(2,5)) moments 34659 21989 eqs 66 blocks [78, 27, 19, 23] setup 7s
+   250      10s energy -0.4877926 dual -0.4429126 floor -2.1394431 step 6.74e-02 primal 6.4e-04 dual 6.4e-02 rho 3.0e-02 rejected 0
+   400      11s energy -0.5137266 dual -0.5111716 floor -0.6891882 step 9.77e-03 primal 7.0e-05 dual 2.1e-03 rho 1.0e-02 rejected 0
+   600      16s energy -0.5137292 dual -0.5135021 floor -0.5252035 step 2.38e-03 primal 1.7e-05 dual 8.6e-05 rho 3.0e-03 rejected 0
+  1000      30s energy -0.5136866 dual -0.5135543 floor -0.5138085 step 1.52e-03 primal 1.1e-05 dual 1.5e-06 rho 1.0e-03 rejected 0
+e_T2	J2=1/2 L=6	mk(bond3(2,5))	moments 34659>21989	eqs 66	blocks [78, 27, 19, 23]	floor -0.513567	dual -0.513554	primal -0.513687	0.030 s/step	setup 7s	total 79s	0.19 GB
+e_T1q0b1 mk(bond3(1,5),q0=bond4(1,5)) moments 66156 20614 eqs 62 blocks [54, 40, 19, 23] setup 9s
+   250       7s energy -0.4795461 dual -0.4341972 floor -2.4421567 step 7.09e-02 primal 7.0e-04 dual 6.9e-02 rho 3.0e-02 rejected 0
+   400      12s energy -0.5152354 dual -0.5109135 floor -0.7602986 step 1.45e-02 primal 9.7e-05 dual 3.7e-03 rho 1.0e-02 rejected 0
+   600      16s energy -0.5156385 dual -0.5153761 floor -0.5315063 step 2.94e-03 primal 1.9e-05 dual 1.4e-04 rho 3.0e-03 rejected 0
+  1000      27s energy -0.5156077 dual -0.5154357 floor -0.5160797 step 1.69e-03 primal 1.1e-05 dual 4.7e-06 rho 1.0e-03 rejected 0
+e_T1q0b1	J2=1/2 L=6	mk(bond3(1,5),q0=bond4(1,5))	moments 66156>20614	eqs 62	blocks [54, 40, 19, 23]	floor -0.515483	dual -0.515436	primal -0.515608	0.027 s/step	setup 9s	total 77s	0.23 GB
+e_T1q1b1 mk(bond3(1,5),q1=bond4(1,5)) moments 62469 20514 eqs 62 blocks [80, 27, 19, 23] setup 9s
+   250       7s energy -0.4817943 dual -0.4349819 floor -2.0221935 step 6.87e-02 primal 6.7e-04 dual 6.9e-02 rho 3.0e-02 rejected 0
+   400      12s energy -0.5139408 dual -0.5115432 floor -0.7274746 step 1.13e-02 primal 7.8e-05 dual 2.5e-03 rho 1.0e-02 rejected 0
+   600      17s energy -0.5142286 dual -0.5139597 floor -0.5265154 step 2.21e-03 primal 1.5e-05 dual 8.2e-05 rho 3.0e-03 rejected 0
+  1000      28s energy -0.5141661 dual -0.5139969 floor -0.5141535 step 1.41e-03 primal 9.3e-06 dual 2.0e-06 rho 1.0e-03 rejected 0
+e_T1q1b1	J2=1/2 L=6	mk(bond3(1,5),q1=bond4(1,5))	moments 62469>20514	eqs 62	blocks [80, 27, 19, 23]	floor -0.514013	dual -0.513997	primal -0.514166	0.029 s/step	setup 9s	total 80s	0.20 GB
+e_T1far mk(bond3(1,10)) moments 44248 34727 eqs 62 blocks [78, 27, 19, 23] setup 6s
+   250       9s energy -0.4846732 dual -0.4382754 floor -2.0791777 step 6.80e-02 primal 6.5e-04 dual 6.3e-02 rho 3.0e-02 rejected 0
+   400      16s energy -0.5148386 dual -0.5128324 floor -0.6971480 step 8.92e-03 primal 6.0e-05 dual 1.9e-03 rho 1.0e-02 rejected 0
+   600      19s energy -0.5149310 dual -0.5147271 floor -0.5216320 step 1.87e-03 primal 1.2e-05 dual 5.6e-05 rho 3.0e-03 rejected 0
+  1000      33s energy -0.5148883 dual -0.5147383 floor -0.5147982 step 1.33e-03 primal 8.8e-06 dual 2.1e-06 rho 1.0e-03 rejected 0
+e_T1far	J2=1/2 L=6	mk(bond3(1,10))	moments 44248>34727	eqs 62	blocks [78, 27, 19, 23]	floor -0.514743	dual -0.514738	primal -0.514888	0.034 s/step	setup 6s	total 90s	0.22 GB
+g_t2_515 dict(spec=base(2)+E0(A,2),after=with_energy(-0.515)) moments 21572 2744 eqs 63 blocks [38, 27, 37, 23] setup 5s
+   250       4s energy -0.4924057 dual -0.4430196 floor -2.2361543 step 7.35e-02 primal 7.1e-04 dual 7.1e-02 rho 3.0e-02 rejected 0
+   400       5s energy -0.5186560 dual -0.5156938 floor -0.7553161 step 1.36e-02 primal 1.0e-04 dual 2.4e-03 rho 1.0e-02 rejected 0
+   600       8s energy -0.5178928 dual -0.5166407 floor -0.5273372 step 5.96e-03 primal 4.3e-05 dual 8.9e-05 rho 3.0e-03 rejected 0
+  1000      14s energy -0.5174557 dual -0.5165916 floor -0.5168800 step 4.74e-03 primal 3.4e-05 dual 8.9e-06 rho 1.0e-03 rejected 0
+g_t2_515	J2=1/2 L=6	dict(spec=base(2)+E0(A,2),after=with_energy(-0.515))	moments 21572>2744	eqs 63	blocks [38, 27, 37, 23]	floor -0.516843	dual -0.516592	primal -0.517456	0.014 s/step	setup 5s	total 40s	0.13 GB
+g_t2_513 dict(spec=base(2)+E0(A,2),after=with_energy(-0.513)) moments 21572 2744 eqs 63 blocks [38, 27, 37, 23] setup 5s
+   250       3s energy -0.4924057 dual -0.4430196 floor -2.2361543 step 7.35e-02 primal 7.1e-04 dual 7.1e-02 rho 3.0e-02 rejected 0
+   400       6s energy -0.5186560 dual -0.5156938 floor -0.7553161 step 1.36e-02 primal 1.0e-04 dual 2.4e-03 rho 1.0e-02 rejected 0
+   600       8s energy -0.5178928 dual -0.5166407 floor -0.5273372 step 5.96e-03 primal 4.3e-05 dual 8.9e-05 rho 3.0e-03 rejected 0
+  1000      13s energy -0.5174557 dual -0.5165916 floor -0.5168800 step 4.74e-03 primal 3.4e-05 dual 8.9e-06 rho 1.0e-03 rejected 0
+g_t2_513	J2=1/2 L=6	dict(spec=base(2)+E0(A,2),after=with_energy(-0.513))	moments 21572>2744	eqs 63	blocks [38, 27, 37, 23]	floor -0.516843	dual -0.516592	primal -0.517456	0.014 s/step	setup 5s	total 39s	0.13 GB
+finished

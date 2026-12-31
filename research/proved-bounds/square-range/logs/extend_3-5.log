@@ -1,0 +1,26 @@
+205514 entry classes, 122904 linked, 54 equalities linked
+236870 moments reduced to 20723 (803 combinations), 35 equalities; 351 more entries are free
+J2 = 3/5 turn 0: value -0.5096188, least eigenvalues before ['-1.7e-08', '1.6e-05', '-7.6e-09', '-5.9e-05']
+J2 = 3/5 turn 1: value -0.5137321, least eigenvalues before ['-1.6e-05', '2.3e-06', '-1.2e-05', '-8.1e-10']
+J2 = 3/5 turn 2: value -0.5144466, least eigenvalues before ['-3.2e-06', '-3.9e-07', '2.4e-06', '-8.1e-10']
+J2 = 3/5 turn 3: value -0.5146348, least eigenvalues before ['-7.2e-07', '-5.4e-07', '2.5e-06', '-8.1e-10']
+J2 = 3/5 turn 4: value -0.5146798, least eigenvalues before ['-2.0e-07', '-5.4e-08', '2.5e-06', '-8.1e-10']
+block of 209: 20301 momenta, reserve 2.3e-04, lift 3.6e-10, failures 0
+block of 47: 180901 momenta, reserve 8.0e-08, lift 8.1e-08, failures 0
+block of 40: 180901 momenta, reserve 5.5e-08, lift 3.6e-10, failures 0
+block of 4: 2003001 momenta, reserve 7.6e-07, lift 1.3e-09, failures 1972
+block of 4: 2003001 momenta, reserve 7.6e-07, lift 1.5e-09, failures 1972
+block of 4: 2003001 momenta, reserve 7.6e-07, lift 1.8e-09, failures 1972
+block of 4: 2003001 momenta, reserve 7.6e-07, lift 2.2e-09, failures 1971
+block of 4: 2003001 momenta, reserve 7.6e-07, lift 2.7e-09, failures 1971
+block of 4: 2003001 momenta, reserve 7.6e-07, lift 3.2e-09, failures 1970
+block of 4: 2003001 momenta, reserve 7.6e-07, lift 3.8e-09, failures 1969
+block of 4: 2003001 momenta, reserve 7.6e-07, lift 4.6e-09, failures 1969
+block of 4: 2003001 momenta, reserve 7.6e-07, lift 5.5e-09, failures 1969
+block of 4: 2003001 momenta, reserve 7.6e-07, lift 6.6e-09, failures 1969
+block of 4: 2003001 momenta, reserve 7.6e-07, lift 7.9e-09, failures 1969
+block of 4: 2003001 momenta, reserve 7.6e-07, lift 9.5e-09, failures 1969
+block of 4: 2003001 momenta, reserve 7.6e-07, lift 1.1e-08, failures 1968
+block of 4: 2003001 momenta, reserve 7.6e-07, lift 1.4e-08, failures 1967
+block of 4: 2003001 momenta, reserve 7.6e-07, lift 1.6e-08, failures 1966
+block of 4: 2003001 momenta, reserve 7.6e-07, lift 2.0e-08, failures 1963

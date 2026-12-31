@@ -1,0 +1,17 @@
+instance,floor_per_atom,floor_total,reason,own_better_floor_total
+Hchain/chain_16_O_R1.51178_sto3g,-0.526933,-8.430928,"claimed -0.5269323 was proved for R = 1.51178, but the instance has R = 1.5117808996520496; value here recomputed for that R by both programs",-8.4307836
+Hchain/chain_20_O_R3.6_sto6g,-0.483011,-9.660220,SOUND: reproduced by an independent expansion; positivity proved again,-9.6601650
+Hchain/chain_22_O_R1.4_sto6g,-0.516269,-11.357918,SOUND: reproduced by an independent expansion; positivity proved again,-11.3577146
+Hchain/chain_22_O_R1.8_sto6g,-0.543414,-11.955108,SOUND: reproduced by an independent expansion; positivity proved again,-11.9548916
+Hchain/chain_22_O_R1_sto6g,-0.359237,-7.903214,SOUND: reproduced by an independent expansion; positivity proved again,-7.9028020
+Hchain/chain_22_O_R2.8_sto6g,-0.508200,-11.180400,SOUND: reproduced by an independent expansion; positivity proved again,-11.1802577
+Hchain/chain_30_O_R1.2_sto6g,-0.464654,-13.939620,SOUND: reproduced by an independent expansion; positivity proved again,-13.9391663
+Hchain/chain_30_O_R1.4_sto6g,-0.516206,-15.486180,SOUND: reproduced by an independent expansion; positivity proved again,-15.4858467
+Hchain/chain_30_O_R1.6_sto6g,-0.537977,-16.139310,SOUND: reproduced by an independent expansion; positivity proved again,-16.1389479
+Hchain/chain_30_O_R1.8_sto6g,-0.544195,-16.325850,SOUND: reproduced by an independent expansion; positivity proved again,-16.3255108
+Hchain/chain_30_O_R1_sto6g,-0.354001,-10.620030,SOUND: reproduced by an independent expansion; positivity proved again,-10.6193763
+Hchain/chain_30_O_R2.4_sto6g,-0.526585,-15.797550,SOUND: reproduced by an independent expansion; positivity proved again,-15.7972198
+Hchain/chain_30_O_R2.8_sto6g,-0.509018,-15.270540,SOUND: reproduced by an independent expansion; positivity proved again,-15.2703028
+Hchain/chain_30_O_R2_sto6g,-0.542232,-16.266960,SOUND: reproduced by an independent expansion; positivity proved again,-16.2666859
+Hchain/chain_30_O_R3.2_sto6g,-0.494372,-14.831160,SOUND: reproduced by an independent expansion; positivity proved again,-14.8309985
+Hchain/chain_30_O_R3.6_sto6g,-0.483621,-14.508630,SOUND: reproduced by an independent expansion; positivity proved again,-14.5084406

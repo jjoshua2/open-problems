@@ -1,0 +1,31 @@
+c_nochi dict(spec=[(0,[(0,0),(1,A),(2,2),(10,2)]),(0,[(3,0),(4,A),(9,2)]),(0,[(6,A)])]+E0(A,2)) moments 21572 2089 eqs 54 blocks [38, 23, 19, 23] setup 6s
+   250       3s energy -0.4950690 dual -0.4427151 floor -2.3352601 step 7.75e-02 primal 7.6e-04 dual 7.4e-02 rho 3.0e-02 rejected 0
+   400       4s energy -0.5183226 dual -0.5158629 floor -0.6993658 step 1.23e-02 primal 9.3e-05 dual 2.1e-03 rho 1.0e-02 rejected 0
+   600       8s energy -0.5181975 dual -0.5171508 floor -0.5264783 step 6.32e-03 primal 4.6e-05 dual 1.2e-04 rho 3.0e-03 rejected 0
+  1000      17s energy -0.5180266 dual -0.5171499 floor -0.5174702 step 5.15e-03 primal 3.7e-05 dual 1.0e-05 rho 1.0e-03 rejected 3
+c_nochi	J2=1/2 L=6	dict(spec=[(0,[(0,0),(1,A),(2,2),(10,2)]),(0,[(3,0),(4,A),(9,2)]),(0,[(6,A)])]+E0(A,2))	moments 21572>2089	eqs 54	blocks [38, 23, 19, 23]	floor -0.517224	primal -0.518027	0.014 s/step	setup 6s	total 40s	0.15 GB
+c_q0A dict(spec=[(0,[(0,0),(1,A),(2,2),(10,2)]),(0,[(3,0),(4,A),(5,2),(9,(5,lambda d:d[1]==1 and d[2]<=2))]),(0,[(6,A)])]+E0(A,2)) moments 153843 20440 eqs 62 blocks [38, 111, 19, 23] setup 56s
+   250      14s energy -0.4768937 dual -0.4316948 floor -4.1542352 step 7.00e-02 primal 6.6e-04 dual 7.3e-02 rho 3.0e-02 rejected 0
+   400      19s energy -0.5135727 dual -0.5046683 floor -1.1547452 step 2.65e-02 primal 1.8e-04 dual 8.2e-03 rho 1.0e-02 rejected 0
+   600      30s energy -0.5148244 dual -0.5137694 floor -0.5380890 step 6.15e-03 primal 3.7e-05 dual 2.8e-04 rho 3.0e-03 rejected 0
+  1000      49s energy -0.5146058 dual -0.5139325 floor -0.5152934 step 3.32e-03 primal 2.0e-05 dual 1.2e-05 rho 1.0e-03 rejected 0
+c_q0A	J2=1/2 L=6	dict(spec=[(0,[(0,0),(1,A),(2,2),(10,2)]),(0,[(3,0),(4,A),(5,2),(9,(5,lambda d:d[1]==1 and d[2]<=2))]),(0,[(6,A)])]+E0(A,2))	moments 153843>20440	eqs 62	blocks [38, 111, 19, 23]	floor -0.513975	primal -0.514606	0.050 s/step	setup 56s	total 180s	2.76 GB
+c_t5col dict(spec=[(0,[(0,0),(1,A),(2,(4,lambda d:d[2]<=2 or (d[1]==1 and d[2]==4))),(10,2)]),(0,[(3,0),(4,A),(5,2),(9,2)]),(0,[(6,A)])]+E0(A,2)) moments 21836 2472 eqs 54 blocks [44, 27, 19, 23] setup 7s
+   250       3s energy -0.4930156 dual -0.4469967 floor -2.2227242 step 7.29e-02 primal 7.1e-04 dual 6.8e-02 rho 3.0e-02 rejected 0
+   400       5s energy -0.5151350 dual -0.5134903 floor -0.6601110 step 8.21e-03 primal 6.2e-05 dual 1.6e-03 rho 1.0e-02 rejected 0
+   600       9s energy -0.5152572 dual -0.5148334 floor -0.5341675 step 4.09e-03 primal 3.0e-05 dual 1.2e-04 rho 3.0e-03 rejected 0
+  1000      15s energy -0.5152172 dual -0.5148481 floor -0.5155037 step 3.33e-03 primal 2.4e-05 dual 9.5e-06 rho 1.0e-03 rejected 0
+c_t5col	J2=1/2 L=6	dict(spec=[(0,[(0,0),(1,A),(2,(4,lambda d:d[2]<=2 or (d[1]==1 and d[2]==4))),(10,2)]),(0,[(3,0),(4,A),(5,2),(9,2)]),(0,[(6,A)])]+E0(A,2))	moments 21836>2472	eqs 54	blocks [44, 27, 19, 23]	floor -0.514879	primal -0.515217	0.014 s/step	setup 7s	total 44s	0.19 GB
+c_t5b11 dict(spec=[(0,[(0,0),(1,A),(2,(5,lambda d:d[0]==1)),(10,2)]),(0,[(3,0),(4,A),(5,2),(9,2)]),(0,[(6,A)])]+E0(A,2)) moments 28242 8930 eqs 58 blocks [92, 27, 19, 23] setup 7s
+   250       9s energy -0.4843416 dual -0.4389306 floor -2.1228960 step 6.82e-02 primal 6.5e-04 dual 6.7e-02 rho 3.0e-02 rejected 0
+   400      14s energy -0.5126067 dual -0.5105472 floor -0.7048712 step 1.04e-02 primal 7.4e-05 dual 2.1e-03 rho 1.0e-02 rejected 0
+   600      20s energy -0.5126256 dual -0.5124078 floor -0.5233788 step 2.46e-03 primal 1.7e-05 dual 7.0e-05 rho 3.0e-03 rejected 0
+  1000      36s energy -0.5125613 dual -0.5124326 floor -0.5124698 step 1.63e-03 primal 1.1e-05 dual 1.5e-06 rho 1.0e-03 rejected 0
+c_t5b11	J2=1/2 L=6	dict(spec=[(0,[(0,0),(1,A),(2,(5,lambda d:d[0]==1)),(10,2)]),(0,[(3,0),(4,A),(5,2),(9,2)]),(0,[(6,A)])]+E0(A,2))	moments 28242>8930	eqs 58	blocks [92, 27, 19, 23]	floor -0.512437	primal -0.512561	0.035 s/step	setup 7s	total 92s	1.01 GB
+c_q1A dict(spec=[(0,[(0,0),(1,A),(2,2),(10,(5,lambda d:d[1]==1 and d[2]==1))]),(0,[(3,0),(4,A),(5,2),(9,2)]),(0,[(6,A)])]+E0(A,2)) moments 65623 28280 eqs 54 blocks [134, 27, 19, 23] setup 30s
+   250      24s energy -0.4816636 dual -0.4298443 floor -2.0031586 step 7.18e-02 primal 6.7e-04 dual 7.6e-02 rho 3.0e-02 rejected 0
+   400      39s energy -0.5137555 dual -0.5092353 floor -0.7583801 step 1.81e-02 primal 1.3e-04 dual 4.1e-03 rho 1.0e-02 rejected 0
+   600      58s energy -0.5137759 dual -0.5128806 floor -0.5328351 step 5.51e-03 primal 3.6e-05 dual 1.5e-04 rho 3.0e-03 rejected 0
+  1000      96s energy -0.5134935 dual -0.5129430 floor -0.5139562 step 3.50e-03 primal 2.3e-05 dual 7.7e-06 rho 1.0e-03 rejected 0
+c_q1A	J2=1/2 L=6	dict(spec=[(0,[(0,0),(1,A),(2,2),(10,(5,lambda d:d[1]==1 and d[2]==1))]),(0,[(3,0),(4,A),(5,2),(9,2)]),(0,[(6,A)])]+E0(A,2))	moments 65623>28280	eqs 54	blocks [134, 27, 19, 23]	floor -0.512996	primal -0.513493	0.097 s/step	setup 30s	total 269s	0.60 GB
+finished

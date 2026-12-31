@@ -1,0 +1,7 @@
+algebra against dense matrices, largest difference 0 ; names 300 orbits ok
+h 3.05 blocks (kind, n, least eigenvalue, trace) [(0, 187, '-6.12e-16', '404.3633'), (0, 232, '-2.02e-15', '589.3990'), (1, 18, '-2.00e-19', '0.0060'), (1, 51, '-2.13e-17', '1.7725')] 12s
+terms 21960386 odd ones dropped 0 strings 316254 31s
+r0 -3.2456476043  paid 6.193e-04 (with size 1: 5.550e-03)  positivity 7.7e-13  rounding 7.3e-12  <n> <= 0.16597 from h' = 2.4
+OWN FLOOR h=3.05: -3.2462669482   with the author's sizes of 1: -3.2511975834   31s
+strings of the author not in mine 11 with coefficients up to 0.0 ; mine not in the author's 238 up to 0.0
+largest difference of a coefficient 8.812178417527683e-15  sum of differences 1.0480230874165743e-13  largest author size / mine 1.000011047976564  smallest 1.000000000001

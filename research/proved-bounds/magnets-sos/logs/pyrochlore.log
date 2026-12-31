@@ -1,0 +1,5 @@
+13761 moments reduced to 1662, 0 equalities
+pyrochlore blocks [208, 93, 60, 92] momenta 11 set up in 21 s
+   250     141s energy -0.4793854 dual -0.3331123 step 1.14e-01 primal 8.0e-04 dual 3.2e-01 rho 3.0e-02 rejected 0
+   400     230s energy -0.5633467 dual -0.5594481 step 2.50e-02 primal 1.2e-04 dual 7.0e-03 rho 1.0e-02 rejected 0
+   400     220s energy -0.5656149 dual -0.5647031 step 1.76e-02 primal 8.2e-05 dual 1.3e-03 rho 3.0e-03 rejected 0

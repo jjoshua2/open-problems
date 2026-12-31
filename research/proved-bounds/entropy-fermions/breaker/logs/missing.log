@@ -1,0 +1,78 @@
+skipped Hubbard/chain_10_P_5_4 AssertionError 
+skipped Hubbard/chain_14_P_4_1.66810054 AssertionError 
+skipped Hubbard/chain_14_P_4_1 AssertionError 
+skipped Hubbard/chain_14_P_4_10 AssertionError 
+skipped Hubbard/chain_14_P_4_2.15443469 AssertionError 
+skipped Hubbard/chain_14_P_4_2.7825594 AssertionError 
+skipped Hubbard/chain_14_P_4_3.59381366 AssertionError 
+skipped Hubbard/chain_14_P_4_4.64158882 AssertionError 
+skipped Hubbard/chain_14_P_4_7.74263683 AssertionError 
+skipped Hubbard/chain_4_O_2_4 AssertionError 
+Hubbard/rectangular-4x12_48_P_21_8                 floor -0.908293 best -0.7662 registry -0.908293  1.000 ../fermions at U=8 t2=0  other parameters []
+Hubbard/rectangular-4x16_64_P_28_8                 floor -0.908293 best -0.766455 registry -0.908293  1.000 ../fermions at U=8 t2=0  other parameters []
+Hubbard/rectangular-4x24_96_P_40_4                 floor -1.296707 best -1.07872 registry -1.296707  1.000 ../fermions at U=4 t2=0  other parameters []
+Hubbard/rectangular-4x8_32_P_14_8                  floor -0.908293 best -0.768337 registry -0.908293  1.000 ../fermions at U=8 t2=0  other parameters []
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.5     floor -0.839587 best -0.626 registry -0.839587  1.000 ../fermions at U=12 t2=-1/2  other parameters []
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.5     floor -0.839587 best -0.6261 registry -0.839587  1.000 ../fermions at U=12 t2=-1/2  other parameters []
+Hubbard/square_16_O_7_8                            floor -0.874032 best -0.632618 registry None  1.000 U8  other parameters []
+Hubbard/square_16_O_8_8                            floor -0.579706 best -0.425526 registry None  1.000 U8_n1  other parameters []
+Hubbard/square_16_PA_8_2                           floor -1.430735 best -1.257125 registry -1.430735  0.500 free + 0.500 ../fermions at U=4 t2=0  other parameters []
+Hubbard/square_16_PA_8_4                           floor -1.154363 best -0.912125 registry -1.154363  1.000 ../fermions at U=4 t2=0  other parameters []
+Hubbard/square_16_PA_8_6                           floor -0.877992 best -0.681375 registry -0.877992  0.500 ../fermions at U=4 t2=0 + 0.500 ../fermions at U=8 t2=0  other parameters []
+Hubbard/square_16_PA_8_8                           floor -0.601620 best -0.540375 registry -0.60162  1.000 ../fermions at U=8 t2=0  other parameters []
+Hubbard/square_16_P_4_0.1                          floor -1.250000 best -1.244207 registry None  1.000 free  other parameters []
+Hubbard/square_16_P_4_0.6                          floor -1.250000 best -1.217173 registry None  1.000 free  other parameters []
+Hubbard/square_16_P_4_1                            floor -1.250000 best -1.197624 registry None  1.000 free  other parameters []
+Hubbard/square_16_P_4_10                           floor -1.250000 best -1.008951 registry None  1.000 free  other parameters []
+Hubbard/square_16_P_4_2.15                         floor -1.250000 best -1.150333 registry None  1.000 free  other parameters []
+Hubbard/square_16_P_4_2                            floor -1.250000 best -1.155965 registry None  1.000 free  other parameters []
+Hubbard/square_16_P_4_3.5981                       floor -1.250000 best -1.106127 registry None  1.000 free  other parameters []
+Hubbard/square_16_P_4_3.6                          floor -1.250000 best -1.106127 registry None  1.000 free  other parameters []
+Hubbard/square_16_P_4_4                            floor -1.250000 best -1.095931 registry None  1.000 free  other parameters []
+Hubbard/square_16_P_4_6                            floor -1.250000 best -1.056245 registry None  1.000 free  other parameters []
+Hubbard/square_16_P_4_7.74264                      floor -1.250000 best -1.031822 registry None  1.000 free  other parameters []
+Hubbard/square_16_P_4_7.75                         floor -1.250000 best -1.031822 registry None  1.000 free  other parameters []
+Hubbard/square_16_P_4_8                            floor -1.250000 best -1.028789 registry None  1.000 free  other parameters []
+Hubbard/square_16_P_5_10                           floor -1.369868 best -1.056472 registry None  1.000 ../fermions at U=8 t2=0  other parameters []
+Hubbard/square_16_P_5_2.15                         floor -1.465027 best -1.325765 registry None  0.731 free + 0.269 ../fermions at U=8 t2=0  other parameters []
+Hubbard/square_16_P_5_2.1544                       floor -1.464955 best -1.325767 registry None  0.731 free + 0.269 ../fermions at U=8 t2=0  other parameters []
+Hubbard/square_16_P_5_2                            floor -1.467467 best -1.336059 registry None  0.750 free + 0.250 ../fermions at U=8 t2=0  other parameters []
+Hubbard/square_16_P_5_3.5981                       floor -1.441472 best -1.243227 registry None  0.550 free + 0.450 ../fermions at U=8 t2=0  other parameters []
+Hubbard/square_16_P_5_3.6                          floor -1.441441 best -1.243227 registry None  0.550 free + 0.450 ../fermions at U=8 t2=0  other parameters []
+Hubbard/square_16_P_5_4                            floor -1.434934 best -1.223809 registry None  0.500 free + 0.500 ../fermions at U=8 t2=0  other parameters []
+Hubbard/square_16_P_5_6                            floor -1.402401 best -1.147398 registry None  0.250 free + 0.750 ../fermions at U=8 t2=0  other parameters []
+Hubbard/square_16_P_5_7.74264                      floor -1.374054 best -1.100233 registry None  0.032 free + 0.968 ../fermions at U=8 t2=0  other parameters []
+Hubbard/square_16_P_5_7.75                         floor -1.373935 best -1.100233 registry None  0.031 free + 0.969 ../fermions at U=8 t2=0  other parameters []
+Hubbard/square_16_P_5_8                            floor -1.369868 best -1.094398 registry -1.369868  1.000 ../fermions at U=8 t2=0  other parameters []
+Hubbard/square_16_P_7_8                            floor -0.908293 best -0.741803 registry -0.85969  1.000 ../fermions at U=8 t2=0  other parameters []
+Hubbard/square_16_P_8_2                            floor -1.275405 best -1.1265 registry -1.133848  1.000 ../fermions at U=2 t2=0  other parameters []
+Hubbard/square_16_P_8_4                            floor -1.050810 best -0.85137 registry -0.877674  0.667 ../fermions at U=2 t2=0 + 0.333 ../fermions at U=8 t2=0  other parameters []
+Hubbard/square_16_P_8_6                            floor -0.826215 best -0.659513 registry -0.826215  0.333 ../fermions at U=2 t2=0 + 0.667 ../fermions at U=8 t2=0  other parameters []
+Hubbard/square_16_P_8_8                            floor -0.601620 best -0.52975 registry -0.60162  1.000 ../fermions at U=8 t2=0  other parameters []
+skipped Hubbard/square_256_PA_107_8_t12 TypeError 'NoneType' object is not subscriptable
+skipped Hubbard/square_256_PA_107_8_t12_UV1V2 TypeError 'NoneType' object is not subscriptable
+skipped Hubbard/square_288_P_120_2 KeyError 288
+skipped Hubbard/square_288_P_120_4 KeyError 288
+skipped Hubbard/square_288_P_120_6 KeyError 288
+Hubbard/square_64_PO_32_8                          floor -0.579706 best -0.500453 registry None  1.000 U8_n1  other parameters []
+skipped tJ/honeycomb-flake24_24_O_h1_J0.333333 TypeError 'NoneType' object is not subscriptable
+skipped tJ/honeycomb-flake24_24_O_h2_J0.333333 TypeError 'NoneType' object is not subscriptable
+skipped tJ/ladder-2x11_22_P_h2_J0.5 TypeError 'NoneType' object is not subscriptable
+skipped tJ/ladder-2x13_26_P_h2_J0.5 TypeError 'NoneType' object is not subscriptable
+skipped tJ/ladder-3x6_18_A_h1_J0.5 TypeError 'NoneType' object is not subscriptable
+skipped tJ/ladder-3x6_18_A_h2_J0.5 TypeError 'NoneType' object is not subscriptable
+tJ/square_16_O_h2_J0.4                             floor -0.678039 best -0.56436 registry None  tj04  other parameters []
+no certificate tJ/square_26_P_h2_J0.3
+no certificate tJ/square_26_P_h2_J0.5
+no certificate tJ/square_26_P_h2_J0.6
+no certificate tJ/square_26_P_h2_J0.8
+no certificate tJ/square_26_P_h2_J1
+no certificate tJ/square_26_P_h4_J0.3
+no certificate tJ/square_26_P_h4_J0.5
+no certificate tJ/square_26_P_h4_J0.6
+no certificate tJ/square_26_P_h4_J0.8
+no certificate tJ/square_26_P_h4_J1
+skipped tJ/square_32_P_h1_J0.3_tp0.3_tpp-0.2 AttributeError 'NoneType' object has no attribute 'groups'
+skipped tJ/square_32_P_h2_J0.3_tp0.3_tpp-0.2 AttributeError 'NoneType' object has no attribute 'groups'
+skipped tJ/square_32_P_h4_J0.3_tp0.3_tpp-0.2 AttributeError 'NoneType' object has no attribute 'groups'
+no certificate tJ/square_64_P_h14_J0.2

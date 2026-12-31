@@ -1,0 +1,29 @@
+changed entry ('h', 169, 136, [1, -1], 0.002171815878831489) operators in blocks [('h', 212), ('h+', 212), ('q', 30), ('q+', 30), ('P', 27), ('P+', 27), ('T', 22), ('T+', 22), ('n0', 68), ('n1', 61), ('n2', 4)]
+786 stationarity operators, 2125 linear terms, written after 7s
+block 0: 2238974 entries so far, 17942314 words, 26832 classes
+block 1: 4477948 entries so far, 36709358 words, 26898 classes
+block 2: 4524758 entries so far, 36757026 words, 26898 classes
+block 3: 4571568 entries so far, 36807278 words, 26898 classes
+block 4: 4592525 entries so far, 36874005 words, 27914 classes
+block 5: 4613482 entries so far, 36948235 words, 27914 classes
+block 6: 4627368 entries so far, 36962045 words, 27914 classes
+block 7: 4641254 entries so far, 36977765 words, 27914 classes
+block 8: 4821608 entries so far, 38601297 words, 31956 classes
+block 9: 4968107 entries so far, 38852271 words, 31956 classes
+block 10: 4968589 entries so far, 38852821 words, 31956 classes
+entries 4968589 words 38878016 classes 31957 moments 177293 largest box 5 most unpaired spins 10 classes by pairs 206 4861 11905 9666 4404 915
+certificate 0 constant -263724637376944374797249216 left 195597179027456 largest 782489354240 nonzero 14600   (units of 2^-88: constant -0.852140262073383 left 6.320086e-13 largest 2.528e-15)
+certificate 1 constant -359144351936019189138866048 left 200204155879424 largest 1628430139392 nonzero 15544   (units of 2^-88: constant -1.160457988396080 left 6.468945e-13 largest 5.262e-15)
+certificate 2 constant -266948244307523141440972672 left 238966318563328 largest 804238917632 nonzero 19257   (units of 2^-88: constant -0.862556297836923 left 7.721418e-13 largest 2.599e-15)
+certificate 3 constant -178196077612408874957674688 left 216467027001344 largest 3913504784384 nonzero 16662   (units of 2^-88: constant -0.575782580601481 left 6.994427e-13 largest 1.265e-14)
+certificate 4 constant -242033005468339012640493568 left 214773168865280 largest 5062004834304 nonzero 15343   (units of 2^-88: constant -0.782050819224027 left 6.939695e-13 largest 1.636e-14)
+certificate 5 constant -247796366110287004898597952 left 233889618460672 largest 4341180137472 nonzero 16487   (units of 2^-88: constant -0.800673241826256 left 7.557381e-13 largest 1.403e-14)
+certificate 6 constant -263724637376944374797249216 left 9410217377890566144 largest 2016433444959027200 nonzero 14600   (units of 2^-88: constant -0.852140262073383 left 3.040605e-08 largest 6.515e-09)
+mid_U8_tm02_n0875      constant -0.852140262073 left 6.320e-13 author's value -0.852140262199  constant - left - tolerance - author's value = +1.25e-10
+mid_U4_n0875           constant -1.160457988396 left 6.469e-13 author's value -1.160457988504  constant - left - tolerance - author's value = +1.07e-10
+mid_U8_n0875           constant -0.862556297837 left 7.721e-13 author's value -0.862556297965  constant - left - tolerance - author's value = +1.27e-10
+mid_U8_n1              constant -0.575782580601 left 6.994e-13 author's value -0.575782580742  constant - left - tolerance - author's value = +1.40e-10
+mid_U12_tp025_n0875    constant -0.782050819224 left 6.940e-13 author's value -0.782050819370  constant - left - tolerance - author's value = +1.45e-10
+mid_U12_tm05_n0875     constant -0.800673241826 left 7.557e-13 author's value -0.800673241981  constant - left - tolerance - author's value = +1.54e-10
+changed                constant -0.852140262073 left 3.041e-08 author's value -0.852140262199  constant - left - tolerance - author's value = -3.03e-08
+time 62s

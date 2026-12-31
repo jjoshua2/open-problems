@@ -1,0 +1,75 @@
+4.7	chk10	flock /tmp/hub/chk.lock /tmp/hub/check_lock.sh P10x10_40_4
+4.7	P8x8_28_8r	./one.sh P8x8_28_8r '{"wide": {"screen": 8, "triple": 6, "five": 5, "full": 2, "triangle": [[1,1,2],[1,2,1],[1,1,4],[1,4,1],[2,2,4],[2,4,2],[1,5,2],[2,5,1],[2,1,5],[1,2,5],[1,4,5],[4,1,5],[1,5,4],[4,5,1]]}, "side": [8, 8], "U": 8, "tp": 0, "density": 0.875}'
+5	chk12	flock /tmp/build.lock /tmp/hub/rb/fermions-cells/breaker/check.sh P12x12_60_4
+4.7	P12x12_60_2	MEMORY=8 ./one.sh P12x12_60_2 '{"numbers": 3, "side": [12, 12], "U": 2, "tp": 0, "density": 0.8333333333333334, "wide": "narrow"}'
+#8.5	P6x16_42_8	MEMORY=8 ./one.sh P6x16_42_8 '{"numbers": 3, "side": [6, 16], "U": 8, "tp": 0, "density": 0.875}'
+3.7	P8x8_32_6	./one.sh P8x8_32_6 '{"side": [8, 8], "U": 6, "tp": 0, "density": 1.0}'
+3	n6_U4_n1	./family.sh n6_U4_n1 '{"U": 4, "density": 1, "wide": "narrow", "odd": [6, 6, 6, 6, 6], "grid": 12}' 18
+3	n6_U2_n1	./family.sh n6_U2_n1 '{"U": 2, "density": 1, "wide": "narrow", "odd": [6, 6, 6, 6, 6], "grid": 12}' 18
+#8.5	P8x12_42_8_tp-0.2	MEMORY=8 ./one.sh P8x12_42_8_tp-0.2 '{"numbers": 3, "side": [8, 12], "U": 8, "tp": -0.2, "density": 0.875}'
+#8.5	P4x24_40_4	MEMORY=8 ./one.sh P4x24_40_4 '{"numbers": 3, "side": [4, 24], "U": 4, "tp": 0, "density": 0.8333333333333334}'
+4.7	P10x10_40_4	MEMORY=8 ./one.sh P10x10_40_4 '{"numbers": 3, "side": [10, 10], "U": 4, "tp": 0, "density": 0.8}'
+4.7	P12x12_63_8	MEMORY=8 ./one.sh P12x12_63_8 '{"numbers": 3, "side": [12, 12], "U": 8, "tp": 0, "density": 0.875, "wide": "narrow"}'
+2.5	n9_U4_fin	./finish.sh n9_U4
+2.5	n9_U8_fin	./finish.sh n9_U8
+3	n6_U12_tm05	./family.sh n6_U12_tm05 '{"U": 12, "tp": -0.5, "density": 0.875, "wide": "narrow", "odd": [6, 6, 6, 6, 6], "grid": 12}' 16
+3	n6_U12_tp025	./family.sh n6_U12_tp025 '{"U": 12, "tp": 0.25, "density": 0.875, "wide": "narrow", "odd": [6, 6, 6, 6, 6], "grid": 12}' 16
+#7.5	w7_U8_more	./more.sh w7_U8 '{"U": 8, "density": 0.875, "odd": [7, 7, 7, 7, 7], "grid": 13}'
+3	n6_U12_tm03	./family.sh n6_U12_tm03 '{"U": 12, "tp": -0.3, "density": 0.875, "wide": "narrow", "odd": [6, 6, 6, 6, 6], "grid": 12}' 16
+3	n7_U8_n1	./family.sh n7_U8_n1 '{"U": 8, "density": 1, "wide": "narrow", "odd": [7, 7, 7, 7, 7], "grid": 13}' 20
+#7.5	w7_U8	./family.sh w7_U8 '{"U": 8, "density": 0.875, "odd": [7, 7, 7, 7, 7], "grid": 13}' 16
+3	n6_U8	./family.sh n6_U8 '{"U": 8, "density": 0.875, "wide": "narrow", "odd": [6, 6, 6, 6, 6], "grid": 12}' 16
+1.8	P4x4_7_8r	./one.sh P4x4_7_8r '{"wide": {"screen": 8, "triple": 6, "five": 5, "full": 2, "triangle": [[1,1,2],[1,2,1],[1,1,4],[1,4,1],[2,2,4],[2,4,2],[1,5,2],[2,5,1],[2,1,5],[1,2,5],[1,4,5],[4,1,5],[1,5,4],[4,5,1]]}, "side": [4, 4], "U": 8, "tp": 0, "density": 0.875}'
+3	n7_U8_n0833	./family.sh n7_U8_n0833 '{"U": 8, "density": 0.8333333333333334, "wide": "narrow", "odd": [7, 7, 7, 7, 7], "grid": 13}' 20
+1.8	P4x4_8_8	./one.sh P4x4_8_8 '{"wide": {"screen": 8, "triple": 6, "five": 5, "full": 2, "triangle": [[1,1,2],[1,2,1],[1,1,4],[1,4,1],[2,2,4],[2,4,2],[1,5,2],[2,5,1],[2,1,5],[1,2,5],[1,4,5],[4,1,5],[1,5,4],[4,5,1]]}, "side": [4, 4], "U": 8, "tp": 0, "density": 1.0}'
+3	n6_U12	./family.sh n6_U12 '{"U": 12, "density": 0.875, "wide": "narrow", "odd": [6, 6, 6, 6, 6], "grid": 12}' 16
+1.8	P4x4_8_4	./one.sh P4x4_8_4 '{"wide": {"screen": 8, "triple": 6, "five": 5, "full": 2, "triangle": [[1,1,2],[1,2,1],[1,1,4],[1,4,1],[2,2,4],[2,4,2],[1,5,2],[2,5,1],[2,1,5],[1,2,5],[1,4,5],[4,1,5],[1,5,4],[4,5,1]]}, "side": [4, 4], "U": 4, "tp": 0, "density": 1.0}'
+3	n7_U4	./family.sh n7_U4 '{"U": 4, "density": 0.875, "wide": "narrow", "odd": [7, 7, 7, 7, 7], "grid": 13}' 20
+1.8	P4x4_8_6	./one.sh P4x4_8_6 '{"wide": {"screen": 8, "triple": 6, "five": 5, "full": 2, "triangle": [[1,1,2],[1,2,1],[1,1,4],[1,4,1],[2,2,4],[2,4,2],[1,5,2],[2,5,1],[2,1,5],[1,2,5],[1,4,5],[4,1,5],[1,5,4],[4,5,1]]}, "side": [4, 4], "U": 6, "tp": 0, "density": 1.0}'
+3	n7_U8_n0933	./family.sh n7_U8_n0933 '{"U": 8, "density": 0.9375, "wide": "narrow", "odd": [7, 7, 7, 7, 7], "grid": 13}' 20
+1.8	P4x4_8_2	./one.sh P4x4_8_2 '{"wide": {"screen": 8, "triple": 6, "five": 5, "full": 2, "triangle": [[1,1,2],[1,2,1],[1,1,4],[1,4,1],[2,2,4],[2,4,2],[1,5,2],[2,5,1],[2,1,5],[1,2,5],[1,4,5],[4,1,5],[1,5,4],[4,5,1]]}, "side": [4, 4], "U": 2, "tp": 0, "density": 1.0}'
+3	n7_U6	./family.sh n7_U6 '{"U": 6, "density": 0.875, "wide": "narrow", "odd": [7, 7, 7, 7, 7], "grid": 13}' 20
+1.8	P4x4_5_8	./one.sh P4x4_5_8 '{"wide": {"screen": 8, "triple": 6, "five": 5, "full": 2, "triangle": [[1,1,2],[1,2,1],[1,1,4],[1,4,1],[2,2,4],[2,4,2],[1,5,2],[2,5,1],[2,1,5],[1,2,5],[1,4,5],[4,1,5],[1,5,4],[4,5,1]]}, "side": [4, 4], "U": 8, "tp": 0, "density": 0.625}'
+#5.5	n9_U4	./family.sh n9_U4 '{"U": 4, "density": 0.875, "wide": "narrow", "odd": [9, 9, 9, 9, 9], "grid": 17}' 24
+#4	n9_U8	./family.sh n9_U8 '{"U": 8, "tp": 0, "density": 0.875, "wide": "narrow", "odd": [9, 9, 9, 9, 9], "grid": 17}' 24
+4	n9_U4_n0833	./family.sh n9_U4_n0833 '{"U": 4, "tp": 0, "density": 0.8333333333333334, "wide": "narrow", "odd": [9, 9, 9, 9, 9], "grid": 17}' 24
+#4	n9_U8_tm02	./family.sh n9_U8_tm02 '{"U": 8, "tp": -0.2, "density": 0.875, "wide": "narrow", "odd": [9, 9, 9, 9, 9], "grid": 17}' 24
+4	n9_U2_n0833	./family.sh n9_U2_n0833 '{"U": 2, "tp": 0, "density": 0.8333333333333334, "wide": "narrow", "odd": [9, 9, 9, 9, 9], "grid": 17}' 24
+4	n9_U6	./family.sh n9_U6 '{"U": 6, "tp": 0, "density": 0.875, "wide": "narrow", "odd": [9, 9, 9, 9, 9], "grid": 17}' 24
+4	n9_U4_n1	./family.sh n9_U4_n1 '{"U": 4, "tp": 0, "density": 1, "wide": "narrow", "odd": [9, 9, 9, 9, 9], "grid": 17}' 24
+#12	w9_U8	MEMORY=10 ./family.sh w9_U8 '{"U": 8, "density": 0.875, "odd": [9, 9, 9, 9, 9], "grid": 17}' 24
+4	n8_U8_tm02	./family.sh n8_U8_tm02 '{"U": 8, "tp": -0.2, "density": 0.875, "wide": "narrow", "odd": [8, 8, 8, 8, 8], "grid": 15}' 20
+5	n11_U4_n0833	./family.sh n11_U4_n0833 '{"U": 4, "tp": 0, "density": 0.8333333333333334, "wide": "narrow", "odd": [11, 11, 11, 11, 11], "grid": 21}' 24
+5	n11_U2_n0833	./family.sh n11_U2_n0833 '{"U": 2, "tp": 0, "density": 0.8333333333333334, "wide": "narrow", "odd": [11, 11, 11, 11, 11], "grid": 21}' 24
+3	n7_U4_n1	./family.sh n7_U4_n1 '{"U": 4, "density": 1, "wide": "narrow", "odd": [7, 7, 7, 7, 7], "grid": 13}' 20
+3.7	P8x8_28_8_tp-0.2	./one.sh P8x8_28_8_tp-0.2 '{"side": [8, 8], "U": 8, "tp": -0.2, "density": 0.875}'
+3	n7_U2_n1	./family.sh n7_U2_n1 '{"U": 2, "density": 1, "wide": "narrow", "odd": [7, 7, 7, 7, 7], "grid": 13}' 20
+3.7	P8x8_28_4	./one.sh P8x8_28_4 '{"side": [8, 8], "U": 4, "tp": 0, "density": 0.875}'
+3	n7_U6_n1	./family.sh n7_U6_n1 '{"U": 6, "density": 1, "wide": "narrow", "odd": [7, 7, 7, 7, 7], "grid": 13}' 20
+5	P4x16_28_8	./one.sh P4x16_28_8 '{"side": [4, 16], "U": 8, "tp": 0, "density": 0.875}'
+3	n7_U4_n0833	./family.sh n7_U4_n0833 '{"U": 4, "density": 0.8333333333333334, "wide": "narrow", "odd": [7, 7, 7, 7, 7], "grid": 13}' 20
+3.7	P8x8_25_8	./one.sh P8x8_25_8 '{"side": [8, 8], "U": 8, "tp": 0, "density": 0.78125}'
+3	n7_U2_n0833	./family.sh n7_U2_n0833 '{"U": 2, "density": 0.8333333333333334, "wide": "narrow", "odd": [7, 7, 7, 7, 7], "grid": 13}' 20
+3.7	P6x6_18_4	./one.sh P6x6_18_4 '{"wide": {"screen": 8, "triple": 6, "five": 5, "full": 2, "triangle": [[1,1,2],[1,2,1],[1,1,4],[1,4,1],[2,2,4],[2,4,2],[1,5,2],[2,5,1],[2,1,5],[1,2,5],[1,4,5],[4,1,5],[1,5,4],[4,5,1]]}, "side": [6, 6], "U": 4, "tp": 0, "density": 1.0}'
+3	n7_U6_n0833	./family.sh n7_U6_n0833 '{"U": 6, "density": 0.8333333333333334, "wide": "narrow", "odd": [7, 7, 7, 7, 7], "grid": 13}' 20
+3.7	P6x6_18_2	./one.sh P6x6_18_2 '{"wide": {"screen": 8, "triple": 6, "five": 5, "full": 2, "triangle": [[1,1,2],[1,2,1],[1,1,4],[1,4,1],[2,2,4],[2,4,2],[1,5,2],[2,5,1],[2,1,5],[1,2,5],[1,4,5],[4,1,5],[1,5,4],[4,5,1]]}, "side": [6, 6], "U": 2, "tp": 0, "density": 1.0}'
+3	n7_U10_n0833	./family.sh n7_U10_n0833 '{"U": 10, "density": 0.8333333333333334, "wide": "narrow", "odd": [7, 7, 7, 7, 7], "grid": 13}' 20
+3.7	P6x6_18_8r	./one.sh P6x6_18_8r '{"wide": {"screen": 8, "triple": 6, "five": 5, "full": 2, "triangle": [[1,1,2],[1,2,1],[1,1,4],[1,4,1],[2,2,4],[2,4,2],[1,5,2],[2,5,1],[2,1,5],[1,2,5],[1,4,5],[4,1,5],[1,5,4],[4,5,1]]}, "side": [6, 6], "U": 8, "tp": 0, "density": 1}'
+3	n7_U15_n0833	./family.sh n7_U15_n0833 '{"U": 15, "density": 0.8333333333333334, "wide": "narrow", "odd": [7, 7, 7, 7, 7], "grid": 13}' 20
+4.2	P4x8_14_8r	./one.sh P4x8_14_8r '{"wide": {"screen": 8, "triple": 6, "five": 5, "full": 2, "triangle": [[1,1,2],[1,2,1],[1,1,4],[1,4,1],[2,2,4],[2,4,2],[1,5,2],[2,5,1],[2,1,5],[1,2,5],[1,4,5],[4,1,5],[1,5,4],[4,5,1]]}, "side": [4, 8], "U": 8, "tp": 0, "density": 0.875}'
+3	n7_U8_tm03	./family.sh n7_U8_tm03 '{"U": 8, "tp": -0.3, "density": 0.875, "wide": "narrow", "odd": [7, 7, 7, 7, 7], "grid": 13}' 20
+3.7	P6x6_18_6	./one.sh P6x6_18_6 '{"wide": {"screen": 8, "triple": 6, "five": 5, "full": 2, "triangle": [[1,1,2],[1,2,1],[1,1,4],[1,4,1],[2,2,4],[2,4,2],[1,5,2],[2,5,1],[2,1,5],[1,2,5],[1,4,5],[4,1,5],[1,5,4],[4,5,1]]}, "side": [6, 6], "U": 6, "tp": 0, "density": 1.0}'
+3	n6_U12_tp01	./family.sh n6_U12_tp01 '{"U": 12, "tp": 0.1, "density": 0.875, "wide": "narrow", "odd": [6, 6, 6, 6, 6], "grid": 12}' 16
+3.7	P8x8_32_4	./one.sh P8x8_32_4 '{"side": [8, 8], "U": 4, "tp": 0, "density": 1.0}'
+3.7	P8x8_25_4	./one.sh P8x8_25_4 '{"side": [8, 8], "U": 4, "tp": 0, "density": 0.78125}'
+1	w9_U8_more	./more9.sh w9_U8 '{"U": 8, "density": 0.875, "odd": [9, 9, 9, 9, 9], "grid": 17}'
+3.7	P8x8_22_4	./one.sh P8x8_22_4 '{"side": [8, 8], "U": 4, "tp": 0, "density": 0.6875}'
+3.7	P8x8_14_4	./one.sh P8x8_14_4 '{"side": [8, 8], "U": 4, "tp": 0, "density": 0.4375}'
+10	P8x10_35_8_tp-0.2	MEMORY=8 ./one.sh P8x10_35_8_tp-0.2 '{"numbers": 3, "side": [8, 10], "U": 8, "tp": -0.2, "density": 0.875}'
+#6.8	P12x12_60_4	MEMORY=8 ./one.sh P12x12_60_4 '{"numbers": 3, "side": [12, 12], "U": 4, "tp": 0, "density": 0.8333333333333334, "wide": "narrow"}'
+3.7	P8x8_32_2	./one.sh P8x8_32_2 '{"side": [8, 8], "U": 2, "tp": 0, "density": 1.0}'
+#6.8	P10x10_50_4	MEMORY=8 ./one.sh P10x10_50_4 '{"numbers": 3, "side": [10, 10], "U": 4, "tp": 0, "density": 1.0}'
+#6.8	P10x10_50_2	MEMORY=8 ./one.sh P10x10_50_2 '{"numbers": 3, "side": [10, 10], "U": 2, "tp": 0, "density": 1.0}'
+#6.8	P10x10_50_8	MEMORY=8 ./one.sh P10x10_50_8 '{"numbers": 3, "side": [10, 10], "U": 8, "tp": 0, "density": 1.0}'
+#6.8	P10x10_50_6	MEMORY=8 ./one.sh P10x10_50_6 '{"numbers": 3, "side": [10, 10], "U": 6, "tp": 0, "density": 1.0}'
+3	n6_U12_tm01	./family.sh n6_U12_tm01 '{"U": 12, "tp": -0.1, "density": 0.875, "wide": "narrow", "odd": [6, 6, 6, 6, 6], "grid": 12}' 16

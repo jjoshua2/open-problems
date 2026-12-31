@@ -1,0 +1,191 @@
+189 cells; Counter({'register': 103, 'do not register (no new certificate behind it)': 35, 'do not register (valid, but there is a better floor)': 24, 'do not register (4 sites wide: no new certificate holds there)': 23, 'do not register (trial cell, not evaluated)': 4}) flags 0
+mine - printed: least 1.8999999995550354e-07 largest 0.0012976799999999677
+Hubbard/rectangular-10x16_160_O_70_8 | -0.862557 | -0.86255630 | -0.873907 | -0.873897 | -0.71626 | 20.4% | 1.000 mid_U8_n0875 | -0.862557 | register
+Hubbard/rectangular-10x16_160_P_70_8_t12_-0.2 | -0.852141 | -0.85214026 | -0.866818 | -0.866808 | -0.7434000000000001 | 14.6% | 1.000 mid_U8_tm02_n0875 | -0.852141 | register
+Hubbard/rectangular-12x16_192_O_84_8 | -0.862557 | -0.86255630 | -0.873907 | -0.873897 | -0.72212 | 19.4% | 1.000 mid_U8_n0875 | -0.862557 | register
+Hubbard/rectangular-12x16_192_P_84_8 | -0.862557 | -0.86255630 | -0.873907 | -0.873897 | -0.75767 | 13.8% | 1.000 mid_U8_n0875 | -0.862557 | register
+Hubbard/rectangular-12x16_192_P_84_8_t12_-0.2 | -0.852141 | -0.85214026 | -0.866818 | -0.866808 | -0.7440000000000001 | 14.5% | 1.000 mid_U8_tm02_n0875 | -0.852141 | register
+Hubbard/rectangular-14x16_224_P_98_8 | -0.862557 | -0.86255630 | -0.873907 | -0.873897 | -0.7582990000000001 | 13.7% | 1.000 mid_U8_n0875 | -0.862557 | register
+Hubbard/rectangular-16x32_512_P_224_8 | -0.862557 | -0.86255630 | -0.873907 | -0.873897 | -0.754273 | 14.4% | 1.000 mid_U8_n0875 | -0.862557 | register
+Hubbard/rectangular-16x32_512_P_224_8_t12_-0.2 | -0.852228 | -0.85222693 | -0.866818 | -0.866808 | -0.739288 | 15.3% | 1.000 mid_U8_tm02_n0875 | -0.852227 | register
+Hubbard/rectangular-4x12_48_P_21_8 | -0.908293 |  |  |  | -0.7662 |  | fermions/box4_U8_n0875 |  | do not register (4 sites wide: no new certificate holds there)
+Hubbard/rectangular-4x16_64_O_28_8 | -0.862557 | -0.86255630 | -0.873907 | -0.873897 | -0.6853698 | 25.9% | 1.000 mid_U8_n0875 | -0.862557 | register
+Hubbard/rectangular-4x16_64_PO_26_2 | -1.455766 |  |  |  | -1.285265625 |  | fermions/box4_U8_n0875 + free |  | do not register (4 sites wide: no new certificate holds there)
+Hubbard/rectangular-4x16_64_PO_26_8 | -1.023687 |  |  |  | -0.853368 |  | fermions/box4_U8_n0875 |  | do not register (4 sites wide: no new certificate holds there)
+Hubbard/rectangular-4x16_64_PO_28_2 | -1.444585 |  |  |  | -1.2611875 |  | fermions/box4_U8_n0875 + free |  | do not register (4 sites wide: no new certificate holds there)
+Hubbard/rectangular-4x16_64_PO_28_8 | -0.908293 |  |  |  | -0.7508328125 |  | fermions/box4_U8_n0875 |  | do not register (4 sites wide: no new certificate holds there)
+Hubbard/rectangular-4x16_64_PO_30_2 | -1.423705 |  |  |  | -1.21990625 |  | fermions/box4_U8_n0875 + free |  | do not register (4 sites wide: no new certificate holds there)
+Hubbard/rectangular-4x16_64_PO_30_8 | -0.792900 |  |  |  | -0.637875 |  | fermions/box4_U8_n0875 |  | do not register (4 sites wide: no new certificate holds there)
+Hubbard/rectangular-4x16_64_PO_32_2 | -1.376335 |  |  |  | -1.171078125 |  | fermions/box4_U8_n1 + free |  | do not register (4 sites wide: no new certificate holds there)
+Hubbard/rectangular-4x16_64_PO_32_8 | -0.601620 |  |  |  | -0.514421875 |  | fermions/box4_U8_n1 |  | do not register (4 sites wide: no new certificate holds there)
+Hubbard/rectangular-4x16_64_P_28_8 | -0.908293 |  |  |  | -0.766455 |  | fermions/box4_U8_n0875 |  | do not register (4 sites wide: no new certificate holds there)
+Hubbard/rectangular-4x24_96_P_40_4 | -1.296707 |  |  |  | -1.083196 |  | fermions/box4_U8_n0875 + free |  | do not register (4 sites wide: no new certificate holds there)
+Hubbard/rectangular-4x8_32_PO_14_8 | -0.908293 |  |  |  | -0.736390625 |  | fermions/box4_U8_n0875 |  | do not register (4 sites wide: no new certificate holds there)
+Hubbard/rectangular-4x8_32_P_14_8 | -0.908293 |  |  |  | -0.768337 |  | fermions/box4_U8_n0875 |  | do not register (4 sites wide: no new certificate holds there)
+Hubbard/rectangular-6x16_96_O_42_8 |  |  |  |  |  |  |  |  | do not register (trial cell, not evaluated)
+Hubbard/rectangular-6x16_96_P_42_8 | -0.862557 | -0.86255630 | -0.873907 | -0.873897 | -0.759349 | 13.6% | 1.000 mid_U8_n0875 | -0.862557 | register
+Hubbard/rectangular-6x32_192_P_84_8 | -0.862557 | -0.86255630 | -0.873907 | -0.873897 | -0.758635 | 13.7% | 1.000 mid_U8_n0875 | -0.862557 | register
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.1 | -0.777701 | -0.77750780 | -0.737808 | -0.737798 | -0.630167 | 23.4% | 0.200 mid_U12_tm05_n0875 + 0.800 U12_n0875 | -0.777508 | do not register (valid, but there is a better floor)
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.2 | -0.784115 | -0.78372787 | -0.747823 | -0.747813 | -0.630562 | 24.3% | 0.400 mid_U12_tm05_n0875 + 0.600 U12_n0875 | -0.783728 | do not register (valid, but there is a better floor)
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.3 | -0.790528 | -0.78994793 | -0.757837 | -0.757827 | -0.633551 | 24.7% | 0.600 mid_U12_tm05_n0875 + 0.400 U12_n0875 | -0.789948 | do not register (valid, but there is a better floor)
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.35 | -0.769216 | -0.76897439 | -0.778277 | -0.778267 | -0.635717 | 21.0% | 0.750 entropy U12_tm03 + 0.250 mid_U12_tm05_n0875 | -0.793058 | register
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.4 | -0.780596 | -0.78011228 | -0.798717 | -0.798707 | -0.638865 | 22.2% | 0.500 entropy U12_tm03 + 0.500 mid_U12_tm05_n0875 | -0.796168 | register
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.45 | -0.791975 | -0.79125016 | -0.819157 | -0.819147 | -0.641912 | 23.4% | 0.250 entropy U12_tm03 + 0.750 mid_U12_tm05_n0875 | -0.799279 | register
+Hubbard/rectangular-6x40_240_P_105_12_t12_-0.5 | -0.803354 | -0.80238805 | -0.839587 |  | -0.645734 | 24.4% | 1.000 mid_U12_tm05_n0875 | -0.802389 | register
+Hubbard/rectangular-6x48_288_P_120_8 | -0.937567 | -0.93756611 | -0.956449 | -0.956439 | -0.829884 | 13.0% | 1.000 mid_U8_n0875 | -0.937567 | register
+Hubbard/rectangular-6x48_288_P_126_12 | -0.771288 | -0.77128774 | -0.727794 | -0.727784 | -0.634464 | 21.6% | 1.000 U12_n0875 | -0.771288 | do not register (no new certificate behind it)
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.1 | -0.777314 | -0.77725670 | -0.737808 | -0.737798 | -0.626553 | 24.1% | 0.200 mid_U12_tm05_n0875 + 0.800 U12_n0875 | -0.777257 | do not register (valid, but there is a better floor)
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.2 | -0.783339 | -0.78322566 | -0.747823 | -0.747813 | -0.627429 | 24.8% | 0.400 mid_U12_tm05_n0875 + 0.600 U12_n0875 | -0.783226 | do not register (valid, but there is a better floor)
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.3 | -0.789365 | -0.78919462 | -0.757837 | -0.757827 | -0.630879 | 25.1% | 0.600 mid_U12_tm05_n0875 + 0.400 U12_n0875 | -0.789195 | do not register (valid, but there is a better floor)
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.35 | -0.768732 | -0.76866051 | -0.778277 | -0.778267 | -0.634579 | 21.1% | 0.750 entropy U12_tm03 + 0.250 mid_U12_tm05_n0875 | -0.792180 | register
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.4 | -0.779626 | -0.77948452 | -0.798717 | -0.798707 | -0.6381 | 22.2% | 0.500 entropy U12_tm03 + 0.500 mid_U12_tm05_n0875 | -0.795164 | register
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.45 | -0.790521 | -0.79030853 | -0.819157 | -0.819147 | -0.642604 | 23.0% | 0.250 entropy U12_tm03 + 0.750 mid_U12_tm05_n0875 | -0.798149 | register
+Hubbard/rectangular-6x48_288_P_126_12_t12_-0.5 | -0.801416 | -0.80113254 | -0.839587 |  | -0.646656 | 23.9% | 1.000 mid_U12_tm05_n0875 | -0.801133 | register
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.05 | -0.738645 | -0.73864481 | -0.743016 | -0.743006 | -0.639967 | 15.4% | 0.800 entropy U12 + 0.200 mid_U12_tp025_n0875 | -0.773441 | register
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.1 | -0.749497 | -0.74949631 | -0.758238 | -0.758228 | -0.646221 | 16.0% | 0.600 entropy U12 + 0.400 mid_U12_tp025_n0875 | -0.775593 | register
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.15 | -0.760349 | -0.76034781 | -0.773461 | -0.773451 | -0.652986 | 16.4% | 0.400 entropy U12 + 0.600 mid_U12_tp025_n0875 | -0.777746 | register
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.2 | -0.771200 | -0.77119932 | -0.788683 | -0.788673 | -0.662622 | 16.4% | 0.200 entropy U12 + 0.800 mid_U12_tp025_n0875 | -0.779899 | register
+Hubbard/rectangular-6x48_288_P_126_12_t12_0.25 | -0.782052 | -0.78205082 | -0.803905 | -0.803895 | -0.6734 | 16.1% | 1.000 mid_U12_tp025_n0875 | -0.782051 | register
+Hubbard/rectangular-6x48_288_P_126_8 | -0.862557 | -0.86255630 | -0.873907 | -0.873897 | -0.758245 | 13.8% | 1.000 mid_U8_n0875 | -0.862557 | register
+Hubbard/rectangular-6x48_288_P_132_8 | -0.787547 | -0.78754649 | -0.791366 | -0.791356 | -0.682908 | 15.3% | 1.000 mid_U8_n0875 | -0.787547 | register
+Hubbard/rectangular-6x64_384_P_168_8 | -0.862557 | -0.86255630 | -0.873907 | -0.873897 | -0.754192 | 14.4% | 1.000 mid_U8_n0875 | -0.862557 | register
+Hubbard/rectangular-8x10_80_P_35_8_t12_-0.2 | -0.852141 | -0.85214026 | -0.866818 | -0.866808 | -0.7426999999999999 | 14.7% | 1.000 mid_U8_tm02_n0875 | -0.852141 | register
+Hubbard/rectangular-8x12_96_P_42_8_t12_-0.2 | -0.852141 | -0.85214026 | -0.866818 | -0.866808 | -0.7456 | 14.3% | 1.000 mid_U8_tm02_n0875 | -0.852141 | register
+Hubbard/rectangular-8x16_128_O_56_8 | -0.862557 | -0.86255630 | -0.873907 | -0.873897 | -0.71309 | 21.0% | 1.000 mid_U8_n0875 | -0.862557 | register
+Hubbard/rectangular-8x16_128_O_60_8 | -0.750042 | -0.75004158 | -0.750095 | -0.750085 | -0.60188 | 24.6% | 1.000 mid_U8_n0875 | -0.750042 | register
+Hubbard/rectangular-8x16_128_P_56_8 | -0.862557 | -0.86255630 | -0.873907 | -0.873897 | -0.759058 | 13.6% | 1.000 mid_U8_n0875 | -0.862557 | register
+Hubbard/rectangular-8x16_128_P_56_8_t12_-0.2 | -0.852141 | -0.85214026 | -0.866818 | -0.866808 | -0.743581 | 14.6% | 1.000 mid_U8_tm02_n0875 | -0.852141 | register
+Hubbard/rectangular-8x18_144_P_63_8_t12_-0.2 | -0.853749 | -0.85374481 | -0.866818 | -0.866808 | -0.7421 | 15.0% | 1.000 mid_U8_tm02_n0875 | -0.853745 | register
+Hubbard/rectangular-8x20_160_P_70_8_t12_-0.2 | -0.852141 | -0.85214026 | -0.866818 | -0.866808 | -0.7433 | 14.6% | 1.000 mid_U8_tm02_n0875 | -0.852141 | register
+Hubbard/rectangular-8x24_192_P_84_8 | -0.862557 | -0.86255630 | -0.873907 | -0.873897 | -0.757417 | 13.9% | 1.000 mid_U8_n0875 | -0.862557 | register
+Hubbard/rectangular-8x24_192_P_84_8_t12_-0.2 | -0.852141 | -0.85214026 | -0.866818 | -0.866808 | -0.74322 | 14.7% | 1.000 mid_U8_tm02_n0875 | -0.852141 | register
+Hubbard/rectangular-8x32_256_P_112_8 | -0.862557 | -0.86255630 | -0.873907 | -0.873897 | -0.757675 | 13.8% | 1.000 mid_U8_n0875 | -0.862557 | register
+Hubbard/rectangular-8x32_256_P_112_8_t12_-0.2 | -0.852228 | -0.85222693 | -0.866818 | -0.866808 | -0.742 | 14.9% | 1.000 mid_U8_tm02_n0875 | -0.852227 | register
+Hubbard/rectangular-8x48_384_P_176_8 | -0.787547 | -0.78754649 | -0.791366 | -0.791356 | -0.681048 | 15.6% | 1.000 mid_U8_n0875 | -0.787547 | register
+Hubbard/square_100_PA_50_2 | -1.287903 | -1.28790226 | -1.287903 | -1.37078 |  |  | 1.000 U2_n1 | -1.287903 | do not register (no new certificate behind it)
+Hubbard/square_100_PA_50_4 | -0.965754 | -0.96575354 | -0.965754 | -1.05177 |  |  | 1.000 U4_n1 | -0.965754 | do not register (no new certificate behind it)
+Hubbard/square_100_PA_50_6 | -0.727498 | -0.72749673 | -0.734237 | -0.772629 |  |  | 1.000 mid_U6_n1 | -0.727497 | register
+Hubbard/square_100_PA_50_8 | -0.575783 | -0.57578258 | -0.579513 | -0.579503 |  |  | 1.000 mid_U8_n1 | -0.575783 | register
+Hubbard/square_100_P_40_4 | -1.241640 | -1.24163900 | -1.159653 | -1.305188 | -1.11260534702 | 11.6% | 1.000 mid_U4_n0875 | -1.241640 | do not register (valid, but there is a better floor)
+Hubbard/square_100_P_50_2 | -1.280648 | -1.28064764 | -1.193117 | -1.341532 |  |  | 0.500 U4_n1 + 0.500 free | -1.280648 | do not register (no new certificate behind it)
+Hubbard/square_100_P_50_4 | -0.965754 | -0.96575354 | -0.904766 | -1.046933 |  |  | 1.000 U4_n1 | -0.965754 | do not register (no new certificate behind it)
+Hubbard/square_100_P_50_6 | -0.727498 | -0.72749673 | -0.701327 | -0.772629 |  |  | 1.000 mid_U6_n1 | -0.727497 | do not register (valid, but there is a better floor)
+Hubbard/square_100_P_50_8 | -0.575783 | -0.57578258 | -0.567239 | -0.579503 |  |  | 1.000 mid_U8_n1 | -0.575783 | do not register (valid, but there is a better floor)
+Hubbard/square_1024_P_448_8 | -0.862557 | -0.86255630 | -0.873907 | -0.873897 | -0.758727 | 13.7% | 1.000 mid_U8_n0875 | -0.862557 | register
+Hubbard/square_1024_P_448_8_t12_-0.2 | -0.852228 | -0.85222693 | -0.866818 | -0.866808 | -0.7476 | 14.0% | 1.000 mid_U8_tm02_n0875 | -0.852227 | register
+Hubbard/square_144_PA_72_2 | -1.287903 | -1.28790226 | -1.287903 | -1.367699 |  |  | 1.000 U2_n1 | -1.287903 | do not register (no new certificate behind it)
+Hubbard/square_144_PA_72_4 | -0.965754 | -0.96575354 | -0.965754 | -1.05177 |  |  | 1.000 U4_n1 | -0.965754 | do not register (no new certificate behind it)
+Hubbard/square_144_PA_72_6 | -0.727498 | -0.72749673 | -0.734237 | -0.772629 |  |  | 1.000 mid_U6_n1 | -0.727497 | register
+Hubbard/square_144_PA_72_8 | -0.579604 | -0.57830632 | -0.579513 | -0.579503 |  |  | 1.000 mid_U8_n1 | -0.578307 | register
+Hubbard/square_144_P_58_4 | -1.235626 | -1.23562559 | -1.238169 | -1.301718 | -1.1076481523680557 | 11.6% | 1.000 mid_U4_n0875 | -1.235626 | register
+Hubbard/square_144_P_60_10 | -0.873128 | -0.87312734 | -0.889796 | -0.889786 | -0.765174 | 14.1% | 1.000 mid_U10_n0875 | -0.873128 | register
+Hubbard/square_144_P_60_15 | -0.862572 | -0.86257101 | -0.782987 | -0.782977 | -0.668632 | 29.0% | 1.000 U12_n0875 | -0.862572 | do not register (no new certificate behind it)
+Hubbard/square_144_P_60_2 | -1.402486 | -1.40248536 | -1.403308 | -1.438669 | -1.296682 | 8.2% | 0.500 mid_U4_n0875 + 0.500 free | -1.402486 | register
+Hubbard/square_144_P_60_4 | -1.205559 | -1.20555855 | -1.207203 | -1.254352 | -1.077833 | 11.9% | 1.000 mid_U4_n0875 | -1.205559 | register
+Hubbard/square_144_P_60_6 | -1.071563 | -1.07156233 | -1.081831 | -1.081821 | -0.929155 | 15.3% | 0.500 mid_U4_n0875 + 0.500 mid_U8_n0875 | -1.071563 | register
+Hubbard/square_144_P_63_-2 | -2.159444 | -2.15944361 | -2.159444 |  |  |  | particle-hole: 0.500 U4_n1 + 0.500 free | -2.159444 | do not register (no new certificate behind it)
+Hubbard/square_144_P_63_-8 | -4.079604 | -4.07830632 | -4.086802 |  | -4.015899999999999 | 1.6% | particle-hole: 1.000 mid_U8_n1 | -4.078307 | register
+Hubbard/square_144_P_63_8 | -0.862557 | -0.86255630 | -0.873907 | -0.873897 | -0.7574718002430556 | 13.9% | 1.000 mid_U8_n0875 | -0.862557 | register
+Hubbard/square_144_P_63_8_t12_-0.2 | -0.852141 | -0.85214026 | -0.866818 | -0.866808 | -0.74425 | 14.5% | 1.000 mid_U8_tm02_n0875 | -0.852141 | register
+Hubbard/square_144_P_72_2 | -1.284444 | -1.28444361 | -1.211631 | -1.347226 |  |  | 0.500 U4_n1 + 0.500 free | -1.284444 | do not register (no new certificate behind it)
+Hubbard/square_144_P_72_4 | -0.965754 | -0.96575354 | -0.965754 | -1.049464 |  |  | 1.000 U4_n1 | -0.965754 | do not register (no new certificate behind it)
+Hubbard/square_144_P_72_6 | -0.727498 | -0.72749673 | -0.725827 | -0.772629 |  |  | 1.000 mid_U6_n1 | -0.727497 | do not register (valid, but there is a better floor)
+Hubbard/square_144_P_72_8 | -0.579604 | -0.57830632 | -0.579513 | -0.579503 |  |  | 1.000 mid_U8_n1 | -0.578307 | register
+Hubbard/square_16_O_7_8 | -0.862557 | -0.86255630 | -0.873907 | -0.873897 | -0.6326183559746346 | 36.3% | 1.000 mid_U8_n0875 | -0.862557 | register
+Hubbard/square_16_O_8_8 | -0.582792 | -0.58277686 | -0.579513 | -0.579503 | -0.4255259041526237 | 37.0% | 1.000 mid_U8_n1 | -0.582777 | do not register (valid, but there is a better floor)
+Hubbard/square_16_PA_8_2 | -1.430735 |  |  |  |  |  | fermions/box4_U8_n1 + free |  | do not register (4 sites wide: no new certificate holds there)
+Hubbard/square_16_PA_8_4 | -1.154363 |  |  |  |  |  | fermions/box4_U8_n1 + free |  | do not register (4 sites wide: no new certificate holds there)
+Hubbard/square_16_PA_8_6 | -0.877992 |  |  |  |  |  | fermions/box4_U8_n1 + free |  | do not register (4 sites wide: no new certificate holds there)
+Hubbard/square_16_PA_8_8 | -0.601620 |  |  |  |  |  | fermions/box4_U8_n1 |  | do not register (4 sites wide: no new certificate holds there)
+Hubbard/square_16_P_5_8 | -1.369868 |  |  |  |  |  | fermions/box4_U8_n0875 |  | do not register (4 sites wide: no new certificate holds there)
+Hubbard/square_16_P_7_8 | -0.908293 |  |  |  |  |  | fermions/box4_U8_n0875 |  | do not register (4 sites wide: no new certificate holds there)
+Hubbard/square_16_P_8_2 | -1.275405 |  |  |  |  |  | fermions/box4_U8_n1 + free |  | do not register (4 sites wide: no new certificate holds there)
+Hubbard/square_16_P_8_4 | -1.050810 |  |  |  |  |  | fermions/box4_U8_n1 + free |  | do not register (4 sites wide: no new certificate holds there)
+Hubbard/square_16_P_8_6 | -0.826215 |  |  |  |  |  | fermions/box4_U8_n1 + free |  | do not register (4 sites wide: no new certificate holds there)
+Hubbard/square_16_P_8_8 | -0.601620 |  |  |  |  |  | fermions/box4_U8_n1 |  | do not register (4 sites wide: no new certificate holds there)
+Hubbard/square_196_PA_98_2 | -1.296857 | -1.29685618 | -1.296857 | -1.365845 |  |  | 0.500 U4_n1 + 0.500 free | -1.296857 | do not register (no new certificate behind it)
+Hubbard/square_196_PA_98_4 | -0.965754 | -0.96575354 | -0.965754 | -1.057739 |  |  | 1.000 U4_n1 | -0.965754 | do not register (no new certificate behind it)
+Hubbard/square_196_PA_98_6 | -0.727498 | -0.72749673 | -0.734237 | -0.772629 |  |  | 1.000 mid_U6_n1 | -0.727497 | register
+Hubbard/square_196_PA_98_8 | -0.575783 | -0.57578258 | -0.579513 | -0.579503 |  |  | 1.000 mid_U8_n1 | -0.575783 | register
+Hubbard/square_196_P_98_2 | -1.286782 | -1.28678164 | -1.286782 | -1.350733 |  |  | 0.500 U4_n1 + 0.500 free | -1.286782 | do not register (no new certificate behind it)
+Hubbard/square_196_P_98_4 | -0.965754 | -0.96575354 | -0.965754 | -1.051023 |  |  | 1.000 U4_n1 | -0.965754 | do not register (no new certificate behind it)
+Hubbard/square_196_P_98_6 | -0.727498 | -0.72749673 | -0.734237 | -0.772629 |  |  | 1.000 mid_U6_n1 | -0.727497 | register
+Hubbard/square_196_P_98_8 | -0.575783 | -0.57578258 | -0.579513 | -0.579503 |  |  | 1.000 mid_U8_n1 | -0.575783 | register
+Hubbard/square_256_O_112_8 | -0.862557 | -0.86255630 | -0.873907 | -0.873897 | -0.728 | 18.5% | 1.000 mid_U8_n0875 | -0.862557 | register
+Hubbard/square_256_O_112_8_t12_-0.2 | -0.852228 | -0.85222693 | -0.866818 | -0.866808 | -0.7097 | 20.1% | 1.000 mid_U8_tm02_n0875 | -0.852227 | register
+Hubbard/square_256_PA_107_8 | -0.932879 | -0.93287800 | -0.95129 | -0.95128 | -0.823329 | 13.3% | 1.000 mid_U8_n0875 | -0.932878 | register
+Hubbard/square_256_PA_128_2 | -1.287903 | -1.28790226 | -1.287903 | -1.364644 |  |  | 1.000 U2_n1 | -1.287903 | do not register (no new certificate behind it)
+Hubbard/square_256_PA_128_4 | -0.965754 | -0.96575354 | -0.965754 | -1.05177 |  |  | 1.000 U4_n1 | -0.965754 | do not register (no new certificate behind it)
+Hubbard/square_256_PA_128_6 | -0.727498 | -0.72749673 | -0.734237 | -0.772629 |  |  | 1.000 mid_U6_n1 | -0.727497 | register
+Hubbard/square_256_PA_128_8 | -0.575783 | -0.57578258 | -0.579513 | -0.579503 |  |  | 1.000 mid_U8_n1 | -0.575783 | register
+Hubbard/square_256_P_106_8 | -0.946943 | -0.94694234 | -0.966767 | -0.966757 | -0.837877 | 13.0% | 1.000 mid_U8_n0875 | -0.946943 | register
+Hubbard/square_256_P_108_8 | -0.918815 | -0.91881366 | -0.935813 | -0.935803 | -0.811984 | 13.2% | 1.000 mid_U8_n0875 | -0.918814 | register
+Hubbard/square_256_P_109_8 | -0.904750 | -0.90474932 | -0.920337 | -0.920327 | -0.798962 | 13.2% | 1.000 mid_U8_n0875 | -0.904750 | register
+Hubbard/square_256_P_110_8 | -0.890686 | -0.89068498 | -0.90486 | -0.90485 | -0.785301 | 13.4% | 1.000 mid_U8_n0875 | -0.890685 | register
+Hubbard/square_256_P_111_8 | -0.876622 | -0.87662064 | -0.889384 | -0.889374 | -0.771957 | 13.6% | 1.000 mid_U8_n0875 | -0.876621 | register
+Hubbard/square_256_P_112_-4 | -2.715754 | -2.71575354 | -2.715754 |  |  |  | particle-hole: 1.000 U4_n1 | -2.715754 | do not register (no new certificate behind it)
+Hubbard/square_256_P_112_-8 | -4.082792 | -4.08277686 | -4.086802 |  |  |  | particle-hole: 1.000 mid_U8_n1 | -4.082777 | register
+Hubbard/square_256_P_112_4 | -1.160459 | -1.16045799 | -1.160754 | -1.241796 | -1.029162 | 12.8% | 1.000 mid_U4_n0875 | -1.160458 | register
+Hubbard/square_256_P_112_6 | -1.011508 | -1.01150715 | -1.017336 | -1.017326 | -0.865923 | 16.8% | 0.500 mid_U4_n0875 + 0.500 mid_U8_n0875 | -1.011508 | register
+Hubbard/square_256_P_112_8 | -0.862557 | -0.86255630 | -0.873907 | -0.873897 | -0.760115 | 13.5% | 1.000 mid_U8_n0875 | -0.862557 | register
+Hubbard/square_256_P_112_8_t12_-0.1 | -0.857349 | -0.85734828 | -0.870363 | -0.870353 | -0.744006 | 15.2% | 0.500 mid_U8_n0875 + 0.500 mid_U8_tm02_n0875 | -0.857349 | register
+Hubbard/square_256_P_112_8_t12_-0.2 | -0.852141 | -0.85214026 | -0.866818 | -0.866808 | -0.7466 | 14.1% | 1.000 mid_U8_tm02_n0875 | -0.852141 | register
+Hubbard/square_256_P_112_8_t12_-0.3 | -0.859693 | -0.85969163 | -0.899943 | -0.899933 | -0.743157 | 15.7% | 1.000 mid_U8_tm03_n0875 | -0.859692 | register
+Hubbard/square_256_P_113_8 | -0.848493 | -0.84849196 | -0.858431 | -0.858421 | -0.744552 | 14.0% | 1.000 mid_U8_n0875 | -0.848492 | register
+Hubbard/square_256_P_114_4 | -1.143336 | -1.14333534 | -1.143336 | -1.226914 | -1.008494 | 13.4% | 1.000 U4_n0875 | -1.143336 | do not register (no new certificate behind it)
+Hubbard/square_256_P_114_6 | -0.988882 | -0.98888148 | -0.99315 | -0.99314 | -0.840579 | 17.6% | 0.500 mid_U8_n0875 + 0.500 U4_n0875 | -0.988882 | register
+Hubbard/square_256_P_114_8 | -0.834429 | -0.83442762 | -0.842954 | -0.842944 | -0.730384 | 14.2% | 1.000 mid_U8_n0875 | -0.834428 | register
+Hubbard/square_256_P_115_8 | -0.820364 | -0.82036328 | -0.827478 | -0.827468 | -0.715837 | 14.6% | 1.000 mid_U8_n0875 | -0.820364 | register
+Hubbard/square_256_P_116_8 | -0.806300 | -0.80629894 | -0.812001 | -0.811991 | -0.701353 | 15.0% | 1.000 mid_U8_n0875 | -0.806299 | register
+Hubbard/square_256_P_117_8 | -0.792235 | -0.79223460 | -0.796524 | -0.796514 | -0.68678 | 15.4% | 1.000 mid_U8_n0875 | -0.792235 | register
+Hubbard/square_256_P_118_8 | -0.778171 | -0.77817026 | -0.781048 | -0.781038 | -0.672148 | 15.8% | 1.000 mid_U8_n0875 | -0.778171 | register
+Hubbard/square_256_P_120_8 | -0.750042 | -0.75004158 | -0.750095 | -0.750085 | -0.640529 | 17.1% | 1.000 mid_U8_n0875 | -0.750042 | register
+Hubbard/square_256_P_128_-4 | -2.965754 | -2.96575354 | -2.965754 |  |  |  | particle-hole: 1.000 U4_n1 | -2.965754 | do not register (no new certificate behind it)
+Hubbard/square_256_P_128_-8 | -4.582792 | -4.58277686 | -4.586802 |  |  |  | particle-hole: 1.000 mid_U8_n1 | -4.582777 | register
+Hubbard/square_256_P_128_2 | -1.288319 | -1.28831872 | -1.288319 | -1.353039 |  |  | 0.500 U4_n1 + 0.500 free | -1.288319 | do not register (no new certificate behind it)
+Hubbard/square_256_P_128_4 | -0.965754 | -0.96575354 | -0.965754 | -1.052047 |  |  | 1.000 U4_n1 | -0.965754 | do not register (no new certificate behind it)
+Hubbard/square_256_P_128_6 | -0.727498 | -0.72749673 | -0.734237 | -0.772629 |  |  | 1.000 mid_U6_n1 | -0.727497 | register
+Hubbard/square_256_P_128_8 | -0.582792 | -0.58277686 | -0.579513 | -0.579503 |  |  | 1.000 mid_U8_n1 | -0.582777 | do not register (valid, but there is a better floor)
+Hubbard/square_288_P_120_2 |  | -1.40317502 | -1.439714 | -1.439704 | -1.29563 | 8.3% | 0.500 mid_U4_n0875 + 0.500 free | -1.403176 | register
+Hubbard/square_288_P_120_4 |  | -1.20555855 | -1.278625 | -1.278615 | -1.0725600000000002 | 12.4% | 1.000 mid_U4_n0875 | -1.205559 | register
+Hubbard/square_288_P_120_6 |  | -1.07156233 | -1.117537 | -1.117527 | -0.91859 | 16.7% | 0.500 mid_U4_n0875 + 0.500 mid_U8_n0875 | -1.071563 | register
+Hubbard/square_36_O_16_8 | -0.837554 | -0.83755303 | -0.846393 | -0.846383 | -0.6573063 | 27.4% | 1.000 mid_U8_n0875 | -0.837554 | register
+Hubbard/square_36_O_17_8 | -0.737541 | -0.73753995 | -0.736338 | -0.736328 | -0.5599001 | 31.7% | 1.000 mid_U8_n0875 | -0.737540 | do not register (valid, but there is a better floor)
+Hubbard/square_36_PA_18_2 | -1.287903 | -1.28790226 | -1.287903 | -1.388893 |  |  | 1.000 U2_n1 | -1.287903 | do not register (no new certificate behind it)
+Hubbard/square_36_PA_18_4 | -0.965754 | -0.96575354 | -0.965754 | -1.05177 |  |  | 1.000 U4_n1 | -0.965754 | do not register (no new certificate behind it)
+Hubbard/square_36_PA_18_6 | -0.727498 | -0.72749673 | -0.734237 | -0.772629 |  |  | 1.000 mid_U6_n1 | -0.727497 | register
+Hubbard/square_36_PA_18_8 | -0.579604 | -0.57830632 | -0.579513 | -0.579503 |  |  | 1.000 mid_U8_n1 | -0.578307 | register
+Hubbard/square_36_P_12_4 |  |  |  |  |  |  |  |  | do not register (trial cell, not evaluated)
+Hubbard/square_36_P_18_2 | -1.260655 | -1.26065455 | -1.16301 | -1.311543 |  |  | 0.500 U4_n1 + 0.500 free | -1.260655 | do not register (no new certificate behind it)
+Hubbard/square_36_P_18_4 | -0.965754 | -0.96575354 | -0.884402 | -1.033605 |  |  | 1.000 U4_n1 | -0.965754 | do not register (no new certificate behind it)
+Hubbard/square_36_P_18_6 | -0.727498 | -0.72749673 | -0.691217 | -0.772629 |  |  | 1.000 mid_U6_n1 | -0.727497 | do not register (valid, but there is a better floor)
+Hubbard/square_36_P_18_8 | -0.579604 | -0.57830632 | -0.559494 | -0.579503 |  |  | 1.000 mid_U8_n1 | -0.578307 | do not register (valid, but there is a better floor)
+Hubbard/square_36_P_24_4 |  |  |  |  |  |  |  |  | do not register (trial cell, not evaluated)
+Hubbard/square_400_P_175_8_t12_-0.2 | -0.852141 | -0.85214026 | -0.866818 | -0.866808 | -0.74382 | 14.6% | 1.000 mid_U8_tm02_n0875 | -0.852141 | register
+Hubbard/square_50_P_21_8 |  | -0.92556454 | -0.943242 | -0.943232 | -0.823276 | 12.4% | 1.000 mid_U8_n0875 | -0.925565 | register
+Hubbard/square_576_P_252_8_t12_-0.2 | -0.852141 | -0.85214026 | -0.866818 | -0.866808 | -0.74585 | 14.3% | 1.000 mid_U8_tm02_n0875 | -0.852141 | register
+Hubbard/square_64_O_28_8 |  |  |  |  |  |  |  |  | do not register (trial cell, not evaluated)
+Hubbard/square_64_O_31_8 | -0.677997 | -0.67798203 | -0.688188 | -0.688178 | -0.53226028 | 27.4% | 1.000 mid_U8_n1 | -0.677983 | register
+Hubbard/square_64_PA_32_2 | -1.287903 | -1.28790226 | -1.287903 | -1.376476 |  |  | 1.000 U2_n1 | -1.287903 | do not register (no new certificate behind it)
+Hubbard/square_64_PA_32_4 | -0.965754 | -0.96575354 | -0.965754 | -1.05177 |  |  | 1.000 U4_n1 | -0.965754 | do not register (no new certificate behind it)
+Hubbard/square_64_PA_32_6 | -0.727498 | -0.72749673 | -0.734237 | -0.772629 |  |  | 1.000 mid_U6_n1 | -0.727497 | register
+Hubbard/square_64_PA_32_8 | -0.575783 | -0.57578258 | -0.579513 | -0.579503 |  |  | 1.000 mid_U8_n1 | -0.575783 | register
+Hubbard/square_64_PO_32_8 | -0.582792 | -0.58277686 | -0.579513 | -0.579503 | -0.500453125 | 16.4% | 1.000 mid_U8_n1 | -0.582777 | do not register (valid, but there is a better floor)
+Hubbard/square_64_P_14_4 | -1.199525 | -1.19952426 | -1.199525 | -1.327128 | -1.07147806 | 12.0% | 1.000 free | -1.199525 | do not register (no new certificate behind it)
+Hubbard/square_64_P_22_4 | -1.363411 | -1.36341052 | -1.369775 | -1.386262 | -1.18513552 | 15.0% | 1.000 mid_U4_n0875 | -1.363411 | register
+Hubbard/square_64_P_25_-4 | -2.528254 | -2.52825354 | -2.45346 |  |  |  | particle-hole: 1.000 U4_n1 | -2.528254 | do not register (no new certificate behind it)
+Hubbard/square_64_P_25_-8 | -3.707792 | -3.70777686 | -3.689092 |  |  |  | particle-hole: 1.000 mid_U8_n1 | -3.707777 | do not register (valid, but there is a better floor)
+Hubbard/square_64_P_25_4 | -1.261935 | -1.26193425 | -1.265264 | -1.320862 | -1.1311 | 11.6% | 1.000 mid_U4_n0875 | -1.261935 | register
+Hubbard/square_64_P_25_8 | -1.031329 | -1.03132838 | -0.987278 | -1.059616 | -0.916452 | 12.5% | 1.000 mid_U8_n0875 | -1.031329 | do not register (valid, but there is a better floor)
+Hubbard/square_64_P_28_-2 | -2.148931 | -2.14893016 | -2.054705 |  |  |  | particle-hole: 0.500 U4_n1 + 0.500 free | -2.148931 | do not register (no new certificate behind it)
+Hubbard/square_64_P_28_-4 | -2.715754 | -2.71575354 | -2.64096 |  |  |  | particle-hole: 1.000 U4_n1 | -2.715754 | do not register (no new certificate behind it)
+Hubbard/square_64_P_28_-8 | -4.082792 | -4.08277686 | -4.064092 |  |  |  | particle-hole: 1.000 mid_U8_n1 | -4.082777 | do not register (valid, but there is a better floor)
+Hubbard/square_64_P_28_4 | -1.160459 | -1.16045799 | -1.073706 | -1.228002 | -1.015872 | 14.2% | 1.000 mid_U4_n0875 | -1.160458 | do not register (valid, but there is a better floor)
+Hubbard/square_64_P_28_8 | -0.862557 | -0.86255630 | -0.803511 | -0.873897 | -0.755992 | 14.1% | 1.000 mid_U8_n0875 | -0.862557 | do not register (valid, but there is a better floor)
+Hubbard/square_64_P_28_8_t12_-0.2 | -0.852141 | -0.85214026 | -0.866818 | -0.866808 | -0.75058 | 13.5% | 1.000 mid_U8_tm02_n0875 | -0.852141 | register
+Hubbard/square_64_P_32_-4 | -2.965754 | -2.96575354 | -2.89096 |  |  |  | particle-hole: 1.000 U4_n1 | -2.965754 | do not register (no new certificate behind it)
+Hubbard/square_64_P_32_-8 | -4.582792 | -4.58277686 | -4.564092 |  |  |  | particle-hole: 1.000 mid_U8_n1 | -4.582777 | do not register (valid, but there is a better floor)
+Hubbard/square_64_P_32_2 | -1.273931 | -1.27393016 | -1.179705 | -1.331456 |  |  | 0.500 U4_n1 + 0.500 free | -1.273931 | do not register (no new certificate behind it)
+Hubbard/square_64_P_32_4 | -0.965754 | -0.96575354 | -0.89096 | -1.042455 |  |  | 1.000 U4_n1 | -0.965754 | do not register (no new certificate behind it)
+Hubbard/square_64_P_32_6 | -0.727498 | -0.72749673 | -0.695931 | -0.772629 |  |  | 1.000 mid_U6_n1 | -0.727497 | do not register (valid, but there is a better floor)
+Hubbard/square_64_P_32_8 | -0.582792 | -0.58277686 | -0.564092 | -0.579503 |  |  | 1.000 mid_U8_n1 | -0.582777 | do not register (valid, but there is a better floor)

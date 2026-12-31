@@ -1,0 +1,21 @@
+certs rs 10.0 basis 341 sc E/N*rs -0.752524 floor*rs -0.849826 ok; bcc E/N*rs -0.755651 floor*rs -0.849826 ok; fcc E/N*rs -0.756105 floor*rs -0.849826 ok; rect-3x3x2 E/N*rs -0.734661 floor*rs -0.849826 ok
+certs rs 15.0 basis 511 sc E/N*rs -0.764716 floor*rs -0.851170 ok
+certs rs 20.0 basis 511 sc E/N*rs -0.773722 floor*rs -0.851500 ok
+certs rs 30.0 basis 341 sc E/N*rs -0.786695 floor*rs -0.855198 ok; bcc E/N*rs -0.780299 floor*rs -0.855198 ok; fcc E/N*rs -0.781977 floor*rs -0.855198 ok; rect-3x3x2 E/N*rs -0.779196 floor*rs -0.855198 ok
+certs rs 40.0 basis 511 sc E/N*rs -0.795975 floor*rs -0.858720 ok
+certs rs 50.0 basis 511 sc E/N*rs -0.803149 floor*rs -0.861613 ok
+certs rs 60.0 basis 511 sc E/N*rs -0.808957 floor*rs -0.863848 ok
+certs rs 70.0 basis 511 sc E/N*rs -0.813805 floor*rs -0.865710 ok
+certs rs 80.0 basis 511 sc E/N*rs -0.817942 floor*rs -0.867270 ok
+certs rs 86.6 basis 511 sc E/N*rs -0.820365 floor*rs -0.868185 ok
+certs rs 90.0 basis 511 sc E/N*rs -0.821532 floor*rs -0.868655 ok
+certs rs 100.0 basis 341 sc E/N*rs -0.824686 floor*rs -0.869862 ok; bcc E/N*rs -0.803388 floor*rs -0.869862 ok; fcc E/N*rs -0.810748 floor*rs -0.869862 ok; rect-3x3x2 E/N*rs -0.821736 floor*rs -0.869862 ok
+certs rs 110.0 basis 511 sc E/N*rs -0.827489 floor*rs -0.870905 ok
+certs rs 125.0 basis 511 sc E/N*rs -0.831161 floor*rs -0.872342 ok
+certs rs 200.0 basis 511 sc E/N*rs -0.843639 floor*rs -0.877416 ok
+certs2d rs 10.0 basis 373 square E/N*rs -0.959960 floor*rs -1.046167 ok; triangular E/N*rs -0.952850 floor*rs -1.045853 ok
+certs2d rs 20.0 basis 373 square E/N*rs -0.992248 floor*rs -1.069876 ok; triangular E/N*rs -0.980093 floor*rs -1.069606 ok
+certs2d rs 30.0 basis 373 square E/N*rs -1.008860 floor*rs -1.082639 ok; triangular E/N*rs -0.993070 floor*rs -1.082356 ok
+certs2d rs 40.0 basis 373 square E/N*rs -1.019667 floor*rs -1.073833 ok; triangular E/N*rs -1.001109 floor*rs -1.073661 ok
+certs2d rs 50.0 basis 373 square E/N*rs -1.027468 floor*rs -1.087999 ok; triangular E/N*rs -1.006749 floor*rs -1.087757 ok
+certs2d rs 75.0 basis 373 square E/N*rs -1.040247 floor*rs -1.083736 ok; triangular E/N*rs -1.015823 floor*rs -1.083576 ok

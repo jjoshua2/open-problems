@@ -1,0 +1,5 @@
+l8_more mk(nn(5),q1=has(SQ,L4,T4,Z4)) moments 217999 102273 eqs 54 blocks [202, 41, 33, 37] setup 59s
+   700     194s energy -0.5071578 dual -0.5064715 floor -0.5128644 step 6.88e-03 primal 3.7e-05 dual 3.2e-05 rho 1.0e-03 rejected 0
+proof l8_more -0.5067135723017057 {'value': np.float64(-0.506546069621557), 'mismatch': np.float64(0.00016732841710187797), 'positivity': np.float64(1.927986464230589e-09), 'rounding': np.float64(4.999705473259673e-09)}
+l8_more	J2=1/2 L=8	mk(nn(5),q1=has(SQ,L4,T4,Z4))	moments 217999>102273	eqs 54	blocks [202, 41, 33, 37]	floor -0.506713	proved -0.506714	dual -0.506471	primal -0.507158	0.277 s/step	setup 59s	total 322s	0.94 GB
+finished

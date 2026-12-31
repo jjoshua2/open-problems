@@ -1,0 +1,12 @@
+keys 218818 width 10 0.08449268341064453
+166826 entry classes, 95364 linked, 62 equalities linked
+218818 moments reduced to 6278 (787 combinations), 39 equalities; 211 more entries are free
+setup 12.601644277572632 [187, 25, 18, 22] 187 298 1.175841 vars 6277 lu 562805
+   100      40s energy -0.4339670 dual -0.2804797 floor -5.1187172 step 2.35e-01 primal 2.3e-03 least -1.2e-02 rho 2.0e-02 rejected 0
+   150      64s energy -0.4915088 dual -0.3276437 floor -4.5516712 step 1.94e-01 primal 1.6e-03 least -1.3e-02 rho 2.0e-02 rejected 0
+   100      51s energy -0.6446090 dual -0.5331342 floor -2.0110152 step 3.06e-01 primal 1.4e-03 least -9.5e-03 rho 6.0e-03 rejected 0
+   200     106s energy -0.6644614 dual -0.6259244 floor -1.5531686 step 1.36e-01 primal 5.6e-04 least -5.4e-03 rho 6.0e-03 rejected 0
+   250     133s energy -0.6677308 dual -0.6373640 floor -1.4795124 step 1.07e-01 primal 4.3e-04 least -4.0e-03 rho 6.0e-03 rejected 0
+   100      51s energy -0.6760406 dual -0.6717470 floor -1.0894881 step 1.21e-01 primal 4.5e-04 least -1.5e-03 rho 2.0e-03 rejected 0
+   200     101s energy -0.6766550 dual -0.6680187 floor -0.9822830 step 8.12e-02 primal 2.9e-04 least -1.1e-03 rho 2.0e-03 rejected 0
+   300     186s energy -0.6773413 dual -0.6732145 floor -0.9063523 step 6.38e-02 primal 2.3e-04 least -9.3e-04 rho 2.0e-03 rejected 0

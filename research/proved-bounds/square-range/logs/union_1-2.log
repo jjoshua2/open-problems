@@ -1,0 +1,9 @@
+1/2 setup 52 s
+    25      73s energy -0.4985488 dual -0.4995302 floor -0.7321965 step 5.63e-01 primal 2.9e-03 least -2.7e-03 rho 7.0e-04 rejected 0
+    50     229s energy -0.5145977 dual -0.5014214 floor -0.6345780 step 2.84e-01 primal 1.4e-03 least -1.4e-03 rho 7.0e-04 rejected 0
+    75     381s energy -0.5101431 dual -0.5061884 floor -0.5623037 step 1.33e-01 primal 6.4e-04 least -3.8e-04 rho 7.0e-04 rejected 0
+   100     444s energy -0.5105180 dual -0.5076355 floor -0.5514153 step 8.45e-02 primal 4.1e-04 least -4.3e-05 rho 7.0e-04 rejected 0
+   125     630s energy -0.5093980 dual -0.5078291 floor -0.5372898 step 5.95e-02 primal 2.9e-04 least -2.5e-05 rho 7.0e-04 rejected 0
+   140     679s energy -0.5096801 dual -0.5076388 floor -0.5346825 step 4.98e-02 primal 2.4e-04 least -2.0e-05 rho 7.0e-04 rejected 0
+    25      59s energy -0.5096650 dual -0.5078931 floor -0.5283118 step 8.41e-02 primal 4.0e-04 least -1.0e-05 rho 2.0e-04 rejected 0
+    50     120s energy -0.5095771 dual -0.5078174 floor -0.5258958 step 7.07e-02 primal 3.4e-04 least -8.1e-06 rho 2.0e-04 rejected 0

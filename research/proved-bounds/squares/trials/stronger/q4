@@ -1,0 +1,4 @@
+b_E0|dict(spec=base(5)+E0())
+b_E0far|dict(spec=base(5)+E0(A,2))
+b_E0q|dict(spec=base(5)+E0(A,2,2))
+b_no2|dict(spec=base(5)[:2]+E0(A,2))
