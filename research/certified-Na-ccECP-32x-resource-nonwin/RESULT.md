@@ -1,0 +1,5 @@
+# Na scalar ccECP 32x resource NONWIN, independently audited
+
+Independently audited resource-only NONWIN. Old parent checks all passed including original 3100 and 6200 meshes; every frozen 4096-cell prefix and pivot reproduced. Conservative fresh forecast 555.239375s exceeded fixed <540s, so stopped before full physical grid/candidate. Evidence bytes cap satisfied. No precision/secondary outcome, physical impossibility or new upper/lower claimed; strongest existing interval [-0.186206271,-0.186205915031] Ha unchanged. One independent prospective resource-only retry justified for fixed same scientific design with hard 900s, strict forecast<840s, internal guard890s, all other gates/limits unchanged; no further fallback.
+
+[Author](AUTHOR_RESULT.md), [independent](INDEPENDENT_AUDIT.md), [pilot](PILOT.json). Full archive SHA256 c81506d5ce99733d172a3211d5f937ca37c7db6555b7a2fbe79b40b838486b89; author FINAL 7ecac57b9f375c7a7500b6529d3a7ed228793cf142129e4a31147b298824dbc0; independent FINAL 051dc8430e11e6514f508e9efc13b78d7952fb844c24f0cfe075fc25fb033a8b. No new registry endpoints.

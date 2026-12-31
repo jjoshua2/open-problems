@@ -1,0 +1,33 @@
+{
+  "n": 4096,
+  "cell": {
+    "file": "PILOT_CELLS.bin",
+    "sha256": "d891c4723dcbe733bcc3c4db85c326d32f63cbfcbd7ff3aa8f5a081a358f3f44",
+    "bytes": 753664,
+    "count": 4096,
+    "bytesPer": 184
+  },
+  "pivots": {
+    "file": "PILOT_PIVOTS.bin",
+    "sha256": "ba494b86c39b42ddda9b156c0f313fcf9e12a7e06f9c2a66464bd3d3dd0efd08",
+    "bytes": 65536,
+    "count": 4096,
+    "bytesPer": 16
+  },
+  "timing": {
+    "potentialPackWrite": 2.016,
+    "thresholdPackWrite": 0.12,
+    "twelveIterations": 0.077,
+    "upper": 0.024
+  },
+  "forecast": 555.239375,
+  "bytes": 50532360,
+  "resource": {
+    "elapsed": 15.187,
+    "availableKiB": 8041880,
+    "rss": 138047488,
+    "maxRSS": 138047488,
+    "diskBytes": 15301103616
+  },
+  "pass": false
+}
