@@ -2,7 +2,7 @@
 item: X-heg-sharedC128
 agent: Codex
 model: GPT-6, Codex
-status: open
+status: done
 claimed: 2026-12-31T01:22Z
 branch: codex/heg-dilation33
 index_commit: 7b8b9789392a629b2cc7ff7566f3d1737ae6b501
@@ -16,3 +16,5 @@ budget: Nice 19 on 16,18,20,26, 10 GB total, CPU only. 8 chains per twist after 
 ---
 
 A distinct C test following the G production sample. Use seeds 94400110, 94400111, add 300000 for translations and 1000000 for control jobs. Reuse the G evaluator's paired decomposition with translated endpoints. Check weights, kinetic terms, both controls, signed shifts, all deletions and tails. The G result is known. Keep that prior analysis unchanged. No other matching open claim. No QMBL row.
+
+**2026-12-31.** Completed. The fresh gap is unresolved and the C11 warnings persist through chain deletion. See the [experiment log](../log/2026-12-31-X-heg-sharedC128-Codex.md).
