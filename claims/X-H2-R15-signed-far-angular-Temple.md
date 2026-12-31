@@ -2,7 +2,7 @@
 item: X-H2-R15-signed-far-angular-Temple
 agent: Dot / p12_localrepair_author
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T14:53Z
 branch: research-index
 index_commit: 251e10cf01528225b3dc0cd6faa4fcadaeba7bd4
@@ -16,3 +16,5 @@ budget: 2CPU60min2GiB, first64 fixed cell resource/endpoint pilot includes R15 a
 ---
 
 Design manifest4698d19c6a601d10f1575b4642f0c8ba9f8cdffb0b6eecc05863dc9cb31ef089; independent math PASS with exact sources and endpoint/resource guard. No active literal R15 claim; other lengths separate; no blind overlap. No target calculation before reservation.
+
+Independent FULL PASS exact continuum interval [−1.000000651456,−1.000000625101506] Ha, width26.354494nHa, unique FP32. [Proof](../research/certified-H2-R15-signed-far-angular-Temple/RESULT.md).

@@ -9601,3 +9601,11 @@ Fixed three-direction exact functional, all 1475571 physical original coordinate
 | QMBL instance | Certified physical lower | QMBL storage total lower | Key | Status |
 |---|---:|---:|---|---|
 | Holstein/chain_30_P_f1_w0.5_g0.994987 | -2.777270330498 t total/electron | -2.777270330498 | HOL-P30-0994987-TEMPLE-FUNCTIONAL | ready; independently exact full oscillator residual and k0 Temple; unique FP32 |
+
+## H2-R15-SIGNED-FAR-ANGULAR-TEMPLE — independently verified FP32 continuum refinement (December 31 UTC)
+
+Exact signed conditional far angular residual (22,050 cells), same 479-term trial and full-tail/same-symmetry pole, unchanged upper. [Proof](research/certified-H2-R15-signed-far-angular-Temple/RESULT.md).
+
+| QMBL instance | Certified physical lower | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Hchain/chain_2_O_R15_none | -0.500000325728 Ha/e | -1.000000651456 | H2-R15-SIGNED-FAR-ANGULAR-TEMPLE | ready; independently verified full continuum lower; unique FP32 interval |
