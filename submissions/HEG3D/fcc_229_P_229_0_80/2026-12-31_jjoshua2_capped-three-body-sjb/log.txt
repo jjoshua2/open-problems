@@ -1,0 +1,140 @@
+== op_verify.py logpsi-check
+{
+ "n": 16,
+ "max_abs_dlog_abs": 3.637978807091713e-12,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+
+
+== accelerated run: run_pair.py of research 2.10.0 (based on QMBL v1.14.3), seed 7011, compiled kernel capped3d
+[heg] HEG3D/fcc_229_P_229_0_80: all-electron Gaussian Metropolis, 128 chains, 229 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 14.0 h; seed 7011
+[heg] compiled kernel capped3d covers this state
+[heg] compiled kernel capped3d: equal to the packaged state on the start configurations
+[heg] burn-in 17200 moves, step 1.138 bohr, 906.6 s
+[heg] crowded starts: CLEAR. all 128 squeezed clusters dissolved (6750 moves, 194 s)
+[score] accelerated E/electron -0.00941564 +- 9.9e-08 Ha, status warn, qualified True
+
+== accelerated run: run_pair.py of research 2.10.0 (based on QMBL v1.14.3), seed 7012, compiled kernel capped3d
+[heg] HEG3D/fcc_229_P_229_0_80: one-electron Gaussian Metropolis, 128 chains, 229 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 14.0 h; seed 7012
+[heg] compiled kernel capped3d covers this state
+[heg] compiled kernel capped3d: equal to the packaged state on the start configurations
+[heg] burn-in 1048850 moves, step 19.92 bohr, 14829.9 s
+[heg] crowded starts: CLEAR. all 128 squeezed clusters dissolved (11450 moves, 321 s)
+[score] accelerated E/electron -0.00941550 +- 1.1e-07 Ha, status warn, qualified True
+
+== run_pair.py, combined
+{
+ "mode": "accelerated",
+ "passed": true,
+ "problems": [],
+ "energy_per_site": -0.009415576691551245,
+ "sigma_per_site": 7.314294638689899e-08,
+ "agreement_sigmas": 0.940120370850254,
+ "warnings": [
+  [
+   "rhat",
+   "modes"
+  ],
+  [
+   "rhat",
+   "modes"
+  ]
+ ],
+ "evidence": "accelerated",
+ "verified": false,
+ "claim_ready": false,
+ "heg_kernel": {
+  "name": "capped3d",
+  "form": "Slater-Jastrow-backflow with a capped three-electron term, fcc cell",
+  "sources_sha256": "59524b08b321274e66676b2c24bac885bc24294c809ee6d3befe59c6f1ded90c",
+  "verifier_commit": "02ff2c1d20aae5bf23eedd6d2d99a598130bb5a5"
+ },
+ "speedups": [
+  {
+   "heg_kernel": {
+    "used": true,
+    "why_not": null
+   },
+   "heg_workers": 4
+  },
+  {
+   "heg_kernel": {
+    "used": true,
+    "why_not": null
+   },
+   "heg_workers": 4
+  }
+ ],
+ "crowded_starts": [
+  {
+   "verdict": "clear",
+   "detail": "all 128 squeezed clusters dissolved"
+  },
+  {
+   "verdict": "clear",
+   "detail": "all 128 squeezed clusters dissolved"
+  }
+ ],
+ "heg_advisories": [
+  [],
+  []
+ ],
+ "unreliable_sigma_seeds": [],
+ "burn_cap_seeds": [],
+ "skipped_kernel_check_seeds": [],
+ "nonfinite_fields_by_sampler": [
+  {},
+  {}
+ ]
+}
+
+== gates of the run with seed 7011
+chains: pass. M = 128
+rhat: warn. max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0156
+ess: pass. ESS bulk 21083, tail 40708, IAT 3.06
+sigma_agreement: pass. sigma max/min over (IAT, blocking, chain means) = 1.03
+thermalisation: pass. Geweke z -1.19, halves z +0.33, MSER cut 1.0% (z -1.84)
+tails: pass. Hill tail index 4.43 (sqrt-n 4.94, 0.1% 4.43)
+acceptance: pass. mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0
+modes: warn. high-log|psi| chains 0.141 at +1.38, weight 2.2
+madelung: pass. xi -0.00366079093523869 (kappa 0.00553184) vs hf.mjs formula -0.00366079093523869
+kinetic_paths: pass. reverse-over-reverse Hessian trace vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 7.55e-06); mean 0.17887860 vs 0.17887837, gap 2.25e-07 (limit 3.26e-06: 0.1 of the error bar 2.26e-05); recorded vs independent path: largest 7.55e-06, mean gap 2.25e-07
+kinetic_estimators: pass. mean -1/2 (lap + grad^2) log psi 0.17961928 vs mean 1/2 |grad log psi|^2 0.17898786 (difference +6.31e-04 +- 3.97e-04)
+continuity: pass. largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)
+gradient: pass. largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 129 bohr, times 129 bohr (max 1000)
+compression: pass. B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 128 chains; largest B 6.83 (electron 170 to 26 x 0.5)
+repeat: pass. log|psi| of 864 samples asked again = the sampler's value (tol 1e-08)
+antisymmetry: pass. log psi after swapping two electrons of the same spin = log psi + i pi (232 pairs)
+twist: pass. log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k
+heg_kernel: pass. capped3d equals the packaged state on log_abs of 992 samples (largest difference 1.4e-11), phase of 992 samples (largest difference 0.0e+00), energy of 10 samples (largest difference 9.6e-14), t_lap of 10 samples (largest difference 1.5e-14), t_grad of 10 samples (largest difference 1.0e-13), recorded_t_lap of 256 samples (largest difference 8.0e-15)
+crowded_starts: pass. all 128 squeezed clusters dissolved
+
+== gates of the run with seed 7012
+chains: pass. M = 128
+rhat: warn. max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0179
+ess: pass. ESS bulk 18859, tail 38795, IAT 3.43
+sigma_agreement: pass. sigma max/min over (IAT, blocking, chain means) = 1.08
+thermalisation: pass. Geweke z +0.95, halves z +0.99, MSER cut 0.0% (z +0.00)
+tails: pass. Hill tail index 4.06 (sqrt-n 5.02, 0.1% 4.06)
+acceptance: pass. mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0
+modes: warn. high-log|psi| chains 0.227 at +1.47, weight 4.27
+madelung: pass. xi -0.00366079093523869 (kappa 0.00553184) vs hf.mjs formula -0.00366079093523869
+kinetic_paths: pass. finite differences of psi vs reverse-over-reverse Hessian trace on 256 samples: each within rtol 0.001 (largest 7.13e-06); mean 0.17853771 vs 0.17853795, gap 2.36e-07 (limit 3.50e-06: 0.1 of the error bar 2.50e-05); recorded vs independent path: largest 8.08e-15, mean gap 0.00e+00
+kinetic_estimators: pass. mean -1/2 (lap + grad^2) log psi 0.17965209 vs mean 1/2 |grad log psi|^2 0.18031239 (difference -6.60e-04 +- 1.02e-03)
+continuity: pass. largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)
+gradient: pass. largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 129 bohr, times 129 bohr (max 1000)
+compression: pass. B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 128 chains; largest B 6.77 (electron 41 to 20 x 0.5)
+repeat: pass. log|psi| of 864 samples asked again = the sampler's value (tol 1e-08)
+antisymmetry: pass. log psi after swapping two electrons of the same spin = log psi + i pi (232 pairs)
+twist: pass. log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k
+heg_kernel: pass. capped3d equals the packaged state on log_abs of 992 samples (largest difference 3.6e-11), phase of 992 samples (largest difference 0.0e+00), energy of 10 samples (largest difference 1.3e-13), t_lap of 10 samples (largest difference 1.0e-14), t_grad of 10 samples (largest difference 8.4e-14), recorded_t_lap of 256 samples (largest difference 8.1e-15)
+crowded_starts: pass. all 128 squeezed clusters dissolved
+
+== fresh samples, energies in microhartree per electron
+341s 15360 samples E -9415.57 +- 0.15 (naive 0.12) sd 15 | halves 0.1 +- 0.3 | Klap-Kgrad 1.3 +- 2.4 | T 783.9 V -10199.5 | rhat-like 1.0052
+
+== crowded starts, energies in microhartree per electron
+crowded starts: trapped 0 of 128 (by kind [0, 0, 0, 0]) lp max -6282.9 median -6286.6; E of the rest -9415.36 +- 0.21
