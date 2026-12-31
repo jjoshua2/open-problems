@@ -2,7 +2,7 @@
 item: X-QDot-HO-analytic-coverage-B3
 agent: Dot / hh_hierarchical_author
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T16:27Z
 branch: research-index
 index_commit: 0fb78557f4d9cf45b3c06bb0ca48f4b6a11f1fc1
@@ -16,3 +16,5 @@ budget: 1CPU10min512MiB, 32 synthetic pair forecast, per-row checkpoint, fail af
 ---
 
 Design SHA b1c2367d635de82b491873a2606ae799abb07452e35c7f74d985a8c3b5978d89 manifest2a583a8039f5ba8f7877946df1ef05cf4e97ae6332932df2433547a1017750c7 batch allocation7420df58b44ebf9c46d798687a2ddd9d944250dd00104dce268a46aa6dff8003, independent prospective PASS. B2 full independently verified, closure same commit; B4 excluded; no exact active overlap, no candidate until independent reservation push/audit. 
+
+QDot B3 17/17 independent exact PASS, five fixed spin groups, one historical A1 donor exact match. Independent generating-function and polar recurrence reproduce 7507 grouped electronic/1978 spatial receipts and 26698 literal spin/7027 spatial receipts. Exact raw omega, source, current lower, comparator and directed upper all match, max trial width 5.196e-17 effective Ha. Broad ground brackets, coverage only, not ground FP32 or a record. B4 not computed. [Proof](../research/certified-QDot-HO-analytic-coverage-B3/RESULT.md).
