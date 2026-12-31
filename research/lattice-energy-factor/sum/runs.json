@@ -1,0 +1,157 @@
+{
+ "52854223646": {
+  "what": "pyrochlore 256 and 432, eight images",
+  "cells": {
+   "v256asis": {
+    "sites": 256,
+    "system": "pyrochlore 256",
+    "files": "256_asis_*.npz",
+    "forecast": "-0.4901(6)",
+    "cards": null
+   },
+   "v256fitted": {
+    "sites": 256,
+    "system": "pyrochlore 256",
+    "files": "256_fitted_*.npz",
+    "forecast": "in its prepare file",
+    "cards": null
+   },
+   "v432": {
+    "sites": 432,
+    "system": "pyrochlore 432",
+    "files": "432_asis_*.npz",
+    "forecast": "-0.4897(4)",
+    "cards": null
+   },
+   "v432fitted": {
+    "sites": 432,
+    "system": "pyrochlore 432",
+    "files": "432_fitted_*.npz",
+    "forecast": "in its prepare file",
+    "cards": null
+   }
+  }
+ },
+ "52856003782": {
+  "what": "four near copies",
+  "cells": {
+   "s96": {
+    "sites": 96,
+    "system": "shuriken 96",
+    "files": "96_s96_*.npz",
+    "forecast": "-0.44038(9)",
+    "cards": "52856003749/score_*/*.json"
+   },
+   "v192": {
+    "sites": 192,
+    "system": "pyrochlore 192",
+    "files": "192_v192_*.npz",
+    "forecast": "-0.49737(17)",
+    "cards": "52867224335/score2_pyrochlore-2x4x6_192/*.json"
+   },
+   "s216": {
+    "sites": 216,
+    "system": "shuriken 216",
+    "files": "216_s216_*.npz",
+    "forecast": "-0.43978(8)",
+    "cards": "52867224335/score2_shuriken_216/*.json"
+   },
+   "s384": {
+    "sites": 384,
+    "system": "shuriken 384",
+    "files": "384_s384_*.npz",
+    "forecast": "-0.43963(10)",
+    "cards": null
+   }
+  }
+ },
+ "52856003749": {
+  "what": "verifier, both samplers, shuriken 96, four copies",
+  "cells": {}
+ },
+ "52859122682": {
+  "what": "Shastry-Sutherland 16x16, pyrochlore 256 at t = 0.38",
+  "cells": {
+   "ss16": {
+    "sites": 256,
+    "system": "Shastry-Sutherland 16x16",
+    "files": "256_ss16_*.npz",
+    "forecast": "-0.38685(9)",
+    "cards": "52867224335/score2_ss-16x16-0.7_256/*.json"
+   },
+   "v256b": {
+    "sites": 256,
+    "system": "pyrochlore 256",
+    "files": "256_v256b_*.npz",
+    "forecast": "-0.4911(3)",
+    "cards": null
+   }
+  }
+ },
+ "52859811380": {
+  "what": "shuriken 96, all 32 images",
+  "cells": {
+   "s96all": {
+    "sites": 96,
+    "system": "shuriken 96",
+    "files": "96_s96all_*.npz",
+    "forecast": "-0.44053(8)",
+    "cards": "52859811380/score_2/*.json"
+   }
+  }
+ },
+ "52862711255": {
+  "what": "shuriken 96, all 32 images, refitted",
+  "cells": {
+   "s96fit": {
+    "sites": 96,
+    "system": "shuriken 96",
+    "files": "96_s96fit_*.npz",
+    "forecast": "-0.44049(6)",
+    "cards": "52862711255/score_2/*.json"
+   }
+  }
+ },
+ "52861085120": {
+  "what": "long refits, then sampling",
+  "cells": {
+   "s96allfitted": {
+    "sites": 96,
+    "system": "shuriken 96",
+    "files": "96_s96all_fitted_*.npz",
+    "forecast": "in its prepare file",
+    "cards": null
+   },
+   "v192fitted": {
+    "sites": 192,
+    "system": "pyrochlore 192",
+    "files": "96_v192_fitted_*.npz",
+    "forecast": "in its prepare file",
+    "cards": null
+   },
+   "s216fitted": {
+    "sites": 216,
+    "system": "shuriken 216",
+    "files": "96_s216_fitted_*.npz",
+    "forecast": "in its prepare file",
+    "cards": null
+   }
+  }
+ },
+ "52867224329": {
+  "what": "Shastry-Sutherland 12x12, eight images",
+  "cells": {
+   "ss12": {
+    "sites": 144,
+    "system": "Shastry-Sutherland 12x12",
+    "files": "144_ss12_*.npz",
+    "forecast": "-0.38687(19)",
+    "cards": "52867224335/score2_ss-12x12-0.7_144/*.json"
+   }
+  }
+ },
+ "52867224335": {
+  "what": "verifier, second sampler, four cells",
+  "cells": {}
+ }
+}

@@ -13,9 +13,35 @@ Amplitudes fitted for the sum should lower both by another 0.0002 to 0.0005. At 
 
 Plan: `.github/workflows/pyrochlore-sum-sampling.yml` runs on GitHub's machines. Four `prepare` jobs take the old state (`asis`) or fit it for the sum (`fitted`), tune t and write a forecast from samples. Twelve `sample` jobs then measure the frozen states with new seeds, 32 chains each, half from random starts. Rule: leave out the first quarter of each run. The kind (`asis` or `fitted`) is chosen per cell by the forecast from the `prepare` jobs, not by the sampled energy. A fitted state whose plain sum came out higher than the old one is dropped.
 
+## Why it helps
+
+`images.py` samples one image and measures, for every other image g, the overlap o = <psi|g psi>/<psi|psi> and the energy between them, E_g = <psi|H g|psi>/<psi|g psi>. The plain sum has the energy sum o_g E_g / sum o_g.
+
+| Cell | Overlaps | N (E - E_g) / -ln o | Plain sum below one image, per site |
+|---|---|---:|---:|
+| shuriken 96 | 0.97, 0.81, 0.81 | 1.9, 1.4, 1.4 | 0.00160(3) |
+| shuriken 216 | 0.90, 0.76, 0.75 | 1.2, 1.1, 1.1 | 0.00080(5) |
+| shuriken 384 | 0.80, 0.59, 0.58 | 1.7, 1.4, 1.2 | 0.00097(10) |
+| pyrochlore 96 | 0.89 | 2.6 | 0.00149(10) |
+| pyrochlore 192 | 0.90, 0.82, 0.80 | 2.6, 2.7, 2.6 | 0.00174(7) |
+| pyrochlore 256 | 0.95 to 0.72 | 4.4 to 2.9 | 0.00198(14) |
+| pyrochlore 432 | 0.83 to 0.55 | 4.8 to 3.4 | 0.00272(20) |
+| Shastry-Sutherland 16x16, J = 0.7 | 0.96 to 0.89 | 2.7 to 3.7 | 0.00091(5) |
+| Shastry-Sutherland 12x12, J = 0.7 | 0.97, 0.92, 0.92 / 0.87 to 0.81 | 3.0, 2.3, 2.2 / 0.5 to 1.0 | 0.00090(5) |
+
+**The rule:** within a cell, the energy between two images falls nearly in proportion to -ln of their overlap. Independent excitations of energy w give exactly that: two coherent states with the same number of quanta have E - E_g = -w ln o. So the images differ by a cloud of excitations, and the constant is their mean energy in units of J: 1.1 to 1.9 on shuriken, 2.6 on pyrochlore 96 and 192. The 12x12 Shastry-Sutherland state breaks its symmetry in two ways, one with excitations of 2 to 3 J and one with 0.5 to 1 J.
+
+**With the factor** (`after.py`, images corrected one by one): -ln o shrinks to 0.33 to 0.47 of its value on shuriken, 0.32 to 0.38 on Shastry-Sutherland 16x16 and 0.19 to 0.29 on pyrochlore 192. The factor is a step of imaginary time and damps costly excitations most. What it leaves of the asymmetry, the sum removes. The 12x12 Shastry-Sutherland cell shows it best: images that differ by excitations of 2 to 3 J shrink to 0.19 to 0.24, those of 0.5 to 1 J only to 0.55 to 0.74. Predicted gains with the factor: 0.00029(6) at shuriken 96, 0.00039(9) at shuriken 216, 0.0008(3) at Shastry-Sutherland 16x16, 0.0005(1) at 12x12 and 0.0007(3) at pyrochlore 192. Shuriken 96 was sampled at about 0.0003 below one image.
+
+**Use:** `images.py` takes seconds to minutes and tells beforehand whether a state is worth summing. Shastry-Sutherland states at J = 0.8 (10x10 and 12x12) overlap by 0.97 to 0.99 with all their images, and the plain sum gains 0.0003. That can't close their gap of 0.002 to the listed values. Crystal patterns placed elsewhere overlap by 0.02 or less at 96 sites and 0.001 or less from 144 on, so only near copies matter there.
+
+**12x12 at J = 0.7 (`ss12`), eight images, half of them turned:** the pair state is from branch `hubbard-x-shastry-sutherland-cpu-route-20261225` of another agent of this account (`runs/ss12_07_second_s1.npz`). Alone with its factor it gave -0.386003(82) there. Forecast for the sum, written 2026-12-31 00:00 UTC: -0.38687(19). Direct run here: -0.38663(8). The listed value is -0.383594(18).
+
 ## Collect
 
-The runs need no attention. When they are done:
+**In one step:** `python finish_all.py <folder> <checkout of upstream main on a new branch>` downloads every run in `runs.json`, prints the energies and writes one submission folder per system. It can be run again as more jobs finish. Then validate, look for rivals, and commit each folder on its own branch.
+
+By hand, when the runs are done:
 
 1. `gh api repos/jjoshua2/open-problems/actions/workflows/pyrochlore-sum-sampling.yml/runs` gives the run, and `actions/runs/<id>/artifacts` its files (kept 90 days): `prepare_<sites>_<kind>` holds the state (`.npz`), numbers and forecast (`.json`) and logs, `sample_<sites>_<kind>_<seed>` the samples.
 2. `python collect.py <folder with the unpacked files>` gives the energies.
@@ -32,6 +58,8 @@ All runs of 2026-12-30, none needs attention:
 | 52859811380 | `s96all`, sampling and the verifier's second sampler | `copies_s96all_<seed>`, `score_2` |
 | 52862711255 | `s96fit`, the same | `copies_s96fit_<seed>`, `score_2` |
 | 52861085120 | long refits of `s96all`, `v192`, `s216`, then sampling | `prepare_<cell>_fitted`, `sample_<cell>_fitted_<seed>` |
+| 52867224329 | `ss12`, Shastry-Sutherland 12x12 | `copies_ss12_<seed>` |
+| 52867224335 | verifier's second sampler: `ss12`, `ss16`, `v192`, `s216` | `score2_<name>` |
 
 One entry per cell: take the state with the lowest sampled energy, and on a tie the one with the lower variance or with verifier runs. For a refitted state from a job, copy its `.npz` and `.json` to `states/` and run `check.sh` first.
 
