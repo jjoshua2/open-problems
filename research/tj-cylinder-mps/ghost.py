@@ -55,7 +55,7 @@ for i, j, kind, c in pairs:
         for p, q in ((i, j), (j, i)): b.add_term('(C+D)0', [p, q], r2*c)
     else: b.add_term('((C+D)2+(C+D)2)0', [i, i, j, j], s3*c); b.add_term('((C+D)0+(C+D)0)0', [i, i, j, j], -c/2)
 mpo = d.get_mpo(b.finalize(adjust_order=True), algo_type=None, iprint=0); im = d.get_identity_mpo(); en = lambda: d.expectation(ket, mpo, ket)/d.expectation(ket, im, ket)
-D = ket.info.get_max_bond_dimension(); print('start', en() if not st['part'] else '', 'largest bond', D, 'center', ket.center, 'dot', ket.dot, flush=True)
+D = int(os.environ.get('GROW', '0')) or ket.info.get_max_bond_dimension(); NG = int(os.environ.get('NGROW', '1')) if 'GROW' in os.environ else 0; print('start', en() if not st['part'] else '', 'largest bond', D, 'center', ket.center, 'dot', ket.dot, flush=True)
 
 
 def export():
@@ -81,15 +81,28 @@ def put(to, frm):
     os.rename(t, f'{to}/ck'); json.dump(st, open(f'{to}/seg.n', 'w')); os.replace(f'{to}/seg.n', f'{to}/seg.json')
 
 
+def tarup():        # the last save as archives of about 100 MB in the project files, always under the same names; unpack all into OUTDIR to go on
+    import tarfile
+    os.makedirs(dur, exist_ok=True); fs = sorted(os.listdir(f'{out}/ck')); part, size, k = [], 0, 0
+    for f in fs+[None]:
+        if f is None or size > 1e8:
+            try:
+                with tarfile.open(f'{dur}/ck.{k:02d}.tar', 'w') as t: [t.add(f'{out}/ck/{g}', f'ck/{g}') for g in part]; t.add(f'{out}/seg.json', 'seg.json')
+            except OSError as e: print('   copy to the project files failed:', e, flush=True)
+            part, size, k = [], 0, k+1
+        if f: part.append(f); size += os.path.getsize(f'{out}/ck/{f}')
+    json.dump(dict(archives=k, **st), open(f'{dur}/seg.json', 'w'))
+
+
 def save():
     global last
-    ket.save_data(); ket.info.save_data(f'{scr}/G-mps_info.bin'); put(out, scr); last = time.time(); dur and put(dur, f'{out}/ck'); print(f'   saved at center {ket.center}', flush=True)
+    ket.save_data(); ket.info.save_data(f'{scr}/G-mps_info.bin'); put(out, scr); last = time.time(); dur and tarup(); print(f'   saved at center {ket.center}', flush=True)
 
 
 M = N+1; piece = int(os.environ.get('PIECE', '6')); last = time.time(); every = float(os.environ.get('EVERY', '300'))
 for s in range(st['done'], ns):
     t = time.time(); fw = st['part']['fw'] if st['part'] else ket.center == 0; e = st['part']['e'] if st['part'] else []
-    d.dmrg(mpo, ket, n_sweeps=-1, bond_dims=[D], noises=[0], thrds=[1e-7], tol=0, iprint=0); G = d._dmrg; G.me.init_environments(False); print(f'one-site sweep {s+1} environments {time.time()-t:.0f}s', flush=True)
+    d.dmrg(mpo, ket, n_sweeps=-1, bond_dims=[D], noises=[1e-4 if s < NG else 0], thrds=[1e-6 if s < NG else 1e-7], tol=0, iprint=0); G = d._dmrg; G.me.init_environments(False); print(f'one-site sweep {s+1} environments {time.time()-t:.0f}s', flush=True)
     while True:
         c = ket.center
         if fw: G.sweep_end_site = M if c+piece+1 > M-2 else c+piece

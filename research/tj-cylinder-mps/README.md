@@ -35,3 +35,11 @@ The paths in the scripts are those of the machine they ran on.
 - Logs in `logs/8x8_h1/`.
 - Memory: the verifier exports a kernel that uses `lax.map(batch_size=...)` with a fixed batch of 512, and `KBATCH` samples are contracted at once. At 32 the 8x8 state needs more than 14 GB and the run was killed twice, before it had any samples. `tj_any.py` now takes 8 (6 GB). One exported call costs 20 minutes on 4 CPU cores, because it is always filled up to 512; the accelerated runs make one per start of the first sampler.
 - State `tj88h1_G.msgpack` (256 MB, sha256 77295128a9b92bc317375fe6d4aa13ef4c306a715d1b78f45e210dabb987e8b0): exact -0.38011487 per site, pair -0.3801103(29), both runs qualified with a warning about heavy tails.
+
+## Sums over the symmetries of the lattice (Dec 30)
+
+- `symm.py` (t-J), `symm_hub.py` (Hubbard): what does psi_sum(x) = sum over g of chi(g) psi(g x) gain over psi? H commutes with g, so the local energy of the sum needs only the amplitudes and local energies of the images. Samples come from |psi|^2 of the single state and the weights are mixed over the group. `subs.py` reads part of the group from a finished run.
+- `tj_sym.py`, `pack_sym.py`, `test_sym.py`: the sum as one flax state with its own kernel, for the verifier. Amplitudes, signs, the C++ images and the verifier's operator agree on 4x4; no full run yet.
+- `ghost.py` grows the bond with `GROW=3000 NGROW=1` and copies its save as archives of about 100 MB.
+- `dmrg_hub.py` starts the holes of a Hubbard cylinder in chosen columns with `HOLES=2,6,9,13`.
+- Logs in `logs/symmetry/`.
