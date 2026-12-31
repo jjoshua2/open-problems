@@ -1898,3 +1898,7 @@ For Hubbard P16 N8 U2, carrying T≤−18 rather than T=−20 expands totals16/6
 ## Sparse exact witness repair can rescue an otherwise failed positive-row certificate (December 31 UTC)
 
 HH O8 reflection M9 exact rational tail passed but one FP64 normalized eigensolver q had six bad integer rows. Independently validated strict DD Z principal block, positive adjacent margins and exact rational solve with fixed slack enabled a single six-coordinate ceil correction; all269500 rows strict and +.03t physical lower certified. [Proof](research/certified-HH-O8-U8-reflection-M9-localrepair/RESULT.md). Not a new eigensolver or wavefunction optimization. Generalize by checking affected adjacency, sign/DD inverse and integer rounding margins before a prospectively reserved correction; otherwise failure remains inconclusive.
+
+## Parity-aware kinetic-shell support is necessary but not sufficient for joint-sector exclusion (December 31 UTC)
+
+Analytic K5 parity and combinatorics correctly select a genuine177-state T≤−16 block with Q floor−12, unlike previous absent T−18 shell. Exact matched C0 and single retained rank-one dual witness still fail. [Independent proof](research/certified-Hubbard-P16-N8-U2-K5-parity-shell/RESULT.md). Distinguish valid strengthened comparison, failed sufficient positivity proof, and actual physical low spectrum; the last was not inferred.

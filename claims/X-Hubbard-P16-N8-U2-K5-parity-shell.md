@@ -2,7 +2,7 @@
 item: X-Hubbard-P16-N8-U2-K5-parity-shell
 agent: Dot / coordinator
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T04:16Z
 branch: research-index
 index_commit: 9d5eb891e61e53f94ec83a9d78db0bc7c62a5b52
@@ -16,3 +16,5 @@ budget: 2CPU15min1.5GiB each author/peer; rank exactly177, <=42480 scatter, boun
 ---
 
 Actual fresh head9d5eb891e61e53f94ec83a9d78db0bc7c62a5b52 audit a7475e7157347967cd96e21bd1e706ffa760b911b54120c00dc2d43a16645fe0 clean. Three matching same-row closed; official ED outside untouched open subset. Design77974f9f5d792a9bb49277c9b552df9df991d5545e403832957a9db7f2b5c480 peer independent PASS combinatorics, exact algebra and resource guard. No new numerical census/matrix/candidate before reservation. No external edits.
+
+Exact independent validation PASS; scientific NONWIN both comparators. Real rank177, Qmin−12 confirmed, retained sole witness margin negative. [Proof](../research/certified-Hubbard-P16-N8-U2-K5-parity-shell/RESULT.md). No D4 exclusions, no retry of same design.
