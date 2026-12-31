@@ -3279,3 +3279,9 @@ SC14 independently reviewed FULL PASS all nine, with preserved alternate author 
 | HEG3D/sc_14_P_7_7_80 | -62545891/10000000000 Ha/e | -437821237/5000000000 Ha | Exact fixed normalized continuum Slater density dilation, independent review and alternate author replay | Ground bracket width 293377763/5000000000 Ha, coverage only | [Proof](research/certified-HEG-SC14-affine-upper-9/RESULT.md) |
 | HEG3D/sc_14_P_7_7_90 | -780770591/140000000000 Ha/e | -780770591/10000000000 Ha | Exact fixed normalized continuum Slater density dilation, independent review and alternate author replay | Ground bracket width 523664009/10000000000 Ha, coverage only | [Proof](research/certified-HEG-SC14-affine-upper-9/RESULT.md) |
 | HEG3D/sc_14_P_7_7_100 | -50316941/10000000000 Ha/e | -352218587/5000000000 Ha | Exact fixed normalized continuum Slater density dilation, independent review and alternate author replay | Ground bracket width 236546513/5000000000 Ha, coverage only | [Proof](research/certified-HEG-SC14-affine-upper-9/RESULT.md) |
+
+## Li ccECP 128x full continuum unique-FP32 (December 31 UTC)
+
+| Actual instance | Physical upper | Storage total upper | Certificate | Comparator | Proof |
+|---|---:|---:|---|---|---|
+| Atom/Li_q0_s1_none_ccecp | -0.1968528405359 Ha | -0.1968528405359 | Explicit exact full continuum PL trial and independent Schur lower, width2.15e-11 Ha | Both endpoints strict improvements; unique FP32 | [Proof](research/certified-Li-ccECP-FP32-128x-Schur/README.md) |

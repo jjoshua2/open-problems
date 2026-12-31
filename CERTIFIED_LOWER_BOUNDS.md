@@ -9625,3 +9625,11 @@ Exact full 198400 cells, scalar ccECP one active particle, both l0/l1 and higher
 | QMBL instance | Certified physical lower | QMBL storage total lower | Key | Status |
 |---|---:|---:|---|---|
 | Atom/Li_q0_s1_none_ccecp | -0.196852840692 Ha | -0.196852840692 | LI-CC-ECP-32X-FINE-SCHUR | ready; independent exact full continuum all angular; width PASS, unique FP32 NONWIN |
+
+## LI-CC-ECP-128X-FINE-SCHUR — independent unique-FP32 full continuum (December 31 UTC)
+
+Independent FULL PASS 793600 directed potential/curvature cells, complete exact l0/l1 pivots and all ten bisection decisions, exact PL Rayleigh contraction and angular/tail scope. Both endpoints improved, width2.15e-11 Ha (21.5pHa), 15.86x narrower than prior341pHa, exact unique binary32 be4993cb. Prior midpoint NONWIN remains distinct. [Proof](research/certified-Li-ccECP-FP32-128x-Schur/README.md).
+
+| QMBL instance | Certified physical lower | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Atom/Li_q0_s1_none_ccecp | -0.1968528405574 Ha | -0.1968528405574 | LI-CC-ECP-128X-FINE-SCHUR | ready; independent full scalar ccECP continuum, unique FP32 |
