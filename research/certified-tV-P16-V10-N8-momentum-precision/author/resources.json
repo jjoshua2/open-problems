@@ -1,0 +1,19 @@
+{
+  "stages": [
+    {
+      "stage": "solve",
+      "elapsed": 1.9130611490109004,
+      "rc": 0
+    },
+    {
+      "stage": "finish",
+      "elapsed": 0.10093591499025933,
+      "rc": 0
+    }
+  ],
+  "elapsed_total": 17.345299243927002,
+  "peak_rss_kib": 107072,
+  "min_host_available_kib": 4068556,
+  "user": 1.913576,
+  "sys": 0.29256
+}

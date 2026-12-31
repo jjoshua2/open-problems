@@ -1624,3 +1624,7 @@ Prior U−30.0625093822t, exact PHP=0 with P no doublons at half filling, A=QHP.
 ## Actual tV P16 V10 auxiliary N8 low two-momentum spectral isolation (December 31 UTC; retrospective)
 
 Prior defect operator H≥11I−(87/5)P_cb with rank2 P, plus two translated fixed A trials with signed translations and cross H/H² zero, yields exactly two levels below11t, one each **(0,0) and (π,π)**. Sector Temple both [−3248/2803,−240/233]t; their possible split ≤84064/653099≈.128716t, gap above pair≥2803/233≈12.0300t. Exact independent full finite graph/translation/moments. Not winner momentum, degeneracy, positive ordinary gap, TDL or new catalogue row/record. [Proof](research/certified-tV-P16-V10-N8-low-doublet/RESULT.md).
+
+## Actual tV P16 V10 auxiliary N8 exact finite momentum splitting (December 31 UTC)
+
+Inherited exact rank2 checkerboard pole and independently verified complete signed momentum blocks establish unique ground K=(0,0) at [-1.057894059911091,-1.057894059911090]t and first excited K=(π,π) at [-1.057893941051452,-1.057893941051451]t. Both intervals width1e−15t, unique FP32. Strict finite splitting [1.18859638e−7,1.18859640e−7]t; gap above pair≥12.057893941051451t. No exact degeneracy, TDL/phase or official N5 row claim. [Proof](research/certified-tV-P16-V10-N8-momentum-precision/RESULT.md).

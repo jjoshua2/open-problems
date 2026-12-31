@@ -1882,3 +1882,7 @@ Complete centered oscillator state 808500 coordinates with sole fixed q8 vacuum 
 ## Defect projector rank converts an observable certificate into exact low-spectrum counting (December 31 UTC)
 
 The prior tV N8 defect inequality bounds every state orthogonal to rank2 checkerboards by11t; two translated fixed trial kets have exactly zero cross N,H,H², yield two distinct momentum characters below threshold, and inherited moments plus exhausted sector multiplicity permit Temple intervals. [Independent proof](research/certified-tV-P16-V10-N8-low-doublet/RESULT.md). No new eigensolve. This converts a physical weight constraint plus variational trial into finite spectral isolation (≥12.03t above pair), not ordinary gap. More generally need rigorous codimension bound, enough linearly independent low trials and exact symmetry decomposition before inferring a sector pole.
+
+## Small complete signed momentum blocks plus inherited pole resolve a near-degenerate pair (December 31 UTC)
+
+For auxiliary tV N8, exact stabilizer-sign orbit completeness shrank 12870 physical configurations to 822/816 momentum coordinates. One fixed solve each plus full exact residual and inherited rank2 pole resolves tiny positive finite gap ~1.18859639e−7t, ground K0 and first excited Kππ. [Independent proof](research/certified-tV-P16-V10-N8-momentum-precision/RESULT.md). Do not infer degeneracy from low-level isolation or enlarged finite order weight. Transfer where exact count and symmetry-compatible trials establish a pole first; no new official row.
