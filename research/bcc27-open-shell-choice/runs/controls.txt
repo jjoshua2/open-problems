@@ -1,0 +1,30 @@
+== hf_best
+best [0, 1, 2, 4, 5, 6, 8, 10] momentum/unit [ -6.  -3. -11.] shell exchange -131331.5 uHa
+exact 1.277363 sampled 1.277441 +- 0.000324
+== hf_lex
+lex [0, 1, 2, 3, 4, 5, 6, 7] momentum/unit [ -0.  -6. -12.] shell exchange -130715.7 uHa
+exact 1.277979 sampled 1.277322 +- 0.000329
+== hf4_lex
+lex [0, 1, 2, 3, 4, 5, 6, 7] momentum/unit [ -0.  -6. -12.] shell exchange -130715.7 uHa
+exact 1.277979 sampled 1.277642 +- 0.000194
+== hd_best
+best [0, 1, 2, 4, 5, 6, 8, 10] momentum/unit [ -6.  -3. -11.] shell exchange -131331.5 uHa
+exact 1.277363 direct samples 1.277514 +- 0.000264, 65536 samples, off by 0.57 errors
+== hd_lex
+lex [0, 1, 2, 3, 4, 5, 6, 7] momentum/unit [ -0.  -6. -12.] shell exchange -130715.7 uHa
+exact 1.277979 direct samples 1.277674 +- 0.000265, 65536 samples, off by -1.15 errors
+== he_best
+best [0, 1, 2, 4, 5, 6, 8, 10] momentum/unit [ -6.  -3. -11.] shell exchange -131331.5 uHa
+plain: sampled minus exact 0.8 +- 256.1 uHa
+with the structure factor taken out: sampled minus exact 98.0 +- 71.2 uHa
+structure factor, 400 waves: chi2/400 = 0.98, largest 3.1 errors; 69632 samples
+== he_lex
+lex [0, 1, 2, 3, 4, 5, 6, 7] momentum/unit [ -0.  -6. -12.] shell exchange -130715.7 uHa
+plain: sampled minus exact -14.4 +- 248.2 uHa
+with the structure factor taken out: sampled minus exact -36.6 +- 68.0 uHa
+structure factor, 400 waves: chi2/400 = 0.96, largest 3.2 errors; 73728 samples
+== hw_lex
+lex [0, 1, 2, 3, 4, 5, 6, 7] momentum/unit [ -0.  -6. -12.] shell exchange -130715.7 uHa
+plain: sampled minus exact 27.0 +- 304.9 uHa
+with the structure factor taken out: sampled minus exact 58.9 +- 57.8 uHa
+structure factor, 400 waves: chi2/400 = 0.99, largest 3.8 errors; 1024 chains, averages over each chain

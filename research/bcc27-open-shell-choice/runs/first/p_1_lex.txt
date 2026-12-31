@@ -1,0 +1,11 @@
+lex [0, 1, 2, 3, 4, 5, 6, 7] momentum/unit [ -0.  -6. -12.] shell exchange -130715.7 uHa
+compile walk
+walk 3.0
+energy compile 3.1
+1024 energies 7.1
+0 E/N 1.300653 +- 0.001559 var/N 0.2687 acc 0.40 move 0.54 scale 1.00 93s
+1 E/N 1.262986 +- 0.000305 var/N 0.0103 acc 0.40 move 0.06 scale 1.00 142s
+2 E/N 1.262328 +- 0.000168 var/N 0.0031 acc 0.40 move 0.00 scale 1.00 191s
+3 E/N 1.262317 +- 0.000169 var/N 0.0032 acc 0.40 move 0.00 scale 1.00 238s
+forward against reverse Laplacian, 32 rows: largest difference 1.3e-13 Ha
+{'rs': 1.0, 'fill': 'lex', 'waves': [[-1, -1, 0], [-2, 0, 1], [0, -2, 1], [-1, -1, 2], [-1, 0, -1], [-2, 1, 0], [0, -1, -1], [-2, 1, 1]], 'energy': 1.2626815631114656, 'sigma': 8.493014014370511e-05, 'var': 0.003112422006373674, 'samples': 16384, 'bf': False} 489s
