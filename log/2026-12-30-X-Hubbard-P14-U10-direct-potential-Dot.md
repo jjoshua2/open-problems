@@ -13,7 +13,7 @@ kind: check
 core_hours: 0.0653 CPU ceiling author+peer elapsed
 gain: none; candidate weaker .0057201385498046875t
 date: 2026-12-30
-control: passed; all eight frozen proposal arithmetic rounds and all146 exact PSD certificates independently reproduced; prior retained
+control: passed all eight frozen proposal arithmetic rounds and all146 exact PSD certificates independently reproduced; prior retained
 comparison: strict/material NONWIN; smooth proxy improved but fixed hard-min objective degraded
 retry: No fixed schedule or proxy retune; pivot to a distinct physical question or independently reviewed hard-min strategy
 outcome: failed
