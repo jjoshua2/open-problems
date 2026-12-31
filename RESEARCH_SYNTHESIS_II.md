@@ -1944,3 +1944,7 @@ Two exact continuum donor floors and the unitary scale identity R H(R)=T/R+V der
 ## Fixed bath-vector transfer to 119 bath levels (December 31 UTC)
 
 A donor TB19 r/V interpolation transfers to literal TB119, with exact robust local comparison and global arrowhead inertia. +1.044165726eV vs matched scalar, first unconditional all-Fock lower. [Proof](research/certified-impurity-TB119-bath-transfer/RESULT.md). Nominal DMRG not an upper proof; fixed particle count only conditional.
+
+## Exact fixed-charge product transfer to open doped Hubbard (December 31 UTC)
+
+Four same-density open8×8 tiles yield trial expectation exactly4E_O in P16×16 because cross hopping shifts tile-resolved charges. Existing P256 lower transfers to new literal O64 ID (+.047042t/site vs matched old floor); inherited parent certification, not new numerical discovery. [Proof](research/certified-Hubbard-O64-doped-four-tile-floor/RESULT.md). Blind trial untouched.

@@ -1,0 +1,12 @@
+O_new -163103/3125 MATCH
+O_old -862557/15625 MATCH
+O_new_per_site -163103/200000 MATCH
+gain_site 23521/500000 MATCH
+O_bonds 112 MATCH
+P_bonds 512 MATCH
+intra_bonds 448 MATCH
+cross_bonds 64 MATCH
+onsite_P 256 MATCH
+directed_hop_monomials_cross 256 MATCH
+All eight parent/source SHA256 bytes MATCH
+PASS; independent precomparison frozen first

@@ -1,0 +1,30 @@
+{
+  "gap_per_site": "23521/500000",
+  "gate": ">=.005",
+  "geometry": {
+    "cross": 64,
+    "cross_species_moves": 256,
+    "directed_species_count": 2048,
+    "inside": 448,
+    "onsite": 256,
+    "open_edges": 112,
+    "periodic_edges": 512
+  },
+  "new_per_site_child": "-163103/200000",
+  "new_total_child": "-163103/3125",
+  "old_parent_outward_per_site": "-862557/1000000",
+  "old_total_child": "-862557/15625",
+  "parent_outward_per_site": "-163103/200000",
+  "scope": "exact algebra, inherited bounded-rounding certificates; no blind state access",
+  "sha256_authenticated_git_blobs": {
+    "250f4cdea4d1610493536d016c1481f92a38f192": "2290cd91d9c87e171640bb62799077fc32cbe106b583133bce375d924306cf19",
+    "28a28c9b64467af47a3dd0e18316d8185c968079": "ef47c765994d7a2def4e642e210e70bb6bcae4f33ed87112d53d0d96d5b42b4c",
+    "3b92bffe6d052ca2365e9f48303bd8c8300df23b": "4b83e14d609ed995c9a87638b1e8d3e7372fe514a79de1b4727de078090e23a0",
+    "46c8defb63603161cd075c996fcfe8e5b0c0a045": "8d4d7ee299cf700029e3ba4a1cb9662072cdbd22440b79fc502883c9e6eedf70",
+    "552733018e060e935134287b1716ff9c67f2935d": "91c4d21c62e330016a644768d1e6bb64c936a15724eb08a571a322159267d97b",
+    "86dbd8bdf336cd82f227e82c10f7359a3fb0bc48": "1eba15bcd5695a50f606276f6bfe3df46580343676a34a7ee41921c6dd77df1b",
+    "9fa32780a40f47dae6f5e8e24a01b3440dea8f49": "2354c4e19682089b786af4864a88ec43d23ecf8fb16e0903061d327be47c0ca3",
+    "d761d60501bb329f47c228c13ef592daa567574d": "5bbeb2ecdbd4ff1474419f08087da13731d195c719f88bc05793d7cc55cfd1ea"
+  },
+  "verdict": "PASS"
+}

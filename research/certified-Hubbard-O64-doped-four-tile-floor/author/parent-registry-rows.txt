@@ -1,0 +1,7 @@
+| Hubbard/square_256_P_112_8 | -2320639/2400000 = -0.9669329166666667 t | -2320639/9375 | HUB33 | ready |
+| Hubbard/square_256_P_112_8 | -2300621/2400000 = -0.958592083333 t | -2300621/9375 | HUB33-GJ | ready |
+| Hubbard/square_256_P_112_8 | -0.890577 t | -227.987712 | FSOS `U8_n0875` | ready |
+| Hubbard/square_256_P_112_8 | -0.873907 t | -223.720192 | FENT `U8` | WITHDRAWN: unproved elementary-function error budget, see FENT-CORRECTED |
+| Hubbard/square_256_P_112_8 | -0.862557 t | -220.814592 | FSOS-W `mid_U8_n0875` | ready |
+| Hubbard/square_256_P_112_8 | -0.825808 t | -211.406848 | HUB-RANGE `n7_U8` | ready |
+| Hubbard/square_256_P_112_8 | -0.815515 t | -208.77184 | HUB-RANGE-2 `w9_U8` | ready |
