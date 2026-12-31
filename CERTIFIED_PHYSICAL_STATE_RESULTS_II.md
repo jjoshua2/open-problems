@@ -1632,3 +1632,7 @@ Inherited exact rank2 checkerboard pole and independently verified complete sign
 ## Actual Holstein P12 e4: tighter certified nonzero-spin separation (December 31 UTC)
 
 Single fixed J31 rational repair includes prior two failed outside neighbors, all 1,101,100 rows independently strictly positive, infinite tail unchanged. S>=1 pole −10.764619603198t and prior ground upper −10.788619603198t certify every S>=1 sector lies at least 0.024t above the ground, +0.0015t or 6.67% over prior. Not ordinary first gap or S0 uniqueness, not ground energy change. [Proof](research/certified-Holstein-P12-S1-localrepair31/RESULT.md).
+
+## Actual t–V P16 V10 auxiliary N7/N9 (retrospective December 31 UTC)
+
+Repulsive Hall–Post particle-removal bound and exact prior N6 lower imply L7=−12708144737603/6000000000000t, stronger than unrun proposed −2.25t. Convex N4/N8 chord and exact particle-hole identity exclude N7,N9 as grand-canonical ground sectors for **all real μ** by at least 217788049950281/1200000000000000t ≈0.181490041625234t. Independent PASS, no new eigensolve, direct charge jump or official fixed-N5 score. [Proof](research/certified-tV-P16-V10-N7-N9-Hall-Post/RESULT.md).

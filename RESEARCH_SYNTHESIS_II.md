@@ -1920,3 +1920,7 @@ P12 Holstein .024 spin target has valid full tail and 29 bad rows; exact DD inve
 AP504 balanced tree composes old 24-site tiles via exact 25-context recursion, keeping full oscillator states; all 503 ordinary bonds and true AP wrap bounded by 4(2a)^20t. New rigorous upper improves by 1.716490515714t without tuning. [Proof](research/certified-HH-AP504-fulltree-upper/RESULT.md). This is a scalability result, not exact ground equality.
 
 P12 J31 adds the two exact failed outside labels of the prior J29. One fixed exact clipped-RHS solve/ceil yields strict full row positivity, spin separation increases from 0.0225 to 0.024t. [Proof](research/certified-Holstein-P12-S1-localrepair31/RESULT.md). Transfer lesson: local witness correction needs exact affected-neighbor losses and full replay; preserve scoped failures. No ground registry change.
+
+## Repulsive particle-removal inequality avoids unnecessary eigensolve (December 31 UTC; retrospective)
+
+A stronger exact all-μ exclusion for N7/N9 follows from prior exact N6 lower and N4/N8 uppers; margin 0.181490041625234t. Proposed numerical factorization not run. [Proof](research/certified-tV-P16-V10-N7-N9-Hall-Post/RESULT.md).

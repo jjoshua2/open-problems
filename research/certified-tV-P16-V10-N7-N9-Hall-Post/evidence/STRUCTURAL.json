@@ -1,0 +1,40 @@
+{
+  "source_git": "d5ff2ebe8f4a3e9a245d8536eb05fc0325fc3f7c",
+  "edges": 32,
+  "masks": 11440,
+  "hops": 192192,
+  "occupied_bonds": 64064,
+  "group_generator_checks": 1425424,
+  "orbits": 715,
+  "all_char_dim": 715,
+  "chars": {
+    "0": {
+      "dim": 715,
+      "Amax": 6096,
+      "A_nonzero": 12275
+    },
+    "1": {
+      "dim": 715,
+      "Amax": 6096,
+      "A_nonzero": 12299
+    },
+    "2": {
+      "dim": 715,
+      "Amax": 5968,
+      "A_nonzero": 12307
+    },
+    "3": {
+      "dim": 715,
+      "Amax": 5840,
+      "A_nonzero": 12299
+    },
+    "4": {
+      "dim": 715,
+      "Amax": 5712,
+      "A_nonzero": 12275
+    }
+  },
+  "U_chord": "-919805665823627/400000000000000",
+  "strict_excess": "19805665823627/400000000000000",
+  "candidate_solved": false
+}
