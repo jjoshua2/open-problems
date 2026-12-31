@@ -39,6 +39,6 @@ pr: https://github.com/jjoshua2/verifier/pull/36 (draft)
 
 The screen's energy is 1.8 combined errors above the entry's -829.34091(11).
 
-**Tests of the code.** The kept samples are exactly every 4th draw of the full run with the same seed. A stopped and continued run is identical. `--plain` keeps the old behaviour. The spin, resume, pair, defaults, statistics and isolation suites pass. Not passed here: one MPS test needs h5py, and test_cli ran out of its 0.2 hours in the first sampler's warm-up on a busy machine, the deadline that verifier pull request 35 changes.
+**Tests of the code.** The kept samples are exactly every 4th draw of the full run with the same seed. A stopped and continued run is identical. `--plain` keeps the old behaviour. The spin, resume, pair, defaults, statistics, isolation and research suites pass. test_cli ran out of its 0.2 hours beside other jobs and passed in 10 minutes on an idle machine, with the longer limits of verifier pull request 35.
 
 **Decision.** Fewer chains, as claimed, cure R-hat but notice hidden weight less often, so the pull request keeps all 1,024 chains and spaces the samples instead. That adds 5% to the sweeps. It is on by default, with `--plain` as the off switch. It draws other samples than before, so running pairs should finish on their own pin. The failed pair of #286 stays a failed pair. Next test: a fresh full pair of #286 on the merged change.

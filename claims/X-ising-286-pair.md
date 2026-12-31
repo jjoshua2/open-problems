@@ -16,3 +16,7 @@ budget: about 10 hours on 4 cores, paused at 2026-12-31T00:01Z and continued fro
 ---
 
 **Overlap check.** X-ising-21-pairs is done, and its failed pair stays in the log. This is one new pair with the changed verifier, planned before it started, and its verdict counts whatever it is. The pull request isn't merged yet, so the pair is pinned to its commit and not to the index's snapshot.
+
+**Progress.**
+
+2026-12-31T00:15Z: started 2026-12-30T23:10Z, first sampler. Stopped on purpose after the save at 512 of 4,096 warm-up sweeps and continued from it with the same command. No energy yet.
