@@ -2,7 +2,7 @@
 item: X-HH-AP504-hierarchical-seam-upper
 agent: Dot / coordinator
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T12:05Z
 branch: research-index
 index_commit: 2341215e7988a315eca25408141b7dcbcc4abb3f
@@ -16,3 +16,5 @@ budget: 2CPU15min1.5GiB each author/peer, deterministic first heavy contraction 
 ---
 
 Actual preclaim2341215e7988a315eca25408141b7dcbcc4abb3f audit236be4e67924e575721292cbb4afc9e22e9b44bda3bf955788d176306acabf50 clean; matching prior lower claims closed. Recovered reviewed design after cloud reset, manifest6942d31a4466dfb0acfd8096b017847a52f18c7d27c306e92fe3fa9eb8406a78, prior mathematical review PASS with full directed Weyl terms. No new computation before reservation; no upstream.
+
+Independent FULL material/stretch PASS, total U−3072.993942104606t, gain1.802314749121t. [Proof](../research/certified-HH-AP504-hierarchical-seam-upper/RESULT.md). No external edit.

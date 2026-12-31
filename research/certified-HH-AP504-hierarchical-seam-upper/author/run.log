@@ -1,0 +1,26 @@
+context 0 ((0, 0, -1), (5, 0, 1)) masks 120 terms 360000 elapsed 0.06694279399999914
+context 1 () masks 400 terms 1440000 elapsed 0.2023097880000364
+context 2 ((0, 0, -1),) masks 200 terms 648000 elapsed 0.08554482400001007
+context 3 ((0, 0, -1), (5, 0, -1)) masks 80 terms 216000 elapsed 0.027736890000028325
+context 4 ((0, 0, -1), (5, 1, -1)) masks 100 terms 288000 elapsed 0.042711593000035464
+context 5 ((0, 0, -1), (5, 1, 1)) masks 100 terms 288000 elapsed 0.04419753799999171
+context 6 ((0, 0, 1),) masks 200 terms 648000 elapsed 0.10977846600002295
+context 7 ((0, 0, 1), (5, 0, -1)) masks 120 terms 360000 elapsed 0.05680155900000727
+context 8 ((0, 0, 1), (5, 0, 1)) masks 80 terms 216000 elapsed 0.028215544000033788
+context 9 ((0, 0, 1), (5, 1, -1)) masks 100 terms 288000 elapsed 0.03796607100002802
+context 10 ((0, 0, 1), (5, 1, 1)) masks 100 terms 288000 elapsed 0.03737480400002369
+context 11 ((0, 1, -1),) masks 200 terms 648000 elapsed 0.1311025410000184
+context 12 ((0, 1, -1), (5, 0, -1)) masks 100 terms 288000 elapsed 0.06684429500000988
+context 13 ((0, 1, -1), (5, 0, 1)) masks 100 terms 288000 elapsed 0.0639207749999855
+context 14 ((0, 1, -1), (5, 1, -1)) masks 80 terms 216000 elapsed 0.040727208000021164
+context 15 ((0, 1, -1), (5, 1, 1)) masks 120 terms 360000 elapsed 0.08449131200001148
+context 16 ((0, 1, 1),) masks 200 terms 648000 elapsed 0.1008759530000134
+context 17 ((0, 1, 1), (5, 0, -1)) masks 100 terms 288000 elapsed 0.04497657799998933
+context 18 ((0, 1, 1), (5, 0, 1)) masks 100 terms 288000 elapsed 0.050992583999970975
+context 19 ((0, 1, 1), (5, 1, -1)) masks 120 terms 360000 elapsed 0.06479007100000445
+context 20 ((0, 1, 1), (5, 1, 1)) masks 80 terms 216000 elapsed 0.0423673519999852
+context 21 ((5, 0, -1),) masks 200 terms 648000 elapsed 0.17447432300002674
+context 22 ((5, 0, 1),) masks 200 terms 648000 elapsed 0.1560889090000046
+context 23 ((5, 1, -1),) masks 200 terms 648000 elapsed 0.2436523290000423
+context 24 ((5, 1, 1),) masks 200 terms 648000 elapsed 0.12326147700002821
+TOTAL directed -3072993942104607/1000000000000 -1536496971052303/500000000000 gain 1802314749121/1000000000000 material True stretch True

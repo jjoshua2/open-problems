@@ -3084,3 +3084,11 @@ One fixed complete 808500-coordinate finite support after exact displacement, in
 | Actual QMBL instance | Certified physical upper per site | QMBL storage total upper | Method and scope | Proof |
 |---|---:|---:|---|---|
 | HubbardHolstein/chain_8_O_e8_U8_w0.25_g0.5 | -31781232684897979917986095/24360361814431735769451508 t/site | -63562465369795959835972190/6090090453607933942362877 t | Complete centered M3 exact Rayleigh; strict secondary, material NONWIN | [Independent proof](research/certified-HH-O8-U8-complete-centred-M3-upper/RESULT.md) |
+
+## HH AP504 hierarchical 24-site seam-response upper (December 31 UTC)
+
+Exact two fixed seam layers with same rational a, complete physical coherent oscillator state and independent two-boundary charge contractions. Rigorous total upper improves by1.802314749121t. Lower unchanged, no official record or exact ground equality.
+
+| Actual QMBL instance | Certified physical upper per site | QMBL storage total upper | Method and scope | Proof |
+|---|---:|---:|---|---|
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | −1524302550647/250000000000 (−6.097210202588) | −3072.993942104606 | Rigorous directed full physical hierarchical 21×24-site trial, 252+252, two fixed seam layers | [Independent proof](research/certified-HH-AP504-hierarchical-seam-upper/RESULT.md) |

@@ -1906,3 +1906,7 @@ Analytic K5 parity and combinatorics correctly select a genuine177-state T≤−
 ## Competing exact diagonal words guide joint rather than sequential local certification (December 31 UTC)
 
 AP504 current minimizer uses half of windows in untreated sector, but an older literal alternating word caps a proposed single-sector gain below material. Joint fixed scalar −.287 in both relevant sectors clears both known limiting words; full exact tail rows and global min-plus certify +.0010958742235/site, total+.552320608644t. Alternate fixed-charge word attains relaxed diagonal minimum. [Independent proof](research/certified-HH-five-window-joint-AP504/RESULT.md). Preflight competing words upper bounds the proposed diagonal lower estimator, not physical ground; do not spend on mathematically blocked gates.
+
+## Hierarchical exact boundary-charge response tightens large physical variational upper (December 31 UTC)
+
+AP504 two fixed rational seam-response layers convert original 6-site blocks→12→24. Use full coherent oscillator charge contractions with old displacements and exact CAR/Weyl polynomials; outer zero seam by fixed block species. +1.802314749121t upper improvement, independent alternate directed exact proof. [Proof](research/certified-HH-AP504-hierarchical-seam-upper/RESULT.md). Generalizable hierarchy may require bounded new charge contexts; no claim exact physical ground or phase.
