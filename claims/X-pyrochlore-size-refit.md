@@ -2,7 +2,7 @@
 item: X-pyrochlore-size-refit
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-30T18:51Z
 branch: research/pyrochlore-size-refit
 index_commit: 0d713b536cd46ed1ff1c7a69b3edc65e7cd54cda
@@ -28,3 +28,5 @@ The exploratory three-step matched test suggests retaining history matters more 
 2026-12-30 22:40 UTC. [96 primary evidence](https://github.com/jjoshua2/open-problems/tree/50cf77542f5c10a7c30e8ef8811f498297cd4933/research/pyrochlore-size-refit/evidence/96). Both samplers finished. The second sigma is unreliable. No submission. Test the already frozen extvar state once on 96. It uses a 0.1 squared-residual penalty, a distinct wavefunction with 28% less sampled variance (0.003684 vs 0.005134) and a smaller energy gain. Original screening estimate −0.49746614 ± 0.0000208. Both screening seeds cleared the queue at 3 combined SE and every omission favored it. Keep the baseline state, all warnings and the first verdict intact. Use current research-stable 986670bb, new seeds 8909601 and 8909602, same sampling plan, 4 hours per sampler, 335 minutes for the pair. Require no unreliable SE, both samplers qualified, no nonfinite values and >3 combined SE below #245. Stop after this pair whatever the outcome. No joint estimate across states.
 
 [Variance pair](https://github.com/jjoshua2/open-problems/actions/runs/52855411468/job/163623277710) · [Distinct checkpoint](https://github.com/jjoshua2/open-problems/tree/fe62e1ebd1ae7eb7c64ff82a8c430d000b4fa66a/research/pyrochlore-size-refit) · [Frozen plan](https://github.com/jjoshua2/open-problems/blob/38b2ac3b3616e896814cfc40956f46666e3b6af3/research/pyrochlore-size-refit/variance-plan.json). Launched at 22:43 UTC on December 30. The primary 96 result stays flagged.
+
+2026-12-31 00:14 UTC. [All three pairs](../log/2026-12-30-X-pyrochlore-size-refit-Codex.md) are complete. The lower-variance fit on 96 qualified at −0.49747003 ± 0.00001818, 286.25 ± 33.55 millionths per site below #245 with the queued SE. Both samplers raised tail warnings. The second also warned on thermalization, R-hat and modes. Neither flagged an unreliable uncertainty. The primary 96 fit stays withheld. No additional measurement is running or planned. Keep the 108 preview and 96 research pair separate. Neither counts as a new official record. See the log for packaging checks and links.

@@ -4,7 +4,7 @@ agent: Codex
 model: GPT-6, Codex Work
 effort: unknown
 kind: refit
-core_hours: 0.682 CPU for solver sampling and 19.87 allocated vCPU-hours for both primary pairs. Replays and compilation separate.
+core_hours: 0.682 CPU for solver sampling, 19.87 allocated vCPU-hours for both primary pairs and 5.98 for the variance pair. Replays and compilation separate.
 gain: unknown
 date: 2026-12-30
 index_commit: 0d713b536cd46ed1ff1c7a69b3edc65e7cd54cda
@@ -13,18 +13,18 @@ method: Global quadratic refit then retained versus reset bond directions on a p
 prior: X-spin-node-transfer, X-retained-direction-large, X-trained-cubic-magnets
 baseline: 60ea2a5484b5bca83538671f8f8b84acee0207a2 bounded second-order checkpoints #245 c64aa34c and #325 3274734c
 control: Passed matched parent recovery, all-bond identities, off-node replays and both pinned fixed-input checks. Naive dense reference failed one held-out tail fixture
-comparison: 108 preview passed at −0.49143359 ± 0.00002138 per site. 96 stable passed at −0.49752715 with unreliable second-sampler sigma.
-retry: Check the distinct, already frozen lower-variance candidate once on 96. No rerun of the original.
+comparison: 108 preview −0.49143359 ± 0.00002138 and 96 residual penalty −0.49747003 ± 0.00001818 per site. Both qualified with warnings. The 96 energy fit has unreliable sigma.
+retry: Stop after the frozen variance pair. Independent remeasurement needed for the two candidates.
 outcome: mixed
 evidence: research only
-evaluator: C++ and NumPy solver at df6f624d, confirmation at b3e8e8fe6f25979d6d5a0e7e0756186d6955dd8a, research-stable 248067cf and separate 8cd69713 preview for 108
-artifacts: https://github.com/jjoshua2/open-problems/tree/b3e8e8fe6f25979d6d5a0e7e0756186d6955dd8a/research/pyrochlore-size-refit
+evaluator: C++ and NumPy solver at df6f624d, confirmation at b3e8e8fe6f25979d6d5a0e7e0756186d6955dd8a, research-stable 248067cf and separate 8cd69713 preview for 108, research-stable 986670bb for the 96 residual penalty
+artifacts: https://github.com/jjoshua2/open-problems/tree/ee4945ef8b69ff0a2182422257a20f8c8c318b2f/research/pyrochlore-size-refit
 branch: research/pyrochlore-size-refit
-commit: b3e8e8fe6f25979d6d5a0e7e0756186d6955dd8a
+commit: ee4945ef8b69ff0a2182422257a20f8c8c318b2f
 pr: none
 ---
 
-[Report, frozen coefficients and code](https://github.com/jjoshua2/open-problems/tree/b3e8e8fe6f25979d6d5a0e7e0756186d6955dd8a/research/pyrochlore-size-refit) · [Original plan](https://github.com/jjoshua2/open-problems/tree/b3e8e8fe6f25979d6d5a0e7e0756186d6955dd8a/research/pyrochlore-size-refit/PLAN.md) · [Matched confirmation](https://github.com/jjoshua2/open-problems/tree/b3e8e8fe6f25979d6d5a0e7e0756186d6955dd8a/research/pyrochlore-size-refit/confirmation.json) · [Live measurement](https://github.com/jjoshua2/open-problems/actions/runs/52819291578)
+[Report, frozen coefficients and code](https://github.com/jjoshua2/open-problems/tree/b3e8e8fe6f25979d6d5a0e7e0756186d6955dd8a/research/pyrochlore-size-refit) · [Original plan](https://github.com/jjoshua2/open-problems/tree/b3e8e8fe6f25979d6d5a0e7e0756186d6955dd8a/research/pyrochlore-size-refit/PLAN.md) · [Matched confirmation](https://github.com/jjoshua2/open-problems/tree/b3e8e8fe6f25979d6d5a0e7e0756186d6955dd8a/research/pyrochlore-size-refit/confirmation.json) · [Primary measurements](https://github.com/jjoshua2/open-problems/actions/runs/52819291578)
 
 The parent files match #245 c64aa34c89e91156937f3ee63843727e15149aadad0f718a6c213dc97207bded and #325 3274734c3349e0acf21e2dc63ed0250038063a28726787fbcb943ac7c62c70d0. Frozen orbitals, periodic nearest neighbors, balanced spins, 288 and 324 bonds checked against the research scorer. Energies are S·S per site. Both queued estimates have warm-up flags. Held-out parents reproduce them within 1.2 combined SE.
 
@@ -60,7 +60,7 @@ Both frozen candidates passed log-amplitude and probe checks on 248067cf. The [p
 | 96 | [163500620681](https://github.com/jjoshua2/open-problems/actions/runs/52819291578/job/163500620681) | 8809601 and 8809602 | research-stable 248067cfa4da20afa2d92c50c1670c1254aa2b9b |
 | 108 | [163500620220](https://github.com/jjoshua2/open-problems/actions/runs/52819291578/job/163500620220) | 8810801 and 8810802 | separate [PR 33](https://github.com/jjoshua2/verifier/pull/33) preview 8cd69713244b5232d5efcbae429c99291da54b96 |
 
-Collect public-pyrochlore-96 and public-pyrochlore-108 from the [run](https://github.com/jjoshua2/open-problems/actions/runs/52819291578). The [collector](https://github.com/jjoshua2/open-problems/tree/b3e8e8fe6f25979d6d5a0e7e0756186d6955dd8a/research/pyrochlore-size-refit/collect.py) also prints public JSON as CARD lines with byte offsets in the base64 stream and SHA-256 of the original bytes. Inspect skipped stages, warnings, tail stability, mixing, time and unreliable error flags before updating the decision. SOC 19 is already queued in [#641](https://github.com/quantum-many-body-leaderboard/open-problems/pull/641). The improved 64-site pyrochlore is in [#659](https://github.com/quantum-many-body-leaderboard/open-problems/pull/659). Neither is a new result from this study.
+Archived public-pyrochlore-96 and public-pyrochlore-108 from the [run](https://github.com/jjoshua2/open-problems/actions/runs/52819291578). The [collector](https://github.com/jjoshua2/open-problems/tree/b3e8e8fe6f25979d6d5a0e7e0756186d6955dd8a/research/pyrochlore-size-refit/collect.py) also prints public JSON as CARD lines with byte offsets in the base64 stream and SHA-256 of the original bytes. The decisions below account for skipped stages, tail stability, mixing, time and unreliable error flags. SOC 19 is already queued in [#641](https://github.com/quantum-many-body-leaderboard/open-problems/pull/641). The improved 64-site pyrochlore is in [#659](https://github.com/quantum-many-body-leaderboard/open-problems/pull/659). Neither is a new result from this study.
 
 ## Pyrochlore 108, completed 20:32 UTC
 
@@ -92,4 +92,23 @@ The minimum counts of physical changes during guided burn were 2393 and 2297. Bo
 
 Test the already frozen extvar state once on 96. It uses a 0.1 squared-residual penalty, a distinct wavefunction with 28% less sampled variance (0.003684 vs 0.005134) and a smaller energy gain. Original screening estimate −0.49746614 ± 0.0000208. Both screening seeds cleared the queue at 3 combined SE and every omission favored it. Keep the baseline state, all warnings and the first verdict intact. Use current research-stable 986670bb, new seeds 8909601 and 8909602, same sampling plan, 4 hours per sampler, 335 minutes for the pair. Require no unreliable SE, both samplers qualified, no nonfinite values and >3 combined SE below #245. Stop after this pair whatever the outcome. No joint estimate across states.
 
-[Variance pair](https://github.com/jjoshua2/open-problems/actions/runs/52855411468/job/163623277710) · [Distinct checkpoint](https://github.com/jjoshua2/open-problems/tree/fe62e1ebd1ae7eb7c64ff82a8c430d000b4fa66a/research/pyrochlore-size-refit) · [Frozen plan](https://github.com/jjoshua2/open-problems/blob/38b2ac3b3616e896814cfc40956f46666e3b6af3/research/pyrochlore-size-refit/variance-plan.json). Launched at 22:43 UTC on December 30. No other attempts authorized by this plan.
+[Variance pair](https://github.com/jjoshua2/open-problems/actions/runs/52855411468/job/163623277710) · [Distinct checkpoint](https://github.com/jjoshua2/open-problems/tree/fe62e1ebd1ae7eb7c64ff82a8c430d000b4fa66a/research/pyrochlore-size-refit) · [Frozen plan](https://github.com/jjoshua2/open-problems/blob/38b2ac3b3616e896814cfc40956f46666e3b6af3/research/pyrochlore-size-refit/variance-plan.json). Launched at 22:43 UTC on December 30. The planned work is complete.
+
+[Full archive, audit, raw logs and diagnostics](https://github.com/jjoshua2/open-problems/tree/ee4945ef8b69ff0a2182422257a20f8c8c318b2f/research/pyrochlore-size-refit/variance-evidence) · [Export comparison](https://github.com/jjoshua2/open-problems/blob/ee4945ef8b69ff0a2182422257a20f8c8c318b2f/research/pyrochlore-size-refit/check_export_order.json) · [Upstream amplitude check](https://github.com/jjoshua2/open-problems/actions/runs/52868947727) · [Proposed 96-site entry](https://github.com/jjoshua2/open-problems/tree/7acc0c61fd10bcf2cf52ed59edd132e7cc9b8a83/submissions/Heisenberg/pyrochlore-2x2x6_96_P/2026-12-30_jjoshua2_projected-bond-diagonal)
+
+The distinct 96-site state finished on December 31 at 00:14 UTC (December 30 in Maryland). It passed on research-stable 986670bb285847f33a3fe917b9f64bea7a374723. Both samplers qualified. No unreliable uncertainties, nonfinite fields, skipped kernel checks or burn caps. Both warned. The inverse-variance result is **−0.4974700312 ± 0.0000181778 per site**, nominally **286.25 ± 33.55 millionths below #245** or 8.53 combined SE. The two measurements differ by 0.031 combined SE. The queued comparison includes its provisional uncertainty. The research scorer's new_record flag compares against its bundled reference. QMBL has yet to score this candidate.
+
+| Seed | Draws | Energy per site ± SE | Wall s | Warnings and checks |
+|---|---|---|---|---|
+| 8909601 | 65,536 | −0.4974694973 ± 0.0000249873 | 4291.5 | Hill 2.21, some split tail estimates below two. Energy R-hat 1.0011. Largest draw 3.54% of variance. |
+| 8909602 | 65,536 | −0.4974706313 ± 0.0000264932 | 1091.6 | Hill 2.56, log-amplitude R-hat 1.0310, energy R-hat 1.0091, modes and thermalization warnings including a 16.7% MSER cut diagnostic. Largest draw 3.74%. |
+
+Both used the planned 4,096 + 16 sweeps, with 256 × 16 tempered replicas and 1,024 untempered chains respectively. Minimum counts of guided physical moves were 2,454 and 2,378. Dense replays numbered 4,008 and 2. Checkpoint SHA-256 6eb942b7967c9494c1f812ef9c098b1f09f05376f80abdd6254e21c65c6fbae9. Reference configurations SHA-256 dc0262edb5e085e4d805a932f7052103c1cc3a026a65c7ac5d7b81d5f6a6455b. The research fixed-input check passed on all 256 configurations. The upstream fixed-input job is queued. The 96-site exports differ only in the coefficient block. All log amplitudes were identical under shuffled batch sizes 1, 31, 32 and 97 for each state. The full ZIP SHA-256 matches the artifact digest. Recomputing the energy and SE from the two raw cards reproduced the pair within 1e−12.
+
+## What transferred
+
+Use energy as the objective, and consider a modest squared-residual penalty when extreme local energies make the result hard to verify. In the paired screens the penalty lowered variance per site in all 128 chains on each cell. The changes were −0.001450 ± 0.000047 on 96 and −0.001598 ± 0.000062 on 108. It cost about 80 and 76 millionths in energy. For the full 96-site runs, divide Pauli variance by 16N. The two samplers changed from 0.005175 to 0.003846 and from 0.005837 to 0.003668. These are descriptive reductions of 26% and 37%. Both the checkpoint and seeds changed and the original second moment is unstable. This comparison does not isolate the cause of the improved error flag. No additional pairs or post-hoc cuts.
+
+The strongest improvement came from extending the space with diagonal products. Retaining a direction helped a little on both magnets. The [25+25 Hubbard control](2026-12-30-X-hubbard-charge-25-transfer-Codex.md) found no resolved advantage for retention. Every local exchange is evaluated here, while configuration averages remain sampled. For a fully contracted variance see [SOC 19](../research/impurity-variance-step/README.md).
+
+**Decision.** The 108-site preview is staged in the fork. The lower-variance 96-site proposal has passed local format checks. Await the upstream amplitude check before promoting the proposal to a branch. Withhold the energy-only 96 state. No new official record or public submission for these magnets. Independent remeasurement is the remaining test.
