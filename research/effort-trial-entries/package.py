@@ -74,7 +74,7 @@ Energy {e:.7f} ± {s:.7f}. The best listed value is {listed}.
 
 ## Measurement
 
-`energy_per_site` is the weighted mean of our runs of the verifier's `score` (v1.14.4, unchanged, on CPU, with `QMBL_ISOLATE=0` and a limit of 5.2 hours a run). No sample was clipped or left out.
+`energy_per_site` is the weighted mean of our runs of the verifier's `score` (v1.14.4, unchanged, on CPU, with `QMBL_ISOLATE=0`, on 4-core machines that limit a run to 6 hours, so the budget of samples was reduced beforehand where needed). No sample was clipped or left out.
 
 | run | seed | samples | energy | status | gates that did not pass outright |
 |---|---|---|---|---|---|
