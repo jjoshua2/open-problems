@@ -135,3 +135,57 @@ Traceback (most recent call last):
 OSError: [Errno 27] File too large
 shapes (1, 1) (1, 1, 2) (1, 1, 1)
 continue from h1h center 64 {'done': 2, 'part': None}
+start -24.328599540673203 largest bond 3000 center 64 dot 1
+one-site sweep 3 environments 234s
+   64->59 E=-24.328600 dw=0.0e+00 235s
+   59->54 E=-24.328600 dw=0.0e+00 242s
+   54->49 E=-24.328603 dw=1.3e-18 334s
+   49->44 E=-24.328627 dw=4.5e-18 446s
+   44->39 E=-24.328660 dw=7.2e-18 570s
+   saved at center 39
+   39->34 E=-24.328692 dw=1.1e-17 705s
+   34->29 E=-24.328727 dw=1.0e-17 804s
+   29->24 E=-24.328759 dw=1.3e-17 899s
+   24->19 E=-24.328782 dw=1.4e-17 998s
+   19->14 E=-24.328797 dw=4.3e-17 1077s
+   saved at center 14
+   14->9 E=-24.328799 dw=3.5e-17 1149s
+   9->4 E=-24.328799 dw=4.7e-19 1152s
+   4->0 E=-24.328799 dw=5.6e-20 1152s
+   saved at center 0
+one-site sweep 3 lowest -24.328799 bond 3000 1160s
+one-site sweep 4 environments 175s
+   0->5 E=-24.328799 dw=0.0e+00 176s
+   5->10 E=-24.328799 dw=3.4e-20 181s
+   10->15 E=-24.328800 dw=9.2e-18 239s
+   15->20 E=-24.328806 dw=1.2e-17 321s
+   20->25 E=-24.328815 dw=2.5e-17 402s
+   25->30 E=-24.328827 dw=3.1e-17 491s
+   30->35 E=-24.328841 dw=5.1e-17 581s
+   saved at center 35
+   35->40 E=-24.328853 dw=7.6e-17 675s
+   40->45 E=-24.328866 dw=8.9e-17 754s
+   45->50 E=-24.328874 dw=2.6e-16 834s
+   50->55 E=-24.328875 dw=1.5e-16 891s
+   55->60 E=-24.328875 dw=6.3e-19 893s
+   60->64 E=-24.328875 dw=3.6e-20 894s
+   saved at center 64
+one-site sweep 4 lowest -24.328875 bond 3000 903s
+before -24.32887530532696 64 LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLK
+Traceback (most recent call last):
+  File "/home/claude/work/tj1/ghost.py", line 114, in <module>
+    if ket.center == N: export()        # only from the right end, where the tensors are left-coupled
+                        ~~~~~~^^
+  File "/home/claude/work/tj1/ghost.py", line 62, in export
+    print('before', en(), ket.center, ket.canonical_form); k = d.copy_mps(ket, tag='X'); py = tensors(d, k, N+1); print('after', d.expectation(k, mpo, k), d.expectation(k, im, k), k.canonical_form, k.info.get_max_bond_dimension()); meta, data = [], []
+                                                                                                                                 ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/claude/work/venv/lib/python3.13/site-packages/pyblock2/driver/core.py", line 7265, in expectation
+    me.init_environments(iprint >= 2)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+RuntimeError: StateInfo::load_data on 'h1h/scr/F.MPS.INFO.X.LEFT.39' failed.
+shapes (1, 1) (1, 1, 2) (1, 1, 1)
+continue from h1h center 64 {'done': 4, 'part': None}
+start -24.32887530532696 largest bond 3000 center 64 dot 1
+before -24.32887530532696 64 LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLK
+after -24.32887530532693 0.9999999999999988 LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLS 3000
+blocks 1519 MB 549.413524

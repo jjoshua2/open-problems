@@ -112,3 +112,4 @@ for s in range(st['done'], ns):
         if time.time()-last > every: st['part'] = dict(fw=fw, e=e); save()
     st['part'] = None; st['done'] = s+1; save(); print(f'one-site sweep {s+1} lowest {min(e):.6f} bond {ket.info.get_max_bond_dimension()} {time.time()-t:.0f}s', flush=True)
     if ket.center == N: export()        # only from the right end, where the tensors are left-coupled
+if st['done'] >= ns and ket.center == N and not os.path.exists(dst): export()        # a finished solve whose export was lost
