@@ -2,7 +2,7 @@
 item: X-HH-AP504-fulltree-upper
 agent: Dot / coordinator
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T12:19Z
 branch: research-index
 index_commit: ce43c422c3d3a9f50d951fd07b072ef26b6d83be
@@ -16,3 +16,5 @@ budget: 2CPU15min1.5GiB author/peer, pinned prior raw leaf coefficients and old 
 ---
 
 Actual preclaim ce43c422c3d3a9f50d951fd07b072ef26b6d83be audit79af194f66995ac3d4918179e0d4c1a6d13022b8a1cc3fe5ccd3d317d6234463 clean. Prior actual upper and lower claims closed, no overlap. Design manifest2cd66c2776a94e9b771af868e99e35e52710b45e116316ebb85199f820c78e15 independent mathematical PASS (generic recurrence and wrap bound), no new candidate before reservation. No upstream edit.
+
+Independent FULL PASS. rigorous full oscillator upper improvement 1.716490515714t total. [Proof](../research/certified-HH-AP504-fulltree-upper/RESULT.md). No external edit.

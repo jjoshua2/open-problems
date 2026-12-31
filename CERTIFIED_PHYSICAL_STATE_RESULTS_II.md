@@ -1628,3 +1628,7 @@ Prior defect operator H≥11I−(87/5)P_cb with rank2 P, plus two translated fix
 ## Actual tV P16 V10 auxiliary N8 exact finite momentum splitting (December 31 UTC)
 
 Inherited exact rank2 checkerboard pole and independently verified complete signed momentum blocks establish unique ground K=(0,0) at [-1.057894059911091,-1.057894059911090]t and first excited K=(π,π) at [-1.057893941051452,-1.057893941051451]t. Both intervals width1e−15t, unique FP32. Strict finite splitting [1.18859638e−7,1.18859640e−7]t; gap above pair≥12.057893941051451t. No exact degeneracy, TDL/phase or official N5 row claim. [Proof](research/certified-tV-P16-V10-N8-momentum-precision/RESULT.md).
+
+## Actual Holstein P12 e4: tighter certified nonzero-spin separation (December 31 UTC)
+
+Single fixed J31 rational repair includes prior two failed outside neighbors, all 1,101,100 rows independently strictly positive, infinite tail unchanged. S>=1 pole −10.764619603198t and prior ground upper −10.788619603198t certify every S>=1 sector lies at least 0.024t above the ground, +0.0015t or 6.67% over prior. Not ordinary first gap or S0 uniqueness, not ground energy change. [Proof](research/certified-Holstein-P12-S1-localrepair31/RESULT.md).

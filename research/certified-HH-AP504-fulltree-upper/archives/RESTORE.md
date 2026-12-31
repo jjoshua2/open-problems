@@ -1,0 +1,1 @@
+Concatenate author.part* in numeric order; gzip SHA-256 36a0b25376cf50eef819d84b69dc2239401311073880f102890036411d78e1dd. Extract into separate directory and verify AUTHOR.sha256 (local restore passed). Independent peer replay transcript is separate, not a manufactured peer archive.

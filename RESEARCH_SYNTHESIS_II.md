@@ -1914,3 +1914,9 @@ AP504 two fixed rational seam-response layers convert original 6-site blocks→1
 ## Local positive-witness repair also needs exact outside-neighbor margins (December 31 UTC)
 
 P12 Holstein .024 spin target has valid full tail and 29 bad rows; exact DD inverse and single ceil ≤1390 pass, but two mirrored outside rows become negative, while 227 affected neighbors remain positive. [Independent proof](research/certified-Holstein-P12-S1-localrepair/RESULT.md). This scopes the fixed repair failure, not physical infeasibility. Raw q archive authentication and complete original row replay also resolve proof provenance despite an unexplained historical derived checksum mismatch (preserved, not silently changed).
+
+## Full coherent seam hierarchy and local witness repair (December 31 UTC)
+
+AP504 balanced tree composes old 24-site tiles via exact 25-context recursion, keeping full oscillator states; all 503 ordinary bonds and true AP wrap bounded by 4(2a)^20t. New rigorous upper improves by 1.716490515714t without tuning. [Proof](research/certified-HH-AP504-fulltree-upper/RESULT.md). This is a scalability result, not exact ground equality.
+
+P12 J31 adds the two exact failed outside labels of the prior J29. One fixed exact clipped-RHS solve/ceil yields strict full row positivity, spin separation increases from 0.0225 to 0.024t. [Proof](research/certified-Holstein-P12-S1-localrepair31/RESULT.md). Transfer lesson: local witness correction needs exact affected-neighbor losses and full replay; preserve scoped failures. No ground registry change.

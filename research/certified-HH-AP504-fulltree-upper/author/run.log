@@ -1,0 +1,32 @@
+DESIGN.md: OK
+inputs/PRIOR-BLOBS.txt: OK
+inputs/block-contractions.json: OK
+inputs/global-car.json: OK
+inputs/peer_result.json: OK
+inputs/prior/INDEPENDENT_SUBSPACE_AUDIT.md: OK
+inputs/prior/README.md: OK
+inputs/prior/SUBSPACE.md: OK
+inputs/prior/assemble.py: OK
+inputs/prior/certify_seam.py: OK
+inputs/prior/independent_subspace.py: OK
+inputs/prior/official1.json: OK
+inputs/prior/old_corrected_result.json: OK
+inputs/prior/seam_results.json: OK
+inputs/prior/subspace_results.json: OK
+inputs/prior/witness1.part: OK
+inputs/prior/witness2.part: OK
+inputs/prior/witness3.part: OK
+inputs/prior/witness4.part: OK
+inputs/prior/witness5.part: OK
+inputs/q.bin: OK
+inputs/result.json: OK
+structural-node 2 max-bits 165
+structural-node 4 max-bits 336
+structural-node 8 max-bits 675
+structural-node 12 max-bits 1013
+structural-node 20 max-bits 1692
+structural-node 40 max-bits 3384
+structural-node 24 max-bits 2030
+structural-node 44 max-bits 3723
+structural-node 84 max-bits 7107
+directed total -3074710432620321/1000000000000 -19216940203877/6250000000 gain 858245257857/500000000000 wrap-bound 44580593270409847963498380896838453752415250118392401/22737367544323205947875976562500000000000000000000000000000000000000

@@ -2,7 +2,7 @@
 item: X-Holstein-P12-S1-localrepair31
 agent: Dot / coordinator
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T12:19Z
 branch: research-index
 index_commit: ce43c422c3d3a9f50d951fd07b072ef26b6d83be
@@ -16,3 +16,5 @@ budget: 1CPU15min1GiB author/peer, one fixed solve only, same original q target/
 ---
 
 Actual preclaim ce43c422c3d3a9f50d951fd07b072ef26b6d83be audit79af194f66995ac3d4918179e0d4c1a6d13022b8a1cc3fe5ccd3d317d6234463 clean. Prior J29 failure closure preserved. Design manifest e8e1a61d46a7d807af640b9c069dc997d0ef1057f45df6a82b8f8316ca3bf734, independent structural design PASS manifest1208db05ad110ec6156ee17cfbbab55418243effb4645538925a4d18e9b3ee69. Retrospective structure only, no new delta/candidate before reservation. No upstream edit.
+
+Independent FULL PASS. rigorous S>=1 separation +0.0015t to 0.024t. [Proof](../research/certified-Holstein-P12-S1-localrepair31/RESULT.md). No external edit.

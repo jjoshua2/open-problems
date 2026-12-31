@@ -3092,3 +3092,11 @@ Exact two fixed seam layers with same rational a, complete physical coherent osc
 | Actual QMBL instance | Certified physical upper per site | QMBL storage total upper | Method and scope | Proof |
 |---|---:|---:|---|---|
 | HubbardHolstein/chain_504_A_e504_U1_w5_g4 | −1524302550647/250000000000 (−6.097210202588) | −3072.993942104606 | Rigorous directed full physical hierarchical 21×24-site trial, 252+252, two fixed seam layers | [Independent proof](research/certified-HH-AP504-hierarchical-seam-upper/RESULT.md) |
+
+## HH AP504 full fixed tree (December 31 UTC)
+
+All 83 ordinary seams and rigorous true AP wrap included; physical oscillator Rayleigh upper improves by 1.716490515714t. Lower unchanged; no exact ground equality.
+
+| Actual QMBL instance | Certified physical upper per site | QMBL storage total upper | Method and scope | Proof |
+|---|---:|---:|---|---|
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | −3050307968869/500000000000 (−6.100615937738) | −3074.710432620320 | Exact full tree, 252+252, full coherent oscillator | [Independent proof](research/certified-HH-AP504-fulltree-upper/RESULT.md) |
