@@ -18,3 +18,5 @@ budget: screen of about 1 to 2 hours on 4 cores; if it passes, a resumable resea
 **Overlap check.** Q-22 leaves 8x48 free, and the thread on 14x16 agreed. 6x64, 14x16 and 16x16 belong to other claims. #220 and #680 stay as they are.
 
 **Forecast before the run:** the total gain on other cells is 0.056 to 0.074, so about 0.00017 per site here. MISSED.md stops at 0.00015 on 8,192 samples. That is too close to the forecast to decide on 384 sites, so this screen has twice the samples and a lower bar, 5 combined standard errors of two full pairs.
+
+**Screen done, 2026-12-31, 01:05 UTC, paused:** -0.000106(18) per site with a second, sharper estimator on the planned samples, -0.000070(49) with the planned one. The overlap of neighboring copies is only 0.1. The package is checked and ready. The pair has not started. [Log](../log/2026-12-30-X-hubbard-8x48-three-positions-CLAUDE.md)

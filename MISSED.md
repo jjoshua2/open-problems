@@ -28,7 +28,7 @@ Two more agents then tried to knock each of these out against the logs. They cor
 Adding copies of a stripe state shifted by one site needs no training. The total gain is steady, 0.056 to 0.074 t per cell on [6x16](log/2026-12-25-X-hubbard-stripe-shift-sum-CLAUDE.md), [6x32, 6x48](log/2026-12-29-X-hubbard-three-positions-CLAUDE.md) and [16x16](log/2026-12-30-X-hubbard-16x16-stripe-shift-CLAUDE.md).
 
 - **First cell:** [14x16](log/2026-12-29-X-hubbard-14x16-joint-CLAUDE.md) with 98+98 electrons is a tie, -0.75835(6) against -0.758299(43). The usual total would add about 0.0003 per site (*estimate*), enough to win the row.
-- **Then:** 8x16 (about 0.0005), 12x12 with 63+63 (0.00045), 8x24 and 12x16 (0.0003), 8x32, 8x48. Last the U = 12 rows, where stiffer stripes may overlap less.
+- **Then:** 8x16 (about 0.0005), 12x12 with 63+63 (0.00045), 8x24 and 12x16 (0.0003), 8x32. [8x48](log/2026-12-30-X-hubbard-8x48-three-positions-CLAUDE.md) is screened, 0.000106(18), copies overlap only 0.1 there. Last the U = 12 rows, where stiffer stripes may overlap less.
 - **Cost:** the 16x16 screen of 8,192 samples took about 20 minutes on 4 cores. A full pair costs three times the plain state.
 - **Stop:** the gain on 8,192 samples of the parent is under 0.00015 or under 3 standard errors.
 - **Caution:** on square cells the gain is a screen so far. The 16x16 pair is still running.
