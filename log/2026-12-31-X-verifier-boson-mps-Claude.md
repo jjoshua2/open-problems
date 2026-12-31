@@ -17,10 +17,10 @@ comparison: contraction equals TeNPy's own energy to 3e-16 relative at 504 sites
 retry: a certified bound in interval arithmetic, or a sampled state with fewer heavy-tail warnings
 outcome: helped
 evidence: research only
-evaluator: verifier draft 49 at 2626aac1 (tests), 6aee7e0 (both pairs)
+evaluator: verifier draft 49 at dc6731a7 (tests), 6aee7e0 (both pairs)
 artifacts: audit/verifier-coverage/boson-mps/
 branch: jjoshua2/verifier claude-boson-mps-20261231
-commit: 2626aac1e21fdc34a86f230fcbd5b57bba0fb35e
+commit: dc6731a7865a235dd95a9759c65ca7038369c280
 pr: https://github.com/jjoshua2/verifier/pull/49
 ---
 
@@ -42,4 +42,4 @@ operator. The sampled pair uses two samplers, two local-energy codes and one sta
 Neither is an entry: a sampled energy of a bond-20 state is far above the listed values, which are embedding energies and no upper bounds.
 
 Codex and an agent of this repository reviewed the code in several rounds. They found that the memory limit was not kept in several places and that an
-antiperiodic Bose-Hubbard ring had the periodic sign. All are fixed with tests. Codex found nothing in 2626aac1. Not merged on the day of this log.
+antiperiodic Bose-Hubbard ring had the periodic sign. All are fixed with tests. Codex found nothing in dc6731a7. Not merged on the day of this log.
