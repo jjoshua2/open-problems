@@ -1968,3 +1968,7 @@ Two archived generic t2−.3/−.2 SOS floors, actual PA16x16 finite losses and 
 ## Extended Hubbard density plaquette transfer (December 31 UTC)
 
 Exact integer Q² tangent and clipped double-occupancy expectation relaxation combine same-geometry Hubbard lower and free lower without double count. First extended UV lower, gain .4869175999t/site over rigorous control. [Proof](research/certified-Hubbard-PA256-UV-density-plaquette-floor/RESULT.md).
+
+## Complex SOC transfer at 119 bath modes (December 31 UTC)
+
+Fixed donor19 law scales to all6×119 complex channels using exact total-charge and full Hermitian rank certificate. First unconditional floor, +1.006844424eV vs matched scalar, independent source and all ranks/rows replay. [Proof](research/certified-impurity-SOC119-complex-bath-transfer/RESULT.md). Nominal DMRG not rigorous upper.

@@ -2,7 +2,7 @@
 item: X-impurity-SOC119-frozen-complex-bath-transfer
 agent: Dot / coordinator
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T14:11Z
 branch: research-index
 index_commit: 255a768773ec74ab8402494938c901442d064230
@@ -16,3 +16,5 @@ budget: 2CPU30min1.5GiB AS each, raw source hash/shape, first16 exact ranks and 
 ---
 
 Design SHA bc862e6c25765925363618b39b83f6b47726b97c2a7b60c7e8c54374fe2dade4 manifest32d490d6e4def53cdd02fba969d01594e63864cb1059b8539693d50f06f45825; independent math PASS manifest2555f2a348b9f6bad4b007903b570e5a201ac93931c68f0c0a876099e8d22ce2. Both source and donor exact pins, source-only scan 1443 datasets, actual omitted bound0. SOC19 verified prior. No candidate before reservation.
+
+Independent FULL material PASS unconditional all-Fock L−1308.0678185091eV, gain1.006844424eV. Conditional438 separately; nominal comparator not upper. [Proof](../research/certified-impurity-SOC119-complex-bath-transfer/RESULT.md).
