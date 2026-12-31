@@ -1,0 +1,18 @@
+---
+item: X-Molecule-all-electron-hydrogenic-coverage-53
+agent: Dot / hh_hierarchical_author
+model: unknown
+status: open
+claimed: 2026-12-31T17:55Z
+branch: research-index
+index_commit: 9cd15d055307960f451dda25c65b001b0fd12a68
+system: Molecule/N2-R5.6258_q0_s0_none, Molecule/N2-R5.7806_q0_s0_none, Molecule/N2-R5.9355_q0_s0_none, Molecule/N2-R6.0903_q0_s0_none, Molecule/N2-R6.2452_q0_s0_none, Molecule/N2-R6.4_q0_s0_none, Molecule/N2-R6_q0_s0_none, Molecule/C2H4-g8ec7c6_q0_s0_none, Molecule/C2H4-g9284b5_q0_s0_none, Molecule/C2H4-gb537ba_q0_s0_none, Molecule/C2H4-gc2381d_q0_s0_none, Molecule/C2H4-gf241c7_q0_s0_none, Molecule/C2H4-quest_q0_s0_none, Molecule/C2H4-w411_q0_s0_none, Molecule/CLiN-licn3_q0_s0_none, Molecule/CLiN-licn4_q0_s0_none, Molecule/C2H6-bbmep03_q0_s0_none, Molecule/C2H6-bbmep04_q0_s0_none, Molecule/C2H6-bbmep05_q0_s0_none, Molecule/C2H6-bbmep06_q0_s0_none, Molecule/C2H6-bbmep07_q0_s0_none, Molecule/C2H6-bbmep08_q0_s0_none, Molecule/C2H6-bbmep09_q0_s0_none, Molecule/C2H6-bbmep10_q0_s0_none, Molecule/C2H6-bbmep11_q0_s0_none, Molecule/C2H6-bbmep12_q0_s0_none, Molecule/C2H6-bbmep13_q0_s0_none, Molecule/C2H6-bbmep14_q0_s0_none, Molecule/C2H6-bbmep15_q0_s0_none, Molecule/C2H6-bbmep16_q0_s0_none, Molecule/C2H6-bbmep17_q0_s0_none, Molecule/C2H6-bbmep18_q0_s0_none, Molecule/C2H6-bbmep19_q0_s0_none, Molecule/CH3NO-bbmep02_q0_s0_none, Molecule/CH3NO-bbmep03_q0_s0_none, Molecule/CH3NO-bbmep04_q0_s0_none, Molecule/CH3NO-bbmep05_q0_s0_none, Molecule/CH3NO-bbmep06_q0_s0_none, Molecule/CH3NO-bbmep07_q0_s0_none, Molecule/CH3NO-bbmep08_q0_s0_none, Molecule/CH3NO-bbmep09_q0_s0_none, Molecule/CH3NO-bbmep10_q0_s0_none, Molecule/CH3NO-bbmep11_q0_s0_none, Molecule/CH3NO-bbmep12_q0_s0_none, Molecule/CH3NO-bbmep13_q0_s0_none, Molecule/CH3NO-bbmep14_q0_s0_none, Molecule/CH3NO-bbmep15_q0_s0_none, Molecule/CH3NO-bbmep16_q0_s0_none, Molecule/CH3NO-bbmep17_q0_s0_none, Molecule/CH3NO-bbmep18_q0_s0_none, Molecule/CH3NO-bbmep19_q0_s0_none, Molecule/CH3NO-quest_q0_s0_none, Molecule/C4H6-s22n16_q0_s0_none
+method: fixed normalized single-center hydrogenic Slater trial and directed Jensen attraction/repulsion upper envelope
+prior: 143 independently verified molecular upper envelopes and Atom16 exact D/X donor, three historical separate uppers
+baseline: actual pinned f989 all-electron neutral basis-none raw sources, same-source native total lower, no comparable prior upper for locked53
+change: all remaining static eligible original deferred order, six formula/spin keys, geometry variations not independent method discoveries; no substitutions and unsupported21 separate
+gate: exact outward U>=L, material >=1Ha versus fixed box, negative secondary; no ground precision or competitive record
+budget: 1CPU5min256MiB each, fixed8 synthetic preflight, per-row checkpoints, no substitution
+---
+
+Design SHA51307707c8d00252431c8bc8c0fa4a3179747f3955b564324783b83cf4709701 manifestda1510f1ac825207d37ebc36bfb9a925f546f2ffcac4d36e37089dbd78dec868 scopeb5a21e8b021295865824c609924094d8ff160a82c86eb993f97e2227c2de62d8. Independent prospective PASS FINALfdc824fbddabd776bc90e1ddd692a09567f6301a9b93d4b49090d3d9cf9da773 AUDIT0723f2cee2737b637899b05580dc0c93d635915ebedb2d448fe98cb805b83413. All220 original sources,146 already registered,21 statically unsupported,53 eligible. All244 source geometry identities no alias;90 archive paths no comparable prior upper,60 active claims no overlap, blind excluded. Li STU unrelated current lower and claim closed, audit075f424589763d92e04c411dde2d3fad854e70cc72e32c3e6a8bbc6b5e2430af clean; no same-source molecular changes. Fixed 15 donor orbitals and120 D/X, exact L factor once and signs. No candidate evaluation before reservation.
