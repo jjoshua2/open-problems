@@ -9487,3 +9487,11 @@ Rational infinite-tail barrier independently exact, then sole fixed six-coeffici
 | QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
 |---|---:|---:|---|---|
 | HubbardHolstein/chain_8_O_e8_U8_w0.25_g0.5 | -1325709251973/1000000000000 t/site | -1325709251973/125000000000 | HH-O8-U8-REFLECTION-M9-LOCALREPAIR | ready; independently exact full infinite-oscillator norm-lumped lower |
+
+## HH-FIVE-WINDOW-JOINT-AP504 — exact full oscillator material lower (December 31 UTC)
+
+Fixed joint local competing (2,2)/(2,3) sectors and PH/spin mates; full20m exact rows, exact simultaneous oscillator tails, independent matched global DP all256×504. Fixed-charge diagonal opt attained by literal alternating word; no physical energy equality. +.552320608644t total. [Proof](research/certified-HH-five-window-joint-AP504/RESULT.md).
+
+| QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| HubbardHolstein/chain_504_A_e504_U1_w5_g4 | -6187/1000 t/site | -389781/125 | HH-FIVE-WINDOW-JOINT-AP504 | ready; independently exact full oscillator finite lower |

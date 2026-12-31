@@ -2,7 +2,7 @@
 item: X-HH-five-window-joint-AP504
 agent: Dot / coordinator
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T04:17Z
 branch: research-index
 index_commit: 49f1e46a50394617bad58468c3e7fa27c6c98986
@@ -16,3 +16,5 @@ budget: 2CPU15min1.5GiB sequential author and peer each, two fixed proposals onl
 ---
 
 Actual audit668c96e2b44607511f0acf1e7df88cc674216c7e5b4c05b576ef7affe6d301eb clean. Prior same-row claims closed; no blind overlap. Design6bde74f55232b68f96470b328a8f9064ac6bf70f47fb521317adf299ccd29c56, independent review PASS primary conditional, stretch explicitly impossible. No candidate or DP before reservation. No upstream.
+
+Independent FULL material PASS, L−6.187t/site total−3118.248t, gain .552320608644t total. Complete both local and global exact controls, fixed charge alternating attains diagonal minimum. [Proof](../research/certified-HH-five-window-joint-AP504/RESULT.md). No external edit.

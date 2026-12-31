@@ -1902,3 +1902,7 @@ HH O8 reflection M9 exact rational tail passed but one FP64 normalized eigensolv
 ## Parity-aware kinetic-shell support is necessary but not sufficient for joint-sector exclusion (December 31 UTC)
 
 Analytic K5 parity and combinatorics correctly select a genuine177-state T≤−16 block with Q floor−12, unlike previous absent T−18 shell. Exact matched C0 and single retained rank-one dual witness still fail. [Independent proof](research/certified-Hubbard-P16-N8-U2-K5-parity-shell/RESULT.md). Distinguish valid strengthened comparison, failed sufficient positivity proof, and actual physical low spectrum; the last was not inferred.
+
+## Competing exact diagonal words guide joint rather than sequential local certification (December 31 UTC)
+
+AP504 current minimizer uses half of windows in untreated sector, but an older literal alternating word caps a proposed single-sector gain below material. Joint fixed scalar −.287 in both relevant sectors clears both known limiting words; full exact tail rows and global min-plus certify +.0010958742235/site, total+.552320608644t. Alternate fixed-charge word attains relaxed diagonal minimum. [Independent proof](research/certified-HH-five-window-joint-AP504/RESULT.md). Preflight competing words upper bounds the proposed diagonal lower estimator, not physical ground; do not spend on mathematically blocked gates.

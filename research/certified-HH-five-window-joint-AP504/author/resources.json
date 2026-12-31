@@ -1,0 +1,19 @@
+{
+  "status": "PROOF_COMPLETE",
+  "record": {
+    "22": {
+      "returncode": 0,
+      "elapsed": 8.231014609002159
+    },
+    "23": {
+      "returncode": 0,
+      "elapsed": 15.65590604901081
+    }
+  },
+  "returncode": 0,
+  "elapsed": 17.465627406010753,
+  "peak_rss_kib": 327424,
+  "user": 25.979317,
+  "sys": 1.37694,
+  "min_memavail_kib": 3783976
+}
