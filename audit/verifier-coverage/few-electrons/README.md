@@ -39,4 +39,8 @@ agree to 3e-9 hartree. They are candidates for when a verifier of QMBL covers th
 | `Atom/Na_q0_s1_none_ccecp` | 1696977022, 2936296321 | -0.1862061256 | -0.1862061256 |
 | `Atom/Na_q0_s1_none_stu` | 2479889976, 3990222581 | -0.1821270440 | -0.1821270440 |
 
+**A correlated state.** The partial waves up to l = 4 of beryllium with eCEPP and core polarization, energy -1.0120132, pass a full pair: seeds
+3054007242 and 2488262896, -1.01196183 ± 0.000047 and -1.01202725 ± 0.000041, mean -1.0119989 ± 0.0000310. This tests the part of the core polarization that
+couples the electrons.
+
 Scripts: `two.py L m rows...`, `make.py row` with `state_one.py`, and `make_two.py row L m` with `state_two.py` for the verifier.
