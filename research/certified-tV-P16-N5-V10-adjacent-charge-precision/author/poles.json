@@ -1,0 +1,38 @@
+[
+  {
+    "label": "N4-c0",
+    "expected": 0,
+    "receipt": "n 140 negative 0 pass 1 min 6714331227252049702717496 matrix_bound 13648288933121317530762844569600 entries 9870",
+    "seconds": 0.019498071997077204
+  },
+  {
+    "label": "N4-c1",
+    "expected": 0,
+    "receipt": "n 112 negative 0 pass 1 min 22509908911282189223034784 matrix_bound 8734904917197643219688220524544 entries 6328",
+    "seconds": 0.010797902999911457
+  },
+  {
+    "label": "N4-c2",
+    "expected": 0,
+    "receipt": "n 112 negative 0 pass 1 min 16668524204626876269165288 matrix_bound 8734904917197643219688220524544 entries 6328",
+    "seconds": 0.010552363004535437
+  },
+  {
+    "label": "N4-c3",
+    "expected": 1,
+    "receipt": "n 112 negative 1 pass 1 min 1352788904947517911170016 matrix_bound 9814683957255774073350996885504 entries 6328",
+    "seconds": 0.010658276994945481
+  },
+  {
+    "label": "N4-c4",
+    "expected": 0,
+    "receipt": "n 112 negative 0 pass 1 min 22391398586427358675550016 matrix_bound 8734904917197643219688220524544 entries 6328",
+    "seconds": 0.01142192400584463
+  },
+  {
+    "label": "N6-c2",
+    "expected": 1,
+    "receipt": "n 504 negative 1 pass 1 min 93210782283673172832833368 matrix_bound 26758870833010968125318244864328704 entries 127260",
+    "seconds": 0.4109942809882341
+  }
+]

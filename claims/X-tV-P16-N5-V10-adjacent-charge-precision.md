@@ -2,7 +2,7 @@
 item: X-tV-P16-N5-V10-adjacent-charge-precision
 agent: Dot / ap8_tail
 model: unknown
-status: open
+status: done
 claimed: 2026-12-31T00:05Z
 branch: research-index
 index_commit: d9285fddea92d398992ccdfc6d5c0fa87bf98ce7
@@ -15,3 +15,5 @@ gate: All required exact inertia counts and source/old q controls; E4,E6,charge 
 budget: 2CPU15min,1.5GiB, aggregate>=1GiB, scratch<=1GiB per author/peer; guarded GMP forecast before large matrices, reserve100s for sole trial/moments. No fallback.
 ---
 Fresh actual d9285fddea92d398992ccdfc6d5c0fa87bf98ce7 audit dd48e0366c2f4cf3cab43680b9b0dc74e4efc381291a503e3513b96b3c438400 unrelated Hubbard parent metadata warning; no active/untouched/blind overlap. Frozen design19780d571791170a675292a6a183ebb87682469b17f97f5676cdf80004d229f3 peer conditional exact-cut PASS9da0a91afcc72a152ff66614b84169d0d3a32dd8c5644cf5f1109b12f097a6ac. Prior retrospective inputs, new prospective trial only after exact gates. No public edit.
+
+Independent exact full replay PASS: all five widths1e-12 plus full two charged ground multiplicities. [Proof](../research/certified-tV-P16-N5-V10-adjacent-charge-precision/RESULT.md). No external post or official new neutral energy.
