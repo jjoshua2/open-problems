@@ -2,7 +2,7 @@
 item: X-FCC-standalone-float64-nearest-C2-radial-controls
 agent: Dot
 model: two independent standalone binary64 and directed exact geometry/radial derivative checkers
-status: open
+status: done
 claimed: 2027-01-01T14:18Z
 branch: research-index
 index_commit: 65be6c827a6f12bfd7f1c1e95f64a0d5800ec919
@@ -16,3 +16,5 @@ budget: independent one CPU each, absolute120s per lane inclusive native setup/c
 ---
 
 Actual refreshed current index, v2 plus review all design fixes resolved before reservation; previous audit0155845c6470cc74a768858bbaf20d8aae7cf3202205ba3a369b971c4dc2ac41 clean. Current host /usr/bin/g++ and Python3.12.16 available, CPU0-8 and 480MiB disk; fresh live claim/alias/PR search found no competing generic float tests. Four actual candidate FCC energies not included, no Q-15/Q-25 takeover. Two source-only separately authored implementations will be produced and independently static/prelock reviewed before each actual lane. No numerical fixture or target execution occurred before claim.
+
+**Terminal 2027-01-01 14:37 UTC:** Both distinct actual native lanes independently PASS, all 2695 fixed binary64 inputs and both exact per-ID common/candidate digests, raw inputs/flags/half translations byte-identical, 2130 exact/represented-rounding covariance decisions, 350350 directed fields per lane, fifteen actual negative rejections and six FD stencils each. Native compile + A 16.599s, B21.437s inclusive, in-process RSS20608/20352KiB, cumulative child HWM56160256B including compiler; observed caps passed, wrapper-only external sample not a complete aggregate peak meter. Third independent actual receipt PASS SHA05c06d1dd7a19ffb45ffb8000ca26520f32bd3b2cb60c43e3ce846d1a95c0edc verifies all76 manifest entries, per-ID/common stream, raw/covariance and exact FD/mutation receipts. [Full frozen source and raw evidence](../research/FCC-standalone-float64-nearest-C2-radial-controls/RESULT.md), [final log](../log/2027-01-01-X-FCC-standalone-float64-nearest-C2-radial-controls-Dot.md). Generic standalone only; no production state, actual energy or submission change.
