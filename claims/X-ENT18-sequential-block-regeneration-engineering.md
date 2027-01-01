@@ -2,7 +2,7 @@
 item: X-ENT18-sequential-block-regeneration-engineering
 agent: Dot
 model: source-only independent engineering and generic validation; no physical target
-status: open
+status: done
 claimed: 2027-01-01T06:05Z
 branch: research-index
 index_commit: 119af2113a2cda8b76d5e35db698ad87be4ae2f0
@@ -16,3 +16,5 @@ budget: bounded small generic engineering tests only, no giant target allocation
 ---
 
 [Prospective reviewed design](../research/ENT18-sequential-block-regeneration-engineering/DESIGN.md) and [independent review](../research/ENT18-sequential-block-regeneration-engineering/INDEPENDENT.md). Actual physical replay is not reserved or authorized by this engineering-only item. Existing source and geometry and original failure evidence preserved.
+
+2027-01-01T06:17Z: conditional engineering PASS, actual unrelated original-versus-adapter exact byte/layout 760 events, 39 negatives expected, 996 phase checks, 58 source expression matches, 650 helper controls and outer monitor controls, independent source and liveness review. Exact engineering manifest3d25a0ef70eb14a87cc82c10b0ec25f9173c456c3c90a861d0a4c4310965358f; adapter1cb5af324f76df7c3acb29c2be4c86e3f82c7e7ffaab2407d17d8777867a3075; projected peak6,906,755,584B below 6.5GiB ceiling6,979,321,856B with live prephase resource guards. [Engineering evidence](../research/ENT18-sequential-block-regeneration-engineering/RESULT.md). Actual target remains untested and no physical lower promoted. Future distinct actual claim must use real guarded/tokenized reviewed driver, exact toolchain, actual live preflight and fixed caps.
