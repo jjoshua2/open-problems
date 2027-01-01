@@ -4,8 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-166 papers and other teams' entries, 235 formulas, 183 pieces of code, 73 ideas.
-166 papers and other teams' entries, 234 formulas, 181 pieces of code, 74 ideas.
+167 papers and other teams' entries, 240 formulas, 183 pieces of code, 74 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -92,6 +91,7 @@ How to add an entry: [README.md](README.md).
 | [The electrons per momentum across the ladder label a stripe determinant, and training can't change them](formulas/filling-per-momentum-labels-the-stripe.md) | ours | checked | Hubbard |  |
 | [Starting charge shells: RPA minus what the state already has](formulas/finite-shell-jastrow-start.md) | ours | derived | HEG2D | V-065, V-066, E-082, F-090 |
 | [Leading finite-size corrections for the 2D electron gas](formulas/finite-size-2d-long-wave.md) | paper | mismatch | HEG2D |  |
+| [A susceptibility ratio and a test for dark levels](formulas/finite-spin-probe-ratio.md) | standard | derived | J1J2 |  |
 | [Spin peak and cost of a winding singlet at fixed wavevector](formulas/fixed-q-spin-winding.md) | ours | derived | HEG2D | O-03, V-001, F-109 |
 | [Fixed-sector cluster-cover entropy bound](formulas/fixed-sector-cluster-cover-entropy.md) | ours | checked | Hubbard, method |  |
 | [Extend amplitude and kinetic prices to longer flows from two fitted lengths](formulas/flow-length-continuation.md) | ours | derived | HEG2D | E-074, E-075, E-076, E-077 |
@@ -102,6 +102,7 @@ How to add an entry: [README.md](README.md).
 | [Exact finite Slater gas baseline for ordered distinct Fourier products](formulas/free-factorial-shell-density.md) | ours | derived | HEG2D |  |
 | [Dilation and kinetic covariance of a frozen electron gas trial](formulas/frozen-density-dilation.md) | ours | derived | HEG2D | Q-06 |
 | [Energy penalty for using a J1-J2 state at a neighbouring J2](formulas/frozen-j2-transfer-penalty.md) | ours | checked | J1J2 | O-40, E-306 |
+| [Testing the size of a triples correction relative to pair excitations](formulas/gas-triples-pair-normalization.md) | ours | derived | HEG2D, HEG3D |  |
 | [The 30-term pair, dipole and quadrupole block behind a logarithmic gate](formulas/gated-pair-dipole-quadrupole-block.md) | ours | checked | HEG2D, HEG3D | E-092, E-093, F-096, V-012, E-118, V-093 … |
 | [Periodic Gaussian density field and the displacement made from it](formulas/gaussian-density-field.md) | ours | derived | HEG2D | V-039, V-042, E-039, E-040, V-043 |
 | [Sum over reciprocal vectors on a grid with a Gaussian window](formulas/gaussian-mesh-fourier-sum.md) | paper | checked | HEG2D | E-166 |
@@ -115,7 +116,9 @@ How to add an entry: [README.md](README.md).
 | [Length holdouts and compression errors in STO-6G hydrogen chains](formulas/hchain-length-holdout.md) | ours | derived | Hchain | O-43 |
 | [Alternating spin supports for fixed-spacing hydrogen binding](formulas/hchain-spin-support.md) | ours | derived | Hchain |  |
 | [Holstein model on a chain, and its checks](formulas/holstein-polaron-convention.md) | standard | checked | Holstein | E-140 |
+| [Bounding the energy lost to electron and phonon separability](formulas/holstein-separability-cost.md) | ours | derived | Holstein |  |
 | [Separate powers of hopping and exchange on a trial state (contains two Lanczos steps)](formulas/hopping-exchange-krylov-basis.md) | ours | derived | tJ | E-134, F-134 |
+| [Changing double occupancy with spectator pairs present](formulas/hubbard-changing-hop-fraction.md) | ours | derived | Hubbard |  |
 | [Bounded residual descent and a symmetrized one-edge energy estimator](formulas/hubbard-edge-energy.md) | ours | derived | Hubbard | N-05, O-39 |
 | [Hubbard Hamiltonian, boundary signs, filling and energy per site](formulas/hubbard-hamiltonian-convention.md) | standard | checked | Hubbard | E-129, E-130, V-102, F-133 |
 | [Excluding extra ground-state crossings by affine thresholds](formulas/hubbard-sector-exclusion.md) | standard | derived | Hubbard | E-131 |
@@ -181,6 +184,7 @@ How to add an entry: [README.md](README.md).
 | [Smooth periodic distance, its gradient, and the Gaussian field built on them](formulas/periodic-distance-and-gaussian-field.md) | ours | derived | HEG2D, HEG3D | V-101, V-100, V-019, V-084, V-085, E-029 … |
 | [Periodic all-dimensional kth-neighbor distance moment bound](formulas/periodic-kth-neighbor-moment-bound.md) | ours | derived | HEG2D, HEG3D |  |
 | [Joint endpoint forecasts of a fluid–crystal gap and its zero](formulas/phase-gap-endpoint-forecast.md) | ours | derived | HEG2D |  |
+| [Uniform energy decrease for a close planar Coulomb pair](formulas/planar-close-pair-relocation.md) | ours | derived | HEG2D |  |
 | [Backflow beyond half the cell, from plane waves](formulas/plane-wave-backflow-3d.md) | ours | checked | HEG3D | E-275 |
 | [Closed-form energy of the plane-wave determinant](formulas/plane-wave-hartree-fock-energy.md) | standard | checked | HEG2D, HEG3D | E-128 |
 | [Plane-wave Jastrow: one term, four normalizations in our codes](formulas/plane-wave-jastrow-conventions.md) | ours | checked | HEG2D, HEG3D | V-023, V-020, E-111, E-025, F-030, V-058 |
@@ -789,6 +793,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Effects of three-body and backflow correlations in the two-dimensional electron gas](papers/kwon-1993.md) | 1993 | HEG2D | variational, projected | yes for the variational rows; GFMC rows are projected | not opened |
 | [Self-learning Monte Carlo method in fermion systems](papers/liu-2017.md) | 2017 | HEG2D | none | no, it is a method paper with no electron-gas energies | part |
 | [Imaginary time density-density correlations for two-dimensional electron gases at high density](papers/motta-2015.md) | 2015 | HEG2D | projected, variational | same cells as PR 86 and hartree per electron, two columns are projected and the RPA column looks variational | part |
+| [Wigner crystallization in the plane](papers/muratov-simon-2026.md) | 2026 | HEG2D | exact | partly, classical electrostatic term at unit density only | part |
 | [A model for pairing in two-dimensional electron gases](papers/nagy-2009.md) | 2009 | HEG2D | none | no, it is a method paper with no electron-gas energies | abstract |
 | [Fast Ewald summation for electrostatic potentials with arbitrary periodicity](papers/shamshirgar-2021.md) | 2021 | HEG2D | none | no, it is a method paper with no electron-gas energies | part |
 | [Unified variational approach description of ground-state phases of the two-dimensional electron gas](papers/smith-2024.md) | 2024 | HEG2D | variational, projected | no for our square cells. The tabulated N 56 cell is rectangular, and the N 58 square energies are not printed | part |
