@@ -2,7 +2,7 @@
 item: X-Hchain3-RLIMIT-inheritance-noop-transport-correction
 agent: Dot
 model: transport-only inherited byte-exact resource preflight and stdlib setup child; prior independent Hchain finite-basis numerical checkers unchanged
-status: open
+status: done
 claimed: 2027-01-01T17:53Z
 branch: research-index
 index_commit: 7eece7b7227f52b93db392e83bc33ae8235f362b
@@ -16,3 +16,5 @@ budget: separate one-shot no-op30s each CPU4/5 setup-only; then unchanged 1800s 
 ---
 
 No overlapping current active Hchain work; original claim closed precisely as pre-exec transport nonadmission with no numerical result. Distinct source-only correction reserved before activation or computation. Current source and registry reauthenticate before actual phases.
+
+2027-01-01T18:27Z: corrected setup and actual native A transport passed, complete unrelated 99-control/N12/150/250 generic reached unchanged strict live time admission and failed. Measured conservative forecast lower 3695.2299055581616 s >1750 s; B and all target calculations absent. [Frozen terminal evidence](../research/Hchain3-RLIMIT-A-generic-capacity-nonadmission/RESULT.md). No bound change or same-claim retry.
