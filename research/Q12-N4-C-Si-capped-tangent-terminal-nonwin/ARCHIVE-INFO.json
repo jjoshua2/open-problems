@@ -1,0 +1,52 @@
+{
+  "compressed_sha256": "2b3da0296791e78c7662d540cf37f2bbaa1a6ec423a27f8dbb3b39901fc1b10d",
+  "compressed_bytes": 4831012,
+  "members": 59,
+  "parts": [
+    {
+      "path": "evidence.tar.xz.part-00.b64",
+      "file_sha256": "7267b185d17c73f6411e016f0b5cd749d33639fbfd50b9dd2933fd96014bee96",
+      "decoded_bytes": 700000,
+      "decoded_sha256": "2fbca37a042a44dd13fa59a190b9c0485174063f9ed55a2173d67010a5360af9"
+    },
+    {
+      "path": "evidence.tar.xz.part-01.b64",
+      "file_sha256": "15cb2d1ddf5cd0b911e8304e7990d0a418aa28dfb981fa65550a77ab03ec0e1d",
+      "decoded_bytes": 700000,
+      "decoded_sha256": "ae76d68d78effc250b0f81036afeba2589927d09331f63f34c8442503627fede"
+    },
+    {
+      "path": "evidence.tar.xz.part-02.b64",
+      "file_sha256": "fbbd1d0e1b30e4e02677c729b0a3320da07ade285a83f5c158301e199a026b3d",
+      "decoded_bytes": 700000,
+      "decoded_sha256": "a4bab482690ef8a0c7e29c1171ce60b76ee363c99dc4b1e251832a9a3a7f91a5"
+    },
+    {
+      "path": "evidence.tar.xz.part-03.b64",
+      "file_sha256": "501e2678a5bc8b7f9adf81255d7f503782ddd3b678f2813822f2b927b09170ee",
+      "decoded_bytes": 700000,
+      "decoded_sha256": "ea099f341fe809d8d2b4dfe2d7dd895ae7d33dd8fa95e270fcef3a4e6259b6da"
+    },
+    {
+      "path": "evidence.tar.xz.part-04.b64",
+      "file_sha256": "a1b48b8fb85a3badd2dbb5e494fa21783fbd40e0aca740ec98b343a51d5613d5",
+      "decoded_bytes": 700000,
+      "decoded_sha256": "dc1f8eb30c0e3ca42cb0041c553b7ee3f34fd7bc99d8fff233ba5f1e72162826"
+    },
+    {
+      "path": "evidence.tar.xz.part-05.b64",
+      "file_sha256": "a637a0c84eb929c8bb723f5c524e795800020c8de43ccba9a2da4eabf17862a3",
+      "decoded_bytes": 700000,
+      "decoded_sha256": "f12febb88bd5afdfb5d89ae29a74e8a3d2888d69a7f255e8b357e76104c9e7a3"
+    },
+    {
+      "path": "evidence.tar.xz.part-06.b64",
+      "file_sha256": "67bbb112ba36e3ae2f6030989776638ffe6ffb24187a7b12cb37f927910d8c9f",
+      "decoded_bytes": 631012,
+      "decoded_sha256": "79ab9531eae3afe56ab29b85839750786a3a211801f723c7ded579455f8a0c39"
+    }
+  ],
+  "redactions": [],
+  "uncompressed_tar_sha256": "7666622be281da49e92fd441571fd925d040e40b34113d3734cb24da290d7d40",
+  "restoration": "Decode each base64 part separately and concatenate raw xz bytes in order; tar -xJf restored complete archive. Exact xz decompression byte-identical to independently restored original local gzip archive. No scientific input/output or source bytes modified."
+}

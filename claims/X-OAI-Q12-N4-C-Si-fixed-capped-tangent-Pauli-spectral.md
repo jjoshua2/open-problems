@@ -1,7 +1,7 @@
 ---
 item: X-OAI-Q12-N4-C-Si-fixed-capped-tangent-Pauli-spectral
 agent: Dot
-status: open
+status: done
 claimed: 2027-01-01T22:56Z
 branch: research-index
 index_commit: 9b0038d1cc6c29a9c8e458028f1b45a96e0c4051
@@ -16,3 +16,5 @@ budget: each independent lane one CPU <=900s inclusive wall/CPU, AS512MiB RSS256
 **Overlap check.** Fresh current ref 9b0038d1cc6c29a9c8e458028f1b45a96e0c4051, root 7fdc947e4bf918308d943b22375cd1cedfd607c6, claims tree70f311f9d5958d0656356656aaca401418ea5313 exact nontruncated 1642 entries, prior preclaim ref e6b9…→current additions only distinct WaveE18 and universal abstract theorem. Current AGENTS/SWARM and prior related claims checked. Other named Li/Na/Mg/Be and all-electron verifier (closed, explicitly ECP excluded) are different instances, Q12 B/Al done with historical failed receipt audit outcomes unchanged. C/Si current active exact first coverage only, no existing same-K theorem or matching actual open claim found. Actual official twins independently reread by author and peer. Connector exact scope audit, not full fresh Python audit due full checkout storage. No target arithmetic before claim.
 
 [Design](../research/OAI-Q12-N4-C-Si-capped-tangent-spectral-design/DESIGN.md) SHA256 190bf824124a5ebb3f57d2289435aef0ad6220a612e97131db4db74f3aca; [independent prospective PASS](../research/OAI-Q12-N4-C-Si-capped-tangent-spectral-design/REVIEW.md) SHA256 e83401030b62816d92377f3a7071b8c1e821ad61da68f22e0865bdd945ff6578; [independent universal incidence proof](../research/certified-OAI-Q12-three-active-coulomb-reserve/UNIVERSAL-N-TRIPLE-INCIDENCE.md) at9b0038d1cc6c29a9c8e458028f1b45a96e0c4051.
+
+**Progress.** Fixed actual combined NONWIN: A capacity nonadmission before physical target, B native actual proof complete but both material gates miss, no independent paired target proof. Even a tighter A accepted threshold cannot rescue B-alone result under common-min gate; no retry or registry update. [Complete independent terminal audit and evidence](../research/Q12-N4-C-Si-capped-tangent-terminal-nonwin/RESULT.md).
