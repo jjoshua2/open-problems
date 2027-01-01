@@ -9828,3 +9828,12 @@ Actual literal ordinary triangular periodic L8×8 J2/J1=1/8. Previously left at 
 | Hubbard/square_16_P_5_6 | -3/2 t | -24 | HUBBARD30-KINETIC-CHORD | ready; independently exact source-matched conservative finite-sector lower |
 | Hubbard/square_16_P_5_7.74264 | -3/2 t | -24 | HUBBARD30-KINETIC-CHORD | ready; independently exact source-matched conservative finite-sector lower |
 | Hubbard/square_16_P_5_7.75 | -3/2 t | -24 | HUBBARD30-KINETIC-CHORD | ready; independently exact source-matched conservative finite-sector lower |
+
+
+## HUBBARD-O4-BINARY64 — retrospective full finite ground energy (January 1 2027 UTC)
+
+[Independent exact signed full-space inertia and integer Rayleigh proof](research/certified-Hubbard-O4-U4-binary64/RESULT.md). Strict bracket of width 2^-56 t total isolates one IEEE binary64 rounding cell; upgrades existing coarse lower, not new physical state or open record.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Hubbard/chain_4_O_2_4 | -35184737937568733/72057594037927936 t | -35184737937568733/18014398509481984 | HUBBARD-O4-BINARY64 | ready; independently verified full finite fixed-charge strict inertia, unique correctly rounded binary64 total |

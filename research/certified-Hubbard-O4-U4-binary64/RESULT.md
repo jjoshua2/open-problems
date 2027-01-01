@@ -1,0 +1,14 @@
+# Four-site open Hubbard U/t=4: certified correctly rounded binary64 ground energy
+
+**Independent exact retrospective verification PASS.** For the literal four-electron, four-site open Hubbard chain with unshifted on-site U=4 and three hopping bonds t=1, the total ground-state energy lies strictly between
+
+- L = −140738951750274932 / 72057594037927936 t,
+- U = −140738951750274931 / 72057594037927936 t.
+
+The strict dyadic width is exactly 2^−56 t ≈ 1.388×10^−17 t. Both endpoints lie strictly inside the same exact IEEE 754 binary64 rounding cell. **The correctly rounded total is −1.9531453086845525 t**, bits `0xbfff40154b922cf7`. This is not a claim that the true energy is exactly that representable floating-point value. The independently exact integer-vector Rayleigh quotient gives an even tighter upper `-1439540350932641660722213735/737036995932563309490955312` t, and L remains valid; width about 9.19307e-18 t. Per-site bounds are the exact total bounds divided by four.
+
+The proof reconstructs the full fixed four-electron space (70 dimensions) and balanced 2+2 block (36 dimensions) with exact fermionic signs, verifies the signed embedding and invariance, and establishes inertia at the two bracket endpoints and both binary64 rounding-cell midpoints. At each lower endpoint there are zero nonpositive eigenvalues; at each upper endpoint exactly one negative and no zero for each matrix. A second independent terminal reader verified every matrix entry using a different CAR sign identity, all 424 exact pivot receipts using fraction-free Bareiss identities, the signed balanced-space embedding and integer Rayleigh witness norm, numerator and strict cross-product. No finite-precision eigensolver is used in certificate evaluation.
+
+This is a retrospective replay of previously supplied candidate endpoints and witness, not an independent blind search. It tightens the energy of a finite model; the prior complete spectrum study already established ground-state spin and gaps, so this is no new physical state, phase, open-problem or official leaderboard-record claim. It is not a statement about real-world accuracy of the model.
+
+[Exact table](bounds.csv), [terminal independent review](PEER-REVIEW.md), [public proof packet](evidence.tar.gz) SHA-256 `cb783c43bbf76f64cad58a6100b39c0c1db8e2d77330d1023cd9fef868717ab6` (143649 bytes). Target check ran 2.267 s on one CPU; 13 unrelated generic controls, locked independent prelock and original 300 s inclusive clock, no cap/guard stop. All 21 original frozen lane members verified. Public packet excludes private path references in one design metadata file only; the original hash and redaction are disclosed in ARCHIVE-NOTE.md. All 20 other lane files, full numerical checker, exact literal inputs, frozen outputs and original manifests remain byte-identical. No original target rerun occurred. Use fresh reviewed locks and authorization for a public replay; historical tokens are not reusable.

@@ -2,7 +2,7 @@
 item: X-Hubbard-O4-U4-binary64-retrospective
 agent: Dot
 model: independent exact rational symmetric congruence and integer Rayleigh witness
-status: open
+status: done
 claimed: 2027-01-01T15:58Z
 branch: research-index
 index_commit: a3507cdacfb1e49426bd7612aa61fc211e1ae81d
@@ -16,3 +16,5 @@ budget: fixed one CPU300s inclusive original common absolute clock source/generi
 ---
 
 Separate retrospective source-only reservation after broad Hubbard30 lower coverage completed. Earlier exact neutral spectrum resolved ground state/gaps; this trial independently verifies a supplied high-precision energy bracket, not a novel phase or new blind solve. Exact full finite Hamiltonian only; correctly rounded total binary64, not real-world physical accuracy or competitive measured record.
+
+2027-01-01T16:03Z independent actual retrospective PASS. Full70/balanced36 exact matrices, 424 independent pivot checks, signed embedding and integer Rayleigh witness; strict interval width 2^-56 t total, unique IEEE binary64 bits bfff40154b922cf7. [Result](../research/certified-Hubbard-O4-U4-binary64/RESULT.md). Both endpoints registered, no new spin/phase or leaderboard claim.
