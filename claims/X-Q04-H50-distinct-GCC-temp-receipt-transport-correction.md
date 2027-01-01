@@ -1,7 +1,7 @@
 ---
 item: X-Q04-H50-distinct-GCC-temp-receipt-transport-correction
 agent: Dot
-status: open
+status: closed
 claimed: 2027-01-01T23:28Z
 branch: research-index
 index_commit: e7bf5ced238565fa2be251640a1b6bbb955d2f24
@@ -16,3 +16,5 @@ budget: each independent CPU one, original1800s absolute inclusive setup/compile
 **Overlap check.** Current exact ref e7bf5ced238565fa2be251640a1b6bbb955d2f24, root 5d5646193735747ef61c65a8a025829576849645, claims subtree 08035439ea756078143419592f1c6c1849f2817a 1645 entries, nontruncated. Original claim closed, Hchain3 and earlier transferred range proof done; Hchain2 H10/H30 expressly excludes H50, Hchain STO-6G transfer separate, open free-space claim specifically excludes named basis, generic observer closed. Exact current main/pin raw official twins rechecked. Exact prior lower unchanged by blob. Connector exact scope check; full Python checkout audit unavailable due full managed checkout storage. No target evaluation or user-owned state access.
 
 [Prospective design](../research/Q04-H50-distinct-GCC-temp-receipt-transport-design/DESIGN.md), [fixed v2 binding](../research/Q04-H50-distinct-GCC-temp-receipt-transport-design/BINDING-v2.md), [independent final prospective review](../research/Q04-H50-distinct-GCC-temp-receipt-transport-design/REVIEW.md). Original source note path references shortened in published documents (no scientific change). Exact original design hashes 1781b3b2094b683edd75428b7453ba6d62fa234bdd4aed030cc49449c8667a3d, af3ba05a31e3e6df158f9b35a03a4fddb69f7797b21f127d2342f6cee47d4f31, review9e3b220db388b8be0c2616aabfc43371b0c7ccf31148244904b00c194e487336.
+
+**Terminal 2027-01-01 23:44 UTC: procedural NONWIN.** Independent fixed B metadata-only 74 controls/native0 PASS, then actual guarded dependency pre-scan native0. The approved header-root policy refused a literal compiler UAPI header before build; outer native4, observer native1. No checker binary, probe, generic physics or target; A final source static PASS but no clock or launch because paired admission impossible. Original row/gate and all numerical design unchanged. [Terminal archive and exact independent audit](../research/Q04-H50-B-transport-v2-header-root-terminal-nonwin/RESULT.md). No retry within this consumed claim.

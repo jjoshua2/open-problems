@@ -1,0 +1,11 @@
+# H50 distinct native transport correction: terminal procedural NONWIN
+
+Fixed claim [X-Q04-H50-distinct-GCC-temp-receipt-transport-correction](../../claims/X-Q04-H50-distinct-GCC-temp-receipt-transport-correction.md), original physical target and 1800 s / one CPU caps unchanged. B separate metadata native0: both exact 37-case scanner/link vectors passed (74 controls); external root and independent actual replay verified closure. Actual compile-only phase then ran the pinned GCC -M dependency scan successfully, but exact approved-header guard rejected first literal /usr/lib/linux/uapi/x86/asm/errno.h (the same resolved path) before invoking the actual compile command. Four other literal headers under the same root are diagnosed. Outer native 4, inner 1, root cap stop none, true CPU 1.032422 s, all source roles preserved, no checker binary, probe or physical generic/target. A independently reviewed final static source package was not launched because common dual admission became impossible. No mathematical result or change to certified lower, physical-state or energy registry; no silent whitelist expansion or retry.
+
+[Exact independent terminal review](INDEPENDENT-TERMINAL-REVIEW.md). Native archive xz 98,480 bytes, 71 tar members. Restore with `cat evidence.tar.xz.part-00 evidence.tar.xz.part-01 evidence.tar.xz.part-02 | xz -dc > evidence.tar`; verify SHA-256 tar b25a2db04f34bff367d3d724b19029ba51f01f5a581f8e92a7adc4de5c62feb5; compressed SHA b8991486ed12e14337c6d175d79764dbb30b82bfa67c24b3b0fc48688168f094. Archive captures exact B raw B18 stage, metadata/root/observer/outer native reports, independent reviews and external root phase sources. Original raw dependency and terminal logs are retained; there is no compiled target in this package. All three ordered parts were restore-decoded and exact tar hash matched before publication. A final static candidate review was separately completed, not execution.
+
+| Part | SHA-256 | Git blob |
+|---|---|---|
+| 00 | c52a2662467dc47d42e3057c59c234209e69fd051fdb8784124a1c5ee38d3869 | 84e15decab10d5c65d7ded489f0613004671b0dd |
+| 01 | 461bd4cd651d1e01680f29ed6c9282efdd7acec9f955cd4ce03ff5d88797252e | 64030f35474cb1cbe2e97ebbf80f07380ede5857 |
+| 02 | b017c151e974c0cc683c32cce6d31b6a4904db67eb8981cd5bca36f1508c1f8c | 5e297bb1d900df2e91d4fafa99f8799f6a6c6325 |
