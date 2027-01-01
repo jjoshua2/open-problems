@@ -10128,3 +10128,12 @@ Exact independent finite spectral interval, [complete proof and independent revi
 | Heisenberg/square_4096_P | -673599901/1000000000 J/site | -21555196832/1953125 | HEIS-EVEN-P2304 | ready, independent even-direction and geometry check from P2304 |
 | Heisenberg/square_6400_P | -673599901/1000000000 J/site | -1347199802/78125 | HEIS-EVEN-P2304 | ready, independent even-direction and geometry check from P2304 |
 | Heisenberg/square_7744_P | -673599901/1000000000 J/site | -81505588021/3906250 | HEIS-EVEN-P2304 | ready, independent even-direction and geometry check from P2304 |
+
+## Universal three-active-electron Coulomb reserve analytic corollary (January 1, 2027 UTC)
+
+Two independent actual exact source-level mathematical and rational checks agree: previously independently certified scalar ccECP fixed 2+1 full-continuum auxiliary operator K_t ≥ L_t I, composed with separately independently proved universal pointwise H ≥ K_t + 1/(5t) I. Literal B fixed t4 and Al fixed t6, total physical/storage Ha factor one. Exact gains 1/20 Ha and 1/30 Ha. Distinct new analytic corollary, not a rerun or successful historical audit; original B pre-exec127, separate B native1 and C native1 remain permanent nonwins. No eigensolve or new upper. [Proof, independent reviews and complete preserved historical evidence](research/certified-OAI-Q12-three-active-coulomb-reserve/RESULT.md).
+
+| QMBL instance | Certified physical lower | QMBL storage total lower | Key | Status |
+|---|---:|---:|---|---|
+| Atom/B_q0_s1_none_ccecp | -3029087/1000000 Ha | -3029087/1000000 | ATOM-THREE-ACTIVE-CAPPED-TRIPLE-RESERVE | ready; two independent actual mathematical reviews, prior certified K_t and universal reserve composition |
+| Atom/Al_q0_s1_none_ccecp | -3340813/1500000 Ha | -3340813/1500000 | ATOM-THREE-ACTIVE-CAPPED-TRIPLE-RESERVE | ready; two independent actual mathematical reviews, prior certified K_t and universal reserve composition |
