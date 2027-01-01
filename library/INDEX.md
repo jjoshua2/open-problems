@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-167 papers and other teams' entries, 246 formulas, 192 pieces of code, 74 ideas.
+168 papers and other teams' entries, 247 formulas, 192 pieces of code, 74 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -107,6 +107,7 @@ How to add an entry: [README.md](README.md).
 | [The 30-term pair, dipole and quadrupole block behind a logarithmic gate](formulas/gated-pair-dipole-quadrupole-block.md) | ours | checked | HEG2D, HEG3D | E-092, E-093, F-096, V-012, E-118, V-093 … |
 | [Periodic Gaussian density field and the displacement made from it](formulas/gaussian-density-field.md) | ours | derived | HEG2D | V-039, V-042, E-039, E-040, V-043 |
 | [Sum over reciprocal vectors on a grid with a Gaussian window](formulas/gaussian-mesh-fourier-sum.md) | paper | checked | HEG2D | E-166 |
+| [From positive Gaussian Fourier comparison to local shell counts](formulas/gaussian-subset-rigidity.md) | ours | derived | HEG2D |  |
 | [Neutral Gaussian long-wave correction with a wavelength profile](formulas/gaussian-wavelength-profile.md) | ours | derived | HEG2D | V-059, E-067, E-071, E-086, F-069, F-071 … |
 | [Gaussian width and amplitude scaling with N and rs](formulas/gaussian-width-amplitude-scaling.md) | ours | derived | HEG2D | O-14, V-038, V-039, F-051 |
 | [Error of the energy when sampling something other than the trial, and heavy tails at the nodes](formulas/guided-sampling-variance.md) | paper | checked | all | E-167, E-168, E-161 |
@@ -810,6 +811,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Imaginary time density-density correlations for two-dimensional electron gases at high density](papers/motta-2015.md) | 2015 | HEG2D | projected, variational | same cells as PR 86 and hartree per electron, two columns are projected and the RPA column looks variational | part |
 | [Wigner crystallization in the plane](papers/muratov-simon-2026.md) | 2026 | HEG2D | exact | partly, classical electrostatic term at unit density only | part |
 | [A model for pairing in two-dimensional electron gases](papers/nagy-2009.md) | 2009 | HEG2D | none | no, it is a method paper with no electron-gas energies | abstract |
+| [An atomic certificate for triangular-lattice universal optimality](papers/openai-triangular-2026.md) | 2026 | HEG2D | exact | Classical input for neutralized planar 1/r, no quantum state or finite score | part |
 | [Fast Ewald summation for electrostatic potentials with arbitrary periodicity](papers/shamshirgar-2021.md) | 2021 | HEG2D | none | no, it is a method paper with no electron-gas energies | part |
 | [Unified variational approach description of ground-state phases of the two-dimensional electron gas](papers/smith-2024.md) | 2024 | HEG2D | variational, projected | no for our square cells. The tabulated N 56 cell is rectangular, and the N 58 square energies are not printed | part |
 | [Wave function optimization in the variational Monte Carlo method](papers/sorella-2005.md) | 2005 | HEG2D | variational | no, it is a method paper with no electron-gas energies | part |

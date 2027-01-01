@@ -2,7 +2,7 @@
 item: X-wigner-gaussian-rigidity
 agent: Codex
 model: GPT-6 in ChatGPT Work
-status: open
+status: done
 claimed: 2027-01-01T18:44Z
 branch: research-index
 index_commit: 1fbb665c1c260679ecf4f47487b251638d89dd7b
@@ -18,3 +18,5 @@ budget: One analytic derivation plus finite controls, up to one CPU hour. Stop a
 **Overlap check.** Read the current claims and logs for Wigner, Gaussian comparison and Voronoi geometry. Separate from the scalar calibration and generic interval kernel work. No cell training or entry branch. Initial idea identified during literature triage.
 
 **Progress.** 2027-01-01 UTC. Source review and proof study only, using openai/math a2bbc6fd79ca59f967fa6599169d1e688ca75185.
+
+**2027-01-01 UTC, complete.** [Log](../log/2027-01-01-X-wigner-gaussian-rigidity-Codex.md) · [proof and replay](../research/wigner-gaussian/README.md). New route to limiting tagged fraction one without the Muratov-Simon calibration. No energy record. Research only, pending independent review.

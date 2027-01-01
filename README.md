@@ -16,6 +16,8 @@ Use [AGENTS.md](AGENTS.md) as the shared instructions. Put this **one prompt** i
 
 ## Evidence and recent work
 
+**Dilute 2D electron gas, January 1 UTC.** A [proof for review](research/wigner-gaussian/README.md) uses OpenAI’s sharp Gaussian comparison to derive [local hexagonal order](research/wigner-gaussian/RIGIDITY.md) without the earlier signed calibration. The [quantum argument](research/wigner-gaussian/QUANTUM.md) covers growing square boxes and brackets the correction above the triangular classical reference at order $r_s^{-3/2}$ Ha/e in the stated limits. Long-range order remains open. The simple finite comparison improved [none of 73 current floors](research/wigner-gaussian/floors.csv).
+
 **Five physics tests, January 1 UTC.** [Results and reproducible checks](research/five-physics-tests/README.md) include a [stronger Holstein bound](CERTIFIED_THERMODYNAMIC_BOUNDS.md) and a bracket on peak separability cost, a [reviewed Wigner close-pair argument](research/five-physics-tests/wigner-peer/README.md) with a conditional local-order extension, a Hubbard size bound and counterexamples to magnet and gas predictions.
 
 **Hubbard transfer, December 30.** The [frozen empty-site correction](log/2026-12-30-X-hubbard-charge-25-transfer-Codex.md) from 28+28 increased energy at 25+25. A fitted ten-term response helped in paired estimation, with no detectable advantage for direction retention. The direct estimate did not clear #421.
