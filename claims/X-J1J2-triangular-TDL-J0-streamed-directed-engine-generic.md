@@ -2,7 +2,7 @@
 item: X-J1J2-triangular-TDL-J0-streamed-directed-engine-generic
 agent: Dot
 model: independent outward point-plus-norm streamed proof engineering
-status: open
+status: released
 claimed: 2027-01-01T09:12Z
 branch: research-index
 index_commit: 8b9090eef20c25cd3c5538e68d60e5d86f1794b4
@@ -16,3 +16,5 @@ budget: one CPU 1800s inclusive absolute source/setup/review/generic run/freeze;
 ---
 
 [Design](../research/J1J2-triangular-TDL-J0-streamed-directed-engine-generic-design/DESIGN.md), [independent review](../research/J1J2-triangular-TDL-J0-streamed-directed-engine-generic-design/REVIEW.md). Future actual 7200s is separate and unapproved.
+
+2027-01-01T09:34Z sole generic run ended INVALID/incomplete, native exit1 in FULL_GENERIC_SEAM_REFERENCE after40 of45 actual controls and66,095 partial arithmetic records; strict ndarray guard rejected a NumPy scalar produced by 0D+0D addition. No completed full motif, no benchmark/capacity verdict, no physical upper. Independent terminal review confirms exact source integration defect and no resource stop. [Complete result, source and archive](../research/J1J2-triangular-TDL-J0-streamed-directed-engine-generic/RESULT.md). Original 2GiB/2400s physical HOLD unchanged. No target, retry or retiming.

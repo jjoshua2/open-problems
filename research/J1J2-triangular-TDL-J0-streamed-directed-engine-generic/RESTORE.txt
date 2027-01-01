@@ -1,0 +1,7 @@
+cat part-0000 part-0001 > proof.tar.zst
+sha256sum proof.tar.zst # 296351b788c4b5c575ba6c1a99a200a0a35631d0f1500160cf7371ff41c2de52
+sha256sum -c TRANSPORT.sha256
+tar --zstd -xf proof.tar.zst
+cd triangular_J0_streamed_generic_public_archive
+sha256sum -c PUBLIC.sha256
+# Native source/partial evidence retained; only traceback private path removed in public copy. No relaunch historical attempt.
