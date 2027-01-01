@@ -17,7 +17,7 @@ control: mixed; both native donor and generic prelocks passed, .444445 exact raw
 comparison: independent gate unavailable; author-only full gate record archived, no certified result
 retry: original closed without retry; only separate reviewed source-metadata correction eligible, same fixed design and gates
 outcome: unresolved
-evidence: exact partial and terminal artifacts, not a physical certificate
+evidence: none
 evaluator: frozen forward circular and separate Cartesian scalar/exact Schur native codes
 artifacts: research/QDot2D-N3-continuous-first-quartet-incomplete/REPORT.md
 commit: immutable PRELOCK/PRECOMPARE and terminal manifests in archived trees
