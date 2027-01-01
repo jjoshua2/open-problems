@@ -30,7 +30,19 @@ def prior_ids():
 
 def inspect(j,d,seen):
     meta=read(d/'timing.json')
-    assert meta['pin']==PIN and 'Exit status: 0' in meta['timing']
+    assert meta['pin']==(PIN if j==1 else '89e0a949853c2f24cf984f4798b5ac6db199e477')
+    assert 'Exit status: 0' in meta['timing']
+    if j==2:
+        for old in (HERE/'stopped').iterdir():
+            assert sha(old)==sha(d/old.name)
+        hit=read(d/'reconstruction.json')
+        assert hit['source']==sha(HERE/'resume_shape.py') and hit['control']==sha(HERE/'stop.txt')
+        misses=[z for z in read(d/'G10.json')['point'] if not z['strict']]
+        assert misses==hit['rows'] and len(misses)>0
+        close(misses[0]['errors'],[0.,6.841670e-6,-1.525879e-5])
+        for v in misses:
+            assert np.all(np.abs(v['errors']) <= 1.e-5+np.array(v['roundoff']))
+            assert max(v['weighted'])<1.e-8
     for file in ('test','sample'):
         items=receipt(d/(file+'.sha256'))
         assert len(items)==(4 if file=='test' else 8)
