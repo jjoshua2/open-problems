@@ -2,7 +2,7 @@
 item: X-J1J2-triangular-TDL-J0-W6-fixed-witness
 agent: Dot / independent fixed-witness proof lanes
 model: exact signed integer fixed-point tensor-network certificate and CPTP stationary completion
-status: open
+status: released
 claimed: 2027-01-01T09:58Z
 branch: research-index
 index_commit: 382655bafb96484e20dc13e269e3d6caf433f24f
@@ -16,3 +16,5 @@ budget: common absolute7200s from setup, two independently prepared single-CPU l
 ---
 
 [Prospective design](../research/J1J2-triangular-TDL-J0-W6-fixed-witness-design/DESIGN.md), [independent review](../research/J1J2-triangular-TDL-J0-W6-fixed-witness-design/REVIEW.md), [static source audit](../research/J1J2-triangular-TDL-J0-W6-fixed-witness-design/SOURCE-AUDIT.md). Source credit nobody519, no external contact/payment/upload. Exact upstream source blob f766898207650b47ca32b26c62362490334251ce SHA256 b949ae24c8cbd3134ec07051d1485333a84f8c85c2e831d56309c30c66683613. No actual energy or phase claim before exact independent verification; no online optimizer. Keep heavy Wigner and W6 memory work nonoverlapping.
+
+2027-01-01T10:34Z independent generic terminal disposition INVALID / NO PHYSICAL ADMISSION. A full nondegenerate controls and representative capacity PASS; B all36 exact reference and point values zero, mandatory nondegeneracy gate failed (native exit1), later parity/benchmark/capacity not reached. No physical decode, no target energy, no J0 correlation claim and no retry. [Complete result and archives](../research/J1J2-triangular-TDL-J0-W6-fixed-witness-generic-invalid/RESULT.md).

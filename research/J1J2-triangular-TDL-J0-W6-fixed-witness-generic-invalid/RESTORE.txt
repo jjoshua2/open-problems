@@ -1,0 +1,12 @@
+Download part-0000 through part-0035 in this directory, then:
+  sha256sum -c TRANSPORT.sha256
+  cat part-* > triangular_W6_generic_invalid_public.tar.gz
+  sha256sum triangular_W6_generic_invalid_public.tar.gz
+Expected SHA-256: ec1036f5ed12c41db66182df2d8a5b872039c8226c0d615da8344133d5438ec5
+Bytes: 1723819
+  tar xzf triangular_W6_generic_invalid_public.tar.gz
+  cd triangular_W6_generic_invalid_public
+  sha256sum -c TRANSPORT.sha256
+  (cd A/corrected && sha256sum -c PRELOCK.sha256 && sha256sum -c GENERIC-FINAL.sha256)
+  (cd B && sha256sum -c GENERIC-PRELOCK.sha256)
+B's original run-log path and traceback path are redacted only in the two named files; original hashes and unchanged stdout, arithmetic raw, source manifests and terminal receipts are retained. Fixed execution clocks are expired and this is immutable evidence, not permission to launch a physical run.
