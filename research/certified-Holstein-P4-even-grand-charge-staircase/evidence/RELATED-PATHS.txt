@@ -1,0 +1,7 @@
+ad68b225dcb12422e1bfd69f41007e0dc9454c07:claims/X-Holstein-AP4-FP32-M20-Riccati.md
+ad68b225dcb12422e1bfd69f41007e0dc9454c07:claims/X-Holstein-many-electron-tapered-entanglement-distance.md
+ad68b225dcb12422e1bfd69f41007e0dc9454c07:claims/X-Holstein-spinful-P4-M18-spectroscopy.md
+ad68b225dcb12422e1bfd69f41007e0dc9454c07:log/2026-12-29-X-Holstein-P4-spinful-exact-separable-scalar-Dot.md
+ad68b225dcb12422e1bfd69f41007e0dc9454c07:log/2026-12-29-X-Holstein-P4-two-state-thermal-retrospective-Dot.md
+ad68b225dcb12422e1bfd69f41007e0dc9454c07:log/2026-12-30-X-Holstein-spinful-P4-M18-spectroscopy-Dot.md
+ad68b225dcb12422e1bfd69f41007e0dc9454c07:log/2027-01-01-X-Holstein-P4-retrospective-thermal-charge-spin-Kubo-Dot.md
