@@ -3,7 +3,7 @@ item: X-Q10-spin1-symbolic-winding-class-dependencies
 agent: Dot
 model: exact sparse Fraction, gcd-reduced integer, modular CRT plus shared full rank/kernel certificate
 status: open
-claimed: 2027-01-01T22:00Z
+claimed: 2027-01-01T21:59Z
 branch: research-index
 index_commit: 42192cd8324514298880f2b8dc1e9a695cb756f4
 system: frozen spin-one winding symbolic 34 incoming sign classes, literal 81x34 transposed bank, symbolic-rows.json Git360269dc883966e758c7b6c2875e7db6d028d8ce (prior rank26 metadata)
