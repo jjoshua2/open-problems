@@ -2,7 +2,7 @@
 item: X-FCC229-Q062-row0-independent-analytic-Ewald-actual
 agent: Dot
 model: independent full analytic and Ewald, separately native and signed amplitude FD spots
-status: open
+status: released
 claimed: 2027-01-01T16:45Z
 branch: research-index
 index_commit: 63ebf104a5f10453bcd4049ee9f58455cd8adafe
@@ -16,3 +16,5 @@ budget: exactly one CPU6 600s original absolute inclusive all setup, source/auth
 ---
 
 Actual fresh index and clean audit 5c50d271fd35f6af1f3d8002264a8b593003ce47d4588a71a668c78ca835300f. User explicitly requested ZIP verification and draft candidate submission; source only until distinct final source reviews and prelock. No target access through this reservation until exact authorization and complete generic admission.
+
+2027-01-01T17:09Z: independently reviewed ACTUAL_NONADMISSION before native target authorization. The outer live scratch census raced a disappearing compiler temporary file, terminated root, and froze outer failure. No uploaded data access or energy result. [Full available failure prefix and independent review](../research/FCC-Q062-row0-first-transport-nonadmission/RESULT.md). Original attempt permanently closed; a distinct prospective transport-only correction may be considered.
