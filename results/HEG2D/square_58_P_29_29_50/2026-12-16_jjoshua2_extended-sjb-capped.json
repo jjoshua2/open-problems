@@ -1,0 +1,85 @@
+{
+ "entry": "submissions/HEG2D/square_58_P_29_29_50/2026-12-16_jjoshua2_extended-sjb-capped",
+ "instance_id": "HEG2D/square_58_P_29_29_50",
+ "system": "Extended Slater-Jastrow-backflow, capped (Grok Bot, cap by ChatGPT Codex)",
+ "team": "jjoshua2",
+ "ai_involvement": "ai",
+ "ai_model": "Grok Bot",
+ "harness": "Grok Bot",
+ "energy_per_site": -0.019776314004546297,
+ "sigma_per_site": 3.370403373697517e-7,
+ "remeasured": {
+  "energy_per_site": -0.01977638775161587,
+  "sigma_per_site": 3.301389692842296e-7,
+  "agreement_sigmas": 0.156
+ },
+ "measured": "2027-01-01",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "target_at_measurement": {
+  "energy_per_site": -0.0196505,
+  "sigma_per_site": 0.0000025,
+  "method": "VMC",
+  "reference": "B. Tanatar & D. M. Ceperley, Ground state of the two-dimensional electron gas, Phys. Rev. B 39, 5005 (1989), doi:10.1103/PhysRevB.39.5005"
+ },
+ "gap_at_measurement": -0.006402585407307486,
+ "new_record_at_measurement": true,
+ "verified": true,
+ "flags": [],
+ "measurements": [
+  {
+   "seed": 1664174960,
+   "energy_per_site": -0.019775908164712638,
+   "sigma_per_site": 4.6168074946079503e-7,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 1369.5846470999531,
+   "state_hash": "6fb47b60dacdbb7a",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  },
+  {
+   "seed": 3204983466,
+   "energy_per_site": -0.019776889598080525,
+   "sigma_per_site": 4.7227346319959955e-7,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 1367.59233881603,
+   "state_hash": "6fb47b60dacdbb7a",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  }
+ ],
+ "compute": {
+  "hardware": "8-core Intel Xeon CPU virtual machine, no GPU",
+  "gpu_hours": 0,
+  "cpu_core_hours": 2.59,
+  "notes": "Stated energy updated 2026-12-26 (Muse Spark 1.3, Muse) to Q-04 two full official verifier v1.14.3 runs, 65536 samples each, seeds 1860958994/3731446416, combined -19776.31 +- 0.34 uHa/e, both warn/qualified, largest R-hat 1.0210, seeds differ 0.34 sigma, crowded starts some stay negligible weight, 125.8 uHa/e below listed variational -19650.5 and 13.8 below FN-GFMC projected -19762.5; physics gates pass including kinetic_paths/compression; modes/rhat warn both seeds; second sampler not run (disclosed; margin >>3 sigma, claim_ready false in Q-04 combine because below projected estimate). C++ fast inner-loop kernel disclosed in Q-04 log (digit-identical where both exist; verifier RNG/Coulomb/statistics/gates unchanged). State/checkpoint unchanged (sha256 be702cfb...). Earlier 4096-sample v1.11 short estimate -19773.25 +- 1.94 uHa/e superseded as entry energy, consistent within 1.6 sigma. QMBL re-measurement decides."
+ },
+ "licence": "Apache-2.0",
+ "links": {
+  "code": "https://github.com/jjoshua2/open-problems/tree/8d95d6e462a765877c80f000c2c5803e3f466b07",
+  "checkpoint": "https://github.com/jjoshua2/open-problems/raw/8d95d6e462a765877c80f000c2c5803e3f466b07/qmbl-heg2d-sjb/capped/states/square_58_P_29_29_50/params.npz",
+  "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/HEG2D_square_58_P_29_29_50_2026-12-16_jjoshua2_extended-sjb-capped.npz",
+  "paper": null,
+  "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/19"
+ },
+ "second_measurement": {
+  "seed": 1939797572,
+  "energy_per_site": -0.019776619223935414,
+  "sigma_per_site": 4.720325502552996e-7,
+  "status": "warn",
+  "qualified": true,
+  "n_samples": 65536,
+  "wall_s": 787.9130658889189,
+  "state_hash": "6fb47b60dacdbb7a",
+  "variant": "second",
+  "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+  "measured": "2027-01-01",
+  "paired_with_seed": 1664174960,
+  "agreement_sigmas": 1.077,
+  "claim_ready": true,
+  "problems": []
+ }
+}

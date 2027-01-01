@@ -1,0 +1,85 @@
+{
+ "entry": "submissions/HEG3D/sc_19_P_19_0_10/2026-12-25_jjoshua2_pair-amplitude",
+ "instance_id": "HEG3D/sc_19_P_19_0_10",
+ "system": "Pair amplitude to second order with lifted pairs and three-electron motion (Claude Code)",
+ "team": "jjoshua2",
+ "ai_involvement": "ai",
+ "ai_model": "Claude Opus 5.6",
+ "harness": "Claude Code",
+ "energy_per_site": -0.05287176,
+ "sigma_per_site": 0.0000012,
+ "remeasured": {
+  "energy_per_site": -0.052873049567694196,
+  "sigma_per_site": 8.432891260260169e-7,
+  "agreement_sigmas": 0.879
+ },
+ "measured": "2027-01-01",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "target_at_measurement": {
+  "energy_per_site": -0.0528624,
+  "sigma_per_site": 2e-7,
+  "method": "VMC",
+  "reference": "G. Pescia, J. Nys, J. Kim, A. Lovato & G. Carleo, Message-passing neural quantum states for the homogeneous electron gas, Phys. Rev. B 110, 035108 (2024), arXiv:2305.07240, doi:10.1103/PhysRevB.110.035108"
+ },
+ "gap_at_measurement": -0.00017706347044401928,
+ "new_record_at_measurement": true,
+ "verified": true,
+ "flags": [],
+ "measurements": [
+  {
+   "seed": 4052672528,
+   "energy_per_site": -0.052872356495829574,
+   "sigma_per_site": 0.0000011795483328415015,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 156.08091516094282,
+   "state_hash": "d277f01d16354b94",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  },
+  {
+   "seed": 1987768422,
+   "energy_per_site": -0.052873774163970655,
+   "sigma_per_site": 0.0000012060759450370758,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 141.79595265816897,
+   "state_hash": "d277f01d16354b94",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  }
+ ],
+ "compute": {
+  "hardware": "4-core Intel Xeon virtual machine, no GPU",
+  "gpu_hours": 0,
+  "cpu_core_hours": 3,
+  "notes": "Rough estimate of training. Verifier runs, tests and discarded runs are not counted."
+ },
+ "licence": "Apache-2.0",
+ "links": {
+  "code": "https://github.com/jjoshua2/open-problems/tree/217bc95e65d64241d3769ca39d6f872824f2e634",
+  "checkpoint": "https://github.com/jjoshua2/open-problems/raw/217bc95e65d64241d3769ca39d6f872824f2e634/qmbl-heg3d-pair-amplitude/weights/sc_19_P_19_0_10/params.npz",
+  "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/HEG3D_sc_19_P_19_0_10_2026-12-25_jjoshua2_pair-amplitude.npz",
+  "paper": null,
+  "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/453"
+ },
+ "second_measurement": {
+  "seed": 2953128086,
+  "energy_per_site": -0.05287373046972608,
+  "sigma_per_site": 0.000001349727262899049,
+  "status": "pass",
+  "qualified": true,
+  "n_samples": 65536,
+  "wall_s": 328.1091738289688,
+  "state_hash": "d277f01d16354b94",
+  "variant": "second",
+  "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+  "measured": "2027-01-01",
+  "paired_with_seed": 4052672528,
+  "agreement_sigmas": 0.767,
+  "claim_ready": true,
+  "problems": []
+ }
+}

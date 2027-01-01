@@ -1,0 +1,85 @@
+{
+ "entry": "submissions/HEG3D/sc_14_P_7_7_1/2026-12-24_jjoshua2_pair-amplitude",
+ "instance_id": "HEG3D/sc_14_P_7_7_1",
+ "system": "Pair amplitude to second order with lifted pairs (Claude Code)",
+ "team": "jjoshua2",
+ "ai_involvement": "ai",
+ "ai_model": "Claude Opus 5.6",
+ "harness": "Claude Code",
+ "energy_per_site": 0.5686485,
+ "sigma_per_site": 0.0000079,
+ "remeasured": {
+  "energy_per_site": 0.5686847539950507,
+  "sigma_per_site": 0.00001985099970398571,
+  "agreement_sigmas": 1.697
+ },
+ "measured": "2027-01-01",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "target_at_measurement": {
+  "energy_per_site": 0.5688507142857143,
+  "sigma_per_site": 0.0000014285714285714286,
+  "method": "VMC",
+  "reference": "Liu, Qian & Wang, Enhancing Neural-Network Variational Monte Carlo through Basis Transformation, arXiv:2604.15888"
+ },
+ "gap_at_measurement": -0.0003554786530737379,
+ "new_record_at_measurement": true,
+ "verified": true,
+ "flags": [],
+ "measurements": [
+  {
+   "seed": 2728440368,
+   "energy_per_site": 0.5686819600897841,
+   "sigma_per_site": 0.000027710929972779246,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 106.83822891092859,
+   "state_hash": "119f3ac94e1cdc4b",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  },
+  {
+   "seed": 2524439037,
+   "energy_per_site": 0.568687699083094,
+   "sigma_per_site": 0.000028450794841496617,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 108.73533281404525,
+   "state_hash": "119f3ac94e1cdc4b",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  }
+ ],
+ "compute": {
+  "hardware": "4-core Intel Xeon virtual machine, no GPU",
+  "gpu_hours": 0,
+  "cpu_core_hours": 8,
+  "notes": "Rough estimate of training and our own measurement. Verifier runs, tests and discarded runs are not counted."
+ },
+ "licence": "Apache-2.0",
+ "links": {
+  "code": "https://github.com/jjoshua2/open-problems/tree/d9927d9dc12ebdfcc9641e33451fd595c547218d",
+  "checkpoint": "https://github.com/jjoshua2/open-problems/raw/d9927d9dc12ebdfcc9641e33451fd595c547218d/qmbl-heg3d-pair-amplitude/weights/sc_14_P_7_7_1/params.npz",
+  "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/HEG3D_sc_14_P_7_7_1_2026-12-24_jjoshua2_pair-amplitude.npz",
+  "paper": null,
+  "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/340"
+ },
+ "second_measurement": {
+  "seed": 2357991899,
+  "energy_per_site": 0.5686388242158278,
+  "sigma_per_site": 0.00003323397780371968,
+  "status": "warn",
+  "qualified": true,
+  "n_samples": 65536,
+  "wall_s": 165.34662691899575,
+  "state_hash": "119f3ac94e1cdc4b",
+  "variant": "second",
+  "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+  "measured": "2027-01-01",
+  "paired_with_seed": 2728440368,
+  "agreement_sigmas": 0.997,
+  "claim_ready": true,
+  "problems": []
+ }
+}

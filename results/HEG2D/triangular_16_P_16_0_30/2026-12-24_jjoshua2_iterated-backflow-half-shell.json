@@ -1,0 +1,85 @@
+{
+ "entry": "submissions/HEG2D/triangular_16_P_16_0_30/2026-12-24_jjoshua2_iterated-backflow-half-shell",
+ "instance_id": "HEG2D/triangular_16_P_16_0_30",
+ "system": "Iterated backflow with a half-filled shell",
+ "team": "jjoshua2",
+ "ai_involvement": "ai",
+ "ai_model": "Claude",
+ "harness": "Claude Code",
+ "energy_per_site": -0.03202187,
+ "sigma_per_site": 3.1e-7,
+ "remeasured": {
+  "energy_per_site": -0.032022196412994176,
+  "sigma_per_site": 2.546564515405081e-7,
+  "agreement_sigmas": 0.814
+ },
+ "measured": "2027-01-01",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "target_at_measurement": {
+  "energy_per_site": -0.031990687,
+  "sigma_per_site": 3e-9,
+  "method": "VMC",
+  "reference": "Li, Poldmaa et al., Scaling universal Fermi network toward ground states, arXiv:2607.25872"
+ },
+ "gap_at_measurement": -0.0009747524334192658,
+ "new_record_at_measurement": true,
+ "verified": true,
+ "flags": [],
+ "measurements": [
+  {
+   "seed": 752489395,
+   "energy_per_site": -0.03202219744870469,
+   "sigma_per_site": 3.5716269248070033e-7,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 218.03833424905315,
+   "state_hash": "089d4508b8bf7be0",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  },
+  {
+   "seed": 1927574474,
+   "energy_per_site": -0.03202219534203138,
+   "sigma_per_site": 3.6319017091664057e-7,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 226.47455345094204,
+   "state_hash": "089d4508b8bf7be0",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  }
+ ],
+ "compute": {
+  "hardware": "4 CPU cores, no GPU",
+  "gpu_hours": 0,
+  "cpu_core_hours": 2,
+  "notes": "Training on this cell and both full measurements. Training of the 91-electron state is not counted."
+ },
+ "licence": "Apache-2.0",
+ "links": {
+  "code": "https://github.com/jjoshua2/open-problems/tree/2007ff3558b4b483a0e4f065abaca87f59c152f2/research/heg2d-tri16-rs30",
+  "checkpoint": "https://github.com/jjoshua2/open-problems/raw/2007ff3558b4b483a0e4f065abaca87f59c152f2/research/heg2d-tri16-rs30/params.npz",
+  "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/HEG2D_triangular_16_P_16_0_30_2026-12-24_jjoshua2_iterated-backflow-half-shell.npz",
+  "paper": null,
+  "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/515"
+ },
+ "second_measurement": {
+  "seed": 4142281208,
+  "energy_per_site": -0.03202186012702336,
+  "sigma_per_site": 3.77510543692946e-7,
+  "status": "warn",
+  "qualified": true,
+  "n_samples": 65536,
+  "wall_s": 137.88273573596962,
+  "state_hash": "089d4508b8bf7be0",
+  "variant": "second",
+  "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+  "measured": "2027-01-01",
+  "paired_with_seed": 752489395,
+  "agreement_sigmas": 0.649,
+  "claim_ready": true,
+  "problems": []
+ }
+}

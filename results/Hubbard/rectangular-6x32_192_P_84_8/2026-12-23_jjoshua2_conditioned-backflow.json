@@ -1,0 +1,85 @@
+{
+ "entry": "submissions/Hubbard/rectangular-6x32_192_P_84_8/2026-12-23_jjoshua2_conditioned-backflow",
+ "instance_id": "Hubbard/rectangular-6x32_192_P_84_8",
+ "system": "Conditioned propagator backflow (Claude Code)",
+ "team": "jjoshua2",
+ "ai_involvement": "ai",
+ "ai_model": "Claude Opus 5.6",
+ "harness": "Claude Code",
+ "energy_per_site": -0.754454,
+ "sigma_per_site": 0.00005,
+ "remeasured": {
+  "energy_per_site": -0.7545050371230086,
+  "sigma_per_site": 0.000025536671056285027,
+  "agreement_sigmas": 0.909
+ },
+ "measured": "2027-01-01",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "target_at_measurement": {
+  "energy_per_site": -0.7483,
+  "sigma_per_site": null,
+  "method": "VMC",
+  "reference": "Marino, Becca & Tocchio, Stripes in the extended t-t' Hubbard model: A Variational Monte Carlo analysis, SciPost Phys. 12, 180 (2022), arXiv:2111.04623"
+ },
+ "gap_at_measurement": -0.008223974341841498,
+ "new_record_at_measurement": true,
+ "verified": true,
+ "flags": [],
+ "measurements": [
+  {
+   "seed": 3456075830,
+   "energy_per_site": -0.7544906703141342,
+   "sigma_per_site": 0.00003573525687442974,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 4210.955921987072,
+   "state_hash": "51a989b3512f776b",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  },
+  {
+   "seed": 4238025323,
+   "energy_per_site": -0.7545200300828734,
+   "sigma_per_site": 0.000036505679813949176,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 4231.114335938124,
+   "state_hash": "51a989b3512f776b",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  }
+ ],
+ "compute": {
+  "hardware": "4-core Intel Xeon 2.3 GHz virtual machine, no GPU",
+  "gpu_hours": 0,
+  "cpu_core_hours": 9,
+  "notes": "Rough estimate of training (6x16, then 6x32) and measurement. Tests and discarded runs are not counted."
+ },
+ "licence": "Apache-2.0",
+ "links": {
+  "code": "https://github.com/jjoshua2/open-problems/tree/dbc56d4a1fdff11340136b729f96bc2877a7168f",
+  "checkpoint": "https://github.com/jjoshua2/open-problems/raw/dbc56d4a1fdff11340136b729f96bc2877a7168f/research/hubbard-backflow/entry/6x32/state.npz",
+  "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/Hubbard_rectangular-6x32_192_P_84_8_2026-12-23_jjoshua2_conditioned-backflow.npz",
+  "paper": null,
+  "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/178"
+ },
+ "second_measurement": {
+  "seed": 3180059084,
+  "energy_per_site": -0.7544445915909131,
+  "sigma_per_site": 0.00003664368906156431,
+  "status": "warn",
+  "qualified": true,
+  "n_samples": 131072,
+  "wall_s": 4753.626853452064,
+  "state_hash": "51a989b3512f776b",
+  "variant": "second",
+  "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+  "measured": "2027-01-01",
+  "paired_with_seed": 3456075830,
+  "agreement_sigmas": 0.9,
+  "claim_ready": true,
+  "problems": []
+ }
+}

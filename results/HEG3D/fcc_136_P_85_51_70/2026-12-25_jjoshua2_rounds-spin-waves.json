@@ -1,0 +1,85 @@
+{
+ "entry": "submissions/HEG3D/fcc_136_P_85_51_70/2026-12-25_jjoshua2_rounds-spin-waves",
+ "instance_id": "HEG3D/fcc_136_P_85_51_70",
+ "system": "Electrons moving in rounds with spin-density waves (Claude Code)",
+ "team": "jjoshua2",
+ "ai_involvement": "ai",
+ "ai_model": "Claude Opus 5.6",
+ "harness": "Claude Code",
+ "energy_per_site": -0.01067011,
+ "sigma_per_site": 1.3e-7,
+ "remeasured": {
+  "energy_per_site": -0.010670275351817774,
+  "sigma_per_site": 5.2232269979762286e-8,
+  "agreement_sigmas": 1.18
+ },
+ "measured": "2027-01-01",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "target_at_measurement": {
+  "energy_per_site": -0.0105784,
+  "sigma_per_site": 4e-7,
+  "method": "VMC",
+  "reference": "S. Azadi & N. D. Drummond, Low-density phase diagram of the three-dimensional electron gas, Phys. Rev. B 105, 245135 (2022), arXiv:2201.08743, doi:10.1103/PhysRevB.105.245135 (Supplemental Material)"
+ },
+ "gap_at_measurement": -0.008669553051501178,
+ "new_record_at_measurement": true,
+ "verified": true,
+ "flags": [],
+ "measurements": [
+  {
+   "seed": 4036708383,
+   "energy_per_site": -0.010670239030568426,
+   "sigma_per_site": 7.557238830188213e-8,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 31391.175469423993,
+   "state_hash": "22f9063c5713fa25",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  },
+  {
+   "seed": 1514995798,
+   "energy_per_site": -0.010670308570992777,
+   "sigma_per_site": 7.227318255912931e-8,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 31475.703144391067,
+   "state_hash": "22f9063c5713fa25",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  }
+ ],
+ "compute": {
+  "hardware": "4-core Intel Xeon virtual machine, no GPU",
+  "gpu_hours": 0,
+  "cpu_core_hours": 10,
+  "notes": "Rough estimate of training and our own measurement. Verifier runs, tests and discarded runs are not counted."
+ },
+ "licence": "Apache-2.0",
+ "links": {
+  "code": "https://github.com/jjoshua2/open-problems/tree/c964ac0d62cc8e77b5f4a3876a5a2a696ea68882",
+  "checkpoint": "https://github.com/jjoshua2/open-problems/raw/c964ac0d62cc8e77b5f4a3876a5a2a696ea68882/qmbl-gas-rounds-spin/states/fcc_136_P_85_51_70/params.npz",
+  "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/HEG3D_fcc_136_P_85_51_70_2026-12-25_jjoshua2_rounds-spin-waves.npz",
+  "paper": null,
+  "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/469"
+ },
+ "second_measurement": {
+  "seed": 2193177943,
+  "energy_per_site": -0.010670157840419843,
+  "sigma_per_site": 7.006737909518788e-8,
+  "status": "warn",
+  "qualified": true,
+  "n_samples": 65536,
+  "wall_s": 7049.779867322883,
+  "state_hash": "22f9063c5713fa25",
+  "variant": "second",
+  "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+  "measured": "2027-01-01",
+  "paired_with_seed": 4036708383,
+  "agreement_sigmas": 0.788,
+  "claim_ready": true,
+  "problems": []
+ }
+}

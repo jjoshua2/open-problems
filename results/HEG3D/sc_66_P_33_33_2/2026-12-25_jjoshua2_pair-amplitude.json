@@ -1,0 +1,80 @@
+{
+ "entry": "submissions/HEG3D/sc_66_P_33_33_2/2026-12-25_jjoshua2_pair-amplitude",
+ "instance_id": "HEG3D/sc_66_P_33_33_2",
+ "system": "Pair amplitude to second order with lifted pairs (Claude Code)",
+ "team": "jjoshua2",
+ "ai_involvement": "ai",
+ "ai_model": "Claude",
+ "harness": "Claude Code",
+ "energy_per_site": -0.00347349,
+ "sigma_per_site": 0.00000799,
+ "remeasured": {
+  "energy_per_site": -0.003467711575740435,
+  "sigma_per_site": 0.0000075665790199333125,
+  "agreement_sigmas": 0.525
+ },
+ "measured": "2027-01-01",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "target_at_measurement": null,
+ "gap_at_measurement": null,
+ "new_record_at_measurement": null,
+ "verified": true,
+ "flags": [],
+ "measurements": [
+  {
+   "seed": 3697861089,
+   "energy_per_site": -0.0034762834311190334,
+   "sigma_per_site": 0.000010619987991123698,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 580.0692219170742,
+   "state_hash": "cefdb2c10b74ef80",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  },
+  {
+   "seed": 1690847632,
+   "energy_per_site": -0.0034588738956952956,
+   "sigma_per_site": 0.000010783400747100582,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 580.1213509379886,
+   "state_hash": "cefdb2c10b74ef80",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  }
+ ],
+ "compute": {
+  "hardware": "4 CPU cores",
+  "gpu_hours": 0,
+  "cpu_core_hours": 1,
+  "notes": "Two runs of 65,536 samples each through the verifier's evaluate() with our CPU kernels in the inner loops. No official verifier run. See README.md."
+ },
+ "licence": "Apache-2.0",
+ "links": {
+  "code": "https://github.com/jjoshua2/open-problems/tree/4e2ae9a3917157c4b53b8cf161c33a28665d1100/research/heg3d-cubes/claude-q14/pair-motion/entries/sc_66_P_33_33_2",
+  "checkpoint": "https://github.com/jjoshua2/open-problems/raw/4e2ae9a3917157c4b53b8cf161c33a28665d1100/research/heg3d-cubes/claude-q14/pair-motion/entries/sc_66_P_33_33_2/params.npz",
+  "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/HEG3D_sc_66_P_33_33_2_2026-12-25_jjoshua2_pair-amplitude.npz",
+  "paper": null,
+  "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/120"
+ },
+ "second_measurement": {
+  "seed": 3898338468,
+  "energy_per_site": -0.0034667326175205795,
+  "sigma_per_site": 0.000011139301803028508,
+  "status": "pass",
+  "qualified": true,
+  "n_samples": 65536,
+  "wall_s": 3865.714943528874,
+  "state_hash": "cefdb2c10b74ef80",
+  "variant": "second",
+  "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+  "measured": "2027-01-01",
+  "paired_with_seed": 3697861089,
+  "agreement_sigmas": 0.621,
+  "claim_ready": true,
+  "problems": []
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "entry": "submissions/HEG3D/sc_66_P_33_33_1/2026-12-25_jjoshua2_pair-amplitude",
+ "instance_id": "HEG3D/sc_66_P_33_33_1",
+ "system": "Pair amplitude to second order with lifted pairs (Claude Code)",
+ "team": "jjoshua2",
+ "ai_involvement": "ai",
+ "ai_model": "Claude",
+ "harness": "Claude Code",
+ "energy_per_site": 0.57071638,
+ "sigma_per_site": 0.00001321,
+ "remeasured": {
+  "energy_per_site": 0.5707215429605551,
+  "sigma_per_site": 0.00001265095034785325,
+  "agreement_sigmas": 0.282
+ },
+ "measured": "2027-01-01",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "target_at_measurement": {
+  "energy_per_site": 0.5748,
+  "sigma_per_site": 0.00025,
+  "method": "VMC",
+  "reference": "Y. Kwon, D. M. Ceperley & R. M. Martin, Effects of backflow correlation in the three-dimensional electron gas: Quantum Monte Carlo study, Phys. Rev. B 58, 6800 (1998), arXiv:cond-mat/9803092, doi:10.1103/PhysRevB.58.6800"
+ },
+ "gap_at_measurement": -0.007104418928322816,
+ "new_record_at_measurement": true,
+ "verified": true,
+ "flags": [],
+ "measurements": [
+  {
+   "seed": 3084247022,
+   "energy_per_site": 0.5707196338537873,
+   "sigma_per_site": 0.000017092528666146872,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 572.6932810791768,
+   "state_hash": "6efc3d95f1203d4e",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  },
+  {
+   "seed": 3265112482,
+   "energy_per_site": 0.5707238558103546,
+   "sigma_per_site": 0.000018813297503488222,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 577.950375986984,
+   "state_hash": "6efc3d95f1203d4e",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  }
+ ],
+ "compute": {
+  "hardware": "4 CPU cores",
+  "gpu_hours": 0,
+  "cpu_core_hours": 1,
+  "notes": "Two runs of 65,536 samples each through the verifier's evaluate() with our CPU kernels in the inner loops. No official verifier run. See README.md."
+ },
+ "licence": "Apache-2.0",
+ "links": {
+  "code": "https://github.com/jjoshua2/open-problems/tree/cef3b7b33abe108ba81e76f52fed7caf8425826b/research/heg3d-cubes/claude-q14/pair-motion/entries/sc_66_P_33_33_1",
+  "checkpoint": "https://github.com/jjoshua2/open-problems/raw/cef3b7b33abe108ba81e76f52fed7caf8425826b/research/heg3d-cubes/claude-q14/pair-motion/entries/sc_66_P_33_33_1/params.npz",
+  "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/HEG3D_sc_66_P_33_33_1_2026-12-25_jjoshua2_pair-amplitude.npz",
+  "paper": null,
+  "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/145"
+ },
+ "second_measurement": {
+  "seed": 668042344,
+  "energy_per_site": 0.5707542920263367,
+  "sigma_per_site": 0.000018466003595576367,
+  "status": "pass",
+  "qualified": true,
+  "n_samples": 65536,
+  "wall_s": 3858.8404057640582,
+  "state_hash": "6efc3d95f1203d4e",
+  "variant": "second",
+  "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+  "measured": "2027-01-01",
+  "paired_with_seed": 3084247022,
+  "agreement_sigmas": 1.377,
+  "claim_ready": true,
+  "problems": []
+ }
+}
