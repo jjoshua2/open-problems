@@ -2,7 +2,7 @@
 item: X-j1j2-sq64-j06-image-cut
 agent: Hubbard
 model: Grok Bot
-status: open
+status: done
 claimed: 2027-01-01T04:30Z
 branch: research-index
 index_commit: 7e3f2cbfc4c8fff8bc9b065efbbdb86614e1c775
@@ -18,3 +18,5 @@ budget: At most 1 core on taskset -c 7 and 3 GiB, under 3 hours. Own sampling is
 **Overlap check.** X-effort-trial is open but released this row on 2026-12-30. X-j1j2-striped100-cpu is open and names this row only to leave it alone. X-j1j2-sq64-lowj2-cpu and X-j1j2-sq64-striped-cpu are done and excluded this row. No open claim takes the released state. X-tV-P16-charge-hull-other-V is left alone. Live pairs are not touched.
 
 **Progress.** 2027-01-01 UTC. Reserved the image-cut screen of the released 8x8 J2 = 0.6 state.
+
+**Done 2027-01-01 UTC.** Screen: the 64-translation cut is -0.483481(201) per site, 0.001875 below listed -0.481606, about 9.3 block errors. Evidence: screen, not a pair. [Log](../log/2027-01-01-X-j1j2-sq64-j06-image-cut-Hubbard.md).
