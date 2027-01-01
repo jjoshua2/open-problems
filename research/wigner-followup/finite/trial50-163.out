@@ -1,0 +1,177 @@
+gradual underflow MXCSR 1f82 PASS
+MPFR 4.2.2 directed, binary64 nextafter
+sqrt compensation concavity sign PASS
+prior loss coefficient nonnegative PASS
+T origin [0.3438692451980247,0.34386924519802675]
+cl [-1.1495932080931885,-1.1495932080926903]
+T0 [5.2697419244369872,5.2697419244370129]
+K0 [0.99933344453355211,0.99933344453489925]
+K0<=1 and T0>=0 PASS
+K upper near zero PASS
+K nonnegative near zero PASS
+no curvature below r0 PASS
+near D-P [9934.0997564431927,9934.0997564432128]
+D>=P below r0 PASS
+leading M coefficient positive PASS
+M L exponent PASS
+M L exponent PASS
+M L exponent PASS
+M L exponent PASS
+M L exponent PASS
+M L exponent PASS
+M L exponent PASS
+M L exponent PASS
+M L exponent PASS
+M L exponent PASS
+M L exponent PASS
+M L exponent PASS
+M L exponent PASS
+M L exponent PASS
+M L exponent PASS
+M L exponent PASS
+M T exponent PASS
+M T exponent PASS
+M T exponent PASS
+M T exponent PASS
+M T exponent PASS
+M T exponent PASS
+M T exponent PASS
+M T exponent PASS
+M T exponent PASS
+M T exponent PASS
+M T exponent PASS
+M T exponent PASS
+M T exponent PASS
+M T exponent PASS
+M tail ratio [0.037401646862394,0.037401646862394632]
+M tail nonpositive PASS
+leading D coefficient positive PASS
+D exponent order PASS
+D exponent order PASS
+D exponent order PASS
+D exponent order PASS
+D exponent order PASS
+D exponent order PASS
+D exponent order PASS
+D exponent order PASS
+D exponent order PASS
+D exponent order PASS
+D exponent order PASS
+D exponent order PASS
+D exponent order PASS
+D exponent order PASS
+D exponent order PASS
+D exponent order PASS
+mu tail exponent PASS
+superGaussian monotonicity PASS
+D tail ratio [8.9424515234085204e-05,8.9424515234088416e-05]
+D tail PASS
+K tail exponent PASS
+K tail exponent PASS
+K tail exponent PASS
+K tail exponent PASS
+K tail exponent PASS
+K tail exponent PASS
+K tail exponent PASS
+K tail exponent PASS
+K tail exponent PASS
+K tail exponent PASS
+K tail exponent PASS
+K tail exponent PASS
+K tail exponent PASS
+K tail exponent PASS
+K tail exponent PASS
+K tail exponent PASS
+K tail exponent PASS
+K tail exponent PASS
+K tail exponent PASS
+K tail exponent PASS
+K tail exponent PASS
+K tail exponent PASS
+K tail exponent PASS
+K tail exponent PASS
+K tail exponent PASS
+K tail exponent PASS
+K tail exponent PASS
+K tail exponent PASS
+K tail ratio [7.712809243383458e-25,7.7128092433859045e-25]
+K tail PASS
+E and W leading positive PASS
+E tail exponent PASS
+E tail exponent PASS
+E tail exponent PASS
+E tail exponent PASS
+E tail exponent PASS
+E tail exponent PASS
+E tail exponent PASS
+E tail exponent PASS
+E tail exponent PASS
+E tail exponent PASS
+E tail exponent PASS
+E tail exponent PASS
+E tail exponent PASS
+E tail exponent PASS
+E tail exponent PASS
+E tail exponent PASS
+W tail exponent PASS
+W tail exponent PASS
+W tail exponent PASS
+W tail exponent PASS
+W tail exponent PASS
+W tail exponent PASS
+J tail exponent PASS
+J tail exponent PASS
+J tail exponent PASS
+J tail exponent PASS
+J tail exponent PASS
+J tail exponent PASS
+J tail exponent PASS
+J tail exponent PASS
+J tail exponent PASS
+J tail exponent PASS
+J tail exponent PASS
+J tail exponent PASS
+J tail exponent PASS
+J tail exponent PASS
+J tail exponent PASS
+J tail exponent PASS
+E tail deficit [7.6026128301728921e-07,7.6026128301743628e-07]
+W tail deficit [7.9365016980644786e-08,7.9365016980652542e-08]
+E and W tail positive PASS
+q tail monotone PASS
+momentum tail cost ratio [3.0271394988399487e-15,3.0271394988413931e-15]
+momentum tail PASS
+ALL MODE 0 PASS cells 5 tests 5 depth 0 minimum 0.00066595605487318455 1.9993328020292955 0
+mesh mode 1 to 1.1667583333333333 cells 77 tests 144 depth 13 minimum 0.00066657863390835704 0.10896439090314794 0.014234069100347493
+mesh mode 1 to 2.3334166666666669 cells 259 tests 498 depth 13 minimum 5.7849550351938968e-08 1.3806668674663677e-07 2.2313877530781362e-08
+mesh mode 1 to 3.5000750000000003 cells 419 tests 808 depth 13 minimum 5.7849550351938968e-08 1.3806668674663677e-07 2.2313877530781362e-08
+mesh mode 1 to 4.6667333333333332 cells 565 tests 1090 depth 13 minimum 5.7849550351938968e-08 1.0654493559516807e-07 6.7655656624153046e-12
+mesh mode 1 to 5.8333916666666665 cells 604 tests 1158 depth 13 minimum 6.1283601503256657e-10 6.1287337569244221e-10 6.7655656624153046e-12
+mesh mode 1 to 7.0000499999999999 cells 643 tests 1226 depth 13 minimum 1.0229552802084787e-12 1.0229565858486116e-12 6.7655656624153046e-12
+mesh mode 1 to 8.1667083333333341 cells 653 tests 1236 depth 13 minimum 5.6429552240188576e-16 5.6429552797319223e-16 6.7655656624153046e-12
+mesh mode 1 to 9.3333666666666666 cells 663 tests 1246 depth 13 minimum 1.2897307651141212e-19 1.2897307652102764e-19 6.7655656624153046e-12
+mesh mode 1 to 10.500024999999999 cells 673 tests 1256 depth 13 minimum 7.7606527863727894e-24 7.7606527863738312e-24 3.1663239588351293e-14
+mesh mode 1 to 11.666683333333333 cells 683 tests 1266 depth 13 minimum 1.4885423086249091e-28 1.4885423086249093e-28 6.0135231001774585e-17
+mesh mode 1 to 12.833341666666668 cells 693 tests 1276 depth 13 minimum 9.1009734723618865e-34 9.1009734723618865e-34 6.0579221917661937e-20
+mesh mode 1 to 14 cells 703 tests 1286 depth 13 minimum 1.7736921736657062e-39 1.7736921736657062e-39 3.2587336975404844e-23
+ALL MODE 1 PASS cells 703 tests 1286 depth 13 minimum 1.7736921736657062e-39 1.7736921736657062e-39 3.2587336975404844e-23
+mesh mode 2 to 2.5 cells 98 tests 186 depth 5 minimum 0.04424689149631203 0.85326202655567995 3.5066588234464867e-05
+mesh mode 2 to 5 cells 340 tests 660 depth 6 minimum 0.00064856437597610726 0.2576220401244681 1.1202728198787565e-06
+mesh mode 2 to 7.5 cells 551 tests 1072 depth 6 minimum 0.00023807481728090868 0.025422377803798347 2.0296173006265635e-09
+mesh mode 2 to 10 cells 698 tests 1356 depth 6 minimum 1.8963227465544035e-05 0.021409671264308906 1.3156668307666423e-10
+mesh mode 2 to 12.5 cells 721 tests 1392 depth 6 minimum 1.3574018177727763e-05 0.021409671264308906 1.3156668307666423e-10
+mesh mode 2 to 15 cells 751 tests 1442 depth 6 minimum 1.2858690379750119e-06 0.011661417262995542 1.9767557644280834e-12
+mesh mode 2 to 17.5 cells 763 tests 1456 depth 6 minimum 1.6654735906696825e-07 0.0028775989513589312 1.9767557644280834e-12
+mesh mode 2 to 20 cells 773 tests 1466 depth 6 minimum 7.896428387754085e-09 0.00052500601828009625 1.1045748816308257e-14
+mesh mode 2 to 22.5 cells 783 tests 1476 depth 6 minimum 3.266768484251151e-10 7.4976655228999525e-05 1.1250762571456488e-17
+mesh mode 2 to 25 cells 793 tests 1486 depth 6 minimum 6.7245989060436489e-12 8.3924779101317655e-06 2.9666891779049211e-21
+mesh mode 2 to 27.5 cells 803 tests 1496 depth 6 minimum 8.2711249271764971e-14 7.412992493160978e-07 2.8549102540102788e-25
+mesh mode 2 to 30 cells 813 tests 1506 depth 6 minimum 6.4720013178383137e-16 5.182465612253966e-08 1.0921445893556988e-29
+mesh mode 2 to 32.5 cells 823 tests 1516 depth 6 minimum 3.3042128425489257e-18 2.8716152605281983e-09 1.7119839918863837e-34
+mesh mode 2 to 35 cells 833 tests 1526 depth 6 minimum 1.1115627403704101e-20 1.2619111411467033e-10 1.1121704867379128e-39
+mesh mode 2 to 37.5 cells 843 tests 1536 depth 6 minimum 2.4721860633791754e-23 4.3989424504735844e-12 3.0057827080332174e-45
+mesh mode 2 to 40 cells 853 tests 1546 depth 6 minimum 3.6378952838482757e-26 1.2165254025250106e-13 3.382769654571878e-51
+mesh mode 2 to 42.5 cells 863 tests 1556 depth 6 minimum 3.5416921131593533e-29 2.6690628818134566e-15 1.5852884082987017e-57
+mesh mode 2 to 45 cells 873 tests 1566 depth 6 minimum 2.2805286759208941e-32 4.6458405320327243e-17 3.0927442142292787e-64
+ALL MODE 2 PASS cells 873 tests 1566 depth 6 minimum 2.2805286759208941e-32 4.6458405320327243e-17 3.0927442142292787e-64
+ALL RADII AND MOMENTA PASS

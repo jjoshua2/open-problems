@@ -1,0 +1,10 @@
+pinned inputs: 5 SHA-256 matches
+exact margins: scale, tail, shell, packing, facets, angle derivatives passed
+squared lengths: all 1296 residue pairs and levels 1,2,3 passed
+triangular         N= 1 subsets=    6 Poisson<2e-12 split<3e-12 w=-1.960515789
+thin self images   N= 1 subsets=    6 Poisson<2e-12 split<3e-12 w=4.284971122
+square             N= 1 subsets=    6 Poisson<2e-12 split<3e-12 w=-1.950132460
+first shell tie    N= 1 subsets=    6 Poisson<2e-12 split<3e-12 w=-1.697198946
+skew cluster       N= 5 subsets=  186 Poisson<2e-12 split<3e-12 w=29.331723424
+double period      N=10 subsets= 6138 Poisson<2e-12 split<3e-12 w=29.331723424
+all diagnostics passed, including preservation of w under period doubling

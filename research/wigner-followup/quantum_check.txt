@@ -1,0 +1,7 @@
+exact: orbital, spacing, plateau, trial; 24-shell T in (8.5,9) incl. tail
+exact: kappa=39/640, packing, clipping, divergence, F1 >= 0.09/sqrt(rs)
+numeric: M=12 N=5, 792 subsets, self retained, error < 1e-12
+numeric: M=12 N=7, 792 subsets, self retained, error < 1e-12
+numeric: centered quadratic coefficient 0.490128947329972 and nonzero odd term
+numeric: shell field, regular, coincident and crowded transition derivatives < 1e-8 error
+numeric: 36 force divergences < 1e-8 error, both branches, 6 simultaneous moves

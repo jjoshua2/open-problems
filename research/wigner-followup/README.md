@@ -1,0 +1,46 @@
+# Wigner order, quantum corrections and 55 stronger finite bounds
+
+January 1, 2027 · [Original proof package](../wigner-gaussian/README.md) · [Finite results](finite/comparison.csv) · [Checksums](SHA256SUMS)
+
+## What changed
+
+| Question | Conclusion | Evidence |
+|---|---|---|
+| Does the classical argument work? | Yes, given the cited Gaussian minorant. The quadratic estimate also uses uniform coefficient bounds in its explicit construction. | [Classical review](CLASSICAL.md) and [6,348 subset tests](classical-checks.txt) |
+| Does the quantum argument work? | Yes, under its stated inputs. The lower theorem requires shortest scaled period above $3a$. The square trial has a finite-size error. | [Quantum review](QUANTUM_REVIEW.md) and [tests](quantum_check.txt) |
+| Can six-neighbor order persist far from a tag? | The same rotation and phase fit a growing window. With sufficiently slow box growth, six allowed Fourier modes have normalized intensity tending to one. | [Proof and obstruction](ORDER.md) and [independent review including distinct matches](ORDER_REVIEW.md) |
+| Can we quantify the correction? | A force-field proof avoids first-shell curvature. It gives a finite inequality and an asymptotic lower coefficient above 0.313 in Ha/e. | [Force bound](FORCE.md) and [independent review](FORCE_REVIEW.md) |
+| Does a finite certificate beat our ledger? | Yes. All 50 entries with $r_s\ge10$ and five balanced $r_s=5$ entries improve. The other 18 incumbents stand. | [Signed radial split](finite/README.md), [audit](finite/FINITE_REVIEW.md) and [all endpoints](finite/comparison.csv) |
+
+The first two reviews used separate fresh-context AI reviewers against [ba4097d5](https://github.com/jjoshua2/open-problems/tree/ba4097d528fdbd5b33915b72d8e44c676bd4b4eb/research/wigner-gaussian). The classical reviewer cross-checked the quantum reviewer's new force argument. The quantum reviewer audited the growing-window extension. Another reviewer audited the finite checker, replayed its inputs and independently implemented the finite arithmetic. These are independent runs within one model family. We did not obtain external human peer review or rebuild OpenAI's Lean development. The [OpenAI theorem and construction](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/Analysis/Triangular/GaussianMinorants.lean) remain cited inputs to the analytic comparison.
+
+## Reading the limits
+
+For $\ell=\sqrt\pi r_s$ and density-one coordinates let $D$ be the classical energy excess per particle over the triangular array. In a compatible box the ground state has $\mathbb E D\le9/\sqrt{r_s}$. The expected deficit of the weakest of six jointly oriented sample peaks in a tagged square of half-width $R$ is at most $C R^2\mathbb E D$. Thus $R=o(r_s^{1/4})$ can grow. The whole-box statement requires bounded shape and $N\mathbb E D\to0$, for example compatible ground states with $N=o(\sqrt{r_s})$. For growing squares use the extra $C/\sqrt N$ error in the window condition. The result permits a different orientation for each sample. A smooth displacement construction shows that excess on the scale of the first correction can coexist with vanishing whole-cell peaks in much larger boxes. Fixed-density thermodynamic ground-state crystallization remains open here.
+
+The force argument estimates how a local move along the gradient lowers the potential, then uses integration by parts to constrain kinetic energy. For shortest density-one period $>3a$ and $r_s\ge625$ it gives $\ell E_0/N-w_A\ge0.09/\sqrt{r_s}$. If the shortest scaled period and $r_s$ both diverge, the liminf of $r_s^{3/2}(E_0/N-w_A/\ell)$ is at least $\sqrt{\sum_{p\in A\setminus\{0\}}|p|^{-3}}/(4\pi^{3/4})>0.313$. There is no finite onset asserted for this sharper coefficient.
+
+The finite wins use a separate proof with its own unit convention. Of 55 improvements, 35 use a previous certified endpoint, 17 join two new anchors, and three join a free-shell energy to a new anchor. All 11 witnesses were checked at every radius and momentum. Arithmetic rounding lowers each reported energy. The resulting endpoints are **lower** bounds in the research registry. They provide no new variational submission or accepted leaderboard result.
+
+## Reproduce
+
+From this folder, point `MATH` at the cited OpenAI tree (commit `a2bbc6fd79ca59f967fa6599169d1e688ca75185`). Use Python 3.12 with NumPy and mpmath. Omitting both path arguments to the classical script skips just the pinned-source hash check. The finite script requires the build environment described [here](finite/README.md#reproduction).
+
+```sh
+sha256sum -c SHA256SUMS
+python3 -B classical_checks.py ../.. "$MATH"
+python3 -B quantum_check.py
+python3 -B order_checks.py
+sh finite/replay.sh
+python3 -B finite/finite_audit.py
+```
+
+[The peak diagnostic](order-checks.txt) enumerates the relevant one-dimensional factors for six deformed sample sizes. It illustrates the obstruction and does not enter the proof. [Control and independent replay details](finite/FINITE_REVIEW.md#replay-and-decision) record the old square-root control and fresh interval runs. [Search traces](finite/search/README.md) retain unsuccessful optimizer steps.
+
+## Negative control on the same 73 cells
+
+[Force comparison](force_comparison.csv) · `python3 -B force_comparison.py`. The new force argument **alone**, even retaining Pauli information, improves zero incumbents. Its closest gap is at least 447.044 microhartree per electron on square 57 at $r_s=75$. The file brackets the computed lower-bound expression, never the true ground energy from above.
+
+In the notation of FORCE, set $A_0=11/50$, $H_0=36\kappa$. Before minimizing in (F1) we have $A_0\le43\mathcal D+2\sqrt{\mathcal D K/H_0}$. For fixed $K$ the least permitted $\mathcal D$ is
+$u(K)=[A_0/(\sqrt{K/H_0+43A_0}+\sqrt{K/H_0})]^2$.
+Implicit differentiation gives $-u'(K)\le u(K)/K\le A_0/(43K)$. On all rows the free-shell minimum $K_*=2\pi K_F$ satisfies $K_*/(2\ell)> A_0/43$, so $u(K)+K/(2\ell)$ increases on the allowed half-line. Use $K_*$ once in this joint expression. The script checks the period guard and both sides of the comparison with the earlier [triangular bracket](../certified-Wigner-corrected-scalar-calibration/CROSSCOMPARE.json). This diagnostic was added by the coordinator and is separate from the independent signed-certificate audit.
