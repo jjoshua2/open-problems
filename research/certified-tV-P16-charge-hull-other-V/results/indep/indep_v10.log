@@ -1,0 +1,7 @@
+N=0 rayleigh<=upper True rayleigh>=lower True exact_Bareiss_PD_at_lower True 0.0s
+N=1 rayleigh<=upper True rayleigh>=lower True exact_Bareiss_PD_at_lower True 0.0s
+N=2 rayleigh<=upper True rayleigh>=lower True exact_Bareiss_PD_at_lower True 0.0s
+N=3 rayleigh<=upper True rayleigh>=lower True exact_Bareiss_PD_at_lower True 0.4s
+N=4 rayleigh<=upper True rayleigh>=lower True exact_Bareiss_PD_at_lower True 65.2s
+hull [0, 1, 2, 3, 4, 8, 12, 13, 14, 15, 16]
+ALL OK

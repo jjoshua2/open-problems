@@ -15,9 +15,9 @@ Energies are totals in units of t. Grand potential E_N - mu N.
 | 10 (control) | 0,1,2,3,4,8,12,13,14,15,16 | 5,6,7,9,10,11 |
 | 1 | 0,1,2,3,4,5,8,11,12,13,14,15,16 | 6,7,9,10 |
 | 0.1 | 0,1,2,3,4,5,8,11,12,13,14,15,16 | 6,7,9,10 |
-| 0.01 | not finished at wrap-up | open |
+| 0.01 | 0,1,2,3,4,5,8,11,12,13,14,15,16 | 6,7,9,10 |
 
-At V = 1 and V = 0.1 the fixed-N5 sector, which is the listed catalogue row, is a grand-canonical ground sector.
+At V = 1, 0.1 and 0.01 the fixed-N5 sector, which is the listed catalogue row, is a grand-canonical ground sector.
 At V = 10 it is not. Near half filling the jumps are N5 -> N8 -> N11 (three particles) instead of N4 -> N8 -> N12 (four particles).
 
 Exclusion margins (exact rationals in `results/*_hull.json`; outward decimals):
@@ -31,6 +31,8 @@ Exclusion margins (exact rationals in `results/*_hull.json`; outward decimals):
 | 1 | N7 / N9 | same | 0.167898770 t |
 | 0.1 | N6 / N10 | N5/N8, N8/N11 | 0.001428919 t |
 | 0.1 | N7 / N9 | same | 0.001436078 t |
+| 0.01 | N6 / N10 | N5/N8, N8/N11 | 0.000014026 t |
+| 0.01 | N7 / N9 | same | 0.000014033 t |
 
 The V = 10 N7 margin 0.9831 t is stronger than the Hall-Post margin 0.18149 t posted on #73, because every sector is now bounded directly.
 
@@ -38,6 +40,7 @@ Transition enclosures (mu/t), from `results/*_hull.json`:
 
 - V = 1: 0->1 [-4.000000059, -3.999999941]; 1->2 [-1.891717591, -1.891717473]; 2->3 [-1.669908439, -1.669908321]; 3->4 [-1.450619815, -1.450619698]; 4->5 [-1.228404882, -1.228404765]; 5->8 [1.003717675, 1.003717714]; 8->11 [2.996282286, 2.996282325]; 11->12 [5.228404765, 5.228404882]; 12->13 [5.450619698, 5.450619815]; 13->14 [5.669908321, 5.669908439]; 14->15 [5.891717473, 5.891717591]; 15->16 [7.999999941, 8.000000059].
 - V = 0.1: 0->1 [-4.000000059, -3.999999941]; 1->2 [-1.987686503, -1.987686386]; 2->3 [-1.962995589, -1.962995473]; 3->4 [-1.938307555, -1.938307438]; 4->5 [-1.913621685, -1.913621567]; 5->8 [0.123004886, 0.123004925]; 8->11 [0.276995075, 0.276995114]; 11->12 [2.313621567, 2.313621685]; 12->13 [2.338307438, 2.338307555]; 13->14 [2.362995473, 2.362995589]; 14->15 [2.387686386, 2.387686503]; 15->16 [4.399999941, 4.400000059].
+- V = 0.01: 0->1 [-4.000000059, -3.999999941]; 1->2 [-1.998751944, -1.998751827]; 2->3 [-1.996255065, -1.996254949]; 3->4 [-1.993758190, -1.993758073]; 4->5 [-1.991261318, -1.991261200]; 5->8 [0.012480408, 0.012480448]; 8->11 [0.027519552, 0.027519592]; 11->12 [2.031261200, 2.031261318]; 12->13 [2.033758073, 2.033758190]; 13->14 [2.036254949, 2.036255065]; 14->15 [2.038751827, 2.038751944]; 15->16 [4.039999941, 4.040000059].
 - V = 10 control: transitions agree with the recorded diagram, e.g. 4->8 [1.241620090126, 1.241620119272] contains [1.24162010464797725, 1.2416201046482275].
 
 The earlier V = 1 certificate proved N5 is the only grand-canonical ground sector on [-1, -3/5]. The N5 window here, (-1.228404765, 1.003717675), contains that interval.
@@ -57,5 +60,5 @@ Every sector enclosure has width below 6e-8 t.
 
 - V = 10 control reproduces the recorded sequence and contains the recorded transition enclosures.
 - N5 values match the listed ED values: V = 10 -4.052055274410, V = 1 -10.240650492, V = 0.1 -11.802611098.
-- `code/indep_check.py` re-proves lower bounds with exact Gaussian-integer Bareiss LDL (no floating point), rechecks Rayleigh witnesses, particle-hole shifts and hull verdicts. See the log for which sectors it covered.
+- `code/indep_check.py` re-proves lower bounds with exact Gaussian-integer Bareiss LDL (no floating point), rechecks Rayleigh witnesses, particle-hole shifts and hull verdicts. It passed for N = 0..4 at all four couplings, and its hull recomputation matched every verdict (`results/indep/`). N = 5..8 were not re-proved with Bareiss because that exact test is slow on blocks of dimension 270 to 820.
 - Caveat: the lower bounds for the large sectors rest on the float64 error-bound analysis in `verpd_fast.py`, which agreed with exact checks on N = 3 and N = 4 blocks. An independent reviewer has not checked it.
