@@ -1,0 +1,13 @@
+  File "long33/longer.py", line 137, in <module>
+  File "long33/longer.py", line 135, in main
+  File "long33/longer.py", line 85, in run
+  File "flex24/innerdirect.py", line 193, in measure
+  File "guide31/stats31.py", line 53, in summarize
+  File "guide31/stats31.py", line 42, in jack
+  File "guide31/stats31.py", line 37, in ratios
+AssertionError
+	User time (seconds): 103.23
+	System time (seconds): 4.02
+	Maximum resident set size (kbytes): 181444
+	Average resident set size (kbytes): 0
+	Exit status: 1
