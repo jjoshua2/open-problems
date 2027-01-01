@@ -113,6 +113,36 @@ class LedgerTest(unittest.TestCase):
             self.assertLess(c["e_rhat"], 1.01)
             self.assertIsNone(c["kernel"])
 
+    def test_recovery_has_two_full_checks(self):
+        root = reader.HERE / "jobs/53061658974/164307875252/523"
+        r = ledger.details(523, root)
+        self.assertEqual((r["status"], r["samples"]), ("verified", "512 / 512"))
+        self.assertLess(r["max_abs_qr_difference"], 1e-8)
+        group = {p.stem: json.loads(p.read_text()) for p in root.glob("*.json")}
+        group["second"]["cost"]["spin_sampling"]["limit_gb"] = 9.
+        with self.assertRaisesRegex(ValueError, "memory"):
+            reader.validate(523, group)
+
+    def test_retain_unreliable_sigma(self):
+        r = ledger.details(328, reader.HERE / "jobs/53056540980/164291091117/328")
+        self.assertEqual(r["status"], "verified")
+        self.assertEqual(r["unreliable_seeds"], "20290328")
+        self.assertEqual((r["delta_z_independent"], r["delta_se_independent"]), ("", ""))
+        self.assertIn("kinetic_estimators", r["warnings"])
+
+    def test_kinetic_advisory_cannot_disappear(self):
+        root = reader.HERE / "jobs/53056540980/164291091070/329"
+        group = {p.stem: json.loads(p.read_text()) for p in root.glob("*.json")}
+        pair = [group["first"], group["second"]]
+        summary = group["summary"]
+        ledger.check_diagnostics(pair, summary)
+        summary["heg_advisories"][0] = []
+        with self.assertRaisesRegex(ValueError, "advisory"):
+            ledger.check_diagnostics(pair, summary)
+        pair[0]["heg_diagnostics"]["kinetic"]["alerts"] = []
+        with self.assertRaisesRegex(ValueError, "advisory"):
+            ledger.check_diagnostics(pair, summary)
+
     def test_comparison_only_with_suitable_errors(self):
         row = ledger.ROWS[16]
         self.assertEqual(ledger.delta_errors(dict(row, sigma="3"), -10., 4., []), (5., -2.))

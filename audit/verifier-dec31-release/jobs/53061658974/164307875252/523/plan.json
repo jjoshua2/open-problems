@@ -1,0 +1,33 @@
+{
+  "seeds": [
+    20270523,
+    20280523
+  ],
+  "instance_id": "J1J2/rectangular-8x16_128_PO_0.5",
+  "inputs": [
+    "--mps",
+    "state.h5"
+  ],
+  "provenance": {
+    "instance_sha256": "6d547289df3d522d5e5d0e8092c8daa08b657f827e125efba199211a24c9e44e",
+    "verifier_sha256": "e6ebdf7aa2ea17abe4a3de4c26d0f1cb205e2717138ba6520cb4fdbce67f084c",
+    "verifier_commit": "a1b6772e3de020f549a8d56dc3c957336804bb4c",
+    "dependencies": {
+      "python": "3.13.18",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "netket": "3.23.0",
+      "jax": "0.8.3",
+      "jaxlib": "0.8.3",
+      "flax": "0.12.6",
+      "h5py": "3.16.0"
+    },
+    "plain": false,
+    "checkpoint_sha256": "a2972fb9018e94b556177c3ef117a966b5b9df83e62174009197407691531a31"
+  },
+  "instance_file": "instance.json",
+  "reference_file": null,
+  "reference_sha256": null,
+  "mode": "research",
+  "max_hours": 4
+}

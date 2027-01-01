@@ -55,6 +55,38 @@ def interrupted_229(path):
     return "failed", "first exited -9 without a score"
 
 
+def check_diagnostics(pair, summary):
+    """Check the extra reports published with completed pairs at these pins."""
+    reader.check(summary["nonfinite_fields_by_sampler"] == [c.get("nonfinite_fields", {}) for c in pair],
+                 "nonfinite fields differ from cards")
+    if any("speedups" in c for c in pair):
+        reader.check(summary["speedups"] == [c.get("speedups") for c in pair], "backend mismatch")
+    if pair[0].get("kind") == "mps":
+        reader.check(summary["sampling_cross_check_draws"] == [c["n_samples"] for c in pair],
+                     "MPO sampling counts disagree")
+    if not pair[0]["instance_id"].startswith("HEG"):
+        return
+    for name, key in (("crowded_starts", "heg_crowding"), ("spin_order", "heg_spin_order")):
+        expected = [{k: c[key].get(k) for k in ("verdict", "detail")} for c in pair]
+        reader.check(summary[name] == expected, f"inconsistent {name}")
+    alarms = []
+    for c in pair:
+        report = c["heg_diagnostics"]["kinetic"]
+        if "unavailable" in report:
+            alarms.append(["diagnostic_unavailable"])
+            continue
+        # Both frozen gas implementations use these same advisory thresholds.
+        limits = {"fresh_vs_independent": .25, "recorded_vs_independent": .25, "recorded_vs_fresh": .05}
+        reader.check(report["rms_alert"] == limits and report["peak_multiplier"] == 4,
+                     "changed kinetic diagnostic thresholds")
+        stats = report["comparisons"]
+        expected = [k for k, limit in limits.items()
+                    if stats[k]["rms"] > limit or stats[k]["max_abs"] > 4 * limit]
+        reader.check(report["alerts"] == expected, "inconsistent kinetic advisory")
+        alarms.append(expected)
+    reader.check(summary["heg_advisories"] == alarms, "missing or changed kinetic advisory")
+
+
 def details(pr, path):
     row = ROWS[pr]
     rel = path.relative_to(HERE)
@@ -78,6 +110,8 @@ def details(pr, path):
     ok = status in ("verified", "accelerated")
     cards = [group[tag] for tag in ("first", "second") if tag in group]
     summary = group["summary"]
+    if ok:
+        check_diagnostics(cards, summary)
     energy = summary["energy_per_site"] if ok else ""
     sigma = summary["sigma_per_site"] if ok else ""
     delta = energy - float(row["energy"]) if ok else ""
@@ -138,10 +172,11 @@ def sampled_cards(records):
                        crowded_start=c.get("heg_crowding", {}).get("verdict"),
                        spin_order=c.get("heg_spin_order", {}).get("verdict"),
                        kinetic_checks=check.get("n"), kinetic_units=kinetic.get("units"),
+                       kinetic_mean_real=check.get("mean_real"), kinetic_rms=check.get("rms"),
                        kinetic_max_abs=check.get("max_abs"), kinetic_alerts=json.dumps(kinetic.get("alerts", [])),
                        **{k: values.get(k) for k in ("e_rhat", "logabs_rhat", "ess_bulk", "ess_tail",
                           "halves_z", "geweke_z", "mser_cut_fraction", "mser_cut_z", "alpha",
-                          "largest_chain_variance_share", "concentrated_influence")},
+                          "largest_draw_variance_share", "largest_chain_variance_share", "concentrated_influence")},
                        drift_alerts=json.dumps((values.get("paired_drift") or {}).get("alerts", [])),
                        nonfinite_fields=len(c.get("nonfinite_fields") or {}))
 

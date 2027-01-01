@@ -1,0 +1,75 @@
+{
+ "instance_id": "J1J2/rectangular-8x16_128_PO_0.5",
+ "verifier": "research 2.11.0 (based on QMBL v1.14.3)",
+ "measurements": [
+  {
+   "instance_id": "J1J2/rectangular-8x16_128_PO_0.5",
+   "hamiltonian_sha256": "c2f7656a30c025a3e506c8327fc41cab4dd103fc33b96495515db9d488f28196",
+   "seed": 20270523,
+   "energy_per_site": -0.49554444346804805,
+   "sigma_per_site": 0.0,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 512,
+   "wall_s": 980.0999783560001,
+   "state_hash": "a2972fb9018e94b556177c3ef117a966b5b9df83e62174009197407691531a31",
+   "variant": null,
+   "verifier": "research 2.11.0 (based on QMBL v1.14.3)"
+  },
+  {
+   "instance_id": "J1J2/rectangular-8x16_128_PO_0.5",
+   "hamiltonian_sha256": "c2f7656a30c025a3e506c8327fc41cab4dd103fc33b96495515db9d488f28196",
+   "seed": 20280523,
+   "energy_per_site": -0.49554444346804805,
+   "sigma_per_site": 0.0,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 512,
+   "wall_s": 981.8536789310001,
+   "state_hash": "a2972fb9018e94b556177c3ef117a966b5b9df83e62174009197407691531a31",
+   "variant": null,
+   "verifier": "research 2.11.0 (based on QMBL v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "first"
+ ],
+ "second_sampler": false,
+ "evidence": "research only",
+ "research": {
+  "instance_sha256": "6d547289df3d522d5e5d0e8092c8daa08b657f827e125efba199211a24c9e44e",
+  "verifier_sha256": "e6ebdf7aa2ea17abe4a3de4c26d0f1cb205e2717138ba6520cb4fdbce67f084c",
+  "verifier_commit": "a1b6772e3de020f549a8d56dc3c957336804bb4c",
+  "dependencies": {
+   "python": "3.13.18",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "netket": "3.23.0",
+   "jax": "0.8.3",
+   "jaxlib": "0.8.3",
+   "flax": "0.12.6",
+   "h5py": "3.16.0"
+  },
+  "plain": false,
+  "checkpoint_sha256": "a2972fb9018e94b556177c3ef117a966b5b9df83e62174009197407691531a31"
+ },
+ "problems": [],
+ "verified": true,
+ "claim_ready": true,
+ "new_record": true,
+ "unreliable_sigma_seeds": [],
+ "agreement_sigmas": 0.0,
+ "energy_per_site": -0.49554444346804805,
+ "sigma_per_site": 0.0,
+ "energy_total": -253.7187550556406,
+ "sigma_total": 0.0,
+ "target": {
+  "energy_per_site": -0.495535828125,
+  "sigma_per_site": null,
+  "method": "DMRG",
+  "reference": "Shrivastava & Basu, Exact environment checkpointing for memory-limited DMRG and TDVP, arXiv:2611.19801 (2026)"
+ },
+ "gap": -1.7385913508257544e-05,
+ "below_estimates": []
+}
