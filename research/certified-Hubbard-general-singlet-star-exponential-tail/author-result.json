@@ -1,0 +1,26 @@
+{
+  "C_formula": "z(z+1)",
+  "alpha": "c^2/(32z(z+1))",
+  "base4": "p(D<=m)<=4^(-(floor(alpha N)-m))",
+  "base5": "same coefficient, nested projector gives base5 separately",
+  "coarse": "2z^2",
+  "finite_P36": {
+    "L2": "-1307799/31250",
+    "U4bar": "-150312546911/5000000000",
+    "den": "268183133089/5000000000",
+    "dmax": "58935293089/10000000000",
+    "f_change_lower": "32441960733/268183133089",
+    "material": true
+  },
+  "primary": true,
+  "ratio2": "4/3",
+  "ratio4": "8/5",
+  "resources": {
+    "elapsed": 147.4837362766266,
+    "rss_KiB": 11904,
+    "scratch": 270124
+  },
+  "scope": "balanced or total absolute fixed-N ground block; fixed finite U and uniform max degree; no phase",
+  "sign_gauge": "both preserving/change expectations nonpositive",
+  "uniform_margin": "25c/32<c"
+}

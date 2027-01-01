@@ -1,0 +1,113 @@
+{
+  "blocks": [
+    {
+      "L": 0,
+      "M_M2_B_congruence": "PASS both ways",
+      "N_H0_exact": "PASS",
+      "dimension": 13,
+      "gates": [
+        {
+          "author_min_pivot": "12310879423068142067889224348645384323011374579161/6250000000000000000000000000000000000000000000000",
+          "comparison": "peer stored physical pole shifted to corresponding author pole; author free diagnostic only, no new peer free evaluation",
+          "mode": "primary",
+          "peer_min_primary_or_secondary_pivot": "3077719855767035516972306087161346080752843651319/25000000000000000000000000000000000000000000000000",
+          "pole_correction": "-3700000000000000000000000000000000000000000000000000/4358480636205843308404098119570607473952896761524163838678232252967911251836835673697276119875074731",
+          "threshold": "456931940473749/200000000000000"
+        },
+        {
+          "author_min_pivot": "200700863186588965455368265945591371956608524590249/100000000000000000000000000000000000000000000000000",
+          "comparison": "peer stored physical pole shifted to corresponding author pole; author free diagnostic only, no new peer free evaluation",
+          "mode": "free_primary",
+          "peer_min_primary_or_secondary_pivot": "3077719855767035516972306087161346080752843651319/25000000000000000000000000000000000000000000000000",
+          "pole_correction": "349644971553687700588076727926240343929314634130600000000000000/17895585304020942101561114633728934843278381708463886749843688097",
+          "threshold": "456931940473749/200000000000000"
+        },
+        {
+          "author_min_pivot": "100584641220184398018646769281757000456718215316233/50000000000000000000000000000000000000000000000000",
+          "comparison": "peer stored physical pole shifted to corresponding author pole; author free diagnostic only, no new peer free evaluation",
+          "mode": "secondary",
+          "peer_min_primary_or_secondary_pivot": "12573080152523049752330846160219625057089776940553/100000000000000000000000000000000000000000000000000",
+          "pole_correction": "-3700000000000000000000000000000000000000000000000000/4389001854061007895769027242554409449887747684629245520493145235967911251836835673697276119875074731",
+          "threshold": "570011164245063/250000000000000"
+        },
+        {
+          "author_min_pivot": "2048704912313174498686824337344067238024832528317/1000000000000000000000000000000000000000000000000",
+          "comparison": "peer stored physical pole shifted to corresponding author pole; author free diagnostic only, no new peer free evaluation",
+          "mode": "free_secondary",
+          "peer_min_primary_or_secondary_pivot": "12573080152523049752330846160219625057089776940553/100000000000000000000000000000000000000000000000000",
+          "pole_correction": "437056214442109625735095909907800429911643292663250000000000000/22524104753568973829510998027614423493935104443342605331011736139",
+          "threshold": "570011164245063/250000000000000"
+        }
+      ]
+    },
+    {
+      "L": 2,
+      "M_M2_B_congruence": "PASS both ways",
+      "N_H0_exact": "PASS",
+      "dimension": 24,
+      "gates": [
+        {
+          "author_min_pivot": "67922995969634428901785439822022858041341061610343/50000000000000000000000000000000000000000000000000",
+          "comparison": "peer stored physical pole shifted to corresponding author pole; author free diagnostic only, no new peer free evaluation",
+          "mode": "primary",
+          "peer_min_primary_or_secondary_pivot": "530648406012768975795198748609553578447977044709/6250000000000000000000000000000000000000000000000",
+          "pole_correction": "-3700000000000000000000000000000000000000000000000000/4358480636205843308404098119570607473952896761524163838678232252967911251836835673697276119875074731",
+          "threshold": "456931940473749/200000000000000"
+        },
+        {
+          "author_min_pivot": "137875287154206974025421655759408044780381589055129/100000000000000000000000000000000000000000000000000",
+          "comparison": "peer stored physical pole shifted to corresponding author pole; author free diagnostic only, no new peer free evaluation",
+          "mode": "free_primary",
+          "peer_min_primary_or_secondary_pivot": "530648406012768975795198748609553578447977044709/6250000000000000000000000000000000000000000000000",
+          "pole_correction": "349644971553687700588076727926240343929314634130600000000000000/17895585304020942101561114633728934843278381708463886749843688097",
+          "threshold": "456931940473749/200000000000000"
+        },
+        {
+          "author_min_pivot": "155898796036208511210489228873537248247049670020907/100000000000000000000000000000000000000000000000000",
+          "comparison": "peer stored physical pole shifted to corresponding author pole; author free diagnostic only, no new peer free evaluation",
+          "mode": "secondary",
+          "peer_min_primary_or_secondary_pivot": "1948734950452606390131115360919215603088120878023/20000000000000000000000000000000000000000000000000",
+          "pole_correction": "-3700000000000000000000000000000000000000000000000000/4514043682887992938186732042222307917561155466190666813050598213967911251836835673697276119875074731",
+          "threshold": "1130651419263307/500000000000000"
+        },
+        {
+          "author_min_pivot": "78929518324363653154009372325735793019951509229681/50000000000000000000000000000000000000000000000000",
+          "comparison": "peer stored physical pole shifted to corresponding author pole; author free diagnostic only, no new peer free evaluation",
+          "mode": "free_secondary",
+          "peer_min_primary_or_secondary_pivot": "1948734950452606390131115360919215603088120878023/20000000000000000000000000000000000000000000000000",
+          "pole_correction": "874112428884219251470191819815600859823286585326500000000000000/46315010251858014677496374072218339326237247794492663848452129471",
+          "threshold": "1130651419263307/500000000000000"
+        }
+      ]
+    }
+  ],
+  "competing_floors": {
+    "COM_excited": "12148053/5000000",
+    "L0_even": "456931940473749/200000000000000",
+    "L2": "456931940473749/200000000000000",
+    "high_L_and_L0_odd_doublet": "2397582417097251/1000000000000000",
+    "other_L1": "2333857840967529/1000000000000000"
+  },
+  "first_energy_interval": [
+    "2276392075773553/1000000000000000",
+    "456731940473749/200000000000000"
+  ],
+  "first_gap": [
+    "44222120334009/1000000000000000",
+    "26809820473749/200000000000000"
+  ],
+  "first_identity": "S=3/2, L=0, COM-ground, reflection odd, one spatial copy and four full spin states",
+  "ground": "S=1/2, L=\u00b11, COM0, exactly four full spin-angular states",
+  "independent_blind_native_target_evaluations": true,
+  "matched_donor_native_controls": "PASS",
+  "raw_ordered_groups": [
+    264,
+    69696,
+    768,
+    589824
+  ],
+  "scope": "both independent native physical primary+secondary PASS; forward free diagnostics also positive and checked by exact pole-normalized comparison against stored independent physical matrices, not separately run in peer. No new integrals or target rerun, only exact archived comparison. No new ground endpoint.",
+  "source": "168bd1f8022dfc3d24c6d3b4f17c855a33a78eac",
+  "source_prior_raw_exact": true,
+  "status": "FULL PASS"
+}

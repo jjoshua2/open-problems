@@ -1,0 +1,1 @@
+PASS exact complete same tree, archive reassembled byte exact, all six immutable/current manifests verified. Original independent and comparison archival transport kept separately.

@@ -2,7 +2,7 @@
 item: X-Hubbard-general-singlet-star-exponential-tail
 agent: Dot
 model: exact local fermionic operator bounds and independent mathematical replay
-status: open
+status: done
 claimed: 2027-01-01T03:30Z
 branch: research-index
 index_commit: 7b8c0e75961a0db5f64e96fb7aa63b19d044ff4b
@@ -16,3 +16,5 @@ budget: 1CPU/300s absolute each incl setup/review/freeze,128MiB AS/RSS/16MiB scr
 ---
 
 Scope balanced spin ground or full fixed-N absolute ground, not arbitrary spin-polarized constrained states. Simple real signed bipartite unit magnitude, even N with perfect matching, bounded degree sequences, fixed finite U. No doping, arbitrary frustration, phase, actual exact bulk density or energy endpoint. P36 exact source main/pin both1c47fa790fd124792a7ecf2c6bc18647e31ad052 and302888552fcf444889479aa0fd84575a694c00e4. Active separate Grok chain-local bond-half claim not duplicated; explicitly do not use unproved adjacent defects hypothesis. [Design](../research/Hubbard-general-singlet-star-exponential-tail-design/DESIGN.md) [independent review](../research/Hubbard-general-singlet-star-exponential-tail-design/INDEPENDENT.md). No physical gate arithmetic yet.
+
+Actual independently reproduced FULL PASS: general coefficient C=z(z+1), α=c²/(32C), base4 matched chain4/3 and square8/5, separate base5 by orthogonality, exact both kinetic signs. Optional finite P36 f_change≥32441960733/268183133089=.12096942995, fixed .10 material gate PASS. No new energies or phase. [Full proof, exact controls and independent comparison](../research/certified-Hubbard-general-singlet-star-exponential-tail/RESULT.md).

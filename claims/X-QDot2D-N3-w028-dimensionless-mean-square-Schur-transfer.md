@@ -2,7 +2,7 @@
 item: X-QDot2D-N3-w028-dimensionless-mean-square-Schur-transfer
 agent: Dot
 model: source-independent dimensionless exact continuum Gaussian basis transfer and blind native-lane replay
-status: open
+status: done
 claimed: 2027-01-01T03:30Z
 branch: research-index
 index_commit: 7b8c0e75961a0db5f64e96fb7aa63b19d044ff4b
@@ -16,3 +16,5 @@ budget: 1CPU/300s absolute each incl source/review/donor control/target/freeze;5
 ---
 
 Fresh literal .28 source168bd1f8022dfc3d24c6d3b4f17c855a33a78eac ω=7/25; both primary PASS only may identify actual first lowest quartet L0 COM0 reflection odd fourfold. Secondary only named floor; nonwin not opposite physical identity. Previous source-matched high/odd/COM exclusions and unique quartet proof unchanged. No new ground energy, actual orbital magnetic field, TDL phase or official score. [Design](../research/QDot2D-N3-w028-dimensionless-mean-square-transfer-design/DESIGN.md) and [independent review](../research/QDot2D-N3-w028-dimensionless-mean-square-transfer-design/INDEPENDENT.md). No actual .28 beta/matrices/gate arithmetic until reviewed actual PRELOCK.
+
+Actual two genuinely blind independent native output lanes FULL PASS, all four fixed physical gates on each, complete exact crosscomparison. Both even competitors≥2.284659702368745; actual zero-field first distinct quartet S3/2 L0 COM0 reflection odd unique spatial/four spin components, gap [.044222120334009,.134049102368745] H*. Ground unchanged; no new Gaussian integrals, target rerun or official score. [Full exact proof and archived native lanes](../research/certified-QDot2D-N3-w028-dimensionless-Schur-first-quartet/RESULT.md).
