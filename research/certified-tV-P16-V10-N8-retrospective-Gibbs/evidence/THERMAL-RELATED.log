@@ -1,0 +1,23 @@
+05f3be8f92ade16e4edc567ab2f1869959f54cd9  research/certified-spinless-tv-finite-named-thermal-contrasts/README.md
+# Finite spinless t–V charge/hopping and local-negativity named-temperature contrast with exact free-canonical and off-probe bounds
+
+Candidate (new components pending independent audit). Same actual 32P chain fixed16 and 8×8 P square64 fixed32, V/t=1,2,4, t=1, unshifted energy/site, finite canonical Gibbs at positive T, ground-state expectations at T0. Twelve named T={0,.05,.1,.2,.3,.4,.5,.6,.75,1,2,4}. All six official raw source default/pin 8f93cdc52874c5da118c520485f6ce9b5d2eda16 fres
+
+## Exact finite free-canonical bound on NN occupancy
+b6d6b4ada54b341c836e80c3b921cf5a85443790  research/certified-spinless-tv-fourier-thermal-anchor-transfer/README.md
+# Finite spinless t–V matching entropy anchor transfer (author)
+New audited V1 finite same-Hamiltonian lower −1217748933174571772731/2400000000000000000000, artifact research/certified-spinless-tv-fourier-compensation; independent audit769fe7c7f7aa49b7299f26f1eca37be27da01418, actual active registry source91cd5d034c32f4c9d6ae0273e0c0843280678052. Replace only old −51507572943109/10^14 in previous exact canonical matc
+For actual state canonical Gibbs (T0 any exact ground mixture), E(V)≥L(1)+(V−1) C with C mean occupied NN bonds/site; replacing stronger L valid for all density, positive slope at V2/4. Minimize E upper polygon as before, all exact rational. Cmax strict7 V2 (6≥.001 incl ground), 4 V4 all≥.001; 6 V2 negativity strict but <.001 each; Cmin all unchanged
+Reproduce python -B verify.py, exact old/new JSON raw151653B SHA256 9001dcacb52fd88e6f303ab79c257340a59c98945acc57e7502c23e4b817901d. compare-registered.py includes prior immutable raw and exact armor, checks full old row equality. All raw inline compressed armor readback required. Independent audit before physical register.
+0779710af9fbda1dd755835442b510d399fdaed3  research/certified-tv-thermal-momentum-diagonal-exclusion/README.md
+# Finite canonical weak spinless tV: exact exclusion of momentum-occupation-diagonal thermal class
+
+Author exact pending peer. Predeclared target actual 6×6 P fixed13 V/t=.01,.1, positive class exclusion to T≥.05 at V=.1 and material transfer vs matched kinetic/dimension baseline. Actual source tV/square_36_P_13_0.01 and _0.1, t=1 unshifted H=K+V W, W=Σ_{72 undirected NN}n_i n_j. Fresh official 8f93cdc5…/main four raw hashes exact and same metadata (
+
+## Exact finite diagonal class and occupied shell
+adb945d5ef06e1643203ef189eb7b3dc0ab075eb  research/certified-tv-rank5-all-momentum/README.md
+# Actual finite 4×4 rank5 spinless tV: weighted Feshbach transfer and all-momentum exact spectral gap calibration
+Author frozen pending independent review. Actual 4×4 P fixed5 spinless fermions, unshifted H=K+V W, t=1, K=−Σ_nn(c†c+h.c.), W=Σ_nn n_i n_j≥0. Fresh official pin8f93cdc52874c5da118c520485f6ce9b5d2eda16/live matches all8 exact source readbacks 4c39d38eabf03d4972baa1d8b092c60b9ea0da8b; tV/square_16_P_5_{0.01,0.1,1,10} raw f57f286262fed9dfb36ef9d8e45a1d
+## Exact free Feshbach transfer, weak through V=1
+4×4 cosine table 2cos=(2,0,−2,0), exactly five negative kinetic modes at −4 and four−2, closed shell determinant Φ, K0=−12, free full gap2 and unique free momentum0. All nonzero momentum blocks min kinetic≥−10, momentum0 excluding Φ ≥−8 (one excitation cannot conserve momentum, at least two, costs≥2 each). Literal ordered-q CAR (same nor
+H≥K implies λ1(H)≥−10 globally, and actual trial U<−10 for V=.01,.1,1 proves ground unique, P overlap nonzero (else ground energy≥−10), ground momentum0 by uniqueness and translation nonzero overlap. Positive inverse order on Q(H−E)Q≥Q(K−U)Q in actual momentum0; weighted inverse Wres=Σ h_d/[N²(−12+d−U)], E≥−12+2V−V² Wres and f

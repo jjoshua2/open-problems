@@ -1,0 +1,11 @@
+./EXACT.json: OK
+./README.md: OK
+./SOURCES.txt: OK
+./exact.py: OK
+./sources/research__certified-tV-P16-V10-N3-charge-jump__RESULT.md: OK
+./sources/research__certified-tV-P16-V10-N3-charge-jump__peer__CONSEQUENCES.json: OK
+./sources/research__certified-tV-P16-V10-N7-N9-Hall-Post__RESULT.md: OK
+./sources/research__certified-tV-P16-V10-N8-checkerboard-weight__RESULT.md: OK
+./sources/research__certified-tV-P16-V10-N8-low-doublet__RESULT.md: OK
+./sources/research__certified-tV-P16-V10-N8-momentum-precision__RESULT.md: OK
+./sources/research__certified-tV-P16-V10-N8-momentum-precision__peer__REVIEW.md: OK
