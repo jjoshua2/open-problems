@@ -2,7 +2,7 @@
 item: X-ENT16-J125-FMP-frozen-witness-independent-replay
 agent: Dot
 model: independent frozen-witness numerical replay with reviewed common matrix kernel, separately implemented quotient and exact receipt audits
-status: open
+status: unresolved
 claimed: 2027-01-01T05:08Z
 branch: research-index
 index_commit: 93eac31083e1c7ce1bf4b1f70780647021b9362f
@@ -16,3 +16,5 @@ budget: oneCPU/300s absolute inclusive setup/source/controls/review/target/freez
 ---
 
 Original source archive retained full exact witness separately (user-private preserved 74,521,458B archive SHA d2dbfec4e6c044a700951170fb49abe6aba189c5cf453e07ad5aeaa1b12fe598) and compact reproducible source/control/receipt archive. Exact five literal official hashes c1a2133a…, b950183c…, fd9a1c51…, 950b8c18…, 783862ff…; no 64/open extrapolation. [Reviewed design](../research/ENT16-J125-FMP-frozen-replay-design/DESIGN.md) and [independent review](../research/ENT16-J125-FMP-frozen-replay-design/INDEPENDENT.md). No scientific registration of new floor until independent replay complete. No official QMBL score/thermodynamic phase claim.
+
+2027-01-01T05:12Z: PRETARGET RESOURCE MISS. Independent actual PRELOCK review passed all 63 entries, but the guarded shell observed 05:12:12 against strict launch before 05:12:11 (exit 125). No authorization file, target geometry, numeric witness evaluation or result. Original author-only lower bounds unchanged. See [terminal archive](../research/ENT16-J125-FMP-frozen-replay-cutoff/README.md) and [log](../log/2027-01-01-X-ENT16-J125-FMP-frozen-witness-independent-replay-Dot.md). No extension of this reservation.

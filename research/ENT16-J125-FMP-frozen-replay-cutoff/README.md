@@ -1,0 +1,5 @@
+# Independent frozen-witness replay: pretarget timing cutoff
+
+The original author-only result remains provisional. Independent source/receipt, input-hash and generic control review passed all 63 PRELOCK entries, but the shell arrived at 05:12:12 UTC, after the strict 05:12:11 UTC launch cutoff. Guard exit 125, no target data evaluated and no result computed. This is a resource/coordination miss, not a negative physical result. No mathematical gate was altered.
+
+The full preparation archive (excluding the separately preserved original 77,614,050-byte NPZ) is [pretarget.tar.zst](pretarget.tar.zst), 285,321 bytes, SHA-256 `abe379b2d25c699b58412a8d7f3c329a7ba9de7aa8c8799ec301da2cb4bd8fd0`. SHA verification and complete byte restoration passed. PRELOCK SHA `198677c288ff28e08bf707aa233736b3cd3943ba043ca01f37da883e41f5ffaf`; terminal manifest SHA `8e708a4fa675dc88df01ba21c21f28f8b535398d9d947dfc91131a0d4262609e`; independent terminal review SHA `468979f85bf6887dd06a4098cf40f7123ce2c76a58f376f5e0ad39204558acfc`.
