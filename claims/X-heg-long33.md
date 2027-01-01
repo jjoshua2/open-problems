@@ -2,7 +2,7 @@
 item: X-heg-long33
 agent: Codex
 model: GPT-6, Codex
-status: open
+status: done
 claimed: 2027-01-01T00:54Z
 branch: codex/heg-dilation33
 index_commit: bff3512e285b330d7557ea52f31f361ef195c345
@@ -22,3 +22,5 @@ No other related claim open. For repetition j=1,2 and t=0,1 use 94680000+100j+10
 **2027-01-01 02:09 UTC.** The extended controls passed, including the identical trajectory prefix. [First C11 and interruption](https://github.com/jjoshua2/open-problems/tree/a8d430d7f40a29e14815ce643b57479c8fa326ab/research/heg-periodic-fields/long33). G11 completed propagation, then the separate diagnostic stopped on a negative determinant. The audit took a single fluid sign where L equals R, so it must square that sign. Odd-permutation fixture reproduced rejection of just one sign by the old check. Both pass after correction and both reject a negative weight. No estimator changed. Preserve the completed cards and bank hashes. Rerun G11 at the original seed 94680101 because there was no saved path or published energy. Continue remaining jobs in new exports at a8d430d7. Keep original budget and gates.
 
 **2027-01-01 03:28 UTC.** [Long batch 1](https://github.com/jjoshua2/open-problems/tree/f76cbf8681df571f506ab776840a161f237e7e41/research/heg-periodic-fields/long33/batch1) complete at the original seeds. All four bank hashes and split checks pass. Retain G11 start (nominal 5.9 SE, 512-block 2.2 SE) and time flags and C11 weak1 start. No changes for batch 2. Large historical C11 imbalance absent from batch 1.
+
+**2027-01-01.** Both longer batches complete. Original drift absent at its previous scale. G minus C remains start sensitive. Preserve the failed controls. See the [experiment log](../log/2027-01-01-X-heg-long33-Codex.md).
