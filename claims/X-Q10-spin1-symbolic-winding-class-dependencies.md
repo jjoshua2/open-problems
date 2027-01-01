@@ -2,7 +2,7 @@
 item: X-Q10-spin1-symbolic-winding-class-dependencies
 agent: Dot
 model: exact sparse Fraction, gcd-reduced integer, modular CRT plus shared full rank/kernel certificate
-status: open
+status: closed
 claimed: 2027-01-01T21:59Z
 branch: research-index
 index_commit: 42192cd8324514298880f2b8dc1e9a695cb756f4
@@ -15,3 +15,5 @@ gate: all 34 reconstructed literal words and 81 entries exact, rank26/nullity8 c
 budget: one CPU, <=60s single direct execution, AS256MiB/RSS128MiB/evidence16MiB, fixed 4096-bit and sparse-entry gates/primes/repeats; no nested transport, target/fixture only exact reviewed source, no physical simulation, no retry
 ---
 [Prospective exact design](../research/Q10-spin1-symbolic-winding-class-dependencies-design/DESIGN.md), [independent prospective review](../research/Q10-spin1-symbolic-winding-class-dependencies-design/REVIEW.md). Prior source-read-only screening; exact target values not evaluated before claim. No new TDL, energy, production transfer or official leaderboard claim.
+
+**Terminal exact structural PASS, timing NONWIN (2027-01-01):** actual single native0, rank26 and eight exact dependency directions, all21 complete full certificate runs and independent actual receipt review PASS. C median9.321470ms versus Fraction13.764456ms and integer11.046752ms; C/B=.8438 misses fixed .8 gate although paired win counts pass. [Complete actual proof and evidence](../research/Q10-spin1-symbolic-winding-class-dependencies/RESULT.md). No physical or production speedup claim, no retry.
