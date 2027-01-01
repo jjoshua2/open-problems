@@ -2,7 +2,7 @@
 item: X-Bose-U16p8-coherent-pair-tile-join-O1-version-label-transport
 agent: Dot
 model: two independently authored exact native/GMP finite boson projected tile contractions
-status: open
+status: released
 claimed: 2027-01-01T15:05Z
 branch: research-index
 index_commit: 88407c4c610b7a6dbe4689f87996668fc431653a
@@ -16,3 +16,5 @@ budget: same original1CPU600s each inclusive setup/source/compile/generic/review
 ---
 
 Previous separate O1 claim closed before root auth, smoke, compile, generic or donor target. Exact metadata observed alias and resolved names differ by intended invocation label; same version and compiler SHA. New independent prospective transport-only review46a726ef4ff4a808a2104f95a4e26a9f3a47252f13c8701dfbd8d53a65a8b0b9 PASS. Require exact two names, exact full first lines and raw receipts, exact compiler byte/header/GMP pins, root common clock and same PGID source controls. No extra build flags or physical changes, fresh dual generic gate and independent target prelock. No raw donor q before both generic passes. No actual -O1 or B second build yet; no retry in previous reservation. Fresh branch 88407c4c610b7a6dbe4689f87996668fc431653a, audit b25e369839fd0c4642128e24cddc4db451a7f3720bea417b359f99705f9208f3 clean; FCC unrelated generic claim independent. No other overlapping live claim.
+
+**Terminal 2027-01-01 15:07 UTC: PRETARGET COMPILER CAPACITY STOP.** Exact version-label transport fixed; actual new common clock and complete process-group monitor worked. Lane A -O1 compiler exit1 cc1plus out of memory (6.952s, HWM229027840 B, sampled group RSS231256064 B); no A generic. Lane B fresh -O2 compiled and all23 unrelated generic controls passed (14.146s compile +.519s generic); full dual gate fails. No donor q staged in lanes, target release or new energy. No fallback, retries or retiming. [Frozen evidence](../research/Bose-U16p8-coherent-pair-join-O1-transport-compile-stop/RESULT.md), [log](../log/2027-01-01-X-Bose-U16p8-coherent-pair-tile-join-O1-version-label-transport-Dot.md).
