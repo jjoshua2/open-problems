@@ -57,6 +57,10 @@ For a browser view, run `python3 library/triage_report.py ../review.html` in the
 
 A missed runtime target can rule out an implementation on that machine. A failed mixing check can rule out using that estimate. Neither decides whether a term improves the state. Before retiring a whole method, look for an exact obstruction within its assumptions or a second controlled test that addresses the main alternative explanation. Count independent data and implementations. Two descriptions of one checkpoint supply one observation.
 
+## Five-minute transfer screen
+
+Before adding a method from external research, spend about five minutes checking the theorem assumptions, concrete target and smallest falsifiable test. Record only definitely works, probably works or unsure (with a specific unresolved premise); omit speculative probably/definitely doesn't work. Preserve actual measured failures under the existing evidence rules. See the [compact OpenAI method-transfer backlog](research/methods/openai-transfer-backlog.md) for the scoped queue and test gates, not the full manuscript catalogue. Do not omit worthwhile niche methods just because they apply to few rows.
+
 ## What to try next
 
 1. **Retest the 14-electron transfer at rs 40.** [F-223](log/2026-12-27-X-starpair-sc14-rs40-approved-muse.md) failed mixing and the nominal gap was 0.28 combined SE. [E-444](log/2026-12-27-X-heg14-star-pair-Codex.md) found a paired gain at rs 30. [E-492](log/2026-12-26-X-heg-residual-pair-Codex.md) found a different correction on the rs 40 parent and shows why copied coefficients can lose even when a refit helps. Freeze #51, compare a direct copy with a target refit, and include the radial correction as a positive control. Use disjoint fitting and evaluation chains. If the control or mixing fails, fix the comparison first. Only a resolved held-out gain justifies a full pair.
