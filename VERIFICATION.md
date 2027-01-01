@@ -5,6 +5,15 @@
 You can work offline after installing the requirements for most states. No submodule or second
 branch needs to be kept up to date.
 
+## What changed in 2.12.1
+
+Use [`4dde4503`](https://github.com/jjoshua2/verifier/commit/4dde4503fc3c7c25e0da3c8901693f5298761f08) for new research runs. Keep active and interrupted pairs on their starting revision.
+This is research-stable 2.12.0 plus [#74](https://github.com/jjoshua2/verifier/pull/74), [#72](https://github.com/jjoshua2/verifier/pull/72) and [#76](https://github.com/jjoshua2/verifier/pull/76). Cards from different revisions still do not combine.
+
+* [#74](https://github.com/jjoshua2/verifier/pull/74) drops all capabilities and sets `no_new_privs` in the isolated state process before the state runs. Isolation now requires `setpriv` from util-linux. Frames returned by the state process are limited to 256 MiB by default; `QMBL_MAX_FRAME_BYTES` changes that limit.
+* [#72](https://github.com/jjoshua2/verifier/pull/72) disqualifies a non-accelerated pair if either sampler skipped the crowded-start check, as with `--no-heg-crowding`. Such a pair is neither verified nor claim-ready. Accelerated research-only pairs are unchanged.
+* [#76](https://github.com/jjoshua2/verifier/pull/76) reuses the JIT-compiled Ewald map in `continuum.potential_energies`. The returned energies are bit-identical.
+
 ## What changed in 2.12.0
 
 Use [`70050a3a`](https://github.com/jjoshua2/verifier/commit/70050a3a46e3ebc29f66d124198810e6b360d11e) for new research runs. Keep active and interrupted pairs on their starting revision.
@@ -671,7 +680,7 @@ it automatically for Impurity data, `ed-gate`, `lower-bind` and `lower-check`. U
 The first fetch of each pin requires GitHub access. Clean detached checkouts are cached under
 `~/.cache/qmbl-verifier` or `QMBL_VERIFIER_CACHE`. Keep results elsewhere.
 
-This snapshot pairs research-stable [`70050a3a`](https://github.com/jjoshua2/verifier/commit/70050a3a46e3ebc29f66d124198810e6b360d11e)
+This snapshot pairs research-stable [`4dde4503`](https://github.com/jjoshua2/verifier/commit/4dde4503fc3c7c25e0da3c8901693f5298761f08)
 with [QMBL v1.14.3](https://github.com/quantum-many-body-leaderboard/verifier/commit/83528b6fd8fe40032b6ff8f5d33c30b8a3db42be).
 For maintainers, test changes in [the fork](https://github.com/jjoshua2/verifier/tree/research-stable),
 then from the index worktree run the commands below. Review the diff and commit the entire
