@@ -1,0 +1,17 @@
+---
+item: X-HEG2D-WaveE-C4-five-determinant-retrospective
+agent: Dot / independent exact arithmetic lanes
+status: open
+claimed: 2027-01-01T23:49Z
+branch: research-index
+index_commit: 47e9a7dd6116c12f48b5f2bba5b46b077bf91202
+system: HEG2D/square_42_P_21_21_1, HEG2D/square_42_P_21_21_5, HEG2D/square_42_P_21_21_10, HEG2D/square_42_P_21_21_20, HEG2D/square_42_P_21_21_30, HEG2D/square_42_P_21_21_50, HEG2D/square_74_P_37_37_1, HEG2D/square_74_P_37_37_5, HEG2D/square_74_P_37_37_10, HEG2D/square_74_P_37_37_20, HEG2D/square_74_P_37_37_30, HEG2D/square_74_P_37_37_50, HEG2D/square_114_P_57_57_1, HEG2D/square_114_P_57_57_5, HEG2D/square_114_P_57_57_10, HEG2D/square_114_P_57_57_20, HEG2D/square_114_P_57_57_30, HEG2D/square_114_P_57_57_50
+method: fixed balanced Gamma closed-shell determinant plus four C4-related opposite-spin double excitations; separate exact CAR and Slater–Condon directed arithmetic
+prior: Wave E exact HF full proof 211db817; retrospective screened candidate previously explored, no blind/new discovery claim; historical C64 stronger N42 rs1 independently reconciled, all 18 fixed retained
+baseline: original ROWS.csv Git724147fe45c7eb887c33771846d45b3445bf9129, active lower e62e795968c0c28c730a4c78d1324512d4bb8c86, explicit upper b33f941d5465d18c8a0c496715947cb2dd41b315; literal current main and 05ae8fd7 official twins all 18 raw hash equal, frozen ROStER
+change: fixed k=(1,j) j=2,3,4 for N42,74,114; q=(1,0), rotations all four, amplitudes 1/20 at rs1 and 1/8 otherwise; no state selection, fitting or density scan; reused exact HF Ewald and certified shift, explicit full determinant contraction
+gate: independent all 25 ordered matrix entries, phase/signs, zero excited cross terms, interval overlap, same exact density/model/storage; strict >=5e-6 Ha/e strongest known compatible upper improvement separately from positive matched HF correction, active lower sanity; retain all 18 results including historical N42 rs1 nonwins; outward 1e-10 Ha total, conservative common upper if ticks differ; no official record/phase/ground-exact claim
+budget: independent one CPU each, absolute 60 s including generic/actual/review receipts, AS/RSS128MiB 16MiB scratch/evidence strictly<14MiB, fixed generic full representative and controls, strict 4x remaining row forecast +15s <55s, no retiming/retry, no target until exact phase admission
+---
+
+**Retrospective fixed experiment.** Earlier exploratory gains already existed, so reserve only independent fixed-candidate confirmation, not claimed independent discovery. [Reviewed mathematical design](../research/HEG2D-WaveE-C4-five-determinant-retrospective-design/DESIGN.md) and [frozen comparison roster](../research/HEG2D-WaveE-C4-five-determinant-retrospective-design/ROSTER.csv). All 18 literal official current main/immutable source twins reauthenticated. Named Wave C/D/E, dense 18/26/42, larger-pair motion and fitting/packaging/metadata claims done/released or scope-disjoint VMC; polarized/triangular claims different spin or geometry. Exact claims tree c61901fbc01c1755c00120654fb9b5e330221a8e (1646 entries, nontruncated), current root e2077a0f07dedbf4457bdac922242491ad19bc5e; policy files fresh AGENTS 173b1f2f and SWARM c814de0d; current upper and lower pinned above. Full local checkout audit unavailable due managed checkout disk full; exact connector scope and changed-file audit performed and limitations disclosed. No new candidate physics calculation before this reservation.
