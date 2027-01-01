@@ -1,0 +1,14 @@
+{
+  "active_upper_blob": "da09885947c75518d8124a6e37bfceb958b863ca",
+  "audit_utc": "2027-01-01T21:41Z",
+  "claim_blob": "d8e89465bae6b6a78961a8d282f4c3956465e24e",
+  "claim_commit": "4a7bb1f6318dad73ade9351e528b9eb1ffc55794",
+  "frozen_roster_blob": "80030a8b84df4c394634b95725fb2f9affe08bce",
+  "lower_blob": "75e7d67a48e442b6d6acbee36d7c83c2dd1d1c4e",
+  "overlap_audit": "New commit after reservation concerns 28 Heisenberg transfers only; no changes to lower or upper registry, no claim changes. Existing X-bipartite-cover-dimer-transfer explicitly Heisenberg only; other open J1J2 claims larger/triangular and blind effort-trial retained scope distinct. Original 48 excludes stronger P16 .25/.5/.55/.65/.8. No physical target arithmetic in this audit.",
+  "postclaim_head_observed": "1a14789a6a699241f84957367ecb408f0323f290",
+  "preclaim_index": "fda76b0af50245cf3a6f74e6b23cdf612ca7d24a",
+  "scope": "48 exact nontriangular J1J2 Spin114 rows",
+  "status": "PASS_RESERVATION_SCOPE",
+  "validity": "Independent lane proposal/review still required; not a numerical result."
+}

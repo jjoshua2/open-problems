@@ -1,0 +1,22 @@
+{
+  "bond_count": 5696,
+  "case_count": 48,
+  "counts": {
+    "miss": 8,
+    "strict": 38,
+    "tie": 2
+  },
+  "exact_all_reindexed_edge_digests": true,
+  "files": {
+    "A-checker.py": "3c54addac9c39b6540252dac7ea8bb837647b2249ca9d94da5c2d7aa1716796c",
+    "A-edges.json.gz.b64": "f601ead83190ef77284967dbd7ad0b805e4400d2bc6c4df526f38b1373a01811",
+    "A-result.json": "dd51ca3eb7e9001ee7e8f58f26d97422382e2c63f5a80e307240722b3ea906e7",
+    "B-checker.py": "d13475ce0c97047b647ce798a4baf227d5829527946e570284767786c4764e30",
+    "B-result.json": "3125b66b760cf401dffdc1c7a19df11b75c828b62c9d401834b412c8bd9ab5d5"
+  },
+  "maximum_strict_gain": "7/80",
+  "minimum_strict_gain": "1/80",
+  "norm": 12,
+  "rows_sha256": "78c19a3d4e56c5a06a7f76221a42b20a34d8042be287bea35795c481e9c94500",
+  "status": "PASS"
+}

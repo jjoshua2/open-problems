@@ -3991,3 +3991,48 @@ The five smaller chains have exact outward dyadic spectral uppers from positive-
 | Heisenberg/rectangular-8x16_128_PO | -262321321482944383455846486920990158026532295223149257879/426666615128789064118422057063445750818969246766716603840 | -2098570571863555067646771895367921264212258361785194063032/6666665861387329126850344641616339856546394480729946935 | Integer block product | -676490113507/1000000000000 | [Proof](research/bipartite-cuts/upper/RESULT.md) |
 | Heisenberg/square_38_P | -667571083481117138391276092176251540862699/1085714356317744060001314728970599416991544 | -667571083481117138391276092176251540862699/7142857607353579342113912690596048795997 | Integer block product | -21269062854013/29840000000000 | [Proof](research/bipartite-cuts/upper/RESULT.md) |
 | Heisenberg/square_40_P | -12311163058931083162227379273777107770927607/20000004671310292189811824150029214664281520 | -24622326117862166324454758547554215541855214/250000058391378652372647801875365183303519 | Integer block product | -21269062854013/29840000000000 | [Proof](research/bipartite-cuts/upper/RESULT.md) |
+
+## January 1 2027 — 38 stronger periodic J1–J2 plaquette-product uppers
+
+Two independent exact replays of the fixed four-spin singlet on 48 literal Spin114 graphs agree on all 5,696 typed bond contributions. See [result and certificates](research/certified-Spin114-J1J2-fixed-four-spin-plaquette/RESULT.md) and [all 48 comparisons](research/certified-Spin114-J1J2-fixed-four-spin-plaquette/ROWS.csv). The strict rows below supersede their earlier monomer/dimer entries in the Spin114 section; eight misses and two ties do not change the active upper. Physical energy per site uses S·S, and storage total uses Pauli dot. Existing lower endpoints unchanged. These are finite variational certificates, not official leaderboard records.
+
+| Instance | Physical upper per site | Storage total upper | Method | Physical lower per site | Evidence |
+|---|---:|---:|---|---:|---|
+| J1J2/rectangular-4x6_24_P_0.5 | -7/16 | -42 | Fixed exact four-spin singlet product, every literal bond | -3/4 | [Proof](research/certified-Spin114-J1J2-fixed-four-spin-plaquette/RESULT.md) |
+| J1J2/square_16_P_0.05 | -79/160 | -158/5 | Fixed exact four-spin singlet product, every literal bond | -63/80 | [Proof](research/certified-Spin114-J1J2-fixed-four-spin-plaquette/RESULT.md) |
+| J1J2/square_16_P_0.1 | -39/80 | -156/5 | Fixed exact four-spin singlet product, every literal bond | -33/40 | [Proof](research/certified-Spin114-J1J2-fixed-four-spin-plaquette/RESULT.md) |
+| J1J2/square_16_P_0.15 | -77/160 | -154/5 | Fixed exact four-spin singlet product, every literal bond | -69/80 | [Proof](research/certified-Spin114-J1J2-fixed-four-spin-plaquette/RESULT.md) |
+| J1J2/square_16_P_0.2 | -19/40 | -152/5 | Fixed exact four-spin singlet product, every literal bond | -9/10 | [Proof](research/certified-Spin114-J1J2-fixed-four-spin-plaquette/RESULT.md) |
+| J1J2/square_16_P_0.3 | -37/80 | -148/5 | Fixed exact four-spin singlet product, every literal bond | -17/20 | [Proof](research/certified-Spin114-J1J2-fixed-four-spin-plaquette/RESULT.md) |
+| J1J2/square_16_P_0.35 | -73/160 | -146/5 | Fixed exact four-spin singlet product, every literal bond | -33/40 | [Proof](research/certified-Spin114-J1J2-fixed-four-spin-plaquette/RESULT.md) |
+| J1J2/square_16_P_0.4 | -9/20 | -144/5 | Fixed exact four-spin singlet product, every literal bond | -4/5 | [Proof](research/certified-Spin114-J1J2-fixed-four-spin-plaquette/RESULT.md) |
+| J1J2/square_16_P_0.45 | -71/160 | -142/5 | Fixed exact four-spin singlet product, every literal bond | -31/40 | [Proof](research/certified-Spin114-J1J2-fixed-four-spin-plaquette/RESULT.md) |
+| J1J2/square_16_P_0.48 | -11/25 | -704/25 | Fixed exact four-spin singlet product, every literal bond | -19/25 | [Proof](research/certified-Spin114-J1J2-fixed-four-spin-plaquette/RESULT.md) |
+| J1J2/square_16_P_0.52 | -87/200 | -696/25 | Fixed exact four-spin singlet product, every literal bond | -39/50 | [Proof](research/certified-Spin114-J1J2-fixed-four-spin-plaquette/RESULT.md) |
+| J1J2/square_16_P_0.6 | -17/40 | -136/5 | Fixed exact four-spin singlet product, every literal bond | -9/10 | [Proof](research/certified-Spin114-J1J2-fixed-four-spin-plaquette/RESULT.md) |
+| J1J2/square_16_P_0.7 | -33/80 | -132/5 | Fixed exact four-spin singlet product, every literal bond | -21/20 | [Proof](research/certified-Spin114-J1J2-fixed-four-spin-plaquette/RESULT.md) |
+| J1J2/square_16_P_0.75 | -13/32 | -26 | Fixed exact four-spin singlet product, every literal bond | -9/8 | [Proof](research/certified-Spin114-J1J2-fixed-four-spin-plaquette/RESULT.md) |
+| J1J2/square_36_P_0.1 | -39/80 | -351/5 | Fixed exact four-spin singlet product, every literal bond | -33/40 | [Proof](research/certified-Spin114-J1J2-fixed-four-spin-plaquette/RESULT.md) |
+| J1J2/square_36_P_0.2 | -19/40 | -342/5 | Fixed exact four-spin singlet product, every literal bond | -9/10 | [Proof](research/certified-Spin114-J1J2-fixed-four-spin-plaquette/RESULT.md) |
+| J1J2/square_36_P_0.3 | -37/80 | -333/5 | Fixed exact four-spin singlet product, every literal bond | -17/20 | [Proof](research/certified-Spin114-J1J2-fixed-four-spin-plaquette/RESULT.md) |
+| J1J2/square_36_P_0.35 | -73/160 | -657/10 | Fixed exact four-spin singlet product, every literal bond | -33/40 | [Proof](research/certified-Spin114-J1J2-fixed-four-spin-plaquette/RESULT.md) |
+| J1J2/square_36_P_0.4 | -9/20 | -324/5 | Fixed exact four-spin singlet product, every literal bond | -4/5 | [Proof](research/certified-Spin114-J1J2-fixed-four-spin-plaquette/RESULT.md) |
+| J1J2/square_36_P_0.45 | -71/160 | -639/10 | Fixed exact four-spin singlet product, every literal bond | -31/40 | [Proof](research/certified-Spin114-J1J2-fixed-four-spin-plaquette/RESULT.md) |
+| J1J2/square_36_P_0.48 | -11/25 | -1584/25 | Fixed exact four-spin singlet product, every literal bond | -19/25 | [Proof](research/certified-Spin114-J1J2-fixed-four-spin-plaquette/RESULT.md) |
+| J1J2/square_36_P_0.5 | -7/16 | -63 | Fixed exact four-spin singlet product, every literal bond | -3/4 | [Proof](research/certified-Spin114-J1J2-fixed-four-spin-plaquette/RESULT.md) |
+| J1J2/square_36_P_0.52 | -87/200 | -1566/25 | Fixed exact four-spin singlet product, every literal bond | -39/50 | [Proof](research/certified-Spin114-J1J2-fixed-four-spin-plaquette/RESULT.md) |
+| J1J2/square_36_P_0.55 | -69/160 | -621/10 | Fixed exact four-spin singlet product, every literal bond | -33/40 | [Proof](research/certified-Spin114-J1J2-fixed-four-spin-plaquette/RESULT.md) |
+| J1J2/square_36_P_0.6 | -17/40 | -306/5 | Fixed exact four-spin singlet product, every literal bond | -9/10 | [Proof](research/certified-Spin114-J1J2-fixed-four-spin-plaquette/RESULT.md) |
+| J1J2/square_36_P_0.65 | -67/160 | -603/10 | Fixed exact four-spin singlet product, every literal bond | -39/40 | [Proof](research/certified-Spin114-J1J2-fixed-four-spin-plaquette/RESULT.md) |
+| J1J2/square_36_P_0.7 | -33/80 | -297/5 | Fixed exact four-spin singlet product, every literal bond | -21/20 | [Proof](research/certified-Spin114-J1J2-fixed-four-spin-plaquette/RESULT.md) |
+| J1J2/square_40_P_0.1 | -39/80 | -78 | Fixed exact four-spin singlet product, every literal bond | -33/40 | [Proof](research/certified-Spin114-J1J2-fixed-four-spin-plaquette/RESULT.md) |
+| J1J2/square_40_P_0.2 | -19/40 | -76 | Fixed exact four-spin singlet product, every literal bond | -9/10 | [Proof](research/certified-Spin114-J1J2-fixed-four-spin-plaquette/RESULT.md) |
+| J1J2/square_40_P_0.3 | -37/80 | -74 | Fixed exact four-spin singlet product, every literal bond | -17/20 | [Proof](research/certified-Spin114-J1J2-fixed-four-spin-plaquette/RESULT.md) |
+| J1J2/square_40_P_0.4 | -9/20 | -72 | Fixed exact four-spin singlet product, every literal bond | -4/5 | [Proof](research/certified-Spin114-J1J2-fixed-four-spin-plaquette/RESULT.md) |
+| J1J2/square_40_P_0.5 | -7/16 | -70 | Fixed exact four-spin singlet product, every literal bond | -3/4 | [Proof](research/certified-Spin114-J1J2-fixed-four-spin-plaquette/RESULT.md) |
+| J1J2/square_40_P_0.55 | -69/160 | -69 | Fixed exact four-spin singlet product, every literal bond | -33/40 | [Proof](research/certified-Spin114-J1J2-fixed-four-spin-plaquette/RESULT.md) |
+| J1J2/square_40_P_0.6 | -17/40 | -68 | Fixed exact four-spin singlet product, every literal bond | -9/10 | [Proof](research/certified-Spin114-J1J2-fixed-four-spin-plaquette/RESULT.md) |
+| J1J2/square_40_P_0.65 | -67/160 | -67 | Fixed exact four-spin singlet product, every literal bond | -39/40 | [Proof](research/certified-Spin114-J1J2-fixed-four-spin-plaquette/RESULT.md) |
+| J1J2/square_40_P_0.7 | -33/80 | -66 | Fixed exact four-spin singlet product, every literal bond | -21/20 | [Proof](research/certified-Spin114-J1J2-fixed-four-spin-plaquette/RESULT.md) |
+| J1J2/square_40_P_0.8 | -2/5 | -64 | Fixed exact four-spin singlet product, every literal bond | -6/5 | [Proof](research/certified-Spin114-J1J2-fixed-four-spin-plaquette/RESULT.md) |
+| J1J2/square_40_P_0.9 | -31/80 | -62 | Fixed exact four-spin singlet product, every literal bond | -27/20 | [Proof](research/certified-Spin114-J1J2-fixed-four-spin-plaquette/RESULT.md) |

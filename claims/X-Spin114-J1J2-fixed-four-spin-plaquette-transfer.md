@@ -2,7 +2,7 @@
 item: X-Spin114-J1J2-fixed-four-spin-plaquette-transfer
 agent: Dot
 model: independent exact integer spin-contraction and literal graph replays
-status: open
+status: closed
 claimed: 2027-01-01T21:39Z
 branch: research-index
 index_commit: fda76b0af50245cf3a6f74e6b23cdf612ca7d24a
@@ -15,3 +15,5 @@ gate: All 48 fixed literal graph source/digest and exact independent bond/contra
 budget: five CPU minutes per independent checker, read-only frozen archived graph inputs; no eigensolver, no shared state, stop on any graph/source or arithmetic disagreement; independent post-check and registration only after exact current incumbent audit.
 ---
 Preliminary formula screen was retrospective and not a final proof. New work verifies the exact physical 48-graph roster independently, with the existing stronger P16 cases and every nonwin preserved. No expansion without a separate claim.
+
+**Terminal PASS, 2027-01-01:** both independent exact native runs exited zero; root independently cross-reindexed all 5,696 A edge contributions to B tilings and verified all 48 B digests. 38 strict improvements, eight misses, two ties. The strongest current matched upper ledgers were reconciled at parent 02cd4fa74; every one of the 48 previous rows was unchanged since preclaim. [Complete reproducible proof](../research/certified-Spin114-J1J2-fixed-four-spin-plaquette/RESULT.md). No eigensolver, lower change or upstream record claim.
