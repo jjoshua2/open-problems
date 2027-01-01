@@ -30,6 +30,8 @@ def cfg(s,j,test):
     c.update(arm='longShared',rep=j,seed=seed,step=.078 if s.crystal else .068,leaps=11,
              chains=8,shift=seed+300000 if s.crystal else None,
              count=32 if test else 8192,burn=128 if test else 8192)
+    if test and s.crystal:
+        c.update(burn=2048,count=256)
     assert s.train.isdisjoint([c['seed'],c['shift']]) and c['guide']
     c['source'].update({str(p):sha(p) for p in [
         DATA/'longer.py',DATA/'launch.sh',*[Path('dilation33')/(k+'.py') for k in
@@ -95,6 +97,18 @@ def run(j,p,t,test,seen):
     for name,row in base['stats'].items():
         eq(d['stats'][{'check':'weak0','Wide':'baseline'}.get(name,name)]['value'],row['value'])
     motion=_motion(x,k)
+    if test and s.crystal:
+        w=y[:,:,0]
+        info['controlSign']=w.sum(1)/abs(w).sum(1)
+        info['controlBragg']=y[:,:,7].mean(1)
+        info['controlMass']=w.sum(1)
+        if t==j==1:
+            original=read(DATA/'failed-control.json')['propagation']['checkpoints']
+            for old,new in zip(original[:5],info['checkpoints'][:5]):
+                assert old['i']+128==new['i']+2048
+                for field in ('target','order'):
+                    np.testing.assert_array_equal(new[field],old[field])
+            info['prefixChecks']=5
     tests=checks(s,x[1:2,-1]) if test else None
     points=probes(s,x,y,c,d) if not test else None
     if p=='G':
@@ -129,7 +143,7 @@ def main():
             dest=DATA/f'batch{j}'/(k+'.json')
             if test and a.stage=='sample':
                 r=read(dest)
-                assert r['tests'] and r['cfg']['count']==32
+                assert r['tests'] and r['cfg']['count']==(256 if p=='C' else 32)
                 keep(r,seen)
             elif test==(a.stage=='test'):
                 run(j,p,t,test,seen)
