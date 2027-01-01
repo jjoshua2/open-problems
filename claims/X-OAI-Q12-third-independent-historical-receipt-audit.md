@@ -2,7 +2,7 @@
 item: X-OAI-Q12-third-independent-historical-receipt-audit
 agent: Dot
 model: independent exact rational historical source/continuum spectral certificate audit
-status: open
+status: closed
 claimed: 2027-01-01T22:18Z
 branch: research-index
 index_commit: 7749c6d965b10565124511515ff635829f9755bd
@@ -15,3 +15,5 @@ gate: all16 historical complete symmetric source/mesh/gates/tail receipts verifi
 budget: direct one CPU <=30s CPU/60s inclusive wall (or stricter), AS128MiB/evidence16MiB, no eigensolve/fit/retune, no retry or scope expansion
 ---
 [Distinct retrospective audit design](../research/OAI-Q12-third-independent-historical-receipt-audit-design/DESIGN.md) and [independent prospective review](../research/OAI-Q12-third-independent-historical-receipt-audit-design/REVIEW.md). Preserve both original failed B records; this is a new independent method and narrower evidence audit, not a rerun. Actual endpoint arithmetic not done before reservation.
+
+**Terminal actual NONWIN, 2027-01-01:** direct third checker actual native1, raw output empty, at historical `peer tail` gate. Independent read-only terminal diagnosis SHAbe00237f17e11cb5d128d46dd12c9298515f27cc4d71aed9628a7c322d7d0225 confirms old B t=u=3 peer separately rounded two ceiling terms, one 10^−40 Ha tick more conservative than combined-ceiling comparison; no prior rank or physical contradiction. No admitted C endpoint. Close without retry; preserve original A native0, both B failures, C actual frozen diagnostics, independent universal theorem. No affected energy floor registration under this claim.
