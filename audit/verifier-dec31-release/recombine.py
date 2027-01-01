@@ -34,6 +34,9 @@ for path in paths:
     name = reader.ARCHIVE[pr]["instance"]
     inst = json.loads((args.data / (name + ".json")).read_text())
     reader.check(op.R.fingerprint(inst) == reader.PINS[pr]["instance_sha256"], "wrong instance")
+    if status == "partial":
+        print(pr, "interrupted", reader.timeout_receipt(pr, path, cards))
+        continue
     summary = cards["summary"]
     for label, seed in zip(("first", "second"), plan["seeds"]):
         if label not in cards:

@@ -274,6 +274,22 @@ def validate(pr, group):
             f"{entry['energy_per_site']} {entry['sigma_per_site']} warnings {warnings} unreliable {bad}")
 
 
+def timeout_receipt(pr, path, group):
+    """Only the named, digest-checked artifact gaps can enter the ledger without a verdict."""
+    matches = [r for r in table("timeouts.csv") if r["pr"] == str(pr)
+               and path == HERE / "jobs" / r["run"] / r["job"] / str(pr)]
+    check(len(matches) == 1 and set(group) == {"plan"}, "unrecognized partial attempt")
+    row = matches[0]
+    check(row["run"] == "53057245032" and row["step_minutes"] == "335"
+          and row["artifact"].isdigit() and re.fullmatch("[0-9a-f]{64}", row["zip_sha256"])
+          and group["plan"].get("spin_diagnostics") is True, "invalid timeout source")
+    check({p.name for p in path.iterdir()} == {"plan.json", "first-start.txt"}, "unexpected timeout files")
+    for name, key in (("plan.json", "plan_sha256"), ("first-start.txt", "start_sha256")):
+        check(hashlib.sha256((path / name).read_bytes()).hexdigest() == row[key],
+              "artifact file changed: " + name)
+    return "335-minute step timeout, no scorecard or passive spin report, artifact " + row["artifact"]
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("logs", type=Path, nargs="+")

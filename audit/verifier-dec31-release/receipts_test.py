@@ -102,6 +102,24 @@ class LedgerTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "seeds"):
             reader.validate(17, {"plan": plan})
 
+    def test_timeout_is_an_evidence_gap(self):
+        for row in reader.table("timeouts.csv"):
+            pr = int(row["pr"])
+            path = reader.HERE / "jobs" / row["run"] / row["job"] / row["pr"]
+            group = {"plan": json.loads((path / "plan.json").read_text())}
+            self.assertEqual(reader.validate(pr, group), ("partial", "missing summary"))
+            record = ledger.details(pr, path)
+            self.assertEqual((record["status"], record["stop"]), ("interrupted", "workflow_timeout"))
+            self.assertFalse(any(record[k] for k in ("samples", "energy", "delta_per_site", "sigma")))
+            sampler, = ledger.sampled_cards([record])
+            self.assertEqual(sampler["spin_report"], "missing")
+            self.assertNotIn("card", sampler)
+            with self.assertRaises(ValueError):
+                reader.timeout_receipt(pr, path, {**group, "first": {}})
+            with patch.object(reader, "table", return_value=[dict(row, plan_sha256="0"*64)]):
+                with self.assertRaisesRegex(ValueError, "file changed"):
+                    reader.timeout_receipt(pr, path, group)
+
     def test_495_fallback_is_not_a_recovery(self):
         root = reader.HERE / "jobs/53056540980/164291090836/495"
         group = {p.stem: json.loads(p.read_text()) for p in root.glob("*.json")}

@@ -1,0 +1,523 @@
+{
+ "instance_id": "HEG3D/sc_14_P_7_7_9",
+ "state": "original/params.npz",
+ "sampler": "one-electron Gaussian Metropolis, 128 chains, 14 moves per sample, step tuned to acceptance 0.5 in burn-in, 16 exchanges of an up and a down electron per sample and chain, more in the warm-up",
+ "energy_total": -0.8304047115028255,
+ "sigma_total": 4.934873234434323e-05,
+ "energy_per_site": -0.05931462225020182,
+ "sigma_per_site": 3.5249094531673735e-06,
+ "variance_total": 0.0001165405001261114,
+ "v_score": null,
+ "einf": null,
+ "dof": 14,
+ "status": "pass",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 128"
+  },
+  {
+   "name": "rhat",
+   "status": "pass",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0052"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 45277, tail 54126, IAT 1.37"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.09"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z -2.59, halves z -0.91, MSER cut 2.9% (z -2.15)"
+  },
+  {
+   "name": "tails",
+   "status": "pass",
+   "detail": "Hill tail index 3.24"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 0.9999, chain min 0.9980, last/first 1.00, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "pass",
+   "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+  }
+ ],
+ "values": {
+  "imag_max": 0.0,
+  "imag_mean": 0.0,
+  "imag_stderr": 0.0,
+  "imag_second_moment": 0.0,
+  "sampled_squared_residual": 0.00011653872185920274,
+  "e_rhat": 1.0007443344878666,
+  "e_rhat_bulk": 1.0005784477210897,
+  "e_rhat_folded": 1.0007443344878666,
+  "logabs_rhat": 1.0052364463195231,
+  "logabs_rhat_bulk": 1.0052364463195231,
+  "logabs_rhat_folded": 1.0007058247626595,
+  "ess_bulk": 45276.92927142782,
+  "ess_tail": 54126.459677696585,
+  "ess_raw": 47854.73055245411,
+  "iat": 1.369477985633317,
+  "tau_netket": 0.1847389928166585,
+  "sigma": 4.934873234434323e-05,
+  "sigma_iat": 4.934873234434323e-05,
+  "sigma_blocking": 4.8799370927872684e-05,
+  "sigma_chain_means": 4.5442525107009466e-05,
+  "sigma_ratio_max_min": 1.0859592909534694,
+  "blocking_out_of_levels": false,
+  "geweke_z": -2.586008816109175,
+  "halves_z": -0.913276956603335,
+  "mser_cut_fraction": 0.029411764705882353,
+  "mser_cut_steps": 15,
+  "mser_cut_z": -2.1508569007103064,
+  "paired_drift": {
+   "critical": 3.4003668595956382,
+   "mser_critical": 4.457706258114956,
+   "contrasts": {
+    "halves": {
+     "difference": -8.564376729596531e-05,
+     "se": 9.658110716729235e-05,
+     "z": -0.8867548717123113,
+     "nonzero_without_spread": false
+    },
+    "geweke": {
+     "difference": -0.000412245658218683,
+     "se": 0.0001657029927488995,
+     "z": -2.487858857464244,
+     "nonzero_without_spread": false
+    },
+    "mser": {
+     "difference": -0.0005519956384239157,
+     "se": 0.0002524518643291532,
+     "z": -2.1865381738841494,
+     "nonzero_without_spread": false
+    }
+   },
+   "alerts": []
+  },
+  "largest_draw_chain": 6,
+  "largest_draw_step": 237,
+  "largest_draw_total": -1.0666661807603433,
+  "largest_draw_variance_share": 0.007308623997468648,
+  "largest_chain_variance_share": 0.014776959670216113,
+  "max_leave_chain_out_sigma": 0.21846146016796325,
+  "concentrated_influence": false,
+  "alpha": 3.2395931980033286,
+  "hill_fit_available": true,
+  "alpha_sqrt_n": 3.3930765138748837,
+  "alpha_0p1pct": 3.2395931980033286,
+  "trim_1e-4_shift_iid_sigma": -0.17896531671606017,
+  "acceptance_mean": 0.9998931884765625,
+  "acceptance_chain_min": 0.998046875,
+  "acceptance_last_over_first": 0.9999389611182323,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.0,
+  "high_chain_delta_logabs": 0.0,
+  "mode_weight": 0.0,
+  "logabs_chain_median_spread": 0.5041041339672478,
+  "variance_real": 0.0001165405001261114
+ },
+ "n_chains": 128,
+ "n_steps": 512,
+ "n_samples": 65536,
+ "imag_max": 0.0,
+ "wall_s": 4281.174606465,
+ "device": "TFRT_CPU_0",
+ "netket": null,
+ "jax": "0.8.3",
+ "host": "runnervmqxpcs",
+ "seed": 20300333,
+ "n_burn": 28000,
+ "record": {
+  "energy_total": -0.82511814,
+  "sigma_total": 4.85562e-05,
+  "energy_per_site": -0.058937010000000005,
+  "method": "VMC",
+  "bound_type": "variational",
+  "reference": "patunz, https://github.com/patunz/qmbl-heg2d @ 7ea9812, QMBL: Open Problems entry 2026-12-09_patunz_sjb (unpublished, https://github.com/quantum-many-body-leaderboard/open-problems/pull/7)"
+ },
+ "margin_per_site": 0.000377612250201815,
+ "z_vs_record": 76.36077158828755,
+ "beats_qmbl_bar": true,
+ "beats_project_bar": true,
+ "below_references": [
+  {
+   "energy_per_site": -0.0553861690975,
+   "bound_type": "extrapolated",
+   "method": "CCD"
+  }
+ ],
+ "plausibility": "below a non-variational reference: second measurement with another sampler and local-energy implementation required",
+ "speedups": {
+  "heg_kernel": {
+   "used": false,
+   "why_not": "with 14 electrons the ordinary code is quick, and its pair can be verified"
+  },
+  "heg_workers": 4
+ },
+ "spin_swaps": {
+  "warm_up": {
+   "tried": 2000,
+   "accepted": 535.703125
+  },
+  "all": {
+   "tried": 10192,
+   "accepted": 2714.9921875
+  },
+  "per_sample": 16,
+  "protocol": "gas with spin exchanges 1"
+ },
+ "heg_crowding": {
+  "diagnostic": "crowded starts",
+  "seed": 20300333,
+  "moves": 1800,
+  "ordinary": {
+   "median_log_psi": 10.934299690372963,
+   "robust_sd": 1.275618733463657,
+   "low": 0.729349822663707,
+   "high": 21.13924955808222,
+   "neighbors": 4.0,
+   "crowded_above": 8.0
+  },
+  "sizes": [
+   4,
+   6,
+   9,
+   13,
+   14
+  ],
+  "squeeze": [
+   0.6,
+   0.4,
+   0.25,
+   0.12
+  ],
+  "chains": 128,
+  "dissolved": 128,
+  "crowded_low": 0,
+  "borderline": 0,
+  "hidden": 0,
+  "verdict": "clear",
+  "wall_s": 104.2143983040005,
+  "detail": "all 128 squeezed clusters dissolved",
+  "share_of_run": 0.02434247791403471
+ },
+ "heg_spin_order": {
+  "diagnostic": "spin order",
+  "seed": 20300333,
+  "chains": 128,
+  "tried": 400,
+  "exchanged": 107.4140625,
+  "needed": 3.5,
+  "step_bohr": 1.1319179873195102,
+  "moves_accepted": 0.4323828125,
+  "neighbours": {
+   "recorded": 4.830078125,
+   "after": 4.998046875,
+   "standard_error": 0.2583550851384908,
+   "t": 0.6501468701882165
+  },
+  "long_waves": {
+   "recorded": 0.9607231637294209,
+   "after": 0.9472580624998057,
+   "standard_error": 0.025420892731033595,
+   "t": -0.5296864029160238
+  },
+  "log_psi": {
+   "recorded": 10.776440202201465,
+   "after": 10.765486613850099,
+   "standard_error": 0.07175762367506025,
+   "t": -0.15264703303118063
+  },
+  "worst_t": 0.6501468701882165,
+  "verdict": "settled",
+  "wall_s": 48.96741427899997,
+  "detail": "opposite minus same spin neighbours: 4.83 in the recorded samples, 4.998 +- 0.26 after 107 accepted exchanges per chain (+0.7 standard errors)",
+  "share_of_run": 0.011437845633545126
+ },
+ "state_hash": "ae8125c9f5a3bf942177c53df20d51bf1dac7fccd730c6741913294f4b84bf2e",
+ "physics_gates": [
+  {
+   "name": "madelung",
+   "value": 2.7755575615628914e-17,
+   "pass": true,
+   "detail": "xi -0.0811440751115329 (kappa 0.114396) vs hf.mjs formula -0.0811440751115329"
+  },
+  {
+   "name": "kinetic_paths",
+   "value": 7.056207257383207e-08,
+   "workers": 4,
+   "pass": true,
+   "mean_gap": 2.4618162508538433e-09,
+   "mean_limit": 5.934873234434324e-06,
+   "detail": "finite differences of psi vs reverse-over-reverse Hessian trace on 256 samples: each within rtol 0.001 (largest 7.06e-08); mean 0.28471723 vs 0.28471723, gap 2.46e-09 (limit 5.93e-06: 0.1 of the error bar 4.93e-05); recorded vs independent path: largest 7.06e-08, mean gap 2.46e-09",
+   "recorded_max_diff": 7.056207257383207e-08,
+   "recorded_mean_gap": 2.4618162508538433e-09
+  },
+  {
+   "name": "kinetic_estimators",
+   "value": 2.5983856504159157,
+   "pass": true,
+   "status": "pass",
+   "detail": "mean -1/2 (lap + grad^2) log psi 0.28702300 vs mean 1/2 |grad log psi|^2 0.28159049 (difference +5.43e-03 +- 2.09e-03)"
+  },
+  {
+   "name": "continuity",
+   "value": 7.896905351856276e-12,
+   "pass": true,
+   "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)"
+  },
+  {
+   "name": "gradient",
+   "value": 2.080282642473158,
+   "pass": true,
+   "detail": "largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 14.51 bohr, times 14.51 bohr (max 1000)"
+  },
+  {
+   "name": "compression",
+   "value": 2.830522937521098,
+   "pass": true,
+   "detail": "B = 2 log|psi(T x)/psi(x)| + log J over 38 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 128 chains; largest B 2.83 (electron 6 to 13 x 0.5)"
+  },
+  {
+   "name": "repeat",
+   "value": 1.637715111578453e-16,
+   "pass": true,
+   "detail": "log|psi| of 864 samples asked again = the sampler's value (tol 1e-08)"
+  },
+  {
+   "name": "antisymmetry",
+   "value": 3.552713678800501e-15,
+   "pass": true,
+   "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (20 pairs)"
+  },
+  {
+   "name": "twist",
+   "value": 1.5987211554602254e-14,
+   "pass": true,
+   "detail": "each occupied spin obeys log psi(x + A_k) = log psi(x) + i k_s . A_k"
+  },
+  {
+   "name": "crowded_starts",
+   "status": "pass",
+   "verdict": "clear",
+   "detail": "all 128 squeezed clusters dissolved",
+   "pass": true
+  },
+  {
+   "name": "spin_order",
+   "status": "pass",
+   "verdict": "settled",
+   "detail": "opposite minus same spin neighbours: 4.83 in the recorded samples, 4.998 +- 0.26 after 107 accepted exchanges per chain (+0.7 standard errors)",
+   "pass": true
+  }
+ ],
+ "stop": "budget",
+ "step_bohr": 4.2352492984763375,
+ "minimum_burn": 28000,
+ "burn_cap_reached": false,
+ "local_energy": "verifier Ewald (kappa 0.114396) + kinetic by fdpsi (finite differences of psi)",
+ "variant": "second",
+ "moves": "one",
+ "heg_workers": 4,
+ "budget_samples": 65536,
+ "qualified": true,
+ "__METRIC__": -0.05931462225020182,
+ "scorer": "qrec_verify.continuum v1.14.3",
+ "heg_diagnostics": {
+  "diagnostic_only": true,
+  "methods": [
+   "fdpsi",
+   "revrev"
+  ],
+  "kinetic": {
+   "units": "microhartree/electron",
+   "comparisons": {
+    "fresh_vs_independent": {
+     "n": 256,
+     "rms": 0.0019520040366549007,
+     "mean_real": -0.0001758440173013102,
+     "max_abs": 0.005040148040988005,
+     "p95": 0.003661479573404839
+    },
+    "recorded_vs_independent": {
+     "n": 256,
+     "rms": 0.0019520040366549007,
+     "mean_real": -0.0001758440173013102,
+     "max_abs": 0.005040148040988005,
+     "p95": 0.003661479573404839
+    },
+    "recorded_vs_fresh": {
+     "n": 256,
+     "rms": 0.0,
+     "mean_real": 0.0,
+     "max_abs": 0.0,
+     "p95": 0.0
+    }
+   },
+   "strata": {
+    "closest_pair_bohr": {
+     "median": 7.253621916878942,
+     "low": {
+      "fresh_vs_independent": {
+       "n": 128,
+       "rms": 0.0019504487906521685,
+       "mean_real": -8.38978523597801e-05,
+       "max_abs": 0.005040148040988005,
+       "p95": 0.00356285971142567
+      },
+      "recorded_vs_independent": {
+       "n": 128,
+       "rms": 0.0019504487906521685,
+       "mean_real": -8.38978523597801e-05,
+       "max_abs": 0.005040148040988005,
+       "p95": 0.00356285971142567
+      },
+      "recorded_vs_fresh": {
+       "n": 128,
+       "rms": 0.0,
+       "mean_real": 0.0,
+       "max_abs": 0.0,
+       "p95": 0.0
+      }
+     },
+     "high": {
+      "fresh_vs_independent": {
+       "n": 128,
+       "rms": 0.0019535580445119998,
+       "mean_real": -0.0002677901822428403,
+       "max_abs": 0.004794231039939589,
+       "p95": 0.004014927052130099
+      },
+      "recorded_vs_independent": {
+       "n": 128,
+       "rms": 0.0019535580445119998,
+       "mean_real": -0.0002677901822428403,
+       "max_abs": 0.004794231039939589,
+       "p95": 0.004014927052130099
+      },
+      "recorded_vs_fresh": {
+       "n": 128,
+       "rms": 0.0,
+       "mean_real": 0.0,
+       "max_abs": 0.0,
+       "p95": 0.0
+      }
+     }
+    },
+    "logabs": {
+     "median": 10.880833651089159,
+     "low": {
+      "fresh_vs_independent": {
+       "n": 128,
+       "rms": 0.0018791993634668775,
+       "mean_real": -0.00026491948378542694,
+       "max_abs": 0.005040148040988005,
+       "p95": 0.00356285971142567
+      },
+      "recorded_vs_independent": {
+       "n": 128,
+       "rms": 0.0018791993634668775,
+       "mean_real": -0.00026491948378542694,
+       "max_abs": 0.005040148040988005,
+       "p95": 0.00356285971142567
+      },
+      "recorded_vs_fresh": {
+       "n": 128,
+       "rms": 0.0,
+       "mean_real": 0.0,
+       "max_abs": 0.0,
+       "p95": 0.0
+      }
+     },
+     "high": {
+      "fresh_vs_independent": {
+       "n": 128,
+       "rms": 0.002022189227194067,
+       "mean_real": -8.676855081719349e-05,
+       "max_abs": 0.004762017078282658,
+       "p95": 0.003927738497539703
+      },
+      "recorded_vs_independent": {
+       "n": 128,
+       "rms": 0.002022189227194067,
+       "mean_real": -8.676855081719349e-05,
+       "max_abs": 0.004762017078282658,
+       "p95": 0.003927738497539703
+      },
+      "recorded_vs_fresh": {
+       "n": 128,
+       "rms": 0.0,
+       "mean_real": 0.0,
+       "max_abs": 0.0,
+       "p95": 0.0
+      }
+     }
+    }
+   },
+   "rms_alert": {
+    "fresh_vs_independent": 0.25,
+    "recorded_vs_independent": 0.25,
+    "recorded_vs_fresh": 0.05
+   },
+   "peak_multiplier": 4,
+   "alerts": [],
+   "followup": {
+    "n": 0
+   }
+  }
+ },
+ "hamiltonian_sha256": "1fb204af20bc657fe450f439293613ff239fe59b37a128f6a864e5da772cedc6",
+ "parameter_hash": "3258418cfcb765c21c2c83cea0220fee33f06471c39a474bdb3bb7df30b22dbc",
+ "verifier": "research 2.11.0 (based on QMBL v1.14.3)",
+ "research": {
+  "instance_sha256": "51ddfc8c5ea4d8e7cb30ae22b0e08cf74db3db666e4cad324abca96ce9df63c9",
+  "verifier_sha256": "3ed2ca8b3f551ffc489cb9070847cacaa5750ce34fb511013160ed021c9bbd15",
+  "verifier_commit": "c891214b39fe8553cf8048f8b17064a99b8b651e",
+  "dependencies": {
+   "python": "3.13.18",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "netket": "3.23.0",
+   "jax": "0.8.3",
+   "jaxlib": "0.8.3",
+   "flax": "0.12.6",
+   "h5py": null
+  },
+  "speedups": "auto",
+  "heg_crowding": true,
+  "heg_spin_order": true,
+  "heg_spin_swaps": true,
+  "heg_workers": "auto",
+  "framework": "jax",
+  "entry_point": "build",
+  "state_file_sha256": "289b960ed9b5d77040667a6ce1752bfbc87e3fd680aa365f98ca26085a6285ce",
+  "checkpoint_sha256": "976be02e2c4a1d470411e7d6314e56781fea41d1774743744e5d46dca9d58b36",
+  "kernel_sha256": null,
+  "kernel_entry_point": null,
+  "refresh": false,
+  "spin_burn": null,
+  "spin_chains": null
+ },
+ "full_budget": true,
+ "evidence": "research",
+ "state_spec": "jax:original/state.py:build",
+ "state_framework": "jax",
+ "isolation": {
+  "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it",
+  "transport": "jax.export (StableHLO), symbolic batch, derivatives to second order (reverse mode)",
+  "variables_from": "the parameter file, read by the scorer"
+ },
+ "resumed_at": []
+}

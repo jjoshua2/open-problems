@@ -14,7 +14,7 @@ prior: X-verifier-dec31-release-audit, Q-15, X-q15-checks-226, X-light-audit-495
 baseline: Frozen −0.0226265 ± 0.00000023 Ha/e. Checkpoint 5964491511c206bec6b5f15bba0ba6b3231b9ae43b9b49b07c3f47ed781c6c8f
 control: Frozen weights select capped3d here. Four synthetic positions agree with the isolated package. All 11 targeted tests passed.
 comparison: Original replay incomplete. No energy from diagnostic positions or unfinished blocks.
-retry: Only run 53086560365 with a compatible CPU and both fixed seeds. Stop after a missing gate, unsuccessful score or unavailable host.
+retry: Closed after four incompatible hosts. No further launch under this reservation.
 outcome: unresolved
 evidence: diagnostic
 evaluator: c891214b39fe8553cf8048f8b17064a99b8b651e, unchanged scorer 3ed2ca8b3f551ffc489cb9070847cacaa5750ce34fb511013160ed021c9bbd15
@@ -33,7 +33,7 @@ pr: none
 | Original 20290495 then 20300495 | 128 chains, 226 moves per draw, chunk 64, four-hour cap per measurement | 9,650 burn moves in 8,862.9 s. At 15,842.72 s, zero complete draws and 512 partial energy rows. Second skipped. |
 | Compiled timing on synthetic seed 495 | Three warmed windows per operation, four CPU threads | [Raw timings](../audit/verifier-dec31-release/time_495.json). Median projections 0.63 and 1.60 hours before gates. |
 | Isolated derivative control on synthetic seed 495 | Four positions, x64, chunk 4 | [Maximum absolute errors and costs](../audit/verifier-dec31-release/gate_495.json). Log magnitude 2.73e−12, phase zero, local energy 2.56e−13 Ha per cell. Both kinetic paths finite. |
-| [One replacement workflow](https://github.com/jjoshua2/verifier/actions/runs/53086560365) | Fresh pair, original seeds, inputs, four-hour cap per score, 65,536 draws each. Chunk 4 and four OpenMP threads. | Queued at 11:10 p.m. Eastern. No score inferred. |
+| [One replacement workflow](https://github.com/jjoshua2/verifier/actions/runs/53086560365) | Fresh pair, original seeds, inputs, four-hour cap per score, 65,536 draws each. Chunk 4 and four OpenMP threads. | Host checks exhausted. No sampler started. |
 
 ## Reproduction and limits
 
@@ -51,3 +51,16 @@ taskset -c 4-7 python -m pytest -q tests/test_heg_kernels.py -k 'capped3d or aut
 The projection uses the observed first burn and minimum 1,021,520 one-electron burn moves, plus 512 × 226 production moves per sampler. It includes spin exchanges in warm-up and 16 per saved step. At the measured rates, two sets of 256 derivative controls add about 1.28 hours, giving 3.51 hours before other overhead. Production mixing, random draw generation, slower CPUs, compilation and extra warm-up can cost more. All 11 targeted kernel tests passed in 102.97 s. A simulated wrapper test rejected a rerun and unavailable ISA, checked the manifest and selected the pinned kernel before invoking a stub, then propagated the failure status.
 
 [Only the workflow and launcher changed](https://github.com/jjoshua2/verifier/commit/4ea6edbf2b1e4986d86e7af13690738b8fb89207). Up to four serial host checks may look for the required CPU. Only an incompatible preflight permits another host check. Use the one scoring job ID for the recovery row in workflow_jobs.csv. Keep CPU-only skips in this log. The 340-minute step inside a 354-minute job retains both full sampler checks and the unmodified fallback logic. If either card uses a compiled kernel the pair must remain accelerated, with no verified, claim-ready or record designation. Do not turn a time failure into a physical discrepancy.
+
+## Host outcome
+
+The bounded recovery ended unresolved. The following [workflow](https://github.com/jjoshua2/verifier/actions/runs/53086560365) jobs checked for processor support. Each host stopped at the first missing flag, avx512f. A successful host check here means the script correctly skipped the unsupported runner. It carries no scoring evidence.
+
+| Host | Job | UTC on January 1 | Measurement |
+|---|---|---|---|
+| 1 | [164388204626](https://github.com/jjoshua2/verifier/actions/runs/53086560365/job/164388204626) | 04:17:47 | Skipped |
+| 2 | [164390873607](https://github.com/jjoshua2/verifier/actions/runs/53086560365/job/164390873607) | 04:19:12 | Skipped |
+| 3 | [164391357904](https://github.com/jjoshua2/verifier/actions/runs/53086560365/job/164391357904) | 04:22:18 | Skipped |
+| 4 | [164392376556](https://github.com/jjoshua2/verifier/actions/runs/53086560365/job/164392376556) | 04:27:09 | Skipped |
+
+[Job 164393952416](https://github.com/jjoshua2/verifier/actions/runs/53086560365/job/164393952416) confirmed exhaustion at 04:51:05 UTC. There is no scoring job for the recovery in workflow_jobs.csv, no cards, exchanges, derivative checks or crowded starts. Keep the original time failure and withhold comparison. No additional run.

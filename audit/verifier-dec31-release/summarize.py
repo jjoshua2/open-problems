@@ -143,10 +143,11 @@ def details(pr, path):
     status, detail = (interrupted_229(path) if pr == 229 and path.name == "interrupted"
                       else reader.validate(pr, group))
     if status == "partial":
-        raise ValueError(f"missing evidence for {rel}: {detail}")
+        detail = reader.timeout_receipt(pr, path, group)
+        status = "interrupted"
     ok = status in ("verified", "accelerated")
     cards = [group[tag] for tag in ("first", "second") if tag in group]
-    summary = group["summary"]
+    summary = group.get("summary", {})
     if ok:
         check_diagnostics(cards, summary)
     energy = summary["energy_per_site"] if ok else ""
@@ -175,9 +176,10 @@ def details(pr, path):
                 variance_skipped=" / ".join(str(c.get("variance_skipped") or "-") for c in cards),
                 scoring_seconds=(round(sum(c["wall_s"] for c in cards), 3) if cards
                                  and all(reader.number(c.get("wall_s")) for c in cards) else ""),
-                failed_stage="" if ok else summary.get("failed_stage", "combine"),
+                failed_stage=("first" if status == "interrupted" else
+                              "" if ok else summary.get("failed_stage", "combine")),
                 failed_checks=" ".join(summary.get("failed_checks", [])),
-                stop=" / ".join(c.get("stop") or "-" for c in cards),
+                stop="workflow_timeout" if status == "interrupted" else " / ".join(c.get("stop") or "-" for c in cards),
                 partial_energy_rows=" / ".join(str(c.get("partial_energy_rows", "-")) for c in cards),
                 issue="" if ok else detail)
 
@@ -186,6 +188,10 @@ def sampled_cards(records):
     """Diagnostic columns for each sampled score, even if the pair failed."""
     for record in records:
         if record["comparison"] == "indexed exact":
+            continue
+        if record["status"] == "interrupted":
+            yield dict(pr=record["pr"], measurement="first", pair_status="interrupted",
+                       seed=ROWS[record["pr"]]["seed1"], stop=record["stop"], spin_report="missing")
             continue
         for label in ("first", "second"):
             path = HERE / record["receipts"] / (label + ".json")
@@ -228,10 +234,11 @@ def main():
     reader.check(len(set(done)) == len(done), "multiple accepted attempts for a single PR")
     for name, rows in (("results.csv", records), ("samplers.csv", list(sampled_cards(records)))):
         with (HERE / name).open("w", newline="") as stream:
-            writer = csv.DictWriter(stream, fieldnames=list(rows[0]), lineterminator="\n")
+            writer = csv.DictWriter(stream, fieldnames=list(max(rows, key=len)), lineterminator="\n")
             writer.writeheader()
             writer.writerows(rows)
-    files = sorted([*(HERE / "jobs").rglob("*.json"), *(HERE / "mps-229").rglob("*.json")])
+    files = sorted([HERE / "timeouts.csv", *(HERE / "jobs").rglob("first-start.txt"),
+                    *(HERE / "jobs").rglob("*.json"), *(HERE / "mps-229").rglob("*.json")])
     with (HERE / "cards.sha256").open("w") as stream:
         for p in files:
             print(hashlib.sha256(p.read_bytes()).hexdigest(), " " + p.relative_to(HERE).as_posix(), file=stream)
