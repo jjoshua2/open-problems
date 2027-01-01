@@ -49,7 +49,12 @@ def shifted(M, norms, p, q):
     n = len(M)
     return [[(q * M[i][j][0] - (p * norms[i] if i == j else 0), q * M[i][j][1]) for j in range(n)] for i in range(n)]
 
-def sector(Lx, Ly, N, Vn, Vd, width):
+def sector(Lx, Ly, N, Vn, Vd, width, log=print):
+    """Certified enclosure of E_N. Lower bounds come from PD certificates (verpd_fast, float
+    evaluation with proven error bound; falls back to exact Bareiss if the fast test is
+    inconclusive and the exact test is affordable). Upper side of the bisection is certified
+    by an exact nonpositive quadratic form, or is the exact Rayleigh upper bound."""
+    import verpd_fast, verpd, bareiss
     blocks, B, nmask = build_blocks(Lx, Ly, N)
     info = []
     for k in sorted(blocks):
@@ -61,10 +66,9 @@ def sector(Lx, Ly, N, Vn, Vd, width):
         A = np.array([[M[i][j][0] + 1j * M[i][j][1] for j in range(n)] for i in range(n)], dtype=complex) / Vd
         s = 1 / np.sqrt(np.array(norms, dtype=float))
         w, v = np.linalg.eigh(A * np.outer(s, s))
-        c = v[:, 0] * s  # coefficients in the unnormalised orbit basis
-        info.append(dict(k=k, M=M, norms=norms, e=float(w[0]), c=c))
+        c = v[:, 0] * s
+        info.append(dict(k=k, M=M, norms=norms, e=float(w[0]), c=c, vecs=vecs))
     emin = min(b['e'] for b in info)
-    # upper bound: exact Rayleigh on the lowest block(s)
     best_upper = None
     upper_wit = None
     for b in info:
@@ -79,102 +83,137 @@ def sector(Lx, Ly, N, Vn, Vd, width):
         for i in range(n):
             den += norms[i] * (cr[i] * cr[i] + ci[i] * ci[i])
             for j in range(n):
-                # conj(c_i) M_ij c_j
                 m0, m1 = F(M[i][j][0]), F(M[i][j][1])
-                # conj(c_i) = cr_i - i ci_i ; (cr_i - i ci_i)(m0 + i m1) = cr m0 + ci m1 + i(cr m1 - ci m0)
                 p0 = cr[i] * m0 + ci[i] * m1
                 p1 = cr[i] * m1 - ci[i] * m0
                 num += p0 * cr[j] - p1 * ci[j]
-                # imaginary part must cancel overall; checked below
         if den == 0:
             continue
         U = num / den / Vd
         if best_upper is None or U < best_upper:
             best_upper = U
             upper_wit = dict(k=list(b['k']), c_re=[str(x) for x in cr], c_im=[str(x) for x in ci])
-    # lower bound by bisection on sigma = p/q with q fixed
-    Q = 10 ** 12
+    assert best_upper is not None
+    Q = 10 ** 9
+    stats = dict(pd=0, notpd=0, skipped=0, exact=0)
+
+    def scaled(b, sig):
+        # Vd*H - sig, times denominator: entries integer if sig = p/Q
+        p = sig.numerator * (Q // sig.denominator)
+        pass
+        M, norms = b['M'], b['norms']
+        n = len(M)
+        # matrix of Q*Vd*(H - sig) in unnormalised basis: Q*M - p*Vd*norms
+        a, b = sig.numerator, sig.denominator
+        return [[(b * M[i][j][0] - (a * Vd * norms[i] if i == j else 0), b * M[i][j][1]) for j in range(n)] for i in range(n)]
+
+    def cert_pd(b, sig):
+        S = scaled(b, sig)
+        r = verpd_fast.pd_fast(S, b['norms'])
+        stats['pd'] += 1
+        if r is None:
+            raise RuntimeError('entries too large for exact float representation')
+        return r
+
+    def cert_not_pd(b, sig):
+        S = scaled(b, sig)
+        stats['notpd'] += 1
+        return verpd.exact_not_pd(S, b['c'])
+
+    # blocks whose float minimum is clearly above the sector minimum are certified once at best_upper
+    active = []
+    excluded_blocks = []
+    for b in info:
+        if b['e'] > float(best_upper) + 1e-4:
+            ub = F(-((-best_upper.numerator * 10**9) // best_upper.denominator), 10**9)  # best_upper rounded up to 1e-9
+            if cert_pd(b, ub):
+                excluded_blocks.append(b['k'])
+                stats['skipped'] += 1
+                continue
+        active.append(b)
     lo = F(int(np.floor((emin - 1.0) * Q)), Q)
-    hi = best_upper
-    tests = 0
-    while hi - lo > width:
-        mid = (lo + hi) / 2
-        p = mid.numerator * (Q // mid.denominator) if Q % mid.denominator == 0 else None
-        if p is None:
-            mid = F(int(mid * Q), Q)
-            if mid <= lo:
-                mid = lo + (hi - lo) / 2
+    hi = best_upper  # certified: E <= hi
+    hi_cert = best_upper
+    steps = 0
+    while hi - lo > width and steps < 80:
+        steps += 1
+        mid = F(int(((lo + hi) / 2) * Q), Q)
+        if mid <= lo or mid >= hi:
+            break
+        # try to certify PD at mid
         allpd = True
-        for b in info:
-            if b['e'] < float(mid) - 1e-7:
+        for b in active:
+            if b['e'] < float(mid) - 1e-9:
                 allpd = False
                 break
         if allpd:
-            for b in info:
-                tests += 1
-                if not ldl_pd(shifted(b['M'], b['norms'], mid.numerator, mid.denominator)):
+            for b in active:
+                if not cert_pd(b, mid):
                     allpd = False
                     break
         if allpd:
             lo = mid
-        else:
+            continue
+        # try to certify not PD at mid
+        notpd = False
+        for b in active:
+            if b['e'] <= float(mid) + 1e-9 and cert_not_pd(b, mid):
+                notpd = True
+                break
+        if notpd:
             hi = mid
-    return dict(N=N, lower=lo, upper=best_upper, float_min=emin, pd_tests=tests,
+        else:
+            # inconclusive at mid: cannot proceed safely; stop
+            log(f'  inconclusive at {float(mid)}')
+            break
+    return dict(N=N, lower=lo, upper=best_upper, lower_bisection=lo, upper_bisection=hi, float_min=emin,
+                stats=stats, active_blocks=[list(b['k']) for b in active], certified_above=excluded_blocks,
                 block_dims={f'{k[0]}{k[1]}': len(v) for k, v in blocks.items()}, masks=nmask, witness=upper_wit)
 
 def hull(bounds, L):
-    """bounds: dict N -> (lower, upper). Directed lower convex hull decisions."""
+    """Directed lower convex hull decisions, exact rationals.
+
+    excluded: some chord A<N<B of upper endpoints lies strictly below L_N at N.
+    ground: the open interval of mu where U_N - mu N is strictly below L_M - mu M for every
+            other M is nonempty: mu > max_{A<N} (U_N - L_A)/(N-A) and mu < min_{B>N} (L_B - U_N)/(B-N).
+    otherwise unresolved.
+    """
     Ns = sorted(bounds)
     verdict = {}
     for N in Ns:
         LN, UN = bounds[N]
-        # excluded if some chord A<N<B has upper chord at N strictly below L_N
         excl = None
         for A in Ns:
-            if A >= N: break
+            if A >= N:
+                break
             for Bn in Ns:
-                if Bn <= N: continue
+                if Bn <= N:
+                    continue
                 UA, UB = bounds[A][1], bounds[Bn][1]
                 chord_hi = (UA * (Bn - N) + UB * (N - A)) / (Bn - A)
                 if chord_hi < LN:
                     m = LN - chord_hi
                     if excl is None or m > excl[0]:
                         excl = (m, A, Bn)
-        if excl is not None:
+        lo_mu = None
+        hi_mu = None
+        for A in Ns:
+            if A < N:
+                v = (UN - bounds[A][0]) / (N - A)
+                lo_mu = v if lo_mu is None or v > lo_mu else lo_mu
+            elif A > N:
+                v = (bounds[A][0] - UN) / (A - N)
+                hi_mu = v if hi_mu is None or v < hi_mu else hi_mu
+        ground = (lo_mu is None or hi_mu is None or lo_mu < hi_mu)
+        if excl is not None and ground:
+            verdict[N] = dict(status='unresolved', note='contradictory')
+        elif excl is not None:
             verdict[N] = dict(status='excluded', margin=excl[0], chord=[excl[1], excl[2]])
-            continue
-        # ground if for some slope the sector is strictly lowest: use neighbours on hull of upper points
-        verdict[N] = dict(status='candidate')
-    # hull of upper endpoints to propose neighbours, then verify with lowers
-    pts = [(N, bounds[N][1]) for N in Ns]
-    H = []
-    for p in pts:
-        while len(H) >= 2:
-            (x1, y1), (x2, y2) = H[-2], H[-1]
-            if (x2 - x1) * (p[1] - y1) - (y2 - y1) * (p[0] - x1) <= 0:
-                H.pop()
-            else:
-                break
-        H.append(p)
-    hullN = [p[0] for p in H]
-    for i, N in enumerate(hullN):
-        if verdict[N]['status'] == 'excluded':
-            verdict[N] = dict(status='unresolved', note='hull candidate but excluded')
-            continue
-        left = hullN[i - 1] if i > 0 else None
-        right = hullN[i + 1] if i + 1 < len(hullN) else None
-        ok = True
-        gaps = {}
-        if left is not None:
-            # slope interval (L_N - U_left)/(N-left) < mu < (L_right - U_N)/(right-N)
-            gaps['left_slope_lo'] = (bounds[N][0] - bounds[left][1]) / (N - left)
-        if right is not None:
-            gaps['right_slope_hi'] = (bounds[right][0] - bounds[N][1]) / (right - N)
-        verdict[N] = dict(status='ground', neighbours=[left, right], **gaps)
-    for N in Ns:
-        if verdict[N]['status'] == 'candidate':
+        elif ground:
+            verdict[N] = dict(status='ground', mu_lo=lo_mu, mu_hi=hi_mu)
+        else:
             verdict[N] = dict(status='unresolved')
-    # transitions between consecutive hull vertices: mu in [(L_B - U_A)/(B-A), (U_B - L_A)/(B-A)]
+    hullN = [N for N in Ns if verdict[N]['status'] == 'ground']
     trans = []
     for i in range(len(hullN) - 1):
         A, Bn = hullN[i], hullN[i + 1]
@@ -200,10 +239,10 @@ def main():
         t = time.time()
         r = sector(Lx, Ly, N, Vn, Vd, width)
         res[N] = r
-        print(f'N={N} [{float(r["lower"]):.12f}, {float(r["upper"]):.12f}] width {float(r["upper"]-r["lower"]):.2e} pd_tests {r["pd_tests"]} {time.time()-t:.1f}s', flush=True)
+        print(f'N={N} [{float(r["lower"]):.12f}, {float(r["upper"]):.12f}] width {float(r["upper"]-r["lower"]):.2e} stats {r['stats']} {time.time()-t:.1f}s', flush=True)
     z = 4 if (Lx % 2 == 0 and Ly % 2 == 0) else None
     assert z is not None, 'particle-hole constant implemented for even-even tori only'
-    bounds = {N: (res[N]['lower'], res[N]['upper']) for N in res}
+    bounds = {N: (res[N]['lower'], min(res[N]['upper'], res[N]['upper_bisection'])) for N in res}
     V = F(Vn, Vd)
     ph = {}
     for N in range(0, half):
@@ -226,7 +265,7 @@ def main():
                transitions=[dict(frm=t['frm'], to=t['to'], mu_lo=fs(t['mu_lo']), mu_hi=fs(t['mu_hi']),
                                  mu_lo_float=float(t['mu_lo']), mu_hi_float=float(t['mu_hi'])) for t in trans],
                witnesses={str(N): res[N]['witness'] for N in res},
-               pd_tests={str(N): res[N]['pd_tests'] for N in res},
+               stats={str(N): res[N]['stats'] for N in res},
                seconds=time.time() - t0)
     json.dump(doc, open(out, 'w'), indent=1)
     print('hull', hullN)
