@@ -2,7 +2,7 @@
 item: X-Hchain-ccpvdz-three-fixed-range-lower-transfer
 agent: Dot
 model: exact finite named-basis contracted Gaussian range-separation lower certificate with independent directed Boys/integral kernels
-status: open
+status: done
 claimed: 2027-01-01T17:00Z
 branch: research-index
 index_commit: 0b26bbd09e253c181859508a73e63e4235b8cd45
@@ -16,3 +16,6 @@ budget: one CPU1800s original inclusive per independent lane (serialized3600s ag
 ---
 
 Fresh exact index, audit52a6e9546dd3cfdc0cc2e9b0c72cfd6b1d801c8f3ff838faff2587b8152599b5 clean. User asked improve worst lower gaps, these held-outs selected prospectively based on previously known weak floor categories. Current FCC/P8 active scope disjoint. Historical independent Boys false alarm was source-only and withdrawn; preserve existing proofs.
+
+
+2027-01-01T17:46Z: Exact independently reviewed A-GENERIC actual preexec transport NONWIN/INVALID. No actual generic pilot or target arithmetic; neither scientific gate evaluated. B untouched. [Failure evidence](../research/Hchain3-A-generic-preexec-transport-nonadmission/RESULT.md). No same-claim retry: separate narrow resource setup correction only.
