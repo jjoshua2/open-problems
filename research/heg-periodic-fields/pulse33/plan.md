@@ -1,0 +1,7 @@
+# Stronger guide at fixed 128 Shape
+
+X-heg-strong33. Both final twists, both polarized trials, same $r_s=33$ and parameters. Change only the sampling. Let $q$ be the norm squared of the undressed parent's log gradient. Use $1+q/N$ in place of $1+q/(3N)$ in the positive guide and consistently undo it in the G and signed three-anchor C estimators. Keep the original taper for the volume-preserving kick. Use five jittered leaps of step .088 in G or .098 in C plus a plain proposal, 8192 burn cycles and 16384 retained per chain. Eight chains alternate uniform and ordered starts. Use fresh streams. Check the conditional denominator by independent reconstruction and by comparison to a sampled-anchor estimate.
+
+Primary repeat checks are C11 early minus late price gain +.05620 ± .01368 with .02421 block error, C11 time contrast in $B$ −4.59 ± 7.06 and C mean $B$ +7.55 ± 2.87. Also retain time and start splits, the raw paired and absolute comparisons, B by twist and all failures. A same-sign excursion needs three chain and block errors to count as repeated. A null repeat cannot prove equilibration.
+
+Check each direct G and C energy and their gap against the old sample before any pooling. Report the two data sets individually. If the gap and each phase mean are consistent at three times the larger combined chain or block SE, the predeclared secondary mean mixes the two prior Shape batches at one quarter each and this batch at one half. Equal twists within each. Report any single twist disagreement. No coefficient selection. No inference about a phase transition.
