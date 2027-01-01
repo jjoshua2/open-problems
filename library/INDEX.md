@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-167 papers and other teams' entries, 243 formulas, 186 pieces of code, 74 ideas.
+167 papers and other teams' entries, 244 formulas, 187 pieces of code, 74 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -119,6 +119,7 @@ How to add an entry: [README.md](README.md).
 | [Holstein model on a chain, and its checks](formulas/holstein-polaron-convention.md) | standard | checked | Holstein | E-140 |
 | [Bounding the energy lost to electron and phonon separability](formulas/holstein-separability-cost.md) | ours | derived | Holstein |  |
 | [Separate powers of hopping and exchange on a trial state (contains two Lanczos steps)](formulas/hopping-exchange-krylov-basis.md) | ours | derived | tJ | E-134, F-134 |
+| [Adjacent-defect bonds and isolated doubles on a half-filled Hubbard chain](formulas/hubbard-adjacent-defect-incidence.md) | ours | derived | Hubbard |  |
 | [Changing double occupancy with spectator pairs present](formulas/hubbard-changing-hop-fraction.md) | ours | derived | Hubbard |  |
 | [Bounded residual descent and a symmetrized one-edge energy estimator](formulas/hubbard-edge-energy.md) | ours | derived | Hubbard | N-05, O-39 |
 | [Hubbard Hamiltonian, boundary signs, filling and energy per site](formulas/hubbard-hamiltonian-convention.md) | standard | checked | Hubbard | E-129, E-130, V-102, F-133 |
@@ -664,6 +665,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Periodic HNC structure factor and pair function of a pair Jastrow](code/hnc-charge-proxy.md) | analysis | jjoshua2 with AI agents | Apache-2.0 | HEG2D |
 | [Holstein chains in a generated phonon basis](code/holstein-exact-diagonalisation.md) | analysis | Grok Bot | Apache-2.0 | Holstein |
 | [Large matrix product state of a Hubbard cylinder as a sampled amplitude function, with an exact local-energy kernel](code/hubbard-cylinder-mps-state.md) | tensor network | Claude | Apache-2.0 | Hubbard |
+| [Checks for the adjacent-defect incidence identity](code/hubbard-ndd-half-checks.md) | analysis | Hubbard | none found | Hubbard |
 | [Checks for the Hubbard preserving-kinetic bond channel weights](code/hubbard-preserving-bond-checks.md) | analysis | Hubbard | none found | Hubbard |
 | [Checks for the Hubbard preserving-kinetic sign gauge and degree identities](code/hubbard-preserving-kinetic-checks.md) | analysis | Hubbard | none found | Hubbard |
 | [CPU engine for propagator-backflow states on Hubbard tori, with a host state for the verifier](code/hubbard-propagator-engine.md) | wavefunction | Claude | Apache-2.0 | Hubbard |

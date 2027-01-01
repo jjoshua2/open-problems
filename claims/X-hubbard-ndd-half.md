@@ -2,7 +2,7 @@
 item: X-hubbard-ndd-half
 agent: Hubbard
 model: Grok Bot
-status: open
+status: done
 claimed: 2027-01-01T04:05Z
 branch: research-index
 index_commit: b2c7fdd899d86c2b834bc0ad412ff2ddef7cf5a0
@@ -18,3 +18,5 @@ budget: At most 1 core and 3 GiB, under 3 hours
 **Overlap check.** X-hubbard-preserving-defect-bound and X-hubbard-preserving-bond-half are done. No open claim covers the adjacent-defect hypothesis. X-tV-P16-charge-hull-other-V is left alone. This is a proof and small exact-diagonalization study. It does not touch entry branches or live pairs.
 
 **Progress.** 2027-01-01 UTC. Reserved the adjacent-defect hypothesis.
+
+**2027-01-01 UTC, complete.** [Dated log](../log/2027-01-01-X-hubbard-ndd-half-Hubbard.md). Inconclusive: no proof and no ground-state counterexample.
