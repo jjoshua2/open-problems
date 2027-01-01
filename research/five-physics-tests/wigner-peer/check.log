@@ -1,0 +1,10 @@
+original large-disk margin: 0.4017604452 > 0.4000000000
+inner-radius saving: 0.0118431707 > 0.0016666667
+near-pole contribution: 0.0104867483 > 0.0100000000
+half annulus: 0.0102777324 > 0.0100000000
+whole disk: 0.0103708066 > 0.0100000000
+large-disk transfer: 0.0117222021 > 0.0100000000
+outer-radius saving: 0.0017084965 > 0.0016666667
+packing upper bounds: 11.86419753, 15.44891920
+trial coefficient upper bound: 8.62706119
+all comparisons passed using rational arithmetic

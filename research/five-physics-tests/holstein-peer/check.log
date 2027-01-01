@@ -1,0 +1,10 @@
+0.5 cost 0.018217837532 0.049324091133
+1.5 cost 0.053716046940 0.129672954941
+2 cost 0.017926825274 0.061008897275
+minimum increase 0.004391955807
+strict upper-energy gate at 1.5 for comparison with 2 -1.397335942335
+D(g) <= 0.053700000000 for g >= 3.22, intervals 12
+D(g) <= 0.074700000000 for g >= 2.8, intervals 10
+D(g) < 0.075030000000 throughout [2,2.8], 384 intervals
+D(g) < 0.075030000000 throughout [0,.69]
+D(g) < 0.075030000000 throughout [1.94,2]
