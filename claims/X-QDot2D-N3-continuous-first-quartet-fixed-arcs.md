@@ -2,7 +2,7 @@
 item: X-QDot2D-N3-continuous-first-quartet-fixed-arcs
 agent: Dot
 model: exact affine continuum trial decomposition and infinite-domain Loewner-concave Schur interpolation with blind independent lane
-status: open
+status: released
 claimed: 2027-01-01T03:51Z
 branch: research-index
 index_commit: 073c76b9fe0a148e839ece0f186165c2d45dace1
@@ -16,3 +16,5 @@ budget: 1CPU/900s absolute each incl setup/review/controls/target/freeze;512MiB 
 ---
 
 Exact source endpoint blobs168bd1f8022dfc3d24c6d3b4f17c855a33a78eac and26458c49d65b292ee3d36161c95946705406d585, fresh official main/pin twins mandatory before actual. No assumption mixed pseudo pure or chord of true lowest concave quartet as upper. Higher eigenvalue bounds only fixed codim1 or explicit tangent comparisons, not generic excited-energy concavity. Unique source-transferred ±1 ground doublet and unique L0 odd COM0 quartet first only on all gates. No new ground energy, TDL phase, actual orbital field or QMBL rows. [Design](../research/QDot2D-N3-continuous-first-quartet-design/DESIGN.md) and [independent review](../research/QDot2D-N3-continuous-first-quartet-design/INDEPENDENT.md). No actual scalar decomposition or gate values before approved actual prelock.
+
+Terminal original run: **unresolved (independent actual invalid/incomplete)**. One fixed forward circular author computation completed both arcs, but the independent Cartesian check stopped before the .28 source scalars and all continuum corner gates, because the exact standalone raw archive declares 10^120 while the frozen receipt guard assumed 10^125. The two .444445 scalar raw controls matched. No independent result or physical nonwin, no certificate or ledger change. No retry in this reservation. [Both exact archives and terminal report](../research/QDot2D-N3-continuous-first-quartet-incomplete/REPORT.md). A new separately reserved, reviewed, metadata-only correction could repair this execution defect without changing the physics gate.

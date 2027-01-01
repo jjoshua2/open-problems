@@ -1,0 +1,1 @@
+PASS exact tree restored byte-for-byte; all six source/control/prelock/terminal/final manifests validated; parts reassembled exact. All source and partial raw receipts preserved, no physical gate.
