@@ -1,0 +1,14 @@
+{
+  "native_archive_sha256": "0cba8f2ba6b8bf8c016cf8c968c11af3ac5b172da32dd5088ad65c4ad52195d6",
+  "redactions": [
+    {
+      "file": "qdot_adjacent_control_semantics_engineering_actual_corrected/RUN.stderr",
+      "native_sha256": "203197c885d968d17d405aa70614ac1eb1ed937a585b740f0fcd714b9c63f6cb",
+      "public_sha256": "2a2a955db84c00c8ed57a11b599aa6b7898f199c7b8534c7dac441cbb4f4f21c",
+      "replacement": "private absolute workspace prefix replaced with <REVIEWED-WORKSPACE>/; all exception text/source line numbers preserved"
+    }
+  ],
+  "all_other_native_files_byte_identical": true,
+  "no_physical_target_or_witness_data": true,
+  "native_manifests_preserved_as_provenance": true
+}

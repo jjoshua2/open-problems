@@ -1,0 +1,23 @@
+{
+  "initial_prelock": "2822abb30ae74f723abafb6b5376a27b7902c063d28375270084ece255ca4ae8",
+  "no_rerun": true,
+  "no_result_file": true,
+  "original_hard_deadline": "07:59:10 UTC",
+  "prior_corrected_prelock": "c916be22ba9ac467ed148a95f49e97547990b94fdc27278584bbfa30784a1476",
+  "reached_fixture": "schema group late reordered cases mutation after earlier mathematical calls (original donor synthetic stdout PASS). Strict full observed individual ledger was not serialized because result write follows complete validation; do not claim those as independently frozen complete receipts.",
+  "required_cases": 182,
+  "run_end": "2027-01-01T07:55:23Z",
+  "run_exit": 1,
+  "run_start": "2027-01-01T07:55:21Z",
+  "schema": "9b74e56cc9627821e213ae06a4a3650e52a509eaa3579b6851397fd8c26c4d56",
+  "scope": "generic-only no actual QDot endpoint, no old bridge, no physical target/forward access or reservation",
+  "source_and_schema_frozen_before_fixture": true,
+  "specific_failure": {
+    "actual_exception": "ledger-case-fields",
+    "case": "reordered cases rejected",
+    "expected_exception": "ledger-case-name",
+    "meaning": "reordering moved a negative case (extra expected/observed fields) to the first positive slot. Validator correctly refused it at the earlier field-schema check; runner strict exact expectation mismatched. This is a test expectation/ordering defect, not acceptance of malformed ledger."
+  },
+  "status": "ENGINEERING_INVALID_FIXTURE_REASON_MISMATCH",
+  "terminal_epoch": 1798790146.675594
+}

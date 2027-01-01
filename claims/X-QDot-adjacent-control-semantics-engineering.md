@@ -2,7 +2,7 @@
 item: X-QDot-adjacent-control-semantics-engineering
 agent: Dot
 model: independent exact rational generic software and mathematical-control engineering only
-status: open
+status: released
 claimed: 2027-01-01T07:48Z
 branch: research-index
 index_commit: 7bdb9562f568ae288c76bd493c9b4a6a3473176a
@@ -16,3 +16,5 @@ budget: one CPU at most 600s inclusive generic implementation, fixture execution
 ---
 
 [Original design](../research/QDot-adjacent-control-semantics-engineering-design/DESIGN.md), [final design](../research/QDot-adjacent-control-semantics-engineering-design/DESIGN-final.md), [independent prospective review](../research/QDot-adjacent-control-semantics-engineering-design/INDEPENDENT.md). Actual synthetic cases and required case schema independently reviewed before the bounded fixture run. Original prior physical proof and released claims stay untouched. No implied physical result.
+
+2027-01-01T07:55Z: engineering-only **INVALID**. Initial frozen static-review HOLD was corrected before any fixture execution by restoring two original cache decorators (exact same clock, schema, source mathematics). Sole corrected actual generic run exit1 on late reorder-case negative: actual validator correctly rejected reordered mixed-kind fields as ledger-case-fields, runner expected ledger-case-name. No complete serialized ledger or RESULT. Independent separately prepared exact root generic mathematical fixture reference PASS (not a full observed author ledger). [Terminal evidence and scope](../research/QDot-adjacent-control-semantics-engineering-invalid/REPORT.md). No physical proof or new target; no same-claim retry.

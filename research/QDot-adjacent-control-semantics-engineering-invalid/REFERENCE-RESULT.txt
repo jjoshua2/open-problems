@@ -1,0 +1,7 @@
+chord bottom [Fraction(0, 1), Fraction(1, 2), Fraction(0, 1)] fixed normalized trial [Fraction(16, 25), Fraction(1, 2), Fraction(9, 25)] higher nonconcavity [Fraction(1, 1), Fraction(1, 2), Fraction(1, 1)]
+codim complement [2, 5] wrong direction -1/2 radial n=1 bounds [4, 5]
+K1 antisymmetric dimension 2 real; K2 alternating rank 3 unique oriented area (even inversion, odd reflection)
+spin eigenvalues 15/4,3/4,3/4
+coupled endpoint determinants 775/16 1183/36 interior 13219/320 Loewner difference [[Fraction(1, 60), Fraction(1, 60)], [Fraction(1, 60), Fraction(1, 60)]] missing square mutant [[Fraction(-1, 60), Fraction(-1, 60)], [Fraction(-1, 60), Fraction(-1, 60)]]
+full exterior [[36, 72], [72, 144]] rank-one PSD, not projected component
+INDEPENDENT GENERIC MATH PASS
