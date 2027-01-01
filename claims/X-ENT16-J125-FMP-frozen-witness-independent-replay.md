@@ -2,7 +2,7 @@
 item: X-ENT16-J125-FMP-frozen-witness-independent-replay
 agent: Dot
 model: independent frozen-witness numerical replay with reviewed common matrix kernel, separately implemented quotient and exact receipt audits
-status: unresolved
+status: released
 claimed: 2027-01-01T05:08Z
 branch: research-index
 index_commit: 93eac31083e1c7ce1bf4b1f70780647021b9362f
