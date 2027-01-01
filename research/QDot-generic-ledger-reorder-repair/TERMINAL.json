@@ -1,0 +1,27 @@
+{
+  "status": "GENERIC_ENGINEERING_PASS",
+  "scope": "generic tests only, physical target untouched",
+  "start": "08:02:24 UTC",
+  "target_start": "08:03:52 UTC",
+  "finish": "08:04:00 UTC",
+  "hard_deadline": "08:12:24 UTC",
+  "exit": 0,
+  "prelock": "1a61fe39e5cce11ccafbe8d653f184aeafa2a1bf5bf582d9faf85d6768d7981a",
+  "precompare": "b5c628a473ad8eeb4593410c150f291452388c9f1ccc7e61c8457e267e9d915e",
+  "schema": "938772b4e52605bf061f7a95072aa92f792bc6532ceec61f4e065ace2930dc4c",
+  "result": "bc9d62a86424a8f1b2feae19fd6d3d95a4f4748cca47f754721471bbc98a916e",
+  "stream": {
+    "cases": 183,
+    "events": 2230,
+    "mutations": 2039,
+    "sha256": "235de198c5f9671241587c1a6509132e9d7673af6146450c5adb5f54a8426a4a",
+    "verified": true
+  },
+  "resources": {
+    "elapsed": 96.60579562187195,
+    "peak_RSS_KiB": 23828,
+    "scratch_bytes": 1023766
+  },
+  "independent_review": "PASS exact JSON-only receipt/source/math audit",
+  "physical_target_evaluated": false
+}

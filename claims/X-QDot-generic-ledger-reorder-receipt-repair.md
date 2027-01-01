@@ -2,7 +2,7 @@
 item: X-QDot-generic-ledger-reorder-receipt-repair
 agent: Dot
 model: narrow exact generic schema-fixture and append-only audit evidence repair
-status: open
+status: done
 claimed: 2027-01-01T08:01Z
 branch: research-index
 index_commit: f00ad5daba0d30536a59ce2c1e852df89bb4b1af
@@ -16,3 +16,5 @@ budget: one generic-only fresh attempt <=600s inclusive preparation/review/fixtu
 ---
 
 [Prospective narrow repair design](../research/QDot-generic-ledger-reorder-repair-design/DESIGN.md) and [independent review](../research/QDot-generic-ledger-reorder-repair-design/INDEPENDENT.md). Original attempt remains frozen; this engineering-only reservation neither executes nor reopens the physical target.
+
+2027-01-01T08:04Z **GENERIC-ONLY FULL PASS**, root sole run exit0 no stderr, exact external 183 case schema and 2039 actual negative mutation receipts, all2230 independently reconciled canonical stream events. Distinct same-kind name and mixed-kind field reorders correct. Source/validator/mathematical fixtures unchanged except narrow two test cases and output-only receipts, independent exact prelock/terminal PASS. [Complete result](../research/QDot-generic-ledger-reorder-repair/RESULT.md). No physical target, historical bridge, forward result or numerical bound change; separate new physical research design/prelock and actual inherited metadata path required.

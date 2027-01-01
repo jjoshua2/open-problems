@@ -1,0 +1,914 @@
+{
+  "schema_version": 1,
+  "groups": [
+    {
+      "id": "DILATION_AND_RESERVE",
+      "cases": [
+        {
+          "name": "ratio4 normalization and scaled expectation",
+          "kind": "positive"
+        },
+        {
+          "name": "wrong lambda",
+          "kind": "negative",
+          "expected": "lambda"
+        },
+        {
+          "name": "omitted amplitude",
+          "kind": "negative",
+          "expected": "amplitude"
+        },
+        {
+          "name": "omitted H0",
+          "kind": "negative",
+          "expected": "H0 scaling"
+        },
+        {
+          "name": "insufficient eps",
+          "kind": "negative",
+          "expected": "physical reserve"
+        },
+        {
+          "name": "wrong reserve units",
+          "kind": "negative",
+          "expected": "physical reserve"
+        }
+      ]
+    },
+    {
+      "id": "SOURCE_ENDPOINT_AND_ARCHIVE",
+      "cases": [
+        {
+          "name": "synthetic complete source and independent endpoint order",
+          "kind": "positive"
+        },
+        {
+          "name": "wrong block",
+          "kind": "negative",
+          "expected": "source binding"
+        },
+        {
+          "name": "wrong model",
+          "kind": "negative",
+          "expected": "source binding"
+        },
+        {
+          "name": "wrong lattice",
+          "kind": "negative",
+          "expected": "source binding"
+        },
+        {
+          "name": "wrong boundary",
+          "kind": "negative",
+          "expected": "source binding"
+        },
+        {
+          "name": "wrong Nup",
+          "kind": "negative",
+          "expected": "source binding"
+        },
+        {
+          "name": "wrong Ndn",
+          "kind": "negative",
+          "expected": "source binding"
+        },
+        {
+          "name": "wrong omega",
+          "kind": "negative",
+          "expected": "source binding"
+        },
+        {
+          "name": "wrong label",
+          "kind": "negative",
+          "expected": "source binding"
+        },
+        {
+          "name": "wrong digest",
+          "kind": "negative",
+          "expected": "source binding"
+        },
+        {
+          "name": "wrong affine",
+          "kind": "negative",
+          "expected": "source binding"
+        },
+        {
+          "name": "missing",
+          "kind": "negative",
+          "expected": "missing/duplicate source"
+        },
+        {
+          "name": "duplicate",
+          "kind": "negative",
+          "expected": "missing/duplicate source"
+        },
+        {
+          "name": "swapped endpoints",
+          "kind": "negative",
+          "expected": "endpoint order/label"
+        },
+        {
+          "name": "exact historical source AST binding only",
+          "kind": "positive"
+        }
+      ]
+    },
+    {
+      "id": "SCALE_AND_TICK",
+      "cases": [
+        {
+          "name": "synthetic standalone120 and ray150 valid headers and old-style quotient directions",
+          "kind": "positive"
+        },
+        {
+          "name": "standalone wrong 125 scale",
+          "kind": "negative",
+          "expected": "standalone exact raw scale"
+        },
+        {
+          "name": "standalone bool scale",
+          "kind": "negative",
+          "expected": "standalone exact raw scale"
+        },
+        {
+          "name": "header reversed N",
+          "kind": "negative",
+          "expected": "raw endpoint positive/order"
+        },
+        {
+          "name": "header zero N",
+          "kind": "negative",
+          "expected": "raw endpoint positive/order"
+        },
+        {
+          "name": "header decimal H",
+          "kind": "negative",
+          "expected": "raw endpoint string grammar"
+        },
+        {
+          "name": "header bool H",
+          "kind": "negative",
+          "expected": "raw endpoint string grammar"
+        },
+        {
+          "name": "header fraction tick",
+          "kind": "negative",
+          "expected": "raw endpoint string grammar"
+        },
+        {
+          "name": "header leading zero tick",
+          "kind": "negative",
+          "expected": "raw endpoint string grammar"
+        },
+        {
+          "name": "header plus tick",
+          "kind": "negative",
+          "expected": "raw endpoint string grammar"
+        },
+        {
+          "name": "header short tick",
+          "kind": "negative",
+          "expected": "raw endpoint string grammar"
+        },
+        {
+          "name": "header reversed tick",
+          "kind": "negative",
+          "expected": "raw endpoint positive/order"
+        },
+        {
+          "name": "header bool count",
+          "kind": "negative",
+          "expected": "standalone source count/primitive metadata"
+        },
+        {
+          "name": "header string primitive",
+          "kind": "negative",
+          "expected": "standalone source count/primitive metadata"
+        },
+        {
+          "name": "header wrong n",
+          "kind": "negative",
+          "expected": "standalone source count/primitive metadata"
+        },
+        {
+          "name": "header missing scale",
+          "kind": "negative",
+          "expected": "standalone exact raw scale"
+        },
+        {
+          "name": "header duplicate wrapper",
+          "kind": "negative",
+          "expected": "standalone wrapper"
+        },
+        {
+          "name": "header wrong block",
+          "kind": "negative",
+          "expected": "raw block"
+        },
+        {
+          "name": "external wrong scale",
+          "kind": "negative",
+          "expected": "known raw source scale"
+        },
+        {
+          "name": "ray embedded scale",
+          "kind": "negative",
+          "expected": "ray wrapper and producer-owned scale"
+        },
+        {
+          "name": "ray duplicate wrapper",
+          "kind": "negative",
+          "expected": "ray wrapper and producer-owned scale"
+        },
+        {
+          "name": "ray wrong n",
+          "kind": "negative",
+          "expected": "ray source n"
+        },
+        {
+          "name": "ray absent wrapper",
+          "kind": "negative",
+          "expected": "ray wrapper and producer-owned scale"
+        },
+        {
+          "name": "duplicate wrapper",
+          "kind": "negative",
+          "expected": "duplicate JSON field x"
+        },
+        {
+          "name": "nonfinite",
+          "kind": "negative",
+          "expected": "invalid constant"
+        },
+        {
+          "name": "wrong synthetic raw bytes digest",
+          "kind": "negative",
+          "expected": "wrong-synthetic-raw-digest"
+        },
+        {
+          "name": "common scale cancels and unequal scale changes quotient",
+          "kind": "positive"
+        },
+        {
+          "name": "ceil upper floor lower independent exact",
+          "kind": "positive"
+        },
+        {
+          "name": "floor upper",
+          "kind": "negative",
+          "expected": "upper ceil"
+        },
+        {
+          "name": "ceil pole",
+          "kind": "negative",
+          "expected": "lower floor"
+        },
+        {
+          "name": "one tick",
+          "kind": "negative",
+          "expected": "upper ceil"
+        },
+        {
+          "name": "wrong role",
+          "kind": "negative",
+          "expected": "scale/role"
+        },
+        {
+          "name": "unequal units",
+          "kind": "negative",
+          "expected": "scale/role"
+        },
+        {
+          "name": "common wrong scale",
+          "kind": "negative",
+          "expected": "scale/role"
+        },
+        {
+          "name": "same pure future frozen metadata validator and external expected digest",
+          "kind": "positive"
+        },
+        {
+          "name": "metadata mutate source_role",
+          "kind": "negative",
+          "expected": "metadata-mismatch"
+        },
+        {
+          "name": "metadata mutate source_digest",
+          "kind": "negative",
+          "expected": "metadata-mismatch"
+        },
+        {
+          "name": "metadata mutate scale",
+          "kind": "negative",
+          "expected": "metadata-mismatch"
+        },
+        {
+          "name": "metadata mutate A",
+          "kind": "negative",
+          "expected": "metadata-mismatch"
+        },
+        {
+          "name": "metadata mutate C",
+          "kind": "negative",
+          "expected": "metadata-mismatch"
+        },
+        {
+          "name": "metadata mutate pole",
+          "kind": "negative",
+          "expected": "metadata-mismatch"
+        },
+        {
+          "name": "metadata A tick minus one",
+          "kind": "negative",
+          "expected": "metadata-mismatch"
+        },
+        {
+          "name": "metadata C tick minus one",
+          "kind": "negative",
+          "expected": "metadata-mismatch"
+        },
+        {
+          "name": "metadata missing affine",
+          "kind": "negative",
+          "expected": "metadata-fields"
+        },
+        {
+          "name": "metadata extra field",
+          "kind": "negative",
+          "expected": "metadata-fields"
+        },
+        {
+          "name": "metadata duplicate field",
+          "kind": "negative",
+          "expected": "duplicate-field"
+        },
+        {
+          "name": "metadata nonfinite",
+          "kind": "negative",
+          "expected": "nonfinite"
+        },
+        {
+          "name": "metadata wrong expected pin",
+          "kind": "negative",
+          "expected": "expected-pin"
+        },
+        {
+          "name": "metadata malformed scale",
+          "kind": "negative",
+          "expected": "metadata-scale"
+        },
+        {
+          "name": "metadata invalid tick",
+          "kind": "negative",
+          "expected": "metadata-tick-grammar"
+        },
+        {
+          "name": "metadata invalid source hash",
+          "kind": "negative",
+          "expected": "metadata-source"
+        },
+        {
+          "name": "metadata invalid pole",
+          "kind": "negative",
+          "expected": "metadata-pole-grammar"
+        }
+      ]
+    },
+    {
+      "id": "CHORD_AND_MIXED",
+      "cases": [
+        {
+          "name": "exact two-dimensional bottom and valid lower chord",
+          "kind": "positive"
+        },
+        {
+          "name": "actual normalized e1 affine Rayleigh upper at three points",
+          "kind": "positive"
+        },
+        {
+          "name": "actual normalized 3/5 4/5 affine Rayleigh upper at three points",
+          "kind": "positive"
+        },
+        {
+          "name": "higher max not concave",
+          "kind": "negative",
+          "expected": "eigenvalue-not-concave"
+        },
+        {
+          "name": "false lower chord as upper",
+          "kind": "negative",
+          "expected": "spectral-bound-direction"
+        },
+        {
+          "name": "incorrect affine coefficients",
+          "kind": "negative",
+          "expected": "affine-rayleigh-mismatch"
+        },
+        {
+          "name": "direct false trial upper below spectrum",
+          "kind": "negative",
+          "expected": "spectral-bound-direction"
+        },
+        {
+          "name": "unnormalized fixed trial",
+          "kind": "negative",
+          "expected": "trial-normalization"
+        },
+        {
+          "name": "positive normalized weighted mixed energies and separated competitor",
+          "kind": "positive"
+        },
+        {
+          "name": "absent",
+          "kind": "negative",
+          "expected": "nonzero-mixture"
+        },
+        {
+          "name": "too low",
+          "kind": "negative",
+          "expected": "competitor-not-separated"
+        },
+        {
+          "name": "claim pure",
+          "kind": "negative",
+          "expected": "unprojected-not-pure"
+        },
+        {
+          "name": "wrong weighted expectation",
+          "kind": "negative",
+          "expected": "mixed-weighted-expectation"
+        }
+      ]
+    },
+    {
+      "id": "ANGULAR_SPIN_AND_CODIM1",
+      "cases": [
+        {
+          "name": "six permutations of signed triangle",
+          "kind": "positive"
+        },
+        {
+          "name": "alter sign",
+          "kind": "negative",
+          "expected": "alternating exchange sign"
+        },
+        {
+          "name": "K1 exact Jacobi exchange and one complex line per L sign with reflection COM0",
+          "kind": "positive"
+        },
+        {
+          "name": "K0",
+          "kind": "negative",
+          "expected": "K0-or-wrong-K"
+        },
+        {
+          "name": "symmetric v direction",
+          "kind": "negative",
+          "expected": "K1-exchange-symmetric"
+        },
+        {
+          "name": "missing sign",
+          "kind": "negative",
+          "expected": "K1-sign-reflection-COM"
+        },
+        {
+          "name": "wrong COM",
+          "kind": "negative",
+          "expected": "K1-sign-reflection-COM"
+        },
+        {
+          "name": "K2 complete rotation invariant polynomial rank and all six permutation actions, harmonic sign area and exact spin S2",
+          "kind": "positive"
+        },
+        {
+          "name": "symmetric quadratic",
+          "kind": "negative",
+          "expected": "K2-not-alternating"
+        },
+        {
+          "name": "area doublet",
+          "kind": "negative",
+          "expected": "K2-not-doublet"
+        },
+        {
+          "name": "K2 wrong inversion parity",
+          "kind": "negative",
+          "expected": "K2-inversion-even"
+        },
+        {
+          "name": "K2 wrong reflection",
+          "kind": "negative",
+          "expected": "K2-reflection-odd"
+        },
+        {
+          "name": "K2 wrong L",
+          "kind": "negative",
+          "expected": "K2-L0"
+        },
+        {
+          "name": "complete spin irreps and standard complement",
+          "kind": "positive"
+        },
+        {
+          "name": "missing quartet",
+          "kind": "negative",
+          "expected": "complete-spin-irreps"
+        },
+        {
+          "name": "finite D exact compression and codimension-one minmax",
+          "kind": "positive"
+        },
+        {
+          "name": "wrong finite removed direction",
+          "kind": "negative",
+          "expected": "codim-shift-not-PSD"
+        },
+        {
+          "name": "removed zero directions",
+          "kind": "negative",
+          "expected": "codimension-one"
+        },
+        {
+          "name": "removed two directions",
+          "kind": "negative",
+          "expected": "codimension-one"
+        },
+        {
+          "name": "nonorthogonal complement",
+          "kind": "negative",
+          "expected": "orthogonal-complement"
+        },
+        {
+          "name": "interacting removal",
+          "kind": "negative",
+          "expected": "fixed-comparison-not-interacting"
+        },
+        {
+          "name": "m2 and m3 n0 n1 n2 radial exact levels",
+          "kind": "positive"
+        },
+        {
+          "name": "radial remove zero",
+          "kind": "negative",
+          "expected": "radial-remove-n0"
+        },
+        {
+          "name": "radial remove two",
+          "kind": "negative",
+          "expected": "radial-remove-n0"
+        },
+        {
+          "name": "wrong radial n1",
+          "kind": "negative",
+          "expected": "radial-first-exterior-n1"
+        },
+        {
+          "name": "wrong m",
+          "kind": "negative",
+          "expected": "radial-m-index"
+        },
+        {
+          "name": "wrong radial sequence",
+          "kind": "negative",
+          "expected": "radial-n-sequence"
+        }
+      ]
+    },
+    {
+      "id": "COM_AND_M4",
+      "cases": [
+        {
+          "name": "complete high angular and COM sectors",
+          "kind": "positive"
+        },
+        {
+          "name": "missing L4",
+          "kind": "negative",
+          "expected": "all scalar keys"
+        },
+        {
+          "name": "missing COM",
+          "kind": "negative",
+          "expected": "all scalar keys"
+        },
+        {
+          "name": "missing s2",
+          "kind": "negative",
+          "expected": "all scalar keys"
+        },
+        {
+          "name": "missing s3",
+          "kind": "negative",
+          "expected": "all scalar keys"
+        },
+        {
+          "name": "missing ground",
+          "kind": "negative",
+          "expected": "all scalar keys"
+        },
+        {
+          "name": "unknown key",
+          "kind": "negative",
+          "expected": "all scalar keys"
+        },
+        {
+          "name": "duplicate key",
+          "kind": "negative",
+          "expected": "all scalar keys"
+        },
+        {
+          "name": "zero margin",
+          "kind": "negative",
+          "expected": "strict intervals"
+        },
+        {
+          "name": "straddling",
+          "kind": "negative",
+          "expected": "strict intervals"
+        },
+        {
+          "name": "only L0",
+          "kind": "negative",
+          "expected": "both sectors"
+        },
+        {
+          "name": "wrong COM",
+          "kind": "negative",
+          "expected": "COM +1"
+        },
+        {
+          "name": "m3",
+          "kind": "negative",
+          "expected": "m4 full exterior"
+        },
+        {
+          "name": "wrong cutoff",
+          "kind": "negative",
+          "expected": "m4 full exterior"
+        }
+      ]
+    },
+    {
+      "id": "EXTERIOR_AND_POLE",
+      "cases": [
+        {
+          "name": "complete inherited donor synthetic actual invocation",
+          "kind": "positive"
+        },
+        {
+          "name": "positive full exterior 2x2 Gram matrix with nonzero coupling",
+          "kind": "positive"
+        },
+        {
+          "name": "omit exterior",
+          "kind": "negative",
+          "expected": "full-projection-exterior"
+        },
+        {
+          "name": "omit covariance factor",
+          "kind": "negative",
+          "expected": "full-projection-exterior"
+        },
+        {
+          "name": "wrong offdiag exterior",
+          "kind": "negative",
+          "expected": "full-projection-exterior"
+        },
+        {
+          "name": "common positive affine denominator and strict slope",
+          "kind": "positive"
+        },
+        {
+          "name": "wrong beta intercept",
+          "kind": "negative",
+          "expected": "common beta intercept/slope"
+        },
+        {
+          "name": "wrong beta slope",
+          "kind": "negative",
+          "expected": "common beta intercept/slope"
+        },
+        {
+          "name": "zero pole gap",
+          "kind": "negative",
+          "expected": "positive pole gap"
+        },
+        {
+          "name": "negative pole gap",
+          "kind": "negative",
+          "expected": "positive pole gap"
+        },
+        {
+          "name": "wrong lambda endpoint",
+          "kind": "negative",
+          "expected": "lambda endpoints"
+        },
+        {
+          "name": "endpoint specific beta",
+          "kind": "negative",
+          "expected": "common affine beta"
+        },
+        {
+          "name": "upward pole coefficient",
+          "kind": "negative",
+          "expected": "downward coefficient"
+        },
+        {
+          "name": "omit 16b0",
+          "kind": "negative",
+          "expected": "16b0"
+        },
+        {
+          "name": "slope equality",
+          "kind": "negative",
+          "expected": "strict slope"
+        },
+        {
+          "name": "slope too high",
+          "kind": "negative",
+          "expected": "strict slope"
+        },
+        {
+          "name": "wrong second intercept",
+          "kind": "negative",
+          "expected": "common beta intercept/slope"
+        },
+        {
+          "name": "exact coupled noncommuting endpoint matrices and B/60 interior Loewner PSD",
+          "kind": "positive"
+        },
+        {
+          "name": "quadratic over affine algebra for arbitrary rational weights and a=0 limit",
+          "kind": "positive"
+        },
+        {
+          "name": "lambda not square",
+          "kind": "negative",
+          "expected": "quadratic-over-affine-identity"
+        },
+        {
+          "name": "reverse coupling sign",
+          "kind": "negative",
+          "expected": "Loewner-difference-not-PSD"
+        },
+        {
+          "name": "wrong x/d Loewner",
+          "kind": "negative",
+          "expected": "Loewner-difference-not-PSD"
+        },
+        {
+          "name": "offdiag coupling perturbation",
+          "kind": "negative",
+          "expected": "Loewner-difference-not-PSD"
+        },
+        {
+          "name": "nonPSD B",
+          "kind": "negative",
+          "expected": "non-PSD-exterior"
+        },
+        {
+          "name": "zero denominator",
+          "kind": "negative",
+          "expected": "nonpositive-pole"
+        },
+        {
+          "name": "negative denominator",
+          "kind": "negative",
+          "expected": "nonpositive-pole"
+        },
+        {
+          "name": "negative pivot",
+          "kind": "negative",
+          "expected": "negative-pivot"
+        },
+        {
+          "name": "straddle",
+          "kind": "negative",
+          "expected": "nonpositive-or-straddled-pivot"
+        },
+        {
+          "name": "singular Gram",
+          "kind": "negative",
+          "expected": "singular-gram"
+        }
+      ]
+    },
+    {
+      "id": "CONTROL_COMPLETENESS/LAUNCH",
+      "cases": [
+        {
+          "name": "synthetic launch prerequisites",
+          "kind": "positive"
+        },
+        {
+          "name": "stale auth",
+          "kind": "negative",
+          "expected": "auth exact"
+        },
+        {
+          "name": "strict cutoff",
+          "kind": "negative",
+          "expected": "forecast"
+        },
+        {
+          "name": "evidence cap",
+          "kind": "negative",
+          "expected": "evidence cap"
+        },
+        {
+          "name": "prior output",
+          "kind": "negative",
+          "expected": "no prior target"
+        },
+        {
+          "name": "independent fabricated ledger whole strict schema validation",
+          "kind": "positive"
+        },
+        {
+          "name": "each individual case deletion rejected",
+          "kind": "positive"
+        },
+        {
+          "name": "each group deletion rejected",
+          "kind": "positive"
+        },
+        {
+          "name": "each individual case duplicate rejected",
+          "kind": "positive"
+        },
+        {
+          "name": "each group duplicate rejected",
+          "kind": "positive"
+        },
+        {
+          "name": "each individual status forgery rejected",
+          "kind": "positive"
+        },
+        {
+          "name": "each individual kind forgery rejected",
+          "kind": "positive"
+        },
+        {
+          "name": "each individual missing field rejected",
+          "kind": "positive"
+        },
+        {
+          "name": "each individual overscope extra field rejected",
+          "kind": "positive"
+        },
+        {
+          "name": "each negative expected reason forged rejected",
+          "kind": "positive"
+        },
+        {
+          "name": "each negative observed reason forged rejected",
+          "kind": "positive"
+        },
+        {
+          "name": "unknown case name rejected",
+          "kind": "positive"
+        },
+        {
+          "name": "wrong group name rejected",
+          "kind": "positive"
+        },
+        {
+          "name": "same-kind reordered cases rejected",
+          "kind": "positive"
+        },
+        {
+          "name": "mixed-kind reordered cases rejected",
+          "kind": "positive"
+        },
+        {
+          "name": "reordered groups rejected",
+          "kind": "positive"
+        },
+        {
+          "name": "empty ledger rejected",
+          "kind": "positive"
+        },
+        {
+          "name": "malformed group status rejected",
+          "kind": "positive"
+        },
+        {
+          "name": "positive with negative metadata rejected",
+          "kind": "positive"
+        },
+        {
+          "name": "missing group field rejected",
+          "kind": "positive"
+        },
+        {
+          "name": "overscope group field rejected",
+          "kind": "positive"
+        },
+        {
+          "name": "changed external schema digest rejected",
+          "kind": "positive"
+        }
+      ]
+    }
+  ]
+}
