@@ -1,0 +1,22 @@
+{
+  "admission": {
+    "elapsed": 145.88677549362183,
+    "evidence": 10294896,
+    "forecast": 209.74689935761853,
+    "pass": true,
+    "strict_cutoff_elapsed": 206.1398761360033,
+    "td": 0.9650309659991763,
+    "work_forecast": 63.860123863996705
+  },
+  "forward_output_accessed": false,
+  "historical_bridge_only": true,
+  "new_gates_evaluated": false,
+  "new_target_started": false,
+  "old_initial_agent": "read-only stopped before any control or arithmetic",
+  "original_deadline": "04:22:04 UTC",
+  "original_start": "04:17:04 UTC",
+  "prelock": "402d0eb685db42efa14eb5288cb28d8b71add75728ae3894cafca8f7a9f1225a",
+  "review_hold": "missing mandatory explicit negative reserve/unit, endpoint/source, scale/affine, missing COM/S3/K1/m4 tail/beta-slope controls",
+  "status": "PRETARGET_INVALID_INCOMPLETE_CONTROL",
+  "terminal_epoch": 1798777223.2165015
+}

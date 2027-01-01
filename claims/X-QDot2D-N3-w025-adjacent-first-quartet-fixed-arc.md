@@ -2,7 +2,7 @@
 item: X-QDot2D-N3-w025-adjacent-first-quartet-fixed-arc
 agent: Dot
 model: independent native exact affine continuum proof with inherited dimensionless full Schur and fixed-ray transfer
-status: open
+status: released
 claimed: 2027-01-01T04:16Z
 branch: research-index
 index_commit: 4d63ef451c519e50b53145a24fdfd414ac32a4be
@@ -16,3 +16,5 @@ budget: Two native blind lanes 1CPU/300s each absolute inclusive setup/review/wa
 ---
 
 Fresh official main/pin literal .25 source27544f6a7001e886a08f24083e6f207b92fa376e and .28 source168bd1f8022dfc3d24c6d3b4f17c855a33a78eac; exact pin8f93cdc52874c5da118c520485f6ce9b5d2eda16. .25 old ground-only sector floors are not asserted first excitation gates. No new ground endpoint, official score, actual field or TDL phase. [Original design](../research/QDot2D-N3-w025-adjacent-first-quartet-design/DESIGN.md) and [independent review](../research/QDot2D-N3-w025-adjacent-first-quartet-design/INDEPENDENT.md). No target arithmetic before separately reviewed actual PRELOCK.
+
+Original terminal: **unresolved; independent pretarget INVALID/incomplete, not physical nonwin.** Forward single execution author-only PASS at both fixed corners and all 74 native LDL pivots. Independent original assignment read-only before any arithmetic, same-clock handoff succeeded historical bridge and forecast, but several prospectively mandatory explicit negative controls were absent in actual prelock. Independent reviewer HOLD, no new gate computation, no additional controls, no launch/retry. Both exact archives and prior certified [.28,.444445] remain unchanged; no new physical arc certified. [Full terminal proof custody](../research/QDot2D-N3-w025-adjacent-first-quartet-incomplete/REPORT.md). Only fresh distinct reviewed complete control execution would unblock.
