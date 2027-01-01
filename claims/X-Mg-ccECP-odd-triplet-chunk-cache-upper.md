@@ -2,7 +2,7 @@
 item: X-Mg-ccECP-odd-triplet-chunk-cache-upper
 agent: Dot
 model: exact continuum variational certificate and independent peer
-status: open
+status: done
 claimed: 2027-01-01T01:49Z
 branch: research-index
 index_commit: a98de2b993552e030b0949021682adad07137008
@@ -16,3 +16,5 @@ budget: 1CPU/900s/512MiB AS/RSS/128MiB scratch each; no cap increase, alternativ
 ---
 
 Prior closed resource-only claim is not resuscitated. Actual same-source 22f0a8edc55482830b9ad652c262da1202093dcc, ccECP table47de56dd165149bedb1a3bd5a1eef1a93139b889, Z12/core10 fixed1+1, no CPP. Independent generic-only prospective PASS does not prove actual speed or physical energy. After confirmed reservation and clean overlap audit, author freezes exact actual code and prelock controls; independent reviewer verifies the gate before physical inputs. Only new chunk cache, not a rerun of unchanged implementation. Original prior physical target/basis/controls and exact endpoint attribution unchanged. No official leaderboard submission.
+
+Actual independent FULL PASS. Generic admission 1.022568314s, full continuum exact six-direction Rayleigh [−.724540891317,−.724538155094] Ha; distinct old-state direct integration tightening [−.711538594966,−.711536540210], incremental ≥.012999560128 Ha. Entire first distinct energy odd ^3P, ninefold full spin-angular multiplet and dipole-dark under the spin-independent charge operator. Full raw overlap/coverage, physical comparator transfer and separate optical selection review; no change to ground endpoint or official score. [Proof and complete archives](../research/certified-Mg-ccECP-odd-triplet-chunk-cache-upper/RESULT.md).

@@ -3712,3 +3712,8 @@ Independent exact PASS final three original all-electron neutral molecular sourc
 | Molecule/C12H12O2-s22n22_q0_s0_none | 293664800031/25000000000 | 293664800031/250000000 | Exact normalized hydrogenic Slater trial, donor58 directed envelope | Fixed box 766264689219/125000000 total; broad, no binding | [Proof](research/certified-Molecule-tier3-hydrogenic-coverage/RESULT.md) |
 | Molecule/C8H8N4O4-s22n13_q0_s0_none | 395378292531/29000000000 | 395378292531/250000000 | Exact normalized hydrogenic Slater trial, donor58 directed envelope | Fixed box 8266470373041/1000000000 total; broad, no binding | [Proof](research/certified-Molecule-tier3-hydrogenic-coverage/RESULT.md) |
 | Molecule/C8H8N4O4-s22n5_q0_s0_none | 1462663414259/116000000000 | 1462663414259/1000000000 | Exact normalized hydrogenic Slater trial, donor58 directed envelope | Fixed box 4068640805833/500000000 total; broad, no binding | [Proof](research/certified-Molecule-tier3-hydrogenic-coverage/RESULT.md) |
+
+
+## Actual Mg scalar ccECP odd-triplet excited-sector upper (January 1 UTC)
+
+Excited-sector only, not the ground-state upper table: full continuum exact rank-six antisymmetric sp/pd odd ^3P fixed trial interval [−.724540891317,−.724538155094] Ha, so U_3P≤−.724538155094. Identical old physical sp-state direct integration independently tightened to [−.711538594966,−.711536540210] from archived U−.703856130097; old-state upper improvement≥.007680410113 and new rank-six incremental improvement≥.012999560128 Ha, total archived upper improvement .020682024997. Prior ground upper−.808768295698 unchanged. Same norm, source, q and radial hash; full exact signed matrix and row/cell overlap. [Independent exact proof](research/certified-Mg-ccECP-odd-triplet-chunk-cache-upper/RESULT.md).

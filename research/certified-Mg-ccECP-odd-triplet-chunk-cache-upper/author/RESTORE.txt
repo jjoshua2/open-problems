@@ -1,0 +1,1 @@
+Restore verified every source/raw file against FINAL.sha256; replayed manifest byte-for-byte and archive reassembled from parts byte-for-byte. Excluded dedicated INDEX clone only, pinned source bytes + START and source audit retained.
