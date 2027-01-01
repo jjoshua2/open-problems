@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-167 papers and other teams' entries, 244 formulas, 189 pieces of code, 74 ideas.
+167 papers and other teams' entries, 245 formulas, 190 pieces of code, 74 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -178,6 +178,7 @@ How to add an entry: [README.md](README.md).
 | [The fixed motion and amplitude layer in our size-transfer entries, with its number p](formulas/packaged-motion-amplitude-layers.md) | ours | mismatch | HEG2D | V-046, V-050, V-059, E-044, E-045, E-067 … |
 | [Electron-electron cusp in 2D and 3D, and how backflow breaks it](formulas/pair-cusp-with-backflow.md) | standard | mismatch | HEG2D, HEG3D | F-034, F-068, F-097, E-054, E-057, E-066 |
 | [Interaction of a short-range change with a charge change through the pair hole](formulas/pair-hole-interaction-estimate.md) | ours | mismatch | HEG2D | E-064, F-076 |
+| [Allocating a fixed-node energy change to pair gradients and their complement](formulas/pair-projected-gain.md) | ours | derived | HEG2D | Q-06 |
 | [Pairing discrete spin domains for zero-momentum projection](formulas/paired-domain-translations.md) | ours | derived | HEG2D | Q-06 |
 | [Paired energy differences and their error bars: jackknife over chains, forward and reverse, two-bank bridge](formulas/paired-energy-differences.md) | standard | checked | HEG2D, HEG3D, all VMC | E-005, V-089, V-002, E-153, V-105, E-116 |
 | [Checking relative normalization of two signed translation samplers](formulas/paired-projection-normalization.md) | ours | derived | HEG2D |  |
@@ -618,6 +619,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Oscillator price of density-wave changes, no sampling](code/collective-oscillator.md) | analysis | jjoshua2 with AI agents | Apache-2.0 | HEG2D |
 | [Standalone compression screen by mean B, with synthetic controls](code/compression-screen-standalone.md) | analysis | Muse | Apache-2.0 | HEG2D |
 | [Compression screen for clustered configurations](code/compression-screen.md) | verifier | Codex (jjoshua2) | Apache-2.0 | HEG2D |
+| [Refit Fourier density response after bounded angular corrections](code/conditional-density-response.md) | optimizer | Codex | Apache-2.0 | HEG2D |
 | [One-step choice of four amplitude coefficients with a sign constraint](code/constrained-amplitude-solver.md) | optimizer | Codex (jjoshua2) | Apache-2.0 | HEG2D |
 | [Measure the pair cusp of a finished state and patch the backflow](code/contact-cusp-probe.md) | verifier | Codex (jjoshua2) | Apache-2.0 | HEG2D |
 | [Price a charge-band direction from verifier slopes](code/contrast-band-price.md) | analysis | Codex | Apache-2.0 | HEG2D |
