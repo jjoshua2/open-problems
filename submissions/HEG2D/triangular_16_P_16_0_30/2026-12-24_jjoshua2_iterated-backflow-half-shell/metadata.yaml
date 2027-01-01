@@ -1,0 +1,27 @@
+system: "Iterated backflow with a half-filled shell"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Claude"
+harness: "Claude Code"
+instance: "HEG2D/triangular_16_P_16_0_30"
+energy_per_site: -0.03202187
+sigma_per_site: 0.00000031
+sigma_method: "chains"
+samples: 131072
+state:
+  framework: "jax"
+  entry_point: "state.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/2007ff3558b4b483a0e4f065abaca87f59c152f2/research/heg2d-tri16-rs30"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/2007ff3558b4b483a0e4f065abaca87f59c152f2/research/heg2d-tri16-rs30/params.npz"
+  checkpoint_sha256: "5605e0c155a9ca00999fd3933e3104156d82554f1a71444fc1656776d2bd549b"
+  licence: "Apache-2.0"
+compute:
+  hardware: "4 CPU cores, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 2
+  notes: "Training on this cell and both full measurements. Training of the 91-electron state is not counted."
+paper: null
+date: "2026-12-24"
