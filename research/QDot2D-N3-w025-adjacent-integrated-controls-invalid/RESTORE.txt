@@ -1,1 +1,1 @@
-Exact byte concatenation and restore; all three manifests pass, restored tree identical. Generic PASS complete; actual metadata source pin exit1 and no target/bridge.
+Public concatenation and restore exact; all PUBLIC hashes pass, private traceback prefix alone redacted.
