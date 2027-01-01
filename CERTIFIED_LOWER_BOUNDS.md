@@ -10034,3 +10034,30 @@ Exact independent finite spectral interval, [complete proof and independent revi
 | HEG2D/triangular_16_P_16_0_30 | -34476651/1000000000 Ha/e | -34476651/62500000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, free to trial50-158113 |
 | HEG2D/triangular_91_P_91_0_30 | -17235891/500000000 Ha/e | -1568466081/500000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, free to trial50-163 |
 | HEG2D/triangular_91_P_91_0_40 | -5212573/200000000 Ha/e | -474344143/200000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, trial50-163 to trial50-158113 |
+
+
+## Shastry–Sutherland finite star–triangle retrospective transfer (January 1 2027 UTC)
+
+[Independent exact full operator proof](research/certified-Shastry19-finite-star-triangle-transfer/RESULT.md). For the same literal Spin114 finite graph rows g=J/Jd≥1/2, exact triangle and NN star incidences prove physical lower −3g/4 Jd/site with raw Pauli total −3gN. Nineteen strict gains; preexisting g=.5 equality retained, no new row for it. No constrained spin, thermodynamic or phase claim.
+
+| Instance | Certified physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| ShastrySutherland/square-tilted_32_P_J0.677244_Jd1 | -507933/1000000 Jd/site | -1015866/15625 | SS19-STAR-TRIANGLE | ready; exact literal finite graph full-space transfer, independently checked |
+| ShastrySutherland/square-tilted_32_P_J0.677246_Jd1 | -1015869/2000000 Jd/site | -1015869/15625 | SS19-STAR-TRIANGLE | ready; exact literal finite graph full-space transfer, independently checked |
+| ShastrySutherland/square-tilted_32_P_J0.677248_Jd1 | -15873/31250 Jd/site | -1015872/15625 | SS19-STAR-TRIANGLE | ready; exact literal finite graph full-space transfer, independently checked |
+| ShastrySutherland/square-tilted_32_P_J0.67724_Jd1 | -50793/100000 Jd/site | -203172/3125 | SS19-STAR-TRIANGLE | ready; exact literal finite graph full-space transfer, independently checked |
+| ShastrySutherland/square-tilted_32_P_J0.6772_Jd1 | -5079/10000 Jd/site | -40632/625 | SS19-STAR-TRIANGLE | ready; exact literal finite graph full-space transfer, independently checked |
+| ShastrySutherland/square-tilted_32_P_J0.6773_Jd1 | -20319/40000 Jd/site | -40638/625 | SS19-STAR-TRIANGLE | ready; exact literal finite graph full-space transfer, independently checked |
+| ShastrySutherland/square-tilted_32_P_J0.6775_Jd1 | -813/1600 Jd/site | -1626/25 | SS19-STAR-TRIANGLE | ready; exact literal finite graph full-space transfer, independently checked |
+| ShastrySutherland/square-tilted_32_P_J0.6778_Jd1 | -10167/20000 Jd/site | -40668/625 | SS19-STAR-TRIANGLE | ready; exact literal finite graph full-space transfer, independently checked |
+| ShastrySutherland/square-tilted_32_P_J0.677_Jd1 | -2031/4000 Jd/site | -8124/125 | SS19-STAR-TRIANGLE | ready; exact literal finite graph full-space transfer, independently checked |
+| ShastrySutherland/square-tilted_32_P_J0.68_Jd1 | -51/100 Jd/site | -1632/25 | SS19-STAR-TRIANGLE | ready; exact literal finite graph full-space transfer, independently checked |
+| ShastrySutherland/square-tilted_32_P_J0.7_Jd1 | -21/40 Jd/site | -336/5 | SS19-STAR-TRIANGLE | ready; exact literal finite graph full-space transfer, independently checked |
+| ShastrySutherland/square_16_P_J0.7_Jd1 | -21/40 Jd/site | -168/5 | SS19-STAR-TRIANGLE | ready; exact literal finite graph full-space transfer, independently checked |
+| ShastrySutherland/square_36_P_J0.66697792_Jd1 | -3126459/6250000 Jd/site | -28138131/390625 | SS19-STAR-TRIANGLE | ready; exact literal finite graph full-space transfer, independently checked |
+| ShastrySutherland/square_36_P_J0.67441_Jd1 | -202323/400000 Jd/site | -1820907/25000 | SS19-STAR-TRIANGLE | ready; exact literal finite graph full-space transfer, independently checked |
+| ShastrySutherland/square_36_P_J0.675_Jd1 | -81/160 Jd/site | -729/10 | SS19-STAR-TRIANGLE | ready; exact literal finite graph full-space transfer, independently checked |
+| ShastrySutherland/square_36_P_J0.68_Jd1 | -51/100 Jd/site | -1836/25 | SS19-STAR-TRIANGLE | ready; exact literal finite graph full-space transfer, independently checked |
+| ShastrySutherland/square_36_P_J0.7_Jd1 | -21/40 Jd/site | -378/5 | SS19-STAR-TRIANGLE | ready; exact literal finite graph full-space transfer, independently checked |
+| ShastrySutherland/square_36_P_J0.85_Jd1 | -51/80 Jd/site | -459/5 | SS19-STAR-TRIANGLE | ready; exact literal finite graph full-space transfer, independently checked |
+| ShastrySutherland/square_36_P_J0.8_Jd1 | -3/5 Jd/site | -432/5 | SS19-STAR-TRIANGLE | ready; exact literal finite graph full-space transfer, independently checked |
