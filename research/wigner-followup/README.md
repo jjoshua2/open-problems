@@ -16,6 +16,8 @@ The first two reviews used separate fresh-context AI reviewers against [ba4097d5
 
 **Subsequent independent proof:** the [positive-Hessian tensor envelope](POSITIVE-HESSIAN.md) strengthens the conditional asymptotic lower coefficient to >0.442 Ha/e multiplying $r_s^{-3/2}$ (factor $\\sqrt{2}$ over the scalar-force coefficient). Its sufficient finite onset is far too conservative for current benchmark cells; it does not cause the separate 55 finite gains. [Independent registry audit](finite/REGISTRY-AUDIT.md) confirms exactly the 55 endpoint changes across all 1,868 active entries.
 
+The [independently reviewed aggregate negative-curvature inequality](AGGREGATE-ANISOTROPY.md) offers an explicit finite-onset expression without the local-defect counting constant. Its coarse asymptotic limit is weaker (about 0.384); finite competitiveness is not established.
+
 ## Reading the limits
 
 For $\ell=\sqrt\pi r_s$ and density-one coordinates let $D$ be the classical energy excess per particle over the triangular array. In a compatible box the ground state has $\mathbb E D\le9/\sqrt{r_s}$. The expected deficit of the weakest of six jointly oriented sample peaks in a tagged square of half-width $R$ is at most $C R^2\mathbb E D$. Thus $R=o(r_s^{1/4})$ can grow. The whole-box statement requires bounded shape and $N\mathbb E D\to0$, for example compatible ground states with $N=o(\sqrt{r_s})$. For growing squares use the extra $C/\sqrt N$ error in the window condition. The result permits a different orientation for each sample. A smooth displacement construction shows that excess on the scale of the first correction can coexist with vanishing whole-cell peaks in much larger boxes. Fixed-density thermodynamic ground-state crystallization remains open here.
