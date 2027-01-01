@@ -78,7 +78,7 @@ Use [AGENTS.md](AGENTS.md) as the shared instructions. Put this **one prompt** i
 
 **Certified lower bounds:** [submission-ready exact lower-bound registry](CERTIFIED_LOWER_BOUNDS.md) contains every verified certificate, including superseded versions and links to immutable proof code. Update it whenever a new lower bound passes independent checks.
 
-**Certified finite variational uppers:** [restricted CI and exact variational upper register](CERTIFIED_FINITE_VARIATIONAL_UPPERS.md) records independently verified finite upper bounds, explicitly distinct from exact ground energies and leaderboard acceptance.
+**Certified finite variational uppers:** [restricted CI and exact variational upper register](CERTIFIED_FINITE_VARIATIONAL_UPPERS.md) records independently verified finite upper bounds, explicitly distinct from exact ground energies and leaderboard acceptance. For the reusable proof workflow and agent handoff, see [How to prove rigorous variational upper bounds](CERTIFY_UPPER_BOUNDS.md). For canonical per-instance coverage and the open/full-catalogue distinction, see [the catalogue coverage snapshot](research/full-catalogue-coverage-20270101/README.md).
 
 **Certified physical states:** [physical-state and phase-constraint register, volume I](CERTIFIED_PHYSICAL_STATE_RESULTS.md) and [volume II](CERTIFIED_PHYSICAL_STATE_RESULTS_II.md) record independently verified order/sector conclusions, with scoped finite and thermodynamic proofs separate from energy records.
 
