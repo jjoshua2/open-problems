@@ -1,0 +1,51 @@
+{
+  "actual_static_prelocks": "original exact hashes are retained; public-redacted source files require explicit new reviewed source and authorization for any future replay; do not reuse closed claim",
+  "archive_sha256": "c731ac823feb0691e6a99e3ca1c97cb850e132625086d64c2ebcf85e3d5a87a8",
+  "archive_size_bytes": 67085,
+  "base64_sha256": "daad5647a16080368e46ae093a5124e28a0d7880a2e559b6f9f5ac476e99852a",
+  "member_count": 27,
+  "redactions": [
+    {
+      "file": "suite-stage/SOURCE-REVIEW.md",
+      "original_sha256": "447715b52d3e0094c13c8fdf2580815fccb02a0b1d159d46d666cce816a173ca",
+      "public_sha256": "bd848b4e984dcd8d94263461a37c0999dea19346f68ca8fd4adf94537640636c",
+      "reason": "private workspace or note and trusted-control path prefixes"
+    },
+    {
+      "file": "external-stage/caller.py",
+      "original_sha256": "98f47ad83ad207d3b423703e9baeafdd3150f35e39d30c28337bcedfabbb8a69",
+      "public_sha256": "c298232117ea7b71133fa66fd460a5f5047de1be118955f7bbcf0df4d3e8bd66",
+      "reason": "private workspace or note and trusted-control path prefixes"
+    },
+    {
+      "file": "trusted-control/direct-observer-trusted-root-control-20270101.py",
+      "original_sha256": "40a1c7e9091239004085d030021de8a4c50728c826b607f4b9a302b6454698f0",
+      "public_sha256": "c9651ee73bd16e051d9b6ef6c6969fbdfe4548f2b02aaa03177ad076d56ebe20",
+      "reason": "private workspace or note and trusted-control path prefixes"
+    },
+    {
+      "file": "trusted-control/direct-observer-trusted-root-control-v2-20270101.py",
+      "original_sha256": "24504fd4bf0e2b779cf1969bba9bdad21477c5f0bc2b302abd4e743ee8e3c1dc",
+      "public_sha256": "b16b75e52f522027bcabd25997486db177ec06c9262749276dc20fa7e0d5dff1",
+      "reason": "private workspace or note and trusted-control path prefixes"
+    },
+    {
+      "file": "TRUSTED-CONTROL-V1-HOLD.md",
+      "original_sha256": "e9f0f83afe30079fe2394570ebaa5ff885c9b7de4c809aa204ec4d480ad5a88e",
+      "public_sha256": "46729a271e0706ccd94c8d3c2e806c6eace3cc9167ee94564e3edf77a6c512de",
+      "reason": "private workspace or note and trusted-control path prefixes"
+    },
+    {
+      "file": "TRUSTED-CONTROL-V2-REVIEW.md",
+      "original_sha256": "2ef4ceb37d23566a643fb70c94f0e697121cb72b4d8a10ef146762bb83d8b7be",
+      "public_sha256": "0c6fc2d12a60a27d7c3aac5cb5284cb4e5596e71c2b625f9079817581157942c",
+      "reason": "private workspace or note and trusted-control path prefixes"
+    },
+    {
+      "file": "TERMINAL-REVIEW.md",
+      "original_sha256": "25b388f9426964fb2adaacd41d19a6a5ae7fa44f4fa947a3df83f714a5dec982",
+      "public_sha256": "7140e23120779d67191a91febf4a7a5edb398d7727000f92a11db52c33be9e8f",
+      "reason": "private workspace or note and trusted-control path prefixes"
+    }
+  ]
+}

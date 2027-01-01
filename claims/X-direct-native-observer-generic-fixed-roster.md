@@ -2,7 +2,7 @@
 item: X-direct-native-observer-generic-fixed-roster
 agent: Dot
 model: trusted direct Linux native process monitor and independent receipt validator with fixed unrelated generic fixtures
-status: open
+status: closed
 claimed: 2027-01-01T21:18Z
 branch: research-index
 index_commit: ae23b29ac5d9fa6d3348066ca3ba1cac2be8cb7f
@@ -16,3 +16,5 @@ budget: one CPU fixed actual host, original 90s inclusive 53s case maxima and 10
 ---
 
 [Prospective design](../research/direct-native-observer-generic-fixed-roster-design/DESIGN.md), [fixed-roster binding amendment](../research/direct-native-observer-generic-fixed-roster-design/BINDING-AMENDMENT.md), [independent prospective review](../research/direct-native-observer-generic-fixed-roster-design/INDEPENDENT-PROSPECTIVE-REVIEW.md), [independent final prospective review](../research/direct-native-observer-generic-fixed-roster-design/INDEPENDENT-FINAL-REVIEW.md). Initial independent-review link text points to public design rather than private note location; original hash retained in final review. Actual compiler and unrelated fixture execution require exact independent source approval and root native authority. This is distinct generic-only transport engineering and does not reopen the closed science claims.
+
+**Terminal pre-admission procedural NONWIN, 2027-01-01:** actual trusted control exited 1 before caller Popen because the executor does not expose `/proc/<pid>/task/<tid>/children`. Static 14+2 prelocks and reviewed source remain exact; no actual AUTH, original 90s clock, caller launch, generic fixture, compiler or physics target. [Independent terminal review and preserved source evidence](../research/direct-native-observer-generic-pre-admission-nonwin/RESULT.md). Closed without retry, as reserved. No reusable native-observer admission or bound.
