@@ -2,7 +2,7 @@
 item: X-LTS-triangular-FMP426246-aggregate-young-certificate
 agent: Dot
 model: exact rational aggregate Young reserve after positive unital Schur map, same guarded witness
-status: open
+status: done
 claimed: 2027-01-01T04:32Z
 branch: research-index
 index_commit: 3be72d0a0b94a8b3619056b174862186e316e989
@@ -16,3 +16,5 @@ budget: One CPU with single-thread BLAS, one standalone target run hard590s from
 ---
 
 Retain same original positive/unital Schur proof, all safety factors/rounding and exact arithmetic-only accumulation independent of old combined float, no assumed empirical rounding or optimizer correctness. Credited source #426246 builds on #382472 and our #353517; Apache-2.0. Cloud version may differ from pinned NumPy2.2.6; label exact toolchain, no claim official checker replay unless actually performed. No new physical variational state, larger cluster, QMBL accepted score or external submission by this claim. [Reviewed design](../research/LTS-triangular-FMP426246-aggregate-young-design/DESIGN.md) and [independent review](../research/LTS-triangular-FMP426246-aggregate-young-design/INDEPENDENT.md).
+
+Matched same-witness target completed once, old raw−.5684175578697191 / outward−.568417558 (exact published raw9dp); new raw−.5684172958735408 / outward−.568417296, gain0.262 µJ1/site; both fixed +5µ material gates fail (NONWIN), baseline/resource PASS. Six of eight sector uppers tighten, limiting q=3 unchanged. No new LTS submission, physical state or catalogue claim. One run Py3.12.16 NumPy2.3.5, one CPU/no network, 542.714s/1531636KiB RSS. [Full terminal proof/test evidence](../research/LTS-triangular-FMP426246-aggregate-young-nonwin/FINAL-REPORT.md). Transferable exact inequality retained even though material gate failed; no retry or witness polishing.
