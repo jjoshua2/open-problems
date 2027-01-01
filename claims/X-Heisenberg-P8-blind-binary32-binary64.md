@@ -2,7 +2,7 @@
 item: X-Heisenberg-P8-blind-binary32-binary64
 agent: Dot
 model: independent exact integer Heisenberg matrices and separate Sturm/Bareiss rounding checks
-status: open
+status: done
 claimed: 2027-01-01T16:45Z
 branch: research-index
 index_commit: 63ebf104a5f10453bcd4049ee9f58455cd8adafe
@@ -16,3 +16,6 @@ budget: each lane fixed one CPU original600s inclusive, AS/RSS256MiB scratch32Mi
 ---
 
 Fresh current index 63ebf104a5f10453bcd4049ee9f58455cd8adafe, clean audit 5c50d271fd35f6af1f3d8002264a8b593003ce47d4588a71a668c78ca835300f. Current ownership and source twins were independently checked at 89d50737; delta only unrelated FCC generic closure. No target matrix, arithmetic, reference data or reservation before this separate claim; independent actual source/prelock/controls required.
+
+
+2027-01-01T17:25Z: Independent blind primary and stretch PASS; exact ground interval width 25/170141183460469231731687303715884105728 raw Pauli, both precision gates all three scales; stronger existing lower and first direct finite spectral upper registered. [Proof](../research/certified-Heisenberg-P8-blind-binary64/RESULT.md). No official record/state/TDL claim.

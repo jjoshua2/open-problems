@@ -9963,3 +9963,12 @@ Actual literal ordinary triangular periodic L8×8 J2/J1=1/8. Previously left at 
 | ShastrySutherland/square_36_P_J0.7_Jd1 | -23/40 J/site | -414/5 | SPIN118-LOCAL-COVER | ready; independently exact literal finite graph and positive local-cover lower |
 | ShastrySutherland/square_36_P_J0.85_Jd1 | -29/40 J/site | -522/5 | SPIN118-LOCAL-COVER | ready; independently exact literal finite graph and positive local-cover lower |
 | ShastrySutherland/square_36_P_J0.8_Jd1 | -27/40 J/site | -486/5 | SPIN118-LOCAL-COVER | ready; independently exact literal finite graph and positive local-cover lower |
+
+
+## January 1 2027 — blind eight-site periodic Heisenberg strict binary32 and binary64 ground energy
+
+Exact independent finite spectral interval, [complete proof and independent review](research/certified-Heisenberg-P8-blind-binary64/RESULT.md). No new distinct instance (1,868 active); stronger existing lower. Physical per site is Pauli total /32.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Heisenberg/chain_8_P | -155300338380322489069560485309300298325/340282366920938463463374607431768211456 J/site | -155300338380322489069560485309300298325/10633823966279326983230456482242756608 | P8-BLIND-FP64 | ready; independent exact strict ground interval, FP32 and FP64 all three scales; [proof](research/certified-Heisenberg-P8-blind-binary64/RESULT.md) |

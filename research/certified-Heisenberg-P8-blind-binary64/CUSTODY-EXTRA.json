@@ -1,0 +1,55 @@
+{
+  "model": {
+    "boundary": "P",
+    "instance_id": "Heisenberg/chain_8_P",
+    "lattice": "chain",
+    "model": "Heisenberg",
+    "n_sites": 8,
+    "params": {}
+  },
+  "phase_begin_ns": {
+    "GENERIC": 1798823792016570697,
+    "ISOLATE": 1798824014958530607,
+    "MATRIX": 1798823948831301579,
+    "VERIFY": 1798824102048086445
+  },
+  "phase_order_pass": true,
+  "source_receipts": {
+    "ED": {
+      "bytes": 7610,
+      "git": "24b2c8a51b2eb9643411d9bf6b49b4cdbf50119e",
+      "sha256": "fb55a133dfc6e849c5664070228f22a586e883abc63c7cc0a637cd5c5b422bb3"
+    },
+    "OFFICIAL": {
+      "bytes": 10323,
+      "git": "363b7048c2b0d0055dcfa624b333700f0f24d344",
+      "sha256": "d849bbed7ad864359f5a0731042815e0d2dea248625c644446d1d2d963178fb9"
+    },
+    "RULES": {
+      "bytes": 88330,
+      "git": "205e4f47964f390648b219da118705504f92b896",
+      "sha256": "e12e47ac39525872a3b066e90a8c4ad82f7939fa4b585019321c629b9b47d5ac"
+    },
+    "VARBENCH": {
+      "bytes": 1546,
+      "git": "c1d068f8bb8c9a32d8db116866b77f93ae356f1d",
+      "sha256": "aca652ddf56420491618a353d95dcf9c1eebf0fe61a14ab187e541a8c2addf20"
+    }
+  },
+  "stage_input_identical_all14": {
+    "ADDENDUM.md": "d6973ae5dbf536c0ff703bc5815fc4b2eba2690a1f35e931576c436a45a25d0b",
+    "CLAIM.md": "4e4bb0ed43102b13bb87ec5810780967edd5c9b3422f4685c3ce4c089d5cccdf",
+    "DESIGN.md": "df4beddfb015133c9e30be4b2a3c30aae4c5ebb5ba99395467d80abc5ce2cc0e",
+    "ED-main.py": "fb55a133dfc6e849c5664070228f22a586e883abc63c7cc0a637cd5c5b422bb3",
+    "ED-pin.py": "fb55a133dfc6e849c5664070228f22a586e883abc63c7cc0a637cd5c5b422bb3",
+    "OFFICIAL-main.json": "d849bbed7ad864359f5a0731042815e0d2dea248625c644446d1d2d963178fb9",
+    "OFFICIAL-pin.json": "d849bbed7ad864359f5a0731042815e0d2dea248625c644446d1d2d963178fb9",
+    "OWNERSHIP.json": "2ce3eb7726adc680eccab9cf30c45854df7cb1fc2a7fc30fdbd291553c211e84",
+    "POSTCLAIM-AUDIT.json": "8122716a6ee460d73c53cff7d82d865eea8f952c9e14f3786859932f35c78f03",
+    "REVIEW.md": "a78587c5d315648669ad05d9bc33ce952cff81cbf511451066909940c378c967",
+    "RULES-main.md": "e12e47ac39525872a3b066e90a8c4ad82f7939fa4b585019321c629b9b47d5ac",
+    "RULES-pin.md": "e12e47ac39525872a3b066e90a8c4ad82f7939fa4b585019321c629b9b47d5ac",
+    "VARBENCH-main.md": "aca652ddf56420491618a353d95dcf9c1eebf0fe61a14ab187e541a8c2addf20",
+    "VARBENCH-pin.md": "aca652ddf56420491618a353d95dcf9c1eebf0fe61a14ab187e541a8c2addf20"
+  }
+}

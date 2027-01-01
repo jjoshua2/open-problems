@@ -3774,3 +3774,12 @@ This is a metadata-only migration of earlier proof results, not new numerical wo
 | Instance | Physical upper | Storage total upper | Certificate | Comparator | Proof |
 |---|---:|---:|---|---|---|
 | Hubbard/chain_4_O_2_4 | -1439540350932641660722213735/2948147983730253237963821248 | -1439540350932641660722213735/737036995932563309490955312 | Exact normalized integer Rayleigh witness, balanced subspace embedded in full fixed four-particle space, total t. | Strict full finite lower -35184737937568733/18014398509481984 total t, binary64 cell unique; width <2^-56 t. | [Proof](research/certified-Hubbard-O4-U4-binary64/RESULT.md) |
+
+
+## January 1 2027 — eight-site periodic Heisenberg blind binary64 exact spectral upper
+
+First direct rigorous finite spectral upper here, not a separate explicit trial wavefunction; independently verified full finite ground energy interval with strict lower/upper.
+
+| Instance | Physical upper (J/site) | Storage total upper | Certificate | Comparator | Proof |
+|---|---:|---:|---|---|---|
+| Heisenberg/chain_8_P | -2484805414085159825112967764948804773175/5444517870735015415413993718908291383296 | -2484805414085159825112967764948804773175/170141183460469231731687303715884105728 | Exact signed fraction-free leading minors: upper shift has a strictly negative eigenvalue, certified by negative final leading minor, full M=0 ground by SU(2). | New lower -155300338380322489069560485309300298325/10633823966279326983230456482242756608; unique FP32 and FP64 each of three scales. | [Proof](research/certified-Heisenberg-P8-blind-binary64/RESULT.md) |
