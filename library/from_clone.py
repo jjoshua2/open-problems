@@ -48,15 +48,15 @@ def main(clone, out, date):
             if (r["instance_id"], team) not in seen:
                 entries.append(dict(instance_id=r["instance_id"], team=team, live=True, energy_per_site=None, sigma_per_site=None))
     mine = [e for e in entries if e["team"] == "jjoshua2" and e["energy_per_site"] is not None]
-    old = {r["instance_id"]: r for r in csv.DictReader(OFFICIAL.open(newline=""))} if OFFICIAL.exists() else {}
+    old = {r["entry"]: r for r in csv.DictReader(OFFICIAL.open(newline=""))} if OFFICIAL.exists() else {}
     with OFFICIAL.open("w", newline="") as f:
         w = csv.writer(f, lineterminator="\n")
         w.writerow(COLS)
-        for e in sorted(mine, key=lambda e: e["instance_id"]):
+        for e in sorted(mine, key=lambda e: (e["instance_id"], e["entry"])):
             t = e["target_at_measurement"] or {}
-            w.writerow([e["instance_id"], old.get(e["instance_id"], {}).get("pr", ""), e["energy_per_site"], e["sigma_per_site"],
+            w.writerow([e["instance_id"], old.get(e["entry"], {}).get("pr", ""), e["energy_per_site"], e["sigma_per_site"],
                         t.get("energy_per_site"), t.get("sigma_per_site"), "yes" if e["new_record"] else "", e["measured"], e["entry"]])
-            if not old.get(e["instance_id"], {}).get("pr"):
+            if not old.get(e["entry"], {}).get("pr"):
                 print("fill in the pull request in data/official.csv:", e["instance_id"])
     Path(out).write_text(json.dumps(dict(targets=list(targets.values()), entries=entries, built=date)))
     print(len(targets), "open problems,", len(entries), "entries")

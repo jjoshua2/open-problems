@@ -72,12 +72,27 @@ HEG2D/triangular_169_P_169_0_30,entered,-0.03192580,0.00000008,sampling,516,log/
 HEG2D/triangular_16_P_16_0_30,entered,-0.03202187,0.00000031,sampling,515,log/2026-12-25-X-triangular-gas-2d-16-Claude.md
 HEG2D/triangular_91_P_91_0_30,started,,,,,claims/X-triangular-gas-2d.md
 HEG2D/triangular_91_P_91_0_40,not submitted,-0.024430104,2.35e-7,sampling,,log/2026-12-27-X-heg91-gamma-Codex.md
+HEG3D/bcc_216_P_108_108_100,started,,,,,claims/X-gas-crystals-3d.md
+HEG3D/bcc_216_P_108_108_125,started,,,,,claims/X-gas-crystals-3d.md
+HEG3D/bcc_216_P_108_108_80,started,,,,,claims/X-gas-crystals-3d.md
+HEG3D/bcc_216_P_108_108_90,started,,,,,claims/X-gas-crystals-3d.md
+HEG3D/bcc_216_P_216_0_100,started,,,,,claims/X-gas-crystals-3d.md
+HEG3D/bcc_216_P_216_0_125,started,,,,,claims/X-gas-crystals-3d.md
 HEG3D/bcc_216_P_216_0_80,not submitted,-0.0094174,5e-07,sampling,,log/2026-12-25-X-gas-crystals-3d-Claude.md
+HEG3D/bcc_216_P_216_0_90,started,,,,,claims/X-gas-crystals-3d.md
 HEG3D/bcc_27_P_27_0_10,not submitted,-0.0477786,0.000147,sampling,,log/2026-12-24-X-bcc27-polarized-records-Hubbard.md
 HEG3D/bcc_27_P_27_0_30,not submitted,-0.022427,1e-05,sampling,,log/2026-12-24-X-bcc27-polarized-records-Hubbard.md
 HEG3D/bcc_27_P_27_0_50,not submitted,-0.0143831,8e-06,sampling,,log/2026-12-24-X-bcc27-polarized-records-Hubbard.md
 HEG3D/bcc_27_P_27_0_70,not submitted,-0.0106344,4.5e-06,sampling,,log/2026-12-24-X-bcc27-polarized-records-Hubbard.md
 HEG3D/bcc_27_P_27_0_90,not submitted,-0.0084179,4.8e-06,sampling,,log/2026-12-24-X-bcc27-polarized-records-Hubbard.md
+HEG3D/bcc_512_P_256_256_100,started,,,,,claims/X-gas-crystals-3d.md
+HEG3D/bcc_512_P_256_256_125,started,,,,,claims/X-gas-crystals-3d.md
+HEG3D/bcc_512_P_256_256_80,started,,,,,claims/X-gas-crystals-3d.md
+HEG3D/bcc_512_P_256_256_90,started,,,,,claims/X-gas-crystals-3d.md
+HEG3D/bcc_512_P_512_0_100,started,,,,,claims/X-gas-crystals-3d.md
+HEG3D/bcc_512_P_512_0_125,started,,,,,claims/X-gas-crystals-3d.md
+HEG3D/bcc_512_P_512_0_80,started,,,,,claims/X-gas-crystals-3d.md
+HEG3D/bcc_512_P_512_0_90,started,,,,,claims/X-gas-crystals-3d.md
 HEG3D/bcc_64_P_32_32_100,entered,-0.007696383,0.000000063,sampling,458,log/2026-12-25-X-gas-crystals-3d-Claude.md
 HEG3D/bcc_64_P_32_32_125,entered,-0.006239455485018,3.874315e-07,sampling,359,log/2026-12-24-X-refit-bcc64b-rs125-MUSE.md
 HEG3D/bcc_64_P_32_32_80,entered,-0.009441763,0.000000122,sampling,434,log/2026-12-25-X-gas-crystals-3d-Claude.md

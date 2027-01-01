@@ -23,10 +23,11 @@
 <path d="M850 94L850 436" stroke="#303030" stroke-width="1"/>
 <text x="850" y="454" font-size="12" fill="#9c9c9c" text-anchor="middle" font-weight="400">250</text>
 <text x="16" y="113" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">26 electrons, 2D</text>
-<rect x="190" y="101" width="201.28" height="16" rx="0" fill="#338ced"/>
-<rect x="393.28" y="101" width="182.8" height="16" rx="0" fill="#5c5c5c"/>
-<path d="M578.08 101h170.24a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-170.24z" fill="#e76624"/>
-<text x="759.32" y="113" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">213</text>
+<rect x="190" y="101" width="203.92" height="16" rx="0" fill="#338ced"/>
+<rect x="395.92" y="101" width="185.44" height="16" rx="0" fill="#5c5c5c"/>
+<rect x="583.36" y="101" width="0.64" height="16" rx="0" fill="#c39af4"/>
+<path d="M586 101h178.16a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-178.16z" fill="#e76624"/>
+<text x="775.16" y="113" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">219</text>
 <text x="16" y="137" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">74 electrons, 2D</text>
 <rect x="190" y="125" width="79.84" height="16" rx="0" fill="#338ced"/>
 <rect x="271.84" y="125" width="58.72" height="16" rx="0" fill="#5c5c5c"/>
@@ -34,67 +35,68 @@
 <path d="M335.2 125h96.32a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-96.32z" fill="#e76624"/>
 <text x="442.52" y="137" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">93</text>
 <text x="16" y="161" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">114 electrons, 2D</text>
-<rect x="190" y="149" width="90.4" height="16" rx="0" fill="#338ced"/>
-<rect x="282.4" y="149" width="61.36" height="16" rx="0" fill="#5c5c5c"/>
-<rect x="345.76" y="149" width="0.64" height="16" rx="0" fill="#c39af4"/>
-<path d="M348.4 149h67.28a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-67.28z" fill="#e76624"/>
-<text x="426.68" y="161" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">87</text>
+<rect x="190" y="149" width="93.04" height="16" rx="0" fill="#338ced"/>
+<rect x="285.04" y="149" width="61.36" height="16" rx="0" fill="#5c5c5c"/>
+<rect x="348.4" y="149" width="0.64" height="16" rx="0" fill="#c39af4"/>
+<path d="M351.04 149h67.28a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-67.28z" fill="#e76624"/>
+<text x="429.32" y="161" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">88</text>
 <text x="16" y="185" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">14 electrons, 3D</text>
-<rect x="190" y="173" width="82.48" height="16" rx="0" fill="#338ced"/>
-<rect x="274.48" y="173" width="71.92" height="16" rx="0" fill="#5c5c5c"/>
-<path d="M348.4 173h46.16a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-46.16z" fill="#e76624"/>
-<text x="405.56" y="185" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">79</text>
+<rect x="190" y="173" width="93.04" height="16" rx="0" fill="#338ced"/>
+<rect x="285.04" y="173" width="74.56" height="16" rx="0" fill="#5c5c5c"/>
+<path d="M361.6 173h48.8a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-48.8z" fill="#e76624"/>
+<text x="421.4" y="185" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">85</text>
 <text x="16" y="209" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">37 electrons, 2D</text>
-<rect x="190" y="197" width="56.08" height="16" rx="0" fill="#338ced"/>
-<rect x="248.08" y="197" width="56.08" height="16" rx="0" fill="#5c5c5c"/>
-<rect x="306.16" y="197" width="0.64" height="16" rx="0" fill="#c39af4"/>
-<path d="M308.8 197h54.08a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-54.08z" fill="#e76624"/>
-<text x="373.88" y="209" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">67</text>
-<text x="16" y="233" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">54 electrons, 3D</text>
-<rect x="190" y="221" width="61.36" height="16" rx="0" fill="#338ced"/>
-<rect x="253.36" y="221" width="50.8" height="16" rx="0" fill="#5c5c5c"/>
-<path d="M306.16 221h54.08a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-54.08z" fill="#e76624"/>
-<text x="371.24" y="233" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">66</text>
-<text x="16" y="257" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">42 electrons, 2D</text>
+<rect x="190" y="197" width="58.72" height="16" rx="0" fill="#338ced"/>
+<rect x="250.72" y="197" width="56.08" height="16" rx="0" fill="#5c5c5c"/>
+<rect x="308.8" y="197" width="3.28" height="16" rx="0" fill="#c39af4"/>
+<path d="M314.08 197h59.36a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-59.36z" fill="#e76624"/>
+<text x="384.44" y="209" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">71</text>
+<text x="16" y="233" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">42 electrons, 2D</text>
+<rect x="190" y="221" width="77.2" height="16" rx="0" fill="#338ced"/>
+<rect x="269.2" y="221" width="50.8" height="16" rx="0" fill="#5c5c5c"/>
+<rect x="322" y="221" width="0.64" height="16" rx="0" fill="#c39af4"/>
+<path d="M324.64 221h43.52a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-43.52z" fill="#e76624"/>
+<text x="379.16" y="233" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">69</text>
+<text x="16" y="257" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">21 electrons, 2D</text>
 <rect x="190" y="245" width="69.28" height="16" rx="0" fill="#338ced"/>
-<rect x="261.28" y="245" width="50.8" height="16" rx="0" fill="#5c5c5c"/>
-<rect x="314.08" y="245" width="0.64" height="16" rx="0" fill="#c39af4"/>
-<path d="M316.72 245h40.88a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-40.88z" fill="#e76624"/>
-<text x="368.6" y="257" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">65</text>
-<text x="16" y="281" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">21 electrons, 2D</text>
-<rect x="190" y="269" width="58.72" height="16" rx="0" fill="#338ced"/>
-<rect x="250.72" y="269" width="61.36" height="16" rx="0" fill="#5c5c5c"/>
-<path d="M314.08 269h40.88a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-40.88z" fill="#e76624"/>
-<text x="365.96" y="281" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">64</text>
+<rect x="261.28" y="245" width="64" height="16" rx="0" fill="#5c5c5c"/>
+<path d="M327.28 245h40.88a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-40.88z" fill="#e76624"/>
+<text x="379.16" y="257" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">69</text>
+<text x="16" y="281" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">54 electrons, 3D</text>
+<rect x="190" y="269" width="64" height="16" rx="0" fill="#338ced"/>
+<rect x="256" y="269" width="53.44" height="16" rx="0" fill="#5c5c5c"/>
+<path d="M311.44 269h56.72a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-56.72z" fill="#e76624"/>
+<text x="379.16" y="281" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">69</text>
 <text x="16" y="305" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">64 electrons, 2D</text>
-<rect x="190" y="293" width="27.04" height="16" rx="0" fill="#338ced"/>
-<rect x="219.04" y="293" width="64" height="16" rx="0" fill="#5c5c5c"/>
-<path d="M285.04 293h32.96a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-32.96z" fill="#e76624"/>
-<text x="329" y="305" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">50</text>
+<rect x="190" y="293" width="34.96" height="16" rx="0" fill="#338ced"/>
+<rect x="226.96" y="293" width="71.92" height="16" rx="0" fill="#5c5c5c"/>
+<path d="M300.88 293h32.96a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-32.96z" fill="#e76624"/>
+<text x="344.84" y="305" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">56</text>
 <text x="16" y="329" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">58 electrons, 2D</text>
-<rect x="190" y="317" width="40.24" height="16" rx="0" fill="#338ced"/>
-<rect x="232.24" y="317" width="19.12" height="16" rx="0" fill="#5c5c5c"/>
-<path d="M253.36 317h17.12a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-17.12z" fill="#e76624"/>
-<text x="281.48" y="329" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">32</text>
-<text x="16" y="353" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">113 electrons, 2D</text>
-<rect x="190" y="341" width="21.76" height="16" rx="0" fill="#338ced"/>
-<rect x="213.76" y="341" width="19.12" height="16" rx="0" fill="#5c5c5c"/>
-<rect x="234.88" y="341" width="5.92" height="16" rx="0" fill="#c39af4"/>
-<path d="M242.8 341h9.2a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-9.2z" fill="#e76624"/>
-<text x="263" y="353" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">25</text>
-<text x="16" y="377" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">128 electrons, 2D</text>
-<rect x="190" y="365" width="21.76" height="16" rx="0" fill="#338ced"/>
-<rect x="213.76" y="365" width="16.48" height="16" rx="0" fill="#5c5c5c"/>
-<path d="M232.24 365h11.84a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-11.84z" fill="#e76624"/>
-<text x="255.08" y="377" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">22</text>
-<text x="16" y="401" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">50 electrons, 2D</text>
-<rect x="190" y="389" width="19.12" height="16" rx="0" fill="#338ced"/>
-<rect x="211.12" y="389" width="13.84" height="16" rx="0" fill="#5c5c5c"/>
-<path d="M226.96 389h17.12a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-17.12z" fill="#e76624"/>
-<text x="255.08" y="401" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">22</text>
+<rect x="190" y="317" width="45.52" height="16" rx="0" fill="#338ced"/>
+<rect x="237.52" y="317" width="19.12" height="16" rx="0" fill="#5c5c5c"/>
+<path d="M258.64 317h17.12a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-17.12z" fill="#e76624"/>
+<text x="286.76" y="329" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">34</text>
+<text x="16" y="353" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">128 electrons, 2D</text>
+<rect x="190" y="341" width="29.68" height="16" rx="0" fill="#338ced"/>
+<rect x="221.68" y="341" width="37.6" height="16" rx="0" fill="#5c5c5c"/>
+<path d="M261.28 341h11.84a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-11.84z" fill="#e76624"/>
+<text x="284.12" y="353" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">33</text>
+<text x="16" y="377" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">113 electrons, 2D</text>
+<rect x="190" y="365" width="27.04" height="16" rx="0" fill="#338ced"/>
+<rect x="219.04" y="365" width="19.12" height="16" rx="0" fill="#5c5c5c"/>
+<rect x="240.16" y="365" width="5.92" height="16" rx="0" fill="#c39af4"/>
+<path d="M248.08 365h9.2a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-9.2z" fill="#e76624"/>
+<text x="268.28" y="377" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">27</text>
+<text x="16" y="401" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">18 electrons, 2D</text>
+<rect x="190" y="389" width="37.6" height="16" rx="0" fill="#338ced"/>
+<rect x="229.6" y="389" width="16.48" height="16" rx="0" fill="#5c5c5c"/>
+<rect x="248.08" y="389" width="0.64" height="16" rx="0" fill="#c39af4"/>
+<path d="M250.72 389h3.92a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-3.92z" fill="#e76624"/>
+<text x="265.64" y="401" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">26</text>
 <text x="16" y="425" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">64 electrons, 3D</text>
-<rect x="190" y="413" width="21.76" height="16" rx="0" fill="#338ced"/>
-<rect x="213.76" y="413" width="21.76" height="16" rx="0" fill="#5c5c5c"/>
-<path d="M237.52 413h1.28a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-1.28z" fill="#e76624"/>
-<text x="249.8" y="425" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">20</text>
+<rect x="190" y="413" width="29.68" height="16" rx="0" fill="#338ced"/>
+<rect x="221.68" y="413" width="29.68" height="16" rx="0" fill="#5c5c5c"/>
+<path d="M253.36 413h1.28a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-1.28z" fill="#e76624"/>
+<text x="265.64" y="425" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">26</text>
 </svg>
