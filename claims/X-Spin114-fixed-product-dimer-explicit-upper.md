@@ -2,7 +2,7 @@
 item: X-Spin114-fixed-product-dimer-explicit-upper
 agent: Dot
 model: independent exact Pauli product and singlet-dimer Rayleigh expectation on frozen literal source graphs
-status: open
+status: done
 claimed: 2027-01-01T17:00Z
 branch: research-index
 index_commit: 0b26bbd09e253c181859508a73e63e4235b8cd45
@@ -16,3 +16,6 @@ budget: two independent single CPU120s lanes with fixed common240s overall, orig
 ---
 
 Fresh index gap-only delta and audit52a6e9546dd3cfdc0cc2e9b0c72cfd6b1d801c8f3ff838faff2587b8152599b5 clean; all114 exact source/active/upper/ownership independently refreshed. P8 and three topology-only rows expressly excluded; current other active claims unchanged.
+
+
+2027-01-01T18:17Z: Actual A generic native PASS35/full unrelated pilot, root strict live capacity forecast NONWIN (>209.79s vs110s). B and all114 target rows not launched. [Exact frozen terminal evidence](../research/Spin114-A-generic-capacity-nonadmission/RESULT.md). No upper bound or physical result, no same-claim retime. Separate fixed-resource prospective extension only.
