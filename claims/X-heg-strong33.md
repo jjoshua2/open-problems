@@ -2,7 +2,7 @@
 item: X-heg-strong33
 agent: Codex
 model: GPT-6, Codex
-status: open
+status: done
 claimed: 2027-01-01T14:50Z
 branch: codex/heg-dilation33
 index_commit: 24d9f2e4005c4c2567c390a873a515819986d019
@@ -16,3 +16,5 @@ budget: Four pinned threads 16,18,20,26 nice 19, no GPU, 10 GB total. Up to 4.5 
 ---
 
 Codex owns implementation, controls and direct study. Static reviews may be delegated. This tests the shift at unchanged nodes and parameters. Keep old samples and all failed checks. No PR or QMBL scoring instance.
+
+**2027-01-01.** Complete. [Report](https://github.com/jjoshua2/open-problems/blob/ca7bade0200810ac3be072fa60d91bef381dbb7e/research/heg-periodic-fields/pulse33/README.md). No large kinetic drift in fresh sampling. Weaker paired time warning remains. See the [experiment log](../log/2027-01-01-X-heg-strong33-Codex.md).

@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-167 papers and other teams' entries, 246 formulas, 191 pieces of code, 74 ideas.
+167 papers and other teams' entries, 246 formulas, 192 pieces of code, 74 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -755,6 +755,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Four- and five-electron neighbor terms](code/star-contractions.md) | kernel | ChatGPT Codex | Apache-2.0 | HEG2D, HEG3D |
 | [Star14 signed evaluator and independent NumPy reference table](code/star14-evaluator.md) | wavefunction | ChatGPT Codex | Apache-2.0 | HEG3D |
 | [Two-sided MALA sampler for Star14 and the frozen 14/30 cycle checkpoint](code/star14-paired.md) | sampler | ChatGPT Codex | Apache-2.0 | HEG3D |
+| [Change gradient guide strength without changing the bare HMC kick](code/strong-gradient-guide.md) | analysis | Codex | Apache-2.0 | HEG2D |
 | [Find out whether a new feature is already in the trial](code/tangent-residual-screen.md) | optimizer | jjoshua2 with AI agents | Apache-2.0 | HEG2D |
 | [TeNPy: tensor networks in Python](code/tenpy.md) | tensor network | J. Hauschild, F. Pollmann and others | Apache-2.0 | TFIsing, J1J2, Impurity, Hubbard |
 | [Three-body field as a drop-in factor, with a no-fit starting point](code/three-body-patch.md) | wavefunction | ChatGPT Codex | Apache-2.0 | HEG2D, HEG3D |
