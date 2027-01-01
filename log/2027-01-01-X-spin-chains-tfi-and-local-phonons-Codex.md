@@ -39,3 +39,5 @@ At startup 74 commits separated de9865fb from 2e14c342. The earlier 55 planar ga
 | Eligibility | [Archived comparison](../research/spin-phonon/screen.txt). All seven chain sources have exact tags. All 18 Ising witnesses lie above existing variational estimates. | No entry or PR. |
 
 **Next tests.** Derive a quantitative finite version of the first two matrix moments before fitting higher polynomials. On Ising compare an added layer with separate edge parameters at 121 sites and h=2.9 under the same contraction-time budget. For 200 sites use the actual boundary-bond response of O20 in the filter cost, which is currently bounded by the two-spin norm. Test on the existing exact O20 and P24 controls before publishing any improvement.
+
+[Reusable spin and rotation methods](../library/formulas/bipartite-fields-and-transfers.md) · [Matrix force formula](../library/formulas/clipped-matrix-phonon-trace.md) · [Replay code](../library/code/exact-spin-and-phonon-checks.md). The later [extremal-sector argument](../research/bipartite-cuts/RESULT.md) removes the earlier field limitation and the O200 lower seam cost.

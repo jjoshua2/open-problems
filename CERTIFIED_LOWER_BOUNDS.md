@@ -10085,3 +10085,46 @@ Exact independent finite spectral interval, [complete proof and independent revi
 | Heisenberg/chain_24_P | -8599504029803179587186823/19342813113834066795298816 J/site | -25798512089409538761560469/604462909807314587353088 | CHAIN-MARSHALL-FP64 | ready, independent integer verification of all sectors and both rounding cells |
 | Heisenberg/chain_200_O | -1536990248327/3435973836800 J/site | -1536990248327/4294967296 | CHAIN-TAPER20 | ready, independent integer verification of tapered translation and boundary inequality |
 | Heisenberg/chain_200_P | -1532695281031/3435973836800 J/site | -1532695281031/4294967296 | CHAIN-TAPER20 | ready, independent integer verification of tapered translation and boundary inequality |
+
+## January 1 2027 — opposite-sublattice closure on O200
+
+[Singlet and strict exchange sign](research/bipartite-cuts/RESULT.md), [independent proof](research/bipartite-cuts/REVIEW.md). Transfer the P200 floor without the earlier one-unit seam deduction. Physical improvement 1/800 per site.
+
+| Instance | Certified physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Heisenberg/chain_200_O | -1532695281031/3435973836800 J/site | -1532695281031/4294967296 | CHAIN-O200-SIGN | ready, strict closure inequality and prior P200 taper |
+
+## January 1 2027 — even periodic transfers and tilted Heisenberg patches
+
+[Proof, donor credit and two-sided table](research/bipartite-cuts/ENERGY.md), [independent checks](research/bipartite-cuts/lower/LOWER-REVIEW.md), [14 square comparisons](research/bipartite-cuts/lower/square-replay.csv). Physical spin per site times 4N gives storage Pauli total. The even-axis theorem uses the registered 4, 8, 10, 24 and 48 square sides. The two tilted cases use all translates of an open weighted patch. No infinite-volume extrapolation.
+
+| Instance | Certified physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Heisenberg/rectangular-10x20_200_PO | -16875532787/25000000000 J/site | -16875532787/31250000 | HEIS-EVEN-P100 | ready, independent even-direction and geometry check from P100 |
+| Heisenberg/rectangular-12x24_288_PO | -16875532787/25000000000 J/site | -151879795083/195312500 | HEIS-EVEN-P100 | ready, independent even-direction and geometry check from P100 |
+| Heisenberg/rectangular-14x28_392_PO | -16875532787/25000000000 J/site | -826901106563/781250000 | HEIS-EVEN-P100 | ready, independent even-direction and geometry check from P100 |
+| Heisenberg/rectangular-16x32_512_PO | -16875532787/25000000000 J/site | -67502131148/48828125 | HEIS-EVEN-P100 | ready, independent even-direction and geometry check from P100 |
+| Heisenberg/rectangular-18x36_648_PO | -16875532787/25000000000 J/site | -1366918155747/781250000 | HEIS-EVEN-P100 | ready, independent even-direction and geometry check from P100 |
+| Heisenberg/rectangular-20x40_800_PO | -16875532787/25000000000 J/site | -16875532787/7812500 | HEIS-EVEN-P100 | ready, independent even-direction and geometry check from P100 |
+| Heisenberg/rectangular-24x48_1152_PO | -673614403/1000000000 J/site | -6062529627/1953125 | HEIS-EVEN-P576 | ready, independent even-direction and geometry check from P576 |
+| Heisenberg/rectangular-32x64_2048_PO | -673614403/1000000000 J/site | -10777830448/1953125 | HEIS-EVEN-P576 | ready, independent even-direction and geometry check from P576 |
+| Heisenberg/rectangular-48x96_4608_PO | -673599901/1000000000 J/site | -24249596436/1953125 | HEIS-EVEN-P2304 | ready, independent even-direction and geometry check from P2304 |
+| Heisenberg/rectangular-64x128_8192_PO | -673599901/1000000000 J/site | -43110393664/1953125 | HEIS-EVEN-P2304 | ready, independent even-direction and geometry check from P2304 |
+| Heisenberg/rectangular-6x8_48_P | -44913932833723/64000000000000 J/site | -134741798501169/1000000000000 | HEIS-EVEN-P16 | ready, independent even-direction and geometry check from P16 |
+| Heisenberg/rectangular-8x16_128_PO | -676490113507/1000000000000 J/site | -676490113507/1953125000 | HEIS-EVEN-P64 | ready, independent even-direction and geometry check from P64 |
+| Heisenberg/square_38_P | -21269062854013/29840000000000 J/site | -404112194226247/3730000000000 | HEIS-TAPER4-TILTED | ready, full positive-vector and literal cover replay |
+| Heisenberg/square_40_P | -21269062854013/29840000000000 J/site | -21269062854013/186500000000 | HEIS-TAPER4-TILTED | ready, full positive-vector and literal cover replay |
+| Heisenberg/square_36_P | -44913932833723/64000000000000 J/site | -404225395503507/4000000000000 | HEIS-EVEN-P16 | ready, independent even-direction and geometry check from P16 |
+| Heisenberg/square_676_P | -673614403/1000000000 J/site | -113840834107/62500000 | HEIS-EVEN-P576 | ready, independent even-direction and geometry check from P576 |
+| Heisenberg/square_784_P | -673614403/1000000000 J/site | -33007105747/15625000 | HEIS-EVEN-P576 | ready, independent even-direction and geometry check from P576 |
+| Heisenberg/square_900_P | -673614403/1000000000 J/site | -6062529627/2500000 | HEIS-EVEN-P576 | ready, independent even-direction and geometry check from P576 |
+| Heisenberg/square_1024_P | -673614403/1000000000 J/site | -5388915224/1953125 | HEIS-EVEN-P576 | ready, independent even-direction and geometry check from P576 |
+| Heisenberg/square_1296_P | -673614403/1000000000 J/site | -54562766643/15625000 | HEIS-EVEN-P576 | ready, independent even-direction and geometry check from P576 |
+| Heisenberg/square_1600_P | -673614403/1000000000 J/site | -673614403/156250 | HEIS-EVEN-P576 | ready, independent even-direction and geometry check from P576 |
+| Heisenberg/square_1936_P | -673614403/1000000000 J/site | -81507342763/15625000 | HEIS-EVEN-P576 | ready, independent even-direction and geometry check from P576 |
+| Heisenberg/square_2704_P | -673599901/1000000000 J/site | -113838383269/15625000 | HEIS-EVEN-P2304 | ready, independent even-direction and geometry check from P2304 |
+| Heisenberg/square_3136_P | -673599901/1000000000 J/site | -33006395149/3906250 | HEIS-EVEN-P2304 | ready, independent even-direction and geometry check from P2304 |
+| Heisenberg/square_3600_P | -673599901/1000000000 J/site | -6062399109/625000 | HEIS-EVEN-P2304 | ready, independent even-direction and geometry check from P2304 |
+| Heisenberg/square_4096_P | -673599901/1000000000 J/site | -21555196832/1953125 | HEIS-EVEN-P2304 | ready, independent even-direction and geometry check from P2304 |
+| Heisenberg/square_6400_P | -673599901/1000000000 J/site | -1347199802/78125 | HEIS-EVEN-P2304 | ready, independent even-direction and geometry check from P2304 |
+| Heisenberg/square_7744_P | -673599901/1000000000 J/site | -81505588021/3906250 | HEIS-EVEN-P2304 | ready, independent even-direction and geometry check from P2304 |
