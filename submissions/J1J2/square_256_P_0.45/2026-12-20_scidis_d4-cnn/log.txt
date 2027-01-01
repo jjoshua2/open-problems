@@ -1,0 +1,586 @@
+=== combined.json ===
+{
+  "instance_id": "J1J2/square_256_P_0.45",
+  "verifier": "op-verify 1 (qrec_verify v1.14)",
+  "measurements": [
+    {
+      "seed": 1,
+      "energy_per_site": -0.5057418448978249,
+      "sigma_per_site": 3.1168559755546965e-05,
+      "status": "warn",
+      "qualified": true,
+      "n_samples": 65536,
+      "wall_s": 522.8221027969994,
+      "state_hash": "dadf14ad3be33416",
+      "variant": "first",
+      "verifier": "op-verify 1 (qrec_verify v1.14)"
+    },
+    {
+      "seed": 2,
+      "energy_per_site": -0.5058147619264325,
+      "sigma_per_site": 3.0216452931479188e-05,
+      "status": "warn",
+      "qualified": true,
+      "n_samples": 65536,
+      "wall_s": 185.00156293300097,
+      "state_hash": "dadf14ad3be33416",
+      "variant": "second",
+      "verifier": "op-verify 1 (qrec_verify v1.14)"
+    }
+  ],
+  "variants": [
+    "first",
+    "second"
+  ],
+  "second_sampler": true,
+  "agreement_sigmas": 1.6796909301058425,
+  "energy_per_site": -0.5057794341132524,
+  "sigma_per_site": 2.1695048779870288e-05,
+  "energy_total": -517.9181405319705,
+  "sigma_total": 0.022215729950587175,
+  "target": null,
+  "gap": null,
+  "new_record": null,
+  "first_state_candidate": true,
+  "below_estimates": [],
+  "problems": [],
+  "verified": true,
+  "claim_ready": true
+}
+
+=== check.json (op_verify.py logpsi-check) ===
+{
+  "n": 64,
+  "max_abs_dlog_abs": 0.0,
+  "max_abs_dphase": 0.0,
+  "pass": true,
+  "framework": "flax",
+  "isolation": "child process without namespaces (QMBL_CHILD_SANDBOX=0)"
+}
+
+=== score_1.json ===
+{
+  "instance_id": "J1J2/square_256_P_0.45",
+  "state": "square256_j2_045.msgpack",
+  "sampler": "PT exchange J1+J2 bonds, 256 chains x 16 replicas",
+  "energy_total": -517.8796491753727,
+  "sigma_total": 0.03191660518968009,
+  "energy_per_site": -0.5057418448978249,
+  "sigma_per_site": 3.1168559755546965e-05,
+  "variance_total": 61.939833847705955,
+  "v_score": 0.059122434810393434,
+  "einf": 0.0,
+  "dof": 256,
+  "status": "warn",
+  "gates": [
+    {
+      "name": "chains",
+      "status": "pass",
+      "detail": "M = 256"
+    },
+    {
+      "name": "rhat",
+      "status": "warn",
+      "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0140"
+    },
+    {
+      "name": "ess",
+      "status": "pass",
+      "detail": "ESS bulk 65130, tail 64265, IAT 1.01"
+    },
+    {
+      "name": "sigma_agreement",
+      "status": "pass",
+      "detail": "sigma max/min over (IAT, blocking, chain means) = 1.04"
+    },
+    {
+      "name": "thermalisation",
+      "status": "pass",
+      "detail": "Geweke z +0.61, halves z -0.26, MSER cut 0.0% (z +0.00)"
+    },
+    {
+      "name": "tails",
+      "status": "pass",
+      "detail": "Hill tail index 3.79 (sqrt-n 4.70, 0.1% 3.79)"
+    },
+    {
+      "name": "acceptance",
+      "status": "pass",
+      "detail": "mean 0.9961, chain min 0.9961, last/first 1.02, frozen chains 0"
+    },
+    {
+      "name": "modes",
+      "status": "warn",
+      "detail": "high-log|psi| chains 0.047 at +1.25, weight 0.575"
+    }
+  ],
+  "values": {
+    "e_rhat": 1.0003528618314723,
+    "e_rhat_bulk": 1.0001484028446366,
+    "e_rhat_folded": 1.0003528618314723,
+    "logabs_rhat": 1.01403477512641,
+    "logabs_rhat_bulk": 1.01403477512641,
+    "logabs_rhat_folded": 1.003570261098467,
+    "ess_bulk": 65129.50882509735,
+    "ess_tail": 64264.74162078549,
+    "ess_raw": 65146.12848152789,
+    "iat": 1.005984569268497,
+    "tau_netket": 0.0029922846342484988,
+    "sigma": 0.03191660518968009,
+    "sigma_iat": 0.03083476992625585,
+    "sigma_blocking": 0.031211062010527625,
+    "sigma_chain_means": 0.03191660518968009,
+    "sigma_ratio_max_min": 1.0350849144005791,
+    "blocking_out_of_levels": false,
+    "geweke_z": 0.6052586818890799,
+    "halves_z": -0.26193490580833995,
+    "mser_cut_fraction": 0.0,
+    "mser_cut_steps": 0,
+    "mser_cut_z": 0.0,
+    "alpha": 3.7900203594157214,
+    "alpha_sqrt_n": 4.704867720002422,
+    "alpha_0p1pct": 3.7900203594157214,
+    "trim_1e-4_shift_iid_sigma": 0.1294285682041477,
+    "acceptance_mean": 0.99609375,
+    "acceptance_chain_min": 0.99609375,
+    "acceptance_last_over_first": 1.0158730158730158,
+    "chains_frozen_last_quarter": 0,
+    "high_chain_fraction": 0.046875,
+    "high_chain_delta_logabs": 1.2530680678542012,
+    "mode_weight": 0.5745692444696726,
+    "logabs_chain_median_spread": 3.5890099177968295
+  },
+  "n_chains": 256,
+  "n_steps": 256,
+  "n_samples": 65536,
+  "imag_max": 1.15902852014331e-13,
+  "wall_s": 522.8221027969994,
+  "device": "cuda:0",
+  "netket": "3.22.4",
+  "jax": "0.8.3",
+  "host": "[redacted]",
+  "seed": 1,
+  "n_burn": 4096,
+  "qmbl_record": {
+    "energy_per_site": -0.5087,
+    "bound_type": "extrapolated",
+    "method": "cluster update"
+  },
+  "state_hash": "dadf14ad3be33416",
+  "stop": "budget",
+  "kernel_checks": [
+    {
+      "n": 32,
+      "max_abs_diff": 2.2737367544323206e-13,
+      "max_rel": 4.316628880647396e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 0"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.1368683772161603e-13,
+      "max_rel": 2.207402436917036e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 1"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.1368683772161603e-13,
+      "max_rel": 2.1787851568320674e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 2"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.1368683772161603e-13,
+      "max_rel": 2.2423386742775286e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 3"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.1368683772161603e-13,
+      "max_rel": 2.2107716888578269e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 4"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.1368683772161603e-13,
+      "max_rel": 2.2073606611870562e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 5"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.1368683772161603e-13,
+      "max_rel": 2.2044151195801552e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 6"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.1368683772161603e-13,
+      "max_rel": 2.206825367878527e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 7"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.1368683772161603e-13,
+      "max_rel": 2.205462481638524e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 8"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 6.310887241768095e-30,
+      "max_rel": 1.2211092529767489e-32,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 9"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.1368683772161603e-13,
+      "max_rel": 2.225403913392539e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 10"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.1368683772161603e-13,
+      "max_rel": 2.1934197698599238e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 11"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.1368683772161603e-13,
+      "max_rel": 2.228325925396892e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 12"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.1368683772161603e-13,
+      "max_rel": 2.1998279769726546e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 13"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.1368683772161603e-13,
+      "max_rel": 2.1847208811380466e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 14"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.1368683772161603e-13,
+      "max_rel": 2.1907152325773132e-16,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 15"
+    }
+  ],
+  "repeat_check": {
+    "n": 736,
+    "max_diff": 1.0383924709434406e-15,
+    "tol": 1e-08,
+    "pass": true
+  },
+  "local_energy": "netket generic, cross-checked",
+  "variant": "first",
+  "budget_samples": 65536,
+  "sigma_target_per_site": null,
+  "qualified": true,
+  "__METRIC__": -0.5057418448978249,
+  "scorer": "qrec_verify.score v1.12",
+  "verifier": "op-verify 1 (qrec_verify v1.14)",
+  "state_spec": "flax:qmbl/code/wave1/spin.py:square",
+  "state_framework": "flax",
+  "isolation": {
+    "isolation": "child process without namespaces (QMBL_CHILD_SANDBOX=0)",
+    "transport": "jax.export (StableHLO), symbolic batch",
+    "variables_from": "the parameter file, read by the scorer"
+  }
+}
+
+=== score_2.json ===
+{
+  "instance_id": "J1J2/square_256_P_0.45",
+  "state": "square256_j2_045.msgpack",
+  "sampler": "second sampler: Metropolis exchange on the J1 and J2 bonds, 1024 chains, no tempering",
+  "energy_total": -517.9543162126669,
+  "sigma_total": 0.030941647801834688,
+  "energy_per_site": -0.5058147619264325,
+  "sigma_per_site": 3.0216452931479188e-05,
+  "variance_total": 61.94375648671067,
+  "v_score": 0.059109133279757094,
+  "einf": 0.0,
+  "dof": 256,
+  "status": "warn",
+  "gates": [
+    {
+      "name": "chains",
+      "status": "pass",
+      "detail": "M = 1024"
+    },
+    {
+      "name": "rhat",
+      "status": "warn",
+      "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0279"
+    },
+    {
+      "name": "ess",
+      "status": "pass",
+      "detail": "ESS bulk 68349, tail 68493, IAT 0.96"
+    },
+    {
+      "name": "sigma_agreement",
+      "status": "pass",
+      "detail": "sigma max/min over (IAT, blocking, chain means) = 1.03"
+    },
+    {
+      "name": "thermalisation",
+      "status": "pass",
+      "detail": "Geweke z +2.02, halves z +1.04, MSER cut 8.3% (z +2.20)"
+    },
+    {
+      "name": "tails",
+      "status": "pass",
+      "detail": "Hill tail index 4.94 (sqrt-n 4.94, 0.1% 4.97)"
+    },
+    {
+      "name": "acceptance",
+      "status": "pass",
+      "detail": "mean 0.9844, chain min 0.9844, last/first 1.07, frozen chains 0"
+    },
+    {
+      "name": "modes",
+      "status": "warn",
+      "detail": "high-log|psi| chains 0.146 at +1.42, weight 2.5"
+    }
+  ],
+  "values": {
+    "e_rhat": 1.0004417346299572,
+    "e_rhat_bulk": 0.9998446074187729,
+    "e_rhat_folded": 1.0004417346299572,
+    "logabs_rhat": 1.027879578697147,
+    "logabs_rhat_bulk": 1.027879578697147,
+    "logabs_rhat_folded": 1.005584795448641,
+    "ess_bulk": 68348.83019112956,
+    "ess_tail": 68492.8626930427,
+    "ess_raw": 68452.5296483817,
+    "iat": 0.9573933985586369,
+    "tau_netket": -0.02130330072068154,
+    "sigma": 0.030941647801834688,
+    "sigma_iat": 0.03008181378108392,
+    "sigma_blocking": 0.030941647801834688,
+    "sigma_chain_means": 0.03041902862559872,
+    "sigma_ratio_max_min": 1.0285831840795268,
+    "blocking_out_of_levels": false,
+    "geweke_z": 2.0159570091324834,
+    "halves_z": 1.0387480798627287,
+    "mser_cut_fraction": 0.08333333333333333,
+    "mser_cut_steps": 5,
+    "mser_cut_z": 2.198694563510343,
+    "alpha": 4.9432294636191765,
+    "alpha_sqrt_n": 4.9432294636191765,
+    "alpha_0p1pct": 4.9732659953297444,
+    "trim_1e-4_shift_iid_sigma": 0.2175213932734461,
+    "acceptance_mean": 0.984375,
+    "acceptance_chain_min": 0.984375,
+    "acceptance_last_over_first": 1.0666666666666667,
+    "chains_frozen_last_quarter": 0,
+    "high_chain_fraction": 0.146484375,
+    "high_chain_delta_logabs": 1.4177502464131067,
+    "mode_weight": 2.4959364297258686,
+    "logabs_chain_median_spread": 7.534213596574091
+  },
+  "n_chains": 1024,
+  "n_steps": 64,
+  "n_samples": 65536,
+  "imag_max": 9.902347038410562e-14,
+  "wall_s": 185.00156293300097,
+  "device": "cuda:0",
+  "netket": "3.22.4",
+  "jax": "0.8.3",
+  "host": "[redacted]",
+  "seed": 2,
+  "n_burn": 4096,
+  "qmbl_record": {
+    "energy_per_site": -0.5087,
+    "bound_type": "extrapolated",
+    "method": "cluster update"
+  },
+  "state_hash": "dadf14ad3be33416",
+  "stop": "budget",
+  "kernel_checks": [
+    {
+      "n": 32,
+      "max_abs_diff": 1.3233147910796106e-10,
+      "max_rel": 2.533135349339221e-13,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 0"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 9.811174095375463e-11,
+      "max_rel": 1.906794131021208e-13,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 1"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.1368683772161603e-10,
+      "max_rel": 2.264048132510331e-13,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 2"
+    },
+    {
+      "n": 4,
+      "max_abs_diff": 1.0129497240995988e-10,
+      "max_rel": 1.946992956004046e-13,
+      "rtol": 1e-07,
+      "pass": true,
+      "when": "block 3"
+    }
+  ],
+  "repeat_check": {
+    "n": 48,
+    "max_diff": 0.0,
+    "tol": 1e-08,
+    "pass": true
+  },
+  "local_energy": "verifier's own estimator over the connected elements (compiled), cross-checked against the unchunked one",
+  "variant": "second",
+  "budget_samples": 65536,
+  "sigma_target_per_site": null,
+  "qualified": true,
+  "__METRIC__": -0.5058147619264325,
+  "scorer": "qrec_verify.score v1.12",
+  "verifier": "op-verify 1 (qrec_verify v1.14)",
+  "state_spec": "flax:qmbl/code/wave1/spin.py:square",
+  "state_framework": "flax",
+  "isolation": {
+    "isolation": "child process without namespaces (QMBL_CHILD_SANDBOX=0)",
+    "transport": "jax.export (StableHLO), symbolic batch",
+    "variables_from": "the parameter file, read by the scorer"
+  }
+}
+
+=== info.json ===
+{
+  "instance_id": "J1J2/square_256_P_0.45",
+  "model": "J1J2",
+  "params": {
+    "J2": 0.45
+  },
+  "boundary": "P",
+  "n_sites": 256,
+  "per_site_divisor": 1024.0,
+  "dof": 256,
+  "einf": 0.0,
+  "target": null,
+  "qmbl_record": {
+    "energy_per_site": -0.5087,
+    "method": "cluster update",
+    "bound_type": "extrapolated"
+  },
+  "budget_samples": 65536,
+  "sampler": {
+    "n_chains": 256,
+    "n_replicas": 16,
+    "n_burn": 4096,
+    "min_samples": 65536,
+    "block": 16
+  },
+  "known_state": {
+    "instance_id": "J1J2/square_256_P_0.45",
+    "energy_total": -281.6000000000058,
+    "e_loc": [
+      -281.6000000000058,
+      -281.6000000000058
+    ],
+    "expected_total": -281.6,
+    "energy_per_site": -0.2750000000000057,
+    "expected_per_site": -0.275,
+    "pass": true
+  }
+}
+
+=== preflight.json ===
+{
+  "device": "NVIDIA A100-SXM4-40GB",
+  "backend": "gpu",
+  "ceiling_us": 6.22,
+  "threshold_us": 6.22,
+  "smoke": false,
+  "timing": {
+    "256": {
+      "temporary_bytes": 37801744,
+      "us": 2.3557929687001433,
+      "runs_us": [
+        2.8072812501278577,
+        2.3557929687001433,
+        2.3283632812898247,
+        2.265582031313329,
+        2.3881171875572704
+      ]
+    },
+    "1024": {
+      "temporary_bytes": 155395600,
+      "us": 1.7528623046936254,
+      "runs_us": [
+        1.7996435546785428,
+        2.7959511718633756,
+        1.7528623046936254,
+        1.7427060546859607,
+        1.6944550780828571
+      ]
+    },
+    "4096": {
+      "temporary_bytes": 608994832,
+      "us": 1.4130187988292686,
+      "runs_us": [
+        1.429726562501843,
+        1.418700683597507,
+        1.4101638183688925,
+        1.4114880371174365,
+        1.4130187988292686
+      ]
+    },
+    "8192": {
+      "temporary_bytes": 1213793808,
+      "us": 1.382377929688705,
+      "runs_us": [
+        1.3929761962863663,
+        1.382377929688705,
+        1.3779511718742254,
+        1.3761768798831175,
+        1.3829470214832273
+      ]
+    }
+  },
+  "fits": true,
+  "repeat_temporary_bytes": 2432841744
+}

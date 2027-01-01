@@ -1,0 +1,85 @@
+{
+ "entry": "submissions/HEG3D/fcc_226_P_113_113_30/2026-12-25_jjoshua2_capped-three-body-sjb",
+ "instance_id": "HEG3D/fcc_226_P_113_113_30",
+ "system": "Capped three-body Slater-Jastrow-backflow (Claude Code)",
+ "team": "jjoshua2",
+ "ai_involvement": "ai",
+ "ai_model": "Claude",
+ "harness": "Claude Code",
+ "energy_per_site": -0.0226265,
+ "sigma_per_site": 2.3e-7,
+ "remeasured": {
+  "energy_per_site": -0.022626384944065013,
+  "sigma_per_site": 2.225953685009193e-7,
+  "agreement_sigmas": 0.359
+ },
+ "measured": "2026-12-29",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "target_at_measurement": {
+  "energy_per_site": -0.022553100000000003,
+  "sigma_per_site": 4e-7,
+  "method": "VMC",
+  "reference": "S. Azadi & N. D. Drummond, Low-density phase diagram of the three-dimensional electron gas, Phys. Rev. B 105, 245135 (2022), arXiv:2201.08743, doi:10.1103/PhysRevB.105.245135 (Supplemental Material)"
+ },
+ "gap_at_measurement": -0.003254541504272041,
+ "new_record_at_measurement": true,
+ "verified": true,
+ "flags": [],
+ "measurements": [
+  {
+   "seed": 2361605077,
+   "energy_per_site": -0.022626544394597055,
+   "sigma_per_site": 3.1556144809997176e-7,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 14551.48440737091,
+   "state_hash": "63cc2a9ef8c2346c",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  },
+  {
+   "seed": 2726932188,
+   "energy_per_site": -0.022626227028529428,
+   "sigma_per_site": 3.140388532464548e-7,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 14569.202259754064,
+   "state_hash": "63cc2a9ef8c2346c",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  }
+ ],
+ "compute": {
+  "hardware": "4-core Intel Xeon virtual machine, no GPU",
+  "gpu_hours": 0,
+  "cpu_core_hours": 12,
+  "notes": "Rough estimate for the last fit and the two measurements. Earlier fits it started from are not counted."
+ },
+ "licence": "Apache-2.0",
+ "links": {
+  "code": "https://github.com/jjoshua2/open-problems/tree/f7da9d09c184f9a1f44e7c1eeadcf78ae01a6bea/research/heg3d-fcc/claude-q15-checks/entries/fcc_226_P_113_113_30",
+  "checkpoint": "https://github.com/jjoshua2/open-problems/raw/f7da9d09c184f9a1f44e7c1eeadcf78ae01a6bea/research/heg3d-fcc/claude-q15-checks/entries/fcc_226_P_113_113_30/params.npz",
+  "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/HEG3D_fcc_226_P_113_113_30_2026-12-25_jjoshua2_capped-three-body-sjb.npz",
+  "paper": null,
+  "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/495"
+ },
+ "second_measurement": {
+  "seed": 2918018638,
+  "energy_per_site": -0.0226261427883017,
+  "sigma_per_site": 3.1608494496158515e-7,
+  "status": "warn",
+  "qualified": true,
+  "n_samples": 65536,
+  "wall_s": 6376.115941521013,
+  "state_hash": "63cc2a9ef8c2346c",
+  "variant": "second",
+  "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+  "measured": "2026-12-29",
+  "paired_with_seed": 2361605077,
+  "agreement_sigmas": 0.899,
+  "claim_ready": true,
+  "problems": []
+ }
+}

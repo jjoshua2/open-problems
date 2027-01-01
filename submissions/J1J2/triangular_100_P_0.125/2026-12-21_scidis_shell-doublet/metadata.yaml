@@ -1,0 +1,28 @@
+system: "Shell-dressed two-step Lanczos doublet"
+team: "scidis"
+contact: "https://github.com/OleSpjeldnas"
+ai_involvement: "human+ai"
+ai_model: "Gemini 4 Neon, GPT-6.3 Astra"
+harness: "Codex CLI"
+instance: "J1J2/triangular_100_P_0.125"
+energy_per_site: -0.510976167162181
+sigma_per_site: 1.671491768221365e-05
+sigma_method: "autocorrelation"
+samples: 131072
+state:
+  framework: "flax"
+  entry_point: "qmbl/code/wave7_tri100/model.py:build"
+  build: null
+  kernel: null
+  adapter: null
+  code_url: "https://github.com/OleSpjeldnas/scidis-discoveries/tree/d26c848eb4cb4602d82f84e533480582a2601ae1"
+  checkpoint_url: "https://github.com/OleSpjeldnas/scidis-discoveries/releases/download/qmbl-wave7-2026-12-21/tri100_w7.msgpack"
+  checkpoint_sha256: "d5d5238c2ba1324f54f3e4e4b2d9d175b9dd41c282f7090279648eb71a06ae4c"
+  licence: "MIT"
+compute:
+  hardware: "1 NVIDIA A100 on Google Colab"
+  gpu_hours: 0.555121585
+  cpu_core_hours: null
+  notes: "Sum of both verifier score wall times on cuda:0. Excludes training, development and CPU work."
+paper: null
+date: "2026-12-21"

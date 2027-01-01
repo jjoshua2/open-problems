@@ -1,0 +1,109 @@
+== logpsi-check (srb63.npz vs tools/cfg_srb63.npz)
+{
+ "n": 16,
+ "max_abs_dlog_abs": 5.684341886080802e-14,
+ "max_abs_dphase": 2.4492935982947064e-16,
+ "pass": true,
+ "framework": "python",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+
+== score seed 1
+[score] Hubbard/rectangular-6x48_288_P_126_12: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 4.0 h; seed 1
+[score] burn-in 256/256 sweeps per chain, 0.7 min
+[score] local-energy check (block 0): max |dE| 4.83e-13, pass True
+[score] 8192 samples, 15.8 min, E_total -180.518690, sigma_total 0.0715
+[score] 16384 samples, 28.4 min, E_total -180.509746, sigma_total 0.049
+[score] 24576 samples, 41.6 min, E_total -180.533598, sigma_total 0.0475
+[score] 32768 samples, 55.2 min, E_total -180.513022, sigma_total 0.0339
+[score] 40960 samples, 68.4 min, E_total -180.520896, sigma_total 0.0335
+[score] 49152 samples, 80.7 min, E_total -180.500615, sigma_total 0.0334
+[score] 57344 samples, 93.2 min, E_total -180.496012, sigma_total 0.0335
+[score] 65536 samples, 105.5 min, E_total -180.493008, sigma_total 0.0257
+[score] 73728 samples, 118.0 min, E_total -180.493288, sigma_total 0.0241
+[score] 81920 samples, 130.6 min, E_total -180.500051, sigma_total 0.024
+[score] 90112 samples, 143.2 min, E_total -180.491501, sigma_total 0.0232
+[score] 98304 samples, 155.7 min, E_total -180.493836, sigma_total 0.0232
+[score] 106496 samples, 168.2 min, E_total -180.485486, sigma_total 0.0237
+[score] 114688 samples, 180.6 min, E_total -180.477462, sigma_total 0.0232
+[score] 122880 samples, 192.9 min, E_total -180.469424, sigma_total 0.0243
+[score] 131072 samples, 205.4 min, E_total -180.474745, sigma_total 0.0197
+[dump] saved ../out/dump_s1_full.npz: e_loc (64, 2048), stop target
+[score] E/site -0.62664842 +- 6.8e-05, status warn, qualified True, 131072 samples, 3.42 h
+
+== score seed 2
+[score] Hubbard/rectangular-6x48_288_P_126_12: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 4.0 h; seed 2
+[score] burn-in 256/256 sweeps per chain, 0.4 min
+[score] local-energy check (block 0): max |dE| 5.40e-13, pass True
+[score] 8192 samples, 13.4 min, E_total -180.498273, sigma_total 0.0783
+[score] 16384 samples, 26.1 min, E_total -180.441662, sigma_total 0.0653
+[score] 24576 samples, 38.4 min, E_total -180.491654, sigma_total 0.0479
+[score] 32768 samples, 50.6 min, E_total -180.513262, sigma_total 0.0405
+[score] 40960 samples, 62.8 min, E_total -180.509479, sigma_total 0.037
+[score] 49152 samples, 75.0 min, E_total -180.509730, sigma_total 0.0338
+[score] 57344 samples, 87.4 min, E_total -180.516174, sigma_total 0.0338
+[score] 65536 samples, 99.7 min, E_total -180.520983, sigma_total 0.0289
+[score] 73728 samples, 112.1 min, E_total -180.515975, sigma_total 0.0267
+[score] 81920 samples, 124.6 min, E_total -180.519555, sigma_total 0.0239
+[score] 90112 samples, 136.9 min, E_total -180.507373, sigma_total 0.0233
+[score] 98304 samples, 149.1 min, E_total -180.499429, sigma_total 0.0233
+[score] 106496 samples, 161.4 min, E_total -180.503229, sigma_total 0.0232
+[score] 114688 samples, 173.6 min, E_total -180.496277, sigma_total 0.0233
+[score] 122880 samples, 185.7 min, E_total -180.488544, sigma_total 0.0233
+[score] 131072 samples, 197.9 min, E_total -180.493398, sigma_total 0.018
+[dump] saved ../out/dump_s2std_full.npz: e_loc (64, 2048), stop target
+[score] E/site -0.62671319 +- 6.3e-05, status warn, qualified True, 131072 samples, 3.30 h
+
+== combine
+{
+ "instance_id": "Hubbard/rectangular-6x48_288_P_126_12",
+ "verifier": "op-verify 1 (qrec_verify v1.12)",
+ "measurements": [
+  {
+   "seed": 1,
+   "energy_per_site": -0.6266484188201787,
+   "sigma_per_site": 6.835946292311057e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 12321.777481599001,
+   "state_hash": "77f15b9f51d5da60",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.12)"
+  },
+  {
+   "seed": 2,
+   "energy_per_site": -0.6267131858670804,
+   "sigma_per_site": 6.266337549197542e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 11875.494911099999,
+   "state_hash": "77f15b9f51d5da60",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.12)"
+  }
+ ],
+ "variants": [
+  "first",
+  "first"
+ ],
+ "second_sampler": false,
+ "agreement_sigmas": 0.6984126087445415,
+ "energy_per_site": -0.6266836127149294,
+ "sigma_per_site": 4.6192386782694164e-05,
+ "energy_total": -180.48488046189968,
+ "sigma_total": 0.01330340739341592,
+ "target": {
+  "energy_per_site": -0.6255555555555555,
+  "sigma_per_site": 3.472222222222222e-05,
+  "method": "VMC",
+  "reference": "[code](https://github.com/varbench/methods/blob/main/scripts/Hubbard/rectangular-6x48_288_P_126_12/VMC-stripes/vmc_hubbard.sh)"
+ },
+ "gap": -0.0018032885318588396,
+ "new_record": true,
+ "below_estimates": [],
+ "problems": [],
+ "verified": true,
+ "claim_ready": true
+}

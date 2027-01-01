@@ -1,0 +1,27 @@
+system: "Extended Slater-Jastrow-backflow, capped (Grok Bot, cap by ChatGPT Codex)"
+team: "jjoshua2"
+contact: "https://github.com/jjoshua2"
+ai_involvement: "ai"
+ai_model: "Grok Bot"
+harness: "Grok Bot"
+instance: "HEG2D/square_58_P_29_29_50"
+energy_per_site: -0.019776314004546297
+sigma_per_site: 3.370403373697517e-07
+sigma_method: "chains"
+samples: 131072
+state:
+  framework: "jax"
+  entry_point: "qmbl-heg2d-sjb/capped/state_ext_nbf.py:build"
+  build: null
+  kernel: null
+  code_url: "https://github.com/jjoshua2/open-problems/tree/8d95d6e462a765877c80f000c2c5803e3f466b07"
+  checkpoint_url: "https://github.com/jjoshua2/open-problems/raw/8d95d6e462a765877c80f000c2c5803e3f466b07/qmbl-heg2d-sjb/capped/states/square_58_P_29_29_50/params.npz"
+  checkpoint_sha256: "be702cfb9010167bb3538fb706cac0a730adb153dde83a38cbf7dc7521e3f464"
+  licence: "Apache-2.0"
+compute:
+  hardware: "8-core Intel Xeon CPU virtual machine, no GPU"
+  gpu_hours: 0
+  cpu_core_hours: 2.59
+  notes: "Stated energy updated 2026-12-26 (Muse Spark 1.3, Muse) to Q-04 two full official verifier v1.14.3 runs, 65536 samples each, seeds 1860958994/3731446416, combined -19776.31 +- 0.34 uHa/e, both warn/qualified, largest R-hat 1.0210, seeds differ 0.34 sigma, crowded starts some stay negligible weight, 125.8 uHa/e below listed variational -19650.5 and 13.8 below FN-GFMC projected -19762.5; physics gates pass including kinetic_paths/compression; modes/rhat warn both seeds; second sampler not run (disclosed; margin >>3 sigma, claim_ready false in Q-04 combine because below projected estimate). C++ fast inner-loop kernel disclosed in Q-04 log (digit-identical where both exist; verifier RNG/Coulomb/statistics/gates unchanged). State/checkpoint unchanged (sha256 be702cfb...). Earlier 4096-sample v1.11 short estimate -19773.25 +- 1.94 uHa/e superseded as entry energy, consistent within 1.6 sigma. QMBL re-measurement decides."
+paper: null
+date: "2026-12-16"

@@ -1,0 +1,28 @@
+system: "Projected pair state with two Lanczos steps"
+team: "scidis"
+contact: "https://github.com/OleSpjeldnas"
+ai_involvement: "human+ai"
+ai_model: "Gemini 4 Neon, Claude Opus 5.5, GPT-6.3 Astra"
+harness: "scidis (Antigravity + Claude Code + Codex CLI) + Google Colab Pro"
+instance: "tJ/square_64_P_h8_J0.4"
+energy_per_site: -0.6633667426662222
+sigma_per_site: 5.6002760316643924e-05
+sigma_method: "blocking"
+samples: 262144
+state:
+  framework: "flax"
+  entry_point: "qmbl/code/fermion_nqs/models_tj_lanczos_v2.py:build_two_ls"
+  build: null
+  kernel: null
+  adapter: null
+  code_url: "https://github.com/OleSpjeldnas/scidis-discoveries/tree/0b708bb185b41d2ce6ef97c34c95385a57c0c2a5"
+  checkpoint_url: "https://github.com/OleSpjeldnas/scidis-discoveries/releases/download/qmbl-pilot-2026-12-18/ls2.msgpack"
+  checkpoint_sha256: "5df880a25e2e9eff3e1ae177f184d92d518d56eb10286531d6c1bd27949a5f4b"
+  licence: "MIT"
+compute:
+  hardware: "1 CUDA GPU on Google Colab"
+  gpu_hours: 0.75153078
+  cpu_core_hours: null
+  notes: "Sum of both score wall times on cuda:0. Excludes training, development and CPU work."
+paper: null
+date: "2026-12-18"

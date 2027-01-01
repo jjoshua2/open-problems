@@ -1,0 +1,110 @@
+# op_verify.py logpsi-check --state python:u8-nf132/stripes/host_gen.py:build --params u8-nf132/state.npz
+host_gen: L=288 nup=132 nho=156 U=8.0 keys=['b4_site', 'back_site', 'u', 'w', 'z']
+{
+ "n": 64,
+ "max_abs_dlog_abs": 2.8421709430404007e-12,
+ "max_abs_dphase": 2.4492935982947064e-16,
+ "pass": true,
+ "framework": "python",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+
+# op_verify.py score --seed 1 --max-hours 4 (one H100; spec recorded as python:qmbl/stripes/host_gen.py:build, same files)
+host_gen: L=288 nup=132 nho=156 U=8.0 keys=['b4_site', 'back_site', 'u', 'w', 'z']
+[score] Hubbard/rectangular-6x48_288_P_132_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 4.0 h; seed 1
+[score] burn-in 256/256 sweeps per chain, 0.3 min
+[score] local-energy check (block 0): max |dE| 2.26e-11, pass True
+[score] 8192 samples, 5.3 min, E_total -193.713394, sigma_total 0.066
+[score] 16384 samples, 9.8 min, E_total -193.792454, sigma_total 0.0444
+[score] 24576 samples, 14.5 min, E_total -193.813289, sigma_total 0.0428
+[score] 32768 samples, 19.0 min, E_total -193.811614, sigma_total 0.0314
+[score] 40960 samples, 23.6 min, E_total -193.791599, sigma_total 0.0305
+[score] 49152 samples, 28.3 min, E_total -193.801617, sigma_total 0.0295
+[score] 57344 samples, 33.3 min, E_total -193.809838, sigma_total 0.0291
+[score] 65536 samples, 38.3 min, E_total -193.809577, sigma_total 0.0213
+[score] 73728 samples, 43.1 min, E_total -193.808300, sigma_total 0.0209
+[score] 81920 samples, 48.1 min, E_total -193.820622, sigma_total 0.0208
+[score] 90112 samples, 52.9 min, E_total -193.817958, sigma_total 0.0207
+[score] 98304 samples, 57.8 min, E_total -193.814345, sigma_total 0.0206
+[score] 106496 samples, 62.4 min, E_total -193.817768, sigma_total 0.0208
+[score] 114688 samples, 67.0 min, E_total -193.814331, sigma_total 0.0207
+[score] 122880 samples, 71.5 min, E_total -193.817032, sigma_total 0.0209
+[score] 131072 samples, 76.0 min, E_total -193.820600, sigma_total 0.0151
+[score] E/site -0.67298820 +- 5.2e-05, status warn, qualified True, 131072 samples, 1.27 h
+
+# op_verify.py score --seed 2 --max-hours 4 (one H100; spec recorded as python:qmbl/stripes/host_gen.py:build, same files)
+host_gen: L=288 nup=132 nho=156 U=8.0 keys=['b4_site', 'back_site', 'u', 'w', 'z']
+[score] Hubbard/rectangular-6x48_288_P_132_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 4.0 h; seed 2
+[score] burn-in 256/256 sweeps per chain, 0.3 min
+[score] local-energy check (block 0): max |dE| 5.74e-12, pass True
+[score] 8192 samples, 6.0 min, E_total -193.692078, sigma_total 0.0705
+[score] 16384 samples, 11.4 min, E_total -193.755201, sigma_total 0.0428
+[score] 24576 samples, 16.7 min, E_total -193.804071, sigma_total 0.043
+[score] 32768 samples, 22.0 min, E_total -193.795850, sigma_total 0.033
+[score] 40960 samples, 27.2 min, E_total -193.813965, sigma_total 0.0306
+[score] 49152 samples, 32.5 min, E_total -193.820102, sigma_total 0.0311
+[score] 57344 samples, 37.8 min, E_total -193.835346, sigma_total 0.0303
+[score] 65536 samples, 43.1 min, E_total -193.842476, sigma_total 0.0215
+[score] 73728 samples, 48.4 min, E_total -193.850455, sigma_total 0.0215
+[score] 81920 samples, 53.8 min, E_total -193.853920, sigma_total 0.0209
+[score] 90112 samples, 59.1 min, E_total -193.850313, sigma_total 0.0215
+[score] 98304 samples, 64.5 min, E_total -193.853955, sigma_total 0.0214
+[score] 106496 samples, 69.8 min, E_total -193.843050, sigma_total 0.0215
+[score] 114688 samples, 75.2 min, E_total -193.844086, sigma_total 0.0217
+[score] 122880 samples, 80.6 min, E_total -193.848562, sigma_total 0.0215
+[score] 131072 samples, 85.8 min, E_total -193.843619, sigma_total 0.0151
+[score] E/site -0.67306812 +- 5.3e-05, status warn, qualified True, 131072 samples, 1.43 h
+
+# op_verify.py combine score_seed1.json score_seed2.json
+{
+ "instance_id": "Hubbard/rectangular-6x48_288_P_132_8",
+ "verifier": "op-verify 1 (qrec_verify v1.12)",
+ "measurements": [
+  {
+   "seed": 1,
+   "energy_per_site": -0.6729881954315657,
+   "sigma_per_site": 5.249541945676077e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 4557.452287153001,
+   "state_hash": "a5cae4a99809a96b",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.12)"
+  },
+  {
+   "seed": 2,
+   "energy_per_site": -0.6730681212487866,
+   "sigma_per_site": 5.252437462354071e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 5150.158167413,
+   "state_hash": "a5cae4a99809a96b",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.12)"
+  }
+ ],
+ "variants": [
+  "first",
+  "first"
+ ],
+ "second_sampler": false,
+ "agreement_sigmas": 1.076293963353659,
+ "energy_per_site": -0.6730281363037096,
+ "sigma_per_site": 3.713010004272836e-05,
+ "energy_total": -193.83210325546838,
+ "sigma_total": 0.010693468812305767,
+ "target": {
+  "energy_per_site": -0.6726909722222223,
+  "sigma_per_site": 3.125e-05,
+  "method": "VMC",
+  "reference": "[code](https://github.com/varbench/methods/blob/main/scripts/Hubbard/rectangular-6x48_288_P_132_8/VMC-stripes/vmc_hubbard.sh)"
+ },
+ "gap": -0.0005012168966286294,
+ "new_record": true,
+ "below_estimates": [],
+ "problems": [],
+ "verified": true,
+ "claim_ready": true
+}

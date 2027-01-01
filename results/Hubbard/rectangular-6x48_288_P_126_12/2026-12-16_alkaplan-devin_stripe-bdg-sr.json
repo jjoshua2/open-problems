@@ -1,0 +1,69 @@
+{
+ "entry": "submissions/Hubbard/rectangular-6x48_288_P_126_12/2026-12-16_alkaplan-devin_stripe-bdg-sr",
+ "instance_id": "Hubbard/rectangular-6x48_288_P_126_12",
+ "system": "Stripe BdG Jastrow-backflow SR (Devin)",
+ "team": "Alex Kaplan / Devin",
+ "ai_involvement": "ai",
+ "ai_model": "Devin (Cognition AI)",
+ "harness": "Devin",
+ "energy_per_site": -0.62668361,
+ "sigma_per_site": 0.0000462,
+ "remeasured": {
+  "energy_per_site": -0.6267278652251724,
+  "sigma_per_site": 0.000041456636101615335,
+  "agreement_sigmas": 0.713
+ },
+ "measured": "2026-12-23",
+ "verifier": "op-verify 1 (qrec_verify v1.14.1)",
+ "target_at_measurement": {
+  "energy_per_site": -0.6255555555555555,
+  "sigma_per_site": 0.00003472222222222222,
+  "method": "VMC",
+  "reference": "[code](https://github.com/varbench/methods/blob/main/scripts/Hubbard/rectangular-6x48_288_P_126_12/VMC-stripes/vmc_hubbard.sh)"
+ },
+ "gap_at_measurement": -0.0018032841918294382,
+ "new_record_at_measurement": true,
+ "verified": true,
+ "verification": "spot check",
+ "flags": [],
+ "measurements": [
+  {
+   "seed": 4128689469,
+   "energy_per_site": -0.6266983777626377,
+   "sigma_per_site": 0.000059921603444749354,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 9533.170854913944,
+   "state_hash": "77f15b9f51d5da60",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.1)"
+  },
+  {
+   "seed": 3139921575,
+   "energy_per_site": -0.6267549379663728,
+   "sigma_per_site": 0.000057415723390203945,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 8368.43467149802,
+   "state_hash": "77f15b9f51d5da60",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.1)"
+  }
+ ],
+ "compute": {
+  "hardware": "1x NVIDIA T4 (SR training, measurements), short NVIDIA H100 80GB tests",
+  "gpu_hours": 9,
+  "cpu_core_hours": null,
+  "notes": "about 2 T4-hours of SR, 6.7 T4-hours for the two verifier measurements; the state needs cupy-cuda12x in the verifier environment"
+ },
+ "licence": "Apache-2.0",
+ "links": {
+  "code": "https://github.com/alkaplan/qmbl-hubbard-6x48/tree/058aed0c52b4c2f741f09bb846851a95dcb75ded",
+  "checkpoint": "https://github.com/alkaplan/qmbl-hubbard-6x48/raw/058aed0c52b4c2f741f09bb846851a95dcb75ded/u12-nf126/srb63.npz",
+  "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/Hubbard_rectangular-6x48_288_P_126_12_2026-12-16_alkaplan-devin_stripe-bdg-sr.npz",
+  "paper": null,
+  "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/31"
+ }
+}

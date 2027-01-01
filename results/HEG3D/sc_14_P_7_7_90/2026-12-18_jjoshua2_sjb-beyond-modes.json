@@ -1,0 +1,85 @@
+{
+ "entry": "submissions/HEG3D/sc_14_P_7_7_90/2026-12-18_jjoshua2_sjb-beyond-modes",
+ "instance_id": "HEG3D/sc_14_P_7_7_90",
+ "system": "Slater-Jastrow-backflow + modes backflow + higher-shell collective backflow + 28-orbit charge bispectrum (Grok Bot & ChatGPT Codex, base state by patunz)",
+ "team": "jjoshua2",
+ "ai_involvement": "ai",
+ "ai_model": "Grok Bot + ChatGPT Codex",
+ "harness": "Grok Bot",
+ "energy_per_site": -0.008521916277164383,
+ "sigma_per_site": 2.6556760334294924e-7,
+ "remeasured": {
+  "energy_per_site": -0.008522383087684823,
+  "sigma_per_site": 2.68538002362456e-7,
+  "agreement_sigmas": 1.236
+ },
+ "measured": "2026-12-26",
+ "verifier": "op-verify 1 (qrec_verify v1.14.1)",
+ "target_at_measurement": {
+  "energy_per_site": -0.00824671,
+  "sigma_per_site": 4.295e-7,
+  "method": "VMC",
+  "reference": "patunz, https://github.com/patunz/qmbl-heg2d @ 7ea9812, QMBL: Open Problems entry 2026-12-09_patunz_sjb (unpublished, https://github.com/quantum-many-body-leaderboard/open-problems/pull/7)"
+ },
+ "gap_at_measurement": -0.033371644833440454,
+ "new_record_at_measurement": true,
+ "verified": true,
+ "flags": [],
+ "measurements": [
+  {
+   "seed": 1432301210,
+   "energy_per_site": -0.008522380942879727,
+   "sigma_per_site": 3.928426226255536e-7,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 158.7468443469843,
+   "state_hash": "01887a8c9114c410",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.1)"
+  },
+  {
+   "seed": 1107500383,
+   "energy_per_site": -0.00852238496899585,
+   "sigma_per_site": 3.679213464807706e-7,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 156.34957061801106,
+   "state_hash": "01887a8c9114c410",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.1)"
+  }
+ ],
+ "compute": {
+  "hardware": "8-core Intel Xeon CPU virtual machine, no GPU",
+  "gpu_hours": 0,
+  "cpu_core_hours": 0.27,
+  "notes": "Updated stated energy from two unmodified op_verify.py v1.14.2 scores with 65536 samples each (seeds 2193202363 and 3326466966), combined with op_verify.py combine; raw scorecards at https://github.com/jjoshua2/open-problems/pull/11. State and weights unchanged. Earlier short run: One op_verify.py v1.11 score (CPU, local-energy evaluation split via a resumable wrapper that only splits evaluation and checkpoints progress) with 4096 samples, seed 171217; 150-parameter beyond-modes state (base 36 + node 23 + field 57 + node_ext 6 + bisp 28). Modes state by ChatGPT Codex from jjoshua2/open-problems branch heg-periodic-fields commit 1ec3a082 (research/heg-periodic-fields/modes/README.md)."
+ },
+ "licence": "Apache-2.0",
+ "links": {
+  "code": "https://github.com/jjoshua2/open-problems/tree/d3c82a7e9926c31d32b1439338414a82b2a98a3f",
+  "checkpoint": "https://github.com/jjoshua2/open-problems/raw/d3c82a7e9926c31d32b1439338414a82b2a98a3f/qmbl-heg3d-beyond-modes/states/sc_14_P_7_7_90/params.npz",
+  "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/HEG3D_sc_14_P_7_7_90_2026-12-18_jjoshua2_sjb-beyond-modes.npz",
+  "paper": null,
+  "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/65"
+ },
+ "second_measurement": {
+  "seed": 1100469697,
+  "energy_per_site": -0.008522459410686047,
+  "sigma_per_site": 4.3897720197514815e-7,
+  "status": "warn",
+  "qualified": true,
+  "n_samples": 65536,
+  "wall_s": 96.59879986697342,
+  "state_hash": "01887a8c9114c410",
+  "variant": "second",
+  "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+  "measured": "2026-12-26",
+  "paired_with_seed": 1432301210,
+  "agreement_sigmas": 0.133,
+  "claim_ready": true,
+  "problems": []
+ }
+}
