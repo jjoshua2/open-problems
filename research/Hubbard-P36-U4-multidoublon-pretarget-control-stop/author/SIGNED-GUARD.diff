@@ -1,0 +1,36 @@
+--- ORIGINAL.py	2026-12-31 21:37:51.255417318 -0500
++++ author.py	2026-12-31 21:37:51.288535707 -0500
+@@ -23,6 +23,14 @@
+  if not mask>>a&1 or mask>>b&1:return None
+  sign=(-1)**((mask&((1<<a)-1)).bit_count());q=mask^(1<<a)
+  sign*=(-1)**((q&((1<<b)-1)).bit_count());return q^(1<<b),-sign
++def signed_check(m,a,b):
++ v=hop(m,a,b)
++ if not (m>>a&1) or m>>b&1:assert v is None;return
++ between=((1<<max(a,b))-1)^((1<<(min(a,b)+1))-1)
++ expected=(m^(1<<a)^(1<<b),-(-1)**((m&between).bit_count()))
++ assert v==expected
++ # Mandatory sign-flip negative control.
++ assert (expected[0],-expected[1])!=v
+ def D(m,n):return sum(m>>(2*i)&3==3 for i in range(n))
+ def local(m,a,b,n,delta):
+  out={}
+@@ -75,6 +83,8 @@
+   for m in range(256):
+    if D(m,4)==1 and z in local(m,a,b,4,1):pre.append((a,b,m))
+  assert len({(a,b) for a,b,m in pre})==2
++ for m in range(256):
++  for a,b in [(0,6),(6,0),(1,7),(7,1)]:signed_check(m,a,b)
+  assert star_check()[-1]==[4,28,4]
+  print('PASS exact toy signed local wedge, D1 embedding, shared output, all star PSD and negative star/diagonal controls')
+ def run():
+@@ -107,6 +117,9 @@
+   h,d=[i for i in range(36) if i not in (a,b)][:2]
+   spect=[i for i in range(36) if i not in (a,b,h,d)];base=(3<<(2*d))|sum((1 if j<16 else 2)<<(2*i) for j,i in enumerate(spect));m=base|(1<<(2*a))|(2<<(2*b));r=base|(2<<(2*a))|(1<<(2*b))
+   assert m.bit_count()==r.bit_count()==36 and D(m,36)==D(r,36)==1
++  for q in (m,r):
++   for i,j in [(a,b),(b,a)]:
++    for spin in range(2):signed_check(q,2*i+spin,2*j+spin)
+   x,y=local(m,a,b,36,1),local(r,a,b,36,1)
+   assert dot(x,x)==dot(y,y)==2 and dot(x,y)==-2;embeds+=1
+  # Same exact local occupancy preserving/reverse categorization: enumerate 16 local states.

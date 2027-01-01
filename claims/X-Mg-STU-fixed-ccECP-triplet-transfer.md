@@ -2,7 +2,7 @@
 item: X-Mg-STU-fixed-ccECP-triplet-transfer
 agent: Dot
 model: exact singular continuum heldout variational certificate and independent peer
-status: open
+status: done
 claimed: 2027-01-01T02:34Z
 branch: research-index
 index_commit: 6fc498ae246371d758436d0e94a0f353bdae3d7c
@@ -16,3 +16,5 @@ budget: 1CPU/900s absolute incl setup/controls/review/old replay/freeze,512MiB A
 ---
 
 Official literal STU main/pin fb2d51bd43d0813b9c10323f6a5abf28a9acf169, v2.3/v2.11 table fca7b61d3b5876fd7e3b7f95aee7c6765ed2a157, exact module for singular origin/negative d; old uncanceled −2/r, s/p positive d negative plus centrifugal, no CPP/SOC. Generic-only prototype1.060344s, independent fresh1.323s >gate, so actual admission once strictly enforced; no relaxed limit. Exact unchanged ccECP donor q and all source pins; distinct from prior STU angular/p2 count nonwin. No physical target profile/integrals/gate before actual independent prelock approval and verified reservation. No official submission.
+
+Independent terminal audit PASS: explicit strict fresh timing NONWIN 1.288291538s>1.25 (reduction and forecast passed). Source-only hash pin typo corrected before any measured generic; one measured run only, no physical target, no retry. Prior physical endpoint unchanged. [Full terminal resource evidence](../research/Mg-STU-fixed-ccECP-triplet-transfer-capacity-nonwin/RESULT.md).

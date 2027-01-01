@@ -1,0 +1,9 @@
+# Literal Mg STU fixed donor — resource-only pretarget NONWIN
+
+The authorized fixed Stuttgart trial transfer did not enter physical evaluation. Initial exact source control failed on a missing literal substring in expected design manifest pin; before any measured generic or physical arithmetic, the original artifact was frozen and one narrowly authorized correction restored the exact full hash. Independent source review confirms only that literal changed; original clock preserved02:36:07→02:51:07.
+
+The **single fresh generic** measured old subset0.20559263299946906s plus remaining1.082698904996505s, combined1.288291537995974s exceeded the fixed **≤1.25s** admission. Reduction28.22425343626951% vs old baseline passes, predicted779.3546075834711s <850 and evidence36,591,446.5B <112MiB, RSS21852KiB. All43R/13G/13H and old raw exact generic controls (including signed singular/negative d) passed. But all admission gates were mandatory, so stopped **before physical donor restoration, old parent replay, target profiles/integrals, matrix, q/candidate/fit or energy gate**. No repeat or extended cap. This is a pretarget capacity nonwin, not a physical STU nonwin; previous upper and physical floors unchanged.
+
+Independent terminal audit authenticated source/claim, earlier and corrected PRELOCK, complete generic/terminal raw bytes, original clock, exact resource arithmetic and absence of actual target execution. FINAL78fb56e339c2e9274eb8797303d38210a301ebed4e3b5a07adb5b7ed7ba94620, TERMINAL9d7e161bb0cc675056e8e1348b6d239d23a659df07965f9588b5e2b5f7d4c370. All74 file hashes independently restored, original source failure preserved.
+
+Reassemble: `cat transport/evidence.part-* > evidence.tar.zst`; archive SHA3fae779e8fba25254292f4026e5dc3b0563284e472db4547a19dcd0e373c8672. Extract in new folder, `sha256sum -c PRELOCK.sha256 && sha256sum -c FINAL.sha256`. No numerical rerun needed.

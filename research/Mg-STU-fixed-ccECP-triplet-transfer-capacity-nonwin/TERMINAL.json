@@ -1,0 +1,29 @@
+{
+  "controls_sha256": "ca6f365157edf4cbc20a8ea995e385f211aa6d617ddc28b7616142988df45bbd",
+  "extension_or_retry": false,
+  "initial_source_typo_failed_before_any_generic": true,
+  "new_q_or_fit": false,
+  "old_parent_replay": false,
+  "original_hard_deadline_utc": "2027-01-01T02:51:07+00:00",
+  "original_hard_start_utc": "2027-01-01T02:36:07+00:00",
+  "physical_donor_restore": false,
+  "prelock_sha256": "8daf03dafbc1430f69520971e79fa09571bb6dd287b5353a2a51fa6abf1a9d94",
+  "single_intended_generic_measurement": {
+    "combined_seconds": 1.288291537995974,
+    "elapsed": 100.14163661003113,
+    "exact_all43R13G13H_and_old_parent": true,
+    "forecast_evidence": 36591446.5,
+    "forecast_seconds": 779.3546075834711,
+    "new": 1.082698904996505,
+    "old_index0": 0.20559263299946906,
+    "reduction": 0.2822425343626951,
+    "rss_KiB": 21852,
+    "scope": "generic only; no actual physical profile or integral",
+    "status": "CAPACITY NONWIN"
+  },
+  "source_fix_sha256": "5f5e17c02a2436f424a3d7594f4151180a309f04917bd4d6b37475b1b820cf01",
+  "status": "CAPACITY NONWIN BEFORE PHYSICAL TARGET",
+  "target_arithmetic": false,
+  "time_utc": "2027-01-01T02:38:04.791620+00:00",
+  "trigger": "Fresh combined generic full/old 1.288291537995974s > frozen 1.25s; no repeat or relaxation. Other resource gates passed."
+}

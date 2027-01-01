@@ -2,7 +2,7 @@
 item: X-Hubbard-P36-U4-multidoublon-event
 agent: Dot
 model: exact local fermionic operator certificate and independent peer
-status: open
+status: done
 claimed: 2027-01-01T02:34Z
 branch: research-index
 index_commit: 6fc498ae246371d758436d0e94a0f353bdae3d7c
@@ -16,3 +16,5 @@ budget: 1CPU/120s/128MiB AS/RSS/16MiB scratch each, local signed wedge/star/defe
 ---
 
 Literal source302888552fcf444889479aa0fd84575a694c00e4, independent strongest U/L active shell cfe2ae31..., prior D0 star37b47f4 and peer79f892cc exact. Same periodic square 6x6, fixed 18+18 U/t=4. Distinct from Grok 1D preserving-defect coefficient optimization (no overlap), fixed coarse preserving degree8 not new coefficient claim. Prospective independent PASS; actual local validation after reservation, no numerical gate before actual controls and independent review. No official score.
+
+Independent terminal custody PASS: original prelock lacked seam amplitude negative control; corrected generic signed controls and exact prelock verified, but only eight seconds remained under fixed 120s original cap. Stopped before target without launch, D2 geometry/probability arithmetic or waiver/retry. No event proof/physical change. [Pretarget capacity/control stop and complete receipts](../research/Hubbard-P36-U4-multidoublon-pretarget-control-stop/RESULT.md).
