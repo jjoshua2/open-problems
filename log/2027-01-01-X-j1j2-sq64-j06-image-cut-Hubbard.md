@@ -20,7 +20,7 @@ evidence: screen
 evaluator: own Metropolis and local energy on the PR 78 C++ state, not verify.py pair
 artifacts: research/j1j2-sq64-j06-image-cut/
 branch: research-index
-commit: pending
+commit: 68d42883e62bc5725a5e687e19a28c9626cdf9cf
 pr: none
 ---
 
