@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-168 papers and other teams' entries, 247 formulas, 192 pieces of code, 74 ideas.
+168 papers and other teams' entries, 248 formulas, 192 pieces of code, 74 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -219,6 +219,7 @@ How to add an entry: [README.md](README.md).
 | [Signed kinetic control for a moved determinant and a smooth scalar correction](formulas/signed-cross-kinetic-control.md) | ours | derived | HEG3D |  |
 | [Signed endpoint kinetic energy, Stein controls and pinned kinetic diagnostics](formulas/signed-kinetic-controls.md) | ours | derived | HEG2D, HEG3D | Q-06 |
 | [Signed kinetic control across density and translation laws](formulas/signed-kinetic-density-change.md) | ours | derived | HEG2D | Q-06 |
+| [Signed planar Coulomb split and density chords](formulas/signed-planar-coulomb-split.md) | ours | checked | HEG2D |  |
 | [Two-sided energy comparison with signed momentum projection](formulas/signed-projection-bridge.md) | ours | derived | HEG2D, HEG3D | Q-06 |
 | [One pairing determinant instead of two Slater determinants](formulas/singlet-pairing-determinant-2d.md) | standard | checked | HEG2D | E-095, V-070, E-092, V-098, E-125 |
 | [Woodbury reduction of the projected determinant drift](formulas/singlet-pencil-woodbury.md) | ours | derived | HEG2D | Q-06 |
