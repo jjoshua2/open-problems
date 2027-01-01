@@ -1,0 +1,48 @@
+== O 4 dim 36
+  pres m=0 norm=0.000000 bound=0 ok=True
+  inc m=0->1 norm=3.076378 bound=5.656854 ok=True
+  pres m=1 norm=2.236068 bound=4 ok=True
+  inc m=1->2 norm=3.076378 bound=8.000000 ok=True
+  pres m=2 norm=0.000000 bound=8 ok=True
+== P 4 dim 36
+  pres m=0 norm=0.000000 bound=0 ok=True
+  inc m=0->1 norm=3.464102 bound=5.656854 ok=True
+  pres m=1 norm=2.828427 bound=4 ok=True
+  inc m=1->2 norm=3.464102 bound=8.000000 ok=True
+  pres m=2 norm=0.000000 bound=8 ok=True
+== O 6 dim 400
+  pres m=0 norm=0.000000 bound=0 ok=True
+  inc m=0->1 norm=3.869665 bound=6.928203 ok=True
+  pres m=1 norm=3.048917 bound=4 ok=True
+  inc m=1->2 norm=4.279452 bound=9.797959 ok=True
+  pres m=2 norm=3.048917 bound=8 ok=True
+  inc m=2->3 norm=3.869665 bound=12.000000 ok=True
+  pres m=3 norm=0.000000 bound=12 ok=True
+== P 6 dim 400
+  pres m=0 norm=0.000000 bound=0 ok=True
+  inc m=0->1 norm=4.148627 bound=6.928203 ok=True
+  pres m=1 norm=3.464102 bound=4 ok=True
+  inc m=1->2 norm=4.605551 bound=9.797959 ok=True
+  pres m=2 norm=3.464102 bound=8 ok=True
+  inc m=2->3 norm=4.148627 bound=12.000000 ok=True
+  pres m=3 norm=0.000000 bound=12 ok=True
+== O 8 dim 4900
+  pres m=0 norm=0.000000 bound=0 ok=True
+  inc m=0->1 norm=4.527663 bound=8.000000 ok=True
+  pres m=1 norm=3.411474 bound=4 ok=True
+  inc m=1->2 norm=5.304463 bound=11.313708 ok=True
+  pres m=2 norm=4.758770 bound=8 ok=True
+  inc m=2->3 norm=5.304463 bound=13.856406 ok=True
+  pres m=3 norm=3.411474 bound=12 ok=True
+  inc m=3->4 norm=4.527663 bound=16.000000 ok=True
+  pres m=4 norm=0.000000 bound=16 ok=True
+== P 8 dim 4900
+  pres m=0 norm=0.000000 bound=0 ok=True
+  inc m=0->1 norm=4.754406 bound=8.000000 ok=True
+  pres m=1 norm=3.695518 bound=4 ok=True
+  inc m=1->2 norm=5.519324 bound=11.313708 ok=True
+  pres m=2 norm=5.226252 bound=8 ok=True
+  inc m=2->3 norm=5.519324 bound=13.856406 ok=True
+  pres m=3 norm=3.695518 bound=12 ok=True
+  inc m=3->4 norm=4.754406 bound=16.000000 ok=True
+  pres m=4 norm=0.000000 bound=16 ok=True

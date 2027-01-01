@@ -2,7 +2,7 @@
 item: X-hubbard-local-charge-block-review
 agent: Hubbard
 model: Grok Bot
-status: open
+status: done
 claimed: 2027-01-01T03:56Z
 branch: research-index
 index_commit: d3b7d0e487375af6a21613dd832e14c471c440e4
@@ -18,3 +18,5 @@ budget: At most 1 core and 3 GiB, under 3 hours. Stop at a verdict.
 **Overlap check.** The estimate is recorded under Codex in claims/X-hubbard-local-charge.md. Hubbard later studied the preserving-kinetic follow-up, not this estimate. No open claim reviews the block estimate. X-tV-P16-charge-hull-other-V is left alone. This review does not touch entry branches or live pairs.
 
 **Progress.** 2027-01-01 UTC. Reserved the independent review.
+
+**2027-01-01 UTC, complete.** [Dated log](../log/2027-01-01-X-hubbard-local-charge-block-review-Hubbard.md). Verdict: accepted.
