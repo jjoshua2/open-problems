@@ -196,15 +196,16 @@ def polish(bas,A0,L,single,double,clip=1e-6):
  for q in list(L):ev[q]=np.linalg.eigh(L.pop(q))
  return {q:x for q,(x,_) in ev.items()},{q:V for q,(_,V) in ev.items()}
 def main(name,start=None,single=0,double=1,clip=1e-6,out=None):
- """start: optional file with a first L (upper triangles per spin); without it L is found from zero (18 sites: about an hour on 4 cores)."""
+ """out: writes the final L in double precision; start=that file single=0 double=0 then checks it without changing it.
+ start: optional file with a first L (upper triangles per spin); without it L is found from zero (18 sites: about an hour on 4 cores)."""
  w.TEMP,J2,X=w.load(name);assert w.geometry_ok()
  good=[n for n in (36,48,64,100,108,144,196,256,300,324,400,576,768,900,1200,1728,1764) if w.fits(n)];print('J2 =',J2,': the argument holds for the infinite lattice and the periodic cells with',good,'sites',flush=True)
  bas=Basis();w.say('basis, error',max(max(e) for *_,e in bas.blocks));A0,err=exponent(bas,X,w.TEMP);w.say('operator K')
  if start:
   z=np.load(start);L={}
-  for q,n in w.paths(len(w.SITES)-1).dim.items():x=np.zeros((n,n),w.f32);x[np.triu_indices(n)]=z[str(q)];L[q]=x+x.T-np.diag(np.diag(x))
+  for q,n in w.paths(len(w.SITES)-1).dim.items():x=np.zeros((n,n),float if z[str(q)].dtype==float else w.f32);x[np.triu_indices(n)]=z[str(q)];L[q]=x+x.T-np.diag(np.diag(x))
   vals,V=polish(bas,A0,L,single,double,clip)
  else:vals,V=w.shield(bas,A0) if len(w.SITES)<18 else w.shield(bas,A0,(4,),20,((1.3,0.),(1.,0.),(1.,0.)),clip=clip)
- if out:np.savez(out,**{str(q):((V[q]*vals[q])@V[q].T)[np.triu_indices(len(V[q]))].astype(np.float16) for q in V})
+ if out:np.savez(out,**{str(q):((V[q]*vals[q])@V[q].T)[np.triu_indices(len(V[q]))].astype(float) for q in V})
  v=F(math.floor(certify(bas,A0,err,w.TEMP,vals,V)*10**7),10**7);print('PROVED: energy per site >=',v,'=',float(v))
 if __name__=='__main__':a=dict(x.split('=') for x in sys.argv[2:]);main(sys.argv[1],a.get('start'),int(a.get('single',0)),int(a.get('double',1)),float(a.get('clip',1e-6)),a.get('out'))

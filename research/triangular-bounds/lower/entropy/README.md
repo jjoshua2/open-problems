@@ -108,7 +108,7 @@ An audit found that `floor.py` takes a maximum of two rounding errors where thei
 of `research/certified-triangular-entropy-corrected19` (commit e25a5df5958fa46eb14e343efef6d8fb30df284b). Use it for proofs; its floors for the 16-site data are -0.5684406 (J2 = 0) and -0.5283923 (J2 = 1/8).
 
 `c18_J2_0.npz` holds T and X for 18 sites (overlaps of 14, 13, 13 and 10 sites, 616,000 numbers). The condition then needs 35 different sites, which every periodic cell from 100 to 1764 sites has.
-A start for L (`L18.npz`, 130 MB, kept outside the repository because of its size) saves most of the time:
+A start for L (`L18.npz`, 130 MB, kept outside the repository because of its size; files, hashes and links in `WITNESS-18.md`) saves most of the time:
 
     OPENBLAS_NUM_THREADS=4 python corrected.py c18_J2_0.npz start=L18.npz single=6 double=3 clip=3e-7     # 25 minutes, 7 GB, with exchange.so
     OPENBLAS_NUM_THREADS=4 python corrected.py c18_J2_0.npz                                               # finds L from zero, about an hour
