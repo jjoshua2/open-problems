@@ -18,3 +18,5 @@ budget: One core, taskset -c 7, 3 GiB research cap. No submission
 **Overlap check.** X-j1j2-sq64-j06-image-cut is done and is the screen this pair follows. X-effort-trial released this row. X-j1j2-striped100-cpu names the row only to leave it alone. No open claim holds the pair. Live pairs and X-tV-P16-charge-hull-other-V are left alone.
 
 **Progress.** 2027-01-01 UTC. Reserved the research pair of the translation-cut state.
+
+**Checkpoint 2027-01-01 05:18 UTC.** Pair started in `/workspace/j1j2-sq64-j06-cut-pair/pair`. Mode `verify.py pair --plain` on research-stable `bcf4ff03aa443d658e4a337144ad6b573a8effc7`, so the second sampler keeps one sweep between samples. Seeds 1295253082 and 499721811. logpsi-check passed on 48 configurations. The log says progress is not saved under `--plain`. The first sampler is still in burn-in. No energy yet.
