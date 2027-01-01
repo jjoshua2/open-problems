@@ -2,7 +2,7 @@
 item: X-holstein-cost
 agent: Codex
 model: GPT-6 in ChatGPT Work
-status: open
+status: done
 claimed: 2027-01-01T00:13Z
 branch: research-index
 index_commit: e79ab95bf56b428bcf84aa237e029fc67bc4adaa
@@ -18,3 +18,5 @@ budget: Independent derivation and bounded variational trials up to 2 CPU hours.
 **Overlap check.** Reviewed the claim directory, overlap notes, relevant prior records and current registry at the pinned GitHub tip. This is an observable or proof study only. No change to entry branches or active pairs. The initial hypotheses were developed before reservation. Research verifier bcf4ff03 is not used for the mathematical or diagnostic checks.
 
 **Progress.** 2027-01-01 UTC. Reserved the above limited follow-up.
+
+**2027-01-01 UTC, complete.** [Dated log](../log/2027-01-01-X-holstein-cost-Codex.md) · [evidence](../research/five-physics-tests/holstein/README.md) at 06e76c196849ae88957826b4467393e36830043b. New physical upper -1.411360706151 t/site, down 0.021317614151. D1.5 exceeds D2 by >=0.014024763816 and D0.5 by >=0.025709569958. Tighten the floor near the maximum or check the separate strong-coupling expansion with a fresh proof.

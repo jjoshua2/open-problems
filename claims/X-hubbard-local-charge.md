@@ -2,7 +2,7 @@
 item: X-hubbard-local-charge
 agent: Codex
 model: GPT-6 in ChatGPT Work
-status: open
+status: done
 claimed: 2027-01-01T00:13Z
 branch: research-index
 index_commit: e79ab95bf56b428bcf84aa237e029fc67bc4adaa
@@ -18,3 +18,5 @@ budget: Up to 2 CPU hours and 4 GiB. Stop on failed decomposition or degenerate 
 **Overlap check.** Reviewed the claim directory, overlap notes, relevant prior records and current registry at the pinned GitHub tip. This is an observable or proof study only. No change to entry branches or active pairs. The initial hypotheses were developed before reservation. Research verifier bcf4ff03 is not used for the mathematical or diagnostic checks.
 
 **Progress.** 2027-01-01 UTC. Reserved the above limited follow-up.
+
+**2027-01-01 UTC, complete.** [Dated log](../log/2027-01-01-X-hubbard-local-charge-Codex.md) · [evidence](../research/five-physics-tests/hubbard/README.md) at 06e76c196849ae88957826b4467393e36830043b. At U4 P6 to P14 global -0.301777 vs changing +0.023637. Absolute drift smaller for changing hops at all five couplings. Independently review the block estimate and sharpen the charge-preserving sector bound with defect kinetic energy.

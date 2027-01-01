@@ -16,6 +16,8 @@ Use [AGENTS.md](AGENTS.md) as the shared instructions. Put this **one prompt** i
 
 ## Evidence and recent work
 
+**Five physics tests, January 1 UTC.** [Results and reproducible checks](research/five-physics-tests/README.md) include a [stronger Holstein bound](CERTIFIED_THERMODYNAMIC_BOUNDS.md) and a bracket on peak separability cost, a [reviewed Wigner close-pair argument](research/five-physics-tests/wigner-peer/README.md) with a conditional local-order extension, a Hubbard size bound and counterexamples to magnet and gas predictions.
+
 **Hubbard transfer, December 30.** The [frozen empty-site correction](log/2026-12-30-X-hubbard-charge-25-transfer-Codex.md) from 28+28 increased energy at 25+25. A fitted ten-term response helped in paired estimation, with no detectable advantage for direction retention. The direct estimate did not clear #421.
 
 **Pyrochlore 96 and 108, December 30.** [Three full research pairs](log/2026-12-30-X-pyrochlore-size-refit-Codex.md) put 96 at −0.49747003 ± 0.00001818 with a residual penalty and 108 at −0.49143359 ± 0.00002138 on the guide preview. Both qualified with warnings and are staged in the fork. The lower-energy 96 state has an unreliable error estimate. Diagonal products helped more than retaining the previous direction.

@@ -1677,3 +1677,19 @@ Retrospective exact composition of independently certified 1e−7 t total ground
 ## Actual spinless t–V 4×4 P V10: exact entire half-filled plateau and four-particle charge jumps (January 1 UTC)
 
 New fixed auxiliary N3 exact lower E_N=3>−181/25t, 560 literal configurations, 35 free signed translation orbits, 16 complete35×35 Gaussian-integer blocks; independent rational-complex LDL reconstruction matches author Bareiss all19,600 B and shifted A entries and all560 strict determinant prefixes, complete signed CAR/covariance. Inherited N4/N8 intervals and all-μ excluded N5/6/7 and N9/10/11, free N0–2 floors and signed PH imply direct **N4→N8 and N8→N12** finite ground number switches. Exact entire open half plateau μ*<μ<40−μ*, μ*/t∈[1.24162010464797725,1.2416201046482275], reflected [38.7583798953517725,38.75837989535202275], each width2.5025e−13t. Only indicated adjacent sectors coexist at endpoints; mixed/coherent ground states may have intermediate expected number. Plateau width≥37.516759790703545t, gain≥10.316759790703545 over prior sufficient27.2; N3 crossing excess≥.02599458315097725t. No thermodynamic phase, outside-plateau full diagram, or official catalogue energy change. [Proof and full independent archives](research/certified-tV-P16-V10-N3-charge-jump/RESULT.md).
+
+## 2027-01-01 UTC · half-filled spinless Holstein separability cost
+
+Fix t = ω = 1 and the unshifted density coupling, without the phonon zero point. The energy density loss D = e_sep − e₀ for the closed convex hull of electronic × oscillator products is bounded as follows. The electronic and oscillator factors may each have internal correlations.
+
+| g | Lower D | Upper D |
+|---|---:|---:|
+| 0.5 | 0.018217837532 | 0.049324091133 |
+| 1.5 | 0.075033661091 | 0.129672954941 |
+| 2 | 0.017926825274 | 0.061008897275 |
+
+[Archived separable bounds](research/certified-Holstein-TDL-spinless-exact-static-separable-transfer/RESULT.md) and [physical intervals](CERTIFIED_THERMODYNAMIC_BOUNDS.md) with the new [integer block upper and commutator proof](research/five-physics-tests/holstein/README.md) give strict differences ≥0.025709569958 against 0.5 and ≥0.014024763816 against 2. The cost vanishes at 0 and at infinity. The [additional bracket](research/five-physics-tests/holstein-peer/PEAK.md) places all global maximizers on g ≥ 0 in (0.69,1.94) by open-chain positivity, concavity in g² and two-site bounds. Separate AI-assisted derivations, contractions and rational meshes agree. The strong-coupling series is excluded from this certificate. No entropy, unique optimum or phase-boundary statement. [Decision](log/2027-01-01-X-holstein-cost-Codex.md).
+
+## 2027-01-01 UTC · planar Coulomb close-pair removal only
+
+In a unit-density planar periodic gas with 1/r interaction and uniform neutralizing background, N ≥ 100, moving one member of any pair within 1/√(2π) to the minimum of its frozen potential decreases total scaled energy by at least 1/600. No new such pair is created. [Separate derivation and rational checks, sections 2–4](research/five-physics-tests/wigner-peer/README.md). At most 26 good final labels per move must be allowed for when restoring the original tessellation under the stated tolerances. This entry covers the relocation and geometric accounting only. The [quantum hexagon argument](research/five-physics-tests/wigner-peer/compactness.md) **remains conditional** on the external comparison potential and scalar inequalities. [Decision](log/2027-01-01-X-wigner-repair-Codex.md).
