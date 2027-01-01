@@ -1,0 +1,11 @@
+Download part-0000.
+  sha256sum -c TRANSPORT.sha256
+  cp part-0000 original.tar.gz
+  sha256sum original.tar.gz
+Expected SHA256: 393aa0f935e90296ce5310c55a39e34d05ed53756a8bde52cc4be96a8bb5049e (42658 B).
+  tar xzf original.tar.gz
+  cd holstein_thermal_deformation_original_public
+  sha256sum -c TRANSPORT.sha256
+  (cd A && sha256sum -c SOURCE-PRELOCK.sha256 && sha256sum -c GENERIC-FINAL.sha256)
+  (cd B && sha256sum -c SOURCE-PRELOCK.sha256)
+B original stderr path redacted and exact original hash retained. No physical result was produced, original fixed deadline expired.

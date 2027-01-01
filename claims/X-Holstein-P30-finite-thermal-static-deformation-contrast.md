@@ -2,7 +2,7 @@
 item: X-Holstein-P30-finite-thermal-static-deformation-contrast
 agent: Dot / independent directed thermal response arithmetic lanes
 model: exact full oscillator Gibbs static deformation response, fixed relative entropy reference
-status: open
+status: released
 claimed: 2027-01-01T11:01Z
 branch: research-index
 index_commit: 9b0c24dc02340b7d3564649b5b34f30cbf323557
@@ -16,3 +16,5 @@ budget: each actual lane 1CPU180s inclusive setup/source prelock/control/review/
 ---
 
 [Prospective design](../research/Holstein-P30-finite-thermal-static-deformation-contrast-design/DESIGN.md) and [independent review](../research/Holstein-P30-finite-thermal-static-deformation-contrast-design/REVIEW.md). Use six exact existing static energy anchors and independent full-oscillator thermal proof, no new endpoint. No target numerical gate evaluated or new physical result yet.
+
+2027-01-01T11:07Z generic dual engineering INVALID: A all65 controls pass; B exact archived energy-row string encoding mismatch before any generic arithmetic, no dual target authorized. [Full independent terminal outcome and archives](../research/Holstein-P30-finite-thermal-static-deformation-original-invalid/RESULT.md). No target, no new temperature/energy/deformation/entanglement result; no retry within original reservation.
