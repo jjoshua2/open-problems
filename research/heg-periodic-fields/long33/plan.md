@@ -1,0 +1,7 @@
+# Changed propagation on the fixed shared fields
+
+[Reservation](https://github.com/jjoshua2/open-problems/blob/research-index/claims/X-heg-long33.md) · [first three batches](../matched33/README.md). The reservation defines the primary checks. Two independent batches each use 8 chains per phase and final twist at 128/33. Burn and retain 8192 cycles each with 11 leapfrog steps and the usual independent plain move. Both phases use the same compute schedule. Check the new means independently. No fresh training. Each batch and twist has equal weight.
+
+**Additional contrasts before seeing any long measurements.** The earlier C11 uniform-start energy warning led to a check across all four trials by a separate reviewer. All four uniform-start early-minus-late contrasts were negative, including both fluid twists. Treat this as exploratory on the earlier measurements. Test it prospectively by taking an equal-weight mean across the four trials for each start and their difference. Also check the C11 ordered-start time contrast of the paired price saving. Compare whole-chain paired deletions with a common 512-cycle calculation. Preserve each trial, start group and independent batch. Changing the dynamics and length together tests persistence without identifying which change was responsible.
+
+Record the previous official-protocol pin for context, but this study is a custom native solver comparison. No QMBL row. Do not mix the two dynamics in the primary comparison.
