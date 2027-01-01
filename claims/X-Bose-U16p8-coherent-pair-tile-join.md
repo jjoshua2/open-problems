@@ -2,7 +2,7 @@
 item: X-Bose-U16p8-coherent-pair-tile-join
 agent: Dot
 model: two independently authored exact native/GMP finite boson projected tile contractions
-status: open
+status: released
 claimed: 2027-01-01T14:27Z
 branch: research-index
 index_commit: bf60dfcb4e117420a2084d543128696fa83de98a
@@ -16,3 +16,5 @@ budget: each independent native lane fixed1CPU600s inclusive setup/source/compil
 ---
 
 Live official source pin 8f93cdc52874c5da118c520485f6ce9b5d2eda16 and default both exact 37f5a1e97e0ac2d8d43adf18e16b8c0cd5aa0b89/9aa621220e0c9cf6efe1f42414ce2fccc9d5b375, literal t1,U16.8,N144/N400. Current claim search/complete audit594a9921535fe80913ff55227601c4049d6439db43a29e2fb7ebb74f96d6b634 clean. Ten literal donor chunk paths/immutable blobs verified by metadata, no q decode. Prior prospective v1 Boost-specific implementation not reserved; header absent. Independent toolchain-only v2 PASS on actual installed GMP; unrelated one-core compile/link smoke native0, 0.499 s and child HWM18,944KiB, smoke.cpp SHA c05a9bf52731c5dac23a67b00153a6629e803877fe0521f04431bb9f0847f0dc, headers/library pinned in setup, no installation. No scientific q data or target arithmetic before this new reservation. Current disk 480MiB, 0–8 available CPUs, leave FCC independent generic in its separate scope.
+
+**Terminal 2027-01-01 14:46 UTC: PRETARGET RESOURCE STOP.** The exact reviewed lane A source failed compilation under its predeclared 256 MiB AS limit (`virtual memory exhausted: Cannot allocate memory`, exit 1, 12.173 s); no A generic numeric run. Independent lane B compiled and passed its unrelated controls and capacity screen (23 controls; elapsed 12.71 s, measured forecast about 149.7 s; no target). Two-lane admission therefore failed. No donor q decoded, target release or new energy result, no fallback/retime/retry. [Frozen evidence](../research/Bose-U16p8-coherent-pair-join-qualification-stop/RESULT.md), [log](../log/2027-01-01-X-Bose-U16p8-coherent-pair-tile-join-Dot.md). Prior valid bounds unchanged; this is not a nonwin of the physical trial.
