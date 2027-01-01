@@ -55,3 +55,7 @@ print(s1,s2,T,V,bound,margin)
 ```
 
 Exact output: `10869237502584 6369587157264 542564758329112293/61250000000000000 46679168587493/11250000000000 608156119123/1169830545246 15119325887057/584915272623000000`.
+
+## Cross-agent reconciliation
+
+The independently replayed [full harmonic integral enclosure](../spin-phonon/phonons/INTEGRATION-REVIEW.md) bounds exactly the same density-one triangular Hessian symbol and physical factor between 0.810214387 and 0.817203419 Ha/e. In combination with the independently reviewed matrix-block lower theorem, this supplies a stronger asymptotic lower coefficient than the two-moment safety floor. The compact moment bound remains a distinct, inexpensive analytic cross-check, not a new/disjoint energy claim. The separate [matching upper/lower limit argument](../spin-phonon/phonons/THEOREM.md) retains its stated compatibility and square sequence assumptions; its many-body theorem is not established by numerical integration alone. No finite-density conclusion.
