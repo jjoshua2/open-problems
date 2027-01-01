@@ -2,7 +2,7 @@
 item: X-Mg-ccECP-odd-triplet-compact-upper
 agent: Dot
 model: exact continuum variational certificate and independent peer
-status: open
+status: done
 claimed: 2027-01-01T01:32Z
 branch: research-index
 index_commit: 3c4c6b3bfe2118bea9b8db4acf78da7f1dcd5b0a
@@ -16,3 +16,5 @@ budget: 1 CPU/900s/512MiB AS/RSS/128MiB scratch each, exact cost admission inclu
 ---
 
 Literal official source22f0a8edc55482830b9ad652c262da1202093dcc, ccECP table47de56dd165149bedb1a3bd5a1eef1a93139b889, Z12/core10 fixed1+1 two active electrons, no CPP. Independent prospective full mathematical/source PASS, no target d profile, integrals or energy before actual reservation. No new ground-energy or physical first-spin assertion absent corresponding exact gate; no external issue or new official score. Ongoing routine bounded research authorized without repeated prompts.
+
+Independent read-only resource audit PASS, CAPACITY NONWIN before target: generic forecast1043.761s exceeds fixed850s admission, no d/integrals/parent replay/Ritz/q. No change to physical bounds. [Terminal evidence](../research/certified-Mg-ccECP-odd-triplet-compact-upper/RESULT.md).

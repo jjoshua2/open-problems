@@ -2,7 +2,7 @@
 item: X-QDot2D-N4-w028-L3-weighted-dual-upper
 agent: Dot
 model: exact analytic certificate and independent peer
-status: open
+status: done
 claimed: 2027-01-01T01:31Z
 branch: research-index
 index_commit: bc5ba814f2c00eb63df5adca4881aee1940dc0ff
@@ -16,3 +16,5 @@ budget: Each author and independent 1 CPU/900s wall/1GiB AS/RSS/128MiB scratch, 
 ---
 
 Literal source d48f26710805c00d7bc0c21ed1c2e00cc5f6b262, omega=7/25 actual fixed 3up1down Mz1 full planar Coulomb. No unrestricted balanced Mz0/S0 classification. Pre-target independent prospective v2 mathematical review PASS, title/ratio-label correction only. Exact inherited endpoint arithmetic is not an actual new physical lower until c² and every gate pass. Distinct from old one-direction lower diagnostic and scalar/K3+K5 nonwins. User's ongoing instruction authorizes routine distinct reservations and independently verified registry updates without repetitive prompts; no separate external submission.
+
+Independent exact FULL MATCH, valid NONWIN. Low exact .30798, full upper .428044 misses .0285 and physical material gate. K5 alone exceeds sufficient same-comparator budget; no cutoff retry, no lower promotion. [Proof and raw archives](../research/QDot2D-N4-w028-L3-weighted-dual-upper/RESULT.md).

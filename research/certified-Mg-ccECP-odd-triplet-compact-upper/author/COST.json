@@ -1,0 +1,20 @@
+{
+  "admit": false,
+  "elapsed": 168.24814677238464,
+  "forecast_evidence": 31332101.0,
+  "forecast_seconds": 1043.7611918449402,
+  "keys": {
+    "G": 13,
+    "H": 13,
+    "R": 43,
+    "R_counts": {
+      "0": 15,
+      "1": 21,
+      "2": 6,
+      "3": 1
+    }
+  },
+  "synthetic_chunk_bytes": 35198,
+  "synthetic_seconds_all_keys": 1.6466455459594727,
+  "synthetic_seconds_old_parent": 0.1482386589050293
+}
