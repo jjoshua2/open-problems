@@ -11,3 +11,4 @@ for f in matched33/verify long33/verify response33/check shape33/check pulse33/c
     bash "$f.sh"
 done
 python3 -B quarter33/overview.py
+python3 -B quarter33/test_overview.py
