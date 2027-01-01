@@ -1,0 +1,27 @@
+{
+  "mode": "research",
+  "passed": false,
+  "failed_stage": "first",
+  "returncode": 3,
+  "problems": [
+    "invalid energy or uncertainty",
+    "incomplete or unqualified score",
+    "first: missing or inconsistent crowded-start evidence",
+    "first: missing or inconsistent spin-order evidence",
+    "first: second derivatives other than those its checks name",
+    "first: unqualified score",
+    "first: full budget not established",
+    "first: missing, malformed or failed checks in gates",
+    "first: failed check in gates",
+    "first: invalid energy or uncertainty"
+  ],
+  "log": "first.log",
+  "second_skipped": true,
+  "score": "first.json",
+  "failed_checks": [
+    "time"
+  ],
+  "stop": "time",
+  "n_samples": 24576,
+  "last_progress": "24576 65536 9266.0"
+}

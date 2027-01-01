@@ -1,0 +1,253 @@
+{
+ "instance_id": "Hubbard/square_144_P_60_10",
+ "state": "original/params.npz",
+ "sampler": "hop (graph distance <= 1) 0.75 + site exchange 0.25, 64 chains",
+ "energy_total": -110.17752779311455,
+ "sigma_total": 0.021775867074329804,
+ "energy_per_site": -0.7651217207855177,
+ "sigma_per_site": 0.00015122129912729031,
+ "variance_total": 3.528260309099942,
+ "v_score": 0.0032636880369775636,
+ "einf": 250.0,
+ "dof": 120,
+ "status": "warn",
+ "gates": [
+  {
+   "name": "imaginary_mean",
+   "status": "pass",
+   "detail": "mean imaginary local energy -1.441e-17, SE 5.22e-17"
+  },
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 64"
+  },
+  {
+   "name": "rhat",
+   "status": "warn",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0239"
+  },
+  {
+   "name": "ess",
+   "status": "warn",
+   "detail": "ESS bulk 7976, tail 7979, IAT 1.02"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.19"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z -0.60, halves z -0.14, MSER cut 0.0% (z +0.00)"
+  },
+  {
+   "name": "tails",
+   "status": "warn",
+   "detail": "Hill tail index 2.94"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 0.9922, chain min 0.9922, last/first 1.03, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "warn",
+   "detail": "high-log|psi| chains 0.062 at +1.14, weight 0.61"
+  }
+ ],
+ "values": {
+  "imag_max": 1.7077259090689488e-14,
+  "imag_mean": -1.4413161788776067e-17,
+  "imag_stderr": 5.221836778208299e-17,
+  "imag_second_moment": 2.239343725774724e-29,
+  "sampled_squared_residual": 3.527829613261429,
+  "e_rhat": 1.0017427026861394,
+  "e_rhat_bulk": 0.9995528843915483,
+  "e_rhat_folded": 1.0017427026861394,
+  "logabs_rhat": 1.0239353887639222,
+  "logabs_rhat_bulk": 1.0239353887639222,
+  "logabs_rhat_folded": 1.0043602010445452,
+  "ess_bulk": 7975.68422582824,
+  "ess_tail": 7978.675956381869,
+  "ess_raw": 8041.258142468622,
+  "iat": 1.0187460537717672,
+  "tau_netket": 0.009373026885883595,
+  "sigma": 0.021775867074329804,
+  "sigma_iat": 0.020946829971650146,
+  "sigma_blocking": 0.021775867074329804,
+  "sigma_chain_means": 0.01823322581565032,
+  "sigma_ratio_max_min": 1.194295913103796,
+  "blocking_out_of_levels": false,
+  "geweke_z": -0.599752623312541,
+  "halves_z": -0.13961466662597202,
+  "mser_cut_fraction": 0.0,
+  "mser_cut_steps": 0,
+  "mser_cut_z": 0.0,
+  "paired_drift": {
+   "critical": 3.4855625342355743,
+   "mser_critical": null,
+   "contrasts": {
+    "halves": {
+     "difference": -0.005453407336779792,
+     "se": 0.041492535778923985,
+     "z": -0.13143104499170752,
+     "nonzero_without_spread": false
+    },
+    "geweke": {
+     "difference": -0.03934429660484384,
+     "se": 0.06650803965566955,
+     "z": -0.591572038636834,
+     "nonzero_without_spread": false
+    }
+   },
+   "alerts": []
+  },
+  "largest_draw_chain": 33,
+  "largest_draw_step": 26,
+  "largest_draw_total": -136.27576640428998,
+  "largest_draw_variance_share": 0.02356811506736672,
+  "largest_chain_variance_share": 0.051578438236676266,
+  "max_leave_chain_out_sigma": 0.2654147811184682,
+  "concentrated_influence": false,
+  "alpha": 2.944004762279595,
+  "hill_fit_available": true,
+  "alpha_sqrt_n": 2.944004762279595,
+  "alpha_0p1pct": null,
+  "trim_1e-4_shift_iid_sigma": -0.1535284741863066,
+  "acceptance_mean": 0.9921875,
+  "acceptance_chain_min": 0.9921875,
+  "acceptance_last_over_first": 1.032258064516129,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.0625,
+  "high_chain_delta_logabs": 1.1391072059841143,
+  "mode_weight": 0.6099524288963913,
+  "logabs_chain_median_spread": 3.784889660136354,
+  "variance_real": 3.528260309099942
+ },
+ "n_chains": 64,
+ "n_steps": 128,
+ "n_samples": 8192,
+ "imag_max": 1.7077259090689488e-14,
+ "wall_s": 5101.42020793,
+ "device": "TFRT_CPU_0",
+ "netket": "3.23.0",
+ "jax": "0.8.3",
+ "host": "runnervmqxpcs",
+ "seed": 20310253,
+ "n_burn": 256,
+ "record": {
+  "energy_total": -109.69776,
+  "sigma_total": 0.0072,
+  "energy_per_site": -0.76179,
+  "method": "VMC",
+  "bound_type": "variational",
+  "reference": "C. Roth, A. Chen, A. Sengupta & A. Georges, Superconductivity in the two-dimensional Hubbard model revealed by neural quantum states, arXiv:2511.07566"
+ },
+ "margin_per_site": 0.003331720785517689,
+ "z_vs_record": 20.918305422716582,
+ "beats_qmbl_bar": true,
+ "beats_project_bar": true,
+ "state_hash": "13a89840f0c2a355bda357bf0004716df04a0626822ffac52c74b9de9cb34766",
+ "stop": "cannot_finish_in_time",
+ "kernel_checks": [
+  {
+   "n": 32,
+   "max_abs_diff": 4.263256414560601e-14,
+   "max_rel": 3.9073619086638657e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 0"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 1.4210854715202004e-14,
+   "max_rel": 1.3088706433914098e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 1"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 4.263256414560601e-14,
+   "max_rel": 3.8383062952130767e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 2"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 1.4210854715202004e-14,
+   "max_rel": 1.295400354793213e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 3"
+  }
+ ],
+ "repeat_check": {
+  "n": 48,
+  "max_diff": 0.0,
+  "tol": 1e-08,
+  "pass": true
+ },
+ "speedups": {
+  "energy_check": {
+   "used": true,
+   "rows_per_call": 1024,
+   "stopped_growing": "too few rows for a larger batch"
+  }
+ },
+ "local_energy": "netket generic, cross-checked",
+ "variant": "first",
+ "budget_samples": 131072,
+ "sigma_target_per_site": null,
+ "qualified": false,
+ "__METRIC__": -0.7651217207855177,
+ "scorer": "qrec_verify.score v1.12",
+ "hamiltonian_sha256": "5f5048a18080dde76ccce12c2a9a768d7679660edeff64d8bae8cff3c8b4de83",
+ "parameter_hash": "0e489b25be77ebb4c5e5c8ba0c97591d53763d458c821a92f0defad5a256413f",
+ "verifier": "research 2.11.0 (based on QMBL v1.14.3)",
+ "research": {
+  "instance_sha256": "39a5b9f95ad1dc797053c0ef58ddd021e0447b555e7ed7934a43cc6fbf4a6bde",
+  "verifier_sha256": "c1117cc4556c0ef971a74cd15aa19d87a7aaa1cac1c232415f6e3dfaac3a8842",
+  "verifier_commit": "50ee1029e4e97caefa72a4374622e18d5e417d93",
+  "dependencies": {
+   "python": "3.13.18",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "netket": "3.23.0",
+   "jax": "0.8.3",
+   "jaxlib": "0.8.3",
+   "flax": "0.12.6",
+   "h5py": null
+  },
+  "plain": false,
+  "framework": "python",
+  "entry_point": "build",
+  "state_file_sha256": "75d9a1534527128585b836ccac295150c22889fa32df338beb8788047cead329",
+  "checkpoint_sha256": "3e0f095082ca49bff65f04caede3bc361ea595dbc3faba058d39a6dbdf5fd98b",
+  "kernel_sha256": null,
+  "kernel_entry_point": null,
+  "refresh": false,
+  "spin_burn": null,
+  "spin_chains": null
+ },
+ "full_budget": false,
+ "evidence": "screen",
+ "state_spec": "python:original/state.py:build",
+ "state_framework": "python",
+ "isolation": {
+  "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it",
+  "transport": "log psi over a pipe"
+ },
+ "resumed_at": [],
+ "host_calls": {
+  "calls": 56360,
+  "configurations": 7514012
+ },
+ "nonfinite_fields": {
+  "/values/alpha_0p1pct": "nan"
+ }
+}
