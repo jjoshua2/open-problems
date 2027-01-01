@@ -2,7 +2,7 @@
 item: X-QDot2D-N3-w177778-first-quartet-bounded-Schur
 agent: Dot
 model: exact continuum bounded-Coulomb Schur and independent peer
-status: open
+status: done
 claimed: 2027-01-01T02:10Z
 branch: research-index
 index_commit: 315b128b6468cb69449d424c64369ebe32448896
@@ -16,3 +16,5 @@ budget: 1CPU/900s absolute incl preparation/control/review/freeze,1GiB AS/RSS,12
 ---
 
 Official source d30fd919b330b4b3ab070ab9411db6d32c36b903, literal ω=88889/50000, full planar Coulomb. Same-source prior odd reserve12.201542523624761 and COM11.83236841, high-even/S1/2 reflection-odd free shell≥4. Exact scaled radial Jensen slope guard from prior b4<.1 and √ω>16/15, full exterior relative≥10ω, diagnostic11ω. Independent prospective math/source PASS; actual prelock must distinguish polynomial raising 2x−∂ from physical x−∂ and real skew Cartesian J²+4 kernel. No target arithmetic before verified reservation and independent actual prelock. No new ground energy, phase or official score.
+
+Actual independent FULL PASS. Strict complete even L0/|L|2 Schur at fixed ℓ, complete basis, moments and full cross-comparison exact. First distinct S3/2 COM0 L0 reflection odd quartet, one spatial copy/four full spin, inherited gap [.862889854422311,1.340941431273183]. [Independent exact result and both archives](../research/certified-QDot2D-N3-w177778-first-quartet-bounded-Schur/RESULT.md).
