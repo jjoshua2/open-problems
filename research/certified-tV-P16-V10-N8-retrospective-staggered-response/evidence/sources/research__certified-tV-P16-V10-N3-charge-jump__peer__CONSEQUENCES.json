@@ -1,0 +1,75 @@
+{
+  "left_crossing": [
+    {
+      "fraction": "4966480418591909/4000000000000000",
+      "decimal": "1.24162010464797725"
+    },
+    {
+      "fraction": "496648041859291/400000000000000",
+      "decimal": "1.2416201046482275"
+    }
+  ],
+  "crossing_interval_width": {
+    "fraction": "1001/4000000000000000",
+    "decimal": "2.5025E-13"
+  },
+  "right_crossing": [
+    {
+      "fraction": "15503351958140709/400000000000000",
+      "decimal": "38.7583798953517725"
+    },
+    {
+      "fraction": "155033519581408091/4000000000000000",
+      "decimal": "38.75837989535202275"
+    }
+  ],
+  "N0_3_margins_neighborhood": {
+    "0": {
+      "fraction": "10944374478503/1000000000000",
+      "decimal": "10.944374478503"
+    },
+    "1": {
+      "fraction": "5714374478503/1000000000000",
+      "decimal": "5.714374478503"
+    },
+    "2": {
+      "fraction": "2484374478503/1000000000000",
+      "decimal": "2.484374478503"
+    },
+    "3": {
+      "fraction": "14374478503/1000000000000",
+      "decimal": "0.014374478503"
+    }
+  },
+  "N3_margin_at_crossing": {
+    "fraction": "103978332603909/4000000000000000",
+    "decimal": "0.02599458315097725"
+  },
+  "inherited_chord_margins": {
+    "5": {
+      "fraction": "372980467573/800000000000",
+      "decimal": "0.46622558446625"
+    },
+    "6": {
+      "fraction": "478695196409/400000000000",
+      "decimal": "1.1967379910225"
+    },
+    "7": {
+      "fraction": "217788049950281/1200000000000000",
+      "decimal": "0.181490041625234166666666666666666666666666666666666666666667"
+    }
+  },
+  "guaranteed_open_N4_N12_neighborhood_width": {
+    "fraction": "46480418591909/4000000000000000",
+    "decimal": "0.01162010464797725"
+  },
+  "guaranteed_half_plateau_width": {
+    "fraction": "7503351958140709/200000000000000",
+    "decimal": "37.516759790703545"
+  },
+  "plateau_improvement_over_prior_width27_2": {
+    "fraction": "2063351958140709/200000000000000",
+    "decimal": "10.316759790703545"
+  },
+  "result": "For each fixed finite model, N4 only at [1.23,mu*), exactly N4,N8 coexist at mu*, unique N8 number sector on (mu*,40-mu*), exactly N8,N12 coexist at right, N12 only just above right to 38.77; no bulk claim."
+}

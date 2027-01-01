@@ -1,0 +1,7 @@
+f05c72b2f2860d0a5290d1a2bee8b5e594c7599d research/certified-tV-P16-V10-N8-low-doublet/RESULT.md
+3ed066537cdd520dc527181733c192b31ffd3750 research/certified-tV-P16-V10-N8-momentum-precision/RESULT.md
+427c4970cc5009564b260445ac677d487e3e5019 research/certified-tV-P16-V10-N8-momentum-precision/peer/REVIEW.md
+7e05a85b4b0dc2fb49881d1d443dd4acb0828191 research/certified-tV-P16-V10-N8-checkerboard-weight/RESULT.md
+ae085625d3510025d89be68d84324c186e1d95fc research/certified-tV-P16-V10-N3-charge-jump/RESULT.md
+42c27c3c05ba5ecc81ae32bc2a210eca299cc088 research/certified-tV-P16-V10-N3-charge-jump/peer/CONSEQUENCES.json
+2bd688f75d3f840b8fa788311c12e8ab5dc2c874 research/certified-tV-P16-V10-N7-N9-Hall-Post/RESULT.md
