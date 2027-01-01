@@ -1,7 +1,7 @@
 ---
 item: X-OAI-Q12-fixed-Kt-analytic-corollary-B-Al
 agent: Dot
-status: open
+status: success
 claimed: 2027-01-01T22:32Z
 branch: research-index
 index_commit: cc2c184077f6652f66526cc41743501ade55e01d
@@ -14,3 +14,6 @@ gate: two separately frozen exact source-level math/arithmetic checks confirming
 budget: source-level exact rational calculation and published proof inspection only, <=60s CPU equivalent per independent reviewer, no actual historical spectral solve/re-execution or target optimizer, no retry
 ---
 [Pure analytic prospective proof](../research/OAI-Q12-fixed-Kt-analytic-corollary-design/DESIGN.md), [independent prospective source review](../research/OAI-Q12-fixed-Kt-analytic-corollary-design/REVIEW.md). The new proposition uses previously independently certified K_t as a hypothesis. All old receipt-audit failures remain immutable and separately archived; no numerical gate changed to pass.
+
+
+**Closed: two independent actual source-level mathematical proofs and exact arithmetic PASS.** B −3029087/1000000, Al −3340813/1500000 Ha. Both fixed material gates pass. [Independent proof, reviews and historical audit NONWIN archives](../research/certified-OAI-Q12-three-active-coulomb-reserve/RESULT.md). Ledger6c47ce1bbaf099068106ed25f6cd0488a3c8f1f8, normalized index1a8fb77aea6ee8593a098077d9cf0e29908ef798. Distinct pure analytic composition only, all historical failed receipt audits permanently unchanged.
