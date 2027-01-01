@@ -2,7 +2,7 @@
 item: X-Kagome36b-topology-common-triangle-lower
 agent: Dot
 model: two independently implemented exact combinatorial graph enumerations and local spin angular-momentum/permutation PSD certificates
-status: open
+status: closed
 claimed: 2027-01-01T18:45Z
 branch: research-index
 index_commit: df26157ceb3ee0618bbd64d7df97f4a6cb7725ed
@@ -16,3 +16,6 @@ budget: two independent single CPU 60s each, AS128MiB/RSS64MiB/scratch8MiB each 
 ---
 
 [Prospective source design](../research/Kagome36b-topology-common-triangle-lower-design/DESIGN.md), [independent prospective review](../research/Kagome36b-topology-common-triangle-lower-design/PEER-REVIEW.md). Distinct scoped certificate only; source inconsistency remains disclosed, both fixed interpretations must pass before registration.
+
+
+**Terminal NONWIN, 2027-01-01:** A generic actual direct caller native exit1, aggregate resource guard before completion, original fixed clock consumed; no B or target, no bound. Exact reason operand not isolated. [Independent terminal review and partial evidence archive](../research/Kagome36b-common-triangle-A-generic-resource-nonadmission/RESULT.md). No same-claim retry.
