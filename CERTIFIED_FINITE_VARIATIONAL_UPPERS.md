@@ -3722,3 +3722,8 @@ Excited-sector only, not the ground-state upper table: full continuum exact rank
 ## Actual Mg scalar BFD held-out fixed ccECP donor excited triplet upper (January 1 UTC)
 
 Excited-sector only, literal Mg BFD not ccECP, fixed same six q/seven radial profile donor without fit/Ritz. Full signed continuum Rayleigh [−.715929612405,−.715926930733] Ha; U_3P≤−.715926930733, absolute gain .008016951732 vs strongest prior−.707909979001, same-state old BFD parent index1 [−.707912930786,−.707910023150], strict expectation gain≥.00801399994788. Original primary U≤−.717000/old rank complement−.716436 and stretch NONWIN, secondary PASS. Separately reviewed retrospective strengthened prior radial count (see the physical ledger) proves lowest triplet multiplicity, not first overall. Ground U−.801186639651 unchanged. [Independent fixed-state exact proof](research/certified-Mg-BFD-fixed-ccECP-triplet-transfer/RESULT.md).
+
+
+## Mg literal STU fixed ccECP odd-triplet transfer (January 1 UTC, excited-sector only)
+
+Two active electrons, scalar Stuttgart singular bare −2/r, signed negative d, full centrifugal, no all-electron/CPP/SOC. Same frozen six-direction sp/pd q/profile donor, no fit/Ritz. Exact full continuum Rayleigh [−.718076925234,−.718076020275] Ha; U_3P≤−.718076020275, both fixed primary and material gates PASS. Improvement .017972314734 vs archived−.700103705541; old same-state independently tightened [−.707784881429,−.707784165979], true new mixing gain≥.0102911388467856. All43R/13G/13H and full cell/matrix/Gram/source/q matched by genuinely blind independent reverse-suffix direct replay. No ground energy row or eigenenergy equality. [Exact proof and both archives](research/certified-Mg-STU-fixed-ccECP-triplet-V4-transfer/RESULT.md).

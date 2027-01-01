@@ -2,7 +2,7 @@
 item: X-Mg-STU-fixed-donor-packed-singular-V4-transfer
 agent: Dot
 model: exact integer-packed singular continuum heldout variational certificate and independent peer
-status: open
+status: done
 claimed: 2027-01-01T02:46Z
 branch: research-index
 index_commit: 934242de942bcba015b0c32bbd8b8dee1011206e
@@ -16,3 +16,5 @@ budget: 1CPU/900s absolute incl setup/controls/review/old replay/freeze,512MiB A
 ---
 
 Literal source fb2d51bd43d0813b9c10323f6a5abf28a9acf169/table fca7b61d3b5876fd7e3b7f95aee7c6765ed2a157, exact uncanceled singular−2/r and negative d, full centrifugal. Original capacity NONWIN closed in0c523fa8 and preserved; this is distinct exact integration algebra improvement, not retry unchanged code or relax admission. Independent V4 additionally exact unrelated103-cell test across boundary, 25 signed packs and analytic generic singular/projector controls passed; actual timing not assured. No actual physical source profiles/integrals/old replay/gate before actual independent prelock approval. No score.
+
+Actual independent FULL PASS: blind fixed q interval [−.718076925234,−.718076020275] Ha, archival upper gain .017972314734, incremental mixing gain≥.0102911388467856. Non-P excited separation≥.018107020275 and first/lowest-triplet gap upper≤.197027979725 Ha, first spin/multiplicity unresolved. Both original material gates pass; original resource stop and independent initialization/launcher setup failures retained, no target repeat. [Full proof and archives](../research/certified-Mg-STU-fixed-ccECP-triplet-V4-transfer/RESULT.md).
