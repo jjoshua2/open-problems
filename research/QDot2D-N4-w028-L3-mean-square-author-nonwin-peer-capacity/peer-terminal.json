@@ -1,0 +1,29 @@
+{
+  "actual_source": "d48f26710805c00d7bc0c21ed1c2e00cc5f6b262",
+  "author_output_accessed": false,
+  "benchmark": {
+    "RSS_KiB": 15744,
+    "elapsed": 298.22028160095215,
+    "evidence_forecast_bytes": 53579214,
+    "moment_seconds": 1.2689233169949148,
+    "pass": false,
+    "product_seconds": 0.5055059240039554,
+    "scope": "one measured generic pair only",
+    "strict_cutoff_elapsed": -1780.0120976822855,
+    "total_forecast": 3228.2323792832376,
+    "work_forecast": 2930.0120976822855
+  },
+  "claim": "1f6fe9c6cd80522a54588890564dc0594df6ec2e",
+  "generic_controls_sha256": "ad275810affe166df1f2707869edaf19083ae026b9305264f0dc0ff953e1d694",
+  "hard_deadline_utc": "2027-01-01T03:35:13Z",
+  "hard_start_utc": "2027-01-01T03:15:13Z",
+  "physical_rank_computed": false,
+  "prelock_sha256": "601b3386d830e791aa3da25db67094163b270ffdb7ec387e2aa5f20f44a67bfd",
+  "repeat_or_algorithm_switch": false,
+  "reservation": "fa0e97d2e4d6c4f59e2e0edf80538fcf612ceb72",
+  "scope": "single completed independent alternate direct multinomial generic admission exceeds fixed forecast, no physical result; strict 1150 forecast gate failed, projected scratch passed.",
+  "status": "PRETARGET_RESOURCE_NONWIN",
+  "target_groups_moments_beta_or_gate": false,
+  "target_started": false,
+  "terminal_utc_epoch": 1798773641.0319777
+}

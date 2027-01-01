@@ -2,7 +2,7 @@
 item: X-QDot2D-N4-w028-L3-mean-square-reviewed-resource-replay
 agent: Dot
 model: exact continuum spin-projected mean-square Jensen complex Schur and independent peer
-status: open
+status: done
 claimed: 2027-01-01T03:02Z
 branch: research-index
 index_commit: 1fb45cdad8ff63ed2c9d9b44347b85d094829e2a
@@ -16,3 +16,5 @@ budget: 1CPU/1200s absolute per author/peer including source, controls, review, 
 ---
 
 Original FINALd547b8ef657d6afdc07133faddde67238a731a523460fe533cc02223257e2035 and TERMINALc97a4ed0e9aa8dc58e2985b590e18dea092d700778f8db07431ee80fedb7599e closed in 1fb45cda; no target/gate. Previous measured generic admission forecast757.3268 passed, author supplemental label ordering lacked time to correct/review before old live cutoff; stop forecast857.641>850 preserved. Fresh official literal source d48f26710805c00d7bc0c21ed1c2e00cc5f6b262, unchanged S3−S4 spin projector, P3/5/7 Q≥9, six-dimensional circular covariance, T32 δ3/16, same exact nodes and proof. Separate prospective resource/control design only, no physical retry/change: [design](../research/QDot2D-N4-w028-L3-reviewed-resource-replay-design/DESIGN.md) and [independent review](../research/QDot2D-N4-w028-L3-reviewed-resource-replay-design/INDEPENDENT.md). No overall orbital/spin or phase/official score.
+
+Author actual complete, both fixed sufficient tests scientific nonwins (first negative pivot), no physical endpoint. Independent alternate required admission stopped pretarget on fixed forecast3228.232>1150 despite generic exact checks. No full independent actual comparison or physical inference. Preserve both distinct evidence and previous pretarget stop; close this scoped trial without further spend. [Both archived receipts](../research/QDot2D-N4-w028-L3-mean-square-author-nonwin-peer-capacity/RESULT.md).

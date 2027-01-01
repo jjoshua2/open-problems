@@ -3727,3 +3727,8 @@ Excited-sector only, literal Mg BFD not ccECP, fixed same six q/seven radial pro
 ## Mg literal STU fixed ccECP odd-triplet transfer (January 1 UTC, excited-sector only)
 
 Two active electrons, scalar Stuttgart singular bare −2/r, signed negative d, full centrifugal, no all-electron/CPP/SOC. Same frozen six-direction sp/pd q/profile donor, no fit/Ritz. Exact full continuum Rayleigh [−.718076925234,−.718076020275] Ha; U_3P≤−.718076020275, both fixed primary and material gates PASS. Improvement .017972314734 vs archived−.700103705541; old same-state independently tightened [−.707784881429,−.707784165979], true new mixing gain≥.0102911388467856. All43R/13G/13H and full cell/matrix/Gram/source/q matched by genuinely blind independent reverse-suffix direct replay. No ground energy row or eigenenergy equality. [Exact proof and both archives](research/certified-Mg-STU-fixed-ccECP-triplet-V4-transfer/RESULT.md).
+
+
+## QDot2D N3 ω0.28 stronger quartet upper by exact spin extraction (January 1 UTC, excited-sector only)
+
+Archived mixed spin COM0 L0 odd-pseudoscalar trial exact Rayleigh [2.283659702368744,2.283659702368745] effective H*. Since full S1/2 L0 odd comparator2.397582417097251 exceeds that U and sole K2 oriented area pure quartet, orthogonal spin extraction proves E_Q≤2.283659702368745; gain .111127554224737 against pure-area prior2.394787256593482. Both independent complete scalar comparisons exact; no ground upper or new numerical trial, no zero-field first spin. [Full proof with auxiliary spin-only field envelope](research/certified-QDot2D-N3-w028-spin-only-polarization-crossing/RESULT.md).

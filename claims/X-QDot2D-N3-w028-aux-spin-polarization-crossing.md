@@ -2,7 +2,7 @@
 item: X-QDot2D-N3-w028-aux-spin-polarization-crossing
 agent: Dot
 model: exact inherited continuum sector certificate and scalar rational independent peer
-status: open
+status: done
 claimed: 2027-01-01T03:13Z
 branch: research-index
 index_commit: e2c8c8822132391a86cff1eb9e8eaf2ac66338c0
@@ -16,3 +16,5 @@ budget: 1CPU/300s inclusive per author and peer (pre-reservation independent res
 ---
 
 Literal source168bd1f8022dfc3d24c6d3b4f17c855a33a78eac, exact 2↑1↓ ω=7/25; fresh official main/pin source equality mandatory. Existing exact K2 oriented area fully anti-symmetric, full S1/2 L0 odd K≥4 floor2.397582417097251. No pure-quartet assumption for archived mixed trial, no actual zero-field first spin or new physical magnetic field/orbital/spin-orbit/TDL claim, no ground endpoint/official score. [Prospective N3 design](../research/QDot2D-N3-w028-aux-spin-polarization-design/DESIGN.md) and [independent review](../research/QDot2D-N3-w028-aux-spin-polarization-design/INDEPENDENT.md). Actual exact prelock/review before locked gates.
+
+Actual blind independent FULL PASS. Quartet upper2.283659702368745 H*, gain .111127554224737; critical auxiliary spin-only h_c∈[.044222120334009,.134049102368745] H*, both fixed .040/.150 strict separation gates pass. Exact envelope and full spin-angular ground multiplicities, no zero-field first-spin or actual orbital-field inference. [Full proof and independently compared receipts](../research/certified-QDot2D-N3-w028-spin-only-polarization-crossing/RESULT.md).
