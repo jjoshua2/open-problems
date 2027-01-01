@@ -2,7 +2,7 @@
 item: X-streaming-native-source-pin-generic-fixture
 agent: Dot
 model: independently reviewed source-only stable streaming pin prototype and generic mutation fixture
-status: open
+status: done
 claimed: 2027-01-01T13:39Z
 branch: research-index
 index_commit: 6d909a62eef2a11b716da1d6fe6a2861ddfedacf
@@ -16,3 +16,6 @@ budget: One CPU, 60s inclusive actual prep/fixture/freeze, supervisor soft32MiB/
 ---
 
 New generic prototype only. Old physical reservations released; never reopen them through this fixture. Current audit exact 6d909a62eef2a11b716da1d6fe6a2861ddfedacf issues{}. Independent static review of helper v2 and fixture v3 passed required controls after narrow prior HOLD; exact source SHAs afb25411509276cde6d8277f60336d11b951cf5e220f0b69e85afb29ec8c4e7c and 9f1aaee0b3394badaab7eb5cfa91e955c6a91c742da940587b2b17a620d00a35; prospective design SHA0740eadff93495493a436a0521c37a26a494ffcb3db500793ca7ab011197b6db. Root supplied canonical interpreter SHA independently via ordinary external hash command. No fixture yet.
+
+
+**Terminal 13:40 UTC:** exact unrelated generic fixture native0 PASS, 31 cases incl one harmless interpreter child, exact external interpreter SHA and 204 chunks bounded ≤64KiB, child96MiB hard AS, supervisor32MiB soft AS, child+supervisor HWM23308KiB; independent read-only review verified all 12 FINAL and seven PRELOCK members, 31 case reasons and exact receipts. No actual physics target, production adoption or old diamond retry authority. Log and archive in research/streaming-native-source-pin-generic-fixture.
