@@ -1,0 +1,25 @@
+{
+  "mode": "research",
+  "passed": false,
+  "failed_stage": "second",
+  "returncode": 3,
+  "problems": [
+    "invalid energy or uncertainty",
+    "incomplete or unqualified score",
+    "second: missing or inconsistent crowded-start evidence",
+    "second: missing or inconsistent spin-order evidence",
+    "second: unqualified score",
+    "second: full budget not established",
+    "second: missing, malformed or failed checks in gates",
+    "second: failed check in gates",
+    "second: invalid energy or uncertainty"
+  ],
+  "log": "second.log",
+  "score": "second.json",
+  "failed_checks": [
+    "time"
+  ],
+  "stop": "time",
+  "n_samples": 61440,
+  "last_progress": "61440 65536 18316.8"
+}

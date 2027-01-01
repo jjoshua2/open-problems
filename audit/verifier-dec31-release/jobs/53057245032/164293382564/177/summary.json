@@ -1,0 +1,65 @@
+{
+  "mode": "research",
+  "passed": true,
+  "problems": [],
+  "energy_per_site": -0.013471732695129813,
+  "sigma_per_site": 1.5421279271199937e-07,
+  "agreement_sigmas": 0.15103431616467566,
+  "warnings": [
+    [
+      "rhat",
+      "modes"
+    ],
+    [
+      "rhat",
+      "modes"
+    ]
+  ],
+  "speedups": [
+    {
+      "heg_kernel": {
+        "used": false,
+        "why_not": "no compiled kernel covers this state (capped3d: written for HEG3D on the fcc cell; pair2d: other names of numbers; rounds3d: written for HEG3D on the fcc cell)"
+      },
+      "heg_workers": 4
+    },
+    {
+      "heg_kernel": {
+        "used": false,
+        "why_not": "no compiled kernel covers this state (capped3d: written for HEG3D on the fcc cell; pair2d: other names of numbers; rounds3d: written for HEG3D on the fcc cell)"
+      },
+      "heg_workers": 4
+    }
+  ],
+  "crowded_starts": [
+    {
+      "verdict": "clear",
+      "detail": "all 128 squeezed clusters dissolved"
+    },
+    {
+      "verdict": "clear",
+      "detail": "all 128 squeezed clusters dissolved"
+    }
+  ],
+  "spin_order": [
+    {
+      "verdict": "one spin",
+      "detail": "all spins are alike"
+    },
+    {
+      "verdict": "one spin",
+      "detail": "all spins are alike"
+    }
+  ],
+  "heg_advisories": [
+    [],
+    []
+  ],
+  "unreliable_sigma_seeds": [],
+  "burn_cap_seeds": [],
+  "skipped_kernel_check_seeds": [],
+  "nonfinite_fields_by_sampler": [
+    {},
+    {}
+  ]
+}

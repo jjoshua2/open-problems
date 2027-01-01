@@ -188,3 +188,28 @@ The second command ran the skipped control on that same tree and passed in 119.9
 | [#461 J1J2 square 256](https://github.com/jjoshua2/verifier/actions/runs/53057245032/job/164293382657) | [18396109128](https://github.com/jjoshua2/verifier/actions/runs/53057245032/artifacts/18396109128), 20310461 | −0.50912092 ± 0.0000116 | Hill 1.54, repeat share 29.00% |
 
 **[#17](https://github.com/jjoshua2/verifier/actions/runs/53085787124/job/164472304295).** Host four remains on the second scoring step. Rechecking the first log with check_17.py on 43132af7 reproduced both saved handoff hashes. The first card and three skipped hosts remain separate from the pair ledger.
+
+## January 1 follow-up, 8:46 a.m. Eastern
+
+**46 of 69 pairs accepted.** The [flagged matrix](https://github.com/jjoshua2/verifier/actions/runs/53057245032) has four running jobs and six queued. The [ledger](../audit/verifier-dec31-release/results.csv) preserves nine failed attempts and six interruptions. All 48 mapped job IDs matched. CARD decoding and offline checks used the original 50ee1029 scorer and frozen 8f93cdc5 instance data. No retry, official label change, submission or live pin change.
+
+**[#177](https://github.com/jjoshua2/verifier/actions/runs/53057245032/job/164293382564) passed with warnings.** For the polarized 57-electron square at rs 75, the [combined result](../audit/verifier-dec31-release/jobs/53057245032/164293382564/177/entry.json) reproduced exactly at −0.0134717326951 ± 0.000000154213 Ha/e. The two estimates differed by 0.151 combined standard errors. The signed change from the earlier −0.01347152 ± 0.00000015 Ha/e is −0.21270 µHa/e. The earlier burn of 2,000 was below both retrospective thresholds. No significance or record claim.
+
+| Ordinary sampler and seed | Burn moves | Seconds | Energy ± nominal SE (Ha/e) | Log-amplitude split R-hat | High-log-amplitude mode |
+|---|---:|---:|---:|---:|---|
+| [All electrons, 20310177](../audit/verifier-dec31-release/jobs/53057245032/164293382564/177/first.json) | 5,250 | 2,679.47 | −0.01347175362 ± 0.00000020731 | 1.0215 | 3.9% of chains at +1.12, weight 0.363 |
+| [One electron, 20320177](../audit/verifier-dec31-release/jobs/53057245032/164293382564/177/second.json) | 114,000 | 1,857.65 | −0.01347170677 ± 0.00000023075 | 1.0216 | 3.9% of chains at +1.25, weight 0.472 |
+
+Each qualified with 128 chains, thinning 57 and 65,536 draws. Both warned on R-hat and modes. Energy R-hat was 1.0053 and 1.0079. Both crowded starts cleared. The independent kinetic comparisons on 256 configurations per sampler had no alerts. The two paths used reverse-over-reverse differentiation and finite differences of the wavefunction. No compiled HEG kernel or unreliable uncertainty flag.
+
+**[#115](https://github.com/jjoshua2/verifier/actions/runs/53057245032/job/164293382766) ran out of memory.** Seed 20310115 finished 3,800 burn moves in 4,845.4 s on the ordinary path. JAX could not allocate 163,672,104,640 bytes for batched local energy. The [worker selector](https://github.com/jjoshua2/verifier/blob/50ee1029e4e97caefa72a4374622e18d5e417d93/qrec_verify/molecule.py#L414-L433) limits concurrency but retains at least one worker with the selected chunk. Even one 64-row chunk failed here. Before any future use, check single-chunk memory against available memory before sampling. No rerun. The [failure summary](../audit/verifier-dec31-release/jobs/53057245032/164293382766/115/summary.json) skipped 20320115. No first card, documented draw count or comparison to the frozen −0.024425487665 Ha/e.
+
+[Artifact 18401323193](https://github.com/jjoshua2/verifier/actions/runs/53057245032/artifacts/18401323193) matched the upload and Actions SHA-256 `8c132b4ddfddda4f8e76b2414e5ef7ad1171da1007d1287f24c5b5e5110eaf0b`. Plan and summary matched the decoded files byte for byte. The [public startup and exception lines](../audit/verifier-dec31-release/jobs/53057245032/164293382766/115/first-error.txt) have SHA-256 `b81ab8bb2a60a49a155696665a3a84f7f065fa18ca6bce71fb30f647b8dc2e95`. No private progress data used.
+
+**[#151](https://github.com/jjoshua2/verifier/actions/runs/53057245032/job/164293382639) hit the time gate during burn.** The [incomplete first card](../audit/verifier-dec31-release/jobs/53057245032/164293382639/151/first.json) reports 4,500 burn moves, 128 chains and 9,627.42 s for seed 20310151. It explicitly records zero completed draws and zero partial energy rows. The [summary](../audit/verifier-dec31-release/jobs/53057245032/164293382639/151/summary.json) skipped 20320151. Closing diagnostics are unavailable. No comparison to the earlier −0.02443248 ± 0.00000018 Ha/e. Both #115 and #151 remain unresolved.
+
+## January 1 follow-up, 8:47 a.m. Eastern
+
+**[#17 recovery closed unresolved](2026-12-31-X-verifier-17-runtime-Codex.md#final-outcome).** The [second scoring job](https://github.com/jjoshua2/verifier/actions/runs/53085787124/job/164472304295) timed out during local energy at 18,901.26 s. Both handoff files matched the first job. The first card qualified with an R-hat warning. The second finished 61,440 draws and 3,680 partial energy rows. The 43132af7 scorer reproduced the failure. No combined estimate or repeat. Both original and recovery failures remain in the ledger, with all three preflight skips recorded separately. The claim is done.
+
+The [ledger](../audit/verifier-dec31-release/results.csv) now has 46 distinct accepted pairs, ten failed attempts and six interruptions across 59 distinct frozen entries. Ten original flagged jobs remain outstanding. The [mapping](../audit/verifier-dec31-release/workflow_jobs.csv) includes the compatible second job, bringing the total to 49 distinct job IDs. Neither recovery remains active.

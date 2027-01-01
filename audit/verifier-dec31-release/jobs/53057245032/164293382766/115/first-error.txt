@@ -1,0 +1,5 @@
+[heg] HEG2D/square_57_P_57_0_40: all-electron Gaussian Metropolis, 128 chains, 57 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 65536 samples; cap 2.65 h; seed 20310115
+[heg] no compiled kernel, the ordinary code runs: no compiled kernel covers this state (capped3d: written for HEG3D on the fcc cell; pair2d: other names of numbers; rounds3d: written for HEG3D on the fcc cell)
+[heg] 1 local-energy workers of chunk 64
+[heg] burn-in 3800 moves, step 1.641 bohr, 4845.4 s
+jax.errors.JaxRuntimeError: RESOURCE_EXHAUSTED: Out of memory allocating 163672104640 bytes.

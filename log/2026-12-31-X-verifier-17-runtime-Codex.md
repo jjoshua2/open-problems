@@ -13,12 +13,12 @@ method: Measure separate time budgets for the two ordinary samplers of frozen PR
 prior: X-verifier-dec31-release-audit, E-209, E-488, X-pair24-17-approved-muse
 baseline: Earlier research estimate −0.02445297 ± 0.00000029 Ha/e. Frozen checkpoint 21f4c287d6bdf9baf86444e39a98bd1eb57fba195dc0505646feafd689e7dd46
 control: Instance, source, weights and verifier digest matched. Both timing windows finite. Split-run controls passed.
-comparison: No energy from timing or an incomplete measurement. Await full cards.
-retry: One fresh pair only. Stop on a failed score, runtime mismatch, missing handoff or exhaustion of compatible hosts.
+comparison: The first sampler qualified with a warning. The second timed out at 61,440 complete draws. No combined estimate.
+retry: Closed after the single replacement attempt hit the second time gate. No further launch.
 outcome: unresolved
 evidence: diagnostic
 evaluator: jjoshua2/verifier 50ee1029e4e97caefa72a4374622e18d5e417d93 and the identical scorer source digest on the split workflow
-artifacts: audit/verifier-dec31-release/time_17.py and audit/verifier-dec31-release/time_17.jsonl
+artifacts: audit/verifier-dec31-release/time_17.py, time_17.jsonl and audit/verifier-dec31-release/jobs/53085787124/164472304295/17
 branch: audit/dec31-heg17-budget
 commit: 43132af71effbc1088281e8a71705c8110becaf1
 pr: none
@@ -33,7 +33,7 @@ The [first attempt](https://github.com/jjoshua2/verifier/actions/runs/5305724503
 | Original, 20310017 then 20320017 | 65,536 each | 49,152 complete and 3,840 partial energy rows. No estimate. Second skipped. |
 | Local timing, synthetic seed 17, chunk 64 | Four workers, 256 synthetic rows planned | Process killed with status 137 before a usable timing. Memory pressure possible. No measured score. |
 | Local timing, synthetic seed 17, chunk 8 | Four workers, 50 timed moves across 128 chains and 128 timed energy rows per method after compilation | Both paths finite. [Raw timings](../audit/verifier-dec31-release/time_17.jsonl). No measured score. |
-| [One recovery](https://github.com/jjoshua2/verifier/actions/runs/53085787124), original two seeds in order | Fresh directory, same pins and full budgets, 5.25 hours per sampler, 354 minutes per job, chunk 8 | First job [164385700315](https://github.com/jjoshua2/verifier/actions/runs/53085787124/job/164385700315) qualified with a warning. Second sampler in progress. |
+| [One recovery](https://github.com/jjoshua2/verifier/actions/runs/53085787124), original two seeds in order | Fresh directory, same pins and full budgets, 5.25 hours per sampler, 354 minutes per job, chunk 8 | First job [164385700315](https://github.com/jjoshua2/verifier/actions/runs/53085787124/job/164385700315) qualified with a warning. Second sampler timed out during local energy. |
 
 ## Timing control
 
@@ -73,4 +73,12 @@ Using the first job's CARD lines, check_17.py at workflow checkout 43132af7 with
 | 3 | [164472250280](https://github.com/jjoshua2/verifier/actions/runs/53085787124/job/164472250280) | CPU mismatch, scoring skipped |
 | 4 | [164472304295](https://github.com/jjoshua2/verifier/actions/runs/53085787124/job/164472304295) | CPU matched, handoff downloaded, second scoring step running |
 
-Keep the claim open until host four finishes. Decode its log alone and compare the transferred files to the first log as above. No further launch.
+The three preflights supplied no scores. Host four was the only second scoring job.
+
+## Final outcome
+
+**January 1, 8:47 a.m. Eastern. Closed unresolved.** The [fourth host](https://github.com/jjoshua2/verifier/actions/runs/53085787124/job/164472304295) reached 18,901.26 seconds against a 5.25-hour cap. [Seed 20320017](../audit/verifier-dec31-release/jobs/53085787124/164472304295/17/second.json) used ordinary one-electron moves, 128 chains, thinning 37, four workers and chunk size eight. Burn took 8,800.6 s for 74,000 moves. The local timing projection underestimated the hosted cost. The last complete block ended at 18,316.8 s. Of 16 blocks of 4,096 draws, 15 completed. The [scorer](https://github.com/jjoshua2/verifier/blob/43132af71effbc1088281e8a71705c8110becaf1/qrec_verify/continuum.py#L1118-L1129) returned before committing the final block. Its 3,680 local-energy rows do not increase the count of 61,440 complete draws.
+
+The [summary](../audit/verifier-dec31-release/jobs/53085787124/164472304295/17/summary.json) records the failed time check, incomplete second score and missing closing diagnostics. The first card retains its split R-hat warning. No combined estimate, entry, comparison to the earlier estimate or physics rejection. Both attempts remain in [results.csv](../audit/verifier-dec31-release/results.csv). No new run.
+
+Decoded only job 164472304295 with read_receipts.py. The downloaded handoff ZIP digest matched the first upload. Running check_17.py with the first log and `--pair` against the decoded final directory matched both public files byte for byte. The [job mapping](../audit/verifier-dec31-release/workflow_jobs.csv) now names that job as recovery-second. Offline recombination at 43132af7 against upstream 8f93cdc5 reproduced the failure and summarize.py retained the recovery as one attempt.

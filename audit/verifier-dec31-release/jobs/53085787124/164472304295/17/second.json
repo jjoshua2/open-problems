@@ -1,0 +1,86 @@
+{
+ "incomplete": true,
+ "stop": "time",
+ "failed_stage": "local_energy",
+ "n_samples": 61440,
+ "partial_energy_rows": 3680,
+ "n_chains": 128,
+ "n_steps": 480,
+ "n_burn": 74000,
+ "step": 14.926061746012156,
+ "thin": 37,
+ "block": 32,
+ "seed": 20320017,
+ "burnin_refresh_attempted": 0,
+ "burnin_refresh_accepted": 0,
+ "wall_s": 18901.264168673,
+ "heg_workers": 4,
+ "speedups": {
+  "heg_kernel": {
+   "used": false,
+   "why_not": "no compiled kernel covers this state (capped3d: written for HEG3D on the fcc cell; pair2d: other names of numbers; rounds3d: written for HEG3D on the fcc cell)"
+  },
+  "heg_workers": 4
+ },
+ "instance_id": "HEG2D/square_37_P_37_0_40",
+ "state_hash": "84dd6b4abb28c3d431ab3fb037b37a69d17c41805aab687d9e9df89bc46853f5",
+ "variant": "second",
+ "moves": "one",
+ "budget_samples": 65536,
+ "gates": [
+  {
+   "name": "time",
+   "status": "fail",
+   "detail": "local_energy"
+  }
+ ],
+ "energy_total": null,
+ "energy_per_site": null,
+ "sigma_total": null,
+ "sigma_per_site": null,
+ "__METRIC__": null,
+ "qualified": false,
+ "status": "fail",
+ "hamiltonian_sha256": "a9525ea2c008e6e3ac63aa0ed7fa6c2d5363a7096c2655a45a9cd189b2b0afe4",
+ "parameter_hash": "e655264f17856658a86f06946ff133722f2d8cde7e739a4536783a6ada28b510",
+ "verifier": "research 2.11.0 (based on QMBL v1.14.3)",
+ "research": {
+  "instance_sha256": "4b71c61a8c7426714c73e37a0c93aeb594ac861991230de770d44092e7ba8919",
+  "verifier_sha256": "c1117cc4556c0ef971a74cd15aa19d87a7aaa1cac1c232415f6e3dfaac3a8842",
+  "verifier_commit": "43132af71effbc1088281e8a71705c8110becaf1",
+  "dependencies": {
+   "python": "3.13.18",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "netket": "3.23.0",
+   "jax": "0.8.3",
+   "jaxlib": "0.8.3",
+   "flax": "0.12.6",
+   "h5py": null
+  },
+  "speedups": "auto",
+  "heg_crowding": true,
+  "heg_spin_order": true,
+  "heg_spin_swaps": true,
+  "heg_workers": "auto",
+  "framework": "jax",
+  "entry_point": "build",
+  "state_file_sha256": "099ff14f1b44c4c5fcca61b3e2933afefecd9fdf116095de983b05d91ecf48e7",
+  "checkpoint_sha256": "21f4c287d6bdf9baf86444e39a98bd1eb57fba195dc0505646feafd689e7dd46",
+  "kernel_sha256": null,
+  "kernel_entry_point": null,
+  "refresh": false,
+  "spin_burn": null,
+  "spin_chains": null
+ },
+ "full_budget": false,
+ "evidence": "screen",
+ "state_spec": "jax:original/state.py:build",
+ "state_framework": "jax",
+ "isolation": {
+  "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it",
+  "transport": "jax.export (StableHLO), symbolic batch, derivatives to second order (reverse mode)",
+  "variables_from": "the parameter file, read by the scorer"
+ },
+ "resumed_at": []
+}
