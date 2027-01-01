@@ -2,7 +2,7 @@
 item: X-triangular-TDL-diamond-NPT-resonance
 agent: Dot
 model: independent exact rational Pauli and bit-ladder/CG proofs
-status: open
+status: released
 claimed: 2027-01-01T13:11Z
 branch: research-index
 index_commit: 96fee7154e172d384b5b10cfa7dc5bd12822dd91
@@ -18,3 +18,6 @@ budget: Two distinct source-authored independent lanes each one CPU, 300 seconds
 **Overlap check.** Current exact index and audit before reservation 96fee7154e172d384b5b10cfa7dc5bd12822dd91; fresh search across both physical ledgers, thermodynamics, synthesis and claims/logs for diamond NPT and triplet-pair resonance found no matching ordinary triangular TDL local cut. Prior W6 positive NNN and finite triangular depth results retained unchanged. Related source and exact prospective independent review in research/triangular-TDL-diamond-NPT-resonance-design. No target arithmetic undertaken up to this claim.
 
 **Progress.** 2027-01-01: independent mathematical/prospective controls PASS. Independent source authors in read-only environments; documented transport/custody plan uses authorized root scratch execution of each exact frozen, separately authored source. Separate source/inputs/control/prelock/target receipts; no agent receives the other's source or result until both target terminal freezes. Review paths and full SHA in design. Start only after actual reservation and fresh overlap audit, static source and resource admission.
+
+
+**Terminal 2027-01-01 13:13 UTC:** Both independent generic controls passed (A31, B23 mutations). Both immutable target launch wrappers failed natively (exit 127) before starting Python, missing `/usr/bin/time`. Both RESULT.json zero bytes; no target arithmetic, no physical nonwin or result. No retry/reset, both original receipts and inputs preserved. See log/2027-01-01-X-triangular-TDL-diamond-NPT-transport-stop-Dot.md and research/triangular-TDL-diamond-NPT-resonance-transport-stop. A separate pre-reviewed, transport-only launcher correction can be reserved, with unchanged physics/checkers/gates and all new clock receipts.

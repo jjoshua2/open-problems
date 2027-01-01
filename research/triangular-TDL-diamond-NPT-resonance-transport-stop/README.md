@@ -1,0 +1,8 @@
+# Diamond local NPT: transport-only startup stop
+
+Both independent generic controls passed (31 named A checks; 23 B mutations). Actual source and inputs matched prelock. Both authorized target wrappers failed **before the interpreter began**, native exit 127: `timeout: failed to run command '/usr/bin/time': No such file or directory`. RESULT.json streams are 0 bytes. No target energy/geometry arithmetic, new physical result, or scientific nonwin. No retry or clock reset. Previous W6/J125 results unchanged.
+
+- Actual reservation [2116b841](https://github.com/jjoshua2/open-problems/blob/2116b84109623df22ae9bd36aa94d22d26ff3ec8/claims/X-triangular-TDL-diamond-NPT-resonance.md).
+- A source bdfb89c87d8c209a6166b8d807cf2eba94bc1493a1877c19b608d7beee6f382d, B source 9226b122b18db3f4ae50c2a373d4492afb53a01e6eb89ba46c4a7bc943fc8c4c.
+- A PRELOCK b09ed3e98068f3a49f3eb17aee7f1a1353ae07ffea76214c2ae188198f8d4079, B PRELOCK 451f56525cde24ffee730847486b01878896b435513cc1624ecdc0fd26f42f5a. Both source manifest checks passed. A FINAL ac631ed15780338083feaf67b6ac5b7f7f1fe0c40b869b95845441f942da2893 and B FINAL 2688572a31d9667aeb5e2b609cc81b1a286944b9c8b24a57b2ce8cc00242e371. Missing RESOURCE.txt not manufactured.
+- Complete [archive](transport-stop.tar.gz) 79,986 bytes SHA256 28d5bb2429c4e4360d485c2c4f7b25542b9b9f12b2ac13126a3580847f8d1035. Extract in empty directory and run sha256sum -c ARCHIVE.sha256; then inside A/B check PRELOCK.sha256 and FINAL.sha256. This is failed transport evidence only. New work requires distinct reservation, preflight actual executable path and resource guard, separate source-frozen author/peer target runs.
