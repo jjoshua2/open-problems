@@ -1,0 +1,41 @@
+471adee646f3004e4a6ae943cfca5af41a242f99
+471adee646f3004e4a6ae943cfca5af41a242f99 da6d40f4ca2b06b04ca858784389d414ddc09cf3 Register exact retrospective finite checkerboard field response
+d5ff2ebe8f4a3e9a245d8536eb05fc0325fc3f7c
+DESIGN.md: OK
+INDEX.txt: OK
+LEDGER-PINS.sha256: OK
+ALIAS-CHECK.log: OK
+SOURCE-BLOB.txt: OK
+ANALYTIC-CENSUS.log: OK
+sources/DESIGN.md: OK
+sources/INHERITED-CHECKS.log: OK
+sources/X-tV-P16-N5-V10-adjacent-charge-precision.md: OK
+sources/X-tV-P16-V10-N3-charge-jump.md: OK
+sources/X-tV-P16-V10-N7-N9-Hall-Post.md: OK
+sources/X-tV-P16-V10-N8-momentum-precision.md: OK
+sources/certified-tV-P16-N5-V10-adjacent-charge-precision-RESULT.md: OK
+sources/certified-tV-P16-N5-V10-grandcanonical-chord-exclusion-RESULT.md: OK
+sources/certified-tV-P16-V10-N3-charge-jump-RESULT.md: OK
+sources/certified-tV-P16-V10-N7-N9-Hall-Post-RESULT.md: OK
+sources/certified-tV-P16-V10-N8-momentum-precision-RESULT.md: OK
+sources/prior-author-FINAL.sha256: OK
+sources/prior-author-RESULT.json: OK
+sources/prior-design-FINAL.sha256: OK
+sources/source.json: OK
+MATCH claims/X-tV-P16-N5-V10-adjacent-charge-precision.md
+MATCH claims/X-tV-P16-V10-N3-charge-jump.md
+MATCH claims/X-tV-P16-V10-N7-N9-Hall-Post.md
+MATCH claims/X-tV-P16-V10-N8-momentum-precision.md
+MATCH research/certified-tV-P16-N5-V10-adjacent-charge-precision/RESULT.md
+MATCH research/certified-tV-P16-N5-V10-grandcanonical-chord-exclusion/RESULT.md
+MATCH research/certified-tV-P16-V10-N3-charge-jump/RESULT.md
+MATCH research/certified-tV-P16-V10-N7-N9-Hall-Post/RESULT.md
+MATCH research/certified-tV-P16-V10-N8-momentum-precision/RESULT.md
+X-tV-P16-N5-V10-adjacent-charge-precision.md status: done
+X-tV-P16-N5-V10-neutral-gap-precision.md status: done
+X-tV-P16-V10-N3-charge-jump.md status: done
+X-tV-P16-V10-N7-N9-Hall-Post.md status: done
+X-tV-P16-V10-N8-checkerboard-weight.md status: done
+X-tV-P16-V10-N8-low-doublet.md status: done
+X-tV-P16-V10-N8-momentum-precision.md status: done
+X-tV-P16-V10-half-filled-plateau.md status: done

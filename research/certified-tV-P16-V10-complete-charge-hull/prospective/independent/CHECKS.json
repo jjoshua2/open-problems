@@ -1,0 +1,161 @@
+{
+  "census": [
+    {
+      "N": 2,
+      "orbit_sizes": {
+        "8": 3,
+        "16": 6
+      },
+      "projector_checks": 144,
+      "rank_list": [
+        6,
+        8,
+        6,
+        8,
+        8,
+        8,
+        8,
+        8,
+        6,
+        8,
+        6,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "rank_sum": 120,
+      "reps": 9,
+      "short_stabilizers": [
+        [
+          [
+            0,
+            2
+          ],
+          [
+            [
+              [
+                0,
+                0
+              ],
+              1
+            ],
+            [
+              [
+                0,
+                2
+              ],
+              -1
+            ]
+          ]
+        ],
+        [
+          [
+            0,
+            8
+          ],
+          [
+            [
+              [
+                0,
+                0
+              ],
+              1
+            ],
+            [
+              [
+                2,
+                0
+              ],
+              -1
+            ]
+          ]
+        ],
+        [
+          [
+            0,
+            10
+          ],
+          [
+            [
+              [
+                0,
+                0
+              ],
+              1
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              -1
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "N": 3,
+      "orbit_sizes": {
+        "16": 35
+      },
+      "projector_checks": 560,
+      "rank_list": [
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35
+      ],
+      "rank_sum": 560,
+      "reps": 35,
+      "short_stabilizers": []
+    }
+  ],
+  "counts": {
+    "2": {
+      "covariance_count": 14336,
+      "directed_hops": 896,
+      "group_products": 30720,
+      "masks": 120,
+      "occupied_edge_events": 32
+    },
+    "3": {
+      "covariance_count": 93184,
+      "directed_hops": 5824,
+      "group_products": 143360,
+      "masks": 560,
+      "occupied_edge_events": 448
+    }
+  },
+  "generic_Rayleigh": "-5/36",
+  "generic_norm": "72",
+  "generic_pivots": [
+    "4",
+    "55/4",
+    "1572/55"
+  ],
+  "inherited_crossing": [
+    "4966480418591909/4000000000000000",
+    "496648041859291/400000000000000"
+  ],
+  "inherited_exclusion_margins": [
+    "372980467573/800000000000",
+    "478695196409/400000000000",
+    "217788049950281/1200000000000000"
+  ],
+  "scope": "structure/old exact endpoints/generic only"
+}

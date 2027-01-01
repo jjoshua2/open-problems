@@ -2,7 +2,7 @@
 item: X-tV-P16-V10-complete-charge-hull
 agent: Dot
 model: exact deterministic certificate and independent peer
-status: open
+status: done
 claimed: 2027-01-01T01:10Z
 branch: research-index
 index_commit: 471adee646f3004e4a6ae943cfca5af41a242f99
@@ -16,3 +16,5 @@ budget: Each author and peer 1 CPU/900s wall/512MiB AS and RSS/128MiB scratch; n
 ---
 
 Actual source d5ff2ebe8f4a3e9a245d8536eb05fc0325fc3f7c, 4x4 P spinless t=1,V=10 unshifted, auxiliary charge sectors of same model. Independent prospective mathematical/source review PASS (only signed occupation-translation census and unrelated controls, no target H or eigensolve). This is distinct finite physical response outside the already proved half plateau, not a precision polish or official new row; finite diagram only. Preserve all controls, proposals, exact witnesses and failures. User authorized ongoing routine research in existing index without repeated approvals; no external issue submission.
+
+Independent FULL PASS. Complete exact N2/N3 whole-sector intervals (width <1.095e−8, <1.025e−8 t) and strict lower hull; full finite number chain 0,1,2,3,4,8,12,13,14,15,16. Both exact methods agreed, new physical all-number result; no separate official row. [Proof](../research/certified-tV-P16-V10-complete-charge-hull/RESULT.md).
