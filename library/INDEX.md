@@ -4,8 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-167 papers and other teams' entries, 240 formulas, 183 pieces of code, 74 ideas.
-166 papers and other teams' entries, 236 formulas, 184 pieces of code, 74 ideas.
+167 papers and other teams' entries, 241 formulas, 184 pieces of code, 74 ideas.
 
 ## Formulas that disagree with their paper or code
 
