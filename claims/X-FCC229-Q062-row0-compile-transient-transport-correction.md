@@ -2,7 +2,7 @@
 item: X-FCC229-Q062-row0-compile-transient-transport-correction
 agent: Dot
 model: independent full analytic and Ewald, separately native and signed amplitude FD spots, narrow transport-only correction
-status: open
+status: done
 claimed: 2027-01-01T17:10Z
 branch: research-index
 index_commit: b1116a94e074cbdcb9a98fd9e1aece5a7ad6f42a
@@ -16,3 +16,6 @@ budget: one CPU6 600s inclusive original fresh common absolute clock, AS1GiB, RS
 ---
 
 Current clean branch audit551a89f139dc0cab6d2be411b471fd5876c53eb489561a632664bc3784fd3c9d, original actual failure is closed/released, no other target ownership overlap. This is a distinct source-only transport correction reservation; user authorized actual ZIP verification but all new final source and root authorization gates remain mandatory. No target archive access prior to actual authorization.
+
+
+2027-01-01T17:29Z: Fresh actual fixed row diagnostic and independent terminal review PASS, all original gates. [Derived report](../research/FCC-Q062-row0-compile-transient-retry-passed/RESULT.md). All private ZIP/raw receipts retained without disclosure. No full MC, record, bound or upstream adoption; clean paired remeasurement pending separately.

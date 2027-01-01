@@ -1,0 +1,36 @@
+{
+  "actual_claim_commit": "7f740de1fe3a1a4b0a2d6a67b05a9da8c8978e7e",
+  "actual_claim_git_blob": "1419dba0f99330c416b98cb9f8fdb406627899d5",
+  "actual_claim_sha256": "48e787ca1cc1cc912cd4b3982fc07b4af671c7b3543b98105b74f54de15c04e3",
+  "all_three_ingress_literal_pins_match": true,
+  "archive_manifest_sha256": "eaa39623c54d7aec5b77e31f78a475fc74788fe2ed5ce03c95c1e6d22f7551ec",
+  "archive_sha256": "4c03a69476fdf359590177cd81f58128f3af23639713dfc13f22e5dfc03e983d",
+  "generic_numerical_sources_exact_byte_twins": {
+    "analytic/analytic_core.py": "a64baad285846268df40c2d8edf2cc52327c92b6985336f42c5e030703203f0e",
+    "analytic/analytic_driver.py": "4b3924d622169c128ab6fdf4e19a9490e4cc40a0da777374d0a36797a66f63d0",
+    "analytic/ewald_independent.py": "eaa86d2cd1509db1711e1d34e2aa2b22737bc2c97a0b28fecf49672d5fda7c5f",
+    "native/build-init.py": "f35842832dc7d1814b0dba6ac1fdf5832187b031d3feabc6ed42d9e50e446bba",
+    "native/capped3d.cpp": "55e1b76404983d3b16733c5bf1918f281b92906edcb08bc903eede1eca4d14ae",
+    "native/capped3d.py": "8394f65d40520380a0d9966f8db8a0305a0d472fd705479f0909f46eee386da0",
+    "native/continuum.py": "a967ef5f128e38fc0600d5ccf0467e1d5036f5261e28342f0affab8f9e755e48"
+  },
+  "native_git_source_blobs": {
+    "build-init.py": "ea9d654ee5dd6e63667ba4f399d75ee77dc19189",
+    "capped3d.cpp": "afe937cefd8b2fb7129ed1f54d2d0ecaee819bfa",
+    "capped3d.py": "8b880bca83dc2983d4df3e3043c7331639a4e110",
+    "continuum.py": "b6e249b5eafc6d707e851e33eba4bbe2bdb51899"
+  },
+  "outer_external": {
+    "exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout": "41487fa1bf16d43d2ef784b38f293ae5658cb4d0286a5680dfa1cc2d387b38d1",
+    "time": "bb8e2a8b7986ccb8d5a6495fa91fb0457f7bf4e2dd40ef177f75796417b1553d"
+  },
+  "raw_archive_member_receipts": {
+    "configs.npz": "36ee67bfebef4b1d266bdebd61adf04c0f197bab17824d4cb3239526b2b3b4e5",
+    "instance.json": "6459126dc0ba400e18c11f9af4a70eb1e520c917747a518deca61c6e7c7552f3",
+    "logpsi-check.txt": "9c92ce3eacebb3dd6c4c539ae92452c7db8d088f9c520a69adbfb94887248dfb",
+    "params.npz": "43aec196678945798f1ae68a23d122461f291849f11ba03720261f974cb69ed0",
+    "state.py": "f57904a45547d6970ca49a37ef92b1808339f8e48b7555dfa1fad9712f490e6d"
+  }
+}

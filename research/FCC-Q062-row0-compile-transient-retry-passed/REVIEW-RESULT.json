@@ -1,0 +1,192 @@
+{
+  "claim": "7f740de1fe3a1a4b0a2d6a67b05a9da8c8978e7e",
+  "comparison_sha256": "725aa3a4daa46f8a78f2f25ecdd2124a002095d3cffe22896fa5f330079047ef",
+  "differences_per_e": {
+    "E": 8.493933358704254e-16,
+    "G": 1.0665898053167443e-17,
+    "K": 9.148431648330438e-16,
+    "L": 1.81902043161292e-15,
+    "V": 6.593464251048965e-17
+  },
+  "fd": {
+    "directions": 8,
+    "max_coarse_fine": [
+      1.7806178220780566e-07,
+      1.237494871020317e-07,
+      9.839201250971819e-08
+    ],
+    "max_elapsed_ns": 796296087,
+    "max_fine_analytic": [
+      5.935338909246468e-08,
+      8.062070511617031e-08,
+      5.6509599542266253e-08
+    ],
+    "max_proxy_BL_BP_BG": [
+      1.4901161193847656e-08,
+      4.470348358154297e-08,
+      4.656612873077393e-10
+    ],
+    "shifts": 32
+  },
+  "geometry": {
+    "active": 19272,
+    "cutoff_margin": "4195911978553939705245832981/4369027958062763216846630759424064",
+    "gap": "38485611216/8262327870808001",
+    "pairs": 26106,
+    "reciprocal": 8576,
+    "self": 342
+  },
+  "identity": {
+    "archive_sha256": "4c03a69476fdf359590177cd81f58128f3af23639713dfc13f22e5dfc03e983d",
+    "logabs_analytic": -1908.5222142571542,
+    "logabs_fd": -1908.522214257155,
+    "logabs_max_difference": 2.5011104298755527e-12,
+    "logabs_native": -1908.522214257155,
+    "q": "Q062",
+    "row": 0,
+    "sign": -1,
+    "stored_logabs": -1908.5222142571536
+  },
+  "manifests": {
+    "analytic": {
+      "entries": 20,
+      "sha256": "bce8919bb088459874dca1828ac994f61bf858e68972b92828d39606d134f634"
+    },
+    "compare": {
+      "entries": 17,
+      "sha256": "0fcbab191fca1c218b665eca990a75b2be3ada4f23d01852eb89259a6cd124a0"
+    },
+    "fd": {
+      "entries": 17,
+      "sha256": "4b4f0a9db6b80dabbd943d21099d2ed53fbb99d50166d8f5e7bb6aeb6dba3941"
+    },
+    "native": {
+      "entries": 32,
+      "sha256": "fa63f4829c03e8c51e035132d19cab01dd31cca71998a6ac1975a7139b5912f1"
+    },
+    "outer": {
+      "entries": 8,
+      "sha256": "d09a5011189b8f8a8229558715ac2e7f9f089b99bb0ee22c33e4e9b0c34706fa"
+    },
+    "outer_prelock": {
+      "entries": 2,
+      "sha256": "328d55a6c13c6f6b0e03c7058d26c99a00c4ebc7e4de3ddabf64a9fc03d3887f"
+    },
+    "root": {
+      "entries": 117,
+      "sha256": "d5654e5a2e4bf4d3d89e6067a2d8a0ec38d366a52081ad5b8a44d093c2338454"
+    },
+    "root_prelock": {
+      "entries": 65,
+      "sha256": "6048cd092c0a4223cb35ea3b79e34fedef8fee040ad2fca2746d57a855e06178"
+    }
+  },
+  "per_e": {
+    "analytic_E": -0.022505476067134027,
+    "analytic_K": 0.0037861786272745442,
+    "analytic_V": -0.02629165469440857,
+    "native_E": -0.022505476067133177,
+    "native_K": 0.003786178627275459,
+    "native_V": -0.026291654694408636
+  },
+  "raw_sha256": {
+    "analytic": "dd07c5d36cb1d78f7a88f257a4220101171c43c82073bd33fdcb6fed346d0fd0",
+    "fd": "da69d34634a8436d0d030f608e3af578906ab9dc911516422f32315f3a1baae5",
+    "native": "3e6ab971278484bd5cafe5ff49c2576c16144b4cd8bc3fb7561a95052e3d884f"
+  },
+  "resources": {
+    "monitor_rows": 1643,
+    "outer": {
+      "final_epoch": 1798824339.2202094,
+      "final_observed_peak": {
+        "AS": 384081920,
+        "RSS": 274030592,
+        "processes": 5,
+        "scratch": 7732121
+      },
+      "final_sample_count": 4940,
+      "final_scratch": 7732121,
+      "min_free": 903368704,
+      "outer_final_sha256": "d09a5011189b8f8a8229558715ac2e7f9f089b99bb0ee22c33e4e9b0c34706fa",
+      "outer_terminal_sha256": "01e6fd86efad8fcadd3a4d396a2d9241e276dbc7ad57b4ec6791478e8be11def",
+      "status": "PASS_ACTUAL_AWAITING_SUPERVISOR_NATIVE_EXIT"
+    },
+    "root_phases": {
+      "ANALYTIC": {
+        "aggregate_sample_AS": 219611136,
+        "aggregate_sample_RSS": 82280448,
+        "child_HWM": 67612672,
+        "elapsed_s": 12.133524991004379,
+        "end_epoch": 1798824334.0657084,
+        "scratch": 7471631,
+        "start_epoch": 1798824321.932183
+      },
+      "COMPARE": {
+        "aggregate_sample_AS": 132567040,
+        "aggregate_sample_RSS": 98529280,
+        "child_HWM": 58519552,
+        "elapsed_s": 3.972102467989316,
+        "end_epoch": 1798824338.6310217,
+        "scratch": 7480729,
+        "start_epoch": 1798824334.6589196
+      },
+      "COMPILE": {
+        "aggregate_sample_AS": 349990912,
+        "aggregate_sample_RSS": 257130496,
+        "child_HWM": 239673344,
+        "elapsed_s": 23.75659342498693,
+        "end_epoch": 1798824257.2079322,
+        "scratch": 748453,
+        "start_epoch": 1798824233.451343
+      },
+      "FD": {
+        "aggregate_sample_AS": 207212544,
+        "aggregate_sample_RSS": 67538944,
+        "child_HWM": 51163136,
+        "elapsed_s": 19.685293085989542,
+        "end_epoch": 1798824321.874137,
+        "scratch": 6645587,
+        "start_epoch": 1798824302.1888437
+      },
+      "LDD": {
+        "aggregate_sample_AS": 34750464,
+        "aggregate_sample_RSS": 16171008,
+        "child_HWM": 11685888,
+        "elapsed_s": 0.049930823006434366,
+        "end_epoch": 1798824257.4679844,
+        "scratch": 753768,
+        "start_epoch": 1798824257.4180539
+      },
+      "NATIVE": {
+        "aggregate_sample_AS": 217415680,
+        "aggregate_sample_RSS": 78843904,
+        "child_HWM": 62488576,
+        "elapsed_s": 44.53792857499502,
+        "end_epoch": 1798824302.0906634,
+        "scratch": 6583927,
+        "start_epoch": 1798824257.552735
+      },
+      "NM": {
+        "aggregate_sample_AS": 33456128,
+        "aggregate_sample_RSS": 16171008,
+        "child_HWM": 11685888,
+        "elapsed_s": 0.08727512499899603,
+        "end_epoch": 1798824257.3432014,
+        "scratch": 751810,
+        "start_epoch": 1798824257.2559264
+      }
+    }
+  },
+  "science": {
+    "E_analytic_Ha": -5.153754019373692,
+    "E_native_Ha": -5.153754019373498,
+    "K_analytic_Ha": 0.8670349056458706,
+    "K_native_Ha": 0.8670349056460801,
+    "N": 229,
+    "V_analytic_Ha": -6.020788925019563,
+    "V_native_Ha": -6.020788925019578,
+    "tail_upper_Ha_per_e": "2.4218107791696215423338819991228478685039673962202070009349718281890943705654893E-11"
+  },
+  "status": "PASS_FIXED_ROW_DIAGNOSTIC_ONLY",
+  "tail_upper": "2.4218107791696215423338819991228478685039673962202070009349718281890943705654893E-11"
+}
