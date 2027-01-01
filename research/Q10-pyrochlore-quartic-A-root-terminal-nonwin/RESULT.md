@@ -1,0 +1,9 @@
+# Pyrochlore sparse quartic-gauge extraction A: procedural NONWIN/INVALID
+
+The actual enclosing root caller exited 1 at its final strict post-output HWM stability equality guard. Both A child phases (generic controls and extraction) had native zero and sealed files, and the root emitted an in-band PASS body, but its final native exit is authoritative. The last reported conservative cumulative HWM was 28,839,936 bytes, below the 128MiB cap; the exact later HWM was not recorded. This is not evidence of resource cap exceedance, a mathematical failure, or a slower modular method.
+
+The original A whole-lane clock was 30 seconds. Independent review confirms the actual frozen manifests, exact child/generic authority chain, final matrix digest and native1 traceback. Lane B and the benchmark did not start. There is no independent matrix agreement, rank, timing comparison, energy or physical conclusion. The original claim is consumed; no rerun or promotion.
+
+[Independent actual terminal review](INDEPENDENT-TERMINAL-REVIEW.md). The [evidence archive](evidence.tar.gz), 86,721 bytes, SHA256 8f1cd7060b62f3cdb6340a399ac5e319df5ac5ce5e2d05b24ce8d0eaeadf942d, 50 members, preserves A raw and invalid terminal receipts, B source-only prelock and the unused independently reviewed benchmark v4 hard-disabled and exact cert source with static reviews. Three metadata/capture files redact private path prefixes only, with original/public hashes in REDACTIONS.tsv and all distributed bytes in PUBLIC-SHA256SUMS. The unmatched A structural matrix is not a verified result.
+
+A future independently reviewed generic direct native-root transport design may avoid fragile self-reported late HWM equality with actual external HWM and resource receipt observation. That must be separately scoped; it does not retroactively validate this run.
