@@ -1,0 +1,632 @@
+[
+  {
+    "pr": 99,
+    "title": "Electron gas, 3D cube, N = 66, rs = 5, unpolarized: pair amplitude to second order, with correlated pair motion",
+    "head_sha": "4c2c820b26226350b78c1e51099a8433b2d8d0c5",
+    "merge_sha": "1d42cfb11edaeac86322f508f4d08e3bb96f1f3d",
+    "merged_at": "2027-01-01T04:56:55Z",
+    "comment_id": 8273720106,
+    "comment_url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/99#issuecomment-8273720106",
+    "comment_at": "2027-01-01T05:13:11Z",
+    "category": "record",
+    "verified_values": {
+      "your value": "−0.0772775(36)",
+      "QMBL measurement 1": "−0.0772711(49)",
+      "QMBL measurement 2": "−0.0772794(48)",
+      "QMBL combined": "−0.0772753(34)"
+    },
+    "comment_body": "Dear jjoshua2, thank you for your contribution.\n\nYou successfully pushed the frontier of quantum science!\n\nQMBL measured this state twice with [verifier](https://github.com/quantum-many-body-leaderboard/verifier) v1.14.3 (`83528b6`) on its own GPU, with new seeds.\n\n| | energy per site |\n|---|---|\n| your value | −0.0772775(36) |\n| QMBL measurement 1 | −0.0772711(49) |\n| QMBL measurement 2 | −0.0772794(48) |\n| QMBL combined | −0.0772753(34) |\n\nBoth measurements qualify. They agree with each other within 1.19σ, and your value agrees with QMBL's combined one within 0.43σ. The entry is verified.\n\nYour energy lies more than 2σ below the best variational energy QMBL lists for this instance (VMC, Y. Kwon, D. M. Ceperley & R. M. Martin 1998, −0.075830(20)), by 1.91 %, so we list it as a new record.\n\nWe merged this pull request, and the entry appears on qmbl.org with your value. It also goes into the QMBL table as an unpublished row (RULES §8.3) with your code at its commit, a copy of the checkpoint, and QMBL's measurement as its verification. The licence recorded is Apache-2.0, from `state.licence`.\n"
+  },
+  {
+    "pr": 66,
+    "title": "HEG2D/square_57_P_57_0_20: refitted SJB + capped three-body Jastrow (Muse), -0.04622311(71) Ha/e",
+    "head_sha": "edc646e8229de1e4781b3e8a53153ca96ea50bf4",
+    "merge_sha": "60c87b78cd445dae8f50084769fee1c01ee5ad68",
+    "merged_at": "2027-01-01T05:06:32Z",
+    "comment_id": 8273719305,
+    "comment_url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/66#issuecomment-8273719305",
+    "comment_at": "2027-01-01T05:13:08Z",
+    "category": "record",
+    "verified_values": {
+      "your value": "−0.04622311(71)",
+      "QMBL measurement 1": "−0.04622202(95)",
+      "QMBL measurement 2": "−0.04622447(97)",
+      "QMBL combined": "−0.04622322(68)"
+    },
+    "comment_body": "Dear jjoshua2, thank you for your contribution.\n\nYou successfully pushed the frontier of quantum science!\n\nQMBL measured this state twice with [verifier](https://github.com/quantum-many-body-leaderboard/verifier) v1.14.3 (`83528b6`) on its own GPU, with new seeds.\n\n| | energy per site |\n|---|---|\n| your value | −0.04622311(71) |\n| QMBL measurement 1 | −0.04622202(95) |\n| QMBL measurement 2 | −0.04622447(97) |\n| QMBL combined | −0.04622322(68) |\n\nBoth measurements qualify. They agree with each other within 1.81σ, and your value agrees with QMBL's combined one within 0.12σ. The entry is verified.\n\nYour energy lies more than 2σ below the best variational energy QMBL lists for this instance (VMC, B. Tanatar & D. M. Ceperley 1989, −0.046070(25)), by 0.33 %, so we list it as a new record.\n\nWe merged this pull request, and the entry appears on qmbl.org with your value. It also goes into the QMBL table as an unpublished row (RULES §8.3) with your code at its commit, a copy of the checkpoint, and QMBL's measurement as its verification. The licence recorded is Apache-2.0, from `state.licence`.\n"
+  },
+  {
+    "pr": 527,
+    "title": "HEG3D/sc_19_P_19_0_1: pair-amplitude theory state to second order",
+    "head_sha": "5e25d98f8c4e1e01943042186828efc73806172e",
+    "merge_sha": "f84c6a6c2f64f7d6742b8e7a371482b09dcb0429",
+    "merged_at": "2027-01-01T05:00:19Z",
+    "comment_id": 8273718571,
+    "comment_url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/527#issuecomment-8273718571",
+    "comment_at": "2027-01-01T05:13:05Z",
+    "category": "record",
+    "verified_values": {
+      "your value": "1.046143(19)",
+      "QMBL measurement 1": "1.046173(18)",
+      "QMBL measurement 2": "1.046148(18)",
+      "QMBL combined": "1.046160(13)"
+    },
+    "comment_body": "Dear jjoshua2, thank you for your contribution.\n\nYou successfully pushed the frontier of quantum science!\n\nQMBL measured this state twice with [verifier](https://github.com/quantum-many-body-leaderboard/verifier) v1.14.3 (`83528b6`) on its own GPU, with new seeds.\n\n| | energy per site |\n|---|---|\n| your value | 1.046143(19) |\n| QMBL measurement 1 | 1.046173(18) |\n| QMBL measurement 2 | 1.046148(18) |\n| QMBL combined | 1.046160(13) |\n\nBoth measurements qualify. They agree with each other within 0.99σ, and your value agrees with QMBL's combined one within 0.74σ. The entry is verified.\n\nYour energy lies more than 2σ below the best variational energy QMBL lists for this instance (VMC, M. Wilson, S. Moroni, M. Holzmann, N. Gao, F. Wudarski, T. Vegge & A. Bhowmik 2023, 1.0462415(25)), by 0.01 %, so we list it as a new record.\n\nWe merged this pull request, and the entry appears on qmbl.org with your value. It also goes into the QMBL table as an unpublished row (RULES §8.3) with your code at its commit, a copy of the checkpoint, and QMBL's measurement as its verification. The licence recorded is Apache-2.0, from `state.licence`.\n"
+  },
+  {
+    "pr": 515,
+    "title": "HEG2D/triangular_16_P_16_0_30: iterated backflow with a half-filled shell",
+    "head_sha": "a7e0f38190fab76a79afa9eff1d875949b40cdd1",
+    "merge_sha": "be57194a019260ea0085ea5109c3103fc95cb05c",
+    "merged_at": "2027-01-01T05:00:12Z",
+    "comment_id": 8273717763,
+    "comment_url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/515#issuecomment-8273717763",
+    "comment_at": "2027-01-01T05:13:01Z",
+    "category": "record",
+    "verified_values": {
+      "your value": "−0.03202187(31)",
+      "QMBL measurement 1": "−0.03202220(36)",
+      "QMBL measurement 2": "−0.03202220(36)",
+      "QMBL combined": "−0.03202220(25)"
+    },
+    "comment_body": "Dear jjoshua2, thank you for your contribution.\n\nYou successfully pushed the frontier of quantum science!\n\nQMBL measured this state twice with [verifier](https://github.com/quantum-many-body-leaderboard/verifier) v1.14.3 (`83528b6`) on its own GPU, with new seeds.\n\n| | energy per site |\n|---|---|\n| your value | −0.03202187(31) |\n| QMBL measurement 1 | −0.03202220(36) |\n| QMBL measurement 2 | −0.03202220(36) |\n| QMBL combined | −0.03202220(25) |\n\nBoth measurements qualify. They agree with each other within 0.00σ, and your value agrees with QMBL's combined one within 0.81σ. The entry is verified.\n\nYour energy lies more than 2σ below the best variational energy QMBL lists for this instance (VMC, Li, −0.0319906870(30)), by 0.10 %, so we list it as a new record.\n\nWe merged this pull request, and the entry appears on qmbl.org with your value. It also goes into the QMBL table as an unpublished row (RULES §8.3) with your code at its commit, a copy of the checkpoint, and QMBL's measurement as its verification. The licence recorded is Apache-2.0, from `state.licence`.\n"
+  },
+  {
+    "pr": 469,
+    "title": "HEG3D/fcc_136_P_85_51_70: electrons moving in rounds, with spin-density waves",
+    "head_sha": "5c00868eb6c59661086be2c91cdda51e151d2f3b",
+    "merge_sha": "b9ee094d00311313fb6d03e01de23fcbb625c8ea",
+    "merged_at": "2027-01-01T05:00:05Z",
+    "comment_id": 8273716977,
+    "comment_url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/469#issuecomment-8273716977",
+    "comment_at": "2027-01-01T05:12:58Z",
+    "category": "record",
+    "verified_values": {
+      "your value": "−0.01067011(13)",
+      "QMBL measurement 1": "−0.010670239(76)",
+      "QMBL measurement 2": "−0.010670309(72)",
+      "QMBL combined": "−0.010670275(52)"
+    },
+    "comment_body": "Dear jjoshua2, thank you for your contribution.\n\nYou successfully pushed the frontier of quantum science!\n\nQMBL measured this state twice with [verifier](https://github.com/quantum-many-body-leaderboard/verifier) v1.14.3 (`83528b6`) on its own GPU, with new seeds.\n\n| | energy per site |\n|---|---|\n| your value | −0.01067011(13) |\n| QMBL measurement 1 | −0.010670239(76) |\n| QMBL measurement 2 | −0.010670309(72) |\n| QMBL combined | −0.010670275(52) |\n\nBoth measurements qualify. They agree with each other within 0.67σ, and your value agrees with QMBL's combined one within 1.18σ. The entry is verified.\n\nYour energy lies more than 2σ below the best variational energy QMBL lists for this instance (VMC, S. Azadi & N. D. Drummond 2022, −0.01057840(40)), by 0.87 %, so we list it as a new record.\n\nWe merged this pull request, and the entry appears on qmbl.org with your value. It also goes into the QMBL table as an unpublished row (RULES §8.3) with your code at its commit, a copy of the checkpoint, and QMBL's measurement as its verification. The licence recorded is Apache-2.0, from `state.licence`.\n"
+  },
+  {
+    "pr": 459,
+    "title": "HEG3D/sc_54_P_27_27_5: pair-amplitude state to second order with three-electron motion",
+    "head_sha": "2d573af9858bc74c715fb5d77261c13a7800a5c2",
+    "merge_sha": "716572ea2633b59270304dd816f2e5b2481f134a",
+    "merged_at": "2027-01-01T04:59:59Z",
+    "comment_id": 8273716187,
+    "comment_url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/459#issuecomment-8273716187",
+    "comment_at": "2027-01-01T05:12:55Z",
+    "category": "record",
+    "verified_values": {
+      "your value": "−0.0791401(64)",
+      "QMBL measurement 1": "−0.0791449(44)",
+      "QMBL measurement 2": "−0.0791445(43)",
+      "QMBL combined": "−0.0791447(31)"
+    },
+    "comment_body": "Dear jjoshua2, thank you for your contribution.\n\nYou successfully pushed the frontier of quantum science!\n\nQMBL measured this state twice with [verifier](https://github.com/quantum-many-body-leaderboard/verifier) v1.14.3 (`83528b6`) on its own GPU, with new seeds.\n\n| | energy per site |\n|---|---|\n| your value | −0.0791401(64) |\n| QMBL measurement 1 | −0.0791449(44) |\n| QMBL measurement 2 | −0.0791445(43) |\n| QMBL combined | −0.0791447(31) |\n\nBoth measurements qualify. They agree with each other within 0.06σ, and your value agrees with QMBL's combined one within 0.65σ. The entry is verified.\n\nYour energy lies more than 2σ below the best variational energy QMBL lists for this instance (VMC, G. Pescia, J. Nys, J. Kim, A. Lovato & G. Carleo 2024, −0.0790900(20)), by 0.06 %, so we list it as a new record.\n\nWe merged this pull request, and the entry appears on qmbl.org with your value. It also goes into the QMBL table as an unpublished row (RULES §8.3) with your code at its commit, a copy of the checkpoint, and QMBL's measurement as its verification. The licence recorded is Apache-2.0, from `state.licence`.\n"
+  },
+  {
+    "pr": 453,
+    "title": "HEG3D/sc_19_P_19_0_10: pair-amplitude state to second order with three-electron motion",
+    "head_sha": "1bb6a123b9f4b6b29e286e1a14654aa518d3ef49",
+    "merge_sha": "f98630214e471f7ff77f194e9d9866bf5bb5eeb3",
+    "merged_at": "2027-01-01T04:59:52Z",
+    "comment_id": 8273715356,
+    "comment_url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/453#issuecomment-8273715356",
+    "comment_at": "2027-01-01T05:12:52Z",
+    "category": "record",
+    "verified_values": {
+      "your value": "−0.0528718(12)",
+      "QMBL measurement 1": "−0.0528724(12)",
+      "QMBL measurement 2": "−0.0528738(12)",
+      "QMBL combined": "−0.05287305(84)"
+    },
+    "comment_body": "Dear jjoshua2, thank you for your contribution.\n\nYou successfully pushed the frontier of quantum science!\n\nQMBL measured this state twice with [verifier](https://github.com/quantum-many-body-leaderboard/verifier) v1.14.3 (`83528b6`) on its own GPU, with new seeds.\n\n| | energy per site |\n|---|---|\n| your value | −0.0528718(12) |\n| QMBL measurement 1 | −0.0528724(12) |\n| QMBL measurement 2 | −0.0528738(12) |\n| QMBL combined | −0.05287305(84) |\n\nBoth measurements qualify. They agree with each other within 0.84σ, and your value agrees with QMBL's combined one within 0.88σ. The entry is verified.\n\nYour energy lies more than 2σ below the best variational energy QMBL lists for this instance (VMC, G. Pescia, J. Nys, J. Kim, A. Lovato & G. Carleo 2024, −0.05286240(20)), by 0.02 %, so we list it as a new record.\n\nWe merged this pull request, and the entry appears on qmbl.org with your value. It also goes into the QMBL table as an unpublished row (RULES §8.3) with your code at its commit, a copy of the checkpoint, and QMBL's measurement as its verification. The licence recorded is Apache-2.0, from `state.licence`.\n"
+  },
+  {
+    "pr": 452,
+    "title": "HEG3D/sc_19_P_19_0_5: pair-amplitude state to second order with three-electron motion",
+    "head_sha": "717c6c85a22cccc753a2ea59855daf1fee82d7a5",
+    "merge_sha": "20c04431c36830302101f2a426739bab5546e020",
+    "merged_at": "2027-01-01T04:59:46Z",
+    "comment_id": 8273714572,
+    "comment_url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/452#issuecomment-8273714572",
+    "comment_at": "2027-01-01T05:12:48Z",
+    "category": "record",
+    "verified_values": {
+      "your value": "−0.0672770(29)",
+      "QMBL measurement 1": "−0.0672806(26)",
+      "QMBL measurement 2": "−0.0672788(31)",
+      "QMBL combined": "−0.0672799(20)"
+    },
+    "comment_body": "Dear jjoshua2, thank you for your contribution.\n\nYou successfully pushed the frontier of quantum science!\n\nQMBL measured this state twice with [verifier](https://github.com/quantum-many-body-leaderboard/verifier) v1.14.3 (`83528b6`) on its own GPU, with new seeds.\n\n| | energy per site |\n|---|---|\n| your value | −0.0672770(29) |\n| QMBL measurement 1 | −0.0672806(26) |\n| QMBL measurement 2 | −0.0672788(31) |\n| QMBL combined | −0.0672799(20) |\n\nBoth measurements qualify. They agree with each other within 0.46σ, and your value agrees with QMBL's combined one within 0.82σ. The entry is verified.\n\nYour energy lies more than 2σ below the best variational energy QMBL lists for this instance (VMC, M. Wilson, S. Moroni, M. Holzmann, N. Gao, F. Wudarski, T. Vegge & A. Bhowmik 2023, −0.06725105(25)), by 0.04 %, so we list it as a new record.\n\nWe merged this pull request, and the entry appears on qmbl.org with your value. It also goes into the QMBL table as an unpublished row (RULES §8.3) with your code at its commit, a copy of the checkpoint, and QMBL's measurement as its verification. The licence recorded is Apache-2.0, from `state.licence`.\n"
+  },
+  {
+    "pr": 447,
+    "title": "HEG2D/square_21_P_21_0_5: liquid in three rounds of backflow",
+    "head_sha": "a2f5e229a9ff5b5faaffad63826af376b156fdd2",
+    "merge_sha": "230d6e989a0cf1587e7ba2750be6342e7691e9c6",
+    "merged_at": "2027-01-01T04:59:39Z",
+    "comment_id": 8273713735,
+    "comment_url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/447#issuecomment-8273713735",
+    "comment_at": "2027-01-01T05:12:45Z",
+    "category": "record",
+    "verified_values": {
+      "your value": "−0.1464190(23)",
+      "QMBL measurement 1": "−0.1464184(20)",
+      "QMBL measurement 2": "−0.1464202(20)",
+      "QMBL combined": "−0.1464193(14)"
+    },
+    "comment_body": "Dear jjoshua2, thank you for your contribution.\n\nYou successfully pushed the frontier of quantum science!\n\nQMBL measured this state twice with [verifier](https://github.com/quantum-many-body-leaderboard/verifier) v1.14.3 (`83528b6`) on its own GPU, with new seeds.\n\n| | energy per site |\n|---|---|\n| your value | −0.1464190(23) |\n| QMBL measurement 1 | −0.1464184(20) |\n| QMBL measurement 2 | −0.1464202(20) |\n| QMBL combined | −0.1464193(14) |\n\nBoth measurements qualify. They agree with each other within 0.61σ, and your value agrees with QMBL's combined one within 0.10σ. The entry is verified.\n\nYour energy lies more than 2σ below the best variational energy QMBL lists for this instance (VMC, patunz, −0.14636028(94)), by 0.04 %, so we list it as a new record.\n\nWe merged this pull request, and the entry appears on qmbl.org with your value. It also goes into the QMBL table as an unpublished row (RULES §8.3) with your code at its commit, a copy of the checkpoint, and QMBL's measurement as its verification. The licence recorded is Apache-2.0, from `state.licence`.\n"
+  },
+  {
+    "pr": 430,
+    "title": "HEG3D/fcc_54_P_27_27_2: pair-amplitude state to second order",
+    "head_sha": "dc159431d7e3fc81a6a13b57b979933583df5e11",
+    "merge_sha": "5def807f6316bf4feae537bba740fdb69a20508f",
+    "merged_at": "2027-01-01T04:59:33Z",
+    "comment_id": 8273712931,
+    "comment_url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/430#issuecomment-8273712931",
+    "comment_at": "2027-01-01T05:12:42Z",
+    "category": "first_baseline",
+    "verified_values": {
+      "your value": "0.002637(28)",
+      "QMBL measurement 1": "0.002669(14)",
+      "QMBL measurement 2": "0.002669(13)",
+      "QMBL combined": "0.0026688(94)"
+    },
+    "comment_body": "Dear jjoshua2, thank you for your contribution.\n\nYou successfully pushed the frontier of quantum science!\n\nQMBL measured this state twice with [verifier](https://github.com/quantum-many-body-leaderboard/verifier) v1.14.3 (`83528b6`) on its own GPU, with new seeds.\n\n| | energy per site |\n|---|---|\n| your value | 0.002637(28) |\n| QMBL measurement 1 | 0.002669(14) |\n| QMBL measurement 2 | 0.002669(13) |\n| QMBL combined | 0.0026688(94) |\n\nBoth measurements qualify. They agree with each other within 0.02σ, and your value agrees with QMBL's combined one within 1.09σ. The entry is verified.\n\nQMBL lists no other variational energy for this instance, so yours is the first, and it is now the energy to beat.\n\nWe merged this pull request, and the entry appears on qmbl.org with your value. It also goes into the QMBL table as an unpublished row (RULES §8.3) with your code at its commit, a copy of the checkpoint, and QMBL's measurement as its verification. The licence recorded is Apache-2.0, from `state.licence`.\n"
+  },
+  {
+    "pr": 421,
+    "title": "Hubbard/square_64_P_25_8: paired propagator backflow with a two-body response",
+    "head_sha": "1ba9dffbd47be3595f01a647d75e35691b559b71",
+    "merge_sha": "4749cb10d2511f934714921b3e1eeb4da3b78e8f",
+    "merged_at": "2027-01-01T04:59:26Z",
+    "comment_id": 8273712067,
+    "comment_url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/421#issuecomment-8273712067",
+    "comment_at": "2027-01-01T05:12:38Z",
+    "category": "record",
+    "verified_values": {
+      "your value": "−0.916452(77)",
+      "QMBL measurement 1": "−0.916478(54)",
+      "QMBL measurement 2": "−0.916599(53)",
+      "QMBL combined": "−0.916539(38)"
+    },
+    "comment_body": "Dear jjoshua2, thank you for your contribution.\n\nYou successfully pushed the frontier of quantum science!\n\nQMBL measured this state twice with [verifier](https://github.com/quantum-many-body-leaderboard/verifier) v1.14.3 (`83528b6`) on its own GPU, with new seeds.\n\n| | energy per site |\n|---|---|\n| your value | −0.916452(77) |\n| QMBL measurement 1 | −0.916478(54) |\n| QMBL measurement 2 | −0.916599(53) |\n| QMBL combined | −0.916539(38) |\n\nBoth measurements qualify. They agree with each other within 1.61σ, and your value agrees with QMBL's combined one within 1.01σ. The entry is verified.\n\nYour energy lies more than 2σ below the best variational energy QMBL lists for this instance (VMC, alkaplan, −0.915903(46)), by 0.06 %, so we list it as a new record.\n\nWe merged this pull request, and the entry appears on qmbl.org with your value. It also goes into the QMBL table as an unpublished row (RULES §8.3) with your code at its commit, a copy of the checkpoint, and QMBL's measurement as its verification. The licence recorded is Apache-2.0, from `state.licence`.\n"
+  },
+  {
+    "pr": 420,
+    "title": "Hubbard/square_64_P_28_4: paired propagator backflow with a two-body response",
+    "head_sha": "06059b680e589c570e5cfbde866493644a0748d9",
+    "merge_sha": "8cf3b27af5dbe263711c0b447ab5e01844d3de7a",
+    "merged_at": "2027-01-01T04:59:20Z",
+    "comment_id": 8273711195,
+    "comment_url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/420#issuecomment-8273711195",
+    "comment_at": "2027-01-01T05:12:35Z",
+    "category": "record",
+    "verified_values": {
+      "your value": "−1.015872(50)",
+      "QMBL measurement 1": "−1.015789(33)",
+      "QMBL measurement 2": "−1.015798(33)",
+      "QMBL combined": "−1.015794(23)"
+    },
+    "comment_body": "Dear jjoshua2, thank you for your contribution.\n\nYou successfully pushed the frontier of quantum science!\n\nQMBL measured this state twice with [verifier](https://github.com/quantum-many-body-leaderboard/verifier) v1.14.3 (`83528b6`) on its own GPU, with new seeds.\n\n| | energy per site |\n|---|---|\n| your value | −1.015872(50) |\n| QMBL measurement 1 | −1.015789(33) |\n| QMBL measurement 2 | −1.015798(33) |\n| QMBL combined | −1.015794(23) |\n\nBoth measurements qualify. They agree with each other within 0.18σ, and your value agrees with QMBL's combined one within 1.42σ. The entry is verified.\n\nYour energy lies more than 2σ below the best variational energy QMBL lists for this instance (VMC, OleSpjeldnas, −1.014712(19)), by 0.11 %, so we list it as a new record.\n\nWe merged this pull request, and the entry appears on qmbl.org with your value. It also goes into the QMBL table as an unpublished row (RULES §8.3) with your code at its commit, a copy of the checkpoint, and QMBL's measurement as its verification. The licence recorded is Apache-2.0, from `state.licence`.\n"
+  },
+  {
+    "pr": 419,
+    "title": "Hubbard/square_64_P_28_8: paired propagator backflow with a two-body response",
+    "head_sha": "93c39c1c93fca1eef7fea7315419ad3860580a5e",
+    "merge_sha": "9d5eb12e04d8832c81a520356593bd0da2bd286b",
+    "merged_at": "2027-01-01T04:59:14Z",
+    "comment_id": 8273710386,
+    "comment_url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/419#issuecomment-8273710386",
+    "comment_at": "2027-01-01T05:12:32Z",
+    "category": "record",
+    "verified_values": {
+      "your value": "−0.755992(82)",
+      "QMBL measurement 1": "−0.756030(56)",
+      "QMBL measurement 2": "−0.756093(59)",
+      "QMBL combined": "−0.756060(41)"
+    },
+    "comment_body": "Dear jjoshua2, thank you for your contribution.\n\nYou successfully pushed the frontier of quantum science!\n\nQMBL measured this state twice with [verifier](https://github.com/quantum-many-body-leaderboard/verifier) v1.14.3 (`83528b6`) on its own GPU, with new seeds.\n\n| | energy per site |\n|---|---|\n| your value | −0.755992(82) |\n| QMBL measurement 1 | −0.756030(56) |\n| QMBL measurement 2 | −0.756093(59) |\n| QMBL combined | −0.756060(41) |\n\nBoth measurements qualify. They agree with each other within 0.77σ, and your value agrees with QMBL's combined one within 0.74σ. The entry is verified.\n\nYour energy lies more than 2σ below the best variational energy QMBL lists for this instance (VMC, OleSpjeldnas, −0.753417(34)), by 0.34 %, so we list it as a new record.\n\nWe merged this pull request, and the entry appears on qmbl.org with your value. It also goes into the QMBL table as an unpublished row (RULES §8.3) with your code at its commit, a copy of the checkpoint, and QMBL's measurement as its verification. The licence recorded is Apache-2.0, from `state.licence`.\n"
+  },
+  {
+    "pr": 415,
+    "title": "J1J2/square_144_P_0.45: projected pair state with two exact Lanczos steps",
+    "head_sha": "a3fa2e270d7683b30821b0638ccc3a54f2752c93",
+    "merge_sha": "3d169ef807587d8ed7ab0964868a90688dacd38c",
+    "merged_at": "2027-01-01T04:59:07Z",
+    "comment_id": 8273709630,
+    "comment_url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/415#issuecomment-8273709630",
+    "comment_at": "2027-01-01T05:12:29Z",
+    "category": "record",
+    "verified_values": {
+      "your value": "−0.509486(13)",
+      "QMBL measurement 1": "−0.509468(16)",
+      "QMBL measurement 2": "−0.509478(15)",
+      "QMBL combined": "−0.509473(11)"
+    },
+    "comment_body": "Dear jjoshua2, thank you for your contribution.\n\nYou successfully pushed the frontier of quantum science!\n\nQMBL measured this state twice with [verifier](https://github.com/quantum-many-body-leaderboard/verifier) v1.14.3 (`83528b6`) on its own GPU, with new seeds.\n\n| | energy per site |\n|---|---|\n| your value | −0.509486(13) |\n| QMBL measurement 1 | −0.509468(16) |\n| QMBL measurement 2 | −0.509478(15) |\n| QMBL combined | −0.509473(11) |\n\nBoth measurements qualify. They agree with each other within 0.46σ, and your value agrees with QMBL's combined one within 0.74σ. The entry is verified.\n\nYour energy lies more than 2σ below the best variational energy QMBL lists for this instance (VMC, jquesnelle, −0.509319(10)), by 0.03 %, so we list it as a new record.\n\nWe merged this pull request, and the entry appears on qmbl.org with your value. It also goes into the QMBL table as an unpublished row (RULES §8.3) with your code at its commit, a copy of the checkpoint, and QMBL's measurement as its verification. The licence recorded is Apache-2.0, from `state.licence`.\n"
+  },
+  {
+    "pr": 412,
+    "title": "J1J2/square_144_P_0.52: projected pair state with two exact Lanczos steps",
+    "head_sha": "30a90743863d25e5c2653334eb9383c4ea9a4508",
+    "merge_sha": "93eac298c1c03ac989a1e3b8690dc27008a39a7f",
+    "merged_at": "2027-01-01T04:59:01Z",
+    "comment_id": 8273708789,
+    "comment_url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/412#issuecomment-8273708789",
+    "comment_at": "2027-01-01T05:12:25Z",
+    "category": "record",
+    "verified_values": {
+      "your value": "−0.492398(12)",
+      "QMBL measurement 1": "−0.492414(11)",
+      "QMBL measurement 2": "−0.492391(12)",
+      "QMBL combined": "−0.4924030(79)"
+    },
+    "comment_body": "Dear jjoshua2, thank you for your contribution.\n\nYou successfully pushed the frontier of quantum science!\n\nQMBL measured this state twice with [verifier](https://github.com/quantum-many-body-leaderboard/verifier) v1.14.3 (`83528b6`) on its own GPU, with new seeds.\n\n| | energy per site |\n|---|---|\n| your value | −0.492398(12) |\n| QMBL measurement 1 | −0.492414(11) |\n| QMBL measurement 2 | −0.492391(12) |\n| QMBL combined | −0.4924030(79) |\n\nBoth measurements qualify. They agree with each other within 1.49σ, and your value agrees with QMBL's combined one within 0.37σ. The entry is verified.\n\nYour energy lies more than 2σ below the best variational energy QMBL lists for this instance (VMC, patunz, −0.491203(33)), by 0.24 %, so we list it as a new record.\n\nWe merged this pull request, and the entry appears on qmbl.org with your value. It also goes into the QMBL table as an unpublished row (RULES §8.3) with your code at its commit, a copy of the checkpoint, and QMBL's measurement as its verification. The licence recorded is Apache-2.0, from `state.licence`.\n"
+  },
+  {
+    "pr": 41,
+    "title": "HEG2D/square_26_P_13_13_20: patunz SJB + refit AGP singlet + spin-resolved 60 three-body + 45 extension + gated angular30 (Muse upgrade, verifier-confirmed -0.04634098(14) Ha/e)",
+    "head_sha": "093257c255de1176c5a33d70168651719d181973",
+    "merge_sha": "f9061985ec146036af3afdafe2840d8008298009",
+    "merged_at": "2027-01-01T05:06:26Z",
+    "comment_id": 8273707982,
+    "comment_url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/41#issuecomment-8273707982",
+    "comment_at": "2027-01-01T05:12:22Z",
+    "category": "record",
+    "verified_values": {
+      "your value": "−0.0463410(14)",
+      "QMBL measurement 1": "−0.0463439(21)",
+      "QMBL measurement 2": "−0.0463383(20)",
+      "QMBL combined": "−0.0463409(14)"
+    },
+    "comment_body": "Dear jjoshua2, thank you for your contribution.\n\nYou successfully pushed the frontier of quantum science!\n\nQMBL measured this state twice with [verifier](https://github.com/quantum-many-body-leaderboard/verifier) v1.14.3 (`83528b6`) on its own GPU, with new seeds.\n\n| | energy per site |\n|---|---|\n| your value | −0.0463410(14) |\n| QMBL measurement 1 | −0.0463439(21) |\n| QMBL measurement 2 | −0.0463383(20) |\n| QMBL combined | −0.0463409(14) |\n\nBoth measurements qualify. They agree with each other within 1.95σ, and your value agrees with QMBL's combined one within 0.03σ. The entry is verified.\n\nYour energy lies more than 2σ below the best variational energy QMBL lists for this instance (VMC, patunz, −0.04623432(65)), by 0.23 %, so we list it as a new record.\n\nWe merged this pull request, and the entry appears on qmbl.org with your value. It also goes into the QMBL table as an unpublished row (RULES §8.3) with your code at its commit, a copy of the checkpoint, and QMBL's measurement as its verification. The licence recorded is Apache-2.0, from `state.licence`.\n"
+  },
+  {
+    "pr": 357,
+    "title": "HEG3D/sc_54_P_27_27_15: Slater-Jastrow-backflow state with pair lifts",
+    "head_sha": "d4bd3ab5ef8d857239b869291f9a292668449c78",
+    "merge_sha": "437d76870229521fe5a0eac9a2846f25d94eca75",
+    "merged_at": "2027-01-01T04:58:54Z",
+    "comment_id": 8273707158,
+    "comment_url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/357#issuecomment-8273707158",
+    "comment_at": "2027-01-01T05:12:19Z",
+    "category": "record",
+    "verified_values": {
+      "your value": "−0.0403646(13)",
+      "QMBL measurement 1": "−0.0403652(15)",
+      "QMBL measurement 2": "−0.0403628(14)",
+      "QMBL combined": "−0.0403638(10)"
+    },
+    "comment_body": "Dear jjoshua2, thank you for your contribution.\n\nYou successfully pushed the frontier of quantum science!\n\nQMBL measured this state twice with [verifier](https://github.com/quantum-many-body-leaderboard/verifier) v1.14.3 (`83528b6`) on its own GPU, with new seeds.\n\n| | energy per site |\n|---|---|\n| your value | −0.0403646(13) |\n| QMBL measurement 1 | −0.0403652(15) |\n| QMBL measurement 2 | −0.0403628(14) |\n| QMBL combined | −0.0403638(10) |\n\nBoth measurements qualify. They agree with each other within 1.14σ, and your value agrees with QMBL's combined one within 0.47σ. The entry is verified.\n\nYour energy lies more than 2σ below the best variational energy QMBL lists for this instance (VMC, patunz, −0.0401750(12)), by 0.47 %, so we list it as a new record.\n\nWe merged this pull request, and the entry appears on qmbl.org with your value. It also goes into the QMBL table as an unpublished row (RULES §8.3) with your code at its commit, a copy of the checkpoint, and QMBL's measurement as its verification. The licence recorded is Apache-2.0, from `state.licence`.\n"
+  },
+  {
+    "pr": 352,
+    "title": "HEG3D/sc_38_P_19_19_2: pair-amplitude state to second order",
+    "head_sha": "194289b7917775e519a5bf26c4702b1935a4d018",
+    "merge_sha": "47cede97f097890ceae7a28a1aebdd813f361a80",
+    "merged_at": "2027-01-01T04:58:48Z",
+    "comment_id": 8273706352,
+    "comment_url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/352#issuecomment-8273706352",
+    "comment_at": "2027-01-01T05:12:16Z",
+    "category": "record",
+    "verified_values": {
+      "your value": "−0.0161493(94)",
+      "QMBL measurement 1": "−0.016146(13)",
+      "QMBL measurement 2": "−0.016155(14)",
+      "QMBL combined": "−0.0161505(95)"
+    },
+    "comment_body": "Dear jjoshua2, thank you for your contribution.\n\nYou successfully pushed the frontier of quantum science!\n\nQMBL measured this state twice with [verifier](https://github.com/quantum-many-body-leaderboard/verifier) v1.14.3 (`83528b6`) on its own GPU, with new seeds.\n\n| | energy per site |\n|---|---|\n| your value | −0.0161493(94) |\n| QMBL measurement 1 | −0.016146(13) |\n| QMBL measurement 2 | −0.016155(14) |\n| QMBL combined | −0.0161505(95) |\n\nBoth measurements qualify. They agree with each other within 0.45σ, and your value agrees with QMBL's combined one within 0.09σ. The entry is verified.\n\nYour energy lies more than 2σ below the best variational energy QMBL lists for this instance (VMC, patunz, −0.015375(19)), by 5.04 %, so we list it as a new record.\n\nWe merged this pull request, and the entry appears on qmbl.org with your value. It also goes into the QMBL table as an unpublished row (RULES §8.3) with your code at its commit, a copy of the checkpoint, and QMBL's measurement as its verification. The licence recorded is Apache-2.0, from `state.licence`.\n"
+  },
+  {
+    "pr": 351,
+    "title": "HEG3D/sc_38_P_19_19_1: pair-amplitude state to second order",
+    "head_sha": "773304521e515e812abfcc199af708a6d68806f4",
+    "merge_sha": "1cb741844b87afe0fedc704d95c4f02f38fd07bb",
+    "merged_at": "2027-01-01T04:58:41Z",
+    "comment_id": 8273705508,
+    "comment_url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/351#issuecomment-8273705508",
+    "comment_at": "2027-01-01T05:12:13Z",
+    "category": "record",
+    "verified_values": {
+      "your value": "0.524653(28)",
+      "QMBL measurement 1": "0.524590(24)",
+      "QMBL measurement 2": "0.524619(27)",
+      "QMBL combined": "0.524603(18)"
+    },
+    "comment_body": "Dear jjoshua2, thank you for your contribution.\n\nYou successfully pushed the frontier of quantum science!\n\nQMBL measured this state twice with [verifier](https://github.com/quantum-many-body-leaderboard/verifier) v1.14.3 (`83528b6`) on its own GPU, with new seeds.\n\n| | energy per site |\n|---|---|\n| your value | 0.524653(28) |\n| QMBL measurement 1 | 0.524590(24) |\n| QMBL measurement 2 | 0.524619(27) |\n| QMBL combined | 0.524603(18) |\n\nBoth measurements qualify. They agree with each other within 0.79σ, and your value agrees with QMBL's combined one within 1.52σ. The entry is verified.\n\nYour energy lies more than 2σ below the best variational energy QMBL lists for this instance (VMC, patunz, 0.525931(40)), by 0.24 %, so we list it as a new record.\n\nWe merged this pull request, and the entry appears on qmbl.org with your value. It also goes into the QMBL table as an unpublished row (RULES §8.3) with your code at its commit, a copy of the checkpoint, and QMBL's measurement as its verification. The licence recorded is Apache-2.0, from `state.licence`.\n"
+  },
+  {
+    "pr": 350,
+    "title": "HEG3D/sc_38_P_19_19_0.5: pair-amplitude state to second order",
+    "head_sha": "1e14925021ee58d60f2d76809701cc9b8e19642b",
+    "merge_sha": "48a257ce64dd5f25adfe290961ad51aea84f1ccb",
+    "merged_at": "2027-01-01T04:58:35Z",
+    "comment_id": 8273704721,
+    "comment_url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/350#issuecomment-8273704721",
+    "comment_at": "2027-01-01T05:12:09Z",
+    "category": "record",
+    "verified_values": {
+      "your value": "3.207209(45)",
+      "QMBL measurement 1": "3.207235(45)",
+      "QMBL measurement 2": "3.207232(45)",
+      "QMBL combined": "3.207234(32)"
+    },
+    "comment_body": "Dear jjoshua2, thank you for your contribution.\n\nYou successfully pushed the frontier of quantum science!\n\nQMBL measured this state twice with [verifier](https://github.com/quantum-many-body-leaderboard/verifier) v1.14.3 (`83528b6`) on its own GPU, with new seeds.\n\n| | energy per site |\n|---|---|\n| your value | 3.207209(45) |\n| QMBL measurement 1 | 3.207235(45) |\n| QMBL measurement 2 | 3.207232(45) |\n| QMBL combined | 3.207234(32) |\n\nBoth measurements qualify. They agree with each other within 0.05σ, and your value agrees with QMBL's combined one within 0.44σ. The entry is verified.\n\nYour energy lies more than 2σ below the best variational energy QMBL lists for this instance (VMC, patunz, 3.20943(14)), by 0.07 %, so we list it as a new record.\n\nWe merged this pull request, and the entry appears on qmbl.org with your value. It also goes into the QMBL table as an unpublished row (RULES §8.3) with your code at its commit, a copy of the checkpoint, and QMBL's measurement as its verification. The licence recorded is Apache-2.0, from `state.licence`.\n"
+  },
+  {
+    "pr": 341,
+    "title": "Pair amplitude to second order on HEG3D/sc_14_P_7_7_2",
+    "head_sha": "fb4e22c565ca6223ba4fef4dc6ade2a1a56bb7d7",
+    "merge_sha": "99d28d2a3414f1dec19bd46ae39a24e1d15db36e",
+    "merged_at": "2027-01-01T04:58:28Z",
+    "comment_id": 8273703921,
+    "comment_url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/341#issuecomment-8273703921",
+    "comment_at": "2027-01-01T05:12:06Z",
+    "category": "record",
+    "verified_values": {
+      "your value": "−0.0085426(51)",
+      "QMBL measurement 1": "−0.008521(15)",
+      "QMBL measurement 2": "−0.008555(14)",
+      "QMBL combined": "−0.008539(10)"
+    },
+    "comment_body": "Dear jjoshua2, thank you for your contribution.\n\nYou successfully pushed the frontier of quantum science!\n\nQMBL measured this state twice with [verifier](https://github.com/quantum-many-body-leaderboard/verifier) v1.14.3 (`83528b6`) on its own GPU, with new seeds.\n\n| | energy per site |\n|---|---|\n| your value | −0.0085426(51) |\n| QMBL measurement 1 | −0.008521(15) |\n| QMBL measurement 2 | −0.008555(14) |\n| QMBL combined | −0.008539(10) |\n\nBoth measurements qualify. They agree with each other within 1.64σ, and your value agrees with QMBL's combined one within 0.28σ. The entry is verified.\n\nYour energy lies more than 2σ below the best variational energy QMBL lists for this instance (VMC, G. Cassella, H. Sutterud, S. Azadi, N. D. Drummond, D. Pfau, J. S. Spencer & W. M. C. Foulkes 2023, −0.00842750(71)), by 1.37 %, so we list it as a new record.\n\nWe merged this pull request, and the entry appears on qmbl.org with your value. It also goes into the QMBL table as an unpublished row (RULES §8.3) with your code at its commit, a copy of the checkpoint, and QMBL's measurement as its verification. The licence recorded is Apache-2.0, from `state.licence`.\n"
+  },
+  {
+    "pr": 340,
+    "title": "Pair amplitude to second order on HEG3D/sc_14_P_7_7_1",
+    "head_sha": "38cd9e47cd2e44e9956744693966a7649448aa2f",
+    "merge_sha": "36e8447fe10c9de9311be9c0862b7820c096bc8e",
+    "merged_at": "2027-01-01T04:58:21Z",
+    "comment_id": 8273703082,
+    "comment_url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/340#issuecomment-8273703082",
+    "comment_at": "2027-01-01T05:12:03Z",
+    "category": "record",
+    "verified_values": {
+      "your value": "0.5686485(79)",
+      "QMBL measurement 1": "0.568682(28)",
+      "QMBL measurement 2": "0.568688(28)",
+      "QMBL combined": "0.568685(20)"
+    },
+    "comment_body": "Dear jjoshua2, thank you for your contribution.\n\nYou successfully pushed the frontier of quantum science!\n\nQMBL measured this state twice with [verifier](https://github.com/quantum-many-body-leaderboard/verifier) v1.14.3 (`83528b6`) on its own GPU, with new seeds.\n\n| | energy per site |\n|---|---|\n| your value | 0.5686485(79) |\n| QMBL measurement 1 | 0.568682(28) |\n| QMBL measurement 2 | 0.568688(28) |\n| QMBL combined | 0.568685(20) |\n\nBoth measurements qualify. They agree with each other within 0.14σ, and your value agrees with QMBL's combined one within 1.70σ. The entry is verified.\n\nYour energy lies more than 2σ below the best variational energy QMBL lists for this instance (VMC, Liu, Qian & Wang, 0.5688507(14)), by 0.04 %, so we list it as a new record.\n\nWe merged this pull request, and the entry appears on qmbl.org with your value. It also goes into the QMBL table as an unpublished row (RULES §8.3) with your code at its commit, a copy of the checkpoint, and QMBL's measurement as its verification. The licence recorded is Apache-2.0, from `state.licence`.\n"
+  },
+  {
+    "pr": 339,
+    "title": "Pair amplitude to second order on HEG3D/sc_14_P_7_7_0.9",
+    "head_sha": "970f48f7476644fe71ef1ef4581b60392e99bbce",
+    "merge_sha": "49a595b9e66ea3600169ba809ce60a2ad5218675",
+    "merged_at": "2027-01-01T04:58:15Z",
+    "comment_id": 8273702273,
+    "comment_url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/339#issuecomment-8273702273",
+    "comment_at": "2027-01-01T05:12:00Z",
+    "category": "record",
+    "verified_values": {
+      "your value": "0.773619(11)",
+      "QMBL measurement 1": "0.773621(30)",
+      "QMBL measurement 2": "0.773657(31)",
+      "QMBL combined": "0.773638(21)"
+    },
+    "comment_body": "Dear jjoshua2, thank you for your contribution.\n\nYou successfully pushed the frontier of quantum science!\n\nQMBL measured this state twice with [verifier](https://github.com/quantum-many-body-leaderboard/verifier) v1.14.3 (`83528b6`) on its own GPU, with new seeds.\n\n| | energy per site |\n|---|---|\n| your value | 0.773619(11) |\n| QMBL measurement 1 | 0.773621(30) |\n| QMBL measurement 2 | 0.773657(31) |\n| QMBL combined | 0.773638(21) |\n\nBoth measurements qualify. They agree with each other within 0.85σ, and your value agrees with QMBL's combined one within 0.80σ. The entry is verified.\n\nYour energy lies more than 2σ below the best variational energy QMBL lists for this instance (VMC, patunz, 0.775426(57)), by 0.23 %, so we list it as a new record.\n\nWe merged this pull request, and the entry appears on qmbl.org with your value. It also goes into the QMBL table as an unpublished row (RULES §8.3) with your code at its commit, a copy of the checkpoint, and QMBL's measurement as its verification. The licence recorded is Apache-2.0, from `state.licence`.\n"
+  },
+  {
+    "pr": 338,
+    "title": "Pair amplitude to second order on HEG3D/sc_14_P_7_7_0.8",
+    "head_sha": "e0e958e6a83e7f42604471b1eab79b7817086a3c",
+    "merge_sha": "c81c7427efba48c721916be838ca4c0dca3181c2",
+    "merged_at": "2027-01-01T04:58:08Z",
+    "comment_id": 8273701431,
+    "comment_url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/338#issuecomment-8273701431",
+    "comment_at": "2027-01-01T05:11:57Z",
+    "category": "record",
+    "verified_values": {
+      "your value": "1.068887(12)",
+      "QMBL measurement 1": "1.068919(36)",
+      "QMBL measurement 2": "1.068891(35)",
+      "QMBL combined": "1.068904(25)"
+    },
+    "comment_body": "Dear jjoshua2, thank you for your contribution.\n\nYou successfully pushed the frontier of quantum science!\n\nQMBL measured this state twice with [verifier](https://github.com/quantum-many-body-leaderboard/verifier) v1.14.3 (`83528b6`) on its own GPU, with new seeds.\n\n| | energy per site |\n|---|---|\n| your value | 1.068887(12) |\n| QMBL measurement 1 | 1.068919(36) |\n| QMBL measurement 2 | 1.068891(35) |\n| QMBL combined | 1.068904(25) |\n\nBoth measurements qualify. They agree with each other within 0.56σ, and your value agrees with QMBL's combined one within 0.64σ. The entry is verified.\n\nYour energy lies more than 2σ below the best variational energy QMBL lists for this instance (VMC, patunz, 1.070908(75)), by 0.19 %, so we list it as a new record.\n\nWe merged this pull request, and the entry appears on qmbl.org with your value. It also goes into the QMBL table as an unpublished row (RULES §8.3) with your code at its commit, a copy of the checkpoint, and QMBL's measurement as its verification. The licence recorded is Apache-2.0, from `state.licence`.\n"
+  },
+  {
+    "pr": 337,
+    "title": "Pair amplitude to second order on HEG3D/sc_14_P_7_7_0.5",
+    "head_sha": "625ee5967047c99da23959ba6c0ff0233e39ac83",
+    "merge_sha": "b8e6c7b2e376501fe482775b668072465a7f307a",
+    "merged_at": "2027-01-01T04:58:01Z",
+    "comment_id": 8273700606,
+    "comment_url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/337#issuecomment-8273700606",
+    "comment_at": "2027-01-01T05:11:53Z",
+    "category": "record",
+    "verified_values": {
+      "your value": "3.412438(19)",
+      "QMBL measurement 1": "3.412363(56)",
+      "QMBL measurement 2": "3.412412(56)",
+      "QMBL combined": "3.412387(39)"
+    },
+    "comment_body": "Dear jjoshua2, thank you for your contribution.\n\nYou successfully pushed the frontier of quantum science!\n\nQMBL measured this state twice with [verifier](https://github.com/quantum-many-body-leaderboard/verifier) v1.14.3 (`83528b6`) on its own GPU, with new seeds.\n\n| | energy per site |\n|---|---|\n| your value | 3.412438(19) |\n| QMBL measurement 1 | 3.412363(56) |\n| QMBL measurement 2 | 3.412412(56) |\n| QMBL combined | 3.412387(39) |\n\nBoth measurements qualify. They agree with each other within 0.63σ, and your value agrees with QMBL's combined one within 1.17σ. The entry is verified.\n\nYour energy lies more than 2σ below the best variational energy QMBL lists for this instance (VMC, G. Cassella, H. Sutterud, S. Azadi, N. D. Drummond, D. Pfau, J. S. Spencer & W. M. C. Foulkes 2023, 3.4126840(43)), by 0.01 %, so we list it as a new record.\n\nWe merged this pull request, and the entry appears on qmbl.org with your value. It also goes into the QMBL table as an unpublished row (RULES §8.3) with your code at its commit, a copy of the checkpoint, and QMBL's measurement as its verification. The licence recorded is Apache-2.0, from `state.licence`.\n"
+  },
+  {
+    "pr": 325,
+    "title": "Projected pair state with a second-order local-energy factor on pyrochlore-3x3x3_108_P",
+    "head_sha": "4f4037ef6eb02937504616c91e02869be3a8f59f",
+    "merge_sha": "388708cf81e3257b4486ca301521e20a857f4fd5",
+    "merged_at": "2027-01-01T04:57:55Z",
+    "comment_id": 8273699771,
+    "comment_url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/325#issuecomment-8273699771",
+    "comment_at": "2027-01-01T05:11:50Z",
+    "category": "record",
+    "verified_values": {
+      "your value": "−0.490985(30)",
+      "QMBL measurement 1": "−0.490929(45)",
+      "QMBL measurement 2": "−0.490891(46)",
+      "QMBL combined": "−0.490910(32)"
+    },
+    "comment_body": "Dear jjoshua2, thank you for your contribution.\n\nYou successfully pushed the frontier of quantum science!\n\nQMBL measured this state twice with [verifier](https://github.com/quantum-many-body-leaderboard/verifier) v1.14.3 (`83528b6`) on its own GPU, with new seeds.\n\n| | energy per site |\n|---|---|\n| your value | −0.490985(30) |\n| QMBL measurement 1 | −0.490929(45) |\n| QMBL measurement 2 | −0.490891(46) |\n| QMBL combined | −0.490910(32) |\n\nBoth measurements qualify. They agree with each other within 0.58σ, and your value agrees with QMBL's combined one within 1.68σ. The entry is verified.\n\nYour energy lies more than 2σ below the best variational energy QMBL lists for this instance (VMC, −0.48710(10)), by 0.80 %, so we list it as a new record.\n\nWe merged this pull request, and the entry appears on qmbl.org with your value. It also goes into the QMBL table as an unpublished row (RULES §8.3) with your code at its commit, a copy of the checkpoint, and QMBL's measurement as its verification. The licence recorded is Apache-2.0, from `state.licence`.\n"
+  },
+  {
+    "pr": 287,
+    "title": "Add Hubbard/rectangular-6x32_192_P_84_8 (propagator backflow with two-body response)",
+    "head_sha": "3f8919d38ffdd01b3318d8dced0a2b124b864a62",
+    "merge_sha": "6a50993aa8da2a53aadab306a1f0180628887c4e",
+    "merged_at": "2027-01-01T04:57:48Z",
+    "comment_id": 8273698941,
+    "comment_url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/287#issuecomment-8273698941",
+    "comment_at": "2027-01-01T05:11:47Z",
+    "category": "record",
+    "verified_values": {
+      "your value": "−0.758635(20)",
+      "QMBL measurement 1": "−0.758621(29)",
+      "QMBL measurement 2": "−0.758704(29)",
+      "QMBL combined": "−0.758663(20)"
+    },
+    "comment_body": "Dear jjoshua2, thank you for your contribution.\n\nYou successfully pushed the frontier of quantum science!\n\nQMBL measured this state twice with [verifier](https://github.com/quantum-many-body-leaderboard/verifier) v1.14.3 (`83528b6`) on its own GPU, with new seeds.\n\n| | energy per site |\n|---|---|\n| your value | −0.758635(20) |\n| QMBL measurement 1 | −0.758621(29) |\n| QMBL measurement 2 | −0.758704(29) |\n| QMBL combined | −0.758663(20) |\n\nBoth measurements qualify. They agree with each other within 2.05σ, and your value agrees with QMBL's combined one within 0.96σ. The entry is verified.\n\nYour energy lies more than 2σ below the best variational energy QMBL lists for this instance (VMC, jjoshua2, −0.754454(50)), by 0.55 %, so we list it as a new record.\n\nWe merged this pull request, and the entry appears on qmbl.org with your value. It also goes into the QMBL table as an unpublished row (RULES §8.3) with your code at its commit, a copy of the checkpoint, and QMBL's measurement as its verification. The licence recorded is Apache-2.0, from `state.licence`.\n"
+  },
+  {
+    "pr": 256,
+    "title": "HEG3D fcc, 130 electrons, rs 40: capped three-body Slater-Jastrow-backflow",
+    "head_sha": "7d51b388b0df9672a9d87c9bfe360f636dbaebc4",
+    "merge_sha": "cb4bf1818ce75d45db05013c2e3ff1bcd58cd26e",
+    "merged_at": "2027-01-01T04:57:42Z",
+    "comment_id": 8273698109,
+    "comment_url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/256#issuecomment-8273698109",
+    "comment_at": "2027-01-01T05:11:44Z",
+    "category": "record",
+    "verified_values": {
+      "your value": "−0.01763027(23)",
+      "QMBL measurement 1": "−0.01762966(32)",
+      "QMBL measurement 2": "−0.01762983(31)",
+      "QMBL combined": "−0.01762975(22)"
+    },
+    "comment_body": "Dear jjoshua2, thank you for your contribution.\n\nYou successfully pushed the frontier of quantum science!\n\nQMBL measured this state twice with [verifier](https://github.com/quantum-many-body-leaderboard/verifier) v1.14.3 (`83528b6`) on its own GPU, with new seeds.\n\n| | energy per site |\n|---|---|\n| your value | −0.01763027(23) |\n| QMBL measurement 1 | −0.01762966(32) |\n| QMBL measurement 2 | −0.01762983(31) |\n| QMBL combined | −0.01762975(22) |\n\nBoth measurements qualify. They agree with each other within 0.39σ, and your value agrees with QMBL's combined one within 1.63σ. The entry is verified.\n\nYour energy lies more than 2σ below the best variational energy QMBL lists for this instance (VMC, S. Azadi & N. D. Drummond 2022, −0.01757660(80)), by 0.31 %, so we list it as a new record.\n\nWe merged this pull request, and the entry appears on qmbl.org with your value. It also goes into the QMBL table as an unpublished row (RULES §8.3) with your code at its commit, a copy of the checkpoint, and QMBL's measurement as its verification. The licence recorded is Apache-2.0, from `state.licence`.\n"
+  },
+  {
+    "pr": 255,
+    "title": "HEG3D fcc, 130 electrons, rs 30: capped three-body Slater-Jastrow-backflow",
+    "head_sha": "ac66f724e76955dd4fcd7745ab8bd10341a8cd58",
+    "merge_sha": "32c1d099bb5617f0c48222e0349768b3d3180e77",
+    "merged_at": "2027-01-01T04:57:35Z",
+    "comment_id": 8273697333,
+    "comment_url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/255#issuecomment-8273697333",
+    "comment_at": "2027-01-01T05:11:41Z",
+    "category": "record",
+    "verified_values": {
+      "your value": "−0.02266331(31)",
+      "QMBL measurement 1": "−0.02266296(42)",
+      "QMBL measurement 2": "−0.02266223(43)",
+      "QMBL combined": "−0.02266260(30)"
+    },
+    "comment_body": "Dear jjoshua2, thank you for your contribution.\n\nYou successfully pushed the frontier of quantum science!\n\nQMBL measured this state twice with [verifier](https://github.com/quantum-many-body-leaderboard/verifier) v1.14.3 (`83528b6`) on its own GPU, with new seeds.\n\n| | energy per site |\n|---|---|\n| your value | −0.02266331(31) |\n| QMBL measurement 1 | −0.02266296(42) |\n| QMBL measurement 2 | −0.02266223(43) |\n| QMBL combined | −0.02266260(30) |\n\nBoth measurements qualify. They agree with each other within 1.22σ, and your value agrees with QMBL's combined one within 1.65σ. The entry is verified.\n\nYour energy lies more than 2σ below the best variational energy QMBL lists for this instance (VMC, S. Azadi & N. D. Drummond 2022, −0.02259990(80)), by 0.28 %, so we list it as a new record.\n\nWe merged this pull request, and the entry appears on qmbl.org with your value. It also goes into the QMBL table as an unpublished row (RULES §8.3) with your code at its commit, a copy of the checkpoint, and QMBL's measurement as its verification. The licence recorded is Apache-2.0, from `state.licence`.\n"
+  },
+  {
+    "pr": 222,
+    "title": "Add Hubbard/rectangular-6x48_288_P_120_8 (propagator backflow with two-body response)",
+    "head_sha": "f87dfc65c436a0e8e71a1135d2f105a70ab5b7fd",
+    "merge_sha": "6e25dd3583509da2d8bd7625ddf9722acdb18583",
+    "merged_at": "2027-01-01T04:57:29Z",
+    "comment_id": 8273696581,
+    "comment_url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/222#issuecomment-8273696581",
+    "comment_at": "2027-01-01T05:11:37Z",
+    "category": "record",
+    "verified_values": {
+      "your value": "−0.829878(18)",
+      "QMBL measurement 1": "−0.829870(26)",
+      "QMBL measurement 2": "−0.829849(25)",
+      "QMBL combined": "−0.829859(18)"
+    },
+    "comment_body": "Dear jjoshua2, thank you for your contribution.\n\nYou successfully pushed the frontier of quantum science!\n\nQMBL measured this state twice with [verifier](https://github.com/quantum-many-body-leaderboard/verifier) v1.14.3 (`83528b6`) on its own GPU, with new seeds.\n\n| | energy per site |\n|---|---|\n| your value | −0.829878(18) |\n| QMBL measurement 1 | −0.829870(26) |\n| QMBL measurement 2 | −0.829849(25) |\n| QMBL combined | −0.829859(18) |\n\nBoth measurements qualify. They agree with each other within 0.56σ, and your value agrees with QMBL's combined one within 0.73σ. The entry is verified.\n\nYour energy lies more than 2σ below the best variational energy QMBL lists for this instance (VMC, alkaplan, −0.821889(33)), by 0.97 %, so we list it as a new record.\n\nWe merged this pull request, and the entry appears on qmbl.org with your value. It also goes into the QMBL table as an unpublished row (RULES §8.3) with your code at its commit, a copy of the checkpoint, and QMBL's measurement as its verification. The licence recorded is Apache-2.0, from `state.licence`.\n"
+  },
+  {
+    "pr": 19,
+    "title": "HEG2D/square_58_P_29_29_50: Extended Slater-Jastrow-backflow, capped (Grok Bot, cap by ChatGPT Codex)",
+    "head_sha": "a97272812554f77ba010c968e23cd35cb9105a4c",
+    "merge_sha": "3ec4197e367615a659d44959ce9ff9cdfb18bd04",
+    "merged_at": "2027-01-01T04:56:48Z",
+    "comment_id": 8273695668,
+    "comment_url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/19#issuecomment-8273695668",
+    "comment_at": "2027-01-01T05:11:34Z",
+    "category": "record",
+    "verified_values": {
+      "your value": "−0.01977631(34)",
+      "QMBL measurement 1": "−0.01977591(46)",
+      "QMBL measurement 2": "−0.01977689(47)",
+      "QMBL combined": "−0.01977639(33)"
+    },
+    "comment_body": "Dear jjoshua2, thank you for your contribution.\n\nYou successfully pushed the frontier of quantum science!\n\nQMBL measured this state twice with [verifier](https://github.com/quantum-many-body-leaderboard/verifier) v1.14.3 (`83528b6`) on its own GPU, with new seeds.\n\n| | energy per site |\n|---|---|\n| your value | −0.01977631(34) |\n| QMBL measurement 1 | −0.01977591(46) |\n| QMBL measurement 2 | −0.01977689(47) |\n| QMBL combined | −0.01977639(33) |\n\nBoth measurements qualify. They agree with each other within 1.49σ, and your value agrees with QMBL's combined one within 0.16σ. The entry is verified.\n\nYour energy lies more than 2σ below the best variational energy QMBL lists for this instance (VMC, B. Tanatar & D. M. Ceperley 1989, −0.0196505(25)), by 0.64 %, so we list it as a new record.\n\nWe merged this pull request, and the entry appears on qmbl.org with your value. It also goes into the QMBL table as an unpublished row (RULES §8.3) with your code at its commit, a copy of the checkpoint, and QMBL's measurement as its verification. The licence recorded is Apache-2.0, from `state.licence`.\n"
+  },
+  {
+    "pr": 178,
+    "title": "Hubbard/rectangular-6x32_192_P_84_8: conditioned propagator backflow (Claude Code), -0.754454(50)/site",
+    "head_sha": "07c52d2ee23de02075cf45ce804cc886ad50217e",
+    "merge_sha": "589e3e3dcd27cb67245c0ec3362d9d660627a721",
+    "merged_at": "2027-01-01T04:57:22Z",
+    "comment_id": 8273694889,
+    "comment_url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/178#issuecomment-8273694889",
+    "comment_at": "2027-01-01T05:11:31Z",
+    "category": "verified_nonleading",
+    "verified_values": {
+      "your value": "−0.754454(50)",
+      "QMBL measurement 1": "−0.754491(36)",
+      "QMBL measurement 2": "−0.754520(37)",
+      "QMBL combined": "−0.754505(26)"
+    },
+    "comment_body": "Dear jjoshua2, thank you for your contribution.\n\nYou successfully pushed the frontier of quantum science!\n\nQMBL measured this state twice with [verifier](https://github.com/quantum-many-body-leaderboard/verifier) v1.14.3 (`83528b6`) on its own GPU, with new seeds.\n\n| | energy per site |\n|---|---|\n| your value | −0.754454(50) |\n| QMBL measurement 1 | −0.754491(36) |\n| QMBL measurement 2 | −0.754520(37) |\n| QMBL combined | −0.754505(26) |\n\nBoth measurements qualify. They agree with each other within 0.57σ, and your value agrees with QMBL's combined one within 0.91σ. The entry is verified.\n\nThe best variational energy QMBL lists for this instance is −0.758635(20) (VMC, jjoshua2).\n\nWe merged this pull request, and the entry appears on qmbl.org with your value. It also goes into the QMBL table as an unpublished row (RULES §8.3) with your code at its commit, a copy of the checkpoint, and QMBL's measurement as its verification. The licence recorded is Apache-2.0, from `state.licence`.\n"
+  },
+  {
+    "pr": 145,
+    "title": "Electron gas, 3D cube, N = 66, rs = 1, unpolarized: pair amplitude to second order, with correlated pair motion",
+    "head_sha": "012491aa416afceb885711bd2b375a2ea16a2b94",
+    "merge_sha": "48e5fb2e1dcf463abe82649fcec8ab9dcc244351",
+    "merged_at": "2027-01-01T04:57:15Z",
+    "comment_id": 8273694114,
+    "comment_url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/145#issuecomment-8273694114",
+    "comment_at": "2027-01-01T05:11:28Z",
+    "category": "record",
+    "verified_values": {
+      "your value": "0.570716(13)",
+      "QMBL measurement 1": "0.570720(17)",
+      "QMBL measurement 2": "0.570724(19)",
+      "QMBL combined": "0.570722(13)"
+    },
+    "comment_body": "Dear jjoshua2, thank you for your contribution.\n\nYou successfully pushed the frontier of quantum science!\n\nQMBL measured this state twice with [verifier](https://github.com/quantum-many-body-leaderboard/verifier) v1.14.3 (`83528b6`) on its own GPU, with new seeds.\n\n| | energy per site |\n|---|---|\n| your value | 0.570716(13) |\n| QMBL measurement 1 | 0.570720(17) |\n| QMBL measurement 2 | 0.570724(19) |\n| QMBL combined | 0.570722(13) |\n\nBoth measurements qualify. They agree with each other within 0.17σ, and your value agrees with QMBL's combined one within 0.28σ. The entry is verified.\n\nYour energy lies more than 2σ below the best variational energy QMBL lists for this instance (VMC, Y. Kwon, D. M. Ceperley & R. M. Martin 1998, 0.57480(25)), by 0.71 %, so we list it as a new record.\n\nWe merged this pull request, and the entry appears on qmbl.org with your value. It also goes into the QMBL table as an unpublished row (RULES §8.3) with your code at its commit, a copy of the checkpoint, and QMBL's measurement as its verification. The licence recorded is Apache-2.0, from `state.licence`.\n"
+  },
+  {
+    "pr": 140,
+    "title": "Electron gas, 3D cube, N = 66, rs = 10, unpolarized: Slater-Jastrow with long-range backflow and a capped three-body factor",
+    "head_sha": "bdfa8b87401d3c17ebd0527ee0f4805dd895c918",
+    "merge_sha": "82765797e3398e7ad778d7a198e84c5a2e4fd552",
+    "merged_at": "2027-01-01T04:57:09Z",
+    "comment_id": 8273693327,
+    "comment_url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/140#issuecomment-8273693327",
+    "comment_at": "2027-01-01T05:11:25Z",
+    "category": "record",
+    "verified_values": {
+      "your value": "−0.0539429(11)",
+      "QMBL measurement 1": "−0.0539403(21)",
+      "QMBL measurement 2": "−0.0539402(23)",
+      "QMBL combined": "−0.0539403(15)"
+    },
+    "comment_body": "Dear jjoshua2, thank you for your contribution.\n\nYou successfully pushed the frontier of quantum science!\n\nQMBL measured this state twice with [verifier](https://github.com/quantum-many-body-leaderboard/verifier) v1.14.3 (`83528b6`) on its own GPU, with new seeds.\n\n| | energy per site |\n|---|---|\n| your value | −0.0539429(11) |\n| QMBL measurement 1 | −0.0539403(21) |\n| QMBL measurement 2 | −0.0539402(23) |\n| QMBL combined | −0.0539403(15) |\n\nBoth measurements qualify. They agree with each other within 0.04σ, and your value agrees with QMBL's combined one within 1.40σ. The entry is verified.\n\nYour energy lies more than 2σ below the best variational energy QMBL lists for this instance (VMC, Y. Kwon, D. M. Ceperley & R. M. Martin 1998, −0.053185(10)), by 1.43 %, so we list it as a new record.\n\nWe merged this pull request, and the entry appears on qmbl.org with your value. It also goes into the QMBL table as an unpublished row (RULES §8.3) with your code at its commit, a copy of the checkpoint, and QMBL's measurement as its verification. The licence recorded is Apache-2.0, from `state.licence`.\n"
+  },
+  {
+    "pr": 120,
+    "title": "Electron gas, 3D cube, N = 66, rs = 2, unpolarized: pair amplitude to second order, with correlated pair motion",
+    "head_sha": "a021edaf91db0e653164d1a44c152920062b02db",
+    "merge_sha": "def38de025aaf60796d472f97bf0d18ec6b1acbb",
+    "merged_at": "2027-01-01T04:57:02Z",
+    "comment_id": 8273692520,
+    "comment_url": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/120#issuecomment-8273692520",
+    "comment_at": "2027-01-01T05:11:22Z",
+    "category": "first_baseline",
+    "verified_values": {
+      "your value": "−0.0034735(80)",
+      "QMBL measurement 1": "−0.003476(11)",
+      "QMBL measurement 2": "−0.003459(11)",
+      "QMBL combined": "−0.0034677(76)"
+    },
+    "comment_body": "Dear jjoshua2, thank you for your contribution.\n\nYou successfully pushed the frontier of quantum science!\n\nQMBL measured this state twice with [verifier](https://github.com/quantum-many-body-leaderboard/verifier) v1.14.3 (`83528b6`) on its own GPU, with new seeds.\n\n| | energy per site |\n|---|---|\n| your value | −0.0034735(80) |\n| QMBL measurement 1 | −0.003476(11) |\n| QMBL measurement 2 | −0.003459(11) |\n| QMBL combined | −0.0034677(76) |\n\nBoth measurements qualify. They agree with each other within 1.15σ, and your value agrees with QMBL's combined one within 0.53σ. The entry is verified.\n\nQMBL lists no other variational energy for this instance, so yours is the first, and it is now the energy to beat.\n\nWe merged this pull request, and the entry appears on qmbl.org with your value. It also goes into the QMBL table as an unpublished row (RULES §8.3) with your code at its commit, a copy of the checkpoint, and QMBL's measurement as its verification. The licence recorded is Apache-2.0, from `state.licence`.\n"
+  }
+]
