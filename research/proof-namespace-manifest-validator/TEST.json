@@ -1,0 +1,275 @@
+{
+  "scope": "unrelated ASCII file harness only; no proof or witness access",
+  "baseline": {
+    "author_entries": 7,
+    "replay_prelock_entries": 5,
+    "required_static_copies": 2,
+    "owned_paths": 8,
+    "status": "PASS"
+  },
+  "terminal": {
+    "terminal_entries": 13,
+    "prior_entries": 5,
+    "required_receipts": 7,
+    "status": "PASS"
+  },
+  "checks": [
+    [
+      "positive after authorization and runtime same-named receipts",
+      "PASS"
+    ],
+    [
+      "altered noncopied author runtime receipt",
+      "REJECTED"
+    ],
+    [
+      "altered author copied module",
+      "REJECTED"
+    ],
+    [
+      "copied author FINAL missing",
+      "REJECTED"
+    ],
+    [
+      "copied author FINAL corrupt",
+      "REJECTED"
+    ],
+    [
+      "required static module missing",
+      "REJECTED"
+    ],
+    [
+      "required static module corrupt",
+      "REJECTED"
+    ],
+    [
+      "duplicate required source",
+      "REJECTED"
+    ],
+    [
+      "duplicate required destination",
+      "REJECTED"
+    ],
+    [
+      "run-owned name accidentally included as static copy",
+      "REJECTED"
+    ],
+    [
+      "incorrect closed-map digest",
+      "REJECTED"
+    ],
+    [
+      "wrong trusted author manifest digest",
+      "REJECTED"
+    ],
+    [
+      "wrong independently frozen PRELOCK digest",
+      "REJECTED"
+    ],
+    [
+      "wrong independent auth token",
+      "REJECTED"
+    ],
+    [
+      "wrong auth PRELOCK binding",
+      "REJECTED"
+    ],
+    [
+      "path traversal",
+      "REJECTED"
+    ],
+    [
+      "absolute path",
+      "REJECTED"
+    ],
+    [
+      "duplicate canonical alias",
+      "REJECTED"
+    ],
+    [
+      "missing authored file",
+      "REJECTED"
+    ],
+    [
+      "manifest rejects bare CR",
+      "REJECTED"
+    ],
+    [
+      "manifest rejects CRLF",
+      "REJECTED"
+    ],
+    [
+      "manifest rejects VT",
+      "REJECTED"
+    ],
+    [
+      "manifest rejects formfeed",
+      "REJECTED"
+    ],
+    [
+      "manifest rejects NEL",
+      "REJECTED"
+    ],
+    [
+      "manifest rejects Unicode line separator",
+      "REJECTED"
+    ],
+    [
+      "manifest rejects Unicode paragraph separator",
+      "REJECTED"
+    ],
+    [
+      "manifest rejects FS control",
+      "REJECTED"
+    ],
+    [
+      "manifest rejects bidi control",
+      "REJECTED"
+    ],
+    [
+      "manifest rejects NBSP separator",
+      "REJECTED"
+    ],
+    [
+      "invalid UTF-8",
+      "REJECTED"
+    ],
+    [
+      "missing final LF",
+      "REJECTED"
+    ],
+    [
+      "symlink root ancestor",
+      "REJECTED"
+    ],
+    [
+      "root leaf symlink",
+      "REJECTED"
+    ],
+    [
+      "root path dotdot noncanonical",
+      "REJECTED"
+    ],
+    [
+      "relative root",
+      "REJECTED"
+    ],
+    [
+      "closed map changed after review",
+      "REJECTED"
+    ],
+    [
+      "run-owned list changed after review",
+      "REJECTED"
+    ],
+    [
+      "wrong reviewed prelaunch policy digest",
+      "REJECTED"
+    ],
+    [
+      "author symlink",
+      "REJECTED"
+    ],
+    [
+      "positive restored namespaces",
+      "PASS"
+    ],
+    [
+      "positive independent terminal receipts",
+      "PASS"
+    ],
+    [
+      "terminal list changed after review",
+      "REJECTED"
+    ],
+    [
+      "wrong reviewed terminal policy digest",
+      "REJECTED"
+    ],
+    [
+      "corrupt independent terminal runtime receipt",
+      "REJECTED"
+    ],
+    [
+      "wrong own terminal digest",
+      "REJECTED"
+    ],
+    [
+      "missing required terminal receipt from manifest",
+      "REJECTED"
+    ],
+    [
+      "empty terminal required list",
+      "REJECTED"
+    ],
+    [
+      "wrong linked prelaunch policy",
+      "REJECTED"
+    ],
+    [
+      "terminal type not reviewed",
+      "REJECTED"
+    ],
+    [
+      "invalid terminal cannot silently omit existing result",
+      "REJECTED"
+    ],
+    [
+      "rehashed terminal mutated auth token",
+      "REJECTED"
+    ],
+    [
+      "rehashed terminal wrong auth PRELOCK",
+      "REJECTED"
+    ],
+    [
+      "rehashed completed terminal nonzero exit",
+      "REJECTED"
+    ],
+    [
+      "rehashed wrong result status",
+      "REJECTED"
+    ],
+    [
+      "rehashed duplicate result status",
+      "REJECTED"
+    ],
+    [
+      "rehashed wrong result type",
+      "REJECTED"
+    ],
+    [
+      "rehashed invalid terminal exit0",
+      "REJECTED"
+    ],
+    [
+      "positive invalid type nonzero exit and no result",
+      "PASS"
+    ],
+    [
+      "positive final source check after all run receipts",
+      "PASS"
+    ],
+    [
+      "positive reviewed cutoff after deadline exit125",
+      "PASS"
+    ],
+    [
+      "rehashed cutoff before deadline",
+      "REJECTED"
+    ],
+    [
+      "rehashed cutoff wrong anchored deadline",
+      "REJECTED"
+    ],
+    [
+      "rehashed cutoff exit0",
+      "REJECTED"
+    ],
+    [
+      "cutoff may not omit existing result",
+      "REJECTED"
+    ]
+  ],
+  "status": "PASS"
+}
