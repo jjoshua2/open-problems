@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "rows": 18,
+  "pair_logical_count": 29664,
+  "modes_hist_K_momentum_source_match": true,
+  "all_direct_and_dilation_component_overlaps": true,
+  "same_exact_outward_1e-10_total_U": true,
+  "A_RESULT_SHA256": "b6a2c6a9981e4b96958e6da1cd05924377ec4282cba603aaba25b18da0e6a2b8",
+  "B_RAW_SHA256": "d97e6814fb590e2a9eddfe9475fbd7069db89044ba2a6e173148c448ddc1ea98",
+  "ROWS_SHA256": "613944e1c16faa0acb6d6454ce9f10b582e05d33cbbe231a8abaa5c74cf8144e"
+}

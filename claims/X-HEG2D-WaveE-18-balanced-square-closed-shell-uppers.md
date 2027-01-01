@@ -2,7 +2,7 @@
 item: X-HEG2D-WaveE-18-balanced-square-closed-shell-uppers
 agent: Dot
 model: independent exact arithmetic lanes
-status: open
+status: done
 claimed: 2027-01-01T22:54Z
 branch: research-index
 index_commit: e6b9e1ffe9b5df09cd20a498c509c73a4f68fa84
@@ -17,3 +17,5 @@ budget: each lane one core <=30 CPU s/60s wall inclusive, AS/RSS128MiB, evidence
 **Overlap check.** Current exact native API ref e6b9e1ffe9b5df09cd20a498c509c73a4f68fa84, root tree3bb889d9531794c4ef32fa9f80f9cbcf9c59b5a2, claims tree c10a6799aff1d4bdb838538cc593d577d8b713f7 (1,641 entries, nontruncated). Read current AGENTS/SWARM/claims README and candidate matching claim paths. All matching old 42b/74b/114b refit/pair-motion/package claims done/released; Wave C/D done; 3D SC114 separate, 26 excluded due active owner. Exact compare a497bed0…→e6b9e1ffe9b5df09cd20a498c509c73a4f68fa84 contains four documents only, no claim changes. Current upper and lower exact source identities reconfirmed. Hsheet three explicitly deferred because still-open X-hchain-free-space includes those rows; excluded. This is a connector metadata overlap check, not fresh full Python audit because managed checkout storage is full. No blind/fitted state access and no target quantity evaluation prior to reservation.
 
 [Fixed design](../research/HEG2D-square-balanced-WaveE-18-design/DESIGN.md) SHA256 00b31b31bcf28e78a2710bb507652e0cb37da422b2878933deac9db0b848fd4b; [independent prospective mathematical review](../research/HEG2D-square-balanced-WaveE-18-design/REVIEW.md) original SHA256 184a6215f7f3561c629c1b291b1bf7ba13da5c74ada79f7f0008ee3c44911bbf (one private note path redaction).
+
+**Progress.** Both actual independent checkers native0 FULL PASS; all18 same outward 10^-10 Ha total and 29,664 logical pair checks. All fixed coverage gates passed. [Proof and complete evidence](../research/certified-HEG2D-square-balanced-WaveE18-upper/RESULT.md). No lower endpoint or official record changed.
