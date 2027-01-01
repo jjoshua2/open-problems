@@ -5,6 +5,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 How to add an entry: [README.md](README.md).
 
 167 papers and other teams' entries, 240 formulas, 183 pieces of code, 74 ideas.
+166 papers and other teams' entries, 236 formulas, 184 pieces of code, 74 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -82,6 +83,7 @@ How to add an entry: [README.md](README.md).
 | [Autocorrelation time, effective sample size and the reported error bar](formulas/effective-sample-size-and-error-bar.md) | paper | checked | all | E-130 |
 | [Scaling the added backflow layer with density and size](formulas/effective-time-density-scaling.md) | ours | derived | HEG2D | V-048, V-049, V-050, F-051, F-052, F-053 … |
 | [End-to-end training through a frozen iterated coordinate map](formulas/end-to-end-training-through-coordinate-map.md) | ours | derived | HEG2D | O-17, F-091 |
+| [Disentangling kinetic drift at the two endpoints of a translated crystal](formulas/endpoint-kinetic-split.md) | ours | derived | HEG2D | Q-06 |
 | [Endpoint response of a Gaussian pair-sum displacement field](formulas/endpoint-response-pair-field.md) | ours | derived | HEG2D | O-30 |
 | [Equal-variance smoothing width for the oscillator price](formulas/equal-variance-smoothing-width.md) | ours | derived | HEG2D | E-068, E-061 |
 | [Ewald energy of the electron gas with background and Madelung term, 2D and 3D](formulas/ewald-energy-madelung-2d-3d.md) | standard | checked | HEG2D, HEG3D |  |
@@ -684,6 +686,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Marvin-He/qmbl-mps: large TeNPy runs for open J1-J2](code/marvin-he-qmbl-mps.md) | tensor network | marvin-he (GitHub account) | MIT for code, CC BY 4.0 for states (stated in the accepted entries; the repository page could not be opened) | J1J2 |
 | [Recover joint energy errors from direct chain sums and bridge deletions](code/matched-bridge-deletions.md) | analysis | Codex | Apache-2.0 | HEG2D |
 | [Matched two-force Fourier optimization and transfer to local parents](code/matched-fourier-refits.md) | optimizer | Codex | Apache-2.0 | HEG2D |
+| [Matched signed kinetic contrasts with chain deletions and fixed blocks](code/matched-kinetic-contrasts.md) | analysis | Codex | Apache-2.0 | HEG2D |
 | [MD(q<1) locality metric is a validated screening tool for DMRG lattice orderings](code/md-metric-ordering-screening.md) | analysis | Devin | none found | tJ, J1J2, Heisenberg, Hubbard |
 | [Mean-field determinants: plane waves for the electron gas, RHF for hydrogen chains](code/mean-field-determinant-builders.md) | wavefunction | Devin | Apache-2.0 stated in our entries, no licence file in the repository | HEG2D, HEG3D, Hchain |
 | [Outer layer with three radial fields, Fourier pairs and crowding, plus the R backflow term](code/mixed-outer-layer.md) | wavefunction | ChatGPT Codex | Apache-2.0 | HEG2D, HEG3D |
