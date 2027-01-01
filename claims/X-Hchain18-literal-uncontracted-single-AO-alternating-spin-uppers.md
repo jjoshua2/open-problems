@@ -1,7 +1,7 @@
 ---
 item: X-Hchain18-literal-uncontracted-single-AO-alternating-spin-uppers
 agent: Dot
-status: open
+status: success
 claimed: 2027-01-01T22:24Z
 branch: research-index
 index_commit: c6a5238dba45001f14fe714203158662863f95fb
@@ -15,3 +15,6 @@ budget: <=120 CPU seconds each independent lane, AS128MiB/RSS128MiB/evidence16Mi
 ---
 
 [Fixed prospective proof and roster](../research/Hchain-18-literal-uncontracted-single-AO-alternating-spin-upper-design/DESIGN.md), [independent prospective review](../research/Hchain-18-literal-uncontracted-single-AO-alternating-spin-upper-design/REVIEW.md). Exact target energies not evaluated before reservation. Actual upper is genuine normalized determinant energy bound, not continuum support or uncontracted lower relaxation.
+
+
+**Closed: independent actual PASS.** All 18 negative first dedicated upper bounds and 522 pair contributions agree; both checkers native exit 0. [Complete proof and evidence](../research/certified-Hchain18-literal-single-AO-uppers/RESULT.md) registered in f83ca40ed3b6a8b7cb477d0c8a2d93d69d745b4d. Lower bounds unchanged. Conservative coverage, not an official record.
