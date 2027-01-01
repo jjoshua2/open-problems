@@ -1,0 +1,75 @@
+{
+ "instance_id": "tJ/square_64_O_h8_J0.4",
+ "verifier": "research 2.10.0 (based on QMBL v1.14.3)",
+ "measurements": [
+  {
+   "instance_id": "tJ/square_64_O_h8_J0.4",
+   "hamiltonian_sha256": "322eaac8c7c87d99ec318ef1ef69e2ea46c9602443cece39db8b605e0d68bcf4",
+   "seed": 20270603,
+   "energy_per_site": -0.6125058782812408,
+   "sigma_per_site": 0.0,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 512,
+   "wall_s": 178.62196126899994,
+   "state_hash": "027bbdf5d0665d149849a7c520d83a2447fbe01bfd516ed1d72e1b142eb6b80a",
+   "variant": null,
+   "verifier": "research 2.10.0 (based on QMBL v1.14.3)"
+  },
+  {
+   "instance_id": "tJ/square_64_O_h8_J0.4",
+   "hamiltonian_sha256": "322eaac8c7c87d99ec318ef1ef69e2ea46c9602443cece39db8b605e0d68bcf4",
+   "seed": 20280603,
+   "energy_per_site": -0.6125058782812408,
+   "sigma_per_site": 0.0,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 512,
+   "wall_s": 176.76529324299986,
+   "state_hash": "027bbdf5d0665d149849a7c520d83a2447fbe01bfd516ed1d72e1b142eb6b80a",
+   "variant": null,
+   "verifier": "research 2.10.0 (based on QMBL v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "first"
+ ],
+ "second_sampler": false,
+ "evidence": "research only",
+ "research": {
+  "instance_sha256": "a1cb627c69967a9120382ebc0483e9b085fa096c5487e0fe2380d5bc5644eab5",
+  "verifier_sha256": "297b9bf78fdc139ad5cb40b0227d54ef021bf3764dece1c1c171022a3b745797",
+  "verifier_commit": "eb8bc27f34ef458c479f827a213d467dfac4f747",
+  "dependencies": {
+   "python": "3.13.18",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "netket": "3.23.0",
+   "jax": "0.8.3",
+   "jaxlib": "0.8.3",
+   "flax": "0.12.6",
+   "h5py": "3.16.0"
+  },
+  "plain": false,
+  "checkpoint_sha256": "027bbdf5d0665d149849a7c520d83a2447fbe01bfd516ed1d72e1b142eb6b80a"
+ },
+ "problems": [],
+ "verified": true,
+ "claim_ready": true,
+ "new_record": true,
+ "unreliable_sigma_seeds": [],
+ "agreement_sigmas": 0.0,
+ "energy_per_site": -0.6125058782812408,
+ "sigma_per_site": 0.0,
+ "energy_total": -39.20037620999941,
+ "sigma_total": 0.0,
+ "target": {
+  "energy_per_site": -0.61212,
+  "sigma_per_site": 2e-05,
+  "method": "VMC",
+  "reference": "Dong, Wang, Han, Yang & He, Stable diagonal stripes in the t-J model at n_h = 1/8 doping from fPEPS calculations, npj Quantum Mater. 5, 28 (2020), doi:10.1038/s41535-020-0226-4, arXiv:1908.10000"
+ },
+ "gap": -0.0006303964602378856,
+ "below_estimates": []
+}

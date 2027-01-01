@@ -97,9 +97,10 @@ Read [setup and commands](VERIFICATION.md#setup). From the experiment directory 
   Keep progress files private. Record `resumed_at`. Never reopen a verdict or combine different pins.
   [Spin reports](verifier/SPIN_DIAGNOSTICS.md), compact second energies and eligible C host reuse
   are on by default. Inspect fallback fields. Record guide, hybrid and trace choices. Early abort
-  and custom starts remain screens. HEG and MPS have no lattice checkpoints.
+  and custom starts remain screens. [Gas and open-space progress](verifier/RESEARCH.md#continue-a-stopped-lattice-run)
+  saves on eligible runs. Keep the original pin even with `--plain` on HEG. MPS has no recovery.
 - Keep `plan.json`, `summary.json`, `entry.json` and both cards. Require exit zero and `passed: true`.
-  For [2.10.0 gas pairs](VERIFICATION.md#what-changed-in-2100), inspect `mode` and `entry.json` too.
+  For [2.11.0 gas pairs](VERIFICATION.md#what-changed-in-2110), inspect `mode` and `entry.json` too.
   Even a passing `accelerated` pair stays separate from verified evidence. Review both crowded-start
   verdicts, any fallback and the kinetic checks. Use a fresh `--plain` pair for standard evidence.
   Inspect each sampler's warm-up, mixing, tails, `unreliable_sigma_seeds` and nonfinite fields.

@@ -1,0 +1,44 @@
+pr,instance,lowest_indexed_pr,action
+17,HEG2D/square_37_P_37_0_40,17,recheck
+19,HEG2D/square_58_P_29_29_50,311,superseded estimate
+21,HEG2D/square_74_P_37_37_50,436,superseded estimate
+43,HEG2D/square_42_P_21_21_30,309,superseded estimate
+63,HEG2D/square_113_P_113_0_10,446,superseded estimate
+66,HEG2D/square_57_P_57_0_20,408,superseded estimate
+74,HEG2D/square_58_P_29_29_30,310,superseded estimate
+77,HEG2D/square_69_P_69_0_10,441,superseded estimate
+95,HEG2D/square_74_P_37_37_30,349,superseded estimate
+96,HEG2D/square_113_P_113_0_5,464,superseded estimate
+98,HEG2D/square_74_P_37_37_20,438,superseded estimate
+114,HEG2D/square_113_P_113_0_20,650,superseded estimate
+115,HEG2D/square_57_P_57_0_40,115,recheck
+116,HEG2D/square_69_P_69_0_30,444,superseded estimate
+133,HEG2D/square_57_P_57_0_30,409,superseded estimate
+136,HEG2D/square_69_P_69_0_5,442,superseded estimate
+137,HEG2D/square_69_P_69_0_20,443,superseded estimate
+141,HEG2D/square_114_P_57_57_30,538,superseded estimate
+148,HEG3D/bcc_64_P_32_32_80,434,superseded estimate
+149,HEG3D/bcc_64_P_32_32_90,149,recheck
+151,HEG2D/square_69_P_69_0_40,151,recheck
+156,HEG3D/bcc_64_P_32_32_100,458,superseded estimate
+177,HEG2D/square_57_P_57_0_75,177,recheck
+183,Heisenberg/pyrochlore-2x2x4_64_P,659,superseded estimate
+244,ShastrySutherland/square_256_P_J0.7_Jd1,244,recheck
+245,Heisenberg/pyrochlore-2x2x6_96_P,245,recheck
+246,Heisenberg/shuriken_96_P,633,superseded estimate
+250,HEG3D/bcc_64_P_64_0_90,250,recheck
+253,Hubbard/square_144_P_60_10,253,recheck
+325,Heisenberg/pyrochlore-3x3x3_108_P,325,recheck
+326,J1J2/triangular_196_P_0.125,326,recheck
+343,Heisenberg/shuriken_216_P,343,recheck
+344,Heisenberg/pyrochlore-2x2x2_128_P,344,recheck
+412,J1J2/square_144_P_0.52,412,recheck
+413,J1J2/square_256_P_0.52,413,recheck
+414,J1J2/square_144_P_0.55,414,recheck
+415,J1J2/square_144_P_0.45,415,recheck
+416,J1J2/square_196_P_0.45,416,recheck
+417,J1J2/square_196_P_0.4,417,recheck
+418,J1J2/square_196_P_0.55,418,recheck
+429,Heisenberg/pyrochlore-2x4x6_192_P,429,recheck
+460,J1J2/square_256_P_0.55,460,recheck
+461,J1J2/square_256_P_0.45,461,recheck

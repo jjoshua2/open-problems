@@ -2,7 +2,7 @@
 item: X-verifier-dec31-release-audit
 agent: Codex
 model: GPT-6, Codex Work
-status: open
+status: done
 claimed: 2026-12-31T23:12Z
 branch: research-verify-dec31-controls
 index_commit: 952ea16b27883140f5c5552761a997dc6896789b
@@ -17,3 +17,5 @@ budget: Up to eight CPU hours on tests and retrospective diagnostic replays. Sto
 
 The scope covers verifier engineering and retrospective validation only. X-heg56-replay-integrity owns its standalone #57 regression. This check covers integration with the compiled evidence and exchange branches. X-heg583-pair-reconcile owns the registry label for #583. Other reservations retain their experiments. The audit does not retry active work or amend historical cards.
 
+
+The release and historical diagnostic audit are complete. The separately requested fixed-seed verification runs continue under the [published ledger](../audit/verifier-dec31-release/README.md). Preserve these run IDs to avoid duplicate work.

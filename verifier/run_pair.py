@@ -40,7 +40,7 @@ def check_score(inst, card, seed, label, mps, meta, upstream):
     if not R.valid_estimate(card):
         problems.append("invalid energy or uncertainty")
     if not (card.get("qualified") is True and card.get("status") in ("pass", "warn")
-            and R.full_budget(inst, card)):
+            and R.full_budget(inst, card, upstream=upstream)):
         problems.append("incomplete or unqualified score")
     if not upstream:
         if card.get("research") != meta:
@@ -62,8 +62,8 @@ def failed_checks(card):
     return names
 
 
-def crowded_starts(card):
-    r = card.get("heg_crowding")
+def crowded_starts(card, key="heg_crowding"):
+    r = card.get(key)
     return {k: r.get(k) for k in ("verdict", "detail")} if isinstance(r, dict) else {"verdict": "missing"}
 
 
@@ -126,7 +126,7 @@ def main(argv=None, *, scorer=HERE, upstream=False):
     p.add_argument("--max-hours", type=float, default=4, help="per score, as in remeasure.sh")
     p.add_argument("--plain", action="store_true",
                    help="ordinary code only: turn off everything that happens by itself (compiled gas kernels and workers, "
-                        "saved progress, automatic row batching, spin optimizations and reports, "
+                        "saved lattice progress, automatic row batching, spin optimizations and reports, "
                         "automatic stops and MPS variance compression). A "
                         "pair with a compiled kernel is accelerated, never verified or claim ready")
     p.add_argument("--dir", required=True, type=Path,
@@ -146,13 +146,15 @@ def main(argv=None, *, scorer=HERE, upstream=False):
     if upstream and a.heg_burnin_refresh:
         p.error("uniform redraw is a research option")
     inst = json.loads(Path(a.instance_file).read_text())
-    a.checkpoint = not (a.plain or upstream or a.mps or inst["model"] not in resume.MODELS)
+    from qrec_verify import heg_resume
+    a.checkpoint = not ((a.plain and inst["model"] not in heg_resume.MODELS) or upstream or a.mps
+                        or not resume.keeps(inst))
     old_plan = stopped_pair(p, a) if a.checkpoint else None
     seeds = a.seeds or (old_plan or {}).get("seeds") or random.SystemRandom().sample(range(2**32), 2)
     if seeds[0] == seeds[1] or not all(0 <= s < 2**32 for s in seeds):
         p.error("expected two different seeds from 0 to 4294967295")
-    if upstream and inst["model"] == "QDot2D":
-        p.error("the pinned upstream release lacks QDot2D. Use research mode")
+    if upstream and (inst["model"] == "QDot2D" or inst["model"] in R.I.BOSON_MODELS | R.I.ATOM_MODELS | R.I.SOLID_MODELS):
+        p.error(f"the pinned upstream release lacks {inst['model']}. Use research mode")
     if a.no_mps_variance and (upstream or not a.mps or inst["model"] != "Impurity"):
         p.error("--no-mps-variance requires a research impurity MPS pair")
     if a.spin_guide is not None and (upstream or a.mps or inst["model"] not in ("Heisenberg", "J1J2")):
@@ -179,7 +181,7 @@ def main(argv=None, *, scorer=HERE, upstream=False):
         p.error("--heg-residuals requires a research HEG pair")
     if a.no_heg_crowding and (upstream or inst["model"] not in R.I.HEG_MODELS):
         p.error("--no-heg-crowding requires a research HEG pair")
-    if a.orbitals and (upstream or a.mps or inst["model"] not in ("Hchain", "Hsheet")):
+    if a.orbitals and (upstream or a.mps or inst["model"] not in R.I.MOLECULE_MODELS):
         p.error("--orbitals requires a research pair of a sampled hydrogen state in a Gaussian basis")
     if not (upstream or a.mps):
         R.automatic(inst, a)
@@ -210,6 +212,10 @@ def main(argv=None, *, scorer=HERE, upstream=False):
         meta["verifier_commit"] = subprocess.check_output(
             ["git", "-C", str(scorer), "rev-parse", "HEAD"], text=True).strip()
         meta.pop("verifier_sha256")
+        # --plain research still checks crowding and spin order. The pinned
+        # upstream scorer implements neither, and has no exchange protocol.
+        for key in ("heg_crowding", "heg_spin_order", "heg_spin_swaps"):
+            meta.pop(key, None)
     if old_plan is None:
         try:
             a.dir.mkdir(parents=True, exist_ok=False)
@@ -281,6 +287,8 @@ def main(argv=None, *, scorer=HERE, upstream=False):
                            stop=card.get("stop"), n_samples=card.get("n_samples"))
             if "heg_crowding" in card:
                 summary["crowded_starts"] = [crowded_starts(card)]
+            if "heg_spin_order" in card:
+                summary["spin_order"] = [crowded_starts(card, "heg_spin_order")]
         if "sampling_warning" in plan:
             summary["sampling_warning"] = plan["sampling_warning"]
         progress = a.dir / (label + ".progress")
@@ -367,7 +375,8 @@ def main(argv=None, *, scorer=HERE, upstream=False):
     for i, c in enumerate(cards):
         problems.extend(check_score(inst, c, seeds[i], ("first", "second")[i], a.mps, meta, upstream))
     accelerated = not upstream and any(map(R.accelerated, cards))
-    if not result.get("claim_ready") and not accelerated:
+    sound = any(k in result for k in ("listed_energies", "provisional"))            # verified and never a claim, for a stated reason
+    if not result.get("claim_ready") and not accelerated and not sound:
         problems.append("claim_ready is false")
     if cards[0].get("verifier") != cards[1].get("verifier"):
         problems.append("different verifier versions")
@@ -390,6 +399,8 @@ def main(argv=None, *, scorer=HERE, upstream=False):
         summary["speedups"] = [c.get("speedups") for c in cards]
     if any("heg_crowding" in c for c in cards):
         summary["crowded_starts"] = [crowded_starts(c) for c in cards]
+    if any("heg_spin_order" in c for c in cards):
+        summary["spin_order"] = [crowded_starts(c, "heg_spin_order") for c in cards]
     if a.spin_trace:
         summary["spin_advisories"] = [c["spin_advisories"] for c in cards]
     if any("heg_diagnostics" in c for c in cards):
@@ -404,6 +415,10 @@ def main(argv=None, *, scorer=HERE, upstream=False):
     summary["nonfinite_fields_by_sampler"] = [c.get("nonfinite_fields", {}) for c in cards]
     if "sampling_warning" in plan:
         summary["sampling_warning"] = plan["sampling_warning"]
+    if "listed_energies" in result:
+        summary.update(listed_energies=result["listed_energies"], claim_ready=False)
+    if "provisional" in result:
+        summary.update(provisional=result["provisional"], claim_ready=False)
     if "exact_check" in result:
         summary["exact_check"] = result["exact_check"]
     text = Me.to_json(summary, indent=2)

@@ -1,5 +1,10 @@
 # Historical verifier audit
 
+**December 31 release audit.** [Frozen inventory, two-spin probes and fresh measurements](audit/verifier-dec31-release/README.md).
+All 259 mixed-spin inputs passed a targeted boundary check. This does not resolve the earlier warm-up flags.
+The new [plan](audit/verifier-dec31-release/recheck-plan.csv) prioritizes the 23 still-leading indexed estimates of the 43.
+Check the attempt log and both cards before quoting any new measurement.
+
 **December 26 follow-up.** [Changes through #593, evidence corrections and new checks](audit/followup/README.md) supersede the dated inventory below. The [full #39 pair](audit/followup/39-v22-pair.json) passed. **43 of the 44 originally flagged open checkpoints still need standard pairs.** We found 36 successful entries labeled as ordinary verifier pairs whose values match two accelerated first-sampler cards. Six other full spin pairs used a shortened warm-up. The [map](README.md) now counts 49 cells in its passed category, down from 81, without changing the energies. See [accelerated evidence](audit/followup/accelerated.csv) and [changed measurements](audit/followup/updates.csv) and [resubmissions](audit/followup/resubmissions.csv) before quoting a result.
 
 [Experiment log](log/2026-12-26-X-verifier-pairs-Codex.md) · [Which pairs to run first](audit/followup/README.md#where-another-pair-matters-most) · [Spin batching tests](audit/followup/README.md#spin-batching-on-research-stable-26)

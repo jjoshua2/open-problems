@@ -7,13 +7,15 @@ import json
 import math
 from numbers import Real
 from pathlib import Path
+import re
 import platform
+import re
 import subprocess
 
-from .resume import MODELS as CHECKPOINT_MODELS
-from . import continuum as CT, instance as I, molecule as MOL, quantum_dot as QD, score as SC
+from . import stats, external as EX, resume
+from . import atoms as AT, continuum as CT, instance as I, molecule as MOL, quantum_dot as QD, score as SC, solids as SO
 
-VERSION = "research 2.10.0 (based on QMBL v1.14.3)"
+VERSION = "research 2.11.0 (based on QMBL v1.14.3)"
 ROOT = Path(__file__).resolve().parent.parent
 
 
@@ -21,6 +23,19 @@ def fingerprint(inst):
     # Include the references too. A change of targets should be explicit.
     data = json.dumps(inst, sort_keys=True, separators=(",", ":"), allow_nan=False)
     return hashlib.sha256(data.encode()).hexdigest()
+
+
+def hamiltonian_digest(inst):
+    """Bind the model and unit convention independently of changing reference rows."""
+    return fingerprint(dict(instance={k: v for k, v in inst.items() if k not in ("rows", "state_orbitals")},
+                            divisor=I.per_site_divisor(inst)))
+
+
+def state_identity(inst, meta, parameters):
+    # Measurement accelerators do not change the physical state.
+    return fingerprint(dict(hamiltonian=hamiltonian_digest(inst), variables=parameters,
+                            source={k: meta.get(k) for k in ("framework", "state_file_sha256",
+                                    "entry_point", "checkpoint_sha256", "orbitals_sha256")}))
 
 
 def file_digest(path):
@@ -32,6 +47,8 @@ def source_digest():
     h = hashlib.sha256()
     files = [ROOT / "op_verify.py", ROOT / "qrec_verify/guide.cpp"]
     files.extend(sorted(p for p in (ROOT / "qrec_verify/heg_kernels").rglob("*") if p.suffix in (".cpp", ".hpp")))
+    files.extend(sorted((ROOT / "qrec_verify/basis").glob("*.nw")))
+    files.append(ROOT / "qrec_verify/ecp_tables/tables.json")
     for directory in ("qrec_verify", "adapters"):
         files.extend(sorted((ROOT / directory).rglob("*.py")))
     for path in files:
@@ -97,6 +114,8 @@ def provenance(inst, args):
     if hasattr(args, "plain") and inst["model"] in I.HEG_MODELS:
         meta["speedups"] = "off" if args.plain else "auto"
         meta["heg_crowding"] = not getattr(args, "no_heg_crowding", False)
+        meta["heg_spin_order"] = True
+        meta["heg_spin_swaps"] = not args.plain
         if not args.plain:
             meta["heg_workers"] = getattr(args, "heg_workers", None) or "auto"
     if getattr(args, "orbitals", None):
@@ -122,24 +141,70 @@ def provenance(inst, args):
         path, name = spec, None
     else:
         path, name = spec.rsplit(":", 1)
+    from . import isolate as ISO
+    if hasattr(args, "plain") and args.cmd in ("score", "pair") and shared_derivatives_apply(inst, kind) and ISO.enabled():
+        meta["shared_derivatives"] = not args.plain
     return dict(meta, framework=kind, entry_point=name, state_file_sha256=file_digest(path),
                 checkpoint_sha256=file_digest(args.params) if args.params else None,
                 kernel_sha256=file_digest(args.kernel.rsplit(":", 1)[0]) if args.kernel else None,
+                kernel_entry_point=args.kernel.rsplit(":", 1)[1] if args.kernel else None,
                 refresh=args.heg_burnin_refresh, spin_burn=getattr(args, "spin_burn", None),
                 spin_chains=getattr(args, "spin_chains", None))
 
 
+def shared_derivatives_apply(inst, kind):
+    from . import external as EX, isolate as ISO
+    return kind in ("jax", "flax") and EX.continuous(inst) and EX.n_dof(inst) >= ISO.SHARED_FROM
+
+
+def shared_derivatives_problem(inst, c):
+    """The card has to say whether the second export served, where and only where the plan asked for one"""
+    from . import external as EX, isolate as ISO
+    meta = c.get("research") if isinstance(c.get("research"), dict) else {}
+    info = c.get("isolation") if isinstance(c.get("isolation"), dict) else {}
+    plan, used = meta.get("shared_derivatives"), info.get("shared_derivatives")
+    # the routes the card names, in the energies' and in the check of their Laplacian against another way
+    gates = c.get("physics_gates") if isinstance(c.get("physics_gates"), list) else []
+    checked = " ".join(str(g.get("detail")) for g in gates if isinstance(g, dict) and g.get("name") == "kinetic_paths")
+    paths = [set(re.findall(r"forward over reverse, (\d+) directions", str(text))) for text in (c.get("local_energy"), checked)]
+    if (paths[0] or paths[1]) and not (isinstance(used, dict) and used.get("used") is True):
+        return "names second derivatives that its record says it didn't use"
+    if plan is None and used is None:
+        return None
+    if type(plan) is not bool or not shared_derivatives_apply(inst, meta.get("framework")) or plan != isinstance(used, dict):
+        return "second derivatives outside the plan"
+    if not plan:
+        return None if used is None else "second derivatives outside the plan"
+    if used.get("used") is True:
+        k, off = used.get("directions"), used.get("largest_difference")
+        good = type(k) is int and k == ISO.directions_for(EX.n_dof(inst)) and type(off) in (int, float) and 0 <= off <= 1e-9
+        old = MOL._METHOD_NAMES["revrev"]                   # what revrev was without them
+        # a compiled kernel and finite differences name no such route for the energies
+        if good and (paths[1] != {str(k)} or not paths[0] <= paths[1] or old in str(c.get("local_energy")) or old in checked):
+            return "second derivatives other than those its checks name"
+    else:
+        good = used.get("used") is False and isinstance(used.get("why_not"), str) and bool(used["why_not"])
+    return None if good else "invalid record of the second derivatives"
+
+
 def budget(inst):
+    if I.in_space(inst):
+        return AT.budget_of(AT.molecule_of(inst))
     if inst["model"] == "QDot2D":
         return QD.budget_of(QD.dot_of(inst))
-    if inst["model"] in I.HEG_MODELS:
+    if inst["model"] in I.HEG_MODELS | I.SOLID_MODELS:
         return CT.HEG["min_samples"]
     if MOL.is_continuum_hydrogen(inst):
         return MOL.MOLECULE["min_samples"]
-    return (SC.SPIN if SC.is_spin(inst) else SC.FERMION)["min_samples"]
+    return SC.settings(inst)["min_samples"]
 
 
-def impurity_cross_check(card):
+def needs_cross_check(inst):
+    """Matrix product routes of this fork: only the samples test their operator against a second code."""
+    return inst["model"] == "Impurity" or inst["model"] in I.BOSON_MODELS
+
+
+def sampling_cross_check(card, *, gaussian=False):
     """An exact expectation alone is useful as a screen, not a completed pair."""
     from .mps import SAMPLING_Z
     s = card.get("sampling")
@@ -147,7 +212,7 @@ def impurity_cross_check(card):
         return False
     checks = [g.get("status") for g in card["gates"] if isinstance(g, dict) and g.get("name") == "sampling"]
     if (checks != ["pass"] or type(s.get("seed")) is not int or s["seed"] != card.get("seed")
-            or type(s.get("n_samples")) is not int or s["n_samples"] < 512
+            or type(s.get("n_samples")) is not int or s["n_samples"] < (1 if gaussian else 512)
             or type(card.get("n_samples")) is not int or s["n_samples"] != card["n_samples"]
             or not finite_number(card.get("energy_total"))
             or not all(finite_number(s.get(k)) for k in
@@ -159,6 +224,9 @@ def impurity_cross_check(card):
     delta = s["mean_total"] - e
     real_ok = (abs(delta) < 1e-9 * max(1., abs(e)) and s["z"] == 0 if se == 0 else
                abs(s["z"]) <= SAMPLING_Z and math.isclose(delta / se, s["z"], abs_tol=1e-12))
+    if gaussian and se <= 1e-10 * max(1., abs(e)):
+        # mps_chem.sampling_check treats spread below this threshold as roundoff.
+        real_ok = abs(delta) < 1e-8 and s["z"] == 0
     return real_ok and abs(s["imag_mean"]) <= max(1e-10 * max(1., abs(e)), SAMPLING_Z * s["imag_stderr"])
 
 
@@ -168,11 +236,115 @@ def spin_screen(card, meta=None):
         meta.get(k) for k in ("early_abort", "spin_starts_sha256", "spin_warm_start_sha256"))))
 
 
-def full_budget(inst, card):
-    if spin_screen(card):
+def mpo_gauge(inst, card):
+    """Ordinary lattice MPOs need independent QR normalization and sampling evidence."""
+    if inst["model"] == "Impurity" or inst["model"] in I.MOLECULE_MODELS:
+        return True  # Separate Hamiltonian and contraction implementations.
+    if not sampling_cross_check(card):
+        return False
+    qr, raw = card["sampling"].get("qr_log_norm_squared"), card.get("log_norm")
+    return (finite_number(qr) and finite_number(raw) and abs(qr - raw) <= 1e-8
+            and [g.get("status") for g in card["gates"] if isinstance(g, dict)
+                 and g.get("name") == "gauge"] == ["pass"])
+
+
+def gaussian_integrals(inst, card):
+    """Validate saved diagnostics against the actual orbital route without rebuilding integrals."""
+    from . import chem, chem_large
+    d = card.get("integral_checks")
+    if not isinstance(d, dict) or not all(finite_number(d.get(k)) for k in (
+            "overlap_min", "overlap_max", "coefficient_norm", "orthogonality_error",
+            "max_coulomb_error", "max_exchange_error", "tolerance")):
+        return False
+    norm = d["coefficient_norm"]
+    if not (0 < norm <= chem.FRAME_NORM and d["overlap_min"] <= d["overlap_max"] and d["overlap_max"] > 0
+            and 0 <= d["orthogonality_error"] <= chem.FRAME_TOL and d["tolerance"] == chem.INTEGRAL_TOL
+            and 0 <= d["max_coulomb_error"] <= chem.INTEGRAL_TOL
+            and 0 <= d["max_exchange_error"] <= chem.INTEGRAL_TOL):
+        return False
+    frame = card.get("orbitals")
+    mps = card.get("kind") == "mps"
+    basis = chem.n_orbitals(inst)
+    n = basis
+    own = chem.FRAME_KEY in inst
+    if mps or "orbitals" in card:
+        if not isinstance(frame, dict) or type(frame.get("n")) is not int or not 0 < frame["n"] <= min(basis, chem.MAX_ORBITALS):
+            return False
+        n = frame["n"]
+        own = not mps or frame.get("kind") == "the file's own"
+        if mps and (type(frame.get("basis_functions")) is not int or frame["basis_functions"] != basis
+                    or (not own and (frame.get("kind") != "Loewdin" or n != basis))):
+            return False
+    p = chem.params(inst)
+    if n < max(p["n_dn"], p["n_up"]):
+        return False
+    # A supplied subspace can avoid unstable directions of the full overlap matrix.
+    if not own and (d["overlap_min"] <= 0 or not math.isclose(norm, d["overlap_min"] ** -0.5, rel_tol=1e-6)):
+        return False
+    columns = d.get("columns")
+    if not (isinstance(columns, list) and min(3, n) <= len(columns) <= min(4, n)
+            and all(type(i) is int and 0 <= i < n for i in columns) and columns == sorted(set(columns))):
+        return False
+    if n <= chem.MAX_ORBITALS:
+        return ("cd_rank" not in d and "cd_tol" not in d
+                and finite_number(d.get("min_self")) and d["min_self"] >= -1e-10
+                and finite_number(d.get("max_asymmetry")) and 0 <= d["max_asymmetry"] <= chem.INTEGRAL_TOL)
+    return ("min_self" not in d and "max_asymmetry" not in d
+            and type(d.get("cd_rank")) is int and 0 < d["cd_rank"] <= n * (n + 1) // 2
+            and finite_number(d.get("cd_tol")) and 0 < d["cd_tol"] <= chem_large.cd_tolerance(norm))
+
+
+def gaussian_mps_cross_check(inst, card):
+    """Require a different contraction cut or a checked sample from the molecular operator."""
+    from . import chem, chem_large, mps_chem
+    gates, e = card.get("gates"), card.get("energy_total")
+    if not isinstance(gates, list) or not finite_number(e):
+        return False
+    n = card["orbitals"]["n"]  # validated in gaussian_integrals
+
+    def status(name):
+        return [g.get("status") for g in gates if isinstance(g, dict) and g.get("name") == name]
+
+    cut_ok = False
+    if status("second cut") == ["pass"]:
+        second = card.get("second_cut")
+        if not (isinstance(second, dict) and type(second.get("cut")) is int and second["cut"] == n // 3
+                and type(card.get("cut")) is int and card["cut"] == n // 2
+                and finite_number(second.get("energy_total"))
+                and abs(second["energy_total"] - e) <= 1e-9 * max(1., abs(e))):
+            return False
+        cut_ok = second["cut"] != card["cut"]
+    elif status("second cut") != ["warn"] or "second_cut" in card:
+        return False
+    if status("sampling") == ["warn"]:
+        return cut_ok and "sampling" not in card
+    if not sampling_cross_check(card, gaussian=True):
+        return False
+    p = chem.params(inst)
+    conn = chem_large.n_connected(n, p["n_dn"], p["n_up"])
+    limit = int(mps_chem.MAX_CHECK_AMPLITUDES // conn)
+    s = card["sampling"]
+    return (n <= mps_chem.MAX_CHECK_ORBITALS and limit >= mps_chem.MIN_CHECK_SAMPLES
+            and type(s.get("connected_per_sample")) is int and s["connected_per_sample"] == conn
+            and s["n_samples"] <= limit and (cut_ok or s["n_samples"] >= mps_chem.MIN_CHECK_SAMPLES))
+
+
+def gaussian_problem(inst, card):
+    if inst["model"] in I.MOLECULE_MODELS:
+        from . import chem
+        if chem.is_chem(inst):
+            if not gaussian_integrals(inst, card):
+                return "missing or invalid Gaussian integral evidence"
+            if card.get("kind") == "mps" and not gaussian_mps_cross_check(inst, card):
+                return "missing or inconsistent Gaussian MPS cross-check"
+    return None
+
+
+def full_budget(inst, card, *, upstream=False):
+    if spin_screen(card) or (not upstream and gaussian_problem(inst, card)):
         return False
     if card.get("kind") == "mps":
-        if inst["model"] == "Impurity" and not impurity_cross_check(card):
+        if (not upstream and not mpo_gauge(inst, card)) or (needs_cross_check(inst) and not sampling_cross_check(card)):
             return False
         return (card.get("deterministic") is True and card.get("method") == "exact MPS contraction"
                 and card.get("sigma_per_site") == 0)
@@ -182,27 +354,37 @@ def full_budget(inst, card):
 
 
 def burn_floor(inst, variant):
+    if I.in_space(inst):
+        return AT.burn_of(AT.molecule_of(inst), variant == "second")
     if inst["model"] == "QDot2D":
         return max(QD.QDOT["n_burn"], (1000 if variant == "second" else 100) * QD.dot_of(inst).n)
-    if inst["model"] in I.HEG_MODELS:
+    if inst["model"] in I.HEG_MODELS | I.SOLID_MODELS:
         n = int(inst["n_sites"])
         return max(CT.HEG["n_burn"], 20 * n) * (n if variant == "second" else 1)
     if MOL.is_continuum_hydrogen(inst):
         return MOL.MOLECULE["n_burn"] * (int(inst["n_sites"]) if variant == "second" else 1)
-    return (SC.SPIN if SC.is_spin(inst) else SC.FERMION)["n_burn"]
+    return SC.settings(inst)["n_burn"]
 
 
 def standard_chains(inst, variant):
-    if inst["model"] in I.HEG_MODELS:
+    if inst["model"] in I.HEG_MODELS | I.SOLID_MODELS:
         return (CT.HEG["n_chains"],)
-    if inst["model"] == "QDot2D" or MOL.is_continuum_hydrogen(inst):
+    if inst["model"] == "QDot2D" or I.in_space(inst) or MOL.is_continuum_hydrogen(inst):
         return tuple(MOL.CHAINS.values())
+    if inst["model"] in I.BOSON_MODELS and variant == "second":
+        return (SC.settings(inst)["second_chains"],)
     if variant == "second":
         return (SC.SECOND["spin_chains" if SC.is_spin(inst) else "fermion_chains"],)
-    return ((SC.SPIN if SC.is_spin(inst) else SC.FERMION)["n_chains"],)
+    return (SC.settings(inst)["n_chains"],)
 
 
 def stamp(inst, card, meta):
+    card["hamiltonian_sha256"] = hamiltonian_digest(inst)
+    if card.get("kind") != "mps" and card.get("state_hash") and meta.get("state_file_sha256"):
+        params = card.setdefault("parameter_hash", card["state_hash"])
+        card["state_hash"] = state_identity(inst, meta, params)
+    if I.provisional(inst):
+        card["provisional"] = I.provisional(inst)
     if spin_screen(card, meta):
         card.update(spin_screen=True, qualified=False, __METRIC__=None,
                     beats_qmbl_bar=False, beats_project_bar=False)
@@ -253,8 +435,35 @@ def unreliable_sigma(card):
     alpha = values.get("alpha") if isinstance(values, dict) else None
     gates = card.get("gates")
     return ((finite_number(alpha) and alpha < 2) or
+            (isinstance(values, dict) and values.get("concentrated_influence") is True) or
             (isinstance(gates, list) and any(isinstance(g, dict) and g.get("name") == "tails"
                 and "sigma unreliable" in str(g.get("detail", "")) for g in gates)))
+
+
+def crowded_evidence(c):
+    """The crowded-start report of a hydrogen solid and its line among the physics gates say the same, and nothing was hidden."""
+    from . import heg_crowding as HC
+    result, gates = c.get("crowded_starts"), c.get("physics_gates")
+    verdict = result.get("verdict") if isinstance(result, dict) else None
+    lines = [g for g in gates if isinstance(g, dict) and g.get("name") == "crowded_starts"] if isinstance(gates, list) else []
+    return (verdict in (HC.CLEAR, HC.BORDERLINE, HC.NOT_RUN) and "detail" in result and len(lines) == 1 and lines[0] == HC.gate(result))
+
+
+def valid_cutoffs(inst, c):
+    """The largest number of bosons that each site of a matrix product state can hold, as the card lists it."""
+    from .bosons import MAX_OCC
+    cut = c.get("boson_cutoffs")
+    return (isinstance(cut, list) and len(cut) == inst["n_sites"] and all(type(v) is int and 0 <= v <= MAX_OCC for v in cut)
+            and all(type(c.get(k)) is int for k in ("boson_cutoff_min", "boson_cutoff_max"))
+            and (c["boson_cutoff_min"], c["boson_cutoff_max"]) == (min(cut), max(cut)))
+
+SPREAD_GATES = {"rhat", "ess", "sigma_agreement", "thermalisation", "tails"}       # of every energy that isn't constant
+
+
+def finite_or_named(values, path, names):
+    """values with the nan and inf that measure.to_json took out of a saved card and named in nonfinite_fields. A bare null stays"""
+    names = names if isinstance(names, dict) else {}
+    return {k: float(names[path + k]) if v is None and names.get(path + k) in ("nan", "inf", "-inf") else v for k, v in values.items()}
 
 
 def gate_evidence(inst, c):
@@ -270,16 +479,57 @@ def gate_evidence(inst, c):
     if not required.issubset(g["name"] for g in gates):
         return "incomplete sampler or contraction gates"
     if mps:
+        if inst["model"] in I.BOSON_MODELS and [g["status"] for g in gates if g["name"] == "floor"] != ["pass"]:
+            return "missing lower bound of a phonon or boson model"
+        if inst["model"] in I.BOSON_MODELS and not valid_cutoffs(inst, c):
+            return "missing or inconsistent largest numbers of bosons on the sites"
         return None
+    names = {g["name"] for g in gates}
+    if len(names) != len(gates):
+        return "duplicate sampler gates"
+    values = c.get("values", {})
+    if not isinstance(values, dict):
+        return "malformed statistics"
+    constant = "constant_real" in names
+    if constant:
+        # Constant Re(E_loc) does not imply constant log|psi| or vanishing Im(E_loc).
+        spread, logs = values.get("local_energy_spread"), values.get("logabs_spread")
+        if (c.get("sigma_total") != 0 or c.get("sigma_per_site") != 0 or values.get("variance_real") != 0
+                or not finite_number(c.get("energy_total")) or not finite_number(spread)
+                or not 0 <= spread <= 1e-10 * max(1., abs(c["energy_total"]))
+                or not finite_number(logs) or logs < 0 or not finite_number(c.get("variance_total"))
+                or c["variance_total"] < 0 or c["variance_total"] != values.get("imag_second_moment", 0.)
+                or names.intersection(SPREAD_GATES - {"rhat"}) or "e_rhat" in values):
+            return "inconsistent constant real energy statistics"
+        if (logs > 0 or "logabs_rhat" in values) and "rhat" not in names:
+            return "missing R-hat for varying log amplitude"
+    elif not SPREAD_GATES <= names:
+        return "missing gates on the statistics of the energy"
+    if (c.get("imag_max") or values.get("imag_max") or values.get("imag_second_moment")) and "imaginary_mean" not in names:
+        return "missing imaginary mean check"
+    if gas:
+        try:                                            # with a constant energy log psi can still vary
+            want = stats.grades(finite_or_named(values, "/values/", c.get("nonfinite_fields")), c["n_chains"])
+        except (AttributeError, KeyError, TypeError, ValueError):
+            want = None
+        said = {g["name"]: g["status"] for g in gates if g["name"] in stats.GRADED}
+        if want is None or constant != ("e_rhat" not in values) or said != want:
+            return "gates and numbers of the statistics don't agree"
     dot = inst["model"] == "QDot2D"
-    if gas or dot or MOL.is_continuum_hydrogen(inst):
+    atoms = I.in_space(inst)
+    solid = inst["model"] in I.SOLID_MODELS
+    if gas or dot or atoms or solid or MOL.is_continuum_hydrogen(inst):
         required = {"kinetic_paths", "kinetic_estimators", "continuity", "gradient", "compression", "antisymmetry"}
         required.update({"madelung", "twist", "repeat"} if gas else
-                        {"potential", "decay", "floor"} if dot else {"coulomb", "decay"})
+                        {"coulomb", "twist", "repeat", "floor", "crowded_starts"} if solid else
+                        {"potential", "decay", "floor"} if dot else {"coulomb", "decay", "floor"} if atoms else
+                        {"coulomb", "decay"})
         checks = c.get("physics_gates")
         if not isinstance(checks, list) or not all(isinstance(g, dict) and isinstance(g.get("name"), str)
                                                    and g.get("pass") is True for g in checks):
             return "missing, malformed or failed physics gates"
+        if atoms and (inst.get("params") or {}).get("variant"):
+            required.add("pseudopotential")
         if not required.issubset(g["name"] for g in checks):
             return "incomplete continuum physics gates"
         if c.get("moves") != ("one" if c.get("variant") == "second" else "all"):
@@ -291,22 +541,91 @@ def gate_evidence(inst, c):
                 return "missing or invalid quantum dot step"
             if c.get("thin") != max(QD.QDOT["thin"], 8 * QD.dot_of(inst).n):
                 return "nonstandard quantum dot thinning"
-        if gas:
+        if atoms:
+            if c.get("energy_total") != c.get("energy_per_site") or c.get("sigma_total") != c.get("sigma_per_site"):
+                return "an atom or molecule requires total energy and total uncertainty"
+            if not finite_number(c.get("step_bohr")) or c["step_bohr"] <= 0:
+                return "missing or invalid step"
+            if c.get("thin") != AT.thin_of(AT.molecule_of(inst)):
+                return "nonstandard thinning"
+        if gas or solid:
             step = c.get("step_bohr")
             if not finite_number(step) or step <= 0:
                 return "missing or invalid HEG step"
-            cell = CT.cell_from_instance(inst)
+            if solid and c.get("thin") != max(CT.HEG["thin"], SO.solid_of(inst).n):
+                return "nonstandard thinning of a hydrogen solid"
+            if solid and (type(c.get("local_energy_workers")) is not int or c["local_energy_workers"] < 1):
+                return "missing number of local-energy workers"
+            if solid and not crowded_evidence(c):
+                return "missing or inconsistent crowded-start evidence"
+            cell = SO.solid_of(inst) if solid else CT.cell_from_instance(inst)
             paths = CT.HEG["burn_paths"] * (cell.n if c.get("variant") == "second" else 1)
             floor = burn_floor(inst, c.get("variant"))
             if type(c.get("n_burn")) is not int or c["n_burn"] < CT.burn_moves(cell, step, floor, paths):
                 return "short adaptive HEG burn-in"
+            if gas:
+                return gas_protocol_problem(cell, c, floor)
         return None
+    if (c.get("sigma_target_per_site") is not None or c.get("stop") == "target") and "precision" not in names:
+        return "missing precision check"
+    if c.get("variant") == "second" and "zero_mean" not in names:
+        # Only the factorised Gaussian estimator has no connected-element control.
+        from . import chem
+        meta = c["research"] if isinstance(c.get("research"), dict) else {}
+        if (inst["model"] not in I.MOLECULE_MODELS or "orbitals_sha256" in meta
+                or chem.n_orbitals(inst) <= chem.MAX_ORBITALS):
+            return "missing Hermitian sampler control"
+    if inst["model"] in I.BOSON_MODELS:
+        low = c.get("physics_gates")
+        if not isinstance(low, list) or [g.get("name") for g in low if isinstance(g, dict) and g.get("pass") is True] != ["floor"]:
+            return "missing or failed lower-bound check"
+        from .bosons import MAX_OCC
+        if type(c.get("max_occupation")) is not int or c["max_occupation"] != MAX_OCC:
+            return "missing or other limit on the bosons of a site"
     checks = c.get("kernel_checks")
-    block = (SC.SPIN if SC.is_spin(inst) else SC.FERMION)["block"]
+    block = SC.settings(inst)["block"]
     if (not isinstance(checks, list) or not checks or len(checks) * block != c.get("n_steps")
             or not all(isinstance(g, dict) and g.get("pass") is True
                        and g.get("when") == f"block {i}" for i, g in enumerate(checks))):
         return "missing, incomplete or failed block checks"
+    if inst["model"] in I.MOLECULE_MODELS:
+        from . import chem_large, chem_sampled
+        meta = c.get("research") if isinstance(c.get("research"), dict) else {}
+        submitted = meta.get("kernel_sha256")
+        det = meta.get("framework") == "det"
+        if submitted is not None and (det or not isinstance(submitted, str)
+                                      or re.fullmatch("[0-9a-f]{64}", submitted) is None):
+            return "invalid Gaussian kernel provenance"
+        nc = None if "orbitals_sha256" in meta else chem_large.factorised_connections(inst)
+        above = nc is not None and nc > chem_large.MAX_CHECK_CONN
+        if submitted is not None and above:
+            return "cannot check a submitted kernel at this connection count"
+        drawn = nc is not None and not det and (submitted is None or c.get("variant") == "second")
+        for i, g in enumerate(checks):
+            if above and det:
+                # Only our analytic determinant can omit the exponential sum.
+                if (type(g.get("n")) is not int or g["n"] != 0 or g.get("rtol") != SC.KERNEL_CHECK["rtol"]
+                        or g.get("skipped") != chem_large.skip_reason(nc)):
+                    return "invalid determinant comparison exemption"
+                continue
+            expected = SC.KERNEL_CHECK["n" if i == 0 else "n_block"]
+            if nc is not None:
+                expected = chem_sampled.CHECKS if drawn else 1
+                if g.get("estimator") != (chem_sampled.CHECKED if drawn else "chem_large.connected"):
+                    return "wrong Gaussian local-energy estimator"
+            if ("skipped" in g or type(g.get("n")) is not int or g["n"] != expected
+                    or not finite_number(g.get("rtol")) or g["rtol"] != SC.KERNEL_CHECK["rtol"]
+                    or not finite_number(g.get("max_rel")) or not 0 <= g["max_rel"] <= g["rtol"]
+                    or not finite_number(g.get("max_abs_diff")) or g["max_abs_diff"] < 0):
+                return "missing or invalid Gaussian local-energy comparison"
+    if inst["model"] not in I.MOLECULE_MODELS:
+        for i, g in enumerate(checks):
+            expected = SC.KERNEL_CHECK["n" if i == 0 else "n_block"]
+            if ("skipped" in g or type(g.get("n")) is not int or g["n"] != expected
+                    or g.get("rtol") != SC.KERNEL_CHECK["rtol"]
+                    or not finite_number(g.get("max_rel")) or not 0 <= g["max_rel"] <= g["rtol"]
+                    or not finite_number(g.get("max_abs_diff")) or g["max_abs_diff"] < 0):
+                return "missing or invalid local-energy comparison"
     batch = (c.get("research") or {}).get("spin_batch") if isinstance(c.get("research"), dict) else None
     if batch is not None or any("spin_batch" in g for g in checks):
         if not SC.is_spin(inst) or type(batch) is not int or batch < 1:
@@ -321,8 +640,11 @@ def gate_evidence(inst, c):
                     or not 0 <= test["max_diff"] <= SC.REPEAT_CHECK["tol"]):
                 return "missing or failed spin sampler probability check"
     repeat = c.get("repeat_check")
-    if not isinstance(repeat, dict) or repeat.get("pass") is not True or (
-            type(repeat.get("n")) is not int or repeat["n"] <= 0):
+    expected = sum(min(i * SC.REPEAT_CHECK["n_block"], SC.REPEAT_CHECK["keep"]) for i in range(len(checks)))
+    if (not isinstance(repeat, dict) or repeat.get("pass") is not True or expected <= 0
+            or type(repeat.get("n")) is not int or repeat["n"] != expected
+            or repeat.get("tol") != SC.REPEAT_CHECK["tol"] or not finite_number(repeat.get("max_diff"))
+            or not 0 <= repeat["max_diff"] <= repeat["tol"]):
         return "missing or failed repeat check"
     return None
 
@@ -343,7 +665,7 @@ def _valid_paths(w, chains, r, sites, digest):
     # physical change is also an outer acceptance. No change can occur
     # without an accepted outer proposal or direct exchange.
     return (w["replicas"] == r and w["sites"] == sites
-            and w["sites"] in (8, 16, 64, 96, 196)
+            and w["sites"] in (8, 16, 64, 96, 108, 196)
             and w["reference_paths"] == w["sweeps"]
             and w["direct_attempts"] == paths and w["inner_attempts"] == paths * w["sites"]
             and 0 < w["direct_accepted"] <= paths
@@ -417,25 +739,95 @@ def valid_hybrid(inst, card, meta):
 def valid_stops(inst, card):
     """Reject impossible or reversed restart histories. A second kill can repeat the same boundary."""
     stops = card.get("resumed_at")
-    if card.get("kind") == "mps" or inst["model"] not in CHECKPOINT_MODELS or not isinstance(stops, list):
+    from .heg_resume import MODELS as HEG_CHECKPOINTS
+    gas = inst["model"] in HEG_CHECKPOINTS
+    if card.get("kind") == "mps" or not resume.keeps(inst) or not isinstance(stops, list):
         return False
     if not stops:
         return True
     total, steps = card.get("n_burn"), card.get("n_steps")
     if type(total) is not int or type(steps) is not int:
         return False
-    block = (SC.SPIN if SC.is_spin(inst) else SC.FERMION)["block"]
+    if gas:
+        block = CT.HEG["block"]
+    else:
+        block = MOL.MOLECULE["block"] if EX.continuous(inst) else SC.settings(inst)["block"]
     prev = (0, 0)
     for row in stops:
         if not isinstance(row, dict):
             return False
         burn, blocks = row.get("burn"), row.get("blocks")
+        # an electron-gas score is also saved after its last block, before the closing checks
         if (type(burn) is not int or type(blocks) is not int or not 0 < burn <= total
-                or not 0 <= blocks * block < steps or (blocks and burn != total)
+                or (gas and burn % CT.BURN_BLOCK)
+                or blocks < 0 or blocks * block > steps or (not gas and blocks * block == steps)
+                or (blocks and burn != total)
                 or (burn, blocks) < prev):
             return False
         prev = (burn, blocks)
     return True
+
+
+def gas_protocol_problem(cell, c, floor):
+    """Match a completed gas card to the same work and stopping rules as the live collector."""
+    cfg, batch = CT.HEG, CT.BURN_BLOCK
+    burn, step = c["n_burn"], c["step_bohr"]
+    if (type(c.get("minimum_burn")) is not int or c["minimum_burn"] != floor
+            or burn % batch or burn > ((10 * floor + batch - 1) // batch) * batch
+            or c.get("burn_cap_reached") is not (burn >= 10 * floor)
+            or step > CT.step_limit(cell) * (1 + 1e-12)):
+        return "inconsistent gas burn-in or step limit"
+    chains, steps, requested = c.get("n_chains"), c.get("n_steps"), c.get("budget_samples")
+    if (any(type(v) is not int or v < 1 for v in (chains, steps, requested))
+            or c.get("stop") != "budget" or steps % cfg["block"]
+            or not (steps - cfg["block"]) * chains < requested <= steps * chains
+            or type(c.get("thin")) is not int or c["thin"] != max(cfg["thin"], cell.n)):
+        return "invalid gas sample spacing, block count or stop"
+    meta = c.get("research")
+    refresh = meta.get("refresh") if isinstance(meta, dict) else None
+    if type(refresh) is not bool or refresh != ("burnin_refresh" in c):
+        return "gas burn-in refresh differs from the plan"
+    if refresh:
+        record = c["burnin_refresh"]
+        if (not isinstance(record, dict) or type(record.get("attempted")) is not int
+                or record["attempted"] != chains * (burn // batch - 1)
+                or type(record.get("accepted")) is not int or not 0 <= record["accepted"] <= record["attempted"]):
+            return "inconsistent gas burn-in refresh counts"
+    kernel, swaps = c.get("heg_kernel"), c.get("spin_swaps")
+    desc = CT.sampler_description(c["moves"], chains, c["thin"], cfg["target_acc"], refresh,
+                                  kernel.get("name") if isinstance(kernel, dict) else None,
+                                  swaps.get("per_sample") if isinstance(swaps, dict) else None)
+    if c.get("sampler") != desc:
+        return "gas sampler description differs from the recorded protocol"
+    repeat = c.get("repeat_check")
+    gates = [g for g in c["physics_gates"] if g["name"] == "repeat"]
+    if (not isinstance(repeat, dict) or repeat.get("pass") is not True
+            or type(repeat.get("n")) is not int or repeat["n"] != SC.repeat_rows(steps // cfg["block"])
+            or repeat.get("tol") != SC.REPEAT_CHECK["tol"] or not finite_number(repeat.get("max_diff"))
+            or not 0 <= repeat["max_diff"] <= repeat["tol"] or len(gates) != 1
+            or not finite_number(gates[0].get("value")) or gates[0]["value"] != repeat["max_diff"]):
+        return "missing or inconsistent gas repeat check"
+    return None
+
+
+def spin_swaps_add_up(inst, c):
+    """The exchanges of a finished score follow from its warm-up and its samples. All of them have to be there."""
+    from .heg_spins import PROTOCOL, SWAPS, warm_up
+    used = c["spin_swaps"]
+    counts = [c.get(k) for k in ("n_burn", "n_steps", "n_chains", "n_samples")]
+    if not isinstance(used, dict) or any(type(v) is not int or v < 1 for v in counts) or c.get("moves") not in ("all", "one"):
+        return False
+    burn, steps, chains, samples = counts
+    whole = lambda mean: abs(mean * chains - round(mean * chains)) < 1e-6 * chains       # noqa: E731
+    first, every = used.get("warm_up"), used.get("all")
+    for w in (first, every):
+        if not (isinstance(w, dict) and type(w.get("tried")) is int and type(w.get("accepted")) in (int, float)
+                and 0 <= w["accepted"] <= w["tried"] and whole(w["accepted"])):       # a mean over the chains
+            return False
+    return bool(used.get("protocol") == PROTOCOL and used.get("per_sample") == SWAPS and steps * chains == samples
+                and first["tried"] == warm_up(burn, int(inst["n_sites"]), c["moves"]) > 0
+                and every["tried"] == first["tried"] + SWAPS * steps
+                and 0 <= every["accepted"] - first["accepted"] <= SWAPS * steps)
 
 
 def accelerated(card):
@@ -484,17 +876,45 @@ def speedup_problem(inst, c):
 
 def kernel_problem(inst, c):
     """The comparison with the packaged state must be on the card, complete and passed."""
+    from .heg_kernels import CHECK_ROWS, COMPARED, LOOSE, MAY_SPARE, SPARE, START_RTOL, TOL, own_digest
     k = c.get("heg_kernel")
     check = k.get("check") if isinstance(k, dict) else None
-    if (inst["model"] not in I.HEG_MODELS or (c.get("research") or {}).get("speedups") != "auto"
+    if (inst["model"] not in I.HEG_MODELS or not isinstance(c.get("research"), dict) or c["research"].get("speedups") != "auto"
             or not isinstance(check, dict) or not all(isinstance(k.get(x), str) and k[x] for x in ("name", "form", "sources_sha256"))):
         return "missing or malformed kernel record"
-    rows, worst = check.get("rows"), check.get("worst")
-    names = {"log_abs", "phase", "energy", "t_lap", "t_grad", "recorded_t_lap"}
+    if k["sources_sha256"] != own_digest(k["name"]):
+        return "a kernel with other sources than this version's"
+    rows, worst, share, spared = (check.get(k) for k in ("rows", "worst", "share_of_limit", "spared"))
+    from .molecule import KINETIC_PATHS_SAMPLES
+    names, n = set(COMPARED), c.get("n_samples")
     if (check.get("pass") is not True or not isinstance(rows, dict) or not isinstance(worst, dict)
             or set(rows) != names or set(worst) != names or not all(type(n) is int and n > 0 for n in rows.values())
-            or not all(finite_number(w) and w >= 0 for w in worst.values())):
+            or not all(finite_number(w) and w >= 0 for w in worst.values())
+            or check.get("problem") is not None or type(n) is not int or rows["scored_log_abs"] != n
+            or not rows["recorded_t_lap"] == rows["recorded_potential"] == min(n, KINETIC_PATHS_SAMPLES)):
         return "missing, incomplete or failed comparison with the packaged state"
+    # The numbers have to say the same as the verdict, with the limits of this version
+    if (check.get("tolerances") != TOL or check.get("loose") != LOOSE or check.get("start_rtol") != START_RTOL
+            or not isinstance(share, dict) or set(share) != names or not isinstance(spared, dict) or not set(spared) <= set(MAY_SPARE)
+            or not all(finite_number(s) and 0 <= s <= 1 for s in share.values())
+            or not all(type(m) is int and 0 < m <= rows[k] // SPARE and worst[k] > TOL["atol"] for k, m in spared.items())
+            or max(worst["log_abs"], worst["phase"]) > TOL["logpsi"]
+            or worst["scored_log_abs"] > (LOOSE if "scored_log_abs" in spared else TOL["logpsi"])):
+        return "comparison with the packaged state outside its limits"
+    fixed = [k for k in ("log_abs", "phase", "scored_log_abs") if k not in spared]
+    if any(abs(share[k] - worst[k] / TOL["logpsi"]) > 1e-9 for k in fixed) or any(
+            share[k] > worst[k] / TOL["atol"] * (1 + 1e-9) for k in names) or (        # no limit is below atol
+            share["scored_log_abs"] < worst["scored_log_abs"] / LOOSE * (1 - 1e-9)):   # nor this one above LOOSE
+        return "largest differences and their share of the limits don't fit together"
+    # log psi: all chains at the start and the rows of the repeat check. Energies: two at the start, or a hundred if one of them
+    # failed, and eight in the first block, which has no more rows to ask
+    chains, steps = c.get("n_chains"), c.get("n_steps")
+    if type(chains) is not int or type(steps) is not int or chains < 1 or steps < 1 or steps % CT.HEG["block"]:
+        return "missing chains or steps"
+    energies = {start + CHECK_ROWS["first"] for start in (CHECK_ROWS["start"], SPARE)}
+    if (rows["log_abs"] != rows["phase"] or rows["log_abs"] != chains + SC.repeat_rows(steps // CT.HEG["block"])
+            or rows["energy"] not in energies or not rows["energy"] == rows["t_lap"] == rows["t_grad"]):
+        return "another number of comparisons than a finished run makes"
     gates = c.get("physics_gates")
     if not isinstance(gates, list) or not any(isinstance(g, dict) and g.get("name") == "heg_kernel" and g.get("pass") is True
                                               for g in gates):
@@ -516,6 +936,12 @@ def audit_card(inst, c, tag, *, digest=None, kernels=False):
     meta = meta if isinstance(meta, dict) else {}
     require(c.get("instance_id") == inst["instance_id"] and meta.get("instance_sha256") == fingerprint(inst),
             "wrong or missing instance, settings or references")
+    require(c.get("hamiltonian_sha256") == hamiltonian_digest(inst), "wrong or missing Hamiltonian or units")
+    if c.get("kind") != "mps" and meta.get("state_file_sha256"):
+        params = c.get("parameter_hash")
+        require(isinstance(params, str) and bool(params.strip())
+                and c.get("state_hash") == state_identity(inst, meta, params),
+                "inconsistent state implementation, entry point or parameters")
     require(c.get("verifier") == VERSION and meta.get("verifier_sha256") == digest,
             "different or missing verifier version or source")
     require(bool(meta.get("dependencies")), "missing dependency versions")
@@ -526,26 +952,51 @@ def audit_card(inst, c, tag, *, digest=None, kernels=False):
                 and type(used) is int and used > 0 and (count == "auto" or used == count),
                 "invalid or missing HEG worker count")
     if "orbitals_sha256" in meta or ("orbitals" in c and c.get("kind") != "mps"):
-        from .chem import MAX_ORBITALS, is_chem
+        from .chem import MAX_ORBITALS, is_chem, n_orbitals
         frame = c.get("orbitals")
         require(is_chem(inst) and c.get("kind") != "mps" and isinstance(frame, dict)
-                and isinstance(meta.get("orbitals_sha256"), str) and len(meta["orbitals_sha256"]) == 64
+                and isinstance(meta.get("orbitals_sha256"), str) and re.fullmatch("[0-9a-f]{64}", meta["orbitals_sha256"]) is not None
                 and frame.get("sha256") == meta["orbitals_sha256"]
-                and type(frame.get("n")) is int and 0 < frame["n"] <= MAX_ORBITALS, "missing or inconsistent orbital file")
-    if "heg_crowding" in meta:
+                and type(frame.get("n")) is int and 0 < frame["n"] <= min(MAX_ORBITALS, n_orbitals(inst)), "missing or inconsistent orbital file")
+    gas = inst["model"] in I.HEG_MODELS and c.get("kind") != "mps"
+    if gas or "heg_crowding" in meta:
         from . import heg_crowding as HC
         result = c.get("heg_crowding")
         gates = c.get("physics_gates")
         reports = [g for g in gates if isinstance(g, dict) and g.get("name") == "crowded_starts"] if isinstance(gates, list) else []
         verdict = result.get("verdict") if isinstance(result, dict) else None
         status = "pass" if verdict == HC.CLEAR else "warn"
-        require(inst["model"] in I.HEG_MODELS and type(meta["heg_crowding"]) is bool
+        require(gas and type(meta.get("heg_crowding")) is bool
                 and verdict in (HC.CLEAR, HC.BORDERLINE, HC.NOT_RUN)
                 and (meta["heg_crowding"] or verdict == HC.NOT_RUN)
                 and len(reports) == 1 and reports[0].get("verdict") == verdict
                 and reports[0].get("status") == status and reports[0].get("pass") is True,
                 "missing or inconsistent crowded-start evidence")
+    from . import chem_sampled
+    problem = chem_sampled.evidence_problem(inst, c, meta)
+    require(problem is None, problem)
+
+    if gas or "heg_spin_order" in meta:
+        from . import heg_spins as HS
+        result, gates = c.get("heg_spin_order"), c.get("physics_gates")
+        reports = [g for g in gates if isinstance(g, dict) and g.get("name") == "spin_order"] if isinstance(gates, list) else []
+        verdict = result.get("verdict") if isinstance(result, dict) else None
+        polarized = 0 in (inst["params"].get("N_up"), inst["params"].get("N_dn"))
+        require(gas and meta.get("heg_spin_order") is True
+                and verdict in ((HS.ONE_SPIN,) if polarized else (HS.SETTLED, HS.BORDERLINE, HS.UNDECIDED))
+                and len(reports) == 1 and reports[0].get("verdict") == verdict and reports[0].get("pass") is True
+                and reports[0].get("status") == ("pass" if verdict in (HS.SETTLED, HS.ONE_SPIN) else "warn")
+                and HS.record_problem(result, inst["n_sites"], inst["params"].get("N_up", 0), c.get("n_chains")) is None,
+                "missing or inconsistent spin-order evidence")
+    if gas or "heg_spin_swaps" in meta or "spin_swaps" in c:
+        both = gas and 0 not in (inst["params"].get("N_up"), inst["params"].get("N_dn"))
+        planned = meta.get("heg_spin_swaps")                    # --plain switches them off with the compiled code
+        ok = type(planned) is bool and planned == (meta.get("speedups") == "auto") and ("spin_swaps" in c) == (both and planned) and (
+            "spin_swaps" not in c or spin_swaps_add_up(inst, c))
+        require(ok, "spin exchanges outside the plan or without a record")
     problem = speedup_problem(inst, c)
+    require(problem is None, problem)
+    problem = shared_derivatives_problem(inst, c)
     require(problem is None, problem)
     groups = c.get("kernel_checks")
     if "spin_host_dedup" in meta or "spin_host_work" in c:
@@ -566,9 +1017,11 @@ def audit_card(inst, c, tag, *, digest=None, kernels=False):
                     and w.get("evaluated") == w.get("requested"), "invalid record of the return to ordinary host calls")
     compact_checks = isinstance(groups, list) and any(
         isinstance(g, dict) and "control_check" in g for g in groups)
-    if "spin_compact" in meta or "compact_work" in c or compact_checks:
-        require(SC.is_spin(inst) and c.get("kind") != "mps" and meta.get("spin_compact") is True,
-                "invalid compact spin protocol")
+    tj_compact = inst["model"] == "tJ" and meta.get("plain") is False and c.get("kind") != "mps"
+    if tj_compact or "spin_compact" in meta or "compact_work" in c or "compact_fallback" in c or compact_checks:
+        require((tj_compact and "spin_compact" not in meta) or
+                (SC.is_spin(inst) and c.get("kind") != "mps" and meta.get("spin_compact") is True),
+                "invalid compact estimator protocol")
         if c.get("variant") == "first":
             require("compact_work" not in c and not compact_checks, "first sampler must keep its original estimator")
         elif "compact_fallback" in c:
@@ -579,16 +1032,17 @@ def audit_card(inst, c, tag, *, digest=None, kernels=False):
             require(isinstance(w, dict) and all(type(w.get(k)) is int for k in
                     ("samples", "connections", "padding_skipped", "model_rows"))
                     and w["samples"] == c.get("n_samples") and w["connections"] >= w["samples"]
-                    and 0 <= w["padding_skipped"] <= w["connections"]
-                    and w["model_rows"] >= w["samples"] + w["connections"] - w["padding_skipped"],
-                    "missing or invalid compact spin counts")
+                    and (not tj_compact or (type(w.get("diagonal_reused")) is int and w["diagonal_reused"] == w["samples"]))
+                    and 0 <= w["padding_skipped"] <= w["connections"] - (w["samples"] if tj_compact else 0)
+                    and w["model_rows"] >= (0 if tj_compact else w["samples"]) + w["connections"] - w["padding_skipped"],
+                    "missing or invalid compact estimator counts")
             for i, check in enumerate(groups if isinstance(groups, list) else []):
                 ctrl = check.get("control_check") if isinstance(check, dict) else None
                 n = SC.KERNEL_CHECK["n" if i == 0 else "n_block"]
                 require(isinstance(ctrl, dict) and ctrl.get("pass") is True and ctrl.get("n") == n
                         and check.get("n") == n and finite_number(ctrl.get("max_rel"))
                         and 0 <= ctrl["max_rel"] <= SC.KERNEL_CHECK["rtol"],
-                        "missing or failed compact spin control check")
+                        "missing or failed compact control check")
     if "spin_guide_sha256" in meta or "guided_burn" in c:
         require(valid_guide_report(inst, c, meta), "missing, inconsistent or failed guided burn evidence")
     require(valid_hybrid(inst, c, meta), "missing, inconsistent or failed hybrid PT evidence")
@@ -602,12 +1056,15 @@ def audit_card(inst, c, tag, *, digest=None, kernels=False):
     require(type(c.get("seed")) is int and 0 <= c["seed"] < 2**32, "missing or invalid seed")
     require(c.get("qualified") is True and c.get("status") in ("pass", "warn"), "unqualified score")
     kernels = kernels and accelerated(c)
+    problem = gaussian_problem(inst, c)
+    require(problem is None, problem)
     require(c.get("full_budget") is True and full_budget(inst, c)
             and c.get("evidence") == ("accelerated" if kernels else "research"),
             "full budget not established")
     if c.get("kind") == "mps":
+        require(mpo_gauge(inst, c), "missing or inconsistent MPS QR gauge or sampling cross-check")
         require(c.get("state_hash") == meta.get("checkpoint_sha256"), "MPS checksum mismatch")
-        if inst["model"] in ("Hchain", "Hsheet"):
+        if inst["model"] in I.MOLECULE_MODELS:
             from .chem import MAX_ORBITALS, is_chem
             frame = c.get("orbitals")
             gates = c.get("gates")
@@ -624,7 +1081,8 @@ def audit_card(inst, c, tag, *, digest=None, kernels=False):
                     "impurity Hamiltonian checksum mismatch")
             require(meta.get("impurity_mps") == "endpoint-v1", "missing impurity protocol")
             require(meta.get("variance") in ("auto", "yes", "no"), "missing variance setting")
-            require(impurity_cross_check(c), "missing or invalid impurity sampling cross-check")
+        if needs_cross_check(inst):
+            require(sampling_cross_check(c), "missing or invalid sampling cross-check")
     else:
         require(bool(meta.get("state_file_sha256")), "state source missing")
         require(c.get("variant") in ("first", "second"), "unknown sampler")
@@ -639,6 +1097,10 @@ def audit_card(inst, c, tag, *, digest=None, kernels=False):
                     "accelerated HEG card, keep separate from standard pairs")
         require(c.get("n_chains") in standard_chains(inst, c.get("variant")) and meta.get("spin_chains") is None,
                 "diagnostic or nonstandard chain count")
+        # Cards from before the field carry another source digest, which is refused above.
+        want = (1 if meta.get("plain") else SC.SECOND_SWEEPS) if SC.is_spin(inst) and c.get("variant") == "second" else None
+        require(type(c.get("sweeps_per_sample")) is type(want) and c.get("sweeps_per_sample") == want,
+                "missing or nonstandard spacing of the second sampler's samples")
         require(type(c.get("n_burn")) is int and c["n_burn"] >= burn_floor(inst, c.get("variant")),
                 "missing or short burn-in")
         require(all(type(c.get(k)) is int and c[k] > 0 for k in ("n_chains", "n_steps"))

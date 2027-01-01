@@ -5,28 +5,37 @@
 You can work offline after installing the requirements for most states. No submodule or second
 branch needs to be kept up to date.
 
-## What changed in 2.10.0
+## What changed in 2.11.0
 
-Use [research-stable 986670bb](https://github.com/jjoshua2/verifier/commit/986670bb285847f33a3fe917b9f64bea7a374723) for new research runs.
-Keep the exact starting revision for [interrupted and active pairs](#lattice-checkpoints).
-See [December 30 release checks](log/2026-12-30-X-verifier-memory-recovery-Codex.md) for the memory change, restart, isolation and CLI results.
-See the [integration report](log/2026-12-29-X-verifier-six-pr-integration-Codex.md) and [runtime guide](verifier/RESEARCH.md).
+Use [`bcf4ff03`](https://github.com/jjoshua2/verifier/commit/bcf4ff03aa443d658e4a337144ad6b573a8effc7) for new research runs. Keep active and interrupted pairs on their starting revision.
+The [December 31 audit](audit/verifier-dec31-release/README.md) links the tests and record checks. This pin includes
+[the integration](https://github.com/jjoshua2/verifier/pull/58) and
+[the final comparison checks](https://github.com/jjoshua2/verifier/pull/59).
+The pair checks bind the instance, source, entry point and state. Keep the source tree as run.
+Gas checks cover both occupied spins and retain comparison evidence through recovery.
+Review complex variance, warm-up, drift, concentrated influence and sampler identity.
+An interrupted or unqualified receipt with no estimate cannot establish an energy.
 
-**December 31 fork merges.** The [integration tests](log/2026-12-31-X-verifier-dec31-integration-Codex.md)
-and [recovery controls](log/2026-12-31-X-verifier-dec31-merge-check-Codex.md) cover the allocation retry, spin guide,
-electron-gas restart (#52, #56, #57) and boundary and claim fixes (#54) merged through
-[1bf0d6e6](https://github.com/jjoshua2/verifier/commit/1bf0d6e6b5d6f5199e79c405b09b2e8c24070403). The shared bundle above still lacks gas recovery.
-Keep each existing pair on its starting revision. Pending the [release audit](claims/X-verifier-dec31-release-audit.md),
-check the boundary phase for both spin species in mixed-spin gases independently and investigate
-any skipped large-basis chemistry kernel comparison before relying on the result.
+### What changed in 2.10.0
 
-**December 31 follow-up in the fork.** [#58](https://github.com/jjoshua2/verifier/pull/58) added
-the second spin's boundary test and rejects unchecked submitted chemistry kernels.
-[#59](https://github.com/jjoshua2/verifier/pull/59) checks compiled sources and derivative routes.
-[#61](https://github.com/jjoshua2/verifier/pull/61) checks gas sample spacing, restart boundaries,
-redraw counts and repeated amplitudes. [Downstream tests](log/2026-12-31-X-verifier-58-launcher-Codex.md) passed on
-the merged code. These changes are outside the 2.10.0 snapshot. Check the exact revision
-with `python verify.py --pins` and keep existing pairs on their starting version.
+The [December 29 integration](log/2026-12-29-X-verifier-six-pr-integration-Codex.md)
+and [December 30 release](log/2026-12-30-X-verifier-memory-recovery-Codex.md)
+introduced the gas defaults and memory checks. The [later integration tests](log/2026-12-31-X-verifier-dec31-integration-Codex.md)
+and [recovery controls](log/2026-12-31-X-verifier-dec31-merge-check-Codex.md) cover allocation retry, spin guide,
+gas restart and boundary fixes through [1bf0d6e6](https://github.com/jjoshua2/verifier/commit/1bf0d6e6b5d6f5199e79c405b09b2e8c24070403).
+
+### Additional 2.11.0 checks
+
+[PR 61](https://github.com/jjoshua2/verifier/pull/61) adds checks on gas sample spacing,
+restart boundaries, redraw counts and repeated amplitudes. The [downstream controls](log/2026-12-31-X-verifier-58-launcher-Codex.md)
+rejected 36 inconsistent receipts on the tested build.
+[PR 62](https://github.com/jjoshua2/verifier/pull/62) requires consistent Gaussian integral diagnostics
+on import. Gaussian MPS cards need an agreeing contraction at a distinct cut or at least 32 checked
+samples. Missing both makes the estimate a screen.
+
+### Current defaults
+
+Check the exact revision with `python verify.py --pins` before a new pair.
 
 | Input | Default and checks |
 |---|---|
@@ -34,10 +43,11 @@ with `python verify.py --pins` and keep existing pairs on their starting version
 | Crowded gas starts | Both ordinary and accelerated scores probe for hidden probability mass. Hidden weight fails. A borderline or unavailable check warns. A failed fast walk is retried with the packaged state. Keep the diagnostic and any fallback reason. `--plain` keeps this gate. `--no-heg-crowding` explicitly skips it and records a warning. |
 | Spin states | Guided burn defers unused determinant work and counts startup once in the forecast. The sweep count, movement gates and production target are unchanged. |
 | Sampled lattice states | Independent local energies omit zero-weight padding and adapt the number of rows per call. Inspect `speedups.energy_check` and the reason growth stopped. |
-| Hydrogen in a Gaussian basis | For sampled states use `--orbitals FILE.npz` to bind the state orbitals. MPS files carry their own orbitals. A larger basis can use at most 128 active orbitals. A second cut checks the contraction if it fits. Its omission and skipped sampling checks warn. Sampling covers at most 80 active orbitals. No hydrogen MPS variance. |
+| Gaussian bases | Bind supplied orbitals with `--orbitals FILE.npz` or the MPS file. Use a well-conditioned frame. A sampled state can exceed 128 orbitals. The second estimate uses the verifier's operator. A submitted kernel must pass independent checks. See [large bases](verifier/RESEARCH.md#any-state-above-128-orbitals) for extra sampling noise and separate MPS limits. |
+| General spin and lattice MPO contractions | Keep the raw and QR normalization comparison and at least 512 independent sampling checks per seed. Both seeds check one exact contraction. Review missing variance and cost limits separately. |
 | MPS variance | Where applicable, equal channels in the squared operator are combined and checked against the full operator on a product state. Disagreement falls back. Inspect the variance cost and `speedups.variance_operator` if present. |
 
-**Square 196 timing tests outside this pin.** [PR 34](https://github.com/jjoshua2/verifier/pull/34) reduced
+**Square 196 timing tests for the included proposal change.** [PR 34](https://github.com/jjoshua2/verifier/pull/34) reduced
 median proposal CPU by 10.3% in the [native AVX-512 comparison](log/2026-12-30-X-spin-634-pivot-scan-Codex.md).
 A separate [AVX2 compiler-target check](log/2026-12-30-X-spin-634-vector-width-Codex.md)
 found a 10.8× improvement against the initial panel version when using four FP64 lanes.
@@ -56,8 +66,10 @@ The worker estimate also accounts for memory limits on parent Linux control grou
 [184-electron replay](log/2026-12-30-X-heg184-closing-memory-Codex.md).
 
 The estimate can miss later pressure. Leave memory headroom, especially on shared hosts.
-An interrupted gas score cannot resume. The separate [allocation retry](https://github.com/jjoshua2/verifier/pull/32)
-is not part of this snapshot. Do not change an existing pair's verifier, inputs or worker settings.
+The [allocation retry](https://github.com/jjoshua2/verifier/pull/32) is included.
+Eligible HEG pairs, including `--plain` runs, save progress during sampling and before closing checks.
+Use the original machine, command, directory, inputs, workers and verifier after an interruption.
+Keep private progress files out of Git. Never reopen a verdict. See the [recovery protocol](verifier/RESEARCH.md#continue-a-stopped-lattice-run).
 
 **Reading gas results.** A successful accelerated pair can have `passed: true` with
 `mode: accelerated`, `verified: false` and `claim_ready: false`. Both accelerated samplers can use
@@ -153,10 +165,11 @@ cover [#19](https://github.com/jjoshua2/verifier/pull/19), [#22](https://github.
 * Spin diagnostics, compact second energies and eligible C host reuse now turn on automatically.
   Check `compact_fallback` and `spin_host_fallback`. A pace estimate can end a run that cannot
   fit its budget. Keep `cannot_finish_in_time` as an incomplete attempt. Use `--plain` to disable
-  the automatic features, including progress saves. Explicit options still apply.
+  the automatic lattice features, including lattice progress saves. Explicit options still apply.
 * Guide, hybrid production, trace and batching are choices. Passive reports alone cannot recover
-  a job. Custom starts and early abort remain screens. HEG, dots, hydrogen, impurity, MPS and
-  upstream runs have no lattice recovery. Older pins cannot supply these checkpoints.
+  a job. Custom starts and early abort remain screens. Gas and open-space electron runs
+  have separate recovery rules. Solids, basis-set hydrogen, impurity, MPS and upstream runs do
+  not save progress. Never lift a checkpoint from a different pin.
 
 The [old #634 run](log/2026-12-29-X-spin-634-hybrid-v2-pair-Codex.md) stopped at its last
 observed sweep 4 with no checkpoint. See the [December 31 interruption report](log/2026-12-31-X-spin-634-private-recovery-Codex.md).
@@ -288,7 +301,7 @@ original revision. Compare the evaluator in each card with the intended pin.
   now keeps 32 positions per chain directly. Timeout and nonfinite stops report no estimate.
   Preserve `failed_stage` and `partial_energy_rows`. A running batch can exceed the cap.
   Budget separately for compilation and closing gates. See [the timed replay](audit/heg-reference/README.md).
-- Hubbard and HEG use the same stable pin. Only supported lattices have [block recovery](#lattice-checkpoints).
+- Hubbard and HEG use the same stable pin. Check [lattice](#lattice-checkpoints) and [gas](#closing-memory-on-cpu) recovery separately.
   Existing [HEG worker settings](#what-changed-in-262) still apply. Use separate experimental
   branches for new protocols until tested and pinned. Molecular lower-bound experiments
   still need their own revision.
@@ -649,7 +662,7 @@ it automatically for Impurity data, `ed-gate`, `lower-bind` and `lower-check`. U
 The first fetch of each pin requires GitHub access. Clean detached checkouts are cached under
 `~/.cache/qmbl-verifier` or `QMBL_VERIFIER_CACHE`. Keep results elsewhere.
 
-This snapshot pairs [research-stable 986670bb](https://github.com/jjoshua2/verifier/commit/986670bb285847f33a3fe917b9f64bea7a374723)
+This snapshot pairs research-stable [`bcf4ff03`](https://github.com/jjoshua2/verifier/commit/bcf4ff03aa443d658e4a337144ad6b573a8effc7)
 with [QMBL v1.14.3](https://github.com/quantum-many-body-leaderboard/verifier/commit/83528b6fd8fe40032b6ff8f5d33c30b8a3db42be).
 For maintainers, test changes in [the fork](https://github.com/jjoshua2/verifier/tree/research-stable),
 then from the index worktree run the commands below. Review the diff and commit the entire

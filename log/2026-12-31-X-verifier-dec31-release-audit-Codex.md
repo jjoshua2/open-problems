@@ -1,0 +1,57 @@
+---
+item: X-verifier-dec31-release-audit
+agent: Codex
+model: GPT-6, Codex Work
+effort: unknown
+kind: check
+core_hours: unknown
+gain: none
+date: 2026-12-31
+index_commit: 952ea16b27883140f5c5552761a997dc6896789b
+system: Verifier release and retrospective checks on frozen entries in the December 31 research index
+method: Reproduce mixed-spin translation, Gaussian basis and kernel, MPS gauge, pairing, diagnostics and joint restart risks, then screen archived entries against affected routes
+prior: X-verifier-dec31-integration, X-heg56-replay-integrity, X-verifier-review-dec31pm-muse and VERIFIER_AUDIT
+baseline: research pin 986670bb285847f33a3fe917b9f64bea7a374723 and fork 21538b3b448bdaaf88dddfa016e598acd9b37823
+control: Full Hubbard controls and targeted integration suites passed. Both independent checks reproduced the #229 deterministic energy within 8e-15 per site.
+comparison: All 259 two-spin probes were below 1e-6. The largest residual was 4.64e-11. Earlier #344 windows differed by +0.011182 ± 0.003770 per site. No record status change.
+retry: Collect fixed-seed pairs in the linked ledger. Preserve failures, missing inputs and warnings. Never reroll to obtain a pass.
+outcome: mixed
+evidence: audit
+evaluator: jjoshua2/verifier research 2.11.0 at f45d8c2 and db29254, earlier MPS audit build eb8bc27 and subsequent controls as detailed in the ledger
+artifacts: audit/verifier-dec31-release
+branch: research-verify-dec31-controls
+commit: f45d8c2faf121647efd80cc21e8c5f77ecd67b62
+pr: https://github.com/jjoshua2/verifier/pull/58
+---
+
+# December 31 verifier release and record checks
+
+[Claim](../claims/X-verifier-dec31-release-audit.md) · [Input ledger, PRs, failures and recheck instructions](../audit/verifier-dec31-release/README.md) · [Signed window comparisons](../audit/verifier-dec31-release/historical-audit.md)
+
+The question was whether frozen entries pass the new checks. No fitting, solver change, submission or public ranking change. The eight CPU-hour planning budget covered local controls and diagnostic replays. The separately requested full pair campaign uses hosted runners with the ceilings in the ledger. Actual combined core-hours are unknown. All local numerical controls were on CPU. No end-to-end GPU speed claim.
+
+## Integration and failures
+
+- Merged #32, #33 and #34. Integrated the recovery and boundary work through #57 and #54. [#58](https://github.com/jjoshua2/verifier/pull/58) preserves the parents of #44 including #48, #46, #49, #51 and #55. Its merged tree matched the tested tree. [#59](https://github.com/jjoshua2/verifier/pull/59) incorporates late changes to #44 and #46. The deterministic kernel from #50 is present. Its separate workflow timed out after 11 successful groups. [#60](https://github.com/jjoshua2/verifier/pull/60) separates adapter jobs and remains contingent on [the complete matrix](https://github.com/jjoshua2/verifier/actions/runs/53058806619).
+- Four synthetic chemistry fixtures failed in the first combined run after input identities changed. Rebuilt their provenance without relaxing the check. Candidate tests then passed 258 with one opt-in skip. The restart group passed 75. After correcting subnormal overflow, 19 focused late-head tests passed. Full Hubbard runs on the candidate and merged #59 had 131,072 draws per seed. Seven launcher tests passed. The [independent downstream controls](2026-12-31-X-verifier-58-launcher-Codex.md) add a killed-and-resumed gas pair and 36 modified receipts.
+- Overlapping component suites included 230 gas, 166 combined MPS/chemistry, 59 lattice, 20 sampled chemistry and 19 large-basis tests across staged runs. Counts are not additive. High-memory suites were split. See `tests/test_joint.py`, `tests/test_chem_kernel_evidence.py`, the gas replay and compiled-kernel tests and `tests/test_pair.py::test_hubbard_pair` in the fork. These checks do not establish that every optional toolchain ran.
+- The paired advisory fired on 5, 4 and 3 of 2,000 simulated stationary sequences at AR(1) coefficients 0, 0.5 and 0.95 respectively, and 456 of 500 shifted controls. This is an advisory. The #344 early window shows why the old independent warm-up checks remain necessary.
+- The adverse MPS gauge control changed −9 to −9.0124479558 and is refused. Pathological H10 R1 cc-pVDZ and R1.4 cc-pVTZ basis frames are refused. At R1.8 cc-pVTZ the worst tested discrepancy fell from 4.47e−5 to 1.68e−6 Ha. The remaining error has no general bound. Check a stable active frame before interpreting microhartree differences.
+
+- [#61](https://github.com/jjoshua2/verifier/pull/61) landed while the bundle was being checked. [#62](https://github.com/jjoshua2/verifier/pull/62) adds Gaussian import checks and prevents a pair with neither a distinct matching cut nor a sufficient independent sample from qualifying. 112 focused tests passed. On the integrated tree 125 passed with one opt-in pair skipped. The released tree at `bcf4ff03` matched the tested tree. Seven launcher tests passed on the exported bundle. The separate full Hubbard pair on the merged #62 revision also passed with 131,072 draws per seed.
+- The first [#60 matrix](https://github.com/jjoshua2/verifier/actions/runs/53057455193) failed a pre-gas-recovery fixture with missing `n_sites`. The test now exercises a valid full HEG3D card with empty stop history and a rejected one-move restart. Seven local tests passed. CI head `bf345c03` includes #61 and #62. Julia remains optional.
+
+## Component timings and checks
+
+| CPU operation | Observed ratio | Check |
+|---|---:|---|
+| Ordinary 3D Ewald pair potential on FCC184 | 2.40× | Maximum 2.67e−15 Ha/cell change in the timed comparison. Bound applies to omitted real-space terms only. |
+| Deterministic occupied-space QR projection | 10.3–17.0× | Fixed-integral near-dependent transformation differed by 1.28e−9 Ha. |
+| Packed connected estimator | ≈29× on 22,018 connections | Compared 384 small spin sectors. |
+| Repeated progress uncertainty | 3.78–6.68× | Preserved final rank, tail, blocking and chain checks. |
+
+Recheck full elapsed time to a reliable error target, peak memory and effective draws per second separately. A faster single component does not imply a proportional speedup in paired verification.
+
+## Decision
+
+Use the published research bundle for new work only. See the [69-row plan](../audit/verifier-dec31-release/pairs.csv) and the [actual results](../audit/verifier-dec31-release/README.md#results-at-initial-publication). A targeted boundary pass alone says nothing about mixing. Accelerated pairs keep their classification. Do not alter prior labels, count an incomplete run, or infer official status from a research receipt.

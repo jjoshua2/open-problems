@@ -1,0 +1,209 @@
+{
+ "instance_id": "tJ/rectangular-4x8_32_O_h4_J0.4",
+ "kind": "mps",
+ "deterministic": true,
+ "seed": 20270335,
+ "state": "state.h5",
+ "state_hash": "1951f49225099749c45b4048350f525ae8d3bad842c061fbb8522f2a610b3cb2",
+ "chi_max": 3212,
+ "bond_dims": [
+  1,
+  3,
+  9,
+  27,
+  81,
+  242,
+  716,
+  2004,
+  3212,
+  3158,
+  3090,
+  3058,
+  3028,
+  3029,
+  3014,
+  3015,
+  3020,
+  3017,
+  3008,
+  3030,
+  3027,
+  3063,
+  3093,
+  3157,
+  3212,
+  2004,
+  716,
+  242,
+  81,
+  27,
+  9,
+  3,
+  1
+ ],
+ "dtype": "float64",
+ "site_order": [
+  0,
+  8,
+  16,
+  24,
+  25,
+  17,
+  9,
+  1,
+  2,
+  10,
+  18,
+  26,
+  27,
+  19,
+  11,
+  3,
+  4,
+  12,
+  20,
+  28,
+  29,
+  21,
+  13,
+  5,
+  6,
+  14,
+  22,
+  30,
+  31,
+  23,
+  15,
+  7
+ ],
+ "local_basis": "electron",
+ "producer": "block2 SU(2) DMRG, CG-expanded",
+ "cost": {
+  "tflop_energy": 1.095352630358,
+  "tflop_variance": 13.081156568986,
+  "gb_energy": 0.85600612,
+  "gb_variance": 8.188738744,
+  "gb_mps": 5.323563232,
+  "chi_max": 3212,
+  "mpo_D_max": 34,
+  "scaling": "flop ~ 4 N chi^3 d D (<H>), 4 N chi^3 d D^2 (<H^2>); memory ~ 2 chi^2 D (<H>), 2 chi^2 D^2 (<H^2>)",
+  "tflop_dense": 548.226878363856,
+  "gb_dense": 8.58509568,
+  "charges": [
+   "N_up",
+   "N_dn"
+  ],
+  "variance_operator": "468 of 1156 channels",
+  "tflop_variance_dense": 18848.94887752792,
+  "gb_variance_dense": 193.547567616
+ },
+ "mpo": "tJ/rectangular-4x8_32_O_h4_J0.4: 104 pair terms, 0 on-site terms, max D 34",
+ "contraction_wall_s": 9.763569570000072,
+ "log_norm": 5.329070518200751e-15,
+ "sector_deviation": 1.1616922030628004e-16,
+ "stated_energy_total": -18.95331386658087,
+ "sampling": {
+  "n_samples": 512,
+  "seed": 20270335,
+  "mean_total": -18.95632987373707,
+  "stderr_total": 0.003838702171891244,
+  "qr_log_norm_squared": 5.77315972805081e-15,
+  "imag_mean": 0.0,
+  "imag_stderr": 0.0,
+  "sample_variance_total": 0.00754464479461507,
+  "z": -0.785684072675953,
+  "imag_max": 0.0,
+  "wall_s": 8.020406766000178
+ },
+ "speedups": {
+  "variance_operator": {
+   "used": true,
+   "channels": "468 of 1156 channels"
+  }
+ },
+ "variance_total": 0.0063150163809950755,
+ "variance_wall_s": 126.73484141099993,
+ "v_score": null,
+ "einf": null,
+ "dof": 28,
+ "gates": [
+  {
+   "name": "format",
+   "status": "pass",
+   "detail": "32 sites, electron, chi_max 3212, float64"
+  },
+  {
+   "name": "size",
+   "status": "pass",
+   "detail": "0.856 GB, 1.1 Tflop"
+  },
+  {
+   "name": "real",
+   "status": "pass",
+   "detail": "Im <H>/<psi|psi> = 0.00e+00"
+  },
+  {
+   "name": "sector",
+   "status": "pass",
+   "detail": "<(N_up - n_up)^2> + <(N_dn - n_dn)^2> + <(number of doubly occupied sites)^2> = 1.16e-16 (limit 1e-08; the instance's sector is {'n_up': 14, 'n_dn': 14, 'nn': 0.0})"
+  },
+  {
+   "name": "stated energy",
+   "status": "pass",
+   "detail": "verifier -18.953313866581, file -18.953313866581, relative difference 1.87e-16 (limit 1e-08); "
+  },
+  {
+   "name": "gauge",
+   "status": "pass",
+   "detail": "absolute log squared-norm disagreement with independent QR 4.44e-16 (limit 1e-8)"
+  },
+  {
+   "name": "sampling",
+   "status": "pass",
+   "detail": "512 perfect samples, NetKet local energies: -18.95632987 +- 0.0038 vs exact -18.95331387, z -0.79 (limit 4.0), imaginary mean +0 (limit 1.9e-09)"
+  },
+  {
+   "name": "variance",
+   "status": "pass",
+   "detail": "<H^2> - <H>^2 = 6.315016e-03"
+  }
+ ],
+ "status": "pass",
+ "qualified": true,
+ "energy_total": -18.953313866580867,
+ "sigma_total": 0.0,
+ "energy_per_site": -0.5922910583306521,
+ "sigma_per_site": 0.0,
+ "method": "exact MPS contraction",
+ "wall_s": 169.84018498399996,
+ "n_samples": 512,
+ "record": {
+  "energy_total": -18.9486033312,
+  "energy_per_site": -0.5921438541,
+  "method": "DMRG",
+  "bound_type": "variational"
+ },
+ "margin_per_site": 0.0001472042306520649,
+ "hamiltonian_sha256": "81d3e0e60be848801f49e339d51e3b23c11adef4cc6300748aed0c5097db249b",
+ "verifier": "research 2.10.0 (based on QMBL v1.14.3)",
+ "research": {
+  "instance_sha256": "f12172851be21a74cb5941e7cef888f2b0cfaa93a4f8f12928312e0abd4c92bb",
+  "verifier_sha256": "297b9bf78fdc139ad5cb40b0227d54ef021bf3764dece1c1c171022a3b745797",
+  "verifier_commit": "eb8bc27f34ef458c479f827a213d467dfac4f747",
+  "dependencies": {
+   "python": "3.13.18",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "netket": "3.23.0",
+   "jax": "0.8.3",
+   "jaxlib": "0.8.3",
+   "flax": "0.12.6",
+   "h5py": "3.16.0"
+  },
+  "plain": false,
+  "checkpoint_sha256": "1951f49225099749c45b4048350f525ae8d3bad842c061fbb8522f2a610b3cb2"
+ },
+ "full_budget": true,
+ "evidence": "research",
+ "__METRIC__": -0.5922910583306521
+}

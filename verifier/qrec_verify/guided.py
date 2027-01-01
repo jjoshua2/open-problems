@@ -33,7 +33,7 @@ def load_engine():
 
 def propose(engine, edges, f, x, beta, seeds, mode=0):
     batch, n = x.shape
-    if (mode not in (-1, 0, 1) or n not in (8, 16, 64, 96, 196) or f.shape != (n, n) or edges.ndim != 2 or edges.shape[1] != 2
+    if (mode not in (-1, 0, 1) or n not in (8, 16, 64, 96, 108, 196) or f.shape != (n, n) or edges.ndim != 2 or edges.shape[1] != 2
             or beta.shape != (batch,) or seeds.shape != (batch,) or batch > 1000000):
         raise ValueError("inconsistent proposal dimensions")
     y = np.empty((batch, n), np.int8)
@@ -104,11 +104,19 @@ class GuidedBurn:
                            max_drift=0., max_final_error=0., reference_paths=0,
                            repeat_max=0., replicas=r, sites=self.n, ordinary_extra=0)
 
-    def target(self, x):
+    def target(self, x, *, proposal=False):
         lp = np.asarray(self.vs.log_value(x))
-        if lp.shape != (len(x),) or not np.isfinite(lp).all():
+        # Only a proposed node may have zero weight. Keep the RNG stream and
+        # the usual Hastings test, including a uniform draw for rejected nodes.
+        nodes = np.isneginf(lp.real) if proposal else False
+        if (lp.shape != (len(x),) or not np.isfinite(lp.imag).all()
+                or not (np.isfinite(lp.real) | nodes).all()):
             raise ValueError("invalid full-state log amplitude during guided exchange")
-        return 2. * lp.real
+        with np.errstate(over="ignore"):
+            target = 2. * lp.real
+        if not (np.isfinite(target) | nodes).all():
+            raise ValueError("invalid full-state log probability during guided exchange")
+        return target
 
     def _moves(self, x, lp, b, moves, changes, w):
         """Corrected determinant path and direct exchange at fixed temperatures."""
@@ -136,9 +144,9 @@ class GuidedBurn:
             else:
                 w["direct_attempts"] += k
                 correction = stats[:, 0]  # log(active_start / active_end)
-            new_lp = self.target(y)
+            new_lp = self.target(y, proposal=True)
             ratio = b * (new_lp - lp) + correction
-            if not np.isfinite(ratio).all():
+            if not np.isfinite(lp).all() or not (np.isfinite(ratio) | (np.isneginf(ratio) & np.isneginf(new_lp))).all():
                 raise ValueError("invalid Metropolis ratio")
             take = np.log1p(-self.rng.random(k)) < ratio
             moved = take & np.any(x != y, axis=1)
