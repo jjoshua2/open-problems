@@ -1,0 +1,85 @@
+{
+ "entry": "submissions/Hubbard/square_64_P_25_4/2026-12-20_scidis_exchange-backflow",
+ "instance_id": "Hubbard/square_64_P_25_4",
+ "system": "Closed-shell backflow with spin exchange",
+ "team": "scidis",
+ "ai_involvement": "human+ai",
+ "ai_model": "Gemini 4 Neon, GPT-6.3 Astra",
+ "harness": "Codex CLI",
+ "energy_per_site": -1.1315206098273014,
+ "sigma_per_site": 0.00001251228217540291,
+ "remeasured": {
+  "energy_per_site": -1.1315256716743713,
+  "sigma_per_site": 0.000011929309512268116,
+  "agreement_sigmas": 0.293
+ },
+ "measured": "2026-12-28",
+ "verifier": "op-verify 1 (qrec_verify v1.14.1)",
+ "target_at_measurement": {
+  "energy_per_site": -1.13048,
+  "sigma_per_site": 0.00008,
+  "method": "VAFQMC",
+  "reference": "Levy, Morales & Zhang, Automatic Order Detection and Restoration Through Systematically Improvable Variational Wave Functions, Phys. Rev. Research 6, 013237 (2024), arXiv:2308.08594"
+ },
+ "gap_at_measurement": -0.0009205026425071432,
+ "new_record_at_measurement": true,
+ "verified": true,
+ "flags": [],
+ "measurements": [
+  {
+   "seed": 1429609851,
+   "energy_per_site": -1.1315278189145248,
+   "sigma_per_site": 0.000017089274658878295,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 701.4294176439871,
+   "state_hash": "c3361887cb9fef02",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.1)"
+  },
+  {
+   "seed": 3733456820,
+   "energy_per_site": -1.1315236309316978,
+   "sigma_per_site": 0.000016660093823433292,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 704.5083399110008,
+   "state_hash": "c3361887cb9fef02",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.1)"
+  }
+ ],
+ "compute": {
+  "hardware": "1 NVIDIA A100-SXM4-40GB on Google Colab",
+  "gpu_hours": 0.499867111,
+  "cpu_core_hours": null,
+  "notes": "Sum of both verifier score wall times on cuda:0. Excludes training, development and CPU work."
+ },
+ "licence": "MIT",
+ "links": {
+  "code": "https://github.com/OleSpjeldnas/scidis-discoveries/tree/0d5a5884a8385e6699b47e127bedb723a60a3ddc",
+  "checkpoint": "https://github.com/OleSpjeldnas/scidis-discoveries/releases/download/qmbl-wave4a-wave5-2026-12-20/hubbard64_25_4.msgpack",
+  "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/Hubbard_square_64_P_25_4_2026-12-20_scidis_exchange-backflow.msgpack",
+  "paper": null,
+  "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/105"
+ },
+ "second_measurement": {
+  "seed": 3433861374,
+  "energy_per_site": -1.131522224540882,
+  "sigma_per_site": 0.00001704676248437494,
+  "status": "warn",
+  "qualified": true,
+  "n_samples": 131072,
+  "wall_s": 1363.853637100954,
+  "state_hash": "c3361887cb9fef02",
+  "variant": "second",
+  "verifier": "op-verify 1 (qrec_verify v1.14.1)",
+  "measured": "2026-12-28",
+  "paired_with_seed": 1429609851,
+  "agreement_sigmas": 0.232,
+  "claim_ready": true,
+  "problems": []
+ }
+}

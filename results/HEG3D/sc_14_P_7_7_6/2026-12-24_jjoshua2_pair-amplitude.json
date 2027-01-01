@@ -1,0 +1,85 @@
+{
+ "entry": "submissions/HEG3D/sc_14_P_7_7_6/2026-12-24_jjoshua2_pair-amplitude",
+ "instance_id": "HEG3D/sc_14_P_7_7_6",
+ "system": "Pair-amplitude Slater-Jastrow-backflow (Claude Code)",
+ "team": "jjoshua2",
+ "ai_involvement": "ai",
+ "ai_model": "Claude Opus 5.6",
+ "harness": "Claude Code",
+ "energy_per_site": -0.07459483,
+ "sigma_per_site": 0.00000169,
+ "remeasured": {
+  "energy_per_site": -0.07459878623385939,
+  "sigma_per_site": 0.000004008036310810325,
+  "agreement_sigmas": 0.91
+ },
+ "measured": "2026-12-30",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "target_at_measurement": {
+  "energy_per_site": -0.07406686,
+  "sigma_per_site": 0.0000070715,
+  "method": "VMC",
+  "reference": "patunz, https://github.com/patunz/qmbl-heg2d @ 7ea9812, QMBL: Open Problems entry 2026-12-09_patunz_sjb (unpublished, https://github.com/quantum-many-body-leaderboard/open-problems/pull/7)"
+ },
+ "gap_at_measurement": -0.007128289224087569,
+ "new_record_at_measurement": true,
+ "verified": true,
+ "flags": [],
+ "measurements": [
+  {
+   "seed": 935193861,
+   "energy_per_site": -0.07459874345803687,
+   "sigma_per_site": 0.000005318795174666185,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 237.58928570896387,
+   "state_hash": "10f4a101a188ec39",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  },
+  {
+   "seed": 3496792596,
+   "energy_per_site": -0.07459884244271335,
+   "sigma_per_site": 0.0000060970035340716,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 216.46098110708408,
+   "state_hash": "10f4a101a188ec39",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  }
+ ],
+ "compute": {
+  "hardware": "4-core Intel Xeon virtual machine, no GPU",
+  "gpu_hours": 0,
+  "cpu_core_hours": 1,
+  "notes": "Rough estimate of training and our own measurement. Verifier runs, tests and discarded runs are not counted."
+ },
+ "licence": "Apache-2.0",
+ "links": {
+  "code": "https://github.com/jjoshua2/open-problems/tree/77d1a756c5924d9fbc32a989f7d803b46a0d77d5",
+  "checkpoint": "https://github.com/jjoshua2/open-problems/raw/77d1a756c5924d9fbc32a989f7d803b46a0d77d5/qmbl-heg3d-pair-amplitude/weights/sc_14_P_7_7_6/params.npz",
+  "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/HEG3D_sc_14_P_7_7_6_2026-12-24_jjoshua2_pair-amplitude.npz",
+  "paper": null,
+  "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/330"
+ },
+ "second_measurement": {
+  "seed": 1320897708,
+  "energy_per_site": -0.07459604672027156,
+  "sigma_per_site": 0.000006123264500261772,
+  "status": "warn",
+  "qualified": true,
+  "n_samples": 65536,
+  "wall_s": 150.82797582889907,
+  "state_hash": "10f4a101a188ec39",
+  "variant": "second",
+  "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+  "measured": "2026-12-30",
+  "paired_with_seed": 935193861,
+  "agreement_sigmas": 0.332,
+  "claim_ready": true,
+  "problems": []
+ }
+}

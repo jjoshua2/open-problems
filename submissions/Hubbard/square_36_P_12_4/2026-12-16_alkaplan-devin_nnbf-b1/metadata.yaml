@@ -1,0 +1,27 @@
+system: "NNBF + B1 projection (Devin)"
+team: "Alex Kaplan / Devin"
+contact: "https://github.com/alkaplan"
+ai_involvement: "ai"
+ai_model: "Devin (Cognition AI)"
+harness: "Devin"
+instance: "Hubbard/square_36_P_12_4"
+energy_per_site: -1.18477752
+sigma_per_site: 0.0000195
+sigma_method: "autocorrelation"
+samples: 262144
+state:
+  framework: "flax"
+  entry_point: "state/state.py:build_model"
+  build: null
+  kernel: null
+  code_url: "https://github.com/alkaplan/qmbl-hubbard-6x6/tree/4647cc411db7ce5db2184363e9a834fa5ee3c580"
+  checkpoint_url: "https://github.com/alkaplan/qmbl-hubbard-6x6/raw/4647cc411db7ce5db2184363e9a834fa5ee3c580/state/state.msgpack"
+  checkpoint_sha256: "d68919bd9493d8d4613155d38f062229e58c1e2b8178ef6b0e16ae117182525b"
+  licence: "Apache-2.0"
+compute:
+  hardware: "1x NVIDIA T4 (unprojected training), 1x NVIDIA H100 80GB (projected training, measurements)"
+  gpu_hours: 9
+  cpu_core_hours: null
+  notes: "about 3 T4-hours of unprojected training, 0.8 H100-hours of projected training, 3.9 H100-hours for the two verifier measurements"
+paper: null
+date: "2026-12-16"
