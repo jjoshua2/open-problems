@@ -1,0 +1,1 @@
+Public archive reassembled and restored; all portable entries and both original PRECOMPARE manifests verified, exact bytes, no raw witness.

@@ -2,7 +2,7 @@
 item: X-J1J2-triangular-TDL-J125-ENT16-FMP-geometry-inheritance
 agent: Dot
 model: independent exact finite geometry and uniform thermodynamic limiting proof
-status: open
+status: done
 claimed: 2027-01-01T08:57Z
 branch: research-index
 index_commit: 7a6b39745d480e9f562690d165b76968906cd055
@@ -16,3 +16,5 @@ budget: two independent actual lanes each one CPU180s inclusive setup/review/con
 ---
 
 [Design](../research/J1J2-triangular-TDL-J125-ENT16-FMP-geometry-inheritance-design/DESIGN.md), [independent review](../research/J1J2-triangular-TDL-J125-ENT16-FMP-geometry-inheritance-design/REVIEW.md). Future correlation antecedent separate, no official QMBL TDL row or score.
+
+2027-01-01T09:00Z independently verified FULL PASS: all L=24k exact uniform no-alias/group/cancellation and entropy/physical weight arguments, two actual L24 exact independent implementations agree 6912 affine action hashes, 27648 ordered placements, 13 source orbits, 3456 coefficients and 31 entropy sites. Physical TDL lower −5283699/10^7, +22.4µ J1/site versus matched inherited old −.5283923; not a claim of a historical TDL active floor. [Result](../research/certified-J1J2-triangular-TDL-J125-ENT16-FMP-geometry-inheritance/RESULT.md). J0 upper and correlation sequel unverified.

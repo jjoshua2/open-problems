@@ -1,0 +1,1 @@
+Exact public byte concatenation/extraction and all manifest validation; original and corrected native bytes preserved.
