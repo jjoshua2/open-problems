@@ -1,0 +1,8 @@
+./AUTHOR-VERIFY.log: OK
+./CROSS.exit: OK
+./CROSS.json: OK
+./CROSS.log: OK
+./CROSS.stderr: OK
+./FINAL-REPORT.md: OK
+./PEER-VERIFY.log: OK
+./compare.py: OK

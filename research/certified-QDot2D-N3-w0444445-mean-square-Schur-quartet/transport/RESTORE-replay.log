@@ -1,0 +1,5 @@
+FULL PASS: exact source and pseudo raw interval, signed 264 and ordered33015 grouping, folded176/18182; complete both degree16 banks 560×2×2; exact inverse transformations, Gram,Ninv,H0, complete products; full M/M2/B both-direction congruence; primary/free pole-adjusted A congruence and strict positive LDL rechecks.
+0 primary author min pivot 2.7114080226642265 peer min pivot 0.16946300141651416
+0 free_diagnostic author min pivot 2.8561493385524837 peer min pivot 0.17850933365953023
+2 primary author min pivot 1.7487817371154055 peer min pivot 0.10929885856971285
+2 free_diagnostic author min pivot 1.8275955874272034 peer min pivot 0.11422472421420021

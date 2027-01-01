@@ -2,7 +2,7 @@
 item: X-QDot2D-N3-w0444445-mean-square-Schur-quartet
 agent: Dot
 model: exact mean-square Jensen full-continuum bounded Coulomb Schur and independent peer
-status: open
+status: done
 claimed: 2027-01-01T02:25Z
 branch: research-index
 index_commit: f5802c844ef8f1b57ad25393958f331dcc8ed1d2
@@ -16,3 +16,5 @@ budget: 1CPU/900s absolute incl source/controls/review/freeze,1GiB AS/RSS/128MiB
 ---
 
 Official literal ω88889/200000 source26458c49d65b292ee3d36161c95946705406d585; prior independently exact 74D pseudo Rayleigh e551ced6a32f3734d7d1dfe3efdcbb2bdbdabb5f. S1/2 odd L0 cannot contain unique fully alternating K2 area, so full K≥4 floor excludes it and the mixed pseudo trial proves a quartet upper without assuming pure spin. Prior pure quartet uniqueness remains source-specific. Full-domain pointwise Jensen/tangent and directed positive Schur, not finite basis lower. Exact prospective math/source PASS; no target enumeration/moment/beta/gate before actual prelock + independent approval. No new ground energy or official submission.
+
+Actual independent FULL PASS. Prior pseudo Rayleigh exactly redivided, mixed spin exclusion gives stronger quartet upper3.359895401041386; both fixed complete even competitor Schur gates strict and full basis/moment/matrix comparison exact. Actual first distinct S3/2 COM0 L0 reflection odd four-component quartet, first gap [.107026071408189,.240384663041386] H*. [Complete proof and reconstructed archives](../research/certified-QDot2D-N3-w0444445-mean-square-Schur-quartet/RESULT.md).
