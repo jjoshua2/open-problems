@@ -1,0 +1,11 @@
+{
+  "B_output_sha": "be08beb235c9897904d39bf2a922c99e8e9ce3f8bfb98c61880ec64298d536ed",
+  "all_A_exact_upper_inside_B_60digit_enclosure": true,
+  "all_negative": 18,
+  "all_per_site_directed_12digit_uppers_agree": true,
+  "archive_A_sha": "c0c598e225409e06ca80aa1cba2dc8d49ef799c6f970992d4c279e7cf785cfbc",
+  "pair_distance_records": 522,
+  "rows": 18,
+  "rows_sha256": "f74d47c4ea881300f73810a1e161f91950ee8250bcd49e0f554511f55c595314",
+  "status": "PASS"
+}
