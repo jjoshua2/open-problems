@@ -9972,3 +9972,65 @@ Exact independent finite spectral interval, [complete proof and independent revi
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
 | Heisenberg/chain_8_P | -155300338380322489069560485309300298325/340282366920938463463374607431768211456 J/site | -155300338380322489069560485309300298325/10633823966279326983230456482242756608 | P8-BLIND-FP64 | ready; independent exact strict ground interval, FP32 and FP64 all three scales; [proof](research/certified-Heisenberg-P8-blind-binary64/RESULT.md) |
+
+## January 1 2027 — signed planar Coulomb split and finite density chords
+
+55 stricter periodic Γ-cell HEG2D lower bounds. All earlier entries are preserved. [Proof, credits and replay](https://github.com/jjoshua2/open-problems/tree/b76b0f469516082ec24182ee15277fecd8eae90e/research/wigner-followup/finite) · [independent audit](research/wigner-followup/finite/FINITE_REVIEW.md) · [all 73 comparisons and endpoint labels](research/wigner-followup/finite/comparison.csv). Uses Claude's planar field argument and the earlier square-root loss with separately certified signed coefficients. Each prior chord anchor uses the [frozen pre-update value](research/wigner-followup/finite/baseline.csv). No thermodynamic or phase assumption. No new distinct instances.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| HEG2D/square_113_P_113_0_10 | -1491083/15625000 Ha/e | -168492379/15625000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, HEG2D/square_113_P_113_0_5 to fit50 |
+| HEG2D/square_113_P_113_0_20 | -50649609/1000000000 Ha/e | -5723405817/1000000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, HEG2D/square_113_P_113_0_5 to fit50 |
+| HEG2D/square_113_P_113_0_30 | -17209309/500000000 Ha/e | -1944651917/500000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, HEG2D/square_113_P_113_0_5 to fit50 |
+| HEG2D/square_113_P_113_0_40 | -26058543/1000000000 Ha/e | -2944615359/1000000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, HEG2D/square_113_P_113_0_5 to fit50 |
+| HEG2D/square_113_P_113_0_75 | -88129/6250000 Ha/e | -9958577/6250000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, fit50 to fit75 |
+| HEG2D/square_114_P_57_57_10 | -49593173/500000000 Ha/e | -2826810861/250000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, HEG2D/square_114_P_57_57_1 to trial20-21 |
+| HEG2D/square_114_P_57_57_20 | -1023149/20000000 Ha/e | -58319493/10000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, HEG2D/square_114_P_57_57_1 to trial20-21 |
+| HEG2D/square_114_P_57_57_30 | -1724471/50000000 Ha/e | -98294847/25000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, trial30-195 to fit30 |
+| HEG2D/square_114_P_57_57_5 | -92929241/500000000 Ha/e | -5296966737/250000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, HEG2D/square_114_P_57_57_1 to trial20-21 |
+| HEG2D/square_114_P_57_57_50 | -20964233/1000000000 Ha/e | -1194961281/500000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, trial50-158113 to fit50 |
+| HEG2D/square_21_P_21_0_10 | -9537043/100000000 Ha/e | -200277903/100000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, HEG2D/square_21_P_21_0_5 to fit50 |
+| HEG2D/square_21_P_21_0_20 | -50638573/1000000000 Ha/e | -1063410033/1000000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, HEG2D/square_21_P_21_0_5 to fit50 |
+| HEG2D/square_21_P_21_0_30 | -688307/20000000 Ha/e | -14454447/20000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, HEG2D/square_21_P_21_0_5 to fit50 |
+| HEG2D/square_21_P_21_0_40 | -13028813/500000000 Ha/e | -273605073/500000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, HEG2D/square_21_P_21_0_5 to fit50 |
+| HEG2D/square_21_P_21_0_75 | -14100641/1000000000 Ha/e | -296113461/1000000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, fit50 to fit75 |
+| HEG2D/square_26_P_13_13_10 | -99072629/1000000000 Ha/e | -1287944177/500000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, HEG2D/square_26_P_13_13_1 to trial20-21 |
+| HEG2D/square_26_P_13_13_20 | -51151449/1000000000 Ha/e | -664968837/500000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, HEG2D/square_26_P_13_13_1 to trial20-21 |
+| HEG2D/square_26_P_13_13_30 | -1724471/50000000 Ha/e | -22418123/25000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, trial30-195 to fit30 |
+| HEG2D/square_26_P_13_13_5 | -37044837/200000000 Ha/e | -481582881/100000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, HEG2D/square_26_P_13_13_1 to trial20-21 |
+| HEG2D/square_26_P_13_13_50 | -20964233/1000000000 Ha/e | -272535029/500000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, trial50-158113 to fit50 |
+| HEG2D/square_37_P_37_0_10 | -47714767/500000000 Ha/e | -1765446379/500000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, HEG2D/square_37_P_37_0_5 to fit50 |
+| HEG2D/square_37_P_37_0_20 | -50649651/1000000000 Ha/e | -1874037087/1000000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, HEG2D/square_37_P_37_0_5 to fit50 |
+| HEG2D/square_37_P_37_0_30 | -3441863/100000000 Ha/e | -127348931/100000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, HEG2D/square_37_P_37_0_5 to fit50 |
+| HEG2D/square_37_P_37_0_40 | -13029273/500000000 Ha/e | -482083101/500000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, HEG2D/square_37_P_37_0_5 to fit50 |
+| HEG2D/square_37_P_37_0_75 | -88129/6250000 Ha/e | -3260773/6250000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, fit50 to fit75 |
+| HEG2D/square_42_P_21_21_10 | -24806737/250000000 Ha/e | -520941477/125000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, HEG2D/square_42_P_21_21_1 to fit20 |
+| HEG2D/square_42_P_21_21_20 | -51157467/1000000000 Ha/e | -1074306807/500000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, HEG2D/square_42_P_21_21_1 to fit20 |
+| HEG2D/square_42_P_21_21_30 | -1724471/50000000 Ha/e | -36213891/25000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, trial30-195 to fit30 |
+| HEG2D/square_42_P_21_21_5 | -2907843/15625000 Ha/e | -61064703/7812500 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, HEG2D/square_42_P_21_21_1 to fit20 |
+| HEG2D/square_42_P_21_21_50 | -20964233/1000000000 Ha/e | -440248893/500000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, trial50-158113 to fit50 |
+| HEG2D/square_57_P_57_0_10 | -2980291/31250000 Ha/e | -169876587/31250000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, HEG2D/square_57_P_57_0_5 to fit50 |
+| HEG2D/square_57_P_57_0_20 | -50638359/1000000000 Ha/e | -2886386463/1000000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, HEG2D/square_57_P_57_0_5 to fit50 |
+| HEG2D/square_57_P_57_0_30 | -6883057/200000000 Ha/e | -392334249/200000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, HEG2D/square_57_P_57_0_5 to fit50 |
+| HEG2D/square_57_P_57_0_40 | -5211521/200000000 Ha/e | -297056697/200000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, HEG2D/square_57_P_57_0_5 to fit50 |
+| HEG2D/square_57_P_57_0_75 | -88129/6250000 Ha/e | -5023353/6250000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, fit50 to fit75 |
+| HEG2D/square_58_P_29_29_10 | -1239499/12500000 Ha/e | -35945471/6250000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, HEG2D/square_58_P_29_29_1 to trial20-21 |
+| HEG2D/square_58_P_29_29_20 | -10231211/200000000 Ha/e | -296705119/100000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, HEG2D/square_58_P_29_29_1 to trial20-21 |
+| HEG2D/square_58_P_29_29_30 | -1724471/50000000 Ha/e | -50009659/25000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, trial30-195 to fit30 |
+| HEG2D/square_58_P_29_29_5 | -185711079/1000000000 Ha/e | -5385621291/500000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, HEG2D/square_58_P_29_29_1 to trial20-21 |
+| HEG2D/square_58_P_29_29_50 | -20964233/1000000000 Ha/e | -607962757/500000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, trial50-158113 to fit50 |
+| HEG2D/square_69_P_69_0_10 | -95450201/1000000000 Ha/e | -6586063869/1000000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, HEG2D/square_69_P_69_0_5 to fit50 |
+| HEG2D/square_69_P_69_0_20 | -25326763/500000000 Ha/e | -1747546647/500000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, HEG2D/square_69_P_69_0_5 to fit50 |
+| HEG2D/square_69_P_69_0_30 | -17209889/500000000 Ha/e | -1187482341/500000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, HEG2D/square_69_P_69_0_5 to fit50 |
+| HEG2D/square_69_P_69_0_40 | -26058869/1000000000 Ha/e | -1798061961/1000000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, HEG2D/square_69_P_69_0_5 to fit50 |
+| HEG2D/square_69_P_69_0_75 | -88129/6250000 Ha/e | -6080901/6250000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, fit50 to fit75 |
+| HEG2D/square_74_P_37_37_10 | -99209059/1000000000 Ha/e | -3670735183/500000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, HEG2D/square_74_P_37_37_1 to fit20 |
+| HEG2D/square_74_P_37_37_20 | -51157467/1000000000 Ha/e | -1892826279/500000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, HEG2D/square_74_P_37_37_1 to fit20 |
+| HEG2D/square_74_P_37_37_30 | -1724471/50000000 Ha/e | -63805427/25000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, trial30-195 to fit30 |
+| HEG2D/square_74_P_37_37_5 | -37198923/200000000 Ha/e | -1376360151/100000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, HEG2D/square_74_P_37_37_1 to fit20 |
+| HEG2D/square_74_P_37_37_50 | -20964233/1000000000 Ha/e | -775676621/500000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, trial50-158113 to fit50 |
+| HEG2D/square_90_P_45_45_30 | -1724471/50000000 Ha/e | -15520239/5000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, trial30-195 to fit30 |
+| HEG2D/triangular_169_P_169_0_30 | -43089/1250000 Ha/e | -7282041/1250000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, free to trial50-163 |
+| HEG2D/triangular_16_P_16_0_30 | -34476651/1000000000 Ha/e | -34476651/62500000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, free to trial50-158113 |
+| HEG2D/triangular_91_P_91_0_30 | -17235891/500000000 Ha/e | -1568466081/500000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, free to trial50-163 |
+| HEG2D/triangular_91_P_91_0_40 | -5212573/200000000 Ha/e | -474344143/200000000 | HEG2D-ZPF-SIGNED-CHORD55 | ready, independent replay and rational audit, trial50-163 to trial50-158113 |
