@@ -1,0 +1,926 @@
+{
+  "entries": [
+    {
+      "original_bytes": 2,
+      "original_sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "path": "external-root/h30-A-GENERIC-root-shell-native.exit",
+      "published_bytes": 2,
+      "published_sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 20,
+      "original_sha256": "3aa8e41a9d9af4634ce3c9936ac6a5ade50f6c82b9bf541bfa906e4a0362bb0f",
+      "path": "external-root/h30-A-GENERIC-root-shell-native.exit_epoch_ns",
+      "published_bytes": 20,
+      "published_sha256": "3aa8e41a9d9af4634ce3c9936ac6a5ade50f6c82b9bf541bfa906e4a0362bb0f",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 20,
+      "original_sha256": "401aeac07071868330dfcd69e7586f725477eb35b03873a67965f2f282d7d413",
+      "path": "external-root/h30-A-GENERIC-root-shell-native.start",
+      "published_bytes": 20,
+      "published_sha256": "401aeac07071868330dfcd69e7586f725477eb35b03873a67965f2f282d7d413",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 956,
+      "original_sha256": "ab7c4d1f246289e018f0212f2101d1c039c20f0e3a949f4141e5de5344a75e68",
+      "path": "external-root/h30-A-GENERIC-root-shell-native.stderr",
+      "published_bytes": 893,
+      "published_sha256": "9d1787ec1703ff0b06de53016fb3977017d2275dfadd27dea6723c1a1caec420",
+      "workspace_prefix_replacements": 3
+    },
+    {
+      "original_bytes": 0,
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path": "external-root/h30-A-GENERIC-root-shell-native.stdout",
+      "published_bytes": 0,
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 561,
+      "original_sha256": "0f7b448f5e5b89f50f04c3647c8c8c6d491a31c96ccacd073724061903b4d909",
+      "path": "H30-STO6G-upper-actual-20270101/A/AUTH-GENERIC.json",
+      "published_bytes": 561,
+      "published_sha256": "0f7b448f5e5b89f50f04c3647c8c8c6d491a31c96ccacd073724061903b4d909",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 50158,
+      "original_sha256": "fd0b75e58a9b4ac18f5da85a2cc011b4f40c075cbb7b908737f6f869fd289188",
+      "path": "H30-STO6G-upper-actual-20270101/A/BASIS-main.dat",
+      "published_bytes": 50158,
+      "published_sha256": "fd0b75e58a9b4ac18f5da85a2cc011b4f40c075cbb7b908737f6f869fd289188",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 50158,
+      "original_sha256": "fd0b75e58a9b4ac18f5da85a2cc011b4f40c075cbb7b908737f6f869fd289188",
+      "path": "H30-STO6G-upper-actual-20270101/A/BASIS-pin.dat",
+      "published_bytes": 50158,
+      "published_sha256": "fd0b75e58a9b4ac18f5da85a2cc011b4f40c075cbb7b908737f6f869fd289188",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 2997,
+      "original_sha256": "5dd1cd76e536805a1776597cee62b5c7185556891af34f7d1333637d59f8e977",
+      "path": "H30-STO6G-upper-actual-20270101/A/CLAIM.md",
+      "published_bytes": 2997,
+      "published_sha256": "5dd1cd76e536805a1776597cee62b5c7185556891af34f7d1333637d59f8e977",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 27493,
+      "original_sha256": "256e7c9a1b719c80644547bf0b04f72a1cad3a7793378ac3f2c1f9d2760abf87",
+      "path": "H30-STO6G-upper-actual-20270101/A/DESIGN.md",
+      "published_bytes": 27493,
+      "published_sha256": "256e7c9a1b719c80644547bf0b04f72a1cad3a7793378ac3f2c1f9d2760abf87",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 3527324,
+      "original_sha256": "4f9aff04d757d4e3e61953af9db04329a35e29930fd2f8d47a243cf09a2246ee",
+      "path": "H30-STO6G-upper-actual-20270101/A/GENERIC-AO.npz",
+      "published_bytes": 3527324,
+      "published_sha256": "4f9aff04d757d4e3e61953af9db04329a35e29930fd2f8d47a243cf09a2246ee",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 4960,
+      "original_sha256": "d666fdb04d778ef299b39bf4c674794bd1dd6f008f267626debc1ff925b9aefc",
+      "path": "H30-STO6G-upper-actual-20270101/A/GENERIC-CONTROLS.json",
+      "published_bytes": 4960,
+      "published_sha256": "d666fdb04d778ef299b39bf4c674794bd1dd6f008f267626debc1ff925b9aefc",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 1046,
+      "original_sha256": "8af19f1392345b5815e7d3f44aca6953bbacb7e42bf34659528cec84201e1402",
+      "path": "H30-STO6G-upper-actual-20270101/A/GENERIC-MONITOR.json",
+      "published_bytes": 1046,
+      "published_sha256": "8af19f1392345b5815e7d3f44aca6953bbacb7e42bf34659528cec84201e1402",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 1914,
+      "original_sha256": "ad9023cc44adb2af89c67bd2903d937efb44af364ec2d65183d28effa8514d68",
+      "path": "H30-STO6G-upper-actual-20270101/A/GENERIC-PROOF-WRITER.sha256",
+      "published_bytes": 1914,
+      "published_sha256": "ad9023cc44adb2af89c67bd2903d937efb44af364ec2d65183d28effa8514d68",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 66134,
+      "original_sha256": "3591038943ca6b058332576e4b65f4520fdbd5f8492c82e561f2d5ca16b691b3",
+      "path": "H30-STO6G-upper-actual-20270101/A/GENERIC-PROOF.npz",
+      "published_bytes": 66134,
+      "published_sha256": "3591038943ca6b058332576e4b65f4520fdbd5f8492c82e561f2d5ca16b691b3",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 2578,
+      "original_sha256": "c31dbb7262376471eca5e2dea6609aaa73becfc9f903c8a1219d0b5366df1b7e",
+      "path": "H30-STO6G-upper-actual-20270101/A/GENERIC-PROPOSAL-STAGE-RECEIPT.json",
+      "published_bytes": 2578,
+      "published_sha256": "c31dbb7262376471eca5e2dea6609aaa73becfc9f903c8a1219d0b5366df1b7e",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 1556,
+      "original_sha256": "f58e29dc607128039dccef84281c4ac630ec36615376185b6c244696dc50cbb3",
+      "path": "H30-STO6G-upper-actual-20270101/A/GENERIC-PROPOSAL-WRITER.sha256",
+      "published_bytes": 1556,
+      "published_sha256": "f58e29dc607128039dccef84281c4ac630ec36615376185b6c244696dc50cbb3",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 14035,
+      "original_sha256": "faefafda0cb6b33caaf9dcfd041bb811e5b94c44274570690a36855adc4189c6",
+      "path": "H30-STO6G-upper-actual-20270101/A/GENERIC-PROPOSAL.json",
+      "published_bytes": 14035,
+      "published_sha256": "faefafda0cb6b33caaf9dcfd041bb811e5b94c44274570690a36855adc4189c6",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 2098,
+      "original_sha256": "726d3d207ee40050f9c69afc078652ef41fd0f455b1d377cfa42705cf08fa2db",
+      "path": "H30-STO6G-upper-actual-20270101/A/GENERIC-RESULT.json",
+      "published_bytes": 2098,
+      "published_sha256": "726d3d207ee40050f9c69afc078652ef41fd0f455b1d377cfa42705cf08fa2db",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 1350,
+      "original_sha256": "ebf54c37fcdb7b84177259ddf935c07975e46b3be7b3dd91e04477f5ad720c33",
+      "path": "H30-STO6G-upper-actual-20270101/A/GENERIC-ROOT-RECEIPT.json",
+      "published_bytes": 1350,
+      "published_sha256": "ebf54c37fcdb7b84177259ddf935c07975e46b3be7b3dd91e04477f5ad720c33",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 15403,
+      "original_sha256": "0ced73f35ad2d28c28c7997b00b76ce15f6d97f64e6f7f95d2fa512459c5ef5b",
+      "path": "H30-STO6G-upper-actual-20270101/A/GENERIC-TIMINGS.json",
+      "published_bytes": 15403,
+      "published_sha256": "0ced73f35ad2d28c28c7997b00b76ce15f6d97f64e6f7f95d2fa512459c5ef5b",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 4696,
+      "original_sha256": "2c2a93f31ea0b2381a309be2265e3f08d2b3dc7a90ae6a64a13fbb506a7d34da",
+      "path": "H30-STO6G-upper-actual-20270101/A/GENERIC-UPPER-PROOF.json",
+      "published_bytes": 4696,
+      "published_sha256": "2c2a93f31ea0b2381a309be2265e3f08d2b3dc7a90ae6a64a13fbb506a7d34da",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 723,
+      "original_sha256": "c76438dfd8d7498b232b97b5f3d75293c36107cfbc862fa2a3e0463ea403ebd4",
+      "path": "H30-STO6G-upper-actual-20270101/A/GENERIC-WRITER.sha256",
+      "published_bytes": 723,
+      "published_sha256": "c76438dfd8d7498b232b97b5f3d75293c36107cfbc862fa2a3e0463ea403ebd4",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 720,
+      "original_sha256": "9041ffbcd7a27f4e5c3f18a4805790eeb7245040382e78b0887587df36e3b7e4",
+      "path": "H30-STO6G-upper-actual-20270101/A/GENERIC.stderr",
+      "published_bytes": 636,
+      "published_sha256": "0622ea400cbe611d4720e689943ee873f935c3cd66c2f5bb43959129514be8f0",
+      "workspace_prefix_replacements": 4
+    },
+    {
+      "original_bytes": 124,
+      "original_sha256": "59f8dfcf145efe9db6b477d631c57bfdf1341fea8f32913c25fea120042cfb3c",
+      "path": "H30-STO6G-upper-actual-20270101/A/GENERIC.stdout",
+      "published_bytes": 124,
+      "published_sha256": "59f8dfcf145efe9db6b477d631c57bfdf1341fea8f32913c25fea120042cfb3c",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 380,
+      "original_sha256": "6d9d2a01aaec66eb96ccd186e267ba7584c0461ef85ec2c7560f5068724c675b",
+      "path": "H30-STO6G-upper-actual-20270101/A/LOWER-ROW.json",
+      "published_bytes": 380,
+      "published_sha256": "6d9d2a01aaec66eb96ccd186e267ba7584c0461ef85ec2c7560f5068724c675b",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 939,
+      "original_sha256": "8abe29ce09ebfe08af1f1feefb74f2d9459af931f20799cd2d342eb9eef95217",
+      "path": "H30-STO6G-upper-actual-20270101/A/OWNERSHIP.json",
+      "published_bytes": 939,
+      "published_sha256": "8abe29ce09ebfe08af1f1feefb74f2d9459af931f20799cd2d342eb9eef95217",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 587,
+      "original_sha256": "380c9f67f44c3060ee683c80587008d3394b22763f93f6c87524c9a8b29e8202",
+      "path": "H30-STO6G-upper-actual-20270101/A/POSTCLAIM-AUDIT.json",
+      "published_bytes": 587,
+      "published_sha256": "380c9f67f44c3060ee683c80587008d3394b22763f93f6c87524c9a8b29e8202",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 1197,
+      "original_sha256": "dbbd8e289dabc2e0cfa64e570a59b0876b236105f28433341dc4a073cb9b1f1d",
+      "path": "H30-STO6G-upper-actual-20270101/A/PRELOCK-GENERIC.sha256",
+      "published_bytes": 1197,
+      "published_sha256": "dbbd8e289dabc2e0cfa64e570a59b0876b236105f28433341dc4a073cb9b1f1d",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 4815,
+      "original_sha256": "ab3ff53e290d554ac4d111ac7eceb648798d42fda299e11b7abfd9c65598ca62",
+      "path": "H30-STO6G-upper-actual-20270101/A/REVIEW.md",
+      "published_bytes": 4815,
+      "published_sha256": "ab3ff53e290d554ac4d111ac7eceb648798d42fda299e11b7abfd9c65598ca62",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 14402,
+      "original_sha256": "b8e6ffe7b8893f75543c6539f7d616a0f8798c682262db819507eb53c1f77aef",
+      "path": "H30-STO6G-upper-actual-20270101/A/RUNTIME.json",
+      "published_bytes": 14402,
+      "published_sha256": "b8e6ffe7b8893f75543c6539f7d616a0f8798c682262db819507eb53c1f77aef",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 1178,
+      "original_sha256": "6f430b7e62d897e1b816708e82fe78571717b917f302057646938469d27a3894",
+      "path": "H30-STO6G-upper-actual-20270101/A/SOURCE-REVIEW.md",
+      "published_bytes": 1178,
+      "published_sha256": "6f430b7e62d897e1b816708e82fe78571717b917f302057646938469d27a3894",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 54455,
+      "original_sha256": "5bc5d7ed38afca60d07c8d67cbbb6fe45b8d5e52874d59dc5f2e319b7e7a39d3",
+      "path": "H30-STO6G-upper-actual-20270101/A/SOURCE-main.json",
+      "published_bytes": 54455,
+      "published_sha256": "5bc5d7ed38afca60d07c8d67cbbb6fe45b8d5e52874d59dc5f2e319b7e7a39d3",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 54455,
+      "original_sha256": "5bc5d7ed38afca60d07c8d67cbbb6fe45b8d5e52874d59dc5f2e319b7e7a39d3",
+      "path": "H30-STO6G-upper-actual-20270101/A/SOURCE-pin.json",
+      "published_bytes": 54455,
+      "published_sha256": "5bc5d7ed38afca60d07c8d67cbbb6fe45b8d5e52874d59dc5f2e319b7e7a39d3",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 46059,
+      "original_sha256": "f62b30b6659f6e634ab1f09ce75431916704123fd886b1c240deb50656169e43",
+      "path": "H30-STO6G-upper-actual-20270101/A/checker.py",
+      "published_bytes": 46059,
+      "published_sha256": "f62b30b6659f6e634ab1f09ce75431916704123fd886b1c240deb50656169e43",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 15974,
+      "original_sha256": "d0061588553400a81292adbbcbe7d9942e26bb0f9e78d55ff1e356b4f06a4cb0",
+      "path": "H30-STO6G-upper-actual-20270101/A/controlsA.py",
+      "published_bytes": 15974,
+      "published_sha256": "d0061588553400a81292adbbcbe7d9942e26bb0f9e78d55ff1e356b4f06a4cb0",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 17363,
+      "original_sha256": "e5c764fffa92ec82b84b15dde2f0cc59a5c723e49a43457ed57a050504946ab6",
+      "path": "H30-STO6G-upper-actual-20270101/A/kernelA.py",
+      "published_bytes": 17363,
+      "published_sha256": "e5c764fffa92ec82b84b15dde2f0cc59a5c723e49a43457ed57a050504946ab6",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 50158,
+      "original_sha256": "fd0b75e58a9b4ac18f5da85a2cc011b4f40c075cbb7b908737f6f869fd289188",
+      "path": "H30-STO6G-upper-actual-20270101/B/BASIS-main.dat",
+      "published_bytes": 50158,
+      "published_sha256": "fd0b75e58a9b4ac18f5da85a2cc011b4f40c075cbb7b908737f6f869fd289188",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 50158,
+      "original_sha256": "fd0b75e58a9b4ac18f5da85a2cc011b4f40c075cbb7b908737f6f869fd289188",
+      "path": "H30-STO6G-upper-actual-20270101/B/BASIS-pin.dat",
+      "published_bytes": 50158,
+      "published_sha256": "fd0b75e58a9b4ac18f5da85a2cc011b4f40c075cbb7b908737f6f869fd289188",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 2997,
+      "original_sha256": "5dd1cd76e536805a1776597cee62b5c7185556891af34f7d1333637d59f8e977",
+      "path": "H30-STO6G-upper-actual-20270101/B/CLAIM.md",
+      "published_bytes": 2997,
+      "published_sha256": "5dd1cd76e536805a1776597cee62b5c7185556891af34f7d1333637d59f8e977",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 27493,
+      "original_sha256": "256e7c9a1b719c80644547bf0b04f72a1cad3a7793378ac3f2c1f9d2760abf87",
+      "path": "H30-STO6G-upper-actual-20270101/B/DESIGN.md",
+      "published_bytes": 27493,
+      "published_sha256": "256e7c9a1b719c80644547bf0b04f72a1cad3a7793378ac3f2c1f9d2760abf87",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 380,
+      "original_sha256": "6d9d2a01aaec66eb96ccd186e267ba7584c0461ef85ec2c7560f5068724c675b",
+      "path": "H30-STO6G-upper-actual-20270101/B/LOWER-ROW.json",
+      "published_bytes": 380,
+      "published_sha256": "6d9d2a01aaec66eb96ccd186e267ba7584c0461ef85ec2c7560f5068724c675b",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 939,
+      "original_sha256": "8abe29ce09ebfe08af1f1feefb74f2d9459af931f20799cd2d342eb9eef95217",
+      "path": "H30-STO6G-upper-actual-20270101/B/OWNERSHIP.json",
+      "published_bytes": 939,
+      "published_sha256": "8abe29ce09ebfe08af1f1feefb74f2d9459af931f20799cd2d342eb9eef95217",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 587,
+      "original_sha256": "380c9f67f44c3060ee683c80587008d3394b22763f93f6c87524c9a8b29e8202",
+      "path": "H30-STO6G-upper-actual-20270101/B/POSTCLAIM-AUDIT.json",
+      "published_bytes": 587,
+      "published_sha256": "380c9f67f44c3060ee683c80587008d3394b22763f93f6c87524c9a8b29e8202",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 4815,
+      "original_sha256": "ab3ff53e290d554ac4d111ac7eceb648798d42fda299e11b7abfd9c65598ca62",
+      "path": "H30-STO6G-upper-actual-20270101/B/REVIEW.md",
+      "published_bytes": 4815,
+      "published_sha256": "ab3ff53e290d554ac4d111ac7eceb648798d42fda299e11b7abfd9c65598ca62",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 14402,
+      "original_sha256": "b8e6ffe7b8893f75543c6539f7d616a0f8798c682262db819507eb53c1f77aef",
+      "path": "H30-STO6G-upper-actual-20270101/B/RUNTIME.json",
+      "published_bytes": 14402,
+      "published_sha256": "b8e6ffe7b8893f75543c6539f7d616a0f8798c682262db819507eb53c1f77aef",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 1004,
+      "original_sha256": "8d83853e5ff84ff3be35a7e42d2b81779e037407fbde06f0944104a04cb3fd86",
+      "path": "H30-STO6G-upper-actual-20270101/B/SOURCE-REVIEW.md",
+      "published_bytes": 1004,
+      "published_sha256": "8d83853e5ff84ff3be35a7e42d2b81779e037407fbde06f0944104a04cb3fd86",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 54455,
+      "original_sha256": "5bc5d7ed38afca60d07c8d67cbbb6fe45b8d5e52874d59dc5f2e319b7e7a39d3",
+      "path": "H30-STO6G-upper-actual-20270101/B/SOURCE-main.json",
+      "published_bytes": 54455,
+      "published_sha256": "5bc5d7ed38afca60d07c8d67cbbb6fe45b8d5e52874d59dc5f2e319b7e7a39d3",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 54455,
+      "original_sha256": "5bc5d7ed38afca60d07c8d67cbbb6fe45b8d5e52874d59dc5f2e319b7e7a39d3",
+      "path": "H30-STO6G-upper-actual-20270101/B/SOURCE-pin.json",
+      "published_bytes": 54455,
+      "published_sha256": "5bc5d7ed38afca60d07c8d67cbbb6fe45b8d5e52874d59dc5f2e319b7e7a39d3",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 49993,
+      "original_sha256": "6a5af05323b33690039215028305968d53fce5b39ac3ea8ae7b1124c7c10df6c",
+      "path": "H30-STO6G-upper-actual-20270101/B/checker.py",
+      "published_bytes": 49993,
+      "published_sha256": "6a5af05323b33690039215028305968d53fce5b39ac3ea8ae7b1124c7c10df6c",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 13302,
+      "original_sha256": "6a8e9ae2a2afddc09c1bb8c125bde2727e901e7ae97c86eacc6b0856b997cd77",
+      "path": "H30-STO6G-upper-actual-20270101/B/kernelB.py",
+      "published_bytes": 13302,
+      "published_sha256": "6a8e9ae2a2afddc09c1bb8c125bde2727e901e7ae97c86eacc6b0856b997cd77",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 2290,
+      "original_sha256": "5fc84616e2758d89285536b4e60f205b54bcac7677667dc2e964f687e3a9b5fc",
+      "path": "H30-STO6G-upper-actual-20270101/ROOT-AUTH-A-GENERIC.json",
+      "published_bytes": 2290,
+      "published_sha256": "5fc84616e2758d89285536b4e60f205b54bcac7677667dc2e964f687e3a9b5fc",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 4917,
+      "original_sha256": "759ca20604e6e5b9d8233e2241605b80ea48a2fa3eb45f61a6e8571337e56753",
+      "path": "H30-STO6G-upper-actual-20270101/ROOT-PRELOCK.sha256",
+      "published_bytes": 4917,
+      "published_sha256": "759ca20604e6e5b9d8233e2241605b80ea48a2fa3eb45f61a6e8571337e56753",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 1005,
+      "original_sha256": "9d8d36236bc9cfa5b9e9c6f28fee8d6b199faf397776545f797e6ce28261d748",
+      "path": "H30-STO6G-upper-actual-20270101/ROOT-SOURCE-REVIEW.md",
+      "published_bytes": 1005,
+      "published_sha256": "9d8d36236bc9cfa5b9e9c6f28fee8d6b199faf397776545f797e6ce28261d748",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 399,
+      "original_sha256": "0c3bad30910935c3850f9c120d2e7c5adf15a876e3e55d33dd18338ecaa7e3a2",
+      "path": "H30-STO6G-upper-actual-20270101/RUNTIME-A-FINAL.sha256",
+      "published_bytes": 399,
+      "published_sha256": "0c3bad30910935c3850f9c120d2e7c5adf15a876e3e55d33dd18338ecaa7e3a2",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 394,
+      "original_sha256": "d4acc4ca35275d04e4fbc2b9a8fd553c4fc814c1e29603868bd006560f8ae5ad",
+      "path": "H30-STO6G-upper-actual-20270101/RUNTIME-A-OBSERVED-EXIT.json",
+      "published_bytes": 394,
+      "published_sha256": "d4acc4ca35275d04e4fbc2b9a8fd553c4fc814c1e29603868bd006560f8ae5ad",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 1861,
+      "original_sha256": "d241855951491059400cb939343562e38ba1e685da2fdb7cc76b8e6d9d0e63e9",
+      "path": "H30-STO6G-upper-actual-20270101/RUNTIME-A-RECEIPT.json",
+      "published_bytes": 1861,
+      "published_sha256": "d241855951491059400cb939343562e38ba1e685da2fdb7cc76b8e6d9d0e63e9",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 1771,
+      "original_sha256": "cae942fe5eef37bb6ccf939b598c3741048b47daca3597d5961027be4eb4de95",
+      "path": "H30-STO6G-upper-actual-20270101/RUNTIME-A-REVIEW.md",
+      "published_bytes": 1771,
+      "published_sha256": "cae942fe5eef37bb6ccf939b598c3741048b47daca3597d5961027be4eb4de95",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 440,
+      "original_sha256": "151c5b0295aaddad751833dccc7307d14c16f206135c960857fd38d1e3241655",
+      "path": "H30-STO6G-upper-actual-20270101/RUNTIME-A-SUPPORT.sha256",
+      "published_bytes": 440,
+      "published_sha256": "151c5b0295aaddad751833dccc7307d14c16f206135c960857fd38d1e3241655",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 399,
+      "original_sha256": "7c4aa0341b84b4dc84ff4abb739a4756d0c182339467142da4a842b48fcb653d",
+      "path": "H30-STO6G-upper-actual-20270101/RUNTIME-B-FINAL.sha256",
+      "published_bytes": 399,
+      "published_sha256": "7c4aa0341b84b4dc84ff4abb739a4756d0c182339467142da4a842b48fcb653d",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 394,
+      "original_sha256": "b96e8fb8da61ff0944d1960673844f0edbf9c3fa81c57ffd0311e466df898d3a",
+      "path": "H30-STO6G-upper-actual-20270101/RUNTIME-B-OBSERVED-EXIT.json",
+      "published_bytes": 394,
+      "published_sha256": "b96e8fb8da61ff0944d1960673844f0edbf9c3fa81c57ffd0311e466df898d3a",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 1861,
+      "original_sha256": "dd93d753627942f07be63066102b8a1536b4e435efc909bc07a1cc217646e8aa",
+      "path": "H30-STO6G-upper-actual-20270101/RUNTIME-B-RECEIPT.json",
+      "published_bytes": 1861,
+      "published_sha256": "dd93d753627942f07be63066102b8a1536b4e435efc909bc07a1cc217646e8aa",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 4196,
+      "original_sha256": "f6d5efc9216db102d32853e0742322caf6f5c623f4268c47ad5c8b08ef61f610",
+      "path": "H30-STO6G-upper-actual-20270101/RUNTIME-B-REVIEW.md",
+      "published_bytes": 4196,
+      "published_sha256": "f6d5efc9216db102d32853e0742322caf6f5c623f4268c47ad5c8b08ef61f610",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 440,
+      "original_sha256": "7cc6c706f09e4815147834c6768b4cbee621eb38ba78f41acddaa12fe7ad7601",
+      "path": "H30-STO6G-upper-actual-20270101/RUNTIME-B-SUPPORT.sha256",
+      "published_bytes": 440,
+      "published_sha256": "7cc6c706f09e4815147834c6768b4cbee621eb38ba78f41acddaa12fe7ad7601",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 396,
+      "original_sha256": "2f93f47ec94a42e2ad609b6b95e9f8f884520f70bbd973aff6f477292d942304",
+      "path": "H30-STO6G-upper-actual-20270101/SETUP-A-FINAL.sha256",
+      "published_bytes": 396,
+      "published_sha256": "2f93f47ec94a42e2ad609b6b95e9f8f884520f70bbd973aff6f477292d942304",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 742,
+      "original_sha256": "b73b8207fddd126cc396b226a5a313b5562836ac5787ba1018b2fee3ce7fd3f7",
+      "path": "H30-STO6G-upper-actual-20270101/SETUP-A-OPERATOR-FINAL.sha256",
+      "published_bytes": 742,
+      "published_sha256": "b73b8207fddd126cc396b226a5a313b5562836ac5787ba1018b2fee3ce7fd3f7",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 685,
+      "original_sha256": "43a3aacb74ddad456adabfedc7a4a95222bdc027ef65ab7e8077923b6c3d73f4",
+      "path": "H30-STO6G-upper-actual-20270101/SETUP-A-OPERATOR-OBSERVED-EXIT.json",
+      "published_bytes": 685,
+      "published_sha256": "43a3aacb74ddad456adabfedc7a4a95222bdc027ef65ab7e8077923b6c3d73f4",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 3378,
+      "original_sha256": "66a8b222e4c3399964e1caeaf9b6bdbf6b24c48f6b6bf71bd6c0c003c4a4416d",
+      "path": "H30-STO6G-upper-actual-20270101/SETUP-A-OPERATOR-RECEIPT.json",
+      "published_bytes": 3273,
+      "published_sha256": "c4652f5aa651c331e1d367d563057d17b52df39e7835f663c611880cb1cf12d3",
+      "workspace_prefix_replacements": 5
+    },
+    {
+      "original_bytes": 3003,
+      "original_sha256": "165f759ac8937c9be37c955748b099b55d404c214b9f77869773f7e56b93808d",
+      "path": "H30-STO6G-upper-actual-20270101/SETUP-A-RECEIPT.json",
+      "published_bytes": 3003,
+      "published_sha256": "165f759ac8937c9be37c955748b099b55d404c214b9f77869773f7e56b93808d",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 4215,
+      "original_sha256": "35e73be5537dbcdec9dffa64d23c5d1a6db78ea2f078c51f8953d178b35f5083",
+      "path": "H30-STO6G-upper-actual-20270101/SETUP-A-REVIEW.md",
+      "published_bytes": 4215,
+      "published_sha256": "35e73be5537dbcdec9dffa64d23c5d1a6db78ea2f078c51f8953d178b35f5083",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 514,
+      "original_sha256": "fee8d10b6bf48d2ac87750de60311b263bc35fceedcc47912d7e825d293db276",
+      "path": "H30-STO6G-upper-actual-20270101/SETUP-A-ROOT-OBSERVED-EXIT.json",
+      "published_bytes": 514,
+      "published_sha256": "fee8d10b6bf48d2ac87750de60311b263bc35fceedcc47912d7e825d293db276",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 650,
+      "original_sha256": "1d0128d017ae9b80b2fcd323ec9278c5f345c47f71254401cf6c3310594c3dd7",
+      "path": "H30-STO6G-upper-actual-20270101/SETUP-A-SUPPORT.sha256",
+      "published_bytes": 650,
+      "published_sha256": "1d0128d017ae9b80b2fcd323ec9278c5f345c47f71254401cf6c3310594c3dd7",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 396,
+      "original_sha256": "9eed84fa2710ff00f0929d5e569f4abf4251aa9fee05e0988551a7f678572293",
+      "path": "H30-STO6G-upper-actual-20270101/SETUP-B-FINAL.sha256",
+      "published_bytes": 396,
+      "published_sha256": "9eed84fa2710ff00f0929d5e569f4abf4251aa9fee05e0988551a7f678572293",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 742,
+      "original_sha256": "1a63fc38341d129f3456c02a5f57af4db52d1d51e2a0be849ea5b9dc743df92a",
+      "path": "H30-STO6G-upper-actual-20270101/SETUP-B-OPERATOR-FINAL.sha256",
+      "published_bytes": 742,
+      "published_sha256": "1a63fc38341d129f3456c02a5f57af4db52d1d51e2a0be849ea5b9dc743df92a",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 685,
+      "original_sha256": "d0709ebe944bfbf2778dd8a354cab71067f5af7c9654341dea3fd9f32e4235a8",
+      "path": "H30-STO6G-upper-actual-20270101/SETUP-B-OPERATOR-OBSERVED-EXIT.json",
+      "published_bytes": 685,
+      "published_sha256": "d0709ebe944bfbf2778dd8a354cab71067f5af7c9654341dea3fd9f32e4235a8",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 3378,
+      "original_sha256": "11c9330b5f200f0c55c97fca7df5340ca8c86f0a351334c194c48b1de1eb3aae",
+      "path": "H30-STO6G-upper-actual-20270101/SETUP-B-OPERATOR-RECEIPT.json",
+      "published_bytes": 3273,
+      "published_sha256": "b58c3f053d2391d6062379eb0272bb0690ba4b79eeab5c5cbeeb4bde19d346f7",
+      "workspace_prefix_replacements": 5
+    },
+    {
+      "original_bytes": 3003,
+      "original_sha256": "0093f41107976facf36b22d37e5d53f5e13d57bc0d731d779a273dbc6a260ac2",
+      "path": "H30-STO6G-upper-actual-20270101/SETUP-B-RECEIPT.json",
+      "published_bytes": 3003,
+      "published_sha256": "0093f41107976facf36b22d37e5d53f5e13d57bc0d731d779a273dbc6a260ac2",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 4082,
+      "original_sha256": "bd5b067537da5b92d1c48f5d3e0fffe1c10c95d6fdd42a7572c850a1eb19723f",
+      "path": "H30-STO6G-upper-actual-20270101/SETUP-B-REVIEW.md",
+      "published_bytes": 4082,
+      "published_sha256": "bd5b067537da5b92d1c48f5d3e0fffe1c10c95d6fdd42a7572c850a1eb19723f",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 514,
+      "original_sha256": "8c836370c31139e10a0e1cc58fadaa298167312419e73e5f86e983741f1bae1f",
+      "path": "H30-STO6G-upper-actual-20270101/SETUP-B-ROOT-OBSERVED-EXIT.json",
+      "published_bytes": 514,
+      "published_sha256": "8c836370c31139e10a0e1cc58fadaa298167312419e73e5f86e983741f1bae1f",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 650,
+      "original_sha256": "b8d637b8edea191467b066af7bb26658e373cc5f674a45da28a6e498c4f96c6d",
+      "path": "H30-STO6G-upper-actual-20270101/SETUP-B-SUPPORT.sha256",
+      "published_bytes": 650,
+      "published_sha256": "b8d637b8edea191467b066af7bb26658e373cc5f674a45da28a6e498c4f96c6d",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 48939,
+      "original_sha256": "a5eda77125d01578caa2794c7c990dcce1c2dd5e1b53d3dbdb3479b4951f894e",
+      "path": "H30-STO6G-upper-actual-20270101/root-run.py",
+      "published_bytes": 48939,
+      "published_sha256": "a5eda77125d01578caa2794c7c990dcce1c2dd5e1b53d3dbdb3479b4951f894e",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 1325,
+      "original_sha256": "1211dd7a8189d8ef38422ade33e3c55d88ab1f70ebdbcf972aab2ac71ca2a35c",
+      "path": "H30-STO6G-upper-actual-external-20270101/A-GENERIC/AUTH.json",
+      "published_bytes": 1325,
+      "published_sha256": "1211dd7a8189d8ef38422ade33e3c55d88ab1f70ebdbcf972aab2ac71ca2a35c",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 2570,
+      "original_sha256": "707050764e1d0408ba8ed247643cbe0484872482d9d07057f1b8f6004cff1633",
+      "path": "H30-STO6G-upper-actual-external-20270101/A-GENERIC/LAUNCH.json",
+      "published_bytes": 2465,
+      "published_sha256": "4ddbe92dcc4b4dd2fab414a9944f776ce10cec0da4d8cb00b901aaefacb4f00e",
+      "workspace_prefix_replacements": 5
+    },
+    {
+      "original_bytes": 0,
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path": "H30-STO6G-upper-actual-external-20270101/A-GENERIC/OBSERVER.stderr",
+      "published_bytes": 0,
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 0,
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path": "H30-STO6G-upper-actual-external-20270101/A-GENERIC/OBSERVER.stdout",
+      "published_bytes": 0,
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 48476,
+      "original_sha256": "f6a01ae0a77a942b29d206f67f77adf34ac640f9f63307fad6afddafb008341c",
+      "path": "H30-STO6G-upper-actual-external-20270101/A-GENERIC/TREE.jsonl",
+      "published_bytes": 48476,
+      "published_sha256": "f6a01ae0a77a942b29d206f67f77adf34ac640f9f63307fad6afddafb008341c",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 170,
+      "original_sha256": "e26c21116709790f24013b1f6cf440943192a57bed3629a9553762a1d255d3a1",
+      "path": "H30-STO6G-upper-actual-external-20270101/EXTERNAL-PRELOCK.sha256",
+      "published_bytes": 170,
+      "published_sha256": "e26c21116709790f24013b1f6cf440943192a57bed3629a9553762a1d255d3a1",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 1061,
+      "original_sha256": "61024191c53784a63f5b1f70eb75a9f73dabab2784ffc804103ef137abdae2d5",
+      "path": "H30-STO6G-upper-actual-external-20270101/EXTERNAL-SOURCE-REVIEW.md",
+      "published_bytes": 1061,
+      "published_sha256": "61024191c53784a63f5b1f70eb75a9f73dabab2784ffc804103ef137abdae2d5",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 43062,
+      "original_sha256": "edc35c821012f2dc6b327002b811f1eb146aa1383a65a5029b8d62ec3f4401df",
+      "path": "H30-STO6G-upper-actual-external-20270101/external.py",
+      "published_bytes": 43062,
+      "published_sha256": "edc35c821012f2dc6b327002b811f1eb146aa1383a65a5029b8d62ec3f4401df",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 1760,
+      "original_sha256": "f52e6a7636589277d590e4f244c397350bf7a1ffa2125894724fe9c5c1bf8d5b",
+      "path": "H30-STO6G-upper-actual-observer-20270101/A-GENERIC/LAUNCH.json",
+      "published_bytes": 1718,
+      "published_sha256": "77cccbc3d1e2d3309528f1afebbd04c466e01d97f2af33fe074bf965467765f9",
+      "workspace_prefix_replacements": 2
+    },
+    {
+      "original_bytes": 642,
+      "original_sha256": "2503abc0df5c4b9a1700fa9f5e9cbb4099d57c762cebf96b7a39addfdd085e1c",
+      "path": "H30-STO6G-upper-actual-observer-20270101/A-GENERIC/OBSERVED-EXIT.json",
+      "published_bytes": 642,
+      "published_sha256": "2503abc0df5c4b9a1700fa9f5e9cbb4099d57c762cebf96b7a39addfdd085e1c",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 0,
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path": "H30-STO6G-upper-actual-observer-20270101/A-GENERIC/OUTER.stderr",
+      "published_bytes": 0,
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 134,
+      "original_sha256": "cd84cef824e4c1c046090adf2fb333c0a38a3f6045030830e6ce2cc381579a00",
+      "path": "H30-STO6G-upper-actual-observer-20270101/A-GENERIC/OUTER.stdout",
+      "published_bytes": 134,
+      "published_sha256": "cd84cef824e4c1c046090adf2fb333c0a38a3f6045030830e6ce2cc381579a00",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 461,
+      "original_sha256": "9eb09c87f5f16e01632b33255ec7915384e5dafbf06a9641b8ec2a1d3d92923e",
+      "path": "H30-STO6G-upper-actual-observer-20270101/A-GENERIC/START.json",
+      "published_bytes": 461,
+      "published_sha256": "9eb09c87f5f16e01632b33255ec7915384e5dafbf06a9641b8ec2a1d3d92923e",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 36387,
+      "original_sha256": "b5389f277d72502739cdc9744bc81bae773600a0b81d1f1581a4a09be0cc3d5c",
+      "path": "H30-STO6G-upper-actual-observer-20270101/A-GENERIC/TREE.jsonl",
+      "published_bytes": 36387,
+      "published_sha256": "b5389f277d72502739cdc9744bc81bae773600a0b81d1f1581a4a09be0cc3d5c",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 170,
+      "original_sha256": "9b3b80f02ae8a20b01929138998895da2c895b0e7ba5da1e0858daa97ed3997c",
+      "path": "H30-STO6G-upper-actual-observer-20270101/OBSERVER-PRELOCK.sha256",
+      "published_bytes": 170,
+      "published_sha256": "9b3b80f02ae8a20b01929138998895da2c895b0e7ba5da1e0858daa97ed3997c",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 1061,
+      "original_sha256": "61024191c53784a63f5b1f70eb75a9f73dabab2784ffc804103ef137abdae2d5",
+      "path": "H30-STO6G-upper-actual-observer-20270101/OBSERVER-SOURCE-REVIEW.md",
+      "published_bytes": 1061,
+      "published_sha256": "61024191c53784a63f5b1f70eb75a9f73dabab2784ffc804103ef137abdae2d5",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 45338,
+      "original_sha256": "648f18cb22495e0d20badae9ef946f1c324711b6f5048611ad0d1964b77dd199",
+      "path": "H30-STO6G-upper-actual-observer-20270101/observer.py",
+      "published_bytes": 45338,
+      "published_sha256": "648f18cb22495e0d20badae9ef946f1c324711b6f5048611ad0d1964b77dd199",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 904,
+      "original_sha256": "8ee1ebad2ea37f0609546c910ee60786ce3e9a0fa8511a66e730cbdd171a695f",
+      "path": "H30-STO6G-upper-actual-outer-20270101/A-GENERIC/AUTH.json",
+      "published_bytes": 904,
+      "published_sha256": "8ee1ebad2ea37f0609546c910ee60786ce3e9a0fa8511a66e730cbdd171a695f",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 392,
+      "original_sha256": "f12a47644dc12804aea9288126edf8af354e8ed0ee406bafc88795f2efc7f98d",
+      "path": "H30-STO6G-upper-actual-outer-20270101/A-GENERIC/FINAL.sha256",
+      "published_bytes": 392,
+      "published_sha256": "f12a47644dc12804aea9288126edf8af354e8ed0ee406bafc88795f2efc7f98d",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 6328,
+      "original_sha256": "03c727dd716e67bb54730147faa8cd377700905d2b27831ec72adef700711568",
+      "path": "H30-STO6G-upper-actual-outer-20270101/A-GENERIC/MONITOR.jsonl",
+      "published_bytes": 6328,
+      "published_sha256": "03c727dd716e67bb54730147faa8cd377700905d2b27831ec72adef700711568",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 828,
+      "original_sha256": "a59a37601b4be4f6fbf9a1d0eda520d63796695eba5ab0296ddd8c7bd044e6f3",
+      "path": "H30-STO6G-upper-actual-outer-20270101/A-GENERIC/ROOT.stderr",
+      "published_bytes": 765,
+      "published_sha256": "66e47bc87d895a9bf9a0295ddcdcb909af2b434b91461ab2d845f6c83283ddac",
+      "workspace_prefix_replacements": 3
+    },
+    {
+      "original_bytes": 0,
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path": "H30-STO6G-upper-actual-outer-20270101/A-GENERIC/ROOT.stdout",
+      "published_bytes": 0,
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 1241,
+      "original_sha256": "7db075fd8b63fc21afe816b512daefe21619aeb60ea211b5d1998fa316ca1904",
+      "path": "H30-STO6G-upper-actual-outer-20270101/A-GENERIC/TERMINAL.json",
+      "published_bytes": 1241,
+      "published_sha256": "7db075fd8b63fc21afe816b512daefe21619aeb60ea211b5d1998fa316ca1904",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 168,
+      "original_sha256": "251e8527b7602744591aa233a4932609c49d28cbe152c5604c3d3bb3d2574c9f",
+      "path": "H30-STO6G-upper-actual-outer-20270101/OUTER-PRELOCK.sha256",
+      "published_bytes": 168,
+      "published_sha256": "251e8527b7602744591aa233a4932609c49d28cbe152c5604c3d3bb3d2574c9f",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 1005,
+      "original_sha256": "9d8d36236bc9cfa5b9e9c6f28fee8d6b199faf397776545f797e6ce28261d748",
+      "path": "H30-STO6G-upper-actual-outer-20270101/OUTER-SOURCE-REVIEW.md",
+      "published_bytes": 1005,
+      "published_sha256": "9d8d36236bc9cfa5b9e9c6f28fee8d6b199faf397776545f797e6ce28261d748",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 31161,
+      "original_sha256": "f41fec27bd986d3c0a3aef88221ce2b6310a42fda933f4a4dadd26dc0f7529d9",
+      "path": "H30-STO6G-upper-actual-outer-20270101/outer-run.py",
+      "published_bytes": 31161,
+      "published_sha256": "f41fec27bd986d3c0a3aef88221ce2b6310a42fda933f4a4dadd26dc0f7529d9",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 60456,
+      "original_sha256": "539065641fb35a24eacb7a5bb1f7855602671963d615fa2c18e9419a0b9fb0d1",
+      "path": "H30-STO6G-upper-actual-shell-20270101/A-GENERIC/ACTOR-TREE.jsonl",
+      "published_bytes": 60456,
+      "published_sha256": "539065641fb35a24eacb7a5bb1f7855602671963d615fa2c18e9419a0b9fb0d1",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 887,
+      "original_sha256": "79ea22f4388ce454f9fd422ca615706be8e7706bc9465ee1e28623e4c24034a5",
+      "path": "H30-STO6G-upper-actual-shell-20270101/A-GENERIC/ACTOR.stderr",
+      "published_bytes": 824,
+      "published_sha256": "0dbfc2594e57b8b8b248c1801685ddfb62e1f3ec29520b137381fd8221f8e0ee",
+      "workspace_prefix_replacements": 3
+    },
+    {
+      "original_bytes": 0,
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path": "H30-STO6G-upper-actual-shell-20270101/A-GENERIC/ACTOR.stdout",
+      "published_bytes": 0,
+      "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 1238,
+      "original_sha256": "781b5d9d3c0a8d3be423f09f43a728596a91d2f2bf99784d4c9ec923e68df175",
+      "path": "H30-STO6G-upper-actual-shell-20270101/A-GENERIC/ROOT-AUTH.json",
+      "published_bytes": 1238,
+      "published_sha256": "781b5d9d3c0a8d3be423f09f43a728596a91d2f2bf99784d4c9ec923e68df175",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 2061,
+      "original_sha256": "9ef793d9026f852b586035d8d86f8bea9598f2595337daf177ea093f86f46d74",
+      "path": "H30-STO6G-upper-actual-shell-20270101/A-GENERIC/ROOT-LAUNCH.json",
+      "published_bytes": 1956,
+      "published_sha256": "b626cd803f17a2fb0d97bd0198e068f3bcfc978eb14ee79ff70e7da17b5c786b",
+      "workspace_prefix_replacements": 5
+    },
+    {
+      "original_bytes": 163,
+      "original_sha256": "f6254b60bdb17b2eef3f3a735fa872baa3ffd9f40233c1e7b3a3dc997903ce1c",
+      "path": "H30-STO6G-upper-actual-shell-operator-20270101/PRELOCK.sha256",
+      "published_bytes": 163,
+      "published_sha256": "f6254b60bdb17b2eef3f3a735fa872baa3ffd9f40233c1e7b3a3dc997903ce1c",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 975,
+      "original_sha256": "e20c095eb5b281b18a70d97ad18e5fb61fd38bbf2056ae4a0db8770c58681eff",
+      "path": "H30-STO6G-upper-actual-shell-operator-20270101/SOURCE-REVIEW.md",
+      "published_bytes": 975,
+      "published_sha256": "e20c095eb5b281b18a70d97ad18e5fb61fd38bbf2056ae4a0db8770c58681eff",
+      "workspace_prefix_replacements": 0
+    },
+    {
+      "original_bytes": 42610,
+      "original_sha256": "248f2a39314fa4a9a97be8fd8b452d53e7e55b33406ae61f9474854cf7bd638c",
+      "path": "H30-STO6G-upper-actual-shell-operator-20270101/root-shell.py",
+      "published_bytes": 42610,
+      "published_sha256": "248f2a39314fa4a9a97be8fd8b452d53e7e55b33406ae61f9474854cf7bd638c",
+      "workspace_prefix_replacements": 0
+    }
+  ],
+  "original_manifest_sha256": "d9c4d815e55bf7866864cdb9e4c6b62d82ffaa71e4a2bb3385ec6e4b63a4bc4d",
+  "redaction": "Only workspace prefix in text transport paths changed to /WORKSPACE; no mathematical/generic evidence bytes changed. Absolute external capture filenames mapped into external-root/."
+}

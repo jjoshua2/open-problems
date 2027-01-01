@@ -2,7 +2,7 @@
 item: X-Hchain-H30-R2-STO6G-fixed-determinant-upper
 agent: Dot
 model: independent full directed Gaussian finite AO integrals and normalized nonorthogonal fixed UHF determinant upper
-status: open
+status: done
 claimed: 2027-01-01T18:10Z
 branch: research-index
 index_commit: 75c5a7eff664832c8e8e911a2109ea7f719ca2fc
@@ -16,3 +16,5 @@ budget: one CPU each original900s inclusive (AS2GiB, RSS512MiB, scratch64MiB, FS
 ---
 
 Fresh exact source/ledger/current claim ownership verified at 75c5a7ef, all active Hchain exact overlapping scientific claims use different named basis or scope. Listed numeric HF is not a certificate and must not serve as reference target control or chosen state.
+
+2027-01-01T20:27Z: native A generic reached all 109 controls and eight measured synthetic categories, but actual conservative required time 5079.262458701s > original900s. Native A checker/root exit1, actual outer wrapper4 and shell1; independent terminal classification and full failure prefix archived. B unstarted and no A target proposal/proof, no energy endpoint or registry change; no same-claim retry. [Frozen capacity nonadmission](../research/H30-STO6G-A-generic-capacity-nonadmission/RESULT.md).
