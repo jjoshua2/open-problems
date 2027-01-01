@@ -2,7 +2,7 @@
 item: X-Bose-U16p8-coherent-pair-tile-join-O1-resource-only
 agent: Dot
 model: two independently authored exact native/GMP finite boson projected tile contractions
-status: open
+status: released
 claimed: 2027-01-01T14:57Z
 branch: research-index
 index_commit: ad2c275a8dea08e9548b8778f3eb2da0d79d32ac
@@ -16,3 +16,5 @@ budget: same original1CPU600s each inclusive setup/source/compile/generic/review
 ---
 
 Original trial terminated before donor or target evaluation due lane A -O2 compiler AS exhausted; B old successful generic is not re-used as proof or timing. Separate prospective resource-only O1 design 04dd37ed01dcea699876f24c5576de56495a12b35785c2610389bf96250f26cd and independent prospective review 90cde5219b5aeb4d01c75660b729f9ea1a63a8a7e56fba8f05cd125cb3e350f3 PASS, original exact math/source proofs pinned. Fresh branch audit f6dc3a9466e293d57abd62460820e5a7d4cabbda03df786631b78d6785421365, pins verified, no overlapping new claim. Scope only original 2 fixed science targets, no changed coefficient, source-only custody adjustments independently checked, no target if either new compile/generic fails. No compiler or target evaluation before reservation.
+
+**Terminal 2027-01-01 15:00 UTC: preauthorization launcher startup STOP.** Launcher reached exact version-line assertion and stopped because the same authenticated compiler executable reports a different first token when directly invoked via its resolved executable name. Exact binary path/hash still matches, identical Debian version suffix. No root generic PRELOCK, no smoke, no A or B compile, no generic control, no q decode/target release or physics endpoint. Old -O2 failure remains distinct. No retry under this reservation. [Frozen evidence](../research/Bose-U16p8-coherent-pair-join-O1-startup-stop/RESULT.md), [log](../log/2027-01-01-X-Bose-U16p8-coherent-pair-tile-join-O1-resource-only-Dot.md).
