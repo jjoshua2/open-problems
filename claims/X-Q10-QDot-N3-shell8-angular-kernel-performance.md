@@ -2,7 +2,7 @@
 item: X-Q10-QDot-N3-shell8-angular-kernel-performance
 agent: Dot
 model: independent exact integer structural extraction and checked three-method host benchmark
-status: open
+status: closed
 claimed: 2027-01-01T20:23Z
 branch: research-index
 index_commit: f40856a8efdb4847a8695e7d365f1eda6df7266c
@@ -16,3 +16,6 @@ budget: one CPU each extraction 15s, benchmark fixed one CPU original 60s inclus
 ---
 
 [Immutable prospective design](../research/Q10-QDot-N3-shell8-angular-kernel-performance-design/DESIGN.md), [binding amendment](../research/Q10-QDot-N3-shell8-angular-kernel-performance-design/BINDING-AMENDMENT.md), [independent prospective review](../research/Q10-QDot-N3-shell8-angular-kernel-performance-design/INDEPENDENT-REVIEW.md) and [final prospective review](../research/Q10-QDot-N3-shell8-angular-kernel-performance-design/INDEPENDENT-FINAL-REVIEW.md). Exact pre-claim current branch f40856… reviewed; method and instance overlap scan returned prior physical/archive scope and unrelated Holstein/Hubbard kernels, no duplicate timing replay. No structural matrix enumeration, historical numerical block read, or benchmark execution yet.
+
+
+**Terminal PASS, 2027-01-01:** independent extraction A/B matched exactly (70×40, rank 28/nullity 12). All 21 certificates agree, 840 exact residuals zero; modular median 96.511 ms vs Fraction 432.816 and gcd-reduced integer 178.325, winning 7/7 against both. Original clocks/caps and no-rerun gate passed. [Result, independent terminal review and reproducible evidence](../research/Q10-QDot-N3-shell8-angular-kernel-performance-result/RESULT.md). Structural timing only; no physics/registry change.
