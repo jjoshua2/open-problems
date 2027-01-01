@@ -16,20 +16,44 @@ import spin_receipts
 HERE = reader.HERE
 ROWS = {int(r["pr"]): r for r in reader.table("pairs.csv")}
 RECOVERY_RUN = "53061658974"
+SPLIT_RUN = "53085787124"
+FIRST_17 = "164385700315"
+
+
+def second_job(rows):
+    # Add a recovery-second row only for the host that actually ran the
+    # second scorer. CPU preflights and skipped jobs never supply cards.
+    extra = [r for r in rows if r["attempt"] == "recovery-second"]
+    if not extra:
+        return None
+    r = extra[0]
+    reader.check(len(extra) == 1 and r["run"] == SPLIT_RUN and r["pr"] == "17"
+                 and r["batch"] == "" and r["job"].isdigit() and r["job"] != FIRST_17,
+                 "invalid #17 second job")
+    return r["job"]
+
+
+MANIFEST = reader.table("workflow_jobs.csv")
+SECOND_17 = second_job(MANIFEST)
 
 
 def jobs():
     """Bind every hosted attempt to the returned Actions job, including failed batches."""
     expected = {(r["run"], pr): r["batch"] for pr, r in ROWS.items() if r["run"] != "local"}
     expected[RECOVERY_RUN, 523] = ""
+    expected[SPLIT_RUN, 17] = ""
+    roles = {RECOVERY_RUN: "recovery", SPLIT_RUN: "recovery-first"}
     out = {}
-    for r in reader.table("workflow_jobs.csv"):
+    for r in MANIFEST:
+        if r["attempt"] == "recovery-second":
+            continue
         key = r["run"], int(r["pr"])
         reader.check(key not in out and expected.get(key) == r["batch"] and r["job"].isdigit()
-                     and r["attempt"] == ("recovery" if r["run"] == RECOVERY_RUN else "original"),
+                     and r["attempt"] == roles.get(r["run"], "original"),
                      f"wrong job manifest row {key}")
         out[key] = r["job"]
     reader.check(out.keys() == expected.keys(), "incomplete job manifest")
+    reader.check(out[SPLIT_RUN, 17] == FIRST_17, "wrong first job for #17")
     return out
 
 
@@ -97,10 +121,15 @@ def details(pr, path):
     reader.check(group.keys() <= allowed, f"unexpected file in {rel}")
     meta = group["plan"]["provenance"]
     recovered = (pr == 523 and meta["verifier_commit"] == reader.RECOVERY_523[0])
-    if run != (RECOVERY_RUN if recovered else row["run"]):
+    split = pr == 17 and meta["verifier_commit"] == reader.RECOVERY_17
+    if split and SECOND_17 is None:
+        reader.check(group.get("summary", {}).get("failed_stage") == "first"
+                     and "second" not in group and "entry" not in group, "handoff is not a pair")
+    if run != (SPLIT_RUN if split else RECOVERY_RUN if recovered else row["run"]):
         raise ValueError(f"wrong workflow for {rel}")
     if run != "local":
-        reader.check(rel.parts == ("jobs", run, JOBS[run, pr], str(pr)), f"wrong job for {rel}")
+        job = SECOND_17 if split and SECOND_17 is not None else JOBS[run, pr]
+        reader.check(rel.parts == ("jobs", run, job, str(pr)), f"wrong job for {rel}")
     if row["checkpoint_sha256"] != meta["checkpoint_sha256"] or [
             int(row[k]) for k in ("seed1", "seed2")] != group["plan"]["seeds"]:
         raise ValueError(f"wrong inputs for {rel}")

@@ -16,3 +16,5 @@ budget: Up to 30 minutes of wall time for bounded timing checks. At most one rep
 ---
 
 [Original screen](../audit/verifier-dec31-release/jobs/53057245032/164293382636/17/summary.json) remains final for that attempt. No resumed private state. The earlier X-pair24 and refit claims are done. This task checks runtime only for the frozen December 31 pair. No refit, live pin change or submission.
+
+**December 31, 11:03 p.m. Eastern.** [Timing and controls](../log/2026-12-31-X-verifier-17-runtime-Codex.md) support splitting after a full first card. The only replacement is [run 53085787124](https://github.com/jjoshua2/verifier/actions/runs/53085787124) at 43132af71effbc1088281e8a71705c8110becaf1. Keep this reservation until the outcome is archived. Do not start another.

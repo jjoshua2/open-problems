@@ -1,0 +1,5 @@
+{"python": "3.12.16", "numpy": "2.5.3", "jax": "0.8.3", "affinity": [0, 1, 2, 3]}
+{"method": "revrev", "move_s": 0.09642203992000077, "chunk": 8, "scratch_bytes_per_worker": 209786672}
+{"moves": "all", "method": "revrev", "seconds_per_move": 0.09642203992000077, "seconds_per_row": 0.10176174425781248, "rows": 128, "projected_hours_at_1_and_1_25": [2.4134780210456928, 2.426869971034582]}
+{"method": "fdpsi", "move_s": 0.09953497260000177, "chunk": 8, "scratch_bytes_per_worker": 17759368}
+{"moves": "one", "method": "fdpsi", "seconds_per_move": 0.09953497260000177, "seconds_per_row": 0.07068537092187555, "rows": 128, "projected_hours_at_1_and_1_25": [3.8565597116862778, 4.3680588764362875]}

@@ -36,6 +36,10 @@ RUNS = {
 RECOVERY_523 = ("a1b6772e3de020f549a8d56dc3c957336804bb4c",
                 "e6ebdf7aa2ea17abe4a3de4c26d0f1cb205e2717138ba6520cb4fdbce67f084c")
 
+# One split attempt with the same scorer digest as flags. The orchestration
+# commit, plan and job are different. Never treat the first handoff as a pair.
+RECOVERY_17 = "43132af71effbc1088281e8a71705c8110becaf1"
+
 MEASUREMENTS = ("instance_id", "hamiltonian_sha256", "seed", "energy_per_site", "sigma_per_site",
                 "status", "qualified", "n_samples", "wall_s", "state_hash", "variant", "verifier")
 
@@ -134,6 +138,15 @@ def validate(pr, group):
     recovered = pr == 523 and meta.get("verifier_commit") == RECOVERY_523[0]
     if recovered:
         commit, digest = RECOVERY_523
+    if pr == 17 and meta.get("verifier_commit") == RECOVERY_17:
+        commit, hours = RECOVERY_17, 5.25
+        check(plan["inputs"] == ["--state", "jax:original/state.py:build", "--params",
+                                 "original/params.npz", "--chunk-size", "8"]
+              and plan["continues"] is True and plan["instance_file"] == "original/instance.json"
+              and plan["runtime"]["env"]["JAX_ENABLE_X64"] == "1"
+              and meta["heg_workers"] == "auto" and meta["heg_crowding"] is True
+              and meta["heg_spin_order"] is True and meta["heg_spin_swaps"] is True,
+              "wrong #17 recovery plan")
     check(plan["instance_id"] == inst and plan["mode"] == "research" and plan["seeds"] == seeds
           and plan["max_hours"] == hours and meta["verifier_commit"] == commit
           and meta["verifier_sha256"] == digest and meta["instance_sha256"] == pin["instance_sha256"]

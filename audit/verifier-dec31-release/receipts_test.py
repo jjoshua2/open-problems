@@ -85,9 +85,36 @@ class SampledControlTest(unittest.TestCase):
 
 
 class LedgerTest(unittest.TestCase):
+    def test_17_distinct_handoff(self):
+        root = reader.HERE / "jobs/53057245032/164293382636/17"
+        group = {p.stem: json.loads(p.read_text()) for p in root.glob("*.json")}
+        self.assertEqual(reader.validate(17, group)[0], "failed")
+        plan = group["plan"]
+        plan["provenance"]["verifier_commit"] = reader.RECOVERY_17
+        with self.assertRaisesRegex(ValueError, "recovery plan"):
+            reader.validate(17, group)
+        plan["max_hours"] = 5.25
+        plan["inputs"].extend(["--chunk-size", "8"])
+        with self.assertRaisesRegex(ValueError, "wrong first measurement"):
+            reader.validate(17, group)
+        self.assertEqual(reader.validate(17, {"plan": plan})[0], "partial")
+        plan["seeds"][1] += 1
+        with self.assertRaisesRegex(ValueError, "seeds"):
+            reader.validate(17, {"plan": plan})
+
+    def test_split_host_selection(self):
+        row = dict(attempt="recovery-second", pr="17", run=ledger.SPLIT_RUN, batch="", job="12345")
+        self.assertIsNone(ledger.second_job([]))
+        self.assertEqual(ledger.second_job([row]), "12345")
+        for rows in ([row, row], [dict(row, job=ledger.FIRST_17)], [dict(row, pr="16")]):
+            with self.assertRaises(ValueError):
+                ledger.second_job(rows)
+
     def test_actual_jobs_including_recovery(self):
-        self.assertEqual(len(ledger.JOBS), 69)
-        self.assertEqual(len(set(ledger.JOBS.values())), 47)
+        self.assertEqual(len(ledger.JOBS), 70)
+        self.assertEqual(len(set(ledger.JOBS.values())), 48)
+        self.assertEqual(ledger.JOBS[ledger.SPLIT_RUN, 17], "164385700315")
+        self.assertEqual(ledger.JOBS["53057245032", 17], "164293382636")
         self.assertEqual(ledger.JOBS["53055132951", 523], "164286548746")
         self.assertEqual(ledger.JOBS[ledger.RECOVERY_RUN, 523], "164307875252")
         path = reader.HERE / "jobs/53055132951/164286548746/523"
