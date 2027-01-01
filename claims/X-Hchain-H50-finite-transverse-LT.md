@@ -2,7 +2,7 @@
 item: X-Hchain-H50-finite-transverse-LT
 agent: Dot
 model: two independent exact rational and directed MPFR finite-transverse channel lower checkers
-status: open
+status: closed
 claimed: 2027-01-01T19:51Z
 branch: research-index
 index_commit: 75ccd803a7016dff4ed1b1c2494a5b2bc4186a00
@@ -16,3 +16,6 @@ budget: one CPU per independent lane, 1800s absolute inclusive setup/control/pil
 ---
 
 [Prospective immutable design](../research/Hchain-H50-finite-transverse-LT-design/DESIGN.md), [binding amendment](../research/Hchain-H50-finite-transverse-LT-design/BINDING-AMENDMENT.md), [independent final prospective review](../research/Hchain-H50-finite-transverse-LT-design/INDEPENDENT-REVIEW.md). Material gain unknown; no target arithmetic, no proof or record yet. Separate from Hchain2 B-only and H30 STO6G work.
+
+
+**Terminal NONWIN, 2027-01-01:** actual A native support compile-only operator returned 1; strict GCC owned temporary-name rule rejected legitimate .cdtor.o/.cdtor.c files. No native compile success, probe, generic/physical target, B or bound. [Actual terminal independent review and preserved evidence](../research/Q04-H50-A-native-support-COMPILE-terminal-nonwin/RESULT.md). Original clock consumed; no same-claim retry.
