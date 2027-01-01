@@ -1,0 +1,189 @@
+--- old/adapter.py
++++ new/adapter.py
+@@ -33,14 +33,43 @@
+ def synthetic_parameters(r,tx,ty):
+     global R,TX,TY,L
+     R,TX,TY=r,tx,ty;L=(r*r+tx*tx)*(r*r+ty*ty)
++SOURCE_CAP=2*2**20
++ENCODED_CAP=5*(1<<20)//4
++SOURCE_GIT='f766898207650b47ca32b26c62362490334251ce'
++SOURCE_SHA='b949ae24c8cbd3134ec07051d1485333a84f8c85c2e831d56309c30c66683613'
++def extract_payload(source,expected_git,expected_sha):
++    # Identical production and unrelated fixture parser. Never execute source.
++    check(type(source) is bytes and 0<len(source)<=SOURCE_CAP,'packed source cap')
++    check(hashlib.sha1(b'blob '+str(len(source)).encode()+b'\0'+source).hexdigest()==expected_git and
++          hashlib.sha256(source).hexdigest()==expected_sha,'packed source hashes')
++    try:t=ast.parse(source)
++    except (SyntaxError,ValueError,TypeError) as ex:raise ValueError('packed source AST') from ex
++    xs=[x for x in t.body if isinstance(x,ast.Assign) and len(x.targets)==1 and
++        isinstance(x.targets[0],ast.Name) and x.targets[0].id=='STRIP']
++    check(len(xs)==1 and isinstance(xs[0].value,ast.Constant) and type(xs[0].value.value) is bytes,'packed source bytes literal')
++    permitted=xs[0].targets[0]
++    for n in ast.walk(t):
++        if isinstance(n,ast.Name) and n.id=='STRIP' and not isinstance(n.ctx,ast.Load):
++            check(n is permitted and isinstance(n.ctx,ast.Store),'other STRIP name binding')
++        if isinstance(n,ast.Attribute) and n.attr=='STRIP' and not isinstance(n.ctx,ast.Load):
++            raise ValueError('other STRIP attribute binding')
++        if isinstance(n,ast.arg):check(n.arg!='STRIP','STRIP argument binding')
++        if isinstance(n,ast.alias):check(n.asname!='STRIP' and n.name.split('.')[0]!='STRIP','STRIP import binding')
++        if isinstance(n,(ast.FunctionDef,ast.AsyncFunctionDef,ast.ClassDef,ast.ExceptHandler,ast.MatchAs,ast.MatchStar)):
++            check(n.name!='STRIP','other STRIP named binding')
++        if isinstance(n,ast.MatchMapping):check(n.rest!='STRIP','STRIP match binding')
++        if isinstance(n,(ast.Global,ast.Nonlocal)):check('STRIP' not in n.names,'STRIP declaration')
++        if type(n).__name__ in ('TypeVar','ParamSpec','TypeVarTuple'):check(n.name!='STRIP','STRIP type parameter binding')
++    value=xs[0].value.value
++    check(0<len(value)<=ENCODED_CAP,'packed encoded size cap')
++    payload=value.decode('ascii',errors='strict')
++    check(payload.encode('ascii',errors='strict')==value,'packed ASCII roundtrip')
++    return payload
+ def read_payload():
+-    source=Path('source/run.py').read_bytes()
+-    check(hashlib.sha1(b'blob '+str(len(source)).encode()+b'\0'+source).hexdigest()=='f766898207650b47ca32b26c62362490334251ce','packed source hash')
+-    t=ast.parse(source)
+-    xs=[x for x in t.body if isinstance(x,ast.Assign) and any(isinstance(q,ast.Name) and q.id=='STRIP' for q in x.targets)]
+-    check(len(xs)==1 and isinstance(xs[0].value,ast.Constant) and isinstance(xs[0].value.value,str),'packed source literal')
+-    # Author target launcher must separately check root release before calling.
+-    return xs[0].value.value
++    # Author target launcher separately checks exact root release before calling.
++    p=Path('source/run.py')
++    check(0<p.stat().st_size<=SOURCE_CAP,'packed source file cap')
++    return extract_payload(p.read_bytes(),SOURCE_GIT,SOURCE_SHA)
+ def isometry(x):
+     check(x.shape[0] >= x.shape[1])
+     q, r = np.linalg.qr(x.astype(float))
+--- old/generic_controls.py
++++ new/generic_controls.py
+@@ -1,4 +1,4 @@
+-"""Exact unrelated generic controls; never calls read_payload or target_parameters."""
++"""Exact unrelated generic controls; never calls actual read_payload or target_parameters."""
+ from fractions import Fraction as F
+ from pathlib import Path
+ import numpy as np, math, json, itertools,time
+@@ -7,7 +7,7 @@
+ Q=K.Q
+ SCHEMA=('signed_mul','negative_floor','max_digit_cancellation','inner_object','reject_dtype','reject_range','reject_shape','reject_overflow',
+         'scalar_0d_chain','gram_positive','gram_negative','stationary_psd','stationary_bad','stationary_completion','nonhermitian_dense','entangled_source_rdm','exact_geometry','mutation_missing_bond',
+-        'rotation_exact','full_clifford_reference','dense_full_reference','decoder_generic','decoder_bad','schema_complete')
++        'rotation_exact','full_clifford_reference','dense_full_reference','decoder_generic','decoder_adjacent_bytes','decoder_bad','decoder_source_mutations','schema_complete')
+ def reject(fn):
+     try:fn()
+     except (ValueError,ArithmeticError,AssertionError,OverflowError):return True
+@@ -149,19 +149,94 @@
+    return {'point':str(est),'reference':str(ref),'error':str(er),'oracle':rec,'bonds':len(rows0)}
+   finally:A.D=old
+  case('dense_full_reference',dense_full)
+- def decoder():
++ def fixture_hashes(src):
++  import hashlib
++  return hashlib.sha1(b'blob '+str(len(src)).encode()+b'\0'+src).hexdigest(),hashlib.sha256(src).hexdigest()
++ def fixture_packed():
+   import base64,lzma
+   d=1;n=A.W*d*(3*d-1)//2
+   meta=np.zeros((A.W,d,2),dtype='<u2');g=np.stack([np.eye(16,dtype='<i8')]*4)
+   p=g.tobytes()+meta.tobytes()+bytes(12*((n+7)//8))
+-  z=base64.b85encode(lzma.compress(p)).decode()
+-  ws,gs=A.recover(z,d);K.check(len(ws)==6 and all(x.shape==(2,1) for x in ws) and gs.shape==(4,16,16),'generic decoder')
+-  return {'rows':len(ws),'payload_bytes':len(p)}
++  return p,base64.b85encode(lzma.compress(p))
++ def literal_source(z,adjacent=False):
++  if adjacent:
++   mid=len(z)//2
++   return b'STRIP = (\n'+repr(z[:mid]).encode('ascii')+b'\n'+repr(z[mid:]).encode('ascii')+b'\n)\n'
++  return b'STRIP = '+repr(z).encode('ascii')+b'\n'
++ def extract(src):
++  return A.extract_payload(src,*fixture_hashes(src))
++ def decoder(adjacent=False):
++  import hashlib
++  p,z=fixture_packed();src=literal_source(z,adjacent);git,sha=fixture_hashes(src)
++  payload=A.extract_payload(src,git,sha)
++  K.check(payload.encode('ascii')==z,'generic exact literal bytes')
++  K.check(K.LOG is not None,'decoder raw receipt ledger')
++  offset=K.LOG.tell();ws,gs=A.recover(payload,1);K.LOG.flush()
++  with open(K.LOG.name,'r',encoding='utf8') as f:
++   f.seek(offset);ledger=[json.loads(line) for line in f]
++  raw=[r for r in ledger if r['kind']=='decoder_raw']
++  expected={'kind':'decoder_raw','bytes':len(p),'sha256':hashlib.sha256(p).hexdigest()}
++  K.check(raw==[expected],'generic matched raw receipt')
++  K.check(len(ws)==6 and all(x.shape==(2,1) for x in ws) and gs.shape==(4,16,16),'generic decoder')
++  K.check(np.array_equal(gs,np.stack([np.eye(16,dtype='<i8')]*4)),'generic decode gate exact')
++  return {'rows':len(ws),'payload_bytes':len(p),'payload_sha256':expected['sha256'],'fixture_git':git,'fixture_sha256':sha,'adjacent_bytes':adjacent}
+  case('decoder_generic',decoder)
++ case('decoder_adjacent_bytes',lambda:decoder(True))
+  def bad_decoder():
+   import base64,lzma
+-  return {'rejected':reject(lambda:A.recover(base64.b85encode(lzma.compress(bytes(8192+24))).decode(),1))}
++  return {'rejected':reject(lambda:A.recover(extract(literal_source(base64.b85encode(lzma.compress(bytes(8192+24))))),1))}
+  case('decoder_bad',bad_decoder)
++ def source_mutations():
++  import base64,lzma
++  p,z=fixture_packed();valid=literal_source(z);goodgit,goodsha=fixture_hashes(valid)
++  outcomes={}
++  def expect(name,fn):
++   try:fn()
++   except (ValueError,lzma.LZMAError,ArithmeticError,OverflowError):outcomes[name]='REJECTED';return
++   raise ValueError('expected source rejection '+name)
++  expect('wrong_source_git',lambda:A.extract_payload(valid,'0'*40,goodsha))
++  expect('wrong_source_sha',lambda:A.extract_payload(valid,goodgit,'0'*64))
++  expect('source_type_str',lambda:A.extract_payload(valid.decode('ascii'),goodgit,goodsha))
++  for name,src in [
++   ('missing_binding',b'OTHER = b"A"\n'),
++   ('duplicate_binding',valid+valid),
++   ('chained_name',b'STRIP = OTHER = b"A"\n'),
++   ('tuple_store',valid+b'STRIP, other = (1,2)\n'),
++   ('nested_binding',valid+b'def f():\n STRIP = b"A"\n'),
++   ('annotated_binding',valid+b'STRIP: bytes = b"A"\n'),
++   ('augmented_store',valid+b'STRIP += b"A"\n'),
++   ('deleted_binding',valid+b'del STRIP\n'),
++   ('walrus_store',valid+b'(STRIP := b"A")\n'),
++   ('attribute_store',valid+b'x.STRIP = b"A"\n'),
++   ('arg_binding',valid+b'def f(STRIP): pass\n'),
++   ('function_binding',valid+b'def STRIP(): pass\n'),
++   ('class_binding',valid+b'class STRIP: pass\n'),
++   ('import_alias',valid+b'import x as STRIP\n'),
++   ('import_name',valid+b'from x import STRIP\n'),
++   ('exception_binding',valid+b'try: pass\nexcept ValueError as STRIP: pass\n'),
++   ('match_name',valid+b'match x:\n case STRIP: pass\n'),
++   ('match_star',valid+b'match x:\n case [*STRIP]: pass\n'),
++   ('match_mapping',valid+b'match x:\n case {**STRIP}: pass\n'),
++   ('global_declaration',valid+b'def f():\n global STRIP\n'),
++   ('nonlocal_declaration',valid+b'def f():\n nonlocal STRIP\n'),
++   ('comprehension_store',valid+b'[1 for STRIP in []]\n'),
++   ('for_store',valid+b'for STRIP in []: pass\n'),
++   ('with_store',valid+b'with x as STRIP: pass\n'),
++   ('str_constant',b'STRIP = "A"\n'),('integer_constant',b'STRIP = 1\n'),
++   ('dynamic_call',b'STRIP = bytes(3)\n'),
++   ('binary_concat',b'STRIP = b"A" + b"B"\n'),
++   ('fstring',b'STRIP = f"A"\n'),
++   ('empty_bytes',literal_source(b'')),
++   ('nonascii_bytes',literal_source(bytes([255]))),
++   ('encoded_cap',literal_source(b'A'*(A.ENCODED_CAP+1))),
++   ('source_cap',b' '* (A.SOURCE_CAP+1))]:
++   expect(name,lambda src=src:extract(src))
++  for name,enc in [('malformed_b85',b' '),('invalid_lzma',base64.b85encode(b'bad')),
++                   ('trailing_lzma',base64.b85encode(lzma.compress(p)+b'!')),
++                   ('wrong_raw_length',base64.b85encode(lzma.compress(p+b'!')))]:
++   expect(name,lambda enc=enc:A.recover(extract(literal_source(enc)),1))
++  return {'rejected':len(outcomes),'cases':outcomes}
++ case('decoder_source_mutations',source_mutations)
+  def schema():
+   def validate(rs,labels):
+    K.check([v['case'] for v in rs]==list(labels) and all(v['pass'] is True and isinstance(v['receipt'],dict) for v in rs),'schema exact')
+--- old/SCHEMA.json
++++ new/SCHEMA.json
+@@ -1,5 +1,5 @@
+ {
+-  "count": 24,
++  "count": 26,
+   "required": [
+     "signed_mul",
+     "negative_floor",
+@@ -23,7 +23,9 @@
+     "full_clifford_reference",
+     "dense_full_reference",
+     "decoder_generic",
++    "decoder_adjacent_bytes",
+     "decoder_bad",
++    "decoder_source_mutations",
+     "schema_complete"
+   ]
+ }
