@@ -2,7 +2,7 @@
 item: X-QDot2D-N3-w4-first-quartet-bounded-Schur
 agent: Dot
 model: exact continuum bounded-Coulomb Schur and independent peer
-status: open
+status: done
 claimed: 2027-01-01T01:50Z
 branch: research-index
 index_commit: a98de2b993552e030b0949021682adad07137008
@@ -16,3 +16,5 @@ budget: 1CPU/900s/1GiB/128MiB scratch each, no GPU/target exploration, threshold
 ---
 
 Official literal source c36a58b43fec4994acc7cd16bd095f590249dbaa, prior main and pin8f93cdc52874c5da118c520485f6ce9b5d2eda16 verified. Pure spatial quartet line and odd doublet exclusion by SU2/orthogonality, cos/sin |L|2 equivalence, all infinite Q covered by shell/Jensen reserve, correct full PGQGP via P G² P. Independent prospective math/source PASS, feasibility conditional streaming moment bank and hard guards. Separate from prior N3 odd-ground and N4 scalar/dual nonwins, no target census or matrix calculation before confirmed reservation. No new ground energy, phase or official score.
+
+Independent actual FULL PASS: both complete even competitor lower Schur gates strict at fixed l, blind independent target and exact cross-basis comparison all raw/matrix congruences passed. First distinct excitation uniquely a spatial S3/2 L0 COM0 reflection-odd quartet; full multiplicity4, inherited gap bracket. [Exact result and both full archives](../research/certified-QDot2D-N3-w4-first-quartet-bounded-Schur/RESULT.md).
