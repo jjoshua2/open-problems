@@ -1,0 +1,17 @@
+momentum (0, 0) all 1225 complex B/A cells and 35 leading determinants identical
+momentum (0, 1) all 1225 complex B/A cells and 35 leading determinants identical
+momentum (0, 2) all 1225 complex B/A cells and 35 leading determinants identical
+momentum (0, 3) all 1225 complex B/A cells and 35 leading determinants identical
+momentum (1, 0) all 1225 complex B/A cells and 35 leading determinants identical
+momentum (1, 1) all 1225 complex B/A cells and 35 leading determinants identical
+momentum (1, 2) all 1225 complex B/A cells and 35 leading determinants identical
+momentum (1, 3) all 1225 complex B/A cells and 35 leading determinants identical
+momentum (2, 0) all 1225 complex B/A cells and 35 leading determinants identical
+momentum (2, 1) all 1225 complex B/A cells and 35 leading determinants identical
+momentum (2, 2) all 1225 complex B/A cells and 35 leading determinants identical
+momentum (2, 3) all 1225 complex B/A cells and 35 leading determinants identical
+momentum (3, 0) all 1225 complex B/A cells and 35 leading determinants identical
+momentum (3, 1) all 1225 complex B/A cells and 35 leading determinants identical
+momentum (3, 2) all 1225 complex B/A cells and 35 leading determinants identical
+momentum (3, 3) all 1225 complex B/A cells and 35 leading determinants identical
+PASS full literal masks, edges, seams, directed CAR signs, all signed translations/orbit mapping, graph census and all 19,600 B and A entries, all 560 leading determinant prefixes, exact physical consequences
