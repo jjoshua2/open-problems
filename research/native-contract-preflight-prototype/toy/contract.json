@@ -1,0 +1,201 @@
+{
+  "schema": "native-contract-v1",
+  "scope": "TOY_ONLY",
+  "roles_sha256": "18dbe8077a44c36aeb069c1160f5f8c290861bde5dbe61471a69a59678189aa8",
+  "launch": {
+    "entry": "fixture.py",
+    "argv": [
+      "-I",
+      "-B",
+      "-c",
+      "import runpy,sys,pathlib; p=pathlib.Path(sys.argv[1]).resolve(); sys.path.insert(0,str(p.parent)); sys.argv=sys.argv[1:]; runpy.run_path(str(p),run_name=\"__main__\")",
+      "fixture.py",
+      "{case}"
+    ]
+  },
+  "dependencies": [
+    "consumer.py"
+  ],
+  "ast_binding": {
+    "source": "toy_producer.py",
+    "name": "PAYLOAD",
+    "type": "bytes"
+  },
+  "expected_cases": [
+    {
+      "id": "ast-ok",
+      "expected": "ADMIT",
+      "reason": "ok"
+    },
+    {
+      "id": "ast-wrong-type",
+      "expected": "REJECT",
+      "reason": "literal-type"
+    },
+    {
+      "id": "ast-duplicate",
+      "expected": "REJECT",
+      "reason": "binding"
+    },
+    {
+      "id": "ast-dynamic",
+      "expected": "REJECT",
+      "reason": "literal-type"
+    },
+    {
+      "id": "ast-nonascii",
+      "expected": "REJECT",
+      "reason": "ascii-or-base64"
+    },
+    {
+      "id": "ast-missing",
+      "expected": "REJECT",
+      "reason": "binding"
+    },
+    {
+      "id": "ast-oversize",
+      "expected": "REJECT",
+      "reason": "encoded-cap"
+    },
+    {
+      "id": "ast-nested",
+      "expected": "REJECT",
+      "reason": "other-binding"
+    },
+    {
+      "id": "ast-alias",
+      "expected": "REJECT",
+      "reason": "other-binding"
+    },
+    {
+      "id": "row-ascii",
+      "expected": "ADMIT",
+      "reason": "ok"
+    },
+    {
+      "id": "row-unicode",
+      "expected": "ADMIT",
+      "reason": "ok"
+    },
+    {
+      "id": "row-unit",
+      "expected": "REJECT",
+      "reason": "row-unit"
+    },
+    {
+      "id": "row-prose",
+      "expected": "REJECT",
+      "reason": "row-value"
+    },
+    {
+      "id": "row-second",
+      "expected": "REJECT",
+      "reason": "row-value"
+    },
+    {
+      "id": "row-confusable",
+      "expected": "REJECT",
+      "reason": "number-syntax"
+    },
+    {
+      "id": "row-id",
+      "expected": "REJECT",
+      "reason": "row-id"
+    },
+    {
+      "id": "row-sign",
+      "expected": "REJECT",
+      "reason": "row-value"
+    },
+    {
+      "id": "rat-ok",
+      "expected": "ADMIT",
+      "reason": "ok"
+    },
+    {
+      "id": "rat-scale",
+      "expected": "REJECT",
+      "reason": "rational-scale"
+    },
+    {
+      "id": "rat-bool",
+      "expected": "REJECT",
+      "reason": "rational-scale"
+    },
+    {
+      "id": "rat-number",
+      "expected": "REJECT",
+      "reason": "rational-integer"
+    },
+    {
+      "id": "rat-duplicate",
+      "expected": "REJECT",
+      "reason": "duplicate-json"
+    },
+    {
+      "id": "rat-schema",
+      "expected": "REJECT",
+      "reason": "rational-schema"
+    },
+    {
+      "id": "rat-rounding",
+      "expected": "REJECT",
+      "reason": "rational-rounding"
+    },
+    {
+      "id": "rat-overflow",
+      "expected": "REJECT",
+      "reason": "float-json"
+    },
+    {
+      "id": "ns-ok",
+      "expected": "ADMIT",
+      "reason": "ok"
+    },
+    {
+      "id": "ns-author",
+      "expected": "REJECT",
+      "reason": "author-anchor"
+    },
+    {
+      "id": "ns-copy",
+      "expected": "REJECT",
+      "reason": "copy-map"
+    },
+    {
+      "id": "ns-owner",
+      "expected": "REJECT",
+      "reason": "run-owner"
+    },
+    {
+      "id": "ns-auth",
+      "expected": "REJECT",
+      "reason": "auth-anchor"
+    },
+    {
+      "id": "ns-terminal",
+      "expected": "REJECT",
+      "reason": "terminal-state"
+    },
+    {
+      "id": "ns-crossed",
+      "expected": "REJECT",
+      "reason": "namespace-separation"
+    },
+    {
+      "id": "ns-missing-copy",
+      "expected": "REJECT",
+      "reason": "copy-map"
+    },
+    {
+      "id": "ns-terminal-digest",
+      "expected": "REJECT",
+      "reason": "terminal-anchor"
+    },
+    {
+      "id": "ns-rehashed-auth",
+      "expected": "REJECT",
+      "reason": "auth-anchor"
+    }
+  ]
+}
