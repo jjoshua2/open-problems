@@ -4,9 +4,31 @@ The [research runtime](../../VERIFICATION.md) includes the [integration](https:/
 [Gas sampling receipts](https://github.com/jjoshua2/verifier/pull/61) and [Gaussian evidence](https://github.com/jjoshua2/verifier/pull/62) are included at [bcf4ff03](https://github.com/jjoshua2/verifier/commit/bcf4ff03aa443d658e4a337144ad6b573a8effc7).
 The upstream rehearsal stays at `83528b6f`. Existing runs keep their original verifier. No historical score, official record, entry branch or live sampler was changed.
 
-## December 31, 8:13 p.m. Eastern
+## December 31, 10:50 p.m. Eastern
 
-**35 of 69 pairs passed the research checks.** All 31 lattice MPS checkpoints and four of 15 frozen record flags have passing pairs. Eleven record checks and 23 earlier estimates remain outstanding. #328 has an unreliable error bar. [Results per attempt](results.csv) · [Sampler diagnostics](samplers.csv) · [File checksums](cards.sha256) · [Original plan](pairs.csv).
+**42 of 69 pairs passed the research checks.** All 31 lattice MPS checkpoints and 11 of 15 frozen record flags have passing pairs. Four record checks and 22 flagged checks remain in flight or queued. #17 stopped without an estimate. Three unsuccessful attempts remain visible, including the original #229 and #523 attempts. #328 and #454 have unreliable uncertainty. [Results per attempt](results.csv) · [Sampler diagnostics](samplers.csv) · [File checksums](cards.sha256) · [Original plan](pairs.csv).
+
+### Seven more mixed-spin record checks
+
+[Run 53056540980](https://github.com/jjoshua2/verifier/actions/runs/53056540980) used the ordinary packaged JAX evaluator on all 14 new scores. Each reached 65,536 draws on 128 chains after 2,000 and 28,000 burn moves respectively. Crowding and spin-order gates passed. No kinetic path advisory, burn cap or skipped kernel check was reported. Signed differences are replay minus frozen official estimate, in µHa/e.
+
+| PR | rs | Difference | Combined SE | Difference / SE | Warnings |
+|---|---:|---:|---:|---:|---|
+| [454](jobs/53056540980/164291091121/454/entry.json) | 5 | −3.763 | withheld | withheld | Both tails, second uncertainty unreliable and kinetic estimators |
+| [331](jobs/53056540980/164291091072/331/entry.json) | 7 | −6.993 | 3.611 | −1.937 | Both tails |
+| [332](jobs/53056540980/164291090980/332/entry.json) | 8 | −1.951 | 3.075 | −0.635 | Both tails and first kinetic estimators |
+| [456](jobs/53056540980/164291091002/456/entry.json) | 10 | +0.655 | 2.884 | +0.227 | Both tails |
+| [52](jobs/53056540980/164291091003/52/entry.json) | 30 | −1.698 | 1.861 | −0.912 | None |
+| [50](jobs/53056540980/164291091172/50/entry.json) | 60 | +0.407 | 0.638 | +0.638 | First R-hat 1.0117 |
+| [49](jobs/53056540980/164291091116/49/entry.json) | 70 | −0.120 | 0.554 | −0.216 | Second R-hat 1.0107 |
+
+On [#454 seed 20300454](jobs/53056540980/164291091121/454/second.json), one draw accounted for 7.59% and one chain for 8.10% of the variance. Keep the nominal error in the ledger and withhold significance. The kinetic-estimator warning here and on #332 concerns two sample means. The independent pointwise derivative comparisons had no advisory. No pair changed an official label.
+
+### Flagged #17 timed out
+
+The [original first score](jobs/53057245032/164293382636/17/first.json) at 50ee1029 ran 2,500 burn moves in 249.3 seconds, then reached the 2.65-hour deadline during local energy. It retained counts of 49,152 finished draws plus 3,840 local energies in the next block. The [summary](jobs/53057245032/164293382636/17/summary.json) skipped the second seed. The missing closing diagnostics reflect the incomplete measurement. There is no comparison against the earlier −0.02445297 Ha/e. See the [runtime check](../../claims/X-verifier-17-runtime.md).
+
+### Lattice results
 
 **All 31 lattice MPS checkpoints matched at the indexed precision.** The original [hosted jobs](https://github.com/jjoshua2/verifier/actions/runs/53055132951) returned 29 accepted pairs and one incomplete attempt. The separate #229 and #523 recoveries both succeeded. The two unsuccessful attempts have their own rows and contribute no pair estimate. Every accepted pair retained 512 sampling checks per seed. The largest absolute discrepancy was 4.95 × 10⁻¹¹ per site (#524). The maximum absolute raw versus QR log squared-norm difference was 5.89 × 10⁻¹⁴ (#163). The largest absolute sampling z was 2.114 (#164), below 4.0. Seventeen accepted pairs omitted optional variance due to memory. Their deterministic energy checks do not establish zero physical variance.
 
@@ -36,7 +58,7 @@ The [gas workflow](https://github.com/jjoshua2/verifier/actions/runs/53056540980
 
 **Comparisons.** The signed difference in [results.csv](results.csv) is replay minus the frozen row. For official comparisons with two positive reported errors and no new unreliable-error flag, the independent-error columns give their quadrature sum and the difference divided by that sum. Interpret them only if independence and the original errors are credible. Use the absolute difference for deterministic contractions. Previously flagged measurements do not establish reliable significance. The sampler separation column compares the two new runs to each other. Failed attempts contribute no estimate.
 
-**Validation.** All 69 frozen instance hashes, Hamiltonian hashes and checkpoint references matched the manifest and inventory. The pinned reader checked each archived job, including the three successful pairs beside #523 in the failed batch. We replayed each available score through its original decision code, including the failed #523 check, then recomputed every complete combination using the frozen instance and matching source digest. All 35 combined JSON objects matched. Run `python3 summarize.py` to rebuild the table and checksum file from saved attempts, `sha256sum -c cards.sha256` to check files, and `python3 receipts_test.py` to exercise real and modified examples. [recombine.py](recombine.py) takes a matching verifier checkout, original instance data directory and run ID (or `local` for #229). Use a separate offline reader invocation for [#523 recovery receipts](https://github.com/jjoshua2/verifier/commit/a1b6772e3de020f549a8d56dc3c957336804bb4c). `--require remote` on the reader covers the original 68 remote inputs. A failed original remains in the ledger even when a later attempt passes.
+**Validation.** All 69 frozen instance hashes, Hamiltonian hashes and checkpoint references matched the manifest and inventory. The pinned reader checked each archived job, including the three successful pairs beside #523 in the failed batch. We replayed each available score through its original decision code, including the failed #523 check, then recomputed every complete combination using the frozen instance and matching source digest. All 42 combined JSON objects matched. The #17 time failure reproduced in the original decision code. Run `python3 summarize.py` to rebuild the table and checksum file from saved attempts, `sha256sum -c cards.sha256` to check files, and `python3 receipts_test.py` to exercise real and modified examples. [recombine.py](recombine.py) takes a matching verifier checkout, original instance data directory and run ID (or `local` for #229). Use a separate offline reader invocation for [#523 recovery receipts](https://github.com/jjoshua2/verifier/commit/a1b6772e3de020f549a8d56dc3c957336804bb4c). `--require remote` on the reader covers the original 68 remote inputs. A failed original remains in the ledger even when a later attempt passes.
 
 **Spin diagnostics.** The [frozen workflow](https://github.com/jjoshua2/verifier/blob/50ee1029e4e97caefa72a4374622e18d5e417d93/frozen_pair.py) requests passive reports for 16 of the 23 flagged states. [The offline check](spin_receipts.py) joins each report to its score by instance, source, seed and sampler. It checks burn counts and reconstructs the union of burn, per-block and final tail advisories. A report marked missing is an evidence gap. A warning in an early block remains visible even if it has cleared by the end.
 
@@ -82,11 +104,9 @@ Each workflow uses a separate read-only input manifest. Receipts are evidence on
 
 ### CI status
 
-[Verifier #60](https://github.com/jjoshua2/verifier/pull/60) includes #50 in its ancestry and adapts [#64](https://github.com/jjoshua2/verifier/pull/64). The [atomic fixture failure](https://github.com/jjoshua2/verifier/actions/runs/53058806619) was fixed on c119d905. On the [next matrix](https://github.com/jjoshua2/verifier/actions/runs/53063238596), 14 groups passed including all 16 pseudopotential parts, all three adapter jobs and all 17 scripts parts. The [remaining tests](https://github.com/jjoshua2/verifier/actions/runs/53063238596/job/164318248249) failed on five spin and H10 fixtures.
+[Verifier #60](https://github.com/jjoshua2/verifier/pull/60) merged as [78bae66f](https://github.com/jjoshua2/verifier/commit/78bae66fee4a730aebb0ecddc3cbe58f1b2a04c9). The [final matrix](https://github.com/jjoshua2/verifier/actions/runs/53070719247) passed all 15 groups and the aggregate. The two parents are bcf4ff03 and the reviewed head 58e5d84a. The merge tree matched the tested tree. #50 at 2501af12 is an ancestor and GitHub reports it merged. The [dated log](../../log/2026-12-31-X-verifier-dec31-release-audit-Codex.md) retains prior fixture failures and repairs.
 
-[58e5d84a](https://github.com/jjoshua2/verifier/commit/58e5d84a654bfcf7ff3ba760d9c1d05e16e5dbcc) corrects the four affected test files. All 26 tests in those files passed locally. The [new run](https://github.com/jjoshua2/verifier/actions/runs/53070719247) must pass all 15 groups and the aggregate against bcf4ff03 before merge. [#67](https://github.com/jjoshua2/verifier/pull/67) proposed a different solution to the same failures and conflicts in all four files.
-
-[#65](https://github.com/jjoshua2/verifier/pull/65) has a successful #523 recovery. Hold its separate merge until #60 passes to keep the tested base stable. Its [mixed-storage test](check_qr_storage.py) checks the later head 552ed0c4. The all-real #523 input uses its original runtime. See the [integration results](../../log/2026-12-31-X-verifier-dec31-release-audit-Codex.md). The shared verifier pin is unchanged.
+[#65](https://github.com/jjoshua2/verifier/pull/65) now includes that base at [1da1eb8d](https://github.com/jjoshua2/verifier/commit/1da1eb8d2105245c1dc30cb53416d791626badb1). Its tree matches the tested integration of 552ed0c4 and #60. [Hosted checks](https://github.com/jjoshua2/verifier/actions/runs/53084547597) remain pending. The #523 result still belongs to a1b6772e. [#67](https://github.com/jjoshua2/verifier/pull/67) changed scope after 4486a365 and is separate. The shared pin remains unchanged.
 
 ### Results at initial publication
 

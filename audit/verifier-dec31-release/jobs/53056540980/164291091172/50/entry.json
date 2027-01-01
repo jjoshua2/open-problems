@@ -1,0 +1,97 @@
+{
+ "instance_id": "HEG3D/sc_14_P_7_7_60",
+ "verifier": "research 2.11.0 (based on QMBL v1.14.3)",
+ "measurements": [
+  {
+   "instance_id": "HEG3D/sc_14_P_7_7_60",
+   "hamiltonian_sha256": "f639fa2b3636419a949fb68e2e1d07f860cdd185f775e0f3b18c553b5c2128d2",
+   "seed": 20290050,
+   "energy_per_site": -0.012381411264108416,
+   "sigma_per_site": 5.707444993042898e-07,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 3382.9456244320004,
+   "state_hash": "031508ec0e74eafc81ef3ae2ae29d5536d7fb2ef6f14cad0e660834b2a7594df",
+   "variant": "first",
+   "verifier": "research 2.11.0 (based on QMBL v1.14.3)"
+  },
+  {
+   "instance_id": "HEG3D/sc_14_P_7_7_60",
+   "hamiltonian_sha256": "f639fa2b3636419a949fb68e2e1d07f860cdd185f775e0f3b18c553b5c2128d2",
+   "seed": 20300050,
+   "energy_per_site": -0.01238212311534206,
+   "sigma_per_site": 6.458483305704942e-07,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 6484.629009302,
+   "state_hash": "031508ec0e74eafc81ef3ae2ae29d5536d7fb2ef6f14cad0e660834b2a7594df",
+   "variant": "second",
+   "verifier": "research 2.11.0 (based on QMBL v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "second"
+ ],
+ "second_sampler": true,
+ "evidence": "research only",
+ "research": {
+  "instance_sha256": "dfce57ac5d21f968c2fc7f7dab10b96fd920838b90dc60ae9c91bd52764be87d",
+  "verifier_sha256": "3ed2ca8b3f551ffc489cb9070847cacaa5750ce34fb511013160ed021c9bbd15",
+  "verifier_commit": "c891214b39fe8553cf8048f8b17064a99b8b651e",
+  "dependencies": {
+   "python": "3.13.18",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "netket": "3.23.0",
+   "jax": "0.8.3",
+   "jaxlib": "0.8.3",
+   "flax": "0.12.6",
+   "h5py": null
+  },
+  "speedups": "auto",
+  "heg_crowding": true,
+  "heg_spin_order": true,
+  "heg_spin_swaps": true,
+  "heg_workers": "auto",
+  "framework": "jax",
+  "entry_point": "build",
+  "state_file_sha256": "2c1fcb182196e1e482e865620157895e7946731906a55af6ded4f195f2540ca1",
+  "checkpoint_sha256": "59f7bcb7c007e65d79bdafeffcd82bfa644bfd9e789ef998c4de7b15b7ca6d6b",
+  "kernel_sha256": null,
+  "kernel_entry_point": null,
+  "refresh": false,
+  "spin_burn": null,
+  "spin_chains": null
+ },
+ "problems": [],
+ "verified": true,
+ "claim_ready": true,
+ "new_record": true,
+ "protocol": [
+  "gas with spin exchanges 1",
+  "gas with spin exchanges 1"
+ ],
+ "unreliable_sigma_seeds": [],
+ "agreement_sigmas": 0.825910565795796,
+ "energy_per_site": -0.01238172341190323,
+ "sigma_per_site": 4.2767715845229007e-07,
+ "energy_total": -0.1733441277666452,
+ "sigma_total": 5.987480218332061e-06,
+ "target": {
+  "energy_per_site": -0.01220787,
+  "sigma_per_site": 3.7880000000000003e-07,
+  "method": "VMC",
+  "reference": "patunz, https://github.com/patunz/qmbl-heg2d @ 7ea9812, QMBL: Open Problems entry 2026-12-09_patunz_sjb (unpublished, https://github.com/quantum-many-body-leaderboard/open-problems/pull/7)"
+ },
+ "gap": -0.014241092991916702,
+ "below_estimates": [
+  {
+   "energy_per_site": -0.0106187538205,
+   "bound_type": "extrapolated",
+   "method": "CCD"
+  }
+ ]
+}

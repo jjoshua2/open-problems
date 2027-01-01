@@ -1,0 +1,159 @@
+{
+ "instance_id": "HEG3D/sc_14_P_7_7_5",
+ "verifier": "research 2.11.0 (based on QMBL v1.14.3)",
+ "measurements": [
+  {
+   "instance_id": "HEG3D/sc_14_P_7_7_5",
+   "hamiltonian_sha256": "d19285cbfb09b434f8adf659eb61173df8c7321e70c2bad4a5c2d3ba885673fe",
+   "seed": 20290454,
+   "energy_per_site": -0.07996565123698472,
+   "sigma_per_site": 5.532094363295622e-06,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 351.280047079,
+   "state_hash": "0d409617208e33dc88f21f1a71814a06a34e4e5f9a4e43727000b453a67b73fa",
+   "variant": "first",
+   "verifier": "research 2.11.0 (based on QMBL v1.14.3)"
+  },
+  {
+   "instance_id": "HEG3D/sc_14_P_7_7_5",
+   "hamiltonian_sha256": "d19285cbfb09b434f8adf659eb61173df8c7321e70c2bad4a5c2d3ba885673fe",
+   "seed": 20300454,
+   "energy_per_site": -0.07995428541507074,
+   "sigma_per_site": 5.9310312908817565e-06,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 65536,
+   "wall_s": 852.6089689379999,
+   "state_hash": "0d409617208e33dc88f21f1a71814a06a34e4e5f9a4e43727000b453a67b73fa",
+   "variant": "second",
+   "verifier": "research 2.11.0 (based on QMBL v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "second"
+ ],
+ "second_sampler": true,
+ "evidence": "research only",
+ "research": {
+  "instance_sha256": "bb8e7bbd4bb73d7092aaf7f250b72eba5fa91a1e606c6b340fb54bfc8c189737",
+  "verifier_sha256": "3ed2ca8b3f551ffc489cb9070847cacaa5750ce34fb511013160ed021c9bbd15",
+  "verifier_commit": "c891214b39fe8553cf8048f8b17064a99b8b651e",
+  "dependencies": {
+   "python": "3.13.18",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "netket": "3.23.0",
+   "jax": "0.8.3",
+   "jaxlib": "0.8.3",
+   "flax": "0.12.6",
+   "h5py": null
+  },
+  "speedups": "auto",
+  "heg_crowding": true,
+  "heg_spin_order": true,
+  "heg_spin_swaps": true,
+  "heg_workers": "auto",
+  "framework": "jax",
+  "entry_point": "build",
+  "state_file_sha256": "cd3c9eae68a16f3cd1b8b7dbd34c45b5d06d67dcebde3c53ec14eb4869e2a16d",
+  "checkpoint_sha256": "daa7f795bc08c6a6aaac9eeb6c4dc1147c69ad29715e923edda20d6ba9c80021",
+  "kernel_sha256": null,
+  "kernel_entry_point": null,
+  "refresh": false,
+  "spin_burn": null,
+  "spin_chains": null
+ },
+ "problems": [],
+ "verified": true,
+ "claim_ready": true,
+ "new_record": true,
+ "protocol": [
+  "gas with spin exchanges 1",
+  "gas with spin exchanges 1"
+ ],
+ "unreliable_sigma_seeds": [
+  20300454
+ ],
+ "agreement_sigmas": 1.4013607532505654,
+ "energy_per_site": -0.07996036339811763,
+ "sigma_per_site": 4.045469191629648e-06,
+ "energy_total": -1.1194450875736468,
+ "sigma_total": 5.6636568682815077e-05,
+ "target": {
+  "energy_per_site": -0.079863,
+  "sigma_per_site": 2.1428571428571428e-07,
+  "method": "VMC",
+  "reference": "Liu, Qian & Wang, Enhancing Neural-Network Variational Monte Carlo through Basis Transformation, arXiv:2604.15888"
+ },
+ "gap": -0.0012191302370011805,
+ "below_estimates": [
+  {
+   "energy_per_site": -0.079842,
+   "bound_type": "projected",
+   "method": "FN-DMC"
+  },
+  {
+   "energy_per_site": -0.07618,
+   "bound_type": "extrapolated",
+   "method": "CCD"
+  },
+  {
+   "energy_per_site": -0.07787999999999999,
+   "bound_type": "extrapolated",
+   "method": "DCD"
+  },
+  {
+   "energy_per_site": -0.07980635714285714,
+   "bound_type": "projected",
+   "method": "FN-DMC"
+  },
+  {
+   "energy_per_site": -0.07989635714285714,
+   "bound_type": "extrapolated",
+   "method": "FCIQMC"
+  },
+  {
+   "energy_per_site": -0.07713921428571428,
+   "bound_type": "projected",
+   "method": "ph-AFQMC"
+  },
+  {
+   "energy_per_site": -0.07699635714285714,
+   "bound_type": "projected",
+   "method": "ph-AFQMC"
+  },
+  {
+   "energy_per_site": -0.07799635714285715,
+   "bound_type": "projected",
+   "method": "ph-AFQMC"
+  },
+  {
+   "energy_per_site": -0.07611778571428572,
+   "bound_type": "extrapolated",
+   "method": "CCSD"
+  },
+  {
+   "energy_per_site": -0.07925349999999999,
+   "bound_type": "extrapolated",
+   "method": "CCSDT"
+  },
+  {
+   "energy_per_site": -0.07957492857142857,
+   "bound_type": "extrapolated",
+   "method": "CCSDTQ"
+  },
+  {
+   "energy_per_site": -0.07964635714285714,
+   "bound_type": "extrapolated",
+   "method": "CCSDTQ5"
+  },
+  {
+   "energy_per_site": -0.07611064285714286,
+   "bound_type": "extrapolated",
+   "method": "CCD"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+  "mode": "research",
+  "passed": true,
+  "problems": [],
+  "energy_per_site": -0.010748770211309128,
+  "sigma_per_site": 3.682788494825098e-07,
+  "agreement_sigmas": 0.25125824389785834,
+  "warnings": [
+    [],
+    [
+      "rhat"
+    ]
+  ],
+  "speedups": [
+    {
+      "heg_kernel": {
+        "used": false,
+        "why_not": "with 14 electrons the ordinary code is quick, and its pair can be verified"
+      },
+      "heg_workers": 4
+    },
+    {
+      "heg_kernel": {
+        "used": false,
+        "why_not": "with 14 electrons the ordinary code is quick, and its pair can be verified"
+      },
+      "heg_workers": 4
+    }
+  ],
+  "crowded_starts": [
+    {
+      "verdict": "clear",
+      "detail": "all 128 squeezed clusters dissolved"
+    },
+    {
+      "verdict": "clear",
+      "detail": "all 128 squeezed clusters dissolved"
+    }
+  ],
+  "spin_order": [
+    {
+      "verdict": "settled",
+      "detail": "log|psi|: 9.703 in the recorded samples, 9.608 +- 0.12 after 102 accepted exchanges per chain (-0.8 standard errors)"
+    },
+    {
+      "verdict": "settled",
+      "detail": "opposite minus same spin neighbours: 3.964 in the recorded samples, 3.402 +- 0.29 after 104 accepted exchanges per chain (-1.9 standard errors)"
+    }
+  ],
+  "heg_advisories": [
+    [],
+    []
+  ],
+  "unreliable_sigma_seeds": [],
+  "burn_cap_seeds": [],
+  "skipped_kernel_check_seeds": [],
+  "nonfinite_fields_by_sampler": [
+    {},
+    {}
+  ]
+}
