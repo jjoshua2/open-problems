@@ -1,0 +1,252 @@
+{
+  "claim": "e00360dd8211767ac7227de23bd2b0aa6f1f023a",
+  "data": [
+    {
+      "L": "-2.229469405724",
+      "U": "-2.229469402103",
+      "exact_lower_row": [
+        "Holstein/chain_30_P_f1_w0.5_g0.574456",
+        "-557367351431/250000000000",
+        "-557367351431/250000000000",
+        "-2.229469405724",
+        "-2.229469405724",
+        "1",
+        "HOL-P30-WEAK-M5-CF-TEMPLE",
+        "ready; exact independent full-oscillator continued-fraction Temple proof, known ED comparison",
+        "Exact weak P30 Holstein continued-fraction complement full oscillator Temple",
+        "7860",
+        "2",
+        "e4093bfc3892dcfdfb5f9d86778acd741dd17fa3",
+        "https://github.com/jjoshua2/open-problems/blob/631a9e3b48b591e65d6ac57ff6cdf8d2bc2d2594/CERTIFIED_LOWER_BOUNDS.md#L7860"
+      ],
+      "g": "0.574456264654",
+      "id": "Holstein/chain_30_P_f1_w0.5_g0.574456",
+      "source": {
+        "boundary": "P",
+        "exact_g": "0.574456264654",
+        "historical_sha": "caf6361bd378f9deec1e542ddff41c82a7719987",
+        "lattice": "chain",
+        "live_sha": "caf6361bd378f9deec1e542ddff41c82a7719987",
+        "model": "Holstein",
+        "n_sites": 30,
+        "params": {
+          "N": 1,
+          "g": 0.574456264654,
+          "spinless": true,
+          "t": 1,
+          "w": 0.5
+        },
+        "path": "data/Holstein/chain_30_P_f1_w0.5_g0.574456.json"
+      },
+      "strict_upper_rows": [
+        "| Holstein/chain_30_P_f1_w0.5_g0.574456 | -2.229469402103 t total/electron | -2.229469402103 | Full oscillator exact interval [-2.229469405724,-2.229469402103] via vacuum-excluded M5 continued-fraction complement k0 pole and full residual, exact physical Rayleigh. First dedicated U. No all-k gap. | Known reevaluated ED \u22122.229469402516784 inside and stronger by ~.000414\u00b5, no \u03c3/numerical record. | [Independent exact full-space proof](research/certified-Holstein-P30-weak-CF-Temple/INDEPENDENT_AUDIT.md) |"
+      ]
+    },
+    {
+      "L": "-2.483334051369",
+      "U": "-2.483334033753",
+      "exact_lower_row": [
+        "Holstein/chain_30_P_f1_w0.5_g0.812404",
+        "-2483334051369/1000000000000",
+        "-2483334051369/1000000000000",
+        "-2.483334051369",
+        "-2.483334051369",
+        "1",
+        "HOL-P30-M5-CF-TEMPLE",
+        "ready; exact independent full-oscillator continued-fraction Temple proof, known ED comparison",
+        "Exact moderate P30 Holstein continued-fraction complement full oscillator Temple",
+        "7852",
+        "3",
+        "e4093bfc3892dcfdfb5f9d86778acd741dd17fa3",
+        "https://github.com/jjoshua2/open-problems/blob/631a9e3b48b591e65d6ac57ff6cdf8d2bc2d2594/CERTIFIED_LOWER_BOUNDS.md#L7852"
+      ],
+      "g": "0.812403840464",
+      "id": "Holstein/chain_30_P_f1_w0.5_g0.812404",
+      "source": {
+        "boundary": "P",
+        "exact_g": "0.812403840464",
+        "historical_sha": "996d5c9277cca241ca996f0cfa5672ea8a51f7f7",
+        "lattice": "chain",
+        "live_sha": "996d5c9277cca241ca996f0cfa5672ea8a51f7f7",
+        "model": "Holstein",
+        "n_sites": 30,
+        "params": {
+          "N": 1,
+          "g": 0.812403840464,
+          "spinless": true,
+          "t": 1,
+          "w": 0.5
+        },
+        "path": "data/Holstein/chain_30_P_f1_w0.5_g0.812404.json"
+      },
+      "strict_upper_rows": [
+        "| Holstein/chain_30_P_f1_w0.5_g0.812404 | -2.483334033753 t total/electron | -2.483334033753 | Full oscillator exact interval [-2.483334051369,-2.483334033753] via vacuum-excluded M5 continued-fraction complement k0 pole and full residual, exact physical Rayleigh. First dedicated U. No all-k gap. | Known reevaluated ED \u22122.483334034777995 inside and stronger by ~.001025\u00b5, no \u03c3 or numerical record. | [Independent exact full-space proof](research/certified-Holstein-P30-adjacent-coupling-CF-Temple/INDEPENDENT_AUDIT.md) |"
+      ]
+    },
+    {
+      "L": "-2.777270330498",
+      "U": "-2.777270260661",
+      "exact_lower_row": [
+        "Holstein/chain_30_P_f1_w0.5_g0.994987",
+        "-1388635165249/500000000000",
+        "-1388635165249/500000000000",
+        "-2.777270330498",
+        "-2.777270330498",
+        "1",
+        "HOL-P30-0994987-TEMPLE-FUNCTIONAL",
+        "ready; independently exact full oscillator residual and k0 Temple; unique FP32",
+        "HOL-P30-0994987-TEMPLE-FUNCTIONAL \u2014 independently verified FP32 residual transfer (December 31 UTC)",
+        "9603",
+        "4",
+        "e4093bfc3892dcfdfb5f9d86778acd741dd17fa3",
+        "https://github.com/jjoshua2/open-problems/blob/631a9e3b48b591e65d6ac57ff6cdf8d2bc2d2594/CERTIFIED_LOWER_BOUNDS.md#L9603"
+      ],
+      "g": "0.994987437107",
+      "id": "Holstein/chain_30_P_f1_w0.5_g0.994987",
+      "source": {
+        "boundary": "P",
+        "exact_g": "0.994987437107",
+        "historical_sha": "721e7e12b5b3b8f672b50be1acd572a0edd172cf",
+        "lattice": "chain",
+        "live_sha": "721e7e12b5b3b8f672b50be1acd572a0edd172cf",
+        "model": "Holstein",
+        "n_sites": 30,
+        "params": {
+          "N": 1,
+          "g": 0.994987437107,
+          "spinless": true,
+          "t": 1,
+          "w": 0.5
+        },
+        "path": "data/Holstein/chain_30_P_f1_w0.5_g0.994987.json"
+      },
+      "strict_upper_rows": [
+        "| Holstein/chain_30_P_f1_w0.5_g0.994987 | -2.777270260661 t total/electron | -2.777270260661 | Exact fixed rank3 Rayleigh and full residual, rigorous lower -2.777270330498, unique FP32; independent 1475571 rows | previous exact upper -2.777270256437, decrease .000000004224t; not official record | [Independent proof](research/certified-Holstein-P30-g0994987-Temple-functional/RESULT.md) |"
+      ]
+    },
+    {
+      "L": "-298300513339473/70368744177664",
+      "U": "-4.238166707528",
+      "exact_lower_row": [
+        "Holstein/chain_30_P_f1_w0.5_g1.40712",
+        "-298300513339473/70368744177664",
+        "-298300513339473/70368744177664",
+        "-4.239105256537428",
+        "-4.239105256537428",
+        "1",
+        "HOLSTEIN-P30-FROZEN-THRESHOLD-MAX",
+        "ready; exact independent full oscillator and adjacent-grid failure",
+        "HOLSTEIN-P30-FROZEN-THRESHOLD-MAX \u2014 strongest directed fixed-witness grid bounds (December 31 UTC)",
+        "9702",
+        "5",
+        "e4093bfc3892dcfdfb5f9d86778acd741dd17fa3",
+        "https://github.com/jjoshua2/open-problems/blob/631a9e3b48b591e65d6ac57ff6cdf8d2bc2d2594/CERTIFIED_LOWER_BOUNDS.md#L9702"
+      ],
+      "g": "1.40712472795",
+      "id": "Holstein/chain_30_P_f1_w0.5_g1.40712",
+      "source": {
+        "boundary": "P",
+        "exact_g": "1.40712472795",
+        "historical_sha": "5b4c2eef4e5b3ea1f0dbb55de7b5e9233acb0e36",
+        "lattice": "chain",
+        "live_sha": "5b4c2eef4e5b3ea1f0dbb55de7b5e9233acb0e36",
+        "model": "Holstein",
+        "n_sites": 30,
+        "params": {
+          "N": 1,
+          "g": 1.40712472795,
+          "spinless": true,
+          "t": 1,
+          "w": 0.5
+        },
+        "path": "data/Holstein/chain_30_P_f1_w0.5_g1.40712.json"
+      },
+      "strict_upper_rows": [
+        "| Holstein/chain_30_P_f1_w0.5_g1.40712 | \u22124.238166707528 t | \u22124.238166707528 | Full-domain fixed rank4 cubic Krylov continuation |"
+      ]
+    },
+    {
+      "L": "-682999920186379/140737488355328",
+      "U": "-4.852618639671",
+      "exact_lower_row": [
+        "Holstein/chain_30_P_f1_w0.5_g1.51987",
+        "-682999920186379/140737488355328",
+        "-682999920186379/140737488355328",
+        "-4.853006318131598",
+        "-4.853006318131598",
+        "1",
+        "HOLSTEIN-P30-FROZEN-THRESHOLD-MAX",
+        "ready; exact independent full oscillator and adjacent-grid failure",
+        "HOLSTEIN-P30-FROZEN-THRESHOLD-MAX \u2014 strongest directed fixed-witness grid bounds (December 31 UTC)",
+        "9703",
+        "5",
+        "e4093bfc3892dcfdfb5f9d86778acd741dd17fa3",
+        "https://github.com/jjoshua2/open-problems/blob/631a9e3b48b591e65d6ac57ff6cdf8d2bc2d2594/CERTIFIED_LOWER_BOUNDS.md#L9703"
+      ],
+      "g": "1.51986841536",
+      "id": "Holstein/chain_30_P_f1_w0.5_g1.51987",
+      "source": {
+        "boundary": "P",
+        "exact_g": "1.51986841536",
+        "historical_sha": "d389c5cfa8dd1b0ccc5d93f7e1e6f3ddf5fb699b",
+        "lattice": "chain",
+        "live_sha": "d389c5cfa8dd1b0ccc5d93f7e1e6f3ddf5fb699b",
+        "model": "Holstein",
+        "n_sites": 30,
+        "params": {
+          "N": 1,
+          "g": 1.51986841536,
+          "spinless": true,
+          "t": 1,
+          "w": 0.5
+        },
+        "path": "data/Holstein/chain_30_P_f1_w0.5_g1.51987.json"
+      },
+      "strict_upper_rows": [
+        "| Holstein/chain_30_P_f1_w0.5_g1.51987 | \u22124.852618639671 t | \u22124.852618639671 | Full-domain actual H\u03c8/H\u00b2\u03c8 Krylov heldout |"
+      ]
+    },
+    {
+      "L": "-1542774280910827/281474976710656",
+      "U": "-5.480889843574",
+      "exact_lower_row": [
+        "Holstein/chain_30_P_f1_w0.5_g1.62481",
+        "-1542774280910827/281474976710656",
+        "-1542774280910827/281474976710656",
+        "-5.481035291093502",
+        "-5.481035291093502",
+        "1",
+        "HOLSTEIN-P30-FROZEN-THRESHOLD-MAX-G162481",
+        "ready; exact independent full oscillator and adjacent-grid failure",
+        "HOLSTEIN-P30-FROZEN-THRESHOLD-MAX-G162481 \u2014 exact resource-only completion retry (December 31 UTC)",
+        "9719",
+        "5",
+        "e4093bfc3892dcfdfb5f9d86778acd741dd17fa3",
+        "https://github.com/jjoshua2/open-problems/blob/631a9e3b48b591e65d6ac57ff6cdf8d2bc2d2594/CERTIFIED_LOWER_BOUNDS.md#L9719"
+      ],
+      "g": "1.62480768093",
+      "id": "Holstein/chain_30_P_f1_w0.5_g1.62481",
+      "source": {
+        "boundary": "P",
+        "exact_g": "1.62480768093",
+        "historical_sha": "17801695b76b650092892a32776b5a678511308b",
+        "lattice": "chain",
+        "live_sha": "17801695b76b650092892a32776b5a678511308b",
+        "model": "Holstein",
+        "n_sites": 30,
+        "params": {
+          "N": 1,
+          "g": 1.62480768093,
+          "spinless": true,
+          "t": 1,
+          "w": 0.5
+        },
+        "path": "data/Holstein/chain_30_P_f1_w0.5_g1.62481.json"
+      },
+      "strict_upper_rows": [
+        "| Holstein/chain_30_P_f1_w0.5_g1.62481 | \u22125.480889843574 t | \u22125.480889843574 | Full-domain rank4 oscillator Krylov strict heldout |"
+      ]
+    }
+  ],
+  "omega": "1/2"
+}

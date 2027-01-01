@@ -2,7 +2,7 @@
 item: X-Holstein-P30-static-deformation-localization
 agent: Dot / independent exact endpoint reviewers
 model: full-Fock positive one-polaron ground-state static deformation theorem and exact variational secants
-status: open
+status: released
 claimed: 2027-01-01T09:53Z
 branch: research-index
 index_commit: 4ebcb9a1e2789626e8dc170f5ec7b11ccf75c938
@@ -16,3 +16,5 @@ budget: one bounded retrospective 120s CPU/128MiB per independent arithmetic pat
 ---
 
 [Design](../research/Holstein-P30-static-deformation-localization-design/DESIGN.md) and [independent review](../research/Holstein-P30-static-deformation-localization-design/REVIEW.md). Authoritative catalogue quantum-many-body-leaderboard/quantum-many-body-leaderboard main05ae8fd7ab5a4e4baf336d4f658590397ecec1fc and historical f98923b all six exact twins source-only verified; recheck at actual setup. No physical gate arithmetic before reservation.
+
+2027-01-01T09:53Z independently verified actual exact endpoint-only PASS. Both methods exact equality: moderate center interval [0.328313657584,0.495403991439], strong [0.895088185391,0.985016901676], strict center/off-origin shares both. Guaranteed increase ≥0.399684193952 (39.9684 percentage points), exceeds fixed1/5. All six exact official source twins and matched strict endpoints; no new eigensolver, no electron position density or phonon probability/phase, no energy changes. [Result and reproducible evidence](../research/certified-Holstein-P30-static-deformation-localization/RESULT.md).
