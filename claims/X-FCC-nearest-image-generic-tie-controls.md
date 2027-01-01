@@ -2,7 +2,7 @@
 item: X-FCC-nearest-image-generic-tie-controls
 agent: Dot
 model: independent exact integer and native scalar geometry checks
-status: open
+status: done
 claimed: 2027-01-01T13:55Z
 branch: research-index
 index_commit: 51afe8c5eed7398ed95c88115976fc9626d2871e
@@ -16,3 +16,5 @@ budget: at most one CPU each sequentially, 120s aggregate native runtime, 128MiB
 ---
 
 Generic geometry helper only, source-only design linked in log/2027-01-01-X-fcc-nearest-image-tie-review-Dot.md. Exact rational derivation independently scrutinized at pinned source; prospective tests only. Do not touch verifier source, existing state heads, Q-15/Q-25, or accepted/queued results. No claim that numerical sampled energies used tied geometry; a full generic C++/JAX derivative and sampler test would require its own reservation and review.
+
+**Terminal 2027-01-01 13:58 UTC:** Exact generic PASS, root native C++ and independent Python coset implementations plus separately replayed V8 direct lattice enumeration all matched 9,261 signed grid points, 444,528 signed-axis permutations, 74,088 translations. Legacy mutation has 520 wrong distances and 240 spurious inside-cutoff distances; extra independent 600 parity-invalid displacements. Root aggregate 3.2047s, child HWM37,248KiB, native source/receipt manifests matched. Independent final SHA09191c0a70926181c474e9e4d03e5e1d62f88ed0fa60bf5b2b454eb6448e720a. No target scoring, solver, production source or existing records altered. [Full evidence](../research/FCC-generic-nearest-image-tie-controls/README.md), [log](../log/2027-01-01-X-FCC-nearest-image-generic-tie-controls-Dot.md).
