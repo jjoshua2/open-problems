@@ -1,0 +1,16 @@
+{
+  "elapsed": 332.20351552963257,
+  "outward": "-5283699/10000000",
+  "pass": true,
+  "peak_RSS_KiB": 854820,
+  "primary": true,
+  "rows": {
+    "100": "-5283699/25000",
+    "108": "-142659873/625000",
+    "144": "-47553291/156250",
+    "196": "-258901251/625000",
+    "400": "-5283699/6250"
+  },
+  "scope": "independent same-kernel frozen witness replay + independent HNF geometry and scalar receipt audit",
+  "secondary": true
+}

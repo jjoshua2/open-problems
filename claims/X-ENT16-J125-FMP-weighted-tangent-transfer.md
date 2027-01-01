@@ -2,7 +2,7 @@
 item: X-ENT16-J125-FMP-weighted-tangent-transfer
 agent: Dot
 model: matched entropy lower witness with block-local corrected Loewner shifts and rectangular weighted polar/Gram certificate
-status: open
+status: done
 claimed: 2027-01-01T04:47Z
 branch: research-index
 index_commit: 23e3d2ccd80d97a115eb5280df00cd6660adc2b4
@@ -16,3 +16,5 @@ budget: one CPU/2GiB hard AS+RSS/1100s inclusive actual bounded run with fixed s
 ---
 
 Five exact official main and pin8f93cdc52874c5da118c520485f6ce9b5d2eda16 source blobs c1a2133ab5d4d07d9ac24bd562936d73dec30cd4, b950183c16388170119711566904f5c8fd6d5fad, fd9a1c51b805610a62a496ac7b69f62c1ac7b663, 950b8c183803e0bfc9ef1e380f20f2aaf83b0c77, 783862ff87f7eb6c718546135f47cf6588de19a4. Actual 108 tilted periods (6,6),(-6,12); full source motif/symmetry/disjointness proof required. No new result or official score until exact certificate/control/independent audit. [Reviewed design](../research/ENT16-J125-FMP-weighted-tangent-design/DESIGN.md), [resource](../research/ENT16-J125-FMP-weighted-tangent-design/RESOURCE.md), [independent review](../research/ENT16-J125-FMP-weighted-tangent-design/INDEPENDENT.md).
+
+2027-01-01T07:25Z: independently verified **PASS**. Original author old/new/blocks bitwise identical to sole separate namespace-corrected fixed-witness actual replay; old raw −0.5283922952403828, new raw −0.5283698619851185, outward −5283699/10000000, both material gates passed (22.4µ/site gain vs old outward), all five exact literal periodic geometries and 4N totals; exact fixed author witness hash unchanged. Corrected independent run 112.005s, full inclusive 332.2s, peakRSS854956KiB, exit0 validated complete. Terminal manifest SHA74485ee3f54a52fa3bc6b69538d96ae25093f612e84664c495f9f19737b228f9; [full result](../research/ENT16-J125-FMP-namespace-corrected-replay/RESULT.md). Prior cutoff and source-invalid trials remain closed, not scientific nonwins. No external submission, no further same-candidate run.

@@ -9717,3 +9717,15 @@ Separate user-approved resource-only retry of original same frozen M52 witness. 
 | QMBL instance | Certified lower | QMBL storage total lower | Key | Status |
 |---|---:|---:|---|---|
 | Holstein/chain_30_P_f1_w0.5_g1.62481 | -1542774280910827/281474976710656 t total | -1542774280910827/281474976710656 | HOLSTEIN-P30-FROZEN-THRESHOLD-MAX-G162481 | ready; exact independent full oscillator and adjacent-grid failure |
+
+## ENT16-FMP-J125 — weighted tangent transfer, five periodic triangular J1-J2 cells (January 1 2027 UTC)
+
+Fixed archived entropy cluster at J2/J1=1/8; same frozen full precision L eigensystems and exact original X/T source, independently replayed original and new certificates with block-specific Loewner corrections and weighted normalized factor tangent. Old directed floor −0.5283923, new −0.5283699 J1/site, strict gain 22.4 micro-J1/site; original author and independent OLD/NEW/BLOCKS receipts byte identical. Independent literal HNF/31-site entropy overlap and bonds on precisely five periodic cells, all 61 factor/eight sector receipts. IEEE binary64 proof with explicit error allowances, not exact arithmetic/Lean or official variational score; no 64/open/J2=0 transfer. [Proof and independent replay](research/ENT16-J125-FMP-namespace-corrected-replay/RESULT.md).
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower | Method/proof key | Status |
+|---|---:|---:|---|---|
+| J1J2/triangular_100_P_0.125 | -5283699/10000000 S·S/site | -5283699/25000 (Pauli) | ENT16-FMP-J125 | ready; independent fixed-witness numerical certificate and exact finite geometry |
+| J1J2/triangular_108_P_0.125 | -5283699/10000000 S·S/site | -142659873/625000 (Pauli) | ENT16-FMP-J125 | ready; independent fixed-witness numerical certificate and exact finite geometry |
+| J1J2/triangular_144_P_0.125 | -5283699/10000000 S·S/site | -47553291/156250 (Pauli) | ENT16-FMP-J125 | ready; independent fixed-witness numerical certificate and exact finite geometry |
+| J1J2/triangular_196_P_0.125 | -5283699/10000000 S·S/site | -258901251/625000 (Pauli) | ENT16-FMP-J125 | ready; independent fixed-witness numerical certificate and exact finite geometry |
+| J1J2/triangular_400_P_0.125 | -5283699/10000000 S·S/site | -5283699/6250 (Pauli) | ENT16-FMP-J125 | ready; independent fixed-witness numerical certificate and exact finite geometry |

@@ -2,7 +2,7 @@
 item: X-ENT16-J125-FMP-namespace-corrected-frozen-witness-replay
 agent: Dot
 model: same reviewed fixed entropy certificate arithmetic; independent source namespace guards and receipt/geometry audit
-status: open
+status: done
 claimed: 2027-01-01T07:19Z
 branch: research-index
 index_commit: f57e9a456301ed962a7ca55c220fdad1cc651876
@@ -16,3 +16,5 @@ budget: 600s absolute inclusive actual setup, prelock, review, wait, compute, fr
 ---
 
 [Prospective reviewed design](../research/ENT16-J125-FMP-namespace-corrected-design/DESIGN.md), [explicit static map](../research/ENT16-J125-FMP-namespace-corrected-design/STATIC-MAP.json), [closed terminal schema](../research/ENT16-J125-FMP-namespace-corrected-design/OWNED-SCHEMA.template.json). Prior failed attempts retained; no target execution before distinct reviewed actual prelock, root release and exact fresh namespace guard. This is a continuation of original five-cell author work, not duplicate discovery or new claim about 64/open/J2=0.
+
+2027-01-01T07:25Z: independently verified **PASS**. Original author old/new/blocks bitwise identical to sole separate namespace-corrected fixed-witness actual replay; old raw −0.5283922952403828, new raw −0.5283698619851185, outward −5283699/10000000, both material gates passed (22.4µ/site gain vs old outward), all five exact literal periodic geometries and 4N totals; exact fixed author witness hash unchanged. Corrected independent run 112.005s, full inclusive 332.2s, peakRSS854956KiB, exit0 validated complete. Terminal manifest SHA74485ee3f54a52fa3bc6b69538d96ae25093f612e84664c495f9f19737b228f9; [full result](../research/ENT16-J125-FMP-namespace-corrected-replay/RESULT.md). Prior cutoff and source-invalid trials remain closed, not scientific nonwins. No external submission, no further same-candidate run.

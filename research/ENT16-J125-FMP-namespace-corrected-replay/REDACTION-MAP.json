@@ -1,0 +1,21 @@
+{
+  "native_archive_sha256": "09d60eabda247906366acb7c6ea0e8cef063354b55f232a5839fe2d96ad73ef8",
+  "native_terminal_sha256": "74485ee3f54a52fa3bc6b69538d96ae25093f612e84664c495f9f19737b228f9",
+  "redactions": [],
+  "all_native_files_byte_identical": true,
+  "excluded_from_both_native_and_public": [
+    {
+      "file": "borrowed original PROPOSAL.npz",
+      "size": 77614050,
+      "sha256": "2fc15265948e3adc15b657801b607c8e8eb3b6a0bcdff78c65ad1764ef45dc84",
+      "reason": "separately retained immutable witness, not duplicated or shared in proof capsule"
+    }
+  ],
+  "added_public_files": [
+    "TERMINAL-ARITHMETIC-AUDIT.json",
+    "REDACTION-MAP.json",
+    "PUBLIC-README.md",
+    "PUBLIC.sha256"
+  ],
+  "privacy_check": "text scanned for private absolute locations, temporary signed links and file URLs; none were present; portable relative namespace paths retained"
+}

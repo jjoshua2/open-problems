@@ -1,0 +1,135 @@
+{
+  "all_original_gates_pass": true,
+  "blocks": 25,
+  "borrowed_witness_sha256": "2fc15265948e3adc15b657801b607c8e8eb3b6a0bcdff78c65ad1764ef45dc84",
+  "factors": 61,
+  "gain_vs_old_raw": "447904807655466236090081369393418639770862311434375124283723247830320795961/20000000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "gain_vs_old_registered": "7/312500",
+  "native_terminal_sha256": "74485ee3f54a52fa3bc6b69538d96ae25093f612e84664c495f9f19737b228f9",
+  "new_raw_float": -0.5283698619851185,
+  "new_raw_fraction": "-13209246549627961049573686581884961591599684736735493689362675219084860839231551/25000000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "old_raw_float": -0.5283922952403828,
+  "old_raw_fraction": "-10567845904807655466236090081369393418639770862311434375124283723247830320795961/20000000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "old_registered_lower": "-0.5283923",
+  "outward7": "-5283699/10000000",
+  "resources": {
+    "AS_bytes": 2147483648,
+    "CPU": 2,
+    "actual_child_launched": true,
+    "cutoff_epoch": 1798788461,
+    "hard_epoch": 1798788611,
+    "numeric_cap_seconds": 300,
+    "peak_RSS_KiB": 854956,
+    "peak_scratch_bytes": 992146,
+    "raw_process_exit": 0,
+    "reason": "process exited",
+    "remaining_reserve_seconds": 8,
+    "supervisory_exit": 0
+  },
+  "rows": [
+    {
+      "Pauli_total_lower": "-5283699/25000",
+      "geometry": {
+        "D6_ordered_overlap_equal": true,
+        "HNF": [
+          10,
+          0,
+          10
+        ],
+        "N": 100,
+        "bond_weights_equal": true,
+        "edges": 600,
+        "entropy_sites": 31,
+        "geometry": "PASS"
+      },
+      "instance_id": "J1J2/triangular_100_P_0.125",
+      "official_blob": "c1a2133ab5d4d07d9ac24bd562936d73dec30cd4",
+      "physical_lower_per_site": "-5283699/10000000",
+      "sites": 100
+    },
+    {
+      "Pauli_total_lower": "-142659873/625000",
+      "geometry": {
+        "D6_ordered_overlap_equal": true,
+        "HNF": [
+          6,
+          -12,
+          18
+        ],
+        "N": 108,
+        "bond_weights_equal": true,
+        "edges": 648,
+        "entropy_sites": 31,
+        "geometry": "PASS"
+      },
+      "instance_id": "J1J2/triangular_108_P_0.125",
+      "official_blob": "b950183c16388170119711566904f5c8fd6d5fad",
+      "physical_lower_per_site": "-5283699/10000000",
+      "sites": 108
+    },
+    {
+      "Pauli_total_lower": "-47553291/156250",
+      "geometry": {
+        "D6_ordered_overlap_equal": true,
+        "HNF": [
+          12,
+          0,
+          12
+        ],
+        "N": 144,
+        "bond_weights_equal": true,
+        "edges": 864,
+        "entropy_sites": 31,
+        "geometry": "PASS"
+      },
+      "instance_id": "J1J2/triangular_144_P_0.125",
+      "official_blob": "fd9a1c51b805610a62a496ac7b69f62c1ac7b663",
+      "physical_lower_per_site": "-5283699/10000000",
+      "sites": 144
+    },
+    {
+      "Pauli_total_lower": "-258901251/625000",
+      "geometry": {
+        "D6_ordered_overlap_equal": true,
+        "HNF": [
+          14,
+          0,
+          14
+        ],
+        "N": 196,
+        "bond_weights_equal": true,
+        "edges": 1176,
+        "entropy_sites": 31,
+        "geometry": "PASS"
+      },
+      "instance_id": "J1J2/triangular_196_P_0.125",
+      "official_blob": "950b8c183803e0bfc9ef1e380f20f2aaf83b0c77",
+      "physical_lower_per_site": "-5283699/10000000",
+      "sites": 196
+    },
+    {
+      "Pauli_total_lower": "-5283699/6250",
+      "geometry": {
+        "D6_ordered_overlap_equal": true,
+        "HNF": [
+          20,
+          0,
+          20
+        ],
+        "N": 400,
+        "bond_weights_equal": true,
+        "edges": 2400,
+        "entropy_sites": 31,
+        "geometry": "PASS"
+      },
+      "instance_id": "J1J2/triangular_400_P_0.125",
+      "official_blob": "783862ff87f7eb6c718546135f47cf6588de19a4",
+      "physical_lower_per_site": "-5283699/10000000",
+      "sites": 400
+    }
+  ],
+  "same_author_raw_fractions": true,
+  "scope": "postrun read-only exact scalar/geometry receipt arithmetic, no new proof calculation or target fit",
+  "sectors": 8,
+  "status": "PASS"
+}
