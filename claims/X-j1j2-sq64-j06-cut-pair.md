@@ -20,3 +20,5 @@ budget: One core, taskset -c 7, 3 GiB research cap. No submission
 **Progress.** 2027-01-01 UTC. Reserved the research pair of the translation-cut state.
 
 **Checkpoint 2027-01-01 05:18 UTC.** Pair started in `/workspace/j1j2-sq64-j06-cut-pair/pair`. Mode `verify.py pair --plain` on research-stable `bcf4ff03aa443d658e4a337144ad6b573a8effc7`, so the second sampler keeps one sweep between samples. Seeds 1295253082 and 499721811. logpsi-check passed on 48 configurations. The log says progress is not saved under `--plain`. The first sampler is still in burn-in. No energy yet.
+
+**Stopped 2027-01-01 05:18 UTC.** Plain pair (PIDs 935535/935559/935601/935616) stopped during first-sampler burn-in because --plain does not save lattice progress, violating the hourly-checkpoint rule. Claim stays open pending resumable --plain spin checkpoints in jjoshua2/verifier.
