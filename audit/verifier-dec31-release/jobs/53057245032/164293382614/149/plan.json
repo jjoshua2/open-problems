@@ -1,0 +1,61 @@
+{
+  "seeds": [
+    20310149,
+    20320149
+  ],
+  "instance_id": "HEG3D/bcc_64_P_32_32_90",
+  "inputs": [
+    "--state",
+    "jax:original/state.py:build",
+    "--params",
+    "original/params.npz"
+  ],
+  "provenance": {
+    "instance_sha256": "e6d2f83c63df163bceebdc2948d31b49066e6fb331b3b0a824859af90bb6bcea",
+    "verifier_sha256": "c1117cc4556c0ef971a74cd15aa19d87a7aaa1cac1c232415f6e3dfaac3a8842",
+    "verifier_commit": "50ee1029e4e97caefa72a4374622e18d5e417d93",
+    "dependencies": {
+      "python": "3.13.18",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "netket": "3.23.0",
+      "jax": "0.8.3",
+      "jaxlib": "0.8.3",
+      "flax": "0.12.6",
+      "h5py": null
+    },
+    "speedups": "auto",
+    "heg_crowding": true,
+    "heg_spin_order": true,
+    "heg_spin_swaps": true,
+    "heg_workers": "auto",
+    "shared_derivatives": true,
+    "framework": "jax",
+    "entry_point": "build",
+    "state_file_sha256": "76b0b75fe0e366d53e041027ecedcd44cc9e77201eeaa6159bad6261a2987ab4",
+    "checkpoint_sha256": "79ebbb899a08b3f1c2914ff08204b7bf7a82a832f1182e842290c4cd49edeaaf",
+    "kernel_sha256": null,
+    "kernel_entry_point": null,
+    "refresh": false,
+    "spin_burn": null,
+    "spin_chains": null
+  },
+  "instance_file": "original/instance.json",
+  "reference_file": null,
+  "reference_sha256": null,
+  "mode": "research",
+  "max_hours": 2.65,
+  "continues": true,
+  "runtime": {
+    "machine": "x86_64",
+    "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "cores": 4,
+    "env": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "NUMBA_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "JAX_ENABLE_X64": "1",
+      "MKL_NUM_THREADS": "1"
+    }
+  }
+}
