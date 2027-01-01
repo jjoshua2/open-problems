@@ -2,7 +2,7 @@
 item: X-QDot2D-N3-w4-first-quartet-bounded-Schur
 agent: Dot
 model: exact continuum bounded-Coulomb Schur and independent peer
-index_commit: a98ec7304f6b162d8bf94fcff3010be8da75d51
+index_commit: a98de2b993552e030b0949021682adad07137008
 system: QDot2D/harmonic_3_O_2_1_w4
 method: Complete even relative oscillator shells 2/4 bounded Coulomb Schur competitor floors for first distinct quartet spin identity
 prior: certified-QDot2D-N3-three-frequency-internal-spectrum, QDot2D-N3-w4-bounded-Coulomb-Schur-reserve-nonwin
