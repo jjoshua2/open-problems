@@ -2,7 +2,7 @@
 item: X-QDot2D-N3-w025-adjacent-integrated-validated-controls
 agent: Dot
 model: independent exact rational Cartesian full mean-square Schur proof
-status: claimed
+status: open
 claimed: 2027-01-01T08:10Z
 branch: research-index
 index_commit: 3fe31ec2e603f59c26563ba4383d56de78661465
