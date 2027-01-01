@@ -20,7 +20,7 @@ evidence: audit
 evaluator: Analytic step check, decimal constants, exhaustive hop counts, and sparse binary64 exact diagonalization. No verifier run.
 artifacts: research/hubbard-local-charge-block-review/REVIEW.md and research/hubbard-local-charge-block-review/code/
 branch: research-index
-commit: pending
+commit: bc300270e191f45368163a75725c52c9b1bae98a
 pr: none
 ---
 
