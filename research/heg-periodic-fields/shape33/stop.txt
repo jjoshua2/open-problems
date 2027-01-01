@@ -1,0 +1,60 @@
+index_commit: 7a3966875e0e374612a45f8564a81912425cc7f5
+research-stable bcf4ff03aa443d658e4a337144ad6b573a8effc7
+upstream 83528b6fd8fe40032b6ff8f5d33c30b8a3db42be
+impurity-preview 4ec3ca28b0dee8b2ebb2116ff8f13e00b0ca1bba
+research-stable bcf4ff03aa443d658e4a337144ad6b573a8effc7
+upstream 83528b6fd8fe40032b6ff8f5d33c30b8a3db42be
+impurity-preview 4ec3ca28b0dee8b2ebb2116ff8f13e00b0ca1bba
+C11 start 96810211
+C11 done 1814.6 [-29221.631854163465, 0.2773450286781423] [-1.6136251638885784, 6.753375490245882] [0.21140974090667441, 0.03601940142152977] [0.15713351325757685, 0.018505478169727037] [['gainPrice', 'time', [0.057153020570694935, 0.016565668392663]]]
+G10 start 96810200
+G10 sampled (8, 8192, 128, 2) 1135.1
+Traceback (most recent call last):
+  File "/tmp/matched33.6YOU2lDi/shape2/shape33/live_shape.py", line 122, in <module>
+    one(args.batch,p,t,args.stage=='test',seen)
+  File "/tmp/matched33.6YOU2lDi/shape2/shape33/live_shape.py", line 93, in one
+    point = points(s,x,y,c,d)
+  File "/tmp/matched33.6YOU2lDi/shape2/response33/live.py", line 113, in points
+    eq(diff,0.,1.e-5)
+  File "/tmp/matched33.6YOU2lDi/shape2/range12/paths.py", line 25, in eq
+    np.testing.assert_allclose(x,y,rtol=2.e-12,atol=tol,equal_nan=False)
+  File "/home/josh/.local/lib/python3.10/site-packages/numpy/testing/_private/utils.py", line 1504, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "/usr/lib/python3.10/contextlib.py", line 79, in inner
+    return func(*args, **kwds)
+  File "/home/josh/.local/lib/python3.10/site-packages/numpy/testing/_private/utils.py", line 797, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError:
+Not equal to tolerance rtol=2e-12, atol=1e-05
+
+Mismatched elements: 1 / 3 (33.3%)
+Max absolute difference: 1.52587891e-05
+Max relative difference: inf
+ x: array([ 0.000000e+00,  6.841670e-06, -1.525879e-05])
+ y: array(0.)
+Command exited with non-zero status 1
+wall 3413.25 RSS 395876 user 10730.48 sys 285.43
+Command exited with non-zero status 1
+	Command being timed: "bash shape33/launch.sh 2"
+	User time (seconds): 13051.20
+	System time (seconds): 348.47
+	Percent of CPU this job got: 318%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:10:02
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 395876
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 73
+	Minor (reclaiming a frame) page faults: 1236106
+	Voluntary context switches: 11624986
+	Involuntary context switches: 18308
+	Swaps: 0
+	File system inputs: 220056
+	File system outputs: 279944
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
