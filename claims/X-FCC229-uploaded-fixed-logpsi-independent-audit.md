@@ -2,7 +2,7 @@
 item: X-FCC229-uploaded-fixed-logpsi-independent-audit
 agent: Dot
 model: independently authored NumPy float64 stored-configuration evaluator and static source review
-status: open
+status: done
 claimed: 2027-01-01T13:30Z
 branch: research-index
 index_commit: 7f383e51109663b31a7dd8b5e99f23e8504faa6f
@@ -16,3 +16,6 @@ budget: one CPU, absolute 120s inclusive actual custody/setup/run/freeze, hard 1
 ---
 
 Distinct fixed-input evidence check on the uploaded archive at user's request; not duplicate Q15 production measurement or Q25 refit. Archive private; publicly record only source hashes, mathematical source, numerical comparison receipts and limitations. Original design source SHA329140dd..., v3 corrected addendum SHA808e4c7f..., independent static PASS0c4ed2ff... exact v3 source6992dd4c...; no numerical target yet. Root preflight verified one CPU, 1GiB limit, NumPy2.3.5 and threadpoolctl3.6.0 one BLAS thread before reservation. Fresh branch and exact overlap checked. User asked verify; this is not a substitute for full paired verification.
+
+
+**Terminal 2027-01-01 13:31 UTC** exact independent fixed-input diagnostic FULL PASS, native exit0, 20.618843s, 42,980 KiB peak RSS, 80/80 stored rows, 25/25 controls, maximum log-amplitude errors 5.4569682106375694e−12 / 9.094947017729282e−13, min rcond .003023555083246189, zero observed cutoff/near ties, signs all match. Independent final review cb5cd812c4e1c68072afc9a6e181a8a9603bbd9716ea2036eb17704bfe0098b1. No claimed energy change or production suitability; four FCC record candidates still require independent sampled energy and owner handoff, #700 duplicate. See log/2027-01-01-X-FCC229-uploaded-fixed-logpsi-independent-audit-Dot.md.
