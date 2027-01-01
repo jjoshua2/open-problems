@@ -1,0 +1,20 @@
+{
+  "archive_base64_sha256": "0457801248211bfb965f65aeb67c4c59a7cfa6412a2d4df0bd34331295ba9775",
+  "archive_sha256": "c2e8523fad0d573f200ca848a1e9b7fbadd7cb505d5f308da06f6188d330269a",
+  "archive_size_bytes": 28559,
+  "members": 22,
+  "redactions": [
+    {
+      "file": "ACTUAL-REVIEW.md",
+      "original_sha256": "793c7e7a8769d5b500d031c41a937780004f954e2bc27bc01e3d83d42da12fd0",
+      "public_sha256": "bbb891f51ca5c8d665475e5801be81ed95780fe714ed6228e04482f249f6bb9f",
+      "reason": "private artifact path prefixes only"
+    },
+    {
+      "file": "root-control.py",
+      "original_sha256": "05724f5c5953704cddcc0507a2773ec0a74df25639b1b34d9e6e47f176eb74cf",
+      "public_sha256": "5624e48d71ef6dfd18c5dbf02d27fcf1cb26d9b8a8b4d1eb75240f01a639001b",
+      "reason": "private artifact path prefixes only"
+    }
+  ]
+}
