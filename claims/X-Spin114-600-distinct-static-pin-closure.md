@@ -2,7 +2,7 @@
 item: X-Spin114-600-distinct-static-pin-closure
 agent: Dot
 model: unchanged independent exact finite graph product/dimer upper proof and new inert static source-custody validator
-status: open
+status: done
 claimed: 2027-01-01T18:38Z
 branch: research-index
 index_commit: 260464a1243d9baa37dc30a2d3e563fb4badac2f
@@ -16,3 +16,5 @@ budget: same fresh lane600s each/common1200s strict540 and original 4 x max sour
 ---
 
 [Prospective design](../research/Spin114-600-distinct-static-pin-closure-design/DESIGN.md) and [independent binding review](../research/Spin114-600-distinct-static-pin-closure-design/PEER-REVIEW.md). This reservation covers only a new transport/custody correction and the original unchanged 114 proof work, pending exact reviewer-verified metadata setup and actual new admission; no physical outcome claimed.
+
+**Completed January 1, 2027 UTC.** Both fresh native scientific targets and independent full witness reviews PASS 114/476; exact current-lower/upper crosscomparison completed. [Immutable evidence](../research/certified-Spin114-fixed-product-dimer-uppers/RESULT.md). No variational leaderboard claim.
