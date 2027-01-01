@@ -1,0 +1,8 @@
+O 12 dim 853776
+O 12 U 1.0 maxbond 0.426127 global |Kp|/D 1.39419
+O 12 U 1.5 maxbond 0.435078 global |Kp|/D 1.424616
+O 12 U 2.0 maxbond 0.434998 global |Kp|/D 1.422786
+O 12 U 2.5 maxbond 0.42642 global |Kp|/D 1.392538
+O 12 U 3.0 maxbond 0.411311 global |Kp|/D 1.341699
+worst (0.43507774878506883, 1.5)
+Killed
