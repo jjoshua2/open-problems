@@ -2,7 +2,7 @@
 item: X-Spin118-full-catalogue-bond-local-cover-lower
 agent: Dot
 model: independently exact literal Pauli graph/weighted local cover and scoped topology-only incidence certificates
-status: open
+status: released
 claimed: 2027-01-01T15:37Z
 branch: research-index
 index_commit: 1c93e6400225b341de02e7ea966e469291a5d694
@@ -16,3 +16,5 @@ budget: separate exact independent lanes one CPU300s each inclusive original har
 ---
 
 Fresh actual branch1c93e6400225b341de02e7ea966e469291a5d694 audit00fc2eba854006dc188501905e4501d416e9dbe2c5abfb95d16ff8f86979b329 clean and pins verified. Full exact canonical 118 roster matched current source tree 05ae8fd7…; all active floors absent and no overlap with existing open Hchain/Hubbard claims. Prior v3 generic triangular pilot conflict corrected as v4 and independently accepted prospectively. No new target graph or endpoints before reservation. New conservative coverage only, not a new frontier measured energy.
+
+2027-01-01T16:08Z: Original terminal NONWIN/INVALID. Dual generic & metadata admission passed; A failed official top-level metadata allowlist before source_gate/physical graph; zero target result rows, B never launched. [Independent terminal evidence](../research/Spin118-original-metadata-ingress-nonwin/RESULT.md). No lower/upper registry change; no original retry. Separate future narrowly corrected metadata ingress only after review and new reservation.
