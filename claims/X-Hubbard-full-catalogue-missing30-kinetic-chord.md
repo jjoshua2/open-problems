@@ -2,7 +2,7 @@
 item: X-Hubbard-full-catalogue-missing30-kinetic-chord
 agent: Dot
 model: two independent exact finite orbital spectral proofs and fixed P14 concavity transfer
-status: open
+status: done
 claimed: 2027-01-01T15:22Z
 branch: research-index
 index_commit: 9ae679dcee788db6a42939c45d5bb459f4f1bf06
@@ -16,3 +16,5 @@ budget: original fixed one CPU180s each inclusive setup/source/generic/prelock/t
 ---
 
 Fresh index9ae679dcee788db6a42939c45d5bb459f4f1bf06, relevant audit bd7f235695efd3537098b94f6d7e5e22180d249dc480a8a6053cccd979bf26ef clean; pins verified. All 32 literal source paths independently authenticated at immutable upstream05ae8fd7..., all30 active lower absent, two anchor exact prior independent proofs and units validated. Chord ON as approved independent reviewer. No overlapping new claim, no numeric energy evaluated.
+
+2027-01-01T15:55Z: actual independent dual PASS; all 30 first active lower floors and six chord gains independently exact. Chord gain 1.1443–3.0121 t total compared with kinetic floor, all six locked secondary gates pass. [Result and reproducible evidence](../research/certified-Hubbard30-catalogue-lower/RESULT.md). No new upper or exact energy claim.
