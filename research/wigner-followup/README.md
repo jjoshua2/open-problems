@@ -16,7 +16,7 @@ The first two reviews used separate fresh-context AI reviewers against [ba4097d5
 
 **Subsequent independent proof:** the [positive-Hessian tensor envelope](POSITIVE-HESSIAN.md) strengthens the conditional asymptotic lower coefficient to >0.442 Ha/e multiplying $r_s^{-3/2}$ (factor $\\sqrt{2}$ over the scalar-force coefficient). Its sufficient finite onset is far too conservative for current benchmark cells; it does not cause the separate 55 finite gains. [Independent registry audit](finite/REGISTRY-AUDIT.md) confirms exactly the 55 endpoint changes across all 1,868 active entries.
 
-The [independently reviewed aggregate negative-curvature inequality](AGGREGATE-ANISOTROPY.md) offers an explicit finite-onset expression without the local-defect counting constant. Its coarse asymptotic limit is weaker (about 0.384); finite competitiveness is not established.
+The [independently reviewed aggregate negative-curvature inequality](AGGREGATE-ANISOTROPY.md) offers an explicit finite-onset expression without the local-defect counting constant. Its coarse asymptotic limit is weaker (about 0.384); finite competitiveness is not established. The [finite-coefficient diagnostic](AGGREGATE-FINITE-DIAGNOSTIC.md) explains why conservative derivative constants cannot beat the present rows, and identifies an explicit linear trace-tail route for further proof work.
 
 ## Reading the limits
 
