@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/11ceae138d77/qdot_N4_w028_L3_mean_square_actual_author/supplementary_generic.py", line 58, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/scratch/11ceae138d77/qdot_N4_w028_L3_mean_square_actual_author/supplementary_generic.py", line 17, in main
+    if tri:req((j,i) in orb,'swap')
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/11ceae138d77/qdot_N4_w028_L3_mean_square_actual_author/author.py", line 13, in req
+    if not x:raise ValueError(m)
+             ^^^^^^^^^^^^^^^^^^^
+ValueError: swap

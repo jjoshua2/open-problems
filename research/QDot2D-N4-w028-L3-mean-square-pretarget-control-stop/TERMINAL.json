@@ -1,0 +1,50 @@
+{
+  "actual_admission_sha256": "6abd01e4f238badddc7f3aa80b025cb24db0b4058c9fb1208efc71e9c023572d",
+  "admission": {
+    "controls": {
+      "all576_compositions": true,
+      "group24": true,
+      "metric": true,
+      "raw_ordered_orbit_sizes": [
+        3,
+        3,
+        3,
+        3,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    "dependency_keys": 2892,
+    "elapsed": 142.25246047973633,
+    "forecast_evidence": 26290293,
+    "forecast_seconds": 757.3267818808163,
+    "generic_keys": 1476,
+    "moment_seconds": 0.18774933600070653,
+    "product_seconds": 0.12578265799675137,
+    "rss_KiB": 16464,
+    "scope": "generic only no actual target basis/moments/beta",
+    "status": "PASS"
+  },
+  "deadline_extension": false,
+  "elapsed_seconds": 242.5669424533844,
+  "forecast_at_stop": 857.6412638544643,
+  "hard_deadline_utc": "2027-01-01T03:07:37+00:00",
+  "latest_elapsed_seconds": 234.92567859892006,
+  "prelock_sha256": "09b46f1c0cf3642c0c7e47cb3c239831be38dae20b2a473fe145f91d4df91d6e",
+  "reason": "Primary fresh timing admission PASS. Mandatory supplementary non-timing generic author orbit control failed due abstract pair label order typo (lex combinations differs frozen V order); original actual mathematical code uses explicit correct V pair order. Independent reviewer static and supplementary control PASS per root, but author correction/verification/launcher could not be independently frozen before strict live forecast cutoff. Root ordered stop, no waiver. No physical or target result.",
+  "start_utc": "2027-01-01T02:52:37+00:00",
+  "status": "PRETARGET RESOURCE/CONTROL NONWIN",
+  "strict_forecast_threshold": 850,
+  "supplementary_code_sha256": "d2acd7f9be829d7d9da0fdec7626a4641a4f25f6819da17e0a0d11f66d0881b3",
+  "supplementary_failure_sha256": "659e1cf970da8ad29723132b7fb6c542bbb8a4825696a7043a18914e7272e13e",
+  "supplementary_non_timing_exit": 1,
+  "target_beta": false,
+  "target_gate": false,
+  "target_launch": false,
+  "target_moments": false,
+  "target_shell_enumeration": false,
+  "time_utc": "2027-01-01T02:56:39.566942+00:00",
+  "timing_repeat": false
+}

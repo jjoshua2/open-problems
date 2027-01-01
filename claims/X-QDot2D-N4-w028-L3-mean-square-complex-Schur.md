@@ -2,7 +2,7 @@
 item: X-QDot2D-N4-w028-L3-mean-square-complex-Schur
 agent: Dot
 model: exact continuum spin-projected mean-square Jensen complex Schur and independent peer
-status: open
+status: done
 claimed: 2027-01-01T02:46Z
 branch: research-index
 index_commit: 934242de942bcba015b0c32bbd8b8dee1011206e
@@ -16,3 +16,5 @@ budget: 1CPU/900s absolute incl prep/controls/review/target/freeze,1GiB AS/RSS/1
 ---
 
 Literal source d48f26710805c00d7bc0c21ed1c2e00cc5f6b262, complete planar N4 ω=.28. Distinct six-dimensional proper complex mean-square comparator, not old scalar/weighted dual, no target arithmetic before actual independent prelock. Report only exactly verified scoped L3 S1 or stronger matched phase-independent lower; no overall L0/spin, equality, ground score or bulk phase.
+
+Actual fresh generic admission passed once. Independent static and read-only supplementary review passed, but author supplementary abstract label control failed and corrected freeze/review could not occur by the strict forecast deadline. Root stopped before any target. [Terminal archived](../research/QDot2D-N4-w028-L3-mean-square-pretarget-control-stop/RESULT.md). No physical result, no unchanged retry.
