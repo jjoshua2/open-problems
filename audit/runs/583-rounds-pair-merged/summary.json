@@ -1,0 +1,77 @@
+{
+  "mode": "accelerated",
+  "passed": true,
+  "problems": [],
+  "energy_per_site": -0.014478157696201985,
+  "sigma_per_site": 8.306541480255656e-08,
+  "agreement_sigmas": 0.2608103624348409,
+  "warnings": [
+    [
+      "rhat",
+      "tails",
+      "modes"
+    ],
+    [
+      "rhat",
+      "tails",
+      "modes",
+      "kinetic_estimators"
+    ]
+  ],
+  "evidence": "accelerated",
+  "verified": false,
+  "claim_ready": false,
+  "heg_kernel": {
+    "name": "rounds3d",
+    "form": "electrons that move in 2 rounds, spin waves, law of lifts, fcc cell",
+    "sources_sha256": "1e1b2b4e7eae9acfc4c225c0f312aa661eaa6b756213cfdc0ca5da6a92bc1f9f",
+    "verifier_commit": "bcf4ff03aa443d658e4a337144ad6b573a8effc7"
+  },
+  "speedups": [
+    {
+      "heg_kernel": {
+        "used": true,
+        "why_not": null
+      },
+      "heg_workers": 4
+    },
+    {
+      "heg_kernel": {
+        "used": true,
+        "why_not": null
+      },
+      "heg_workers": 4
+    }
+  ],
+  "crowded_starts": [
+    {
+      "verdict": "clear",
+      "detail": "123 of 128 squeezed clusters dissolved, the others stay at a log|psi| too low to matter (at most 246.0, ordinary 369.1)"
+    },
+    {
+      "verdict": "clear",
+      "detail": "122 of 128 squeezed clusters dissolved, the others stay at a log|psi| too low to matter (at most 257.3, ordinary 369.3)"
+    }
+  ],
+  "spin_order": [
+    {
+      "verdict": "settled",
+      "detail": "log|psi|: 369 in the recorded samples, 369.4 +- 0.4 after 96 accepted exchanges per chain (+1.0 standard errors)"
+    },
+    {
+      "verdict": "settled",
+      "detail": "the long waves of the spin density: 0.4357 in the recorded samples, 0.4209 +- 0.014 after 99 accepted exchanges per chain (-1.1 standard errors)"
+    }
+  ],
+  "heg_advisories": [
+    [],
+    []
+  ],
+  "unreliable_sigma_seeds": [],
+  "burn_cap_seeds": [],
+  "skipped_kernel_check_seeds": [],
+  "nonfinite_fields_by_sampler": [
+    {},
+    {}
+  ]
+}
