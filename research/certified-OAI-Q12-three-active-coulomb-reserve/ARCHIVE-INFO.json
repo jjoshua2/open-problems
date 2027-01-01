@@ -1,0 +1,65 @@
+{
+  "archive_bytes": 607063,
+  "archive_sha256": "676e27a348baefd27540324395256a4fc48ffb81af2f6cd13025f459e7a65292",
+  "members": 162,
+  "original_A_tar_sha256": "26a543e14e4359554146bcc9f3c94584b810dd23105875f74a92d47cae5546b8",
+  "original_B_preexec_tar_sha256": "b77ac663ae5612366e428ddf1554ada6d9b393e8b25d1d7ae1bad9d4d5998ddb",
+  "parts": [
+    {
+      "base64_sha": "582a2d23b09641e0ba6db0e8f7aa7d9b63d6633634a08a4f72d2b7f876c26d0d",
+      "path": "evidence.tar.gz.part-00.b64",
+      "raw_sha": "de69b7950c415cff16652479e9bf79b95db934b0059496156e95d478b32e9be4",
+      "raw_size": 400000
+    },
+    {
+      "base64_sha": "b2ba479070ad77a038e0e29f0cb330b5feac7a536f6886b6bcd24855d6f5666e",
+      "path": "evidence.tar.gz.part-01.b64",
+      "raw_sha": "e7cd804a411d33fee1f264d1d6bd01ac5167334a816b3feee885d6037f4a774d",
+      "raw_size": 207063
+    }
+  ],
+  "redactions": [
+    {
+      "file": "B-first-actual-root/STDERR",
+      "original_sha256": "0189ef5c9a59c57d14e951d85c718fb60dacb0bfb1f09e7d29c52033ed1f16ef",
+      "public_sha256": "d84b13b15b98dbde18698212bc761f899dfcf0909e57c2f92e4dc4d1febf0e37",
+      "reason": "private path prefixes only"
+    },
+    {
+      "file": "C-actual/checker.py",
+      "original_sha256": "98bb9c69bdc1770a8f91aaf1d6315b9ef68758963627d0715cc81e9c722a94cf",
+      "public_sha256": "69e65c7f44f0572917ce9936bf377cf25281db75e8b99ad88b5e4d8c1c3b8108",
+      "reason": "private path prefixes only"
+    },
+    {
+      "file": "C-root/STDERR",
+      "original_sha256": "96fbb276ebd2b9c24f7e2ed8fd6b54964adeef72db36f948f3bf2139073b8d55",
+      "public_sha256": "609c92830a6046122e37b7e7631510a06c064b211d5701a48264910448792ce7",
+      "reason": "private path prefixes only"
+    },
+    {
+      "file": "C-TERMINAL-REVIEW.md",
+      "original_sha256": "be00237f17e11cb5d128d46dd12c9298515f27cc4d71aed9628a7c322d7d0225",
+      "public_sha256": "1bc6b31e44fd2c5284d5d15ea00a4c04943c83421a2bd2f32731fdabe4bdf536",
+      "reason": "private path prefixes only"
+    },
+    {
+      "file": "B-FIRST-ACTUAL-TERMINAL-REVIEW.md",
+      "original_sha256": "a8d44ccb817914900d3be94a571093d62da707fa75074dd216e09faa439b8ed4",
+      "public_sha256": "ee66c085e4114264542756f0d87b97950c7f11d4acae5747634d7be004fe7094",
+      "reason": "private path prefixes only"
+    },
+    {
+      "file": "q12-C-direct-root-once.py",
+      "original_sha256": "486fd3792d66f446ef549f2449f2079ca64666242c3639ee72403ebf2e1a5d53",
+      "public_sha256": "79b8e9c4c1254c0ea4db9462f61b30eb4a323df0088c4ee82aec93599f0ee30f",
+      "reason": "private path prefixes only"
+    },
+    {
+      "file": "q12-first-B-root.py",
+      "original_sha256": "08178bc9bc2898b3e0699e86d16d02b6f122d2e632ea7a6ba7abfec784dfd7e1",
+      "public_sha256": "21eb7c7e6c4ea4a11c7399de6bbf9a10ebce30196aed527707643256b6df3b93",
+      "reason": "private path prefixes only"
+    }
+  ]
+}
