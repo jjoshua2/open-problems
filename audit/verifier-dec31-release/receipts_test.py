@@ -102,6 +102,20 @@ class LedgerTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "seeds"):
             reader.validate(17, {"plan": plan})
 
+    def test_495_fallback_is_not_a_recovery(self):
+        root = reader.HERE / "jobs/53056540980/164291090836/495"
+        group = {p.stem: json.loads(p.read_text()) for p in root.glob("*.json")}
+        self.assertEqual(reader.validate(495, group)[0], "failed")
+        plan = group["plan"]
+        plan["provenance"]["verifier_commit"] = reader.RECOVERY_495
+        with self.assertRaisesRegex(ValueError, "recovery plan"):
+            reader.validate(495, group)
+        plan["inputs"].extend(["--chunk-size", "4"])
+        plan["runtime"]["env"]["OMP_NUM_THREADS"] = "4"
+        with self.assertRaisesRegex(ValueError, "wrong first measurement"):
+            reader.validate(495, group)
+        self.assertEqual(reader.validate(495, {"plan": plan})[0], "partial")
+
     def test_split_host_selection(self):
         row = dict(attempt="recovery-second", pr="17", run=ledger.SPLIT_RUN, batch="", job="12345")
         self.assertIsNone(ledger.second_job([]))
@@ -111,8 +125,8 @@ class LedgerTest(unittest.TestCase):
                 ledger.second_job(rows)
 
     def test_actual_jobs_including_recovery(self):
-        self.assertEqual(len(ledger.JOBS), 70)
-        self.assertEqual(len(set(ledger.JOBS.values())), 48)
+        self.assertEqual(len(ledger.JOBS), 70 + int((ledger.FAST_RUN, 495) in ledger.JOBS))
+        self.assertEqual(len(set(ledger.JOBS.values())), 48 + int((ledger.FAST_RUN, 495) in ledger.JOBS))
         self.assertEqual(ledger.JOBS[ledger.SPLIT_RUN, 17], "164385700315")
         self.assertEqual(ledger.JOBS["53057245032", 17], "164293382636")
         self.assertEqual(ledger.JOBS["53055132951", 523], "164286548746")

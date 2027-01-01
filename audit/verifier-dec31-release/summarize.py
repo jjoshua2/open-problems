@@ -17,6 +17,7 @@ HERE = reader.HERE
 ROWS = {int(r["pr"]): r for r in reader.table("pairs.csv")}
 RECOVERY_RUN = "53061658974"
 SPLIT_RUN = "53085787124"
+FAST_RUN = "53086560365"
 FIRST_17 = "164385700315"
 
 
@@ -43,6 +44,9 @@ def jobs():
     expected[RECOVERY_RUN, 523] = ""
     expected[SPLIT_RUN, 17] = ""
     roles = {RECOVERY_RUN: "recovery", SPLIT_RUN: "recovery-first"}
+    if any(r["run"] == FAST_RUN for r in MANIFEST):
+        expected[FAST_RUN, 495] = ""
+        roles[FAST_RUN] = "recovery"
     out = {}
     for r in MANIFEST:
         if r["attempt"] == "recovery-second":
@@ -125,9 +129,12 @@ def details(pr, path):
     if split and SECOND_17 is None:
         reader.check(group.get("summary", {}).get("failed_stage") == "first"
                      and "second" not in group and "entry" not in group, "handoff is not a pair")
-    if run != (SPLIT_RUN if split else RECOVERY_RUN if recovered else row["run"]):
+    fast = pr == 495 and meta["verifier_commit"] == reader.RECOVERY_495
+    expected_run = FAST_RUN if fast else SPLIT_RUN if split else RECOVERY_RUN if recovered else row["run"]
+    if run != expected_run:
         raise ValueError(f"wrong workflow for {rel}")
     if run != "local":
+        reader.check((run, pr) in JOBS, "unmapped scoring job")
         job = SECOND_17 if split and SECOND_17 is not None else JOBS[run, pr]
         reader.check(rel.parts == ("jobs", run, job, str(pr)), f"wrong job for {rel}")
     if row["checkpoint_sha256"] != meta["checkpoint_sha256"] or [

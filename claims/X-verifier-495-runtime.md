@@ -16,3 +16,5 @@ budget: At most 15 minutes of timing controls. At most one fresh hosted pair und
 ---
 
 This reservation covers only the verifier's retrospective time-budget check. [Q-15](Q-15.md) owns the solver work and lists #495 complete. No changes to its work, labels, official rows, solver or active runs. Preserve [the original time failure](../audit/verifier-dec31-release/jobs/53056540980/164291090836/495/summary.json).
+
+**December 31, 11:10 p.m. Eastern.** [Timing and controls](../log/2026-12-31-X-verifier-495-runtime-Codex.md) support one AVX-512 attempt. [Run 53086560365](https://github.com/jjoshua2/verifier/actions/runs/53086560365) is the only authorized replacement under this budget. No compatible host means no sampling. Leave this reservation open until the outcome is archived.

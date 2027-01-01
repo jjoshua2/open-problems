@@ -40,6 +40,9 @@ RECOVERY_523 = ("a1b6772e3de020f549a8d56dc3c957336804bb4c",
 # commit, plan and job are different. Never treat the first handoff as a pair.
 RECOVERY_17 = "43132af71effbc1088281e8a71705c8110becaf1"
 
+RECOVERY_495 = "4ea6edbf2b1e4986d86e7af13690738b8fb89207"
+CAPPED_495 = "59524b08b321274e66676b2c24bac885bc24294c809ee6d3befe59c6f1ded90c"
+
 MEASUREMENTS = ("instance_id", "hamiltonian_sha256", "seed", "energy_per_site", "sigma_per_site",
                 "status", "qualified", "n_samples", "wall_s", "state_hash", "variant", "verifier")
 
@@ -147,6 +150,16 @@ def validate(pr, group):
               and meta["heg_workers"] == "auto" and meta["heg_crowding"] is True
               and meta["heg_spin_order"] is True and meta["heg_spin_swaps"] is True,
               "wrong #17 recovery plan")
+    if pr == 495 and meta.get("verifier_commit") == RECOVERY_495:
+        commit = RECOVERY_495
+        check(plan["inputs"] == ["--state", "jax:original/state.py:build", "--params",
+                                 "original/params.npz", "--chunk-size", "4"]
+              and plan["continues"] is True and plan["instance_file"] == "original/instance.json"
+              and plan["runtime"]["env"]["JAX_ENABLE_X64"] == "1"
+              and plan["runtime"]["env"]["OMP_NUM_THREADS"] == "4" and plan["runtime"]["cores"] >= 4
+              and meta["heg_workers"] == "auto" and meta["heg_crowding"] is True
+              and meta["heg_spin_order"] is True and meta["heg_spin_swaps"] is True,
+              "wrong #495 recovery plan")
     check(plan["instance_id"] == inst and plan["mode"] == "research" and plan["seeds"] == seeds
           and plan["max_hours"] == hours and meta["verifier_commit"] == commit
           and meta["verifier_sha256"] == digest and meta["instance_sha256"] == pin["instance_sha256"]
@@ -166,6 +179,10 @@ def validate(pr, group):
             c = group[name]
             check(c["instance_id"] == inst and c["seed"] == seed and c["research"] == meta,
                   "wrong " + name + " measurement")
+            if commit == RECOVERY_495 and c.get("heg_kernel"):
+                k = c["heg_kernel"]
+                check(k["name"] == "capped3d" and k["sources_sha256"] == CAPPED_495
+                      and k["verifier_commit"] == commit, "unexpected #495 kernel")
     if "summary" not in group:
         return "partial", "missing summary"
     summary = group["summary"]
