@@ -1,0 +1,3 @@
+# Descriptive split fixed before the direct results
+
+Use all retained rows to decompose time contrasts of B and gainPrice into positive and negative weights crossed with the existing pinned squared-gradient threshold of 30 per electron. Keep the actual signed weights, including in the two global denominators. Each group contributes to the full estimate and has no separate normalization. Center old energy at −29220 µHa/e and report it explicitly since individual components depend on the reference. Delete entire chains jointly in all components. Separate the cost from the reweighted energy change. Repeat on the earlier Shape runs, including the five-leap run, with their original guides. Keep the registered primary decision on fresh data unchanged. No outlier removal.
