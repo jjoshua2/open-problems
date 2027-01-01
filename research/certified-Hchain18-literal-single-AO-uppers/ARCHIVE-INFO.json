@@ -1,0 +1,52 @@
+{
+  "archive_sha256": "d717f47df641d63064be17e2b5505016924ff997b755f2ddca3e1b9e06f848e4",
+  "archive_size": 874695,
+  "members": 76,
+  "original_A_archive_sha256": "c0c598e225409e06ca80aa1cba2dc8d49ef799c6f970992d4c279e7cf785cfbc",
+  "parts": [
+    {
+      "base64_sha": "ed629dc6a402b9fbe0d895a060d032d111fe070815662c40a4489126a270b72e",
+      "path": "evidence.tar.gz.part-00.b64",
+      "raw_sha": "0c719253a940674b59866f42cde809cd57fafb9b99d8447a1c1c44b0b0832321",
+      "raw_size": 400000
+    },
+    {
+      "base64_sha": "9a7ca5b3f6e30cc40f70bef3372e6de3e172abb9c440a9fa5216bcb62bccd180",
+      "path": "evidence.tar.gz.part-01.b64",
+      "raw_sha": "d70b9c11fee513276f050624f74436416bfed7d1623c165f5eed41fa52ab8572",
+      "raw_size": 400000
+    },
+    {
+      "base64_sha": "854c992c00523809a8089014c9a46a8e3ed8a1347977b83f50d464c3897c349f",
+      "path": "evidence.tar.gz.part-02.b64",
+      "raw_sha": "2fd270869869887913df38f220eceaccef6a7e28dfe647c98c68281dbc958a5f",
+      "raw_size": 74695
+    }
+  ],
+  "redactions": [
+    {
+      "file": "B/AUTH.json",
+      "original_sha256": "60e4e8cc67b871cf58bff34ba82e5ee649460dbc07725e112558f70ee2bd8891",
+      "public_sha256": "6a31009a2e950dfef6aa446f6142be2e4bbbd80c75e37a137ecba1af591e8320",
+      "reason": "private source/artifact path prefixes only"
+    },
+    {
+      "file": "B/SOURCE-CONTRACT.md",
+      "original_sha256": "22dd86dd8dc77df9c2441a01ba180c0e17ebc20118abace82eb54fa252db48ae",
+      "public_sha256": "8bd59a279c11c7b48fdb43632a6505b279c2b6655141f3c624bb48d51c415ff9",
+      "reason": "private source/artifact path prefixes only"
+    },
+    {
+      "file": "B/SOURCE-REVIEW.md",
+      "original_sha256": "8b374d2e3944727b204f9bc050cd6ec47cdccb45da4d71f5419783571ada08ad",
+      "public_sha256": "16e4ce5d283f43696db9bff5c48ed9fdd7005c9670c3061d1c384b2deab73efb",
+      "reason": "private source/artifact path prefixes only"
+    },
+    {
+      "file": "hchain18-direct-laneB-root.py",
+      "original_sha256": "e1cb62168f49e7fa07efdf8ac68b90b5550d9418068b5021feff797b559da3e6",
+      "public_sha256": "08df6af96560e422ca6488e4b7ec329102d2a1c71079f9bddf12bd397f246b31",
+      "reason": "private source/artifact path prefixes only"
+    }
+  ]
+}
