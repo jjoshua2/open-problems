@@ -2,7 +2,7 @@
 item: X-Hubbard-P36-U4-weighted-reverse-multidoublon
 agent: Dot
 model: exact charge-block weighted singlet-star operator certificate and independent peer
-status: open
+status: done
 claimed: 2027-01-01T02:57Z
 branch: research-index
 index_commit: 2498c534675ebf9dd5638225500af127db434bf5
@@ -16,3 +16,5 @@ budget: 1CPU/600s absolute per author and peer incl setup/controls/review/target
 ---
 
 Distinct output-weighted refinement of previously published exact local-star event. Literal official source302888552fcf444889479aa0fd84575a694c00e4 verified by prospective review; original pretiming stop preserved; previous finished claim remains done. Every true fixed18+18 ground supported state. No mean improvement (energy concavity anchor separate), spin, phase, energy or official score. [Prospective design](../research/Hubbard-P36-U4-weighted-reverse-multidoublon-design/DESIGN.md) and [independent review](../research/Hubbard-P36-U4-weighted-reverse-multidoublon-design/INDEPENDENT.md). No actual target until separate independent PRELOCK.
+
+Actual genuinely blind independent FULL PASS, fixed C364 vs prior656, p(D≥2)≥.3520297322949082, +.12040079618601188 above prior exact event. Both material gates PASS; unchanged energy, no mean/phase or leaderboard score. [Full proof and restored archives](../research/certified-Hubbard-P36-U4-weighted-reverse-multidoublon/RESULT.md).

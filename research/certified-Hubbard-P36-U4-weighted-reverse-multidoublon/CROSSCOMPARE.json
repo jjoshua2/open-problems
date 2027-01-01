@@ -1,0 +1,27 @@
+{
+  "C": 364,
+  "all_D1_rows": 1260,
+  "all_D2_reindexed_counts": 353430,
+  "all_actual_oriented_Gram_from_peer_raw": 144,
+  "all_actual_signed_bonds": 72,
+  "all_author_mask_labels_match_frozen_peer_graph": 353430,
+  "author_all_mutations": 288,
+  "blind_peer": true,
+  "forward_reverse_channels": 161568,
+  "gain": "36090136047714502186023300000000000000000000/299749978330354594301682631003896083212570241",
+  "gates": [
+    true,
+    true
+  ],
+  "k0_both_valid": true,
+  "p": "4943854253111575641921/14043854253111575641921",
+  "peer_generic_wrong_sign_mutations": 3584,
+  "prior_p": "4943854253111575641921/21343854253111575641921",
+  "scope": "fixed finite P36 U4 all-ground event D>=2, not energy/mean/phase/D>=3. Separate source-only and outer setup stops retained; no physics rerun. Author amplitude signs aggregate and actual Gram, not per-hop raw; peer raw all signed amplitude hashes derives Gram. Both actual source and proof match.",
+  "seam_mutations_both": 48,
+  "seams": 12,
+  "signed_blocked_allowed_each": 288,
+  "source_claim_audit_prior_bytes_exact": true,
+  "star_k1_4_scale_exact": true,
+  "status": "FULL PASS"
+}

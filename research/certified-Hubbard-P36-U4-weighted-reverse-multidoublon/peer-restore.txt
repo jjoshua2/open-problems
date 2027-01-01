@@ -1,0 +1,1 @@
+PASS: parts SHA, reassembled byte exact, all five manifests validate, restored file tree byte-for-byte equal original.
