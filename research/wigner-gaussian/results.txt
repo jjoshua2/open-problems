@@ -1,0 +1,26 @@
+Shell test: exactly 6, residual coefficient <= 33/625
+Geometry: angular, active facet, circumradius and packing margins pass
+Scale averaging, divergence and localized orbital margins pass
+Exact PSD model subset checks: 2592
+Triangular coefficient in Ha/e times rs: -1.10610258671520 to -1.10610258671518 (display)
+Recomputed Pauli shell sums and surpassed historic SMEAR: 73
+Strict wins over registered best: 0
+Smallest registered minus candidate (Ha/e, display): 0.000460457765909 HEG2D/square_57_P_57_0_75
+fixture          N        excess   |E-int| cuts good
+triangular       9              0      2e-17  126    9
+strain 0.01      9  4.7611606e-05      9e-18  126    0
+strain -0.01     9  5.0411942e-05    8.4e-17  126    0
+strain 0.005     9  1.2078119e-05      7e-17  126    0
+strain -0.005    9  1.2428188e-05    1.3e-16  126    0
+strain 0.0025    9  3.0414217e-06    8.2e-18  126    0
+strain -0.0025   9  3.0851813e-06    2.6e-17  126    0
+symmetric excess/strain^2 [0.49011774, 0.49012614, 0.49012825]
+displacement     9   0.0040405828    4.9e-17  126    2
+cluster          9      4.3215022          0  126    0
+square           9    0.010383329    5.2e-18  126    0
+short period     3     0.47072559    5.6e-17   42    0
+deletion average error 0
+ideal: divergence mean 1.7142857, max derivative error 2.3e-10
+in cutoff: divergence mean 1.5862404, max derivative error 2.5e-10
+collision and close pair: divergence mean 1.4110056, max derivative error 2.3e-10
+coincident: divergence mean 0.0000000, max derivative error 0

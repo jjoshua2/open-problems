@@ -1,0 +1,7 @@
+Pinned OpenAI source a2bbc6fd79ca59f967fa6599169d1e688ca75185
+276 Lean files scanned textually in lean/OAI/Analysis/Triangular
+OAI.Analysis.Triangular.Main OAI.AtomicTriangular.sharp_gaussian_minorants_atomic
+OAI.Analysis.Triangular.GaussianMinorants OAI.AtomicTriangular.sharp_gaussian_minorants_with_construction
+OAI.Analysis.Triangular.Energy.Universal OAI.AtomicTriangular.universal_energy_minimum
+Text and metadata checks only. No Lean kernel or comparator execution.
+Finite Python certificate passed, exit 0, no output. 5689152e970b652a8e40c3c120eda3b45320c8745968a5cb416fa9b9dbdc5385
