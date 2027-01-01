@@ -18,6 +18,7 @@ p.add_argument("run", help="workflow ID, or local for #229")
 args = p.parse_args()
 sys.path.insert(0, str(args.runtime.resolve()))
 import op_verify as op
+import run_pair
 
 root = reader.HERE
 paths = ([root / "mps-229/retry"] if args.run == "local"
@@ -33,9 +34,25 @@ for path in paths:
     name = reader.ARCHIVE[pr]["instance"]
     inst = json.loads((args.data / (name + ".json")).read_text())
     reader.check(op.R.fingerprint(inst) == reader.PINS[pr]["instance_sha256"], "wrong instance")
-    if status in ("verified", "accelerated"):
+    summary = cards["summary"]
+    for label, seed in zip(("first", "second"), plan["seeds"]):
+        if label not in cards:
+            continue
+        c = cards[label]
+        issues = run_pair.check_score(inst, c, seed, label, plan["inputs"][0] == "--mps",
+                                      plan["provenance"], False)
+        if summary.get("score") == label + ".json":
+            reader.check(summary["failed_stage"] == label and summary["failed_checks"] == run_pair.failed_checks(c)
+                         and summary["n_samples"] == c.get("n_samples") and summary["stop"] == c.get("stop"),
+                         f"failed measurement differs for {pr}")
+            reader.check(issues == summary["problems"] if issues else summary["returncode"] != 0,
+                         f"reason for failed score differs for {pr}")
+        else:
+            reader.check(not issues, f"score differs for {pr} {label}: {issues}")
+    if "entry" in cards:
         replay = op.combine(inst, cards["first"], cards["second"])
         reader.check(replay == cards["entry"], f"entry differs for {pr}: {replay.get('problems')}")
+    if status in ("verified", "accelerated"):
         print(pr, status, "complete entry reproduced")
     else:
         print(pr, status, "no passing pair", cards.get("summary", {}).get("problems"))

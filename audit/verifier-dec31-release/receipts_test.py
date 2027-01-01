@@ -3,6 +3,9 @@ import collections
 import copy
 import json
 import unittest
+from unittest.mock import patch
+
+import summarize as ledger
 
 import read_receipts as reader
 
@@ -79,6 +82,43 @@ class SampledControlTest(unittest.TestCase):
         group["plan"]["provenance"]["verifier_commit"] = reader.RECOVERY_523[0]
         with self.assertRaises(ValueError):
             reader.validate(523, group)
+
+
+class LedgerTest(unittest.TestCase):
+    def test_actual_jobs_including_recovery(self):
+        self.assertEqual(len(ledger.JOBS), 69)
+        self.assertEqual(len(set(ledger.JOBS.values())), 47)
+        self.assertEqual(ledger.JOBS["53055132951", 523], "164286548746")
+        self.assertEqual(ledger.JOBS[ledger.RECOVERY_RUN, 523], "164307875252")
+        path = reader.HERE / "jobs/53055132951/164286548746/523"
+        self.assertEqual(ledger.details(523, path)["energy"], "")
+        with patch.dict(ledger.JOBS, {("53055132951", 523): "164307875252"}):
+            with self.assertRaisesRegex(ValueError, "wrong job"):
+                ledger.details(523, path)
+
+    def test_no_pair_or_inferred_time_from_killed_attempt(self):
+        r = ledger.details(229, reader.HERE / "mps-229/interrupted")
+        self.assertEqual((r["status"], r["failed_stage"]), ("failed", "first"))
+        for k in ("energy", "sigma", "delta_per_site", "delta_z_independent", "scoring_seconds"):
+            self.assertEqual(r[k], "", k)
+
+    def test_plain_kinetic_comparisons(self):
+        control = ledger.details(16, reader.HERE / "jobs/53058272054/164296701242/16")
+        first, second = ledger.sampled_cards([control])
+        self.assertIn("revrev", first["local_energy"])
+        self.assertIn("fdpsi", second["local_energy"])
+        for c in (first, second):
+            self.assertEqual(c["kinetic_checks"], 256)
+            self.assertGreater(c["logabs_rhat"], 1.01)
+            self.assertLess(c["e_rhat"], 1.01)
+            self.assertIsNone(c["kernel"])
+
+    def test_comparison_only_with_suitable_errors(self):
+        row = ledger.ROWS[16]
+        self.assertEqual(ledger.delta_errors(dict(row, sigma="3"), -10., 4., []), (5., -2.))
+        for args in ((row, "", "", []), (row, 1., 1., [20290016]), (row, 1., 0., []),
+                     (ledger.ROWS[344], 1., 1., []), (ledger.ROWS[229], 1., 1., [])):
+            self.assertEqual(ledger.delta_errors(*args), ("", ""))
 
 
 if __name__ == "__main__":
