@@ -2,7 +2,7 @@
 item: X-Holstein-P30-one-electron-finite-thermal-global-entanglement
 agent: Dot
 model: exact directed scalar thermodynamic and rank-one quantum Gibbs witness with independent numerical checker
-status: open
+status: done
 claimed: 2027-01-01T08:19Z
 branch: research-index
 index_commit: d6db5ba84dbad79810f3b0f7119e20159aca71c8
@@ -16,3 +16,5 @@ budget: Each actual independent lane one CPU180s absolute inclusive setup/source
 ---
 
 [Design](../research/Holstein-P30-finite-thermal-global-entanglement-design/DESIGN.md), [independent clarifications](../research/Holstein-P30-finite-thermal-global-entanglement-design/CLARIFICATION.md). Actual source main/pin exact literal bytes. No thermal transition or bulk claim, no physical energy endpoint change.
+
+2027-01-01T08:25Z independently verified FULL PASS. Finite thermal global electron/all-phonon nonseparability through kBT/t=.0149/.0086/.0141 respectively (strong spectral certificate beats entropy sufficient threshold by >=.009748604170t). At strong T=.0100 every Gibbs density has distance from closed separable class >=.026212718953 and negativity >=.393190784307. Complete full oscillator spectrum bound, all fixed gates and two distinct numerical schemes matched. [Result](../research/certified-Holstein-P30-finite-thermal-global-entanglement/RESULT.md). No physical energies changed or actual transition implied.

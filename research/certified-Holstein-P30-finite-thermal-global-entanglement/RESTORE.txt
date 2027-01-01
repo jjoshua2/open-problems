@@ -1,0 +1,1 @@
+Public parts concatenated and restored, all 100 portable manifest entries checked, comparison bytes exact. Original author and peer manifests retained; one local traceback prefix redacted.
