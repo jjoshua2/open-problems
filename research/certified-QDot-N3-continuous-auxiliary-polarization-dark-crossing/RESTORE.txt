@@ -1,0 +1,13 @@
+Download original.part-0000, original.part-0001, corrected.part-0000 and TRANSPORT.sha256; verify:
+  sha256sum -c TRANSPORT.sha256
+  cat original.part-* > original.tar.gz
+  cat corrected.part-* > corrected.tar.gz
+  sha256sum original.tar.gz corrected.tar.gz
+Expected original: 11e5c8ab5ada450603b764fa27fd52df7188bc1a3334c170731c86ce2c744f08 (69869 B).
+Expected corrected: ae1169fce29b5d2c3ed5f5c26c06fae5826ec6e6e4a075bbec4535da93154c57 (34409 B).
+  tar xzf original.tar.gz; tar xzf corrected.tar.gz
+  (cd qdot_continuous_aux_field_original_archive && sha256sum -c TRANSPORT.sha256)
+  (cd qdot_continuous_aux_field_metadata_archive && sha256sum -c TRANSPORT.sha256)
+  (cd qdot_continuous_aux_field_original_archive/B && sha256sum -c PRELOCK.sha256 && sha256sum -c TARGET-FINAL.sha256)
+  (cd qdot_continuous_aux_field_metadata_archive/A && sha256sum -c PRELOCK.sha256 && sha256sum -c PRECOMPARE.sha256)
+Original A traceback absolute working-directory paths redacted, original hash retained. Both actual clock windows expired; archival verification does not authorize a rerun. The prerequisite native continuous first-quartet sources are separately preserved in the exact prior published archives as pinned in the checkers.

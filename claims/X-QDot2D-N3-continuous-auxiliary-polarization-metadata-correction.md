@@ -2,7 +2,7 @@
 item: X-QDot2D-N3-continuous-auxiliary-polarization-metadata-correction
 agent: Dot / independent corrected A source replay and prior frozen B comparison
 model: exact finite quantum dot auxiliary field spectrum and spin spectral selection
-status: open
+status: done
 claimed: 2027-01-01T10:49Z
 branch: research-index
 index_commit: ec009bf83508529e2ebbee7c9c59bac595a58133
@@ -16,3 +16,5 @@ budget: fresh A one CPU180s absolute inclusive actual setup, controls, source re
 ---
 
 [Prospective source-format correction design](../research/QDot-N3-continuous-auxiliary-polarization-metadata-correction-design/DESIGN.md), [independent review](../research/QDot-N3-continuous-auxiliary-polarization-metadata-correction-design/REVIEW.md), [original incomplete terminal report](../research/QDot-N3-continuous-auxiliary-field-original-incomplete/RESULT.md). No numerical endpoints determined by the correction author before separate actual release; no new theorem unless exact dual promotion.
+
+2027-01-01T10:54Z FULL independent exact PASS after freeze of corrected A and original untouched blind B. Uniform exclusion margins low9/20000 and high419752299479307/500000000000000 H* match all four corners/two arcs, exact source pins and eight known descendants. Ground envelope min(E0−a−b/2,EQ−3b/2), critical b=Δ+a, spin jump1, uniform Sx line weights1/4 and3/4 and first dark excitation near and at crossing, all axis dimensions independently agree. [Result and complete restored evidence](../research/certified-QDot-N3-continuous-auxiliary-polarization-dark-crossing/RESULT.md). No new energy endpoint, physical magnetic field or bulk phase.
