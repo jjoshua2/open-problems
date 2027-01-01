@@ -7,16 +7,16 @@ kind: check
 core_hours: two independent one-CPU lanes; 7200 s inclusive hard cap each; stopped at generic admission
 gain: no scalar or energy improvement
 date: 2027-01-01
-index_commit: 19c8f3a7595cb55300cc93c189551280b20c6836
-system: off-list planar density-one triangular Coulomb comparison
-method: separate Duffy Simpson and boundary flux GL2 generic-only checks
-prior: independently certified alpha and k positive
-baseline: f(T), beta, gamma and global comparison unproved
-control: A stale-box mutation accepted and failed closed; B full generic PASS and capacity PASS
-comparison: no physical numerical comparison permitted
+index_commit: c76cb5c937c403863ffb3bca1498ec0881e55ce1
+system: planar density-one triangular Coulomb comparison f(T), beta and gamma scalar signs only, off-list classical comparison
+method: independent Duffy compact singular cancellation Simpson and weighted boundary flux GL2, mixed directed jets through5, exact analytic Fourier exterior pair products and signed omitted tails, fixed exact adaptive cover and blind actual crosscomparison
+prior: independent certified w,G,alpha,k d9bb0029 (alpha,k strictly positive); exact virial reduction; compact/global beta-gamma signs remain open
+baseline: no independently certified f(T), beta or gamma signs, no global compact comparison
+control: Lane B passed 105 legacy plus 78 adapter controls, 128 generic panels, 111 ordered pair blocks and capacity; Lane A failed required stale-box negative (accepted mutation); no full dual pass
+comparison: unresolved physical comparison; B generic capacity PASS, A generic INVALID
 retry: none within frozen scope; future term-level cache validity design would be separate
-outcome: failed
-evidence: reproducible generic logs and independent review, not physical certificate
+outcome: mixed
+evidence: diagnostic
 evaluator: independent generic source and exact receipt audit
 artifacts: research/Wigner-fT-beta-gamma-harmonized-generic-invalid/RESULT.md
 branch: research-index
