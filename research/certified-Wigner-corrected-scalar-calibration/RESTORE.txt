@@ -1,0 +1,8 @@
+cat part-0000 part-0001 part-0002 part-0003 part-0004 part-0005 part-0006 part-0007 > proof.tar.zst
+sha256sum proof.tar.zst # 4ce1216038fd3795b49ae563b6f796c68d628737accf5f54c890a2d282c677be
+sha256sum -c TRANSPORT.sha256
+tar --zstd -xf proof.tar.zst
+(cd wigner_corrected_scalar_lane_A && sha256sum -c PRECOMPARE.sha256)
+(cd wigner_corrected_scalar_lane_B && sha256sum -c PRECOMPARE.sha256)
+python -I -B wigner_corrected_scalar_crosscompare/verify_crosscompare.py
+# Historical absolute clock and phase authorizations are frozen. Reverification above is read-only exact receipt comparison, not a new physical run.

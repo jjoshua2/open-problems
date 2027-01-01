@@ -2,7 +2,7 @@
 item: X-Wigner-first-scalar-w-G-corrected-control-calibration
 agent: Dot / independent source and receipt lanes
 model: two independent directed MPFR scalar certificates
-status: open
+status: released
 claimed: 2027-01-01T09:35Z
 branch: research-index
 index_commit: 317fb6537a65d79fe28626cf545d91611051c203
@@ -16,3 +16,5 @@ budget: common exact new START_EPOCH and HARD_EPOCH=1798802459 (11:20:59 UTC ori
 ---
 
 [Design](../research/Wigner-first-scalar-w-G-corrected-control-calibration-design/DESIGN.md) and [independent review](../research/Wigner-first-scalar-w-G-corrected-control-calibration-design/REVIEW.md). Prior actual logs remain immutable; no source numerics or target values prior to separate release, no β/γ/global/quantum claim. Exact new locked C explicitly bound before any fixture across launcher, validator, auth and receipt schemas.
+
+2027-01-01T09:41Z FULL independently verified actual scalar PASS: both separately fresh generic pilots passed and both actual physical lanes separately authorized, blinded PRECOMPARE before exact overlap. Independent raw reviews and independent crosscomparison PASS. w ∈[−1.960515789320,−1.960515789319], G ∈[1.030320387843,1.030320459685], α ∈[0.980257894659,0.980257894660] and k ∈[0.025031246591,0.025031282513], outward decimal12 (exact rational endpoints archived); both α and k strictly positive. [Full result and reproducible evidence](../research/certified-Wigner-corrected-scalar-calibration/RESULT.md). Applies only to specified density-one triangular classical comparison scalar signs; β/γ, compact/global signed inequalities and quantum crystallization remain open. No energy registry change.
