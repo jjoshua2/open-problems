@@ -1,0 +1,15 @@
+J2 = 0 : the argument holds for the infinite lattice and the periodic cells with [100, 108, 144, 196, 256, 300, 324, 400, 576, 768, 900, 1200, 1728, 1764] sites
+[ 191.0 s] basis, error 1.3158358703852724e-10
+[ 270.5 s] operator K
+[ 350.9 s] round 1 single value -0.567961
+[ 430.6 s] round 2 single value -0.567963
+[ 510.0 s] round 3 single value -0.567962
+[ 589.4 s] round 4 single value -0.567962
+[ 669.3 s] round 5 single value -0.567963
+[ 747.7 s] round 6 single value -0.567962
+[ 871.9 s] round 7 double value -0.567963
+[ 992.8 s] round 8 double value -0.567944
+[1133.8 s] round 9 double value -0.567955
+[1329.9 s] errors after the exponential: factors 6.7e-10, cut 1.0e-15, products 5.0e-13
+[1421.1 s] corrected floor -0.5679683393195255 delta 1.1137618049778203e-05 eps 1.3603892450335055e-09 per spin: largest eigenvalue, allowance for rounding {1: (11.59123, 0.056), 3: (11.5912, 0.053), 5: (11.59114, 0.049), 7: (11.59086, 0.048), 9: (11.58873, 0.048), 11: (10.50155, 0.048), 13: (6.60569, 0.048), 15: (6.50479, 0.048), 17: (6.50471, 0.048)}
+PROVED: energy per site >= -1419921/2500000 = -0.5679684
