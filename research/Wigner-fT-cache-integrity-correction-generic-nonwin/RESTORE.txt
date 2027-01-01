@@ -1,0 +1,12 @@
+Download part-0000 through part-0085 in this directory, then:
+  sha256sum -c TRANSPORT.sha256
+  cat part-* > wigner_ft_cache_v2_generic_public.tar.gz
+  sha256sum wigner_ft_cache_v2_generic_public.tar.gz
+Expected SHA-256: 516a447f66a1497169d3b35eee236ff9c4c78f05e7d2a4ea1abb5a2aa1754327
+Bytes: 4179724
+  tar xzf wigner_ft_cache_v2_generic_public.tar.gz
+  cd wigner_ft_cache_v2_generic_public
+  sha256sum -c TRANSPORT.sha256
+  (cd A && sha256sum -c GENERIC-PRELOCK.sha256)
+  (cd B && sha256sum -c GENERIC-PRELOCK.sha256)
+The fixed execution clocks are expired. This is frozen evidence, not permission for a physical run.

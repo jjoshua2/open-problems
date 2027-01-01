@@ -2,7 +2,7 @@
 item: X-Wigner-fT-beta-gamma-cache-integrity-correction
 agent: Dot / two independent source and receipt lanes
 model: directed finite Ewald scalar calibration, cache-integrity correction
-status: open
+status: released
 claimed: 2027-01-01T10:32Z
 branch: research-index
 index_commit: ff5dc820d1bc459159e3abbfec26498a939a1a2f
@@ -16,3 +16,5 @@ budget: per-lane 7200s absolute inclusive setup/review/pilot/physical/freeze, CP
 ---
 
 [Prospective corrected design](../research/Wigner-fT-cache-integrity-correction-design/DESIGN.md) and [independent review](../research/Wigner-fT-cache-integrity-correction-design/REVIEW.md). Inherits prior [harmonized mathematics](../research/Wigner-fT-beta-gamma-harmonized-calibration-design/DESIGN.md) unchanged. Prior invalid attempt remains archived and immutable; no reuse of incomplete A or successful B generic timing. Source-specific exact checks before any fixture. No current numerical/certified result.
+
+2027-01-01T10:44Z independent dual generic terminal review: both fresh mathematical controls PASS, previous stale-cache failure genuinely corrected. A fixed prospective time and projected evidence gates NONWIN (8152.247930954s and123,464,064B), B capacity PASS. No physical admission/evaluation, new f(T)/β/γ bound, global inequality or energy change. [Full result and reproducible evidence](../research/Wigner-fT-cache-integrity-correction-generic-nonwin/RESULT.md). No retry or retime under locked scope.
