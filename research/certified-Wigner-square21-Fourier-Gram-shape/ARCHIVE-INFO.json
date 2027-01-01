@@ -1,0 +1,21 @@
+{
+  "compressed_sha256": "55d148147e3501b04d7bbf943c6112447f753599fc332270261cf44fcef3c6ef",
+  "compressed_bytes": 510941,
+  "members": 72,
+  "parts": [
+    {
+      "path": "evidence.tar.gz.part-00.b64",
+      "file_sha256": "1433de91d580bd2a67a8f80d3647b6ac2e69c204969bf458525ee3b43c2b92d6",
+      "decoded_bytes": 350000,
+      "decoded_sha256": "ab42c55e6eb52f3f0eb3bace18b0d3fdd73344e31afad213f68ca0fdcbfe7dc1"
+    },
+    {
+      "path": "evidence.tar.gz.part-01.b64",
+      "file_sha256": "a0a0a4af734fab1acd0bb473c1e5326c9bf513626140e6767b234936cdba4cfc",
+      "decoded_bytes": 160941,
+      "decoded_sha256": "719b9732fa9ae744741cb40de31d768f155cc31bf80584f6fe3d62310c19ef60"
+    }
+  ],
+  "redactions": [],
+  "restoration": "Decode each part and concatenate raw gzip bytes in order; archive unpack and member sizes verified. Only private note-path redaction in source review docs, numeric evidence unchanged."
+}

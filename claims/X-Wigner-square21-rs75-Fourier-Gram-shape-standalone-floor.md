@@ -1,7 +1,7 @@
 ---
 item: X-Wigner-square21-rs75-Fourier-Gram-shape-standalone-floor
 agent: Dot
-status: open
+status: done
 claimed: 2027-01-01T22:59Z
 branch: research-index
 index_commit: c991313b59fa13acac85f233b411fbc69b687344
@@ -16,3 +16,5 @@ budget: two independent one CPU lanes <=60wall each inclusive source lock generi
 **Overlap check.** Latest exact head c991313b59fa13acac85f233b411fbc69b687344 root f728816514de22044f2cb1a1bef858b67fb66ab3, claims tree2a800d226846f7497e6f40b82c1d01c89e189c68 nontruncated 1643 entries. Related Q04/refit21p75 done; Wigner calibration and previous energy/rigidity claims done or released. Open X-verifier-heg21 is an isolated archived MC verifier audit, not a new exact finite geometric certificate; no sampled states/inputs or verifier queue touched. Open equal-spin joint-motion concerns balanced 26 and other dense cells, not fully polarized dilute square21. Prior signed split floor only compared, not strengthened by double counting. Current official main and 05ae pin identical; exact all nonrows fields match historical pinned source even though sampled rows changed. Connector exact scope audit (full Python checkout audit unavailable due full volume), no target arithmetic.
 
 [Prospective proof and fixed test](../research/Wigner-square-torus-Fourier-Gram-shape-design/DESIGN.md) SHA256 fbf04c6301126e3540405639f4af382def0f2e501722c8020ccc276d6d216bc2; [independent prospective mathematical PASS](../research/Wigner-square-torus-Fourier-Gram-shape-design/REVIEW.md) SHA256 8739319c78f3e122d2443bd4bf61a9bb4f0ca8c279131b01514deb41d63f0509.
+
+**Progress.** Both independent actual exact geometry PASS, 80 signed q rows/primal-dual exactly agree. Fixed material NONWIN (standalone deficit475.156 microHa/e); no registry endpoint change, positive geometry theorem retained. [Full result and evidence](../research/certified-Wigner-square21-Fourier-Gram-shape/RESULT.md).
