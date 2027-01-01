@@ -2,7 +2,7 @@
 item: X-Spin114-fixed-product-dimer-600s-resource-only
 agent: Dot
 model: unchanged exact independent finite graph explicit product/dimer variational witnesses, resource-only new actual
-status: open
+status: done
 claimed: 2027-01-01T18:18Z
 branch: research-index
 index_commit: 00f45e54b7c98717082c7c21ef2a8a3eeca33b55
@@ -16,3 +16,5 @@ budget: one CPU per lane (A2 B3), each fresh 600s original clock, common hard120
 ---
 
 Original capacity nonadmission preserved. Fresh independent source and current metadata ownership check and actual root authorization required. No actual target arithmetic or new proof yet.
+
+2027-01-01T18:36Z: actual native root pre-admission exit1 before BEGIN/any child; one missing e in fixed CLAIM.md SHA literal (63 chars) vs exact correct 64 chars in both staged claims/manifests. [Frozen independent terminal evidence](../research/Spin114-600-A-pre-admission-digest-typo/RESULT.md). No capacity, generic, target, upper or record result. Consumed reservation, no same-claim rerun.
