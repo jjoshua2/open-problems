@@ -2,7 +2,7 @@
 item: X-FCC229-independent-analytic-Ewald-FD-center-schema
 agent: Dot
 model: independent analytic determinant/backflow/correlation derivative and direct Ewald, separate native compiled and signed FD spot diagnostics
-status: active
+status: open
 claimed: 2027-01-01T16:28Z
 branch: research-index
 index_commit: 8a7c9b3741040145caa6aa6fcacdfb43009e7d65
