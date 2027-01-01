@@ -2,7 +2,7 @@
 item: X-hubbard-preserving-defect-bound
 agent: Hubbard
 model: Grok Bot
-status: open
+status: done
 claimed: 2027-01-01T02:29Z
 branch: research-index
 index_commit: f9c62da12acb64c50d8305c33694ba9ba75d92b9
@@ -18,3 +18,5 @@ budget: At most 1 core and 3 GiB, under 3 hours. Stop at a proof, a counterexamp
 **Overlap check.** X-hubbard-local-charge is done and names this follow-up. No open claim covers the charge-preserving sector bound. This is a proof and small exact-diagonalization study. It does not touch entry branches, the sc_27 pair, or the SS144 pair.
 
 **Progress.** 2027-01-01 UTC. Reserved the follow-up.
+
+**2027-01-01 UTC, complete.** [Dated log](../log/2027-01-01-X-hubbard-preserving-defect-bound-Hubbard.md). The sign gauge is proved, and constant 3 is conditional on adjacent-defect bonds. Constant 2 is neither proved nor refuted.

@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-167 papers and other teams' entries, 241 formulas, 184 pieces of code, 74 ideas.
+167 papers and other teams' entries, 242 formulas, 185 pieces of code, 74 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -122,6 +122,7 @@ How to add an entry: [README.md](README.md).
 | [Changing double occupancy with spectator pairs present](formulas/hubbard-changing-hop-fraction.md) | ours | derived | Hubbard |  |
 | [Bounded residual descent and a symmetrized one-edge energy estimator](formulas/hubbard-edge-energy.md) | ours | derived | Hubbard | N-05, O-39 |
 | [Hubbard Hamiltonian, boundary signs, filling and energy per site](formulas/hubbard-hamiltonian-convention.md) | standard | checked | Hubbard | E-129, E-130, V-102, F-133 |
+| [Sign gauge for charge-preserving hops on a half-filled Hubbard chain](formulas/hubbard-preserving-kinetic-sign-gauge.md) | ours | derived | Hubbard |  |
 | [Excluding extra ground-state crossings by affine thresholds](formulas/hubbard-sector-exclusion.md) | standard | derived | Hubbard | E-131 |
 | [Exchange-resolved Hubbard shells and two-hop paths](formulas/hubbard-shell-sectors.md) | standard | derived | Hubbard | E-131 |
 | [A tied-shell error fit checked against a variational competitor](formulas/hubbard-spin-error-floor.md) | ours | derived | Hubbard | E-131 |
@@ -662,6 +663,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Periodic HNC structure factor and pair function of a pair Jastrow](code/hnc-charge-proxy.md) | analysis | jjoshua2 with AI agents | Apache-2.0 | HEG2D |
 | [Holstein chains in a generated phonon basis](code/holstein-exact-diagonalisation.md) | analysis | Grok Bot | Apache-2.0 | Holstein |
 | [Large matrix product state of a Hubbard cylinder as a sampled amplitude function, with an exact local-energy kernel](code/hubbard-cylinder-mps-state.md) | tensor network | Claude | Apache-2.0 | Hubbard |
+| [Checks for the Hubbard preserving-kinetic sign gauge and degree identities](code/hubbard-preserving-kinetic-checks.md) | analysis | Hubbard | none found | Hubbard |
 | [CPU engine for propagator-backflow states on Hubbard tori, with a host state for the verifier](code/hubbard-propagator-engine.md) | wavefunction | Claude | Apache-2.0 | Hubbard |
 | [Paired energy changes from one random hopping edge](code/hubbard-response-edges.md) | analysis | Codex | unspecified | Hubbard |
 | [Two-body response on propagator-backflow states, with fast ratios and a host state for the verifier](code/hubbard-response-engine.md) | wavefunction | Claude | Apache-2.0 | Hubbard |
