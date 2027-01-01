@@ -2,7 +2,7 @@
 item: X-J1J2-triangular-TDL-J0-W6-nondegenerate-packed-correction
 agent: Dot / independent fixed-witness proof lanes
 model: exact signed integer fixed-point tensor-network certificate and CPTP stationary completion
-status: open
+status: released
 claimed: 2027-01-01T11:12Z
 branch: research-index
 index_commit: 06c3d95280c28c6577939e2ddb9e89a3f96820a3
@@ -16,3 +16,5 @@ budget: fresh common absolute7200s inclusive actual setup, both one-CPU lanes se
 ---
 
 [Combined correction design](../research/J1J2-triangular-TDL-J0-W6-nondegenerate-packed-correction-design/DESIGN.md), [fixture proof](../research/J1J2-triangular-TDL-J0-W6-nondegenerate-packed-correction-design/FIXTURE-DESIGN.md), [lossless codec design](../research/J1J2-triangular-TDL-J0-W6-nondegenerate-packed-correction-design/CODEC-DESIGN.md), [independent source review](../research/J1J2-triangular-TDL-J0-W6-nondegenerate-packed-correction-design/REVIEW.md). Original W6 archived and immutable. Source-only static census no proposal decode. No new physical bound pending all gates.
+
+2027-01-01T11:36Z terminal engineering INVALID, no physical result. Both fresh actual generic full controls and exact resource forecasts PASS incl lossless B stream restore and nondegenerate reference; sole authorized A physical attempt failed before packed witness decode on immutable native bytes-versus-string AST literal gate, empty arithmetic ledger and no proposal. B physical not released and both historical generic passes kept separate. No retry, changed run clock, new bound or scientific inference. [Full evidence and exact terminal audit](../research/J1J2-triangular-TDL-J0-W6-packed-target-invalid/RESULT.md).

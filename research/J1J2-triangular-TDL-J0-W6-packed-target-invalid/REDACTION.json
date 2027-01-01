@@ -1,0 +1,14 @@
+[
+  {
+    "path": "A/TARGET/STDERR.txt",
+    "original_sha256": "526040d894233464a33495b2b14876a285eaa6a2072405a3968c431a36effce0",
+    "public_sha256": "209aa7ec91adfc82a4770e10dbd2442be2b907473935d7f1d912e461797b341d",
+    "scope": "private absolute workspace path only"
+  },
+  {
+    "path": "B/GENERIC/LAUNCH.json",
+    "original_sha256": "8ab22a68c9133e79a3f62b4ba1fcd78f32c468b2219e46ad908b2b5f4be1ff3d",
+    "public_sha256": "17445ba3baa3231ab867e290bedc9a1cd7a60dd3b7b73351670ea0ba6b0427c2",
+    "scope": "private absolute workspace path only"
+  }
+]
