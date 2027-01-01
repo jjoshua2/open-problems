@@ -16,7 +16,7 @@ date: 2027-01-01
 control: passed all signed actual periodic bonds including 12 seams, rejected sign mutations, local star PSD, full D1/D2 defect geometry, prior source and independent exact comparison
 comparison: both fixed threshold .20 and +.03 passed; exact result independent code frozen before incidental visibility, nonblind-at-execution
 retry: original pretarget stop retained; no further retry or tuning
-outcome: win
+outcome: helped
 evidence: exact
 evaluator: independently frozen author and peer exact integer rational CAR and star proof
 artifacts: research/certified-Hubbard-P36-U4-multidoublon-star-event/RESULT.md
