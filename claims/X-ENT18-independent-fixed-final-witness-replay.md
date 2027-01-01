@@ -2,7 +2,7 @@
 item: X-ENT18-independent-fixed-final-witness-replay
 agent: Dot
 model: independent exact-source fixed full-precision entropy numerical certificate replay and exact finite geometry audit
-status: open
+status: released
 claimed: 2027-01-01T05:43Z
 branch: research-index
 index_commit: bdb16e2e180013b58375a3a98602b56fdfa1545a
@@ -18,3 +18,5 @@ budget: four distinct available CPU threads, 1200s inclusive setup/controls/revi
 The user supplied the original half-precision warm start (SHA4d78e8030335595e45cf1a26d90a77e22b3ea03fb2c1f0d3923e252bbe21993d) and the separately rebuilt double-precision final archive (above); both downloaded, exact hashes and headers verified and independently preserved. The original half start is not used. Original author source and reported bitwise half rounding match credited but not independently asserted for the absent original final half archive. No numerical proof or actual geometry target before independently reviewed actual PRELOCK and sole root release. No official lower-bound score or LTS submission unless the relevant category and resource contract are separately satisfied.
 
 [Revised reviewed exact-original-path design](../research/ENT18-fixed-final-replay-design/DESIGN.md), [mathematical background and superseded alternative resource discussion](../research/ENT18-fixed-final-replay-design/MATH-BACKGROUND.md), and [independent prospective review](../research/ENT18-fixed-final-replay-design/INDEPENDENT.md). Only original path in revised design is admitted; no alternate.
+
+2027-01-01T05:58Z: capacity-limited original-path terminal; projected basis completed at 630.7 s with error 1.315830817787189e−10, but original whole-list turned-basis allocation of 448 MiB failed under 7.5 GiB address-space cap during exponent construction, before K completion or loading the final witness numerically. Actual exit 1, 647.189 s, peak RSS 6,707,876 KiB, final supplied witness exact SHA unchanged. Independent terminal source/custody audit PASS, no lower endpoint produced. The separate exact geometry checker and independent audit PASS all 14 literal rows including all four open parent transfers. [Scope and archive](../research/ENT18-original-fixed-witness-capacity-stop/README.md). No automatic retry under this claim, no official lower or LTS submission. A separately reviewed memory-lifetime-only approach may address the observed allocation limitation; time-only retry is not applicable.

@@ -1,0 +1,15 @@
+{
+  "reason": "EXIT",
+  "returncode": 1,
+  "peak_rss_kib": 6707876,
+  "min_available_kib": 1908052,
+  "runtime_s": 647.1891470460032,
+  "samples": 4159,
+  "rss_cap_kib": 7340032,
+  "as_cap_bytes": 8053063680,
+  "mem_floor_kib": 524288,
+  "pid": 14,
+  "witness_sha_after": "2e595dd71dccd91f835eddb53229a9a2881c0a609d5c21f382dc23bf8e4598aa",
+  "finished_epoch": 1798783087.2480304,
+  "unchanged_witness": true
+}

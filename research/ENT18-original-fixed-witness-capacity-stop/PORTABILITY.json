@@ -1,0 +1,35 @@
+{
+  "note": "Only absolute local workspace path prefix redacted to portable placeholder. Original manifest hashes retained as original reference: PRELOCK, PRECOMPARE, FINAL-AUTHOR; verify public archive with PUBLIC-FINAL.sha256. Full native terminal is separately preserved privately, no raw final or warm input included. No code or physical arithmetic altered.",
+  "changed": [
+    {
+      "file": "work/BORROWED-PATH.txt",
+      "original_sha256": "95182a68280147c415b138cd94e59807cdf58f12038c571ec43f3af6c31f5756",
+      "portable_sha256": "3a6645df1c3e96d8fa1f7637f29729ff404ab51102df5a569e8fcb028b3bdd37"
+    },
+    {
+      "file": "work/BORROWED-SHA.txt",
+      "original_sha256": "bbd423dec9dc139adabe6f0c0ef58dfac2e3a614b0b747dd09b6971732b9984f",
+      "portable_sha256": "d7978e561a998be035a90290d4386b14ddee31a3fdb40252606f29408b10bd5e"
+    },
+    {
+      "file": "work/HEADER-ACTUAL.json",
+      "original_sha256": "2618f01a508445d7b57aa61aea0ef159da90f344bb9873e93744646dc65f9fa1",
+      "portable_sha256": "7b988b40a76bc044dc2e1960d1145853479ee0cd970252ebcf86b9463334311f"
+    },
+    {
+      "file": "run/LAUNCH.json",
+      "original_sha256": "dd325df6a456bd45859ff245759d39faa4d3f89f5fdb119ddb6eb3419140e502",
+      "portable_sha256": "e5b671d41ba59c35f30160f3a59e07ad83dc1ff1b20b67d365b5d7683abd1fe9"
+    },
+    {
+      "file": "run/stderr.log",
+      "original_sha256": "6e4175cf9eb60a831d7ffd2c43b8f44fcce5c083af10653f148fa30c149a85dd",
+      "portable_sha256": "2bcbeb6907099fa9e45db2d634e84b4a6149942f03b28d7603ca535d50d448e1"
+    },
+    {
+      "file": "immutable/TOOLCHAIN.txt",
+      "original_sha256": "b1229ee1c72834c4d62f4a3a948a48162ea9ba5bfae081dd39318fa8ba17a8a6",
+      "portable_sha256": "afc7211a08819d931f8499d472ce1c017d4b2fae0522801ead6c1ec5d96fdda8"
+    }
+  ]
+}

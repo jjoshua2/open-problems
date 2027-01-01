@@ -1,0 +1,464 @@
+{
+  "Heisenberg/triangular_100_O": {
+    "geometry": "PASS",
+    "historical_floor": "-1419921/2500000",
+    "official_git_blob": "d11376139712032be2f688446cd4f5bd9e2a9e51",
+    "open_transfer": {
+      "L": 10,
+      "four_copy_internal": 1044,
+      "intercopy_seams": 156,
+      "open_internal_bonds": 261,
+      "parent_N": 400,
+      "reflection": true
+    },
+    "parent": {
+      "D6": 12,
+      "HNF": [
+        20,
+        0,
+        20
+      ],
+      "N": 400,
+      "bond_weight": "1/400",
+      "bonds": 1200,
+      "entropy_sites": 35,
+      "ordered_orbit_equal": true,
+      "overlaps": 4,
+      "periods": [
+        [
+          20,
+          0
+        ],
+        [
+          0,
+          20
+        ]
+      ]
+    },
+    "storage_total_at_historical_floor": "-1419921/6250"
+  },
+  "Heisenberg/triangular_108_P": {
+    "geometry": "PASS",
+    "historical_floor": "-1419921/2500000",
+    "official_git_blob": "04202e21248e324375ab259b5fa21735b7bc616b",
+    "open_transfer": null,
+    "parent": {
+      "D6": 12,
+      "HNF": [
+        6,
+        -12,
+        18
+      ],
+      "N": 108,
+      "bond_weight": "1/108",
+      "bonds": 324,
+      "entropy_sites": 35,
+      "ordered_orbit_equal": true,
+      "overlaps": 4,
+      "periods": [
+        [
+          6,
+          6
+        ],
+        [
+          -6,
+          12
+        ]
+      ]
+    },
+    "storage_total_at_historical_floor": "-38337867/156250"
+  },
+  "Heisenberg/triangular_1200_P": {
+    "geometry": "PASS",
+    "historical_floor": "-1419921/2500000",
+    "official_git_blob": "1047858b4c3b9a4ba81b175fe6f0e3e09793b386",
+    "open_transfer": null,
+    "parent": {
+      "D6": 12,
+      "HNF": [
+        20,
+        -40,
+        60
+      ],
+      "N": 1200,
+      "bond_weight": "1/1200",
+      "bonds": 3600,
+      "entropy_sites": 35,
+      "ordered_orbit_equal": true,
+      "overlaps": 4,
+      "periods": [
+        [
+          20,
+          20
+        ],
+        [
+          -20,
+          40
+        ]
+      ]
+    },
+    "storage_total_at_historical_floor": "-8519526/3125"
+  },
+  "Heisenberg/triangular_144_O": {
+    "geometry": "PASS",
+    "historical_floor": "-1419921/2500000",
+    "official_git_blob": "e1b13f2ddba5c9e61f6c14d65369d786d9db8182",
+    "open_transfer": {
+      "L": 12,
+      "four_copy_internal": 1540,
+      "intercopy_seams": 188,
+      "open_internal_bonds": 385,
+      "parent_N": 576,
+      "reflection": true
+    },
+    "parent": {
+      "D6": 12,
+      "HNF": [
+        24,
+        0,
+        24
+      ],
+      "N": 576,
+      "bond_weight": "1/576",
+      "bonds": 1728,
+      "entropy_sites": 35,
+      "ordered_orbit_equal": true,
+      "overlaps": 4,
+      "periods": [
+        [
+          24,
+          0
+        ],
+        [
+          0,
+          24
+        ]
+      ]
+    },
+    "storage_total_at_historical_floor": "-25558578/78125"
+  },
+  "Heisenberg/triangular_144_P": {
+    "geometry": "PASS",
+    "historical_floor": "-1419921/2500000",
+    "official_git_blob": "d2b3cea0ab1fb3048df30a0b47d17cf92d66f167",
+    "open_transfer": null,
+    "parent": {
+      "D6": 12,
+      "HNF": [
+        12,
+        0,
+        12
+      ],
+      "N": 144,
+      "bond_weight": "1/144",
+      "bonds": 432,
+      "entropy_sites": 35,
+      "ordered_orbit_equal": true,
+      "overlaps": 4,
+      "periods": [
+        [
+          12,
+          0
+        ],
+        [
+          0,
+          12
+        ]
+      ]
+    },
+    "storage_total_at_historical_floor": "-25558578/78125"
+  },
+  "Heisenberg/triangular_1728_P": {
+    "geometry": "PASS",
+    "historical_floor": "-1419921/2500000",
+    "official_git_blob": "383f697df803c583f4c2f5206c4da80bfa7aa041",
+    "open_transfer": null,
+    "parent": {
+      "D6": 12,
+      "HNF": [
+        24,
+        -48,
+        72
+      ],
+      "N": 1728,
+      "bond_weight": "1/1728",
+      "bonds": 5184,
+      "entropy_sites": 35,
+      "ordered_orbit_equal": true,
+      "overlaps": 4,
+      "periods": [
+        [
+          24,
+          24
+        ],
+        [
+          -24,
+          48
+        ]
+      ]
+    },
+    "storage_total_at_historical_floor": "-306702936/78125"
+  },
+  "Heisenberg/triangular_1764_P": {
+    "geometry": "PASS",
+    "historical_floor": "-1419921/2500000",
+    "official_git_blob": "e22ea83524e92b3c4544b91a2e49131ad5c7e70c",
+    "open_transfer": null,
+    "parent": {
+      "D6": 12,
+      "HNF": [
+        42,
+        0,
+        42
+      ],
+      "N": 1764,
+      "bond_weight": "1/1764",
+      "bonds": 5292,
+      "entropy_sites": 35,
+      "ordered_orbit_equal": true,
+      "overlaps": 4,
+      "periods": [
+        [
+          42,
+          0
+        ],
+        [
+          0,
+          42
+        ]
+      ]
+    },
+    "storage_total_at_historical_floor": "-626185161/156250"
+  },
+  "Heisenberg/triangular_196_O": {
+    "geometry": "PASS",
+    "historical_floor": "-1419921/2500000",
+    "official_git_blob": "80746fdc3694f05e3474e492f53928ad6f8017b4",
+    "open_transfer": {
+      "L": 14,
+      "four_copy_internal": 2132,
+      "intercopy_seams": 220,
+      "open_internal_bonds": 533,
+      "parent_N": 784,
+      "reflection": true
+    },
+    "parent": {
+      "D6": 12,
+      "HNF": [
+        28,
+        0,
+        28
+      ],
+      "N": 784,
+      "bond_weight": "1/784",
+      "bonds": 2352,
+      "entropy_sites": 35,
+      "ordered_orbit_equal": true,
+      "overlaps": 4,
+      "periods": [
+        [
+          28,
+          0
+        ],
+        [
+          0,
+          28
+        ]
+      ]
+    },
+    "storage_total_at_historical_floor": "-69576129/156250"
+  },
+  "Heisenberg/triangular_256_O": {
+    "geometry": "PASS",
+    "historical_floor": "-1419921/2500000",
+    "official_git_blob": "e54c9b8a429d25246e25245e21c494a034c3df1a",
+    "open_transfer": {
+      "L": 16,
+      "four_copy_internal": 2820,
+      "intercopy_seams": 252,
+      "open_internal_bonds": 705,
+      "parent_N": 1024,
+      "reflection": true
+    },
+    "parent": {
+      "D6": 12,
+      "HNF": [
+        32,
+        0,
+        32
+      ],
+      "N": 1024,
+      "bond_weight": "1/1024",
+      "bonds": 3072,
+      "entropy_sites": 35,
+      "ordered_orbit_equal": true,
+      "overlaps": 4,
+      "periods": [
+        [
+          32,
+          0
+        ],
+        [
+          0,
+          32
+        ]
+      ]
+    },
+    "storage_total_at_historical_floor": "-45437472/78125"
+  },
+  "Heisenberg/triangular_300_P": {
+    "geometry": "PASS",
+    "historical_floor": "-1419921/2500000",
+    "official_git_blob": "f5c784bb2bfba4a7bb528b0205380f72eaaed976",
+    "open_transfer": null,
+    "parent": {
+      "D6": 12,
+      "HNF": [
+        10,
+        -20,
+        30
+      ],
+      "N": 300,
+      "bond_weight": "1/300",
+      "bonds": 900,
+      "entropy_sites": 35,
+      "ordered_orbit_equal": true,
+      "overlaps": 4,
+      "periods": [
+        [
+          10,
+          10
+        ],
+        [
+          -10,
+          20
+        ]
+      ]
+    },
+    "storage_total_at_historical_floor": "-4259763/6250"
+  },
+  "Heisenberg/triangular_324_P": {
+    "geometry": "PASS",
+    "historical_floor": "-1419921/2500000",
+    "official_git_blob": "2a60ee08c9645ccff773e71b3ced999ddd3e7609",
+    "open_transfer": null,
+    "parent": {
+      "D6": 12,
+      "HNF": [
+        18,
+        0,
+        18
+      ],
+      "N": 324,
+      "bond_weight": "1/324",
+      "bonds": 972,
+      "entropy_sites": 35,
+      "ordered_orbit_equal": true,
+      "overlaps": 4,
+      "periods": [
+        [
+          18,
+          0
+        ],
+        [
+          0,
+          18
+        ]
+      ]
+    },
+    "storage_total_at_historical_floor": "-115013601/156250"
+  },
+  "Heisenberg/triangular_576_P": {
+    "geometry": "PASS",
+    "historical_floor": "-1419921/2500000",
+    "official_git_blob": "16f30fa2cb843615feaf759724320b19b00b05a1",
+    "open_transfer": null,
+    "parent": {
+      "D6": 12,
+      "HNF": [
+        24,
+        0,
+        24
+      ],
+      "N": 576,
+      "bond_weight": "1/576",
+      "bonds": 1728,
+      "entropy_sites": 35,
+      "ordered_orbit_equal": true,
+      "overlaps": 4,
+      "periods": [
+        [
+          24,
+          0
+        ],
+        [
+          0,
+          24
+        ]
+      ]
+    },
+    "storage_total_at_historical_floor": "-102234312/78125"
+  },
+  "Heisenberg/triangular_768_P": {
+    "geometry": "PASS",
+    "historical_floor": "-1419921/2500000",
+    "official_git_blob": "81d4efc3839ff0370522498bfe10d3e6a2135264",
+    "open_transfer": null,
+    "parent": {
+      "D6": 12,
+      "HNF": [
+        16,
+        -32,
+        48
+      ],
+      "N": 768,
+      "bond_weight": "1/768",
+      "bonds": 2304,
+      "entropy_sites": 35,
+      "ordered_orbit_equal": true,
+      "overlaps": 4,
+      "periods": [
+        [
+          16,
+          16
+        ],
+        [
+          -16,
+          32
+        ]
+      ]
+    },
+    "storage_total_at_historical_floor": "-136312416/78125"
+  },
+  "Heisenberg/triangular_900_P": {
+    "geometry": "PASS",
+    "historical_floor": "-1419921/2500000",
+    "official_git_blob": "e06d89869624cd9761240692589d5d1d0b4b6c8a",
+    "open_transfer": null,
+    "parent": {
+      "D6": 12,
+      "HNF": [
+        30,
+        0,
+        30
+      ],
+      "N": 900,
+      "bond_weight": "1/900",
+      "bonds": 2700,
+      "entropy_sites": 35,
+      "ordered_orbit_equal": true,
+      "overlaps": 4,
+      "periods": [
+        [
+          30,
+          0
+        ],
+        [
+          0,
+          30
+        ]
+      ]
+    },
+    "storage_total_at_historical_floor": "-12779289/6250"
+  }
+}
