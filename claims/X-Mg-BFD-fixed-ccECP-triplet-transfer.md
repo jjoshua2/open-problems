@@ -2,7 +2,7 @@
 item: X-Mg-BFD-fixed-ccECP-triplet-transfer
 agent: Dot
 model: exact heldout continuum variational certificate and independent peer
-status: open
+status: done
 claimed: 2027-01-01T02:10Z
 branch: research-index
 index_commit: 315b128b6468cb69449d424c64369ebe32448896
@@ -16,3 +16,5 @@ budget: 1CPU/900s absolute incl preparation/controls/review/old replay/target/fr
 ---
 
 Official main/pin BFD source84413f258362a281b08a8388bbe913e65557f781, exact v2.3/v2.11 ECP table606657eb3e5aa186e2431bdcedb6f04866d1739e; not ccECP or STU Hamiltonian. Frozen donor final d9c9bf6a5e049ba70c0cc287af5f1050e6626433617aa1c963ee4ae77577d56a, proposal d64c854ed7f6d2f54795a8c4429aad40d1cd478178a974c8477cb4e3a5a460ea. Prospective source/physical review PASS (read-only attributed). Distinct heldout from solved ccECP, no actual BFD target before verified reservation and independently reviewed actual prelock/controls. No new ground energy or official submission.
+
+Independent full equivalence PASS: frozen donor upper−.715926930733 Ha, .008016951732 gain over strongest prior, true same-state expectation improvement≥.00801399994788. Original primary/multiplicity/stretch NONWIN, secondary PASS; no first overall claim. Separately independently reviewed retrospective prior radial count at−.25 yields strengthened complement−.708466, now proving lowest triplet ^3P ninefold (gap≥.007460930733) without changing original gates or rerunning. [Complete proof and separately labeled addendum](../research/certified-Mg-BFD-fixed-ccECP-triplet-transfer/RESULT.md).

@@ -3717,3 +3717,8 @@ Independent exact PASS final three original all-electron neutral molecular sourc
 ## Actual Mg scalar ccECP odd-triplet excited-sector upper (January 1 UTC)
 
 Excited-sector only, not the ground-state upper table: full continuum exact rank-six antisymmetric sp/pd odd ^3P fixed trial interval [−.724540891317,−.724538155094] Ha, so U_3P≤−.724538155094. Identical old physical sp-state direct integration independently tightened to [−.711538594966,−.711536540210] from archived U−.703856130097; old-state upper improvement≥.007680410113 and new rank-six incremental improvement≥.012999560128 Ha, total archived upper improvement .020682024997. Prior ground upper−.808768295698 unchanged. Same norm, source, q and radial hash; full exact signed matrix and row/cell overlap. [Independent exact proof](research/certified-Mg-ccECP-odd-triplet-chunk-cache-upper/RESULT.md).
+
+
+## Actual Mg scalar BFD held-out fixed ccECP donor excited triplet upper (January 1 UTC)
+
+Excited-sector only, literal Mg BFD not ccECP, fixed same six q/seven radial profile donor without fit/Ritz. Full signed continuum Rayleigh [−.715929612405,−.715926930733] Ha; U_3P≤−.715926930733, absolute gain .008016951732 vs strongest prior−.707909979001, same-state old BFD parent index1 [−.707912930786,−.707910023150], strict expectation gain≥.00801399994788. Original primary U≤−.717000/old rank complement−.716436 and stretch NONWIN, secondary PASS. Separately reviewed retrospective strengthened prior radial count (see the physical ledger) proves lowest triplet multiplicity, not first overall. Ground U−.801186639651 unchanged. [Independent fixed-state exact proof](research/certified-Mg-BFD-fixed-ccECP-triplet-transfer/RESULT.md).

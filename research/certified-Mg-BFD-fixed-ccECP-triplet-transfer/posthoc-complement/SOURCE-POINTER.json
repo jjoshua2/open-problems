@@ -1,0 +1,32 @@
+{
+  "actual_source_git": "84413f258362a281b08a8388bbe913e65557f781",
+  "audit_required": "Confirm -.250000 radial comparison is full-domain negative-index upper count <=1 in literal BFD t7, ground p radial exists below threshold, other channels/prior exact floors match, triplet exchange odd rank-three and angular selection proof; no new solver or actual target arithmetic required. Compare fixed q only after independent PRECOMPARE.",
+  "literal_table_git": "606657eb3e5aa186e2431bdcedb6f04866d1739e",
+  "original_gate": "unchanged fixed rank complement -.716436 and U<=-.717000; no retroactive promotion or primary gate reinterpretation",
+  "p2_independent_archived_rows": [
+    {
+      "affine": false,
+      "e": -250000,
+      "minAbs": "1669167369487907621889498998309066020902",
+      "n": 6200,
+      "negative": 1
+    },
+    {
+      "affine": true,
+      "e": -250000,
+      "minAbs": "1669179132251796009347117337132921667034",
+      "n": 6200,
+      "negative": 1
+    }
+  ],
+  "possible_stronger_complement_floor": "-354233/500000",
+  "same_auxiliary_floor_candidates": [
+    "-354233/500000",
+    "-287617/500000",
+    "-556937/1000000",
+    "-239673/500000"
+  ],
+  "source_git": "8b6f5c9784c742c03509e88a62d10250132d17a1",
+  "source_readme_git": "b925616ad2de88c03c71a524ea69d6e57669629a",
+  "status": "POSTHOC CANDIDATE ONLY; requires separate independent audit after blind replay"
+}
