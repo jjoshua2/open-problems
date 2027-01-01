@@ -16,3 +16,5 @@ budget: Thirty CPU minutes combined, stop on coverage mismatch or failure of the
 ---
 
 Energy proof extension to X-extremal-magnetization-entanglement on the matching graphs. Other live claims concern different samples or methods. Coordinator owns both proof logs and claim updates.
+
+**Additional reservation at 6ffcaa06211b6b5f6148c48782b8d04272cb9140, 21:36 UTC.** The even-circumference transfer found during the rectangle screen also applies to the ordinary periodic Heisenberg square targets of sides 6, 26, 28, 30, 32, 36, 40, 44, 52, 56, 60, 64, 80 and 88. Reserving the lower-only corollary on this set under the same budget, method, graph and review gates. No sampling, optimization, or overlap with the effort comparison or fermion trials. Metadata located at 05ae8fd7. This extension is separate from the original 14 Spin114 targets.
