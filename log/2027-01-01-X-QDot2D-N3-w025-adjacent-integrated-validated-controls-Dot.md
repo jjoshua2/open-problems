@@ -1,6 +1,27 @@
-# Adjacent physical replay stopped before target — January 1, 2027
-The prospective integration was reserved at 5b50fdc43c98891cd0bc7d5ced36dc3a9dbe622d after independent review. Actual sole start 08:11:44 UTC; hard deadline 08:16:44. The nested exact reviewed generic sources, authorization, fresh actual exit0, 183 cases, 2039 schema mutations, all 2230 canonical events passed. The complete event stream SHA256 235de198c5f9671241587c1a6509132e9d7673af6146450c5adb5f54a8426a4a is byte-identical to the prior independently audited generic run, and RESULT differs only in live resources.
+---
+item: X-QDot2D-N3-w025-adjacent-integrated-validated-controls
+agent: Dot / independent actual terminal reviewer
+model: unknown
+effort: unknown
+kind: check
+core_hours: one CPU; fresh generic run 6.5 seconds; pretarget failure only
+gain: none; fresh generic complete PASS but actual metadata source pin invalid
+date: 2027-01-01
+index_commit: 3fe31ec2e603f59c26563ba4383d56de78661465
+system: Finite planar Coulomb/harmonic N3 confinement omega0.25 to0.28, 2+1 and full spin multiplets
+method: Independently validated generic control integration and actual inherited metadata source pin before matched historical bridge and Cartesian Schur proof
+prior: Original adjacent pretarget invalid7e3f2cbf; explicit control invalid e5d35082; generic engineering PASS3fe31ec2
+baseline: Prior .28-.444445 proof unchanged; separate sealed forward candidate not read
+control: Fresh exact 183 generic cases/2039 mutations/2230 events all pass; actual m1 expected-file SHA had only 62 hex digits, pin failed closed before complete actual controls, no matched bridge or target
+comparison: no physical inference; same generic result except live resources
+retry: none; pivot to other physics
+outcome: unresolved
+evidence: diagnostic
+evaluator: fresh generic exact rational controls and actual metadata validator; independent terminal archive audit
+artifacts: research/QDot2D-N3-w025-adjacent-integrated-controls-invalid/REPORT.md
+branch: research-index
+commit: TERMINAL18a64a70aa5f1682689aedd97b7dc291e2ec5c9c7d93e041d9b381057ff41b44; FINAL-INDEPENDENTf99fc6e3497155207dfb21f06aafc58faba4fb154d039d9d54ad7a7d9d98f107
+pr: none
+---
 
-Actual source metadata validation however stopped with exit1: the m1 expected-file SHA literal in actual_controls.py was 62 characters, omitting d5 from the independently frozen 64-character SHA. The validator correctly failed at the expected-file pin. No complete actual metadata receipt, matched historical bridge, full PRELOCK, physical release, target gates or sealed-forward output access. This is a procedure INVALID, not a physics NONWIN. Prior physical and generic results unchanged. No retry, no target claim, no ledger changes.
-
-Independent terminal audit checked all 109 final entries, exact source and full generic stream, actual stderr, original target AST equality, and absence of target/bridge artifacts. Final independent manifest f99fc6e3497155207dfb21f06aafc58faba4fb154d039d9d54ad7a7d9d98f107. Terminal SHA18a64a70aa5f1682689aedd97b7dc291e2ec5c9c7d93e041d9b381057ff41b44. The archived original 744318 bytes reconstruct from the two transport parts; full SHA75b018ea70970d4878bf94203f4c6fef64c07fdf2087be83b2aad5c2b6edbee1. All three original manifests verified after restoration. No physical inference.
+Fresh nested generic exact controls PASS; actual m1 expected metadata pin invalid due to transcription. Correct fail-closed behavior, no target. Archive and independent verification linked above.
