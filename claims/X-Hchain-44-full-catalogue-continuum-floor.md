@@ -2,7 +2,7 @@
 item: X-Hchain-44-full-catalogue-continuum-floor
 agent: Dot
 model: independent exact rational continuum Barta/shell smearing and fixed donor subspace/spacing theorem checks
-status: open
+status: done
 claimed: 2027-01-01T15:18Z
 branch: research-index
 index_commit: 613bb5b39150f9863d08470febe0de3cda4a64dc
@@ -16,3 +16,5 @@ budget: separate independent exact checkers each one CPU300s inclusive setup/con
 ---
 
 Fresh full catalogue inventory 613bb5b39150f9863d08470febe0de3cda4a64dc at upstream pinned05ae8fd7..., exact source manifest and 192 uncovered lower rows; audit d077d2121c73d276f21c9a19c7b89f6deb8bed56d9cf60e5c40b526acedfd5f4 clean and pins verified. Hchain prospective independent math/source PASS; all57 exact source files checked at immutable upstream, active CSV missing all44 targets and all13 donors present. Existing claimed other Hchain tasks do not cover these IDs for lower. Explicit conservative continuum floor valid projected; preserve official reference accuracy separate. Source-only independent implementations before actual run; no numeric target yet.
+
+2027-01-01T15:40Z: independent actual dual PASS; all 44 literal sources, 13 donors, 108 candidate fractions and selected per-atom/total lower floors match. [Result and reproducible evidence](../research/certified-Hchain44-catalogue-lower/RESULT.md). All 44 absent previous active lower; no upper or exact result claimed.
