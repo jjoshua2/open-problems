@@ -99,3 +99,17 @@ single excitations with known probabilities p and averages term / p, which is th
 **Training with all electrons.** For a Jastrow factor J = sum w_i f_i on a heavy atom, stochastic reconfiguration blew up (zinc went from -1774 to -1720 hartree).
 A change d of the weights costs d G d / 2 with G_ij = <grad f_i . grad f_j>, so the Newton step is -2 G^-1 cov(E_loc, f). With it zinc fell from -1774.5 to
 about -1779.3 in 40 steps. Listed: -1779.43. A cusp function r / (1 + b r) with b = Z / 6 also starts far lower than with b = 1.
+
+**Argon passes a full pair** with all 18 electrons: -527.30085(494) against the listed -527.54407. The first try failed the `decay` check because of a false bump
+of the fitted orbital at 40 bohr ([table and code](../audit/verifier-coverage/trained/README.md)). One CPU core needs about four and a half hours per score.
+
+**Weight hidden at a nucleus.** An independent read of the merged code found that the check for it depended on which electrons the seed picked. The repair, draft
+[#55](https://github.com/jjoshua2/verifier/pull/55), moves the nearest electrons of each spin, also two at once. All 14 states behind the open hydrogen entries
+without a basis hold, and so do the earlier pairs ([results](../audit/verifier-coverage/hidden-weight/README.md)).
+
+**Merged in the evening:** #51, #54 and #55, in their final versions. The hidden-weight check in `research-stable` (bcf4ff0) was rewritten to save memory and gives the same
+answers as #55 to the last digit in 32 cases. [#60](https://github.com/jjoshua2/verifier/pull/60) carries #50 on.
+
+**Lessons on the tests.** pytest does not see checks that only run when a file is started by itself. Four files had them, and one of those checks had been out
+of date since #40 without anyone noticing. Draft #50, now #60, runs them all. NetKet's `to_sparse()` needs more than 12 GB for ten hydrogen
+atoms in a minimal basis: build the matrix in blocks of rows, and ask for indices with arrays of one fixed shape, or a program is compiled and kept for each block.
