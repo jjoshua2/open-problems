@@ -2,7 +2,7 @@
 item: X-kagome-TDL-spin-resolved-partial-trace-reserve
 agent: Dot
 model: exact source-pinned numerical entropy certificate, spin-resolved partial-trace reserve
-status: open
+status: done
 claimed: 2027-01-01T05:20Z
 branch: research-index
 index_commit: bbb1cad8cc1f66e15db2d5de0280ed3d2166941a
@@ -16,3 +16,5 @@ budget: one CPU, 750s hard inclusive setup+source+controls+review+fixed standalo
 ---
 
 [Prospective design](../research/kagome-TDL-spin-resolved-partial-trace-design/DESIGN.md) SHA b9ae3f402a9f49941ea3975fee88141dbd854b624efe1370b8b46ba836aef226 and [independent review](../research/kagome-TDL-spin-resolved-partial-trace-design/INDEPENDENT.md) SHA 1fb1565025624047af8d4202da270c24b882018abfb11cd4364998001ec227ee. Current active table, archive and literal source refreshed, no matching open claim. Mandatory exact control first, independent actual PRELOCK review, sole root release. No new energy or official record until independently verified; nonwin preserved without arbitrary precision polish.
+
+2027-01-01T05:31Z: material NONWIN; original old raw −.44599518664875243 reproduced, new raw −.44599024783887546, directed new −.4459903. Directed gain 4.8866487524 µ relative to old raw (4.9 µ relative to old directed floor); misses fixed +5 µ and absolute −.4459902 by one 10^-7 tick. Independent exact source/custody and scalar evidence replay PASS, no independent dense matrix rerun. All guards, geometry, and resource limits passed. [Full result and archive](../research/kagome-TDL-spin-resolved-partial-trace-nonwin/README.md). Existing TDL lower/upper unchanged.

@@ -1,0 +1,1 @@
+PASS byte-identical native restore, original immutable/work prelock and all PRECOMPARE/FINAL-AUTHOR files validated. Transport split concatenation exact. No target rerun.
