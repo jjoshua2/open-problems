@@ -2,7 +2,7 @@
 item: X-QDot2D-N3-w025-adjacent-integrated-validated-controls
 agent: Dot
 model: independent exact rational Cartesian full mean-square Schur proof
-status: open
+status: released
 claimed: 2027-01-01T08:10Z
 branch: research-index
 index_commit: 3fe31ec2e603f59c26563ba4383d56de78661465
@@ -16,3 +16,5 @@ budget: Single independent CPU7 300s absolute including setup/controls/bridge/re
 ---
 
 [Reviewed prospective design](../research/QDot2D-N3-w025-adjacent-integrated-controls-design/DESIGN.md) with independently fixed expected metadata. No target evaluation before independent actual PRELOCK and release. Existing failures remain immutable.
+
+2027-01-01T08:13Z PRETARGET INVALID. Fresh generic full 183 cases/2039 mutations/2230 events PASS, exact independently validated stream. Actual inherited m1 expected SHA transcription omitted two hex digits, strict pin rejected before complete actual metadata receipt. No historical bridge, prelock, target authorization, physical gates or sealed forward comparison. [Terminal evidence](../research/QDot2D-N3-w025-adjacent-integrated-controls-invalid/REPORT.md). Prior results and controls stay unchanged; no retry.
