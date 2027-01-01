@@ -7,15 +7,15 @@ kind: check
 core_hours: one <=1800s CPU inclusive engineering, elapsed680.023798078s
 gain: generic arithmetic and distinct future throughput eligibility passed; no physical bound
 date: 2027-01-01
-index_commit: 8b9090eef20c25cd3c5538e68d60e5d86f1794b4
-system: Unrelated synthetic Ewald point and vertex panels only, no physical Wigner calibration targets
-method: Independent typed MPFR order5 real/reciprocal derivatives; rigorous scaled-erfc; GL2 interval panels; independent dyadic integer references and exact raw audit
+index_commit: 6ab1efd8331d56148242d5abaa2f0201e92b57dd
+system: Unrelated generic Ewald point and one-dimensional panel fixtures only, no physical Wigner calibration
+method: independent C interval implementation alternative real and reciprocal Leibniz, certified erfcx alternating speed branch, fixed shell6 derivatives through5 and order4 GL2 with exact signed remainder
 prior: Stage A generic controls PASS but strict old capacity NONWIN; analytic reduction independently reviewed
 baseline: no distinct Stage B benchmark or physical values
 control: all108 required cases,3239 schema mutants rejected,230 events, independent exact directed reference and raw audit;32 panels24 leaves
 comparison: inclusive forecast1787.415636286s<7200s and evidence19891283B<56MiB; no physical results
 retry: none; subsequent physical separate review/reservation only
-outcome: win
+outcome: helped
 evidence: diagnostic
 evaluator: independent typed MPFR generic kernel, 2048-bit dyadic rational references, exact raw receipt audit
 artifacts: research/Wigner-point-vertex-generic-interval-kernel-B/RESULT.md
