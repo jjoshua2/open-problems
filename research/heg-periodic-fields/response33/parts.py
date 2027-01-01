@@ -90,8 +90,9 @@ def stats(x,n):
     _,b = leaves(x.reshape(-1,1,x.shape[-1]))
     u,c = leaves(x[::2])
     o,k = leaves(x[1::2])
-    i,h = leaves(x[:,:8])
-    j,l = leaves(x[:,8:])
+    early,late = np.split(x,2,axis=1)
+    i,h = leaves(early)
+    j,l = leaves(late)
     return dict(val=v,se=se(d),minDelete=d.min(0),maxDelete=d.max(0),block=se(b),
                 start=u-o,startSE=np.hypot(se(c),se(k)),time=i-j,timeSE=se(h-l))
 

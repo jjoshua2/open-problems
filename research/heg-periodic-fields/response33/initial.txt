@@ -1,0 +1,22 @@
+1 G 0 [ 0.01441 -0.00665  0.02105] 1.734723475976807e-17 22.5
+1 G 1 [ 0.05234 -0.00431  0.05665] 1.3877787807814457e-17 22.6
+2 G 0 [0.0514  0.01289 0.03851] 3.469446951953614e-17 22.5
+2 G 1 [ 0.01694 -0.00876  0.0257 ] 3.122502256758253e-17 23.3
+1 C 0 [0.30024 0.08693 0.21331] 1.1102230246251565e-16 22.5
+1 C 1 [0.31709 0.07509 0.242  ] 1.1102230246251565e-16 22.6
+2 C 0 [0.29042 0.08594 0.20449] 8.326672684688674e-17 23.0
+2 C 1 [0.31431 0.08036 0.23395] 1.3877787807814457e-16 23.4
+Traceback (most recent call last):
+  File "/tmp/heg-dilation33/research/heg-periodic-fields/response33/parts.py", line 209, in <module>
+    data = collect()
+  File "/tmp/heg-dilation33/research/heg-periodic-fields/response33/parts.py", line 180, in collect
+    for k,val in stats(x,12).items():
+  File "/tmp/heg-dilation33/research/heg-periodic-fields/response33/parts.py", line 94, in stats
+    j,l = leaves(x[:,8:])
+  File "/tmp/heg-dilation33/research/heg-periodic-fields/response33/parts.py", line 86, in leaves
+    return collapse(a,n),collapse(a-q.sum(1),n)
+  File "/tmp/heg-dilation33/research/heg-periodic-fields/response33/parts.py", line 63, in collapse
+    assert min(a.min(),b.min())>0
+AssertionError
+Command exited with non-zero status 1
+wall 187.34 RSS 401368 user 404.45 sys 20.23
