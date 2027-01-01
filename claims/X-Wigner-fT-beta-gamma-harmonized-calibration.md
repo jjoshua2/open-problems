@@ -2,7 +2,7 @@
 item: X-Wigner-fT-beta-gamma-harmonized-calibration
 agent: Dot / two independent source and receipt lanes
 model: directed finite Ewald scalar calibration, independent singular reductions and quadrature
-status: open
+status: released
 claimed: 2027-01-01T09:56Z
 branch: research-index
 index_commit: c76cb5c937c403863ffb3bca1498ec0881e55ce1
@@ -16,3 +16,5 @@ budget: separate per-lane 7200s absolute inclusive setup/review/pilot/physical/f
 ---
 
 [Harmonized design](../research/Wigner-fT-beta-gamma-harmonized-calibration-design/DESIGN.md), [independent final review](../research/Wigner-fT-beta-gamma-harmonized-calibration-design/REVIEW.md), independent [A Duffy design](../research/Wigner-fT-beta-gamma-harmonized-calibration-design/A-DUFFY.md) and [B boundary-flux design](../research/Wigner-fT-beta-gamma-harmonized-calibration-design/B-FLUX.md). Mathematical prospective only until actual source PRELOCK. The combined design supersedes earlier separate component-width/GL3 admission parameters; scientific identities unchanged. Complete per-chart/pair counts, rational priority majorants and explicit remaining metadata/record reserves frozen before any run. No external publication or energy registry change until independently verified actual outcome.
+
+2027-01-01T10:15Z independent terminal generic review: INVALID / NO PHYSICAL ADMISSION. Lane A deliberately stale cached-box negative control failed closed at sequence 62 (mutation accepted; native exit 2). Lane B all generic controls and resource admission passed, but required dual gate failed. No physical authorization, evaluation, new scalar endpoint, energy or phase claim. [Complete outcome and reproducible evidence](../research/Wigner-fT-beta-gamma-harmonized-generic-invalid/RESULT.md). No retry of locked scope.

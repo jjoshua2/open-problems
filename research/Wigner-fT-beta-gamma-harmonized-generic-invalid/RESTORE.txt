@@ -1,0 +1,12 @@
+Download all part-0000 through part-0054 in this directory, then:
+  sha256sum -c TRANSPORT.sha256
+  cat part-* > wigner_ft_generic_invalid_public.tar.gz
+  sha256sum wigner_ft_generic_invalid_public.tar.gz
+Expected SHA-256: 22ab5bbcd7b31d977db5c74b7dc47183502b75114bc7f1e04953862e464a3d44
+Bytes: 2656577
+  tar xzf wigner_ft_generic_invalid_public.tar.gz
+  cd wigner_ft_generic_invalid_public
+  sha256sum -c TRANSPORT.sha256
+  (cd A && sha256sum -c GENERIC-PRELOCK.sha256)
+  (cd B && sha256sum -c GENERIC-PRELOCK.sha256)
+The source prelocks contain original expired execution clocks, so this is an immutable evidence replay, not permission to run a new target. Original absolute trace paths redacted from launcher stderr only; original hash and intact native stderr, raw streams and audit are included.
