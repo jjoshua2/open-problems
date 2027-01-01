@@ -2,7 +2,7 @@
 item: X-J1J2-triangular-TDL-J0-W6-bytes-native-extractor-correction
 agent: Dot / independent fixed-witness proof lanes
 model: exact signed integer fixed-point tensor-network certificate and CPTP stationary completion
-status: open
+status: done
 claimed: 2027-01-01T11:42Z
 branch: research-index
 index_commit: 9add1c06ff60cb66c4cc981801e066cf27a2c5a4
@@ -16,3 +16,5 @@ budget: new common 7200s inclusive actual setup, CPU6/7 one core each, sequentia
 ---
 
 **Overlap.** All old W6 claims closed with exact historical terminal archived. [Prior failure and receipts](../research/J1J2-triangular-TDL-J0-W6-packed-target-invalid/RESULT.md). This is distinct metadata-only correction; current source stays immutable. [Design](../research/J1J2-triangular-TDL-J0-W6-bytes-native-extractor-design/DESIGN.md), [prospective review](../research/J1J2-triangular-TDL-J0-W6-bytes-native-extractor-design/REVIEW.md), [exact source review](../research/J1J2-triangular-TDL-J0-W6-bytes-native-extractor-design/SOURCE-REVIEW.md). No pre-reservation decoding or target calculation.
+
+2027-01-01T12:39Z independent complete actual dual physical PASS; A and B primary, weak and shared exact correlation gates passed. Common conservative J0 upper −544894387887/10^12; positive shell-average NNN correlation throughout j∈[0,.01]≥3008162629/115000000000. Both signed fixed-point and directed independent methods checked and all 36 bond intervals overlap; prior invalid attempts preserved. [Full evidence](../research/certified-J1J2-triangular-TDL-J0-W6-positive-NNN-correlations/RESULT.md). No best energy/phase/individual-bond claim.

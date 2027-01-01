@@ -1,0 +1,20 @@
+[
+  {
+    "path": "B/GENERIC/LAUNCH.json",
+    "original_sha256": "46fc2e07e71275a83865b5f2fcdb26f1f09d7b5b45506a0df4d9f97f6c1cc7da",
+    "public_sha256": "35af36030ba0cc8e787f921d3eea586a9143ccef7a65cc0e7d605f26000eaa53",
+    "scope": "private absolute workspace prefix only"
+  },
+  {
+    "path": "B/PHYSICAL/LAUNCH.json",
+    "original_sha256": "d9b66ab7dc68cadd6df69db09e7dd8ff78ff67ddbe1c5c1de50623ab5643e7ca",
+    "public_sha256": "80457d998db01decf18ac2854e51f9013f995221108b7f719a4eda97789e21f0",
+    "scope": "private absolute workspace prefix only"
+  },
+  {
+    "path": "reviews/A-GENERIC-INDEPENDENT-REVIEW.md",
+    "original_sha256": "d1a5ddbe4f50aba2676e873548f5a14518d92195dd3bd053eb0a59d724a17364",
+    "public_sha256": "d9ee10c691ddb42fed741fadb22a4a8c4dbe7fdf128238808f31ec0b1be803ba",
+    "scope": "private note path prefix only"
+  }
+]
