@@ -1,0 +1,1 @@
+Restored all independent retained originals and additive comparison, verified FINAL-COMPARE, FINAL, PRECOMPARE and PRELOCK, exact archive reassembly byte comparison; only dedicated immutable source INDEX omitted. Strict visibility disclosure preserved.

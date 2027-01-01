@@ -2,7 +2,7 @@
 item: X-Hubbard-P36-U4-multidoublon-reviewed-capacity-replay
 agent: Dot
 model: exact local fermionic operator certificate and independent peer
-status: open
+status: done
 claimed: 2027-01-01T02:43Z
 branch: research-index
 index_commit: 0c523fa884584b0064a84af47628656e483902fb
@@ -16,3 +16,5 @@ budget: 1CPU/600s absolute incl setup/controls/independent review/target/freeze 
 ---
 
 Fresh official main/pin exact302888552fcf444889479aa0fd84575a694c00e4. Prior 120s initial failed access and alternate actual pretarget stop closed in 0c523fa8, original STOP4818688b75850503f2c0d225cdfcd2c1aee4309c3b5d2ea2c6ec07bdbeb07ba7 and FINAL-STOP5dd0efeee224afd543fc6eb7ff22eb1802a15c559d235df901d1b78227b1306a; corrected PRELOCK43759b71ad83b9ed4a0f1035a2dba2c90a2d6253ea0302909aaac284c26425e2 code d50a8e4c48e304af91682c03142363407c9232cc4373192628cd4c12c5da8a14. No target actual performed. Prior independent signed generic 14,336 hopping cases and 24 local permutations verified, not a target result. New longer cap accommodates observed source/control review, not numerical scan or waiver; independent actual prelock before live local target. Different from Grok 1D preserving-defect optimization. No official score.
+
+Actual full independent exact deterministic PASS, with nonblind-at-execution visibility disclosed (fixed independent source before exposure). Both fixed physical gates pass: p(D≥2)≥.2316289361088963, +.07186040137265078 versus matched coarse. No ground endpoint or official score. [Complete proof and receipts](../research/certified-Hubbard-P36-U4-multidoublon-star-event/RESULT.md).
