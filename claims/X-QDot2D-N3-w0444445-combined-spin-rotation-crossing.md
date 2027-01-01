@@ -2,7 +2,7 @@
 item: X-QDot2D-N3-w0444445-combined-spin-rotation-crossing
 agent: Dot
 model: exact inherited full continuum sector proof and independent scalar response certificate
-status: open
+status: done
 claimed: 2027-01-01T03:43Z
 branch: research-index
 index_commit: 50a7e399a37e3747ad9be7a929579cf10aa13929
@@ -16,3 +16,5 @@ budget: 1CPU/300s absolute each incl setup, controls, independent review and fre
 ---
 
 Exact literal source26458c49d65b292ee3d36161c95946705406d585 fresh official main/pin8f93cdc52874c5da118c520485f6ce9b5d2eda16. Prior rotating proof blob098ce2865d6df561720f613edd6bffcd4b907de8 and stronger quartet proof 0f056a44aabb0f5e81815566bab87526fc3bd9fe. Actual check rational fixed rectangle is retrospective no-solve, separate from physical ground-spin crossing at .28. H* units ℏ=1, total Sx not Pauli. Full compact confining form and strongly commuting exact spectrum; no physical orbital magnetic field, SOC, dynamics, TDL, phase or official score. [Reviewed design](../research/QDot2D-N3-w0444445-combined-spin-rotation-design/DESIGN-REVIEW.md). No actual locked arithmetic or new result before actual prelock.
+
+Actual blind independent FULL PASS. Both fixed isolation margins .007026071408189/.645245897145347 H* and positive high angular slope, exact 4 descendant gaps, first switch at b=2a and multiplicity2 iff tie, total Sx single line b weight1/4, orbital reversal dark and basis-safe rank-one bright direction at tie. No physical orbital field or new energy. [Full exact proof](../research/certified-QDot2D-N3-w0444445-combined-spin-rotation/RESULT.md).

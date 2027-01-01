@@ -1,0 +1,36 @@
+{
+  "U0": "3244759102854653/1000000000000000",
+  "a_max": "1/100",
+  "all_gates": true,
+  "at_crossing": "rank-one bright subspace in two-dimensional first eigenspace; arbitrary basis may mix",
+  "b_max": "1/50",
+  "bright": "aligned L,opposite M",
+  "dark": "other L and double flip",
+  "delta": "107026071408189/1000000000000000",
+  "descendant_gaps": [
+    "0",
+    "b",
+    "2a",
+    "2a+b"
+  ],
+  "first_gap": "min(b,2a)",
+  "first_multiplicity": "2 iff b=2a; otherwise 1",
+  "ground": "unique aligned L=signOmega,M=signh/2,S1/2,COM0,E0-a-b/2",
+  "high_margin": "645245897145347/1000000000000000",
+  "line_energy": "b",
+  "line_rank": 1,
+  "line_weight": "1/4",
+  "low_margin": "7026071408189/1000000000000000",
+  "omega": "88889/200000",
+  "primary_low": true,
+  "probe": "total Sx only",
+  "resources": {
+    "elapsed": 157.41541147232056,
+    "rss_KiB": 11264,
+    "scratch": 112784
+  },
+  "scope": "0<abs(Omega)<=.010 and 0<abs(h)<=.020 H*, auxiliary H-Omega Lz-h Sz only; no physical magnetic field or new energy",
+  "secondary_high": true,
+  "slope": "86889/200000",
+  "source": "26458c49d65b292ee3d36161c95946705406d585"
+}
