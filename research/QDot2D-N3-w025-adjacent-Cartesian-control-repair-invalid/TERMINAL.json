@@ -1,0 +1,33 @@
+{
+  "admission": {
+    "elapsed": 109.68367886543274,
+    "evidence": 11124497,
+    "forecast": 174.98771833343199,
+    "pass": true,
+    "strict_cutoff_elapsed": 204.69596053200075,
+    "td": 1.3260098669998115,
+    "work_forecast": 65.30403946799925
+  },
+  "control_prelock": "ed2e4e7dc6ffa0e30a7684b53021a84f76adf30d83d39bb4d245ff7d98291a90",
+  "disposition": "pretarget procedure INVALID, not resource failure, not physics NONWIN; no correction, new target, retiming, retry or new result under claim",
+  "forward_output_accessed": false,
+  "hard_deadline": "07:45:18 UTC",
+  "independent_review": "HOLD / root no launch",
+  "new_gates_evaluated": false,
+  "new_target_started": false,
+  "old_historical_bridge_only": true,
+  "original_start": "07:40:18 UTC",
+  "physically_unchanged_target_AST": true,
+  "prelock": "2c8cef0efcae8cabb08ae777b94df2ab50734e33640cf2b0ae17430e493cf91b",
+  "source_and_prior_custody_pass": true,
+  "specific_omissions": [
+    "explicit_controls.py lines 84\u201387: fixed affine upper vs false chord of true spectral bottom explicitly not shown; label/substitute insufficient",
+    "lines 99\u2013105: actual finite diagonal codimension-one lower and K2 pure unique alternating direction not demonstrated",
+    "lines 132\u2013133: both endpoint PD tested, but explicit coupled interior PSD interpolation not executed",
+    "lines 78\u201382: synthetic frozen affine/c_l validator not actually applied to inherited constants; separate source SHA pin path not same validator",
+    "lines 24\u201331: group ledger verifies membership and some positive/negative cases but permits removal of an individual required named mutation; absent full case schema completeness"
+  ],
+  "status": "PRETARGET_INVALID_INCOMPLETE_EXPLICIT_CONTROL",
+  "strict_live_cutoff": "07:43:42.696 UTC",
+  "terminal_epoch": 1798789389.026262
+}

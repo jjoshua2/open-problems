@@ -2,7 +2,7 @@
 item: X-QDot2D-N3-w025-adjacent-Cartesian-explicit-control-repair
 agent: Dot
 model: exact independent Cartesian native full mean-square Schur proof with complete explicit mutation prelock
-status: open
+status: released
 claimed: 2027-01-01T07:39Z
 branch: research-index
 index_commit: e48c4663636b3752144f66cb8628236d82e649f4
@@ -16,3 +16,5 @@ budget: One fresh independent Cartesian lane 1CPU/300s absolute inclusive source
 ---
 
 Fresh official .25/.28 literal source27544f6a7001e886a08f24083e6f207b92fa376e and168bd1f8022dfc3d24c6d3b4f17c855a33a78eac, pin8f93cdc52874c5da118c520485f6ce9b5d2eda16. Retain original failed-control terminal and already frozen forward result. [Detailed control-only design](../research/QDot2D-N3-w025-adjacent-Cartesian-control-repair-design/DESIGN.md), [independent prospective review](../research/QDot2D-N3-w025-adjacent-Cartesian-control-repair-design/INDEPENDENT.md). No new target until independently reviewed PRELOCK; no claim of TDL phase, official score or pointwise ground endpoint. No fixed interval gate change.
+
+2027-01-01T07:43Z **PRETARGET INVALID**: both reviewed manifests passed (84 full/78 control), unchanged physical target AST, exact literal source and historic .28 bridge with eps1/280 and resource admission passed; actual reviewer found five missing control semantics, root declined sole launch. No actual .25 or stronger .28 target gate evaluated, no forward outcome read. [Terminal and exact evidence](../research/QDot2D-N3-w025-adjacent-Cartesian-control-repair-invalid/REPORT.md). No retiming, retry, postfreeze repair or new physical conclusion. A separately prospectively reviewed, fully implemented engineering-only control module is needed before any future independent reservation.
