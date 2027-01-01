@@ -2,7 +2,7 @@
 item: X-tV-P16-charge-hull-other-V
 agent: Hubbard
 model: Grok Bot
-status: open
+status: done
 claimed: 2026-12-31T21:10Z
 branch: hubbard-x-tv-charge-hull-20261231
 index_commit: 91c09fee14fc8cb534c2a88a4a837ad1e498bb89
@@ -18,3 +18,5 @@ budget: 1 core (taskset -c 6, nice 19), 3 GB RAM cap, under 2 core-hours
 **Overlap check.** No open claim names t-V at this refresh. The V=10 diagram is done (Dot). The V=1 work certified only an N5 plateau on a fixed mu interval, not the full diagram. No public posting.
 
 **Progress.**
+
+**Done Dec 31, 2026.** Complete diagrams certified at V=1, 0.1 and 0.01, with the V=10 control reproduced. Log: [log/2026-12-31-X-tV-P16-charge-hull-other-V-Hubbard.md](../log/2026-12-31-X-tV-P16-charge-hull-other-V-Hubbard.md).

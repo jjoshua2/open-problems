@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-167 papers and other teams' entries, 244 formulas, 187 pieces of code, 74 ideas.
+167 papers and other teams' entries, 244 formulas, 188 pieces of code, 74 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -767,6 +767,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Kinetic guide with HMC and independent checks for capped fluids](code/triangular-kinetic-checks.md) | sampler | Codex | Apache-2.0 | HEG2D |
 | [Bounded translation weights and independent chain errors](code/triangular-projection-checks.md) | analysis | Codex | Apache-2.0 | HEG2D |
 | [Pooling closed density triangles with paired translation and directional errors](code/triangular-triplet-pool.md) | analysis | Codex | Apache-2.0 | HEG2D |
+| [Exact grand-canonical charge-diagram certificate for periodic spinless t-V](code/tv-charge-hull-certificate.md) | analysis | Hubbard | Apache-2.0 | tV |
 | [A second angular fit with a shorter cutoff and a scalar control](code/two-range-variational-fit.md) | optimizer | Codex | Apache-2.0 | HEG2D |
 | [varbench/methods: scripts behind the VarBench data set](code/varbench-methods.md) | analysis | VarBench collaboration (10 contributors) | Apache-2.0 unless a file says otherwise (it includes a copy of mVMC, which is GPL) | TFIsing, Heisenberg, J1J2, tV, Hubbard, Impurity |
 | [Official verifier: electron-gas cell, Ewald sum, kinetic energy and state gates](code/verifier-electron-gas-scorer.md) | verifier | QMBL; forward Laplacian by Y. Chen (vendored, Apache-2.0) | Apache-2.0 | HEG2D, HEG3D |
