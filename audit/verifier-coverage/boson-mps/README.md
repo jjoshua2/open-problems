@@ -1,6 +1,6 @@
 # Two full pairs on 504-site phonon chains
 
-Research evidence, not official, and controls for the verifier rather than entries. Code: [draft #49](https://github.com/jjoshua2/verifier/pull/49), both pairs at 6aee7e0.
+Research evidence, not official, and controls for the verifier rather than entries. Code: [#49](https://github.com/jjoshua2/verifier/pull/49), merged through #58. Both pairs in the table are at 6aee7e0.
 Both states come from an infinite chain solved with TeNPy (`inf.py`), exported to plain arrays (`export.py`, `cell.npz`).
 
 | Row | State | Route | Seeds | First | Second | Known energy | Pair |
@@ -13,6 +13,9 @@ operator, -3084.0428 ± 0.0171 and -3084.0132 ± 0.0141, and the agreement with 
 different samplers of a state whose exact energy comes from the contraction. The first lands 0.83 error bars below it, the second 0.23 above, the
 combined value 0.40 below. Both cards have a warning for heavy tails (index 2.40 and 2.99), and the second one for groups of chains that sit at
 higher |psi| for long. Each took all 131,072 samples: 2.7 and 5.5 hours on three cores.
+
+**On the merged verifier** (research-stable cfdaef0) the contraction pair of the first row passes again, seeds 2798231381 and 137981793: the same energy
+to all digits, cross-checks -3084.0394 ± 0.0184 and -3084.0230 ± 0.0146. The sampled pair was not repeated there.
 
 **Listed values.** The rows hold density-matrix embedding energies, -3087 and -842.184, of an approximate kind that can lie below the ground state. So
 neither is an upper bound. The ring state is an upper bound of the first row (in floating point, no certificate): -3084.0124 against the

@@ -17,7 +17,7 @@ comparison: contraction equals TeNPy's own energy to 3e-16 relative at 504 sites
 retry: a certified bound in interval arithmetic, or a sampled state with fewer heavy-tail warnings
 outcome: helped
 evidence: research only
-evaluator: verifier draft 49 at dc6731a7 (tests), 6aee7e0 (both pairs)
+evaluator: verifier #49 at dc6731a7 (tests), 6aee7e0 (both pairs), cfdaef0 after the merge (tests, contraction pair again)
 artifacts: audit/verifier-coverage/boson-mps/
 branch: jjoshua2/verifier claude-boson-mps-20261231
 commit: dc6731a7865a235dd95a9759c65ca7038369c280
