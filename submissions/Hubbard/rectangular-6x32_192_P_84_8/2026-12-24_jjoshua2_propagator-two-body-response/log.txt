@@ -1,0 +1,94 @@
+== op_verify.py score --seed 5150613 (verifier v1.14.3 with the burn-in fix of verifier pull request #4)
+[score] Hubbard/rectangular-6x32_192_P_84_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 8.0 h; seed 5150613
+[score] burn-in 256/256 sweeps per chain, 4.8 min
+[score] local-energy check (block 0): max |dE| 9.52e-12, pass True
+[score] 8192 samples, 10.3 min, E_total -145.651313, sigma_total 0.0202
+[score] 16384 samples, 15.2 min, E_total -145.637401, sigma_total 0.0157
+[score] 24576 samples, 20.3 min, E_total -145.637230, sigma_total 0.0152
+[score] 32768 samples, 25.5 min, E_total -145.631994, sigma_total 0.0107
+[score] 40960 samples, 31.2 min, E_total -145.641901, sigma_total 0.0106
+[score] 49152 samples, 36.6 min, E_total -145.644616, sigma_total 0.0107
+[score] 57344 samples, 41.9 min, E_total -145.641147, sigma_total 0.0107
+[score] 65536 samples, 47.2 min, E_total -145.644152, sigma_total 0.00761
+[score] 73728 samples, 52.4 min, E_total -145.645605, sigma_total 0.00756
+[score] 81920 samples, 58.2 min, E_total -145.648264, sigma_total 0.00751
+[score] 90112 samples, 64.1 min, E_total -145.648010, sigma_total 0.00752
+[score] 98304 samples, 69.9 min, E_total -145.648085, sigma_total 0.00751
+[score] 106496 samples, 75.2 min, E_total -145.651694, sigma_total 0.00749
+[score] 114688 samples, 80.7 min, E_total -145.652685, sigma_total 0.00747
+[score] 122880 samples, 85.9 min, E_total -145.653247, sigma_total 0.00752
+[score] 131072 samples, 91.1 min, E_total -145.652854, sigma_total 0.00534
+[score] E/site -0.75860861 +- 2.8e-05, status warn, qualified True, 131072 samples, 1.52 h
+
+== op_verify.py score --second --seed 6021947
+[score] Hubbard/rectangular-6x32_192_P_84_8: second sampler: hop (graph distance <= 2) 0.50 + site exchange 0.50, 128 chains; budget 131072 samples; cap 8.0 h; seed 6021947
+[score] burn-in 256/256 sweeps per chain, 10.9 min
+[score] local-energy check (block 0): max |dE| 9.69e-12, pass True
+[score] 16384 samples, 23.1 min, E_total -145.668926, sigma_total 0.016
+[score] 32768 samples, 35.6 min, E_total -145.674020, sigma_total 0.0127
+[score] 49152 samples, 48.9 min, E_total -145.669777, sigma_total 0.011
+[score] 65536 samples, 62.2 min, E_total -145.665662, sigma_total 0.00877
+[score] 81920 samples, 74.7 min, E_total -145.662971, sigma_total 0.00749
+[score] 98304 samples, 87.5 min, E_total -145.659151, sigma_total 0.00766
+[score] 114688 samples, 100.4 min, E_total -145.660296, sigma_total 0.00766
+[score] 131072 samples, 113.8 min, E_total -145.663146, sigma_total 0.00538
+[score] E/site -0.75866222 +- 2.8e-05, status warn, qualified True, 131072 samples, 1.90 h
+
+== op_verify.py combine
+{
+ "instance_id": "Hubbard/rectangular-6x32_192_P_84_8",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "measurements": [
+  {
+   "seed": 5150613,
+   "energy_per_site": -0.7586086123852156,
+   "sigma_per_site": 2.7793040311370696e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 5464.658017098998,
+   "state_hash": "4e7b10a93e37de7e",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  },
+  {
+   "seed": 6021947,
+   "energy_per_site": -0.7586622188893717,
+   "sigma_per_site": 2.8008015922273262e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 6826.858765953999,
+   "state_hash": "4e7b10a93e37de7e",
+   "variant": "second",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "second"
+ ],
+ "second_sampler": true,
+ "agreement_sigmas": 1.3585850830954742,
+ "energy_per_site": -0.7586352091193401,
+ "sigma_per_site": 1.9728213413770127e-05,
+ "energy_total": -145.6579601509133,
+ "sigma_total": 0.0037878169754438644,
+ "target": null,
+ "gap": null,
+ "new_record": null,
+ "first_state_candidate": true,
+ "below_estimates": [],
+ "problems": [],
+ "verified": true,
+ "claim_ready": true
+}
+== op_verify.py logpsi-check
+{
+ "n": 48,
+ "max_abs_dlog_abs": 7.105427357601002e-14,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "python",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
