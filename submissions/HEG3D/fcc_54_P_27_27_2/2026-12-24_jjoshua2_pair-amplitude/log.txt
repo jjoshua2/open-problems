@@ -1,0 +1,22 @@
+Prepared by an AI system (Claude Opus 5.6 in Claude Code), not checked by a person.
+
+== own measurement (engine/energy): hartree per electron, variance per electron ==
+cells/fcc_54_P_27_27_2/params.txt E 0.0026369 +- 0.0000278 var/N 0.00041 spread 21.107 samples 12000 seed 31
+
+== op_verify.py logpsi-check (verifier v1.14.3) ==
+{
+ "n": 64,
+ "max_abs_dlog_abs": 5.938645131209341e-10,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax",
+ "isolation": null
+}
+
+== op_verify.py score, seed 7701 ==
+[heg] HEG3D/fcc_54_P_27_27_2: all-electron Gaussian Metropolis, 128 chains, 54 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 16384 samples; cap 8.0 h; seed 7701
+[heg] burn-in 2000 moves, step 0.1267 bohr, 1618.7 s
+[score] E/electron 0.00265711 +- 2.5e-05 Ha, status warn, qualified True
+{"energy_per_site": 0.002657109246996637, "sigma_per_site": 2.5483420114077085e-05, "variance_total": 0.024770842461536942, "n_samples": 16384, "n_chains": 128, "seed": 7701, "status": "warn", "qualified": true, "state_hash": "9bd08a723d436f07", "verifier": "op-verify 1 (qrec_verify v1.14.3)"}
+[["chains", "pass", "M = 128"], ["rhat", "warn", "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0217"], ["ess", "pass", "ESS bulk 13217, tail 15804, IAT 1.17"], ["sigma_agreement", "pass", "sigma max/min over (IAT, blocking, chain means) = 1.03"], ["thermalisation", "pass", "Geweke z -0.66, halves z -1.69, MSER cut 0.0% (z +0.00)"], ["tails", "pass", "Hill tail index 3.75 (sqrt-n 3.75, 0.1% nan)"], ["acceptance", "pass", "mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0"], ["modes", "warn", "high-log|psi| chains 0.016 at +1.23, weight 0.183"]]
+[{"name": "madelung", "pass": true, "detail": "xi -0.237018453198545 (kappa 0.35816) vs hf.mjs formula -0.237018453198545"}, {"name": "kinetic_paths", "pass": true, "detail": "forward Laplacian vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 6.35e-06); mean 16.45563674 vs 16.45563618, gap 5.53e-07 (limit 1.54e-04: 0.1 of the error bar 1.38e-03)"}, {"name": "kinetic_estimators", "pass": true, "detail": "mean -1/2 (lap + grad^2) log psi 16.47812815 vs mean 1/2 |grad log psi|^2 16.48392921 (difference -5.80e-03 +- 4.63e-01)"}, {"name": "continuity", "pass": true, "detail": "largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)"}, {"name": "gradient", "pass": true, "detail": "largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 3.224 bohr, times 3.224 bohr (max 1000)"}, {"name": "compression", "pass": true, "detail": "B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 16 samples of each of 128 chains; largest B 3.75 (electron 8 to 11 x 0.5)"}, {"name": "repeat", "pass": true, "detail": "log|psi| of 80 samples asked again = the sampler's value (tol 1e-08)"}, {"name": "antisymmetry", "pass": true, "detail": "log psi after swapping two electrons of the same spin = log psi + i pi (60 pairs)"}, {"name": "twist", "pass": true, "detail": "log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k"}]
