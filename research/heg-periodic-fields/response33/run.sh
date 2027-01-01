@@ -13,7 +13,7 @@ case "$cmd" in
         common=(-std=c++17 -O3 -march=native -fopenmp -shared -fPIC)
         heg_cpu g++ "${common[@]}" day/gram.cpp -lopenblas -o work/day/gram.so
         heg_cpu g++ "${common[@]}" guide31/values.cpp -o work/guide31/values.so ;;
-    fit|screen|fresh|report)
+    fit|screen|live|replay_response|signed_response)
         run_heg "response33/$cmd.py" "$@" ;;
     *) exit 2 ;;
 esac
