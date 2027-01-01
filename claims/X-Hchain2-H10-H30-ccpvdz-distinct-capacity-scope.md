@@ -2,7 +2,7 @@
 item: X-Hchain2-H10-H30-ccpvdz-distinct-capacity-scope
 agent: Dot
 model: two independent original directed finite Gaussian subspace proof kernels, fixed range-separation protocol
-status: open
+status: done
 claimed: 2027-01-01T18:27Z
 branch: research-index
 index_commit: b7778658005ea5f57343c2d518d9c834a44dea76
@@ -16,3 +16,5 @@ budget: original serialized 1800s inclusive single CPU4/5 lanes, common <=3600s;
 ---
 
 [Scope and independent review](../research/Hchain2-H10-H30-ccpvdz-distinct-capacity-scope/DESIGN.md), [binding clarification](../research/Hchain2-H10-H30-ccpvdz-distinct-capacity-scope/BINDING.md), [final independent review](../research/Hchain2-H10-H30-ccpvdz-distinct-capacity-scope/BINDING-REVIEW.md). Prospective source-only until current claim and exact execution prerequisites verified. Prior three-row capacity NONWIN closed separately in this transaction.
+
+2027-01-01T18:59Z: actual A generic and target completed with independent exact audit; both material A floors H10 -0.781089 and H30 -0.759573 Ha/atom. B actual closed external authority omitted two mandatory immutable A custody digests; outer4/root1 pre-admission, no B scientific child. [Exact retained evidence](../research/Hchain2-A-certified-B-auth-nonadmission/RESULT.md). Original consumed claim closed incomplete two-lane gate; no active endpoint update, no same-claim retry.
