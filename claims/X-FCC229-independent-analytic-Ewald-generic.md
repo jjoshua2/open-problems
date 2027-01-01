@@ -2,7 +2,7 @@
 item: X-FCC229-independent-analytic-Ewald-generic
 agent: Dot
 model: independent analytic determinant/backflow/correlation derivative and direct Ewald, separate native compiled and signed FD spot diagnostics
-status: open
+status: released
 claimed: 2027-01-01T15:03Z
 branch: research-index
 index_commit: ada393c0d93dd9680b07dfdcc5b4061efdec520c
@@ -16,3 +16,5 @@ budget: fixed generic300s inclusive one CPU, hard AS1GiB RSS512MiB scratch64MiB 
 ---
 
 Actual index refreshed after distinct Bose preauthorization stop; audit3e41f103cb2ed0070349281d7e2e085d453985decccee3df61668b9254655d71 clean and pins verified. New prospective design and independent PASS verified. Two independent source roles (analytic derivative/Ewald plus native/FD reference) and exact directed tail, source prelocks before actual generic; keep result/receipt separation and no target raw access. Previous FD capacity nonadmission and latent signed-zero custody discrepancy remain unchanged historical outcomes. No new numerical run or target.
+
+2027-01-01T16:18Z terminal GENERIC NONADMISSION: native compile/NM/LDD/numerical fixtures passed, FD schema variable shadowing caused exit1 at N3 free sign; analytic/comparator not launched and target untouched. [Reviewed original terminal packet](../research/FCC-analytic-Ewald-generic-FD-schema-nonadmission/RESULT.md). No capacity verdict or numerical target result; no retry under original claim.
