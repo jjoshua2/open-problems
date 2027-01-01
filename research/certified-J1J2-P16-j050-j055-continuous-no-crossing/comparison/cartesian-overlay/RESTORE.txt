@@ -1,0 +1,1 @@
+PASS native archive restore, exact overlay extraction and combined tree byte identical; original independent and final compare manifests validated. No new computation.
