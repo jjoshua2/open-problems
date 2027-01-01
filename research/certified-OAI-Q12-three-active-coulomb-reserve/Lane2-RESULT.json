@@ -1,0 +1,39 @@
+{
+  "claim": "5c778b55858d14c67b152af7454fb23db9e295ad",
+  "results": [
+    {
+      "author_proof_git": "55e600ef970a6d221967e250b8c1353e6840fb5a",
+      "display_gain": "1/20",
+      "downward_12_decimal": "-3.029087000000",
+      "downward_display_exact": "-3029087/1000000",
+      "exact_H_lower": "-3029087/1000000",
+      "exact_gain": "1/20",
+      "exact_reserve": "1/20",
+      "fixed_t": 4,
+      "independent_proof_git": "a42dece07b473516281f05abaa00081127f0ce50",
+      "instance": "Atom/B_q0_s1_none_ccecp",
+      "official_git": "b4300fb853c7819fbcafea06fc2d24ebf425939a",
+      "proof_scope": "pure analytic composition of previously independently certified K_t floor and separately proved universal reserve",
+      "published_K_floor": "-3079087/1000000",
+      "required_gain": "1/20"
+    },
+    {
+      "author_proof_git": "02ca549ec0c6b183d6bb58fe7be09888c1587daa",
+      "display_gain": "33333333333/1000000000000",
+      "downward_12_decimal": "-2.227208666667",
+      "downward_display_exact": "-2227208666667/1000000000000",
+      "exact_H_lower": "-3340813/1500000",
+      "exact_gain": "1/30",
+      "exact_reserve": "1/30",
+      "fixed_t": 6,
+      "independent_proof_git": "8bd82d294e82412ddf991ee9689eb0f23b491258",
+      "instance": "Atom/Al_q0_s1_none_ccecp",
+      "official_git": "c4aaa4f93f81d667b54125c546bcd5986d2706f4",
+      "proof_scope": "pure analytic composition of previously independently certified K_t floor and separately proved universal reserve",
+      "published_K_floor": "-1130271/500000",
+      "required_gain": "3/100"
+    }
+  ],
+  "scope": "pure analytic exact rational corollary, not a historical receipt replay",
+  "status": "PASS"
+}
