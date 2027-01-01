@@ -1,0 +1,5 @@
+# Original continuous auxiliary-field polarization trial: engineering INVALID in A, sealed B PASS
+
+The two-lane independently reviewed scope ended incomplete. Both fresh generic control sets passed, but the sole A target stopped before numerical gates because its strict integer-tick interval parser was used on authenticated forward-native reduced rational strings. No A target result was emitted. Independently reviewed B completed and passed; its exact raw result was frozen before any A correction design and remains blind to the correction author. No physical theorem or energy-bound registration from the incomplete original attempt.
+
+[Independent terminal custody review](INDEPENDENT-TERMINAL.md) includes the exact source/prelock/auth/resource/final hashes and representation mismatch without B numerical endpoints. Complete original evidence was frozen (archive 69,869 bytes SHA256 11e5c8ab5ada450603b764fa27fd52df7188bc1a3334c170731c86ce2c744f08); public raw evidence deferred until a separately reviewed corrected A is independently frozen, solely to preserve blinded comparison. No rerun in this reservation or scientific gate change.
