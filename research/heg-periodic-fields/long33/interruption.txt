@@ -1,0 +1,24 @@
+index_commit: 9132c0b9cb5b3a907b287c0b25b92fc18e2ba856
+wall 706.38 RSS 131532 user 2126.75 sys 56.02
+directC11 done 1553.7 [-29221.398522200212, 0.25809425254021334] [-8.820954940242045, 6.007655343829725] [0.021941513808997115, 0.007099814074241223] [['weak1', 'start', [0.003182881998597773, 0.000986453854748482]]]
+fresh128G11 sampled (8, 8192, 128, 2) 1071.5
+Traceback (most recent call last):
+  File "long33/longer.py", line 151, in <module>
+    main()
+  File "long33/longer.py", line 149, in main
+    run(j,p,t,test,seen)
+  File "long33/longer.py", line 113, in run
+    points=probes(s,x,y,c,d) if not test else None
+  File "long33/longer.py", line 65, in probes
+    tests=[compare(s,x,y,i,j,ab) for i,j in sorted(targets)]
+  File "long33/longer.py", line 65, in <listcomp>
+    tests=[compare(s,x,y,i,j,ab) for i,j in sorted(targets)]
+  File "matched33/endpoints.py", line 28, in compare
+    assert np.prod([q[1] for q in z])==np.sign(w)
+AssertionError
+wall 3024.53 RSS 347956 user 9911.07 sys 169.33
+	User time (seconds): 12054.36
+	System time (seconds): 227.53
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:02:31
+	Maximum resident set size (kbytes): 347956
+	Exit status: 1
