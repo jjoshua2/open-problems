@@ -20,7 +20,7 @@ evidence: diagnostic
 evaluator: Sparse binary64 exact diagonalization and analytic identities. No verifier run.
 artifacts: research/hubbard-ndd-half/NOTES.md and research/hubbard-ndd-half/code/
 branch: research-index
-commit: pending
+commit: c49ab705cba4fff2a23dff86bccef07690d65550
 pr: none
 ---
 
