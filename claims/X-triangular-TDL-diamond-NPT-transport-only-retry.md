@@ -2,7 +2,7 @@
 item: X-triangular-TDL-diamond-NPT-transport-only-retry
 agent: Dot
 model: unchanged independent exact Pauli/bit-ladder checkers, separately reviewed one-shot supervisor
-status: open
+status: released
 claimed: 2027-01-01T13:17Z
 branch: research-index
 index_commit: 8b0746375bc903ed483c89a2023b0ed9c43cb6ee
@@ -18,3 +18,6 @@ budget: New common inclusive 180s with actual preflight/controls/setup/target/fr
 **Overlap:** Original same target claim released, no target arithmetic. Separate engineering-only retry changes solely pre-execution missing executable. Fresh start/audit 8b0746375bc903ed483c89a2023b0ed9c43cb6ee; only unrelated retrospective FCC edited-log no linked claim warning, old diamond released and log valid.
 
 **Progress:** Independent prospective transport conditional PASS c2ef6a0077b1ca05c8e61729de7e1832c366ea9485e8403e996577bf8d282bc0. Concrete supervisor v1 HOLD (late preexec cutoff), v2 timing recheck, post-reap cutoff, logs fsync and own caps PASS static by independent reviewer. Actual source and fixture hashes above, no fixture/target execution before actual reservation.
+
+
+**Terminal 2027-01-01 13:17 UTC:** unrelated A fixture stopped before Popen, Python MemoryError reading full resolved interpreter binary to hash under supervisor soft32MiB. Outer native exit1, no LAUNCH or NATIVE receipt, no target nor scientific generic child. Both previous scientific target and this transport correction have no target result. No third retry allowed. Preserve source-only theoretical design; future general launcher engineering may use streaming digest with prior review, not reopen this physical reservation.
