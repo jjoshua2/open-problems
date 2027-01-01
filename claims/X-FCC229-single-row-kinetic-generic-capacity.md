@@ -2,7 +2,7 @@
 item: X-FCC229-single-row-kinetic-generic-capacity
 agent: Dot
 model: independent fixed-coordinate analytic compiled and NumPy finite-difference kinetic diagnostics, unrelated generic qualification only
-status: open
+status: released
 claimed: 2027-01-01T14:41Z
 branch: research-index
 index_commit: 1963f8c2dd325b3de0390ff9078db5b2ad022bb4
@@ -16,3 +16,5 @@ budget: sole generic 180s inclusive one CPU, AS1GiB RSS512MiB scratch64MiB, free
 ---
 
 Fresh actual branch and post-FCC generic closure auditababe07068d1767bc31b59e8a29e728226e0560f9a11e4703e3872d7a9758ee5 clean. Source-only owner/alias check found no competing fixed-row kinetic generic proof; existing Q15/Q25 full production untouched. Actual host NumPy2.3.5 SciPy1.17.0, system g++14.2 and exact installed ILP64 NumPy-wheel libscipy_openblas64_-fdde5778.so; read-only dynamic symbol census confirms all 5 required scipy_*_64_ symbols, AVX512BW/DQ/F/VL, free464MiB. No JAX/pytest/install, no actual compiler or generic fixture run. Source authors independently prepare wrapper and FD/reference/harness before actual source static review and root generic-only auth. User wants independent ZIP verification; this distinct generic diagnostic is a prerequisite only, not an energy measurement.
+
+**Terminal 2027-01-01 14:51 UTC: capacity NONADMISSION.** Exact native generic compile and N7 tests pass; independent FD completed 12 control cases, both N7 free/correlated two-step 21-direction stencils, three centers and 64 complete synthetic N229 calls. Worst call .749706112 s gives locked conservative forecast 3211.413152832 s >720 s; FD intentionally refuses admission (exit 1), no full crosscomparison or target release. No ZIP raw data, target actual row, Ewald, sampled energy or claim change. No replay or cap/fixture adaptation under this claim. [Frozen evidence](../research/FCC229-single-row-kinetic-generic-capacity-stop/RESULT.md), [log](../log/2027-01-01-X-FCC229-single-row-kinetic-generic-capacity-Dot.md).
