@@ -1,0 +1,34 @@
+// Exact rational endpoint + Taylor checker, standalone BigInt. All temperatures use t=1.
+const gcd=(a,b)=>b?gcd(b,a%b):a<0n?-a:a;
+const F=(a,b=1n)=>{if(b<0n){a=-a;b=-b}let g=gcd(a,b);return[a/g,b/g]};
+const add=(a,b)=>F(a[0]*b[1]+b[0]*a[1],a[1]*b[1]);
+const neg=a=>[-a[0],a[1]],sub=(a,b)=>add(a,neg(b));
+const mul=(a,b)=>F(a[0]*b[0],a[1]*b[1]),div=(a,b)=>F(a[0]*b[1],a[1]*b[0]);
+const cmp=(a,b)=>{let x=a[0]*b[1]-b[0]*a[1];return x<0n?-1:x>0n?1:0};
+const dec=s=>{let neg=s.startsWith("-");let [a,b=""]=s.replace(/^-/,"").split(".");return F(BigInt(a+b)*(neg?-1n:1n),10n**BigInt(b.length))};
+const req=(x,msg)=>{if(!x)throw Error(msg)};
+const C=(n,k)=>{let v=1n;for(let i=1n;i<=k;i++)v=v*(n-i+1n)/i;return v};
+const str=a=>a[0]+"/"+a[1];
+const fmt=(a,k,up=false)=>{let n=a[0]*10n**BigInt(k),q=n/a[1];if(up&&n%a[1]>0n)q++;if(!up&&n%a[1]<0n)q--;let neg=q<0n;let s=(neg?-q:q).toString().padStart(k+1,"0");return (neg?"-":"")+s.slice(0,-k)+"."+s.slice(-k)};
+const p4={1:dec("-3"),3:dec("-7.658781581532"),5:dec("-11.658781581532"),7:dec("-15")};
+const p6={0:dec("0"),1:dec("-3.1469"),2:dec("-6"),4:dec("-10.5"),5:dec("-12.1469"),6:dec("-13.5")};
+const U4=add(dec("-10.291988663597"),F(8n)),U6=add(dec("-8.584423625423"),dec("6.75"));
+const G4=Object.fromEntries(Object.entries(p4).map(([j,e])=>[j,sub(add(e,F(2n*BigInt(j))),U4)]));
+const G6=Object.fromEntries(Object.entries(p6).map(([j,e])=>[j,sub(add(e,F(9n*BigInt(j),4n)),U6)]));
+req(Object.values(G4).every(x=>cmp(x,dec(".633"))>0),"P4 odd gap");
+req(Object.values(G6).every(x=>cmp(x,dec(".3344"))>0),"P6 other gap");
+req(cmp(U4,dec("-2.29"))<0&&cmp(U6,dec("-1.8344"))<0,"comparison ground uppers");
+req(cmp(G4[1],G4[7])===0&&cmp(G4[3],G4[5])===0&&cmp(G6[0],G6[6])===0&&cmp(G6[1],G6[5])===0&&cmp(G6[2],G6[4])===0,"PH mirror");
+const D4=[1n,3n,5n,7n].reduce((a,n)=>a+C(8n,n),0n),D6even=[0n,2n,4n,6n].reduce((a,n)=>a+C(6n,n),0n),D6rest=2n**6n-C(6n,3n);
+req(D4===128n&&D6even===32n&&D6rest===44n,"electron dimensions");
+const low6=C(8n,6n);req(low6===28n&&C(8n,5n)===56n&&C(4n,3n)===4n,"shell counts");
+const expcheck=(x,n,cut)=>{let a=F(1n),s=a;for(let j=1n;j<=BigInt(n);j++){a=div(mul(a,x),F(j));s=add(s,a)}req(cmp(s,F(cut))>0,"Taylor lower");return {degree:n,input:str(x),partial_sum:str(s),cut:String(cut)};};
+const proofs=[expcheck(dec("31.65"),65,5n*10n**13n),expcheck(F(110n),180,10n**40n),expcheck(dec("16.72"),42,18000000n),expcheck(F(41n),85,10n**17n)];
+// high-shell multiplicity ratios <=5/2 and9/4; e^x>1+x at beta omega>=200/50.
+req(cmp(div(F(5n,2n),F(201n)),F(1n,2n))<0&&cmp(div(F(9n,4n),F(51n)),F(1n,2n))<0,"geometric ratio");
+req(cmp(mul(F(50n),dec("2.29")),F(110n))>0&&cmp(mul(F(50n),dec(".8344")),F(41n))>0,"tail exponent");
+const Q4=add(F(D4,5n*10n**13n),F(2n*4n*D4,10n**40n));
+const Q6=D=>add(F(28n*D,18000000n),F(112n*D,10n**17n));
+const Q6even=Q6(D6even),Q6rest=Q6(D6rest),P3=sub(F(1n),Q6rest);
+req(cmp(Q4,dec(".000000000003"))<0&&cmp(Q6even,dec(".00005"))<0&&cmp(P3,dec(".999931"))>0,"display claims");
+return {central_ground_uppers:[str(U4),str(U6)],gap_P4:Object.fromEntries(Object.entries(G4).map(([k,v])=>[k,str(v)])),gap_P6:Object.fromEntries(Object.entries(G6).map(([k,v])=>[k,str(v)])),dimensions:[String(D4),String(D6even),String(D6rest)],Taylor:proofs,P4_odd_cap:{fraction:str(Q4),decimal_up:fmt(Q4,35,true)},P6_even_cap:{fraction:str(Q6even),decimal_up:fmt(Q6even,25,true)},P6_not3_cap:{fraction:str(Q6rest),decimal_up:fmt(Q6rest,25,true)},P6_N3_floor:{fraction:str(P3),decimal_down:fmt(P3,25)},gates:"PASS"};

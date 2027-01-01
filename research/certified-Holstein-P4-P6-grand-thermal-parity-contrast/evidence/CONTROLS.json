@@ -1,0 +1,34 @@
+{
+  "PH_charge_mean_analytic": [
+    4,
+    3
+  ],
+  "all_full_Fock_kinetic_floor": -4,
+  "author_exact_all_fields": true,
+  "central_ground_windows": true,
+  "electronic_unwanted_dims": [
+    128,
+    32,
+    44
+  ],
+  "free_electronic_words": [
+    256,
+    64
+  ],
+  "full_oscillator_minmax_analytic": true,
+  "low_shells_and_first_high": [
+    1,
+    4,
+    28,
+    56
+  ],
+  "onsite_words_checked": [
+    256,
+    64
+  ],
+  "ratio_ceiling": [
+    "5/2",
+    "9/4"
+  ],
+  "wrong_fixed_population": true
+}
