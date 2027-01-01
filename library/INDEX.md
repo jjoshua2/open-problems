@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-167 papers and other teams' entries, 245 formulas, 190 pieces of code, 74 ideas.
+167 papers and other teams' entries, 246 formulas, 191 pieces of code, 74 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -197,6 +197,7 @@ How to add an entry: [README.md](README.md).
 | [Best single multiplier for a long-wave correction, and its shift with normalization](formulas/profile-scalar-projection.md) | ours | derived | HEG2D | V-060, F-073, E-067 |
 | [Projected d-wave pairing determinant with antiferromagnetic and stripe channels](formulas/projected-dwave-pair-determinant.md) | standard | checked | tJ | V-103 |
 | [Strength of the projected 2D field on 14 electrons in 3D](formulas/projected-field-density-power.md) | ours | derived | HEG3D | V-086 |
+| [Charge triangles away from the principal star with the old density span projected out](formulas/projected-shape-triangles.md) | ours | derived | HEG2D | Q-06 |
 | [Three-body field with its pair part projected out, and a starting coefficient that needs no fit](formulas/projected-three-body-start.md) | ours | derived | HEG2D, HEG3D | V-093, V-012, E-156, E-155, F-016, F-118 … |
 | [Propagator backflow with the stripe order in the spin plane and a reacting transverse field](formulas/propagator-backflow-in-plane-stripe.md) | ours | checked | Hubbard | Q-10, Q-11 |
 | [Propagator backflow amplitude](formulas/propagator-backflow.md) | paper | unchecked | Hubbard | Q-11 |
@@ -706,6 +707,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [NetKet: variational Monte Carlo library](code/netket.md) | sampler | NetKet collaboration | Apache-2.0 | TFIsing, Heisenberg, J1J2, Hubbard, HEG3D |
 | [neural_gpeps: neural Gaussian tensor networks for Hubbard](code/neural-gpeps.md) | wavefunction | R. Chi, A. Chen, G. K.-L. Chan | MIT | Hubbard |
 | [NousResearch/qmbl-nqs-submissions: residual network with attention](code/nousresearch-qmbl-nqs.md) | wavefunction | jquesnelle (Nous Research) | Apache-2.0 (stated in the accepted entries; the repository page could not be opened) | J1J2, Heisenberg |
+| [Fit and verify charge triangle shape amplitudes outside an existing kinetic span](code/off-star-shape-fit.md) | optimizer | Codex | Apache-2.0 | HEG2D |
 | [Choose a sampling distribution that overlaps several target states](code/overlap-guide.md) | sampler | jjoshua2 with AI agents | Apache-2.0 | HEG2D |
 | [Size-transferred 2D states with the fixed motion layer, 21 to 114 electrons](code/packaged-layer-states-2d.md) | wavefunction | ChatGPT Codex layer, packaged by Grok Bot and Muse Spark | Apache-2.0 | HEG2D |
 | [Two-bank bridge between trial states](code/paired-bridge-estimators.md) | analysis | ChatGPT Codex | Apache-2.0 | HEG2D, HEG3D |
