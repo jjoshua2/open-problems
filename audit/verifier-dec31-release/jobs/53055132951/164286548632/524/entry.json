@@ -1,0 +1,75 @@
+{
+ "instance_id": "J1J2/square_100_O_0.5",
+ "verifier": "research 2.10.0 (based on QMBL v1.14.3)",
+ "measurements": [
+  {
+   "instance_id": "J1J2/square_100_O_0.5",
+   "hamiltonian_sha256": "624566337beaf5dfe6def94b5277ca27c137c89256a1019b8e2e832ff354b059",
+   "seed": 20270524,
+   "energy_per_site": -0.48624789385053563,
+   "sigma_per_site": 0.0,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 512,
+   "wall_s": 719.0994359310002,
+   "state_hash": "493ad9ccbf611e692d8952aab9c3844cf95a17c53fc0f55350023a36b3d6376b",
+   "variant": null,
+   "verifier": "research 2.10.0 (based on QMBL v1.14.3)"
+  },
+  {
+   "instance_id": "J1J2/square_100_O_0.5",
+   "hamiltonian_sha256": "624566337beaf5dfe6def94b5277ca27c137c89256a1019b8e2e832ff354b059",
+   "seed": 20280524,
+   "energy_per_site": -0.48624789385053563,
+   "sigma_per_site": 0.0,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 512,
+   "wall_s": 724.132370063,
+   "state_hash": "493ad9ccbf611e692d8952aab9c3844cf95a17c53fc0f55350023a36b3d6376b",
+   "variant": null,
+   "verifier": "research 2.10.0 (based on QMBL v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "first"
+ ],
+ "second_sampler": false,
+ "evidence": "research only",
+ "research": {
+  "instance_sha256": "95200d29a86b6478a79fd618150acac95339b527cc94fc882921156707bdb249",
+  "verifier_sha256": "297b9bf78fdc139ad5cb40b0227d54ef021bf3764dece1c1c171022a3b745797",
+  "verifier_commit": "eb8bc27f34ef458c479f827a213d467dfac4f747",
+  "dependencies": {
+   "python": "3.13.18",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "netket": "3.23.0",
+   "jax": "0.8.3",
+   "jaxlib": "0.8.3",
+   "flax": "0.12.6",
+   "h5py": "3.16.0"
+  },
+  "plain": false,
+  "checkpoint_sha256": "493ad9ccbf611e692d8952aab9c3844cf95a17c53fc0f55350023a36b3d6376b"
+ },
+ "problems": [],
+ "verified": true,
+ "claim_ready": true,
+ "new_record": true,
+ "unreliable_sigma_seeds": [],
+ "agreement_sigmas": 0.0,
+ "energy_per_site": -0.48624789385053563,
+ "sigma_per_site": 0.0,
+ "energy_total": -194.49915754021424,
+ "sigma_total": 0.0,
+ "target": {
+  "energy_per_site": -0.4861,
+  "sigma_per_site": null,
+  "method": "VMC",
+  "reference": "First- and quasi-second-order optimization algorithms in variational Monte Carlo, Physical Review Research, arXiv:2502.19576"
+ },
+ "gap": -0.0003042457324329397,
+ "below_estimates": []
+}

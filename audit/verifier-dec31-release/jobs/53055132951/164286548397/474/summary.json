@@ -1,0 +1,37 @@
+{
+  "mode": "research",
+  "passed": true,
+  "problems": [],
+  "energy_per_site": -0.5653534216634398,
+  "sigma_per_site": 0.0,
+  "agreement_sigmas": 0.0,
+  "warnings": [
+    [],
+    []
+  ],
+  "speedups": [
+    {
+      "variance_operator": {
+        "used": true,
+        "channels": "586 of 1225 channels"
+      }
+    },
+    {
+      "variance_operator": {
+        "used": true,
+        "channels": "586 of 1225 channels"
+      }
+    }
+  ],
+  "unreliable_sigma_seeds": [],
+  "burn_cap_seeds": [],
+  "skipped_kernel_check_seeds": [],
+  "sampling_cross_check_draws": [
+    512,
+    512
+  ],
+  "nonfinite_fields_by_sampler": [
+    {},
+    {}
+  ]
+}

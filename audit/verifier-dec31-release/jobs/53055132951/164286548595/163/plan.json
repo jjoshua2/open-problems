@@ -1,0 +1,33 @@
+{
+  "seeds": [
+    20270163,
+    20280163
+  ],
+  "instance_id": "TFIsing/square_121_O_2.9",
+  "inputs": [
+    "--mps",
+    "state.h5"
+  ],
+  "provenance": {
+    "instance_sha256": "42a718f9ed831fe78d1cbb341a3d3422eda4a5a8a968d7bd9fca3d62e0cf81ca",
+    "verifier_sha256": "297b9bf78fdc139ad5cb40b0227d54ef021bf3764dece1c1c171022a3b745797",
+    "verifier_commit": "eb8bc27f34ef458c479f827a213d467dfac4f747",
+    "dependencies": {
+      "python": "3.13.18",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "netket": "3.23.0",
+      "jax": "0.8.3",
+      "jaxlib": "0.8.3",
+      "flax": "0.12.6",
+      "h5py": "3.16.0"
+    },
+    "plain": false,
+    "checkpoint_sha256": "b100964f69e9c4cd93af1e28c12ee160cd2e029756af68e3d5351f9396924c30"
+  },
+  "instance_file": "instance.json",
+  "reference_file": null,
+  "reference_sha256": null,
+  "mode": "research",
+  "max_hours": 4
+}

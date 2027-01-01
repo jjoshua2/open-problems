@@ -1,0 +1,75 @@
+{
+ "instance_id": "J1J2/square_100_O_0.8",
+ "verifier": "research 2.10.0 (based on QMBL v1.14.3)",
+ "measurements": [
+  {
+   "instance_id": "J1J2/square_100_O_0.8",
+   "hamiltonian_sha256": "6b46850a8f1e3bede2e350416f6f59090e526ff8dada86bf8ca75f55eeefd01b",
+   "seed": 20270290,
+   "energy_per_site": -0.517938241496744,
+   "sigma_per_site": 0.0,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 512,
+   "wall_s": 488.42069867600014,
+   "state_hash": "3f2c420869210f23c1d1cb53f50b449f2d7f33a813d758587c3d62c53bd422f8",
+   "variant": null,
+   "verifier": "research 2.10.0 (based on QMBL v1.14.3)"
+  },
+  {
+   "instance_id": "J1J2/square_100_O_0.8",
+   "hamiltonian_sha256": "6b46850a8f1e3bede2e350416f6f59090e526ff8dada86bf8ca75f55eeefd01b",
+   "seed": 20280290,
+   "energy_per_site": -0.517938241496744,
+   "sigma_per_site": 0.0,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 512,
+   "wall_s": 490.408750477,
+   "state_hash": "3f2c420869210f23c1d1cb53f50b449f2d7f33a813d758587c3d62c53bd422f8",
+   "variant": null,
+   "verifier": "research 2.10.0 (based on QMBL v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "first"
+ ],
+ "second_sampler": false,
+ "evidence": "research only",
+ "research": {
+  "instance_sha256": "3085c3428679ebb51ef77c7b2a8f2313268d1edaae7623f07e0975554db0571e",
+  "verifier_sha256": "297b9bf78fdc139ad5cb40b0227d54ef021bf3764dece1c1c171022a3b745797",
+  "verifier_commit": "eb8bc27f34ef458c479f827a213d467dfac4f747",
+  "dependencies": {
+   "python": "3.13.18",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "netket": "3.23.0",
+   "jax": "0.8.3",
+   "jaxlib": "0.8.3",
+   "flax": "0.12.6",
+   "h5py": "3.16.0"
+  },
+  "plain": false,
+  "checkpoint_sha256": "3f2c420869210f23c1d1cb53f50b449f2d7f33a813d758587c3d62c53bd422f8"
+ },
+ "problems": [],
+ "verified": true,
+ "claim_ready": true,
+ "new_record": true,
+ "unreliable_sigma_seeds": [],
+ "agreement_sigmas": 0.0,
+ "energy_per_site": -0.517938241496744,
+ "sigma_per_site": 0.0,
+ "energy_total": -207.17529659869757,
+ "sigma_total": 0.0,
+ "target": {
+  "energy_per_site": -0.5171461910325,
+  "sigma_per_site": null,
+  "method": "DMRG",
+  "reference": "Marvin He, https://github.com/Marvin-He/qmbl-mps @ 76d085d, QMBL: Open Problems entry 2026-12-14_marvin-he_tenpy-dmrg (unpublished, https://github.com/quantum-many-body-leaderboard/open-problems/pull/12)"
+ },
+ "gap": -0.0015315794217928085,
+ "below_estimates": []
+}

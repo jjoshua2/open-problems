@@ -1,0 +1,17 @@
+{
+  "mode": "research",
+  "passed": false,
+  "failed_stage": "first",
+  "returncode": 0,
+  "problems": [
+    "incomplete or unqualified score",
+    "first: full budget not established",
+    "first: missing or inconsistent MPS QR gauge or sampling cross-check"
+  ],
+  "log": "first.log",
+  "second_skipped": true,
+  "score": "first.json",
+  "failed_checks": [],
+  "stop": null,
+  "n_samples": null
+}

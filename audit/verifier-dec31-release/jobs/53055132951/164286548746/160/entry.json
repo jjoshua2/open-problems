@@ -1,0 +1,75 @@
+{
+ "instance_id": "TFIsing/square_64_O_3",
+ "verifier": "research 2.10.0 (based on QMBL v1.14.3)",
+ "measurements": [
+  {
+   "instance_id": "TFIsing/square_64_O_3",
+   "hamiltonian_sha256": "544429aa6cf57f8f007b9c3e93b430ad7f618cd14914322923be38c077abde8b",
+   "seed": 20270160,
+   "energy_per_site": -3.1641989839267133,
+   "sigma_per_site": 0.0,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 512,
+   "wall_s": 13.858614488,
+   "state_hash": "bb7ea52643e54094b9c1da0c751353fa5cb523587014df38cde454e40ca020a7",
+   "variant": null,
+   "verifier": "research 2.10.0 (based on QMBL v1.14.3)"
+  },
+  {
+   "instance_id": "TFIsing/square_64_O_3",
+   "hamiltonian_sha256": "544429aa6cf57f8f007b9c3e93b430ad7f618cd14914322923be38c077abde8b",
+   "seed": 20280160,
+   "energy_per_site": -3.1641989839267133,
+   "sigma_per_site": 0.0,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 512,
+   "wall_s": 13.87582916000001,
+   "state_hash": "bb7ea52643e54094b9c1da0c751353fa5cb523587014df38cde454e40ca020a7",
+   "variant": null,
+   "verifier": "research 2.10.0 (based on QMBL v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "first"
+ ],
+ "second_sampler": false,
+ "evidence": "research only",
+ "research": {
+  "instance_sha256": "c05731cb03d2e4545efe4924ca88c7e03250005cbf63100300f64658fc52c468",
+  "verifier_sha256": "297b9bf78fdc139ad5cb40b0227d54ef021bf3764dece1c1c171022a3b745797",
+  "verifier_commit": "eb8bc27f34ef458c479f827a213d467dfac4f747",
+  "dependencies": {
+   "python": "3.13.18",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "netket": "3.23.0",
+   "jax": "0.8.3",
+   "jaxlib": "0.8.3",
+   "flax": "0.12.6",
+   "h5py": "3.16.0"
+  },
+  "plain": false,
+  "checkpoint_sha256": "bb7ea52643e54094b9c1da0c751353fa5cb523587014df38cde454e40ca020a7"
+ },
+ "problems": [],
+ "verified": true,
+ "claim_ready": true,
+ "new_record": true,
+ "unreliable_sigma_seeds": [],
+ "agreement_sigmas": 0.0,
+ "energy_per_site": -3.1641989839267133,
+ "sigma_per_site": 0.0,
+ "energy_total": -202.50873497130965,
+ "sigma_total": 0.0,
+ "target": {
+  "energy_per_site": -3.1641828125,
+  "sigma_per_site": null,
+  "method": "DMRG",
+  "reference": "H. L. Dao, Two-dimensional Hyperbolic RNN Neural Quantum State, arXiv:2606.25600 (v1, 2026-06-24; v2, 2026-10-10)"
+ },
+ "gap": -5.110775094726005e-06,
+ "below_estimates": []
+}

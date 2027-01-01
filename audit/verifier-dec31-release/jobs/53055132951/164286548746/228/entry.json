@@ -1,0 +1,75 @@
+{
+ "instance_id": "J1J2/square_64_O_0.8",
+ "verifier": "research 2.10.0 (based on QMBL v1.14.3)",
+ "measurements": [
+  {
+   "instance_id": "J1J2/square_64_O_0.8",
+   "hamiltonian_sha256": "15f8245e15c2ab23341ebfd37c54d480f6491cb56a6a0d5aac8bdc4bee4bdb49",
+   "seed": 20270228,
+   "energy_per_site": -0.5054614098602709,
+   "sigma_per_site": 0.0,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 512,
+   "wall_s": 320.60178690199996,
+   "state_hash": "bdf292c1ecd2eff61722c4473ec4f06c8924ac8ce3aa6db6bcd5099ed83f5c41",
+   "variant": null,
+   "verifier": "research 2.10.0 (based on QMBL v1.14.3)"
+  },
+  {
+   "instance_id": "J1J2/square_64_O_0.8",
+   "hamiltonian_sha256": "15f8245e15c2ab23341ebfd37c54d480f6491cb56a6a0d5aac8bdc4bee4bdb49",
+   "seed": 20280228,
+   "energy_per_site": -0.5054614098602709,
+   "sigma_per_site": 0.0,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 512,
+   "wall_s": 318.40588884199997,
+   "state_hash": "bdf292c1ecd2eff61722c4473ec4f06c8924ac8ce3aa6db6bcd5099ed83f5c41",
+   "variant": null,
+   "verifier": "research 2.10.0 (based on QMBL v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "first"
+ ],
+ "second_sampler": false,
+ "evidence": "research only",
+ "research": {
+  "instance_sha256": "e454b9bff26ecf9218cdba6eae34de3e84b8094c1ce07ff46d375d8efa66e083",
+  "verifier_sha256": "297b9bf78fdc139ad5cb40b0227d54ef021bf3764dece1c1c171022a3b745797",
+  "verifier_commit": "eb8bc27f34ef458c479f827a213d467dfac4f747",
+  "dependencies": {
+   "python": "3.13.18",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "netket": "3.23.0",
+   "jax": "0.8.3",
+   "jaxlib": "0.8.3",
+   "flax": "0.12.6",
+   "h5py": "3.16.0"
+  },
+  "plain": false,
+  "checkpoint_sha256": "bdf292c1ecd2eff61722c4473ec4f06c8924ac8ce3aa6db6bcd5099ed83f5c41"
+ },
+ "problems": [],
+ "verified": true,
+ "claim_ready": true,
+ "new_record": true,
+ "unreliable_sigma_seeds": [],
+ "agreement_sigmas": 0.0,
+ "energy_per_site": -0.5054614098602709,
+ "sigma_per_site": 0.0,
+ "energy_total": -129.39812092422935,
+ "sigma_total": 0.0,
+ "target": {
+  "energy_per_site": -0.5048166836015625,
+  "sigma_per_site": null,
+  "method": "DMRG",
+  "reference": "yiannosste, https://github.com/Yiannosste/qmbl-agent @ f25de08, QMBL: Open Problems entry 2026-12-14_yiannosste_dmrg (unpublished, https://github.com/quantum-many-body-leaderboard/open-problems/pull/14)"
+ },
+ "gap": -0.001277149269530158,
+ "below_estimates": []
+}

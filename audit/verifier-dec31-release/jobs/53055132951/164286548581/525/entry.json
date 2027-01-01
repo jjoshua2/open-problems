@@ -1,0 +1,75 @@
+{
+ "instance_id": "J1J2/square_100_O_0.4",
+ "verifier": "research 2.10.0 (based on QMBL v1.14.3)",
+ "measurements": [
+  {
+   "instance_id": "J1J2/square_100_O_0.4",
+   "hamiltonian_sha256": "a15db64f8928f67f147b1a12b6d8ac8b2a490a6b18e812b59a6631ece980175b",
+   "seed": 20270525,
+   "energy_per_site": -0.509504995425797,
+   "sigma_per_site": 0.0,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 512,
+   "wall_s": 535.3562071219999,
+   "state_hash": "494f7341142b1f865b68edbcc371d568b64bbb496c702d237701cbe6215b6db2",
+   "variant": null,
+   "verifier": "research 2.10.0 (based on QMBL v1.14.3)"
+  },
+  {
+   "instance_id": "J1J2/square_100_O_0.4",
+   "hamiltonian_sha256": "a15db64f8928f67f147b1a12b6d8ac8b2a490a6b18e812b59a6631ece980175b",
+   "seed": 20280525,
+   "energy_per_site": -0.509504995425797,
+   "sigma_per_site": 0.0,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 512,
+   "wall_s": 533.7940469750001,
+   "state_hash": "494f7341142b1f865b68edbcc371d568b64bbb496c702d237701cbe6215b6db2",
+   "variant": null,
+   "verifier": "research 2.10.0 (based on QMBL v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "first"
+ ],
+ "second_sampler": false,
+ "evidence": "research only",
+ "research": {
+  "instance_sha256": "07bb1ae40a15a040abb9c252a8ddac9c7a2c5c92aaf6e8a7734624ee1df74b8d",
+  "verifier_sha256": "297b9bf78fdc139ad5cb40b0227d54ef021bf3764dece1c1c171022a3b745797",
+  "verifier_commit": "eb8bc27f34ef458c479f827a213d467dfac4f747",
+  "dependencies": {
+   "python": "3.13.18",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "netket": "3.23.0",
+   "jax": "0.8.3",
+   "jaxlib": "0.8.3",
+   "flax": "0.12.6",
+   "h5py": "3.16.0"
+  },
+  "plain": false,
+  "checkpoint_sha256": "494f7341142b1f865b68edbcc371d568b64bbb496c702d237701cbe6215b6db2"
+ },
+ "problems": [],
+ "verified": true,
+ "claim_ready": true,
+ "new_record": true,
+ "unreliable_sigma_seeds": [],
+ "agreement_sigmas": 0.0,
+ "energy_per_site": -0.509504995425797,
+ "sigma_per_site": 0.0,
+ "energy_total": -203.8019981703188,
+ "sigma_total": 0.0,
+ "target": {
+  "energy_per_site": -0.5093175,
+  "sigma_per_site": 1.7500000000000002e-05,
+  "method": "VMC",
+  "reference": "Chen, Newhouse, Chen, Luo & Solja\u010di\u0107, ANTN: Bridging Autoregressive Neural Networks and Tensor Networks for Quantum Many-Body Simulation, Adv. Neural Inf. Process. Syst. 36 (NeurIPS 2023), 450-476, doi:10.52202/075280-0022, arXiv:2304.01996"
+ },
+ "gap": -0.00036813073534090377,
+ "below_estimates": []
+}

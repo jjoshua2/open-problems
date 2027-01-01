@@ -16,3 +16,5 @@ budget: Local component tests plus a single hosted attempt capped at 180 minutes
 ---
 
 The completed metadata and solver claims cover other work. Only this diagnostic recovery reuses the frozen state from batch 0, after the memory estimator skipped the first sampling check. Preserve the [original run](https://github.com/jjoshua2/verifier/actions/runs/53055132951/job/164286548746). No refitting, competing measurements, pin changes or submissions.
+
+**2027-01-01 UTC.** [Candidate a4af5b9](https://github.com/jjoshua2/verifier/pull/65) passed 110 local checks, one opt-in Hubbard test skipped. Real and complex comparison controls preserved the measured statistics with 512 draws. The standalone [attempt 53061658974](https://github.com/jjoshua2/verifier/actions/runs/53061658974) uses [a1b6772e](https://github.com/jjoshua2/verifier/commit/a1b6772e3de020f549a8d56dc3c957336804bb4c), the same runtime plus workflow and inputs. Do not launch another. Archive the return separately beside the [original incomplete check](../audit/verifier-dec31-release/jobs/53055132951/164286548746/523/summary.json).

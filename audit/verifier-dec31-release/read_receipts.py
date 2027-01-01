@@ -31,6 +31,11 @@ RUNS = {
     "flags": ("50ee1029e4e97caefa72a4374622e18d5e417d93", FINAL, 20310000, 2.65),
     "control": ("18af0d5021300c54513496ca61153089d1d2abf0", FINAL, 20290000, 2.65),
 }
+# Only this separate runtime can supply the memory-limited #523 recovery.
+# The old failed attempt continues to use the original MPO pin.
+RECOVERY_523 = ("a1b6772e3de020f549a8d56dc3c957336804bb4c",
+                "e6ebdf7aa2ea17abe4a3de4c26d0f1cb205e2717138ba6520cb4fdbce67f084c")
+
 MEASUREMENTS = ("instance_id", "hamiltonian_sha256", "seed", "energy_per_site", "sigma_per_site",
                 "status", "qualified", "n_samples", "wall_s", "state_hash", "variant", "verifier")
 
@@ -126,6 +131,9 @@ def validate(pr, group):
         return "partial", "missing plan"
     plan = group["plan"]
     meta = plan["provenance"]
+    recovered = pr == 523 and meta.get("verifier_commit") == RECOVERY_523[0]
+    if recovered:
+        commit, digest = RECOVERY_523
     check(plan["instance_id"] == inst and plan["mode"] == "research" and plan["seeds"] == seeds
           and plan["max_hours"] == hours and meta["verifier_commit"] == commit
           and meta["verifier_sha256"] == digest and meta["instance_sha256"] == pin["instance_sha256"]
@@ -180,6 +188,11 @@ def validate(pr, group):
               and c["hamiltonian_sha256"] == pin["hamiltonian_sha256"]
               and c["verifier"] == entry["verifier"], "unqualified or mismatched " + label)
         if mps:
+            if recovered:
+                mem = c["cost"]["spin_sampling"]
+                check(0 < mem["gb"] <= mem["limit_gb"] <= 8
+                      and type(mem["max_rows"]) is int and mem["max_rows"] >= 512,
+                      "wrong #523 memory controls")
             sampling = c["sampling"]
             passed = {g["name"] for g in c["gates"] if g["status"] == "pass"}
             check({"gauge", "sampling"} <= passed and c["deterministic"] is True

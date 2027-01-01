@@ -1,0 +1,75 @@
+{
+ "instance_id": "TFIsing/square_121_O_3.1",
+ "verifier": "research 2.10.0 (based on QMBL v1.14.3)",
+ "measurements": [
+  {
+   "instance_id": "TFIsing/square_121_O_3.1",
+   "hamiltonian_sha256": "fa9836cb2fbddc720df60b26233524b2e1a5a71cd7c107519d15fe0b39c34c74",
+   "seed": 20270230,
+   "energy_per_site": -3.264574244743104,
+   "sigma_per_site": 0.0,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 512,
+   "wall_s": 238.54181417499998,
+   "state_hash": "8733e57db9247ed2a1a8391d0bfcda8e158adabb8cfb848e97a674bec4183183",
+   "variant": null,
+   "verifier": "research 2.10.0 (based on QMBL v1.14.3)"
+  },
+  {
+   "instance_id": "TFIsing/square_121_O_3.1",
+   "hamiltonian_sha256": "fa9836cb2fbddc720df60b26233524b2e1a5a71cd7c107519d15fe0b39c34c74",
+   "seed": 20280230,
+   "energy_per_site": -3.264574244743104,
+   "sigma_per_site": 0.0,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 512,
+   "wall_s": 236.02961631500006,
+   "state_hash": "8733e57db9247ed2a1a8391d0bfcda8e158adabb8cfb848e97a674bec4183183",
+   "variant": null,
+   "verifier": "research 2.10.0 (based on QMBL v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "first"
+ ],
+ "second_sampler": false,
+ "evidence": "research only",
+ "research": {
+  "instance_sha256": "312471cf1ab64f857aa31b814a5f10509fbec911777277d24030f5dbc4d5a3d9",
+  "verifier_sha256": "297b9bf78fdc139ad5cb40b0227d54ef021bf3764dece1c1c171022a3b745797",
+  "verifier_commit": "eb8bc27f34ef458c479f827a213d467dfac4f747",
+  "dependencies": {
+   "python": "3.13.18",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "netket": "3.23.0",
+   "jax": "0.8.3",
+   "jaxlib": "0.8.3",
+   "flax": "0.12.6",
+   "h5py": "3.16.0"
+  },
+  "plain": false,
+  "checkpoint_sha256": "8733e57db9247ed2a1a8391d0bfcda8e158adabb8cfb848e97a674bec4183183"
+ },
+ "problems": [],
+ "verified": true,
+ "claim_ready": true,
+ "new_record": true,
+ "unreliable_sigma_seeds": [],
+ "agreement_sigmas": 0.0,
+ "energy_per_site": -3.264574244743104,
+ "sigma_per_site": 0.0,
+ "energy_total": -395.0134836139156,
+ "sigma_total": 0.0,
+ "target": {
+  "energy_per_site": -3.26457,
+  "sigma_per_site": null,
+  "method": "full update",
+  "reference": "Lubasch, Cirac & Ba\u00f1uls, Algorithms for finite projected entangled pair states, Phys. Rev. B 90, 064425 (2014), doi:10.1103/PhysRevB.90.064425, arXiv:1405.3259"
+ },
+ "gap": -1.3002456997768081e-06,
+ "below_estimates": []
+}

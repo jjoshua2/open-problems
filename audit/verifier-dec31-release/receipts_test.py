@@ -56,5 +56,30 @@ class ReceiptTest(unittest.TestCase):
                 reader.validate(229, g)
 
 
+class SampledControlTest(unittest.TestCase):
+    def test_polarized_control(self):
+        root = reader.HERE / "jobs/53058272054/164296701242/16"
+        group = {p.stem: json.loads(p.read_text()) for p in root.glob("*.json")}
+        self.assertEqual(reader.validate(16, group)[0], "verified")
+        for key, changes in [
+            ("first", dict(variant="second")), ("second", dict(stop="time_cap")),
+            ("plan", dict(seeds=[20290016, 20290016])), ("summary", dict(warnings=[[], []])),
+            ("first", dict(parameter_hash="0" * 64)), ("second", dict(n_samples=32768)),
+            ("entry", dict(energy_per_site=-1)), ("entry", dict(verified=False)),
+        ]:
+            bad = copy.deepcopy(group)
+            bad[key].update(changes)
+            with self.assertRaises(ValueError, msg=(key, changes)):
+                reader.validate(16, bad)
+
+    def test_incomplete_mpo_and_recovery_commit_are_distinct(self):
+        root = reader.HERE / "jobs/53055132951/164286548746/523"
+        group = {p.stem: json.loads(p.read_text()) for p in root.glob("*.json")}
+        self.assertEqual(reader.validate(523, group)[0], "failed")
+        group["plan"]["provenance"]["verifier_commit"] = reader.RECOVERY_523[0]
+        with self.assertRaises(ValueError):
+            reader.validate(523, group)
+
+
 if __name__ == "__main__":
     unittest.main()
