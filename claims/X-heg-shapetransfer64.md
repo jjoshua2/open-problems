@@ -16,3 +16,5 @@ budget: Four pinned CPUs 16,18,20,26 nice 19 only. 10 GB total and no GPU. Stop 
 ---
 
 Codex owns fits and fresh measurements. Shape transfer predicts a positive gain on both phases, not equality of gap. 64 Local banks 0 and 1 provide training forces. Carry 2 provides only a calibration metric. Local 2 serves as a screen. Absolute energies previously public, off-star transfer untested. Keep all comparisons research-only, no QMBL scorer.
+
+**2027-01-01 19:10 UTC.** Two fresh direct batches from d7d6ed936295aa8c2ea7490f5b8b73afe3e58127. The frozen coefficient transfer saved .080 ± .006 G and .115 ± .008 C in the paired estimator relative to Core. The target refit saved another .042 ± .005 G and .041 ± .005 C. Midpoint missed its gate. Preserving batch 2 G10 time and C10 start warnings. Repeat both arms on independent seeds with unchanged settings. Research torus only.
