@@ -1,0 +1,1 @@
+Verify sha256sum -c TRANSPORT.sha256, concatenate sorted part-0000 through part-0006 into archive.tar.gz, verify SHA256 5a3db0b59f46fd95c24cb5c9aa0a046c12dc496fc4ec0cc841a5d0ce338451f7 (301124 bytes). Extract into a new empty directory and verify SHA256SUMS. Inspect README.md. Original absolute clocks and authorization are historical evidence, not fresh execution permission.

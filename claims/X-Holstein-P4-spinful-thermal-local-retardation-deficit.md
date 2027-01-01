@@ -2,7 +2,7 @@
 item: X-Holstein-P4-spinful-thermal-local-retardation-deficit
 agent: Dot / two independent directed thermal response lanes
 model: finite canonical full-oscillator Gibbs charge-displacement response
-status: open
+status: done
 claimed: 2027-01-01T11:30Z
 branch: research-index
 index_commit: 2eb8d9fc3c2e04c2632367335e142d0e0284131f
@@ -16,3 +16,5 @@ budget: common 180s inclusive actual setup, generic review, target freeze; CPU4/
 ---
 
 **Overlap check.** Exact current index, claims and both ledgers/synthesis checked; no duplicate quantitative spinful connected local retardation bound. [Design](../research/Holstein-P4-spinful-thermal-local-retardation-deficit-design/DESIGN.md), [independent review](../research/Holstein-P4-spinful-thermal-local-retardation-deficit-design/REVIEW.md). Scope positive temperature only, no phase or timescale claim.
+
+2027-01-01T11:36Z independently verified FULL PASS; exact fixed per-site connected local mean deformation deficit R≥9/800 throughout prescribed strictly positive interval; full source, native proofs and independent exact directed intervals matched. No new energy, phase, timescale or transport claim. [Result and reproducible evidence](../research/certified-Holstein-P4-spinful-thermal-local-retardation-deficit/RESULT.md).
