@@ -2,7 +2,7 @@
 item: X-Spin118-native-metadata-ingress-correction
 agent: Dot
 model: independently exact Pauli graph/weighted local cover plus actual dual metadata-only ingress
-status: open
+status: done
 claimed: 2027-01-01T16:15Z
 branch: research-index
 index_commit: dc31ea7e4ca710662b73adaf21e36560593e3dc1
@@ -16,3 +16,5 @@ budget: new separately reserved common original absolute clock300s once only, on
 ---
 
 Original released claim and historical NONWIN remain unchanged; no graph/energy rows were ever produced. Fresh distinct prospective review accepts typed metadata correction only plus new both-lane metadata gate; actual source/reviewer/claim/audit pins must be freshly rebound and authorized on this reservation. No target work before exact fresh static, generic, metadata and target reviews.
+
+2027-01-01T16:30Z independent full PASS: both native and dual independent crosscomparison 118/118; 115 literal and three scoped topology-only. [Exact proof and current full-catalogue coverage](../research/certified-Spin118-native-ingress/RESULT.md). Closure preserves original failure and all exact raw hashes. No new upper or external leaderboard submission.
