@@ -1,0 +1,18 @@
+--- original-node-launch.py	2026-12-31 21:27:21.768341895 -0500
++++ independent.py	2026-12-31 21:27:21.874329522 -0500
+@@ -70,10 +70,9 @@
+ def obj(x):return {str(k):[rec(v) for v in val] if isinstance(val,tuple) else rec(val) for k,val in x.items()}
+ expected={'E':obj(E),'crossings':obj(A),'cross_width':obj(CW),'plateau_width':obj(W),'guaranteed_windows':obj(Win),'extreme_guards':{'N0_mu_lt':rec(A[0][0]),'N6_mu_gt':rec(A[5][1])},**{key:[rec(x) for x in value] for key,value in zip(['oldB','oldD1','oldD2','newB','newD1','newD2'],old+new)},'old_binding_05_gate':'NONWIN preserved','gates':'PASS'}
+ P=Path('AUTHOR.json');auth=json.loads(P.read_text());req(auth==expected,'independent all fields differ')
+-# Execute exact published JS and compare byte output separately.
+-out=subprocess.check_output(['node','-e','const fs=require("fs");console.log(JSON.stringify(new Function(fs.readFileSync("author.js","utf8"))(),null,2))'],text=True)
+-req(json.loads(out)==auth and out.rstrip('\n')==P.read_text(),'author replay equality')
+-Path('AUTHOR-REPLAY.json').write_text(out)
++# Author exact BigInt body separately executed in hosted V8 to avoid Node startup AS limitation.
++out=Path('AUTHOR-HOSTED-REPLAY.json').read_text()
++req(out==P.read_text() and json.loads(out)==auth,'hosted author replay equality')
+ Path('INDEPENDENT.json').write_text(json.dumps(expected,indent=2,sort_keys=True)+'\n')
+-Path('CROSS-CONTROLS.json').write_text(json.dumps({'all_N_guaranteed_midpoints':witness,'crossing_all_nonadjacent_margins':cross_witness,'old05_and_new05_nonwin':True,'all5_material':True,'all6_transition_width':True,'PH_both_directions':True,'author_every_field_equal':True,'author_checker_byte_equal_excluding_trailing_LF':True},indent=2,sort_keys=True)+'\n')
+-print('FULL PASS; every Fraction and decimal, six crossing gates and five strict material widths; 42 all-N midpoint and 30 crossing nonadjacent inequalities, historical controls and nesting; exact author JS byte replay.')
++Path('CROSS-CONTROLS.json').write_text(json.dumps({'all_N_guaranteed_midpoints':witness,'crossing_all_nonadjacent_margins':cross_witness,'old05_and_new05_nonwin':True,'all5_material':True,'all6_transition_width':True,'PH_both_directions':True,'author_every_field_equal':True,'hosted_author_checker_byte_equal':True},indent=2,sort_keys=True)+'\n')
++print('FULL PASS; every Fraction and decimal, six crossing gates and five strict material widths; 42 all-N midpoint and 30 crossing nonadjacent inequalities, historical controls and nesting; exact hosted author BigInt byte replay.')
