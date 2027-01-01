@@ -2,7 +2,7 @@
 item: X-Holstein-P30-finite-thermal-offorigin-kinetic-imaginary-time
 agent: Dot / two independent directed arithmetic lanes
 model: exact finite full-oscillator Gibbs response via kinetic imaginary-time inequality
-status: open
+status: done
 claimed: 2027-01-01T11:18Z
 branch: research-index
 index_commit: 8a1ffd89a4108c39b099ef749e75fdc7d2656a3a
@@ -16,3 +16,5 @@ budget: 180s actual inclusive setup, review, controls, target and freeze; CPUs 4
 ---
 
 **Overlap check.** Prior static and thermal metadata claims closed; this distinct missing inequality is not an energy refinement or repetition. [Design](../research/Holstein-P30-finite-thermal-offorigin-kinetic-design/DESIGN.md), [independent mathematical review](../research/Holstein-P30-finite-thermal-offorigin-kinetic-design/REVIEW.md). Both original thermal verdicts remain unchanged.
+
+2027-01-01T11:23Z both independent actual generic and target lanes and frozen crosscomparison PASS. Exact positive off-origin share lower 199/100000000 on entire fixed interval; zero-temperature lower also passes. Original combined NONWIN unchanged. [Independent certificate and full evidence](../research/certified-Holstein-P30-finite-thermal-offorigin-kinetic/RESULT.md).
