@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-168 papers and other teams' entries, 248 formulas, 192 pieces of code, 74 ideas.
+168 papers and other teams' entries, 249 formulas, 193 pieces of code, 74 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -214,6 +214,7 @@ How to add an entry: [README.md](README.md).
 | [Saturating pair-Jastrow cusp forms (erf vs exponential vs polynomial cutoff)](formulas/saturating-cusp-jastrow-forms.md) | ours | derived | HEG2D, HEG3D | O-29, F-064, F-068 |
 | [Fitted spin dependence of the amplitude cost at 50 electrons](formulas/saturating-spin-response.md) | ours | checked | HEG2D | E-088, F-094, F-077, F-076, F-093 |
 | [Frozen scaled-coordinate transfer across rs, and translation-gain scaling](formulas/scaled-coordinate-rs-transfer.md) | ours | mismatch | HEG3D, HEG2D | N-01 |
+| [Transport three-mode charge kernels by radial labels and recalibrate on the target](formulas/shape-field-transport.md) | ours | derived | HEG2D | Q-06 |
 | [Shell count to hold a fixed physical wavenumber band as N grows (2D)](formulas/shell-count-scaling.md) | ours | derived | HEG2D | O-25, F-030, F-075, V-020, E-027 |
 | [Remove the inverse pole of a two-row Slater correction](formulas/shifted-slater-compound.md) | ours | derived | HEG2D |  |
 | [Signed kinetic control for a moved determinant and a smooth scalar correction](formulas/signed-cross-kinetic-control.md) | ours | derived | HEG3D |  |
@@ -643,6 +644,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Density change on signed translated electron-gas paths](code/density-translation-replay.md) | analysis | Codex | Apache-2.0 | HEG2D |
 | [Independent sampling of a shared angular wavefunction](code/direct-shared-angular.md) | sampler | Codex | Apache-2.0 | HEG2D |
 | [Direct and gradient-guide tests of the two-range angular states](code/direct-two-range-sampler.md) | sampler | Codex | Apache-2.0 | HEG2D |
+| [Evaluate density products and their directional derivative without a full gradient tensor](code/direction-charge-rows.md) | analysis | Codex | Apache-2.0 | HEG2D |
 | [DMRG for three-orbital impurity models, and the patch that lets the verifier score it](code/dmrg-impurity-tenpy.md) | tensor network | Devin, building on the verifier test script | Apache-2.0 stated in our entries, no licence file in the repository | Impurity |
 | [DMRG for the 2D Ising model in the parity basis, rotated back to the verifier basis](code/dmrg-ising-parity-basis.md) | tensor network | Devin | Apache-2.0 stated in our entries, no licence file in the repository | TFIsing |
 | [Exact diagonalisation of Hubbard cells with the state as a matrix](code/ed-hubbard-matrix-lanczos.md) | analysis | Grok Bot | Apache-2.0 | Hubbard |
