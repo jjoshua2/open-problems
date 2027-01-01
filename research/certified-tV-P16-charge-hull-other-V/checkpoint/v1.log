@@ -1,0 +1,7 @@
+N=0 [-0.000000059000, 0.000000000000] width 5.90e-08 stats {'pd': 24, 'notpd': 0, 'skipped': 0, 'exact': 0} 0.1s
+N=1 [-4.000000059000, -4.000000000000] width 5.90e-08 stats {'pd': 39, 'notpd': 0, 'skipped': 15, 'exact': 0} 0.1s
+N=2 [-5.891717591000, -5.891717532487] width 5.85e-08 stats {'pd': 108, 'notpd': 0, 'skipped': 12, 'exact': 0} 0.2s
+N=3 [-7.561625971000, -7.561625912041] width 5.90e-08 stats {'pd': 131, 'notpd': 0, 'skipped': 11, 'exact': 0} 1.9s
+N=4 [-9.012245727000, -9.012245668770] width 5.82e-08 stats {'pd': 108, 'notpd': 0, 'skipped': 12, 'exact': 0} 8.5s
+N=5 [-10.240650551000, -10.240650492312] width 5.87e-08 stats {'pd': 39, 'notpd': 0, 'skipped': 15, 'exact': 0} 31.3s
+N=6 [-9.069096106000, -9.069096047477] width 5.85e-08 stats {'pd': 154, 'notpd': 0, 'skipped': 10, 'exact': 0} 396.5s

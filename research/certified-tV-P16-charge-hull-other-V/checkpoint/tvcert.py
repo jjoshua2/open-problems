@@ -239,6 +239,7 @@ def main():
         t = time.time()
         r = sector(Lx, Ly, N, Vn, Vd, width)
         res[N] = r
+        json.dump({str(k): dict(lower=fs(v['lower']), upper=fs(v['upper']), upper_bisection=fs(v['upper_bisection']), stats=v['stats']) for k, v in res.items()}, open(out + '.partial.json', 'w'), indent=1)
         print(f'N={N} [{float(r["lower"]):.12f}, {float(r["upper"]):.12f}] width {float(r["upper"]-r["lower"]):.2e} stats {r['stats']} {time.time()-t:.1f}s', flush=True)
     z = 4 if (Lx % 2 == 0 and Ly % 2 == 0) else None
     assert z is not None, 'particle-hole constant implemented for even-even tori only'

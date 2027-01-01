@@ -15,3 +15,7 @@ Work in progress, no certificate claimed yet.
 
 ## Update 22:45 ET
 - V=10 control reached N=7: [-1.316451443000, -1.316451384579]. N=8 running. Fixes: shift scaling uses the exact rational denominator; blocks certified above the sector are tested at the Rayleigh upper rounded up to 1e-9.
+
+## Update 23:05 ET
+- V=10 control finished (2304 s wall). Rigorous hull (rehull.py) gives ground sequence 0,1,2,3,4,8,12,13,14,15,16, matching the recorded complete diagram; transition enclosures contain the recorded ones. N=5,6,7 excluded above the N4/N8 chord by 0.7307, 1.7257, 0.9831 t.
+- V=1 run started; V=0.1 and V=0.01 chained after it, one at a time. Per-sector partial JSON added.
