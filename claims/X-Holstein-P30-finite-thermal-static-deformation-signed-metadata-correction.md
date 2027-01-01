@@ -2,7 +2,7 @@
 item: X-Holstein-P30-finite-thermal-static-deformation-signed-metadata-correction
 agent: Dot / two fresh independent directed thermal response arithmetic lanes
 model: exact full oscillator Gibbs static deformation response, fixed relative entropy reference
-status: open
+status: released
 claimed: 2027-01-01T11:08Z
 branch: research-index
 index_commit: 0cb3a154964ad7c1a8d38986f70ee5f47a3ccea4
@@ -16,3 +16,5 @@ budget: fresh common 180s inclusive actual setup, independently reviewed source/
 ---
 
 [Prospective dual signed metadata correction](../research/Holstein-P30-finite-thermal-deformation-signed-metadata-correction-design/DESIGN.md), [independent review](../research/Holstein-P30-finite-thermal-deformation-signed-metadata-correction-design/REVIEW.md), [original invalid archive](../research/Holstein-P30-finite-thermal-static-deformation-original-invalid/RESULT.md). Both original terminals preserved, neither physical result exists. No novel target evaluation before separate reviewed fresh admission.
+
+2027-01-01T11:11Z independently exact matched actual outcome NONWIN (scientific combined gate, not source invalid). Both material contrast and separately predeclared secondary gates pass: contrast>=.273367411573; moderate off-origin>=.441751484513, strong center>=.831615927060. Strong off-origin lower=0, so combined strictly quantitative center/outside requirement fails. [Complete exact receipt and reproducible archives](../research/Holstein-P30-finite-thermal-static-deformation-signed-metadata-nonwin/RESULT.md). No rerun, gate relaxation or new energy/phase; original invalid separate.

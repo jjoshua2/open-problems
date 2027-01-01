@@ -1,0 +1,11 @@
+Download part-0000.
+  sha256sum -c TRANSPORT.sha256
+  cp part-0000 proof.tar.gz
+  sha256sum proof.tar.gz
+Expected SHA256: 5a92e4365cdb731512678073ecf89748c88d2efcbcb8e9a44e0a403c23316572 (48109 bytes).
+  tar xzf proof.tar.gz
+  cd holstein_thermal_deformation_metadata_public
+  sha256sum -c TRANSPORT.sha256
+  (cd A && sha256sum -c PRELOCK.sha256 && sha256sum -c PRECOMPARE.sha256)
+  (cd B && sha256sum -c PRELOCK.sha256 && sha256sum -c PRECOMPARE.sha256)
+The 180-second execution clocks are expired. Raw proofs/gates preserved unchanged, as is the original separately archived engineering invalid attempt. No fresh target release.
