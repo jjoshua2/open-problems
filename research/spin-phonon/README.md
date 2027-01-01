@@ -1,0 +1,14 @@
+# Spin certificates and the dilute planar quantum correction
+
+January 1, 2027. [Reservation](../../claims/X-spin-chains-tfi-and-local-phonons.md) after checking the shared index at `2e14c342204fed7ac4148255093b8c90c0fb073c`. Separate AI reviews and computational replays are included. No human peer review or new formal verification is claimed.
+
+| Question | Result | Evidence |
+|---|---|---|
+| Which finite levels can be resolved? | Five additional Heisenberg ground energies round unambiguously in binary32 and binary64. Including P8 as control gives 106 certified sector minima and 50 ordered positive crossings. Both 200-site brackets tighten. | [Methods and replay](chains/README.md), [endpoints](chains/bounds.csv), [row audit](chains/audit/REVIEW.md) |
+| Which states are excluded? | On the six small chains every ground state below saturation in absolute field is genuinely multipartite entangled. On both 200-site chains this conclusion holds at zero field. | [Spin proof](chains/STATE.md), [review](chains/audit/STATE-REVIEW.md) |
+| Can a short circuit prove a separation? | All 18 open Ising squares have tighter certified uppers, relative widths below 0.923% and a strict exclusion of full separability. At 441 sites and field 3.5 at least 74.7344% of any fully separable state's weight lies outside the ground space. | [Two-layer circuit](../ising-rotations/RESULT.md), [independent Pauli evaluation](../ising-rotations/PAULI-REVIEW.md), [continuous fields](../ising-rotations/bands.csv) |
+| Does the full phonon spectrum enter? | Conditional on the cited sharp Gaussian comparison, the scaled dilute liminf is at least the harmonic trace coefficient. Correlated blocks attain it on compatible cells, sufficiently large squares and in the stated thermodynamic-first limits. Kinetic and excess potential energies each contribute half there. | [Proof and hypotheses](phonons/THEOREM.md), [review](phonons/REVIEW.md), [integral enclosure](phonons/ENCLOSURE.md), [independent check](phonons/INTEGRATION-REVIEW.md) |
+
+The coefficient satisfies $0.810214387 < b/(2\pi^{3/4}) < 0.817203419$. To repeat the integer integral run `python3 -B phonons/enclose.py 1024` and compare [output](phonons/enclose.txt). The energy argument uses local triangular geometry. Global long-range order, a transition density, and finite-instance HEG improvements remain open.
+
+For integrity run `sha256sum -c SHA256SUMS` here and check `AUTHOR.sha256` and `PAULI.sha256` in the sibling Ising directory. Use the original preclaim checkout as the data root for the Ising comparisons if baselines move. The [post-certificate screen](screen.txt) is reproduced with `python3 -B screen.py`. All seven chain sources already carry exact tags, with last-place display differences on the small cases. All 18 new Ising uppers are above archived variational estimates. None provides an eligible leaderboard improvement. No sampler or submission was changed.

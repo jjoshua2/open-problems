@@ -1,0 +1,25 @@
+Heisenberg/chain_12_P existing exact tag, U minus display 1.917638339735968e-11
+Heisenberg/chain_16_P existing exact tag, U minus display -1.7455571189805025e-14
+Heisenberg/chain_20_O existing exact tag, U minus display 7.597324647933542e-15
+Heisenberg/chain_20_P existing exact tag, U minus display 2.0602334173972678e-14
+Heisenberg/chain_24_P existing exact tag, U minus display 5.570525320931852e-14
+Heisenberg/chain_200_O existing exact tag, U minus display 2.3134427481988222
+Heisenberg/chain_200_P existing exact tag, U minus display 3.081433479161722
+TFIsing/square_100_O_3 U minus archived variational minimum 2.2588618818
+TFIsing/square_121_O_2.5 U minus archived variational minimum 1.1321009467
+TFIsing/square_121_O_2.8 U minus archived variational minimum 2.1459765685
+TFIsing/square_121_O_2.9 U minus archived variational minimum 2.5335031918
+TFIsing/square_121_O_2 U minus archived variational minimum 0.4038103341
+TFIsing/square_121_O_3.1 U minus archived variational minimum 2.6610151359
+TFIsing/square_121_O_3.2 U minus archived variational minimum 2.3785816069
+TFIsing/square_121_O_3 U minus archived variational minimum 2.7266869253
+TFIsing/square_144_O_2 U minus archived variational minimum 0.455736032
+TFIsing/square_400_O_3 U minus archived variational minimum 7.7567065765
+TFIsing/square_441_O_2.5 U minus archived variational minimum 2.7682381132
+TFIsing/square_441_O_2.8 U minus archived variational minimum 5.3746715684
+TFIsing/square_441_O_2.9 U minus archived variational minimum 6.707858127
+TFIsing/square_441_O_2 U minus archived variational minimum 0.8879322958
+TFIsing/square_441_O_3.1 U minus archived variational minimum 9.4966644766
+TFIsing/square_441_O_3.2 U minus archived variational minimum 9.5805360016
+TFIsing/square_441_O_3.5 U minus archived variational minimum 7.0131640986
+TFIsing/square_441_O_3 U minus archived variational minimum 8.3798842168
