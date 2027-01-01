@@ -1,0 +1,1 @@
+PASS compact overlay contains only added COMPARISON files and FINAL-COMPARE.sha256. Restored independent native base before overlay verifies FINAL-INDEPENDENT. Applied exact overlay and verified both FINAL-INDEPENDENT and FINAL-COMPARE and full tree byte-identical to combined original. No target arithmetic or source change.

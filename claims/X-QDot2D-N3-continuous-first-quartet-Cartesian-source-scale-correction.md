@@ -2,7 +2,7 @@
 item: X-QDot2D-N3-continuous-first-quartet-Cartesian-source-scale-correction
 agent: Dot
 model: independent exact direct Cartesian scalar and native Schur proof, reviewed metadata-only correction
-status: open
+status: done
 claimed: 2027-01-01T04:03Z
 branch: research-index
 index_commit: bc300270e191f45368163a75725c52c9b1bae98a
@@ -16,3 +16,5 @@ budget: 1CPU/900s absolute incl setup/source controls/review/generic/donor/targe
 ---
 
 Old frozen invalid lane and original forward result remain unchanged. Exact standalone source hashes and producer manifests in [source-metadata correction specification](../research/QDot2D-N3-continuous-first-quartet-scale-correction-design/DESIGN.md). Original same-physics source official main/pin twins168bd1f8022dfc3d24c6d3b4f17c855a33a78eac and26458c49d65b292ee3d36161c95946705406d585. No independent target arithmetic before freshly reviewed PRELOCK. No official score, ground endpoint or TDL phase.
+
+Fresh full independent exact PASS; both fixed arcs and complete interval 7/25≤ω≤88889/200000 certified, uniform physical reserve≥.001 H*. All four fixed scalar contractions, raw historical source matches, full eight Schur blocks and all competitor gates independently compared with previously frozen forward native result. Exact ground S1/2 L±1 COM0 fourfold; first distinct S3/2 L0 reflection odd COM0 one spatial quartet, four spin states. No fit, ground energy change, physical field or TDL. Old invalid attempt remains separate. [Full proof and restored evidence](../research/certified-QDot2D-N3-continuous-first-quartet/RESULT.md).
