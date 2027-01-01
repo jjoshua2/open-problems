@@ -1,0 +1,15 @@
+local eigenvalues [-0.5  0.   1.   1.5]
+O4 U=1.5 id_ok local=0.409378 sumHp=0.596877 -Kp=0.596877 sumdelta=2.136755 4D=2.793142 Ndd+S=0.769939 D=0.698286 margin=0.071654
+O6 U=2.0 id_ok local=0.420622 sumHp=1.087499 -Kp=1.087499 sumdelta=3.241697 4D=3.801286 Ndd+S=1.077099 D=0.950322 margin=0.126777
+P6 U=2.5 id_ok local=0.434684 sumHp=1.697009 -Kp=1.697009 sumdelta=3.904005 4D=3.904005 Ndd+S=1.103498 D=0.976001 margin=0.127497
+O8 U=1.5 id_ok local=0.431284 sumHp=1.883927 -Kp=1.883927 sumdelta=5.216168 4D=5.873989 Ndd+S=1.666120 D=1.468497 margin=0.197623
+P8 U=2.0 id_ok local=0.313132 sumHp=1.161035 -Kp=1.548047 sumdelta=4.943756 4D=4.943756 Ndd+S=1.891360 D=1.235939 margin=0.655421
+O10 U=1.5 id_ok local=0.433408 sumHp=2.540569 -Kp=2.540569 sumdelta=6.770900 4D=7.428720 Ndd+S=2.115165 D=1.857180 margin=0.257985
+P10 U=2.0 id_ok local=0.433396 sumHp=3.100930 -Kp=3.100930 sumdelta=7.154963 4D=7.154963 Ndd+S=2.027016 D=1.788741 margin=0.238276
+max identity residual 2.220446049250313e-16
+max scanned bond ratio 0.43468404368628527
+O 6 U0 max | |k|-|formula| | 1.27675647831893e-14 max |delta-1| 3.019806626980426e-14
+P 6 U0 max | |k|-|formula| | 1.1102230246251565e-16 max |delta-1| 2.220446049250313e-16
+O 8 U0 max | |k|-|formula| | 6.299960553235451e-13 max |delta-1| 1.3862244685469705e-12
+P 10 U0 max | |k|-|formula| | 2.986499936241671e-14 max |delta-1| 6.050715484207103e-14
+analytic max 2/(3*sqrt(3)) 0.3849001794597505
