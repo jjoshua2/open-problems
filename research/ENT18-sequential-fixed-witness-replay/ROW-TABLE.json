@@ -1,0 +1,131 @@
+{
+  "proof_key": "ENT18 original fixed witness independent sequential replay",
+  "rows": [
+    {
+      "boundary": "O",
+      "independent_geometry": "PASS",
+      "instance": "Heisenberg/triangular_100_O",
+      "n_sites": 100,
+      "official_source_git_blob": "d11376139712032be2f688446cd4f5bd9e2a9e51",
+      "pauli_storage_total_exact": "-1419921/6250",
+      "physical_SdotS_per_site": "-1419921/2500000"
+    },
+    {
+      "boundary": "P",
+      "independent_geometry": "PASS",
+      "instance": "Heisenberg/triangular_108_P",
+      "n_sites": 108,
+      "official_source_git_blob": "04202e21248e324375ab259b5fa21735b7bc616b",
+      "pauli_storage_total_exact": "-38337867/156250",
+      "physical_SdotS_per_site": "-1419921/2500000"
+    },
+    {
+      "boundary": "P",
+      "independent_geometry": "PASS",
+      "instance": "Heisenberg/triangular_1200_P",
+      "n_sites": 1200,
+      "official_source_git_blob": "1047858b4c3b9a4ba81b175fe6f0e3e09793b386",
+      "pauli_storage_total_exact": "-8519526/3125",
+      "physical_SdotS_per_site": "-1419921/2500000"
+    },
+    {
+      "boundary": "O",
+      "independent_geometry": "PASS",
+      "instance": "Heisenberg/triangular_144_O",
+      "n_sites": 144,
+      "official_source_git_blob": "e1b13f2ddba5c9e61f6c14d65369d786d9db8182",
+      "pauli_storage_total_exact": "-25558578/78125",
+      "physical_SdotS_per_site": "-1419921/2500000"
+    },
+    {
+      "boundary": "P",
+      "independent_geometry": "PASS",
+      "instance": "Heisenberg/triangular_144_P",
+      "n_sites": 144,
+      "official_source_git_blob": "d2b3cea0ab1fb3048df30a0b47d17cf92d66f167",
+      "pauli_storage_total_exact": "-25558578/78125",
+      "physical_SdotS_per_site": "-1419921/2500000"
+    },
+    {
+      "boundary": "P",
+      "independent_geometry": "PASS",
+      "instance": "Heisenberg/triangular_1728_P",
+      "n_sites": 1728,
+      "official_source_git_blob": "383f697df803c583f4c2f5206c4da80bfa7aa041",
+      "pauli_storage_total_exact": "-306702936/78125",
+      "physical_SdotS_per_site": "-1419921/2500000"
+    },
+    {
+      "boundary": "P",
+      "independent_geometry": "PASS",
+      "instance": "Heisenberg/triangular_1764_P",
+      "n_sites": 1764,
+      "official_source_git_blob": "e22ea83524e92b3c4544b91a2e49131ad5c7e70c",
+      "pauli_storage_total_exact": "-626185161/156250",
+      "physical_SdotS_per_site": "-1419921/2500000"
+    },
+    {
+      "boundary": "O",
+      "independent_geometry": "PASS",
+      "instance": "Heisenberg/triangular_196_O",
+      "n_sites": 196,
+      "official_source_git_blob": "80746fdc3694f05e3474e492f53928ad6f8017b4",
+      "pauli_storage_total_exact": "-69576129/156250",
+      "physical_SdotS_per_site": "-1419921/2500000"
+    },
+    {
+      "boundary": "O",
+      "independent_geometry": "PASS",
+      "instance": "Heisenberg/triangular_256_O",
+      "n_sites": 256,
+      "official_source_git_blob": "e54c9b8a429d25246e25245e21c494a034c3df1a",
+      "pauli_storage_total_exact": "-45437472/78125",
+      "physical_SdotS_per_site": "-1419921/2500000"
+    },
+    {
+      "boundary": "P",
+      "independent_geometry": "PASS",
+      "instance": "Heisenberg/triangular_300_P",
+      "n_sites": 300,
+      "official_source_git_blob": "f5c784bb2bfba4a7bb528b0205380f72eaaed976",
+      "pauli_storage_total_exact": "-4259763/6250",
+      "physical_SdotS_per_site": "-1419921/2500000"
+    },
+    {
+      "boundary": "P",
+      "independent_geometry": "PASS",
+      "instance": "Heisenberg/triangular_324_P",
+      "n_sites": 324,
+      "official_source_git_blob": "2a60ee08c9645ccff773e71b3ced999ddd3e7609",
+      "pauli_storage_total_exact": "-115013601/156250",
+      "physical_SdotS_per_site": "-1419921/2500000"
+    },
+    {
+      "boundary": "P",
+      "independent_geometry": "PASS",
+      "instance": "Heisenberg/triangular_576_P",
+      "n_sites": 576,
+      "official_source_git_blob": "16f30fa2cb843615feaf759724320b19b00b05a1",
+      "pauli_storage_total_exact": "-102234312/78125",
+      "physical_SdotS_per_site": "-1419921/2500000"
+    },
+    {
+      "boundary": "P",
+      "independent_geometry": "PASS",
+      "instance": "Heisenberg/triangular_768_P",
+      "n_sites": 768,
+      "official_source_git_blob": "81d4efc3839ff0370522498bfe10d3e6a2135264",
+      "pauli_storage_total_exact": "-136312416/78125",
+      "physical_SdotS_per_site": "-1419921/2500000"
+    },
+    {
+      "boundary": "P",
+      "independent_geometry": "PASS",
+      "instance": "Heisenberg/triangular_900_P",
+      "n_sites": 900,
+      "official_source_git_blob": "e06d89869624cd9761240692589d5d1d0b4b6c8a",
+      "pauli_storage_total_exact": "-12779289/6250",
+      "physical_SdotS_per_site": "-1419921/2500000"
+    }
+  ]
+}

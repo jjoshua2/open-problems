@@ -9344,27 +9344,27 @@ Seven strict independent improvements; common exact lower −11.926731581490237t
 Replaces ENT16-CORRECTED on these cells; the older proofs stay valid. [Proof, data and argument](https://github.com/jjoshua2/open-problems/tree/0ac26bc756a5712edebb26bae4ba01f055ef1cec/research/triangular-bounds/lower/entropy): `corrected.py` with `c18_J2_0.npz`. Proved from a clean copy of commit `074ac21d0` with a stored start for L (24 minutes on 4 cores, 7 GB); log in `logs/c18_J2_0.log`.
 
 - **ENT18:** the argument of ENT16 with 17 sites in B: S(c|B) >= 0 for a ground state averaged over the lattice symmetries, because B has no site in common with its image under the half turn about c. `fits` checks in integers that the 35 sites stay different on every listed periodic cell.
-- **Rounding:** the corrected budget of ENT16-CORRECTED (commit `e25a5df5958fa46eb14e343efef6d8fb30df284b`, credited), with a smaller allowance per exchange in the symmetry basis (16 units of rounding; at most 5 are needed). IEEE doubles, not exact arithmetic. Not yet reviewed by a second party.
+- **Rounding:** the corrected budget of ENT16-CORRECTED (commit `e25a5df5958fa46eb14e343efef6d8fb30df284b`, credited), with a smaller allowance per exchange in the symmetry basis (16 units of rounding; at most 5 are needed). IEEE doubles, not exact arithmetic. Original author-only status superseded on 2027-01-01 by [independent fixed-final-witness numerical replay and exact geometry audit](research/ENT18-sequential-fixed-witness-replay/RESULT.md): same outward lower on all 14 cells, raw match within 2e-13, no new fit or changed bound; same floating-point proof assumptions, not a formal Lean or exact-arithmetic proof.
 - **Open rhombi:** as before, 2 x 2 copies tile a torus (400, 576, 784, 1024 sites) that the condition covers; independent spin rotations of the copies remove the bonds between them.
 - **Prior art:** Poulin and Hastings (PRL 106, 080403, 2011); Fawzi, Fawzi and Scalet (J. Math. Phys. 65, 032201, 2024).
 - Gaps to the best known energies: 2.7 to 10.5%.
 
 | QMBL instance | Certified lower E/site | QMBL storage total lower | Key | Status |
 |---|---:|---:|---|---|
-| Heisenberg/triangular_100_O | -0.5679684 S·S | -227.18736 (Pauli) | ENT18, open cell | ready |
-| Heisenberg/triangular_108_P | -0.5679684 S·S | -245.3623488 (Pauli) | ENT18 | ready |
-| Heisenberg/triangular_144_O | -0.5679684 S·S | -327.1497984 (Pauli) | ENT18, open cell | ready |
-| Heisenberg/triangular_144_P | -0.5679684 S·S | -327.1497984 (Pauli) | ENT18 | ready |
-| Heisenberg/triangular_196_O | -0.5679684 S·S | -445.2872256 (Pauli) | ENT18, open cell | ready |
-| Heisenberg/triangular_256_O | -0.5679684 S·S | -581.5996416 (Pauli) | ENT18, open cell | ready |
-| Heisenberg/triangular_300_P | -0.5679684 S·S | -681.56208 (Pauli) | ENT18 | ready |
-| Heisenberg/triangular_324_P | -0.5679684 S·S | -736.0870464 (Pauli) | ENT18 | ready |
-| Heisenberg/triangular_576_P | -0.5679684 S·S | -1308.5991936 (Pauli) | ENT18 | ready |
-| Heisenberg/triangular_768_P | -0.5679684 S·S | -1744.7989248 (Pauli) | ENT18 | ready |
-| Heisenberg/triangular_900_P | -0.5679684 S·S | -2044.68624 (Pauli) | ENT18 | ready |
-| Heisenberg/triangular_1200_P | -0.5679684 S·S | -2726.24832 (Pauli) | ENT18 | ready |
-| Heisenberg/triangular_1728_P | -0.5679684 S·S | -3925.7975808 (Pauli) | ENT18 | ready |
-| Heisenberg/triangular_1764_P | -0.5679684 S·S | -4007.5850304 (Pauli) | ENT18 | ready |
+| Heisenberg/triangular_100_O | -0.5679684 S·S | -227.18736 (Pauli) | ENT18, open cell | ready; independently replayed numerical certificate and exact finite geometry (original Claude proof) |
+| Heisenberg/triangular_108_P | -0.5679684 S·S | -245.3623488 (Pauli) | ENT18 | ready; independently replayed numerical certificate and exact finite geometry (original Claude proof) |
+| Heisenberg/triangular_144_O | -0.5679684 S·S | -327.1497984 (Pauli) | ENT18, open cell | ready; independently replayed numerical certificate and exact finite geometry (original Claude proof) |
+| Heisenberg/triangular_144_P | -0.5679684 S·S | -327.1497984 (Pauli) | ENT18 | ready; independently replayed numerical certificate and exact finite geometry (original Claude proof) |
+| Heisenberg/triangular_196_O | -0.5679684 S·S | -445.2872256 (Pauli) | ENT18, open cell | ready; independently replayed numerical certificate and exact finite geometry (original Claude proof) |
+| Heisenberg/triangular_256_O | -0.5679684 S·S | -581.5996416 (Pauli) | ENT18, open cell | ready; independently replayed numerical certificate and exact finite geometry (original Claude proof) |
+| Heisenberg/triangular_300_P | -0.5679684 S·S | -681.56208 (Pauli) | ENT18 | ready; independently replayed numerical certificate and exact finite geometry (original Claude proof) |
+| Heisenberg/triangular_324_P | -0.5679684 S·S | -736.0870464 (Pauli) | ENT18 | ready; independently replayed numerical certificate and exact finite geometry (original Claude proof) |
+| Heisenberg/triangular_576_P | -0.5679684 S·S | -1308.5991936 (Pauli) | ENT18 | ready; independently replayed numerical certificate and exact finite geometry (original Claude proof) |
+| Heisenberg/triangular_768_P | -0.5679684 S·S | -1744.7989248 (Pauli) | ENT18 | ready; independently replayed numerical certificate and exact finite geometry (original Claude proof) |
+| Heisenberg/triangular_900_P | -0.5679684 S·S | -2044.68624 (Pauli) | ENT18 | ready; independently replayed numerical certificate and exact finite geometry (original Claude proof) |
+| Heisenberg/triangular_1200_P | -0.5679684 S·S | -2726.24832 (Pauli) | ENT18 | ready; independently replayed numerical certificate and exact finite geometry (original Claude proof) |
+| Heisenberg/triangular_1728_P | -0.5679684 S·S | -3925.7975808 (Pauli) | ENT18 | ready; independently replayed numerical certificate and exact finite geometry (original Claude proof) |
+| Heisenberg/triangular_1764_P | -0.5679684 S·S | -4007.5850304 (Pauli) | ENT18 | ready; independently replayed numerical certificate and exact finite geometry (original Claude proof) |
 
 ## TV-RANK5-V10-TEMPLE — exact full-sector variance precision (December 30 2026)
 

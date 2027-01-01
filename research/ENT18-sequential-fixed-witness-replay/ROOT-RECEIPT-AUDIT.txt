@@ -1,0 +1,16 @@
+Heisenberg/triangular_100_O -1419921/6250
+Heisenberg/triangular_108_P -38337867/156250
+Heisenberg/triangular_1200_P -8519526/3125
+Heisenberg/triangular_144_O -25558578/78125
+Heisenberg/triangular_144_P -25558578/78125
+Heisenberg/triangular_1728_P -306702936/78125
+Heisenberg/triangular_1764_P -626185161/156250
+Heisenberg/triangular_196_O -69576129/156250
+Heisenberg/triangular_256_O -45437472/78125
+Heisenberg/triangular_300_P -4259763/6250
+Heisenberg/triangular_324_P -115013601/156250
+Heisenberg/triangular_576_P -102234312/78125
+Heisenberg/triangular_768_P -136312416/78125
+Heisenberg/triangular_900_P -12779289/6250
+PASS: 1040 digests, 28 regen, 1264 phases, 570 logged monitor samples within 17072 total sample extrema, 14 same registry rows.
+Raw difference: 1.9895027872340907e-13

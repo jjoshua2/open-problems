@@ -1,0 +1,161 @@
+{
+  "borrowed_witness": {
+    "basename": "L18_final_float64.npz",
+    "bytes": 518678536,
+    "not_bundled": true,
+    "sha256": "2e595dd71dccd91f835eddb53229a9a2881c0a609d5c21f382dc23bf8e4598aa"
+  },
+  "byte_identical_scientific_files": {
+    "immutable/c18_J2_0.npz": "8c1084a23464c7a26e98741840869f48d6b688d3a8182962f5f51d283bb87c17",
+    "immutable/engineering/receipts/LIVENESS-STATIC-v2.json": "d2182e61862d2515474d19dd9532663fe27ca1a1306e398a35b0c16d1d1ab1f3",
+    "immutable/engineering/receipts/TOY-FULL.json": "ec29efcd02506cb8f14198575009cb543d6e3bbeb5f481d562c2758cb698d75b",
+    "immutable/engineering/source/corrected.py": "1da5a132a96200ca9d3bbbee85ea088e841c81ff67eefff4ff999e6b3309bfe4",
+    "immutable/engineering/source/exchange.c": "793f89b107ab6413da4a0a249895c192ce2a0a962390ffd362b115703f6d7af0",
+    "immutable/engineering/source/exchange.so": "c0eb9edc3801108c21c3cffd887db002adf6e9206505f38f3499830ff434198f",
+    "immutable/engineering/source/floor.py": "45722522cc1c66d4733b512962c046a20ea5208ec7ebfa83c587d3d8f3131745",
+    "immutable/engineering/work/adapter.py": "1cb5af324f76df7c3acb29c2be4c86e3f82c7e7ffaab2407d17d8777867a3075",
+    "immutable/engineering/work/liveness.py": "a2ee8794f6694320dcab0a26c08daa1e7e14490958334e0c94bd12427f68486b",
+    "immutable/geometry-full.tar.zst": "536ecdcade046f05ecd3bfd7e9cf39a2abea7a33a1689fff760d09359fe21927",
+    "immutable/geometry/run/RESULT.json": "342e717f0f37ef8bcff1a35b6fd688259bb784b654660a6564a660497e99505e",
+    "run/DIGESTS.jsonl": "c09e893036e0e7fc066cb97c9ab225f313554464660ce6881cb8e35a291381ff",
+    "run/EXIT.json": "43cf8a44deb4d5d4cfabb8ba870e211f076e59ca46026011ab09e8b363810be5",
+    "run/FINAL-DIGESTS.json": "f3e3cc91f3893ce8c4b1b9ba4c163428a8f57a5f0b3041996fbda9e37f4e9ce2",
+    "run/FINAL-PHASES.json": "196635d5a393ce169df6c39f58d02aea439c23767ba06aa4c4d1b8f2b56f9620",
+    "run/FINAL-REVIEW.md": "e7129f5df716d53e8522d5d3e91924c3bec8d59dd3aa36dc81d04000a7b88ac1",
+    "run/PHASES.jsonl": "d6fade7903f176dd475113936f19b9a33bed07877488b11303ac2c479f0f6db0",
+    "run/RESULT.json": "aa437fc2d59f9ec1bbb44599823102a8cee73b33d56755b29e6b0cbc05605f1d",
+    "run/VERIFICATION.json": "982b14d8da0512007bd6773fc15e069e586a390d44f5982bc61a22b2c2ba4185"
+  },
+  "changes": [
+    {
+      "native_sha256": "95182a68280147c415b138cd94e59807cdf58f12038c571ec43f3af6c31f5756",
+      "path": "immutable/BORROWED-PATH.txt",
+      "public_sha256": "d13f420fb91c333bf7f9ba3a4518c14ee61099a612ff86bf41fd5ceabbcfed93",
+      "redaction_categories": [
+        "borrowed user witness local path"
+      ]
+    },
+    {
+      "native_sha256": "bbd423dec9dc139adabe6f0c0ef58dfac2e3a614b0b747dd09b6971732b9984f",
+      "path": "immutable/BORROWED-SHA.txt",
+      "public_sha256": "8dadb93ff968fbc1d62b900c78dcb7edd6c83ccab97742720be0299523ca96ba",
+      "redaction_categories": [
+        "borrowed user witness local path"
+      ]
+    },
+    {
+      "native_sha256": "7ae4bc5be1d8c853d60cb6afb4b91254f97ecc0e51338e58d59556a89efd9136",
+      "path": "immutable/BORROWED-STAT.txt",
+      "public_sha256": "aab21a5ad414fd4bb11e026a9a431bd73c9e94b42488f5121cc3fe6bc0d83d74",
+      "redaction_categories": [
+        "local filesystem inode"
+      ]
+    },
+    {
+      "native_sha256": "7a9d3aa33415da93f4d24f1f70e0816e2d8c1ee0869c5cb2c865cf2fca293e6b",
+      "path": "immutable/WITNESS-18.md",
+      "public_sha256": "78c2fa8946b1d6704ac3287f2115cd214bdbe3d3bdaf43ebe60bf84be3a551b2",
+      "redaction_categories": [
+        "temporary access link for original large user-supplied witness"
+      ]
+    },
+    {
+      "native_sha256": "03477f4f9f939ac2b760604cf48a86215001041084802741a3e601de86436ae9",
+      "path": "immutable/engineering/receipts/BLAS-WORKSPACE.json",
+      "public_sha256": "82ee81cca4e39e11bf98349ff5f1c5203ae91afed1920a92a6276986ca333629",
+      "redaction_categories": [
+        "environment-specific interpreter/library path"
+      ]
+    },
+    {
+      "native_sha256": "84a28b3b2c698444d2c4c3b104ddba1f9485150863167a6a14fdac65052aec8f",
+      "path": "immutable/engineering/receipts/CLI-REFUSAL.stderr",
+      "public_sha256": "c6471d33ea5ae33c0322463fc5c9029ee99d87785b669131553c4177e8576105",
+      "redaction_categories": [
+        "private execution workspace path"
+      ]
+    },
+    {
+      "native_sha256": "f76ee0667f1cf54d968e75a3eb018b5cffe593ec73cd90f14e1f514025dd6683",
+      "path": "immutable/engineering/receipts/TOY-FIRST.stderr",
+      "public_sha256": "4193700ec7495261f5599da03a66b4962062ae2d04c899f7c631e8205e290796",
+      "redaction_categories": [
+        "private execution workspace path"
+      ]
+    },
+    {
+      "native_sha256": "0f96885cd5cf778290077871ccc9617c5ced0e5b8b9c8c4408d240a407b5ce05",
+      "path": "immutable/engineering/receipts/TOY-FULL.stderr",
+      "public_sha256": "7ba0e91ad7c358fd0505b411821edf7cf5d45698fa235f1b13a9a26a2f181ec7",
+      "redaction_categories": [
+        "environment-specific interpreter/library path"
+      ]
+    },
+    {
+      "native_sha256": "9d08afd351e58d25d664004a39961e150ac989124366c8e83bf92ac8c7ca11e6",
+      "path": "immutable/engineering/receipts/TOY-NEG-FIRST.stderr",
+      "public_sha256": "35a0bbcd61ea5e034da6d552d7b58b1f427bdd461dce835f5a009a3b0b70de69",
+      "redaction_categories": [
+        "environment-specific interpreter/library path"
+      ]
+    },
+    {
+      "native_sha256": "b30450f9669362d51cfafae4de29ddd13346656dfd378daf5d2e12cb56a89649",
+      "path": "immutable/engineering/receipts/TOY-SCHEDULE.stderr",
+      "public_sha256": "2ecece05fbd32baf934c023f7d1444b543cc13e10d329edbf3715ff14e9dc4bf",
+      "redaction_categories": [
+        "environment-specific interpreter/library path"
+      ]
+    },
+    {
+      "native_sha256": "3d36b2f7fe43987b250f4abdb0941231424c7b4f52532aa715d56d02228e930a",
+      "path": "immutable/engineering/receipts/TOY-SECOND.stderr",
+      "public_sha256": "bd57406ca613a314d65d7286a8de175717ff1e331a3ddbb8f42acf3da7f492a6",
+      "redaction_categories": [
+        "private execution workspace path"
+      ]
+    },
+    {
+      "native_sha256": "62ed7ca9aa22fea6fd74f70041fd86982c7c318455a1b964a20a2610482d1843",
+      "path": "immutable/engineering/receipts/TOY-THIRD.stderr",
+      "public_sha256": "3f5d96bee40f0647ff861bf45943595f03468942c5a2f74334e8ff049c069564",
+      "redaction_categories": [
+        "private execution workspace path"
+      ]
+    },
+    {
+      "native_sha256": "da0d103052b3097bb675fd11d61f7bc5170a8d50e8c2d2692f8eebfc8437f6a2",
+      "path": "run/LAUNCH.json",
+      "public_sha256": "036c3d8b36768661223abe8c3a53d5455ed3a4228a1a2935bf211454ea7506fc",
+      "redaction_categories": [
+        "environment-specific interpreter/library path"
+      ]
+    },
+    {
+      "native_sha256": "80d92a396261cda4ddc71f96f2a4529de0c6e6d9b5f8f5f21bd9204e94d76870",
+      "path": "work/ACTUAL-TOOLCHAIN.json",
+      "public_sha256": "6f9d398c8c83ee5244de6f857f86c47b5a69206c86f9c57e7031b95e2c53f748",
+      "redaction_categories": [
+        "environment-specific interpreter/library path"
+      ]
+    },
+    {
+      "native_sha256": "0dbf8e533929b70875a34ff7129004246547dded3f58f9429662669fad6d85a9",
+      "path": "work/DRIVER-GENERIC-INITIAL.stderr",
+      "public_sha256": "4838650087c88606ef97832280b5be2486173df5f60624e15fc305a1d9c91009",
+      "redaction_categories": [
+        "private execution workspace path"
+      ]
+    },
+    {
+      "native_sha256": "b272eed886f35d053c6c14925d23ab03698eb69bcdd12a40f5dbc22530caca9b",
+      "path": "work/SOURCE-PRECHECK.json",
+      "public_sha256": "c9211839b2aaeb5637a2f48a4cf5e50f919ac2f7ede20cd1ec25da30e6d393ea",
+      "redaction_categories": [
+        "borrowed user witness local path"
+      ]
+    }
+  ],
+  "native_final_sha256": "18f88beadf9f3b91d0911005be92e102226c6c1bb58f91aa3f7da1b1d3b51caf",
+  "scope": "Native full tree copied, text-only redaction of private execution/borrowed witness paths, interpreter location, temporary access links and inode. No original secrets or access link values reproduced here. Main certification inputs/results and source code unchanged. Native manifests retained as historical provenance; public manifest hashes this redacted tree. Raw final and warm witness files were never copied to native or public archive."
+}

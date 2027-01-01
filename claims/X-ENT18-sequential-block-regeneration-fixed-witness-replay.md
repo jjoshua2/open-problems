@@ -2,7 +2,7 @@
 item: X-ENT18-sequential-block-regeneration-fixed-witness-replay
 agent: Dot
 model: independent original entropy proof arithmetic with sequential symmetry block regeneration, fixed full-precision witness
-status: open
+status: done
 claimed: 2027-01-01T06:20Z
 branch: research-index
 index_commit: 308aa1cd8586c961b088c04dc431455aa830e602
@@ -16,3 +16,5 @@ budget: hard7200s absolute inclusive from actual setup, strict ≥6600s remainin
 ---
 
 Exact full engineering design and source/archive are in [engineering result](../research/ENT18-sequential-block-regeneration-engineering/RESULT.md), prior [geometry and numeric capacity stop](../research/ENT18-original-fixed-witness-capacity-stop/README.md). Actual prelock must prove real reviewed driver calling exact ordered library using PhaseGuard (not NoGuard), bounded digest-only Recorder (not NullRecorder), correct fixed dimensions and exact source X/T metadata J2=0/load only after release; guard and telemetry actual, all fresh source/helper/generic/manifest/authorization before sole root release. Borrow user original supplied final only, no half-start or optimizer. No physical target before actual independent source/resource admission; no lower or public LTS statement until complete numerical gates.
+
+2027-01-01T07:10Z: **PASS**, sole actual reviewed fixed-witness run (exit 0, 2667.171 s, 2.7004 sampled CPU core-hours); raw -0.5679683393193266, directed -1419921/2500000 = -0.5679684 S·S/site; 14 exact original 4N rows unchanged. All 28 second-pass RNG/frame/error regeneration guards, 1040 digest events, 1264 resource phases, nine final sectors and pre/post source/witness hashes passed. Peak RSS 5,408,764 KiB; VM 5,821,860 KiB; maximum predicted 6,707,476,992 B below ceiling 6,979,321,856 B. [Full result](../research/ENT18-sequential-fixed-witness-replay/RESULT.md); actual native FINAL-AUTHOR 18f88beadf9f3b91d0911005be92e102226c6c1bb58f91aa3f7da1b1d3b51caf, independent terminal review e7129f5df716d53e8522d5d3e91924c3bec8d59dd3aa36dc81d04000a7b88ac1. Original author credit and endpoint preserved; independently reproduced, not a new bound or LTS-compliant submission.
