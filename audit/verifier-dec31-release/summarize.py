@@ -11,6 +11,7 @@ import math
 from pathlib import Path
 
 import read_receipts as reader
+import spin_receipts
 
 HERE = reader.HERE
 ROWS = {int(r["pr"]): r for r in reader.table("pairs.csv")}
@@ -162,6 +163,8 @@ def sampled_cards(records):
             kernel = c.get("heg_kernel") or {}
             speedups = c.get("speedups")
             fallback = speedups.get("heg_kernel", {}) if isinstance(speedups, dict) else {}
+            report = path.with_suffix(".diagnostics.json")
+            spin = spin_receipts.inspect(record["pr"], c, json.loads(report.read_text()) if report.exists() else None)
             yield dict(pr=record["pr"], measurement=label, card=path.relative_to(HERE).as_posix(),
                        pair_status=record["status"],
                        **{k: c.get(k) for k in ("seed", "status", "qualified", "full_budget", "evidence",
@@ -178,7 +181,7 @@ def sampled_cards(records):
                           "halves_z", "geweke_z", "mser_cut_fraction", "mser_cut_z", "alpha",
                           "largest_draw_variance_share", "largest_chain_variance_share", "concentrated_influence")},
                        drift_alerts=json.dumps((values.get("paired_drift") or {}).get("alerts", [])),
-                       nonfinite_fields=len(c.get("nonfinite_fields") or {}))
+                       nonfinite_fields=len(c.get("nonfinite_fields") or {}), **spin)
 
 
 def main():
