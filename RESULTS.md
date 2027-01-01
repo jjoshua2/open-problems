@@ -588,5 +588,6 @@ Improved states for cells that already have an entry are in the last column abov
 | J1J2/square_324_P_0.4 | -0.522590 ± 0.000010 | -0.522900 ± 0.000060 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md) |  |
 | J1J2/square_324_P_0.45 | -0.508740 ± 0.000010 | -0.509060 ± 0.000030 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md) |  |
 | J1J2/square_324_P_0.55 | -0.48557 | -0.485890 ± 0.000070 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-square-j1j2-second-order-CLAUDE.md) |  |
+| ShastrySutherland/square_144_P_J0.7_Jd1 | -0.383594 ± 0.000018 | -0.385093 ± 0.000019 | our own sampling, or full-budget runs with our own fast code | [log](log/2027-01-01-X-ss144-j07-first-order-pair-Hubbard.md) |  |
 | tJ/rectangular-6x16_96_PO_h8_J0.35 | -0.5470833333 | -0.5477070 ± 0.0000080 | accelerated evaluation | [log](log/2026-12-25-X-tj-6x16-sampled-Claude.md) |  |
 | tJ/square_64_O_h1_J0.333333 | -0.3800989583 | -0.3801103 ± 0.0000029 | accelerated evaluation | [log](log/2026-12-30-X-tj-8x8-h1-sampled-Claude.md) |  |

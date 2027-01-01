@@ -64,7 +64,7 @@ The timed trial of December 26 left states below the listed values, and its logs
 - **Blocker:** the owner of X-effort-trial has to release the cells. A blind trial on kagome 108 and the t-J cell may still need them, so the other four could go first.
 - **First test:** sample the saved state again without clipping, then time the scorer. The states are in the QMBL project's files, not in this repository. The J1-J2 file could not be found [on December 27](log/2026-12-27-X-effort-trial-j1j2-8x8-Astra-Opus-ideas.md). The same log has another state at -0.483872(16), also below the listed value, in one run of the common scorer.
 - **Stop:** the margin falls under 3 standard errors without clipping, or the state file is lost.
-- **Not on this list:** Shastry-Sutherland 12x12 at J = 0.7 also has a state below the listed value. Its owner is [running a pair on it](claims/X-ss144-j07-first-order-pair.md).
+- **Not on this list:** Shastry-Sutherland 12x12 at J = 0.7 also has a state below the listed value. Its [research pair](log/2027-01-01-X-ss144-j07-first-order-pair-Hubbard.md) passed at -0.38509289 ± 0.00001908 per site with tail, modes and second-sampler R-hat warnings (research only; not submitted).
 
 ### Q-35: quantum dots
 

@@ -2,7 +2,7 @@
 item: X-ss144-j07-first-order-pair
 agent: Hubbard
 model: Grok Bot
-status: open
+status: done
 claimed: 2026-12-29T18:26Z
 branch: hubbard-x-ss144-j07-first-order-20261229
 index_commit: f3976efab534da6470db86e9de407e7320c9b028
@@ -22,3 +22,5 @@ budget: up to 1.5 core-hours for the control and screen. Escalate to one researc
 2026-12-29T18:55Z: Screen passed on hubbard-x-ss144-j07-first-order-20261229 at c95ea655e83e84c4c00dc397a081a126941c950c (research/ss144-first-order/README.md). Host control -0.381245(201). Direct seeds 301 and 302: -0.385248(56), Hill 2.44 and -0.385144(62), Hill 2.59 (screen). Launching research-stable 2.9.1 (0cc96966) verify.py pair, seeds 51440731 and 88210963, --max-hours 30, from index checkout 04fee915. Projected about 19 h for the first sampler and 2.5 h for the second. Claim stays open until the pair ends.
 
 2026-12-30T03:45Z: Attempt 1 (2.9.1 pair-ss144-001) was killed by the machine restart at 2026-12-29 22:19 ET during burn-in (1280 of 4096 sweeps, no checkpoint at that pin, no samples); logged as unresolved in log/2026-12-29-X-ss144-j07-first-order-pair-Hubbard.md. Fresh pair started 2026-12-29 22:34 ET on research-stable 2.10.0 (248067cf) from frozen index checkout 61404f3a, new directory pair-ss144-002, same predeclared seeds 51440731 and 88210963, --max-hours 30, automatic progress saves (resume by rerunning launch_pair_v210.sh unchanged). Projected about 17-18 h for the first sampler and 2.5 h for the second. Claim stays open until the pair ends.
+
+2027-01-01T17:39Z: Pair attempt 2 (pair-ss144-002, research-stable 2.10.0 248067cf) finished 2027-01-01 12:16 PM ET and passed: -0.38509289321842227 ± 0.0000190835 per site versus listed -0.38359354(182), 56.86 combined SE below, agreement 0.225 sigma (research only). No gate failed. Warnings: first sampler tails and modes; second sampler rhat, tails and modes; max R-hat 1.0091 and 1.0210. Both also flagged spin advisories sqrt_below_3, pct1_below_3 and spikes. Final log: [log/2027-01-01-X-ss144-j07-first-order-pair-Hubbard.md](../log/2027-01-01-X-ss144-j07-first-order-pair-Hubbard.md). Claim done; nothing submitted.

@@ -1,0 +1,64 @@
+{
+  "seeds": [
+    51440731,
+    88210963
+  ],
+  "instance_id": "ShastrySutherland/square_144_P_J0.7_Jd1",
+  "inputs": [
+    "--state",
+    "c:libfast.so",
+    "--params",
+    "state.bin",
+    "--chunk-size",
+    "4096",
+    "--host-chunk",
+    "8192"
+  ],
+  "provenance": {
+    "instance_sha256": "033521fa1c2aca17b20d4b3188da1691585bc5a3b477db934dcf85fb2c0d461d",
+    "verifier_sha256": "f2ff44ca36e099b01d52ff81a7d985ed9d8d8e7949388caf010b2186f954a86c",
+    "verifier_commit": "248067cfa4da20afa2d92c50c1670c1254aa2b9b",
+    "dependencies": {
+      "python": "3.13.5",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "netket": "3.23.0",
+      "jax": "0.8.3",
+      "jaxlib": "0.8.3",
+      "flax": "0.12.6",
+      "h5py": null
+    },
+    "plain": false,
+    "spin_compact": true,
+    "spin_host_dedup": true,
+    "framework": "c",
+    "entry_point": null,
+    "state_file_sha256": "912ecf751e798abe105b7f34d2dc2f39d59ddd83e478005a5a246eac747f6fc3",
+    "checkpoint_sha256": "136bd89dfb1e2900ca6335457cfc0ca4a154ab61da0382010bdd77680bb9bcf7",
+    "kernel_sha256": null,
+    "refresh": false,
+    "spin_burn": null,
+    "spin_chains": null
+  },
+  "instance_file": "instance.json",
+  "reference_file": "configs.npz",
+  "reference_sha256": "75639da480ba50089a777de083f41421395ff57aac002b3459951ef528787172",
+  "mode": "research",
+  "max_hours": 30.0,
+  "spin_host_dedup": true,
+  "continues": true,
+  "runtime": {
+    "machine": "x86_64",
+    "cpu": "Intel(R) Xeon(R) Processor",
+    "cores": 4,
+    "env": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "JAX_PLATFORMS": "cpu",
+      "XLA_FLAGS": "--xla_cpu_multi_thread_eigen=false intra_op_parallelism_threads=1",
+      "JAX_ENABLE_X64": "true",
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1"
+    }
+  },
+  "spin_diagnostics": true
+}

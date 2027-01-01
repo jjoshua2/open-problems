@@ -1,0 +1,257 @@
+{
+ "instance_id": "ShastrySutherland/square_144_P_J0.7_Jd1",
+ "state": "state.bin",
+ "sampler": "second sampler: Metropolis exchange on the J1 and J2 bonds, 1024 chains, no tempering",
+ "energy_total": -221.81587292374485,
+ "sigma_total": 0.015221161904940095,
+ "energy_per_site": -0.3850970016037237,
+ "sigma_per_site": 2.6425628307187665e-05,
+ "variance_total": 14.437614249518024,
+ "v_score": 0.04225447254385322,
+ "einf": 0.0,
+ "dof": 144,
+ "status": "warn",
+ "gates": [
+  {
+   "name": "zero_mean",
+   "status": "pass",
+   "detail": "Hermitian sampler control -1.11e-04 per site, z -0.38"
+  },
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 1024"
+  },
+  {
+   "name": "rhat",
+   "status": "warn",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0210"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 61618, tail 65152, IAT 0.99"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.03"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z -0.00, halves z -1.09, MSER cut 0.0% (z +0.00)"
+  },
+  {
+   "name": "tails",
+   "status": "warn",
+   "detail": "Hill tail index 2.53 (sqrt-n 2.71, 0.1% 2.53)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 0.9844, chain min 0.9844, last/first 1.07, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "warn",
+   "detail": "high-log|psi| chains 0.069 at +1.22, weight 0.794"
+  }
+ ],
+ "values": {
+  "zero_mean_z": -0.3779408119773827,
+  "zero_mean_mean": -0.06366779415997073,
+  "zero_mean_se": 0.16845969565144722,
+  "e_rhat": 1.0043791967122342,
+  "e_rhat_bulk": 1.0020906369766869,
+  "e_rhat_folded": 1.0043791967122342,
+  "logabs_rhat": 1.021001272972432,
+  "logabs_rhat_bulk": 1.021001272972432,
+  "logabs_rhat_folded": 1.0042078956907492,
+  "ess_bulk": 61617.808368100574,
+  "ess_tail": 65152.2937672289,
+  "ess_raw": 66096.31969923044,
+  "iat": 0.9915226792992384,
+  "tau_netket": -0.004238660350380785,
+  "sigma": 0.015221161904940095,
+  "sigma_iat": 0.014779477403546609,
+  "sigma_blocking": 0.015221161904940095,
+  "sigma_chain_means": 0.014934212793509016,
+  "sigma_ratio_max_min": 1.029884987766042,
+  "blocking_out_of_levels": false,
+  "geweke_z": -0.003945484068837608,
+  "halves_z": -1.0944034063919756,
+  "mser_cut_fraction": 0.0,
+  "mser_cut_steps": 0,
+  "mser_cut_z": 0.0,
+  "largest_draw_chain": 617,
+  "largest_draw_step": 22,
+  "largest_draw_total": -407.15653991263025,
+  "largest_draw_variance_share": 0.03630552367530437,
+  "alpha": 2.534048695260793,
+  "alpha_sqrt_n": 2.7102982123880364,
+  "alpha_0p1pct": 2.534048695260793,
+  "trim_1e-4_shift_iid_sigma": -0.10966358843578315,
+  "acceptance_mean": 0.984375,
+  "acceptance_chain_min": 0.984375,
+  "acceptance_last_over_first": 1.0666666666666667,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.0693359375,
+  "high_chain_delta_logabs": 1.2191040707260328,
+  "mode_weight": 0.7940698993959686,
+  "logabs_chain_median_spread": 4.494164719543178
+ },
+ "n_chains": 1024,
+ "n_steps": 64,
+ "n_samples": 65536,
+ "imag_max": 8.475533803272521e-14,
+ "wall_s": 8809.935576473988,
+ "device": "TFRT_CPU_0",
+ "netket": "3.23.0",
+ "jax": "0.8.3",
+ "host": "grok-bot-vm-421486664",
+ "seed": 88210963,
+ "n_burn": 4096,
+ "record": {
+  "energy_total": -220.94987904,
+  "sigma_total": 0.0104832,
+  "energy_per_site": -0.38359354,
+  "method": "VMC",
+  "bound_type": "variational",
+  "reference": "yiannosste, https://github.com/Yiannosste/qmbl-agent @ f25de08, QMBL: Open Problems entry 2026-12-14_yiannosste_gcnn (unpublished, https://github.com/quantum-many-body-leaderboard/open-problems/pull/13)"
+ },
+ "margin_per_site": 0.001503461603723672,
+ "z_vs_record": 46.8562805924717,
+ "beats_qmbl_bar": true,
+ "beats_project_bar": true,
+ "state_hash": "fcbbe4cfe20ed690",
+ "stop": "budget",
+ "kernel_checks": [
+  {
+   "n": 32,
+   "max_abs_diff": 2.7569058147491887e-12,
+   "max_rel": 1.2470182510671584e-14,
+   "rtol": 1e-07,
+   "pass": true,
+   "control_check": {
+    "n": 32,
+    "pass": true,
+    "max_rel": 6.515779605299529e-14
+   },
+   "when": "block 0"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 3.1554436208840472e-30,
+   "max_rel": 1.4183860578968878e-32,
+   "rtol": 1e-07,
+   "pass": true,
+   "control_check": {
+    "n": 4,
+    "pass": true,
+    "max_rel": 0.0
+   },
+   "when": "block 1"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 5.400124791776761e-13,
+   "max_rel": 2.4402242439119447e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "control_check": {
+    "n": 4,
+    "pass": true,
+    "max_rel": 1.5224854649021022e-14
+   },
+   "when": "block 2"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-13,
+   "max_rel": 3.1929291827404288e-15,
+   "rtol": 1e-07,
+   "pass": true,
+   "control_check": {
+    "n": 4,
+    "pass": true,
+    "max_rel": 8.14765711154299e-14
+   },
+   "when": "block 3"
+  }
+ ],
+ "repeat_check": {
+  "n": 48,
+  "max_diff": 0.0,
+  "tol": 1e-08,
+  "pass": true
+ },
+ "speedups": {
+  "energy_check": {
+   "used": true,
+   "rows_per_call": 512,
+   "stopped_growing": "too few rows for a larger batch"
+  }
+ },
+ "local_energy": "verifier's own estimator over the connected elements (compiled), cross-checked against the unchunked one (compact spin padding, checked energy and control)",
+ "compact_work": {
+  "samples": 65536,
+  "connections": 23658496,
+  "padding_skipped": 8264314,
+  "model_rows": 17907712
+ },
+ "variant": "second",
+ "budget_samples": 65536,
+ "sigma_target_per_site": null,
+ "qualified": true,
+ "__METRIC__": -0.3850970016037237,
+ "scorer": "qrec_verify.score v1.12",
+ "spin_screen": false,
+ "aborted": false,
+ "abort_report": "pair-ss144-002/second.diagnostics.json",
+ "spin_advisories": [
+  "pct1_below_3",
+  "spikes",
+  "sqrt_below_3"
+ ],
+ "verifier": "research 2.10.0 (based on QMBL v1.14.3)",
+ "research": {
+  "instance_sha256": "033521fa1c2aca17b20d4b3188da1691585bc5a3b477db934dcf85fb2c0d461d",
+  "verifier_sha256": "f2ff44ca36e099b01d52ff81a7d985ed9d8d8e7949388caf010b2186f954a86c",
+  "verifier_commit": "248067cfa4da20afa2d92c50c1670c1254aa2b9b",
+  "dependencies": {
+   "python": "3.13.5",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "netket": "3.23.0",
+   "jax": "0.8.3",
+   "jaxlib": "0.8.3",
+   "flax": "0.12.6",
+   "h5py": null
+  },
+  "plain": false,
+  "spin_compact": true,
+  "spin_host_dedup": true,
+  "framework": "c",
+  "entry_point": null,
+  "state_file_sha256": "912ecf751e798abe105b7f34d2dc2f39d59ddd83e478005a5a246eac747f6fc3",
+  "checkpoint_sha256": "136bd89dfb1e2900ca6335457cfc0ca4a154ab61da0382010bdd77680bb9bcf7",
+  "kernel_sha256": null,
+  "refresh": false,
+  "spin_burn": null,
+  "spin_chains": null
+ },
+ "full_budget": true,
+ "evidence": "research",
+ "state_spec": "c:libfast.so",
+ "state_framework": "c",
+ "isolation": {
+  "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it",
+  "transport": "log psi over a pipe"
+ },
+ "resumed_at": [],
+ "host_calls": {
+  "calls": 603475,
+  "configurations": 631422492
+ }
+}

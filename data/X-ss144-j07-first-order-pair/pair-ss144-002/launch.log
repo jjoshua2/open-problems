@@ -1,0 +1,48 @@
+[logpsi] pair-ss144-002/logpsi.log
+[first] pair-ss144-002/first.log
+[pair] continuing pair-ss144-002 with seeds 51440731 and 88210963
+[first] pair-ss144-002/first.log
+[second] pair-ss144-002/second.log
+[combine] pair-ss144-002/combine.log
+{
+  "mode": "research",
+  "passed": true,
+  "problems": [],
+  "energy_per_site": -0.38509289321842227,
+  "sigma_per_site": 1.9083506368161083e-05,
+  "agreement_sigmas": 0.22475588978749061,
+  "warnings": [
+    [
+      "tails",
+      "modes"
+    ],
+    [
+      "rhat",
+      "tails",
+      "modes"
+    ]
+  ],
+  "speedups": [
+    {
+      "energy_check": {
+        "used": true,
+        "rows_per_call": 512,
+        "stopped_growing": "too few rows for a larger batch"
+      }
+    },
+    {
+      "energy_check": {
+        "used": true,
+        "rows_per_call": 512,
+        "stopped_growing": "too few rows for a larger batch"
+      }
+    }
+  ],
+  "unreliable_sigma_seeds": [],
+  "burn_cap_seeds": [],
+  "skipped_kernel_check_seeds": [],
+  "nonfinite_fields_by_sampler": [
+    {},
+    {}
+  ]
+}

@@ -1,0 +1,28 @@
+[score] ShastrySutherland/square_144_P_J0.7_Jd1: PT exchange on the J1 and J2 graph (distance <= 2), 256 chains x 16 replicas; budget 65536 samples; cap 30.0 h; seed 51440731
+[score] burn-in 256/4096 sweeps per chain, 73.3 min
+[score] burn-in 512/4096 sweeps per chain, 180.2 min
+[score] burn-in 768/4096 sweeps per chain, 271.2 min
+[score] burn-in 1024/4096 sweeps per chain, 361.5 min
+[score] burn-in 1280/4096 sweeps per chain, 445.4 min
+[score] burn-in 1536/4096 sweeps per chain, 536.7 min
+[score] burn-in 1792/4096 sweeps per chain, 626.2 min
+[score] ShastrySutherland/square_144_P_J0.7_Jd1: PT exchange on the J1 and J2 graph (distance <= 2), 256 chains x 16 replicas; budget 65536 samples; cap 30.0 h; seed 51440731
+[score] continued after 1792 burn-in sweeps and 0 blocks, 626.2 min so far
+[score] burn-in 2048/4096 sweeps per chain, 748.9 min
+[score] burn-in 2304/4096 sweeps per chain, 837.2 min
+[score] burn-in 2560/4096 sweeps per chain, 923.9 min
+[score] burn-in 2816/4096 sweeps per chain, 1002.0 min
+[score] burn-in 3072/4096 sweeps per chain, 1081.1 min
+[score] burn-in 3328/4096 sweeps per chain, 1169.8 min
+[score] burn-in 3584/4096 sweeps per chain, 1246.2 min
+[score] burn-in 3840/4096 sweeps per chain, 1324.4 min
+[score] burn-in 4096/4096 sweeps per chain, 1407.7 min
+[score] local-energy check (block 0): max |dE| 1.18e-11, pass True, 512 rows per call (too few rows for a larger batch)
+[spin] block 1: spikes (see pair-ss144-002/first.diagnostics.json)
+[spin] block 3: sqrt_below_3 (see pair-ss144-002/first.diagnostics.json)
+[spin] block 3: pct1_below_3 (see pair-ss144-002/first.diagnostics.json)
+[score] 16384 samples, 1431.2 min, E_total -221.815890, sigma_total 0.0299
+[score] 32768 samples, 1452.8 min, E_total -221.803286, sigma_total 0.0225
+[score] 49152 samples, 1475.6 min, E_total -221.819385, sigma_total 0.0221
+[score] 65536 samples, 1497.0 min, E_total -221.810927, sigma_total 0.0159
+[score] research E/site -0.38508842 +- 2.8e-05, status warn, qualified True, 65536 samples, 24.95 h

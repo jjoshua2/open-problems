@@ -517,6 +517,7 @@ J1J2/square_64_P_1,not submitted,-0.696306,0.000129,sampling,,log/2026-12-28-X-j
 J1J2/triangular_100_P_0.125,not submitted,-0.510630,0.000111,sampling,,log/2026-12-25-X-j1j2-tri100-sq100-vmc-Hubbard.md
 J1J2/triangular_196_P_0.125,entered,-0.51042676,3.72e-05,warm-up review,326,entry text of #326
 J1J2/triangular_400_P_0.125,entered,-0.509561,0.000127,sampling,327,entry text of #327
+ShastrySutherland/square_144_P_J0.7_Jd1,not submitted,-0.38509289321842,0.0000190835,sampling,,log/2027-01-01-X-ss144-j07-first-order-pair-Hubbard.md
 ShastrySutherland/square_256_P_J0.7_Jd1,entered,-0.38607988,3.55e-05,warm-up review,244,log/2026-12-24-X-weak-magnets-ss16-CLAUDE.md
 TFIsing/square_100_O_3,entered,-3.1699812074230094,,deterministic,161,entry text of #161
 TFIsing/square_121_O_2,entered,-2.400760103317377,,deterministic,229,log/2026-12-23-Q-19-ising-11x11-Claude.md

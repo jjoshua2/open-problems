@@ -1,0 +1,23 @@
+[score] ShastrySutherland/square_144_P_J0.7_Jd1: second sampler: Metropolis exchange on the J1 and J2 bonds, 1024 chains, no tempering; budget 65536 samples; cap 30.0 h; seed 88210963
+[score] burn-in 256/4096 sweeps per chain, 8.1 min
+[score] burn-in 512/4096 sweeps per chain, 16.2 min
+[score] burn-in 768/4096 sweeps per chain, 24.5 min
+[score] burn-in 1024/4096 sweeps per chain, 38.2 min
+[score] burn-in 1280/4096 sweeps per chain, 46.7 min
+[score] burn-in 1536/4096 sweeps per chain, 55.7 min
+[score] burn-in 1792/4096 sweeps per chain, 64.5 min
+[score] burn-in 2048/4096 sweeps per chain, 72.9 min
+[score] burn-in 2304/4096 sweeps per chain, 81.8 min
+[score] burn-in 2560/4096 sweeps per chain, 90.5 min
+[score] burn-in 2816/4096 sweeps per chain, 99.8 min
+[score] burn-in 3072/4096 sweeps per chain, 108.4 min
+[score] burn-in 3328/4096 sweeps per chain, 117.1 min
+[score] burn-in 3584/4096 sweeps per chain, 125.9 min
+[score] burn-in 3840/4096 sweeps per chain, 134.2 min
+[score] burn-in 4096/4096 sweeps per chain, 143.2 min
+[score] local-energy check (block 0): max |dE| 2.76e-12, pass True, 512 rows per call (too few rows for a larger batch)
+[spin] block 1: sqrt_below_3 (see pair-ss144-002/second.diagnostics.json)
+[spin] block 1: pct1_below_3 (see pair-ss144-002/second.diagnostics.json)
+[spin] block 1: spikes (see pair-ss144-002/second.diagnostics.json)
+[score] 65536 samples, 146.8 min, E_total -221.815873, sigma_total 0.0152
+[score] research E/site -0.38509700 +- 2.6e-05, status warn, qualified True, 65536 samples, 2.45 h

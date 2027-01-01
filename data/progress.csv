@@ -1420,7 +1420,7 @@ QDot2D/harmonic_90_O_45_45_w0.28,QDot2D,unscorable,False,799.187,0.005,,,,,,,,
 QDot2D/harmonic_90_O_45_45_w0.5,QDot2D,unscorable,False,1195.025,0.009,,,,,,,,
 QDot2D/harmonic_90_O_45_45_w1,QDot2D,unscorable,False,1946.27,0.01,,,,,,,,
 ShastrySutherland/square_100_P_J0.8_Jd1,ShastrySutherland,untouched,True,-0.44934199999999996,4e-06,,,,,,,,
-ShastrySutherland/square_144_P_J0.7_Jd1,ShastrySutherland,untouched,True,-0.38359354,1.82e-05,,,,,,,,yiannosste
+ShastrySutherland/square_144_P_J0.7_Jd1,ShastrySutherland,progress,True,-0.38359354,1.82e-05,-0.38509289321842,1.90835e-05,0.3909,True,sampling,,log/2027-01-01-X-ss144-j07-first-order-pair-Hubbard.md,yiannosste
 ShastrySutherland/square_144_P_J0.8_Jd1,ShastrySutherland,untouched,True,-0.449078,,,,,,,,,
 ShastrySutherland/square_196_P_J0.8_Jd1,ShastrySutherland,untouched,True,-0.44892899999999997,,,,,,,,,
 ShastrySutherland/square_256_P_J0.7_Jd1,ShastrySutherland,entered,True,-0.37642,,-0.38607988,3.55e-05,2.566,True,warm-up review,244,log/2026-12-24-X-weak-magnets-ss16-CLAUDE.md,
