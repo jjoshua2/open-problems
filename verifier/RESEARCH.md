@@ -5,6 +5,16 @@ Use this branch to decide which states merit a full submission check. The
 ships a pinned copy of the runtime and the agent launcher. A single pull of that branch is enough.
 Only QMBL can report an official measurement. Never mix these scorecards with upstream cards.
 
+## Research-stable 2.12.0
+
+Use this revision for new runs. Resume existing jobs with the exact runtime, inputs and command that started them.
+Since 2.11.0, `--plain` spin scores and pairs save progress about every 30 minutes, during warm-up and production,
+and the same command continues from the save. A save from another state, settings or verifier version is refused.
+An unbroken `--plain` run samples as before. Spin-half MPS sampling checks size their batches from the largest
+charge sector and the QR workspace under the existing memory ceiling, keep every draw, and report a check that
+cannot fit as skipped. `--plain` keeps the original sampling batches. The other changes since 2.11.0 are test
+fixtures and the GitHub test groups.
+
 ## Research-stable 2.11.0
 
 Use this revision for new runs. Resume existing jobs with the exact runtime, inputs and command that started them.
@@ -40,6 +50,15 @@ Pairing also checks the chosen instance and units before comparing energies.
   A dense Ising check can reuse single-spin environments. The Hamiltonian still
   supplies the connected rows. Each sampled row has a directly recomputed flip
   and the whole chunk falls back on disagreement. See sampling.single_flip_rows.
+  Unrotated spin-half blocks size the sampling work from the largest charge sector
+  and the QR workspace, under the existing 8 GB ceiling. See cost.spin_sampling.
+  A complex QR carry can promote real tensors. For mixed storage the budget
+  includes a complex128 canonical copy in addition to the original blocks.
+  The sampler keeps every draw, tiles NetKet connections and evaluates all
+  nonzero matrix elements. A sector or connection list that cannot fit is
+  reported as a skipped check. The independent total-spin-z check reuses
+  stored Sz blocks while contracting its own operator. Use --plain for the
+  original sampling batches and a separately loaded Sz plan.
 * Use an explicit, well-conditioned active orbital frame if the full basis is
   refused. Conditioning and direct Coulomb and exchange probes are diagnostics
   and cannot certify total energy error. A submitted Gaussian kernel must
@@ -1265,6 +1284,15 @@ errors. These are consistency checks on local evidence. They cannot authenticate
 files, validate transitive imports or eliminate selection bias.
 
 ## Reproduce the checks in a full checkout
+
+GitHub runs every test file on each pull request and on each push to `research-stable` (`.github/workflows/tests.yml`), split into groups
+that run side by side. Some files hold checks that run only when they are started as scripts, covered by `scripts` and the three `adapter-*` jobs. Each adapter job also checks the Flax reference. A branch named `ci/...` runs them without a pull request. `python tests/ci.py GROUP` is the same on your own machine.
+The adapter CLI checks compare 16,384 or more draws to full summation. The JAX job requires a qualified spin result with the normal warm-up.
+The other jobs compare 256-sweep spin screens against Flax, including any failed gates.
+The H10 comparison against Hartree–Fock uses 32 test sweeps and 8,192 draws. Its qualification and four-sigma checks still apply.
+The large impurity test runs alone after the parallel scripts. Only Julia is optional among the requested CI adapters.
+Test files outside `tests/`, such as those of an experiment, run in `rest`. The TeNPy checks of `tests/test_mps.py` run in `scripts`.
+The full pairs behind `QMBL_FULL_PAIR=1` and `QMBL_LOWER_FULL=1` stay out and show as skipped.
 
 ```bash
 python -m pip install -r requirements-test.txt -r requirements-mps.txt

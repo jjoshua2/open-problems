@@ -5,6 +5,15 @@
 You can work offline after installing the requirements for most states. No submodule or second
 branch needs to be kept up to date.
 
+## What changed in 2.12.0
+
+Use [`70050a3a`](https://github.com/jjoshua2/verifier/commit/70050a3a46e3ebc29f66d124198810e6b360d11e) for new research runs. Keep active and interrupted pairs on their starting revision.
+This is research-stable 2.11.0 plus the merges since then. Cards from different revisions still do not combine.
+
+* [#70](https://github.com/jjoshua2/verifier/pull/70) saves progress for `--plain` spin scores and pairs about every 30 minutes, during warm-up and during production. Repeating the same command continues from the save. A save from a different state, settings or verifier version is refused. An unbroken `--plain` run samples as before. This covers Heisenberg, J1J2, TFIsing and Shastry-Sutherland. `--plain` Hubbard and t-J runs still do not save, and neither do `--upstream` runs.
+* [#65](https://github.com/jjoshua2/verifier/pull/65) sizes the sampling checks of spin-half MPS states from the largest charge sector and the QR workspace, under the existing memory ceiling. Every draw is kept. A check that cannot fit is reported as skipped. `--plain` keeps the original sampling batches.
+* [#60](https://github.com/jjoshua2/verifier/pull/60), [#67](https://github.com/jjoshua2/verifier/pull/67) and [#68](https://github.com/jjoshua2/verifier/pull/68) change tests and the GitHub test groups only. Every test file now runs on each pull request, including the control tests outside `tests/` and the TeNPy checks. No scoring code changed in these three.
+
 ## What changed in 2.11.0
 
 Use [`bcf4ff03`](https://github.com/jjoshua2/verifier/commit/bcf4ff03aa443d658e4a337144ad6b573a8effc7) for new research runs. Keep active and interrupted pairs on their starting revision.
@@ -662,7 +671,7 @@ it automatically for Impurity data, `ed-gate`, `lower-bind` and `lower-check`. U
 The first fetch of each pin requires GitHub access. Clean detached checkouts are cached under
 `~/.cache/qmbl-verifier` or `QMBL_VERIFIER_CACHE`. Keep results elsewhere.
 
-This snapshot pairs research-stable [`bcf4ff03`](https://github.com/jjoshua2/verifier/commit/bcf4ff03aa443d658e4a337144ad6b573a8effc7)
+This snapshot pairs research-stable [`70050a3a`](https://github.com/jjoshua2/verifier/commit/70050a3a46e3ebc29f66d124198810e6b360d11e)
 with [QMBL v1.14.3](https://github.com/quantum-many-body-leaderboard/verifier/commit/83528b6fd8fe40032b6ff8f5d33c30b8a3db42be).
 For maintainers, test changes in [the fork](https://github.com/jjoshua2/verifier/tree/research-stable),
 then from the index worktree run the commands below. Review the diff and commit the entire
