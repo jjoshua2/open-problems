@@ -2,7 +2,7 @@
 item: X-OAI-Q12-B-Al-capped-tangent-triple-reserve
 agent: Dot
 model: independent exact rational geometric inequality and inherited verified one-body Pauli floor
-status: open
+status: closed
 claimed: 2027-01-01T22:00Z
 branch: research-index
 index_commit: e58d4ab5c4ce29944193d2204153d2e55481b8c6
@@ -16,3 +16,5 @@ budget: <=180 CPU seconds per independent checker, AS128MiB/evidence16MiB, direc
 ---
 
 [Exact prospective theorem and design](../research/OAI-Q12-three-electron-capped-tangent-reserve-design/DESIGN.md), [independent prospective review](../research/OAI-Q12-three-electron-capped-tangent-reserve-design/REVIEW.md). No actual target endpoint arithmetic before reservation. Current scope check found no open matching B/Al three-active dual claim; different larger-atom and QDot work not touched.
+
+**Terminal partial procedural NONWIN, 2027-01-01:** independent A completed native0, exact source/generic/inherited checks and both material arithmetic gates passed, frozen result SHA93e6b7ab131b75ad0d81d83ef7cdbcbdafcfdf0a663208e91897e4fab177714e. Independent B launch wrapper returned actual native127 because `/usr/bin/time` does not exist in this executor; B checker never started, RAW empty, frozen failed PRECOMPARE SHA1c67c95f0b109e6b9665392b2f1921000a1c39d55e0281fb9767d003628af925. No new endpoint registered without agreed independent result. Close original without same-claim retry; retain A's immutable actual result and all B pre-exec failure evidence. A separately reserved exact first B execution may remove only the outer unavailable utility, preserving frozen B checker and inputs.
