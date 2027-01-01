@@ -12,7 +12,7 @@ system: Unrelated generic directed tensor arithmetic, shape-only synthetic sourc
 method: fixed shape streamed directed proof path, explicit roundoff and local operator/trace transport, complete source arithmetic census and measured full-schedule forecast
 prior: source-only original J0 upper HOLD and verified J125 TDL lower separate
 baseline: no independent robust J0 upper or proven capacity
-control: 40 of45 controls passed, 66095 contiguous partial arithmetic rows, full seam invariant abort
+control: passed 40 of45 exact named generic controls, 66095 contiguous partial arithmetic rows, full seam invariant abort
 comparison: no full generic control, benchmark, capacity verdict or target result
 retry: none in locked reservation; prospective scalar representation engineering only if separately reviewed
 outcome: failed
