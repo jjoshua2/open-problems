@@ -8,8 +8,8 @@ core_hours: one CPU; fresh generic run 6.5 seconds; pretarget failure only
 gain: none; fresh generic complete PASS but actual metadata source pin invalid
 date: 2027-01-01
 index_commit: 3fe31ec2e603f59c26563ba4383d56de78661465
-system: Finite planar Coulomb/harmonic N3 confinement omega0.25 to0.28, 2+1 and full spin multiplets
-method: Independently validated generic control integration and actual inherited metadata source pin before matched historical bridge and Cartesian Schur proof
+system: Finite planar Coulomb/harmonic N3 continuous confinement QDot2D/harmonic_3_O_2_1_w0.25 and QDot2D/harmonic_3_O_2_1_w0.28, fixed 2+1 and full spin multiplets
+method: Newly distinct independent fixed-ray Cartesian exact Schur proof integrating completed independently validated generic controls plus actual frozen inherited metadata controls.
 prior: Original adjacent pretarget invalid7e3f2cbf; explicit control invalid e5d35082; generic engineering PASS3fe31ec2
 baseline: Prior .28-.444445 proof unchanged; separate sealed forward candidate not read
 control: Fresh exact 183 generic cases/2039 mutations/2230 events all pass; actual m1 expected-file SHA had only 62 hex digits, pin failed closed before complete actual controls, no matched bridge or target
