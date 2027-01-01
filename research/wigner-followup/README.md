@@ -96,3 +96,7 @@ python3 -B finite/finite_audit.py
 In the notation of FORCE, set $A_0=11/50$, $H_0=36\kappa$. Before minimizing in (F1) we have $A_0\le43\mathcal D+2\sqrt{\mathcal D K/H_0}$. For fixed $K$ the least permitted $\mathcal D$ is
 $u(K)=[A_0/(\sqrt{K/H_0+43A_0}+\sqrt{K/H_0})]^2$.
 Implicit differentiation gives $-u'(K)\le u(K)/K\le A_0/(43K)$. On all rows the free-shell minimum $K_*=2\pi K_F$ satisfies $K_*/(2\ell)> A_0/43$, so $u(K)+K/(2\ell)$ increases on the allowed half-line. Use $K_*$ once in this joint expression. The script checks the period guard and both sides of the comparison with the earlier [triangular bracket](../certified-Wigner-corrected-scalar-calibration/CROSSCOMPARE.json). This diagnostic was added by the coordinator and is separate from the independent signed-certificate audit.
+
+## Explicit harmonic-trace coefficient (January 1, 2027)
+
+[Two-moment safety floor and exact replay](HARMONIC-TWO-MOMENT-SAFETY-FLOOR.md): the reviewed harmonic-trace theorem gives a strict asymptotic lower coefficient above **0.721 Ha/e** on r_s^-3/2, using Parseval, Hölder, and exact rational lattice sums, without full Brillouin-zone quadrature. Independently reviewed and separately replayed. Conditional on the cited primary input, not an equality or finite-density record.
