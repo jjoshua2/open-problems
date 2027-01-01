@@ -1,0 +1,9 @@
+gauge and degree identities
+O4 U=2.0 flipKp=0.0e+00 keepKc=0.0e+00 deg_ident=0.0e+00 Kp=-0.524138 |Kp|/D=0.861601 deg/D=1.092626 Ndd/D=0.993948
+P4 U=2.0 flipKp=0.0e+00 keepKc=0.0e+00 deg_ident=0.0e+00 Kp=-0.000000 |Kp|/D=0.000000 deg/D=1.707107 Ndd/D=1.146447
+O6 U=2.0 flipKp=0.0e+00 keepKc=0.0e+00 deg_ident=0.0e+00 Kp=-1.087499 |Kp|/D=1.144349 deg/D=1.415460 Ndd/D=0.997849
+P6 U=2.5 flipKp=0.0e+00 keepKc=0.0e+00 deg_ident=0.0e+00 Kp=-1.697009 |Kp|/D=1.738736 deg/D=1.979061 Ndd/D=1.010469
+O8 U=2.0 flipKp=0.0e+00 keepKc=0.0e+00 deg_ident=0.0e+00 Kp=-1.664277 |Kp|/D=1.284114 deg/D=1.568006 Ndd/D=1.000260
+P8 U=2.0 flipKp=0.0e+00 keepKc=0.0e+00 deg_ident=0.0e+00 Kp=-1.548047 |Kp|/D=1.252527 deg/D=1.853177 Ndd/D=1.073411
+P10 U=2.0 flipKp=0.0e+00 keepKc=0.0e+00 deg_ident=0.0e+00 Kp=-3.100930 |Kp|/D=1.733583 deg/D=1.979862 Ndd/D=1.010069
+O10 U=2.0 flipKp=0.0e+00 keepKc=0.0e+00 deg_ident=0.0e+00 Kp=-2.247547 |Kp|/D=1.367442 deg/D=1.656604 Ndd/D=1.001699

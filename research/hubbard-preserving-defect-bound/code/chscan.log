@@ -1,0 +1,8 @@
+P 6 max channel/delta 0.5132 (5, (3, 4))
+P 10 max channel/delta 0.5123 (4, (8, 9))
+P 8 max channel/delta 0.5025 (8, (7, 0))
+O 6 max channel/delta 0.6279 (20, (3, 4))
+O 8 max channel/delta 0.6206 (20, (1, 2))
+O 10 max channel/delta 0.6171 (20, (1, 2))
+O 4 max channel/delta 0.6501 (20, (1, 2))
+O 12 max channel/delta 0.6152 (20, (9, 10))
