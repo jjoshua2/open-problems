@@ -12,3 +12,6 @@ Work in progress, no certificate claimed yet.
 - `verpd_fast.py`: Rump-type PD certificate, ||I - G* A G||_F < 1, evaluated in float64 with a proven rounding-error bound (gamma bounds, outward rounding). Agrees with the exact Fraction check on N=3 and N=4 blocks, including shifts 1e-9 below the lowest eigenvalue. Not-PD is certified exactly by a dyadic vector with nonpositive quadratic form (`verpd.py`).
 - V=10 control rerun (`v10.log`): N=0..6 intervals contain the recorded V=10 values (E2, E3, E4, E5, E6). N=6 took 452 s.
 - Hull decision rewritten so a 'ground' verdict requires a nonempty open mu interval certified by directed bounds.
+
+## Update 22:45 ET
+- V=10 control reached N=7: [-1.316451443000, -1.316451384579]. N=8 running. Fixes: shift scaling uses the exact rational denominator; blocks certified above the sector are tested at the Rayleigh upper rounded up to 1e-9.
