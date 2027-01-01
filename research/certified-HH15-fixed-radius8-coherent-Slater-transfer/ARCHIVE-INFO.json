@@ -1,0 +1,58 @@
+{
+  "archive_sha256": "7c912a53c2f3c4692c7218ed4e587aa3fdb91cbcc1f07edaed1aca221f95259a",
+  "archive_size_bytes": 426532,
+  "member_count": 30,
+  "parts": [
+    {
+      "base64_sha256": "33b1137d4bc328a99f66bec8b323e4eb35f7d5f31241fa1c9c6af977abc166fc",
+      "path": "evidence.tar.gz.part-00.b64",
+      "raw_sha256": "f8de22b5955e69f478fae8be8147bd7926b67b80e1ff73c1b0967e6b78ff4a92",
+      "raw_size": 400000
+    },
+    {
+      "base64_sha256": "e672641e76d855cb88362b759d818a1a1a89b94008e5a63af5815499a3a61935",
+      "path": "evidence.tar.gz.part-01.b64",
+      "raw_sha256": "ca8537f3aa38e5d13daa7b071b6bdae888e838732469d41ea21c4a52999e5f92",
+      "raw_size": 26532
+    }
+  ],
+  "redactions": [
+    {
+      "file": "A/AUTH.json",
+      "original_sha256": "eeb9514600986e89a5847d8a610113054be88314ac417a13e8afc4b6ab1184bf",
+      "public_sha256": "2938b1a23927f88179eeb6cc643ef1fa9d4265c019ee895a2a28e1884e6efe1f",
+      "reason": "private path prefixes only"
+    },
+    {
+      "file": "A/SOURCE-REVIEW.md",
+      "original_sha256": "a8d3cebbdc35b739cea31ea0bc5f763d47c87f5a4560732a2f40c44e3eef62b1",
+      "public_sha256": "3c82318090d3847b679c996ec2a746671e11a7d41c5a0c89b5727217d8d7e36b",
+      "reason": "private path prefixes only"
+    },
+    {
+      "file": "B/AUTH.json",
+      "original_sha256": "4b68cb427f2be87dc8331f9c4409bd075863e22c50d8d93dde23cdb8c574a6bf",
+      "public_sha256": "60b325f7fd37bb12793eae9614142bdd49898f06d962f0b581257814d8af660b",
+      "reason": "private path prefixes only"
+    },
+    {
+      "file": "B/SOURCE-CONTRACT.md",
+      "original_sha256": "c5551e18277640c177421a6537ebc892ce3020178266f83504a3ebb5ec1637bd",
+      "public_sha256": "206f672d81085e7bd5b6ef6592a6d7bcdfe5e0ad09e750bad2c2c1d7879e2ad3",
+      "reason": "private path prefixes only"
+    },
+    {
+      "file": "hh15-direct-laneA-root.py",
+      "original_sha256": "1af2d6cc011b077cc818e86c37ef9f64412548bc56feee1f21c639422745270a",
+      "public_sha256": "bc3417c255e206471a49bf3bc82264876b9eb9be814deb6b8210e4103c6b5063",
+      "reason": "private path prefixes only"
+    },
+    {
+      "file": "hh15-direct-laneB-root.py",
+      "original_sha256": "7072571e0d43b044ff63ba5783afdbd79f7e54aeaebc26f4fec885cc7f68b076",
+      "public_sha256": "43e7606daff44d3ebd20d5c11800ffeebea8eed7200cfef74f8f9e71769bb0a5",
+      "reason": "private path prefixes only"
+    }
+  ],
+  "source_only_redaction": "Public copies preserve mathematical sources/inputs/outputs except listed private path prefixes; original source prelocks require path reconstruction and fresh authorization for new runs. Native output bytes exact."
+}
