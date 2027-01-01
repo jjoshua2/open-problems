@@ -1,6 +1,8 @@
 # Local triangular order from Gaussian comparison
 
-**Research proof for independent review • 2027-01-01 • HEG2D**
+**Research proof with two bounded independent mathematical reviews • 2027-01-01 • HEG2D**
+
+[Independent reviews](INDEPENDENT-REVIEW.md) found no obstruction to the local-rigidity and quantum-correction reductions, conditional on the exact cited OpenAI family 090 theorem/atomic construction. The reviewers independently inspected the pinned source theorem; neither built the complete Lean development nor established a finite numerical correction coefficient.
 
 If the scaled electrostatic energy is close to its triangular minimum, nearly every point has six neighbors close to the right distance, at nearly 60° intervals. The estimate applies to the **original** point configuration, including arbitrarily close pairs. Combining it with a quantum trial gives local order in the dilute limit for compatible triangular boxes and for growing square boxes.
 
@@ -13,7 +15,7 @@ If the scaled electrostatic energy is close to its triangular minimum, nearly ev
 
 The quantum claims concern the pure periodic planar $1/r$ gas with uniform neutralizer, Hartree kinetic energy and specified spin populations. The correction is bracketed in order on compatible boxes with shortest scaled period $>3a$, and on square boxes in the thermodynamic-first dilute limit. The two energy terms must each have this order for sufficiently accurate states in the regimes specified in the proof. No numerical coefficient of the correction was found.
 
-**Limits.** This does not prove long-range translational order, a common orientation, a transition density or a phase for a finite benchmark cell. Even the explicit fixed-tolerance constant at $\epsilon=.001$ is about $6.3\times10^{52}$. The result is asymptotic. The proof extensions here have not undergone independent review or Lean formalization. No certified register, leaderboard row or submission was changed.
+**Limits.** This does not prove long-range translational order, a common orientation, a transition density or a phase for a finite benchmark cell. Even the explicit fixed-tolerance constant at $\epsilon=.001$ is about $6.3\times10^{52}$. The result is asymptotic. The proof extensions have passed bounded independent source/logic screens, conditional on the external theorem; they have not undergone complete Lean formalization or formal external acceptance. No certified register, leaderboard row or submission was changed.
 
 ## What changed
 
