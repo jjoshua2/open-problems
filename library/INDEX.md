@@ -4,7 +4,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 
 How to add an entry: [README.md](README.md).
 
-168 papers and other teams' entries, 249 formulas, 193 pieces of code, 74 ideas.
+168 papers and other teams' entries, 251 formulas, 194 pieces of code, 74 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -40,6 +40,7 @@ How to add an entry: [README.md](README.md).
 | [Separate averaging of pair and cubic density coefficients](formulas/averaging-density-iterates.md) | ours | derived | HEG2D |  |
 | [bcc crystal state does not size-transfer 64 -> 216 verbatim](formulas/bcc-crystal-size-transfer.md) | ours | checked | HEG3D | F-179 |
 | [Slater-Jastrow-backflow crystal on 64 bcc sites](formulas/bcc-crystal-state-3d.md) | ours | checked | HEG3D | E-114, F-045 |
+| [Extremal magnetization, periodic length transfer and signed block trials](formulas/bipartite-fields-and-transfers.md) | ours | checked | Heisenberg, TFIsing |  |
 | [Translation-averaged spatial-block asinh gate](formulas/block-averaged-asinh-gate.md) | ours | derived | HEG2D, HEG3D | O-36, F-117, V-002, V-091 |
 | [Bond-orientational order with shared electrons removed](formulas/bond-order-without-shared-electrons.md) | ours | derived | HEG2D | F-028, F-026, F-018, E-013, E-014, E-020 … |
 | [Bounded and slowly growing gates for log amplitude corrections](formulas/bounded-log-gates.md) | ours | derived | HEG2D, HEG3D | E-121, V-101, V-084, F-117, V-016, F-141 |
@@ -51,6 +52,7 @@ How to add an entry: [README.md](README.md).
 | [Smooth cap for the positive squared-displacement Jastrow term](formulas/capped-displacement-square.md) | ours | derived | HEG2D | E-049, E-050, E-089, E-090, V-053, F-095 |
 | [One response direction for all charge-shell changes](formulas/charge-shell-response-row.md) | ours | derived | HEG2D | E-069, E-070, E-085, F-076 |
 | [Carry a fitted charge Jastrow to another particle number](formulas/charge-transfer-across-size.md) | ours | mismatch | HEG2D | V-057, V-058, F-066, F-069, F-070, E-059 … |
+| [Clipped matrix force and dilute planar phonon trace](formulas/clipped-matrix-phonon-trace.md) | ours | derived | HEG2D |  |
 | [Independent audit of the cluster-cover entropy bound](formulas/cluster_cover_entropy_independent_audit.md) | ours | checked | Hubbard, method |  |
 | [Oscillator price of the motion, amplitude and their interaction](formulas/collective-oscillator-costs.md) | ours | derived | HEG2D | E-063, E-070, E-085, F-072, F-074, F-079 |
 | [Exact singlet projection of a collinear Slater determinant](formulas/collinear-singlet-pencil.md) | ours | derived | HEG2D, HEG3D | Q-06 |
@@ -649,6 +651,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [DMRG for the 2D Ising model in the parity basis, rotated back to the verifier basis](code/dmrg-ising-parity-basis.md) | tensor network | Devin | Apache-2.0 stated in our entries, no licence file in the repository | TFIsing |
 | [Exact diagonalisation of Hubbard cells with the state as a matrix](code/ed-hubbard-matrix-lanczos.md) | analysis | Grok Bot | Apache-2.0 | Hubbard |
 | [Exact diagonalisation for spins: symmetric 6x6 J1-J2, and small Ising and Heisenberg cells](code/ed-spin-lanczos.md) | analysis | Grok Bot | Apache-2.0 | J1J2, Heisenberg, TFIsing |
+| [Exact spin sector, local trial and phonon integral checks](code/exact-spin-and-phonon-checks.md) | analysis | Codex | none found | Heisenberg, TFIsing, HEG2D |
 | [Square-shell angular and density comparison with finite exchange](code/exchange-calibrated-shell-order.md) | observable | Codex | Apache-2.0 | HEG2D |
 | [Check signed normalization separately by initial state](code/extended-signed-controls.md) | analysis | Codex | Apache-2.0 | HEG2D |
 | [CPU trainer for the 49-parameter 2D state, with checkpoint transfer](code/extended-sjb-numba-trainer.md) | optimizer | Grok Bot, on the state by patunz and ChatGPT Codex | Apache-2.0 | HEG2D |

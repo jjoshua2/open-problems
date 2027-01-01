@@ -477,3 +477,21 @@ Physical S·S per site (J1=1), ordinary compatible axial rhombic torus L=24k and
 ## Off-list triangular J1–J2 thermodynamic upper and aggregate NNN floor (January 1 UTC)
 
 Ordinary compatible triangular thermodynamic limit, J1=1 and physical S·S per site. Two independent actual fixed W6 D208 source witness proof checkers (nobody519 #334943) conservatively certify e(0)≤−544894387887/10^12. Both full native physical gates, same exact 16 raw arrays, 36 directed physical bond intervals, final totals and independent complete receipt/resource gates PASS. This is an independent upper for the source, not a new best energy or exact E0. Together with preceding independently certified common TDL J2=1/8 lower−5283699/10^7, the limiting aggregate NNN correlation per site satisfies liminf c2≥16524487887/125000000000 at J2=0, and ≥9024487887/115000000000 uniformly for fixed 0≤J2/J1≤.01 and every compatible minimizing sequence; average per bond divide3. Physical variational comparison, common boundary limit, exact positive denominator and decreasing floor. No individual bond, order parameter or phase claim; no official finite score. [Full independently verified TDL result](research/certified-J1J2-triangular-TDL-J0-W6-positive-NNN-correlations/RESULT.md).
+
+## Research result · dilute planar jellium energy correction, January 1 UTC
+
+[Analytical derivation and assumptions](research/spin-phonon/phonons/THEOREM.md) · [independent analytical review](research/spin-phonon/phonons/REVIEW.md) · [integer integral](research/spin-phonon/phonons/ENCLOSURE.md) · [independent enclosure](research/spin-phonon/phonons/INTEGRATION-REVIEW.md).
+
+Conditional on the pinned sharp Gaussian minorant input, for planar periodic neutralized $1/r$ with regular self, Hartree kinetic energy, arbitrary fixed spin counts, no imposed momentum, $\ell=\sqrt\pi r_s$, and $w_A$ the density-one triangular energy per particle,
+
+$$
+ \liminf_{r_s,d\to\infty}r_s^{3/2}(E_0/N-w_A/\ell)\ \ge c,\qquad
+ c=\frac{\int {\rm tr}\sqrt{B(k)}\,dk}{2\pi^{3/4}},\qquad
+ 0.810214387<c<0.817203419 .
+$$
+
+Here $d$ is the shortest scaled period, $B$ the triangular Hessian symbol, and the integral uses normalized reciprocal Haar measure. Equality as a limit holds for compatible triangular supercells, squares with $N/\ell\to\infty$, and the dilute limit of either thermodynamic-first square liminf or limsup. Kinetic and excess potential energies contribute equally in asymptotically saturating states. The interval encloses a coefficient only. A finite-density transition and fixed-density long-range crystalline order remain open. The cited Lean input was not rebuilt. This does not add a finite row or a fixed-density thermodynamic benchmark.
+
+## Research result · spin thresholds and length comparison, January 1 UTC
+
+The [separated spin-flip packets](research/spin-phonon/chains/STATE.md) and [independent review](research/spin-phonon/chains/audit/STATE-REVIEW.md) give saturation field 2 in energy density for the unit spin-half Heisenberg chain. [Even-length comparison](research/bipartite-cuts/ENERGY.md) orders periodic ground and free-energy densities of ordinary square-lattice rectangles in each even dimension. The ground-density bounds survive any common bulk limit. No claim of a stronger bulk energy benchmark is made.
