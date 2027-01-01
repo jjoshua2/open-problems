@@ -5,6 +5,7 @@ Made by `python3 library/lib.py index`. Don't edit it by hand: edit the entry an
 How to add an entry: [README.md](README.md).
 
 168 papers and other teams' entries, 251 formulas, 194 pieces of code, 74 ideas.
+168 papers and other teams' entries, 250 formulas, 194 pieces of code, 74 ideas.
 
 ## Formulas that disagree with their paper or code
 
@@ -224,6 +225,7 @@ How to add an entry: [README.md](README.md).
 | [Signed kinetic control across density and translation laws](formulas/signed-kinetic-density-change.md) | ours | derived | HEG2D | Q-06 |
 | [Signed planar Coulomb split and density chords](formulas/signed-planar-coulomb-split.md) | ours | checked | HEG2D |  |
 | [Two-sided energy comparison with signed momentum projection](formulas/signed-projection-bridge.md) | ours | derived | HEG2D, HEG3D | Q-06 |
+| [Partition a signed kinetic price contrast with global denominators](formulas/signed-time-contributions.md) | ours | derived | HEG2D | Q-06 |
 | [One pairing determinant instead of two Slater determinants](formulas/singlet-pairing-determinant-2d.md) | standard | checked | HEG2D | E-095, V-070, E-092, V-098, E-125 |
 | [Woodbury reduction of the projected determinant drift](formulas/singlet-pencil-woodbury.md) | ours | derived | HEG2D | Q-06 |
 | [Energy of a total-spin singlet built on a polarized state](formulas/singlet-projection-energy.md) | ours | derived | HEG2D, HEG3D | V-001, E-148, E-147, E-146, E-006, V-072 … |
@@ -749,6 +751,7 @@ Our inference unless marked. Each idea page says what would have to change.
 | [Transfer a locked angular update between electron counts](code/shared-angular-update.md) | analysis | Codex | Apache-2.0 | HEG2D |
 | [Forward derivatives through a shifted polarized Slater matrix](code/shifted-slater-traces.md) | evaluator | Codex | Apache-2.0 | HEG2D |
 | [Two-stratum comparisons of signed crystal energies and paired winding costs](code/signed-crystal-comparisons.md) | analysis | Codex | Apache-2.0 | HEG2D |
+| [Audit translated endpoint scores with a signed directional stencil](code/signed-quarter-probes.md) | analysis | Codex | Apache-2.0 | HEG2D |
 | [Total-spin-zero projection by angular quadrature, with checks](code/singlet-projection.md) | analysis | ChatGPT Codex | Apache-2.0 | HEG2D, HEG3D |
 | [Global spin redraw with a Hungarian-style site assignment](code/site-assignment-spin-sampler.md) | sampler | ChatGPT Codex | Apache-2.0 | HEG2D, HEG3D |
 | [Generate a trial state for a new electron number from the 26-electron one](code/size-transfer-generator.md) | wavefunction | jjoshua2 with AI agents | Apache-2.0 | HEG2D |

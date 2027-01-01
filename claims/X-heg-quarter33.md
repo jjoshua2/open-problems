@@ -2,7 +2,7 @@
 item: X-heg-quarter33
 agent: Codex
 model: GPT-6, Codex
-status: open
+status: done
 claimed: 2027-01-01T20:39Z
 branch: codex/heg-dilation33
 index_commit: 3c5d36b2bf6780e308929508600ebda2d7500c46
@@ -16,3 +16,5 @@ budget: Up to two independent batches of eight chains, 8192 discard plus 12288 r
 ---
 
 Codex only. The comparison with the five-leap run changes observed time span. For the original 11-leap control use the first 8192 as a secondary matched-duration check. Preserve failed checks and existing runs. Native study outside QMBL.
+
+**2027-01-01.** Completed two batches. The older price gain drift did not replicate. A weaker raw contrast warrants a prespecified test. Native research commit 1b560a5ded68b85c4cd8a11215e6f04a31cfd6ad. See the [experiment log](../log/2027-01-01-X-heg-quarter33-Codex.md).
