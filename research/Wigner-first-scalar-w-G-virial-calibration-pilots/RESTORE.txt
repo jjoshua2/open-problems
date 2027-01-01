@@ -1,0 +1,7 @@
+cat part-0000 part-0001 part-0002 part-0003 part-0004 part-0005 part-0006 > proof.tar.zst
+sha256sum proof.tar.zst  # 3c01123114f0c6d1cd16d1854b89b49bee4aa7f9da63b845476ee298cab72c9e
+sha256sum -c TRANSPORT.sha256
+tar --zstd -xf proof.tar.zst
+cd wigner_first_scalar_pilot_public_archive
+sha256sum -c PUBLIC.sha256
+# Native manifests preserved; only A traceback path prefix redacted in public copy. Do not relaunch expired historical scope.
