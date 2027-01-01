@@ -12,7 +12,7 @@ system: Heisenberg/kagome_inf (TDL, spin-half J=1, S·S/site; QMBL raw ×4)
 method: matched corrected 16-spin entropy proof, spin-resolved contribution to partial-trace error reserve, same fixed embedded witness
 prior: original Claude LTS #359114 former stronger source d976b0a231cf08ae7b95e62f0f55e8519d516ae0, independently reviewed full lower archive bbe6ae1316860a62e4c48d1284ff29815e5f377b; FMP #426246 weighted spectral error idea
 baseline: official main and pinned literal blob4500aff3d2dfa85e739f27232a928a0bfcb6b78f; current conservative −0.445996, archived raw −0.44599518664875243 outward −0.4459952, fixed upper −0.4339677; archive SHA 9ce8c07febd4c664f477160895663bd233df552a09e345ab3392dc51698cfb27
-control: all fresh generic69, actual prelock31, fixed old raw reproduced, geometry and independently reviewed logged scalar arithmetic PASS
+control: passed all 69 fresh generic controls, actual prelock 31, exact old raw reproduction, geometry and independent logged scalar arithmetic
 comparison: old raw −.44599518664875243, new raw −.44599024783887546, new outward −.4459903; relative +5µ and absolute −.4459902 fail; conservative registry and upper unchanged
 retry: no retry or promotion under this claim; material test missed, source and evidence preserved
 outcome: failed
