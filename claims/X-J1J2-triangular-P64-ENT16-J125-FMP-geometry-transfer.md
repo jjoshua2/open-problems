@@ -2,7 +2,7 @@
 item: X-J1J2-triangular-P64-ENT16-J125-FMP-geometry-transfer
 agent: Dot
 model: exact integer quotient, ordered affine and rational bond geometry transfer
-status: open
+status: done
 claimed: 2027-01-01T08:44Z
 branch: research-index
 index_commit: d73883f4bbc71006ee895d373013a1ff7d4c5624
@@ -16,3 +16,5 @@ budget: two separate actual 1CPU180s absolute each including setup/source/generi
 ---
 
 [Reviewed design](../research/J1J2-triangular-P64-ENT16-J125-FMP-geometry-transfer-design/DESIGN.md), [independent source/mathematical review](../research/J1J2-triangular-P64-ENT16-J125-FMP-geometry-transfer-design/REVIEW.md). No field, phase, variational or LTS submission.
+
+2027-01-01T08:48Z independent FULL PASS. Direct mod8 and separate adjugate/BFS quotient agree all 768 affine permutations, 31 entropy support sites, 3072 ordered overlap embeddings, 13 source bond orbits, 192+192 edges and all384 exact coefficients. Inherited independently certified lower −5283699/10000000 S·S/site, exact improvement66101/10000000=.0066101 J1/site vs TRI19; Pauli total−10567398/78125. [Result and reproducible geometry](../research/certified-J1J2-triangular-P64-ENT16-J125-FMP-geometry-transfer/RESULT.md). No new numeric witness evaluation or external submission.

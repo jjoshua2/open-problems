@@ -9729,3 +9729,12 @@ Fixed archived entropy cluster at J2/J1=1/8; same frozen full precision L eigens
 | J1J2/triangular_144_P_0.125 | -5283699/10000000 S·S/site | -47553291/156250 (Pauli) | ENT16-FMP-J125 | ready; independent fixed-witness numerical certificate and exact finite geometry |
 | J1J2/triangular_196_P_0.125 | -5283699/10000000 S·S/site | -258901251/625000 (Pauli) | ENT16-FMP-J125 | ready; independent fixed-witness numerical certificate and exact finite geometry |
 | J1J2/triangular_400_P_0.125 | -5283699/10000000 S·S/site | -5283699/6250 (Pauli) | ENT16-FMP-J125 | ready; independent fixed-witness numerical certificate and exact finite geometry |
+
+
+## ENT16-FMP-J125-P64-GEOMETRY — exact heldout finite geometry transfer (January 1 2027 UTC)
+
+Actual literal ordinary triangular periodic L8×8 J2/J1=1/8. Previously left at TRI19 during another experiment, now explicitly released. Same previously independently certified weighted tangent numerical lower −5283699/10^7 J1/site, no raw witness read or new arithmetic on it. New independently checked exact direct mod8 and alternate adjugate/BFS quotient all 768 affine permutations, 31 entropy sites, 3072 ordered placements across four overlaps, 13 C-source bond orbits, all 192+192 physical bonds and 384 coefficients precisely 1/64 and 1/512. Exact physical lower gain .0066101 J1/site vs active TRI19. [Full geometry-only proof and independent comparison](research/certified-J1J2-triangular-P64-ENT16-J125-FMP-geometry-transfer/RESULT.md). Inherited numerical proof with explicit error allowances; geometry exact, no variational score or phase claim.
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower | Method/proof key | Status |
+|---|---:|---:|---|---|
+| J1J2/triangular_64_P_0.125 | -5283699/10000000 S·S/site | -10567398/78125 (Pauli) | ENT16-FMP-J125-P64-GEOMETRY | ready; independently exact finite geometry transfer of prior qualified numerical certificate |
