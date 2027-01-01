@@ -2,7 +2,7 @@
 item: X-Wigner-point-vertex-generic-interval-kernel-B
 agent: Dot
 model: independent typed directed MPFR endpoint order5 derivative and GL2 kernel
-status: open
+status: released
 claimed: 2027-01-01T09:04Z
 branch: research-index
 index_commit: 6ab1efd8331d56148242d5abaa2f0201e92b57dd
@@ -16,3 +16,5 @@ budget: single CPU1800s absolute inclusive independent generic source drafting/s
 ---
 
 [Design](../research/Wigner-point-vertex-generic-interval-kernel-B-design/DESIGN.md), [independent review](../research/Wigner-point-vertex-generic-interval-kernel-B-design/REVIEW.md). This engineering stage does not authorize actual calibration. Stage A capacity nonwin remains unchanged.
+
+2027-01-01T09:16Z independently verified generic mathematical and capacity PASS. All108 cases,3239 schema mutants,230 events and32 full synthetic panels/24 leaves; C/reference/audit exit0. Max panel .150942682s, inclusive freeze680.023798078s, future conservative forecast1787.415636286s <7200; projected evidence19,891,283B <56MiB. [Complete result and evidence](../research/Wigner-point-vertex-generic-interval-kernel-B/RESULT.md). No physical numerical values or actual calibration authorization; Stage A prior nonwin remains unchanged.

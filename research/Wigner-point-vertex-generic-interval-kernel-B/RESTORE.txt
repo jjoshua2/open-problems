@@ -1,0 +1,7 @@
+cat part-0000 part-0001 part-0002 part-0003 > proof.tar.zst
+sha256sum proof.tar.zst  # d292fd36d5a87ce5b9c50778a12e14a89e20e65cccb7ce0b36cf41c0147846b6
+sha256sum -c TRANSPORT.sha256
+tar --zstd -xf proof.tar.zst
+cd wigner_stage_B_generic_actual
+sha256sum -c FINAL.sha256
+# Archived original absolute clock and authorization bind the sole historical run; do not relaunch it. New verification needs a fresh separate reservation.
