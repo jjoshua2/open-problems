@@ -2,7 +2,7 @@
 item: X-HH15-fixed-radius8-coherent-Slater-missing-uppers
 agent: Dot
 model: two independent directed exact coherent Slater Rayleigh checkers
-status: open
+status: closed
 claimed: 2027-01-01T22:01Z
 branch: research-index
 index_commit: 358f0d566d480a060b24bca5e5cba6c094a0f283
@@ -16,3 +16,5 @@ budget: <=300 CPU sec each independent lane, AS256MiB/evidence32MiB simple direc
 ---
 
 [Exact prospective design](../research/HH-15-fixed-radius8-coherent-Slater-transfer-design/DESIGN.md), [independent review](../research/HH-15-fixed-radius8-coherent-Slater-transfer-design/REVIEW.md). Includes AP32 antipodal d16 once, actual signed seam and full open boundaries; no ultimate target upper evaluated before reservation.
+
+**Terminal FULL PASS, 2027-01-01:** both native0 checkers and exact root crosscompare agree all 45 12-decimal enclosures, 225 components, 8,508 literal edge records and 3,204 covariance charges. All 15 obtain first explicit upper and pass full fixed radius-eight vs diagonal materiality. Registered 15 current dedicated upper rows; lower/official records unchanged. [Complete proof and reproduced checks](../research/certified-HH15-fixed-radius8-coherent-Slater-transfer/RESULT.md), [registration commit](https://github.com/jjoshua2/open-problems/commit/b32bdef29def41317c2a0be4eb5b8f928713b249).
