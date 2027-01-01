@@ -10071,3 +10071,17 @@ Exact independent finite spectral interval, [complete proof and independent revi
 |---|---:|---:|---|---|
 | Hchain/chain_10_O_R1.2_ccpvdz | -781089/1000000 Ha/atom | -781089/100000 | HC-RANGE-2-INDEPENDENT | ready; two independent exact directed full named finite-basis lower certificates |
 | Hchain/chain_30_O_R2_ccpvdz | -759573/1000000 Ha/atom | -2278719/100000 | HC-RANGE-2-INDEPENDENT | ready; two independent exact directed full named finite-basis lower certificates |
+
+## January 1 2027 — Heisenberg chain sector certificates and 200-site transfer
+
+[Exact intervals](research/spin-phonon/chains/bounds.csv) and [independent full-row proof](research/spin-phonon/chains/audit/REVIEW.md). Per-site physical spins and raw Pauli totals differ by 4N. The five small chains resolve both IEEE precisions with matching uppers. Each 200-site lower sums a tapered O20 inequality, with the closing-bond correction for O200. The tighter prior P8 control stays active.
+
+| Instance | Certified physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Heisenberg/chain_12_P | -26051823921827418274831471/58028439341502200385896448 J/site | -26051823921827418274831471/1208925819614629174706176 | CHAIN-MARSHALL-FP64 | ready, independent integer verification of all sectors and both rounding cells |
+| Heisenberg/chain_16_P | -34538025926756894638928499/77371252455336267181195264 J/site | -34538025926756894638928499/1208925819614629174706176 | CHAIN-MARSHALL-FP64 | ready, independent integer verification of all sectors and both rounding cells |
+| Heisenberg/chain_20_O | -8397172953656345425177135/19342813113834066795298816 J/site | -41985864768281727125885675/1208925819614629174706176 | CHAIN-MARSHALL-FP64 | ready, independent integer verification of all sectors and both rounding cells |
+| Heisenberg/chain_20_P | -10764742783796341780197323/24178516392292583494123520 J/site | -10764742783796341780197323/302231454903657293676544 | CHAIN-MARSHALL-FP64 | ready, independent integer verification of all sectors and both rounding cells |
+| Heisenberg/chain_24_P | -8599504029803179587186823/19342813113834066795298816 J/site | -25798512089409538761560469/604462909807314587353088 | CHAIN-MARSHALL-FP64 | ready, independent integer verification of all sectors and both rounding cells |
+| Heisenberg/chain_200_O | -1536990248327/3435973836800 J/site | -1536990248327/4294967296 | CHAIN-TAPER20 | ready, independent integer verification of tapered translation and boundary inequality |
+| Heisenberg/chain_200_P | -1532695281031/3435973836800 J/site | -1532695281031/4294967296 | CHAIN-TAPER20 | ready, independent integer verification of tapered translation and boundary inequality |

@@ -3931,3 +3931,42 @@ First explicit upper rows in this current ledger for 18 already lower-certified 
 | ShastrySutherland/square_36_P_J0.7_Jd1 | -3/8 | -54 | MATCH-WEIGHT fixed normalized monomer/disjoint-singlet product over literal graph | -23/40 | [Proof](research/certified-Spin114-fixed-product-dimer-uppers/RESULT.md) |
 | ShastrySutherland/square_36_P_J0.85_Jd1 | -3/8 | -54 | MATCH-WEIGHT fixed normalized monomer/disjoint-singlet product over literal graph | -29/40 | [Proof](research/certified-Spin114-fixed-product-dimer-uppers/RESULT.md) |
 | ShastrySutherland/square_36_P_J0.8_Jd1 | -3/8 | -54 | MATCH-WEIGHT fixed normalized monomer/disjoint-singlet product over literal graph | -27/40 | [Proof](research/certified-Spin114-fixed-product-dimer-uppers/RESULT.md) |
+
+## January 1 2027 — Heisenberg chain sector certificates and 200-site transfer
+
+The five smaller chains have exact outward dyadic spectral uppers from positive-vector Rayleigh comparisons and matching lower certificates. Both 200-site graphs use the same filtered product of ten O20 singlets. Raw Pauli totals are 4N times physical energies per site. [Independent checks](research/spin-phonon/chains/audit/REVIEW.md) cover every row, the filter contraction and the closing sign.
+
+| Instance | Physical upper per site | Storage total upper | Method | Physical lower per site | Evidence |
+|---|---:|---:|---|---:|---|
+| Heisenberg/chain_12_P | -4341970653637903045805245/9671406556917033397649408 | -13025911960913709137415735/604462909807314587353088 | Positive-vector spectral upper, binary32 and binary64 | -26051823921827418274831471/58028439341502200385896448 | [Proof](research/spin-phonon/chains/README.md) |
+| Heisenberg/chain_16_P | -17269012963378447319464249/38685626227668133590597632 | -17269012963378447319464249/604462909807314587353088 | Positive-vector spectral upper, binary32 and binary64 | -34538025926756894638928499/77371252455336267181195264 | [Proof](research/spin-phonon/chains/README.md) |
+| Heisenberg/chain_20_O | -41985864768281727125885673/96714065569170333976494080 | -41985864768281727125885673/1208925819614629174706176 | Positive-vector spectral upper, binary32 and binary64 | -8397172953656345425177135/19342813113834066795298816 | [Proof](research/spin-phonon/chains/README.md) |
+| Heisenberg/chain_20_P | -5382371391898170890098661/12089258196146291747061760 | -5382371391898170890098661/151115727451828646838272 | Positive-vector spectral upper, binary32 and binary64 | -10764742783796341780197323/24178516392292583494123520 | [Proof](research/spin-phonon/chains/README.md) |
+| Heisenberg/chain_24_P | -51597024178819077523120937/116056878683004400771792896 | -51597024178819077523120937/1208925819614629174706176 | Positive-vector spectral upper, binary32 and binary64 | -8599504029803179587186823/19342813113834066795298816 | [Proof](research/spin-phonon/chains/README.md) |
+| Heisenberg/chain_200_O | -2761722207067907250899635497/6286414261996071708472115200 | -2761722207067907250899635497/7858017827495089635590144 | Nine singlet seam filters | -1536990248327/3435973836800 | [Proof](research/spin-phonon/chains/README.md) |
+| Heisenberg/chain_200_P | -2761722207067907250899635497/6286414261996071708472115200 | -2761722207067907250899635497/7858017827495089635590144 | Nine singlet seam filters | -1532695281031/3435973836800 | [Proof](research/spin-phonon/chains/README.md) |
+
+## January 1 2027 — eighteen open Ising square entangled circuit uppers
+
+[Integer trials and directed endpoints](research/ising-rotations/RESULT.md) and [independent Pauli contraction](research/ising-rotations/PAULI-REVIEW.md) agree for all 18. Each upper beats the earlier fixed product and lies strictly below a floor for all fully separable states. Maximum relative width is below 0.923%. Lower bounds are unchanged. [Benchmark screen](research/spin-phonon/screen.txt) separates proof improvements from numerical records.
+
+| Instance | Physical upper per site | Storage total upper | Method | Physical lower per site | Evidence |
+|---|---:|---:|---|---:|---|
+| TFIsing/square_100_O_3 | -1573590690591/500000000000 | -1573590690591/5000000000 | Two checkerboard rotations | -31735987/10000000 | [Proof](research/ising-rotations/RESULT.md) |
+| TFIsing/square_121_O_2.5 | -3307019290533/1210000000000 | -3307019290533/10000000000 | Two checkerboard rotations | -27512691/10000000 | [Proof](research/ising-rotations/RESULT.md) |
+| TFIsing/square_121_O_2.8 | -719527626863/242000000000 | -719527626863/2000000000 | Two checkerboard rotations | -3750591/1250000 | [Proof](research/ising-rotations/RESULT.md) |
+| TFIsing/square_121_O_2.9 | -1851174134041/605000000000 | -1851174134041/5000000000 | Two checkerboard rotations | -30880263/10000000 | [Proof](research/ising-rotations/RESULT.md) |
+| TFIsing/square_121_O_2 | -2900881496659/1210000000000 | -2900881496659/10000000000 | Two checkerboard rotations | -4805827/2000000 | [Proof](research/ising-rotations/RESULT.md) |
+| TFIsing/square_121_O_3.1 | -356683595331/110000000000 | -3923519548641/10000000000 | Two checkerboard rotations | -16341131/5000000 | [Proof](research/ising-rotations/RESULT.md) |
+| TFIsing/square_121_O_3.2 | -4039212683931/1210000000000 | -4039212683931/10000000000 | Two checkerboard rotations | -33616033/10000000 | [Proof](research/ising-rotations/RESULT.md) |
+| TFIsing/square_121_O_3 | -3810974130747/1210000000000 | -3810974130747/10000000000 | Two checkerboard rotations | -248132/78125 | [Proof](research/ising-rotations/RESULT.md) |
+| TFIsing/square_144_O_2 | -2707242521/1125000000 | -2707242521/7812500 | Two checkerboard rotations | -753581/312500 | [Proof](research/ising-rotations/RESULT.md) |
+| TFIsing/square_400_O_3 | -2530062586847/800000000000 | -2530062586847/2000000000 | Two checkerboard rotations | -15937999/5000000 | [Proof](research/ising-rotations/RESULT.md) |
+| TFIsing/square_441_O_2.5 | -435831293531/157500000000 | -3050819054717/2500000000 | Two checkerboard rotations | -2779183/1000000 | [Proof](research/ising-rotations/RESULT.md) |
+| TFIsing/square_441_O_2.8 | -3302188746079/1102500000000 | -3302188746079/2500000000 | Two checkerboard rotations | -30179589/10000000 | [Proof](research/ising-rotations/RESULT.md) |
+| TFIsing/square_441_O_2.9 | -452415937291/147000000000 | -1357247811873/1000000000 | Two checkerboard rotations | -242418/78125 | [Proof](research/ising-rotations/RESULT.md) |
+| TFIsing/square_441_O_2 | -5402639288521/2205000000000 | -5402639288521/5000000000 | Two checkerboard rotations | -12264777/5000000 | [Proof](research/ising-rotations/RESULT.md) |
+| TFIsing/square_441_O_3.1 | -1024545568231/315000000000 | -7171818977617/5000000000 | Two checkerboard rotations | -16397497/5000000 | [Proof](research/ising-rotations/RESULT.md) |
+| TFIsing/square_441_O_3.2 | -921964364999/275625000000 | -921964364999/625000000 | Two checkerboard rotations | -16862223/5000000 | [Proof](research/ising-rotations/RESULT.md) |
+| TFIsing/square_441_O_3.5 | -890042647723/245000000000 | -8010383829507/5000000000 | Two checkerboard rotations | -36523421/10000000 | [Proof](research/ising-rotations/RESULT.md) |
+| TFIsing/square_441_O_3 | -1743839682229/551250000000 | -1743839682229/1250000000 | Two checkerboard rotations | -996339/312500 | [Proof](research/ising-rotations/RESULT.md) |

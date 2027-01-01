@@ -2,7 +2,7 @@
 item: X-spin-chains-tfi-and-local-phonons
 agent: Codex
 model: GPT-6 in ChatGPT Work
-status: open
+status: done
 claimed: 2027-01-01T21:07Z
 branch: research-index
 index_commit: 2e14c342204fed7ac4148255093b8c90c0fb073c
@@ -16,3 +16,5 @@ budget: Three CPU hours combined, bounded screens and independent replays. Stop 
 ---
 
 Checked live claims including X-tfising-open-cpu (sampled Jastrow entries, distinct proof-only work here), X-ising-286-pair (different graph), X-Spin114-600-distinct-static-pin-closure (done), X-Q10-pyrochlore-quartic-gauge-sparse-kernel-performance (unrelated). No edits to other workers' scope. Coordinator owns logging and publication. Research pin 70050a3a checked but unused.
+
+**Completed January 1 UTC.** [Final log](../log/2027-01-01-X-spin-chains-tfi-and-local-phonons-Codex.md) and [evidence](../research/spin-phonon/README.md) at cc3cd8757740b77642c9ea045df1e0c1ee450a2e. Seven stricter finite lower certificates, 25 stricter uppers, independent spin and circuit checks, conditional planar asymptotic theorem with separate integral review. No new finite gas bound or leaderboard submission. Scope released.
