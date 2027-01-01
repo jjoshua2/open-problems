@@ -8,8 +8,8 @@ core_hours: one CPU per lane sequential common 300s inclusive; native targets 4.
 gain: 118 first rigorous conservative finite lower certificates; all 1868 pinned full-catalogue entries now covered
 date: 2027-01-01
 index_commit: dc31ea7e4ca710662b73adaf21e36560593e3dc1
-system: fixed118 official spin rows; Heisenberg48 J1J2 50 ShastrySutherland20; 115 literal graphs, three explicitly scoped source-topology-only cases
-method: separate exact typed native ingress admission and original independently reviewed positive local Pauli spectral weighted covers of complete finite model
+system: Same fixed118 missing official full-catalogue spin rows (Heisenberg48, J1J2 50, ShastrySutherland20), Pauli total and literal couplings, 115 literal graph scoped plus exactly3 topology-only named exceptions
+method: original independently reviewed exact positive-coefficient Pauli local spectral cover unchanged; distinct typed source parser correction and both native actual metadata-only admissions with exact independent plan and key-schema receipts before target release
 prior: distinct original pre-target metadata failure closed dc31ea7e4ca710662b73adaf21e36560593e3dc1, zero rows; original scientific coverage design unchanged
 baseline: exact active lower CSV5ff8ec85c730463c172f87ad16a5cd2f1c8a7062 absent all118, no direct upper overlap
 control: A50 B98 independent generic controls, both full native metadata-only receipts, exact reviewed prelock, 115 complete graph bijections 47790 edge equality, 3136 clusters 9622 exact allocations 201 star spectra 98 structure receipts, three named topology exceptions independently checked
