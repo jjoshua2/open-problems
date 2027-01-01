@@ -1,0 +1,3 @@
+# Hchain2 B-only actual target review decimal correction
+
+Correction to frozen independent review SHA256 4eb57ce241450943ac74670d5c45ebae94a58ac4c920d51e738633fdda8e9416: H30 R2 exact gain 9652971/25000000 = 0.38611884 Ha/site, not 0.38611984. Exact fraction, floor -759573/1000000, lower total, gate and native raw row are unchanged. Original review remains immutable. Root reports independent A/B crosscomparison PASS, same common floors, proof keys, metadata, all 20,000 normalized S/A interval entries overlapping, identical occupied and complete ordered level labels; primitive arrays use distinct normalization and were not equated. This crosscomparison is attributed to root's actual check, not a second independent execution by this reviewer. No new target calculation.

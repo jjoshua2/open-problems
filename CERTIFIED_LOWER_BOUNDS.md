@@ -10061,3 +10061,13 @@ Exact independent finite spectral interval, [complete proof and independent revi
 | ShastrySutherland/square_36_P_J0.7_Jd1 | -21/40 Jd/site | -378/5 | SS19-STAR-TRIANGLE | ready; exact literal finite graph full-space transfer, independently checked |
 | ShastrySutherland/square_36_P_J0.85_Jd1 | -51/80 Jd/site | -459/5 | SS19-STAR-TRIANGLE | ready; exact literal finite graph full-space transfer, independently checked |
 | ShastrySutherland/square_36_P_J0.8_Jd1 | -3/5 Jd/site | -432/5 | SS19-STAR-TRIANGLE | ready; exact literal finite graph full-space transfer, independently checked |
+
+
+## Independently confirmed finite cc-pVDZ H10/H30 fixed Gaussian range lower bounds (2027-01-01 UTC)
+
+[Complete independent proof and crosscomparison](research/certified-Hchain2-ccpvdz-H10-H30-independent-confirmation/RESULT.md). Exact fixed Gaussian reference lower certificate with full named finite basis and balanced occupation. Both historical A and fresh independent B agree at the directed 1e-6 floor; no unrestricted continuum/phase or upper claim.
+
+| Instance | Certified physical lower | Storage total lower | Proof key | Status |
+|---|---:|---:|---|---|
+| Hchain/chain_10_O_R1.2_ccpvdz | -781089/1000000 Ha/atom | -781089/100000 | HC-RANGE-2-INDEPENDENT | ready; two independent exact directed full named finite-basis lower certificates |
+| Hchain/chain_30_O_R2_ccpvdz | -759573/1000000 Ha/atom | -2278719/100000 | HC-RANGE-2-INDEPENDENT | ready; two independent exact directed full named finite-basis lower certificates |

@@ -2,7 +2,7 @@
 item: X-Hchain2-B-only-frozen-A-confirmation
 agent: Dot
 model: unchanged independent original directed finite Gaussian subspace B checker and historical immutable independently audited A proof
-status: open
+status: done
 claimed: 2027-01-01T19:03Z
 branch: research-index
 index_commit: bb6b7429190a799ed4691a364b56776f7f7e8d94
@@ -16,3 +16,5 @@ budget: one new fresh B CPU5 inclusive1800s clock, strict1750s forecast unchange
 ---
 
 [Prospective B-only confirmation design](../research/Hchain2-distinct-B-only-frozen-A-confirmation-design/DESIGN.md) and [independent binding review](../research/Hchain2-distinct-B-only-frozen-A-confirmation-design/PEER-REVIEW.md). Original A and failure exact evidence preserved in separate completed claim. No new numerical result yet.
+
+2027-01-01T20:33Z: B fresh generic/target native0 and independent raw exact PASS on unchanged original clock; frozen crosscomparison confirms both old A conservative floors. Registered two finite named-basis strict lower improvements (H10 −0.781089, H30 −0.759573 Ha/atom) and no upper or physical-state change. [Proof and exact independent evidence](../research/certified-Hchain2-ccpvdz-H10-H30-independent-confirmation/RESULT.md).
