@@ -1,0 +1,11 @@
+all half-filled occupations 4 70
+all half-filled occupations 6 924
+all half-filled occupations 8 12870
+all half-filled occupations 10 184756
+57 numerical checks passed
+bulk lower bounds all positive U, U=4 0.21460183660255172 0.3253225711421433
+ring 6 to 14 absolute change 0 0.13632498588078906 0.016143963464294586
+ring 6 to 14 absolute change 2 0.25908649118821936 0.006323853270417401
+ring 6 to 14 absolute change 4 0.30177651395219107 0.023636797600397164
+ring 6 to 14 absolute change 8 0.20252990553244998 0.009509352943001037
+ring 6 to 14 absolute change 12 0.11861444398727472 0.002713161574145806

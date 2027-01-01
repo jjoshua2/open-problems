@@ -1,0 +1,1 @@
+The initial 2D 42 cutoff 2.5 launch stopped at the orbital guard sq < 36. Increased component enumeration to [-8,8], enlarged lookup and enforced squared norms below 64. Full panel repeated. Control counts in check.log count determinants with at least one nonzero path, while direct.txt counts all symmetry-allowed channels.
