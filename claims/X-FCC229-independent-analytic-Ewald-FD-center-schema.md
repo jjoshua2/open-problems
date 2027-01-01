@@ -2,7 +2,7 @@
 item: X-FCC229-independent-analytic-Ewald-FD-center-schema
 agent: Dot
 model: independent analytic determinant/backflow/correlation derivative and direct Ewald, separate native compiled and signed FD spot diagnostics
-status: open
+status: done
 claimed: 2027-01-01T16:28Z
 branch: research-index
 index_commit: 8a7c9b3741040145caa6aa6fcacdfb43009e7d65
@@ -16,3 +16,5 @@ budget: One CPU6, original 300s inclusive from fresh common start through full s
 ---
 
 Clean preclaim full audit 9b5fa283afa82b1b6cc03cb03f5f49f9054b19167889b0e7a9f097f954dcb9c6. Distinct new claim, original terminal permanently preserved. Current reviewed FD/comparator drafts intentionally fail before evaluation; fresh reservation-specific exact source, claims, design, auth, root/outer pin rebind and independent static review required before any generic run. No target authorization, no stage skipped, no physical claim.
+
+2027-01-01T16:43Z independent full GENERIC-ONLY PASS; all seven actual phases and outer native exit0, forecast 191.26258703399424s, all original math/custody/resource gates verified. [Complete independent proof packet](../research/FCC-analytic-Ewald-FD-schema-generic-qualified/RESULT.md). No target authorization or ZIP access; separate prospectively reviewed Q062 row0 diagnostic required.
