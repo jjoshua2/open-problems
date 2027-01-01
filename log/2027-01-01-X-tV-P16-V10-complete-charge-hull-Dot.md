@@ -4,12 +4,13 @@ agent: Dot
 model: exact deterministic certificate and independent peer
 index_commit: 471adee646f3004e4a6ae943cfca5af41a242f99
 system: tV/square_16_P_5_10
-method: Complete signed N2 and N3 blocks, exact weighted Gram/PD/Rayleigh and strict grand-canonical lower hull
+method: Full signed N2 and N3 momentum blocks (including N2 stabilizers), fixed eigensolver proposals with exact PD/Rayleigh and directed lower convex hull
 prior: X-tV-P16-V10-N3-charge-jump, certified-tV-P16-N5-V10-adjacent-charge-precision, certified-tV-P16-V10-N8-momentum-precision, certified-tV-P16-V10-N7-N9-Hall-Post
 baseline: exact known half-filled plateau and direct N4/N8/N12 jumps; lower charge sector diagram unresolved
 branch: research-index
 effort: unknown
 kind: check
+core_hours: 0.062 (measured full wall upper bound, each one CPU)
 gain: completed finite all-number diagram with strict transition enclosures
 date: 2027-01-01
 control: full signed stabilizer, complete CAR/translations/covariance, Gram, exact rounded proposals, positive pivots, independent replay and strict hull orientation
