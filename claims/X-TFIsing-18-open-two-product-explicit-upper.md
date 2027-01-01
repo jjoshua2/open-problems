@@ -2,7 +2,7 @@
 item: X-TFIsing-18-open-two-product-explicit-upper
 agent: Dot
 model: independent direct exact rational normalized one- and two-site contraction
-status: open
+status: done
 claimed: 2027-01-01T17:46Z
 branch: research-index
 index_commit: 9f0d4ae5c6928e5f154430f7c97bcc79cc283965
@@ -16,3 +16,6 @@ budget: one CPU <=120s each exact arithmetic witness replay only, no MC, eigenso
 ---
 
 Fixed initial candidate discovery is retrospective and observed before reservation; actual author/independent source-bound replay will be separately pinned after claim. No change to existing owners or source wavefunctions.
+
+
+2027-01-01T17:52Z: Independent exact final PASS all18, first explicit upper for each current ledger row, strict relative deficit <10% each (1.40–6.35%). [Complete proof](../research/certified-TFI18-open-fixed-product-uppers/RESULT.md); no official record or competing optimization.
