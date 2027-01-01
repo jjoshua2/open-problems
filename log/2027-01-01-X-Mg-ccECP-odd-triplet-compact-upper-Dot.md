@@ -13,7 +13,7 @@ kind: check
 core_hours: 0.055 (author wall upper bound, one CPU)
 gain: no physical change; fixed pretarget capacity diagnostic
 date: 2027-01-01
-control: generic-only exact angular, radial, signed log, exponential, origin checks pass
+control: passed generic-only exact angular, radial, signed log, exponential, origin checks; target prelock controls not run
 comparison: predicted1043.7611918449402s exceeds locked850s admission before physical arithmetic; no q or energy
 retry: No unchanged retry. Distinct optimized directed cache/integration design only after independent review and separate reservation
 outcome: failed
