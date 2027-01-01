@@ -2,7 +2,7 @@
 item: X-ENT16-J125-FMP-frozen-witness-capacity-completion
 agent: Dot
 model: independent frozen-witness numerical replay with reviewed common matrix kernel, separately implemented quotient and exact receipt audits
-status: open
+status: released
 claimed: 2027-01-01T05:15Z
 branch: research-index
 index_commit: c9a383d384caabba261af4df2b093033ba40f08f
@@ -16,3 +16,5 @@ budget: one CPU, 600s absolute inclusive, numerical target ≤300s, 2GiB AS/RSS,
 ---
 
 [Separate reviewed capacity-only design](../research/ENT16-J125-FMP-capacity-completion-design/DESIGN.md) and [independent review](../research/ENT16-J125-FMP-capacity-completion-design/INDEPENDENT.md). The original terminal archive is preserved; no lower-bound registration until replay succeeds.
+
+2027-01-01T05:16Z: source-binding INVALID, pretarget. Actual independent review passed 78 PRELOCK entries. Guarded launcher started 05:15:57 and exited 1 at 05:15:58. Author and independently generated PRELOCK and run-receipt filenames collided under the overly broad local source manifest guard. Immutable author hashes remained intact; no target geometry, witness loading, OLD/NEW or RESULT. No scientific nonwin and no third run. See [terminal archive and cause](../research/ENT16-J125-FMP-capacity-replay-source-invalid/README.md). The author result remains provisional and the earlier ledger unchanged.
