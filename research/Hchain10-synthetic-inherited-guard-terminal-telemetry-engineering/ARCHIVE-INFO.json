@@ -1,0 +1,33 @@
+{
+  "actual_case_count": 8,
+  "actual_gap_count": 1,
+  "claim_commit": "141d0e0fdaa948143215c0360366b16036def850",
+  "format": "deterministic USTAR gzip mtime0; ordered individually decoded base64 chunks",
+  "gzip_bytes": 84881,
+  "gzip_sha256": "8c0cf56b6697fe746cea37731be6b0c05001de1b265c8bab4709e5131e13d32a",
+  "manifest_member_count": 166,
+  "manifest_sha256": "251de23caeb703250738cae6b0cd0ff320a6cfb36d689fd7c010dc098d9d33e0",
+  "member_count": 167,
+  "no_production_authority": true,
+  "parts": [
+    {
+      "base64_bytes": 60001,
+      "base64_sha256": "9d1f8c856e717361f0bdce3b7112f78461868474f2c1c3945fd5d3890e0f82af",
+      "name": "archive.part-000.b64",
+      "raw_bytes": 45000,
+      "raw_sha256": "91f8b3f2ed6a9555886ea7763d8fe8f207c3ae4e371864b82e6dbade0968774a"
+    },
+    {
+      "base64_bytes": 53177,
+      "base64_sha256": "cd016de00722d5042baa2726f4f390a5f64a920fb55ace56ca5bbb107ff30214",
+      "name": "archive.part-001.b64",
+      "raw_bytes": 39881,
+      "raw_sha256": "4a430883113059f4cbd01c8ad887e8fc7a3b6cf25f4812a2ee036e9511c5eff3"
+    }
+  ],
+  "raw_archive": "evidence.tar.gz",
+  "scope": "Hchain10-synthetic-inherited-guard-terminal-telemetry-engineering",
+  "status": "SYNTHETIC-ENGINEERING-PASS",
+  "tar_bytes": 593920,
+  "tar_sha256": "0b13dc37e2e2fff1b295d5313c90fd5b5e9a8f395b8aa0cd130f5cddd9521fec"
+}
