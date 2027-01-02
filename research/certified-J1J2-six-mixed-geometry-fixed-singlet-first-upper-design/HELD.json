@@ -1,0 +1,174 @@
+[
+  {
+    "id": "J1J2/honeycomb-7x7_98_P_0.2",
+    "reason": "X-j1j2-honeycomb98-cpu open"
+  },
+  {
+    "id": "J1J2/square_100_P_0.7",
+    "reason": "X-j1j2-striped100-cpu open; conservative entire high-J square100"
+  },
+  {
+    "id": "J1J2/square_100_P_0.8",
+    "reason": "X-j1j2-striped100-cpu open; conservative entire high-J square100"
+  },
+  {
+    "id": "J1J2/square_100_P_0.9",
+    "reason": "X-j1j2-striped100-cpu open; conservative entire high-J square100"
+  },
+  {
+    "id": "J1J2/square_100_P_1",
+    "reason": "X-j1j2-striped100-cpu open; conservative entire high-J square100"
+  },
+  {
+    "id": "J1J2/square_100_P_1.2",
+    "reason": "X-j1j2-striped100-cpu open; conservative entire high-J square100"
+  },
+  {
+    "id": "J1J2/square_100_P_1.5",
+    "reason": "X-j1j2-striped100-cpu open; conservative entire high-J square100"
+  },
+  {
+    "id": "J1J2/square_144_O_0.3",
+    "reason": "X-j1j2-open144-p400 open"
+  },
+  {
+    "id": "J1J2/square_144_P_0.44",
+    "reason": "Prior Square79 conservative whole N>=144 periodic hold; multiple live Grok scopes"
+  },
+  {
+    "id": "J1J2/square_144_P_0.45",
+    "reason": "Prior Square79 conservative whole N>=144 periodic hold; multiple live Grok scopes"
+  },
+  {
+    "id": "J1J2/square_144_P_0.46",
+    "reason": "Prior Square79 conservative whole N>=144 periodic hold; multiple live Grok scopes"
+  },
+  {
+    "id": "J1J2/square_144_P_0.48",
+    "reason": "Prior Square79 conservative whole N>=144 periodic hold; multiple live Grok scopes"
+  },
+  {
+    "id": "J1J2/square_144_P_0.5",
+    "reason": "Prior Square79 conservative whole N>=144 periodic hold; multiple live Grok scopes"
+  },
+  {
+    "id": "J1J2/square_144_P_0.52",
+    "reason": "Prior Square79 conservative whole N>=144 periodic hold; multiple live Grok scopes"
+  },
+  {
+    "id": "J1J2/square_144_P_0.55",
+    "reason": "Prior Square79 conservative whole N>=144 periodic hold; multiple live Grok scopes"
+  },
+  {
+    "id": "J1J2/square_144_P_0.6",
+    "reason": "Prior Square79 conservative whole N>=144 periodic hold; multiple live Grok scopes"
+  },
+  {
+    "id": "J1J2/square_196_P_0.4",
+    "reason": "Prior Square79 conservative whole N>=144 periodic hold; multiple live Grok scopes"
+  },
+  {
+    "id": "J1J2/square_196_P_0.44",
+    "reason": "Prior Square79 conservative whole N>=144 periodic hold; multiple live Grok scopes"
+  },
+  {
+    "id": "J1J2/square_196_P_0.45",
+    "reason": "Prior Square79 conservative whole N>=144 periodic hold; multiple live Grok scopes"
+  },
+  {
+    "id": "J1J2/square_196_P_0.46",
+    "reason": "Prior Square79 conservative whole N>=144 periodic hold; multiple live Grok scopes"
+  },
+  {
+    "id": "J1J2/square_196_P_0.48",
+    "reason": "Prior Square79 conservative whole N>=144 periodic hold; multiple live Grok scopes"
+  },
+  {
+    "id": "J1J2/square_196_P_0.5",
+    "reason": "Prior Square79 conservative whole N>=144 periodic hold; multiple live Grok scopes"
+  },
+  {
+    "id": "J1J2/square_196_P_0.55",
+    "reason": "Prior Square79 conservative whole N>=144 periodic hold; multiple live Grok scopes"
+  },
+  {
+    "id": "J1J2/square_196_P_0.6",
+    "reason": "Prior Square79 conservative whole N>=144 periodic hold; multiple live Grok scopes"
+  },
+  {
+    "id": "J1J2/square_256_P_0.44",
+    "reason": "Prior Square79 conservative whole N>=144 periodic hold; multiple live Grok scopes"
+  },
+  {
+    "id": "J1J2/square_256_P_0.45",
+    "reason": "Prior Square79 conservative whole N>=144 periodic hold; multiple live Grok scopes"
+  },
+  {
+    "id": "J1J2/square_256_P_0.46",
+    "reason": "Prior Square79 conservative whole N>=144 periodic hold; multiple live Grok scopes"
+  },
+  {
+    "id": "J1J2/square_256_P_0.48",
+    "reason": "Prior Square79 conservative whole N>=144 periodic hold; multiple live Grok scopes"
+  },
+  {
+    "id": "J1J2/square_256_P_0.5",
+    "reason": "Prior Square79 conservative whole N>=144 periodic hold; multiple live Grok scopes"
+  },
+  {
+    "id": "J1J2/square_256_P_0.52",
+    "reason": "Prior Square79 conservative whole N>=144 periodic hold; multiple live Grok scopes"
+  },
+  {
+    "id": "J1J2/square_256_P_0.55",
+    "reason": "Prior Square79 conservative whole N>=144 periodic hold; multiple live Grok scopes"
+  },
+  {
+    "id": "J1J2/square_256_P_0.6",
+    "reason": "Prior Square79 conservative whole N>=144 periodic hold; multiple live Grok scopes"
+  },
+  {
+    "id": "J1J2/square_324_P_0.4",
+    "reason": "Prior Square79 conservative whole N>=144 periodic hold; multiple live Grok scopes"
+  },
+  {
+    "id": "J1J2/square_324_P_0.44",
+    "reason": "Prior Square79 conservative whole N>=144 periodic hold; multiple live Grok scopes"
+  },
+  {
+    "id": "J1J2/square_324_P_0.45",
+    "reason": "Prior Square79 conservative whole N>=144 periodic hold; multiple live Grok scopes"
+  },
+  {
+    "id": "J1J2/square_324_P_0.46",
+    "reason": "Prior Square79 conservative whole N>=144 periodic hold; multiple live Grok scopes"
+  },
+  {
+    "id": "J1J2/square_324_P_0.48",
+    "reason": "Prior Square79 conservative whole N>=144 periodic hold; multiple live Grok scopes"
+  },
+  {
+    "id": "J1J2/square_324_P_0.5",
+    "reason": "Prior Square79 conservative whole N>=144 periodic hold; multiple live Grok scopes"
+  },
+  {
+    "id": "J1J2/square_324_P_0.55",
+    "reason": "Prior Square79 conservative whole N>=144 periodic hold; multiple live Grok scopes"
+  },
+  {
+    "id": "J1J2/square_324_P_0.6",
+    "reason": "Prior Square79 conservative whole N>=144 periodic hold; multiple live Grok scopes"
+  },
+  {
+    "id": "J1J2/square_400_P_0.5",
+    "reason": "X-j1j2-open144-p400 open"
+  },
+  {
+    "id": "J1J2/square_64_P_0.6",
+    "reason": "X-j1j2-sq64-j06-cut-pair open; historical exact upper separately held"
+  },
+  {
+    "id": "J1J2/triangular_196_P_0.125",
+    "reason": "X-weak-magnets open"
+  }
+]
