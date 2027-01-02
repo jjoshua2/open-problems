@@ -1,0 +1,450 @@
+{
+  "status": "SOURCE-ONLY",
+  "note": "74 ordered controls. Reason tokens are exact checker-local required stable rejection identities. Slash denotes two separately required negative predicates. ACCEPT positive only. All mutations use the production validator; refresh isolated expected digests where needed so the intended later branch is reached.",
+  "controls": [
+    {
+      "index": 1,
+      "name": "S_NORM",
+      "expected": "ACCEPT",
+      "predicate": "exact orbital s norm1"
+    },
+    {
+      "index": 2,
+      "name": "P_NORM",
+      "expected": "ACCEPT",
+      "predicate": "all three p norms1"
+    },
+    {
+      "index": 3,
+      "name": "SP_PARITY_ZERO",
+      "expected": "ACCEPT",
+      "predicate": "all s/p overlaps0"
+    },
+    {
+      "index": 4,
+      "name": "P_CROSS_ZERO",
+      "expected": "ACCEPT",
+      "predicate": "distinct p overlaps0"
+    },
+    {
+      "index": 5,
+      "name": "S_KINETIC",
+      "expected": "ACCEPT",
+      "predicate": "K_s=3a/2"
+    },
+    {
+      "index": 6,
+      "name": "P_KINETIC",
+      "expected": "ACCEPT",
+      "predicate": "K_p=5a/2"
+    },
+    {
+      "index": 7,
+      "name": "RADIAL_ZERO_S",
+      "expected": "ACCEPT",
+      "predicate": "normalized radial n2 beta0 equals1"
+    },
+    {
+      "index": 8,
+      "name": "RADIAL_ZERO_P",
+      "expected": "ACCEPT",
+      "predicate": "same p"
+    },
+    {
+      "index": 9,
+      "name": "RADIAL_COULOMB_S",
+      "expected": "ACCEPT",
+      "predicate": "central n1 beta0 analytic C"
+    },
+    {
+      "index": 10,
+      "name": "RADIAL_COULOMB_P",
+      "expected": "ACCEPT",
+      "predicate": "central p 2C/3"
+    },
+    {
+      "index": 11,
+      "name": "RADIAL_POWER_MINUS1",
+      "expected": "ACCEPT",
+      "predicate": "unrelated p beta2 gamma-recurrence identity"
+    },
+    {
+      "index": 12,
+      "name": "RADIAL_POWER_0",
+      "expected": "ACCEPT",
+      "predicate": "unrelated s beta4 normalized Gaussian ratio"
+    },
+    {
+      "index": 13,
+      "name": "RADIAL_POWER_PLUS1",
+      "expected": "ACCEPT",
+      "predicate": "unrelated p beta1 gamma-recurrence identity"
+    },
+    {
+      "index": 14,
+      "name": "LOCAL_TERM_SIGN",
+      "expected": "SIGNED_RADIAL_TERM",
+      "predicate": "negative BFD-X UL n2 beta4 c-3; flip raw evaluated value sign"
+    },
+    {
+      "index": 15,
+      "name": "SEMILOCAL_S_CHANNEL",
+      "expected": "PROJECTOR_SELECTION",
+      "predicate": "actual BFD-X s record omit selected S term"
+    },
+    {
+      "index": 16,
+      "name": "SEMILOCAL_P_CHANNEL",
+      "expected": "PROJECTOR_SELECTION",
+      "predicate": "actual BFD-X p record omit selected P term"
+    },
+    {
+      "index": 17,
+      "name": "MISSING_CHANNEL_POLICY",
+      "expected": "CHANNEL_CENSUS",
+      "predicate": "fixed BFD-X P header+row removed with original required census must reject; valid absent-P isolated census + same decoder/onebody must accept no-P"
+    },
+    {
+      "index": 18,
+      "name": "REPEATED_LOCAL_POWER",
+      "expected": "CHANNEL_CENSUS",
+      "predicate": "remove one of two BFD-X n1 UL rows while keeping expected census"
+    },
+    {
+      "index": 19,
+      "name": "BAD_POWER",
+      "expected": "COEFFICIENT_POWER",
+      "predicate": "replace BFD-X first n1 with n0"
+    },
+    {
+      "index": 20,
+      "name": "BAD_BETA",
+      "expected": "COEFFICIENT_BETA",
+      "predicate": "replace first beta2 with zero"
+    },
+    {
+      "index": 21,
+      "name": "BAD_CHANNEL",
+      "expected": "CHANNEL_GRAMMAR",
+      "predicate": "P header to Q"
+    },
+    {
+      "index": 22,
+      "name": "BAD_COLUMNS",
+      "expected": "COEFFICIENT_COLUMNS",
+      "predicate": "append fourth numeric column to first row"
+    },
+    {
+      "index": 23,
+      "name": "WRONG_CORE",
+      "expected": "CORE_HEADER",
+      "predicate": "X nelec2 to nelec3"
+    },
+    {
+      "index": 24,
+      "name": "JSS",
+      "expected": "ACCEPT",
+      "predicate": "(ss|ss)=2 sqrt(a/pi)"
+    },
+    {
+      "index": 25,
+      "name": "JPP",
+      "expected": "ACCEPT",
+      "predicate": "same p diagonal Jpp=49/60 Jss"
+    },
+    {
+      "index": 26,
+      "name": "COULOMB_PERMUTATION",
+      "expected": "ACCEPT",
+      "predicate": "all256 exact rational coefficient tensor permutations"
+    },
+    {
+      "index": 27,
+      "name": "COULOMB_ODD",
+      "expected": "ACCEPT",
+      "predicate": "odd sssp coefficient exact0"
+    },
+    {
+      "index": 28,
+      "name": "EXCHANGE_POSITIVE",
+      "expected": "PAIR_SPIN_SIGN",
+      "predicate": "actual p_x/p_y same-spin exchange>0; flip subtraction to addition"
+    },
+    {
+      "index": 29,
+      "name": "UNORDERED_PAIR_CENSUS",
+      "expected": "PAIR_CENSUS",
+      "predicate": "all three N8 complete28 pairs/12 same spin; remove one, duplicate one and reverse one pair rejects each"
+    },
+    {
+      "index": 30,
+      "name": "CROSS_SPIN_NO_EXCHANGE",
+      "expected": "PAIR_SPIN_SIGN",
+      "predicate": "actual opposite spin same s pair; wrong exchange subtraction rejects"
+    },
+    {
+      "index": 31,
+      "name": "HIGHEST_SPIN",
+      "expected": "OCCUPATION",
+      "predicate": "closed-shell prefix valid S0; mutate down prefix from (s,px,py,pz) to (s,px,py,py), rejects exact occupation/orthogonality"
+    },
+    {
+      "index": 32,
+      "name": "WRONG_PAIR_FACTOR",
+      "expected": "PAIR_TOTAL_FACTOR",
+      "predicate": "double actual summed pair coefficient"
+    },
+    {
+      "index": 33,
+      "name": "SOURCE_TWIN",
+      "expected": "SOURCE_TWIN",
+      "predicate": "edit only one literal synthetic raw JSON twin"
+    },
+    {
+      "index": 34,
+      "name": "SOURCE_DIGEST",
+      "expected": "SOURCE_DIGEST",
+      "predicate": "edit both equal twins with old exact digest retained"
+    },
+    {
+      "index": 35,
+      "name": "SOURCE_MODEL",
+      "expected": "SOURCE_MODEL",
+      "predicate": "replace model Molecule->Atom, refresh isolated source digest"
+    },
+    {
+      "index": 36,
+      "name": "SOURCE_BASIS",
+      "expected": "SOURCE_BASIS",
+      "predicate": "basis none->cc-pVDZ, refresh digest"
+    },
+    {
+      "index": 37,
+      "name": "SOURCE_SPIN",
+      "expected": "SOURCE_SPIN_COUNT",
+      "predicate": "N_up 4->3 retaining expected typed N balanced"
+    },
+    {
+      "index": 38,
+      "name": "SOURCE_EXTRA_FIELD",
+      "expected": "SOURCE_KEYS",
+      "predicate": "append top-level unknown field"
+    },
+    {
+      "index": 39,
+      "name": "SOURCE_SCALAR_VARIANT",
+      "expected": "SOURCE_VARIANT",
+      "predicate": "append SOC to literal BFD variant"
+    },
+    {
+      "index": 40,
+      "name": "LOWER_AND_STORAGE_GATE",
+      "expected": "LOWER_SANITY/STORAGE_FACTOR",
+      "predicate": "positive and negative exact synthetic total upper both valid; wrong lower above U and wrong normalized factor N+1 reject separate exact reasons"
+    },
+    {
+      "index": 41,
+      "name": "STU_ECP_HEADER",
+      "expected": "ECP_HEADER",
+      "predicate": "BASIS decoy ignored; remove unique ECP marker"
+    },
+    {
+      "index": 42,
+      "name": "STU_ZERO_UL",
+      "expected": "CHANNEL_CENSUS",
+      "predicate": "retain exact zero UL and zero value; delete raw UL row"
+    },
+    {
+      "index": 43,
+      "name": "D_PROJECTOR_ZERO",
+      "expected": "PROJECTOR_SELECTION",
+      "predicate": "all five l2 harmonics zero overlaps s/p; actual negative STU D radial value retained but contribution0; force selected true rejects"
+    },
+    {
+      "index": 44,
+      "name": "EXPLICIT_CPP_OMISSION",
+      "expected": "SOURCE_VARIANT",
+      "predicate": "STU variant omitted->included with isolated twin digest refresh"
+    },
+    {
+      "index": 45,
+      "name": "BFD_LOCAL_SINGULAR_SPLIT",
+      "expected": "BFD_SINGULAR_SPLIT",
+      "predicate": "synthetic n1 sum Q=4; explicit central -Q/r stays; perturb one n1 coefficient 2->3 via decoder and then singular sum gate"
+    },
+    {
+      "index": 46,
+      "name": "UL_NOT_HIGHEST_CHANNEL",
+      "expected": "CHANNEL_GRAMMAR",
+      "predicate": "STU D->UL duplicate; exact selector l3 sees UL only and l2 sees UL+D"
+    },
+    {
+      "index": 47,
+      "name": "CCECP_EIGHT_TERM_CENSUS",
+      "expected": "CHANNEL_CENSUS",
+      "predicate": "full eight raw signed ccECP-X rows with repeat powers; delete one repeated n2 row"
+    },
+    {
+      "index": 48,
+      "name": "DISPLACED_T0",
+      "expected": "ACCEPT",
+      "predicate": "F0(0)=1,F1=1/3,F2=1/5, central s C and p 2C/3"
+    },
+    {
+      "index": 49,
+      "name": "DISPLACED_AXIAL",
+      "expected": "ACCEPT",
+      "predicate": "r=(2,0,0), t=1/2; px>py=pz by exact positive 2γr_x²F2; independent analytic/laplace overlap"
+    },
+    {
+      "index": 50,
+      "name": "DISPLACED_BOYS_ORDER",
+      "expected": "ACCEPT",
+      "predicate": "at t=16 all F0>F1>F2>0; F_k monotonically decreasing between t=0 and t16"
+    },
+    {
+      "index": 51,
+      "name": "DISPLACED_T16_RECURRENCE",
+      "expected": "ACCEPT",
+      "predicate": "at t16 32F1=F0-exp(-16), 32F2=3F1-exp(-16), independently directed exp; both identities overlap"
+    },
+    {
+      "index": 52,
+      "name": "DISPLACED_LARGE_DISTANCE",
+      "expected": "ACCEPT",
+      "predicate": "r=(8,8,0), t16; exact s radial Coulomb between 1/|r|-C exp(-16)/32 and 1/|r|; compare directed algebraic intervals, not asymptotic estimate"
+    },
+    {
+      "index": 53,
+      "name": "DISPLACED_WRONG_P_FACTOR",
+      "expected": "H_ATTRACTION_TERM",
+      "predicate": "on r=(2,0,0) mutate coefficient 2γ to γ, actual shared term record validator rejects"
+    },
+    {
+      "index": 54,
+      "name": "DISPLACED_MISSING_F1",
+      "expected": "H_ATTRACTION_TERM",
+      "predicate": "same unrelated axial p expression omit -F1, actual term record validator rejects"
+    },
+    {
+      "index": 55,
+      "name": "H_ATTRACTION_CENSUS",
+      "expected": "H_ATTRACTION_CENSUS",
+      "predicate": "all three fixture records N8*4=32 signed orbital-H terms; drop one and duplicate one, shared roster rejects"
+    },
+    {
+      "index": 56,
+      "name": "H_ATTRACTION_SIGN",
+      "expected": "H_ATTRACTION_TERM",
+      "predicate": "flip signed negative H-attraction contribution positive; shared term validator rejects"
+    },
+    {
+      "index": 57,
+      "name": "HEAVY_CENTRE_TRANSLATION",
+      "expected": "H_DISPLACEMENT",
+      "predicate": "Separate exact dyadic X=(1/8,-1/4,3/8), four H offsets (1,0,0),(0,2,0),(0,0,3),(-1,-2,-2); shift all by (1,-2,1/2), exact binary64 hulls identical relative positions and overlap complete identical contributions/pairs; wrong H absolute coordinate as displacement rejects. This is control only, not the full long-decimal pilot."
+    },
+    {
+      "index": 58,
+      "name": "DECIMAL_BINARY64_HULL",
+      "expected": "COORDINATE_HULL",
+      "predicate": "exact decimal 0.1 vs exact binary64 rational (different); dropping either endpoint rejects shared hull validation"
+    },
+    {
+      "index": 59,
+      "name": "BINARY64_TIE_EVEN",
+      "expected": "BINARY64_CELL",
+      "predicate": "exact 1+2^-53 decimal halfway ties to 1, wrong odd upper neighbor rejected"
+    },
+    {
+      "index": 60,
+      "name": "GEOMETRY_UNIT",
+      "expected": "SOURCE_GEOMETRY",
+      "predicate": "synthetic exact geometry_source string replaced with ANGSTROM, refreshed bytes but retained roster, reject; no unit conversion from narrative"
+    },
+    {
+      "index": 61,
+      "name": "GEOMETRY_LITERAL_MUTANT",
+      "expected": "SOURCE_GEOMETRY",
+      "predicate": "change exact H offset by 1/8 in one component, refresh bytes but retain expected literal coordinate metadata; valid shape otherwise"
+    },
+    {
+      "index": 62,
+      "name": "HEAVY_ECP_SITE",
+      "expected": "SOURCE_VARIANT",
+      "predicate": "variant on X only -> on H only, retain exact independent expected roster"
+    },
+    {
+      "index": 63,
+      "name": "HEAVY_CHARGE",
+      "expected": "HEAVY_VALENCE",
+      "predicate": "actual synthetic heavy Q=4, H=4, N=8; mutate Q to molecular N or fictional bare Z6, shared charge validator rejects both"
+    },
+    {
+      "index": 64,
+      "name": "NUCLEAR_PAIR_CENSUS",
+      "expected": "NUCLEAR_PAIR_CENSUS",
+      "predicate": "all fixture pairs 10=4 heavy-H+6 H-H; omit, duplicate and reverse actual record, each rejected"
+    },
+    {
+      "index": 65,
+      "name": "NUCLEAR_SIGN_FACTOR",
+      "expected": "NUCLEAR_PAIR_TERM",
+      "predicate": "mutate actual positive heavy-H numerator from Q to Z, then separately negate contribution; same validator rejects both"
+    },
+    {
+      "index": 66,
+      "name": "NUCLEAR_COLLISION",
+      "expected": "NUCLEAR_DISTANCE",
+      "predicate": "shared pair evaluator with unrelated H positions identical, positive squared-radius gate rejects"
+    },
+    {
+      "index": 67,
+      "name": "BOYS_DOMAIN",
+      "expected": "BOYS_DOMAIN",
+      "predicate": "t=-1/16 and t=16+1/16 through same scalar evaluator, exact rejection"
+    },
+    {
+      "index": 68,
+      "name": "SYNTHETIC_SOURCE_ESCAPE",
+      "expected": "TARGET_SOURCE_SCOPE",
+      "predicate": "attempt synthetic source fixture accepted generic under actual target-only metadata guard, fixed real scope rejects prior to any arithmetic"
+    },
+    {
+      "index": 69,
+      "name": "QUALIFICATION_PROXY_MARKER",
+      "expected": "WRITER_PROXY",
+      "predicate": "exact marked 131072-byte proxy SHA verified; changing leading marker byte rejects"
+    },
+    {
+      "index": 70,
+      "name": "CLOCK_CAP",
+      "expected": "PHASE_CLOCK",
+      "predicate": "valid synthetic typed fixed phase clocks, then expired or wrong phase duration rejects actual shared clock validator"
+    },
+    {
+      "index": 71,
+      "name": "EVIDENCE_PROJECTION",
+      "expected": "EVIDENCE_CAP",
+      "predicate": "valid exact synthetic size then projected current+30*ROWCAP+reserve equal strict cap or row>ROWCAP rejects actual projection validator"
+    },
+    {
+      "index": 72,
+      "name": "AUTHORITY_SCHEMA",
+      "expected": "AUTH_SCOPE",
+      "predicate": "valid synthetic expected authority object, then wrong claim/phase or missing field rejects actual shared typed auth validator"
+    },
+    {
+      "index": 73,
+      "name": "ROLE_CLOSURE",
+      "expected": "MANIFEST_CLOSURE",
+      "predicate": "valid synthetic closed manifest roster then omitted or extra role rejects before hash read"
+    },
+    {
+      "index": 74,
+      "name": "COHORT_SIGN_INDEPENDENCE",
+      "expected": "COHORT_CENSUS",
+      "predicate": "valid synthetic positive and negative exact source-compatible endpoints accepted mathematical row gate, synthetic 30-record metadata result all rows valid gate accepts independent of sign; missing or invalid row rejects"
+    }
+  ]
+}

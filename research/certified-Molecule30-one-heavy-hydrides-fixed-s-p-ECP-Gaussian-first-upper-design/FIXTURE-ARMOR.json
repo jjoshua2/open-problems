@@ -1,0 +1,225 @@
+{
+  "format": "gzip-base64 exact synthetic metadata bytes; only six unique raw objects, each pin_role exact same decoded bytes",
+  "scope": "Molecule30-SYNTHETIC-ONLY",
+  "geometry_tokens": [
+    [
+      "0.015432109876543210987654321098765432109",
+      "-0.234567890123456789012345678901234567891",
+      "0.345678901234567890123456789012345678901"
+    ],
+    [
+      "1.015432109876543210987654321098765432117",
+      "-0.234567890123456789012345678901234567877",
+      "0.345678901234567890123456789012345678919"
+    ],
+    [
+      "0.015432109876543210987654321098765432093",
+      "1.765432109876543210987654321098765432133",
+      "0.345678901234567890123456789012345678907"
+    ],
+    [
+      "0.015432109876543210987654321098765432101",
+      "-0.234567890123456789012345678901234567903",
+      "3.345678901234567890123456789012345678933"
+    ],
+    [
+      "-0.984567890123456789012345678901234567863",
+      "-2.234567890123456789012345678901234567949",
+      "-1.654321098765432109876543210987654321087"
+    ]
+  ],
+  "files": {
+    "BFD-X-main.json": {
+      "bytes": 5276,
+      "sha256": "5d4e9396092c593c39cf9ed2425033596c1b4b2c7863dae2ac29318c3240b58a",
+      "git": "d1fa1ff0c08171add47c3d956bcaa0db0875d7c9",
+      "gzip_b64": "H4sIAAAAAAACA+2U0YriMBSG7/cpQq52IXUTq9a6V05bR6HTirqgLCIZm3HCtImk7S6u+O57FIcdEKTs5ZLvovw5OUn+HnJyxM+6Vhk3BzzAKSZYqrLiais2MoPIk87Fts7F1+/JLIqHiyh0luOO8zAKITXnVSW3AtKKaxoEC52J/MNKCKmNAF0ZrUo86J/HpawE6C7Be254AfKIk02m8KBDQNT7i3jmpYQprLQ6b7N95WYHp1GQ2oiPm7YJftGmqHMO6WAQsndCF6I6/9aPI744WkLUwJC2KOt23Dajft/r3VHEoa222+n2vL5P2T3FCG01SqRsfSJXP+OrH9bMD/Ma+/G8pn6Yf+unWX2o7xLWulu/d+W6jcvj/asdRlnT8vjUJW4zP6576wdO8fsNFvdc4rSbGerAVWOtJqWkfajQ+u/t3pS6NpcWnK+SxThaTAInTeKVM5osoVfjNHl0wiiYPA1jJ5zMp/EwgPB4Fc7SxyhxgjRZzNL43KO8uN0F4j+5kVxVMAU9j6Jgij4/1OaNV7/fJEEjmcv9XiKuMhTqfPeFoBejCzQ9zIPRN6QVWsInPxA0RjzPnfeWxSeopf5VXpqzPKjqVcBLstnzLJNqd+5Vi8VisVgsFovFYrFYLP89+LQ+ffoDXvTgMpwUAAA=",
+      "pin_role": "BFD-X-pin.json"
+    },
+    "BFD-X-main.dat": {
+      "bytes": 71070,
+      "sha256": "19f3f09fd689598eb04cfea5e5bdf932fa21e288a653595c79af9894c6737015",
+      "git": "d5a2fe81b7c4b08394f6b684438121426f57ce36",
+      "gzip_b64": "H4sIAAAAAAACA+3JIQ7CQBRFUT+reAm6YmaALoDgm2DqSV2DY//8LeDPET8371+yAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf2vPx9b2fI7zeGdUfc/WMyp7Zt2Ra5bZZm5Z6/uq4Z7eK7fKNUuf7Qcc/XPgnhUBAA==",
+      "pin_role": "BFD-X-pin.dat"
+    },
+    "CCECP-X-main.json": {
+      "bytes": 5268,
+      "sha256": "314ef5baac9a682baff0875b4b16e3d1c77e76b504fc9c641a2ac6e8b3f175a0",
+      "git": "8b91e137c24af758ba724803aa2c6dbe5abc7c5f",
+      "gzip_b64": "H4sIAAAAAAACA+2U0YriMBSG7/cpSq52Ie0mVq11r6R2RqHTirqgLFJim3EKbSJpnaWI776n4rADgoS9XPJdlD8nJ8nfQ07OaC9PImeqRWOUIIwKUTdMZDwtcoi8yJJnp5J//xkvw2iyDqf2Zta3gyAMFpBcsqYpMg6J1S0RgpXMeflpLYREykE3SooajUfduC4aDnqA0ZEpVoE8ozjNBRr3MYjT8Sr2rC5gCgkpum2yN6YOcBoBKRX/vGkPo1epqlPJIB0sQvaBy4o33Y/9OqOrow1EFQyJQ+ig7/Yo8Ufe8IHCNnF6bn8w9EY+oY8UxcTRSiR0d8E3P7ObH6rnh3rafjxP1w/17/3o1Yf4LqbOw/p9KNfVLo/3r3Yoobrl8YmLXT0/rnvvB07xRxqLhy62e3qG+nDVqKNTSjKCCu3+3u60lid1bcHVNl7PwvU8sJM42tpP8w10a5TEz/Y0DOYvk8iezleLaBJAeLadLpPnMLaDJF4vk6jrUVbd7wLxd6YKJhqYyjLoeuvrRAi25yovWv5u8cZipfMNW69KVtaiXQVPPywprA18yhZbM5gu7Y9GRReooPxdX1uybkXzxuH9SI8szwtx6DrUYDAYDAaDwWAwGAwGw38PuuwuX/4AZ2/TTZQUAAA=",
+      "pin_role": "CCECP-X-pin.json"
+    },
+    "CCECP-X-main.dat": {
+      "bytes": 71083,
+      "sha256": "b3f1735a0965b7d15873b836ddea742bd1aee02fbf66c258e1c271dcb4ee8393",
+      "git": "bd6a4efa75f71237897576a5602b1d37e4e767eb",
+      "gzip_b64": "H4sIAAAAAAACA+3KIQ7CQBAFUL+n+Am6YrctBU3wTTD1pK7BcX+2R8C/Z2bmz79kAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/laej7Vs+ezH/k7r2/coNS1TaRkzzH1MGcuYOUv/vvp9Ta09WDKc/bUntwz17Nwzlx/+gG4zqxUBAA==",
+      "pin_role": "CCECP-X-pin.dat"
+    },
+    "STU-X-main.json": {
+      "bytes": 5341,
+      "sha256": "0b5ffc4589cc07d38c1e9b32ddca5a62e519b2b38135ceb31ce19f63ce86e29a",
+      "git": "cd3c831f1cf32be048c7a3ff2dee906294305fb8",
+      "gzip_b64": "H4sIAAAAAAACA+1U0YriMBR9368IedqF1G2sY63z5NbOKNRW1AFlEYk24wTaRNJ0B1f8970Vhx0QpOzjkvNQTu69uTm9zekJb1UlM6aPuI9TTLCQpWFyxzcig8hE5XxX5fz7SzKL4sEiGjrLUceZL16gNGfGiB2HsuJaBsFCZTz/tBNCcsOBG61kifu9el0Kw4E/EHxgmhVATzjZZBL3OwRIdbiQLSsFpLBUsm6ze2N6D6e5QJXmn5u2CX5VuqhyBuUgEKr3XBXc1K/184QvipYQ1bB0Wy596Hht6gY9v3uHEcdttb3OQ9fvBS69xyhxW40KXbo+k6ue0VUPbaaH+o31+H5TPTS41dNsPm7gEdq6O78P5nmNx+P/qxzq0qbjCVyPeM30eN6tHjgl6DXY3PWI024mqANXjbaajNLtwYTWf2/3plSVvlhwvkoWo2gxDp00iVfO03gJXo3T5NkZRuF4Moid4Xg+jQchhEer4Sx9jhInTJPFLI1rj7LitgvEfzEtmDR1ylTG7Jk2KAqn6GvJC+Hw4iC02LEcgf1QLAj6wQlKGEGT/SNiWySkMEIhZd64fhcl/0ZQ7V3noHJo/JtBUiLDdYFUIYzhGUGvWhVoepyHT48Ikkt45EeCRojlufPheXyGj6Hey4u7y6OE/vAr2hxYlgm5r81uYWFhYWFhYWFhYWFhYWHx3wOf1+cvfwB4zLD43RQAAA==",
+      "pin_role": "STU-X-pin.json"
+    },
+    "STU-X-main.dat": {
+      "bytes": 71123,
+      "sha256": "4dea7d43f15e24c8c36848b26d68c40c8f62c15791d31b2e6ca2b511bf1a564b",
+      "git": "7e8faaf3cc90a14f4489940d2a222abf874f05a4",
+      "gzip_b64": "H4sIAAAAAAACA+3IsUoDYRCF0X6eYkjqSHbXaB2zCwYkLP7NtlFSCEGL4Ps7PkL6c2CGj/uyb8eWq/NPfpxvX7dVtvl1ej8e9m+xZIvsHrb/F9NpjHUuAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADA3WI6zLHk9+V6+cy+6vcafXa5rWxVfQ71h9zsapgrH/O5/i43XVfLWP1UPcR0GuMPPMZ8RtMVAQA=",
+      "pin_role": "STU-X-pin.dat"
+    }
+  },
+  "roster": [
+    {
+      "id": "Molecule/UNRELATED-XH4-BFD",
+      "label": "BFD-X",
+      "variant": "bfd",
+      "heavy": "X",
+      "fictional_Z": 6,
+      "core": 2,
+      "heavy_valence": 4,
+      "H_count": 4,
+      "N": 8,
+      "N_up": 4,
+      "N_dn": 4,
+      "section_bytes": 62,
+      "section_sha": "2c8de9e0a75e98c3277645c24d8fb0f76c55104b7bdc2cbcf4c454656dca8737",
+      "ordered_channels": [
+        {
+          "name": "UL",
+          "powers": [
+            "1",
+            "1",
+            "2",
+            "3"
+          ]
+        },
+        {
+          "name": "S",
+          "powers": [
+            "2"
+          ]
+        },
+        {
+          "name": "P",
+          "powers": [
+            "2"
+          ]
+        }
+      ],
+      "source_sha": "5d4e9396092c593c39cf9ed2425033596c1b4b2c7863dae2ac29318c3240b58a",
+      "source_git": "d1fa1ff0c08171add47c3d956bcaa0db0875d7c9",
+      "source_bytes": 5276,
+      "coefficient_sha": "19f3f09fd689598eb04cfea5e5bdf932fa21e288a653595c79af9894c6737015",
+      "coefficient_git": "d5a2fe81b7c4b08394f6b684438121426f57ce36",
+      "coefficient_bytes": 71070,
+      "active_lower": "-1000",
+      "raw_lower": "-8000",
+      "factor": 8
+    },
+    {
+      "id": "Molecule/UNRELATED-XH4-CCECP",
+      "label": "CCECP-X",
+      "variant": "ccecp",
+      "heavy": "X",
+      "fictional_Z": 6,
+      "core": 2,
+      "heavy_valence": 4,
+      "H_count": 4,
+      "N": 8,
+      "N_up": 4,
+      "N_dn": 4,
+      "section_bytes": 75,
+      "section_sha": "c1edfab50433d35003b2d283ae4b0a2a7c527cae38702da72eb505ba8e3214f6",
+      "ordered_channels": [
+        {
+          "name": "UL",
+          "powers": [
+            "1",
+            "2",
+            "2",
+            "3"
+          ]
+        },
+        {
+          "name": "S",
+          "powers": [
+            "2",
+            "3"
+          ]
+        },
+        {
+          "name": "P",
+          "powers": [
+            "2",
+            "3"
+          ]
+        }
+      ],
+      "source_sha": "314ef5baac9a682baff0875b4b16e3d1c77e76b504fc9c641a2ac6e8b3f175a0",
+      "source_git": "8b91e137c24af758ba724803aa2c6dbe5abc7c5f",
+      "source_bytes": 5268,
+      "coefficient_sha": "b3f1735a0965b7d15873b836ddea742bd1aee02fbf66c258e1c271dcb4ee8393",
+      "coefficient_git": "bd6a4efa75f71237897576a5602b1d37e4e767eb",
+      "coefficient_bytes": 71083,
+      "active_lower": "-1000",
+      "raw_lower": "-8000",
+      "factor": 8
+    },
+    {
+      "id": "Molecule/UNRELATED-XH4-STU",
+      "label": "STU-X",
+      "variant": "stu",
+      "heavy": "X",
+      "fictional_Z": 6,
+      "core": 2,
+      "heavy_valence": 4,
+      "H_count": 4,
+      "N": 8,
+      "N_up": 4,
+      "N_dn": 4,
+      "section_bytes": 67,
+      "section_sha": "b49fb36fd3ff4b526ef869cbe725a509825e64f4f5195ba3caf30a6a1d503fbb",
+      "ordered_channels": [
+        {
+          "name": "UL",
+          "powers": [
+            "2"
+          ]
+        },
+        {
+          "name": "S",
+          "powers": [
+            "2",
+            "2"
+          ]
+        },
+        {
+          "name": "P",
+          "powers": [
+            "2",
+            "2"
+          ]
+        },
+        {
+          "name": "D",
+          "powers": [
+            "2"
+          ]
+        }
+      ],
+      "source_sha": "0b5ffc4589cc07d38c1e9b32ddca5a62e519b2b38135ceb31ce19f63ce86e29a",
+      "source_git": "cd3c831f1cf32be048c7a3ff2dee906294305fb8",
+      "source_bytes": 5341,
+      "coefficient_sha": "4dea7d43f15e24c8c36848b26d68c40c8f62c15791d31b2e6ca2b511bf1a564b",
+      "coefficient_git": "7e8faaf3cc90a14f4489940d2a222abf874f05a4",
+      "coefficient_bytes": 71123,
+      "active_lower": "-1000",
+      "raw_lower": "-8000",
+      "factor": 8
+    }
+  ]
+}
