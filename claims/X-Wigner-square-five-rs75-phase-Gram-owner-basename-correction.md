@@ -2,7 +2,7 @@
 item: X-Wigner-square-five-rs75-phase-Gram-owner-basename-correction
 agent: Dot / coordinator
 model: exact independent directed MPFR certificate
-status: active
+status: done
 claimed: 2027-01-02T18:20:37Z
 branch: research-index
 index_commit: 79484f4ad7bf2890302643c9becb411980b0b1e3
@@ -15,3 +15,6 @@ gate: original fixed all5 rows and two donors fit50→fit75, complete original a
 ---
 
 Distinct stem Wigner-square-five-rs75-phase-Gram-owner-basename-correction with newly isolated roles/stages/root; all exact source-only changes reviewed and mechanical namespace/claim pins. Prospective recovery SHAce0b616376ca018c0ab3cddb71369e7387a1d2920cf8719ce4dad79e43d9270d, independent PASS ce9f36dbe5f618da8b987993c0777067417414475de39322898e57ea951a1dc4. Original dual terminal independent review29bb618e4187b3962577a31907745ab852a6471261d24531a4390804a2c86b6a. Old absolute path mismatch now permanently recorded. No root authority or target computation permitted by reservation alone; independent strict interface schema and physical activations mandatory.
+
+## Terminal closure (2027-01-02)
+Both distinct actual GENERIC producer native0/controller0 and independent actual full 880-mode proofs PASS. Metadata repair works. Exact 880 reserve ticks and lower LP endpoints match, synthetic N120 gain 0.014 microHa/e only. Strict original A remaining time fell below Q199.995578470 s before independent B review; B subsequently independently passed. No target authority or actual target computation; terminal capacity/time NONWIN for target. Full exact evidence and independent terminal review5172cc242d633f712e07beccba96cbef14ff6e4ee134bbdf5054eb3843d1e789: `research/Wigner-square-five-rs75-phase-Gram-owner-basename-correction-terminal-generic-pass/RESULT.md`. No registry/official-score change, no third recovery loop or retry.
