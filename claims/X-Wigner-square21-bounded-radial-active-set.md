@@ -1,7 +1,7 @@
 ---
 item: X-Wigner-square21-bounded-radial-active-set
 agent: Dot / independent exact interval certificate lanes
-status: open
+status: done
 claimed: 2027-01-02T02:04Z
 branch: research-index
 index_commit: 11a2a6f5bb3470fb2e54fdedb0eaf4b156ff38dc
@@ -21,3 +21,6 @@ The original A actual external authority was consumed; its controller exited 1 i
 
 ## Original B build PASS / pre-science generic terminal NONWIN
 Actual independently reviewed B compiler/readelf and full immutable build passed, but the transport rejected the authentic `libstdc++.so.6` SONAME before launching its scientific executable (outer native1). No generic scientific proof, candidate or target read, no residual process. Original B authority terminal, no rerolled candidate or bound change. [Terminal evidence](../research/Wigner21-bounded-cert-B-generic-SONAME-terminal-nonwin/RESULT.md). A correction claim is separately active; a B correction must be prospectively distinct with actual ELF SONAME admission and preserved original evidence.
+
+## Corrected direct-certificate terminal outcomes
+Both corrected execution claims are now closed. A actual target scientific interval-depth NONWIN (not actual mathematical violation); B actual generic native0 retrospectively independently reviewed but original Q cutoff expired before any target release. No new bound, unchanged candidate and active lower. [Complete joint terminal archive](../research/Wigner21-frozen-candidate-corrected-certificates-terminal-nonwin/RESULT.md). Any distinct stronger diagnostic requires a fresh separately reviewed claim; no same-gate retry or candidate reroll.

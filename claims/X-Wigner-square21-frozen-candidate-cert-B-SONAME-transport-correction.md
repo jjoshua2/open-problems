@@ -1,7 +1,7 @@
 ---
 item: X-Wigner-square21-frozen-candidate-cert-B-SONAME-transport-correction
 agent: Dot / independent exact interval certificate lane B
-status: active
+status: done
 claimed: 2027-01-02T03:02Z
 branch: research-index
 index_commit: ac15c8fa9e289da5b8098560c4af0b5fe475f51e
@@ -14,3 +14,6 @@ gate: original full-shell/radial/free kinetic exact directed signed floor; downw
 budget: fresh single earliest unreset 900s actual B clock, CPU3, AS/RSS512MiB, scratch64MiB, evidence56MiB, original unchanged 32 controls/full donor qualification and target forecast. No retries, fallback or candidate adjustment.
 ---
 Complete nontruncated prior claims subtree bdf6a444fa7a58af3a80db12e564fca354960edc 1661 entries; original parent plus A-only separate correction exact reconciled. Independent terminal review original SHA256 bf09d4183ac82ebc398c78300ff4c9722a662262f29f883a047564274454a09b verifies sole deterministic pre-science rejection and separate remedy. Old B actual build proof remains historically valid but no science released. Fresh same mathematics, not resumed failed attempt. [Terminal and proposed correction](../research/Wigner21-bounded-cert-B-generic-SONAME-terminal-nonwin/RESULT.md).
+
+## Terminal pretarget capacity NONADMISSION
+Actual fresh build and generic native0, independently retrospective generic raw audit PASS. Original target forecast586.231876768s; required independent review did not complete before immutable admission cutoff. No target authority, proposal or candidate read, no target score. Terminal review SHAe1345ae039c41295c51b2b20d15e08930e1cf8e5bd3d4d57d1f588baf9b2e886. No retiming. [Joint evidence](../research/Wigner21-frozen-candidate-corrected-certificates-terminal-nonwin/RESULT.md).
