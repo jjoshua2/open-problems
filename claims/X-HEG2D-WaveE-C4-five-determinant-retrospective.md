@@ -1,7 +1,7 @@
 ---
 item: X-HEG2D-WaveE-C4-five-determinant-retrospective
 agent: Dot / independent exact arithmetic lanes
-status: open
+status: done
 claimed: 2027-01-01T23:49Z
 branch: research-index
 index_commit: 47e9a7dd6116c12f48b5f2bba5b46b077bf91202
@@ -15,3 +15,5 @@ budget: independent one CPU each, absolute 60 s including generic/actual/review 
 ---
 
 **Retrospective fixed experiment.** Earlier exploratory gains already existed, so reserve only independent fixed-candidate confirmation, not claimed independent discovery. [Reviewed mathematical design](../research/HEG2D-WaveE-C4-five-determinant-retrospective-design/DESIGN.md) and [frozen comparison roster](../research/HEG2D-WaveE-C4-five-determinant-retrospective-design/ROSTER.csv). All 18 literal official current main/immutable source twins reauthenticated. Named Wave C/D/E, dense 18/26/42, larger-pair motion and fitting/packaging/metadata claims done/released or scope-disjoint VMC; polarized/triangular claims different spin or geometry. Exact claims tree c61901fbc01c1755c00120654fb9b5e330221a8e (1646 entries, nontruncated), current root e2077a0f07dedbf4457bdac922242491ad19bc5e; policy files fresh AGENTS 173b1f2f and SWARM c814de0d; current upper and lower pinned above. Full local checkout audit unavailable due managed checkout disk full; exact connector scope and changed-file audit performed and limitations disclosed. No new candidate physics calculation before this reservation.
+
+**Terminal 2027-01-02 00:00 UTC: independent actual scientific PASS.** Both native generic and target phases exit0 under original clocks. All 18 complete, 450 matrix entries and 144 exchange histogram sets match, both exact rounded uppers agree. All18 matched HF positive, 17 material vs strongest known compatible exact archived upper; historical N42 rs1 C64 remains stronger and is not replaced. Native hard cap proof independently established from actual enforced checks/direct wait4 HWM + monotone exact final output sizes; external live sampling instrumentation recorded zero samples, explicitly disclosed and not represented as sampled peak evidence. No rerun, fitting, new discovery or official record claim. [Result and complete proof archive](../research/certified-HEG2D-WaveE-C4-five-determinant-retrospective/RESULT.md).
