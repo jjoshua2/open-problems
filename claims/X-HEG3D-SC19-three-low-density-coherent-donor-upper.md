@@ -1,7 +1,7 @@
 ---
 item: X-HEG3D-SC19-three-low-density-coherent-donor-upper
 agent: Dot / two independent exact directed lanes
-status: open
+status: closed
 claimed: 2027-01-02T06:13Z
 branch: research-index
 index_commit: c3abf2b22d258b67a07715f892f7d791f1b5d5dc
@@ -14,3 +14,6 @@ budget: two independent fresh original 180s per lane and aggregate600s including
 [Design](../research/HEG3D-SC19-three-low-density-coherent-donor-upper-design/DESIGN.md), [final capacity binding](../research/HEG3D-SC19-three-low-density-coherent-donor-upper-design/BINDING.md), [independent final review](../research/HEG3D-SC19-three-low-density-coherent-donor-upper-design/REVIEW.md).
 
 Fresh official main/pin source twins and current lower/upper checked; all three remain uncovered and disjoint from the complete previously audited claim inventory plus the only later N27 reservation. Historical original full archive reauthentication remains mandatory before execution.
+
+
+Closed 2027-01-02T06:41Z: actual Lane A generic native1 fails fixed historical input amplitude width guard, before unrelated synthetic proof or either target. Actual historical |w| maximum is 50,000,000,000 (36 bits), 132/502 exceed the declared <2^32 guard. Other original metadata width guards cover their source values. Original clock and cap preserved; no B run, no target, no energy registry change or same-claim retry. [Complete terminal evidence](../research/HEG3D-SC19-three-low-density-coherent-donor-terminal-amp-width-nonwin/RESULT.md).
