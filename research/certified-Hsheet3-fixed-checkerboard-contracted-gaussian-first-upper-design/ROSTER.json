@@ -1,0 +1,71 @@
+[
+  {
+    "id": "Hsheet/square_4_O_R1_none",
+    "git": "cd8be7e71d162fc5fa07e2af7a5a85214eaa4fef",
+    "sha256": "6f56dfd8cbea6f0726b55077dcc32d4f3d63b402c0e69403dc2291e9aa397d8f",
+    "bytes": 19915,
+    "refs": [
+      "main",
+      "05ae8fd7ab5a4e4baf336d4f658590397ecec1fc",
+      "8f93cdc52874c5da118c520485f6ce9b5d2eda16"
+    ],
+    "R": "1",
+    "model": "Hsheet",
+    "lattice": "square",
+    "n_sites": 4,
+    "boundary": "O",
+    "N_up": 2,
+    "N_dn": 2,
+    "basis": "none",
+    "lower_physical": "-1932717/1000000",
+    "lower_total": "-1932717/250000",
+    "factor": 4,
+    "proof": "HC-RECT-PAULI"
+  },
+  {
+    "id": "Hsheet/square_4_O_R2.4_none",
+    "git": "4caa3ba8b385854f1efe68219cc0111599861301",
+    "sha256": "97d68a2eb3acc46a3e4d564c729b78a7307c37012e46cb0758f8efc9292d57b9",
+    "bytes": 23085,
+    "refs": [
+      "main",
+      "05ae8fd7ab5a4e4baf336d4f658590397ecec1fc",
+      "8f93cdc52874c5da118c520485f6ce9b5d2eda16"
+    ],
+    "R": "12/5",
+    "model": "Hsheet",
+    "lattice": "square",
+    "n_sites": 4,
+    "boundary": "O",
+    "N_up": 2,
+    "N_dn": 2,
+    "basis": "none",
+    "lower_physical": "-1178703/1000000",
+    "lower_total": "-1178703/250000",
+    "factor": 4,
+    "proof": "HC-RECT-PAIR"
+  },
+  {
+    "id": "Hsheet/square_4_O_R4_none",
+    "git": "88e949e146f9ff749fb43ca964c419f18f087985",
+    "sha256": "074d329c0d07dc68d258067d292f3d32e57086dbaa714801066cc9f1162b32e5",
+    "bytes": 16237,
+    "refs": [
+      "main",
+      "05ae8fd7ab5a4e4baf336d4f658590397ecec1fc",
+      "8f93cdc52874c5da118c520485f6ce9b5d2eda16"
+    ],
+    "R": "4",
+    "model": "Hsheet",
+    "lattice": "square",
+    "n_sites": 4,
+    "boundary": "O",
+    "N_up": 2,
+    "N_dn": 2,
+    "basis": "none",
+    "lower_physical": "-860787/1000000",
+    "lower_total": "-860787/250000",
+    "factor": 4,
+    "proof": "HC-RECT-POLY"
+  }
+]
