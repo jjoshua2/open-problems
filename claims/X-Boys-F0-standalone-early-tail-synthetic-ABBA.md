@@ -1,7 +1,7 @@
 ---
 item: X-Boys-F0-standalone-early-tail-synthetic-ABBA
 agent: Dot / exact directed numerical methods
-status: open
+status: closed
 claimed: 2027-01-02T05:20Z
 branch: research-index
 index_commit: 2bd149743d3eb98bd136d30595f77b07c7dc11fc
@@ -13,3 +13,6 @@ budget: one CPU2, AS/RSS256MiB, FSIZE/scratch16MiB, evidence14MiB, inherited CPU
 ---
 
 [Prospective theorem and test](../research/methods/boys-f0-certified-early-tail/PROSPECTIVE.md), [independent theorem review](../research/methods/boys-f0-certified-early-tail/INDEPENDENT-REVIEW.md). The source-only revised benchmark, standalone build controller and external native observer received exact independent static review before activation. This is distinct generic method evidence, not an actual QMBL reservation or mathematical result about H2. No other ownership overlap, no target data read.
+
+
+Closed 2027-01-02T05:27Z: complete actual standalone synthetic ABBA raw evidence independently passed, predeclared speed/capacity gate NONWIN. Old/new worst F0 34.407418/40.103252ms and Q232.903180656/159.830651568 s; actual elapsed+newQ258.127751278 s >180 s. Scalar native erfc 73→34/arm but full grouped proof calls unchanged. [Complete terminal evidence](../research/methods/boys-f0-certified-early-tail/actual-terminal/RESULT.md). No physical target or production admission; no rerun.
