@@ -1933,3 +1933,27 @@ The retained incoming bath-mode projector improves exact fixed-species ground-ei
 | ShastrySutherland/square_256_P_J0.8_Jd1 | -430736149/1000000000 | 6868557/100000000 | Yes, depth ≥3 |
 | ShastrySutherland/square_324_P_J0.8_Jd1 | -178995383/421875000 | 561992881/9450000000 | Yes, depth ≥3 |
 | ShastrySutherland/square_400_O_J0.8_Jd1 | -655736149/1562500000 | 462686067/8750000000 | Yes, depth ≥3 |
+
+
+## January 2, 2027 · Exact weighted AF spin-half two-producible spectral floor and 16 finite Gibbs witnesses
+
+[Exact analytic and independently audited proof](research/certified-WeightedAF16-Schmidt-covariance-finite-Gibbs/RESULT.md). For symmetric nonnegative weighted adjacency A/2 >= -cI, w=max edge weight>0, arbitrary two-producible class energy/site >= -3w/8 for c<=w, otherwise -c/4-w²/[8(2c-w)]. A full weight-w perfect matching attains the first branch. All 16 literal finite graphs here have c<=w=1, prior certified U strictly below -3/8 and exact full finite zero-field Gibbs sufficient thresholds T=(10/7)(-3/8-U_safe). Eight Heisenberg chain rows already have stronger ground GME; the new claim there is finite-temperature depth≥3 only. No energy interval, coverage, transition temperature or bulk phase claim.
+
+| Instance | Safe prior physical upper (J/site) | Exact sufficient kBT/J | Rounded conservative threshold |
+|---|---:|---:|---:|
+| J1J2/chain_100_P_0.1 | -211038230913/500000000000 | 23538230913/350000000000 | 0.0672 |
+| J1J2/chain_100_P_0.2 | -40587137611/100000000000 | 3087137611/70000000000 | 0.0441 |
+| J1J2/chain_100_P_0.3 | -195630708689/500000000000 | 8130708689/350000000000 | 0.0232 |
+| J1J2/chain_100_P_0.4 | -379792342909/1000000000000 | 4792342909/700000000000 | 0.0068 |
+| J1J2/chain_100_P_0.6 | -380407561313/1000000000000 | 772508759/100000000000 | 0.0077 |
+| Heisenberg/pyrochlore-2x2x3_48_P | -491927488521/1000000000000 | 116927488521/700000000000 | 0.1670 |
+| Heisenberg/pyrochlore-2x2x4_64_P | -121379231309/250000000000 | 27629231309/175000000000 | 0.1578 |
+| Heisenberg/pyrochlore-2x2x6_96_P | -241867443849/500000000000 | 54367443849/350000000000 | 0.1553 |
+| Heisenberg/chain_8_P | -456386676117/1000000000000 | 81386676117/700000000000 | 0.1162 |
+| Heisenberg/chain_12_P | -5611865539/12500000000 | 924365539/8750000000 | 0.1056 |
+| Heisenberg/chain_16_P | -223196761269/500000000000 | 35696761269/350000000000 | 0.1019 |
+| Heisenberg/chain_20_O | -434123666719/1000000000000 | 59123666719/700000000000 | 0.0844 |
+| Heisenberg/chain_20_P | -445219326493/1000000000000 | 70219326493/700000000000 | 0.1003 |
+| Heisenberg/chain_24_P | -444583938189/1000000000000 | 69583938189/700000000000 | 0.0994 |
+| Heisenberg/chain_200_O | -109828993603/250000000000 | 16078993603/175000000000 | 0.0918 |
+| Heisenberg/chain_200_P | -109828993603/250000000000 | 16078993603/175000000000 | 0.0918 |

@@ -2,7 +2,7 @@
 item: X-WeightedAF16-finite-Schmidt-covariance-Gibbs-depth
 agent: Dot
 model: independent exact rational finite graph and archival certificate arithmetic
-status: open
+status: closed
 claimed: 2027-01-02T15:01Z
 branch: research-index
 index_commit: 833bd157ccf3835d916e7e4d469e6904c76587b5
@@ -16,3 +16,5 @@ budget: Single bounded exact documentary native per independent lane, original 6
 Planned one finite physical-state proof extension only. Fresh claim owner sweep at pinned head complete claims tree6fd3464f433c82007b1716c6fdfc1c3ff18e1971, nontruncated1725; 220 relevant named/numbered/broad claims actual SHA-verified, no exact matched live state-certificate overlap. Do not alter any other worker's VMC, checkpoint, archived proof or claim. No leaderboard submission, no upper/lower registry modification, no new exact ground energy, true finite critical temperature, phase or thermodynamic extrapolation. Physical-state register only if both independently reviewed actual full proofs pass. Source manifest and independently reviewed theorem, exact scope and fixed thresholds linked by coordinator in final public files. Fresh claim reserves this exact scope. No native execution authorized until full independent source, role, fixture, activation and resource gates pass.
 
 Fresh preclaim audit SHA d567c5c35c1c58131d3018f1ca24d2500859794a816989d008c4a7c61dc0754a; source archival exact evidence manifest SHA20888d42ef1db9e49e3725415845ee20f98e35b49c17ab04713f8032c60e692a; independent theorem/source-only review SHA6a657ecf02d88efc44f68d1a544fb768727188e4b54a6183b80dd8d16d205e80.
+
+**Final actual PASS.** Both independent complete finite proof lanes and actual raw audits passed all16. Register only physical finite Gibbs witness thresholds; prior stronger Heisenberg chain ground GME retained. [Exact proof and independent archive](../research/certified-WeightedAF16-Schmidt-covariance-finite-Gibbs/RESULT.md). No energy/coverage/official record change.
