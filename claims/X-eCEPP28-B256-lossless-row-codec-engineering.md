@@ -2,7 +2,7 @@
 item: X-eCEPP28-B256-lossless-row-codec-engineering
 agent: Dot
 model: independent exact interval proof-row serialization engineering
-status: open
+status: done
 claimed: 2027-01-02T15:20Z
 branch: research-index
 index_commit: 49dae99b57cadfe5de5ed28e0089490a7aece065
@@ -14,3 +14,7 @@ budget: one fresh B-only first attempt CPU4, own native60s wall/CPU, original ag
 ---
 
 Fresh preclaim audit SHA18c54472ac01ba231bd374591da3981a5e794d7ead2201e2fdf2ad0170becb9b on exact current head49dae99b57cadfe5de5ed28e0089490a7aece065 tree c3810037b1abe96768f1cd78e74bd2aad6b33041, complete claims tree7f384d237dcae2865aa8a76ef277766aea7eb0a8 nontruncated1728; all five eCEPP named claims done and no open exact codec-only scope. The synthetic fixtures are unrelated to catalogue sources. Current active energy/state registries are not staged and must remain unchanged. Do not reopen any production scope, re-evaluate failed row, recover omitted proof, or make a new bound. Exact 28 fixture allowlist ebf16c6b4317e61fbf8f74f30a8ab33aaf069443dc18636e58f28946140b88b1 all physical rehash PASS 208456 bytes; inert B source 0df35eecd9add009b230a6298853b998a19e4bc7ba45fccea6b088f4eb25d9f7, extraction binding 19e89fdba4bdb9048cf9584db24c9ba798ab817a51918376a353c0f5cfa650a9, exact codec source 20100990b7c7ec330f43bbc24274bf1f2ee8c5d77b2e6514d4f2d4169231bd87, integrated harness disabled 1a39af9cf0efc071a0c5e1f52983d7e85951b04c99f88e6df1d982b11c5ff481, corrected binding ddca5b391408227f29ee35d0369f47ce169dd8949c590d8f2e24748e16f1bde2 and symbolic exact skeleton ab3aa2473e7d0a8109f220690c15a0c8ea1610bb5d81003806a9a87171058167. Independent static review 46858e8a85e9da96e964dc7a7348977076efc5bdd713592c0ce856440e4ca9fd, corrected source contract bf0dd45178ee59f1dc11c6cb9ff4ff9865d8afc24cfe046eca7bb782643a7980 (sole clerical correction, source unchanged). Reviewed exact disabled root v3 367ef631d0afe85be2dd84a14320a10227147185484574831bc839a3274bf1f1 and outer v3 51e2b83729812a5a052daa4ba7f81c49c390c9072677982ee1c29ad70f4299c3, transport static PASS 532505c7f91046cf182fac094a7424c85ae44658c01f5b5761f53eed63e7c728. Independent activation, exact postclaim source/role plan, independent actual decoder and direct native status required; no authority to run until coordinator release. Preserve all prior outcomes. Synthetic engineering qualification only, not production admission or an energy-bound result.
+
+## Terminal closure (2027-01-02 UTC)
+
+Synthetic engineering PASS, actual native and outer exit0, independent wire auditor PASS. Exact final manifest5e255d0f23d8d0b16fadef8db23f7b81b88030725ac786326ccf6bd9e680ccd7, native287aa2995167d750326b9a210a3216e4bce89dbb4e656cc44b25d5d6fc4be5af, outer691666660beeb1ba1ee699cfa30303cb643a802839d960671ed38e85d40ace61, independent actual review cd496338f535a8fa88c5bfb83fec37ecac56de78743ec960affb0bb4820125cf. All four unrelated complete wire roundtrips, 90 controls and 16 codec groups, five independent negative mutations. No physical catalogue target, no bound/registry change, no production authority or timing reuse. Closed one-shot; no rerun. Publication RESULT and deterministic evidence package in research/eCEPP28-B256-lossless-row-codec-engineering/.
