@@ -1896,3 +1896,20 @@ The retained incoming bath-mode projector improves exact fixed-species ground-ei
 | ShastrySutherland/square_400_O_J0.8_Jd1 | -655736149/1562500000 | Yes | 34642399/421875000 |
 | ShastrySutherland/square_144_P_J0.7_Jd1 | -3/8 | Not established | 0 |
 | ShastrySutherland/square_256_P_J0.7_Jd1 | -3/8 | Not established | 0 |
+
+
+## January 2, 2027 · Finite square Heisenberg depth and sufficient Gibbs-temperature thresholds
+
+[Exact independent proof](research/certified-Heisenberg9-open4x4-donor-dependent-first-uppers/RESULT.md). For an unweighted antiferromagnetic spin-half graph of maximum degree four, arbitrary mixtures of pure one- or two-spin product factors have physical energy/site ≥ −13/24 J. A uniform exact bound follows from classical means and Schmidt covariance nuclear norm, including nonbonded pairs and convex mixtures. The nine fixed finite square witnesses lie strictly below this floor. Therefore every ground density operator has entanglement depth at least three, and the finite Gibbs state is not 2-producible for temperatures 0≤kBT/J≤ the sufficient bound below. This uses F_T≤E0, S≤N ln2<N·0.7; it is not a critical temperature, bulk phase or exact entanglement depth.
+
+| Instance | Certified physical upper (J/site) | Sufficient kBT/J | Depth at least |
+|---|---:|---:|---:|
+| Heisenberg/square_196_O | -6484320161/11691752604 | 1512875005/81842268228 | 3 |
+| Heisenberg/square_196_P | -6484320161/11691752604 | 1512875005/81842268228 | 3 |
+| Heisenberg/square_900_O | -272873535041/483179571900 | 22302533857/676451400660 | 3 |
+| Heisenberg/square_1296_O | -4933373387/8589859056 | 1402665325/30064506696 | 3 |
+| Heisenberg/square_1600_O | -4933373387/8589859056 | 1402665325/30064506696 | 3 |
+| Heisenberg/square_1936_O | -4933373387/8589859056 | 1402665325/30064506696 | 3 |
+| Heisenberg/square_2116_O | -645256137017/1136008860156 | 299180044325/7952062021092 | 3 |
+| Heisenberg/square_2500_O | -42389925247/74564748750 | 8002745363/208781296500 | 3 |
+| Heisenberg/square_2704_O | -4933373387/8589859056 | 1402665325/30064506696 | 3 |
