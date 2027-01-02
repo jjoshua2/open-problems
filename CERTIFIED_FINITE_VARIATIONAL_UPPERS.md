@@ -5080,3 +5080,12 @@ Fixed normalized projected product of singlets and any residual up spin, exact l
 | tJ/honeycomb-flake24_24_O_h1_J0.333333 | -67777777777777771/320000000000000000 | -203333333333333313/40000000000000000 | Fixed projected pair-singlet product, occupied-cross density | -6477364717/17280000000 | [Proof](research/certified-tJ3-fixed-projected-singlet-dimer-lexical-fixture-binding/RESULT.md) |
 | tJ/honeycomb-flake24_24_O_h2_J0.333333 | -65555555555555549/320000000000000000 | -196666666666666647/40000000000000000 | Fixed projected pair-singlet product, occupied-cross density | -7865435101/17280000000 | [Proof](research/certified-tJ3-fixed-projected-singlet-dimer-lexical-fixture-binding/RESULT.md) |
 | tJ/rectangular-6x16_96_PO_h8_J0.35 | -469725441134742703/1729382256910270464 | -469725441134742703/18014398509481984 | Fixed projected pair-singlet product, occupied-cross density | -11973/20000 | [Proof](research/certified-tJ3-fixed-projected-singlet-dimer-lexical-fixture-binding/RESULT.md) |
+
+
+## January 2, 2027 — first topology-only Star24 bridge-singlet upper
+
+The literal finite star graph partitions into disjoint triangles connected by a perfect matching of bridges. The normalized product of all bridge singlets gives −3/4 per bridge and zero on triangle edges, exactly −3/8 J/site. Both independent actual proof-only checks give the same exact endpoints. No exact ground equality or stochastic leaderboard record. This adds one first explicit upper.
+
+| Actual instance | Independent rigorous physical upper (J/site) | QMBL raw Pauli total upper | Method / reporting scope | Active rigorous physical lower (J/site) | Proof |
+|---|---:|---:|---|---:|---|
+| Heisenberg/star-2x2_24_P | -3/8 | -36 | Fixed normalized bridge-singlet perfect matching product; topology-only | -55519/100000 | [Proof](research/certified-Star24-triangle-bridge-projection/RESULT.md) |

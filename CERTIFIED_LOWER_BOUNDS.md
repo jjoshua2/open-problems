@@ -10137,3 +10137,12 @@ Two independent actual exact source-level mathematical and rational checks agree
 |---|---:|---:|---|---|
 | Atom/B_q0_s1_none_ccecp | -3029087/1000000 Ha | -3029087/1000000 | ATOM-THREE-ACTIVE-CAPPED-TRIPLE-RESERVE | ready; two independent actual mathematical reviews, prior certified K_t and universal reserve composition |
 | Atom/Al_q0_s1_none_ccecp | -3340813/1500000 Ha | -3340813/1500000 | ATOM-THREE-ACTIVE-CAPPED-TRIPLE-RESERVE | ready; two independent actual mathematical reviews, prior certified K_t and universal reserve composition |
+
+
+## January 2, 2027 — Star24 triangle–bridge projection incompatibility
+
+Two independent exact actual proof-only checkers certify a stronger finite topology-uniform energy lower for the spin-half star graph. Each triangle plus half of its three external matched bridges forms a local six-spin operator; all local operators sum exactly to H. Its shifted triangle quartet projector and the orthogonal complement of the product of the three bridge singlets give a two-dimensional lower eigenvalue 1−sqrt(5/8), rigorously greater than 20943/100000. Literal source guarantees the triangle partition and bridge perfect matching; no coordinate reconstruction is asserted. The normalized full bridge-singlet trial supplies a separate first variational upper. No sampled record, ground equality, phase or thermodynamic claim. [Proof and independent arithmetic](research/certified-Star24-triangle-bridge-projection/RESULT.md).
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Heisenberg/star-2x2_24_P | -55519/100000 J/site | -166557/3125 | STAR24-TRIANGLE-BRIDGE-PROJECTION | ready; two independent exact actual topology-only proofs |

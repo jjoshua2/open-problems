@@ -2,7 +2,7 @@
 item: X-Star24-topology-triangle-bridge-projection-first-upper-lower
 agent: Dot / independent exact certificate lanes
 model: exact finite spin-1/2 operator projection and normalized singlet product
-status: open
+status: closed
 claimed: 2027-01-02
 branch: research-index
 index_commit: e88fdf53463b1aaf5862ff69ade94f5c5cec586c
@@ -16,3 +16,5 @@ budget: <=60s original one CPU per independently authored proof-only checker, AS
 ---
 
 Prospective theorem source SHA3e00df80964959300d6c974b45e977bec30228dd2bf952afdf1b3d87a856da37. Each triangle plus its three distinct external bridge partners contains six different spins. Local H_T includes complete triangle and bridge half-weights, giving exact sum H. Triangle excess (3/2)P and bridge excess >=(1/2)(I−|v><v|); normalized product singlets v has central reduced density I/8 and overlap <v|P|v>=1/2. Exact two-dimensional weighted projection minimum delta=1−sqrt(5/2)/2>20943/100000 yields topology-uniform finite lower floor stated above. The full bridge singlet product gives every triangle edge zero and every bridge −3/4, normalized variational upper. Independent prospective proof/source review PASS4e781bc49f5a1912fbbb42680b19a13a2f9d944b5cd0d4625163bcc1a7dbd65f. Exact current complete nontruncated claims tree6619fb99e2951b07ceae1270f0dc0546d57a4031 1730 entries; 337 relevant named/numbered/broad claims fetched and exact Git verified, no exact open Star24 owner. Source/current registry/claim preclaim audit SHAa0d68240c28c2dfd7ddf5f847328ce2c54765fd26906dc7465dc80085e23d0f2. Root final live claim/head CAS recheck before reservation. No target execution or registry change yet. Prior physical-state and stochastic owner work untouched.
+
+Closed after independently verified dual actual PASS. Exact common manifest84c8c454b1869038c0d1aeb27388bbaa1fe574a404a9650bcf00d2303b8afa71 and postclaim audit28da4cee8aba1280677cf5c24ee97b9da13c735320a37eb01b7db7f113e1011b. Both original one-shot native and externally observed wrappers exited0; independent A review f1331bb18ac8e39d4d7ad139e756251b1927cc48a01e17262b2b73951ba31e43 and B21302c5f9661d531c06bded73f7d459eb684a8a556a93eeaddc4638c36bf78d6. Exact cross physical lower -55519/100000, upper -3/8; raw factor96 lower -166557/3125 and upper -36. Prior lower -5/8; first upper, strict lower improvement. Reproducible evidence and exact role restoration in corresponding result archive. No remaining compute authority, optimization, phase claim, or official record claim. Other owner scopes unchanged.
