@@ -1,0 +1,15 @@
+---
+item: X-Hchain-H2-STO3G-eight-grouped-MPFR-distinct-runtime-admission-correction
+agent: Dot / independent exact finite arithmetic lanes
+status: open
+claimed: 2027-01-02T03:34Z
+branch: research-index
+index_commit: 7f11a5767576211676fb2b6f4ba0d11151f7eec7
+system: same eight Hchain/chain_2_O_R{0.94486,1.13384,1.3984,1.70075,2.26767,2.83459,3.77945,4.72432}_sto3g exact named-basis finite Hamiltonians.
+prior: independent grouped H2 original A build actual0, A generic native1 before MPFR helper/scalar due exact pre-load mapped-file roster mismatch, no actual differing roster recorded, B and both targets unlaunched. Original archived e0adcf8e7b50bb5c34342c26fad279cfcceefcc9 and closed. No old proof/clock authorization reused.
+change: preserve exactly both independent mathematical kernels and scalar helper source; distinct runtime admission gate authenticates each actual observed canonical mapped file identity (device, inode, size, SHA), against immutable existing finite roster of 19 historically measured Python paths (mandatory core10/optional9) plus exact actual helper and MPFR/GMP required only post-load, all pre identities retained, unknown/deleted/alias/identity mismatches reject. Retain bounded actual raw maps and differences before rejection; genuine shared runtime map control mutants. Still unknown precise cause of original failure; no assumption that optional import explains it.
+baseline: same literal main05ae8fd7ab5a4e4baf336d4f658590397ecec1fc named basis twins and factor2, lower e62e795968c0c28c730a4c78d1324512d4bb8c86, explicit upper19829d0f954c4674c3657ee35a7586070733a969 (same8 absent), source custody fresh distinct.
+gate: full independent ordered primitive/overlap/metric/parity exact bounds, eight complete physical intervals width<=1e-8 Ha/atom, negative upper and lower sanity, factor2, matching independent records; optional IEEE32/64 round only isolated unique rounding cell. No physical approximation beyond named finite basis.
+budget: preserve original each BUILD+GENERIC180s, separate fresh TARGET180s, one immutable common1200s, CPU5 serial both, AS/RSS256MiB scratch/FSIZE16MiB evidence14MiB, exact original measured Q and gate. Fresh actual compiler/dependency/ELF, actual generic scalar and math proofs, independent actual review, no clock reset/retime nor standalone repeated probes.
+---
+Separate reviewed prospective scope following original terminal; exact independent v2 wording PASS cfb08f087e3fe40bcb322aebf1e5a410bb7bc0ca739746d7b98071c6c2c26c23, corrected v2 design original SHA cf6279554ce949100ea6bef268e6f72466adab3efd27ae9a76b2ebd244859d71. Current exact claim subtree51dc74de617c6b10027262b6d36d16a3788a1a22 count1663, same old two relevant H2 physical claims done and no conflicting H2 correction, other named reservations disjoint. No target numerical score. Fresh raw source/run review mandatory. [Design](../research/H2-STO3G-eight-grouped-MPFR-runtime-map-correction-design/DESIGN.md), [Independent review](../research/H2-STO3G-eight-grouped-MPFR-runtime-map-correction-design/REVIEW.md).
