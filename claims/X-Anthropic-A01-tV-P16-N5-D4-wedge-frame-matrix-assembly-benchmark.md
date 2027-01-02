@@ -1,7 +1,7 @@
 ---
 item: X-Anthropic-A01-tV-P16-N5-D4-wedge-frame-matrix-assembly-benchmark
 agent: Dot / independent exact software benchmark
-status: open
+status: done
 claimed: 2027-01-02T07:56Z
 branch: research-index
 index_commit: 93e78634d236415384e36381ecc7907d7f8f533e
@@ -13,3 +13,5 @@ budget: original cumulative90s one CPU AS256MiB RSS128MiB scratch/FSIZE32MiB evi
 ---
 [Fixed prospective design](../research/Anthropic-A01-tV-P16-N5-D4-wedge-frame-matrix-assembly-design/DESIGN.md), [independent prospective review](../research/Anthropic-A01-tV-P16-N5-D4-wedge-frame-matrix-assembly-design/REVIEW.md).
 Original reviewed design SHA3b4387b4c8f08451e13eaa7d4204165d76ff833321e885798c0a4f74a849a7aa; exact independent PASS SHA5a4bf97522d635a2e52cd76d5c972c2f4a34fb129f9e9fee2cd18cd5ccbb0b1a. Public design only adds current exact scope and explicit fair B map timing/separate metadata binding. No target matrix computation before reservation and independent actual source admission.
+
+Terminal: exact equality PASS, preregistered performance NONWIN (1.066×, five of seven). [Actual result and full evidence](../research/Anthropic-A01-tV-P16-N5-D4-wedge-frame-matrix-assembly-benchmark/RESULT.md). No registry/energy changes.
