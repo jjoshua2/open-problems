@@ -5141,8 +5141,8 @@ Two independent directed interval proof-only implementations certify two fixed t
 
 | Actual instance | Certified physical/site upper | Storage total upper | Method / scope | Active certified physical lower | Proof |
 |---|---:|---:|---|---:|---|
-| Atom/Be_q0_s0_augccpcv5z | -2358106957/200000000 | -2358106957/200000000 | Fixed normalized two-primitive Gaussian determinant, 2 up/2 down, factor 1 | -153/10 | [Proof](research/certified-Atom2-Li-Be-augccpcv5z-two-primitive-first-uppers/RESULT.md) |
-| Atom/Li_q0_s1_augccpcv5z | -1501588703/250000000 | -1501588703/250000000 | Fixed normalized two-primitive Gaussian determinant, 2 up/1 down, factor 1 | -7803/1000 | [Proof](research/certified-Atom2-Li-Be-augccpcv5z-two-primitive-first-uppers/RESULT.md) |
+| Atom/Be_q0_s0_augccpcv5z historical | -2358106957/200000000 | -2358106957/200000000 | Fixed normalized two-primitive Gaussian determinant, 2 up/2 down, factor 1 | -153/10 | [Proof](research/certified-Atom2-Li-Be-augccpcv5z-two-primitive-first-uppers/RESULT.md) |
+| Atom/Li_q0_s1_augccpcv5z historical | -1501588703/250000000 | -1501588703/250000000 | Fixed normalized two-primitive Gaussian determinant, 2 up/1 down, factor 1 | -7803/1000 | [Proof](research/certified-Atom2-Li-Be-augccpcv5z-two-primitive-first-uppers/RESULT.md) |
 
 
 ## January 2, 2027 — 15 named augmented-basis molecule first upper envelopes
@@ -5166,3 +5166,13 @@ Independent directed 256/320-bit arithmetic validates the same fixed normalized 
 | Molecule/N2-R2.068_q0_s0_augccpcv5z | 89892262429/14000000000 | 89892262429/1000000000 | Fixed normalized one-center S/P/D/F determinant, Hardy direct-pair positive upper envelope; factor 14 | -123291201/14000000 | [Proof](research/certified-Molecule15-named-aug-spherical-shell-Hardy-first-uppers/RESULT.md) |
 | Molecule/O3-ga30829_q0_s0_augccpcv5z | 34162468493/2000000000 | 102487405479/250000000 | Fixed normalized one-center S/P/D/F determinant, Hardy direct-pair positive upper envelope; factor 24 | -62975171/6000000 | [Proof](research/certified-Molecule15-named-aug-spherical-shell-Hardy-first-uppers/RESULT.md) |
 | Molecule/O3-ga30829_q0_s0_augccpcvqz | 44260696067/2400000000 | 44260696067/100000000 | Fixed normalized one-center S/P/D/F determinant, Hardy direct-pair positive upper envelope; factor 24 | -125931827/12000000 | [Proof](research/certified-Molecule15-named-aug-spherical-shell-Hardy-first-uppers/RESULT.md) |
+
+
+## January 2, 2027 — two contracted S14 atomic upper refinements
+
+Independent normalized primitive pair-kernel Gram–Wick and full ordered unnormalized quartet/orthogonal occupied-spin proofs certify a fixed normalized Slater determinant from the first two literal fourteen-term signed S contractions of the exact named aug-cc-pCV5Z basis. No fit or decontraction. Both exact directed intervals overlap and conservative outward ticks agree; these supersede the initial two-primitive trial uppers above, not the lower bounds or a full ground-state solution.
+
+| Actual instance | Certified physical/site upper | Storage total upper | Method / scope | Active certified physical lower | Proof |
+|---|---:|---:|---|---:|---|---|
+| Atom/Be_q0_s0_augccpcv5z | -7286506019/500000000 | -7286506019/500000000 | Fixed literal contracted S14 same-center spin determinant, factor 1 | -153/10 | [Proof](research/certified-Atom2-Li-Be-augccpcv5z-two-S14-contracted-refinement/RESULT.md) |
+| Atom/Li_q0_s1_augccpcv5z | -1486544527/200000000 | -1486544527/200000000 | Fixed literal contracted S14 same-center spin determinant, factor 1 | -7803/1000 | [Proof](research/certified-Atom2-Li-Be-augccpcv5z-two-S14-contracted-refinement/RESULT.md) |

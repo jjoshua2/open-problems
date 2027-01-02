@@ -2,7 +2,7 @@
 item: X-Atom2-Li-Be-augccpcv5z-two-S14-contracted-fixed-upper-refinement
 agent: Dot / coordinator
 model: dual independent exact directed finite-basis contracted Gaussian proof
-status: active
+status: done
 claimed: 2027-01-02
 branch: research-index
 index_commit: 07abc7a73b76507ae5e123da240da9f51cd7f38f
@@ -20,3 +20,6 @@ Exact authority scope and stem **Atom2-Li-Be-augccpcv5z-two-S14-contracted-fixed
 Prospective design SHA48c0d04e285c4c2349583a93e47b6c0b67b5ef92f8543e38436a6de21dd0a913, exact roster8df6ce90e91ea961127e237bf3db0f574b8afac4bdb67b0fb1759568c64f5521, independent core review04bac6dd968fc070e5874e0da4870ec3a1004fd0da4aa21df19a7e907c3fdd7c, narrow fixed binding bda5519325f71dde48bd3f135bb9d049df08a6eac9c899c79790bf9eb7b58fea, independent narrow review dd1620005465d664d0838eef1749e8dbfa6ece4c0d9fda079385a9152f8de602, fixture raw-text metadata e581ee86b7c8c9ece3a09b2888b72b7e1a2b79fbecfab5550da85a27b27d13d9, fresh exact preclaim source-owner audit fcb515a43249f9542e694a14ba7b683ecc90637c0ef29126350f3ab4acc837c0. Complete current claims tree2adf23aaad09a3b87e71d2a870024124df778758 1739 nontruncated, since core review solely disjoint Hchain25 synthetic engineering and Molecule15 first uppers, no changed/removed prior claims. Prior Atom2 closed exact source/owner evidence, no overlapping active owner.
 
 Exact new source-only reservation after fresh CAS recheck, not actual native authorization. No target/fixture arithmetic or proof execution before registration and independent hard-disabled source review and sole root activation. Research-only rigorous named finite-basis upper refinements, not a historical HF input reconstruction, stochastic record, continuum ground equality or thermodynamic claim.
+
+
+Terminal PASS 2027-01-02: both independent exact native runs, actual full readback and exact crosscomparison; both material ≥1/2 Ha, identical outward ticks, earlier trial bounds superseded. Published research/certified-Atom2-Li-Be-augccpcv5z-two-S14-contracted-refinement/RESULT.md. No lower/coverage change, no ground equality or official score.
