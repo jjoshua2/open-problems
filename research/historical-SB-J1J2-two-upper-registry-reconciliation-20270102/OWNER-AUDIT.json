@@ -1,0 +1,414 @@
+{
+  "head": "60cf1aa17fb68e18e95b1bb4541b87408766537e",
+  "claims_tree": "eae82b2e231af643c287ec05e16b2975949da874",
+  "count": 1714,
+  "checked": [
+    {
+      "path": "C-01.md",
+      "git": "8e88e9e832aa0f512e2debfe4df6b36da749528b",
+      "actual": "8e88e9e832aa0f512e2debfe4df6b36da749528b",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "C-02.md",
+      "git": "34393342a3a4b63e9f2e59416c27627170ffb5d5",
+      "actual": "34393342a3a4b63e9f2e59416c27627170ffb5d5",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "C-03.md",
+      "git": "6575a8efc5df561a2f845c1ceeff2379af150a39",
+      "actual": "6575a8efc5df561a2f845c1ceeff2379af150a39",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "C-04.md",
+      "git": "e0c06892a73b36253111a6921ba9416f8aed9834",
+      "actual": "e0c06892a73b36253111a6921ba9416f8aed9834",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "N-01.md",
+      "git": "2f4f72f51f0b2d22af7ff45cab67f9bb79b44aee",
+      "actual": "2f4f72f51f0b2d22af7ff45cab67f9bb79b44aee",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "N-02.md",
+      "git": "7f243f49727dd318ab3801b88ae4797c3e65e275",
+      "actual": "7f243f49727dd318ab3801b88ae4797c3e65e275",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "N-04.md",
+      "git": "151e2a0a4a5e0152240fbe3df8abc7713f114b03",
+      "actual": "151e2a0a4a5e0152240fbe3df8abc7713f114b03",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "N-05.md",
+      "git": "4072494393c25fa3b336363b1ab51745f17108a4",
+      "actual": "4072494393c25fa3b336363b1ab51745f17108a4",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "N-06.md",
+      "git": "5c1bf02e4fce4a9ae51243370e06e787c4eeafbe",
+      "actual": "5c1bf02e4fce4a9ae51243370e06e787c4eeafbe",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "N-07.md",
+      "git": "5629a3abeb6549f93cbde920ca2490f5ab2109d6",
+      "actual": "5629a3abeb6549f93cbde920ca2490f5ab2109d6",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "N-08.md",
+      "git": "f03d4e7f6ef3b3fccb640b8c7f0e6514b74a760e",
+      "actual": "f03d4e7f6ef3b3fccb640b8c7f0e6514b74a760e",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "N-09.md",
+      "git": "a57eac953da213dccc5ff85f7015d124f6f4e095",
+      "actual": "a57eac953da213dccc5ff85f7015d124f6f4e095",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "N-10.md",
+      "git": "c2291eb733b0271b394ff0876a99bda744b24908",
+      "actual": "c2291eb733b0271b394ff0876a99bda744b24908",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "N-11.md",
+      "git": "cbbb772d1706ba78f8e4636ed1d08066629cbecf",
+      "actual": "cbbb772d1706ba78f8e4636ed1d08066629cbecf",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "Q-01.md",
+      "git": "38f373c5eef405218d0f06803eb2aa719f59eac9",
+      "actual": "38f373c5eef405218d0f06803eb2aa719f59eac9",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "Q-02.md",
+      "git": "a01ac86fec1426391bb68f9b2c4678a8f044a363",
+      "actual": "a01ac86fec1426391bb68f9b2c4678a8f044a363",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "Q-03.md",
+      "git": "716078f338da68524f12ff107146ea4395cbd9a6",
+      "actual": "716078f338da68524f12ff107146ea4395cbd9a6",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "Q-05.md",
+      "git": "980455082c66e3d31cf1d4b160d86bd34b621b52",
+      "actual": "980455082c66e3d31cf1d4b160d86bd34b621b52",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "Q-06.md",
+      "git": "1e4a9820fd8a05964f7770c0020754fac136eb29",
+      "actual": "1e4a9820fd8a05964f7770c0020754fac136eb29",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "Q-08.md",
+      "git": "5b9fa396389e0502356afac933b7fb1d7d43b0a6",
+      "actual": "5b9fa396389e0502356afac933b7fb1d7d43b0a6",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "Q-09.md",
+      "git": "48346fe73103d2e07bc30e64fcf8f6dd2c54e21f",
+      "actual": "48346fe73103d2e07bc30e64fcf8f6dd2c54e21f",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "Q-10.md",
+      "git": "e9538f4b1cfeb91bb8b49ddd4dcff3b499a2832c",
+      "actual": "e9538f4b1cfeb91bb8b49ddd4dcff3b499a2832c",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "Q-11.md",
+      "git": "5b1629c889ed38373dabfb665a48ed8c55ead8f7",
+      "actual": "5b1629c889ed38373dabfb665a48ed8c55ead8f7",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "Q-12.md",
+      "git": "a20c618160837bbb1c9633bd082e38a3d0d587be",
+      "actual": "a20c618160837bbb1c9633bd082e38a3d0d587be",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "Q-14.md",
+      "git": "64290697107fa815de7cac45ca869f1895daf92b",
+      "actual": "64290697107fa815de7cac45ca869f1895daf92b",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "Q-15.md",
+      "git": "8765d73acc51b1cfb10d30b5733c3a3416375ff1",
+      "actual": "8765d73acc51b1cfb10d30b5733c3a3416375ff1",
+      "status": "open",
+      "match": []
+    },
+    {
+      "path": "Q-16.md",
+      "git": "5f17039f6dc4a0a31c34e4a5200357c4a7930159",
+      "actual": "5f17039f6dc4a0a31c34e4a5200357c4a7930159",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "Q-17.md",
+      "git": "dc4f6323c1118797f242ad24c358ce73578873d3",
+      "actual": "dc4f6323c1118797f242ad24c358ce73578873d3",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "Q-18.md",
+      "git": "1a258fb2880f3e5db157cab47f9181ebac147460",
+      "actual": "1a258fb2880f3e5db157cab47f9181ebac147460",
+      "status": "released",
+      "match": []
+    },
+    {
+      "path": "Q-19.md",
+      "git": "41b159ea6f1043a02bcb6a767ed1e49cf8f3e12d",
+      "actual": "41b159ea6f1043a02bcb6a767ed1e49cf8f3e12d",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "Q-21.md",
+      "git": "10147f96f3dabbd8f99945a8b04e26c72b1e35d8",
+      "actual": "10147f96f3dabbd8f99945a8b04e26c72b1e35d8",
+      "status": "open",
+      "match": []
+    },
+    {
+      "path": "Q-25.md",
+      "git": "e06a732dadde023d8153afb3614a0c30d0c0d2b1",
+      "actual": "e06a732dadde023d8153afb3614a0c30d0c0d2b1",
+      "status": "open",
+      "match": []
+    },
+    {
+      "path": "X-J1J2-triangular-P64-ENT16-J125-FMP-geometry-transfer.md",
+      "git": "9a0640d6b67aef9e76ef409a1df26734b5fd8325",
+      "actual": "9a0640d6b67aef9e76ef409a1df26734b5fd8325",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "X-OAI-D03-four-SB-impurity-matrix-weighted-bath-projector.md",
+      "git": "d4637ae569b86e8554f61152c4f0c4da4a074936",
+      "actual": "d4637ae569b86e8554f61152c4f0c4da4a074936",
+      "status": "done",
+      "match": [
+        "mpurity/SB-IMP_9, Impurity/SB-DMFT-MT-HF_9, Impurity/SB-DMFT-MT-AHF_9, Impurity/SB-DMFT-MI-HF_10"
+      ]
+    },
+    {
+      "path": "X-hubbard-square64-14-4-approved-muse.md",
+      "git": "e80ccb7abd7cfe314808794ff5c18f9e9d832c00",
+      "actual": "e80ccb7abd7cfe314808794ff5c18f9e9d832c00",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "X-hubbard-square64-14-4-muse.md",
+      "git": "6835fabaf5721bc25d87d65fda7293285e3bf7f0",
+      "actual": "6835fabaf5721bc25d87d65fda7293285e3bf7f0",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "X-hubbard-square64-22-4-approved-muse.md",
+      "git": "2707cc8dc191a004290891e53e4f6951f104b7d5",
+      "actual": "2707cc8dc191a004290891e53e4f6951f104b7d5",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "X-hubbard-square64-22-4-muse.md",
+      "git": "adc0947886b3ddd4f992287ae09e882a19c0c078",
+      "actual": "adc0947886b3ddd4f992287ae09e882a19c0c078",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "X-hubbard-square64-22-4-postwarning-muse.md",
+      "git": "cf79f169e852ba810424f2e236973396d1f2ad62",
+      "actual": "cf79f169e852ba810424f2e236973396d1f2ad62",
+      "status": "open",
+      "match": []
+    },
+    {
+      "path": "X-hubbard-square64-25-4-muse.md",
+      "git": "61fb6ccc19ecdc027e52c0a82cb5856f7aa68e6b",
+      "actual": "61fb6ccc19ecdc027e52c0a82cb5856f7aa68e6b",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "X-impurity-SOC119-frozen-complex-bath-transfer.md",
+      "git": "5f3a9ec69cd701a24fe7ffe19cb68f7288a4ed07",
+      "actual": "5f3a9ec69cd701a24fe7ffe19cb68f7288a4ed07",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "X-impurity-SOC19-frozen-complex-bath-transfer.md",
+      "git": "6a3dbbd2e04b4aad9fa3bb2471ca4242e2b83326",
+      "actual": "6a3dbbd2e04b4aad9fa3bb2471ca4242e2b83326",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "X-impurity-SOC309-dyadic-complex-bath-transfer.md",
+      "git": "c26a27c9b04b5544b9ca0952bb98301e975a63d1",
+      "actual": "c26a27c9b04b5544b9ca0952bb98301e975a63d1",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "X-impurity-SOC9-frozen-complex-bath-transfer.md",
+      "git": "c92d33700b35bd86c12c076c51d70c5b425478dd",
+      "actual": "c92d33700b35bd86c12c076c51d70c5b425478dd",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "X-impurity-TB119-noSOC-frozen-bath-transfer.md",
+      "git": "c52e8b0cf3ee9085594f3ea7fcc78106f98f46b4",
+      "actual": "c52e8b0cf3ee9085594f3ea7fcc78106f98f46b4",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "X-impurity-TB309-frozen-bath-transfer.md",
+      "git": "332d43bccbc7003312a6b901b1ffeb754f597a0e",
+      "actual": "332d43bccbc7003312a6b901b1ffeb754f597a0e",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "X-impurity-optimizer.md",
+      "git": "a1ebc5dc36bb43ceb425a2a61d84d1ee5ce1784a",
+      "actual": "a1ebc5dc36bb43ceb425a2a61d84d1ee5ce1784a",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "X-impurity-soc-oracle.md",
+      "git": "265f0409a97490b54945a06c09095ea60e7b3533",
+      "actual": "265f0409a97490b54945a06c09095ea60e7b3533",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "X-impurity-variance-step.md",
+      "git": "534db8cbde9590a573d6a918e693d2948f2c3450",
+      "actual": "534db8cbde9590a573d6a918e693d2948f2c3450",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "X-j1j2-sq64-bond-sizes.md",
+      "git": "1a67345d442723b541e61c2448568f75f4f27a7b",
+      "actual": "1a67345d442723b541e61c2448568f75f4f27a7b",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "X-j1j2-sq64-j06-cut-pair.md",
+      "git": "b1a96577d7db76ff6dacab99e39570768d8652a7",
+      "actual": "b1a96577d7db76ff6dacab99e39570768d8652a7",
+      "status": "open",
+      "match": [
+        "system: J1J2/square_64_P_0.6"
+      ]
+    },
+    {
+      "path": "X-j1j2-sq64-j06-image-cut.md",
+      "git": "d69ef455c3180db147d23db312a78a2f5b0fd48e",
+      "actual": "d69ef455c3180db147d23db312a78a2f5b0fd48e",
+      "status": "done",
+      "match": [
+        "system: J1J2/square_64_P_0.6",
+        "prior: X-effort-trial released J1J2/square_64_P_0.6 on 2026-12-30; its state in fork PR 78 has own sampling -0.484000(25) per site against listed -0.481606, and was not ru"
+      ]
+    },
+    {
+      "path": "X-j1j2-sq64-lowj2-cpu.md",
+      "git": "97b91e53f3ad33f19a71525a4a97e71c76cf257c",
+      "actual": "97b91e53f3ad33f19a71525a4a97e71c76cf257c",
+      "status": "done",
+      "match": [
+        "ted these rows as a candidate. X-j1j2-sq100-frust-cpu supplied the reused code. square_64_P_0.6 was left to X-effort-trial.",
+        "against research-stable 2.6 (`/workspace/hubbard/verifier-rs26`). Not touched: `square_64_P_0.6` (X-effort-trial and X-j1j2-striped100-cpu), the open-boundary 8x8 rows, and the 10x10/12x12 rows already logged."
+      ]
+    },
+    {
+      "path": "X-j1j2-sq64-striped-cpu.md",
+      "git": "e352f4cf786c45002ba4708d1acf50d20ebe3e5f",
+      "actual": "e352f4cf786c45002ba4708d1acf50d20ebe3e5f",
+      "status": "done",
+      "match": [
+        "prior: X-j1j2-sq64-lowj2-cpu held 0.1/0.2/0.3. square_64_P_0.6 was reserved in X-effort-trial.",
+        "CPU VMC on the untouched, unclaimed periodic 8x8 striped-phase J1-J2 rows `J1J2/square_64_P_0.65` (listed -0.498312 per site, S.S, ViT), `J1J2/square_64_P_0.7` (-0.522091), `J1J2/square_64_P_0.8` (-0.577310), `J1J2/",
+        "4_P_0.9` (-0.637518), and `J1J2/square_64_P_1` (-0.700508). Strictly excluding `square_64_P_0.6` (reserved in X-effort-trial) and `0.1/0.2/0.3` (claimed in X-j1j2-sq64-lowj2-cpu)."
+      ]
+    },
+    {
+      "path": "X-j1j2-square64-bond-muse.md",
+      "git": "6636d8023ece645273226d28479684b5a2b6b980",
+      "actual": "6636d8023ece645273226d28479684b5a2b6b980",
+      "status": "done",
+      "match": []
+    },
+    {
+      "path": "X-j1j2-square64p-lowj2-muse.md",
+      "git": "947f3ca6ed787a992000eb32f1eeaf49fadc93c7",
+      "actual": "947f3ca6ed787a992000eb32f1eeaf49fadc93c7",
+      "status": "done",
+      "match": []
+    }
+  ],
+  "ownership_decision": "Historical registry migration only; preserve distinct open Grok J1J2 cut-pair VMC state and no science/score/owner edits."
+}

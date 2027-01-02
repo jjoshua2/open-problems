@@ -1,0 +1,97 @@
+{
+  "id": "Impurity/SB-DMFT-MI-HF_10",
+  "source_git": "4606311d4a84c978d6b4f357f44afc3da46e48e2",
+  "source_sha": "5c6bf676a0e18d6f2d751658b96153ae335b84663fa34310bf177eb9adbd74a8",
+  "source_hdf_git": "faf312225c778ba1fa077f9274d56aaa9f3dd2b2",
+  "source_hdf_sha": "f4eccf5865ff38009945835cb4febc0bae349327afbe7ebacd9b98381c69b331",
+  "source_hdf_bytes": 119112,
+  "N_up": 6,
+  "N_dn": 5,
+  "factor": 1,
+  "physical_lower_exact": "-866828051/25000000",
+  "raw_lower_exact": "-866828051/25000000",
+  "upper_physical": "-4322559819/125000000",
+  "upper_total": "-4322559819/125000000",
+  "archived_exact_rayleigh": "-38934158814491513704944674621578894364265382644584407719184904687051026068041639346089390723288768201977914502361020650122577708248618934191514300407504712709531494632556666667975674271/1125899942506151008224579326511312861766295547465573022608615467791643415979376631232337189379708160620873526855990704489764867220564526139066185812010930568446167812108377018985349120",
+  "archive_commit": "4ca262d79fdb5a428f229beb01de3780b3f3669a",
+  "archive_path": "research/certified-impurity-fixed-sector-charge-projectors",
+  "manifest_git": "305cec0ff26392cd8d21a2be480cb6b37363c137",
+  "prior_manifest_git": "185ea337ede48171eed07a1d68fd71e83b5507c6",
+  "archive_members": {
+    "AUTHOR_README.md": {
+      "git": "f1e99b87065f056f061ab3f8b2d18ce11f59428c",
+      "sha": "155472e28ccacbb50e6f99f066158b0af0d429241a879722ba704d417f68d1f2",
+      "bytes": 6986,
+      "gitmatch": true
+    },
+    "upper.py": {
+      "git": "e658cb1683b6916a83e9d96e79cc19a140ef9a28",
+      "sha": "a015867b248740af9aede18cb25c08d5fdad139e457cbdd8a0155a1fd998393a",
+      "bytes": 9026,
+      "gitmatch": true
+    },
+    "upper.log": {
+      "git": "973c53d0c339e49293d89dcf7da744b3ae9c7283",
+      "sha": "603515432f7dd86b90c631961815f5b622fbc3970e9f285decfde54f82a94db1",
+      "bytes": 1573,
+      "gitmatch": true
+    },
+    "checker.log": {
+      "git": "ecbde7d0af8c6e652383ad06f2dcfbef5a952126",
+      "sha": "46a664552b4e307b89d35a6d2fba8087a50cb12ae095d512f62e528fe646a809",
+      "bytes": 5537,
+      "gitmatch": true
+    },
+    "upper_screen.py": {
+      "git": "5b57e4b9f1d1c23075959df63f3c8d5c5e9b159d",
+      "sha": "29c40cd9224d2e884aa97d4aab6453bb584e8d3b0ae0cd3e99e9fcc0e3950f8b",
+      "bytes": 5242,
+      "gitmatch": true
+    },
+    "perturb_screen.py": {
+      "git": "d626775343470e9075b39d0123f73273adcc900b",
+      "sha": "a761a6e7ae4f300aed07fe19f39b7d23f49d7b9bb093c838a4ca15b6cc9a7550",
+      "bytes": 6102,
+      "gitmatch": true
+    },
+    "prior_independent.py": {
+      "git": "a1ed7e5d0356dc846bd264c4505e21090b21b6da",
+      "sha": "75f02de494ce34e4c992e6fa6934ea7444c36bf3092503fcf5b75a726676261e",
+      "bytes": 5906,
+      "gitmatch": true
+    },
+    "independent_tetramer.py": {
+      "git": "3ce071b6725a7ff4dd095777fba3e4538fa054b4",
+      "sha": "2829527c2c819433f883b30a9420b35f23570ecbecb672cd8d5f81ac7bb08c66",
+      "bytes": 2728,
+      "gitmatch": true
+    },
+    "INDEPENDENT_AUDIT.md": {
+      "git": "b0bd3a2e3e2b8bafab9206ccef0815dbadae3c98",
+      "sha": "6ac18940b4d5dbb8a112545cb0fe25291088caa171c364c57bfb58249627eee2",
+      "bytes": 3731,
+      "gitmatch": true
+    },
+    "independent_physical.py": {
+      "git": "ae35e7311a44079b2bb85cf9df64b41d2311dc22",
+      "sha": "db2d8f3f2ab8fd5a15e9c009f3bb7a3452f307da60e07dd37f1363ab89132639",
+      "bytes": 4421,
+      "gitmatch": true
+    },
+    "independent.log": {
+      "git": "8ab8f173656d0a76fb57773229d3fffd51d65a8d",
+      "sha": "2815e738d449d4cff05dfd13f7b19fb20229cb7063d3c6d3f4381caccd669c72",
+      "bytes": 4417,
+      "gitmatch": true
+    },
+    "checker.py": {
+      "git": "0793d9a00cf01cb1ad233caa14d104f8c302d103",
+      "sha": "5e6e5ab3218fd0e6d7d047823f24a7a067ce67ceb562a46c992ae3d5e572ca05",
+      "bytes": 14722,
+      "gitmatch": true
+    }
+  },
+  "secondary_independent_audit_git": "49281626287dbcc0cfd0ff496f310f78b2ba9ba7",
+  "source_provenance_git": "41a26706786092d1dddf563cd5b3959ada3ffeb3",
+  "scope": "archival only; no new calculation"
+}

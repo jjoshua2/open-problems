@@ -1,0 +1,33 @@
+{
+  "status": "SOURCE-ONLY; OWNER OVERLAP DECLARATION REQUIRED",
+  "head": "4ca262d79fdb5a428f229beb01de3780b3f3669a",
+  "claims_tree": "a26250b48499a52e1fc55bd605b732f11914091b",
+  "upper_git": "1febe3550431e3885c3cb4b061c51275453c5735",
+  "lower_git": "e62e795968c0c28c730a4c78d1324512d4bb8c86",
+  "official_pin": "f2283a201671bef7c400e7f188434dd687e2d278",
+  "rows": [
+    {
+      "id": "J1J2/square_64_P_0.6",
+      "source_git": "07a8491b8395c7672eca629402e29a332add502b",
+      "source_bytes": 14020,
+      "main_pin_exact": true,
+      "metadata": {
+        "model": "J1J2",
+        "lattice": "square",
+        "n_sites": 64,
+        "boundary": "P",
+        "params": {
+          "J2": 0.6
+        },
+        "instance_id": "J1J2/square_64_P_0.6"
+      },
+      "lower": {
+        "instance": "J1J2/square_64_P_0.6",
+        "physical_lower_exact": "-505089120643/1000000000000",
+        "storage_total_lower_exact": "-505089120643/3906250000",
+        "storage_per_physical_factor": "256",
+        "proof_key": "SOS-W-STRICT-CHORD-J060"
+      }
+    }
+  ]
+}

@@ -4989,3 +4989,13 @@ Independently certified finite exact product transfer using authenticated 8x8 op
 | ShastrySutherland/square_400_O_J0.8_Jd1 | -655736149/1562500000 | -1311472298/1953125 | Exact authenticated 8x8 donor + empty plaquette product | -4584783/10000000 | [Proof](research/certified-Shastry9-fixed-mixed-tile-first-uppers/RESULT.md) |
 | ShastrySutherland/square_144_P_J0.7_Jd1 | -3/8 | -216 | Exact diagonal singlet product | -3995661/10000000 | [Proof](research/certified-Shastry9-fixed-mixed-tile-first-uppers/RESULT.md) |
 | ShastrySutherland/square_256_P_J0.7_Jd1 | -3/8 | -384 | Exact diagonal singlet product | -3995661/10000000 | [Proof](research/certified-Shastry9-fixed-mixed-tile-first-uppers/RESULT.md) |
+
+
+## January 2 2027 — two independently audited historical first upper reconciliations
+
+Existing independently certified fixed-sector impurity projected-Slater and square J1J2 same-state affine MPS proof. No new trial, contraction, optimization or official record; separate live VMC owner stays untouched. [Proof](research/historical-SB-J1J2-two-upper-registry-reconciliation-20270102/RESULT.md).
+
+| Instance | Physical upper | Raw upper | Method | Physical lower | Proof |
+|---|---:|---:|---|---:|---|
+| Impurity/SB-DMFT-MI-HF_10 | -4322559819/125000000 | -4322559819/125000000 | Archived independently certified fixed-sector projected Slater | -866828051/25000000 | [Proof](research/historical-SB-J1J2-two-upper-registry-reconciliation-20270102/RESULT.md) |
+| J1J2/square_64_P_0.6 | -163082789704533884567829294376995371655313097394403025855178875584796194059566211431900027399417188657324227610557/348292698902450438875185310246206861605403566859066570106722470138637433441201975925961404746273163119969969338880 | -163082789704533884567829294376995371655313097394403025855178875584796194059566211431900027399417188657324227610557/1360518355087697026856192618149245553146107683043228789479384648979052474379695218460786737290129543437382692730 | Archived same-state exact MPS affine exchange at J2=.6 | -505089120643/1000000000000 | [Proof](research/historical-SB-J1J2-two-upper-registry-reconciliation-20270102/RESULT.md) |
