@@ -5134,3 +5134,12 @@ Two independent exact actual proof-only implementations certify the normalized p
 | Actual instance | Certified physical/site upper | Storage total upper | Method / scope | Active certified physical lower | Proof |
 |---|---:|---:|---|---:|---|
 | Heisenberg/star-2x2_24_P | -211/536 | -2532/67 | Fixed normalized four-spin paired-bridge product; topology-only | -61055513/120000000 | [Proof](research/certified-Star24-six-spin-paired-bridge-depth/RESULT.md) |
+
+## January 2, 2027 — last two named-basis Atom first uppers
+
+Two independent directed interval proof-only implementations certify two fixed two-primitive normalized all-electron Gaussian Slater determinants in the named aug-cc-pCV5Z projected basis for each element. Both source-selected candidates were proven, independently audited and conservatively combined. Fixed trial certificates only, not HF optimization or exact ground states, and no official leaderboard result. [Complete proof and independent audit](research/certified-Atom2-Li-Be-augccpcv5z-two-primitive-first-uppers/RESULT.md).
+
+| Actual instance | Certified physical/site upper | Storage total upper | Method / scope | Active certified physical lower | Proof |
+|---|---:|---:|---|---:|---|
+| Atom/Be_q0_s0_augccpcv5z | -2358106957/200000000 | -2358106957/200000000 | Fixed normalized two-primitive Gaussian determinant, 2 up/2 down, factor 1 | -153/10 | [Proof](research/certified-Atom2-Li-Be-augccpcv5z-two-primitive-first-uppers/RESULT.md) |
+| Atom/Li_q0_s1_augccpcv5z | -1501588703/250000000 | -1501588703/250000000 | Fixed normalized two-primitive Gaussian determinant, 2 up/1 down, factor 1 | -7803/1000 | [Proof](research/certified-Atom2-Li-Be-augccpcv5z-two-primitive-first-uppers/RESULT.md) |
