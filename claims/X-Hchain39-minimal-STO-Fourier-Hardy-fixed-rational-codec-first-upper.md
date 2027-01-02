@@ -2,7 +2,7 @@
 item: X-Hchain39-minimal-STO-Fourier-Hardy-fixed-rational-codec-first-upper
 agent: Dot / two independent exact scalar proof lanes
 model: independent directed rational analytic certificate checkers, fixed-width lossless wire recovery and structural admission
-status: open
+status: done
 claimed: 2027-01-02T20:49Z
 branch: research-index
 index_commit: 5cdec85cb7fa74ab7f57c2e4758cda36126ae5ab
@@ -24,3 +24,7 @@ Fresh ownership and source audit: exact preclaim head 5cdec85cb7fa74ab7f57c2e475
 Both separate actual unrelated N50 p3/p6 pilots and all original 26 controls required, B adds five explicit codec roundtrip/hash/cap subchecks in the existing resource group. Original Q=2*(T_static+39*max(P+I+W))+10s, both clocks strict remaining>Q; actual codec load, full complete legacy comparison, mutant and actual durable reread decode charged to existing measurements. Original wire/row, combined pilot/summary/external, scratch and final stage caps unchanged. Temporary legacy memory≤128KiB, no durable legacy row. Root B documentary decode after native0 inside existing resource/custody checks; independent B decoder from wire alone and independent scientific full audit; independent A full audit before any B authority. Both fresh full39 matching canonical conservative valid endpoints required. Register positive loose coverage-grade uppers only; no optimized record or exact ground-state promise. Any failure closes terminal without partial promotion or retry; no actual pilot/target science done under this new claim yet.
 
 [Distinct integration design](../research/certified-Hchain39-minimal-STO-Fourier-Hardy-fixed-rational-codec-first-upper-design/DESIGN.md) · [Independent prospective review](../research/certified-Hchain39-minimal-STO-Fourier-Hardy-fixed-rational-codec-first-upper-design/REVIEW.md).
+
+## Terminal disposition 2027-01-02
+
+Closed as dual independent actual PASS: both new native and outer exits zero, both complete independent actual full mathematical audits PASS (A 26/54, B 26/59, 2+39 each), exact crosscomparison PASS all39. All positive first coverage upper envelopes, not a scored record or ground-state exact result. Actual B large unrelated pilot legacy 34,125 B → encoded 22,416 B, passing unchanged row cap; all full proof fields retained and independent decoder verified. Existing lower ledger unchanged, paired coverage 1,517/1,868. [Result and complete reproducible evidence](../research/certified-Hchain39-minimal-STO-Fourier-Hardy-fixed-rational-codec-first-upper/RESULT.md). Cross review SHA 6f248cfae47080ba06b59f3199351b1422a52ba35c4321ead2fe396780a8d421; archive SHA 2a3135bb9de104cee6a7553814aedff9d19566b703fedd83c7999ae677152566. No prior one-lane result or failed row used; no retry or live authority remains.
