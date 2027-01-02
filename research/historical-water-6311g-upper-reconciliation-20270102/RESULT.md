@@ -1,0 +1,11 @@
+# Historical finite-basis water 6-311G first explicit registry upper
+
+**PASS two independent documentary/source reconciliation audits.** This restores a previously certified same-model 997-determinant spin-singlet upper to the registry, not new numerical work. Exact literal model Molecule/H2O-ge8915f_q0_s0_6311g, neutral all-electron open fixed geometry, 5+5 electrons, named finite 6-311G (19 orbital functions). Official live main and both historical pinned literal source bytes identical; exact basis data identical. No other basis or continuum inference.
+
+| Instance | Rigorous upper total (Ha) | Upper physical (Ha/e) | Active lower physical (Ha/e) |
+|---|---:|---:|---:|
+| Molecule/H2O-ge8915f_q0_s0_6311g | -38080813/500000 | -38080813/5000000 | -7984789/1000000 |
+
+The prior exact positive Gram, signed Slater–Condon/direct CAR, normalized Rayleigh and operator-error proofs yield the same common upward endpoint. The [upper archive](../certified-water-6311g-upper/water-upper.tar.gz) Git 3afda1c565134acf6e7e3c70c244010457b9eb88 SHA256 3d2f6cfbc94095d7c1caaee9357399759f4f8dfd7a14a6fc89bcc48c07a9cfb2 has 20+6 checked original and addendum manifest members. The [lower dependency archive](../certified-water-multivariance/qmbl_water_variance_multi.tar.gz) Git f266e8e70e2096fe1e1470b921836bad41ce1379 SHA256 d0aef4dbcdf8d3cc27dfa64a33135397ce4bfb7b4fa350d21304f787dd96c857 has all 32 manifest entries checked. Both cached independently built integral arrays match the original upper replay audit exactly. **The historical upper independent replay used those inherited cached arrays**, not a fresh uncached integral build. The present two source audits authenticated the archives and proof premises; no newly executed checker, new integral regeneration, optimization, exact ground claim, or official leaderboard result.
+
+[First audit](SOURCE-AUDIT.md) · [Independent second migration review](SECOND-REVIEW.md). Current source lower/upper and claims tree rechecked unchanged at 78a4a43861db6c71f3188f209d831567c8f85782; no matching active owner and no stronger compatible historic certificate found. Only one new explicit historical upper row appended; prior registry bytes unchanged. Paired coverage 1296→1297/1868. Updated upper Git 542d48bc059fe08162c76d203673cd08fa69ba58, SHA256 656476741af350ce9b0eb60dbb5286865bbbee0952e144bac25d77660a4a564a.

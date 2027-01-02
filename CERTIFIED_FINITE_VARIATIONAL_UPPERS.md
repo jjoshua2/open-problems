@@ -4804,3 +4804,11 @@ Normalized tetrahedron two-singlet product, exact primitive/cubic literal full s
 | Heisenberg/pyrochlore-3x3x3_108_P | -3/8 | -162 | Exact normalized tetrahedron two-singlet product | -5303575149/10000000000 | [Proof](research/certified-Heisenberg5-unowned-pyrochlore-fixed-dimer-product-first-upper/RESULT.md) |
 | Heisenberg/pyrochlore-3x3x3_432_P | -3/8 | -648 | Exact normalized tetrahedron two-singlet product | -5303575149/10000000000 | [Proof](research/certified-Heisenberg5-unowned-pyrochlore-fixed-dimer-product-first-upper/RESULT.md) |
 | Heisenberg/pyrochlore-4x4x4_256_P | -3/8 | -384 | Exact normalized tetrahedron two-singlet product | -5303575149/10000000000 | [Proof](research/certified-Heisenberg5-unowned-pyrochlore-fixed-dimer-product-first-upper/RESULT.md) |
+
+## January 2 2027 — historical water 6-311G finite named-basis upper reconciliation
+
+Existing 997-determinant spin-singlet trial, two exact signed Rayleigh evaluators with previously independently rebuilt interval integrals. Two fresh documentary archive audits authenticate the original independent cached replay and source/normalization; no fresh numerical replay, uncached integration or leaderboard claim. [Proof and caveat](research/historical-water-6311g-upper-reconciliation-20270102/RESULT.md).
+
+| Instance | Physical upper (Ha/e) | Storage total upper (Ha) | Method | Physical lower (Ha/e) | Evidence |
+|---|---:|---:|---|---:|---|
+| Molecule/H2O-ge8915f_q0_s0_6311g | -38080813/5000000 | -38080813/500000 | Historical exact 997-determinant spin-singlet finite 6-311G trial; independent cached two-algorithm integral replay | -7984789/1000000 | [Proof](research/historical-water-6311g-upper-reconciliation-20270102/RESULT.md) |
