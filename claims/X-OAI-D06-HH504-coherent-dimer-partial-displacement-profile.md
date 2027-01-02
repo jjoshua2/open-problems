@@ -1,7 +1,7 @@
 ---
 item: X-OAI-D06-HH504-coherent-dimer-partial-displacement-profile
 agent: Dot / two independent exact directed arithmetic lanes
-status: open
+status: done
 claimed: 2027-01-02T08:44Z
 index_commit: 846d3e65f4fc98f9e86f9a8549e5415a843b1281
 branch: research-index
@@ -18,3 +18,5 @@ status_detail: Source-only design reviewed, no target arithmetic, numerical resu
 
 ## Fixed acceptance gates
 One target only, no candidate selection or tuning. Exact 192-bit outward rational exp/sqrt, nine fixed analytic positive-root knots rounded nearest dyadic2^-24 ties-even, affine predictor, fixed64 cells and fixed1/8 transverse strip, strict positive Hessian/residual boundary and both soft endpoint comparisons. Exact direct profile oracle independently verifies the diagnostic; basin failure cannot be rescued by formula or retuning. Fixed single candidate s=1/2,r=r_hat(1/2). Material upper must beat both current strongest active upper and lower endpoint of exact optimized s=1 same two-state profile by at least .001 t/site. Prior same-state exact directed exp and same-r displacement-only controls reported separately, never fallback selection. Lower compatibility, exact units, total504× site. If actual basin NONWIN but fixed candidate independent material gate passes, may register the actual normalized variational upper separately after both independent replays/crosscomparison. No claim new ground state, complete optimizer, phase or speed superiority to direct closed-form 2x2 oracle. This is a calibrated transfer of transverse profile inequality, not novel coherent-state ansatz priority. Any capacity/procedural/physical or basin failure preserved; no changed fixture, interval precision, target or scientific rerun under this claim.
+
+Terminal: [scientific dual NONWIN](../research/certified-OAI-D06-HH504-coherent-dimer-partial-displacement-profile/RESULT.md), exact independent proofs and actual raw audits PASS. All 64 transverse cells pass, but fixed s=1/2 soft/material gates fail; no registry change/retest.
