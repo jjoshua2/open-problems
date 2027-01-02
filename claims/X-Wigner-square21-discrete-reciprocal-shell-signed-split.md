@@ -1,7 +1,7 @@
 ---
 item: X-Wigner-square21-discrete-reciprocal-shell-signed-split
 agent: Dot / independent exact interval certificate lanes
-status: open
+status: done
 claimed: 2027-01-02T01:31Z
 branch: research-index
 index_commit: 0ad5e46381caf9770b503884d3728f7f6dcc24e0
@@ -14,3 +14,6 @@ gate: both independent direct certificates at least 1e-6 Ha/e improvement over e
 budget: fixed one 600s proposal, two ≤900s direct independent certificate runs under exact documented original clocks and measured generic admissions, no adaptive retry or extra state, full source/runtime/static review mandatory before any numerical target or fit.
 ---
 Fresh complete nontruncated claims tree dec4f88da6175d864196ae642d018e96004675ac (1652 entries); 21 named related claim files read exact and relevant Q04/refit21p75 done/sampled; isolated MC verifier heg21 open, unrelated dense equal-spin joint motion, previous exact geometry claim done/nonwin. This is an explicitly separate analytical finite lower witness, not restarting their wavefunction/verification, no external submission. Current official source twins and old nonrows independently checked; current active lower and explicit upper ledger audited exact. [Prospective design](../research/Wigner-square21-discrete-reciprocal-shell-signed-split-design/DESIGN.md) SHA c35053d79fcd6ad617f387f6a5c553581d34277c260cca747a962996a2a4f250; [independent mathematical review](../research/Wigner-square21-discrete-reciprocal-shell-signed-split-design/REVIEW.md) SHA204d149a8d2a6dfa1f3c92d0c641b3be6157757ac0ed650a8138baf6c68a73ba. No target fitting or score at reservation.
+
+## Terminal disposition, 2027-01-02 02:03 UTC
+The actual unrelated generic controls and both full iteration pilots completed, with independent review. The immutable measured forecast 632.343637984 s exceeded the original 600 s limit; no proposal authorization, target fitting, energy, or scientific registry change. See [complete terminal evidence](../research/Wigner21-discrete-proposal-generic-terminal-nonadmission/RESULT.md). No retry under this reservation.
