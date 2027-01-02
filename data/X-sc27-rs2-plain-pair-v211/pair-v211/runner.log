@@ -1,0 +1,57 @@
+instance.json: OK
+state.py: OK
+params.npz: OK
+configs.npz: OK
+===== 2026-12-31 20:41:47 EST launch/resume pid=798964
+[logpsi] pair/logpsi.log
+[first] pair/first.log
+[budget] /workspace/hub171/venv-rs262/bin/python -u /workspace/sc27-rs2-pair-v211/index/verifier/op_verify.py score --instance-file instance.json --state jax:state.py:build --params params.npz --chunk-size 16 --seed 27213301 --out pair/first.json --max-hours 30.0 --progress pair/first.progress --plain --min-samples 131072
+[second] pair/second.log
+[budget] /workspace/hub171/venv-rs262/bin/python -u /workspace/sc27-rs2-pair-v211/index/verifier/op_verify.py score --instance-file instance.json --state jax:state.py:build --params params.npz --chunk-size 16 --seed 27213303 --out pair/second.json --max-hours 30.0 --progress pair/second.progress --second --plain --min-samples 131072
+[combine] pair/combine.log
+{
+  "mode": "research",
+  "passed": true,
+  "problems": [],
+  "energy_per_site": 0.09843097476287747,
+  "sigma_per_site": 3.835690453221075e-06,
+  "agreement_sigmas": 0.05610078658632731,
+  "warnings": [
+    [
+      "tails"
+    ],
+    []
+  ],
+  "crowded_starts": [
+    {
+      "verdict": "clear",
+      "detail": "all 128 squeezed clusters dissolved"
+    },
+    {
+      "verdict": "clear",
+      "detail": "all 128 squeezed clusters dissolved"
+    }
+  ],
+  "spin_order": [
+    {
+      "verdict": "one spin",
+      "detail": "all spins are alike"
+    },
+    {
+      "verdict": "one spin",
+      "detail": "all spins are alike"
+    }
+  ],
+  "heg_advisories": [
+    [],
+    []
+  ],
+  "unreliable_sigma_seeds": [],
+  "burn_cap_seeds": [],
+  "skipped_kernel_check_seeds": [],
+  "nonfinite_fields_by_sampler": [
+    {},
+    {}
+  ]
+}
+===== 2027-01-02 13:01:45 EST exit rc=0

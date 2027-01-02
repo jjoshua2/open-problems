@@ -1,0 +1,5 @@
+[heg] HEG3D/sc_27_P_27_0_2: all-electron Gaussian Metropolis, 128 chains, 27 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 131072 samples; cap 30.0 h; seed 27213301
+[heg] burn-in 2000 moves, step 0.1562 bohr, 544.8 s
+[heg] crowded starts: CLEAR. all 128 squeezed clusters dissolved (1500 moves, 418 s)
+[heg] closing log psi: 496 splits, 0 allocation retries
+[score] research E/electron 0.09843120 +- 5.5e-06 Ha, status warn, qualified True

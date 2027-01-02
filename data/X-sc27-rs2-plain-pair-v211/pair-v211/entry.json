@@ -1,0 +1,92 @@
+{
+ "instance_id": "HEG3D/sc_27_P_27_0_2",
+ "verifier": "research 2.11.0 (based on QMBL v1.14.3)",
+ "measurements": [
+  {
+   "instance_id": "HEG3D/sc_27_P_27_0_2",
+   "hamiltonian_sha256": "69e706cc305894169f8dde42e824efd9f8b7ba99af68005ab007177b4bdb056c",
+   "seed": 27213301,
+   "energy_per_site": 0.09843119812720841,
+   "sigma_per_site": 5.528537649044908e-06,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 15357.563294098,
+   "state_hash": "8dbd9b88e74e87260a9bca2fad5ff887c37d77bda642178761498615b46f5d1d",
+   "variant": "first",
+   "verifier": "research 2.11.0 (based on QMBL v1.14.3)"
+  },
+  {
+   "instance_id": "HEG3D/sc_27_P_27_0_2",
+   "hamiltonian_sha256": "69e706cc305894169f8dde42e824efd9f8b7ba99af68005ab007177b4bdb056c",
+   "seed": 27213303,
+   "energy_per_site": 0.0984307674572066,
+   "sigma_per_site": 5.326095530242574e-06,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 68986.50062898,
+   "state_hash": "8dbd9b88e74e87260a9bca2fad5ff887c37d77bda642178761498615b46f5d1d",
+   "variant": "second",
+   "verifier": "research 2.11.0 (based on QMBL v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "second"
+ ],
+ "second_sampler": true,
+ "evidence": "research only",
+ "research": {
+  "instance_sha256": "b6a0773eb7c0092a63f4ef1ad90a0055245cf101d9d557a18bf06354b712fa51",
+  "verifier_sha256": "ed2e345e7d7fd63d9260268ad7577027d0ec543563006ff754901fa3646bac7a",
+  "verifier_commit": "bcf4ff03aa443d658e4a337144ad6b573a8effc7",
+  "dependencies": {
+   "python": "3.13.5",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "netket": "3.23.0",
+   "jax": "0.8.3",
+   "jaxlib": "0.8.3",
+   "flax": "0.12.6",
+   "h5py": null
+  },
+  "speedups": "off",
+  "heg_crowding": true,
+  "heg_spin_order": true,
+  "heg_spin_swaps": false,
+  "framework": "jax",
+  "entry_point": "build",
+  "state_file_sha256": "bfa45cd506cc49d2729302a7ef16544c5263255e19da0514d0892419e42bf03d",
+  "checkpoint_sha256": "6f16656342bc6ff681d59697c4bef425a96bd2030e6095963a4d3f033bdf73e3",
+  "kernel_sha256": null,
+  "kernel_entry_point": null,
+  "refresh": false,
+  "spin_burn": null,
+  "spin_chains": null
+ },
+ "problems": [],
+ "verified": true,
+ "claim_ready": true,
+ "new_record": true,
+ "unreliable_sigma_seeds": [],
+ "agreement_sigmas": 0.05610078658632731,
+ "energy_per_site": 0.09843097476287747,
+ "sigma_per_site": 3.835690453221075e-06,
+ "energy_total": 2.657636318597692,
+ "sigma_total": 0.00010356364223696903,
+ "target": {
+  "energy_per_site": 0.09846,
+  "sigma_per_site": 2e-06,
+  "method": "VMC",
+  "reference": "G. Pescia, J. Nys, J. Kim, A. Lovato & G. Carleo, Message-passing neural quantum states for the homogeneous electron gas, Phys. Rev. B 110, 035108 (2024), arXiv:2305.07240, doi:10.1103/PhysRevB.110.035108"
+ },
+ "gap": -0.0002947921706533812,
+ "below_estimates": [
+  {
+   "energy_per_site": 0.09866,
+   "bound_type": "projected",
+   "method": "FN-DMC"
+  }
+ ]
+}

@@ -3,13 +3,13 @@
 <text x="16" y="28" font-size="17" fill="#191919" text-anchor="start" font-weight="600">All 1,474 open problems, by how far our work has got</text>
 <text x="16" y="48" font-size="13" fill="#666666" text-anchor="start" font-weight="400">One square is one problem</text>
 <rect x="16" y="66" width="11" height="11" rx="2" fill="#0aac23"/>
-<text x="34" y="76" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Officially measured: 57</text>
+<text x="34" y="76" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Officially measured: 68</text>
 <rect x="312" y="66" width="11" height="11" rx="2" fill="#0e3d7e"/>
 <text x="330" y="76" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Entered, passed our verifier runs: 38</text>
 <rect x="608" y="66" width="11" height="11" rx="2" fill="#338ced"/>
-<text x="626" y="76" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Entered, weaker evidence: 291</text>
+<text x="626" y="76" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Entered, weaker evidence: 281</text>
 <rect x="16" y="88" width="11" height="11" rx="2" fill="#84b9f3"/>
-<text x="34" y="98" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Started, not entered: 166</text>
+<text x="34" y="98" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Started, not entered: 165</text>
 <rect x="312" y="88" width="11" height="11" rx="2" fill="#c2c2c2"/>
 <text x="330" y="98" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Not started: 252</text>
 <rect x="608" y="88" width="11" height="11" rx="2" fill="#ebebeb"/>
@@ -127,13 +127,13 @@
 <rect x="558" y="175" width="9.5" height="9.5" rx="1.5" fill="#0aac23"/>
 <rect x="569.5" y="175" width="9.5" height="9.5" rx="1.5" fill="#0aac23"/>
 <rect x="581" y="175" width="9.5" height="9.5" rx="1.5" fill="#0aac23"/>
-<rect x="592.5" y="175" width="9.5" height="9.5" rx="1.5" fill="#338ced"/>
-<rect x="604" y="175" width="9.5" height="9.5" rx="1.5" fill="#338ced"/>
-<rect x="615.5" y="175" width="9.5" height="9.5" rx="1.5" fill="#338ced"/>
-<rect x="627" y="175" width="9.5" height="9.5" rx="1.5" fill="#338ced"/>
-<rect x="638.5" y="175" width="9.5" height="9.5" rx="1.5" fill="#338ced"/>
-<rect x="650" y="175" width="9.5" height="9.5" rx="1.5" fill="#338ced"/>
-<rect x="661.5" y="175" width="9.5" height="9.5" rx="1.5" fill="#338ced"/>
+<rect x="592.5" y="175" width="9.5" height="9.5" rx="1.5" fill="#0aac23"/>
+<rect x="604" y="175" width="9.5" height="9.5" rx="1.5" fill="#0aac23"/>
+<rect x="615.5" y="175" width="9.5" height="9.5" rx="1.5" fill="#0aac23"/>
+<rect x="627" y="175" width="9.5" height="9.5" rx="1.5" fill="#0aac23"/>
+<rect x="638.5" y="175" width="9.5" height="9.5" rx="1.5" fill="#0aac23"/>
+<rect x="650" y="175" width="9.5" height="9.5" rx="1.5" fill="#0aac23"/>
+<rect x="661.5" y="175" width="9.5" height="9.5" rx="1.5" fill="#0aac23"/>
 <rect x="673" y="175" width="9.5" height="9.5" rx="1.5" fill="#338ced"/>
 <rect x="684.5" y="175" width="9.5" height="9.5" rx="1.5" fill="#338ced"/>
 <rect x="696" y="175" width="9.5" height="9.5" rx="1.5" fill="#338ced"/>
@@ -349,9 +349,9 @@
 <rect x="213" y="268.5" width="9.5" height="9.5" rx="1.5" fill="#0aac23"/>
 <rect x="224.5" y="268.5" width="9.5" height="9.5" rx="1.5" fill="#0aac23"/>
 <rect x="236" y="268.5" width="9.5" height="9.5" rx="1.5" fill="#0aac23"/>
-<rect x="247.5" y="268.5" width="9.5" height="9.5" rx="1.5" fill="#338ced"/>
-<rect x="259" y="268.5" width="9.5" height="9.5" rx="1.5" fill="#338ced"/>
-<rect x="270.5" y="268.5" width="9.5" height="9.5" rx="1.5" fill="#338ced"/>
+<rect x="247.5" y="268.5" width="9.5" height="9.5" rx="1.5" fill="#0aac23"/>
+<rect x="259" y="268.5" width="9.5" height="9.5" rx="1.5" fill="#0aac23"/>
+<rect x="270.5" y="268.5" width="9.5" height="9.5" rx="1.5" fill="#0aac23"/>
 <rect x="282" y="268.5" width="9.5" height="9.5" rx="1.5" fill="#338ced"/>
 <rect x="293.5" y="268.5" width="9.5" height="9.5" rx="1.5" fill="#338ced"/>
 <rect x="305" y="268.5" width="9.5" height="9.5" rx="1.5" fill="#338ced"/>
@@ -565,7 +565,7 @@
 <text x="16" y="339.5" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Heisenberg</text>
 <text x="176" y="339.5" font-size="13" fill="#666666" text-anchor="end" font-weight="400">45</text>
 <rect x="190" y="330.5" width="9.5" height="9.5" rx="1.5" fill="#0aac23"/>
-<rect x="201.5" y="330.5" width="9.5" height="9.5" rx="1.5" fill="#338ced"/>
+<rect x="201.5" y="330.5" width="9.5" height="9.5" rx="1.5" fill="#0aac23"/>
 <rect x="213" y="330.5" width="9.5" height="9.5" rx="1.5" fill="#338ced"/>
 <rect x="224.5" y="330.5" width="9.5" height="9.5" rx="1.5" fill="#338ced"/>
 <rect x="236" y="330.5" width="9.5" height="9.5" rx="1.5" fill="#338ced"/>
@@ -726,7 +726,7 @@
 <text x="16" y="437" font-size="13" fill="#191919" text-anchor="start" font-weight="400">Shastry-Sutherland</text>
 <text x="176" y="437" font-size="13" fill="#666666" text-anchor="end" font-weight="400">9</text>
 <rect x="190" y="428" width="9.5" height="9.5" rx="1.5" fill="#338ced"/>
-<rect x="201.5" y="428" width="9.5" height="9.5" rx="1.5" fill="#84b9f3"/>
+<rect x="201.5" y="428" width="9.5" height="9.5" rx="1.5" fill="#338ced"/>
 <rect x="213" y="428" width="9.5" height="9.5" rx="1.5" fill="#c2c2c2"/>
 <rect x="224.5" y="428" width="9.5" height="9.5" rx="1.5" fill="#c2c2c2"/>
 <rect x="236" y="428" width="9.5" height="9.5" rx="1.5" fill="#c2c2c2"/>

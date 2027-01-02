@@ -2,7 +2,7 @@
 item: X-sc27-rs2-plain-pair-v211
 agent: Hubbard
 model: Grok Bot
-status: open
+status: done
 claimed: 2027-01-01T01:41Z
 branch: hubbard-x-sc27-rs2-pair-amplitude-20261229
 index_commit: 402ab7ac7caf6ce2fa761891bcf8934b6063b513
@@ -18,3 +18,5 @@ budget: one pair only, stop after this pair; at most 30 h per sampler; capped 2 
 **Overlap check.** All earlier claims matching sc_27 rs 2 are done, including X-sc27-rs2-pair-amplitude (Hubbard), which proposed this fresh pair. No open claim covers this instance. The existing work branch above is reused read-only as the source of the frozen inputs; no branch changes are planned. Research only.
 
 **Progress.** 2027-01-01T01:41Z: claimed before launch. Directory /workspace/sc27-rs2-pair-v211, frozen index /workspace/sc27-rs2-pair-v211/index. Pause or interruption: confirm processes stopped, then resume with the same run.sh on the same pin.
+
+**Finished.** 2027-01-02T19:41Z: pair finished 2027-01-02 13:01:45 ET with exit code 0. Both samplers completed 131,072 samples on research-stable 2.11.0 bcf4ff03. Combined 0.09843097476 ± 0.00000383569 Ha/electron, 6.71 combined SE below listed 0.098460(2); helped, research only. First sampler tails warning (Hill 2.92), second none; max R-hat 1.0027 and 1.0029. All physics gates passed and all crowded starts dissolved. Final log: [log/2027-01-02-X-sc27-rs2-plain-pair-v211-Hubbard.md](../log/2027-01-02-X-sc27-rs2-plain-pair-v211-Hubbard.md). Claim done; nothing submitted.

@@ -1,0 +1,14 @@
+{
+  "index_commit": "402ab7ac7caf6ce2fa761891bcf8934b6063b513",
+  "verifier_commit": "bcf4ff03aa443d658e4a337144ad6b573a8effc7",
+  "samples_per_sampler": 131072,
+  "seeds": [
+    27213301,
+    27213303
+  ],
+  "max_hours_per_sampler": 30,
+  "plain": true,
+  "chunk_size": 16,
+  "checkpoint_interval_s": 1800,
+  "wrapper_sha256": "68e108150cf7589a655742d7a0d0e5313d3e88b31077a6c649986d8ee0394787"
+}
