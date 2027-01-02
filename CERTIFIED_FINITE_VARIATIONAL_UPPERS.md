@@ -4944,3 +4944,14 @@ Fixed normalized single-heavy-center s/p Gaussian determinant at a=1/16 full con
 | Molecule/H4Si-cccbdbexp_q0_s0_none_bfd | -6887727051/16000000000 | -6887727051/2000000000 | Fixed one-heavy s/p Gaussian, scalar BFD, exact displaced H and nuclear | -509461505921476647168642099946071796856678622324071/87696606971720464512888553869524763648000000000000 | [Proof](research/certified-Molecule30-one-heavy-hydrides-fixed-s-p-ECP-Gaussian-first-uppers/RESULT.md) |
 | Molecule/H4Si-cccbdbexp_q0_s0_none_ccecp | -16875031017/40000000000 | -16875031017/5000000000 | Fixed one-heavy s/p Gaussian, scalar CCECP, exact displaced H and nuclear | -512195393332575864469853725624546993593543908424071/87696606971720464512888553869524763648000000000000 | [Proof](research/certified-Molecule30-one-heavy-hydrides-fixed-s-p-ECP-Gaussian-first-uppers/RESULT.md) |
 | Molecule/H4Si-cccbdbexp_q0_s0_none_stu | -132795579/312500000 | -132795579/39062500 | Fixed one-heavy s/p Gaussian, scalar STU, exact displaced H and nuclear | -4211043000852594515097545498748535389485838991097/542067254466544681136890312405727656000000000000 | [Proof](research/certified-Molecule30-one-heavy-hydrides-fixed-s-p-ECP-Gaussian-first-uppers/RESULT.md) |
+
+
+## January 2 2027 — three independently reviewed archival exact upper reconciliations
+
+Two SC54 exact density-dilation first uppers from the frozen independently audited rs1 donor and one previously independently verified NaH scalar ccECP literal two-electron continuum geminal upper. No new target contraction/optimization; positive SC54 rs2 is valid coverage-only and noncompetitive. [Proof](research/historical-SC54-NaH-three-exact-upper-reconciliation-20270102/RESULT.md).
+
+| Instance | Physical upper (Ha/e) | Raw storage total upper (Ha) | Method | Physical lower (Ha/e) | Proof |
+|---|---:|---:|---|---:|---|
+| HEG3D/sc_54_P_27_27_2 | 5974403427/1000000000000 | 161308892529/500000000000 | Same fixed independently audited donor exact density dilation (positive coverage only) | -34993/500000 | [Proof](research/historical-SC54-NaH-three-exact-upper-reconciliation-20270102/RESULT.md) |
+| HEG3D/sc_54_P_27_27_5 | -62016653831/1000000000000 | -1674449653437/500000000000 | Same fixed independently audited donor exact density dilation | -108973/1000000 | [Proof](research/historical-SC54-NaH-three-exact-upper-reconciliation-20270102/RESULT.md) |
+| Molecule/HNa-R3.56667_q0_s0_none_ccecp | -47013655847/125000000000 | -47013655847/62500000000 | Historical independently certified literal continuum two-electron geminal (archival migration) | -182246047418446307256916007903986332613003/215794838844833700000000000000000000000000 | [Proof](research/historical-SC54-NaH-three-exact-upper-reconciliation-20270102/RESULT.md) |

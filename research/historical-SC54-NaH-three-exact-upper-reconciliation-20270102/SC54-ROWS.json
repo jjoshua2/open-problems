@@ -1,0 +1,58 @@
+[
+  {
+    "N": 54,
+    "boundary": "P",
+    "bytes": 127818,
+    "candidate_upper_physical": {
+      "HF_archived_pair": "18767364763/1000000000000",
+      "projected_rs05": "8379808763/1000000000000",
+      "projected_rs1": "5974403427/1000000000000"
+    },
+    "git": "da39069267431ea6f9abeef229d2b5f685d7f64f",
+    "id": "HEG3D/sc_54_P_27_27_2",
+    "lattice": "sc",
+    "lower": "-34993/500000",
+    "lower_key": "HEG3D-SC-OPT-CHARGE-TRANSFER",
+    "method": "projected_rs1",
+    "negative": false,
+    "params": {
+      "N_dn": 27,
+      "N_up": 27,
+      "rs": 2,
+      "twist": "Gamma"
+    },
+    "plan": "archived_moments",
+    "raw_lower": "-944811/250000",
+    "sha": "a6abed987794173664245186282ebbb2e87871dd9d6eba70e1ed1b571a867005",
+    "upper_physical": "5974403427/1000000000000",
+    "upper_total": "161308892529/500000000000"
+  },
+  {
+    "N": 54,
+    "boundary": "P",
+    "bytes": 181167,
+    "candidate_upper_physical": {
+      "HF_archived_pair": "-14074563523/250000000000",
+      "projected_rs05": "-30369524927/500000000000",
+      "projected_rs1": "-62016653831/1000000000000"
+    },
+    "git": "2c67db791619a46a199e994f652f263bb9b361e1",
+    "id": "HEG3D/sc_54_P_27_27_5",
+    "lattice": "sc",
+    "lower": "-108973/1000000",
+    "lower_key": "HEG3D-SC-OPT-CHARGE-TRANSFER",
+    "method": "projected_rs1",
+    "negative": true,
+    "params": {
+      "N_dn": 27,
+      "N_up": 27,
+      "rs": 5,
+      "twist": "Gamma"
+    },
+    "plan": "archived_moments",
+    "raw_lower": "-2942271/500000",
+    "sha": "f20477476f93eace147ae6baff5a8fc2e5439852fc690a0ab230b4e54ef3a54f",
+    "upper_physical": "-62016653831/1000000000000",
+    "upper_total": "-1674449653437/500000000000"
+  }
+]
