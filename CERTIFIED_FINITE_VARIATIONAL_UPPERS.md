@@ -4545,3 +4545,12 @@ Eight fixed normalized plane-wave Slater determinants, actual literal periodic G
 | HEG3D/sc_27_P_27_0_50 | -397480733/33750000000 | -397480733/1250000000 | Fixed plane-wave determinant, full directed Ewald/exchange | -20410759/1250000000 | [Proof](research/certified-HEG3D-N27-eight-counter-to-dict-first-uppers/RESULT.md) |
 | HEG3D/sc_27_P_27_0_70 | -577131251/67500000000 | -577131251/2500000000 | Fixed plane-wave determinant, full directed Ewald/exchange | -592553/50000000 | [Proof](research/certified-HEG3D-N27-eight-counter-to-dict-first-uppers/RESULT.md) |
 | HEG3D/sc_27_P_27_0_90 | -1811596343/270000000000 | -1811596343/10000000000 | Fixed plane-wave determinant, full directed Ewald/exchange | -29033/3125000 | [Proof](research/certified-HEG3D-N27-eight-counter-to-dict-first-uppers/RESULT.md) |
+
+## January 2 2027 — Ga and Kr neutral scalar ccECP first upper bounds
+
+Two independently directed normalized fixed s/p Gaussian determinants with the complete literal s/p/d nonlocal ccECP. Every d projector overlap vanishes exactly by angular orthogonality; two actual target proofs agree on the exact rounded endpoints. No optimization, ground-energy equality or sampled leaderboard claim. [Complete proof evidence](research/certified-Atom-Ga-Kr-neutral-scalar-ccECP-first-uppers/RESULT.md).
+
+| Instance | Physical upper (Ha total) | Storage total upper (Ha) | Method | Physical lower (Ha total) | Evidence |
+|---|---:|---:|---|---:|---|
+| Atom/Ga_q0_s1_none_ccecp | -3336524621/2000000000 | -3336524621/2000000000 | Fixed s/p Gaussian full scalar ccECP; exact d-zero ledger | -3883572101496803304038103069056089/1552561590856738327454043000000000 | [Proof](research/certified-Atom-Ga-Kr-neutral-scalar-ccECP-first-uppers/RESULT.md) |
+| Atom/Kr_q0_s0_none_ccecp | -2814150993/250000000 | -2814150993/250000000 | Fixed s/p Gaussian full scalar ccECP; exact d-zero ledger | -4651517364596649288158856221190239/216749073423571045428420000000000 | [Proof](research/certified-Atom-Ga-Kr-neutral-scalar-ccECP-first-uppers/RESULT.md) |
