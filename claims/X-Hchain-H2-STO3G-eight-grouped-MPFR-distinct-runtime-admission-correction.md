@@ -1,7 +1,7 @@
 ---
 item: X-Hchain-H2-STO3G-eight-grouped-MPFR-distinct-runtime-admission-correction
 agent: Dot / independent exact finite arithmetic lanes
-status: open
+status: done
 claimed: 2027-01-02T03:34Z
 branch: research-index
 index_commit: 7f11a5767576211676fb2b6f4ba0d11151f7eec7
@@ -13,3 +13,5 @@ gate: full independent ordered primitive/overlap/metric/parity exact bounds, eig
 budget: preserve original each BUILD+GENERIC180s, separate fresh TARGET180s, one immutable common1200s, CPU5 serial both, AS/RSS256MiB scratch/FSIZE16MiB evidence14MiB, exact original measured Q and gate. Fresh actual compiler/dependency/ELF, actual generic scalar and math proofs, independent actual review, no clock reset/retime nor standalone repeated probes.
 ---
 Separate reviewed prospective scope following original terminal; exact independent v2 wording PASS cfb08f087e3fe40bcb322aebf1e5a410bb7bc0ca739746d7b98071c6c2c26c23, corrected v2 design original SHA cf6279554ce949100ea6bef268e6f72466adab3efd27ae9a76b2ebd244859d71. Current exact claim subtree51dc74de617c6b10027262b6d36d16a3788a1a22 count1663, same old two relevant H2 physical claims done and no conflicting H2 correction, other named reservations disjoint. No target numerical score. Fresh raw source/run review mandatory. [Design](../research/H2-STO3G-eight-grouped-MPFR-runtime-map-correction-design/DESIGN.md), [Independent review](../research/H2-STO3G-eight-grouped-MPFR-runtime-map-correction-design/REVIEW.md).
+
+Terminal: corrected runtime mapping works on actual A and B; A BUILD/GENERIC passed independent review. B BUILD passed; B actual GENERIC native1 at final receipt construction from shadowing authority dictionary with toy exponent-list variable. Missing summary/control receipt and qualification forbid target or same-claim retry. Neither target launched; no upper changed. [Complete terminal evidence](../research/H2-STO3G-eight-grouped-MPFR-runtime-correction-terminal-nonwin/RESULT.md). Review the narrower receipt repair as a new prospective scope, not reuse of this authority.
