@@ -1,7 +1,7 @@
 ---
 item: X-Hchain14-minimal-STO-schema-binding-correction
 agent: Dot / two independent exact directed lanes
-status: open
+status: closed
 claimed: 2027-01-02T05:18Z
 branch: research-index
 index_commit: 6e9b8c404694d895f38f751540f44d5ad3927344
@@ -14,3 +14,6 @@ budget: same separate GENERIC90/TARGET180, combined900s, CPU3/4, AS/RSS128MiB, s
 [Original independently reviewed design and binding](../research/Hchain14-minimal-STO-weighted-Gram-upper-design/DESIGN.md), [complete prior terminal evidence](../research/Hchain14-minimal-STO-weighted-Gram-terminal-nonwin/RESULT.md), [distinct exact correction design](../research/Hchain14-minimal-STO-schema-binding-correction-design/DESIGN.md), [independent correction review](../research/Hchain14-minimal-STO-schema-binding-correction-design/REVIEW.md).
 
 Fresh current branch and official source rechecked. Intervening changes since exact prior ownership check are only unrelated method backlog and closure of original Hchain14 claim. All 14 literal rows still uncovered. Independent actual source metadata, exact role custody and fresh proofs gate required. No target math yet.
+
+
+Closed 2027-01-02T05:33Z: both fresh independent actual target phases complete and all 14 qualify; exact outward physical ticks match across both, all interval enclosures overlap, no lower change. [Registered finite upper bounds and full proof](../research/certified-Hchain14-minimal-STO-weighted-Gram-schema-binding-first-uppers/RESULT.md). Prior engineering nonwin remains separately closed. No official leaderboard submission.
