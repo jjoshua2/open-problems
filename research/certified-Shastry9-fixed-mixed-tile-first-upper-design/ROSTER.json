@@ -1,0 +1,744 @@
+{
+  "status": "SOURCE-ONLY; OWNER CHECK REQUIRED",
+  "head": "e9d1207a6c963ae9cb79755954edc09165261f8e",
+  "claims_tree": "f6ad9bce254299049387477e5e700db4a133ac63",
+  "upper": "cbe5e9d31b0d2f0a95396095e96d489dfbf47b3a",
+  "lower": "e62e795968c0c28c730a4c78d1324512d4bb8c86",
+  "rows": [
+    {
+      "index": 0,
+      "id": "ShastrySutherland/square_64_P_J0.8_Jd1",
+      "L": 8,
+      "metadata": {
+        "model": "ShastrySutherland",
+        "lattice": "square",
+        "n_sites": 64,
+        "boundary": "P",
+        "params": {
+          "J": 0.8,
+          "Jd": 1
+        },
+        "cluster": "8 x 8 square lattice with orthogonal dimers, periodic boundaries",
+        "instance_id": "ShastrySutherland/square_64_P_J0.8_Jd1",
+        "coverage": [
+          {
+            "checked_on": "2026-11-26",
+            "method": "table harvest of cached arXiv sources (match_tables.mjs --all), every matched paper read for this instance",
+            "screened": [
+              "arXiv:2611.26604",
+              "arXiv:2611.16430",
+              "arXiv:2506.08329",
+              "arXiv:2602.02665"
+            ],
+            "found": 0,
+            "note": "Only papers whose tables matched the instance by size were read; not a citation screen."
+          },
+          {
+            "checked_on": "2026-11-26",
+            "method": "citation screen of the seed papers of the ShastrySutherland-square instances, restricted to citing works dated 2024 or later whose text names the model at least 3 times: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+            "screened_count": 18,
+            "found": 1,
+            "note": "34 citing works, 34 on arXiv, 34 fetched; 18 read in full, 16 excluded by a text filter (no energy to four decimals, or no QMBL model named). Energies from: arXiv:2501.00096."
+          }
+        ]
+      },
+      "official_git": "a70b8fef944ba887153409237805610e1112aee3",
+      "main_pin": "a70b8fef944ba887153409237805610e1112aee3",
+      "historical_pin": "a70b8fef944ba887153409237805610e1112aee3",
+      "source_bytes": 37889,
+      "lower": {
+        "instance": "ShastrySutherland/square_64_P_J0.8_Jd1",
+        "physical_lower_exact": "-4584783/10000000",
+        "storage_total_lower_exact": "-9169566/78125",
+        "storage_per_physical_factor": "256",
+        "proof_key": "ENT-CORRECTED shastry8_15 finite64 transfer"
+      },
+      "method": "empty-plaquette-product-fallback; separately hold periodic wrap contraction"
+    },
+    {
+      "index": 1,
+      "id": "ShastrySutherland/square_100_P_J0.8_Jd1",
+      "L": 10,
+      "metadata": {
+        "model": "ShastrySutherland",
+        "lattice": "square",
+        "n_sites": 100,
+        "boundary": "P",
+        "params": {
+          "J": 0.8,
+          "Jd": 1
+        },
+        "cluster": "10 x 10 square lattice with orthogonal dimers, periodic boundaries",
+        "instance_id": "ShastrySutherland/square_100_P_J0.8_Jd1",
+        "coverage": [
+          {
+            "checked_on": "2026-11-26",
+            "method": "table harvest of cached arXiv sources (match_tables.mjs --all), every matched paper read for this instance",
+            "screened": [
+              "arXiv:2611.26604",
+              "arXiv:2611.16430",
+              "arXiv:2506.08329",
+              "arXiv:2602.02665"
+            ],
+            "found": 0,
+            "note": "Only papers whose tables matched the instance by size were read; not a citation screen."
+          },
+          {
+            "checked_on": "2026-11-26",
+            "method": "citation screen of the seed papers of the ShastrySutherland-square instances, restricted to citing works dated 2024 or later whose text names the model at least 3 times: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+            "screened_count": 18,
+            "found": 2,
+            "note": "34 citing works, 34 on arXiv, 34 fetched; 18 read in full, 16 excluded by a text filter (no energy to four decimals, or no QMBL model named). Energies from: arXiv:2505.03466, arXiv:2501.00096."
+          }
+        ]
+      },
+      "official_git": "01a698c65e07012b378b4a9b02c341ed3332a407",
+      "main_pin": "01a698c65e07012b378b4a9b02c341ed3332a407",
+      "historical_pin": "01a698c65e07012b378b4a9b02c341ed3332a407",
+      "source_bytes": 41699,
+      "lower": {
+        "instance": "ShastrySutherland/square_100_P_J0.8_Jd1",
+        "physical_lower_exact": "-4584783/10000000",
+        "storage_total_lower_exact": "-4584783/25000",
+        "storage_per_physical_factor": "400",
+        "proof_key": "ENT-CORRECTED shastry8_15"
+      },
+      "method": "archived-8x8+empty-plaquette-product"
+    },
+    {
+      "index": 2,
+      "id": "ShastrySutherland/square_144_P_J0.8_Jd1",
+      "L": 12,
+      "metadata": {
+        "model": "ShastrySutherland",
+        "lattice": "square",
+        "n_sites": 144,
+        "boundary": "P",
+        "params": {
+          "J": 0.8,
+          "Jd": 1
+        },
+        "cluster": "12 x 12 square lattice with orthogonal dimers, periodic boundaries",
+        "instance_id": "ShastrySutherland/square_144_P_J0.8_Jd1",
+        "coverage": [
+          {
+            "checked_on": "2026-11-26",
+            "method": "table harvest of cached arXiv sources (match_tables.mjs --all), every matched paper read for this instance",
+            "screened": [
+              "arXiv:2611.26604",
+              "arXiv:2611.16430",
+              "arXiv:2506.08329",
+              "arXiv:2602.02665"
+            ],
+            "found": 0,
+            "note": "Only papers whose tables matched the instance by size were read; not a citation screen."
+          },
+          {
+            "checked_on": "2026-11-26",
+            "method": "citation screen of the seed papers of the ShastrySutherland-square instances, restricted to citing works dated 2024 or later whose text names the model at least 3 times: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+            "screened_count": 18,
+            "found": 1,
+            "note": "34 citing works, 34 on arXiv, 34 fetched; 18 read in full, 16 excluded by a text filter (no energy to four decimals, or no QMBL model named). Energies from: arXiv:2501.00096."
+          }
+        ]
+      },
+      "official_git": "2f8c1b5cdc4c03e905cf20eb280624c377ea12a6",
+      "main_pin": "2f8c1b5cdc4c03e905cf20eb280624c377ea12a6",
+      "historical_pin": "2f8c1b5cdc4c03e905cf20eb280624c377ea12a6",
+      "source_bytes": 38854,
+      "lower": {
+        "instance": "ShastrySutherland/square_144_P_J0.8_Jd1",
+        "physical_lower_exact": "-4584783/10000000",
+        "storage_total_lower_exact": "-41263047/156250",
+        "storage_per_physical_factor": "576",
+        "proof_key": "ENT-CORRECTED shastry8_15"
+      },
+      "method": "archived-8x8+empty-plaquette-product"
+    },
+    {
+      "index": 3,
+      "id": "ShastrySutherland/square_196_P_J0.8_Jd1",
+      "L": 14,
+      "metadata": {
+        "model": "ShastrySutherland",
+        "lattice": "square",
+        "n_sites": 196,
+        "boundary": "P",
+        "params": {
+          "J": 0.8,
+          "Jd": 1
+        },
+        "cluster": "14 x 14 square lattice with orthogonal dimers, periodic boundaries",
+        "instance_id": "ShastrySutherland/square_196_P_J0.8_Jd1",
+        "coverage": [
+          {
+            "checked_on": "2026-11-26",
+            "method": "table harvest of cached arXiv sources (match_tables.mjs --all), every matched paper read for this instance",
+            "screened": [
+              "arXiv:2611.26604",
+              "arXiv:2611.16430",
+              "arXiv:2506.08329",
+              "arXiv:2602.02665"
+            ],
+            "found": 0,
+            "note": "Only papers whose tables matched the instance by size were read; not a citation screen."
+          },
+          {
+            "checked_on": "2026-11-26",
+            "method": "citation screen of the seed papers of the ShastrySutherland-square instances, restricted to citing works dated 2024 or later whose text names the model at least 3 times: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+            "screened_count": 18,
+            "found": 1,
+            "note": "34 citing works, 34 on arXiv, 34 fetched; 18 read in full, 16 excluded by a text filter (no energy to four decimals, or no QMBL model named). Energies from: arXiv:2501.00096."
+          }
+        ]
+      },
+      "official_git": "5e6c745d3207167b1a448f53f7435afe516c7695",
+      "main_pin": "5e6c745d3207167b1a448f53f7435afe516c7695",
+      "historical_pin": "5e6c745d3207167b1a448f53f7435afe516c7695",
+      "source_bytes": 83433,
+      "lower": {
+        "instance": "ShastrySutherland/square_196_P_J0.8_Jd1",
+        "physical_lower_exact": "-4584783/10000000",
+        "storage_total_lower_exact": "-224654367/625000",
+        "storage_per_physical_factor": "784",
+        "proof_key": "ENT-CORRECTED shastry8_15"
+      },
+      "method": "archived-8x8+empty-plaquette-product"
+    },
+    {
+      "index": 4,
+      "id": "ShastrySutherland/square_256_P_J0.8_Jd1",
+      "L": 16,
+      "metadata": {
+        "model": "ShastrySutherland",
+        "lattice": "square",
+        "n_sites": 256,
+        "boundary": "P",
+        "params": {
+          "J": 0.8,
+          "Jd": 1
+        },
+        "cluster": "16 x 16 square lattice with orthogonal dimers, periodic boundaries",
+        "instance_id": "ShastrySutherland/square_256_P_J0.8_Jd1",
+        "coverage": [
+          {
+            "checked_on": "2026-11-26",
+            "method": "table harvest of cached arXiv sources (match_tables.mjs --all), every matched paper read for this instance",
+            "screened": [
+              "arXiv:2611.26604",
+              "arXiv:2611.16430",
+              "arXiv:2506.08329",
+              "arXiv:2602.02665"
+            ],
+            "found": 0,
+            "note": "Only papers whose tables matched the instance by size were read; not a citation screen."
+          },
+          {
+            "checked_on": "2026-11-26",
+            "method": "citation screen of the seed papers of the ShastrySutherland-square instances, restricted to citing works dated 2024 or later whose text names the model at least 3 times: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+            "screened_count": 18,
+            "found": 0,
+            "note": "34 citing works, 34 on arXiv, 34 fetched; 18 read in full, 16 excluded by a text filter (no energy to four decimals, or no QMBL model named)."
+          }
+        ]
+      },
+      "official_git": "988dac7184071c1782d4e3d46da1ffc0e05e127d",
+      "main_pin": "988dac7184071c1782d4e3d46da1ffc0e05e127d",
+      "historical_pin": "988dac7184071c1782d4e3d46da1ffc0e05e127d",
+      "source_bytes": 5747,
+      "lower": {
+        "instance": "ShastrySutherland/square_256_P_J0.8_Jd1",
+        "physical_lower_exact": "-4584783/10000000",
+        "storage_total_lower_exact": "-36678264/78125",
+        "storage_per_physical_factor": "1024",
+        "proof_key": "ENT-CORRECTED shastry8_15"
+      },
+      "method": "archived-8x8+empty-plaquette-product"
+    },
+    {
+      "index": 5,
+      "id": "ShastrySutherland/square_324_P_J0.8_Jd1",
+      "L": 18,
+      "metadata": {
+        "model": "ShastrySutherland",
+        "lattice": "square",
+        "n_sites": 324,
+        "boundary": "P",
+        "params": {
+          "J": 0.8,
+          "Jd": 1
+        },
+        "cluster": "18 x 18 square lattice with orthogonal dimers, periodic boundaries",
+        "instance_id": "ShastrySutherland/square_324_P_J0.8_Jd1",
+        "coverage": [
+          {
+            "checked_on": "2026-11-26",
+            "method": "table harvest of cached arXiv sources (match_tables.mjs --all), every matched paper read for this instance",
+            "screened": [
+              "arXiv:2611.26604",
+              "arXiv:2611.16430",
+              "arXiv:2506.08329",
+              "arXiv:2602.02665"
+            ],
+            "found": 0,
+            "note": "Only papers whose tables matched the instance by size were read; not a citation screen."
+          },
+          {
+            "checked_on": "2026-11-26",
+            "method": "citation screen of the seed papers of the ShastrySutherland-square instances, restricted to citing works dated 2024 or later whose text names the model at least 3 times: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+            "screened_count": 18,
+            "found": 0,
+            "note": "34 citing works, 34 on arXiv, 34 fetched; 18 read in full, 16 excluded by a text filter (no energy to four decimals, or no QMBL model named)."
+          }
+        ]
+      },
+      "official_git": "f88404295aa3ec65512869bd68e42c406112031b",
+      "main_pin": "f88404295aa3ec65512869bd68e42c406112031b",
+      "historical_pin": "f88404295aa3ec65512869bd68e42c406112031b",
+      "source_bytes": 5793,
+      "lower": {
+        "instance": "ShastrySutherland/square_324_P_J0.8_Jd1",
+        "physical_lower_exact": "-4584783/10000000",
+        "storage_total_lower_exact": "-371367423/625000",
+        "storage_per_physical_factor": "1296",
+        "proof_key": "ENT-CORRECTED shastry8_15"
+      },
+      "method": "archived-8x8+empty-plaquette-product"
+    },
+    {
+      "index": 6,
+      "id": "ShastrySutherland/square_400_O_J0.8_Jd1",
+      "L": 20,
+      "metadata": {
+        "model": "ShastrySutherland",
+        "lattice": "square",
+        "n_sites": 400,
+        "boundary": "O",
+        "params": {
+          "J": 0.8,
+          "Jd": 1
+        },
+        "cluster": "20 x 20 square lattice with orthogonal dimers, open boundaries, setup B of arXiv:2309.10955 App. S-2 (the corner sites carry no dimer bond)",
+        "instance_id": "ShastrySutherland/square_400_O_J0.8_Jd1"
+      },
+      "official_git": "59c53d2a014cbdf62846b6cf60a19321d8f324ae",
+      "main_pin": "59c53d2a014cbdf62846b6cf60a19321d8f324ae",
+      "historical_pin": "59c53d2a014cbdf62846b6cf60a19321d8f324ae",
+      "source_bytes": 14783,
+      "lower": {
+        "instance": "ShastrySutherland/square_400_O_J0.8_Jd1",
+        "physical_lower_exact": "-4584783/10000000",
+        "storage_total_lower_exact": "-4584783/6250",
+        "storage_per_physical_factor": "1600",
+        "proof_key": "ENT-CORRECTED shastry8_15"
+      },
+      "method": "archived-8x8+empty-plaquette-product"
+    },
+    {
+      "index": 7,
+      "id": "ShastrySutherland/square_144_P_J0.7_Jd1",
+      "L": 12,
+      "metadata": {
+        "model": "ShastrySutherland",
+        "lattice": "square",
+        "n_sites": 144,
+        "boundary": "P",
+        "params": {
+          "J": 0.7,
+          "Jd": 1
+        },
+        "cluster": "12 x 12 square lattice with orthogonal dimers, periodic boundaries (torus)",
+        "instance_id": "ShastrySutherland/square_144_P_J0.7_Jd1",
+        "coverage": [
+          {
+            "checked_on": "2026-11-26",
+            "method": "citation screen of the seed papers of the ShastrySutherland-square instances, restricted to citing works dated 2024 or later whose text names the model at least 3 times: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+            "screened_count": 18,
+            "found": 1,
+            "note": "34 citing works, 34 on arXiv, 34 fetched; 18 read in full, 16 excluded by a text filter (no energy to four decimals, or no QMBL model named). Energies from: arXiv:2503.20122."
+          }
+        ]
+      },
+      "official_git": "3aaa083181f434deea70bbe5330b00b50454ccfc",
+      "main_pin": "3aaa083181f434deea70bbe5330b00b50454ccfc",
+      "historical_pin": "3aaa083181f434deea70bbe5330b00b50454ccfc",
+      "source_bytes": 48211,
+      "lower": {
+        "instance": "ShastrySutherland/square_144_P_J0.7_Jd1",
+        "physical_lower_exact": "-3995661/10000000",
+        "storage_total_lower_exact": "-35960949/156250",
+        "storage_per_physical_factor": "576",
+        "proof_key": "ENT-CORRECTED shastry7_15"
+      },
+      "method": "orthogonal-diagonal-singlet-product"
+    },
+    {
+      "index": 8,
+      "id": "ShastrySutherland/square_256_P_J0.7_Jd1",
+      "L": 16,
+      "metadata": {
+        "model": "ShastrySutherland",
+        "lattice": "square",
+        "n_sites": 256,
+        "boundary": "P",
+        "params": {
+          "J": 0.7,
+          "Jd": 1
+        },
+        "cluster": "16 x 16 square lattice with orthogonal dimers, periodic boundaries (torus)",
+        "instance_id": "ShastrySutherland/square_256_P_J0.7_Jd1",
+        "coverage": [
+          {
+            "checked_on": "2026-11-26",
+            "method": "citation screen of the seed papers of the ShastrySutherland-square instances, restricted to citing works dated 2024 or later whose text names the model at least 3 times: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+            "screened_count": 18,
+            "found": 1,
+            "note": "34 citing works, 34 on arXiv, 34 fetched; 18 read in full, 16 excluded by a text filter (no energy to four decimals, or no QMBL model named). Energies from: arXiv:2503.20122."
+          }
+        ]
+      },
+      "official_git": "c1c6b8b182e6afec4b0567945ec46bcd52f53576",
+      "main_pin": "c1c6b8b182e6afec4b0567945ec46bcd52f53576",
+      "historical_pin": "c1c6b8b182e6afec4b0567945ec46bcd52f53576",
+      "source_bytes": 4451,
+      "lower": {
+        "instance": "ShastrySutherland/square_256_P_J0.7_Jd1",
+        "physical_lower_exact": "-3995661/10000000",
+        "storage_total_lower_exact": "-31965288/78125",
+        "storage_per_physical_factor": "1024",
+        "proof_key": "ENT-CORRECTED shastry7_15"
+      },
+      "method": "orthogonal-diagonal-singlet-product"
+    }
+  ],
+  "claim_review": [
+    {
+      "name": "C-01.md",
+      "sha": "8e88e9e832aa0f512e2debfe4df6b36da749528b",
+      "expected": "8e88e9e832aa0f512e2debfe4df6b36da749528b",
+      "lines": [
+        "status: done"
+      ]
+    },
+    {
+      "name": "C-02.md",
+      "sha": "34393342a3a4b63e9f2e59416c27627170ffb5d5",
+      "expected": "34393342a3a4b63e9f2e59416c27627170ffb5d5",
+      "lines": [
+        "status: done"
+      ]
+    },
+    {
+      "name": "C-03.md",
+      "sha": "6575a8efc5df561a2f845c1ceeff2379af150a39",
+      "expected": "6575a8efc5df561a2f845c1ceeff2379af150a39",
+      "lines": [
+        "status: done"
+      ]
+    },
+    {
+      "name": "C-04.md",
+      "sha": "e0c06892a73b36253111a6921ba9416f8aed9834",
+      "expected": "e0c06892a73b36253111a6921ba9416f8aed9834",
+      "lines": [
+        "status: done"
+      ]
+    },
+    {
+      "name": "Q-01.md",
+      "sha": "38f373c5eef405218d0f06803eb2aa719f59eac9",
+      "expected": "38f373c5eef405218d0f06803eb2aa719f59eac9",
+      "lines": [
+        "status: done"
+      ]
+    },
+    {
+      "name": "Q-02.md",
+      "sha": "a01ac86fec1426391bb68f9b2c4678a8f044a363",
+      "expected": "a01ac86fec1426391bb68f9b2c4678a8f044a363",
+      "lines": [
+        "status: done"
+      ]
+    },
+    {
+      "name": "Q-03.md",
+      "sha": "716078f338da68524f12ff107146ea4395cbd9a6",
+      "expected": "716078f338da68524f12ff107146ea4395cbd9a6",
+      "lines": [
+        "status: done"
+      ]
+    },
+    {
+      "name": "Q-05.md",
+      "sha": "980455082c66e3d31cf1d4b160d86bd34b621b52",
+      "expected": "980455082c66e3d31cf1d4b160d86bd34b621b52",
+      "lines": [
+        "status: done"
+      ]
+    },
+    {
+      "name": "Q-06.md",
+      "sha": "1e4a9820fd8a05964f7770c0020754fac136eb29",
+      "expected": "1e4a9820fd8a05964f7770c0020754fac136eb29",
+      "lines": [
+        "status: done"
+      ]
+    },
+    {
+      "name": "Q-08.md",
+      "sha": "5b9fa396389e0502356afac933b7fb1d7d43b0a6",
+      "expected": "5b9fa396389e0502356afac933b7fb1d7d43b0a6",
+      "lines": [
+        "status: done"
+      ]
+    },
+    {
+      "name": "Q-09.md",
+      "sha": "48346fe73103d2e07bc30e64fcf8f6dd2c54e21f",
+      "expected": "48346fe73103d2e07bc30e64fcf8f6dd2c54e21f",
+      "lines": [
+        "status: done"
+      ]
+    },
+    {
+      "name": "Q-10.md",
+      "sha": "e9538f4b1cfeb91bb8b49ddd4dcff3b499a2832c",
+      "expected": "e9538f4b1cfeb91bb8b49ddd4dcff3b499a2832c",
+      "lines": [
+        "status: done"
+      ]
+    },
+    {
+      "name": "Q-11.md",
+      "sha": "5b1629c889ed38373dabfb665a48ed8c55ead8f7",
+      "expected": "5b1629c889ed38373dabfb665a48ed8c55ead8f7",
+      "lines": [
+        "status: done"
+      ]
+    },
+    {
+      "name": "Q-12.md",
+      "sha": "a20c618160837bbb1c9633bd082e38a3d0d587be",
+      "expected": "a20c618160837bbb1c9633bd082e38a3d0d587be",
+      "lines": [
+        "status: done"
+      ]
+    },
+    {
+      "name": "Q-14.md",
+      "sha": "64290697107fa815de7cac45ca869f1895daf92b",
+      "expected": "64290697107fa815de7cac45ca869f1895daf92b",
+      "lines": [
+        "status: done"
+      ]
+    },
+    {
+      "name": "Q-15.md",
+      "sha": "8765d73acc51b1cfb10d30b5733c3a3416375ff1",
+      "expected": "8765d73acc51b1cfb10d30b5733c3a3416375ff1",
+      "lines": [
+        "status: open"
+      ]
+    },
+    {
+      "name": "Q-16.md",
+      "sha": "5f17039f6dc4a0a31c34e4a5200357c4a7930159",
+      "expected": "5f17039f6dc4a0a31c34e4a5200357c4a7930159",
+      "lines": [
+        "status: done"
+      ]
+    },
+    {
+      "name": "Q-17.md",
+      "sha": "dc4f6323c1118797f242ad24c358ce73578873d3",
+      "expected": "dc4f6323c1118797f242ad24c358ce73578873d3",
+      "lines": [
+        "status: done"
+      ]
+    },
+    {
+      "name": "Q-18.md",
+      "sha": "1a258fb2880f3e5db157cab47f9181ebac147460",
+      "expected": "1a258fb2880f3e5db157cab47f9181ebac147460",
+      "lines": [
+        "status: released"
+      ]
+    },
+    {
+      "name": "Q-19.md",
+      "sha": "41b159ea6f1043a02bcb6a767ed1e49cf8f3e12d",
+      "expected": "41b159ea6f1043a02bcb6a767ed1e49cf8f3e12d",
+      "lines": [
+        "status: done"
+      ]
+    },
+    {
+      "name": "Q-21.md",
+      "sha": "10147f96f3dabbd8f99945a8b04e26c72b1e35d8",
+      "expected": "10147f96f3dabbd8f99945a8b04e26c72b1e35d8",
+      "lines": [
+        "status: open"
+      ]
+    },
+    {
+      "name": "Q-25.md",
+      "sha": "e06a732dadde023d8153afb3614a0c30d0c0d2b1",
+      "expected": "e06a732dadde023d8153afb3614a0c30d0c0d2b1",
+      "lines": [
+        "status: open"
+      ]
+    },
+    {
+      "name": "X-114b1-muse.md",
+      "sha": "ba44ab49c7532dd048c55b53b921f0521e6084a6",
+      "expected": "ba44ab49c7532dd048c55b53b921f0521e6084a6",
+      "lines": [
+        "status: done"
+      ]
+    },
+    {
+      "name": "X-2d-optimized-charge-weights.md",
+      "sha": "1dc275fda7a9a95bf0390eea682ec5ba1bb0cc65",
+      "expected": "1dc275fda7a9a95bf0390eea682ec5ba1bb0cc65",
+      "lines": [
+        "status: done"
+      ]
+    },
+    {
+      "name": "X-HH8-full-coherent-dimer-B-durable-ingress-confirmation.md",
+      "sha": "a1f84d2bfe0408e14355216d4750c80c0a54f627",
+      "expected": "a1f84d2bfe0408e14355216d4750c80c0a54f627",
+      "lines": [
+        "status: done"
+      ]
+    },
+    {
+      "name": "X-HH8-full-coherent-dimer-fixed-upper-coverage.md",
+      "sha": "a3dc55a2238c7d3e5bd3e359ec1af15528dc1089",
+      "expected": "a3dc55a2238c7d3e5bd3e359ec1af15528dc1089",
+      "lines": [
+        "status: done"
+      ]
+    },
+    {
+      "name": "X-Heisenberg5-unowned-pyrochlore-fixed-dimer-product-first-upper.md",
+      "sha": "981e0f99f7a82a239854c782402fc829a2159bd5",
+      "expected": "981e0f99f7a82a239854c782402fc829a2159bd5",
+      "lines": [
+        "status: done"
+      ]
+    },
+    {
+      "name": "X-Hubbard139-fixed-plain-plaquette-dimer-product-uppers.md",
+      "sha": "109544c0aa836352c461823e054d29e03cb43dc8",
+      "expected": "109544c0aa836352c461823e054d29e03cb43dc8",
+      "lines": [
+        "status: done"
+      ]
+    },
+    {
+      "name": "X-Hubbard33-t12-fixed-dimer-product-first-upper.md",
+      "sha": "ee9f742effbeb7691093c4bb1622bde3e9533788",
+      "expected": "ee9f742effbeb7691093c4bb1622bde3e9533788",
+      "lines": [
+        "status: done"
+      ]
+    },
+    {
+      "name": "X-Hubbard4-PA-tilted288-fixed-dimer-first-upper.md",
+      "sha": "7bf28d7ac984b457b11efaef7d1069b913f1c7cf",
+      "expected": "7bf28d7ac984b457b11efaef7d1069b913f1c7cf",
+      "lines": [
+        "status: done"
+      ]
+    },
+    {
+      "name": "X-OAI-D06-HH504-coherent-dimer-partial-displacement-profile.md",
+      "sha": "9e45ea242747a0fc137885d5a9d73c225a3da99d",
+      "expected": "9e45ea242747a0fc137885d5a9d73c225a3da99d",
+      "lines": [
+        "status: done",
+        "status_detail: Source-only design reviewed, no target arithmetic, numerical result, active reservation or scientific execution yet; coordinator sets active claim only after canonical fresh ownership audit and publishes exact immutable design/binding/reviews."
+      ]
+    },
+    {
+      "name": "X-Spin114-600-distinct-static-pin-closure.md",
+      "sha": "74cb6a7433f1b2647d1aa562dcfdc2a7c9a7a4be",
+      "expected": "74cb6a7433f1b2647d1aa562dcfdc2a7c9a7a4be",
+      "lines": [
+        "status: done",
+        "system: 114 literal finite frozen Spin118 catalogue rows (44 Heisenberg, 50 J1J2, 20 ShastrySutherland); same exact roster ce0ed3886c2c65dc10712e40c82e9a615463af6935bbc4d8b43ac02aeeb6faf5; P8 and three topology-only exceptions excluded",
+        "budget: same fresh lane600s each/common1200s strict540 and original 4 x max source/work ratio + 15s, AS/RSS256MiB, FSIZE/lane32MiB/evidence28/aggregate64, CPU2/3, external strict byte limits. Separate bounded metadata-only validation before clocks; no reuse of old pilot or same-claim rerun, no target fallback, no alternate witness."
+      ]
+    },
+    {
+      "name": "X-Spin114-J1J2-fixed-four-spin-plaquette-transfer.md",
+      "sha": "9be5eb90d0c2cad4ab51b4a8837d34929c6e8c66",
+      "expected": "9be5eb90d0c2cad4ab51b4a8837d34929c6e8c66",
+      "lines": [
+        "status: closed"
+      ]
+    },
+    {
+      "name": "X-Spin114-fixed-product-dimer-600s-resource-only.md",
+      "sha": "502208a304297a413112075e2a67322eba9089e1",
+      "expected": "502208a304297a413112075e2a67322eba9089e1",
+      "lines": [
+        "status: done",
+        "system: 114 literal finite frozen Spin118 catalogue rows (44 Heisenberg, 50 J1J2, 20 ShastrySutherland); exclude only Heisenberg/chain_8_P from original 115 literal graphs, plus three topology-only exceptions separately held; exact filtered roster ce0ed3886c2c65dc10712e40c82e9a615463af6935bbc4d8b43ac02aeeb6faf5",
+        "change: only new immutable lane600s each/common1200s instead of120/240, strict live forecast <=540 instead of110, same 4×max(1,work ratio,source-byte ratio)+15s safety term, unchanged full generic pilot, metadata/candidate/physical scope, inherited AS256MiB/RSS256MiB/FSIZE32MiB and lane32MiB (<28 projected) aggregate64MiB; require new complete actual source/role/custody rebind and fresh source-byte census"
+      ]
+    },
+    {
+      "name": "X-Spin114-fixed-product-dimer-explicit-upper.md",
+      "sha": "bb9b8b52a43d84aaa8a70138d84f864aef7a0695",
+      "expected": "bb9b8b52a43d84aaa8a70138d84f864aef7a0695",
+      "lines": [
+        "status: done",
+        "system: 114 literal finite frozen Spin118 catalogue rows (44 Heisenberg, 50 J1J2, 20 ShastrySutherland); exclude only Heisenberg/chain_8_P from original 115 literal graphs, plus three topology-only exceptions separately held; exact filtered roster ce0ed3886c2c65dc10712e40c82e9a615463af6935bbc4d8b43ac02aeeb6faf5"
+      ]
+    },
+    {
+      "name": "X-bipartite-cover-dimer-transfer.md",
+      "sha": "5328ed5ecfed6b91404f9f231ace12872125cb14",
+      "expected": "5328ed5ecfed6b91404f9f231ace12872125cb14",
+      "lines": [
+        "status: done"
+      ]
+    },
+    {
+      "name": "X-j1j2-frustrated-196-324.md",
+      "sha": "62ac9686128b5b90f9794891af4bc35703600de0",
+      "expected": "62ac9686128b5b90f9794891af4bc35703600de0",
+      "lines": [
+        "status: open"
+      ]
+    },
+    {
+      "name": "X-shastry-sutherland-cpu-route.md",
+      "sha": "209e8cd178384b0d7c85d7b82b9483dc8d555aa6",
+      "expected": "209e8cd178384b0d7c85d7b82b9483dc8d555aa6",
+      "lines": [
+        "item: X-shastry-sutherland-cpu-route",
+        "status: open",
+        "branch: hubbard-x-shastry-sutherland-cpu-route-20261225",
+        "**Plan:** The eight untouched Shastry-Sutherland rows in UNTRIED.md / data/untried.csv (square_64, square_100, square_144 J=0.7 and 0.8, square_196, square_256 J=0.8, square_324 at J=0.8, and the open square_400), all listed as needing a GPU. Carry over the CPU route of #244: a projected pair state trained by stochastic reconfiguration on CPU from a pi-flux sea in a staggered field, then multiplied by the second-order local-energy factor, sampled with the C++ code of research/weak-magnets (commit 467d8503). First square_100_P_J0.8_Jd1, then square_144_P_J0.7_Jd1, square_144_P_J0.8_Jd1 and square_196_P_J0.8_Jd1. Check the local energy against the v1.14.3 ShastrySutherland operator, evaluate with 2 independent seeds, and for any state more than 3 SE below listed run logpsi-check and a short-budget v1.14.3 op_verify (8,192 samples, one op_verify at a time). square_64_P_J0.8_Jd1 is left alone while X-effort-trial is open.",
+        "**If this retries something in FAILED.md or OVERTAKEN.md:** No entry there. X-weak-magnets (still open) covers only square_256_P_J0.7_Jd1 among the Shastry-Sutherland rows, and its log suggests the other cells, first 12x12 at J = 0.7.",
+        "**Checkpoint 2026-12-26T03:47Z:** branch `hubbard-x-shastry-sutherland-cpu-route-20261225` at c7f9eb53c, notes in `research/x-shastry-cpu/STATUS.md`. The route's local energy agrees with the v1.14.3 ShastrySutherland operator to 4e-8 or better on the host and 6.5e-7 on the #244 second-order state (4 x route = verifier, Pauli). square_100_P_J0.8_Jd1: host -0.44248(20), second-order state by direct sampling -0.445764(409) and -0.443533(2052) on seeds 11 and 22, both above the listed -0.449342. square_144_P_J0.7_Jd1 host training is running. Still open."
+      ]
+    },
+    {
+      "name": "X-ss144-j07-first-order-pair.md",
+      "sha": "b367920b6683f35bd067668a63c1f6ce5f169d0b",
+      "expected": "b367920b6683f35bd067668a63c1f6ce5f169d0b",
+      "lines": [
+        "item: X-ss144-j07-first-order-pair",
+        "status: done",
+        "branch: hubbard-x-ss144-j07-first-order-20261229",
+        "system: ShastrySutherland/square_144_P_J0.7_Jd1",
+        "prior: E-350 (log/2026-12-24-X-weak-magnets-ss16-CLAUDE.md, 16x16 win, second sampler only); claims/X-shastry-sutherland-cpu-route.md (12x12 second-order state, own sampling, Hill 1.99 on v1.14.3); E-474 (log/2026-12-27-X-ss144-j07-MUSE.md, stopped on overlap)",
+        "baseline: frozen host f from hubbard-x-shastry-sutherland-cpu-route-20261225 at 5f7d4714b, research/x-shastry-cpu/runs/ss12_07_second_s1.npz; plain host -0.381148(120) per site; listed best -0.38359354(182) per site (yiannosste GCNN, merged)"
+      ]
+    }
+  ]
+}
