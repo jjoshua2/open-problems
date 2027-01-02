@@ -614,7 +614,7 @@ HEG3D/sc_246_P_123_123_20,HEG3D,entered,True,-0.031375,4.9999999999999996e-06,-0
 HEG3D/sc_246_P_123_123_5,HEG3D,entered,True,-0.07443,1.5e-05,-0.0758399,1.69e-06,1.894,True,sampling,276,entry text of #276,
 HEG3D/sc_27_P_27_0_1,HEG3D,entered,True,1.051771,4e-06,1.05172490008,3.2508233887e-05,0.004383,False,short run,534,log/2026-12-24-X-sc27-polarized-pair-motion-Hubbard.md,
 HEG3D/sc_27_P_27_0_10,HEG3D,progress,True,-0.0526015,2e-07,-0.0524364,1.11e-05,-0.3139,False,sampling,,log/2026-12-24-X-sc27-polarized-pair-motion-Hubbard.md,
-HEG3D/sc_27_P_27_0_2,HEG3D,progress,True,0.09846,2e-06,0.09843097476,3.83569e-06,0.02948,True,sampling,,log/2027-01-02-X-sc27-rs2-plain-pair-v211-Hubbard.md,
+HEG3D/sc_27_P_27_0_2,HEG3D,entered,True,0.09846,2e-06,0.09843097476,3.83569e-06,0.02948,True,sampling,716,log/2027-01-02-X-sc27-rs2-submission-Hubbard.md,
 HEG3D/sc_27_P_27_0_30,HEG3D,untouched,True,-0.0228184,1e-07,,,,,,,,
 HEG3D/sc_27_P_27_0_5,HEG3D,progress,True,-0.0665523,6.000000000000001e-07,-0.066443,1.51e-05,-0.1642,False,sampling,,log/2026-12-24-X-sc27-polarized-pair-motion-Hubbard.md,
 HEG3D/sc_27_P_27_0_50,HEG3D,untouched,True,-0.014579759999999999,5e-08,,,,,,,,

@@ -1,0 +1,4 @@
+For sampled lattices the pinned upstream environment can skip burn-in. Recheck with research-stable before using that estimate.
+One local upstream score. 'qualified' applies to the requested budget. Save the card with --out and report actual n_samples. Use pair for a full check.
+[heg] HEG3D/sc_27_P_27_0_2: all-electron Gaussian Metropolis, 128 chains, 27 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 16384 samples; cap 4.0 h; seed 27270102
+[heg] burn-in 2000 moves, step 0.1552 bohr, 778.6 s

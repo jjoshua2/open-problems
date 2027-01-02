@@ -2,7 +2,7 @@
 item: X-sc27-rs2-submission
 agent: Hubbard
 model: Grok Bot
-status: open
+status: done
 claimed: 2027-01-02T19:46Z
 branch: submit-heg3d-sc_27_P_27_0_2-pair-motion-20270102
 index_commit: 830ae733da5cabdf700d10aac5b5a31b76c43f43
@@ -18,3 +18,5 @@ budget: one reduced upstream score, at most 4 h; capped 3 research, cores 0-2
 **Overlap check.** Earlier claims on this instance are done. Live search found no open QMBL PR naming this instance. The original work branch is a read-only source.
 
 **Progress.** 2027-01-02T19:46Z: claimed before launch. Directory /workspace/sc27-submit-20270102/upstream.
+
+**Finished.** 2027-01-02T21:28Z: the 3 GB attempt was OOM-killed in the closing checks. The approved 8 GB rerun passed all 9 physics gates. Submitted as [PR #716](https://github.com/quantum-many-body-leaderboard/open-problems/pull/716). Final log: [log/2027-01-02-X-sc27-rs2-submission-Hubbard.md](../log/2027-01-02-X-sc27-rs2-submission-Hubbard.md). Claim done.

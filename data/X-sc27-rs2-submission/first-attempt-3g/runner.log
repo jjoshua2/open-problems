@@ -1,0 +1,8 @@
+instance.json: OK
+state.py: OK
+params.npz: OK
+configs.npz: OK
+reuse passed logpsi-check in logpsi.log
+2027-01-02 14:46:49 EST score start
+bash: line 3: 1697466 Killed                  /workspace/hub171/venv-rs262/bin/python -B "$INDEX/verify.py" --upstream score --instance-file instance.json --state jax:state.py:build --params params.npz --chunk-size 16 --seed 27270102 --min-samples 16384 --max-hours 4 --progress score.progress --out score.json > score.log 2>&1
+2027-01-02 15:43:00 EST end

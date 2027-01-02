@@ -1,0 +1,19 @@
+instance.json: OK
+state.py: OK
+params.npz: OK
+configs.npz: OK
+2027-01-02 14:46:26 EST start
+logpsi exit 0
+  File "<string>", line 1
+    import json,sys; sys.exit(0 if json.load(open(logpsi.json)).get(pass) is True else 1)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: expected 'else' after 'if' expression
+logpsi failed; stopping
+{
+ "n": 64,
+ "max_abs_dlog_abs": 1.3926637620897964e-12,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}

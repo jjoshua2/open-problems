@@ -104,9 +104,9 @@ The leaderboard's own runs verified 60 of our results. "Beat" is the listed valu
 | TFIsing/chain_8_P_0.5 | [#68](https://github.com/quantum-many-body-leaderboard/open-problems/pull/68) | -1.0636352794 | -1.0636352794 | no | 2026-12-26 |  |
 | TFIsing/chain_8_P_2 | [#67](https://github.com/quantum-many-body-leaderboard/open-problems/pull/67) | -2.1272705588 | -2.1272705588 | no | 2026-12-29 |  |
 
-## Evidence behind the 442 open entries
+## Evidence behind the 443 open entries
 
-One pull request can hold several cells: 439 pull requests cover 348 cells.
+One pull request can hold several cells: 440 pull requests cover 349 cells.
 
 | Evidence | Entries |
 |---|---:|
@@ -122,7 +122,7 @@ One pull request can hold several cells: 439 pull requests cover 348 cells.
 | two accelerated runs, failed checks | 1 |
 | reported short warm-up, provisional | 7 |
 | reduced run, warm-up unconfirmed | 3 |
-| two full-budget runs, both passed, with our own fast code for the state | 140 |
+| two full-budget runs, both passed, with our own fast code for the state | 141 |
 | one full verifier run by us | 12 |
 | one full-budget run with our own fast code for the state | 27 |
 | two full verifier runs by us that disagree | 1 |
@@ -226,6 +226,7 @@ HEG energies are in µHa per electron, with rs the last number in the name. Othe
 | sc_14_P_7_7_40 | -17742.5 ± 0.6 | -17830.6 ± 1.0 | [#51](https://github.com/quantum-many-body-leaderboard/open-problems/pull/51) | 78.2 | first sampler twice | [log](log/2026-12-23-Q-04-3d14-rs40-Claude.md); [The separate two-sampler pair](data/Q-04-3d14-rs40/entry-second.json) gives −17830.31 ± 1.03 µHa/e. It reuses one seed from the quoted combination. |
 | sc_19_P_19_0_2 | 96303.0 ± 1.0 | 96239.6 ± 11.6 | [#530](https://github.com/quantum-many-body-leaderboard/open-problems/pull/530) | 5.4 | one short verifier run by us, or our sampling pooled with one | [log](log/2026-12-26-X-refit-sc19-rs2-second2-MUSE.md) |
 | sc_27_P_27_0_1 | 1051771.0 ± 4.0 | 1051724.9 ± 32.5 | [#534](https://github.com/quantum-many-body-leaderboard/open-problems/pull/534) | 1.4 | one short verifier run by us, or our sampling pooled with one | [log](log/2026-12-24-X-sc27-polarized-pair-motion-Hubbard.md) |
+| sc_27_P_27_0_2 | 98460.0 ± 2.0 | 98431.0 ± 3.8 | [#716](https://github.com/quantum-many-body-leaderboard/open-problems/pull/716) | 6.7 | two full-budget runs, both passed, with our own fast code for the state: **98431.0 ± 3.8** | [log](log/2027-01-02-X-sc27-rs2-submission-Hubbard.md); Research 2.11.0 pair. Unmodified v1.14.3 first sampler, reduced 16,384 samples, 0.09840568 ± 0.00001548; full burn-in. Research first sampler tails (Hill 2.92); unmodified warnings: rhat (max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0238). Organizer pending |
 | sc_54_P_27_27_0.5 | 3221226.0 ± 2.0 | 3220280.1 ± 118.5 | [#531](https://github.com/quantum-many-body-leaderboard/open-problems/pull/531) | 8.0 | one short verifier run by us, or our sampling pooled with one | [log](log/2026-12-24-X-sc54-dense-records-Hubbard.md) |
 | sc_54_P_27_27_1 | 529730.0 ± 10.0 | 529507.9 ± 66.3 | [#532](https://github.com/quantum-many-body-leaderboard/open-problems/pull/532) | 3.3 | one short verifier run by us, or our sampling pooled with one | [log](log/2026-12-24-X-sc54-dense-records-Hubbard.md) |
 | fcc_54_P_27_27_2 | 2636.9 ± 27.8 (ours) | 40913.4 ± 212.1 | [#90](https://github.com/quantum-many-body-leaderboard/open-problems/pull/90) | -178.9 | two full runs, sampler variants undocumented | [HF submission](https://github.com/jjoshua2/open-problems/blob/dd1543b109f51644db6d3d117ca4c85d2e228302/submissions/HEG3D/fcc_54_P_27_27_2/2026-12-19_jjoshua2_planewave-hf/README.md) |
@@ -544,7 +545,6 @@ Improved states for cells that already have an entry are in the last column abov
 | HEG3D/sc_7_P_7_0_2 | 110850.0 ± 1.0 | 110834.1 ± 2.6 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-29-X-sc7-rs2-rs5-pair-amplitude-Hubbard.md) |  |
 | HEG3D/sc_7_P_7_0_5 | -66422.5 ± 0.5 | -66429.5 ± 1.7 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-29-X-sc7-rs5-pair-amplitude-Hubbard.md) |  |
 | HEG3D/sc_14_P_7_7_20 | -32455.3 ± 0.2 | -32490.7 ± 11.4 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-24-X-sc14-rs20-100-muse-MUSE.md) |  |
-| HEG3D/sc_27_P_27_0_2 | 98460.0 ± 2.0 | 98431.0 ± 3.8 | our own sampling, or full-budget runs with our own fast code | [log](log/2027-01-02-X-sc27-rs2-plain-pair-v211-Hubbard.md) |  |
 | HEG3D/bcc_64_P_64_0_125 | -6243.1 ± 0.0 | -6259.9 ± 0.0 | our own sampling, or full-budget runs with our own fast code | [log](log/2026-12-30-Q-21-CLAUDE.md) |  |
 | HEG3D/fcc_169_P_169_0_30 | -22452.7 ± 0.6 | -22534.8 ± 0.2 | accelerated evaluation | [log](log/2026-12-30-X-q15-checks-169-CLAUDE.md) |  |
 | HEG3D/fcc_169_P_169_0_40 | -17519.6 ± 0.5 | -17583.4 ± 0.1 | accelerated evaluation | [log](log/2026-12-30-X-q15-checks-169-CLAUDE.md) |  |

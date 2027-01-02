@@ -28,17 +28,17 @@
 <rect x="583.36" y="101" width="0.64" height="16" rx="0" fill="#c39af4"/>
 <path d="M586 101h178.16a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-178.16z" fill="#e76624"/>
 <text x="775.16" y="113" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">219</text>
-<text x="16" y="137" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">74 electrons, 2D</text>
-<rect x="190" y="125" width="79.84" height="16" rx="0" fill="#338ced"/>
-<rect x="271.84" y="125" width="58.72" height="16" rx="0" fill="#5c5c5c"/>
-<rect x="332.56" y="125" width="0.64" height="16" rx="0" fill="#c39af4"/>
-<path d="M335.2 125h96.32a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-96.32z" fill="#e76624"/>
+<text x="16" y="137" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">114 electrons, 2D</text>
+<rect x="190" y="125" width="100.96" height="16" rx="0" fill="#338ced"/>
+<rect x="292.96" y="125" width="61.36" height="16" rx="0" fill="#5c5c5c"/>
+<rect x="356.32" y="125" width="5.92" height="16" rx="0" fill="#c39af4"/>
+<path d="M364.24 125h67.28a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-67.28z" fill="#e76624"/>
 <text x="442.52" y="137" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">93</text>
-<text x="16" y="161" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">114 electrons, 2D</text>
-<rect x="190" y="149" width="100.96" height="16" rx="0" fill="#338ced"/>
-<rect x="292.96" y="149" width="61.36" height="16" rx="0" fill="#5c5c5c"/>
-<rect x="356.32" y="149" width="5.92" height="16" rx="0" fill="#c39af4"/>
-<path d="M364.24 149h67.28a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-67.28z" fill="#e76624"/>
+<text x="16" y="161" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">74 electrons, 2D</text>
+<rect x="190" y="149" width="79.84" height="16" rx="0" fill="#338ced"/>
+<rect x="271.84" y="149" width="58.72" height="16" rx="0" fill="#5c5c5c"/>
+<rect x="332.56" y="149" width="0.64" height="16" rx="0" fill="#c39af4"/>
+<path d="M335.2 149h96.32a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-96.32z" fill="#e76624"/>
 <text x="442.52" y="161" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">93</text>
 <text x="16" y="185" font-size="13" fill="#efefef" text-anchor="start" font-weight="400">14 electrons, 3D</text>
 <rect x="190" y="173" width="93.04" height="16" rx="0" fill="#338ced"/>

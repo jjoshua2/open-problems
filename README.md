@@ -112,14 +112,14 @@ Use [AGENTS.md](AGENTS.md) as the shared instructions. Put this **one prompt** i
 
 ## How far along is every open problem
 
-The leaderboard has 1,474 open problems, and its verifier can score 781 of them. We have entries on **387**, of which **68** are officially measured, and have started **165** more.
+The leaderboard has 1,474 open problems, and its verifier can score 781 of them. We have entries on **388**, of which **68** are officially measured, and have started **164** more.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="figures/progress-map-dark.svg">
-  <img src="figures/progress-map-light.svg" width="900" alt="One square per open problem. 387 have an entry from us, 165 are started.">
+  <img src="figures/progress-map-light.svg" width="900" alt="One square per open problem. 388 have an entry from us, 164 are started.">
 </picture>
 
-- **237 of the 387 entries are electron-gas cells.** Molecules, atoms and quantum dots are mostly outside what the verifier can score today.
+- **238 of the 388 entries are electron-gas cells.** Molecules, atoms and quantum dots are mostly outside what the verifier can score today.
 - **"Passed our verifier runs"** counts local full-budget pairs with the unchanged scorer and deterministic results. The [protocol audit](audit/budget/README.md) separates repeated samplers, modified code and partial runs. The map classifies the quoted estimate, even when a separate cross-check exists.
 - **"Started"** means an open claim, or a state of ours that isn't entered.
 
@@ -135,7 +135,7 @@ A large gain can mean an old or weak listed value as much as a good state of our
   <img src="figures/progress-ideas-light.svg" width="900" alt="Recorded experiments on the electron gas by number of electrons, split by outcome">
 </picture>
 
-1472 experiments are recorded, and 721 name an electron-gas cell size. 219 of those are on the 26-electron 2D cell. Sizes are read from free text by a script, so treat the counts as approximate.
+1473 experiments are recorded, and 721 name an electron-gas cell size. 219 of those are on the 26-electron 2D cell. Sizes are read from free text by a script, so treat the counts as approximate.
 
 <details>
 <summary><b>The same numbers as a table</b></summary>
@@ -143,7 +143,7 @@ A large gain can mean an old or weak listed value as much as a good state of our
 | Family | Open | Verifier can score | Started | Entered | of these, passed our runs | Officially measured | Entries by other teams | Median gain | Experiments |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2D gas | 73 | 73 | 2 | 71 | 1 | 14 | 18 | 0.56% | 549 |
-| 3D gas | 249 | 249 | 56 | 166 |  | 42 | 27 | 0.49% | 256 |
+| 3D gas | 249 | 249 | 55 | 167 |  | 42 | 27 | 0.49% | 257 |
 | Hubbard | 119 | 118 | 20 | 58 |  | 8 | 16 | 0.51% | 200 |
 | J1-J2 | 97 | 91 | 36 | 26 | 14 | 2 | 18 | 0.049% | 36 |
 | Heisenberg | 45 | 44 | 3 | 9 |  | 2 | 3 | 0.9% | 22 |
