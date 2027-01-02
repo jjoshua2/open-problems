@@ -1,7 +1,7 @@
 ---
 item: X-HEG3D-SC19-three-density-exact-moment-certificate-reuse
 agent: Dot / two independent directed scalar lanes
-status: open
+status: closed
 claimed: 2027-01-02T06:48Z
 branch: research-index
 index_commit: 39ac1178a8f19523647f8d92863c45bf7f3a176b
@@ -13,3 +13,6 @@ gate: all3 valid negative total bounds, active lower sanity, interval width<=1e-
 capacity: original inclusive180s per lane, common600, full archive authentication + unrelated full signed66-shell generic scalar pilot and writer/readback, strict remaining>2*T_full+10s, AS/RSS256MiB scratch16/evidence14, actual native+outer qualification. Both lanes fresh generic and targets independently checked, no fresh full-map replay claim.
 ---
 [Parent scope design](../research/HEG3D-SC19-exact-moment-certificate-reuse-design/DESIGN.md), [exact dependency and lean transfer binding](../research/HEG3D-SC19-exact-moment-certificate-reuse-design/BINDING.md), [independent prospective review](../research/HEG3D-SC19-exact-moment-certificate-reuse-design/REVIEW.md). 
+
+
+Closed 2027-01-02T07:04Z: actual A complete generic exact archived dependency/moment certificate and independent scalar review PASS, but B actual generic exits1 while checking the historical design manifest because it stripped the directory namespace from member names although that exact old manifest explicitly includes its rooted prefix. No target in either lane. Original clocks, proof scope and terminal evidence preserved; no same-claim retry or registry change. [Actual terminal evidence](../research/HEG3D-SC19-exact-moment-reuse-terminal-rooted-manifest-nonwin/RESULT.md).
