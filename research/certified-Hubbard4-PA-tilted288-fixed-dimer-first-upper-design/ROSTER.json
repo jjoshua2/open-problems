@@ -1,0 +1,178 @@
+{
+  "rows": [
+    {
+      "N": 256,
+      "Nf": 107,
+      "U": "8",
+      "V1": "0",
+      "V2": "0",
+      "active_lower": "-175619/200000",
+      "boundary": "PA",
+      "factor": 256,
+      "id": "Hubbard/square_256_PA_107_8_t12",
+      "lower_proof": "HUB-PA256-T12-CHORD",
+      "params_keys": [
+        "Nf",
+        "U",
+        "t1",
+        "t2"
+      ],
+      "raw_lower": "-702476/3125",
+      "shape": {
+        "Lx": 16,
+        "Ly": 16,
+        "axes": "PA",
+        "kind": "rect"
+      },
+      "source_bytes": 19244,
+      "source_git": "07bb48778178f2e98e6655c3d8d95fc8163dd750",
+      "source_keys": [
+        "boundary",
+        "corrections",
+        "coverage",
+        "instance_id",
+        "lattice",
+        "model",
+        "n_sites",
+        "params",
+        "rows"
+      ],
+      "source_sha": "7d50f8d4b453afb5dbbb528109185b60abcae1abbd4fd0ad92df4acb356ee424",
+      "t1": "1",
+      "t2": "-1/4"
+    },
+    {
+      "N": 288,
+      "Nf": 120,
+      "U": "2",
+      "V1": "0",
+      "V2": "0",
+      "active_lower": "-175397/125000",
+      "boundary": "P",
+      "factor": 288,
+      "id": "Hubbard/square_288_P_120_2",
+      "lower_proof": "FSOS-W `mid_U4_n0875` + `free`",
+      "params_keys": [
+        "Nf",
+        "U"
+      ],
+      "raw_lower": "-6314292/15625",
+      "shape": {
+        "T1": [
+          12,
+          12
+        ],
+        "T2": [
+          -12,
+          12
+        ],
+        "axes": "PP",
+        "kind": "tilted"
+      },
+      "source_bytes": 3448,
+      "source_git": "16994cbec79cf1bfba0bdd7cb875a8ac5f14aae9",
+      "source_keys": [
+        "boundary",
+        "coverage",
+        "instance_id",
+        "lattice",
+        "model",
+        "n_sites",
+        "params",
+        "rows"
+      ],
+      "source_sha": "ca898da92907b24dc5bd66572bc9ab6ab04950a37fe3332869bbf877ab3d4739",
+      "t1": "1",
+      "t2": "0"
+    },
+    {
+      "N": 288,
+      "Nf": 120,
+      "U": "4",
+      "V1": "0",
+      "V2": "0",
+      "active_lower": "-1205559/1000000",
+      "boundary": "P",
+      "factor": 288,
+      "id": "Hubbard/square_288_P_120_4",
+      "lower_proof": "FSOS-W `mid_U4_n0875`",
+      "params_keys": [
+        "Nf",
+        "U"
+      ],
+      "raw_lower": "-10850031/31250",
+      "shape": {
+        "T1": [
+          12,
+          12
+        ],
+        "T2": [
+          -12,
+          12
+        ],
+        "axes": "PP",
+        "kind": "tilted"
+      },
+      "source_bytes": 3447,
+      "source_git": "b45d9fe4a0b147e0b43e401d409ba8bb5bf6c0cf",
+      "source_keys": [
+        "boundary",
+        "coverage",
+        "instance_id",
+        "lattice",
+        "model",
+        "n_sites",
+        "params",
+        "rows"
+      ],
+      "source_sha": "a6c949a49c95ce43543acbd5aa84e566292e677a7dddd23a4ba15c9bb028d1a4",
+      "t1": "1",
+      "t2": "0"
+    },
+    {
+      "N": 288,
+      "Nf": 120,
+      "U": "6",
+      "V1": "0",
+      "V2": "0",
+      "active_lower": "-1071563/1000000",
+      "boundary": "P",
+      "factor": 288,
+      "id": "Hubbard/square_288_P_120_6",
+      "lower_proof": "FSOS-W `mid_U4_n0875` + `mid_U8_n0875`",
+      "params_keys": [
+        "Nf",
+        "U"
+      ],
+      "raw_lower": "-9644067/31250",
+      "shape": {
+        "T1": [
+          12,
+          12
+        ],
+        "T2": [
+          -12,
+          12
+        ],
+        "axes": "PP",
+        "kind": "tilted"
+      },
+      "source_bytes": 3448,
+      "source_git": "1ff780ef0e21120d939ab6331a1fa1b0f5b15a92",
+      "source_keys": [
+        "boundary",
+        "coverage",
+        "instance_id",
+        "lattice",
+        "model",
+        "n_sites",
+        "params",
+        "rows"
+      ],
+      "source_sha": "32412b4dc28766696927c2bc481f2d36fdf104f23c855ca8e07dc2e5a76dfaac",
+      "t1": "1",
+      "t2": "0"
+    }
+  ],
+  "status": "SOURCE-ONLY"
+}
