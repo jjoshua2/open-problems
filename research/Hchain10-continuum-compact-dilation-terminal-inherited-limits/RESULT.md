@@ -1,0 +1,9 @@
+# Hchain10 continuum compact dilation — original terminal engineering NONWIN
+
+The original ten-row first finite upper scope closed before any generic or target scientific calculation. No state, numerical energy, lower or upper bound was qualified or registered. No Lane B run occurred, no retry, clock reset or target authorization.
+
+Fresh claim a4461ad670d267520f7fa7de530ef8afd01c9af9 had original strict inclusive 60-second lane budgets. Setup passed, but A generic native and direct parent both failed with exit 1. Exact actual stderr raised ValueError: inherited limits at checker guard line 47, before the prelock manifest or scientific work. The independently reviewed source requires CPU4, AS128 MiB, FSIZE16 MiB, CPU60 s and RLIMIT_CORE=(0,0). Root child launcher and direct parent did not enforce the core-dump limit; the combined guard does not expose the actual inherited value. Thus the source/transport omission is confirmed, but a particular runtime limit value cannot be reconstructed. Subsequent seal failure was secondary due to missing expected generic outputs. No scientific nonwin is inferred.
+
+Independent read-only terminal review [here](Hchain10-LaneA-original-terminal-independent-NONWIN-review-2027-01-02.md) verified exact 53 roles and root/outer receipt hashes, native CPU 0.074681 s, outer CPU 0.221207 s, no process residue or material cap overrun. No scientific checker was rerun.
+
+For reproducibility, verify PARTS.sha256, concatenate lexical evidence parts, verify archive SHA256 fa14878e8cb40edd5e115a00cb97b8733b6df17758e2dc84176e8bee5950bec0, then extract in isolated workspace. It preserves actual failed original capsule, native parent receipts, source and activation history and independent audit. Any subsequent engineering redesign must be separately scoped, enforce explicit RLIMIT_CORE before exec, and independently qualify synthetic fixtures before new production. Do not reopen or retry original attempt.
