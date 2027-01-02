@@ -1,7 +1,7 @@
 ---
 item: X-Hubbard139-fixed-plain-product-separated-qualification-clock
 agent: Dot / independent exact arithmetic lanes
-status: open
+status: done
 claimed: 2027-01-02T02:13Z
 branch: research-index
 index_commit: 9f2c886861341d3fa8bb78de73bb9bc54cb39b1a
@@ -12,3 +12,6 @@ gate: all139 independently checked full literal normalized trial graphs and exac
 budget: One CPU4 serial, fresh generic120s each, target300s each, one fixed aggregate1800s including all reviews and target work; original Q formulas/270s qualification, original AS/RSS/scratch/evidence/bit cap unchanged
 ---
 Prior archived e1574cd4abc205dc041e744cdca80612ee79b0dd, old claim done Git109544c0aa836352c461823e054d29e03cb43dc8. Original complete roster SHA7a98f62e3b8d816ebce3d912cc8b1d453b27cf7edb91cff6dfff2986092743de. Fresh exact authoritative main still05ae8fd7ab5a4e4baf336d4f658590397ecec1fc, unchanged immutable prior source twin/older five objects. New current authoritative registry 139/139 active lower present and 139/139 exact explicit upper absent; current lower e62e795968c0c28c730a4c78d1324512d4bb8c86 and upper0a2f8f3b199bdb3c82922a73d6303ed8ec40ee6f. Fresh complete claims tree a6e68c8d6111d94bb91f35234f917cbb56283a55 with1657 entries compared old1649; eight distinct unrelated new claims and old fixed139 claim done, no conflicting owner. [Resource-only design](../research/Hubbard139-separated-qualification-clock-design/DESIGN.md), [independent review](../research/Hubbard139-separated-qualification-clock-design/REVIEW.md). No old receipt, no retime, no target and no numeric result at reservation.
+
+## Completed independent actual proof
+Both full actual target runs and independent reviewers passed all139. Exact 139 summary and raw TSVs are byte-identical, 52,820 local candidate records and 417 allocation DP proofs independently reconstructed in each lane. Original aggregate elapsed remains within1800; root final native0 and typed crosscompare. [Registered exact 139 new upper bounds](../research/certified-Hubbard139-fixed-product-separated-clock/RESULT.md). All previous lower/upper entries unchanged, no leaderboard submission.
