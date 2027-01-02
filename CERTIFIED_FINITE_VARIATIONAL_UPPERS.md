@@ -4783,3 +4783,12 @@ Fixed normalized dimer/triplet-pair singlet product candidates, all literal sign
 | J1J2/triangular_108_P_0.125 | -79/192 | -711/4 | Fixed exact six-state singlet product bank | -5283699/10000000 | [Proof](research/certified-J1J2-six-mixed-geometry-fixed-singlet-first-upper/RESULT.md) |
 | J1J2/triangular_144_P_0.125 | -55/128 | -495/2 | Fixed exact six-state singlet product bank | -5283699/10000000 | [Proof](research/certified-J1J2-six-mixed-geometry-fixed-singlet-first-upper/RESULT.md) |
 | J1J2/triangular_64_P_0.125 | -55/128 | -110 | Fixed exact six-state singlet product bank | -5283699/10000000 | [Proof](research/certified-J1J2-six-mixed-geometry-fixed-singlet-first-upper/RESULT.md) |
+
+## January 2 2027 — final two historical continuum QDot2D calibration upper bounds
+
+Existing independent certified relative radial trial and analytic exact positive eigenstate, exact normalized center-of-mass solution, full literal N2 1+1 QDot2D no auxiliary perturbation. Two separate archival/source audits, no fresh solver or numerical work; completes all82. [Proof](research/historical-QDot2D-two-calibration-upper-reconciliation-20270102/RESULT.md).
+
+| Instance | Physical upper (Ha*) | Storage total upper (Ha*) | Method | Physical lower (Ha*) | Evidence |
+|---|---:|---:|---|---:|---|
+| QDot2D/harmonic_2_O_1_1_w0.5 | 829886074997151/500000000000000 | 829886074997151/500000000000000 | Historical exact degree12 outward normalized relative radial Rayleigh upper + exact COM | 1659772149994297/1000000000000000 | [Proof](research/historical-QDot2D-two-calibration-upper-reconciliation-20270102/RESULT.md) |
+| QDot2D/harmonic_2_O_1_1_w1 | 3 | 3 | Historical exact analytic normalized positive relative eigenstate + exact COM | 3 | [Proof](research/historical-QDot2D-two-calibration-upper-reconciliation-20270102/RESULT.md) |

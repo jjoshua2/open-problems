@@ -1,0 +1,38 @@
+[
+  {
+    "instance": "QDot2D/harmonic_2_O_1_1_w0.5",
+    "source_git": "e6230402955a609cb19550636f356a923b7fabc0",
+    "source_sha256": "b75d357a9e85bb4bd254e12826f4514d1977a72ac1b8f81e7c438c176b1ab6ce",
+    "source_bytes": 46174,
+    "old_source_git": "e6230402955a609cb19550636f356a923b7fabc0",
+    "old_source_sha256": "b75d357a9e85bb4bd254e12826f4514d1977a72ac1b8f81e7c438c176b1ab6ce",
+    "omega": "1/2",
+    "N_up": 1,
+    "N_dn": 1,
+    "active_lower": "1659772149994297/1000000000000000",
+    "raw_lower": "1659772149994297/1000000000000000",
+    "upper_physical": "829886074997151/500000000000000",
+    "upper_total": "829886074997151/500000000000000",
+    "factor": 1,
+    "proof": "research/certified-qdot2d-two-electron-reference-calibrations/README.md",
+    "proof_kind": "degree12 outward normalized relative radial Rayleigh upper + exact COM"
+  },
+  {
+    "instance": "QDot2D/harmonic_2_O_1_1_w1",
+    "source_git": "6ad033ddf2847e528e806f8d5d89f62dff9de09f",
+    "source_sha256": "0afa47ec3e796613ac922422ec946a8f35f6feef3dd5ee174e899773736e90ab",
+    "source_bytes": 66660,
+    "old_source_git": "6ad033ddf2847e528e806f8d5d89f62dff9de09f",
+    "old_source_sha256": "0afa47ec3e796613ac922422ec946a8f35f6feef3dd5ee174e899773736e90ab",
+    "omega": "1",
+    "N_up": 1,
+    "N_dn": 1,
+    "active_lower": "3",
+    "raw_lower": "3",
+    "upper_physical": "3",
+    "upper_total": "3",
+    "factor": 1,
+    "proof": "research/certified-qdot2d-two-electron-reference-calibrations/README.md",
+    "proof_kind": "analytic normalized positive relative eigenstate + exact COM"
+  }
+]
