@@ -89,3 +89,6 @@ Actual generic full-dimension BigInt control: n=2, s=25, d=2500, (X+Y)²−(X²+
 
 
 **January 2 Q05 follow-up: [exact six neutral all-electron threshold upper transfers PASS](../OAI-Q05-six-neutral-atom-ion-threshold-transfer/RESULT.md).** Classical compatible ion-plus-far-electron variational argument, motivated by family263 review but not a numerical consequence of the new theorem; six exact improvements 10.77–19.12 Ha, no new operator calculation or finite-basis transfer. The earlier direct finite numerical use of unknown ionization constants remains HOLD. Both independent actual source/archive endpoint proofs and exact comparison agree. Reuse for any literal matched full continuum fixed-spin population threshold (not finite basis/ECP; no strict binding claim).
+
+
+**January 2 Q04 fixed ethene lift [valid scientific NONWIN](../OAI-Q04-family262-ethene-fixed-lift-lower/RESULT.md).** Both full independent raw cubature proofs completed and all material gates failed. Lower ~−838.89 Ha vs existing −291.3862 Ha; exact archived integral lower bounds even establish optimistic fixed formula ≤−442.496069 Ha. No finer/exact cubature rescue for this fixed η2 dropped-electron-repulsion formula; avoid repeating. Primary theorem not disproved; distinct interaction-retaining or alternate inequality work may be screened, not retune original claim.
