@@ -1,0 +1,20 @@
+---
+item: X-Star24-six-spin-paired-bridge-topology-depth
+agent: Dot / two independent exact proof checkers
+model: exact finite spin-1/2 Heisenberg at isotropic J>0
+status: open
+claimed: 2027-01-02T16:38:46Z
+branch: research-index
+index_commit: 0bc76821682b0e0bf65d810d23b1d5217b1d00ea
+system: Heisenberg/star-2x2_24_P only; topology-only 24-spin torus
+method: six-spin local PSD cover, fixed four-spin paired-bridge product trial, weighted Schmidt-covariance finite Gibbs-depth witness
+prior: published Star24 topology projection and bridge-singlet interval f2d912d88f109c9c12727753e1f99cc4a5f6ba51; exact WeightedAF16 theorem 49f50a2a57a6b62889e131a1291bc7d56b71ebd5. Prior claim closed, no old runtime authority.
+baseline: literal official live and immutable source Git6b4357a71dc83def8af8fb42a8bf2f12b17b6966 SHAaa4a7acd9b5c4d85631594c6ade4b1a7bcc2573dcf7f6682e83dbebb3309810b; prior lower −55519/100000 J/site, upper −3/8; raw Pauli total factor96. Current lower Git e8f8566293a7b74728568867b4732eda69a91fd4 and upper Git a06a8b88053383503966f9c2dd5d1d34dc202ded; exact owner census and source twins rechecked at this head.
+change: exact full six-spin local sector Sylvester floor rather than weaker projector inequality; pair at least four bridge dimers in the contracted loop-free cubic multigraph, replace each incident-edge pair by fixed normalized four-spin polynomial trial v=(2I−K4)p; prove class and Gibbs exclusion using the same topology.
+gate: fixed 10^7 K+122111026 I strictly positive in all seven popcount sectors; neighboring shift 122111025 must fail positive pivot. New lower −122111026/(24·10^7) J/site; exact two four-spin Rayleigh cases at fixed polynomial and zero crossing means, safe upper −3/8−5/268 J/site. Both strictly improve prior bounds; exact matching class floor −3/8 proves mixed-state ground entanglement depth≥3 and ordinary full-Hilbert-space Gibbs same depth at kBT/J≤25/938. No stronger connected six-pair claim or coordinate reconstruction.
+budget: two independent single native proof-only invocations, each original inclusive ≤60s, one CPU, AS/RSS128MiB, scratch/FSIZE16MiB, evidence14MiB, free32MiB, CORE0; measured unrelated pilot and exact remaining-time gate. No optimization, full 24-spin matrix, altered threshold, retry, or stochastic leaderboard result.
+---
+
+Exact topology only: complete triangle and half-weight incident bridges sum the Hamiltonian. K=8H_local/J, triangle Pauli-swap weight2, bridge1. Sector dimensions 1,6,15,20,15,6,1. Four-spin cases bridge edges (0,1),(2,3), triangle edge (0,2), optional extra triangle (1,3). p exact signed bridge singlets, v=(2I−K4)p, K4=4H_block/J; independent full vectors/norms/Rayleigh and spin-flip/popcount/zero means required. Cubic multigraph forest parity pairing at least M/3, no connectivity assumption. Weighted adjacency A/2≥−I from triangle and matching contribution; w=1. Pure/mixed two-producible floor attained by bridge product; strict witness from new U. Finite Gibbs variational inequality and entropy/site ≤k_B ln2<.7k_B, not a critical temperature, phase, or thermodynamic claim. T=0 ground-support separately. 
+
+Independent prospective source/math/scope review SHAe9091b31de2dfb33ef0aefe441fd409feefd33bac0cd3072bd9c6e0bc8b86c37. Current audited claims tree 193244cc8f2624d0eec3d1c362c20a75af4fbf6a complete 1733 nontruncated, sole delta since prior reviewed c479da740373292895b2bf24e28b18422facfd61 is closed disjoint eCEPP claim Git953af5cfca8b4e2f5ca4eaa2fe340f054dc50956. No owner additions/removals, Star prior closed Git1f0aa2cffc30d9cb8aba967270c2033c639852ef unchanged. Current lower Git e8f8566293a7b74728568867b4732eda69a91fd4 and upper a06a8b88053383503966f9c2dd5d1d34dc202ded; both exact Star rows unchanged. Physical state registers 9e629d16c1bc262f2d64bacedff3ce5b1563408d/f6e282951869e55ca27d3af96e9808c076f466db unchanged, no Star result. Exact prior source binding SHA dc0458f2c9b44c9b49fa79c2bde6fbd7d8f165c767e89182cd5934c120c22fad. Root replaces only <ROOT-ACTUAL-UTC> with actual UTC reservation timestamp and CAS validates exact head; not yet reserved.
