@@ -1,0 +1,162 @@
+[
+  {
+    "id": "Hchain/chain_50_O_R2_none",
+    "git": "0b33a843d643b1e7a1ed4640806ededb7f2a257d",
+    "sha": "6d751f0b22a1564c45f70cdbbcd551407ba8ecf4aa5650dc934df08f861f2b63",
+    "bytes": 9455,
+    "params": {
+      "N_up": 25,
+      "N_dn": 25,
+      "R": 2,
+      "basis": "none"
+    },
+    "n_sites": 50,
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O"
+  },
+  {
+    "id": "Hchain/chain_50_O_R2_ccpvqz",
+    "git": "55f82b6a04f870981b334e78e27b0a3df054c26b",
+    "sha": "c04bfbbea0fa71b55bc292b88b4a19dcb1f990f2889ee0c7fd6cb75530812a93",
+    "bytes": 23684,
+    "params": {
+      "N_up": 25,
+      "N_dn": 25,
+      "R": 2,
+      "basis": "cc-pVQZ"
+    },
+    "n_sites": 50,
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O"
+  },
+  {
+    "id": "Hchain/chain_50_O_R2.4_none",
+    "git": "2e4db35048da45809632e97397a2583f9b47d7d1",
+    "sha": "9d156686016591513a67dd88925446e139a73b2a8d923ccb2ffbedee761295fb",
+    "bytes": 9463,
+    "params": {
+      "N_up": 25,
+      "N_dn": 25,
+      "R": 2.4,
+      "basis": "none"
+    },
+    "n_sites": 50,
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O"
+  },
+  {
+    "id": "Hchain/chain_50_O_R2.4_ccpvdz",
+    "git": "0acfe5b97b627263ed65cef435626b57e4ce3b88",
+    "sha": "3e86de55fc15740e516a2a518687611ab5240a47820d5a75a182206a0deaf905",
+    "bytes": 43182,
+    "params": {
+      "N_up": 25,
+      "N_dn": 25,
+      "R": 2.4,
+      "basis": "cc-pVDZ"
+    },
+    "n_sites": 50,
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O"
+  },
+  {
+    "id": "Hchain/chain_50_O_R2.8_none",
+    "git": "0f0bc31fde26471892c2834158cca7132bcef32f",
+    "sha": "7957c3eb34b33a3d03cfd7fc681329c8287ef904e6da3092a441fc64e5ac6bcd",
+    "bytes": 9461,
+    "params": {
+      "N_up": 25,
+      "N_dn": 25,
+      "R": 2.8,
+      "basis": "none"
+    },
+    "n_sites": 50,
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O"
+  },
+  {
+    "id": "Hchain/chain_50_O_R2.8_ccpvdz",
+    "git": "6c28d5d155a26046349b6a066988d3b442d85534",
+    "sha": "2f8b524a99ed32075fdcb73e5b75467062e9cc3c8a6e01aaa698740399c0a96a",
+    "bytes": 31869,
+    "params": {
+      "N_up": 25,
+      "N_dn": 25,
+      "R": 2.8,
+      "basis": "cc-pVDZ"
+    },
+    "n_sites": 50,
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O"
+  },
+  {
+    "id": "Hchain/chain_50_O_R3.2_none",
+    "git": "446f40c9b69704f09bc33bc3c4917a8a6897c6ec",
+    "sha": "06b83cf304da289ef6eed695ff5dbf9f076f71103b374c7998c96a473e54f2e8",
+    "bytes": 9458,
+    "params": {
+      "N_up": 25,
+      "N_dn": 25,
+      "R": 3.2,
+      "basis": "none"
+    },
+    "n_sites": 50,
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O"
+  },
+  {
+    "id": "Hchain/chain_50_O_R3.2_ccpvdz",
+    "git": "fc1405079c174833ca4ce6a2edc4bc956be3f5c6",
+    "sha": "48b51b4380db3fb8130d80a3f30e0b4fa258f0db9902684ec5e9615eecc6dd5c",
+    "bytes": 35796,
+    "params": {
+      "N_up": 25,
+      "N_dn": 25,
+      "R": 3.2,
+      "basis": "cc-pVDZ"
+    },
+    "n_sites": 50,
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O"
+  },
+  {
+    "id": "Hchain/chain_50_O_R3.6_none",
+    "git": "939f0973fa71f49d187e26549188f71f32ef82b3",
+    "sha": "763c92f340bceaa07e659b0e143aef91c53bca081476da48d1ad0074752dc8bb",
+    "bytes": 9461,
+    "params": {
+      "N_up": 25,
+      "N_dn": 25,
+      "R": 3.6,
+      "basis": "none"
+    },
+    "n_sites": 50,
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O"
+  },
+  {
+    "id": "Hchain/chain_50_O_R3.6_ccpvtz",
+    "git": "03010cffe393288442eec9127c69655084662f1c",
+    "sha": "8050a848fc0a130c7451ea5e9244d5e7979e225f7ea94ee537352f5f6a633034",
+    "bytes": 19031,
+    "params": {
+      "N_up": 25,
+      "N_dn": 25,
+      "R": 3.6,
+      "basis": "cc-pVTZ"
+    },
+    "n_sites": 50,
+    "model": "Hchain",
+    "lattice": "chain",
+    "boundary": "O"
+  }
+]
