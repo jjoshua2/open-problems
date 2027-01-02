@@ -1,0 +1,298 @@
+[
+  {
+    "id": "Solid/H-bcc-3x3x3_54_P_rs1.31_none",
+    "source_git": "72e2bb992dab48c6ce417acf2a17e167cd9b8193",
+    "source_sha256": "0f29f5d6b07c8f83106f581cbf9ed0bc2ffc6edbde40b95c61ce5c30343054ac",
+    "source_bytes": 37313,
+    "model": "Solid",
+    "lattice": "bcc",
+    "n_sites": 54,
+    "n_electrons": 54,
+    "boundary": "P",
+    "formula": "H",
+    "structure": "bcc",
+    "supercell": "3x3x3",
+    "rs": "1.31",
+    "N_up": 27,
+    "N_dn": 27,
+    "basis": "none",
+    "twist": "Gamma",
+    "cell": [
+      [
+        "7.981761598847219",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "7.981761598847219",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "7.981761598847219"
+      ]
+    ],
+    "geometry_source": "3x3x3 conventional cubic cells of bcc hydrogen in a cube of side L = (4πN/3)^(1/3) rs = 7.981761599 bohr (RULES.md 13.1); the source gives the structure, N and rs"
+  },
+  {
+    "id": "Solid/H-bcc-3x3x3_54_P_rs1.4_none",
+    "source_git": "11c1dc180ed9f99ff16610f91456551e505aa51b",
+    "source_sha256": "8c2682ee229c537e91d0b8a1d6d4efd7638b663890776cb935ee477b740fd17b",
+    "source_bytes": 10673,
+    "model": "Solid",
+    "lattice": "bcc",
+    "n_sites": 54,
+    "n_electrons": 54,
+    "boundary": "P",
+    "formula": "H",
+    "structure": "bcc",
+    "supercell": "3x3x3",
+    "rs": "1.4",
+    "N_up": 27,
+    "N_dn": 27,
+    "basis": "none",
+    "twist": "Gamma",
+    "cell": [
+      [
+        "8.530126899531377",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "8.530126899531377",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "8.530126899531377"
+      ]
+    ],
+    "geometry_source": "3x3x3 conventional cubic cells of bcc hydrogen in a cube of side L = (4πN/3)^(1/3) rs = 8.5301269 bohr (RULES.md 13.1); the source gives the structure, N and rs"
+  },
+  {
+    "id": "Solid/H-bcc-3x3x3_54_P_rs1_none",
+    "source_git": "c2ae4dff751020d86b36cf97d393f1212b00c91b",
+    "source_sha256": "334593fd5bb3b880403b53b6cee15b6d5d22ea7f94fce99e92010229d2072819",
+    "source_bytes": 10667,
+    "model": "Solid",
+    "lattice": "bcc",
+    "n_sites": 54,
+    "n_electrons": 54,
+    "boundary": "P",
+    "formula": "H",
+    "structure": "bcc",
+    "supercell": "3x3x3",
+    "rs": "1",
+    "N_up": 27,
+    "N_dn": 27,
+    "basis": "none",
+    "twist": "Gamma",
+    "cell": [
+      [
+        "6.092947785379556",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "6.092947785379556",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "6.092947785379556"
+      ]
+    ],
+    "geometry_source": "3x3x3 conventional cubic cells of bcc hydrogen in a cube of side L = (4πN/3)^(1/3) rs = 6.092947785 bohr (RULES.md 13.1); the source gives the structure, N and rs"
+  },
+  {
+    "id": "Solid/H-bcc-4x4x4_128_P_rs1.31_none",
+    "source_git": "f35f724c40b954b869083fd3a81ac3e6a7a2f5e8",
+    "source_sha256": "a77f7e1dc8b85d592cffbc80a6b7f739cacfbc73c1744cc0481f077cbca567a7",
+    "source_bytes": 47941,
+    "model": "Solid",
+    "lattice": "bcc",
+    "n_sites": 128,
+    "n_electrons": 128,
+    "boundary": "P",
+    "formula": "H",
+    "structure": "bcc",
+    "supercell": "4x4x4",
+    "rs": "1.31",
+    "N_up": 64,
+    "N_dn": 64,
+    "basis": "none",
+    "twist": "Gamma",
+    "cell": [
+      [
+        "10.642348798462958",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "10.642348798462958",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "10.642348798462958"
+      ]
+    ],
+    "geometry_source": "4x4x4 conventional cubic cells of bcc hydrogen in a cube of side L = (4πN/3)^(1/3) rs = 10.6423488 bohr (RULES.md 13.1); the source gives the structure, N and rs"
+  },
+  {
+    "id": "Solid/H-diamond-2x2x2_64_P_rs1.4_none",
+    "source_git": "aad9d782b9f6a4723e1b62e82d987289ff72e5c7",
+    "source_sha256": "c77a2a082bea1860a5d777b4d90ac8531536fc6e23be8767aa5a2b93b3202edf",
+    "source_bytes": 12201,
+    "model": "Solid",
+    "lattice": "diamond",
+    "n_sites": 64,
+    "n_electrons": 64,
+    "boundary": "P",
+    "formula": "H",
+    "structure": "diamond",
+    "supercell": "2x2x2",
+    "rs": "1.4",
+    "N_up": 32,
+    "N_dn": 32,
+    "basis": "none",
+    "twist": "Gamma",
+    "cell": [
+      [
+        "9.02715494249223",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "9.02715494249223",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "9.02715494249223"
+      ]
+    ],
+    "geometry_source": "2x2x2 conventional cubic cells of diamond hydrogen in a cube of side L = (4πN/3)^(1/3) rs = 9.027154942 bohr (RULES.md 13.1); the source gives the structure, N and rs"
+  },
+  {
+    "id": "Solid/H-diamond-2x2x2_64_P_rs1_none",
+    "source_git": "75acda5d72555142f33b85b85b188f99c19bc787",
+    "source_sha256": "d661c84c45b0cb0470384d1248ca2a90b75bc60992647806d17f574ae0b399f0",
+    "source_bytes": 12220,
+    "model": "Solid",
+    "lattice": "diamond",
+    "n_sites": 64,
+    "n_electrons": 64,
+    "boundary": "P",
+    "formula": "H",
+    "structure": "diamond",
+    "supercell": "2x2x2",
+    "rs": "1",
+    "N_up": 32,
+    "N_dn": 32,
+    "basis": "none",
+    "twist": "Gamma",
+    "cell": [
+      [
+        "6.447967816065878",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "6.447967816065878",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "6.447967816065878"
+      ]
+    ],
+    "geometry_source": "2x2x2 conventional cubic cells of diamond hydrogen in a cube of side L = (4πN/3)^(1/3) rs = 6.447967816 bohr (RULES.md 13.1); the source gives the structure, N and rs"
+  },
+  {
+    "id": "Solid/H-fcc-2x2x2_32_P_rs1.4_none",
+    "source_git": "903adcc5cbb740f3dbe7c919431f50f472f87d01",
+    "source_sha256": "1b32ce64176e1d833899547117f1677d5ef3a25f37ec082f39d8e80f83142dd6",
+    "source_bytes": 7485,
+    "model": "Solid",
+    "lattice": "fcc",
+    "n_sites": 32,
+    "n_electrons": 32,
+    "boundary": "P",
+    "formula": "H",
+    "structure": "fcc",
+    "supercell": "2x2x2",
+    "rs": "1.4",
+    "N_up": 16,
+    "N_dn": 16,
+    "basis": "none",
+    "twist": "Gamma",
+    "cell": [
+      [
+        "7.1648576259960475",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "7.1648576259960475",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "7.1648576259960475"
+      ]
+    ],
+    "geometry_source": "2x2x2 conventional cubic cells of fcc hydrogen in a cube of side L = (4πN/3)^(1/3) rs = 7.164857626 bohr (RULES.md 13.1); the source gives the structure, N and rs"
+  },
+  {
+    "id": "Solid/H-fcc-2x2x2_32_P_rs1_none",
+    "source_git": "fbae28a61238e57568a20ae4dea3a1764375379a",
+    "source_sha256": "ebd55cc783ed6c4122fec794653e48134c468192d1e4a4b1cf20fe018e321238",
+    "source_bytes": 7477,
+    "model": "Solid",
+    "lattice": "fcc",
+    "n_sites": 32,
+    "n_electrons": 32,
+    "boundary": "P",
+    "formula": "H",
+    "structure": "fcc",
+    "supercell": "2x2x2",
+    "rs": "1",
+    "N_up": 16,
+    "N_dn": 16,
+    "basis": "none",
+    "twist": "Gamma",
+    "cell": [
+      [
+        "5.117755447140034",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "5.117755447140034",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "5.117755447140034"
+      ]
+    ],
+    "geometry_source": "2x2x2 conventional cubic cells of fcc hydrogen in a cube of side L = (4πN/3)^(1/3) rs = 5.117755447 bohr (RULES.md 13.1); the source gives the structure, N and rs"
+  }
+]
