@@ -1,0 +1,5 @@
+# Atom11 generic coefficient padding narrow correction
+
+Parent final binding fe54ef6b2648396d9ae63b775346cce278e8e0f978daadf8b0ad73633973c51d unchanged except exact location of the 20,000 ASCII x comment. Insert its one line "# " + 20000 ASCII x + LF immediately after literal ECP header and before X nelec 2. No trailing padded comment after Y terms. This avoids ambiguous section extent when taking bytes through the next element header or end of file. All coefficients and exact displayed decimal substitutions, both X/Y section bytes, all 40 controls, independent algorithms, durable writer/ingress/caps and scientific gates unchanged.
+
+Canonical synthetic raw whole coefficient file exactly 20,254 bytes, SHA256 be8f0d04f3bd0746285a25225507730895940fe7432ff9958c6efb31e664fc24 (computed directly from the specified ASCII string, no execution or target math). Generic twin raw bytes identical. Any discrepancy fails source/pilot ingress rather than moving the comment at runtime. This is solely a pre-reservation literal-binding clarification. No target arithmetic, source execution or reservation.
