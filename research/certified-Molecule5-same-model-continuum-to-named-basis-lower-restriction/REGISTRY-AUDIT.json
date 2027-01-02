@@ -1,0 +1,99 @@
+{
+  "status": "PASS",
+  "source_only": true,
+  "preclaim_head": "9f2634ef1f8161bb5da4d43229f373f3f2e70f29",
+  "preclaim_claims": "a6376f11abb33bc450850f49333aca57f73f6cd0",
+  "previous_independent_owner_scan": "ac84d1d840261dda6f20ed66b1c9a3ada38a3944",
+  "previous_complete_claim_tree": "4533d0c0cd5b5cc12840ea45dcfbaba9ec6cf8f0",
+  "preclaim_prior_scope_all_five_in_15": true,
+  "compared_claims_count": [
+    1738,
+    1746
+  ],
+  "truncated": false,
+  "delta": [
+    {
+      "path": "X-Hchain25-packed-Wick-generic-engineering.md",
+      "prior": "ba9621160a70eb1668c974bad74b43845b630504",
+      "current": "d088faeabfa03bef3b92016ac6982b2e43e3dafb",
+      "current_scope": "disjoint"
+    },
+    {
+      "path": "X-sc27-rs2-plain-pair-v211.md",
+      "prior": "3c91c8d045a248fe9936d3928c2ae8eabbfa6350",
+      "current": "9d7181a2feb022444f7265e36b661110ddee7d9e",
+      "current_scope": "disjoint"
+    },
+    {
+      "path": "X-Atom2-Li-Be-augccpcv5z-two-S14-contracted-fixed-upper-refinement.md",
+      "prior": null,
+      "current": "5e9708a65c6d5b6969820d055abac7fb345c86f9",
+      "current_scope": "disjoint"
+    },
+    {
+      "path": "X-Hchain39-minimal-STO-Fourier-Hardy-first-upper.md",
+      "prior": null,
+      "current": "82b096dac577d749df2cf65302a0f19ce001073c",
+      "current_scope": "disjoint"
+    },
+    {
+      "path": "X-Hchain39-minimal-STO-Fourier-Hardy-fixed-rational-codec-first-upper.md",
+      "prior": null,
+      "current": "3702cf7b6072ec6d791f9bc44a7b09f93e86c455",
+      "current_scope": "disjoint"
+    },
+    {
+      "path": "X-Hchain39-minimal-STO-Fourier-Hardy-namespace-recovery-first-upper.md",
+      "prior": null,
+      "current": "21ce423fdafdf73f23f2aaacb55839cb755ed3c1",
+      "current_scope": "disjoint"
+    },
+    {
+      "path": "X-Hsheet3-centroid-hydrogenic-fixed-dilation-first-upper.md",
+      "prior": null,
+      "current": "392eeb84d8611cfb18f0f62d3e4b68c608445bbd",
+      "current_scope": "disjoint"
+    },
+    {
+      "path": "X-LiH-two-QZ5Z-Li-centered-signed-contracted-proton-attraction-upper-refinement.md",
+      "prior": null,
+      "current": "4499c693bca3c08ad25b15eab46bceac587b9c0a",
+      "current_scope": "overlap previous upper DONE"
+    },
+    {
+      "path": "X-Molecule15-named-aug-spherical-shell-Hardy-first-upper.md",
+      "prior": null,
+      "current": "42fb3f0e782211b8543c930233dc224bc51e4857",
+      "current_scope": "overlap previous upper DONE"
+    },
+    {
+      "path": "X-sc27-rs2-submission.md",
+      "prior": null,
+      "current": "0e5d697054bbfe4f489fac124741e1cd8d0b1218",
+      "current_scope": "disjoint"
+    }
+  ],
+  "numbered_owner_claims_changed": 0,
+  "current_overlap": false,
+  "claim_commit": "eb423345976c07270ea39d5b1062ea7f6c5afd1c",
+  "claim_git": "9b9ad1591ff77bd0620308ccc644c8d10a186a38",
+  "postclaim_claims": "990c272407728612e1db244eef7d39e8352443e7",
+  "postclaim_count": 1747,
+  "sole_new_claim": true,
+  "current_upper_git": "0df541545f746852a89d96e29138b53f17c2ee2c",
+  "previous_lower_git": "6259f5bdfec5e295bbc3750c1df22e5663473743",
+  "previous_csv_git": "2ebd82f75e14dd9e11dc54b911668bcadc3f9643",
+  "new_lower_git": "952509fc8817d35b5aeb266bfc6a7d3eb18ca19a",
+  "new_csv_git": "0f5725da87e2dd7b4f53b9443609899620b50e1f",
+  "new_best_index_git": "5b22f9da6a34565ec917d5cf4a9b1ad88d8bbe7b",
+  "active_count": 1868,
+  "old_ledger_rows": 6401,
+  "new_ledger_rows": 6406,
+  "exact_improving_endpoints": 5,
+  "identical_other_active_endpoints": 1863,
+  "all_1868_factors_unchanged": true,
+  "actual_comparator_sha256": "f879e1c8dc2d5ebd564fbc4e11885cf070351820e3c0c2452fd557781db43c39",
+  "negative_controls_pass": 4,
+  "paired_before": 1517,
+  "paired_after": 1517
+}

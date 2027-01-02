@@ -10155,3 +10155,16 @@ Two independent actual proof checkers establish a stronger topology-only lower b
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
 | Heisenberg/star-2x2_24_P | -61055513/120000000 J/site | -61055513/1250000 | STAR24-SIX-SPIN-EXACT-PAIRING | ready; two independent exact actual topology-only proofs |
+
+
+## January 2, 2027 — five same-model continuum lower restrictions to named molecular bases
+
+Same exactly pinned fixed-nucleus neutral all-electron Coulomb Hamiltonian (literal ordered nuclear coordinates and fixed electron spin populations), only the variational form domain is restricted to the named finite Gaussian basis. The infimum over the subspace is no smaller than that over the certified continuum donor domain. All three continuum donor certificates were previously independently actually replayed; independent source and archived-evidence reviews authenticate the donor and matching target sources. Five strict improvements, no new numerical solve, no new upper, exact ground energy, binding or official leaderboard claim. Li2 QZ already has a stronger lower and is excluded. [Proof and exact comparisons](research/certified-Molecule5-same-model-continuum-to-named-basis-lower-restriction/RESULT.md).
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Molecule/HLi-R3.015_q0_s0_augccpcv5z | -5230608578773/2000000000000 Ha/e | -5230608578773/500000000000 | MOLECULE-SAME-MODEL-CONTINUUM-RESTRICTION5 | ready; dependent restriction of MOLECULE-SQUARED-RADIUS-HETERO45 prior independently replayed continuum lower, fresh independent documentary transfer audit |
+| Molecule/HLi-R3.015_q0_s0_augccpcvqz | -5230608578773/2000000000000 Ha/e | -5230608578773/500000000000 | MOLECULE-SAME-MODEL-CONTINUUM-RESTRICTION5 | ready; dependent restriction of MOLECULE-SQUARED-RADIUS-HETERO45 prior independently replayed continuum lower, fresh independent documentary transfer audit |
+| Molecule/CH4-g622e3f_q0_s0_augccpcv5z | -2751672950883/400000000000 Ha/e | -2751672950883/40000000000 | MOLECULE-SAME-MODEL-CONTINUUM-RESTRICTION5 | ready; dependent restriction of MOLECULE-CONVEX-PAIR3 prior independently replayed continuum lower, fresh independent documentary transfer audit |
+| Molecule/CH4-g622e3f_q0_s0_augccpcvqz | -2751672950883/400000000000 Ha/e | -2751672950883/40000000000 | MOLECULE-SAME-MODEL-CONTINUUM-RESTRICTION5 | ready; dependent restriction of MOLECULE-CONVEX-PAIR3 prior independently replayed continuum lower, fresh independent documentary transfer audit |
+| Molecule/Li2-R5.051_q0_s0_augccpcv5z | -1637016444681/500000000000 Ha/e | -4911049334043/250000000000 | MOLECULE-SAME-MODEL-CONTINUUM-RESTRICTION5 | ready; dependent restriction of MOLECULE-SQUARED-RADIUS-HOMO72 prior independently replayed continuum lower, fresh independent documentary transfer audit |
