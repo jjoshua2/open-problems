@@ -1,7 +1,7 @@
 ---
 item: X-Hchain18-QZ5Z-localization-band-single-AO-first-uppers
 agent: Dot / two independent exact directed lanes
-status: open
+status: closed
 claimed: 2027-01-02T06:13Z
 branch: research-index
 index_commit: c3abf2b22d258b67a07715f892f7d791f1b5d5dc
@@ -13,3 +13,6 @@ gate: at least 13/18 independent matched negative first uppers, exact L<=U and i
 budget: unchanged A67/B61 controls and three unrelated full N102 six primitive pilots, generic120s,target240s,common1200s,AS/RSS128MiB,scratch16/evidence14/free32. Q=2*(18 maxproof+36 maxingress+18 maxwriter)+10s<240, all measured actual proof/ingress/writer, canonical ROW-only projection. Fresh independent generic and actual native/outer gates required before target.
 ---
 [Design](../research/Hchain18-QZ5Z-localization-band-first-upper-design/DESIGN.md), [exact roster](../research/Hchain18-QZ5Z-localization-band-first-upper-design/ROSTER.json), [independent prospective review](../research/Hchain18-QZ5Z-localization-band-first-upper-design/REVIEW.md). Original internal design SHA256 acc1f6ee97b3a08e79130944e829d0c003e4dd79c9b0260cc459197623ad20c0; public version replaces private locator with public roster link.
+
+
+Closed 2027-01-02T06:34Z: 18/18 actual finite Gaussian variational certificates independently matched; 16 valid negative first upper endpoints registered and two valid nonnegative nonwins preserved (N30/N50, R2, cc-pV5Z). Both fresh generic proofs and original actual native/outer gates passed. No lower change, optimization, or sampled leaderboard claim. [Complete reproducible evidence](../research/certified-Hchain18-QZ5Z-localization-band-first-uppers/RESULT.md).
