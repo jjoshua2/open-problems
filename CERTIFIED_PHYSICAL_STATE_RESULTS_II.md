@@ -1868,3 +1868,14 @@ For connected finite spin-half bipartite antiferromagnets with positive exchange
 ## January 1, 2027 · Separability and overlap on 18 open Ising squares
 
 [Two-layer trial and floor](research/ising-rotations/RESULT.md) and [Pauli and variance check](research/ising-rotations/PAULI-REVIEW.md) imply that every fully separable state has at least 12.9063% outside the ground space across these 18 cases, reaching 74.7344% on 441 sites at $h=3.5$. The strict energy separation extends to [whole intervals](research/ising-rotations/bands.csv) on 11 by 11 at $2\le h\le3.2$ and 21 by 21 at $2\le h\le3.5$. These are finite open squares. No critical field or multipartite depth for Ising follows here.
+
+## January 2, 2027 · Matrix-weighted impurity boundary channels: four stronger even-charge probabilities
+
+The retained incoming bath-mode projector improves exact fixed-species ground-eigenspace probability constraints for all four actual single-band impurity models. Every normalized ground eigenstate in the specified sector (and mixtures of such eigenstates) has the listed probability of zero or double impurity occupancy. Both independent exact numerical proof lanes and separate raw audits agree byte-for-byte across all proof rows. No new energy bounds, full-Fock sector exclusion, bulk phase or leaderboard claim. [Proof and evidence](research/certified-OAI-D03-four-SB-impurity-matrix-weighted-bath-projector/RESULT.md). Values below are conservative directed decimals; exact rational endpoints are in the crosscomparison.
+
+| Instance | Fixed (N_up,N_dn) | Previous even-occupancy lower | Stronger lower | Minimum gain |
+|---|---:|---:|---:|---:|
+| Impurity/SB-IMP_9 | (5,5) | 0.183996094 | 0.225760337 | 0.041764243 |
+| Impurity/SB-DMFT-MT-HF_9 | (5,5) | 0.079286893 | 0.113106650 | 0.033819756 |
+| Impurity/SB-DMFT-MT-AHF_9 | (4,4) | 0.121949681 | 0.164365599 | 0.042415917 |
+| Impurity/SB-DMFT-MI-HF_10 | (6,5) | 0.008131106 | 0.015951284 | 0.007820178 |
