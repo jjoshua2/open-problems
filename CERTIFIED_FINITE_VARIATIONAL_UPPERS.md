@@ -4980,7 +4980,7 @@ Independently certified finite exact product transfer using authenticated 8x8 op
 
 | Instance | Physical upper (Jd/site) | Raw Pauli total upper (Jd) | Method | Physical lower (Jd/site) | Proof |
 |---|---:|---:|---|---:|---|
-| ShastrySutherland/square_64_P_J0.8_Jd1 | -2/5 | -512/5 | Exact empty plaquette product (periodic seam held) | -4584783/10000000 | [Proof](research/certified-Shastry9-fixed-mixed-tile-first-uppers/RESULT.md) |
+| ShastrySutherland/square_64_P_J0.8_Jd1 historical | -2/5 | -512/5 | Exact empty plaquette product (periodic seam held) | -4584783/10000000 | [Proof](research/certified-Shastry9-fixed-mixed-tile-first-uppers/RESULT.md) |
 | ShastrySutherland/square_100_P_J0.8_Jd1 | -655736149/1562500000 | -655736149/3906250 | Exact authenticated 8x8 donor + empty plaquette product | -4584783/10000000 | [Proof](research/certified-Shastry9-fixed-mixed-tile-first-uppers/RESULT.md) |
 | ShastrySutherland/square_144_P_J0.8_Jd1 | -310245383/750000000 | -930736149/3906250 | Exact authenticated 8x8 donor + empty plaquette product | -4584783/10000000 | [Proof](research/certified-Shastry9-fixed-mixed-tile-first-uppers/RESULT.md) |
 | ShastrySutherland/square_196_P_J0.8_Jd1 | -1255736149/3062500000 | -1255736149/3906250 | Exact authenticated 8x8 donor + empty plaquette product | -4584783/10000000 | [Proof](research/certified-Shastry9-fixed-mixed-tile-first-uppers/RESULT.md) |
@@ -5048,3 +5048,12 @@ Literal periodic 100-site square; exact independent folded diagonal parity quoti
 | J1J2/square_100_P_1 | -56109839017/107373238200 | -112219678034/536866191 | Exact fixed diagonal parity 4×4 donor product + residual singlets; class gate NONWIN | -71157021/100000000 | [Proof](research/certified-J1J2-six-highJ-diagonal4x4-dependent-first-uppers/RESULT.md) |
 | J1J2/square_100_P_1.2 | -56109839017/89477698500 | -224439356068/894776985 | Exact fixed diagonal parity 4×4 donor product + residual singlets; class gate NONWIN | -84202849/100000000 | [Proof](research/certified-J1J2-six-highJ-diagonal4x4-dependent-first-uppers/RESULT.md) |
 | J1J2/square_100_P_1.5 | -56109839017/71582158800 | -56109839017/178955397 | Exact fixed diagonal parity 4×4 donor product + residual singlets; class gate NONWIN | -104200221/100000000 | [Proof](research/certified-J1J2-six-highJ-diagonal4x4-dependent-first-uppers/RESULT.md) |
+
+
+## January 2, 2027 — stronger literal Shastry64 periodic J=.8 rectangle polynomial
+
+Eight independent 4×2 factors, each exact six integer local-Hamiltonian steps and full periodic seam proof. Both independent native proofs agree; prior stronger reported open-tile TDL result is not a finite periodic upper. Strict finite ground-density depth ≥3 and original-dimer triplet probability lower.
+
+| Actual instance | Independent rigorous physical/site upper | QMBL raw total upper | Method / reporting scope | Existing certified lower | Proof |
+|---|---:|---:|---|---:|---|
+| ShastrySutherland/square_64_P_J0.8_Jd1 | -12817209/31250000 | -205075344/1953125 | Exact fixed 8-spin rectangle polynomial; strict finite class depth≥3 | -4584783/10000000 | [Proof](research/certified-Shastry64-J08-rectangle-polynomial/RESULT.md) |

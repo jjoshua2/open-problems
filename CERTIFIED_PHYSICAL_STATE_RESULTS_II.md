@@ -1913,3 +1913,8 @@ The retained incoming bath-mode projector improves exact fixed-species ground-ei
 | Heisenberg/square_2116_O | -645256137017/1136008860156 | 299180044325/7952062021092 | 3 |
 | Heisenberg/square_2500_O | -42389925247/74564748750 | 8002745363/208781296500 | 3 |
 | Heisenberg/square_2704_O | -4933373387/8589859056 | 1402665325/30064506696 | 3 |
+
+
+## January 2, 2027 · Shastry64 periodic J/Jd=.8: superseding finite depth and triplet result
+
+[Exact independent proof](research/certified-Shastry64-J08-rectangle-polynomial/RESULT.md) supersedes the earlier finite −2/5 fallback in the table above. Eight independent 4×2 eight-spin factors with exact six polynomial steps have a new upper -12817209/31250000 Jd/site, strictly below −41/100. Thus **all seven J/Jd=.8 cases from the earlier nine-row finite batch now exclude every 2-producible ground density operator**. For this literal 64-site periodic row, mean original-dimer triplet probability ≥ 366153/3125000 (11.716896%), strengthened from 1/12. No new long-range or bulk phase, exact depth, ground energy equality, or leaderboard claim.
