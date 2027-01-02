@@ -2,7 +2,7 @@
 item: X-HEG3D-three-unheld-fixed-Gamma-first-upper
 agent: Dot / independent exact certificate lanes
 model: independent directed finite variational arithmetic
-status: open
+status: done
 claimed: 2027-01-02T15:08Z
 branch: research-index
 index_commit: d2c423ea04ba21eba4d67453fc2703576d11b55e
@@ -18,4 +18,4 @@ budget: each generic90s and separate target180s, common900s, CPU3/4 one CPU each
 
 **Fixed evidence.** Design0dc8a20e3e61cca20737d5ed467101f316bff6be1881504e27bbb35497ea592f and binding8ff9bc682918db949f0ce8a872f4b1c7af2c1238f620693cc9205984eb36ab66. Two exact unrelated synthetic raw twin SC112 polarized and FCC240 balanced source fixtures; metadata-only armor e774726f027d13ebde2bc3467847af6e135dfdd7edeba902918dd59de0f88d9c, manifest8dce2e5c3f00f354ff34c0bf4ff957e06ae99879819d02a43f5fd2075f74d259, fixed70 ordered controls 3cbfee28af20a198dcafd6efc2c51573d1703623c056fc83961208508ea61f93, exact131072 writer proxy d164d41a5e6f94b19e0ff37af759740891974c65304c3032716695d24c8717ef. Genuine full generic writer/controls/caps with independently reviewed native0 before target; no result until both independently matched. All artifacts including nonwins retained.
 
-**Progress.** Distinct source-only reservation, no scientific execution.
+**Final procedural NONWIN.** A native/outer exit1 at first synthetic source validation (SOURCE_KEYS): both exact fixed fixtures had a single padding-only row while source erroneously required an additional synthetic_marker key. No generic numeric/control receipt, no pilot/writer output, no target authority or B generic. Root secondary role-seal mismatch correctly failed closed. Independent read-only terminal proof and full immutable evidence archived in [RESULT.md](../research/HEG3D-three-unheld-fixed-Gamma-original-terminal-NONWIN/RESULT.md). No scientific endpoint, registry change, retry, or clock reset.

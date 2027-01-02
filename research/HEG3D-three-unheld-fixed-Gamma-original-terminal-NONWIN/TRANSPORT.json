@@ -1,0 +1,180 @@
+{
+  "assemble": "Concatenate ordered chunks for each original part; concatenate original parts in lexical order to recover evidence.tar.gz. Check all checksums.",
+  "parts": {
+    "evidence.part000": {
+      "bytes": 400000,
+      "chunks": [
+        {
+          "bytes": 67500,
+          "path": "evidence.part000.chunk00",
+          "sha256": "6a0ca5aac4730ab33d1933cac9bc2363d05f05c9da0e42728b70118e2eecfebd"
+        },
+        {
+          "bytes": 67500,
+          "path": "evidence.part000.chunk01",
+          "sha256": "e1da8b618935ecaffc62f62201d17bafef4a124537b442fdc44342629da21a02"
+        },
+        {
+          "bytes": 67500,
+          "path": "evidence.part000.chunk02",
+          "sha256": "0ddbaf9259b104f83b14d92b336de1a0e96d0c702369bdaf9f48b100052d1627"
+        },
+        {
+          "bytes": 67500,
+          "path": "evidence.part000.chunk03",
+          "sha256": "707ddab56658a2ba55b06a86f5ee9c311c9fb5117a0f6a6875d0ebc1307753b8"
+        },
+        {
+          "bytes": 67500,
+          "path": "evidence.part000.chunk04",
+          "sha256": "5ba97325f015f30e601cbc8d6bc0c64f8db2078c0d4d523aeae9d56900650ba7"
+        },
+        {
+          "bytes": 62500,
+          "path": "evidence.part000.chunk05",
+          "sha256": "174703273d7c2ec4852fbf582de7231c407c2bb8263412cf1ef8b3e41b2bbbde"
+        }
+      ],
+      "sha256": "9b91b0439a35b0a12d0d33a0e9f430c2c08801655b54a9cb9d49f5ac03af55a3"
+    },
+    "evidence.part001": {
+      "bytes": 400000,
+      "chunks": [
+        {
+          "bytes": 67500,
+          "path": "evidence.part001.chunk00",
+          "sha256": "7e6d59b0298ea35fcf170466a52381e64a55f668970c037dfe73789b2624a883"
+        },
+        {
+          "bytes": 67500,
+          "path": "evidence.part001.chunk01",
+          "sha256": "98b17f401e872f177dd25f8fcd34c1c9275e904da7e146e3688756368e2e0c23"
+        },
+        {
+          "bytes": 67500,
+          "path": "evidence.part001.chunk02",
+          "sha256": "dce41d845a6eabccaee49862f8ed9b04a6edcc688b2a62b0b2e30e1329b601ab"
+        },
+        {
+          "bytes": 67500,
+          "path": "evidence.part001.chunk03",
+          "sha256": "8a5640becff61c48bba941387fc226546b4421c6c1bede11e818412bbe099083"
+        },
+        {
+          "bytes": 67500,
+          "path": "evidence.part001.chunk04",
+          "sha256": "3bc3311d3fddfc1c2b872405cd3134be4fefd3917f274f519ec367772edaadea"
+        },
+        {
+          "bytes": 62500,
+          "path": "evidence.part001.chunk05",
+          "sha256": "e91bea89847ac303ed4934090c1b4f7fdc22b426c8e1220235d6575feaaf47d4"
+        }
+      ],
+      "sha256": "c2000798223ae07e83502ef78c4a782bd77fd5692592667a19085be9d4926452"
+    },
+    "evidence.part002": {
+      "bytes": 400000,
+      "chunks": [
+        {
+          "bytes": 67500,
+          "path": "evidence.part002.chunk00",
+          "sha256": "c5e112f9c923150c9cabdffd9b21b8b1c47681770f9d17e7a8afdea1cc363bad"
+        },
+        {
+          "bytes": 67500,
+          "path": "evidence.part002.chunk01",
+          "sha256": "547395186b1017a1e2775ab3490e0c85094ab19c1f08f155a7d71b10422ecbdc"
+        },
+        {
+          "bytes": 67500,
+          "path": "evidence.part002.chunk02",
+          "sha256": "dc0bb797f85f3ae8b97e8c08d3a3c32d316a2b86877d7ad958776ebb5f104752"
+        },
+        {
+          "bytes": 67500,
+          "path": "evidence.part002.chunk03",
+          "sha256": "93b771ef2416b6f226e2213c60a4c4fcf2d9014ea91e10dddd51d16bcf988e89"
+        },
+        {
+          "bytes": 67500,
+          "path": "evidence.part002.chunk04",
+          "sha256": "0c51c27b1eba2da0ba13e23a4d01625e2745ec84beaac9d7e13b4f0d4844fcaa"
+        },
+        {
+          "bytes": 62500,
+          "path": "evidence.part002.chunk05",
+          "sha256": "cb42ada869c0ab529ede9e5dadec7e868f4348a811f18057a54d41a198693583"
+        }
+      ],
+      "sha256": "05120b5ff273fae1f77c56436c01133171fd2dc32e4a2a0a91d2c5816f742fd4"
+    },
+    "evidence.part003": {
+      "bytes": 400000,
+      "chunks": [
+        {
+          "bytes": 67500,
+          "path": "evidence.part003.chunk00",
+          "sha256": "3a14a7e8204cf05342cc8c78e18c9893d3721fb183d748a6cae7d329b6d71112"
+        },
+        {
+          "bytes": 67500,
+          "path": "evidence.part003.chunk01",
+          "sha256": "eb3fb5ef6470d55a012a69984980eb8af86c756ee581ad60e356a9183fbdced8"
+        },
+        {
+          "bytes": 67500,
+          "path": "evidence.part003.chunk02",
+          "sha256": "9347cd053583aa2bb2f7b9cf0cffa013c46219916f190bd0902d664bdd1faa63"
+        },
+        {
+          "bytes": 67500,
+          "path": "evidence.part003.chunk03",
+          "sha256": "53b8b0f19880f6e7b4ea9527c054930569cb6b35e420a48961688fb31cfc1a92"
+        },
+        {
+          "bytes": 67500,
+          "path": "evidence.part003.chunk04",
+          "sha256": "79079b713f1209b6c8c97ae313e915544078cae7d4db48fcd25e56112b7f84bf"
+        },
+        {
+          "bytes": 62500,
+          "path": "evidence.part003.chunk05",
+          "sha256": "ac3063b90e1ebad839efaa70c6168411462c4e1d0a8f2e15b6abe7b1a0ce2f2b"
+        }
+      ],
+      "sha256": "37e1e79f3e938a53452b4d10c7a0ae4b7e922a6233d7ab82ec10bf1af1092d3b"
+    },
+    "evidence.part004": {
+      "bytes": 303368,
+      "chunks": [
+        {
+          "bytes": 67500,
+          "path": "evidence.part004.chunk00",
+          "sha256": "d4063fd6394be7b7caa9831baa2053bbe36f9e31e69af6bf2a8b98761d519613"
+        },
+        {
+          "bytes": 67500,
+          "path": "evidence.part004.chunk01",
+          "sha256": "412ee1df65075ca1fa590ddcaea5c5e9aa183068086b5b72f113ba19493bd3d8"
+        },
+        {
+          "bytes": 67500,
+          "path": "evidence.part004.chunk02",
+          "sha256": "c00f3e226dc9363a63b00b5fd4679468ab78038d952d1de7ea02da9c626c1438"
+        },
+        {
+          "bytes": 67500,
+          "path": "evidence.part004.chunk03",
+          "sha256": "a3257252fd122559dc4797f4a89ffee55b5f9862aaedc12f6e9fd977c46ba435"
+        },
+        {
+          "bytes": 33368,
+          "path": "evidence.part004.chunk04",
+          "sha256": "082fc1805b34e669583ec7750e361f28104f72bce4c210a04129e3f904173a29"
+        }
+      ],
+      "sha256": "56b4204b438f5d329e8031f37d20b5781d8f55574281d87a9676e1d79fc789f7"
+    }
+  }
+}
