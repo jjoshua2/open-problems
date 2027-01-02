@@ -1,0 +1,38 @@
+Traceback (most recent call last):
+  File "/tmp/eCEPP28-LaneA-actual-20270102/checker.py", line 479, in bad
+    try:fn()
+        ^^^^
+  File "/tmp/eCEPP28-LaneA-actual-20270102/checker.py", line 581, in <lambda>
+    ok('COMMON_LOCAL_NOT_LAST',bad('CHANNEL_GRAMMAR',lambda:ps(cs.replace('!Vd','!Vp-Vd',1))) and bad('CHANNEL_GRAMMAR',lambda:ps(''.join(ls[:1]+blocks[2]+blocks[1]+blocks[0]))))
+                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/eCEPP28-LaneA-actual-20270102/checker.py", line 486, in ps
+    def ps(s):return pp_parse(s.encode(),'X')
+                     ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/eCEPP28-LaneA-actual-20270102/checker.py", line 139, in pp_parse
+    need(f[0] in ('1','2','3') and (k=='Vd' or f[0]=='2'),'COEFFICIENT_POWER')
+  File "/tmp/eCEPP28-LaneA-actual-20270102/checker.py", line 22, in need
+    if not x:raise ValueError(msg)
+             ^^^^^^^^^^^^^^^^^^^^^
+ValueError: COEFFICIENT_POWER
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/tmp/eCEPP28-LaneA-actual-20270102/checker.py", line 752, in <module>
+    main()
+  File "/tmp/eCEPP28-LaneA-actual-20270102/checker.py", line 747, in main
+    if g:generic()
+         ^^^^^^^^^
+  File "/tmp/eCEPP28-LaneA-actual-20270102/checker.py", line 656, in generic
+    names,details=controls();need(names==CONTROL_NAMES,'control roster');control_details(details);recs=[];tim=[]
+                  ^^^^^^^^^^
+  File "/tmp/eCEPP28-LaneA-actual-20270102/checker.py", line 581, in controls
+    ok('COMMON_LOCAL_NOT_LAST',bad('CHANNEL_GRAMMAR',lambda:ps(cs.replace('!Vd','!Vp-Vd',1))) and bad('CHANNEL_GRAMMAR',lambda:ps(''.join(ls[:1]+blocks[2]+blocks[1]+blocks[0]))))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/eCEPP28-LaneA-actual-20270102/checker.py", line 481, in bad
+    need(str(e)==reason,'unexpected mutant '+reason+':'+str(e));reasons.append(reason);return True
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/eCEPP28-LaneA-actual-20270102/checker.py", line 22, in need
+    if not x:raise ValueError(msg)
+             ^^^^^^^^^^^^^^^^^^^^^
+ValueError: unexpected mutant CHANNEL_GRAMMAR:COEFFICIENT_POWER
