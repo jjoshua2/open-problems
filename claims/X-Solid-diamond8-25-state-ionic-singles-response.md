@@ -1,7 +1,7 @@
 ---
 item: X-Solid-diamond8-25-state-ionic-singles-response
 agent: Dot / independent exact arithmetic lanes
-status: open
+status: done
 claimed: 2027-01-02T01:15Z
 branch: research-index
 index_commit: e1574cd4abc205dc041e744cdca80612ee79b0dd
@@ -15,3 +15,5 @@ budget: 180s/lane one CPU, original sequential common360s, fixed prospective adm
 ---
 Fresh exact research-index tree and nontruncated 1,650-entry claims inventory; all eight matching Diamond/Solid/Ewald claim exact blobs read, previous Solid3 terminal done, other geometries unrelated. Current complete explicit upper ledger contains zero exact diamond ID; active lower CSV factor8 compatible, historical master ledger includes two certified lower entries only (lines5516,5553); named matching research archive trees inspected. Named-scope audit, not claim of impossible hidden alias. Old positive result preserved. No numerical target calculation at reservation.
 [Binding](../research/Solid-diamond8-25-state-ionic-singles-response-design/BINDING.md), [independent review](../research/Solid-diamond8-25-state-ionic-singles-response-design/INDEPENDENT-REVIEW.md) (original binding SHA0120688df3380863232c5b37cf18e5ea2f22157b7dc25d08861651d8874da298, public private-path substitutions only; original review SHA d78952ac3748025a936955b9beb0d21a49fab7bf9a18e60a4aac2224f9945216). FOUR_SUBSTITUTION_ZERO clarified to four occupied-orbital replacements, eight changed bits, separate >=4-particle unrelated fixture.
+
+2027-01-02 terminal: both full unrelated generic native0 and independent audits PASS (32 controls and 1,250 complete separately checked toy matrix cells per lane). Original A strict fresh forecast expired before both generic review pins available: 87.336314905 s > 80 s. No target release, target execution, physical energy endpoint or registry change. Actual original procedural NONWIN preserved, no retime or retry under this claim. [Terminal evidence](../research/Solid-diamond8-response-generic-terminal-nonwin/RESULT.md).
