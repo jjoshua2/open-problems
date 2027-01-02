@@ -90,6 +90,8 @@ Read [setup and commands](VERIFICATION.md#setup). From the experiment directory 
 | Submission rehearsal | [`--upstream pair`](VERIFICATION.md#submission-rehearsal) in its own environment | Own verifier run only for a passing unchanged pair. Only QMBL can report official |
 | Lower bound | `lower-check` on the certificate | Separate [certificate review](CERTIFIED_LOWER_BOUNDS.md) |
 
+- Before starting any frozen one-shot proof checker, run the read-only [structural preflight](library/PROOF_PREFLIGHT.md) on its Python source and explicitly declared per-role literal JSON source twins. Independently check the schema against the actual checker, not only the input files. This cheap screen is not scientific validation or execution authority.
+
 - For new work use the [current research pin](VERIFICATION.md#pins-and-maintenance) across models.
   **[Lattice recovery](VERIFICATION.md#lattice-checkpoints)** is automatic for eligible Hubbard,
   t-J and spin pairs. After interruption check the original process and verdict first. Repeat the
