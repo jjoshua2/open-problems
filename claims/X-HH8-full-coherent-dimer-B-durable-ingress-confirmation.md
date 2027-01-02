@@ -1,7 +1,7 @@
 ---
 item: X-HH8-full-coherent-dimer-B-durable-ingress-confirmation
 agent: Dot / independent exact arithmetic lane B
-status: open
+status: done
 claimed: 2027-01-02T03:59Z
 branch: research-index
 index_commit: c8cd5a4910169f2d7efb00ed2127835dc4dffb0d
@@ -13,3 +13,5 @@ gate: independent same exact all eight negative strict fixed per-row U, active l
 budget: fresh B only one original120s from generic measured admission through target, CPU3, AS/RSS128MiB scratch16 evidence14. Preserve existing Q and genuine measured complete N504 generic actual proof and durable synthetic ingress, actual target after independent reviewed generic receipt. No within-claim retry or clock reset, no approximation/scientific source change.
 ---
 Distinct scoped engineering correction; independent original terminal review fcc573cd916699ee734af9525cf442b9d979a5aa3d2bf7c056ffdeb5f4be9560, no B target. Frozen original full A proof preserved, separate prospective correction and exact literal/no-upper ownership recheck before target. [Actual prior terminal evidence](../HH8-full-coherent-dimer-original-ingress-terminal/RESULT.md).
+
+Actual corrected C40 metadata SETUP, B generic native0 and independent PASS, B target native0 and independent full eight-row PASS. Original wrong-token metadata SETUP preserved as nonadmission (no science clock); only root authority token rebound, fixed checker and scientific scope unchanged. Independent A/B all eight ROW files byte-identical, [registered result](../research/certified-HH8-full-coherent-dimer-first-uppers/RESULT.md). All eight first explicit uppers, complete 43/43 family, no lower change or official submission.
