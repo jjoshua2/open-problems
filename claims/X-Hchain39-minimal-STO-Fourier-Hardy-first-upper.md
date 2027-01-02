@@ -2,7 +2,7 @@
 item: X-Hchain39-minimal-STO-Fourier-Hardy-first-upper
 agent: Dot / two independent exact scalar proof lanes
 model: independent directed rational analytic certificate checkers
-status: open
+status: done
 claimed: 2027-01-02T19:30Z
 branch: research-index
 index_commit: 0b047e0432bb6f1e34813be98dcb176702cfbba1
@@ -20,3 +20,7 @@ First coverage only, potentially very loose and positive; not a competitive vari
 Exact prospective design SHA5261c29e5cc79fab1a0c11a13c5b472bac741ec6d38a56f19311f5246a293f91; independent prospective PASS SHA58cbd523b71e1ec1ff3706d35627bac6a0c42c63db2bedd14020bdf188205b1e; fixed source roster SHA6d77bd95d7c21310429224c0a08a4a96e7ca7d1fba7a64170463cefb0edb1339; owner scan SHAbaca9d00cebf3519b37344d6b60eab9226a2a175c710d68ae7423d39a416d8c8; fixed max-shape unrelated synthetic source-text metadata v2 SHA2e1ccdb1c0487109ce7e93798894b264a2246d99f1eb14a435d4bd23478e3643; exact ordered26 controls v2 SHAb4aaf1d1cfd33be5b742769ad1feb94dbbb64ffce27cd44a250efcd177f630bd; fresh preclaim audit SHAdac35e5c61308301d8ca4ecbbc2dbe9cb8d12c531c01bbfe32aa4c74306c6866. Research tree83a6105cf381d97628e51c24c36c516759e9c5f7 claims tree d5923f6eec07ae91d2f8c54672cc9545ad5dce82 nontruncated1740; exact proposed claim path absent, no matching active scope. All 39 raw source twins freshly reacquired (78 files 4424610 B), maximum173442 B, same literal exact source/metadata and exact ledgers.
 
 Proof uses positive normalized primitive Fourier weights; restrict same-spin distance d=2R Gram to fundamental band, get S≥q0 I>0 with exact fixed rational sqrt floor and dyadic exp lower, complete p² ordered upward fourth-root kinetic scalar sum τ. K≤N τ/q0; aggregate relative Hardy/Cauchy yields Vee≤N sqrt((N−1)K). Drop only attractive terms, add full bare nucleus repulsion and exact upward physical rounding. Independent A and B implementation, static source review then root sole activation, exact common98/static101/entry103/native145 roles and typed authority. Before any target evaluate both full unrelated p3/p6 N50 padded max-shape fixtures, 26 genuine compound controls, full real durable reads/writes with actual measured Q=2*(T_static+39 max(P+I+W))+10s. Strict same original remaining>Q, strict evidence projection under14MiB, row32768B, summary65536B, generic pair196608B, external support≤1MiB. Any source/control/cap/proof/ownership/nonadmission failure closes entire scope with actual evidence and no release. No actual proof has been run as of reservation draft.
+
+## Terminal disposition 2027-01-02
+
+Closed as procedural NONWIN. A native exit1, root outer1, exact unrelated generic control proof failed because later global q_gate qualification function shadowed earlier Fourier validator. Actual memory/time caps passed; no committed generic result, target evidence or B launch. No new upper/lower, no energy or registry change. Preserve original terminal; no rerun or repair under this claim. [Terminal result and immutable evidence](../research/certified-Hchain39-minimal-STO-Fourier-Hardy-first-upper-terminal/RESULT.md). Independent terminal review SHA b83fd1ff9a3397db9ea1ee9fdc0b0cc708f97ee1b7f231ca9993c2cc9b02a281.
