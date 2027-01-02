@@ -1,0 +1,51 @@
+name: Verifier runs of the effort trial's best states
+on:
+  push:
+    branches: [claude/project-thread-n5wdrh]
+    paths: ['research/effort-trial-entries/start']
+permissions:
+  contents: read
+env:
+  OMP_NUM_THREADS: 4
+  OPENBLAS_NUM_THREADS: 1
+  QMBL_ISOLATE: 0
+jobs:
+  score:
+    name: ${{ matrix.state.tag }} ${{ matrix.sampler.tag }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 356
+    strategy:
+      fail-fast: false
+      matrix:
+        sampler:
+          - {tag: first, seed: 1701, flag: ''}
+          - {tag: second, seed: 1702, flag: '--second'}
+        state:
+          - {tag: hubbard-8x8-step, dir: hubbard-8x8-open, inst: Hubbard_square_64_O_28_8, entry: 'python:state.py:build', params: state.npz, configs: 'configs.npz', extra: '--chunk-size 32768 --host-chunk 65536', sites: 64}
+          - {tag: hubbard-8x8-plain, dir: hubbard-8x8-open, inst: Hubbard_square_64_O_28_8, entry: 'python:state.py:build', params: state_without_step.npz, configs: configs.npz, extra: '--chunk-size 32768 --host-chunk 65536', sites: 64}
+          - {tag: hubbard-6x16-step, dir: hubbard-6x16-open, inst: Hubbard_rectangular-6x16_96_O_42_8, entry: 'python:host_state.py:build', params: state.npz, configs: 'configs.npz', extra: '', sites: 96}
+          - {tag: hubbard-6x16-plain, dir: hubbard-6x16-open, inst: Hubbard_rectangular-6x16_96_O_42_8, entry: 'python:host_state.py:build', params: state_plain.npz, configs: 'configs_plain.npz', extra: '', sites: 96}
+          - {tag: gas-a, dir: gas-36-rs5-a, inst: HEG3D_rect-3x3x2_36_P_18_18_5, entry: 'jax:state.py:build', params: params.npz, configs: 'configs.npz', extra: '--chunk-size 1 --min-samples 16384'}
+          - {tag: gas-c, dir: gas-36-rs5-c, inst: HEG3D_rect-3x3x2_36_P_18_18_5, entry: 'jax:state.py:build', params: params.npz, configs: 'configs.npz', extra: '--chunk-size 1'}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with: {persist-credentials: false, sparse-checkout: research/effort-trial-entries}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
+      - run: |
+          git clone -q https://github.com/quantum-many-body-leaderboard/verifier "$RUNNER_TEMP/verifier"
+          git -C "$RUNNER_TEMP/verifier" checkout -q d3af78f6beb71468b3fe7e0d35bf298802f002fc
+          pip install -q -r "$RUNNER_TEMP/verifier/requirements.txt"
+          lscpu | grep -E 'Model name|^CPU\(s\)'
+      - name: Score
+        working-directory: research/effort-trial-entries/${{ matrix.state.dir }}
+        run: |
+          set -o pipefail; O="$RUNNER_TEMP/out"; mkdir -p "$O"; sha256sum * > "$O/sha256.txt"
+          V="python -u $RUNNER_TEMP/verifier/op_verify.py"; S="--instance-file ../instances/${{ matrix.state.inst }}.json --state ${{ matrix.state.entry }} --params ${{ matrix.state.params }}"
+          C="${{ matrix.state.configs }}"
+          $V logpsi-check $S --configs $C 2>&1 | tee "$O/logpsi.txt" || true
+          B=""; if [ -n "${{ matrix.state.sites }}" ]; then B="--min-samples $(python ../budget.py . $(echo ${{ matrix.state.entry }} | cut -d: -f2) ${{ matrix.state.params }} $C ${{ matrix.state.sites }} 4.2)"; fi; echo "budget: $B"
+          $V score $S ${{ matrix.state.extra }} ${{ matrix.sampler.flag }} --seed ${{ matrix.sampler.seed }} $B --max-hours 5.5 --progress "$O/progress.txt" --out "$O/card.json" 2>&1 | tee "$O/log.txt"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with: {name: '${{ matrix.state.tag }}-${{ matrix.sampler.tag }}', path: '${{ runner.temp }}/out'}

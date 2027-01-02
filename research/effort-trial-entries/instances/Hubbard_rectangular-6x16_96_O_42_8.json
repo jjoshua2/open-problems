@@ -1,0 +1,157 @@
+{
+  "model": "Hubbard",
+  "lattice": "rectangular-6x16",
+  "n_sites": 96,
+  "boundary": "O",
+  "params": {
+    "Nf": 42,
+    "U": 8
+  },
+  "instance_id": "Hubbard/rectangular-6x16_96_O_42_8",
+  "rows": [
+    {
+      "energy": -67.49472,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 84,
+      "einf": 147,
+      "v_score": null,
+      "method": "VMC",
+      "ansatz": "transformer BF",
+      "method_detail": "MARCH",
+      "method_as_published": "Transformer backflow + MARCH optimizer",
+      "family": "transformer / ViT",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Gu et al., Solving the Hubbard model with neural quantum states, Nat. Commun. 17, 7838 (2026), arXiv:2507.02644, doi:10.1038/s41467-026-74028-6",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-11-10",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-10",
+        "method": "source text of arXiv:2507.02644 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "-0.70307",
+        "note": "Supplementary Table 2, row NQS, column 16 × 6; dl/gu-si.txt line 120 (pass 2026-10-22-quoted); no error bar | Energy per site in units of t, pure Hubbard model (t' = 0), U = 8, OBC per the Supplementary Table 2 caption. Hole doping 1/8: not printed in the table, but the main text compares 'directly' with the PEPS of Liu et al. (Ref. 48), and the table's PEPS and DMRG cells equal QMBL's rows of Liu et al. at delta = 1/8 on the same lattices (8 cells, e.g. 8 × 8 PEPS -0.69928(3), 16 × 8 DMRG -0.71250). Lx x Ly as printed; QMBL's rectangular lattices put the shorter side first. No error bar printed. Version read: journal Supplementary Information (41467_2026_74028_MOESM1_ESM.pdf); the arXiv text has no such table.",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-11-10",
+          "scope": "value",
+          "method": "Nat. Commun. 17, 7838 Supplementary Information (journal file, qmbl-runs/qmbl-worklist/2026-10-22-quoted-primaries/dl/gu-si.txt (Nat. Commun. 17, 7838 Supplementary Information, journal file)) and arXiv:2507.02644v2 (qmbl sources/2507.02644.txt line 1131, Table S2: identical digits); main text from the journal HTML (gu-natcommun.txt); Author Correction Nat. Commun. 17, 11000 read: it changes only the code-availability statement and a symbol in Eq. (14), no energy",
+          "location": "Supplementary Table 2 (p. 3), row NQS, column 16 x 6; gu-si.txt line 120",
+          "reported_as": "-0.70307",
+          "conversion": "-0.70307 x 96 = -67.49472; N_up = N_dn = 96 x 7/8 / 2 = 42",
+          "note": "H = -t sum_<ij> + ... + U sum n_up n_dn, t = 1, U = 8, t' = 0 ('pure'); 'Both open boundary conditions (OBC) and periodic boundary conditions (PBC) are adopted'; doping stated in the main text: 'In this work, we focus on the lightly doped regime with hole concentration of delta = 1/8' and 'We then benchmark the new NQS method on the doped pure Hubbard model under OBC' (so the 1/8 filling does not rest only on the match with Liu et al.'s cells). Lx x Ly printed, QMBL lists the short side first. Variational energy, own computation; no error bar printed anywhere ('Statistical uncertainties from Monte Carlo sampling are smaller than the marker size', Fig. 2 caption). No other row on the instance carries this number. RECORD ROW: holds the best variational value only because no other source is on this new instance; the same table prints DMRG -0.70550 and PEPS -0.7008(2) for 16 x 6, quoted from Liu et al. (PRL 134, 256502; Fig. 4(b) only, not in its SM tables or data release), and DMRG -0.70550 is lower than this NQS value. The NQS row itself is right; the record will move if Liu et al.'s 6 x 16 values are mined.",
+          "source_entry": "RP2-heg3d-hubbard-tv-heisenberg#7 (qmbl-verify 2026-11-10b)"
+        }
+      }
+    },
+    {
+      "energy": -52.09824,
+      "sigma": null,
+      "energy_variance": null,
+      "dof": 84,
+      "einf": 147,
+      "v_score": null,
+      "method": "HF",
+      "ansatz": null,
+      "method_detail": "",
+      "method_as_published": "Hartree-Fock",
+      "family": "mean field",
+      "bound_type": "variational",
+      "bound_type_reason": "variational ansatz at a stated size; energy is an upper bound (assigned during source reading)",
+      "reference": "Solving the Hubbard model with neural quantum states, Nature Communications, arXiv:2507.02644",
+      "peer_reviewed": true,
+      "source": "sweep-allresults-2026-11-29",
+      "provenance": "primary",
+      "verified": {
+        "checked_on": "2026-11-29",
+        "method": "source text of arXiv:2507.02644 read locally (arXiv HTML or pypdf layout text); value copied from the harvested cell and the text, no LLM transcription of numbers; single reading",
+        "reported_as": "-0.54269",
+        "note": "T S2 HF 16x6 | OBC, 1/8 doping, U=8, per site",
+        "secondary_of": null,
+        "second_read": {
+          "checked_on": "2026-11-29",
+          "scope": "value",
+          "method": "Nat. Commun. 17, 7838 (2026) Supplementary Information (41467_2026_74028_MOESM1_ESM.pdf, pypdf layout) and arXiv:2507.02644v2 PDF (pypdf layout): identical digits; Author Correction Nat. Commun. 17, 11000 read (changes only code availability and a symbol in Eq. 14)",
+          "location": "Supplementary Table 2 ('Benchmark energy in pure Hubbard model with OBC'), row Hartree-Fock, column 16x6",
+          "reported_as": "-0.54269",
+          "conversion": "-0.54269 x 96 = -52.09824",
+          "note": "H = -t sum c+c - t' sum c+c + U sum n_up n_dn (Eq. 1, no constant shift), t = 1, t' = 0, U = 8 ('The on-site Coulomb repulsion is fixed at U = 8'), OBC (caption); delta = 1/8 from the main text ('we focus on the lightly doped regime with hole concentration of delta = 1/8') and the table's PEPS/DMRG cells equal QMBL's Liu et al. rows at 1/8. Per site, no error bar printed ('Statistical uncertainties from Monte Carlo sampling are smaller than the marker size'). HF is the authors' own reference, not quoted (no citation; Liu et al. arXiv:2502.13454 prints no HF value); single determinant, variational. No duplicate on the instance. Reference string differs from the 2026-11-10 rows of the same paper ('Gu et al., ..., Nat. Commun. 17, 7838 (2026), arXiv:2507.02644, doi:10.1038/s41467-026-74028-6'): mechanical alignment suggested.",
+          "source_entry": "RP3-heisenberg-heg2d-hubbard#64"
+        }
+      }
+    }
+  ],
+  "coverage": [
+    {
+      "checked_on": "2026-11-11",
+      "method": "table harvest of cached arXiv sources (match_tables.mjs --all), every matched paper read for this instance",
+      "screened": [
+        "arXiv:2610.30321",
+        "arXiv:2611.04333",
+        "arXiv:2111.10420",
+        "arXiv:2606.00924",
+        "arXiv:2210.05871"
+      ],
+      "found": 0,
+      "note": "Only papers whose tables matched the instance by size were read; not a citation screen."
+    },
+    {
+      "checked_on": "2026-11-11",
+      "method": "citation screen of ketboard-hubbard: citing works from OpenAlex and Semantic Scholar (scripts/cited_by.mjs)",
+      "screened": [
+        "arXiv:2610.30321",
+        "arXiv:2611.04333",
+        "arXiv:2111.10420",
+        "arXiv:2606.00924",
+        "arXiv:2210.05871"
+      ],
+      "found": 0,
+      "note": "5 citing works, 5 on arXiv, 5 fetched; 5 read in full, 0 excluded by a text filter (no energy to four decimals, or no QMBL model named)."
+    },
+    {
+      "checked_on": "2026-11-26",
+      "method": "table harvest of cached arXiv sources (match_tables.mjs --all), every matched paper read for this instance",
+      "screened": [
+        "arXiv:2611.26604",
+        "arXiv:2611.16430",
+        "arXiv:2506.08329",
+        "arXiv:2602.02665"
+      ],
+      "found": 0,
+      "note": "Only papers whose tables matched the instance by size were read; not a citation screen."
+    }
+  ],
+  "url": "https://qmbl.org/i/Hubbard/rectangular-6x16_96_O_42_8/",
+  "per_site_divisor": 96,
+  "per_site_label": "E/site",
+  "best": {
+    "exact": null,
+    "variational": {
+      "energy": -67.49472,
+      "sigma": null,
+      "method": "VMC",
+      "ansatz": "transformer BF",
+      "method_detail": "MARCH",
+      "reference": "Gu et al., Solving the Hubbard model with neural quantum states, Nat. Commun. 17, 7838 (2026), arXiv:2507.02644, doi:10.1038/s41467-026-74028-6",
+      "bound_type": "variational",
+      "energy_per_site": -0.70307
+    },
+    "projected": null,
+    "extrapolated": null,
+    "approximate": null,
+    "below_exact": []
+  },
+  "no_best_reason": null,
+  "record": {
+    "energy": -67.49472,
+    "sigma": null,
+    "method": "VMC",
+    "ansatz": "transformer BF",
+    "method_detail": "MARCH",
+    "reference": "Gu et al., Solving the Hubbard model with neural quantum states, Nat. Commun. 17, 7838 (2026), arXiv:2507.02644, doi:10.1038/s41467-026-74028-6",
+    "bound_type": "variational",
+    "energy_per_site": -0.70307
+  },
+  "no_record_reason": null
+}
