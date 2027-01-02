@@ -1,0 +1,18 @@
+synthetic 0 435 45 PASS
+synthetic 1 276 28 PASS
+target 0 Molecule/C2H4-g3fefc6_q0_s0_augccpcv5z 120 15 PASS
+target 1 Molecule/C2H4-g3fefc6_q0_s0_augccpcvqz 120 15 PASS
+target 2 Molecule/C4H6-g7e886a_q0_s0_augccpcvqz 435 45 PASS
+target 3 Molecule/CH4-g622e3f_q0_s0_augccpcv5z 45 10 PASS
+target 4 Molecule/CH4-g622e3f_q0_s0_augccpcvqz 45 10 PASS
+target 5 Molecule/CH5N-gbc120a_q0_s0_augccpcvqz 153 21 PASS
+target 6 Molecule/CO-R2.173_q0_s0_augccpcv5z 91 1 PASS
+target 7 Molecule/H3N-g4865db_q0_s0_augccpcv5z 45 6 PASS
+target 8 Molecule/H3N-g4865db_q0_s0_augccpcvqz 45 6 PASS
+target 9 Molecule/HLi-R3.015_q0_s0_augccpcv5z 6 1 PASS
+target 10 Molecule/HLi-R3.015_q0_s0_augccpcvqz 6 1 PASS
+target 11 Molecule/Li2-R5.051_q0_s0_augccpcv5z 15 1 PASS
+target 12 Molecule/N2-R2.068_q0_s0_augccpcv5z 91 1 PASS
+target 13 Molecule/O3-ga30829_q0_s0_augccpcv5z 276 3 PASS
+target 14 Molecule/O3-ga30829_q0_s0_augccpcvqz 276 3 PASS
+PASS independent A actual 15 target rows 1769 electron pairs 139 nuclear pairs; 38/140 controls, Q= 8890072996 actual external bytes 188675
