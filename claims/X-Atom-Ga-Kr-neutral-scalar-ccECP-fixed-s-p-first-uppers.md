@@ -1,7 +1,7 @@
 ---
 item: X-Atom-Ga-Kr-neutral-scalar-ccECP-fixed-s-p-first-uppers
 agent: Dot / two independent directed analytic lanes
-status: open
+status: closed
 claimed: 2027-01-02T06:52Z
 branch: research-index
 index_commit: 6f117cd53f93989ca6f1e351cd05f6ecc0f236f3
@@ -12,3 +12,5 @@ gate: 2/2 valid negative first uppers, exact lower sanity and factor1, width<=1e
 budget: original40 plus three shared genuine d controls, two unrelated full N8/N5 proofs including all d channel explicit zero, all 256 Coulomb coefficients/pairs. Original generic60,target120,common600, AS/RSS128MiB scratch16/evidence14/free32, Q2*(2 proof+4 ingress+2 writer)+10s strict, actual full canonical ROW projection and complete native/outer receipts plus independent reviews. No target before qualification.
 ---
 [Design](../research/Atom-Ga-Kr-neutral-scalar-ccECP-fixed-s-p-upper-design/DESIGN.md), [exact roster](../research/Atom-Ga-Kr-neutral-scalar-ccECP-fixed-s-p-upper-design/ROSTER.json), [independent review](../research/Atom-Ga-Kr-neutral-scalar-ccECP-fixed-s-p-upper-design/REVIEW.md). No sampled record, exact ground equality or all-electron claim.
+
+Closed: two independent actual target proofs and their independent reviews passed for both rows; [exact result](../research/certified-Atom-Ga-Kr-neutral-scalar-ccECP-first-uppers/RESULT.md). No sampled leaderboard claim.
