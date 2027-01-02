@@ -1,0 +1,6 @@
+--- HEG8-LaneB-original-disabled-v1
++++ HEG8-LaneB-source-type-correction-prospective-unrebound
+@@ occupation ordered vector accumulation @@
+    if a!=b:vectors[delta(a,b)]+=1
++ vectors=dict(vectors)
+ h=histogram_from_vectors(vectors,up,dn);validate_pair_hist(vectors,h,up,dn)
