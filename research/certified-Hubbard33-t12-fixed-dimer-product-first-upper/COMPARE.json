@@ -1,0 +1,299 @@
+[
+  {
+    "id": "Hubbard/rectangular-12x16_192_P_84_8_t12_-0.2",
+    "A_ROW_SHA": "1f790264ec3fca8f0a1f0868febb5c376e28205839aab8223a1a6d3f91106190",
+    "B_ROW_SHA": "93c635c5d097ffa31d1b0686d658e98fe2dee41b844017491ff7b41b4243b21a",
+    "physical_upper": "-41/136",
+    "storage_total_upper": "-984/17",
+    "physical_lower": "-203289/250000",
+    "factor": 192
+  },
+  {
+    "id": "Hubbard/rectangular-16x32_512_P_224_8_t12_-0.2",
+    "A_ROW_SHA": "de35059a366311d343b8d3c2919e080df3be0b7005a70840353c3f2a761969b8",
+    "B_ROW_SHA": "fd66390121d69bae59965ea5cdd744165cc10a44e3fbc9be8c15230e2b98a9d2",
+    "physical_upper": "-41/136",
+    "storage_total_upper": "-2624/17",
+    "physical_lower": "-203599/250000",
+    "factor": 512
+  },
+  {
+    "id": "Hubbard/rectangular-6x40_240_P_105_12_t12_-0.1",
+    "A_ROW_SHA": "21a96a118f67f2e99116cc22199f61915b8392caba831834a65d0f16f0f7260a",
+    "B_ROW_SHA": "7ad22e77025d1b747ca35ec3b251dcaf004600227419828ba3b0f91432725aaa",
+    "physical_upper": "-73/296",
+    "storage_total_upper": "-2190/37",
+    "physical_lower": "-35577/50000",
+    "factor": 240
+  },
+  {
+    "id": "Hubbard/rectangular-6x40_240_P_105_12_t12_-0.2",
+    "A_ROW_SHA": "c1ce0beba2ee40f0e0efbf13c39b8b2b058f6a43ebf048f629bb0db834d68a32",
+    "B_ROW_SHA": "433ee6fd596990046715260a535e0ca122820547ee6013361b5caca0a83362a3",
+    "physical_upper": "-73/296",
+    "storage_total_upper": "-2190/37",
+    "physical_lower": "-3573/5000",
+    "factor": 240
+  },
+  {
+    "id": "Hubbard/rectangular-6x40_240_P_105_12_t12_-0.3",
+    "A_ROW_SHA": "583b70b075708049f4dbb2c6188c534efd5d7e59a22d5e3481eb8ae5281d1554",
+    "B_ROW_SHA": "f0858acb2f1c736147598c6395207f4876848e2333d68dd05eef256983f23789",
+    "physical_upper": "-73/296",
+    "storage_total_upper": "-2190/37",
+    "physical_lower": "-717661/1000000",
+    "factor": 240
+  },
+  {
+    "id": "Hubbard/rectangular-6x40_240_P_105_12_t12_-0.35",
+    "A_ROW_SHA": "073b0d980fdf30cde4fa121f075be8e6c1344fafe89fdf3dec443023b7f540e3",
+    "B_ROW_SHA": "2d4b6bb58da8e80f4e42f5ccd1216960356914a44a32b4a8655fcf3303d7251a",
+    "physical_upper": "-73/296",
+    "storage_total_upper": "-2190/37",
+    "physical_lower": "-72769/100000",
+    "factor": 240
+  },
+  {
+    "id": "Hubbard/rectangular-6x40_240_P_105_12_t12_-0.4",
+    "A_ROW_SHA": "804509c4c67e08c3ccb7cfe8c173671422a236823aa230ff555ac26aeb0bb42c",
+    "B_ROW_SHA": "bce2c08be699bc592f6760380cc2e63a6c32e383d1bdaf578035cf20468a6145",
+    "physical_upper": "-73/296",
+    "storage_total_upper": "-2190/37",
+    "physical_lower": "-18443/25000",
+    "factor": 240
+  },
+  {
+    "id": "Hubbard/rectangular-6x40_240_P_105_12_t12_-0.45",
+    "A_ROW_SHA": "dbcb1f5b9e7623d1df1c601c7cf9c58db467540282f5799456cd51b86a8878b5",
+    "B_ROW_SHA": "eb5c475fcda2b9e122b215ceecb002af85f96f7a3f302be95e75512acb213cbc",
+    "physical_upper": "-73/296",
+    "storage_total_upper": "-2190/37",
+    "physical_lower": "-747749/1000000",
+    "factor": 240
+  },
+  {
+    "id": "Hubbard/rectangular-6x40_240_P_105_12_t12_-0.5",
+    "A_ROW_SHA": "d9b556a2a4b200d9ef3e97f5d39841b387b9ff7530da8a6aae0d66c1ff9f9cb9",
+    "B_ROW_SHA": "cfb89bb8f24faea48bbded89ed472982500d55266a5710122e83a5a2cef0e4b9",
+    "physical_upper": "-73/296",
+    "storage_total_upper": "-2190/37",
+    "physical_lower": "-757779/1000000",
+    "factor": 240
+  },
+  {
+    "id": "Hubbard/rectangular-6x48_288_P_126_12_t12_-0.1",
+    "A_ROW_SHA": "2150164049c1b48735e423d5620aee26a71b7ea45bc84e18ae3b2bc2d3613c7d",
+    "B_ROW_SHA": "044f792eea2b8d35450f5045e36e90580c564aed04a075f0dd7dfb3aa16a164e",
+    "physical_upper": "-73/296",
+    "storage_total_upper": "-2628/37",
+    "physical_lower": "-355481/500000",
+    "factor": 288
+  },
+  {
+    "id": "Hubbard/rectangular-6x48_288_P_126_12_t12_-0.2",
+    "A_ROW_SHA": "c5b52ab4eb89eb5700ee43af2e8190dd9b827dcb598d0760c0036658f5e0fbcd",
+    "B_ROW_SHA": "bd144086e5dbdad281f2b915613da8751b3f6deccfc8c386c5b90f75ca8cc740",
+    "physical_upper": "-73/296",
+    "storage_total_upper": "-2628/37",
+    "physical_lower": "-71413/100000",
+    "factor": 288
+  },
+  {
+    "id": "Hubbard/rectangular-6x48_288_P_126_12_t12_-0.3",
+    "A_ROW_SHA": "dd3925e4c68c0f8a3365884a978ebcd024035ee7169222d778b59d9d36d76093",
+    "B_ROW_SHA": "56e729742b176bbb87e2aa53563406f679892cd20f139a6ac15accf60650a81a",
+    "physical_upper": "-73/296",
+    "storage_total_upper": "-2628/37",
+    "physical_lower": "-358649/500000",
+    "factor": 288
+  },
+  {
+    "id": "Hubbard/rectangular-6x48_288_P_126_12_t12_-0.35",
+    "A_ROW_SHA": "f36474ac2568ff6c94372adc415c7351df407d1c94ac9f6fd21a95d3416528c6",
+    "B_ROW_SHA": "e7ea382438e052285675bd9ba773f21c878e7e30882b38f84947f9b572ce7446",
+    "physical_upper": "-73/296",
+    "storage_total_upper": "-2628/37",
+    "physical_lower": "-727329/1000000",
+    "factor": 288
+  },
+  {
+    "id": "Hubbard/rectangular-6x48_288_P_126_12_t12_-0.4",
+    "A_ROW_SHA": "80f5e418097b0d185ae5d376690805121af9f9919610107d6296c55454fbe64a",
+    "B_ROW_SHA": "2b99f3828eeb6bc5dd36a6eee81a4b337a2a8350ea509eeaa85e6f45ca70ddc2",
+    "physical_upper": "-73/296",
+    "storage_total_upper": "-2628/37",
+    "physical_lower": "-9217/12500",
+    "factor": 288
+  },
+  {
+    "id": "Hubbard/rectangular-6x48_288_P_126_12_t12_-0.45",
+    "A_ROW_SHA": "859de6e720cd9cb80408f21e00fce34d0a5b484af4d5bfdb418641efa1821953",
+    "B_ROW_SHA": "8f38610af7198a96e01ba8d9f1a91903dd6f487067f522a50054553c745188a1",
+    "physical_upper": "-73/296",
+    "storage_total_upper": "-2628/37",
+    "physical_lower": "-747391/1000000",
+    "factor": 288
+  },
+  {
+    "id": "Hubbard/rectangular-6x48_288_P_126_12_t12_-0.5",
+    "A_ROW_SHA": "c66229594043565366d348ef3993f6497c06d96eb0709a7a0248bd85da663a9e",
+    "B_ROW_SHA": "b7c4de0064a78112b66f6a0a0b60be796fcd39079d436cf927bd02a83b926010",
+    "physical_upper": "-73/296",
+    "storage_total_upper": "-2628/37",
+    "physical_lower": "-378711/500000",
+    "factor": 288
+  },
+  {
+    "id": "Hubbard/rectangular-6x48_288_P_126_12_t12_0.05",
+    "A_ROW_SHA": "1bbec1e184e16c411aad4e4e75fdeda8b443a9f7b31a6373e87bfcbf090c2098",
+    "B_ROW_SHA": "dd8833465cc4931d1f610895a063ebe5ea723a82203a89bb9944e1dae437e5c2",
+    "physical_upper": "-73/296",
+    "storage_total_upper": "-2628/37",
+    "physical_lower": "-28507/40000",
+    "factor": 288
+  },
+  {
+    "id": "Hubbard/rectangular-6x48_288_P_126_12_t12_0.1",
+    "A_ROW_SHA": "3544e61956fd036ee28b60254ec023ed7900e974526709970dbaa28779cdc07e",
+    "B_ROW_SHA": "e4b460c3a4651ce1466175375859122c8b78513315431d36a18f31f0736054fd",
+    "physical_upper": "-73/296",
+    "storage_total_upper": "-2628/37",
+    "physical_lower": "-179389/250000",
+    "factor": 288
+  },
+  {
+    "id": "Hubbard/rectangular-6x48_288_P_126_12_t12_0.15",
+    "A_ROW_SHA": "d35b44fa825462b545db79a0ef668125d33915b7e9bce3a70d24e7b621d975d4",
+    "B_ROW_SHA": "57ba0227024d8802bd431d83a0887906bccbac018783e555e83cb98ead5a0785",
+    "physical_upper": "-73/296",
+    "storage_total_upper": "-2628/37",
+    "physical_lower": "-728511/1000000",
+    "factor": 288
+  },
+  {
+    "id": "Hubbard/rectangular-6x48_288_P_126_12_t12_0.2",
+    "A_ROW_SHA": "3f314690aa042e5a4719c531957cd83cb81e0fbd10246e89d4c6a14fff33ea4a",
+    "B_ROW_SHA": "14f1780536065d6648391bc61c5292c0f8d8044d7ebe459f897856f6a50c8982",
+    "physical_upper": "-73/296",
+    "storage_total_upper": "-2628/37",
+    "physical_lower": "-369733/500000",
+    "factor": 288
+  },
+  {
+    "id": "Hubbard/rectangular-6x48_288_P_126_12_t12_0.25",
+    "A_ROW_SHA": "f5a8162cad0bc4a66baed97cf141a38f1aa2015eca9e0419a114c0c746f93d07",
+    "B_ROW_SHA": "b4874eb758688365566a01fb441ba0aca7df5a784805f17a2e533ebe6a89d537",
+    "physical_upper": "-73/296",
+    "storage_total_upper": "-2628/37",
+    "physical_lower": "-750421/1000000",
+    "factor": 288
+  },
+  {
+    "id": "Hubbard/rectangular-8x10_80_P_35_8_t12_-0.2",
+    "A_ROW_SHA": "56b80d3d1626fe36c2043e39033f33b6722ac201befc76d51ae84ed59fb21446",
+    "B_ROW_SHA": "d67a8e350c768fd924cb6e1e310144a801a8e97a8c25d058cb1e3aff6d9ceb4d",
+    "physical_upper": "-41/136",
+    "storage_total_upper": "-410/17",
+    "physical_lower": "-798781/1000000",
+    "factor": 80
+  },
+  {
+    "id": "Hubbard/rectangular-8x16_128_P_56_8_t12_-0.2",
+    "A_ROW_SHA": "44ae69a62820a6f2be1f97ebf117c83c51e90ccb097b2272f6273121c1c58722",
+    "B_ROW_SHA": "dd3af2aa418519d04ea37cd60ecc4fef0a9732d4f9c3f4e049dbf4bea8522e48",
+    "physical_upper": "-41/136",
+    "storage_total_upper": "-656/17",
+    "physical_lower": "-407279/500000",
+    "factor": 128
+  },
+  {
+    "id": "Hubbard/rectangular-8x18_144_P_63_8_t12_-0.2",
+    "A_ROW_SHA": "88fc93794647ccf43bcfc0eaa70c76b11978afb4740f352d8bb983c99e87882e",
+    "B_ROW_SHA": "a2b5400a64091e0fa4013b1d954d2b9589f35e290b24f05a14acc8cb56dfbcb2",
+    "physical_upper": "-41/136",
+    "storage_total_upper": "-738/17",
+    "physical_lower": "-407631/500000",
+    "factor": 144
+  },
+  {
+    "id": "Hubbard/rectangular-8x20_160_P_70_8_t12_-0.2",
+    "A_ROW_SHA": "38221b815bc66e1fdcc2f598b0f775cfd4a30b293599e12109b435a28d001ca0",
+    "B_ROW_SHA": "789edd6f270920065978b2f9afdf5d5e5cfcda28c8ed69ca8bc990324c87d805",
+    "physical_upper": "-41/136",
+    "storage_total_upper": "-820/17",
+    "physical_lower": "-203639/250000",
+    "factor": 160
+  },
+  {
+    "id": "Hubbard/rectangular-8x24_192_P_84_8_t12_-0.2",
+    "A_ROW_SHA": "c16a6346b70db4c7026ba214c5a207340ae66ad77b3fda395d9cd0260cb6d105",
+    "B_ROW_SHA": "25de8595e811815cef5e9508d3052a4c3db8338a8f1257e87fd91937fdfb6a57",
+    "physical_upper": "-41/136",
+    "storage_total_upper": "-984/17",
+    "physical_lower": "-162927/200000",
+    "factor": 192
+  },
+  {
+    "id": "Hubbard/square_144_P_63_8_t12_-0.2",
+    "A_ROW_SHA": "38384078a4c2e724de2e8a87bcd0f8a2ae33352bf05cdf45ff351bc307f5d1ea",
+    "B_ROW_SHA": "13ddf0d173cf68b1e9d014880da91503915fab4357cbbe97d6c86e444a543670",
+    "physical_upper": "-41/136",
+    "storage_total_upper": "-738/17",
+    "physical_lower": "-203289/250000",
+    "factor": 144
+  },
+  {
+    "id": "Hubbard/square_256_P_112_8_t12_-0.1",
+    "A_ROW_SHA": "a3509b3f6ad0b753e1d236bf5907a2fd2b28b3fa0b96928cfc9d90c9b422aba0",
+    "B_ROW_SHA": "921308f2ff217b89eea2fcb077f8c8a1e50f383c94642f5d89557e512c64ede8",
+    "physical_upper": "-41/136",
+    "storage_total_upper": "-1312/17",
+    "physical_lower": "-12724/15625",
+    "factor": 256
+  },
+  {
+    "id": "Hubbard/square_256_P_112_8_t12_-0.2",
+    "A_ROW_SHA": "1ce70d525f0679fd26d3a5f4d43c434ee40359b612c89ae8dbe1f92fea3b3f59",
+    "B_ROW_SHA": "ee3a0ff084b2dcf0ce724d6399b8c85f0fcb94059e3f4b12b732d773e94755da",
+    "physical_upper": "-41/136",
+    "storage_total_upper": "-1312/17",
+    "physical_lower": "-203289/250000",
+    "factor": 256
+  },
+  {
+    "id": "Hubbard/square_256_P_112_8_t12_-0.3",
+    "A_ROW_SHA": "6d83388d2aaec6708157336ba86f262a7126759b1da3557a91e58c32c5379a1e",
+    "B_ROW_SHA": "f95737a58061b03087b0e4b0ef3595c4d358d64812fd8f8760c205954310ae74",
+    "physical_upper": "-41/136",
+    "storage_total_upper": "-1312/17",
+    "physical_lower": "-821579/1000000",
+    "factor": 256
+  },
+  {
+    "id": "Hubbard/square_400_P_175_8_t12_-0.2",
+    "A_ROW_SHA": "75830623be357302b3d3175ead4aba9bfc86d40da1af30f902a69eecf19acf48",
+    "B_ROW_SHA": "0936e4cf6d8b01b503867cf4cbf0ab27b309c25f917757fb4fafb1b40010908a",
+    "physical_upper": "-41/136",
+    "storage_total_upper": "-2050/17",
+    "physical_lower": "-813843/1000000",
+    "factor": 400
+  },
+  {
+    "id": "Hubbard/square_576_P_252_8_t12_-0.2",
+    "A_ROW_SHA": "39e95bb1e44a80cc10437b5f7a801ad2c73540718116500c13ebabb3e63f527d",
+    "B_ROW_SHA": "d145eba627e1c377cb1e52192ade037555b4077fd659e18712fa0c32d1d0315f",
+    "physical_upper": "-41/136",
+    "storage_total_upper": "-2952/17",
+    "physical_lower": "-406579/500000",
+    "factor": 576
+  },
+  {
+    "id": "Hubbard/square_64_P_28_8_t12_-0.2",
+    "A_ROW_SHA": "95a917c1b4d4f22fd43c716f0e8a9f2fe12175d5d08145167e434f9842ccf2e9",
+    "B_ROW_SHA": "ab81a2f9c4773ca12ec1ef69c6bf44ddc4a5812084e770d4f369011e17205387",
+    "physical_upper": "-41/136",
+    "storage_total_upper": "-328/17",
+    "physical_lower": "-798523/1000000",
+    "factor": 64
+  }
+]

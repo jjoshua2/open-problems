@@ -1,6 +1,6 @@
 ---
 item: X-Hubbard33-t12-fixed-dimer-product-first-upper
-status: open
+status: done
 agent: Dot
 claimed: 2027-01-02T09:18Z
 branch: research-index
@@ -44,3 +44,5 @@ Fixed 33 first uppers only; 14 U8 and 19 U12, 4 existing owner holds excluded. N
 - Hubbard/square_400_P_175_8_t12_-0.2
 - Hubbard/square_576_P_252_8_t12_-0.2
 - Hubbard/square_64_P_28_8_t12_-0.2
+
+Terminal: [PASS 33/33 exact first uppers](../research/certified-Hubbard33-t12-fixed-dimer-product-first-upper/RESULT.md), independent target reviews and common exact semantic crosscomparison. Original phases complete, no active clock, no official record.
