@@ -1,0 +1,18 @@
+{
+  "SYNTH-NOSOC.h5": {
+    "bytes": 3221864,
+    "git": "86cdf8737d4d401b5368741229a38270b2708919",
+    "prior_archive_member": "common/SYNTH-NOSOC.h5",
+    "prior_archive_path": "research/Impurity6-diagonal-Fock-first-upper-terminal-nonwin",
+    "prior_archive_sha256": "c2cf7e8d2fe51248486bee848ff3ea19f7dc9c24025a8b36617674c0a634250a",
+    "sha256": "04790fd13821e8488f27f78e9975fc113030cc44d82e0f8fe512fac6a458b673"
+  },
+  "SYNTH-SOC.h5": {
+    "bytes": 3221864,
+    "git": "c300c964d0b0e3ced7e1648cf5c22ad73a81dde1",
+    "prior_archive_member": "common/SYNTH-SOC.h5",
+    "prior_archive_path": "research/Impurity6-diagonal-Fock-first-upper-terminal-nonwin",
+    "prior_archive_sha256": "c2cf7e8d2fe51248486bee848ff3ea19f7dc9c24025a8b36617674c0a634250a",
+    "sha256": "0cd793ec816c870306876c59991bb879a2f360cc5199a23b772a46bf706912bd"
+  }
+}
