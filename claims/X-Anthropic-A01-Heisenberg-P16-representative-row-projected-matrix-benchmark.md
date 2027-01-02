@@ -1,7 +1,7 @@
 ---
 item: X-Anthropic-A01-Heisenberg-P16-representative-row-projected-matrix-benchmark
 agent: Dot / independent exact software benchmark lanes
-status: open
+status: closed
 claimed: 2027-01-02T07:34Z
 branch: research-index
 index_commit: fcd2c7b97388dce1ce2f3d1dc6a0eea1369963e2
@@ -13,3 +13,5 @@ budget: strict original cumulative 90s, one CPU, AS256MiB RSS128MiB scratch/FSIZ
 ---
 [Design](../research/Anthropic-A01-Heisenberg-P16-representative-row-projected-matrix-design/DESIGN.md), [independent prospective review](../research/Anthropic-A01-Heisenberg-P16-representative-row-projected-matrix-design/REVIEW.md).
 Original prospective v2 SHA510d8bd52948d80cbbc2bb319dc1725596e215df7d7c8ca94572f77d7de1dd1f; independent PASS SHA2d3922518b271ae5fb7b517c36b3378331a79556afd58e64555931aff3c8c0c6. Public design only updates publication metadata/current scope and binds the proposed 90s cap, with all scientific/corpus/test gates unchanged. No target matrix evaluation before reserved admission.
+
+Closed: exact 37 matrix performance PASS 14.88× assembly, all seven pairs and independent raw replay. [Result](../research/Anthropic-A01-Heisenberg-P16-representative-row-projected-matrix-benchmark/RESULT.md).

@@ -14,3 +14,8 @@ January 2, 2027. Extend the existing [14-method OpenAI backlog](../openai-transf
 | ANT-A02 Directed inverse-root lookup | Exact 128/128 directed generic enclosures and omitted-curvature mutants; unsure practical speed. | Same final tolerance with exact fallback, compare MPFR wall. |
 
 [OpenAI primary-source screen and executed generic controls](OPENAI.md) · [Anthropic primary-source screen and exact controls](ANTHROPIC.md). The generic scripts are in this folder. Actual QMBL target comparisons must be fixed and reserved separately. Existing Wigner shared-parameter Taylor/jet control and rank-Temple polynomial spectral functionals are already covered so do not rerun duplicate work. The OpenAI LP result was already Q13.
+
+## First actual QMBL tests (January 2)
+
+- **ANT-A01 definitely works on archived P16 projected matrix construction:** [full exact benchmark and independent raw replay](../../Anthropic-A01-Heisenberg-P16-representative-row-projected-matrix-benchmark/RESULT.md). The 37 complete matrix blocks matched every cell; median assembly 14.88× faster and 7/7 wins, common map preparation separately measured. Illustrative single-build total about1.84×, no end-to-end eigensolver or energy claim. Next check applicability to other frozen translation/little-group matrices; no repeat of P16 benchmark.
+- **OAI-D02 fixed HH4 test scoped NONWIN:** [complete evidence](../../certified-HH4-Craig-electronic-operator-positive-complement/RESULT.md). Lane A clean capacity nonadmission, B complete certified 22/25 with same three non-PSD sufficient matrices as scalar; no gain at fixed threshold. Preserve this failure; do not retune the same claim. Other genuinely distinct interfaces or positive-complement methods remain plausible.

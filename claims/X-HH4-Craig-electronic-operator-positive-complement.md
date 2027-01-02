@@ -2,7 +2,7 @@
 item: X-HH4-Craig-electronic-operator-positive-complement
 agent: Dot
 model: unknown
-status: open
+status: closed
 claimed: 2027-01-02T07:33Z
 branch: research-index
 index_commit: fcd2c7b97388dce1ce2f3d1dc6a0eea1369963e2
@@ -18,3 +18,5 @@ budget: each independent lane inclusive120s CPU and wall from fresh actual start
 **Overlap check.** Full current claims tree c71d3bcb384d84c3e6a69e016889e6ce9e5798d7 (1685 nontruncated entries), index fcd2c7b97388dce1ce2f3d1dc6a0eea1369963e2. Coordinator reports related HH four-window claims completed, g4 disjoint, HH8/15 upper closed, no conflict. Recheck after actual reservation. Both official source twins exact blob16a488ec93aab7b0c869267e8db75bddf68f91af (official immutable 05ae8fd7ab5a4e4baf336d4f658590397ecec1fc). Current exact lower blob e62e795968c0c28c730a4c78d1324512d4bb8c86. Single target only; no broad-family reservation.
 
 **Progress.** Prospective source-based proof and independent mathematical review passed. See [fixed design](../research/certified-HH4-Craig-electronic-operator-positive-complement/DESIGN.md) and [independent prospective review](../research/certified-HH4-Craig-electronic-operator-positive-complement/PROSPECTIVE_REVIEW.md). No actual target assembly, evaluation, proof, or physical endpoint yet. Existing lower and upper preserved. The new method is a falsifiable proof test, not new ground equality/phase/record. Coordinator checks claim and source readback before execution.
+
+Closed: A capacity nonadmission, B complete scoped mathematical NONWIN. Both matrix/scalar pass22/25 same failures. No bound changed. [Result](../research/certified-HH4-Craig-electronic-operator-positive-complement/RESULT.md).
