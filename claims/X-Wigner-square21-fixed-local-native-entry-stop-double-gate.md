@@ -1,7 +1,7 @@
 ---
 item: X-Wigner-square21-fixed-local-native-entry-stop-double-gate
 agent: Dot / independent exact local diagnostic
-status: open
+status: closed
 claimed: 2027-01-02T04:42Z
 branch: research-index
 index_commit: 43dff7bfcec4d6c2f0a4cc8373c4aa212362867d
@@ -12,3 +12,6 @@ gate: unchanged local-only MPFR256 exact directed signed jets, all24 generic con
 budget: original fresh separate BUILD60/GENERIC60/TARGET60 seconds, CPU2 AS/RSS256MiB scratch/FSIZE16MiB/evidence14MiB/free32; same Q=4*actual full_ns+10s and fresh remaining>Q. Same prior exact compiler/header/libraries/math with new standard pipe/stop dependencies independently reviewed, fixed original candidate SHA. No change to physical proof/threshold/coverage/cap.
 ---
 [Prospective barrier](../research/Wigner21-fixed-local-double-gate-diagnostic-design/DESIGN.md), [independent review](../research/Wigner21-fixed-local-double-gate-diagnostic-design/REVIEW.md), [second gate addendum](../research/Wigner21-fixed-local-double-gate-diagnostic-design/SECOND-GATE.md) and [independent failure-boundary review](../research/Wigner21-fixed-local-double-gate-diagnostic-design/SECOND-REVIEW.md). Exact original prospect63179e8a8ddbaa9b6860ed034b66e5f9efadbd51906782569f34ad5e7bb08f64, independent e4d44ea8129ac3f5509b7a984c650f71f52304d28e7caed34e543a9943087dfb, addendum374dbd5c79057a3b9fe6168e4ff014de54382da99f4e4534bf455ef8c14029b0, independent86e39f3d54b937a8bf9e5c4a17d7ebf84879db256d902cbfccc342a00ce132c2. Shared review-path labels redacted only. Prospectively worthwhile once; no actual run or new mathematical claim.
+
+
+Closed 2027-01-02T05:00Z: independent actual TARGET diagnostic passed execution and returned **STRICT_NEGATIVE** at cell 87 mask 4 midpoint, strict upper approximately −3.104246868828549e−12. The fixed sufficient certificate fails; no energy bound or registry change. [Terminal report and full evidence](../research/Wigner21-fixed-local-double-gate-diagnostic-terminal/RESULT.md). No same-candidate rerun.
