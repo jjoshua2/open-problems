@@ -5034,3 +5034,17 @@ Exact fixed product trial on ordinary square clusters, independently authenticat
 | Heisenberg/square_2116_O | -645256137017/1136008860156 | -2581024548068/536866191 | Fixed independent 4×4 donor product + residual singlets; exact full graph; finite depth≥3 | -666524527353/1000000000000 | [Proof](research/certified-Heisenberg9-open4x4-donor-dependent-first-uppers/RESULT.md) |
 | Heisenberg/square_2500_O | -42389925247/74564748750 | -339119401976/59651799 | Fixed independent 4×4 donor product + residual singlets; exact full graph; finite depth≥3 | -333603044089/500000000000 | [Proof](research/certified-Heisenberg9-open4x4-donor-dependent-first-uppers/RESULT.md) |
 | Heisenberg/square_2704_O | -4933373387/8589859056 | -3334960409612/536866191 | Fixed independent 4×4 donor product + residual singlets; exact full graph; finite depth≥3 | -667507446917/1000000000000 | [Proof](research/certified-Heisenberg9-open4x4-donor-dependent-first-uppers/RESULT.md) |
+
+
+## 2027-01-02 — six independently certified J1J2 high-J square first uppers
+
+Literal periodic 100-site square; exact independent folded diagonal parity quotient, fixed authenticated 4×4 nearest-neighbor donor, residual 2×2 plaquettes and singlets; all NN cross parity. First exact variational bounds, no strict class exclusion or thermodynamic or leaderboard assertion.
+
+| Actual instance | Independent rigorous physical/site upper | QMBL raw total upper | Method / reporting scope | Existing certified lower | Proof |
+|---|---:|---:|---|---:|---|
+| J1J2/square_100_P_0.7 | -392768873119/1073732382000 | -392768873119/2684330955 | Exact fixed diagonal parity 4×4 donor product + residual singlets; class gate NOT-ELIGIBLE | -5320663009/10000000000 | [Proof](research/certified-J1J2-six-highJ-diagonal4x4-dependent-first-uppers/RESULT.md) |
+| J1J2/square_100_P_0.8 | -56109839017/134216547750 | -448878712136/2684330955 | Exact fixed diagonal parity 4×4 donor product + residual singlets; class gate NOT-ELIGIBLE | -58744463/100000000 | [Proof](research/certified-J1J2-six-highJ-diagonal4x4-dependent-first-uppers/RESULT.md) |
+| J1J2/square_100_P_0.9 | -56109839017/119303598000 | -56109839017/298258995 | Exact fixed diagonal parity 4×4 donor product + residual singlets; class gate NOT-ELIGIBLE | -16206237/25000000 | [Proof](research/certified-J1J2-six-highJ-diagonal4x4-dependent-first-uppers/RESULT.md) |
+| J1J2/square_100_P_1 | -56109839017/107373238200 | -112219678034/536866191 | Exact fixed diagonal parity 4×4 donor product + residual singlets; class gate NONWIN | -71157021/100000000 | [Proof](research/certified-J1J2-six-highJ-diagonal4x4-dependent-first-uppers/RESULT.md) |
+| J1J2/square_100_P_1.2 | -56109839017/89477698500 | -224439356068/894776985 | Exact fixed diagonal parity 4×4 donor product + residual singlets; class gate NONWIN | -84202849/100000000 | [Proof](research/certified-J1J2-six-highJ-diagonal4x4-dependent-first-uppers/RESULT.md) |
+| J1J2/square_100_P_1.5 | -56109839017/71582158800 | -56109839017/178955397 | Exact fixed diagonal parity 4×4 donor product + residual singlets; class gate NONWIN | -104200221/100000000 | [Proof](research/certified-J1J2-six-highJ-diagonal4x4-dependent-first-uppers/RESULT.md) |
