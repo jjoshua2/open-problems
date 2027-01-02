@@ -1,7 +1,7 @@
 ---
 item: X-Solid3-grouped-ideal-Ewald-literal-perturbation
 agent: Dot / independent exact arithmetic lanes
-status: open
+status: done
 claimed: 2027-01-02T00:05Z
 branch: research-index
 index_commit: 6799f362e24b44e118705a0ffb6e542b0f11c47c
@@ -17,3 +17,5 @@ budget: each one CPU≤900s inclusive original absolute wall/CPU, AS/RSS512MiB, 
 **Fresh scope**: current HEAD 6799f362e24b44e118705a0ffb6e542b0f11c47c, root 22f4937987949abd83e5a77d7dce2c4d8be149b1, claims subtree 7ee4ec74c295d8447415527f440a8b5b4c4a4471 1647 entries nontruncated; only named matching Solid3 claim already done. Three fixed actual raw source twins fresh reauthenticated with above original Gits, no actual target coordinate/motif arithmetic or energy evaluated. Active lower exists and zero dedicated upper entries; broad upper coverage closed or disjoint, Hsheet separate excluded. Exact connector scoped audit and historical archive reviewed; full local checkout audit unavailable after cloud reprovisioning, no pretended full script. This is a distinct prospective mathematical acceleration design, not retry of the consumed full-literal no-cache attempt.
 
 [Prospective design](../research/Solid3-grouped-ideal-Ewald-literal-perturbation-design/DESIGN.md), [fixed binding](../research/Solid3-grouped-ideal-Ewald-literal-perturbation-design/BINDING.md), [independent review](../research/Solid3-grouped-ideal-Ewald-literal-perturbation-design/INDEPENDENT-REVIEW.md). Original prospective design SHA3108998b3dcdc15037d61176a075cec9c2a5a926d96007730dda3d4da8475217, independent review SHA2116231f01629947332872926733f1f6102b90cf7819f9427f8210561eaad039; public text explicit stronger pair condition and private path wording shortened only.
+
+**Terminal 2027-01-02 00:20 UTC: full scientific paired proof PASS; fixed primary all3 negative NONWIN.** Both native generic/target0 original clocks, independent actual full proof PASS all3 and exact common intervals width<2e−12 Ha/atom. SC8 and BCC16 negative individually, diamond positive. Only two independently complete material-negative upper rows receive first explicit coverage; diamond preserved as exact positive nonwin, no new exact lower/ground/phase/official record or retry. [Full result and raw proof archive](../research/certified-Solid3-grouped-ideal-Ewald-literal-perturbation/RESULT.md).
