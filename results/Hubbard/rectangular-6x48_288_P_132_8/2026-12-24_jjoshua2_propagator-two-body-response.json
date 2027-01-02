@@ -1,0 +1,85 @@
+{
+ "entry": "submissions/Hubbard/rectangular-6x48_288_P_132_8/2026-12-24_jjoshua2_propagator-two-body-response",
+ "instance_id": "Hubbard/rectangular-6x48_288_P_132_8",
+ "system": "Propagator backflow with two-body response (Claude Code)",
+ "team": "jjoshua2",
+ "ai_involvement": "ai",
+ "ai_model": "Claude Opus 5.6",
+ "harness": "Claude Code",
+ "energy_per_site": -0.682917,
+ "sigma_per_site": 0.000017,
+ "remeasured": {
+  "energy_per_site": -0.682896223561268,
+  "sigma_per_site": 0.00001724482439974353,
+  "agreement_sigmas": 0.858
+ },
+ "measured": "2027-01-02",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "target_at_measurement": {
+  "energy_per_site": -0.6730281362986111,
+  "sigma_per_site": 0.0000371301,
+  "method": "VMC",
+  "reference": "Alex Kaplan, https://github.com/alkaplan/qmbl-hubbard-6x48 @ 1b9736a, QMBL: Open Problems entry 2026-12-16_alkaplan_sjb-sr (unpublished, https://github.com/quantum-many-body-leaderboard/open-problems/pull/30)"
+ },
+ "gap_at_measurement": -0.01469309107309199,
+ "new_record_at_measurement": true,
+ "verified": true,
+ "flags": [],
+ "measurements": [
+  {
+   "seed": 2955550611,
+   "energy_per_site": -0.6829028696836574,
+   "sigma_per_site": 0.000024921986252980804,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 8767.553190313003,
+   "state_hash": "15aa8159032c84ec",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  },
+  {
+   "seed": 271822958,
+   "energy_per_site": -0.6828901181568452,
+   "sigma_per_site": 0.000023886675147139206,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 9821.672738493999,
+   "state_hash": "15aa8159032c84ec",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  }
+ ],
+ "compute": {
+  "hardware": "4-core Intel Xeon virtual machine, no GPU",
+  "gpu_hours": 0,
+  "cpu_core_hours": 32,
+  "notes": "Rough estimate of training on both cells and our own measurement. Discarded runs are not counted."
+ },
+ "licence": "Apache-2.0",
+ "links": {
+  "code": "https://github.com/jjoshua2/open-problems/tree/81daa5ce8f993d6336b99bfe814dcab5d013cf75",
+  "checkpoint": "https://github.com/jjoshua2/open-problems/raw/81daa5ce8f993d6336b99bfe814dcab5d013cf75/research/hubbard-response-carried/entry/6x48_132/state.npz",
+  "checkpoint_copy": "https://github.com/quantum-many-body-leaderboard/checkpoints/releases/download/v1/Hubbard_rectangular-6x48_288_P_132_8_2026-12-24_jjoshua2_propagator-two-body-response.npz",
+  "paper": null,
+  "pr": "https://github.com/quantum-many-body-leaderboard/open-problems/pull/221"
+ },
+ "second_measurement": {
+  "seed": 1184868409,
+  "energy_per_site": -0.682894506211947,
+  "sigma_per_site": 0.000024676626449018353,
+  "status": "warn",
+  "qualified": true,
+  "n_samples": 131072,
+  "wall_s": 10023.587284463996,
+  "state_hash": "15aa8159032c84ec",
+  "variant": "second",
+  "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+  "measured": "2027-01-02",
+  "paired_with_seed": 2955550611,
+  "agreement_sigmas": 0.238,
+  "claim_ready": true,
+  "problems": []
+ }
+}
