@@ -1,7 +1,7 @@
 ---
 item: X-Square79-first-upper-polarized-plaquette-product
 agent: Dot / independent exact finite arithmetic lanes
-status: open
+status: done
 claimed: 2027-01-02T03:16Z
 branch: research-index
 index_commit: e0adcf8e7b50bb5c34342c26fad279cfcceefcc9
@@ -14,3 +14,6 @@ gate: all79 actual literal sources and active lower/upper absence, independent e
 budget: two one-CPU independent 300s each inclusive original generic qualification/actual target/independent review and freeze; 128MiB AS/RSS, 32MiB file/scratch, strict28MiB projected evidence per lane; 130 O/P unrelated complete largest-shape tests and full input/writer capacity; shared literal NN+NNN cache41 exact (otherwise fail if forecast not recalculated before actual admission). No retry or clock reset.
 ---
 Fresh complete claims tree 6527d11fa5cd0765304adecc1fdf50290e2bd176 1662 names, latest head e0adcf8e7b50bb5c34342c26fad279cfcceefcc9; prior source/overlap prospective reviewed exact current 79 first-coverage candidates and all conservative exclusions. Live official main and exact active ledgers unchanged. Exact roster SHA256 610847a1e6323ae5bab4249d393bbf5b8b9c05cf501d3a07abcec4440da6e1ee; prospective design original SHAa04d12b4f0706ecd7dd67c61e0e9ea674c76ecc0252b1cbc90a8de51851ed5a0, independent review original SHAb880d87c2e5cb79275327b4a7bee982bff6715456d9d8d3ae633ed75680d13a1. Fresh actual official raw source twins and review, required before target. No numerical target score or fit at reservation. [Design](../research/Square79-first-upper-plaquette-product-design/DESIGN.md), [literal roster](../research/Square79-first-upper-plaquette-product-design/ROSTER.csv), [independent review](../research/Square79-first-upper-plaquette-product-design/REVIEW.md).
+
+## Terminal complete dual actual PASS
+Both independent native0 target checkers and full actual reviews, exact 41 graph caches and all1185 candidate values/79 ordered raw rows byte-identical, negative and compatible current lower, factor4N. Registry adds79 first explicit uppers (38 J1J2/41 Heisenberg), no official record or phase claim. [Complete evidence](../research/certified-Square79-fixed-polarized-plaquette-first-uppers/RESULT.md). All prior upper IDs preserved, coverage1069/1868, all lower unchanged.
