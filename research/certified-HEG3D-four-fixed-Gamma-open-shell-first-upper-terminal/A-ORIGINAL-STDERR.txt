@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/tmp/HEG3D-four-LaneA-actual-20270102/checker.py", line 501, in <module>
+    main()
+  File "/tmp/HEG3D-four-LaneA-actual-20270102/checker.py", line 496, in main
+    if g:generic()
+         ^^^^^^^^^
+  File "/tmp/HEG3D-four-LaneA-actual-20270102/checker.py", line 415, in generic
+    details,cal=controls();recs=[];tim=[]
+                ^^^^^^^^^^
+  File "/tmp/HEG3D-four-LaneA-actual-20270102/checker.py", line 376, in controls
+    xi,_=ewald(lat,p);w=fun(p,xi);cal.append(w);ok(name,lambda:w['overlap'] is True)
+                        ^^^^^^^^^
+  File "/tmp/HEG3D-four-LaneA-actual-20270102/checker.py", line 267, in calibration_sc
+    return dict(id=s['instance_id'],source_sha=H('SC54-HF-OFFICIAL.json'),raw_contract_sha=H('SC54-HF-CONTRACT.txt'),norm=z,kinetic=t,signed_shells=hist(c),interval=ex(w),reference=[str(L),str(U)],overlap=True)
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'Fraction' object is not callable
