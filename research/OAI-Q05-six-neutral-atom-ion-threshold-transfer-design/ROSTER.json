@@ -1,0 +1,194 @@
+[
+  {
+    "id": "Atom/Co_q0_s3_none",
+    "git": "e04a951a7d56b6b73755c2d7a7bb14d8cf52aa84",
+    "sha": "b0a9e8c6b9ac5472ebb94659eea458bb186fd31de585ae54aa0742f1d2a1261a",
+    "bytes": 4756,
+    "params": {
+      "element": "Co",
+      "Z": 27,
+      "charge": 0,
+      "N_up": 15,
+      "N_dn": 12,
+      "basis": "none"
+    },
+    "boundary": "O",
+    "model": "Atom"
+  },
+  {
+    "id": "Atom/Co_q1_s2_none",
+    "git": "a296429c8e3006ef4821647ed09b81742625f639",
+    "sha": "084280556457cc65de82486c7df0adc6002b2261a5df74f79ddb40ee403769be",
+    "bytes": 4755,
+    "params": {
+      "element": "Co",
+      "Z": 27,
+      "charge": 1,
+      "N_up": 14,
+      "N_dn": 12,
+      "basis": "none"
+    },
+    "boundary": "O",
+    "model": "Atom"
+  },
+  {
+    "id": "Atom/Fe_q0_s4_none",
+    "git": "067d1c0d86a198b5f9b08975c3f5eaee117b1bc7",
+    "sha": "b91aff47d3c8273f30db942e6bf258be01e0b0a621da6c737090f40140119985",
+    "bytes": 14812,
+    "params": {
+      "element": "Fe",
+      "Z": 26,
+      "charge": 0,
+      "N_up": 15,
+      "N_dn": 11,
+      "basis": "none"
+    },
+    "boundary": "O",
+    "model": "Atom"
+  },
+  {
+    "id": "Atom/Fe_q1_s5_none",
+    "git": "5256906dd6f65e42199df42f54294c5e8f594af4",
+    "sha": "bf2221283ec7018177093e73b85138dbbcfe0132b6eb8ec31fdce61728b607ad",
+    "bytes": 14809,
+    "params": {
+      "element": "Fe",
+      "Z": 26,
+      "charge": 1,
+      "N_up": 15,
+      "N_dn": 10,
+      "basis": "none"
+    },
+    "boundary": "O",
+    "model": "Atom"
+  },
+  {
+    "id": "Atom/K_q0_s1_none",
+    "git": "8d6d6b2ac7560f5e8ac0569eaf90fc77f9fcb551",
+    "sha": "00e286e32e8f7af6fc34845b5d188596214b27d095e679f9581608739c80d639",
+    "bytes": 10317,
+    "params": {
+      "element": "K",
+      "Z": 19,
+      "charge": 0,
+      "N_up": 10,
+      "N_dn": 9,
+      "basis": "none"
+    },
+    "boundary": "O",
+    "model": "Atom"
+  },
+  {
+    "id": "Atom/K_q1_s0_none",
+    "git": "659c1c43c0d23f4ea5b5c7c82c9b2d8d3f507a02",
+    "sha": "d3d295224be6b28ad68891868bfa60bb14d8e305eeeb7e64b7bd85d8a65f1893",
+    "bytes": 10316,
+    "params": {
+      "element": "K",
+      "Z": 19,
+      "charge": 1,
+      "N_up": 9,
+      "N_dn": 9,
+      "basis": "none"
+    },
+    "boundary": "O",
+    "model": "Atom"
+  },
+  {
+    "id": "Atom/Ni_q0_s2_none",
+    "git": "f8df6ff638ddc28c78ba6384355255b280781d73",
+    "sha": "8e364d6567b2c3e94224364bedfb25ad9985cbffddbad13e82cd47bd05412f21",
+    "bytes": 4756,
+    "params": {
+      "element": "Ni",
+      "Z": 28,
+      "charge": 0,
+      "N_up": 15,
+      "N_dn": 13,
+      "basis": "none"
+    },
+    "boundary": "O",
+    "model": "Atom"
+  },
+  {
+    "id": "Atom/Ni_q1_s1_none",
+    "git": "2d5676f427b41836d2aab233ba152a11ed9c48c1",
+    "sha": "c643834832c144c4af681747a5ed650ddc5697bf0eeeb59a6a9a77903cff0ab9",
+    "bytes": 4755,
+    "params": {
+      "element": "Ni",
+      "Z": 28,
+      "charge": 1,
+      "N_up": 14,
+      "N_dn": 13,
+      "basis": "none"
+    },
+    "boundary": "O",
+    "model": "Atom"
+  },
+  {
+    "id": "Atom/V_q0_s3_none",
+    "git": "9e833015903fd926cd0191ee80ddbb5b91e24e5a",
+    "sha": "5b1d9b800fe82cf86087ed0b731d622eb069b6ba7e32816632de324f8b224e80",
+    "bytes": 4746,
+    "params": {
+      "element": "V",
+      "Z": 23,
+      "charge": 0,
+      "N_up": 13,
+      "N_dn": 10,
+      "basis": "none"
+    },
+    "boundary": "O",
+    "model": "Atom"
+  },
+  {
+    "id": "Atom/V_q1_s4_none",
+    "git": "9794617b59be98549589c06594d2076a5e99061f",
+    "sha": "54f98dece362695b1a153cacb1f65d045798f9e59a505771c0da240f5a64ebe5",
+    "bytes": 4744,
+    "params": {
+      "element": "V",
+      "Z": 23,
+      "charge": 1,
+      "N_up": 13,
+      "N_dn": 9,
+      "basis": "none"
+    },
+    "boundary": "O",
+    "model": "Atom"
+  },
+  {
+    "id": "Atom/Zn_q0_s0_none",
+    "git": "0d296c2ef0a42b4bc78988b7103d1d081dd5a0e8",
+    "sha": "61da241964e16226fa7b19093adaf1e4c7bedc9ffb05c6824ddd34d3702ee73d",
+    "bytes": 14812,
+    "params": {
+      "element": "Zn",
+      "Z": 30,
+      "charge": 0,
+      "N_up": 15,
+      "N_dn": 15,
+      "basis": "none"
+    },
+    "boundary": "O",
+    "model": "Atom"
+  },
+  {
+    "id": "Atom/Zn_q1_s1_none",
+    "git": "c94d0969463f2046c557e0d0abe5e32239438c2d",
+    "sha": "4d30ce72c08e0e800637dd3d40f520e457e4812231901e122ac8f44901f8a0af",
+    "bytes": 14808,
+    "params": {
+      "element": "Zn",
+      "Z": 30,
+      "charge": 1,
+      "N_up": 15,
+      "N_dn": 14,
+      "basis": "none"
+    },
+    "boundary": "O",
+    "model": "Atom"
+  }
+]
