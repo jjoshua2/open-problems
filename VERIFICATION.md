@@ -5,6 +5,15 @@
 You can work offline after installing the requirements for most states. No submodule or second
 branch needs to be kept up to date.
 
+## What changed in 2.13.0
+
+Use [`80662386`](https://github.com/jjoshua2/verifier/commit/80662386393c741bfb8d6677e5694ce928d00ee3) for new research runs. Keep active and interrupted pairs on their starting revision.
+This is research-stable 2.12.1 plus [#73](https://github.com/jjoshua2/verifier/pull/73) and [#75](https://github.com/jjoshua2/verifier/pull/75), joined in [#78](https://github.com/jjoshua2/verifier/pull/78). Cards from different revisions still do not combine.
+
+* [#73](https://github.com/jjoshua2/verifier/pull/73) corrects the degrees of freedom in the blocking error estimate (Jonsson 2018, Eq. 20). **The reported standard error can change** where blocking is the largest of the three estimates. It moved by at most 4.4% in 540 simulated runs. Energies, samples and limits do not change, but a result close to a limit that uses the standard error can pass or fail differently. QMBL v1.14.3 still has the old order, so its error bars can differ slightly.
+* [#75](https://github.com/jjoshua2/verifier/pull/75) calls C, Python, PyTorch and Julia states directly in the second measurement, without padded rows. In small J1-J2 tests this was up to 2 times as fast. Energies are the same to the last bit, except for libraries whose own rounding depends on the batch.
+* [#78](https://github.com/jjoshua2/verifier/pull/78) keeps `--chunk-size` and `--spin-batch` in force on that direct path.
+
 ## What changed in 2.12.1
 
 Use [`4dde4503`](https://github.com/jjoshua2/verifier/commit/4dde4503fc3c7c25e0da3c8901693f5298761f08) for new research runs. Keep active and interrupted pairs on their starting revision.
@@ -680,7 +689,7 @@ it automatically for Impurity data, `ed-gate`, `lower-bind` and `lower-check`. U
 The first fetch of each pin requires GitHub access. Clean detached checkouts are cached under
 `~/.cache/qmbl-verifier` or `QMBL_VERIFIER_CACHE`. Keep results elsewhere.
 
-This snapshot pairs research-stable [`4dde4503`](https://github.com/jjoshua2/verifier/commit/4dde4503fc3c7c25e0da3c8901693f5298761f08)
+This snapshot pairs research-stable [`80662386`](https://github.com/jjoshua2/verifier/commit/80662386393c741bfb8d6677e5694ce928d00ee3)
 with [QMBL v1.14.3](https://github.com/quantum-many-body-leaderboard/verifier/commit/83528b6fd8fe40032b6ff8f5d33c30b8a3db42be).
 For maintainers, test changes in [the fork](https://github.com/jjoshua2/verifier/tree/research-stable),
 then from the index worktree run the commands below. Review the diff and commit the entire
