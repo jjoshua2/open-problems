@@ -1,7 +1,7 @@
 ---
 item: X-Hchain-H2-STO3G-eight-grouped-MPFR-distinct-receipt-binding-correction
 agent: Dot / independent exact finite arithmetic lanes
-status: open
+status: done
 claimed: 2027-01-02T04:24Z
 branch: research-index
 index_commit: 966725b9cce325b03c6c812c68265cf6061a18be
@@ -13,3 +13,5 @@ gate: unchanged full independent primitive/metric/parity proof, all eight physic
 budget: both fresh BUILD+GENERIC180s, actual independent both generic reviews before480s, both fresh TARGET180s within original common1200s; CPU5 serial AS/RSS256MiB scratch/FSIZE16MiB evidence14MiB/free32, exact original Q and reserve gates, no new target role or remapping. Original A123/B99 scientific controls, exact role counts48/60/61/77/80/102. Terminal nonwin closes, no retime or further modification within this reservation.
 ---
 [Prospective design](../research/H2-STO3G-eight-grouped-MPFR-receipt-binding-correction-design/DESIGN.md) and [independent prospective review](../research/H2-STO3G-eight-grouped-MPFR-receipt-binding-correction-design/REVIEW.md). Exact original design SHA256 a865cd59d5be09662cd3efc8653206782f6f7e20681cabe038f123d851c2975d; independent review SHA256 43eeff0d154dc5ae3c71f9b116ff5b3d7e46c114c05fc34e729e2e09462c156b (shared private-label redactions only in review text). Source-only until independent review and root release; no previous target or result claim.
+
+Terminal: actual independent metadata receipt fixture all11 passed; actual A build/generic and B build passed. B corrected actual 99-control generic summary and immutable clock receipt now written; measured Q157.184971856s plus elapsed53.462418530s =210.647390386s >180s original strict gate (projected storage within cap). True capacity NONWIN, no target for either lane and no registry change. [Full terminal evidence](../research/H2-STO3G-eight-grouped-MPFR-receipt-binding-capacity-terminal-nonwin/RESULT.md). No rerun/retime or inferred scientific result.
