@@ -4682,3 +4682,14 @@ Two independent directed full-literal normalized fixed plane-wave determinant ce
 | HEG2D/square_37_P_37_0_5 | -12202021869/92500000000 | -12202021869/2500000000 | Fixed normalized Γ plane-wave determinant exact directed Ewald and exchange | -8369/50000 | [Proof](research/certified-HEG2D-rs5-six-residual-fixed-Gamma-determinant-uppers/RESULT.md) |
 | HEG2D/square_57_P_57_0_5 | -74272279459/570000000000 | -74272279459/10000000000 | Fixed normalized Γ plane-wave determinant exact directed Ewald and exchange | -167109/1000000 | [Proof](research/certified-HEG2D-rs5-six-residual-fixed-Gamma-determinant-uppers/RESULT.md) |
 | HEG2D/square_69_P_69_0_5 | -90579299881/690000000000 | -90579299881/10000000000 | Fixed normalized Γ plane-wave determinant exact directed Ewald and exchange | -167473/1000000 | [Proof](research/certified-HEG2D-rs5-six-residual-fixed-Gamma-determinant-uppers/RESULT.md) |
+
+## January 2 2027 — four historical molecular upper certificates reconciled
+
+Existing finite, exact Hamiltonian trial bounds with two independent source and archive audits; no new target solve. CO/N2 refined primary cached separate contraction with fresh strict alternate integral regeneration; Li2 cached separate directed integral/RDM evidence (not a fresh clean SP rebuild); LiH full independent signed ECP/geminal replay. O3 QZ held. [Evidence](research/historical-molecular-four-upper-registry-reconciliation-20270102/RESULT.md).
+
+| Instance | Physical upper (Ha/e) | Storage total upper (Ha) | Method | Physical lower (Ha/e) | Evidence |
+|---|---:|---:|---|---:|---|
+| Molecule/CO-R2.173_q0_s0_augccpcvqz | -16157673/2000000 | -113103711/1000000 | Historical exact core-valence correlated finite-basis | -3647437/400000 | [Proof](research/historical-molecular-four-upper-registry-reconciliation-20270102/RESULT.md) |
+| Molecule/HLi-R3.01392_q0_s0_none_stu | -781524870117/2000000000000 | -781524870117/1000000000000 | Historical exact signed Stuttgart CPP-free geminal | -1590524021386006147310747499709728550033023/1654427097810391700000000000000000000000000 | [Proof](research/historical-molecular-four-upper-registry-reconciliation-20270102/RESULT.md) |
+| Molecule/Li2-R5.051_q0_s0_augccpcvqz | -7485733/3000000 | -7485733/500000 | Historical exact SP correlated finite-basis, cached dual interval audit | -8895947/3000000 | [Proof](research/historical-molecular-four-upper-registry-reconciliation-20270102/RESULT.md) |
+| Molecule/N2-R2.068_q0_s0_augccpcvqz | -109330283/14000000 | -109330283/1000000 | Historical exact core-valence correlated finite-basis | -123286423/14000000 | [Proof](research/historical-molecular-four-upper-registry-reconciliation-20270102/RESULT.md) |

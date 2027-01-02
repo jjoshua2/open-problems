@@ -1,0 +1,5 @@
+# Historical molecular four upper reconciliation
+
+Two independent source and archive reviews PASS. No new trial optimization, numerical solve, energy record, or fresh certificate replay. Four distinct absent explicit uppers restored to the register, 1,236 → 1,240 of 1,868 matched lower+upper rows. All 1,868 lower bounds unchanged. Exact old registry blob efcf4c0551c747f546bb27e5a7fcf19fd319b37b; new cfed252b9f21644f127cfdc93eab531356f531ed (SHA256 de178ffa6e660fed3ac258052981ebfbba957babf652f10e2ddc395a9e30dd44); original bytes preserved, four rows appended, exact Fraction normalization and lower comparison checked. Source comparison and evidence custody documented in [source audit](SOURCE-AUDIT.md) and [independent second review](SECOND-REVIEW.md).
+
+CO and N2: refined common primary and independently freshly regenerated strict alternate upper. Li2: separately implemented directed interval and exact RDM audit, cached integral replay rather than a fresh clean integral rebuild. LiH: full independent signed ECP geminal replay. O3 QZ withheld due to partial historical independent integral evidence; no cross-basis inference. No new scientific claim.
