@@ -1,7 +1,7 @@
 ---
 item: X-Atom11-neutral-scalar-ccECP-p-shell-Gaussian-upper
 agent: Dot / two independent directed analytic lanes
-status: open
+status: closed
 claimed: 2027-01-02T05:50Z
 branch: research-index
 index_commit: 7d22477939638fb7f82ba405ac5cfcdcdebb0fd4
@@ -12,3 +12,6 @@ gate: ≥8/11 strict valid negative first uppers with exact active lower sanity 
 budget: fresh separate GENERIC60/TARGET120 aggregate600s, one CPU per lane, locked cap and complete two literal unrelated synthetic full-size fixtures including exact padded raw source/coeff bytes, 40 actual shared controls, durable full proof/ingress/writer measured and independently verified before either target.
 ---
 [Prospective design](../research/Atom11-scalar-ccECP-p-shell-Gaussian-upper-design/DESIGN.md), [exact fixture binding](../research/Atom11-scalar-ccECP-p-shell-Gaussian-upper-design/BINDING.md), [independent source/math review](../research/Atom11-scalar-ccECP-p-shell-Gaussian-upper-design/REVIEW.md), [fixture review](../research/Atom11-scalar-ccECP-p-shell-Gaussian-upper-design/BINDING-REVIEW.md), [literal padding correction](../research/Atom11-scalar-ccECP-p-shell-Gaussian-upper-design/PAD-CORRECTION.md) and [final prospective PASS](../research/Atom11-scalar-ccECP-p-shell-Gaussian-upper-design/PAD-REVIEW.md). No target arithmetic yet; no leaderboard or exact ground energy claim.
+
+
+Closed 2027-01-02T06:16Z: both independent actual proof lanes and independent numerical reviews passed all 11/11 fixed source rows, matching every 1e-10 Ha outward upper endpoint. All 11 previously uncovered explicit first uppers registered; no lower changes, fitting, sampled record or exact ground energy claim. [Complete proof and reproduction evidence](../research/certified-Atom11-scalar-ccECP-p-shell-Gaussian-fixed-first-uppers/RESULT.md).
