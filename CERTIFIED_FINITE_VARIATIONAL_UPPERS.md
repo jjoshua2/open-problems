@@ -4972,3 +4972,20 @@ Fixed normalized single-heavy s/p Gaussian determinant; exact full scalar ECP in
 | Molecule/HMg-R3.26866_q0_s1_none_ccecp | -7881897631/30000000000 | -7881897631/10000000000 | Fixed normalized one-heavy s/p Gaussian, literal scalar CCECP, open spin S_z=1/2 | -38332583306234919661634264369/19853125173724700400000000000 | [Proof](research/certified-Molecule9-residual-one-heavy-fixed-Gaussian-first-uppers/RESULT.md) |
 | Molecule/HMg-R3.26866_q0_s1_none_stu | -1395990311/6000000000 | -1395990311/2000000000 | Fixed normalized one-heavy s/p Gaussian, literal scalar STU, open spin S_z=1/2 | -18371972155654811877475895803/14889843880293525300000000000 | [Proof](research/certified-Molecule9-residual-one-heavy-fixed-Gaussian-first-uppers/RESULT.md) |
 | Molecule/HNa-R3.56667_q0_s0_none_stu | -234694069/10000000000 | -234694069/5000000000 | Fixed normalized one-heavy s/p Gaussian, literal scalar STU | -4499712635344557380181983628979185650099069/4963281293431175100000000000000000000000000 | [Proof](research/certified-Molecule9-residual-one-heavy-fixed-Gaussian-first-uppers/RESULT.md) |
+
+
+## January 2 2027 — nine fixed mixed-tile Shastry–Sutherland first rigorous upper bounds
+
+Independently certified finite exact product transfer using authenticated 8x8 open tile and empty plaquettes (six .8 rows), all-empty plaquette fallback at periodic L8, and diagonal singlets for two .7 rows. No variational leaderboard claim; six rigorous finite entanglement-depth exclusions and seven positive original-dimer triplet lower bounds are separate corollaries. [Proof](research/certified-Shastry9-fixed-mixed-tile-first-uppers/RESULT.md).
+
+| Instance | Physical upper (Jd/site) | Raw Pauli total upper (Jd) | Method | Physical lower (Jd/site) | Proof |
+|---|---:|---:|---|---:|---|
+| ShastrySutherland/square_64_P_J0.8_Jd1 | -2/5 | -512/5 | Exact empty plaquette product (periodic seam held) | -4584783/10000000 | [Proof](research/certified-Shastry9-fixed-mixed-tile-first-uppers/RESULT.md) |
+| ShastrySutherland/square_100_P_J0.8_Jd1 | -655736149/1562500000 | -655736149/3906250 | Exact authenticated 8x8 donor + empty plaquette product | -4584783/10000000 | [Proof](research/certified-Shastry9-fixed-mixed-tile-first-uppers/RESULT.md) |
+| ShastrySutherland/square_144_P_J0.8_Jd1 | -310245383/750000000 | -930736149/3906250 | Exact authenticated 8x8 donor + empty plaquette product | -4584783/10000000 | [Proof](research/certified-Shastry9-fixed-mixed-tile-first-uppers/RESULT.md) |
+| ShastrySutherland/square_196_P_J0.8_Jd1 | -1255736149/3062500000 | -1255736149/3906250 | Exact authenticated 8x8 donor + empty plaquette product | -4584783/10000000 | [Proof](research/certified-Shastry9-fixed-mixed-tile-first-uppers/RESULT.md) |
+| ShastrySutherland/square_256_P_J0.8_Jd1 | -430736149/1000000000 | -861472298/1953125 | Exact authenticated 8x8 donor + empty plaquette product | -4584783/10000000 | [Proof](research/certified-Shastry9-fixed-mixed-tile-first-uppers/RESULT.md) |
+| ShastrySutherland/square_324_P_J0.8_Jd1 | -178995383/421875000 | -1073972298/1953125 | Exact authenticated 8x8 donor + empty plaquette product | -4584783/10000000 | [Proof](research/certified-Shastry9-fixed-mixed-tile-first-uppers/RESULT.md) |
+| ShastrySutherland/square_400_O_J0.8_Jd1 | -655736149/1562500000 | -1311472298/1953125 | Exact authenticated 8x8 donor + empty plaquette product | -4584783/10000000 | [Proof](research/certified-Shastry9-fixed-mixed-tile-first-uppers/RESULT.md) |
+| ShastrySutherland/square_144_P_J0.7_Jd1 | -3/8 | -216 | Exact diagonal singlet product | -3995661/10000000 | [Proof](research/certified-Shastry9-fixed-mixed-tile-first-uppers/RESULT.md) |
+| ShastrySutherland/square_256_P_J0.7_Jd1 | -3/8 | -384 | Exact diagonal singlet product | -3995661/10000000 | [Proof](research/certified-Shastry9-fixed-mixed-tile-first-uppers/RESULT.md) |

@@ -1879,3 +1879,20 @@ The retained incoming bath-mode projector improves exact fixed-species ground-ei
 | Impurity/SB-DMFT-MT-HF_9 | (5,5) | 0.079286893 | 0.113106650 | 0.033819756 |
 | Impurity/SB-DMFT-MT-AHF_9 | (4,4) | 0.121949681 | 0.164365599 | 0.042415917 |
 | Impurity/SB-DMFT-MI-HF_10 | (6,5) | 0.008131106 | 0.015951284 | 0.007820178 |
+
+
+## January 2, 2027 · Finite Shastry–Sutherland entanglement depth and original-dimer triplets
+
+[Proof and independent evidence](research/certified-Shastry9-fixed-mixed-tile-first-uppers/RESULT.md). An exact fixed product witness built from the already independently certified open 8×8 tile plus empty plaquettes establishes upper bounds for six finite J/Jd=0.8 systems strictly below the 2-producible floor −41/100 Jd/site; **every ground density operator has entanglement depth at least three** there. The torus class floor transfers to the literal open setup-B geometry by independent spin-twirl embedding. The separate 8×8 periodic fallback uses only empty plaquettes and does not exclude the 2-producible class. For each listed J/Jd=0.8 model, the mean original-dimer triplet probability in every ground state is at least the exact value below. The two .7 diagonal-product cases yield zero triplet lower and no class conclusion. No fixed-density phase, exact depth, or ground-energy equality is asserted.
+
+| Instance | Upper (Jd/site) | 2-producible excluded | Mean dimer triplet lower |
+|---|---:|---|---:|
+| ShastrySutherland/square_64_P_J0.8_Jd1 | -2/5 | Not established | 1/12 |
+| ShastrySutherland/square_100_P_J0.8_Jd1 | -655736149/1562500000 | Yes | 69798649/468750000 |
+| ShastrySutherland/square_144_P_J0.8_Jd1 | -310245383/750000000 | Yes | 28995383/225000000 |
+| ShastrySutherland/square_196_P_J0.8_Jd1 | -1255736149/3062500000 | Yes | 107298649/918750000 |
+| ShastrySutherland/square_256_P_J0.8_Jd1 | -430736149/1000000000 | Yes | 55736149/300000000 |
+| ShastrySutherland/square_324_P_J0.8_Jd1 | -178995383/421875000 | Yes | 10396129/63281250 |
+| ShastrySutherland/square_400_O_J0.8_Jd1 | -655736149/1562500000 | Yes | 34642399/421875000 |
+| ShastrySutherland/square_144_P_J0.7_Jd1 | -3/8 | Not established | 0 |
+| ShastrySutherland/square_256_P_J0.7_Jd1 | -3/8 | Not established | 0 |

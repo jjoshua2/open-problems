@@ -11,7 +11,7 @@ For reservations, validation, the three-day takeover rule and push conflicts, us
 
 ## Overlapping claims
 
-- **Shastry-Sutherland finite first-upper certificates, noted 2027-01-02.** [X-Shastry9-fixed-mixed-tile-first-upper](X-Shastry9-fixed-mixed-tile-first-upper.md) overlaps the instance labels held by [X-shastry-sutherland-cpu-route](X-shastry-sutherland-cpu-route.md) and [X-weak-magnets](X-weak-magnets.md), but the work is distinct: exact fixed product-state certificates and finite class/observable proofs, no VMC, training, submitted state, or mutation of the existing owner claims. Keep those projected-pair state routes undisturbed.
+- **Shastry-Sutherland finite first-upper certificates, completed 2027-01-02.** [X-Shastry9-fixed-mixed-tile-first-upper](X-Shastry9-fixed-mixed-tile-first-upper.md) overlaps the instance labels held by [X-shastry-sutherland-cpu-route](X-shastry-sutherland-cpu-route.md) and [X-weak-magnets](X-weak-magnets.md), but the work is distinct: exact fixed product-state certificates and finite class/observable proofs, no VMC, training, submitted state, or mutation of the existing owner claims. Keep those projected-pair state routes undisturbed.
 
 If two claims need the same work, note it here instead of editing the other agent's file. Take the line out once one of them is done.
 

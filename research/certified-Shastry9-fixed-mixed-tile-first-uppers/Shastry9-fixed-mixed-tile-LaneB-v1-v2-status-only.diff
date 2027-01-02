@@ -1,0 +1,20 @@
+--- v1
++++ v2
+@@ -230,7 +230,7 @@
+  t=triangles(L,b,nn,dd);triangle_valid(L,b,nn,dd,t)
+  e=embedding(L,nn,dd)if b=='O'else None
+  cl,ex=class_gate(j,u);trip=triplet(j,D,len(t[2]),N*u)
+- return dict(r,coords=coords(L),nn=nn,dimers=dd,blocks=bl,edge_classes=classes,upper_physical=fs(u),upper_total=fs(r['factor']*u),status='QUALIFIED',class_floor=cl,class_exclusion=ex,triplet_lower=fs(trip),proof=dict(local_singlet=local_d,local_plaquette=local_p,donor=donor,donor_dependency=dep,block_census=cnt,big=k,small=z,dimers=w,triangles=t[0],tip_counts=t[1],unused_nn=t[2],open_embedding=e))
++ return dict(r,coords=coords(L),nn=nn,dimers=dd,blocks=bl,edge_classes=classes,upper_physical=fs(u),upper_total=fs(r['factor']*u),status='PASS',class_floor=cl,class_exclusion=ex,triplet_lower=fs(trip),proof=dict(local_singlet=local_d,local_plaquette=local_p,donor=donor,donor_dependency=dep,block_census=cnt,big=k,small=z,dimers=w,triangles=t[0],tip_counts=t[1],unused_nn=t[2],open_embedding=e))
+ def roster():
+  z=J('ROSTER.json');need(z['status']=='SOURCE-ONLY; OWNER CHECK REQUIRED' and tuple(r['id']for r in z['rows'])==IDS,'SOURCE_SCOPE');return z['rows']
+ def registry_check(rr):
+@@ -367,7 +367,7 @@
+   guard((9-i)*cap+65536);a,b,h=[read(f'SOURCE-{i}-{k}.json')for k in ('main','pin','historical')];m=source(a,b,h,r,False);v,dep=donor_archive();row=complete(m,v,dep);guard()
+   need(len(canon(row))<=cap,'fixed ROW byte reserve');h,n=write(f'ROW-{i}.json',row);guard((8-i)*cap+65536)
+   out.append({k:row[k]for k in ('id','status','upper_total','upper_physical','class_exclusion','triplet_lower')}|{'row_sha':h,'bytes':n})
+- need(len(out)==9 and [r['id']for r in out]==list(IDS)and all(r['status']=='QUALIFIED'for r in out),'target census')
++ need(len(out)==9 and [r['id']for r in out]==list(IDS)and all(r['status']=='PASS'for r in out),'target census')
+  v=dict(status='PASS',claim_commit=C,audit=AUD,lane=LANE,phase='target',rows=out,qualified_count=9);need(len(canon(v))<=65536,'target summary reserve');write('TARGET.json',v)
+  need(set(x.name for x in Path('.').iterdir())==TPRE|{'PRELOCK-TARGET.sha256','AUTH-TARGET.json','TARGET.stdout','TARGET.stderr','TARGET.json'}|{f'ROW-{i}.json'for i in range(9)},'target roles');return 0
+ def main():
