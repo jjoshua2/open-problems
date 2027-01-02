@@ -4894,3 +4894,15 @@ Fixed normalized occupied s/p Cartesian Gaussian determinant at a=1/16 in the li
 | Atom/S_q0_s2_none_stu | -67207719299/10000000000 | -67207719299/10000000000 | Fixed normalized s/p Gaussian, scalar STU, independent directed | -140663432311263268969740119/11678308925720412000000000 | [Proof](research/certified-Atom22-BFD-STU-neutral-scalar-p-shell-Gaussian-first-uppers/RESULT.md) |
 | Atom/Si_q0_s2_none_bfd | -30353394979/10000000000 | -30353394979/10000000000 | Fixed normalized s/p Gaussian, scalar BFD, independent directed | -480643513135146949806359399/107205355297362618187500000 | [Proof](research/certified-Atom22-BFD-STU-neutral-scalar-p-shell-Gaussian-first-uppers/RESULT.md) |
 | Atom/Si_q0_s2_none_stu | -29916730541/10000000000 | -29916730541/10000000000 | Fixed normalized s/p Gaussian, scalar STU, independent directed | -52878113826422675850788555669/11761958981196355824000000000 | [Proof](research/certified-Atom22-BFD-STU-neutral-scalar-p-shell-Gaussian-first-uppers/RESULT.md) |
+
+
+## January 2 2027 — four residual PA and tilted Hubbard fixed-dimer first rigorous upper bounds
+
+Literal antiperiodic square and uniquely determined tilted periodic geometry, normalized local fixed-charge dimer Slater/Fock product with all labeled hopping terms checked and interblock expectations zero. Independent directional quotient and HNF/all-pairs signed graph and bitset/occupation CAR calculations. No optimization, ground precision or official record. [Proof](research/certified-Hubbard4-PA-tilted288-fixed-dimer-first-uppers/RESULT.md).
+
+| Instance | Physical upper (t/site) | Raw storage total upper (t) | Method | Physical lower (t/site) | Proof |
+|---|---:|---:|---|---:|---|
+| Hubbard/square_256_PA_107_8_t12 | -701/2176 | -1402/17 | Fixed local dimer charge-sector product, exact signed geometry and CAR | -175619/200000 | [Proof](research/certified-Hubbard4-PA-tilted288-fixed-dimer-first-uppers/RESULT.md) |
+| Hubbard/square_288_P_120_2 | -1/2 | -144 | Fixed local dimer charge-sector product, exact signed geometry and CAR | -175397/125000 | [Proof](research/certified-Hubbard4-PA-tilted288-fixed-dimer-first-uppers/RESULT.md) |
+| Hubbard/square_288_P_120_4 | -13/30 | -624/5 | Fixed local dimer charge-sector product, exact signed geometry and CAR | -1205559/1000000 | [Proof](research/certified-Hubbard4-PA-tilted288-fixed-dimer-first-uppers/RESULT.md) |
+| Hubbard/square_288_P_120_6 | -11/30 | -528/5 | Fixed local dimer charge-sector product, exact signed geometry and CAR | -1071563/1000000 | [Proof](research/certified-Hubbard4-PA-tilted288-fixed-dimer-first-uppers/RESULT.md) |
