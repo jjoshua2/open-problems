@@ -1957,3 +1957,8 @@ The retained incoming bath-mode projector improves exact fixed-species ground-ei
 | Heisenberg/chain_24_P | -444583938189/1000000000000 | 69583938189/700000000000 | 0.0994 |
 | Heisenberg/chain_200_O | -109828993603/250000000000 | 16078993603/175000000000 | 0.0918 |
 | Heisenberg/chain_200_P | -109828993603/250000000000 | 16078993603/175000000000 | 0.0918 |
+
+
+## January 2, 2027 — Star24 entanglement depth at least three, including finite canonical Gibbs states
+
+Literal finite 24-spin isotropic J>0 star graph, topology-only triangle partition with bridge perfect matching. Exact weighted Schmidt-covariance two-producible energy floor −3/8 J/site is attained by the bridge-singlet product; independent exact paired-bridge product trial upper −211/536 J/site is strictly below it. **Every ground density operator has entanglement depth at least three.** The same holds for the ordinary full-Hilbert-space Gibbs density operator at every positive temperature k_B T/J ≤ 25/938, using finite Gibbs variational inequality and per-site entropy at most k_B ln 2 < 0.7 k_B. This is a sufficient finite-state witness, including mixed states, not a thermodynamic transition temperature or bulk phase. No assumed connectedness. [Exact proof and independent actual reviews](research/certified-Star24-six-spin-paired-bridge-depth/RESULT.md).

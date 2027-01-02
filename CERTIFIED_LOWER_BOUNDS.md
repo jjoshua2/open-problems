@@ -10146,3 +10146,12 @@ Two independent exact actual proof-only checkers certify a stronger finite topol
 | QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
 |---|---:|---:|---|---|
 | Heisenberg/star-2x2_24_P | -55519/100000 J/site | -166557/3125 | STAR24-TRIANGLE-BRIDGE-PROJECTION | ready; two independent exact actual topology-only proofs |
+
+
+## January 2, 2027 — Star24 exact six-spin local floor and paired bridge trial
+
+Two independent actual proof checkers establish a stronger topology-only lower bound on the same literal 24-spin finite star instance. The full six-spin integer local operator (K = 8 H_local/J) has a strictly positive shifted matrix in every popcount sector; its nearest lower integer shift has a negative pivot. Each triangle plus its three half-weight matched bridges covers the Hamiltonian exactly, giving E/site ≥ −61055513/120000000 J. A separate four-spin fixed paired-bridge normalized trial lowers the upper to −211/536. No connectedness or numerical ED input, exact ground equality, bulk phase, thermal critical point or sampled leaderboard claim. [Proof and independent checks](research/certified-Star24-six-spin-paired-bridge-depth/RESULT.md).
+
+| QMBL instance | Certified physical lower E/site | QMBL storage total lower E | Method/proof key | Status |
+|---|---:|---:|---|---|
+| Heisenberg/star-2x2_24_P | -61055513/120000000 J/site | -61055513/1250000 | STAR24-SIX-SPIN-EXACT-PAIRING | ready; two independent exact actual topology-only proofs |

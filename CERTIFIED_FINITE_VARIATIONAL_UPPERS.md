@@ -5125,3 +5125,12 @@ Both independent actual fixed normalized noCPP Gaussian evaluations agree on all
 | Molecule/H3N-cccbdbexp_q0_s0_none_ecepp | -1121071679/3200000000 | -1121071679/400000000 | Matched nonpositive CPP operator-order transfer; no CPP trial energy | -16231769603572666656064911200564121582612975819533937866847969453912420930072852013288421312102279578075273362363577722665898699478759520551585833187308279088326077465382140315770728016575049/2484896742141226092107885036253859406737009920132000559896710819695337114120355805218980892195182020644913577402657302078740845508694829580844237586213587454059781250000000000000000000000000 | [Proof](research/certified-eCEPP28-B256-lossless-proof-transport/RESULT.md) |
 | Molecule/HLi-R3.01392_q0_s0_none_eceppnocpp | -2876411041/20000000000 | -2876411041/10000000000 | Normalized fixed noCPP Gaussian trial | -7634212654000347596833811467/6509221368434328000000000000 | [Proof](research/certified-eCEPP28-B256-lossless-proof-transport/RESULT.md) |
 | Molecule/HLi-R3.01392_q0_s0_none_ecepp | -2876411041/20000000000 | -2876411041/10000000000 | Matched nonpositive CPP operator-order transfer; no CPP trial energy | -662703845809063148340671489689254046694440478945977394946971742729558501594228582022513896220434382507/539255584927311976613875007540959691210067216839138959003106645248160537593080677302433688000000000000 | [Proof](research/certified-eCEPP28-B256-lossless-proof-transport/RESULT.md) |
+
+
+## January 2, 2027 — Star24 fixed four-spin paired-bridge stronger upper
+
+Two independent exact actual proof-only implementations certify the normalized product of four-spin bridge-pair blocks; a loop-free contracted cubic multigraph admits at least four incident-edge pairs, with unpaired bridges in singlets. The two local four-spin block cases have zero boundary spin means and exact Rayleigh quotients, so their improvements compose without coordinate reconstruction. No connectedness assumption or exact ground/leaderboard claim. [Proof and independent checks](research/certified-Star24-six-spin-paired-bridge-depth/RESULT.md).
+
+| Actual instance | Certified physical/site upper | Storage total upper | Method / scope | Active certified physical lower | Proof |
+|---|---:|---:|---|---:|---|
+| Heisenberg/star-2x2_24_P | -211/536 | -2532/67 | Fixed normalized four-spin paired-bridge product; topology-only | -61055513/120000000 | [Proof](research/certified-Star24-six-spin-paired-bridge-depth/RESULT.md) |

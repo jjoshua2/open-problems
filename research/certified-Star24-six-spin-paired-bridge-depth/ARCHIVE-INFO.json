@@ -1,0 +1,29 @@
+{
+  "archive_bytes": 615749,
+  "archive_sha256": "2d849edb929eccb2c8cdfca80d04133a1c5309499aa6d6eb4414cf830a50d922",
+  "common_manifest_sha256": "07c7bc511dba17cb3015086a31183485d5612f92d79b2df0348124bc72d03d35",
+  "common_roles": 13,
+  "crosscompare_sha256": "bee19919e18ea0342c44ab74fb85f02cd93934af48a3a46d8cb5b3c0827d83c8",
+  "final_lane_roles": 20,
+  "members": 79,
+  "native": [
+    {
+      "HWM": 48832512,
+      "cpu_s": 0.19686399999999998,
+      "generic_sha": "a8c9f3deb24e9140ac9b9bc3a71bfa4fbb676e4c6fc6339bebc2634ea106df0b",
+      "lane": "A",
+      "native_sha": "214d6a2edeb99d35c442d1ef07253735d519f6bf0d3041b454e8a75428f1e2e3",
+      "samples": 12,
+      "target_sha": "c7c436d2083bed91e6d5ea92cfeaec96e250fb7f3f6600995e24df744f4dc744"
+    },
+    {
+      "HWM": 49373184,
+      "cpu_s": 0.217571,
+      "generic_sha": "de078cc41c535e7e8f6a1bbb81e9760eeb5766a77ecea02006b60e3642007401",
+      "lane": "B",
+      "native_sha": "9393417502ff87e356c33a17d7c336ebdb80632737b5237a6d17c345b8f252c0",
+      "samples": 13,
+      "target_sha": "3ab869fb45227c582e9adf0084da4cb154012f69c7ae6505b7f191500f908cf0"
+    }
+  ]
+}

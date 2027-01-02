@@ -2,7 +2,7 @@
 item: X-Star24-six-spin-paired-bridge-topology-depth
 agent: Dot / two independent exact proof checkers
 model: exact finite spin-1/2 Heisenberg at isotropic J>0
-status: open
+status: closed
 claimed: 2027-01-02T16:38:46Z
 branch: research-index
 index_commit: 0bc76821682b0e0bf65d810d23b1d5217b1d00ea
@@ -18,3 +18,7 @@ budget: two independent single native proof-only invocations, each original incl
 Exact topology only: complete triangle and half-weight incident bridges sum the Hamiltonian. K=8H_local/J, triangle Pauli-swap weight2, bridge1. Sector dimensions 1,6,15,20,15,6,1. Four-spin cases bridge edges (0,1),(2,3), triangle edge (0,2), optional extra triangle (1,3). p exact signed bridge singlets, v=(2I−K4)p, K4=4H_block/J; independent full vectors/norms/Rayleigh and spin-flip/popcount/zero means required. Cubic multigraph forest parity pairing at least M/3, no connectivity assumption. Weighted adjacency A/2≥−I from triangle and matching contribution; w=1. Pure/mixed two-producible floor attained by bridge product; strict witness from new U. Finite Gibbs variational inequality and entropy/site ≤k_B ln2<.7k_B, not a critical temperature, phase, or thermodynamic claim. T=0 ground-support separately. 
 
 Independent prospective source/math/scope review SHAe9091b31de2dfb33ef0aefe441fd409feefd33bac0cd3072bd9c6e0bc8b86c37. Current audited claims tree 193244cc8f2624d0eec3d1c362c20a75af4fbf6a complete 1733 nontruncated, sole delta since prior reviewed c479da740373292895b2bf24e28b18422facfd61 is closed disjoint eCEPP claim Git953af5cfca8b4e2f5ca4eaa2fe340f054dc50956. No owner additions/removals, Star prior closed Git1f0aa2cffc30d9cb8aba967270c2033c639852ef unchanged. Current lower Git e8f8566293a7b74728568867b4732eda69a91fd4 and upper a06a8b88053383503966f9c2dd5d1d34dc202ded; both exact Star rows unchanged. Physical state registers 9e629d16c1bc262f2d64bacedff3ce5b1563408d/f6e282951869e55ca27d3af96e9808c076f466db unchanged, no Star result. Exact prior source binding SHA dc0458f2c9b44c9b49fa79c2bde6fbd7d8f165c767e89182cd5934c120c22fad. Root replaces only <ROOT-ACTUAL-UTC> with actual UTC reservation timestamp and CAS validates exact head; not yet reserved.
+
+## Closed actual disposition — PASS (2027-01-02)
+
+Both independently reviewed original native runs passed (A receipt 214d6a2edeb99d35c442d1ef07253735d519f6bf0d3041b454e8a75428f1e2e3 and B receipt 9393417502ff87e356c33a17d7c336ebdb80632737b5237a6d17c345b8f252c0). Exact active lower −61055513/120000000 and upper −211/536 J/site, factor96 raw −61055513/1250000 and −2532/67. Two-producible mixed class floor −3/8; topology-only depth≥3 for every ground density and ordinary full-Hilbert zero-field Gibbs at 0<k_B T/J≤25/938. No connectedness assumption, exact ground, bulk or phase claim. Independent actual reviews 858f34c595565ed115afa924545391412807d19db4b5af6a35810fc9e59e37f6 and 4e55d8d9247fb6375d771882d0e363c35206e47c2c2d7da432452a95313010c6; final registry candidate review bca4af60d052193c4d5f8d7e71f01d3c3f8f3b3ad9a5250f64f1c4209a55e823. Complete [RESULT](../research/certified-Star24-six-spin-paired-bridge-depth/RESULT.md), canonical archive SHA 2d849edb929eccb2c8cdfca80d04133a1c5309499aa6d6eb4414cf830a50d922. No new paired coverage; strict dual tightening and separate finite physical theorem. No leftover authorization.

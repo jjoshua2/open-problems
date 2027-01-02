@@ -1,0 +1,20 @@
+{
+  "archive_bytes": 615749,
+  "archive_sha256": "2d849edb929eccb2c8cdfca80d04133a1c5309499aa6d6eb4414cf830a50d922",
+  "armor_sha256": "aa1c36a251b89dd964066ba3cccfe5eb2720678edbbd673f268d504a8c1fc648",
+  "combine": "cat evidence.tar.gz.b64.part* | base64 -d > evidence.tar.gz",
+  "parts": [
+    {
+      "bytes": 450000,
+      "git": "4161e7f0ed54fed040fcf35b776b3611b8e276b7",
+      "name": "evidence.tar.gz.b64.part01",
+      "sha256": "1bdb84fbdc2bcadf78a42c46e3d1a17737aa22b2a4c273fc51e70443393770ae"
+    },
+    {
+      "bytes": 381803,
+      "git": "45fe7d4ffc25302f7afbb42eb3c13492365c8b37",
+      "name": "evidence.tar.gz.b64.part02",
+      "sha256": "c3bf437b21fe553e67489c96c938ff09a765d6836c892892c4c87d5165d608cb"
+    }
+  ]
+}
