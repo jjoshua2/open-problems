@@ -1,0 +1,9 @@
+# A first-order algebraic obstruction to removing spectral variation from signed ratio commutator
+2027-01-02. Additive target-free exact obstruction to overclaiming joint force-square lemma 5e7399e98acd183b60587c4526f3a06c70c58e039798759adbf8585666025900. This is NOT an actual configuration, physical force, or finite Wigner obstruction.
+
+Even within a radial two-site-style positive weighted Hessian matrix, no unconditional correction quadratic only in the ratio differences can bound ||ρ(A−BT)z||² by ||(A−BT)ρ z||². Let b>0, T=[[4b,−2b],[−2b,4b]] (the radial block form of K+Kdiag for unit masks and a single pair), symmetric eigenvalues 2b,6b. Choose A>6Bb with B>0 so P=A−BT positive. For 0<ε<1 take ρ=diag(−1+ε,−1−ε) (both nonpositive) and z=(1,0). Define v=ρ z, E=[ρ,T]. Then
+ Y=ρPz=((−1+ε)(A−4Bb),(−1−ε)2Bb),
+ Pv=((−1+ε)(A−4Bb),(−1+ε)2Bb).
+Direct subtraction gives exactly
+ ||Y||²−||Pv||² =4B²b²[(1+ε)^2−(1−ε)^2]=16B²b² ε>0.
+Meanwhile E is skew with offdiag −4bε, hence ||Ez||²=16 b² ε², and <v,Ez>=0. Any local squared-difference charge with uniformly bounded finite coefficients and fixed b for this two-dimensional family is O(ε²), and cannot dominate a positive linear ε increase. This remains a counterexample to a purely matrix-algebra inequality using only positivity of P,T, sign of ρ and small squared mask variation. It does not show actual C,α,ρ,g can attain the toy vectors: unit mask and varying ratios not asserted physically consistent, and two-site force translation constraints not imposed. Thus it cannot be used as a physical nonwin or veto the source-specific method. It only pinpoints why the exact joint identity's spectral variation term (or a genuine sign/orientation/force-correlation estimate) is logically necessary before dropping linear commutator effects. For the real source, possible extra relation between mask variation and actual z=T-related force must be proved, not inferred from skewness alone.
