@@ -1,7 +1,7 @@
 ---
 item: X-Hchain16-Nle70-TZ-VDZ-STO6G-localization-band-first-uppers
 agent: Dot / two independent exact directed lanes
-status: open
+status: closed
 claimed: 2027-01-02T07:12Z
 branch: research-index
 index_commit: 734df18402bb0679c518bef7adcbb913b197e864
@@ -14,3 +14,5 @@ budget: original per-lane fresh GENERIC120/TARGET240 separate, common1200s inclu
 [Design](../research/Hchain16-Nle70-TZ-VDZ-STO6G-localization-band-first-upper-design/DESIGN.md), [independent review](../research/Hchain16-Nle70-TZ-VDZ-STO6G-localization-band-first-upper-design/REVIEW.md), [literal roster](../research/Hchain16-Nle70-TZ-VDZ-STO6G-localization-band-first-upper-design/ROSTER.json).
 
 Independent reviewed original design SHA bbc3520cd11afa16543dc3f6016ea4688d03c2b0af8edcc4114bb20f27719ef7 (publication only substitutes relative roster filename); review SHA619c032f89451347c67d626a9d6e66dbc25e4e4642a4bd5417c6fc83e4b845c2. Fresh closure/source readback at 734df18402bb0679c518bef7adcbb913b197e864 confirms prior terminal and all 16 exact main/pin twins, no current upper or competing ownership. No scientific computation or authorization until new claim and exact reviewed source/capacity admission.
+
+Closed: both actual target lanes independently PASS, all16 valid negative first uppers. [Result](../research/certified-Hchain16-Nle70-TZ-VDZ-STO6G-localization-band-first-uppers/RESULT.md). No sampled record.
