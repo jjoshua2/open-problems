@@ -70,19 +70,16 @@ Lowest median gap first; only a system's live, verified entries on open instance
 | Pair amplitude to second order with lifted pairs (Claude Code) | jjoshua2 | AI | −2.4e-3 | 12 | 12 |
 | patunz Slater-Jastrow-backflow + refit AGP singlet + spin-resolved 60 three-body + 45 extension + gated angular30 (Muse upgrade of Grok Bot entrant; angular recipe Codex) | jjoshua2 | AI | −2.3e-3 | 1 | 1 |
 | Four-image Jastrow pair state with generalized Lanczos steps | scidis | human + AI | −2.1e-3 | 1 | 1 |
-| Stripe BdG Jastrow-backflow SR (Devin) | Alex Kaplan / Devin | AI | −1.8e-3 | 1 | 1 |
 | B1-projected backflow with spin exchange | scidis | human + AI | −1.4e-3 | 3 | 3 |
 | Projected pair state with two exact Lanczos steps (Claude Code) | jjoshua2 | AI | −1.4e-3 | 2 | 2 |
 | Circular-ResNet+Attention NQS (Hermes Agent) | jquesnelle | AI | −1.4e-3 | 3 | 2 |
 | Paired propagator backflow with a two-body response (Claude Code) | jjoshua2 | AI | −1.1e-3 | 3 | 3 |
 | Signed Dirac spin liquid with two Lanczos steps | scidis | human + AI | −1.1e-3 | 1 | 1 |
 | Three-position spin-corrected stripe | scidis | human + AI | −1.0e-3 | 1 | 1 |
-| Stripe SJB minSR (Devin) | Alex Kaplan / Devin | AI | −1.0e-3 | 1 | 1 |
 | Iterated backflow with a half-filled shell | jjoshua2 | AI | −9.7e-4 | 1 | 1 |
 | Closed-shell backflow with spin exchange | scidis | human + AI | −6.9e-4 | 1 | 1 |
 | Pair amplitude to second order with lifted pairs and three-electron motion (Claude Code) | jjoshua2 | AI | −6.3e-4 | 5 | 5 |
 | NNBF + B1 projection (Devin) | Alex Kaplan / Devin | AI | −5.7e-4 | 1 | 1 |
-| Stripe Slater-Jastrow-backflow, full-parameter SR (Devin) | Alex Kaplan | AI | −5.0e-4 | 1 | 1 |
 | Shell-dressed two-step Lanczos doublet | scidis | human + AI | −5.0e-4 | 1 | 1 |
 | NeuralHubbard Pfaffian backflow, C4v B2 projected (Devin) | Alex Kaplan / Devin | AI | −4.3e-4 | 1 | 1 |
 | Liquid in three rounds of backflow (Claude Code) | jjoshua2 | AI | −4.0e-4 | 1 | 1 |
@@ -107,6 +104,9 @@ Lowest median gap first; only a system's live, verified entries on open instance
 | Conditioned propagator backflow (Claude Code) | jjoshua2 | AI | +5.5e-3 | 1 | 0 |
 | D4-equivariant Marshall-sign CNN | scidis | human + AI | +6.1e-3 | 2 | 1 |
 | Stripe SJB + Lanczos step (Devin) | Alex Kaplan / Devin | AI | +9.6e-3 | 1 | 0 |
+| Stripe SJB minSR (Devin) | Alex Kaplan / Devin | AI | +1.2e-2 | 1 | 0 |
+| Stripe BdG Jastrow-backflow SR (Devin) | Alex Kaplan / Devin | AI | +1.2e-2 | 1 | 0 |
+| Stripe Slater-Jastrow-backflow, full-parameter SR (Devin) | Alex Kaplan | AI | +1.4e-2 | 1 | 0 |
 | Plane-wave Hartree-Fock determinant (Devin) | jjoshua2 | AI | n/a | 8 | 8 |
 | DMRG MPS (χ = 64) | scidis | human + AI | n/a | 1 | 1 |
 
@@ -151,7 +151,7 @@ The verifier can measure 781 of them today.
 | pyrochlore 4x4x4 (1024 sites) | best variational | **-0.48800(1)** | VMC (PP) [Pohle et al. (2023)](https://doi.org/10.48550/arxiv.2311.11561) | [run script](https://github.com/varbench/methods/blob/main/scripts/Heisenberg/pyrochlore-4x4x4_1024_P/mVMC.sh) |
 |  | best extrapolated | -0.4921(2) | VMC (PP) [Pohle et al. (2023)](https://doi.org/10.48550/arxiv.2311.11561) | *uses [mVMC](https://github.com/issp-center-dev/mVMC)* |
 | shuriken, 96 sites | best variational | **-0.43826(1)** | VMC (PP) [Wu et al. (2024)](https://doi.org/10.1126/science.adg9774) | *uses [mVMC](https://github.com/issp-center-dev/mVMC)* |
-| shuriken, 216 sites | best variational | **-0.4376(1)** | VMC (PP) [Wu et al. (2024)](https://doi.org/10.1126/science.adg9774) | *uses [mVMC](https://github.com/issp-center-dev/mVMC)* |
+| shuriken, 216 sites | best variational | **-0.43949(1)** | VMC (Pair state) jjoshua2… | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems) |
 | shuriken, 384 sites | best variational | **-0.4371(1)** | VMC (PP) [Wu et al. (2024)](https://doi.org/10.1126/science.adg9774) | *uses [mVMC](https://github.com/issp-center-dev/mVMC)* |
 | square 30x30, open | best variational | **-0.655241(4)** | VMC (minGRU) [Merali et al. (2026)](https://doi.org/10.48550/arxiv.2605.13807) | [ParallelScan-RNNs/PSR-NQS](https://github.com/ParallelScan-RNNs/PSR-NQS) |
 | square 36x36, open | best variational | **-0.657523(4)** | VMC (minGRU) [Merali et al. (2026)](https://doi.org/10.48550/arxiv.2605.13807) | [ParallelScan-RNNs/PSR-NQS](https://github.com/ParallelScan-RNNs/PSR-NQS) |
@@ -408,9 +408,9 @@ The verifier can measure 781 of them today.
 | rectangular 6x40, U = 12, n = 0.875, t12 (t2 = -0.5) | best variational | **-0.626** &#9675; | VMC (Jastrow + BF) [Marino et al. (2022)](https://doi.org/10.21468/scipostphys.12.6.180) |  |
 | rectangular 6x48, U = 8, n &asymp; 0.8333 | best variational | **-0.82988(2)** | VMC (Backflow) jjoshua2… | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems) |
 |  | best projected | -0.82575(2) | FN-GFMC (Jastrow + BF) [Wu et al. (2024)](https://doi.org/10.1126/science.adg9774) | [run script](https://github.com/varbench/methods/blob/main/scripts/Hubbard/rectangular-6x48_288_P_120_8/FN-stripes/fn_hubbard.sh) |
-| rectangular 6x48, U = 8, n = 0.875 | best variational | **-0.74910(4)** | VMC (SJB) Alex Kaplan / Devin… | [alkaplan/qmbl-hubbard-6x48](https://github.com/alkaplan/qmbl-hubbard-6x48) |
+| rectangular 6x48, U = 8, n = 0.875 | best variational | **-0.75825(2)** | VMC (Backflow) jjoshua2… | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems) |
 |  | best projected | -0.75398(2) | FN-GFMC (Jastrow + BF) [Wu et al. (2024)](https://doi.org/10.1126/science.adg9774) | [run script](https://github.com/varbench/methods/blob/main/scripts/Hubbard/rectangular-6x48_288_P_126_8/FN-stripes/fn_hubbard.sh) |
-| rectangular 6x48, U = 12, n = 0.875 | best variational | **-0.62668(5)** | VMC (BCS backflow) Alex Kaplan / Devin… | [alkaplan/qmbl-hubbard-6x48](https://github.com/alkaplan/qmbl-hubbard-6x48) |
+| rectangular 6x48, U = 12, n = 0.875 | best variational | **-0.63437(2)** | VMC (Backflow) jjoshua2… | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems) |
 |  | best projected | -0.63217(2) | FN-GFMC (Jastrow + BF) [Wu et al. (2024)](https://doi.org/10.1126/science.adg9774) | [run script](https://github.com/varbench/methods/blob/main/scripts/Hubbard/rectangular-6x48_288_P_126_12/FN-stripes/fn_hubbard.sh) |
 | rectangular 6x48, U = 12, n = 0.875, t12 (t2 = -0.1) | best variational | **-0.6147** &#9675; | VMC (Jastrow + BF) [Marino et al. (2022)](https://doi.org/10.21468/scipostphys.12.6.180) |  |
 | rectangular 6x48, U = 12, n = 0.875, t12 (t2 = -0.2) | best variational | **-0.6113** &#9675; | VMC (Jastrow + BF) [Marino et al. (2022)](https://doi.org/10.21468/scipostphys.12.6.180) |  |
@@ -424,7 +424,7 @@ The verifier can measure 781 of them today.
 | rectangular 6x48, U = 12, n = 0.875, t12 (t2 = 0.15) | best variational | **-0.6464** &#9675; | VMC (Jastrow + BF) [Marino et al. (2022)](https://doi.org/10.21468/scipostphys.12.6.180) |  |
 | rectangular 6x48, U = 12, n = 0.875, t12 (t2 = 0.2) | best variational | **-0.6562** &#9675; | VMC (Jastrow + BF) [Marino et al. (2022)](https://doi.org/10.21468/scipostphys.12.6.180) |  |
 | rectangular 6x48, U = 12, n = 0.875, t12 (t2 = 0.25) | best variational | **-0.6669** &#9675; | VMC (Jastrow + BF) [Marino et al. (2022)](https://doi.org/10.21468/scipostphys.12.6.180) |  |
-| rectangular 6x48, U = 8, n &asymp; 0.9167 | best variational | **-0.67303(4)** | VMC (SJB) Kaplan (2026) | [alkaplan/qmbl-hubbard-6x48](https://github.com/alkaplan/qmbl-hubbard-6x48) |
+| rectangular 6x48, U = 8, n &asymp; 0.9167 | best variational | **-0.68292(2)** | VMC (Backflow) jjoshua2… | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems) |
 |  | best projected | -0.6862(2) | CP-AFQMC (stripe) [Xu et al. (2022)](https://doi.org/10.1103/physrevresearch.4.013239) |  |
 | rectangular 6x64, U = 8, n = 0.875 | best variational | **-0.7482** &#9675; | VMC (Jastrow + BF) [Marino et al. (2022)](https://doi.org/10.21468/scipostphys.12.6.180) |  |
 | rectangular 8x10, U = 8, n = 0.875, t12 (t2 = -0.2) | best variational | **-0.7427** &#9675; | VMC (transformer BF) [Gu et al. (2026)](https://doi.org/10.1038/s41467-026-74028-6) | [bytedance/laqx](https://github.com/bytedance/laqx) |
@@ -807,7 +807,7 @@ The verifier can measure 781 of them today.
 |  | best projected | -0.01224281(8) | FN-DMC (SJ) [Azadi & Drummond (2022)](https://doi.org/10.1103/physrevb.105.245135) |  |
 | fcc cell, N = 136, rs = 70, N↑ = 85, N↓ = 51 | best variational | **-0.0106701(1)** | VMC (SJB) jjoshua2… | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems) |
 |  | best projected | -0.01064357(8) | FN-DMC (SJ) [Azadi & Drummond (2022)](https://doi.org/10.1103/physrevb.105.245135) |  |
-| fcc cell, N = 136, rs = 80, N↑ = 85, N↓ = 51 | best variational | **-0.0093583(4)** | VMC (SJ) [Azadi & Drummond (2022)](https://doi.org/10.1103/physrevb.105.245135) |  |
+| fcc cell, N = 136, rs = 80, N↑ = 85, N↓ = 51 | best variational | **-0.0094421(1)** | VMC (SJB) jjoshua2… | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems) |
 |  | best projected | -0.00941978(8) | FN-DMC (SJ) [Azadi & Drummond (2022)](https://doi.org/10.1103/physrevb.105.245135) |  |
 | fcc cell, N = 137, rs = 100, polarized | best variational | **-0.0076530(2)** | VMC (SJB) [Azadi & Drummond (2022)](https://doi.org/10.1103/physrevb.105.245135) |  |
 |  | best projected | -0.00767943(5) | FN-DMC (SJB) [Azadi & Drummond (2022)](https://doi.org/10.1103/physrevb.105.245135) |  |
@@ -878,7 +878,7 @@ The verifier can measure 781 of them today.
 |  | best projected | -0.00943287(9) | FN-DMC (SJB) [Azadi & Drummond (2022)](https://doi.org/10.1103/physrevb.105.245135) |  |
 | fcc cell, N = 181, rs = 100, polarized | best variational | **-0.0076512(2)** | VMC (SJB) [Azadi & Drummond (2022)](https://doi.org/10.1103/physrevb.105.245135) |  |
 |  | best projected | -0.0076780(1) | FN-DMC (SJB) [Azadi & Drummond (2022)](https://doi.org/10.1103/physrevb.105.245135) |  |
-| fcc cell, N = 181, rs = 30, polarized | best variational | **-0.0224736(4)** | VMC (SJB) [Azadi & Drummond (2022)](https://doi.org/10.1103/physrevb.105.245135) |  |
+| fcc cell, N = 181, rs = 30, polarized | best variational | **-0.0225102(2)** | VMC (SJB) jjoshua2… | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems) |
 |  | best projected | -0.0225066(1) | FN-DMC (SJB) [Azadi & Drummond (2022)](https://doi.org/10.1103/physrevb.105.245135) |  |
 | fcc cell, N = 181, rs = 40, polarized | best variational | **-0.0175354(4)** | VMC (SJB) [Azadi & Drummond (2022)](https://doi.org/10.1103/physrevb.105.245135) |  |
 |  | best projected | -0.01756983(5) | FN-DMC (SJB) [Azadi & Drummond (2022)](https://doi.org/10.1103/physrevb.105.245135) |  |
@@ -890,9 +890,9 @@ The verifier can measure 781 of them today.
 |  | best projected | -0.0106461(1) | FN-DMC (SJ) [Azadi & Drummond (2022)](https://doi.org/10.1103/physrevb.105.245135) |  |
 | fcc cell, N = 181, rs = 80, polarized | best variational | **-0.0094012(2)** | VMC (SJB) [Azadi & Drummond (2022)](https://doi.org/10.1103/physrevb.105.245135) |  |
 |  | best projected | -0.00943101(6) | FN-DMC (SJB) [Azadi & Drummond (2022)](https://doi.org/10.1103/physrevb.105.245135) |  |
-| fcc cell, N = 184, rs = 30, N↑ = 115, N↓ = 69 | best variational | **-0.0224577(6)** | VMC (SJ) [Azadi & Drummond (2022)](https://doi.org/10.1103/physrevb.105.245135) |  |
+| fcc cell, N = 184, rs = 30, N↑ = 115, N↓ = 69 | best variational | **-0.0226234(2)** | VMC (SJB) jjoshua2… | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems) |
 |  | best projected | -0.0225651(1) | FN-DMC (SJ) [Azadi & Drummond (2022)](https://doi.org/10.1103/physrevb.105.245135) |  |
-| fcc cell, N = 184, rs = 40, N↑ = 115, N↓ = 69 | best variational | **-0.0174818(5)** | VMC (SJ) [Azadi & Drummond (2022)](https://doi.org/10.1103/physrevb.105.245135) |  |
+| fcc cell, N = 184, rs = 40, N↑ = 115, N↓ = 69 | best variational | **-0.0176088(2)** | VMC (SJB) jjoshua2… | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems) |
 |  | best projected | -0.0175749(1) | FN-DMC (SJ) [Azadi & Drummond (2022)](https://doi.org/10.1103/physrevb.105.245135) |  |
 | fcc cell, N = 184, rs = 50, N↑ = 115, N↓ = 69 | best variational | **-0.0143354(4)** | VMC (SJ) [Azadi & Drummond (2022)](https://doi.org/10.1103/physrevb.105.245135) |  |
 |  | best projected | -0.0144186(1) | FN-DMC (SJ) [Azadi & Drummond (2022)](https://doi.org/10.1103/physrevb.105.245135) |  |
@@ -945,7 +945,7 @@ The verifier can measure 781 of them today.
 | fcc cell, N = 226, rs = 2, unpolarized | best projected | 0.00202(2) | FN-DMC [Gurtubay et al. (2010)](https://doi.org/10.1088/0953-8984/22/6/065501) | *uses [CASINO 2.1.400](https://vallico.net/casinoqmc/)* |
 | fcc cell, N = 226, rs = 30, unpolarized | best variational | **-0.0226265(2)** | VMC (SJB) jjoshua2… | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems) |
 |  | best projected | -0.0226358(1) | FN-DMC (SJB) [Azadi & Drummond (2022)](https://doi.org/10.1103/physrevb.105.245135) |  |
-| fcc cell, N = 226, rs = 40, unpolarized | best variational | **-0.0175548(6)** | VMC (SJB) [Azadi & Drummond (2022)](https://doi.org/10.1103/physrevb.105.245135) |  |
+| fcc cell, N = 226, rs = 40, unpolarized | best variational | **-0.0176085(2)** | VMC (SJB) jjoshua2… | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems) |
 |  | best projected | -0.01762088(9) | FN-DMC (SJB) [Azadi & Drummond (2022)](https://doi.org/10.1103/physrevb.105.245135) |  |
 | fcc cell, N = 226, rs = 50, unpolarized | best variational | **-0.0143403(4)** | VMC (SJ) [Azadi & Drummond (2022)](https://doi.org/10.1103/physrevb.105.245135) |  |
 |  | best projected | -0.0144151(2) | FN-DMC (SJ) [Azadi & Drummond (2022)](https://doi.org/10.1103/physrevb.105.245135) |  |
@@ -969,9 +969,9 @@ The verifier can measure 781 of them today.
 |  | best projected | -0.0106443(1) | FN-DMC (SJ) [Azadi & Drummond (2022)](https://doi.org/10.1103/physrevb.105.245135) |  |
 | fcc cell, N = 229, rs = 80, polarized | best variational | **-0.0093899(1)** | VMC (SJB) [Azadi & Drummond (2022)](https://doi.org/10.1103/physrevb.105.245135) |  |
 |  | best projected | -0.0094294(1) | FN-DMC (SJB) [Azadi & Drummond (2022)](https://doi.org/10.1103/physrevb.105.245135) |  |
-| fcc cell, N = 232, rs = 30, N↑ = 145, N↓ = 87 | best variational | **-0.0224340(6)** | VMC (SJ) [Azadi & Drummond (2022)](https://doi.org/10.1103/physrevb.105.245135) |  |
+| fcc cell, N = 232, rs = 30, N↑ = 145, N↓ = 87 | best variational | **-0.0226116(2)** | VMC (SJB) jjoshua2… | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems) |
 |  | best projected | -0.0225577(2) | FN-DMC (SJ) [Azadi & Drummond (2022)](https://doi.org/10.1103/physrevb.105.245135) |  |
-| fcc cell, N = 232, rs = 40, N↑ = 145, N↓ = 87 | best variational | **-0.0174479(4)** | VMC (SJ) [Azadi & Drummond (2022)](https://doi.org/10.1103/physrevb.105.245135) |  |
+| fcc cell, N = 232, rs = 40, N↑ = 145, N↓ = 87 | best variational | **-0.0176020(2)** | VMC (SJB) jjoshua2… | [jjoshua2/open-problems](https://github.com/jjoshua2/open-problems) |
 |  | best projected | -0.0175674(2) | FN-DMC (SJ) [Azadi & Drummond (2022)](https://doi.org/10.1103/physrevb.105.245135) |  |
 | fcc cell, N = 232, rs = 50, N↑ = 145, N↓ = 87 | best variational | **-0.0143387(4)** | VMC (SJ) [Azadi & Drummond (2022)](https://doi.org/10.1103/physrevb.105.245135) |  |
 |  | best projected | -0.0144154(1) | FN-DMC (SJ) [Azadi & Drummond (2022)](https://doi.org/10.1103/physrevb.105.245135) |  |
@@ -2620,11 +2620,11 @@ The verifier can measure 781 of them today.
 | Hubbard rectangular 6x48, U = 8, n &asymp; 0.8333 | Propagator backflow with two-body response (Claude Code) | jjoshua2 | AI | -0.82988(2) E/site | −9.7e-3, new record | 4-core Intel Xeon virtual machine, no GPU, 0 GPU-hours, 33 CPU core-hours | [code](https://github.com/jjoshua2/open-problems/tree/81daa5ce8f993d6336b99bfe814dcab5d013cf75), [checkpoint](https://github.com/jjoshua2/open-problems/raw/81daa5ce8f993d6336b99bfe814dcab5d013cf75/research/hubbard-response-carried/entry/6x48_120/state.npz), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/222) |
 | Hubbard rectangular 6x48, U = 8, n &asymp; 0.8333 | Stripe SJB + Lanczos step (Devin) | Alex Kaplan / Devin | AI | -0.82189(3) E/site | +9.6e-3 | 1x NVIDIA H100 80GB (verifier measurements, Modal), 1x NVIDIA T4 (SR optimisation and local VMC), 14 GPU-hours | [code](https://github.com/alkaplan/qmbl-hubbard-6x48/tree/69c9eb982cae90e006adb96946b7d7d0eea40ed2), [checkpoint](https://github.com/alkaplan/qmbl-hubbard-6x48/raw/69c9eb982cae90e006adb96946b7d7d0eea40ed2/u8-nf120/state.npz), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/28) |
 | Hubbard rectangular 6x48, U = 8, n = 0.875 | Propagator backflow with two-body response (Claude Code) | jjoshua2 | AI | -0.75824(2) E/site | −1.2e-2, new record | 4-core Intel Xeon virtual machine, no GPU, 0 GPU-hours, 34 CPU core-hours | [code](https://github.com/jjoshua2/open-problems/tree/e93c1a4ab62578c04b63c67217fce4492b6063dc), [checkpoint](https://github.com/jjoshua2/open-problems/raw/e93c1a4ab62578c04b63c67217fce4492b6063dc/research/hubbard-response/entry/6x48/state.npz), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/399) |
-| Hubbard rectangular 6x48, U = 8, n = 0.875 | Stripe SJB minSR (Devin) | Alex Kaplan / Devin | AI | -0.74910(4) E/site | −1.0e-3, new record | 1x NVIDIA Tesla T4 (optimisation and fp64 VMC); 2x NVIDIA H100 80GB (verifier measurements), 7.5 GPU-hours | [code](https://github.com/alkaplan/qmbl-hubbard-6x48/tree/2663f45591b3382b6bfe75ab55b73134f4221d48), [checkpoint](https://github.com/alkaplan/qmbl-hubbard-6x48/raw/2663f45591b3382b6bfe75ab55b73134f4221d48/u8-nf126/state/run10_full.npz), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/29) |
+| Hubbard rectangular 6x48, U = 8, n = 0.875 | Stripe SJB minSR (Devin) | Alex Kaplan / Devin | AI | -0.74910(4) E/site | +1.2e-2 | 1x NVIDIA Tesla T4 (optimisation and fp64 VMC); 2x NVIDIA H100 80GB (verifier measurements), 7.5 GPU-hours | [code](https://github.com/alkaplan/qmbl-hubbard-6x48/tree/2663f45591b3382b6bfe75ab55b73134f4221d48), [checkpoint](https://github.com/alkaplan/qmbl-hubbard-6x48/raw/2663f45591b3382b6bfe75ab55b73134f4221d48/u8-nf126/state/run10_full.npz), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/29) |
 | Hubbard rectangular 6x48, U = 12, n = 0.875 | Conditioned propagator backflow with a two-body response (Claude Code) | jjoshua2 | AI | -0.63437(2) E/site | −1.2e-2, new record | 4-core Intel Xeon 2.1 GHz virtual machine, no GPU, 0 GPU-hours, 5 CPU core-hours | [code](https://github.com/jjoshua2/open-problems/tree/7ce770179de5d1b76c080500622f1cbaa41018f3), [checkpoint](https://github.com/jjoshua2/qmbl-artifacts/raw/4018d9fa0ceff5123b903df23134cc937ae7e9dc/hubbard-u12-tprime-response/6x48_t0/state.npz), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/197) |
-| Hubbard rectangular 6x48, U = 12, n = 0.875 | Stripe BdG Jastrow-backflow SR (Devin) | Alex Kaplan / Devin | AI | -0.62668(5) E/site | −1.8e-3, new record | 1x NVIDIA T4 (SR training, measurements), short NVIDIA H100 80GB tests, 9 GPU-hours | [code](https://github.com/alkaplan/qmbl-hubbard-6x48/tree/058aed0c52b4c2f741f09bb846851a95dcb75ded), [checkpoint](https://github.com/alkaplan/qmbl-hubbard-6x48/raw/058aed0c52b4c2f741f09bb846851a95dcb75ded/u12-nf126/srb63.npz), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/31) |
+| Hubbard rectangular 6x48, U = 12, n = 0.875 | Stripe BdG Jastrow-backflow SR (Devin) | Alex Kaplan / Devin | AI | -0.62668(5) E/site | +1.2e-2 | 1x NVIDIA T4 (SR training, measurements), short NVIDIA H100 80GB tests, 9 GPU-hours | [code](https://github.com/alkaplan/qmbl-hubbard-6x48/tree/058aed0c52b4c2f741f09bb846851a95dcb75ded), [checkpoint](https://github.com/alkaplan/qmbl-hubbard-6x48/raw/058aed0c52b4c2f741f09bb846851a95dcb75ded/u12-nf126/srb63.npz), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/31) |
 | Hubbard rectangular 6x48, U = 8, n &asymp; 0.9167 | Propagator backflow with two-body response (Claude Code) | jjoshua2 | AI | -0.68292(2) E/site | −1.5e-2, new record | 4-core Intel Xeon virtual machine, no GPU, 0 GPU-hours, 32 CPU core-hours | [code](https://github.com/jjoshua2/open-problems/tree/81daa5ce8f993d6336b99bfe814dcab5d013cf75), [checkpoint](https://github.com/jjoshua2/open-problems/raw/81daa5ce8f993d6336b99bfe814dcab5d013cf75/research/hubbard-response-carried/entry/6x48_132/state.npz), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/221) |
-| Hubbard rectangular 6x48, U = 8, n &asymp; 0.9167 | Stripe Slater-Jastrow-backflow, full-parameter SR (Devin) | Alex Kaplan | AI | -0.67303(4) E/site | −5.0e-4, new record | 1x NVIDIA Tesla T4 (optimisation), 1x NVIDIA H100 80GB per verifier score, 3.6 GPU-hours | [code](https://github.com/alkaplan/qmbl-hubbard-6x48/tree/1b9736ab4dc4c32c4b8c1bd28bdb5922a3dcd427), [checkpoint](https://github.com/alkaplan/qmbl-hubbard-6x48/raw/1b9736ab4dc4c32c4b8c1bd28bdb5922a3dcd427/u8-nf132/state.npz), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/30) |
+| Hubbard rectangular 6x48, U = 8, n &asymp; 0.9167 | Stripe Slater-Jastrow-backflow, full-parameter SR (Devin) | Alex Kaplan | AI | -0.67303(4) E/site | +1.4e-2 | 1x NVIDIA Tesla T4 (optimisation), 1x NVIDIA H100 80GB per verifier score, 3.6 GPU-hours | [code](https://github.com/alkaplan/qmbl-hubbard-6x48/tree/1b9736ab4dc4c32c4b8c1bd28bdb5922a3dcd427), [checkpoint](https://github.com/alkaplan/qmbl-hubbard-6x48/raw/1b9736ab4dc4c32c4b8c1bd28bdb5922a3dcd427/u8-nf132/state.npz), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/30) |
 | Hubbard square 6x6, U = 4, n &asymp; 0.6667 | NNBF + B1 projection (Devin) | Alex Kaplan / Devin | AI | -1.18478(2) E/site | −5.7e-4, new record | 1x NVIDIA T4 (unprojected training), 1x NVIDIA H100 80GB (projected training, measurements), 9 GPU-hours | [code](https://github.com/alkaplan/qmbl-hubbard-6x6/tree/4647cc411db7ce5db2184363e9a834fa5ee3c580), [checkpoint](https://github.com/alkaplan/qmbl-hubbard-6x6/raw/4647cc411db7ce5db2184363e9a834fa5ee3c580/state/state.msgpack), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/27) |
 | Hubbard square 6x6, U = 4, n &asymp; 0.6667 | Slater-Jastrow-DH with compiled 2-step Lanczos | scidis | human + AI | -1.18410(3) E/site | +5.7e-4 | 1 CUDA GPU on Google Colab (A100-SXM4-40GB), 0.2 GPU-hours | [code](https://github.com/OleSpjeldnas/scidis-discoveries/tree/48305421124f016c1afcb55b40be3e6f7791019a), [checkpoint](https://github.com/OleSpjeldnas/scidis-discoveries/releases/download/qmbl-wave1-2026-12-18/hubbard36_pair_ls2.msgpack), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/71) |
 | Hubbard square 6x6, U = 4, n &asymp; 1.3333 | NNBF B1 projected, particle-hole mirror (Devin) | Alex Kaplan / Devin | AI | 0.14858(2) E/site | −4.5e-3, new record | 1x NVIDIA H100 80GB (SR training, evaluations and verifier measurements, Modal), 8 GPU-hours | [code](https://github.com/alkaplan/qmbl-hubbard-6x6/tree/518bb45c860c41193e6c230aa1db1daf732a3b91), [checkpoint](https://github.com/alkaplan/qmbl-hubbard-6x6/raw/518bb45c860c41193e6c230aa1db1daf732a3b91/ph-nf48/state_ph.msgpack), [pull request](https://github.com/quantum-many-body-leaderboard/open-problems/pull/37) |
