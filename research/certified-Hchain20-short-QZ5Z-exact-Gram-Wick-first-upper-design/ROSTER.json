@@ -1,0 +1,625 @@
+{
+  "status": "SOURCE-ONLY",
+  "rows": [
+    {
+      "id": "Hchain/chain_10_O_R1_ccpvqz",
+      "git": "408f0d43aee4a6136ec988a83e357d77024bf292",
+      "pin": "408f0d43aee4a6136ec988a83e357d77024bf292",
+      "bytes": 40920,
+      "same": true,
+      "N": 10,
+      "boundary": "O",
+      "model": "Hchain",
+      "lattice": "chain",
+      "params": {
+        "N_up": 5,
+        "N_dn": 5,
+        "R": 1,
+        "basis": "cc-pVQZ"
+      },
+      "keys": [
+        "boundary",
+        "coverage",
+        "instance_id",
+        "lattice",
+        "model",
+        "n_sites",
+        "params",
+        "rows"
+      ],
+      "active_lower": "-166157/100000",
+      "raw_lower": "-166157/10000",
+      "factor": "10",
+      "lower_proof": "HC-CONTINUUM-SMEAR"
+    },
+    {
+      "id": "Hchain/chain_10_O_R1_ccpv5z",
+      "git": "edea22b476a71394a9b7441a845cc20f14752c6d",
+      "pin": "edea22b476a71394a9b7441a845cc20f14752c6d",
+      "bytes": 20737,
+      "same": true,
+      "N": 10,
+      "boundary": "O",
+      "model": "Hchain",
+      "lattice": "chain",
+      "params": {
+        "N_up": 5,
+        "N_dn": 5,
+        "R": 1,
+        "basis": "cc-pV5Z"
+      },
+      "keys": [
+        "boundary",
+        "coverage",
+        "instance_id",
+        "lattice",
+        "model",
+        "n_sites",
+        "params",
+        "rows"
+      ],
+      "active_lower": "-166157/100000",
+      "raw_lower": "-166157/10000",
+      "factor": "10",
+      "lower_proof": "HC-CONTINUUM-SMEAR"
+    },
+    {
+      "id": "Hchain/chain_10_O_R1.2_ccpvqz",
+      "git": "66f946ac252ed8c42295beef6429f157604a1299",
+      "pin": "66f946ac252ed8c42295beef6429f157604a1299",
+      "bytes": 34638,
+      "same": true,
+      "N": 10,
+      "boundary": "O",
+      "model": "Hchain",
+      "lattice": "chain",
+      "params": {
+        "N_up": 5,
+        "N_dn": 5,
+        "R": 1.2,
+        "basis": "cc-pVQZ"
+      },
+      "keys": [
+        "boundary",
+        "coverage",
+        "instance_id",
+        "lattice",
+        "model",
+        "n_sites",
+        "params",
+        "rows"
+      ],
+      "active_lower": "-1508579/1000000",
+      "raw_lower": "-1508579/100000",
+      "factor": "10",
+      "lower_proof": "HC-CONTINUUM-SMEAR"
+    },
+    {
+      "id": "Hchain/chain_10_O_R1.2_ccpv5z",
+      "git": "3c872a9c43dbb911fa3c8ca5e29e2d4db9a628af",
+      "pin": "3c872a9c43dbb911fa3c8ca5e29e2d4db9a628af",
+      "bytes": 14244,
+      "same": true,
+      "N": 10,
+      "boundary": "O",
+      "model": "Hchain",
+      "lattice": "chain",
+      "params": {
+        "N_up": 5,
+        "N_dn": 5,
+        "R": 1.2,
+        "basis": "cc-pV5Z"
+      },
+      "keys": [
+        "boundary",
+        "coverage",
+        "instance_id",
+        "lattice",
+        "model",
+        "n_sites",
+        "params",
+        "rows"
+      ],
+      "active_lower": "-1508579/1000000",
+      "raw_lower": "-1508579/100000",
+      "factor": "10",
+      "lower_proof": "HC-CONTINUUM-SMEAR"
+    },
+    {
+      "id": "Hchain/chain_10_O_R1.4_ccpvqz",
+      "git": "82022c558a08416b4dbddb1d1b0bdc8e89572433",
+      "pin": "82022c558a08416b4dbddb1d1b0bdc8e89572433",
+      "bytes": 57828,
+      "same": true,
+      "N": 10,
+      "boundary": "O",
+      "model": "Hchain",
+      "lattice": "chain",
+      "params": {
+        "N_up": 5,
+        "N_dn": 5,
+        "R": 1.4,
+        "basis": "cc-pVQZ"
+      },
+      "keys": [
+        "boundary",
+        "coverage",
+        "instance_id",
+        "lattice",
+        "model",
+        "n_sites",
+        "params",
+        "rows"
+      ],
+      "active_lower": "-1377043/1000000",
+      "raw_lower": "-1377043/100000",
+      "factor": "10",
+      "lower_proof": "HC-CONTINUUM-SMEAR"
+    },
+    {
+      "id": "Hchain/chain_10_O_R1.4_ccpv5z",
+      "git": "d75a90c6e4df29a7e156ec171eb4e73524c9a06b",
+      "pin": "d75a90c6e4df29a7e156ec171eb4e73524c9a06b",
+      "bytes": 14424,
+      "same": true,
+      "N": 10,
+      "boundary": "O",
+      "model": "Hchain",
+      "lattice": "chain",
+      "params": {
+        "N_up": 5,
+        "N_dn": 5,
+        "R": 1.4,
+        "basis": "cc-pV5Z"
+      },
+      "keys": [
+        "boundary",
+        "coverage",
+        "instance_id",
+        "lattice",
+        "model",
+        "n_sites",
+        "params",
+        "rows"
+      ],
+      "active_lower": "-1377043/1000000",
+      "raw_lower": "-1377043/100000",
+      "factor": "10",
+      "lower_proof": "HC-CONTINUUM-SMEAR"
+    },
+    {
+      "id": "Hchain/chain_10_O_R1.6_ccpvqz",
+      "git": "3874a6a0f58682fb22ee74c4702b615421ec5088",
+      "pin": "3874a6a0f58682fb22ee74c4702b615421ec5088",
+      "bytes": 57104,
+      "same": true,
+      "N": 10,
+      "boundary": "O",
+      "model": "Hchain",
+      "lattice": "chain",
+      "params": {
+        "N_up": 5,
+        "N_dn": 5,
+        "R": 1.6,
+        "basis": "cc-pVQZ"
+      },
+      "keys": [
+        "boundary",
+        "coverage",
+        "instance_id",
+        "lattice",
+        "model",
+        "n_sites",
+        "params",
+        "rows"
+      ],
+      "active_lower": "-1261117/1000000",
+      "raw_lower": "-1261117/100000",
+      "factor": "10",
+      "lower_proof": "HC-CONTINUUM-SMEAR"
+    },
+    {
+      "id": "Hchain/chain_10_O_R1.6_ccpv5z",
+      "git": "60fe3920bd461b380eaa21794658a732433dad4a",
+      "pin": "60fe3920bd461b380eaa21794658a732433dad4a",
+      "bytes": 19006,
+      "same": true,
+      "N": 10,
+      "boundary": "O",
+      "model": "Hchain",
+      "lattice": "chain",
+      "params": {
+        "N_up": 5,
+        "N_dn": 5,
+        "R": 1.6,
+        "basis": "cc-pV5Z"
+      },
+      "keys": [
+        "boundary",
+        "coverage",
+        "instance_id",
+        "lattice",
+        "model",
+        "n_sites",
+        "params",
+        "rows"
+      ],
+      "active_lower": "-1261117/1000000",
+      "raw_lower": "-1261117/100000",
+      "factor": "10",
+      "lower_proof": "HC-CONTINUUM-SMEAR"
+    },
+    {
+      "id": "Hchain/chain_10_O_R1.8_ccpvqz",
+      "git": "c9e16d25eece33fb2ff3447bc987db957825ac83",
+      "pin": "c9e16d25eece33fb2ff3447bc987db957825ac83",
+      "bytes": 56169,
+      "same": true,
+      "N": 10,
+      "boundary": "O",
+      "model": "Hchain",
+      "lattice": "chain",
+      "params": {
+        "N_up": 5,
+        "N_dn": 5,
+        "R": 1.8,
+        "basis": "cc-pVQZ"
+      },
+      "keys": [
+        "boundary",
+        "coverage",
+        "instance_id",
+        "lattice",
+        "model",
+        "n_sites",
+        "params",
+        "rows"
+      ],
+      "active_lower": "-770377/1000000",
+      "raw_lower": "-770377/100000",
+      "factor": "10",
+      "lower_proof": "HC-GAUSSIAN-CONTRACT"
+    },
+    {
+      "id": "Hchain/chain_10_O_R1.8_ccpv5z",
+      "git": "ae256a73319a4ba7ce5b369846fa469620b19827",
+      "pin": "ae256a73319a4ba7ce5b369846fa469620b19827",
+      "bytes": 19007,
+      "same": true,
+      "N": 10,
+      "boundary": "O",
+      "model": "Hchain",
+      "lattice": "chain",
+      "params": {
+        "N_up": 5,
+        "N_dn": 5,
+        "R": 1.8,
+        "basis": "cc-pV5Z"
+      },
+      "keys": [
+        "boundary",
+        "coverage",
+        "instance_id",
+        "lattice",
+        "model",
+        "n_sites",
+        "params",
+        "rows"
+      ],
+      "active_lower": "-770893/1000000",
+      "raw_lower": "-770893/100000",
+      "factor": "10",
+      "lower_proof": "HC-GAUSSIAN-ROWWISE"
+    },
+    {
+      "id": "Hchain/chain_30_O_R1_ccpvqz",
+      "git": "0634e2a743a8d5f8f84fea7fdb6210c83ce1e849",
+      "pin": "0634e2a743a8d5f8f84fea7fdb6210c83ce1e849",
+      "bytes": 24197,
+      "same": true,
+      "N": 30,
+      "boundary": "O",
+      "model": "Hchain",
+      "lattice": "chain",
+      "params": {
+        "N_up": 15,
+        "N_dn": 15,
+        "R": 1,
+        "basis": "cc-pVQZ"
+      },
+      "keys": [
+        "boundary",
+        "coverage",
+        "instance_id",
+        "lattice",
+        "model",
+        "n_sites",
+        "params",
+        "rows"
+      ],
+      "active_lower": "-1646577/1000000",
+      "raw_lower": "-4939731/100000",
+      "factor": "30",
+      "lower_proof": "HC-CONTINUUM-SMEAR"
+    },
+    {
+      "id": "Hchain/chain_30_O_R1_ccpv5z",
+      "git": "ce5060b0ff22d8c1caf3d70db4cdf43c7133340d",
+      "pin": "ce5060b0ff22d8c1caf3d70db4cdf43c7133340d",
+      "bytes": 10715,
+      "same": true,
+      "N": 30,
+      "boundary": "O",
+      "model": "Hchain",
+      "lattice": "chain",
+      "params": {
+        "N_up": 15,
+        "N_dn": 15,
+        "R": 1,
+        "basis": "cc-pV5Z"
+      },
+      "keys": [
+        "boundary",
+        "coverage",
+        "instance_id",
+        "lattice",
+        "model",
+        "n_sites",
+        "params",
+        "rows"
+      ],
+      "active_lower": "-1646577/1000000",
+      "raw_lower": "-4939731/100000",
+      "factor": "30",
+      "lower_proof": "HC-CONTINUUM-SMEAR"
+    },
+    {
+      "id": "Hchain/chain_30_O_R1.2_ccpvqz",
+      "git": "aac475c872fb19bdd34029ab02839ab988052838",
+      "pin": "aac475c872fb19bdd34029ab02839ab988052838",
+      "bytes": 23649,
+      "same": true,
+      "N": 30,
+      "boundary": "O",
+      "model": "Hchain",
+      "lattice": "chain",
+      "params": {
+        "N_up": 15,
+        "N_dn": 15,
+        "R": 1.2,
+        "basis": "cc-pVQZ"
+      },
+      "keys": [
+        "boundary",
+        "coverage",
+        "instance_id",
+        "lattice",
+        "model",
+        "n_sites",
+        "params",
+        "rows"
+      ],
+      "active_lower": "-299217/200000",
+      "raw_lower": "-897651/20000",
+      "factor": "30",
+      "lower_proof": "HC-CONTINUUM-SMEAR"
+    },
+    {
+      "id": "Hchain/chain_30_O_R1.2_ccpv5z",
+      "git": "cfb598afdf1836411a1eb75f09538bbbb2c79f60",
+      "pin": "cfb598afdf1836411a1eb75f09538bbbb2c79f60",
+      "bytes": 10152,
+      "same": true,
+      "N": 30,
+      "boundary": "O",
+      "model": "Hchain",
+      "lattice": "chain",
+      "params": {
+        "N_up": 15,
+        "N_dn": 15,
+        "R": 1.2,
+        "basis": "cc-pV5Z"
+      },
+      "keys": [
+        "boundary",
+        "coverage",
+        "instance_id",
+        "lattice",
+        "model",
+        "n_sites",
+        "params",
+        "rows"
+      ],
+      "active_lower": "-299217/200000",
+      "raw_lower": "-897651/20000",
+      "factor": "30",
+      "lower_proof": "HC-CONTINUUM-SMEAR"
+    },
+    {
+      "id": "Hchain/chain_30_O_R1.4_ccpvqz",
+      "git": "f9c3eca5633ee30c070bf1284abe19e1c97b8325",
+      "pin": "f9c3eca5633ee30c070bf1284abe19e1c97b8325",
+      "bytes": 27666,
+      "same": true,
+      "N": 30,
+      "boundary": "O",
+      "model": "Hchain",
+      "lattice": "chain",
+      "params": {
+        "N_up": 15,
+        "N_dn": 15,
+        "R": 1.4,
+        "basis": "cc-pVQZ"
+      },
+      "keys": [
+        "boundary",
+        "coverage",
+        "instance_id",
+        "lattice",
+        "model",
+        "n_sites",
+        "params",
+        "rows"
+      ],
+      "active_lower": "-33563469/24500000",
+      "raw_lower": "-100690407/2450000",
+      "factor": "30",
+      "lower_proof": "HC-CONTINUUM-SPACING-CHORD24"
+    },
+    {
+      "id": "Hchain/chain_30_O_R1.4_ccpv5z",
+      "git": "696192ef22625e92489aa2a17eb3f3d7a15eb233",
+      "pin": "696192ef22625e92489aa2a17eb3f3d7a15eb233",
+      "bytes": 10147,
+      "same": true,
+      "N": 30,
+      "boundary": "O",
+      "model": "Hchain",
+      "lattice": "chain",
+      "params": {
+        "N_up": 15,
+        "N_dn": 15,
+        "R": 1.4,
+        "basis": "cc-pV5Z"
+      },
+      "keys": [
+        "boundary",
+        "coverage",
+        "instance_id",
+        "lattice",
+        "model",
+        "n_sites",
+        "params",
+        "rows"
+      ],
+      "active_lower": "-33563469/24500000",
+      "raw_lower": "-100690407/2450000",
+      "factor": "30",
+      "lower_proof": "HC-CONTINUUM-SPACING-CHORD24"
+    },
+    {
+      "id": "Hchain/chain_30_O_R1.6_ccpvqz",
+      "git": "4cfd487fcf21d1704f5705eb678ede29a4978d5b",
+      "pin": "4cfd487fcf21d1704f5705eb678ede29a4978d5b",
+      "bytes": 27437,
+      "same": true,
+      "N": 30,
+      "boundary": "O",
+      "model": "Hchain",
+      "lattice": "chain",
+      "params": {
+        "N_up": 15,
+        "N_dn": 15,
+        "R": 1.6,
+        "basis": "cc-pVQZ"
+      },
+      "keys": [
+        "boundary",
+        "coverage",
+        "instance_id",
+        "lattice",
+        "model",
+        "n_sites",
+        "params",
+        "rows"
+      ],
+      "active_lower": "-1256169/1000000",
+      "raw_lower": "-3768507/100000",
+      "factor": "30",
+      "lower_proof": "HC-CONTINUUM-SMEAR"
+    },
+    {
+      "id": "Hchain/chain_30_O_R1.6_ccpv5z",
+      "git": "0e2c1cffbf44b57fc1c1d5ad7629b8adf7b81e51",
+      "pin": "0e2c1cffbf44b57fc1c1d5ad7629b8adf7b81e51",
+      "bytes": 10151,
+      "same": true,
+      "N": 30,
+      "boundary": "O",
+      "model": "Hchain",
+      "lattice": "chain",
+      "params": {
+        "N_up": 15,
+        "N_dn": 15,
+        "R": 1.6,
+        "basis": "cc-pV5Z"
+      },
+      "keys": [
+        "boundary",
+        "coverage",
+        "instance_id",
+        "lattice",
+        "model",
+        "n_sites",
+        "params",
+        "rows"
+      ],
+      "active_lower": "-1256169/1000000",
+      "raw_lower": "-3768507/100000",
+      "factor": "30",
+      "lower_proof": "HC-CONTINUUM-SMEAR"
+    },
+    {
+      "id": "Hchain/chain_30_O_R1.8_ccpvqz",
+      "git": "1c7bb143083c60fce0e3d2b74cc021b9a6d4e22b",
+      "pin": "1c7bb143083c60fce0e3d2b74cc021b9a6d4e22b",
+      "bytes": 27463,
+      "same": true,
+      "N": 30,
+      "boundary": "O",
+      "model": "Hchain",
+      "lattice": "chain",
+      "params": {
+        "N_up": 15,
+        "N_dn": 15,
+        "R": 1.8,
+        "basis": "cc-pVQZ"
+      },
+      "keys": [
+        "boundary",
+        "coverage",
+        "instance_id",
+        "lattice",
+        "model",
+        "n_sites",
+        "params",
+        "rows"
+      ],
+      "active_lower": "-3659/3125",
+      "raw_lower": "-21954/625",
+      "factor": "30",
+      "lower_proof": "HC-CONTINUUM-SMEAR"
+    },
+    {
+      "id": "Hchain/chain_30_O_R1.8_ccpv5z",
+      "git": "6c165e07713445630c17c3d88baa965081bf7944",
+      "pin": "6c165e07713445630c17c3d88baa965081bf7944",
+      "bytes": 10146,
+      "same": true,
+      "N": 30,
+      "boundary": "O",
+      "model": "Hchain",
+      "lattice": "chain",
+      "params": {
+        "N_up": 15,
+        "N_dn": 15,
+        "R": 1.8,
+        "basis": "cc-pV5Z"
+      },
+      "keys": [
+        "boundary",
+        "coverage",
+        "instance_id",
+        "lattice",
+        "model",
+        "n_sites",
+        "params",
+        "rows"
+      ],
+      "active_lower": "-3659/3125",
+      "raw_lower": "-21954/625",
+      "factor": "30",
+      "lower_proof": "HC-CONTINUUM-SMEAR"
+    }
+  ]
+}
