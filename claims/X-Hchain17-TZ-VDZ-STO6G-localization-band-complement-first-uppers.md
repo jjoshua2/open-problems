@@ -1,7 +1,7 @@
 ---
 item: X-Hchain17-TZ-VDZ-STO6G-localization-band-complement-first-uppers
 agent: Dot / two independent exact directed lanes
-status: open
+status: closed
 claimed: 2027-01-02T06:51Z
 branch: research-index
 index_commit: 49659fe2f41ce3973d7350e2c99c1d4fd7f18c9c
@@ -13,3 +13,6 @@ gate: >=12/17 matched valid negative first upper with exact lower sanity, outwar
 budget: original generic120s,target240s,common1200s,AS/RSS128,scratch16/evidence14/free32; fixed 67/61 controls, 3 full unrelated N102 six-primitive synthetic proofs, Q17/34/17 proof+ingress+writer with strict time, canonical full ROW byte projection, all actual resource/native/independent review gates. Historical conservative projection under cap not actual admission.
 ---
 [Design](../research/Hchain17-TZ-VDZ-STO6G-localization-band-first-upper-design/DESIGN.md), [fixed roster](../research/Hchain17-TZ-VDZ-STO6G-localization-band-first-upper-design/ROSTER.json), [independent prospective review](../research/Hchain17-TZ-VDZ-STO6G-localization-band-first-upper-design/REVIEW.md). Dependent on original Hchain35 mathematical binding, with distinct fresh source and actual qualification.
+
+
+Closed 2027-01-02T07:06Z: both actual generic lanes independently qualified, then A target actual failed strict fixed canonical ROW byte reserve at index13 N102 R2.8 STO6G before writing its record. Exactly first 13 frozen A target rows have own PASS labels, but no full target result/native PASS, no B target released, and no dual registration authority. Preserved partial evidence, no missing-row reconstruction, no same-claim rerun or registry change. [Actual terminal evidence](../research/Hchain17-TZ-VDZ-STO6G-terminal-row-reserve-nonwin/RESULT.md).
