@@ -22,9 +22,9 @@ Scope: unrelated generic tests only; no catalogue target calculation, physical e
 ## Reproducible generic source and actual result records
 These scripts reproduce the already executed generic tool-cell logic; no new run is asserted after freezing the scripts. Exact checks use fractions and assertions; PCG is numerical, depends on BLAS, no timing claimed. Files:
 - [OAI-other-drop-pcg-generic-control-2027-01-02.py](OAI-other-drop-pcg-generic-control-2027-01-02.py) (2246 bytes, SHA256 3fca834c58d47325de2477b33469c59074f0e845d150d87b3cde05a6f4972662)
-- [OAI-other-drop-chiral-schur-coupling-filter-generic-control-2027-01-02.py](OAI-other-drop-chiral-schur-coupling-filter-generic-control-2027-01-02.py) (2575 bytes, SHA256 b581c21d13fc2b1d924469d63da824112e2ceaea4487b71df46f9d9902f9ce50)
-- [OAI-other-drop-chiral-relative-projector-generic-control-2027-01-02.py](OAI-other-drop-chiral-relative-projector-generic-control-2027-01-02.py) (902 bytes, SHA256 51c35aa6e2c70cb0e14c8320846e1b2e288ff963e9a04f5cbc1d06a0e463807e)
-- [OAI-other-drop-de-sitter-two-step-basin-generic-control-2027-01-02.py](OAI-other-drop-de-sitter-two-step-basin-generic-control-2027-01-02.py) (632 bytes, SHA256 6efa967495703df9b6c7769afa43de4934777c925cc89d08d5ded90c4780a726)
+- [OAI-other-drop-chiral-schur-coupling-filter-generic-control-2027-01-02.py](OAI-other-drop-chiral-schur-coupling-filter-generic-control-2027-01-02.py) (2575 bytes, SHA256 96744fe56b4adb9320635d1f71d3b149c277f48daadc1f601037bb6182895308)
+- [OAI-other-drop-chiral-relative-projector-generic-control-2027-01-02.py](OAI-other-drop-chiral-relative-projector-generic-control-2027-01-02.py) (902 bytes, SHA256 7b86cfaa11de0837f61701afcb64a92739a8cbea6dd6c5ba65ab708195914bb3)
+- [OAI-other-drop-de-sitter-two-step-basin-generic-control-2027-01-02.py](OAI-other-drop-de-sitter-two-step-basin-generic-control-2027-01-02.py) (632 bytes, SHA256 7d6c518d5095b36b36c3b621f3eb6d6a9ddf6c07bddc960f8485461eaca541bf)
 - [OAI-other-drop-fft-repair-batch-obstruction-generic-control-2027-01-02.py](OAI-other-drop-fft-repair-batch-obstruction-generic-control-2027-01-02.py) (389 bytes, SHA256 27db26ce12bc5c8199439b374c320534d0312e96a630090039e1f50dad7d9850)
 Actual observed output values:
 - PCG: n16,r6,q3200, entries80640; relerr4.84586998559332e-16; plain705 with residual4.96693542e-11; PCG21 with residual2.678777021e-11; solution relative errors3.9263464e-9 and3.8881516e-6 respectively. Clustered mask85/562, residuals6.1465859e-11 /9.5789508e-11.
@@ -34,3 +34,5 @@ Actual observed output values:
 - FFT binary: m60 r7 D58 minimum batch1152921504606846976; m8 D16, m16 D26, m32 D40, m64 D60, batches256,65536,4294967296,18446744073709551616.
 
 All admitted methods get a future matched test; first feasible source-bound test chosen without discarding narrower methods. No claim this is new mathematics, no finite physical energy or score. Every actual QMBL gate needs a separately reserved frozen target and independently reviewed source.
+
+Coordinator independently reran all seven published generic scripts, including the two Anthropic JavaScript controls, using Python3.12 with single-threaded BLAS and Node. All exact results and both numerical PCG iteration/residual outputs reproduced. Three SHA-256 text labels corrected to raw UTF-8 file hashes (source bytes unchanged). No new target calculation or wall-speed claim.
