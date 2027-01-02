@@ -1,7 +1,7 @@
 ---
 item: X-HH8-full-coherent-dimer-fixed-upper-coverage
 agent: Dot / independent exact finite arithmetic lanes
-status: open
+status: done
 claimed: 2027-01-02T03:37Z
 branch: research-index
 index_commit: eb5bf66447d35330221aa209ecabbbcd8a9a2afe
@@ -13,3 +13,6 @@ gate: exact full literal unshifted local density Hamiltonian and normalized cohe
 budget: each one CPU120s original bounded actual generic+target; AS/RSS128MiB scratch16MiB projected14MiB, measured unrelated N504 full signed graph/fixture and source ingress. Separate exact source freeze and actual generic gate; simple direct same-process bounded proof and independently reviewed raw controls/native receipt, no layered timing protocol. No retime, alternate targets or partial registration.
 ---
 Current exact full nontruncated claims 577cecf22992304cba313af2c91be2a5f1a044ae (1665 rows), current added H2/Wigner distinct. Independent fresh prospective review original SHAbad14f6759cd2eef908f8a910c61970d65a950bdb480fddd0c4a1d48a1bf00ed; exact current live raw source and ledger pins and no overlap, complete anti-join 43 official/35 covered/8 missing, no target arithmetic at reservation. [Proof and fixed roster](../research/HH8-full-coherent-dimer-upper-design/REVIEW.md).
+
+## Original dual terminal
+A actual target native0 all8 exact and independent complete PASS. B generic native0+raw scientific audit PASS, but measured ingress was in-memory not actual durable read as required, so target not admitted. No B target or dual registry change. Keep original frozen A proof; separate fresh B confirmation with correct durable synthetic ingress needed. [Terminal archive](../research/HH8-full-coherent-dimer-original-ingress-terminal/RESULT.md).
