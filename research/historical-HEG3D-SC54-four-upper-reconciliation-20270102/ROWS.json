@@ -1,0 +1,310 @@
+[
+  {
+    "N": 54,
+    "archived_source_bytes": 172102,
+    "archived_source_git": "6b165ddd13167c208f53dbe4d7fae3d3abcc3e38",
+    "archived_source_sha256": "b40bc623f18d8e1167f99a37ee2a29cd753c18ba5e6da18f6a82e25ca1c177ed",
+    "boundary": "P",
+    "cluster_trial": {
+      "N": 54,
+      "Nc": 3,
+      "U": "-38351228423/250000000000",
+      "dimer": "-153312857183/1000000000000",
+      "exact_gain": "92056509/10000000000000",
+      "f": "1",
+      "kinds": [
+        1,
+        2
+      ],
+      "nearest_only": "-153403961469/1000000000000",
+      "q": [
+        "124883/1000000",
+        "2919/500000"
+      ],
+      "radial": "-38260015807/250000000000",
+      "rs": "10"
+    },
+    "cluster_upper": "-38351228423/2500000000000",
+    "current_rows": 26,
+    "factor": 54,
+    "hf_coefficients": [
+      "19/100",
+      "-9/200"
+    ],
+    "hf_donors": {
+      "0.5": {
+        "bytes": 115767,
+        "git": "cb30c75bcb38f5a0353596738b0e998b9c04738a",
+        "id": "HEG3D/sc_54_P_27_27_0.5",
+        "interval": [
+          "32653294589/10000000000",
+          "3265329459/1000000000"
+        ],
+        "log_sha256": "ba5a91e157f9401ec31b8cb5fbee5d1d30ff2de3e7c1ca63647861b925672464",
+        "sha256": "8ef2c9cd6684a1f0517273a3b8957b9c55cc3c15a5edf42a8ebf733378039184"
+      },
+      "1": {
+        "bytes": 179870,
+        "git": "43bea6682384b769de8256c0a2d05d6f93fb3bda",
+        "id": "HEG3D/sc_54_P_27_27_1",
+        "interval": [
+          "2846223647/5000000000",
+          "1138489459/2000000000"
+        ],
+        "log_sha256": "7def0ca9226deb44fab65a07e974f31c4950248be9d268aabc598d4956056923",
+        "sha256": "0a6ec479257015c55c625866a0ddc12cac4d6d186ada6867d9bebca5c4c77624"
+      }
+    },
+    "hf_upper": "-77566654091/2000000000000",
+    "id": "HEG3D/sc_54_P_27_27_10",
+    "lattice": "sc",
+    "model": "HEG3D",
+    "old_dimer_upper": "-153312857183/10000000000000",
+    "old_rows": 26,
+    "params": {
+      "N_dn": 27,
+      "N_up": 27,
+      "rs": 10,
+      "twist": "Gamma"
+    },
+    "physical_lower": "-37891/544000",
+    "provenance": "ARCHIVED_HF_SIGNED_DILATION_RECOVERY",
+    "raw_lower": "-1023057/272000",
+    "source_bytes": 172102,
+    "source_git": "6b165ddd13167c208f53dbe4d7fae3d3abcc3e38",
+    "source_sha256": "b40bc623f18d8e1167f99a37ee2a29cd753c18ba5e6da18f6a82e25ca1c177ed",
+    "upper_physical": "-77566654091/2000000000000",
+    "upper_total": "-2094299660457/1000000000000"
+  },
+  {
+    "N": 54,
+    "archived_source_bytes": 168966,
+    "archived_source_git": "2e9c903caa665f7f4bb619f631d2c4269fb56cb4",
+    "archived_source_sha256": "eda1547f023f4776d1b1ced286f4e5d049df770eb5e35a077a80c45d5e74ddbf",
+    "boundary": "P",
+    "cluster_trial": {
+      "N": 54,
+      "Nc": 3,
+      "U": "-237536238921/500000000000",
+      "dimer": "-237456825709/500000000000",
+      "exact_gain": "19853303/2500000000000",
+      "f": "1",
+      "kinds": [
+        1,
+        2
+      ],
+      "nearest_only": "-23753583309/50000000000",
+      "q": [
+        "237337/1000000",
+        "459/40000"
+      ],
+      "radial": "-474440327967/1000000000000",
+      "rs": "20"
+    },
+    "cluster_upper": "-237536238921/10000000000000",
+    "current_rows": 25,
+    "factor": 54,
+    "hf_coefficients": [
+      "39/400",
+      "-19/800"
+    ],
+    "hf_donors": {
+      "0.5": {
+        "bytes": 115767,
+        "git": "cb30c75bcb38f5a0353596738b0e998b9c04738a",
+        "id": "HEG3D/sc_54_P_27_27_0.5",
+        "interval": [
+          "32653294589/10000000000",
+          "3265329459/1000000000"
+        ],
+        "log_sha256": "ba5a91e157f9401ec31b8cb5fbee5d1d30ff2de3e7c1ca63647861b925672464",
+        "sha256": "8ef2c9cd6684a1f0517273a3b8957b9c55cc3c15a5edf42a8ebf733378039184"
+      },
+      "1": {
+        "bytes": 179870,
+        "git": "43bea6682384b769de8256c0a2d05d6f93fb3bda",
+        "id": "HEG3D/sc_54_P_27_27_1",
+        "interval": [
+          "2846223647/5000000000",
+          "1138489459/2000000000"
+        ],
+        "log_sha256": "7def0ca9226deb44fab65a07e974f31c4950248be9d268aabc598d4956056923",
+        "sha256": "0a6ec479257015c55c625866a0ddc12cac4d6d186ada6867d9bebca5c4c77624"
+      }
+    },
+    "hf_upper": "-176401708181/8000000000000",
+    "id": "HEG3D/sc_54_P_27_27_20",
+    "lattice": "sc",
+    "model": "HEG3D",
+    "old_dimer_upper": "-237456825709/10000000000000",
+    "old_rows": 25,
+    "params": {
+      "N_dn": 27,
+      "N_up": 27,
+      "rs": 20,
+      "twist": "Gamma"
+    },
+    "physical_lower": "-525467/13600000",
+    "provenance": "ARCHIVED_CORRELATED_CLUSTER_COPY",
+    "raw_lower": "-14187609/6800000",
+    "source_bytes": 168966,
+    "source_git": "2e9c903caa665f7f4bb619f631d2c4269fb56cb4",
+    "source_sha256": "eda1547f023f4776d1b1ced286f4e5d049df770eb5e35a077a80c45d5e74ddbf",
+    "upper_physical": "-237536238921/10000000000000",
+    "upper_total": "-6413478450867/5000000000000"
+  },
+  {
+    "N": 54,
+    "archived_source_bytes": 48587,
+    "archived_source_git": "797495d4dcf365c0dd389dd0117c96f339b5d15e",
+    "archived_source_sha256": "76d03af39c5ecd2d2b186e06551447c431690b70e394e2a16d5dbc17fb4ca533",
+    "boundary": "P",
+    "cluster_trial": {
+      "N": 54,
+      "Nc": 3,
+      "U": "-673518143169/1000000000000",
+      "dimer": "-336628774897/500000000000",
+      "exact_gain": "2084747/400000000000",
+      "f": "1",
+      "kinds": [
+        1,
+        2
+      ],
+      "nearest_only": "-673516768209/1000000000000",
+      "q": [
+        "64057/125000",
+        "26389/1000000"
+      ],
+      "radial": "-67247563441/100000000000",
+      "rs": "50"
+    },
+    "cluster_upper": "-673518143169/50000000000000",
+    "current_rows": 7,
+    "factor": 54,
+    "hf_coefficients": [
+      "99/2500",
+      "-49/5000"
+    ],
+    "hf_donors": {
+      "0.5": {
+        "bytes": 115767,
+        "git": "cb30c75bcb38f5a0353596738b0e998b9c04738a",
+        "id": "HEG3D/sc_54_P_27_27_0.5",
+        "interval": [
+          "32653294589/10000000000",
+          "3265329459/1000000000"
+        ],
+        "log_sha256": "ba5a91e157f9401ec31b8cb5fbee5d1d30ff2de3e7c1ca63647861b925672464",
+        "sha256": "8ef2c9cd6684a1f0517273a3b8957b9c55cc3c15a5edf42a8ebf733378039184"
+      },
+      "1": {
+        "bytes": 179870,
+        "git": "43bea6682384b769de8256c0a2d05d6f93fb3bda",
+        "id": "HEG3D/sc_54_P_27_27_1",
+        "interval": [
+          "2846223647/5000000000",
+          "1138489459/2000000000"
+        ],
+        "log_sha256": "7def0ca9226deb44fab65a07e974f31c4950248be9d268aabc598d4956056923",
+        "sha256": "0a6ec479257015c55c625866a0ddc12cac4d6d186ada6867d9bebca5c4c77624"
+      }
+    },
+    "hf_upper": "-472906870451/50000000000000",
+    "id": "HEG3D/sc_54_P_27_27_50",
+    "lattice": "sc",
+    "model": "HEG3D",
+    "old_dimer_upper": "-336628774897/25000000000000",
+    "old_rows": 7,
+    "params": {
+      "N_dn": 27,
+      "N_up": 27,
+      "rs": 50,
+      "twist": "Gamma"
+    },
+    "physical_lower": "-327391/20000000",
+    "provenance": "ARCHIVED_CORRELATED_CLUSTER_COPY",
+    "raw_lower": "-8839557/10000000",
+    "source_bytes": 48587,
+    "source_git": "797495d4dcf365c0dd389dd0117c96f339b5d15e",
+    "source_sha256": "76d03af39c5ecd2d2b186e06551447c431690b70e394e2a16d5dbc17fb4ca533",
+    "upper_physical": "-673518143169/50000000000000",
+    "upper_total": "-18184989865563/25000000000000"
+  },
+  {
+    "N": 54,
+    "archived_source_bytes": 29157,
+    "archived_source_git": "bfcd4dd28e72a2fe29e33f0c2c7dd3d43d309464",
+    "archived_source_sha256": "b6c9d71a0bcfd168ff5ec278abc98475cc128d174d48af159d59337004a5197d",
+    "boundary": "P",
+    "cluster_trial": {
+      "N": 54,
+      "Nc": 3,
+      "U": "-29868784481/40000000000",
+      "dimer": "-149287562243/200000000000",
+      "exact_gain": "28180081/10000000000000",
+      "f": "1",
+      "kinds": [
+        1,
+        2
+      ],
+      "nearest_only": "-149343604647/200000000000",
+      "q": [
+        "16639/20000",
+        "44613/1000000"
+      ],
+      "radial": "-745584468849/1000000000000",
+      "rs": "100"
+    },
+    "cluster_upper": "-29868784481/4000000000000",
+    "current_rows": 3,
+    "factor": 54,
+    "hf_coefficients": [
+      "199/10000",
+      "-99/20000"
+    ],
+    "hf_donors": {
+      "0.5": {
+        "bytes": 115767,
+        "git": "cb30c75bcb38f5a0353596738b0e998b9c04738a",
+        "id": "HEG3D/sc_54_P_27_27_0.5",
+        "interval": [
+          "32653294589/10000000000",
+          "3265329459/1000000000"
+        ],
+        "log_sha256": "ba5a91e157f9401ec31b8cb5fbee5d1d30ff2de3e7c1ca63647861b925672464",
+        "sha256": "8ef2c9cd6684a1f0517273a3b8957b9c55cc3c15a5edf42a8ebf733378039184"
+      },
+      "1": {
+        "bytes": 179870,
+        "git": "43bea6682384b769de8256c0a2d05d6f93fb3bda",
+        "id": "HEG3D/sc_54_P_27_27_1",
+        "interval": [
+          "2846223647/5000000000",
+          "1138489459/2000000000"
+        ],
+        "log_sha256": "7def0ca9226deb44fab65a07e974f31c4950248be9d268aabc598d4956056923",
+        "sha256": "0a6ec479257015c55c625866a0ddc12cac4d6d186ada6867d9bebca5c4c77624"
+      }
+    },
+    "hf_upper": "-967082140901/200000000000000",
+    "id": "HEG3D/sc_54_P_27_27_100",
+    "lattice": "sc",
+    "model": "HEG3D",
+    "old_dimer_upper": "-149287562243/20000000000000",
+    "old_rows": 3,
+    "params": {
+      "N_dn": 27,
+      "N_up": 27,
+      "rs": 100,
+      "twist": "Gamma"
+    },
+    "physical_lower": "-837541/100000000",
+    "provenance": "ARCHIVED_CORRELATED_CLUSTER_COPY",
+    "raw_lower": "-22613607/50000000",
+    "source_bytes": 29157,
+    "source_git": "bfcd4dd28e72a2fe29e33f0c2c7dd3d43d309464",
+    "source_sha256": "b6c9d71a0bcfd168ff5ec278abc98475cc128d174d48af159d59337004a5197d",
+    "upper_physical": "-29868784481/4000000000000",
+    "upper_total": "-806457180987/2000000000000"
+  }
+]

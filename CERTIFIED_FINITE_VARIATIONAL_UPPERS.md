@@ -4812,3 +4812,14 @@ Existing 997-determinant spin-singlet trial, two exact signed Rayleigh evaluator
 | Instance | Physical upper (Ha/e) | Storage total upper (Ha) | Method | Physical lower (Ha/e) | Evidence |
 |---|---:|---:|---|---:|---|
 | Molecule/H2O-ge8915f_q0_s0_6311g | -38080813/5000000 | -38080813/500000 | Historical exact 997-determinant spin-singlet finite 6-311G trial; independent cached two-algorithm integral replay | -7984789/1000000 | [Proof](research/historical-water-6311g-upper-reconciliation-20270102/RESULT.md) |
+
+## January 2 2027 — four historical SC54 first explicit rigorous uppers
+
+Same finite simple cubic periodic Gamma 27+27 closed-shell determinant HF signed density dilation from independently archived r_s=0.5,1 at r_s=10; independently archived normalized correlated cluster trials at r_s=20,50,100. Two source/archival audits, no new contraction or sampled record. r_s=15 remains excluded under its active verifier claim. [Proof](research/historical-HEG3D-SC54-four-upper-reconciliation-20270102/RESULT.md).
+
+| Instance | Physical upper (Ha/e) | Storage total upper (Ha) | Method | Physical lower (Ha/e) | Evidence |
+|---|---:|---:|---|---:|---|
+| HEG3D/sc_54_P_27_27_10 | -77566654091/2000000000000 | -2094299660457/1000000000000 | Historical exact HF signed density dilation | -37891/544000 | [Proof](research/historical-HEG3D-SC54-four-upper-reconciliation-20270102/RESULT.md) |
+| HEG3D/sc_54_P_27_27_20 | -237536238921/10000000000000 | -6413478450867/5000000000000 | Historical exact correlated cluster c3 full coverage | -525467/13600000 | [Proof](research/historical-HEG3D-SC54-four-upper-reconciliation-20270102/RESULT.md) |
+| HEG3D/sc_54_P_27_27_50 | -673518143169/50000000000000 | -18184989865563/25000000000000 | Historical exact correlated cluster c3 full coverage | -327391/20000000 | [Proof](research/historical-HEG3D-SC54-four-upper-reconciliation-20270102/RESULT.md) |
+| HEG3D/sc_54_P_27_27_100 | -29868784481/4000000000000 | -806457180987/2000000000000 | Historical exact correlated cluster c3 full coverage | -837541/100000000 | [Proof](research/historical-HEG3D-SC54-four-upper-reconciliation-20270102/RESULT.md) |

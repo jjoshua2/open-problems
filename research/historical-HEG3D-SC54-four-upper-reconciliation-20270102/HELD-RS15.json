@@ -1,0 +1,80 @@
+[
+  {
+    "N": 54,
+    "archived_source_bytes": 10619,
+    "archived_source_git": "d0443565cf817146532d801ca8e8131312f93fa3",
+    "archived_source_sha256": "863ebe0f425d326f544ac7f9b42092fa59a2c967d463c616c378daf9a2b94567",
+    "boundary": "P",
+    "cluster_trial": {
+      "N": 54,
+      "Nc": 3,
+      "U": "-183715208481/500000000000",
+      "dimer": "-367302397133/1000000000000",
+      "exact_gain": "4267327633/500000000000000",
+      "f": "1",
+      "kinds": [
+        1,
+        2
+      ],
+      "nearest_only": "-183714871527/500000000000",
+      "q": [
+        "91297/500000",
+        "869/100000"
+      ],
+      "radial": "-366921103523/1000000000000",
+      "rs": "15"
+    },
+    "cluster_upper": "-61238402827/2500000000000",
+    "current_rows": 4,
+    "factor": 54,
+    "hf_coefficients": [
+      "29/225",
+      "-7/225"
+    ],
+    "hf_donors": {
+      "0.5": {
+        "bytes": 115767,
+        "git": "cb30c75bcb38f5a0353596738b0e998b9c04738a",
+        "id": "HEG3D/sc_54_P_27_27_0.5",
+        "interval": [
+          "32653294589/10000000000",
+          "3265329459/1000000000"
+        ],
+        "log_sha256": "ba5a91e157f9401ec31b8cb5fbee5d1d30ff2de3e7c1ca63647861b925672464",
+        "sha256": "8ef2c9cd6684a1f0517273a3b8957b9c55cc3c15a5edf42a8ebf733378039184"
+      },
+      "1": {
+        "bytes": 179870,
+        "git": "43bea6682384b769de8256c0a2d05d6f93fb3bda",
+        "id": "HEG3D/sc_54_P_27_27_1",
+        "interval": [
+          "2846223647/5000000000",
+          "1138489459/2000000000"
+        ],
+        "log_sha256": "7def0ca9226deb44fab65a07e974f31c4950248be9d268aabc598d4956056923",
+        "sha256": "0a6ec479257015c55c625866a0ddc12cac4d6d186ada6867d9bebca5c4c77624"
+      }
+    },
+    "hf_upper": "-7936511321/281250000000",
+    "hold_reason": "OPEN Q-04-3d-dense-second-runs.md exact Git fd24143b4761499d1345ed10614c7e3be74db8ae, SC54 rs15 explicitly included; not eligible",
+    "id": "HEG3D/sc_54_P_27_27_15",
+    "lattice": "sc",
+    "model": "HEG3D",
+    "old_dimer_upper": "-367302397133/15000000000000",
+    "old_rows": 3,
+    "params": {
+      "N_dn": 27,
+      "N_up": 27,
+      "rs": 15,
+      "twist": "Gamma"
+    },
+    "physical_lower": "-1016381/20400000",
+    "provenance": "ARCHIVED_HF_SIGNED_DILATION_RECOVERY",
+    "raw_lower": "-9147429/3400000",
+    "source_bytes": 14871,
+    "source_git": "776de4480ec3e644bb60e702988850136da37dc3",
+    "source_sha256": "7f1bd7a61a5a5426d09307057d498bb5cd88e532a8774ccd83147f4a224522bb",
+    "upper_physical": "-7936511321/281250000000",
+    "upper_total": "-23809533963/15625000000"
+  }
+]
