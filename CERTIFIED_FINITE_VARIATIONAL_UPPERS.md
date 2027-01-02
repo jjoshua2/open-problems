@@ -4758,3 +4758,15 @@ Existing prior complete dual independent archived finite certificates, exact lit
 | HEG3D/bcc_64_P_32_32_100 | -747169889907/100000000000000 | -747169889907/1562500000000 | Historical exact four-particle correlated cluster upper | -837347/100000000 | [Proof](research/historical-BCC64-five-cluster-upper-reconciliation-20270102/RESULT.md) |
 | HEG3D/bcc_64_P_64_0_80 | -181936861743/20000000000000 | -181936861743/312500000000 | Historical exact four-particle correlated cluster upper | -41577/4000000 | [Proof](research/historical-BCC64-five-cluster-upper-reconciliation-20270102/RESULT.md) |
 | HEG3D/bcc_64_P_64_0_90 | -92299011349/11250000000000 | -92299011349/175781250000 | Historical exact four-particle correlated cluster upper | -185477/20000000 | [Proof](research/historical-BCC64-five-cluster-upper-reconciliation-20270102/RESULT.md) |
+
+## January 2 2027 — five exact Hchain50 full-continuum first uppers by same-geometry trial inclusion
+
+Existing named finite-basis full Coulomb normalized Gaussian witnesses admissible in the exact all-electron full continuum Hamiltonian at literal matched geometry/charge/fixed populations. No integral calculation, optimization, basis extrapolation, or official record. Independent archive, source and exact endpoint audit. Ten N10/N30 owner-held cases excluded. [Proof](research/Hchain50-five-continuum-basis-donor-transfer/RESULT.md).
+
+| Instance | Physical upper (Ha/atom) | Storage total upper (Ha) | Method | Physical lower (Ha/atom) | Evidence |
+|---|---:|---:|---|---:|---|
+| Hchain/chain_50_O_R2_none | -7505593009/40000000000 | -7505593009/800000000 | Same literal continuum normalized Gaussian donor Hchain/chain_50_O_R2_ccpvqz | -57245019/50000000 | [Proof](research/Hchain50-five-continuum-basis-donor-transfer/RESULT.md) |
+| Hchain/chain_50_O_R2.4_none | -65020675027/200000000000 | -65020675027/4000000000 | Same literal continuum normalized Gaussian donor Hchain/chain_50_O_R2.4_ccpvdz | -534479/500000 | [Proof](research/Hchain50-five-continuum-basis-donor-transfer/RESULT.md) |
+| Hchain/chain_50_O_R2.8_none | -390574383733/1000000000000 | -390574383733/20000000000 | Same literal continuum normalized Gaussian donor Hchain/chain_50_O_R2.8_ccpvdz | -992107/1000000 | [Proof](research/Hchain50-five-continuum-basis-donor-transfer/RESULT.md) |
+| Hchain/chain_50_O_R3.2_none | -203222352871/500000000000 | -203222352871/10000000000 | Same literal continuum normalized Gaussian donor Hchain/chain_50_O_R3.2_ccpvdz | -944433/1000000 | [Proof](research/Hchain50-five-continuum-basis-donor-transfer/RESULT.md) |
+| Hchain/chain_50_O_R3.6_none | -41920168283/100000000000 | -41920168283/2000000000 | Same literal continuum normalized Gaussian donor Hchain/chain_50_O_R3.6_ccpvtz | -11487/12500 | [Proof](research/Hchain50-five-continuum-basis-donor-transfer/RESULT.md) |
