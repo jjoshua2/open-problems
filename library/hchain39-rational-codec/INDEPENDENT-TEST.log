@@ -1,0 +1,18 @@
+test_base64 (synthetic_codec_tests.CodecTests.test_base64) ... ok
+test_denominator_zero (synthetic_codec_tests.CodecTests.test_denominator_zero) ... ok
+test_hashes (synthetic_codec_tests.CodecTests.test_hashes) ... ok
+test_header_counts_version (synthetic_codec_tests.CodecTests.test_header_counts_version) ... ok
+test_json_and_caps (synthetic_codec_tests.CodecTests.test_json_and_caps) ... ok
+test_layout_and_maximum (synthetic_codec_tests.CodecTests.test_layout_and_maximum) ... ok
+test_leading_bits (synthetic_codec_tests.CodecTests.test_leading_bits) ... ok
+test_nonreduced_and_sign (synthetic_codec_tests.CodecTests.test_nonreduced_and_sign) ... ok
+test_order (synthetic_codec_tests.CodecTests.test_order) ... ok
+test_schema_and_counts (synthetic_codec_tests.CodecTests.test_schema_and_counts) ... ok
+test_small (synthetic_codec_tests.CodecTests.test_small) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.107s
+
+OK
+fabricated max shape payload bytes 14777 base64 bytes 19704 legacy JSON bytes 43568 encoded JSON bytes 22788 signed stationary case legacy/encoded 43832 23052
+INDEPENDENT MANUAL WIRE PASS 48 small shape combinations [(43568, 22788, 'a7198dffd609e0b9cc0ee0d5dbc736f9cf039e7cfdfb4bdee26a7a0a7c1c518f', '48502df39359a462842aca8e062177193085751c1983bf46dfde2a986b90420f'), (43832, 23052, 'd166d5d3e63e683d7dfcb579bf78fac7306832e38ff3b3cee5a254a4de8d5e0d', 'dba7650c2dbc23bf39a41c7ebfbb1b69ac07a42dadd90b7ada5e33ca8ffe1cb5')]

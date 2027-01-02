@@ -1,0 +1,18 @@
+test_base64 (test_hchain39_rational_codec.CodecTests.test_base64) ... ok
+test_denominator_zero (test_hchain39_rational_codec.CodecTests.test_denominator_zero) ... ok
+test_hashes (test_hchain39_rational_codec.CodecTests.test_hashes) ... ok
+test_header_counts_version (test_hchain39_rational_codec.CodecTests.test_header_counts_version) ... ok
+test_json_and_caps (test_hchain39_rational_codec.CodecTests.test_json_and_caps) ... ok
+test_layout_and_maximum (test_hchain39_rational_codec.CodecTests.test_layout_and_maximum) ... ok
+test_leading_bits (test_hchain39_rational_codec.CodecTests.test_leading_bits) ... ok
+test_nonreduced_and_sign (test_hchain39_rational_codec.CodecTests.test_nonreduced_and_sign) ... ok
+test_order (test_hchain39_rational_codec.CodecTests.test_order) ... ok
+test_schema_and_counts (test_hchain39_rational_codec.CodecTests.test_schema_and_counts) ... ok
+test_small (test_hchain39_rational_codec.CodecTests.test_small) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.101s
+
+OK
+fabricated max shape payload bytes 14777 base64 bytes 19704 legacy JSON bytes 43568 encoded JSON bytes 22788 signed stationary case legacy/encoded 43832 23052
+source_sha 0cd7b17340d2c6a586a07630eb691cb321152a6df8348858925eb3be17970663 test_sha 18c55df7bc78ac0a30708e6bc1b11d1e11d1d23d9710901b6d986397a9025f04 elapsed_ns 102764669
