@@ -1,0 +1,11 @@
+{
+  "archive_bytes": 966005,
+  "archive_sha256": "c2cf7e8d2fe51248486bee848ff3ea19f7dc9c24025a8b36617674c0a634250a",
+  "common_manifest_sha256": "411061a9bdfd6ec158a91b9e2748493bf41dd459c0a899cd1199fca9918e81ff",
+  "common_roles": 57,
+  "external_opaque_target_HDF_roles": 6,
+  "lane_B_released": false,
+  "members": 128,
+  "native_receipt_sha256": "cf2401f809f9880084bd1238a80fa1ac1701d2dce3b358fec6f562d298b4f30b",
+  "terminal_lane_A_roles": 62
+}

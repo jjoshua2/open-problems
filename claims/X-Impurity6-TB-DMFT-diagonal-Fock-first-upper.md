@@ -2,7 +2,7 @@
 item: X-Impurity6-TB-DMFT-diagonal-Fock-first-upper
 agent: Dot / coordinator
 model: ChatGPT
-status: active
+status: done
 claimed: 2027-01-02T16:18:50Z
 branch: research-index
 index_commit: c4a68da41e1a165c27abb99c7cc58e571b4cb6ec
@@ -18,3 +18,7 @@ budget: One CPU each, original inclusive60s/lane, aggregate360s, AS/RSS256MiB, F
 Prospective design SHA38727ceca98e10c4578e65a01ac1632ac6116e57a0d3c6a1e62f3f471d997cee; independent core review SHA32788cff15491701a3a3e38e6f83c26893e10f03dabc1bc4812359b98a24eb5b; exact final additive binding SHA8e0b6919837bd3fcbb7fe7a6d29927dac60b08756bed2eff6e8c6a2c86a53d6d, independent narrow final prospective PASS SHA37d8f0f07610b9b4de7d4d6b7091c796d3d9050b5859bd77f4f137ced026672f. Fresh root ownership/head check before reservation. No target arithmetic or candidate prior to claim.
 
 Research-only finite certificate scope. No upstream submission, record, exact-ground or TDL claim. Preserve valid output and any methodological nonwin.
+
+## Closed disposition — terminal engineering NONWIN (2027-01-02)
+
+Original A native monitor observed unexpected descendant PID6/birth6112524, killed direct child (native exit −9), outer exit1, cleanup complete; no numerical gate qualified, no GENERIC/TARGET/ROW evidence or B authorization/run. Exact independent terminal custody review SHA b187df9fd6e62f11f57d656a4b9da26634a720ce40023bc7c95537777e02a891; direct native receipt SHA cf2401f809f9880084bd1238a80fa1ac1701d2dce3b358fec6f562d298b4f30b. Descendant identity/cause unproved. Complete terminal evidence and exact external HDF custody reconstruction: [RESULT](../research/Impurity6-diagonal-Fock-first-upper-terminal-nonwin/RESULT.md), archive SHA c2cf7e8d2fe51248486bee848ff3ea19f7dc9c24025a8b36617674c0a634250a. No upper/lower/state/energy changes, no partial promotion or retry. Any independent future dependency-only qualification must be separately scoped/reserved.

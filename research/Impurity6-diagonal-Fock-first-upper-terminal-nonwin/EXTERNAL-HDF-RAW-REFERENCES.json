@@ -1,0 +1,152 @@
+{
+  "HDF-0.h5": {
+    "archive_full": {
+      "sha": "ede1e8d7170a640f4d9c0e8a4807ea4445b09d57b3cf7c5688523d7f48f957df",
+      "size": 841130
+    },
+    "archive_parts": [
+      {
+        "bytes": 841130,
+        "git": "9571c1fb7034b659890f90556d0272f7846a0a7f",
+        "name": "author-compact.tar.gz",
+        "sha": "ede1e8d7170a640f4d9c0e8a4807ea4445b09d57b3cf7c5688523d7f48f957df"
+      }
+    ],
+    "bytes": 3192680,
+    "git": "a9c9d90b357469a5f48cf4b5d105f033d8d6b926",
+    "historical_path_parent": "research/certified-impurity-SOC119-complex-bath-transfer",
+    "historical_repo": "jjoshua2/open-problems",
+    "official_main": "f2283a201671bef7c400e7f188434dd687e2d278",
+    "official_old_pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "official_path": "vendor/varbench/Impurity/HamParams/TB-DMFT-SOC_119.h5",
+    "official_repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "sha256": "a4152c9398591719a821c4aa177c8b85bc3f61de3c0c93b1584e30091fa56ce5"
+  },
+  "HDF-1.h5": {
+    "archive_full": {
+      "sha": "f6cdc90cca211f7398a8f00046bd4ea2158e2cfcd1d4ed2da742e9dc2418feb7",
+      "size": 1305956
+    },
+    "archive_parts": [
+      {
+        "bytes": 1200000,
+        "git": "a6086c5e82622ffaefe677dae5e53ae3c4717899",
+        "name": "author.part000",
+        "sha": "915895f028d1870bbad03c7d6e2357fa9588afbcde51c1057aacf2b479648ddc"
+      },
+      {
+        "bytes": 105956,
+        "git": "a366866e3ce3d082254ce55b16672a269fbb0267",
+        "name": "author.part001",
+        "sha": "eae919e542b342a39db5dab4213565bc2e7ea327d455ac2b7e1f00f1458d5455"
+      }
+    ],
+    "bytes": 535464,
+    "git": "1739aa57cbfdb07c932e9bfd34fc7071df84469a",
+    "historical_path_parent": "research/certified-impurity-SOC19-complex-bath-transfer",
+    "historical_repo": "jjoshua2/open-problems",
+    "official_main": "f2283a201671bef7c400e7f188434dd687e2d278",
+    "official_old_pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "official_path": "vendor/varbench/Impurity/HamParams/TB-DMFT-SOC_19.h5",
+    "official_repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "sha256": "f9e763d98176173224eef95879f7e9ac1f78b413505a175c1f67da7387b68500"
+  },
+  "HDF-2.h5": {
+    "archive_full": {
+      "sha": "2b4ed677141dbe77632cbe8db188f762cd7076965f584909a8fb2b63be0a78d0",
+      "size": 1747805
+    },
+    "archive_parts": [
+      {
+        "bytes": 1200000,
+        "git": "978598e3a3203823372842bef8a1a1541a8beab4",
+        "name": "author.part000",
+        "sha": "00799b6097fe86dd60d4bbbd994d1c878511812cea5811d8a20488d24e5d94db"
+      },
+      {
+        "bytes": 547805,
+        "git": "67a7132e9ab083280af6d6c62ae4aa7a1665661c",
+        "name": "author.part001",
+        "sha": "b765d56e8482a30378c835697b3d8ac532c6d88d44e85ec7c371d37a0da210e7"
+      }
+    ],
+    "bytes": 8253656,
+    "git": "b729dff9519f5ebbec587a82fecfaba54d26cabd",
+    "historical_path_parent": "research/certified-impurity-SOC309-dyadic-complex-bath-transfer",
+    "historical_repo": "jjoshua2/open-problems",
+    "official_main": "f2283a201671bef7c400e7f188434dd687e2d278",
+    "official_old_pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "official_path": "vendor/varbench/Impurity/HamParams/TB-DMFT-SOC_309.h5",
+    "official_repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "sha256": "7345a14b23c2e8cf2d0b2e89d92c436958a43a5cd2198f6e7be61427d70c6f27"
+  },
+  "HDF-3.h5": {
+    "archive_full": {
+      "sha": "61f45a714074214bf742d0da510cb6739832e53f718c5356190d16e713c90eb3",
+      "size": 384893
+    },
+    "archive_parts": [
+      {
+        "bytes": 384893,
+        "git": "50f42f9760a875a1ddd573073ca5b28dec5665af",
+        "name": "author.tar.gz",
+        "sha": "61f45a714074214bf742d0da510cb6739832e53f718c5356190d16e713c90eb3"
+      }
+    ],
+    "bytes": 273160,
+    "git": "c5369f3de487744133a7018d2590eac3394e59e1",
+    "historical_path_parent": "research/certified-impurity-SOC9-complex-bath-transfer",
+    "historical_repo": "jjoshua2/open-problems",
+    "official_main": "f2283a201671bef7c400e7f188434dd687e2d278",
+    "official_old_pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "official_path": "vendor/varbench/Impurity/HamParams/TB-DMFT-SOC_9.h5",
+    "official_repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "sha256": "85f5a253c73eb43d02bdf985a0c349acea758344f9fc931fb99650efa94d5278"
+  },
+  "HDF-4.h5": {
+    "archive_full": {
+      "sha": "7b28719f6480e1fc6234613cd67db0870d727407e841d5aaf365a338d986c756",
+      "size": 241170
+    },
+    "archive_parts": [
+      {
+        "bytes": 241170,
+        "git": "a0ac1041e8debd6215d2154c0503c34a524f8b11",
+        "name": "author.tar.gz",
+        "sha": "7b28719f6480e1fc6234613cd67db0870d727407e841d5aaf365a338d986c756"
+      }
+    ],
+    "bytes": 3180392,
+    "git": "e4e65195a0fc7204eae3a67c1d134984007040f3",
+    "historical_path_parent": "research/certified-impurity-TB119-bath-transfer",
+    "historical_repo": "jjoshua2/open-problems",
+    "official_main": "f2283a201671bef7c400e7f188434dd687e2d278",
+    "official_old_pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "official_path": "vendor/varbench/Impurity/HamParams/TB-DMFT_119.h5",
+    "official_repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "sha256": "395e725dfa6a3c75ac8f140e438e7d8741e192005bf5477dbb12c650bf6f89a2"
+  },
+  "HDF-5.h5": {
+    "archive_full": {
+      "sha": "086de99bc63ab1dc3023edc2ea8126a8d2dda2ee1f636588d56ffc9f7127de81",
+      "size": 716413
+    },
+    "archive_parts": [
+      {
+        "bytes": 716413,
+        "git": "e647d9845a4655cebda8d40035ab36eb15d98e21",
+        "name": "author-compact.tar.gz",
+        "sha": "086de99bc63ab1dc3023edc2ea8126a8d2dda2ee1f636588d56ffc9f7127de81"
+      }
+    ],
+    "bytes": 8222936,
+    "git": "87eab506fd1675c7a82865de1c0551902539c06c",
+    "historical_path_parent": "research/certified-impurity-TB309-bath-transfer",
+    "historical_repo": "jjoshua2/open-problems",
+    "official_main": "f2283a201671bef7c400e7f188434dd687e2d278",
+    "official_old_pin": "8f93cdc52874c5da118c520485f6ce9b5d2eda16",
+    "official_path": "vendor/varbench/Impurity/HamParams/TB-DMFT_309.h5",
+    "official_repo": "quantum-many-body-leaderboard/quantum-many-body-leaderboard",
+    "sha256": "4f8260dd23c0f7b3afc5f5b0e73f2eea262aed69b54f76ddfd0c367bab141f69"
+  }
+}
