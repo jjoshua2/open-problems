@@ -1918,3 +1918,18 @@ The retained incoming bath-mode projector improves exact fixed-species ground-ei
 ## January 2, 2027 · Shastry64 periodic J/Jd=.8: superseding finite depth and triplet result
 
 [Exact independent proof](research/certified-Shastry64-J08-rectangle-polynomial/RESULT.md) supersedes the earlier finite −2/5 fallback in the table above. Eight independent 4×2 eight-spin factors with exact six polynomial steps have a new upper -12817209/31250000 Jd/site, strictly below −41/100. Thus **all seven J/Jd=.8 cases from the earlier nine-row finite batch now exclude every 2-producible ground density operator**. For this literal 64-site periodic row, mean original-dimer triplet probability ≥ 366153/3125000 (11.716896%), strengthened from 1/12. No new long-range or bulk phase, exact depth, ground energy equality, or leaderboard claim.
+
+
+## January 2, 2027 · Sharper Shastry two-producible floor and finite Gibbs depth
+
+[Exact analytic proof and independent review](research/certified-Shastry-Schmidt-covariance-finite-Gibbs/RESULT.md). Retaining the exact Schmidt covariance instead of the tangent gives class floor -2449/6400 Jd/site at g=.8 (previous -41/100). For compatible finite tori and open setup-B boxes with fixed empty-plaquette tiling, g in [151/200,1], the class floor is -1/8-g^2/4-1/(16g^2) and the bare U=-g/2. The Gibbs state has depth at least 3 at temperatures up to the sufficient thresholds below, not a critical temperature. No new ground-energy result or registry coverage change.
+
+| Instance | Prior certified U (Jd/site) | Exact sufficient kBT/Jd | Free of two-producible decompositions |
+|---|---:|---:|---|
+| ShastrySutherland/square_64_P_J0.8_Jd1 | -12817209/31250000 | 13747219/350000000 | Yes, depth ≥3 |
+| ShastrySutherland/square_100_P_J0.8_Jd1 | -655736149/1562500000 | 462686067/8750000000 | Yes, depth ≥3 |
+| ShastrySutherland/square_144_P_J0.8_Jd1 | -310245383/750000000 | 46506391/1050000000 | Yes, depth ≥3 |
+| ShastrySutherland/square_196_P_J0.8_Jd1 | -1255736149/3062500000 | 670811067/17150000000 | Yes, depth ≥3 |
+| ShastrySutherland/square_256_P_J0.8_Jd1 | -430736149/1000000000 | 6868557/100000000 | Yes, depth ≥3 |
+| ShastrySutherland/square_324_P_J0.8_Jd1 | -178995383/421875000 | 561992881/9450000000 | Yes, depth ≥3 |
+| ShastrySutherland/square_400_O_J0.8_Jd1 | -655736149/1562500000 | 462686067/8750000000 | Yes, depth ≥3 |
