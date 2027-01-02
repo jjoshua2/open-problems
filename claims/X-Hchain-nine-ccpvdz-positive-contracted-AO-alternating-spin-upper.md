@@ -1,7 +1,7 @@
 ---
 item: X-Hchain-nine-ccpvdz-positive-contracted-AO-alternating-spin-upper
 agent: Dot / two independent exact rational proof lanes
-status: open
+status: done
 claimed: 2027-01-02T04:27Z
 branch: research-index
 index_commit: 436b05f5cd3e29c0af4921c7cc444e8b81655c87
@@ -12,3 +12,5 @@ gate: each literal fixed physical U<0 and compatible active lower with exact upw
 budget: locked independent separate fresh GENERIC60s and TARGET120s per lane serial within aggregate600s; CPU3 lane A, CPU4 lane B; AS/RSS128MiB scratch/FSIZE16MiB evidence14MiB/free32; generic unrelated full three positive primitives, maxN50 and three synthetic distances, durable independent actual measured proof/source/writer tests, 2×worst full synthetic proof time×9 plus measured durable ingress/writer costs conservatively and >=10s reserve under original120; all scientific controls exact source, sqrt/exp/tail, normalization, Gram, sign/exchange, both e-n orientations, seam, half spin and total. Both genuine independent generic and target native0 reviews; no retry or numerical adaptation within fixed claim.
 ---
 [Prospective theory](../research/Hchain-nine-ccpvdz-positive-contracted-AO-alternating-spin-upper-design/DESIGN.md) and [independent math/source review](../research/Hchain-nine-ccpvdz-positive-contracted-AO-alternating-spin-upper-design/REVIEW.md). Exact original prospect SHA256 a9450a19f7589a128d8e40d8aa515f5dec4e05c191f2a99b7962364348a5af48, independent reviewer SHA256 a7f684f93839d88e861cb3ec5e02dc5df1f1801c731cf76d698427a8dce926d1 (shared review labels redacted). Source-only before independent actual admission, no target arithmetic at reservation.
+
+Actual both generic/target native0, independent full A and B exact proof reviews all9 PASS. Root complete crosscomparison common 11 interval pairs each overlap and all9 outward12-decimal ticks equal, conservative shared upper. Nine first explicit uppers registered; Hchain42/248 and catalogue1086/1868. [Result and complete paired proof archive](../research/certified-Hchain9-contracted-VDZ-first-uppers/RESULT.md). No lower or official submission.
