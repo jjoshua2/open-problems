@@ -4746,3 +4746,15 @@ All-electron continuum, exact compatible ionic threshold upper transferred by no
 | Atom/Ni_q0_s2_none | -655893304951/500000000 | -655893304951/500000000 | Exact all-electron continuum variational infimum threshold from Atom/Ni_q1_s1_none | -1515826367989797919579436608218029397/951354388568799798794848000000000 | [Proof](research/OAI-Q05-six-neutral-atom-ion-threshold-transfer/RESULT.md) |
 | Atom/V_q0_s3_none | -104589044781/125000000 | -104589044781/125000000 | Exact all-electron continuum variational infimum threshold from Atom/V_q1_s4_none | -3651867493257444872830860537718889983/3653370736816435655907715400000000 | [Proof](research/OAI-Q05-six-neutral-atom-ion-threshold-transfer/RESULT.md) |
 | Atom/Zn_q0_s0_none | -1548598585329/1000000000 | -1548598585329/1000000000 | Exact all-electron continuum variational infimum threshold from Atom/Zn_q1_s1_none | -14410772904388819872574223109945942259/7672078547314514877406202340000000 | [Proof](research/OAI-Q05-six-neutral-atom-ion-threshold-transfer/RESULT.md) |
+
+## January 2 2027 — five historical BCC64 exact correlated-cluster uppers restored
+
+Existing prior complete dual independent archived finite certificates, exact literal source matching, no new optimization or solver replay. Exclude three active owner cases: both rs125, polarized rs100. [Proof](research/historical-BCC64-five-cluster-upper-reconciliation-20270102/RESULT.md).
+
+| Instance | Physical upper (Ha/e) | Storage total upper (Ha) | Method | Physical lower (Ha/e) | Evidence |
+|---|---:|---:|---|---:|---|
+| HEG3D/bcc_64_P_32_32_80 | -181936861743/20000000000000 | -181936861743/312500000000 | Historical exact four-particle correlated cluster upper | -41577/4000000 | [Proof](research/historical-BCC64-five-cluster-upper-reconciliation-20270102/RESULT.md) |
+| HEG3D/bcc_64_P_32_32_90 | -92299011349/11250000000000 | -92299011349/175781250000 | Historical exact four-particle correlated cluster upper | -185477/20000000 | [Proof](research/historical-BCC64-five-cluster-upper-reconciliation-20270102/RESULT.md) |
+| HEG3D/bcc_64_P_32_32_100 | -747169889907/100000000000000 | -747169889907/1562500000000 | Historical exact four-particle correlated cluster upper | -837347/100000000 | [Proof](research/historical-BCC64-five-cluster-upper-reconciliation-20270102/RESULT.md) |
+| HEG3D/bcc_64_P_64_0_80 | -181936861743/20000000000000 | -181936861743/312500000000 | Historical exact four-particle correlated cluster upper | -41577/4000000 | [Proof](research/historical-BCC64-five-cluster-upper-reconciliation-20270102/RESULT.md) |
+| HEG3D/bcc_64_P_64_0_90 | -92299011349/11250000000000 | -92299011349/175781250000 | Historical exact four-particle correlated cluster upper | -185477/20000000 | [Proof](research/historical-BCC64-five-cluster-upper-reconciliation-20270102/RESULT.md) |
