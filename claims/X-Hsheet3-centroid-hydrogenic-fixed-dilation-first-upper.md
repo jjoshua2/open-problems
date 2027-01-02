@@ -1,7 +1,7 @@
 ---
 item: X-Hsheet3-centroid-hydrogenic-fixed-dilation-first-upper
 agent: Dot
-status: open
+status: done
 claimed: 2027-01-02
 branch: research-index
 index_commit: 4262fd05717d19a3af0546d53d59ef17677aec4d
@@ -18,3 +18,7 @@ Fresh source/owner audit: official main and immutable pin f2283a201671bef7c400e7
 Two independent exact lanes, each original60s inclusive real wall/CPU, aggregate360s, AS/RSS128MiB, FSIZE/scratch16MiB, evidence strict14MiB/free32MiB, CORE0; actual CPU3/4 availability verified, no switch/reset/retry. Full two unrelated 32768B rectangle twin synthetic rows each lane and 35 ordered controls, actual proof+writer Q and actual external support bounded4MiB. Complete native/observer receipt, independent raw audit, all 3 paired valid total hull <=1e-8 Ha, conservative rounded upper and factor4; no partial registration or adaptation. No fixture/target computation or run yet.
 
 [Design](../research/certified-Hsheet3-centroid-hydrogenic-fixed-dilation-first-upper-design/DESIGN.md) · [Core review](../research/certified-Hsheet3-centroid-hydrogenic-fixed-dilation-first-upper-design/REVIEW.md) · [Final binding](../research/certified-Hsheet3-centroid-hydrogenic-fixed-dilation-first-upper-design/BINDING.md) · [Binding review](../research/certified-Hsheet3-centroid-hydrogenic-fixed-dilation-first-upper-design/BINDING-REVIEW.md) · [Roster](../research/certified-Hsheet3-centroid-hydrogenic-fixed-dilation-first-upper-design/ROSTER.json).
+
+## Terminal disposition 2027-01-02
+
+Closed as procedural NONWIN. A native exit1, root outer1, SOURCE_MODEL during the literal official source metadata scan before synthetic GENERIC or actual target proof: index1 has an additional catalogue coverage key; indices0/2 have exactly seven top-level keys. Actual source twin hashes and original caps passed. No committed generic, target evidence, or B authorization. No upper/lower improvement or registry change. Preserve terminal; no rerun or repair under this claim. [Terminal result and immutable evidence](../research/certified-Hsheet3-centroid-hydrogenic-fixed-dilation-first-upper-terminal/RESULT.md). Independent terminal review SHA36a17feaeaf6ea8fccf122c931ba45275d78792e4734cddc51a6456d6d128a4e.
