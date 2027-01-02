@@ -4792,3 +4792,15 @@ Existing independent certified relative radial trial and analytic exact positive
 |---|---:|---:|---|---:|---|
 | QDot2D/harmonic_2_O_1_1_w0.5 | 829886074997151/500000000000000 | 829886074997151/500000000000000 | Historical exact degree12 outward normalized relative radial Rayleigh upper + exact COM | 1659772149994297/1000000000000000 | [Proof](research/historical-QDot2D-two-calibration-upper-reconciliation-20270102/RESULT.md) |
 | QDot2D/harmonic_2_O_1_1_w1 | 3 | 3 | Historical exact analytic normalized positive relative eigenstate + exact COM | 3 | [Proof](research/historical-QDot2D-two-calibration-upper-reconciliation-20270102/RESULT.md) |
+
+## January 2 2027 — five fixed exact finite pyrochlore Heisenberg first variational uppers
+
+Normalized tetrahedron two-singlet product, exact primitive/cubic literal full signed periodic graph and all bond expectation. Exact per-site factor4N, independent full graph and signed Pauli proofs. No sampled record or exact state claim. [Proof](research/certified-Heisenberg5-unowned-pyrochlore-fixed-dimer-product-first-upper/RESULT.md).
+
+| Instance | Physical upper (J/site) | Storage Pauli total upper | Method | Physical lower (J/site) | Evidence |
+|---|---:|---:|---|---:|---|
+| Heisenberg/pyrochlore-2x2x2_128_P | -3/8 | -192 | Exact normalized tetrahedron two-singlet product | -5303575149/10000000000 | [Proof](research/certified-Heisenberg5-unowned-pyrochlore-fixed-dimer-product-first-upper/RESULT.md) |
+| Heisenberg/pyrochlore-2x4x6_192_P | -3/8 | -288 | Exact normalized tetrahedron two-singlet product | -5303575149/10000000000 | [Proof](research/certified-Heisenberg5-unowned-pyrochlore-fixed-dimer-product-first-upper/RESULT.md) |
+| Heisenberg/pyrochlore-3x3x3_108_P | -3/8 | -162 | Exact normalized tetrahedron two-singlet product | -5303575149/10000000000 | [Proof](research/certified-Heisenberg5-unowned-pyrochlore-fixed-dimer-product-first-upper/RESULT.md) |
+| Heisenberg/pyrochlore-3x3x3_432_P | -3/8 | -648 | Exact normalized tetrahedron two-singlet product | -5303575149/10000000000 | [Proof](research/certified-Heisenberg5-unowned-pyrochlore-fixed-dimer-product-first-upper/RESULT.md) |
+| Heisenberg/pyrochlore-4x4x4_256_P | -3/8 | -384 | Exact normalized tetrahedron two-singlet product | -5303575149/10000000000 | [Proof](research/certified-Heisenberg5-unowned-pyrochlore-fixed-dimer-product-first-upper/RESULT.md) |

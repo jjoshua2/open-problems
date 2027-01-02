@@ -1,0 +1,52 @@
+[
+  {
+    "id": "Heisenberg/pyrochlore-2x2x2_128_P",
+    "factor": 512,
+    "active_lower": "-5303575149/10000000000",
+    "raw_lower": "-5303575149/19531250",
+    "upper_physical": "-3/8",
+    "upper_total": "-192",
+    "A_row_sha": "7a39467d3001f0886bfd63c31c386e95a36f26d36380154d9aaf1105ffd0488f",
+    "B_row_sha": "05c7e1aab808d6d7a5066e588bbb19d9005404c1add19d124b298535aa5bd69a"
+  },
+  {
+    "id": "Heisenberg/pyrochlore-2x4x6_192_P",
+    "factor": 768,
+    "active_lower": "-5303575149/10000000000",
+    "raw_lower": "-15910725447/39062500",
+    "upper_physical": "-3/8",
+    "upper_total": "-288",
+    "A_row_sha": "731d4c48bb6f5b482f7bd023d78997516b9f0cce8e2373cfb281313f944e5b98",
+    "B_row_sha": "7f06914a2eb636141cea3412d82da080dd58cbcfcfb6d598734cb9b0dfc13189"
+  },
+  {
+    "id": "Heisenberg/pyrochlore-3x3x3_108_P",
+    "factor": 432,
+    "active_lower": "-5303575149/10000000000",
+    "raw_lower": "-143196529023/625000000",
+    "upper_physical": "-3/8",
+    "upper_total": "-162",
+    "A_row_sha": "822d4e0623f9927539f8b749d89a9cbf492f8786b6f569c04644f1eb069c7e71",
+    "B_row_sha": "795d56f54cdb4d22c6bce53fc49753b29f99f9aa555c36bbd33e0d515791b8bf"
+  },
+  {
+    "id": "Heisenberg/pyrochlore-3x3x3_432_P",
+    "factor": 1728,
+    "active_lower": "-5303575149/10000000000",
+    "raw_lower": "-143196529023/156250000",
+    "upper_physical": "-3/8",
+    "upper_total": "-648",
+    "A_row_sha": "312a96763afc7ced463cb75fded572ab39ed82edd873fef5a54fcc0f2b05b673",
+    "B_row_sha": "4caf062b37ab629008bdccc2f53c15e628ebf7a1b3ffd6b1590b53a16e56221b"
+  },
+  {
+    "id": "Heisenberg/pyrochlore-4x4x4_256_P",
+    "factor": 1024,
+    "active_lower": "-5303575149/10000000000",
+    "raw_lower": "-5303575149/9765625",
+    "upper_physical": "-3/8",
+    "upper_total": "-384",
+    "A_row_sha": "cfaa529034aa05c566e92f8e590386e5ebc73a76c50921c02b950978072b79fb",
+    "B_row_sha": "995622583e7c945c67ff96e56d1c0cc17abd7e83f51291efea659323307ae007"
+  }
+]

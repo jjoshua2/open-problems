@@ -1,0 +1,10 @@
+# Five finite pyrochlore exact tetrahedron dimer-product first upper bounds
+
+**PASS all fixed5**, independently implemented complete periodic tetra-incidence and displacement dictionary graphs, actual complete signed bond census and normalized two-singlet proof. All 3,348 literal bonds, 558 independent singlets, exact coordinates, all row common fields incl every bond expectation, pair census and raw/physical endpoints match exactly; raw proof formats differ. Each physical upper −3/8 J/site, raw Pauli totals −192,−288,−162,−648,−384. Correct exact factor4N and above each active lower. Prior source N108 metadata exact old rows retained plus one sampled row; no dependence on sampled energy. [Exact rows](COMPARE.json). Thirty-four other Heisenberg uncovered rows remain held by active/ambiguous ownership or unresolved topology as predeclared; five only.
+
+Independent full unrelated pilots and 44/46 actual controls, identical original120 each no retime. A target CPU .499069 combined .893459, 27 complete monitor samples; B target CPU .343364 combined .731136, 19 samples. Both exact native0 guard none. [A actual review](A-TARGET-REVIEW.md), [B actual review](B-TARGET-REVIEW.md). No optimization, exact ground-state or official sampled record claim.
+
+Registry previous f30fb22480e5072985c6039725d3024d026e4d3c → d8f9e806bd17ec1344d6bc1239f44daf5fc485dc SHA256 9413ec636e5fcd53666dcaf93366359ed596f2501246ff92d7cf9ad16b8b9d54; five new exact IDs, previous bytes unmodified; paired1291→1296/1868, all lower unchanged.
+
+## Complete evidence archive
+19 ordered parts, gzip SHA256 d2e14276365bebd6895a37eeaac389db6c8deb68fa7e4a9e83c61f000feef7c7 1199754B. From this directory `(cd parts && sha256sum -c ../PARTS.sha256)`; `cat parts/part-* > full-replay.tar.gz`, verify SHA, extract to fresh directory and `sha256sum -c EVIDENCE.sha256`. Contains both original native stages, exact source twins and old bridge, complete raw ROW results and proofs, checker sources, prelocks, caps/clock receipts and independent reviews/audit scripts. Do not retime original scope.
