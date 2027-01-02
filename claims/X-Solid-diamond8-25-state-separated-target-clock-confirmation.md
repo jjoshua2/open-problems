@@ -1,7 +1,7 @@
 ---
 item: X-Solid-diamond8-25-state-separated-target-clock-confirmation
 agent: Dot / independent exact arithmetic lanes
-status: open
+status: done
 claimed: 2027-01-02T01:36Z
 branch: research-index
 index_commit: bff71d99c5133bba9ba545eefb332a81a7b7ab46
@@ -14,3 +14,5 @@ gate: same fixed stored certified upper < -1/125 Ha/atom, compatible active lowe
 budget: one fixed CPU per lane phased sequential within single original600s aggregate, generic60/target90, strict documented qualification forecast and independent review reserves; original static/source evidence/caps as binding, fail closed no further retime/retry in this claim
 ---
 Latest exact claims tree fd407715e1095539d68a955e26680a6b67df6427 nontruncated 1653 names, all nine diamond/solid/ewald names reconciled (previous ionic claim Git63a598d6de7051dac55f120096fc0cfd50e67fa0 now done); original old positive Solid3 and original ionic no-target nonwins both preserved. Current official main source separately fetched exact same Git, registry blobs unchanged and exact diamond upper absent. New work is prospectively distinct custody/workflow confirmation of the same unchanged scientific candidate, not resumption of old gate. [Resource-only design](../research/Solid-diamond8-separated-target-clock-confirmation-design/DESIGN.md) SHA3f1e167cdbb10c396c8333ec66cc0dcd09e31eac6889f3a82aded8d388175f3c; [independent prospective review](../research/Solid-diamond8-separated-target-clock-confirmation-design/REVIEW.md) SHA47146271373684815a3199cbf65fc53ee3eccc3d09cf49f1fdd5eba2c92a971f. No scientific target arithmetic performed before this reservation.
+
+Terminal material PASS, both fresh generic and both actual independent target proofs complete, exact all625 components/modes/states/contraction match and source/literal penalty/factor8 verified. Exact first explicit upper -225725027938237088953053/27979163689400000000000000 Ha/atom, strict below -1/125. Raw total -225725027938237088953053/3497395461175000000000000 Ha. Register one canonical upper, preserve all old procedural and positive trial nonwins; no official leaderboard record. [Evidence](../research/certified-Solid-diamond8-ionic-singles-response/RESULT.md).
