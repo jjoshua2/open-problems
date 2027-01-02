@@ -1,0 +1,26 @@
+--- Molecule9-B-v1
++++ Molecule9-B-v2
+@@ -391,1 +391,1 @@
+-  need(style==('QUEST_SECOND_ROW_ONLY'if quest else 'EXPLICIT_ONE_HEAVY') and p['variant']==('ccecp'if quest else variant(el,typ)) and (quest and typ=='ccecp' and p.get('variant_note')==QUEST_NOTE and 'core_electrons'not in p or not quest and p.get('core_electrons')==core and 'variant_note'not in p),'literal variant roster')
++  need(style==('QUEST_SECOND_ROW_MASK'if quest else 'EXPLICIT_ONE_HEAVY') and p['variant']==('ccecp'if quest else variant(el,typ)) and (quest and typ=='ccecp' and p.get('variant_note')==QUEST_NOTE and 'core_electrons'not in p or not quest and p.get('core_electrons')==core and 'variant_note'not in p),'literal variant roster')
+@@ -397,2 +397,2 @@
+- if synthetic:need(r['id']=='Molecule/UNRELATED-XH4-CCECP' and r.get('fictional_class')=='SECOND_ROW_SURROGATE' and r['element']=='X','QUEST_MASK')
+- else:need(r['id'] in QUEST_REAL and r['element'] in ('Cl','S'),'QUEST_MASK')
++ if synthetic:need(r['source_style']=='QUEST_SECOND_ROW_ONLY' and r['id']=='Molecule/UNRELATED-XH4-CCECP' and r.get('fictional_class')=='SECOND_ROW_SURROGATE' and r['element']=='X','QUEST_MASK')
++ else:need(r['source_style']=='QUEST_SECOND_ROW_MASK' and r['id'] in QUEST_REAL and r['element'] in ('Cl','S'),'QUEST_MASK')
+@@ -407,2 +407,2 @@
+- p=x['params'];need(type(p)is dict,'SOURCE_KEYS');quest=r['source_style']=='QUEST_SECOND_ROW_ONLY'
+- need(r['source_style'] in ('QUEST_SECOND_ROW_ONLY','EXPLICIT_ONE_HEAVY') and quest==(r['id'] in QUEST_REAL or synthetic and r['id']=='Molecule/UNRELATED-XH4-CCECP'),'SOURCE_VARIANT')
++ p=x['params'];need(type(p)is dict,'SOURCE_KEYS');quest=r['source_style'] in ('QUEST_SECOND_ROW_MASK','QUEST_SECOND_ROW_ONLY')
++ need(r['source_style']==('QUEST_SECOND_ROW_ONLY' if synthetic and r['id']=='Molecule/UNRELATED-XH4-CCECP' else 'QUEST_SECOND_ROW_MASK' if not synthetic and r['id'] in QUEST_REAL else 'EXPLICIT_ONE_HEAVY'),'SOURCE_VARIANT')
+@@ -603,1 +603,6 @@
+- ok('SYNTHETIC_SOURCE_ESCAPE',reject(lambda:source(xb,xp,xr,False),'TARGET_SOURCE_SCOPE'))
++ escaped=[]
++ for j in range(3):
++  _,eb,ep,er,_,_=toy(j);escaped.append((eb,ep,er))
++ _,eb,ep,er,_=open_toy();escaped.append((eb,ep,er))
++ need(len(escaped)==4 and {er['id'] for _,_,er in escaped}==TOY_IDS,'fixed synthetic escape census')
++ ok('SYNTHETIC_SOURCE_ESCAPE',all(reject(lambda eb=eb,ep=ep,er=er:source(eb,ep,er,False),'TARGET_SOURCE_SCOPE')for eb,ep,er in escaped))
+@@ -634,1 +639,1 @@
+-MULTI_REASONS={29:3,43:2,55:2,58:2,63:2,64:3,65:2,67:2,70:2,71:2,72:3,73:2,74:2,76:2,82:2}
++MULTI_REASONS={29:3,43:2,55:2,58:2,63:2,64:3,65:2,67:2,68:4,70:2,71:2,72:3,73:2,74:2,76:2,82:2}

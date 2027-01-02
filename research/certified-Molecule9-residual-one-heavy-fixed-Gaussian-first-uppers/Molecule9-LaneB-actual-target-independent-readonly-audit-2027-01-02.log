@@ -1,0 +1,10 @@
+PASS row 0 counts (4, 16, 6, 4, 1) bytes 33634 sha 356dba523d6761236ba114b9e618d12e6776a21e2472bc2ac50adc8abd95ceed
+PASS row 1 counts (4, 20, 6, 4, 1) bytes 36451 sha 1cc5d88ef55441dc2ce41aead47161ab8294c58f8ac83f6c5fad1558f8a03e09
+PASS row 2 counts (4, 8, 6, 4, 1) bytes 29522 sha 64370f57d611395b4aef10c96f4fee448e50d0d63fa571b86a69c4e5e98678fc
+PASS row 3 counts (8, 40, 28, 8, 1) bytes 76833 sha 56d91e3b2ad1dbfa674260e6a0ed84f79d8e9d5b9d50211d7a5adc0249b1feab
+PASS row 4 counts (8, 40, 28, 16, 3) bytes 86563 sha c71a036f22defdf51ad787ff881d0d2b5d930cd5c2672963a731cf60f5335628
+PASS row 5 counts (3, 12, 3, 3, 1) bytes 26818 sha 4729890efc967e8344078d39d94d3dddb1a927aaf76a013a252bd3e64a8f6f15
+PASS row 6 counts (3, 15, 3, 3, 1) bytes 28947 sha 5ef9ecc8620d4feba79c6b08d47d9d8a3b1b2ad87e004f13b4f639db0fd4f8a6
+PASS row 7 counts (3, 6, 3, 3, 1) bytes 23594 sha 0c2c29000b5a4ce06f5752dddf13e5a81497b8611d9970511e9603c479466de9
+PASS row 8 counts (2, 4, 1, 2, 1) bytes 18773 sha 9f3b9fc5051447a4e9958746064d1b6301989c2677a3669c7b47700804367dcc
+PASS all9, negative 9 sum ERI 2304 total pair/H/nuclear (84, 47, 11) final 2c000392ebd430dcba3a519b8674278acdc5a977cba0ecbfe1c0f0c395b7e5f6
