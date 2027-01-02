@@ -5069,3 +5069,14 @@ Both independent full-literal determinant/Ewald proofs agree on each upward-roun
 | HEG3D/sc_128_P_64_64_200 | -372947469/160000000000 | -372947469/1250000000 | Fixed normalized open-shell Gamma determinant; negative first upper | -426321/100000000 | [Proof](research/certified-HEG3D-four-fixed-Gamma-production-recovery/RESULT.md) |
 | HEG3D/fcc_178_P_89_89_2 | 17844779919/356000000000 | 17844779919/2000000000 | Fixed normalized open-shell Gamma determinant; positive first upper; coverage only | -33127/500000 | [Proof](research/certified-HEG3D-four-fixed-Gamma-production-recovery/RESULT.md) |
 | HEG3D/fcc_226_P_113_113_2 | 18862974823/452000000000 | 18862974823/2000000000 | Fixed normalized open-shell Gamma determinant; positive first upper; coverage only | -17561/250000 | [Proof](research/certified-HEG3D-four-fixed-Gamma-production-recovery/RESULT.md) |
+
+
+## January 2, 2027 — three first finite projected singlet-dimer t–J uppers
+
+Fixed normalized projected product of singlets and any residual up spin, exact literal geometry, exact lex matching certificate and negative occupied-cross density term. Kinetic expectation exactly zero; both independent actual original-clock checks agree. Conservative literal coupling lower used for the negative energy numerator; no new optimized state, exact E0, or official leaderboard record.
+
+| Actual instance | Independent rigorous physical upper (t/site) | Raw total upper (t) | Method / reporting scope | Active rigorous physical lower (t/site) | Proof |
+|---|---:|---:|---|---:|---|
+| tJ/honeycomb-flake24_24_O_h1_J0.333333 | -67777777777777771/320000000000000000 | -203333333333333313/40000000000000000 | Fixed projected pair-singlet product, occupied-cross density | -6477364717/17280000000 | [Proof](research/certified-tJ3-fixed-projected-singlet-dimer-lexical-fixture-binding/RESULT.md) |
+| tJ/honeycomb-flake24_24_O_h2_J0.333333 | -65555555555555549/320000000000000000 | -196666666666666647/40000000000000000 | Fixed projected pair-singlet product, occupied-cross density | -7865435101/17280000000 | [Proof](research/certified-tJ3-fixed-projected-singlet-dimer-lexical-fixture-binding/RESULT.md) |
+| tJ/rectangular-6x16_96_PO_h8_J0.35 | -469725441134742703/1729382256910270464 | -469725441134742703/18014398509481984 | Fixed projected pair-singlet product, occupied-cross density | -11973/20000 | [Proof](research/certified-tJ3-fixed-projected-singlet-dimer-lexical-fixture-binding/RESULT.md) |

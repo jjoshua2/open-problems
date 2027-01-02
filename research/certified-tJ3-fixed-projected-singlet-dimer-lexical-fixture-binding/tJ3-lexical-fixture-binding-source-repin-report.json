@@ -1,0 +1,82 @@
+{
+  "a_preview_activation_sha": "0eb5361d9dfbab7e1d567de78481c7fc1906c5e9086a347b4987da435bcd2730",
+  "b_preview_activation_sha": "4f020efbf388f7f4cf67b4a268eb68b2edae6d3faf3346a60082021328114210",
+  "distinct_scope": "tJ3-fixed-projected-singlet-dimer-lexical-fixture-binding-first-upper",
+  "manifest": "81e845b72009a4e050f7ff3bb7bd919ad0837caf5569b8e3c4bcfa7fecd1f9d5",
+  "no_code_execution": true,
+  "root_preview_activation_sha": "582cb35f78439a71f506c129bb8b17a38be0ed97ac2e11db9179c27abe7fbcff",
+  "sources": [
+    {
+      "counts": {
+        "27e10b37eabc8870c5ba494bb21b0742e36dbf6f": 1,
+        "2b7124619778a37979f660c1ab8b1e1ed533c766": 1,
+        "43498ec02b5ad91c02436917c0affc008f8e9ec675d4bf0ba4b98cf970e149c4": 1,
+        "72de8650db415662e5460e8f6748571b46cbb1ea": 1,
+        "86130aebcad232729cc9be520f3019f009c10d1454cfd52f1c456657c3a93efc": 2,
+        "a958176567cb61d052860d1d3c3e43ca352d4424740346afc88ceec121189270": 1,
+        "ac4c78f683b5ba10ecc9119ca7c2131f8172001e80bfcde6e9c633e9d12413c4": 2,
+        "tJ3-fixed-dimer": 1,
+        "tJ3-fixed-projected-singlet-dimer-first-upper": 1
+      },
+      "diff_sha": "f9a5f15a1cf894f1ec49cebbe85bb71807e391bb27bfce64f22d6e4473c85fc8",
+      "output": "tJ3-lexical-fixture-binding-LaneA-checker-hard-disabled-v1.py",
+      "role": "LaneA-checker",
+      "sha": "f0512f6a094031fea36d48b0cd89c30f6f0ad2834cb1a76d8514f443b1e096fc",
+      "source": "tJ3-fixed-dimer-LaneA-checker-hard-disabled-v2-lexical-fixture-only-2027-01-02.py",
+      "source_sha": "a440cca1d77d7811abe88b02ca6bec78d30baf4209aa60dcbdda2b11b1b5cfc7"
+    },
+    {
+      "counts": {
+        "27e10b37eabc8870c5ba494bb21b0742e36dbf6f": 1,
+        "2b7124619778a37979f660c1ab8b1e1ed533c766": 1,
+        "43498ec02b5ad91c02436917c0affc008f8e9ec675d4bf0ba4b98cf970e149c4": 1,
+        "72de8650db415662e5460e8f6748571b46cbb1ea": 1,
+        "86130aebcad232729cc9be520f3019f009c10d1454cfd52f1c456657c3a93efc": 2,
+        "a958176567cb61d052860d1d3c3e43ca352d4424740346afc88ceec121189270": 1,
+        "ac4c78f683b5ba10ecc9119ca7c2131f8172001e80bfcde6e9c633e9d12413c4": 2,
+        "tJ3-fixed-dimer": 1,
+        "tJ3-fixed-projected-singlet-dimer-first-upper": 1
+      },
+      "diff_sha": "5d64376151fbbc3e25d284b0357ae085b9dabedca99d57a7585e4f255f76f2c5",
+      "output": "tJ3-lexical-fixture-binding-LaneB-checker-hard-disabled-v1.py",
+      "role": "LaneB-checker",
+      "sha": "51a9674acb1cd8368ef955254fc17055b9394449bdefc6aae3adabcca3e841fa",
+      "source": "tJ3-fixed-dimer-LaneB-checker-hard-disabled-v1-2027-01-02.py",
+      "source_sha": "047ca70b006011445d5677079f3b9b2e9dfd915b9363fb69d50c85fa29e3633b"
+    },
+    {
+      "counts": {
+        "047ca70b006011445d5677079f3b9b2e9dfd915b9363fb69d50c85fa29e3633b": 1,
+        "27e10b37eabc8870c5ba494bb21b0742e36dbf6f": 1,
+        "2b7124619778a37979f660c1ab8b1e1ed533c766": 1,
+        "43498ec02b5ad91c02436917c0affc008f8e9ec675d4bf0ba4b98cf970e149c4": 0,
+        "72de8650db415662e5460e8f6748571b46cbb1ea": 1,
+        "7b3706a318122ca8845df5b25973463e21d5bb52aefc6f2f308a300c48b50e65": 1,
+        "86130aebcad232729cc9be520f3019f009c10d1454cfd52f1c456657c3a93efc": 1,
+        "a958176567cb61d052860d1d3c3e43ca352d4424740346afc88ceec121189270": 1,
+        "ac4c78f683b5ba10ecc9119ca7c2131f8172001e80bfcde6e9c633e9d12413c4": 1,
+        "ee1a8511eb8075ae0ee061b94f1f08f09a01651216b91b1d99dbb4b984808681": 1,
+        "ee73143e38fa1fefbab4786eae65b1a632a61f90c50d5603e85dc6956a84795c": 1,
+        "tJ3-fixed-dimer": 6,
+        "tJ3-fixed-projected-singlet-dimer-first-upper": 1
+      },
+      "diff_sha": "357df1cce60dd580fbcba3a815825dfe7c74d0e28ddea8def8f73aed38097fdf",
+      "output": "tJ3-lexical-fixture-binding-root-controller-hard-disabled-v1.py",
+      "role": "root-controller",
+      "sha": "a9ad45068f83613ffc4b0031f634a48c44c8c2b1c4ac6f499a77810bf15a384d",
+      "source": "tJ3-fixed-dimer-root-controller-hard-disabled-v1-2027-01-02.py",
+      "source_sha": "692d4596b82a320a4b139bb682a573060202186d6a5bfd5538ea135238395e08"
+    },
+    {
+      "counts": {
+        "tJ3-fixed-dimer": 5
+      },
+      "diff_sha": "17fe5ed8f4a06863ab052bd603d781d1f68528872862d4f3f0393cb50a3b9d1a",
+      "output": "tJ3-lexical-fixture-binding-direct-parent-hard-disabled-v1.py",
+      "role": "direct-parent",
+      "sha": "4efa2919f9275e6e0c4fd0ba07887024064d172ac76119ac7b77f26be25dc104",
+      "source": "tJ3-fixed-dimer-direct-parent-hard-disabled-v1-2027-01-02.py",
+      "source_sha": "e784b12e21e37f0615f6beef2da8e1d7ee55d8b5c43e074856daac96878b30cc"
+    }
+  ]
+}
