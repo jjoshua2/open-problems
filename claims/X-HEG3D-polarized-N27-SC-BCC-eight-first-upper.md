@@ -1,7 +1,7 @@
 ---
 item: X-HEG3D-polarized-N27-SC-BCC-eight-first-upper
 agent: Dot / two independent directed finite variational lanes
-status: open
+status: closed
 claimed: 2027-01-02T06:07Z
 branch: research-index
 index_commit: 891705b4f9a7cca7bb87308d3018ae58737ec456
@@ -16,3 +16,6 @@ budget: independent one CPU each, serialized fresh GENERIC90 and TARGET180 secon
 **Fresh ownership:** canonical HEAD 891705b4f9a7cca7bb87308d3018ae58737ec456 and official live main05ae8fd7... confirmed; claims tree 4d1878f821f280d2d285b331ed1fc2a334ba9b99 (1676 entries, untruncated). Since already reviewed 1da24292c1a2c2e4ce1537c6d1a239c338ff9d3b, one commit changes only closed Hchain35 claim and its terminal archive/log, no HEG3D ownership/upper/lower change. Existing X-effort-trial holds BCC rs2, X-sc27-rs2-plain-pair-v211 holds SC rs2, both outside. X-rounds-liquid-small, X-bcc27-polarized-records, X-bcc27-pol-dense-pair-motion, X-sc27-polarized-pair-motion, C-07-bcc27-filling, X-refit-3d-cubes closed. All fixed eight exact ID table fields absent; historical prior stronger audit already excludes four. Fresh source/claim/ledger check before actual authorization mandatory.
 
 [Prospective design and exact binding](../research/HEG3D-polarized-N27-eight-first-upper-design/DESIGN.md), [independent narrow review](../research/HEG3D-polarized-N27-eight-first-upper-design/REVIEW.md) and [fixed literal metadata roster](../research/HEG3D-polarized-N27-eight-first-upper-design/ROSTER.json). Original independently reviewed exact binding SHA4839d74cd498f8f16fa51e09d2a67ab4021ed6f96c5c2824121ade4d6b41520c; public design SHAf33a9efa97215e3a19a66d0cf7cb90199b19642b1dda1efabf6d96bb392526ea differs only by local roster path label replaced with repository-relative ROSTER.json. Independent review SHA018bb04e3a64eee367b0ab4921aad6736626b7aab590372791a386d34da556be. No source execution or target arithmetic in this reservation preparation.
+
+
+Closed 2027-01-02T06:28Z: A actual generic passed all46 controls and the two historical calibrations, but B actual generic failed before calibration/pilots at control 5 because an internal collections.Counter was handed directly to the strict exact dict validator. Native1, no target authority in either lane; no energy registry changes. [Terminal evidence](../research/HEG3D-polarized-N27-eight-first-upper-terminal-control-nonwin/RESULT.md). No same-claim retry.
