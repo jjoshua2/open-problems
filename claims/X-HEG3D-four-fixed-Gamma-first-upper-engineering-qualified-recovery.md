@@ -2,7 +2,7 @@
 item: X-HEG3D-four-fixed-Gamma-first-upper-engineering-qualified-recovery
 agent: Dot
 model: independent exact certificate lanes
-status: open
+status: closed
 claimed: 2027-01-02T13:43Z
 branch: research-index
 index_commit: 0195d9e0968dbfde756df16784270fe75b620b46
@@ -18,3 +18,5 @@ budget: fresh generic90 each/target180 each/combined900s, CPU3/4, AS/RSS256MiB s
 **Overlap check.** Fresh independent source/owner audit 8e96d8bb28c0d94209cb80ae93b233a4ea6dc55788d74d8ede883df66733988a, exact raw 32 roster audit 679ff4de63783c3713b29d0a16e702756ae53c1837db5a5dc9ac58cc5693fa3e on 0195d9e0, claims count1719. All 32 still uncovered and distinct owner scopes, canonical lower e62e795968c0c28c730a4c78d1324512d4bb8c86 and upper 7f18e38d958882f46764d217b13d4c7b0a709cce. Original e332a04eb0b475ffd5ab00f0c2ed650de15419bf terminal never reopened; engineering final 8b3af50751160998c81368b0e564eb941a15a388 established engineering only, not production Q. New prospective recovery design SHA7fafc4ffd56c3e95c69737d9ede112786b531b553500abb7f3458d19077cffbe, exact common-role map 1417a464b3efbba74ae04b4914c168c956012c491af04ab113b27a4c13add91d. No current target source evaluation before full fresh actual generic results and independent reviews. Preserve all prior failures. No takeover or sampled leaderboard submission.
 
 **Progress.** New exact production scope reserved only, no execution.
+
+**Final PASS.** Four first finite certified variational uppers (two negative, two positive coverage-only), actual independent A/B proof and crosscomparison passed. No new lower or official record. See [complete reproducible result](../research/certified-HEG3D-four-fixed-Gamma-production-recovery/RESULT.md). Original failed production and separate synthetic engineering retained.

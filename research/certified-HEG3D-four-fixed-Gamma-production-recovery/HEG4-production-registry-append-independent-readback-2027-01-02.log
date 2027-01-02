@@ -1,0 +1,2 @@
+EXACT PREFIX 1107777 new bytes 1109470 unique 1425 1429 rows 1906 1910 negative 2
+PASS no old rows modified; four first explicit uppers; immutable lower pin

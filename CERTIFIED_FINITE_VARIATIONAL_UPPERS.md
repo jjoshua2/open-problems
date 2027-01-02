@@ -5057,3 +5057,15 @@ Eight independent 4×2 factors, each exact six integer local-Hamiltonian steps a
 | Actual instance | Independent rigorous physical/site upper | QMBL raw total upper | Method / reporting scope | Existing certified lower | Proof |
 |---|---:|---:|---|---:|---|
 | ShastrySutherland/square_64_P_J0.8_Jd1 | -12817209/31250000 | -205075344/1953125 | Exact fixed 8-spin rectangle polynomial; strict finite class depth≥3 | -4584783/10000000 | [Proof](research/certified-Shastry64-J08-rectangle-polynomial/RESULT.md) |
+
+
+## January 2, 2027 — four fixed Gamma 3D electron-gas first certified uppers
+
+Both independent full-literal determinant/Ewald proofs agree on each upward-rounded total; SC rows give negative uppers, FCC rows are positive coverage-only (not competitive). Exact signed tail bounds and physical Ha/e = raw total Ha / N; no exact ground energy or sampled leaderboard record claimed. Original failed production and distinct synthetic engineering history retained.
+
+| Actual instance | Independent rigorous physical upper (Ha/e) | QMBL raw total upper (Ha) | Method / reporting scope | Active rigorous physical lower (Ha/e) | Proof |
+|---|---:|---:|---|---:|---|
+| HEG3D/sc_128_P_64_64_110 | -167853117/40000000000 | -167853117/312500000 | Fixed normalized open-shell Gamma determinant; negative first upper | -762897/100000000 | [Proof](research/certified-HEG3D-four-fixed-Gamma-production-recovery/RESULT.md) |
+| HEG3D/sc_128_P_64_64_200 | -372947469/160000000000 | -372947469/1250000000 | Fixed normalized open-shell Gamma determinant; negative first upper | -426321/100000000 | [Proof](research/certified-HEG3D-four-fixed-Gamma-production-recovery/RESULT.md) |
+| HEG3D/fcc_178_P_89_89_2 | 17844779919/356000000000 | 17844779919/2000000000 | Fixed normalized open-shell Gamma determinant; positive first upper; coverage only | -33127/500000 | [Proof](research/certified-HEG3D-four-fixed-Gamma-production-recovery/RESULT.md) |
+| HEG3D/fcc_226_P_113_113_2 | 18862974823/452000000000 | 18862974823/2000000000 | Fixed normalized open-shell Gamma determinant; positive first upper; coverage only | -17561/250000 | [Proof](research/certified-HEG3D-four-fixed-Gamma-production-recovery/RESULT.md) |
