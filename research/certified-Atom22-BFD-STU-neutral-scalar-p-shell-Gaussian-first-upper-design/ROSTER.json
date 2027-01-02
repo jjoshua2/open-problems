@@ -1,0 +1,1001 @@
+{
+  "coefficient_sources": {
+    "bfd": {
+      "bytes": 12151,
+      "git": "606657eb3e5aa186e2431bdcedb6f04866d1739e",
+      "path": "pyscf/gto/basis/bfd_pp.dat",
+      "sha": "53f697c784c51b275389608dffe085c8f3cd2213a46e3f483720b169b7b82f99"
+    },
+    "stu": {
+      "bytes": 70653,
+      "git": "fca7b61d3b5876fd7e3b7f95aee7c6765ed2a157",
+      "path": "pyscf/gto/basis/stuttgart_dz.dat",
+      "sha": "23779285a018e9b00ad7a08b52a6f406ca3ac2a6ea152e6fc8ab6a3d496ba3c0"
+    }
+  },
+  "rows": [
+    {
+      "N": 3,
+      "active_lower": "-27819913490700785765837137781/11761958981196355824000000000",
+      "bytes": 2277,
+      "ecp": "bfd",
+      "ecp_section_bytes": 217,
+      "ecp_section_sha": "571d15000146069ccb33eda0d97b863aa44cd0b7264bfbae5d5902a7776603a1",
+      "id": "Atom/Al_q0_s1_none_bfd",
+      "lower_key": "ATOM-SCALAR-ECP-SCREEN",
+      "ordered_channels": [
+        {
+          "name": "UL",
+          "powers": [
+            "1",
+            "2",
+            "3"
+          ]
+        },
+        {
+          "name": "S",
+          "powers": [
+            "2"
+          ]
+        },
+        {
+          "name": "P",
+          "powers": [
+            "2"
+          ]
+        }
+      ],
+      "params": {
+        "N_dn": 1,
+        "N_up": 2,
+        "Z": 13,
+        "basis": "none",
+        "charge": 0,
+        "core_electrons": 10,
+        "element": "Al",
+        "variant": "BFD ECP (Burkatzki, Filippi and Dolg), from PySCF"
+      },
+      "source_git": "139bd476d7d663f3805fbcd106cc4dd0715e27fa",
+      "source_sha": "323b5c7119e264576ce3c39e5c5206c3897c10fe3bc93004328f18332c894200"
+    },
+    {
+      "N": 3,
+      "active_lower": "-51264366716635109152111787/21621248127199183500000000",
+      "bytes": 2342,
+      "ecp": "stu",
+      "ecp_section_bytes": 218,
+      "ecp_section_sha": "ece87f90d070b25c6ff09a2c9d5ceaf878457d3a8aa3ad8b6e054338de423a99",
+      "id": "Atom/Al_q0_s1_none_stu",
+      "lower_key": "ATOM-STU-ECP-RESERVE",
+      "ordered_channels": [
+        {
+          "name": "UL",
+          "powers": [
+            "2"
+          ]
+        },
+        {
+          "name": "S",
+          "powers": [
+            "2"
+          ]
+        },
+        {
+          "name": "P",
+          "powers": [
+            "2"
+          ]
+        },
+        {
+          "name": "D",
+          "powers": [
+            "2"
+          ]
+        }
+      ],
+      "params": {
+        "N_dn": 1,
+        "N_up": 2,
+        "Z": 13,
+        "basis": "none",
+        "charge": 0,
+        "core_electrons": 10,
+        "element": "Al",
+        "variant": "Stuttgart ECP (semi-empirical for Li, Be, Na, Mg; ab initio otherwise), core-polarization term omitted, from PySCF"
+      },
+      "source_git": "b51d6ae064a0b6ecff8e4d1822315e6ce23dcd55",
+      "source_sha": "7949ca930482e38428310360bb11d06faafc1d799fba35cf78f9f98cf3111d91"
+    },
+    {
+      "N": 3,
+      "active_lower": "-351204456543070144414915609/110268365448715835850000000",
+      "bytes": 2272,
+      "ecp": "bfd",
+      "ecp_section_bytes": 173,
+      "ecp_section_sha": "26482aeda0571fa4ed43a4e3c1e197ead7a7059d41e03cf52c98f9e242ad5b73",
+      "id": "Atom/B_q0_s1_none_bfd",
+      "lower_key": "ATOM-SCALAR-ECP-SCREEN",
+      "ordered_channels": [
+        {
+          "name": "UL",
+          "powers": [
+            "1",
+            "2",
+            "3"
+          ]
+        },
+        {
+          "name": "S",
+          "powers": [
+            "2"
+          ]
+        }
+      ],
+      "params": {
+        "N_dn": 1,
+        "N_up": 2,
+        "Z": 5,
+        "basis": "none",
+        "charge": 0,
+        "core_electrons": 2,
+        "element": "B",
+        "variant": "BFD ECP (Burkatzki, Filippi and Dolg), from PySCF"
+      },
+      "source_git": "6db75a5ac2db6883ad923220004c954bc2ce89a7",
+      "source_sha": "905ed0a94fa1e05ef09f6881f00b293f6b7d0c1f742233a401f38ef449d6ba51"
+    },
+    {
+      "N": 3,
+      "active_lower": "-98594607922548473453673693421/30875142325640434038000000000",
+      "bytes": 2337,
+      "ecp": "stu",
+      "ecp_section_bytes": 212,
+      "ecp_section_sha": "5edfb101b91ae7e5ef36a1e9b380a4e48e5ba998bda06d637cdf46ac0a5a2526",
+      "id": "Atom/B_q0_s1_none_stu",
+      "lower_key": "ATOM-STU-ECP-RESERVE",
+      "ordered_channels": [
+        {
+          "name": "UL",
+          "powers": [
+            "2"
+          ]
+        },
+        {
+          "name": "S",
+          "powers": [
+            "2"
+          ]
+        },
+        {
+          "name": "P",
+          "powers": [
+            "2"
+          ]
+        },
+        {
+          "name": "D",
+          "powers": [
+            "2"
+          ]
+        }
+      ],
+      "params": {
+        "N_dn": 1,
+        "N_up": 2,
+        "Z": 5,
+        "basis": "none",
+        "charge": 0,
+        "core_electrons": 2,
+        "element": "B",
+        "variant": "Stuttgart ECP (semi-empirical for Li, Be, Na, Mg; ab initio otherwise), core-polarization term omitted, from PySCF"
+      },
+      "source_git": "f92775ec686ceb0e4d27bdf89f189683e829fbfd",
+      "source_sha": "0f0bf6a49f43ac1931fef3e340d7ba9e24992853aa7765ec91aebac7461c5594"
+    },
+    {
+      "N": 4,
+      "active_lower": "-26494391928273876549397727603/3970625034744940080000000000",
+      "bytes": 2272,
+      "ecp": "bfd",
+      "ecp_section_bytes": 173,
+      "ecp_section_sha": "0f2a05e3c50b4b59011271f0978613469cab21b5541512712a749e296bba4e73",
+      "id": "Atom/C_q0_s2_none_bfd",
+      "lower_key": "ATOM-SCALAR-ECP-SCREEN",
+      "ordered_channels": [
+        {
+          "name": "UL",
+          "powers": [
+            "1",
+            "2",
+            "3"
+          ]
+        },
+        {
+          "name": "S",
+          "powers": [
+            "2"
+          ]
+        }
+      ],
+      "params": {
+        "N_dn": 1,
+        "N_up": 3,
+        "Z": 6,
+        "basis": "none",
+        "charge": 0,
+        "core_electrons": 2,
+        "element": "C",
+        "variant": "BFD ECP (Burkatzki, Filippi and Dolg), from PySCF"
+      },
+      "source_git": "bb5119dfb0381701b35078e08370de58d2d91e40",
+      "source_sha": "8dc24d30749cacb67524e7f45bd23024486398d28e8e41c61c2398ad95a18827"
+    },
+    {
+      "N": 4,
+      "active_lower": "-8833139968008236332762903081/1323541678248313360000000000",
+      "bytes": 2337,
+      "ecp": "stu",
+      "ecp_section_bytes": 212,
+      "ecp_section_sha": "f99495461a34570dbc777a846f4e2fefdde09d3bf0e01b0b1b11c0594c7401b9",
+      "id": "Atom/C_q0_s2_none_stu",
+      "lower_key": "ATOM-STU-ECP-RESERVE",
+      "ordered_channels": [
+        {
+          "name": "UL",
+          "powers": [
+            "2"
+          ]
+        },
+        {
+          "name": "S",
+          "powers": [
+            "2"
+          ]
+        },
+        {
+          "name": "P",
+          "powers": [
+            "2"
+          ]
+        },
+        {
+          "name": "D",
+          "powers": [
+            "2"
+          ]
+        }
+      ],
+      "params": {
+        "N_dn": 1,
+        "N_up": 3,
+        "Z": 6,
+        "basis": "none",
+        "charge": 0,
+        "core_electrons": 2,
+        "element": "C",
+        "variant": "Stuttgart ECP (semi-empirical for Li, Be, Na, Mg; ab initio otherwise), core-polarization term omitted, from PySCF"
+      },
+      "source_git": "3e7114138cc12277501ff7e7206b937511721a63",
+      "source_sha": "79473544124a882836ee82acfbc15dda957be777b71501968a7415b70eabe9cb"
+    },
+    {
+      "N": 7,
+      "active_lower": "-5851172388296523875861876477/330885419562078340000000000",
+      "bytes": 2279,
+      "ecp": "bfd",
+      "ecp_section_bytes": 217,
+      "ecp_section_sha": "ed0e1bff75814295e2c78262d69f6e1fd62d8b1c8585d03c2022e304a02ada7a",
+      "id": "Atom/Cl_q0_s1_none_bfd",
+      "lower_key": "ATOM-SCALAR-ECP-SCREEN",
+      "ordered_channels": [
+        {
+          "name": "UL",
+          "powers": [
+            "1",
+            "2",
+            "3"
+          ]
+        },
+        {
+          "name": "S",
+          "powers": [
+            "2"
+          ]
+        },
+        {
+          "name": "P",
+          "powers": [
+            "2"
+          ]
+        }
+      ],
+      "params": {
+        "N_dn": 3,
+        "N_up": 4,
+        "Z": 17,
+        "basis": "none",
+        "charge": 0,
+        "core_electrons": 10,
+        "element": "Cl",
+        "variant": "BFD ECP (Burkatzki, Filippi and Dolg), from PySCF"
+      },
+      "source_git": "6f8f7ce1213034e8212b466355c4ce01517c43b4",
+      "source_sha": "5601fcd878d13a3d9b10fbb74d25f5a693428192518a9c70fae7f79c94f21bb6"
+    },
+    {
+      "N": 7,
+      "active_lower": "-4714124373855840940186344079/264708335649662672000000000",
+      "bytes": 2344,
+      "ecp": "stu",
+      "ecp_section_bytes": 314,
+      "ecp_section_sha": "cacc8974106c90b4b0c192e44076afa99aa4dd9585a4a2fe2a3b2e23254b75b6",
+      "id": "Atom/Cl_q0_s1_none_stu",
+      "lower_key": "ATOM-STU-ECP-RESERVE",
+      "ordered_channels": [
+        {
+          "name": "UL",
+          "powers": [
+            "2"
+          ]
+        },
+        {
+          "name": "S",
+          "powers": [
+            "2",
+            "2"
+          ]
+        },
+        {
+          "name": "P",
+          "powers": [
+            "2",
+            "2"
+          ]
+        },
+        {
+          "name": "D",
+          "powers": [
+            "2"
+          ]
+        }
+      ],
+      "params": {
+        "N_dn": 3,
+        "N_up": 4,
+        "Z": 17,
+        "basis": "none",
+        "charge": 0,
+        "core_electrons": 10,
+        "element": "Cl",
+        "variant": "Stuttgart ECP (semi-empirical for Li, Be, Na, Mg; ab initio otherwise), core-polarization term omitted, from PySCF"
+      },
+      "source_git": "166c2a76a1f66b8b1bccad01efb2df6ded816cf8",
+      "source_sha": "f3902fc1a9d3c9811dcb18e3268f8ff0300484250b866563d8886953f7f3778a"
+    },
+    {
+      "N": 7,
+      "active_lower": "-2413747534773540355751491237/82721354890519585000000000",
+      "bytes": 2274,
+      "ecp": "bfd",
+      "ecp_section_bytes": 173,
+      "ecp_section_sha": "7a0c8d76c65f017802c73d0d23b63e8a7bb1eac4775baf75d2af946c67f3bbc0",
+      "id": "Atom/F_q0_s1_none_bfd",
+      "lower_key": "ATOM-SCALAR-ECP-SCREEN",
+      "ordered_channels": [
+        {
+          "name": "UL",
+          "powers": [
+            "1",
+            "2",
+            "3"
+          ]
+        },
+        {
+          "name": "S",
+          "powers": [
+            "2"
+          ]
+        }
+      ],
+      "params": {
+        "N_dn": 3,
+        "N_up": 4,
+        "Z": 9,
+        "basis": "none",
+        "charge": 0,
+        "core_electrons": 2,
+        "element": "F",
+        "variant": "BFD ECP (Burkatzki, Filippi and Dolg), from PySCF"
+      },
+      "source_git": "9513f0cc2d5dd4be2fefc4dac3e5906386c5c3ca",
+      "source_sha": "528da222b1eb12edb1728ead8bb5f61d11a4432909596eb0465e458e7fdf69e7"
+    },
+    {
+      "N": 7,
+      "active_lower": "-196347927616935172272414459/6617708391241566800000000",
+      "bytes": 2339,
+      "ecp": "stu",
+      "ecp_section_bytes": 308,
+      "ecp_section_sha": "2392382151005c6b602a03f3ff35c6307a3de89bc2371d644bb628c3be91b70d",
+      "id": "Atom/F_q0_s1_none_stu",
+      "lower_key": "ATOM-STU-ECP-RESERVE",
+      "ordered_channels": [
+        {
+          "name": "UL",
+          "powers": [
+            "2"
+          ]
+        },
+        {
+          "name": "S",
+          "powers": [
+            "2",
+            "2"
+          ]
+        },
+        {
+          "name": "P",
+          "powers": [
+            "2",
+            "2"
+          ]
+        },
+        {
+          "name": "D",
+          "powers": [
+            "2"
+          ]
+        }
+      ],
+      "params": {
+        "N_dn": 3,
+        "N_up": 4,
+        "Z": 9,
+        "basis": "none",
+        "charge": 0,
+        "core_electrons": 2,
+        "element": "F",
+        "variant": "Stuttgart ECP (semi-empirical for Li, Be, Na, Mg; ab initio otherwise), core-polarization term omitted, from PySCF"
+      },
+      "source_git": "03de866b58512b03dce34ac082d855f35701c54d",
+      "source_sha": "b260fca9d87fd2068722b1f55e0cfd08d7ab2a0d1774763bebf33631d08e3e1e"
+    },
+    {
+      "N": 5,
+      "active_lower": "-10782677024144131938836500183/907941312229412789781250000",
+      "bytes": 2272,
+      "ecp": "bfd",
+      "ecp_section_bytes": 173,
+      "ecp_section_sha": "23af161462d72e2c77f0129aaf8bdb52582830c425ba7184da94370372896da5",
+      "id": "Atom/N_q0_s3_none_bfd",
+      "lower_key": "ATOM-SCALAR-ECP-SCREEN",
+      "ordered_channels": [
+        {
+          "name": "UL",
+          "powers": [
+            "1",
+            "2",
+            "3"
+          ]
+        },
+        {
+          "name": "S",
+          "powers": [
+            "2"
+          ]
+        }
+      ],
+      "params": {
+        "N_dn": 1,
+        "N_up": 4,
+        "Z": 7,
+        "basis": "none",
+        "charge": 0,
+        "core_electrons": 2,
+        "element": "N",
+        "variant": "BFD ECP (Burkatzki, Filippi and Dolg), from PySCF"
+      },
+      "source_git": "51f3749658b40c7992ff5bf812a11ed4ab883514",
+      "source_sha": "6bb396054a7e6660efffd338d5f907b7560515fd479d035a091d1023e69e7607"
+    },
+    {
+      "N": 5,
+      "active_lower": "-21725043791376348766737739679/1815882624458825579562500000",
+      "bytes": 2337,
+      "ecp": "stu",
+      "ecp_section_bytes": 212,
+      "ecp_section_sha": "a9b258466d0733b46b4f701b972f19bae259cb76bbdbc423e62cd5ea3a033ab6",
+      "id": "Atom/N_q0_s3_none_stu",
+      "lower_key": "ATOM-STU-ECP-RESERVE",
+      "ordered_channels": [
+        {
+          "name": "UL",
+          "powers": [
+            "2"
+          ]
+        },
+        {
+          "name": "S",
+          "powers": [
+            "2"
+          ]
+        },
+        {
+          "name": "P",
+          "powers": [
+            "2"
+          ]
+        },
+        {
+          "name": "D",
+          "powers": [
+            "2"
+          ]
+        }
+      ],
+      "params": {
+        "N_dn": 1,
+        "N_up": 4,
+        "Z": 7,
+        "basis": "none",
+        "charge": 0,
+        "core_electrons": 2,
+        "element": "N",
+        "variant": "Stuttgart ECP (semi-empirical for Li, Be, Na, Mg; ab initio otherwise), core-polarization term omitted, from PySCF"
+      },
+      "source_git": "49f3effde89915bd3ec86c98eb0753964596f66f",
+      "source_sha": "77650517e947685f2f64937d1a5bf78ffa5a09a47374621ee12761ce170ed9f5"
+    },
+    {
+      "N": 8,
+      "active_lower": "-206800299140334880554595690906253/4926749524356614527584000000000",
+      "bytes": 2276,
+      "ecp": "bfd",
+      "ecp_section_bytes": 173,
+      "ecp_section_sha": "b8d8dfcf6e82c353efbe582600c34a8145e687375be2dbb2e77d0173ae6f3e4c",
+      "id": "Atom/Ne_q0_s0_none_bfd",
+      "lower_key": "ATOM-FINAL-SCALAR-ECP",
+      "ordered_channels": [
+        {
+          "name": "UL",
+          "powers": [
+            "1",
+            "2",
+            "3"
+          ]
+        },
+        {
+          "name": "S",
+          "powers": [
+            "2"
+          ]
+        }
+      ],
+      "params": {
+        "N_dn": 4,
+        "N_up": 4,
+        "Z": 10,
+        "basis": "none",
+        "charge": 0,
+        "core_electrons": 2,
+        "element": "Ne",
+        "variant": "BFD ECP (Burkatzki, Filippi and Dolg), from PySCF"
+      },
+      "source_git": "2a10b51582548ba0d31ec21cf2d9f6d8e910ebe2",
+      "source_sha": "923bcef0b977d6960492ba5262f122fa8c6c7b5bfbe8d214206c5ff92256b69c"
+    },
+    {
+      "N": 8,
+      "active_lower": "-210609699789095249466209438899013/4926749524356614527584000000000",
+      "bytes": 2341,
+      "ecp": "stu",
+      "ecp_section_bytes": 313,
+      "ecp_section_sha": "f360736f1e50ee67fb0ce6be46aa82ba6e9187cebe77b0cf373292df72441038",
+      "id": "Atom/Ne_q0_s0_none_stu",
+      "lower_key": "ATOM-FINAL-SCALAR-ECP",
+      "ordered_channels": [
+        {
+          "name": "UL",
+          "powers": [
+            "2"
+          ]
+        },
+        {
+          "name": "S",
+          "powers": [
+            "2",
+            "2"
+          ]
+        },
+        {
+          "name": "P",
+          "powers": [
+            "2",
+            "2"
+          ]
+        },
+        {
+          "name": "D",
+          "powers": [
+            "2"
+          ]
+        }
+      ],
+      "params": {
+        "N_dn": 4,
+        "N_up": 4,
+        "Z": 10,
+        "basis": "none",
+        "charge": 0,
+        "core_electrons": 2,
+        "element": "Ne",
+        "variant": "Stuttgart ECP (semi-empirical for Li, Be, Na, Mg; ab initio otherwise), core-polarization term omitted, from PySCF"
+      },
+      "source_git": "952941ed08cabcf392c4dae4abe653853234e390",
+      "source_sha": "b701f8584c9b98018744d3326c8ca20220052ae0df24413c45ccd46785f634e8"
+    },
+    {
+      "N": 6,
+      "active_lower": "-9977041686408829214767822601/518823606988235879875000000",
+      "bytes": 2274,
+      "ecp": "bfd",
+      "ecp_section_bytes": 173,
+      "ecp_section_sha": "56647aa80451883727f6a0fc909ca635562d01466a2f9a5fc4afc4a1e91a8291",
+      "id": "Atom/O_q0_s2_none_bfd",
+      "lower_key": "ATOM-SCALAR-ECP-SCREEN",
+      "ordered_channels": [
+        {
+          "name": "UL",
+          "powers": [
+            "1",
+            "2",
+            "3"
+          ]
+        },
+        {
+          "name": "S",
+          "powers": [
+            "2"
+          ]
+        }
+      ],
+      "params": {
+        "N_dn": 2,
+        "N_up": 4,
+        "Z": 8,
+        "basis": "none",
+        "charge": 0,
+        "core_electrons": 2,
+        "element": "O",
+        "variant": "BFD ECP (Burkatzki, Filippi and Dolg), from PySCF"
+      },
+      "source_git": "8b48deae306c5745b4b1020684efcece93370814",
+      "source_sha": "e04f459ea30ecd41351add6d6fd33b26696e1a865fdf5bb6c0c9bb399b910d47"
+    },
+    {
+      "N": 6,
+      "active_lower": "-141279108211342338808495287219/7263530497835302318250000000",
+      "bytes": 2339,
+      "ecp": "stu",
+      "ecp_section_bytes": 212,
+      "ecp_section_sha": "cb97c1e31a281c8f37eb41af0f4669665d5bdf2370d0a1dc47bc3d6e7fda6bd7",
+      "id": "Atom/O_q0_s2_none_stu",
+      "lower_key": "ATOM-STU-ECP-RESERVE",
+      "ordered_channels": [
+        {
+          "name": "UL",
+          "powers": [
+            "2"
+          ]
+        },
+        {
+          "name": "S",
+          "powers": [
+            "2"
+          ]
+        },
+        {
+          "name": "P",
+          "powers": [
+            "2"
+          ]
+        },
+        {
+          "name": "D",
+          "powers": [
+            "2"
+          ]
+        }
+      ],
+      "params": {
+        "N_dn": 2,
+        "N_up": 4,
+        "Z": 8,
+        "basis": "none",
+        "charge": 0,
+        "core_electrons": 2,
+        "element": "O",
+        "variant": "Stuttgart ECP (semi-empirical for Li, Be, Na, Mg; ab initio otherwise), core-polarization term omitted, from PySCF"
+      },
+      "source_git": "b0e5bd692c77bfeb9227b5de717f534f3614bed5",
+      "source_sha": "a4bdd5015c2b6d3b8bed3d5ba2b4033dd8a0b47cc670a3091ae494db09f0208d"
+    },
+    {
+      "N": 5,
+      "active_lower": "-273316171568523091047268637/35735118432454206062500000",
+      "bytes": 2275,
+      "ecp": "bfd",
+      "ecp_section_bytes": 217,
+      "ecp_section_sha": "cd7962ca80fab308f480539d05990b5d243e708185c16497919ad6b8e02e8d0a",
+      "id": "Atom/P_q0_s3_none_bfd",
+      "lower_key": "ATOM-SCALAR-ECP-SCREEN",
+      "ordered_channels": [
+        {
+          "name": "UL",
+          "powers": [
+            "1",
+            "2",
+            "3"
+          ]
+        },
+        {
+          "name": "S",
+          "powers": [
+            "2"
+          ]
+        },
+        {
+          "name": "P",
+          "powers": [
+            "2"
+          ]
+        }
+      ],
+      "params": {
+        "N_dn": 1,
+        "N_up": 4,
+        "Z": 15,
+        "basis": "none",
+        "charge": 0,
+        "core_electrons": 10,
+        "element": "P",
+        "variant": "BFD ECP (Burkatzki, Filippi and Dolg), from PySCF"
+      },
+      "source_git": "4d17fb593835918085201ca21ac9a95d1188ea83",
+      "source_sha": "c8324f257fe5b300dd3d00bf3335c07d7d2ebe7ef0768eef23c0e791f99458df"
+    },
+    {
+      "N": 5,
+      "active_lower": "-1897831235075948175248868962099/247001138605123472304000000000",
+      "bytes": 2340,
+      "ecp": "stu",
+      "ecp_section_bytes": 213,
+      "ecp_section_sha": "b850a4c025526bda34bdc4a6a450243ea9b8898ec4cc654c2b3f5cf8be86ccca",
+      "id": "Atom/P_q0_s3_none_stu",
+      "lower_key": "ATOM-STU-ECP-RESERVE",
+      "ordered_channels": [
+        {
+          "name": "UL",
+          "powers": [
+            "2"
+          ]
+        },
+        {
+          "name": "S",
+          "powers": [
+            "2"
+          ]
+        },
+        {
+          "name": "P",
+          "powers": [
+            "2"
+          ]
+        },
+        {
+          "name": "D",
+          "powers": [
+            "2"
+          ]
+        }
+      ],
+      "params": {
+        "N_dn": 1,
+        "N_up": 4,
+        "Z": 15,
+        "basis": "none",
+        "charge": 0,
+        "core_electrons": 10,
+        "element": "P",
+        "variant": "Stuttgart ECP (semi-empirical for Li, Be, Na, Mg; ab initio otherwise), core-polarization term omitted, from PySCF"
+      },
+      "source_git": "a23f7f63756e4ffcb22787802458bd20c6593811",
+      "source_sha": "c0af61c572ab8c587d7fa7b170c838a4f1fa6a5e6b05fe635ff51f51003f7a3f"
+    },
+    {
+      "N": 6,
+      "active_lower": "-15855933477781815977205329837/1323541678248313360000000000",
+      "bytes": 2277,
+      "ecp": "bfd",
+      "ecp_section_bytes": 217,
+      "ecp_section_sha": "1d08d5cdadb5a8299ca920bae855e659078d35d2b7ac79585e48128c37e3d074",
+      "id": "Atom/S_q0_s2_none_bfd",
+      "lower_key": "ATOM-SCALAR-ECP-SCREEN",
+      "ordered_channels": [
+        {
+          "name": "UL",
+          "powers": [
+            "1",
+            "2",
+            "3"
+          ]
+        },
+        {
+          "name": "S",
+          "powers": [
+            "2"
+          ]
+        },
+        {
+          "name": "P",
+          "powers": [
+            "2"
+          ]
+        }
+      ],
+      "params": {
+        "N_dn": 2,
+        "N_up": 4,
+        "Z": 16,
+        "basis": "none",
+        "charge": 0,
+        "core_electrons": 10,
+        "element": "S",
+        "variant": "BFD ECP (Burkatzki, Filippi and Dolg), from PySCF"
+      },
+      "source_git": "977c9dfdccc0bb49619aed4be3e939892216d15a",
+      "source_sha": "0da10225be8a605057d7ff635506430fdae2f114757637f5cb4bce72acbb5e44"
+    },
+    {
+      "N": 6,
+      "active_lower": "-140663432311263268969740119/11678308925720412000000000",
+      "bytes": 2342,
+      "ecp": "stu",
+      "ecp_section_bytes": 213,
+      "ecp_section_sha": "2d9952c348b3d49296c44c945ae59ad4eedb9ae0fdbdb5fc2529e335c42cf5d7",
+      "id": "Atom/S_q0_s2_none_stu",
+      "lower_key": "ATOM-STU-ECP-RESERVE",
+      "ordered_channels": [
+        {
+          "name": "UL",
+          "powers": [
+            "2"
+          ]
+        },
+        {
+          "name": "S",
+          "powers": [
+            "2"
+          ]
+        },
+        {
+          "name": "P",
+          "powers": [
+            "2"
+          ]
+        },
+        {
+          "name": "D",
+          "powers": [
+            "2"
+          ]
+        }
+      ],
+      "params": {
+        "N_dn": 2,
+        "N_up": 4,
+        "Z": 16,
+        "basis": "none",
+        "charge": 0,
+        "core_electrons": 10,
+        "element": "S",
+        "variant": "Stuttgart ECP (semi-empirical for Li, Be, Na, Mg; ab initio otherwise), core-polarization term omitted, from PySCF"
+      },
+      "source_git": "180be15aad201ba1e11118a3d816656e8baaacc2",
+      "source_sha": "cf3c12eabbabe9355a87cd5feb4e3a43b33e77f26ce24d4c92d01894d63fcbee"
+    },
+    {
+      "N": 4,
+      "active_lower": "-480643513135146949806359399/107205355297362618187500000",
+      "bytes": 2277,
+      "ecp": "bfd",
+      "ecp_section_bytes": 217,
+      "ecp_section_sha": "711c43e21b403fe9b868cb056e69df8dff0f2e43621146351c1194af43dc2a44",
+      "id": "Atom/Si_q0_s2_none_bfd",
+      "lower_key": "ATOM-SCALAR-ECP-SCREEN",
+      "ordered_channels": [
+        {
+          "name": "UL",
+          "powers": [
+            "1",
+            "2",
+            "3"
+          ]
+        },
+        {
+          "name": "S",
+          "powers": [
+            "2"
+          ]
+        },
+        {
+          "name": "P",
+          "powers": [
+            "2"
+          ]
+        }
+      ],
+      "params": {
+        "N_dn": 1,
+        "N_up": 3,
+        "Z": 14,
+        "basis": "none",
+        "charge": 0,
+        "core_electrons": 10,
+        "element": "Si",
+        "variant": "BFD ECP (Burkatzki, Filippi and Dolg), from PySCF"
+      },
+      "source_git": "ae64572fb9dda325d759300ceede5203b9d14c11",
+      "source_sha": "cc850bbadaaf787370f3156044a9a7d08fac89db083556da7a28d554c550d791"
+    },
+    {
+      "N": 4,
+      "active_lower": "-52878113826422675850788555669/11761958981196355824000000000",
+      "bytes": 2341,
+      "ecp": "stu",
+      "ecp_section_bytes": 218,
+      "ecp_section_sha": "8fe101285589400c64fca061e66182300c50ebfc6ea8a6851ad0463731fed5b3",
+      "id": "Atom/Si_q0_s2_none_stu",
+      "lower_key": "ATOM-STU-ECP-RESERVE",
+      "ordered_channels": [
+        {
+          "name": "UL",
+          "powers": [
+            "2"
+          ]
+        },
+        {
+          "name": "S",
+          "powers": [
+            "2"
+          ]
+        },
+        {
+          "name": "P",
+          "powers": [
+            "2"
+          ]
+        },
+        {
+          "name": "D",
+          "powers": [
+            "2"
+          ]
+        }
+      ],
+      "params": {
+        "N_dn": 1,
+        "N_up": 3,
+        "Z": 14,
+        "basis": "none",
+        "charge": 0,
+        "core_electrons": 10,
+        "element": "Si",
+        "variant": "Stuttgart ECP (semi-empirical for Li, Be, Na, Mg; ab initio otherwise), core-polarization term omitted, from PySCF"
+      },
+      "source_git": "4055e25a7fd98793bf13270bdf9bf98cee60f974",
+      "source_sha": "1642ae3bd7b7dd4f2f9cd7ad8b740e0edb395698d2267b6e56d8c6558e137d16"
+    }
+  ],
+  "status": "SOURCE-ONLY"
+}
