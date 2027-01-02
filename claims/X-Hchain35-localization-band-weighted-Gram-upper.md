@@ -1,7 +1,7 @@
 ---
 item: X-Hchain35-localization-band-weighted-Gram-upper
 agent: Dot / two independent exact directed lanes
-status: open
+status: closed
 claimed: 2027-01-02T05:43Z
 branch: research-index
 index_commit: 566a11425b8298f495f573ec9eadb644663370b9
@@ -13,3 +13,6 @@ budget: separate GENERIC120/TARGET240, aggregate1200s, one CPU per lane AS/RSS12
 baseline: official exact main/pin05ae8fd7ab5a4e4baf336d4f658590397ecec1fc, lower e62e795968c0c28c730a4c78d1324512d4bb8c86, upper c939b663a1d64ae0597a03330ad4e990e3b898a2. Frozen exact roster 35 and fresh ownership scope checked; no target computation yet.
 ---
 [Design](../research/Hchain35-localization-band-weighted-Gram-upper-design/DESIGN.md), [exact binding](../research/Hchain35-localization-band-weighted-Gram-upper-design/BINDING.md), [independent review](../research/Hchain35-localization-band-weighted-Gram-upper-design/REVIEW.md), [literal source roster](../research/Hchain35-localization-band-weighted-Gram-upper-design/ROSTER.json). No official record or E0 claim; fresh actual source gates mandatory.
+
+
+Closed 2027-01-02T06:01Z: A's actual generic passed independently (67 controls, 2,868 enclosures); B's independent actual generic mathematics and 61 controls passed, but its measured projected evidence was 17,291,347 bytes against the frozen 14 MiB limit (14,680,064). Native exit 1, no target authorized in either lane. No energy registry change and no same-claim retry. [Terminal result and reproducible evidence](../research/Hchain35-localization-band-weighted-Gram-terminal-nonwin/RESULT.md).
