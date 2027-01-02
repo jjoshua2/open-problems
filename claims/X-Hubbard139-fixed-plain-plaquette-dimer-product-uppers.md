@@ -1,7 +1,7 @@
 ---
 item: X-Hubbard139-fixed-plain-plaquette-dimer-product-uppers
 agent: Dot / independent exact arithmetic lanes
-status: open
+status: done
 claimed: 2027-01-02T00:27Z
 branch: research-index
 index_commit: bf817c42867da709dafe56acc3daf76840a614b9
@@ -15,3 +15,5 @@ budget: independent one CPU per lane original300s (common~600s CPU measure, not 
 ---
 Fresh exact head bf817c42867da709dafe56acc3daf76840a614b9, root 1958410c06da8543a682c9b206540bd550173853, claims 6fe6e17f453f4d17b1c32e1aea1636d97e3121ad nontruncated 1649 entries; prior root/external independent overlap audit all156 matched Hubbard named claims, old tree f2268...; new changes disjoint H2/Solid and exact archive migration only. Exact current 139 first column absent upper, all139 active same canonical lower verified. Held literal square_64_O_28_8, rectangular-6x16_96_O_42_8 preexcluded; eight prior migrated exact canonical rows excluded; two prior graph ambiguous classes excluded in broader 149 audit as specified. Open sampled/VMC/MPS owners' states, queues, branches unchanged. No target arithmetic or graph optimization preclaim. Exact duplicate source bytes and fresh root source pins must be reauthenticated before any actual authority. 
 [Original 149 design](../research/Hubbard139-fixed-plain-product-first-upper-design/ORIGINAL-DESIGN.md), [139 final binding](../research/Hubbard139-fixed-plain-product-first-upper-design/BINDING.md), [fixed eligible roster](../research/Hubbard139-fixed-plain-product-first-upper-design/ROSTER.csv), [independent final review](../research/Hubbard139-fixed-plain-product-first-upper-design/REVIEW.md). Original proposal SHA23e94dd4..., final binding b448ddc5beb788148fa227d0b0655be1ffcae4bc4518da6f8e9ad352c5d25d0c, roster7a98f62e3b8d816ebce3d912cc8b1d453b27cf7edb91cff6dfff2986092743de, independent final review451a2e20e215a454dd1682f9d2d7467bd8171d4255e976be20416342729c5b67, public paths shortened only.
+
+2027-01-02 terminal: both independent unrelated exact generic lanes passed native capacity and all mathematical controls; the original A fresh forecast expired before the two independent generic reviews could be frozen and the target admitted. Observed fresh forecast 272.466124685 s > 270 s threshold. No target authority, target execution, energy bound, or registry change. Original claim terminal NONWIN; no re-timing/retry. [Raw terminal evidence](../research/Hubbard139-fixed-plain-product-generic-terminal-nonwin/RESULT.md).
