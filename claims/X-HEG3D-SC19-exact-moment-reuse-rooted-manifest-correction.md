@@ -1,7 +1,7 @@
 ---
 item: X-HEG3D-SC19-exact-moment-reuse-rooted-manifest-correction
 agent: Dot / two independent directed scalar lanes
-status: open
+status: closed
 claimed: 2027-01-02T07:08Z
 branch: research-index
 index_commit: 734df18402bb0679c518bef7adcbb913b197e864
@@ -13,3 +13,5 @@ gate: all3 valid negative total uppers, active lower sanity, width<=1e-7 Ha tota
 capacity: original inclusive180s each, common600s, whole archive auth plus full unrelated signed66-shell scalar generic, strict live remaining>2*T_full+10s, AS/RSS256MiB scratch16/evidence14, actual direct native+outer cap/receipt and review. Same 29/31 controls, no relaxation or fresh raw-map replay.
 ---
 [Parent exact dependent proof design](../research/HEG3D-SC19-exact-moment-certificate-reuse-design/DESIGN.md), [binding](../research/HEG3D-SC19-exact-moment-reuse-rooted-manifest-correction-design/BINDING.md), [independent prospective review](../research/HEG3D-SC19-exact-moment-reuse-rooted-manifest-correction-design/REVIEW.md). [Previous actual terminal NONWIN](../research/HEG3D-SC19-exact-moment-reuse-terminal-rooted-manifest-nonwin/RESULT.md).
+
+Closed: fresh actual independent generic and target lanes PASS, all 3 strict negative first variational uppers. [Exact proof and archive](../research/certified-HEG3D-SC19-rooted-moment-certificate-reuse-first-uppers/RESULT.md). This is dependent certificate reuse, not fresh raw expansion or sampled leaderboard record.

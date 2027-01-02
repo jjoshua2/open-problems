@@ -4554,3 +4554,13 @@ Two independently directed normalized fixed s/p Gaussian determinants with the c
 |---|---:|---:|---|---:|---|
 | Atom/Ga_q0_s1_none_ccecp | -3336524621/2000000000 | -3336524621/2000000000 | Fixed s/p Gaussian full scalar ccECP; exact d-zero ledger | -3883572101496803304038103069056089/1552561590856738327454043000000000 | [Proof](research/certified-Atom-Ga-Kr-neutral-scalar-ccECP-first-uppers/RESULT.md) |
 | Atom/Kr_q0_s0_none_ccecp | -2814150993/250000000 | -2814150993/250000000 | Fixed s/p Gaussian full scalar ccECP; exact d-zero ledger | -4651517364596649288158856221190239/216749073423571045428420000000000 | [Proof](research/certified-Atom-Ga-Kr-neutral-scalar-ccECP-first-uppers/RESULT.md) |
+
+## January 2 2027 — three SC19 exact dependent moment-reuse first upper bounds
+
+Independently authenticated the historical exact frozen q and matched Q,K and 66 signed Coulomb moments; directed density dilation evaluates the same trial at rs20,50,100. No new raw map expansion or fitting. Both fresh independently reviewed target proofs match all three exact rounded endpoints. [Evidence](research/certified-HEG3D-SC19-rooted-moment-certificate-reuse-first-uppers/RESULT.md).
+
+| Instance | Physical upper (Ha/e) | Storage total upper (Ha) | Method | Physical lower (Ha/e) | Evidence |
+|---|---:|---:|---|---:|---|
+| HEG3D/sc_19_P_19_0_20 | -5596697583/190000000000 | -5596697583/10000000000 | Dependent exact moment reuse and directed density scaling | -1354727/36000000 | [Proof](research/certified-HEG3D-SC19-rooted-moment-certificate-reuse-first-uppers/RESULT.md) |
+| HEG3D/sc_19_P_19_0_50 | -2441690169/190000000000 | -2441690169/10000000000 | Dependent exact moment reuse and directed density scaling | -1840567/112500000 | [Proof](research/certified-HEG3D-SC19-rooted-moment-certificate-reuse-first-uppers/RESULT.md) |
+| HEG3D/sc_19_P_19_0_100 | -627340137/95000000000 | -627340137/5000000000 | Dependent exact moment reuse and directed density scaling | -839831/100000000 | [Proof](research/certified-HEG3D-SC19-rooted-moment-certificate-reuse-first-uppers/RESULT.md) |
