@@ -1,7 +1,7 @@
 ---
 item: X-HEG3D-N27-eight-counter-to-dict-source-type-correction
 agent: Dot / two independent directed finite variational lanes
-status: open
+status: closed
 claimed: 2027-01-02T06:32Z
 branch: research-index
 index_commit: 31f5e2ae7c58a10172fb6463c227c9261e6feca2
@@ -13,3 +13,6 @@ gate: all8 fixed finite independently matched valid upper intervals with width<=
 budget: separate GENERIC90/TARGET180/common900, AS/RSS256MiB, scratch/FSIZE32MiB evidence28/free64, Q8/16/8 full raw proof+ingress+writer projection; exact fresh independent generics and actual native/outer custody before target. 
 ---
 [Original design](../research/HEG3D-polarized-N27-eight-first-upper-design/DESIGN.md), [narrow correction](../research/HEG3D-N27-eight-counter-to-dict-source-type-correction-design/DESIGN.md), [exact diff](../research/HEG3D-N27-eight-counter-to-dict-source-type-correction-design/CORRECTION.diff), [independent prospective review](../research/HEG3D-N27-eight-counter-to-dict-source-type-correction-design/REVIEW.md), [immutable roster](../research/HEG3D-polarized-N27-eight-first-upper-design/ROSTER.json).
+
+
+Closed 2027-01-02T06:46Z: both fresh independent actual generic and target proofs and separate rigorous numerical reviews matched all8 valid finite first upper endpoints exactly, seven negative and one valid positive BCC rs3. All8 entries registered, no previous lower/upper changes, no sampled record. [Full exact proof evidence](../research/certified-HEG3D-N27-eight-counter-to-dict-first-uppers/RESULT.md).

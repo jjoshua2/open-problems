@@ -4530,3 +4530,18 @@ Two independent directed Gaussian determinant implementations and complete actua
 | Hchain/chain_50_O_R2.8_ccpvqz | -228622231003/1000000000000 | -228622231003/20000000000 | Fixed single-AO localization band, alternating-spin directed weighted Gram | -992107/1000000 | [Proof](research/certified-Hchain18-QZ5Z-localization-band-first-uppers/RESULT.md) |
 | Hchain/chain_50_O_R2.4_ccpv5z | -18794804617/62500000000 | -18794804617/1250000000 | Fixed single-AO localization band, alternating-spin directed weighted Gram | -534479/500000 | [Proof](research/certified-Hchain18-QZ5Z-localization-band-first-uppers/RESULT.md) |
 | Hchain/chain_50_O_R2.8_ccpv5z | -15150828481/40000000000 | -15150828481/800000000 | Fixed single-AO localization band, alternating-spin directed weighted Gram | -992107/1000000 | [Proof](research/certified-Hchain18-QZ5Z-localization-band-first-uppers/RESULT.md) |
+
+## January 2 2027 — eight polarized SC/BCC N27 continuum electron-gas first uppers
+
+Eight fixed normalized plane-wave Slater determinants, actual literal periodic Gamma scalar Coulomb Hamiltonians, full neutral Ewald exact exchange and continuum kinetic. The two independent directed Ewald splits and full proof reviews matched all eight; seven negative and one valid positive first upper. No fit, sampled record, ground-energy equality or phase assumption. [Complete proof evidence](research/certified-HEG3D-N27-eight-counter-to-dict-first-uppers/RESULT.md).
+
+| Instance | Physical upper (Ha/e) | Storage total upper (Ha) | Method | Physical lower (Ha/e) | Evidence |
+|---|---:|---:|---|---:|---|
+| HEG3D/bcc_27_P_27_0_3 | 1531211209/270000000000 | 1531211209/10000000000 | Fixed plane-wave determinant, full directed Ewald/exchange | -11259/200000 | [Proof](research/certified-HEG3D-N27-eight-counter-to-dict-first-uppers/RESULT.md) |
+| HEG3D/bcc_27_P_27_0_5 | -169240657/3600000000 | -507721971/400000000 | Fixed plane-wave determinant, full directed Ewald/exchange | -85669/1000000 | [Proof](research/certified-HEG3D-N27-eight-counter-to-dict-first-uppers/RESULT.md) |
+| HEG3D/sc_27_P_27_0_10 | -490119577/10800000000 | -490119577/400000000 | Fixed plane-wave determinant, full directed Ewald/exchange | -12779/200000 | [Proof](research/certified-HEG3D-N27-eight-counter-to-dict-first-uppers/RESULT.md) |
+| HEG3D/sc_27_P_27_0_30 | -318573389/16875000000 | -318573389/625000000 | Fixed plane-wave determinant, full directed Ewald/exchange | -7868503/300000000 | [Proof](research/certified-HEG3D-N27-eight-counter-to-dict-first-uppers/RESULT.md) |
+| HEG3D/sc_27_P_27_0_5 | -7695189553/135000000000 | -7695189553/5000000000 | Fixed plane-wave determinant, full directed Ewald/exchange | -86563/1000000 | [Proof](research/certified-HEG3D-N27-eight-counter-to-dict-first-uppers/RESULT.md) |
+| HEG3D/sc_27_P_27_0_50 | -397480733/33750000000 | -397480733/1250000000 | Fixed plane-wave determinant, full directed Ewald/exchange | -20410759/1250000000 | [Proof](research/certified-HEG3D-N27-eight-counter-to-dict-first-uppers/RESULT.md) |
+| HEG3D/sc_27_P_27_0_70 | -577131251/67500000000 | -577131251/2500000000 | Fixed plane-wave determinant, full directed Ewald/exchange | -592553/50000000 | [Proof](research/certified-HEG3D-N27-eight-counter-to-dict-first-uppers/RESULT.md) |
+| HEG3D/sc_27_P_27_0_90 | -1811596343/270000000000 | -1811596343/10000000000 | Fixed plane-wave determinant, full directed Ewald/exchange | -29033/3125000 | [Proof](research/certified-HEG3D-N27-eight-counter-to-dict-first-uppers/RESULT.md) |
