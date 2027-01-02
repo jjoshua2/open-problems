@@ -1,0 +1,5 @@
+UNRELATED-SIGNED6 exact tiny interval and direct correlation PASS
+UNRELATED-SIGNED8 exact tiny interval and direct correlation PASS
+UNRELATED-PACKED50-X exact residual/inverse enclosure & direct integer correlation all 781250 PASS {'A': 1266921973, 'B': 892772213}
+UNRELATED-PACKED50-Y exact residual/inverse enclosure & direct integer correlation all 781250 PASS {'A': 1330774122, 'B': 751326052}
+TERMINAL NONWIN; incomplete speed diagnostic {'A': 2597696095, 'B': 1644098265} B/A 0.6329063157790211 actual native guard RuntimeError('aggregate sampled AS/RSS')
