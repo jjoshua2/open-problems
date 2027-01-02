@@ -1,0 +1,166 @@
+Prepared by an AI system (Claude in Claude Code), not checked by a person.
+
+== op_verify.py score (verifier v1.14.3 with the burn-in fix of verifier pull request #4), continued once from a saved sampler state ==
+[burn-in fix applied to MCState.sample]
+[score] Hubbard/rectangular-6x48_288_P_132_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 8.0 h; seed 7130481
+[score] burn-in 256/256 sweeps per chain, 11.3 min
+[score] local-energy check (block 0): max |dE| 8.61e-12, pass True
+[burn-in fix applied to MCState.sample]
+[score] Hubbard/rectangular-6x48_288_P_132_8: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 8.0 h; seed 7130481
+[continued at block 3, 24.0 min so far]
+[score] 8192 samples, 28.7 min, E_total -196.696959, sigma_total 0.029
+[score] 16384 samples, 46.0 min, E_total -196.687310, sigma_total 0.0211
+[score] 24576 samples, 64.0 min, E_total -196.692341, sigma_total 0.0203
+[score] 32768 samples, 82.5 min, E_total -196.686068, sigma_total 0.0139
+[score] 40960 samples, 101.0 min, E_total -196.676980, sigma_total 0.0137
+[score] 49152 samples, 120.8 min, E_total -196.675769, sigma_total 0.0137
+[score] 57344 samples, 138.6 min, E_total -196.682169, sigma_total 0.014
+[score] 65536 samples, 156.7 min, E_total -196.676927, sigma_total 0.0098
+[score] 73728 samples, 174.3 min, E_total -196.679323, sigma_total 0.00961
+[score] 81920 samples, 191.9 min, E_total -196.676112, sigma_total 0.00963
+[score] 90112 samples, 210.4 min, E_total -196.679513, sigma_total 0.00962
+[score] 98304 samples, 227.9 min, E_total -196.679594, sigma_total 0.00958
+[score] 106496 samples, 247.9 min, E_total -196.678146, sigma_total 0.0098
+[score] 114688 samples, 267.3 min, E_total -196.676222, sigma_total 0.00977
+[score] 122880 samples, 286.9 min, E_total -196.677965, sigma_total 0.00978
+[score] 131072 samples, 305.2 min, E_total -196.677611, sigma_total 0.00687
+[score] E/site -0.68290837 +- 2.4e-05, status pass, qualified True, 131072 samples, 5.09 h
+
+== op_verify.py score --second (verifier v1.14.3 with the burn-in fix of verifier pull request #4) ==
+[burn-in fix applied to MCState.sample]
+[score] Hubbard/rectangular-6x48_288_P_132_8: second sampler: hop (graph distance <= 2) 0.50 + site exchange 0.50, 128 chains; budget 131072 samples; cap 8.0 h; seed 2847193
+[score] burn-in 256/256 sweeps per chain, 38.5 min
+[score] local-energy check (block 0): max |dE| 2.09e-11, pass True
+[score] 16384 samples, 80.1 min, E_total -196.655748, sigma_total 0.0177
+[score] 32768 samples, 116.2 min, E_total -196.660760, sigma_total 0.0134
+[score] 49152 samples, 151.7 min, E_total -196.670793, sigma_total 0.0132
+[score] 65536 samples, 189.5 min, E_total -196.676726, sigma_total 0.00956
+[score] 81920 samples, 227.7 min, E_total -196.678492, sigma_total 0.00939
+[score] 98304 samples, 263.6 min, E_total -196.677045, sigma_total 0.0101
+[score] 114688 samples, 300.8 min, E_total -196.682248, sigma_total 0.01
+[score] 131072 samples, 337.6 min, E_total -196.682742, sigma_total 0.00689
+[score] E/site -0.68292619 +- 2.4e-05, status warn, qualified True, 131072 samples, 5.63 h
+
+== op_verify.py combine ==
+{
+ "instance_id": "Hubbard/rectangular-6x48_288_P_132_8",
+ "verifier": "op-verify 1 (qrec_verify v1.14.3)",
+ "measurements": [
+  {
+   "seed": 7130481,
+   "energy_per_site": -0.6829083715092441,
+   "sigma_per_site": 2.3845544203149866e-05,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 18312.711350421996,
+   "state_hash": "d525895abb83644d",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  },
+  {
+   "seed": 2847193,
+   "energy_per_site": -0.6829261858177085,
+   "sigma_per_site": 2.3909362401852076e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 20254.119833142002,
+   "state_hash": "d525895abb83644d",
+   "variant": "second",
+   "verifier": "op-verify 1 (qrec_verify v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "second"
+ ],
+ "second_sampler": true,
+ "agreement_sigmas": 0.527552369580189,
+ "energy_per_site": -0.682917254857021,
+ "sigma_per_site": 1.688386391867282e-05,
+ "energy_total": -196.68016939882204,
+ "sigma_total": 0.0048625528085777725,
+ "target": null,
+ "gap": null,
+ "new_record": null,
+ "first_state_candidate": true,
+ "below_estimates": [],
+ "problems": [],
+ "verified": true,
+ "claim_ready": true
+}
+
+== own measurement (own C++ sampler) ==
+E/site -0.682918 +- 0.000052   128 chains from random configurations, double precision, 224 samples per chain three sweeps apart, n 28672, seed 4132
+Before the first kept sample: 200 sweeps on the determinant alone, 100 on the full state, and the first 32 samples of each chain (96 sweeps) dropped.
+Split R-hat 1.0007 for the energy and 1.0097 for log psi. The error bar comes from the spread of the chain means.
+Earlier run, 128 chains, 8192 samples: -0.683094 +- 0.000094
+
+Running averages of the long run, dropped samples included:
+1024 E/site -0.682268 +- 0.000278 var 0.0200 R-hat 1.0291 logpsi 1.2914 halves -0.000055 acc 0.123 drift 1e-11 20/s
+2048 E/site -0.682540 +- 0.000183 var 0.0179 R-hat 1.0140 logpsi 1.1555 halves -0.000544 acc 0.123 drift 8e-11 23/s
+3072 E/site -0.682820 +- 0.000159 var 0.0187 R-hat 1.0086 logpsi 1.1044 halves -0.000485 acc 0.124 drift 3e-11 21/s
+4096 E/site -0.682908 +- 0.000140 var 0.0183 R-hat 1.0069 logpsi 1.0789 halves -0.000736 acc 0.123 drift 4e-12 23/s
+5120 E/site -0.682988 +- 0.000124 var 0.0185 R-hat 1.0048 logpsi 1.0659 halves -0.000610 acc 0.123 drift 4e-12 24/s
+6144 E/site -0.683024 +- 0.000113 var 0.0177 R-hat 1.0030 logpsi 1.0437 halves -0.000408 acc 0.124 drift 8e-12 23/s
+7168 E/site -0.683060 +- 0.000105 var 0.0183 R-hat 1.0034 logpsi 1.0369 halves -0.000234 acc 0.123 drift 1e-12 25/s
+8192 E/site -0.683019 +- 0.000095 var 0.0182 R-hat 1.0032 logpsi 1.0325 halves -0.000222 acc 0.124 drift 1e-12 27/s
+9216 E/site -0.683005 +- 0.000091 var 0.0186 R-hat 1.0043 logpsi 1.0302 halves -0.000116 acc 0.123 drift 4e-12 29/s
+10240 E/site -0.682978 +- 0.000087 var 0.0192 R-hat 1.0031 logpsi 1.0256 halves +0.000020 acc 0.123 drift 1e-12 29/s
+11264 E/site -0.682966 +- 0.000087 var 0.0193 R-hat 1.0033 logpsi 1.0233 halves +0.000033 acc 0.123 drift 1e-10 24/s
+12288 E/site -0.682925 +- 0.000083 var 0.0192 R-hat 1.0030 logpsi 1.0220 halves +0.000197 acc 0.124 drift 4e-12 26/s
+13312 E/site -0.682936 +- 0.000081 var 0.0195 R-hat 1.0028 logpsi 1.0193 halves +0.000145 acc 0.124 drift 3e-12 23/s
+14336 E/site -0.682932 +- 0.000075 var 0.0194 R-hat 1.0015 logpsi 1.0193 halves +0.000255 acc 0.124 drift 2e-12 26/s
+15360 E/site -0.682935 +- 0.000071 var 0.0192 R-hat 1.0010 logpsi 1.0186 halves +0.000236 acc 0.123 drift 9e-12 24/s
+16384 E/site -0.682952 +- 0.000068 var 0.0189 R-hat 1.0011 logpsi 1.0188 halves +0.000135 acc 0.124 drift 3e-12 26/s
+17408 E/site -0.682948 +- 0.000063 var 0.0189 R-hat 1.0007 logpsi 1.0181 halves +0.000124 acc 0.123 drift 3e-12 25/s
+18432 E/site -0.682962 +- 0.000063 var 0.0188 R-hat 1.0006 logpsi 1.0183 halves +0.000087 acc 0.124 drift 2e-12 25/s
+19456 E/site -0.682919 +- 0.000062 var 0.0187 R-hat 1.0009 logpsi 1.0169 halves +0.000103 acc 0.123 drift 6e-12 26/s
+20480 E/site -0.682908 +- 0.000061 var 0.0187 R-hat 1.0010 logpsi 1.0151 halves +0.000139 acc 0.123 drift 2e-11 23/s
+21504 E/site -0.682913 +- 0.000058 var 0.0189 R-hat 1.0010 logpsi 1.0136 halves +0.000058 acc 0.123 drift 9e-12 23/s
+22528 E/site -0.682917 +- 0.000057 var 0.0186 R-hat 1.0014 logpsi 1.0123 halves +0.000098 acc 0.124 drift 2e-12 25/s
+23552 E/site -0.682912 +- 0.000057 var 0.0185 R-hat 1.0015 logpsi 1.0118 halves +0.000079 acc 0.123 drift 4e-12 24/s
+24576 E/site -0.682908 +- 0.000056 var 0.0184 R-hat 1.0015 logpsi 1.0115 halves +0.000035 acc 0.123 drift 2e-12 25/s
+25600 E/site -0.682914 +- 0.000055 var 0.0185 R-hat 1.0012 logpsi 1.0104 halves +0.000010 acc 0.123 drift 1e-12 26/s
+26624 E/site -0.682911 +- 0.000053 var 0.0184 R-hat 1.0011 logpsi 1.0099 halves +0.000050 acc 0.123 drift 7e-12 25/s
+27648 E/site -0.682922 +- 0.000051 var 0.0184 R-hat 1.0006 logpsi 1.0094 halves +0.000014 acc 0.124 drift 1e-12 24/s
+28672 E/site -0.682924 +- 0.000051 var 0.0185 R-hat 1.0005 logpsi 1.0093 halves +0.000016 acc 0.123 drift 2e-12 27/s
+29696 E/site -0.682913 +- 0.000050 var 0.0184 R-hat 1.0006 logpsi 1.0094 halves +0.000057 acc 0.123 drift 3e-12 28/s
+30720 E/site -0.682909 +- 0.000050 var 0.0184 R-hat 1.0007 logpsi 1.0093 halves +0.000052 acc 0.123 drift 4e-12 25/s
+31744 E/site -0.682919 +- 0.000049 var 0.0184 R-hat 1.0007 logpsi 1.0083 halves +0.000035 acc 0.123 drift 8e-12 23/s
+32768 E/site -0.682917 +- 0.000050 var 0.0183 R-hat 1.0007 logpsi 1.0087 halves +0.000070 acc 0.124 drift 2e-12 24/s
+
+== crowded starts: 16 chains each, log psi after 5, 25 and 100 sweeps, energy after 140 ==
+The doublon block and the separated spins start next to zeros of the determinant and are still far from their weight, so their energies here mean nothing.
+random                       start log|psi| -273.7, then (mean, max) [(-229.4, -151.0), (-161.5, -113.0), (-129.5, -107.8)], E -0.68315(0.00031) worst chain -0.6814 log|psi| -123.88
+doublon_block                start log|psi| -1532.4, then (mean, max) [(-1517.1, -1431.8), (-1510.9, -1442.5), (-1479.2, -1270.1)], E 6026235111163585638380305645568.00000(6026235111168343691386622574592.00000) worst chain 96419761778688743260979457949696.0000 log|psi| -1428.29
+holes_together               start log|psi| -302.6, then (mean, max) [(-142.5, 74.8), (-178.9, -155.5), (-153.3, -106.6)], E -0.68195(0.00071) worst chain -0.6745 log|psi| -126.20
+spins_apart                  start log|psi| -860.2, then (mean, max) [(-722.4, -383.8), (-706.2, -571.9), (-637.7, -355.2)], E -0.32345(0.10058) worst chain 0.5046 log|psi| -552.91
+doublons_on_one_sublattice   start log|psi| -259.7, then (mean, max) [(-200.2, -141.7), (-146.4, -114.3), (-127.5, -106.2)], E -0.68371(0.00037) worst chain -0.6808 log|psi| -121.61
+
+== op_verify.py logpsi-check (verifier v1.14.3 with pull request #4) ==
+Command: op_verify.py logpsi-check --instance-file instance.json --state python:research/hubbard-response-carried/entry/6x48_132/host_state.py:build --params state.npz --configs configs.npz
+{
+ "n": 48,
+ "max_abs_dlog_abs": 1.4210854715202004e-13,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "python",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+
+== op_verify.py logpsi-check, JAX version (QMBL_STATE_BACKEND=jax), on a CPU ==
+state backend: JAX
+{
+ "n": 48,
+ "max_abs_dlog_abs": 1.7053025658242404e-13,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "python",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+
+The verifier runs above used the C++ version. The JAX version for GPU hosts was added afterwards; the C++ and the checkpoint are unchanged.
+
+State and checkpoint: research/hubbard-response-carried/entry/6x48_132/ at commit 81daa5ce8f993d6336b99bfe814dcab5d013cf75; sha256 of state.npz 313be7889bd7a7a3def4c8935f4ba5aff3df21fe181357f9b41039f64d373e5c.
