@@ -1,0 +1,17 @@
+# Wigner-five fixed signed-Schur phase-Gram chord — original dual generic procedural NONWIN
+
+**Procedural NONWIN, not a mathematical nonwin or a new bound.** Both independent generic attempts terminated during static ownership validation, before any generic pilot, new transcendental calculation or target frequency evaluation. No target authority was issued. Preserve the terminal attempts and original clocks; do not replay against this claim.
+
+## Scope and observed result
+
+Original reserved five polarized square HEG2D r_s=75 rows (N=21,37,57,69,113), fixed earlier reviewed fit50→fit75 chord, rigorous unspent Schur reciprocal reserve/phase-Gram LP. The preceding four-case artificial qualification had already agreed exactly on all 192 mode reserves and four B endpoints and remains valid; this run was a separate larger generic qualification before literal target work.
+
+Actual root setup exit0 produced two static52 stages. Actual A and B generic root commands both exited 1 and direct native children exited 1. Actual A native CPU 0.123308 s, 5 resource samples (aggregate HWM 47,403,008 B); B CPU 0.100808 s, 4 samples (aggregate HWM 46,923,776 B). No remaining descendants, neither resource/time gate exceeded, each original once-only 300 s wall/mono clock recorded. Both stages have exactly static52 + AUTH/PRELOCK/stdout/stderr = 56 roles. No generic proof outputs, Q, generic final manifest, successful postseal or target records. No new certified bound or registry change.
+
+## Confirmed cause and review
+
+Root controller emitted ownership field stage as the absolute stage path, while both independent producing checkers required the literal stage basename. This is a deterministic metadata interface mismatch at static AUTH_SCOPE, not an external access restriction, timeout, numerical issue, or failed physical proof. A actual traceback: checker main491 → static209 → own_gate205; B main649 → owner_expected comparison → AUTH_SCOPE. Independent terminal reviewer rehashed all 52 prelocked members per lane and every actual native/start/limits/capture/source identity; exact root line136 emits stage=str(stage(l)) while both checker own predicates require stage=STAGE (basename).
+
+The earlier source/static reviews missed this cross-interface mismatch. Preserve those reviews as well as the exact failed attempts. This terminal outcome applies only to the execution and does not disprove the scientific allocation lemma or positive artificial generic reserve results.
+
+Native receipts A SHA256 9c66010029c88455fabf3e9b467bb046ddefce4936823a3848baa98241b4afda and B SHA256 18f3bb3b1872a7614889e5fc4a914f42e407410bde0f17a6aa968d3d56de61c9; independent terminal review SHA256 29bb618e4187b3962577a31907745ab852a6471261d24531a4390804a2c86b6a, included in evidence. Exact shared 49 source files are stored once in common/, complete per-lane 56 roles reconstruct from common/ plus seven files in A-stage/ or B-stage/. Actual root SETUP, irreversible attempt markers, native receipts, capture tracebacks, source and activation artifacts, and unexecuted independent mathematical auditors are preserved. Archive SHA list relates all exact files. Original scope is closed procedural NONWIN. A later distinct, freshly reviewed metadata recovery may address only the basename mismatch with complete cross-interface static preflight, preserving scientific roster and proof gates, but this archive does not authorize a rerun or make a claim of a successful future experiment.

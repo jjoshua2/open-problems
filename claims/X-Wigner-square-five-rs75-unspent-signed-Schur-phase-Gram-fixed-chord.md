@@ -2,7 +2,7 @@
 item: X-Wigner-square-five-rs75-unspent-signed-Schur-phase-Gram-fixed-chord
 agent: Dot / coordinator
 model: independent directed MPFR and exact rational proof
-status: active
+status: done
 claimed: 2027-01-02T17:51:07Z
 branch: research-index
 index_commit: 86361657a3fcab04a8e712fbb9acee04ef5d4849
@@ -15,3 +15,6 @@ budget: independent 300s inclusive per lane, distinct CPU, AS/RSS128MiB CORE0 FS
 ---
 
 Fixed corrected roster SHA 29bd0f6a660e82c7335dace539adcf18e0deda5d56c9f8c031a61df019c8dd5e. Prospective v2 SHA ae27d199ebdf728b2bda8e1c7ebbeb4ec9d2a1e0f74ee7b8ceca756507e5ecc2, independent v1 core PASS narrow roster HOLD d3095e81a9459772fe5a7b001dcef7fe581437fde43dec9ff88c2de0443ecc10; independent narrow v2 PASS e275142cd117ca1fa3e7adbb9949e407eba345a917ad18b50055e1e290eaca94. Original prior generic failure preserved and distinct B-prime successful. Fresh head/official main exact live check. Existing Atom2 active claim disjoint and all earlier claim owners unchanged. No target arithmetic or execution authorized by reservation alone.
+
+## Terminal closure (2027-01-02)
+Original both actual generic root outer1/native1 procedural NONWIN at static AUTH_SCOPE. Exact ownership-stage path interface mismatch (absolute vs basename), no generic pilot or target evaluation, no energy or registry change. Full original receipts/code and independent terminal-only audit 29bb618e4187b3962577a31907745ab852a6471261d24531a4390804a2c86b6a in `research/Wigner-square-five-rs75-phase-Gram-original-dual-generic-terminal-nonwin/RESULT.md`. Both once-only original runs and artifacts remain immutable; no retry or retime. Prior artificial four-case validated proof unaffected. Any distinct recovery requires separate source review, reservation, and authority; no assumption of result.
