@@ -4770,3 +4770,16 @@ Existing named finite-basis full Coulomb normalized Gaussian witnesses admissibl
 | Hchain/chain_50_O_R2.8_none | -390574383733/1000000000000 | -390574383733/20000000000 | Same literal continuum normalized Gaussian donor Hchain/chain_50_O_R2.8_ccpvdz | -992107/1000000 | [Proof](research/Hchain50-five-continuum-basis-donor-transfer/RESULT.md) |
 | Hchain/chain_50_O_R3.2_none | -203222352871/500000000000 | -203222352871/10000000000 | Same literal continuum normalized Gaussian donor Hchain/chain_50_O_R3.2_ccpvdz | -944433/1000000 | [Proof](research/Hchain50-five-continuum-basis-donor-transfer/RESULT.md) |
 | Hchain/chain_50_O_R3.6_none | -41920168283/100000000000 | -41920168283/2000000000 | Same literal continuum normalized Gaussian donor Hchain/chain_50_O_R3.6_ccpvtz | -11487/12500 | [Proof](research/Hchain50-five-continuum-basis-donor-transfer/RESULT.md) |
+
+## January 2 2027 — six exact mixed-geometry J1J2 first variational uppers
+
+Fixed normalized dimer/triplet-pair singlet product candidates, all literal signed NN and NNN (including PO and tilted quotient), exact candidate minimum and Pauli factor4N. Two independent full graph and exact local proofs. No optimization or ground-state claim. [Proof](research/certified-J1J2-six-mixed-geometry-fixed-singlet-first-upper/RESULT.md).
+
+| Instance | Physical upper (J/site) | Storage Pauli total upper | Method | Physical lower (J/site) | Evidence |
+|---|---:|---:|---|---:|---|
+| J1J2/rectangular-8x16_128_PO_0.5 | -7/16 | -224 | Fixed exact six-state singlet product bank | -31467817169/62500000000 | [Proof](research/certified-J1J2-six-mixed-geometry-fixed-singlet-first-upper/RESULT.md) |
+| J1J2/triangular-XC6x24_144_PO_0.12 | -43/100 | -6192/25 | Fixed exact six-state singlet product bank | -83851/156250 | [Proof](research/certified-J1J2-six-mixed-geometry-fixed-singlet-first-upper/RESULT.md) |
+| J1J2/triangular_100_P_0.125 | -55/128 | -1375/8 | Fixed exact six-state singlet product bank | -5283699/10000000 | [Proof](research/certified-J1J2-six-mixed-geometry-fixed-singlet-first-upper/RESULT.md) |
+| J1J2/triangular_108_P_0.125 | -79/192 | -711/4 | Fixed exact six-state singlet product bank | -5283699/10000000 | [Proof](research/certified-J1J2-six-mixed-geometry-fixed-singlet-first-upper/RESULT.md) |
+| J1J2/triangular_144_P_0.125 | -55/128 | -495/2 | Fixed exact six-state singlet product bank | -5283699/10000000 | [Proof](research/certified-J1J2-six-mixed-geometry-fixed-singlet-first-upper/RESULT.md) |
+| J1J2/triangular_64_P_0.125 | -55/128 | -110 | Fixed exact six-state singlet product bank | -5283699/10000000 | [Proof](research/certified-J1J2-six-mixed-geometry-fixed-singlet-first-upper/RESULT.md) |

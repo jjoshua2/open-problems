@@ -1,0 +1,272 @@
+[
+  {
+    "id": "J1J2/rectangular-8x16_128_PO_0.5",
+    "N": 128,
+    "factor": 512,
+    "physical_lower": "-31467817169/62500000000",
+    "physical_upper": "-7/16",
+    "storage_total_upper": "-224",
+    "selected_index": 5,
+    "candidates": [
+      {
+        "index": 0,
+        "physical": "-3/8",
+        "raw": "-192"
+      },
+      {
+        "index": 1,
+        "physical": "-3/8",
+        "raw": "-192"
+      },
+      {
+        "index": 2,
+        "physical": "-3/16",
+        "raw": "-96"
+      },
+      {
+        "index": 3,
+        "physical": "-1/4",
+        "raw": "-128"
+      },
+      {
+        "index": 4,
+        "physical": "-1/4",
+        "raw": "-128"
+      },
+      {
+        "index": 5,
+        "physical": "-7/16",
+        "raw": "-224"
+      }
+    ],
+    "nn_count": 248,
+    "nnn_count": 240,
+    "A_row_sha": "4489d9b6713c2b7bb3d671f4d87dda0748119c7b6311fe19429ada4d4d576eaa",
+    "B_row_sha": "403efab5d8f74f00ab20a3d1376bb5ec164301f3d5999431653d78e276274182"
+  },
+  {
+    "id": "J1J2/triangular-XC6x24_144_PO_0.12",
+    "N": 144,
+    "factor": 576,
+    "physical_lower": "-83851/156250",
+    "physical_upper": "-43/100",
+    "storage_total_upper": "-6192/25",
+    "selected_index": 5,
+    "candidates": [
+      {
+        "index": 0,
+        "physical": "-3/8",
+        "raw": "-216"
+      },
+      {
+        "index": 1,
+        "physical": "-3/8",
+        "raw": "-216"
+      },
+      {
+        "index": 2,
+        "physical": "-21/100",
+        "raw": "-3024/25"
+      },
+      {
+        "index": 3,
+        "physical": "-53/200",
+        "raw": "-3816/25"
+      },
+      {
+        "index": 4,
+        "physical": "-53/200",
+        "raw": "-3816/25"
+      },
+      {
+        "index": 5,
+        "physical": "-43/100",
+        "raw": "-6192/25"
+      }
+    ],
+    "nn_count": 420,
+    "nnn_count": 414,
+    "A_row_sha": "b6765e6cc00a2265e39b09d2ff4849594db887bcde16c3889c5aac16c6c649c0",
+    "B_row_sha": "bee1eb15b78c2c98c56dfd1b6fea210e8f73d2877d3ef12b5ed536bbb633ceab"
+  },
+  {
+    "id": "J1J2/triangular_100_P_0.125",
+    "N": 100,
+    "factor": 400,
+    "physical_lower": "-5283699/10000000",
+    "physical_upper": "-55/128",
+    "storage_total_upper": "-1375/8",
+    "selected_index": 5,
+    "candidates": [
+      {
+        "index": 0,
+        "physical": "-3/8",
+        "raw": "-150"
+      },
+      {
+        "index": 1,
+        "physical": "-3/8",
+        "raw": "-150"
+      },
+      {
+        "index": 2,
+        "physical": "-27/128",
+        "raw": "-675/8"
+      },
+      {
+        "index": 3,
+        "physical": "-17/64",
+        "raw": "-425/4"
+      },
+      {
+        "index": 4,
+        "physical": "-17/64",
+        "raw": "-425/4"
+      },
+      {
+        "index": 5,
+        "physical": "-55/128",
+        "raw": "-1375/8"
+      }
+    ],
+    "nn_count": 300,
+    "nnn_count": 300,
+    "A_row_sha": "0b3ce54b73d56814ec58bd0f9fe1767666f817295675eb8de338a661c2410d01",
+    "B_row_sha": "6d90aef634bc09c1d6ff6b961eb23436b56e7c97ad129b81e23983e3492f3330"
+  },
+  {
+    "id": "J1J2/triangular_108_P_0.125",
+    "N": 108,
+    "factor": 432,
+    "physical_lower": "-5283699/10000000",
+    "physical_upper": "-79/192",
+    "storage_total_upper": "-711/4",
+    "selected_index": 5,
+    "candidates": [
+      {
+        "index": 0,
+        "physical": "-3/8",
+        "raw": "-162"
+      },
+      {
+        "index": 1,
+        "physical": "-3/8",
+        "raw": "-162"
+      },
+      {
+        "index": 2,
+        "physical": "-17/64",
+        "raw": "-459/4"
+      },
+      {
+        "index": 3,
+        "physical": "-29/96",
+        "raw": "-261/2"
+      },
+      {
+        "index": 4,
+        "physical": "-29/96",
+        "raw": "-261/2"
+      },
+      {
+        "index": 5,
+        "physical": "-79/192",
+        "raw": "-711/4"
+      }
+    ],
+    "nn_count": 324,
+    "nnn_count": 324,
+    "A_row_sha": "0fadaad28af38f70ec64372013a2ec9471df868abfc2f0414eed712f5429ede5",
+    "B_row_sha": "ff37f70e581f5d184c95f9c9f64323d4a7aee3d6347cd601cc97328585e38e64"
+  },
+  {
+    "id": "J1J2/triangular_144_P_0.125",
+    "N": 144,
+    "factor": 576,
+    "physical_lower": "-5283699/10000000",
+    "physical_upper": "-55/128",
+    "storage_total_upper": "-495/2",
+    "selected_index": 5,
+    "candidates": [
+      {
+        "index": 0,
+        "physical": "-3/8",
+        "raw": "-216"
+      },
+      {
+        "index": 1,
+        "physical": "-3/8",
+        "raw": "-216"
+      },
+      {
+        "index": 2,
+        "physical": "-27/128",
+        "raw": "-243/2"
+      },
+      {
+        "index": 3,
+        "physical": "-17/64",
+        "raw": "-153"
+      },
+      {
+        "index": 4,
+        "physical": "-17/64",
+        "raw": "-153"
+      },
+      {
+        "index": 5,
+        "physical": "-55/128",
+        "raw": "-495/2"
+      }
+    ],
+    "nn_count": 432,
+    "nnn_count": 432,
+    "A_row_sha": "517fb332034ad2ce6d244486eaf57e72e066de41d34d0a946fdedf24075b54ef",
+    "B_row_sha": "8497b8a21debf252a94a16b96cdf6c665e2368f9177297cfb14193b8bebde8e4"
+  },
+  {
+    "id": "J1J2/triangular_64_P_0.125",
+    "N": 64,
+    "factor": 256,
+    "physical_lower": "-5283699/10000000",
+    "physical_upper": "-55/128",
+    "storage_total_upper": "-110",
+    "selected_index": 5,
+    "candidates": [
+      {
+        "index": 0,
+        "physical": "-3/8",
+        "raw": "-96"
+      },
+      {
+        "index": 1,
+        "physical": "-3/8",
+        "raw": "-96"
+      },
+      {
+        "index": 2,
+        "physical": "-27/128",
+        "raw": "-54"
+      },
+      {
+        "index": 3,
+        "physical": "-17/64",
+        "raw": "-68"
+      },
+      {
+        "index": 4,
+        "physical": "-17/64",
+        "raw": "-68"
+      },
+      {
+        "index": 5,
+        "physical": "-55/128",
+        "raw": "-110"
+      }
+    ],
+    "nn_count": 192,
+    "nnn_count": 192,
+    "A_row_sha": "4484038f83ffe518b00751aab13f90d0d601c48c0279a07b03622c434802e20b",
+    "B_row_sha": "215fd47964476a255745327a3e14d6ee818537c0c76aa9cec91ae688b67de82c"
+  }
+]
