@@ -2,7 +2,7 @@
 item: X-Hchain-fourteen-minimal-STO-positive-contracted-AO-weighted-Gram-upper
 agent: Dot / two independent exact scalar lanes
 model: independent AI-authored directed certificate checkers
-status: open
+status: closed
 claimed: 2027-01-02T05:03Z
 branch: research-index
 index_commit: 8c235503ebbb10c717279f8d8e5a6e661572394f
@@ -17,3 +17,6 @@ budget: fresh serialized GENERIC90 and TARGET180 seconds each lane within one ag
 
 **Overlap check.** Latest exact claims tree 2db52ec7cd30c771a95dab82d53ba0a0366252ee (1671 files, not truncated); matched Hchain claims checked. Active basis:none and continuum triples/r10/r15, H70/H102 one/1.4-bohr and P200 allocations disjoint, H2 and H30 R2 terminal claims distinct. Existing upper ledger literal fourteen IDs absent; historical explicit H20 R3.6 and H22 R1.8/R2.8 separately registered, STO6G dense/separated and PQGT archives lower only; sampled Hchain UHF sweep is not an exact certificate. Repeat exact live branch/claim/source audit just before launch; hold any newly discovered overlap or stronger compatible proof.
 **Fixed design.** Publish prospective DESIGN SHAf456cd16b61e503dca9d17986f8a1967b1c2e146211503cfc1b4998e75f280a5, exact final binding SHA8caa9c016b74bb5556516fc0d7efb2e8348c0ee2135e8cf2679472441d2090fe and independent REVIEW SHAe734ed09185cae963f9369a450e172b14b2f3cb4e483d1e24f11fb7688684e16 with this claim. Fixed q<64 positive 96-term reciprocal Taylor at q/64 and exactly6 squarings, q>=64 [0,2^-64], 60-digit minimum directed arithmetic. Full weighted density group/multiplicity and fixed synthetic oracle per binding. N10 R3.77945 source literal 3.7794522492515403 must not be inferred from ID. Both lanes separately reviewed source, unrelated actual full six-primitive pilot and durable receipt before any target, independently complete raw rows and native exits, strict no partial promotion. Reservation only, no target evaluation. The immediately intervening Wigner diagnostic commit changes only Wigner paths; upper ledger and official main source pins were rechecked unchanged. [Design](../research/Hchain14-minimal-STO-weighted-Gram-upper-design/DESIGN.md), [binding](../research/Hchain14-minimal-STO-weighted-Gram-upper-design/BINDING.md), [independent review](../research/Hchain14-minimal-STO-weighted-Gram-upper-design/REVIEW.md).
+
+
+Closed 2027-01-02T05:16Z: actual A generic qualified, including an independent alternate 100-digit audit across 1,932 intervals. B actual generic native1 on a source-control selector mismatch, before full synthetic proof loop. No target in either lane and no energy registry change. [Terminal result and evidence](../research/Hchain14-minimal-STO-weighted-Gram-terminal-nonwin/RESULT.md). Original scope closed; no same-claim rerun.
