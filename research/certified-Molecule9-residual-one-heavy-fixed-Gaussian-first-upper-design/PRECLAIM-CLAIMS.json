@@ -1,0 +1,668 @@
+{
+  "head": "392f653cfc829f4a3ee9c89e5b179141b4438b9f",
+  "claims_tree": "1a0593c15f7cdeb29181acf7f8b96575b8a2fc7a",
+  "total": 1709,
+  "nontruncated": true,
+  "reviewed": [
+    {
+      "path": "Q-01.md",
+      "git": "38f373c5eef405218d0f06803eb2aa719f59eac9",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-02.md",
+      "git": "a01ac86fec1426391bb68f9b2c4678a8f044a363",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-03.md",
+      "git": "716078f338da68524f12ff107146ea4395cbd9a6",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-113p10.md",
+      "git": "25ddeea7e6626ff7f046e797c9a5fd8c5a7452ac",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-113p20.md",
+      "git": "7328c248b241c415dd3d681944fc988820c95bc2",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-113p5.md",
+      "git": "bba9fc0e4c9b9f6233108212a98ba22bc8064307",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-114p10.md",
+      "git": "19787470bc6c1c98e5ab030d999d6b5dd44994c5",
+      "status": "paused",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-114p20.md",
+      "git": "ba322cab7791713ddd91803b66c10d4bacade387",
+      "status": "paused",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-114p30.md",
+      "git": "87fc5bc901a68d6e3b969910972bde0cea0db2d1",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-21p10.md",
+      "git": "b95f75c25f92f3c47ad5809cbf63a14a5ce5d061",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-21p20.md",
+      "git": "09762044077e192713ec5578825d6c45e7bd7808",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-21p30.md",
+      "git": "0a67146eb9948bbecda9036bb2eb11d5e5690f4f",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-21p40.md",
+      "git": "6afd902ecf3eff754da15a71b75de300cc66935b",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-21p75-check.md",
+      "git": "813ae781218a56b143bdaf036a48bbfd9dd2b559",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-26b10.md",
+      "git": "16970b83eeedcc64d85c276cf5f1af294d509b48",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-26b20.md",
+      "git": "2289be10560c3ba53585c2986723c127ccd8f008",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-26b30.md",
+      "git": "aae9d096dd17b7b54f04710f5dfca04e56697b6c",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-26b5.md",
+      "git": "ae71ab561b2a99873ec5fa8779f53ae4661ff383",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-26b50.md",
+      "git": "5b199b450fde18d3da0b301f9cbff3e1c6a8ee7b",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-37p10.md",
+      "git": "37b39099e4859b81efc6690b89f70b41c1d3f48f",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-37p20.md",
+      "git": "563a691d081321187f26a1260b41dc8f18a97320",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-37p30.md",
+      "git": "200c63ab49c42090baa8ece696f1b490de4ab04f",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-37p40.md",
+      "git": "8f73930a7424867bb2415c8d5a90ae32c83e675a",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-37p5.md",
+      "git": "99e0902a116a806e1dbd620c728a48d80aaaabb6",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-37p75.md",
+      "git": "c1f70e0f005bc8152d43fec74240eec5dda3dff2",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-3d-dense-second-runs.md",
+      "git": "fd24143b4761499d1345ed10614c7e3be74db8ae",
+      "status": "open",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-3d14-rs30.md",
+      "git": "0f2fc4f92d750f46763689b17fdda40203dd74f6",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-3d14-rs40.md",
+      "git": "2078c4a66d25d5382104fe2bae7388d9bf302308",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-3d14-rs50-beyond-modes.md",
+      "git": "d1f8e424789c7884723e8acf886a242a9fa41a09",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-3d14-rs60.md",
+      "git": "f30051024096b236d1a57cd4472594f22ca9f32f",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-3d14-rs90.md",
+      "git": "8e836c9e0b1e2081f3dc9edf77f0f938ae53349b",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-3d14-second.md",
+      "git": "4cdbf050f898b768e8fa27914c483bdec64bd997",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-3d66-rs1.md",
+      "git": "733dd9e994599526a86f16063ea1a256c5962b15",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-3d66-rs10.md",
+      "git": "d8ab3c43c48fcba9a0e1af40f21d8e21dbc3bbd6",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-3d66-rs2.md",
+      "git": "52004a15bfdca3c7b673d66983735b222a379de6",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-3d66-rs20.md",
+      "git": "26cdc70fafdac34685802a9c2e09c42ae9312a5c",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-3d66-rs5.md",
+      "git": "59a2b6e66edb36239fdf7ccf08868e8ecd1c3b6d",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-42b10.md",
+      "git": "62118eef4a44835a5ccd5939b126e6eaa7aea1f3",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-42b20.md",
+      "git": "441b5e286df91d79321e7070b31dbb93fca266ae",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-42b30.md",
+      "git": "64964d5b2ba06f1d03617a8995a712d9d4cf4727",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-42b5.md",
+      "git": "1c9c9d8d1d1b03e4038d85745c6c65537628d66e",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-42b50.md",
+      "git": "1a9f2c092a6855cbc233cb06040510c02d3f7e3a",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-433-pair-Claude.md",
+      "git": "ccd19256eee5f9487e417115d5df7fef7bbf0227",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-472-pair-Claude.md",
+      "git": "e31ad6e43c7a851da5623907495fe8359f07333b",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-530-pair-Claude.md",
+      "git": "e13ddef88bf0197544cdc6d706ec7869390e4ff0",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-57p20.md",
+      "git": "1c50abe778b1d9b315ace3f429d1ea1df6adcacf",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-57p30.md",
+      "git": "8bd9ef36b7561ca6d155ccf3928bf4d9c13221ea",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-57p40.md",
+      "git": "5f6901acdce3caaaf2ccedd055ce2689e4809507",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-57p5.md",
+      "git": "fcaf0fd1cbad5a0ffb850ae2cd1fdaafba5f6f9b",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-57p75.md",
+      "git": "cc3dfde29bdb5489174c54fed50a102403773972",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-58p1.md",
+      "git": "24765f3e46554700d5734623e421d2aad1db6e6d",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-58p10.md",
+      "git": "54e76c0f91cbf4c62f688afa169f2421e97e81fe",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-58p20.md",
+      "git": "3d2c3a721b103c5f776ec25b991e97509246088a",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-58p30.md",
+      "git": "fbcb45edb5297f3bfc62ec3137b6c8484fc5dcc8",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-58p50.md",
+      "git": "d90560e4c33b1f54ca6aa385de8943f368c61364",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-593-pair-Claude.md",
+      "git": "552bb3048df3670596b666521853a388de34d542",
+      "status": "released",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-69p10.md",
+      "git": "6cb0a3ea29c96c4c64e9d0cb0816f1fef538512f",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-69p20.md",
+      "git": "0b5bedc255f2eef4f1f23d1b8f4013bb148fb70b",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-69p30.md",
+      "git": "f6902d435f5aca4ceeb37ccc7c258497f3859709",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-69p40.md",
+      "git": "df1dea910c0b26b2662abbeddf855bc3066f75b6",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-69p5.md",
+      "git": "0fdbc264ffee10ce061569a79de9a506e17dd536",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-69p75.md",
+      "git": "9adacdb18bb3f29106cfd37b13e1dafcd937d665",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-74b10.md",
+      "git": "99b267295d9db80aea1ef21bb18d69e648ffe359",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-74p1.md",
+      "git": "673b49a5ceb9c59b768d6305ed32eff328ba65e8",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-74p20.md",
+      "git": "7097707c3ba5068b6f4df55cd311fc7b157fd646",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-74p30.md",
+      "git": "8866f63cb4875f761fe7da6df02c97a86387a8b4",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-74p5-flow.md",
+      "git": "6018fd6312d9ff7b137ff5aa63aba54091e03e17",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-74p5.md",
+      "git": "24629b41c869fdec7405fa7c3d91da48703f64d7",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-74p50.md",
+      "git": "fcdc6fe9888098d1c25474da9a195efa2022595c",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-bcc64-rs100.md",
+      "git": "17cbb0e6871b0c07cf8e4497d3fb39a816325fb4",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-bcc64-rs80.md",
+      "git": "5434a2adaf85269f759ac3c137772ab7890296c1",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-bcc64-rs90.md",
+      "git": "09c6f54a8d55219a4a7c492a2a1d53fd4583cdb5",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-bcc64p-rs80.md",
+      "git": "eb01e6cdda1ad8d46e56c30847f89c5437640ab7",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-bcc64p-rs90.md",
+      "git": "e8ddbdef981dcd9f58df41c0969cdb402dc46473",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-fcc102-rs2.md",
+      "git": "4764bade7e27442a044b8585eeb39fbe4276cf1b",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-hchain-small-3d14-rs20.md",
+      "git": "b1d2ef2c1b0343cce92b71682401345be21350b2",
+      "status": "open",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-04-late-four-Claude.md",
+      "git": "766775442e80268ab4138585cedd8e8d28c7c43b",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-05.md",
+      "git": "980455082c66e3d31cf1d4b160d86bd34b621b52",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-06.md",
+      "git": "1e4a9820fd8a05964f7770c0020754fac136eb29",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-08.md",
+      "git": "5b9fa396389e0502356afac933b7fb1d7d43b0a6",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-09.md",
+      "git": "48346fe73103d2e07bc30e64fcf8f6dd2c54e21f",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-10.md",
+      "git": "e9538f4b1cfeb91bb8b49ddd4dcff3b499a2832c",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-11.md",
+      "git": "5b1629c889ed38373dabfb665a48ed8c55ead8f7",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-12.md",
+      "git": "a20c618160837bbb1c9633bd082e38a3d0d587be",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-14.md",
+      "git": "64290697107fa815de7cac45ca869f1895daf92b",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-15.md",
+      "git": "8765d73acc51b1cfb10d30b5733c3a3416375ff1",
+      "status": "open",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-16-69-113.md",
+      "git": "6b2fa9ce724d1d859111c4c183b94d84aca8a400",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-16.md",
+      "git": "5f17039f6dc4a0a31c34e4a5200357c4a7930159",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-17.md",
+      "git": "dc4f6323c1118797f242ad24c358ce73578873d3",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-18.md",
+      "git": "1a258fb2880f3e5db157cab47f9181ebac147460",
+      "status": "released",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-19-ising.md",
+      "git": "fc6b9429e8b442f2ca47f34b425ecf105d412738",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-19.md",
+      "git": "41b159ea6f1043a02bcb6a767ed1e49cf8f3e12d",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-21.md",
+      "git": "10147f96f3dabbd8f99945a8b04e26c72b1e35d8",
+      "status": "open",
+      "source_git_verified": true
+    },
+    {
+      "path": "Q-25.md",
+      "git": "e06a732dadde023d8153afb3614a0c30d0c0d2b1",
+      "status": "open",
+      "source_git_verified": true
+    },
+    {
+      "path": "X-Atom-Be-eCEPP-CPP-analytic-fixture.md",
+      "git": "aff0ae220fa36f45d5c5d8c0930f502cf9209a87",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "X-Hchain20-short-QZ5Z-exact-Gram-Wick-first-upper.md",
+      "git": "a8bbbaa31ec3e1286dce1bcd97e0477af7f8c165",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "X-Molecule-all-electron-box-coverage-24.md",
+      "git": "0126edcde90224ce0115966e2eacfade141c59ed",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "X-Molecule-all-electron-hydrogenic-coverage-12.md",
+      "git": "f895687b4fed31eb293b851e0a1a54513a4dfb76",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "X-Molecule-all-electron-hydrogenic-coverage-24.md",
+      "git": "e08ceaa0d02bd682a4820eec7177dd3203dfb50a",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "X-Molecule-all-electron-hydrogenic-coverage-25.md",
+      "git": "44d61ad4cba4731f17a30162ca2cba9d744c2676",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "X-Molecule-all-electron-hydrogenic-coverage-34.md",
+      "git": "9d894724da21447cbb215421e6bff4ced329bde1",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "X-Molecule-all-electron-hydrogenic-coverage-48.md",
+      "git": "d6239396c5c57d0778d891c91dd95516c1aff0a1",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "X-Molecule-all-electron-hydrogenic-coverage-53.md",
+      "git": "935c46ec2a8f186632ef54f6b2d3f9a607822e59",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "X-Molecule-ethane-compact-multicenter-upper.md",
+      "git": "c7d15ae911315aa27b2488b0007e28b48cef3d4c",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "X-Molecule-hydrogenic-charge-tier0.md",
+      "git": "5fd9abf1ff9a013deeddf95e23a692c0ca2b3ba3",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "X-Molecule-hydrogenic-tier1-12.md",
+      "git": "1450d9b27798005c76d0f674e9c1021f00265529",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "X-Molecule-hydrogenic-tier2-4.md",
+      "git": "3d831965b2ab09abfeebe74e9f87ea580f1be2ed",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "X-Molecule-hydrogenic-tier3-3.md",
+      "git": "e23542dbc972ae9e8f6eebcb920f44eec6b240ee",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "X-Molecule30-one-heavy-hydrides-fixed-s-p-ECP-Gaussian-first-upper.md",
+      "git": "88bd0ae14db58209ece439f128bd7f38511416ff",
+      "status": "done",
+      "source_git_verified": true
+    },
+    {
+      "path": "X-eCEPP28-noCPP-Gaussian-CPP-operator-order-first-upper.md",
+      "git": "c5e37d5481cf4b126b8f7e3993410f8f89c74c6d",
+      "status": "open",
+      "source_git_verified": true
+    }
+  ]
+}

@@ -1,0 +1,1251 @@
+{
+  "status": "SOURCE-ONLY",
+  "source_pin": "f2283a201671bef7c400e7f188434dd687e2d278",
+  "current_upper": "606d21940417bc55caeb41ce247fddc35f6001af",
+  "coefficient_sources": {
+    "bfd": {
+      "sha": "53f697c784c51b275389608dffe085c8f3cd2213a46e3f483720b169b7b82f99",
+      "git": "606657eb3e5aa186e2431bdcedb6f04866d1739e",
+      "bytes": 12151,
+      "sections": {
+        "Na": {
+          "core": "10",
+          "sha": "fb88229074b017939c23d9b800de618725e883b4e3771f77e4cc16ae2805c424",
+          "bytes": 217,
+          "channels": [
+            {
+              "name": "UL",
+              "powers": [
+                "1",
+                "2",
+                "3"
+              ]
+            },
+            {
+              "name": "S",
+              "powers": [
+                "2"
+              ]
+            },
+            {
+              "name": "P",
+              "powers": [
+                "2"
+              ]
+            }
+          ]
+        },
+        "Mg": {
+          "core": "10",
+          "sha": "0c492b3b444c530f8e39658779b3e15d83f0a1a96b55a9329067943a40eb9f70",
+          "bytes": 217,
+          "channels": [
+            {
+              "name": "UL",
+              "powers": [
+                "1",
+                "2",
+                "3"
+              ]
+            },
+            {
+              "name": "S",
+              "powers": [
+                "2"
+              ]
+            },
+            {
+              "name": "P",
+              "powers": [
+                "2"
+              ]
+            }
+          ]
+        },
+        "Al": {
+          "core": "10",
+          "sha": "571d15000146069ccb33eda0d97b863aa44cd0b7264bfbae5d5902a7776603a1",
+          "bytes": 217,
+          "channels": [
+            {
+              "name": "UL",
+              "powers": [
+                "1",
+                "2",
+                "3"
+              ]
+            },
+            {
+              "name": "S",
+              "powers": [
+                "2"
+              ]
+            },
+            {
+              "name": "P",
+              "powers": [
+                "2"
+              ]
+            }
+          ]
+        },
+        "S": {
+          "core": "10",
+          "sha": "1d08d5cdadb5a8299ca920bae855e659078d35d2b7ac79585e48128c37e3d074",
+          "bytes": 217,
+          "channels": [
+            {
+              "name": "UL",
+              "powers": [
+                "1",
+                "2",
+                "3"
+              ]
+            },
+            {
+              "name": "S",
+              "powers": [
+                "2"
+              ]
+            },
+            {
+              "name": "P",
+              "powers": [
+                "2"
+              ]
+            }
+          ]
+        },
+        "Cl": {
+          "core": "10",
+          "sha": "ed0e1bff75814295e2c78262d69f6e1fd62d8b1c8585d03c2022e304a02ada7a",
+          "bytes": 217,
+          "channels": [
+            {
+              "name": "UL",
+              "powers": [
+                "1",
+                "2",
+                "3"
+              ]
+            },
+            {
+              "name": "S",
+              "powers": [
+                "2"
+              ]
+            },
+            {
+              "name": "P",
+              "powers": [
+                "2"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "stu": {
+      "sha": "23779285a018e9b00ad7a08b52a6f406ca3ac2a6ea152e6fc8ab6a3d496ba3c0",
+      "git": "fca7b61d3b5876fd7e3b7f95aee7c6765ed2a157",
+      "bytes": 70653,
+      "sections": {
+        "Na": {
+          "core": "10",
+          "sha": "10d0ccef16c8ae4f46d1a3b96b5eb2b1df1c6f6d084758418131971a8956504e",
+          "bytes": 218,
+          "channels": [
+            {
+              "name": "UL",
+              "powers": [
+                "2"
+              ]
+            },
+            {
+              "name": "S",
+              "powers": [
+                "2"
+              ]
+            },
+            {
+              "name": "P",
+              "powers": [
+                "2"
+              ]
+            },
+            {
+              "name": "D",
+              "powers": [
+                "2"
+              ]
+            }
+          ]
+        },
+        "Mg": {
+          "core": "10",
+          "sha": "68c287aa09fad417f306000ba67c474e7c55e2e70361162642fd7a1ac7404c6f",
+          "bytes": 218,
+          "channels": [
+            {
+              "name": "UL",
+              "powers": [
+                "2"
+              ]
+            },
+            {
+              "name": "S",
+              "powers": [
+                "2"
+              ]
+            },
+            {
+              "name": "P",
+              "powers": [
+                "2"
+              ]
+            },
+            {
+              "name": "D",
+              "powers": [
+                "2"
+              ]
+            }
+          ]
+        },
+        "Al": {
+          "core": "10",
+          "sha": "ece87f90d070b25c6ff09a2c9d5ceaf878457d3a8aa3ad8b6e054338de423a99",
+          "bytes": 218,
+          "channels": [
+            {
+              "name": "UL",
+              "powers": [
+                "2"
+              ]
+            },
+            {
+              "name": "S",
+              "powers": [
+                "2"
+              ]
+            },
+            {
+              "name": "P",
+              "powers": [
+                "2"
+              ]
+            },
+            {
+              "name": "D",
+              "powers": [
+                "2"
+              ]
+            }
+          ]
+        },
+        "S": {
+          "core": "10",
+          "sha": "2d9952c348b3d49296c44c945ae59ad4eedb9ae0fdbdb5fc2529e335c42cf5d7",
+          "bytes": 213,
+          "channels": [
+            {
+              "name": "UL",
+              "powers": [
+                "2"
+              ]
+            },
+            {
+              "name": "S",
+              "powers": [
+                "2"
+              ]
+            },
+            {
+              "name": "P",
+              "powers": [
+                "2"
+              ]
+            },
+            {
+              "name": "D",
+              "powers": [
+                "2"
+              ]
+            }
+          ]
+        },
+        "Cl": {
+          "core": "10",
+          "sha": "cacc8974106c90b4b0c192e44076afa99aa4dd9585a4a2fe2a3b2e23254b75b6",
+          "bytes": 314,
+          "channels": [
+            {
+              "name": "UL",
+              "powers": [
+                "2"
+              ]
+            },
+            {
+              "name": "S",
+              "powers": [
+                "2",
+                "2"
+              ]
+            },
+            {
+              "name": "P",
+              "powers": [
+                "2",
+                "2"
+              ]
+            },
+            {
+              "name": "D",
+              "powers": [
+                "2"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "ccecp": {
+      "sha": "39cec6e4c1daaf74f58a81c01292ea6922e67d9fb7f94e409bd822a63f50adca",
+      "git": "4a6fa235b59719ba8941bdfff648ea8ef22f8195",
+      "bytes": 18873,
+      "sections": {
+        "Al": {
+          "core": "10",
+          "sha": "e99a8cbc17fc460d6c9046a2c3ac99f4533c768ef6c53a6ef1f2c155bfcafa18",
+          "bytes": 172,
+          "channels": [
+            {
+              "name": "UL",
+              "powers": [
+                "1",
+                "3",
+                "2"
+              ]
+            },
+            {
+              "name": "S",
+              "powers": [
+                "2",
+                "2"
+              ]
+            },
+            {
+              "name": "P",
+              "powers": [
+                "2",
+                "2"
+              ]
+            }
+          ]
+        },
+        "Cl": {
+          "core": "10",
+          "sha": "aeefd8472648a9ca200e25e8d08fe72ee133ab7bceffac506a84744db8dd29a5",
+          "bytes": 175,
+          "channels": [
+            {
+              "name": "UL",
+              "powers": [
+                "1",
+                "3",
+                "2"
+              ]
+            },
+            {
+              "name": "S",
+              "powers": [
+                "2",
+                "2"
+              ]
+            },
+            {
+              "name": "P",
+              "powers": [
+                "2",
+                "2"
+              ]
+            }
+          ]
+        },
+        "Mg": {
+          "core": "10",
+          "sha": "8215d6368e69a58ef93743f256e54a0f856df9c1422a97b525bf41cdd106ba7f",
+          "bytes": 171,
+          "channels": [
+            {
+              "name": "UL",
+              "powers": [
+                "1",
+                "3",
+                "2"
+              ]
+            },
+            {
+              "name": "S",
+              "powers": [
+                "2",
+                "2"
+              ]
+            },
+            {
+              "name": "P",
+              "powers": [
+                "2",
+                "2"
+              ]
+            }
+          ]
+        },
+        "Na": {
+          "core": "10",
+          "sha": "52bd404f2c8db3557a3bf858a3b2409990fecf7c9ccbc1dea9847ad73be542ae",
+          "bytes": 168,
+          "channels": [
+            {
+              "name": "UL",
+              "powers": [
+                "1",
+                "3",
+                "2"
+              ]
+            },
+            {
+              "name": "S",
+              "powers": [
+                "2",
+                "2"
+              ]
+            },
+            {
+              "name": "P",
+              "powers": [
+                "2",
+                "2"
+              ]
+            }
+          ]
+        },
+        "S": {
+          "core": "10",
+          "sha": "1c2e8e42274847e303cdc6c2b121a6d44764b063eb82dbd0e252d898835839cc",
+          "bytes": 171,
+          "channels": [
+            {
+              "name": "UL",
+              "powers": [
+                "1",
+                "3",
+                "2"
+              ]
+            },
+            {
+              "name": "S",
+              "powers": [
+                "2",
+                "2"
+              ]
+            },
+            {
+              "name": "P",
+              "powers": [
+                "2",
+                "2"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "index": 0,
+      "id": "Molecule/AlH-R3.11389_q0_s0_none_bfd",
+      "source_git": "94fd9d7f66ed403841e6796704302701a5c72f69",
+      "source_sha": "51e35ee441fbf099a757a2c3199eac4ff566a4a2115910a2ef98d949d749e06a",
+      "source_bytes": 2795,
+      "model": {
+        "model": "Molecule",
+        "lattice": "molecule",
+        "n_sites": 2,
+        "boundary": "O",
+        "n_electrons": 4,
+        "params": {
+          "formula": "AlH",
+          "name": "AlH",
+          "charge": 0,
+          "N_up": 2,
+          "N_dn": 2,
+          "basis": "none",
+          "variant": "BFD ECP (Burkatzki, Filippi and Dolg), from PySCF; on Al only, H all-electron",
+          "core_electrons": 10,
+          "geometry": [
+            {
+              "el": "Al",
+              "r": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "el": "H",
+              "r": [
+                0,
+                0,
+                "3.113890708058309"
+              ]
+            }
+          ],
+          "geometry_source": "CCCBDB Release 22 experimental geometry for AlH (aluminum monohydride) (cccbdb.nist.gov/expgeom2x.asp, formula AlH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Al (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.6478)"
+        },
+        "instance_id": "Molecule/AlH-R3.11389_q0_s0_none_bfd"
+      },
+      "heavy": "Al",
+      "heavy_Z": 13,
+      "core": 10,
+      "ecp": "bfd",
+      "section": {
+        "core": "10",
+        "sha": "571d15000146069ccb33eda0d97b863aa44cd0b7264bfbae5d5902a7776603a1",
+        "bytes": 217,
+        "channels": [
+          {
+            "name": "UL",
+            "powers": [
+              "1",
+              "2",
+              "3"
+            ]
+          },
+          {
+            "name": "S",
+            "powers": [
+              "2"
+            ]
+          },
+          {
+            "name": "P",
+            "powers": [
+              "2"
+            ]
+          }
+        ]
+      },
+      "lower": {
+        "instance": "Molecule/AlH-R3.11389_q0_s0_none_bfd",
+        "physical_lower_exact": "-9878132698111643187766124747/6617708391241566800000000000",
+        "storage_total_lower_exact": "-9878132698111643187766124747/1654427097810391700000000000",
+        "storage_per_physical_factor": "4",
+        "proof_key": "MOLECULE-ALH-BE-DONOR-TRANSFER",
+        "absent": true
+      },
+      "source_style": "EXPLICIT_ONE_HEAVY"
+    },
+    {
+      "index": 1,
+      "id": "Molecule/AlH-R3.11389_q0_s0_none_ccecp",
+      "source_git": "0560ad130792ee684ef3390633cce8f2522993a8",
+      "source_sha": "2887bed25f31f0f964fa5b1c9a9f7fc669094fc3b9fcc15496ea5b0865e2fe7f",
+      "source_bytes": 2795,
+      "model": {
+        "model": "Molecule",
+        "lattice": "molecule",
+        "n_sites": 2,
+        "boundary": "O",
+        "n_electrons": 4,
+        "params": {
+          "formula": "AlH",
+          "name": "AlH",
+          "charge": 0,
+          "N_up": 2,
+          "N_dn": 2,
+          "basis": "none",
+          "variant": "ccECP (Annaberdiyev et al.), from PySCF; on Al only, H all-electron",
+          "core_electrons": 10,
+          "geometry": [
+            {
+              "el": "Al",
+              "r": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "el": "H",
+              "r": [
+                0,
+                0,
+                "3.113890708058309"
+              ]
+            }
+          ],
+          "geometry_source": "CCCBDB Release 22 experimental geometry for AlH (aluminum monohydride) (cccbdb.nist.gov/expgeom2x.asp, formula AlH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Al (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.6478)"
+        },
+        "instance_id": "Molecule/AlH-R3.11389_q0_s0_none_ccecp"
+      },
+      "heavy": "Al",
+      "heavy_Z": 13,
+      "core": 10,
+      "ecp": "ccecp",
+      "section": {
+        "core": "10",
+        "sha": "e99a8cbc17fc460d6c9046a2c3ac99f4533c768ef6c53a6ef1f2c155bfcafa18",
+        "bytes": 172,
+        "channels": [
+          {
+            "name": "UL",
+            "powers": [
+              "1",
+              "3",
+              "2"
+            ]
+          },
+          {
+            "name": "S",
+            "powers": [
+              "2",
+              "2"
+            ]
+          },
+          {
+            "name": "P",
+            "powers": [
+              "2",
+              "2"
+            ]
+          }
+        ]
+      },
+      "lower": {
+        "instance": "Molecule/AlH-R3.11389_q0_s0_none_ccecp",
+        "physical_lower_exact": "-5596050600998506780178949111/3308854195620783400000000000",
+        "storage_total_lower_exact": "-5596050600998506780178949111/827213548905195850000000000",
+        "storage_per_physical_factor": "4",
+        "proof_key": "MOLECULE-ALH-BE-DONOR-TRANSFER",
+        "absent": true
+      },
+      "source_style": "EXPLICIT_ONE_HEAVY"
+    },
+    {
+      "index": 2,
+      "id": "Molecule/AlH-R3.11389_q0_s0_none_stu",
+      "source_git": "96b4da4594ea12dd77b83c8cff0239cf67a0af8b",
+      "source_sha": "c128ba53cc02db15361c3d004150db6e6c33b00291877564557166753c95d64a",
+      "source_bytes": 2859,
+      "model": {
+        "model": "Molecule",
+        "lattice": "molecule",
+        "n_sites": 2,
+        "boundary": "O",
+        "n_electrons": 4,
+        "params": {
+          "formula": "AlH",
+          "name": "AlH",
+          "charge": 0,
+          "N_up": 2,
+          "N_dn": 2,
+          "basis": "none",
+          "variant": "Stuttgart ECP (semi-empirical for Li, Be, Na, Mg; ab initio otherwise), core-polarization term omitted, from PySCF; on Al only, H all-electron",
+          "core_electrons": 10,
+          "geometry": [
+            {
+              "el": "Al",
+              "r": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "el": "H",
+              "r": [
+                0,
+                0,
+                "3.113890708058309"
+              ]
+            }
+          ],
+          "geometry_source": "CCCBDB Release 22 experimental geometry for AlH (aluminum monohydride) (cccbdb.nist.gov/expgeom2x.asp, formula AlH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Al (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.6478)"
+        },
+        "instance_id": "Molecule/AlH-R3.11389_q0_s0_none_stu"
+      },
+      "heavy": "Al",
+      "heavy_Z": 13,
+      "core": 10,
+      "ecp": "stu",
+      "section": {
+        "core": "10",
+        "sha": "ece87f90d070b25c6ff09a2c9d5ceaf878457d3a8aa3ad8b6e054338de423a99",
+        "bytes": 218,
+        "channels": [
+          {
+            "name": "UL",
+            "powers": [
+              "2"
+            ]
+          },
+          {
+            "name": "S",
+            "powers": [
+              "2"
+            ]
+          },
+          {
+            "name": "P",
+            "powers": [
+              "2"
+            ]
+          },
+          {
+            "name": "D",
+            "powers": [
+              "2"
+            ]
+          }
+        ]
+      },
+      "lower": {
+        "instance": "Molecule/AlH-R3.11389_q0_s0_none_stu",
+        "physical_lower_exact": "-86522674462787058378717902923/59559375521174101200000000000",
+        "storage_total_lower_exact": "-86522674462787058378717902923/14889843880293525300000000000",
+        "storage_per_physical_factor": "4",
+        "proof_key": "MOLECULE-ALH-BE-DONOR-TRANSFER",
+        "absent": true
+      },
+      "source_style": "EXPLICIT_ONE_HEAVY"
+    },
+    {
+      "index": 3,
+      "id": "Molecule/ClH-R2.40973_q0_s0_none_ccecp",
+      "source_git": "e3aaa9cb0554c98fb9721025a7505df480581140",
+      "source_sha": "6aeb0fe7245a84cf28d21393ce6894b306cc44156fcef49f573d615f81df9064",
+      "source_bytes": 6689,
+      "model": {
+        "model": "Molecule",
+        "lattice": "molecule",
+        "n_sites": 2,
+        "boundary": "O",
+        "n_electrons": 8,
+        "params": {
+          "formula": "ClH",
+          "name": "HCl",
+          "charge": 0,
+          "N_up": 4,
+          "N_dn": 4,
+          "basis": "none",
+          "variant": "ccecp",
+          "variant_note": "ccECP on the second-row atoms (Na-Ar) only; first-row atoms and H all-electron",
+          "geometry": [
+            {
+              "el": "Cl",
+              "r": [
+                0,
+                0,
+                "-0.024897821992549533"
+              ]
+            },
+            {
+              "el": "H",
+              "r": [
+                0,
+                0,
+                "2.3848314023310926"
+              ]
+            }
+          ],
+          "geometry_source": "QUEST database (Loos, Jacquemin and coworkers), CC3/aug-cc-pVTZ ground-state geometry \"Hydrogen chloride,^1\\Sigma^+,CC3,aug-cc-pVTZ\", github.com/LCPQ/QUESTDB_website @ 9cdb572 static/data/structures/QUEST1/hydrogen_chloride.xyz (ångström, converted)"
+        },
+        "instance_id": "Molecule/ClH-R2.40973_q0_s0_none_ccecp"
+      },
+      "heavy": "Cl",
+      "heavy_Z": 17,
+      "core": 10,
+      "ecp": "ccecp",
+      "section": {
+        "core": "10",
+        "sha": "aeefd8472648a9ca200e25e8d08fe72ee133ab7bceffac506a84744db8dd29a5",
+        "bytes": 175,
+        "channels": [
+          {
+            "name": "UL",
+            "powers": [
+              "1",
+              "3",
+              "2"
+            ]
+          },
+          {
+            "name": "S",
+            "powers": [
+              "2",
+              "2"
+            ]
+          },
+          {
+            "name": "P",
+            "powers": [
+              "2",
+              "2"
+            ]
+          }
+        ]
+      },
+      "lower": {
+        "instance": "Molecule/ClH-R2.40973_q0_s0_none_ccecp",
+        "physical_lower_exact": "-17737698254018934054537433774654200934061501658988859/5239872266560297754645091093704104627968000000000000",
+        "storage_total_lower_exact": "-17737698254018934054537433774654200934061501658988859/654984033320037219330636386713013078496000000000000",
+        "storage_per_physical_factor": "8",
+        "proof_key": "MOLECULE-ECP-DIRECT-CONVEX",
+        "absent": true
+      },
+      "source_style": "QUEST_SECOND_ROW_MASK"
+    },
+    {
+      "index": 4,
+      "id": "Molecule/H2S-quest_q0_s0_none_ccecp",
+      "source_git": "159d18006c6f69b1077c84bb4b2162832386c85a",
+      "source_sha": "4a71f96a3af7ec801e1e173308e890ecff38d6737070200afd1504634d6d3ec3",
+      "source_bytes": 6830,
+      "model": {
+        "model": "Molecule",
+        "lattice": "molecule",
+        "n_sites": 3,
+        "boundary": "O",
+        "n_electrons": 8,
+        "params": {
+          "formula": "H2S",
+          "name": "H2S",
+          "charge": 0,
+          "N_up": 4,
+          "N_dn": 4,
+          "basis": "none",
+          "variant": "ccecp",
+          "variant_note": "ccECP on the second-row atoms (Na-Ar) only; first-row atoms and H all-electron",
+          "geometry": [
+            {
+              "el": "S",
+              "r": [
+                0,
+                0,
+                "-0.5036508649657101"
+              ]
+            },
+            {
+              "el": "H",
+              "r": [
+                0,
+                "1.8182810411037569",
+                "1.2521228736363135"
+              ]
+            },
+            {
+              "el": "H",
+              "r": [
+                0,
+                "-1.8182810411037569",
+                "1.2521228736363135"
+              ]
+            }
+          ],
+          "geometry_source": "QUEST database (Loos, Jacquemin and coworkers), CC3/aug-cc-pVTZ ground-state geometry \"Hydrogen sulfide,^1A_1,CC3,aug-cc-pVTZ\", github.com/LCPQ/QUESTDB_website @ 9cdb572 static/data/structures/QUEST1/hydrogen_sulfide.xyz (ångström, converted)"
+        },
+        "instance_id": "Molecule/H2S-quest_q0_s0_none_ccecp"
+      },
+      "heavy": "S",
+      "heavy_Z": 16,
+      "core": 10,
+      "ecp": "ccecp",
+      "section": {
+        "core": "10",
+        "sha": "1c2e8e42274847e303cdc6c2b121a6d44764b063eb82dbd0e252d898835839cc",
+        "bytes": 171,
+        "channels": [
+          {
+            "name": "UL",
+            "powers": [
+              "1",
+              "3",
+              "2"
+            ]
+          },
+          {
+            "name": "S",
+            "powers": [
+              "2",
+              "2"
+            ]
+          },
+          {
+            "name": "P",
+            "powers": [
+              "2",
+              "2"
+            ]
+          }
+        ]
+      },
+      "lower": {
+        "instance": "Molecule/H2S-quest_q0_s0_none_ccecp",
+        "physical_lower_exact": "-28600569120870208202951702838724296602872597439891009/7859808399840446631967636640556156941952000000000000",
+        "storage_total_lower_exact": "-28600569120870208202951702838724296602872597439891009/982476049980055828995954580069519617744000000000000",
+        "storage_per_physical_factor": "8",
+        "proof_key": "MOLECULE-ECP-DIRECT-CONVEX",
+        "absent": true
+      },
+      "source_style": "QUEST_SECOND_ROW_MASK"
+    },
+    {
+      "index": 5,
+      "id": "Molecule/HMg-R3.26866_q0_s1_none_bfd",
+      "source_git": "38731cf8259f05388464ee8ce4e285877cc670dc",
+      "source_sha": "e03d63f4af3c7cf1b4ff38c863368efe84b79e16ab8c5a100e1d94ac3c08ae1e",
+      "source_bytes": 2877,
+      "model": {
+        "model": "Molecule",
+        "lattice": "molecule",
+        "n_sites": 2,
+        "boundary": "O",
+        "n_electrons": 3,
+        "params": {
+          "formula": "HMg",
+          "name": "MgH",
+          "charge": 0,
+          "N_up": 2,
+          "N_dn": 1,
+          "basis": "none",
+          "variant": "BFD ECP (Burkatzki, Filippi and Dolg), from PySCF; on Mg only, H all-electron",
+          "core_electrons": 10,
+          "geometry": [
+            {
+              "el": "Mg",
+              "r": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "el": "H",
+              "r": [
+                0,
+                0,
+                "3.2686592776601873"
+              ]
+            }
+          ],
+          "geometry_source": "CCCBDB Release 22 experimental geometry for MgH (magnesium monohydride) (cccbdb.nist.gov/expgeom2x.asp, formula MgH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Mg (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.7297)"
+        },
+        "instance_id": "Molecule/HMg-R3.26866_q0_s1_none_bfd"
+      },
+      "heavy": "Mg",
+      "heavy_Z": 12,
+      "core": 10,
+      "ecp": "bfd",
+      "section": {
+        "core": "10",
+        "sha": "0c492b3b444c530f8e39658779b3e15d83f0a1a96b55a9329067943a40eb9f70",
+        "bytes": 217,
+        "channels": [
+          {
+            "name": "UL",
+            "powers": [
+              "1",
+              "2",
+              "3"
+            ]
+          },
+          {
+            "name": "S",
+            "powers": [
+              "2"
+            ]
+          },
+          {
+            "name": "P",
+            "powers": [
+              "2"
+            ]
+          }
+        ]
+      },
+      "lower": {
+        "instance": "Molecule/HMg-R3.26866_q0_s1_none_bfd",
+        "physical_lower_exact": "-3245480200969931065027486787/2627619508287092700000000000",
+        "storage_total_lower_exact": "-3245480200969931065027486787/875873169429030900000000000",
+        "storage_per_physical_factor": "3",
+        "proof_key": "MOLECULE-MGH-LI-DONOR-TRANSFER",
+        "absent": true
+      },
+      "source_style": "EXPLICIT_ONE_HEAVY"
+    },
+    {
+      "index": 6,
+      "id": "Molecule/HMg-R3.26866_q0_s1_none_ccecp",
+      "source_git": "35d27a72be33f1f481a4a18df2b27cab24c01728",
+      "source_sha": "47c2f76a2545bbb83163a6a2f18058f21aba2d408983ca7668983cbb021b017e",
+      "source_bytes": 2877,
+      "model": {
+        "model": "Molecule",
+        "lattice": "molecule",
+        "n_sites": 2,
+        "boundary": "O",
+        "n_electrons": 3,
+        "params": {
+          "formula": "HMg",
+          "name": "MgH",
+          "charge": 0,
+          "N_up": 2,
+          "N_dn": 1,
+          "basis": "none",
+          "variant": "ccECP (Annaberdiyev et al.), from PySCF; on Mg only, H all-electron",
+          "core_electrons": 10,
+          "geometry": [
+            {
+              "el": "Mg",
+              "r": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "el": "H",
+              "r": [
+                0,
+                0,
+                "3.2686592776601873"
+              ]
+            }
+          ],
+          "geometry_source": "CCCBDB Release 22 experimental geometry for MgH (magnesium monohydride) (cccbdb.nist.gov/expgeom2x.asp, formula MgH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Mg (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.7297)"
+        },
+        "instance_id": "Molecule/HMg-R3.26866_q0_s1_none_ccecp"
+      },
+      "heavy": "Mg",
+      "heavy_Z": 12,
+      "core": 10,
+      "ecp": "ccecp",
+      "section": {
+        "core": "10",
+        "sha": "8215d6368e69a58ef93743f256e54a0f856df9c1422a97b525bf41cdd106ba7f",
+        "bytes": 171,
+        "channels": [
+          {
+            "name": "UL",
+            "powers": [
+              "1",
+              "3",
+              "2"
+            ]
+          },
+          {
+            "name": "S",
+            "powers": [
+              "2",
+              "2"
+            ]
+          },
+          {
+            "name": "P",
+            "powers": [
+              "2",
+              "2"
+            ]
+          }
+        ]
+      },
+      "lower": {
+        "instance": "Molecule/HMg-R3.26866_q0_s1_none_ccecp",
+        "physical_lower_exact": "-38332583306234919661634264369/19853125173724700400000000000",
+        "storage_total_lower_exact": "-38332583306234919661634264369/6617708391241566800000000000",
+        "storage_per_physical_factor": "3",
+        "proof_key": "MOLECULE-MGH-LI-DONOR-TRANSFER",
+        "absent": true
+      },
+      "source_style": "EXPLICIT_ONE_HEAVY"
+    },
+    {
+      "index": 7,
+      "id": "Molecule/HMg-R3.26866_q0_s1_none_stu",
+      "source_git": "a50bb11de34059740a6a7db96c6a73e561cd4ef0",
+      "source_sha": "946d246227e26353f79a1c2ba5c63648afeba338de6d77f41873371366649aa8",
+      "source_bytes": 2942,
+      "model": {
+        "model": "Molecule",
+        "lattice": "molecule",
+        "n_sites": 2,
+        "boundary": "O",
+        "n_electrons": 3,
+        "params": {
+          "formula": "HMg",
+          "name": "MgH",
+          "charge": 0,
+          "N_up": 2,
+          "N_dn": 1,
+          "basis": "none",
+          "variant": "Stuttgart ECP (semi-empirical for Li, Be, Na, Mg; ab initio otherwise), core-polarization term omitted, from PySCF; on Mg only, H all-electron",
+          "core_electrons": 10,
+          "geometry": [
+            {
+              "el": "Mg",
+              "r": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "el": "H",
+              "r": [
+                0,
+                0,
+                "3.2686592776601873"
+              ]
+            }
+          ],
+          "geometry_source": "CCCBDB Release 22 experimental geometry for MgH (magnesium monohydride) (cccbdb.nist.gov/expgeom2x.asp, formula MgH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Mg (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.7297)"
+        },
+        "instance_id": "Molecule/HMg-R3.26866_q0_s1_none_stu"
+      },
+      "heavy": "Mg",
+      "heavy_Z": 12,
+      "core": 10,
+      "ecp": "stu",
+      "section": {
+        "core": "10",
+        "sha": "68c287aa09fad417f306000ba67c474e7c55e2e70361162642fd7a1ac7404c6f",
+        "bytes": 218,
+        "channels": [
+          {
+            "name": "UL",
+            "powers": [
+              "2"
+            ]
+          },
+          {
+            "name": "S",
+            "powers": [
+              "2"
+            ]
+          },
+          {
+            "name": "P",
+            "powers": [
+              "2"
+            ]
+          },
+          {
+            "name": "D",
+            "powers": [
+              "2"
+            ]
+          }
+        ]
+      },
+      "lower": {
+        "instance": "Molecule/HMg-R3.26866_q0_s1_none_stu",
+        "physical_lower_exact": "-18371972155654811877475895803/14889843880293525300000000000",
+        "storage_total_lower_exact": "-18371972155654811877475895803/4963281293431175100000000000",
+        "storage_per_physical_factor": "3",
+        "proof_key": "MOLECULE-MGH-LI-DONOR-TRANSFER",
+        "absent": true
+      },
+      "source_style": "EXPLICIT_ONE_HEAVY"
+    },
+    {
+      "index": 8,
+      "id": "Molecule/HNa-R3.56667_q0_s0_none_stu",
+      "source_git": "8df3f24eed007b1dd0446bcd06e99e66b15f3c24",
+      "source_sha": "59dd1da62ced991e8df681782b7e55e491dd8b8e3ca31979dc60c6eb081bc58f",
+      "source_bytes": 2854,
+      "model": {
+        "model": "Molecule",
+        "lattice": "molecule",
+        "n_sites": 2,
+        "boundary": "O",
+        "n_electrons": 2,
+        "params": {
+          "formula": "HNa",
+          "name": "NaH",
+          "charge": 0,
+          "N_up": 1,
+          "N_dn": 1,
+          "basis": "none",
+          "variant": "Stuttgart ECP (semi-empirical for Li, Be, Na, Mg; ab initio otherwise), core-polarization term omitted, from PySCF; on Na only, H all-electron",
+          "core_electrons": 10,
+          "geometry": [
+            {
+              "el": "Na",
+              "r": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "el": "H",
+              "r": [
+                0,
+                0,
+                "3.566669087504098"
+              ]
+            }
+          ],
+          "geometry_source": "CCCBDB Release 22 experimental geometry for NaH (sodium hydride) (cccbdb.nist.gov/expgeom2x.asp, formula NaH; the paper cites the CCCBDB experimental dataset, ref. 40), Cartesian coordinates in ångström: Na (0.0000, 0.0000, 0.0000); H (0.0000, 0.0000, 1.8874)"
+        },
+        "instance_id": "Molecule/HNa-R3.56667_q0_s0_none_stu"
+      },
+      "heavy": "Na",
+      "heavy_Z": 11,
+      "core": 10,
+      "ecp": "stu",
+      "section": {
+        "core": "10",
+        "sha": "10d0ccef16c8ae4f46d1a3b96b5eb2b1df1c6f6d084758418131971a8956504e",
+        "bytes": 218,
+        "channels": [
+          {
+            "name": "UL",
+            "powers": [
+              "2"
+            ]
+          },
+          {
+            "name": "S",
+            "powers": [
+              "2"
+            ]
+          },
+          {
+            "name": "P",
+            "powers": [
+              "2"
+            ]
+          },
+          {
+            "name": "D",
+            "powers": [
+              "2"
+            ]
+          }
+        ]
+      },
+      "lower": {
+        "instance": "Molecule/HNa-R3.56667_q0_s0_none_stu",
+        "physical_lower_exact": "-4499712635344557380181983628979185650099069/4963281293431175100000000000000000000000000",
+        "storage_total_lower_exact": "-4499712635344557380181983628979185650099069/2481640646715587550000000000000000000000000",
+        "storage_per_physical_factor": "2",
+        "proof_key": "MOLECULE-ECP-CORRELATED-H-AUX",
+        "absent": true
+      },
+      "source_style": "EXPLICIT_ONE_HEAVY"
+    }
+  ]
+}

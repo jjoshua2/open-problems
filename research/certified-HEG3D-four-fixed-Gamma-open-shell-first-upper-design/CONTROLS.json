@@ -1,0 +1,377 @@
+{
+  "controls": [
+    {
+      "expected": "SOURCE_TWIN",
+      "index": 1,
+      "name": "SOURCE_TWIN",
+      "predicate": "alter one raw synthetic twin byte, original expected metadata"
+    },
+    {
+      "expected": "SOURCE_DIGEST",
+      "index": 2,
+      "name": "SOURCE_DIGEST",
+      "predicate": "edit both equal twins with expected old SHA/Git preserved"
+    },
+    {
+      "expected": "SOURCE_BYTES",
+      "index": 3,
+      "name": "SOURCE_BYTES",
+      "predicate": "same untouched twins, change expected byte count by one"
+    },
+    {
+      "expected": "SOURCE_MODEL",
+      "index": 4,
+      "name": "SOURCE_MODEL",
+      "predicate": "fresh rehashed synthetic raw model mutation HEG3D -> Atom"
+    },
+    {
+      "expected": "SOURCE_GEOMETRY",
+      "index": 5,
+      "name": "SOURCE_GEOMETRY",
+      "predicate": "fresh rehashed synthetic lattice sc->fcc or fcc->sc, same fixed expected lattice"
+    },
+    {
+      "expected": "SOURCE_BOUNDARY",
+      "index": 6,
+      "name": "SOURCE_BOUNDARY",
+      "predicate": "fresh rehashed P->O"
+    },
+    {
+      "expected": "SOURCE_TWIST",
+      "index": 7,
+      "name": "SOURCE_TWIST",
+      "predicate": "fresh rehashed Gamma->explicit nonzero twist"
+    },
+    {
+      "expected": "SOURCE_SPECIES",
+      "index": 8,
+      "name": "SOURCE_SPECIES",
+      "predicate": "fresh rehashed N_up120->119"
+    },
+    {
+      "expected": "SOURCE_DENSITY",
+      "index": 9,
+      "name": "SOURCE_DENSITY",
+      "predicate": "fresh rehashed synthetic rational rs changed to fixed different positive ratio"
+    },
+    {
+      "expected": "SOURCE_KEYS",
+      "index": 10,
+      "name": "SOURCE_KEYS",
+      "predicate": "fresh rehashed unknown top-level key"
+    },
+    {
+      "expected": "SOURCE_SCOPE",
+      "index": 11,
+      "name": "SOURCE_SYNTHETIC_ESCAPE",
+      "predicate": "synthetic raw accepted generic but real target scope rejects before arithmetic"
+    },
+    {
+      "expected": "SOURCE_DENSITY",
+      "index": 12,
+      "name": "SOURCE_REAL_RS_TYPE",
+      "predicate": "synthetic-only rational string on independent isolated real-mode metadata validator rejects, no actual target bytes"
+    },
+    {
+      "expected": "ACCEPT",
+      "index": 13,
+      "name": "SC_BASIS",
+      "predicate": "actual integer A0=B0=I and volume1, full inverse-transpose identity"
+    },
+    {
+      "expected": "ACCEPT",
+      "index": 14,
+      "name": "FCC_BASIS",
+      "predicate": "actual exact A0 half offdiag B0 diag−1/offdiag1 det1/4 inverse transpose identity"
+    },
+    {
+      "expected": "GEOMETRY",
+      "index": 15,
+      "name": "WRONG_PRIMITIVE_VOLUME",
+      "predicate": "FCC primitive determinant changed to conventional volume1 in shared basis certificate"
+    },
+    {
+      "expected": "REAL_LATTICE",
+      "index": 16,
+      "name": "SC_REAL_PARITY",
+      "predicate": "real doubled u=(1,0,0) rejected SC and (2,0,0) accepted"
+    },
+    {
+      "expected": "REAL_LATTICE",
+      "index": 17,
+      "name": "FCC_REAL_PARITY",
+      "predicate": "real doubled u=(1,0,0) odd sum rejected, (1,1,0) accepted"
+    },
+    {
+      "expected": "RECIPROCAL_LATTICE",
+      "index": 18,
+      "name": "FCC_RECIPROCAL_PARITY",
+      "predicate": "p=(1,0,1) mixed parity rejects, p=(1,1,1) and (2,0,0) accepted"
+    },
+    {
+      "expected": "RECIPROCAL_LATTICE",
+      "index": 19,
+      "name": "BASIS_BIJECTION",
+      "predicate": "exact inverse roundtrip for unrelated fixed signed primitive labels, corrupted returned coordinate rejected"
+    },
+    {
+      "expected": "REAL_LATTICE",
+      "index": 20,
+      "name": "REAL_BIJECTION",
+      "predicate": "exact inverse doubled coordinate roundtrip for unrelated signed integer labels, wrong returned coordinate rejected"
+    },
+    {
+      "expected": "GRID_CENSUS",
+      "index": 21,
+      "name": "GRID_DUPLICATE",
+      "predicate": "complete unrelated cutoff2 literal unlabeled lattice grid plus one duplicate through validator"
+    },
+    {
+      "expected": "GRID_CENSUS",
+      "index": 22,
+      "name": "GRID_MISSING",
+      "predicate": "same full unrelated cutoff2 with one nonzero vector removed"
+    },
+    {
+      "expected": "OCCUPATION",
+      "index": 23,
+      "name": "OCCUPATION_TIE",
+      "predicate": "SC unrelated n=2 same lex norm tie expected origin then (-1,0,0), wrong equal norm alternative rejects fixed occupation validator"
+    },
+    {
+      "expected": "OCCUPATION",
+      "index": 24,
+      "name": "OCCUPATION_DUPLICATE",
+      "predicate": "same actual unrelated repeated origin in species fill"
+    },
+    {
+      "expected": "OCCUPATION",
+      "index": 25,
+      "name": "OCCUPATION_PARITY",
+      "predicate": "FCC unrelated valid minimal shell with injected mixed-parity vector"
+    },
+    {
+      "expected": "PAIR_CENSUS",
+      "index": 26,
+      "name": "PAIR_CENSUS",
+      "predicate": "SC unrelated full n=3 per occupied species, expected unordered total3 each; delete and separately duplicate one histogram count"
+    },
+    {
+      "expected": "PAIR_CENSUS",
+      "index": 27,
+      "name": "PAIR_ZERO",
+      "predicate": "introduce self transfer p−p=0 in actual histogram validator"
+    },
+    {
+      "expected": "PAIR_CENSUS",
+      "index": 28,
+      "name": "ORDERED_PAIR_PARITY",
+      "predicate": "mutate actual ordered histogram coefficient to odd before /2"
+    },
+    {
+      "expected": "PAIR_SPIN",
+      "index": 29,
+      "name": "PAIR_SPIN",
+      "predicate": "isolated literal two opposite-spin orbitals no exchange; mutant cross-species pair through same validator"
+    },
+    {
+      "expected": "EXCHANGE",
+      "index": 30,
+      "name": "EXCHANGE_SIGN",
+      "predicate": "actual exact positive H and negative exchange expected; flip signed term to positive"
+    },
+    {
+      "expected": "EXCHANGE",
+      "index": 31,
+      "name": "EXCHANGE_FACTOR",
+      "predicate": "double unordered contribution, exact independent analytic N=2 same-spin pair comparator rejects"
+    },
+    {
+      "expected": "KINETIC",
+      "index": 32,
+      "name": "KINETIC_SUM",
+      "predicate": "analytic two mode origin and (-1,0,0) integer M=1, mutate omitted nonzero norm"
+    },
+    {
+      "expected": "DIRECT_ZERO",
+      "index": 33,
+      "name": "DIRECT_ZERO",
+      "predicate": "explicit Fourier uniform density only q0 and neutral removed; mutate nonzero direct term via same component validator"
+    },
+    {
+      "expected": "EWALD_COMPONENT",
+      "index": 34,
+      "name": "SELF_MADELUNG",
+      "predicate": "omit Nξ/2 scalar self from actual component validator"
+    },
+    {
+      "expected": "EWALD_COMPONENT",
+      "index": 35,
+      "name": "BACKGROUND",
+      "predicate": "change actual -1/v0 to zero"
+    },
+    {
+      "expected": "EWALD_COMPONENT",
+      "index": 36,
+      "name": "SELF_POINT",
+      "predicate": "change actual -2 point self term to zero"
+    },
+    {
+      "expected": "EWALD_GRID",
+      "index": 37,
+      "name": "ZERO_MODE",
+      "predicate": "inject reciprocal q=0 or real R=0 to fixed nonzero grid, each rejects"
+    },
+    {
+      "expected": "EWALD_TAIL",
+      "index": 38,
+      "name": "REAL_TAIL",
+      "predicate": "analytic exact bound fixed positive B=108*2^-169/(1−2^-27), zero or smaller inflated unsupported tail via shared validator"
+    },
+    {
+      "expected": "EWALD_TAIL",
+      "index": 39,
+      "name": "RECIPROCAL_TAIL",
+      "predicate": "same independent reciprocal tail, mutate omission"
+    },
+    {
+      "expected": "EWALD_TAIL",
+      "index": 40,
+      "name": "TAIL_CUTOFF",
+      "predicate": "pretend actual fixed12 cutoff11 with unchanged 13 tail start, shared validator rejects"
+    },
+    {
+      "expected": "ACCEPT",
+      "index": 41,
+      "name": "PI_BRACKET",
+      "predicate": "directed Machin pi enclosure contained in independent rational [3.14159265358979323846264338327950288,3.14159265358979323846264338327950289]"
+    },
+    {
+      "expected": "SQRT_DOMAIN",
+      "index": 42,
+      "name": "SQRT",
+      "predicate": "zero exact, root2 adjacent square strict bracket, negative domain reject"
+    },
+    {
+      "expected": "CBRT_DOMAIN",
+      "index": 43,
+      "name": "CUBE_ROOT",
+      "predicate": "root8 exact2, root2 adjacent cube bracket, negative domain reject"
+    },
+    {
+      "expected": "ACCEPT",
+      "index": 44,
+      "name": "EXP_ZERO",
+      "predicate": "actual exp(-0)=1 exactly"
+    },
+    {
+      "expected": "ACCEPT",
+      "index": 45,
+      "name": "EXP_SMALL",
+      "predicate": "exp(-1/7) interval strictly between 1−1/7 and 1−1/7+1/98"
+    },
+    {
+      "expected": "ACCEPT",
+      "index": 46,
+      "name": "EXP_LARGE",
+      "predicate": "actual outward exp(-40), exp(-41), 0≤each≤2^-57 and monotone; exact geometric tail and e^40>2^57 proof"
+    },
+    {
+      "expected": "ACCEPT",
+      "index": 47,
+      "name": "EXP_CROSSOVER",
+      "predicate": "interval [40−1/16,40+1/16] encloses endpoint singleton outputs and monotonic; clipping large side independent"
+    },
+    {
+      "expected": "ACCEPT",
+      "index": 48,
+      "name": "ERF_ZERO",
+      "predicate": "actual erf(0)=0 (equivalently erfc(0)=1), F0(0)=1"
+    },
+    {
+      "expected": "ACCEPT",
+      "index": 49,
+      "name": "ERF_SMALL",
+      "predicate": "F0(1/7) exact analytic alternating two-term bounds; actual erfc term consistent with erf expression"
+    },
+    {
+      "expected": "ACCEPT",
+      "index": 50,
+      "name": "ERFC_LARGE",
+      "predicate": "erfc sqrt(40), sqrt(41) nonnegative <=2^-57, no omitted negative term"
+    },
+    {
+      "expected": "ACCEPT",
+      "index": 51,
+      "name": "ERFC_CROSSOVER",
+      "predicate": "nonpoint t hull [40−1/16,40+1/16] contains each endpoint and monotone; valid clipping"
+    },
+    {
+      "expected": "ACCEPT",
+      "index": 52,
+      "name": "SC_CALIBRATION",
+      "predicate": "full old SC54 HF contracted integer stream authenticated and independently reconstructed exact geometry/old trial coefficient terms; historical certified bracket overlap"
+    },
+    {
+      "expected": "ACCEPT",
+      "index": 53,
+      "name": "FCC_CALIBRATION",
+      "predicate": "full old FCC54 author/peer signed shells norm kinetic exact matched; independently evaluate scalar historical trial and overlap certified bracket, no old calculation imported"
+    },
+    {
+      "expected": "ACCEPT",
+      "index": 54,
+      "name": "DILATION",
+      "predicate": "each full unrelated independent direct same-state kinetic/neutral Coulomb interval vs independently r1-scaled overlap, fixed density no optimizing"
+    },
+    {
+      "expected": "STORAGE_FACTOR",
+      "index": 55,
+      "name": "NORMALIZATION",
+      "predicate": "actual synthetic positive and negative exact outward total ceil1e-10 and factor N; wrong factor or total/physical mismatch each rejects"
+    },
+    {
+      "expected": "LOWER_SANITY",
+      "index": 56,
+      "name": "LOWER_SANITY",
+      "predicate": "synthetic lower above total upper, same validator rejects"
+    },
+    {
+      "expected": "COHORT_CENSUS",
+      "index": 57,
+      "name": "COHORT_SIGN",
+      "predicate": "synthetic mixed sign four valid records accepted; omitted or invalid row rejected, no minimum negative count"
+    },
+    {
+      "expected": "WRITER_PROXY",
+      "index": 58,
+      "name": "WRITER_PROXY",
+      "predicate": "exact fixed marked131072B raw writer proxy, altered first marker byte rejects"
+    },
+    {
+      "expected": "PHASE_CLOCK",
+      "index": 59,
+      "name": "CLOCKS",
+      "predicate": "valid isolated synthetic cap90/180/900, separate elapsed wall and mono, wrong original hard and expired phase each rejects"
+    },
+    {
+      "expected": "RESOURCE_CAP",
+      "index": 60,
+      "name": "RESOURCES",
+      "predicate": "actual validator synthetic valid AS/RSS/FSIZE/scratch/evid/free64 then individual wrong caps, reserve and bytes equal strict cap each reject"
+    },
+    {
+      "expected": "AUTH_SCOPE",
+      "index": 61,
+      "name": "AUTHORITY",
+      "predicate": "isolated typed valid authority then wrong claim/phase/prelock and missing key individually reject"
+    },
+    {
+      "expected": "MANIFEST_CLOSURE",
+      "index": 62,
+      "name": "ROLE_CLOSURE",
+      "predicate": "canonical synthetic manifest exact roles, omitted and extra role/duplicate key independently reject"
+    }
+  ],
+  "status": "SOURCE-ONLY"
+}

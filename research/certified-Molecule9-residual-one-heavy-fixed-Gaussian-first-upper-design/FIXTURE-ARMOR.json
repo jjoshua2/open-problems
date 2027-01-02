@@ -1,0 +1,269 @@
+{
+  "format": "gzip-base64 exact metadata bytes; seven unique raw objects, each pin_role exact same decoded bytes; three full scientific fixture twins plus one open-spin metadata/control-only twin",
+  "scope": "Molecule9-SYNTHETIC-ONLY",
+  "geometry_tokens": [
+    [
+      "0.015432109876543210987654321098765432109",
+      "-0.234567890123456789012345678901234567891",
+      "0.345678901234567890123456789012345678901"
+    ],
+    [
+      "1.015432109876543210987654321098765432117",
+      "-0.234567890123456789012345678901234567877",
+      "0.345678901234567890123456789012345678919"
+    ],
+    [
+      "0.015432109876543210987654321098765432093",
+      "1.765432109876543210987654321098765432133",
+      "0.345678901234567890123456789012345678907"
+    ],
+    [
+      "0.015432109876543210987654321098765432101",
+      "-0.234567890123456789012345678901234567903",
+      "3.345678901234567890123456789012345678933"
+    ],
+    [
+      "-0.984567890123456789012345678901234567863",
+      "-2.234567890123456789012345678901234567949",
+      "-1.654321098765432109876543210987654321087"
+    ]
+  ],
+  "files": {
+    "BFD-X-main.json": {
+      "bytes": 9372,
+      "sha256": "a80012ec673c9b90a3ad2fb5cd1474d2fbfc2b11bf91ae5db0d85db31d5e9f83",
+      "git": "3d791c5668e1da376d69125374d1a6ddc6bbc6ef",
+      "gzip_b64": "H4sIAAAAAAACA+2UXYviMBSG7/dXlFztQuomVq11r5y2jkKnFXVBWUQyNuOEaRPpxy6u+N/3KA47IEjZu4XzXJQ3JyfJ20NOjuTZ1DoVxYEMSEIoUbqshN7KjUoh8mQyua0z+fV7PAuj4SIM7OW4Yz+MAkjNRFWprYS0/JoGwdykMvuwEkJ6I0FXhdElGfTP41JVEnSXkr0oRA7ySOJNqsmgQ0HU+4t4FqWCKaKNPm+zfRXFDk5jIE0hP27apuTFFHmdCUgHg5C9kyaX1fm3fhzJxdESogUMWYvxbsdpc+b13d4dRW3Wajudbs/te4zfU5yyVqNExtcnevUzvvrhzfxwt7Ef123qh3u3fprVh3kO5a279XtXjtO4PO6/2uGMNy2PxxzqNPPjOLd+4BSv32Bxz6F2u5mhDlw13mpSStaHCq3/3u5Naeri0oLzVbwYh4uJbydxtLJHkyX0apTEj3YQ+pOnYWQHk/k0GvoQHq+CWfIYxrafxItZEp17VOS3u0D8pyiU0BVMQc9boT+1Pj/UxZuofr8pao1UpvZ7ZQmdWoHJdl+o9VKY3Joe5v7om2W0tYRPdqDW2BJZZr+3LDlBLc2v8tKc5UFXrxJeks1epKnSu3OvIgiCIAiCIAiCIAiCIAiCIAiCIAiCIAjy30NO69OnPydRZyScJAAA",
+      "pin_role": "BFD-X-pin.json"
+    },
+    "BFD-X-main.dat": {
+      "bytes": 71070,
+      "sha256": "19f3f09fd689598eb04cfea5e5bdf932fa21e288a653595c79af9894c6737015",
+      "git": "d5a2fe81b7c4b08394f6b684438121426f57ce36",
+      "gzip_b64": "H4sIAAAAAAACA+3JIQ7CQBRFUT+reAm6YmaALoDgm2DqSV2DY//8LeDPET8371+yAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf2vPx9b2fI7zeGdUfc/WMyp7Zt2Ra5bZZm5Z6/uq4Z7eK7fKNUuf7Qcc/XPgnhUBAA==",
+      "pin_role": "BFD-X-pin.dat"
+    },
+    "CCECP-X-main.json": {
+      "bytes": 9380,
+      "sha256": "25f75987fec9ecfb1a1a8f53b3350e764eb39f82f7e0ea14ccea04755d349d16",
+      "git": "122a3cdf678eead395c69c4c78dc115b0f4be386",
+      "gzip_b64": "H4sIAAAAAAACA+2UUYviMBDH3+9TlDzdQeMlVq31nqT2VqHbLq4HyiEl22bdQptIGm8R8bvfKC67IEjZt4X5PU3+M0n+HTI9kCe9U4UwezIiKXFJqRorVC6zsgDlXlcy31Xy559kHsXjRTShy2mPhmEUPkBxJawtcwmF9aUQxFoXsvqwFySVSYit0aoho+Fp3ZRWQtx3yVYYUUN4IElWKDLquRDstufgSTQlpIjS6nRM/iLMBm5jLnnWpt5VAnLgB1IbqWtpT1/x90DO1y9BNbBkHcb7Pa/LWTD0Bzcil7JO1+v1B/4wYPxWxF3WaVXI+ProXvxML354Oz/cb+3H99v64cG1n3b9YYHn8s7N/r1Fnte6Pf5n7XDG27YnYJ7rtfPjedd+4JZg2GLzwHNpt52hHjw13mnTSjaEDq3fX3fW6J05z9vjKllMo8UspGkSr+jv2RJGM06TOzqJwtn9OKaT2eNDPA5Bnq4m8/QuSmiYJot5Gp8GUtTXp4D+T5hSKAupPJf59l3JlLbyLMPkO1o59kU6jcy1KqjRr46wum6c74mgY/MD8tX+l/NcmsZ+yApVOFNHVBV9+xuQIzRZvzbnqW32Cg6F/0m2FUVRqs1piBEEQRAEQRAEQRAEQRAEQRAEQRAEQRAE+fKQ4/r47T9nxMdapCQAAA==",
+      "pin_role": "CCECP-X-pin.json"
+    },
+    "CCECP-X-main.dat": {
+      "bytes": 71083,
+      "sha256": "b3f1735a0965b7d15873b836ddea742bd1aee02fbf66c258e1c271dcb4ee8393",
+      "git": "bd6a4efa75f71237897576a5602b1d37e4e767eb",
+      "gzip_b64": "H4sIAAAAAAACA+3KIQ7CQBAFUL+n+Am6YrctBU3wTTD1pK7BcX+2R8C/Z2bmz79kAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/laej7Vs+ezH/k7r2/coNS1TaRkzzH1MGcuYOUv/vvp9Ta09WDKc/bUntwz17Nwzlx/+gG4zqxUBAA==",
+      "pin_role": "CCECP-X-pin.dat"
+    },
+    "STU-X-main.json": {
+      "bytes": 9437,
+      "sha256": "9c9148439226b516d558b11fdb0ff96e50fbc79ff8921db82c4164cb74b26920",
+      "git": "ef54fb419d3a4f6f01b896e7260bc3ea85293e99",
+      "gzip_b64": "H4sIAAAAAAACA+2U34viMBDH3++vCHm6g9RrreuvffJqdxVqK+qCcohEm3UDbSJpeosn/u83FZdbEKTc28F8Hsq3k8n022mmJ7rVpUq5OdI+TSijUhWWq53YyBQiE52JXZmJ7y/xLIwGi3DoLEctZ754gdSMWyt3AtLyaxoEc52K7NNOCKmNAG2NVgXtd6v7QloB+oHRAzc8B3mi8SZVtN9iIMrDRWx5IWGJKq2qMrs3bvbwNBekNuJz0Sajr9rkZcYhHQxC9l7oXNjqtX6e6MXREqIGbt2G6z20/Kbn9rqd9h3FHLfR9FsP7U6353r3lMfcRq1E11uf2dXP6OrHq+fH69T20+nU9eP1bv3U64/b85nXuNu/D+X7tdvT+Vc7nuvVbU/P9Zlfz4/v3/qBp/S6NTa3feY06xlqwVHzGnVa6XahQ+u/p3tT6NJcRnC+ihejcDEOnCSOVs7TeAmzGiXxszMMg/FkEDnD8XwaDQIIj1bDWfIcxk6QxItZElUzyvPbKhD/xY3kylZLtrR2z40lYTAlXwuRS0fkB2nkjmcExo9EkpEfgpGYMzLZPxK+JVJJKzXR9k2Yd1mIb4xUs+scdAaFf3NYVMQKkxOdS2tFysir0TmZHufB0yOBxSVcsiMjI8KzzPmYeXqGj6Hfi8t0F0cF9eFXtDnwNJVqXw07giAIgiAIgiAIgiAIgiAIgiAIgiAIgiD/PfS8Pn/5A0Rz+pHdJAAA",
+      "pin_role": "STU-X-pin.json"
+    },
+    "STU-X-main.dat": {
+      "bytes": 71123,
+      "sha256": "4dea7d43f15e24c8c36848b26d68c40c8f62c15791d31b2e6ca2b511bf1a564b",
+      "git": "7e8faaf3cc90a14f4489940d2a222abf874f05a4",
+      "gzip_b64": "H4sIAAAAAAACA+3IsUoDYRCF0X6eYkjqSHbXaB2zCwYkLP7NtlFSCEGL4Ps7PkL6c2CGj/uyb8eWq/NPfpxvX7dVtvl1ej8e9m+xZIvsHrb/F9NpjHUuAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADA3WI6zLHk9+V6+cy+6vcafXa5rWxVfQ71h9zsapgrH/O5/i43XVfLWP1UPcR0GuMPPMZ8RtMVAQA=",
+      "pin_role": "STU-X-pin.dat"
+    },
+    "OPEN-SPIN-X-main.json": {
+      "bytes": 8710,
+      "sha256": "71b6a62ff5aabecb06f585aef49fbdce95c1c7ac010049b29e3335593b341b3f",
+      "git": "2255cc22396ef9fecb7d0c07e1e7e46841504416",
+      "gzip_b64": "H4sIAAAAAAACA+3RYWuCQBgH8Pf7FHKvNvCcFdFor8QMg9IoB8YIufQqQe/iPBsSffc9StuC7QsMnt8LeXzu7+k9XshO1iJjqiFjEhKT5KLSTKQ8yTPoLGTB07rgz2/Byps7kTehsU/DpRfQ9XIWQL5gWucph2x5y0KzlBkv7h6Hlkg41FpJUZHxoL2vcs2h7pvkxBQrobyQIMkEGfdMKOpTt7ZjVQ5LREjRbpMemTrA22wopeL3m0J4L1VZFwzisQ/hA5cl1+3R3i+k+6AYugpubcu2Ry+9/tCktgVX2xqMhtureYv5t1jv79j2Z+ukkrXqjr/eBJHvRTOXhsF8Q6ezGIb1PSm68CJn4kQOdcMgWoXzdiSs/P0g9M9M5UxoWEpTz10aj44QbMdVljf8bHBtsMJ6Mo29kqWxbNbu9NWQwojhUjSm4cNyQb/mQq5wEvlRdSOoGqGPHH5XcmJZlotDOxGEEEIIIYQQQgghhBBCCCGEEEII/Xvkur0+fALeEmVXBiIAAA==",
+      "pin_role": "OPEN-SPIN-X-pin.json"
+    }
+  },
+  "roster": [
+    {
+      "id": "Molecule/UNRELATED-XH4-BFD",
+      "label": "BFD-X",
+      "variant": "bfd",
+      "heavy": "X",
+      "fictional_Z": 6,
+      "core": 2,
+      "heavy_valence": 4,
+      "H_count": 4,
+      "N": 8,
+      "N_up": 4,
+      "N_dn": 4,
+      "section_bytes": 62,
+      "section_sha": "2c8de9e0a75e98c3277645c24d8fb0f76c55104b7bdc2cbcf4c454656dca8737",
+      "ordered_channels": [
+        {
+          "name": "UL",
+          "powers": [
+            "1",
+            "1",
+            "2",
+            "3"
+          ]
+        },
+        {
+          "name": "S",
+          "powers": [
+            "2"
+          ]
+        },
+        {
+          "name": "P",
+          "powers": [
+            "2"
+          ]
+        }
+      ],
+      "source_sha": "a80012ec673c9b90a3ad2fb5cd1474d2fbfc2b11bf91ae5db0d85db31d5e9f83",
+      "source_git": "3d791c5668e1da376d69125374d1a6ddc6bbc6ef",
+      "source_bytes": 9372,
+      "coefficient_sha": "19f3f09fd689598eb04cfea5e5bdf932fa21e288a653595c79af9894c6737015",
+      "coefficient_git": "d5a2fe81b7c4b08394f6b684438121426f57ce36",
+      "coefficient_bytes": 71070,
+      "active_lower": "-1000",
+      "raw_lower": "-8000",
+      "factor": 8,
+      "source_style": "EXPLICIT_ONE_HEAVY"
+    },
+    {
+      "id": "Molecule/UNRELATED-XH4-CCECP",
+      "label": "CCECP-X",
+      "variant": "ccecp",
+      "heavy": "X",
+      "fictional_Z": 6,
+      "core": 2,
+      "heavy_valence": 4,
+      "H_count": 4,
+      "N": 8,
+      "N_up": 4,
+      "N_dn": 4,
+      "section_bytes": 75,
+      "section_sha": "c1edfab50433d35003b2d283ae4b0a2a7c527cae38702da72eb505ba8e3214f6",
+      "ordered_channels": [
+        {
+          "name": "UL",
+          "powers": [
+            "1",
+            "2",
+            "2",
+            "3"
+          ]
+        },
+        {
+          "name": "S",
+          "powers": [
+            "2",
+            "3"
+          ]
+        },
+        {
+          "name": "P",
+          "powers": [
+            "2",
+            "3"
+          ]
+        }
+      ],
+      "source_sha": "25f75987fec9ecfb1a1a8f53b3350e764eb39f82f7e0ea14ccea04755d349d16",
+      "source_git": "122a3cdf678eead395c69c4c78dc115b0f4be386",
+      "source_bytes": 9380,
+      "coefficient_sha": "b3f1735a0965b7d15873b836ddea742bd1aee02fbf66c258e1c271dcb4ee8393",
+      "coefficient_git": "bd6a4efa75f71237897576a5602b1d37e4e767eb",
+      "coefficient_bytes": 71083,
+      "active_lower": "-1000",
+      "raw_lower": "-8000",
+      "factor": 8,
+      "source_style": "QUEST_SECOND_ROW_ONLY",
+      "fictional_class": "SECOND_ROW_SURROGATE"
+    },
+    {
+      "id": "Molecule/UNRELATED-XH4-STU",
+      "label": "STU-X",
+      "variant": "stu",
+      "heavy": "X",
+      "fictional_Z": 6,
+      "core": 2,
+      "heavy_valence": 4,
+      "H_count": 4,
+      "N": 8,
+      "N_up": 4,
+      "N_dn": 4,
+      "section_bytes": 67,
+      "section_sha": "b49fb36fd3ff4b526ef869cbe725a509825e64f4f5195ba3caf30a6a1d503fbb",
+      "ordered_channels": [
+        {
+          "name": "UL",
+          "powers": [
+            "2"
+          ]
+        },
+        {
+          "name": "S",
+          "powers": [
+            "2",
+            "2"
+          ]
+        },
+        {
+          "name": "P",
+          "powers": [
+            "2",
+            "2"
+          ]
+        },
+        {
+          "name": "D",
+          "powers": [
+            "2"
+          ]
+        }
+      ],
+      "source_sha": "9c9148439226b516d558b11fdb0ff96e50fbc79ff8921db82c4164cb74b26920",
+      "source_git": "ef54fb419d3a4f6f01b896e7260bc3ea85293e99",
+      "source_bytes": 9437,
+      "coefficient_sha": "4dea7d43f15e24c8c36848b26d68c40c8f62c15791d31b2e6ca2b511bf1a564b",
+      "coefficient_git": "7e8faaf3cc90a14f4489940d2a222abf874f05a4",
+      "coefficient_bytes": 71123,
+      "active_lower": "-1000",
+      "raw_lower": "-8000",
+      "factor": 8,
+      "source_style": "EXPLICIT_ONE_HEAVY"
+    }
+  ],
+  "open_spin_control": {
+    "id": "Molecule/UNRELATED-XH-OPEN-SPIN",
+    "label": "OPEN-SPIN-X",
+    "source_style": "EXPLICIT_ONE_HEAVY",
+    "scope": "SYNTHETIC-METADATA-OCCUPATION-PAIR-CONTROL-ONLY",
+    "variant": "ccecp",
+    "heavy": "X",
+    "fictional_Z": 4,
+    "core": 2,
+    "heavy_valence": 2,
+    "H_count": 1,
+    "N": 3,
+    "N_up": 2,
+    "N_dn": 1,
+    "geometry_tokens": [
+      [
+        "0.0078125",
+        "-0.25",
+        "0.375"
+      ],
+      [
+        "1.0078125",
+        "-0.25",
+        "0.375"
+      ]
+    ],
+    "source_bytes": 8710,
+    "source_sha": "71b6a62ff5aabecb06f585aef49fbdce95c1c7ac010049b29e3335593b341b3f",
+    "source_git": "2255cc22396ef9fecb7d0c07e1e7e46841504416",
+    "active_lower": "-1000",
+    "raw_lower": "-3000",
+    "factor": 3
+  }
+}

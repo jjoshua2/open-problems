@@ -1,0 +1,78 @@
+[
+  {
+    "N": 128,
+    "boundary": "P",
+    "bytes": 21341,
+    "git": "aa3b8da26c83b3be7c2b01493bb1ce6023bbf955",
+    "id": "HEG3D/sc_128_P_64_64_110",
+    "lattice": "sc",
+    "lower": "-762897/100000000",
+    "lower_key": "HEG3D-ZPF-STRICT-TRANSFER141",
+    "params": {
+      "N_dn": 64,
+      "N_up": 64,
+      "rs": 110,
+      "twist": "Gamma"
+    },
+    "plan": "new_fixed_trial",
+    "raw_lower": "-762897/781250",
+    "sha": "611c795d228f96a310dcd206e3e9e30afea6b9526227a2dd451f3ed6bc97581e"
+  },
+  {
+    "N": 128,
+    "boundary": "P",
+    "bytes": 30776,
+    "git": "383bd979285ca46b5154e7ff4e4aef1c4d01ceda",
+    "id": "HEG3D/sc_128_P_64_64_200",
+    "lattice": "sc",
+    "lower": "-426321/100000000",
+    "lower_key": "HEG3D-ZPF-STRICT-TRANSFER141",
+    "params": {
+      "N_dn": 64,
+      "N_up": 64,
+      "rs": 200,
+      "twist": "Gamma"
+    },
+    "plan": "new_fixed_trial",
+    "raw_lower": "-426321/781250",
+    "sha": "125c0836bc7ed80d9ab028bff9d9e6257d0a13ef222a59c161434c36225d01f0"
+  },
+  {
+    "N": 178,
+    "boundary": "P",
+    "bytes": 3994,
+    "git": "34cb8b358b1dd8b063de6ca83c1f430046cd250e",
+    "id": "HEG3D/fcc_178_P_89_89_2",
+    "lattice": "fcc",
+    "lower": "-33127/500000",
+    "lower_key": "HEG3D-COMPACT-NONCUBIC-MORE",
+    "params": {
+      "N_dn": 89,
+      "N_up": 89,
+      "rs": 2,
+      "twist": "Gamma"
+    },
+    "plan": "new_fixed_trial",
+    "raw_lower": "-2948303/250000",
+    "sha": "f0572fd7172f2aeeeb16af545d8566387c9d05884e44941f4d4b64e25b5e7544"
+  },
+  {
+    "N": 226,
+    "boundary": "P",
+    "bytes": 3998,
+    "git": "a6aa74717c765c4e95be447b3303d0f04fd50457",
+    "id": "HEG3D/fcc_226_P_113_113_2",
+    "lattice": "fcc",
+    "lower": "-17561/250000",
+    "lower_key": "HEG3D-COMPACT-NONCUBIC-MORE",
+    "params": {
+      "N_dn": 113,
+      "N_up": 113,
+      "rs": 2,
+      "twist": "Gamma"
+    },
+    "plan": "new_fixed_trial",
+    "raw_lower": "-1984393/125000",
+    "sha": "d0b2d730b01b8d510064231bb4c15b62c2a9c9664bd72cd5b378ff244e2219cb"
+  }
+]
