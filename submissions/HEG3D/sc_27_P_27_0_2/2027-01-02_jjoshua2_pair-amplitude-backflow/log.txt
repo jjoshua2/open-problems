@@ -1,0 +1,201 @@
+# Measurement log
+
+## op_verify.py logpsi-check, unmodified QMBL v1.14.3 (83528b6f), JAX state
+$ op_verify.py logpsi-check --instance-file instance.json --state jax:state.py:build --params params.npz --configs configs.npz --chunk-size 16
+{
+ "n": 64,
+ "max_abs_dlog_abs": 1.3926637620897964e-12,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "jax",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+
+## Research verifier 2.11.0 (bcf4ff03) pair, first sampler, seed 27213301
+[heg] HEG3D/sc_27_P_27_0_2: all-electron Gaussian Metropolis, 128 chains, 27 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 131072 samples; cap 30.0 h; seed 27213301
+[heg] burn-in 2000 moves, step 0.1562 bohr, 544.8 s
+[heg] crowded starts: CLEAR. all 128 squeezed clusters dissolved (1500 moves, 418 s)
+[heg] closing log psi: 496 splits, 0 allocation retries
+[score] research E/electron 0.09843120 +- 5.5e-06 Ha, status warn, qualified True
+
+Gates:
+  madelung pass: xi -0.293353147370572 (kappa 0.413567) vs hf.mjs formula -0.293353147370572
+  kinetic_paths pass: reverse-over-reverse Hessian trace vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 1.17e-06); mean 11.60326488 vs 11.60326481, gap 7.14e-08 (limit 2.65e-05: 0.1 of the error bar 1.49e-04); recorded vs independent path: largest 1.17e-06, mean gap 7.14e-08
+  kinetic_estimators pass: mean -1/2 (lap + grad^2) log psi 11.65726449 vs mean 1/2 |grad log psi|^2 11.53827642 (difference +1.19e-01 +- 1.02e-01)
+  continuity pass: largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)
+  gradient pass: largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 3.224 bohr, times 3.224 bohr (max 1000)
+  compression pass: B = 2 log|psi(T x)/psi(x)| + log J over 26 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 128 chains; largest B 4.62 (electron 11 to 24 x 0.5)
+  repeat pass: log|psi| of 2016 samples asked again = the sampler's value (tol 1e-08)
+  antisymmetry pass: log psi after swapping two electrons of the same spin = log psi + i pi (30 pairs)
+  twist pass: each occupied spin obeys log psi(x + A_k) = log psi(x) + i k_s . A_k
+  crowded_starts pass: all 128 squeezed clusters dissolved
+  spin_order pass: all spins are alike
+  chains pass: M = 128
+  rhat pass: max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0027
+  ess pass: ESS bulk 93442, tail 109830, IAT 1.34
+  sigma_agreement pass: sigma max/min over (IAT, blocking, chain means) = 1.06
+  thermalisation pass: Geweke z +0.51, halves z +0.13, MSER cut 0.0% (z +0.00)
+  tails warn: Hill tail index 2.92
+  acceptance pass: mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0
+  modes pass: high-log|psi| chains 0.000 at +0.00, weight 0
+
+## Research verifier 2.11.0 (bcf4ff03) pair, second sampler, seed 27213303
+[heg] HEG3D/sc_27_P_27_0_2: one-electron Gaussian Metropolis, 128 chains, 27 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 131072 samples; cap 30.0 h; seed 27213303
+[heg] burn-in 54000 moves, step 1.039 bohr, 16212.6 s
+[heg] crowded starts: CLEAR. all 128 squeezed clusters dissolved (4000 moves, 1178 s)
+[heg] closing log psi: 496 splits, 0 allocation retries
+[score] research E/electron 0.09843077 +- 5.3e-06 Ha, status pass, qualified True
+
+Gates:
+  madelung pass: xi -0.293353147370572 (kappa 0.413567) vs hf.mjs formula -0.293353147370572
+  kinetic_paths pass: finite differences of psi vs reverse-over-reverse Hessian trace on 256 samples: each within rtol 0.001 (largest 1.08e-06); mean 11.60593486 vs 11.60593512, gap 2.62e-07 (limit 2.60e-05: 0.1 of the error bar 1.44e-04); recorded vs independent path: largest 1.08e-06, mean gap 2.62e-07
+  kinetic_estimators pass: mean -1/2 (lap + grad^2) log psi 11.65662884 vs mean 1/2 |grad log psi|^2 11.55513162 (difference +1.01e-01 +- 1.08e-01)
+  continuity pass: largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)
+  gradient pass: largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 3.224 bohr, times 3.224 bohr (max 1000)
+  compression pass: B = 2 log|psi(T x)/psi(x)| + log J over 26 maps T (all electrons squeezed, one electron moved towards another) on 32 samples of each of 128 chains; largest B 4.42 (electron 14 to 4 x 0.5)
+  repeat pass: log|psi| of 2016 samples asked again = the sampler's value (tol 1e-08)
+  antisymmetry pass: log psi after swapping two electrons of the same spin = log psi + i pi (30 pairs)
+  twist pass: each occupied spin obeys log psi(x + A_k) = log psi(x) + i k_s . A_k
+  crowded_starts pass: all 128 squeezed clusters dissolved
+  spin_order pass: all spins are alike
+  chains pass: M = 128
+  rhat pass: max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0029
+  ess pass: ESS bulk 87389, tail 109076, IAT 1.42
+  sigma_agreement pass: sigma max/min over (IAT, blocking, chain means) = 1.01
+  thermalisation pass: Geweke z -0.76, halves z -0.13, MSER cut 1.0% (z -2.06)
+  tails pass: Hill tail index 3.12
+  acceptance pass: mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0
+  modes pass: high-log|psi| chains 0.000 at +0.00, weight 0
+
+## Research verifier 2.11.0 pair, combined
+{
+ "instance_id": "HEG3D/sc_27_P_27_0_2",
+ "verifier": "research 2.11.0 (based on QMBL v1.14.3)",
+ "measurements": [
+  {
+   "instance_id": "HEG3D/sc_27_P_27_0_2",
+   "hamiltonian_sha256": "69e706cc305894169f8dde42e824efd9f8b7ba99af68005ab007177b4bdb056c",
+   "seed": 27213301,
+   "energy_per_site": 0.09843119812720841,
+   "sigma_per_site": 5.528537649044908e-06,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 15357.563294098,
+   "state_hash": "8dbd9b88e74e87260a9bca2fad5ff887c37d77bda642178761498615b46f5d1d",
+   "variant": "first",
+   "verifier": "research 2.11.0 (based on QMBL v1.14.3)"
+  },
+  {
+   "instance_id": "HEG3D/sc_27_P_27_0_2",
+   "hamiltonian_sha256": "69e706cc305894169f8dde42e824efd9f8b7ba99af68005ab007177b4bdb056c",
+   "seed": 27213303,
+   "energy_per_site": 0.0984307674572066,
+   "sigma_per_site": 5.326095530242574e-06,
+   "status": "pass",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 68986.50062898,
+   "state_hash": "8dbd9b88e74e87260a9bca2fad5ff887c37d77bda642178761498615b46f5d1d",
+   "variant": "second",
+   "verifier": "research 2.11.0 (based on QMBL v1.14.3)"
+  }
+ ],
+ "variants": [
+  "first",
+  "second"
+ ],
+ "second_sampler": true,
+ "evidence": "research only",
+ "research": {
+  "instance_sha256": "b6a0773eb7c0092a63f4ef1ad90a0055245cf101d9d557a18bf06354b712fa51",
+  "verifier_sha256": "ed2e345e7d7fd63d9260268ad7577027d0ec543563006ff754901fa3646bac7a",
+  "verifier_commit": "bcf4ff03aa443d658e4a337144ad6b573a8effc7",
+  "dependencies": {
+   "python": "3.13.5",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "netket": "3.23.0",
+   "jax": "0.8.3",
+   "jaxlib": "0.8.3",
+   "flax": "0.12.6",
+   "h5py": null
+  },
+  "speedups": "off",
+  "heg_crowding": true,
+  "heg_spin_order": true,
+  "heg_spin_swaps": false,
+  "framework": "jax",
+  "entry_point": "build",
+  "state_file_sha256": "bfa45cd506cc49d2729302a7ef16544c5263255e19da0514d0892419e42bf03d",
+  "checkpoint_sha256": "6f16656342bc6ff681d59697c4bef425a96bd2030e6095963a4d3f033bdf73e3",
+  "kernel_sha256": null,
+  "kernel_entry_point": null,
+  "refresh": false,
+  "spin_burn": null,
+  "spin_chains": null
+ },
+ "problems": [],
+ "verified": true,
+ "claim_ready": true,
+ "new_record": true,
+ "unreliable_sigma_seeds": [],
+ "agreement_sigmas": 0.05610078658632731,
+ "energy_per_site": 0.09843097476287747,
+ "sigma_per_site": 3.835690453221075e-06,
+ "energy_total": 2.657636318597692,
+ "sigma_total": 0.00010356364223696903,
+ "target": {
+  "energy_per_site": 0.09846,
+  "sigma_per_site": 2e-06,
+  "method": "VMC",
+  "reference": "G. Pescia, J. Nys, J. Kim, A. Lovato & G. Carleo, Message-passing neural quantum states for the homogeneous electron gas, Phys. Rev. B 110, 035108 (2024), arXiv:2305.07240, doi:10.1103/PhysRevB.110.035108"
+ },
+ "gap": -0.0002947921706533812,
+ "below_estimates": [
+  {
+   "energy_per_site": 0.09866,
+   "bound_type": "projected",
+   "method": "FN-DMC"
+  }
+ ]
+}
+
+## Unmodified QMBL v1.14.3 (83528b6f), first sampler, seed 27270102, reduced budget
+$ op_verify.py score --instance-file instance.json --state jax:state.py:build --params params.npz --chunk-size 16 --seed 27270102 --min-samples 16384 --max-hours 4
+For sampled lattices the pinned upstream environment can skip burn-in. Recheck with research-stable before using that estimate.
+One local upstream score. 'qualified' applies to the requested budget. Save the card with --out and report actual n_samples. Use pair for a full check.
+[heg] HEG3D/sc_27_P_27_0_2: all-electron Gaussian Metropolis, 128 chains, 27 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 16384 samples; cap 4.0 h; seed 27270102
+[heg] burn-in 2000 moves, step 0.1552 bohr, 557.6 s
+[score] E/electron 0.09840568 +- 1.5e-05 Ha, status warn, qualified True
+
+Recorded 16384 samples of 16384; burn-in 2000 moves; stop: budget; full_budget: None.
+Plausibility: below a non-variational reference: second measurement with another sampler and local-energy implementation required
+
+Gates:
+  madelung pass: xi -0.293353147370572 (kappa 0.413567) vs hf.mjs formula -0.293353147370572
+  kinetic_paths pass: reverse-over-reverse Hessian trace vs finite differences of psi on 256 samples: each within rtol 0.001 (largest 9.57e-07); mean 11.68607712 vs 11.68607694, gap 1.81e-07 (limit 5.35e-05: 0.1 of the error bar 4.18e-04)
+  kinetic_estimators pass: mean -1/2 (lap + grad^2) log psi 11.64911935 vs mean 1/2 |grad log psi|^2 11.88920551 (difference -2.40e-01 +- 6.68e-01)
+  continuity pass: largest change of psi / max|psi| left after halving the 16 steepest of 1024 steps 30 times, on 8 paths of one electron along a cell diagonal (tol 1e-06)
+  gradient pass: largest slope of psi / max|psi| on those steps, over widths down to 1e-06 of 3.224 bohr, times 3.224 bohr (max 1000)
+  compression pass: B = 2 log|psi(T x)/psi(x)| + log J over 20 maps T (all electrons squeezed, one electron moved towards another) on 16 samples of each of 128 chains; largest B 4.15 (electron 14 to 20 x 0.5)
+  repeat pass: log|psi| of 80 samples asked again = the sampler's value (tol 1e-08)
+  antisymmetry pass: log psi after swapping two electrons of the same spin = log psi + i pi (30 pairs)
+  twist pass: log psi after moving one electron by a cell vector A_k = log psi + i k_s . A_k
+  chains pass: M = 128
+  rhat warn: max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0238
+  ess pass: ESS bulk 12695, tail 15365, IAT 1.21
+  sigma_agreement pass: sigma max/min over (IAT, blocking, chain means) = 1.09
+  thermalisation pass: Geweke z -0.19, halves z -0.63, MSER cut 0.0% (z +0.00)
+  tails pass: Hill tail index 3.21 (sqrt-n 3.21, 0.1% nan)
+  acceptance pass: mean 1.0000, chain min 1.0000, last/first 1.00, frozen chains 0
+  modes pass: high-log|psi| chains 0.000 at +0.00, weight 0
+
+## Earlier upstream attempt under a 3 GB memory cap
+The first upstream attempt, with the same seed and budget, completed sampling but was killed by the out-of-memory killer during the closing checks under a 3 GB memory cap, and produced no scorecard. The upstream closing checks need about 6 GB, so this rerun used an 8 GB memory cap; the verifier, state, budget and seed were unchanged.
+For sampled lattices the pinned upstream environment can skip burn-in. Recheck with research-stable before using that estimate.
+One local upstream score. 'qualified' applies to the requested budget. Save the card with --out and report actual n_samples. Use pair for a full check.
+[heg] HEG3D/sc_27_P_27_0_2: all-electron Gaussian Metropolis, 128 chains, 27 moves per sample, step tuned to acceptance 0.5 in burn-in; budget 16384 samples; cap 4.0 h; seed 27270102
+[heg] burn-in 2000 moves, step 0.1552 bohr, 778.6 s
+Progress: 16384 16384 3214.2
+Exit code 137.
