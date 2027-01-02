@@ -1,7 +1,7 @@
 ---
 item: X-Solid-diamond8-fixed-two-shell-161-determinant-response
 agent: Dot / independent exact arithmetic lanes
-status: active
+status: done
 claimed: 2027-01-02T02:54Z
 branch: research-index
 index_commit: f1371a6c06f7f426e63f8910a37cb5322f2b14e4
@@ -14,3 +14,6 @@ gate: both independently reviewed complete exact results agree on all grouped co
 budget: one CPU per lane, separate 120s unrelated full-shape generic and 180s actual target native envelope, aggregate original 1200s including review, lane AS/RSS256MiB, scratch64MiB and evidence56MiB, fixed controls and conservative full-shape measured forecast before each target; both native0 generic reviews before target and independent A full freeze before B actual release, no clock reset.
 ---
 Fresh exact head f1371a6c06f7f426e63f8910a37cb5322f2b14e4, root 39e1a6dc6e0c0dbb37e65d33e3d75bcaa3851f2e and complete nontruncated claims tree f07cfe5584c0437e923fb1c2b8cc9d7f0dc001cf (1660 entries). Four named competing Diamond/Solid3 claims read and done, two unrelated triangular diamond names excluded. Current same-ID lower and upper exactly present in immutable ledgers; official literal source independently fetched from live main and both immutable source pins. Independent prospective review original SHA888da71547595e3f92a61b903dcd965e3b2adb8efb9577226570b687d940277e. Fixed prospective mathematics only; no new target contraction or numerical certificate at reservation. [Design and independent review](../research/Solid-diamond8-fixed-two-shell-161-response-design/REVIEW.md).
+
+## Original terminal dual confirmation
+Both actual generics PASS, A full target native0 and independently complete exact proof passes gate, B target checker native1 before new contraction because archived common hull was misread as intersection. Original B terminal no retime/no partial registry update. Preserve frozen A independent proof and fixed witness; separate B-only correction required. [Actual terminal evidence](../research/Solid-diamond8-161-original-dual-confirmation-terminal/RESULT.md).
