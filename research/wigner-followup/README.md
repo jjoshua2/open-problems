@@ -100,3 +100,7 @@ Implicit differentiation gives $-u'(K)\le u(K)/K\le A_0/(43K)$. On all rows the 
 ## Explicit harmonic-trace coefficient (January 1, 2027)
 
 [Two-moment safety floor and exact replay](HARMONIC-TWO-MOMENT-SAFETY-FLOOR.md): the reviewed harmonic-trace theorem gives a strict asymptotic lower coefficient above **0.721 Ha/e** on r_s^-3/2, using Parseval, Hölder, and exact rational lattice sums, without full Brillouin-zone quadrature. Independently reviewed and separately replayed. Conditional on the cited primary input, not an equality or finite-density record.
+
+## Finite clipped Gauss–Newton trace moments (January 2, 2027)
+
+[Linear-defect divergence proof and conservative finite-density nonwin](FINITE-CLIPPED-GN-LINEAR-DEFECT-NONWIN.md): the independent review supports the corrected finite normalization and replaces the uniform square-root defect derivative loss by a linear defect charge. An analytic feasibility check rules out the displayed conservative constants for the 73 finite catalogue rows; it does not rule out the physical mechanism. The next distinct mathematical bottleneck is the sharper trace-tail and periodic inner derivative cancellation, not a repeat of numerical constant fitting. No energy bound changed.
