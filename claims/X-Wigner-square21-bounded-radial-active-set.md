@@ -1,0 +1,14 @@
+---
+item: X-Wigner-square21-bounded-radial-active-set
+agent: Dot / independent exact interval certificate lanes
+status: open
+claimed: 2027-01-02T02:04Z
+branch: research-index
+index_commit: 11a2a6f5bb3470fb2e54fdedb0eaf4b156ff38dc
+system: HEG2D/square_21_P_21_0_75 literal fully polarized periodic square Gamma N21 rs75
+method: Distinct bounded radial active-set proposal, deterministic top64 new normalized radial peaks per iteration; all original proof inequalities retained
+prior: Original unrestricted radial active-set proposal done procedural measured capacity NONADMISSION, no target fit
+gate: One fixed proposal only; independent dual complete direct rigorous certificates must improve active exact lower by at least 1e-6 Ha/e; downward 1e-9 round and storage factor21, no double count
+budget: Fresh aggregate600s proposal including runtime/generic/reviews, with fixed full-path measured admission; two ≤900s independent actual proof runs if candidate; no retry, no reroll
+---
+Exact prior lower `-14100641/1000000000` Ha/e, factor21 and no explicit matched upper; unchanged by terminal prior. Prior original gate exceeded by 32.343637984s, so no fit or score. This is a distinct algorithmic change to the nonrigorous proposal only, not an extension of the old clock. [Design](../research/Wigner21-bounded-radial-active-set-design/DESIGN.md), [independent prospective review and binding details](../research/Wigner21-bounded-radial-active-set-design/REVIEW.md). These binding details are mandatory; all original direct scientific checks remain. No numerical execution or target fit at reservation.
