@@ -363,6 +363,9 @@ More overtaken ideas that are not in a current best state are in [OVERTAKEN.md](
 
 ### Methods
 
+- [ ] **Material-gated continuous robust Wigner fit** (probably useful; finite energy gain unsure): [independent prospective triage](research/methods/wigner-material-gated-robust-slack/PROSPECTIVE.md). The prior exact frozen radial inequality failed by 3.10e−12. Use all-branch affine interval-envelope cuts, positive scale-weighted slack and exact rounding reserve at a prelocked material floor; full independent proof and unrelated capacity pilot mandatory. Do not rerun the failed candidate.
+- [ ] **Certified Boys F0 early-tail branch** (probably useful; performance unmeasured): [prospective method](research/methods/boys-f0-certified-early-tail/PROSPECTIVE.md), [independent theorem review](research/methods/boys-f0-certified-early-tail/INDEPENDENT-REVIEW.md). Directed analytic tail bound for x≥96 may replace expensive MPFR erfc calls in Gaussian integrals. Unrelated matched ABBA scalar/full synthetic proof benchmark only before any actual chemistry retry; preserve wide intervals and exact independent rational oracle. No target proof or measured speed claim.
+
 | ID | Open item | Why it matters | Source |
 |---|---|---|---|
 | O-44 | **Done, 2026-12-23** ([log](log/2026-12-23-O-44-MUSE.md)). On synthetic textures with 12 electrons it captures 83.5% of the exact gain. **Still open:** Train with it on a real state, confirm with the full projection. Use the one-axis surrogate as a training objective for spin motion, then confirm with full spin projection; it has not been used in any energy comparison yet. | 129 angular points vs 2,145 at N=128. | [winding/pairing.md](https://github.com/jjoshua2/open-problems/blob/98e6197b3ed588cba2110b6db11c53f99a250bc1/research/heg-periodic-fields/winding/pairing.md) at `98e6197` |
