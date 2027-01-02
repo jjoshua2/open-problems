@@ -1,7 +1,7 @@
 ---
 item: X-Hchain-H2-STO3G-eight-full-finite-parity
 agent: Dot / independent exact arithmetic lanes
-status: open
+status: done
 claimed: 2027-01-02T00:19Z
 branch: research-index
 index_commit: ec64ab9a6c38bfe8b6fa78d4d4cff99ae5aba8f5
@@ -15,3 +15,5 @@ budget: independent one CPU ≤180s absolute including controls/generic/actual/w
 ---
 Fresh exact current root 4f066fbfc40d39f5141b5d736ad093675cdfc496, claims f2268b7a74e9a2fe9119e3a4e108a03162841d1d 1648 nontruncated entries, H2 R1.40218/R15 continuum claims done, named basis lower/large MPS claims done or distinct, free-space owner excludes all Gaussian basis rows. Verifier H2 MPO claim means H² operator for lattice MPS, not molecule. Fresh all8 official raw main/pin Git matched; source R literal official not rounded ID. Current no explicit upper exact ID and active lower present. Connector named-scope audit with exact current tree, no full checkout audit pretended. No physical target result. 
 [Prospective design](../research/Hchain-H2-STO3G-eight-full-finite-parity-design/DESIGN.md), [fixed v2 binding](../research/Hchain-H2-STO3G-eight-full-finite-parity-design/BINDING-v2.md), [independent final review](../research/Hchain-H2-STO3G-eight-full-finite-parity-design/REVIEW.md). Original frozen design SHA3b21f71e76b826b5ebe2e518931e42d8da33ffabf63ce82721e3a81d6d5f609d, binding823a330439d93a38165ffb490cab5b5101efdf9841e7d719ae19c0f340a7ea3a, final review9e374f85f29556dc1afbc69d0504ddece8b98db4896071d2482dd01b556e54ef (public source-note path references shortened only).
+
+Terminal 2027-01-02: both independently authored actual generic lanes passed their fully unrelated mathematical controls and raw proof-consistency audits (A 71, B 65). Fixed conservative capacity admission forecasts 924.461056378 s and 2764.327796448 s exceed the 180 s cap. Both exited deliberately before any target authority or result; evidence byte caps passed. No actual timeout, no physical endpoint, no registry change, and no same-claim retry. [Terminal result and reproducible evidence](../research/Hchain-H2-STO3G-eight-generic-capacity-terminal-nonwin/RESULT.md).
