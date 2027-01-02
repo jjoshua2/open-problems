@@ -15,3 +15,6 @@ Exact prior lower `-14100641/1000000000` Ha/e, factor21 and no explicit matched 
 
 ## Frozen sole proposal (proof lanes pending)
 Actual independent generic PASS (all37, complete worst pilot0.316574731s vs old5.581722042s), actual proposal true native0/outer0, independent freeze PASS. Exactly 45 successful steps, last index44, candidate SHA256 a14e62b627042bbff99bfd84605352b953d94fee3f4ac554ea17ebf6d5062cd4. [Evidence](../research/Wigner21-bounded-active-set-proposal-frozen/RESULT.md). Two independent full rigorous certificates remain required; no energy score or registry change. No reroll.
+
+## Original A direct-certificate transport terminal NONWIN
+The original A actual external authority was consumed; its controller exited 1 in metadata pin checking (missing independently reviewed activation-note file). No internal clock/compiler/target/candidate read. The original A attempt is terminal; B independent source/certificate remains pending. [Preserved terminal evidence](../research/Wigner21-bounded-cert-A-preclock-terminal-nonwin/RESULT.md). Any fixed-candidate transport-only correction needs a separate reviewed execution reservation and no prior clock/receipt reuse; parent science remains open pending independent proof. No reroll or new energy claim.
