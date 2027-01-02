@@ -1,0 +1,17 @@
+--- Hchain10-guard-qualification-direct-parent-hard-disabled-v2-2027-01-02.py
++++ Hchain10-guard-qualification-direct-parent-active-v1.py
+@@ -4,7 +4,7 @@
+ ENTRY_EPOCH=time.time_ns();ENTRY_MONO=time.monotonic_ns()
+ import os,sys,resource,signal,hashlib,json,stat,ctypes,shutil,re
+ from pathlib import Path as P
+-ENABLED=False
++ENABLED=True
+ T=P('/tmp');X=T/'Hchain10-guard-qualification-source-activation-20270102';S=T/'Hchain10-guard-qualification-synthetic-20270102';R=T/'Hchain10-guard-qualification-root-native-20270102';D=T/'Hchain10-guard-qualification-parent-direct-20270102'
+ PY=P('/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3.12');PY_SHA='ffa91f4fb142089dcfe1b2b874ce8641ef1a6f55c2505b8a81ca687ed7b8e796'
+ RELEASE='fc92b98cdc3ca533d924acf81c7a095057657999dbc4603521a9633b20d40c4b';SCOPE='Hchain10-synthetic-inherited-guard-engineering';CLAIM='d2c423ea04ba21eba4d67453fc2703576d11b55e';CG='e3fdb67a3b19f1729176e230788efdb225c43001';CS='fd9a977696c79e872cfbb54e8e301d1262649fc13825bbbfdf74bbe5c0666058'
+@@ -203,4 +203,4 @@
+    raise
+  return 0 if valid else 1
+ if __name__=='__main__':
+- raise RuntimeError('HARD DISABLED: Hchain10 synthetic guard outer exact independent source review and root sole activation required')
++ sys.exit(main())

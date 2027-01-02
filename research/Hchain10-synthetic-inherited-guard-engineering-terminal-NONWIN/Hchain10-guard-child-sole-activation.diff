@@ -1,0 +1,17 @@
+--- child-hard-disabled.py
++++ child.py
+@@ -2,7 +2,7 @@
+ """Unrelated Hchain10 synthetic guard child. Inert until reviewed sole release."""
+ import hashlib,json,os,resource,stat,sys,time,re
+ from pathlib import Path
+-ENABLED=False
++ENABLED=True
+ CPU=4;AS=128<<20;FSIZE=16<<20;CAP=30*10**9
+ CASES=('EXACT_POSITIVE','CORE_HARD_MISMATCH','AS_MISMATCH','FSIZE_MISMATCH','CPU_MISMATCH','AFFINITY_EXPECTATION_MISMATCH','ROLE_EXTRA','ROLE_HASH')
+ STATIC={'DATA-A.bin','DATA-B.bin','checker.py','SOURCE-REVIEW.md','OWNERSHIP.json'}
+@@ -76,4 +76,4 @@
+   send(10,dict(stage='TERMINAL',case=case,status='REJECT',reason=str(e),result_sha=None));os.close(10);return 2
+  send(10,dict(stage='TERMINAL',case=case,status='PASS',reason='ACCEPT',result_sha=digest));os.close(10);return 0
+ if __name__=='__main__':
+- raise RuntimeError('HARD DISABLED: Hchain10 synthetic guard child exact independent source review and root sole activation required')
++ sys.exit(main())

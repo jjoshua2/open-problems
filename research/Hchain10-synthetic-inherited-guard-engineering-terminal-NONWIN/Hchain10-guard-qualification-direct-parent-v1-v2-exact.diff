@@ -1,0 +1,11 @@
+--- parent-v1
++++ parent-v2
+@@ -156,7 +156,7 @@
+     a=memory(k,b)
+     if a is not None:rows.append([k,b,*a])
+    bb=space()
+-   if len(rows)==len(ids)and pid in ids and len(rows)>1:
++   if len(rows)==len(ids)and len(rows)>1 and any(k==pid and b==birth and aa>0 and rr>0 for k,b,aa,rr in rows):
+     aa=sum(v[2]for v in rows);rr=sum(v[3]for v in rows);need(0<aa<=AS and 0<rr<AS,'OUTER_AGGREGATE_MEMORY')
+     rec=dict(epoch_ns=w,mono_ns=m,AS=aa,RSS=rr,owned=bb,tree=rows);b=can(rec);space(len(b));need(f.write(b)==len(b),'MONITOR_WRITE')
+     samples+=1;peakas=max(peakas,aa);peakrss=max(peakrss,rr);peakowned=max(peakowned,bb)
