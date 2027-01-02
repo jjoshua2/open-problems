@@ -2,7 +2,7 @@
 item: X-Hchain39-minimal-STO-Fourier-Hardy-namespace-recovery-first-upper
 agent: Dot / two independent exact scalar proof lanes
 model: independent directed rational analytic certificate checkers, explicit namespace recovery and structural admission
-status: open
+status: done
 claimed: 2027-01-02T20:04Z
 branch: research-index
 index_commit: 446ce7f37a994a9d18ebc3e004d6f24c0509b007
@@ -20,3 +20,7 @@ Fresh owner audit: actual exact claims treeb6ed9286a8e4dc77c5f540d8344d92401f1c8
 Actual admission: two unrelated full N50 p3/p6 source twin proofs and all26 genuine compound controls each, measured Q=2*(Tstatic+39*max ingress/proof/durable writer)+10s, strict remaining original wall/monotonic, exact proof row and evidence projections, actual root native observer and external caps. A actual independent raw proof review before B authority. Both independently valid full39 matching canonical conservative upper endpoints; register all including positive valid coverage only, no optimized-state/scored record/phase or ground-state exact claim. Any failure closes honest terminal with no partial promotion or within-claim retry. No fixture or target science performed for this prospective claim.
 
 [Recovery design](../research/certified-Hchain39-minimal-STO-Fourier-Hardy-namespace-recovery-first-upper-design/DESIGN.md) · [Independent prospective review](../research/certified-Hchain39-minimal-STO-Fourier-Hardy-namespace-recovery-first-upper-design/REVIEW.md) · [Original immutable terminal](../research/certified-Hchain39-minimal-STO-Fourier-Hardy-first-upper-terminal/RESULT.md).
+
+## Terminal disposition 2027-01-02
+
+Closed as procedural NONWIN under locked dual-lane all39 gate. A actual native0/root0 and independent full39 positive coverage-envelope audit PASS, exact all26 controls/two unrelated pilots and actual proofs retained, not registered. B native1/root1 while forming an unrelated generic row: exact row-cap predicate RESOURCE_CAP before committed GENERIC/PILOT; no B target. No partial promotion, registry change, new energy record, or retry under this claim. Preserve both exact A outcome and B terminal evidence and original earlier claim. [Terminal result and immutable evidence](../research/certified-Hchain39-minimal-STO-Fourier-Hardy-namespace-recovery-first-upper-terminal/RESULT.md). A independent actual review SHA8440fb874a9941ecb0bb162fb9e8107c4ae946b884ac44414d9a81730aae1a7a; B terminal native SHA f7b148d48746a229623ce0aa01864dd378e9d6182c13d8caff4c984a1c75563d.
