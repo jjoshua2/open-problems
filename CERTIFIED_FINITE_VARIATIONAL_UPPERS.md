@@ -4669,3 +4669,16 @@ Two independent read-only source and archive reconciliations confirm thirty-thre
 | HEG2D/triangular_16_P_16_0_30 | -239544523/7812500000 | -239544523/488281250 | Historical exact compact localization upper | -34476651/1000000000 | [Proof](research/historical-HEG2D-33-low-density-upper-reconciliation-20270102/RESULT.md) |
 | HEG2D/triangular_91_P_91_0_30 | -30632490079/1000000000000 | -2787556597189/1000000000000 | Historical exact compact localization upper | -17235891/500000000 | [Proof](research/historical-HEG2D-33-low-density-upper-reconciliation-20270102/RESULT.md) |
 | HEG2D/triangular_91_P_91_0_40 | -1483989693/62500000000 | -135043062063/62500000000 | Historical exact compact localization upper | -5212573/200000000 | [Proof](research/historical-HEG2D-33-low-density-upper-reconciliation-20270102/RESULT.md) |
+
+## January 2 2027 — six final planar HEG Γ determinant first variational uppers
+
+Two independent directed full-literal normalized fixed plane-wave determinant certificates, six actual square rs5 source rows. All source/sector, both sets of full component intervals and physical normalization agree. Each common stored ceiling comes from the larger directed total upper, rounded upward to 1e-10 Ha then divided by N for physical upper. No optimization, exact ground-state energy or sampled leaderboard claim. [Proof and independent replay](research/certified-HEG2D-rs5-six-residual-fixed-Gamma-determinant-uppers/RESULT.md).
+
+| Instance | Physical upper (Ha/e) | Storage total upper (Ha) | Method | Physical lower (Ha/e) | Evidence |
+|---|---:|---:|---|---:|---|
+| HEG2D/square_113_P_113_0_5 | -9181434397/70625000000 | -9181434397/625000000 | Fixed normalized Γ plane-wave determinant exact directed Ewald and exchange | -167379/1000000 | [Proof](research/certified-HEG2D-rs5-six-residual-fixed-Gamma-determinant-uppers/RESULT.md) |
+| HEG2D/square_21_P_21_0_5 | -28278252071/210000000000 | -28278252071/10000000000 | Fixed normalized Γ plane-wave determinant exact directed Ewald and exchange | -83557/500000 | [Proof](research/certified-HEG2D-rs5-six-residual-fixed-Gamma-determinant-uppers/RESULT.md) |
+| HEG2D/square_26_P_13_13_5 | -5229116751/52000000000 | -5229116751/2000000000 | Fixed normalized Γ plane-wave determinant exact directed Ewald and exchange | -37044837/200000000 | [Proof](research/certified-HEG2D-rs5-six-residual-fixed-Gamma-determinant-uppers/RESULT.md) |
+| HEG2D/square_37_P_37_0_5 | -12202021869/92500000000 | -12202021869/2500000000 | Fixed normalized Γ plane-wave determinant exact directed Ewald and exchange | -8369/50000 | [Proof](research/certified-HEG2D-rs5-six-residual-fixed-Gamma-determinant-uppers/RESULT.md) |
+| HEG2D/square_57_P_57_0_5 | -74272279459/570000000000 | -74272279459/10000000000 | Fixed normalized Γ plane-wave determinant exact directed Ewald and exchange | -167109/1000000 | [Proof](research/certified-HEG2D-rs5-six-residual-fixed-Gamma-determinant-uppers/RESULT.md) |
+| HEG2D/square_69_P_69_0_5 | -90579299881/690000000000 | -90579299881/10000000000 | Fixed normalized Γ plane-wave determinant exact directed Ewald and exchange | -167473/1000000 | [Proof](research/certified-HEG2D-rs5-six-residual-fixed-Gamma-determinant-uppers/RESULT.md) |
